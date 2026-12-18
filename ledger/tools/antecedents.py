@@ -149,7 +149,10 @@ def scan(path, tok, include_dialogue, sites):
     out = []
     for i, raw in enumerate(read_prose(path).split("\n"), 1):
         line = norm(raw)
-        if not line.strip() or line.strip() == "---":
+        if not line.strip():
+            continue                                           # paragraph spacing, not a break (Go Squad
+                                                               # ch12-30 have one between every paragraph)
+        if line.strip() in ("---", "#", "* * *", "***"):
             live.clear(); unnamed.clear()                      # scene break resets everyone
             continue
         text = line if include_dialogue else strip_dialogue(line)

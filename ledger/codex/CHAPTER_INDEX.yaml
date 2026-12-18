@@ -1,11 +1,197 @@
 # CHAPTER_INDEX.yaml — the POV authority (rule R010). One entry per chapter,
-# keyed by chapter id (CH01, as suite.chapter_id_regex extracts it) or file stem.
+# keyed by chapter id (as suite.chapter_id_regex extracts it) or file stem.
 # POV-scoped rules and the pronoun tools read this. Verify each POV by READING the
 # chapter's opening — never infer it from the most-named character.
 # An "intercut" POV (two POVs in one chapter) downgrades POV-scoped blocks to warnings.
+#
+# DRAFT 2026-12-18 (setup pass). Each entry was read from the chapter's opening and the first
+# lines after every scene break, not from the whole chapter. 'confidence: medium' marks the
+# ones Joe should look at first. Line numbers are file lines in the v1.2 sources.
 
-chapters: {}
-#  CH01:
-#    pov: Name
-#    tense: past
-#    title: ""
+chapters:
+  "01":
+    pov: Firas
+    tense: past
+    title: ""
+    confidence: medium
+    basis: 'Opens in a narrator''s voice describing Caledonia, intercut with a Carl Tucker broadcast (lines 5-16). Settles on Firas from line 14 and stays with him.'
+  "02":
+    pov: omniscient
+    tense: past
+    title: ""
+    confidence: medium
+    basis: 'Bacchus family flashback told from above the family (''They didn''t often allow their children…''). Moves among Faraz, Ahdia and Firas.'
+  "03":
+    pov: Ahdia
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Opens on ''she'' waking; named Ahdia at line 8. Sections at 49 and 81 stay with her.'
+  "04":
+    pov: intercut Ahdia/Firas/Ruth
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Line 5-7 is Ahdia; line 8 moves inside Firas in one sentence. Lines 48-67 are Ruth telling the team''s origin to Ahdia, unquoted, in FIRST PERSON from line 49.'
+  "05":
+    pov: intercut Ahdia/Ruth
+    tense: past
+    title: ""
+    confidence: medium
+    basis: 'Dialogue-led. Ahdia''s read at lines 47 and 50; Ruth''s interior at line 51.'
+  "06":
+    pov: Ahdia
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Opens on Ahdia at the warehouse door and follows her reasoning.'
+  "07":
+    pov: Ahdia
+    tense: past
+    title: ""
+    confidence: medium
+    basis: 'Opening, the dream at lines 31-37 and the waking at 38-40 are Ahdia. The August baseline listed Ruth as most-named; Ruth carries the dialogue from line 41.'
+  "08":
+    pov: Ruth
+    tense: past
+    title: ""
+    confidence: high
+    basis: '''Ruth and the Go Squad dove''; lines 8-9 are her body and her view.'
+  "09":
+    pov: Ruth
+    tense: past
+    title: ""
+    confidence: medium
+    basis: 'Opens with present-tense narration of the city intercut with a Carl Tucker broadcast (lines 5-16). Ruth from line 17. Line 58 steps into Battlea for one sentence.'
+  "10":
+    pov: intercut Ruth/Gloom Girl/Battlea
+    tense: past
+    title: ""
+    confidence: medium
+    basis: 'Ruth watches through binoculars (27-29, 34); lines 24-26 and 30-33 run at street level with Gloom Girl and Battlea, out of her sight.'
+  "11":
+    pov: Leah
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Named Battlea throughout; ''A selfish part of her was relieved'' (line 6).'
+  "12":
+    pov: Firas
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Line 5: ''He had picked the box because sitting on it looked voluntary.'' One break at 137.'
+  "13":
+    pov: Ahdia
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Opens on ''she'' mid-translocation; named Ahdia at line 5.'
+  "14a":
+    pov: Ahdia
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Bourn seen from outside; ''she knew what the universe planned to do with her'' (33).'
+  "14b":
+    pov: Ahdia
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Opens on Ahdia and the mug; all four sections stay with her.'
+  "15":
+    pov: Ahdia
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Line 3: ''two seconds was all the rehearsal she was going to get.'''
+  "16":
+    pov: Ahdia
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Ahdia watching the team on the feeds; ten breaks, all hers.'
+  "17":
+    pov: Kain
+    tense: past
+    title: "SETTING THE TRAP"
+    confidence: high
+    basis: 'Titled ''SETTING THE TRAP'' in the file. Kain throughout; closes on a phone call (249).'
+  "18":
+    pov: Ruth
+    tense: past
+    title: ""
+    confidence: high
+    basis: '''Ruth knelt at the parapet with the schematics folded on her thigh.'''
+  "19":
+    pov: Ruth
+    tense: past
+    title: ""
+    confidence: high
+    basis: '''Ruth closed her eyes.'' Continues after the breaks at 15 and 159.'
+  "20":
+    pov: intercut Ruth/Ahdia
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Ruth to line 179. From line 181 Ahdia wakes (''The ceiling was white'').'
+  "21":
+    pov: Tess
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Tess filming herself above the Academy office; five breaks, all hers, including the feed-watching at 123 and 189.'
+  "22":
+    pov: Tess
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Line 1: ''Tess heard both from two blocks east.'''
+  "23":
+    pov: Ruth
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Line 1: ''she made herself hold it''; line 69: ''His file had taken her four minutes.'''
+  "24":
+    pov: intercut Ahdia/Ruth
+    tense: past
+    title: ""
+    confidence: medium
+    basis: 'Ahdia in the reversed-time sequence and waking (43). The last section (161-) is seen from the street; line 171 ''the ruin of her throat'' is Ruth.'
+  "25":
+    pov: Ruth
+    tense: past
+    title: ""
+    confidence: high
+    basis: '''Ruth watched it happen'' (5); ''Ruth read the panic'' (11).'
+  "26":
+    pov: Ahdia
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Unnamed ''she'' in the gown, watching herself from the left; Ruth and Kain are seen from outside.'
+  "27":
+    pov: Kain
+    tense: past
+    title: ""
+    confidence: high
+    basis: '''They came off the buildings at him''; line 5 prices the attack from inside Kain.'
+  "28":
+    pov: Ahdia
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Named at line 3: ''Ahdia had been standing in the middle of that ring.'''
+  "29":
+    pov: Ahdia
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Unnamed ''she'' at the opening; Ruth ''had her arm'' (15); addressed as Ahdia at 155.'
+  "30":
+    pov: intercut Ahdia/Ruth/Ryu/Kain
+    tense: past
+    title: ""
+    confidence: high
+    basis: 'Ahdia with Ryu and Bourn (1-123); Ruth and the team (125-195); Ryu with Bourn (197-283); the team with Ahdia arriving (285-321); the roof (323-365); Kain''s broadcast (367-). The v1.2 build sets the last section as the Epilogue.'

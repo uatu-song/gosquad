@@ -112,7 +112,11 @@ def scan(path, names, gap, sites):
     since = 0
     for i, raw in enumerate(read_prose(path).split("\n"), 1):
         line = norm(raw).strip()
-        if not line or line == "---" or line.isupper():
+        if not line:
+            continue                  # a blank line is paragraph spacing, not a break: Go Squad ch12-30
+                                      # put one between every paragraph, and resetting here made zero the
+                                      # only possible answer for those chapters (found 2026-12-18)
+        if line in ("---", "#", "* * *", "***") or line.isupper():
             prev, since = None, 0     # scene break resets the volley
             continue
         spk = resolve(line, names)

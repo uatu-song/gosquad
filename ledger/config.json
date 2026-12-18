@@ -28,8 +28,29 @@
     "flow_skip_chapters": [],
     "flow_labels": [],
     "name_skip_tokens": [],
-    "speaker_extra_names": [],
-    "pronoun_overrides": {},
+    "speaker_extra_names": [
+      "Nightingale",
+      "Gale",
+      "Battlea",
+      "Sable",
+      "Knight",
+      "Girl",
+      "Tank",
+      "Auerbach",
+      "Overseer"
+    ],
+    "pronoun_overrides": {
+      "Nightingale": "fem",
+      "Gale": "fem",
+      "Battlea": "fem",
+      "Girl": "fem",
+      "Gloomy": "fem",
+      "Auerbach": "fem",
+      "Overseer": "fem",
+      "Sable": "masc",
+      "Knight": "masc",
+      "Tank": "masc"
+    },
     "time_anchor_events": [],
     "typography_house_style": {},
     "typography_extra_files": []
