@@ -35,7 +35,7 @@ except ImportError:
     sys.exit("pyyaml required")
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _suite import (ROOT as REPO, P, CFG, data, prose_files, pov_map, pov_of,
+from _suite import (read_prose, ROOT as REPO, P, CFG, data, prose_files, pov_map, pov_of,
                     chapter_id, chapter_num, characters, norm, load_yaml, load_jsonl, rel)
 
 C = dict(red="\033[31m", yel="\033[33m", grn="\033[32m", cyan="\033[36m",
@@ -129,7 +129,7 @@ def chapters():
                 stem=os.path.splitext(os.path.basename(f))[0], rel=rel(f),
                 num=chapter_num(f), short=chapter_id(f),
                 pov=pov_of(f, povs) or "?",
-                lines=io.open(f, encoding="utf-8").read().split("\n")))
+                lines=read_prose(f).split("\n")))
     return _CH
 
 def prose_sites(aliases, limit=None):

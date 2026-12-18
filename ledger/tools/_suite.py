@@ -116,6 +116,28 @@ def in_dialogue(line, pos):
     return False
 
 
+# ── READING PROSE ────────────────────────────────────────────────────────────
+# Every tool reads chapter text through here, so that all of them see the same book.
+# Two things are not prose and were being measured as prose (found 2026-12-18 on Go Squad):
+#   1. whole-line HTML comments (<!-- SOURCE: ... -->) and Markdown heading lines (# Chapter 1).
+#      They are blanked, not removed, so every line number still matches the file.
+#   2. non-breaking spaces (U+00A0). The book sets its ellipses as ".\u00a0.\u00a0." and a
+#      pattern written with plain spaces cannot match that: 190 ellipses read as zero.
+#      They become plain spaces unless the caller asks for the raw form (the typography census).
+_NONPROSE_LINE = re.compile(r"^\s*(?:<!--.*-->|#{1,6}\s.*)\s*$")
+
+
+def clean_prose(text, keep_nbsp=False):
+    lines = ["" if _NONPROSE_LINE.match(ln) else ln for ln in text.split("\n")]
+    out = "\n".join(lines)
+    return out if keep_nbsp else out.replace("\u00a0", " ")
+
+
+def read_prose(path, keep_nbsp=False):
+    with io.open(path, encoding="utf-8") as f:
+        return clean_prose(f.read(), keep_nbsp)
+
+
 def load_yaml(p):
     import yaml
     with io.open(p, encoding="utf-8") as f:

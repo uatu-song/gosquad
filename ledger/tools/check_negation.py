@@ -20,7 +20,7 @@ Validated 2026-09-05 against the Resonance ARC text (89 sites) and v7 (87).
 import os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _suite import CFG, prose_files, chapter_id, in_dialogue
+from _suite import read_prose, CFG, prose_files, chapter_id, in_dialogue
 
 # apostrophes: match curly AND straight (a straight-only pattern returns zero on curly text)
 SHAPES = {
@@ -36,7 +36,7 @@ def main():
     for f in prose_files():
         ch = chapter_id(f)
         if ch in skip: continue
-        for i, line in enumerate(open(f, encoding="utf-8").read().split("\n"), 1):
+        for i, line in enumerate(read_prose(f).split("\n"), 1):
             for name, p in SHAPES.items():
                 for mm in p.finditer(line):
                     if in_dialogue(line, mm.start()): continue
