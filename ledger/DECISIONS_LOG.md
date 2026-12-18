@@ -8,3 +8,39 @@ A sweep or trim claim needs a measured count (`census.py "<pattern>" --since <re
 pre-commit gate blocks an entry that says "sweep"/"eliminated"/"trim executed" with no number.
 
 ---
+
+## 2026-12-18 — Negation restatement banned in Go Squad Book 1 narration (R008b ruled in)
+
+**Joe, verbatim:** "Handle the negation restatements. Just get rid of them"
+
+**Context.** Said after he was shown the 15 narration sites `check_negation.py --census` found in the
+v1.2 sources (five shapes, dialogue exempt), in reply to the question of which Resonance candidate
+rules apply to this book.
+
+**Done.** R008b moved from RULES_CANDIDATES.yaml into RULES.yaml (blocking; codex_version 1 -> 2).
+All 15 sites rewritten. Measured with `check_negation.py`: 15 -> 0. No seal was installed, so no
+break-glass. A rogers cold read graded the first drafts (9 OK, 6 weak); the six were revised.
+
+| site | before | after |
+|---|---|---|
+| 02:38 | It wasn’t a question. Ahdia froze for a moment, then shrugged. | Ahdia froze for a moment, then shrugged. |
+| 10:34 | to try to keep up and not get spotted by the helicopter. | to try to keep up without getting spotted by the helicopter. |
+| 10:53 | their general rule was to record it with their cameras and not intervene. | their general rule was to record it with their cameras and stay out of it. |
+| 11:13 | she could claim she was some crazy woman in the eyes of a judge and not a street vigilante. | she could tell a judge she was some crazy woman. |
+| 14a:67 | she filed that under broken watch and rich guy and not her problem. | she filed that under broken watch and rich guy and somebody else’s problem. |
+| 14a:89 | By fifteen she was dying, not decoratively but actually dying: | By fifteen she was dying, actually dying: |
+| 15:335 | She stood in the doorway a moment, holding the case and not building one. | She stood in the doorway a moment, holding the case. |
+| 18:99 | and then Victor was on the concrete and not using that arm to get up. | and then Victor was on the concrete, getting up with the other arm. |
+| 19:79 | a mother’s gesture and not a physician’s, and did it anyway. | a mother’s gesture, clinically crude, and did it anyway. |
+| 20:91 | Ruth looked at the vial and not at him. | Ruth kept her eyes on the vial. |
+| 20:275 | Ruth watched the line and not the syringe. | Ruth watched the line. |
+| 23:1 | Tess tasting pennies and not saying so, | Tess tasting pennies and keeping it to herself, |
+| 23:171 | Awake was an event and not a condition; the girl had surfaced, | Awake had been an event; the girl had surfaced, |
+| 25:25 | Ruth watched the blood and not the face. | Ruth watched the blood. |
+| 30:405 | He looked at the empty cylinder and not at her. | He looked at the empty cylinder. |
+
+**Not covered, not touched.** The tool's five shapes do not match the comma form ("X, not Y").
+Narration sites of that form exist (for example 14b:61, 16:29, 17:73, 17:105, 25:87, 29:49).
+Shown to Joe; awaiting his word on whether they fall under this ruling.
+
+**Not ruled.** R008 (tics), R008c (thing), R014 (seam) remain candidates.
