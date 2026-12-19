@@ -36,7 +36,7 @@ Leah elbowed him in the ribs.
 
 “I’m sorry,” Victor said, defensive and flustered. “I just got spooked by Tess, and not a little hurt in the feels from her magic trick act.” He mimicked Tess flipping the bird and disappearing, using jazz hands to imitate her teleportation.
 
-Firas finished pouring tea for Ben, who gave him a friendly smile, and went back to the stove to put the teapot down. He didn’t blame Victor. He blamed himself. Victor was right. He should never have gone to the warehouse that night. He should have just gone straight to the dinner date with Ruth and Ahdia. And now both were gone. All because he wanted to save a stranger.
+Firas finished pouring tea for Ben, who gave him a friendly smile, and went back to the stove to put the teapot down. He didn’t blame Victor, he blamed himself. Victor was right. He should never have gone to the warehouse that night. He should have just gone straight to the dinner date with Ruth and Ahdia. And now both were gone. All because he wanted to save a stranger.
 
 “Dr. Jericho,” he said.
 
