@@ -7,7 +7,7 @@ pieces below with their date.
 
 "What are we going to do now that we don't have powers?" Victor says.
 "Speak for yourself," Tess flips him the bird and teleports behind him to steal the biscuit he was about eat.
-"Okay, most of us lost our powers. Some of us gained a middle finger . . . with range."
+"Okay, most of us lost our powers. Some of us gained a compunction . . . with range."
 "We didn't have powers before," Firas says while making tea. "And in my opinion, you never needed them anyway."
 "Easy for you to say," Victor says absentmindedly. "When all you got from that warehouse explosion was lead parting gift and an extended staycation."
 Leah elbows him in the ribs.
@@ -16,3 +16,4 @@ Leah elbows him in the ribs.
 "I'm sorry," Victor, defensive and flustered. "I just got spooked by Tess, and not a little hurt in the feels from her magic trick act," he says mimicking Tess flipping the bird and disappearing, using jazz hands to imitate her teleportation.
 
 Placeholder filled 2026-12-19. Joe picked option 3 of five offered: "I like 3. Add an ellipsis after finger."
+Then, same day: "replace middle finger with compunction"
