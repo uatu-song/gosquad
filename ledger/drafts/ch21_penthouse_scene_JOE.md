@@ -18,3 +18,7 @@ Leah elbows him in the ribs.
 Placeholder filled 2026-12-19. Joe picked option 3 of five offered: "I like 3. Add an ellipsis after finger."
 Then, same day: "replace middle finger with compunction"
 Then: "no "a" article before compunction"
+
+## 2026-12-19, second piece
+
+Firas finishes pouring tea for Ben who gives him a friendly smile and goes back to the stove to put the teapot down. He doesn't blame Victor, he blames himself. He's right. He should have never gone to the warehouse that night. He should have just went straight to the dinner date with Ruth and Ahdia. And now both were gone. All because he wanted to save a stranger.
