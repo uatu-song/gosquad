@@ -181,3 +181,9 @@ ledger/drafts/ch12_gloom_girl_clues_beat.md.
 **Same beat — Joe, verbatim:** "Change Ruth to Nightingale". Applied to the heels line in the draft beat only.
 
 **Same beat — Joe, verbatim:** "Swap the clues that Ben and Ruth share". Now: Nightingale has the singles, Night Knight has the heels.
+
+**Ruling 1, what gave away her father — Joe, verbatim (a "maybe", not final):** "Wait, they worked
+out that she's a stripper but isn't the reveal that they knew she was chief whitford's daughter?"
+then "Maybe the fact that the police chief's daughter being a stripper would actually be well known
+news that broke". Reading: the scandal was public; each teammate guessed the dancing from the clues
+and matched it to the news story. Draft line for Battlea added to the beat, awaiting his mark.

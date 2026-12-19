@@ -11,6 +11,8 @@ DECISIONS_LOG.md (2026-12-19, Ruth journey rulings, ruling 1).
 
 "And the nice bod—" Sable got that far before Battlea's elbow found his ribs. "Eye shadow," he said. "The nice eye shadow."
 
+"And the Police Chief's daughter working a pole was on every channel for a month," Battlea said. "It wasn't hard math."
+
 Nobody had told anybody. Each of them had worked it out alone and kept it.
 
 ## Whose words
@@ -18,4 +20,4 @@ Nobody had told anybody. Each of them had worked it out alone and kept it.
 - Not Joe: "Since when?", Nightingale getting the heels line (Joe: "Change Ruth to Nightingale") (Joe gave the singles line to Ben), and the last two sentences.
 
 ## Open
-- The clues point to dancer; 12:61 is about her father being the Police Chief. Joe has not said what told them about her father.
+- Battlea's news line is not Joe's wording; it carries his idea (the Chief's daughter being a stripper was well-known news). He called it a "maybe".
