@@ -239,3 +239,7 @@ marker." 21:5, 22:69 and 25:55 unchanged. CANON_FACTS entry now canonical.
 
 All seven Ruth-journey items are ruled. Still open from them: the ch12 clues beat is a draft, not
 in the chapter; Ruth's "Lea" at 09:51 was not ruled on.
+
+**"Lea" at 09:51 — Joe, verbatim:** "Lea and Leah are supposed to sound the same." Deliberate: Ruth's
+"Lea" is short for Battlea and is meant to echo her real name. Leave it. Do not flag or "fix" it.
+Knowledge ledger: the 09:51 row that read it as Ruth knowing Leah's real name is removed.
