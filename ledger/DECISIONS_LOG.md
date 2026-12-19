@@ -203,3 +203,10 @@ have survived that blast`. Ruth's "Lea" at 09:51 was not ruled on and is unchang
 **Ruling 3 (card):** the text at 19:209 stands ("Had to split off. I'm clear. Meet at Academy.");
 Ruth's thought at 20:167 ("the four people searching the docks for her body") is to be fixed.
 Replacement wording shown to Joe; not applied until he marks it.
+
+**Ruling 3 REVISED, and ruling 4 — Joe, verbatim:** "She doesn't make herself known to be alive
+until she saves them with CADENS at Kain's compound". This replaces the card pick above ("the text
+stands"). So: no "I'm clear" text at 19:209, no plan to return her near the Academy (19:205), and
+Tess's "Gale sent one text" at 21:13 goes. 20:167 ("searching the docks for her body") stands as
+written. Item 4 ("Meet at Academy" never happens) is resolved by the same ruling. Edits proposed to
+Joe; not applied until he marks them.
