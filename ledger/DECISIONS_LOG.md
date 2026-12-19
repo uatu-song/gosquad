@@ -220,3 +220,7 @@ all" then "yes" to: cut 19:203-209 entirely; trim 21:13.
 | 21:13 | "And Gale . . . Gale sent one text saying she was clear and then went dark. Nothing since the docks. | "And Gale . . . nothing since the docks. |
 
 20:167 unchanged. Knowledge ledger: K-0294/0295/0296 removed (their lines are gone), K-0297 re-lined.
+
+**Ruling 5 — Joe, verbatim:** "I think the line works. She published. A year later, they found it
+and have been tracking her." No prose change. Filed in CANON_FACTS: published three years ago;
+CADENS tracking for two.
