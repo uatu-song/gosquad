@@ -199,3 +199,7 @@ and matched it to the news story. Draft line for Battlea added to the beat, awai
 **Ruling 2 — Joe, verbatim:** "Change it to Gale" (after asking "In what context?" about 08:31).
 Applied in the source: 08:31 `"Ruth, no one could have survived that blast` -> `"Gale, no one could
 have survived that blast`. Ruth's "Lea" at 09:51 was not ruled on and is unchanged.
+
+**Ruling 3 (card):** the text at 19:209 stands ("Had to split off. I'm clear. Meet at Academy.");
+Ruth's thought at 20:167 ("the four people searching the docks for her body") is to be fixed.
+Replacement wording shown to Joe; not applied until he marks it.
