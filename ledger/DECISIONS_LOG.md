@@ -60,3 +60,22 @@ setup in PROMISES.jsonl (payoff: Leah's assault trauma, Book 2).
 
 **Also noted.** Joe recalls writing Leah's cover as Russian. Every version in the repo, back to the
 December 2025 first-edition export, says "Sophie Clement, wealthy French donor". Not changed.
+
+## 2026-12-19 — Book 1 ch21-22 mansion sequence: start over (story direction, not yet in prose)
+
+**Joe, verbatim:** "I don't like it. It feels improvised that they're going to the office."
+
+**Joe, verbatim:** "I hate all this. We need to start over. First, why do they decide to infiltrate
+Kain's mansion?"
+
+**Joe, verbatim (new lead-in scene):** "So they lose their powers, they lost Ruth, so they think. Do
+they think she's dead? She's missing from the tank battle and maybe since her body isn't found, no one
+believes she's dead but they're worried. They seek counsel from Firas, bedridden in Ahdia's penthouse.
+They say things that are down on themselves. Firas motivates and something someone says, "I wish we
+never ended up at the warehouse that night" or something and Firas feels guilty at first and thinks
+why did we even go there? Cut to the Tess pov chapter"
+
+**Status.** Direction only. Joe is working out the sequence and writing it himself. The page as it
+stands: 21:13 Ruth "sent one text saying she was clear and then went dark"; 21:15 Firas is downstairs
+at the Academy; 05:14-27 Firas went to the warehouse because he saw a man forced out of the Natural
+History Museum into a truck and followed it.
