@@ -160,3 +160,8 @@ they learned it. Prose not changed yet.
 **Ruling 1, how they learn it — Joe, verbatim:** "The way I remember it, each of them figured it out
 themselves and kept it to themselves." So: no one tells the team and no scene shows it; each member
 worked out who Gloom Girl is privately and said nothing until ch12. Prose not changed yet.
+
+**Ruling 1, the ch12 beat — Joe, verbatim:** "A few of them can add a couple clues; the unusual
+amount of singles she's always carrying, the heels only strippers ever wear, her nice body--Leah
+elbows Victor before he finishes the sentence." Draft shown to Joe in thread 2026-12-19; not in
+prose until he marks it.
