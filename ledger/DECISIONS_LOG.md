@@ -146,3 +146,13 @@ the pages in full and nothing else. Every quote is machine-checked to sit on the
 The "how" on each row is a reader's summary and every row is `verified: false` until Joe or a second
 reader confirms it. Secret names are the readers' labels, merged where they named the same thing;
 Joe has not ruled on the list. No Book 2+ data was imported.
+
+## 2026-12-19 — Ruth journey rulings (one at a time)
+
+Joe, verbatim: "use the newly created character dossier and do a single character journey analysis
+based on it. Try to find errors or inconsistencies" then "ask me questions and to make rulings to
+resolve these one at a time". Seven items reported from Ruth's dossier and knowledge rows.
+
+**Ruling 1 (card):** the team learns Gloom Girl is the Police Chief's daughter **between ch10 and
+ch12**. Ch4 (04:61, 04:65) and ch9 (09:49) stay as written; ch12 needs a short bridge saying how
+they learned it. Prose not changed yet.
