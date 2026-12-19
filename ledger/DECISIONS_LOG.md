@@ -191,3 +191,5 @@ and matched it to the news story. Draft line for Battlea added to the beat, awai
 **Same beat — Joe, verbatim:** "Not on every channel. Every feed." Applied to Battlea's line; taken as his yes to the news-story link.
 
 **Tess, character note — Joe, verbatim:** "Her life as a stripper makes sense--to throw off the scent that she's a street vigilante." Not on the page yet.
+
+**Same beat, Joe's two new lines (Leah's reassurance, Tess's explanation):** kept verbatim in ledger/drafts/ch12_gloom_girl_clues_beat.md under "Joe's lines as typed". Fitted into the draft with codename tags and past tense.
