@@ -156,3 +156,7 @@ resolve these one at a time". Seven items reported from Ruth's dossier and knowl
 **Ruling 1 (card):** the team learns Gloom Girl is the Police Chief's daughter **between ch10 and
 ch12**. Ch4 (04:61, 04:65) and ch9 (09:49) stay as written; ch12 needs a short bridge saying how
 they learned it. Prose not changed yet.
+
+**Ruling 1, how they learn it — Joe, verbatim:** "The way I remember it, each of them figured it out
+themselves and kept it to themselves." So: no one tells the team and no scene shows it; each member
+worked out who Gloom Girl is privately and said nothing until ch12. Prose not changed yet.
