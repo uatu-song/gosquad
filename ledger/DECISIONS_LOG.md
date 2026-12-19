@@ -168,3 +168,6 @@ prose until he marks it.
 
 **Same beat, addition — Joe, verbatim:** "He should then correct himself to say her eye shadow."
 (Victor, after Leah's elbow.) Still open: what told the team about her father.
+
+**Same beat, correction — Joe, verbatim:** "Not her eyeshadow. \"your nice eye shadow.\"" Victor is
+speaking to Tess directly.
