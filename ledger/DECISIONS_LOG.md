@@ -84,3 +84,8 @@ History Museum into a truck and followed it.
 working. He's making magrehbi tea for himself and the team who ask what it is and he says it's
 something his parents used to make when he was sick as a kid before they... doesn't finish the
 sentence."
+
+**Joe, verbatim (same scene, same day):** "He's in the penthouse, no Ahdia, no Ruth, but he's no
+worried, he says Ruth is the toughest one among all of them, including himself. He'll only believe
+she's dead when he can ID her body. Until then, she's going to turn up, probably just to tell him to
+go back to bed."
