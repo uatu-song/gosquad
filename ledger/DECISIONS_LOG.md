@@ -89,3 +89,21 @@ sentence."
 worried, he says Ruth is the toughest one among all of them, including himself. He'll only believe
 she's dead when he can ID her body. Until then, she's going to turn up, probably just to tell him to
 go back to bed."
+
+## 2026-12-19 — Book 1 ch21: the drone outside Tess's window is cut; FAERIS leaning invisible
+
+**Joe, verbatim:** "As always? That's so dumb. She just notices a drone always near her and just shrugs
+it off?"
+
+**Joe, verbatim:** "Take it out. Change it to bird. the FAERIS disguises itself. But honestly, it's
+probably better that the FAERIS is invisible."
+
+**Done.** One sentence removed from 21:7: "Outside the window a drone hung at roof height with its
+lights off, as always, and it stayed there a while after she had stopped moving." No bird was written
+in, following his second thought (invisible). No seal installed.
+
+**Not changed, shown to Joe.** Lines that still have the team seeing or naming the drones before
+they are told: 21:7 "FAERIS drones doing the actual teleporting" (Tess's video); 23:31-35 "Drones,"
+/ "I thought those were just surveillance."
+
+**Status of "invisible".** A lean ("probably better"), not yet a ruling. Not filed as a rule.
