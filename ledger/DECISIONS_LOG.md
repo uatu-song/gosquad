@@ -195,3 +195,7 @@ and matched it to the news story. Draft line for Battlea added to the beat, awai
 **Same beat, Joe's two new lines (Leah's reassurance, Tess's explanation):** kept verbatim in ledger/drafts/ch12_gloom_girl_clues_beat.md under "Joe's lines as typed". Fitted into the draft with codename tags and past tense.
 
 **Tess, why the cover works — Joe, verbatim:** "This works because anything else she did for work would arouse suspicion about what she actually did at night. We can add more backstory for it in future stories." Backstory deferred to later books; file a PROMISES entry when the ch12 beat lands in prose.
+
+**Ruling 2 — Joe, verbatim:** "Change it to Gale" (after asking "In what context?" about 08:31).
+Applied in the source: 08:31 `"Ruth, no one could have survived that blast` -> `"Gale, no one could
+have survived that blast`. Ruth's "Lea" at 09:51 was not ruled on and is unchanged.
