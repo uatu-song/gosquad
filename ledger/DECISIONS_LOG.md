@@ -126,3 +126,10 @@ in ch23).
 | 23:31-37 | "Drones," she said. / "FAERIS." The question reached Tess's face and stopped. "Yes." / "I thought those were just surveillance." / "They were that too." | "Drones," she said. "What drones?" / "You never saw them. You weren't meant to." |
 
 Still open: whether Ruth's transport briefing counts as CADENS revealing itself.
+
+## 2026-12-19 — v1.2 builds set for deprecation
+
+**Joe, verbatim:** "just designate the existing current ones as set for deprecation."
+
+Said in reply to "The epub, PDF and Markdown builds still have the old text. Say when you want them
+rebuilt." Done: notice added to 6_manuscript/book_1/README.md. No file rebuilt, moved or deleted.
