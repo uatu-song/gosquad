@@ -11,7 +11,7 @@ DECISIONS_LOG.md (2026-12-19, Ruth journey rulings, ruling 1).
 
 "And the nice bod—" Sable got that far before Battlea's elbow found his ribs. "Eye shadow," he said. "The nice eye shadow."
 
-"And the Police Chief's daughter working a pole was on every channel for a month," Battlea said. "It wasn't hard math."
+"And the Police Chief's daughter working a pole was on every feed for a month," Battlea said. "It wasn't hard math."
 
 Nobody had told anybody. Each of them had worked it out alone and kept it.
 

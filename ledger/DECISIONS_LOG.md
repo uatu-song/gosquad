@@ -187,3 +187,5 @@ out that she's a stripper but isn't the reveal that they knew she was chief whit
 then "Maybe the fact that the police chief's daughter being a stripper would actually be well known
 news that broke". Reading: the scandal was public; each teammate guessed the dancing from the clues
 and matched it to the news story. Draft line for Battlea added to the beat, awaiting his mark.
+
+**Same beat — Joe, verbatim:** "Not on every channel. Every feed." Applied to Battlea's line; taken as his yes to the news-story link.
