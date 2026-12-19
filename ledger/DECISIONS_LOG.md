@@ -79,3 +79,8 @@ why did we even go there? Cut to the Tess pov chapter"
 stands: 21:13 Ruth "sent one text saying she was clear and then went dark"; 21:15 Firas is downstairs
 at the Academy; 05:14-27 Firas went to the warehouse because he saw a man forced out of the Natural
 History Museum into a truck and followed it.
+
+**Joe, verbatim (correction, same day):** "Correction, Firas isn't bedridden. The CR therapy is slowly
+working. He's making magrehbi tea for himself and the team who ask what it is and he says it's
+something his parents used to make when he was sick as a kid before they... doesn't finish the
+sentence."
