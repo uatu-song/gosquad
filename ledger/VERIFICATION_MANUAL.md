@@ -80,6 +80,11 @@ later. Quote the closing lines of the span you're describing.
 hung on a real diff and failed its own test (the orphan it was built for shared one word plus a
 negation with the cut). Use the codex and mechanic greps instead.
 
+**What the tools read (2026-12-18).** Every tool reads chapters through `_suite.read_prose`: whole-line
+HTML comments and `# heading` lines are blanked (line numbers unchanged), and non-breaking spaces
+become plain spaces. Go Squad sets its ellipses with non-breaking spaces; before this, 190 of them
+read as zero. `check_typography.py` keeps the raw form and counts it as its own row.
+
 **Zero reads as clean — so distrust zero.** Before trusting a tool's zero, prove it can fire:
 run it on a known site. `speaker_volley.py` was regression-tested on the exact defect it was
 built for before its whole-book output was trusted. Do the same after changing any pattern.

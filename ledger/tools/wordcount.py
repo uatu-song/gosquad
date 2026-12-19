@@ -16,7 +16,7 @@ Usage: wordcount.py [--files]
 import os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _suite import CFG, prose_files, chapter_id, rel
+from _suite import read_prose, CFG, prose_files, chapter_id, rel
 
 PUNCT_ONLY = re.compile(r"^[.…—–,;:!?\"'“”‘’*_-]+$")
 
@@ -30,7 +30,7 @@ def main():
     total = 0
     print(f"WORDCOUNT — {CFG['book']} — {len(fs)} files")
     for f in fs:
-        n = count_words(open(f, encoding="utf-8").read())
+        n = count_words(read_prose(f))
         total += n
         print(f"  {chapter_id(f):8} {n:7,}" + (f"   {rel(f)}" if "--files" in sys.argv else ""))
     print(f"  {'TOTAL':8} {total:7,}")

@@ -14,7 +14,7 @@ Usage: check_thing.py [--census] [--sites]   (--sites: every narration 'thing', 
 import os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _suite import CFG, prose_files, chapter_id
+from _suite import read_prose, CFG, prose_files, chapter_id
 
 BLOCK = re.compile(r"\bof (?:a|the) thing (?:that|gone|which|already|being)\b|\ba (?:\w+ )?thing (?:she|he|they|you|it) (?:knows?|knew|carried|carries|decided|meant|means|could|can|had)\b|\bthe wrongest thing\b|\ba stronger thing\b")
 strip = lambda t: re.sub(r'“[^”]*”|"[^"\n]*"|\*things?\*', "", t)
@@ -25,7 +25,7 @@ def main():
     for f in prose_files():
         ch = chapter_id(f)
         if ch in skip: continue
-        for i, raw in enumerate(open(f, encoding="utf-8").read().split("\n"), 1):
+        for i, raw in enumerate(read_prose(f).split("\n"), 1):
             t = strip(raw)
             for m in re.finditer(r"\bthings?\b", t, re.I):
                 total += 1
