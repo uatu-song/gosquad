@@ -232,3 +232,10 @@ the Tank take her by the throat instead of the arm at 18:163, as the source of t
 **Ruling 7 — Joe, verbatim:** "no more than two days" (docks to downtown). Upper limit set. Which
 of one or two days, and what to do with "Two nights back" at 21:147, still to be settled; filed as
 wobbling in CANON_FACTS.
+
+**Ruling 7 settled (card):** one day from docks to downtown. Applied: 21:147 "Two nights back Ben
+had laid it out on a table with a marker." -> "That morning Ben had laid it out on a table with a
+marker." 21:5, 22:69 and 25:55 unchanged. CANON_FACTS entry now canonical.
+
+All seven Ruth-journey items are ruled. Still open from them: the ch12 clues beat is a draft, not
+in the chapter; Ruth's "Lea" at 09:51 was not ruled on.
