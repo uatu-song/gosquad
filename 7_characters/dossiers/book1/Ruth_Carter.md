@@ -130,7 +130,7 @@ Every fact cites `chapter:line` in the v1.2 source files (`first_edition_clean/`
 | 18 | POV. Leads the docks op into Kain's trap. The EMP kills the team's powers but not her. Draws the Tank off alone. | 18:63-167 |
 | 19 | POV. Ahdia saves her. She works out the truth, refuses to leave her, meets Bourn and takes the deal on her own terms. "Had to split off. I'm clear." | 19:59-75, 19:199-209 |
 | 20 | POV, then Ahdia's. Builds the CR-7 Temporal Variant and doses Ahdia: "worth saving. Not because you're useful." | 20:35-119, 20:211-293 |
-| 21-22 | Dark to the team ("Gale went dark"). Then calls Tess, "No better place than here," and arrives by invisible aircraft: "Need a ride?" | 21:13; 22:183-193 |
+| 21-22 | Dark to the team since one text. Then calls Tess, "No better place than here," and arrives by invisible aircraft: "Need a ride?" | 21:13; 22:183-193 |
 | 23 | POV. Tells the team their powers were never theirs and keeps the name back. Interrogates Jericho. Follows the team into the fight against orders. | 23:13-155, 23:235 |
 | 24-25 | Bruised throat. Says Ahdia's name first. The team turns on her for lying, and then turns to her for the plan anyway. | 24:169; 25:41-93 |
 | 26-29 | Coordinates the street fight. "You're feeding him!" Heads the human chain and never lets go of Ahdia's arm. | 26:29; 27:31-37; 29:145, 29:187 |
