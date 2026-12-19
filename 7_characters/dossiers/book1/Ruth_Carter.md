@@ -11,7 +11,7 @@ Every fact cites `chapter:line` in the v1.2 source files (`first_edition_clean/`
 | | | Source |
 |---|---|---|
 | Real name | Ruth Carter | 12:79 "I'm Ruth Carter. I'm a doctor" |
-| Codename | Nightingale. The team shortens it to "Gale" (Battlea, Gloom Girl, Tess) | 04:61; 08:25; 09:21; 21:13 |
+| Codename | Nightingale. The team shortens it to "Gale" (Leah as Battlea, and Tess as Gloom Girl) | 04:61; 08:25; 09:21; 21:13 |
 | Pronouns | she/her | throughout, e.g. 03:49 |
 | Job | ER doctor. Johns Hopkins medical degree, "top of her class" (per Kain's file) | 03:13; 17:93-95; 19:127 |
 | Research | CR-7 cellular regeneration therapy, three years of work, dismissed at a conference as "improvisation" | 03:60-62 |
