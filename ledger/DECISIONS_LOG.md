@@ -189,3 +189,5 @@ news that broke". Reading: the scandal was public; each teammate guessed the dan
 and matched it to the news story. Draft line for Battlea added to the beat, awaiting his mark.
 
 **Same beat — Joe, verbatim:** "Not on every channel. Every feed." Applied to Battlea's line; taken as his yes to the news-story link.
+
+**Tess, character note — Joe, verbatim:** "Her life as a stripper makes sense--to throw off the scent that she's a street vigilante." Not on the page yet.
