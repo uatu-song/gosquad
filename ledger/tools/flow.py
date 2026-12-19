@@ -33,7 +33,7 @@ Until labels exist the instrument is UNVALIDATED for this book: rank, then read.
 import glob, os, re, statistics as st, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _suite import ROOT, CFG, prose_files, chapter_id, characters
+from _suite import read_prose, ROOT, CFG, prose_files, chapter_id, characters
 OUT = os.path.join(ROOT, "ledger", "FLOW_REPORT.md")
 WIN = 300
 PRON_SHE = {"she","her","hers","herself"}
@@ -92,7 +92,7 @@ def analyze():
         ch = chapter_id(f)
         if ch in skip_ch:  # e.g. a script/transcript chapter with no narration
             continue
-        lines = open(f, encoding="utf-8").read().split("\n")
+        lines = read_prose(f).split("\n")
         body_lines = lines[hdr:] if len(lines) > hdr else lines
         # token stream with line numbers
         toks = []  # (word, is_dialogue, lineno)
@@ -173,7 +173,7 @@ def label_sites(windows):
     for side, desc, ch, needle in LABELS:
         if ch not in files:
             out.append((side, desc, ch, None, None)); continue
-        lines = open(files[ch], encoding="utf-8").read().split("\n")
+        lines = read_prose(files[ch]).split("\n")
         ln = next((i + 1 for i, l in enumerate(lines) if needle in l), None)
         win = next((w for w in windows if w["ch"] == ch and w["start_line"] <= (ln or -1) <= w["end_line"]), None)
         out.append((side, desc, ch, ln, win))

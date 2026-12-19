@@ -34,7 +34,7 @@ so a census tells you at once whether prose changed or a converter ran.
 import os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _suite import ROOT, CFG, P, prose_files, chapter_id
+from _suite import clean_prose, ROOT, CFG, P, prose_files, chapter_id
 
 FORMS = [  # (key, label, pattern) — every form counted in the census
     ("dq_straight", 'straight double quote (")', re.compile(r'"')),
@@ -46,6 +46,8 @@ FORMS = [  # (key, label, pattern) — every form counted in the census
     ("ell_char",    "ellipsis character (…)", re.compile(r"…")),
     ("ell_three",   "three-dot ellipsis (...)", re.compile(r"(?<!\.)\.\.\.(?!\.)")),
     ("ell_spaced",  "spaced ellipsis (. . .)", re.compile(r"\. \. \.")),
+    ("ell_nbsp",    "spaced ellipsis, non-breaking spaces (.\u00a0.\u00a0.)", re.compile(r"\.\u00a0\.\u00a0\.")),
+    ("ell_mixed",   "spaced ellipsis, mixed plain/non-breaking", re.compile(r"\. \.\u00a0\.|\.\u00a0\. \.")),
     ("bold",        "double-asterisk (**x**)", re.compile(r"\*\*")),
     ("underscore",  "underscore italics (_x_)", re.compile(r"(?<![A-Za-z0-9])_[^_\n]+_(?![A-Za-z0-9])")),
     ("dash_quote",  "mis-faced interruption quote (—“ with no close before it)",
@@ -79,7 +81,7 @@ def files():
 
 def read_rendered(f):
     if not f.endswith((".yaml", ".yml")):
-        return open(f, encoding="utf-8").read()
+        return clean_prose(open(f, encoding="utf-8").read(), keep_nbsp=True)
     # in YAML a straight quote is usually syntax; inspect only the string VALUES
     import yaml
     vals = []
