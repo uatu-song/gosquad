@@ -257,3 +257,15 @@ untagged. PROMISES: tess-stripper-cover-backstory filed open.
 "That's not fair..." line after Gloom Girl's speech in ch12. Filed as R017 in RULES.yaml (warning;
 codex_version 3). Applied at that seam: `"That's not fair. I don't know a thing about any of you."`
 -> `"That's not fair," she said. "I don't know a thing about any of you."` No other line changed.
+
+## 2026-12-19 — Codification: themes, plot threads, props (Book 1)
+
+**Joe, verbatim:** "Okay, let's continue codification of the book. Themes, plot threads, props/items".
+
+Built: `ledger/ITEMS.jsonl` (113 props, 319 rows), `ledger/THREADS.jsonl` (59 threads, 588 rows),
+`ledger/THEMES.jsonl` (13 candidate themes, 149 rows), `ledger/tools/track.py`. Same method as the
+knowledge ledger: three independent readers by chapter range (1-11, 12-19, 20-30), pages only,
+every quote machine-checked on its line. Notes are readers' summaries; all rows `verified: false`.
+Labels were seeded with a starter list and merged where readers named the same thing. Joe has not
+ruled on any label. Themes are candidates; none registered as motifs. PROMISES.jsonl not filled
+from the threads: only Joe decides which open threads are promises, red herrings or unimportant.
