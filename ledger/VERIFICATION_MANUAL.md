@@ -74,6 +74,7 @@ later. Quote the closing lines of the span you're describing.
 | `wordcount.py` | one consistent count, per chapter | a vendor's or contest's count |
 | `seal.py` | the sealed files haven't changed without an authorized break-glass | anything about content |
 | `check_facts.py` / `check_promises.py` | ledgers are valid JSONL; what's wobbling / open | that the ledgers are complete |
+| `knows.py` (`who NAME --at 1:21`, `secret NAME`, `at 1:21`, `check`) | what `ledger/KNOWLEDGE.jsonl` has on file about who knows which secret by a given chapter and line; `check` proves every page quote is still on its line | that a character is ignorant (no row is not proof), or that a row's reading of the line is right until `verified` is true |
 | `split_epub.py` | an EPUB split into chapter files (only if no source files exist) | — |
 
 **Not carried, on purpose:** Resonance's `check_orphans.py` (the "deletion guard") is broken — it

@@ -133,3 +133,16 @@ Still open: whether Ruth's transport briefing counts as CADENS revealing itself.
 
 Said in reply to "The epub, PDF and Markdown builds still have the old text. Say when you want them
 rebuilt." Done: notice added to 6_manuscript/book_1/README.md. No file rebuilt, moved or deleted.
+
+## 2026-12-19 — "Who knows what, when" device, Book 1 only
+
+**Joe, verbatim:** "do we have a \"what a character knows, and when\" device?" then "Need one for all
+books, need one for the entire series." then "just do book 1. We don't know for sure how the rest of
+the series will play out."
+
+Built: `ledger/KNOWLEDGE.jsonl` (107 secrets, 487 events, Book 1 only) and `ledger/tools/knows.py`.
+Rows were logged by three independent readers, one per chapter range (1-11, 12-19, 20-30), reading
+the pages in full and nothing else. Every quote is machine-checked to sit on the line it is filed at.
+The "how" on each row is a reader's summary and every row is `verified: false` until Joe or a second
+reader confirms it. Secret names are the readers' labels, merged where they named the same thing;
+Joe has not ruled on the list. No Book 2+ data was imported.

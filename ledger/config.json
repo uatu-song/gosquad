@@ -68,5 +68,13 @@
     4
   ],
   "flag_threshold_per_file": 3,
-  "flag_threshold_per_10k_words": 4
+  "flag_threshold_per_10k_words": 4,
+  "knowledge": {
+    "_readme": "Where knows.py finds each book's prose for checking page quotes. Book 1 only (Joe, 2026-12-19: 'just do book 1. We don't know for sure how the rest of the series will play out.').",
+    "books": {
+      "1": {
+        "globs": "@suite"
+      }
+    }
+  }
 }
