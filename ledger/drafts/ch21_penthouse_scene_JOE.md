@@ -1,0 +1,18 @@
+# Chapter 21 lead-in: the penthouse scene (Joe's draft, verbatim)
+
+Joe's own words, saved as he sends them. Not in the manuscript yet. Do not edit this text; add new
+pieces below with their date.
+
+## 2026-12-19, first piece
+
+"What are we going to do now that we don't have powers?" Victor says.
+"Speak for yourself," Tess flips him the bird and teleports behind him to steal the biscuit he was about eat.
+"Okay, most of us lost our powers. Some of us gained [something funny about having an attitude]"
+"We didn't have powers before," Firas says while making tea. "And in my opinion, you never needed them anyway."
+"Easy for you to say," Victor says absentmindedly. "When all you got from that warehouse explosion was lead parting gift and an extended staycation."
+Leah elbows him in the ribs.
+"Ow! Oh . . . I mean--uh . . . "
+"The hell's wrong with you?"
+"I'm sorry," Victor, defensive and flustered. "I just got spooked by Tess, and not a little hurt in the feels from her magic trick act," he says mimicking Tess flipping the bird and disappearing, using jazz hands to imitate her teleportation.
+
+Open placeholder: [something funny about having an attitude]
