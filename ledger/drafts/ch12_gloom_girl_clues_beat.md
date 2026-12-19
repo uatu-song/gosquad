@@ -7,7 +7,7 @@ DECISIONS_LOG.md (2026-12-19, Ruth journey rulings, ruling 1).
 
 "The singles," Night Knight said. "Nobody carries that many singles."
 
-"The heels," Ruth said. "Only strippers ever wear those."
+"The heels," Nightingale said. "Only strippers ever wear those."
 
 "And the nice bod—" Sable got that far before Battlea's elbow found his ribs. "Eye shadow," he said. "The nice eye shadow."
 
@@ -15,7 +15,7 @@ Nobody had told anybody. Each of them had worked it out alone and kept it.
 
 ## Whose words
 - Joe: the three clues, the elbow, and the whole Sable line as final ("And the nice bod—" ... "The nice eye shadow.").
-- Not Joe: "Since when?", Ruth getting the heels line (Joe gave the singles line to Ben), and the last two sentences.
+- Not Joe: "Since when?", Nightingale getting the heels line (Joe: "Change Ruth to Nightingale") (Joe gave the singles line to Ben), and the last two sentences.
 
 ## Open
 - The clues point to dancer; 12:61 is about her father being the Police Chief. Joe has not said what told them about her father.

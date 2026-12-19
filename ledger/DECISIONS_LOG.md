@@ -177,3 +177,5 @@ Battlea's elbow found his ribs. \"Eye shadow,\" he said. \"The nice eye shadow.\
 ledger/drafts/ch12_gloom_girl_clues_beat.md.
 
 **Same beat — Joe, verbatim:** "Give the clue line from Battlea to Ben". The singles line is now Night Knight's.
+
+**Same beat — Joe, verbatim:** "Change Ruth to Nightingale". Applied to the heels line in the draft beat only.
