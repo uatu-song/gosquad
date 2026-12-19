@@ -107,3 +107,13 @@ they are told: 21:7 "FAERIS drones doing the actual teleporting" (Tess's video);
 / "I thought those were just surveillance."
 
 **Status of "invisible".** A lean ("probably better"), not yet a ruling. Not filed as a rule.
+
+## 2026-12-19 — The team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu
+
+**Joe, verbatim:** "There's no way she should know about the FAERIS drones until after CADENS reveals
+themselves to them, and after they meet Ryu."
+
+**Scope.** "She" is Tess; said about 21:7 (her video names "FAERIS drones") and 23:31-35 ("I thought
+those were just surveillance"). Fix wording proposed to Joe, not applied. Open: whether Ruth's
+transport briefing in ch23 counts as CADENS revealing itself (the team does not meet Ryu on the page
+in ch23).
