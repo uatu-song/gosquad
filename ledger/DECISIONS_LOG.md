@@ -250,3 +250,10 @@ after 12:61 the next line on the page is Gloom Girl's "I . . . I don't know," wh
 question about her father and would have been cut off from it. Joe told of the placement. Open: the
 beat ends on Gloom Girl's speech and the next existing line ("That's not fair...") is also hers,
 untagged. PROMISES: tess-stripper-cover-backstory filed open.
+
+## 2026-12-19 — Rule: tag the speaker when in doubt
+
+**Joe, verbatim:** "err on the side of tagging IDs, make that a rule". Said in reply to the untagged
+"That's not fair..." line after Gloom Girl's speech in ch12. Filed as R017 in RULES.yaml (warning;
+codex_version 3). Applied at that seam: `"That's not fair. I don't know a thing about any of you."`
+-> `"That's not fair," she said. "I don't know a thing about any of you."` No other line changed.
