@@ -165,3 +165,6 @@ worked out who Gloom Girl is privately and said nothing until ch12. Prose not ch
 amount of singles she's always carrying, the heels only strippers ever wear, her nice body--Leah
 elbows Victor before he finishes the sentence." Draft shown to Joe in thread 2026-12-19; not in
 prose until he marks it.
+
+**Same beat, addition — Joe, verbatim:** "He should then correct himself to say her eye shadow."
+(Victor, after Leah's elbow.) Still open: what told the team about her father.
