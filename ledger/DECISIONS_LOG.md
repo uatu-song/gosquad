@@ -117,3 +117,12 @@ themselves to them, and after they meet Ryu."
 those were just surveillance"). Fix wording proposed to Joe, not applied. Open: whether Ruth's
 transport briefing in ch23 counts as CADENS revealing itself (the team does not meet Ryu on the page
 in ch23).
+
+**Applied 2026-12-19. Joe, verbatim, on the two proposed fixes:** "Yeah make those changes"
+
+| site | before | after |
+|---|---|---|
+| 21:7 | "See? Mine still works. Knight thinks it's because mine was always tech-based—FAERIS drones doing the actual teleporting. Which means maybe all of it was tech. Maybe we were never actually super." | "See? Mine still works. Nobody can tell me why. Knight says if powers can switch off like a light, somebody else had the switch. Maybe we were never actually super." |
+| 23:31-37 | "Drones," she said. / "FAERIS." The question reached Tess's face and stopped. "Yes." / "I thought those were just surveillance." / "They were that too." | "Drones," she said. "What drones?" / "You never saw them. You weren't meant to." |
+
+Still open: whether Ruth's transport briefing counts as CADENS revealing itself.
