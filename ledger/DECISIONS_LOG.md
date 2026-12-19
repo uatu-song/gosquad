@@ -224,3 +224,7 @@ all" then "yes" to: cut 19:203-209 entirely; trim 21:13.
 **Ruling 5 — Joe, verbatim:** "I think the line works. She published. A year later, they found it
 and have been tracking her." No prose change. Filed in CANON_FACTS: published three years ago;
 CADENS tracking for two.
+
+**Ruling 6 — Joe, verbatim:** "Tank never gets ahold of ruth?" then "yeah just do that" (to: have
+the Tank take her by the throat instead of the arm at 18:163, as the source of the bruise at 24:165,
+24:171, 25:21). Applied: 18:163 "His hand closed on her arm" -> "His hand closed on her throat".
