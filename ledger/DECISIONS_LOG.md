@@ -243,3 +243,10 @@ in the chapter; Ruth's "Lea" at 09:51 was not ruled on.
 **"Lea" at 09:51 — Joe, verbatim:** "Lea and Leah are supposed to sound the same." Deliberate: Ruth's
 "Lea" is short for Battlea and is meant to echo her real name. Leave it. Do not flag or "fix" it.
 Knowledge ledger: the 09:51 row that read it as Ruth knowing Leah's real name is removed.
+
+**ch12 clues beat placed — Joe, verbatim:** "in". Inserted into the ch12 source as eight paragraphs
+directly after `"Gloomy," Ruth said. "We know."` (was 12:53), NOT after 12:61 as first proposed:
+after 12:61 the next line on the page is Gloom Girl's "I . . . I don't know," which answers Ruth's
+question about her father and would have been cut off from it. Joe told of the placement. Open: the
+beat ends on Gloom Girl's speech and the next existing line ("That's not fair...") is also hers,
+untagged. PROMISES: tess-stripper-cover-backstory filed open.
