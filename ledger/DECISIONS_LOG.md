@@ -228,3 +228,7 @@ CADENS tracking for two.
 **Ruling 6 — Joe, verbatim:** "Tank never gets ahold of ruth?" then "yeah just do that" (to: have
 the Tank take her by the throat instead of the arm at 18:163, as the source of the bruise at 24:165,
 24:171, 25:21). Applied: 18:163 "His hand closed on her arm" -> "His hand closed on her throat".
+
+**Ruling 7 — Joe, verbatim:** "no more than two days" (docks to downtown). Upper limit set. Which
+of one or two days, and what to do with "Two nights back" at 21:147, still to be settled; filed as
+wobbling in CANON_FACTS.
