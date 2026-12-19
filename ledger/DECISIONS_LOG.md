@@ -44,3 +44,19 @@ Narration sites of that form exist (for example 14b:61, 16:29, 17:73, 17:105, 25
 Shown to Joe; awaiting his word on whether they fall under this ruling.
 
 **Not ruled.** R008 (tics), R008c (thing), R014 (seam) remain candidates.
+
+## 2026-12-19 — Book 1 ch21: blackout between Kain and Leah (story direction, not yet in prose)
+
+**Joe, verbatim:** "Let's actually take it from somewhere else, prior. We should add, before Kain is
+detained, him trying to sexually assault Leah while she's still under cover as the french donor."
+
+**Joe, verbatim (next message):** "Okay, he asks for the room with Leah, pushes a button that jams any
+signals, they're in the dark for a while. We don't see what happens for up to 20 minutes between them.
+This can open the connection to Leah's assault trauma in book e2"
+
+**Scope.** Chapter 21, Kain's office, after "Give us the room" and before Leah takes him down.
+Joe is writing the passage himself. Nothing is applied to the manuscript yet. When it lands, file the
+setup in PROMISES.jsonl (payoff: Leah's assault trauma, Book 2).
+
+**Also noted.** Joe recalls writing Leah's cover as Russian. Every version in the repo, back to the
+December 2025 first-edition export, says "Sophie Clement, wealthy French donor". Not changed.
