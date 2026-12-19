@@ -26,3 +26,8 @@ Firas finishes pouring tea for Ben who gives him a friendly smile and goes back 
 ## 2026-12-19, third piece
 
 "Dr. Jericho," he says.
+
+## 2026-12-19, fourth piece ("Add after the jazz hands.")
+
+"And why hasn't Gloom Girl also lost her fantastic ability?"
+"Who knows?" Ben said as Tess shrugs and takes a bite of the cracker she stole from Victor.

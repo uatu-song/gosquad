@@ -36,6 +36,10 @@ Leah elbowed him in the ribs.
 
 “I’m sorry,” Victor said, defensive and flustered. “I just got spooked by Tess, and not a little hurt in the feels from her magic trick act.” He mimicked Tess flipping the bird and disappearing, using jazz hands to imitate her teleportation.
 
+“And why hasn’t Gloom Girl also lost her fantastic ability?”
+
+“Who knows?” Ben said as Tess shrugged and took a bite of the cracker she stole from Victor.
+
 Firas finished pouring tea for Ben, who gave him a friendly smile, and went back to the stove to put the teapot down. He didn’t blame Victor, he blamed himself. Victor was right. He should never have gone to the warehouse that night. He should have just gone straight to the dinner date with Ruth and Ahdia. And now both were gone. All because he wanted to save a stranger.
 
 “Dr. Jericho,” he said.
@@ -51,3 +55,4 @@ Firas finished pouring tea for Ben, who gave him a friendly smile, and went back
 5. Tense moved from present to past to match the book.
 6. Small fixes: "about eat" to "about to eat"; "lead parting gift" to "a lead parting gift"; "should have never gone" to "should never have gone"; "should have just went" to "should have just gone"; "He's right" to "Victor was right" so "he" is clear.
 7. "The hell's wrong with you?" is left without a speaker, as Joe wrote it.
+8. Added 2026-12-19 after the jazz hands, Joe's words; "shrugs and takes" moved to past tense.
