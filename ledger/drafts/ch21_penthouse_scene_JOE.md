@@ -22,3 +22,7 @@ Then: "no "a" article before compunction"
 ## 2026-12-19, second piece
 
 Firas finishes pouring tea for Ben who gives him a friendly smile and goes back to the stove to put the teapot down. He doesn't blame Victor, he blames himself. He's right. He should have never gone to the warehouse that night. He should have just went straight to the dinner date with Ruth and Ahdia. And now both were gone. All because he wanted to save a stranger.
+
+## 2026-12-19, third piece
+
+"Dr. Jericho," he says.
