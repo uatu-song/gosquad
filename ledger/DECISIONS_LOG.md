@@ -171,3 +171,7 @@ prose until he marks it.
 
 **Same beat, correction — Joe, verbatim:** "Not her eyeshadow. \"your nice eye shadow.\"" Victor is
 speaking to Tess directly.
+
+**Same beat, final Sable line — Joe, verbatim:** "\"And the nice bod—\" Sable got that far before
+Battlea's elbow found his ribs. \"Eye shadow,\" he said. \"The nice eye shadow.\"" Draft kept in
+ledger/drafts/ch12_gloom_girl_clues_beat.md.
