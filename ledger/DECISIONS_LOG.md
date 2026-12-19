@@ -210,3 +210,13 @@ stands"). So: no "I'm clear" text at 19:209, no plan to return her near the Acad
 Tess's "Gale sent one text" at 21:13 goes. 20:167 ("searching the docks for her body") stands as
 written. Item 4 ("Meet at Academy" never happens) is resolved by the same ruling. Edits proposed to
 Joe; not applied until he marks them.
+
+**Rulings 3+4 applied — Joe, verbatim:** "Why does Ruth need to do anything or mention the team at
+all" then "yes" to: cut 19:203-209 entirely; trim 21:13.
+
+| Where | Before | After |
+|---|---|---|
+| 19:203-209 | "One more thing," Ruth said. ... "I tell my team I got separated during the fight. I tell them I'm clear. They can't know about this. Not yet." / "Agreed. We'll translocate you back near the Academy. Make it look like you escaped on your own." / Her phone had survived the night. Her goggles had not. She typed it with her thumb. / "Had to split off. I'm clear. Meet at Academy." | (cut; 19:201 "Deal. Dr. Ryu will give you the tour. Then we'll discuss terms." now runs straight into "Then she looked once more through the glass...") |
+| 21:13 | "And Gale . . . Gale sent one text saying she was clear and then went dark. Nothing since the docks. | "And Gale . . . nothing since the docks. |
+
+20:167 unchanged. Knowledge ledger: K-0294/0295/0296 removed (their lines are gone), K-0297 re-lined.
