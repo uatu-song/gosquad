@@ -179,3 +179,5 @@ ledger/drafts/ch12_gloom_girl_clues_beat.md.
 **Same beat — Joe, verbatim:** "Give the clue line from Battlea to Ben". The singles line is now Night Knight's.
 
 **Same beat — Joe, verbatim:** "Change Ruth to Nightingale". Applied to the heels line in the draft beat only.
+
+**Same beat — Joe, verbatim:** "Swap the clues that Ben and Ruth share". Now: Nightingale has the singles, Night Knight has the heels.

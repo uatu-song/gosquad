@@ -5,9 +5,9 @@ DECISIONS_LOG.md (2026-12-19, Ruth journey rulings, ruling 1).
 
 "Since when?" Gloom Girl said.
 
-"The singles," Night Knight said. "Nobody carries that many singles."
+"The singles," Nightingale said. "Nobody carries that many singles."
 
-"The heels," Nightingale said. "Only strippers ever wear those."
+"The heels," Night Knight said. "Only strippers ever wear those."
 
 "And the nice bod—" Sable got that far before Battlea's elbow found his ribs. "Eye shadow," he said. "The nice eye shadow."
 
