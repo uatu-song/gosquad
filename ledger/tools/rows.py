@@ -23,7 +23,7 @@ import _suite  # noqa: E402
 ROOT = _suite.ROOT
 LEDGER = os.path.join(ROOT, "ledger")
 ORDER = {"page": 0, "ruling": 1, "draft": 2, "plan": 3, "index": 4}
-CODE_KEYS = ("code", "secret", "who", "a", "b", "speaker", "to", "chapter_code", "timeline", "see")
+CODE_KEYS = ("code", "codes", "secret", "who", "a", "b", "speaker", "to", "chapter_code", "timeline", "see", "theme", "links")
 
 
 def n(s):
@@ -209,10 +209,16 @@ def at_or_before(r, at):
         return True
 
 
-def cmd_lookup(term, at=None):
+BIG = ("BIBLE_INDEX.jsonl", "DIALOGUE_BANK.jsonl")
+
+
+def cmd_lookup(term, at=None, wide=False, book=None, cat=None, grep=None):
+    """Every row under a code. The two big ledgers (planning-file index, dialogue) print a
+    count per file or chapter unless --all is given; --book, --cat and --grep narrow them."""
     t = term.upper()
     total = 0
     for path in ledgers():
+        big = os.path.basename(path) in BIG
         hits, title = [], None
         for _, r in load(path):
             if not r:
@@ -227,11 +233,29 @@ def cmd_lookup(term, at=None):
             if "id" not in r:
                 title = r.get("title") or title
                 continue
+            if book and str(r.get("book")) != str(book):
+                continue
+            if cat and cat not in (r.get("cats") or []) and cat != r.get("field") and cat != r.get("mood"):
+                continue
+            if grep and grep.lower() not in json.dumps(r, ensure_ascii=False).lower():
+                continue
             if at_or_before(r, at):
                 hits.append(r)
         if not hits and not title:
             continue
         print("\n%s%s" % (os.path.basename(path), ("  —  " + title) if title else ""))
+        if big and not (wide or cat or grep):
+            tally = {}
+            for r in hits:
+                k = (r.get("file") or "").rsplit(":", 1)[0] or "Book %s ch %s" % (r.get("book"), r.get("chapter"))
+                tally[k] = tally.get(k, 0) + 1
+            for k, v in sorted(tally.items(), key=lambda kv: -kv[1])[:25]:
+                print("  %5d  %s" % (v, k))
+            if len(tally) > 25:
+                print("  ... and %d more files" % (len(tally) - 25))
+            print("  (%d rows; add --all, --book N, --cat KIND or --grep WORD to print them)" % len(hits))
+            total += len(hits)
+            continue
         hits.sort(key=lambda r: (ORDER.get(r.get("source"), 9), str(r.get("book", "")), str(r.get("chapter", "")), int(r.get("line") or 0)))
         for r in hits:
             where = r.get("file") or ("B%s %s:%s" % (r.get("book"), r.get("chapter"), r.get("line")) if r.get("chapter") not in (None, "0") else "B%s" % r.get("book", "?"))
@@ -280,7 +304,8 @@ if __name__ == "__main__":
     elif a[0] == "check":
         sys.exit(cmd_check())
     elif a[0] == "lookup" and len(a) > 1:
-        cmd_lookup(a[1], a[a.index("--at") + 1] if "--at" in a else None)
+        opt = lambda k: a[a.index(k) + 1] if k in a and a.index(k) + 1 < len(a) else None  # noqa: E731
+        cmd_lookup(a[1], opt("--at"), "--all" in a, opt("--book"), opt("--cat"), opt("--grep"))
     elif a[0] == "find" and len(a) > 1:
         cmd_find(" ".join(a[1:]))
     elif a[0] == "stats":

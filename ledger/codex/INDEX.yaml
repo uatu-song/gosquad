@@ -92,6 +92,104 @@ characters:
     name: Naima Bacchus
     aliases: ["Naima"]
     note: Mother of Ahdia and Firas.
+  # ADDED 2026-12-26 (codification pass). "Not on a Book 1 page" codes carry status CODEX-ONLY; their
+  # rows live in ledger/CHARACTER_FACTS.jsonl and ledger/BIBLE_INDEX.jsonl. Resolve with rows.py lookup.
+  CHR-BELLATRIX:
+    name: Bellatrix
+    aliases: ["Bellatrix"]
+    note: The superior being behind Kain. Ruled 2026-12-26 - she was Naima, and Geneva Windrow is her second human avatar.
+    see: [CHR-NAIMA, CHR-GENEVA]
+  CHR-GENEVA:
+    name: Geneva Windrow
+    aliases: ["Geneva", "Windrow"]
+    status: CODEX-ONLY
+    note: Presidential candidate, shot early in Book 2. Ruled - Bellatrix's avatar, a teen on arrival, a few years older than Ahdia. On Book 2 draft pages.
+    see: [CHR-BELLATRIX]
+  CHR-DIANA:
+    name: Diana (Ahdia Prime)
+    aliases: ["Ahdia Prime", "Ahdia-Prime", "Diana", "Aunt Diana", "Ahdia-1"]
+    status: CODEX-ONLY
+    note: Ruled 2026-12-26 - the first Ahdia; saved Geneva in timelines 2, 3 and 4; in ours lets Geneva die and stops Ahdia-5 from going back.
+    see: [CHR-AHDIA]
+  CHR-INTERMEDIARY:
+    name: The Intermediary
+    aliases: ["Intermediary"]
+    status: CODEX-ONLY
+    note: The woman who speaks for Bellatrix to Kain (Book 1 ch17, epilogue). Identity unruled.
+  CHR-TANKS:
+    name: The Tanks
+    aliases: ["Tank", "Tanks", "Edgar", "Ogden", "Philips", "Orlansky"]
+    note: Kain's armored enforcers in Book 1.
+  CHR-CARL-TUCKER:
+    name: Carl Tucker
+    aliases: ["Carl Tucker", "Tucker"]
+    note: Host of "Carl Tucker Tonight", Kain's friendly media (Book 1 ch30).
+  CHR-LETA:
+    name: Leta Owolowo
+    aliases: ["Leta"]
+    status: CODEX-ONLY
+    note: Per the files - Tess's roommate, targeted and killed in the planned second half. On Book 2 draft pages.
+  CHR-KOREDE:
+    name: Korede Owolowo
+    aliases: ["Korede"]
+    status: CODEX-ONLY
+    note: Leta's brother, seventeen on the Book 2 draft page (06:203).
+  CHR-EIDOLON:
+    name: Eidolon
+    aliases: ["Eidolon"]
+    status: CODEX-ONLY
+    note: Per the files - amplifies fear, cannot create it. On Book 2 draft pages.
+  CHR-WEBB:
+    name: Officer Marcus Webb
+    aliases: ["Webb"]
+    status: CODEX-ONLY
+    note: Per the files - the officer who killed Isaiah Bennett. On Book 2 draft pages.
+  CHR-ISAIAH:
+    name: Isaiah Bennett
+    aliases: ["Isaiah", "Bennett"]
+    status: CODEX-ONLY
+    note: Per the files - killed by police before Book 2 opens. Named on Book 2 draft pages.
+  CHR-DANIEL-FARAH:
+    name: Daniel Farah
+    aliases: ["Daniel Farah", "Daniel", "Farah"]
+    status: CODEX-ONLY
+    note: Thirty-one, an accountant, died in a protest turned violent (Book 2 draft 02:81).
+  CHR-GLORIA-FARAH:
+    name: Gloria Farah
+    aliases: ["Gloria"]
+    status: CODEX-ONLY
+    note: Daniel Farah's mother (Book 2 draft ch2).
+  CHR-MAYA:
+    name: Maya
+    aliases: ["Maya"]
+    status: CODEX-ONLY
+    note: Daniel Farah's girlfriend, twenty-nine (Book 2 draft 02:147).
+  CHR-SARAH:
+    name: Sarah Bukowski
+    aliases: ["Sarah"]
+    status: CODEX-ONLY
+    note: Ben's late wife. Cause of death unspecified, never invent (CLAUDE.md canon warning).
+  CHR-RIVETS:
+    name: Captain Suzie Rivets
+    aliases: ["Rivets", "Suzie"]
+    status: CODEX-ONLY
+    note: Per the files - mech pilot from an erased iteration, found in The Between (Book 4 planning).
+  CHR-AR-RYU:
+    name: AR-Ryu
+    aliases: ["AR-Ryu", "AR Ryu"]
+    status: CODEX-ONLY
+    note: Ruled 2026-12-25 - AR-Ryu and Ryu never meet; his battery dies right before Ahdia is back in range.
+    see: [CHR-RYU]
+  CHR-MOTHER-FAERIS:
+    name: Mother FAERIS
+    aliases: ["Mother FAERIS"]
+    status: CODEX-ONLY
+    note: Per the files - sentient AI buried under CADENS HQ (Book 4 planning).
+  CHR-HELMINTH:
+    name: The Helminth
+    aliases: ["Helminth"]
+    status: CODEX-ONLY
+    note: Ruled 2026-12-26 - a giant tardigrade, "like a blue whale to humans", driven by instinct. Not on any page yet.
 #  CHR-EXAMPLE:
 #    name: Full Name
 #    aliases: ["Firstname", "Nickname"]
@@ -100,17 +198,303 @@ characters:
 
 themes: {}
 
-mechanics: {}
+mechanics:
+  # ADDED 2026-12-26. Each mechanic's rows live in ledger/MECHANICS.jsonl (page, ruling, plan), looked up by code.
+  MEC-TIME-POWER:
+    name: Ahdia's temporal power
+    aliases: ["freeze", "time dilation", "acceleration field", "temporal"]
+    note: Freeze, dilation and the acceleration field. Costs her cellular baseline. Bible - canon/series/TEMPORAL_MECHANICS.md.
+  MEC-BASELINE:
+    name: Cellular baseline and its decay
+    aliases: ["baseline", "cellular integrity", "cellular recovery"]
+    note: Ruled Sept 2026 - proportional decay; treatment adds a fixed amount per dose. Table - canon/book_2/BASELINE_TABLE.md.
+    see: [MEC-TIME-POWER, MEC-CR7]
+  MEC-CR7:
+    name: CR-7 treatment
+    aliases: ["CR-7"]
+    note: Ruth's cellular-regeneration therapy. Nine doses, three weeks apart, then monthly.
+  MEC-HYPER-SEED:
+    name: The Hyper Seed
+    aliases: ["Hyper Seed", "Hyperseed", "the Seed"]
+    note: Ruled 2026-12-26 - a time crystal plus a Conclave-added property (property open); there are several.
+  MEC-SEED-BONDING:
+    name: Seed bonding
+    aliases: ["bonded", "Seed-bearer", "Seed-bearers"]
+    note: Ruled 2026-12-26 - Ahdia getting the Seed is a constant in every timeline.
+    see: [MEC-HYPER-SEED]
+  MEC-FAERIS-TELEPORT:
+    name: FAERIS drone translocation
+    aliases: ["FAERIS", "translocation", "translocate", "teleport"]
+    note: Ruled Sept 2026 - translocation is FAERIS tech, not Ahdia's power, and costs no baseline.
+  MEC-TEAM-TRIGGERS:
+    name: The team's powers and triggers
+    aliases: ["trigger"]
+    note: Book 1 ch16 pages; bible section 7. Only Tess's translocation survived the docks.
+  MEC-TIME-TRAVEL:
+    name: Time travel and timeline erasure
+    aliases: ["time travel", "travel back", "timeline"]
+    status: CODEX-ONLY
+    note: Ruled 2026-12-26 - Ahdia exists in one timeline only; every timeline she jumps from is erased.
+    see: [MEC-CONSTANTS]
+  MEC-CONSTANTS:
+    name: Constants across timelines
+    aliases: ["constant"]
+    status: CODEX-ONLY
+    note: Ruled 2026-12-26 - Ahdia bonding with the Seed is the one true constant. Geneva's shooting recurs only because Faraz makes it happen. Never called a nexus.
+  MEC-HUMAN-AVATARS:
+    name: Human avatars of the superior beings
+    aliases: ["avatar", "avatars"]
+    status: CODEX-ONLY
+    note: Ruled 2026-12-26 - Faraz, Naima and Geneva are human avatars for extradimensional minds.
+  MEC-CLONE-AVATARS:
+    name: Kain's clone avatars
+    aliases: ["clone", "clones", "tanks"]
+    note: Book 1 epilogue shows the tanks. Why Bellatrix gives them to him is open.
+  MEC-TAMOIS-HEART:
+    name: The Tamois Heart
+    aliases: ["Tamois Heart", "the Heart"]
+    note: Kain's source of power in Book 1.
+  MEC-HELMINTH-FEEDING:
+    name: The Helminth and the Seeds as chum
+    aliases: ["Helminth"]
+    status: CODEX-ONLY
+    note: Idea, not ruled - the Conclave plants Seeds as chum to keep the Helminth at bay; surveyors tend each Seed, then move it on.
+  MEC-EXILE-ISLAND:
+    name: Exile Island
+    aliases: ["Exile Island"]
+    status: CODEX-ONLY
+    note: Ahdia's secret operation in Book 2. Ruled - revealed at the end of Book 2; 28 subjects (Sept 2026).
+  MEC-EIDOLON-FEAR:
+    name: Eidolon's fear amplification
+    aliases: ["Eidolon"]
+    status: CODEX-ONLY
+    note: Per the files - amplifies fears already present; cannot create new ones.
+  MEC-THE-BETWEEN:
+    name: The Between
+    aliases: ["The Between", "the Between"]
+    status: CODEX-ONLY
+    note: Per the files - where Ahdia is stranded at the Book 4 rift.
 #  MEC-EXAMPLE:
 #    name: The mechanic
 #    aliases: ["the phrase the book uses", "re:the (?:other|second) phrasing"]
 #    note: How it works, in one or two sentences. The prose is the authority.
 #    governed_by: []
 
-words: {}
+words:
+  # ADDED 2026-12-26.
+  WRD-NEXUS:
+    name: "nexus (for a fixed point across timelines)"
+    aliases: ["nexus"]
+    status: banned
+    expect_in_prose: absent
+    note: 'Joe 2026-12-26, verbatim: "(but don''t call it that because I think Marvel uses that in their movies)". Say "constant". Applies to notes and to anything written for the books.'
+    see: [MEC-CONSTANTS]
 #  WRD-EXAMPLE:
 #    name: a banned or watched word
 #    aliases: ["the word"]
 #    status: banned
 #    expect_in_prose: absent
 #    note: Author ruling YYYY-MM-DD, verbatim.
+
+##############################################################################
+# ADDED 2026-12-26: places, organizations, timelines. Same fields as above.
+# Rows about each live in ledger/LOCATIONS.jsonl, ORGANIZATIONS.jsonl, TIMELINES.jsonl
+# and ledger/BIBLE_INDEX.jsonl. Resolve with codex.py or rows.py lookup.
+##############################################################################
+
+locations:
+  LOC-CALEDONIA:
+    name: Caledonia
+    aliases: ["Caledonia"]
+    note: The city. Third-biggest in the US, between twin rivers.
+  LOC-ACADEMY:
+    name: The Academy (Parkour Instructional School)
+    aliases: ["Academy", "Parkour Instructional School"]
+    note: Firas's parkour school; the team's covert base in Book 1.
+    item: ITM-ACADEMY
+  LOC-PENTHOUSE:
+    name: Ahdia's penthouse
+    aliases: ["penthouse"]
+    note: Midtown, 34th floor, keycard access.
+    item: ITM-AHDIA-PENTHOUSE
+  LOC-MCC:
+    name: The MCC
+    aliases: ["MCC", "Mobile Command", "a machine that belonged to nobody", "horseshoe of monitors"]
+    note: Book 1 v1.2 never names it (30:353, 30:359). Ruled - Ahdia's base at the end of Book 1 and through Book 2, on a residential roof.
+    item: ITM-MCC
+  LOC-CADENS-HQ:
+    name: CADENS facility
+    aliases: ["CADENS facility", "CADENS headquarters", "CADENS HQ", "medical bay"]
+    note: Where Ahdia is held and treated in Book 1.
+  LOC-DOCKS:
+    name: Caledonia Harbor and the docks
+    aliases: ["docks", "Harbor", "District 7"]
+    note: The warehouse fight (Book 1 ch7-8).
+    item: ITM-KAIN-WAREHOUSE
+  LOC-KAIN-TOWER:
+    name: Kain's tower
+    aliases: ["Kain Tower", "Kain's tower", "Kain’s tower", "under the tower"]
+    note: Kain's office.
+  LOC-KAIN-MANSION:
+    name: Kain's mansion
+    aliases: ["mansion"]
+    note: The gala and the escape (Book 1 ch21-22).
+  LOC-MAIN-STREET:
+    name: Main Street downtown
+    aliases: ["Main Street"]
+    note: The Book 1 endgame - the bank, the pharmacy, the crater.
+  LOC-MUSEUM:
+    name: Natural History Museum
+    aliases: ["Natural History Museum", "museum"]
+    note: On Grand Ave. Jericho's workplace.
+  LOC-BEAN-POST:
+    name: The Bean Post
+    aliases: ["Bean Post"]
+    note: Leah's coffee shop.
+  LOC-LITTLE-POLAND:
+    name: Little Poland
+    aliases: ["Little Poland", "Renata's Bakery", "Renata’s Bakery"]
+    note: Neighbourhood; Renata's Bakery on Grand.
+  LOC-OVERLOOK:
+    name: The Overlook
+    aliases: ["Overlook"]
+    note: Named place in Caledonia.
+  LOC-DOUGLASS-BRIDGE:
+    name: Frederick Douglass Bridge
+    aliases: ["Douglass Bridge"]
+    note: Named place in Caledonia.
+  LOC-OLD-CALEDONIA:
+    name: Old Caledonia
+    aliases: ["Old Caledonia"]
+    note: Named place in Caledonia.
+  LOC-RODRIGUEZ-BODEGA:
+    name: Rodriguez's Bodega
+    aliases: ["Bodega", "Morrison Street"]
+    note: On Morrison Street.
+  LOC-MONTCLAIR:
+    name: Montclair Country Club
+    aliases: ["Montclair"]
+    note: Named place in Caledonia.
+  LOC-MONTANA:
+    name: The Montana campground
+    aliases: ["Montana", "campground", "campsite"]
+    note: Where the parents vanish. Ruled 2026-12-26 - the children were at the campsite while the confrontation happened.
+  LOC-HOSPITAL:
+    name: The hospital (Ruth's ER)
+    aliases: ["hospital", "ER"]
+    note: Ruth's workplace.
+  LOC-CIVIC-CENTER:
+    name: Caledonia Civic Center
+    aliases: ["Civic Center"]
+    status: CODEX-ONLY
+    note: Book 2 draft - where Geneva Windrow is shot.
+  LOC-RIVERSIDE:
+    name: Riverside
+    aliases: ["Riverside"]
+    status: CODEX-ONLY
+    note: Book 2 draft - neighbourhood of the Isaiah Bennett protests.
+  LOC-FIFTH-AND-MORRISON:
+    name: Fifth and Morrison
+    aliases: ["Fifth and Morrison"]
+    status: CODEX-ONLY
+    note: Book 2 draft intersection.
+  LOC-EXILE-ISLAND:
+    name: Exile Island
+    aliases: ["Exile Island", "the island"]
+    status: CODEX-ONLY
+    note: The tropical island where Ahdia gathers the despots (Joe, 2026-12-25).
+    see: [MEC-EXILE-ISLAND]
+  LOC-THE-BETWEEN:
+    name: The Between
+    aliases: ["The Between", "the Between"]
+    status: CODEX-ONLY
+    note: Per the files - the place between dimensions (Book 4 planning).
+  LOC-FUSION-REACTOR:
+    name: The TRIOMF fusion reactor
+    aliases: ["fusion reactor", "reactor", "mini-sun"]
+    status: CODEX-ONLY
+    note: Per the files - Election Night site in Book 3; the "mini-sun" rift in Book 4.
+  LOC-CADENS-SOUTHWEST:
+    name: CADENS Southwest Facility
+    aliases: ["Southwest Facility"]
+    status: CODEX-ONLY
+    note: Per the files - 5_story_bibles/locations/CADENS_Southwest_Facility.md.
+  LOC-CALEDONIA-MEMORIAL:
+    name: Caledonia Memorial
+    aliases: ["Caledonia Memorial"]
+    status: CODEX-ONLY
+    note: Per the files - 5_story_bibles/locations/caledonia_memorial.yaml.
+
+organizations:
+  ORG-GO-SQUAD:
+    name: The Go Squad
+    aliases: ["Go Squad", "GoSquad"]
+    note: The team. Exactly six in Book 1 (Firas plus five).
+  ORG-CADENS:
+    name: CADENS
+    aliases: ["CADENS"]
+    note: The agency that tracks Seed-bearers. Director Harriet Bourn.
+  ORG-CCPD:
+    name: Caledonia City Police Department
+    aliases: ["CCPD", "police department"]
+    note: Chief John Whitford. On Kain's payroll per the copied drives.
+  ORG-TRIOMF:
+    name: TRIOMF
+    aliases: ["TRIOMF"]
+    note: On a Book 1 crate. Per the files - replaces "Titan Strategic" as the opposition's corporate arm.
+  ORG-KAIN-PAC:
+    name: Kain's campaign and PAC
+    aliases: ["PAC", "campaign"]
+    note: Victor's consumer advocacy group sues over money paid to it (Book 1 ch30).
+  ORG-CONCLAVE:
+    name: The Conclave of the Superiors
+    aliases: ["Conclave"]
+    status: CODEX-ONLY
+    note: Not named on a Book 1 page. Ruled 2026-12-26 - sent Faraz and Naima to Earth as infiltrators, recalled them when it deemed the mission over.
+  ORG-CARL-TUCKER-TONIGHT:
+    name: Carl Tucker Tonight
+    aliases: ["Carl Tucker Tonight"]
+    note: Kain's friendly media.
+    see: [CHR-CARL-TUCKER]
+  ORG-ROLLER-DERBY:
+    name: Caledonia Roller Derby
+    aliases: ["Roller Derby", "derby"]
+    note: Leah's league.
+  ORG-TITAN-STRATEGIC:
+    name: Titan Strategic
+    aliases: ["Titan Strategic"]
+    status: CODEX-ONLY
+    note: Per the files - older name, replaced by TRIOMF (book_2/CANON.md).
+    see: [ORG-TRIOMF]
+
+timelines:
+  TL-1:
+    name: Timeline 1 (Ahdia Prime's)
+    aliases: ["Ahdia-1", "prime timeline"]
+    status: CODEX-ONLY
+    note: Ruled 2026-12-26 - Geneva is killed, chaos follows, Ahdia stumbles on time travel. Book 1 still happens here. Erased when she jumps.
+  TL-2:
+    name: Timeline 2 (Ahdia-2, first utopia)
+    aliases: ["Ahdia-2", "first utopia"]
+    status: CODEX-ONLY
+    note: Ruled 2026-12-26 - Prime prevents the murder; the first utopia rises and fails. Erased.
+  TL-3:
+    name: Timeline 3 (Ahdia-3, second utopia)
+    aliases: ["Ahdia-3", "second utopia"]
+    status: CODEX-ONLY
+    note: Ruled 2026-12-26 - Prime saves Geneva again and advises Ahdia-3; the second utopia rises and falls. Erased.
+  TL-4:
+    name: Timeline 4 (Ahdia-4, third utopia)
+    aliases: ["Ahdia-4", "third utopia", "last utopia"]
+    status: CODEX-ONLY
+    note: Ruled 2026-12-26 - the third utopia fails; Bellatrix reveals herself to Diana here, before the last jump. Erased.
+  TL-5:
+    name: Timeline 5 (ours, Ahdia-5)
+    aliases: ["Ahdia-5"]
+    status: CODEX-ONLY
+    note: Ruled 2026-12-26 - the books' timeline. Diana lets Geneva be killed and stops Ahdia-5 from going back.
+  TL-ALL:
+    name: Every timeline
+    aliases: []
+    status: CODEX-ONLY
+    note: For rows true in all five.

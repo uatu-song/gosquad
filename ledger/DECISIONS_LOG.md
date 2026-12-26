@@ -430,3 +430,17 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 - 2026-12-25: "No, that's dumb. AR-Ryu and Ryu never meet. That exchange would have never happened. That's AI slop that made it in."
 - 2026-12-25, Book 6 opening: "Ahdia does parkour training with Korede." / "they're training together, not learning from him"
 - 2026-12-26: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."
+
+## 2026-12-26 — Codify the whole bible, one category at a time (and the DM answers only from it)
+
+**Joe, verbatim:** "I think we have enough for the foundation. But let's talk about dM protocols and the fact that you have to justify everything adherent to the established universe Bible that I can only assume has been completely and properly codified."
+
+**Joe, verbatim:** "Okay, so first list all the code categories because I feel like you always take shortcuts when I say codify everything and unless I do everything systematically, that will always be the case."
+
+**Categories he added, verbatim, same day:** "you should also codify chapters and knowledge states" / "chapters, books, timeline position" / "is age part of characters? If not, it should be a sub category" / "Setups and payoffs should also be codified" / "romantic arcs? Arcs in general?" / "Health and vitality stats/descriptors" / "idk if this is tracked or not but every line of dialogue should be codified, by character, theme, mood/tone, setup and payoff, etc."
+
+**How, verbatim:** "Go through each one individually to tag everything respective to each category." then "Just keep going until it's all done and ready to start the campaign the way it was always meant to."
+
+**Term rule, same day:** a fixed point across timelines is a "constant". The word "nexus" is filed as WRD-NEXUS, banned, zero hits in the prose today.
+
+**What was built for it (crew, veto open):** the registry in `ledger/codex/INDEX.yaml` gained characters, mechanics, a watched word, and three new sections (locations LOC-, organizations ORG-, timelines TL-). New ledgers: BOOKS, CHAPTERS, CHARACTER_FACTS, CHARACTER_STATES, KNOWLEDGE_STATES, RELATIONSHIPS, CHARACTER_ARCS, MECHANICS, LOCATIONS, ORGANIZATIONS, TIMELINES, POWERS, HEALTH, CONSTRAINTS, BIBLE_INDEX (every line of the planning files under the codes it names), and a full DIALOGUE_BANK. Four strengths of row: page (Book 1 v1.2), ruling (his words in a log), draft (Book 2 draft pages), plan (a planning file's line, "per the files"). `rows.py check` proves every quoted row sits where it says.

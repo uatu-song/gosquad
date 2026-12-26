@@ -52,7 +52,9 @@ def build():
         idx = {}
 
     for section, kind in (("characters", "CHR"), ("themes", "THM"),
-                          ("mechanics", "MEC"), ("words", "WRD")):
+                          ("mechanics", "MEC"), ("words", "WRD"),
+                          ("locations", "LOC"), ("organizations", "ORG"),
+                          ("timelines", "TL")):
         for code, v in (idx.get(section) or {}).items():
             v = dict(v or {})
             v.update(kind=kind, code=code, source="INDEX.yaml", derived=False)
@@ -252,7 +254,8 @@ def dossier(codes, code, show_prose=False):
 # ── REPORTS ──────────────────────────────────────────────────────────────────
 KINDS = [("CHR", "characters"), ("THM", "themes"), ("MEC", "mechanics/concepts"),
          ("WRD", "watched words"), ("PRM", "setups & payoffs"), ("FCT", "canon facts"),
-         ("CON", "constraints"), ("RUL", "executable rules")]
+         ("CON", "constraints"), ("RUL", "executable rules"),
+         ("LOC", "locations"), ("ORG", "organizations"), ("TL", "timelines")]
 
 def do_list(codes, filt):
     for k, label in KINDS:
