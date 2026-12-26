@@ -306,7 +306,7 @@ Coded: T-0604 to T-0607, K-0499, K-0500, I-0320. New codes THR-AHDIA-RUNS-SUPPOR
 
 Coded: T-0608 to T-0612, K-0501, K-0502, facts `series-ahdia-iteration` and `series-ahdia-versions`. New codes THR-GENEVA-ASSASSINATION, THR-AHDIA-ITERATIONS, THR-WHAT-AHDIA-IS, SEC-EARLIER-AHDIAS-PREVENTED-GENEVA-S-DEATH, SEC-WHAT-AHDIA-IS. Rows are filed under Book 2 because that is where he said it; the last three are series-wide. Not ruled: where the reader learns each of these, and which characters know.
 
-**Paperwork behind this ruling (Joe, same day: "it's been things I've developed years ago. Find the paperwork in the rep." "And the utopias").** Located, not coded; these are planning files and stay `plan` unless Joe ratifies a detail:
+**Paperwork behind this ruling (Joe, same day: "it's been things I've developed years ago. Find the paperwork in the rep." "And the utopias").** Located and coded as `source: plan` rows T-0613 to T-0627 (each row carries its file and line), under the same codes as the ruling plus THR-UTOPIA-ITERATIONS. They stay `plan`, below Joe's ruling, unless he ratifies a detail:
 - Earlier Ahdias saving Geneva: `5_story_bibles/book_2/sessions/SESSION_REFLECTION_2025-12-10.md` (Joe's question at line 183) and `SESSION_HANDOFF_2025-12-10.md`; `5_story_bibles/universe/CYCLIC_UNIVERSE_COSMOLOGY.md`.
 - The utopias: `5_story_bibles/book_2/planning/Time_Loop_Utopia_Iterations.md` (2025-10-09).
 - One Ahdia per trip back: `5_story_bibles/book_2/concepts/Cosmology_Designed_Singularity.md` (2025-10-10), "Nexus Beings". Five iterations: `5_story_bibles/CANON_ARBITRATIONS.md` C1.

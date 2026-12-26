@@ -31,6 +31,7 @@ When Joe rules something or ratifies a plot point, do all of this in the same tu
 - **One thing, one code.** Before making a code, look for it: `track.py threads`, `track.py items`, `knows.py secret <word>`, `codex.py --find "phrase"`. Reuse what exists. A new code needs `--title`.
 - **Every row carries its book.** Chapter `"0"` means ruled for the book but not yet placed in a chapter. Fill the chapter in when it is placed.
 - **Three kinds of source, in this order of strength:** `page` (quoted from the manuscript and machine-checked), `ruling` (Joe's words), `plan` (planning files only). A page or ruling row beats a plan row. Only Joe's own words make a ruling row.
+- **When a ruling has paperwork behind it,** code the paperwork too, as `plan` rows under the same codes, each with `"file": "path:line"` and a quote that is in that file.
 - **Never upgrade a plan row** to a ruling. Ask him, then code his answer.
 - **When a ruling replaces an older one,** keep the old row and add `"superseded_by": "<new id>"` to it. Say so in the decisions log.
 - **Not ratified means not coded as a ruling.** Things he says he is unsure of, and anything from a game session, stay out until he ratifies them.
