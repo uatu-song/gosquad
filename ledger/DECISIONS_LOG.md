@@ -399,3 +399,5 @@ Coded: T-0648..T-0654 (THR-AHDIA-ITERATIONS x5, THR-UTOPIA-ITERATIONS, THR-GENEV
 **Same day, Joe, verbatim:** "Ahdia being imbued with the hyper seed is also a nexus event (but don't call it that because I think Marvel uses that in their movies)." Coded: T-0694. Two constants now: Geneva's murder and Ahdia's bonding with the Seed. Term rule: avoid "nexus"; use "constant".
 
 **Same day, Joe, verbatim:** "Actually, Geneva always being shot is not a given--it only happens everytime because Faraz/Raz makes it happen". Coded: T-0695 (T-0674 marked superseded), K-0513 new SEC-JERICHO-IS-FARAZ, coded because he now names them as one person; told him so he can correct it.
+
+**Same day, Joe, verbatim:** "Yeah, I mean, that's how we used the basis for the rest of it. so rule it, Jericho is Faraz, late arc reveal". RULED. Coded: K-0514 (reader learns, late arc, not placed), PROMISES `jericho-is-faraz-reveal` (open).
