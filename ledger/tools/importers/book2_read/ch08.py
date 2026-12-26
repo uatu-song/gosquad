@@ -44,7 +44,7 @@ K("SEC-AHDIA-SECRET-CAMPAIGN", "R", "does-not-know", "Ruth responded: *I'm here 
 I("ITM-RYU-MEDICAL-CASE", "used", "Dr. Ryu Matsuda stood in the hallway with his medical case, CADENS credentials visible on his lanyard.", "Ryu", "Scanner, synthesis device, vials.")
 I("ITM-RYU-INTEL-FILE", "introduced", "Message from Ryu: coordinates attached, intelligence summary, FAERIS access codes for international translocation.", "Ahdia's phone and HUD", "Footnotes list other crises.")
 I("ITM-EMERGENCY-SYNTHESIS-COMPOUND", "introduced", "Stronger compound than usual—she could tell by the color", "Ryu", "Used on the floor at 52 percent.")
-I("ITM-AHDIA-TV", "seen", "The news played on the TV she'd left running.", "penthouse", "Runs news of the collapsed arms deal.")
+I("ITM-AHDIA-TV", "described", "The news played on the TV she'd left running.", "penthouse", "Runs news of the collapsed arms deal.")
 I("ITM-AHDIA-HUD-VISOR", "used", "Her HUD displayed the intelligence summary Ryu had sent.", "Ahdia", "Shows her percentage and the file.")
 I("ITM-AHDIA-PHONE", "used", "Her phone showed seventeen missed calls.", "Ahdia", "")
 

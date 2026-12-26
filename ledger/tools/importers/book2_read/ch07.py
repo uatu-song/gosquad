@@ -31,10 +31,10 @@ K("SEC-FIRAS-MEANT-TO-PROPOSE", "A", "learns", "\"You didn't tell me.\"", "Ruth 
 K("SEC-RUTH-READ-THE-CADENS-FILES-ON-MONTANA", "R", "knows", "Knew more than she'd ever told Ahdia she knew—CADENS files were thorough.", "")
 K("SEC-RUTH-READ-THE-CADENS-FILES-ON-MONTANA", "A", "does-not-know", "Knew more than she'd ever told Ahdia she knew—CADENS files were thorough.", "")
 
-I("ITM-RYU-MEDICAL-CASE", "seen", "Ryu's portable synthesis setup, vial empty.", "Ahdia's coffee table", "Left from a visit a day or two before.")
+I("ITM-RYU-MEDICAL-CASE", "described", "Ryu's portable synthesis setup, vial empty.", "Ahdia's coffee table", "Left from a visit a day or two before.")
 I("ITM-CADENS-MEDICAL-SCANNER", "used", "pulling out her portable scanner—the same tech Ryu used, compact and civilian-approved", "Ruth", "")
 I("ITM-RUTH-MEDICAL-BAG", "introduced", "medical bag in hand", "Ruth", "Scanner and portable synthesis equipment.")
-I("ITM-FIRAS-RING", "mentioned", "the ring she'd found in his sock drawer", "Ruth's apartment", "")
+I("ITM-FIRAS-RING", "described", "the ring she'd found in his sock drawer", "Ruth's apartment", "")
 
 HL("A", "mental", "\"Depressed. Isolated. The usual.\"", "Depressed and isolated by her own account; the depression is real")
 HL("A", "body", "pallor slightly off, micro-tremors in Ahdia's hands, the way she was positioning herself to minimize movement", "Pallor, hand tremors, guarding movement; same clothes for three days")

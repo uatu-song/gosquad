@@ -366,11 +366,18 @@ def apply_labels(row, lab):
         return row
     if v["mood"]:
         row["mood"], row["mood_how"] = v["mood"], "read"
+        if "quoted" in v["mood"].split() and row.get("kind") == "speech":
+            row["kind"] = "quoted-text"      # words in quote marks that nobody speaks aloud in the scene: a term, a readout, a post, a caption
     if v["theme"]:
         row["themes"] = sorted(set(row.get("themes", [])) | set(v["theme"].split(",")))
         row["theme_how"] = "read"
     if v["speaker"]:
-        row["speaker"], row["speaker_how"] = v["speaker"], "read"
+        if row.get("speaker") == v["speaker"] and row.get("speaker_how") in ("tag", "pronoun", "beat"):
+            row["speaker_read"] = "agrees"      # the page already shows it; the reader's label only confirms
+        else:
+            if row.get("speaker") and row.get("speaker_how") == "tag" and row["speaker"] != v["speaker"]:
+                row["speaker_tagged"] = row["speaker"]   # the page's own tag said otherwise; kept for review
+            row["speaker"], row["speaker_how"] = v["speaker"], "read"
     if v["to"]:
         row["to"], row["to_how"] = v["to"], "read"
     return row
@@ -387,7 +394,7 @@ def build():
     tally = {}
     with io.open(OUT, "w", encoding="utf-8") as out:
         out.write(json.dumps({"_schema": {
-            "row": "{id, book, chapter, line, part, quote, words, kind: speech | quoted-term, speaker, speaker_how: tag | pronoun | beat | turn | unknown, to, to_how, verb, manner, mood, form, pov, scene, themes, threads, secrets, items, source}",
+            "row": "{id, book, chapter, line, part, quote, words, kind: speech | quoted-term | quoted-text, speaker, speaker_how: tag | pronoun | beat | turn | unknown, to, to_how, verb, manner, mood, form, pov, scene, themes, threads, secrets, items, source}",
             "rules": "One row per quoted span. quote/book/chapter/line are machine-checked. speaker_how says how the speaker was read; mood is blank unless the page's own verb, adverb or punctuation gives it. Only Joe confirms a label.",
             "query": "rows.py lookup CHR-RUTH --grep word | --book 2 | --cat sharp (mood)"}}, ensure_ascii=False) + "\n")
         for book, ch, path in R.prose_books():
