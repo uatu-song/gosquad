@@ -401,3 +401,5 @@ Coded: T-0648..T-0654 (THR-AHDIA-ITERATIONS x5, THR-UTOPIA-ITERATIONS, THR-GENEV
 **Same day, Joe, verbatim:** "Actually, Geneva always being shot is not a given--it only happens everytime because Faraz/Raz makes it happen". Coded: T-0695 (T-0674 marked superseded), K-0513 new SEC-JERICHO-IS-FARAZ, coded because he now names them as one person; told him so he can correct it.
 
 **Same day, Joe, verbatim:** "Yeah, I mean, that's how we used the basis for the rest of it. so rule it, Jericho is Faraz, late arc reveal". RULED. Coded: K-0514 (reader learns, late arc, not placed), PROMISES `jericho-is-faraz-reveal` (open).
+
+**Same day, Joe, verbatim** (to "three hidden-in-plain-sight reveals, spaced apart: Geneva is Bellatrix first, Bellatrix is Naima after that, Jericho is Faraz late"): "ok. we'll go with that\". Logged as his acceptance of that order; rows already exist for each reveal (SEC-GENEVA-IS-BELLATRIX, SEC-BELLATRIX-IS-NAIMA, SEC-JERICHO-IS-FARAZ).
