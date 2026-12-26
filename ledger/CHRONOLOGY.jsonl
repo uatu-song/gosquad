@@ -144,3 +144,9 @@
 {"id": "Y-0169", "code": "CH-2-15", "field": "when", "value": "GAP: no month stated in the beat sheet header", "source": "plan", "book": 2, "chapter": "15", "timeline": "TL-5"}
 {"id": "Y-0170", "code": "BK-3", "field": "when", "value": "GAP: no chapters; positions run by chess move 1-28, not dated", "source": "plan", "book": 3, "timeline": "TL-5"}
 {"id": "Y-0171", "code": "BK-4", "field": "when", "value": "GAP: beat files ch2-19 carry no dates in their headers; not read for time", "source": "plan", "book": 4, "timeline": "TL-5"}
+{"id": "Y-0172", "code": "CH-2-01", "when": "evening of the Isaiah Bennett protest; trouble starts 6:47 PM", "note": "", "book": 2, "chapter": "01", "line": 74, "quote": "6:47 PM.", "source": "draft", "via": "hand"}
+{"id": "Y-0173", "code": "CH-2-01", "when": "same night, about four hours after the freeze", "note": "", "book": 2, "chapter": "01", "line": 620, "quote": "You've been out about four hours.", "source": "draft", "via": "hand"}
+{"id": "Y-0174", "code": "CH-2-01", "when": "morning after the riot, 7 AM", "note": "", "book": 2, "chapter": "01", "line": 766, "quote": "what else was she supposed to do with her brain at 7 AM in county lockup?", "source": "draft", "via": "hand"}
+{"id": "Y-0175", "code": "CH-2-01", "when": "the memorial is three days after the morning after", "note": "", "book": 2, "chapter": "01", "line": 916, "quote": "The memorial's in three days", "source": "draft", "via": "hand"}
+{"id": "Y-0176", "code": "CH-2-01", "when": "a Geneva/Kain debate three days after the penthouse meeting", "note": "", "book": 2, "chapter": "01", "line": 1034, "quote": "There's a debate in three days. Geneva versus Kain.", "source": "draft", "via": "hand"}
+{"id": "Y-0177", "code": "CH-2-01", "when": "the team took CADENS gear six months before this chapter", "note": "", "book": 2, "chapter": "01", "line": 1012, "quote": "they'd stolen their gear from six months ago", "source": "draft", "via": "hand"}

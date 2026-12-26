@@ -31,7 +31,7 @@ import _suite as S
 
 LEDGER = S.P("ledger", "KNOWLEDGE.jsonl")
 STATES = {"learns", "knows", "suspects", "believes-false", "does-not-know", "forgets"}
-SOURCES = {"page", "ruling", "plan", "index"}
+SOURCES = {"page", "ruling", "draft", "plan", "index"}  # draft = Book 2 draft pages (checked by rows.py)
 IN_STATES = {"learns", "knows"}
 REQUIRED = {"id", "secret", "who", "book", "chapter", "state", "source"}
 
