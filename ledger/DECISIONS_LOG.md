@@ -446,3 +446,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **What was built for it (crew, veto open):** the registry in `ledger/codex/INDEX.yaml` gained characters, mechanics, a watched word, and three new sections (locations LOC-, organizations ORG-, timelines TL-). New ledgers: BOOKS, CHAPTERS, CHARACTER_FACTS, CHARACTER_STATES, KNOWLEDGE_STATES, RELATIONSHIPS, CHARACTER_ARCS, MECHANICS, LOCATIONS, ORGANIZATIONS, TIMELINES, POWERS, HEALTH, CONSTRAINTS, BIBLE_INDEX (every line of the planning files under the codes it names), and a full DIALOGUE_BANK. Four strengths of row: page (Book 1 v1.2), ruling (his words in a log), draft (Book 2 draft pages), plan (a planning file's line, "per the files"). `rows.py check` proves every quoted row sits where it says.
 
 **Same day, on the code system itself (a question and a hold, not a ruling):** Joe asked, "Would a dewey decimal-inspired system be more effective?" Offered: keep the named codes and add a numbered class table with sub-classes over them, plus a coverage report. Joe: "Yeah, just do what we initially had you doing, finish that up and then we'll evaluate". Nothing was renumbered. `ledger/tools/coverage.py` prints the 27 categories with live counts for that evaluation.
+
+## 2026-12-26 — Victor and rebar
+
+**Joe, verbatim (during the test DM run, after the DM gave Victor's trigger as "the grip shaped for rebar"):** "The whole rebar thing shouldn't necessarily be his \"thing\". It was just what he used in book 1."
+
+**Coded:** POWERS PW-0040 (CHR-VICTOR, ruling) and a ruling row on ITM-VICTOR-REBAR-STAFF. The Book 1 page rows stay as they are (16:59 the grip, the staff in ch11 and ch25-30). The campaign player brief no longer names rebar as his trigger.

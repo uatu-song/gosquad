@@ -17,7 +17,7 @@ How the squad's powers work (Book 1 pages, ch16):
 - Ahdia makes a bubble of slowed time around a teammate, and FAERIS amplifies whatever they do inside it. Each teammate calls for it with a trigger.
 - Ben: his athletic crouch, then a jump. Thirty feet where three would be normal.
 - Leah: a battle cry plus forward momentum. Freeway speed.
-- Victor: a cocked wrist and a grip shaped for rebar. He can fold a rifle barrel.
+- Victor: fingers curled, wrist cocked, a closing grip. He can fold a rifle barrel. (Rebar was only what he had to hand in Book 1; it is not his signature. Author's ruling, 2026-12-26.)
 - Tess: a raised middle finger plus looking at a spot. She appears where she is looking.
 - Ruth: no power of her own. Her callouts make the team move tighter.
 - Ahdia's own power is over time. Every use costs her some of the life she has left.

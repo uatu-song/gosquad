@@ -23,7 +23,7 @@ Roll: **5, failure.**
 - Three blocks out with peaceful protesters, signs and candles. draft 2 02:19
 - The shot is at 7:23 PM. draft 2 02:867
 - Left shoulder dislocated and reset, "stable but needed rest"; ribs bruised; stitches at the temple; three days before the memorial. draft 2 01:788, 01:914, 01:916
-- His trigger is the cocked wrist and the grip shaped for rebar. page 1 16:59
+- His trigger is fingers curled, wrist cocked, a closing grip. page 1 16:59. Joe ruled after this turn that rebar is not his signature, only what he used in Book 1 (PW-0040).
 - Ahdia can be teleported to him from the MCC; the teleport costs her nothing, the time power does. ruling 2026-12-26 (MC-0001, MC-0002)
 - He knows her power is live and that she is dying. draft 2 01:320, 02:47
 - Ben's call and Ruth's call on comms. draft 2 02:331, 02:335
