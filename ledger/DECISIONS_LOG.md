@@ -395,3 +395,5 @@ Coded: T-0648..T-0654 (THR-AHDIA-ITERATIONS x5, THR-UTOPIA-ITERATIONS, THR-GENEV
 **Same day, Joe, verbatim** (after three suggestions for how a utopia could avoid the Helminth): "Yeah, so Bellatrix sees Geneva as a way to recreate the conditions for the Conclave to emerge on Earth. Maybe this is what Faraz wants to prevent--I just want Faraz's ambitions to be grandiose and self-serving whatever it is. He should also be affected by being a parent but differently than Bellatrix." Coded: T-0691, T-0692. Earlier in this exchange he asked, "The helminth's arrival could be avoided somehow with a utopia maybe? ideas?"
 
 **Same day, Joe, verbatim:** "Faraz sees Earth as a potential carrot to dangle in front of a horse to control it, never giving it the carrot." Coded: T-0693 on THR-JERICHO-AMBITION. The horse is not named.
+
+**Same day, Joe, verbatim:** "Ahdia being imbued with the hyper seed is also a nexus event (but don't call it that because I think Marvel uses that in their movies)." Coded: T-0694. Two constants now: Geneva's murder and Ahdia's bonding with the Seed. Term rule: avoid "nexus"; use "constant".
