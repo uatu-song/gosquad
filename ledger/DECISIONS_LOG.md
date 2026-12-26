@@ -403,3 +403,30 @@ Coded: T-0648..T-0654 (THR-AHDIA-ITERATIONS x5, THR-UTOPIA-ITERATIONS, THR-GENEV
 **Same day, Joe, verbatim:** "Yeah, I mean, that's how we used the basis for the rest of it. so rule it, Jericho is Faraz, late arc reveal". RULED. Coded: K-0514 (reader learns, late arc, not placed), PROMISES `jericho-is-faraz-reveal` (open).
 
 **Same day, Joe, verbatim** (to "three hidden-in-plain-sight reveals, spaced apart: Geneva is Bellatrix first, Bellatrix is Naima after that, Jericho is Faraz late"): "ok. we'll go with that\". Logged as his acceptance of that order; rows already exist for each reveal (SEC-GENEVA-IS-BELLATRIX, SEC-BELLATRIX-IS-NAIMA, SEC-JERICHO-IS-FARAZ).
+
+## Carried over from other threads (2026-12-19 to 2026-12-25), verbatim from project memory
+
+These are Joe's words from earlier threads in this project, as recorded at the time in project memory (ahdia_arc, series_arc, book1_story_decisions). They are copied here so that every ruling row in the ledgers can be checked against a log.
+
+- 2026-12-19, on the Book 1 ch21-22 mansion raid: "I hate all this. We need to start over"
+- 2026-12-20: "Instead of this early on, start smaller, like a regime army succumbing to a protest despite superior numbers."
+- 2026-12-20: "exile island reveal is how book 2 ends"
+- 2026-12-20: "Ahdia doesn't collapse. She's just exhausted from overworking, not in medical peril."
+- 2026-12-20: "Tess brutalizing Webb happens later."
+- 2026-12-20: "This is supposed to be a late arriving unexpected save."
+- 2026-12-20: "Like book 2, book 4 (formerly book 3) is likely going to get split into two books (4 and 5)."
+- 2026-12-20: "It's likely for the subsequential plans to do the same"
+- 2026-12-20: "After ahdia is lost to the dimensional rift, she's presumed dead again, and we don't return to her until it's time, when it's least expected."
+- 2026-12-20: "We aren't entirely without ahdia. Diana is ahdia-prime after all and she's got a much better handle on her powers to help the go squad."
+- 2026-12-20: "It's where things could start feeling like the series is jumping the shark. Gotta be careful. But it's where the Geneva revealed to be Bellatrix earns its place."
+- 2026-12-20: "potentially a dozen books"
+- 2026-12-25, Book 1: "she gains her powers, she uses them surreptitiously, mostly due to a sense of self-worth and overcompensation, but is saved in the last minute from sacrificing herself for this self-martyrdom by her brother, and not before she (we) get a glimpse of Bellatrix."
+- 2026-12-25, Book 2: "she hasn't stopped, just got better at hiding it--she goes on a secret operation by basically extorting Ryu into helping her with CR-7 treatments and Intel, while tricking the Go Squad (and the reader) into thinking she was just down and out after the assassination of Geneva Windrow early in book 2. She's fridged for the story but only because she's been running a global political cleansing campaign that comes to a head when Ruth stumbles upon her secret when she unexpectedly pays Ahdia a visit one night, finding her exhausted on her bed watching reality TV. While she's tucking her into bed, she eventually can't help but hear the bizarre things being said on the TV show that she was initially barely aware of; they're the missing despots and monarchs of corrupt regimes that have evidently been gathered in a "Real World" style reality show on a tropical island, not unlike Survivor. End of book 2, even before Ahdia wakes up."
+- 2026-12-25, Book 3: "Book 3 starts with the telling of Ahdia's secret campaign, how she came to the conclusion of gathering them on an island, using the FAERIS drones as cameramen. Ruth redeems herself from book 1 by not keeping Ahdia's secret from the rest of the team. Ahdia reveals that she tried taking Kain but when she brought him to the island, he melted; he's a genetic clone, one of countless clones of Kain that have been decoys since the beginning. I don't fully remember what happens but by the end of book 3, Ahdia is, for some reason, in a distraught state of desperation, and she tries to time travel by slowing time and then running as fast as she can, just enough to be faster than the speed of light. Right before she achieves it, she's knocked down by someone, revealed none other than herself. End of book 3. It's Ahdia-Prime."
+- 2026-12-25, Book 3 ending: "the idea of time traveling is hinted at and Ryu (and/or others, maybe Jericho) warn her that that's not a solution and it's more likely to just displace her in time than to be able to change anything. She can't stop thinking about it--which is why the last scene of the book would land as a moment built up, interrupted by the completely unexpected."
+- 2026-12-25, Book 3 middle: "a chasm" / "For now, it's enough to know what the shape of it is, not exactly what it is, which is best built off the other story threads."
+- 2026-12-25, Book 4: "book 4 opens with Ahdia prime standing over Ahdia... by the end of book 4, she's been stranded in the between, where Bellatrix emerges from a dimensional rift caused by a TRIOMF funded mini-sun--right?"
+- 2026-12-25, Book 5: "The AR-Ryu and Ahdia love story--by the time she returns to Earth, and is within range of Ryu, her AR-Ryu's battery died right before, showing no upload over the past (x amount of time) that Ahdia was trapped in the between. AR-Ryu effectively died and Ahdia's feelings for Ryu are strangely not for him."
+- 2026-12-25: "No, that's dumb. AR-Ryu and Ryu never meet. That exchange would have never happened. That's AI slop that made it in."
+- 2026-12-25, Book 6 opening: "Ahdia does parkour training with Korede." / "they're training together, not learning from him"
+- 2026-12-26: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."
