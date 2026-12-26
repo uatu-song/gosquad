@@ -1,0 +1,535 @@
+{"_schema": {"def row": "{code, title, book}", "fact row": "{id, code, field, value, source: page | draft | ruling | plan, file, quote?}", "code": "CH-<book>-<chapter>, current book numbering. A planned chapter with no prose still gets a code.", "sources": "page = approved manuscript (Book 1 v1.2). draft = written prose not yet approved (Book 2 draft); ranks below a ruling. plan = beat sheet or outline, 'per the files'.", "rules": "POV and location for Book 1 come from STRUCTURE_MAP.jsonl / CHAPTER_INDEX.yaml (setup-pass draft, read from openings). 'not read' means nobody has read the chapter for that field yet; it is a gap, not a blank."}}
+{"code": "CH-1-01", "title": "Book 1, chapter 01", "book": 1}
+{"id": "C-0001", "code": "CH-1-01", "field": "file", "value": "6_manuscript/book_1/first_edition_clean/chapter_01.txt", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_01.txt"}
+{"id": "C-0002", "code": "CH-1-01", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_01.txt"}
+{"id": "C-0003", "code": "CH-1-01", "field": "pov", "value": "Firas", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0004", "code": "CH-1-01", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0005", "code": "CH-1-01", "field": "location", "value": "Caledonia rooftops; Little Poland", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0006", "code": "CH-1-01", "field": "words", "value": 2146, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0007", "code": "CH-1-01", "field": "structure_note", "value": "Opens in a narrator's voice describing Caledonia, intercut with a Carl Tucker broadcast (lines 5-16). Settles on Firas from line 14 and stays with him. [draft 2026-12-18, confidence medium]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-02", "title": "Book 1, chapter 02", "book": 1}
+{"id": "C-0008", "code": "CH-1-02", "field": "file", "value": "6_manuscript/book_1/first_edition_clean/chapter_02.txt", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_02.txt"}
+{"id": "C-0009", "code": "CH-1-02", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_02.txt"}
+{"id": "C-0010", "code": "CH-1-02", "field": "pov", "value": "omniscient", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0011", "code": "CH-1-02", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0012", "code": "CH-1-02", "field": "location", "value": "Glacial National Park, Montana", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0013", "code": "CH-1-02", "field": "words", "value": 3232, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0014", "code": "CH-1-02", "field": "structure_note", "value": "Bacchus family flashback told from above the family ('They didn't often allow their children…'). Moves among Faraz, Ahdia and Firas. [draft 2026-12-18, confidence medium]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-03", "title": "Book 1, chapter 03", "book": 1}
+{"id": "C-0015", "code": "CH-1-03", "field": "file", "value": "6_manuscript/book_1/first_edition_clean/chapter_03.txt", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_03.txt"}
+{"id": "C-0016", "code": "CH-1-03", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_03.txt"}
+{"id": "C-0017", "code": "CH-1-03", "field": "pov", "value": "Ahdia", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0018", "code": "CH-1-03", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0019", "code": "CH-1-03", "field": "location", "value": "Ahdia's penthouse", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0020", "code": "CH-1-03", "field": "words", "value": 2665, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0021", "code": "CH-1-03", "field": "structure_note", "value": "Opens on 'she' waking; named Ahdia at line 8. Sections at 49 and 81 stay with her. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-04", "title": "Book 1, chapter 04", "book": 1}
+{"id": "C-0022", "code": "CH-1-04", "field": "file", "value": "6_manuscript/book_1/first_edition_clean/chapter_04.txt", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_04.txt"}
+{"id": "C-0023", "code": "CH-1-04", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_04.txt"}
+{"id": "C-0024", "code": "CH-1-04", "field": "pov", "value": "intercut Ahdia/Firas/Ruth", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0025", "code": "CH-1-04", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0026", "code": "CH-1-04", "field": "location", "value": "Ahdia's penthouse", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0027", "code": "CH-1-04", "field": "words", "value": 2159, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0028", "code": "CH-1-04", "field": "structure_note", "value": "Line 5-7 is Ahdia; line 8 moves inside Firas in one sentence. Lines 48-67 are Ruth telling the team's origin to Ahdia, unquoted, in FIRST PERSON from line 49. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-05", "title": "Book 1, chapter 05", "book": 1}
+{"id": "C-0029", "code": "CH-1-05", "field": "file", "value": "6_manuscript/book_1/first_edition_clean/chapter_05.txt", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_05.txt"}
+{"id": "C-0030", "code": "CH-1-05", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_05.txt"}
+{"id": "C-0031", "code": "CH-1-05", "field": "pov", "value": "intercut Ahdia/Ruth", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0032", "code": "CH-1-05", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0033", "code": "CH-1-05", "field": "location", "value": "Ahdia's penthouse", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0034", "code": "CH-1-05", "field": "words", "value": 2226, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0035", "code": "CH-1-05", "field": "structure_note", "value": "Dialogue-led. Ahdia's read at lines 47 and 50; Ruth's interior at line 51. [draft 2026-12-18, confidence medium]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-06", "title": "Book 1, chapter 06", "book": 1}
+{"id": "C-0036", "code": "CH-1-06", "field": "file", "value": "6_manuscript/book_1/first_edition_clean/chapter_06.txt", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_06.txt"}
+{"id": "C-0037", "code": "CH-1-06", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_06.txt"}
+{"id": "C-0038", "code": "CH-1-06", "field": "pov", "value": "Ahdia", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0039", "code": "CH-1-06", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0040", "code": "CH-1-06", "field": "location", "value": "the warehouse", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0041", "code": "CH-1-06", "field": "words", "value": 1841, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0042", "code": "CH-1-06", "field": "structure_note", "value": "Opens on Ahdia at the warehouse door and follows her reasoning. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-07", "title": "Book 1, chapter 07", "book": 1}
+{"id": "C-0043", "code": "CH-1-07", "field": "file", "value": "6_manuscript/book_1/first_edition_clean/chapter_07.txt", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_07.txt"}
+{"id": "C-0044", "code": "CH-1-07", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_07.txt"}
+{"id": "C-0045", "code": "CH-1-07", "field": "pov", "value": "Ahdia", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0046", "code": "CH-1-07", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0047", "code": "CH-1-07", "field": "location", "value": "the warehouse", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0048", "code": "CH-1-07", "field": "words", "value": 1835, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0049", "code": "CH-1-07", "field": "structure_note", "value": "Opening, the dream at lines 31-37 and the waking at 38-40 are Ahdia. The August baseline listed Ruth as most-named; Ruth carries the dialogue from line 41. [draft 2026-12-18, confidence medium]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-08", "title": "Book 1, chapter 08", "book": 1}
+{"id": "C-0050", "code": "CH-1-08", "field": "file", "value": "6_manuscript/book_1/first_edition_clean/chapter_08.txt", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_08.txt"}
+{"id": "C-0051", "code": "CH-1-08", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_08.txt"}
+{"id": "C-0052", "code": "CH-1-08", "field": "pov", "value": "Ruth", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0053", "code": "CH-1-08", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0054", "code": "CH-1-08", "field": "location", "value": "outside the warehouse", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0055", "code": "CH-1-08", "field": "words", "value": 551, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0056", "code": "CH-1-08", "field": "structure_note", "value": "'Ruth and the Go Squad dove'; lines 8-9 are her body and her view. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-09", "title": "Book 1, chapter 09", "book": 1}
+{"id": "C-0057", "code": "CH-1-09", "field": "file", "value": "6_manuscript/book_1/first_edition_clean/chapter_09.txt", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_09.txt"}
+{"id": "C-0058", "code": "CH-1-09", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_09.txt"}
+{"id": "C-0059", "code": "CH-1-09", "field": "pov", "value": "Ruth", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0060", "code": "CH-1-09", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0061", "code": "CH-1-09", "field": "location", "value": "Caledonia rooftop", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0062", "code": "CH-1-09", "field": "words", "value": 2215, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0063", "code": "CH-1-09", "field": "structure_note", "value": "Opens with present-tense narration of the city intercut with a Carl Tucker broadcast (lines 5-16). Ruth from line 17. Line 58 steps into Battlea for one sentence. [draft 2026-12-18, confidence medium]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-10", "title": "Book 1, chapter 10", "book": 1}
+{"id": "C-0064", "code": "CH-1-10", "field": "file", "value": "6_manuscript/book_1/first_edition_clean/chapter_10.txt", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_10.txt"}
+{"id": "C-0065", "code": "CH-1-10", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_10.txt"}
+{"id": "C-0066", "code": "CH-1-10", "field": "pov", "value": "intercut Ruth/Gloom Girl/Battlea", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0067", "code": "CH-1-10", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0068", "code": "CH-1-10", "field": "location", "value": "Caledonia streets and rooftops", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0069", "code": "CH-1-10", "field": "words", "value": 1924, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0070", "code": "CH-1-10", "field": "structure_note", "value": "Ruth watches through binoculars (27-29, 34); lines 24-26 and 30-33 run at street level with Gloom Girl and Battlea, out of her sight. [draft 2026-12-18, confidence medium]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-11", "title": "Book 1, chapter 11", "book": 1}
+{"id": "C-0071", "code": "CH-1-11", "field": "file", "value": "6_manuscript/book_1/first_edition_clean/chapter_11.txt", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_11.txt"}
+{"id": "C-0072", "code": "CH-1-11", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/first_edition_clean/chapter_11.txt"}
+{"id": "C-0073", "code": "CH-1-11", "field": "pov", "value": "Leah", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0074", "code": "CH-1-11", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0075", "code": "CH-1-11", "field": "location", "value": "Caledonia streets; construction yard", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0076", "code": "CH-1-11", "field": "words", "value": 1960, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0077", "code": "CH-1-11", "field": "structure_note", "value": "Named Battlea throughout; 'A selfish part of her was relieved' (line 6). [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-12", "title": "Book 1, chapter 12", "book": 1}
+{"id": "C-0078", "code": "CH-1-12", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_12_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_12_metric_v1.txt"}
+{"id": "C-0079", "code": "CH-1-12", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_12_metric_v1.txt"}
+{"id": "C-0080", "code": "CH-1-12", "field": "pov", "value": "Firas", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0081", "code": "CH-1-12", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0082", "code": "CH-1-12", "field": "location", "value": "Parkour Academy", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0083", "code": "CH-1-12", "field": "words", "value": 2212, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0084", "code": "CH-1-12", "field": "structure_note", "value": "Line 5: 'He had picked the box because sitting on it looked voluntary.' One break at 137. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-13", "title": "Book 1, chapter 13", "book": 1}
+{"id": "C-0085", "code": "CH-1-13", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_13_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_13_metric_v1.txt"}
+{"id": "C-0086", "code": "CH-1-13", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_13_metric_v1.txt"}
+{"id": "C-0087", "code": "CH-1-13", "field": "pov", "value": "Ahdia", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0088", "code": "CH-1-13", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0089", "code": "CH-1-13", "field": "location", "value": "Academy roof", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0090", "code": "CH-1-13", "field": "words", "value": 2799, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0091", "code": "CH-1-13", "field": "structure_note", "value": "Opens on 'she' mid-translocation; named Ahdia at line 5. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-14a", "title": "Book 1, chapter 14a", "book": 1}
+{"id": "C-0092", "code": "CH-1-14a", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_14a_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_14a_metric_v1.txt"}
+{"id": "C-0093", "code": "CH-1-14a", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_14a_metric_v1.txt"}
+{"id": "C-0094", "code": "CH-1-14a", "field": "pov", "value": "Ahdia", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0095", "code": "CH-1-14a", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0096", "code": "CH-1-14a", "field": "location", "value": "Academy roof; CADENS facility", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0097", "code": "CH-1-14a", "field": "words", "value": 2010, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0098", "code": "CH-1-14a", "field": "structure_note", "value": "Bourn seen from outside; 'she knew what the universe planned to do with her' (33). [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-14b", "title": "Book 1, chapter 14b", "book": 1}
+{"id": "C-0099", "code": "CH-1-14b", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_14b_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_14b_metric_v1.txt"}
+{"id": "C-0100", "code": "CH-1-14b", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_14b_metric_v1.txt"}
+{"id": "C-0101", "code": "CH-1-14b", "field": "pov", "value": "Ahdia", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0102", "code": "CH-1-14b", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0103", "code": "CH-1-14b", "field": "location", "value": "Ahdia's penthouse; CADENS facility", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0104", "code": "CH-1-14b", "field": "words", "value": 3769, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0105", "code": "CH-1-14b", "field": "structure_note", "value": "Opens on Ahdia and the mug; all four sections stay with her. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-15", "title": "Book 1, chapter 15", "book": 1}
+{"id": "C-0106", "code": "CH-1-15", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_15_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_15_metric_v1.txt"}
+{"id": "C-0107", "code": "CH-1-15", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_15_metric_v1.txt"}
+{"id": "C-0108", "code": "CH-1-15", "field": "pov", "value": "Ahdia", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0109", "code": "CH-1-15", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0110", "code": "CH-1-15", "field": "location", "value": "CADENS facility", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0111", "code": "CH-1-15", "field": "words", "value": 4224, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0112", "code": "CH-1-15", "field": "structure_note", "value": "Line 3: 'two seconds was all the rehearsal she was going to get.' [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-16", "title": "Book 1, chapter 16", "book": 1}
+{"id": "C-0113", "code": "CH-1-16", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_16_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_16_metric_v1.txt"}
+{"id": "C-0114", "code": "CH-1-16", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_16_metric_v1.txt"}
+{"id": "C-0115", "code": "CH-1-16", "field": "pov", "value": "Ahdia", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0116", "code": "CH-1-16", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0117", "code": "CH-1-16", "field": "location", "value": "CADENS surveillance floor", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0118", "code": "CH-1-16", "field": "words", "value": 2250, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0119", "code": "CH-1-16", "field": "structure_note", "value": "Ahdia watching the team on the feeds; ten breaks, all hers. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-17", "title": "SETTING THE TRAP", "book": 1}
+{"id": "C-0120", "code": "CH-1-17", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_17_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_17_metric_v1.txt"}
+{"id": "C-0121", "code": "CH-1-17", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_17_metric_v1.txt"}
+{"id": "C-0122", "code": "CH-1-17", "field": "pov", "value": "Kain", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0123", "code": "CH-1-17", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0124", "code": "CH-1-17", "field": "location", "value": "Kain's tower", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0125", "code": "CH-1-17", "field": "words", "value": 3492, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0126", "code": "CH-1-17", "field": "structure_note", "value": "Titled 'SETTING THE TRAP' in the file. Kain throughout; closes on a phone call (249). [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-18", "title": "Book 1, chapter 18", "book": 1}
+{"id": "C-0127", "code": "CH-1-18", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_18_metric_v3.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_18_metric_v3.txt"}
+{"id": "C-0128", "code": "CH-1-18", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_18_metric_v3.txt"}
+{"id": "C-0129", "code": "CH-1-18", "field": "pov", "value": "Ruth", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0130", "code": "CH-1-18", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0131", "code": "CH-1-18", "field": "location", "value": "staging roof, District 7 docks", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0132", "code": "CH-1-18", "field": "words", "value": 2092, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0133", "code": "CH-1-18", "field": "structure_note", "value": "'Ruth knelt at the parapet with the schematics folded on her thigh.' [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-19", "title": "Book 1, chapter 19", "book": 1}
+{"id": "C-0134", "code": "CH-1-19", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_19_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_19_metric_v1.txt"}
+{"id": "C-0135", "code": "CH-1-19", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_19_metric_v1.txt"}
+{"id": "C-0136", "code": "CH-1-19", "field": "pov", "value": "Ruth", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0137", "code": "CH-1-19", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0138", "code": "CH-1-19", "field": "location", "value": "the docks; CADENS facility", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0139", "code": "CH-1-19", "field": "words", "value": 2539, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0140", "code": "CH-1-19", "field": "structure_note", "value": "'Ruth closed her eyes.' Continues after the breaks at 15 and 159. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-20", "title": "Book 1, chapter 20", "book": 1}
+{"id": "C-0141", "code": "CH-1-20", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_20_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_20_metric_v1.txt"}
+{"id": "C-0142", "code": "CH-1-20", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_20_metric_v1.txt"}
+{"id": "C-0143", "code": "CH-1-20", "field": "pov", "value": "intercut Ruth/Ahdia", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0144", "code": "CH-1-20", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0145", "code": "CH-1-20", "field": "location", "value": "CADENS facility", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0146", "code": "CH-1-20", "field": "words", "value": 3298, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0147", "code": "CH-1-20", "field": "structure_note", "value": "Ruth to line 179. From line 181 Ahdia wakes ('The ceiling was white'). [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-21", "title": "Book 1, chapter 21", "book": 1}
+{"id": "C-0148", "code": "CH-1-21", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_21_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_21_metric_v1.txt"}
+{"id": "C-0149", "code": "CH-1-21", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_21_metric_v1.txt"}
+{"id": "C-0150", "code": "CH-1-21", "field": "pov", "value": "Tess", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0151", "code": "CH-1-21", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0152", "code": "CH-1-21", "field": "location", "value": "Parkour Academy; parking structure by Kain's mansion", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0153", "code": "CH-1-21", "field": "words", "value": 3741, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0154", "code": "CH-1-21", "field": "structure_note", "value": "Tess filming herself above the Academy office; five breaks, all hers, including the feed-watching at 123 and 189. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-22", "title": "Book 1, chapter 22", "book": 1}
+{"id": "C-0155", "code": "CH-1-22", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_22_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_22_metric_v1.txt"}
+{"id": "C-0156", "code": "CH-1-22", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_22_metric_v1.txt"}
+{"id": "C-0157", "code": "CH-1-22", "field": "pov", "value": "Tess", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0158", "code": "CH-1-22", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0159", "code": "CH-1-22", "field": "location", "value": "Kain's mansion; alley", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0160", "code": "CH-1-22", "field": "words", "value": 3454, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0161", "code": "CH-1-22", "field": "structure_note", "value": "Line 1: 'Tess heard both from two blocks east.' [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-23", "title": "Book 1, chapter 23", "book": 1}
+{"id": "C-0162", "code": "CH-1-23", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_23_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_23_metric_v1.txt"}
+{"id": "C-0163", "code": "CH-1-23", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_23_metric_v1.txt"}
+{"id": "C-0164", "code": "CH-1-23", "field": "pov", "value": "Ruth", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0165", "code": "CH-1-23", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0166", "code": "CH-1-23", "field": "location", "value": "transport; CADENS facility", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0167", "code": "CH-1-23", "field": "words", "value": 2573, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0168", "code": "CH-1-23", "field": "structure_note", "value": "Line 1: 'she made herself hold it'; line 69: 'His file had taken her four minutes.' [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-24", "title": "Book 1, chapter 24", "book": 1}
+{"id": "C-0169", "code": "CH-1-24", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_24_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_24_metric_v1.txt"}
+{"id": "C-0170", "code": "CH-1-24", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_24_metric_v1.txt"}
+{"id": "C-0171", "code": "CH-1-24", "field": "pov", "value": "intercut Ahdia/Ruth", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0172", "code": "CH-1-24", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0173", "code": "CH-1-24", "field": "location", "value": "CADENS medical bay; Main Street", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0174", "code": "CH-1-24", "field": "words", "value": 2008, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0175", "code": "CH-1-24", "field": "structure_note", "value": "Ahdia in the reversed-time sequence and waking (43). The last section (161-) is seen from the street; line 171 'the ruin of her throat' is Ruth. [draft 2026-12-18, confidence medium]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-25", "title": "Book 1, chapter 25", "book": 1}
+{"id": "C-0176", "code": "CH-1-25", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_25_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_25_metric_v1.txt"}
+{"id": "C-0177", "code": "CH-1-25", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_25_metric_v1.txt"}
+{"id": "C-0178", "code": "CH-1-25", "field": "pov", "value": "Ruth", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0179", "code": "CH-1-25", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0180", "code": "CH-1-25", "field": "location", "value": "Main Street", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0181", "code": "CH-1-25", "field": "words", "value": 1206, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0182", "code": "CH-1-25", "field": "structure_note", "value": "'Ruth watched it happen' (5); 'Ruth read the panic' (11). [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-26", "title": "Book 1, chapter 26", "book": 1}
+{"id": "C-0183", "code": "CH-1-26", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_26_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_26_metric_v1.txt"}
+{"id": "C-0184", "code": "CH-1-26", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_26_metric_v1.txt"}
+{"id": "C-0185", "code": "CH-1-26", "field": "pov", "value": "Ahdia", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0186", "code": "CH-1-26", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0187", "code": "CH-1-26", "field": "location", "value": "Main Street", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0188", "code": "CH-1-26", "field": "words", "value": 3023, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0189", "code": "CH-1-26", "field": "structure_note", "value": "Unnamed 'she' in the gown, watching herself from the left; Ruth and Kain are seen from outside. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-27", "title": "Book 1, chapter 27", "book": 1}
+{"id": "C-0190", "code": "CH-1-27", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_27_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_27_metric_v1.txt"}
+{"id": "C-0191", "code": "CH-1-27", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_27_metric_v1.txt"}
+{"id": "C-0192", "code": "CH-1-27", "field": "pov", "value": "Kain", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0193", "code": "CH-1-27", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0194", "code": "CH-1-27", "field": "location", "value": "Main Street", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0195", "code": "CH-1-27", "field": "words", "value": 1212, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0196", "code": "CH-1-27", "field": "structure_note", "value": "'They came off the buildings at him'; line 5 prices the attack from inside Kain. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-28", "title": "Book 1, chapter 28", "book": 1}
+{"id": "C-0197", "code": "CH-1-28", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_28_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_28_metric_v1.txt"}
+{"id": "C-0198", "code": "CH-1-28", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_28_metric_v1.txt"}
+{"id": "C-0199", "code": "CH-1-28", "field": "pov", "value": "Ahdia", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0200", "code": "CH-1-28", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0201", "code": "CH-1-28", "field": "location", "value": "Main Street", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0202", "code": "CH-1-28", "field": "words", "value": 1665, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0203", "code": "CH-1-28", "field": "structure_note", "value": "Named at line 3: 'Ahdia had been standing in the middle of that ring.' [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-29", "title": "Book 1, chapter 29", "book": 1}
+{"id": "C-0204", "code": "CH-1-29", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_29_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_29_metric_v1.txt"}
+{"id": "C-0205", "code": "CH-1-29", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_29_metric_v1.txt"}
+{"id": "C-0206", "code": "CH-1-29", "field": "pov", "value": "Ahdia", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0207", "code": "CH-1-29", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0208", "code": "CH-1-29", "field": "location", "value": "Main Street; the crater", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0209", "code": "CH-1-29", "field": "words", "value": 2282, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0210", "code": "CH-1-29", "field": "structure_note", "value": "Unnamed 'she' at the opening; Ruth 'had her arm' (15); addressed as Ahdia at 155. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-1-30", "title": "Book 1, chapter 30", "book": 1}
+{"id": "C-0211", "code": "CH-1-30", "field": "file", "value": "6_manuscript/book_1/rewrite_pilot/chapter_30_metric_v1.txt", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_30_metric_v1.txt"}
+{"id": "C-0212", "code": "CH-1-30", "field": "status", "value": "written (v1.2 source)", "source": "page", "file": "6_manuscript/book_1/rewrite_pilot/chapter_30_metric_v1.txt"}
+{"id": "C-0213", "code": "CH-1-30", "field": "pov", "value": "intercut Ahdia/Ruth/Ryu/Kain", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0214", "code": "CH-1-30", "field": "tense", "value": "past", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0215", "code": "CH-1-30", "field": "location", "value": "CADENS facility; the team's room; rooftop; Kain's studio", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0216", "code": "CH-1-30", "field": "words", "value": 4280, "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"id": "C-0217", "code": "CH-1-30", "field": "structure_note", "value": "Ahdia with Ryu and Bourn (1-123); Ruth and the team (125-195); Ryu with Bourn (197-283); the team with Ahdia arriving (285-321); the roof (323-365); Kain's broadcast (367-). The v1.2 build sets the last section as the Epilogue. [draft 2026-12-18, confidence high]", "source": "page", "file": "ledger/STRUCTURE_MAP.jsonl"}
+{"code": "CH-2-01", "title": "Chapter 1: The Riot", "book": 2}
+{"id": "C-0218", "code": "CH-2-01", "field": "file", "value": "6_manuscript/book_2/chapter_01.md", "source": "draft", "file": "6_manuscript/book_2/chapter_01.md", "quote": "Chapter 1: The Riot"}
+{"id": "C-0219", "code": "CH-2-01", "field": "status", "value": "draft prose", "source": "draft", "file": "6_manuscript/book_2/chapter_01.md"}
+{"id": "C-0220", "code": "CH-2-01", "field": "words", "value": 8680, "source": "draft", "file": "6_manuscript/book_2/chapter_01.md"}
+{"id": "C-0221", "code": "CH-2-01", "field": "scenes", "value": 5, "source": "draft", "file": "6_manuscript/book_2/chapter_01.md"}
+{"id": "C-0222", "code": "CH-2-01", "field": "pov", "value": "not read", "source": "draft"}
+{"id": "C-0224", "code": "CH-2-01", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_1_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_1_STRUCTURE.md"}
+{"code": "CH-2-02", "title": "Chapter 2: The Assassination", "book": 2}
+{"id": "C-0225", "code": "CH-2-02", "field": "file", "value": "6_manuscript/book_2/chapter_02.md", "source": "draft", "file": "6_manuscript/book_2/chapter_02.md", "quote": "Chapter 2: The Assassination"}
+{"id": "C-0226", "code": "CH-2-02", "field": "status", "value": "draft prose", "source": "draft", "file": "6_manuscript/book_2/chapter_02.md"}
+{"id": "C-0227", "code": "CH-2-02", "field": "words", "value": 10887, "source": "draft", "file": "6_manuscript/book_2/chapter_02.md"}
+{"id": "C-0228", "code": "CH-2-02", "field": "scenes", "value": 6, "source": "draft", "file": "6_manuscript/book_2/chapter_02.md"}
+{"id": "C-0229", "code": "CH-2-02", "field": "pov", "value": "not read", "source": "draft"}
+{"id": "C-0231", "code": "CH-2-02", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_2_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_2_STRUCTURE.md"}
+{"code": "CH-2-03", "title": "Chapter 3: The Gaps", "book": 2}
+{"id": "C-0232", "code": "CH-2-03", "field": "file", "value": "6_manuscript/book_2/chapter_03.md", "source": "draft", "file": "6_manuscript/book_2/chapter_03.md", "quote": "Chapter 3: The Gaps"}
+{"id": "C-0233", "code": "CH-2-03", "field": "status", "value": "draft prose", "source": "draft", "file": "6_manuscript/book_2/chapter_03.md"}
+{"id": "C-0234", "code": "CH-2-03", "field": "words", "value": 3723, "source": "draft", "file": "6_manuscript/book_2/chapter_03.md"}
+{"id": "C-0235", "code": "CH-2-03", "field": "scenes", "value": 3, "source": "draft", "file": "6_manuscript/book_2/chapter_03.md"}
+{"id": "C-0236", "code": "CH-2-03", "field": "alternate_version", "value": "6_manuscript/book_2/chapter_03_MANIFEST_VERSION.md", "source": "draft", "file": "6_manuscript/book_2/chapter_03_MANIFEST_VERSION.md"}
+{"id": "C-0237", "code": "CH-2-03", "field": "pov", "value": "not read", "source": "draft"}
+{"id": "C-0239", "code": "CH-2-03", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_3_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_3_STRUCTURE.md"}
+{"code": "CH-2-04", "title": "Book 2, chapter 4", "book": 2}
+{"id": "C-0240", "code": "CH-2-04", "field": "file", "value": "6_manuscript/book_2/chapter_04.md", "source": "draft", "file": "6_manuscript/book_2/chapter_04.md"}
+{"id": "C-0241", "code": "CH-2-04", "field": "status", "value": "draft prose", "source": "draft", "file": "6_manuscript/book_2/chapter_04.md"}
+{"id": "C-0242", "code": "CH-2-04", "field": "words", "value": 2699, "source": "draft", "file": "6_manuscript/book_2/chapter_04.md"}
+{"id": "C-0243", "code": "CH-2-04", "field": "scenes", "value": 3, "source": "draft", "file": "6_manuscript/book_2/chapter_04.md"}
+{"id": "C-0244", "code": "CH-2-04", "field": "alternate_version", "value": "6_manuscript/book_2/chapter_04_MANIFEST_VERSION.md", "source": "draft", "file": "6_manuscript/book_2/chapter_04_MANIFEST_VERSION.md"}
+{"id": "C-0245", "code": "CH-2-04", "field": "pov", "value": "not read", "source": "draft"}
+{"id": "C-0247", "code": "CH-2-04", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_4_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_4_STRUCTURE.md"}
+{"code": "CH-2-05", "title": "Chapter 5: Where Is Ahdia?", "book": 2}
+{"id": "C-0248", "code": "CH-2-05", "field": "file", "value": "6_manuscript/book_2/chapter_05.md", "source": "draft", "file": "6_manuscript/book_2/chapter_05.md", "quote": "Chapter 5: Where Is Ahdia?"}
+{"id": "C-0249", "code": "CH-2-05", "field": "status", "value": "draft prose", "source": "draft", "file": "6_manuscript/book_2/chapter_05.md"}
+{"id": "C-0250", "code": "CH-2-05", "field": "words", "value": 2968, "source": "draft", "file": "6_manuscript/book_2/chapter_05.md"}
+{"id": "C-0251", "code": "CH-2-05", "field": "scenes", "value": 6, "source": "draft", "file": "6_manuscript/book_2/chapter_05.md"}
+{"id": "C-0252", "code": "CH-2-05", "field": "pov", "value": "not read", "source": "draft"}
+{"id": "C-0254", "code": "CH-2-05", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_5_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_5_STRUCTURE.md"}
+{"id": "C-0255", "code": "CH-2-05", "field": "month", "value": "1 (late Month 1, showing Ahdia's first absence)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_5_STRUCTURE.md", "quote": "**Month:** 1 (late Month 1, showing Ahdia's first absence)"}
+{"id": "C-0256", "code": "CH-2-05", "field": "pov", "value": "Go Squad (Ruth leading, Ahdia notably absent)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_5_STRUCTURE.md", "quote": "**POV:** Go Squad (Ruth leading, Ahdia notably absent)"}
+{"id": "C-0257", "code": "CH-2-05", "field": "central_question", "value": "Where is Ahdia when the team needs her?", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_5_STRUCTURE.md", "quote": "**Central Question:** Where is Ahdia when the team needs her?"}
+{"code": "CH-2-06", "title": "Chapter 6: Rest and Recovery", "book": 2}
+{"id": "C-0258", "code": "CH-2-06", "field": "file", "value": "6_manuscript/book_2/chapter_06.md", "source": "draft", "file": "6_manuscript/book_2/chapter_06.md", "quote": "Chapter 6: Rest and Recovery"}
+{"id": "C-0259", "code": "CH-2-06", "field": "status", "value": "draft prose", "source": "draft", "file": "6_manuscript/book_2/chapter_06.md"}
+{"id": "C-0260", "code": "CH-2-06", "field": "words", "value": 2288, "source": "draft", "file": "6_manuscript/book_2/chapter_06.md"}
+{"id": "C-0261", "code": "CH-2-06", "field": "scenes", "value": 2, "source": "draft", "file": "6_manuscript/book_2/chapter_06.md"}
+{"id": "C-0262", "code": "CH-2-06", "field": "pov", "value": "not read", "source": "draft"}
+{"id": "C-0264", "code": "CH-2-06", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_6_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_6_STRUCTURE.md"}
+{"code": "CH-2-07", "title": "Chapter 7: Concerns and Shared Trauma", "book": 2}
+{"id": "C-0265", "code": "CH-2-07", "field": "file", "value": "6_manuscript/book_2/chapter_07.md", "source": "draft", "file": "6_manuscript/book_2/chapter_07.md", "quote": "Chapter 7: Concerns and Shared Trauma"}
+{"id": "C-0266", "code": "CH-2-07", "field": "status", "value": "draft prose", "source": "draft", "file": "6_manuscript/book_2/chapter_07.md"}
+{"id": "C-0267", "code": "CH-2-07", "field": "words", "value": 1902, "source": "draft", "file": "6_manuscript/book_2/chapter_07.md"}
+{"id": "C-0268", "code": "CH-2-07", "field": "scenes", "value": 2, "source": "draft", "file": "6_manuscript/book_2/chapter_07.md"}
+{"id": "C-0269", "code": "CH-2-07", "field": "pov", "value": "not read", "source": "draft"}
+{"id": "C-0271", "code": "CH-2-07", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_7_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_7_STRUCTURE.md"}
+{"code": "CH-2-08", "title": "Chapter 8: The First Line Crossed", "book": 2}
+{"id": "C-0272", "code": "CH-2-08", "field": "file", "value": "6_manuscript/book_2/chapter_08.md", "source": "draft", "file": "6_manuscript/book_2/chapter_08.md", "quote": "Chapter 8: The First Line Crossed"}
+{"id": "C-0273", "code": "CH-2-08", "field": "status", "value": "draft prose", "source": "draft", "file": "6_manuscript/book_2/chapter_08.md"}
+{"id": "C-0274", "code": "CH-2-08", "field": "words", "value": 2786, "source": "draft", "file": "6_manuscript/book_2/chapter_08.md"}
+{"id": "C-0275", "code": "CH-2-08", "field": "scenes", "value": 3, "source": "draft", "file": "6_manuscript/book_2/chapter_08.md"}
+{"id": "C-0276", "code": "CH-2-08", "field": "pov", "value": "not read", "source": "draft"}
+{"id": "C-0278", "code": "CH-2-08", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_8_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_8_STRUCTURE.md"}
+{"code": "CH-2-09", "title": "Chapter 9: Building the Case", "book": 2}
+{"id": "C-0279", "code": "CH-2-09", "field": "file", "value": "6_manuscript/book_2/chapter_09.md", "source": "draft", "file": "6_manuscript/book_2/chapter_09.md", "quote": "Chapter 9: Building the Case"}
+{"id": "C-0280", "code": "CH-2-09", "field": "status", "value": "draft prose", "source": "draft", "file": "6_manuscript/book_2/chapter_09.md"}
+{"id": "C-0281", "code": "CH-2-09", "field": "words", "value": 2763, "source": "draft", "file": "6_manuscript/book_2/chapter_09.md"}
+{"id": "C-0282", "code": "CH-2-09", "field": "scenes", "value": 5, "source": "draft", "file": "6_manuscript/book_2/chapter_09.md"}
+{"id": "C-0283", "code": "CH-2-09", "field": "pov", "value": "not read", "source": "draft"}
+{"id": "C-0285", "code": "CH-2-09", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_9_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_9_STRUCTURE.md"}
+{"code": "CH-2-10", "title": "Chapter 10: Language Shapes Thought", "book": 2}
+{"id": "C-0286", "code": "CH-2-10", "field": "file", "value": "6_manuscript/book_2/chapter_10.md", "source": "draft", "file": "6_manuscript/book_2/chapter_10.md", "quote": "Chapter 10: Language Shapes Thought"}
+{"id": "C-0287", "code": "CH-2-10", "field": "status", "value": "draft prose", "source": "draft", "file": "6_manuscript/book_2/chapter_10.md"}
+{"id": "C-0288", "code": "CH-2-10", "field": "words", "value": 1913, "source": "draft", "file": "6_manuscript/book_2/chapter_10.md"}
+{"id": "C-0289", "code": "CH-2-10", "field": "scenes", "value": 5, "source": "draft", "file": "6_manuscript/book_2/chapter_10.md"}
+{"id": "C-0290", "code": "CH-2-10", "field": "pov", "value": "not read", "source": "draft"}
+{"id": "C-0292", "code": "CH-2-10", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_10_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_10_STRUCTURE.md"}
+{"id": "C-0293", "code": "CH-2-10", "field": "pov", "value": "Leah Turner", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_10_STRUCTURE.md", "quote": "**POV:** Leah Turner"}
+{"code": "CH-2-11", "title": "Chapter 11: Coordinated", "book": 2}
+{"id": "C-0294", "code": "CH-2-11", "field": "file", "value": "6_manuscript/book_2/chapter_11.md", "source": "draft", "file": "6_manuscript/book_2/chapter_11.md", "quote": "Chapter 11: Coordinated"}
+{"id": "C-0295", "code": "CH-2-11", "field": "status", "value": "draft prose", "source": "draft", "file": "6_manuscript/book_2/chapter_11.md"}
+{"id": "C-0296", "code": "CH-2-11", "field": "words", "value": 2182, "source": "draft", "file": "6_manuscript/book_2/chapter_11.md"}
+{"id": "C-0297", "code": "CH-2-11", "field": "scenes", "value": 6, "source": "draft", "file": "6_manuscript/book_2/chapter_11.md"}
+{"id": "C-0298", "code": "CH-2-11", "field": "pov", "value": "not read", "source": "draft"}
+{"id": "C-0300", "code": "CH-2-11", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_11_OUTLINE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_11_OUTLINE.md"}
+{"id": "C-0301", "code": "CH-2-11", "field": "month", "value": "5", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_11_OUTLINE.md", "quote": "**Month:** 5"}
+{"id": "C-0302", "code": "CH-2-11", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_11_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_11_STRUCTURE.md"}
+{"code": "CH-2-12", "title": "Chapter 12: Triage", "book": 2}
+{"id": "C-0303", "code": "CH-2-12", "field": "file", "value": "6_manuscript/book_2/chapter_12.md", "source": "draft", "file": "6_manuscript/book_2/chapter_12.md", "quote": "Chapter 12: Triage"}
+{"id": "C-0304", "code": "CH-2-12", "field": "status", "value": "draft prose", "source": "draft", "file": "6_manuscript/book_2/chapter_12.md"}
+{"id": "C-0305", "code": "CH-2-12", "field": "words", "value": 2423, "source": "draft", "file": "6_manuscript/book_2/chapter_12.md"}
+{"id": "C-0306", "code": "CH-2-12", "field": "scenes", "value": 6, "source": "draft", "file": "6_manuscript/book_2/chapter_12.md"}
+{"id": "C-0307", "code": "CH-2-12", "field": "pov", "value": "not read", "source": "draft"}
+{"id": "C-0309", "code": "CH-2-12", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_12_OUTLINE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_12_OUTLINE.md"}
+{"id": "C-0310", "code": "CH-2-12", "field": "month", "value": "5", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_12_OUTLINE.md", "quote": "**Month:** 5"}
+{"id": "C-0311", "code": "CH-2-12", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_12_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_12_STRUCTURE.md"}
+{"code": "CH-2-13", "title": "CHAPTER 13: [Title TBD] (Month 5)", "book": 2}
+{"id": "C-0312", "code": "CH-2-13", "field": "status", "value": "planned, no prose", "source": "plan"}
+{"id": "C-0313", "code": "CH-2-13", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_13_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_13_STRUCTURE.md"}
+{"code": "CH-2-14", "title": "Chapter 14: The Escalation", "book": 2}
+{"id": "C-0314", "code": "CH-2-14", "field": "status", "value": "planned, no prose", "source": "plan"}
+{"id": "C-0315", "code": "CH-2-14", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_14_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_14_STRUCTURE.md"}
+{"code": "CH-2-15", "title": "Chapter 15A: Black Tie Infiltration", "book": 2}
+{"id": "C-0316", "code": "CH-2-15", "field": "status", "value": "planned, no prose", "source": "plan"}
+{"id": "C-0317", "code": "CH-2-15", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_15A_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_15A_STRUCTURE.md"}
+{"id": "C-0318", "code": "CH-2-15", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_15B_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_15B_STRUCTURE.md"}
+{"code": "CH-2-16", "title": "CHAPTER 16: Team Convergence", "book": 2}
+{"id": "C-0319", "code": "CH-2-16", "field": "status", "value": "planned, no prose", "source": "plan"}
+{"id": "C-0320", "code": "CH-2-16", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_16_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_16_STRUCTURE.md"}
+{"id": "C-0321", "code": "CH-2-16", "field": "pov", "value": "Ensemble (team only, no civilians)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_16_STRUCTURE.md", "quote": "**POV:** Ensemble (team only, no civilians)"}
+{"code": "CH-2-17", "title": "Chapter 17: Treatment and Confrontation", "book": 2}
+{"id": "C-0322", "code": "CH-2-17", "field": "status", "value": "planned, no prose", "source": "plan"}
+{"id": "C-0323", "code": "CH-2-17", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_17_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_17_STRUCTURE.md"}
+{"id": "C-0324", "code": "CH-2-17", "field": "month", "value": "6-7 (Late Month 6)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_17_STRUCTURE.md", "quote": "**Month:** 6-7 (Late Month 6)"}
+{"id": "C-0325", "code": "CH-2-17", "field": "pov", "value": "Ruth Carter (primary)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_17_STRUCTURE.md", "quote": "**POV:** Ruth Carter (primary)"}
+{"code": "CH-2-18", "title": "Chapter 18: Breaking Pattern", "book": 2}
+{"id": "C-0326", "code": "CH-2-18", "field": "status", "value": "planned, no prose", "source": "plan"}
+{"id": "C-0327", "code": "CH-2-18", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_18_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_18_STRUCTURE.md"}
+{"id": "C-0328", "code": "CH-2-18", "field": "month", "value": "6-7 (Same day as Chapter 17, morning after confrontation)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_18_STRUCTURE.md", "quote": "**Month:** 6-7 (Same day as Chapter 17, morning after confrontation)"}
+{"id": "C-0329", "code": "CH-2-18", "field": "pov", "value": "Ruth Carter (primary), ensemble", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_18_STRUCTURE.md", "quote": "**POV:** Ruth Carter (primary), ensemble"}
+{"code": "CH-2-19", "title": "Chapter 19: Exile and Exhaustion", "book": 2}
+{"id": "C-0330", "code": "CH-2-19", "field": "status", "value": "planned, no prose", "source": "plan"}
+{"id": "C-0331", "code": "CH-2-19", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_19_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_19_STRUCTURE.md"}
+{"id": "C-0332", "code": "CH-2-19", "field": "month", "value": "6-7 (Friday night → Monday morning)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_19_STRUCTURE.md", "quote": "**Month:** 6-7 (Friday night → Monday morning)"}
+{"id": "C-0333", "code": "CH-2-19", "field": "pov", "value": "Omniscient → Ahdia → Ruth/Ryu → Ensemble", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_19_STRUCTURE.md", "quote": "**POV:** Omniscient → Ahdia → Ruth/Ryu → Ensemble"}
+{"code": "CH-2-20", "title": "Chapter 20: Confrontation and Distance", "book": 2}
+{"id": "C-0334", "code": "CH-2-20", "field": "status", "value": "planned, no prose", "source": "plan"}
+{"id": "C-0335", "code": "CH-2-20", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_20_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_20_STRUCTURE.md"}
+{"id": "C-0336", "code": "CH-2-20", "field": "month", "value": "6-7 (Saturday morning, day after Friday night Exile Island discovery)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_20_STRUCTURE.md", "quote": "**Month:** 6-7 (Saturday morning, day after Friday night Exile Island discovery)"}
+{"id": "C-0337", "code": "CH-2-20", "field": "pov", "value": "Ensemble (Go Squad only - no civilians)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_20_STRUCTURE.md", "quote": "**POV:** Ensemble (Go Squad only - no civilians)"}
+{"code": "CH-2-21", "title": "CHAPTER 21: The Leak", "book": 2}
+{"id": "C-0338", "code": "CH-2-21", "field": "status", "value": "planned, no prose", "source": "plan"}
+{"id": "C-0339", "code": "CH-2-21", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_21_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_21_STRUCTURE.md"}
+{"id": "C-0340", "code": "CH-2-21", "field": "month", "value": "7-8 (August, evidence compilation and public release)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_21_STRUCTURE.md", "quote": "**Month:** 7-8 (August, evidence compilation and public release)"}
+{"id": "C-0341", "code": "CH-2-21", "field": "pov", "value": "Ben (primary), ensemble scenes", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_21_STRUCTURE.md", "quote": "**POV:** Ben (primary), ensemble scenes"}
+{"code": "CH-2-22", "title": "CHAPTER 22: Truth Doesn't Matter", "book": 2}
+{"id": "C-0342", "code": "CH-2-22", "field": "status", "value": "planned, no prose", "source": "plan"}
+{"id": "C-0343", "code": "CH-2-22", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_22_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_22_STRUCTURE.md"}
+{"id": "C-0344", "code": "CH-2-22", "field": "month", "value": "9-10 (September-October, complete evidence backfire)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_22_STRUCTURE.md", "quote": "**Month:** 9-10 (September-October, complete evidence backfire)"}
+{"id": "C-0345", "code": "CH-2-22", "field": "pov", "value": "Ensemble (Ben, Tess, Leah focus), rotating perspectives", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_22_STRUCTURE.md", "quote": "**POV:** Ensemble (Ben, Tess, Leah focus), rotating perspectives"}
+{"code": "CH-2-23", "title": "CHAPTER 23: The Window Opens", "book": 2}
+{"id": "C-0346", "code": "CH-2-23", "field": "status", "value": "planned, no prose", "source": "plan"}
+{"id": "C-0347", "code": "CH-2-23", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_23_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_23_STRUCTURE.md"}
+{"id": "C-0348", "code": "CH-2-23", "field": "month", "value": "11 (Early November, 1 week before Election Night)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_23_STRUCTURE.md", "quote": "**Month:** 11 (Early November, 1 week before Election Night)"}
+{"id": "C-0349", "code": "CH-2-23", "field": "pov", "value": "Ensemble, multiple simultaneous threads", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_23_STRUCTURE.md", "quote": "**POV:** Ensemble, multiple simultaneous threads"}
+{"code": "CH-2-24", "title": "CHAPTER 24: Election Night", "book": 2}
+{"id": "C-0350", "code": "CH-2-24", "field": "status", "value": "planned, no prose", "source": "plan"}
+{"id": "C-0351", "code": "CH-2-24", "field": "beat_sheet", "value": "5_story_bibles/book_2/structure/Chapter_24_STRUCTURE.md", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_24_STRUCTURE.md"}
+{"id": "C-0352", "code": "CH-2-24", "field": "month", "value": "12 (November, Election Day/Night)", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_24_STRUCTURE.md", "quote": "**Month:** 12 (November, Election Day/Night)"}
+{"id": "C-0353", "code": "CH-2-24", "field": "pov", "value": "Ensemble (Ahdia focus during mission), election coverage interwoven", "source": "plan", "file": "5_story_bibles/book_2/structure/Chapter_24_STRUCTURE.md", "quote": "**POV:** Ensemble (Ahdia focus during mission), election coverage interwoven"}
+{"code": "CH-3-00", "title": "Book 3: no chapters defined", "book": 3}
+{"id": "C-0354", "code": "CH-3-00", "field": "status", "value": "no chapters defined; the working unit is the 28 chess moves (steward run), plus one flashback file", "source": "plan", "file": "5_story_bibles/book_3/structure/Chapter_20_SECRET_SUPERMAN_FLASHBACK.md"}
+{"code": "CH-4-02", "title": "BOOK 3 - CHAPTER 2 BEATS: The Aunt", "book": 4}
+{"id": "C-0355", "code": "CH-4-02", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter2_beats.md"}
+{"id": "C-0356", "code": "CH-4-02", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter2_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter2_beats.md"}
+{"id": "C-0357", "code": "CH-4-02", "field": "scenes", "value": 11, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter2_beats.md"}
+{"code": "CH-4-03", "title": "BOOK 3 - CHAPTER 3 BEATS: The Fugitives", "book": 4}
+{"id": "C-0358", "code": "CH-4-03", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter3_beats.md"}
+{"id": "C-0359", "code": "CH-4-03", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter3_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter3_beats.md"}
+{"id": "C-0360", "code": "CH-4-03", "field": "scenes", "value": 6, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter3_beats.md"}
+{"code": "CH-4-04", "title": "BOOK 3 - CHAPTER 4 BEATS: Split Screen", "book": 4}
+{"id": "C-0361", "code": "CH-4-04", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter4_beats.md"}
+{"id": "C-0362", "code": "CH-4-04", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter4_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter4_beats.md"}
+{"id": "C-0363", "code": "CH-4-04", "field": "scenes", "value": 8, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter4_beats.md"}
+{"code": "CH-4-05", "title": "BOOK 3 - CHAPTER 5 BEATS: The Administration", "book": 4}
+{"id": "C-0364", "code": "CH-4-05", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter5_beats.md"}
+{"id": "C-0365", "code": "CH-4-05", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter5_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter5_beats.md"}
+{"id": "C-0366", "code": "CH-4-05", "field": "scenes", "value": 10, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter5_beats.md"}
+{"code": "CH-4-06", "title": "BOOK 3 - CHAPTER 6 BEATS: The Message", "book": 4}
+{"id": "C-0367", "code": "CH-4-06", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter6_beats.md"}
+{"id": "C-0368", "code": "CH-4-06", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter6_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter6_beats.md"}
+{"id": "C-0369", "code": "CH-4-06", "field": "scenes", "value": 10, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter6_beats.md"}
+{"code": "CH-4-07", "title": "BOOK 3 - CHAPTER 7 BEATS: Too Late", "book": 4}
+{"id": "C-0370", "code": "CH-4-07", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter7_beats.md"}
+{"id": "C-0371", "code": "CH-4-07", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter7_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter7_beats.md"}
+{"id": "C-0372", "code": "CH-4-07", "field": "scenes", "value": 10, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter7_beats.md"}
+{"code": "CH-4-08", "title": "BOOK 3 - CHAPTER 8 BEATS: Abandonment", "book": 4}
+{"id": "C-0373", "code": "CH-4-08", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter8_beats.md"}
+{"id": "C-0374", "code": "CH-4-08", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter8_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter8_beats.md"}
+{"id": "C-0375", "code": "CH-4-08", "field": "scenes", "value": 12, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter8_beats.md"}
+{"code": "CH-4-09", "title": "BOOK 3 - CHAPTER 9 BEATS: Embodiment", "book": 4}
+{"id": "C-0376", "code": "CH-4-09", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter9_beats.md"}
+{"id": "C-0377", "code": "CH-4-09", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter9_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter9_beats.md"}
+{"id": "C-0378", "code": "CH-4-09", "field": "scenes", "value": 19, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter9_beats.md"}
+{"code": "CH-4-10", "title": "BOOK 3 - CHAPTER 10 BEATS: Found", "book": 4}
+{"id": "C-0379", "code": "CH-4-10", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter10_beats.md"}
+{"id": "C-0380", "code": "CH-4-10", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter10_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter10_beats.md"}
+{"id": "C-0381", "code": "CH-4-10", "field": "scenes", "value": 12, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter10_beats.md"}
+{"code": "CH-4-11", "title": "BOOK 3 - CHAPTER 11 BEATS: Instinct", "book": 4}
+{"id": "C-0382", "code": "CH-4-11", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter11_beats.md"}
+{"id": "C-0383", "code": "CH-4-11", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter11_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter11_beats.md"}
+{"id": "C-0384", "code": "CH-4-11", "field": "scenes", "value": 12, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter11_beats.md"}
+{"code": "CH-4-12", "title": "BOOK 3 - CHAPTER 12 BEATS: Impossible", "book": 4}
+{"id": "C-0385", "code": "CH-4-12", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter12_beats.md"}
+{"id": "C-0386", "code": "CH-4-12", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter12_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter12_beats.md"}
+{"id": "C-0387", "code": "CH-4-12", "field": "scenes", "value": 12, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter12_beats.md"}
+{"code": "CH-4-13", "title": "BOOK 3 - CHAPTER 13 BEATS: Shelter", "book": 4}
+{"id": "C-0388", "code": "CH-4-13", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter13_beats.md"}
+{"id": "C-0389", "code": "CH-4-13", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter13_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter13_beats.md"}
+{"id": "C-0390", "code": "CH-4-13", "field": "scenes", "value": 12, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter13_beats.md"}
+{"code": "CH-4-14", "title": "BOOK 3 - CHAPTER 14 BEATS: The Treatment", "book": 4}
+{"id": "C-0391", "code": "CH-4-14", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter14_beats.md"}
+{"id": "C-0392", "code": "CH-4-14", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter14_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter14_beats.md"}
+{"id": "C-0393", "code": "CH-4-14", "field": "scenes", "value": 13, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter14_beats.md"}
+{"code": "CH-4-15", "title": "CHAPTER 15: Maternal Observation", "book": 4}
+{"id": "C-0394", "code": "CH-4-15", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter15_beats.md"}
+{"id": "C-0395", "code": "CH-4-15", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter15_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter15_beats.md"}
+{"id": "C-0396", "code": "CH-4-15", "field": "scenes", "value": 0, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter15_beats.md"}
+{"code": "CH-4-16", "title": "BOOK 3 - CHAPTER 16 BEATS: Scattered", "book": 4}
+{"id": "C-0397", "code": "CH-4-16", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter16_beats.md"}
+{"id": "C-0398", "code": "CH-4-16", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter16_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter16_beats.md"}
+{"id": "C-0399", "code": "CH-4-16", "field": "scenes", "value": 18, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter16_beats.md"}
+{"code": "CH-4-17", "title": "BOOK 3 - CHAPTER 17 BEATS: Prowling", "book": 4}
+{"id": "C-0400", "code": "CH-4-17", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter17_beats.md"}
+{"id": "C-0401", "code": "CH-4-17", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter17_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter17_beats.md"}
+{"id": "C-0402", "code": "CH-4-17", "field": "scenes", "value": 12, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter17_beats.md"}
+{"code": "CH-4-18", "title": "BOOK 3 - CHAPTER 18 BEATS: Shadows", "book": 4}
+{"id": "C-0403", "code": "CH-4-18", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter18_beats.md"}
+{"id": "C-0404", "code": "CH-4-18", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter18_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter18_beats.md"}
+{"id": "C-0405", "code": "CH-4-18", "field": "scenes", "value": 12, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter18_beats.md"}
+{"code": "CH-4-19", "title": "BOOK 3 - CHAPTER 19 BEATS: Through the Rift", "book": 4}
+{"id": "C-0406", "code": "CH-4-19", "field": "status", "value": "planned, beats only (file still says 'Book 3')", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter19_beats.md"}
+{"id": "C-0407", "code": "CH-4-19", "field": "beat_sheet", "value": "5_story_bibles/book_4/book3_chapter19_beats.md", "source": "plan", "file": "5_story_bibles/book_4/book3_chapter19_beats.md"}
+{"id": "C-0408", "code": "CH-4-19", "field": "scenes", "value": 14, "source": "plan", "file": "5_story_bibles/book_4/book3_chapter19_beats.md"}
+{"id": "C-0409", "code": "CH-2-01", "field": "scene", "value": "Scene 1: Downtown Caledonia - Peaceful Protest (Evening)", "source": "draft", "file": "6_manuscript/book_2/chapter_01.md:3", "quote": "## Scene 1: Downtown Caledonia - Peaceful Protest (Evening)", "line": 3}
+{"id": "C-0410", "code": "CH-2-01", "field": "scene", "value": "Scene 2: Frozen Time - Crowd Control", "source": "draft", "file": "6_manuscript/book_2/chapter_01.md:416", "quote": "## Scene 2: Frozen Time - Crowd Control", "line": 416}
+{"id": "C-0411", "code": "CH-2-01", "field": "scene", "value": "Scene 3: Aftermath — CADENS Medical", "source": "draft", "file": "6_manuscript/book_2/chapter_01.md:606", "quote": "## Scene 3: Aftermath — CADENS Medical", "line": 606}
+{"id": "C-0412", "code": "CH-2-01", "field": "scene", "value": "Scene 3.5: County Lockup — Morning After", "source": "draft", "file": "6_manuscript/book_2/chapter_01.md:762", "quote": "## Scene 3.5: County Lockup — Morning After", "line": 762}
+{"id": "C-0413", "code": "CH-2-01", "field": "scene", "value": "Scene 4: The Penthouse", "source": "draft", "file": "6_manuscript/book_2/chapter_01.md:944", "quote": "## Scene 4: The Penthouse", "line": 944}
+{"id": "C-0414", "code": "CH-2-01", "field": "names_on_page", "value": {"Ahdia": 55, "Ruth": 54, "Tess": 23, "Ben": 25, "Victor": 31, "Leah": 30, "Ryu": 17, "Bourn": 6, "Kain": 7, "Geneva": 4, "Leta": 3, "Korede": 4, "Firas": 12}, "source": "draft", "file": "6_manuscript/book_2/chapter_01.md", "note": "count of times each name appears; a name can be mentioned without the person being present"}
+{"id": "C-0415", "code": "CH-2-02", "field": "scene", "value": "Scene 1: The Memorial", "source": "draft", "file": "6_manuscript/book_2/chapter_02.md:3", "quote": "## Scene 1: The Memorial", "line": 3}
+{"id": "C-0416", "code": "CH-2-02", "field": "scene", "value": "Scene 2: Forty Seconds", "source": "draft", "file": "6_manuscript/book_2/chapter_02.md:365", "quote": "## Scene 2: Forty Seconds", "line": 365}
+{"id": "C-0417", "code": "CH-2-02", "field": "scene", "value": "Scene 3: Fragments", "source": "draft", "file": "6_manuscript/book_2/chapter_02.md:547", "quote": "## Scene 3: Fragments", "line": 547}
+{"id": "C-0418", "code": "CH-2-02", "field": "scene", "value": "Scene 4: Treatment", "source": "draft", "file": "6_manuscript/book_2/chapter_02.md:617", "quote": "## Scene 4: Treatment", "line": 617}
+{"id": "C-0419", "code": "CH-2-02", "field": "scene", "value": "Scene 5: The Night After", "source": "draft", "file": "6_manuscript/book_2/chapter_02.md:723", "quote": "## Scene 5: The Night After", "line": 723}
+{"id": "C-0420", "code": "CH-2-02", "field": "scene", "value": "Scene 6: Nowhere", "source": "draft", "file": "6_manuscript/book_2/chapter_02.md:1019", "quote": "## Scene 6: Nowhere", "line": 1019}
+{"id": "C-0421", "code": "CH-2-02", "field": "names_on_page", "value": {"Ahdia": 64, "Ruth": 27, "Tess": 17, "Ben": 9, "Victor": 7, "Leah": 5, "Ryu": 17, "Bourn": 2, "Kain": 26, "Geneva": 76, "Leta": 7, "Korede": 3, "Firas": 3, "Bellatrix": 6}, "source": "draft", "file": "6_manuscript/book_2/chapter_02.md", "note": "count of times each name appears; a name can be mentioned without the person being present"}
+{"id": "C-0422", "code": "CH-2-03", "field": "scene", "value": "Scene 1: Team Debrief", "source": "draft", "file": "6_manuscript/book_2/chapter_03.md:3", "quote": "## Scene 1: Team Debrief", "line": 3}
+{"id": "C-0423", "code": "CH-2-03", "field": "scene", "value": "Scene 2: Treatment", "source": "draft", "file": "6_manuscript/book_2/chapter_03.md:107", "quote": "## Scene 2: Treatment", "line": 107}
+{"id": "C-0424", "code": "CH-2-03", "field": "scene", "value": "Scene 3: The Kettle", "source": "draft", "file": "6_manuscript/book_2/chapter_03.md:340", "quote": "## Scene 3: The Kettle", "line": 340}
+{"id": "C-0425", "code": "CH-2-03", "field": "names_on_page", "value": {"Ahdia": 33, "Ruth": 26, "Tess": 8, "Ben": 11, "Victor": 5, "Leah": 2, "Ryu": 21, "Geneva": 5, "Firas": 1}, "source": "draft", "file": "6_manuscript/book_2/chapter_03.md", "note": "count of times each name appears; a name can be mentioned without the person being present"}
+{"id": "C-0426", "code": "CH-2-04", "field": "scene", "value": "Scene 1: The Call", "source": "draft", "file": "6_manuscript/book_2/chapter_04.md:3", "quote": "## Scene 1: The Call", "line": 3}
+{"id": "C-0427", "code": "CH-2-04", "field": "scene", "value": "Scene 2: The Alley", "source": "draft", "file": "6_manuscript/book_2/chapter_04.md:111", "quote": "## Scene 2: The Alley", "line": 111}
+{"id": "C-0428", "code": "CH-2-04", "field": "scene", "value": "Scene 3: Neutral Ground", "source": "draft", "file": "6_manuscript/book_2/chapter_04.md:239", "quote": "## Scene 3: Neutral Ground", "line": 239}
+{"id": "C-0429", "code": "CH-2-04", "field": "names_on_page", "value": {"Ahdia": 2, "Ruth": 18, "Victor": 19, "Leah": 1, "Bourn": 23, "Kain": 5, "Geneva": 3, "Firas": 4}, "source": "draft", "file": "6_manuscript/book_2/chapter_04.md", "note": "count of times each name appears; a name can be mentioned without the person being present"}
+{"id": "C-0430", "code": "CH-2-05", "field": "scene", "value": "Scene 1: Pre-Patrol Briefing", "source": "draft", "file": "6_manuscript/book_2/chapter_05.md:3", "quote": "## Scene 1: Pre-Patrol Briefing", "line": 3}
+{"id": "C-0431", "code": "CH-2-05", "field": "scene", "value": "Scene 2: The Shift", "source": "draft", "file": "6_manuscript/book_2/chapter_05.md:47", "quote": "## Scene 2: The Shift", "line": 47}
+{"id": "C-0432", "code": "CH-2-05", "field": "scene", "value": "Scene 3: The Flash Mob", "source": "draft", "file": "6_manuscript/book_2/chapter_05.md:125", "quote": "## Scene 3: The Flash Mob", "line": 125}
+{"id": "C-0433", "code": "CH-2-05", "field": "scene", "value": "Scene 4: Eidolon Named", "source": "draft", "file": "6_manuscript/book_2/chapter_05.md:205", "quote": "## Scene 4: Eidolon Named", "line": 205}
+{"id": "C-0434", "code": "CH-2-05", "field": "scene", "value": "Scene 5: Parallel Isolation", "source": "draft", "file": "6_manuscript/book_2/chapter_05.md:283", "quote": "## Scene 5: Parallel Isolation", "line": 283}
+{"id": "C-0435", "code": "CH-2-05", "field": "scene", "value": "Scene 6: Isaiah Bennett", "source": "draft", "file": "6_manuscript/book_2/chapter_05.md:347", "quote": "## Scene 6: Isaiah Bennett", "line": 347}
+{"id": "C-0436", "code": "CH-2-05", "field": "names_on_page", "value": {"Ahdia": 14, "Ruth": 24, "Tess": 18, "Ben": 14, "Victor": 19, "Leah": 9, "Ryu": 6, "Bourn": 3, "Kain": 2, "Geneva": 5, "Leta": 2, "Korede": 6, "Eidolon": 7, "Webb": 12, "Whitford": 1}, "source": "draft", "file": "6_manuscript/book_2/chapter_05.md", "note": "count of times each name appears; a name can be mentioned without the person being present"}
+{"id": "C-0437", "code": "CH-2-06", "field": "scene", "value": "Scene 1: Coming Home", "source": "draft", "file": "6_manuscript/book_2/chapter_06.md:3", "quote": "## Scene 1: Coming Home", "line": 3}
+{"id": "C-0438", "code": "CH-2-06", "field": "scene", "value": "Scene 2: Alone with Grief", "source": "draft", "file": "6_manuscript/book_2/chapter_06.md:235", "quote": "## Scene 2: Alone with Grief", "line": 235}
+{"id": "C-0439", "code": "CH-2-06", "field": "names_on_page", "value": {"Ruth": 2, "Tess": 19, "Ben": 5, "Kain": 7, "Leta": 23, "Korede": 8, "Eidolon": 1}, "source": "draft", "file": "6_manuscript/book_2/chapter_06.md", "note": "count of times each name appears; a name can be mentioned without the person being present"}
+{"id": "C-0440", "code": "CH-2-07", "field": "scene", "value": "Scene 1: Ruth Arrives", "source": "draft", "file": "6_manuscript/book_2/chapter_07.md:3", "quote": "## Scene 1: Ruth Arrives", "line": 3}
+{"id": "C-0441", "code": "CH-2-07", "field": "scene", "value": "Scene 2: Ruth Runs", "source": "draft", "file": "6_manuscript/book_2/chapter_07.md:197", "quote": "## Scene 2: Ruth Runs", "line": 197}
+{"id": "C-0442", "code": "CH-2-07", "field": "names_on_page", "value": {"Ahdia": 36, "Ruth": 42, "Leah": 2, "Ryu": 5, "Firas": 4}, "source": "draft", "file": "6_manuscript/book_2/chapter_07.md", "note": "count of times each name appears; a name can be mentioned without the person being present"}
+{"id": "C-0443", "code": "CH-2-08", "field": "scene", "value": "Scene 1: Routine Treatment", "source": "draft", "file": "6_manuscript/book_2/chapter_08.md:3", "quote": "## Scene 1: Routine Treatment", "line": 3}
+{"id": "C-0444", "code": "CH-2-08", "field": "scene", "value": "Scene 2: The Aftermath", "source": "draft", "file": "6_manuscript/book_2/chapter_08.md:201", "quote": "## Scene 2: The Aftermath", "line": 201}
+{"id": "C-0445", "code": "CH-2-08", "field": "scene", "value": "Scene 3: Justification", "source": "draft", "file": "6_manuscript/book_2/chapter_08.md:311", "quote": "## Scene 3: Justification", "line": 311}
+{"id": "C-0446", "code": "CH-2-08", "field": "names_on_page", "value": {"Ahdia": 22, "Ruth": 9, "Ryu": 24, "Kain": 6}, "source": "draft", "file": "6_manuscript/book_2/chapter_08.md", "note": "count of times each name appears; a name can be mentioned without the person being present"}
+{"id": "C-0447", "code": "CH-2-09", "field": "scene", "value": "Scene 1: The Footage", "source": "draft", "file": "6_manuscript/book_2/chapter_09.md:3", "quote": "## Scene 1: The Footage", "line": 3}
+{"id": "C-0448", "code": "CH-2-09", "field": "scene", "value": "Scene 2: The FBI Contact", "source": "draft", "file": "6_manuscript/book_2/chapter_09.md:67", "quote": "## Scene 2: The FBI Contact", "line": 67}
+{"id": "C-0449", "code": "CH-2-09", "field": "scene", "value": "Scene 3: Expanded Investigation", "source": "draft", "file": "6_manuscript/book_2/chapter_09.md:155", "quote": "## Scene 3: Expanded Investigation", "line": 155}
+{"id": "C-0450", "code": "CH-2-09", "field": "scene", "value": "Scene 4: The Parallel", "source": "draft", "file": "6_manuscript/book_2/chapter_09.md:217", "quote": "## Scene 4: The Parallel", "line": 217}
+{"id": "C-0451", "code": "CH-2-09", "field": "scene", "value": "Scene 5: Submission and Hope", "source": "draft", "file": "6_manuscript/book_2/chapter_09.md:257", "quote": "## Scene 5: Submission and Hope", "line": 257}
+{"id": "C-0452", "code": "CH-2-09", "field": "names_on_page", "value": {"Ahdia": 1, "Ruth": 3, "Tess": 1, "Ben": 39, "Victor": 1, "Ryu": 1, "Kain": 16, "Webb": 19}, "source": "draft", "file": "6_manuscript/book_2/chapter_09.md", "note": "count of times each name appears; a name can be mentioned without the person being present"}
+{"id": "C-0453", "code": "CH-2-10", "field": "scene", "value": "Scene 1: Organizing Materials", "source": "draft", "file": "6_manuscript/book_2/chapter_10.md:3", "quote": "## Scene 1: Organizing Materials", "line": 3}
+{"id": "C-0454", "code": "CH-2-10", "field": "scene", "value": "Scene 2: The Lesson", "source": "draft", "file": "6_manuscript/book_2/chapter_10.md:97", "quote": "## Scene 2: The Lesson", "line": 97}
+{"id": "C-0455", "code": "CH-2-10", "field": "scene", "value": "Scene 3: Personal Application", "source": "draft", "file": "6_manuscript/book_2/chapter_10.md:163", "quote": "## Scene 3: Personal Application", "line": 163}
+{"id": "C-0456", "code": "CH-2-10", "field": "scene", "value": "Scene 4: Broader Application", "source": "draft", "file": "6_manuscript/book_2/chapter_10.md:199", "quote": "## Scene 4: Broader Application", "line": 199}
+{"id": "C-0457", "code": "CH-2-10", "field": "scene", "value": "Scene 5: The Commitment", "source": "draft", "file": "6_manuscript/book_2/chapter_10.md:231", "quote": "## Scene 5: The Commitment", "line": 231}
+{"id": "C-0458", "code": "CH-2-10", "field": "names_on_page", "value": {"Ruth": 2, "Tess": 2, "Victor": 28, "Leah": 22, "Kain": 14, "Leta": 6}, "source": "draft", "file": "6_manuscript/book_2/chapter_10.md", "note": "count of times each name appears; a name can be mentioned without the person being present"}
+{"id": "C-0459", "code": "CH-2-11", "field": "scene", "value": "Scene 1: Routine Patrol", "source": "draft", "file": "6_manuscript/book_2/chapter_11.md:3", "quote": "## Scene 1: Routine Patrol", "line": 3}
+{"id": "C-0460", "code": "CH-2-11", "field": "scene", "value": "Scene 2: Recognition", "source": "draft", "file": "6_manuscript/book_2/chapter_11.md:39", "quote": "## Scene 2: Recognition", "line": 39}
+{"id": "C-0461", "code": "CH-2-11", "field": "scene", "value": "Scene 3: Escalation and Execution", "source": "draft", "file": "6_manuscript/book_2/chapter_11.md:85", "quote": "## Scene 3: Escalation and Execution", "line": 85}
+{"id": "C-0462", "code": "CH-2-11", "field": "scene", "value": "Scene 4: Discovery", "source": "draft", "file": "6_manuscript/book_2/chapter_11.md:137", "quote": "## Scene 4: Discovery", "line": 137}
+{"id": "C-0463", "code": "CH-2-11", "field": "scene", "value": "Scene 5: The Split", "source": "draft", "file": "6_manuscript/book_2/chapter_11.md:189", "quote": "## Scene 5: The Split", "line": 189}
+{"id": "C-0464", "code": "CH-2-11", "field": "scene", "value": "Scene 6: Cascading Failures", "source": "draft", "file": "6_manuscript/book_2/chapter_11.md:231", "quote": "## Scene 6: Cascading Failures", "line": 231}
+{"id": "C-0465", "code": "CH-2-11", "field": "names_on_page", "value": {"Ruth": 48, "Tess": 16, "Ben": 24, "Victor": 17, "Leah": 14, "Eidolon": 3}, "source": "draft", "file": "6_manuscript/book_2/chapter_11.md", "note": "count of times each name appears; a name can be mentioned without the person being present"}
+{"id": "C-0466", "code": "CH-2-12", "field": "scene", "value": "Scene 1: The Call", "source": "draft", "file": "6_manuscript/book_2/chapter_12.md:3", "quote": "## Scene 1: The Call", "line": 3}
+{"id": "C-0467", "code": "CH-2-12", "field": "scene", "value": "Scene 2: Riverside Salvage", "source": "draft", "file": "6_manuscript/book_2/chapter_12.md:51", "quote": "## Scene 2: Riverside Salvage", "line": 51}
+{"id": "C-0468", "code": "CH-2-12", "field": "scene", "value": "Scene 3: Victor Extraction", "source": "draft", "file": "6_manuscript/book_2/chapter_12.md:117", "quote": "## Scene 3: Victor Extraction", "line": 117}
+{"id": "C-0469", "code": "CH-2-12", "field": "scene", "value": "Scene 4: Honest Reckoning", "source": "draft", "file": "6_manuscript/book_2/chapter_12.md:167", "quote": "## Scene 4: Honest Reckoning", "line": 167}
+{"id": "C-0470", "code": "CH-2-12", "field": "scene", "value": "Scene 5: Learning and Growth", "source": "draft", "file": "6_manuscript/book_2/chapter_12.md:229", "quote": "## Scene 5: Learning and Growth", "line": 229}
+{"id": "C-0471", "code": "CH-2-12", "field": "scene", "value": "Scene 6: Bonds Strengthening", "source": "draft", "file": "6_manuscript/book_2/chapter_12.md:279", "quote": "## Scene 6: Bonds Strengthening", "line": 279}
+{"id": "C-0472", "code": "CH-2-12", "field": "names_on_page", "value": {"Ruth": 38, "Tess": 17, "Ben": 31, "Victor": 26, "Leah": 21, "Kain": 2, "Eidolon": 1}, "source": "draft", "file": "6_manuscript/book_2/chapter_12.md", "note": "count of times each name appears; a name can be mentioned without the person being present"}
