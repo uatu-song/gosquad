@@ -323,3 +323,5 @@ Coded as Book 3 ruling rows T-0628 to T-0635 and K-0503 to K-0506. New codes THR
 Not coded: the childhood flashback (after her parents disappear she becomes obsessed with inventing time travel, which alienates her from Firas). He offered it as "We can even use it"; it waits for his yes. Also not ruled: why she is desperate at the end, and the middle of Book 3.
 
 **Book 3's theme — Joe, verbatim, same day:** "The "What if..." mentality being explored in book 3 and how toxic it can be as a theme." Coded as THM-WHAT-IF (status confirmed, since he named it), row H-0150.
+
+**Childhood flashback — Joe, verbatim, same day:** "Add the childhood flashback as a scene to eventually add somewhere, currently TBD." Coded as T-0636 to T-0638 (time travel, Ahdia and Firas, the Bacchus parents) and filed in PROMISES as `ahdia-childhood-time-travel-flashback`, open, placement TBD. This replaces the "not coded" note above.
