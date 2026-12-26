@@ -26,7 +26,7 @@ Roll: **5, failure.**
 - His trigger is the cocked wrist and the grip shaped for rebar. page 1 16:59
 - Ahdia can be teleported to him from the MCC; the teleport costs her nothing, the time power does. ruling 2026-12-26 (MC-0001, MC-0002)
 - He knows her power is live and that she is dying. draft 2 01:320, 02:47
-- Ben's call and Ruth's call on comms. draft 2 02:331, 02:333
+- Ben's call and Ruth's call on comms. draft 2 02:331, 02:335
 - The hall holds two thousand people and they run. draft 2 02:7, 02:333
 - Kept from the player: who fired and how they left. ruling 2026-12-26 (K-0512, MC-0003)
 - No row: what Victor is wearing tonight; what the protesters can hear from three blocks away.
