@@ -66,7 +66,7 @@ def build():
             recent = []
             for i, raw in enumerate(R.lines_of(path) or [], 1):
                 text = raw.strip()
-                if not text or text.startswith("#") or text.startswith("---") or text.startswith("*End Chapter"):
+                if not text or text.startswith("#") or text.startswith("<!--") or text.startswith("---") or text.startswith("*End Chapter"):
                     continue
                 q = cut(text)
                 if len(q) < 2 or not R.on_line(path, i, q):
