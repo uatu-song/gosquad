@@ -8,3 +8,264 @@ A sweep or trim claim needs a measured count (`census.py "<pattern>" --since <re
 pre-commit gate blocks an entry that says "sweep"/"eliminated"/"trim executed" with no number.
 
 ---
+
+## 2026-12-18 — Negation restatement banned in Go Squad Book 1 narration (R008b ruled in)
+
+**Joe, verbatim:** "Handle the negation restatements. Just get rid of them"
+
+**Context.** Said after he was shown the 15 narration sites `check_negation.py --census` found in the
+v1.2 sources (five shapes, dialogue exempt), in reply to the question of which Resonance candidate
+rules apply to this book.
+
+**Done.** R008b moved from RULES_CANDIDATES.yaml into RULES.yaml (blocking; codex_version 1 -> 2).
+All 15 sites rewritten. Measured with `check_negation.py`: 15 -> 0. No seal was installed, so no
+break-glass. A rogers cold read graded the first drafts (9 OK, 6 weak); the six were revised.
+
+| site | before | after |
+|---|---|---|
+| 02:38 | It wasn’t a question. Ahdia froze for a moment, then shrugged. | Ahdia froze for a moment, then shrugged. |
+| 10:34 | to try to keep up and not get spotted by the helicopter. | to try to keep up without getting spotted by the helicopter. |
+| 10:53 | their general rule was to record it with their cameras and not intervene. | their general rule was to record it with their cameras and stay out of it. |
+| 11:13 | she could claim she was some crazy woman in the eyes of a judge and not a street vigilante. | she could tell a judge she was some crazy woman. |
+| 14a:67 | she filed that under broken watch and rich guy and not her problem. | she filed that under broken watch and rich guy and somebody else’s problem. |
+| 14a:89 | By fifteen she was dying, not decoratively but actually dying: | By fifteen she was dying, actually dying: |
+| 15:335 | She stood in the doorway a moment, holding the case and not building one. | She stood in the doorway a moment, holding the case. |
+| 18:99 | and then Victor was on the concrete and not using that arm to get up. | and then Victor was on the concrete, getting up with the other arm. |
+| 19:79 | a mother’s gesture and not a physician’s, and did it anyway. | a mother’s gesture, clinically crude, and did it anyway. |
+| 20:91 | Ruth looked at the vial and not at him. | Ruth kept her eyes on the vial. |
+| 20:275 | Ruth watched the line and not the syringe. | Ruth watched the line. |
+| 23:1 | Tess tasting pennies and not saying so, | Tess tasting pennies and keeping it to herself, |
+| 23:171 | Awake was an event and not a condition; the girl had surfaced, | Awake had been an event; the girl had surfaced, |
+| 25:25 | Ruth watched the blood and not the face. | Ruth watched the blood. |
+| 30:405 | He looked at the empty cylinder and not at her. | He looked at the empty cylinder. |
+
+**Not covered, not touched.** The tool's five shapes do not match the comma form ("X, not Y").
+Narration sites of that form exist (for example 14b:61, 16:29, 17:73, 17:105, 25:87, 29:49).
+Shown to Joe; awaiting his word on whether they fall under this ruling.
+
+**Not ruled.** R008 (tics), R008c (thing), R014 (seam) remain candidates.
+
+## 2026-12-19 — Book 1 ch21: blackout between Kain and Leah (story direction, not yet in prose)
+
+**Joe, verbatim:** "Let's actually take it from somewhere else, prior. We should add, before Kain is
+detained, him trying to sexually assault Leah while she's still under cover as the french donor."
+
+**Joe, verbatim (next message):** "Okay, he asks for the room with Leah, pushes a button that jams any
+signals, they're in the dark for a while. We don't see what happens for up to 20 minutes between them.
+This can open the connection to Leah's assault trauma in book e2"
+
+**Scope.** Chapter 21, Kain's office, after "Give us the room" and before Leah takes him down.
+Joe is writing the passage himself. Nothing is applied to the manuscript yet. When it lands, file the
+setup in PROMISES.jsonl (payoff: Leah's assault trauma, Book 2).
+
+**Also noted.** Joe recalls writing Leah's cover as Russian. Every version in the repo, back to the
+December 2025 first-edition export, says "Sophie Clement, wealthy French donor". Not changed.
+
+## 2026-12-19 — Book 1 ch21-22 mansion sequence: start over (story direction, not yet in prose)
+
+**Joe, verbatim:** "I don't like it. It feels improvised that they're going to the office."
+
+**Joe, verbatim:** "I hate all this. We need to start over. First, why do they decide to infiltrate
+Kain's mansion?"
+
+**Joe, verbatim (new lead-in scene):** "So they lose their powers, they lost Ruth, so they think. Do
+they think she's dead? She's missing from the tank battle and maybe since her body isn't found, no one
+believes she's dead but they're worried. They seek counsel from Firas, bedridden in Ahdia's penthouse.
+They say things that are down on themselves. Firas motivates and something someone says, "I wish we
+never ended up at the warehouse that night" or something and Firas feels guilty at first and thinks
+why did we even go there? Cut to the Tess pov chapter"
+
+**Status.** Direction only. Joe is working out the sequence and writing it himself. The page as it
+stands: 21:13 Ruth "sent one text saying she was clear and then went dark"; 21:15 Firas is downstairs
+at the Academy; 05:14-27 Firas went to the warehouse because he saw a man forced out of the Natural
+History Museum into a truck and followed it.
+
+**Joe, verbatim (correction, same day):** "Correction, Firas isn't bedridden. The CR therapy is slowly
+working. He's making magrehbi tea for himself and the team who ask what it is and he says it's
+something his parents used to make when he was sick as a kid before they... doesn't finish the
+sentence."
+
+**Joe, verbatim (same scene, same day):** "He's in the penthouse, no Ahdia, no Ruth, but he's no
+worried, he says Ruth is the toughest one among all of them, including himself. He'll only believe
+she's dead when he can ID her body. Until then, she's going to turn up, probably just to tell him to
+go back to bed."
+
+## 2026-12-19 — Book 1 ch21: the drone outside Tess's window is cut; FAERIS leaning invisible
+
+**Joe, verbatim:** "As always? That's so dumb. She just notices a drone always near her and just shrugs
+it off?"
+
+**Joe, verbatim:** "Take it out. Change it to bird. the FAERIS disguises itself. But honestly, it's
+probably better that the FAERIS is invisible."
+
+**Done.** One sentence removed from 21:7: "Outside the window a drone hung at roof height with its
+lights off, as always, and it stayed there a while after she had stopped moving." No bird was written
+in, following his second thought (invisible). No seal installed.
+
+**Not changed, shown to Joe.** Lines that still have the team seeing or naming the drones before
+they are told: 21:7 "FAERIS drones doing the actual teleporting" (Tess's video); 23:31-35 "Drones,"
+/ "I thought those were just surveillance."
+
+**Status of "invisible".** A lean ("probably better"), not yet a ruling. Not filed as a rule.
+
+## 2026-12-19 — The team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu
+
+**Joe, verbatim:** "There's no way she should know about the FAERIS drones until after CADENS reveals
+themselves to them, and after they meet Ryu."
+
+**Scope.** "She" is Tess; said about 21:7 (her video names "FAERIS drones") and 23:31-35 ("I thought
+those were just surveillance"). Fix wording proposed to Joe, not applied. Open: whether Ruth's
+transport briefing in ch23 counts as CADENS revealing itself (the team does not meet Ryu on the page
+in ch23).
+
+**Applied 2026-12-19. Joe, verbatim, on the two proposed fixes:** "Yeah make those changes"
+
+| site | before | after |
+|---|---|---|
+| 21:7 | "See? Mine still works. Knight thinks it's because mine was always tech-based—FAERIS drones doing the actual teleporting. Which means maybe all of it was tech. Maybe we were never actually super." | "See? Mine still works. Nobody can tell me why. Knight says if powers can switch off like a light, somebody else had the switch. Maybe we were never actually super." |
+| 23:31-37 | "Drones," she said. / "FAERIS." The question reached Tess's face and stopped. "Yes." / "I thought those were just surveillance." / "They were that too." | "Drones," she said. "What drones?" / "You never saw them. You weren't meant to." |
+
+Still open: whether Ruth's transport briefing counts as CADENS revealing itself.
+
+## 2026-12-19 — v1.2 builds set for deprecation
+
+**Joe, verbatim:** "just designate the existing current ones as set for deprecation."
+
+Said in reply to "The epub, PDF and Markdown builds still have the old text. Say when you want them
+rebuilt." Done: notice added to 6_manuscript/book_1/README.md. No file rebuilt, moved or deleted.
+
+## 2026-12-19 — "Who knows what, when" device, Book 1 only
+
+**Joe, verbatim:** "do we have a \"what a character knows, and when\" device?" then "Need one for all
+books, need one for the entire series." then "just do book 1. We don't know for sure how the rest of
+the series will play out."
+
+Built: `ledger/KNOWLEDGE.jsonl` (107 secrets, 487 events, Book 1 only) and `ledger/tools/knows.py`.
+Rows were logged by three independent readers, one per chapter range (1-11, 12-19, 20-30), reading
+the pages in full and nothing else. Every quote is machine-checked to sit on the line it is filed at.
+The "how" on each row is a reader's summary and every row is `verified: false` until Joe or a second
+reader confirms it. Secret names are the readers' labels, merged where they named the same thing;
+Joe has not ruled on the list. No Book 2+ data was imported.
+
+## 2026-12-19 — Ruth journey rulings (one at a time)
+
+Joe, verbatim: "use the newly created character dossier and do a single character journey analysis
+based on it. Try to find errors or inconsistencies" then "ask me questions and to make rulings to
+resolve these one at a time". Seven items reported from Ruth's dossier and knowledge rows.
+
+**Ruling 1 (card):** the team learns Gloom Girl is the Police Chief's daughter **between ch10 and
+ch12**. Ch4 (04:61, 04:65) and ch9 (09:49) stay as written; ch12 needs a short bridge saying how
+they learned it. Prose not changed yet.
+
+**Ruling 1, how they learn it — Joe, verbatim:** "The way I remember it, each of them figured it out
+themselves and kept it to themselves." So: no one tells the team and no scene shows it; each member
+worked out who Gloom Girl is privately and said nothing until ch12. Prose not changed yet.
+
+**Ruling 1, the ch12 beat — Joe, verbatim:** "A few of them can add a couple clues; the unusual
+amount of singles she's always carrying, the heels only strippers ever wear, her nice body--Leah
+elbows Victor before he finishes the sentence." Draft shown to Joe in thread 2026-12-19; not in
+prose until he marks it.
+
+**Same beat, addition — Joe, verbatim:** "He should then correct himself to say her eye shadow."
+(Victor, after Leah's elbow.) Still open: what told the team about her father.
+
+**Same beat, correction — Joe, verbatim:** "Not her eyeshadow. \"your nice eye shadow.\"" Victor is
+speaking to Tess directly.
+
+**Same beat, final Sable line — Joe, verbatim:** "\"And the nice bod—\" Sable got that far before
+Battlea's elbow found his ribs. \"Eye shadow,\" he said. \"The nice eye shadow.\"" Draft kept in
+ledger/drafts/ch12_gloom_girl_clues_beat.md.
+
+**Same beat — Joe, verbatim:** "Give the clue line from Battlea to Ben". The singles line is now Night Knight's.
+
+**Same beat — Joe, verbatim:** "Change Ruth to Nightingale". Applied to the heels line in the draft beat only.
+
+**Same beat — Joe, verbatim:** "Swap the clues that Ben and Ruth share". Now: Nightingale has the singles, Night Knight has the heels.
+
+**Ruling 1, what gave away her father — Joe, verbatim (a "maybe", not final):** "Wait, they worked
+out that she's a stripper but isn't the reveal that they knew she was chief whitford's daughter?"
+then "Maybe the fact that the police chief's daughter being a stripper would actually be well known
+news that broke". Reading: the scandal was public; each teammate guessed the dancing from the clues
+and matched it to the news story. Draft line for Battlea added to the beat, awaiting his mark.
+
+**Same beat — Joe, verbatim:** "Not on every channel. Every feed." Applied to Battlea's line; taken as his yes to the news-story link.
+
+**Tess, character note — Joe, verbatim:** "Her life as a stripper makes sense--to throw off the scent that she's a street vigilante." Not on the page yet.
+
+**Same beat, Joe's two new lines (Leah's reassurance, Tess's explanation):** kept verbatim in ledger/drafts/ch12_gloom_girl_clues_beat.md under "Joe's lines as typed". Fitted into the draft with codename tags and past tense.
+
+**Tess, why the cover works — Joe, verbatim:** "This works because anything else she did for work would arouse suspicion about what she actually did at night. We can add more backstory for it in future stories." Backstory deferred to later books; file a PROMISES entry when the ch12 beat lands in prose.
+
+**Ruling 2 — Joe, verbatim:** "Change it to Gale" (after asking "In what context?" about 08:31).
+Applied in the source: 08:31 `"Ruth, no one could have survived that blast` -> `"Gale, no one could
+have survived that blast`. Ruth's "Lea" at 09:51 was not ruled on and is unchanged.
+
+**Ruling 3 (card):** the text at 19:209 stands ("Had to split off. I'm clear. Meet at Academy.");
+Ruth's thought at 20:167 ("the four people searching the docks for her body") is to be fixed.
+Replacement wording shown to Joe; not applied until he marks it.
+
+**Ruling 3 REVISED, and ruling 4 — Joe, verbatim:** "She doesn't make herself known to be alive
+until she saves them with CADENS at Kain's compound". This replaces the card pick above ("the text
+stands"). So: no "I'm clear" text at 19:209, no plan to return her near the Academy (19:205), and
+Tess's "Gale sent one text" at 21:13 goes. 20:167 ("searching the docks for her body") stands as
+written. Item 4 ("Meet at Academy" never happens) is resolved by the same ruling. Edits proposed to
+Joe; not applied until he marks them.
+
+**Rulings 3+4 applied — Joe, verbatim:** "Why does Ruth need to do anything or mention the team at
+all" then "yes" to: cut 19:203-209 entirely; trim 21:13.
+
+| Where | Before | After |
+|---|---|---|
+| 19:203-209 | "One more thing," Ruth said. ... "I tell my team I got separated during the fight. I tell them I'm clear. They can't know about this. Not yet." / "Agreed. We'll translocate you back near the Academy. Make it look like you escaped on your own." / Her phone had survived the night. Her goggles had not. She typed it with her thumb. / "Had to split off. I'm clear. Meet at Academy." | (cut; 19:201 "Deal. Dr. Ryu will give you the tour. Then we'll discuss terms." now runs straight into "Then she looked once more through the glass...") |
+| 21:13 | "And Gale . . . Gale sent one text saying she was clear and then went dark. Nothing since the docks. | "And Gale . . . nothing since the docks. |
+
+20:167 unchanged. Knowledge ledger: K-0294/0295/0296 removed (their lines are gone), K-0297 re-lined.
+
+**Ruling 5 — Joe, verbatim:** "I think the line works. She published. A year later, they found it
+and have been tracking her." No prose change. Filed in CANON_FACTS: published three years ago;
+CADENS tracking for two.
+
+**Ruling 6 — Joe, verbatim:** "Tank never gets ahold of ruth?" then "yeah just do that" (to: have
+the Tank take her by the throat instead of the arm at 18:163, as the source of the bruise at 24:165,
+24:171, 25:21). Applied: 18:163 "His hand closed on her arm" -> "His hand closed on her throat".
+
+**Ruling 7 — Joe, verbatim:** "no more than two days" (docks to downtown). Upper limit set. Which
+of one or two days, and what to do with "Two nights back" at 21:147, still to be settled; filed as
+wobbling in CANON_FACTS.
+
+**Ruling 7 settled (card):** one day from docks to downtown. Applied: 21:147 "Two nights back Ben
+had laid it out on a table with a marker." -> "That morning Ben had laid it out on a table with a
+marker." 21:5, 22:69 and 25:55 unchanged. CANON_FACTS entry now canonical.
+
+All seven Ruth-journey items are ruled. Still open from them: the ch12 clues beat is a draft, not
+in the chapter; Ruth's "Lea" at 09:51 was not ruled on.
+
+**"Lea" at 09:51 — Joe, verbatim:** "Lea and Leah are supposed to sound the same." Deliberate: Ruth's
+"Lea" is short for Battlea and is meant to echo her real name. Leave it. Do not flag or "fix" it.
+Knowledge ledger: the 09:51 row that read it as Ruth knowing Leah's real name is removed.
+
+**ch12 clues beat placed — Joe, verbatim:** "in". Inserted into the ch12 source as eight paragraphs
+directly after `"Gloomy," Ruth said. "We know."` (was 12:53), NOT after 12:61 as first proposed:
+after 12:61 the next line on the page is Gloom Girl's "I . . . I don't know," which answers Ruth's
+question about her father and would have been cut off from it. Joe told of the placement. Open: the
+beat ends on Gloom Girl's speech and the next existing line ("That's not fair...") is also hers,
+untagged. PROMISES: tess-stripper-cover-backstory filed open.
+
+## 2026-12-19 — Rule: tag the speaker when in doubt
+
+**Joe, verbatim:** "err on the side of tagging IDs, make that a rule". Said in reply to the untagged
+"That's not fair..." line after Gloom Girl's speech in ch12. Filed as R017 in RULES.yaml (warning;
+codex_version 3). Applied at that seam: `"That's not fair. I don't know a thing about any of you."`
+-> `"That's not fair," she said. "I don't know a thing about any of you."` No other line changed.
+
+## 2026-12-19 — Codification: themes, plot threads, props (Book 1)
+
+**Joe, verbatim:** "Okay, let's continue codification of the book. Themes, plot threads, props/items".
+
+Built: `ledger/ITEMS.jsonl` (113 props, 319 rows), `ledger/THREADS.jsonl` (59 threads, 588 rows),
+`ledger/THEMES.jsonl` (13 candidate themes, 149 rows), `ledger/tools/track.py`. Same method as the
+knowledge ledger: three independent readers by chapter range (1-11, 12-19, 20-30), pages only,
+every quote machine-checked on its line. Notes are readers' summaries; all rows `verified: false`.
+Labels were seeded with a starter list and merged where readers named the same thing. Joe has not
+ruled on any label. Themes are candidates; none registered as motifs. PROMISES.jsonl not filled
+from the threads: only Joe decides which open threads are promises, red herrings or unimportant.

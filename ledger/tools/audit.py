@@ -42,7 +42,7 @@ except ImportError:
     sys.exit("pyyaml required")
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _suite import (ROOT as REPO, CFG, data, prose_files, pov_map, pov_of,
+from _suite import (read_prose, ROOT as REPO, CFG, data, prose_files, pov_map, pov_of,
                     chapter_num, characters, norm, strip_dialogue, load_yaml)
 RULES_F = data("RULES.yaml")
 CANDIDATES_F = data("RULES_CANDIDATES.yaml")
@@ -156,7 +156,7 @@ def main():
             # Report, but never block on it — a false block is how a tool gets ignored.
             fsev = "warning" if scope and "intercut" in pov.lower() else sev
             chnum = chapter_num(f)
-            for i, raw in enumerate(open(f, encoding="utf-8").read().split("\n"), 1):
+            for i, raw in enumerate(read_prose(f).split("\n"), 1):
                 line = strip_dialogue(raw) if dlg_ex else norm(raw)
                 for spec in list(pats) + [dict(x, _raw=True) for x in raw_pats]:
                     hay = raw if spec.get("_raw") else line
@@ -188,7 +188,7 @@ def main():
     # or normalized — the record shows such deletions arrive from GOOD edits (rogers-
     # approved, blind-reader-praised), so this check runs regardless of edit quality.
     if not args.quiet: print(c("\n4. DEVICES  (ruled spans still present in the prose)", "bold"))
-    all_text = norm("\n".join(open(f, encoding="utf-8").read() for f in pfiles))
+    all_text = norm("\n".join(read_prose(f) for f in pfiles))
     n_dev = n_gone = 0
     for rid, r in rules.items():
         if r.get("_candidate"):

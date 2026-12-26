@@ -18,7 +18,7 @@ Usage:
 import datetime, os, re, statistics as st, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _suite import ROOT, CFG, prose_files, chapter_id, pov_of
+from _suite import read_prose, ROOT, CFG, prose_files, chapter_id, pov_of
 
 DIAL = re.compile(r'“[^”]*”?|"[^"\n]*"?')
 PUNCT_ONLY = re.compile(r"^[.…—–,;:!?\"'“”‘’*_-]+$")
@@ -62,7 +62,7 @@ def main():
     hdr = f"{'ch':7}{'words':>7}{'sents':>6}{'mean':>6}{'med':>5}{'frag%':>7}{'dial%':>7}{'em':>7}{'ell':>6}{'semi':>6}{'-ly':>6}{'said%':>7}"
     print(f"STYLE METRICS — {CFG['book']} (rates per 10k words; descriptive only)\n" + hdr)
     for f in fs:
-        t = open(f, encoding="utf-8").read(); alltext.append(t)
+        t = read_prose(f); alltext.append(t)
         m = metrics(t); rows.append((chapter_id(f), pov_of(f), m))
         print(f"{chapter_id(f):7}{m['words']:7}{m['sents']:6}{m['mean']:6}{m['median']:5}{m['frag']:7}{m['dial']:7}"
               f"{m['em']:7}{m['ell']:6}{m['semi']:6}{m['ly']:6}{(m['said'] if m['said'] is not None else '-'):>7}")

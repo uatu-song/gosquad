@@ -27,8 +27,8 @@
 ##############################################################################
 
 codex_meta:
-  codex_version: 1
-  last_updated: "YYYY-MM-DD"
+  codex_version: 3
+  last_updated: "2026-12-19"
 
 rules:
 
@@ -63,3 +63,37 @@ rules:
       every pronoun is right. For reference, run antecedents.py.'
     history: 'Resonance 2026-08-09: CHARACTERS.yaml declared a woman "man"; the fossil had grown back
       into the prose three times. Nothing compared the two.'
+
+  R017_speaker_tags_when_in_doubt:
+    statement: 'RULED FOR GO SQUAD 2026-12-19, Joe verbatim: "err on the side of tagging IDs, make that
+      a rule". When it could be unclear who is speaking, tag the line (said / name / an action beat
+      that names the speaker). Applies most to: a speaker with two paragraphs in a row, three or more
+      people in a scene, and the first line after narration. An unneeded tag costs less than a
+      misread line.'
+    owner: ledger/DECISIONS_LOG.md 2026-12-19
+    severity: warning
+    scope_note: 'No pattern can prove a line is clear. Mirror tool: ledger/tools/speaker_volley.py
+      lists same-speaker runs and untagged leads; read them, tag the doubtful ones, show Joe.
+      A clean audit says nothing about this rule.'
+
+  R008b_negation_restatement:
+    statement: 'RULED FOR GO SQUAD 2026-12-18, Joe verbatim: "Handle the negation restatements. Just get
+      rid of them". Carried from the Resonance ruling: the negation-restatement construction is BANNED in narration, all five
+      shapes: "Not X. Y." · "It isn''t X. It''s Y." · "X and not Y / not X but Y" · "not X—Y" · "It does
+      not X. It does not Y." Author-ruled four times (2026-07-20; 2026-08-03; 2026-09-05 "JUST FUCKING DO
+      IT"). "When Joe bans a shape, the answer is a count of zero, not a list of survivors." Dialogue is
+      exempt (character speech). Mirror tool: ledger/tools/check_negation.py.'
+    owner: ledger/DECISIONS_LOG.md 2026-12-18 (Resonance DECISIONS_LOG 2026-09-05)
+    severity: blocking
+    dialogue_exempt: true
+    forbidden_in_prose:
+    - pattern: (?:^|[.!?]\s+|--\s*)Not\s+[a-z][^.!?]{0,40}\.\s+[A-Z][^.!?]{0,40}\.
+      note: shape 1 — 'Not X. Y.' verbless corrective.
+    - pattern: \bIt (?:isn't|wasn't|is not|was not)\s+[^.!?]{1,40}\.\s+(?:Just\s+)?[A-Z][^.!?]{0,40}\.
+      note: shape 2 — 'It isn't X. It's Y.'
+    - pattern: \b\w+ and not (?:a |an |the )?\w+\b|\bnot (?:a |an |the )?\w+ but (?:a |an |the )?\w+\b
+      note: shape 3 — 'X and not Y' / 'not X but Y'.
+    - pattern: \b[Nn]ot [^.]{1,30}--(?:just )?[a-z]
+      note: shape 4 — 'not X—Y' em-dash corrective.
+    - pattern: \b(?:It|She|He|The \w+) (?:does|did) not \w+[^.!?]{0,20}\.\s+(?:It|She|He|The \w+) (?:does|did) not \w+
+      note: shape 5 — paired negative declaratives.

@@ -17,7 +17,7 @@ It is a lister, not a judge.
 import collections, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _suite import CFG, prose_files, chapter_id
+from _suite import read_prose, CFG, prose_files, chapter_id
 
 def norm(s):  # curly apostrophes break naive patterns
     return s.replace("’", "'").replace("‘", "'")
@@ -41,7 +41,7 @@ def figures():
     by_phrase = collections.defaultdict(list)
     for path in prose_files():
         chap = chapter_id(path)
-        for i, raw in enumerate(open(path, encoding="utf-8"), 1):
+        for i, raw in enumerate(read_prose(path).split("\n"), 1):
             line = norm(raw)
             for pat in PATS:
                 for m in pat.finditer(line):

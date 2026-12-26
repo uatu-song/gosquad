@@ -17,7 +17,7 @@ instances remained. The rule it enforces: a completion claim is a measured numbe
 import collections, os, re, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _suite import ROOT, prose_files, chapter_id, rel
+from _suite import read_prose, clean_prose, ROOT, prose_files, chapter_id, rel
 
 CH = prose_files()
 DIAL = re.compile(r'“[^”]*”|"[^"\n]*"')
@@ -28,8 +28,8 @@ def count(pat, text):
 def population(pat, at=None):
     tot = nar = dia = 0; per = collections.Counter()
     for f in CH:
-        t = (subprocess.run(["git", "show", f"{at}:{rel(f)}"], capture_output=True, text=True, cwd=ROOT).stdout
-             if at else open(f, encoding="utf-8").read())
+        t = clean_prose(subprocess.run(["git", "show", f"{at}:{rel(f)}"], capture_output=True, text=True, cwd=ROOT).stdout
+                        if at else open(f, encoding="utf-8").read())
         n = DIAL.sub(" ", t)
         c, cn = count(pat, t), count(pat, n)
         tot += c; nar += cn; dia += c - cn
@@ -47,7 +47,7 @@ def main():
     if "--sites" in sys.argv:
         print("\n  EVERY SITE (unfiltered):")
         for f in CH:
-            for i, line in enumerate(open(f, encoding="utf-8"), 1):
+            for i, line in enumerate(read_prose(f).split("\n"), 1):
                 for m in re.finditer(pat, line, re.I):
                     print(f"    {chapter_id(f)}:{i}  …{line[max(0,m.start()-50):m.end()+50].strip()}…")
     if "--since" in sys.argv:

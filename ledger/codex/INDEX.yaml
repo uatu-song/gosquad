@@ -26,7 +26,72 @@
 # never file pre-emptively.
 ##############################################################################
 
-characters: {}
+characters:
+  # DRAFT 2026-12-18 (setup pass). Aliases are the names the prose uses. Pronouns live in CHARACTERS.yaml.
+  CHR-AHDIA:
+    name: Ahdia Bacchus
+    aliases: ["Ahdia", "Ahdi", "Ms. Bacchus", "Auerbach"]
+    note: Firas's older sister; the Temporalist. Auerbach is her CADENS codename.
+  CHR-FIRAS:
+    name: Firas Bacchus
+    aliases: ["Firas", "Rogue leader"]
+    note: Founder of the Go Squad and the Parkour Academy.
+  CHR-RUTH:
+    name: Ruth Carter
+    aliases: ["Ruth", "Nightingale", "Gale", "Dr. Carter"]
+    note: ER doctor; runs the team's comms and medicine.
+  CHR-TESS:
+    name: Tess
+    aliases: ["Tess", "Gloom Girl", "Gloomy", "Glooms"]
+    note: Runs the Go Squad's social media. The police chief's daughter.
+  CHR-LEAH:
+    name: Leah Turner
+    aliases: ["Leah", "Battlea", "Lea", "Sophie Clement", "Ms. Clement"]
+    note: Barista and roller derby jammer.
+  CHR-BEN:
+    name: Ben Bukowski
+    aliases: ["Ben", "Night Knight"]
+    note: Ex-military personal trainer.
+  CHR-VICTOR:
+    name: Victor Hernandez
+    aliases: ["Victor", "Crimson Sable", "Sable"]
+    note: Non-profit director.
+  CHR-KAIN:
+    name: Harding Kain
+    aliases: ["Kain", "Harding"]
+    note: Presumptive presidential nominee; holds the Tamois Heart.
+  CHR-BOURN:
+    name: Harriet Bourn
+    aliases: ["Bourn", "Overseer"]
+    note: Director of CADENS.
+  CHR-RYU:
+    name: Ryu Matsuda
+    aliases: ["Ryu"]
+    note: FAERIS Operations at CADENS.
+  CHR-WHITFORD:
+    name: John Whitford
+    aliases: ["Whitford"]
+    note: Caledonia Police Chief.
+  CHR-MACK:
+    name: Bentley Mack
+    aliases: ["Mack"]
+    note: Colonel at CADENS.
+  CHR-REED:
+    name: Reed
+    aliases: ["Reed"]
+    note: Kain's aide.
+  CHR-JERICHO:
+    name: Jericho
+    aliases: ["Jericho"]
+    note: Museum specialist Kain holds to work on the Heart.
+  CHR-FARAZ:
+    name: Faraz Bacchus
+    aliases: ["Faraz"]
+    note: Father of Ahdia and Firas.
+  CHR-NAIMA:
+    name: Naima Bacchus
+    aliases: ["Naima"]
+    note: Mother of Ahdia and Firas.
 #  CHR-EXAMPLE:
 #    name: Full Name
 #    aliases: ["Firstname", "Nickname"]

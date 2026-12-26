@@ -2,12 +2,167 @@
 # antecedents.py, speaker_volley.py, flow.py) read canonical_name and
 # demographics.pronouns. The MANUSCRIPT wins: if the prose and this file
 # disagree, this file is the fossil. Quote the evidence line when you declare.
+#
+# DRAFT 2026-12-18 (setup pass). Every evidence line is quoted from the v1.2 source files
+# at chapter:line. Awaiting Joe's check. Codenames are not canonical names: the tools learn
+# them from ledger/config.json (suite.speaker_extra_names, suite.pronoun_overrides).
 
-characters: {}
-#  NAME:
-#    canonical_name: Firstname Lastname
-#    demographics:
-#      pronouns: [she, her]
-#      evidence: 'CHxx:line — "…" (the line that establishes it)'
-#    knows: []          # who-knows-what-when, for secret-driven plots
-#    doesnt_know: []
+characters:
+  AHDIA:
+    canonical_name: Ahdia Bacchus
+    demographics:
+      pronouns: [she, her]
+      evidence: '02:32 — Ahdia had already laid out her sleeping bag inside the half-erected tent. She glanced over at her brother, …'
+    name_evidence:
+      - '12:119 — Ahdia Bacchus got to her feet.'
+    note: 'Firas''s older sister. CADENS codename Auerbach (15:313). Bourn calls her Ms. Bacchus.'
+    knows: []
+    doesnt_know: []
+  FIRAS:
+    canonical_name: Firas Bacchus
+    demographics:
+      pronouns: [he, him]
+      evidence: '01:17 — Firas pushed the home button on his phone, pulled the ski mask over his face and smelled the night air. He …'
+    name_evidence:
+      - '01:18 — “This is Rogue leader. Radio check-check, cop-copy,” Firas said into a handheld ham radio as he squeezed the …'
+    note: 'Founder of the Go Squad; radio call sign Rogue leader; took no codename (04:62). Surname from the family (02:7); the prose never writes ''Firas Bacchus'' as one string.'
+    knows: []
+    doesnt_know: []
+  RUTH:
+    canonical_name: Ruth Carter
+    demographics:
+      pronouns: [she, her]
+      evidence: '08:8 — Ruth’s ears should be ringing. Her body should be shredded. She should be dead.'
+    name_evidence:
+      - '12:79 — “I’m Ruth Carter. I’m a doctor,” Ruth said, crossing to the crash mat and crouching to Gloom Girl’s level. …'
+      - '04:61 — My codename is Nightingale. We don’t reveal anything about our real lives. We don’t know each other’s real …'
+      - '09:21 — “Gale?” Battlea asked, waving a hand in her face after Ruth turned to her. Her black Lycra ski mask was …'
+    note: 'ER doctor. Codename Nightingale, shortened to Gale.'
+    knows: []
+    doesnt_know: []
+  TESS:
+    canonical_name: Tess
+    demographics:
+      pronouns: [she, her]
+      evidence: '12:83 — Tess did not join it; she unfolded her arms and got to her feet.'
+    name_evidence:
+      - '12:79 — “We trust you, Tess. That’s not what Night Knight . . . Ben was saying.”'
+      - '12:61 — “We do,” Ruth told her. “Of course. But that doesn’t mean your father, the Caledonia Police Chief, doesn’t …'
+    note: 'Codename Gloom Girl (also Gloomy, Glooms). Daughter of the Caledonia Police Chief (12:61). Book 1 prose never states her surname, so none is declared here.'
+    knows: []
+    doesnt_know: []
+  LEAH:
+    canonical_name: Leah Turner
+    demographics:
+      pronouns: [she, her]
+      evidence: '08:19 — Battlea muttered, just as bewildered as the rest of her team, staring at the warehouse that was on fire.'
+    name_evidence:
+      - '12:71 — “I’m Leah Turner. I’m a barista at the Bean Post. I’m also the jammer on the Caledonia Roller Derby team.”'
+    note: 'Codename Battlea. Barista, roller derby jammer. Ruth calls her ''Lea'' at 09:51. Cover name Sophie Clement (21:147).'
+    knows: []
+    doesnt_know: []
+  BEN:
+    canonical_name: Ben Bukowski
+    demographics:
+      pronouns: [he, him]
+      evidence: '12:77 — “That obvious, huh?” He grinned sheepishly at the floor.'
+    name_evidence:
+      - '12:73 — “Ben. Bukowski. I’m a . . .” Night Knight hunted for a dignified way into it.'
+    note: 'Codename Night Knight. Ex-military (04:63), personal trainer.'
+    knows: []
+    doesnt_know: []
+  VICTOR:
+    canonical_name: Victor Hernandez
+    demographics:
+      pronouns: [he, him]
+      evidence: '12:67 — “I’m a director at a non-profit,” he said. “My day job. We do community organizing for things like food …'
+    name_evidence:
+      - '08:15 — Crimson Sable touched his own face like he was checking if it was still there. Night Knight stood frozen, …'
+    note: 'Codename Crimson Sable, shortened to Sable.'
+    knows: []
+    doesnt_know: []
+  KAIN:
+    canonical_name: Harding Kain
+    demographics:
+      pronouns: [he, him]
+      evidence: '07:45 — “From who?” he demanded as he stepped to her, grabbing her face by the chin.'
+    name_evidence:
+      - '07:43 — Harding Kain, in the flesh.'
+    note: 'Presumptive presidential nominee (09:8).'
+    knows: []
+    doesnt_know: []
+  BOURN:
+    canonical_name: Harriet Bourn
+    demographics:
+      pronouns: [she, her]
+      evidence: '13:31 — Nothing in Bourn’s face moved while she delivered any of this. “They’re processing what he said about you.”'
+    name_evidence:
+      - '13:15 — I’m Director Harriet Bourn. CADENS. This is Colonel Bentley Mack.” She let a pause open up, one you could …'
+      - '19:127 — “Director Overseer Bourn. CADENS. And you’re Dr. Ruth Carter—emergency medicine, Johns Hopkins, cellular …'
+    note: 'Director of CADENS. Codename Overseer.'
+    knows: []
+    doesnt_know: []
+  RYU:
+    canonical_name: Ryu Matsuda
+    demographics:
+      pronouns: [he, him]
+      evidence: '16:7 — His badge hung crookedly from his shirt pocket: “Dr. Ryu Matsuda - FAERIS Operations.” He was the only …'
+    note: 'FAERIS Operations. Addressed as Dr. Ryu.'
+    knows: []
+    doesnt_know: []
+  WHITFORD:
+    canonical_name: John Whitford
+    demographics:
+      pronouns: [he, him]
+      evidence: '09:15 — Whitford had outlasted many a sitting mayor and had each of them in his corner, promising “law and order,” …'
+    name_evidence:
+      - '09:11 — Police Chief John Whitford, cracks down on the criminal element harder than any other city in the country. …'
+    note: 'Caledonia Police Chief. Tess''s father per 12:61.'
+    knows: []
+    doesnt_know: []
+  MACK:
+    canonical_name: Bentley Mack
+    demographics:
+      pronouns: [he, him]
+      evidence: '13:93 — “You should have died,” Mack told her, with the flat courtesy of a man reporting weather. “We thought you …'
+    name_evidence:
+      - '13:15 — This is Colonel Bentley Mack.” She let a pause open up, one you could have parked a car in. “We need to talk.”'
+    note: 'Colonel, CADENS.'
+    knows: []
+    doesnt_know: []
+  REED:
+    canonical_name: Reed
+    demographics:
+      pronouns: [he, him]
+      evidence: '17:13 — Reed let himself out before being asked. Whitford came in with a folder held against his thigh. Kain …'
+    note: 'Kain''s aide. One name only in the prose.'
+    knows: []
+    doesnt_know: []
+  JERICHO:
+    canonical_name: Jericho
+    demographics:
+      pronouns: [he, him]
+      evidence: '17:177 — Jericho kept his eyes on the table. “Most of them are inert. Or appear to be. We documented electromagnetic …'
+    note: 'Museum specialist held by Kain (23:71). One name only in the prose.'
+    knows: []
+    doesnt_know: []
+  FARAZ:
+    canonical_name: Faraz Bacchus
+    demographics:
+      pronouns: [he, him]
+      evidence: '02:22 — Faraz announced, clapping his hands together as he surveyed the clearing. “Your mother and I have a …'
+    name_evidence:
+      - '02:7 — Mr. Faraz Bacchus and Mrs. Naima Bacchus, ancient art and antique specialists and collectors, were more …'
+    note: 'Father of Ahdia and Firas.'
+    knows: []
+    doesnt_know: []
+  NAIMA:
+    canonical_name: Naima Bacchus
+    demographics:
+      pronouns: [she, her]
+      evidence: '02:19 — Naima chuckled and raised her eyebrows knowingly.'
+    name_evidence:
+      - '02:7 — Mrs. Naima Bacchus, ancient art and antique specialists and collectors, were more likely to be gone for …'
+    note: 'Mother of Ahdia and Firas.'
+    knows: []
+    doesnt_know: []

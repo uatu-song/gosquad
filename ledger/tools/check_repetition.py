@@ -62,7 +62,10 @@ def main() -> int:
     per_file_hits = defaultdict(list)  # ngram -> [(file, count)]
 
     for f in files:
-        toks = tokenize(f.read_text(encoding="utf-8", errors="replace"))
+        # source comments and "# Chapter N" headings are not prose (same filter as _suite.clean_prose)
+        raw = "\n".join(ln for ln in f.read_text(encoding="utf-8", errors="replace").split("\n")
+                        if not re.match(r"^\s*(?:<!--.*-->|#{1,6}\s.*)\s*$", ln))
+        toks = tokenize(raw)
         total_words += len(toks)
         counts = Counter()
         for n in sizes:

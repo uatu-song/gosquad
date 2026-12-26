@@ -55,7 +55,7 @@ except ImportError:
     sys.exit("pyyaml required")
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from _suite import CFG, prose_files, chapter_id, characters, pov_of
+from _suite import read_prose, CFG, prose_files, chapter_id, characters, pov_of
 
 WINDOW = 6          # paragraphs a name stays "live"
 NEAR   = 1          # paragraphs within which two candidates genuinely COMPETE
@@ -147,9 +147,12 @@ def scan(path, tok, include_dialogue, sites):
     live = {}          # token -> paragraphs since last named
     unnamed = {}       # "the big man" -> gender, for people the prose never names
     out = []
-    for i, raw in enumerate(open(path, encoding="utf-8").read().split("\n"), 1):
+    for i, raw in enumerate(read_prose(path).split("\n"), 1):
         line = norm(raw)
-        if not line.strip() or line.strip() == "---":
+        if not line.strip():
+            continue                                           # paragraph spacing, not a break (Go Squad
+                                                               # ch12-30 have one between every paragraph)
+        if line.strip() in ("---", "#", "* * *", "***"):
             live.clear(); unnamed.clear()                      # scene break resets everyone
             continue
         text = line if include_dialogue else strip_dialogue(line)
