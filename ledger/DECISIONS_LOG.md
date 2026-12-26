@@ -449,6 +449,6 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 
 ## 2026-12-26 — Victor and rebar
 
-**Joe, verbatim (during the test DM run, after the DM gave Victor's trigger as "the grip shaped for rebar"):** "The whole rebar thing shouldn't necessarily be his \"thing\". It was just what he used in book 1."
+**Joe, verbatim (during the test DM run, after the DM gave Victor's trigger as "the grip shaped for rebar"):** "The whole rebar thing shouldn't necessarily be his "thing". It was just what he used in book 1."
 
 **Coded:** POWERS PW-0040 (CHR-VICTOR, ruling) and a ruling row on ITM-VICTOR-REBAR-STAFF. The Book 1 page rows stay as they are (16:59 the grip, the staff in ch11 and ch25-30). The campaign player brief no longer names rebar as his trigger.
