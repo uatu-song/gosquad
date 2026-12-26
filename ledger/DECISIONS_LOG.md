@@ -379,3 +379,5 @@ Coded: T-0648..T-0654 (THR-AHDIA-ITERATIONS x5, THR-UTOPIA-ITERATIONS, THR-GENEV
 **Same day, Joe, verbatim:** "It think Raz Jericho has to be the shooter--he becomes the chief science officer of CADENS so he'd have access to the FAERIS drone teleportation tech." Coded: T-0684, T-0685, K-0512 (new SEC-JERICHO-IS-THE-SHOOTER). Settles who fielded the sniper's tech (open since 2026-09-07, #16). Whether Jericho is Faraz remains a lean, uncoded.
 
 **Same day, Joe, verbatim:** "This might need adjustment. The Helminth, I think should be kind of like a blue whale to humans; massive, inaccessible to relate, and driven by instinct and natural purpose. The Helminth devouring worlds is part of fundamental astrophysics or something, just on a scale too large for humans to comprehend." Coded: T-0686 on new THR-THE-HELMINTH; profile notes as plan rows T-0687, T-0688. The profile (`7_characters/profiles/The_Helminth.md`) still says "not a creature"; not edited.
+
+**Same day, Joe, verbatim:** "The Helminth IS a giant tardigrade, not the thing that deploys tardigrade agents." Coded: T-0689; plan row T-0687 marked superseded_by T-0689.
