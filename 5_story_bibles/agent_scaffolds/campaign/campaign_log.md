@@ -37,3 +37,98 @@ Roll: **5, failure.**
 Roll: **8, success at a cost.**
 
 **DM ruling.** They go with him. The roadway is clear and the candles are out when the first runners reach the corner (invented). The cost: he is three blocks out and holding a street when Ruth needs someone inside. In the draft she says "Victor's coming to you" (draft 2 02:419). Tonight he cannot be the one who comes (invented, pending Joe).
+## Instance 1, full table (2026-12-26)
+
+Joe, same day: "each instance has everyone writing, whether or not we use it." All thirteen wrote. Tess and Victor had already gone. Sealed turns (Bellatrix, Kain, Eidolon) were shown to no other player. Nothing here is canon until Joe ratifies it.
+
+**Fixed going in (ruling):** Geneva dies. The shooter is not seen or caught. Ahdia works from the MCC.
+
+**What each call was built from.** Positions and the minute itself: draft 2 ch 2 lines 7 to 63, 279 to 363, 411, 419. Ahdia's state: 67% that morning, twenty-three points burned three days earlier, Ryu wants treatment first (draft 2 02:631, 02:355). Leah ten rows from the stage (draft 2 02:495). Kain moved out by his detail (draft 2 02:337). Kain did not arrange it and answers to a voice on a private line (draft 2 02:901 to 967). Live television (draft 2 02:143). Leta at a meeting that evening (draft 2 02:817 to 819). Korede at the riot, blaming himself (draft 2 01:540, 02:827). CADENS logs every translocation (draft 2 03:37). CADENS believes her power is dormant; the team knows it is live (ruling). Bellatrix is Geneva, did not plan the shooting and does not know the shooter (ruling). No row on file: where Ruth, Ryu, Bourn and Korede physically are at 7:23.
+
+| Player | Roll | Result |
+|---|---|---|
+| Tess | 5 | failure |
+| Victor | 8 | success at a cost |
+| Ahdia | 10 | success at a cost |
+| Ruth | 19 | success |
+| Ben | 1 | failure |
+| Leah | 6 | failure |
+| Leta | 12 | success at a cost |
+| Korede | 20 | success |
+| Bellatrix (sealed) | 12 | success at a cost |
+| Kain (sealed) | 10 | success at a cost |
+| Eidolon (sealed) | 11 | success at a cost |
+| Ryu | 3 | failure |
+| Bourn | 11 | success at a cost |
+
+### Ruth: 19, success
+> I key the channel and keep my voice level, the way I do at a bedside. "Leah, east exit, ten yards off your right. A woman is down and they're walking over her. Get to her and make a hole." She's closest, and I can't treat anyone from a headset. Geneva is past helping; that woman isn't. I put them all in this hall with my deal, so nobody gets trampled while I sit here counting. And I haven't called Ahdia in. Not with that pressure in her chest.
+
+**DM ruling.** The call is clean and everyone hears it. The woman at the east exit is reached inside the minute, though not by the person Ruth sent (see Ahdia and Leah). Ruth keeps the channel and the team stays one team. (invented, from the roll)
+
+### Ahdia: 10, success at a cost
+> Geneva's dead on my stage monitor and I can't fix that, so I look at the one I can. East exit. "FAERIS, put me next to her. The woman on the floor." Ruth wants two thousand people held; I've got 67% and Ryu telling me treatment first. So not the room. Just a small freeze, the few feet around her, long enough to get her off the floor and against a wall. "Ruth, I can't hold everyone. I'm taking east exit." I've already watched one woman die on TV tonight. I'm not watching another.
+
+**DM ruling.** She gets the woman off the floor and against the wall. The draft has her do this for three people in a forty-second freeze of the whole hall (draft 2 02:379 to 409); here it is one person and a few feet. Two costs. The small freeze still takes points off her number; how many is Joe's to set (the draft's whole-hall version cost eight, 02:423). And the jump into the hall is now a line in the CADENS translocation log (draft 2 03:37).
+
+### Leah: 6, failure
+> I'm already moving sideways along row ten, against the flow, toward the front. The woman in the wheelchair can't stand up and get out of the way, and two thousand people are about to pour down those aisles past her. I don't call for Ahdia. I know what it costs her, and this is something I can do on my own legs. I vault the seat backs, row by row, to reach her chair and put my body between her and the crush. I've spent my life staying unseen. She doesn't have that option tonight.
+
+**DM ruling.** She does not get there. The rows fill faster than she can clear them and the crowd will not open for her (see Eidolon). The chair is caught by a stranger, a man in a gray suit, as the draft has it (draft 2 02:411). Leah is carried toward the doors having heard Ruth's order and followed neither it nor her own plan through. (invented, from the roll)
+
+### Ben: 1, failure
+> Here's what we know for certain: one hole in that glass, and the spot where Geneva was standing. Two points make a line, and the line runs back to whoever fired. I say, "Ahdia, I need you. One jump," knowing what it costs her and asking anyway. I drop into the crouch and jump for the stage window, over the crush, to put my eye to that hole and sight back along the shot. I want a building and a floor to call out for Tess before the shooter's exit closes. A guess won't catch him. A bearing might.
+
+**DM ruling.** Ahdia is already at the east exit and no bubble comes. Without it the jump is a man's jump ("Three feet became thirty" only inside her bubble, page 1 16:29). He goes off the balcony rail short of the stage and comes down in the seats. No bearing in the first minute, and he asked her for it out loud. In the draft he finds the nest later, empty, on the eighteenth floor of the Meridian Building (draft 2 02:553); nothing here prevents that. How badly he lands is Joe's. (invented, from the roll)
+
+### Tess: 5, failure (already played)
+Alone in the empty rigging above the north balcony.
+
+### Victor: 8, success at a cost (already played)
+The candles are off the road. He is three blocks out when someone is needed inside.
+
+### Leta: 12, success at a cost
+> I stand before the phones take the room, breathe in once where everyone can see it, and say it level: "Fear is the weapon. Don't let them load it. Nobody posts a guess. Nobody runs downtown blind. Breathe with me, then we find out what's true." I get my own phone out and text Korede first: where are you, stay there, I'm coming. Then Tess: are you okay. He's been carrying Daniel for three days. I won't let this night hand him a second weight, or let this room become a mob.
+
+**DM ruling.** The room holds. Nobody posts and nobody runs. The cost is on her phone: neither text is answered inside the minute. Korede is filming. Tess is in the rigging of the hall Leta is watching on television, and Leta does not know that (per the files; draft 2 02:785 to 833 has Tess hiding it). (invented, from the roll)
+
+### Korede: 20, success
+> I hit record. Phone up, pointed at the screen, the same way I held it at the riot when the speeches were still just speeches. Her hand is still out in my head. She stopped in the middle of a word. Why would somebody stop in the middle of a word?
+>
+> In a minute someone is going to explain this to me, and the explanation will be neat. I want what actually happened before that, unedited, mine. I filmed Daniel's last day and did nothing with it. I'm not losing this one too.
+
+**DM ruling.** He has all of it, clean, from before the networks cut away: the fall, the hall, and Kain turning to the cameras (see Kain). It is his and it is unedited. What is on it that matters later is not decided here. (invented, from the roll)
+
+### Bellatrix: 12, success at a cost (sealed)
+> I let the body lie and move my attention off the stage. In the first second I reach down the line I hold on Kain, the one he answers to, and pull it tight: stay in your seat, say nothing, look as shocked as the rest. I did not order this. Someone has fired into my work, and if my puppet runs or smiles, the room I built for my children comes apart tonight. Ahdia did not stop it. I note that. I note that it stings, and that it should not.
+
+**DM ruling.** Kain feels it and obeys half of it. He does not run and he does not smile. He does not stay silent (see Kain). The cost is what she learns in the same second: the puppet moved on his own while she was holding the string. Nothing about Geneva comes out (ruling). (invented, from the roll)
+
+### Kain: 10, success at a cost (sealed)
+> I plant my feet and shrug the agent's hand off my shoulder. The cameras are still live, and that is the only fact in this room that matters. I turn to the nearest lens, raise both palms, and call out in my steadiest porch voice: "Folks, walk, don't run. Help the person next to you." One minute of footage will run for a month. She had the lead; I mean to have the picture. And the woman on my private line can watch me take what she didn't warn me about.
+
+**DM ruling.** He gets the picture: one sentence, palms up, on live television, before his detail takes him out (draft 2 02:337 has them moving him). The cost is that he did it against the pull on the private line, and she knows. (invented, from the roll)
+
+### Eidolon: 11, success at a cost (sealed)
+> I do not touch the screaming. It is already loud enough. I find the quieter fear instead, the one every person here is having and hiding: that the stranger beside them is part of this. It is in the way they glance at hands, at coats, at who is not running. I turn that up. Row by row, I make each neighbor's face unreadable and each sudden movement mean something. A crowd afraid of a gunman runs out. A crowd afraid of itself carries me through the doors, toward the candles. That is what I am for.
+
+**DM ruling.** Inside the hall it takes. People stop helping each other, and a woman vaulting seat backs toward the front reads as a threat (Leah). It stops at the street. The people with candles are off the road with their hands free and someone steady in front of them (Victor), and the fear finds nothing there to turn up. It amplifies; it cannot create (canon rule). (invented, from the roll)
+
+### Ryu: 3, failure
+> I don't call her. I already know her answer. I open the translocation log on my tablet and try to route every entry under her FAERIS signature to my own review queue before anyone else at CADENS reads it. If she jumps, that log puts her in the hall, and then they start asking what she did there. Sixty-seven percent this morning. I told her treatment first. She will go anyway. I can't stop her spending it. I can try to make sure nobody sees her do it.
+
+**DM ruling.** He is too late. The record has just been sealed above him (see Bourn). Her jump into the hall stays in the log with its time on it, and his attempt to move it is in the log too. (invented, from the roll)
+
+### Bourn: 11, success at a cost
+> I seal tonight's record under my own authority. Every EM reading from the Civic Center and the full translocation log, from an hour before the spike through this minute, copied and time-stamped under my name before anyone else can claim jurisdiction. In sixty seconds this becomes somebody else's crime scene. I put my contractors in that hall under my signature, and they are still inside it. Whatever my instruments saw when that round came through the window, I intend to read it first, unedited, and to be able to prove what it said.
+
+**DM ruling.** She has it first and whole. The cost is that it is now hers by name: she has taken evidence in a killing out of every other agency's reach. She has not read it yet. What it holds, per this table: Ahdia's jump into the hall at 7:23 and Ryu's attempt to reroute it. Whether it also holds the shooter's way in and out is the DM's to keep (ruling: Jericho, by FAERIS teleport; not revealed in Book 2). (invented, from the roll)
+
+### Where the minute ends
+Geneva is dead on the stage. The shooter is unseen. One woman is against the east wall, alive. Ben is down in the seats, Leah is in the crush, Tess is in the rigging, Victor is holding a corner three blocks out, and Ahdia is on the floor of the hall, on the log. Kain has his picture. Korede has the tape. Bourn has the record and has not opened it.
+
+### For Joe to mark
+1. How many points the small freeze costs Ahdia.
+2. How badly Ben lands.
+3. Whether the sealed record holds the shooter's translocation.
+4. Keep, change or strike any ruling above.
