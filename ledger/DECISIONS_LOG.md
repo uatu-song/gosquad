@@ -269,3 +269,25 @@ every quote machine-checked on its line. Notes are readers' summaries; all rows 
 Labels were seeded with a starter list and merged where readers named the same thing. Joe has not
 ruled on any label. Themes are candidates; none registered as motifs. PROMISES.jsonl not filled
 from the threads: only Joe decides which open threads are promises, red herrings or unimportant.
+
+## 2026-12-26 — Codify as we go (standing rule, all books)
+
+**Joe, verbatim:** "Just make this the norm so we don't find ourselves constantly doing this; codify as we go. Every ruling, every plot point that is ratified gets coded there and then using the system that's in place."
+
+Also that day: "just make it consistent with whatever exists. Two separate code systems are basically useless, so it all has to cohere/adhere." And on DM research: "Whatever a given question is, it should be tagged with the kinds of codes it needs to reference. That should be the limit to everything being researched, which starts with a careful codifying of the story bible and existing plot."
+
+Built: `ledger/CODIFY_AS_WE_GO.md` (the routine) and `ledger/tools/ruling.py` (appends a `source: ruling` row with the next id). The ledgers already carried a `book` field, so Book 2 rows sit in the same files under the same codes. Convention added: chapter "0" = ruled for the book, not yet placed. `track.py` now prints the book on rows outside Book 1. This replaces the 2026-12-19 limit ("just do book 1") for ruling rows only. Page rows are still Book 1 only; the Book 2 draft chapters have not been read into the ledgers.
+
+## 2026-12-26 — Book 2 rulings coded (first use of the routine)
+
+Coded as ruling rows T-0589 to T-0603 and K-0488 to K-0498, plus five `b2-` facts. Joe's words, verbatim:
+
+**2026-12-25, Ahdia in Book 2:** "she hasn't stopped, just got better at hiding it--she goes on a secret operation by basically extorting Ryu into helping her with CR-7 treatments and Intel, while tricking the Go Squad (and the reader) into thinking she was just down and out after the assassination of Geneva Windrow early in book 2. She's fridged for the story but only because she's been running a global political cleansing campaign that comes to a head when Ruth stumbles upon her secret when she unexpectedly pays Ahdia a visit one night, finding her exhausted on her bed watching reality TV. While she's tucking her into bed, she eventually can't help but hear the bizarre things being said on the TV show that she was initially barely aware of; they're the missing despots and monarchs of corrupt regimes that have evidently been gathered in a "Real World" style reality show on a tropical island, not unlike Survivor. End of book 2, even before Ahdia wakes up."
+
+**2026-12-20:** "exile island reveal is how book 2 ends". "Ahdia doesn't collapse. She's just exhausted from overworking, not in medical peril." On dictators vanishing early in Book 2: "Instead of this early on, start smaller, like a regime army succumbing to a protest despite superior numbers."
+
+**2026-09-07** (from `canon/book_2/DECISIONS_LOG.md`, punches #12, #13, #15, #16, #17, #18, #20, #21, #22): never dormant; grief as the cover; the team learns and the world doesn't; translocation is FAERIS; the handler recurs unnamed; the Book 1 debts collected; the proportional decay model; 28; undated with months allowed.
+
+New codes: THR-AHDIA-SECRET-CAMPAIGN, THR-WORLD-NEWS-SEEDS, THR-KAIN-HANDLER, SEC-AHDIA-SECRET-CAMPAIGN, SEC-AHDIA-POWER-IS-LIVE. All others reuse Book 1 codes.
+
+Not coded, because Joe has not ratified them: his Book 3 to Book 5 arc statements of 2026-12-25 (he called them fuzzy), the two chess games and piece sets, anything from the planning files, and the D&D session of 2026-12-26.

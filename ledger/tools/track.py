@@ -63,7 +63,9 @@ def load(kind):
 
 
 def where(e):
-    return f"{e['chapter']}:{e['line']}"
+    if e["source"] != "page" and str(e["chapter"]) == "0":
+        return f"B{e['book']} (not placed)"
+    return f"{e['chapter']}:{e['line']}" if int(e["book"]) == 1 else f"B{e['book']} {e['chapter']}:{e['line']}"
 
 
 def one(kind, args):
