@@ -3,6 +3,7 @@
 
     python3 ledger/tools/rows.py lookup CHR-TESS          every row filed under a code, in every ledger
     python3 ledger/tools/rows.py lookup CHR-TESS --at 2:05   only rows at or before Book 2 chapter 5
+    python3 ledger/tools/rows.py lookup CHR-TESS --in HEALTH,POWERS   only those ledgers (the code types a question needs)
     python3 ledger/tools/rows.py find "phrase"            where a phrase sits in the prose (book, chapter, line)
     python3 ledger/tools/rows.py check                    verify every quoted row against the file it cites
     python3 ledger/tools/rows.py stats                    what is filed, by ledger, source and book
@@ -212,12 +213,15 @@ def at_or_before(r, at):
 BIG = ("BIBLE_INDEX.jsonl", "DIALOGUE_BANK.jsonl", "PAGE_INDEX.jsonl", "NUMBERS.jsonl")
 
 
-def cmd_lookup(term, at=None, wide=False, book=None, cat=None, grep=None):
+def cmd_lookup(term, at=None, wide=False, book=None, cat=None, grep=None, only=None):
     """Every row under a code. The two big ledgers (planning-file index, dialogue) print a
     count per file or chapter unless --all is given; --book, --cat and --grep narrow them."""
     t = term.upper()
     total = 0
+    only = [x.strip().upper() for x in only.split(",")] if only else None
     for path in ledgers():
+        if only and os.path.basename(path).split(".")[0].upper() not in only:
+            continue
         big = os.path.basename(path) in BIG
         hits, title = [], None
         for _, r in load(path):
@@ -262,7 +266,7 @@ def cmd_lookup(term, at=None, wide=False, book=None, cat=None, grep=None):
             what = r.get("field") or r.get("beat") or r.get("state") or ""
             val = r.get("value") if r.get("value") not in (None, "") else (r.get("note") or r.get("how") or "")
             sup = "  [OVERRULED by %s]" % r["superseded_by"] if r.get("superseded_by") else ""
-            print("  [%s %s] %s%s: %s%s" % (r.get("source", "?").upper(), r["id"], (r.get("code") or r.get("secret") or "") + " ", what, val, sup))
+            print("  [%s %s] %s%s: %s%s" % (r.get("source", "?").upper(), r["id"], (r.get("code") or r.get("secret") or (("%s → %s" % (r.get("a"), r.get("b"))) if r.get("a") else "")) + " ", what, val, sup))
             if r.get("quote"):
                 print("        \"%s\"  (%s)" % (str(r["quote"])[:220], where))
         total += len(hits)
@@ -305,7 +309,7 @@ if __name__ == "__main__":
         sys.exit(cmd_check())
     elif a[0] == "lookup" and len(a) > 1:
         opt = lambda k: a[a.index(k) + 1] if k in a and a.index(k) + 1 < len(a) else None  # noqa: E731
-        cmd_lookup(a[1], opt("--at"), "--all" in a, opt("--book"), opt("--cat"), opt("--grep"))
+        cmd_lookup(a[1], opt("--at"), "--all" in a, opt("--book"), opt("--cat"), opt("--grep"), opt("--in"))
     elif a[0] == "find" and len(a) > 1:
         cmd_find(" ".join(a[1:]))
     elif a[0] == "stats":
