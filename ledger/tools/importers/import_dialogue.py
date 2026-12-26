@@ -165,6 +165,19 @@ def cited_lines():
             idx.setdefault(k, {}).setdefault(kind, [])
             if code and code not in idx[k][kind]:
                 idx[k][kind].append(code)
+    # setups and payoffs: a PROMISES row planted on this line, or paid on it
+    p = os.path.join(R.LEDGER, "PROMISES.jsonl")
+    if os.path.exists(p):
+        for _, r in R.load(p):
+            if not r or "id" not in r:
+                continue
+            if r.get("line") and r.get("source") in ("page", "draft"):
+                k = (str(r.get("book", 1)), str(r.get("chapter")).lstrip("0"), int(r["line"]))
+                idx.setdefault(k, {}).setdefault("setups", []).append(r["id"])
+            m = re.match(r"B(\d) (\w+):(\d+)", str(r.get("payoff") or ""))
+            if m:
+                k = (m.group(1), m.group(2).lstrip("0"), int(m.group(3)))
+                idx.setdefault(k, {}).setdefault("payoffs", []).append(r["id"])
     return idx
 
 
@@ -280,7 +293,7 @@ def chapter_rows(book, ch, path, pov, cites):
                 row["pov"] = pov
             if scene:
                 row["scene"] = scene
-            for kk in ("themes", "threads", "secrets", "items"):
+            for kk in ("themes", "threads", "secrets", "items", "setups", "payoffs"):
                 if cite.get(kk):
                     row[kk] = cite[kk]
             row["source"] = "page" if book == 1 else "draft"

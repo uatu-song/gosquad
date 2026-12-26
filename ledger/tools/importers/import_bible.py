@@ -30,7 +30,7 @@ FOLDERS = ["5_story_bibles", "7_characters", "2_method_actor", "canon", "4_const
 ROOT_FILES = ["GO_SQUAD_SESSION_HANDOFF.md", "GO_SQUAD_MANIFEST.yaml"]
 SKIP_DIRS = ("5_story_bibles/agent_scaffolds", "canon/characters", "/eval/", "/__pycache__/")
 SKIP_NAMES = ("DECISIONS_LOG.md",)
-EXT = (".md", ".yaml", ".yml", ".txt")
+EXT = (".md", ".yaml", ".yml", ".txt", ".jsonl")  # .jsonl: the older per-book record files under canon/
 
 # The folder name is the book's CURRENT number (see LEGACY_NUMBERING.md).
 BOOK = re.compile(r"(?:^|/)book_(\d)(?:_ed1)?(?:/|$)")
@@ -115,9 +115,75 @@ def text_of(line):
     return s.strip()
 
 
+DENY = re.compile(r"\b(?:not|never|no longer|drift|overruled|superseded|struck|corrected|was wrong|old|formerly|instead of|rather than|"
+                  r"retired|cut|removed|ruled|RULED|wrong|vs|versus|stale|conflict|rewrite|unresolved|reconcil\w+|no_\w+)\b|~~|✗|❌|→|->|\?", re.I)
+_OVER = None
+
+
+def overruled():
+    """(regex, ruling, what) rows from overruled.tsv."""
+    global _OVER
+    if _OVER is None:
+        _OVER = []
+        p = os.path.join(HERE, "overruled.tsv")
+        if os.path.exists(p):
+            for ln in io.open(p, encoding="utf-8").read().splitlines():
+                if not ln.strip() or ln.startswith("#"):
+                    continue
+                parts = ln.split("\t")
+                if len(parts) >= 3:
+                    bare = parts[0].startswith("!")
+                    _OVER.append((re.compile(parts[0][1:] if bare else parts[0], re.I), bare, parts[1].strip(), parts[2].strip(),
+                                  re.compile(parts[3].strip()) if len(parts) > 3 and parts[3].strip() else None))
+    return _OVER
+
+
+def mark_overruled(row):
+    q = row["quote"]
+    for rx, bare, by, what, where in overruled():
+        if where is not None and not where.search(row["file"]):
+            continue
+        if rx.search(q) and (bare or not DENY.search(q)):
+            row["superseded_by"] = by
+            row["superseded_how"] = "pattern"
+            row["ruling_says"] = what
+            return True
+    return False
+
+
+def jsonl_rows(path, ls, book):
+    """The older per-book record files: one row per record, quoting the longest plain stretch of its main text."""
+    for i, raw in enumerate(ls, 1):
+        try:
+            rec = json.loads(raw)
+        except ValueError:
+            continue
+        if not isinstance(rec, dict) or "_schema" in rec:
+            continue
+        text = rec.get("fact") or rec.get("setup") or rec.get("promise") or rec.get("event") or ""
+        best = max(re.split(r"[^\x20-\x21\x23-\x5b\x5d-\x7e]+", text), key=len).strip() if text else ""
+        if len(best) > 300:
+            best = best[:300].rsplit(" ", 1)[0]
+        if len(best.split()) < 3 or not R.on_line(path, i, best):
+            continue
+        kind = "number" if "fact" in rec else "setup" if ("setup" in rec or "promise" in rec) else "when"
+        own = T.tags(text)
+        row = {"codes": own, "book": book, "file": "%s:%d" % (path, i), "quote": best, "source": "plan", "cats": [kind],
+               "heading": "%s %s" % (os.path.basename(path), rec.get("id", "")), "record": {k: v for k, v in rec.items() if k in
+                                                                                             ("id", "status", "source", "location", "payoff_location", "when", "planted", "payoff")}}
+        if own:
+            row["named"] = own
+        yield row
+
+
 def rows_of(path):
     ls = R.lines_of(path)
     if ls is None:
+        return
+    if path.endswith(".jsonl"):
+        b = BOOK.search(path)
+        for row in jsonl_rows(path, ls, int(b.group(1)) if b else None):
+            yield row
         return
     book = BOOK.search(path)
     book = int(book.group(1)) if book else None
@@ -184,8 +250,9 @@ def rows_of(path):
 
 
 def build():
-    n_files = n_rows = n_untagged = 0
+    n_files = n_rows = n_untagged = n_over = 0
     per = {}
+    over_by = {}
     with io.open(OUT, "w", encoding="utf-8") as out:
         out.write(json.dumps({"_schema": "BIBLE_INDEX", "what": "Every line of the planning files, under the codes it names. source is always plan: 'this file says this on this line', never canon by itself.",
                               "fields": {"codes": "every code named by the line, its headings or its file", "named": "codes named by the line's own words",
@@ -197,6 +264,9 @@ def build():
             st = per.setdefault(top, [0, 0, 0])
             st[0] += 1
             for row in rows_of(p):
+                if mark_overruled(row):
+                    n_over += 1
+                    over_by[row["superseded_by"]] = over_by.get(row["superseded_by"], 0) + 1
                 if not row["codes"]:
                     n_untagged += 1
                     st[2] += 1
@@ -208,6 +278,9 @@ def build():
     print("BIBLE_INDEX.jsonl  %d rows from %d files (%d lines name no code and sit under their book only)" % (n_rows, n_files, n_untagged))
     for k in sorted(per):
         print("  %-36s %4d files  %6d rows  %6d book-only" % (k, per[k][0], per[k][1], per[k][2]))
+    print("flagged as overruled by a ruling (by pattern, overruled.tsv): %d" % n_over)
+    for k in sorted(over_by, key=over_by.get, reverse=True):
+        print("  %5d  %s" % (over_by[k], k))
 
 
 if __name__ == "__main__":

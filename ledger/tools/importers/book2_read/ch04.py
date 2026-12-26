@@ -83,7 +83,7 @@ LAB("""13 formal S=PT T=H; 15 formal S=H T=PT; 17 sharp S=PT T=H; 21 cold S=PT T
 37 careful S=H T=PT; 39 threatening S=PT T=H; 43 threatening S=PT T=H; 45 sharp S=H T=PT; 47 cold S=PT T=H; 49 firm S=H T=PT; 51 dry S=PT T=H; 53 firm S=H T=PT; 55 sharp S=PT T=H;
 59 sharp S=PT T=H; 61 firm S=H T=PT; 63 sharp S=PT T=H; 67 bitter S=PT T=H; 69 firm S=H T=PT; 71 cold S=PT T=H; 75 formal S=PT T=H; 77 warning S=H T=PT; 79 cold S=PT T=H;
 81 firm S=H T=PT; 83 cold S=PT T=H; 85 firm S=H T=PT; 87 cold S=PT T=H; 129 briefing S=R T=V; 131 plain S=V T=R; 137 calm S=V; 141 sharp S=X T=V; 143 calm S=V; 147 firm S=V;
-151 afraid S=X T=V; 153 calm S=V ORD; 161 afraid S=X; 165 calm S=V; 167 afraid S=X T=V FEAR; 169 defensive S=V; 173 afraid S=X; 175 angry S=X; 191 urgent S=V T=R; 193 shaken S=R T=V;
+151 afraid S=X T=V; 153 calm S=V ORD; 161 afraid S=X; 165 calm S=V; 167 afraid S=X T=V FEAR; 169 defensive S=V; 173 afraid S=X; 175 angry S=X; 181 afraid S=X FEAR; 191 urgent S=V T=R; 193 shaken S=R T=V;
 195 urgent S=V T=R FEAR; 207 urgent S=V T=R FEAR; 209 briefing S=R T=V; 211 dry S=V T=R; 221 shaken S=X; 229 shaken S=V T=R FEAR; 231 firm S=R T=V;
 251 warm S=H T=R; 253 careful S=R T=H; 255 warm S=H T=R; 259 warm S=H T=R; 261 dry S=R T=H; 263 warm S=H T=R; 267 careful S=H T=R; 269 sharp S=R T=H SURV; 271 reassuring S=H T=R SURV;
 273 dry S=R T=H; 275 warm S=H T=R; 279 firm S=R T=H; 281 warm S=H T=R; 283 asking S=R T=H; 285 earnest S=H T=R; 287 asking S=R T=H; 289 careful S=H T=R; 295 asking S=R T=H;
