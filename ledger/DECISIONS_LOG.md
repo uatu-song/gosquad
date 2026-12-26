@@ -291,3 +291,11 @@ Coded as ruling rows T-0589 to T-0603 and K-0488 to K-0498, plus five `b2-` fact
 New codes: THR-AHDIA-SECRET-CAMPAIGN, THR-WORLD-NEWS-SEEDS, THR-KAIN-HANDLER, SEC-AHDIA-SECRET-CAMPAIGN, SEC-AHDIA-POWER-IS-LIVE. All others reuse Book 1 codes.
 
 Not coded, because Joe has not ratified them: his Book 3 to Book 5 arc statements of 2026-12-25 (he called them fuzzy), the two chess games and piece sets, anything from the planning files, and the D&D session of 2026-12-26.
+
+## 2026-12-26 — Book 2 opening: Ahdia works from the MCC and teleports in
+
+Joe asked of the draft's assassination scene: "Ahdia is stage left? Shouldn't she be in the MCC she ended book 1 with?" The Book 1 page (ch30:353-359) and his 2026-09-07 ruling (#18, the MCC as her base) agree with him; the Book 2 draft chapter 2 does not.
+
+**Joe, verbatim:** "So, book 2 should reveal in this scene, that Ahdia has been smartly using the FAERIS system to teleport from the MCC to the Go Squad whomever she observes needs her time abilities. Only Tess is left to her own devices with her own personal FAERIS. The team is fully aware this is happening. They've come to a working dynamic with Ahdia and their expected triggers and ways of using their powers established in book 1. Maybe we can even add some moves they've workshopped in the interim between books."
+
+Coded: T-0604 to T-0607, K-0499, K-0500, I-0320. New codes THR-AHDIA-RUNS-SUPPORT-FROM-THE-MCC, SEC-AHDIA-TELEPORTS-IN-FROM-THE-MCC, ITM-MCC. Not coded: the workshopped moves, which he offered as a "maybe". The Book 2 draft chapter 2 has not been changed.
