@@ -321,3 +321,5 @@ This matches what he said on 2026-12-25, which is coded with it. His words that 
 Coded as Book 3 ruling rows T-0628 to T-0635 and K-0503 to K-0506. New codes THR-AHDIA-AND-TIME-TRAVEL, SEC-AHDIA-PRIME-EXISTS.
 
 Not coded: the childhood flashback (after her parents disappear she becomes obsessed with inventing time travel, which alienates her from Firas). He offered it as "We can even use it"; it waits for his yes. Also not ruled: why she is desperate at the end, and the middle of Book 3.
+
+**Book 3's theme — Joe, verbatim, same day:** "The "What if..." mentality being explored in book 3 and how toxic it can be as a theme." Coded as THM-WHAT-IF (status confirmed, since he named it), row H-0150.
