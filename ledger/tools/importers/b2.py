@@ -205,6 +205,36 @@ def LAB(text):
             f.write(have[k] + "\n")
 
 
+def LABR(lo, hi, text):
+    """Default label for every dialogue line of this chapter from line lo to hi that has no label yet:
+    LABR(77, 283, "earnest S=G HOPE")."""
+    have = set()
+    if os.path.exists(LABELS):
+        for ln in io.open(LABELS, encoding="utf-8"):
+            f = ln.rstrip("\n").split("\t")
+            if len(f) > 2 and f[0] == str(BOOK) and f[1] == CH:
+                have.add(int(f[2]))
+    lines = set()
+    for ln in io.open(os.path.join(R.LEDGER, "DIALOGUE_BANK.jsonl"), encoding="utf-8"):
+        r = json.loads(ln)
+        if r.get("book") == BOOK and str(r.get("chapter")) == CH and lo <= r.get("line", 0) <= hi:
+            lines.add(r["line"])
+    todo = sorted(lines - have)
+    if todo:
+        LAB(" ; ".join("%d %s" % (n, text) for n in todo))
+
+
+def over(rid, by):
+    """Mark a filed row as overruled by a ruling row (it stays in the ledger)."""
+    if not rid:
+        return
+    for p, rows in C._CACHE.items():
+        for r in rows:
+            if r.get("id") == rid and r.get("superseded_by") != by:
+                r["superseded_by"] = by
+                C._DIRTY.add(p)
+
+
 def done():
     for fn, pend in _PENDING.items():
         if not pend:

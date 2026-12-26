@@ -136,9 +136,12 @@ def plan(name, prefix, path, quote, **f):
     return None
 
 
+_DIRTY = set()
+
+
 def done():
     for p, rows in _CACHE.items():
-        if os.path.basename(p) in _ADDED or not os.path.exists(p):
+        if os.path.basename(p) in _ADDED or p in _DIRTY or not os.path.exists(p):
             with io.open(p, "w", encoding="utf-8") as fh:
                 fh.write("\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n")
     for name in sorted(_ADDED):
