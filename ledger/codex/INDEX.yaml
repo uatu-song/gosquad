@@ -190,6 +190,16 @@ characters:
     aliases: ["Helminth"]
     status: CODEX-ONLY
     note: Ruled 2026-12-26 - a giant tardigrade, "like a blue whale to humans", driven by instinct. Not on any page yet.
+  CHR-COLLECTOR:
+    name: The Collector
+    aliases: ["The Collector"]
+    status: CODEX-ONLY
+    note: Per the files - a later-book figure (arc tracker only, 7_characters/arcs/The_Collector_Arc_Tracker.md). Not ruled.
+  CHR-PREDECESSOR:
+    name: The Predecessor
+    aliases: ["The Predecessor", "Predecessors"]
+    status: CODEX-ONLY
+    note: Per the files - a later-book figure (arc tracker only, 7_characters/arcs/The_Predecessor_Arc_Tracker.md). Not ruled.
 #  CHR-EXAMPLE:
 #    name: Full Name
 #    aliases: ["Firstname", "Nickname"]

@@ -44,7 +44,7 @@ def write(name, schema, rows, prefix):
     old = os.path.join("ledger", name)
     if os.path.exists(old):
         for ln in open(old, encoding="utf-8"):
-            if ln.strip() and json.loads(ln).get("via") == "hand":
+            if ln.strip() and json.loads(ln).get("via") in ("hand", "tracker", "derived"):
                 out.append(json.loads(ln))
     with open(os.path.join("ledger", name), "w", encoding="utf-8") as f:
         f.write("\n".join(json.dumps(x, ensure_ascii=False) for x in out) + "\n")
