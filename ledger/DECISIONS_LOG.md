@@ -353,3 +353,5 @@ Coded: T-0643 (both reasons), T-0644 (Faraz's present identity withheld), new TH
 Coded: T-0648..T-0654 (THR-AHDIA-ITERATIONS x5, THR-UTOPIA-ITERATIONS, THR-GENEVA-ASSASSINATION), K-0509 (our Ahdia does not know Prime exists in Book 2), fact `series-utopia-count` = three.
 
 **Same day, Joe, verbatim:** "I think it's also canonical to say that every timeline she jumps from immediately gets "erased" because Ahdia can only exist in one timeline, so doesn't exist in a multiverse." Coded: T-0655 on THR-AHDIA-ITERATIONS, fact `series-ahdia-timeline-erasure`.
+
+**Same day, Joe, verbatim:** "Exactly. And in the last world, that's our (the reader's) reveal that Geneva was Bellatrix all along. Before Ahdia jumps again, Bellatrix reveals herself, saying... something--look for this, at least something was decided as the working idea for why she reveals herself and how it influences Diana." Coded: K-0510 (reader learns, via the last utopia). What she says is NOT ruled. Paperwork coded as plan rows on THR-BELLATRIX-RETURNS-AS-GENEVA: `book_2/planning/Time_Loop_Utopia_Iterations.md:93-134`, `Book_2_Structure_v1.md:150`, `Synthesis_Time_Loops_and_Chess.md:45`.
