@@ -153,7 +153,6 @@
 **Story Beats:**
 - AR-Ryu's battery failing completely
 - Intimate final conversation
-- "Tell the real me... tell him I loved her"
 - Ahdia: Grief, holding him
 - AR-Ryu powers down, dies
 - Ahdia alone, devastated
@@ -219,17 +218,7 @@
 **Key Dialogue:**
 
 **Ryu meeting Ahdia:**
-> AHDIA: "Ryu? Is that really—"
->
-> RYU: "I'm here. We're bringing you home."
->
-> AHDIA: "AR-Ryu... he died. I'm sorry."
->
-> RYU: "I know. He told me to tell you..."
->
-> [Beat]
->
-> RYU: "He loved you. I love you."
+*[Struck 2026-12-25 by Joe's ruling: "AR-Ryu and Ryu never meet. That exchange would have never happened." Ryu does not confess love in the rescue.]*
 
 **Bellatrix confrontation:**
 > BELLATRIX: "You survived. Broken but whole."
@@ -253,7 +242,7 @@
 > BELLATRIX: "It did. You chose correctly. I... chose wrong."
 
 **Emotional Beats:**
-- Ryu + Ahdia reunion (love acknowledged)
+- Ryu + Ahdia reunion
 - Ruth hugging Ahdia (best friend)
 - Meeting Captain Rivets (new ally)
 - Bellatrix admitting failure/being wrong
