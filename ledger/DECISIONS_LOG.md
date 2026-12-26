@@ -331,3 +331,5 @@ Not coded: the childhood flashback (after her parents disappear she becomes obse
 **Joe, verbatim:** "Now, let's examine Geneva herself, who is actually Bellatrix in an alternate human avatar--this is the plot point that may need the most workshopping in order for readers not to roll their eyes".
 
 Coded: K-0507, new code SEC-GENEVA-IS-BELLATRIX (reader does not know in Book 2). How the reveal works is open and being workshopped; nothing else coded. Paperwork: `7_characters/profiles/Bellatrix_Naima.md` ("The Geneva Project", line 248 on), Book 1 ch29:121-129 and ch30:419-435 for what the pages show of Bellatrix.
+
+**Direction for the reveal — Joe, verbatim, same day:** "I feel like "the most obvious" being right in front of their faces the whole time and missing it until the reveal is itself a trick and most readers enjoy it." Logged as his direction for how the Geneva reveal should work (in plain sight, missed until the reveal). Not coded as a row: it is an approach, and the specific plants are not chosen yet.
