@@ -209,7 +209,7 @@ def at_or_before(r, at):
         return True
 
 
-BIG = ("BIBLE_INDEX.jsonl", "DIALOGUE_BANK.jsonl")
+BIG = ("BIBLE_INDEX.jsonl", "DIALOGUE_BANK.jsonl", "PAGE_INDEX.jsonl", "NUMBERS.jsonl")
 
 
 def cmd_lookup(term, at=None, wide=False, book=None, cat=None, grep=None):

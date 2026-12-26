@@ -38,3 +38,22 @@ date, so drift from a ruled design is visible next revision.
 | 2026-12-18 | 29 | 2282 | 173 | 13.2 | 10 | 28.3 | 3.1 | 48.2 | 0.0 | 0.0 | | Ahdia |
 | 2026-12-18 | 30 | 4276 | 476 | 9.0 | 7.0 | 34.9 | 44.9 | 23.4 | 37.4 | 0.0 | | intercut Ahdia/Ruth/Ryu/Kain |
 | 2026-12-19 | 12 | 2375 | 253 | 9.4 | 7 | 28.5 | 42.1 | 54.7 | 88.4 | 4.2 | | Firas |
+
+## Book 2 draft (measured 2026-12-26, descriptive only)
+
+Same measures as the Book 1 table (rates per 10k words). These are draft pages, not approved prose.
+
+| ch | title | words | sents | mean | med | frag% | dial% | em | ell | semi | -ly | said% | pov |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 01 | The Riot | 8523 | 1301 | 6.6 | 5 | 46.7 | 27.3 | 152.5 | 15.3 | 0.0 | 81.0 | 72 | Ahdia (close third) for scenes 1-3 and 4; Leah (close third) for scene 3.5 |
+| 02 | The Assassination | 10838 | 1622 | 6.7 | 5.0 | 48.1 | 30.5 | 148.6 | 17.5 | 0.0 | 86.7 | 72 | Ahdia (close third) scenes 1-4 and 5a; Tess 5b; Kain 5c; Bellatrix scene 6 |
+| 03 | The Gaps | 3698 | 564 | 6.6 | 5.0 | 44.9 | 37.9 | 129.8 | 29.7 | 0.0 | 81.1 | 81 | Ahdia (close third) scenes 1-2; Ruth scene 3 |
+| 04 | Dependencies | 2674 | 398 | 6.7 | 5.0 | 43.5 | 33.1 | 168.3 | 7.5 | 0.0 | 97.2 | 75 | Bourn scene 1; Victor scene 2; Ruth scene 3 (all close third) |
+| 05 | Where Is Ahdia? | 2919 | 544 | 5.4 | 4.0 | 52.2 | 40.0 | 99.3 | 30.8 | 0.0 | 78.8 | 50 | Ruth (scenes 1-4, close third, with narrator asides); Ahdia briefly in scene 5; an unnamed older Ahdia on the roof; scene 6 ensemble/Tess |
+| 06 | Rest and Recovery | 2266 | 411 | 5.5 | 4 | 52.8 | 35.3 | 114.7 | 26.5 | 0.0 | 97.1 | 25 | Tess scene 1; Ben scene 2 (close third, with narrator asides) |
+| 07 | Concerns and Shared Trauma | 1880 | 310 | 6.1 | 4.5 | 50.0 | 32.7 | 101.1 | 21.3 | 0.0 | 106.4 | 75 | Ruth (close third), both scenes |
+| 08 | The First Line Crossed | 2759 | 426 | 6.5 | 5.0 | 49.8 | 25.8 | 130.5 | 18.1 | 0.0 | 123.2 | 82 | Ahdia (close third, interior), all three scenes |
+| 09 | Building the Case | 2722 | 393 | 6.9 | 5 | 41.7 | 14.6 | 102.9 | 0.0 | 0.0 | 80.8 | 100 | Ben (close third), all five scenes, with a narrator's look ahead at the end |
+| 10 | Language Shapes Thought | 1873 | 328 | 5.7 | 5.0 | 43.3 | 71.2 | 101.4 | 26.7 | 0.0 | 197.5 | 91 | Leah (close third), with a narrator's look ahead at the end |
+| 11 | Coordinated | 2130 | 439 | 4.9 | 4 | 55.6 | 36.3 | 136.2 | 4.7 | 0.0 | 28.2 | 67 | Ruth (close third) on overwatch throughout |
+| 12 | Triage | 2375 | 472 | 5.0 | 4.0 | 55.7 | 41.8 | 71.6 | 12.6 | 0.0 | 75.8 | 71 | Ruth scene 1; Ben scene 2; ensemble scenes 3 to 5; Ruth scene 6 and the close (close third) |

@@ -14,7 +14,7 @@ define("ITEMS", "code", "ITM-EMERGENCY-SYNTHESIS-COMPOUND", "Ryu's stronger emer
 define("ITEMS", "code", "ITM-AHDIA-TV", "Ahdia's television")
 LOCDEF = define("LOCATIONS", "code", "LOC-MOLDOVA", "Moldova, the arms transfer point")
 
-POV("Ahdia (close third, interior), all three scenes", "past", "The doorbell rang at 9 AM, exactly when it always did.", "Draft gives Ahdia's interior and shows the campaign begin. Ruled 2025-12-25: the reader is tricked along with the team, and the reveal is how Book 2 ends.")
+POV("Ahdia (close third, interior), all three scenes", "past", "The doorbell rang at 9 AM, exactly when it always did.", "Draft gives Ahdia's interior and shows the campaign begin. Ruled 2026-12-25: the reader is tricked along with the team, and the reveal is how Book 2 ends.")
 WHEN("Forty-eight hours later, Ahdia materialized in her apartment and collapsed.", "treatment at 9 AM; the Moldova operation ends forty-eight hours later; scene 3 is that evening")
 WHEN("\"The President-elect's big initiative.\"", "Ryu calls Kain the President-elect in this chapter")
 LC("LOC-MOLDOVA", "event", "One second in Moldova, frozen time crystallizing around her as she worked", "Ahdia's first intervention: the arms shipment scattered, documents exposed.")
