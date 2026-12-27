@@ -2411,7 +2411,7 @@ The vigil gathers.
 >
 > "Write. 'Harding Kain knelt tonight at Geneva Windrow's vigil. He was overcome, like a lot of folks in that crowd, and he isn't ashamed of it. He's being looked over as a precaution, and he'll be at work in the morning.' Nobody says collapse. Nobody says clinic. A man went down on one knee for a neighbor. And the picture they run is the one with that stranger's hand on my shoulder."
 >
-> I put the mask back before the next breath has to be hunted. Leah Turner, row ten. I know that back. She asked her question into a live microphone, and I mean to learn who put it in her hand.
+> I put the mask back before the next breath has to be hunted. Leah Turner, row ten. She asked her question into a live microphone, and I mean to learn who put it in her hand.
 
 **What happens.** The statement is out before the ambulance stops, and "knelt" holds on two stations out of three. The cost is the picture he asked for. The stranger's hand on his shoulder has a face above it, and by midnight every account that serves him is running it.
 
@@ -3642,11 +3642,11 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 >
 > The private phone stays where it is. A week of silence is a week I didn't need her, and I'm not going to ring and ask leave to use my own stage.
 >
-> I push the security note back across the desk to my man.
+> I push the proposal back across the desk to my man.
 >
-> "Book it, inside the three weeks, no roof over me. Now this flat. Nobody knocks. One man on that street with a camera, every face that goes through the door. And find me the sixth one."
+> "Book it, inside the three weeks, no roof over me."
 
-**What happens.** The Civic Center is booked, outdoors, inside the three weeks. A man with a camera is on the nurse's street by morning, and every face that goes through that door is on Kain's desk by the weekend. The sixth one is not found.
+**What happens.** The Civic Center is booked, outdoors, inside the three weeks.
 
 ### Bourn
 
@@ -5821,15 +5821,13 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 >
 > Two more envelopes have come to that address. Photographs of Korede. His school gate. His bus stop. Leta told me. She hasn't told him.
 >
-> There's a man with a camera on this street too. I don't know that it's the same hand. I don't know that it isn't.
->
 > Tonight I'm in the rigging over ten thousand people, and Kain is going to say her name again.
 >
 > I zip the jacket and stay where I am, between the room and the door.
 >
 > "Before we go. Yeah, no, I know, the clock." I wait a second. "Somebody is photographing Korede. School gate, bus stop, mailed to Leta's. He doesn't know yet. I can't see that block from the rigging." I look at Ruth. "So who can?"
 
-**What happens.** Nobody can. Ruth has five people and four posts and a man with a camera on her own street. She says, "After tonight," and Tess goes to the rigging with the school gate in her head.
+**What happens.** Nobody can. Ruth has five people and four posts. She says, "After tonight," and Tess goes to the rigging with the school gate in her head.
 
 ### Victor
 
@@ -5943,9 +5941,9 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 **What happens.** One unbroken shot, both men, time spoken aloud, and Ruth has it. The cost: Kain's security has Ben by the arms before he lowers the phone, and they keep him.
 
 ### Tess
-> Same rigging. Last time I got here too late, so I'm not waiting for a callout. "Ruth. Two Kains. One under the jacket, one behind the stage line, fixing his cuffs." Then I raise my middle finger, look at the strip of asphalt between the black car and the stage steps, and let my FAERIS put me there, in his way. My last proof was two clocks, and they argued it to death in two days. This one is two bodies. He's said Leta's name for three weeks. He can stand still until a camera finds us.
+> Same rigging. Last time I got here too late, so I'm not waiting for a callout. "Ruth. Two Kains. One under the jacket, one behind the stage line, fixing his cuffs." Then I pull my mask up, raise my middle finger, look at the strip of asphalt between the black car and the stage steps, and let my FAERIS put me there, in his way. My last proof was two clocks, and they argued it to death in two days. This one is two bodies. He's said Leta's name for three weeks. He can stand still until a camera finds us.
 
-**What happens.** She is in his way, close enough to see he is not winded and not afraid, and for four seconds he has to stop. The cost: no camera finds them, he steps around her, and his whole detail has now watched Gloom Girl arrive out of the air beside their candidate.
+**What happens.** She is in his way, close enough to see he is not winded and not afraid, and for four seconds he has to stop. The cost: no camera finds them, he steps around her, and his whole detail has now watched Gloom Girl, masked, arrive out of the air beside their candidate.
 
 ### Ruth
 > I key the squad channel, all four of them, before I touch Bourn's line. "The man on that stage is dead. I saw his face; I'd stake my licence on it. So whoever just got out of that car, nobody goes near him alone. Ben, Tess, what are his hands doing? Is he breathing hard?" Bourn asked me to report to her alone. She can have it second. I've spent three weeks running callouts slow and small, and I won't let my people stand that close with less than I know. My thumb stays off Ahdia's number.
@@ -6120,7 +6118,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 >
 > I don't sit. I take the notebook out and open it on Ruth's counter to a clean page. Date and hour at the top.
 >
-> I clear my throat. "Before anything else. Here's what we know for certain. Kain came into that room himself. He sat across from me and watched my film on my phone, both of him in one shot. He asked one question: who did I send it to. I didn't answer. He kept the phone. Ruth, assume he reads your name off it this morning. Is there a second copy anywhere that isn't on you?"
+> I clear my throat. "Before anything else. Here's what we know for certain. Kain came into that room himself. He sat across from me and watched my film on my phone, both of him in one shot. He asked one question: who did I send it to. I didn't answer. He kept the phone. Ruth, your number isn't under any name in it. Is there a second copy anywhere that isn't on you?"
 >
 > I start writing down his question, word for word, while I still have it.
 
@@ -6176,13 +6174,13 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 > I don't ring. Eleven points came in overnight without her, and a man that far up doesn't ask leave to make an offer out of his own office.
 >
-> A squad standing on my stage is a squad my people stop fearing on anybody's terms but mine. And a film they have agreed to keep is a film they can't put out later without calling themselves liars. I would pay more than a thank-you for that.
+> Bukowski is a man with a phone and a grudge, and a man like that has a price. A film he has sold is a film he can't put out later without calling himself a liar. I would pay well over the asking for that.
 >
 > I take the envelope back from the courier, add one line at the foot of the letter in my own pen, "Your answer by Friday noon," and seal it again. Then I put it in his hand.
 >
-> "To the nurse, and nobody else. Not the door, not a neighbor. Her hand. You don't wait for a reply and you don't answer questions. If she asks who sent you, you say Harding Kain, and you say it politely."
+> "To Bukowski, and nobody else. Not the door, not a neighbor. His hand. You don't wait for a reply and you don't answer questions. If he asks who sent you, you say Harding Kain, and you say it politely."
 
-**What happens.** It does not reach her hand. The nurse is out. A big man with strapped ribs opens the door, says "Bukowski" when asked who he is, and takes the envelope before the courier has decided whether he is allowed to give it. The offer about "your Mr. Bukowski" is read first by Mr. Bukowski.
+**What happens.** It reaches his hand. Ben goes home for a clean shirt and finds the courier on his own step. He carries the envelope back to Ruth's and opens it there: money for the film, more than he has seen in one place, and his silence with it.
 
 ### Eidolon
 
@@ -6211,18 +6209,18 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 ## 40. Two offers [Campaign, beat 22]
 
-**The call.** Kain's campaign offers the squad a stage, recognition and money in return for Ben's footage staying private. Director Bourn offers to take the footage, the broadcast frame and her own record over Jericho's head to the oversight board.
+**The call.** Kain offers Ben money for his footage, if it stays private. Director Bourn offers to take the footage, the broadcast frame and her own record over Jericho's head to the oversight board.
 
 ### Bellatrix
-> I close my hold on this Kain again, narrow this time, a single instruction: withdraw the offer before the cohort answers it. I do not end him. Another body is another signature on the agency's record, and two is already one too many. Twice a Kain has not answered me. I note the correction, and I do not examine it. I tighten the hold.
+> I close my hold on this Kain again, narrow this time, a single instruction: withdraw the offer before Bukowski answers it. I do not end him. Another body is another signature on the agency's record, and two is already one too many. Twice a Kain has not answered me. I note the correction, and I do not examine it. I tighten the hold.
 
 ### Kain
-> I take the noon speech from my writer and strike the paragraph naming the Go Squad a menace. In its place I write two versions in my own hand: one welcoming Carter's people onto my stage as the city's own, one naming Bukowski a man who films grieving families for profit. Both go in my breast pocket. Silence from Carter is still an answer, and I will not walk to a microphone waiting on anyone. Eleven points says the crowd takes whichever I hand them. I only decide which pocket card I pull.
+> I take the noon speech from my writer and strike the last paragraph. In its place I write two versions in my own hand: one thanking a private citizen named Bukowski for handing over what he filmed, one naming him a man who films grieving families for profit. Both go in my breast pocket. Silence from Bukowski is still an answer, and I will not walk to a microphone waiting on anyone. Eleven points says the crowd takes whichever I hand them. I only decide which pocket card I pull.
 
 **What happens.** Her instruction lands on the next one, and that one answers her: at noon the offer is withdrawn as though it was never made, and the card he pulls is the Bukowski one. His cost is the timing: he calls Ben a man who films grieving families while the cuff frame is already on every phone in his crowd.
 
 ### Ruth
-> I take Ben's footage out of my jacket and set it on the table in front of the four of them, next to the courier's letter and my own phone, open to Bourn's number. Then I tell them all of it: both offers came to me, I've held them since dawn, and I haven't slept. Forty people got hurt at a door we were holding on a night I ran alone. I'm not deciding this one alone too. So I ask each of them, by name: what do you need before noon?
+> I take Ben's footage out of my jacket and set it on the table in front of the four of them, next to the courier's letter and my own phone, open to Bourn's number. Then I tell them all of it: one offer came to Ben, the other came to me, I've held mine since dawn, and I haven't slept. Forty people got hurt at a door we were holding on a night I ran alone. I'm not deciding this one alone too. So I ask each of them, by name: what do you need before noon?
 
 **What happens.** They decide it together: no to Kain, yes to Bourn. The cost: asking each of them takes the morning, and by the time the room has an answer Ben is already on his way with the copy.
 
@@ -6248,12 +6246,12 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 > I take my weight off the steady man. His fear for children holds itself up; it does not need me. I settle on the woman beside him and find what is already in her: the fear of choosing wrong. Two offers on the table, and she has a third choice nobody else carries, whether to say aloud what she felt. I turn that one fear up, slow, the way she would turn it herself. She has felt me from outside. I want to know if she can tell me from the inside. A named thing can be refused.
 
 ### Leah
-> I ask Ruth to open comms to everyone, and I say the thing I have only said in pieces. "Something turns up fear that is already there. It did it to me when my face was on every screen. It did it to Victor at his academy door. Last night it did it to ten thousand people." Then I ask for the job: let me answer Kain's offer on air before noon, in my own name. They believe me, and I have told him no once. I will not stand on his stage and be useful to him again.
+> I ask Ruth to open comms to everyone, and I say the thing I have only said in pieces. "Something turns up fear that is already there. It did it to me when my face was on every screen. It did it to Victor at his academy door. Last night it did it to ten thousand people." Then I ask for the job: let me say it on air before noon, in my own name: Harding Kain tried to buy a film, and my friend isn't selling. They believe me, and I have told him no once. Ben shouldn't have to do it by himself.
 
 **What happens.** She says it to all of them, and she says it while it is being done to her. The whole squad now knows there is something that turns fear up. Eidolon has its answer, and the answer is the cost: she can tell. Her own cost comes at noon. She goes on air to refuse an offer that, a few minutes later, Kain says was never made.
 
 ### Victor
-> I go back to the east exit before noon, on foot, and stand in that doorway where the crowd came through me. I ask whoever is there, the families and the people sweeping up, what they saw and what they need, and I write down their names in my own hand. Here's the thing: a stage would thank me for a door I did not hold, and a board would speak for people it never met. The fear is mine and I am going anyway. The children come before the proof.
+> I go back to the east exit before noon, on foot, and stand in that doorway where the crowd came through me. I ask whoever is there, the families and the people sweeping up, what they saw and what they need, and I write down their names in my own hand. Here's the thing: Kain's money would buy a film, and a board would speak for people it never met. The fear is mine and I am going anyway. The children come before the proof.
 
 **What happens.** A father whose daughter is in hospital recognises him from Kain's broadcasts and tells him to get away from the door. Someone films it. He leaves with four names.
 
@@ -6475,9 +6473,9 @@ Three days after round 15.
 >
 > I put the phone on Ruth's table, face up, and get my jacket off the chair.
 >
-> "Leta's people are sitting down on her block tonight. We're invited. All five." I wait a second. "She asked one thing of us, if it comes tonight. Don't fight for them. Be seen with them." I zip the jacket. "So I'm going on foot, no finger, my own face, and I'm sitting down in a row. Yeah, no, I know what that asks of each of you." I look at Ruth first. "Who's walking with me?"
+> "Leta's people are sitting down on her block tonight. We're invited. All five." I wait a second. "She asked one thing of us, if it comes tonight. Don't fight for them. Sit with them." I zip the jacket. "So the masks stay here. No finger, no names. As far as anyone on that street knows, we're friends of Leta's who came to sit down. Yeah, no, I know what that asks of each of you." I look at Ruth first. "Who's walking with me?"
 
-**What happens.** All of them. Ruth says she will come late and then is not late at all. Tess walks out of that flat with her own face and three people behind her who have never once been seen beside her in daylight.
+**What happens.** All of them. Ruth says she will come late and then is not late at all. Every mask in the flat goes into the drawer under the kettle, and it stays there.
 
 ### Victor
 
@@ -6553,25 +6551,25 @@ Three days after round 15.
 
 **What happens.** The order stands and the instruments go up at six, each with its minute on paper. They go up in a hall he has just cancelled. She learns it from the duty officer's phone, takes the one instrument that can be carried in a hand, and goes after the march on foot. The streets are full. Somewhere between the hall and the block the duty officer loses sight of her, and he does as he was told and writes the minute down.
 
-**So.** A little before nine. The march is four minutes from the first row. All five of the squad are on the block with their own faces. Ryu is at his table with a new blank sheet.
+**So.** A little before nine. The march is four minutes from the first row. All five are on the block in ordinary clothes, and nobody there but Leta and Korede knows what else they are. Ryu is at his table with a new blank sheet.
 
 
 ## 44. The street [Campaign, beat 25]
 
-**The call.** The night before the vote, against all advice, Kain marches two thousand people on foot to Leta's block, himself at the front. A hundred of her people are sitting down in the street. She asks the squad: do not fight for us, be seen with us.
+**The call.** The night before the vote, against all advice, Kain marches two thousand people on foot to Leta's block, himself at the front. A hundred of her people are sitting down in the street. She asks five friends: do not fight for us, sit with us.
 
 ### Ruth
-> I walk to the end of Leta's first row and sit down on the asphalt, medic bag in my lap, face toward the cameras. Then I give the only callout I have tonight: "Squad, on me. Spread along the rows and sit. Hands open, faces up. Nobody triggers, whatever he says." For a month I've run nights from the dark, covering the gap where Ahdia should be. Leta asked to be seen. So I want two thousand people to see my face first, and my hands holding nothing but gauze.
+> I walk to the far end of Leta's last row, past the last lamp, and sit down on the asphalt with my medic bag in my lap. Then I give the only callout I have tonight, low, into the earpiece: "Spread along the rows and sit. Hands open. Nobody triggers, whatever he says. Tonight we're neighbors." For a month I've run nights from the dark, covering the gap where Ahdia should be. Leta didn't ask for the Go Squad. She asked for people. So I sit like everyone else on this street, with nothing in my hands but gauze.
 
 **What happens.** All four sit where she says, and nobody triggers. It is the first callout of the book that every one of them follows to the letter.
 
 ### Tess
-> I walk out of our building's front door with my mask in my back pocket and my hands empty, past Korede's vest, and sit down in the front row next to Leta. Cross-legged. Middle finger folded flat under my thigh so it can't do anything clever. Every exit I've catalogued on this block, I stop counting. Four minutes of cameras walking backwards toward us, and what they'll get is my face beside hers. She asked for one thing. Hitting first is what I do alone. Tonight I'm not alone.
+> I walk out of our building's front door with my pockets and my hands empty, past Korede's vest, and sit down in the front row next to Leta. Cross-legged. Middle finger folded flat under my thigh so it can't do anything clever. Every exit I've catalogued on this block, I stop counting. Four minutes of cameras walking backwards toward us, and what they'll get is a woman sitting next to her girlfriend. She asked for one thing. Hitting first is what I do alone. Tonight I'm not alone.
 
-**What happens.** She stays down, and she is in the picture beside Leta's empty place when Leta stands. The cost is the mask in her pocket: the city now has Gloom Girl's face, and the front door she walked out of.
+**What happens.** She stays down, and she is in the picture beside Leta's empty place when Leta stands. To the city she is the organizer's girlfriend and nothing else. The cost is the sitting still. She has never in her life let someone she loves stand up in front of a crowd alone.
 
 ### Ben
-> I walk to the first row and sit down on the asphalt at its end, hands open on my knees, where the cameras walking backwards will find me before they find him. The original stays in my pocket. Twice I have carried this case to a front desk in my own handwriting, and I know what a desk does with it. Leta asked to be seen, so I am seen. Four days ago he named me a man who films grieving families. Here's what the evidence shows tonight: which of us is sitting with one.
+> I walk to the first row and sit down on the asphalt at its end, hands open on my knees, where the cameras walking backwards will find me before they find him. The original stays in my pocket. Twice I have carried this case to a front desk in my own handwriting, and I know what a desk does with it. Leta asked for people to sit with her, so I sit. Four days ago he named me a man who films grieving families. Here's what the evidence shows tonight: which of us is sitting with one.
 
 **What happens.** The cameras find him first, sitting with the family he was accused of exploiting. The cost: the original stays in his pocket through the one night the whole city was looking.
 
@@ -6587,7 +6585,7 @@ Three days after round 15.
 **What happens.** Eidolon turns it all the way up, and it gets the answer it came for: he refuses. He stays sat with his hands open while it is as loud in him as it was at the Civic Center door. That is the first time anyone has. The cost to Victor is that the cameras see a big man shaking in the front row and do not know why. The cost to Leah is that she was listening for it on herself, it was never on her, and she called nothing out.
 
 ### Kain
-> I raise one hand, flat, for the two thousand behind me to hold. Let the cameras have that. Then I walk the thirty yards alone, jacket open, palms showing, smiling like a neighbor, straight to the front row, and I hold my hand down to Leta Owolowo. "Ma'am. Harding Kain. I've got a few questions, and I'd rather ask you than them." One frame of film cost me seven points. I want the next frame to be mine: one man, open hand, and five of theirs standing over him. Nobody advised this. That is why.
+> I raise one hand, flat, for the two thousand behind me to hold. Let the cameras have that. Then I walk the thirty yards alone, jacket open, palms showing, smiling like a neighbor, straight to the front row, and I hold my hand down to Leta Owolowo. "Ma'am. Harding Kain. I've got a few questions, and I'd rather ask you than them." One frame of film cost me seven points. I want the next frame to be mine: one man, open hand, and a crowd of theirs standing over him. Nobody advised this. That is why.
 
 ### Leta
 > I stand up. One person, on her feet, in the lamp of every camera walking backwards toward us. Korede shifts to rise and I put my palm flat on his shoulder: stay. This one is mine.
@@ -6602,7 +6600,7 @@ Three days after round 15.
 ### Korede
 > Four minutes. I count the rows the way Leta taught me, then I walk to the front of the first one and take my phone out of my pocket. I start it recording and hold it flat against the marshal's vest, lens out, at the height a man's wrists swing when he walks. I don't shout. I don't move. I know that cuff. I found it once in a frame nobody was meant to look at. If he's coming here to ask my family questions, I want his hands on the record first. Leta sits. I watch. That's what I'm for.
 
-**What happens.** He gets the frame he walked out for: one man, hand held out, the column stopped behind him. It is a good frame and his own people love it. But nobody is standing over him. The five he meant to have looming are sitting on the asphalt with their faces bare, and the one person on her feet is a woman with empty hands saying "Ask me here." Bellatrix's instruction lands as he opens his mouth to ask. The column was already halted, so all her hold does is stop him: mid-word, hand out, for three full seconds, a foot from a seventeen-year-old's phone held at wrist height. Then he goes on as if nothing happened, asks two questions, gets two plain answers, and walks his people home. Korede has it from a foot away: the third time Harding Kain has stopped in the middle of a sentence on camera, and the first time anyone has filmed his hands while it happened. Leta's cost is that she is now the face of it, alone, by her own choice. Bellatrix's cost is that her hand on him is on film.
+**What happens.** He gets the frame he walked out for: one man, hand held out, the column stopped behind him. It is a good frame and his own people love it. But nobody is standing over him. The crowd he meant to have looming is sitting on the asphalt in rows, and the one person on her feet is a woman with empty hands saying "Ask me here." Bellatrix's instruction lands as he opens his mouth to ask. The column was already halted, so all her hold does is stop him: mid-word, hand out, for three full seconds, a foot from a seventeen-year-old's phone held at wrist height. Then he goes on as if nothing happened, asks two questions, gets two plain answers, and walks his people home. Korede has it from a foot away: the third time Harding Kain has stopped in the middle of a sentence on camera, and the first time anyone has filmed his hands while it happened. Leta's cost is that she is now the face of it, alone, by her own choice. Bellatrix's cost is that her hand on him is on film.
 
 ### Bourn
 > I pull the two thousand off the centre of the wall and put Kain's live signature there instead, with the residential block beside it, and I tell the duty officer to log every reading against the clock, under my name, copied to the oversight board's file tonight and not through the science office. Twice now my instruments have caught him where the record says he could not be. If it happens a third time, it happens over a street where people I am responsible for are standing in the open, and I will have it in writing.
@@ -6621,7 +6619,7 @@ Three days after round 15.
 
 ### Ruth
 
-> Nine o'clock and four of them are in my front room with their faces on every screen. I count them anyway. Tess has her back to the window. Victor's hands are steadier than last night. Ben still has that film in his pocket; I can see the shape of it.
+> Nine o'clock and four of them are in my front room, and Leta's rows are on every screen. I count them anyway. Tess has her back to the window. Victor's hands are steadier than last night. Ben still has that film in his pocket; I can see the shape of it.
 >
 > Eleven hours until the polls close. I know where I'm going after that, and I haven't told them.
 >
@@ -6653,13 +6651,13 @@ Three days after round 15.
 >
 > The laptop is shut on Ruth's table. It will keep.
 >
-> I text Leta: "I'm at Ruth's. My face is out, so I've got nothing left to hide by staying in. Are you voting today? If you are, I'll stand in the line beside you, on foot, where their observers can count me."
+> I text Leta: "I'm at Ruth's. Out there I'm your girlfriend and nobody's asked me what else. Are you voting today? If you are, I'll stand in the line beside you, on foot, like anybody."
 >
 > I send it and look up at Ruth.
 >
-> "Ahdia's note says move tight. I'm going to a polling place with Leta, if she'll have me." I wait a second. "Yeah, no, I know what my face does to a queue. So say it now if that's wrong."
+> "Ahdia's note says move tight. I'm going to a polling place with Leta, if she'll have me." I wait a second. "Yeah, no, I know. There'll be cameras on her. So say it now if that's wrong."
 
-**What happens.** Leta's answer is four words: "Yes. Come on foot." Tess stands in the line with her own face and people shake her hand. The cost is the cameras. Within twenty minutes of her arriving there are three crews working the queue at a polling place that had none, and a queue with cameras on it is a queue some people would sooner not stand in.
+**What happens.** Leta's answer is four words: "Yes. Come on foot." Tess stands in the line beside her and people shake both their hands. The cost is the cameras. Within twenty minutes of Leta arriving there are three crews working the queue at a polling place that had none, and a queue with cameras on it is a queue some people would sooner not stand in.
 
 ### Victor
 
@@ -6744,13 +6742,13 @@ Three days after round 15.
 >
 > I pick up the pen and write one line across all five names. Seven. The big polling place. Then I turn the pad so they can read it.
 >
-> "Leta wants us there from seven, bare-faced. One hour, all five, where I can see every one of you. At eight I go to Ahdia's alone, like I said, and I wake her. Victor, tell me straight: if it comes at you again in that queue, can you stand through it?"
+> "Leta wants us there from seven, plain clothes. One hour, all five, where I can see every one of you. At eight I go to Ahdia's alone, like I said, and I wake her. Victor, tell me straight: if it comes at you again in that queue, can you stand through it?"
 
 **What happens.** All five say seven. For the first time today the pad has an hour on it, and it is the same hour for everyone. The cost is on its way up the stairs. She has built her whole evening on going to Ahdia at eight, after, alone, and the telephone is about to tell her that eight is too late for that to be a visit.
 
 ### Ben
 
-> Inventory. Five in the afternoon. Three hours of voting, every count level. Leta wants five bare faces at the big polling place from seven. And in my breast pocket, the last copy of that film this squad holds.
+> Inventory. Five in the afternoon. Three hours of voting, every count level. Leta wants five more people in the line at the big polling place from seven. And in my breast pocket, the last copy of that film this squad holds.
 >
 > I don't sit. I take the original out and set it on Ruth's counter, then open the notebook beside it to a clean page. Date and hour at the top.
 >
@@ -6764,13 +6762,13 @@ Three days after round 15.
 
 > Five o'clock. I come in with other people's handshakes still on my palm. I didn't count them, which is new.
 >
-> Three crews walked behind me to Leta's queue this morning. They filmed my face, and then they filmed everyone standing near it. I brought that to her door. It goes on the list.
+> Three crews walked behind Leta to her queue this morning. They filmed her face, and then they filmed everyone standing near it. I was standing near it. It goes on the list.
 >
 > Ruth's pairs didn't hold. I was one of the reasons.
 >
 > I keep my jacket on and put my phone on Ruth's table, face up, Leta's message open.
 >
-> "Leta wants all five of us at the big polling place from seven. Bare faces, like last night. The last hour is when people give up on a queue." I wait a second. "Yeah, no, I know. Three crews followed me this morning, so they'll follow all of us. Ruth, you wanted pairs. Set them now, and I'll walk in whichever one you put me in."
+> "Leta wants all five of us at the big polling place from seven. Plain clothes, like last night. The last hour is when people give up on a queue." I wait a second. "Yeah, no, I know. Three crews followed her this morning, so nobody does anything a neighbor couldn't. Ruth, you wanted pairs. Set them now, and I'll walk in whichever one you put me in."
 
 **What happens.** Ruth sets them without looking up: Tess with Ben, Victor with Leah, herself between. Tess says, "Fine," and means it. The pairs stand for just under an hour.
 
@@ -6794,7 +6792,7 @@ Three days after round 15.
 >
 > He sat through it in the rows last night, and this morning he said so in front of everyone. Then he knocked on a stranger's door, and I stood beside him while he did it.
 >
-> I hesitate. "Tess, tell Leta yes from me. Seven, bare-faced." My mouth is dry. "Victor, I wasn't wrong about the dial, and now I know where it went. The last hour is when people give up on a queue. If it reaches for you again in that line, I'd like to be the one standing next to you. Squeeze my hand once and I'll call it out for both of us."
+> I hesitate. "Tess, tell Leta yes from me. Seven." My mouth is dry. "Victor, I wasn't wrong about the dial, and now I know where it went. The last hour is when people give up on a queue. If it reaches for you again in that line, I'd like to be the one standing next to you. Squeeze my hand once and I'll call it out for both of us."
 >
 > I hold my hand out to him, palm up.
 
@@ -6851,20 +6849,20 @@ Three days after round 15.
 
 ## 47. The key in the lock [Campaign, beat 28]
 
-**The call.** Election night, one hour to the close, the count level. The oversight board has ordered Ahdia examined tonight and the science office arrives at nine. Leta asks the squad to stand bare-faced at the largest polling place for the last hour. The two are forty minutes apart.
+**The call.** Election night, one hour to the close, the count level. The oversight board has ordered Ahdia examined tonight and the science office arrives at nine. Leta asks the five of them to stand in line with her neighbors at the largest polling place for the last hour. The two are forty minutes apart.
 
 ### Leah
-> "Go," I tell Ruth. "All of you. She needs people at her door more than I need people beside me." Then I walk to the head of the line at the largest polling place, bare-faced, and stand where Kain's observers have to look at me. I spent my life staying invisible. Tonight my face is the one thing I have that's worth votes, so I spend it here, alone, for the hour that's left. Ahdia is my friend. This is how I protect her and Leta both: by being seen, so the others can run.
+> "Go," I tell Ruth. "All of you. She needs people at her door more than I need people beside me." Then I walk to the head of the line at the largest polling place and stand where Kain's observers have to look at me. I spent my life staying invisible. Tonight people know me as the woman from the vigil, and that might be worth a few votes, so I spend it here, alone, for the hour that's left. Ahdia is my friend. This is how I protect her and Leta both: by being seen, so the others can run.
 
 ### Victor
-> I turn to Ruth before she goes. "Tell her I love her. And tell her I went to the line." Then I start for the polling place, bare-faced, to stand at the end of that queue with my hands open, where the families and Kain's watchers can both see me for the last hour. Since the shooting I have called it love, putting Ahdia first, and some of it was fear. I love her and I cannot guard her door tonight. Both true. Those families are somebody's Ahdia too, and nobody else is coming for them.
+> I turn to Ruth before she goes. "Tell her I love her. And tell her I went to the line." Then I start for the polling place, to stand at the end of that queue with my hands open, where the families and Kain's watchers can both see me for the last hour. Since the shooting I have called it love, putting Ahdia first, and some of it was fear. I love her and I cannot guard her door tonight. Both true. Those families are somebody's Ahdia too, and nobody else is coming for them.
 
 ### Tess
 > Yeah, no, I know. Ahdia first. We never said it, so nobody can accuse me of breaking it.
 >
 > Ruth has the door. Ruth is better at doors than I am. I tell her so on comms, and that the polls close at eight and the knock comes at nine, and I can count.
 >
-> Then I raise my middle finger at the city and aim for the spot at Leta's left shoulder, bare-faced, where Kain's observers can read me. My face is already public. She asked. For one hour it can be useful to her.
+> Then I raise my middle finger at the city and aim for the loading dock behind the polling hall, where there isn't a camera or a window, and I walk the rest. By the time I'm at Leta's left shoulder I'm a woman who ran for a bus. She asked. For one hour I can be that.
 
 ### Bellatrix
 > The cohort has left the polling places. I note it.
@@ -6872,12 +6870,12 @@ Three days after round 15.
 > I do not follow them. I open my hand. I take my hold off Kain entirely and walk him out to the nearest polling line, in front of every camera there, to speak for the last hour with nothing on him. The city saw a hand. I will show it a man without one. The count is level; the hour is mine.
 
 ### Kain
-> I keep my back to the monitors and my face to the crew's lens, and I touch the microphone on my lapel so they know I mean it for them. "Folks, look at that line. Regular people, standing out in the cold to be heard. And the masked heroes who sat in the street last night? Gone. Didn't show. When it counts, I'm here and they're hiding." I say it warm, like a neighbor. Three seconds of silence is what the city has of me. I need it to have their empty sidewalk instead, before the polls close.
+> I keep my back to the monitors and my face to the crew's lens, and I touch the microphone on my lapel so they know I mean it for them. "Folks, look at that line. Regular people, standing out in the cold to be heard. And the masked heroes you've heard so much about? Where are they tonight? Didn't show. When it counts, I'm here and they're hiding." I say it warm, like a neighbor. Three seconds of silence is what the city has of me. I need it to have their empty sidewalk instead, before the polls close.
 
-**What happens.** Three of the squad do reach the line, and it is the right thing and it does not work. They arrive one at a time with nobody calling it, because the voice that would have placed them is on the road with her earpiece out. Leah stands at the head of the queue and people look at her, and then they look past her. Victor stands at the end of it and the families nearest him, who know him from the east exit, move up. Tess lands at Leta's shoulder, which is where she meant to be. The cost is that she arrived out of the air at a polling place, in front of Kain's observers' cameras. And into that same street, for the last hour, walks Harding Kain with nothing on him. He does not stop once. He is easy, warm and fluent for sixty minutes in front of a queue, and the city's last picture before the close is a man with no hand on him. His cost is small: "Didn't show" goes out over footage with three of them plainly in it, and nobody minds.
+**What happens.** Three of the squad do reach the line, and it is the right thing and it does not work. They arrive one at a time with nobody calling it, because the voice that would have placed them is on the road with her earpiece out. Leah stands at the head of the queue and people look at her, and then they look past her. Victor stands at the end of it and the families nearest him, who know him from the east exit, move up. Tess comes round the corner on foot and takes her place at Leta's shoulder. The cost is that nobody will ever know the Go Squad came. And into that same street, for the last hour, walks Harding Kain with nothing on him. He does not stop once. He is easy, warm and fluent for sixty minutes in front of a queue, and the city's last picture before the close is a man with no hand on him. His cost is small: "Didn't show" goes out over footage with three of them plainly in it, and only Leta and Korede know.
 
 ### Leta
-> I breathe once, deep, and put the phone away. Then I walk the queue myself, from the doors to the back of the block, slowly, empty hands, face turned toward Kain's cameras. To each stretch of the line I say the same thing: "Breathe through it. Stay in line. Fear is the weapon. Don't let them load it." I asked for the Go Squad because I believe they are worth votes. But these people came out before anyone promised them heroes, and I won't let an hour of waiting teach them to need one.
+> I breathe once, deep, and put the phone away. Then I walk the queue myself, from the doors to the back of the block, slowly, empty hands, face turned toward Kain's cameras. To each stretch of the line I say the same thing: "Breathe through it. Stay in line. Fear is the weapon. Don't let them load it." I asked five friends to stand here because I believe a full line keeps itself full. But these people came out before any of them, and nobody promised them heroes. I won't let an hour of waiting teach them to need one.
 
 **What happens.** Nobody leaves her queue. Every person in it at eight o'clock votes. It is the only clean success on the squad's side of the night.
 
@@ -6887,7 +6885,7 @@ Three days after round 15.
 **What happens.** It reaches for one fear in five people and finds five people who have already decided what to do about it. There is nothing to turn. It learns nothing about the sixth, and the book ends with her still unread.
 
 ### Ben
-> I clear my throat. "Here's what we know for certain. Polls close at eight. Jericho's people arrive at nine. I'm going to the penthouse." I take the original footage of the two Kains out of my pocket and keep it in my hand as I follow Ruth to the car. Twice I've sent that desk my handwriting and stayed out of sight. Tonight I stand at Ahdia's door bare-faced and put the evidence in their hands myself, before they touch her. A vote count I can't conserve. One of ours, I can.
+> I clear my throat. "Here's what we know for certain. Polls close at eight. Jericho's people arrive at nine. I'm going to the penthouse." I take the original footage of the two Kains out of my pocket and keep it in my hand as I follow Ruth to the car. Twice I've sent that desk my handwriting and stayed out of sight. Tonight I stand at Ahdia's door and put the evidence in their hands myself, before they touch her. A vote count I can't conserve. One of ours, I can.
 
 **What happens.** Ruth has gone without him. He gets to the building on his own, waits at the kerb, and when the science office's car pulls up he puts the original into the hand of the first person out of it. They thank him. That is the third time, and it was the last copy the squad held.
 
@@ -6903,6 +6901,6 @@ Three days after round 15.
 
 
 ### Ruth
-> I tell the squad on comms: "Go stand with Leta. Bare faces, last hour. The science office reaches the penthouse at nine, and I'm going there now, alone. Don't argue; I signed the paper that kept us all out, so I'm the one who breaks it." Then I pull my earpiece and drive. Ryu's text is five days old in my pocket: examine her yourself, weigh her. At her door I don't knock. I've let a file do my looking for a month. I put my key in the lock and turn it.
+> I tell the squad on comms: "Go stand with Leta. Plain clothes, last hour. The science office reaches the penthouse at nine, and I'm going there now, alone. Don't argue; I signed the paper that kept us all out, so I'm the one who breaks it." Then I pull my earpiece and drive. Ryu's text is five days old in my pocket: examine her yourself, weigh her. At her door I don't knock. I've let a file do my looking for a month. I put my key in the lock and turn it.
 
 **What happens.** The examination she came to do never happens. She finds Ahdia face down on top of the covers with one arm off the bed, and what she does is what a friend does: she lifts the arm, turns her, and pulls the blanket up. The television is on, low. She is barely aware of it. Then she is aware of it. Men are arguing about whose turn it is to wash a pan, and she knows two of the voices from the news, and then a third, and there is a beach behind them, and small drones in the corner of the picture. The polls have been closed for twenty minutes. Her earpiece is in the car.

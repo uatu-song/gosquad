@@ -530,3 +530,13 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "He can have binocs or just a scope"
 
 **Coded:** BOOKS B-0061 (supersedes B-0060) and an ITEMS ruling row. Read as: binoculars, or a scope with no gun attached, are fine; the rest of "Doesn't carry anything" stands, so the scanner and zip-ties stay out. The combined Book 2 uses binoculars.
+
+## 2026-12-27: The Go Squad's identities stay secret in Book 2
+
+**Context:** Joe asked how Kain knew who the squad were in the campaign, then what tied those people to the Go Squad. Claude proposed that the squad show their bare faces the night before the election.
+
+**Joe, verbatim:** "Nothing ties what kain knows as go squad. And why are you trying to preserve that he knows"
+
+**Joe, verbatim:** "You have them revealing their identities to the city?? That's a hard no."
+
+**Coded:** BOOKS B-0062 (the city never learns), B-0063 (Kain doesn't know in Book 2), and two KNOWLEDGE rows on SEC-GO-SQUAD-IDENTITIES. Read as: Kain goes after Leah, Victor, Ben, Korede and Leta as ordinary people. In the combined Book 2 every bare-faced scene is changed so they sit and queue as Leta's friends (combined/secret_identities.py). Tess telling Leta privately is left in.

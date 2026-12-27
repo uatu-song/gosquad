@@ -7,6 +7,7 @@ numbers and dice lines. Every edit must match exactly once or the build stops.
 import re, shutil
 from pathlib import Path
 from reading_copy import MAIN, ENDING
+from secret_identities import SECRET
 
 HERE = Path(__file__).resolve().parent
 DRAFT = HERE.parents[3] / "6_manuscript/book_2"
@@ -150,7 +151,11 @@ for part, items in PLAN:
         index.append((n, part, kind, src, title, w))
 assert sorted(i for _, its in PLAN for i in its if isinstance(i, int)) == list(range(1, 29))
 assert used == {w for v in WITHHELD.values() for w in v}, "a withheld paragraph was not found"
-(HERE / "book2_combined.md").write_text("\n".join(out))
+full = "\n".join(out)
+for a, b in SECRET:                                # B-0062 and B-0063: nobody learns who the squad are
+    assert full.count(a) == 1, (full.count(a), a[:120])
+    full = full.replace(a, b)
+(HERE / "book2_combined.md").write_text(full)
 
 def held(title, blocks):
     return f"\n# {title}\n" + "".join(f"\n## {h}\n\n{scene(c, *ns)}\n" for h, c, ns in blocks)
