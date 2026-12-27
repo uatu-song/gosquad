@@ -514,3 +514,11 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "No guns"
 
 **Coded:** BOOKS B-0059 and a ruling row on the squad's gear. Read as: Ben and the rest of the Go Squad don't carry guns. In the combined Book 2, Ben's scope is now binoculars, and the kid on patrol asks about his rooftop jumps instead of whether he is a sniper. The people they face (police, the shooter) are not covered by this reading.
+
+## 2026-12-26: Ben carries nothing
+
+**Context:** Follow-up to "No guns," about Ben (Night Knight) on the rooftop.
+
+**Joe, verbatim:** "Doesn't carry anything."
+
+**Coded:** BOOKS B-0060 and an ITEMS ruling row. Replaces the binoculars swap logged just above. Read as: as Night Knight, in the field, Ben carries no gear at all. In the combined Book 2 his binoculars, his scanner (ch. 5) and his zip-ties (ch. 11, 12) are gone. His phone and notebook as a civilian investigator are left in, which is Claude's reading.
