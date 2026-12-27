@@ -14,7 +14,7 @@ Ahdia shifted in her chair, pulling her hoodie tighter around herself. The mobil
 
 She flicked through the team's HUD feeds with a gesture.
 
-Night Knight on the northwest rooftop, prone at the roof's edge. His feed showed the crowd from above, drifting methodically across sections like he was reading a book. Old habits.
+Night Knight on the northwest rooftop, prone at the roof's edge with his binoculars. His feed showed the crowd from above, drifting methodically across sections like he was reading a book. Old habits.
 
 Gloom Girl and Battlea at street level, east side. Tess had her hood up, slouched against a wall like she was waiting for a bus. Leah beside her, arms crossed, trying too hard to look casual.
 
@@ -38,7 +38,7 @@ She waited for the other shoe to drop.
 
 "Clean so far." Night Knight's voice, clipped and professional. On his feed, the view panned across the crowd in slow sweeps. "Families, elderly folks. Not seeing agitators."
 
-"Sable, you good down there?" Night Knight asked, eyes still sweeping.
+"Sable, you good down there?" Night Knight asked, binoculars still sweeping.
 
 "All quiet." Victor's voice was low, casual—blending in. "These kids know what they're doing. Better organized than half the nonprofits I've worked with."
 
@@ -136,7 +136,7 @@ She didn't wait for him to jump. Reached for the Seed before his feet left the r
 
 On his feed, the air around Ben went thick and strange. FAERIS did the rest.
 
-He launched off the northwest rooftop like gravity had personally offended him, arcing forty feet across the gap to the western tower. Landed in a roll, eyes on the crowd before his knees touched concrete.
+He launched off the northwest rooftop like gravity had personally offended him, arcing forty feet across the gap to the western tower. Landed in a roll, binoculars up before his knees touched concrete.
 
 "Overwatch established." Cool as ever. Like he hadn't just jumped a canyon.
 
@@ -204,7 +204,7 @@ Ahdia's fingers flew across the console, cycling feeds. Northwest—two more bla
 
 "I've got two more," she said. "Same gear, same movement pattern. They're not panicking."
 
-"Because they're not protesters." Ben's eyes tracked one of them. "Professional agitators. I've seen this before."
+"Because they're not protesters." Ben's binoculars tracked one of them. "Professional agitators. I've seen this before."
 
 "Great," Leah muttered. "So we're fighting cops *and* fake protesters. Anyone else want to join? Maybe some clowns?"
 

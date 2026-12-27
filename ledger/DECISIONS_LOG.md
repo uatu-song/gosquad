@@ -522,3 +522,11 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "Doesn't carry anything."
 
 **Coded:** BOOKS B-0060 and an ITEMS ruling row. Replaces the binoculars swap logged just above. Read as: as Night Knight, in the field, Ben carries no gear at all. In the combined Book 2 his binoculars, his scanner (ch. 5) and his zip-ties (ch. 11, 12) are gone. His phone and notebook as a civilian investigator are left in, which is Claude's reading.
+
+## 2026-12-27: Ben can have binoculars or a scope
+
+**Context:** Adjusts "Doesn't carry anything." from the night before.
+
+**Joe, verbatim:** "He can have binocs or just a scope"
+
+**Coded:** BOOKS B-0061 (supersedes B-0060) and an ITEMS ruling row. Read as: binoculars, or a scope with no gun attached, are fine; the rest of "Doesn't carry anything" stands, so the scanner and zip-ties stay out. The combined Book 2 uses binoculars.

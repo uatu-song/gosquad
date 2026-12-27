@@ -33,15 +33,15 @@ KOREDE = [
     ("Korede was watching her. He didn't know yet that Tess was his sister's girlfriend. Didn't know the weight of what he'd just witnessed.\n\nBut he noticed: Tess was terrified for someone.",
      "Victor was watching her. He noticed: Tess was terrified for someone."),
 ]
-# Joe, 2026-12-26, on Ben's rifle scope in chapter 1: "No guns" (B-0059), then "Doesn't carry anything." (B-0060).
+# Joe, 2026-12-26, on Ben's rifle scope in chapter 1: "No guns" (B-0059), then "Doesn't carry anything." (B-0060), then "He can have binocs or just a scope" (B-0061).
 GUNS_01 = [
     ("prone behind his scope. His feed showed the crowd from above, crosshairs drifting methodically across",
-     "prone at the roof's edge. His feed showed the crowd from above, drifting methodically across"),
+     "prone at the roof's edge with his binoculars. His feed showed the crowd from above, drifting methodically across"),
     ("On his feed, the crosshairs panned across", "On his feed, the view panned across"),
-    ("Night Knight asked, scope still sweeping.", "Night Knight asked, eyes still sweeping."),
+    ("Night Knight asked, scope still sweeping.", "Night Knight asked, binoculars still sweeping."),
     ("Even Ben, prone and still behind his scope,", "Even Ben, prone and still on his rooftop,"),
-    ("Landed in a roll, scope up before", "Landed in a roll, eyes on the crowd before"),
-    ("Ben's crosshairs tracked one of them.", "Ben's eyes tracked one of them."),
+    ("Landed in a roll, scope up before", "Landed in a roll, binoculars up before"),
+    ("Ben's crosshairs tracked one of them.", "Ben's binoculars tracked one of them."),
     ("Ben said, scope tracking.", "Ben said, still tracking."),
 ]
 GUNS_05 = [("A kid asked Ben if he was really a sniper.", "A kid asked Ben if he could really jump between rooftops."),

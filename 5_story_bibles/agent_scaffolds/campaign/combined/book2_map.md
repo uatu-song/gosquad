@@ -1,6 +1,6 @@
 # Book 2 combined: scene map
 
-47 scenes, about 82,621 words: 31,320 from the draft and 51,301 from the campaign.
+47 scenes, about 82,622 words: 31,321 from the draft and 51,301 from the campaign.
 
 ## Join points for Joe
 
@@ -17,7 +17,7 @@ Places where a draft scene and the campaign tell it differently. The combined fi
 
 | # | Scene | From | Words |
 |---|---|---|---|
-| 1 | The riot | Draft, ch. 1 | 4,169 |
+| 1 | The riot | Draft, ch. 1 | 4,170 |
 | 2 | CADENS medical | Draft, ch. 1 | 1,232 |
 | 3 | County lockup | Draft, ch. 1 | 1,428 |
 | 4 | The deal with Bourn | Draft, ch. 1 | 1,704 |
