@@ -14,7 +14,7 @@ Ahdia shifted in her chair, pulling her hoodie tighter around herself. The mobil
 
 She flicked through the team's HUD feeds with a gesture.
 
-Night Knight on the northwest rooftop, prone behind his scope. His feed showed the crowd from above, crosshairs drifting methodically across sections like he was reading a book. Old habits.
+Night Knight on the northwest rooftop, prone at the edge with his binoculars. His feed showed the crowd from above, drifting methodically across sections like he was reading a book. Old habits.
 
 Gloom Girl and Battlea at street level, east side. Tess had her hood up, slouched against a wall like she was waiting for a bus. Leah beside her, arms crossed, trying too hard to look casual.
 
@@ -36,9 +36,9 @@ It looked like every protest montage she'd ever seen on cable news—the peacefu
 
 She waited for the other shoe to drop.
 
-"Clean so far." Night Knight's voice, clipped and professional. On his feed, the crosshairs panned across the crowd in slow sweeps. "Families, elderly folks. Not seeing agitators."
+"Clean so far." Night Knight's voice, clipped and professional. On his feed, the view panned across the crowd in slow sweeps. "Families, elderly folks. Not seeing agitators."
 
-"Sable, you good down there?" Night Knight asked, scope still sweeping.
+"Sable, you good down there?" Night Knight asked, binoculars still sweeping.
 
 "All quiet." Victor's voice was low, casual—blending in. "These kids know what they're doing. Better organized than half the nonprofits I've worked with."
 
@@ -78,7 +78,7 @@ Ahdia watched. One cop adjusted his grip on his baton. Another shifted his weigh
 
 "The crowd hasn't changed," Night Knight said quietly. "They have."
 
-Ahdia glanced at the vitals overlay in the corner of her screen. Heart rates across the board were creeping up. Leah at 94—she was a derby jammer, usually sat in the low 60s. Tess at 89. Even Ben, prone and still behind his scope, was at 82.
+Ahdia glanced at the vitals overlay in the corner of her screen. Heart rates across the board were creeping up. Leah at 94—she was a derby jammer, usually sat in the low 60s. Tess at 89. Even Ben, prone and still on his rooftop, was at 82.
 
 "You guys all pre-game with espresso or something?" She meant it as a joke. "Ben, you're supposed to be the calm one."
 
@@ -136,7 +136,7 @@ She didn't wait for him to jump. Reached for the Seed before his feet left the r
 
 On his feed, the air around Ben went thick and strange. FAERIS did the rest.
 
-He launched off the northwest rooftop like gravity had personally offended him, arcing forty feet across the gap to the western tower. Landed in a roll, scope up before his knees touched concrete.
+He launched off the northwest rooftop like gravity had personally offended him, arcing forty feet across the gap to the western tower. Landed in a roll, binoculars up before his knees touched concrete.
 
 "Overwatch established." Cool as ever. Like he hadn't just jumped a canyon.
 
@@ -204,7 +204,7 @@ Ahdia's fingers flew across the console, cycling feeds. Northwest—two more bla
 
 "I've got two more," she said. "Same gear, same movement pattern. They're not panicking."
 
-"Because they're not protesters." Ben's crosshairs tracked one of them. "Professional agitators. I've seen this before."
+"Because they're not protesters." Ben's binoculars tracked one of them. "Professional agitators. I've seen this before."
 
 "Great," Leah muttered. "So we're fighting cops *and* fake protesters. Anyone else want to join? Maybe some clowns?"
 
@@ -248,7 +248,7 @@ On Feed 1, the police line hit the crowd.
 
 Not pushing—*hitting*. Batons swinging at heads, at arms raised in surrender, at people already falling. Tear gas blooming in thick white clouds. The screaming was everywhere now, coming through every feed, layered and raw.
 
-"They're not trying to disperse them," Ben said, scope tracking. "They're trying to hurt them."
+"They're not trying to disperse them," Ben said, still tracking. "They're trying to hurt them."
 
 "Ben." Ruth's voice was tight. "I need solutions, not commentary."
 
@@ -3711,7 +3711,7 @@ Ruth looked at the empty chair where Ahdia usually sat during briefings. *Treatm
 
 The first few blocks felt almost normal.
 
-Pedestrians recognized them, waved, took photos. A woman in a Geneva Windrow campaign shirt gave them a thumbs up. A kid asked Ben if he was really a sniper.
+Pedestrians recognized them, waved, took photos. A woman in a Geneva Windrow campaign shirt gave them a thumbs up. A kid asked Ben if he could really jump between rooftops.
 
 "Not tonight. Tonight I'm just walking."
 

@@ -1,7 +1,7 @@
 """Build combined/book2_combined.md: the draft's scenes and the campaign's, in one story order.
 
 Draft prose is copied from 6_manuscript/book_2 and that folder is never written to. The only changes
-to it are the ones in MCC (Joe's ruling T-0604), KOREDE (B-0058) and WITHHELD (B-0056), plus dropped beat
+to it are the ones in MCC (Joe's ruling T-0604), KOREDE (B-0058), GUNS (B-0059) and WITHHELD (B-0056), plus dropped beat
 numbers and dice lines. Every edit must match exactly once or the build stops.
 """
 import re, shutil
@@ -33,6 +33,18 @@ KOREDE = [
     ("Korede was watching her. He didn't know yet that Tess was his sister's girlfriend. Didn't know the weight of what he'd just witnessed.\n\nBut he noticed: Tess was terrified for someone.",
      "Victor was watching her. He noticed: Tess was terrified for someone."),
 ]
+# Joe, 2026-12-26, on Ben's rifle scope in chapter 1: "No guns" (B-0059). Binoculars are what the team uses in Book 1.
+GUNS_01 = [
+    ("prone behind his scope. His feed showed the crowd from above, crosshairs drifting methodically across",
+     "prone at the edge with his binoculars. His feed showed the crowd from above, drifting methodically across"),
+    ("On his feed, the crosshairs panned across", "On his feed, the view panned across"),
+    ("Night Knight asked, scope still sweeping.", "Night Knight asked, binoculars still sweeping."),
+    ("Even Ben, prone and still behind his scope,", "Even Ben, prone and still on his rooftop,"),
+    ("Landed in a roll, scope up before", "Landed in a roll, binoculars up before"),
+    ("Ben's crosshairs tracked one of them.", "Ben's binoculars tracked one of them."),
+    ("Ben said, scope tracking.", "Ben said, still tracking."),
+]
+GUNS_05 = [("A kid asked Ben if he was really a sniper.", "A kid asked Ben if he could really jump between rooftops.")]
 # The campaign beats where Korede's own turn moves the plot: he records the shot, posts it, is hunted at
 # the vigil, calls the crowd to the academy, finds the second Kain's cuff, films Kain's hands.
 KOREDE_KEEPS = {1, 4, 7, 13, 19, 25}
@@ -46,7 +58,7 @@ WITHHELD = {
 def scene(ch, *names):
     """Return the named '## ' sections of a draft chapter, cleaned of beat numbers and dice."""
     t = (DRAFT / f"chapter_{ch}.md").read_text()
-    for a, b in {"01": MCC, "05": KOREDE}.get(ch, []):
+    for a, b in {"01": MCC + GUNS_01, "05": KOREDE + GUNS_05}.get(ch, []):
         assert t.count(a) == 1, a
         t = t.replace(a, b)
     out = []

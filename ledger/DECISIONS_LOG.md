@@ -506,3 +506,11 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "Korede is not on go squad yet. He should barely be in it unless plot centric"
 
 **Coded:** BOOKS B-0058. Applied to the combined Book 2: his patrol lines in draft chapter 5 go to Leah or Victor or come out, and his own campaign turns are kept only in six beats (records the shot, posts it, hunted at the vigil, brings the crowd to the academy, finds the cuff, films Kain's hands). Which beats count as plot is the DM's reading.
+
+## 2026-12-26: No guns
+
+**Context:** Joe quoted the draft's chapter 1 paragraph that puts Night Knight on a rooftop "prone behind his scope" with "crosshairs drifting."
+
+**Joe, verbatim:** "No guns"
+
+**Coded:** BOOKS B-0059 and a ruling row on the squad's gear. Read as: Ben and the rest of the Go Squad don't carry guns. In the combined Book 2, Ben's scope is now binoculars, and the kid on patrol asks about his rooftop jumps instead of whether he is a sniper. The people they face (police, the shooter) are not covered by this reading.
