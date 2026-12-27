@@ -414,7 +414,7 @@ Five hours after the shot. The six are in one room for the first time.
 ### Ruth: 18
 > I type the answer to Bourn with my thumbs, standing, because if I sit I'll start checking Ben's ribs again. Yes to the trade, on one condition: I bring Ben's and Tess's observations to Dr. Jericho myself, in person, and he runs that hour's logs with me in the room. I made this deal with CADENS, so I carry it. That log has Ahdia in the hall at 7:23. I didn't call her in and she went anyway. If anyone reads that line, it's a man who owes us his life, with me watching his face.
 
-**DM ruling.** She gets every condition. Jericho receives her in person, thanks her for his life, and runs the hour in front of her. It shows forty seconds where nothing was written, which he puts down to the instruments being overwhelmed by the spike. She watches his face and sees a grateful man. (invented, from the roll) **The board:** this is the move that loses. The man she has just handed the squad's whole case to is the shooter (ruling), and he now knows exactly how far they have got.
+**DM ruling.** She gets every condition. Jericho receives her in person, thanks her for his life, and runs the hour in front of her. It shows forty seconds where nothing was written, which he puts down to the instruments being overwhelmed by the spike. She watches his face and sees a grateful man. (invented, from the roll) **The board:** this is the move that loses.
 
 ### Ben: 13
 > I clear my throat, set the phone on Ahdia's table with the nest photographs open, and start writing the report by hand: tripod mark, spent brass, the angle through the glass, ringing ears, ozone. Only what I saw. Then I tell Ruth I will carry it to Dr. Jericho myself, in person, within the hour. Those logs are the only thing that turns a smell into a name. They also show 7:23. I asked Ahdia to spend herself for a jump that never came. I intend to be in the room when he reads that line.
@@ -434,7 +434,7 @@ Five hours after the shot. The six are in one room for the first time.
 ### Victor: 7
 > I get up off the arm of the couch, shoulder complaining, and lower myself onto the floor beside Ahdia's chair so I'm under her eye line, not over it. Then I ask her, soft: "Jericho gets Ben's nest and Tess's accounts. He also has a log that says 7:23. What do you want us to tell him about that?" And I wait. Last night I held a street while somebody was needed inside. I won't answer Bourn for her from outside the room. It's her life on that log.
 
-**DM ruling.** She gives him one sentence (her visible turn, below) and goes back under the blanket. He asked the right person. The cost: he reads the silence as grief, and so does everyone else (ruling: grief is the cover). (invented)
+**DM ruling.** She gives him one sentence and goes back under the blanket. He asked the right person. The cost: he reads the silence as grief, and so does everyone else (ruling: grief is the cover). (invented)
 
 ### Ryu: 13
 > I open Ahdia's medical file, the version CADENS has always had, the one where her power reads dormant and her numbers sit within parameters. I do not correct it. I attach it to my reply to Dr. Jericho, add one line, "Current as of my last examination; next scheduled this afternoon," and send it before I leave for the penthouse. He owns the logs. If he sets them beside this, the lie carries my name twice. But the true file ends her work today, and she would never let me treat her again.
@@ -2418,7 +2418,7 @@ Follows instance 7. The squad's standing on the board is 74.
 
 **DM ruling.** The line is written, held under seal, and signed under her with the time. She finds Carter on her knees on the pavement at the east exit and tells her, in four sentences, that she has two identical signatures ninety seconds apart in her own hand. She says nothing about the lights. The cost: she said it on a pavement, and a paramedic and Leah Turner both heard. (invented)
 
-**Where this round ends.** Midnight. The injured have gone to three hospitals. Ben is in a room on the north side with two men on the door. Tess has a frame on her phone from Leta. An eye is following a black car, and something has followed the eye home.
+**Where this round ends.** Midnight. The injured have gone to three hospitals. Ben is in a room on the north side with two men on the door. Tess has a frame on her phone from Leta.
 
 ## Round 14: six in the morning, the day after
 The squad's standing on the board is still 74.
@@ -3298,4 +3298,4 @@ The squad's standing on the board is 0. It is mate.
 
 Ruth is standing beside the bed with the blanket in her hand, hearing it. Ahdia does not wake. The book ends there (ruling).
 
-Around that room: the squad stood at the polls for the last hour with nobody to place it, and it did not move the count. The last original of Ben's footage is in the science office's car. Jericho's team and the Director are on the road. During the night the count goes to Harding Kain (plan, and Joe's "They lose by the end"). And the thing Kain spent the book saying about the Go Squad, that it was a hidden hand taking men out of public life, turns out to be true of the one member the rest of them were protecting.
+Around that room: the squad stood at the polls for the last hour with nobody to place it, and it did not move the count. The last original of Ben's footage is in the science office's car. Jericho's team and the Director are on the road. During the night the count goes to Harding Kain (plan, and Joe's "They lose by the end").
