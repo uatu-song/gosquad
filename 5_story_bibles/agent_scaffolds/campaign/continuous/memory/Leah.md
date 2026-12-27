@@ -103,3 +103,25 @@ Victor hasn't eaten. He stood at the academy door alone with his name on every s
 I hesitate. "You don't have to talk. I put your name in my statement today, in front of everyone. If that made it harder for you out there, I want to hear it from you."
 
 I hold the fork out to him, handle first.
+
+## Round 10 (you rolled 5: failure)
+
+The paper is on the coffee table and the pen is beside it, and I'm at my spot by the door, the farthest person in the room from both. Victor's words from last night are still sitting in my chest. I leave the wall, cross to the table, and sit down on the floor at the end of it, where Ahdia can see my face without turning her head.
+
+I hesitate. "Ahdia, I don't want to speak over you. It's your name on that paper, and Ruth's. I only want you to have this before anyone picks up the pen. The first night, in row ten, I didn't call for you. I went on my own legs. If you're not one word away tonight, I can still run."
+
+I keep my hands flat on my knees and leave the pen where it is.
+
+## Earlier (scene 6)
+
+I call the producer back before my hands can talk me out of it. "Yes, I'll answer him on air. From your studio, not his stage. The answer is no, and I'd like to say why in my own words." My pulse is in my throat. Strangers have my full name now, and standing beside Kain would mean being looked at on his terms again, smiling the way I know how. I was invisible my whole life and it never kept me safe. I say it where Victor can hear me, because his quiet scares me more than the cameras.
+
+## Round 11 (you rolled 13: success at a cost)
+
+I found my spot by Ruth's door the first night we met here, and I'm in it now. Ruth has just come back from Ahdia's. I don't ask about the curtains.
+
+Victor is across the room. I've watched him all week. He hasn't reopened the classes, and nobody has asked him why.
+
+I leave the wall and sit down next to him, on the side away from the door. I hesitate. "The morning she signed, when you asked her not to go. The room heard you being tired. I didn't. I know what it is when the fear uses your voice and sounds reasonable. Mine tells me to leave rooms." My mouth is dry. "I'm not asking you to open the school. I'm asking what yours has been saying to you this week."
+
+I put my hand, palm up, on the cushion between us.

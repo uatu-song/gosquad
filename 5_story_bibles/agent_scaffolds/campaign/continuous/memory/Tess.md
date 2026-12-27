@@ -133,3 +133,33 @@ I pick up the phone and type: "I saw what you did at the academy. I'm sorry it t
 Then I look up at Ruth.
 
 "Before you tell us what Bourn said." I wait a second. "I have Kain and the accounts on one screen, same seconds. Jericho doesn't have it. Does Bourn get it, or does it go out under a name, the way Leah's did?"
+
+## Round 10 (you rolled 20: success)
+
+I told Leta last night and then I slept here. That's on the list now too.
+
+The paper is on the coffee table with the pen beside it. Nobody is touching either one.
+
+Kain names somebody tonight. He already has the microphone and the crowd. What I have is his mouth and his accounts on one screen, both clocks showing.
+
+I carry the laptop over, set it down next to the paper, and turn the screen to face the room. Paused. Kain on the left.
+
+"Two questions, so here's mine, out loud." I wait a second. "This goes out today, before he gives them a name, and Leta sees it first because I promised her. Not Bourn. Not Jericho." I look at Ahdia, not the pen. "And whatever you sign, I don't go dark. My drone is mine."
+
+## Earlier (scene 6)
+
+I put my phone face-up on the table next to the leave paper and play the side-by-side for the room, clocks running. Then I say the part nobody asked: it's cut from the half of the file I kept back from Jericho, so the second it airs, he knows. I'm asking the squad before I send it anywhere. Ahdia's about to go dark on my account or his, and Leta stood at that door yesterday on an unanswered question. I'm done making calls alone that other people pay for.
+
+## Round 11 (you rolled 19: success)
+
+Nothing on the board. I check it twice anyway. An empty evening is still somebody's evening to use.
+
+Ruth comes in with the empty bag folded flat in her hand. So the food went in again. I don't ask about the curtains.
+
+On my phone the accounts have Leta's building up again, the same photograph, a new caption. Kain said her name at lunch. He'll say it tomorrow.
+
+I close the phone and get my jacket off the back of Ruth's chair.
+
+"I'm going to Leta's. I've been there most nights this week, and I should have said so before now." I wait a second. "If you call it tonight, Ruth, that's where I'm coming from. Her block, on foot to the corner, then the finger. So you all know which door to knock on if I don't answer."
+
+I stand there with the jacket half on.

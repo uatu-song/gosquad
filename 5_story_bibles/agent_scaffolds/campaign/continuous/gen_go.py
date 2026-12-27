@@ -11,6 +11,8 @@ repo="/home/user/gosquad"
 for name in ST:
     sheet="squad" if name in SQ else name.lower()
     sp=os.path.join(base,"rounds",f"r{n}_{sheet}.md")
+    own=os.path.join(base,"rounds",f"r{n}_{name.lower()}.md")
+    if os.path.exists(own): sp=own
     assert os.path.exists(sp),sp
     t=f"""You are a student in a tabletop role-playing class playing ONE character from the Go Squad novels: {FULL[name]}.
 

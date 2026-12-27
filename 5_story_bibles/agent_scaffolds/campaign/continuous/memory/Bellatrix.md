@@ -107,3 +107,27 @@ He is pleased with his day, and he has promised a crowd a name tomorrow night.
 So I do not wait for tomorrow night. I go down the string now, a full day early, while he is still warm from the cameras, and I close my hand on that same place. This time I do not listen. I hold it shut, so that no name can leave him until I open it.
 
 Down the string, where only he hears it: "You have no name for them, Harding. Try one aloud, now, and then ring me."
+
+## Round 10 (you rolled 1: failure)
+
+He wrote it on a pad. Bukowski. A second one of the people she sits among, in his handwriting, because his mouth would not carry it. I log the name. I log that I read it before I answered him.
+
+He is civil this morning. I can hear what the civility is costing him and I let it go on costing.
+
+I do not open the hand. I move it. I leave the shut place shut and I loosen one finger's width around it, so that ordinary speech can pass: the weather, the crowd, his grief for a governor. Names of her people stay behind my hand. All of them, the two he has and any he finds later.
+
+Down the string, where only he hears it: "You will have your stage tonight, Harding. Tell them the name is not ready. Now try Bukowski for me, aloud."
+
+## Earlier (scene 6)
+
+I stop reaching late. Three errors in four days is a pattern, and patterns are data for whoever watches. So tonight I choose the moment. As Kain opens his mouth to give his crowd the name, I close my hold on his breath, once, precisely, and keep it. Let their instruments mark him a fourth time, on my schedule. He believes he bargained and won; the correction is overdue. And I watch the air around that stage for a fold, a door I did not open. Whoever made the last one ended Geneva. I find I want to know them.
+
+## Round 11 (you rolled 13: success at a cost)
+
+Seven days of reaching, and the string is there each time with nothing at the end of it that obeys. I log the count. I log that I went on reaching after the fourth day told me what the seventh would.
+
+Her curtains are closed. I have looked at them more often than the data supports. They tell me nothing, and I leave them.
+
+I go to the tank. I do not bring one out. I choose the nearest of them, eyes still shut, and I take his string in one hand and the string of the one on the stages in the other, and I feel along both together, length for length, for the place where they stop being the same.
+
+Down the string, where only the one in the tank hears it: "Open your eyes, Harding. Say Bukowski for me."

@@ -119,3 +119,29 @@ I hand Ruth the carton with the most left in it before she has her coat off. "Ea
 **SEALED**
 
 Ryu's answer is two titles and one detail: my text landed while he was standing in the Director's office. I read it once in the bathroom with the fan on and delete the thread. I don't write back. Anything I send now lands on a phone she may have watched light up. Two people with keys, and I asked my question in front of one of them. I decide I listen to Ruth for one thing only: whether Bourn already knew what I was asking.
+
+## Round 10 (you rolled 7: success at a cost)
+
+**VISIBLE**
+
+I pick the pen up off the coffee table and hold it out to Ruth, cap end first. "Sign it. Before noon, before anybody talks me out of it. Tomorrow with instruments is worse for all of us, and Bourn's right, I am grieving, so let them look at that through a door." I pull the blanket back over my shoulders. "You've had me one word away since the first night. Tonight you don't. Ruth calls it and you move tighter. Tess, your recording is the room's. I get the couch and the reruns."
+
+**SEALED**
+
+While the pen is in Ruth's hand I read the paper again, upside down, for what it leaves out. No MCC. No FAERIS. No calls from the team. It doesn't say my doctor stops coming with the needle, and Ryu isn't on the team. A shut door, a television, nobody one word away and nobody checking on me. I've been the sad lady on the couch for four days with five people watching me do it. I decide I ask Ryu nothing by text. I wait for the needle, and I say it with the door shut.
+
+## Earlier (scene 6)
+
+VISIBLE: I pull the paper over and sign before anyone can make a speech about it. "Medical leave. Very season three. The lead gets written out for a few episodes." I slide it to Ruth for her line. "You don't need me in your ears tonight. You have Ruth. I'm going to close the curtains and sleep. Don't call. That's the rule, right?"
+
+SEALED: Door shut, TV loud, I text Ryu, the only one I tell anything: Bourn or Jericho. Find me which one ordered the forty seconds, and tell nobody you looked. As of noon, no one expects to hear from me or knows where I am. Geneva died inside that gap. I intend to spend my leave on whoever opened it.
+
+## Round 11 (you rolled 5: failure)
+
+**VISIBLE**
+
+I wait until the corridor is empty, then open the door as far as the chain allows and pull the bag in by its handles. Yesterday's container goes out in its place, half eaten, fork still in it, so Ruth has something to count. I turn the television up until the laugh track carries through the wall. On the back of the receipt I write, "Still here. Still season three. Thank you for the soup," and slide it under the door, face up, where she will step on it tomorrow.
+
+**SEALED**
+
+I flip from the sitcom to the crawl. Two missed appearances. They are still calling it a scheduling matter. "FAERIS, give me the island. Small screen, no sound." One man on a beach with a drone hanging over each shoulder, working out that nobody is coming to cook. I eat Ruth's soup and watch him. Then I pull up the list I made on Tuesday and put my thumb on the second name. Ryu is here at seven. Before the needle goes in, door shut, I ask him for the true number and what one more costs me.

@@ -107,3 +107,27 @@ I breathe in, let it out, and go to his door. It's open. I don't stand over him.
 I set my phone on the carpet between us, screen up, on his invitation.
 
 "He's asked for you and for me tomorrow night. I'm not deciding that without you, and you're not deciding it without me. So tell me what you want to do. All of it. I'm listening first."
+
+## Round 10 (you rolled 14: success at a cost)
+
+I breathe in, let it out, and leave the chat unanswered a few minutes longer. I pick the laptop up off the kitchen table without opening it and carry it down the hall. I knock twice on Korede's door. I don't try the handle.
+
+"Korede. Last night you were telling me something and I shut the lid on it. That was me not listening, and I said I would listen first." I set the laptop on the carpet outside his door, lid still down. "I haven't read it. I want to hear it from you before I read anything. And I have an idea for tonight. Our block, my name on the invitation, no stage. You hear it before the chat does. Open up when you're ready. I'm staying right here."
+
+I sit down with my back against the frame.
+
+## Earlier (scene 6)
+
+I breathe first. Four counts in, four out. Then I answer my organizers: no counter-demonstration at his rally. He wants a crowd to point at, and I won't load that weapon for him. Instead I call a resistance practice tonight, in the open, on my own block, in front of the building they keep posting. I write the invitation myself and put my name on it. Korede stays beside me, phone down, learning marshal work. And I text Tess the truth: they have our address, and I'm not hiding.
+
+## Round 11 (you rolled 3: failure)
+
+I breathe in, four counts, and let it out. The envelope has sat on the counter all afternoon and I have walked around it like it was hot. That is them loading the weapon, and me holding still for it.
+
+I take a photo of the front, my name in that handwriting, and send it to Tess: "This came under the street door, no stamp. I'm opening it now. Telling you first."
+
+Then I carry it to the kitchen table and sit down across from Korede, where he can see my hands.
+
+"Keep going with your homework," I tell him. "This came for me today. I'm not opening it behind a door, and I'm not handing it to you. I read it first. Then I tell you what it says."
+
+I slide my thumb under the flap.

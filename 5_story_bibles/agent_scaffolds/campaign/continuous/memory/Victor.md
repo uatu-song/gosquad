@@ -117,3 +117,29 @@ I put the carton down. I cross to the couch, slow, the shoulder complaining, and
 Then to the room, not loud.
 
 "Here's the thing about this afternoon. Nobody was hurt. And I am more afraid tonight than I was at noon. It came home with me and it won't go down. Both." I let that sit. "I've said almost nothing since I walked in, and I didn't want you guessing why. Ruth. Tell us what Bourn said. I'm listening."
+
+## Round 10 (you rolled 16: success)
+
+The paper is on the coffee table and nobody has touched the pen. I spent yesterday afternoon alone at a door, and I know what my hands did after.
+
+I get up from beside Leah, slow, the shoulder complaining, and lower myself onto the floor by Ahdia's chair, under her eye line, where I sat the first morning.
+
+"Here's the thing about that paper. It keeps instruments off you tomorrow. And it puts you behind a door where none of us can call." I let that sit. "I haven't said this part. I'm afraid something happens to you in there that I could have stopped, and I'm on the wrong side of it again. That fear is mine. It doesn't get a vote over your life. Before Ruth picks up that pen, what do you want, Ahdia?"
+
+I wait.
+
+## Earlier (scene 6)
+
+I put my hand flat on the table beside the leave paper, not on the pen, and I tell the room what I have told nobody. Yesterday at that door I was more afraid than I have ever been, and it is still loud this morning, with every child safe at home. I say it now, before anyone signs, because that fear wants Ahdia one word away tonight, and it would argue in my voice. She should be safe, and I am scared. Both things are true. I want the room to know which one is talking.
+
+## Round 11 (you rolled 1: failure)
+
+Ruth comes in with the empty bag folded in her hand. So the food went in again. I watch that bag longer than I should.
+
+I get up from beside Leah, slow, the shoulder complaining, and go to Ruth's kitchen. I take down her big pot and set it on the stove, and I start on an onion, because my hands want a job.
+
+Then to the room, not loud.
+
+"Here's the thing about that morning. I told you the fear would argue in my voice, and it did. I asked her not to go, after she had signed." I let that sit. "It's still here. The classes are still closed. And I won't stand at her door. Ruth, let me cook what you carry tomorrow. Would you take it?"
+
+I keep cutting, and I wait.

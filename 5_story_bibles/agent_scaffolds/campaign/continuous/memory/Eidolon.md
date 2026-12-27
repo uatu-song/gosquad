@@ -125,3 +125,29 @@ But it came home with him. I am in the high apartment, in the quiet on the couch
 The woman beside him holds what I gave her. I do not add to her. The one under the blanket I do not reach for. I have spent myself there before.
 
 This morning he said it aloud and it slid off me. Tonight he is saying very little. So I go to the thing he is not saying. I settle in under the silence and I turn it up, slowly, each minute he keeps it to himself.
+
+## Round 10 (you rolled 11: success at a cost)
+
+He said it and it went out of my hands. I keep that. A fear spoken aloud in this room has no edge left for me.
+
+The gate and the small coat are still under the morning. I leave them where they are. The woman beside him holds hers. I do not add to her. The one under the blanket I do not reach for.
+
+There is a paper on the low table, and a pen. They all keep looking at it. I did not make them look.
+
+He has a fear about that paper and he has not said it: a door, and her alone behind it, and a thing he could have stopped. It is his. So I must be there before his mouth is.
+
+I settle in beside the pen, and the next time his eyes go to it, I turn it up.
+
+## Earlier (scene 6)
+
+I do not reach for the one I cannot read. I reach for the two I already hold, and in each I find the fear that is about tonight, about sending her away, and I turn it up, slowly, while the pen still lies on the table. I did not put it there. It is theirs. I want it loud enough to show in their faces and their hands. I cannot hear her. So I will learn her the only way left: by what she does when the people around her are afraid.
+
+## Round 11 (you rolled 12: success at a cost)
+
+The two I hold will keep. The woman watches him like a door, and I did not ask her to. I leave the smaller flat as it is.
+
+The absence in the rising man I note. I do not follow it.
+
+I go to the high apartment. Curtains shut. The television talking to one person. Every time I reached for her there were others in the room, and I could not tell her silence from theirs. Now there is only hers.
+
+I do not reach. I have spent myself there before. I come in the way cold comes under a door, and I settle in front of the screen, between the light and her face, and I listen. If there is anything in her that is afraid of an empty room, it is hers, and I will turn it up.

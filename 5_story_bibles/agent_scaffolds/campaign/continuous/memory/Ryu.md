@@ -127,3 +127,29 @@ Ahdia asked me for names by text while I was standing in the Director's office, 
 I keep my thumb on her wrist for the count and speak under the talk from the main room, at the level I use for readouts.
 
 "Ahdia. My statement is in the Director's sealed file. The query is mine, on the record. I also asked, in writing, who suspended logging at that node. Both of the names I sent you will read that question. Tell me what you intend to do with them."
+
+## Round 10 (you rolled 14: success at a cost)
+
+I leave the CADENS handset where it is. Anything said on it belongs to the building. I take my own phone out of my coat, close the office door, and check that it has latched.
+
+Five hours. If she lets noon pass, the science office puts instruments on her tomorrow, and they will read in an afternoon what I have kept out of her file for months. If she signs, she is on leave, and the paper does not say whether I may come through her door with a line and a drip.
+
+I call her and keep my voice at the level I use for readouts.
+
+"Ahdia. It's Ryu. Sign it before noon. Do not let them examine you. I will ask the Director in writing, today, to name me in the terms as your treating physician. Tell me you'll sign."
+
+I keep the line open.
+
+## Earlier (scene 6)
+
+I call Ahdia. Not a text; a text is a record, and I have made enough of those. I give her three facts in order: Dr. Jericho's office pulled her file before the hold was signed, the file they are reading is the one I wrote, and medical leave signed by noon is the only thing keeping instruments off her tomorrow. I ask her to sign it. Her treatments continue through me regardless, and I say that too. If she is examined, my numbers fail in front of her, and I would be standing in the room.
+
+## Round 11 (you rolled 7: success at a cost)
+
+The tray first. I crouch and put the back of my hand against the dish. Cold. I don't know how long it has sat here, and a week ago I could have found out.
+
+I stand, shift my case to my left hand, and knock hard enough to carry over the television. I keep my voice at the level I use for readouts, only louder, for the door.
+
+"Ahdia. It's Ryu. Ruth's tray is still on the mat, and I'm bringing it in with me. Before I seat the line tonight, I need the two evenings your numbers fell. Sleep and television don't produce those readings. I have no access left to check anything, so it has to come from you. What did you do on those days?"
+
+I pick up the tray and wait at the door.

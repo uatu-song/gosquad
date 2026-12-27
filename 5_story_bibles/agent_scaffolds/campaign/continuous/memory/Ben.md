@@ -113,3 +113,25 @@ Inventory. Seven in the evening. My name on a news desk and, on his own word, on
 I stay standing at the counter and get the notebook out of my jacket, left side slow. Clean page. Date and hour at the top.
 
 I clear my throat. "Ruth. Before anyone here decides where Tess's recording goes, I need what Bourn told you. Her words, as near as you have them, in the order she said them. I write it down and you read it back. The last thing I gave that building I left on a desk. I won't stake Tess's file on a director I haven't heard."
+
+## Round 10 (you rolled 17: success)
+
+Inventory. Seven in the morning. A paper, a pen, five hours. Kain giving his crowd a name tonight, and the man who sat outside that clinic with a log was me. If Ruth signs, I am on the ground tonight with three feet of jump and a left side that says no.
+
+I stay standing. I open the notebook to Bourn's terms and set it on the coffee table beside the paper, so her words sit next to her form.
+
+I clear my throat. "Ahdia. Here's what we know for certain. The name tonight is mine. The first night I called for you without checking where you were, and that one is on the record. Don't count me as a reason to leave that unsigned. I can stand in a crowd on my own legs. What do you want Ruth to do?"
+
+## Earlier (scene 6)
+
+I clear my throat and put my copy of the clinic log on the table beside the leave paper. Here's what we know for certain: forty seconds are unaccounted for, Jericho's explanation doesn't cover them, and his office is the one holding her file. So before any pen moves, I ask Ruth to write the gap and his explanation into the leave form itself, dated, in her hand as medic. If Ahdia goes dark tonight, the record doesn't. I won't have her filed as the answer to a question nobody asked.
+
+## Round 11 (you rolled 3: failure)
+
+Inventory. Six in the evening. Nothing on the board. Four minutes late to a warehouse fire two nights ago. Ruth running every callout alone, then carrying a plate across town on top of it.
+
+I get up from her kitchen chair, left side only a little slow now, and open the notebook on the counter to a clean page. Date and hour at the top. Under it I rule two columns: call received, wheels moving.
+
+I clear my throat. "Ruth. Here's what we know for certain. We lost four minutes, and I can't tell you where, because nobody wrote it down. I jump three feet these days. I can still keep a clock. Next call, you run it and I log it, start to finish. Walk me through the fire first. When did the call reach you, and who did you ring first?"
+
+I wait with the pen on the paper.

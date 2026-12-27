@@ -109,3 +109,27 @@ Bourn's paper has been in my bag since her office. I could sign it tonight and t
 I sigh, take it out, carry it over, and put it in her hands with my pen on top, unsigned.
 
 "Jericho's office pulled your file. Bourn can refuse them an examination only if I put you on medical leave. No MCC, no FAERIS, no calls from us, until she lifts it. I sign by noon tomorrow, or they examine you the day after, with instruments. I'm not signing it behind your back. What's your number tonight, the real one?"
+
+## Round 10 (you rolled 17: success)
+
+Seven in the morning and the pen hasn't moved. I know because I looked at it before I looked at any of them.
+
+Ahdia gave me a number last night and then went quiet. I have slept on that number, badly. I can sign on it. What I can't do is sign over a patient who hasn't said yes, and call that care.
+
+I pick up the paper and the pen, carry them past the coffee, and sit on the table in front of her, knees almost touching hers. I hold the pen out, barrel first.
+
+"Five hours. I'm your medic, so the signature is mine, but the leave is yours. If I sign, tonight none of us can call you, and I have to run them without you. Can you stay off that roof if I do? Tell me yes or no, out loud, so they all hear it."
+
+## Earlier (scene 6)
+
+I pick up the pen and sign the leave. My hand is steady; I check, the way I'd check a patient's. Instruments tomorrow would show what she is, and I won't hand Jericho that. And three days of watching her go under tells me rest isn't only cover. Then I turn the paper to face Ahdia and ask, "When did you last sleep?" I want her to hear it from her friend before her medic. Tonight the callouts are mine alone, and I need her to know I chose that.
+
+## Round 11 (you rolled 2: failure)
+
+Today's food is on her mat and yesterday's is gone. The television was going behind the door. I didn't knock. That is the rule, and I'm the one who signed it.
+
+Back here I hang up my keys and count four in my front room, with nothing on the board to count them for. Leah's shoulders are down, for once. Ben is sitting easier. Victor has the chair by the window and his hands are empty on his knees. A week now, and the children's classes are still shut.
+
+I make two cups of tea, carry them over, and hold one out until he has to take it. Then I sit on the windowsill beside him.
+
+"Victor. I was four minutes late to a fire, so I'm not asking from high ground. When did you last sleep through? And what's keeping that door shut?"

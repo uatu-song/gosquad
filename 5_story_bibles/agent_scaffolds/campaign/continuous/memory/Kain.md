@@ -87,3 +87,25 @@ The name that came out of my mouth at that podium I leave alone. I didn't choose
 I look at my man with the two phones.
 
 "Write. 'A man sat in a car outside a clinic and kept a log on a patient. Yes, I had his plate run. Any father in this country would.' That goes out tonight, my name only. Nobody apologizes and nobody says Hernandez again. Tomorrow the name I promised is Ben Bukowski. And the boy's invitation stands. I want his answer before I walk out there."
+
+## Round 10 (you rolled 1: failure)
+
+I don't ask her for my mouth back. A man who asks has told her the price. I keep the pad under my free hand and speak first, short, so she hears no hunting for air.
+
+"I rang, like you said. Tonight I stand in front of my own people owing them a name. You've seen to it I can't say one, so here is what I do instead. I hold up a photograph. The organizer, the sister, the one whose marshals kept my crowd off the news. I say nothing about her. I ask the folks if they know that face. You closed my mouth. You didn't close my hands. Tell me now if you mean to."
+
+I draw a circle around the last line on the pad while I wait.
+
+## Earlier (scene 6)
+
+Hernandez is spent. A man alone at a door, a quiet crowd: no fear in that picture. So I take tonight's speech and cross his name out with my own pen. Above it I write Leta Owolowo. Organizer. Her brother held the camera; that makes it a family business, and families who organize are easier to sell than professors. Bukowski's log I leave unanswered. Answering is defending, and I do not defend. I promised my people a name. They don't want facts. They want someone to be afraid of, and I never break that kind of promise.
+
+## Round 11 (you rolled 18: success)
+
+I sign the Civic Center proposal across the top before anybody finishes selling it to me. Outdoors, on the ground where she went down. Eleven days ago I stood in that place with both palms up and told folks to walk. I did that. I mean to stand there again with the whole country watching and let them remember which man was calm.
+
+The private phone stays where it is. A week of silence is a week I didn't need her, and I'm not going to ring and ask leave to use my own stage.
+
+I push the security note back across the desk to my man.
+
+"Book it, inside the three weeks, no roof over me. Now this flat. Nobody knocks. One man on that street with a camera, every face that goes through the door. And find me the sixth one."

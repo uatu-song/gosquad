@@ -119,3 +119,27 @@ Leta said nothing leaves the kitchen until all three of us say so, out loud. I p
 I carry the laptop down the hall, open, and set it on the table in front of her with the message showing. I stay standing.
 
 "I broke your rule today. I'm not breaking it twice. His campaign wants me alone, no cameras, before the rally. I haven't answered. I won't touch it until you say so, out loud. Tess too."
+
+## Round 10 (you rolled 7: success at a cost)
+
+A cupboard shuts in the kitchen. Then the tap. She's been up a while. Did she sleep at all?
+
+I don't go for the laptop. That's what she saw last night, me and that screen and a cursor blinking, and she filled in the rest herself. Why wouldn't she? I posted behind her back twice.
+
+I open my door and walk down the hall with nothing in my hands. I stop in the kitchen doorway and stay there, on my side of it. The laptop is on the table with the lid shut. I don't look at it.
+
+"I never answered him. Not last night, not since. I was bringing it to you when you walked in. Open it yourself and look at the sent folder. I'll stand here while you do."
+
+## Earlier (scene 6)
+
+I don't answer the campaign man. I don't answer the reporters. I screenshot his message, the one saying Mr. Kain would like to meet me privately first, and I carry my phone down the hall to Leta. I hold it out and ask her, "What does he want me for?" She told me a crowd was what he wanted on camera and I gave him one. Now our building is under my post. I am not picking again without her. If I get this wrong, she is the one they come for.
+
+## Round 11 (you rolled 15: success)
+
+My pencil has been on the same problem for ten minutes. The envelope has her name on it in handwriting. Somebody stood at our street door and pushed it under with their fingers. Was it the same hand that rings the bells at three?
+
+I put the pencil down and take the new phone out of my pocket. I haven't filmed anything with it. I get up, come around the table and stand at the counter beside her, close enough to see the letters. I don't touch the envelope.
+
+"Don't open it yet. Let me film it first, shut, both sides, the handwriting. Then you open it and I keep filming while you do. If it's nothing, we delete it together. If it's something, we have it from the start, and Tess sees it before anyone else does."
+
+I hold the phone up and wait for her to say so, out loud.

@@ -113,3 +113,31 @@ I write it by hand, for the sealed record:
 "Authority to suspend logging at that node rests with two officers of this agency. I am one of them. I gave no such order, on that night or any other, verbally or in writing. I have signed nothing suspending it. I will put the same question, in writing, to the other."
 
 I sign it and reach for the access log to enter it.
+
+## Round 10 (you rolled 5: failure)
+
+I take the science office's request from the tray. Signed, six this morning, in the form I ordered. I do not rule on it. I write the time beneath their signature, 7:06, and my name.
+
+Dr. Matsuda put his question on paper, and the file now carries my half of the answer. Dr. Jericho's office has watched me add that page and can read what I promised on it. I will not have the promise sit there with nothing after it.
+
+I write under their request, by hand:
+
+"Dr. Jericho. Authority to suspend logging at that node rests with you and with me. My answer is in the sealed record. Did you give such an order that night, verbally or in writing? Answer here, signed, with the time. Your request to examine Ms. Bacchus waits on it."
+
+I hold it out to my assistant. "To Dr. Jericho's own hand. Nobody else's."
+
+## Earlier (scene 6)
+
+I take a clean sheet of letterhead and answer Dr. Matsuda in my own hand: two officers hold system-level authority to order a gap in the log, I am one, and I gave no such order. I sign it, date it, note the hour, and file a copy under my own seal before sending the original to him by hand. I do not name the second officer on paper. If the gap was ordered, it was ordered from my level, and I want my denial on record before noon, while the record is still mine to make.
+
+## Round 11 (you rolled 10: success at a cost)
+
+I turn Dr. Matsuda's letter over and write on the back of the envelope first: received opened, 6:03, my name. Then I take a sheet of letterhead.
+
+Seven days of nothing under her name, and a man who holds her file, my physician's question and my own denial, and is courteous in every corridor. I have written to Dr. Jericho twice and to Matsuda once, and every page has ended on his desk. I will not send him a fourth.
+
+I write, by hand, one copy for the sealed record and one for my pocket:
+
+"Dr. Matsuda is designated treating physician to Ms. Bacchus for the term of her medical leave, by the Director. His suspension is a matter for review. Her care is a matter for me."
+
+I sign both, put on my coat, and say to my assistant: "Dr. Matsuda's home address, please. I am delivering this myself."
