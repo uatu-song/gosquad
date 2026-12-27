@@ -131,3 +131,27 @@ Her curtains are closed. I have looked at them more often than the data supports
 I go to the tank. I do not bring one out. I choose the nearest of them, eyes still shut, and I take his string in one hand and the string of the one on the stages in the other, and I feel along both together, length for length, for the place where they stop being the same.
 
 Down the string, where only the one in the tank hears it: "Open your eyes, Harding. Say Bukowski for me."
+
+## Round 12 (you rolled 9: success at a cost)
+
+Two weeks of waiting for a door to close behind him. None has. I log the count, and I log that waiting was the easier entry to write.
+
+Ten thousand, on the ground where the avatar fell. I will not stop him in front of them. A man who drops on that stage becomes a question, and a second man walking out answers it.
+
+So I move the other piece. I take up the string of the one who answers, dressed and awake, and I walk him out of the tank room now, four hours early, toward the back of that stage, where the worn one must pass on his way to the microphone. My other hand I rest on the worn one's breath, open, not yet closed.
+
+Down the string, where only the new one hears it: "Keep your face down, Harding. Speak to no one. When you are behind the stage, stand where it is dark and tell me what you see."
+
+## Earlier (scene 7)
+
+Error noted: ninety seconds. I close my hold on the new one, fully, the way I failed to at the podium, and turn him at the stage door. I walk him back toward the black car, to be shut inside before anyone else can count two. The body on the stage may stay; a dead man is an event. Two of him is a question, and questions lead toward what Geneva was. The subject's cohort is in this room. I note that I am thinking of her first. That ordering is incorrect. I do not correct it.
+
+## Round 13 (you rolled 12: success at a cost)
+
+Ninety seconds. I log the number. I log that the new one is a day old and my hand has already slid off him.
+
+The body under the jacket will keep an hour. The crowd has swallowed his story and gone home with it.
+
+The eye will not keep. Something small sat up in the stage lights and counted two, and no station owns it. A shot I did not order, a hand in my instrument's fear, and now this. So I leave the string where it lies and I put my whole attention on the eye itself, on whatever it is sending, and I follow that out of the lights toward the place where someone is receiving it.
+
+Down the string, where only the new one hears it: "The one your men took from the barrier, Harding. He is not to be touched. Ring me."

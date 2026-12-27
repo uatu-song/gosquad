@@ -109,3 +109,25 @@ The private phone stays where it is. A week of silence is a week I didn't need h
 I push the security note back across the desk to my man.
 
 "Book it, inside the three weeks, no roof over me. Now this flat. Nobody knocks. One man on that street with a camera, every face that goes through the door. And find me the sixth one."
+
+## Round 12 (you rolled 14: success at a cost)
+
+I read the speech through once, standing, and my chest gives me every sentence without a hitch. Three weeks ago I hunted for air in front of a paramedic. Today I could read the whole thing aloud twice.
+
+I leave the sister's name where it is. That line has been dead two weeks, and a mouth nobody is holding is mine to use.
+
+The last page, the one in my own hand, I pull out of the stack, fold once, and put inside my jacket. Then I push the rest across the desk to my man with the two phones.
+
+"Load that as written, the name and all. Nobody trims it. The close isn't in there, and it doesn't go on any screen. I carry it out myself and read it off paper."
+
+## Earlier (scene 7)
+
+I don't look at the stage again. The suit under that jacket is spent stock, and counting it is for accountants. I walk straight to my security chief, take his arm above the elbow like I'm steadying him, and tell him, low and flat: "Clear this lane. Get me a live microphone. You saw me arrive late, and that's all you saw." He's the one man here whose face can give me away before I speak. Ten thousand frightened people are about to need telling what they saw. That's mine to tell.
+
+## Round 13 (you rolled 18: success)
+
+I unfold the page under the reading light and go down it once. My hand, my capitals, the way I cross a seven. I have no morning in which I wrote it. I don't say so to the man beside me, and I don't let my eyes stop on any line long enough for him to see it. I fold it along its own crease and put it back inside my jacket, against the phone that has nothing to say tonight.
+
+Then I look at my man with the two phones.
+
+"The big fellow in the room. Nobody lays a hand on him and nobody takes his phone off him. I want to see what he shot before anyone else does. Turn the car around. I'll watch it sitting across from him, and he can tell me who he sends it to."

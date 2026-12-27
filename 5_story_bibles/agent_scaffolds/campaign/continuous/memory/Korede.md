@@ -143,3 +143,27 @@ I put the pencil down and take the new phone out of my pocket. I haven't filmed 
 "Don't open it yet. Let me film it first, shut, both sides, the handwriting. Then you open it and I keep filming while you do. If it's nothing, we delete it together. If it's something, we have it from the start, and Tess sees it before anyone else does."
 
 I hold the phone up and wait for her to say so, out loud.
+
+## Round 12 (you rolled 17: success)
+
+The television is on the Civic Center. Every channel I try, the same building. He says her name in every speech now. How many times tonight?
+
+Tess has her jacket on. Leta is typing with her back to me. Two envelopes I never saw her open. Where does she keep them?
+
+I open the old laptop and find the frame. I've had it two weeks. A gate, a figure, my backpack. I turn the screen toward the counter and keep my hand on the lid so nobody can shut it.
+
+"Leta. Look at this before Tess goes. It's the first envelope, in your hand. That's my bag. You said it was the usual. I've been walking to school a different way for two weeks and I never told you why." My fingers press down on the lid. "What was in the other two?"
+
+## Earlier (scene 7)
+
+I already have my phone out, the vigil recording open before I decide to open it. I prop it against the TV and scrub to the second he goes down, then drag the live broadcast back to that car door and freeze it. Hand on the podium. The knees. I know every frame of the first one. I go through both a frame at a time, hunting for what is different this time, because whoever comes for Leta's name next will say what happened, and I want to have seen it first.
+
+## Round 13 (you rolled 18: success)
+
+I don't touch the trackpad. The frame stays where I stopped it: the jacket on the stage, the car behind it, the hand, the cuff. Beside it I put the podium from a minute and a half earlier. Same cufflink. Whose hand fixes a sleeve while a man is lying under a jacket?
+
+It isn't my recording this time. Every station ran it. Anyone could find it tonight.
+
+I slide the laptop across to her side of the table and take both hands off it, flat on the wood where she can see them.
+
+"I haven't sent it anywhere. Two frames, the stations' footage. Look at the cufflink on the podium, then the one at the car. Tell me if I'm seeing it. Then you say what happens to it, out loud."

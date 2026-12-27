@@ -135,3 +135,27 @@ I get up from her kitchen chair, left side only a little slow now, and open the 
 I clear my throat. "Ruth. Here's what we know for certain. We lost four minutes, and I can't tell you where, because nobody wrote it down. I jump three feet these days. I can still keep a clock. Next call, you run it and I log it, start to finish. Walk me through the fire first. When did the call reach you, and who did you ring first?"
 
 I wait with the pen on the paper.
+
+## Round 12 (you rolled 13: success at a cost)
+
+Inventory. Four in the afternoon. Ten thousand expected. Me at the stage barrier with three feet of jump. Tess in the rigging. Victor and Leah on the east exit. Nobody calls Ahdia. Two weeks ago I asked Ruth for a clock at the wrong moment and she told me so.
+
+I get my coat on, left side nearly even now, and take the notebook out of it. Clean page. Date and hour at the top. Under that I write five names and five posts, the way she set them.
+
+I clear my throat. "Ruth. One thing before the door, and it's short. The first night I called for a jump without knowing where anyone was. Read me the posts once, out loud, and each of us answers to ours. Then I put the book away."
+
+I hold the page where she can see it.
+
+## Earlier (scene 7)
+
+I get my phone out, hold it level above the barrier rail, and start recording: the jacket and the man under it first, then a slow pan thirty feet back to the man at the car fixing his cuffs, both in one unbroken shot. I say the time and where I'm standing out loud so it's on the audio. "Ruth, I'm filming. Two of them. Tell me when you have it." His security knows my name. Fine. For three weeks I've said what we know for certain. I want this one certain before anybody gets to explain it.
+
+## Round 13 (you rolled 6: failure)
+
+Inventory. Ten at night. Two hours in this room and no charge read to me. My phone in his hand. The notebook still in my jacket, because nobody has looked. Sirens on the east side for a long time, where Victor and Leah were posted, and I have heard nothing since they took the earpiece.
+
+I stay in my chair with both hands flat on the table where he can see them. I don't reach for the jacket.
+
+I clear my throat. "Before you sit down. My name is Ben Bukowski, which your people have had since the clinic. I've been held two hours. Am I under arrest, and on whose authority? If I'm not, I'd like my phone and the door. If I am, I'll have your name and the hour, and I say nothing else without counsel."
+
+I look at the watch on his wrist and wait.

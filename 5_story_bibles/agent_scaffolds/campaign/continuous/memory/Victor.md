@@ -143,3 +143,29 @@ Then to the room, not loud.
 "Here's the thing about that morning. I told you the fear would argue in my voice, and it did. I asked her not to go, after she had signed." I let that sit. "It's still here. The classes are still closed. And I won't stand at her door. Ruth, let me cook what you carry tomorrow. Would you take it?"
 
 I keep cutting, and I wait.
+
+## Round 12 (you rolled 12: success at a cost)
+
+Coat on, keys in my hand. Ruth asked me two things two weeks ago and I went to her stove instead. I have owed her since.
+
+I don't go to the door yet. I cross to her, slow, the shoulder complaining, and stand beside her at the board, not in front of it.
+
+"Here's the thing about what you asked me. I haven't slept a night through since I stood at that door. And the school is shut because I'm afraid of it. Nobody is keeping it closed but me." I let that sit. "You're putting me at an exit with ten thousand people coming through it. I can do that, and I'm tired. Both. You should know what you're sending. Do you still want me there with Leah?"
+
+I wait.
+
+## Earlier (scene 7)
+
+I plant myself in the mouth of the east exit and raise both arms, palms open, facing the crowd. "Walk with me. Families first. There's room, there's time." I say it slow and low, the way I talk to a class of six-year-olds, and I start waving the nearest parents through, the ones with children on their shoulders. Ten thousand people are deciding what they are. I closed my academy because I couldn't keep children safe there. I can hold this one door open, and keep it calm.
+
+## Round 13 (you rolled 16: success)
+
+My throat is raw from a voice that was the wrong size. I said families first, and the families are who got hurt.
+
+I go to where Ruth is working and lower myself to my knees beside her, slow, the shoulder complaining, and hold out both hands for whatever she needs held.
+
+Then, low, to Leah, without looking up.
+
+"Here's the thing about that door. I was afraid before I ever got to it. That was mine, and I brought it. And you told me, in the middle of it, that something outside me was turning it up." I let that sit. "I heard you and I couldn't use it. I can't tell tonight which part was me. You felt it, Leah. What did it feel like from where you stood?"
+
+I keep my hands out, and I wait.

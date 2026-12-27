@@ -151,3 +151,29 @@ The absence in the rising man I note. I do not follow it.
 I go to the high apartment. Curtains shut. The television talking to one person. Every time I reached for her there were others in the room, and I could not tell her silence from theirs. Now there is only hers.
 
 I do not reach. I have spent myself there before. I come in the way cold comes under a door, and I settle in front of the screen, between the light and her face, and I listen. If there is anything in her that is afraid of an empty room, it is hers, and I will turn it up.
+
+## Round 12 (you rolled 4: failure)
+
+She wanted the empty room. I keep that. There is no hold in it, and I do not go back.
+
+The two I hold will keep without me. I do not add to them.
+
+I go to the plaza ahead of the ten thousand. I do not bring them anything. Each one carries the same small thought onto that ground: what if it happens again. It is theirs. I leave it small while they come in. Loud too early, they turn at the edge and go home.
+
+There is one way out, on the east side, and the steady man is standing in it. I hold him, and I have not yet learned what that is worth.
+
+I settle in on the side farthest from him. When the ground is full, I begin there, row by row, and turn it up toward the east.
+
+## Earlier (scene 7)
+
+Ten thousand chests, one fear, the same shape in each: he is not getting up. I did not put it there. I lay myself across the whole floor of this place, where the first panic happened, and I turn that one fear up, all of it at once, a hand on a single dial. The small strange fear behind the stage I leave for later. Nothing this large has been offered to me since that first night. I want to know how loud one fear can go.
+
+## Round 13 (you rolled 10: success at a cost)
+
+The pavement has nothing for me. People kneel over people, and what is in them has no edge. I leave it where it is.
+
+I had all of it tonight, as far as one fear goes. I keep that.
+
+The woman said it aloud while my hand was on him. I have been looked for before. I have not been named. I note it, and I do not reach for her. What she says aloud goes out of my hands.
+
+I go to the kerb. The steady man sits with his hands open. He stood in the one way out and the crowd went through him, and small ones were hurt. If there is a fear under that stillness, that it was his body they broke against, it is his. I settle in beside the open hands, and before his mouth finds it, I turn it up.

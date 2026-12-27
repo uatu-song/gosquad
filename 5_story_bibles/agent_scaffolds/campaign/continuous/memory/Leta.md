@@ -131,3 +131,29 @@ Then I carry it to the kitchen table and sit down across from Korede, where he c
 "Keep going with your homework," I tell him. "This came for me today. I'm not opening it behind a door, and I'm not handing it to you. I read it first. Then I tell you what it says."
 
 I slide my thumb under the flap.
+
+## Round 12 (you rolled 3: failure)
+
+I breathe in, four counts, and let it out. Then I sit down across from Korede and turn the television's sound off. The hall keeps filling with nobody's voice behind it.
+
+"Look at me a minute," I tell him. "Two weeks ago I opened that envelope and said it was nothing. That was a lie, and you had the camera on my face, so I think you know it. It was a photograph of you. At your school gate. Two more have come since. The gate again, and the bus stop. Tess knows. You should have known first."
+
+I keep my hands flat on the table where he can see them.
+
+"You changed your walk without me saying a word. So tell me what you've seen. I'm listening first. Then we tell the chat about tonight, together."
+
+## Earlier (scene 7)
+
+I turn my phone face down and take the remote out of Korede's hand, but I don't switch it off. One breath in, one out. Then I open the organizers' thread and type: "Nobody posts. Nobody celebrates. Nobody goes to the Civic Center. Stay inside, stay together, check on your people." A man is down on the same stage where Geneva died, and they will want my face on it by morning. Fear is the weapon. I will not let anyone load it with us, and I will not let my brother answer one stranger tonight.
+
+## Round 13 (you rolled 19: success)
+
+I breathe in, four counts, and let it out. My phone is face down on the table and Tess still hasn't lit it. That weight stays where it is. He asked me to come and look, and the last time he was telling me something I shut the lid on it.
+
+I pull a chair around to Korede's side so we are both facing the same screen. I don't touch the laptop.
+
+"I'm here. I'm looking," I tell him. "Don't tell me what it means yet. Show me the frame before it, then this one, then the one after. Tell me which station it came from and what the clock says. Only what's there."
+
+I keep my hands in my lap and my eyes on the hand he's pointing at.
+
+"And it stays in this room tonight. Go on. Show me."

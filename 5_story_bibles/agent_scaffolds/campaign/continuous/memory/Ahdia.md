@@ -145,3 +145,29 @@ I wait until the corridor is empty, then open the door as far as the chain allow
 **SEALED**
 
 I flip from the sitcom to the crawl. Two missed appearances. They are still calling it a scheduling matter. "FAERIS, give me the island. Small screen, no sound." One man on a beach with a drone hanging over each shoulder, working out that nobody is coming to cook. I eat Ruth's soup and watch him. Then I pull up the list I made on Tuesday and put my thumb on the second name. Ryu is here at seven. Before the needle goes in, door shut, I ask him for the true number and what one more costs me.
+
+## Round 12 (you rolled 14: success at a cost)
+
+**VISIBLE**
+
+I take Ruth's bag in on the chain and put yesterday's container out, mostly eaten this time, so she has a better number to count. The television goes up loud, a sitcom, laugh track carrying through the wall. On the back of the receipt I write, "I know where you're all going tonight. Same hall. Move tight. I'm not watching, I promise, it's a Golden Girls marathon," and slide it under the door, face up, where she'll step on it before she leaves.
+
+**SEALED**
+
+I flip from the sitcom to the news with the sound off. Same steps. Same hall. "FAERIS, put a drone over that stage. High, up in the lights, nothing that shows on a camera. Small screen, next to the island." Three men on a beach on one side, Kain's podium on the other. Last time somebody told a node to look away before the shot. Tonight I want one eye in that room that doesn't take orders from anyone in Bourn's building. I take my thumb off the list and watch the rigging.
+
+## Earlier (scene 7)
+
+VISIBLE: From the hall there is only what there always is: blue light under my door, the rally's audio through the wood. Then the sound cuts out mid-shout. I've hit mute. Ruth's container sits outside where she left it, lid on. The curtains stay shut. I don't open the door. I don't call anyone. The light keeps flickering.
+
+SEALED: I sit up and ask FAERIS, low, for a view of that stage the networks aren't carrying: behind the line, close on the man under the jacket. Three weeks of taking men out of rooms, and this one isn't mine. I need to know whose it is. Geneva went down on that ground while I was elsewhere. I won't just watch the broadcast again.
+
+## Round 13 (you rolled 19: success)
+
+**VISIBLE**
+
+I don't take my eyes off the small screen. "FAERIS. Stay on the car. High, behind it, nothing a camera catches. I want where it stops." Then I turn the screen so Ryu can see it from the armchair, the island on one side and the taillights on the other. "You told Ruth I had nothing to do with that stage. Still true. One of him went down and one got out of a car. It's a soap opera, Ryu. The evil twin. Open the case. Needle first, then you tell me the real number."
+
+**SEALED**
+
+With the blanket up over my hands I open Tuesday's list on my phone. I type a new name at the bottom, under the ones that are overseas. Kain. No title. I don't tell Ryu it's there; he'd count what it costs before I've finished the thought. I can't take a man off a stage with two of him walking around, so I decide the order. First I learn where that car sleeps. Then I pick which one, and I go alone.

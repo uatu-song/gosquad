@@ -125,3 +125,25 @@ Victor is across the room. I've watched him all week. He hasn't reopened the cla
 I leave the wall and sit down next to him, on the side away from the door. I hesitate. "The morning she signed, when you asked her not to go. The room heard you being tired. I didn't. I know what it is when the fear uses your voice and sounds reasonable. Mine tells me to leave rooms." My mouth is dry. "I'm not asking you to open the school. I'm asking what yours has been saying to you this week."
 
 I put my hand, palm up, on the cushion between us.
+
+## Round 12 (you rolled 6: failure)
+
+My coat is on and I'm at my spot by Ruth's door, which tonight is also the way out. East exit, with Victor. I asked for a door once, and he ended up standing at it alone.
+
+Two weeks ago he told me what his fear says, with his back to the room, in the voice he uses for parents. I've turned it over every day since.
+
+I leave the wall and stand where he can see me. I hesitate. "Victor, before we go. The voice that says the door was your fault. I don't think it starts with you. Mine got louder the same week yours did, and it tells me to leave rooms in my own voice. I think this is being done to you. The same way it's done to me."
+
+I hold my hand out to him, palm up.
+
+## Earlier (scene 7)
+
+I take Victor's hand, the one that would curl, and hold it open against my palm. "That fear is yours, and something is turning it up. I've watched it from the outside. Stay with me." Then, on comms, careful: "Ruth, three weeks ago the breath came back all at once. Tonight it never came. Whatever Tess and Ben are seeing behind the stage, I don't think the man under the jacket is getting up." I stay at the exit, because ten thousand people are about to need a door, and I know where every one is.
+
+## Round 13 (you rolled 11: success at a cost)
+
+The ambulance lights keep crossing the east doors. I counted every one of them before anyone came through, and it didn't hold. Ruth is on her knees with her bag open and more people than she has hands for. Victor is a few feet from the frame the crowd took him through.
+
+I go to him first and stand where he can see me. I hesitate. "What I said at the door is still true. It was turned up in you, and in me, and in everyone who came through here. I'm not asking you to believe it tonight. Ruth needs hands, and there are children on this pavement who need someone to sit with them. Come with me."
+
+Then I cross to Ruth, kneel on the side away from the door, and hold my hands out, open, for whatever she puts in them.

@@ -133,3 +133,27 @@ Back here I hang up my keys and count four in my front room, with nothing on the
 I make two cups of tea, carry them over, and hold one out until he has to take it. Then I sit on the windowsill beside him.
 
 "Victor. I was four minutes late to a fire, so I'm not asking from high ground. When did you last sleep through? And what's keeping that door shut?"
+
+## Round 12 (you rolled 8: success at a cost)
+
+Coats on, and I count them at my own front door. Four. I have set the plan and said it twice. Nothing left on the board to write.
+
+Except one thing I have let sit for two weeks. I told Victor no like he was reaching for a scalpel. Then I heard what he said to Leah about that door, in the voice he uses for parents, and I still said nothing.
+
+I take the clean soup container off the drying rack, carry it across the room, and put it in his hands.
+
+"Victor. I was sharp with you, and I've carried it since. Tomorrow's is yours to cook. I'll still walk it to her door. Tonight I've put you at the east exit, where ten thousand people come out. Tell me straight, before we go: can you stand at a door for me?"
+
+## Earlier (scene 7)
+
+I key the squad channel, all four of them, before I touch Bourn's line. "The man on that stage is dead. I saw his face; I'd stake my licence on it. So whoever just got out of that car, nobody goes near him alone. Ben, Tess, what are his hands doing? Is he breathing hard?" Bourn asked me to report to her alone. She can have it second. I've spent three weeks running callouts slow and small, and I won't let my people stand that close with less than I know. My thumb stays off Ahdia's number.
+
+## Round 13 (you rolled 20: success)
+
+I tie off a sling on a boy's arm and tell him to keep the elbow still. My hands know this work. The rest of me is counting three where there should be four, and I have no door to knock on for Ben.
+
+There is one door I do know about. When I called Ryu back he was standing outside Ahdia's, at night, with a medical case. I signed the paper that says nobody calls on her, and I never wrote him an exception.
+
+I can't leave these people. I key the channel with my wrist, gloves still on.
+
+"Tess. Ryu Matsuda is at Ahdia's door with a case in his hand. I can't go. Get where you can see that door, and don't knock. Tell me whether she opens it, and what he takes out."

@@ -141,3 +141,27 @@ I write, by hand, one copy for the sealed record and one for my pocket:
 "Dr. Matsuda is designated treating physician to Ms. Bacchus for the term of her medical leave, by the Director. His suspension is a matter for review. Her care is a matter for me."
 
 I sign both, put on my coat, and say to my assistant: "Dr. Matsuda's home address, please. I am delivering this myself."
+
+## Round 12 (you rolled 19: success)
+
+I take a blank deployment order and write the time at the top, 4:02, and my name.
+
+Four events, and each time the reading has come up a little larger. Tonight he stands on the ground where Windrow fell, in front of ten thousand people, and I have a question on Dr. Jericho's desk that has gone two weeks without an answer. I will not have tonight written by a system that has already failed to write forty seconds for me.
+
+I write the order by hand: my instruments on the Civic Center stage tonight, set by the Director, recording to the sealed record and to no node of the science office's.
+
+I sign it, take my coat, and say to the duty officer: "You carry the case and you witness the placement. Every instrument, its position and the minute I switch it on, on paper, signed under me."
+
+## Earlier (scene 7)
+
+I say it to the room and to the record: "Log both signatures as separate entries, my authority, timestamped to the second. Nothing gets merged or reconciled without my signature." Then I take the duty log and write the two times in my own hand, ninety seconds apart, and initial them. Three weeks ago I learned what a gap in this log looks like and who is permitted to order one. Carter's people are in that building on my contract. Whatever arrived behind that stage, there will be a record of it that I can vouch for.
+
+## Round 13 (you rolled 14: success at a cost)
+
+I take the sheet from the duty officer and write the line myself. The time at the top, 10:04, and my name.
+
+I will not leave it off. Three weeks ago I learned what a gap looks like, and I will not make one of my own tonight, forty seconds or one line. But these instruments recorded to my sealed record and to no node of the science office's. What I write here, they do not read unless I release it.
+
+I write, by hand: "FAERIS unit, stage lighting, present for the whole of the event. Assignment: Ms. Bacchus, on medical leave by my order. Entered by the Director. Held under seal pending my interview of the asset. No office acts on this entry without my signature."
+
+I hold the pen out to the duty officer. "Sign under me, with the time. Then you drive me to Ms. Carter."

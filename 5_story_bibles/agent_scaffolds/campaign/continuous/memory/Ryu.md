@@ -153,3 +153,29 @@ I stand, shift my case to my left hand, and knock hard enough to carry over the 
 "Ahdia. It's Ryu. Ruth's tray is still on the mat, and I'm bringing it in with me. Before I seat the line tonight, I need the two evenings your numbers fell. Sleep and television don't produce those readings. I have no access left to check anything, so it has to come from you. What did you do on those days?"
 
 I pick up the tray and wait at the door.
+
+## Round 12 (you rolled 7: success at a cost)
+
+I lay the list on the front page and check each date against the print a second time. Three and three. I don't write the countries beside the dates. On paper, in my hand, that becomes a record, and I have made enough of those.
+
+Seven is the hour she expects me. Tonight her team is at the rally and nobody is in the next room. If she means to go out, she goes when I'm not due.
+
+I fold the list inside the newspaper, put both in my coat, pick up my case, and go now, three hours early. At her door I knock and keep my voice at the level I use for readouts.
+
+"Ahdia. It's Ryu. I'm early. I have your bad evenings written down by date, and I have today's paper. Open the door and tell me where you went."
+
+## Earlier (scene 7)
+
+I don't knock. I set the treatment case down on the hallway carpet, take out my phone, and call Ruth. No CADENS login, no telemetry, no feed: three weeks of nothing but what I carry in this case. Ruth is the one channel I still have. I keep my eyes on Ahdia's door while it rings. If someone at that rally is not breathing, I need to know where Ahdia is before I open this door, because I already suspect what the larger doses are for, and I wrote dormant.
+
+## Round 13 (you rolled 19: success)
+
+I open the case on my knees and take out what I need: swab, line, tape. Then I cross to the couch and kneel. Her arm first. The site, the skin around it, the vein. She keeps her eyes on the car.
+
+I told Carter the truth about the stage. I left out the beach. She didn't ask about it, and I didn't offer it.
+
+I swab the site and stop there, with the line still capped in my other hand. I keep my voice at the level I use for readouts.
+
+"Ahdia. Carter knows I was at your door tonight with a case. She will ask me why, and she reads charts for a living. Before I seat this, tell me what I say to her about the larger doses."
+
+I hold her wrist and wait.
