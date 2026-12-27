@@ -1,0 +1,3 @@
+The overnight numbers sit on the desk beside the dark phone, and the numbers are the ones I read. Best night of the campaign, and she has nothing to say about it. Fine. I don't ring people. People ring me.
+
+I pick up the other phone and settle the split myself. "I'm going to the vigil. No podium, no remarks, no rope line. I stand in the crowd like anybody else, with a candle, and I stay until it's over. Put me where the cameras have to come find me, not where they're already pointed. And nobody on my side says one word about her politics tomorrow. Yesterday she was my opponent. Tomorrow she's a neighbor we lost. Anybody who can't tell the difference stays home."

@@ -170,3 +170,164 @@ Follows instance 1. The squad's standing on the board is 59.
 **DM ruling.** She reads it first and alone. The readings climbed while Windrow and Kain shared the stage and fell off a cliff when she did. Below that are two lines she did not expect: Bacchus, on the floor of the hall at 7:23, and Dr. Matsuda trying to move the entry. (invented)
 
 **Where this round ends.** Ahdia is beside Ben in the seats. Tess is on a roof looking at an open window. Leah is on a police list. Victor is on a curb with forty candles. Ruth has a med bag and a channel that got away from her. Ryu has the true number and Ruth has the other one.
+
+## Round 2: the penthouse, after midnight
+Five hours after the shot. The six are in one room for the first time.
+
+### Ruth: 13, success at a cost
+
+> Six people in one room and I am counting them like a head nurse at shift change. Ben is upright. That will keep for a minute.
+>
+> The number won't. I have turned it over the whole ride here and it still sounds low for a freeze I could hear over a headset. I can't check it. I have a med bag, not his instruments.
+>
+> I fill a glass at the sink, carry it across, and set it down in front of Ahdia. I sit on the arm of her chair so I don't have to say it to the whole room.
+>
+> "When did you last eat? Don't answer, I know. Ryu's on his way up. When he runs you, I'm standing next to him and I'm reading the screen myself. Is the number he gets going to match the one you gave me?"
+
+**DM ruling.** She gets her answer: Ahdia says it will match. The cost is where she is standing when he runs it, which is the wrong side of a bedroom door. She lets that go for one night. (invented)
+
+### Ahdia: 18, success
+
+> **VISIBLE**
+>
+> I'm on the couch with the TV on mute, Kain's face doing its concerned thing. "Okay. First minute. I'll go, since nobody else will. Ruth asked for the room and I took one woman at the east exit. Ben went down while I wasn't looking. That's mine." The elevator chimes. I get up before anyone answers. "That's Ryu. Ruth, stay on Ben, he's about to do something stupid about a window. I'll take my needle in the bedroom. It's a Grey's Anatomy rerun, you've seen it."
+>
+> **SEALED**
+>
+> Phone under the blanket, thumb only. I text Ryu before the elevator doors open: Ruth has a different number than you do. Smaller. Use hers out loud. Keep the real one where she can't see it. I delete the thread the second it sends. Then I look at the muted screen, at Kain being sorry on camera, and I let my face go slack and leave it there. Sad is easy tonight. Sad is true. I decide it can also be useful.
+
+**DM ruling.** Ryu reads her message in the elevator. The slack face does its work: the room sees a woman who has lost someone, and leaves her be. From tonight, sad is what they expect of her. (grief as cover: ruling)
+
+### Ben: 17, success
+
+> I stay standing. Sitting means getting up again, and the strapping only holds if I don't bend.
+>
+> Inventory. One open window on a high floor of the Meridian Building. I don't know whether the police have it yet. I do know a window can be shut and a room wiped before morning.
+>
+> I clear my throat. "First minute. I called for a jump without checking where Ahdia was. That one's mine, and it cost us the line. Put it on the record."
+>
+> I take my jacket off the chair, left side slow, and get one arm into it.
+>
+> "Tess, I need the floor, counted up from the street. I'm going into the Meridian tonight. I photograph, I touch nothing, and whatever is in that room goes to the police clean. Who's walking in with me?"
+
+**DM ruling.** He gets his room. He goes in by the service door with his ribs strapped while Tess opens it from inside, and he photographs what is there and touches none of it: a tripod's three marks in the carpet, spent brass, a clean long shot through glass. His ears ring and the air smells of ozone, which he has smelled before around a teleport. Whoever fired did not leave by the door. (the findings: draft 2 03:5 to 03:81; the rest invented)
+
+### Tess: 17, success
+
+> The second text sits under the first. "I'm home. Are you coming home." No question mark on it.
+>
+> On the laptop the accounts are lined up by timestamp, "radical elements" over and over inside the same minute. I leave it open. It will keep.
+>
+> I type: "I'm okay. I'm not hurt. I can't come home tonight and I can't tell you why yet. I'm sorry I went quiet." Every word of it true. I send it before I can sharpen it into something safer.
+>
+> Then I look across the room at Ben, at the way he's sitting around his ribs.
+>
+> "I saw you on the floor and I jumped anyway. Yeah, no, I know." I wait a second. "So you're not climbing into that building tonight. I can put myself in that window. You tell me which one."
+
+**DM ruling.** She puts herself in the window Ben counted for her and lets him in. Her message to Leta went, every word of it true. And when she gets back to the laptop the accounts are still there in their rows, switching to "radical elements" inside one minute of the shot. (account network: draft 2 03:5 to 03:81; the rest invented)
+
+### Victor: 18, success
+
+> Leah is standing. I can see that for myself now, so I stop asking. I cross the room to her, slow, and put my good shoulder against the wall beside hers. Close enough that she can lean if she wants to. I don't make her.
+>
+> Ben is talking about a window. Tess has her screen. Everybody in this room is working so that nobody has to say the other thing.
+>
+> So I say mine first, to all of them, not loud.
+>
+> "Here's the thing about tonight. I was three blocks north when the shot came, sitting on a curb with strangers. I kept forty people out of that building, and I was not there for any of you. Both of those are true. I'd like to hear the rest of it before anybody goes out a door."
+>
+> I let that sit.
+
+**DM ruling.** They hear him. Nobody goes out a door until each of them has said their part of the first minute, and it is said without anyone being blamed for it. (invented)
+
+### Leah: 10, success at a cost
+
+> I'm standing by the door of the penthouse, which is where I always end up, with my back to the wall and the whole room in front of me. Nobody has said it yet, so I make myself go first, before Ben talks himself into that building.
+>
+> I cross the room to Victor and stop where he can see me. "You asked if I was standing. I heard you and I didn't answer. I'm sorry. I'm standing."
+>
+> Then I turn to Ruth, and my mouth is dry. "I broke from what you told me in the first minute. That part is mine. And there's something else you all need before anyone goes anywhere tonight. A police officer wrote my name down. My real one. I'm on their witness list, so if they come looking, they start with me."
+
+**DM ruling.** Both apologies land. The cost is the list: with her real name on it she cannot be anywhere near the Meridian tonight, and she stays behind. (invented)
+
+### Leta: 16, success
+
+> I breathe in at his door, let it out, and knock twice. I don't try the handle. I sit down on the hall floor with my back against the frame, so he can hear where I am.
+>
+> "Korede. I'm not mad. I'm home, I'm safe, and so are you." I set my phone face-down beside me. Tess still hasn't answered, and that is its own weight. "You saw something true and you kept it. But people in that room tonight asked who you were recording for, and I didn't have an answer. So I need to know where it is. Your phone, and anywhere else you put it. Then we decide what happens to it together. Open up when you're ready. I'm staying right here."
+
+**DM ruling.** He opens the door. She watches the second before Kain's palms come up, twice. She does not tell him to delete it. (invented)
+
+### Korede: 3, failure
+
+> I open the door before I can think of a reason not to. The old laptop is balanced on my arm, paused on the frame I keep going back to. One second before he turns around with his palms up.
+>
+> "Who read it?" I ask her. "Over your shoulder. Who was it?"
+>
+> I don't wait. I hold the screen out to her. Every channel is saying people like her did this, and the only copy that shows his face before he got it ready is sitting in my room on a laptop nobody uses. Why would I be the only one who has it?
+>
+> "Watch his face. Just this part. Then tell me to delete it, if you still want to."
+>
+> I press play.
+
+**DM ruling.** He does not get what he wanted. She says it stays on the laptop, the phone copy goes, and nothing is posted until they both say so. He nods. He has not agreed. (invented)
+
+### Bellatrix: 4, failure
+
+> The empty room tells me one thing: whoever fired knew to be gone before I looked. I file the window and leave it.
+>
+> Kain has not rung. Five hours. He held my line against his chest and chose his own words, and the crowd rewarded him. An instrument that plays without the hand is still an instrument. I pull the line once, hard enough that he will feel it under the suit, and I say down it: "You will ring me before you speak to another camera."
+>
+> Then I give him no more of my attention. I put it on the room where the subject sits with her cohort, and I hold at the wall, no nearer. She spent herself in front of me tonight. I count what it took from her. I count it twice.
+
+**DM ruling.** He feels it under the suit and he does not ring. She has pulled the line and been ignored, and she is spending the night counting what her daughter lost. (invented)
+
+### Kain: 12, success at a cost
+
+> The overnight numbers sit on the desk beside the dark phone, and the numbers are the ones I read. Best night of the campaign, and she has nothing to say about it. Fine. I don't ring people. People ring me.
+>
+> I pick up the other phone and settle the split myself. "I'm going to the vigil. No podium, no remarks, no rope line. I stand in the crowd like anybody else, with a candle, and I stay until it's over. Put me where the cameras have to come find me, not where they're already pointed. And nobody on my side says one word about her politics tomorrow. Yesterday she was my opponent. Tomorrow she's a neighbor we lost. Anybody who can't tell the difference stays home."
+
+**DM ruling.** The plan for the vigil is set, his way. The cost came while he was on the phone: a tightness under the breastbone, there and gone. He put it down to the hour. (invented)
+
+### Eidolon: 8, success at a cost
+
+> The fear I turned has gone home. It will keep without me until the candles.
+>
+> So I go up, to the high room. Six of them. I do not press. I come in the way cold comes under a door and I listen for what is already there.
+>
+> One is hurt. There is fear around a wound, always, but it is plain and I leave it.
+>
+> The other one interests me. Something small, held close, kept from the five. Around a hidden thing there is a fear of being seen holding it. I did not put it there. I find its edge and turn it up, a little, only in that one. Enough that every glance from the others lands like a question.
+>
+> I want to see what a person who would not run does with that.
+
+**DM ruling.** It finds the edge of the hidden thing and turns it, and for a moment every glance in that room lands on her like a question. Then her face goes slack and there is nothing to hold. The cost is lasting: from tonight it cannot read her at all. (invented)
+
+### Ryu: 20, success
+
+> Six of them, and Ruth closest to her, where a medic should be. I set my case down beside Ahdia and don't open the tablet yet. Once it's open the figure is on the screen, and Ruth reads screens for a living.
+>
+> The number Ahdia gave me on the phone is not the one this room is working from. I'm the only one holding it. I can hear how that sounds.
+>
+> I keep the tablet face down against my knee and look at Ahdia, not at Ruth.
+>
+> "Ahdia. Before I run anything, your baseline goes on this screen, the actual figure, and Ruth is going to be standing where she can see it. I'm not going to angle it away from her. So tell me who stays in the room."
+>
+> I wait with my hand flat on the tablet.
+
+**DM ruling.** She answers him: nobody stays. He runs her alone in the bedroom, with the screen facing wherever it faces, and says no number aloud to anyone. He has not lied to Ruth and he has not told her. He is now the only person besides Ahdia who knows, and she has shown him tonight how she intends to use him. (ruling: she forces his help; the rest invented)
+
+### Bourn: 10, success at a cost
+
+> I do not close the record. I turn it face down on the desk and leave my hand on it.
+>
+> He is offering Carter's people the translocation logs for that hour. Those logs are under my seal. Either he is offering what he does not hold, or he holds a copy I did not authorize. And I know what is in them at 7:23.
+>
+> I slide a blank memorandum sheet across to him, and my pen after it.
+>
+> "Put it in writing, Doctor. What your office wants from Carter's team, what you will run in return, and from which copy of the logs. Sign it and put the time on it. Carter reports to me. When she does, she will have your offer from my hand, as you wrote it, and not before."
+
+**DM ruling.** He writes it out, signs it and times it, without hesitation. The cost is in his own hand on her memorandum sheet: the logs he will run are "the science office's operational copy." He has had one all along. And the offer now goes to Carter under the Director's cover. (invented)
+
+**Where this round ends.** By morning the squad has the nest and the accounts, and has said the hard things once. Ahdia has two numbers, and only Ryu holds the true one. Bourn's message to Ruth, with Dr. Jericho's signed offer attached, is on its way. That offer is where instance 2 begins.
