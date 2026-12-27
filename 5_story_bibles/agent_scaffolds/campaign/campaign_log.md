@@ -2,6 +2,10 @@
 
 Joe is the teacher, Claude is the DM, the thirteen character stewards are the class. Class rules: the student writes, then a plain d20. 1-6 failure, 7-14 success at a cost, 15-20 success. Nothing here is canon until Joe ratifies it; what he ratifies is coded in the ledgers.
 
+## DM notes (Joe's standing asks for the campaign)
+
+- 2026-12-27: "include a scene where dr. Jericho is at least name dropped as the CADENS chief science officer." Scene not placed yet. (ruling)
+
 ## Instance 1: Geneva falls
 
 **Setting sources.** Fixed by ruling: Geneva is assassinated early in Book 2 (T-0591). Ahdia works from the MCC and teleports in; Tess has her own FAERIS; the team knows (T-0604 to T-0607, K-0499). Powers and triggers: Book 1 ch16 pages. The hall, the memorial and the squad's positions: Book 2 draft ch2, not final.

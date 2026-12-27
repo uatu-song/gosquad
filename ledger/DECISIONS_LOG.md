@@ -452,3 +452,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim (during the test DM run, after the DM gave Victor's trigger as "the grip shaped for rebar"):** "The whole rebar thing shouldn't necessarily be his "thing". It was just what he used in book 1."
 
 **Coded:** POWERS PW-0040 (CHR-VICTOR, ruling) and a ruling row on ITM-VICTOR-REBAR-STAFF. The Book 1 page rows stay as they are (16:59 the grip, the staff in ch11 and ch25-30). The campaign player brief no longer names rebar as his trigger.
+
+## 2026-12-27 — DM note: Jericho named in Book 2
+
+**Joe, verbatim:** "Dm notes, include a scene where dr. Jericho is at least name dropped as the CADENS chief science officer."
+
+**Coded:** a ruling row on THR-JERICHO-AMBITION for Book 2 (chapter not placed), and a DM note at the top of the campaign log. Which scene is not ruled.
