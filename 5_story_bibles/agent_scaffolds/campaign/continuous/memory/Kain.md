@@ -131,3 +131,27 @@ I unfold the page under the reading light and go down it once. My hand, my capit
 Then I look at my man with the two phones.
 
 "The big fellow in the room. Nobody lays a hand on him and nobody takes his phone off him. I want to see what he shot before anyone else does. Turn the car around. I'll watch it sitting across from him, and he can tell me who he sends it to."
+
+## Round 14 (you rolled 3: failure)
+
+I don't ring. Eleven points came in overnight without her, and a man that far up doesn't ask leave to make an offer out of his own office.
+
+A squad standing on my stage is a squad my people stop fearing on anybody's terms but mine. And a film they have agreed to keep is a film they can't put out later without calling themselves liars. I would pay more than a thank-you for that.
+
+I take the envelope back from the courier, add one line at the foot of the letter in my own pen, "Your answer by Friday noon," and seal it again. Then I put it in his hand.
+
+"To the nurse, and nobody else. Not the door, not a neighbor. Her hand. You don't wait for a reply and you don't answer questions. If she asks who sent you, you say Harding Kain, and you say it politely."
+
+## Earlier (scene 8)
+
+I take the noon speech from my writer and strike the paragraph naming the Go Squad a menace. In its place I write two versions in my own hand: one welcoming Carter's people onto my stage as the city's own, one naming Bukowski a man who films grieving families for profit. Both go in my breast pocket. Silence from Carter is still an answer, and I will not walk to a microphone waiting on anyone. Eleven points says the crowd takes whichever I hand them. I only decide which pocket card I pull.
+
+## Round 15 (you rolled 2: failure)
+
+I don't explain a sleeve. A man who explains his cuff has agreed there's something up it. Seven is still a lead, and I have won on less.
+
+The voice has had nothing to say since noon. Fine. I did what it told me once today, and I can count what that cost. Tonight's answer comes out of my own head.
+
+I take the phone from my man, look at the frame about as long as I'd look at a menu, and hand it back. He's watching me again. I let him watch.
+
+"Write. 'I arrived late to the Civic Center. That picture is a man getting out of his car. Here's the question nobody's asking: who was standing on that stage, and who put him there?' My name only, out in ten minutes. Then find me a camera tonight."

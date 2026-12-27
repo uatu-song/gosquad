@@ -177,3 +177,27 @@ I had all of it tonight, as far as one fear goes. I keep that.
 The woman said it aloud while my hand was on him. I have been looked for before. I have not been named. I note it, and I do not reach for her. What she says aloud goes out of my hands.
 
 I go to the kerb. The steady man sits with his hands open. He stood in the one way out and the crowd went through him, and small ones were hurt. If there is a fear under that stillness, that it was his body they broke against, it is his. I settle in beside the open hands, and before his mouth finds it, I turn it up.
+
+## Round 14 (you rolled 20: success)
+
+It took, and it stayed when his hands were empty. I keep that. Three of mine in the steady man now. I do not add a fourth.
+
+The woman has a word for me. A hand on a dial. She can tell when hers moves, so I do not move it. I leave it exactly where it sits.
+
+Five in the small flat, and no sleep in any of them. She has said it to one. She has not said it to the room. What is said aloud here goes out of my hands, so I must be there before her mouth is.
+
+I come in the way cold comes under a door and I listen beside the thing she is holding back. If there is a fear in the not-saying, of how four tired faces will look at her when she does, it is hers. I find its edge and I turn it up.
+
+## Earlier (scene 8)
+
+I take my weight off the steady man. His fear for children holds itself up; it does not need me. I settle on the woman beside him and find what is already in her: the fear of choosing wrong. Two offers on the table, and she has a third choice nobody else carries, whether to say aloud what she felt. I turn that one fear up, slow, the way she would turn it herself. She has felt me from outside. I want to know if she can tell me from the inside. A named thing can be refused.
+
+## Round 15 (you rolled 20: success)
+
+She said it to the room with my hand on her. I keep that. She can tell me from the inside, and now five of them know there is something to listen for.
+
+So I do not move hers. She is listening for a step on a stair, and I give her no step. I leave it exactly where it sits.
+
+The steady man has a paper with four names on it. I do not bring him a fourth fear. I said I would not. I go to the one from the kerb, the one that stayed when his hands were empty: that it was his body they broke against. It is his. A father at a door has already spoken to it today.
+
+I settle in beside the paper, and the next time his eyes go down the names, I turn it up.

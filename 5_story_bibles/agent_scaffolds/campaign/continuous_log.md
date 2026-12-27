@@ -2319,3 +2319,343 @@ The squad's standing on the board is still 74.
 **DM ruling.** She gets Carter on the first ring, on those same stairs. Carter says yes to the film. To the question about the lights she says the only true thing she has: she knows nothing about it, and she has just come from that door. Bourn believes her, and the line stays under seal. Ruth walks home with a second thing to carry. (invented)
 
 **Where this round ends.** Half past eight. Ruth is back with a pulse, a text and a question about a light. The courier's envelope is open on her table and Bourn's offer is in her head. Across town a woman has set an alarm for 11:25. Stretch 7 ends where instance 8 begins.
+
+# Stretch 8: after the two offers
+
+## Round 15: eight in the evening, four days out
+Follows instance 8. The squad's standing on the board is 50.
+
+### Ruth: 20, success
+
+> Five plates out and I have served four. Mine is still stacked under the ladle. I count them eating before I let myself think about the one who isn't here.
+>
+> This morning I had her pulse through a door. Slow and thin, and I wrote it down like that was an examination. Then I sat on a text all afternoon while I asked each of them to be straight with me.
+>
+> I sigh, take my phone out, open it to Ryu's message and set it on the table between the bread and Ben's elbow, where all four can read it.
+>
+> "That came at midday. I haven't shown anyone, and I should have. I signed the paper that keeps us off her door. I'm her medic, and I'm going over tonight with my bag to put my own hands on her. Tess, will you walk me there?"
+
+**DM ruling.** All four read it, and not one of them looks at her the way she expected. Ben says, "Then go." She goes alone, because Tess is owed elsewhere, with her bag on her shoulder. At the penthouse door she meets Ryu Matsuda coming out. He shows her tonight's reading without being asked, and it is low and it is honest, and behind the door, under the game show, she can hear someone asleep. A medic does not wake a patient who is finally sleeping. She stands there a minute with her hand up, and lowers it herself. (invented)
+
+### Ahdia: 12, success at a cost
+
+> **VISIBLE**
+>
+> I don't get up fast. One hand on the couch arm, then the rest of me, and I turn the television up on the way past, a game show, people clapping for a refrigerator. I open the door as far as the chain goes and keep my shoulder on the frame so it does the standing. Yesterday's hoodie, hood up. "You're late or you're early," I say through the gap. "Either way I'm fine. It was a Columbo day. I fell asleep before he got to one more thing."
+>
+> **SEALED**
+>
+> Before I stand, I push the small screen face down under the couch, island and all. "FAERIS. Off the sand. Put that drone on the one from noon, high, and count for me. Every door he uses, every car." Then the list. I don't delete the bottom name. I type a question mark after it. I can't spend that again on something that melts. If it's Ryu at the door, he gets the true thing, door shut: it came apart in my hands. If it's Ruth, she gets the hoodie.
+
+**DM ruling.** It is Ryu, and he gets the true thing with the door shut: it came apart in her hands. The screen is under the couch and the question mark is on the list. The cost comes in his next sentence. He told Ruth not to trust his file. She hears it sitting on the floor, and then she is asleep before he has the tape off. (invented)
+
+### Ben: 7, success at a cost
+
+> Inventory. Eight in the evening. Four days. A board ready to hear Bourn, and nothing of mine to put beside her record. My film on Jericho's desk, my handwriting on the envelope, for the second time in five weeks. At noon, my name.
+>
+> I don't sit. I put my fork down, take the notebook out of my jacket and open it on Ruth's table to a clean page. Date and hour at the top.
+>
+> I clear my throat. "Before anyone eats. I left while this room was still talking, and I handed it to a front desk. I knew where that desk sends things. That one's mine. Put it on the record. Tess, you kept the original and you were right. I'm asking you for one more copy. This time I wait outside Bourn's door until she opens it, and it goes into her hand."
+>
+> I write down what I did this morning, with the hour.
+
+**DM ruling.** Tess copies it to a drive on her way out and puts it in his hand. The cost is the plan it is for. Tomorrow he will stand outside the Director's door for six hours while she is two floors down, and the day after she will be before the board without it. (invented)
+
+### Tess: 20, success
+
+> Eight, by my phone. I told Leta eight, and I'm still standing in Ruth's kitchen with a plate I haven't touched.
+>
+> The frame is on every screen in the city. Thirty people carried it out of her front room, and Kain answered by naming Ben. He'll name somebody else tomorrow. It will keep.
+>
+> Bourn has a hearing and no film. That won't keep, but I can't fix it from this kitchen tonight.
+>
+> I put the plate down, full, and get my jacket.
+>
+> "I said eight to Leta, and I said tonight I answer everything she's asked. So I'm late already." I wait a second. "Some of what she's asked has your names in it. Yeah, no, I know. Mine I'll give her. Yours I won't, unless you tell me now, each of you, that I can."
+>
+> I look at Ruth first.
+
+**DM ruling.** Each of them says it, one at a time, out loud: yes. Ruth first. For the first time since the shooting she walks out of that flat with all five names to give and leave to give them. (invented)
+
+### Victor: 3, failure
+
+> Dinner is on Ruth's table and I haven't lifted a fork. The paper is folded in my shirt pocket. It has been there since the hospital.
+>
+> I take it out, slow, the shoulder complaining, and unfold it flat beside my plate, where Leah can read it and anybody else who wants to.
+>
+> "Here's the thing about today. A father told me to get away from his daughter's door. He was right to say it, and I'm still going back. Both." I let that sit. "Somebody filmed him. I don't want that man made into a story about me. Four families gave me their names in my own hand. Ruth, you know those wards. Before I knock on anything tomorrow, what do people in there need that an old man can carry?"
+>
+> I keep my hand flat on the paper, and I wait.
+
+**DM ruling.** He asks Ruth his question as she is lifting her bag, and she is out of the door on Ben's "Then go" without having heard it. The paper stays flat under his hand. He reads the names again. He does not knock on anything tomorrow. (invented)
+
+### Leah: 13, success at a cost
+
+> Ruth's table is laid and my spot by the door is empty. I leave it empty. I carry two plates over and sit down next to Ben, on the side away from the door, and put one in front of him.
+>
+> I hesitate. "Ben, I don't want to speak over you. At noon I said no on air to an offer he then said was never made, so tonight I'm the woman who invented it. And you're the man who films grieving families. He did both inside the same hour." My mouth is dry. "I know the first night of having your name on a screen. The dial was on me this morning while I told you all about it. If it starts using your voice tonight, say so out loud. I'll be sitting here."
+>
+> I pick up my fork and keep my back to the door.
+
+**DM ruling.** He hears her, and he moves his chair an inch nearer. The cost is that she said it with Victor at the same table, who has been carrying three of those for weeks and whom nobody has offered to sit beside tonight. (invented)
+
+### Leta: 18, success
+
+> I breathe in, four counts, and let it out. Then I go down the hall and knock twice on Korede's door. I don't try the handle.
+>
+> "Tess is here. She's answering everything tonight, and some of it is about you. Come sit with us when you're ready."
+>
+> I open the street door before she can get her key in. I look at her a moment, all of her, and I put my hand on her arm, because she came home and I have been afraid she wouldn't.
+>
+> "Come in. Kettle's on," I tell her. "I'm not angry tonight. I'm tired of guessing. Start with the first one. The night of the vigil, when my texts sat for a day. Where were you? I'm listening first. Then the people who stood up with you."
+>
+> I pull her chair out and sit down across from it.
+
+**DM ruling.** Tess sits down in the chair and starts where she was asked to start, with the night of the vigil, and does not stop until Leta has run out of questions. All of it. The five names, the suits, what the finger is for. Leta listens first, as she said she would. (invented)
+
+### Korede: 15, success
+
+> The stranger says "I noticed" four times. I count. Two hundred thousand people are reading how somebody else found the cuff. I wanted no name on it. So why does my thumb keep going to the reply box?
+>
+> I lock the phone and put it in my pocket.
+>
+> The street door. Tess on the stairs, then Leta's voice, low. He didn't say her name today. He said another one, and I have never heard it before. Does that mean he's finished with her, or that he's saving her?
+>
+> I go down the hall and stop in the front room doorway with my hands empty.
+>
+> "Tess. It went out and nobody's looking at this building. I'm not going to say it was me." I look at Leta, then back at her. "Who is Ben Bukowski? Why did he pick him today and not her?"
+
+**DM ruling.** He gets a straight answer: Ben Bukowski is the big man with the bad ribs who was at the vigil with the older nurse, he is one of them, and Kain picked him today because Ben has the film of two of him. The rest he hears from the doorway, and then from a chair, because Leta pulls one out. (invented)
+
+### Bellatrix: 15, success
+
+> A copy is gone and I cannot account for him. I log that. I log that I have written around the next entry since noon.
+>
+> So I write it. An eye sat on that office door from dawn. What the eye sends goes home to her curtains. At 11:40 a door opened that I did not open. I set the three lines on one page and I do not look away from the page.
+>
+> I will not go nearer the glass. I go to the office instead, to the air where he stood when my hand closed on nothing, and I lay beside it the room the shot came from. Two doors. I feel along the edge of each, length for length, for the hand that cut them, and for which way the second one faces.
+>
+> Down the string, where only the new one hears it: "Stay out of that office, Harding. Ring me."
+
+**DM ruling.** The two doors were not cut by the same hand. The first, in the room the shot came from, is cold and exact, the work of a machine doing what it was told. The second is ragged at the edges, the work of something alive and very tired, and it does not face anywhere in this city. It faces water. She has that, and no name. She does not look at the three lines on the page again tonight. (invented)
+
+### Kain: 2, failure
+
+> I don't explain a sleeve. A man who explains his cuff has agreed there's something up it. Seven is still a lead, and I have won on less.
+>
+> The voice has had nothing to say since noon. Fine. I did what it told me once today, and I can count what that cost. Tonight's answer comes out of my own head.
+>
+> I take the phone from my man, look at the frame about as long as I'd look at a menu, and hand it back. He's watching me again. I let him watch.
+>
+> "Write. 'I arrived late to the Civic Center. That picture is a man getting out of his car. Here's the question nobody's asking: who was standing on that stage, and who put him there?' My name only, out in ten minutes. Then find me a camera tonight."
+
+**DM ruling.** It goes out in ten minutes, and the question he asks is the one that sinks him. Who was standing on that stage? By eleven every desk in the city wants the name of the member of his detail who died in his coat, and the next of kin, and the funeral. There is no name to give. (invented)
+
+### Eidolon: 20, success
+
+> She said it to the room with my hand on her. I keep that. She can tell me from the inside, and now five of them know there is something to listen for.
+>
+> So I do not move hers. She is listening for a step on a stair, and I give her no step. I leave it exactly where it sits.
+>
+> The steady man has a paper with four names on it. I do not bring him a fourth fear. I said I would not. I go to the one from the kerb, the one that stayed when his hands were empty: that it was his body they broke against. It is his. A father at a door has already spoken to it today.
+>
+> I settle in beside the paper, and the next time his eyes go down the names, I turn it up.
+
+**DM ruling.** His eyes go down the four names and it takes hold as hard as it did on the kerb: his body, their children. The woman is listening for a step and it gave her none. Nobody at the table hears a thing. (invented)
+
+### Ryu: 18, success
+
+> I knock a second time, hard enough to carry over the television, and shift my case to my left hand.
+>
+> A Kain stood at that microphone at noon. I knew what she meant to do at 11:40, and I don't know what she did. I haven't read her numbers today. She hasn't answered me since.
+>
+> Carter has two messages from me and has sent nothing back. So Ahdia hears about the second one from me, at this door, before she hears it from anyone else.
+>
+> I keep my voice at the level I use for readouts, only louder, for the door.
+>
+> "Ahdia. It's Ryu. I'm late. At midday I told Ruth to examine you herself and not to trust my file. I didn't tell her where you go. Open the door and let me take a reading."
+>
+> I stand where the peephole can see me and wait.
+
+**DM ruling.** She opens the door. He takes the reading, the worst he has ever taken, and seats the line, and she tells him what happened to the one from the office. He is the only other person alive who knows a Kain can be taken and what is left when one is. On his way out he meets Carter on the landing and shows her the number. He does not show her anything else. (invented)
+
+### Bourn: 15, success
+
+> I take a blank receipt form and write the time at the top, 8:03, and my name.
+>
+> I asked for that film on my private line, for my hearing. It came through the front desk while I sat in a meeting, and it went downstairs as anomaly material always does. I have written to Dr. Jericho before, and every page is still lying on his desk. This one I will not send.
+>
+> I fill in the form by hand: one copy of film, Civic Center, delivered by Mr. Bukowski this morning, released to the Director for presentation to the oversight board. I leave the line for his signature empty.
+>
+> I carry it down to the science office myself. At his door I hold out the form and my pen.
+>
+> "Sign for its release, Doctor, with the time. Or write on that line why you will not."
+
+**DM ruling.** He does not release it. He takes her pen and writes on the line, in a clear hand, that the material is under review by the science office as anomaly evidence, and signs it, with the time. It is the first thing he has put his name to in five weeks. She has his refusal in writing. She does not have the film. (invented)
+
+**Where this round ends.** Midnight. Ahdia is asleep on a line. Ruth has gone home without knocking. Leta knows everything. Victor is awake with four names. The city wants to know who died on the stage.
+
+## Round 16: five in the afternoon, the eve of the vote
+Three days after round 15. The squad's standing on the board is 50.
+
+### Ruth: 17, success
+
+> Tess reads Leta's message out, and I count them while she does. Five, with me. All upright, all fed. I have run out of people in this room to look at.
+>
+> Ryu's text is still on my phone. I read it again anyway. Last time I stood at her door, looked at his reading, listened to her sleep, and called that enough. It was his screen. He told me himself not to trust it.
+>
+> I take the med bag off its hook, check the strap by feel, and put it over my shoulder. My keys are in my other hand.
+>
+> "Go and sit down with Leta's people, all four of you. I'm going to Ahdia's first, and this time I'm waking her. I want my own hands on her before tomorrow. Tess, will you tell Leta I'm coming late?"
+
+**DM ruling.** Nobody argues. Ben says, "Go," the same as last time, and this time she means to use it. She is on the pavement with the bag on her shoulder and the keys in her hand when her phone and every phone on the street go off together. Kain has called a march to Leta's block, tonight, now. She stands with the car door open for the length of one breath. Then she says it aloud, to nobody, so that it is said: tomorrow, after the polls, alone, and she wakes her. She turns the car toward the block. (invented)
+
+### Ahdia: 20, success
+
+> **VISIBLE**
+>
+> From the hall it is the usual: blue light under my door, a game show turned up loud, people clapping for somebody's vowels. I open the door on the chain and put last night's container on the mat, half eaten, fork in it, lid on crooked. Hood up, shoulder on the frame. On the back of the receipt I write, "Election eve. I'm not watching, I promise. Going under early, so don't knock tonight. Tell everybody to move tight tomorrow," and leave it face up where Ruth will step on it. The lock turns.
+>
+> **SEALED**
+>
+> Kain is at the podium, four points up, and my drone has three days of doors with nothing behind them. I leave the question mark where it is. I can't spend what's left on something that melts. I put my thumb on the fifth name on Tuesday's list, one of the ones overseas. "FAERIS. The jump you're holding. His room, while he's alone. Now, before Ryu gets here with the case and counts my boots." A stranger I can still take out of a room. I don't ask for the number. I stand up off the couch.
+
+**DM ruling.** The note is found where she left it, and it reads as she meant it to. Behind the door the jump goes clean. The man is alone, as FAERIS said he would be, and she has him out of his room and onto the sand before his guard has turned the handle. Five. She comes back to the penthouse floor on her hands and knees with the game show still clapping. The television over it has changed. Kain is walking, and there are two thousand people behind him, and she knows the street. "FAERIS. Hold me another one. That block." She gets her back against the couch to wait for her legs. (invented)
+
+### Ben: 18, success
+
+> Inventory. Five in the afternoon. One night before the vote. A copy on Jericho's desk that he won't release. A copy I held outside a door for six hours. A board that heard Bourn without it. Four points.
+>
+> I don't sit. I take the original out of my pocket and set it on Ruth's table, where all four of them can see it.
+>
+> I clear my throat. "Here's what we know for certain. I've carried this to that building twice and it has reached nobody. Outside this room, only Kain has seen it. Tess, tell Leta we're coming. I'd like to put this in front of her tonight, on her block, in person, and let her watch it through. Does anyone here object before I pick it up again?"
+>
+> I keep my hand off it and wait.
+
+**DM ruling.** Nobody objects. Tess sends the message and Leta's answer comes back in under a minute: "Bring it. I'll watch it on the kerb." He picks it up and it goes in his breast pocket, not his coat. (invented)
+
+### Tess: 16, success
+
+> Leta's message is short. Rows on the block again, same as every night for a month, and the five of us are welcome.
+>
+> There's the other thing she asked, the one I haven't said to this room yet. I turn it over once. Everything I'm good at is in the first half of it.
+>
+> I put the phone on Ruth's table, face up, and get my jacket off the chair.
+>
+> "Leta's people are sitting down on her block tonight. We're invited. All five." I wait a second. "She asked one thing of us, if it comes tonight. Don't fight for them. Be seen with them." I zip the jacket. "So I'm going on foot, no finger, my own face, and I'm sitting down in a row. Yeah, no, I know what that asks of each of you." I look at Ruth first. "Who's walking with me?"
+
+**DM ruling.** All of them. Ruth says she will come late and then is not late at all. Tess walks out of that flat with her own face and three people behind her who have never once been seen beside her in daylight. (invented)
+
+### Victor: 4, failure
+
+> Leta's message is still lit on Tess's screen. I take the paper out of my shirt pocket, slow, the shoulder complaining, and unfold it flat on Ruth's table. Four names in my own hand. Two of them I have knocked on.
+>
+> "Here's the thing about those two doors. It was loud in me at both of them, and I knocked anyway." I let that sit. "Two are left, and the vote is tomorrow. I'd like to sit down in Leta's rows tonight. And I owe these two a knock first. Both."
+>
+> I fold the paper back along its creases and pick up my jacket.
+>
+> "Leah. I'm going to the third one now, while it's still a decent hour to knock on anybody's door. Will you walk with me, and then on to the block after?"
+>
+> I stand by the door, and I wait.
+
+**DM ruling.** The third door is opened by a man who knows him before he speaks. "You were at the east exit. You're the one who held it." He says his wife is home from the ward and asleep, and that she does not need to see that face tonight, and he closes the door, not hard. Victor stands on the step with the paper. There is no time for the fourth. He and Leah walk on to the block. (invented)
+
+### Leah: 9, success at a cost
+
+> Tess has read Leta's message out, and nobody has answered it yet. I'm not at my spot by the door. I'm on the arm of the sofa, next to Victor.
+>
+> Three days I have listened for it. Nothing. No hand on anything. Only me, and I was afraid for most of my life without anyone's help.
+>
+> I hesitate. "Before we answer Leta. I told you all there was a dial, and I asked you to believe me. I haven't felt it since. Not once in three days. I may have been wrong, and I'd sooner you heard that from me tonight than worked it out tomorrow." My mouth is dry. "Tess, I'd like to go. I'll sit down in the rows with them, under my own name."
+>
+> I get up and take my coat off the hook.
+
+**DM ruling.** They hear her, and Tess says only, "Noted. Get your coat." The cost is Ben, who has spent three days listening for a hand because she told him how, and who now looks at her as though she has taken a handrail off a stair. She goes with Victor first. (invented)
+
+### Leta: 7, success at a cost
+
+> I breathe in, four counts, and let it out. Three days of nothing from a man like that is a held breath, and I know what my stomach is telling me about it.
+>
+> I leave the folding chairs stacked against the wall and go to Korede. I take the vest by the shoulders and straighten it on him, the way I'd fix a collar.
+>
+> "Listen to me before they come," I tell him. "Tonight you stay where I can see you. Front row, left side, by the street door. If anything starts, anything at all, you don't run toward it and you don't film it. You sit down, you breathe in fours, and you get the row beside you sitting. That's the whole job. Say it back to me."
+>
+> I keep my hands on his shoulders.
+
+**DM ruling.** He says it back, word for word, as far as "you don't run toward it." He leaves off the part about filming, and she hears him leave it off, and she sees the shape of the second phone in his left pocket. She has a hundred people to seat. She straightens the vest once more and lets it go. (invented)
+
+### Korede: 1, failure
+
+> Water. Tape. The card with the legal number. I press each pocket flat and stop at the left one.
+>
+> Every time he has stopped in the middle of a word, everybody filmed his face. So did I. I know that face a frame at a time, and what did it give me? The cuff was never in his face. It was a hand coming out of a car while a thousand phones pointed two feet too high. What were his wrists doing the first time?
+>
+> I take the cheap phone out. I have never filmed with it. I open the camera, turn my left arm over on the table and hold the lens low, where a sleeve ends. I press record on my own wrist and count ten seconds, to see what this phone keeps at that distance.
+
+**DM ruling.** Ten seconds of his own wrist, and what the cheap phone keeps at that distance is a brown blur and the sound of his sleeve. It cannot focus that close. He watches it twice. He does not know yet how far back he would have to stand, and Leta is calling the rows. (invented)
+
+### Bellatrix: 10, success at a cost
+
+> Three days, and I have not looked at the page again. I log that. A ragged door, cut by something alive and very tired, facing water. I log that I have not written beside it whose hand is that tired.
+>
+> One day. He answers when I speak, so the fault lies in the hours when I do not. Four points, a city asking him for a name that does not exist, and an idea for tonight that nobody gave him.
+>
+> So I do not wait for tonight. I go down the string now and close my hand on the place the idea sits, behind the words, behind the breath. I shorten nothing. I hold it there, unspent, until I have heard it.
+>
+> Down the string, where only he hears it: "You have something planned for tonight, Harding. Tell me all of it, now, before you tell your driver."
+
+**DM ruling.** She holds it and she hears all of it: the hall cancelled, the street, the rows, the question. The cost is what holding does to him. For a full minute he stands at the window with his mouth a little open in front of his own staff, and when she lets go the idea comes out larger than it went in. She has given him no advice. She has made it worse by listening. (invented)
+
+### Kain: 11, success at a cost
+
+> I turn from the window and leave the hall script on the sill where they put it. A hall is a room where a man four points up waits to be three. I don't wait. The private phone stays in my jacket. She said ring, and I have one night, and I'm not spending it asking leave.
+>
+> Those people sit down in rows in her street every evening. Nobody sits in rows unless they expect someone to stand up in front of them.
+>
+> I look at my man with the two phones.
+>
+> "Cancel the hall. Tonight I walk into that street, one man behind me, no podium, no rope. Get the cameras there ahead of me and tell them nothing. I'm going to stand in front of those rows and ask them who they're waiting for."
+
+**DM ruling.** The hall is cancelled and the cameras are sent. But a man with two phones cannot tell cameras nothing, and by six every station has it that Harding Kain is going to the Owolowo block. His supporters start arriving at the hall and are told he has gone. He looks at the crowd on the screen, his crowd, with nowhere to be. "Then they come with me. All of them. We'll ask the Owolowo family some questions the press won't." Two thousand people fall in behind him on foot. (invented)
+
+### Eidolon: 1, failure
+
+> He knocked twice with all three of mine loud in him. I keep that. Turned up, he walks. A door gives his fear somewhere to go.
+>
+> The woman has begun to wonder whether she was wrong. That is hers, and it has an edge. I do not touch it. She would know the hand. I leave her exactly where she sits.
+>
+> Two names are left on the paper. I do not go to those doors. I have been at doors with him.
+>
+> I stay close to the steady man and I wait for the hour that has no door in it. No name to walk toward, no chair to set out, nothing to knock on. When he sits down with his hands empty and nothing left to do before morning, I take all three at once, the gate, the door with her behind it, the bodies against his, and I turn them up as far as they go.
+
+**DM ruling.** There is no such hour. He goes from a shut door straight to a street, and when he sits down he is in a row with a stranger's shoulder on one side and the woman's on the other, and a hundred people are breathing in fours, and that is a thing to do. It turns all three up as far as they go and they find nothing empty to fill. The woman beside him sits up straight. She has felt a hand go past her to somebody else. (invented)
+
+### Ryu: 2, failure
+
+> I take the blank sheet to the table and use a pen. Nothing typed.
+>
+> A sworn statement is a record I can't seal or route to my own queue. I have made enough of the other kind.
+>
+> I write it in the language the board expects from me.
+>
+> "I am the treating physician of record for Ms. Bacchus. The medical file I signed is not accurate. Her ability was never dormant, and her readings were never within parameters. The entries are mine, made on my own judgment. I ask that she be examined by a physician other than myself."
+>
+> I stop there. I don't write where she goes. That isn't mine alone to say.
+>
+> I sign it, date it, and fold it into my coat. I mean to put it in her hand at seven, before the board has it.
+
+**DM ruling.** He reads it over on her landing at seven and sees what he has written. A physician other than himself, sent by the board, would walk into that room and find the screen. The container is on the mat with a receipt that says not to knock. He knocks anyway, the way they agreed, and nobody comes, and he knows what that means better than anyone alive. He tears the sheet in four and puts the pieces in his coat. He will have to write it again tonight, and say less. (invented)
+
+### Bourn: 11, success at a cost
+
+> I take a blank deployment order and write the time at the top, 5:02, and my name.
+>
+> The board has my record and Dr. Jericho's refusal, and it has not ruled. Twice in public is what I could lay before it. A third time, written by my own instruments, is harder to send downstairs for review. And two people in this building can tell a node not to write. I am one of them.
+>
+> I write the order by hand: the Director's instruments at Mr. Kain's event this evening, set and switched on by the Director, recording to the sealed record and to no node of this agency's.
+>
+> I sign it and take my coat. To the duty officer: "You carry the case again. Each instrument, its position, the minute it goes on, on paper, signed under me. And tonight you write down every minute I am out of your sight."
+
+**DM ruling.** The order stands and the instruments go up at six, each with its minute on paper. They go up in a hall he has just cancelled. She learns it from the duty officer's phone, takes the one instrument that can be carried in a hand, and goes after the march on foot. The streets are full. Somewhere between the hall and the block the duty officer loses sight of her, and he does as he was told and writes the minute down. (invented)
+
+**Where this round ends.** A little before nine. The march is four minutes from the first row. All five of the squad are on the block with their own faces. Ryu is at his table with a new blank sheet. Ahdia is on her floor with her boots on and a jump held. Stretch 8 ends where instance 9 begins.

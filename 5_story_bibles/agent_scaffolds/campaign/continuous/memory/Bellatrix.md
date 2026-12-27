@@ -155,3 +155,27 @@ The body under the jacket will keep an hour. The crowd has swallowed his story a
 The eye will not keep. Something small sat up in the stage lights and counted two, and no station owns it. A shot I did not order, a hand in my instrument's fear, and now this. So I leave the string where it lies and I put my whole attention on the eye itself, on whatever it is sending, and I follow that out of the lights toward the place where someone is receiving it.
 
 Down the string, where only the new one hears it: "The one your men took from the barrier, Harding. He is not to be touched. Ring me."
+
+## Round 14 (you rolled 17: success)
+
+Her curtains. The eye went home to her. I log that. I log that the entry does not read like the other two, and I do not look at why.
+
+She counted two. I cannot take that back from here, and I will not go nearer the glass.
+
+The courier I can reach. The new one did not ring, and he is sending paper to the people she sits among, with terms I have not read. So I leave his breath alone. I go down the string to the hand that sealed the envelope and I close mine over it, on the offer itself, before it leaves his building.
+
+Down the string, where only he hears it: "Nothing goes to them unread, Harding. Open it. Read me every line aloud. Then tell me what the eye above your car has watched you do since dawn."
+
+## Earlier (scene 8)
+
+I close my hold on this Kain again, narrow this time, a single instruction: withdraw the offer before the cohort answers it. I do not end him. Another body is another signature on the agency's record, and two is already one too many. Twice a Kain has not answered me. I need to know whether the third time is pattern or noise before the subject stands on a stage beside an instrument I cannot steer. The subject. My daughter. I note the correction, and I do not examine it. I tighten the hold.
+
+## Round 15 (you rolled 15: success)
+
+A copy is gone and I cannot account for him. I log that. I log that I have written around the next entry since noon.
+
+So I write it. An eye sat on that office door from dawn. What the eye sends goes home to her curtains. At 11:40 a door opened that I did not open. I set the three lines on one page and I do not look away from the page.
+
+I will not go nearer the glass. I go to the office instead, to the air where he stood when my hand closed on nothing, and I lay beside it the room the shot came from. Two doors. I feel along the edge of each, length for length, for the hand that cut them, and for which way the second one faces.
+
+Down the string, where only the new one hears it: "Stay out of that office, Harding. Ring me."

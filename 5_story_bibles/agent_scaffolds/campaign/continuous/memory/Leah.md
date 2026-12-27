@@ -147,3 +147,23 @@ The ambulance lights keep crossing the east doors. I counted every one of them b
 I go to him first and stand where he can see me. I hesitate. "What I said at the door is still true. It was turned up in you, and in me, and in everyone who came through here. I'm not asking you to believe it tonight. Ruth needs hands, and there are children on this pavement who need someone to sit with them. Come with me."
 
 Then I cross to Ruth, kneel on the side away from the door, and hold my hands out, open, for whatever she puts in them.
+
+## Round 14 (you rolled 15: success)
+
+Ben is in the doorway, which is my spot, so for once I'm not in it. I pour the coffee I made an hour ago and put the mug in his hands before he has to ask for anything.
+
+Then I stand where Ruth can see me. I hesitate. "Ruth, I was close enough last night to hear what Bourn told you on the pavement. I haven't repeated it. It's yours to say or not." My mouth is dry. "This part is mine, and I've only told Victor. At the east doors the fear didn't feel like my own. It felt like a hand on a dial, turning up what was already there. In me, in him, in everyone who came through. I think the room should have that before noon."
+
+I stay standing, away from the wall.
+
+## Earlier (scene 8)
+
+I ask Ruth to open comms to everyone, and I say the thing I have only said in pieces. "Something turns up fear that is already there. It did it to me when my face was on every screen. It did it to Victor at his academy door. Last night it did it to ten thousand people." Then I ask for the job: let me answer Kain's offer on air before noon, in my own name. They believe me, and I have told him no once. I will not stand on his stage and be useful to him again.
+
+## Round 15 (you rolled 13: success at a cost)
+
+Ruth's table is laid and my spot by the door is empty. I leave it empty. I carry two plates over and sit down next to Ben, on the side away from the door, and put one in front of him.
+
+I hesitate. "Ben, I don't want to speak over you. At noon I said no on air to an offer he then said was never made, so tonight I'm the woman who invented it. And you're the man who films grieving families. He did both inside the same hour." My mouth is dry. "I know the first night of having your name on a screen. The dial was on me this morning while I told you all about it. If it starts using your voice tonight, say so out loud. I'll be sitting here."
+
+I pick up my fork and keep my back to the door.

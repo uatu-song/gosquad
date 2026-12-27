@@ -157,3 +157,29 @@ I pull a chair around to Korede's side so we are both facing the same screen. I 
 I keep my hands in my lap and my eyes on the hand he's pointing at.
 
 "And it stays in this room tonight. Go on. Show me."
+
+## Round 14 (you rolled 3: failure)
+
+I breathe in, four counts, and let it out. My phone is on the counter with eleven points and my name on it, and I leave it there. The card is nearer than the tea.
+
+I don't turn it over yet. I say it toward the hallway first, loud enough to carry to Korede's door.
+
+"Korede. I've got your card. I'm reading it before I read one more thing they've said about us. Before the chat, before the ten o'clock. Whatever is on it, I answer you out loud, at this table. I'm not shutting the lid on it this time."
+
+I move the cup to one side, put two fingers on the edge of the card, and turn it face up where anyone coming down the hall can watch me read.
+
+## Earlier (scene 8)
+
+I breathe once, low, and open the organizers' thread. I write: "Ten o'clock, my front room. Come in pairs, come past the posted men with your faces up. We were silent last night because forty people got crushed at that exit and I won't spend ours the same way. Today we speak." Then I put the kettle on and tell Korede the frame stays in my hands until Tess answers me, and that he sits beside me at ten. Fear is the weapon. I won't let them load it with my brother's name.
+
+## Round 15 (you rolled 18: success)
+
+I breathe in, four counts, and let it out. Then I go down the hall and knock twice on Korede's door. I don't try the handle.
+
+"Tess is here. She's answering everything tonight, and some of it is about you. Come sit with us when you're ready."
+
+I open the street door before she can get her key in. I look at her a moment, all of her, and I put my hand on her arm, because she came home and I have been afraid she wouldn't.
+
+"Come in. Kettle's on," I tell her. "I'm not angry tonight. I'm tired of guessing. Start with the first one. The night of the vigil, when my texts sat for a day. Where were you? I'm listening first. Then the people who stood up with you."
+
+I pull her chair out and sit down across from it.

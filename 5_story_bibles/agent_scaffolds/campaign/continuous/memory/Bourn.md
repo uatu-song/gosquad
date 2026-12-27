@@ -165,3 +165,27 @@ I will not leave it off. Three weeks ago I learned what a gap looks like, and I 
 I write, by hand: "FAERIS unit, stage lighting, present for the whole of the event. Assignment: Ms. Bacchus, on medical leave by my order. Entered by the Director. Held under seal pending my interview of the asset. No office acts on this entry without my signature."
 
 I hold the pen out to the duty officer. "Sign under me, with the time. Then you drive me to Ms. Carter."
+
+## Round 14 (you rolled 18: success)
+
+I write the time on a blank memorandum sheet, 6:02, and my name. Then I lift the private line and dial Carter myself.
+
+Two weeks my question has lain on Dr. Jericho's desk. There is a board above him and above me, and I will not go to it with half a case. I have two signatures in my own hand, witnessed. I understand her people have film. And I have one line under seal that I have put to nobody, because the first person I mean to ask is her.
+
+"Ms. Carter. Bring me last night's film, yourself, this morning. I intend to lay it beside my record before the oversight board. And when you come, I will ask you about a FAERIS unit in the stage lighting, assigned to Ms. Bacchus. I want your answer before any other office knows there is a question."
+
+## Earlier (scene 8)
+
+I do not hand Dr. Jericho the record, and I do not refuse him. I take a fresh incident form and enter the third item myself, in ink: a FAERIS unit over that stage, assigned to Ms. Bacchus, on medical leave. Then I enter his visit: eight o'clock, his request to review anomaly data before it leaves the building, his words as near as I can set them down. I sign and time it. Thirty years taught me that what is written first is what a board believes. If my record is to be reviewed, the review itself goes on the record.
+
+## Round 15 (you rolled 15: success)
+
+I take a blank receipt form and write the time at the top, 8:03, and my name.
+
+I asked for that film on my private line, for my hearing. It came through the front desk while I sat in a meeting, and it went downstairs as anomaly material always does. I have written to Dr. Jericho before, and every page is still lying on his desk. This one I will not send.
+
+I fill in the form by hand: one copy of film, Civic Center, delivered by Mr. Bukowski this morning, released to the Director for presentation to the oversight board. I leave the line for his signature empty.
+
+I carry it down to the science office myself. At his door I hold out the form and my pen.
+
+"Sign for its release, Doctor, with the time. Or write on that line why you will not."

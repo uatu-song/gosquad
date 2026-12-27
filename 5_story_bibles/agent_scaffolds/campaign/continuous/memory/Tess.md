@@ -197,3 +197,31 @@ I thumb the comm.
 "Ruth. Don't stop working, just listen. I'm across the street, above the stage line, and I'm staying on his detail." I wait a second. "First one of them who leaves, I go where he goes. Ben got us the film. I'm getting Ben."
 
 I pick the strip of dark behind the black car, keep my eyes on it, and raise my middle finger.
+
+## Round 14 (you rolled 11: success at a cost)
+
+Ben comes through the door on his own feet. I look him over the way I'd look over a scene. Nobody laid a hand on him. They kept the phone.
+
+I stood outside that building all night with two men on the door and never found the room. He was in it. That goes on the list.
+
+I don't say any of that. I put my phone on Ruth's table, face up, the cuff frame open on it. A hand at the black car, straightening a cuff, while the body is still on the stage.
+
+"Ben. Sit down before you fall down." I wait a second. "Kain watched your film and asked who it went to. So he knows it exists and he doesn't know where it is. This one came off the public broadcast. Korede found it." I turn the phone toward him. "Is that the cufflink that sat across the table from you?"
+
+## Earlier (scene 8)
+
+I put Korede's frame on the table in front of Ruth and keep two fingers on it. "Yeah, no. I know what Bourn's offering." I tell the squad I vote against handing her the only copies: she gets duplicates, we keep the originals, and the frame goes out under Korede's name before noon, if Leta says he wants that. I text Leta to ask. I stood a foot from that man. He stepped around me like furniture. My last proof died on a desk in two days, and I won't hand another institution the only thing we hold.
+
+## Round 15 (you rolled 20: success)
+
+Eight, by my phone. I told Leta eight, and I'm still standing in Ruth's kitchen with a plate I haven't touched.
+
+The frame is on every screen in the city. Thirty people carried it out of her front room, and Kain answered by naming Ben. He'll name somebody else tomorrow. It will keep.
+
+Bourn has a hearing and no film. That won't keep, but I can't fix it from this kitchen tonight.
+
+I put the plate down, full, and get my jacket.
+
+"I said eight to Leta, and I said tonight I answer everything she's asked. So I'm late already." I wait a second. "Some of what she's asked has your names in it. Yeah, no, I know. Mine I'll give her. Yours I won't, unless you tell me now, each of you, that I can."
+
+I look at Ruth first.

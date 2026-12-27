@@ -171,3 +171,29 @@ I don't take my eyes off the small screen. "FAERIS. Stay on the car. High, behin
 **SEALED**
 
 With the blanket up over my hands I open Tuesday's list on my phone. I type a new name at the bottom, under the ones that are overseas. Kain. No title. I don't tell Ryu it's there; he'd count what it costs before I've finished the thought. I can't take a man off a stage with two of him walking around, so I decide the order. First I learn where that car sleeps. Then I pick which one, and I go alone.
+
+## Round 14 (you rolled 13: success at a cost)
+
+**VISIBLE**
+
+I put yesterday's container out before Ruth gets here, empty this time, fork rinsed, lid on. The television goes up loud, a morning rerun, laugh track carrying through the wall. On the back of the receipt I write, "Slept some. Ryu has the dose news, ask him, he'll tell you straight. I'm going back under until two, so don't knock at lunch. Leave it on the mat. It's a Columbo day," and slide it under the door, face up, where she'll step on it.
+
+**SEALED**
+
+I set the alarm for 11:25 and put my shoes beside the bed, laces open. The one in the office, then. Twenty minutes, alone, the door I watched him use. "FAERIS, keep the drone on that door. Second one over the podium, up in the lights. If he goes missing at 11:35, I want to see who walks out at noon." Lowest number Ryu has ever read me, and I don't text him. He'd count it. I leave the television loud and the list open, thumb on the bottom name.
+
+## Earlier (scene 8)
+
+VISIBLE: Curtains shut. The TV runs low behind my door, channels flipping, never settling on one. I don't answer anything and I don't call anyone. Once, mid-morning, I open the door a hand's width and look down the hall: yesterday's hoodie, thinner than last month, a face like a rerun nobody asked for. Then the lock turns again, and the TV goes on talking.
+
+SEALED: I ask FAERIS to find the Kain who stepped out of that car and put me in a room with him before he reaches another microphone. Then I do to him what I've practised on all the others: take him out and put him where he can't leave. Three weeks of strangers, and the one who matters is in my own city. I need to know how many of him there are.
+
+## Round 15 (you rolled 12: success at a cost)
+
+**VISIBLE**
+
+I don't get up fast. One hand on the couch arm, then the rest of me, and I turn the television up on the way past, a game show, people clapping for a refrigerator. I open the door as far as the chain goes and keep my shoulder on the frame so it does the standing. Yesterday's hoodie, hood up. "You're late or you're early," I say through the gap. "Either way I'm fine. It was a Columbo day. I fell asleep before he got to one more thing."
+
+**SEALED**
+
+Before I stand, I push the small screen face down under the couch, island and all. "FAERIS. Off the sand. Put that drone on the one from noon, high, and count for me. Every door he uses, every car." Then the list. I don't delete the bottom name. I type a question mark after it. I can't spend that again on something that melts. If it's Ryu at the door, he gets the true thing, door shut: it came apart in my hands. If it's Ruth, she gets the hoodie.

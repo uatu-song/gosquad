@@ -167,3 +167,29 @@ It isn't my recording this time. Every station ran it. Anyone could find it toni
 I slide the laptop across to her side of the table and take both hands off it, flat on the wood where she can see them.
 
 "I haven't sent it anywhere. Two frames, the stations' footage. Look at the cufflink on the podium, then the one at the car. Tell me if I'm seeing it. Then you say what happens to it, out loud."
+
+## Round 14 (you rolled 5: failure)
+
+The card is face down by her tea. Which station's wide shot, the time on the clock, where in the frame to look, the podium shot to put beside it. My name isn't on it anywhere. Is that what kept me up?
+
+The last time my name was on something, they passed my school photo around and walked into her vigil holding it.
+
+I turn the card over with one finger and push it across the table until it touches her saucer. Then I take my hand back.
+
+"It's directions. No recording of mine, no name. Anyone can follow it on footage they already have. Thirty people are coming at ten. If each of them finds it for themselves, it isn't the boy saying so. Read it. Then say if it goes out like that, out loud."
+
+## Earlier (scene 8)
+
+I pull the station's public stream up on my laptop again and write down everything a stranger would need to find the frame without me: which station, the timestamp, the frame count from the moment the body drops, the corner of the picture where the hand comes out of the car. I put it on one index card and carry it to Leta. I'm not posting. Last time I picked alone and our building paid. But wait can't mean lose it. Why does nobody else see this? If she says go, it's ready.
+
+## Round 15 (you rolled 15: success)
+
+The stranger says "I noticed" four times. I count. Two hundred thousand people are reading how somebody else found the cuff. I wanted no name on it. So why does my thumb keep going to the reply box?
+
+I lock the phone and put it in my pocket.
+
+The street door. Tess on the stairs, then Leta's voice, low. He didn't say her name today. He said another one, and I have never heard it before. Does that mean he's finished with her, or that he's saving her?
+
+I go down the hall and stop in the front room doorway with my hands empty.
+
+"Tess. It went out and nobody's looking at this building. I'm not going to say it was me." I look at Leta, then back at her. "Who is Ben Bukowski? Why did he pick him today and not her?"

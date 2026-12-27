@@ -157,3 +157,27 @@ There is one door I do know about. When I called Ryu back he was standing outsid
 I can't leave these people. I key the channel with my wrist, gloves still on.
 
 "Tess. Ryu Matsuda is at Ahdia's door with a case in his hand. I can't go. Get where you can see that door, and don't knock. Tell me whether she opens it, and what he takes out."
+
+## Round 14 (you rolled 19: success)
+
+Ben comes through my door on his own feet, and I look him over before I let myself breathe. No limp. Both hands open. He's guarding the ribs no worse than yesterday. Five. I have five in this room.
+
+So that leaves the one I haven't counted. A swab, a line and tape. That's a draw or a drip, and nobody puts either in my patient without my name on the order. I signed the paper that keeps us all off that door. I never signed one that keeps her medic out.
+
+I lift the med bag off its hook and put the strap over my shoulder. My keys are already in my other hand.
+
+"Ben, sit down and eat something. I'm going to Ahdia's, and this time I'm knocking. Tess, before I go: was that line going in, or was he taking something out?"
+
+## Earlier (scene 8)
+
+I take Ben's footage out of my jacket and set it on the table in front of the four of them, next to the courier's letter and my own phone, open to Bourn's number. Then I tell them all of it: both offers came to me, I've held them since dawn, and I haven't slept. Forty people got hurt at a door we were holding on a night I ran alone. I'm not deciding this one alone too. So I ask each of them, by name: what do you need before noon?
+
+## Round 15 (you rolled 20: success)
+
+Five plates out and I have served four. Mine is still stacked under the ladle. I count them eating before I let myself think about the one who isn't here.
+
+This morning I had her pulse through a door. Slow and thin, and I wrote it down like that was an examination. Then I sat on a text all afternoon while I asked each of them to be straight with me.
+
+I sigh, take my phone out, open it to Ryu's message and set it on the table between the bread and Ben's elbow, where all four can read it.
+
+"That came at midday. I haven't shown anyone, and I should have. I signed the paper that keeps us off her door. I'm her medic, and I'm going over tonight with my bag to put my own hands on her. Tess, will you walk me there?"

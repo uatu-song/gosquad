@@ -179,3 +179,31 @@ I swab the site and stop there, with the line still capped in my other hand. I k
 "Ahdia. Carter knows I was at your door tonight with a case. She will ask me why, and she reads charts for a living. Before I seat this, tell me what I say to her about the larger doses."
 
 I hold her wrist and wait.
+
+## Round 14 (you rolled 14: success at a cost)
+
+I don't wait for Carter to ring. If she asks first, I am answering for a night at that door. If I write first, I am a clinician reporting to the person who signed the paper.
+
+A message is a record. This one I can stand behind, so I make it, on my own phone, and I read each sentence against what Ahdia gave me before I let it stay.
+
+"Ruth. It's Ryu. You know I was at her door last night with a case. Her numbers fell on leave instead of rising. Grief does not rest. I raised the dose on my own clinical judgment, and I seated the line before I left at one. Last night's reading was the lowest I have ever taken on her. Ask me anything about the chart."
+
+I leave out where she goes. I send it.
+
+## Earlier (scene 8)
+
+I do not prepare the larger dose. I set the vial back in its case, pick up my phone, and type to Ruth: "You were right. I wasn't only checking on her. Examine her yourself today. Weigh her. Draw your own bloods, not through me, and don't trust my file." My thumb stays over send for one breath, then I press it. I can't say the sentence. It isn't mine alone to say. But I wrote dormant, and I can count to four, and if I'm the only one reading her numbers, I'm the one who lets her vanish.
+
+## Round 15 (you rolled 18: success)
+
+I knock a second time, hard enough to carry over the television, and shift my case to my left hand.
+
+A Kain stood at that microphone at noon. I knew what she meant to do at 11:40, and I don't know what she did. I haven't read her numbers today. She hasn't answered me since.
+
+Carter has two messages from me and has sent nothing back. So Ahdia hears about the second one from me, at this door, before she hears it from anyone else.
+
+I keep my voice at the level I use for readouts, only louder, for the door.
+
+"Ahdia. It's Ryu. I'm late. At midday I told Ruth to examine you herself and not to trust my file. I didn't tell her where you go. Open the door and let me take a reading."
+
+I stand where the peephole can see me and wait.

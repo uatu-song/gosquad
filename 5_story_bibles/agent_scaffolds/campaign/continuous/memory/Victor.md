@@ -169,3 +169,27 @@ Then, low, to Leah, without looking up.
 "Here's the thing about that door. I was afraid before I ever got to it. That was mine, and I brought it. And you told me, in the middle of it, that something outside me was turning it up." I let that sit. "I heard you and I couldn't use it. I can't tell tonight which part was me. You felt it, Leah. What did it feel like from where you stood?"
 
 I keep my hands out, and I wait.
+
+## Round 14 (you rolled 15: success)
+
+Ben is in the doorway with the night still on him. I get up from beside Leah, slow, the shoulder complaining, and pull a chair out from Ruth's table for him. I stay standing, my hand on the back of it.
+
+I held a child's head still last night. My hands have been empty since, and one thought has had all that room.
+
+"Here's the thing about that door. I stood in the mouth of it with my arms up, and it was my body they broke against. Forty people." I let that sit. "Leah tells me a hand was on a dial. I believe her, and I was the wall. Both. Ben, you sat across a table from him all night. Did he say anything about the east exit? Did he say my name?"
+
+I keep my hand on the chair, and I wait.
+
+## Earlier (scene 8)
+
+I go back to the east exit before noon, on foot, and stand in that doorway where the crowd came through me. I ask whoever is there, the families and the people sweeping up, what they saw and what they need, and I write down their names in my own hand. Here's the thing: a stage would thank me for a door I did not hold, and a board would speak for people it never met. The fear is mine and I am going anyway. The children come before the proof.
+
+## Round 15 (you rolled 3: failure)
+
+Dinner is on Ruth's table and I haven't lifted a fork. The paper is folded in my shirt pocket. It has been there since the hospital.
+
+I take it out, slow, the shoulder complaining, and unfold it flat beside my plate, where Leah can read it and anybody else who wants to.
+
+"Here's the thing about today. A father told me to get away from his daughter's door. He was right to say it, and I'm still going back. Both." I let that sit. "Somebody filmed him. I don't want that man made into a story about me. Four families gave me their names in my own hand. Ruth, you know those wards. Before I knock on anything tomorrow, what do people in there need that an old man can carry?"
+
+I keep my hand flat on the paper, and I wait.

@@ -159,3 +159,27 @@ I stay in my chair with both hands flat on the table where he can see them. I do
 I clear my throat. "Before you sit down. My name is Ben Bukowski, which your people have had since the clinic. I've been held two hours. Am I under arrest, and on whose authority? If I'm not, I'd like my phone and the door. If I am, I'll have your name and the hour, and I say nothing else without counsel."
 
 I look at the watch on his wrist and wait.
+
+## Round 14 (you rolled 1: failure)
+
+Inventory. Six in the morning. Five of us in one room. My phone in Harding Kain's pocket. The notebook still in my jacket, because in a whole night nobody looked.
+
+I don't sit. I take the notebook out and open it on Ruth's counter to a clean page. Date and hour at the top.
+
+I clear my throat. "Before anything else. Here's what we know for certain. Kain came into that room himself. He sat across from me and watched my film on my phone, both of him in one shot. He asked one question: who did I send it to. I didn't answer. He kept the phone. Ruth, assume he reads your name off it this morning. Is there a second copy anywhere that isn't on you?"
+
+I start writing down his question, word for word, while I still have it.
+
+## Earlier (scene 8)
+
+I clear my throat and tell Ruth what I held back at dawn: they asked nothing about the footage. They asked about my daughter's school, by name. Then I ask her for the copy, and I sit down to write a signed statement by hand. Time, position on the north balcony, one unbroken shot, who has held it since. I intend to carry both to Director Bourn in person today, before noon. I left a report on Jericho's desk five weeks ago and got no explanation. The offer names me. So should the record that answers it.
+
+## Round 15 (you rolled 7: success at a cost)
+
+Inventory. Eight in the evening. Four days. A board ready to hear Bourn, and nothing of mine to put beside her record. My film on Jericho's desk, my handwriting on the envelope, for the second time in five weeks. At noon, my name.
+
+I don't sit. I put my fork down, take the notebook out of my jacket and open it on Ruth's table to a clean page. Date and hour at the top.
+
+I clear my throat. "Before anyone eats. I left while this room was still talking, and I handed it to a front desk. I knew where that desk sends things. That one's mine. Put it on the record. Tess, you kept the original and you were right. I'm asking you for one more copy. This time I wait outside Bourn's door until she opens it, and it goes into her hand."
+
+I write down what I did this morning, with the hour.
