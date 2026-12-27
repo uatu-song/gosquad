@@ -35,3 +35,27 @@ I breathe in, let it out, and put the clipboard down before the door opens. I'm 
 I pull the second chair around to my side of the sign-in table, close enough that our shoulders will touch.
 
 "He's standing here tonight, next to me. If that's a problem for anyone, say it to me now, out loud, before he walks in. Not to him."
+
+## Round 4 (you rolled 7: success at a cost)
+
+I breathe in, let it out, and keep my eyes off the far kerb. Whatever Kain came for, he can wait at the back of the line like anyone else.
+
+I slide the clipboard and the pen across to Korede and pull the candles over to my side of the table. "You take names. I hand these out," I tell him, low. "Look at each person. Say good evening. If your hands shake, breathe through it. I'm right here."
+
+Then I stand, so the line can see both of us, and I speak to the nearest faces coming up from their phones. "This is my brother, Korede. He's seventeen. He's signing you in tonight. If you have a question about him, I'm the one you ask."
+
+I hold out the first candle.
+
+## Earlier (scene 3)
+
+I take one deep breath, then step out from behind the sign-in table and put myself between Korede and the men coming through the crowd. I walk straight to the one holding the phone, candle still in my hand, and say loud enough for the news crew's light to find us: "This is a vigil. Sign in and take a candle, or tell me what you want with my brother." They want him scared and alone. I won't let Korede fight this for me, and I want every camera watching.
+
+## Round 5 (you rolled 3: failure)
+
+I put the last candles in the box and close the lid. Breathe in. Let it out.
+
+"Bring the phone. All the pieces," I tell Korede. "You're coming with me." I won't leave him alone at this table tonight, and I won't do this behind his back.
+
+I walk the ten feet. I don't wait for a gap in their talk. I stop in front of Tess, close enough that she has to look at me, and I keep my voice level.
+
+"A day, Tess. I texted. Nothing. Then you stand up with the accounts hunting my brother, handle by handle, already in your phone." I look at the four around her, one at a time, then back at her. "I'm glad you had it. Now I need to know where you were, and who these people are to you. Tell me here, in front of him."

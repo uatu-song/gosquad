@@ -41,3 +41,29 @@ I get up off the floor by Ahdia's chair, slow, and go stand beside Tess. Beside,
 I pick up my jacket.
 
 "The vigil's at eight. I'm going to the plaza now, early, as nobody but an old organizer who sets up chairs. If he comes, he won't be standing alone. Tess, what does he look like?"
+
+## Round 4 (you rolled 16: success)
+
+Kain's car at the far kerb, and half this crowd looking from their phones to a seventeen-year-old. My shoulder has been carrying chairs since six. It can carry one more.
+
+I pick up a folding chair and walk it to the sign-in table, slow, the way a man walks when he belongs to the setup. I put it down at the open end, the side facing the crowd, and I sit, so anybody coming for the boy comes past an old man with a pen first.
+
+I don't tell him what I am. I hold out my hand for a stack of sheets.
+
+"You're short on hands and I've got two, one of them good. Give me the line on this side." I let that sit. "Korede. I read what you wrote. I'll be right here."
+
+## Earlier (scene 3)
+
+I hand Leah my candle and walk for the sign-in table, slow, palms open, calling the names I learned on the corner last night. "Walk with me. Stand with Leta and her brother." I plant myself between Korede and that raised phone, bad shoulder turned away from the men coming. I don't call Ahdia; she's given enough this week. That boy told the truth under his own name, and he's seventeen. I can be afraid for him and still be standing here. Let them come through people who know my face.
+
+## Round 5 (you rolled 1: failure)
+
+The men are gone and the table is still standing. My shoulder is telling me about every chair. The phones have found somebody else now, and it's Leah.
+
+I walk to her, slow, and stand on the side the phones are on, good shoulder toward her, my back to the lenses. An old man who sets up chairs, blocking somebody's shot. Close enough that she can lean if she wants to. I don't make her.
+
+I keep my voice under the crowd, for her and for the comms.
+
+"Here's the thing about a camera. It only knows who was standing nearest." I let that sit. "You asked a man if he was all right, and he went down. Both of those happened. What did you see, Leah? Before anybody else tells you what it was."
+
+I wait.

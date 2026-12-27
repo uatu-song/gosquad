@@ -35,3 +35,23 @@ I leave my spot by the door and come around behind Tess's chair, close enough to
 I hesitate, then say it. "Tess, I don't want to speak over you, he's Leta's brother and this is yours. But my name is already out. I can go to the vigil tonight as Leah Turner, a witness from row ten, no mask. If he's there, I can stand next to him."
 
 I pick up my jacket and wait for her to look at me.
+
+## Round 4 (you rolled 18: success)
+
+I've been standing at the edge of the plaza counting ways out, which is what I do when I don't know where I belong. Then the car pulls up at the far kerb and my skin knows who it is before I've read anything. I can still feel where his hand sat on my back.
+
+Every exit I counted is behind me. The table is in front of me, short of hands, and people keep lifting their eyes from their phones to the boy.
+
+I walk to it and stop on the crowd side, between him and the kerb. I speak to the woman, because it's her table. "I'm Leah Turner. I was in row ten last night. Is it all right if I help? I can hand out candles, take names, whatever you're short on."
+
+I keep my back to the car.
+
+## Earlier (scene 3)
+
+I hand my candle to Victor and step toward Kain, into the edge of the news crew's light. His chest is moving wrong, shallow and fast, and nobody with a camera is looking at that. "Mr. Kain, are you all right? Do you need to sit down?" I say it loud enough for the microphone. He may know my face from the red dress. I told the truth once today and it held. I would sooner be seen asking than stand ten rows back again and watch.
+
+## Round 5 (you rolled 16: success)
+
+There are four phones pointed at me that I can count, and probably more that I can't. My feet already know the way to the side street. I keep them where they are, and I leave my face turned toward the lenses.
+
+I step in next to Ruth, close enough that I don't have to raise my voice. "Ruth, before you write anything to Bourn. I'm in every frame beside him tonight, under my own name, and he has seen this face before, in the red dress. If he puts those two together, I'm the first thing he connects to all of us." I hesitate, and my hands find each other. "I broke from you last night. I won't tonight. Tell me whether I'm on Kain or kept well away from him, and I'll do that."

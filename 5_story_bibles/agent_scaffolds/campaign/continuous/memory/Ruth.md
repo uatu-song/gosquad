@@ -39,3 +39,27 @@ I watched that man's face the whole time and saw gratitude. In the office I'd ha
 At the car I don't unlock it. I thumb my channel to mute, put my hand flat on the roof, and turn to him.
 
 "Ben. Before the others hear it. What did you see in there that I didn't?"
+
+## Round 4 (you rolled 19: success)
+
+Two hours of Bourn's pen and my answers, and I still couldn't tell you what I gave away. That will have to keep. Ben is holding his side the way he does when he thinks I'm watching the road.
+
+I am watching the road. I take the turn for the Civic Center instead of the one for home.
+
+Four of mine are in a crowd tonight with no suits, no contract and nobody counting them. Leah went without a place to stand. That one I can fix from a car.
+
+I thumb the channel open. "Leah, it's Ruth. Go to the sign-in table by the steps and ask the woman there for a job. Pens, clipboards, whatever she's short on. Stay at the boy's elbow and keep your hands busy. Ben and I are ten minutes out. Victor, where is Kain's car from where you're standing?"
+
+## Earlier (scene 3)
+
+I keep both hands on the wheel and put my voice in everyone's ear, level, the way I'd call a trauma bay. "Victor, give me a count and a distance on those men. Leah, get to the sign-in table and stand next to that boy. Nobody calls Ahdia unless I say so." Ben's breathing is shallow beside me, guarding those ribs. Six minutes. I can't put my hands on anyone from here, so I give them order instead. Korede is seventeen, and Ahdia has a needle in her arm. I won't spend her on a guess.
+
+## Round 5 (you rolled 13: success at a cost)
+
+My orders got here after everyone had already moved. Fine. They moved well. What I can still do is look at them.
+
+Ben is guarding his side. Victor's voice is worn down. Tess won't look at Leta. And Leah is standing very still in the middle of a ring of raised phones, the way people stand when they think moving will make it worse.
+
+I walk over and put myself between her and the nearest three, my back to them, the med bag on my shoulder so it reads as what it is. I take her wrist and count.
+
+"Look at me, not at them. You were the closest person to him when he went down, and I wasn't here. Before Bourn gets one word in writing, tell me what you saw. His color, his hands, how he was breathing. How are you really doing?"

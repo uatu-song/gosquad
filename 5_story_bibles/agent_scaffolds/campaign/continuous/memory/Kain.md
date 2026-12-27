@@ -27,3 +27,21 @@ I pick up the private line on the fourth ring, and I speak first. "You've seen t
 I take the call sitting down, so nobody hears me breathe between sentences. The private phone stays in my pocket. She wants a ring, and she can go on wanting it. The boy comes first, because the boy is on a screen and she is not.
 
 I keep the sentences short. "Nobody touches him. No lawyers, no takedown, nobody on my side says his name. A man who chases a kid looks like he has something in that second. So we put out the whole minute ourselves, every angle we own, before the vigil. Let them watch a man look at a room and decide. And find out who he is and who he talks to. Bring that to me, on paper, in the car."
+
+## Round 4 (you rolled 17: success)
+
+One sentence. Fine. I have won rooms with less, and a man who says little at a vigil looks like a man who means it. She thinks she has put me on a leash. What she has done is write my part for me, and I mean to play it where it pays.
+
+I fold the paper into my jacket and open the door myself, before the agent can. No wave, no entourage, one man two steps behind. I walk the forty yards to the sign-in table, straight at the boy and his sister, and I take the pen like anybody else in the line. I print my name on their sheet, slowly, so the cameras have time to find me. Then I look up at the two of them and spend the breath: "I grieve Geneva Windrow."
+
+## Earlier (scene 3)
+
+I don't answer her standing still. "Ready? Ma'am, I've been ready my whole life. Walk with me." I start toward the sign-in table, slow, so her light has to follow. I mean to put my hand on that boy's shoulder before those men reach him, with the lens on all of us. If they touch him tonight, the recording becomes the story and I become the reason. If I'm standing beside him, I'm the man who kept the peace. I keep my jaw set so nobody sees me hunting for air.
+
+## Round 5 (you rolled 12: success at a cost)
+
+I pull the mask down with my own hand and hold it off my face. The paramedic can wait. I look at my man and his phone.
+
+"Write. 'Harding Kain knelt tonight at Geneva Windrow's vigil. He was overcome, like a lot of folks in that crowd, and he isn't ashamed of it. He's being looked over as a precaution, and he'll be at work in the morning.' Nobody says collapse. Nobody says clinic. A man went down on one knee for a neighbor. And the picture they run is the one with that stranger's hand on my shoulder."
+
+I put the mask back before the next breath has to be hunted. Leah Turner, row ten. I know that back. She asked her question into a live microphone, and I mean to learn who put it in her hand.

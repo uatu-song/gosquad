@@ -37,3 +37,25 @@ The puppet has his candle. He did not ring. He is walking toward cameras on the 
 So I go with him. I do not pull the line this time; I take hold of the breath itself, at the root, and I meter it. One sentence's worth. I say down the string, where only he hears it: "You will say her name and that you grieve her. The breath for anything after that, I am keeping."
 
 Then I hold my hand there, closed, and wait for him to reach the microphone.
+
+## Round 4 (you rolled 19: success)
+
+Several hundred small flames, each one held up for a woman who was a garment. I count them. I log that I began counting before I decided to.
+
+He put out the minute. Every angle, without asking. So the crowd he is about to walk into has already watched my avatar fall and my daughter spend herself, and he chose that for them.
+
+The car door is opening. I do not loosen the hand. I draw a thin thread of attention out of it and lay it along the faces of her cohort in the candlelight, to mark which of them is watching him and not the stage. And down the string, where only he hears it: "The minute was not yours to give. Say her name. Say you grieve. Then stand there empty until I decide."
+
+## Earlier (scene 3)
+
+I open my hand. I give Harding back what I shortened this afternoon, measured: enough for one full breath and one steady answer, no more. The lesson was meant for him alone, and it has been received. A man who collapses under a news light at Geneva's vigil becomes a question, and questions about him lead toward what she was. That cannot be permitted. Several hundred of them are grieving a body I wore. I note that I am watching their faces longer than the data requires. The hunt waits one more hour.
+
+## Round 5 (you rolled 13: success at a cost)
+
+I was late. I log it once and do not log it again.
+
+The string is slack and I leave the breath alone. He has it; the mask is doing the rest. What I take up is the other thing. A fear in his chest that I did not put there, turned up far past its size. First a shot into my avatar. Now a hand inside my instrument while I was counting candles.
+
+So I go down the string into the ambulance and I do not touch his lungs. I close my attention around the fear itself, the way I would hold a specimen, and I feel along it for the place where it was turned, to learn what is doing the turning.
+
+Down the string, where only he hears it: "Lie still, Harding. Tell them nothing about your chest."

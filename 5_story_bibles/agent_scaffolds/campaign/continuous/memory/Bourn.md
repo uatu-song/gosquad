@@ -39,3 +39,27 @@ Carter is my contractor. She was in that hall under my signature, and this after
 I stop in front of her and hold out the form.
 
 "Ms. Carter. Mr. Bukowski. Before you leave this building, my office. Everything you gave Dr. Jericho today, you give me, in the same order, and I write it down with the time on it. Then you tell me what he showed you from his copy of that hour, and what he asked you for."
+
+## Round 4 (you rolled 7: success at a cost)
+
+I leave my sealed record where it is, unopened, and take the duty officer's flag in my hand instead. The comparison will keep. A session that is open now will not.
+
+It is on the science office's system. The same system that failed to write forty seconds around a killing. Under Dr. Matsuda's login, from outside my building, opened while I had Carter in my office for two hours.
+
+I write the time on the flag, 7:41, and my name under it, and hand it back.
+
+"Do not close that session, and do not notify the science office. Not Dr. Jericho, not Dr. Matsuda. Log the address, the minute it opened, and every file it touches from here on. On paper, to me, by hand. Nobody else sees it before I do."
+
+## Earlier (scene 3)
+
+I enter the time of the spike in my sealed record, then I call Ruth Carter on her direct line. I do not raise what she and Bukowski gave Dr. Jericho this afternoon. I tell her my instruments are spiking at the Windrow vigil, that Windrow is dead and Kain is standing there, and I ask her to put her people on Kain tonight and report to me alone, in writing. My working premise required two people. One remains. I need to know what I have been measuring before nine tomorrow, when Jericho sits down in my conference room.
+
+## Round 5 (you rolled 12: success at a cost)
+
+I write the time in the access log, 8:45, my name beneath it, and the reason: comparison with duty officer's sheet. Then I open my sealed record beside it.
+
+One node. One night. Somebody under Dr. Matsuda's login asked what that node was told to write last night, and my record is missing forty seconds of last night. I held that session open over my own signature. Before I sit across from Dr. Jericho at nine, I will know whether those are the same question.
+
+I put my finger on the 8:06 line and go down my record for the gap, looking for which node failed to write it.
+
+To the duty officer, without looking up: "Stay. You will witness what I find, and sign under me with the time."

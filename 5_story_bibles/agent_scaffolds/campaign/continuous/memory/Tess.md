@@ -41,3 +41,33 @@ I pull up the half I kept and start laying the accounts hitting him against it, 
 Then I thumb the comm, and I make myself say it to the room too.
 
 "Ruth. Everyone. The kid who posted the uncut broadcast is Korede Owolowo. He's my girlfriend's brother." I let that sit a second. "Her name's Leta. She's working the sign-in table at the vigil tonight, and she doesn't know what I am."
+
+## Round 4 (you rolled 9: success at a cost)
+
+I see her before she sees me. Leta, behind the table, clipboard in one hand, the other steadying a box of candles. Korede beside her with his shoulders up around his ears. Two of them where there should be six.
+
+I count the phones. Four people between me and the steps look down, look at him, look down again. Kain's car is at the far kerb. One way in from there, and it runs right past that table.
+
+I don't have a mask tonight. I have a face she knows and a day of silence on it.
+
+I walk straight up, come around to her side of the table, and put myself between Korede and the crowd.
+
+"I'm late. Yeah, no, I know." I pick up the second clipboard. "Give me the line. I'll explain the rest when there isn't one."
+
+## Earlier (scene 3)
+
+No finger. Not in front of Leta. I cut across the plaza on foot, fast, and plant myself between the sign-in table and the man holding up Korede's face. My phone is already open to the half of the file I kept. I hold it up beside his, screen to screen, and read him the accounts that sent him here, out loud, loud enough for the news crew twenty feet off. "Yeah, no, I know who pointed you." Leta gets her girlfriend tonight, not Gloom Girl. Korede gets a wall with a name.
+
+## Round 5 (you rolled 18: success)
+
+Ten feet. I've jumped rooftops farther apart than that without thinking.
+
+Leta is winding the cord of the table lamp around her hand, too neatly. She hasn't looked at me since I read the file out. Korede is turning his broken phone over and over.
+
+Ruth is talking about Bourn, about written reports. I hear it. It will keep.
+
+I thumb the comm off. Not down. Off.
+
+Then I walk the ten feet, on foot, and stop on the far side of the table where she can see my hands. I pick up the box of candles so she doesn't have to carry it.
+
+"That file is mine. I built it. I've been building things like it for a long time, and I didn't tell you." I wait. "Ask me. Whatever you ask tonight, I'll answer."

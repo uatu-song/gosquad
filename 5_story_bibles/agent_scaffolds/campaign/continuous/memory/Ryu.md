@@ -45,3 +45,31 @@ I keep my voice under the level of the talk through the wall.
 "Ahdia. I brought them. I sent Jericho's office the dormant file this afternoon, so my name is already on that. Before I sign in to anything from this room, tell me what you want me to open, and what you intend to do once it's open."
 
 I wait, hands on my knees.
+
+## Round 4 (you rolled 3: failure)
+
+I check the line in her arm first, the tape, the drip rate. Then I look at what she is looking at.
+
+The log stops on the second and starts on the second. An overloaded instrument leaves garbage, half-written lines, timestamps that stutter. This has clean edges on both sides. Something closed that record and then opened it again.
+
+Every second I stay signed in, the session beside my name gets longer, and it says her penthouse. I don't export anything. I don't scroll toward the blank. I sign out, wait for the screen to confirm it, and turn the tablet face down on the blanket.
+
+I keep my voice level.
+
+"Ahdia. Instruments don't fail that neatly. I've signed out. Before I sign in again from anywhere, tell me what you think happened in those forty seconds."
+
+## Earlier (scene 3)
+
+I log in on my own tablet, not hers, and set it flat on the table between us where she can see the cursor. One search. I type the first query she gave me and stop with my finger over the key. "Every one of these is visible on Dr. Jericho's side. He has your file and a log with you in the hall at 7:23." I turn the comms volume down one notch, not off. "Pick the one that matters most. I run it, then you sleep." I need her eyes on the screen, not the vigil.
+
+## Round 5 (you rolled 9: success at a cost)
+
+I look at her before I look at the screen. Color, breathing, the drip rate. Then the tablet.
+
+The session is still running under my name, from this address. The query is in their record and I can't take it back. Whoever entered that instruction holds system-level authority, and can see who went looking for it.
+
+I don't run anything else. I sign out again, and this time I hold the tablet up in front of me and keep my eyes on it for the confirmation instead of trusting it.
+
+I keep my voice at the level I use for readouts.
+
+"Ahdia. I'm closing it, and it stays closed tonight. When they ask, I ran that query on my own decision. You were on a drip and you didn't see the screen. I need to hear that you'll tell them the same."

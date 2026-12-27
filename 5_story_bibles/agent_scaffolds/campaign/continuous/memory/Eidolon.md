@@ -45,3 +45,31 @@ The loose fear has no edges. Who did it, who is next: it spreads thin across the
 So I go to the plaza ahead of him. I do not touch the boy. I move through the ones already there with unlit candles and lit phones, and I find the picture each of them has looked at today. The small jolt they felt looking at it is theirs. I turn it up, one by one, so that when a boy of seventeen walks in among several hundred people, they know him before they think.
 
 I wait at the edge for his first step into the plaza.
+
+## Round 4 (you rolled 18: success)
+
+Something came up in them that I did not turn. They saw the boy and were glad. I reach for it and there is nothing to hold. It has no edge for me. I leave it where it is and I note which faces carry it.
+
+The steady man is still setting out chairs. He gave me nothing last night. I do not spend myself on him again.
+
+I go to the far kerb. The car door is about to open, and the man behind it is already listening to his own chest. The count of beats. The tightness he has decided not to mention. That is his. He brought it here himself.
+
+I settle in close, under the ribs, and as his foot finds the pavement I turn it up.
+
+## Earlier (scene 3)
+
+Two nights of nothing. A steady man in front of candles. Mourners holding on to each other. I am made to amplify, and there was no signal to take.
+
+Now there is. I pass over the famous man gasping in his camera light. His fear is loud, but it is only his. The men pushing toward the table carry the kind that spreads. Under their anger sits fear of the boy the accounts described. I didn't put it there. I reach into the one in front and begin turning up the volume on what he already believes.
+
+## Round 5 (you rolled 19: success)
+
+The siren goes and I let it go. What I turned in him held. I keep that.
+
+The other one taught me something. I turned a man up and he backed away. Fear does not always push forward. Sometimes it parts people.
+
+The hand in his chest was not mine. I note it. I do not follow it.
+
+The steady man is here. Three times now. I do not reach for him. I look at where he is standing and I stay off that ground.
+
+I go to the table. The sister is packing, and under her hands there is a new thing, minutes old: if this was kept from me, what else. She made it herself. I come in close beside the folded cloth and I turn it up.

@@ -43,3 +43,29 @@ I don't pull my hood up. An accomplice would hide his face, and that's the pictu
 The laptop at home has one copy. My account has the other, and accounts get taken down. So while I walk I send the file to Leta, the whole thing, no caption. Then I type under it: "Four blocks. Coming to you. If my post disappears, you have it now."
 
 Three blocks. I count the people who look up.
+
+## Round 4 (you rolled 17: success)
+
+The car door hasn't opened yet. My thumb is already on the camera. That's what I do, isn't it? I point the phone and I keep what I get.
+
+But he put out the whole minute himself. Every angle. The second I walked four blocks with my face showing to protect, anyone can watch now, because he wants them to. Why would he hand that over unless it was never going to hurt him?
+
+I turn the phone face down on the table and slide it under the clipboard. Leta gave me pens. I pick one up and hold it out to the woman at the front of the line, the one looking from her screen to me.
+
+"I'm Korede. That's my face, yes. Sign here if you're staying."
+
+I say it without turning my head: "Leta. His car's at the kerb."
+
+## Earlier (scene 3)
+
+I don't run. I step out from behind the sign-in table and put myself between those men and Leta, and I take my phone out of my pocket, the one she asked me to keep there, and hold it up recording, their faces first, then the one holding my picture. Sorry, Leta. They came for my name, not hers. If they want the kid who posted the whole tape, here I am, still filming. I watched her stand still for worse. What's the point of the recording if I hide from it?
+
+## Round 5 (you rolled 16: success)
+
+I stack the clipboards and count the signatures without meaning to. The pieces of my phone click in my pocket when I bend for the pens. Somebody's heel went through it. I had nothing in my hand when Kain went down on his knee, and I saw it anyway. Does it count if I only saw it?
+
+Leta hasn't said a word to Tess since eight. Ten feet away Tess is standing with Mr. Hernandez and the candle woman and two older people, close together, like they've done this before. He knew those candle people by name. Who are they to each other?
+
+I put the box of pens in Leta's hands so mine are empty.
+
+"She read out who's been on me all day. Handle by handle. You have my file and she has their names. Why aren't you talking to her?"

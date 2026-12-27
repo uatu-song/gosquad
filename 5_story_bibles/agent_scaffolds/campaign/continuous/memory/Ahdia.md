@@ -41,3 +41,29 @@ I sit up when Ruth's voice comes over comms with the forty seconds, blanket stil
 **SEALED**
 
 Door shut, I stop Ryu's hand before he opens the laptop. Every search he runs lands on Jericho's system, so Jericho gets to read my questions before I get his answers. I'm not handing him that. "Don't touch the forty seconds. Pull me. 7:23, the east exit, the minutes on both sides. You're my doctor, that's a search you'd run anyway." I want to see what is written right up against the blank, and what the edges look like. I roll my sleeve and watch the screen, not the needle.
+
+## Round 4 (you rolled 1: failure)
+
+**VISIBLE**
+
+I come out of the bedroom with my sleeve still rolled and key comms. "Ben, I heard you. Already had it. Okay." I find my shoes under the couch, which is its own episode of Hoarders. "Leah, you're in the plaza with nowhere to stand. Stand at the sign-in table, they're short on hands. I'm coming to stand with you. No suit, no freeze, just a tired woman with a candle." I pull a hoodie on over the blanket hair. "FAERIS, put me in the plaza. Somewhere behind Leah, not in front of a camera."
+
+**SEALED**
+
+Before I leave the bedroom I take a picture of Ryu's screen with my own phone. No search, no download, nothing that lands on Jericho's side. Just glass pointed at glass. The blank starts on the second and ends on the second. Overwhelmed instruments don't keep time that well. "Stay signed in," I tell Ryu. "Don't run anything. Just sit there like a doctor reading a chart." I don't say the word cut on comms. Ruth spent two hours giving Bourn everything she had. She can't give away what I haven't handed her.
+
+## Earlier (scene 3)
+
+VISIBLE: I key the comm and let my voice come out the way they expect it, flat, half under the blanket. "I'm here. Needle's in, Ryu's here. I can hear the plaza. If that kid at the table needs it, somebody throw your trigger and I'll come. Otherwise I'm the sad lady watching reruns. Ruth, you call it."
+
+SEALED: I mute the comm and turn the screen toward Ryu. One search: the translocation log, the forty seconds around the shot where nothing got written. Jericho will see him look. I ask anyway. That log puts me in the hall at 7:23 and he read it and said nothing, and I need to know what a man like that is saving it for.
+
+## Round 5 (you rolled 4: failure)
+
+**VISIBLE**
+
+I key comms from the couch, blanket up to my chin. "I'm here. I stood up like an idiot, Ryu already yelled at me. Leah, I saw it. You asked a man if he was okay. That's the whole clip." The muted replay has Kain going down on one knee again. "Ruth. Bourn wants it in writing, to her alone. Before you send her a word, ask her who else can read what CADENS writes down. Just ask. I'm the sad lady on the couch, I've got time to wonder."
+
+**SEALED**
+
+Ryu's laptop is still open on the cushion between us. I close it myself. "No more. They saw you ask, so tonight you're a doctor who got curious once." Told not to write. Somebody with keys picked one node and told it to look away before the shot, like a camera operator who already knows where the cut goes. I don't have a name. I decide Ruth doesn't get this one, because Ruth would put it in writing for Bourn, and the order came from inside Bourn's building.

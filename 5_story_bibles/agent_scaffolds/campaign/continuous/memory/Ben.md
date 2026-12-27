@@ -43,3 +43,29 @@ I clear my throat and key comms so the penthouse hears it too.
 "Ruth. Here's what we know for certain. He read 7:23 and moved on like a man reading something he already had. I can't tell you what that means. I can tell you I was watching for it."
 
 I take out my notebook, lean it on the car roof, and write down the gap exactly as the screen showed it, while I still have it.
+
+## Round 4 (you rolled 6: failure)
+
+Inventory. Twenty minutes to eight. Two hours in Bourn's office and my left side has set like concrete. A table short of hands. A post telling strangers where a seventeen-year-old was walking. Kain's car at the kerb.
+
+I clear my throat. "Ruth, take us to the plaza. I can't lift a chair tonight, but I can stand behind a table and hand out pens."
+
+Then I key comms. "Leah, Ben. You wanted somewhere to stand. Stand where you can see the boy and pull up that post about his route. Screenshot it with the account name and the time showing, and every reply under it. Posts like that get deleted once they've done their work. Touch nothing else and don't answer anyone on it."
+
+I get the notebook out of my jacket, left side slow, and open it on my knee to a clean page.
+
+## Earlier (scene 3)
+
+I clear my throat and key the comm so the whole team hears it, not only Ruth beside me. "Here's what we know for certain. Jericho's log wrote nothing for forty seconds around the shot. He says the instruments were overwhelmed. In my experience an overwhelmed instrument writes garbage. It does not write nothing. Treat that gap as unexplained until someone shows me otherwise." I say it now, six minutes out, ribs aching, because my handwritten report is on his desk, and the team should know what I trusted before they stake anything on it tonight.
+
+## Round 5 (you rolled 8: success at a cost)
+
+Inventory. Kain in an ambulance fifteen minutes. Leah in every frame beside him. Phones still up and pointed at her. A director who wants reports in writing, to her alone, and who did not say Jericho's name.
+
+I walk the few yards to Leah, left side slow, and stand square between her and the nearest lenses. I can't lift a chair tonight. I can block a camera.
+
+I clear my throat and open the notebook to the clean page.
+
+"Leah. Before anyone else asks you, tell me. The exact words you said into that microphone, then what you saw him do, in order, with your best count of the seconds between. Only what you saw. I write it down now, you read it back, and you sign it."
+
+I put the time at the top and wait with the pen on the paper.
