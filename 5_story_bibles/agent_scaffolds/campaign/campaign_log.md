@@ -513,3 +513,93 @@ The squad's standing on the board is 25. Tess has told Leta and Korede who she i
 
 ### Where instance 5 ends
 The squad's standing on the board is 59. Kain's claim has been answered on the record by a signed log, a named witness, an uncut recording, and a clock-to-clock proof that ties him to the accounts, and his own microphone caught him ordering a plate run. The costs are all names: Leah Turner, Ben Bukowski and Victor Hernandez are public, Korede has put a crowd outside the academy, and Jericho's office has Ahdia's file. Eidolon has a hold on Victor.
+
+## Instance 6: the leave paper (11...gxf6, squad 59 to 19, the squad's own move)
+
+**Built from.** Instance 5's end state. Grief as Ahdia's cover and the team not finding out in this book: ruling. A FAERIS teleport being the machine's doing: ruling (T-0604). The Director and the chief science officer as the two holders of system-level authority: invented in instance 5. Invented for the call: Bourn's terms, the noon deadline, the rally's promised name.
+
+**The call.** Bourn will keep Jericho's instruments off Ahdia only if Ahdia goes on medical leave today: no MCC, no FAERIS, no calls from the team. The paper is on the table with a pen.
+
+**The board.** The squad recaptures with the pawn in front of its own king. Signing is the safe, kind and correct-looking move, nearly everyone at the table does their part of it well, and it is the move the ending comes through: from noon, nobody expects to hear from Ahdia or knows where she is.
+
+| Player | Roll | Result |
+|---|---|---|
+| Ruth | 19 | success |
+| Ahdia (sealed turn) | 6 | failure |
+| Ben | 15 | success |
+| Tess | 12 | success at a cost |
+| Victor | 5 | failure |
+| Leah | 17 | success |
+| Leta | 8 | success at a cost |
+| Korede | 19 | success |
+| Bellatrix (sealed) | 1 | failure |
+| Kain (sealed) | 1 | failure |
+| Eidolon (sealed) | 10 | success at a cost |
+| Ryu | 2 | failure |
+| Bourn | 5 | failure |
+
+### Ruth: 19
+> I pick up the pen and sign the leave. My hand is steady; I check, the way I'd check a patient's. Instruments tomorrow would show what she is, and I won't hand Jericho that. And three days of watching her go under tells me rest isn't only cover. Then I turn the paper to face Ahdia and ask, "When did you last sleep?" I want her to hear it from her friend before her medic. Tonight the callouts are mine alone, and I need her to know I chose that.
+
+**DM ruling.** Signed, filed before noon, and the examination is off. The room hears that she chose it, and nobody argues. It is the best-made decision of the campaign so far. (invented)
+
+### Ahdia: visible, and sealed 6
+> VISIBLE: I pull the paper over and sign before anyone can make a speech about it. "Medical leave. Very season three. The lead gets written out for a few episodes." I slide it to Ruth for her line. "You don't need me in your ears tonight. You have Ruth. I'm going to close the curtains and sleep. Don't call. That's the rule, right?"
+>
+> SEALED: Door shut, TV loud, I text Ryu, the only one I tell anything: Bourn or Jericho. Find me which one ordered the forty seconds, and tell nobody you looked. As of noon, no one expects to hear from me or knows where I am. Geneva died inside that gap. I intend to spend my leave on whoever opened it.
+
+**DM ruling.** The text goes nowhere useful. Ryu's access was pulled that morning, and he cannot look at anything. She starts her leave with no hand inside CADENS and no answer. (invented)
+
+### Ryu: 2
+> I call Ahdia. Not a text; a text is a record, and I have made enough of those. I give her three facts in order: Dr. Jericho's office pulled her file before the hold was signed, the file they are reading is the one I wrote, and medical leave signed by noon is the only thing keeping instruments off her tomorrow. I ask her to sign it. Her treatments continue through me regardless, and I say that too. If she is examined, my numbers fail in front of her, and I would be standing in the room.
+
+**DM ruling.** A call is a record too. It went out on a CADENS handset, and the science office, which watches all traffic, has the time and the length of it: Dr. Matsuda phoned the asset an hour before her leave began. His access is suspended pending review by lunch. (invented)
+
+### Bourn: 5
+> I take a clean sheet of letterhead and answer Dr. Matsuda in my own hand: two officers hold system-level authority to order a gap in the log, I am one, and I gave no such order. I sign it, date it, note the hour, and file a copy under my own seal before sending the original to him by hand. I do not name the second officer on paper. If the gap was ordered, it was ordered from my level, and I want my denial on record before noon, while the record is still mine to make.
+
+**DM ruling.** The original never reaches him. With his access under review, his correspondence is routed to the reviewing office, which is the science office. Dr. Jericho reads a signed letter from the Director saying there are two people who could have ordered the gap and she is not the one. (invented)
+
+### Ben: 15
+> I clear my throat and put my copy of the clinic log on the table beside the leave paper. Here's what we know for certain: forty seconds are unaccounted for, Jericho's explanation doesn't cover them, and his office is the one holding her file. So before any pen moves, I ask Ruth to write the gap and his explanation into the leave form itself, dated, in her hand as medic. If Ahdia goes dark tonight, the record doesn't. I won't have her filed as the answer to a question nobody asked.
+
+**DM ruling.** Ruth writes it in. The leave form that takes Ahdia off the board carries, in the same ink, the forty seconds and Jericho's explanation for them, and it is now in Bourn's sealed record. (invented)
+
+### Victor: 5
+> I put my hand flat on the table beside the leave paper, not on the pen, and I tell the room what I have told nobody. Yesterday at that door I was more afraid than I have ever been, and it is still loud this morning, with every child safe at home. I say it now, before anyone signs, because that fear wants Ahdia one word away tonight, and it would argue in my voice. She should be safe, and I am scared. Both things are true. I want the room to know which one is talking.
+
+### Eidolon: 10 (sealed)
+> I do not reach for the one I cannot read. I reach for the two I already hold, and in each I find the fear that is about tonight, about sending her away, and I turn it up, slowly, while the pen still lies on the table. I did not put it there. It is theirs. I want it loud enough to show in their faces and their hands. I cannot hear her. So I will learn her the only way left: by what she does when the people around her are afraid.
+
+**DM ruling for both.** Victor says it, and then the fear does what he warned it would. It argues in his voice. He asks her not to go after she has already signed, and the room hears a tired man who had a hard afternoon. Nobody hears that something is being done to him. Eidolon learns one thing about the one it cannot read: with two people afraid in front of her, she made a joke, signed first, and did not look at either of them. The cost to Eidolon is Leah, who sat beside Victor while it happened and recognised the feeling from the outside. (invented)
+
+### Leah: 17
+> I call the producer back before my hands can talk me out of it. "Yes, I'll answer him on air. From your studio, not his stage. The answer is no, and I'd like to say why in my own words." My pulse is in my throat. Strangers have my full name now, and standing beside Kain would mean being looked at on his terms again, smiling the way I know how. I was invisible my whole life and it never kept me safe. I say it where Victor can hear me, because his quiet scares me more than the cameras.
+
+**DM ruling.** She says no on air, in a studio, in her own words, an hour before he walks on stage. It runs opposite his rally. (invented)
+
+### Tess: 12
+> I put my phone face-up on the table next to the leave paper and play the side-by-side for the room, clocks running. Then I say the part nobody asked: it's cut from the half of the file I kept back from Jericho, so the second it airs, he knows. I'm asking the squad before I send it anywhere. Ahdia's about to go dark on my account or his, and Leta stood at that door yesterday on an unanswered question. I'm done making calls alone that other people pay for.
+
+**DM ruling.** The room says send it, and it goes to the same news desk that ran Ben's log. The cost is the one she named: Jericho now knows she kept half. And asking the room took the morning. Leta's text is still unanswered. (invented)
+
+### Korede: 19
+> I don't answer the campaign man. I don't answer the reporters. I screenshot his message, the one saying Mr. Kain would like to meet me privately first, and I carry my phone down the hall to Leta. I hold it out and ask her, "What does he want me for?" She told me a crowd was what he wanted on camera and I gave him one. Now our building is under my post. I am not picking again without her. If I get this wrong, she is the one they come for.
+
+**DM ruling.** She tells him, and she starts speaking to him again. They hold a screenshot of a campaign asking to meet a seventeen-year-old in private. (invented)
+
+### Leta: 8
+> I breathe first. Four counts in, four out. Then I answer my organizers: no counter-demonstration at his rally. He wants a crowd to point at, and I won't load that weapon for him. Instead I call a resistance practice tonight, in the open, on my own block, in front of the building they keep posting. I write the invitation myself and put my name on it. Korede stays beside me, phone down, learning marshal work. And I text Tess the truth: they have our address, and I'm not hiding.
+
+**DM ruling.** A hundred people come and breathe in fours on her block, with her brother in a marshal's vest. The cost: her name is on the invitation and her building is in every shot, on the night her name is the one in Kain's speech. (invented)
+
+### Kain: 1 (sealed)
+> Hernandez is spent. A man alone at a door, a quiet crowd: no fear in that picture. So I take tonight's speech and cross his name out with my own pen. Above it I write Leta Owolowo. Organizer. Her brother held the camera; that makes it a family business, and families who organize are easier to sell than professors. Bukowski's log I leave unanswered. Answering is defending, and I do not defend. I promised my people a name. They don't want facts. They want someone to be afraid of, and I never break that kind of promise.
+
+### Bellatrix: 1 (sealed)
+> I stop reaching late. Three errors in four days is a pattern, and patterns are data for whoever watches. So tonight I choose the moment. As Kain opens his mouth to give his crowd the name, I close my hold on his breath, once, precisely, and keep it. Let their instruments mark him a fourth time, on my schedule. He believes he bargained and won; the correction is overdue. And I watch the air around that stage for a fold, a door I did not open. Whoever made the last one ended Geneva. I find I want to know them.
+
+**DM ruling for both.** Two ones, on the same sentence. He says "Leta Owolowo" to his crowd, and the stations cut from his stage to the block he just named, where the thing he called a threat is a hundred people breathing in fours and a boy in a vest. The name gets him nothing. And at the moment he says it, she closes her hold, and it does not take. He speaks straight through it and does not notice. For the first time the man on that stage does not answer her. She finds no fold in the air. (invented; why the hold failed is left open for the next instance)
+
+### Where instance 6 ends
+The squad's standing on the board is 19. Almost every public exchange went the squad's way again, and that is where the fall is hidden. By its own hand the squad has taken Ahdia off the board. Her one hand inside CADENS is locked out. Jericho's office now holds her file, Ryu's written question, the Director's signed denial, and the knowledge that Tess kept half her file. Victor is held and the room did not hear it. From noon, Ahdia is alone behind a shut door with the television on, and nobody is going to call.
