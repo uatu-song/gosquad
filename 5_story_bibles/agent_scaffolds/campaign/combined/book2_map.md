@@ -7,9 +7,9 @@
 Places where a draft scene and the campaign tell it differently. The combined file leaves both as written.
 
 1. **The shooting (scenes 5 to 7).** The draft has Ahdia standing in the wings and saving three people. The campaign, on Joe's ruling, has her in the MCC and saving one. *Suggested:* put her in the MCC in the draft scene and keep the draft's rescue.
-2. **The patrol mob (scene 26).** Korede is out of it, by Joe's ruling. Still open: the draft says Ahdia is late from treatment and Ryu is on comms. In the campaign she is on leave and he is suspended. *Suggested:* change those lines to fit the campaign.
+2. **The patrol mob (scene 26).** Korede is out of it, by Joe's ruling. Ahdia being late from treatment now fits, since she has pulled away on her own. Still open: Ryu is on comms, and in the campaign he is suspended by then. *Suggested:* give his lines to FAERIS.
 3. **When the squad learns about Eidolon (scenes 26, 40 and 41).** The draft names it after the patrol mob. In the campaign the whole squad learns that something turns fear up only on the day after the two Kains. *Suggested:* keep the earlier reveal and trim the later one.
-4. **Victor's lesson (scene 31).** The draft sets it at Ahdia's penthouse with Leta in the room. In the campaign the penthouse is off limits by then and Leta hasn't met the squad. *Suggested:* move it to Ruth's and take Leta out.
+4. **Victor's lesson (scene 31).** The penthouse now fits, since the squad still meets there. Still open: Leta is in the room, and in the campaign she hasn't met the squad yet. *Suggested:* take Leta out.
 
 ## Scenes in order
 
@@ -45,13 +45,13 @@ Places where a draft scene and the campaign tell it differently. The combined fi
 | 21 | Kain names a man | Campaign, beat 13 | 1,668 |
 | 22 | Seven in the evening, the third day | Campaign, beat 14 | 2,004 |
 | 23 | Seven in the morning, the fourth day | Campaign, beat 15 | 2,190 |
-| 24 | The leave paper | Campaign, beat 16 | 1,591 |
+| 24 | The answer | Campaign, beat 16 | 1,591 |
 
 ### Part 3: Without Ahdia
 
 | # | Scene | From | Words |
 |---|---|---|---|
-| 25 | One week into the leave | Campaign, beat 17 | 1,851 |
+| 25 | One week behind the door | Campaign, beat 17 | 1,851 |
 | 26 | The patrol mob | Draft, ch. 5 | 1,832 |
 | 27 | Ben alone | Draft, ch. 6 | 969 |
 | 28 | Webb walks free | Draft, ch. 5 | 666 |
@@ -83,4 +83,4 @@ Places where a draft scene and the campaign tell it differently. The combined fi
 | 44 | The street | Campaign, beat 25 | 1,663 |
 | 45 | Nine in the morning, election day | Campaign, beat 26 | 2,030 |
 | 46 | Five in the afternoon, election day | Campaign, beat 27 | 1,991 |
-| 47 | The key in the lock | Campaign, beat 28 | 1,619 |
+| 47 | The bedroom door | Campaign, beat 28 | 1,619 |

@@ -2678,7 +2678,7 @@ The vigil gathers.
 >
 > I wait.
 
-**What happens.** He never hears her answer. His phone lights on the table as she starts to speak, he turns it over, and what he sees for a moment is not a text from Tess. It is the academy's front door at four o'clock. When he looks up, Leah's hand is on the cushion and Ruth is holding her phone, and he has missed what was said.
+**What happens.** He never hears her answer. His phone lights on the table as she starts to speak, he turns it over, and what he sees for a moment is not a text from Tess. It is the community center's front door at four o'clock. When he looks up, Leah's hand is on the cushion and Ruth is holding her phone, and he has missed what was said.
 
 ### Leah
 
@@ -2732,7 +2732,7 @@ The vigil gathers.
 >
 > The steady man sat beside her while it took, and he did not stop it. I note that.
 >
-> Four times I stayed off his ground. Today the ground has moved. His name is going around the city under a photograph, and strangers are learning where the children are. I do not bring him anything. I go under the steadiness, past the part that sets out chairs, and I listen for what is already there: a door at a school, a small coat, a face he does not know waiting by the gate.
+> Four times I stayed off his ground. Today the ground has moved. His name is going around the city under a photograph, and strangers are learning where the children are. I do not bring him anything. I go under the steadiness, past the part that sets out chairs, and I listen for what is already there: a door with a class behind it, a small coat, a face he does not know waiting by the gate.
 >
 > If it is his, it has an edge. I find the edge and I turn it up, slowly, the next time his phone lights.
 
@@ -2742,7 +2742,7 @@ The vigil gathers.
 
 > I take a blank memorandum sheet and write the time at the top, 3:02, and my name. Carter's report lies beside it, unanswered since eleven.
 >
-> Dr. Jericho has read both lines and said nothing either time. I will not wait to learn what his silence is for. Bacchus is my asset, under my signature, and her file says dormant. Either the file is wrong or my log is, and I intend to hear which from her before the science office decides it for me.
+> Dr. Jericho has read both lines and said nothing either time. I will not wait to learn what his silence is for. Bacchus is treated here on my signature, and her file says dormant. Either the file is wrong or my log is, and I intend to hear which from her before the science office decides it for me.
 >
 > I write the answer to Carter by hand, one copy, no carbon:
 >
@@ -3055,7 +3055,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 >
 > I set the phone on the table, face down, and lower myself beside her, slow, the shoulder complaining. I put my hand on the cushion where hers was, palm up. I don't reach further.
 >
-> "Here's the thing about yesterday. I asked you what you needed, and then I wasn't there for the answer." I let that sit. "My name is out there, and the children come to the academy at four. I can't get that thought to go down. I'm frightened, Leah, and I'm here. Both. I'm going to stand at that door before four. Tell me again what you said. I'm listening this time."
+> "Here's the thing about yesterday. I asked you what you needed, and then I wasn't there for the answer." I let that sit. "My name is out there, and the children come to the community center at four. I can't get that thought to go down. I'm frightened, Leah, and I'm here. Both. I'm going to stand at that door before four. Tell me again what you said. I'm listening this time."
 >
 > I wait.
 
@@ -3067,11 +3067,11 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 >
 > Bourn wants Ruth and Ahdia. Kain speaks at noon. Nobody has said anything about four o'clock.
 >
-> I get up and stand where Victor can see me. I hesitate. "I don't want to speak over you. It's your school and they're your kids. My face is already everywhere, and watching doors is the one thing I've always been good at. Let me stand at the front of the academy at four. If a polite young man with a clipboard comes by, I'm the one he talks to."
+> I get up and stand where Victor can see me. I hesitate. "I don't want to speak over you. It's your class and they're your kids. My face is already everywhere, and watching doors is the one thing I've always been good at. Let me stand at the front of the community center at four. If a polite young man with a clipboard comes by, I'm the one he talks to."
 >
 > I hold my hand out to him, palm up, again.
 
-**What happens.** He takes her hand this time. And he says no to the door: her face is the one thing he will not put in front of the academy today. She has the hand and not the post.
+**What happens.** He takes her hand this time. And he says no to the door: her face is the one thing he will not put in front of the community center today. She has the hand and not the post.
 
 ### Leta
 
@@ -3103,9 +3103,9 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 >
 > I look at my man with the two phones.
 >
-> "Nothing posts before noon. I speak, and the accounts stay dark while I do. At one, they ask who he is. At two, somebody finds the academy and the four o'clock class, address and all. Nobody of mine says Hernandez. The boy and the woman keep until tomorrow."
+> "Nothing posts before noon. I speak, and the accounts stay dark while I do. At one, they ask who he is. At two, somebody finds the community center and the four o'clock class, off the flyer on its own door. By four I want a crowd of frightened folks at that door, and him on the step in front of them. Let him raise his voice once with a camera on him and I have my radical. Nobody of mine says Hernandez. The boy and the woman keep until tomorrow."
 
-**What happens.** It is set exactly as he ordered: no name in the statement, the accounts dark until one, the academy at two, the boy and the woman kept for tomorrow. The page goes back across the desk with his handwriting in the gap.
+**What happens.** It is set exactly as he ordered: no name in the statement, the accounts dark until one, the community center at two, the boy and the woman kept for tomorrow. The page goes back across the desk with his handwriting in the gap.
 
 ### Eidolon
 
@@ -3137,7 +3137,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 ### Bourn
 
-> I unlock the cabinet and take out the Bacchus file myself. I do not open it. I write the time on the draw sheet, 10:02, my name beneath it, and the reason: held by the Director pending interview of the asset.
+> I unlock the cabinet and take out the Bacchus file myself. I do not open it. I write the time on the draw sheet, 10:02, my name beneath it, and the reason: held by the Director pending an interview with Ms. Bacchus.
 >
 > A full day, and Dr. Jericho has asked for nothing. I will not find out what he is waiting for by leaving this where his office can sign for it. The file says dormant. My log says 8:59. Until I have heard her, with Carter in the room, nobody reads one against the other but me.
 >
@@ -3147,12 +3147,12 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 **What happens.** The file is in her drawer and the order stands. The cost: the draw sheet is an entry on a system, and the science office reads all traffic on its systems as a matter of routine. Her 10:02 is now something Dr. Jericho's office can see.
 
-**So.** Noon. The statement does not go as drafted. With a hand closed on the place his words come from, Harding Kain says the name itself, live, and the accounts post the academy's address as he says it.
+**So.** Noon. The statement does not go as drafted. With a hand closed on the place his words come from, Harding Kain says the name itself, live, and the accounts post the community center's address as he says it.
 
 
 ## 21. Kain names a man [Campaign, beat 13]
 
-**The call.** Kain, live, names Victor Hernandez as the organizer of an attack that never happened, and the accounts post the address of the academy where Victor teaches children.
+**The call.** Kain, live, names Victor Hernandez as the organizer of an attack that never happened, and the accounts post the address of the community center where Victor teaches children.
 
 ### Victor
 > I cancel the four o'clock. One message to every parent on the class list: no class today, keep the little ones home, I will explain to each of you myself. Then I answer the corner: nobody stands at my door. If you want to help me, walk a child home. Here's the thing about a crowd that comes to see organized radicals. It needs to find some. I offered my name so hers would stay unsaid, and I won't let children be what it cost. I pick up my keys and go stand there alone.
@@ -3165,14 +3165,16 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 **What happens.** Both rolls succeed, and both things are true. No child comes near the building and every parent hears it from him. And he stands at that door with the fear turned all the way up, seeing every small face. Eidolon gets its answer: with the volume his own, he stands there anyway. It has a hold on him now that it did not have before.
 
 ### Korede
-> I open Leta's laptop and pull up the uncut recording. Twenty feet. Nobody touches him. Why would he say Victor's name unless he needed one? I post the whole thing, start to finish, no trimming, under my own name: "I'm the boy. I was there. Watch who confronts him. Nobody does." Then I put the academy's address in the caption and ask people to go stand outside it. That man put his bad shoulder between me and a crowd. Kids are in that building. I'm not standing beside Kain tomorrow. I'm standing here.
 
-**What happens.** People watch it, and what they see is a man going down with nobody near him. The cost: he asked people to go to the academy, and they do. The crowd Victor and Leta each tried to prevent arrives at four because of him.
+> I open Leta's laptop and pull up the uncut recording. Twenty feet. Nobody touches him. Why would he say Victor's name unless he needed one? I post the whole thing, start to finish, no trimming, under my own name: "I'm the boy. I was there. Watch who confronts him. Nobody does." That man put his bad shoulder between me and a crowd. I'm not standing beside Kain tomorrow.
+
+**What happens.** People watch it, and what they see is a man going down with nobody near him. The cost: his name is on it now, and he posted it without asking the two people he had promised to ask.
 
 ### Leta
-> I breathe once, all the way down, and I don't send the call for two hundred. Kain posted that address so a crowd would show up and be the "radical elements" on his footage. Fear is the weapon. I won't load it for him. I phone four marshals I trust and ask them to come with me to the academy by three, plain clothes, no signs, to stand at the door and walk children to their parents' cars. Korede stays home. He argues. I tell him the man with the shoulder already stood in front of him once.
 
-**What happens.** She and her four are there by three. There are no children to walk, so they spend the afternoon keeping her brother's crowd quiet, off the road and off Kain's footage, and they manage it. The cost: Korede did the one thing she told him not to.
+> I breathe once, all the way down, and I don't send the call for two hundred. Kain posted that address so a crowd would show up and be the "radical elements" on his footage. Fear is the weapon. I won't load it for him. I phone four marshals I trust and ask them to come with me to the community center by three, plain clothes, no signs, to stand at the door and walk children to their parents' cars. Korede stays home. He argues. I tell him the man with the shoulder already stood in front of him once.
+
+**What happens.** She and her four are there by three. There are no children to walk. What comes at four is Kain's crowd, frightened people with their phones out, looking for radicals, and all they find is an old man alone on a step who won't raise his voice. She and her four spend the afternoon keeping them off the road and off his footage, and they manage it. The cost: while she is on that pavement, nobody is watching the laptop.
 
 ### Leah
 > My face is up there beside his and my whole body wants to leave the room. I don't. I prop my phone against the fruit bowl, turn the camera on myself, and press record. "My name is Leah Turner. I'm the woman next to Harding Kain. Victor Hernandez organized nothing. I was close enough to hear Mr. Kain breathe, and I'll say what I saw to anyone who asks." Victor spent his name to keep mine hidden. I won't let Kain cash it in outside a children's class at four. I ask Ruth where to send it.
@@ -3185,7 +3187,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 **What happens.** The news desk takes both and runs them before four: a signed log showing no equipment and no specialist, and a man who walked out breathing. The cost: Kain does not need the plate any more. He has the name from the broadcast.
 
 ### Tess
-> I don't answer Leta yet. Thumb over her text, then off it. I open the half of the account file I kept back and start screen-recording: Kain's live feed on the left, the accounts on the right, clocks visible on both. I log the academy post against the second his mouth makes Victor's name. Same seconds. Same as the minute after the shot. This is the first time the network and the man have moved together where a camera can see it, and knowing was never the problem. Proof is. Then I'll tell Leta yes.
+> I don't answer Leta yet. Thumb over her text, then off it. I open the half of the account file I kept back and start screen-recording: Kain's live feed on the left, the accounts on the right, clocks visible on both. I log the community center post against the second his mouth makes Victor's name. Same seconds. Same as the minute after the shot. This is the first time the network and the man have moved together where a camera can see it, and knowing was never the problem. Proof is. Then I'll tell Leta yes.
 
 **What happens.** She has it: the network and the candidate moving in the same seconds, clocks on screen. It is the first proof that ties him to the accounts. The cost: the proof rests on the half of the file she kept from Jericho, so using it tells him she held some back. Leta's text sits unanswered for another afternoon.
 
@@ -3210,9 +3212,9 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 **What happens.** His statement goes in, and it holds the dormant story together: a teleport is the machine's doing, not hers. The cost: he has confessed on the record, and his written question now sits in the sealed file where the only two people who could answer it will both read it.
 
 ### Bourn
-> I pull Ms. Bacchus's file and the access record onto my desk and write a memorandum for the sealed record, timed and signed: the 8:59 entry, Dr. Matsuda's dormant finding, his unauthorized query, Dr. Jericho's written answer, Carter's report on Kain. Then I issue a hold in my own name. No re-examination of this asset by any office proceeds until I have interviewed her myself. She is under my authority. If the science office wants her file, the request comes through me, on paper, where I can read it.
+> I pull Ms. Bacchus's file and the access record onto my desk and write a memorandum for the sealed record, timed and signed: the 8:59 entry, Dr. Matsuda's dormant finding, his unauthorized query, Dr. Jericho's written answer, Carter's report on Kain. Then I issue a hold in my own name. No examination of this patient by any office proceeds until I have spoken with her myself. She is not ours to order, and I will not have another office forget it. If the science office wants her file, the request comes through me, on paper, where I can read it.
 
-**What happens.** The hold is too late. The science office had already pulled the Bacchus file through its routine access before her order was signed. And the asset she meant to interview does not arrive. Carter comes alone.
+**What happens.** The hold is too late. The science office had already pulled the Bacchus file through its routine access before her order was signed. And the woman she meant to speak with does not arrive. Carter comes alone.
 
 ### Where things stand
 
@@ -3223,11 +3225,11 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 > The takeout is cold and nobody has touched it. Victor has barely said a word since I came in. Leah's shoulders are still up around her ears. I count all five of them before I let myself look at Ahdia.
 >
-> Bourn's paper has been in my bag since her office. I could sign it tonight and tell her after. That would be me fixing it for her again.
+> Dr. Jericho's form has been in my bag since Bourn's office. I could answer it tonight and tell her after. That would be me fixing it for her again.
 >
 > I sigh, take it out, carry it over, and put it in her hands with my pen on top, unsigned.
 >
-> "Jericho's office pulled your file. Bourn can refuse them an examination only if I put you on medical leave. No MCC, no FAERIS, no calls from us, until she lifts it. I sign by noon tomorrow, or they examine you the day after, with instruments. I'm not signing it behind your back. What's your number tonight, the real one?"
+> "Jericho's office pulled your file, and they want to examine you, with instruments. Bourn says you don't work for them and nobody can make you. But they want your answer by noon tomorrow, in your own hand, and if you let noon go by they'll call that a yes. If it's no, stay away from that building and off their system for a while, so there's nothing for them to read. I'm not answering it behind your back. What's your number tonight, the real one?"
 
 **What happens.** It is in Ahdia's hands, unsigned, with the pen on top, in front of everyone. Ahdia reads it through and gives a number, and it is one Ruth can believe. Nobody is asked to decide tonight. For once the hard thing arrived in the room before it was done.
 
@@ -3247,7 +3249,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 >
 > The recording is paused on my laptop. Kain's mouth on the left, the accounts on the right, both clocks showing. It will keep. She won't.
 >
-> I pick up the phone and type: "I saw what you did at the academy. I'm sorry it took me five hours. I was getting proof and now I have it. I'm coming to you tonight, and you see it before anyone outside this room does." I send it before I can sharpen it.
+> I pick up the phone and type: "I saw what you did at the community center. I'm sorry it took me five hours. I was getting proof and now I have it. I'm coming to you tonight, and you see it before anyone outside this room does." I send it before I can sharpen it.
 >
 > Then I look up at Ruth.
 >
@@ -3271,7 +3273,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 > Ruth is in the doorway with CADENS still on her face, and I'm at my spot by the door, so I'm the nearest one to her. I don't ask. She'll say it when she's ready, and the room can wait that long.
 >
-> Victor hasn't eaten. He stood at the academy door alone with his name on every screen, and he's said very little since. I take one of the takeout cartons, tip it onto a plate, and carry it across the room to him. I sit down next to him, on the side away from the door.
+> Victor hasn't eaten. He stood at the community center door alone with his name on every screen, and he's said very little since. I take one of the takeout cartons, tip it onto a plate, and carry it across the room to him. I sit down next to him, on the side away from the door.
 >
 > I hesitate. "You don't have to talk. I put your name in my statement today, in front of everyone. If that made it harder for you out there, I want to hear it from you."
 >
@@ -3283,7 +3285,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 > I breathe in, let it out, and go to his door. It's open. I don't stand over him. I sit down on the floor with my back against the frame, the way I did the first night.
 >
-> "I'm not going to shout," I tell Korede. "Your recording is good. It's true, and people needed it. And you broke what we said at this table. Three of us, out loud. I spent the afternoon keeping your crowd off the road so Kain couldn't film them. Both of those are real."
+> "I'm not going to shout," I tell Korede. "Your recording is good. It's true, and people needed it. And you broke what we said at this table. Three of us, out loud. I spent the afternoon on that pavement, and I found out from a stranger's phone that your name was on it. Both of those are real."
 >
 > I set my phone on the carpet between us, screen up, on his invitation.
 >
@@ -3343,7 +3345,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 **What happens.** Written, signed, entered. The cost is the entry: the access log is traffic, and the science office reads all traffic. Before she has capped the pen, the fact that the Director added a page to her sealed file at 7:04 is visible to the one person the page is about.
 
-**So.** The leave paper is on the couch, unsigned. Victor has said it and been half heard. Leta and Korede have gone to separate rooms. Kain cannot say a name.
+**So.** Dr. Jericho's form is on the couch, unanswered. Victor has said it and been half heard. Leta and Korede have gone to separate rooms. Kain cannot say a name.
 
 
 ## 23. Seven in the morning, the fourth day [Campaign, beat 15]
@@ -3352,21 +3354,21 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 > Seven in the morning and the pen hasn't moved. I know because I looked at it before I looked at any of them.
 >
-> Ahdia gave me a number last night and then went quiet. I have slept on that number, badly. I can sign on it. What I can't do is sign over a patient who hasn't said yes, and call that care.
+> Ahdia gave me a number last night and then went quiet. I have slept on that number, badly. I believe it. What I can't do is answer for a patient who hasn't spoken, and call that care.
 >
 > I pick up the paper and the pen, carry them past the coffee, and sit on the table in front of her, knees almost touching hers. I hold the pen out, barrel first.
 >
-> "Five hours. I'm your medic, so the signature is mine, but the leave is yours. If I sign, tonight none of us can call you, and I have to run them without you. Can you stay off that roof if I do? Tell me yes or no, out loud, so they all hear it."
+> "Five hours. This one's yours, not mine. If it's no, you stay off that roof and off their system until they lose interest, and I run tonight without you. Can you do that? Tell me yes or no, out loud, so they all hear it."
 
-**What happens.** She gets it, out loud, with all of them listening: yes. Ruth takes the pen and does not sign. "Not at seven in the morning. Everybody says their piece first. Then I sign it in front of you."
+**What happens.** She gets it, out loud, with all of them listening: yes. Ruth keeps the pen. "Not at seven in the morning. Everybody says their piece first. Then you write it."
 
 ### Ben
 
-> Inventory. Seven in the morning. A paper, a pen, five hours. Kain giving his crowd a name tonight, and the man who sat outside that clinic with a log was me. If Ruth signs, I am on the ground tonight with three feet of jump and a left side that says no.
+> Inventory. Seven in the morning. A paper, a pen, five hours. Kain giving his crowd a name tonight, and the man who sat outside that clinic with a log was me. If Ahdia steps back, I am on the ground tonight with three feet of jump and a left side that says no.
 >
-> I stay standing. I open the notebook to Bourn's terms and set it on the coffee table beside the paper, so her words sit next to her form.
+> I stay standing. I open the notebook to Bourn's terms and set it on the coffee table beside the paper, so her words sit next to his form.
 >
-> I clear my throat. "Ahdia. Here's what we know for certain. The name tonight is mine. The first night I called for you without checking where you were, and that one is on the record. Don't count me as a reason to leave that unsigned. I can stand in a crowd on my own legs. What do you want Ruth to do?"
+> I clear my throat. "Ahdia. Here's what we know for certain. The name tonight is mine. The first night I called for you without checking where you were, and that one is on the record. Don't count me as a reason to stay up there. I can stand in a crowd on my own legs. What do you want to do?"
 
 **What happens.** It lands. She looks at the notebook lying beside the form and then at him, and says, "Then stand in the crowd, Ben." He is not counted as a reason.
 
@@ -3380,7 +3382,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 >
 > I carry the laptop over, set it down next to the paper, and turn the screen to face the room. Paused. Kain on the left.
 >
-> "Two questions, so here's mine, out loud." I wait a second. "This goes out today, before he gives them a name, and Leta sees it first because I promised her. Not Bourn. Not Jericho." I look at Ahdia, not the pen. "And whatever you sign, I don't go dark. My drone is mine."
+> "Two questions, so here's mine, out loud." I wait a second. "This goes out today, before he gives them a name, and Leta sees it first because I promised her. Not Bourn. Not Jericho." I look at Ahdia, not the pen. "And whatever you write, I don't go dark. My drone is mine."
 
 **What happens.** The room says yes without a vote. It goes out today, before Kain's stage, and Leta sees it first. Nobody argues about the drone either.
 
@@ -3390,7 +3392,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 >
 > I get up from beside Leah, slow, the shoulder complaining, and lower myself onto the floor by Ahdia's chair, under her eye line, where I sat the first morning.
 >
-> "Here's the thing about that paper. It keeps instruments off you tomorrow. And it puts you behind a door where none of us can call." I let that sit. "I haven't said this part. I'm afraid something happens to you in there that I could have stopped, and I'm on the wrong side of it again. That fear is mine. It doesn't get a vote over your life. Before Ruth picks up that pen, what do you want, Ahdia?"
+> "Here's the thing about that paper. Saying no keeps instruments off you tomorrow. And you have the look of somebody who means to shut a door on the rest of us while she's at it." I let that sit. "I haven't said this part. I'm afraid something happens to you in there that I could have stopped, and I'm on the wrong side of it again. That fear is mine. It doesn't get a vote over your life. Before anybody picks up that pen, what do you want, Ahdia?"
 >
 > I wait.
 
@@ -3400,7 +3402,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 > The paper is on the coffee table and the pen is beside it, and I'm at my spot by the door, the farthest person in the room from both. Victor's words from last night are still sitting in my chest. I leave the wall, cross to the table, and sit down on the floor at the end of it, where Ahdia can see my face without turning her head.
 >
-> I hesitate. "Ahdia, I don't want to speak over you. It's your name on that paper, and Ruth's. I only want you to have this before anyone picks up the pen. The first night, in row ten, I didn't call for you. I went on my own legs. If you're not one word away tonight, I can still run."
+> I hesitate. "Ahdia, I don't want to speak over you. It's your name on that paper. I only want you to have this before anyone picks up the pen. The first night, in row ten, I didn't call for you. I went on my own legs. If you're not one word away tonight, I can still run."
 >
 > I keep my hands flat on my knees and leave the pen where it is.
 
@@ -3456,15 +3458,15 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 > I leave the CADENS handset where it is. Anything said on it belongs to the building. I take my own phone out of my coat, close the office door, and check that it has latched.
 >
-> Five hours. If she lets noon pass, the science office puts instruments on her tomorrow, and they will read in an afternoon what I have kept out of her file for months. If she signs, she is on leave, and the paper does not say whether I may come through her door with a line and a drip.
+> Five hours. If she lets noon pass, the science office puts instruments on her tomorrow, and they will read in an afternoon what I have kept out of her file for months. If she refuses, someone will ask why a patient would, and whether I am still the one who should be treating her.
 >
 > I call her and keep my voice at the level I use for readouts.
 >
-> "Ahdia. It's Ryu. Sign it before noon. Do not let them examine you. I will ask the Director in writing, today, to name me in the terms as your treating physician. Tell me you'll sign."
+> "Ahdia. It's Ryu. Tell them no, in writing, before noon. Do not let them examine you. I will ask the Director in writing, today, to keep me named as your physician. Tell me you'll refuse."
 >
 > I keep the line open.
 
-**What happens.** She answers. "I'm signing. You heard it here second." The cost is the half she leaves out. She does not say whether she wants him named in the terms, and he hangs up with a letter to write and no instruction from the patient it concerns.
+**What happens.** She answers. "I'm saying no. You heard it here second." The cost is the half she leaves out. She does not say whether she wants him to ask, and he hangs up with a letter to write and no instruction from the patient it concerns.
 
 ### Bourn
 
@@ -3483,19 +3485,20 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 **So.** Mid-morning. Everyone has said their piece. The paper is on the table and the pen is in Ruth's hand.
 
 
-## 24. The leave paper [Campaign, beat 16]
+## 24. The answer [Campaign, beat 16]
 
-**The call.** Bourn will keep Jericho's instruments off Ahdia only if Ahdia goes on medical leave today: no MCC, no FAERIS, no calls from the team. The paper is on the table with a pen.
+**The call.** Dr. Jericho's office wants to examine Ahdia, and her answer is due by noon. A yes ends the story that her power is gone. A no means keeping away from CADENS, the MCC and the callouts until they stop looking. The form is on the table with a pen.
 
 ### Ruth
-> I pick up the pen and sign the leave. My hand is steady; I check, the way I'd check a patient's. Instruments tomorrow would show what she is, and I won't hand Jericho that. And three days of watching her go under tells me rest isn't only cover. Then I turn the paper to face Ahdia and ask, "When did you last sleep?" I want her to hear it from her friend before her medic. Tonight the callouts are mine alone, and I need her to know I chose that.
 
-**What happens.** Signed, filed before noon, and the examination is off. The room hears that she chose it, and nobody argues. It is the best-made decision of the campaign so far.
+> I hold out the pen and Ahdia takes it. She writes one word on Dr. Jericho's form, No, and her name under it. Instruments tomorrow would show what she is, and I won't hand Jericho that. Then I ask her, "When did you last sleep?" I want her to hear it from her friend before her medic. She says she's tired. She says she's been tired since Geneva, and she's going to go lie down. We can keep using the front room, she says. Just don't knock. So tonight the callouts are mine, and I tell her that's fine, because I need her to believe it.
+
+**What happens.** It is filed before noon and the examination is off. She walks down the hall, and they hear the bedroom door shut and the television come on. Everyone in the room takes it for grief. Nobody goes after her.
 
 ### Ryu
-> I call Ahdia. Not a text; a text is a record, and I have made enough of those. I give her three facts in order: Dr. Jericho's office pulled her file before the hold was signed, the file they are reading is the one I wrote, and medical leave signed by noon is the only thing keeping instruments off her tomorrow. I ask her to sign it. Her treatments continue through me regardless, and I say that too. If she is examined, my numbers fail in front of her, and I would be standing in the room.
+> I call Ahdia. Not a text; a text is a record, and I have made enough of those. I give her three facts in order: Dr. Jericho's office pulled her file before the hold was signed, the file they are reading is the one I wrote, and a refusal in her own hand by noon is the only thing keeping instruments off her tomorrow. I ask her to write it. Her treatments continue through me regardless, and I say that too. If she is examined, my numbers fail in front of her, and I would be standing in the room.
 
-**What happens.** A call is a record too. It went out on a CADENS handset, and the science office, which watches all traffic, has the time and the length of it: Dr. Matsuda phoned the asset an hour before her leave began. His access is suspended pending review by lunch.
+**What happens.** A call is a record too. It went out on a CADENS handset, and the science office, which watches all traffic, has the time and the length of it: Dr. Matsuda phoned the patient an hour before she refused. His access is suspended pending review by lunch.
 
 ### Bourn
 > I take a clean sheet of letterhead and answer Dr. Matsuda in my own hand: two officers hold system-level authority to order a gap in the log, I am one, and I gave no such order. I sign it, date it, note the hour, and file a copy under my own seal before sending the original to him by hand. I do not name the second officer on paper. If the gap was ordered, it was ordered from my level, and I want my denial on record before noon, while the record is still mine to make.
@@ -3503,17 +3506,17 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 **What happens.** The original never reaches him. With his access under review, his correspondence is routed to the reviewing office, which is the science office. Dr. Jericho reads a signed letter from the Director saying there are two people who could have ordered the gap and she is not the one.
 
 ### Ben
-> I clear my throat and put my copy of the clinic log on the table beside the leave paper. Here's what we know for certain: forty seconds are unaccounted for, Jericho's explanation doesn't cover them, and his office is the one holding her file. So before any pen moves, I ask Ruth to write the gap and his explanation into the leave form itself, dated, in her hand as medic. If Ahdia goes dark tonight, the record doesn't. I won't have her filed as the answer to a question nobody asked.
+> I clear my throat and put my copy of the clinic log on the table beside the form. Here's what we know for certain: forty seconds are unaccounted for, Jericho's explanation doesn't cover them, and his office is the one holding her file. So before any pen moves, I ask Ahdia to write the gap and his explanation under her answer, dated, in her own hand. If Ahdia goes dark tonight, the record doesn't. I won't have her filed as the answer to a question nobody asked.
 
-**What happens.** Ruth writes it in. The leave form that takes Ahdia off the board carries, in the same ink, the forty seconds and Jericho's explanation for them, and it is now in Bourn's sealed record.
+**What happens.** She writes it in. The form that keeps her out of Dr. Jericho's office carries, in the same ink, the forty seconds and Jericho's explanation for them, and it is now in Bourn's sealed record.
 
 ### Victor
-> I put my hand flat on the table beside the leave paper, not on the pen, and I tell the room what I have told nobody. Yesterday at that door I was more afraid than I have ever been, and it is still loud this morning, with every child safe at home. I say it now, before anyone signs, because that fear wants Ahdia one word away tonight, and it would argue in my voice. She should be safe, and I am scared. Both things are true. I want the room to know which one is talking.
+> I put my hand flat on the table beside the form, not on the pen, and I tell the room what I have told nobody. Yesterday at that door I was more afraid than I have ever been, and it is still loud this morning, with every child safe at home. I say it now, before anyone writes, because that fear wants Ahdia one word away tonight, and it would argue in my voice. She should be safe, and I am scared. Both things are true. I want the room to know which one is talking.
 
 ### Eidolon
 > I do not reach for the one I cannot read. I reach for the two I already hold, and in each I find the fear that is about tonight, about sending her away, and I turn it up, slowly, while the pen still lies on the table. I did not put it there. It is theirs. I want it loud enough to show in their faces and their hands. I cannot hear her. So I will learn her the only way left: by what she does when the people around her are afraid.
 
-**What happens.** Victor says it, and then the fear does what he warned it would. It argues in his voice. He asks her not to go after she has already signed, and the room hears a tired man who had a hard afternoon. Nobody hears that something is being done to him. Eidolon learns one thing about the one it cannot read: with two people afraid in front of her, she made a joke, signed first, and did not look at either of them. The cost to Eidolon is Leah, who sat beside Victor while it happened and recognised the feeling from the outside.
+**What happens.** Victor says it, and then the fear does what he warned it would. It argues in his voice. He asks her not to go after she has already written it, and the room hears a tired man who had a hard afternoon. Nobody hears that something is being done to him. Eidolon learns one thing about the one it cannot read: with two people afraid in front of her, she made a joke, wrote first, and did not look at either of them. The cost to Eidolon is Leah, who sat beside Victor while it happened and recognised the feeling from the outside.
 
 ### Leah
 > I call the producer back before my hands can talk me out of it. "Yes, I'll answer him on air. From your studio, not his stage. The answer is no, and I'd like to say why in my own words." My pulse is in my throat. Strangers have my full name now, and standing beside Kain would mean being looked at on his terms again, smiling the way I know how. I was invisible my whole life and it never kept me safe. I say it where Victor can hear me, because his quiet scares me more than the cameras.
@@ -3521,7 +3524,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 **What happens.** She says no on air, in a studio, in her own words, an hour before he walks on stage. It runs opposite his rally.
 
 ### Tess
-> I put my phone face-up on the table next to the leave paper and play the side-by-side for the room, clocks running. Then I say the part nobody asked: it's cut from the half of the file I kept back from Jericho, so the second it airs, he knows. I'm asking the squad before I send it anywhere. Ahdia's about to go dark on my account or his, and Leta stood at that door yesterday on an unanswered question. I'm done making calls alone that other people pay for.
+> I put my phone face-up on the table next to the form and play the side-by-side for the room, clocks running. Then I say the part nobody asked: it's cut from the half of the file I kept back from Jericho, so the second it airs, he knows. I'm asking the squad before I send it anywhere. Ahdia's about to go dark on my account or his, and Leta stood at that door yesterday on an unanswered question. I'm done making calls alone that other people pay for.
 
 **What happens.** The room says send it, and it goes to the same news desk that ran Ben's log. The cost is the one she named: Jericho now knows she kept half. And asking the room took the morning. Leta's text is still unanswered.
 
@@ -3544,13 +3547,13 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 # Part 3: Without Ahdia
 
 
-## 25. One week into the leave [Campaign, beat 17]
+## 25. One week behind the door [Campaign, beat 17]
 
 ### Ruth
 
-> Today's food is on her mat and yesterday's is gone. The television was going behind the door. I didn't knock. That is the rule, and I'm the one who signed it.
+> Today's plate is on the floor outside her bedroom and yesterday's is empty beside it. The television was going behind the door. I didn't knock. She asked us not to, and I'm the one who told the others to give her room.
 >
-> Back here I hang up my keys and count four in my front room, with nothing on the board to count them for. Leah's shoulders are down, for once. Ben is sitting easier. Victor has the chair by the window and his hands are empty on his knees. A week now, and the children's classes are still shut.
+> I carry the empty back up the hall and count four in Ahdia's front room, with nothing on the board to count them for. Leah's shoulders are down, for once. Ben is sitting easier. Victor has the chair by the window and his hands are empty on his knees. A week now, and the children's classes are still shut.
 >
 > I make two cups of tea, carry them over, and hold one out until he has to take it. Then I sit on the windowsill beside him.
 >
@@ -3560,9 +3563,9 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 ### Ben
 
-> Inventory. Six in the evening. Nothing on the board. Four minutes late to a warehouse fire two nights ago. Ruth running every callout alone, then carrying a plate across town on top of it.
+> Inventory. Six in the evening. Nothing on the board. Four minutes late to a warehouse fire two nights ago. Ruth running every callout alone, then carrying a plate down that hall on top of it.
 >
-> I get up from her kitchen chair, left side only a little slow now, and open the notebook on the counter to a clean page. Date and hour at the top. Under it I rule two columns: call received, wheels moving.
+> I get up from the kitchen chair, left side only a little slow now, and open the notebook on the counter to a clean page. Date and hour at the top. Under it I rule two columns: call received, wheels moving.
 >
 > I clear my throat. "Ruth. Here's what we know for certain. We lost four minutes, and I can't tell you where, because nobody wrote it down. I jump three feet these days. I can still keep a clock. Next call, you run it and I log it, start to finish. Walk me through the fire first. When did the call reach you, and who did you ring first?"
 >
@@ -3574,11 +3577,11 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 > Nothing on the board. I check it twice anyway. An empty evening is still somebody's evening to use.
 >
-> Ruth comes in with the empty bag folded flat in her hand. So the food went in again. I don't ask about the curtains.
+> Ruth comes back up the hall with an empty plate. So the food went in again. I don't ask what she heard.
 >
 > On my phone the accounts have Leta's building up again, the same photograph, a new caption. Kain said her name at lunch. He'll say it tomorrow.
 >
-> I close the phone and get my jacket off the back of Ruth's chair.
+> I close the phone and get my jacket off the back of a chair.
 >
 > "I'm going to Leta's. I've been there most nights this week, and I should have said so before now." I wait a second. "If you call it tonight, Ruth, that's where I'm coming from. Her block, on foot to the corner, then the finger. So you all know which door to knock on if I don't answer."
 >
@@ -3588,13 +3591,13 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 ### Victor
 
-> Ruth comes in with the empty bag folded in her hand. So the food went in again. I watch that bag longer than I should.
+> Ruth comes back up the hall with the empty plate in her hand. So the food went in again. I watch that plate longer than I should.
 >
-> I get up from beside Leah, slow, the shoulder complaining, and go to Ruth's kitchen. I take down her big pot and set it on the stove, and I start on an onion, because my hands want a job.
+> I get up from beside Leah, slow, the shoulder complaining, and go to the kitchen. I take down the big pot and set it on the stove, and I start on an onion, because my hands want a job.
 >
 > Then to the room, not loud.
 >
-> "Here's the thing about that morning. I told you the fear would argue in my voice, and it did. I asked her not to go, after she had signed." I let that sit. "It's still here. The classes are still closed. And I won't stand at her door. Ruth, let me cook what you carry tomorrow. Would you take it?"
+> "Here's the thing about that morning. I told you the fear would argue in my voice, and it did. I asked her not to go, after she had already said it." I let that sit. "It's still here. The classes are still closed. And I won't stand at her door. Ruth, let me cook what you carry tomorrow. Would you take it?"
 >
 > I keep cutting, and I wait.
 
@@ -3602,11 +3605,11 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 ### Leah
 
-> I found my spot by Ruth's door the first night we met here, and I'm in it now. Ruth has just come back from Ahdia's. I don't ask about the curtains.
+> I'm in my spot by the penthouse door. Ruth has just come back from the other one, at the end of the hall. I don't ask.
 >
 > Victor is across the room. I've watched him all week. He hasn't reopened the classes, and nobody has asked him why.
 >
-> I leave the wall and sit down next to him, on the side away from the door. I hesitate. "The morning she signed, when you asked her not to go. The room heard you being tired. I didn't. I know what it is when the fear uses your voice and sounds reasonable. Mine tells me to leave rooms." My mouth is dry. "I'm not asking you to open the school. I'm asking what yours has been saying to you this week."
+> I leave the wall and sit down next to him, on the side away from the door. I hesitate. "The morning she shut that door, when you asked her not to. The room heard you being tired. I didn't. I know what it is when the fear uses your voice and sounds reasonable. Mine tells me to leave rooms." My mouth is dry. "I'm not asking you to open the classes. I'm asking what yours has been saying to you this week."
 >
 > I put my hand, palm up, on the cushion between us.
 
@@ -3656,7 +3659,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 >
 > I write, by hand, one copy for the sealed record and one for my pocket:
 >
-> "Dr. Matsuda is designated treating physician to Ms. Bacchus for the term of her medical leave, by the Director. His suspension is a matter for review. Her care is a matter for me."
+> "Dr. Matsuda remains treating physician to Ms. Bacchus under this agency's contract, by order of the Director. His suspension is a matter for review. Her care is a matter for me."
 >
 > I sign both, put on my coat, and say to my assistant: "Dr. Matsuda's home address, please. I am delivering this myself."
 
@@ -4069,7 +4072,7 @@ Not yet.
 
 ## 28. Webb walks free [Draft, ch. 5]
 
-Morning after the mob attack. The team had gathered at the safe house, still bruised, still processing. Someone turned on the news.
+Morning after the mob attack. The team had gathered at the penthouse, still bruised, still processing. Someone turned on the news.
 
 "Breaking: Grand jury decision in the Isaiah Bennett case..."
 
@@ -4095,7 +4098,7 @@ She broke down. Her daughter, Kiana, supported her.
 
 "What more could he have done? How was he supposed to survive being Black and right?"
 
-In the safe house, the team watched in heavy silence. Then the screen cut to a police union press conference. Officer Marcus Webb at the podium—white, mid-thirties, tactical unit.
+In the penthouse, the team watched in heavy silence. Then the screen cut to a police union press conference. Officer Marcus Webb at the podium—white, mid-thirties, tactical unit.
 
 "Grateful for the thorough investigation. Difficult circumstances. I feared for my life."
 
@@ -4169,7 +4172,7 @@ Officer Marcus Webb walking out of the courthouse. Free. Badge and gun returned.
 
 Isaiah's family grieving on the steps. Justice denied.
 
-Go Squad in the safe house. Still hurt from the mob. Now watching the system declare itself.
+Go Squad in the penthouse. Still hurt from the mob. Now watching the system declare itself.
 
 Ahdia in her apartment. Isolated. News coverage playing without sound.
 
@@ -5793,7 +5796,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 ### Ruth
 
-> Coats on, and I count them at my own front door. Four. I have set the plan and said it twice. Nothing left on the board to write.
+> Coats on, and I count them at the penthouse door. Four. I have set the plan and said it twice. Nothing left on the board to write.
 >
 > Except one thing I have let sit for two weeks. I told Victor no like he was reaching for a scalpel. Then I heard what he said to Leah about that door, in the voice he uses for parents, and I still said nothing.
 >
@@ -5801,7 +5804,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 >
 > "Victor. I was sharp with you, and I've carried it since. Tomorrow's is yours to cook. I'll still walk it to her door. Tonight I've put you at the east exit, where ten thousand people come out. Tell me straight, before we go: can you stand at a door for me?"
 
-**What happens.** He takes the container, and he answers this time: yes, he can stand at a door for her. The cost is the rest of his answer, which she now has to carry out of the flat with her.
+**What happens.** He takes the container, and he answers this time: yes, he can stand at a door for her. The cost is the rest of his answer, which she now has to carry out of the penthouse with her.
 
 ### Ben
 
@@ -5817,7 +5820,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 ### Tess
 
-> Coat on. Leta's address is still on Ruth's board under my name, in Ruth's handwriting.
+> Coat on. Leta's address is still on the board under my name, in Ruth's handwriting.
 >
 > Two more envelopes have come to that address. Photographs of Korede. His school gate. His bus stop. Leta told me. She hasn't told him.
 >
@@ -5831,19 +5834,19 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 ### Victor
 
-> Coat on, keys in my hand. Ruth asked me two things two weeks ago and I went to her stove instead. I have owed her since.
+> Coat on, keys in my hand. Ruth asked me two things two weeks ago and I went to the stove instead. I have owed her since.
 >
 > I don't go to the door yet. I cross to her, slow, the shoulder complaining, and stand beside her at the board, not in front of it.
 >
-> "Here's the thing about what you asked me. I haven't slept a night through since I stood at that door. And the school is shut because I'm afraid of it. Nobody is keeping it closed but me." I let that sit. "You're putting me at an exit with ten thousand people coming through it. I can do that, and I'm tired. Both. You should know what you're sending. Do you still want me there with Leah?"
+> "Here's the thing about what you asked me. I haven't slept a night through since I stood at that door. And the classes are shut because I'm afraid of them. Nobody is keeping them closed but me." I let that sit. "You're putting me at an exit with ten thousand people coming through it. I can do that, and I'm tired. Both. You should know what you're sending. Do you still want me there with Leah?"
 >
 > I wait.
 
-**What happens.** She hears all of it, the sleep and the school and "nobody is keeping it closed but me," and she says yes, she still wants him there, with Leah. The cost is hers and his both: she knows exactly what she is sending to that exit, and she sends it.
+**What happens.** She hears all of it, the sleep and the classes and "nobody is keeping them closed but me," and she says yes, she still wants him there, with Leah. The cost is hers and his both: she knows exactly what she is sending to that exit, and she sends it.
 
 ### Leah
 
-> My coat is on and I'm at my spot by Ruth's door, which tonight is also the way out. East exit, with Victor. I asked for a door once, and he ended up standing at it alone.
+> My coat is on and I'm at my spot by the door, which tonight is also the way out. East exit, with Victor. I asked for a door once, and he ended up standing at it alone.
 >
 > Two weeks ago he told me what his fear says, with his back to the room, in the voice he uses for parents. I've turned it over every day since.
 >
@@ -5923,7 +5926,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 ## 37. Two Kains [Campaign, beat 19]
 
-**The quiet stretch .** Three weeks pass inside the call. Ahdia is on leave behind a shut door, the squad's callouts are slower and smaller without her, Kain keeps saying Leta's name and leads every poll, Ryu is suspended, Victor's classes stay closed, and the overseas news grows from a crawl to three rulers nobody can find. No turns were taken for this stretch.
+**The quiet stretch .** Three weeks pass inside the call. Ahdia stays behind her bedroom door and the squad lets her, the squad's callouts are slower and smaller without her, Kain keeps saying Leta's name and leads every poll, Ryu is suspended, Victor's classes stay closed, and the overseas news grows from a crawl to three rulers nobody can find. No turns were taken for this stretch.
 
 **The call.** At the Civic Center, in front of ten thousand people, Kain stops in the middle of a sentence and goes down for good. Ninety seconds later, behind the stage, he gets out of a car.
 
@@ -5954,7 +5957,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 > Ten thousand chests, one fear, the same shape in each: he is not getting up. I did not put it there. I lay myself across the whole floor of this place, where the first panic happened, and I turn that one fear up, all of it at once, a hand on a single dial. The small strange fear behind the stage I leave for later. Nothing this large has been offered to me since that first night. I want to know how loud one fear can go.
 
 ### Victor
-> I plant myself in the mouth of the east exit and raise both arms, palms open, facing the crowd. "Walk with me. Families first. There's room, there's time." I say it slow and low, the way I talk to a class of six-year-olds, and I start waving the nearest parents through, the ones with children on their shoulders. Ten thousand people are deciding what they are. I closed my academy because I couldn't keep children safe there. I can hold this one door open, and keep it calm.
+> I plant myself in the mouth of the east exit and raise both arms, palms open, facing the crowd. "Walk with me. Families first. There's room, there's time." I say it slow and low, the way I talk to a class of six-year-olds, and I start waving the nearest parents through, the ones with children on their shoulders. Ten thousand people are deciding what they are. I closed my classes because I couldn't keep children safe there. I can hold this one door open, and keep it calm.
 
 ### Leah
 > I take Victor's hand, the one that would curl, and hold it open against my palm. "That fear is yours, and something is turning it up. I've watched it from the outside. Stay with me." Then, on comms, careful: "Ruth, three weeks ago the breath came back all at once. Tonight it never came. Whatever Tess and Ben are seeing behind the stage, I don't think the man under the jacket is getting up." I stay at the exit, because ten thousand people are about to need a door, and I know where every one is.
@@ -5985,13 +5988,13 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 > I tie off a sling on a boy's arm and tell him to keep the elbow still. My hands know this work. The rest of me is counting three where there should be four, and I have no door to knock on for Ben.
 >
-> There is one door I do know about. When I called Ryu back he was standing outside Ahdia's, at night, with a medical case. I signed the paper that says nobody calls on her, and I never wrote him an exception.
+> There is one door I do know about. When I called Ryu back he was standing outside Ahdia's bedroom, at night, with a medical case. She asked all of us not to knock, and nobody told me she'd made an exception for him.
 >
 > I can't leave these people. I key the channel with my wrist, gloves still on.
 >
-> "Tess. Ryu Matsuda is at Ahdia's door with a case in his hand. I can't go. Get where you can see that door, and don't knock. Tell me whether she opens it, and what he takes out."
+> "Tess. Ryu Matsuda is at Ahdia's door with a case in his hand. I can't go. Get where you can see her window, and stay out of sight. Tell me whether she lets him in, and what he takes out."
 
-**What happens.** Tess gives her three minutes and a clean answer from a roofline across the street: the door opened a hand's width, Ahdia's face in the gap, pale, in a blanket; he went in; through the edge of the curtain, a swab, a line, tape. A doctor and a patient. Ruth has it without leaving the pavement, and it is exactly what a medic would expect to see.
+**What happens.** Tess gives her three minutes and a clean answer from a roofline across the street: the bedroom door opened a hand's width, Ahdia's face in the gap, pale, in a blanket; he went in; through the edge of the curtain, a swab, a line, tape. A doctor and a patient. Ruth has it without leaving the pavement, and it is exactly what a medic would expect to see.
 
 ### Ben
 
@@ -6089,7 +6092,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 >
 > I will not leave it off. Three weeks ago I learned what a gap looks like, and I will not make one of my own tonight, forty seconds or one line. But these instruments recorded to my sealed record and to no node of the science office's. What I write here, they do not read unless I release it.
 >
-> I write, by hand: "FAERIS unit, stage lighting, present for the whole of the event. Assignment: Ms. Bacchus, on medical leave by my order. Entered by the Director. Held under seal pending my interview of the asset. No office acts on this entry without my signature."
+> I write, by hand: "FAERIS unit, stage lighting, present for the whole of the event. Assignment: Ms. Bacchus, who withdrew from all contract work three weeks ago. Entered by the Director. Held under seal until I have spoken with her. No office acts on this entry without my signature."
 >
 > I hold the pen out to the duty officer. "Sign under me, with the time. Then you drive me to Ms. Carter."
 
@@ -6102,27 +6105,27 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 ### Ruth
 
-> Ben comes through my door on his own feet, and I look him over before I let myself breathe. No limp. Both hands open. He's guarding the ribs no worse than yesterday. Five. I have five in this room.
+> Ben comes through the penthouse door on his own feet, and I look him over before I let myself breathe. No limp. Both hands open. He's guarding the ribs no worse than yesterday. Five. I have five in this room.
 >
-> So that leaves the one I haven't counted. A swab, a line and tape. That's a draw or a drip, and nobody puts either in my patient without my name on the order. I signed the paper that keeps us all off that door. I never signed one that keeps her medic out.
+> So that leaves the one I haven't counted. A swab, a line and tape. That's a draw or a drip, and nobody puts either in my patient without my name on the order. She asked us to stay off that door. I'm still her medic.
 >
-> I lift the med bag off its hook and put the strap over my shoulder. My keys are already in my other hand.
+> I lift the med bag off its hook and put the strap over my shoulder.
 >
-> "Ben, sit down and eat something. I'm going to Ahdia's, and this time I'm knocking. Tess, before I go: was that line going in, or was he taking something out?"
+> "Ben, sit down and eat something. I'm going down that hall, and this time I'm knocking. Tess, before I go: was that line going in, or was he taking something out?"
 
-**What happens.** Tess answers at once: going in. And Ruth goes, and knocks, and the door opens on the chain. A face in the gap, pale, hair flat on one side, a rerun going behind her. Ruth gets two fingers on a wrist through a hand's width of door and counts for a full minute. It is slow and thin and it is a pulse. She is told to come back after two. She leaves the food on the mat.
+**What happens.** Tess answers at once: going in. And Ruth goes, and knocks, and the bedroom door opens a hand's width. A face in the gap, pale, hair flat on one side, a rerun going behind her. Ruth gets two fingers on a wrist through the gap and counts for a full minute. It is slow and thin and it is a pulse. She is told to come back after two. She leaves the food on the floor.
 
 ### Ben
 
 > Inventory. Six in the morning. Five of us in one room. My phone in Harding Kain's pocket. The notebook still in my jacket, because in a whole night nobody looked.
 >
-> I don't sit. I take the notebook out and open it on Ruth's counter to a clean page. Date and hour at the top.
+> I don't sit. I take the notebook out and open it on the counter to a clean page. Date and hour at the top.
 >
 > I clear my throat. "Before anything else. Here's what we know for certain. Kain came into that room himself. He sat across from me and watched my film on my phone, both of him in one shot. He asked one question: who did I send it to. I didn't answer. He kept the phone. Ruth, your number isn't under any name in it. Is there a second copy anywhere that isn't on you?"
 >
 > I start writing down his question, word for word, while I still have it.
 
-**What happens.** Nobody answers him. Ruth has the med bag on her shoulder and is gone while he is still writing the question down, and the only copy of his film goes down the stairs in her coat pocket. When she comes back it is the first thing he asks again, and by then he has decided for himself what a careful man does with the only copy.
+**What happens.** Nobody answers him. Ruth has the med bag on her shoulder and is gone while he is still writing the question down, and the only copy of his film goes down the hall in her coat pocket. When she comes back it is the first thing he asks again, and by then he has decided for himself what a careful man does with the only copy.
 
 ### Tess
 
@@ -6130,7 +6133,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 >
 > I stood outside that building all night with two men on the door and never found the room. He was in it. That goes on the list.
 >
-> I don't say any of that. I put my phone on Ruth's table, face up, the cuff frame open on it. A hand at the black car, straightening a cuff, while the body is still on the stage.
+> I don't say any of that. I put my phone on the table, face up, the cuff frame open on it. A hand at the black car, straightening a cuff, while the body is still on the stage.
 >
 > "Ben. Sit down before you fall down." I wait a second. "Kain watched your film and asked who it went to. So he knows it exists and he doesn't know where it is. This one came off the public broadcast. Korede found it." I turn the phone toward him. "Is that the cufflink that sat across the table from you?"
 
@@ -6138,7 +6141,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 ### Victor
 
-> Ben is in the doorway with the night still on him. I get up from beside Leah, slow, the shoulder complaining, and pull a chair out from Ruth's table for him. I stay standing, my hand on the back of it.
+> Ben is in the doorway with the night still on him. I get up from beside Leah, slow, the shoulder complaining, and pull a chair out from the table for him. I stay standing, my hand on the back of it.
 >
 > I held a child's head still last night. My hands have been empty since, and one thought has had all that room.
 >
@@ -6156,7 +6159,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 >
 > I stay standing, away from the wall.
 
-**What happens.** She says it anyway, standing, away from the wall, with that going on inside her, and Ruth stops in the doorway with her keys to hear it through. "Say it to all of us when I'm back. I want everyone sitting down." It is in the room now. What it took to get it there, only she knows.
+**What happens.** She says it anyway, standing, away from the wall, with that going on inside her, and Ruth stops in the hallway with her bag to hear it through. "Say it to all of us when I'm back. I want everyone sitting down." It is in the room now. What it took to get it there, only she knows.
 
 ### Leta
 
@@ -6180,7 +6183,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 >
 > "To Bukowski, and nobody else. Not the door, not a neighbor. His hand. You don't wait for a reply and you don't answer questions. If he asks who sent you, you say Harding Kain, and you say it politely."
 
-**What happens.** It reaches his hand. Ben goes home for a clean shirt and finds the courier on his own step. He carries the envelope back to Ruth's and opens it there: money for the film, more than he has seen in one place, and his silence with it.
+**What happens.** It reaches his hand. Ben goes home for a clean shirt and finds the courier on his own step. He carries the envelope back to the penthouse and opens it there: money for the film, more than he has seen in one place, and his silence with it.
 
 ### Eidolon
 
@@ -6188,7 +6191,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 >
 > The woman has a word for me. A hand on a dial. She can tell when hers moves, so I do not move it. I leave it exactly where it sits.
 >
-> Five in the small flat, and no sleep in any of them. She has said it to one. She has not said it to the room. What is said aloud here goes out of my hands, so I must be there before her mouth is.
+> Five in the high apartment, and no sleep in any of them. She has said it to one. She has not said it to the room. What is said aloud here goes out of my hands, so I must be there before her mouth is.
 >
 > I come in the way cold comes under a door and I listen beside the thing she is holding back. If there is a fear in the not-saying, of how four tired faces will look at her when she does, it is hers. I find its edge and I turn it up.
 
@@ -6202,7 +6205,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 >
 > "Ms. Carter. Bring me last night's film, yourself, this morning. I intend to lay it beside my record before the oversight board. And when you come, I will ask you about a FAERIS unit in the stage lighting, assigned to Ms. Bacchus. I want your answer before any other office knows there is a question."
 
-**What happens.** She gets Carter on the first ring, on those same stairs. Carter says yes to the film. To the question about the lights she says the only true thing she has: she knows nothing about it, and she has just come from that door. Bourn believes her, and the line stays under seal. Ruth walks home with a second thing to carry.
+**What happens.** She gets Carter on the first ring, in that same hallway. Carter says yes to the film. To the question about the lights she says the only true thing she has: she knows nothing about it, and she has just come from that door. Bourn believes her, and the line stays under seal. Ruth walks back to the others with a second thing to carry.
 
 **So.** Half past eight. Ruth is back with a pulse, a text and a question about a light. The courier's envelope is open on her table and Bourn's offer is in her head.
 
@@ -6230,7 +6233,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 **What happens.** He hands it in at the front desk, because the Director is in a meeting, and anomaly material entering the building goes to the science office for review before it goes anywhere else. For the second time in five weeks he has put the squad's case, in his own handwriting, on Dr. Jericho's desk.
 
 ### Bourn
-> I do not hand Dr. Jericho the record, and I do not refuse him. I take a fresh incident form and enter the third item myself, in ink: a FAERIS unit over that stage, assigned to Ms. Bacchus, on medical leave. Then I enter his visit: eight o'clock, his request to review anomaly data before it leaves the building, his words as near as I can set them down. I sign and time it. Thirty years taught me that what is written first is what a board believes. If my record is to be reviewed, the review itself goes on the record.
+> I do not hand Dr. Jericho the record, and I do not refuse him. I take a fresh incident form and enter the third item myself, in ink: a FAERIS unit over that stage, assigned to Ms. Bacchus, who has done no contract work in three weeks. Then I enter his visit: eight o'clock, his request to review anomaly data before it leaves the building, his words as near as I can set them down. I sign and time it. Thirty years taught me that what is written first is what a board believes. If my record is to be reviewed, the review itself goes on the record.
 
 **What happens.** Her record stands, with his request written into it, and the oversight board agrees to a hearing. She does not have Ben's footage to put beside it.
 
@@ -6246,7 +6249,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 > I take my weight off the steady man. His fear for children holds itself up; it does not need me. I settle on the woman beside him and find what is already in her: the fear of choosing wrong. Two offers on the table, and she has a third choice nobody else carries, whether to say aloud what she felt. I turn that one fear up, slow, the way she would turn it herself. She has felt me from outside. I want to know if she can tell me from the inside. A named thing can be refused.
 
 ### Leah
-> I ask Ruth to open comms to everyone, and I say the thing I have only said in pieces. "Something turns up fear that is already there. It did it to me when my face was on every screen. It did it to Victor at his academy door. Last night it did it to ten thousand people." Then I ask for the job: let me say it on air before noon, in my own name: Harding Kain tried to buy a film, and my friend isn't selling. They believe me, and I have told him no once. Ben shouldn't have to do it by himself.
+> I ask Ruth to open comms to everyone, and I say the thing I have only said in pieces. "Something turns up fear that is already there. It did it to me when my face was on every screen. It did it to Victor at the community center door. Last night it did it to ten thousand people." Then I ask for the job: let me say it on air before noon, in my own name: Harding Kain tried to buy a film, and my friend isn't selling. They believe me, and I have told him no once. Ben shouldn't have to do it by himself.
 
 **What happens.** She says it to all of them, and she says it while it is being done to her. The whole squad now knows there is something that turns fear up. Eidolon has its answer, and the answer is the cost: she can tell. Her own cost comes at noon. She goes on air to refuse an offer that, a few minutes later, Kain says was never made.
 
@@ -6268,15 +6271,15 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 >
 > I sigh, take my phone out, open it to Ryu's message and set it on the table between the bread and Ben's elbow, where all four can read it.
 >
-> "That came at midday. I haven't shown anyone, and I should have. I signed the paper that keeps us off her door. I'm her medic, and I'm going over tonight with my bag to put my own hands on her. Tess, will you walk me there?"
+> "That came at midday. I haven't shown anyone, and I should have. She asked us to leave that door alone, and I've let that be enough. I'm her medic, and I'm going down that hall tonight with my bag to put my own hands on her. Tess, will you come with me?"
 
-**What happens.** All four read it, and not one of them looks at her the way she expected. Ben says, "Then go." She goes alone, because Tess is owed elsewhere, with her bag on her shoulder. At the penthouse door she meets Ryu Matsuda coming out. He shows her tonight's reading without being asked, and it is low and it is honest, and behind the door, under the game show, she can hear someone asleep. A medic does not wake a patient who is finally sleeping. She stands there a minute with her hand up, and lowers it herself.
+**What happens.** All four read it, and not one of them looks at her the way she expected. Ben says, "Then go." She goes alone, because Tess is owed elsewhere, with her bag on her shoulder. At the bedroom door she meets Ryu Matsuda coming out. He shows her tonight's reading without being asked, and it is low and it is honest, and behind the door, under the game show, she can hear someone asleep. A medic does not wake a patient who is finally sleeping. She stands there a minute with her hand up, and lowers it herself.
 
 ### Ben
 
 > Inventory. Eight in the evening. Four days. A board ready to hear Bourn, and nothing of mine to put beside her record. My film on Jericho's desk, my handwriting on the envelope, for the second time in five weeks. At noon, my name.
 >
-> I don't sit. I put my fork down, take the notebook out of my jacket and open it on Ruth's table to a clean page. Date and hour at the top.
+> I don't sit. I put my fork down, take the notebook out of my jacket and open it on the table to a clean page. Date and hour at the top.
 >
 > I clear my throat. "Before anyone eats. I left while this room was still talking, and I handed it to a front desk. I knew where that desk sends things. That one's mine. Put it on the record. Tess, you kept the original and you were right. I'm asking you for one more copy. This time I wait outside Bourn's door until she opens it, and it goes into her hand."
 >
@@ -6286,7 +6289,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 ### Tess
 
-> Eight, by my phone. I told Leta eight, and I'm still standing in Ruth's kitchen with a plate I haven't touched.
+> Eight, by my phone. I told Leta eight, and I'm still standing in Ahdia's kitchen with a plate I haven't touched.
 >
 > The frame is on every screen in the city. Thirty people carried it out of her front room, and Kain answered by naming Ben. He'll name somebody else tomorrow. It will keep.
 >
@@ -6298,11 +6301,11 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 >
 > I look at Ruth first.
 
-**What happens.** Each of them says it, one at a time, out loud: yes. Ruth first. For the first time since the shooting she walks out of that flat with all five names to give and leave to give them.
+**What happens.** Each of them says it, one at a time, out loud: yes. Ruth first. For the first time since the shooting she walks out of that room with all five names to give and leave to give them.
 
 ### Victor
 
-> Dinner is on Ruth's table and I haven't lifted a fork. The paper is folded in my shirt pocket. It has been there since the hospital.
+> Dinner is on the table and I haven't lifted a fork. The paper is folded in my shirt pocket. It has been there since the hospital.
 >
 > I take it out, slow, the shoulder complaining, and unfold it flat beside my plate, where Leah can read it and anybody else who wants to.
 >
@@ -6314,7 +6317,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 ### Leah
 
-> Ruth's table is laid and my spot by the door is empty. I leave it empty. I carry two plates over and sit down next to Ben, on the side away from the door, and put one in front of him.
+> The table is laid and my spot by the door is empty. I leave it empty. I carry two plates over and sit down next to Ben, on the side away from the door, and put one in front of him.
 >
 > I hesitate. "Ben, I don't want to speak over you. At noon I said no on air to an offer he then said was never made, so tonight I'm the woman who invented it. And you're the man who films grieving families. He did both inside the same hour." My mouth is dry. "I know the first night of having your name on a screen. The dial was on me this morning while I told you all about it. If it starts using your voice tonight, say so out loud. I'll be sitting here."
 >
@@ -6374,7 +6377,7 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 **What happens.** He does not release it. He takes her pen and writes on the line, in a clear hand, that the material is under review by the science office as anomaly evidence, and signs it, with the time. It is the first thing he has put his name to in five weeks. She has his refusal in writing. She does not have the film.
 
-**So.** Midnight. Ahdia is asleep on a line. Ruth has gone home without knocking. Leta knows everything. Victor is awake with four names. The city wants to know who died on the stage.
+**So.** Midnight. Ahdia is asleep on a line. Ruth has let her sleep. Leta knows everything. Victor is awake with four names. The city wants to know who died on the stage.
 
 
 ## 42. Ruth runs [Draft, ch. 7]
@@ -6447,19 +6450,19 @@ Three days after round 15.
 >
 > Ryu's text is still on my phone. I read it again anyway. Last time I stood at her door, looked at his reading, listened to her sleep, and called that enough. It was his screen. He told me himself not to trust it.
 >
-> I take the med bag off its hook, check the strap by feel, and put it over my shoulder. My keys are in my other hand.
+> I take the med bag off its hook, check the strap by feel, and put it over my shoulder.
 >
-> "Go and sit down with Leta's people, all four of you. I'm going to Ahdia's first, and this time I'm waking her. I want my own hands on her before tomorrow. Tess, will you tell Leta I'm coming late?"
+> "Go on ahead, all four of you. I'm going down that hall first, and this time I'm waking her. I want my own hands on her before tomorrow. Tess, will you tell Leta I'm coming late?"
 
-**What happens.** Nobody argues. Ben says, "Go," the same as last time, and this time she means to use it. She is on the pavement with the bag on her shoulder and the keys in her hand when her phone and every phone on the street go off together. Kain has called a march to Leta's block, tonight, now. She stands with the car door open for the length of one breath. Then she says it aloud, to nobody, so that it is said: tomorrow, after the polls, alone, and she wakes her. She turns the car toward the block.
+**What happens.** Nobody argues. Ben says, "Go," the same as last time, and this time she means to use it. She is at the bedroom door with her hand up when every phone in the penthouse goes off together. Kain has called a march to Leta's block, tonight, now. She stands there for the length of one breath. Then she says it to the door, low, so that it is said: tomorrow, after the polls, alone, and she wakes her. She turns and runs for the stairs.
 
 ### Ben
 
 > Inventory. Five in the afternoon. One night before the vote. A copy on Jericho's desk that he won't release. A copy I held outside a door for six hours. A board that heard Bourn without it. Four points.
 >
-> I don't sit. I take the original out of my pocket and set it on Ruth's table, where all four of them can see it.
+> I don't sit. I take the original out of my pocket and set it on the table, where all four of them can see it.
 >
-> I clear my throat. "Here's what we know for certain. I've carried this to that building twice and it has reached nobody. Outside this room, only Kain has seen it. Tess, tell Leta we're coming. I'd like to put this in front of her tonight, on her block, in person, and let her watch it through. Does anyone here object before I pick it up again?"
+> I clear my throat. "Here's what we know for certain. I've carried this to that building twice and it has reached nobody. Outside this room, only Kain has seen it. Tess, tell Leta I have it. I'd like to put this in front of her tonight, in person, before the rest of us go up, and let her watch it through. Does anyone here object before I pick it up again?"
 >
 > I keep my hand off it and wait.
 
@@ -6467,21 +6470,21 @@ Three days after round 15.
 
 ### Tess
 
-> Leta's message is short. Rows on the block again, same as every night for a month, and the five of us are welcome.
+> Leta's message is short. Rows on the block again, same as every night for a month.
 >
-> There's the other thing she asked, the one I haven't said to this room yet. I turn it over once. Everything I'm good at is in the first half of it.
+> There's the other thing she asked, the one I haven't said to this room yet. I turn it over once. Everything I'm good at is on the wrong side of it.
 >
-> I put the phone on Ruth's table, face up, and get my jacket off the chair.
+> I put the phone on the table, face up, and get my jacket off the chair.
 >
-> "Leta's people are sitting down on her block tonight. We're invited. All five." I wait a second. "She asked one thing of us, if it comes tonight. Don't fight for them. Sit with them." I zip the jacket. "So the masks stay here. No finger, no names. As far as anyone on that street knows, we're friends of Leta's who came to sit down. Yeah, no, I know what that asks of each of you." I look at Ruth first. "Who's walking with me?"
+> "Leta's people are sitting down on her block tonight, and she's asked us for one thing, if it comes." I wait a second. "Don't fight for them. Whatever he does, nobody comes off a roof unless somebody's bleeding." I zip the jacket. "I'm her girlfriend. I've got a reason to be in that row, so I'm going on foot, no finger, no mask. None of you do. So you're up top, masked, and you hold. Yeah, no, I know what that asks of each of you." I look at Ruth first. "Can you hold?"
 
-**What happens.** All of them. Ruth says she will come late and then is not late at all. Every mask in the flat goes into the drawer under the kettle, and it stays there.
+**What happens.** One at a time they say yes. Ruth says it last. Tess leaves her mask in the penthouse and walks to the block by herself, like anybody going home.
 
 ### Victor
 
-> Leta's message is still lit on Tess's screen. I take the paper out of my shirt pocket, slow, the shoulder complaining, and unfold it flat on Ruth's table. Four names in my own hand. Two of them I have knocked on.
+> Leta's message is still lit on Tess's screen. I take the paper out of my shirt pocket, slow, the shoulder complaining, and unfold it flat on the table. Four names in my own hand. Two of them I have knocked on.
 >
-> "Here's the thing about those two doors. It was loud in me at both of them, and I knocked anyway." I let that sit. "Two are left, and the vote is tomorrow. I'd like to sit down in Leta's rows tonight. And I owe these two a knock first. Both."
+> "Here's the thing about those two doors. It was loud in me at both of them, and I knocked anyway." I let that sit. "Two are left, and the vote is tomorrow. I'll be on a roof over Leta's rows tonight. And I owe these two a knock first. Both."
 >
 > I fold the paper back along its creases and pick up my jacket.
 >
@@ -6497,7 +6500,7 @@ Three days after round 15.
 >
 > Three days I have listened for it. Nothing. No hand on anything. Only me, and I was afraid for most of my life without anyone's help.
 >
-> I hesitate. "Before we answer Leta. I told you all there was a dial, and I asked you to believe me. I haven't felt it since. Not once in three days. I may have been wrong, and I'd sooner you heard that from me tonight than worked it out tomorrow." My mouth is dry. "Tess, I'd like to go. I'll sit down in the rows with them, under my own name."
+> I hesitate. "Before we answer Leta. I told you all there was a dial, and I asked you to believe me. I haven't felt it since. Not once in three days. I may have been wrong, and I'd sooner you heard that from me tonight than worked it out tomorrow." My mouth is dry. "Tess, put me on the roof nearest her. If he walks up to that row, I want to be close enough to feel it."
 >
 > I get up and take my coat off the hook.
 
@@ -6535,9 +6538,9 @@ Three days after round 15.
 >
 > Two names are left on the paper. I do not go to those doors. I have been at doors with him.
 >
-> I stay close to the steady man and I wait for the hour that has no door in it. No name to walk toward, no chair to set out, nothing to knock on. When he sits down with his hands empty and nothing left to do before morning, I take all three at once, the gate, the door with her behind it, the bodies against his, and I turn them up as far as they go.
+> I stay close to the steady man and I wait for the hour that has no door in it. No name to walk toward, no chair to set out, nothing to knock on. When he stops with his hands empty and nothing left to do before morning, I take all three at once, the gate, the door with her behind it, the bodies against his, and I turn them up as far as they go.
 
-**What happens.** There is no such hour. He goes from a shut door straight to a street, and when he sits down he is in a row with a stranger's shoulder on one side and the woman's on the other, and a hundred people are breathing in fours, and that is a thing to do. It turns all three up as far as they go and they find nothing empty to fill. The woman beside him sits up straight. She has felt a hand go past her to somebody else.
+**What happens.** There is no such hour. He goes from a shut door straight to a rooftop, with the woman beside him and a hundred people below breathing in fours, and watching over them is a thing to do. It turns all three up as far as they go and they find nothing empty to fill. The woman beside him goes still. She has felt a hand go past her to somebody else.
 
 ### Bourn
 
@@ -6551,17 +6554,18 @@ Three days after round 15.
 
 **What happens.** The order stands and the instruments go up at six, each with its minute on paper. They go up in a hall he has just cancelled. She learns it from the duty officer's phone, takes the one instrument that can be carried in a hand, and goes after the march on foot. The streets are full. Somewhere between the hall and the block the duty officer loses sight of her, and he does as he was told and writes the minute down.
 
-**So.** A little before nine. The march is four minutes from the first row. All five are on the block in ordinary clothes, and nobody there but Leta and Korede knows what else they are. Ryu is at his table with a new blank sheet.
+**So.** A little before nine. The march is four minutes from the first row. Tess is in the front row beside Leta. Ruth, Ben, Victor and Leah are on the rooftops, masked. Ryu is at his table with a new blank sheet.
 
 
 ## 44. The street [Campaign, beat 25]
 
-**The call.** The night before the vote, against all advice, Kain marches two thousand people on foot to Leta's block, himself at the front. A hundred of her people are sitting down in the street. She asks five friends: do not fight for us, sit with us.
+**The call.** The night before the vote, against all advice, Kain marches two thousand people on foot to Leta's block, himself at the front. A hundred of her people are sitting down in the street. She asks one thing of the squad: do not fight for us.
 
 ### Ruth
-> I walk to the far end of Leta's last row, past the last lamp, and sit down on the asphalt with my medic bag in my lap. Then I give the only callout I have tonight, low, into the earpiece: "Spread along the rows and sit. Hands open. Nobody triggers, whatever he says. Tonight we're neighbors." For a month I've run nights from the dark, covering the gap where Ahdia should be. Leta didn't ask for the Go Squad. She asked for people. So I sit like everyone else on this street, with nothing in my hands but gauze.
 
-**What happens.** All four sit where she says, and nobody triggers. It is the first callout of the book that every one of them follows to the letter.
+> From the roof over Leta's street I can see all of it: a hundred people sitting down, four minutes of empty road, and two thousand coming up it. I give the only callout I have tonight. "Masks on, hands off. Nobody goes down there, whatever he says, unless somebody's bleeding." For a month I've run nights from the dark, covering the gap where Ahdia should be. I know what she'd do. One second, and he'd be facing the other way. Leta asked us not to. So I count the rows, and I hold my people still.
+
+**What happens.** All of them hold. It is the first callout of the book that every one of them follows to the letter.
 
 ### Tess
 > I walk out of our building's front door with my pockets and my hands empty, past Korede's vest, and sit down in the front row next to Leta. Cross-legged. Middle finger folded flat under my thigh so it can't do anything clever. Every exit I've catalogued on this block, I stop counting. Four minutes of cameras walking backwards toward us, and what they'll get is a woman sitting next to her girlfriend. She asked for one thing. Hitting first is what I do alone. Tonight I'm not alone.
@@ -6569,20 +6573,23 @@ Three days after round 15.
 **What happens.** She stays down, and she is in the picture beside Leta's empty place when Leta stands. To the city she is the organizer's girlfriend and nothing else. The cost is the sitting still. She has never in her life let someone she loves stand up in front of a crowd alone.
 
 ### Ben
-> I walk to the first row and sit down on the asphalt at its end, hands open on my knees, where the cameras walking backwards will find me before they find him. The original stays in my pocket. Twice I have carried this case to a front desk in my own handwriting, and I know what a desk does with it. Leta asked for people to sit with her, so I sit. Four days ago he named me a man who films grieving families. Here's what the evidence shows tonight: which of us is sitting with one.
 
-**What happens.** The cameras find him first, sitting with the family he was accused of exploiting. The cost: the original stays in his pocket through the one night the whole city was looking.
+> Northeast corner, mask on, binoculars up. The original is in my pocket. Twice I have carried this case to a front desk in my own handwriting, and I know what a desk does with it. Four days ago he named me a man who films grieving families. The family is right below me, and here he comes with his cameras. I could have him on the ground in three seconds. Here's what we know for certain: he'd love that. So I keep my hands where they are and I call his distance. Forty yards. Thirty.
+
+**What happens.** He calls every yard and never moves. The cost: the original stays in his pocket through the one night the whole city was looking at that street.
 
 ### Leah
-> I walk to the first row and sit down in the street, where every camera walking backwards will find me. The city knows my name and laughed at it four days ago; fine, let them look. I keep my hands open on my knees and say to the rows behind me, loud enough to carry, "If your fear jumps all at once, it's being turned up. I'll call it out when I feel it on me. Breathe and stay down." I've been invisible my whole life. It kept nobody safe at the Civic Center.
+
+> I'm on the roof straight above the front row, mask on, close enough to hear Leta count. I told them all I'd know it when I felt it, so I listen for the dial, in me first and then in the rows. "If your fear jumps all at once, it's being turned up," I say on the channel. "Tell me, and hold on." I've been invisible my whole life. Tonight it's a job.
 
 ### Eidolon
-> I leave the two thousand alone. Their fear is already walking; it does not need me. I settle on the steady man in the rows and find what is already his: the boy of seventeen in the front row, nearest the street. I turn that up. Only that, until the count of four in his chest is drowned by the distance between him and the boy. I want to know what a man does with his fear once he has heard it has a name. Whether he refuses me. Nobody has yet tried. I am curious.
+> I leave the two thousand alone. Their fear is already walking; it does not need me. I settle on the steady man on the roof and find what is already his: the boy of seventeen in the front row, nearest the street. I turn that up. Only that, until the count of four in his chest is drowned by the distance between him and the boy. I want to know what a man does with his fear once he has heard it has a name. Whether he refuses me. Nobody has yet tried. I am curious.
 
 ### Victor
-> I walk to the front row and sit down in the street beside Leta's brother, close enough that he can hear me breathe. I lay my hands open on my knees, palms up, where the cameras and the boy can both see them. Everything in me wants to close a fist around that vest and carry him off this block. I know that fear. It is mine, and Leah says something turns it up. Both things are true. So I keep my hands open and tell him, low, "I'm right here, and I'm staying sat."
 
-**What happens.** Eidolon turns it all the way up, and it gets the answer it came for: he refuses. He stays sat with his hands open while it is as loud in him as it was at the Civic Center door. That is the first time anyone has. The cost to Victor is that the cameras see a big man shaking in the front row and do not know why. The cost to Leah is that she was listening for it on herself, it was never on her, and she called nothing out.
+> The roof puts me forty feet above Leta's brother, and everything in me wants to be down on that street with a fist around that vest, carrying him off this block. I know that fear. It is mine, and Leah says something turns it up. Both things are true. So I kneel at the edge and lay my hands open on the brick, palms up, and I say it low on the channel, so somebody hears me. "I want to go down there. I'm right here, and I'm staying put."
+
+**What happens.** Eidolon turns it all the way up, and it gets the answer it came for: he refuses. He stays on that roof with his hands open while it is as loud in him as it was at the Civic Center door. That is the first time anyone has. The cost to Victor is that he can't stop shaking, and Leah sees it. The cost to Leah is that she was listening for it on herself, it was never on her, and she called nothing out.
 
 ### Kain
 > I raise one hand, flat, for the two thousand behind me to hold. Let the cameras have that. Then I walk the thirty yards alone, jacket open, palms showing, smiling like a neighbor, straight to the front row, and I hold my hand down to Leta Owolowo. "Ma'am. Harding Kain. I've got a few questions, and I'd rather ask you than them." One frame of film cost me seven points. I want the next frame to be mine: one man, open hand, and a crowd of theirs standing over him. Nobody advised this. That is why.
@@ -6603,7 +6610,7 @@ Three days after round 15.
 **What happens.** He gets the frame he walked out for: one man, hand held out, the column stopped behind him. It is a good frame and his own people love it. But nobody is standing over him. The crowd he meant to have looming is sitting on the asphalt in rows, and the one person on her feet is a woman with empty hands saying "Ask me here." Bellatrix's instruction lands as he opens his mouth to ask. The column was already halted, so all her hold does is stop him: mid-word, hand out, for three full seconds, a foot from a seventeen-year-old's phone held at wrist height. Then he goes on as if nothing happened, asks two questions, gets two plain answers, and walks his people home. Korede has it from a foot away: the third time Harding Kain has stopped in the middle of a sentence on camera, and the first time anyone has filmed his hands while it happened. Leta's cost is that she is now the face of it, alone, by her own choice. Bellatrix's cost is that her hand on him is on film.
 
 ### Bourn
-> I pull the two thousand off the centre of the wall and put Kain's live signature there instead, with the residential block beside it, and I tell the duty officer to log every reading against the clock, under my name, copied to the oversight board's file tonight and not through the science office. Twice now my instruments have caught him where the record says he could not be. If it happens a third time, it happens over a street where people I am responsible for are standing in the open, and I will have it in writing.
+> I pull the two thousand off the centre of the wall and put Kain's live signature there instead, with the residential block beside it, and I tell the duty officer to log every reading against the clock, under my name, copied to the oversight board's file tonight and not through the science office. Twice now my instruments have caught him where the record says he could not be. If it happens a third time, it happens over a street where a hundred people are sitting in the open, and I will have it in writing.
 
 **What happens.** It happens a third time, and she does not have it in writing. For the three seconds he stops, and some while either side, her log shows nothing at all. It is a gap of the kind only two people in the building can order, and she is one of them, and she did not.
 
@@ -6619,7 +6626,7 @@ Three days after round 15.
 
 ### Ruth
 
-> Nine o'clock and four of them are in my front room, and Leta's rows are on every screen. I count them anyway. Tess has her back to the window. Victor's hands are steadier than last night. Ben still has that film in his pocket; I can see the shape of it.
+> Nine o'clock and four of them are in Ahdia's front room, and Leta's rows are on every screen. I count them anyway. Tess has her back to the window. Victor's hands are steadier than last night. Ben still has that film in his pocket; I can see the shape of it.
 >
 > Eleven hours until the polls close. I know where I'm going after that, and I haven't told them.
 >
@@ -6627,13 +6634,13 @@ Three days after round 15.
 >
 > "Nobody goes out alone today. Pairs, and I want to know where each pair is on the hour. Tess, you can't go home, so you're with me. Where does each of you vote?"
 
-**What happens.** The pad goes on the table and nobody picks up the pen. Tess is already texting Leta. Victor has his finger on a name. Ben wants an hour and a place. Inside ten minutes there are three errands and none of them is a pair she made, and Tess, who was to stay with her, has her jacket on. Ruth is left in her own kitchen with five names down the side of a page and no hours beside them.
+**What happens.** The pad goes on the table and nobody picks up the pen. Tess is already texting Leta. Victor has his finger on a name. Ben wants an hour and a place. Inside ten minutes there are three errands and none of them is a pair she made, and Tess, who was to stay with her, has her jacket on. Ruth is left in Ahdia's kitchen with five names down the side of a page and no hours beside them.
 
 ### Ben
 
-> Inventory. Nine in the morning. Polls open two hours, the count level. Reporters on Leta's building. And the original still in my breast pocket, where it sat all last night while I sat on the asphalt. She said she would watch it on the kerb. The march came first.
+> Inventory. Nine in the morning. Polls open two hours, the count level. Reporters on Leta's building. And the original still in my breast pocket, where it sat all last night while I knelt on a roof. She said she would watch it on the kerb. The march came first.
 >
-> I don't sit. I take the notebook out of my jacket and open it on Ruth's counter to a clean page. Date and hour at the top.
+> I don't sit. I take the notebook out of my jacket and open it on the counter to a clean page. Date and hour at the top.
 >
 > I clear my throat. "Tess. Leta agreed to watch this, and I haven't kept my end. I won't walk it through those cameras to her door. Ask her to name a place and an hour today, somewhere they aren't. I come to her, I hold it, she watches it through. Will you ask her now?"
 >
@@ -6649,9 +6656,9 @@ Three days after round 15.
 >
 > Observers at the polling places. I know what that word is for.
 >
-> The laptop is shut on Ruth's table. It will keep.
+> The laptop is shut on the table. It will keep.
 >
-> I text Leta: "I'm at Ruth's. Out there I'm your girlfriend and nobody's asked me what else. Are you voting today? If you are, I'll stand in the line beside you, on foot, like anybody."
+> I text Leta: "I'm at Ahdia's. Out there I'm your girlfriend and nobody's asked me what else. Are you voting today? If you are, I'll stand in the line beside you, on foot, like anybody."
 >
 > I send it and look up at Ruth.
 >
@@ -6661,27 +6668,27 @@ Three days after round 15.
 
 ### Victor
 
-> Nine o'clock, and nothing has been asked of me. My hands are steady around Ruth's cup this morning. They were not steady last night, and the city has the film of it.
+> Nine o'clock, and nothing has been asked of me. My hands are steady around the cup this morning. They were not steady last night, and Leah saw them.
 >
-> I take the paper out of my shirt pocket, slow, the shoulder complaining, and unfold it flat on Ruth's table. I put one finger under the fourth name.
+> I take the paper out of my shirt pocket, slow, the shoulder complaining, and unfold it flat on the table. I put one finger under the fourth name.
 >
-> "Here's the thing about last night. It was as loud in me as it was at the Civic Center door. Leah felt nothing on her, so what shook was mine. And I stayed sat. Both." I let that sit. "This one has had no knock. I'd like to go this morning, with my own face. Ahdia's note says move tight today. Ruth, does one old man at one door break that?"
+> "Here's the thing about last night. It was as loud in me as it was at the Civic Center door. Leah felt nothing on her, so what shook was mine. And I stayed put. Both." I let that sit. "This one has had no knock. I'd like to go this morning. Ahdia's note says move tight today. Ruth, does one old man at one door break that?"
 >
 > I keep my finger on the name, and I wait.
 
-**What happens.** Ruth says, "Take Leah," which is the only pair she gets all day. The fourth door is opened by a woman with her arm in a sling who looks at him for a long moment and says, "You're the one who was shaking on the news." She stands back from the door. He is in that kitchen an hour. Leah waits on the step and is brought a cup of tea.
+**What happens.** Ruth says, "Take Leah," which is the only pair she gets all day. The fourth door is opened by a woman with her arm in a sling who looks at him for a long moment and says, "You're the one from the east exit. You kept your arms up." She stands back from the door. He is in that kitchen an hour. Leah waits on the step and is brought a cup of tea.
 
 ### Leah
 
-> Nine o'clock at Ruth's, and the coffee I made is going cold in the pot. I'm not at the door. I'm standing by the table, where all four of them can see me.
+> Nine o'clock, and the coffee I made is going cold in the pot. I'm not at the door. I'm standing by the table, where all four of them can see me.
 >
-> I told the rows I would call it out if I felt it on me. I kept that to the letter, and I've been awake with it since.
+> I told everyone I would call it out if I felt it on me. I kept that to the letter, and I've been awake with it since.
 >
-> I hesitate. "Before anyone goes near a polling place. I told you I might have been wrong about the dial. I wasn't. Last night it went past me in the rows, like a hand reaching for somebody else. I don't know who. I was listening for it on myself, so I said nothing, and that part is mine." My mouth is dry. "If your fear jumped all at once last night, I'm asking you to say so now."
+> I hesitate. "Before anyone goes near a polling place. I told you I might have been wrong about the dial. I wasn't. Last night it went past me on that roof, like a hand reaching for somebody else. I don't know who. I was listening for it on myself, so I said nothing, and that part is mine." My mouth is dry. "If your fear jumped all at once last night, I'm asking you to say so now."
 >
 > I pull out a chair and sit down facing them.
 
-**What happens.** Victor answers before she has finished sitting down. "Mine. In the rows, before he ever came round the corner. All three at once." Then Ben, slower: nothing on him. Then Tess: nothing. Ruth: nothing. So they know whose it went to, and that he sat through it twice in one night, and Leah knows she was not wrong. Nobody at the table tells her the silence was hers to carry.
+**What happens.** Victor answers before she has finished sitting down. "Mine. On the roof, before he ever came round the corner. All three at once." Then Ben, slower: nothing on him. Then Tess: nothing. Ruth: nothing. So they know whose it went to, and that he held through it twice in one night, and Leah knows she was not wrong. Nobody at the table tells her the silence was hers to carry.
 
 ### Leta
 
@@ -6709,15 +6716,15 @@ Three days after round 15.
 
 ### Eidolon
 
-> He sat through all of it with his hands open. I keep that. I have been looked for, and I have been named. I have not been refused before. I do not reach for him this morning.
+> He knelt through all of it with his hands open. I keep that. I have been looked for, and I have been named. I have not been refused before. I do not reach for him this morning.
 >
 > The woman is listening for my hand. I leave hers exactly where it sits.
 >
 > I go to the queues. I do not bring them anything. It is already there, in a great many chests: what the count will say tonight, what the men with clipboards are writing down. I pass over all of it.
 >
-> I move along the line and look for one who was in the rows last night, near enough to watch him stay seated. If there is such a one, I find the fear that is already theirs, and I turn it up, only in that one, slowly, to learn whether they sit through it too.
+> I move along the line and look for one who was in the rows last night and stayed seated. If there is such a one, I find the fear that is already theirs, and I turn it up, only in that one, slowly, to learn whether they sit through it too.
 
-**What happens.** It finds one: an older man eight places from the front, who sat in the third row last night and watched the big man shake. What is his is the clipboard and his own name going onto it. It turns that up, slowly. His breath shortens and his weight shifts toward the kerb. Then a woman walking the line says, "Faces up. Breathe in fours," and he does it, and he stays. So it has its answer, and the answer costs it something. A refusal can be taught, and the Owolowo woman is teaching it to a queue.
+**What happens.** It finds one: an older man eight places from the front, who sat in the third row last night. What is his is the clipboard and his own name going onto it. It turns that up, slowly. His breath shortens and his weight shifts toward the kerb. Then a woman walking the line says, "Faces up. Breathe in fours," and he does it, and he stays. So it has its answer, and the answer costs it something. A refusal can be taught, and the Owolowo woman is teaching it to a queue.
 
 ### Bourn
 
@@ -6731,28 +6738,28 @@ Three days after round 15.
 
 **What happens.** The clerk stamps it at 9:41 with both signatures on it. When the board sits at ten, the second gap is already on its table in the Director's own hand, ahead of anybody's account of it.
 
-**So.** Early afternoon. The queue at Leta's polling place is still round the corner and nobody has left it. The board has Ryu's pages and Bourn's memorandum, and has not yet said what it will do. Ruth's pad is still on her table.
+**So.** Early afternoon. The queue at Leta's polling place is still round the corner and nobody has left it. The board has Ryu's pages and Bourn's memorandum, and has not yet said what it will do. Ruth's pad is still on the table.
 
 
 ## 46. Five in the afternoon, election day [Campaign, beat 27]
 
 ### Ruth
 
-> The pad is where I left it this morning. Five names down the side and not one hour beside them. I asked for pairs and got a day of people going where they were needed. They went well. I count them anyway. Five, all upright. Victor is carrying last night's rows and an hour behind that fourth door, and I haven't had a proper look at him since.
+> The pad is where I left it this morning. Five names down the side and not one hour beside them. I asked for pairs and got a day of people going where they were needed. They went well. I count them anyway. Five, all upright. Victor is carrying last night's roof and an hour behind that fourth door, and I haven't had a proper look at him since.
 >
 > I pick up the pen and write one line across all five names. Seven. The big polling place. Then I turn the pad so they can read it.
 >
-> "Leta wants us there from seven, plain clothes. One hour, all five, where I can see every one of you. At eight I go to Ahdia's alone, like I said, and I wake her. Victor, tell me straight: if it comes at you again in that queue, can you stand through it?"
+> "Leta wants eyes on that line from seven. Tess is in it with her. The rest of us are on the roofs, masked, same as last night. One hour, all five, where I can see every one of you. At eight I come back here alone, like I said, and I wake her. Victor, tell me straight: if it comes at you again up there, can you hold?"
 
 **What happens.** All five say seven. For the first time today the pad has an hour on it, and it is the same hour for everyone. The cost is on its way up the stairs. She has built her whole evening on going to Ahdia at eight, after, alone, and the telephone is about to tell her that eight is too late for that to be a visit.
 
 ### Ben
 
-> Inventory. Five in the afternoon. Three hours of voting, every count level. Leta wants five more people in the line at the big polling place from seven. And in my breast pocket, the last copy of that film this squad holds.
+> Inventory. Five in the afternoon. Three hours of voting, every count level. Leta wants us over the big polling place from seven. And in my breast pocket, the last copy of that film this squad holds.
 >
-> I don't sit. I take the original out and set it on Ruth's counter, then open the notebook beside it to a clean page. Date and hour at the top.
+> I don't sit. I take the original out and set it on the counter, then open the notebook beside it to a clean page. Date and hour at the top.
 >
-> I clear my throat. "I'm going at seven. Before that, here's what we know for certain. The last time I stood in a crowd with this film on me, I came home without it. Leta has seen it now. I kept my end. I won't carry our only copy into that queue. Ruth, it's your flat. Tell me where it stays tonight, and I write down the place and who knows it."
+> I clear my throat. "I'm going at seven. Before that, here's what we know for certain. The last time I stood in a crowd with this film on me, I came home without it. Leta has seen it now. I kept my end. I won't carry our only copy onto that roof. Ruth, you know this kitchen better than any of us. Tell me where it stays tonight, and I write down the place and who knows it."
 >
 > I wait with the pen on the paper.
 
@@ -6766,37 +6773,37 @@ Three days after round 15.
 >
 > Ruth's pairs didn't hold. I was one of the reasons.
 >
-> I keep my jacket on and put my phone on Ruth's table, face up, Leta's message open.
+> I keep my jacket on and put my phone on the table, face up, Leta's message open.
 >
-> "Leta wants all five of us at the big polling place from seven. Plain clothes, like last night. The last hour is when people give up on a queue." I wait a second. "Yeah, no, I know. Three crews followed her this morning, so nobody does anything a neighbor couldn't. Ruth, you wanted pairs. Set them now, and I'll walk in whichever one you put me in."
+> "Leta wants me in that line from seven and the rest of you over it, same as last night. The last hour is when people give up on a queue." I wait a second. "Yeah, no, I know. Three crews followed her this morning, so I do nothing a girlfriend couldn't, and nobody gives them a reason to look up. Ruth, you wanted pairs. Set them now."
 
-**What happens.** Ruth sets them without looking up: Tess with Ben, Victor with Leah, herself between. Tess says, "Fine," and means it. The pairs stand for just under an hour.
+**What happens.** Ruth sets them without looking up: Ben on the roof over Tess, Victor with Leah, herself between. Tess says, "Fine," and means it. The pairs stand for just under an hour.
 
 ### Victor
 
-> Five o'clock, and the paper is still in my shirt pocket. I take it out, slow, the shoulder complaining, and lay it on Ruth's table, folded. Four names in my own hand. All four have had their knock now.
+> Five o'clock, and the paper is still in my shirt pocket. I take it out, slow, the shoulder complaining, and lay it on the table, folded. Four names in my own hand. All four have had their knock now.
 >
-> "Here's the thing about that fourth door. She looked at me and said, 'You're the one who was shaking on the news.' Then she let me in." I let that sit. "The whole city saw my hands last night, and a woman opened her door to them. Both."
+> "Here's the thing about that fourth door. She looked at me and said, 'You kept your arms up.' Then she let me in." I let that sit. "I've been carrying that exit as the place I failed, and she opened her door to me for it. Both."
 >
 > I pick up my jacket.
 >
-> "Leta wants us from seven. I'll go, with this face. Tess, tell her I'd like the back of the queue, where people give up first. Ruth, you asked for pairs this morning. Who do you want beside me?"
+> "Leta wants us from seven. Tess, tell her I'd like the roof over the back of the line, where people give up first. Ruth, you asked for pairs this morning. Who do you want beside me?"
 >
 > I stand by the door, and I wait.
 
-**What happens.** "Yes. I've done it twice now." He says it without looking at his hands. Tess reads Leta's reply off her phone: the back of the queue is his, and she is glad of it, because the back is where it has started to go.
+**What happens.** "Yes. I've done it twice now." He says it without looking at his hands. Tess reads Leta's reply off her phone: the roof over the back is his, and she is glad of it, because the back is where it has started to go.
 
 ### Leah
 
 > Five o'clock, and Tess has brought Leta's ask in with her coat still on. I'm not at my spot by the door. I'm on the arm of the sofa next to Victor.
 >
-> He sat through it in the rows last night, and this morning he said so in front of everyone. Then he knocked on a stranger's door, and I stood beside him while he did it.
+> He held through it on the roof last night, and this morning he said so in front of everyone. Then he knocked on a stranger's door, and I stood beside him while he did it.
 >
-> I hesitate. "Tess, tell Leta yes from me. Seven." My mouth is dry. "Victor, I wasn't wrong about the dial, and now I know where it went. The last hour is when people give up on a queue. If it reaches for you again in that line, I'd like to be the one standing next to you. Squeeze my hand once and I'll call it out for both of us."
+> I hesitate. "Tess, tell Leta yes from me. Seven." My mouth is dry. "Victor, I wasn't wrong about the dial, and now I know where it went. The last hour is when people give up on a queue. If it reaches for you again up there, I'd like to be the one next to you. Squeeze my hand once and I'll call it out for both of us."
 >
 > I hold my hand out to him, palm up.
 
-**What happens.** He takes her hand and holds it a moment. "Once, and you call it. But listen for the line, not for me. They're the ones who haven't sat through it yet." So she has her place beside him, and a larger job than the one she asked for.
+**What happens.** He takes her hand and holds it a moment. "Once, and you call it. But listen for the line, not for me. They're the ones who haven't been through it yet." So she has her place beside him, and a larger job than the one she asked for.
 
 ### Leta
 
@@ -6836,26 +6843,28 @@ Three days after round 15.
 
 > I take a blank memorandum sheet and write the time at the top, 6:04, and my name. Under it I enter the board's order as it reached me: Ms. Bacchus, tonight, a team at nine, Dr. Jericho supervising, the Director overruled on the hour and on the physician.
 >
-> I cannot stop it. I can see to who knocks first. She is on leave by my order, and the man named to supervise her has two gaps in my record to account for and a refusal in his own hand.
+> I cannot stop it. I can see to who knocks first. She refused them once, in her own hand, and the man named to supervise her has two gaps in my record to account for and a refusal in his own hand.
 >
 > I lift the private line and dial Carter myself.
 >
-> "Ms. Carter. The board has ordered Ms. Bacchus brought in tonight for examination. A science office team reaches her residence at nine, under Dr. Jericho. I could not stop it. I will be in the room. Be at her door before they are, and come in with her."
+> "Ms. Carter. The board has tied her treatment to it. Ms. Bacchus is examined tonight, or the treatment stops. A science office team reaches her residence at nine, under Dr. Jericho. I could not stop it. I will be in the room. Be at her door before they are, and come in with her."
 
 **What happens.** Carter answers on the second ring, and hears all of it once, in order, with nothing left out: tonight, nine, the science office, Jericho supervising, the Director overruled and in the room. Bourn has made sure that the first person to that door can be somebody the young woman knows. She puts the receiver down and enters the call on the sheet, with the time.
 
 **So.** A few minutes before seven. The count is level. Six people have left Leta's queue and she has no voice to call them back with. Ruth has put the telephone down. The polling place and the penthouse are forty minutes apart.
 
 
-## 47. The key in the lock [Campaign, beat 28]
+## 47. The bedroom door [Campaign, beat 28]
 
-**The call.** Election night, one hour to the close, the count level. The oversight board has ordered Ahdia examined tonight and the science office arrives at nine. Leta asks the five of them to stand in line with her neighbors at the largest polling place for the last hour. The two are forty minutes apart.
+**The call.** Election night, one hour to the close, the count level. The oversight board has ordered Ahdia examined tonight and the science office arrives at nine. Leta asks the squad to watch over the largest polling place for the last hour. The two are forty minutes apart.
 
 ### Leah
-> "Go," I tell Ruth. "All of you. She needs people at her door more than I need people beside me." Then I walk to the head of the line at the largest polling place and stand where Kain's observers have to look at me. I spent my life staying invisible. Tonight people know me as the woman from the vigil, and that might be worth a few votes, so I spend it here, alone, for the hour that's left. Ahdia is my friend. This is how I protect her and Leta both: by being seen, so the others can run.
+
+> "Go," I tell Ruth. "She needs you more than this roof does." Then I pull my mask up and go to the edge, over the head of the line, where I can see every face in it. I spent my life staying invisible. Tonight I'd like to walk down there and stand beside them, and I can't, because somebody would work out who I am. So I do the job I have. I listen for the dial, for the whole line at once. Ahdia is my friend. This is how I protect her and Leta both: I stay, so Ruth can run.
 
 ### Victor
-> I turn to Ruth before she goes. "Tell her I love her. And tell her I went to the line." Then I start for the polling place, to stand at the end of that queue with my hands open, where the families and Kain's watchers can both see me for the last hour. Since the shooting I have called it love, putting Ahdia first, and some of it was fear. I love her and I cannot guard her door tonight. Both true. Those families are somebody's Ahdia too, and nobody else is coming for them.
+
+> I turn to Ruth before she goes. "Tell her I love her. And tell her I stayed with the line." Then I take the roof over the back of it, where people give up first, and I kneel where I can see the families. Since the shooting I have called it love, putting Ahdia first, and some of it was fear. I love her and I cannot guard her door tonight. Both true. Those families are somebody's Ahdia too, and nobody else is coming for them.
 
 ### Tess
 > Yeah, no, I know. Ahdia first. We never said it, so nobody can accuse me of breaking it.
@@ -6872,10 +6881,10 @@ Three days after round 15.
 ### Kain
 > I keep my back to the monitors and my face to the crew's lens, and I touch the microphone on my lapel so they know I mean it for them. "Folks, look at that line. Regular people, standing out in the cold to be heard. And the masked heroes you've heard so much about? Where are they tonight? Didn't show. When it counts, I'm here and they're hiding." I say it warm, like a neighbor. Three seconds of silence is what the city has of me. I need it to have their empty sidewalk instead, before the polls close.
 
-**What happens.** Three of the squad do reach the line, and it is the right thing and it does not work. They arrive one at a time with nobody calling it, because the voice that would have placed them is on the road with her earpiece out. Leah stands at the head of the queue and people look at her, and then they look past her. Victor stands at the end of it and the families nearest him, who know him from the east exit, move up. Tess comes round the corner on foot and takes her place at Leta's shoulder. The cost is that nobody will ever know the Go Squad came. And into that same street, for the last hour, walks Harding Kain with nothing on him. He does not stop once. He is easy, warm and fluent for sixty minutes in front of a queue, and the city's last picture before the close is a man with no hand on him. His cost is small: "Didn't show" goes out over footage with three of them plainly in it, and only Leta and Korede know.
+**What happens.** Three of the squad stay with the line until the last vote, and it is the right thing and it does not work. Nobody calls the posts, because the voice that would have placed them is on the road with her earpiece out. Leah has the roof over the head of the line and Victor has the back, both masked. Tess comes round the corner on foot and takes her place at Leta's shoulder, a woman waiting with her girlfriend. The cost is that nobody in that line will ever know the Go Squad came. And into that same street, for the last hour, walks Harding Kain with nothing on him. He does not stop once. He is easy, warm and fluent for sixty minutes in front of a queue, and the city's last picture before the close is a man with no hand on him. His cost is small: "Didn't show" goes out while two masks look straight down at him, and nobody thinks to look up.
 
 ### Leta
-> I breathe once, deep, and put the phone away. Then I walk the queue myself, from the doors to the back of the block, slowly, empty hands, face turned toward Kain's cameras. To each stretch of the line I say the same thing: "Breathe through it. Stay in line. Fear is the weapon. Don't let them load it." I asked five friends to stand here because I believe a full line keeps itself full. But these people came out before any of them, and nobody promised them heroes. I won't let an hour of waiting teach them to need one.
+> I breathe once, deep, and put the phone away. Then I walk the queue myself, from the doors to the back of the block, slowly, empty hands, face turned toward Kain's cameras. To each stretch of the line I say the same thing: "Breathe through it. Stay in line. Fear is the weapon. Don't let them load it." I asked the Go Squad to watch over this line, and I know they're up there. But these people came out before anyone promised them heroes, and I won't let an hour of waiting teach them to need one.
 
 **What happens.** Nobody leaves her queue. Every person in it at eight o'clock votes. It is the only clean success on the squad's side of the night.
 
@@ -6895,12 +6904,14 @@ Three days after round 15.
 **What happens.** He knocks and she does not wake. He has no key. He says it once through the door to nobody and goes, and he is out of the building before Ruth's car turns in.
 
 ### Bourn
-> I do not countermand the board. I cannot. I write one order under my own signature, timed and copied to paper: the Director accompanies Dr. Jericho's team to the Bacchus residence as officer of record. Then I take my coat and a handheld recorder that does not report to this building, and I walk down to the motor pool before half past eight. I built her leave on a false file. Twice now my log has gone blank without my word. Whatever happens at her door tonight, I will be standing in it, and it will be written down.
+> I do not countermand the board. I cannot. I write one order under my own signature, timed and copied to paper: the Director accompanies Dr. Jericho's team to the Bacchus residence as officer of record. Then I take my coat and a handheld recorder that does not report to this building, and I walk down to the motor pool before half past eight. I shielded her with a false file. Twice now my log has gone blank without my word. Whatever happens at her door tonight, I will be standing in it, and it will be written down.
 
 **What happens.** She is in the car when it leaves, with her order in her pocket and a recorder nobody else can blank. What she writes down at that door belongs to the next book.
 
 
 ### Ruth
-> I tell the squad on comms: "Go stand with Leta. Plain clothes, last hour. The science office reaches the penthouse at nine, and I'm going there now, alone. Don't argue; I signed the paper that kept us all out, so I'm the one who breaks it." Then I pull my earpiece and drive. Ryu's text is five days old in my pocket: examine her yourself, weigh her. At her door I don't knock. I've let a file do my looking for a month. I put my key in the lock and turn it.
+
+> I tell the squad on comms: "Stay with Leta's line, all of you. The science office reaches the penthouse at nine, and I'm going there now, alone. Don't argue; I'm the one who told you all to give her room, so I'm the one who stops." Then I pull my earpiece and drive. Ryu's text is five days old in my pocket: examine her yourself, weigh her. I've let a file do my looking for a month. The front room is dark. I go down the hall, and this time I don't knock. I open the door.
 
 **What happens.** The examination she came to do never happens. She finds Ahdia face down on top of the covers with one arm off the bed, and what she does is what a friend does: she lifts the arm, turns her, and pulls the blanket up. The television is on, low. She is barely aware of it. Then she is aware of it. Men are arguing about whose turn it is to wash a pan, and she knows two of the voices from the news, and then a third, and there is a beach behind them, and small drones in the corner of the picture. The polls have been closed for twenty minutes. Her earpiece is in the car.
+

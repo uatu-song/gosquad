@@ -540,3 +540,15 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "You have them revealing their identities to the city?? That's a hard no."
 
 **Coded:** BOOKS B-0062 (the city never learns), B-0063 (Kain doesn't know in Book 2), and two KNOWLEDGE rows on SEC-GO-SQUAD-IDENTITIES. Read as: Kain goes after Leah, Victor, Ben, Korede and Leta as ordinary people. In the combined Book 2 every bare-faced scene is changed so they sit and queue as Leta's friends (combined/secret_identities.py). Tess telling Leta privately is left in.
+
+## 2026-12-27: The penthouse, no CADENS leave, and the HQ stays secret
+
+**Context:** Joe questioned the campaign's meeting place (Ruth's apartment), Ahdia's "medical leave," and Kain posting the academy's address.
+
+**Joe, verbatim:** "They can still meet at the penthouse. At least that's established. I don't know what a safe house is."
+
+**Joe, verbatim:** "Go on medical leave? Did she join CADENS?"
+
+**Joe, verbatim:** "Kain shouldn't either know or post the team's hq. Why?"
+
+**Coded:** BOOKS B-0064 (the squad meets at the penthouse; no safe house), B-0065 (Ahdia is not CADENS staff, so no medical leave) and B-0066 (Kain never knows or posts the HQ). Applied in the combined Book 2 (combined/penthouse.py). Claude's choices to carry them out, open to Joe: Ahdia refuses an examination and shuts her own bedroom door while the squad uses the front room; Victor's children's class is at the community center; on the last two nights only Tess is on the ground, as Leta's girlfriend, and the others stay masked on the rooftops.
