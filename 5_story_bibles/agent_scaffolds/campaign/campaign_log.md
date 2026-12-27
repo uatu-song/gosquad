@@ -693,3 +693,91 @@ The squad's standing on the board is 19. Almost every public exchange went the s
 
 ### Where instance 7 ends
 The squad's standing on the board is 74. The public believes Kain survived an attempt on his life. The squad knows he died and came back, and holds three things that say so: Ben's unbroken shot, one frame of public broadcast with a cuff in it, and the Director's two signatures. Ahdia knows it too, separately. Against that: Ben is in the hands of Kain's security, Tess was seen arriving out of the air, people were hurt at Victor's door, and Ruth has learned that Ryu visits Ahdia.
+
+## Instance 8: two offers (15...fxe5, squad 74 to 50, the squad's own move)
+
+**Built from.** Instance 7's end state. Ahdia's method, and what happens when she uses it on Kain: ruling (Joe's Book 3 statement: "she tried taking Kain but when she brought him to the island, he melted"). Invented for the call: both offers, the oversight board, Jericho's "scientific hygiene" review, the noon speech.
+
+**The call.** Kain's campaign offers the squad a stage, recognition and money in return for Ben's footage staying private. Director Bourn offers to take the footage, the broadcast frame and her own record over Jericho's head to the oversight board.
+
+**The board.** The squad takes the piece that is offered. It refuses Kain and accepts Bourn, which looks like the plainly right half of the choice, and it walks its best evidence into the one building where Dr. Jericho reads everything first.
+
+| Player | Roll | Result |
+|---|---|---|
+| Ruth | 13 | success at a cost |
+| Ahdia (sealed turn) | 1 | failure |
+| Ben | 2 | failure |
+| Tess | 14 | success at a cost |
+| Victor | 5 | failure |
+| Leah | 12 | success at a cost |
+| Leta | 17 | success |
+| Korede | 13 | success at a cost |
+| Bellatrix (sealed) | 11 | success at a cost |
+| Kain (sealed) | 11 | success at a cost |
+| Eidolon (sealed) | 13 | success at a cost |
+| Ryu | 16 | success |
+| Bourn | 16 | success |
+
+### Ahdia: visible, and sealed 1
+> VISIBLE: Curtains shut. The TV runs low behind my door, channels flipping, never settling on one. I don't answer anything and I don't call anyone. Once, mid-morning, I open the door a hand's width and look down the hall: yesterday's hoodie, thinner than last month, a face like a rerun nobody asked for. Then the lock turns again, and the TV goes on talking.
+>
+> SEALED: I ask FAERIS to find the Kain who stepped out of that car and put me in a room with him before he reaches another microphone. Then I do to him what I've practised on all the others: take him out and put him where he can't leave. Three weeks of strangers, and the one who matters is in my own city. I need to know how many of him there are.
+
+**DM ruling.** She takes him, at 11:40, out of his own office. When she sets him down where the others are, he comes apart in her hands (ruling). She learns nothing about how many there are, and it costs her more than any of the others did. At noon a Harding Kain walks to the microphone on schedule. (the melting: ruling; the rest invented)
+
+### Bellatrix: 11 (sealed)
+> I close my hold on this Kain again, narrow this time, a single instruction: withdraw the offer before the cohort answers it. I do not end him. Another body is another signature on the agency's record, and two is already one too many. Twice a Kain has not answered me. I need to know whether the third time is pattern or noise before the subject stands on a stage beside an instrument I cannot steer. The subject. My daughter. I note the correction, and I do not examine it. I tighten the hold.
+
+### Kain: 11 (sealed)
+> I take the noon speech from my writer and strike the paragraph naming the Go Squad a menace. In its place I write two versions in my own hand: one welcoming Carter's people onto my stage as the city's own, one naming Bukowski a man who films grieving families for profit. Both go in my breast pocket. Silence from Carter is still an answer, and I will not walk to a microphone waiting on anyone. Eleven points says the crowd takes whichever I hand them. I only decide which pocket card I pull.
+
+**DM ruling for both.** The one she tightens on is gone from the world at 11:40, through a door she did not open, the second such door. Her instruction lands on the next one, and that one answers her: at noon the offer is withdrawn as though it was never made, and the card he pulls is the Bukowski one. Her cost is knowing that somebody else can now take a Kain. His cost is the timing: he calls Ben a man who films grieving families while the cuff frame is already on every phone in his crowd. (invented)
+
+### Ruth: 13
+> I take Ben's footage out of my jacket and set it on the table in front of the four of them, next to the courier's letter and my own phone, open to Bourn's number. Then I tell them all of it: both offers came to me, I've held them since dawn, and I haven't slept. Forty people got hurt at a door we were holding on a night I ran alone. I'm not deciding this one alone too. So I ask each of them, by name: what do you need before noon?
+
+**DM ruling.** They decide it together: no to Kain, yes to Bourn. The cost: asking each of them takes the morning, and by the time the room has an answer Ben is already on his way with the copy. (invented)
+
+### Ben: 2
+> I clear my throat and tell Ruth what I held back at dawn: they asked nothing about the footage. They asked about my daughter's school, by name. Then I ask her for the copy, and I sit down to write a signed statement by hand. Time, position on the north balcony, one unbroken shot, who has held it since. I intend to carry both to Director Bourn in person today, before noon. I left a report on Jericho's desk five weeks ago and got no explanation. The offer names me. So should the record that answers it.
+
+**DM ruling.** He hands it in at the front desk, because the Director is in a meeting, and anomaly material entering the building goes to the science office for review before it goes anywhere else. For the second time in five weeks he has put the squad's case, in his own handwriting, on Dr. Jericho's desk. (invented; the first time is instance 2)
+
+### Bourn: 16
+> I do not hand Dr. Jericho the record, and I do not refuse him. I take a fresh incident form and enter the third item myself, in ink: a FAERIS unit over that stage, assigned to Ms. Bacchus, on medical leave. Then I enter his visit: eight o'clock, his request to review anomaly data before it leaves the building, his words as near as I can set them down. I sign and time it. Thirty years taught me that what is written first is what a board believes. If my record is to be reviewed, the review itself goes on the record.
+
+**DM ruling.** Her record stands, with his request written into it, and the oversight board agrees to a hearing. She does not have Ben's footage to put beside it. (invented)
+
+### Tess: 14
+> I put Korede's frame on the table in front of Ruth and keep two fingers on it. "Yeah, no. I know what Bourn's offering." I tell the squad I vote against handing her the only copies: she gets duplicates, we keep the originals, and the frame goes out under Korede's name before noon, if Leta says he wants that. I text Leta to ask. I stood a foot from that man. He stepped around me like furniture. My last proof died on a desk in two days, and I won't hand another institution the only thing we hold.
+
+**DM ruling.** The squad keeps its originals, and she asked Leta before she acted. The cost: the argument is what kept the room talking while Ben left. (invented)
+
+### Leta: 17
+> I breathe once, low, and open the organizers' thread. I write: "Ten o'clock, my front room. Come in pairs, come past the posted men with your faces up. We were silent last night because forty people got crushed at that exit and I won't spend ours the same way. Today we speak." Then I put the kettle on and tell Korede the frame stays in my hands until Tess answers me, and that he sits beside me at ten. Fear is the weapon. I won't let them load it with my brother's name.
+
+### Korede: 13
+> I pull the station's public stream up on my laptop again and write down everything a stranger would need to find the frame without me: which station, the timestamp, the frame count from the moment the body drops, the corner of the picture where the hand comes out of the car. I put it on one index card and carry it to Leta. I'm not posting. Last time I picked alone and our building paid. But wait can't mean lose it. Why does nobody else see this? If she says go, it's ready.
+
+**DM ruling for both.** Tess's text arrives during the ten o'clock meeting and Leta says go. Thirty people leave her front room with the directions on Korede's card, and by half past eleven the city is finding the frame for itself on the stations' own footage. The cost falls on Korede: it goes out as a set of directions anyone can follow, and nobody will ever know he was the one who found it. (invented)
+
+### Eidolon: 13 (sealed)
+> I take my weight off the steady man. His fear for children holds itself up; it does not need me. I settle on the woman beside him and find what is already in her: the fear of choosing wrong. Two offers on the table, and she has a third choice nobody else carries, whether to say aloud what she felt. I turn that one fear up, slow, the way she would turn it herself. She has felt me from outside. I want to know if she can tell me from the inside. A named thing can be refused.
+
+### Leah: 12
+> I ask Ruth to open comms to everyone, and I say the thing I have only said in pieces. "Something turns up fear that is already there. It did it to me when my face was on every screen. It did it to Victor at his academy door. Last night it did it to ten thousand people." Then I ask for the job: let me answer Kain's offer on air before noon, in my own name. They believe me, and I have told him no once. I will not stand on his stage and be useful to him again.
+
+**DM ruling for both.** She says it to all of them, and she says it while it is being done to her. The whole squad now knows there is something that turns fear up. Eidolon has its answer, and the answer is the cost: she can tell. Her own cost comes at noon. She goes on air to refuse an offer that, a few minutes later, Kain says was never made. (invented)
+
+### Victor: 5
+> I go back to the east exit before noon, on foot, and stand in that doorway where the crowd came through me. I ask whoever is there, the families and the people sweeping up, what they saw and what they need, and I write down their names in my own hand. Here's the thing: a stage would thank me for a door I did not hold, and a board would speak for people it never met. The fear is mine and I am going anyway. The children come before the proof.
+
+**DM ruling.** A father whose daughter is in hospital recognises him from Kain's broadcasts and tells him to get away from the door. Someone films it. He leaves with four names. (invented)
+
+### Ryu: 16
+> I do not prepare the larger dose. I set the vial back in its case, pick up my phone, and type to Ruth: "You were right. I wasn't only checking on her. Examine her yourself today. Weigh her. Draw your own bloods, not through me, and don't trust my file." My thumb stays over send for one breath, then I press it. I can't say the sentence. It isn't mine alone to say. But I wrote dormant, and I can count to four, and if I'm the only one reading her numbers, I'm the one who lets her vanish.
+
+**DM ruling.** Ruth reads it at the table and believes it. She has the text, the image of a face at a door opened a hand's width, and a paper she signed that says nobody calls on Ahdia. She does not go today. (invented)
+
+### Where instance 8 ends
+The squad's standing on the board is 50. The cuff frame is public and the city is arguing about it, the oversight board will hear the Director, and the whole squad knows something turns fear up. Against that, the squad's best piece of evidence is on Jericho's desk in Ben's handwriting, Ben has been named at noon, Victor was sent away from his own door, and Leah refused on air an offer that no longer exists. Ruth is carrying Ryu's text.
