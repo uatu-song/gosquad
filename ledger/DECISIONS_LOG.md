@@ -468,3 +468,7 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "The wild swings of win percentage could make for a different source to build from. Restart, using this." Asked which book: "Yes book 2." Asked who White is: "Go Squad, black"
 
 **Coded:** BOOKS B-0050 and B-0051. The win percentages are computed (Stockfish 16), not Chess.com's. Who White is was not stated; the DM reads it as the other side (Bellatrix and Kain) until he says otherwise. The earlier instance 1 log, the 12-instance list and all rulings are kept.
+
+**Joe, same exchange, on the squad as Black:** "They lose by the end"
+
+**Coded:** BOOKS B-0052.
