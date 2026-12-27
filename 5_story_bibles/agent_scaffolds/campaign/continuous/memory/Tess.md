@@ -103,3 +103,33 @@ Then I text him. Not the comm. Him.
 "Your name went up. I'm running who posted it first against my file. Yeah, no, I know you meant it to. Did anyone on your corner get asked by a person, or only by a screen?"
 
 I send it and keep scrolling.
+
+## Round 8 (you rolled 8: success at a cost)
+
+Three faces on Leta's kitchen table, pulled out of Korede's footage, each one sitting next to a handle from my file. Korede is across from me with his chin on his fist, watching me crop. Leta's kettle is going behind us.
+
+Nine accounts. Four minutes. A polite young man with a clipboard. Screens don't carry clipboards.
+
+Noon is Kain's. Four o'clock is a room full of children, and somebody already walked up to that corner and asked nicely.
+
+I square the three stills, tight on the faces, and send them to Victor. Him, not the group.
+
+Then I thumb the comm on.
+
+"Victor. Three pictures, your phone, now. These men came through the vigil crowd and I can tie each one to an account." I wait a second. "Look at them properly. Is one of them your clipboard?"
+
+## Earlier (scene 5)
+
+I don't answer Leta yet. Thumb over her text, then off it. I open the half of the account file I kept back and start screen-recording: Kain's live feed on the left, the accounts on the right, clocks visible on both. I log the academy post against the second his mouth makes Victor's name. Same seconds. Same as the minute after the shot. This is the first time the network and the man have moved together where a camera can see it, and knowing was never the problem. Proof is. Then I'll tell Leta yes.
+
+## Round 9 (you rolled 16: success)
+
+Seven o'clock. Her text has been sitting there since two. Five hours, and in the middle of them she stood at Victor's door and kept a crowd off the road.
+
+The recording is paused on my laptop. Kain's mouth on the left, the accounts on the right, both clocks showing. It will keep. She won't.
+
+I pick up the phone and type: "I saw what you did at the academy. I'm sorry it took me five hours. I was getting proof and now I have it. I'm coming to you tonight, and you see it before anyone outside this room does." I send it before I can sharpen it.
+
+Then I look up at Ruth.
+
+"Before you tell us what Bourn said." I wait a second. "I have Kain and the accounts on one screen, same seconds. Jericho doesn't have it. Does Bourn get it, or does it go out under a name, the way Leah's did?"

@@ -91,3 +91,25 @@ I don't drive to the penthouse. I pull over well short of it, engine off, and op
 I clear my throat and key comms.
 
 "Ruth, Ben. Here's what we know for certain. His people took my plate this morning, and a plate comes back to a name. Assume mine is the second one the accounts get. I'm not bringing this car to your door. The log goes to Bourn in writing, in her hand, same as yours. Tell me if you want it worded to sit beside your report."
+
+## Round 8 (you rolled 1: failure)
+
+Inventory. Ten in the morning. One line from Bourn, and it names Ahdia. Two hours to Kain's statement. A fair copy of the clinic log in my jacket, held on Ruth's word until Bourn answered. She has answered.
+
+I stay standing by the door. The strapping has had a night to settle and I would rather not test it on that couch.
+
+I clear my throat. "Ruth. She asked for Ahdia by name, and she has not said why. The last man in that building who read 7:23 did not blink at it. I'm coming in with the two of you. I hand her the clinic log myself, and I write down what she asks Ahdia, word for word, while she asks it. We take your car. Mine stays where it is."
+
+I take the fair copy out of my jacket, left side slow, and put the date and the hour at the top.
+
+## Earlier (scene 5)
+
+I clear my throat and write down Kain's sentence word for word, with the time and the channel. Here's what we know for certain: a named man made a claim on the record, and I can show it's false. Anonymous accounts can't be answered. He can. I copy my clinic log, sign a statement under my own name, and call the station carrying him to put both in front of their news desk before four. His security already has my plate. I'd rather my name stand next to Victor's than leave him alone on that screen.
+
+## Round 9 (you rolled 13: success at a cost)
+
+Inventory. Seven in the evening. My name on a news desk and, on his own word, on Kain's desk before tomorrow night. Victor saying very little. Tess's recording, two clocks side by side, seen by nobody outside this room. Ruth just in from CADENS and not yet talking.
+
+I stay standing at the counter and get the notebook out of my jacket, left side slow. Clean page. Date and hour at the top.
+
+I clear my throat. "Ruth. Before anyone here decides where Tess's recording goes, I need what Bourn told you. Her words, as near as you have them, in the order she said them. I write it down and you read it back. The last thing I gave that building I left on a desk. I won't stake Tess's file on a director I haven't heard."

@@ -87,3 +87,25 @@ Bourn can take her time. This one is in the room with me.
 I sit down next to her, close enough that she can lean or not, and hold my hand out, palm up, for the phone.
 
 "Ahdia's watching the feeds so you don't have to. Give me that for an hour. When did you last eat? And tell me straight, because I've watched you flinch all afternoon. Is this the usual, or is it worse than it's ever been?"
+
+## Round 8 (you rolled 15: success)
+
+One line from Bourn, and I keep reading the last three words. Nothing about Leah's observations. Nothing about Ben's log. Just the one person in this room CADENS is supposed to believe has nothing to show them.
+
+I don't answer it yet. I carry my phone over to where Ahdia sits with the small screen and put it in her hand, so she reads it herself instead of hearing it from me.
+
+"That came this morning. I made this deal, so I'm the one who walks in there, and I'm not taking you anywhere on somebody else's say-so. I can go alone and tell her you aren't well enough. Or you come, and I don't leave your side. Before you pick: what's your number today, the real one? And what does she see if she runs you?"
+
+## Earlier (scene 5)
+
+My hands are already packing the med bag, which is how I know I'm scared. I type back to Bourn before I can soften it: "Coming in now, alone. Ms. Bacchus is my patient, and I don't move a patient until I know what the visit is for. Tell me what you need from her." I hit send. If CADENS puts Ahdia in a room with instruments, the dormant story dies, and everything we've built on it goes too. Leaving now also means I might be back before four. When did I last eat? Later.
+
+## Round 9 (you rolled 17: success)
+
+The takeout is cold and nobody has touched it. Victor has barely said a word since I came in. Leah's shoulders are still up around her ears. I count all five of them before I let myself look at Ahdia.
+
+Bourn's paper has been in my bag since her office. I could sign it tonight and tell her after. That would be me fixing it for her again.
+
+I sigh, take it out, carry it over, and put it in her hands with my pen on top, unsigned.
+
+"Jericho's office pulled your file. Bourn can refuse them an examination only if I put you on medical leave. No MCC, no FAERIS, no calls from us, until she lifts it. I sign by noon tomorrow, or they examine you the day after, with instruments. I'm not signing it behind your back. What's your number tonight, the real one?"

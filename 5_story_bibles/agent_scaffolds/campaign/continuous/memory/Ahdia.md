@@ -93,3 +93,29 @@ I get up off the couch, blanket and all, and turn the big feed monitor so it fac
 **SEALED**
 
 Phone under the blanket, thumb only. I text Ryu: if anyone at CADENS asks you about 8:59 this morning, you don't know anything. That's true. Keep it true. Don't look me up to check. I delete the thread as soon as it sends. Six hours and nobody has come asking. Bourn hasn't answered Ruth either. I keep one eye on Ruth's laptop along with the feeds. If the reply has my name in it, I decide I speak first, before anyone thinks to ask my doctor.
+
+## Round 8 (you rolled 20: success)
+
+**VISIBLE**
+
+I put the small screen face down on the cushion before Ruth can finish reading the line twice. "Ruth. Before anybody starts guessing. She wants me because her log has me inside CADENS yesterday, 8:59. I asked FAERIS for it from the bathroom, fan on. In and back. Nobody here knew, so nobody here has to answer for it." I dig my shoes out from under the couch. "I'll go in with you and say it to her face. Somebody take over the count. It's like jury duty, you just have to stay awake."
+
+**SEALED**
+
+In the bedroom, getting the hoodie, I take my phone out of my pocket and push it down inside the pillowcase, picture and all. Glass pointed at glass does not walk into that building with me. Then I pick my story for Bourn: I went in to see who would come asking. True enough to hold. I decide one more thing with my hand still on the pillow. I do not say Ryu's name in there unless she says it first, and if Jericho is in the room, I say nothing about the blank.
+
+## Earlier (scene 5)
+
+VISIBLE: I turn the television down, not off. "Ruth, I'll go. Bourn asked for me by name, so she gets me. But I keep the academy feed open the whole time. Victor, there are kids in that building at four. You say the word and I'm standing next to you, mid-sentence with Bourn or not."
+
+SEALED: Before we leave, I text Ryu and nobody else: who inside CADENS holds system-level authority over the log, names only, before I sit across from Bourn. Somebody told it to stop recording before the shot. I put myself on that record on purpose. I need to know whether the person asking for me is the person who gave that order.
+
+## Round 9 (you rolled 9: success at a cost)
+
+**VISIBLE**
+
+I hand Ruth the carton with the most left in it before she has her coat off. "Eat. Then tell us. I said I'd go in with you and I didn't, so whatever Bourn said about 8:59, she said it to you and it was mine to hear. Start there. Don't soften it, I've watched enough Judge Judy to take a verdict." I sit on the arm of the couch, blanket off for once, and mute the television myself. "And Ruth. Was she alone when you sat down?"
+
+**SEALED**
+
+Ryu's answer is two titles and one detail: my text landed while he was standing in the Director's office. I read it once in the bathroom with the fan on and delete the thread. I don't write back. Anything I send now lands on a phone she may have watched light up. Two people with keys, and I asked my question in front of one of them. I decide I listen to Ruth for one thing only: whether Bourn already knew what I was asking.

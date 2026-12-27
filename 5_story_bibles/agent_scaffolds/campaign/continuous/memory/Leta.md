@@ -83,3 +83,27 @@ To the chat: "You asked if I know who the candle woman is. I don't. I won't gues
 I press send and set the phone on the counter between us.
 
 "I'm not asking you who anyone is," I tell Tess. "That was yours to give, and you gave it. A man got named today. Tell me what he needs from people like us, and I'll put forty of them on it."
+
+## Round 8 (you rolled 19: success)
+
+I breathe in, let it out, and pull a chair around to Korede's side of the table so we are both looking at the same screen. Three faces. Three accounts. I don't touch the laptop.
+
+"This is yours. You found it," I tell him. "So you're in the room when we decide. Last time you posted alone, and they got your face for it. This time nothing leaves this kitchen until you, me and Tess all say so. Out loud."
+
+I pick up my phone and type to the chat, holding the screen where he can read it as I go: "Yes. We say something before noon. We have something true and we're checking it first. Give me one hour. Nobody posts a guess."
+
+I press send and look toward the hallway.
+
+## Earlier (scene 5)
+
+I breathe once, all the way down, and I don't send the call for two hundred. Kain posted that address so a crowd would show up and be the "radical elements" on his footage. Fear is the weapon. I won't load it for him. I phone four marshals I trust and ask them to come with me to the academy by three, plain clothes, no signs, to stand at the door and walk children to their parents' cars. Korede stays home. He argues. I tell him the man with the shoulder already stood in front of him once.
+
+## Round 9 (you rolled 2: failure)
+
+I breathe in, let it out, and go to his door. It's open. I don't stand over him. I sit down on the floor with my back against the frame, the way I did the first night.
+
+"I'm not going to shout," I tell Korede. "Your recording is good. It's true, and people needed it. And you broke what we said at this table. Three of us, out loud. I spent the afternoon keeping your crowd off the road so Kain couldn't film them. Both of those are real."
+
+I set my phone on the carpet between us, screen up, on his invitation.
+
+"He's asked for you and for me tomorrow night. I'm not deciding that without you, and you're not deciding it without me. So tell me what you want to do. All of it. I'm listening first."

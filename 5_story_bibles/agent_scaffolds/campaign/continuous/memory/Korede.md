@@ -91,3 +91,31 @@ The accounts say he organized it. Why does the man who moved a chair for me get 
 I don't post it. Last time I posted first and told Leta after. I pick the laptop up, still open, carry it down the hall and set it on the kitchen table between them.
 
 "Tess. You read out their handles. I have their faces, with times. Can you match them before I put this anywhere?"
+
+## Round 8 (you rolled 13: success at a cost)
+
+I drag the bar to the last minute and stop it before it can run again. I've watched it enough. He stops. He reaches out. He goes down on one knee. Nobody within six feet of him except Leah Turner, and she hasn't touched him yet.
+
+At noon he's going to say what happened to him. After that there's his version and everybody repeating it, same as the shot. Why did I sit on this all night?
+
+I turn the laptop around on the table so the screen faces Leta and push it past her tea. I keep one finger over the key.
+
+"Before he talks. Watch the last minute and count who's near him. I haven't posted it. I haven't shown anyone, not even Tess. Tell me what you see. Then tell me what we do with it before noon."
+
+I press play.
+
+## Earlier (scene 5)
+
+I open Leta's laptop and pull up the uncut recording. Twenty feet. Nobody touches him. Why would he say Victor's name unless he needed one? I post the whole thing, start to finish, no trimming, under my own name: "I'm the boy. I was there. Watch who confronts him. Nobody does." Then I put the academy's address in the caption and ask people to go stand outside it. That man put his bad shoulder between me and a crowd. Kids are in that building. I'm not standing beside Kain tomorrow. I'm standing here.
+
+## Round 9 (you rolled 3: failure)
+
+I read it twice. Polite. A real name at the bottom. Without cameras. Why would a man who put out every angle himself want the one room where nobody is recording?
+
+The cursor is in the reply box. I take my hands off the keys.
+
+Leta said nothing leaves the kitchen until all three of us say so, out loud. I posted anyway, and she spent her afternoon keeping my crowd off the road. She hasn't said a word to me in an hour.
+
+I carry the laptop down the hall, open, and set it on the table in front of her with the message showing. I stay standing.
+
+"I broke your rule today. I'm not breaking it twice. His campaign wants me alone, no cameras, before the rally. I haven't answered. I won't touch it until you say so, out loud. Tess too."

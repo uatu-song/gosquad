@@ -83,3 +83,27 @@ The room with no trail will keep. The hand that turns fear did not come back to 
 What I can reach is the string. I take it up where I let it fall this morning. I do not shorten his air; that was given. I close my hand on the other thing, the grant, and hold it shut until I have seen what is in it.
 
 Down the string, where only he hears it: "Before you lift that hand, Harding. Name them to me. The boy and the woman. Who are they, and what have you already set moving?"
+
+## Round 8 (you rolled 8: success at a cost)
+
+Three names. A boy who filmed her, and two of the people she sits among. I opened my hand on that. I log it, and I log that I have gone back to the entry four times since.
+
+Twice I reached him at the wrong moment. Noon is two hours off, so I do not wait for noon. I go down the string now, while he is still in a room with no camera, and I take hold of the place the words come from, behind the breath. I do not shorten anything. I hold there and listen.
+
+Down the string, where only he hears it: "Say it to me first, Harding. The whole of noon, every word, as you mean to say it. If my daughter's people are in it, I will hear where."
+
+## Earlier (scene 5)
+
+I gave him breath without listening. I correct the error. I reach down the line that feeds the Kain avatar and I thin it, now, mid-sentence, on live television: enough that his lungs remember whose they are and the next name catches in his throat. I mean him to stop talking before he says another word. Hernandez belongs to my daughter's cohort. The subject degrades when they are harmed. And there are children at that address. I note that the children weigh more than the data. I should not be weighing them.
+
+## Round 9 (you rolled 15: success)
+
+Three times late. I log the count and nothing else about it.
+
+The name came out with my hand on the place his words come from. I held there to listen, and the holding was part of the saying. Hernandez sits among her people. I log that. The entry will not close.
+
+He is pleased with his day, and he has promised a crowd a name tomorrow night.
+
+So I do not wait for tomorrow night. I go down the string now, a full day early, while he is still warm from the cameras, and I close my hand on that same place. This time I do not listen. I hold it shut, so that no name can leave him until I open it.
+
+Down the string, where only he hears it: "You have no name for them, Harding. Try one aloud, now, and then ring me."

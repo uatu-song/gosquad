@@ -79,3 +79,27 @@ Victor is beside me, where he's been most of the day. His name is under that pic
 I turn the phone face down on my knee and make myself look at him instead of the screen. I hesitate. "I thought saying it first would make it smaller. It hasn't. Every time I come up on a screen I want to leave the room." My mouth is dry. "I'm not leaving. I'm telling you because I've never told anybody when it's this loud."
 
 I put my hand, palm up, on the cushion between us.
+
+## Round 8 (you rolled 8: success at a cost)
+
+Ruth fed me, and this morning my hands are steadier for it. Victor didn't see my palm on the cushion. He was looking at his phone, and I saw what his face did. I know that look from the inside now.
+
+Bourn wants Ruth and Ahdia. Kain speaks at noon. Nobody has said anything about four o'clock.
+
+I get up and stand where Victor can see me. I hesitate. "I don't want to speak over you. It's your school and they're your kids. My face is already everywhere, and watching doors is the one thing I've always been good at. Let me stand at the front of the academy at four. If a polite young man with a clipboard comes by, I'm the one he talks to."
+
+I hold my hand out to him, palm up, again.
+
+## Earlier (scene 5)
+
+My face is up there beside his and my whole body wants to leave the room. I don't. I prop my phone against the fruit bowl, turn the camera on myself, and press record. "My name is Leah Turner. I'm the woman next to Harding Kain. Victor Hernandez organized nothing. I was close enough to hear Mr. Kain breathe, and I'll say what I saw to anyone who asks." Victor spent his name to keep mine hidden. I won't let Kain cash it in outside a children's class at four. I ask Ruth where to send it.
+
+## Round 9 (you rolled 12: success at a cost)
+
+Ruth is in the doorway with CADENS still on her face, and I'm at my spot by the door, so I'm the nearest one to her. I don't ask. She'll say it when she's ready, and the room can wait that long.
+
+Victor hasn't eaten. He stood at the academy door alone with his name on every screen, and he's said very little since. I take one of the takeout cartons, tip it onto a plate, and carry it across the room to him. I sit down next to him, on the side away from the door.
+
+I hesitate. "You don't have to talk. I put your name in my statement today, in front of everyone. If that made it harder for you out there, I want to hear it from you."
+
+I hold the fork out to him, handle first.

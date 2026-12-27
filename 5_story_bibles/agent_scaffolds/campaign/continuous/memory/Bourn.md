@@ -87,3 +87,29 @@ Dr. Jericho has read both lines and said nothing either time. I will not wait to
 I write the answer to Carter by hand, one copy, no carbon:
 
 "Report received and entered. Bring Ms. Bacchus to my office today, yourself, through the front door. My log has her in this building at 8:59 this morning. I will ask her about it in person, with you present, and I will write down what she says."
+
+## Round 8 (you rolled 10: success at a cost)
+
+I unlock the cabinet and take out the Bacchus file myself. I do not open it. I write the time on the draw sheet, 10:02, my name beneath it, and the reason: held by the Director pending interview of the asset.
+
+A full day, and Dr. Jericho has asked for nothing. I will not find out what he is waiting for by leaving this where his office can sign for it. The file says dormant. My log says 8:59. Until I have heard her, with Carter in the room, nobody reads one against the other but me.
+
+I put the file in the drawer with yesterday's note and turn the key.
+
+To my assistant, through the open door: "Any request for the Bacchus file, from any office, comes to me in writing, signed, with the time on it. Nothing leaves that cabinet on a verbal."
+
+## Earlier (scene 5)
+
+I pull Ms. Bacchus's file and the access record onto my desk and write a memorandum for the sealed record, timed and signed: the 8:59 entry, Dr. Matsuda's dormant finding, his unauthorized query, Dr. Jericho's written answer, Carter's report on Kain. Then I issue a hold in my own name. No re-examination of this asset by any office proceeds until I have interviewed her myself. She is under my authority. If the science office wants her file, the request comes through me, on paper, where I can read it.
+
+## Round 9 (you rolled 9: success at a cost)
+
+I take a blank memorandum sheet and write the time at the top, 7:04, and my name.
+
+Dr. Matsuda asked who held the authority to suspend logging at that node. Two people in this building hold it. I am one. His question has sat in my sealed file all afternoon with nothing under it, and a record that carries the question and not my answer reads as though I had none to give.
+
+I write it by hand, for the sealed record:
+
+"Authority to suspend logging at that node rests with two officers of this agency. I am one of them. I gave no such order, on that night or any other, verbally or in writing. I have signed nothing suspending it. I will put the same question, in writing, to the other."
+
+I sign it and reach for the access log to enter it.

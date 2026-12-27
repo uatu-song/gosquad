@@ -93,3 +93,27 @@ I keep it low, for her.
 "Here's the thing about a name. They have mine, and they're still looking for yours. I'm glad I gave it and I'm afraid of what it brings to this door. Both." I let that sit. "Nobody needs anything from us until Bourn writes back. So I'm asking you, not the team. What do you need this afternoon, Leah?"
 
 I wait.
+
+## Round 8 (you rolled 9: success at a cost)
+
+Ten o'clock, and I have been holding this phone since yesterday afternoon. Leah said something to me then, with her hand on the cushion, and I was looking at a door across town.
+
+I set the phone on the table, face down, and lower myself beside her, slow, the shoulder complaining. I put my hand on the cushion where hers was, palm up. I don't reach further.
+
+"Here's the thing about yesterday. I asked you what you needed, and then I wasn't there for the answer." I let that sit. "My name is out there, and the children come to the academy at four. I can't get that thought to go down. I'm frightened, Leah, and I'm here. Both. I'm going to stand at that door before four. Tell me again what you said. I'm listening this time."
+
+I wait.
+
+## Earlier (scene 5)
+
+I cancel the four o'clock. One message to every parent on the class list: no class today, keep the little ones home, I will explain to each of you myself. Then I answer the corner: nobody stands at my door. If you want to help me, walk a child home. Here's the thing about a crowd that comes to see organized radicals. It needs to find some. I offered my name so hers would stay unsaid, and I won't let children be what it cost. I pick up my keys and go stand there alone.
+
+## Round 9 (you rolled 6: failure)
+
+Ruth is in the doorway with her coat still on. I am at the counter with a carton of somebody's noodles I have not opened, because my hands are not steady enough to open it. They held all afternoon at that door. They are shaking now.
+
+I put the carton down. I cross to the couch, slow, the shoulder complaining, and sit beside Leah, my hand on the cushion, palm up.
+
+Then to the room, not loud.
+
+"Here's the thing about this afternoon. Nobody was hurt. And I am more afraid tonight than I was at noon. It came home with me and it won't go down. Both." I let that sit. "I've said almost nothing since I walked in, and I didn't want you guessing why. Ruth. Tell us what Bourn said. I'm listening."

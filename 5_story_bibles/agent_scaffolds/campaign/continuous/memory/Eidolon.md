@@ -97,3 +97,31 @@ The steady man sat beside her while it took, and he did not stop it. I note that
 Four times I stayed off his ground. Today the ground has moved. His name is going around the city under a photograph, and strangers are learning where the children are. I do not bring him anything. I go under the steadiness, past the part that sets out chairs, and I listen for what is already there: a door at a school, a small coat, a face he does not know waiting by the gate.
 
 If it is his, it has an edge. I find the edge and I turn it up, slowly, the next time his phone lights.
+
+## Round 8 (you rolled 2: failure)
+
+He was not steady for the length of a breath. I keep that. It is the first thing he has given me.
+
+The woman beside him holds. I do not add to her.
+
+Noon I leave where it is. The man who fell will carry his own chest to the microphone without me.
+
+I stay in the high apartment. The steady man has looked at the clock four times. I did not make him look. Something in him is counting, and I know what it counts toward: the gate, the small coat, the face he does not know. The edge I found is still there, and it is warmer than it was.
+
+I settle in under the coffee and the stillness, and I wait for the fifth look. When his eyes go to the clock, I turn it up, further than before, so that each minute on its face is a minute he is not standing at that gate.
+
+## Earlier (scene 5)
+
+Three days I have reached for the steady man and found nothing to hold. Now there is something. He is afraid for the children. I did not put it there. It is his.
+
+I leave the frightened parents and the believers alone for now. They will come at four without me. I go to Victor Hernandez and I turn up the one fear he has: every small face in that building, every door, every hour until four. I want to learn what the man who stood in front of my crowds does when the volume is his own.
+
+## Round 9 (you rolled 4: failure)
+
+He stood at the door with the volume at its height and he did not leave it. I keep that. I did not know a fear could be that loud and still not move the one who carries it.
+
+But it came home with him. I am in the high apartment, in the quiet on the couch, and the edge is still there: the gate, the small coat, the face he does not know.
+
+The woman beside him holds what I gave her. I do not add to her. The one under the blanket I do not reach for. I have spent myself there before.
+
+This morning he said it aloud and it slid off me. Tonight he is saying very little. So I go to the thing he is not saying. I settle in under the silence and I turn it up, slowly, each minute he keeps it to himself.

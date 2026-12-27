@@ -101,3 +101,29 @@ Six is three hours away. I don't wait for it. I close the office door, check tha
 "Ahdia. It's Ryu. Your numbers came through ten minutes ago. Tell me what you did at 8:59, and what it cost you. Before I write anything down."
 
 I keep the line open.
+
+## Round 8 (you rolled 18: success)
+
+I read her morning readings against yesterday's line marked "exertion." Under two minutes on her feet in this building put her against the wall of the lift. Today she comes through the front door with Carter beside her and the Director waiting at the other end.
+
+I don't look her up. I don't ask anyone what the meeting is for.
+
+I answer the note instead, in the language the Director's office expects from me.
+
+"Available as requested. As Ms. Bacchus's examining clinician I will meet her and Carter at the entrance on arrival and see her before she goes anywhere else in the building. She is under treatment and is not to walk the distance. I will bring a chair."
+
+I send it, take a wheelchair from the treatment room, and go down to the front door with her readings folded in my coat pocket.
+
+## Earlier (scene 5)
+
+I walk to Director Bourn's office now, before Ahdia arrives, and ask to add a signed statement to the record beneath hers: the query on the forty seconds was mine alone, under my login, on my judgment. The 8:59 entry is a FAERIS translocation, which is FAERIS's function and not Ms. Bacchus's, so her file stands as written. Then I ask the Director, in writing, who holds system-level authority to order a gap. Ahdia stepped into that log to cover me. I will not let her carry my hours into that room.
+
+## Round 9 (you rolled 5: failure)
+
+I kneel by the couch and set my case on the floor. Her arm first: the site, the skin around it, the vein. I swab, seat the line, set the drip rate. Carter is across the room and I don't look at her yet.
+
+Ahdia asked me for names by text while I was standing in the Director's office, and I gave her two. She hasn't told me what she wanted them for.
+
+I keep my thumb on her wrist for the count and speak under the talk from the main room, at the level I use for readouts.
+
+"Ahdia. My statement is in the Director's sealed file. The query is mine, on the record. I also asked, in writing, who suspended logging at that node. Both of the names I sent you will read that question. Tell me what you intend to do with them."

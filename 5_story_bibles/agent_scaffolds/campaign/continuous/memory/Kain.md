@@ -63,3 +63,27 @@ I read the paper once and turn it face down. A barista. A man who teaches childr
 The plate is the only thing on this desk that came looking for me. I put one finger on it and look at my security man.
 
 "Run it. A name, an address, and who signs his checks, in my hand by five. Nobody goes near that car, and nobody lets him know he's been seen. If he's behind a door of mine tomorrow, I want his picture. The accounts stay pointed at nothing until I know whose man he is. Tomorrow I'm seen at work, and that's all."
+
+## Round 8 (you rolled 16: success)
+
+I take the pen and close the gap myself. I don't write a name in it. I write "a man who spends his afternoons with other people's children," and I hand the page back across the desk.
+
+A name out of my mouth is a lawsuit and a martyr. A description is a question, and folks answer questions on their own. I named three yesterday and she let go, so these three are mine to spend.
+
+I look at my man with the two phones.
+
+"Nothing posts before noon. I speak, and the accounts stay dark while I do. At one, they ask who he is. At two, somebody finds the academy and the four o'clock class, address and all. Nobody of mine says Hernandez. The boy and the woman keep until tomorrow."
+
+## Earlier (scene 5)
+
+I point at the reporter, big easy smile. "Hold that thought, friend, one second." Then I half turn from the microphone, fold the note once, and press it into my security man's palm. Low, under the crowd noise: "Run that plate. I want his name on my desk before tomorrow's rally." A man who sits outside a back door writing things down is keeping a ledger on me, and nobody keeps a ledger on Harding Kain. I named one organizer today. I intend to have the next name ready. I turn back to the cameras.
+
+## Round 9 (you rolled 1: failure)
+
+I don't watch the clip again. I know what I said, and I'm not going to spend a night being sorry for it. A man who apologizes for four words owns them forever.
+
+The name that came out of my mouth at that podium I leave alone. I didn't choose it, and I don't say so to anybody in this building.
+
+I look at my man with the two phones.
+
+"Write. 'A man sat in a car outside a clinic and kept a log on a patient. Yes, I had his plate run. Any father in this country would.' That goes out tonight, my name only. Nobody apologizes and nobody says Hernandez again. Tomorrow the name I promised is Ben Bukowski. And the boy's invitation stands. I want his answer before I walk out there."
