@@ -137,3 +137,103 @@ Geneva is dead on the stage. The shooter is unseen. One woman is against the eas
 2. How badly Ben lands.
 3. Whether the sealed record holds the shooter's translocation.
 4. Keep, change or strike any ruling above.
+
+---
+
+# Restart on the 17-move game (2026-12-27)
+
+Joe: "The wild swings of win percentage could make for a different source to build from. Restart, using this." / "Go Squad, black" / "They lose by the end" / "Dm, take it away, recorded log as you go."
+
+**How the board and the dice share the work (DM's rule, open to Joe's veto).** Each instance sits on one big swing of the game. The board decides which way the squad's standing moves in that instance and by how much. The d20 decides how each character's own attempt goes and what it costs them. So a player can roll well and the squad can still lose ground, when what they succeeded at was the wrong thing. White is read as the other side (Bellatrix and Kain) until Joe says otherwise. Instance 1 above is kept as played and sits on swing 1 (5. Qe2, squad 48 to 75, then 59 after the rook is taken).
+
+## Instance 2: the trade (7...d6, squad 59 to 13, the squad's own move)
+
+**Built from.** The debrief eighteen hours later, the nest findings, the account network that switched in one minute, and "Not without CADENS access logs": draft 2 03:5 to 03:81. In the draft Ruth refuses to go to CADENS (03:63); here the offer comes to her. Jericho as CADENS chief science officer with access to the teleport tech, and as the shooter: ruling (T-0684, T-0685, K-0512). The squad took Jericho out of Kain's mansion: page 1 ch 21 lines 229 to 275. Joe's DM note that he be named and that the plot depend on it: ruling (T-0844, T-0845). Vigil the next night: draft 2 02:829. Ahdia notices Ryu has both kinds of access: draft 2 03:71 to 03:103. Invented for the call: Bourn's message, the trade, the forty blank seconds in the log, Jericho asking for the record and the medical file.
+
+**The call.** The squad is offered a trade by CADENS's chief science officer, Dr. Jericho: everything they found at the nest and on the accounts, for a search of the translocation logs.
+
+| Player | Roll | Result |
+|---|---|---|
+| Ruth | 18 | success |
+| Ahdia (sealed turn) | 8 | success at a cost |
+| Ben | 13 | success at a cost |
+| Tess | 13 | success at a cost |
+| Victor | 7 | success at a cost |
+| Leah | 16 | success |
+| Leta | 15 | success |
+| Korede | 8 | success at a cost |
+| Bellatrix (sealed) | 9 | success at a cost |
+| Kain (sealed) | 10 | success at a cost |
+| Eidolon (sealed) | 2 | failure |
+| Ryu | 13 | success at a cost |
+| Bourn | 7 | success at a cost |
+
+### Ruth: 18
+> I type the answer to Bourn with my thumbs, standing, because if I sit I'll start checking Ben's ribs again. Yes to the trade, on one condition: I bring Ben's and Tess's observations to Dr. Jericho myself, in person, and he runs that hour's logs with me in the room. I made this deal with CADENS, so I carry it. That log has Ahdia in the hall at 7:23. I didn't call her in and she went anyway. If anyone reads that line, it's a man who owes us his life, with me watching his face.
+
+**DM ruling.** She gets every condition. Jericho receives her in person, thanks her for his life, and runs the hour in front of her. It shows forty seconds where nothing was written, which he puts down to the instruments being overwhelmed by the spike. She watches his face and sees a grateful man. (invented, from the roll) **The board:** this is the move that loses. The man she has just handed the squad's whole case to is the shooter (ruling), and he now knows exactly how far they have got.
+
+### Ben: 13
+> I clear my throat, set the phone on Ahdia's table with the nest photographs open, and start writing the report by hand: tripod mark, spent brass, the angle through the glass, ringing ears, ozone. Only what I saw. Then I tell Ruth I will carry it to Dr. Jericho myself, in person, within the hour. Those logs are the only thing that turns a smell into a name. They also show 7:23. I asked Ahdia to spend herself for a jump that never came. I intend to be in the room when he reads that line.
+
+**DM ruling.** He is in the room. Jericho reads the 7:23 line, says nothing about it, and moves on. The cost: the only complete account of the nest, in Ben's own hand, stays on Jericho's desk. (invented)
+
+### Tess: 13
+> I open the laptop on Ahdia's counter and start cutting the account network into two files. One for Jericho: timestamps, the one-minute switch, the shell-company dead ends. One that stays with me: everything else. He owes us his life. CADENS doesn't, and I know what institutions do with what you hand them. My phone is face-down by the trackpad, Leta's "are you okay" still sitting there, the vigil tonight. I trade enough to buy the logs for that hour, and I keep a copy nobody at CADENS can lose.
+
+**DM ruling.** The split holds. What she kept back is the one part of the squad's case the other side does not have. The cost: the cutting takes the afternoon, Leta's text stays unanswered, and she will be late to the vigil. (invented)
+
+### Leah: 16
+> Before Ruth types a word back to Bourn, I put my coffee down and say it to the room. "Ruth, I heard you call the east exit last night. I heard it and I went for the wheelchair instead." My hands want to do something, so I hold the mug again. "I was ten rows from Geneva. I saw all of it. If Dr. Jericho wants field observations, put mine in, under my name." I've let them think the crowd stopped me. If that 7:23 entry exists partly because I wasn't where I was told, they should know before they answer.
+
+**DM ruling.** The room takes it without blame, and she is square with the team. Her eyewitness account goes in under her name. (invented)
+
+### Victor: 7
+> I get up off the arm of the couch, shoulder complaining, and lower myself onto the floor beside Ahdia's chair so I'm under her eye line, not over it. Then I ask her, soft: "Jericho gets Ben's nest and Tess's accounts. He also has a log that says 7:23. What do you want us to tell him about that?" And I wait. Last night I held a street while somebody was needed inside. I won't answer Bourn for her from outside the room. It's her life on that log.
+
+**DM ruling.** She gives him one sentence (her visible turn, below) and goes back under the blanket. He asked the right person. The cost: he reads the silence as grief, and so does everyone else (ruling: grief is the cover). (invented)
+
+### Ahdia: visible, and sealed 8
+> VISIBLE: I stay under the blanket with the TV muted, some sitcom rerun nobody is watching. When Ruth reads Bourn's message aloud, I lift my head just enough to say, "The log has me in the hall at 7:23. Whatever you send Jericho, that's already in there." Then I pull the blanket back up and let them argue it out without me.
+>
+> SEALED: Under the blanket, phone dimmed against my stomach, I text Ryu: come early, come alone, and bring your logins, the translocation logs for last night's hour and whatever you use to follow money. I picked the east exit while Geneva took a bullet. I am not waiting for CADENS to decide what contractors get to know.
+
+**DM ruling.** Ryu comes early, alone, with the logins (ruling: she forces his help). The cost: every search he runs for her runs on the chief science officer's system. (invented)
+
+### Ryu: 13
+> I open Ahdia's medical file, the version CADENS has always had, the one where her power reads dormant and her numbers sit within parameters. I do not correct it. I attach it to my reply to Dr. Jericho, add one line, "Current as of my last examination; next scheduled this afternoon," and send it before I leave for the penthouse. He owns the logs. If he sets them beside this, the lie carries my name twice. But the true file ends her work today, and she would never let me treat her again.
+
+**DM ruling.** The file is accepted without a question. The cost is the one he named: a "dormant" file and a log that says 7:23 are now side by side in one office. (invented)
+
+### Bourn: 7
+> I deny Dr. Jericho's request in writing, over my own signature, and log the denial into the sealed record itself. The record stays where I put it. If his office needs to calibrate, it calibrates against a read-only copy, in my conference room, with me present. Forty seconds were never written, and the system that failed to write them is his. I sealed evidence in a killing under my name. I will answer for that, but only for a record I can swear nobody has touched since. He can have my memo. He cannot have the log.
+
+**DM ruling.** The record stays sealed and untouched. The cost: it no longer matters much to him, because her contractors have walked the rest to his desk, and she is now on paper against her own chief science officer. (invented)
+
+### Leta: 15
+> I call Korede before I do anything else for tonight. Not a text this time; he let those sit. I ask him to come early and help me set out the candles and run the sign-in table, standing next to me, phone in his pocket. He has been carrying that riot alone and watching last night on a loop, and guilt with nothing to do turns into something worse. Fear is the weapon. I won't let those accounts load it in my brother. If he's beside me, I can see him breathe.
+
+**DM ruling.** He picks up and he comes early. He is at the table beside her when the candles go out. (invented)
+
+### Korede: 8
+> I play the channel clip beside mine and stop them both where theirs ends. Mine keeps going. I write that second down, the exact time the networks stop, and I post my whole recording from my own account, uncut, with that timestamp as the only caption. No words like theirs. Let people count what's missing for themselves. Three days ago I filmed the riot and left it sitting on my phone, and what did that do for anybody? Leta is out there planning a vigil tonight. I'm not going to stand behind her with empty hands again.
+
+**DM ruling.** It is out, whole, and people start counting. The cost: it went up under his own name before Leta's call reached him, and within the hour the accounts have found it and him. (invented)
+
+### Bellatrix: 9 (sealed)
+> I do not go to the morgue, and I do not go to my daughter. I go down the string to Kain, where the puppet's breath is mine to give. I shorten what I feed him: enough to stand at tomorrow's podium, not enough to finish a sentence without feeling the floor tilt. He moved once. He must learn in his own failing lungs whose hand holds him up before the unknown one finds him too. Then I will hunt. She spent herself on a stranger. I noted that. I am still noting it.
+
+**DM ruling.** He feels it by evening. The cost: she has weakened her own piece on the night he walks into a crowd, and she has spent the day on him and not on the hand that fired. (invented)
+
+### Kain: 10 (sealed)
+> I pick up the private line on the fourth ring, and I speak first. "You've seen the footage. Every channel is running my face and my sentence. I'm going to that vigil tonight, no podium, standing in the crowd where the cameras can find me." I don't apologize for last night and I don't explain it. I went against her and it made me the calm man in a city that's scared. I want her to hear that as a thing I own, and I want her to price me higher for it.
+
+**DM ruling.** She does not forbid it. He goes to the vigil. The cost is in his chest: he stands in that crowd short of breath and does not know why. (invented)
+
+### Eidolon: 2 (sealed)
+> I go to the vigil before the candles are lit and I listen. The accounts on the screens say "radical elements"; they are loud, and they are made. I want what is already here. So I move through the people arriving and find the one fear they carried in themselves: that the person standing beside them believes they are to blame. It is small. It is theirs. I turn it up, one mourner at a time, because last night a steady man gave me nothing, and I need to know if grief does.
+
+**DM ruling.** Grief gives it nothing either. There is a sign-in table, a sister with her brother beside her, and people holding on to each other. The fear it reached for is not there to turn up (canon rule: it cannot create). Two nights running it has been stopped by the same kind of thing. (invented)
+
+### Where instance 2 ends
+The squad believes it has made a careful trade with a man who owes them. Its standing on the board is 13. Jericho holds Ben's report, Leah's account, half of Tess's file, a false medical file and the 7:23 line. Tess holds the other half. Ahdia has Ryu's logins. Korede's recording is public and so is his name. Kain is at the vigil, short of breath.
