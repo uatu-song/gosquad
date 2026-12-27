@@ -462,3 +462,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, same day, asked whether he had a scene in mind:** "I don't. Try to make it somewhat load bearing."
 
 **Coded:** a second ruling row on THR-JERICHO-AMBITION: the mention of Jericho as chief science officer must have something in the plot depend on it. Placement is for the DM to propose.
+
+## 2026-12-27 — Book 2 campaign restarts on the 17-move game
+
+**Joe, verbatim:** "The wild swings of win percentage could make for a different source to build from. Restart, using this." Asked which book: "Yes book 2." Asked who White is: "Go Squad, black"
+
+**Coded:** BOOKS B-0050 and B-0051. The win percentages are computed (Stockfish 16), not Chess.com's. Who White is was not stated; the DM reads it as the other side (Bellatrix and Kain) until he says otherwise. The earlier instance 1 log, the 12-instance list and all rulings are kept.
