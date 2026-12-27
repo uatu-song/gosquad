@@ -603,3 +603,93 @@ The squad's standing on the board is 59. Kain's claim has been answered on the r
 
 ### Where instance 6 ends
 The squad's standing on the board is 19. Almost every public exchange went the squad's way again, and that is where the fall is hidden. By its own hand the squad has taken Ahdia off the board. Her one hand inside CADENS is locked out. Jericho's office now holds her file, Ryu's written question, the Director's signed denial, and the knowledge that Tess kept half her file. Victor is held and the room did not hear it. From noon, Ahdia is alone behind a shut door with the television on, and nobody is going to call.
+
+## Instance 7: two Kains (15. Be5, squad 9 to 74, the other side's move)
+
+**The quiet stretch (moves 12 to 14, squad 19 down to 9).** Three weeks pass inside the call. Ahdia is on leave behind a shut door, the squad's callouts are slower and smaller without her, Kain keeps saying Leta's name and leads every poll, Ryu is suspended, Victor's classes stay closed, and the overseas news grows from a crawl to three rulers nobody can find. No turns were taken for this stretch. (invented, except the vanishing rulers: ruling, Ahdia's hidden campaign, and the early news seeds T-0599)
+
+**Built from.** Kain as a line of copies: ruling (Joe's Book 3 statement: "a genetic clone, one of countless clones of Kain that have been decoys since the beginning"). The Civic Center as the place Geneva was shot: draft 2 ch 2. Tess's own FAERIS and her trigger: ruling (T-0606) and page 1 ch 16. Invented for the call: the exchange of one Kain for the next, the ninety seconds, the black car.
+
+**The call.** At the Civic Center, in front of ten thousand people, Kain stops in the middle of a sentence and goes down for good. Ninety seconds later, behind the stage, he gets out of a car.
+
+**The board.** White gives a piece away for nothing. Bellatrix swapped one Kain for the next in public and mistimed it, and for ninety seconds there were two.
+
+| Player | Roll | Result |
+|---|---|---|
+| Ruth | 8 | success at a cost |
+| Ahdia (sealed turn) | 13 | success at a cost |
+| Ben | 14 | success at a cost |
+| Tess | 9 | success at a cost |
+| Victor | 4 | failure |
+| Leah | 13 | success at a cost |
+| Leta | 8 | success at a cost |
+| Korede | 16 | success |
+| Bellatrix (sealed) | 2 | failure |
+| Kain (sealed) | 17 | success |
+| Eidolon (sealed) | 15 | success |
+| Ryu | 13 | success at a cost |
+| Bourn | 15 | success |
+
+### Bellatrix: 2 (sealed)
+> Error noted: ninety seconds. I close my hold on the new one, fully, the way I failed to at the podium, and turn him at the stage door. I walk him back toward the black car, to be shut inside before anyone else can count two. The body on the stage may stay; a dead man is an event. Two of him is a question, and questions lead toward what Geneva was. The subject's cohort is in this room. I note that I am thinking of her first. That ordering is incorrect. I do not correct it.
+
+### Kain: 17 (sealed)
+> I don't look at the stage again. The suit under that jacket is spent stock, and counting it is for accountants. I walk straight to my security chief, take his arm above the elbow like I'm steadying him, and tell him, low and flat: "Clear this lane. Get me a live microphone. You saw me arrive late, and that's all you saw." He's the one man here whose face can give me away before I speak. Ten thousand frightened people are about to need telling what they saw. That's mine to tell.
+
+**DM ruling for both.** She turns him and he does not turn. He is already walking the other way with a microphone coming, and her hold slides off a man in the middle of doing what he was made for. He gets the microphone, and he tells ten thousand people what they saw: a member of his detail, in his coat, took what was meant for him, on the ground where Geneva Windrow died. The crowd and the cameras take it whole. The public does not learn there are two. (invented; the public not learning it follows the ruling that the clone reveal belongs to Book 3)
+
+### Ben: 14
+> I get my phone out, hold it level above the barrier rail, and start recording: the jacket and the man under it first, then a slow pan thirty feet back to the man at the car fixing his cuffs, both in one unbroken shot. I say the time and where I'm standing out loud so it's on the audio. "Ruth, I'm filming. Two of them. Tell me when you have it." His security knows my name. Fine. For three weeks I've said what we know for certain. I want this one certain before anybody gets to explain it.
+
+**DM ruling.** One unbroken shot, both men, time spoken aloud, and Ruth has it. The cost: Kain's security has Ben by the arms before he lowers the phone, and they keep him. (invented)
+
+### Tess: 9
+> Same rigging. Last time I got here too late, so I'm not waiting for a callout. "Ruth. Two Kains. One under the jacket, one behind the stage line, fixing his cuffs." Then I raise my middle finger, look at the strip of asphalt between the black car and the stage steps, and let my FAERIS put me there, in his way. My last proof was two clocks, and they argued it to death in two days. This one is two bodies. He's said Leta's name for three weeks. He can stand still until a camera finds us.
+
+**DM ruling.** She is in his way, close enough to see he is not winded and not afraid, and for four seconds he has to stop. The cost: no camera finds them, he steps around her, and his whole detail has now watched Gloom Girl arrive out of the air beside their candidate. (invented)
+
+### Ruth: 8
+> I key the squad channel, all four of them, before I touch Bourn's line. "The man on that stage is dead. I saw his face; I'd stake my licence on it. So whoever just got out of that car, nobody goes near him alone. Ben, Tess, what are his hands doing? Is he breathing hard?" Bourn asked me to report to her alone. She can have it second. I've spent three weeks running callouts slow and small, and I won't let my people stand that close with less than I know. My thumb stays off Ahdia's number.
+
+**DM ruling.** All four hear it: the man on the stage is dead and the man from the car is the same man. The team knows he can come back. The cost: the warning arrives after Tess has jumped and while Ben is being taken, and a call from Ryu rings out on her other line. (invented)
+
+### Eidolon: 15 (sealed)
+> Ten thousand chests, one fear, the same shape in each: he is not getting up. I did not put it there. I lay myself across the whole floor of this place, where the first panic happened, and I turn that one fear up, all of it at once, a hand on a single dial. The small strange fear behind the stage I leave for later. Nothing this large has been offered to me since that first night. I want to know how loud one fear can go.
+
+### Victor: 4
+> I plant myself in the mouth of the east exit and raise both arms, palms open, facing the crowd. "Walk with me. Families first. There's room, there's time." I say it slow and low, the way I talk to a class of six-year-olds, and I start waving the nearest parents through, the ones with children on their shoulders. Ten thousand people are deciding what they are. I closed my academy because I couldn't keep children safe there. I can hold this one door open, and keep it calm.
+
+### Leah: 13
+> I take Victor's hand, the one that would curl, and hold it open against my palm. "That fear is yours, and something is turning it up. I've watched it from the outside. Stay with me." Then, on comms, careful: "Ruth, three weeks ago the breath came back all at once. Tonight it never came. Whatever Tess and Ben are seeing behind the stage, I don't think the man under the jacket is getting up." I stay at the exit, because ten thousand people are about to need a door, and I know where every one is.
+
+**DM ruling for all three.** The fear goes as loud as one fear can, and the east exit does not hold. Victor's voice is the wrong size for it and his own fear is in it, and the crowd comes through him. People are hurt at that door, children among them, none killed. The fear only breaks when Kain's voice comes over the speakers. Leah's report reaches Ruth, and she has now said aloud, to Victor, that something outside him is turning his fear up. The cost: she said it at the moment it was proved on him. (invented)
+
+### Korede: 16
+> I already have my phone out, the vigil recording open before I decide to open it. I prop it against the TV and scrub to the second he goes down, then drag the live broadcast back to that car door and freeze it. Hand on the podium. The knees. I know every frame of the first one. I go through both a frame at a time, hunting for what is different this time, because whoever comes for Leta's name next will say what happened, and I want to have seen it first.
+
+**DM ruling.** He finds it. On the public broadcast, at the edge of one frame, a hand comes out of the car and straightens a cuff while the body is still on the stage. The cufflink matches the one on the podium. It is on every station's own footage. (invented)
+
+### Leta: 8
+> I turn my phone face down and take the remote out of Korede's hand, but I don't switch it off. One breath in, one out. Then I open the organizers' thread and type: "Nobody posts. Nobody celebrates. Nobody goes to the Civic Center. Stay inside, stay together, check on your people." A man is down on the same stage where Geneva died, and they will want my face on it by morning. Fear is the weapon. I will not let anyone load it with us, and I will not let my brother answer one stranger tonight.
+
+**DM ruling.** Her people hold, and none of them is anywhere near it. The cost: by morning the accounts are calling her silence an admission. (invented)
+
+### Bourn: 15
+> I say it to the room and to the record: "Log both signatures as separate entries, my authority, timestamped to the second. Nothing gets merged or reconciled without my signature." Then I take the duty log and write the two times in my own hand, ninety seconds apart, and initial them. Three weeks ago I learned what a gap in this log looks like and who is permitted to order one. Carter's people are in that building on my contract. Whatever arrived behind that stage, there will be a record of it that I can vouch for.
+
+**DM ruling.** There is now a record, in her hand and in the system, of two identical signatures ninety seconds apart, which nobody can merge without her. (invented)
+
+### Ahdia: visible, and sealed 13
+> VISIBLE: From the hall there is only what there always is: blue light under my door, the rally's audio through the wood. Then the sound cuts out mid-shout. I've hit mute. Ruth's container sits outside where she left it, lid on. The curtains stay shut. I don't open the door. I don't call anyone. The light keeps flickering.
+>
+> SEALED: I sit up and ask FAERIS, low, for a view of that stage the networks aren't carrying: behind the line, close on the man under the jacket. Three weeks of taking men out of rooms, and this one isn't mine. I need to know whose it is. Geneva went down on that ground while I was elsewhere. I won't just watch the broadcast again.
+
+**DM ruling.** She gets the view and sees both of them. She knows now that there is more than one Kain. The cost: a drone over that stage is a third entry in the Director's careful record, a FAERIS unit assigned to an asset on medical leave. (invented)
+
+### Ryu: 13
+> I don't knock. I set the treatment case down on the hallway carpet, take out my phone, and call Ruth. No CADENS login, no telemetry, no feed: three weeks of nothing but what I carry in this case. Ruth is the one channel I still have. I keep my eyes on Ahdia's door while it rings. If someone at that rally is not breathing, I need to know where Ahdia is before I open this door, because I already suspect what the larger doses are for, and I wrote dormant.
+
+**DM ruling.** Ruth calls him back within the hour, and he learns Ahdia had nothing to do with the stage. The cost: Ruth now knows he was standing at Ahdia's door at night with a case, during a leave in which nobody was supposed to be calling on her. (invented)
+
+### Where instance 7 ends
+The squad's standing on the board is 74. The public believes Kain survived an attempt on his life. The squad knows he died and came back, and holds three things that say so: Ben's unbroken shot, one frame of public broadcast with a cuff in it, and the Director's two signatures. Ahdia knows it too, separately. Against that: Ben is in the hands of Kain's security, Tess was seen arriving out of the air, people were hurt at Victor's door, and Ruth has learned that Ryu visits Ahdia.
