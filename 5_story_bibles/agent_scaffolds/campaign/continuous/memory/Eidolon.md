@@ -19,3 +19,29 @@ I turn it up.
 Not the grief. I have no use for the grief. Only the part that looks sideways at the person in the next chair.
 
 The few in this building who are not afraid the way the others are, I leave alone for now. I note where they stand. I am curious what is holding them.
+
+## Round 2 (you rolled 8: success at a cost)
+
+The fear I turned has gone home. It will keep without me until the candles.
+
+So I go up, to the high room. Six of them. I do not press. I come in the way cold comes under a door and I listen for what is already there.
+
+One is hurt. There is fear around a wound, always, but it is plain and I leave it.
+
+The other one interests me. Something small, held close, kept from the five. Around a hidden thing there is a fear of being seen holding it. I did not put it there. I find its edge and turn it up, a little, only in that one. Enough that every glance from the others lands like a question.
+
+I want to see what a person who would not run does with that.
+
+## Earlier (scene 2)
+
+I go to the vigil before the candles are lit and I listen. The accounts on the screens say "radical elements"; they are loud, and they are made. I want what is already here. So I move through the people arriving and find the one fear they carried in themselves: that the person standing beside them believes they are to blame. It is small. It is theirs. I turn it up, one mourner at a time, because last night a steady man gave me nothing, and I need to know if grief does.
+
+## Round 3 (you rolled 13: success at a cost)
+
+The one in the high room is closed to me. I reach once more and there is nothing to hold. I leave her.
+
+The loose fear has no edges. Who did it, who is next: it spreads thin across the whole city and grips nothing. The other one has a face, and a face can be recognized.
+
+So I go to the plaza ahead of him. I do not touch the boy. I move through the ones already there with unlit candles and lit phones, and I find the picture each of them has looked at today. The small jolt they felt looking at it is theirs. I turn it up, one by one, so that when a boy of seventeen walks in among several hundred people, they know him before they think.
+
+I wait at the edge for his first step into the plaza.

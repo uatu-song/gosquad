@@ -13,3 +13,31 @@ Below me Ben is folded between two rows, not getting up.
 "Ruth. Ben's down in the seats under the north balcony, conscious, ribs. Somebody get to him before the cops do. I'm going up the line of the shot."
 
 I keep my eyes on that roofline and raise my middle finger.
+
+## Round 2 (you rolled 17: success)
+
+The second text sits under the first. "I'm home. Are you coming home." No question mark on it.
+
+On the laptop the accounts are lined up by timestamp, "radical elements" over and over inside the same minute. I leave it open. It will keep.
+
+I type: "I'm okay. I'm not hurt. I can't come home tonight and I can't tell you why yet. I'm sorry I went quiet." Every word of it true. I send it before I can sharpen it into something safer.
+
+Then I look across the room at Ben, at the way he's sitting around his ribs.
+
+"I saw you on the floor and I jumped anyway. Yeah, no, I know." I wait a second. "So you're not climbing into that building tonight. I can put myself in that window. You tell me which one."
+
+## Earlier (scene 2)
+
+I open the laptop on Ahdia's counter and start cutting the account network into two files. One for Jericho: timestamps, the one-minute switch, the shell-company dead ends. One that stays with me: everything else. He owes us his life. CADENS doesn't, and I know what institutions do with what you hand them. My phone is face-down by the trackpad, Leta's "are you okay" still sitting there, the vigil tonight. I trade enough to buy the logs for that hour, and I keep a copy nobody at CADENS can lose.
+
+## Round 3 (you rolled 14: success at a cost)
+
+Owolowo. I read the name twice, as if the second pass might change it.
+
+It doesn't. Seventeen, his own name on it, and the replies are already stacking under him inside the same minute. I know that rhythm. I spent all afternoon cutting it in half.
+
+I pull up the half I kept and start laying the accounts hitting him against it, handle by handle, timestamp by timestamp. If they're the same ones, I want it on a page before anyone can tell me it's a coincidence.
+
+Then I thumb the comm, and I make myself say it to the room too.
+
+"Ruth. Everyone. The kid who posted the uncut broadcast is Korede Owolowo. He's my girlfriend's brother." I let that sit a second. "Her name's Leta. She's working the sign-in table at the vigil tonight, and she doesn't know what I am."

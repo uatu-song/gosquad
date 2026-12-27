@@ -1,0 +1,3 @@
+I take the call sitting down, so nobody hears me breathe between sentences. The private phone stays in my pocket. She wants a ring, and she can go on wanting it. The boy comes first, because the boy is on a screen and she is not.
+
+I keep the sentences short. "Nobody touches him. No lawyers, no takedown, nobody on my side says his name. A man who chases a kid looks like he has something in that second. So we put out the whole minute ourselves, every angle we own, before the vigil. Let them watch a man look at a room and decide. And find out who he is and who he talks to. Bring that to me, on paper, in the car."

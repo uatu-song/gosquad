@@ -17,3 +17,31 @@ So I call her. I open the line to Ahdia and keep my voice at the level I use for
 "Ahdia. It's Ryu. I need your baseline. The actual figure, before anyone asks me for one. And tell me if you're hurt."
 
 I keep the line open and wait.
+
+## Round 2 (you rolled 20: success)
+
+Six of them, and Ruth closest to her, where a medic should be. I set my case down beside Ahdia and don't open the tablet yet. Once it's open the figure is on the screen, and Ruth reads screens for a living.
+
+The number Ahdia gave me on the phone is not the one this room is working from. I'm the only one holding it. I can hear how that sounds.
+
+I keep the tablet face down against my knee and look at Ahdia, not at Ruth.
+
+"Ahdia. Before I run anything, your baseline goes on this screen, the actual figure, and Ruth is going to be standing where she can see it. I'm not going to angle it away from her. So tell me who stays in the room."
+
+I wait with my hand flat on the tablet.
+
+## Earlier (scene 2)
+
+I open Ahdia's medical file, the version CADENS has always had, the one where her power reads dormant and her numbers sit within parameters. I do not correct it. I attach it to my reply to Dr. Jericho, add one line, "Current as of my last examination; next scheduled this afternoon," and send it before I leave for the penthouse. He owns the logs. If he sets them beside this, the lie carries my name twice. But the true file ends her work today, and she would never let me treat her again.
+
+## Round 3 (you rolled 11: success at a cost)
+
+Four of them in the next room, and a door that doesn't close all the way. I take the chair nearest the couch and set my case on the floor between us. I leave it shut. The logins are in my head, not in the case, and she knows that.
+
+She hasn't looked at me since I came in. The blanket is up to her collarbone. I check what I can check without touching her: color, breathing, how her hands lie.
+
+I keep my voice under the level of the talk through the wall.
+
+"Ahdia. I brought them. I sent Jericho's office the dormant file this afternoon, so my name is already on that. Before I sign in to anything from this room, tell me what you want me to open, and what you intend to do once it's open."
+
+I wait, hands on my knees.

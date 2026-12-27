@@ -15,3 +15,27 @@ Nobody reads this before I do. Not the police, not Dr. Jericho's office. I put m
 I go straight to the trace for the minutes around the shot. Windrow and Kain in one room, and then Windrow dead. I want to see what the readings did when she fell.
 
 To Jericho's messenger I say, without looking up: "Tell Dr. Jericho the data is evidence in a killing and stays under my seal. He will have it when I release it, in writing."
+
+## Round 2 (you rolled 10: success at a cost)
+
+I do not close the record. I turn it face down on the desk and leave my hand on it.
+
+He is offering Carter's people the translocation logs for that hour. Those logs are under my seal. Either he is offering what he does not hold, or he holds a copy I did not authorize. And I know what is in them at 7:23.
+
+I slide a blank memorandum sheet across to him, and my pen after it.
+
+"Put it in writing, Doctor. What your office wants from Carter's team, what you will run in return, and from which copy of the logs. Sign it and put the time on it. Carter reports to me. When she does, she will have your offer from my hand, as you wrote it, and not before."
+
+## Earlier (scene 2)
+
+I deny Dr. Jericho's request in writing, over my own signature, and log the denial into the sealed record itself. The record stays where I put it. If his office needs to calibrate, it calibrates against a read-only copy, in my conference room, with me present. Forty seconds were never written, and the system that failed to write them is his. I sealed evidence in a killing under my name. I will answer for that, but only for a record I can swear nobody has touched since. He can have my memo. He cannot have the log.
+
+## Round 3 (you rolled 5: failure)
+
+I do not send for her. I go down myself and meet them before they reach the doors, a blank report form and my pen in my hand.
+
+Carter is my contractor. She was in that hall under my signature, and this afternoon she gave my chief science officer the nest, the accounts and a witness statement before she gave me one word. I will not learn what my own people know from Dr. Jericho's summary of it.
+
+I stop in front of her and hold out the form.
+
+"Ms. Carter. Mr. Bukowski. Before you leave this building, my office. Everything you gave Dr. Jericho today, you give me, in the same order, and I write it down with the time on it. Then you tell me what he showed you from his copy of that hour, and what he asked you for."
