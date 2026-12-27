@@ -781,3 +781,91 @@ The squad's standing on the board is 74. The public believes Kain survived an at
 
 ### Where instance 8 ends
 The squad's standing on the board is 50. The cuff frame is public and the city is arguing about it, the oversight board will hear the Director, and the whole squad knows something turns fear up. Against that, the squad's best piece of evidence is on Jericho's desk in Ben's handwriting, Ben has been named at noon, Victor was sent away from his own door, and Leah refused on air an offer that no longer exists. Ruth is carrying Ryu's text.
+
+## Instance 9: the street (16. Ng5, squad 50 to 94, the other side's move)
+
+**Built from.** Instance 8's end state. Leta's open practices and her line "Fear is the weapon": her steward file and the draft 2 thread rows for her resistance training. Tess and Leta sharing a home: plan (book_2 CANON.md living situation, per the files). Team triggers: page 1 ch 16. Invented for the call: Kain's march, the four-point lead, the oversight hearing, Leta's request.
+
+**The call.** The night before the vote, against all advice, Kain marches two thousand people on foot to Leta's block, himself at the front. A hundred of her people are sitting down in the street. She asks the squad: do not fight for us, be seen with us.
+
+**The board.** White sends a piece forward that it did not need to move. He chose the street, the hour and the cameras, and put himself in front of them.
+
+| Player | Roll | Result |
+|---|---|---|
+| Ruth | 15 | success |
+| Ahdia (sealed turn) | 4 | failure |
+| Ben | 12 | success at a cost |
+| Tess | 12 | success at a cost |
+| Victor | 11 | success at a cost |
+| Leah | 12 | success at a cost |
+| Leta | 14 | success at a cost |
+| Korede | 20 | success |
+| Bellatrix (sealed) | 11 | success at a cost |
+| Kain (sealed) | 15 | success |
+| Eidolon (sealed) | 17 | success |
+| Ryu | 12 | success at a cost |
+| Bourn | 4 | failure |
+
+### Ruth: 15
+> I walk to the end of Leta's first row and sit down on the asphalt, medic bag in my lap, face toward the cameras. Then I give the only callout I have tonight: "Squad, on me. Spread along the rows and sit. Hands open, faces up. Nobody triggers, whatever he says." For a month I've run nights from the dark, covering the gap where Ahdia should be. Leta asked to be seen. So I want two thousand people to see my face first, and my hands holding nothing but gauze.
+
+**DM ruling.** All four sit where she says, and nobody triggers. It is the first callout of the book that every one of them follows to the letter. (invented)
+
+### Tess: 12
+> I walk out of our building's front door with my mask in my back pocket and my hands empty, past Korede's vest, and sit down in the front row next to Leta. Cross-legged. Middle finger folded flat under my thigh so it can't do anything clever. Every exit I've catalogued on this block, I stop counting. Four minutes of cameras walking backwards toward us, and what they'll get is my face beside hers. She asked for one thing. Hitting first is what I do alone. Tonight I'm not alone.
+
+**DM ruling.** She stays down, and she is in the picture beside Leta's empty place when Leta stands. The cost is the mask in her pocket: the city now has Gloom Girl's face, and the front door she walked out of. (invented)
+
+### Ben: 12
+> I walk to the first row and sit down on the asphalt at its end, hands open on my knees, where the cameras walking backwards will find me before they find him. The original stays in my pocket. Twice I have carried this case to a front desk in my own handwriting, and I know what a desk does with it. Leta asked to be seen, so I am seen. Four days ago he named me a man who films grieving families. Here's what the evidence shows tonight: which of us is sitting with one.
+
+**DM ruling.** The cameras find him first, sitting with the family he was accused of exploiting. The cost: the original stays in his pocket through the one night the whole city was looking. (invented)
+
+### Leah: 12
+> I walk to the first row and sit down in the street, where every camera walking backwards will find me. The city knows my name and laughed at it four days ago; fine, let them look. I keep my hands open on my knees and say to the rows behind me, loud enough to carry, "If your fear jumps all at once, it's being turned up. I'll call it out when I feel it on me. Breathe and stay down." I've been invisible my whole life. It kept nobody safe at the Civic Center.
+
+### Eidolon: 17 (sealed)
+> I leave the two thousand alone. Their fear is already walking; it does not need me. I settle on the steady man in the rows and find what is already his: the boy of seventeen in the front row, nearest the street. I turn that up. Only that, until the count of four in his chest is drowned by the distance between him and the boy. I want to know what a man does with his fear once he has heard it has a name. Whether he refuses me. Nobody has yet tried. I am curious.
+
+### Victor: 11
+> I walk to the front row and sit down in the street beside Leta's brother, close enough that he can hear me breathe. I lay my hands open on my knees, palms up, where the cameras and the boy can both see them. Everything in me wants to close a fist around that vest and carry him off this block. I know that fear. It is mine, and Leah says something turns it up. Both things are true. So I keep my hands open and tell him, low, "I'm right here, and I'm staying sat."
+
+**DM ruling for all three.** Eidolon turns it all the way up, and it gets the answer it came for: he refuses. He stays sat with his hands open while it is as loud in him as it was at the Civic Center door. That is the first time anyone has. The cost to Victor is that the cameras see a big man shaking in the front row and do not know why. The cost to Leah is that she was listening for it on herself, it was never on her, and she called nothing out. (invented)
+
+### Kain: 15 (sealed)
+> I raise one hand, flat, for the two thousand behind me to hold. Let the cameras have that. Then I walk the thirty yards alone, jacket open, palms showing, smiling like a neighbor, straight to the front row, and I hold my hand down to Leta Owolowo. "Ma'am. Harding Kain. I've got a few questions, and I'd rather ask you than them." One frame of film cost me seven points. I want the next frame to be mine: one man, open hand, and five of theirs standing over him. Nobody advised this. That is why.
+
+### Leta: 14
+> I stand up. One person, on her feet, in the lamp of every camera walking backwards toward us. Korede shifts to rise and I put my palm flat on his shoulder: stay. This one is mine.
+>
+> Deep breath. Then I walk out alone into the gap, hands open and empty at my sides, and call it loud enough for the microphones: "Mr. Kain. I'm Leta Owolowo. You have questions. Ask me here."
+>
+> Fear is the weapon. I won't let him load it with a faceless family behind a wall of bodies. He gets a face. He gets an answer.
+
+### Bellatrix: 11 (sealed)
+> I tighten my hold on this Kain, the way I did before, and put one instruction into him: halt. Stop the column where it stands, short of Owolowo's street, and turn it. A copy that marches without instruction is a defect, and I correct defects. That is the recorded reason. The other reason I note and do not file: the subject's cohort is standing in the open beside a hundred seated people, and where they stand she follows. Two thousand bodies should not arrive there. I am concerned. I should not be.
+
+### Korede: 20
+> Four minutes. I count the rows the way Leta taught me, then I walk to the front of the first one and take my phone out of my pocket. I start it recording and hold it flat against the marshal's vest, lens out, at the height a man's wrists swing when he walks. I don't shout. I don't move. I know that cuff. I found it once in a frame nobody was meant to look at. If he's coming here to ask my family questions, I want his hands on the record first. Leta sits. I watch. That's what I'm for.
+
+**DM ruling for all four.** He gets the frame he walked out for: one man, hand held out, the column stopped behind him. It is a good frame and his own people love it. But nobody is standing over him. The five he meant to have looming are sitting on the asphalt with their faces bare, and the one person on her feet is a woman with empty hands saying "Ask me here." Bellatrix's instruction lands as he opens his mouth to ask. The column was already halted, so all her hold does is stop him: mid-word, hand out, for three full seconds, a foot from a seventeen-year-old's phone held at wrist height. Then he goes on as if nothing happened, asks two questions, gets two plain answers, and walks his people home. Korede has it from a foot away: the third time Harding Kain has stopped in the middle of a sentence on camera, and the first time anyone has filmed his hands while it happened. Leta's cost is that she is now the face of it, alone, by her own choice. Bellatrix's cost is that her hand on him is on film. (invented)
+
+### Bourn: 4
+> I pull the two thousand off the centre of the wall and put Kain's live signature there instead, with the residential block beside it, and I tell the duty officer to log every reading against the clock, under my name, copied to the oversight board's file tonight and not through the science office. Twice now my instruments have caught him where the record says he could not be. If it happens a third time, it happens over a street where people I am responsible for are standing in the open, and I will have it in writing.
+
+**DM ruling.** It happens a third time, and she does not have it in writing. For the three seconds he stops, and some while either side, her log shows nothing at all. It is a gap of the kind only two people in the building can order, and she is one of them, and she did not. (invented; mirrors the forty seconds of instance 2)
+
+### Ryu: 12
+> I open a blank document and write my own statement for the board, before anyone can coach it out of me. Three plain headings: what I measured, what I entered in the file, where the two differ. I list every entry I altered, by date, with the true reading beside it, and I sign each page. Tomorrow I am under oath on a file that carries my signature. If I lie again to protect her, the next physician doses her from my numbers. Keeping her alive begins with a record someone can trust.
+
+**DM ruling.** It is written, signed, and true. The cost is what it will do in the morning: the board will know Ahdia's power was never dormant. (invented)
+
+### Ahdia: visible, and sealed 4
+> VISIBLE: My curtains stay drawn. Under the door there is television light, going blue to white, and the march turned down low: a crowd, a reporter walking backwards. I answer nothing. Nobody hears me move. Anyone standing in the hall gets a tired woman on leave watching the news with the lights off, same as every night this month.
+>
+> SEALED: I tell FAERIS I'm taking nobody tonight, and to hold a jump on Leta's block instead. Then I sit on the floor with my boots on and watch his hands on the screen. Four days ago hands like those came apart in mine. I can't take him. But I picked the wrong room once, and I won't be asleep while my people sit in that street.
+
+**DM ruling.** She is asleep on the floor with her boots on before the march reaches the first row. FAERIS holds the jump all night and is never asked for it. (invented; exhausted, not in danger: ruling)
+
+### Where instance 9 ends
+The squad's standing on the board is 94, the highest of the book. On the eve of the vote the city watched five named people sit down bare-faced in a street with a hundred others, and watched the candidate stop mid-word with his hand out. Nobody was hurt. The polls go level overnight. The costs are quiet ones: Gloom Girl's face is public, the Director's log has a second gap in it, Ryu's true statement is signed, and Ahdia slept through all of it.
