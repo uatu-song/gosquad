@@ -237,3 +237,91 @@ Joe: "The wild swings of win percentage could make for a different source to bui
 
 ### Where instance 2 ends
 The squad believes it has made a careful trade with a man who owes them. Its standing on the board is 13. Jericho holds Ben's report, Leah's account, half of Tess's file, a false medical file and the 7:23 line. Tess holds the other half. Ahdia has Ryu's logins. Korede's recording is public and so is his name. Kain is at the vigil, short of breath.
+
+## Instance 3: the vigil (8. Qb5+, squad 13 to 75, the other side's move)
+
+**Built from.** The vigil the night after: draft 2 02:831. Kain's presence and his shortened breath, Korede's posted recording, Tess's kept half of the file, Bourn's sealed record, Ahdia and Ryu at the penthouse with his logins: instances 1 and 2 above. Ahdia forcing Ryu's help: ruling (T-0590). The anomaly appearing when Geneva and Kain share a room: draft 2 02:25. Invented for the call: the plaza, the men from the accounts, the news crew, the anomaly spiking with Kain alone.
+
+**The call.** Men sent by the accounts push through the vigil toward Korede. A news crew puts its light on Kain, who cannot get his breath.
+
+| Player | Roll | Result |
+|---|---|---|
+| Ruth | 6 | failure |
+| Ahdia (sealed turn) | 20 | success |
+| Ben | 18 | success |
+| Tess | 6 | failure |
+| Victor | 15 | success |
+| Leah | 15 | success |
+| Leta | 3 | failure |
+| Korede | 5 | failure |
+| Bellatrix (sealed) | 4 | failure |
+| Kain (sealed) | 4 | failure |
+| Eidolon (sealed) | 2 | failure |
+| Ryu | 15 | success |
+| Bourn | 8 | success at a cost |
+
+### Bellatrix: 4 (sealed)
+> I open my hand. I give Harding back what I shortened this afternoon, measured: enough for one full breath and one steady answer, no more. The lesson was meant for him alone, and it has been received. A man who collapses under a news light at Geneva's vigil becomes a question, and questions about him lead toward what she was. That cannot be permitted. Several hundred of them are grieving a body I wore. I note that I am watching their faces longer than the data requires. The hunt waits one more hour.
+
+**DM ruling.** She is watching the mourners and the measure comes late. The breath reaches him after he has already started walking. **The board:** this is the queen's check that gives the game back. (invented)
+
+### Kain: 4 (sealed)
+> I don't answer her standing still. "Ready? Ma'am, I've been ready my whole life. Walk with me." I start toward the sign-in table, slow, so her light has to follow. I mean to put my hand on that boy's shoulder before those men reach him, with the lens on all of us. If they touch him tonight, the recording becomes the story and I become the reason. If I'm standing beside him, I'm the man who kept the peace. I keep my jaw set so nobody sees me hunting for air.
+
+**DM ruling.** He gets halfway. On live television, at Geneva's vigil, the calm man from last night's footage stops, reaches for something to hold, and goes down on one knee fighting for air with a stranger asking if he is all right. He never reaches the boy. (invented)
+
+### Leah: 15
+> I hand my candle to Victor and step toward Kain, into the edge of the news crew's light. His chest is moving wrong, shallow and fast, and nobody with a camera is looking at that. "Mr. Kain, are you all right? Do you need to sit down?" I say it loud enough for the microphone. He may know my face from the red dress. I told the truth once today and it held. I would sooner be seen asking than stand ten rows back again and watch.
+
+**DM ruling.** Her question is on the microphone a second before he drops, and she is the one in frame beside him when he does. Every camera turns from the reporter's question to his chest. (invented)
+
+### Victor: 15
+> I hand Leah my candle and walk for the sign-in table, slow, palms open, calling the names I learned on the corner last night. "Walk with me. Stand with Leta and her brother." I plant myself between Korede and that raised phone, bad shoulder turned away from the men coming. I don't call Ahdia; she's given enough this week. That boy told the truth under his own name, and he's seventeen. I can be afraid for him and still be standing here. Let them come through people who know my face.
+
+**DM ruling.** They come when he calls them. The men reach the table and find a dozen people standing in front of it who are not afraid of them. They stop. (invented)
+
+### Eidolon: 2 (sealed)
+> Two nights of nothing. A steady man in front of candles. Mourners holding on to each other. I am made to amplify, and there was no signal to take.
+>
+> Now there is. I pass over the famous man gasping in his camera light. His fear is loud, but it is only his. The men pushing toward the table carry the kind that spreads. Under their anger sits fear of the boy the accounts described. I didn't put it there. I reach into the one in front and begin turning up the volume on what he already believes.
+
+**DM ruling.** It turns the fear up, and a frightened man in front of a wall of calm people does what frightened men do there: he backs away. It made him more afraid and that made him leave. It also passed over the one fear in the plaza that would have fed it. Third failure, and the same steady man was standing there again. (invented)
+
+### Leta: 3
+> I take one deep breath, then step out from behind the sign-in table and put myself between Korede and the men coming through the crowd. I walk straight to the one holding the phone, candle still in my hand, and say loud enough for the news crew's light to find us: "This is a vigil. Sign in and take a candle, or tell me what you want with my brother." They want him scared and alone. I won't let Korede fight this for me, and I want every camera watching.
+
+### Korede: 5
+> I don't run. I step out from behind the sign-in table and put myself between those men and Leta, and I take my phone out of my pocket, the one she asked me to keep there, and hold it up recording, their faces first, then the one holding my picture. Sorry, Leta. They came for my name, not hers. If they want the kid who posted the whole tape, here I am, still filming. I watched her stand still for worse. What's the point of the recording if I hide from it?
+
+### Tess: 6
+> No finger. Not in front of Leta. I cut across the plaza on foot, fast, and plant myself between the sign-in table and the man holding up Korede's face. My phone is already open to the half of the file I kept. I hold it up beside his, screen to screen, and read him the accounts that sent him here, out loud, loud enough for the news crew twenty feet off. "Yeah, no, I know who pointed you." Leta gets her girlfriend tonight, not Gloom Girl. Korede gets a wall with a name.
+
+**DM ruling for all three.** Each of them steps in front of the other two. For a few seconds the three people the men came for are tangled in each other's way, the cameras are all on Kain, and nobody hears a word Leta or Tess says. Korede's phone is knocked out of his hand. It is Victor's line of people that stops the men, not any of them. The cost that lasts: Leta has just watched Tess read out, from her own phone, a file on the accounts that are hunting her brother, and Tess has no ordinary way to explain having it (per the files: Leta does not know). (invented)
+
+### Ruth: 6
+> I keep both hands on the wheel and put my voice in everyone's ear, level, the way I'd call a trauma bay. "Victor, give me a count and a distance on those men. Leah, get to the sign-in table and stand next to that boy. Nobody calls Ahdia unless I say so." Ben's breathing is shallow beside me, guarding those ribs. Six minutes. I can't put my hands on anyone from here, so I give them order instead. Korede is seventeen, and Ahdia has a needle in her arm. I won't spend her on a guess.
+
+**DM ruling.** Her orders arrive after her people have already moved, and they moved the other way: Victor to the table, Leah to Kain. For the second night running Leah does not go where Ruth sends her, and this time it is the right call. Nobody calls Ahdia. Ruth arrives to a plaza that sorted itself out without her. (invented)
+
+### Ben: 18
+> I clear my throat and key the comm so the whole team hears it, not only Ruth beside me. "Here's what we know for certain. Jericho's log wrote nothing for forty seconds around the shot. He says the instruments were overwhelmed. In my experience an overwhelmed instrument writes garbage. It does not write nothing. Treat that gap as unexplained until someone shows me otherwise." I say it now, six minutes out, ribs aching, because my handwritten report is on his desk, and the team should know what I trusted before they stake anything on it tonight.
+
+**DM ruling.** The whole team hears it and nobody argues. From tonight the squad treats the gap, and the man who explained it, as an open question. (invented)
+
+### Ahdia: visible, and sealed 20
+> VISIBLE: I key the comm and let my voice come out the way they expect it, flat, half under the blanket. "I'm here. Needle's in, Ryu's here. I can hear the plaza. If that kid at the table needs it, somebody throw your trigger and I'll come. Otherwise I'm the sad lady watching reruns. Ruth, you call it."
+>
+> SEALED: I mute the comm and turn the screen toward Ryu. One search: the translocation log, the forty seconds around the shot where nothing got written. Jericho will see him look. I ask anyway. That log puts me in the hall at 7:23 and he read it and said nothing, and I need to know what a man like that is saving it for.
+
+### Ryu: 15
+> I log in on my own tablet, not hers, and set it flat on the table between us where she can see the cursor. One search. I type the first query she gave me and stop with my finger over the key. "Every one of these is visible on Dr. Jericho's side. He has your file and a log with you in the hall at 7:23." I turn the comms volume down one notch, not off. "Pick the one that matters most. I run it, then you sleep." I need her eyes on the screen, not the vigil.
+
+**DM ruling for both.** He runs it and she stays on the couch. The search returns what the squad could not get by asking. The log did not fail. It was told not to write: an instruction to suspend logging at one node was entered before the shot, by someone holding system-level authority inside CADENS. It carries no name. Ahdia and Ryu are now the only two people outside that office who know the gap was made on purpose, and neither of them can tell the team how they know. Who it was stays with the DM (ruling: the shooter is not revealed in Book 2). The query is visible on Jericho's side. (invented, from the rolls)
+
+### Bourn: 8
+> I enter the time of the spike in my sealed record, then I call Ruth Carter on her direct line. I do not raise what she and Bukowski gave Dr. Jericho this afternoon. I tell her my instruments are spiking at the Windrow vigil, that Windrow is dead and Kain is standing there, and I ask her to put her people on Kain tonight and report to me alone, in writing. My working premise required two people. One remains. I need to know what I have been measuring before nine tomorrow, when Jericho sits down in my conference room.
+
+**DM ruling.** Ruth takes the call, and the squad learns the anomaly follows Kain. The cost: the Director of CADENS is now running her contractors around her own chief science officer, in writing. (invented)
+
+### Where instance 3 ends
+The squad's standing on the board is 75. Kain has gone down on live television at his dead opponent's vigil. The men from the accounts were turned back by people with candles. The squad no longer takes Jericho's explanation on trust, Bourn has asked them to watch Kain for her alone, and Ahdia knows the gap in the log was ordered. Leta has seen Tess's file.
