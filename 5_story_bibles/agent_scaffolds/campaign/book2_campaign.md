@@ -1,6 +1,6 @@
 # Book 2 campaign, with Ahdia's steward removed after the assassination
 
-Ten instances on the 17-move game, with two rounds of continuous play after each of the first nine. Every steward wrote every turn. Steward text is verbatim. DM rulings are the table's inventions unless tagged otherwise; nothing here is canon until Joe marks it. By Joe's ruling, everything Ahdia's steward wrote after Geneva is shot has been moved to book3_ahdia_material.md. Built by continuous/split_books.py.
+Ten instances on the 17-move game, with two rounds of continuous play after each of the first nine. Every steward wrote every turn. Steward text is verbatim. DM rulings are the table's inventions unless tagged otherwise; nothing here is canon until Joe marks it. By Joe's ruling, everything Ahdia's steward wrote after Geneva is shot has been moved to book3_ahdia_material.md, with the turns by other stewards that would show the reader her hidden side. Built by continuous/split_books.py.
 
 ## Instance 1, full table (2026-12-26)
 
@@ -376,20 +376,6 @@ Five hours after the shot. The six are in one room for the first time.
 
 **DM ruling.** It finds the edge of the hidden thing and turns it, and for a moment every glance in that room lands on her like a question. Then her face goes slack and there is nothing to hold. The cost is lasting: from tonight it cannot read her at all. (invented)
 
-### Ryu: 20, success
-
-> Six of them, and Ruth closest to her, where a medic should be. I set my case down beside Ahdia and don't open the tablet yet. Once it's open the figure is on the screen, and Ruth reads screens for a living.
->
-> The number Ahdia gave me on the phone is not the one this room is working from. I'm the only one holding it. I can hear how that sounds.
->
-> I keep the tablet face down against my knee and look at Ahdia, not at Ruth.
->
-> "Ahdia. Before I run anything, your baseline goes on this screen, the actual figure, and Ruth is going to be standing where she can see it. I'm not going to angle it away from her. So tell me who stays in the room."
->
-> I wait with my hand flat on the tablet.
-
-**DM ruling.** She answers him: nobody stays. He runs her alone in the bedroom, with the screen facing wherever it faces, and says no number aloud to anyone. He has not lied to Ruth and he has not told her. He is now the only person besides Ahdia who knows, and she has shown him tonight how she intends to use him. (ruling: she forces his help; the rest invented)
-
 ### Bourn: 10, success at a cost
 
 > I do not close the record. I turn it face down on the desk and leave my hand on it.
@@ -611,20 +597,6 @@ Follows instance 2. The squad's standing on the board is 13.
 
 **DM ruling.** It is done before he arrives. Several hundred people will know that face before they think. The cost is that knowing is not all one thing: some of the jolts it turned up were people being glad of him. (invented)
 
-### Ryu: 11, success at a cost
-
-> Four of them in the next room, and a door that doesn't close all the way. I take the chair nearest the couch and set my case on the floor between us. I leave it shut. The logins are in my head, not in the case, and she knows that.
->
-> She hasn't looked at me since I came in. The blanket is up to her collarbone. I check what I can check without touching her: color, breathing, how her hands lie.
->
-> I keep my voice under the level of the talk through the wall.
->
-> "Ahdia. I brought them. I sent Jericho's office the dormant file this afternoon, so my name is already on that. Before I sign in to anything from this room, tell me what you want me to open, and what you intend to do once it's open."
->
-> I wait, hands on my knees.
-
-**DM ruling.** He runs it as her physician would, her own entry and the minutes around it, and it is an honest search. The cost: he signed in from her penthouse, and the session's origin is written beside his name. (invented)
-
 ### Bourn: 5, failure
 
 > I do not send for her. I go down myself and meet them before they reach the doors, a blank report form and my pen in my hand.
@@ -760,20 +732,6 @@ The vigil gathers. The squad's standing on the board is still 13.
 
 **DM ruling.** It takes. By the time his foot is on the pavement the beat in his own chest is the loudest thing in the plaza to him. He walks forty yards on it and says his sentence on it, and it does not go down afterwards. (invented)
 
-### Ryu: 3, failure
-
-> I check the line in her arm first, the tape, the drip rate. Then I look at what she is looking at.
->
-> The log stops on the second and starts on the second. An overloaded instrument leaves garbage, half-written lines, timestamps that stutter. This has clean edges on both sides. Something closed that record and then opened it again.
->
-> Every second I stay signed in, the session beside my name gets longer, and it says her penthouse. I don't export anything. I don't scroll toward the blank. I sign out, wait for the screen to confirm it, and turn the tablet face down on the blanket.
->
-> I keep my voice level.
->
-> "Ahdia. Instruments don't fail that neatly. I've signed out. Before I sign in again from anywhere, tell me what you think happened in those forty seconds."
-
-**DM ruling.** The sign-out does not confirm. The screen holds on the request and stays there, session open, his name and her address beside it. He does not see it. He is on the floor with her, and his question about the forty seconds has no answer. (invented)
-
 ### Bourn: 7, success at a cost
 
 > I leave my sealed record where it is, unopened, and take the duty officer's flag in my hand instead. The comparison will keep. A session that is open now will not.
@@ -856,11 +814,6 @@ The vigil gathers. The squad's standing on the board is still 13.
 > I clear my throat and key the comm so the whole team hears it, not only Ruth beside me. "Here's what we know for certain. Jericho's log wrote nothing for forty seconds around the shot. He says the instruments were overwhelmed. In my experience an overwhelmed instrument writes garbage. It does not write nothing. Treat that gap as unexplained until someone shows me otherwise." I say it now, six minutes out, ribs aching, because my handwritten report is on his desk, and the team should know what I trusted before they stake anything on it tonight.
 
 **DM ruling.** The whole team hears it and nobody argues. From tonight the squad treats the gap, and the man who explained it, as an open question. (invented)
-
-### Ryu: 15
-> I log in on my own tablet, not hers, and set it flat on the table between us where she can see the cursor. One search. I type the first query she gave me and stop with my finger over the key. "Every one of these is visible on Dr. Jericho's side. He has your file and a log with you in the hall at 7:23." I turn the comms volume down one notch, not off. "Pick the one that matters most. I run it, then you sleep." I need her eyes on the screen, not the vigil.
-
-**DM ruling for both.** He runs it and she stays on the couch. The search returns what the squad could not get by asking. The log did not fail. It was told not to write: an instruction to suspend logging at one node was entered before the shot, by someone holding system-level authority inside CADENS. It carries no name. Ahdia and Ryu are now the only two people outside that office who know the gap was made on purpose, and neither of them can tell the team how they know. Who it was stays with the DM (ruling: the shooter is not revealed in Book 2). The query is visible on Jericho's side. (invented, from the rolls)
 
 ### Bourn: 8
 > I enter the time of the spike in my sealed record, then I call Ruth Carter on her direct line. I do not raise what she and Bukowski gave Dr. Jericho this afternoon. I tell her my instruments are spiking at the Windrow vigil, that Windrow is dead and Kain is standing there, and I ask her to put her people on Kain tonight and report to me alone, in writing. My working premise required two people. One remains. I need to know what I have been measuring before nine tomorrow, when Jericho sits down in my conference room.
@@ -997,20 +950,6 @@ Follows instance 3. The squad's standing on the board is 75.
 
 **DM ruling.** It takes, deep. "If this was kept from me, what else" is the loudest thing Leta can hear by the time she opens her mouth. (invented)
 
-### Ryu: 9, success at a cost
-
-> I look at her before I look at the screen. Color, breathing, the drip rate. Then the tablet.
->
-> The session is still running under my name, from this address. The query is in their record and I can't take it back. Whoever entered that instruction holds system-level authority, and can see who went looking for it.
->
-> I don't run anything else. I sign out again, and this time I hold the tablet up in front of me and keep my eyes on it for the confirmation instead of trusting it.
->
-> I keep my voice at the level I use for readouts.
->
-> "Ahdia. I'm closing it, and it stays closed tonight. When they ask, I ran that query on my own decision. You were on a drip and you didn't see the screen. I need to hear that you'll tell them the same."
-
-**DM ruling.** He opens it again and watches until it says so. Signed out, 8:52. The cost is that she never says the sentence he asked for. She looks at the ceiling and says, "You didn't yell at me, by the way. I told them you did." (invented)
-
 ### Bourn: 12, success at a cost
 
 > I write the time in the access log, 8:45, my name beneath it, and the reason: comparison with duty officer's sheet. Then I open my sealed record beside it.
@@ -1144,20 +1083,6 @@ The squad's standing on the board is still 75.
 
 **DM ruling.** It does not take. She has already named the thing to herself as a spike, something her body is doing, and a fear that has been named that way will not spread to everyone she has ever trusted. It stays the size it was. (invented)
 
-### Ryu: 10, success at a cost
-
-> I kneel by the couch and set my case on the floor. Her arm first. I check the site, the skin around it, the vein, before I open anything. The team is talking about Kain over her head with coffee in their hands, and none of them is watching mine.
->
-> She told them I yelled. So this room already has a version of last night with me in it, and it's hers, not the one I asked her for.
->
-> I swab the site, seat the line, set the drip rate, and keep my thumb on her wrist a few seconds longer than the count needs.
->
-> I speak under the talk, at the level I use for readouts.
->
-> "Ahdia. I'm at CADENS at eight. If they ask about the query, I say it was mine. You haven't told me what you'll say. I need that before I leave this room."
-
-**DM ruling.** She gives him something, under the talk: "I was on a drip. I was asleep. That's what I'll say." The cost is that it is one sentence short of what he asked. She does not say the query was his decision. (invented)
-
 ### Bourn: 12, success at a cost
 
 > I take a blank memorandum sheet and write the time at the top, 6:04, and my name.
@@ -1234,11 +1159,6 @@ The squad's standing on the board is still 75.
 > I clear my throat and tell the room I'm taking the clinic. Then I go, ribs strapped, notebook in my jacket, and park across from the back entrance. I log everything that uses that door: times, plates, uniforms, who carries what in and what comes out. No badge, no lies, nobody touched. Here's what we know for certain: a man who can't breathe gets equipment and specialists, and exhaustion doesn't. Ruth's report is due to Bourn today. I want it to rest on something I watched happen, written down by hand.
 
 **DM ruling.** No equipment goes in and no specialist arrives. Before ten Kain walks out of the back door in yesterday's suit, breathing easily. The cost: Kain's security has noted a man with strapped ribs in a parked car, and his plate. (invented)
-
-### Ryu: 20
-> I open my own access history and read it the way Dr. Jericho would have read it this morning: every query I ran last night from my login, with its timestamp and the node it touched. I write each one on a paper pad, nothing typed. Before ten I need to know exactly what he saw, the one search or more than that, because I will not walk into his office and explain something he never noticed. If he is asking about my hours, I answer for my hours. Ahdia's name stays out of my mouth.
-
-**DM ruling.** One query, and he knows it to the second. At ten he answers for his hours and for nothing else. Jericho thanks him and lets him go. Her name is never spoken. (invented)
 
 ### Bourn: 8
 > "No, Doctor. I did not authorize it." I open the session's access log on the table between us and enter the query myself, while he watches: 8:14 PM, Dr. Matsuda's login, residential address, forty seconds, unauthorized by the Director. I date it and sign it. Then I ask him, on that same record, how the science office came to be reading my sealed file's query traffic before I was. An unsanctioned query is a matter for my chain of command. I want his answer in writing, beside mine.
@@ -1384,20 +1304,6 @@ Follows instance 4. The squad's standing on the board is 25.
 > If it is his, it has an edge. I find the edge and I turn it up, slowly, the next time his phone lights.
 
 **DM ruling.** It is there, and it has an edge: a gate, a small coat, a face he does not know. It is his and it is old. When his phone lights with a text, the thing turns up, and the steady man is not steady for the length of a breath. (invented)
-
-### Ryu: 17, success
-
-> I read her afternoon readings twice. Worse than yesterday's, and yesterday she was on a couch with a line in her arm. Today at 8:59 she was inside this building, and I learned it from my own record, not from her.
->
-> I don't enter the readings in her file. Whatever I type there, I type as the man who answered for one query this morning, and I don't yet know what I'd be covering.
->
-> Six is three hours away. I don't wait for it. I close the office door, check that it has latched, and call her, voice at the level I use for readouts.
->
-> "Ahdia. It's Ryu. Your numbers came through ten minutes ago. Tell me what you did at 8:59, and what it cost you. Before I write anything down."
->
-> I keep the line open.
-
-**DM ruling.** She picks up on the fourth ring with a tap running. She tells him what it cost: under two minutes inside, on her own feet, and the wall of the lift afterwards. She does not tell him what she went in for. He writes the numbers down with a cause he can stand behind: exertion. (invented)
 
 ### Bourn: 4, failure
 
@@ -1781,18 +1687,6 @@ Follows instance 5. The squad's standing on the board is 59.
 
 **DM ruling.** Nothing. It went to the thing he was not saying, and then he said it, plainly, to a room, whether or not the room listened. There is no silence left to turn. (invented)
 
-### Ryu: 5, failure
-
-> I kneel by the couch and set my case on the floor. Her arm first: the site, the skin around it, the vein. I swab, seat the line, set the drip rate. Carter is across the room and I don't look at her yet.
->
-> Ahdia asked me for names by text while I was standing in the Director's office, and I gave her two. She hasn't told me what she wanted them for.
->
-> I keep my thumb on her wrist for the count and speak under the talk from the main room, at the level I use for readouts.
->
-> "Ahdia. My statement is in the Director's sealed file. The query is mine, on the record. I also asked, in writing, who suspended logging at that node. Both of the names I sent you will read that question. Tell me what you intend to do with them."
-
-**DM ruling.** She never answers him. Carter crosses the room while his thumb is still on her wrist and puts a paper in her hands, and he learns from eight feet away, with a line half seated, that by noon tomorrow he may be treating a patient nobody is allowed to telephone. (invented)
-
 ### Bourn: 9, success at a cost
 
 > I take a blank memorandum sheet and write the time at the top, 7:04, and my name.
@@ -2159,30 +2053,6 @@ Follows instance 6. The squad's standing on the board is 19 and falling.
 
 **DM ruling.** The Civic Center is booked, outdoors, inside the three weeks. A man with a camera is on the nurse's street by morning, and every face that goes through that door is on Kain's desk by the weekend. The sixth one is not found. (invented)
 
-### Eidolon: 12, success at a cost
-
-> The two I hold will keep. The woman watches him like a door, and I did not ask her to. I leave the smaller flat as it is.
->
-> The absence in the rising man I note. I do not follow it.
->
-> I go to the high apartment. Curtains shut. The television talking to one person. Every time I reached for her there were others in the room, and I could not tell her silence from theirs. Now there is only hers.
->
-> I do not reach. I have spent myself there before. I come in the way cold comes under a door, and I settle in front of the screen, between the light and her face, and I listen. If there is anything in her that is afraid of an empty room, it is hers, and I will turn it up.
-
-**DM ruling.** It hears one thing, and it is the first thing it has ever had from her. She is not afraid of the empty room. She wanted it. There is nothing in that to turn up, and it goes back under the door with a fact and no hold. (invented)
-
-### Ryu: 7, success at a cost
-
-> The tray first. I crouch and put the back of my hand against the dish. Cold. I don't know how long it has sat here, and a week ago I could have found out.
->
-> I stand, shift my case to my left hand, and knock hard enough to carry over the television. I keep my voice at the level I use for readouts, only louder, for the door.
->
-> "Ahdia. It's Ryu. Ruth's tray is still on the mat, and I'm bringing it in with me. Before I seat the line tonight, I need the two evenings your numbers fell. Sleep and television don't produce those readings. I have no access left to check anything, so it has to come from you. What did you do on those days?"
->
-> I pick up the tray and wait at the door.
-
-**DM ruling.** He gets an answer, with the tray in his hands and the door shut behind him: on those two days she went out. Not where. The cost is the knowing. She is on a leave that keeps instruments off her only while she is seen to be dormant, he is a suspended physician with no standing, and he has just been told she leaves the building. He seats the line. (invented)
-
 ### Bourn: 10, success at a cost
 
 > I turn Dr. Matsuda's letter over and write on the back of the envelope first: received opened, 6:03, my name. Then I take a sheet of letterhead.
@@ -2328,18 +2198,6 @@ The squad's standing on the board is 9, the lowest before the end.
 
 **DM ruling.** It does not go as it planned. These ten thousand are not mourners. They come in loud, with flags, for a man who is winning, and the small thought it was counting on is buried under the noise. Kept small, it stays small. There is nothing yet to turn toward the east. It would take something happening on that stage. (invented)
 
-### Ryu: 7, success at a cost
-
-> I lay the list on the front page and check each date against the print a second time. Three and three. I don't write the countries beside the dates. On paper, in my hand, that becomes a record, and I have made enough of those.
->
-> Seven is the hour she expects me. Tonight her team is at the rally and nobody is in the next room. If she means to go out, she goes when I'm not due.
->
-> I fold the list inside the newspaper, put both in my coat, pick up my case, and go now, three hours early. At her door I knock and keep my voice at the level I use for readouts.
->
-> "Ahdia. It's Ryu. I'm early. I have your bad evenings written down by date, and I have today's paper. Open the door and tell me where you went."
-
-**DM ruling.** She opens the door. She looks at the dates and the newspaper, and she lets him see the small screen: a beach, three men, a drone at each shoulder. She tells him where she went. The cost is that he asked. He is a suspended physician who signed a statement that her file is dormant, and he is now standing in her front room knowing what she does on her bad evenings. She tells him what she needs from him, and it is not a question. (invented)
-
 ### Bourn: 19, success
 
 > I take a blank deployment order and write the time at the top, 4:02, and my name.
@@ -2427,11 +2285,6 @@ The squad's standing on the board is 9, the lowest before the end.
 > I say it to the room and to the record: "Log both signatures as separate entries, my authority, timestamped to the second. Nothing gets merged or reconciled without my signature." Then I take the duty log and write the two times in my own hand, ninety seconds apart, and initial them. Three weeks ago I learned what a gap in this log looks like and who is permitted to order one. Carter's people are in that building on my contract. Whatever arrived behind that stage, there will be a record of it that I can vouch for.
 
 **DM ruling.** There is now a record, in her hand and in the system, of two identical signatures ninety seconds apart, which nobody can merge without her. (invented)
-
-### Ryu: 13
-> I don't knock. I set the treatment case down on the hallway carpet, take out my phone, and call Ruth. No CADENS login, no telemetry, no feed: three weeks of nothing but what I carry in this case. Ruth is the one channel I still have. I keep my eyes on Ahdia's door while it rings. If someone at that rally is not breathing, I need to know where Ahdia is before I open this door, because I already suspect what the larger doses are for, and I wrote dormant.
-
-**DM ruling.** Ruth calls him back within the hour, and he learns Ahdia had nothing to do with the stage. The cost: Ruth now knows he was standing at Ahdia's door at night with a case, during a leave in which nobody was supposed to be calling on her. (invented)
 
 ### Where instance 7 ends
 The squad's standing on the board is 74. The public believes Kain survived an attempt on his life. The squad knows he died and came back, and holds three things that say so: Ben's unbroken shot, one frame of public broadcast with a cuff in it, and the Director's two signatures. Against that: Ben is in the hands of Kain's security, Tess was seen arriving out of the air, people were hurt at Victor's door, and Ruth has learned that Ryu visits Ahdia.
@@ -2531,18 +2384,6 @@ Follows instance 7. The squad's standing on the board is 74.
 
 **DM ruling.** She looks, and she sees it, and she says so. For the first time something he found goes somewhere because two people said yes out loud. (invented)
 
-### Bellatrix: 12, success at a cost
-
-> Ninety seconds. I log the number. I log that the new one is a day old and my hand has already slid off him.
->
-> The body under the jacket will keep an hour. The crowd has swallowed his story and gone home with it.
->
-> The eye will not keep. Something small sat up in the stage lights and counted two, and no station owns it. A shot I did not order, a hand in my instrument's fear, and now this. So I leave the string where it lies and I put my whole attention on the eye itself, on whatever it is sending, and I follow that out of the lights toward the place where someone is receiving it.
->
-> Down the string, where only the new one hears it: "The one your men took from the barrier, Harding. He is not to be touched. Ring me."
-
-**DM ruling.** She follows what the eye is sending, out of the lights, across the city, to where it is being received: a high apartment with its curtains closed. Her daughter's. The cost is that she gets no further. She cannot see into the rooms, she does not know why her grieving daughter has an eye over Harding's stage, and her instruction about the man from the barrier goes down a string to a Kain who is already sitting across a table from him. (invented)
-
 ### Kain: 18, success
 
 > I unfold the page under the reading light and go down it once. My hand, my capitals, the way I cross a seven. I have no morning in which I wrote it. I don't say so to the man beside me, and I don't let my eyes stop on any line long enough for him to see it. I fold it along its own crease and put it back inside my jacket, against the phone that has nothing to say tonight.
@@ -2564,20 +2405,6 @@ Follows instance 7. The squad's standing on the board is 74.
 > I go to the kerb. The steady man sits with his hands open. He stood in the one way out and the crowd went through him, and small ones were hurt. If there is a fear under that stillness, that it was his body they broke against, it is his. I settle in beside the open hands, and before his mouth finds it, I turn it up.
 
 **DM ruling.** It takes: that it was his body they broke against. The cost is what he is doing while it takes. His hands are full, somebody small is looking up at him, and a fear turned up in a man who is busy being needed does not stop the hands. It will be there when they are empty. (invented)
-
-### Ryu: 19, success
-
-> I open the case on my knees and take out what I need: swab, line, tape. Then I cross to the couch and kneel. Her arm first. The site, the skin around it, the vein. She keeps her eyes on the car.
->
-> I told Carter the truth about the stage. I left out the beach. She didn't ask about it, and I didn't offer it.
->
-> I swab the site and stop there, with the line still capped in my other hand. I keep my voice at the level I use for readouts.
->
-> "Ahdia. Carter knows I was at your door tonight with a case. She will ask me why, and she reads charts for a living. Before I seat this, tell me what I say to her about the larger doses."
->
-> I hold her wrist and wait.
-
-**DM ruling.** She tells him, and it is something he can say with a straight face to a woman who reads charts: grief does not rest, her numbers fell on leave instead of rising, and he raised the dose on his own clinical judgment. Every word of it is true. He seats the line. (invented)
 
 ### Bourn: 14, success at a cost
 
@@ -2678,18 +2505,6 @@ The squad's standing on the board is still 74.
 
 **DM ruling.** She reads it and does not say yes. He hears "not yet" for the third time in three weeks and goes back down the hall. (invented)
 
-### Bellatrix: 17, success
-
-> Her curtains. The eye went home to her. I log that. I log that the entry does not read like the other two, and I do not look at why.
->
-> She counted two. I cannot take that back from here, and I will not go nearer the glass.
->
-> The courier I can reach. The new one did not ring, and he is sending paper to the people she sits among, with terms I have not read. So I leave his breath alone. I go down the string to the hand that sealed the envelope and I close mine over it, on the offer itself, before it leaves his building.
->
-> Down the string, where only he hears it: "Nothing goes to them unread, Harding. Open it. Read me every line aloud. Then tell me what the eye above your car has watched you do since dawn."
-
-**DM ruling.** He opens it and reads it to her, every line, because her hand is on the paper and not on him. She has the terms. And she has his account of the morning, in which no eye appears, because he does not know it is there. So the thing above his car is watching a man who cannot tell her about it. (invented)
-
 ### Kain: 3, failure
 
 > I don't ring. Eleven points came in overnight without her, and a man that far up doesn't ask leave to make an offer out of his own office.
@@ -2714,18 +2529,6 @@ The squad's standing on the board is still 74.
 
 **DM ruling.** It is there before her mouth is, and it turns the thing all the way up: four tired faces, turning to look at her. It is the strongest hold it has ever had on her, and it holds. (invented)
 
-### Ryu: 14, success at a cost
-
-> I don't wait for Carter to ring. If she asks first, I am answering for a night at that door. If I write first, I am a clinician reporting to the person who signed the paper.
->
-> A message is a record. This one I can stand behind, so I make it, on my own phone, and I read each sentence against what Ahdia gave me before I let it stay.
->
-> "Ruth. It's Ryu. You know I was at her door last night with a case. Her numbers fell on leave instead of rising. Grief does not rest. I raised the dose on my own clinical judgment, and I seated the line before I left at one. Last night's reading was the lowest I have ever taken on her. Ask me anything about the chart."
->
-> I leave out where she goes. I send it.
-
-**DM ruling.** It reaches her on the stairs going down, and she reads it standing still. It agrees with what her fingers just told her. The cost: it is in writing, on her phone, from a suspended physician, about a patient on a leave Ruth signed. If anyone ever asks who knew the dose went up, there is now a time on it. (invented)
-
 ### Bourn: 18, success
 
 > I write the time on a blank memorandum sheet, 6:02, and my name. Then I lift the private line and dial Carter myself.
@@ -2736,7 +2539,7 @@ The squad's standing on the board is still 74.
 
 **DM ruling.** She gets Carter on the first ring, on those same stairs. Carter says yes to the film. To the question about the lights she says the only true thing she has: she knows nothing about it, and she has just come from that door. Bourn believes her, and the line stays under seal. Ruth walks home with a second thing to carry. (invented)
 
-**Where this round ends.** Half past eight. Ruth is back with a pulse, a text and a question about a light. The courier's envelope is open on her table and Bourn's offer is in her head. Across town a woman has set an alarm for 11:25. Stretch 7 ends where instance 8 begins.
+**Where this round ends.** Half past eight. Ruth is back with a pulse, a text and a question about a light. The courier's envelope is open on her table and Bourn's offer is in her head. Stretch 7 ends where instance 8 begins.
 
 ## Instance 8: two offers (15...fxe5, squad 74 to 50, the squad's own move)
 
@@ -2767,7 +2570,7 @@ The squad's standing on the board is still 74.
 ### Kain: 11 (sealed)
 > I take the noon speech from my writer and strike the paragraph naming the Go Squad a menace. In its place I write two versions in my own hand: one welcoming Carter's people onto my stage as the city's own, one naming Bukowski a man who films grieving families for profit. Both go in my breast pocket. Silence from Carter is still an answer, and I will not walk to a microphone waiting on anyone. Eleven points says the crowd takes whichever I hand them. I only decide which pocket card I pull.
 
-**DM ruling for both.** The one she tightens on is gone from the world at 11:40, through a door she did not open, the second such door. Her instruction lands on the next one, and that one answers her: at noon the offer is withdrawn as though it was never made, and the card he pulls is the Bukowski one. Her cost is knowing that somebody else can now take a Kain. His cost is the timing: he calls Ben a man who films grieving families while the cuff frame is already on every phone in his crowd. (invented)
+**DM ruling for both.** Her instruction lands on the next one, and that one answers her: at noon the offer is withdrawn as though it was never made, and the card he pulls is the Bukowski one. His cost is the timing: he calls Ben a man who films grieving families while the cuff frame is already on every phone in his crowd. (invented)
 
 ### Ruth: 13
 > I take Ben's footage out of my jacket and set it on the table in front of the four of them, next to the courier's letter and my own phone, open to Bourn's number. Then I tell them all of it: both offers came to me, I've held them since dawn, and I haven't slept. Forty people got hurt at a door we were holding on a night I ran alone. I'm not deciding this one alone too. So I ask each of them, by name: what do you need before noon?
@@ -2809,11 +2612,6 @@ The squad's standing on the board is still 74.
 > I go back to the east exit before noon, on foot, and stand in that doorway where the crowd came through me. I ask whoever is there, the families and the people sweeping up, what they saw and what they need, and I write down their names in my own hand. Here's the thing: a stage would thank me for a door I did not hold, and a board would speak for people it never met. The fear is mine and I am going anyway. The children come before the proof.
 
 **DM ruling.** A father whose daughter is in hospital recognises him from Kain's broadcasts and tells him to get away from the door. Someone films it. He leaves with four names. (invented)
-
-### Ryu: 16
-> I do not prepare the larger dose. I set the vial back in its case, pick up my phone, and type to Ruth: "You were right. I wasn't only checking on her. Examine her yourself today. Weigh her. Draw your own bloods, not through me, and don't trust my file." My thumb stays over send for one breath, then I press it. I can't say the sentence. It isn't mine alone to say. But I wrote dormant, and I can count to four, and if I'm the only one reading her numbers, I'm the one who lets her vanish.
-
-**DM ruling.** Ruth reads it at the table and believes it. She has the text, the image of a face at a door opened a hand's width, and a paper she signed that says nobody calls on Ahdia. She does not go today. (invented)
 
 ### Where instance 8 ends
 The squad's standing on the board is 50. The cuff frame is public and the city is arguing about it, the oversight board will hear the Director, and the whole squad knows something turns fear up. Against that, the squad's best piece of evidence is on Jericho's desk in Ben's handwriting, Ben has been named at noon, Victor was sent away from his own door, and Leah refused on air an offer that no longer exists. Ruth is carrying Ryu's text.
@@ -2911,18 +2709,6 @@ Follows instance 8. The squad's standing on the board is 50.
 
 **DM ruling.** He gets a straight answer: Ben Bukowski is the big man with the bad ribs who was at the vigil with the older nurse, he is one of them, and Kain picked him today because Ben has the film of two of him. The rest he hears from the doorway, and then from a chair, because Leta pulls one out. (invented)
 
-### Bellatrix: 15, success
-
-> A copy is gone and I cannot account for him. I log that. I log that I have written around the next entry since noon.
->
-> So I write it. An eye sat on that office door from dawn. What the eye sends goes home to her curtains. At 11:40 a door opened that I did not open. I set the three lines on one page and I do not look away from the page.
->
-> I will not go nearer the glass. I go to the office instead, to the air where he stood when my hand closed on nothing, and I lay beside it the room the shot came from. Two doors. I feel along the edge of each, length for length, for the hand that cut them, and for which way the second one faces.
->
-> Down the string, where only the new one hears it: "Stay out of that office, Harding. Ring me."
-
-**DM ruling.** The two doors were not cut by the same hand. The first, in the room the shot came from, is cold and exact, the work of a machine doing what it was told. The second is ragged at the edges, the work of something alive and very tired, and it does not face anywhere in this city. It faces water. She has that, and no name. She does not look at the three lines on the page again tonight. (invented)
-
 ### Kain: 2, failure
 
 > I don't explain a sleeve. A man who explains his cuff has agreed there's something up it. Seven is still a lead, and I have won on less.
@@ -2946,22 +2732,6 @@ Follows instance 8. The squad's standing on the board is 50.
 > I settle in beside the paper, and the next time his eyes go down the names, I turn it up.
 
 **DM ruling.** His eyes go down the four names and it takes hold as hard as it did on the kerb: his body, their children. The woman is listening for a step and it gave her none. Nobody at the table hears a thing. (invented)
-
-### Ryu: 18, success
-
-> I knock a second time, hard enough to carry over the television, and shift my case to my left hand.
->
-> A Kain stood at that microphone at noon. I knew what she meant to do at 11:40, and I don't know what she did. I haven't read her numbers today. She hasn't answered me since.
->
-> Carter has two messages from me and has sent nothing back. So Ahdia hears about the second one from me, at this door, before she hears it from anyone else.
->
-> I keep my voice at the level I use for readouts, only louder, for the door.
->
-> "Ahdia. It's Ryu. I'm late. At midday I told Ruth to examine you herself and not to trust my file. I didn't tell her where you go. Open the door and let me take a reading."
->
-> I stand where the peephole can see me and wait.
-
-**DM ruling.** She opens the door. He takes the reading, the worst he has ever taken, and seats the line, and she tells him what happened to the one from the office. He is the only other person alive who knows a Kain can be taken and what is left when one is. On his way out he meets Carter on the landing and shows her the number. He does not show her anything else. (invented)
 
 ### Bourn: 15, success
 
@@ -3066,18 +2836,6 @@ Three days after round 15. The squad's standing on the board is 50.
 
 **DM ruling.** Ten seconds of his own wrist, and what the cheap phone keeps at that distance is a brown blur and the sound of his sleeve. It cannot focus that close. He watches it twice. He does not know yet how far back he would have to stand, and Leta is calling the rows. (invented)
 
-### Bellatrix: 10, success at a cost
-
-> Three days, and I have not looked at the page again. I log that. A ragged door, cut by something alive and very tired, facing water. I log that I have not written beside it whose hand is that tired.
->
-> One day. He answers when I speak, so the fault lies in the hours when I do not. Four points, a city asking him for a name that does not exist, and an idea for tonight that nobody gave him.
->
-> So I do not wait for tonight. I go down the string now and close my hand on the place the idea sits, behind the words, behind the breath. I shorten nothing. I hold it there, unspent, until I have heard it.
->
-> Down the string, where only he hears it: "You have something planned for tonight, Harding. Tell me all of it, now, before you tell your driver."
-
-**DM ruling.** She holds it and she hears all of it: the hall cancelled, the street, the rows, the question. The cost is what holding does to him. For a full minute he stands at the window with his mouth a little open in front of his own staff, and when she lets go the idea comes out larger than it went in. She has given him no advice. She has made it worse by listening. (invented)
-
 ### Kain: 11, success at a cost
 
 > I turn from the window and leave the hall script on the sill where they put it. A hall is a room where a man four points up waits to be three. I don't wait. The private phone stays in my jacket. She said ring, and I have one night, and I'm not spending it asking leave.
@@ -3101,22 +2859,6 @@ Three days after round 15. The squad's standing on the board is 50.
 > I stay close to the steady man and I wait for the hour that has no door in it. No name to walk toward, no chair to set out, nothing to knock on. When he sits down with his hands empty and nothing left to do before morning, I take all three at once, the gate, the door with her behind it, the bodies against his, and I turn them up as far as they go.
 
 **DM ruling.** There is no such hour. He goes from a shut door straight to a street, and when he sits down he is in a row with a stranger's shoulder on one side and the woman's on the other, and a hundred people are breathing in fours, and that is a thing to do. It turns all three up as far as they go and they find nothing empty to fill. The woman beside him sits up straight. She has felt a hand go past her to somebody else. (invented)
-
-### Ryu: 2, failure
-
-> I take the blank sheet to the table and use a pen. Nothing typed.
->
-> A sworn statement is a record I can't seal or route to my own queue. I have made enough of the other kind.
->
-> I write it in the language the board expects from me.
->
-> "I am the treating physician of record for Ms. Bacchus. The medical file I signed is not accurate. Her ability was never dormant, and her readings were never within parameters. The entries are mine, made on my own judgment. I ask that she be examined by a physician other than myself."
->
-> I stop there. I don't write where she goes. That isn't mine alone to say.
->
-> I sign it, date it, and fold it into my coat. I mean to put it in her hand at seven, before the board has it.
-
-**DM ruling.** He reads it over on her landing at seven and sees what he has written. A physician other than himself, sent by the board, would walk into that room and find the screen. The container is on the mat with a receipt that says not to knock. He knocks anyway, the way they agreed, and nobody comes, and he knows what that means better than anyone alive. He tears the sheet in four and puts the pieces in his coat. He will have to write it again tonight, and say less. (invented)
 
 ### Bourn: 11, success at a cost
 
@@ -3307,20 +3049,6 @@ Follows instance 9. The squad's standing on the board is 94.
 
 **DM ruling.** She closes her hand on the phone and it goes into her coat. "Out loud? Stand at the door where they come out. Say good morning, and thank each one by name if you know it. Let him watch you do it." He does it for three hours. The clipboard man looks at him a fourth time and then does not look again. (invented)
 
-### Bellatrix: 18, success
-
-> Three stops in public, one of them on a boy's film. I log the count. The third stays in the tank; a fresh face on election day is a question.
->
-> Five rulers gone, and I did not take them. I set that under the three lines.
->
-> So I take up the page. Beside the ragged door I write whose hand is that tired. My daughter's. I log that it took this long to write two words.
->
-> I will not go nearer the glass. I go to the door instead, to its far edge, and I follow the way it faces, out over the water, to see what she has been carrying through it.
->
-> Down the string, where only he hears it: "I am not holding you today, Harding. Name none of her people."
-
-**DM ruling.** She follows the way the door faces, out over the water, and at the far end of it there is sand, and a long table under a roof of palm, and thirty-five men she knows by their flags arguing about a cooking pot, and small machines in the trees with their lenses open. She stays at the edge of it for some time. Her daughter has been carrying them here one room at a time. The Kain hears his instruction and, for today, names nobody. (invented)
-
 ### Kain: 9, success at a cost
 
 > I don't watch it a twelfth time. I turn the screen face down on the desk and hold both hands out over it, flat, until I've counted ten. They stay where I put them.
@@ -3344,18 +3072,6 @@ Follows instance 9. The squad's standing on the board is 94.
 > I move along the line and look for one who was in the rows last night, near enough to watch him stay seated. If there is such a one, I find the fear that is already theirs, and I turn it up, only in that one, slowly, to learn whether they sit through it too.
 
 **DM ruling.** It finds one: an older man eight places from the front, who sat in the third row last night and watched the big man shake. What is his is the clipboard and his own name going onto it. It turns that up, slowly. His breath shortens and his weight shifts toward the kerb. Then a woman walking the line says, "Faces up. Breathe in fours," and he does it, and he stays. So it has its answer, and the answer costs it something. A refusal can be taught, and the Owolowo woman is teaching it to a queue. (invented)
-
-### Ryu: 19, success
-
-> I run my thumb down the corner of the pages one more time. Signed, every one, in date order. She was on the floor in her boots at seven, and I don't know if she heard what I told her.
->
-> When the door opens I go in and take the oath. I put the statement on the table before anyone asks for it, and I stay standing. I keep my voice at the level I use for readouts.
->
-> "Before you read it. Every figure in those pages is mine, and I will answer for each one. Then you will ask what she has been doing with her ability. I know the answer. I won't tell you that I don't. I am declining to give it, under oath. Record the refusal against my name, not hers."
->
-> I keep my hand flat on the statement.
-
-**DM ruling.** They read every page. Then the chair asks the question, and he gives the answer he said he would give, and it is taken down word for word against his name. They do not hold him. What leaves the room is shorter. The chair's summary to the Director, the only version anyone outside that room will see today, says that Dr. Matsuda was unable to tell the board what the asset has been doing with her ability. He is out in the corridor by eleven with nothing in his hands. (invented)
 
 ### Bourn: 15, success
 
@@ -3460,20 +3176,6 @@ The squad's standing on the board is still 94.
 
 **DM ruling.** The man does not give a name. He keeps the phone where it is and says, pleasantly, not loudly, "Korede Owolowo. Seventeen," and then the number of the building and the floor. Then he goes back to saying nothing. Korede's right hand is in his pocket, round his own phone, before he knows he has moved it. He does not take it out. Not yet. (invented)
 
-### Bellatrix: 20, success
-
-> Thirty-five, and a cooking pot. I log the count. I log that I looked at the pot longer than at the flags.
->
-> She took them, one room at a time, and it is spending her. I set that under the two words and leave the page open.
->
-> People are coming to her door. I will not go nearer the glass. I log that I wrote that line before I had finished reading the one above it.
->
-> The vote I can reach. Level in every count, three hours. So I leave his breath alone, and I lay my hand on the count itself, where it stands level, and I lean toward him.
->
-> Down the string, where only he hears it: "Stay off every stage for three hours, Harding. When they bring you the number, name none of her people. Ring me first."
-
-**DM ruling.** Her hand closes on the count where it stands. It had begun, in the last hour, to lean away from him by a few hundred on the strength of one long queue, and it comes back level and stays level, as though it had never moved. And the Kain hears her. He stays off every stage. She has the vote and the man both, and she is still reading the line about the people coming to her daughter's door. (invented)
-
 ### Kain: 3, failure
 
 > Holding. A woman doesn't tell you the leash is off today unless it was on yesterday. I put the word down where I put the page in my jacket, and I don't ring to ask what she meant by it. If today is mine, I spend it.
@@ -3495,18 +3197,6 @@ The squad's standing on the board is still 94.
 > I find the one standing nearest her, and I turn it up.
 
 **DM ruling.** The room it wants is a boardroom, and the one standing nearest her is nobody, because nobody in that room has ever stood near her. They are afraid of a figure on a page, and they have already been as afraid of it as they are able to be. They signed the order an hour ago. It turns the dial and there is no further for it to go. It has spent the hour on people who had finished deciding. (invented)
-
-### Ryu: 11, success at a cost
-
-> I read the order once, then the team sheet a second time for my name. It isn't there.
->
-> I was told to remain available. I fold the copy into my coat, pick up my case, and leave the office anyway. She doesn't answer her phone. We made that rule, and I don't test it now. This has to be said at her door.
->
-> In her hallway I knock hard enough to carry and stand where the peephole can see me. I keep my voice at the level I use for readouts, only louder, for the door.
->
-> "Ahdia. It's Ryu. The board has ordered you brought in tonight. A science office team comes to this door at nine, Jericho supervising. I'm relieved the moment you're in the building. Put the screen away and open the door. I have the order with me."
-
-**DM ruling.** She hears every word. He hears the television go down, and something dragged, and something slid under a couch. Then her voice, from low down and close to the door: "Heard. Nine. Go home, Ryu." The chain does not come off. He has told her, and that is what he came for. The cost is that he has no key, she will not let him in to take a reading, and he has said "the screen" and "Jericho" aloud in a hallway with four other doors on it. (invented)
 
 ### Bourn: 19, success
 

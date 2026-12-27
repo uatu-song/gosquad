@@ -488,3 +488,7 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "Remove the entirety of ahdias steward contributions, to be used in book 3." Then, on where it starts: "After Geneva's assassination."
 
 **Coded:** BOOKS B-0054 (Book 2) and B-0055 (Book 3). Instance 1, the assassination itself, keeps her turn. Turns by other stewards that show her side were not ruled on and stay where they are.
+
+**Joe, same exchange, on why:** "It's about knowing what to withhold from the reader at a given point in the story."
+
+**Coded:** BOOKS B-0056. The DM applied it to 25 turns by Ryu and Bellatrix and one by Eidolon that show Ahdia's hidden side; they are set aside with hers (the choice of turns is the DM's, listed in campaign/continuous/withheld_turns.txt). Whether Bellatrix's turns that give away Geneva are held back too is not ruled.
