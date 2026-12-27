@@ -201,3 +201,27 @@ So I do not move hers. She is listening for a step on a stair, and I give her no
 The steady man has a paper with four names on it. I do not bring him a fourth fear. I said I would not. I go to the one from the kerb, the one that stayed when his hands were empty: that it was his body they broke against. It is his. A father at a door has already spoken to it today.
 
 I settle in beside the paper, and the next time his eyes go down the names, I turn it up.
+
+## Round 16 (you rolled 1: failure)
+
+He knocked twice with all three of mine loud in him. I keep that. Turned up, he walks. A door gives his fear somewhere to go.
+
+The woman has begun to wonder whether she was wrong. That is hers, and it has an edge. I do not touch it. She would know the hand. I leave her exactly where she sits.
+
+Two names are left on the paper. I do not go to those doors. I have been at doors with him.
+
+I stay close to the steady man and I wait for the hour that has no door in it. No name to walk toward, no chair to set out, nothing to knock on. When he sits down with his hands empty and nothing left to do before morning, I take all three at once, the gate, the door with her behind it, the bodies against his, and I turn them up as far as they go.
+
+## Earlier (scene 9)
+
+I leave the two thousand alone. Their fear is already walking; it does not need me. I settle on the steady man in the rows and find what is already his: the boy of seventeen in the front row, nearest the street. I turn that up. Only that, until the count of four in his chest is drowned by the distance between him and the boy. I want to know what a man does with his fear once he has heard it has a name. Whether he refuses me. Nobody has yet tried. I am curious.
+
+## Round 17 (you rolled 12: success at a cost)
+
+He sat through all of it with his hands open. I keep that. I have been looked for, and I have been named. I have not been refused before. I do not reach for him this morning.
+
+The woman is listening for my hand. I leave hers exactly where it sits.
+
+I go to the queues. I do not bring them anything. It is already there, in a great many chests: what the count will say tonight, what the men with clipboards are writing down. I pass over all of it.
+
+I move along the line and look for one who was in the rows last night, near enough to watch him stay seated. If there is such a one, I find the fear that is already theirs, and I turn it up, only in that one, slowly, to learn whether they sit through it too.

@@ -197,3 +197,29 @@ I don't get up fast. One hand on the couch arm, then the rest of me, and I turn 
 **SEALED**
 
 Before I stand, I push the small screen face down under the couch, island and all. "FAERIS. Off the sand. Put that drone on the one from noon, high, and count for me. Every door he uses, every car." Then the list. I don't delete the bottom name. I type a question mark after it. I can't spend that again on something that melts. If it's Ryu at the door, he gets the true thing, door shut: it came apart in my hands. If it's Ruth, she gets the hoodie.
+
+## Round 16 (you rolled 20: success)
+
+**VISIBLE**
+
+From the hall it is the usual: blue light under my door, a game show turned up loud, people clapping for somebody's vowels. I open the door on the chain and put last night's container on the mat, half eaten, fork in it, lid on crooked. Hood up, shoulder on the frame. On the back of the receipt I write, "Election eve. I'm not watching, I promise. Going under early, so don't knock tonight. Tell everybody to move tight tomorrow," and leave it face up where Ruth will step on it. The lock turns.
+
+**SEALED**
+
+Kain is at the podium, four points up, and my drone has three days of doors with nothing behind them. I leave the question mark where it is. I can't spend what's left on something that melts. I put my thumb on the fifth name on Tuesday's list, one of the ones overseas. "FAERIS. The jump you're holding. His room, while he's alone. Now, before Ryu gets here with the case and counts my boots." A stranger I can still take out of a room. I don't ask for the number. I stand up off the couch.
+
+## Earlier (scene 9)
+
+VISIBLE: My curtains stay drawn. Under the door there is television light, going blue to white, and the march turned down low: a crowd, a reporter walking backwards. I answer nothing. Nobody hears me move. Anyone standing in the hall gets a tired woman on leave watching the news with the lights off, same as every night this month.
+
+SEALED: I tell FAERIS I'm taking nobody tonight, and to hold a jump on Leta's block instead. Then I sit on the floor with my boots on and watch his hands on the screen. Four days ago hands like those came apart in mine. I can't take him. But I picked the wrong room once, and I won't be asleep while my people sit in that street.
+
+## Round 17 (you rolled 18: success)
+
+**VISIBLE**
+
+I open the door on the chain and put last night's container on the mat, lid on, fork rinsed. The television goes up loud, a morning game show, people clapping for a dishwasher. Hood up, shoulder on the frame. On the back of the receipt I write, "Not watching the count, I promise. If somebody official knocks today, I'm on leave and I'm asleep. Let them knock. Go vote. Move tight," and leave it face up where Ruth will step on it. The lock turns.
+
+**SEALED**
+
+Six names, two rooms, and somebody at this door by tonight. After ten I don't get another morning with nobody looking, so I skip the careful version. I put my thumb on the room with four in it. "FAERIS. The table. All four, while they're sitting down together. Then home, before anybody knocks." I don't ask what Ryu read at seven. He didn't say it, and a number I don't have can't stop me. I tie my boots sitting down, because standing is the expensive part, and I say, "Go."

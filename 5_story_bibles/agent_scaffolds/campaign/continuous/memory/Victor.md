@@ -193,3 +193,29 @@ I take it out, slow, the shoulder complaining, and unfold it flat beside my plat
 "Here's the thing about today. A father told me to get away from his daughter's door. He was right to say it, and I'm still going back. Both." I let that sit. "Somebody filmed him. I don't want that man made into a story about me. Four families gave me their names in my own hand. Ruth, you know those wards. Before I knock on anything tomorrow, what do people in there need that an old man can carry?"
 
 I keep my hand flat on the paper, and I wait.
+
+## Round 16 (you rolled 4: failure)
+
+Leta's message is still lit on Tess's screen. I take the paper out of my shirt pocket, slow, the shoulder complaining, and unfold it flat on Ruth's table. Four names in my own hand. Two of them I have knocked on.
+
+"Here's the thing about those two doors. It was loud in me at both of them, and I knocked anyway." I let that sit. "Two are left, and the vote is tomorrow. I'd like to sit down in Leta's rows tonight. And I owe these two a knock first. Both."
+
+I fold the paper back along its creases and pick up my jacket.
+
+"Leah. I'm going to the third one now, while it's still a decent hour to knock on anybody's door. Will you walk with me, and then on to the block after?"
+
+I stand by the door, and I wait.
+
+## Earlier (scene 9)
+
+I walk to the front row and sit down in the street beside Leta's brother, close enough that he can hear me breathe. I lay my hands open on my knees, palms up, where the cameras and the boy can both see them. Everything in me wants to close a fist around that vest and carry him off this block. I know that fear. It is mine, and Leah says something turns it up. Both things are true. So I keep my hands open and tell him, low, "I'm right here, and I'm staying sat."
+
+## Round 17 (you rolled 16: success)
+
+Nine o'clock, and nothing has been asked of me. My hands are steady around Ruth's cup this morning. They were not steady last night, and the city has the film of it.
+
+I take the paper out of my shirt pocket, slow, the shoulder complaining, and unfold it flat on Ruth's table. I put one finger under the fourth name.
+
+"Here's the thing about last night. It was as loud in me as it was at the Civic Center door. Leah felt nothing on her, so what shook was mine. And I stayed sat. Both." I let that sit. "This one has had no knock. I'd like to go this morning, with my own face. Ahdia's note says move tight today. Ruth, does one old man at one door break that?"
+
+I keep my finger on the name, and I wait.

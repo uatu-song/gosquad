@@ -189,3 +189,27 @@ I fill in the form by hand: one copy of film, Civic Center, delivered by Mr. Buk
 I carry it down to the science office myself. At his door I hold out the form and my pen.
 
 "Sign for its release, Doctor, with the time. Or write on that line why you will not."
+
+## Round 16 (you rolled 11: success at a cost)
+
+I take a blank deployment order and write the time at the top, 5:02, and my name.
+
+The board has my record and Dr. Jericho's refusal, and it has not ruled. Twice in public is what I could lay before it. A third time, written by my own instruments, is harder to send downstairs for review. And two people in this building can tell a node not to write. I am one of them.
+
+I write the order by hand: the Director's instruments at Mr. Kain's event this evening, set and switched on by the Director, recording to the sealed record and to no node of this agency's.
+
+I sign it and take my coat. To the duty officer: "You carry the case again. Each instrument, its position, the minute it goes on, on paper, signed under me. And tonight you write down every minute I am out of your sight."
+
+## Earlier (scene 9)
+
+I pull the two thousand off the centre of the wall and put Kain's live signature there instead, with the residential block beside it, and I tell the duty officer to log every reading against the clock, under my name, copied to the oversight board's file tonight and not through the science office. Twice now my instruments have caught him where the record says he could not be. If it happens a third time, it happens over a street where people I am responsible for are standing in the open, and I will have it in writing.
+
+## Round 17 (you rolled 15: success)
+
+I take a blank memorandum sheet and write the time at the top, 9:02, and my name.
+
+Two gaps now, and the second one is in a record I set and switched on myself. The board will hear Dr. Matsuda at ten without me in the room. I will not have it learn of last night from anyone's account but mine, or find the gap before I have reported it.
+
+I write, by hand, for the board: "The sealed record for last evening shows nothing for the three seconds Mr. Kain stopped in that street, and for some while either side. The instrument was in my hand and it was on. I gave no order suspending it. The duty officer's sheet of my movements is attached. It does not match the gap."
+
+I sign it and hold the pen out to the duty officer. "Sign under me, with the time. Then we carry it up to the board's clerk together, before ten."

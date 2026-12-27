@@ -181,3 +181,27 @@ This morning I had her pulse through a door. Slow and thin, and I wrote it down 
 I sigh, take my phone out, open it to Ryu's message and set it on the table between the bread and Ben's elbow, where all four can read it.
 
 "That came at midday. I haven't shown anyone, and I should have. I signed the paper that keeps us off her door. I'm her medic, and I'm going over tonight with my bag to put my own hands on her. Tess, will you walk me there?"
+
+## Round 16 (you rolled 17: success)
+
+Tess reads Leta's message out, and I count them while she does. Five, with me. All upright, all fed. I have run out of people in this room to look at.
+
+Ryu's text is still on my phone. I read it again anyway. Last time I stood at her door, looked at his reading, listened to her sleep, and called that enough. It was his screen. He told me himself not to trust it.
+
+I take the med bag off its hook, check the strap by feel, and put it over my shoulder. My keys are in my other hand.
+
+"Go and sit down with Leta's people, all four of you. I'm going to Ahdia's first, and this time I'm waking her. I want my own hands on her before tomorrow. Tess, will you tell Leta I'm coming late?"
+
+## Earlier (scene 9)
+
+I walk to the end of Leta's first row and sit down on the asphalt, medic bag in my lap, face toward the cameras. Then I give the only callout I have tonight: "Squad, on me. Spread along the rows and sit. Hands open, faces up. Nobody triggers, whatever he says." For a month I've run nights from the dark, covering the gap where Ahdia should be. Leta asked to be seen. So I want two thousand people to see my face first, and my hands holding nothing but gauze.
+
+## Round 17 (you rolled 3: failure)
+
+Nine o'clock and four of them are in my front room with their faces on every screen. I count them anyway. Tess has her back to the window. Victor's hands are steadier than last night. Ben still has that film in his pocket; I can see the shape of it.
+
+Eleven hours until the polls close. I know where I'm going after that, and I haven't told them.
+
+Ahdia said move tight. That one I can do from a kitchen. I take the pad off the fridge, write five names down the side, and put it on the table with the pen on top.
+
+"Nobody goes out alone today. Pairs, and I want to know where each pair is on the hour. Tess, you can't go home, so you're with me. Where does each of you vote?"

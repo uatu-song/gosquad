@@ -225,3 +225,33 @@ I put the plate down, full, and get my jacket.
 "I said eight to Leta, and I said tonight I answer everything she's asked. So I'm late already." I wait a second. "Some of what she's asked has your names in it. Yeah, no, I know. Mine I'll give her. Yours I won't, unless you tell me now, each of you, that I can."
 
 I look at Ruth first.
+
+## Round 16 (you rolled 16: success)
+
+Leta's message is short. Rows on the block again, same as every night for a month, and the five of us are welcome.
+
+There's the other thing she asked, the one I haven't said to this room yet. I turn it over once. Everything I'm good at is in the first half of it.
+
+I put the phone on Ruth's table, face up, and get my jacket off the chair.
+
+"Leta's people are sitting down on her block tonight. We're invited. All five." I wait a second. "She asked one thing of us, if it comes tonight. Don't fight for them. Be seen with them." I zip the jacket. "So I'm going on foot, no finger, my own face, and I'm sitting down in a row. Yeah, no, I know what that asks of each of you." I look at Ruth first. "Who's walking with me?"
+
+## Earlier (scene 9)
+
+I walk out of our building's front door with my mask in my back pocket and my hands empty, past Korede's vest, and sit down in the front row next to Leta. Cross-legged. Middle finger folded flat under my thigh so it can't do anything clever. Every exit I've catalogued on this block, I stop counting. Four minutes of cameras walking backwards toward us, and what they'll get is my face beside hers. She asked for one thing. Hitting first is what I do alone. Tonight I'm not alone.
+
+## Round 17 (you rolled 7: success at a cost)
+
+Nine o'clock. Four points went overnight, and my front door is on every phone in the city.
+
+Leta didn't go home either. I know that much. I don't know where she slept, and I'm not going to guess.
+
+Observers at the polling places. I know what that word is for.
+
+The laptop is shut on Ruth's table. It will keep.
+
+I text Leta: "I'm at Ruth's. My face is out, so I've got nothing left to hide by staying in. Are you voting today? If you are, I'll stand in the line beside you, on foot, where their observers can count me."
+
+I send it and look up at Ruth.
+
+"Ahdia's note says move tight. I'm going to a polling place with Leta, if she'll have me." I wait a second. "Yeah, no, I know what my face does to a queue. So say it now if that's wrong."

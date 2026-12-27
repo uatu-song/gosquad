@@ -207,3 +207,31 @@ I keep my voice at the level I use for readouts, only louder, for the door.
 "Ahdia. It's Ryu. I'm late. At midday I told Ruth to examine you herself and not to trust my file. I didn't tell her where you go. Open the door and let me take a reading."
 
 I stand where the peephole can see me and wait.
+
+## Round 16 (you rolled 2: failure)
+
+I take the blank sheet to the table and use a pen. Nothing typed.
+
+A sworn statement is a record I can't seal or route to my own queue. I have made enough of the other kind.
+
+I write it in the language the board expects from me.
+
+"I am the treating physician of record for Ms. Bacchus. The medical file I signed is not accurate. Her ability was never dormant, and her readings were never within parameters. The entries are mine, made on my own judgment. I ask that she be examined by a physician other than myself."
+
+I stop there. I don't write where she goes. That isn't mine alone to say.
+
+I sign it, date it, and fold it into my coat. I mean to put it in her hand at seven, before the board has it.
+
+## Earlier (scene 9)
+
+I open a blank document and write my own statement for the board, before anyone can coach it out of me. Three plain headings: what I measured, what I entered in the file, where the two differ. I list every entry I altered, by date, with the true reading beside it, and I sign each page. Tomorrow I am under oath on a file that carries my signature. If I lie again to protect her, the next physician doses her from my numbers. Keeping her alive begins with a record someone can trust.
+
+## Round 17 (you rolled 19: success)
+
+I run my thumb down the corner of the pages one more time. Signed, every one, in date order. She was on the floor in her boots at seven, and I don't know if she heard what I told her.
+
+When the door opens I go in and take the oath. I put the statement on the table before anyone asks for it, and I stay standing. I keep my voice at the level I use for readouts.
+
+"Before you read it. Every figure in those pages is mine, and I will answer for each one. Then you will ask what she has been doing with her ability. I know the answer. I won't tell you that I don't. I am declining to give it, under oath. Record the refusal against my name, not hers."
+
+I keep my hand flat on the statement.

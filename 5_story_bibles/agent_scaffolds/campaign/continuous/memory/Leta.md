@@ -183,3 +183,31 @@ I open the street door before she can get her key in. I look at her a moment, al
 "Come in. Kettle's on," I tell her. "I'm not angry tonight. I'm tired of guessing. Start with the first one. The night of the vigil, when my texts sat for a day. Where were you? I'm listening first. Then the people who stood up with you."
 
 I pull her chair out and sit down across from it.
+
+## Round 16 (you rolled 7: success at a cost)
+
+I breathe in, four counts, and let it out. Three days of nothing from a man like that is a held breath, and I know what my stomach is telling me about it.
+
+I leave the folding chairs stacked against the wall and go to Korede. I take the vest by the shoulders and straighten it on him, the way I'd fix a collar.
+
+"Listen to me before they come," I tell him. "Tonight you stay where I can see you. Front row, left side, by the street door. If anything starts, anything at all, you don't run toward it and you don't film it. You sit down, you breathe in fours, and you get the row beside you sitting. That's the whole job. Say it back to me."
+
+I keep my hands on his shoulders.
+
+## Earlier (scene 9)
+
+I stand up. One person, on her feet, in the lamp of every camera walking backwards toward us. Korede shifts to rise and I put my palm flat on his shoulder: stay. This one is mine.
+
+Deep breath. Then I walk out alone into the gap, hands open and empty at my sides, and call it loud enough for the microphones: "Mr. Kain. I'm Leta Owolowo. You have questions. Ask me here."
+
+Fear is the weapon. I won't let him load it with a faceless family behind a wall of bodies. He gets a face. He gets an answer.
+
+## Round 17 (you rolled 18: success)
+
+I breathe in, four counts, and let it out. The clipboard man is forty feet down the queue, and my neighbours are looking at their shoes as he passes.
+
+"Stay at my shoulder. Phone in your pocket," I tell Korede. "Today you say good morning. That's the whole job."
+
+I walk to the clipboard man and fall into step beside him, on the queue's side, so every face he looks at has to be looked at past mine. I keep my hands open and my voice loud enough for the line.
+
+"Good morning. I'm Leta Owolowo. You know me from the vigil. I'm walking with you today, the whole length, as long as you're out here." Then, to the people nearest: "Faces up. Breathe in fours. Nobody leaves this line."

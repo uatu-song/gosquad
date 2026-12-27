@@ -183,3 +183,27 @@ I don't sit. I put my fork down, take the notebook out of my jacket and open it 
 I clear my throat. "Before anyone eats. I left while this room was still talking, and I handed it to a front desk. I knew where that desk sends things. That one's mine. Put it on the record. Tess, you kept the original and you were right. I'm asking you for one more copy. This time I wait outside Bourn's door until she opens it, and it goes into her hand."
 
 I write down what I did this morning, with the hour.
+
+## Round 16 (you rolled 18: success)
+
+Inventory. Five in the afternoon. One night before the vote. A copy on Jericho's desk that he won't release. A copy I held outside a door for six hours. A board that heard Bourn without it. Four points.
+
+I don't sit. I take the original out of my pocket and set it on Ruth's table, where all four of them can see it.
+
+I clear my throat. "Here's what we know for certain. I've carried this to that building twice and it has reached nobody. Outside this room, only Kain has seen it. Tess, tell Leta we're coming. I'd like to put this in front of her tonight, on her block, in person, and let her watch it through. Does anyone here object before I pick it up again?"
+
+I keep my hand off it and wait.
+
+## Earlier (scene 9)
+
+I walk to the first row and sit down on the asphalt at its end, hands open on my knees, where the cameras walking backwards will find me before they find him. The original stays in my pocket. Twice I have carried this case to a front desk in my own handwriting, and I know what a desk does with it. Leta asked to be seen, so I am seen. Four days ago he named me a man who films grieving families. Here's what the evidence shows tonight: which of us is sitting with one.
+
+## Round 17 (you rolled 20: success)
+
+Inventory. Nine in the morning. Polls open two hours, the count level. Reporters on Leta's building. And the original still in my breast pocket, where it sat all last night while I sat on the asphalt. She said she would watch it on the kerb. The march came first.
+
+I don't sit. I take the notebook out of my jacket and open it on Ruth's counter to a clean page. Date and hour at the top.
+
+I clear my throat. "Tess. Leta agreed to watch this, and I haven't kept my end. I won't walk it through those cameras to her door. Ask her to name a place and an hour today, somewhere they aren't. I come to her, I hold it, she watches it through. Will you ask her now?"
+
+I wait with the pen on the paper.

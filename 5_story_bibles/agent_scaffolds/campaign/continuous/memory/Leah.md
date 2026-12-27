@@ -167,3 +167,27 @@ Ruth's table is laid and my spot by the door is empty. I leave it empty. I carry
 I hesitate. "Ben, I don't want to speak over you. At noon I said no on air to an offer he then said was never made, so tonight I'm the woman who invented it. And you're the man who films grieving families. He did both inside the same hour." My mouth is dry. "I know the first night of having your name on a screen. The dial was on me this morning while I told you all about it. If it starts using your voice tonight, say so out loud. I'll be sitting here."
 
 I pick up my fork and keep my back to the door.
+
+## Round 16 (you rolled 9: success at a cost)
+
+Tess has read Leta's message out, and nobody has answered it yet. I'm not at my spot by the door. I'm on the arm of the sofa, next to Victor.
+
+Three days I have listened for it. Nothing. No hand on anything. Only me, and I was afraid for most of my life without anyone's help.
+
+I hesitate. "Before we answer Leta. I told you all there was a dial, and I asked you to believe me. I haven't felt it since. Not once in three days. I may have been wrong, and I'd sooner you heard that from me tonight than worked it out tomorrow." My mouth is dry. "Tess, I'd like to go. I'll sit down in the rows with them, under my own name."
+
+I get up and take my coat off the hook.
+
+## Earlier (scene 9)
+
+I walk to the first row and sit down in the street, where every camera walking backwards will find me. The city knows my name and laughed at it four days ago; fine, let them look. I keep my hands open on my knees and say to the rows behind me, loud enough to carry, "If your fear jumps all at once, it's being turned up. I'll call it out when I feel it on me. Breathe and stay down." I've been invisible my whole life. It kept nobody safe at the Civic Center.
+
+## Round 17 (you rolled 19: success)
+
+Nine o'clock at Ruth's, and the coffee I made is going cold in the pot. I'm not at the door. I'm standing by the table, where all four of them can see me.
+
+I told the rows I would call it out if I felt it on me. I kept that to the letter, and I've been awake with it since.
+
+I hesitate. "Before anyone goes near a polling place. I told you I might have been wrong about the dial. I wasn't. Last night it went past me in the rows, like a hand reaching for somebody else. I don't know who. I was listening for it on myself, so I said nothing, and that part is mine." My mouth is dry. "If your fear jumped all at once last night, I'm asking you to say so now."
+
+I pull out a chair and sit down facing them.

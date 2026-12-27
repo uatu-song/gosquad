@@ -193,3 +193,27 @@ The street door. Tess on the stairs, then Leta's voice, low. He didn't say her n
 I go down the hall and stop in the front room doorway with my hands empty.
 
 "Tess. It went out and nobody's looking at this building. I'm not going to say it was me." I look at Leta, then back at her. "Who is Ben Bukowski? Why did he pick him today and not her?"
+
+## Round 16 (you rolled 1: failure)
+
+Water. Tape. The card with the legal number. I press each pocket flat and stop at the left one.
+
+Every time he has stopped in the middle of a word, everybody filmed his face. So did I. I know that face a frame at a time, and what did it give me? The cuff was never in his face. It was a hand coming out of a car while a thousand phones pointed two feet too high. What were his wrists doing the first time?
+
+I take the cheap phone out. I have never filmed with it. I open the camera, turn my left arm over on the table and hold the lens low, where a sleeve ends. I press record on my own wrist and count ten seconds, to see what this phone keeps at that distance.
+
+## Earlier (scene 9)
+
+Four minutes. I count the rows the way Leta taught me, then I walk to the front of the first one and take my phone out of my pocket. I start it recording and hold it flat against the marshal's vest, lens out, at the height a man's wrists swing when he walks. I don't shout. I don't move. I know that cuff. I found it once in a frame nobody was meant to look at. If he's coming here to ask my family questions, I want his hands on the record first. Leta sits. I watch. That's what I'm for.
+
+## Round 17 (you rolled 18: success)
+
+That's him. Third from the corner, clipboard, lanyard. At the vigil he was the one holding my picture. Tess and I put a handle to that face with the times written on the back of my hand. What is he writing down? Names? Who is he an observer for?
+
+He looks at me again. That's three.
+
+My left hand is already at the pocket. I take the cheap phone out and I don't open the camera. Leta told me not to film and I filmed, and she hasn't said one word about it since.
+
+I walk the four steps to her and put the phone in her hand, screen dark.
+
+"You hold it today. The man with the clipboard, third from the corner. He walked into your vigil with my photo. Tess has his handle. What do you want me to do, out loud?"

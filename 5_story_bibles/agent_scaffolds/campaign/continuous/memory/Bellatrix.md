@@ -179,3 +179,29 @@ So I write it. An eye sat on that office door from dawn. What the eye sends goes
 I will not go nearer the glass. I go to the office instead, to the air where he stood when my hand closed on nothing, and I lay beside it the room the shot came from. Two doors. I feel along the edge of each, length for length, for the hand that cut them, and for which way the second one faces.
 
 Down the string, where only the new one hears it: "Stay out of that office, Harding. Ring me."
+
+## Round 16 (you rolled 10: success at a cost)
+
+Three days, and I have not looked at the page again. I log that. A ragged door, cut by something alive and very tired, facing water. I log that I have not written beside it whose hand is that tired.
+
+One day. He answers when I speak, so the fault lies in the hours when I do not. Four points, a city asking him for a name that does not exist, and an idea for tonight that nobody gave him.
+
+So I do not wait for tonight. I go down the string now and close my hand on the place the idea sits, behind the words, behind the breath. I shorten nothing. I hold it there, unspent, until I have heard it.
+
+Down the string, where only he hears it: "You have something planned for tonight, Harding. Tell me all of it, now, before you tell your driver."
+
+## Earlier (scene 9)
+
+I tighten my hold on this Kain, the way I did before, and put one instruction into him: halt. Stop the column where it stands, short of Owolowo's street, and turn it. A copy that marches without instruction is a defect, and I correct defects. That is the recorded reason. The other reason I note and do not file: the subject's cohort is standing in the open beside a hundred seated people, and where they stand she follows. Two thousand bodies should not arrive there. I am concerned. I should not be.
+
+## Round 17 (you rolled 18: success)
+
+Three stops in public, one of them on a boy's film. I log the count. The third stays in the tank; a fresh face on election day is a question.
+
+Five rulers gone, and I did not take them. I set that under the three lines.
+
+So I take up the page. Beside the ragged door I write whose hand is that tired. My daughter's. I log that it took this long to write two words.
+
+I will not go nearer the glass. I go to the door instead, to its far edge, and I follow the way it faces, out over the water, to see what she has been carrying through it.
+
+Down the string, where only he hears it: "I am not holding you today, Harding. Name none of her people."

@@ -2659,3 +2659,339 @@ Three days after round 15. The squad's standing on the board is 50.
 **DM ruling.** The order stands and the instruments go up at six, each with its minute on paper. They go up in a hall he has just cancelled. She learns it from the duty officer's phone, takes the one instrument that can be carried in a hand, and goes after the march on foot. The streets are full. Somewhere between the hall and the block the duty officer loses sight of her, and he does as he was told and writes the minute down. (invented)
 
 **Where this round ends.** A little before nine. The march is four minutes from the first row. All five of the squad are on the block with their own faces. Ryu is at his table with a new blank sheet. Ahdia is on her floor with her boots on and a jump held. Stretch 8 ends where instance 9 begins.
+
+# Stretch 9: after the street
+
+## Round 17: nine in the morning, election day
+Follows instance 9. The squad's standing on the board is 94.
+
+### Ruth: 3, failure
+
+> Nine o'clock and four of them are in my front room with their faces on every screen. I count them anyway. Tess has her back to the window. Victor's hands are steadier than last night. Ben still has that film in his pocket; I can see the shape of it.
+>
+> Eleven hours until the polls close. I know where I'm going after that, and I haven't told them.
+>
+> Ahdia said move tight. That one I can do from a kitchen. I take the pad off the fridge, write five names down the side, and put it on the table with the pen on top.
+>
+> "Nobody goes out alone today. Pairs, and I want to know where each pair is on the hour. Tess, you can't go home, so you're with me. Where does each of you vote?"
+
+**DM ruling.** The pad goes on the table and nobody picks up the pen. Tess is already texting Leta. Victor has his finger on a name. Ben wants an hour and a place. Inside ten minutes there are three errands and none of them is a pair she made, and Tess, who was to stay with her, has her jacket on. Ruth is left in her own kitchen with five names down the side of a page and no hours beside them. (invented)
+
+### Ahdia: 18, success
+
+> **VISIBLE**
+>
+> I open the door on the chain and put last night's container on the mat, lid on, fork rinsed. The television goes up loud, a morning game show, people clapping for a dishwasher. Hood up, shoulder on the frame. On the back of the receipt I write, "Not watching the count, I promise. If somebody official knocks today, I'm on leave and I'm asleep. Let them knock. Go vote. Move tight," and leave it face up where Ruth will step on it. The lock turns.
+>
+> **SEALED**
+>
+> Six names, two rooms, and somebody at this door by tonight. After ten I don't get another morning with nobody looking, so I skip the careful version. I put my thumb on the room with four in it. "FAERIS. The table. All four, while they're sitting down together. Then home, before anybody knocks." I don't ask what Ryu read at seven. He didn't say it, and a number I don't have can't stop me. I tie my boots sitting down, because standing is the expensive part, and I say, "Go."
+
+**DM ruling.** The note is on the mat and reads as it was meant to. Behind the door it goes as she called it: four men at one table, taken sitting down, and set on the sand before the first of them has finished his sentence. Thirty-five. She is home before anybody knocks. She gets as far as the couch this time, and does not untie the boots. Two names are left, in one room. (invented)
+
+### Ben: 20, success
+
+> Inventory. Nine in the morning. Polls open two hours, the count level. Reporters on Leta's building. And the original still in my breast pocket, where it sat all last night while I sat on the asphalt. She said she would watch it on the kerb. The march came first.
+>
+> I don't sit. I take the notebook out of my jacket and open it on Ruth's counter to a clean page. Date and hour at the top.
+>
+> I clear my throat. "Tess. Leta agreed to watch this, and I haven't kept my end. I won't walk it through those cameras to her door. Ask her to name a place and an hour today, somewhere they aren't. I come to her, I hold it, she watches it through. Will you ask her now?"
+>
+> I wait with the pen on the paper.
+
+**DM ruling.** Leta names it herself: the caretaker's room behind the polling hall, one o'clock, ten minutes. He holds it and she watches it through, both of him on the one stage, and then she asks to see the cuff again. She says, "Thank you for bringing it to me and not to them." Somebody outside CADENS and outside Kain's office has finally seen it. It goes back in his breast pocket. (invented)
+
+### Tess: 7, success at a cost
+
+> Nine o'clock. Four points went overnight, and my front door is on every phone in the city.
+>
+> Leta didn't go home either. I know that much. I don't know where she slept, and I'm not going to guess.
+>
+> Observers at the polling places. I know what that word is for.
+>
+> The laptop is shut on Ruth's table. It will keep.
+>
+> I text Leta: "I'm at Ruth's. My face is out, so I've got nothing left to hide by staying in. Are you voting today? If you are, I'll stand in the line beside you, on foot, where their observers can count me."
+>
+> I send it and look up at Ruth.
+>
+> "Ahdia's note says move tight. I'm going to a polling place with Leta, if she'll have me." I wait a second. "Yeah, no, I know what my face does to a queue. So say it now if that's wrong."
+
+**DM ruling.** Leta's answer is four words: "Yes. Come on foot." Tess stands in the line with her own face and people shake her hand. The cost is the cameras. Within twenty minutes of her arriving there are three crews working the queue at a polling place that had none, and a queue with cameras on it is a queue some people would sooner not stand in. (invented)
+
+### Victor: 16, success
+
+> Nine o'clock, and nothing has been asked of me. My hands are steady around Ruth's cup this morning. They were not steady last night, and the city has the film of it.
+>
+> I take the paper out of my shirt pocket, slow, the shoulder complaining, and unfold it flat on Ruth's table. I put one finger under the fourth name.
+>
+> "Here's the thing about last night. It was as loud in me as it was at the Civic Center door. Leah felt nothing on her, so what shook was mine. And I stayed sat. Both." I let that sit. "This one has had no knock. I'd like to go this morning, with my own face. Ahdia's note says move tight today. Ruth, does one old man at one door break that?"
+>
+> I keep my finger on the name, and I wait.
+
+**DM ruling.** Ruth says, "Take Leah," which is the only pair she gets all day. The fourth door is opened by a woman with her arm in a sling who looks at him for a long moment and says, "You're the one who was shaking on the news." She stands back from the door. He is in that kitchen an hour. Leah waits on the step and is brought a cup of tea. (invented)
+
+### Leah: 19, success
+
+> Nine o'clock at Ruth's, and the coffee I made is going cold in the pot. I'm not at the door. I'm standing by the table, where all four of them can see me.
+>
+> I told the rows I would call it out if I felt it on me. I kept that to the letter, and I've been awake with it since.
+>
+> I hesitate. "Before anyone goes near a polling place. I told you I might have been wrong about the dial. I wasn't. Last night it went past me in the rows, like a hand reaching for somebody else. I don't know who. I was listening for it on myself, so I said nothing, and that part is mine." My mouth is dry. "If your fear jumped all at once last night, I'm asking you to say so now."
+>
+> I pull out a chair and sit down facing them.
+
+**DM ruling.** Victor answers before she has finished sitting down. "Mine. In the rows, before he ever came round the corner. All three at once." Then Ben, slower: nothing on him. Then Tess: nothing. Ruth: nothing. So they know whose it went to, and that he sat through it twice in one night, and Leah knows she was not wrong. Nobody at the table tells her the silence was hers to carry. (invented)
+
+### Leta: 18, success
+
+> I breathe in, four counts, and let it out. The clipboard man is forty feet down the queue, and my neighbours are looking at their shoes as he passes.
+>
+> "Stay at my shoulder. Phone in your pocket," I tell Korede. "Today you say good morning. That's the whole job."
+>
+> I walk to the clipboard man and fall into step beside him, on the queue's side, so every face he looks at has to be looked at past mine. I keep my hands open and my voice loud enough for the line.
+>
+> "Good morning. I'm Leta Owolowo. You know me from the vigil. I'm walking with you today, the whole length, as long as you're out here." Then, to the people nearest: "Faces up. Breathe in fours. Nobody leaves this line."
+
+**DM ruling.** He cannot look at a face without looking past hers, and she walks the whole length with him, saying good morning to each neighbour by name. Halfway along he stops writing. The line breathes in fours behind her like something practised, because it is. Nobody leaves. (invented)
+
+### Korede: 18, success
+
+> That's him. Third from the corner, clipboard, lanyard. At the vigil he was the one holding my picture. Tess and I put a handle to that face with the times written on the back of my hand. What is he writing down? Names? Who is he an observer for?
+>
+> He looks at me again. That's three.
+>
+> My left hand is already at the pocket. I take the cheap phone out and I don't open the camera. Leta told me not to film and I filmed, and she hasn't said one word about it since.
+>
+> I walk the four steps to her and put the phone in her hand, screen dark.
+>
+> "You hold it today. The man with the clipboard, third from the corner. He walked into your vigil with my photo. Tess has his handle. What do you want me to do, out loud?"
+
+**DM ruling.** She closes her hand on the phone and it goes into her coat. "Out loud? Stand at the door where they come out. Say good morning, and thank each one by name if you know it. Let him watch you do it." He does it for three hours. The clipboard man looks at him a fourth time and then does not look again. (invented)
+
+### Bellatrix: 18, success
+
+> Three stops in public, one of them on a boy's film. I log the count. The third stays in the tank; a fresh face on election day is a question.
+>
+> Five rulers gone, and I did not take them. I set that under the three lines.
+>
+> So I take up the page. Beside the ragged door I write whose hand is that tired. My daughter's. I log that it took this long to write two words.
+>
+> I will not go nearer the glass. I go to the door instead, to its far edge, and I follow the way it faces, out over the water, to see what she has been carrying through it.
+>
+> Down the string, where only he hears it: "I am not holding you today, Harding. Name none of her people."
+
+**DM ruling.** She follows the way the door faces, out over the water, and at the far end of it there is sand, and a long table under a roof of palm, and thirty-five men she knows by their flags arguing about a cooking pot, and small machines in the trees with their lenses open. She stays at the edge of it for some time. Her daughter has been carrying them here one room at a time. The Kain hears his instruction and, for today, names nobody. (invented)
+
+### Kain: 9, success at a cost
+
+> I don't watch it a twelfth time. I turn the screen face down on the desk and hold both hands out over it, flat, until I've counted ten. They stay where I put them.
+>
+> The private phone stays in my jacket. Three seconds is a small thing to go begging over, and I won't do my asking on the one day she'd enjoy hearing it.
+>
+> A man who answers a question about his hands has agreed there's a question. So nobody answers it. I look at my man with the two phones.
+>
+> "I vote at ten, at my own precinct, in the line like anybody else. No statement, no rope. Cameras at the table. I sign that book slowly, in my own hand, and then I shake every hand in that line."
+
+**DM ruling.** He votes at ten in the line like anybody else, and signs the book slowly, and shakes every hand. Not one camera at that table is on his face. Every station runs the same forty seconds: a pen, a cuff, a signature, in close-up. His hands do exactly what he tells them. It is the only thing anyone says about it. (invented)
+
+### Eidolon: 12, success at a cost
+
+> He sat through all of it with his hands open. I keep that. I have been looked for, and I have been named. I have not been refused before. I do not reach for him this morning.
+>
+> The woman is listening for my hand. I leave hers exactly where it sits.
+>
+> I go to the queues. I do not bring them anything. It is already there, in a great many chests: what the count will say tonight, what the men with clipboards are writing down. I pass over all of it.
+>
+> I move along the line and look for one who was in the rows last night, near enough to watch him stay seated. If there is such a one, I find the fear that is already theirs, and I turn it up, only in that one, slowly, to learn whether they sit through it too.
+
+**DM ruling.** It finds one: an older man eight places from the front, who sat in the third row last night and watched the big man shake. What is his is the clipboard and his own name going onto it. It turns that up, slowly. His breath shortens and his weight shifts toward the kerb. Then a woman walking the line says, "Faces up. Breathe in fours," and he does it, and he stays. So it has its answer, and the answer costs it something. A refusal can be taught, and the Owolowo woman is teaching it to a queue. (invented)
+
+### Ryu: 19, success
+
+> I run my thumb down the corner of the pages one more time. Signed, every one, in date order. She was on the floor in her boots at seven, and I don't know if she heard what I told her.
+>
+> When the door opens I go in and take the oath. I put the statement on the table before anyone asks for it, and I stay standing. I keep my voice at the level I use for readouts.
+>
+> "Before you read it. Every figure in those pages is mine, and I will answer for each one. Then you will ask what she has been doing with her ability. I know the answer. I won't tell you that I don't. I am declining to give it, under oath. Record the refusal against my name, not hers."
+>
+> I keep my hand flat on the statement.
+
+**DM ruling.** They read every page. Then the chair asks the question, and he gives the answer he said he would give, and it is taken down word for word against his name. They do not hold him. What leaves the room is shorter. The chair's summary to the Director, the only version anyone outside that room will see today, says that Dr. Matsuda was unable to tell the board what the asset has been doing with her ability. He is out in the corridor by eleven with nothing in his hands. (invented)
+
+### Bourn: 15, success
+
+> I take a blank memorandum sheet and write the time at the top, 9:02, and my name.
+>
+> Two gaps now, and the second one is in a record I set and switched on myself. The board will hear Dr. Matsuda at ten without me in the room. I will not have it learn of last night from anyone's account but mine, or find the gap before I have reported it.
+>
+> I write, by hand, for the board: "The sealed record for last evening shows nothing for the three seconds Mr. Kain stopped in that street, and for some while either side. The instrument was in my hand and it was on. I gave no order suspending it. The duty officer's sheet of my movements is attached. It does not match the gap."
+>
+> I sign it and hold the pen out to the duty officer. "Sign under me, with the time. Then we carry it up to the board's clerk together, before ten."
+
+**DM ruling.** The clerk stamps it at 9:41 with both signatures on it. When the board sits at ten, the second gap is already on its table in the Director's own hand, ahead of anybody's account of it. (invented)
+
+**Where this round ends.** Early afternoon. The queue at Leta's polling place is still round the corner and nobody has left it. The board has Ryu's pages and Bourn's memorandum, and has not yet said what it will do. Ruth's pad is still on her table.
+
+## Round 18: five in the afternoon, election day
+The squad's standing on the board is still 94.
+
+### Ruth: 7, success at a cost
+
+> The pad is where I left it this morning. Five names down the side and not one hour beside them. I asked for pairs and got a day of people going where they were needed. They went well. I count them anyway. Five, all upright. Victor is carrying last night's rows and an hour behind that fourth door, and I haven't had a proper look at him since.
+>
+> I pick up the pen and write one line across all five names. Seven. The big polling place. Then I turn the pad so they can read it.
+>
+> "Leta wants us there from seven, bare-faced. One hour, all five, where I can see every one of you. At eight I go to Ahdia's alone, like I said, and I wake her. Victor, tell me straight: if it comes at you again in that queue, can you stand through it?"
+
+**DM ruling.** All five say seven. For the first time today the pad has an hour on it, and it is the same hour for everyone. The cost is on its way up the stairs. She has built her whole evening on going to Ahdia at eight, after, alone, and the telephone is about to tell her that eight is too late for that to be a visit. (invented)
+
+### Ahdia: 1, failure
+
+> **VISIBLE**
+>
+> I open the door on the chain and put the lunch container on the mat, untouched, lid on, because I slept through it and Ruth will count that. Hood up, shoulder on the frame. The television goes up loud, a game show, people clapping for a patio set. On the back of the receipt I write, "Slept all day. Still not watching, I promise. If the official one comes, I'm on leave and I answer the door myself. Nobody speaks for me. Move tight," and leave it face up. The lock turns.
+>
+> **SEALED**
+>
+> My five are on every channel with their faces bare, and I'm on a couch with my boots on. Two names, one room, and after eight somebody official stands at this door and I don't get another empty hour. I don't ask for the figure. I get my feet under me with both hands on the couch arm. "FAERIS. The last room. Both of them, together, then home before the polls close. If Ryu comes while I'm out, let him in and tell him to wait with the case." I say, "Go."
+
+**DM ruling.** The note and the untouched lunch are on the mat for anyone to read. Behind the door she says "Go," and her legs go first. She is on the carpet between the couch and the table with one hand still on the couch arm, and FAERIS will not open a door for someone who cannot stand at the far end of it. The last room stays full. Two names. She is lying there, awake, when the knocking starts. (invented)
+
+### Ben: 11, success at a cost
+
+> Inventory. Five in the afternoon. Three hours of voting, every count level. Leta wants five bare faces at the big polling place from seven. And in my breast pocket, the last copy of that film this squad holds.
+>
+> I don't sit. I take the original out and set it on Ruth's counter, then open the notebook beside it to a clean page. Date and hour at the top.
+>
+> I clear my throat. "I'm going at seven. Before that, here's what we know for certain. The last time I stood in a crowd with this film on me, I came home without it. Leta has seen it now. I kept my end. I won't carry our only copy into that queue. Ruth, it's your flat. Tell me where it stays tonight, and I write down the place and who knows it."
+>
+> I wait with the pen on the paper.
+
+**DM ruling.** Ruth says, "The tea tin over the fridge. Nobody has ever looked in it, including me." He writes down the place, the hour, and five names who know. It is in the tin for fifty minutes. Then the Director rings, and an order under Dr. Jericho's name is exactly what that film speaks to, and he lifts the tin down again and puts the last copy back in his breast pocket. (invented)
+
+### Tess: 11, success at a cost
+
+> Five o'clock. I come in with other people's handshakes still on my palm. I didn't count them, which is new.
+>
+> Three crews walked behind me to Leta's queue this morning. They filmed my face, and then they filmed everyone standing near it. I brought that to her door. It goes on the list.
+>
+> Ruth's pairs didn't hold. I was one of the reasons.
+>
+> I keep my jacket on and put my phone on Ruth's table, face up, Leta's message open.
+>
+> "Leta wants all five of us at the big polling place from seven. Bare faces, like last night. The last hour is when people give up on a queue." I wait a second. "Yeah, no, I know. Three crews followed me this morning, so they'll follow all of us. Ruth, you wanted pairs. Set them now, and I'll walk in whichever one you put me in."
+
+**DM ruling.** Ruth sets them without looking up: Tess with Ben, Victor with Leah, herself between. Tess says, "Fine," and means it. The pairs stand for just under an hour. (invented)
+
+### Victor: 19, success
+
+> Five o'clock, and the paper is still in my shirt pocket. I take it out, slow, the shoulder complaining, and lay it on Ruth's table, folded. Four names in my own hand. All four have had their knock now.
+>
+> "Here's the thing about that fourth door. She looked at me and said, 'You're the one who was shaking on the news.' Then she let me in." I let that sit. "The whole city saw my hands last night, and a woman opened her door to them. Both."
+>
+> I pick up my jacket.
+>
+> "Leta wants us from seven. I'll go, with this face. Tess, tell her I'd like the back of the queue, where people give up first. Ruth, you asked for pairs this morning. Who do you want beside me?"
+>
+> I stand by the door, and I wait.
+
+**DM ruling.** "Yes. I've done it twice now." He says it without looking at his hands. Tess reads Leta's reply off her phone: the back of the queue is his, and she is glad of it, because the back is where it has started to go. (invented)
+
+### Leah: 9, success at a cost
+
+> Five o'clock, and Tess has brought Leta's ask in with her coat still on. I'm not at my spot by the door. I'm on the arm of the sofa next to Victor.
+>
+> He sat through it in the rows last night, and this morning he said so in front of everyone. Then he knocked on a stranger's door, and I stood beside him while he did it.
+>
+> I hesitate. "Tess, tell Leta yes from me. Seven, bare-faced." My mouth is dry. "Victor, I wasn't wrong about the dial, and now I know where it went. The last hour is when people give up on a queue. If it reaches for you again in that line, I'd like to be the one standing next to you. Squeeze my hand once and I'll call it out for both of us."
+>
+> I hold my hand out to him, palm up.
+
+**DM ruling.** He takes her hand and holds it a moment. "Once, and you call it. But listen for the line, not for me. They're the ones who haven't sat through it yet." So she has her place beside him, and a larger job than the one she asked for. (invented)
+
+### Leta: 1, failure
+
+> I breathe in, four counts, and let it out. My feet have been under me since before seven. What I saw in the caretaker's room at one o'clock sits behind my teeth, and it stays there. These people came to vote, not to carry that for me in the dark.
+>
+> I walk the whole length to the back of the line, where the newest faces are, and I stop on the kerb side. I turn my back on the row of silent men and face the queue, so anyone looking at them has to look past me first.
+>
+> "Good evening. I'm Leta Owolowo. I've been here all day and I'm here until the doors close," I tell them, loud enough to carry. "They're only standing. So are we. Faces up. Breathe in fours with me. In."
+>
+> I raise one open hand and count it on my fingers.
+
+**DM ruling.** Her voice goes on the second count. She has been using it since before seven, and what comes out at the back of the line is a croak that does not carry past the first ten people. The newest faces were not in the rows last night and do not know what the open hand is for. They look past her at the silent men. Six of them step out of the queue and walk away, the first to leave it all day. (invented)
+
+### Korede: 2, failure
+
+> His phone is low, at his belt, the way I held mine against this vest. Did he learn that from me? Ten feet. He isn't hiding it.
+>
+> My right hand wants the pocket. I know what I'd get: his face, the row along the kerb, the time. I have his face already, with times. What would one more do, except give him a boy pointing a phone at a polling place?
+>
+> I keep both hands where the queue can see them. I thank the woman in front of me by her name and hold the door for her. Then I turn my whole body toward him, square, chin level, so his lens has all of me and the vest.
+>
+> "Good afternoon. I'm Korede. You have my picture already. I've been thanking everyone by name today. What's yours?"
+
+**DM ruling.** The man does not give a name. He keeps the phone where it is and says, pleasantly, not loudly, "Korede Owolowo. Seventeen," and then the number of the building and the floor. Then he goes back to saying nothing. Korede's right hand is in his pocket, round his own phone, before he knows he has moved it. He does not take it out. Not yet. (invented)
+
+### Bellatrix: 20, success
+
+> Thirty-five, and a cooking pot. I log the count. I log that I looked at the pot longer than at the flags.
+>
+> She took them, one room at a time, and it is spending her. I set that under the two words and leave the page open.
+>
+> People are coming to her door. I will not go nearer the glass. I log that I wrote that line before I had finished reading the one above it.
+>
+> The vote I can reach. Level in every count, three hours. So I leave his breath alone, and I lay my hand on the count itself, where it stands level, and I lean toward him.
+>
+> Down the string, where only he hears it: "Stay off every stage for three hours, Harding. When they bring you the number, name none of her people. Ring me first."
+
+**DM ruling.** Her hand closes on the count where it stands. It had begun, in the last hour, to lean away from him by a few hundred on the strength of one long queue, and it comes back level and stays level, as though it had never moved. And the Kain hears her. He stays off every stage. She has the vote and the man both, and she is still reading the line about the people coming to her daughter's door. (invented)
+
+### Kain: 3, failure
+
+> Holding. A woman doesn't tell you the leash is off today unless it was on yesterday. I put the word down where I put the page in my jacket, and I don't ring to ask what she meant by it. If today is mine, I spend it.
+>
+> Level at five means the last three hours are standing in a queue somewhere, and I know which one. I take my coat off the chair and look at my man with the two phones.
+>
+> "The car, now. The long line, the one that woman has been walking since morning. One man behind me, no podium, no rope. I start at the back end and shake every hand going forward until I meet her coming the other way. Cameras there before me. Tell them nothing."
+
+**DM ruling.** He has his coat on and one arm through the car door when the voice comes down the string, and the hand that was reaching for the door frame stops. He stands on the kerb a full minute. Then he takes the coat off again and goes back upstairs, and tells his man with the two phones that the cameras can go home. The day was his until five past five. (invented)
+
+### Eidolon: 3, failure
+
+> He breathed in fours and he stayed. I keep that. A refusal can be handed from one chest to the next, and she is handing it down a queue.
+>
+> So I leave the queue. The silent men along the kerb are doing my work without me, and whatever I turn up there, she will be standing in front of it, counting.
+>
+> I go across the city, to the building, to the room. I do not reach for the sleeping one. I have never had a hold on her, and I do not spend myself there. I come in the way cold comes under a door and I move among the ones who are watching her sleep. What they feel is already theirs. Nobody in this room has been taught to count.
+>
+> I find the one standing nearest her, and I turn it up.
+
+**DM ruling.** The room it wants is a boardroom, and the one standing nearest her is nobody, because nobody in that room has ever stood near her. They are afraid of a figure on a page, and they have already been as afraid of it as they are able to be. They signed the order an hour ago. It turns the dial and there is no further for it to go. It has spent the hour on people who had finished deciding. (invented)
+
+### Ryu: 11, success at a cost
+
+> I read the order once, then the team sheet a second time for my name. It isn't there.
+>
+> I was told to remain available. I fold the copy into my coat, pick up my case, and leave the office anyway. She doesn't answer her phone. We made that rule, and I don't test it now. This has to be said at her door.
+>
+> In her hallway I knock hard enough to carry and stand where the peephole can see me. I keep my voice at the level I use for readouts, only louder, for the door.
+>
+> "Ahdia. It's Ryu. The board has ordered you brought in tonight. A science office team comes to this door at nine, Jericho supervising. I'm relieved the moment you're in the building. Put the screen away and open the door. I have the order with me."
+
+**DM ruling.** She hears every word. He hears the television go down, and something dragged, and something slid under a couch. Then her voice, from low down and close to the door: "Heard. Nine. Go home, Ryu." The chain does not come off. He has told her, and that is what he came for. The cost is that he has no key, she will not let him in to take a reading, and he has said "the screen" and "Jericho" aloud in a hallway with four other doors on it. (invented)
+
+### Bourn: 19, success
+
+> I take a blank memorandum sheet and write the time at the top, 6:04, and my name. Under it I enter the board's order as it reached me: Ms. Bacchus, tonight, a team at nine, Dr. Jericho supervising, the Director overruled on the hour and on the physician.
+>
+> I cannot stop it. I can see to who knocks first. She is on leave by my order, and the man named to supervise her has two gaps in my record to account for and a refusal in his own hand.
+>
+> I lift the private line and dial Carter myself.
+>
+> "Ms. Carter. The board has ordered Ms. Bacchus brought in tonight for examination. A science office team reaches her residence at nine, under Dr. Jericho. I could not stop it. I will be in the room. Be at her door before they are, and come in with her."
+
+**DM ruling.** Carter answers on the second ring, and hears all of it once, in order, with nothing left out: tonight, nine, the science office, Jericho supervising, the Director overruled and in the room. Bourn has made sure that the first person to that door can be somebody the young woman knows. She puts the receiver down and enters the call on the sheet, with the time. (invented)
+
+**Where this round ends.** A few minutes before seven. The count is level. Six people have left Leta's queue and she has no voice to call them back with. Ruth has put the telephone down. The polling place and the penthouse are forty minutes apart. Behind her door Ahdia is on the floor, awake, with two names left. Stretch 9 ends where instance 10 begins.

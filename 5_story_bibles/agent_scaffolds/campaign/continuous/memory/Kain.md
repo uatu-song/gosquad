@@ -155,3 +155,27 @@ The voice has had nothing to say since noon. Fine. I did what it told me once to
 I take the phone from my man, look at the frame about as long as I'd look at a menu, and hand it back. He's watching me again. I let him watch.
 
 "Write. 'I arrived late to the Civic Center. That picture is a man getting out of his car. Here's the question nobody's asking: who was standing on that stage, and who put him there?' My name only, out in ten minutes. Then find me a camera tonight."
+
+## Round 16 (you rolled 11: success at a cost)
+
+I turn from the window and leave the hall script on the sill where they put it. A hall is a room where a man four points up waits to be three. I don't wait. The private phone stays in my jacket. She said ring, and I have one night, and I'm not spending it asking leave.
+
+Those people sit down in rows in her street every evening. Nobody sits in rows unless they expect someone to stand up in front of them.
+
+I look at my man with the two phones.
+
+"Cancel the hall. Tonight I walk into that street, one man behind me, no podium, no rope. Get the cameras there ahead of me and tell them nothing. I'm going to stand in front of those rows and ask them who they're waiting for."
+
+## Earlier (scene 9)
+
+I raise one hand, flat, for the two thousand behind me to hold. Let the cameras have that. Then I walk the thirty yards alone, jacket open, palms showing, smiling like a neighbor, straight to the front row, and I hold my hand down to Leta Owolowo. "Ma'am. Harding Kain. I've got a few questions, and I'd rather ask you than them." One frame of film cost me seven points. I want the next frame to be mine: one man, open hand, and five of theirs standing over him. Nobody advised this. That is why.
+
+## Round 17 (you rolled 9: success at a cost)
+
+I don't watch it a twelfth time. I turn the screen face down on the desk and hold both hands out over it, flat, until I've counted ten. They stay where I put them.
+
+The private phone stays in my jacket. Three seconds is a small thing to go begging over, and I won't do my asking on the one day she'd enjoy hearing it.
+
+A man who answers a question about his hands has agreed there's a question. So nobody answers it. I look at my man with the two phones.
+
+"I vote at ten, at my own precinct, in the line like anybody else. No statement, no rope. Cameras at the table. I sign that book slowly, in my own hand, and then I shake every hand in that line."
