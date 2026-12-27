@@ -419,3 +419,97 @@ The squad's standing on the board is 75. Kain has gone down on live television a
 
 ### Where instance 4 ends
 The squad's standing on the board is 25. Tess has told Leta and Korede who she is. Leah has named herself and is in a CADENS report. Victor's name is the one the accounts now have. Ahdia is on the log inside CADENS. Ben's plate is with Kain's security. Kain is out of the clinic with a free hand over "the boy and the woman."
+
+## Instance 5: Kain names a man (11. exf6, squad 25 to 59, the other side's move)
+
+**Built from.** Instance 4's end state. The regime army giving way to a protest, as an early small news seed: ruling (T-0599). The parkour academy as Victor's place: draft 2 ch 1 and ch 12 locations (STRUCTURE_MAP). Kain's handler and the free hand she gave him: instance 4. Invented for the call: Kain's statement, the safety rally, the address being posted, Bourn's summons.
+
+**The call.** Kain, live, names Victor Hernandez as the organizer of an attack that never happened, and the accounts post the address of the academy where Victor teaches children.
+
+**The board.** White captures the wrong way. Kain took the name the squad left out for him, with his own face and voice, on the record. A named man can be answered where anonymous accounts cannot, and four people answer him by nightfall.
+
+| Player | Roll | Result |
+|---|---|---|
+| Ruth | 12 | success at a cost |
+| Ahdia (sealed turn) | 11 | success at a cost |
+| Ben | 14 | success at a cost |
+| Tess | 12 | success at a cost |
+| Victor | 15 | success |
+| Leah | 13 | success at a cost |
+| Leta | 8 | success at a cost |
+| Korede | 9 | success at a cost |
+| Bellatrix (sealed) | 2 | failure |
+| Kain (sealed) | 7 | success at a cost |
+| Eidolon (sealed) | 18 | success |
+| Ryu | 12 | success at a cost |
+| Bourn | 3 | failure |
+
+### Victor: 15
+> I cancel the four o'clock. One message to every parent on the class list: no class today, keep the little ones home, I will explain to each of you myself. Then I answer the corner: nobody stands at my door. If you want to help me, walk a child home. Here's the thing about a crowd that comes to see organized radicals. It needs to find some. I offered my name so hers would stay unsaid, and I won't let children be what it cost. I pick up my keys and go stand there alone.
+
+### Eidolon: 18 (sealed)
+> Three days I have reached for the steady man and found nothing to hold. Now there is something. He is afraid for the children. I did not put it there. It is his.
+>
+> I leave the frightened parents and the believers alone for now. They will come at four without me. I go to Victor Hernandez and I turn up the one fear he has: every small face in that building, every door, every hour until four. I want to learn what the man who stood in front of my crowds does when the volume is his own.
+
+**DM ruling for both.** Both rolls succeed, and both things are true. No child comes near the building and every parent hears it from him. And he stands at that door with the fear turned all the way up, seeing every small face. Eidolon gets its answer: with the volume his own, he stands there anyway. It has a hold on him now that it did not have before. (invented)
+
+### Korede: 9
+> I open Leta's laptop and pull up the uncut recording. Twenty feet. Nobody touches him. Why would he say Victor's name unless he needed one? I post the whole thing, start to finish, no trimming, under my own name: "I'm the boy. I was there. Watch who confronts him. Nobody does." Then I put the academy's address in the caption and ask people to go stand outside it. That man put his bad shoulder between me and a crowd. Kids are in that building. I'm not standing beside Kain tomorrow. I'm standing here.
+
+**DM ruling.** People watch it, and what they see is a man going down with nobody near him. The cost: he asked people to go to the academy, and they do. The crowd Victor and Leta each tried to prevent arrives at four because of him. (invented)
+
+### Leta: 8
+> I breathe once, all the way down, and I don't send the call for two hundred. Kain posted that address so a crowd would show up and be the "radical elements" on his footage. Fear is the weapon. I won't load it for him. I phone four marshals I trust and ask them to come with me to the academy by three, plain clothes, no signs, to stand at the door and walk children to their parents' cars. Korede stays home. He argues. I tell him the man with the shoulder already stood in front of him once.
+
+**DM ruling.** She and her four are there by three. There are no children to walk, so they spend the afternoon keeping her brother's crowd quiet, off the road and off Kain's footage, and they manage it. The cost: Korede did the one thing she told him not to. (invented)
+
+### Leah: 13
+> My face is up there beside his and my whole body wants to leave the room. I don't. I prop my phone against the fruit bowl, turn the camera on myself, and press record. "My name is Leah Turner. I'm the woman next to Harding Kain. Victor Hernandez organized nothing. I was close enough to hear Mr. Kain breathe, and I'll say what I saw to anyone who asks." Victor spent his name to keep mine hidden. I won't let Kain cash it in outside a children's class at four. I ask Ruth where to send it.
+
+**DM ruling.** It goes out and it is believed, because she looks exactly as frightened as she is. The cost: her full name is public by her own mouth, and the fear does not come back down afterward. (invented)
+
+### Ben: 14
+> I clear my throat and write down Kain's sentence word for word, with the time and the channel. Here's what we know for certain: a named man made a claim on the record, and I can show it's false. Anonymous accounts can't be answered. He can. I copy my clinic log, sign a statement under my own name, and call the station carrying him to put both in front of their news desk before four. His security already has my plate. I'd rather my name stand next to Victor's than leave him alone on that screen.
+
+**DM ruling.** The news desk takes both and runs them before four: a signed log showing no equipment and no specialist, and a man who walked out breathing. The cost: Kain does not need the plate any more. He has the name from the broadcast. (invented)
+
+### Tess: 12
+> I don't answer Leta yet. Thumb over her text, then off it. I open the half of the account file I kept back and start screen-recording: Kain's live feed on the left, the accounts on the right, clocks visible on both. I log the academy post against the second his mouth makes Victor's name. Same seconds. Same as the minute after the shot. This is the first time the network and the man have moved together where a camera can see it, and knowing was never the problem. Proof is. Then I'll tell Leta yes.
+
+**DM ruling.** She has it: the network and the candidate moving in the same seconds, clocks on screen. It is the first proof that ties him to the accounts. The cost: the proof rests on the half of the file she kept from Jericho, so using it tells him she held some back. Leta's text sits unanswered for another afternoon. (invented)
+
+### Kain: 7 (sealed)
+> I point at the reporter, big easy smile. "Hold that thought, friend, one second." Then I half turn from the microphone, fold the note once, and press it into my security man's palm. Low, under the crowd noise: "Run that plate. I want his name on my desk before tomorrow's rally." A man who sits outside a back door writing things down is keeping a ledger on me, and nobody keeps a ledger on Harding Kain. I named one organizer today. I intend to have the next name ready. I turn back to the cameras.
+
+**DM ruling.** He gets the name, and sooner than he asked. The cost: the microphone was still live. "Run that plate" is on the broadcast, under his own statement about forgiveness. (invented)
+
+### Bellatrix: 2 (sealed)
+> I gave him breath without listening. I correct the error. I reach down the line that feeds the Kain avatar and I thin it, now, mid-sentence, on live television: enough that his lungs remember whose they are and the next name catches in his throat. I mean him to stop talking before he says another word. Hernandez belongs to my daughter's cohort. The subject degrades when they are harmed. And there are children at that address. I note that the children weigh more than the data. I should not be weighing them.
+
+**DM ruling.** Late again. He has already said everything he came to say, and the thinning reaches him after he has turned from the cameras. It stops nothing. What it does do is register: CADENS's instruments spike at his campaign office at that minute. Three times in three days she has reached for him at the wrong moment. (invented)
+
+### Ruth: 12
+> My hands are already packing the med bag, which is how I know I'm scared. I type back to Bourn before I can soften it: "Coming in now, alone. Ms. Bacchus is my patient, and I don't move a patient until I know what the visit is for. Tell me what you need from her." I hit send. If CADENS puts Ahdia in a room with instruments, the dormant story dies, and everything we've built on it goes too. Leaving now also means I might be back before four. When did I last eat? Later.
+
+**DM ruling.** Bourn receives her alone and Ahdia stays out of the building. The cost: she is across town in a conference room at four, and Ahdia had said she would go. (invented)
+
+### Ahdia: visible, and sealed 11
+> VISIBLE: I turn the television down, not off. "Ruth, I'll go. Bourn asked for me by name, so she gets me. But I keep the academy feed open the whole time. Victor, there are kids in that building at four. You say the word and I'm standing next to you, mid-sentence with Bourn or not."
+>
+> SEALED: Before we leave, I text Ryu and nobody else: who inside CADENS holds system-level authority over the log, names only, before I sit across from Bourn. Somebody told it to stop recording before the shot. I put myself on that record on purpose. I need to know whether the person asking for me is the person who gave that order.
+
+**DM ruling.** Ryu answers with two names: the Director and the chief science officer. The cost: her text arrives on his phone while he is standing in the Director's office. (invented)
+
+### Ryu: 12
+> I walk to Director Bourn's office now, before Ahdia arrives, and ask to add a signed statement to the record beneath hers: the query on the forty seconds was mine alone, under my login, on my judgment. The 8:59 entry is a FAERIS translocation, which is FAERIS's function and not Ms. Bacchus's, so her file stands as written. Then I ask the Director, in writing, who holds system-level authority to order a gap. Ahdia stepped into that log to cover me. I will not let her carry my hours into that room.
+
+**DM ruling.** His statement goes in, and it holds the dormant story together: a teleport is the machine's doing, not hers (ruling). The cost: he has confessed on the record, and his written question now sits in the sealed file where the only two people who could answer it will both read it. (invented)
+
+### Bourn: 3
+> I pull Ms. Bacchus's file and the access record onto my desk and write a memorandum for the sealed record, timed and signed: the 8:59 entry, Dr. Matsuda's dormant finding, his unauthorized query, Dr. Jericho's written answer, Carter's report on Kain. Then I issue a hold in my own name. No re-examination of this asset by any office proceeds until I have interviewed her myself. She is under my authority. If the science office wants her file, the request comes through me, on paper, where I can read it.
+
+**DM ruling.** The hold is too late. The science office had already pulled the Bacchus file through its routine access before her order was signed. And the asset she meant to interview does not arrive. Carter comes alone. (invented)
+
+### Where instance 5 ends
+The squad's standing on the board is 59. Kain's claim has been answered on the record by a signed log, a named witness, an uncut recording, and a clock-to-clock proof that ties him to the accounts, and his own microphone caught him ordering a plate run. The costs are all names: Leah Turner, Ben Bukowski and Victor Hernandez are public, Korede has put a crowd outside the academy, and Jericho's office has Ahdia's file. Eidolon has a hold on Victor.
