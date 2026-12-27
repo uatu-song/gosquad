@@ -67,3 +67,29 @@ I keep my voice under the crowd, for her and for the comms.
 "Here's the thing about a camera. It only knows who was standing nearest." I let that sit. "You asked a man if he was all right, and he went down. Both of those happened. What did you see, Leah? Before anybody else tells you what it was."
 
 I wait.
+
+## Round 6 (you rolled 17: success)
+
+I pour two coffees and carry them across, slow, the shoulder stiff from a night in a chair. I set one down by Leah and lower myself beside her. Close enough that she can lean if she wants to. I don't make her.
+
+Then I say it to the room, not loud.
+
+"Here's the thing about last night. I stood on the wrong side of her. There's a clear picture of the two of us now, and that one is mine." I let that sit. "They're asking for names for two faces. A seventeen-year-old's and Leah's. And a man is in a clinic while his people say he's at work. Ruth writes to Bourn today. Tess goes to Leta. So before anybody goes out a door, I'm asking plain. What are we going to do about Kain?"
+
+I pick up my cup and wait.
+
+## Earlier (scene 4)
+
+I set my phone on the table between us, where Leah can read it, and I answer all of them at once. One message: "Two faces are going around. You know both. If anyone asks you for a name, you give them mine and nothing else. Stay close to each other today. I'll come to you." Last night I called these people by name and they held a line. This morning, names are what's being hunted. I can't protect everyone, and I can keep hers out of their mouths. I press send.
+
+## Round 7 (you rolled 2: failure)
+
+My name is under that picture now. I asked for that. I read it once on my phone, then I turn the phone face down on the table, and I reach over, slow, and turn Leah's face down beside it.
+
+I lower myself onto the couch next to her, the shoulder complaining, good side toward her. Close enough that she can lean if she wants to. I don't make her.
+
+I keep it low, for her.
+
+"Here's the thing about a name. They have mine, and they're still looking for yours. I'm glad I gave it and I'm afraid of what it brings to this door. Both." I let that sit. "Nobody needs anything from us until Bourn writes back. So I'm asking you, not the team. What do you need this afternoon, Leah?"
+
+I wait.

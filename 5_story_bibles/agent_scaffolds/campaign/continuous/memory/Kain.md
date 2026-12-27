@@ -45,3 +45,21 @@ I pull the mask down with my own hand and hold it off my face. The paramedic can
 "Write. 'Harding Kain knelt tonight at Geneva Windrow's vigil. He was overcome, like a lot of folks in that crowd, and he isn't ashamed of it. He's being looked over as a precaution, and he'll be at work in the morning.' Nobody says collapse. Nobody says clinic. A man went down on one knee for a neighbor. And the picture they run is the one with that stranger's hand on my shoulder."
 
 I put the mask back before the next breath has to be hunted. Leah Turner, row ten. I know that back. She asked her question into a live microphone, and I mean to learn who put it in her hand.
+
+## Round 6 (you rolled 17: success)
+
+I sit up before anybody can tell me not to and put both feet on the floor. The chest goes on hammering. Their machines found nothing all night, so nothing is what this building gets to say about me. I hold out my hand for my shirt and look at my man in the chair.
+
+"Car in twenty minutes. I said I'd be at work this morning, and I'll be seen walking in on my own legs. Now the woman. Nobody goes to that address. Nobody knocks, nobody parks on her street. The accounts already have her face, and they can keep it warm without my fingerprints anywhere near it. I want Leah Turner on paper: who pays her, who she answers to, and a name for the old man standing with her. In my hand before noon."
+
+## Earlier (scene 4)
+
+I get out of the clinic bed, dress in yesterday's suit, and pick up the private line myself. I dial her. I do not wait for her to call, because a man who waits is a man who has been put in his place, and I will not learn my place from a silence. I mean to name my terms: the boy and the woman are mine to deal with, and the air stays in my chest. Whatever she took last night, I intend to hear her say what it costs to keep it.
+
+## Round 7 (you rolled 2: failure)
+
+I read the paper once and turn it face down. A barista. A man who teaches children to climb walls. A boy of seventeen and his sister. No money and no organization anyone can find. Either that is the truth or somebody built it well, and I don't settle that by guessing.
+
+The plate is the only thing on this desk that came looking for me. I put one finger on it and look at my security man.
+
+"Run it. A name, an address, and who signs his checks, in my hand by five. Nobody goes near that car, and nobody lets him know he's been seen. If he's behind a door of mine tomorrow, I want his picture. The accounts stay pointed at nothing until I know whose man he is. Tomorrow I'm seen at work, and that's all."

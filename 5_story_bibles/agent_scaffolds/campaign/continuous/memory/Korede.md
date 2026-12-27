@@ -69,3 +69,25 @@ Leta hasn't said a word to Tess since eight. Ten feet away Tess is standing with
 I put the box of pens in Leta's hands so mine are empty.
 
 "She read out who's been on me all day. Handle by handle. You have my file and she has their names. Why aren't you talking to her?"
+
+## Round 6 (you rolled 9: success at a cost)
+
+My neck hurts from the couch arm. The pieces of my phone are on the kitchen table where I left them, and Leta is standing over them with hers in her hand, not reading it. How long has she been standing like that?
+
+I get up and take her old laptop off the shelf. I don't open it. I carry it into the kitchen and set it down on the table next to the pieces, in front of her, lid shut.
+
+"They have two faces now. Mine and the candle woman's. Leah Turner. She put her hand on his shoulder and that's all she did." I keep my fingers flat on the lid. "I can't see if my recording is still up. Can I look on this? I'll look at that and at what they're saying about her. I won't post anything. You can watch me do it."
+
+## Earlier (scene 4)
+
+I get up off the couch and pick my broken phone off the counter, turn it over, press the button anyway. Nothing. So I ask Leta for her laptop and sit back down with it on my knees. My recording of the broadcast is still up. I want a copy saved somewhere that isn't the internet before those accounts get it pulled. They're asking for my name. Fine. But they don't get to say what happened last night. And I'm listening to Tess. Why does someone with a desk job have a file like that?
+
+## Round 7 (you rolled 8: success at a cost)
+
+I drag the bar back to where the men come through the crowd. Their faces first, then the one holding my picture. I filmed it in that order on purpose. I write the time on the back of my hand. Then I go looking for Mr. Hernandez in the frames around it, and I write those times down too.
+
+The accounts say he organized it. Why does the man who moved a chair for me get the name, and the ones who walked in get nothing?
+
+I don't post it. Last time I posted first and told Leta after. I pick the laptop up, still open, carry it down the hall and set it on the kitchen table between them.
+
+"Tess. You read out their handles. I have their faces, with times. Can you match them before I put this anywhere?"

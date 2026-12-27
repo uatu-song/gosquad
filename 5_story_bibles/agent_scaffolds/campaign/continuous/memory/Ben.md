@@ -69,3 +69,25 @@ I clear my throat and open the notebook to the clean page.
 "Leah. Before anyone else asks you, tell me. The exact words you said into that microphone, then what you saw him do, in order, with your best count of the seconds between. Only what you saw. I write it down now, you read it back, and you sign it."
 
 I put the time at the top and wait with the pen on the paper.
+
+## Round 6 (you rolled 1: failure)
+
+Inventory. Six in the morning. Leah's face on the accounts with the word "confronted" under it. Her signed statement in my notebook, timed last night, hours before that story existed. Ruth's report due today. Bourn and Jericho at nine.
+
+I stay standing at the counter, coffee untouched, and start copying the statement onto a clean page, word for word, time at the top. The original stays in this room.
+
+I clear my throat. "Ruth. My last report I left on Jericho's desk, and I can't tell you who has read it since. This one I'd do differently. When yours is written, I carry it and this copy to Bourn before nine and put both in her hand. She asked for writing, to her alone. Do you want Leah's account in front of her before she sits down with him?"
+
+## Earlier (scene 4)
+
+I clear my throat and tell the room I'm taking the clinic. Then I go, ribs strapped, notebook in my jacket, and park across from the back entrance. I log everything that uses that door: times, plates, uniforms, who carries what in and what comes out. No badge, no lies, nobody touched. Here's what we know for certain: a man who can't breathe gets equipment and specialists, and exhaustion doesn't. Ruth's report is due to Bourn today. I want it to rest on something I watched happen, written down by hand.
+
+## Round 7 (you rolled 14: success at a cost)
+
+Inventory. Three in the afternoon. No equipment through that door, no specialist. Kain out before ten in yesterday's suit, breathing easily. My plate in a security man's notebook.
+
+I don't drive to the penthouse. I pull over well short of it, engine off, and open the notebook against the wheel, left side slow. I start a fair copy of the clinic log, every time and every plate, in order, only what I saw.
+
+I clear my throat and key comms.
+
+"Ruth, Ben. Here's what we know for certain. His people took my plate this morning, and a plate comes back to a name. Assume mine is the second one the accounts get. I'm not bringing this car to your door. The log goes to Bourn in writing, in her hand, same as yours. Tell me if you want it worded to sit beside your report."

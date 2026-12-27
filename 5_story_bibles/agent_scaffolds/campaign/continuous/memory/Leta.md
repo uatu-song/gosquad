@@ -59,3 +59,27 @@ I put the last candles in the box and close the lid. Breathe in. Let it out.
 I walk the ten feet. I don't wait for a gap in their talk. I stop in front of Tess, close enough that she has to look at me, and I keep my voice level.
 
 "A day, Tess. I texted. Nothing. Then you stand up with the accounts hunting my brother, handle by handle, already in your phone." I look at the four around her, one at a time, then back at her. "I'm glad you had it. Now I need to know where you were, and who these people are to you. Tell me here, in front of him."
+
+## Round 6 (you rolled 13: success at a cost)
+
+I sit at the kitchen table with the pieces of his phone and breathe in, let it out. If this was kept from me, what else. That thought has had all night. The spike is biology. What I do with it is mine, and Tess gets to answer it herself when she comes.
+
+I open the group chat and scroll past all forty without replying to any single one. Then I type to everyone, the two who walked out included:
+
+"Good morning. I'm here and I'm not hiding. Those accounts are asking for names for two faces. One is my brother. The other is a woman who held a candle. Nobody gives them a name. Not hers, not his. If you're angry with me, say it in this chat, to me. I'll answer every one."
+
+I press send and look over at the couch to watch him breathe.
+
+## Earlier (scene 4)
+
+I breathe once, slow, before I move. Then I sit down on the arm of the couch beside Korede and tell him plainly: the accounts are asking for his name and a woman's, and that woman is probably me. I won't let him find it out from a screen, alone. Fear is the weapon; I'm not letting them load it in my own living room. I ask him to stay inside with me today, and I text Tess three words: "Come home. Explain."
+
+## Round 7 (you rolled 5: failure)
+
+I breathe in, let it out, and carry my phone into the kitchen so Tess can see the screen while I type. I leave the door wide, so Korede can hear every word through his.
+
+To the chat: "You asked if I know who the candle woman is. I don't. I won't guess, and I'm asking you not to. They have a name for the old man now. Nobody repeats it, nobody confirms it. Report every post that carries it. I'm here all day. Ask me anything."
+
+I press send and set the phone on the counter between us.
+
+"I'm not asking you who anyone is," I tell Tess. "That was yours to give, and you gave it. A man got named today. Tell me what he needs from people like us, and I'll put forty of them on it."

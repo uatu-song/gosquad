@@ -63,3 +63,27 @@ Ben is guarding his side. Victor's voice is worn down. Tess won't look at Leta. 
 I walk over and put myself between her and the nearest three, my back to them, the med bag on my shoulder so it reads as what it is. I take her wrist and count.
 
 "Look at me, not at them. You were the closest person to him when he went down, and I wasn't here. Before Bourn gets one word in writing, tell me what you saw. His color, his hands, how he was breathing. How are you really doing?"
+
+## Round 6 (you rolled 2: failure)
+
+Coffee's on and nobody has poured any. I pour six, because my hands want a job, and carry Leah's to her first. Her face is on those accounts this morning, with her hand on his shoulder, and they are asking for a name.
+
+Then I sit at the counter with the report open. Grey at the mouth before he moved. One hand opening and closing. Breath in sips. It's a clean clinical picture, and I only have it because she was standing next to him and I wasn't.
+
+I sigh and turn the screen so she can read it.
+
+"Leah. Bourn gets this today, and I still don't know who else reads what she writes down. I can put the observations in without saying whose eyes they were. Or I name you as my witness. Which one can you live with?"
+
+## Earlier (scene 4)
+
+I set a blank page and my pen on the counter and sit down across from Leah. "You were closer to him than anyone. Before I write Bourn one word, walk me through it like I'm taking a history. What did his breathing do first? Lips, hands, color?" I take it down in her words, not mine. Twice I've called it one way and she went the other, and the second time she was right. I can't name what I watched on that screen. This report goes out with her eyes in it, and she decides whether her name does.
+
+## Round 7 (you rolled 8: success at a cost)
+
+Nothing on the schedule, so I look at who is in front of me. Leah has her phone face down on the cushion with her hand flat on top of it, like it might turn over by itself. Every time her picture crosses a screen her shoulders come up and she stops breathing for a second. I've counted four.
+
+Bourn can take her time. This one is in the room with me.
+
+I sit down next to her, close enough that she can lean or not, and hold my hand out, palm up, for the phone.
+
+"Ahdia's watching the feeds so you don't have to. Give me that for an hour. When did you last eat? And tell me straight, because I've watched you flinch all afternoon. Is this the usual, or is it worse than it's ever been?"

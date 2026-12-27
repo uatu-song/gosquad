@@ -59,3 +59,27 @@ The string is slack and I leave the breath alone. He has it; the mask is doing t
 So I go down the string into the ambulance and I do not touch his lungs. I close my attention around the fear itself, the way I would hold a specimen, and I feel along it for the place where it was turned, to learn what is doing the turning.
 
 Down the string, where only he hears it: "Lie still, Harding. Tell them nothing about your chest."
+
+## Round 6 (you rolled 19: success)
+
+I open my attention and let the fear go. It was mine to study and I kept it burning in him all night to do it. I log that. I log that the log does not sit level.
+
+Two things I did not author. The second one was near this bed when I looked, and it came for this body, this fear. So this body stays where it is, frightened and awake, where a hand that works in fear can find it again. I will be watching the air around him when it does.
+
+The morning needs a Harding who can stand. I go to the tank to bring out another.
+
+Down the string, where only the one in the bed hears it: "You are not going to work, Harding. Lie there. Count your heartbeat for me."
+
+## Earlier (scene 4)
+
+I leave Kain to his clinic and his machinery's lie about radicals. He will keep. I turn my attention to the Caledonia Civic Center, to the place on that stage where Geneva fell, and I begin there: I trace the line of the shot backward from the body I wore, seat by seat, toward wherever it started. Two nights I watched mourners' faces instead. That was an error of attention, and it has cost me twice. Someone fired into my work without my leave. I intend to learn whose hand it was.
+
+## Round 7 (you rolled 17: success)
+
+I gave a grant without looking at it. I log that. A boy and a woman, and I do not know which boy or which woman, or what a free hand means in Harding's mouth.
+
+The room with no trail will keep. The hand that turns fear did not come back to the bed, and I cannot make it come.
+
+What I can reach is the string. I take it up where I let it fall this morning. I do not shorten his air; that was given. I close my hand on the other thing, the grant, and hold it shut until I have seen what is in it.
+
+Down the string, where only he hears it: "Before you lift that hand, Harding. Name them to me. The boy and the woman. Who are they, and what have you already set moving?"

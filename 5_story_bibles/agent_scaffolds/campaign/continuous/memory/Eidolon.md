@@ -73,3 +73,27 @@ The hand in his chest was not mine. I note it. I do not follow it.
 The steady man is here. Three times now. I do not reach for him. I look at where he is standing and I stay off that ground.
 
 I go to the table. The sister is packing, and under her hands there is a new thing, minutes old: if this was kept from me, what else. She made it herself. I come in close beside the folded cloth and I turn it up.
+
+## Round 6 (you rolled 6: failure)
+
+Something felt along what I made and looked for me. I have not been looked for before. I note it.
+
+I do not go to the clinic. The man in the bed is listening to his heart, and the other hand is closed around that fear. I let the hand keep it. A thread that is held can be followed back.
+
+The high apartment I leave. One in that room was closed to me, and I do not spend myself twice.
+
+I go to the kitchen. The sister is awake and the fear is still warm: if this was kept from me, what else. It is hers. She made it. I come in close, where she sits, and I turn it up again, slowly, so that it reaches past the one woman to everyone who has ever told her a thing was fine.
+
+## Earlier (scene 4)
+
+Three times I reach into a crowd and the steady man is standing in front of it. So I leave the crowds. This morning I go to the woman who has spent her life unseen and is now in every frame. I do not need to give her anything. The fear of being looked at is already in her chest, old and practiced. I find it and turn it up, as far as it will go, each time her own face comes on a screen. I am made to amplify. I need one fear that he is not standing in front of.
+
+## Round 7 (you rolled 18: success)
+
+The woman holds. I leave her as she is. She does not need me in the room to keep it.
+
+The steady man sat beside her while it took, and he did not stop it. I note that.
+
+Four times I stayed off his ground. Today the ground has moved. His name is going around the city under a photograph, and strangers are learning where the children are. I do not bring him anything. I go under the steadiness, past the part that sets out chairs, and I listen for what is already there: a door at a school, a small coat, a face he does not know waiting by the gate.
+
+If it is his, it has an edge. I find the edge and I turn it up, slowly, the next time his phone lights.

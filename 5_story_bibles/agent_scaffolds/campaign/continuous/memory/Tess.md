@@ -71,3 +71,35 @@ I thumb the comm off. Not down. Off.
 Then I walk the ten feet, on foot, and stop on the far side of the table where she can see my hands. I pick up the box of candles so she doesn't have to carry it.
 
 "That file is mine. I built it. I've been building things like it for a long time, and I didn't tell you." I wait. "Ask me. Whatever you ask tonight, I'll answer."
+
+## Round 6 (you rolled 8: success at a cost)
+
+Six in the morning and the accounts want names. Two faces. One of them sleeps down the hall from Leta.
+
+I close the laptop. It will keep.
+
+Last night she asked me where I'd been and who these people are, and I looked at the phones instead of at her. She took that home with her.
+
+I put my cup in the sink and get my jacket. The comm stays on the counter, next to Ahdia's keys.
+
+"Ruth. I'm going to Leta's. On foot, no finger, no mask." I wait a second. "She asked who you all are to me. I'm not going to lie to her again, so tell me now what I'm allowed to say. Because I'm going to say something."
+
+I stand at the door with my hand on it.
+
+## Earlier (scene 4)
+
+I stand up from the penthouse table before anyone hands me a task. "Yeah, no, I know. Leah's face first. Give me an hour." Then I go home, sit down across from Leta with Korede in the room, put my phone with the file open on the table between us, and tell her the part that's mine to tell: I built that file because I'm Gloom Girl. No one else's name. I promised her morning. If I lie to her now, with them hunting her brother, I become my father keeping his own paperwork clean.
+
+## Round 7 (you rolled 19: success)
+
+Nothing scheduled. I don't trust an empty afternoon. Somebody is always using it.
+
+"Victor Hernandez" sits under the picture now, in the same flat type as everything else they post. He handed them that himself. One name down, and they want two more.
+
+I open the half of the file I kept, on my own phone, and start laying the accounts that carried his name against it. Handle by handle. Timestamp by timestamp. I want to know who had it first, and how many seconds the rest took to follow.
+
+Then I text him. Not the comm. Him.
+
+"Your name went up. I'm running who posted it first against my file. Yeah, no, I know you meant it to. Did anyone on your corner get asked by a person, or only by a screen?"
+
+I send it and keep scrolling.

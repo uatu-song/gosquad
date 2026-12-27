@@ -73,3 +73,31 @@ I don't run anything else. I sign out again, and this time I hold the tablet up 
 I keep my voice at the level I use for readouts.
 
 "Ahdia. I'm closing it, and it stays closed tonight. When they ask, I ran that query on my own decision. You were on a drip and you didn't see the screen. I need to hear that you'll tell them the same."
+
+## Round 6 (you rolled 10: success at a cost)
+
+I kneel by the couch and set my case on the floor. Her arm first. I check the site, the skin around it, the vein, before I open anything. The team is talking about Kain over her head with coffee in their hands, and none of them is watching mine.
+
+She told them I yelled. So this room already has a version of last night with me in it, and it's hers, not the one I asked her for.
+
+I swab the site, seat the line, set the drip rate, and keep my thumb on her wrist a few seconds longer than the count needs.
+
+I speak under the talk, at the level I use for readouts.
+
+"Ahdia. I'm at CADENS at eight. If they ask about the query, I say it was mine. You haven't told me what you'll say. I need that before I leave this room."
+
+## Earlier (scene 4)
+
+I open my own access history and read it the way Dr. Jericho would have read it this morning: every query I ran last night from my login, with its timestamp and the node it touched. I write each one on a paper pad, nothing typed. Before ten I need to know exactly what he saw, the one search or more than that, because I will not walk into his office and explain something he never noticed. If he is asking about my hours, I answer for my hours. Ahdia's name stays out of my mouth.
+
+## Round 7 (you rolled 17: success)
+
+I read her afternoon readings twice. Worse than yesterday's, and yesterday she was on a couch with a line in her arm. Today at 8:59 she was inside this building, and I learned it from my own record, not from her.
+
+I don't enter the readings in her file. Whatever I type there, I type as the man who answered for one query this morning, and I don't yet know what I'd be covering.
+
+Six is three hours away. I don't wait for it. I close the office door, check that it has latched, and call her, voice at the level I use for readouts.
+
+"Ahdia. It's Ryu. Your numbers came through ten minutes ago. Tell me what you did at 8:59, and what it cost you. Before I write anything down."
+
+I keep the line open.

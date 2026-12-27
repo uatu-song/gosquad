@@ -63,3 +63,27 @@ One node. One night. Somebody under Dr. Matsuda's login asked what that node was
 I put my finger on the 8:06 line and go down my record for the gap, looking for which node failed to write it.
 
 To the duty officer, without looking up: "Stay. You will witness what I find, and sign under me with the time."
+
+## Round 6 (you rolled 12: success at a cost)
+
+I take a blank memorandum sheet and write the time at the top, 6:04, and my name.
+
+Dr. Matsuda badges in at eight. Dr. Jericho sits down at nine. That is one hour in which I can ask the man whose login it was before I ask the man whose system it is. I do not know that Matsuda opened that session. I know his name is on it, and that it asked my question a night before I did.
+
+I write the order by hand, for the front desk: Dr. Matsuda is to be escorted from the door to my office on arrival, before he reaches the science office, and nobody there is to be told.
+
+Under it I write the one thing I will put to him: "At 7:41 last night, from outside this building, were you signed in?"
+
+## Earlier (scene 4)
+
+"No, Doctor. I did not authorize it." I open the session's access log on the table between us and enter the query myself, while he watches: 8:14 PM, Dr. Matsuda's login, residential address, forty seconds, unauthorized by the Director. I date it and sign it. Then I ask him, on that same record, how the science office came to be reading my sealed file's query traffic before I was. An unsanctioned query is a matter for my chain of command. I want his answer in writing, beside mine.
+
+## Round 7 (you rolled 4: failure)
+
+I take a blank memorandum sheet and write the time at the top, 3:02, and my name. Carter's report lies beside it, unanswered since eleven.
+
+Dr. Jericho has read both lines and said nothing either time. I will not wait to learn what his silence is for. Bacchus is my asset, under my signature, and her file says dormant. Either the file is wrong or my log is, and I intend to hear which from her before the science office decides it for me.
+
+I write the answer to Carter by hand, one copy, no carbon:
+
+"Report received and entered. Bring Ms. Bacchus to my office today, yourself, through the front door. My log has her in this building at 8:59 this morning. I will ask her about it in person, with you present, and I will write down what she says."

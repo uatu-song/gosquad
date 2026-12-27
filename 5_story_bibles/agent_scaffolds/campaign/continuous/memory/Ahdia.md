@@ -67,3 +67,29 @@ I key comms from the couch, blanket up to my chin. "I'm here. I stood up like an
 **SEALED**
 
 Ryu's laptop is still open on the cushion between us. I close it myself. "No more. They saw you ask, so tonight you're a doctor who got curious once." Told not to write. Somebody with keys picked one node and told it to look away before the shot, like a camera operator who already knows where the cut goes. I don't have a name. I decide Ruth doesn't get this one, because Ruth would put it in writing for Bourn, and the order came from inside Bourn's building.
+
+## Round 6 (you rolled 17: success)
+
+**VISIBLE**
+
+I take the mug somebody hands me and keep the blanket on. Ruth has the laptop open on her knees. "Ruth. My question. Don't type it." I say it at the coffee, not at her. "Kain goes in the report, that's what she asked for. The other thing you say to her face, before nine, before she sits down with Jericho. A question in writing is a question everybody with a login gets to read first. That's the whole question." I pull my feet up. "It's like Survivor. You don't write your vote on the group chat."
+
+**SEALED**
+
+While they're all looking at Leah's face on the muted TV, I get my phone under the blanket and find the picture, glass pointed at glass, the blank starting on the second and ending on the second. I don't send it to anyone. I turn off the backup so it lives on this phone and nowhere CADENS can reach, and I move it out of the camera roll Ruth scrolls when she borrows my phone. Then I decide the next part. If Bourn answers Ruth's question with a name, I ask Ryu whose keys those are.
+
+## Earlier (scene 4)
+
+VISIBLE: I come out in the blanket, sit on the arm of the couch, and say it to Leah directly: "You're on every channel. I counted." Then to Ruth: "Put me back in the MCC today. I'll watch for her face on every feed." Nobody called me last night. I want one of them to have a reason to call me.
+
+SEALED: A minute before nine, alone in the bathroom with the fan on, I tell FAERIS to put me inside CADENS, somewhere its log will catch me, and then bring me back. Right now the only name near that forty-second gap is Ryu's login. I'm the one using him. If someone goes looking, I want them to find me first.
+
+## Round 7 (you rolled 20: success)
+
+**VISIBLE**
+
+I get up off the couch, blanket and all, and turn the big feed monitor so it faces the wall and not Leah. The small one stays in my lap. "Leah. You don't have to watch it. That's my job today, I asked for it. I'm counting every time your face goes by, and I'll tell you when the count changes. Until then it's just me and the worst channel-surfing of my life." I sit back down and pull my feet up. "Somebody pick a rerun for the other screen. Anything with a laugh track."
+
+**SEALED**
+
+Phone under the blanket, thumb only. I text Ryu: if anyone at CADENS asks you about 8:59 this morning, you don't know anything. That's true. Keep it true. Don't look me up to check. I delete the thread as soon as it sends. Six hours and nobody has come asking. Bourn hasn't answered Ruth either. I keep one eye on Ruth's laptop along with the feeds. If the reply has my name in it, I decide I speak first, before anyone thinks to ask my doctor.

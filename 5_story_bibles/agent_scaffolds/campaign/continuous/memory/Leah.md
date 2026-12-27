@@ -55,3 +55,27 @@ I hand my candle to Victor and step toward Kain, into the edge of the news crew'
 There are four phones pointed at me that I can count, and probably more that I can't. My feet already know the way to the side street. I keep them where they are, and I leave my face turned toward the lenses.
 
 I step in next to Ruth, close enough that I don't have to raise my voice. "Ruth, before you write anything to Bourn. I'm in every frame beside him tonight, under my own name, and he has seen this face before, in the red dress. If he puts those two together, I'm the first thing he connects to all of us." I hesitate, and my hands find each other. "I broke from you last night. I won't tonight. Tell me whether I'm on Kain or kept well away from him, and I'll do that."
+
+## Round 6 (you rolled 8: success at a cost)
+
+The coffee is on and I haven't poured any. I'm by the door with my phone, looking at my own hand on Kain's shoulder. They don't have my name under it yet. They will. It's on a police clipboard, in Dr. Jericho's file, and at the bottom of a page in Ben's notebook.
+
+The other face is Korede's. He's seventeen.
+
+I cross the room and put the phone down in front of Ruth, screen up. "Ruth, I'm asking, I'm not getting ahead of you. Is it my place to give them the name myself? Leah Turner, row ten, with the statement Ben wrote, saying I asked a man if he needed to sit down. If they're going to chase someone today, I'd sooner it was me than him."
+
+I keep my hand flat beside the phone.
+
+## Earlier (scene 4)
+
+I go to the long mirror by the door and look at my face the way a stranger would, then pick up my phone and call the café before opening. I tell my manager, in my own words, that the woman beside Kain on the news is me and that I asked him if he was all right. Someone will name me by tonight. If I say it first, to people who see me every week, then nobody else gets to decide what I was doing there. Korede didn't get a choice either.
+
+## Round 7 (you rolled 10: success at a cost)
+
+The television is on with the sound off, and my face goes across it again. My hand on his shoulder. My stomach drops the way it has every time since I hung up with the café, and I notice I've already picked the door over the window.
+
+Victor is beside me, where he's been most of the day. His name is under that picture now. He put it there himself.
+
+I turn the phone face down on my knee and make myself look at him instead of the screen. I hesitate. "I thought saying it first would make it smaller. It hasn't. Every time I come up on a screen I want to leave the room." My mouth is dry. "I'm not leaving. I'm telling you because I've never told anybody when it's this loud."
+
+I put my hand, palm up, on the cushion between us.
