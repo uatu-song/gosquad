@@ -325,3 +325,97 @@ The squad believes it has made a careful trade with a man who owes them. Its sta
 
 ### Where instance 3 ends
 The squad's standing on the board is 75. Kain has gone down on live television at his dead opponent's vigil. The men from the accounts were turned back by people with candles. The squad no longer takes Jericho's explanation on trust, Bourn has asked them to watch Kain for her alone, and Ahdia knows the gap in the log was ordered. Leta has seen Tess's file.
+
+## Instance 4: names (10...f6, squad 59 to 25, the squad's own move)
+
+**Built from.** Instance 3's end state. Leah as a barista, seen by hundreds: canon note in CLAUDE.md. Leta and Korede do not know Tess is in the squad: per the files. Tess and Leta share an apartment: draft 2 02:785 to 833. Bourn believes the power is dormant: ruling. Invented for the call: the clinic, the accounts' new story and the two faces, Jericho's question to Bourn and his note to Ryu.
+
+**The call.** The accounts are asking for names to go with two faces, Korede's and Leah's. The squad has been asked to find out what happened to Kain.
+
+**The board.** On this move Black loosens the squares around its own king. In one morning four of the squad put themselves in the open by choice. Each had a good reason and most rolled well.
+
+| Player | Roll | Result |
+|---|---|---|
+| Ruth | 9 | success at a cost |
+| Ahdia (sealed turn) | 14 | success at a cost |
+| Ben | 10 | success at a cost |
+| Tess | 20 | success |
+| Victor | 19 | success |
+| Leah | 11 | success at a cost |
+| Leta | 8 | success at a cost |
+| Korede | 17 | success |
+| Bellatrix (sealed) | 3 | failure |
+| Kain (sealed) | 15 | success |
+| Eidolon (sealed) | 7 | success at a cost |
+| Ryu | 20 | success |
+| Bourn | 8 | success at a cost |
+
+### Tess: 20
+> I stand up from the penthouse table before anyone hands me a task. "Yeah, no, I know. Leah's face first. Give me an hour." Then I go home, sit down across from Leta with Korede in the room, put my phone with the file open on the table between us, and tell her the part that's mine to tell: I built that file because I'm Gloom Girl. No one else's name. I promised her morning. If I lie to her now, with them hunting her brother, I become my father keeping his own paperwork clean.
+
+**DM ruling.** Leta believes her, and it lands as the truth she was owed. Nobody else is named. Two people outside the squad now know who Gloom Girl is, and one of them is seventeen. (invented)
+
+### Leta: 8
+> I breathe once, slow, before I move. Then I sit down on the arm of the couch beside Korede and tell him plainly: the accounts are asking for his name and a woman's, and that woman is probably me. I won't let him find it out from a screen, alone. Fear is the weapon; I'm not letting them load it in my own living room. I ask him to stay inside with me today, and I text Tess three words: "Come home. Explain."
+
+**DM ruling.** Korede stays in and Tess comes home. The cost: she has guessed wrong about the second face, and by the end of the morning she is carrying a secret that is not hers to tell. (invented)
+
+### Korede: 17
+> I get up off the couch and pick my broken phone off the counter, turn it over, press the button anyway. Nothing. So I ask Leta for her laptop and sit back down with it on my knees. My recording of the broadcast is still up. I want a copy saved somewhere that isn't the internet before those accounts get it pulled. They're asking for my name. Fine. But they don't get to say what happened last night. And I'm listening to Tess. Why does someone with a desk job have a file like that?
+
+**DM ruling.** The recording is saved where nobody can take it down. And he was in the room, listening, when Tess answered his question. (invented)
+
+### Victor: 19
+> I set my phone on the table between us, where Leah can read it, and I answer all of them at once. One message: "Two faces are going around. You know both. If anyone asks you for a name, you give them mine and nothing else. Stay close to each other today. I'll come to you." Last night I called these people by name and they held a line. This morning, names are what's being hunted. I can't protect everyone, and I can keep hers out of their mouths. I press send.
+
+**DM ruling.** They do exactly that. Nobody from the corner gives Leah's name. The name the accounts get from them is Victor Hernandez. (invented)
+
+### Leah: 11
+> I go to the long mirror by the door and look at my face the way a stranger would, then pick up my phone and call the café before opening. I tell my manager, in my own words, that the woman beside Kain on the news is me and that I asked him if he was all right. Someone will name me by tonight. If I say it first, to people who see me every week, then nobody else gets to decide what I was doing there. Korede didn't get a choice either.
+
+**DM ruling.** Her manager hears it from her first and takes it well. The cost comes after the call: every time her own face crosses a screen, the old fear of being looked at is louder than it has ever been (see Eidolon). She does not go in to work. (invented)
+
+### Eidolon: 7 (sealed)
+> Three times I reach into a crowd and the steady man is standing in front of it. So I leave the crowds. This morning I go to the woman who has spent her life unseen and is now in every frame. I do not need to give her anything. The fear of being looked at is already in her chest, old and practiced. I find it and turn it up, as far as it will go, each time her own face comes on a screen. I am made to amplify. I need one fear that he is not standing in front of.
+
+**DM ruling.** This one takes. It is the first fear that has held. The cost: she had already made her call before it reached her, and the steady man is sitting on the couch beside her. (invented)
+
+### Ruth: 9
+> I set a blank page and my pen on the counter and sit down across from Leah. "You were closer to him than anyone. Before I write Bourn one word, walk me through it like I'm taking a history. What did his breathing do first? Lips, hands, color?" I take it down in her words, not mine. Twice I've called it one way and she went the other, and the second time she was right. I can't name what I watched on that screen. This report goes out with her eyes in it, and she decides whether her name does.
+
+**DM ruling.** Leah gives her a clean account: shallow and fast, no blue at the lips, no clutching at the chest, and then one full breath arriving all at once after he was already down. Ruth writes that it was not exhaustion and not any ordinary attack. The cost: Leah says to use her name, and it goes into a CADENS document. (invented)
+
+### Ben: 10
+> I clear my throat and tell the room I'm taking the clinic. Then I go, ribs strapped, notebook in my jacket, and park across from the back entrance. I log everything that uses that door: times, plates, uniforms, who carries what in and what comes out. No badge, no lies, nobody touched. Here's what we know for certain: a man who can't breathe gets equipment and specialists, and exhaustion doesn't. Ruth's report is due to Bourn today. I want it to rest on something I watched happen, written down by hand.
+
+**DM ruling.** No equipment goes in and no specialist arrives. Before ten Kain walks out of the back door in yesterday's suit, breathing easily. The cost: Kain's security has noted a man with strapped ribs in a parked car, and his plate. (invented)
+
+### Ahdia: visible, and sealed 14
+> VISIBLE: I come out in the blanket, sit on the arm of the couch, and say it to Leah directly: "You're on every channel. I counted." Then to Ruth: "Put me back in the MCC today. I'll watch for her face on every feed." Nobody called me last night. I want one of them to have a reason to call me.
+>
+> SEALED: A minute before nine, alone in the bathroom with the fan on, I tell FAERIS to put me inside CADENS, somewhere its log will catch me, and then bring me back. Right now the only name near that forty-second gap is Ryu's login. I'm the one using him. If someone goes looking, I want them to find me first.
+
+**DM ruling.** FAERIS does it and she is back before anyone knocks. The log now has her twice, and the second entry is inside CADENS itself at 8:59, with her file still saying dormant. The cost: it lands on the record while Jericho is sitting in Bourn's conference room reading that record. (invented)
+
+### Ryu: 20
+> I open my own access history and read it the way Dr. Jericho would have read it this morning: every query I ran last night from my login, with its timestamp and the node it touched. I write each one on a paper pad, nothing typed. Before ten I need to know exactly what he saw, the one search or more than that, because I will not walk into his office and explain something he never noticed. If he is asking about my hours, I answer for my hours. Ahdia's name stays out of my mouth.
+
+**DM ruling.** One query, and he knows it to the second. At ten he answers for his hours and for nothing else. Jericho thanks him and lets him go. Her name is never spoken. (invented)
+
+### Bourn: 8
+> "No, Doctor. I did not authorize it." I open the session's access log on the table between us and enter the query myself, while he watches: 8:14 PM, Dr. Matsuda's login, residential address, forty seconds, unauthorized by the Director. I date it and sign it. Then I ask him, on that same record, how the science office came to be reading my sealed file's query traffic before I was. An unsanctioned query is a matter for my chain of command. I want his answer in writing, beside mine.
+
+**DM ruling.** He writes it, beside hers: the science office watches all traffic on its own systems as a matter of routine. She has her answer on paper. The cost: she has also put on paper, over her own signature, that Matsuda's query was unauthorized. And while they are both still looking at the log, a new line writes itself: Bacchus, inside this building, 8:59. (invented)
+
+### Bellatrix: 3 (sealed)
+> I leave Kain to his clinic and his machinery's lie about radicals. He will keep. I turn my attention to the Caledonia Civic Center, to the place on that stage where Geneva fell, and I begin there: I trace the line of the shot backward from the body I wore, seat by seat, toward wherever it started. Two nights I watched mourners' faces instead. That was an error of attention, and it has cost me twice. Someone fired into my work without my leave. I intend to learn whose hand it was.
+
+**DM ruling.** The line runs back through the glass to the nest and stops. Whoever stood there did not walk away from it. There is no trail to follow, only a place where someone left by a door she did not open. She learns that much and no name. (invented; the shooter leaving by teleport is ruling)
+
+### Kain: 15 (sealed)
+> I get out of the clinic bed, dress in yesterday's suit, and pick up the private line myself. I dial her. I do not wait for her to call, because a man who waits is a man who has been put in his place, and I will not learn my place from a silence. I mean to name my terms: the boy and the woman are mine to deal with, and the air stays in my chest. Whatever she took last night, I intend to hear her say what it costs to keep it.
+
+**DM ruling.** She answers, with her attention somewhere else, and gives him both: the air stays, and the boy and the woman are his to deal with. He hangs up believing he bargained. (invented)
+
+### Where instance 4 ends
+The squad's standing on the board is 25. Tess has told Leta and Korede who she is. Leah has named herself and is in a CADENS report. Victor's name is the one the accounts now have. Ahdia is on the log inside CADENS. Ben's plate is with Kain's security. Kain is out of the clinic with a free hand over "the boy and the woman."
