@@ -1,0 +1,153 @@
+"""Build combined/book2_combined.md: the draft's scenes and the campaign's, in one story order.
+
+Draft prose is copied from 6_manuscript/book_2 and that folder is never written to. The only changes
+to it are the ones in MCC (Joe's ruling T-0604) and WITHHELD (his ruling B-0056), plus dropped beat
+numbers and dice lines. Every edit must match exactly once or the build stops.
+"""
+import re, shutil
+from pathlib import Path
+from reading_copy import MAIN, ENDING
+
+HERE = Path(__file__).resolve().parent
+DRAFT = HERE.parents[3] / "6_manuscript/book_2"
+
+MCC = [
+    ("The penthouse was cold—she kept it that way, easier to stay awake—and the glow from her wall of screens didn't help.",
+     "The mobile command center was cold—she kept it that way, easier to stay awake—and the glow from the horseshoe of monitors didn't help."),
+    ("from a bank of monitors in a cold penthouse", "from a bank of monitors in a cold command center"),
+    ("instead of watching them die from a penthouse", "instead of watching them die from a rooftop"),
+    ("One second: penthouse, screens,", "One second: the MCC, screens,"),
+    ("watched a riot from my penthouse", "watched a riot from the MCC"),
+]
+# (chapter, first words of a paragraph taken out because it tells the reader what Ahdia is hiding)
+WITHHELD = {
+    "03": ["She didn't know yet what that trust would cost her.", "But that was later. That was a different kitchen"],
+    "09": ["Somewhere in Eastern Europe", "He didn't know about her operations.", "Hero complex. Isolation.",
+           "Both of them drowning in purpose"],
+}
+
+def scene(ch, *names):
+    """Return the named '## ' sections of a draft chapter, cleaned of beat numbers and dice."""
+    t = (DRAFT / f"chapter_{ch}.md").read_text()
+    if ch == "01":
+        for a, b in MCC:
+            assert t.count(a) == 1, a
+            t = t.replace(a, b)
+    out = []
+    parts = re.split(r"(?m)^(?=## )", t)
+    for n in names:
+        hit = [p for p in parts if p.startswith("## ") and p.split("\n")[0][3:].startswith(n)]
+        assert len(hit) == 1, (ch, n, len(hit))
+        body = hit[0].split("\n", 1)[1]
+        body = re.sub(r"(?m)^### Beats? .*\n|^\*\*Rolls:\*\*.*\n|^\*End Chapter.*\n?|^\*\*Continues in.*\n?|^### (?=Ahdia|Tess|Kain)", "", body)
+        out.append(body.strip().strip("-").strip())
+    t = "\n\n---\n\n".join(out)
+    for w in WITHHELD.get(ch, []):
+        ps = t.split("\n\n")
+        if any(p.startswith(w) for p in ps):
+            t = "\n\n".join(p for p in ps if not p.startswith(w))
+            used.add(w)
+    return re.sub(r"\n{3,}", "\n\n", t)
+
+used = set()
+beats = re.split(r"(?m)^## ", MAIN)[1:]
+camp = [b.split("\n", 1) for b in beats]          # 28 beats, in order
+assert len(camp) == 28, [c[0] for c in camp]
+
+def played(n):
+    title, body = camp[n - 1]
+    if n == 1:                                     # the draft's own prose is Ahdia's side of this minute
+        body, k = re.subn(r"(?ms)^### Ahdia\n.*?(?=^### )", "", body)
+        assert k == 1
+    if n == 28:
+        body += "\n" + ENDING.split("### Where the book ends")[0]
+    body = re.sub(r" ?The squad's standing on the board is [^.]*\.", "", body)
+    body = re.sub(r"(?<=\S) {2,}", " ", body)
+    return title.strip(), body.strip()
+
+D = "draft"
+PLAN = [
+    ("Part 1: The riot and the shooting", [
+        (D, "01", "The riot", ["Scene 1:", "Scene 2:"]),
+        (D, "01", "CADENS medical", ["Scene 3:"]),
+        (D, "01", "County lockup", ["Scene 3.5:"]),
+        (D, "01", "The deal with Bourn", ["Scene 4:"]),
+        (D, "02", "The memorial", ["Scene 1:"]),
+        (D, "02", "Forty seconds", ["Scene 2:"]),
+        1, 2, 3]),
+    ("Part 2: The vigil and the names", [
+        4, 5, 6, 7, 8, 9, 10, 11,
+        (D, "04", "The alley", ["Scene 2:"]),
+        (D, "03", "The kettle", ["Scene 3:"]),
+        12, 13, 14, 15, 16]),
+    ("Part 3: Without Ahdia", [
+        17,
+        (D, "05", "The patrol mob", ["Scene 1:", "Scene 2:", "Scene 3:", "Scene 4:"]),
+        (D, "06", "Ben alone", ["Scene 2:"]),
+        (D, "05", "Webb walks free", ["Scene 6:"]),
+        (D, "06", "Tess and Leta at home", ["Scene 1:"]),
+        (D, "09", "Ben finds the pattern", ["Scene 1:", "Scene 2:"]),
+        (D, "10", "But and and", ["Scene 1:", "Scene 2:", "Scene 3:", "Scene 4:", "Scene 5:"]),
+        (D, "11", "Four protests in one night", ["Scene 1:", "Scene 2:", "Scene 3:", "Scene 4:", "Scene 5:", "Scene 6:", "Chapter Close"]),
+        (D, "12", "Triage", ["Scene 1:", "Scene 2:", "Scene 3:", "Scene 4:", "Scene 5:", "Scene 6:", "Chapter Close"]),
+        (D, "09", "Ben submits the case", ["Scene 3:", "Scene 4:", "Scene 5:"]),
+        (D, "04", "Bourn is threatened", ["Scene 1:"]),
+        18]),
+    ("Part 4: Two Kains", [19, 20, 21, 22, 23, (D, "07", "Ruth runs", ["Scene 2:"])]),
+    ("Part 5: The election", [24, 25, 26, 27, 28]),
+]
+
+out = ["# Book 2, draft and campaign combined\n\nWorking assembly in story order, built by combined/combine.py. "
+       "**[Draft]** scenes are the existing prose. **[Campaign]** scenes are the stewards' own turns, in first person, "
+       "with what the dice made of them. Nothing here is canon until Joe marks it.\n"]
+index, n, words = [], 0, {"Draft": 0, "Campaign": 0}
+for part, items in PLAN:
+    out.append(f"\n# {part}\n")
+    for it in items:
+        n += 1
+        if isinstance(it, int):
+            kind, (title, body), src = "Campaign", played(it), f"beat {it}"
+            title = title[0].upper() + title[1:]
+        else:
+            _, ch, title, names = it
+            kind, body, src = "Draft", scene(ch, *names), f"ch. {int(ch)}"
+        w = len(body.split()); words[kind] += w
+        out.append(f"\n## {n}. {title} [{kind}, {src}]\n\n{body}\n")
+        index.append((n, part, kind, src, title, w))
+assert sorted(i for _, its in PLAN for i in its if isinstance(i, int)) == list(range(1, 29))
+assert used == {w for v in WITHHELD.values() for w in v}, "a withheld paragraph was not found"
+(HERE / "book2_combined.md").write_text("\n".join(out))
+
+def held(title, blocks):
+    return f"\n# {title}\n" + "".join(f"\n## {h}\n\n{scene(c, *ns)}\n" for h, c, ns in blocks)
+
+(HERE / "draft_held_for_book3.md").write_text(
+    "# Draft scenes held out of Book 2\n\nCopied from the draft, which is unchanged. Built by combined/combine.py.\n"
+    + held("Ahdia after the shooting: Book 3", [
+        ("The street outside (ch. 2)", "02", ["Scene 3:"]), ("Treatment (ch. 2)", "02", ["Scene 4:"]),
+        ("The night after: Ahdia, Tess and Kain (ch. 2)", "02", ["Scene 5:"]),
+        ("Ryu's house call (ch. 3)", "03", ["Scene 2:"]), ("Parallel isolation (ch. 5)", "05", ["Scene 5:"]),
+        ("Moldova (ch. 8)", "08", ["Scene 1:", "Scene 2:", "Scene 3:"])])
+    + held("Bellatrix as Geneva: a later book", [("Nowhere (ch. 2)", "02", ["Scene 6:"])])
+    + held("Already covered by the campaign", [
+        ("Team debrief (ch. 3)", "03", ["Scene 1:"]), ("Neutral ground (ch. 4)", "04", ["Scene 3:"]),
+        ("Ruth visits Ahdia (ch. 7)", "07", ["Scene 1:"])]))
+JOINS = """
+## Join points for Joe
+
+Places where a draft scene and the campaign tell it differently. The combined file leaves both as written.
+
+1. **The shooting (scenes 5 to 7).** The draft has Ahdia standing in the wings and saving three people. The campaign, on Joe's ruling, has her in the MCC and saving one. *Suggested:* put her in the MCC in the draft scene and keep the draft's rescue.
+2. **The patrol mob (scene 26).** The draft says Ahdia is late from treatment, Korede is on the patrol and Ryu is on comms. In the campaign she is on leave, Korede isn't on the team and Ryu is suspended. *Suggested:* change those lines to fit the campaign.
+3. **When the squad learns about Eidolon (scenes 26, 40 and 41).** The draft names it after the patrol mob. In the campaign the whole squad learns that something turns fear up only on the day after the two Kains. *Suggested:* keep the earlier reveal and trim the later one.
+4. **Victor's lesson (scene 31).** The draft sets it at Ahdia's penthouse with Leta in the room. In the campaign the penthouse is off limits by then and Leta hasn't met the squad. *Suggested:* move it to Ruth's and take Leta out.
+"""
+rows, last = [], None
+for num, part, kind, src, title, w in index:
+    if part != last:
+        rows.append(f"\n### {part}\n\n| # | Scene | From | Words |\n|---|---|---|---|")
+        last = part
+    rows.append(f"| {num} | {title} | {kind}, {src} | {w:,} |")
+(HERE / "book2_map.md").write_text(f"# Book 2 combined: scene map\n\n{len(index)} scenes, about {sum(words.values()):,} words: {words['Draft']:,} from the draft and {words['Campaign']:,} from the campaign.\n" + JOINS + "\n## Scenes in order\n" + "\n".join(rows) + "\n")
+for r in index: print(*r, sep=" | ")
+print(words, sum(words.values()))

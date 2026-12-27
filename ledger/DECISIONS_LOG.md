@@ -492,3 +492,11 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, same exchange, on why:** "It's about knowing what to withhold from the reader at a given point in the story."
 
 **Coded:** BOOKS B-0056. The DM applied it to 25 turns by Ryu and Bellatrix and one by Eidolon that show Ahdia's hidden side; they are set aside with hers (the choice of turns is the DM's, listed in campaign/continuous/withheld_turns.txt). Whether Bellatrix's turns that give away Geneva are held back too is not ruled.
+
+## 2026-12-26: The Book 2 draft and the campaign are combined, as a trial
+
+**Context:** Joe asked, "Are we keeping the previous draft prose? The protest scene?" The DM proposed: keep the riot as the opening with Ahdia moved to the MCC; keep the draft's shooting, alley, patrol mob and protest night; move Ahdia's own scenes after the shooting to Book 3; sort the quieter chapters scene by scene; let the campaign supply what happens between.
+
+**Joe, verbatim:** "Yes, try that"
+
+**Coded:** BOOKS B-0057. It is a trial, so the draft files in 6_manuscript/book_2 are unchanged. The assembly is in 5_story_bibles/agent_scaffolds/campaign/combined/. Where each scene sits, and which quieter scenes are kept, are the DM's choices and not ruled.
