@@ -472,3 +472,11 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, same exchange, on the squad as Black:** "They lose by the end"
 
 **Coded:** BOOKS B-0052.
+
+## 2026-12-27 — Campaign method: play it all out first, chop into chapters afterwards
+
+**Context:** the ten instances were played, one sample chapter was assembled from raw steward text and edited (past tense, third person, omniscient), and a fresh reader reported that it read as a roll call and stopped instead of ending.
+
+**Joe, verbatim:** "I think we need to move away from the chapter structure and just play out the campaign. And then once we have the whole campaign, we can chop it up."
+
+**Coded:** BOOKS B-0053 (method). Chapters are cut from the finished campaign afterwards; play is not shaped to chapters. How the continuous play runs (replay from the start, or play out inside the ten instances already logged) is not ruled.
