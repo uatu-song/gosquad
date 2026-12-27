@@ -869,3 +869,102 @@ The squad's standing on the board is 50. The cuff frame is public and the city i
 
 ### Where instance 9 ends
 The squad's standing on the board is 94, the highest of the book. On the eve of the vote the city watched five named people sit down bare-faced in a street with a hundred others, and watched the candidate stop mid-word with his hand out. Nobody was hurt. The polls go level overnight. The costs are quiet ones: Gloom Girl's face is public, the Director's log has a second gap in it, Ryu's true statement is signed, and Ahdia slept through all of it.
+
+## Instance 10: the key in the lock (16...Rg8 and 17. Qf7#, squad 94 to 0, the squad's own move, then mate)
+
+**Built from.** The ending is Joe's ruling, in his words: Ruth "unexpectedly pays Ahdia a visit one night, finding her exhausted on her bed watching reality TV. While she's tucking her into bed, she eventually can't help but hear the bizarre things being said on the TV show that she was initially barely aware of; they're the missing despots and monarchs of corrupt regimes that have evidently been gathered in a \"Real World\" style reality show on a tropical island, not unlike Survivor. End of book 2, even before Ahdia wakes up." Exhausted, not in danger: ruling. Thirty-seven on the island: plan (CLAUDE.md canon warnings, per the files). Kain wins the election: plan (CLAUDE.md, Book 2 arc, per the files), and Joe's "They lose by the end." Invented for the call: the board's order, the nine o'clock team, Leta's request for the last hour.
+
+**The call.** Election night, one hour to the close, the count level. The oversight board has ordered Ahdia examined tonight and the science office arrives at nine. Leta asks the squad to stand bare-faced at the largest polling place for the last hour. The two are forty minutes apart.
+
+**The board.** The squad moves its rook next to its king, which looks like defence and takes away the king's last square. Then the queen comes in. Ruth takes the squad's one voice out of her ear and goes to the door alone, and Bellatrix makes the only move she has left, which is to let go.
+
+| Player | Roll | Result |
+|---|---|---|
+| Ruth | 3 | failure |
+| Ahdia (sealed turn) | 17 | success |
+| Ben | 2 | failure |
+| Tess | 12 | success at a cost |
+| Victor | 6 | failure |
+| Leah | 5 | failure |
+| Leta | 18 | success |
+| Korede | 3 | failure |
+| Bellatrix (sealed) | 15 | success |
+| Kain (sealed) | 14 | success at a cost |
+| Eidolon (sealed) | 2 | failure |
+| Ryu | 6 | failure |
+| Bourn | 18 | success |
+
+### Leah: 5
+> "Go," I tell Ruth. "All of you. She needs people at her door more than I need people beside me." Then I walk to the head of the line at the largest polling place, bare-faced, and stand where Kain's observers have to look at me. I spent my life staying invisible. Tonight my face is the one thing I have that's worth votes, so I spend it here, alone, for the hour that's left. Ahdia is my friend. This is how I protect her and Leta both: by being seen, so the others can run.
+
+### Victor: 6
+> I turn to Ruth before she goes. "Tell her I love her. And tell her I went to the line." Then I start for the polling place, bare-faced, to stand at the end of that queue with my hands open, where the families and Kain's watchers can both see me for the last hour. Since the shooting I have called it love, putting Ahdia first, and some of it was fear. I love her and I cannot guard her door tonight. Both true. Those families are somebody's Ahdia too, and nobody else is coming for them.
+
+### Tess: 12
+> Yeah, no, I know. Ahdia first. We never said it, so nobody can accuse me of breaking it.
+>
+> Ruth has the door. Ruth is better at doors than I am. I tell her so on comms, and that the polls close at eight and the knock comes at nine, and I can count.
+>
+> Then I raise my middle finger at the city and aim for the spot at Leta's left shoulder, bare-faced, where Kain's observers can read me. My face is already public. She asked. For one hour it can be useful to her.
+
+### Bellatrix: 15 (sealed)
+> The cohort has left the polling places. Every one of them, at once, toward the building where the subject sleeps. I note it. I note also that I checked her first, before the count.
+>
+> I do not follow them. I open my hand. I take my hold off Kain entirely and walk him out to the nearest polling line, in front of every camera there, to speak for the last hour with nothing on him. The city saw a hand. I will show it a man without one. The count is level; the hour is mine. I keep one channel on her building.
+
+### Kain: 14 (sealed)
+> I keep my back to the monitors and my face to the crew's lens, and I touch the microphone on my lapel so they know I mean it for them. "Folks, look at that line. Regular people, standing out in the cold to be heard. And the masked heroes who sat in the street last night? Gone. Didn't show. When it counts, I'm here and they're hiding." I say it warm, like a neighbor. Three seconds of silence is what the city has of me. I need it to have their empty sidewalk instead, before the polls close.
+
+**DM ruling for all five.** Three of the squad do reach the line, and it is the right thing and it does not work. They arrive one at a time with nobody calling it, because the voice that would have placed them is on the road with her earpiece out. Leah stands at the head of the queue and people look at her, and then they look past her. Victor stands at the end of it and the families nearest him, who know him from the east exit, move up. Tess lands at Leta's shoulder, which is where she meant to be. The cost is that she arrived out of the air at a polling place, in front of Kain's observers' cameras. And into that same street, for the last hour, walks Harding Kain with nothing on him. He does not stop once. He is easy, warm and fluent for sixty minutes in front of a queue, and the city's last picture before the close is a man with no hand on him. His cost is small: "Didn't show" goes out over footage with three of them plainly in it, and nobody minds. (invented)
+
+### Leta: 18
+> I breathe once, deep, and put the phone away. Then I walk the queue myself, from the doors to the back of the block, slowly, empty hands, face turned toward Kain's cameras. To each stretch of the line I say the same thing: "Breathe through it. Stay in line. Fear is the weapon. Don't let them load it." I asked for the Go Squad because I believe they are worth votes. But these people came out before anyone promised them heroes, and I won't let an hour of waiting teach them to need one.
+
+**DM ruling.** Nobody leaves her queue. Every person in it at eight o'clock votes. It is the only clean success on the squad's side of the night. (invented)
+
+### Korede: 3
+> I stop pretending I haven't seen him. I take my phone out, hold it at chest height where he can watch me do it, and film him filming me: his face, his lanyard, the camera pointed only at me. Then I step half a pace so I'm between his lens and Leta. Last night I hid the phone against my vest. Tonight my name is on it anyway. If he wants me scared out of this queue, he gets recorded wanting it. And Leta said yes first. He doesn't get her too.
+
+**DM ruling.** That is the footage the man came for: the Owolowo boy in a marshal's vest pushing a phone at an election observer. It is on the accounts before the polls close. (invented)
+
+### Eidolon: 2 (sealed)
+> I go to the five, not the queues. The lines are old work: tired feet, a camera's eye, a vote that feels small. I know how that sounds turned up. This I have never heard: one fear in five chests at the same moment, and all of it pointed at the shut door I cannot read. So I take hold of it where it already lives and turn it up in all five at once. Last night a man answered me with open hands. Tonight I want to hear what their fear knows about the sixth.
+
+**DM ruling.** It reaches for one fear in five people and finds five people who have already decided what to do about it. There is nothing to turn. It learns nothing about the sixth, and the book ends with her still unread. (invented)
+
+### Ben: 2
+> I clear my throat. "Here's what we know for certain. Polls close at eight. Jericho's people arrive at nine. I'm going to the penthouse." I take the original footage of the two Kains out of my pocket and keep it in my hand as I follow Ruth to the car. Twice I've sent that desk my handwriting and stayed out of sight. Tonight I stand at Ahdia's door bare-faced and put the evidence in their hands myself, before they touch her. A vote count I can't conserve. One of ours, I can.
+
+**DM ruling.** Ruth has gone without him. He gets to the building on his own, waits at the kerb, and when the science office's car pulls up he puts the original into the hand of the first person out of it. They thank him. That is the third time, and it was the last copy the squad held. (invented)
+
+### Ryu: 6
+> I go to her door now, before nine, and I knock. Nobody has told her, so I will: this morning I swore under oath that every entry in the file I wrote for her was false, that her power was never dormant, and that a team from Dr. Jericho's office comes at nine because of me. I give her the facts in order, the way I'd read telemetry, because numbers are the only way I know to stay standing. She should hear it from the man who did it, not from strangers at her door.
+
+**DM ruling.** He knocks and she does not wake. He has no key. He says it once through the door to nobody and goes, and he is out of the building before Ruth's car turns in. (invented)
+
+### Bourn: 18
+> I do not countermand the board. I cannot. I write one order under my own signature, timed and copied to paper: the Director accompanies Dr. Jericho's team to the Bacchus residence as officer of record. Then I take my coat and a handheld recorder that does not report to this building, and I walk down to the motor pool before half past eight. I built her leave on a false file. Twice now my log has gone blank without my word. Whatever happens at her door tonight, I will be standing in it, and it will be written down.
+
+**DM ruling.** She is in the car when it leaves, with her order in her pocket and a recorder nobody else can blank. What she writes down at that door belongs to the next book. (invented)
+
+### Ahdia: sealed 17, and visible
+> SEALED: I count them on the feed. Thirty-seven, all present: one scrubbing a pan, two fighting over the hammock like it's sweeps week. Nobody missing, nobody hurt. That's the only job I can still do tonight, so I do it. Polls close in an hour. I can't stop him; I tried. I leave the television on and lie down, because spent is the one way I get to sleep.
+>
+> VISIBLE: I'm asleep on top of the covers, face down, one arm hanging off the edge of the bed. Curtains drawn. The only light is the television, still on, volume low: a tropical island, a shared kitchen, men who used to run countries arguing about dishes while small drones hover and film them. The remote is near my open hand. I don't stir.
+
+**DM ruling.** All thirty-seven are there and none is hurt. Her last act of the book succeeds, and then she sleeps. (the count: plan; exhausted and not in danger: ruling)
+
+### Ruth: 3
+> I tell the squad on comms: "Go stand with Leta. Bare faces, last hour. The science office reaches the penthouse at nine, and I'm going there now, alone. Don't argue; I signed the paper that kept us all out, so I'm the one who breaks it." Then I pull my earpiece and drive. Ryu's text is five days old in my pocket: examine her yourself, weigh her. At her door I don't knock. I've let a file do my looking for a month. I put my key in the lock and turn it.
+
+**DM ruling.** The examination she came to do never happens. She finds Ahdia face down on top of the covers with one arm off the bed, and what she does is what a friend does: she lifts the arm, turns her, and pulls the blanket up. The television is on, low. She is barely aware of it. Then she is aware of it. Men are arguing about whose turn it is to wash a pan, and she knows two of the voices from the news, and then a third, and there is a beach behind them, and small drones in the corner of the picture. The polls have been closed for twenty minutes. Her earpiece is in the car. (the scene: ruling; the earpiece and the hour: invented)
+
+### Where the book ends
+The squad's standing on the board is 0. It is mate.
+
+Ruth is standing beside the bed with the blanket in her hand, hearing it. Ahdia does not wake. The book ends there (ruling).
+
+Around that room: the squad stood at the polls for the last hour with nobody to place it, and it did not move the count. The last original of Ben's footage is in the science office's car. Jericho's team and the Director are on the road. During the night the count goes to Harding Kain (plan, and Joe's "They lose by the end"). And the thing Kain spent the book saying about the Go Squad, that it was a hidden hand taking men out of public life, turns out to be true of the one member the rest of them were protecting.
+
+## What is open for Joe after the full run
+Everything tagged (invented) above is the table's, and none of it is canon until he marks it. The larger inventions, in order: Bourn sealing the record; the forty-second gap in the CADENS log; Jericho's office watching all traffic; Kain's breath as Bellatrix's hold on him, and his three public stops; Tess telling Leta in the first week; the medical leave as Ahdia's cover; Eidolon's holds on Leah and Victor, and Leah learning to tell; the swap of one Kain for the next at the Civic Center; Ahdia taking a Kain in Book 2; the oversight board and Ryu's sworn statement; the march on Leta's block. Still open from before the restart: whether White is Bellatrix and Kain, whether the quiet stretch should be its own instance, and whether instance 1 stays as played.
