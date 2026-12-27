@@ -1748,18 +1748,6 @@ Geneva is dead on the stage. The shooter is unseen. One woman is against the eas
 
 **What happens.** The room does it. Eleven people make eleven calls out loud and nobody posts. The cost: her own call to Korede rings out, because he is typing to her.
 
-### Korede
-
-> The network version starts late. I watch it twice to be sure. It starts after the shot, and it stops before Kain turns around with his palms up. Mine has the whole thing. Why would they cut that part?
->
-> My thumb is on Leta's text. "Where are you. Answer me." If I tell her what I have, she'll tell me to delete it and stay inside. Three days ago I stayed close and watched and Daniel Farah died anyway.
->
-> I don't post it. I don't trim it. I copy the file off my phone onto the old laptop in my room, the one nobody uses, so it exists in two places.
->
-> Then I answer her. "Home. Door's locked. I recorded the stream before they cut it. All of it. Don't be mad. Are you safe?"
-
-**What happens.** His text lands on her screen while her phone is in her hand in front of the room, and the woman beside her reads "I recorded the stream before they cut it. All of it." over her shoulder.
-
 ### Bellatrix
 
 > Someone's coat; I did not note whose. I note that I did not note it.
@@ -1900,20 +1888,6 @@ Five hours after the shot. The six are in one room for the first time.
 > "Korede. I'm not mad. I'm home, I'm safe, and so are you." I set my phone face-down beside me. Tess still hasn't answered, and that is its own weight. "You saw something true and you kept it. But people in that room tonight asked who you were recording for, and I didn't have an answer. So I need to know where it is. Your phone, and anywhere else you put it. Then we decide what happens to it together. Open up when you're ready. I'm staying right here."
 
 **What happens.** He opens the door. She watches the second before Kain's palms come up, twice. She does not tell him to delete it.
-
-### Korede
-
-> I open the door before I can think of a reason not to. The old laptop is balanced on my arm, paused on the frame I keep going back to. One second before he turns around with his palms up.
->
-> "Who read it?" I ask her. "Over your shoulder. Who was it?"
->
-> I don't wait. I hold the screen out to her. Every channel is saying people like her did this, and the only copy that shows his face before he got it ready is sitting in my room on a laptop nobody uses. Why would I be the only one who has it?
->
-> "Watch his face. Just this part. Then tell me to delete it, if you still want to."
->
-> I press play.
-
-**What happens.** He does not get what he wanted. She says it stays on the laptop, the phone copy goes, and nothing is posted until they both say so. He nods. He has not agreed.
 
 ### Bellatrix
 
@@ -2111,18 +2085,6 @@ The squad believes it has made a careful trade with a man who owes them. Jericho
 
 **What happens.** Three of them say it, out loud, as she asked. One says a boy the whole city is calling an accomplice cannot be the first face people meet at the table. She keeps the chair where she put it. Two of the three take their coats and go.
 
-### Korede
-
-> A man outside the laundromat looks at his phone, then at me, then at his phone again. Two girls across the street do the same. Is that my school photo they're holding? The one with the tie?
->
-> I don't pull my hood up. An accomplice would hide his face, and that's the picture they want of me. I keep my head level and I keep walking, same speed, down the middle of the sidewalk where the streetlights will be.
->
-> The laptop at home has one copy. My account has the other, and accounts get taken down. So while I walk I send the file to Leta, the whole thing, no caption. Then I type under it: "Four blocks. Coming to you. If my post disappears, you have it now."
->
-> Three blocks. I count the people who look up.
-
-**What happens.** The file reaches her, whole. The cost of the bare face and the middle of the sidewalk: somebody photographs him three blocks out and posts where he is walking.
-
 ### Bellatrix
 
 > I log that I went on counting.
@@ -2247,20 +2209,6 @@ The vigil gathers.
 > I hold out the first candle.
 
 **What happens.** The line hears her. Most sign. The cost: a woman four places back says "That's him," not softly, and a few phones come up and stay up. Leta holds out the next candle.
-
-### Korede
-
-> The car door hasn't opened yet. My thumb is already on the camera. That's what I do, isn't it? I point the phone and I keep what I get.
->
-> But he put out the whole minute himself. Every angle. The second I walked four blocks with my face showing to protect, anyone can watch now, because he wants them to. Why would he hand that over unless it was never going to hurt him?
->
-> I turn the phone face down on the table and slide it under the clipboard. Leta gave me pens. I pick one up and hold it out to the woman at the front of the line, the one looking from her screen to me.
->
-> "I'm Korede. That's my face, yes. Sign here if you're staying."
->
-> I say it without turning my head: "Leta. His car's at the kerb."
-
-**What happens.** The phone stays under the clipboard. He signs in eleven people with his own face and his own name, and the eleventh says "Good evening, Korede" before he can.
 
 ### Bellatrix
 
@@ -2445,18 +2393,6 @@ The vigil gathers.
 
 **What happens.** She asks it in front of all of them, and her voice carries, and two of the phones on Leah swing round to her. Tess looks at the lenses and at the four people beside her and says nothing, and with that fear turned up Leta hears the silence as the answer. She takes the box out of Tess's arms. "Tomorrow. You come to me." She walks her brother out of the plaza without having learned who any of them are.
 
-### Korede
-
-> I stack the clipboards and count the signatures without meaning to. The pieces of my phone click in my pocket when I bend for the pens. Somebody's heel went through it. I had nothing in my hand when Kain went down on his knee, and I saw it anyway. Does it count if I only saw it?
->
-> Leta hasn't said a word to Tess since eight. Ten feet away Tess is standing with Mr. Hernandez and the candle woman and two older people, close together, like they've done this before. He knew those candle people by name. Who are they to each other?
->
-> I put the box of pens in Leta's hands so mine are empty.
->
-> "She read out who's been on me all day. Handle by handle. You have my file and she has their names. Why aren't you talking to her?"
-
-**What happens.** It moves her. Leta puts the pens down and walks the ten feet, and he walks beside her with the pieces in his pocket.
-
 ### Bellatrix
 
 > I was late. I log it once and do not log it again.
@@ -2584,16 +2520,6 @@ The vigil gathers.
 
 **What happens.** Most of the chat comes back with her. Nobody gives a name. The cost is one reply, from one of the two who walked out: "We won't name him. But who is the candle woman, Leta? Do you even know?" She does not.
 
-### Korede
-
-> My neck hurts from the couch arm. The pieces of my phone are on the kitchen table where I left them, and Leta is standing over them with hers in her hand, not reading it. How long has she been standing like that?
->
-> I get up and take her old laptop off the shelf. I don't open it. I carry it into the kitchen and set it down on the table next to the pieces, in front of her, lid shut.
->
-> "They have two faces now. Mine and the candle woman's. Leah Turner. She put her hand on his shoulder and that's all she did." I keep my fingers flat on the lid. "I can't see if my recording is still up. Can I look on this? I'll look at that and at what they're saying about her. I won't post anything. You can watch me do it."
-
-**What happens.** She lets him, and watches. His recording is still up, under his name. The cost is everything written underneath it, and he reads a good deal of that before she closes the lid.
-
 ### Bellatrix
 
 > I open my attention and let the fear go. It was mine to study and I kept it burning in him all night to do it. I log that. I log that the log does not sit level.
@@ -2654,11 +2580,6 @@ The vigil gathers.
 > I breathe once, slow, before I move. Then I sit down on the arm of the couch beside Korede and tell him plainly: the accounts are asking for his name and a woman's, and that woman is probably me. I won't let him find it out from a screen, alone. Fear is the weapon; I'm not letting them load it in my own living room. I ask him to stay inside with me today, and I text Tess three words: "Come home. Explain."
 
 **What happens.** Korede stays in and Tess comes home. The cost: she has guessed wrong about the second face, and by the end of the morning she is carrying a secret that is not hers to tell.
-
-### Korede
-> I get up off the couch and pick my broken phone off the counter, turn it over, press the button anyway. Nothing. So I ask Leta for her laptop and sit back down with it on my knees. My recording of the broadcast is still up. I want a copy saved somewhere that isn't the internet before those accounts get it pulled. They're asking for my name. Fine. But they don't get to say what happened last night. And I'm listening to Tess. Why does someone with a desk job have a file like that?
-
-**What happens.** The recording is saved where nobody can take it down. And he was in the room, listening, when Tess answered his question.
 
 ### Victor
 > I set my phone on the table between us, where Leah can read it, and I answer all of them at once. One message: "Two faces are going around. You know both. If anyone asks you for a name, you give them mine and nothing else. Stay close to each other today. I'll come to you." Last night I called these people by name and they held a line. This morning, names are what's being hunted. I can't protect everyone, and I can keep hers out of their mouths. I press send.
@@ -2782,18 +2703,6 @@ The vigil gathers.
 > "I'm not asking you who anyone is," I tell Tess. "That was yours to give, and you gave it. A man got named today. Tell me what he needs from people like us, and I'll put forty of them on it."
 
 **What happens.** The chat does not hold. By the time her message lands, two people have already posted Victor's name in it, asking if it is true, and one has shared the picture. And Tess cannot tell her what the man needs without saying how she knows him. Leta has forty people and nowhere to put them.
-
-### Korede
-
-> I drag the bar back to where the men come through the crowd. Their faces first, then the one holding my picture. I filmed it in that order on purpose. I write the time on the back of my hand. Then I go looking for Mr. Hernandez in the frames around it, and I write those times down too.
->
-> The accounts say he organized it. Why does the man who moved a chair for me get the name, and the ones who walked in get nothing?
->
-> I don't post it. Last time I posted first and told Leta after. I pick the laptop up, still open, carry it down the hall and set it on the kitchen table between them.
->
-> "Tess. You read out their handles. I have their faces, with times. Can you match them before I put this anywhere?"
-
-**What happens.** Tess matches them: three of the faces that came through the crowd belong to handles in her file. The cost: Leta, at the counter, watches her brother's "day in" turn out to have been six hours of frame-by-frame.
 
 ### Bellatrix
 
@@ -3176,20 +3085,6 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 **What happens.** The chat gives her the hour. Forty people wait, and nobody posts a guess.
 
-### Korede
-
-> I drag the bar to the last minute and stop it before it can run again. I've watched it enough. He stops. He reaches out. He goes down on one knee. Nobody within six feet of him except Leah Turner, and she hasn't touched him yet.
->
-> At noon he's going to say what happened to him. After that there's his version and everybody repeating it, same as the shot. Why did I sit on this all night?
->
-> I turn the laptop around on the table so the screen faces Leta and push it past her tea. I keep one finger over the key.
->
-> "Before he talks. Watch the last minute and count who's near him. I haven't posted it. I haven't shown anyone, not even Tess. Tell me what you see. Then tell me what we do with it before noon."
->
-> I press play.
-
-**What happens.** She watches it through once and counts: nobody within six feet, and the candle woman's hand is still at her side when he starts to go down. She says so. The cost is the hour itself. Three people have to say yes out loud, one of them is on a call, and noon is closer than it looks.
-
 ### Bellatrix
 
 > Three names. I opened my hand on that. I log it, and I log that I have gone back to the entry four times since.
@@ -3396,20 +3291,6 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 **What happens.** He is not in his room. She is sitting against an empty doorframe, saying the careful thing she prepared to nobody, when she hears the laptop set down on the kitchen table.
 
-### Korede
-
-> I read it twice. Polite. A real name at the bottom. Without cameras. Why would a man who put out every angle himself want the one room where nobody is recording?
->
-> The cursor is in the reply box. I take my hands off the keys.
->
-> Leta said nothing leaves the kitchen until all three of us say so, out loud. I posted anyway, and she spent her afternoon keeping my crowd off the road. She hasn't said a word to me in an hour.
->
-> I carry the laptop down the hall, open, and set it on the table in front of her with the message showing. I stay standing.
->
-> "I broke your rule today. I'm not breaking it twice. His campaign wants me alone, no cameras, before the rally. I haven't answered. I won't touch it until you say so, out loud. Tess too."
-
-**What happens.** He says his piece to an empty kitchen and she comes in on the last of it, and what she sees first is the screen: Kain's campaign, a real name, a reply box with the cursor in it. She does not hear "I haven't answered." She closes the lid. "Go to bed." He does. Neither of them has said what they meant to.
-
 ### Bellatrix
 
 > Three times late. I log the count and nothing else about it.
@@ -3535,18 +3416,6 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 **What happens.** They meet in the hallway, her with the shut laptop, him with empty hands, and this time she lets him finish. She believes him. The cost: she has to tell him she assumed the worst, and the chat has now waited forty minutes with Kain's rally on every screen. She tells him the idea: their block, her name, no stage.
 
-### Korede
-
-> A cupboard shuts in the kitchen. Then the tap. She's been up a while. Did she sleep at all?
->
-> I don't go for the laptop. That's what she saw last night, me and that screen and a cursor blinking, and she filled in the rest herself. Why wouldn't she? I posted behind her back twice.
->
-> I open my door and walk down the hall with nothing in my hands. I stop in the kitchen doorway and stay there, on my side of it. The laptop is on the table with the lid shut. I don't look at it.
->
-> "I never answered him. Not last night, not since. I was bringing it to you when you walked in. Open it yourself and look at the sent folder. I'll stand here while you do."
-
-**What happens.** She hears it. Then she opens the lid anyway and looks at the sent folder with him standing there, because he asked her to, and it is empty. It is the cost he offered and she takes it.
-
 ### Bellatrix
 
 > He wrote it on a pad. Bukowski. I log the name. I log that I read it before I answered him.
@@ -3656,11 +3525,6 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 **What happens.** The room says send it, and it goes to the same news desk that ran Ben's log. The cost is the one she named: Jericho now knows she kept half. And asking the room took the morning. Leta's text is still unanswered.
 
-### Korede
-> I don't answer the campaign man. I don't answer the reporters. I screenshot his message, the one saying Mr. Kain would like to meet me privately first, and I carry my phone down the hall to Leta. I hold it out and ask her, "What does he want me for?" She told me a crowd was what he wanted on camera and I gave him one. Now our building is under my post. I am not picking again without her. If I get this wrong, she is the one they come for.
-
-**What happens.** She tells him, and she starts speaking to him again. They hold a screenshot of a campaign asking to meet a seventeen-year-old in private.
-
 ### Leta
 > I breathe first. Four counts in, four out. Then I answer my organizers: no counter-demonstration at his rally. He wants a crowd to point at, and I won't load that weapon for him. Instead I call a resistance practice tonight, in the open, on my own block, in front of the building they keep posting. I write the invitation myself and put my name on it. Korede stays beside me, phone down, learning marshal work. And I text Tess the truth: they have our address, and I'm not hiding.
 
@@ -3762,18 +3626,6 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 **What happens.** She reads it first, as she said she would, and then cannot do the second half. It is a photograph of Korede at his school gate, taken this week, with nothing written on it. She puts it back in the envelope and says, "It's nothing. It's the usual." He has been filming her face the whole time.
 
-### Korede
-
-> My pencil has been on the same problem for ten minutes. The envelope has her name on it in handwriting. Somebody stood at our street door and pushed it under with their fingers. Was it the same hand that rings the bells at three?
->
-> I put the pencil down and take the new phone out of my pocket. I haven't filmed anything with it. I get up, come around the table and stand at the counter beside her, close enough to see the letters. I don't touch the envelope.
->
-> "Don't open it yet. Let me film it first, shut, both sides, the handwriting. Then you open it and I keep filming while you do. If it's nothing, we delete it together. If it's something, we have it from the start, and Tess sees it before anyone else does."
->
-> I hold the phone up and wait for her to say so, out loud.
-
-**What happens.** She says yes, out loud. He has it from the start: the envelope shut, both sides, the handwriting, her thumb under the flap.
-
 ### Bellatrix
 
 > Seven days of reaching, and the string is there each time with nothing at the end of it that obeys. I log the count. I log that I went on reaching after the fourth day told me what the seventh would.
@@ -3827,7 +3679,7 @@ Victor's question hung in the air. Ruth checked her comm. The message had come i
 
 "She said she'd catch up. Treatment ran long."
 
-"That's the third time this week." Tess kept her voice low, but Korede heard it anyway. He shrugged—he didn't know Ahdia well enough to judge. Hadn't seen her at full strength, didn't understand what "treatment" meant or what it cost. To him, she was just the time-freezer who sometimes wasn't there.
+"That's the third time this week." Tess kept her voice low.
 
 "We've done patrols without her before." Ben was already checking his equipment. "FAERIS is still functional."
 
@@ -3929,7 +3781,7 @@ The team stood frozen. Same person. Same street. Completely different reaction.
 
 More people were backing away. Pulling out phones. Whispering to each other.
 
-"We should leave." Korede's voice was quiet. "We're making it worse."
+"We should leave." Leah's voice was quiet. "We're making it worse."
 
 ---
 
@@ -3969,7 +3821,7 @@ The drones formed a barrier, deflecting projectiles without attacking. But the c
 
 "Well they're doing a great job, because I feel pretty dangerous right now!" Victor blocked a thrown bottle with his forearm.
 
-Someone grabbed Korede's arm, trying to pull him from formation. Tess yanked him back, shoving the civilian away—defensive, not aggressive.
+Someone grabbed Leah's arm, trying to pull her from formation. Tess yanked her back, shoving the civilian away—defensive, not aggressive.
 
 The crowd erupted.
 
@@ -3997,7 +3849,7 @@ Ruth's voice was steady even as her heart pounded. "Ryu, we need extraction. Tra
 
 Thirty seconds felt like thirty years. The mob reached the alley entrance. Someone swung a pipe at Ben. He blocked it—defensive, didn't strike back—but took the hit on his forearm.
 
-"They're going to kill us—" Korede's voice was rising.
+"They're going to kill us—" Leah's voice was rising.
 
 "No." Victor's wasn't. "They're scared. Being MADE scared. Not their fault."
 
@@ -4077,7 +3929,7 @@ Silence settled over the medical bay. The team had faced enhanced criminals, cos
 
 "I know." Tess's anger deflated. "But it sucks that she wasn't there."
 
-Korede spoke for the first time since they'd arrived. "Where was she, though? Really?"
+Leah looked at the floor. "Where was she, though? Really?"
 
 Everyone looked at Ruth.
 
@@ -4307,9 +4159,7 @@ Pause on the line.
 
 The call ended. Tess stood apart from the team, phone in her hand, fear in her chest that she couldn't explain.
 
-Korede was watching her. He didn't know yet that Tess was his sister's girlfriend. Didn't know the weight of what he'd just witnessed.
-
-But he noticed: Tess was terrified for someone.
+Victor was watching her. He noticed: Tess was terrified for someone.
 
 ---
 
@@ -6017,18 +5867,6 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 **What happens.** She is a breath too late to be the one who told him. She has "that was a lie" in her mouth when the screen turns round with the frame already on it, and what was going to be a confession is an answer to a question. Tess has gone. The chat never gets told together. She types "Nobody goes near the Civic Center tonight" on her own, an hour later than she meant to.
 
-### Korede
-
-> The television is on the Civic Center. Every channel I try, the same building. He says her name in every speech now. How many times tonight?
->
-> Tess has her jacket on. Leta is typing with her back to me. Two envelopes I never saw her open. Where does she keep them?
->
-> I open the old laptop and find the frame. I've had it two weeks. A gate, a figure, my backpack. I turn the screen toward the counter and keep my hand on the lid so nobody can shut it.
->
-> "Leta. Look at this before Tess goes. It's the first envelope, in your hand. That's my bag. You said it was the usual. I've been walking to school a different way for two weeks and I never told you why." My fingers press down on the lid. "What was in the other two?"
-
-**What happens.** He gets it. Laptop turned, hand on the lid, and she tells him what was in the other two: the gate again, and the bus stop. He was right for two weeks and now he knows it.
-
 ### Bellatrix
 
 > Two weeks of waiting for a door to close behind him. None has. I log the count, and I log that waiting was the easier entry to write.
@@ -6225,18 +6063,6 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 **What happens.** Frame before, frame, frame after, station, clock: it holds every way she turns it. She says what happens to it, out loud. It stays in this room tonight, and it goes to one person, Tess, from Leta's phone. Tess's phone lights on a roof at eleven.
 
-### Korede
-
-> I don't touch the trackpad. The frame stays where I stopped it: the jacket on the stage, the car behind it, the hand, the cuff. Beside it I put the podium from a minute and a half earlier. Same cufflink. Whose hand fixes a sleeve while a man is lying under a jacket?
->
-> It isn't my recording this time. Every station ran it. Anyone could find it tonight.
->
-> I slide the laptop across to her side of the table and take both hands off it, flat on the wood where she can see them.
->
-> "I haven't sent it anywhere. Two frames, the stations' footage. Look at the cufflink on the podium, then the one at the car. Tell me if I'm seeing it. Then you say what happens to it, out loud."
-
-**What happens.** She looks, and she sees it, and she says so. For the first time something he found goes somewhere because two people said yes out loud.
-
 ### Kain
 
 > I unfold the page under the reading light and go down it once. My hand, my capitals, the way I cross a seven. I have no morning in which I wrote it. I don't say so to the man beside me, and I don't let my eyes stop on any line long enough for him to see it. I fold it along its own crease and put it back inside my jacket, against the phone that has nothing to say tonight.
@@ -6346,18 +6172,6 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 **What happens.** She reads the card through and cannot answer him out loud, as she promised to. It is good, and it is exactly the kind of thing she has told him twice not to do without Tess, and Tess is not here. She says, "Not yet. Not without her," and hears how it sounds. The card stays face up by the saucer.
 
-### Korede
-
-> The card is face down by her tea. Which station's wide shot, the time on the clock, where in the frame to look, the podium shot to put beside it. My name isn't on it anywhere. Is that what kept me up?
->
-> The last time my name was on something, they passed my school photo around and walked into her vigil holding it.
->
-> I turn the card over with one finger and push it across the table until it touches her saucer. Then I take my hand back.
->
-> "It's directions. No recording of mine, no name. Anyone can follow it on footage they already have. Thirty people are coming at ten. If each of them finds it for themselves, it isn't the boy saying so. Read it. Then say if it goes out like that, out loud."
-
-**What happens.** She reads it and does not say yes. He hears "not yet" for the third time in three weeks and goes back down the hall.
-
 ### Kain
 
 > I don't ring. Eleven points came in overnight without her, and a man that far up doesn't ask leave to make an offer out of his own office.
@@ -6429,11 +6243,6 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 
 ### Leta
 > I breathe once, low, and open the organizers' thread. I write: "Ten o'clock, my front room. Come in pairs, come past the posted men with your faces up. We were silent last night because forty people got crushed at that exit and I won't spend ours the same way. Today we speak." Then I put the kettle on and tell Korede the frame stays in my hands until Tess answers me, and that he sits beside me at ten. Fear is the weapon. I won't let them load it with my brother's name.
-
-### Korede
-> I pull the station's public stream up on my laptop again and write down everything a stranger would need to find the frame without me: which station, the timestamp, the frame count from the moment the body drops, the corner of the picture where the hand comes out of the car. I put it on one index card and carry it to Leta. I'm not posting. Last time I picked alone and our building paid. But wait can't mean lose it. Why does nobody else see this? If she says go, it's ready.
-
-**What happens.** Tess's text arrives during the ten o'clock meeting and Leta says go. Thirty people leave her front room with the directions on Korede's card, and by half past eleven the city is finding the frame for itself on the stations' own footage. The cost falls on Korede: it goes out as a set of directions anyone can follow, and nobody will ever know he was the one who found it.
 
 ### Eidolon
 > I take my weight off the steady man. His fear for children holds itself up; it does not need me. I settle on the woman beside him and find what is already in her: the fear of choosing wrong. Two offers on the table, and she has a third choice nobody else carries, whether to say aloud what she felt. I turn that one fear up, slow, the way she would turn it herself. She has felt me from outside. I want to know if she can tell me from the inside. A named thing can be refused.
@@ -6528,20 +6337,6 @@ The cage became visible. Different from the one holding Ahdia Bacchus. Same bars
 > I pull her chair out and sit down across from it.
 
 **What happens.** Tess sits down in the chair and starts where she was asked to start, with the night of the vigil, and does not stop until Leta has run out of questions. All of it. The five names, the suits, what the finger is for. Leta listens first, as she said she would.
-
-### Korede
-
-> The stranger says "I noticed" four times. I count. Two hundred thousand people are reading how somebody else found the cuff. I wanted no name on it. So why does my thumb keep going to the reply box?
->
-> I lock the phone and put it in my pocket.
->
-> The street door. Tess on the stairs, then Leta's voice, low. He didn't say her name today. He said another one, and I have never heard it before. Does that mean he's finished with her, or that he's saving her?
->
-> I go down the hall and stop in the front room doorway with my hands empty.
->
-> "Tess. It went out and nobody's looking at this building. I'm not going to say it was me." I look at Leta, then back at her. "Who is Ben Bukowski? Why did he pick him today and not her?"
-
-**What happens.** He gets a straight answer: Ben Bukowski is the big man with the bad ribs who was at the vigil with the older nurse, he is one of them, and Kain picked him today because Ben has the film of two of him. The rest he hears from the doorway, and then from a chair, because Leta pulls one out.
 
 ### Kain
 
@@ -6721,16 +6516,6 @@ Three days after round 15.
 > I keep my hands on his shoulders.
 
 **What happens.** He says it back, word for word, as far as "you don't run toward it." He leaves off the part about filming, and she hears him leave it off, and she sees the shape of the second phone in his left pocket. She has a hundred people to seat. She straightens the vest once more and lets it go.
-
-### Korede
-
-> Water. Tape. The card with the legal number. I press each pocket flat and stop at the left one.
->
-> Every time he has stopped in the middle of a word, everybody filmed his face. So did I. I know that face a frame at a time, and what did it give me? The cuff was never in his face. It was a hand coming out of a car while a thousand phones pointed two feet too high. What were his wrists doing the first time?
->
-> I take the cheap phone out. I have never filmed with it. I open the camera, turn my left arm over on the table and hold the lens low, where a sleeve ends. I press record on my own wrist and count ten seconds, to see what this phone keeps at that distance.
-
-**What happens.** Ten seconds of his own wrist, and what the cheap phone keeps at that distance is a brown blur and the sound of his sleeve. It cannot focus that close. He watches it twice. He does not know yet how far back he would have to stand, and Leta is calling the rows.
 
 ### Kain
 
@@ -6912,20 +6697,6 @@ Three days after round 15.
 
 **What happens.** He cannot look at a face without looking past hers, and she walks the whole length with him, saying good morning to each neighbour by name. Halfway along he stops writing. The line breathes in fours behind her like something practised, because it is. Nobody leaves.
 
-### Korede
-
-> That's him. Third from the corner, clipboard, lanyard. At the vigil he was the one holding my picture. Tess and I put a handle to that face with the times written on the back of my hand. What is he writing down? Names? Who is he an observer for?
->
-> He looks at me again. That's three.
->
-> My left hand is already at the pocket. I take the cheap phone out and I don't open the camera. Leta told me not to film and I filmed, and she hasn't said one word about it since.
->
-> I walk the four steps to her and put the phone in her hand, screen dark.
->
-> "You hold it today. The man with the clipboard, third from the corner. He walked into your vigil with my photo. Tess has his handle. What do you want me to do, out loud?"
-
-**What happens.** She closes her hand on the phone and it goes into her coat. "Out loud? Stand at the door where they come out. Say good morning, and thank each one by name if you know it. Let him watch you do it." He does it for three hours. The clipboard man looks at him a fourth time and then does not look again.
-
 ### Kain
 
 > I don't watch it a twelfth time. I turn the screen face down on the desk and hold both hands out over it, flat, until I've counted ten. They stay where I put them.
@@ -7041,18 +6812,6 @@ Three days after round 15.
 
 **What happens.** Her voice goes on the second count. She has been using it since before seven, and what comes out at the back of the line is a croak that does not carry past the first ten people. The newest faces were not in the rows last night and do not know what the open hand is for. They look past her at the silent men. Six of them step out of the queue and walk away, the first to leave it all day.
 
-### Korede
-
-> His phone is low, at his belt, the way I held mine against this vest. Did he learn that from me? Ten feet. He isn't hiding it.
->
-> My right hand wants the pocket. I know what I'd get: his face, the row along the kerb, the time. I have his face already, with times. What would one more do, except give him a boy pointing a phone at a polling place?
->
-> I keep both hands where the queue can see them. I thank the woman in front of me by her name and hold the door for her. Then I turn my whole body toward him, square, chin level, so his lens has all of me and the vest.
->
-> "Good afternoon. I'm Korede. You have my picture already. I've been thanking everyone by name today. What's yours?"
-
-**What happens.** The man does not give a name. He keeps the phone where it is and says, pleasantly, not loudly, "Korede Owolowo. Seventeen," and then the number of the building and the floor. Then he goes back to saying nothing. Korede's right hand is in his pocket, round his own phone, before he knows he has moved it. He does not take it out. Not yet.
-
 ### Kain
 
 > Holding. A woman doesn't tell you the leash is off today unless it was on yesterday. I put the word down where I put the page in my jacket, and I don't ring to ask what she meant by it. If today is mine, I spend it.
@@ -7121,11 +6880,6 @@ Three days after round 15.
 > I breathe once, deep, and put the phone away. Then I walk the queue myself, from the doors to the back of the block, slowly, empty hands, face turned toward Kain's cameras. To each stretch of the line I say the same thing: "Breathe through it. Stay in line. Fear is the weapon. Don't let them load it." I asked for the Go Squad because I believe they are worth votes. But these people came out before anyone promised them heroes, and I won't let an hour of waiting teach them to need one.
 
 **What happens.** Nobody leaves her queue. Every person in it at eight o'clock votes. It is the only clean success on the squad's side of the night.
-
-### Korede
-> I stop pretending I haven't seen him. I take my phone out, hold it at chest height where he can watch me do it, and film him filming me: his face, his lanyard, the camera pointed only at me. Then I step half a pace so I'm between his lens and Leta. Last night I hid the phone against my vest. Tonight my name is on it anyway. If he wants me scared out of this queue, he gets recorded wanting it. And Leta said yes first. He doesn't get her too.
-
-**What happens.** That is the footage the man came for: the Owolowo boy in a marshal's vest pushing a phone at an election observer. It is on the accounts before the polls close.
 
 ### Eidolon
 > I go to the five, not the queues. The lines are old work: tired feet, a camera's eye, a vote that feels small. I know how that sounds turned up. This I have never heard: one fear in five chests at the same moment, and all of it pointed at the shut door I cannot read. So I take hold of it where it already lives and turn it up in all five at once. Last night a man answered me with open hands. Tonight I want to hear what their fear knows about the sixth.

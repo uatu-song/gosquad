@@ -1,7 +1,7 @@
 """Build combined/book2_combined.md: the draft's scenes and the campaign's, in one story order.
 
 Draft prose is copied from 6_manuscript/book_2 and that folder is never written to. The only changes
-to it are the ones in MCC (Joe's ruling T-0604) and WITHHELD (his ruling B-0056), plus dropped beat
+to it are the ones in MCC (Joe's ruling T-0604), KOREDE (B-0058) and WITHHELD (B-0056), plus dropped beat
 numbers and dice lines. Every edit must match exactly once or the build stops.
 """
 import re, shutil
@@ -19,6 +19,23 @@ MCC = [
     ("One second: penthouse, screens,", "One second: the MCC, screens,"),
     ("watched a riot from my penthouse", "watched a riot from the MCC"),
 ]
+# Joe, 2026-12-26: "Korede is not on go squad yet. He should barely be in it unless plot centric" (B-0058).
+# Draft chapter 5 had him on the patrol; his lines go to Leah or Victor, or come out.
+KOREDE = [
+    ("Tess kept her voice low, but Korede heard it anyway. He shrugged—he didn't know Ahdia well enough to judge. Hadn't seen her at full strength, didn't understand what \"treatment\" meant or what it cost. To him, she was just the time-freezer who sometimes wasn't there.",
+     "Tess kept her voice low."),
+    ("\"We should leave.\" Korede's voice was quiet.", "\"We should leave.\" Leah's voice was quiet."),
+    ("Someone grabbed Korede's arm, trying to pull him from formation. Tess yanked him back,",
+     "Someone grabbed Leah's arm, trying to pull her from formation. Tess yanked her back,"),
+    ("\"They're going to kill us—\" Korede's voice was rising.", "\"They're going to kill us—\" Leah's voice was rising."),
+    ("Korede spoke for the first time since they'd arrived. \"Where was she, though? Really?\"",
+     "Leah looked at the floor. \"Where was she, though? Really?\""),
+    ("Korede was watching her. He didn't know yet that Tess was his sister's girlfriend. Didn't know the weight of what he'd just witnessed.\n\nBut he noticed: Tess was terrified for someone.",
+     "Victor was watching her. He noticed: Tess was terrified for someone."),
+]
+# The campaign beats where Korede's own turn moves the plot: he records the shot, posts it, is hunted at
+# the vigil, calls the crowd to the academy, finds the second Kain's cuff, films Kain's hands.
+KOREDE_KEEPS = {1, 4, 7, 13, 19, 25}
 # (chapter, first words of a paragraph taken out because it tells the reader what Ahdia is hiding)
 WITHHELD = {
     "03": ["She didn't know yet what that trust would cost her.", "But that was later. That was a different kitchen"],
@@ -29,10 +46,9 @@ WITHHELD = {
 def scene(ch, *names):
     """Return the named '## ' sections of a draft chapter, cleaned of beat numbers and dice."""
     t = (DRAFT / f"chapter_{ch}.md").read_text()
-    if ch == "01":
-        for a, b in MCC:
-            assert t.count(a) == 1, a
-            t = t.replace(a, b)
+    for a, b in {"01": MCC, "05": KOREDE}.get(ch, []):
+        assert t.count(a) == 1, a
+        t = t.replace(a, b)
     out = []
     parts = re.split(r"(?m)^(?=## )", t)
     for n in names:
@@ -59,6 +75,9 @@ def played(n):
     if n == 1:                                     # the draft's own prose is Ahdia's side of this minute
         body, k = re.subn(r"(?ms)^### Ahdia\n.*?(?=^### )", "", body)
         assert k == 1
+    if n not in KOREDE_KEEPS:
+        body, k = re.subn(r"(?ms)^### Korede\n.*?(?=^### |\Z)", "", body)
+        assert k == 1, n
     if n == 28:
         body += "\n" + ENDING.split("### Where the book ends")[0]
     body = re.sub(r" ?The squad's standing on the board is [^.]*\.", "", body)
@@ -138,7 +157,7 @@ JOINS = """
 Places where a draft scene and the campaign tell it differently. The combined file leaves both as written.
 
 1. **The shooting (scenes 5 to 7).** The draft has Ahdia standing in the wings and saving three people. The campaign, on Joe's ruling, has her in the MCC and saving one. *Suggested:* put her in the MCC in the draft scene and keep the draft's rescue.
-2. **The patrol mob (scene 26).** The draft says Ahdia is late from treatment, Korede is on the patrol and Ryu is on comms. In the campaign she is on leave, Korede isn't on the team and Ryu is suspended. *Suggested:* change those lines to fit the campaign.
+2. **The patrol mob (scene 26).** Korede is out of it, by Joe's ruling. Still open: the draft says Ahdia is late from treatment and Ryu is on comms. In the campaign she is on leave and he is suspended. *Suggested:* change those lines to fit the campaign.
 3. **When the squad learns about Eidolon (scenes 26, 40 and 41).** The draft names it after the patrol mob. In the campaign the whole squad learns that something turns fear up only on the day after the two Kains. *Suggested:* keep the earlier reveal and trim the later one.
 4. **Victor's lesson (scene 31).** The draft sets it at Ahdia's penthouse with Leta in the room. In the campaign the penthouse is off limits by then and Leta hasn't met the squad. *Suggested:* move it to Ruth's and take Leta out.
 """

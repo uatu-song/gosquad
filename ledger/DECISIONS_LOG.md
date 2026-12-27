@@ -500,3 +500,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "Yes, try that"
 
 **Coded:** BOOKS B-0057. It is a trial, so the draft files in 6_manuscript/book_2 are unchanged. The assembly is in 5_story_bibles/agent_scaffolds/campaign/combined/. Where each scene sits, and which quieter scenes are kept, are the DM's choices and not ruled.
+
+## 2026-12-26: Korede is not on the Go Squad in Book 2
+
+**Joe, verbatim:** "Korede is not on go squad yet. He should barely be in it unless plot centric"
+
+**Coded:** BOOKS B-0058. Applied to the combined Book 2: his patrol lines in draft chapter 5 go to Leah or Victor or come out, and his own campaign turns are kept only in six beats (records the shot, posts it, hunted at the vigil, brings the crowd to the academy, finds the cuff, films Kain's hands). Which beats count as plot is the DM's reading.
