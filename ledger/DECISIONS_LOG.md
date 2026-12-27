@@ -480,3 +480,11 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "I think we need to move away from the chapter structure and just play out the campaign. And then once we have the whole campaign, we can chop it up."
 
 **Coded:** BOOKS B-0053 (method). Chapters are cut from the finished campaign afterwards; play is not shaped to chapters. How the continuous play runs (replay from the start, or play out inside the ten instances already logged) is not ruled.
+
+## 2026-12-26: Ahdia's side of the campaign is held for Book 3
+
+**Context:** the finished campaign record carried Ahdia's hidden campaign in her steward's turns. Joe asked whether she gets scenes in this book that should be reserved for Book 3.
+
+**Joe, verbatim:** "Remove the entirety of ahdias steward contributions, to be used in book 3." Then, on where it starts: "After Geneva's assassination."
+
+**Coded:** BOOKS B-0054 (Book 2) and B-0055 (Book 3). Instance 1, the assassination itself, keeps her turn. Turns by other stewards that show her side were not ruled on and stay where they are.
