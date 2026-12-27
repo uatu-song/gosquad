@@ -5,6 +5,7 @@ Joe is the teacher, Claude is the DM, the thirteen character stewards are the cl
 ## DM notes (Joe's standing asks for the campaign)
 
 - 2026-12-27: "include a scene where dr. Jericho is at least name dropped as the CADENS chief science officer." Scene not placed yet. (ruling)
+- 2026-12-27, on that mention: "Try to make it somewhat load bearing." Something in the plot has to depend on it. Joe has no scene in mind; the DM proposes one. (ruling)
 
 ## Instance 1: Geneva falls
 

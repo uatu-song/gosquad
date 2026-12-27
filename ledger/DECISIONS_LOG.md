@@ -458,3 +458,7 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "Dm notes, include a scene where dr. Jericho is at least name dropped as the CADENS chief science officer."
 
 **Coded:** a ruling row on THR-JERICHO-AMBITION for Book 2 (chapter not placed), and a DM note at the top of the campaign log. Which scene is not ruled.
+
+**Joe, same day, asked whether he had a scene in mind:** "I don't. Try to make it somewhat load bearing."
+
+**Coded:** a second ruling row on THR-JERICHO-AMBITION: the mention of Jericho as chief science officer must have something in the plot depend on it. Placement is for the DM to propose.
