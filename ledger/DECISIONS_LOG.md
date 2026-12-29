@@ -1020,3 +1020,9 @@ Claude offered three Black pieces that work unseen: the dark bishop from f8 (nev
 Ruled: Jericho is the invisible hand of Book 2's structure; the reader is given no clue. Whether the three pieces logged for Eidolon (B-0138) pass to Jericho or he gets pieces of his own is not said; asked.
 
 **Coded:** BOOKS B-0139.
+
+## 2026-12-29: Jericho plays both sides
+
+**Joe, verbatim:** "Actually, he's playing both sides--he has no loyalty to Kain or Bellatrix. He's an opportunist, looking to become a god."
+
+**Coded:** BOOKS B-0140.
