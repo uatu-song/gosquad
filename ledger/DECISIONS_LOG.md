@@ -812,3 +812,13 @@ So through all of Book 2 Korede does not know who the Go Squad are, Tess include
 **Joe, verbatim:** "Back to the move list in the map of events. we need to understand the impact of every move so that we know to metaphorically represent it. The extent of the metaphor is unlimited. It just needs to reflexively impact the next move or the overall game. Kind of like studying the strategies of old civil wars or something and trying to tell a story about how this event eventually came back to bite them or allowed an opportunity to emerge or something. That's supposed to be what this method should naturally provide."
 
 **Coded:** BOOKS B-0109.
+
+## 2026-12-29: Book 2 as a whole: the beginning and the ending are the same struggle
+
+**Joe, verbatim:** "Okay, so let's take how I approached chapter 1 and apply it to the whole book. We know what the beginning is now, and the ending is essentially the same struggle that Paridi is demonstrating, but Adia executes it to the fullest, beyond the fullest, because she goes to the extent of becoming the benevolent dictator, using her powers for good, but morally and ethically and philosophically dubious."
+
+("Paridi" = Korede, "Adia" = Ahdia; sent from his phone.)
+
+Whole-book method: fix the start (chapter 1), fix the end, then find the bridge in conversation.
+
+**Coded:** BOOKS B-0110.
