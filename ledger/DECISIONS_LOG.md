@@ -630,3 +630,9 @@ Same policy as Book 1's ratified triplets (BOOK1_TRIPLETS.md: piece-fate is not 
 **Working rule for Book 2's game:** one move per turn. Claude lays out what the board does on that move and stops. Joe says what it means in the story before the next move is touched.
 
 **Joe, verbatim (move 1, on Black's reply):** "In this case, we don't need to know what black is doing, just that they're doing it, as far as what we write."
+
+## 2026-12-29: Book 2 game, moves 1 to 5
+
+**Joe, verbatim:** "So, it's a standoff of sorts--the calm before the storm, neither side really gaining an edge. So, five moves means five character moments."
+
+Joe's reading of moves 1 to 5 of Book 2's game. Each White move is one character moment. Which characters is not yet ratified.
