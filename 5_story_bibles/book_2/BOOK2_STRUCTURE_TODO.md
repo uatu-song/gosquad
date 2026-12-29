@@ -14,7 +14,7 @@ Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also re
 - 8: the fear is first felt (Eidolon's pin).
 - 9 and 10: Bourn comes to Ruth; her bishop frees the pinned knight.
 - 11: Jericho's seeming help, explaining Eidolon; suspicion on Tess.
-- 3, 14, 16: Ben follows the money. Move 16 is NOT Eidolon being found (B-0198); its reading is open.
+- 3, 14, 16: Ben follows the money. At 16 his evidence lands and Kain turns it into 'conspiracy theory'; Ben is discredited. At the merge Tess's overheard line clicks for him (B-0199).
 - 12, 15, 17: Ahdia appears to go quiet.
 - 13 to 16: first, partial coming-together; the squad is confident too early.
 - 18: Korede's part ends.

@@ -1460,3 +1460,11 @@ Not chosen between. Held as (1), which needs no new assignment; (2) stays availa
 So Claude's reading of move 16 as "Eidolon is found" (by the knight) does not stand. The naming and explaining is Jericho's, at 11. Move 16 needs a different reading.
 
 **Coded:** BOOKS B-0197, B-0198.
+
+## 2026-12-29: Ben's arc is set
+
+Claude offered: at move 16 Ben's money trail produces hard evidence and he puts it out; Kain turns it at once into "conspiracy theory" (the draft's "Fear eats facts"); Ben is discredited; at the merge he is the one for whom Tess's overheard line clicks.
+
+**Joe, verbatim:** "done, that's actually all that's needed from him--and we can include him in any fight scenes that make sense to include him."
+
+**Coded:** BOOKS B-0199.
