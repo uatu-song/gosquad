@@ -774,3 +774,11 @@ Clarifies B-0098: the difference between how Korede talks on camera and how he t
 **Joe, verbatim:** "Chapter 2 ends with the squad having completed their work and leaving the protesters able to escape detainment from the riot gear cops."
 
 **Coded:** BOOKS B-0103.
+
+## 2026-12-29: Book 2 chapters 1 and 2 together are move 1 of the game
+
+**Joe, verbatim (after laying out chapters 1 and 2):** "And all that can still count as the opening move of the chess match."
+
+So a move on the board is not one chapter; one move can span several chapters. Move 1 (d4, Ahdia unseen at the center, B-0081) covers chapter 1 (Korede, the march, the pile) and chapter 2 (the squad in action, the protesters get away).
+
+**Coded:** BOOKS B-0104.
