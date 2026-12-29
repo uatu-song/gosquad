@@ -1310,3 +1310,9 @@ Idea ("Maybe"); no row.
 **Joe, verbatim:** "Maybe the Go Squad discover the clone factory that's the epilogue of book 1 and Ruth's hand is on a detonator of some kind. She could wipe him out. He prevents her from doing that by drawing people to his base."
 
 Idea ("Maybe"); no row.
+
+## 2026-12-29: Correction: the detonator is not Ruth's failure; Kain takes hostages
+
+**Joe, verbatim (correcting Claude, who read the detonator as Ruth's failure as a leader):** "No, I think it's not a failure, I don't think she thought Kain would do that. She was going to end him and his clone factory in this possible outcome. He needed to just move but instead he does something she didn't choose or want, which is essentially take hostages."
+
+Still inside the "possible outcome" (idea); no row. Do not read Ruth's readiness to destroy Kain and the factory as a moral failing.
