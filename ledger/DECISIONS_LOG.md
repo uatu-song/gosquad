@@ -612,3 +612,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "We don't have a PGN anymore because of my ruling about using this one as the one for the whole series arc. So we need one that reflects a somewhat muted victory--this is the empire strikes back good guys taking a beating book. The backdrop is a city protesting the police for the days and weeks this book takes place within."
 
 **Coded:** BOOKS B-0077 (the 17-move game is the series-arc game, not Book 2's; this supersedes B-0050..B-0052 for Book 2), B-0078 (Book 2's game must show a somewhat muted victory after the good guys take a beating), B-0079 (backdrop: the city protests the police through the days and weeks of the book).
+
+## 2026-12-29: Book 2's game
+
+**Joe, verbatim, on the 36-move game he pasted on Dec 25 (White wins without checkmate after losing the queen), with the squad as White:** "fine, use it, reassign characters"
+
+**Coded:** BOOKS B-0080. Game saved at 5_story_bibles/book_2/book2_game.pgn. Piece assignments proposed the same night are proposals until Joe ratifies them.
