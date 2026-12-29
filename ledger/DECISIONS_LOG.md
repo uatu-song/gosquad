@@ -572,3 +572,11 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "the d and d stuff is just to determine the condition in which characters arrive at the next point on the move map."
 
 **Coded:** BOOKS B-0070. The dice do not make plot. The move map (studs pinned to moves, triplets, move ownership) sets where the story goes; the D&D play only settles what state each character is in when they reach the next point. The 17-move campaign was run without a move map, triplets or move ownership, so it does not follow this method.
+
+## 2026-12-29: How Joe's Book 2 opens
+
+**Joe, verbatim:** "mine started with a focus on the people of Caledonia and the actual protest march. The Go Squad don't make an appearance until the cops start assaulting the protesters."
+
+**Joe, verbatim:** "Then we see them in action, and how they operate."
+
+**Coded:** BOOKS B-0071. This describes Joe's own opening, which is not in the repo. Every chapter 1 in the repo opens on Ahdia at her screens (generated October 2025 per Chapter_1_STRUCTURE.md); Joe does not accept that opening.
