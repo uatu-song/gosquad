@@ -1292,3 +1292,9 @@ Ideas ("could", "maybe"); no row.
 **Joe, verbatim:** ""The crowd's mistake" is a mistake from the hand that controls them: either Eidolon, Kain or both."
 
 **Coded:** BOOKS B-0182.
+
+## 2026-12-29: Idea: Kain's shield is what saves the people
+
+**Joe, verbatim:** "Maybe the people were being threatened, they were all going to be killed somehow, but due to the need for shielding, Kain uses them as a shield, as you suggested, which effectively saves them all from harm."
+
+Idea ("Maybe"); no row.
