@@ -1004,3 +1004,11 @@ Ruled: Leta's death belongs to Book 3. This withdraws the tentative assignment o
 Ruled: a second march or demonstration, on the day of the ruling that Webb will not be indicted; another riot. Idea ("maybe"): this is where the mob turns on Victor, in place of the routine patrol.
 
 **Coded:** BOOKS B-0137.
+
+## 2026-12-29: Eidolon's triplet in Book 2's game is the hidden one
+
+Claude offered three Black pieces that work unseen: the dark bishop from f8 (never captures; pins at 8, watches from 11, taken at 16), the knight from g8 (sits on f6 from move 2 to 20, then takes White's queen at 26), and the a-pawn (one move at 13; White's bishop leaves its post to take it at 21).
+
+**Joe, verbatim:** "hidden is better, no?" and then, asked whether to log the three as Eidolon's triplet: "do it"
+
+**Coded:** BOOKS B-0138.
