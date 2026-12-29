@@ -860,3 +860,9 @@ Red herring assigned by Joe.
 Refines B-0115: Ben's part of the assassination investigation is the money trail, and the draft's direction for him stands. The split among the others is "could" (idea, not ruled).
 
 **Coded:** BOOKS B-0116.
+
+## 2026-12-29: The convergence of everyone's investigations is a moment Joe values
+
+**Joe, verbatim:** "Moment everybody's investigations and character arcs merge to coalesce everything is one of the moments that I think were powerful in the early drafts."
+
+In the draft this is chapter 16 ("Team Convergence"), set up by the near-misses in chapter 13. Logged as his assessment; he has not yet said "goes in," so no anchor row.
