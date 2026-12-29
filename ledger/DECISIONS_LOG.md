@@ -1026,3 +1026,13 @@ Ruled: Jericho is the invisible hand of Book 2's structure; the reader is given 
 **Joe, verbatim:** "Actually, he's playing both sides--he has no loyalty to Kain or Bellatrix. He's an opportunist, looking to become a god."
 
 **Coded:** BOOKS B-0140.
+
+## 2026-12-29: Jericho's pieces come from both sides of the board
+
+Claude offered: a hand on each side. White's a-pawn (11.a3 looks helpful, chasing Eidolon's bishop, and is the move that lets the squad's winning position slip), and Black pieces that never act and are still standing at the end (the king, the b-pawn, the f-pawn).
+
+**Joe, verbatim:** "yup, works for me. That will hopefully make his heel turn in future books less retrofit and improvised"
+
+Claude's reading, to be confirmed: Jericho's three = White a-pawn, Black b-pawn, Black f-pawn (the Black king left free). Eidolon keeps B-0138.
+
+**Coded:** BOOKS B-0141.
