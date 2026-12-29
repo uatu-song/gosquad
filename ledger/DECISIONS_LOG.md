@@ -1574,3 +1574,11 @@ Claude had said the conspiracy was heavier than the theme needs.
 **Joe, verbatim:** "The conspiracy is heavy because we're naming it for planning, but the story isn't going to do that. The narrative won't reveal the machinations, just the blindness of the characters being put through it."
 
 **Coded:** BOOKS B-0211.
+
+## 2026-12-29: Ruth in Book 2 is doubt, failure, perseverance; she embodies leadership in Book 3
+
+Claude had said Ruth's turn leans on other people and she could read as lucky.
+
+**Joe, verbatim:** "She reads as lucky (Ruth) by the end of book2 is okay because she fully embodies leadership in book 3. In book 2, it's doubt, failure, and eventually perseverance"
+
+**Coded:** BOOKS B-0212. Note: B-0075 (same day, earlier) says the Book 2 climax is that Ruth "accepts leadership and finally embodies it". Read together as: she accepts and keeps going in Book 2, and fully embodies it in Book 3. Joe to correct if that reading is wrong.

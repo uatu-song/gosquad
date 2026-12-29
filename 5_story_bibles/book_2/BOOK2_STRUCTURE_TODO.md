@@ -73,3 +73,4 @@ Ratified: Korede = d-pawn. Ahdia = queen, b-pawn, c-pawn (B-0179). Eidolon = Bla
 - Telling order (B-0210): the scenes may be told out of move order, as Book 1 played with time. Allowed, not required.
 - Every move 1-36 now has a placeholder.
 - Narration (B-0211): the conspiracy is named for planning only. The page shows the characters' blindness, never the machinations.
+- Ruth (B-0212): Book 2 is doubt, failure, and eventually perseverance. Reading as lucky at the end is fine; she fully embodies leadership in Book 3.
