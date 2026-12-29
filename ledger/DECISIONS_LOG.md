@@ -1068,3 +1068,12 @@ Stated as fact: Eidolon is an agent of Bellatrix and Kain. Idea ("maybe"): Jeric
 Earlier statement of his on the same subject, 2026-12-20, about dictators vanishing early in Book 2: "Instead of this early on, start smaller, like a regime army succumbing to a protest despite superior numbers." Not reconciled here; told to Joe.
 
 **Coded:** BOOKS B-0145.
+
+## 2026-12-29: How the disappearances are dropped: casually
+
+**Joe, verbatim:** "Other methods. "It's trending. Alongside Kim Jong Un missing from normally attended events." "Who cares? He's probably surfing in Maui." Dismissed.
+"Things are so weird these days! Caledonia is under daily siege from the cops and protestors, seemingly, [dictators going missing description], and the weather is just god awful." This one is probably later in the book after a bunch of these details have already been dropped. The more casual the drops of these information the better."
+
+His sample lines are kept here as his own. The second is "probably later in the book".
+
+**Coded:** BOOKS B-0146.
