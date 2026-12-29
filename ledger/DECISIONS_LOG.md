@@ -852,3 +852,11 @@ Red herring assigned by Joe.
 **Joe, verbatim:** "Ben's storyline is supposedly about investigation. I think we've drifted from what the investigation is supposed to be about. He is investigating the assassination through his connections and methods, and it just happens to lead to situations where his political convictions are challenged."
 
 **Coded:** BOOKS B-0115.
+
+## 2026-12-29: Ben follows the money; the others may branch off to find who did it
+
+**Joe, verbatim (after being shown that in the draft the shooting drops out of Ben's hands from chapter 6):** "He truly drops out of his hands, but he is following the money. So it tracks. It could just be the job of the other members of the squad to figure out who exactly it was, branching off into their own parts of the investigation."
+
+Refines B-0115: Ben's part of the assassination investigation is the money trail, and the draft's direction for him stands. The split among the others is "could" (idea, not ruled).
+
+**Coded:** BOOKS B-0116.
