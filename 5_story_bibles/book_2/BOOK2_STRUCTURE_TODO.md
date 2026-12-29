@@ -21,30 +21,32 @@ Each job is small. "Joe" = his call. "Claude" = prep for his call. Nothing is dr
 12. Moves 23 and 30: Tess gets what she came for, then pays.
 
 ## C. Fill the empty moves with side missions
-13. Moves 2, 4, 5: the quiet build-up before the first capture. Needed here (B-0127): one more Geneva scene, besides the convention, that makes the reader like her. Idea: people asking why anyone votes for Kain when she is the better candidate.
-14. Moves 7 and 8: first swap; first pin.
-15. Moves 21 and 22: the door opens; Leta's pawn is taken.
-16. Moves 24 to 26: the enemy has the win and misses it; the queen is lost.
+13. Moves 2, 4, 5: the quiet build-up before the first capture. Needed here (B-0127): one more Geneva scene, besides the convention, that makes the reader like her. Ideas: a scene with Bourn (B-0128); people asking why anyone votes for Kain when she is the better candidate.
+14. Move 7: first swap.
+15. Moves 19 to 22: empty again now that Leta's death is in Book 3 (B-0136). Move 18 still ends Korede's part; how is open.
+16. Moves 24 to 26: the enemy has the win and misses it; the queen is lost (taken by Eidolon's knight).
 17. Moves 27 and 28: the enemy's queen is given away; a bishop takes her and is lost.
-18. Moves 31 to 34: the even race inside Ruth's stretch.
-19. Jericho's name-drop: where.
+18. Moves 31 to 34: the even race inside Ruth's stretch (Jericho's passing appearance at 31).
 
 ## D. Arcs for the characters who don't have one settled
-Settled: Ruth, Korede. Stated by Joe: Ahdia (hidden; way past the line), Ben (the money), Tess (sets up the loss of Leta; Chief Whitford; tied to Korede through the ball, where the corruption is uncovered; B-0121, B-0122).
-21. Leah. 22. Victor. 23. Leta. 24. Ryu. 25. Bourn. 26. Kain. 27. Eidolon (ruled B-0126: the cause of the fear has to be discovered, not named at once; idea: Victor and Leah find it). 28. Geneva and Bellatrix.
+Settled: Ruth, Korede. Stated by Joe: Ahdia (appears to withdraw, a red herring, B-0131; way past the line), Ben (the money), Tess (Chief Whitford; tied to Korede through the ball; B-0121, B-0122), Webb (killed Isaiah, not indicted, kills Leta in Book 3; B-0135, B-0136), Jericho (hidden hand, plays both sides, explains Eidolon; B-0139 to B-0144), Eidolon (agent of Bellatrix and Kain; has to be discovered; B-0126, B-0143).
+21. Leah. 22. Victor (established romance, B-0123; idea: the two of them investigate the fear). 23. Leta (alive at the end of Book 2). 24. Ryu. 25. Bourn (tied to Geneva, B-0128). 26. Kain. 28. Geneva and Bellatrix.
 
 ## E. Pieces
-29. Ratify three pieces per character (only Korede's d-pawn and Leta's move 4 are set).
+Ratified: Korede = d-pawn. Eidolon = Black f8 bishop, g8 knight, a-pawn (B-0138). Jericho = White a-pawn, Black b-pawn, Black f-pawn (B-0141, exact three to confirm).
+29. Ratify three pieces for everyone else.
+29a. Who is the finder: the knight pinned at 8, freed at 9, that takes Eidolon's bishop at 16.
 30. From that, write out who owns which moves.
 
-## F. Staging problems Joe has named
+## F. Scenes and threads still to place on a move
 31. The merge of the investigations: keep it, but it can't feel like a board meeting.
 32. Chapters: none over about 4,000 words, each with its own small plot.
 33. The reader needs to feel the days and weeks of a city in protest.
-33d. Running background to place (B-0145): passing news of dictators disappearing, switched off by whoever is watching.
-33c. Scene to place on a move (B-0137): second march and riot, the day Webb is not indicted. Idea: the mob turns on Victor here.
-33b. Running thread to place (B-0134): the Isaiah Bennett murder, the reason for the protests, cannot be sidelined.
-33a. Running thread to place (B-0130): with Ahdia out of commission the squad goes back to basics, who they were before the powers; Firas haunts Ruth, and the rest grieve too.
+33a. Back to basics without Ahdia; Firas haunts Ruth, the rest grieve too (B-0130).
+33b. The Isaiah Bennett murder cannot be sidelined (B-0134).
+33c. Second march and riot, the day Webb is not indicted. Idea: the mob turns on Victor here (B-0137).
+33d. Passing news of dictators disappearing, dropped casually and dismissed (B-0145, B-0146). Idea: a mission brief from an NPC. Not reconciled with Joe's 2026-12-20 note to start smaller early on.
+33e. The policeman's ball (Tess and Korede), now that moves 19 to 20 are no longer claimed by anything else.
 
 ## G. Kept open on purpose
 - Who shot Geneva (leanings: Jericho; an Ahdia from another timeline).
