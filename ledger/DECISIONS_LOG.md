@@ -682,3 +682,9 @@ Joe's reading of moves 1 to 5 of Book 2's game. Each White move is one character
 Context, his words the same morning about the draft's chapters 1 and 2 (about 8,700 and 10,900 words): "About 10k words in a single chapter is absurd"; "I bet there are currently chapters that are more than 4,000 words."
 
 **Coded:** BOOKS B-0088.
+
+## 2026-12-29: Book 2 chapter 1 is rewritten from Korede's perspective
+
+**Joe, verbatim:** "Or reimagine how the plot is told. Let's rewrite the beginning. Ch 1. Korede's perspective. He's a fan of go squad, no idea who they are. That's just background. He's psyching himself up in the mirror, trying not to be scared, about the march."
+
+**Coded:** BOOKS B-0089. Builds on B-0071 (opening = the people of Caledonia and the march; squad appears when the police assault the marchers).
