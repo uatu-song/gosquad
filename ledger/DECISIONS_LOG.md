@@ -866,3 +866,7 @@ Refines B-0115: Ben's part of the assassination investigation is the money trail
 **Joe, verbatim:** "Moment everybody's investigations and character arcs merge to coalesce everything is one of the moments that I think were powerful in the early drafts."
 
 In the draft this is chapter 16 ("Team Convergence"), set up by the near-misses in chapter 13. Logged as his assessment; he has not yet said "goes in," so no anchor row.
+
+**Joe, verbatim, on that convergence as written in draft chapter 16:** "Yeah, but the way it's currently written is very telly, not showy, so we should reimagine that."
+
+**Coded:** BOOKS B-0117.
