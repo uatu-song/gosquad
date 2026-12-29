@@ -754,3 +754,9 @@ This settles the idea logged earlier (Korede talking to Victor about the Go Squa
 **Joe, verbatim:** "During the march, we describe the city, describe the worst developed parts of Detroit as the stand in, juxtaposed by the gentrified, which symbolizes the disparity in class."
 
 **Coded:** BOOKS B-0100, LOCATIONS LC-0081.
+
+## 2026-12-29: Korede's two voices in chapter 1 are code-switching
+
+**Joe, verbatim (after Claude's evaluation called it "two registers"):** "You missed the code switching that he does."
+
+Clarifies B-0098: the difference between how Korede talks on camera and how he talks to Victor is code-switching, and it is to be written as that.
