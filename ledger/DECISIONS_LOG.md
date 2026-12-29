@@ -600,3 +600,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "The dossiers should basically be every description of the character available. Nearly a book unto themselves each. 1000 words per character is horseshit"
 
 **Logged as the standard for character dossiers and for anything a steward plays from.** A dossier gathers every description of the character that exists. The roughly 1,000-word steward files used for the Book 2 campaign do not meet it.
+
+## 2026-12-29: Book 2's climax and thematic spine
+
+**Joe, verbatim:** "This is why I asked what checkmate was. It needs to match how the book ends or at least the climactic moment. The climax is that Ruth accepts leadership and finally embodies it. Meaning the thematic spine of the book is what makes for good leadership, alongside grief and the things it makes people do; withdraw, overcompensate, or whatever else the various squad members exhibit."
+
+**Coded:** BOOKS B-0074 (checkmate must match the book's ending or climax), B-0075 (climax: Ruth accepts leadership and embodies it), B-0076 (thematic spine: what makes good leadership, alongside grief and what it makes people do).
