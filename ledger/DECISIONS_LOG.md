@@ -1358,3 +1358,11 @@ Idea ("Maybe"); no row. It runs against his ruling of 2026-12-27 (B-0062): "You 
 Ruled: an exception to B-0062 under these circumstances. The squad unmask to the city to counter the fear (see the idea logged just above: it seems to work, then Eidolon stokes fears about who they are). Afterwards the people cannot remember who the Go Squad are. So B-0062's effect holds: the city does not end up knowing their identities.
 
 **Coded:** BOOKS B-0186.
+
+## 2026-12-29: The unmasking has merit, works until Eidolon pivots, and sits near the climax
+
+**Joe, verbatim:** "But it should be an idea that has merit and seems to work until Eidolon pivots in an unexpected way. Also, Ruth is Black so that racist fear is also part of it. I think it makes for an emotionally resonant pivotal scene near the climax and mirrors the first scene about dealing with fear of taking action."
+
+"Near the climax" means Claude's pencilling of the unmasking at move 21 was wrong. It belongs with the trap for Eidolon in the back third (31 to 33). Move 21, the bait, is open again.
+
+**Coded:** BOOKS B-0187.

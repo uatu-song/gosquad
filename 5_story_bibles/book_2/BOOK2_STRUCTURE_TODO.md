@@ -18,11 +18,10 @@ Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also re
 - 12, 15, 17: Ahdia appears to go quiet.
 - 13 to 16: first, partial coming-together; the squad is confident too early.
 - 18: Korede's part ends.
-- 21 (proposed fit for B-0186): the bait. The squad unmask to the city to end the fear; it seems to work; Eidolon turns it to fear of who they are; afterwards nobody can remember their faces.
 - 23: the policeman's ball; Tess uncovers the Secretary of Defense and her father (B-0161).
 - 27 to 29: the merge; Ruth steps up at 29.
 - 30: Tess pays.
-- 31 to 34 (B-0165, B-0185): the second march and riot, the day Webb is not indicted. The squad's trap for Eidolon, on Jericho's plan (31); the mob turns on the squad and wrecks it (33); a line opens to the real Kain (34). Not Jericho's fault as far as the reader can tell.
+- 31 to 34 (B-0165, B-0185): the second march and riot, the day Webb is not indicted. The squad's trap for Eidolon, on Jericho's plan (31), is the unmasking (B-0186, B-0187): it has merit and seems to work until Eidolon pivots to fear of who they are; afterwards nobody remembers their faces; the mob turns on the squad and wrecks it (33); a line opens to the real Kain (34). Not Jericho's fault as far as the reader can tell.
 - 35 and 36: working conclusion (B-0184): Ruth at the clone factory with a detonator, the source Kain in check; he takes the people as hostages instead of moving; that saves them and undercuts Eidolon; she can't finish him. Then Ahdia's room.
 
 ## C. Fill the empty moves with side missions
