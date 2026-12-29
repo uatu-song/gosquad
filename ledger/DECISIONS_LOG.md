@@ -782,3 +782,11 @@ Clarifies B-0098: the difference between how Korede talks on camera and how he t
 So a move on the board is not one chapter; one move can span several chapters. Move 1 (d4, Ahdia unseen at the center, B-0081) covers chapter 1 (Korede, the march, the pile) and chapter 2 (the squad in action, the protesters get away).
 
 **Coded:** BOOKS B-0104.
+
+## 2026-12-29: Method: after a move's chapters are laid out, weigh the move
+
+**Joe, verbatim:** "This is where we refer to the movement where we determine the importance of the move and how it impacts the overall. That is key to using this method."
+
+Method step: once the scenes for a move are laid out, go back to the move on the board and determine its importance and how it affects the whole game.
+
+**Coded:** BOOKS B-0105.
