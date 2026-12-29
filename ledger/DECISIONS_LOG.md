@@ -958,3 +958,11 @@ Ruled: Geneva and Bourn are tied. Series fact stated: the danger of Kain winning
 **Joe, verbatim:** "Another running plot thread is that Go Squad has to go back to basics, because Ahdia is out of commission--it's a chance to relearn what made them who they were before the powers and to reflect on a late character, Firas, who haunts Ruth specifically but it's not like the rest of the team aren't also grieving."
 
 **Coded:** BOOKS B-0130.
+
+## 2026-12-29: Ahdia's withdrawal after Geneva's death is a red herring
+
+**Joe, verbatim (correcting Claude's "once Ahdia withdraws"):** "Withdrawing after Geneva's death is only a red herring because we find out in book 3, she was actually more motivated than ever after that, going on a global political cleansing crusade."
+
+Red herring assigned by Joe. In notes and plans, write that she appears to withdraw; never state the withdrawal as the truth.
+
+**Coded:** BOOKS B-0131.
