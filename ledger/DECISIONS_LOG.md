@@ -1416,3 +1416,9 @@ The quoted line is Joe's own wording ("Something like that"); keep it as his, do
 **Joe, verbatim:** "I just remember one of them being "Paragon Anomaly". Book One was at one point called "The Last Temporalist" but I don't know about that one anymore"
 
 Recollection, not a ruling; no row. Repo check: "BOOK 2: PARAGON ANOMALY" is the banner in 3_ttrpg/scripts/ttrpg_dm_v5.py (line 1393). "Last Temporalist" appears in planning files only as what Ahdia chooses to become at the end of the series, never as a book title.
+
+## 2026-12-29: Idea: Book 1 could be "Paragon Anomaly"
+
+**Joe, verbatim:** "I feel like book one could be "Paragon Anomaly""
+
+Idea ("could be"); no row.
