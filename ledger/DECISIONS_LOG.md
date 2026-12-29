@@ -1566,3 +1566,11 @@ Idea ("What if"); no row. If it holds, it replaces the march moments placed on 2
 **Joe, verbatim:** "Sure. Okay, so now that we have those settled (more or less), this brings up the notion that I had been sitting on until we were done with all the moves. We can mix the order of each of these scenes in ways that book 1 played with time--the same events told from different perspectives, kinda thing. Not saying we should, just that it's allowed."
 
 **Coded:** BOOKS B-0209 (moves 2, 3, 4 = flashbacks to the squad's origins under Firas; replaces the march moments B-0082, B-0083, B-0085 on those moves), B-0210 (the move order is not the telling order; allowed, not required).
+
+## 2026-12-29: The conspiracy is named for planning only; the narrative shows the characters' blindness
+
+Claude had said the conspiracy was heavier than the theme needs.
+
+**Joe, verbatim:** "The conspiracy is heavy because we're naming it for planning, but the story isn't going to do that. The narrative won't reveal the machinations, just the blindness of the characters being put through it."
+
+**Coded:** BOOKS B-0211.

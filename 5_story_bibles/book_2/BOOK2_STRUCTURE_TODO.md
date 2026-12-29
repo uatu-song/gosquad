@@ -72,3 +72,4 @@ Ratified: Korede = d-pawn. Ahdia = queen, b-pawn, c-pawn (B-0179). Eidolon = Bla
 - 2, 3, 4 (B-0209): flashbacks to the squad's origins under Firas, near chapter 2. Replaces the march moments first placed there. Firas's line can be planted here.
 - Telling order (B-0210): the scenes may be told out of move order, as Book 1 played with time. Allowed, not required.
 - Every move 1-36 now has a placeholder.
+- Narration (B-0211): the conspiracy is named for planning only. The page shows the characters' blindness, never the machinations.
