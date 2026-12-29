@@ -22,7 +22,7 @@ Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also re
 - 27 to 29: the merge; Ruth steps up at 29.
 - 30: Tess pays.
 - Back third (B-0165): the second march and riot, the day Webb is not indicted. Open slot on the board: 31 to 34.
-- 29 to 36: Ruth's arc; bailed out by the enemy's mistake; enters Ahdia's room.
+- 35 and 36: working conclusion (B-0184): Ruth at the clone factory with a detonator, the source Kain in check; he takes the people as hostages instead of moving; that saves them and undercuts Eidolon; she can't finish him. Then Ahdia's room.
 
 ## C. Fill the empty moves with side missions
 13. Moves 2, 4, 5: the quiet build-up before the first capture. Needed here (B-0127): one more Geneva scene, besides the convention, that makes the reader like her. Ideas: a scene with Bourn (B-0128); people asking why anyone votes for Kain when she is the better candidate.

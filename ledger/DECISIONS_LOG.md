@@ -1328,3 +1328,11 @@ Idea, continuing the possible ending; no row. Chain as Claude reads it: the peop
 **Joe, verbatim:** "By pulling out people from wherever they are, whatever they're doing, it undermines Eidolon whose entire power is influencing people, individually and as mobs."
 
 Idea, continuing the possible ending; no row. This is the unforced error: Kain, protecting himself, breaks his own side's hold on the crowd.
+
+## 2026-12-29: The ending holds as a conclusion; next question is what Eidolon was doing with the people
+
+**Joe, verbatim:** "So, that's complex enough but trackable as a conclusion. What we need to build is what Eidolon was doing with the people he was controlling. Attacking the Go Squad? by then, the GS have knowledge of Eidolon's existence and impact. Is this climactic scene a result of the bait they set a trap to try to eliminate Eidolon but fail?"
+
+The ending he accepts as trackable (from his messages above, which were logged as ideas): the people are in a danger the squad cannot save all of them from; Ruth goes at the source Kain and his clone factory, hand on a detonator; Kain, who needed only to move, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Held as the working conclusion. The questions in the second half are open.
+
+**Coded:** BOOKS B-0184.
