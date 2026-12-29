@@ -996,3 +996,11 @@ Ruled: Webb's arc. Which book Leta dies in is NOT ruled; Joe asked. Standing sta
 Ruled: Leta's death belongs to Book 3. This withdraws the tentative assignment of her loss to move 22 of Book 2's game (B-0125). The riot in which she is killed, Leah going down saving Korede (B-0124), and the idea of Ruth's hard choice between Korede and Leta go with her death to Book 3. Moves 19 to 22 of Book 2's game are unassigned again.
 
 **Coded:** BOOKS B-0136.
+
+## 2026-12-29: A second march, the day Webb is not indicted
+
+**Joe, verbatim:** "So--there should be a second march/demonstration in the book, the day it's ruled that webb won't be indicted. Another riot--maybe this is the one where the mob turns on Victor. I know I had him doing a routine patrol, but that doesn't need to be the case."
+
+Ruled: a second march or demonstration, on the day of the ruling that Webb will not be indicted; another riot. Idea ("maybe"): this is where the mob turns on Victor, in place of the routine patrol.
+
+**Coded:** BOOKS B-0137.
