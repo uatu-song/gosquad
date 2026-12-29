@@ -798,3 +798,11 @@ Asked whether the d-pawn by itself (out first on move 1, stands 17 moves, acts o
 **Joe, verbatim:** "That's fine. He's not the main character. He's a developing one. He will eventually join the squad, not even in the next book. think by the time he's no longer on the board. And we can also fix that with the triangulation, the triplet pieces, that is. But even if we don't, his story, at least his part in it, can end there."
 
 **Coded:** BOOKS B-0106, B-0107. (His other two triplet pieces are not chosen.)
+
+## 2026-12-29: When Korede learns who the Go Squad are
+
+**Joe, verbatim:** "He discovers who the go Squad are, at least who Tess is, when his sister dies in book 3. But that's the extent of his development as far as joining the team goes."
+
+So through all of Book 2 Korede does not know who the Go Squad are, Tess included.
+
+**Coded:** BOOKS B-0108.
