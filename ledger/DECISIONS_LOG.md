@@ -636,3 +636,9 @@ Same policy as Book 1's ratified triplets (BOOK1_TRIPLETS.md: piece-fate is not 
 **Joe, verbatim:** "So, it's a standoff of sorts--the calm before the storm, neither side really gaining an edge. So, five moves means five character moments."
 
 Joe's reading of moves 1 to 5 of Book 2's game. Each White move is one character moment. Which characters is not yet ratified.
+
+## 2026-12-29: Book 2 game, move 1 (d4) is Ahdia
+
+**Joe, verbatim:** "okay, so Ahdia stepping into the center first can/should be considered metaphorical. She doesn't even need to be mentioned or the character that's focused in the prose--just that she's the center of the storm because she's the thing that is keeping everyone safe with her powers even if it's from the distance of the MCC on the roof of her penthouse."
+
+**Coded:** BOOKS B-0081 (move 1 reading). LOCATIONS LC-0080 (the MCC is on the roof of her penthouse). This also ratifies the d-pawn as Ahdia's piece for move 1.
