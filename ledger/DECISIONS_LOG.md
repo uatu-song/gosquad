@@ -1402,3 +1402,11 @@ Claude had suggested Leah going through a civilian to reach Victor, on camera, a
 The quoted line is Joe's own wording ("Something like that"); keep it as his, do not rewrite it. Shape: it sounds like fortune-cookie nonsense when first heard and becomes useful, and moving, at the moment it is needed.
 
 **Coded:** BOOKS B-0191.
+
+## 2026-12-29: Working title for Book 2: Go Squad: Fear Response
+
+**Joe, verbatim:** "fear response can be the name of book 2. Go Squad: Fear Response"
+
+("can be": a working title, his to confirm.)
+
+**Coded:** BOOKS B-0192.
