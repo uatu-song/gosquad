@@ -768,3 +768,9 @@ Clarifies B-0098: the difference between how Korede talks on camera and how he t
 ("Coridi" = Korede; sent from his phone.)
 
 **Coded:** BOOKS B-0101, B-0102.
+
+## 2026-12-29: Book 2 chapter 2 ending
+
+**Joe, verbatim:** "Chapter 2 ends with the squad having completed their work and leaving the protesters able to escape detainment from the riot gear cops."
+
+**Coded:** BOOKS B-0103.
