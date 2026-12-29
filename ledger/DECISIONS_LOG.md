@@ -1474,3 +1474,11 @@ Claude offered: at move 16 Ben's money trail produces hard evidence and he puts 
 **Joe, verbatim:** "Bourn hired Jericho after the end of Book 1 because he's an expert on the things they deal with: "cataclysms""
 
 **Coded:** BOOKS B-0200.
+
+## 2026-12-29: Moves 19 and 20 are Tess scenes
+
+Claude reported: at 19 Tess's pawn lunges at the visible Kain and misses, opening the king's cover; at 20 Tess's rook leaves the king's side to cover what the lunge exposed.
+
+**Joe, verbatim:** "Sounds like Tess scenes for 19 and 20, impulsive moves that cost the team"
+
+**Coded:** BOOKS B-0201.
