@@ -20,7 +20,7 @@ Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also re
 - 18: Korede's part ends.
 - 19 (B-0203): Chief Whitford, who misses his daughter, invites Tess to the policeman's ball; she brushes him off, thinking it hurts him, and it doesn't.
 - 20 (B-0204): Tess, Leta and Korede talk it over and see the ball as a chance for reconnaissance; she scrambles to accept without looking suspicious.
-- 21 (B-0189): Eidolon's bait. Victor saves Leah by going through citizens, to prove they won't lose each other; it eats him up, into Book 3. Ideas: it is caught on video; the squad turns on one another after.
+- 21 (B-0189): Eidolon's bait. Victor saves Leah by going through citizens, to prove they won't lose each other; it eats him up, into Book 3. Occasion (Joe's idea, held): Victor and Leah are on patrol without Tess, so there is no teleport out. Ideas: it is caught on video; the squad turns on one another after.
 - 23: the policeman's ball; Tess uncovers the Secretary of Defense and her father (B-0161).
 - 27 to 29: the merge; Ruth steps up at 29.
 - 30: Tess pays.
