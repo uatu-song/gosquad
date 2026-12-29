@@ -952,3 +952,9 @@ Ruled: Geneva gets one more scene, besides the convention, before she is killed,
 Ruled: Geneva and Bourn are tied. Series fact stated: the danger of Kain winning is the dismantling of CADENS, and that happens in later books. A scene between the two is "maybe" (idea; it could be Geneva's extra scene, B-0127).
 
 **Coded:** BOOKS B-0128, B-0129.
+
+## 2026-12-29: Running thread: back to basics, and Firas
+
+**Joe, verbatim:** "Another running plot thread is that Go Squad has to go back to basics, because Ahdia is out of commission--it's a chance to relearn what made them who they were before the powers and to reflect on a late character, Firas, who haunts Ruth specifically but it's not like the rest of the team aren't also grieving."
+
+**Coded:** BOOKS B-0130.
