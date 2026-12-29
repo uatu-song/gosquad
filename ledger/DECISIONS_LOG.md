@@ -1546,3 +1546,11 @@ Idea ("Maybe", "idk"); no row. Read as: Bourn revokes Ruth's access; Bourn is th
 **Joe, verbatim:** "So, maybe, in a critical moment, right before she [fill in the action that would be final], time freezes, Ahdia appears, only visible to Ruth, Ahdia says something inspirational or poignant that turns things around for Ruth in that moment, probably something to do with Firas, and then unfreezing time, revealing herself to Kain and Eidolon--Kain orders Eidolon to go after Ahdia, who is sought after by Kain because of Bellatrix's interest in her. I don't know, this is a direction, not the specifics. See what you can modify to make it tigheter"
 
 A direction, his word; no row. Claude's tightening suggestions were given in the thread and are not ratified.
+
+## 2026-12-29: Ahdia can bring someone into stopped time (Book 1 time bubble)
+
+Claude asked whether Ahdia can bring another person into frozen time with her.
+
+**Joe, verbatim:** "She did it in book 1--time bubble"
+
+No new row; this points at Book 1 pages (ch16 "You create the time bubble").
