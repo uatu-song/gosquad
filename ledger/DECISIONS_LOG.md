@@ -594,3 +594,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "And, for people who just picked up book 2, the Go Squad are beating up cops. That's a massive wtf and on purpose. They're anti-establishment. They're vigilantes."
 
 **Coded:** BOOKS B-0073. In the Book 2 opening the squad's first act on the page is fighting the police who are assaulting protesters. The shock to a new reader is intended. The repo's chapter 1, where the squad stands by as a "protective presence" and never fights police, does not do this.
+
+## 2026-12-29: What a character dossier is
+
+**Joe, verbatim:** "The dossiers should basically be every description of the character available. Nearly a book unto themselves each. 1000 words per character is horseshit"
+
+**Logged as the standard for character dossiers and for anything a steward plays from.** A dossier gathers every description of the character that exists. The roughly 1,000-word steward files used for the Book 2 campaign do not meet it.
