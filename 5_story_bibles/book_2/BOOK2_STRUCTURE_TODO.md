@@ -18,6 +18,7 @@ Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also re
 - 12, 15, 17: Ahdia appears to go quiet.
 - 13 to 16: first, partial coming-together; the squad is confident too early.
 - 18: Korede's part ends.
+- 21 (B-0189): Eidolon's bait. Victor saves Leah by going through citizens, to prove they won't lose each other; it eats him up, into Book 3. Ideas: it is caught on video; the squad turns on one another after.
 - 23: the policeman's ball; Tess uncovers the Secretary of Defense and her father (B-0161).
 - 27 to 29: the merge; Ruth steps up at 29.
 - 30: Tess pays.

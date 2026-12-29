@@ -1380,3 +1380,11 @@ Ruled: the squad is not immune; they should be terrified. Spitball (his word), n
 **Joe, verbatim:** "Fear as fuel. Maybe something like that. But yeah, Eidolon's trap is to turn them against one another (maybe) or get them to attack citizens on video (maybe)?"
 
 Ideas ("maybe"); no row.
+
+## 2026-12-29: At the bait, Victor is the one who goes through citizens, to save Leah
+
+Claude had suggested Leah going through a civilian to reach Victor, on camera, as the bait at move 21.
+
+**Joe, verbatim:** "I think it should flip between Victor and Leah on who saves who. Victor saving Leah by going through citizens is a cost that Victor, the community director, pays in an effort to prove to Leah that they won't lose each other. It eats him up afterward, which can follow him into book 3."
+
+**Coded:** BOOKS B-0189.
