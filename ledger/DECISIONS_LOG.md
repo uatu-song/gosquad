@@ -1468,3 +1468,9 @@ Claude offered: at move 16 Ben's money trail produces hard evidence and he puts 
 **Joe, verbatim:** "done, that's actually all that's needed from him--and we can include him in any fight scenes that make sense to include him."
 
 **Coded:** BOOKS B-0199.
+
+## 2026-12-29: Why Bourn trusts Jericho: she hired him after Book 1
+
+**Joe, verbatim:** "Bourn hired Jericho after the end of Book 1 because he's an expert on the things they deal with: "cataclysms""
+
+**Coded:** BOOKS B-0200.
