@@ -716,3 +716,11 @@ How he works a chapter, from this: fix where it starts, then where it ends, then
 **Joe, verbatim:** "who could be streaming or recording himself with his phone to broadcast. Maybe he does have followers. I don't know. It's something very Gen A thing to do. In the past, it might have seemed like virtue signaling, but for his generation, it's just what one does."
 
 Logged as an idea ("could", "maybe", "I don't know"). No ledger row until he settles it.
+
+## 2026-12-29: Book 2 chapter 1, the march itself
+
+**Joe, verbatim:** "take him through the actual march, which would be hours starting from midday to the evening, where they are then confronted by the cops. About a mile before the incident, Lita, who is leading the march, told everyone now's your chance to leave. And most of everybody who followed in the march leaves, only a handful remain to continue the march, essentially knowing that the cops are going to detain them. They still have numbers, but not as nearly as much as when they started the march."
+
+("Lita" = Leta; sent from his phone.)
+
+**Coded:** BOOKS B-0093, B-0094.
