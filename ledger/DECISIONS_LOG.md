@@ -1446,3 +1446,9 @@ Claude gave two ways: (1) the ball is Tess's move and Korede is in the scene; (2
 **Joe, verbatim:** "I think both are valid ways to square it"
 
 Not chosen between. Held as (1), which needs no new assignment; (2) stays available when the triplets are set.
+
+## 2026-12-29: The shooter investigation does not close in; Ruth as CADENS liaison
+
+**Joe, verbatim:** "Track the investigation of the shooter identity--I don't actually see them closing in and it was probably a task that Bourne knew was a long shot given the clean entry and exit of the shooter. But her hope could lie on Ruth who serves as a CADENS liaison and gains access to the headquarters as a secret investigator, keeping an eye out for anyone who she suspects or any other leads she can uncover to provide the team."
+
+**Coded:** BOOKS B-0195, B-0196.
