@@ -898,3 +898,11 @@ Adds to B-0075 (climax: Ruth accepts leadership and embodies it) and answers the
 **Joe, verbatim (shown the moves with nothing on them yet):** "That's why we have all of these side characters to give them side missions that are still load bearing."
 
 **Coded:** BOOKS B-0120.
+
+## 2026-12-29: Tess's Book 2 storyline; tied to Leta's and to Korede's
+
+**Joe, verbatim:** "Tess's storyline takes us to the setup of the emotional loss for when Lita is murdered. So our story arc and Lita's are tied, and it's about also fleshing out the police chief Whitford stuff. Her storyline and koredes are also tied with the policeman's ball and information about government corruption. It's also uncovered through that undercover operation."
+
+("Lita" = Leta, "our story arc" = her story arc; sent from his phone.)
+
+**Coded:** BOOKS B-0121, B-0122.

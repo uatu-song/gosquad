@@ -30,8 +30,8 @@ Each job is small. "Joe" = his call. "Claude" = prep for his call. Nothing is dr
 19. Jericho's name-drop: where.
 
 ## D. Arcs for the characters who don't have one settled
-Settled: Ruth, Korede. Stated by Joe: Ahdia (hidden; way past the line), Ben (the money).
-20. Tess. 21. Leah. 22. Victor. 23. Leta. 24. Ryu. 25. Bourn. 26. Kain. 27. Eidolon. 28. Geneva and Bellatrix.
+Settled: Ruth, Korede. Stated by Joe: Ahdia (hidden; way past the line), Ben (the money), Tess (sets up the loss of Leta; Chief Whitford; tied to Korede through the ball, where the corruption is uncovered; B-0121, B-0122).
+21. Leah. 22. Victor. 23. Leta. 24. Ryu. 25. Bourn. 26. Kain. 27. Eidolon. 28. Geneva and Bellatrix.
 
 ## E. Pieces
 29. Ratify three pieces per character (only Korede's d-pawn and Leta's move 4 are set).
