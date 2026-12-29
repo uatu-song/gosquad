@@ -1212,3 +1212,11 @@ Claude's reading of "that": Isaiah's mini sun tech (B-0164). To be confirmed by 
 **Joe, verbatim:** "So, regarding Ruth's climax, she gets bailed out by dumb luck or an unforced error by the enemy. Who is the enemy in this case? It's the people, who by then it is uncovered that they are being influenced by Eidolon."
 
 **Coded:** BOOKS B-0167.
+
+## 2026-12-29: Eidolon is not gone in Book 2; neutralized only at Book 3's climax
+
+**Joe, verbatim (correcting Claude, who said the fear's source "has already been removed" once Eidolon's pieces are captured):** "Eidolon is gone? No, his presence lingers. He only gets neutralized as a result of Ahdia's dictator show airing on all screens during the climax of book 3."
+
+So the captures of Eidolon's pieces (moves 16, 21, 27) never mean Eidolon is removed. They have to be read as something else: found out, named, a hold broken.
+
+**Coded:** BOOKS B-0168.
