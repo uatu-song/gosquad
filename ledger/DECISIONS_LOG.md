@@ -1091,3 +1091,78 @@ Idea ("Maybe"), not ruled; no row. List given in the thread.
 (Restates his 2026-12-25 statement of Ahdia's Book 3 arc. It is a Book 3 reveal: nothing of it shows in Book 2.)
 
 **Coded:** BOOKS B-0147.
+
+## 2026-12-29: Joe's answers on the to-do list: opening, fits, and the arcs of Leah, Victor, Leta, Ryu, Bourn, Kain, Geneva
+
+**Joe, verbatim (his answers typed under Claude's list; the numbered list lines are Claude's):**
+
+```
+Start here: A. Finish the opening (move 1)
+
+1. Who pulls Korede out of the pile.
+   1. Tess
+   2. It also kinda doesn’t matter.
+2. Whether his phone and stream are in.
+   1. I don’t understand this question. Yes?
+3. The middle of chapter 2.
+   1. What about it?
+4. Whether move 1 still also reads as Ahdia, unseen at the center.
+   1. I thought we said yes to this. Everything is subject to change but we need things to hold places. They may change or not.
+
+B. Rule on the fits I proposed, one at a time
+5. Move 6: Geneva shot.
+6. Moves 9 and 10: Bourn comes to Ruth.
+7. Move 11: suspicion on Tess. Jericho's seeming help now sits on this move too.
+8. Moves 3, 14, 16: Ben follows the money.
+9. Moves 13 to 16: the investigations merge.
+10. Moves 12, 15, 17: Ahdia appears to go quiet.
+11. Moves 23 and 30: Tess gets what she came for, then pays.
+^ I don’t see why not. I suppose, since you’re asking, give me your justifications and reasons for doubt.
+C. Empty moves that need a side mission
+12. Moves 2, 4, 5: the build-up, including Geneva's extra scene.
+13. Move 7.
+14. Moves 19 to 22, empty again now that Leta lives.
+15. Moves 24 to 28.
+16. Moves 31 to 34.
+I need to know what these moves do to change the board.
+D. Arcs not yet stated
+17. Leah, Victor, Leta, Ryu, Bourn, Kain, and Geneva with Bellatrix.
+
+1. Leah
+   1. Her biggest moment is sacrificing her body to save Korede, but I guess that’s in book 3 now if Leta is going to die in that scene.
+   2. The romance with Victor
+   3. Investigates the assassination.
+      1. Part of uncovering Kain’s involvement.
+2. Victor
+   1. Romance with Leah
+      1. This doesn’t have to be tacked on. I think we can make this something that is crowd pleasing. Tricky though.
+3. Leta
+   1. Primarily to set up the emotional toil of her death in book 3.
+   2. Transwoman (representation, no tokenism)
+   3. Leads the protests in Caledonia, making her a target. 
+4. Ryu
+   1. Ahdia support for the CR-7 treatments and intel on dictators. 
+5. Bourn
+   1. Serves as the personal or direct relationship with Geneva.
+   2. Protecting the agency, the election is pivotal for them
+      1. There’s a Secretary of Defense character, also present in book 1 that needs to have an interaction with Bourn to make the threat of the agency being shut down known. 
+6. Kain
+   1. On the election campaign, winning only because of Eidolon’s influence and other cheating measures.
+7. Geneva with Bellatrix
+   1. She dies but that’s just her human avatar. Bellatrix exists remotely simultaneously, mostly because that’s the only way to make it make sense.
+   2. This isn’t made known in book 2.
+   3. Geneva is mentioned as the “what if” that everyone laments, her policies being mentioned that would have changed the world, things that posthumously make her seem like a saint.
+      1. All of this is part of her motivation to create utopias that are always doomed to fail.
+      2. Does she know about the five timelines?
+         1. She does
+            1. Makes her motives that much more confusing but it makes sense given her extradimensional existence.
+            2. She’s using Ahdias across the multiverse to protect her in that moment that always otherwise ends with her being assassinated.
+               1. Even she doesn’t know who keeps doing it.
+                  1. It’s probably Jericho but I don’t know how that fits yet.
+         2. She doesn’t
+            1. She believes blindly that her utopia is possible.
+```
+
+Notes: the fits in B are accepted as placeholders ("I don’t see why not"). Whether Bellatrix knows about the five timelines is left open by Joe (both branches written out). "toil" in Leta 1 read as "toll".
+
+**Coded:** BOOKS B-0148 to B-0160.
