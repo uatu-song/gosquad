@@ -1438,3 +1438,11 @@ Claude's reading, to be confirmed: the first "book 2" is meant as Book 3, since 
 Map note: the ball is held at move 23; Korede's d-pawn leaves the board at 18 (B-0106 said his part "can end" there and that triplet pieces could extend it). Told to Joe.
 
 **Coded:** BOOKS B-0194.
+
+## 2026-12-29: Squaring Korede's last scene with the board
+
+Claude gave two ways: (1) the ball is Tess's move and Korede is in the scene; (2) Korede gets a second piece still on the board then.
+
+**Joe, verbatim:** "I think both are valid ways to square it"
+
+Not chosen between. Held as (1), which needs no new assignment; (2) stays available when the triplets are set.
