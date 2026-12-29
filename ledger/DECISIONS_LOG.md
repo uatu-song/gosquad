@@ -1366,3 +1366,11 @@ Ruled: an exception to B-0062 under these circumstances. The squad unmask to the
 "Near the climax" means Claude's pencilling of the unmasking at move 21 was wrong. It belongs with the trap for Eidolon in the back third (31 to 33). Move 21, the bait, is open again.
 
 **Coded:** BOOKS B-0187.
+
+## 2026-12-29: The squad is not immune to Eidolon; idea: Firas's fear training is why they function
+
+**Joe, verbatim:** "Oh, 21 is Eidolon's trap for the squad, that's where I was confused. Well, may as well address something here: why are the go squad immune or resistant to Eidolon? They shouldn't be. They should be terrified but, and I'm just spit balling here, and it would need to be set up earlier, but Firas's training and fear management, the fear that requires overcoming to be a parkour master to the extent it becomes nearly a superpower, each of them have learned from him."
+
+Ruled: the squad is not immune; they should be terrified. Spitball (his word), needing earlier setup: what lets them function is Firas's training in managing fear, which each of them learned from him.
+
+**Coded:** BOOKS B-0188.
