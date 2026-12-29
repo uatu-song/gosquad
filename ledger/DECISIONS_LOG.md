@@ -1083,3 +1083,11 @@ His sample lines are kept here as his own. The second is "probably later in the 
 **Joe, verbatim:** "Maybe a mission brief that an NPC (Howitzer? Greyhound?) reports includes a dictator going missing. Can you make a list of like 6-8 real life current dictators?"
 
 Idea ("Maybe"), not ruled; no row. List given in the thread.
+
+## 2026-12-29: Book 3 reveal: Ahdia tried to take Kain, and it was a decoy
+
+**Joe, verbatim:** "And the reveal in book 3 being that Ahdia attempted to abscond Kain, but it turned out to be a decoy that melts into a puddle when taken to the island."
+
+(Restates his 2026-12-25 statement of Ahdia's Book 3 arc. It is a Book 3 reveal: nothing of it shows in Book 2.)
+
+**Coded:** BOOKS B-0147.
