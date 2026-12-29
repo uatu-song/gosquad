@@ -1388,3 +1388,9 @@ Claude had suggested Leah going through a civilian to reach Victor, on camera, a
 **Joe, verbatim:** "I think it should flip between Victor and Leah on who saves who. Victor saving Leah by going through citizens is a cost that Victor, the community director, pays in an effort to prove to Leah that they won't lose each other. It eats him up afterward, which can follow him into book 3."
 
 **Coded:** BOOKS B-0189.
+
+## 2026-12-29: Firas's training has to come up organically, not as lessons about fear
+
+**Joe, verbatim:** "Okay? So now we have the job of organically bringing up Firas's training, getting each of them to face their fears but those flashbacks can't be so obviously about fear management."
+
+**Coded:** BOOKS B-0190.

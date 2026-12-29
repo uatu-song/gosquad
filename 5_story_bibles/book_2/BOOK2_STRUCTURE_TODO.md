@@ -52,6 +52,7 @@ Ratified: Korede = d-pawn. Ahdia = queen, b-pawn, c-pawn (B-0179). Eidolon = Bla
 33c. Second march and riot, the day Webb is not indicted. Idea: the mob turns on Victor here (B-0137).
 33d. Passing news of dictators disappearing, dropped casually and dismissed (B-0145, B-0146). Idea: a mission brief from an NPC. Not reconciled with Joe's 2026-12-20 note to start smaller early on.
 33f. Ahdia needs one scene with each teammate (B-0175). First one named: a late-night scene with Leah at the penthouse (B-0174). Still to find: Victor, Ben, Tess.
+33g. Firas's training (B-0188, B-0190): one moment per squad member, each facing their own fear, none of it obviously about managing fear. Must be set up before move 21.
 
 ## G. Kept open on purpose
 - Who shot Geneva (leanings: Jericho; an Ahdia from another timeline).
