@@ -1422,3 +1422,11 @@ Recollection, not a ruling; no row. Repo check: "BOOK 2: PARAGON ANOMALY" is the
 **Joe, verbatim:** "I feel like book one could be "Paragon Anomaly""
 
 Idea ("could be"); no row.
+
+## 2026-12-29: Ahdia's one-on-one scenes: Ruth and Leah are enough for Book 2
+
+**Joe, verbatim:** "One scene between Ahdia and each teammate can be book 2, where the spotlight returns to Ahdia. Ahdia and Ruth, Ahdia and Leah are enough for now, and the Ahdia and Leah conversation could highlight Ahdia keeping the squad at arm's length."
+
+Claude's reading, to be confirmed: the first "book 2" is meant as Book 3, since that is where the spotlight returns to Ahdia. So the scenes with the other teammates wait for Book 3, and Book 2 carries only Ahdia with Ruth and Ahdia with Leah. This narrows B-0175.
+
+**Coded:** BOOKS B-0193.
