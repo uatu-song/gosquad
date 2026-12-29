@@ -586,3 +586,5 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "You were going more interior, I'm thinking more cinematic"
 
 **Coded:** BOOKS B-0072. Said while comparing the repo's chapter 1 (Ahdia alone at her screens) and the campaign text (first-person steward turns) with his own opening (the people of Caledonia and the march, the squad entering on the action).
+
+**Joe, verbatim (same exchange):** "The Go Squad arriving to kick ass in style is just more visually and emotionally punchy"
