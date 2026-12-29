@@ -1242,3 +1242,9 @@ So the captures of Eidolon's pieces (moves 16, 21, 27) never mean Eidolon is rem
 Victor's part is offered as possible ("It's possible", "may be"). Leah's part is stated.
 
 **Coded:** BOOKS B-0171, B-0172.
+
+## 2026-12-29: Victor and Leah in a nutshell
+
+**Joe, verbatim:** "She thinks it's casual sex. He wants more. In a nutshell."
+
+**Coded:** BOOKS B-0173.
