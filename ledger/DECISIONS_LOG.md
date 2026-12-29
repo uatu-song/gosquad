@@ -1298,3 +1298,9 @@ Ideas ("could", "maybe"); no row.
 **Joe, verbatim:** "Maybe the people were being threatened, they were all going to be killed somehow, but due to the need for shielding, Kain uses them as a shield, as you suggested, which effectively saves them all from harm."
 
 Idea ("Maybe"); no row.
+
+## 2026-12-29: The Kain who is checked at the climax is the real one
+
+**Joe, verbatim:** "Plot device: Kain is an avatar clone--the Kain we're talking about, the check, needs to be the actual Kain, Kain-prime, the source-Kain."
+
+**Coded:** BOOKS B-0183.
