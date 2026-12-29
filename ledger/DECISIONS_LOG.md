@@ -1560,3 +1560,9 @@ No new row; this points at Book 1 pages (ch16 "You create the time bubble").
 **Joe, verbatim:** "What if we used 2, 3, and 4 as flashbacks for the Go Squad origins under Firas? Book 1 does a flashback in chapter 2. This one can too or somewhere near chapter 2"
 
 Idea ("What if"); no row. If it holds, it replaces the march moments placed on 2, 3 and 4 (B-0082, B-0083, B-0085), which chapters 1-2 as move 1 already absorbed.
+
+## 2026-12-29: Moves 2-4 hold as Firas flashbacks; scene order may be mixed
+
+**Joe, verbatim:** "Sure. Okay, so now that we have those settled (more or less), this brings up the notion that I had been sitting on until we were done with all the moves. We can mix the order of each of these scenes in ways that book 1 played with time--the same events told from different perspectives, kinda thing. Not saying we should, just that it's allowed."
+
+**Coded:** BOOKS B-0209 (moves 2, 3, 4 = flashbacks to the squad's origins under Firas; replaces the march moments B-0082, B-0083, B-0085 on those moves), B-0210 (the move order is not the telling order; allowed, not required).
