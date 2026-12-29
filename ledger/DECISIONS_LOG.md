@@ -724,3 +724,11 @@ Logged as an idea ("could", "maybe", "I don't know"). No ledger row until he set
 ("Lita" = Leta; sent from his phone.)
 
 **Coded:** BOOKS B-0093, B-0094.
+
+## 2026-12-29: Book 2 chapter 1, the kettle and the pile
+
+**Joe, verbatim:** "Cops use a kettling strategy to surround them. E is in the bottom of a pile of these cops and protesters, and he sees the sky but can't breathe, and we use that as imagery of essentially a light at the end of a tunnel. He thinks he's about to die, and then lo and behold, someone saves him. Guess who?"
+
+("E is" read as "He is"; sent from his phone. Who saves him: Joe has not said yet.)
+
+**Coded:** BOOKS B-0095.
