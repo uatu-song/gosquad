@@ -618,3 +618,7 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim, on the 36-move game he pasted on Dec 25 (White wins without checkmate after losing the queen), with the squad as White:** "fine, use it, reassign characters"
 
 **Coded:** BOOKS B-0080. Game saved at 5_story_bibles/book_2/book2_game.pgn. Piece assignments proposed the same night are proposals until Joe ratifies them.
+
+**Joe, verbatim (same night, on the pieces):** "pieces getting captured does not automatically equal character death. It could metaphorically mean anything we need it to."
+
+Same policy as Book 1's ratified triplets (BOOK1_TRIPLETS.md: piece-fate is not character-fate). Applies to Book 2's game.
