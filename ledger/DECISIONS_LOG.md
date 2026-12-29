@@ -674,3 +674,11 @@ Joe's reading of moves 1 to 5 of Book 2's game. Each White move is one character
 **Joe, verbatim:** "we need each character's arcs. Those will determine anchor scenes"
 
 **Coded:** BOOKS B-0087. Arcs as the 19 draft chapters have them were laid out for Joe in a document (not canon by themselves; draft source).
+
+## 2026-12-29: A chapter holds a mini plot structure
+
+**Joe, verbatim:** "I'm a firm believer that a chapter should contain a mini plot structure"
+
+Context, his words the same morning about the draft's chapters 1 and 2 (about 8,700 and 10,900 words): "About 10k words in a single chapter is absurd"; "I bet there are currently chapters that are more than 4,000 words."
+
+**Coded:** BOOKS B-0088.
