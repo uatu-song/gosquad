@@ -1394,3 +1394,11 @@ Claude had suggested Leah going through a civilian to reach Victor, on camera, a
 **Joe, verbatim:** "Okay? So now we have the job of organically bringing up Firas's training, getting each of them to face their fears but those flashbacks can't be so obviously about fear management."
 
 **Coded:** BOOKS B-0190.
+
+## 2026-12-29: Firas's line on fear: fight, flight, freeze, all three as fuel
+
+**Joe, verbatim:** "I think we can have a really poignant commentary about fear--it's fight, flight, or freeze. "Actually, it's all three and you can use it as fuel: when you're scared, freeze and breathe and stop thinking, you don't have time. Fight your way to flight or fly as your way of fighting." Something like that that in the beginning, sounds like fortune cookie nonsense but when it becomes useful in that moment, it's also emotionally resonant."
+
+The quoted line is Joe's own wording ("Something like that"); keep it as his, do not rewrite it. Shape: it sounds like fortune-cookie nonsense when first heard and becomes useful, and moving, at the moment it is needed.
+
+**Coded:** BOOKS B-0191.
