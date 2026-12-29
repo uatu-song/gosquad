@@ -876,3 +876,7 @@ In the draft this is chapter 16 ("Team Convergence"), set up by the near-misses 
 **Joe, verbatim:** "Thing is, we don't know, or I haven't decided who the shooter actually is."
 
 Open, his to decide. Do not assign a shooter in any plan, map or scene. (Per the files, a December 2025 session note has the shooter as an unknown who appears in every iteration and eludes even Bellatrix, with Joe quoted: "This works because it suggests whoever the shooter is, they too can elude someone as powerful as Bellatrix." That is a planning note, not a ruling.)
+
+**Joe, verbatim, on that planning note and the shooter (ideas, kept open on purpose):** "I mean, that's a pretty cool platform that you can use. It can pay off. Probably Jericho, but he really knows. Maybe that's too obvious and the twist could be one of the audio timelines. I don't know. I really don't know. But it's good to keep open in that way."
+
+(Sent from his phone. Read as: "Probably Jericho, but who really knows", and "one of the Ahdia timelines", meaning an Ahdia from another timeline. Readings, not confirmed.) No ledger row: undecided by his own word.
