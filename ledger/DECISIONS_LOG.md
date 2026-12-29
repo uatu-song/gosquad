@@ -1234,3 +1234,11 @@ So the captures of Eidolon's pieces (moves 16, 21, 27) never mean Eidolon is rem
 ("Later" = her incapacitation, which now sits in Book 3 with Leta's death, B-0136/B-0152.)
 
 **Coded:** BOOKS B-0170.
+
+## 2026-12-29: Victor pulling toward the community, Leah's worth tied to being Battlea
+
+**Joe, verbatim:** "It's possible that Victor is thinking long-term and his role as a community director has never been more crucial during this time of civil strife. He may be pulling slightly away from the vigilante life, while Leah derives her self-value in being Battlea; she has a day job as a barista and is on a roller derby team but also squats in Ahdia's penthouse (which Ahdia invites because it's a large residence but gives her self-esteem issues)."
+
+Victor's part is offered as possible ("It's possible", "may be"). Leah's part is stated.
+
+**Coded:** BOOKS B-0171, B-0172.
