@@ -1172,3 +1172,9 @@ Notes: the fits in B are accepted as placeholders ("I don’t see why not"). Whe
 **Joe, verbatim (after Claude's doubt about Tess at move 30):** "She uncovers the secdef and her father are in cahoots during the policeman's ball"
 
 **Coded:** BOOKS B-0161.
+
+## 2026-12-29: What Tess finds is part of the conspiracy the squad pieces together
+
+**Joe, verbatim (about the Secretary of Defense and Chief Whitford, B-0161):** "It is part of the conspiracy that they coalesce"
+
+**Coded:** BOOKS B-0162.
