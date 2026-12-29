@@ -9,6 +9,7 @@ from pathlib import Path
 from reading_copy import MAIN, ENDING
 from secret_identities import SECRET
 import penthouse
+import hq
 
 HERE = Path(__file__).resolve().parent
 DRAFT = HERE.parents[3] / "6_manuscript/book_2"
@@ -157,6 +158,7 @@ for a, b in SECRET:                                # B-0062 and B-0063: nobody l
     assert full.count(a) == 1, (full.count(a), a[:120])
     full = full.replace(a, b)
 full = penthouse.apply(full)                       # B-0064 to B-0066
+full = hq.apply(full)                              # B-0067
 (HERE / "book2_combined.md").write_text(full)
 
 def held(title, blocks):

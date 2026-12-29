@@ -877,8 +877,6 @@ Later worked. For now.
 
 There were people in her apartment.
 
-She'd invited them. This was her idea. "Use the penthouse," she'd said, like a person who has people over. Like someone who does that regularly and doesn't find it deeply weird to have other humans breathing the same air as her.
-
 Leah had her boots on the coffee table. Victor was leaning against the wall where Ahdia usually stood when she was dissociating at 3 AM. Ruth was in *her* spot on the couch—the spot with the perfect view of all four screens, the spot where the cushion had molded to the exact shape of Ahdia's depression.
 
 This was what she wanted. Teammates. A team. People who showed up.
@@ -921,7 +919,7 @@ Ruth leaned forward. "This isn't crime. This is political operation."
 
 "Infrastructure." The word came out of Ahdia's mouth before she'd decided to say it. "Resources. People who follow orders."
 
-Ruth nodded. "Okay. New parameters." She looked around the room—the room that wasn't hers, the room Ahdia had offered up like a normal person who did normal things. "Ben—keep pulling on the provocateur thread. I want names, funding sources, anything that connects back."
+Ruth nodded. "Okay. New parameters." She looked around the room. "Ben—keep pulling on the provocateur thread. I want names, funding sources, anything that connects back."
 
 "On it."
 
@@ -3491,7 +3489,7 @@ Tonight, there was just tea, and silence, and the small mercy of not being alone
 
 ### Ruth
 
-> I hold out the pen and Ahdia takes it. She writes one word on Dr. Jericho's form, No, and her name under it. Instruments tomorrow would show what she is, and I won't hand Jericho that. Then I ask her, "When did you last sleep?" I want her to hear it from her friend before her medic. She says she's tired. She says she's been tired since Geneva, and she's going to go lie down. We can keep using the front room, she says. Just don't knock. So tonight the callouts are mine, and I tell her that's fine, because I need her to believe it.
+> I hold out the pen and Ahdia takes it. She writes one word on Dr. Jericho's form, No, and her name under it. Instruments tomorrow would show what she is, and I won't hand Jericho that. Then I ask her, "When did you last sleep?" I want her to hear it from her friend before her medic. She says she's tired. She says she's been tired since Geneva, and she's going to go lie down. Just don't knock, she says. So tonight the callouts are mine, and I tell her that's fine, because I need her to believe it.
 
 **What happens.** It is filed before noon and the examination is off. She walks down the hall, and they hear the bedroom door shut and the television come on. Everyone in the room takes it for grief. Nobody goes after her.
 
@@ -5339,7 +5337,7 @@ He walked across the street to where the team waited in the shadows.
 
 "We're here," Tess confirmed. "Victor's out. Team complete."
 
-"Then let's extract. Debrief at base."
+"Then let's extract. Debrief when we're back."
 
 They moved into the night. Four figures in tactical gear, walking through streets that were still processing what had happened.
 
@@ -5355,9 +5353,9 @@ Nobody spoke on the walk back.
 
 ---
 
-The parkour academy's back room had seen better nights.
+The penthouse had seen better nights.
 
-Dim lighting. Folding chairs. The team collapsing into seats with the bonelessness of complete exhaustion. Tactical gear still on. Nobody had the energy to change.
+Dim lighting. The team collapsing into seats with the bonelessness of complete exhaustion. Tactical gear still on. Nobody had the energy to change.
 
 Masks off. Just people now.
 
@@ -5515,7 +5513,7 @@ Victor lingered.
 
 ---
 
-The back room felt larger with just two of them in it.
+The front room felt larger with just two of them in it.
 
 Victor leaned against the wall, watching Ruth. She sat in her chair, staring at her hands.
 
@@ -5539,7 +5537,7 @@ Ruth stood slowly. The weight was still there—she could feel it pressing on he
 
 Victor nodded. "We will."
 
-He flipped the light switch on his way out. The back room went dark.
+He flipped the light switch on his way out. The front room went dark.
 
 Ruth stood in the darkness for another moment. Then she followed him out.
 

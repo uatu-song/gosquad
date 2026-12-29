@@ -552,3 +552,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "Kain shouldn't either know or post the team's hq. Why?"
 
 **Coded:** BOOKS B-0064 (the squad meets at the penthouse; no safe house), B-0065 (Ahdia is not CADENS staff, so no medical leave) and B-0066 (Kain never knows or posts the HQ). Applied in the combined Book 2 (combined/penthouse.py). Claude's choices to carry them out, open to Joe: Ahdia refuses an examination and shuts her own bedroom door while the squad uses the front room; Victor's children's class is at the community center; on the last two nights only Tess is on the ground, as Leta's girlfriend, and the others stay masked on the rooftops.
+
+## 2026-12-29: The penthouse is the Go Squad HQ
+
+**Joe, verbatim:** "The penthouse becomes the go squad hq after the end of book 1. nobody needs to refer to it, it's just treated as such."
+
+**Coded:** BOOKS B-0067, LOCATIONS LC-0079. This settles where the HQ is from Book 2 on; the planning line that makes the academy the covert base (LC-0004) is overruled for that period. Applied in the combined Book 2 (combined/hq.py): the chapter 12 debrief moves from the academy to the penthouse, and lines that explain or offer the penthouse as a meeting place are cut.
