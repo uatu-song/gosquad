@@ -870,3 +870,9 @@ In the draft this is chapter 16 ("Team Convergence"), set up by the near-misses 
 **Joe, verbatim, on that convergence as written in draft chapter 16:** "Yeah, but the way it's currently written is very telly, not showy, so we should reimagine that."
 
 **Coded:** BOOKS B-0117.
+
+## 2026-12-29: OPEN: who shot Geneva
+
+**Joe, verbatim:** "Thing is, we don't know, or I haven't decided who the shooter actually is."
+
+Open, his to decide. Do not assign a shooter in any plan, map or scene. (Per the files, a December 2025 session note has the shooter as an unknown who appears in every iteration and eludes even Bellatrix, with Joe quoted: "This works because it suggests whoever the shooter is, they too can elude someone as powerful as Bellatrix." That is a planning note, not a ruling.)
