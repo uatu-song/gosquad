@@ -23,6 +23,7 @@ Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also re
 - 21 (B-0189): Eidolon's bait. Victor saves Leah by going through citizens, to prove they won't lose each other; it eats him up, into Book 3. Occasion (Joe's idea, held): Victor and Leah are on patrol without Tess, so there is no teleport out. Ideas: it is caught on video; the squad turns on one another after.
 - 22 (B-0205): Ruth, who has not had to decide anything since 10, is forced to try to disband the squad for their safety. It doesn't hold. Leta's side loses its cover.
 - 23: the policeman's ball; Tess uncovers the Secretary of Defense and her father (B-0161).
+- 24 (B-0206): Bourn removes Ruth from CADENS for her own protection; Bourn's pull has shrunk with the campaign. Something SecDef and Whitford say at the ball alludes to it.
 - 27 to 29: the merge; Ruth steps up at 29.
 - 30: Tess pays.
 - 31 to 34 (B-0165, B-0185): the second march and riot, the day Webb is not indicted. The squad's trap for Eidolon, on Jericho's plan (31), is the unmasking (B-0186, B-0187): it has merit and seems to work until Eidolon pivots to fear of who they are; afterwards nobody remembers their faces; the mob turns on the squad and wrecks it (33); a line opens to the real Kain (34). Not Jericho's fault as far as the reader can tell.
