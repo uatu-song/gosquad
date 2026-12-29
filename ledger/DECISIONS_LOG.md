@@ -760,3 +760,11 @@ This settles the idea logged earlier (Korede talking to Victor about the Go Squa
 **Joe, verbatim (after Claude's evaluation called it "two registers"):** "You missed the code switching that he does."
 
 Clarifies B-0098: the difference between how Korede talks on camera and how he talks to Victor is code-switching, and it is to be written as that.
+
+## 2026-12-29: Book 2 chapter 1 ends on "No better place!"; chapter 2 opens on "no better time"
+
+**Joe, verbatim:** "end the chapter with Coridi getting pulled out from the dog pile of people. He's disoriented, but hears someone yell, "No better place!" Chapter 2, start with the answer to that "no better time." That's the battle cry of the squad that is established in Book 1. And then we get immediately into describing the team coordination, powers being used, the myth coming to life in front of his eyes."
+
+("Coridi" = Korede; sent from his phone.)
+
+**Coded:** BOOKS B-0101, B-0102.
