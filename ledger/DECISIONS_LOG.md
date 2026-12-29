@@ -1178,3 +1178,11 @@ Notes: the fits in B are accepted as placeholders ("I don’t see why not"). Whe
 **Joe, verbatim (about the Secretary of Defense and Chief Whitford, B-0161):** "It is part of the conspiracy that they coalesce"
 
 **Coded:** BOOKS B-0162.
+
+## 2026-12-29: The ball stays at move 23; the merge moves to 27 to 29
+
+Claude recommended: leave the policeman's ball at move 23, move the merge of the investigations to moves 27 to 29 (29 = Ruth's rook's first move, the only legal move, the squad suddenly winning), and make moves 13 to 16 a first, partial coming-together in which the squad is confident too early.
+
+**Joe, verbatim:** "I think that works. Once you do, evaluate whether the story feels cohesive thanks to the move map or does it still feel forced"
+
+**Coded:** BOOKS B-0163.

@@ -4,21 +4,22 @@ Made 2026-12-29 at Joe's ask ("make a to-do list here based on what we know we n
 
 Each job is small. "Joe" = his call. "Claude" = prep for his call. Nothing is drafted as prose unless Joe says "draft."
 
-## A. Finish the opening (move 1)
-1. Joe: who pulls Korede out of the pile.
-2. Joe: is Korede's phone and stream in or out.
-3. Joe: the middle of chapter 2 (start and end are set).
-4. Joe: with the d-pawn now Korede's, does move 1 still also read as Ahdia unseen at the center.
+## A. The opening (move 1): settled
+Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also reads as Ahdia unseen (B-0150). Chapter 2's middle beats are not laid out yet.
 
-## B. Rule on the proposed fits, one at a time
-5. Move 6: Geneva shot.
-6. Moves 9 and 10: Bourn comes to Ruth.
-7. Move 11: suspicion on Tess.
-8. Moves 3, 14, 16: Ben follows the money.
-9. Moves 13 to 16: everyone's investigations merge.
-10. Moves 12, 15, 17: Ahdia gone quiet.
-11. Moves 19 and 20: the gala.
-12. Moves 23 and 30: Tess gets what she came for, then pays.
+## B. Placeholders holding (B-0151, B-0163). "Everything is subject to change but we need things to hold places."
+- 6: Geneva shot.
+- 8: the fear is first felt (Eidolon's pin).
+- 9 and 10: Bourn comes to Ruth; her bishop frees the pinned knight.
+- 11: Jericho's seeming help, explaining Eidolon; suspicion on Tess.
+- 3, 14, 16: Ben follows the money (same knight finds Eidolon at 16; who the finder is, open).
+- 12, 15, 17: Ahdia appears to go quiet.
+- 13 to 16: first, partial coming-together; the squad is confident too early.
+- 18: Korede's part ends.
+- 23: the policeman's ball; Tess uncovers the Secretary of Defense and her father (B-0161).
+- 27 to 29: the merge; Ruth steps up at 29.
+- 30: Tess pays.
+- 29 to 36: Ruth's arc; bailed out by the enemy's mistake; enters Ahdia's room.
 
 ## C. Fill the empty moves with side missions
 13. Moves 2, 4, 5: the quiet build-up before the first capture. Needed here (B-0127): one more Geneva scene, besides the convention, that makes the reader like her. Ideas: a scene with Bourn (B-0128); people asking why anyone votes for Kain when she is the better candidate.
@@ -46,7 +47,6 @@ Ratified: Korede = d-pawn. Eidolon = Black f8 bishop, g8 knight, a-pawn (B-0138)
 33b. The Isaiah Bennett murder cannot be sidelined (B-0134).
 33c. Second march and riot, the day Webb is not indicted. Idea: the mob turns on Victor here (B-0137).
 33d. Passing news of dictators disappearing, dropped casually and dismissed (B-0145, B-0146). Idea: a mission brief from an NPC. Not reconciled with Joe's 2026-12-20 note to start smaller early on.
-33e. The policeman's ball (Tess and Korede), now that moves 19 to 20 are no longer claimed by anything else.
 
 ## G. Kept open on purpose
 - Who shot Geneva (leanings: Jericho; an Ahdia from another timeline).
