@@ -1220,3 +1220,9 @@ Claude's reading of "that": Isaiah's mini sun tech (B-0164). To be confirmed by 
 So the captures of Eidolon's pieces (moves 16, 21, 27) never mean Eidolon is removed. They have to be read as something else: found out, named, a hold broken.
 
 **Coded:** BOOKS B-0168.
+
+## 2026-12-29: Victor and Leah became a couple between Books 1 and 2
+
+**Joe, verbatim (after Claude called fear of commitment weak "for an established couple"):** "Well, they're established but only between books 1 and 2. Book 1 is where their flirtation is depicted."
+
+**Coded:** BOOKS B-0169.
