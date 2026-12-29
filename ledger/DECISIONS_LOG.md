@@ -558,3 +558,11 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "The penthouse becomes the go squad hq after the end of book 1. nobody needs to refer to it, it's just treated as such."
 
 **Coded:** BOOKS B-0067, LOCATIONS LC-0079. This settles where the HQ is from Book 2 on; the planning line that makes the academy the covert base (LC-0004) is overruled for that period. Applied in the combined Book 2 (combined/hq.py): the chapter 12 debrief moves from the academy to the penthouse, and lines that explain or offer the penthouse as a meeting place are cut.
+
+## 2026-12-29: Book 2 belongs to Ruth
+
+**Joe, verbatim:** "What is Ruth's story arc? I guess we need a new PGN to determine that, but book 2 is for all intents and purposes, the ruth show."
+
+**Joe, verbatim:** "Right--so book 2, Ruth is exhausted when she pays Ahdia a visit at her penthouse. Why is she exhausted? Is she and her team spent? Licking wounds? What?"
+
+**Coded:** BOOKS B-0068 (Book 2 is Ruth's book) and B-0069 (Ruth is exhausted when she visits). Why she is exhausted, and her arc, are still open.
