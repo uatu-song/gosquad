@@ -1374,3 +1374,9 @@ Ruled: an exception to B-0062 under these circumstances. The squad unmask to the
 Ruled: the squad is not immune; they should be terrified. Spitball (his word), needing earlier setup: what lets them function is Firas's training in managing fear, which each of them learned from him.
 
 **Coded:** BOOKS B-0188.
+
+## 2026-12-29: Ideas: "fear as fuel"; what Eidolon's trap at 21 is
+
+**Joe, verbatim:** "Fear as fuel. Maybe something like that. But yeah, Eidolon's trap is to turn them against one another (maybe) or get them to attack citizens on video (maybe)?"
+
+Ideas ("maybe"); no row.
