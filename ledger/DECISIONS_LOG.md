@@ -622,3 +622,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim (same night, on the pieces):** "pieces getting captured does not automatically equal character death. It could metaphorically mean anything we need it to."
 
 Same policy as Book 1's ratified triplets (BOOK1_TRIPLETS.md: piece-fate is not character-fate). Applies to Book 2's game.
+
+## 2026-12-29: One move at a time
+
+**Joe, verbatim:** "I need you to do this one move at a time, because I should know better by now than to let you just run. You're not emotionally equipped to write a compelling story, merely a correct one."
+
+**Working rule for Book 2's game:** one move per turn. Claude lays out what the board does on that move and stops. Joe says what it means in the story before the next move is touched.
