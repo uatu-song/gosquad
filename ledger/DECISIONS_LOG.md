@@ -1166,3 +1166,9 @@ D. Arcs not yet stated
 Notes: the fits in B are accepted as placeholders ("I don’t see why not"). Whether Bellatrix knows about the five timelines is left open by Joe (both branches written out). "toil" in Leta 1 read as "toll".
 
 **Coded:** BOOKS B-0148 to B-0160.
+
+## 2026-12-29: What Tess uncovers at the policeman's ball
+
+**Joe, verbatim (after Claude's doubt about Tess at move 30):** "She uncovers the secdef and her father are in cahoots during the policeman's ball"
+
+**Coded:** BOOKS B-0161.
