@@ -14,7 +14,7 @@ Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also re
 - 8: the fear is first felt (Eidolon's pin).
 - 9 and 10: Bourn comes to Ruth; her bishop frees the pinned knight.
 - 11: Jericho's seeming help, explaining Eidolon; suspicion on Tess.
-- 3, 14, 16: Ben follows the money (same knight finds Eidolon at 16; who the finder is, open).
+- 3, 14, 16: Ben follows the money. Move 16 is NOT Eidolon being found (B-0198); its reading is open.
 - 12, 15, 17: Ahdia appears to go quiet.
 - 13 to 16: first, partial coming-together; the squad is confident too early.
 - 18: Korede's part ends.
@@ -40,7 +40,6 @@ All arcs now stated by Joe (B-0152 to B-0160, B-0169, B-0170). Victor and Leah: 
 ## E. Pieces
 Ratified: Korede = d-pawn. Ahdia = queen, b-pawn, c-pawn (B-0179). Eidolon = Black f8 bishop, g8 knight, a-pawn (B-0138). Jericho = White a-pawn, Black b-pawn, Black f-pawn (B-0141, exact three to confirm).
 29. Ratify three pieces for everyone else.
-29a. Who is the finder: the knight pinned at 8, freed at 9, that takes Eidolon's bishop at 16.
 30. From that, write out who owns which moves.
 
 ## F. Scenes and threads still to place on a move

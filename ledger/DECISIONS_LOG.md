@@ -1452,3 +1452,11 @@ Not chosen between. Held as (1), which needs no new assignment; (2) stays availa
 **Joe, verbatim:** "Track the investigation of the shooter identity--I don't actually see them closing in and it was probably a task that Bourne knew was a long shot given the clean entry and exit of the shooter. But her hope could lie on Ruth who serves as a CADENS liaison and gains access to the headquarters as a secret investigator, keeping an eye out for anyone who she suspects or any other leads she can uncover to provide the team."
 
 **Coded:** BOOKS B-0195, B-0196.
+
+## 2026-12-29: Leta is a utility character; nobody "finds" Eidolon at 16
+
+**Joe, verbatim:** "Ben, right? Leta being thin is okay; she's a utility character, not a main one. But finding Eidolon is something I can't actually imagine, especially if Ben's just following the money. Remember, it's Jericho who shares the name of the entity and what is known about them."
+
+So Claude's reading of move 16 as "Eidolon is found" (by the knight) does not stand. The naming and explaining is Jericho's, at 11. Move 16 needs a different reading.
+
+**Coded:** BOOKS B-0197, B-0198.
