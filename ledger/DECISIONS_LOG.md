@@ -1482,3 +1482,9 @@ Claude reported: at 19 Tess's pawn lunges at the visible Kain and misses, openin
 **Joe, verbatim:** "Sounds like Tess scenes for 19 and 20, impulsive moves that cost the team"
 
 **Coded:** BOOKS B-0201.
+
+## 2026-12-29: Move 19: "Kain" there is, by extension, Chief Whitford
+
+**Joe, verbatim (asked what Tess going at Kain means at 19):** "Kain, by extension Chief Whitford. She could be defying her father or attack him in some non-literal way that doesn't have the intended effect."
+
+**Coded:** BOOKS B-0202.
