@@ -8,7 +8,9 @@ Each job is small. "Joe" = his call. "Claude" = prep for his call. Nothing is dr
 Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also reads as Ahdia unseen (B-0150). Chapter 2's middle beats are not laid out yet.
 
 ## B. Placeholders holding (B-0151, B-0163). "Everything is subject to change but we need things to hold places."
-- 6: Geneva shot.
+- 5: Geneva's extra scene (B-0177).
+- 6: Geneva shot (B-0178).
+- 7: BRAINSTORM only: Ahdia spends more power than she can spare and her sidelining begins; she is at the convention, in position to save Geneva; Diana does not intervene; a seed of time travel.
 - 8: the fear is first felt (Eidolon's pin).
 - 9 and 10: Bourn comes to Ruth; her bishop frees the pinned knight.
 - 11: Jericho's seeming help, explaining Eidolon; suspicion on Tess.

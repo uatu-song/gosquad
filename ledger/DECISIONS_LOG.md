@@ -1262,3 +1262,11 @@ Last sentence is an idea ("maybe").
 **Joe, verbatim:** "Part of Ahdia's growth is becoming personally involved and invested in them; she loves them because of who they are to her, but she doesn't allow that love to come back to her, another defense mechanism that she and Leah I suppose mirror."
 
 **Coded:** BOOKS B-0176.
+
+## 2026-12-29: Move 5 and move 6 set; brainstorm on move 7 and the shooting
+
+**Joe, verbatim:** "Add Geneva's scene to move 5, that's fine. She dies at 6. 7 then is Ahdia using more of her powers than she has left to spare, causing her to begin her derailment/sidelining. Ahdia is present at the convention where Geneva is shot. She's in a position to save her but she doesn't. Breaking the 4th wall here for a second, this is where in the other timelines, Diana would have intervened to save Geneva. Diana chooses not to intervene in this timeline for reasons we reveal in book 3. So we have to bear that in mind. What the scene should contain, though, are hints that time travel could be possible. Only a seed, nothing overt, but since the key we discover for her is to attain a certain speed while slowing time, allowing her to go faster than the speed of light. Maybe this is a further development of her powers. In book 1, she discovers that she can not only slow time, she can speed it up--in book 2, motivated by her desire to save Geneva she manages to rewind time. She does and is in position to save her but Diana secretly intervenes. Okay, all this is rambling ideas so just treat it as brainstorming, not canon."
+
+Coded: only the first two sentences (move 5, move 6). Everything from move 7 on is BRAINSTORM by his own word ("just treat it as brainstorming, not canon"): move 7 as Ahdia overspending her powers and beginning her sidelining; Ahdia present at the convention and in a position to save Geneva; Diana (Prime) declining to intervene in this timeline, reasons in Book 3; a seed that time travel could be possible; Ahdia rewinding time to save Geneva and Diana secretly intervening.
+
+**Coded:** BOOKS B-0177, B-0178.
