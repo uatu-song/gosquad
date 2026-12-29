@@ -914,3 +914,15 @@ Adds to B-0075 (climax: Ruth accepts leadership and embodies it) and answers the
 Read as: Victor's and Leah's Book 2 line is their romance, established. In the riot where Leta is killed (Book 3, by his earlier words that Leta dies in Book 3), Leah is incapacitated saving Korede. The last sentence is "Maybe": an idea that Ruth has to choose between saving Korede and saving Leta, and chooses the boy. Not ruled.
 
 **Coded:** BOOKS B-0123, B-0124.
+
+## 2026-12-29: TENTATIVE assignment: the riot where Korede is saved and Leta is killed sits on moves 18 to 22
+
+Told that Korede's pawn and Leta's pawn stand one behind the other, are taken by the same queen four moves apart (18 and 22), and that White never gets a move that saves both:
+
+**Joe, verbatim:** "Well, then if it's on the board, then we may as well assign it. Everything is tentative, subject to change anyway."
+
+Assigned, tentative: move 18 = Korede is taken out of the fight (saved, with Leah incapacitated saving him, B-0124); move 22 = Leta is lost; between them Ruth's hard choice (his "maybe"). Consequence to be confirmed by Joe: this places Leta's death in Book 2, where earlier the same day he said she dies in Book 3 (B-0108). Not superseded until he says so.
+
+Standing note from the same message: everything on the map is tentative and subject to change.
+
+**Coded:** BOOKS B-0125 (tentative).
