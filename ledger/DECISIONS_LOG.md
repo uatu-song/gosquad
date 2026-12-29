@@ -566,3 +566,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "Right--so book 2, Ruth is exhausted when she pays Ahdia a visit at her penthouse. Why is she exhausted? Is she and her team spent? Licking wounds? What?"
 
 **Coded:** BOOKS B-0068 (Book 2 is Ruth's book) and B-0069 (Ruth is exhausted when she visits). Why she is exhausted, and her arc, are still open.
+
+## 2026-12-29: What the D&D dice are for
+
+**Joe, verbatim:** "the d and d stuff is just to determine the condition in which characters arrive at the next point on the move map."
+
+**Coded:** BOOKS B-0070. The dice do not make plot. The move map (studs pinned to moves, triplets, move ownership) sets where the story goes; the D&D play only settles what state each character is in when they reach the next point. The 17-move campaign was run without a move map, triplets or move ownership, so it does not follow this method.
