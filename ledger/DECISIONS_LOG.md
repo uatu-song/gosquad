@@ -926,3 +926,11 @@ Assigned, tentative: move 18 = Korede is taken out of the fight (saved, with Lea
 Standing note from the same message: everything on the map is tentative and subject to change.
 
 **Coded:** BOOKS B-0125 (tentative).
+
+## 2026-12-29: What is making people fear-driven is itself a mystery to be discovered
+
+**Joe, verbatim:** "So maybe part of the investigation could be what is causing people to change and be so fear-driven. The answer shouldn't immediately be, oh, an alien entity. That's something that needs to get discovered. The question is how and who? Who doesn't have much to do in this? Victor and Leah, maybe?"
+
+Ruled: the cause of the fear is not handed over at once as an entity; it has to be discovered. (So the draft's chapter 5, where Bourn names it the same day it is first met, does not stand as is.) "Victor and Leah, maybe" is an idea, not ruled.
+
+**Coded:** BOOKS B-0126.
