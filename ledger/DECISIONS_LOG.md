@@ -1206,3 +1206,9 @@ Claude recommended: leave the policeman's ball at move 23, move the merge of the
 Claude's reading of "that": Isaiah's mini sun tech (B-0164). To be confirmed by Joe.
 
 **Coded:** BOOKS B-0166.
+
+## 2026-12-29: The enemy at Ruth's climax is the people, under Eidolon's influence
+
+**Joe, verbatim:** "So, regarding Ruth's climax, she gets bailed out by dumb luck or an unforced error by the enemy. Who is the enemy in this case? It's the people, who by then it is uncovered that they are being influenced by Eidolon."
+
+**Coded:** BOOKS B-0167.
