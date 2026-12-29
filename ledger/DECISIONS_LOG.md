@@ -1596,3 +1596,9 @@ Read as: at least one of the Firas flashbacks can still sit early, near chapter 
 **Joe, verbatim (confirming):** "I meant One of three there."
 
 **Coded:** BOOKS B-0214: one of the three Firas flashbacks stays early, near chapter 2; the other two are placed later.
+
+## 2026-12-29: Idea: moves 3 and 4 set up why the Go Squad is at the convention
+
+**Joe, verbatim:** "What if number 3 and 4 is actually setting up why Go Squad is at the convention at all?"
+
+Idea ("What if"); no row. If it holds, 3 and 4 are present-day and only move 2 is a Firas flashback on the map, which touches B-0209, B-0213 and B-0214 (three flashbacks, one early). Told Joe; his call.
