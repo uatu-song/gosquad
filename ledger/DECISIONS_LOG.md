@@ -790,3 +790,11 @@ So a move on the board is not one chapter; one move can span several chapters. M
 Method step: once the scenes for a move are laid out, go back to the move on the board and determine its importance and how it affects the whole game.
 
 **Coded:** BOOKS B-0105.
+
+## 2026-12-29: The d-pawn can carry Korede's Book 2 arc; Korede is a developing character
+
+Asked whether the d-pawn by itself (out first on move 1, stands 17 moves, acts once on move 18 and is captured, absent for the second half) could represent Korede's arc.
+
+**Joe, verbatim:** "That's fine. He's not the main character. He's a developing one. He will eventually join the squad, not even in the next book. think by the time he's no longer on the board. And we can also fix that with the triangulation, the triplet pieces, that is. But even if we don't, his story, at least his part in it, can end there."
+
+**Coded:** BOOKS B-0106, B-0107. (His other two triplet pieces are not chosen.)
