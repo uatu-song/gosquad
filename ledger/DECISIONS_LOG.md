@@ -1270,3 +1270,13 @@ Last sentence is an idea ("maybe").
 Coded: only the first two sentences (move 5, move 6). Everything from move 7 on is BRAINSTORM by his own word ("just treat it as brainstorming, not canon"): move 7 as Ahdia overspending her powers and beginning her sidelining; Ahdia present at the convention and in a position to save Geneva; Diana (Prime) declining to intervene in this timeline, reasons in Book 3; a seed that time travel could be possible; Ahdia rewinding time to save Geneva and Diana secretly intervening.
 
 **Coded:** BOOKS B-0177, B-0178.
+
+## 2026-12-29: Move 7 is Ahdia's rewind; what it costs her; Ryu explains
+
+Claude said the board backs the move 7 idea (comes after the death at 6; spends and gains nothing; opens the queen's line for 12) on condition that White's c-pawn is one of Ahdia's three pieces (queen, b-pawn, c-pawn).
+
+**Joe, verbatim:** "That's fine. So I guess that works. But that is no small plot detail. Her being able to rewind time is a bit out of nowhere--but it's useful because it may be something that readers will take as the thing that took its toll on her. Ryu can diagnose and exposit her biological impact and just all the medical reasons why Ahdia can't use her powers for the time being. Limit her ability to rewind time to her life force drain, which drains regardless of turning back time, which is a paradox that fascinates Ryu."
+
+This lifts move 7 out of brainstorm into a placeholder. Still brainstorm from the earlier message: Diana's part (declining to intervene / secretly intervening) and the time-travel seed's exact form.
+
+**Coded:** BOOKS B-0179, B-0180, B-0181.

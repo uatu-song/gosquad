@@ -10,7 +10,7 @@ Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also re
 ## B. Placeholders holding (B-0151, B-0163). "Everything is subject to change but we need things to hold places."
 - 5: Geneva's extra scene (B-0177).
 - 6: Geneva shot (B-0178).
-- 7: BRAINSTORM only: Ahdia spends more power than she can spare and her sidelining begins; she is at the convention, in position to save Geneva; Diana does not intervene; a seed of time travel.
+- 7: Ahdia rewinds time to try to save Geneva and overspends; her sidelining begins; Ryu explains the cost (B-0179 to B-0181). Diana's part is still brainstorm.
 - 8: the fear is first felt (Eidolon's pin).
 - 9 and 10: Bourn comes to Ruth; her bishop frees the pinned knight.
 - 11: Jericho's seeming help, explaining Eidolon; suspicion on Tess.
@@ -37,7 +37,7 @@ Settled: Ruth, Korede. Stated by Joe: Ahdia (appears to withdraw, a red herring,
 All arcs now stated by Joe (B-0152 to B-0160, B-0169, B-0170). Victor and Leah: new couple since Book 1; she is the skeptic because they could lose each other in an instant, he pushes for more; her fall in Book 3 proves her right. Still open: which moves and pieces are theirs (idea: move 21, the bait).
 
 ## E. Pieces
-Ratified: Korede = d-pawn. Eidolon = Black f8 bishop, g8 knight, a-pawn (B-0138). Jericho = White a-pawn, Black b-pawn, Black f-pawn (B-0141, exact three to confirm).
+Ratified: Korede = d-pawn. Ahdia = queen, b-pawn, c-pawn (B-0179). Eidolon = Black f8 bishop, g8 knight, a-pawn (B-0138). Jericho = White a-pawn, Black b-pawn, Black f-pawn (B-0141, exact three to confirm).
 29. Ratify three pieces for everyone else.
 29a. Who is the finder: the knight pinned at 8, freed at 9, that takes Eidolon's bishop at 16.
 30. From that, write out who owns which moves.
