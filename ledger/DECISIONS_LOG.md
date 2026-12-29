@@ -822,3 +822,5 @@ So through all of Book 2 Korede does not know who the Go Squad are, Tess include
 Whole-book method: fix the start (chapter 1), fix the end, then find the bridge in conversation.
 
 **Coded:** BOOKS B-0110.
+
+**Joe, verbatim, correcting Claude's summary of B-0110 ("someone who went all the way"):** "Doesn't go all the way. She goes way past it."
