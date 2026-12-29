@@ -19,6 +19,7 @@ Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also re
 - 23: the policeman's ball; Tess uncovers the Secretary of Defense and her father (B-0161).
 - 27 to 29: the merge; Ruth steps up at 29.
 - 30: Tess pays.
+- Back third (B-0165): the second march and riot, the day Webb is not indicted. Open slot on the board: 31 to 34.
 - 29 to 36: Ruth's arc; bailed out by the enemy's mistake; enters Ahdia's room.
 
 ## C. Fill the empty moves with side missions

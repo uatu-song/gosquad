@@ -1192,3 +1192,9 @@ Claude recommended: leave the policeman's ball at move 23, move the merge of the
 **Joe, verbatim:** "Btw Isaiah is the engineer that did designed and built the mini sun tech pivotal in future books"
 
 **Coded:** BOOKS B-0164.
+
+## 2026-12-29: The second riot goes in the back third
+
+**Joe, verbatim (after Claude said the back third carries almost no beats):** "The back third is where the second riot should go"
+
+**Coded:** BOOKS B-0165.
