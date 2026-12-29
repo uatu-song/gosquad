@@ -1582,3 +1582,9 @@ Claude had said Ruth's turn leans on other people and she could read as lucky.
 **Joe, verbatim:** "She reads as lucky (Ruth) by the end of book2 is okay because she fully embodies leadership in book 3. In book 2, it's doubt, failure, and eventually perseverance"
 
 **Coded:** BOOKS B-0212. Note: B-0075 (same day, earlier) says the Book 2 climax is that Ruth "accepts leadership and finally embodies it". Read together as: she accepts and keeps going in Book 2, and fully embodies it in Book 3. Joe to correct if that reading is wrong.
+
+## 2026-12-29: The Firas flashbacks (moves 2, 3, 4) are placed where a flashback makes sense
+
+**Joe, verbatim:** "So 2, 3, and 4 can get mixed in later on in the book, just so that it is said and clear. it should be placed in more organic spots where a flashback makes sense."
+
+**Coded:** BOOKS B-0213.
