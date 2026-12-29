@@ -806,3 +806,9 @@ Asked whether the d-pawn by itself (out first on move 1, stands 17 moves, acts o
 So through all of Book 2 Korede does not know who the Go Squad are, Tess included.
 
 **Coded:** BOOKS B-0108.
+
+## 2026-12-29: Method: understand each move's impact so it can be represented by metaphor
+
+**Joe, verbatim:** "Back to the move list in the map of events. we need to understand the impact of every move so that we know to metaphorically represent it. The extent of the metaphor is unlimited. It just needs to reflexively impact the next move or the overall game. Kind of like studying the strategies of old civil wars or something and trying to tell a story about how this event eventually came back to bite them or allowed an opportunity to emerge or something. That's supposed to be what this method should naturally provide."
+
+**Coded:** BOOKS B-0109.
