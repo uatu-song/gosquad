@@ -838,3 +838,11 @@ Whole-book method: fix the start (chapter 1), fix the end, then find the bridge 
 (Sent from his phone: "cadence" = CADENS, "fairies' drones" = FAERIS drones, "He" = Bourn, she/her.)
 
 **Coded:** BOOKS B-0112, B-0113.
+
+## 2026-12-29: Book 2 red herring: early suspicion falls on Tess
+
+**Joe, verbatim:** "There's also a chance to introduce some red herrings. The squad member most likely to be considered a suspect is Tess because of her usage of the drones for teleportation. So if we can manage to initially draw some suspicion to her, that would be just fun to do. Also useful."
+
+Red herring assigned by Joe.
+
+**Coded:** BOOKS B-0114.
