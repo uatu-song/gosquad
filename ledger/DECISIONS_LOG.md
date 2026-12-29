@@ -980,3 +980,11 @@ Red herring assigned by Joe. In notes and plans, write that she appears to withd
 (He asked whether the name was right. On the draft's pages the name is Isaiah Bennett; "Bradley" does not appear.)
 
 **Coded:** BOOKS B-0134.
+
+## 2026-12-29: Officer Webb killed Isaiah and is the one who kills Leta
+
+**Joe, verbatim:** "The arc is that Officer Webb is the killer and he's the one who kills Leta. Does Leta die in book 2? Did I rule on that?"
+
+Ruled: Webb's arc. Which book Leta dies in is NOT ruled; Joe asked. Standing statements: "when his sister dies in book 3" (B-0108) and the tentative board assignment that puts her loss at move 22 of Book 2's game (B-0125).
+
+**Coded:** BOOKS B-0135.
