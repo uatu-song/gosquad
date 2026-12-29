@@ -1502,3 +1502,9 @@ Replaces the looser reading in B-0202.
 **Joe, verbatim:** "how does accepting the invite from the police chief to the policeman's ball "thin the cover"? This isn't a challenge, it's a curiosity. I guess it means that it takes Tess out of the reason Victor and Tess are even being challenged by fear-induced citizens? Maybe they were out on patrol together and without Tess, they were without their teleportation ability to escape?"
 
 Idea ("I guess", "Maybe"); no row. "Victor and Tess" read as Victor and Leah. Board fact behind it: at 20 Tess's rook leaves the king's side; the check at 21 lands on the square it had been covering.
+
+## 2026-12-29: Idea: Ruth's safety was not having to decide; at 22 she tries to disband the squad
+
+**Joe, verbatim:** "Maybe that safe thing is not having to make any decisions but after the Victor and Leah are attacked, Ruth is forced to... disband Go Squad? Or at least try to, for their safety."
+
+Idea ("Maybe"); no row. Board fact behind it: the White king does not move between castling at 10 and the forced move at 22.
