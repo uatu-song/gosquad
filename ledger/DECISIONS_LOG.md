@@ -906,3 +906,11 @@ Adds to B-0075 (climax: Ruth accepts leadership and embodies it) and answers the
 ("Lita" = Leta, "our story arc" = her story arc; sent from his phone.)
 
 **Coded:** BOOKS B-0121, B-0122.
+
+## 2026-12-29: Victor and Leah; Leah in the riot where Leta is killed; idea for one of Ruth's hard choices
+
+**Joe, verbatim:** "Victor and Leah's established romance. Leah is incapacitated in the riot that leta is killed, saving korede. Maybe that's one of Ruth's hard choices, save him or Leta, and chooses the younger boy."
+
+Read as: Victor's and Leah's Book 2 line is their romance, established. In the riot where Leta is killed (Book 3, by his earlier words that Leta dies in Book 3), Leah is incapacitated saving Korede. The last sentence is "Maybe": an idea that Ruth has to choose between saving Korede and saving Leta, and chooses the boy. Not ruled.
+
+**Coded:** BOOKS B-0123, B-0124.
