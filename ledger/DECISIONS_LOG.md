@@ -648,3 +648,9 @@ Joe's reading of moves 1 to 5 of Book 2's game. Each White move is one character
 **Joe, verbatim (to the reading: the pawn that walks out unguarded beside Ahdia's is the march, with Victor among the people in the street):** "Yeah, that's fine. Victor is only known by returning readers as a member of Go Squad. Don't center him, just describe the community center director (or whatever) taking part of the protest."
 
 **Coded:** BOOKS B-0082.
+
+## 2026-12-29: Book 2 game, move 3 (Nc3); and how to exposit
+
+**Joe, verbatim (to the reading: the knight is someone taking up a position behind the marchers and watching over them, Ben up high with binoculars, Leah possibly the same at street level):** "Fine. The way we exposit information like this is the trick, not making sure people follow. My preferred method is natural dialogue that explains things to readers, instead of narration. The trick is finding scenes and moments where they would say something that's helpful context for the reader while being believable they'd say that at that moment."
+
+**Coded:** BOOKS B-0083 (move 3), B-0084 (exposition rule, series-wide).
