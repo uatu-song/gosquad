@@ -1336,3 +1336,11 @@ Idea, continuing the possible ending; no row. This is the unforced error: Kain, 
 The ending he accepts as trackable (from his messages above, which were logged as ideas): the people are in a danger the squad cannot save all of them from; Ruth goes at the source Kain and his clone factory, hand on a detonator; Kain, who needed only to move, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Held as the working conclusion. The questions in the second half are open.
 
 **Coded:** BOOKS B-0184.
+
+## 2026-12-29: The failed trap for Eidolon stands; to the reader it is not Jericho's fault
+
+Claude laid out moves 31 to 35 as a trap for Eidolon that fails: 31 the plan, moved by Jericho's pawn (his second seeming help); 32 both sides commit; 33 the crowd wakes and wrecks it; 34 a line opens to the real Kain; 35 Ruth takes it. The mob is turned on the Go Squad.
+
+**Joe, verbatim:** "Nice. I like that because to the reader, it's not Jericho's intention or fault."
+
+**Coded:** BOOKS B-0185.

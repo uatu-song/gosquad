@@ -21,7 +21,7 @@ Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also re
 - 23: the policeman's ball; Tess uncovers the Secretary of Defense and her father (B-0161).
 - 27 to 29: the merge; Ruth steps up at 29.
 - 30: Tess pays.
-- Back third (B-0165): the second march and riot, the day Webb is not indicted. Open slot on the board: 31 to 34.
+- 31 to 34 (B-0165, B-0185): the second march and riot, the day Webb is not indicted. The squad's trap for Eidolon, on Jericho's plan (31); the mob turns on the squad and wrecks it (33); a line opens to the real Kain (34). Not Jericho's fault as far as the reader can tell.
 - 35 and 36: working conclusion (B-0184): Ruth at the clone factory with a detonator, the source Kain in check; he takes the people as hostages instead of moving; that saves them and undercuts Eidolon; she can't finish him. Then Ahdia's room.
 
 ## C. Fill the empty moves with side missions
