@@ -892,3 +892,9 @@ Shown the board's ending (her rook forced in at 29, the lead lost at 30, the las
 Adds to B-0075 (climax: Ruth accepts leadership and embodies it) and answers the open question under B-0068/69 (the state Ruth is in when she visits Ahdia).
 
 **Coded:** BOOKS B-0118, B-0119.
+
+## 2026-12-29: The unassigned moves are for side characters' side missions
+
+**Joe, verbatim (shown the moves with nothing on them yet):** "That's why we have all of these side characters to give them side missions that are still load bearing."
+
+**Coded:** BOOKS B-0120.
