@@ -846,3 +846,9 @@ Whole-book method: fix the start (chapter 1), fix the end, then find the bridge 
 Red herring assigned by Joe.
 
 **Coded:** BOOKS B-0114.
+
+## 2026-12-29: Ben's Book 2 storyline: he investigates the assassination
+
+**Joe, verbatim:** "Ben's storyline is supposedly about investigation. I think we've drifted from what the investigation is supposed to be about. He is investigating the assassination through his connections and methods, and it just happens to lead to situations where his political convictions are challenged."
+
+**Coded:** BOOKS B-0115.
