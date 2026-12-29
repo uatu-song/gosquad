@@ -1042,3 +1042,11 @@ Claude's reading, to be confirmed: Jericho's three = White a-pawn, Black b-pawn,
 **Joe, verbatim (about Jericho and his pieces):** "Okay, so they might still have to be mentioned in some passing way or overt and seemingly helpful act in the story at some point"
 
 **Coded:** BOOKS B-0142.
+
+## 2026-12-29: Eidolon is an agent of Bellatrix and Kain; Jericho may help uncover it
+
+**Joe, verbatim:** "Nice, so, maybe he's also part of uncovering Eidolon, who is an agent of Bellatrix and Kain"
+
+Stated as fact: Eidolon is an agent of Bellatrix and Kain. Idea ("maybe"): Jericho is part of uncovering Eidolon (his move 11 on the board).
+
+**Coded:** BOOKS B-0143.
