@@ -824,3 +824,9 @@ Whole-book method: fix the start (chapter 1), fix the end, then find the bridge 
 **Coded:** BOOKS B-0110.
 
 **Joe, verbatim, correcting Claude's summary of B-0110 ("someone who went all the way"):** "Doesn't go all the way. She goes way past it."
+
+## 2026-12-29: Book 2 is partly a mystery box; Geneva's assassination by chapter 3 or 4
+
+**Joe, verbatim:** "The book, in my mind, is also sort of a mystery box in that we don't know who assassinated Geneva, and so that has to happen fairly early. I think chapter 3, maybe chapter 4 at the latest."
+
+**Coded:** BOOKS B-0111.
