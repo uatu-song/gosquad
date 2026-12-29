@@ -694,3 +694,13 @@ Context, his words the same morning about the draft's chapters 1 and 2 (about 8,
 **Joe, verbatim:** "I don't want you to draft anything unless I specifically tell you to draft"
 
 Working rule for collaborators (no ledger row). No prose drafts and no offers to draft.
+
+## 2026-12-29: Book 2 chapter 1 is a vignette; its start and end
+
+**Joe, verbatim:** "It's like a vignette. Chapter 1, a youth who is forced to do things for justice and rights. is terrified and really shouldn't even be in that position. And maybe this will give you a peek into how I think about things. The end of the chapter now is the next consideration. Bridging the gap is what the discovery in conversation is about. the Ghost Squad appears in the most dire moments where he feels like he's on his own and getting attacked, nearly killed by the police in riot gear."
+
+("Ghost Squad" read as Go Squad; sent from his phone.)
+
+How he works a chapter, from this: fix where it starts, then where it ends, then find the middle with him in conversation.
+
+**Coded:** BOOKS B-0090, B-0091.
