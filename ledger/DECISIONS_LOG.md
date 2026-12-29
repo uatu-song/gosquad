@@ -588,3 +588,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Coded:** BOOKS B-0072. Said while comparing the repo's chapter 1 (Ahdia alone at her screens) and the campaign text (first-person steward turns) with his own opening (the people of Caledonia and the march, the squad entering on the action).
 
 **Joe, verbatim (same exchange):** "The Go Squad arriving to kick ass in style is just more visually and emotionally punchy"
+
+## 2026-12-29: The squad fights the police in the opening, on purpose
+
+**Joe, verbatim:** "And, for people who just picked up book 2, the Go Squad are beating up cops. That's a massive wtf and on purpose. They're anti-establishment. They're vigilantes."
+
+**Coded:** BOOKS B-0073. In the Book 2 opening the squad's first act on the page is fighting the police who are assaulting protesters. The shock to a new reader is intended. The repo's chapter 1, where the squad stands by as a "protective presence" and never fights police, does not do this.
