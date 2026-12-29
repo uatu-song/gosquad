@@ -1198,3 +1198,11 @@ Claude recommended: leave the policeman's ball at move 23, move the merge of the
 **Joe, verbatim (after Claude said the back third carries almost no beats):** "The back third is where the second riot should go"
 
 **Coded:** BOOKS B-0165.
+
+## 2026-12-29: What Tess overhears at the ball clicks later when the team compares notes
+
+**Joe, verbatim:** "I think that's part of the conversation that Tess overhears at the policeman's ball. It may be something said that almost sounds like nonsense and then when they're comparing notes as a team, Tess mentions it and it clicks with Ben or Leah or someone."
+
+Claude's reading of "that": Isaiah's mini sun tech (B-0164). To be confirmed by Joe.
+
+**Coded:** BOOKS B-0166.
