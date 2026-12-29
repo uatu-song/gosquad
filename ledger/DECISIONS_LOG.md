@@ -642,3 +642,9 @@ Joe's reading of moves 1 to 5 of Book 2's game. Each White move is one character
 **Joe, verbatim:** "okay, so Ahdia stepping into the center first can/should be considered metaphorical. She doesn't even need to be mentioned or the character that's focused in the prose--just that she's the center of the storm because she's the thing that is keeping everyone safe with her powers even if it's from the distance of the MCC on the roof of her penthouse."
 
 **Coded:** BOOKS B-0081 (move 1 reading). LOCATIONS LC-0080 (the MCC is on the roof of her penthouse). This also ratifies the d-pawn as Ahdia's piece for move 1.
+
+## 2026-12-29: Book 2 game, move 2 (c4) is Victor in the march
+
+**Joe, verbatim (to the reading: the pawn that walks out unguarded beside Ahdia's is the march, with Victor among the people in the street):** "Yeah, that's fine. Victor is only known by returning readers as a member of Go Squad. Don't center him, just describe the community center director (or whatever) taking part of the protest."
+
+**Coded:** BOOKS B-0082.
