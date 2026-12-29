@@ -704,3 +704,9 @@ Working rule for collaborators (no ledger row). No prose drafts and no offers to
 How he works a chapter, from this: fix where it starts, then where it ends, then find the middle with him in conversation.
 
 **Coded:** BOOKS B-0090, B-0091.
+
+## 2026-12-29: Book 2 chapter 1, the bridge
+
+**Joe, verbatim:** "The bridge is the important part here. It has to accurately take us through the terrifying moments before essentially going into battle. trying to negotiate with himself about not going. It's not his problem. But then we dropped the information that his sister is organizing it, which gives us exposition, but also motivation."
+
+**Coded:** BOOKS B-0092.
