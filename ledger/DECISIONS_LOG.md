@@ -882,3 +882,13 @@ Open, his to decide. Do not assign a shooter in any plan, map or scene. (Per the
 (Sent from his phone. Read as: "Probably Jericho, but who really knows", and "one of the Ahdia timelines", meaning an Ahdia from another timeline. Readings, not confirmed.) No ledger row: undecided by his own word.
 
 (Joe confirmed both readings with a thumbs-up, 2026-12-29: "who really knows" and "one of the Ahdia timelines".)
+
+## 2026-12-29: Ruth's Book 2 arc: steps up, ultimately fails, is bailed out by the enemy's mistake
+
+Shown the board's ending (her rook forced in at 29, the lead lost at 30, the last check only winning because Black blunders in reply):
+
+**Joe, verbatim:** "So she steps up as a leader, but eventually, though, ultimately fails. And the only thing that bails her out is the enemy made a mistake. She feels doubt about her leadership, even though everybody still gives her credit for the success of the team. That can be how she enters Ahdia's room at the end of the book."
+
+Adds to B-0075 (climax: Ruth accepts leadership and embodies it) and answers the open question under B-0068/69 (the state Ruth is in when she visits Ahdia).
+
+**Coded:** BOOKS B-0118, B-0119.
