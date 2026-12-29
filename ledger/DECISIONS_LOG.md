@@ -1077,3 +1077,9 @@ Earlier statement of his on the same subject, 2026-12-20, about dictators vanish
 His sample lines are kept here as his own. The second is "probably later in the book".
 
 **Coded:** BOOKS B-0146.
+
+## 2026-12-29: Idea: a mission brief that mentions a missing dictator
+
+**Joe, verbatim:** "Maybe a mission brief that an NPC (Howitzer? Greyhound?) reports includes a dictator going missing. Can you make a list of like 6-8 real life current dictators?"
+
+Idea ("Maybe"), not ruled; no row. List given in the thread.
