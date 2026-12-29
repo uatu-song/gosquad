@@ -966,3 +966,9 @@ Ruled: Geneva and Bourn are tied. Series fact stated: the danger of Kain winning
 Red herring assigned by Joe. In notes and plans, write that she appears to withdraw; never state the withdrawal as the truth.
 
 **Coded:** BOOKS B-0131.
+
+## 2026-12-29: Tone: Book 2 plays like The Winter Soldier, Book 3 almost like Deadpool
+
+**Joe, verbatim:** "Book 2 has to play like The Winter Soldier, while book 3 is almost like Deadpool."
+
+**Coded:** BOOKS B-0132, B-0133.
