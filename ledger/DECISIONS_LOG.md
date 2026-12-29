@@ -988,3 +988,11 @@ Red herring assigned by Joe. In notes and plans, write that she appears to withd
 Ruled: Webb's arc. Which book Leta dies in is NOT ruled; Joe asked. Standing statements: "when his sister dies in book 3" (B-0108) and the tentative board assignment that puts her loss at move 22 of Book 2's game (B-0125).
 
 **Coded:** BOOKS B-0135.
+
+## 2026-12-29: Leta dies in Book 3, not Book 2
+
+**Joe, verbatim (asked which book Leta dies in):** "I think I'd prefer book 3 anyway so let's try to make that happen"
+
+Ruled: Leta's death belongs to Book 3. This withdraws the tentative assignment of her loss to move 22 of Book 2's game (B-0125). The riot in which she is killed, Leah going down saving Korede (B-0124), and the idea of Ruth's hard choice between Korede and Leta go with her death to Book 3. Moves 19 to 22 of Book 2's game are unassigned again.
+
+**Coded:** BOOKS B-0136.
