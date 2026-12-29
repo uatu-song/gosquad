@@ -934,3 +934,13 @@ Standing note from the same message: everything on the map is tentative and subj
 Ruled: the cause of the fear is not handed over at once as an entity; it has to be discovered. (So the draft's chapter 5, where Bourn names it the same day it is first met, does not stand as is.) "Victor and Leah, maybe" is an idea, not ruled.
 
 **Coded:** BOOKS B-0126.
+
+## 2026-12-29: The question that starts the fear investigation; Geneva needs one more scene
+
+**Joe, verbatim:** "And the impetus of this could be, why are people voting for Spain when Geneva is so much better as a candidate for the presidency? So that could also be discussions had prior to the assassination. Geneva needs one more scene besides the convention to make her likable to the reader before she's killed."
+
+("Spain" = Kain; sent from his phone.)
+
+Ruled: Geneva gets one more scene, besides the convention, before she is killed, to make the reader like her. The impetus ("could be") is logged as an idea: people asking why anyone votes for Kain when Geneva is the better candidate, in conversations before the assassination.
+
+**Coded:** BOOKS B-0127.

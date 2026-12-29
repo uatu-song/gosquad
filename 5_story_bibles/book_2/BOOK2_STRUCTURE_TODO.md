@@ -21,7 +21,7 @@ Each job is small. "Joe" = his call. "Claude" = prep for his call. Nothing is dr
 12. Moves 23 and 30: Tess gets what she came for, then pays.
 
 ## C. Fill the empty moves with side missions
-13. Moves 2, 4, 5: the quiet build-up before the first capture.
+13. Moves 2, 4, 5: the quiet build-up before the first capture. Needed here (B-0127): one more Geneva scene, besides the convention, that makes the reader like her. Idea: people asking why anyone votes for Kain when she is the better candidate.
 14. Moves 7 and 8: first swap; first pin.
 15. Moves 21 and 22: the door opens; Leta's pawn is taken.
 16. Moves 24 to 26: the enemy has the win and misses it; the queen is lost.
@@ -31,7 +31,7 @@ Each job is small. "Joe" = his call. "Claude" = prep for his call. Nothing is dr
 
 ## D. Arcs for the characters who don't have one settled
 Settled: Ruth, Korede. Stated by Joe: Ahdia (hidden; way past the line), Ben (the money), Tess (sets up the loss of Leta; Chief Whitford; tied to Korede through the ball, where the corruption is uncovered; B-0121, B-0122).
-21. Leah. 22. Victor. 23. Leta. 24. Ryu. 25. Bourn. 26. Kain. 27. Eidolon. 28. Geneva and Bellatrix.
+21. Leah. 22. Victor. 23. Leta. 24. Ryu. 25. Bourn. 26. Kain. 27. Eidolon (ruled B-0126: the cause of the fear has to be discovered, not named at once; idea: Victor and Leah find it). 28. Geneva and Bellatrix.
 
 ## E. Pieces
 29. Ratify three pieces per character (only Korede's d-pawn and Leta's move 4 are set).
