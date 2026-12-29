@@ -710,3 +710,9 @@ How he works a chapter, from this: fix where it starts, then where it ends, then
 **Joe, verbatim:** "The bridge is the important part here. It has to accurately take us through the terrifying moments before essentially going into battle. trying to negotiate with himself about not going. It's not his problem. But then we dropped the information that his sister is organizing it, which gives us exposition, but also motivation."
 
 **Coded:** BOOKS B-0092.
+
+## 2026-12-29: Idea (not ruled): Korede streams or records himself in chapter 1
+
+**Joe, verbatim:** "who could be streaming or recording himself with his phone to broadcast. Maybe he does have followers. I don't know. It's something very Gen A thing to do. In the past, it might have seemed like virtue signaling, but for his generation, it's just what one does."
+
+Logged as an idea ("could", "maybe", "I don't know"). No ledger row until he settles it.
