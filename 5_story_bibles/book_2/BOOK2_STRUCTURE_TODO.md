@@ -75,3 +75,4 @@ Ratified: Korede = d-pawn. Ahdia = queen, b-pawn, c-pawn (B-0179). Eidolon = Bla
 - Narration (B-0211): the conspiracy is named for planning only. The page shows the characters' blindness, never the machinations.
 - Ruth (B-0212): Book 2 is doubt, failure, and eventually perseverance. Reading as lucky at the end is fine; she fully embodies leadership in Book 3.
 - Flashbacks (B-0213): moves 2, 3, 4 are told later in the book, each at an organic spot where a flashback makes sense, not as a block near the start.
+- Flashbacks (B-0214): one of the three stays early, near chapter 2; the other two go later.

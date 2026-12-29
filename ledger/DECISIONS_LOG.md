@@ -1592,3 +1592,7 @@ Claude had said Ruth's turn leans on other people and she could read as lucky.
 **Joe, verbatim (same subject, next message):** "Also, I thought as well, we can have at least one flashback."
 
 Read as: at least one of the Firas flashbacks can still sit early, near chapter 2 as Book 1 does, with the others placed later. No row; Joe to correct the reading.
+
+**Joe, verbatim (confirming):** "I meant One of three there."
+
+**Coded:** BOOKS B-0214: one of the three Firas flashbacks stays early, near chapter 2; the other two are placed later.
