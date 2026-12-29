@@ -1036,3 +1036,9 @@ Claude offered: a hand on each side. White's a-pawn (11.a3 looks helpful, chasin
 Claude's reading, to be confirmed: Jericho's three = White a-pawn, Black b-pawn, Black f-pawn (the Black king left free). Eidolon keeps B-0138.
 
 **Coded:** BOOKS B-0141.
+
+## 2026-12-29: Jericho still has to appear, in passing or as seeming help
+
+**Joe, verbatim (about Jericho and his pieces):** "Okay, so they might still have to be mentioned in some passing way or overt and seemingly helpful act in the story at some point"
+
+**Coded:** BOOKS B-0142.
