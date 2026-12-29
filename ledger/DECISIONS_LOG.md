@@ -830,3 +830,11 @@ Whole-book method: fix the start (chapter 1), fix the end, then find the bridge 
 **Joe, verbatim:** "The book, in my mind, is also sort of a mystery box in that we don't know who assassinated Geneva, and so that has to happen fairly early. I think chapter 3, maybe chapter 4 at the latest."
 
 **Coded:** BOOKS B-0111.
+
+## 2026-12-29: Book 2: why CADENS cannot investigate Geneva's killing; Bourn comes to Ruth
+
+**Joe, verbatim:** "This is how we also fold in cadence who can't investigate it themselves because of the hint that fairies' drones were used to teleport the shooter in and out of the scene. Director Harriet Bourne, also known as Overseer, approaches Ruth through back channels, asking her for the squad's help. He doesn't know who she can trust on the inside."
+
+(Sent from his phone: "cadence" = CADENS, "fairies' drones" = FAERIS drones, "He" = Bourn, she/her.)
+
+**Coded:** BOOKS B-0112, B-0113.
