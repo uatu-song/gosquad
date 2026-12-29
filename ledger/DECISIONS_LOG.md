@@ -944,3 +944,11 @@ Ruled: the cause of the fear is not handed over at once as an entity; it has to 
 Ruled: Geneva gets one more scene, besides the convention, before she is killed, to make the reader like her. The impetus ("could be") is logged as an idea: people asking why anyone votes for Kain when Geneva is the better candidate, in conversations before the assassination.
 
 **Coded:** BOOKS B-0127.
+
+## 2026-12-29: Geneva is tied to Harriet Bourn; what Kain winning means for CADENS
+
+**Joe, verbatim:** "I think it's only rational to tie Geneva to Harriet Bourne. Maybe they have a scene together, because the danger of Kain winning the presidency is dismantling Cadens, which ends up happening in future books."
+
+Ruled: Geneva and Bourn are tied. Series fact stated: the danger of Kain winning is the dismantling of CADENS, and that happens in later books. A scene between the two is "maybe" (idea; it could be Geneva's extra scene, B-0127).
+
+**Coded:** BOOKS B-0128, B-0129.
