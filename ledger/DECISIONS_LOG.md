@@ -1540,3 +1540,9 @@ Idea ("Maybe", "idk"); no row. Read as: Bourn revokes Ruth's access; Bourn is th
 **Joe, verbatim:** "Eidolon's threat against Ruth is making her fear leadership, to the point of disbanding Go Squad for good--maybe even something as drastic as turning herself in to the police."
 
 **Coded:** BOOKS B-0208 (the stakes). Turning herself in to the police is a "maybe"; logged, no row.
+
+## 2026-12-29: Direction for 25-26: Ahdia freezes time and turns Ruth around
+
+**Joe, verbatim:** "So, maybe, in a critical moment, right before she [fill in the action that would be final], time freezes, Ahdia appears, only visible to Ruth, Ahdia says something inspirational or poignant that turns things around for Ruth in that moment, probably something to do with Firas, and then unfreezing time, revealing herself to Kain and Eidolon--Kain orders Eidolon to go after Ahdia, who is sought after by Kain because of Bellatrix's interest in her. I don't know, this is a direction, not the specifics. See what you can modify to make it tigheter"
+
+A direction, his word; no row. Claude's tightening suggestions were given in the thread and are not ratified.
