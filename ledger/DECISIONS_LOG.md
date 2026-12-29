@@ -1508,3 +1508,11 @@ Idea ("I guess", "Maybe"); no row. "Victor and Tess" read as Victor and Leah. Bo
 **Joe, verbatim:** "Maybe that safe thing is not having to make any decisions but after the Victor and Leah are attacked, Ruth is forced to... disband Go Squad? Or at least try to, for their safety."
 
 Idea ("Maybe"); no row. Board fact behind it: the White king does not move between castling at 10 and the forced move at 22.
+
+## 2026-12-29: Move 22 holds as Ruth forced to try to disband the squad
+
+Claude showed the board backs Joe's idea (logged just above): the king does not move from 10 to 22; 22 is a forced move with one option, a retreat; the pawn tied to Leta falls; the stand-down does not hold (Tess goes to the ball at 23).
+
+**Joe, verbatim:** "nice. Next?"
+
+**Coded:** BOOKS B-0205.
