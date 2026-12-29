@@ -1226,3 +1226,11 @@ So the captures of Eidolon's pieces (moves 16, 21, 27) never mean Eidolon is rem
 **Joe, verbatim (after Claude called fear of commitment weak "for an established couple"):** "Well, they're established but only between books 1 and 2. Book 1 is where their flirtation is depicted."
 
 **Coded:** BOOKS B-0169.
+
+## 2026-12-29: The Victor and Leah romance: fear of losing each other
+
+**Joe, verbatim:** "The fear of commitment, not because they don't want to be tied down, but because in their line of work, they could lose each other in an instant. Leah should be the one who is skeptical about closer ties, and she's the one who gets incapacitated later, proving her right, which would devastate Victor, who's been pushing for deeper commitments, being romantic and caring and vulnerable with her. She wants it but is too practical to allow herself to indulge fully."
+
+("Later" = her incapacitation, which now sits in Book 3 with Leta's death, B-0136/B-0152.)
+
+**Coded:** BOOKS B-0170.
