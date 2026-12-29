@@ -1058,3 +1058,13 @@ Stated as fact: Eidolon is an agent of Bellatrix and Kain. Idea ("maybe"): Jeric
 ("out" read as "our".) This firms up the "maybe" of B-0143: Jericho is part of uncovering Eidolon, as the one who can describe what it is.
 
 **Coded:** BOOKS B-0144.
+
+## 2026-12-29: Background news of dictators disappearing
+
+**Joe, verbatim:** "It's just set up, waiting for it's seam to fit into. So, I feel like we're hitting everything we need to. Make sure we have background information about the strange disappearance of dictators, maybe only from passing news "The Go Squad saved the protestors. In other news, Vladimir Putin hasn't been seen in several days..." turn off screen."
+
+(First sentence is about Jericho explaining Eidolon, B-0144.) Ruled: the disappearances are in the background of Book 2. How ("maybe only from passing news", someone turning the screen off) and the example line are his illustration.
+
+Earlier statement of his on the same subject, 2026-12-20, about dictators vanishing early in Book 2: "Instead of this early on, start smaller, like a regime army succumbing to a protest despite superior numbers." Not reconciled here; told to Joe.
+
+**Coded:** BOOKS B-0145.

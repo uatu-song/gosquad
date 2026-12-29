@@ -41,6 +41,7 @@ Settled: Ruth, Korede. Stated by Joe: Ahdia (hidden; way past the line), Ben (th
 31. The merge of the investigations: keep it, but it can't feel like a board meeting.
 32. Chapters: none over about 4,000 words, each with its own small plot.
 33. The reader needs to feel the days and weeks of a city in protest.
+33d. Running background to place (B-0145): passing news of dictators disappearing, switched off by whoever is watching.
 33c. Scene to place on a move (B-0137): second march and riot, the day Webb is not indicted. Idea: the mob turns on Victor here.
 33b. Running thread to place (B-0134): the Isaiah Bennett murder, the reason for the protests, cannot be sidelined.
 33a. Running thread to place (B-0130): with Ahdia out of commission the squad goes back to basics, who they were before the powers; Firas haunts Ruth, and the rest grieve too.
