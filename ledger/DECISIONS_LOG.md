@@ -662,3 +662,9 @@ Joe's reading of moves 1 to 5 of Book 2's game. Each White move is one character
 **Joe, verbatim:** "Leta is fine--Tess only appears when the cops do. Or, she is there and she teleports away to get changed into her battlesuit to then engage with the combatants"
 
 **Coded:** BOOKS B-0085. Move 4 is Leta's moment. Tess is open between two options Joe named: she appears only when the police do, or she is at the march and teleports away to change into her battlesuit and come back to fight.
+
+## 2026-12-29: Geneva's speech is an anchor scene
+
+**Joe, verbatim (on Geneva's speech before she is killed, as written in draft chapter 2 and 5_story_bibles/book_2/scenes/Geneva Speech.md):** "well that goes in."
+
+**Coded:** BOOKS B-0086.
