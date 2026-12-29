@@ -1050,3 +1050,11 @@ Claude's reading, to be confirmed: Jericho's three = White a-pawn, Black b-pawn,
 Stated as fact: Eidolon is an agent of Bellatrix and Kain. Idea ("maybe"): Jericho is part of uncovering Eidolon (his move 11 on the board).
 
 **Coded:** BOOKS B-0143.
+
+## 2026-12-29: Jericho is the one who explains Eidolon
+
+**Joe, verbatim:** "Actually, it makes total sense--he knows stuff about the hyper seed and the temporalists from his field expertise, so he can be out brief exposition machine to describe Eidolon"
+
+("out" read as "our".) This firms up the "maybe" of B-0143: Jericho is part of uncovering Eidolon, as the one who can describe what it is.
+
+**Coded:** BOOKS B-0144.
