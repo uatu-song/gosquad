@@ -1496,3 +1496,9 @@ Claude reported: at 19 Tess's pawn lunges at the visible Kain and misses, openin
 Replaces the looser reading in B-0202.
 
 **Coded:** BOOKS B-0203, B-0204.
+
+## 2026-12-29: Idea: why Tess accepting the invitation leaves the others exposed
+
+**Joe, verbatim:** "how does accepting the invite from the police chief to the policeman's ball "thin the cover"? This isn't a challenge, it's a curiosity. I guess it means that it takes Tess out of the reason Victor and Tess are even being challenged by fear-induced citizens? Maybe they were out on patrol together and without Tess, they were without their teleportation ability to escape?"
+
+Idea ("I guess", "Maybe"); no row. "Victor and Tess" read as Victor and Leah. Board fact behind it: at 20 Tess's rook leaves the king's side; the check at 21 lands on the square it had been covering.
