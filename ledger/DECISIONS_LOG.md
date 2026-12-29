@@ -1256,3 +1256,9 @@ Victor's part is offered as possible ("It's possible", "may be"). Leah's part is
 Last sentence is an idea ("maybe").
 
 **Coded:** BOOKS B-0174, B-0175.
+
+## 2026-12-29: Ahdia loves them but does not let it come back; she and Leah mirror
+
+**Joe, verbatim:** "Part of Ahdia's growth is becoming personally involved and invested in them; she loves them because of who they are to her, but she doesn't allow that love to come back to her, another defense mechanism that she and Leah I suppose mirror."
+
+**Coded:** BOOKS B-0176.
