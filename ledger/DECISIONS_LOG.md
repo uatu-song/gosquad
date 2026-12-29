@@ -748,3 +748,9 @@ This settles the idea logged earlier (Korede talking to Victor about the Go Squa
 (Sent from his phone. Read as: after he psychs himself up in the bathroom mirror, he comes out and Leta is waiting for him, "Ready to go, little brother?", and cut to the march.)
 
 **Coded:** BOOKS B-0098, B-0099.
+
+## 2026-12-29: Book 2 chapter 1, the city on the march; Detroit as the stand-in
+
+**Joe, verbatim:** "During the march, we describe the city, describe the worst developed parts of Detroit as the stand in, juxtaposed by the gentrified, which symbolizes the disparity in class."
+
+**Coded:** BOOKS B-0100, LOCATIONS LC-0081.
