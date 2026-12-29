@@ -1286,3 +1286,9 @@ This lifts move 7 out of brainstorm into a placeholder. Still brainstorm from th
 **Joe, verbatim:** "It could be how Ryu and Ahdia come to conspire together, providing the perfect cover--maybe he has to develop a more effective CR treatment, CR-8, which looks like the word create."
 
 Ideas ("could", "maybe"); no row.
+
+## 2026-12-29: The crowd's mistake is the mistake of the hand that controls it
+
+**Joe, verbatim:** ""The crowd's mistake" is a mistake from the hand that controls them: either Eidolon, Kain or both."
+
+**Coded:** BOOKS B-0182.
