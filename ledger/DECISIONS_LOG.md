@@ -1534,3 +1534,9 @@ Idea ("Maybe", "idk"); no row. Read as: Bourn revokes Ruth's access; Bourn is th
 **Joe, verbatim:** "Okay, so the way I read it, Ahdia looks like she messed up but actually, what it did was create a hail Mary esque diversion from defeat. Ruth could have been killed, maybe or whatever losing here means (which begs the question, are the stakes clear enough at this point? probably not if I can't think of how Ruth being checkmated loses; the argument? the city? Self?). Ahdia sets up a sacrifice play, a juicy opportunity for the enemy who can't resist, which brings her appearance back in the book some weight that's needed given her long absence."
 
 **Coded:** BOOKS B-0207. Open, his question: what Ruth being checkmated would lose (the argument, the city, self). Not coded.
+
+## 2026-12-29: The stakes of Ruth's checkmate: Eidolon makes her fear leadership
+
+**Joe, verbatim:** "Eidolon's threat against Ruth is making her fear leadership, to the point of disbanding Go Squad for good--maybe even something as drastic as turning herself in to the police."
+
+**Coded:** BOOKS B-0208 (the stakes). Turning herself in to the police is a "maybe"; logged, no row.
