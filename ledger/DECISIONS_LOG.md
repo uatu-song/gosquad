@@ -1588,3 +1588,7 @@ Claude had said Ruth's turn leans on other people and she could read as lucky.
 **Joe, verbatim:** "So 2, 3, and 4 can get mixed in later on in the book, just so that it is said and clear. it should be placed in more organic spots where a flashback makes sense."
 
 **Coded:** BOOKS B-0213.
+
+**Joe, verbatim (same subject, next message):** "Also, I thought as well, we can have at least one flashback."
+
+Read as: at least one of the Firas flashbacks can still sit early, near chapter 2 as Book 1 does, with the others placed later. No row; Joe to correct the reading.
