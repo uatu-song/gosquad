@@ -18,6 +18,7 @@ Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also re
 - 12, 15, 17: Ahdia appears to go quiet.
 - 13 to 16: first, partial coming-together; the squad is confident too early.
 - 18: Korede's part ends.
+- 21 (proposed fit for B-0186): the bait. The squad unmask to the city to end the fear; it seems to work; Eidolon turns it to fear of who they are; afterwards nobody can remember their faces.
 - 23: the policeman's ball; Tess uncovers the Secretary of Defense and her father (B-0161).
 - 27 to 29: the merge; Ruth steps up at 29.
 - 30: Tess pays.

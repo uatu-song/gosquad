@@ -1350,3 +1350,11 @@ Claude laid out moves 31 to 35 as a trap for Eidolon that fails: 31 the plan, mo
 **Joe, verbatim:** "Maybe they theorize that the only way to counter their fear is if they unmask themselves. It seems to work, until it doesn't. When the squad unmask to the city, it seems to assuage until Eidolon digs deeper and stoke fears about their identities: "Is he an immigrant? Is she gay?""
 
 Idea ("Maybe"); no row. It runs against his ruling of 2026-12-27 (B-0062): "You have them revealing their identities to the city?? That's a hard no." Told to Joe; his to decide whether this reverses it.
+
+## 2026-12-29: The squad can unmask here; Eidolon's fear leaves people unable to remember who they are
+
+**Joe, verbatim (told that unmasking runs against B-0062):** "Yeah, see they can unmask under these circumstances, but the fear that Eidolon induces floods people with so much cortisol, they're not able to remember who the Go Squad are after this event. Twist."
+
+Ruled: an exception to B-0062 under these circumstances. The squad unmask to the city to counter the fear (see the idea logged just above: it seems to work, then Eidolon stokes fears about who they are). Afterwards the people cannot remember who the Go Squad are. So B-0062's effect holds: the city does not end up knowing their identities.
+
+**Coded:** BOOKS B-0186.
