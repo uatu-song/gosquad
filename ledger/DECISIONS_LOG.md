@@ -580,3 +580,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "Then we see them in action, and how they operate."
 
 **Coded:** BOOKS B-0071. This describes Joe's own opening, which is not in the repo. Every chapter 1 in the repo opens on Ahdia at her screens (generated October 2025 per Chapter_1_STRUCTURE.md); Joe does not accept that opening.
+
+## 2026-12-29: Cinematic, not interior
+
+**Joe, verbatim:** "You were going more interior, I'm thinking more cinematic"
+
+**Coded:** BOOKS B-0072. Said while comparing the repo's chapter 1 (Ahdia alone at her screens) and the campaign text (first-person steward turns) with his own opening (the people of Caledonia and the march, the squad entering on the action).
