@@ -972,3 +972,11 @@ Red herring assigned by Joe. In notes and plans, write that she appears to withd
 **Joe, verbatim:** "Book 2 has to play like The Winter Soldier, while book 3 is almost like Deadpool."
 
 **Coded:** BOOKS B-0132, B-0133.
+
+## 2026-12-29: The Isaiah murder cannot be sidelined
+
+**Joe, verbatim:** "We also can't sideline the Isaiah Bradley (correct?) murder"
+
+(He asked whether the name was right. On the draft's pages the name is Isaiah Bennett; "Bradley" does not appear.)
+
+**Coded:** BOOKS B-0134.
