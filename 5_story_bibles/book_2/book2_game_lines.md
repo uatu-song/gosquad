@@ -48,3 +48,35 @@ W = White's move, B = Black's move.
 
 - **The Black queen's walk (18 to 28):** e5, b2, f2, e3, e1. Every square she uses was emptied by a White move (lines 1, 4, 5, 6, 7). She takes the d-pawn, then the e-pawn, forces the king three times, and is given away at 27.
 - **The two rooks that waited:** White's a1 rook and Black's a8 rook both sit untouched until the end. White's delivers the last check. Black's walks into the pin that ends the game.
+
+## Engine notes used in the fits below (Stockfish, depth 16)
+
+- Move 11: White is winning (+3.4). The winning move is the queen check Qa4+. White plays a3 instead and the edge is nearly gone (+0.7). The queen comes one move late, at 12.
+- Move 13: Nb5 was best; Ne5 gives back the edge. Move 14: Nb5 is found, a move late (+2.0).
+- Move 15: b4 throws away most of the edge (best Nxd6+). Move 17: b5 throws away the rest (best Nxc6). Both are the b-pawn's steps.
+- Move 19: f4 is a mistake (-1.3). Move 21: Bxa5 is the blunder (-5.5).
+- Move 30: Rxf5 throws a winning position (+5.7) back to nearly even (+0.5).
+
+## PROPOSAL (2026-12-29, not ratified): Joe's identified scenes against the lines
+
+Asked by Joe: "We have the beginning, we have the end, and we have some necessary plot points to put somewhere on the board. See if you can identify payoffs that fit the bill." Piece-to-character links below are Claude's earlier proposals except the d-pawn (Korede, ruled) and the e-pawn's move 4 (Leta, ruled).
+
+| Scene | Moves | Why the board fits |
+|---|---|---|
+| Opening: Korede, the march, the squad lands | 1 | Ruled. |
+| Geneva shot | 6 | First piece White loses: the f1 bishop, traded. The Black pawn that takes it then sits on f5 in plain sight for 24 moves (lines 8, 23). |
+| The mystery of who did it | 6 to 30 | White finally takes that pawn at move 30 and pays a whole rook to do it; that capture opens the file the last check comes down (lines 23, 24). |
+| Bourn comes to Ruth by back channels | 9, then 10 | The c1 bishop's first move, stepping in to break a pin. Next move the king castles. That bishop later opens the door to the king (21), then takes the knight that took the queen (27), takes the Black queen (28) and is lost doing it. |
+| Red herring: suspicion on Tess | 11 | White has a winning shot and spends the move chasing the wrong piece. The real chance is found three moves late (line 20). |
+| Ben follows the money, convictions tested | 3, 14, 16 | The b1 knight goes c3, b5, d6: deep into the enemy camp, wins a piece with the fork, and is taken. Its leaving c3 opens the road the Black queen uses to get behind White (line 4). |
+| Everyone's investigations merge | 13 to 16 | The only stretch where White's pieces work together across the middle: both knights and the queen. White's high point, right before the turn at 17. |
+| Ahdia gone quiet, secret campaign | 12; 15, 17, 32 | The queen leaves home at 12, goes to the edge and never returns (line 10). The b-pawn walks alone up the far side; its first two steps are the two moves that throw away White's edge; it is still standing at the end (line 15). |
+| Tess, her father, the gala with Korede | 18, 19, 20 | Korede's pawn makes its one move into enemy ground and is taken (18). The f-pawn pushes at the Black queen (19). The f1 rook leaves the king's side (20). Those two moves open the square beside the king (lines 5, 6). |
+| What the gala costs | 21 to 26 | The king is chased three times; the e-pawn (Leta's move 4) is taken at 22; the queen is lost at 26. |
+| Tess gets what she came for | 23, 30 | The same rook wins the center pawn at 23, a prize that comes too late, and at 30 gives itself up to take the pawn that took the bishop at move 6. |
+| Climax: Ruth accepts leadership and embodies it | 29, 35 | The a1 rook sits out 28 moves, is forced in at 29, and gives the last check (lines 16, 17). |
+| Ending: Ruth finds Ahdia asleep | 36 | The last move is a quiet one-square step by a pawn that never moved. Black resigns (line 18). |
+
+Not yet tied to any scene: Black has a forced mate at 24 and does not play it, then gives the queen away at 27 (line 22). This is why White survives.
+
+Pacing fact: move 1 is chapters 1 and 2, and Geneva is shot by chapter 3 or 4. If her death is move 6, moves 2 to 5 fall in the short gap between.
