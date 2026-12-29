@@ -1322,3 +1322,9 @@ Still inside the "possible outcome" (idea); no row. Do not read Ruth's readiness
 **Joe, verbatim:** "But without her threat, the people are in danger that she and the go squad have no way to save all of them."
 
 Idea, continuing the possible ending; no row. Chain as Claude reads it: the people are in a danger the squad cannot fully save them from; Ruth goes at the source Kain and his clone factory; Kain, instead of simply moving, draws the people to him as hostages; that takes them out of the danger; Ruth cannot finish him; everyone lives and she gets the credit.
+
+## 2026-12-29: Idea, continued: Kain pulling the people out undermines Eidolon
+
+**Joe, verbatim:** "By pulling out people from wherever they are, whatever they're doing, it undermines Eidolon whose entire power is influencing people, individually and as mobs."
+
+Idea, continuing the possible ending; no row. This is the unforced error: Kain, protecting himself, breaks his own side's hold on the crowd.
