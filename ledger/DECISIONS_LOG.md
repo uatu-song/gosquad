@@ -1430,3 +1430,11 @@ Idea ("could be"); no row.
 Claude's reading, to be confirmed: the first "book 2" is meant as Book 3, since that is where the spotlight returns to Ahdia. So the scenes with the other teammates wait for Book 3, and Book 2 carries only Ahdia with Ruth and Ahdia with Leah. This narrows B-0175.
 
 **Coded:** BOOKS B-0193.
+
+## 2026-12-29: Korede's last scene in Book 2 comes after the policeman's ball
+
+**Joe, verbatim:** "Korede's last scene in book 2 as I imagine is after he serves as Tess's date to the Policeman's ball."
+
+Map note: the ball is held at move 23; Korede's d-pawn leaves the board at 18 (B-0106 said his part "can end" there and that triplet pieces could extend it). Told to Joe.
+
+**Coded:** BOOKS B-0194.
