@@ -24,6 +24,7 @@ Tess pulls Korede out (B-0148). Phone and stream are in (B-0149). Move 1 also re
 - 22 (B-0205): Ruth, who has not had to decide anything since 10, is forced to try to disband the squad for their safety. It doesn't hold. Leta's side loses its cover.
 - 23: the policeman's ball; Tess uncovers the Secretary of Defense and her father (B-0161).
 - 24 (B-0206): Bourn removes Ruth from CADENS for her own protection; Bourn's pull has shrunk with the campaign. Something SecDef and Whitford say at the ball alludes to it.
+- 25-26 (B-0207): Ahdia looks like she messed up; it is a sacrifice play, a diversion the enemy can't resist, and it pulls them off finishing Ruth. OPEN (Joe's question): what Ruth being checkmated would actually lose (the argument, the city, self).
 - 27 to 29: the merge; Ruth steps up at 29.
 - 30: Tess pays.
 - 31 to 34 (B-0165, B-0185): the second march and riot, the day Webb is not indicted. The squad's trap for Eidolon, on Jericho's plan (31), is the unmasking (B-0186, B-0187): it has merit and seems to work until Eidolon pivots to fear of who they are; afterwards nobody remembers their faces; the mob turns on the squad and wrecks it (33); a line opens to the real Kain (34). Not Jericho's fault as far as the reader can tell.

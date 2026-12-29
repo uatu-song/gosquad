@@ -1528,3 +1528,9 @@ Idea ("Maybe", "idk"); no row. Read as: Bourn revokes Ruth's access; Bourn is th
 **Joe, verbatim:** "I think it can track and be consistent with the conversation that is had between SecDef and Whitford--something they say alludes to the decision Bourn makes to remove Ruth."
 
 **Coded:** BOOKS B-0206.
+
+## 2026-12-29: Moves 25-26, Joe's reading: Ahdia's apparent mistake is a sacrifice play
+
+**Joe, verbatim:** "Okay, so the way I read it, Ahdia looks like she messed up but actually, what it did was create a hail Mary esque diversion from defeat. Ruth could have been killed, maybe or whatever losing here means (which begs the question, are the stakes clear enough at this point? probably not if I can't think of how Ruth being checkmated loses; the argument? the city? Self?). Ahdia sets up a sacrifice play, a juicy opportunity for the enemy who can't resist, which brings her appearance back in the book some weight that's needed given her long absence."
+
+**Coded:** BOOKS B-0207. Open, his question: what Ruth being checkmated would lose (the argument, the city, self). Not coded.
