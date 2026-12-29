@@ -1316,3 +1316,9 @@ Idea ("Maybe"); no row.
 **Joe, verbatim (correcting Claude, who read the detonator as Ruth's failure as a leader):** "No, I think it's not a failure, I don't think she thought Kain would do that. She was going to end him and his clone factory in this possible outcome. He needed to just move but instead he does something she didn't choose or want, which is essentially take hostages."
 
 Still inside the "possible outcome" (idea); no row. Do not read Ruth's readiness to destroy Kain and the factory as a moral failing.
+
+## 2026-12-29: Idea, continued: without Ruth's threat the people can't all be saved
+
+**Joe, verbatim:** "But without her threat, the people are in danger that she and the go squad have no way to save all of them."
+
+Idea, continuing the possible ending; no row. Chain as Claude reads it: the people are in a danger the squad cannot fully save them from; Ruth goes at the source Kain and his clone factory; Kain, instead of simply moving, draws the people to him as hostages; that takes them out of the danger; Ruth cannot finish him; everyone lives and she gets the credit.
