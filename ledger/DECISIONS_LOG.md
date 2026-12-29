@@ -732,3 +732,11 @@ Logged as an idea ("could", "maybe", "I don't know"). No ledger row until he set
 ("E is" read as "He is"; sent from his phone. Who saves him: Joe has not said yet.)
 
 **Coded:** BOOKS B-0095.
+
+## 2026-12-29: Book 2 chapter 1, Korede and Victor on the march; no telegraphing
+
+**Joe, verbatim:** "He marches alongside Victor, though, before all that happens, who talks to him, and he says things about Go Squad, and Victor acts like he has no idea what he's talking about. Of course, if I don't mention it, you're going to telegraph it. So for the reader, Victor is just who he says he is. And the only people who would know he's Crimson Sable is people who read the first book. Otherwise, we just treat him as another npc."
+
+This settles the idea logged earlier (Korede talking to Victor about the Go Squad while marching) as part of chapter 1.
+
+**Coded:** BOOKS B-0096, B-0097.
