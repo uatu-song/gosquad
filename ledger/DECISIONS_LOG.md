@@ -1248,3 +1248,11 @@ Victor's part is offered as possible ("It's possible", "may be"). Leah's part is
 **Joe, verbatim:** "She thinks it's casual sex. He wants more. In a nutshell."
 
 **Coded:** BOOKS B-0173.
+
+## 2026-12-29: A late-night scene between Leah and Ahdia; Ahdia needs a moment with each teammate
+
+**Joe, verbatim:** "She and Ahdia are basically roommates so we can insert a scene between them, late night chit-chat, slice of life moment that is also load bearing in subtle ways. Don't know how yet, it's just a place for something like that to take place and more importantly, an opportunity for cross teammate interactions which Ahdia needs to have with each of them. She's clearly tied to Ruth, but Ahdia to the others is sort of sparse. And maybe that's the point, which is why she goes solo on her secret missions."
+
+Last sentence is an idea ("maybe").
+
+**Coded:** BOOKS B-0174, B-0175.

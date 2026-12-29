@@ -48,6 +48,7 @@ Ratified: Korede = d-pawn. Eidolon = Black f8 bishop, g8 knight, a-pawn (B-0138)
 33b. The Isaiah Bennett murder cannot be sidelined (B-0134).
 33c. Second march and riot, the day Webb is not indicted. Idea: the mob turns on Victor here (B-0137).
 33d. Passing news of dictators disappearing, dropped casually and dismissed (B-0145, B-0146). Idea: a mission brief from an NPC. Not reconciled with Joe's 2026-12-20 note to start smaller early on.
+33f. Ahdia needs one scene with each teammate (B-0175). First one named: a late-night scene with Leah at the penthouse (B-0174). Still to find: Victor, Ben, Tess.
 
 ## G. Kept open on purpose
 - Who shot Geneva (leanings: Jericho; an Ahdia from another timeline).
