@@ -1012,3 +1012,11 @@ Claude offered three Black pieces that work unseen: the dark bishop from f8 (nev
 **Joe, verbatim:** "hidden is better, no?" and then, asked whether to log the three as Eidolon's triplet: "do it"
 
 **Coded:** BOOKS B-0138.
+
+## 2026-12-29: The true hidden hand is Raz Jericho
+
+**Joe, verbatim (right after Eidolon's hidden triplet was logged):** "but actually--the true hidden hand isn't eidolon, it's Raz Jericho. The reader will have no clue, but for the purpose of story structure, he's the invisible hand"
+
+Ruled: Jericho is the invisible hand of Book 2's structure; the reader is given no clue. Whether the three pieces logged for Eidolon (B-0138) pass to Jericho or he gets pieces of his own is not said; asked.
+
+**Coded:** BOOKS B-0139.
