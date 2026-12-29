@@ -1186,3 +1186,9 @@ Claude recommended: leave the policeman's ball at move 23, move the merge of the
 **Joe, verbatim:** "I think that works. Once you do, evaluate whether the story feels cohesive thanks to the move map or does it still feel forced"
 
 **Coded:** BOOKS B-0163.
+
+## 2026-12-29: Isaiah designed and built the mini sun tech
+
+**Joe, verbatim:** "Btw Isaiah is the engineer that did designed and built the mini sun tech pivotal in future books"
+
+**Coded:** BOOKS B-0164.
