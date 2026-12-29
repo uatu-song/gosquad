@@ -1344,3 +1344,9 @@ Claude laid out moves 31 to 35 as a trap for Eidolon that fails: 31 the plan, mo
 **Joe, verbatim:** "Nice. I like that because to the reader, it's not Jericho's intention or fault."
 
 **Coded:** BOOKS B-0185.
+
+## 2026-12-29: Idea: the squad unmask to counter the fear; it works until Eidolon digs deeper
+
+**Joe, verbatim:** "Maybe they theorize that the only way to counter their fear is if they unmask themselves. It seems to work, until it doesn't. When the squad unmask to the city, it seems to assuage until Eidolon digs deeper and stoke fears about their identities: "Is he an immigrant? Is she gay?""
+
+Idea ("Maybe"); no row. It runs against his ruling of 2026-12-27 (B-0062): "You have them revealing their identities to the city?? That's a hard no." Told to Joe; his to decide whether this reverses it.
