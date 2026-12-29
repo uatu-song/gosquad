@@ -13,7 +13,7 @@ W = White's move, B = Black's move.
 | 3 | 4W e3 | 22B Qxe3 | The pawn that stood behind the d-pawn from move 4 is taken by the same queen, four moves after the pawn it guarded. |
 | 4 | 14W Nb5, 15W b4 | 19B Qb2 | The knight leaves c3 and the b-pawn leaves b2. Five moves on, the Black queen walks through the first gap and lands in the second, behind White's lines. |
 | 5 | 19W f4 | 21B Qf2+ | White pushes the f-pawn to chase the queen. The square it left is where she lands to check the king. |
-| 6 | 20W Rfd1 | 21B Qf2+ | The rook leaves the king's side for the center. It was the only guard of f2. One move later the queen is there. |
+| 6 | 20W Rfd1 | 21B Qf2+ | The rook leaves the king's side for the center. It was the rook guarding f2, the square beside the king. One move later the queen is there. |
 | 7 | 21W Bxa5 | 21B Qf2+ | White's bishop goes off to take a loose pawn. It was the last piece standing on the rank the queen crosses to reach the king. The pawn is won and the door is opened by the same move. |
 | 8 | 6W Bxf5 | 25B Nd3+ | The bishop left d3 at move 6 to make the first capture of the game. Nineteen moves later a Black knight lands on that empty square and wins the queen. |
 | 9 | 12W Qa4+ | 17B Nxe5 | The queen's first move is a check. Black blocks it by bringing out a knight. That knight is the one that later takes White's outpost on e5. The check summoned the piece that undid White. |
