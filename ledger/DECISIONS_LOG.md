@@ -1280,3 +1280,9 @@ Claude said the board backs the move 7 idea (comes after the death at 6; spends 
 This lifts move 7 out of brainstorm into a placeholder. Still brainstorm from the earlier message: Diana's part (declining to intervene / secretly intervening) and the time-travel seed's exact form.
 
 **Coded:** BOOKS B-0179, B-0180, B-0181.
+
+## 2026-12-29: Idea: the diagnosis is how Ryu and Ahdia come to conspire; CR-8
+
+**Joe, verbatim:** "It could be how Ryu and Ahdia come to conspire together, providing the perfect cover--maybe he has to develop a more effective CR treatment, CR-8, which looks like the word create."
+
+Ideas ("could", "maybe"); no row.
