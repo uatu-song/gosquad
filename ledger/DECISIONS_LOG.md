@@ -606,3 +606,9 @@ These are Joe's words from earlier threads in this project, as recorded at the t
 **Joe, verbatim:** "This is why I asked what checkmate was. It needs to match how the book ends or at least the climactic moment. The climax is that Ruth accepts leadership and finally embodies it. Meaning the thematic spine of the book is what makes for good leadership, alongside grief and the things it makes people do; withdraw, overcompensate, or whatever else the various squad members exhibit."
 
 **Coded:** BOOKS B-0074 (checkmate must match the book's ending or climax), B-0075 (climax: Ruth accepts leadership and embodies it), B-0076 (thematic spine: what makes good leadership, alongside grief and what it makes people do).
+
+## 2026-12-29: The 17-move game is the series game; Book 2 needs its own
+
+**Joe, verbatim:** "We don't have a PGN anymore because of my ruling about using this one as the one for the whole series arc. So we need one that reflects a somewhat muted victory--this is the empire strikes back good guys taking a beating book. The backdrop is a city protesting the police for the days and weeks this book takes place within."
+
+**Coded:** BOOKS B-0077 (the 17-move game is the series-arc game, not Book 2's; this supersedes B-0050..B-0052 for Book 2), B-0078 (Book 2's game must show a somewhat muted victory after the good guys take a beating), B-0079 (backdrop: the city protests the police through the days and weeks of the book).
