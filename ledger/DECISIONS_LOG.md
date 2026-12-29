@@ -1304,3 +1304,9 @@ Idea ("Maybe"); no row.
 **Joe, verbatim:** "Plot device: Kain is an avatar clone--the Kain we're talking about, the check, needs to be the actual Kain, Kain-prime, the source-Kain."
 
 **Coded:** BOOKS B-0183.
+
+## 2026-12-29: Idea: the clone factory, Ruth's hand on a detonator, Kain draws people in
+
+**Joe, verbatim:** "Maybe the Go Squad discover the clone factory that's the epilogue of book 1 and Ruth's hand is on a detonator of some kind. She could wipe him out. He prevents her from doing that by drawing people to his base."
+
+Idea ("Maybe"); no row.
