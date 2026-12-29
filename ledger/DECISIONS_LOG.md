@@ -688,3 +688,9 @@ Context, his words the same morning about the draft's chapters 1 and 2 (about 8,
 **Joe, verbatim:** "Or reimagine how the plot is told. Let's rewrite the beginning. Ch 1. Korede's perspective. He's a fan of go squad, no idea who they are. That's just background. He's psyching himself up in the mirror, trying not to be scared, about the march."
 
 **Coded:** BOOKS B-0089. Builds on B-0071 (opening = the people of Caledonia and the march; squad appears when the police assault the marchers).
+
+## 2026-12-29: No drafting unless Joe says to draft
+
+**Joe, verbatim:** "I don't want you to draft anything unless I specifically tell you to draft"
+
+Working rule for collaborators (no ledger row). No prose drafts and no offers to draft.
