@@ -1554,3 +1554,9 @@ Claude asked whether Ahdia can bring another person into frozen time with her.
 **Joe, verbatim:** "She did it in book 1--time bubble"
 
 No new row; this points at Book 1 pages (ch16 "You create the time bubble").
+
+## 2026-12-29: Idea: moves 2, 3, 4 as flashbacks to the Go Squad's origins under Firas
+
+**Joe, verbatim:** "What if we used 2, 3, and 4 as flashbacks for the Go Squad origins under Firas? Book 1 does a flashback in chapter 2. This one can too or somewhere near chapter 2"
+
+Idea ("What if"); no row. If it holds, it replaces the march moments placed on 2, 3 and 4 (B-0082, B-0083, B-0085), which chapters 1-2 as move 1 already absorbed.
