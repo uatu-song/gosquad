@@ -740,3 +740,11 @@ Logged as an idea ("could", "maybe", "I don't know"). No ledger row until he set
 This settles the idea logged earlier (Korede talking to Victor about the Go Squad while marching) as part of chapter 1.
 
 **Coded:** BOOKS B-0096, B-0097.
+
+## 2026-12-29: Book 2 chapter 1, two voices; Leta at the bathroom door
+
+**Joe, verbatim:** "The way he talks on camera is different than the way he talks to Victor. Also, at this detail, after he strikes himself up in the mirror in the bathroom, he comes out and leads us waiting for him, and ready to go a little brother and cut to the march."
+
+(Sent from his phone. Read as: after he psychs himself up in the bathroom mirror, he comes out and Leta is waiting for him, "Ready to go, little brother?", and cut to the march.)
+
+**Coded:** BOOKS B-0098, B-0099.
