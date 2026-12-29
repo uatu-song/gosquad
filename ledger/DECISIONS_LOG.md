@@ -656,3 +656,9 @@ Joe's reading of moves 1 to 5 of Book 2's game. Each White move is one character
 **Coded:** BOOKS B-0083 (move 3), B-0084 (exposition rule, series-wide).
 
 **Joe, verbatim (same night, an idea for how move 2 plays; logged, not coded as a ruling because he said "could"):** "It could be Korede talking to Victor about Go Squad and whether he thinks they'd be for or against them as they're marching. This has the effect of both talking about necessary character stuff and introducing the concept of the go squad to new readers"
+
+## 2026-12-29: Book 2 game, move 4 (e3) is Leta
+
+**Joe, verbatim:** "Leta is fine--Tess only appears when the cops do. Or, she is there and she teleports away to get changed into her battlesuit to then engage with the combatants"
+
+**Coded:** BOOKS B-0085. Move 4 is Leta's moment. Tess is open between two options Joe named: she appears only when the police do, or she is at the march and teleports away to change into her battlesuit and come back to fight.
