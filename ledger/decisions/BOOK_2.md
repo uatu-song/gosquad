@@ -794,3 +794,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Ben is not on the security detail at the policeman's ball (this removes Claude's holding pick). Whether the No also covers Ben taking the security job in move 14 is not clear from the words; asked. Said in the reader thread; relayed by the coordinator.
 
 **Filed:** ARCS:CHR-BEN
+
+## 2026-12-30: Ben's No covers only the ball (B-0389)
+
+**Joe, verbatim:** "He's just not working the detail at the ball"
+
+**Ruled:** Ben is just not working the detail at the ball. His taking the security job in move 14 is not affected.
+
+**Filed:** ARCS:CHR-BEN; amends B-0388
