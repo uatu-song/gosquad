@@ -9,3 +9,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The melting of the Kain decoy does not need a move in Book 3's own game. Book 3 imports a move from Book 2's game for it; by then it is basically a flashback. (Reading, not said by Joe in this message: the move is Book 2's move 12, where B-0217 already places Ahdia's attempt to take Kain, withheld until Book 3.) Context: said in the Book 3 thread after Claude, proposing the 28-move game, said nothing in its opening reads as the decoy melting; Joe has not explicitly ruled that the 28-move game is Book 3's game. Re-filed here from commit f3e694c on claude/project-thread-63d9od, whose ids collided.
 
 **Filed:** MECHANICS:MEC-CLONE-AVATARS, ARCS:CHR-AHDIA
+
+## 2026-12-30: Ahdia's explanation is a gag that pays off against Eidolon (B-0349)
+
+**Joe, verbatim:** "book 3, Ahdia has some 'splainin to do. and her 'splanation is both expected of her and unexpected of stories in general. But then, it's not just a gag--it plays a pivotal role in undercutting Eidolon in a climactic scene."
+
+**Ruled:** In Book 3 Ahdia has explaining to do (the island and her secret campaign). Her explanation is both expected of her and unexpected of stories in general. It is not just a gag: it plays a pivotal role in undercutting Eidolon in a climactic scene. How it undercuts Eidolon is not stated here. (Connects to B-0168: Eidolon is neutralized by Ahdia's dictator show airing on all screens at the Book 3 climax, and to Joe's Dec 20 note that the island broadcast is a late arriving unexpected save.)
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-EIDOLON
