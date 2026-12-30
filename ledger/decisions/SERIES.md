@@ -131,3 +131,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The beat structure (built by Joe's rulings on the game) decides where the characters go in the story. The dice-roll aspect does not decide where they go; it decides in what condition they arrive at each point. Joe states this as his earlier ruling.
 
 **Filed:** book-level
+
+## 2026-12-30: Standing rule: a ratified beat structure triggers a codex update (B-0352)
+
+**Joe, verbatim:** "Every beat structure that gets ratified requires a codex update automatically"
+
+**Ruled:** Every beat structure that gets ratified requires a codex update automatically. Routine (the coordinator's, from Joe's rule): when Joe ratifies a section, take PROPOSED off its heading in the beats file, push, and message the codex thread at once with the commit and the sections; the same when he changes a beat already ratified. Praise or silence is not ratifying. The story thread still does no codex work itself.
+
+**Filed:** book-level
