@@ -5,7 +5,7 @@ Themes. Older codex code: THM-WORTHY-VS-USEFUL.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 4 |
-| 800 Theme | 53 |
+| 800 Theme | 64 |
 
 ## 610 Used
 
@@ -73,3 +73,14 @@ Themes. Older codex code: THM-WORTHY-VS-USEFUL.
 | 810-11.1.23.800.051 | 23:25 | thought it was worth her life | Ahdia Bacchus |
 | 810-11.1.25.800.052 | 25:65 |  | Ahdia Bacchus |
 | 810-11.1.25.800.053 | 25:69 | "Like I didn't deserve it." | Ahdia Bacchus |
+| 810-11.1.26.800.054 | 26:39 | "I'm really, really not." | Ahdia Bacchus |
+| 810-11.1.26.800.055 | 26:41 | the truest thing in weeks | Ahdia Bacchus |
+| 810-11.1.26.800.056 | 26:141 | he confirmed the case against herself | Ahdia Bacchus |
+| 810-11.1.26.800.057 | 26:159 | the only thing he owned anyone took seriously | Firas Bacchus |
+| 810-11.1.29.800.058 | 29:149 |  | Ahdia Bacchus |
+| 810-11.1.29.800.059 | 29:163 |  | Ahdia Bacchus |
+| 810-11.1.29.800.060 | 29:193 |  | Ahdia Bacchus |
+| 810-11.1.30.800.061 | 30:93 | values her regardless | Director Harriet Bourn, Ahdia Bacchus |
+| 810-11.1.30.800.062 | 30:107 | shelved with assets that stopped producing | Ahdia Bacchus |
+| 810-11.1.30.800.063 | 30:281 |  | Ahdia Bacchus |
+| 810-11.1.30.800.064 | 30:293 | wanted to prove she wasn't a screwup | Ahdia Bacchus |

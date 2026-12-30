@@ -4,7 +4,7 @@ Themes. Older codex code: THM-POWER-AND-WHAT-IT-COSTS-THE-BODY.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 24 |
+| 800 Theme | 29 |
 
 ## 800 Theme
 
@@ -34,3 +34,8 @@ Themes. Older codex code: THM-POWER-AND-WHAT-IT-COSTS-THE-BODY.
 | 810-9.1.23.800.022 | 23:169 |  | Ahdia Bacchus |
 | 810-9.1.24.800.023 | 24:125 |  |  |
 | 810-9.1.24.800.024 | 24:171 | pays standing | Ahdia Bacchus |
+| 810-9.1.26.800.025 | 26:61 |  |  |
+| 810-9.1.26.800.026 | 26:69 |  |  |
+| 810-9.1.27.800.027 | 27:9 | paying openly | Ahdia Bacchus |
+| 810-9.1.27.800.028 | 27:55 |  | Ahdia Bacchus |
+| 810-9.1.29.800.029 | 29:69 |  | Ahdia Bacchus |

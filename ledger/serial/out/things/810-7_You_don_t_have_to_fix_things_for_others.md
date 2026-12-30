@@ -5,7 +5,7 @@ Themes. Older codex code: THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 8 |
-| 800 Theme | 17 |
+| 800 Theme | 19 |
 
 ## 610 Used
 
@@ -41,3 +41,5 @@ Themes. Older codex code: THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH.
 | 810-7.1.20.800.015 | 20:235 | "Fixing everything" | Ahdia Bacchus |
 | 810-7.1.23.800.016 | 23:165 | already asking to deploy | Ahdia Bacchus |
 | 810-7.1.24.800.017 | 24:87 |  | Ahdia Bacchus |
+| 810-7.1.29.800.018 | 29:193 |  | Firas Bacchus |
+| 810-7.1.30.800.019 | 30:189 |  | Ruth Carter |

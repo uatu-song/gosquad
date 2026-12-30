@@ -8,6 +8,7 @@ Abilities: powers. Older codex code: MEC-FAERIS-TELEPORT.
 | 200 Fact | 2 |
 | 300 Uses ability | 6 |
 | 310 Ability limit | 4 |
+| 610 Used | 1 |
 
 ## 110 Named
 
@@ -39,3 +40,9 @@ Abilities: powers. Older codex code: MEC-FAERIS-TELEPORT.
 | 610-3.1.13.310.002 | 13:11 | disorients everyone, never improves |  |
 | 610-3.1.14a.310.003 | 14a:33 | worse the second time |  |
 | 610-3.1.19.310.004 | 19:119 |  |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 610-3.1.28.610.001 | 28:125 |  |  |

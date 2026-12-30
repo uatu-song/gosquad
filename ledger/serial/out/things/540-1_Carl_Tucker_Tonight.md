@@ -4,12 +4,19 @@ Organizations: media. Older codex code: ORG-CARL-TUCKER-TONIGHT.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 2 |
-| 610 Used | 2 |
+| 110 Named | 3 |
+| 200 Fact | 1 |
+| 610 Used | 3 |
 
 ## 110 Named
 
-1:6, 9:8
+1:6, 9:8, 30:125
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 540-1.1.30.200.001 | 30:125 | official story is a gas leak |  |
 
 ## 610 Used
 
@@ -17,3 +24,4 @@ Organizations: media. Older codex code: ORG-CARL-TUCKER-TONIGHT.
 |---|---|---|---|
 | 540-1.1.01.610.001 | 1:6 | broadcast opens |  |
 | 540-1.1.09.610.002 | 9:8 |  |  |
+| 540-1.1.30.610.003 | 30:125 |  |  |

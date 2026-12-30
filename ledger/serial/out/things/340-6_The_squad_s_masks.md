@@ -5,7 +5,7 @@ Props: clothing and worn items.
 | Concept | Book 1 count |
 |---|---|
 | 220 Wears | 1 |
-| 610 Used | 7 |
+| 610 Used | 8 |
 
 ## 220 Wears
 
@@ -24,3 +24,4 @@ Props: clothing and worn items.
 | 340-6.1.09.610.005 | 9:40 | raised |  |
 | 340-6.1.09.610.006 | 9:49 |  | Tess Whitford, The utility belts |
 | 340-6.1.10.610.007 | 10:24 |  | Tess Whitford, GoPro headband camera |
+| 340-6.1.30.610.008 | 30:141 |  |  |

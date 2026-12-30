@@ -4,13 +4,13 @@ Props, weapons: blunt and improvised.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 4 |
+| 110 Named | 11 |
 | 300 Uses ability | 2 |
-| 610 Used | 5 |
+| 610 Used | 12 |
 
 ## 110 Named
 
-11:29, 11:31, 16:59, 25:51
+11:29, 11:31, 16:59, 25:51, 26:29, 27:11, 27:21, 27:35, 28:41, 28:155, 30:325
 
 ## 300 Uses ability
 
@@ -28,3 +28,10 @@ Props, weapons: blunt and improvised.
 | 313-6.1.16.610.003 | 16:59 | in memory |  |
 | 313-6.1.25.610.004 | 25:51 | leans on it | Victor Hernandez |
 | 313-6.1.25.610.005 | 25:95 |  | Victor Hernandez |
+| 313-6.1.26.610.006 | 26:29 |  | Victor Hernandez |
+| 313-6.1.27.610.007 | 27:11 |  | Victor Hernandez |
+| 313-6.1.27.610.008 | 27:21 |  | Victor Hernandez |
+| 313-6.1.27.610.009 | 27:35 | raised over Philips | Victor Hernandez |
+| 313-6.1.28.610.010 | 28:41 | bounces | Victor Hernandez |
+| 313-6.1.28.610.011 | 28:155 | swallowed |  |
+| 313-6.1.30.610.012 | 30:325 |  | Victor Hernandez |

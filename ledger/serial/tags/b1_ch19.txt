@@ -1,8 +1,8 @@
-@1-203 ruth;7-119 ahdia;1-51 docktank;111-119 ryu,drone2;119-161 ryu;121-203 bourn;121-161 ahdia;17-23 gull
-1 ruth body braced for the blow; docktank act throws the punch; ruth feel prefers the dark
+@1-203 ruth;7-119 ahdia;1-51 philips;111-119 ryu,drone2;119-161 ryu;121-203 bourn;121-161 ahdia;17-23 gull
+1 ruth body braced for the blow; philips act throws the punch; ruth feel prefers the dark
 3 timepower use the whistle stops mid-sound
 5 ruth body no pain comes; clock when three seconds; timepower fact water and light freeze; ruth act opens her eyes; docks use
-7 docktank look snarl locked, eyes dry; docktank body frozen, fist four inches from her jaw; ahdia look a small figure, one hand out; ahdia,timepower able; ahdiaalive setup; containeryard use
+7 philips look snarl locked, eyes dry; philips body frozen, fist four inches from her jaw; ahdia look a small figure, one hand out; ahdia,timepower able; ahdiaalive setup; containeryard use
 9 ruth know recognizes the posture; ahdia look shoulders squared, chin up, arm out as if holding a door
 11 ruth,ahdiaalive know
 13 ahdia body weight on the right leg, left arm swinging dead; ruth,medicine able reads her walk; ahdia feel flat, certain
@@ -10,9 +10,9 @@
 19 timepower limit those inside unfreeze if they step out; ahdia act warns her
 21 ahdia body nosebleed, tremor in the hand; ahdia,suit wear torn at the shoulder; ahdia,domino wear hanging off one corner; ahdia,timepower able the field moves with her; ahdia look matte black torn gear
 23 timepower fact slowed, not stopped, a punch would take a week; ruth know
-25 ahdia,forceamp able marks four points with two fingertips; ruth know reads it as incision marks; ahdia,fighting able; docktank body touched at both knees, shoulder blade, solar plexus
+25 ahdia,forceamp able marks four points with two fingertips; ruth know reads it as incision marks; ahdia,fighting able; philips body touched at both knees, shoulder blade, solar plexus
 27 timepower limit the freeze slips
-29 timepower limit slips for half a second; ahdia body head down, hand on a container; docktank act fist moves an inch
+29 timepower limit slips for half a second; ahdia body head down, hand on a container; philips act fist moves an inch
 31 ahdia body can't hold it steady; timepower limit weakening control
 33 ruth act holds still; ruth feel no reply
 35 ahdia act warns it'll be weird
@@ -22,7 +22,7 @@
 43 ahdia,forceamp able palm to his sternum; ahdia act
 45 ahdia,timepower able moves Ruth ten feet; ruth body no memory of moving; ruth feel frightened by the gap
 47 timepower use released
-49 docktank body knee folds, back gives, thrown through a container; forceamp pay four touches land at once; ahdia,fighting able; docktank act
+49 philips body knee folds, back gives, thrown through a container; forceamp pay four touches land at once; ahdia,fighting able; philips act
 51 ahdia body collapses
 53 ahdia body thready pulse, burning skin, blown pupils, shallow breath; ruth,medicine able; ruth,ahdia bond; suit use torn
 55 ruth act keeps her talking

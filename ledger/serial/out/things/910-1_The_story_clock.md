@@ -4,7 +4,7 @@ Time: the story clock.
 
 | Concept | Book 1 count |
 |---|---|
-| 700 Time | 246 |
+| 700 Time | 266 |
 
 ## 700 Time
 
@@ -256,3 +256,23 @@ Time: the story clock.
 | 910-1.1.25.700.244 | 25:53 | she says two or three weeks |  |
 | 910-1.1.25.700.245 | 25:55 | really one day, the docks last night |  |
 | 910-1.1.25.700.246 | 25:81 | four years |  |
+| 910-1.1.26.700.247 | 26:41 | in weeks |  |
+| 910-1.1.26.700.248 | 26:55 | fifteen seconds |  |
+| 910-1.1.26.700.249 | 26:141 | since she was a kid |  |
+| 910-1.1.28.700.250 | 28:75 | an hour ago |  |
+| 910-1.1.29.700.251 | 29:127 | since the warehouse |  |
+| 910-1.1.30.700.252 | 30:13 | twelve hours of debriefing |  |
+| 910-1.1.30.700.253 | 30:49 | the day after Main Street |  |
+| 910-1.1.30.700.254 | 30:125 | a day and a half |  |
+| 910-1.1.30.700.255 | 30:129 | that morning |  |
+| 910-1.1.30.700.256 | 30:167 | since yesterday |  |
+| 910-1.1.30.700.257 | 30:185 | yesterday |  |
+| 910-1.1.30.700.258 | 30:257 | twice in three years |  |
+| 910-1.1.30.700.259 | 30:261 | requested six hours before |  |
+| 910-1.1.30.700.260 | 30:263 | forty-seven minutes ago |  |
+| 910-1.1.30.700.261 | 30:289 | yesterday |  |
+| 910-1.1.30.700.262 | 30:323 | sunset, the day after |  |
+| 910-1.1.30.700.263 | 30:333 | yesterday |  |
+| 910-1.1.30.700.264 | 30:383 | forty-seven seconds |  |
+| 910-1.1.30.700.265 | 30:413 | within a week |  |
+| 910-1.1.30.700.266 | 30:443 | as of yesterday afternoon |  |

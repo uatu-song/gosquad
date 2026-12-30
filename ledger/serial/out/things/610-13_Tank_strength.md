@@ -10,7 +10,7 @@ Abilities: powers.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 610-13.1.18.300.001 | 18:93 | throws a man fifteen feet one-handed | The Tank at the docks |
-| 610-13.1.18.300.002 | 18:99 | breaks Victor's arm | The Tank at the docks |
-| 610-13.1.18.300.003 | 18:105 | lifts Ben by the throat | The Tank at the docks |
-| 610-13.1.18.300.004 | 18:163 | closes on her throat | The Tank at the docks |
+| 610-13.1.18.300.001 | 18:93 | throws a man fifteen feet one-handed | Philips, enhanced officer (the Tank at the docks) |
+| 610-13.1.18.300.002 | 18:99 | breaks Victor's arm | Philips, enhanced officer (the Tank at the docks) |
+| 610-13.1.18.300.003 | 18:105 | lifts Ben by the throat | Philips, enhanced officer (the Tank at the docks) |
+| 610-13.1.18.300.004 | 18:163 | closes on her throat | Philips, enhanced officer (the Tank at the docks) |

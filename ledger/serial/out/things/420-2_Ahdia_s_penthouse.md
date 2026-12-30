@@ -4,14 +4,14 @@ Places: homes. Older codex code: LOC-PENTHOUSE.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 8 |
+| 110 Named | 9 |
 | 200 Fact | 5 |
 | 210 Looks | 2 |
-| 610 Used | 15 |
+| 610 Used | 16 |
 
 ## 110 Named
 
-3:6, 5:63, 12:129, 12:147, 13:213, 14a:99, 15:295, 15:297
+3:6, 5:63, 12:129, 12:147, 13:213, 14a:99, 15:295, 15:297, 30:167
 
 ## 200 Fact
 
@@ -49,3 +49,4 @@ Places: homes. Older codex code: LOC-PENTHOUSE.
 | 420-2.1.14b.610.013 | 14b:237 | thirty-four flights |  |
 | 420-2.1.15.610.014 | 15:295 |  |  |
 | 420-2.1.15.610.015 | 15:297 |  |  |
+| 420-2.1.30.610.016 | 30:167 |  |  |

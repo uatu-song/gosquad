@@ -225,12 +225,10 @@ gunsfail|710|The SWAT guns do not fire||
 superkick|710|Sudden strength on the rooftop||
 strength|610|Enhanced strength||
 bending|620|Flexibility and close grappling||
-driving|620|Driving||
 anchor|100|TV news anchor||
 bourn|100|Director Harriet Bourn|CHR-BOURN|Bourn
 mack|100|Colonel Bentley Mack|CHR-MACK|Mack
 therapists|190|Ahdia's therapists||
-exmayors|190|Past mayors of Caledonia||
 temporalists|190|The previous Temporalists||
 cadens|520|CADENS|ORG-CADENS|CADENS
 nonprofit|510|Victor's non-profit||
@@ -393,10 +391,9 @@ secdef|100|The Secretary of Defense||Secretary of Defense
 surgchief|100|The chief of surgery Ruth crossed||chief of surgery
 vguard1|100|First vault guard||
 vguard2|100|Second vault guard||
-caller|100|The woman on Kain's credenza phone|CHR-INTERMEDIARY|
+caller|100|The Intermediary (the woman on Kain's phone; the woman in the white coat)|CHR-INTERMEDIARY|
 bencontact|100|Ben's precinct contact||
 trapvoice|100|Megaphone voice at the docks trap||
-docktank|100|The Tank at the docks|CHR-TANKS|
 throwncop|100|The officer the Tank throws||
 strikers|190|Diamond miners and strikers||
 unionmen|190|The grandfather's union men||
@@ -576,7 +573,7 @@ cockpit|190|Transport cockpit crew||
 gallery|190|CADENS gallery console staff||
 edgar|100|Edgar, enhanced officer||Edgar
 ogden|100|Ogden, enhanced officer||Ogden
-philips|100|Philips, enhanced officer||Philips
+philips|100|Philips, enhanced officer (the Tank at the docks)|CHR-TANKS|Philips
 orlansky|100|Orlansky, enhanced officer||Orlansky
 teen1|100|First teenager in Kain's hand||
 teen2|100|Second teenager in Kain's hand||
@@ -584,7 +581,7 @@ mainpublic|190|Civilians on Main Street||
 dreamman|100|The man with the coffee in the dream||
 dreamgirl|100|Eight-year-old Ahdia in the dream||
 pigeon|195|The pigeon in the dream||pigeon
-hallthing|195|The old, curious thing in the hallway||
+hallthing|195|The old, curious thing in the dream hallway||
 coldvoice|195|The cold voice that says "Wake up"||
 fourtanks|190|The four enhanced officers||
 hall|470|The hallway of doors||
@@ -616,3 +613,51 @@ hiddendose|710|Ahdia keeps the eighth dose||
 reddoor|710|The red door: pushing instead of pulling||
 warrant|710|CADENS will not go without clearance||
 whosgiving|720|Ahdia is the source of the powers (team doesn't know)||
+medicop|100|The CADENS medic on Main Street||
+singop|100|The operative who shouts "Singularity!"||
+mackteam|190|Mack's twenty operatives||
+bellatrix|195|Bellatrix||Bellatrix
+intercomvoice|100|The voice on Bourn's intercom||
+casemen|190|The two men who sign for the armor cases||
+storerobber|100|The man with the bag in the corner store||
+aides|190|Kain's aides||
+elevguard|100|The man in the gray uniform at the elevator||
+kain47|100|Forty-seven, the Kain copy that took the Heart||Forty-seven
+kaincopies|190|The other Kain copies in the tanks||
+nationalguard|520|The National Guard||National Guard
+advocacy|510|Victor's consumer advocacy group||
+firascar|240|Firas's gray sedan with the dent||
+bourncraft|240|The craft Ahdia took from the CADENS hangar||
+pharmacy|410|The pharmacy on Main Street||pharmacy
+sandwichplace|410|The sandwich place doorway||
+cornerstore|410|The corner store||corner store
+flightroof|410|The highest roof in the city||
+bournoffice|440|Bourn's office||
+tankroom|450|The tank room under the building||
+philipsgun|311|Philips's sidearm||
+missile|311|The strike that drops Kain||
+opsguns|311|The operatives' long guns||
+badge|330|The badge Bourn offers Ahdia||
+lateauth|330|The authorization that came late||
+powersingularity|730|The singularity||singularity
+terminus|730|Terminus-level events||Terminus-level
+duffel1|350|Ahdia's packed duffel||duffel
+sling|230|Victor's sling||sling
+emptytank|350|The empty tank, number forty-seven||
+wingsuits|220|The squad's wings||
+fragments4|320|The Heart fragments in the four officers||
+bluefield|610|Pushing and pulling at once||
+fissures|710|Her skin opens and shows light||
+weneedtotalk|710|"Later": Ahdia and Firas will talk||
+firasgone|710|Firas goes into the singularity||
+hallwaysaw|720|What Ahdia saw in the hallway||
+kainclones|720|Kain has copies of himself||
+eighthlie|720|Ahdia lied about the eighth dose||
+seeddormant|710|The Seed has gone dormant||
+electionplan|710|Kain will win the presidency||
+moreshearts|710|Three more Hearts in storage||
+ruthlift|710|Ruth's heels lift off the gravel||
+girlplan|710|The plan to eliminate Ahdia||
+quitfight|710|Whether the Go Squad goes on||
+policeproof|710|The proof against the police||
+kainlie|720|Kain blames an impersonator||

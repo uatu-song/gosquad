@@ -5,9 +5,10 @@ Abilities: powers. Older codex code: MEC-TIME-POWER.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 11 |
-| 300 Uses ability | 31 |
-| 310 Ability limit | 36 |
-| 610 Used | 8 |
+| 300 Uses ability | 36 |
+| 310 Ability limit | 41 |
+| 600 Acts | 4 |
+| 610 Used | 10 |
 | 620 Knows | 2 |
 | 630 Setup | 2 |
 | 800 Theme | 1 |
@@ -63,6 +64,11 @@ Abilities: powers. Older codex code: MEC-TIME-POWER.
 | 610-1.1.19.300.029 | 19:21 | the field moves with her | Ahdia Bacchus |
 | 610-1.1.19.300.030 | 19:45 | moves Ruth ten feet | Ahdia Bacchus |
 | 610-1.1.24.300.031 | 24:9 | the street rewinds with her pulse | Ahdia Bacchus |
+| 610-1.1.26.300.032 | 26:59 | freeze | Ahdia Bacchus |
+| 610-1.1.26.300.033 | 26:73 | freeze | Ahdia Bacchus |
+| 610-1.1.26.300.034 | 26:83 | freeze | Ahdia Bacchus |
+| 610-1.1.26.300.035 | 26:169 | changes in no time | Ahdia Bacchus |
+| 610-1.1.29.300.036 | 29:65 | a blue shell holds the edge | Ahdia Bacchus |
 
 ## 310 Ability limit
 
@@ -104,6 +110,20 @@ Abilities: powers. Older codex code: MEC-TIME-POWER.
 | 610-1.1.20.310.034 | 20:31 |  |  |
 | 610-1.1.24.310.035 | 24:11 | she has only ever pulled |  |
 | 610-1.1.24.310.036 | 24:13 | "You can't freeze moments. Only delay them." | Ahdia Bacchus |
+| 610-1.1.26.310.037 | 26:61 | cold up the forearms, dearer each time |  |
+| 610-1.1.26.310.038 | 26:95 | can't reach the cold | Ahdia Bacchus |
+| 610-1.1.28.310.039 | 28:17 | nothing comes back |  |
+| 610-1.1.28.310.040 | 28:75 | a flicker, nothing slows | Ahdia Bacchus |
+| 610-1.1.30.310.041 | 30:91 | says she can't use her powers | Ahdia Bacchus |
+
+## 600 Acts
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 610-1.1.26.600.001 | 26:65 | lets go | Ahdia Bacchus |
+| 610-1.1.26.600.002 | 26:75 | lets go | Ahdia Bacchus |
+| 610-1.1.26.600.003 | 26:85 | lets go | Ahdia Bacchus |
+| 610-1.1.26.600.004 | 26:185 | lets the street go | Ahdia Bacchus |
 
 ## 610 Used
 
@@ -117,6 +137,8 @@ Abilities: powers. Older codex code: MEC-TIME-POWER.
 | 610-1.1.19.610.006 | 19:3 | the whistle stops mid-sound |  |
 | 610-1.1.19.610.007 | 19:47 | released |  |
 | 610-1.1.23.610.008 | 23:107 |  |  |
+| 610-1.1.26.610.009 | 26:63 | moves them a few degrees | Ahdia Bacchus |
+| 610-1.1.26.610.010 | 26:171 |  |  |
 
 ## 620 Knows
 

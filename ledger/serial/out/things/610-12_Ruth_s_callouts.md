@@ -5,7 +5,7 @@ Abilities: powers.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 1 |
-| 300 Uses ability | 4 |
+| 300 Uses ability | 6 |
 | 620 Knows | 1 |
 | 630 Setup | 2 |
 | 800 Theme | 1 |
@@ -24,6 +24,8 @@ Abilities: powers.
 | 610-12.1.16.300.002 | 16:139 | calls it from two blocks out | Ruth Carter |
 | 610-12.1.18.300.003 | 18:43 | the team half a step early | Ruth Carter |
 | 610-12.1.18.300.004 | 18:71 |  | Ruth Carter |
+| 610-12.1.26.300.005 | 26:29 |  | Ruth Carter |
+| 610-12.1.26.300.006 | 26:175 | coordinating | Ruth Carter |
 
 ## 620 Knows
 

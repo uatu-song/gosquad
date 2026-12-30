@@ -4,7 +4,7 @@ Story: secrets.
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 1 |
+| 610 Used | 2 |
 | 640 Payoff | 1 |
 
 ## 610 Used
@@ -12,6 +12,7 @@ Story: secrets.
 | Code | Line | What | With |
 |---|---|---|---|
 | 720-18.1.22.610.001 | 22:177 |  |  |
+| 720-18.1.30.610.002 | 30:161 |  |  |
 
 ## 640 Payoff
 

@@ -5,7 +5,7 @@ Story: setups and payoffs.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 1 |
-| 610 Used | 1 |
+| 610 Used | 2 |
 | 630 Setup | 3 |
 | 640 Payoff | 1 |
 
@@ -20,6 +20,7 @@ Story: setups and payoffs.
 | Code | Line | What | With |
 |---|---|---|---|
 | 710-4.1.06.610.001 | 6:33 | where Firas broke through |  |
+| 710-4.1.26.610.002 | 26:137 |  |  |
 
 ## 630 Setup
 

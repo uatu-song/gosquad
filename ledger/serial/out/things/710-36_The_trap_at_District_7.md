@@ -23,7 +23,7 @@ Story: setups and payoffs.
 | 710-36.1.17.630.003 | 17:145 | wants them overconfident | Harding Kain |
 | 710-36.1.17.630.004 | 17:241 | once the Heart works |  |
 | 710-36.1.17.630.005 | 17:245 | Ruth must watch her team fall apart | Harding Kain |
-| 710-36.1.17.630.006 | 17:309 | all ready in forty-eight hours | The woman on Kain's credenza phone |
+| 710-36.1.17.630.006 | 17:309 | all ready in forty-eight hours | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
 | 710-36.1.18.630.007 | 18:3 | the tip |  |
 | 710-36.1.18.630.008 | 18:7 |  |  |
 | 710-36.1.18.630.009 | 18:9 |  |  |

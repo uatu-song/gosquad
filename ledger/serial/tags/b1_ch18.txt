@@ -1,4 +1,4 @@
-@1-167 ruth;1-113 ben,victor,leah,tess;63-111 trapforce;93-93 throwncop;93-167 docktank
+@1-167 ruth;1-113 ben,victor,leah,tess;63-111 trapforce;93-93 throwncop;93-167 philips
 say 3 ben
 say 47 ben,tess,victor,leah
 say 65 trapvoice
@@ -48,41 +48,41 @@ say 65 trapvoice
 87 ruth act falls them back
 89 squad feel steadied; ruth,squad bond; ruth fact panic kills fastest
 91 ben act sights something
-93 docktank,tankstrength able throws a man fifteen feet one-handed; docktank look seven feet, armored, strolling; tankarmor use; throwncop body scapula, ribs, maybe spleen; ruth,medicine able; heartuse pay
+93 philips,tankstrength able throws a man fifteen feet one-handed; philips look seven feet, armored, strolling; tankarmor use; throwncop body scapula, ribs, maybe spleen; ruth,medicine able; heartuse pay
 95 ruth know he is truly enhanced
 97 victor,victorstaff use charges; victor fact never stays clear; victor act
-99 docktank,tankstrength able breaks Victor's arm; victor body elbow broken, shoulder out; victorstaff use; ruth,medicine able
+99 philips,tankstrength able breaks Victor's arm; victor body elbow broken, shoulder out; victorstaff use; ruth,medicine able
 101 tess,victor bond screams for him
-103 leah,fighting able two strikes; leah body thrown through a pallet; docktank act
-105 docktank,tankstrength able lifts Ben by the throat; ben body choked; ben,fighting able goes low
+103 leah,fighting able two strikes; leah body thrown through a pallet; philips act
+105 philips,tankstrength able lifts Ben by the throat; ben body choked; ben,fighting able goes low
 107 ruth act comes down off her perch; ruth,ben bond
-109 docktank act lets Ben go for her; ben body breathing; ruth act takes the trade
+109 philips act lets Ben go for her; ben body breathing; ruth act takes the trade
 111 ruth,medicine able triages; victor,leah,ben body arm gone, status unknown, airway bruised; ruth know only one answer
 113 ruth act draws him off; ruth,squad bond; ruth,nofix use
 115 tess,ruth bond "Ruth, no"
 117 ruth act gives the order
-119 ruth act runs a quarter mile east; ruth body lungs tight; containeryard use; docktank act follows at his own pace; clock when water at forty degrees, ten minutes to hypothermia; docks use
+119 ruth act runs a quarter mile east; ruth body lungs tight; containeryard use; philips act follows at his own pace; clock when water at forty degrees, ten minutes to hypothermia; docks use
 121 ruth,radio use
 123 radio use static
 125 ruth feel hoping for an answer
-127 ruth feel alone; docktank act closes in
-129 docktank look about thirty, clean-shaven, a face with nothing to remember; docktank act takes off his helmet; tankarmor use; docktank fact about thirty
-131 docktank know her name
+127 ruth feel alone; philips act closes in
+129 philips look about thirty, clean-shaven, a face with nothing to remember; philips act takes off his helmet; tankarmor use; philips fact about thirty
+131 philips know her name
 133 ruth feel hides the shock; ruth,secretid pay her name is known
-135 docktank know she works in the ER
+135 philips know she works in the ER
 137 ruth act asks how
-139 docktank act
+139 philips act
 141 ruth know someone built a file on her; ruthfile use; codenamesout use
-143 docktank act sets the helmet on a bollard; tankarmor use
-145 docktank act carries Kain's regards; kainwantsresearch setup; ruth,kainwantsresearch know; kain use
+143 philips act sets the helmet on a bollard; tankarmor use
+145 philips act carries Kain's regards; kainwantsresearch setup; ruth,kainwantsresearch know; kain use
 147 ruth know her research surfaced; clock when three years on a shelf; ruth,avoid theme puts it away for later; cr7 use
 149 ruth act names him enhanced
-151 emp know it was an EMP; docktank act tells her; ahdiahelped setup "Your tricks stopped working"
+151 emp know it was an EMP; philips act tells her; ahdiahelped setup "Your tricks stopped working"
 153 ruth,emp know
 155 ruth act stalls
-157 docktank fact enhancement an EMP can't stop; docktank look rolls his shoulders
-159 docktank feel no weight at all
+157 philips fact enhancement an EMP can't stop; philips look rolls his shoulders
+159 philips feel no weight at all
 161 ruth act runs for the gap; ruth feel weighs water against the man
-163 docktank,tankstrength able closes on her throat; ruth body held at the dock edge
-165 docktank feel dismissive
-167 docktank act draws back his fist; ruth body about to be hit; docks use
+163 philips,tankstrength able closes on her throat; ruth body held at the dock edge
+165 philips feel dismissive
+167 philips act draws back his fist; ruth body about to be hit; docks use

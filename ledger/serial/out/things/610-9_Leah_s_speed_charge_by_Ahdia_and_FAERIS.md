@@ -5,7 +5,7 @@ Abilities: powers.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 1 |
-| 300 Uses ability | 3 |
+| 300 Uses ability | 4 |
 
 ## 200 Fact
 
@@ -20,3 +20,4 @@ Abilities: powers.
 | 610-9.1.16.300.001 | 16:49 |  | Leah Turner |
 | 610-9.1.16.300.002 | 16:53 | shoulder first at freeway speed | Leah Turner |
 | 610-9.1.16.300.003 | 16:139 |  | Leah Turner |
+| 610-9.1.27.300.004 | 27:11 |  | Leah Turner |

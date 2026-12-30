@@ -4,18 +4,18 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 16 |
-| 110 Named | 113 |
+| 100 On the page | 24 |
+| 110 Named | 135 |
 | 200 Fact | 9 |
 | 210 Looks | 4 |
-| 230 Body | 13 |
-| 240 Mind | 25 |
-| 300 Uses ability | 18 |
+| 230 Body | 23 |
+| 240 Mind | 29 |
+| 300 Uses ability | 19 |
 | 310 Ability limit | 1 |
-| 400 Speaks | 69 |
-| 500 Relationship | 22 |
-| 600 Acts | 37 |
-| 610 Used | 17 |
+| 400 Speaks | 81 |
+| 500 Relationship | 29 |
+| 600 Acts | 44 |
+| 610 Used | 23 |
 | 620 Knows | 2 |
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
@@ -41,10 +41,18 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.23.100.014 | 23:1 | lines 1 to 237 |  |
 | 100-20.1.24.100.015 | 24:161 | lines 161 to 171 |  |
 | 100-20.1.25.100.016 | 25:1 | lines 1 to 97 |  |
+| 100-20.1.26.100.017 | 26:29 | line 29 |  |
+| 100-20.1.26.100.018 | 26:195 | line 195 |  |
+| 100-20.1.27.100.019 | 27:1 | lines 1 to 55 |  |
+| 100-20.1.28.100.020 | 28:1 | lines 1 to 169 |  |
+| 100-20.1.29.100.021 | 29:1 | lines 1 to 195 |  |
+| 100-20.1.30.100.022 | 30:125 | lines 125 to 193 |  |
+| 100-20.1.30.100.023 | 30:285 | lines 285 to 319 |  |
+| 100-20.1.30.100.024 | 30:323 | lines 323 to 357 |  |
 
 ## 110 Named
 
-4:61, 4:63, 5:76, 7:61, 8:15, 8:22, 8:23, 8:24, 10:45, 10:46, 10:48, 11:25, 11:27, 11:28, 11:29, 11:31, 11:33, 11:38, 11:39, 11:41, 11:42, 11:43, 11:44, 11:46, 11:47, 11:49, 11:50, 11:51, 11:52, 12:11, 12:33, 12:61, 12:81, 12:83, 12:133, 14b:111, 14b:143, 14b:163, 16:59, 16:65, 18:11, 18:15, 18:19, 18:25, 18:49, 18:51, 18:77, 18:79, 18:97, 18:99, 18:101, 18:111, 19:61, 19:113, 20:233, 21:11, 21:25, 21:37, 21:79, 21:91, 21:95, 21:103, 21:109, 21:123, 21:147, 21:155, 21:161, 21:167, 21:171, 21:175, 21:179, 21:183, 21:255, 21:257, 21:263, 21:269, 21:275, 21:283, 22:17, 22:25, 22:31, 22:47, 22:49, 22:51, 22:63, 22:65, 22:75, 22:111, 22:117, 22:123, 22:127, 22:161, 23:1, 23:3, 23:15, 23:27, 23:39, 23:53, 23:93, 23:105, 23:119, 23:123, 23:129, 23:181, 23:197, 23:211, 23:223, 24:163, 24:165, 25:13, 25:51, 25:87, 25:95
+4:61, 4:63, 5:76, 7:61, 8:15, 8:22, 8:23, 8:24, 10:45, 10:46, 10:48, 11:25, 11:27, 11:28, 11:29, 11:31, 11:33, 11:38, 11:39, 11:41, 11:42, 11:43, 11:44, 11:46, 11:47, 11:49, 11:50, 11:51, 11:52, 12:11, 12:33, 12:61, 12:81, 12:83, 12:133, 14b:111, 14b:143, 14b:163, 16:59, 16:65, 18:11, 18:15, 18:19, 18:25, 18:49, 18:51, 18:77, 18:79, 18:97, 18:99, 18:101, 18:111, 19:61, 19:113, 20:233, 21:11, 21:25, 21:37, 21:79, 21:91, 21:95, 21:103, 21:109, 21:123, 21:147, 21:155, 21:161, 21:167, 21:171, 21:175, 21:179, 21:183, 21:255, 21:257, 21:263, 21:269, 21:275, 21:283, 22:17, 22:25, 22:31, 22:47, 22:49, 22:51, 22:63, 22:65, 22:75, 22:111, 22:117, 22:123, 22:127, 22:161, 23:1, 23:3, 23:15, 23:27, 23:39, 23:53, 23:93, 23:105, 23:119, 23:123, 23:129, 23:181, 23:197, 23:211, 23:223, 24:163, 24:165, 25:13, 25:51, 25:87, 25:95, 26:29, 27:11, 27:21, 27:35, 28:5, 28:27, 28:41, 28:49, 28:51, 28:59, 28:71, 28:155, 29:23, 29:145, 30:23, 30:131, 30:153, 30:163, 30:285, 30:301, 30:315, 30:325
 
 ## 200 Fact
 
@@ -86,6 +94,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.24.230.011 | 24:163 | in Edgar's grip |  |
 | 100-20.1.24.230.012 | 24:165 | arm across his ribs |  |
 | 100-20.1.25.230.013 | 25:95 |  |  |
+| 100-20.1.28.230.014 | 28:41 | shock in his shoulders |  |
+| 100-20.1.28.230.015 | 28:49 | thrown thirty feet into the pharmacy |  |
+| 100-20.1.28.230.016 | 28:57 | breathing |  |
+| 100-20.1.28.230.017 | 28:59 | okay, barely |  |
+| 100-20.1.28.230.018 | 28:71 | down |  |
+| 100-20.1.29.230.019 | 29:23 | arm over her shoulders |  |
+| 100-20.1.30.230.020 | 30:23 | arm in a sling from the pull |  |
+| 100-20.1.30.230.021 | 30:135 | arm nearly taken off |  |
+| 100-20.1.30.230.022 | 30:153 | sling |  |
+| 100-20.1.30.230.023 | 30:315 | one good arm |  |
 
 ## 240 Mind
 
@@ -116,6 +134,10 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.23.240.023 | 23:137 | wronged |  |
 | 100-20.1.23.240.024 | 23:197 | unimpressed |  |
 | 100-20.1.25.240.025 | 25:51 | knuckles pale |  |
+| 100-20.1.28.240.026 | 28:43 | desperate |  |
+| 100-20.1.28.240.027 | 28:45 | grief |  |
+| 100-20.1.30.240.028 | 30:131 | wistful |  |
+| 100-20.1.30.240.029 | 30:163 | resigned |  |
 
 ## 300 Uses ability
 
@@ -139,6 +161,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.21.300.016 | 21:161 | done before | Ben Bukowski, Undercover disguise |
 | 100-20.1.22.300.017 | 22:31 | back to back | Ben Bukowski, Squad formations |
 | 100-20.1.22.300.018 | 22:47 |  | Leah Turner, Ben Bukowski, Squad formations |
+| 100-20.1.27.300.019 | 27:11 |  | Victor's strength (by Ahdia and FAERIS) |
 
 ## 310 Ability limit
 
@@ -219,6 +242,18 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.25.400.067 | 25:17 | Because if we were dead, this would be a tropical beach and you'd be w |  |
 | 100-20.1.25.400.068 | 25:51 | How long? |  |
 | 100-20.1.25.400.069 | 25:87 | We don't have time for this! |  |
+| 100-20.1.27.400.070 | 27:3 | see line |  |
+| 100-20.1.28.400.071 | 28:43 | It's not working! |  |
+| 100-20.1.28.400.072 | 28:47 | He's too— |  |
+| 100-20.1.28.400.073 | 28:59 | I'm okay, |  |
+| 100-20.1.28.400.074 | 28:61 | I'm— |  |
+| 100-20.1.30.400.075 | 30:131 | I wish they let us keep the suits, |  |
+| 100-20.1.30.400.076 | 30:135 | My arm might have been taken clean off without it! |  |
+| 100-20.1.30.400.077 | 30:153 | And my consumer advocacy group has filed a lawsuit against the money w |  |
+| 100-20.1.30.400.078 | 30:163 | Wrong, |  |
+| 100-20.1.30.400.079 | 30:167 | We haven't seen her since yesterday. Since downtown. Where is she? She |  |
+| 100-20.1.30.400.080 | 30:301 | And we help the people who need it the most, |  |
+| 100-20.1.30.400.081 | 30:339 | see line |  |
 
 ## 500 Relationship
 
@@ -246,6 +281,13 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.23.500.020 | 23:129 |  | Ruth Carter |
 | 100-20.1.25.500.021 | 25:17 | flirts at the end of the world | Leah Turner |
 | 100-20.1.25.500.022 | 25:51 | accuses | Ruth Carter |
+| 100-20.1.28.500.023 | 28:53 | runs to him | Leah Turner |
+| 100-20.1.28.500.024 | 28:57 |  | Leah Turner |
+| 100-20.1.29.500.025 | 29:23 | carries him | Leah Turner |
+| 100-20.1.29.500.026 | 29:145 |  | Ruth Carter, Leah Turner |
+| 100-20.1.30.500.027 | 30:133 | teases | Leah Turner |
+| 100-20.1.30.500.028 | 30:167 | "It was always his." | Firas Bacchus |
+| 100-20.1.30.500.029 | 30:315 |  | Ahdia Bacchus |
 
 ## 600 Acts
 
@@ -288,6 +330,13 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.23.600.035 | 23:223 |  |  |
 | 100-20.1.25.600.036 | 25:13 |  |  |
 | 100-20.1.25.600.037 | 25:87 | points at Ahdia |  |
+| 100-20.1.28.600.038 | 28:5 | back off | Leah Turner |
+| 100-20.1.28.600.039 | 28:27 | spread out | Ben Bukowski |
+| 100-20.1.28.600.040 | 28:47 |  |  |
+| 100-20.1.28.600.041 | 28:61 |  |  |
+| 100-20.1.30.600.042 | 30:153 |  |  |
+| 100-20.1.30.600.043 | 30:167 |  |  |
+| 100-20.1.30.600.044 | 30:301 |  |  |
 
 ## 610 Used
 
@@ -310,6 +359,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.23.610.015 | 23:181 |  | The woman scratched out of Victor's photo |
 | 100-20.1.25.610.016 | 25:51 | leans on it | Crimson Sable's rebar staff |
 | 100-20.1.25.610.017 | 25:95 |  | Crimson Sable's rebar staff |
+| 100-20.1.26.610.018 | 26:29 |  | Crimson Sable's rebar staff |
+| 100-20.1.27.610.019 | 27:11 |  | Crimson Sable's rebar staff |
+| 100-20.1.27.610.020 | 27:21 |  | Crimson Sable's rebar staff |
+| 100-20.1.27.610.021 | 27:35 | raised over Philips | Crimson Sable's rebar staff |
+| 100-20.1.28.610.022 | 28:41 | bounces | Crimson Sable's rebar staff |
+| 100-20.1.30.610.023 | 30:325 |  | Crimson Sable's rebar staff |
 
 ## 620 Knows
 

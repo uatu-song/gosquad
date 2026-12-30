@@ -5,11 +5,18 @@ Tech: surveillance and communications.
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 2 |
-| 610 Used | 29 |
+| 210 Looks | 1 |
+| 610 Used | 33 |
 
 ## 110 Named
 
 1:18, 1:20
+
+## 210 Looks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 250-2.1.30.210.001 | 30:129 | tape on the battery doors |  |
 
 ## 610 Used
 
@@ -44,3 +51,7 @@ Tech: surveillance and communications.
 | 250-2.1.18.610.027 | 18:121 |  | Ruth Carter |
 | 250-2.1.18.610.028 | 18:123 | static |  |
 | 250-2.1.19.610.029 | 19:97 |  | Dr. Ryu Matsuda |
+| 250-2.1.30.610.030 | 30:129 |  |  |
+| 250-2.1.30.610.031 | 30:139 |  | Tess Whitford |
+| 250-2.1.30.610.032 | 30:147 |  |  |
+| 250-2.1.30.610.033 | 30:355 |  |  |

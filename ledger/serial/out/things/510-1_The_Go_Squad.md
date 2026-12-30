@@ -4,20 +4,20 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 38 |
-| 200 Fact | 17 |
-| 230 Body | 5 |
-| 240 Mind | 11 |
-| 300 Uses ability | 11 |
-| 500 Relationship | 34 |
-| 600 Acts | 23 |
-| 610 Used | 11 |
+| 110 Named | 46 |
+| 200 Fact | 19 |
+| 230 Body | 9 |
+| 240 Mind | 14 |
+| 300 Uses ability | 13 |
+| 500 Relationship | 54 |
+| 600 Acts | 36 |
+| 610 Used | 21 |
 | 620 Knows | 3 |
-| 800 Theme | 26 |
+| 800 Theme | 33 |
 
 ## 110 Named
 
-1:12, 1:13, 1:20, 4:59, 4:63, 7:61, 7:64, 7:67, 7:71, 8:5, 8:15, 9:17, 9:18, 9:29, 9:30, 12:101, 14a:53, 15:9, 15:29, 16:153, 16:157, 17:19, 17:59, 17:63, 17:67, 17:71, 17:107, 17:115, 17:123, 17:135, 17:233, 17:277, 19:193, 21:127, 21:129, 21:133, 22:145, 24:165
+1:12, 1:13, 1:20, 4:59, 4:63, 7:61, 7:64, 7:67, 7:71, 8:5, 8:15, 9:17, 9:18, 9:29, 9:30, 12:101, 14a:53, 15:9, 15:29, 16:153, 16:157, 17:19, 17:59, 17:63, 17:67, 17:71, 17:107, 17:115, 17:123, 17:135, 17:233, 17:277, 19:193, 21:127, 21:129, 21:133, 22:145, 24:165, 26:195, 27:9, 27:29, 27:45, 30:53, 30:145, 30:167, 30:333
 
 ## 200 Fact
 
@@ -40,6 +40,8 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.17.200.015 | 17:313 | "Problematic" |  |
 | 510-1.1.21.200.016 | 21:15 | four people, three without powers |  |
 | 510-1.1.21.200.017 | 21:127 | 47 confirmed interventions in a month |  |
+| 510-1.1.30.200.018 | 30:59 | unarmed |  |
+| 510-1.1.30.200.019 | 30:347 | drilled it on a stairwell |  |
 
 ## 230 Body
 
@@ -50,6 +52,10 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.18.230.003 | 18:83 | heavier, slower |  |
 | 510-1.1.22.230.004 | 22:115 | hit the water at a slant |  |
 | 510-1.1.22.230.005 | 22:121 | soaked, limping |  |
+| 510-1.1.27.230.006 | 27:23 | bleeding, alive |  |
+| 510-1.1.29.230.007 | 29:185 | collapse in a heap |  |
+| 510-1.1.30.230.008 | 30:19 | clean, no degradation |  |
+| 510-1.1.30.230.009 | 30:125 | exhausted |  |
 
 ## 240 Mind
 
@@ -66,6 +72,9 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.23.240.009 | 23:147 | stunned silent |  |
 | 510-1.1.24.240.010 | 24:171 | stunned |  |
 | 510-1.1.25.240.011 | 25:5 | stare |  |
+| 510-1.1.27.240.012 | 27:39 |  |  |
+| 510-1.1.27.240.013 | 27:45 | coming apart |  |
+| 510-1.1.30.240.014 | 30:335 | silent |  |
 
 ## 300 Uses ability
 
@@ -82,6 +91,8 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.22.300.009 | 22:25 | silent | Stealth and disappearing |
 | 510-1.1.22.300.010 | 22:45 | in the clear against rifles | Hand to hand fighting |
 | 510-1.1.22.300.011 | 22:51 |  | Squad formations |
+| 510-1.1.28.300.012 | 28:25 | an untagged shout | Tactics and planning |
+| 510-1.1.30.300.013 | 30:347 |  | Squad formations |
 
 ## 500 Relationship
 
@@ -121,6 +132,26 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.25.500.032 | 25:81 |  | Ruth Carter |
 | 510-1.1.25.500.033 | 25:85 |  | Ruth Carter |
 | 510-1.1.25.500.034 | 25:91 | turn to her anyway | Ruth Carter |
+| 510-1.1.26.500.035 | 26:195 |  | Ahdia Bacchus |
+| 510-1.1.27.500.036 | 27:55 | saved all of them | Ahdia Bacchus |
+| 510-1.1.28.500.037 | 28:71 |  | Ahdia Bacchus |
+| 510-1.1.29.500.038 | 29:35 | get them out | Ahdia Bacchus |
+| 510-1.1.29.500.039 | 29:147 | hauling | Ahdia Bacchus |
+| 510-1.1.29.500.040 | 29:149 | came without being asked | Ahdia Bacchus |
+| 510-1.1.29.500.041 | 29:187 |  | Ahdia Bacchus |
+| 510-1.1.29.500.042 | 29:189 | lets them hold on | Ahdia Bacchus |
+| 510-1.1.30.500.043 | 30:17 |  | Ahdia Bacchus |
+| 510-1.1.30.500.044 | 30:53 |  | Ahdia Bacchus |
+| 510-1.1.30.500.045 | 30:61 | heads Bourn off | Ahdia Bacchus |
+| 510-1.1.30.500.046 | 30:63 | "Next time, they die." | Ahdia Bacchus |
+| 510-1.1.30.500.047 | 30:189 | "I can't lose any of you, too." | Ruth Carter |
+| 510-1.1.30.500.048 | 30:191 |  | Ahdia Bacchus |
+| 510-1.1.30.500.049 | 30:285 | all talk at once | Ahdia Bacchus |
+| 510-1.1.30.500.050 | 30:287 | thanks them | Ahdia Bacchus |
+| 510-1.1.30.500.051 | 30:293 | "the only family I have" | Ahdia Bacchus |
+| 510-1.1.30.500.052 | 30:305 | wait on her | Ruth Carter |
+| 510-1.1.30.500.053 | 30:319 |  | Ruth Carter |
+| 510-1.1.30.500.054 | 30:357 | "I got your back." | Ahdia Bacchus |
 
 ## 600 Acts
 
@@ -149,6 +180,19 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.24.600.021 | 24:73 | went after Kain |  |
 | 510-1.1.24.600.022 | 24:165 | stay |  |
 | 510-1.1.25.600.023 | 25:95 | get ready |  |
+| 510-1.1.26.600.024 | 26:175 | waiting on her signal |  |
+| 510-1.1.26.600.025 | 26:195 | drops off the roofs |  |
+| 510-1.1.27.600.026 | 27:1 | drops from four sides, Ruth on foot |  |
+| 510-1.1.28.600.027 | 28:23 | an untagged shout |  |
+| 510-1.1.28.600.028 | 28:35 | an untagged shout |  |
+| 510-1.1.28.600.029 | 28:37 | an untagged shout |  |
+| 510-1.1.28.600.030 | 28:51 | an untagged cry |  |
+| 510-1.1.29.600.031 | 29:145 | the chain |  |
+| 510-1.1.29.600.032 | 29:155 | an untagged cry |  |
+| 510-1.1.30.600.033 | 30:55 | formed the chain |  |
+| 510-1.1.30.600.034 | 30:289 | saved her life |  |
+| 510-1.1.30.600.035 | 30:291 |  |  |
+| 510-1.1.30.600.036 | 30:339 |  |  |
 
 ## 610 Used
 
@@ -165,6 +209,16 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.18.610.009 | 18:47 |  | "No better place, no better time" |
 | 510-1.1.21.610.010 | 21:113 |  | "No better place, no better time" |
 | 510-1.1.23.610.011 | 23:211 |  | CADENS armor cases for the squad |
+| 510-1.1.26.610.012 | 26:29 | won't look at Ruth | Squad formations, The team finds out Ruth lied |
+| 510-1.1.26.610.013 | 26:175 |  | Squad formations |
+| 510-1.1.27.610.014 | 27:9 |  | Ahdia caused the squad's "powers" |
+| 510-1.1.27.610.015 | 27:21 |  | Squad formations |
+| 510-1.1.27.610.016 | 27:29 |  | Ahdia caused the squad's "powers" |
+| 510-1.1.28.610.017 | 28:3 |  | Refusing to kill |
+| 510-1.1.28.610.018 | 28:27 |  | Squad formations |
+| 510-1.1.30.610.019 | 30:125 |  | The Go Squad's identities are secret |
+| 510-1.1.30.610.020 | 30:323 | five shadows |  |
+| 510-1.1.30.610.021 | 30:347 |  | The squad's wings |
 
 ## 620 Knows
 
@@ -204,3 +258,10 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.23.800.024 | 23:183 |  | Surveillance and being watched |
 | 510-1.1.23.800.025 | 23:211 | "We're not waiting." | Ordinary people choosing to act |
 | 510-1.1.23.800.026 | 23:237 | "nobody else would go without a signature" | Ordinary people choosing to act |
+| 510-1.1.27.800.027 | 27:21 | taking down rather than killing | Refusing to kill |
+| 510-1.1.27.800.028 | 27:45 |  | Refusing to kill |
+| 510-1.1.29.800.029 | 29:149 |  | Ordinary people choosing to act |
+| 510-1.1.30.800.030 | 30:59 |  | Ordinary people choosing to act |
+| 510-1.1.30.800.031 | 30:293 | "real, genuine heroes" | Ordinary people choosing to act |
+| 510-1.1.30.800.032 | 30:303 | "Because there's no one but us" | Ordinary people choosing to act |
+| 510-1.1.30.800.033 | 30:333 | "we go when nobody else will" | Ordinary people choosing to act |

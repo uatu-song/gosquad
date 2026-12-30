@@ -4,23 +4,23 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 14 |
-| 110 Named | 190 |
-| 200 Fact | 30 |
-| 210 Looks | 6 |
-| 220 Wears | 5 |
-| 230 Body | 58 |
-| 240 Mind | 51 |
+| 100 On the page | 17 |
+| 110 Named | 204 |
+| 200 Fact | 32 |
+| 210 Looks | 10 |
+| 220 Wears | 7 |
+| 230 Body | 67 |
+| 240 Mind | 53 |
 | 300 Uses ability | 20 |
-| 310 Ability limit | 1 |
-| 400 Speaks | 101 |
-| 500 Relationship | 102 |
-| 600 Acts | 70 |
-| 610 Used | 31 |
+| 310 Ability limit | 2 |
+| 400 Speaks | 116 |
+| 500 Relationship | 131 |
+| 600 Acts | 90 |
+| 610 Used | 36 |
 | 620 Knows | 4 |
 | 630 Setup | 6 |
 | 640 Payoff | 1 |
-| 800 Theme | 23 |
+| 800 Theme | 26 |
 
 ## 100 On the page
 
@@ -40,10 +40,13 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.22.100.012 | 22:121 | lines 121 to 193 |  |
 | 100-1.1.23.100.013 | 23:1 | line 1 |  |
 | 100-1.1.23.100.014 | 23:61 | line 61 |  |
+| 100-1.1.26.100.015 | 26:111 | lines 111 to 185 |  |
+| 100-1.1.27.100.016 | 27:13 | line 13 |  |
+| 100-1.1.29.100.017 | 29:77 | lines 77 to 175 |  |
 
 ## 110 Named
 
-1:14, 1:17, 1:18, 1:19, 1:20, 1:23, 1:27, 1:28, 1:29, 1:33, 1:35, 1:39, 1:40, 1:42, 1:47, 1:49, 1:51, 1:52, 1:54, 1:56, 1:58, 1:61, 1:65, 1:72, 1:73, 1:74, 1:76, 1:78, 2:8, 2:10, 2:19, 2:23, 2:25, 2:30, 2:31, 2:32, 2:33, 2:35, 2:36, 2:41, 2:47, 2:49, 2:52, 2:55, 2:70, 2:72, 2:74, 2:80, 2:81, 2:82, 2:84, 2:85, 2:86, 2:87, 2:89, 2:90, 2:92, 2:93, 2:94, 2:95, 2:97, 3:8, 3:9, 3:10, 3:13, 3:14, 3:20, 3:24, 3:27, 3:29, 3:30, 3:32, 3:33, 3:35, 3:39, 3:41, 3:42, 3:44, 3:46, 3:47, 3:51, 3:67, 3:69, 3:74, 3:81, 4:8, 4:10, 4:13, 4:14, 4:16, 4:17, 4:24, 4:28, 4:30, 4:40, 4:43, 4:46, 4:48, 4:54, 4:55, 4:56, 4:60, 4:62, 4:64, 4:65, 5:7, 5:8, 5:10, 5:12, 5:14, 5:17, 5:20, 5:34, 5:38, 5:39, 5:43, 5:45, 5:46, 5:52, 5:58, 5:59, 5:63, 5:69, 5:70, 5:72, 5:78, 6:7, 6:8, 6:33, 6:35, 6:40, 9:13, 9:18, 9:29, 9:30, 9:35, 9:40, 9:54, 11:7, 11:8, 12:5, 12:9, 12:23, 12:31, 12:37, 12:45, 12:73, 12:97, 12:101, 12:103, 12:113, 12:119, 12:123, 12:127, 12:159, 13:7, 14a:99, 14a:103, 14a:107, 14a:109, 14a:121, 14a:125, 14b:59, 14b:143, 16:133, 18:33, 18:45, 19:87, 20:233, 21:15, 21:25, 21:29, 21:41, 21:45, 21:49, 21:99, 21:103, 21:111, 21:147, 21:149, 21:165, 21:199, 22:55, 22:133, 23:1, 23:61, 25:7, 25:9, 25:65, 25:73
+1:14, 1:17, 1:18, 1:19, 1:20, 1:23, 1:27, 1:28, 1:29, 1:33, 1:35, 1:39, 1:40, 1:42, 1:47, 1:49, 1:51, 1:52, 1:54, 1:56, 1:58, 1:61, 1:65, 1:72, 1:73, 1:74, 1:76, 1:78, 2:8, 2:10, 2:19, 2:23, 2:25, 2:30, 2:31, 2:32, 2:33, 2:35, 2:36, 2:41, 2:47, 2:49, 2:52, 2:55, 2:70, 2:72, 2:74, 2:80, 2:81, 2:82, 2:84, 2:85, 2:86, 2:87, 2:89, 2:90, 2:92, 2:93, 2:94, 2:95, 2:97, 3:8, 3:9, 3:10, 3:13, 3:14, 3:20, 3:24, 3:27, 3:29, 3:30, 3:32, 3:33, 3:35, 3:39, 3:41, 3:42, 3:44, 3:46, 3:47, 3:51, 3:67, 3:69, 3:74, 3:81, 4:8, 4:10, 4:13, 4:14, 4:16, 4:17, 4:24, 4:28, 4:30, 4:40, 4:43, 4:46, 4:48, 4:54, 4:55, 4:56, 4:60, 4:62, 4:64, 4:65, 5:7, 5:8, 5:10, 5:12, 5:14, 5:17, 5:20, 5:34, 5:38, 5:39, 5:43, 5:45, 5:46, 5:52, 5:58, 5:59, 5:63, 5:69, 5:70, 5:72, 5:78, 6:7, 6:8, 6:33, 6:35, 6:40, 9:13, 9:18, 9:29, 9:30, 9:35, 9:40, 9:54, 11:7, 11:8, 12:5, 12:9, 12:23, 12:31, 12:37, 12:45, 12:73, 12:97, 12:101, 12:103, 12:113, 12:119, 12:123, 12:127, 12:159, 13:7, 14a:99, 14a:103, 14a:107, 14a:109, 14a:121, 14a:125, 14b:59, 14b:143, 16:133, 18:33, 18:45, 19:87, 20:233, 21:15, 21:25, 21:29, 21:41, 21:45, 21:49, 21:99, 21:103, 21:111, 21:147, 21:149, 21:165, 21:199, 22:55, 22:133, 23:1, 23:61, 25:7, 25:9, 25:65, 25:73, 26:119, 26:163, 26:171, 28:3, 28:121, 29:95, 29:109, 29:119, 29:139, 29:165, 30:167, 30:185, 30:293, 30:333
 
 ## 200 Fact
 
@@ -79,6 +82,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.18.200.028 | 18:45 | built the call |  |
 | 100-1.1.22.200.029 | 22:25 | four years of "do it again, softer" |  |
 | 100-1.1.23.200.030 | 23:61 | can't leave anyone on cold concrete |  |
+| 100-1.1.26.200.031 | 26:155 | packs a go-bag |  |
+| 100-1.1.29.200.032 | 29:101 | never reopens a decision |  |
 
 ## 210 Looks
 
@@ -90,6 +95,10 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.04.210.004 | 4:28 | jaw tightens |  |
 | 100-1.1.04.210.005 | 4:55 | moves "like watching water move between rocks" |  |
 | 100-1.1.16.210.006 | 16:133 |  |  |
+| 100-1.1.26.210.007 | 26:159 | t-shirt, thin, bandaged |  |
+| 100-1.1.27.210.008 | 27:13 | man in a t-shirt |  |
+| 100-1.1.29.210.009 | 29:143 | smiling |  |
+| 100-1.1.29.210.010 | 29:157 | still smiling |  |
 
 ## 220 Wears
 
@@ -100,6 +109,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.03.220.003 | 3:33 |  | Firas's black tactical body armor |
 | 100-1.1.05.220.004 | 5:24 | changes into it | Firas's black tactical body armor |
 | 100-1.1.14a.220.005 | 14a:99 | yesterday's clothes |  |
+| 100-1.1.26.220.006 | 26:149 |  | Firas's black tactical body armor |
+| 100-1.1.26.220.007 | 26:153 | under his clothes, out of habit | Firas's black tactical body armor |
 
 ## 230 Body
 
@@ -163,6 +174,15 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.22.230.056 | 22:133 | hand pressed to his ribs |  |
 | 100-1.1.23.230.057 | 23:1 | shotgunned torso, walked three blocks |  |
 | 100-1.1.25.230.058 | 25:9 | bandaged |  |
+| 100-1.1.26.230.059 | 26:121 | dying in a hospital bed, she says |  |
+| 100-1.1.26.230.060 | 26:123 | lands hard |  |
+| 100-1.1.26.230.061 | 26:131 | bandaged, breathing wrong |  |
+| 100-1.1.26.230.062 | 26:175 | unarmored in a t-shirt |  |
+| 100-1.1.28.230.063 | 28:123 | safe | Tess Whitford |
+| 100-1.1.29.230.064 | 29:85 | the same splits |  |
+| 100-1.1.29.230.065 | 29:167 | light through the cracks |  |
+| 100-1.1.29.230.066 | 29:175 | absorbed |  |
+| 100-1.1.29.230.067 | 29:177 | gone |  |
 
 ## 240 Mind
 
@@ -219,6 +239,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.12.240.049 | 12:183 | face in hands |  |
 | 100-1.1.16.240.050 | 16:133 | left behind |  |
 | 100-1.1.21.240.051 | 21:45 | owns the ask |  |
+| 100-1.1.26.240.052 | 26:137 | sorry |  |
+| 100-1.1.29.240.053 | 29:143 | at peace |  |
 
 ## 300 Uses ability
 
@@ -250,6 +272,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-1.1.01.310.001 | 1:59 | no real way to vanish, so an Irish exit | Stealth and disappearing |
+| 100-1.1.29.310.002 | 29:89 | has no Seed | The Hyper Seed |
 
 ## 400 Speaks
 
@@ -356,6 +379,21 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.21.400.099 | 21:199 | Art, |  |
 | 100-1.1.22.400.100 | 22:135 | Everyone alive? |  |
 | 100-1.1.22.400.101 | 22:139 | Jericho? |  |
+| 100-1.1.26.400.102 | 26:127 | Hey, Ahdia. |  |
+| 100-1.1.26.400.103 | 26:133 | You look— |  |
+| 100-1.1.26.400.104 | 26:137 | That's not what I— |  |
+| 100-1.1.26.400.105 | 26:145 | Later. |  |
+| 100-1.1.26.400.106 | 26:153 | Habit. |  |
+| 100-1.1.26.400.107 | 26:157 | Yeah. |  |
+| 100-1.1.26.400.108 | 26:161 | You can't fight in a hospital gown. |  |
+| 100-1.1.26.400.109 | 26:165 | I'm benched. You're not. |  |
+| 100-1.1.26.400.110 | 26:175 | Positioned. Rooftops. Fire escapes. Ruth's coordinating. |  |
+| 100-1.1.26.400.111 | 26:179 | Okay? |  |
+| 100-1.1.29.400.112 | 29:81 | I'm not losing you again! |  |
+| 100-1.1.29.400.113 | 29:97 | No. |  |
+| 100-1.1.29.400.114 | 29:99 | We do this together. |  |
+| 100-1.1.29.400.115 | 29:161 | Oh hey, |  |
+| 100-1.1.29.400.116 | 29:163 | I knew you were in there somewhere. |  |
 
 ## 500 Relationship
 
@@ -463,6 +501,35 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.23.500.100 | 23:1 | holds his look | Ruth Carter |
 | 100-1.1.23.500.101 | 23:61 | puts a jacket on him; doesn't look long | Dr. Jericho, Ruth Carter |
 | 100-1.1.25.500.102 | 25:73 |  | Ahdia Bacchus |
+| 100-1.1.26.500.103 | 26:45 | he said she was dead inside | Ahdia Bacchus |
+| 100-1.1.26.500.104 | 26:119 |  | Ahdia Bacchus |
+| 100-1.1.26.500.105 | 26:125 |  | Ahdia Bacchus |
+| 100-1.1.26.500.106 | 26:127 |  | Ahdia Bacchus |
+| 100-1.1.26.500.107 | 26:129 |  | Ahdia Bacchus |
+| 100-1.1.26.500.108 | 26:131 | does what Ruth does | Ruth Carter |
+| 100-1.1.26.500.109 | 26:137 | apologizes | Ahdia Bacchus |
+| 100-1.1.26.500.110 | 26:141 | not okay | Ahdia Bacchus |
+| 100-1.1.26.500.111 | 26:165 |  | Ahdia Bacchus |
+| 100-1.1.26.500.112 | 26:183 | his opinion of her | Ahdia Bacchus |
+| 100-1.1.28.500.113 | 28:121 | asks where he is | Ruth Carter |
+| 100-1.1.29.500.114 | 29:79 |  | Ahdia Bacchus |
+| 100-1.1.29.500.115 | 29:81 | "I'm not losing you again!" | Ahdia Bacchus |
+| 100-1.1.29.500.116 | 29:83 |  | Ahdia Bacchus |
+| 100-1.1.29.500.117 | 29:95 |  | Ahdia Bacchus |
+| 100-1.1.29.500.118 | 29:99 | "We do this together." | Ahdia Bacchus |
+| 100-1.1.29.500.119 | 29:103 |  | Ahdia Bacchus |
+| 100-1.1.29.500.120 | 29:119 | a door where he lives and she doesn't | Ahdia Bacchus |
+| 100-1.1.29.500.121 | 29:161 |  | Ahdia Bacchus |
+| 100-1.1.29.500.122 | 29:163 | "I knew you were in there somewhere." | Ahdia Bacchus |
+| 100-1.1.29.500.123 | 29:165 |  | Ahdia Bacchus |
+| 100-1.1.29.500.124 | 29:171 | keeps his eyes on her | Ahdia Bacchus |
+| 100-1.1.29.500.125 | 29:175 |  | Ahdia Bacchus |
+| 100-1.1.29.500.126 | 29:193 | "because he decided she would be" | Ahdia Bacchus |
+| 100-1.1.29.500.127 | 29:195 |  | Ahdia Bacchus |
+| 100-1.1.30.500.128 | 30:167 | "It was always his." | Victor Hernandez |
+| 100-1.1.30.500.129 | 30:185 |  | Ruth Carter |
+| 100-1.1.30.500.130 | 30:293 |  | Ahdia Bacchus |
+| 100-1.1.30.500.131 | 30:333 |  | Ruth Carter |
 
 ## 600 Acts
 
@@ -538,6 +605,26 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.21.600.068 | 21:165 |  |  |
 | 100-1.1.22.600.069 | 22:133 | walked there |  |
 | 100-1.1.22.600.070 | 22:139 | asks for Jericho |  |
+| 100-1.1.26.600.071 | 26:109 |  |  |
+| 100-1.1.26.600.072 | 26:119 | was the driver |  |
+| 100-1.1.26.600.073 | 26:131 | reads her injuries |  |
+| 100-1.1.26.600.074 | 26:133 |  |  |
+| 100-1.1.26.600.075 | 26:141 | drove at a kaiju |  |
+| 100-1.1.26.600.076 | 26:145 |  |  |
+| 100-1.1.26.600.077 | 26:157 |  |  |
+| 100-1.1.26.600.078 | 26:161 |  |  |
+| 100-1.1.26.600.079 | 26:171 |  |  |
+| 100-1.1.26.600.080 | 26:179 |  |  |
+| 100-1.1.26.600.081 | 26:183 | takes the doorway |  |
+| 100-1.1.28.600.082 | 28:3 | already translocated out | Tess Whitford |
+| 100-1.1.29.600.083 | 29:77 | hands over hers |  |
+| 100-1.1.29.600.084 | 29:83 |  |  |
+| 100-1.1.29.600.085 | 29:91 | doesn't move |  |
+| 100-1.1.29.600.086 | 29:97 |  |  |
+| 100-1.1.29.600.087 | 29:139 | inches from her |  |
+| 100-1.1.29.600.088 | 29:159 | speaks under the roar |  |
+| 100-1.1.29.600.089 | 29:169 | moves with the space |  |
+| 100-1.1.29.600.090 | 29:173 | looks back once |  |
 
 ## 610 Used
 
@@ -574,6 +661,11 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.22.610.029 | 22:55 | he built it | Squad formations, Worthy vs useful |
 | 100-1.1.23.610.030 | 23:1 | takes them | Data drives |
 | 100-1.1.25.610.031 | 25:9 | still doesn't know | Firas doesn't know Ahdia is alive |
+| 100-1.1.26.610.032 | 26:45 |  | Firas doesn't know Ahdia is alive |
+| 100-1.1.26.610.033 | 26:159 | offers it | Firas's black tactical body armor |
+| 100-1.1.27.610.034 | 27:13 |  | Firas doesn't know Ahdia is alive |
+| 100-1.1.28.610.035 | 28:125 | translocated out | Tess Whitford |
+| 100-1.1.29.610.036 | 29:141 | puts the eighth dose in her | The eight autoinjectors |
 
 ## 620 Knows
 
@@ -628,3 +720,6 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.12.800.021 | 12:181 | "I don't know how to do this." | Grief and how to carry it |
 | 100-1.1.16.800.022 | 16:161 |  | Worthy vs useful |
 | 100-1.1.21.800.023 | 21:15 | won't admit he isn't healed | Avoidance vs action |
+| 100-1.1.26.800.024 | 26:159 | the only thing he owned anyone took seriously | Worthy vs useful |
+| 100-1.1.29.800.025 | 29:83 | no Seed, only skin | Ordinary people choosing to act |
+| 100-1.1.29.800.026 | 29:193 |  | You don't have to fix things for others |

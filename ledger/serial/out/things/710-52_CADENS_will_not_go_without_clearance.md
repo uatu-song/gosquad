@@ -5,7 +5,9 @@ Story: setups and payoffs.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 1 |
+| 610 Used | 1 |
 | 630 Setup | 1 |
+| 640 Payoff | 5 |
 
 ## 600 Acts
 
@@ -13,8 +15,24 @@ Story: setups and payoffs.
 |---|---|---|---|
 | 710-52.1.23.600.001 | 23:203 | waits on clearance | The technician who reports to Bourn |
 
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-52.1.30.610.001 | 30:277 | someone above them pulls strings |  |
+
 ## 630 Setup
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 710-52.1.23.630.001 | 23:203 |  |  |
+
+## 640 Payoff
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-52.1.28.640.001 | 28:101 | he engaged without it |  |
+| 710-52.1.28.640.002 | 28:103 |  |  |
+| 710-52.1.30.640.003 | 30:259 |  |  |
+| 710-52.1.30.640.004 | 30:261 |  |  |
+| 710-52.1.30.640.005 | 30:263 |  |  |

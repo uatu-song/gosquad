@@ -6,10 +6,10 @@ Abilities: powers.
 |---|---|
 | 110 Named | 3 |
 | 200 Fact | 3 |
-| 300 Uses ability | 13 |
+| 300 Uses ability | 14 |
 | 610 Used | 1 |
 | 620 Knows | 1 |
-| 640 Payoff | 1 |
+| 640 Payoff | 2 |
 
 ## 110 Named
 
@@ -40,6 +40,7 @@ Abilities: powers.
 | 610-4.1.14b.300.011 | 14b:123 | 47 times | Ahdia Bacchus |
 | 610-4.1.19.300.012 | 19:25 | marks four points with two fingertips | Ahdia Bacchus |
 | 610-4.1.19.300.013 | 19:43 | palm to his sternum | Ahdia Bacchus |
+| 610-4.1.26.300.014 | 26:63 |  | Ahdia Bacchus |
 
 ## 610 Used
 
@@ -58,3 +59,4 @@ Abilities: powers.
 | Code | Line | What | With |
 |---|---|---|---|
 | 610-4.1.19.640.001 | 19:49 | four touches land at once |  |
+| 610-4.1.26.640.002 | 26:67 | the four collide |  |

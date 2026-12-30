@@ -5,7 +5,7 @@ Themes. Older codex code: THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 2 |
-| 800 Theme | 29 |
+| 800 Theme | 38 |
 
 ## 610 Used
 
@@ -47,3 +47,12 @@ Themes. Older codex code: THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT.
 | 810-1.1.25.800.027 | 25:65 | "actual heroes" | Ahdia Bacchus |
 | 810-1.1.25.800.028 | 25:73 | "guts and gear and giving a damn" | Ahdia Bacchus |
 | 810-1.1.25.800.029 | 25:77 |  | Ahdia Bacchus |
+| 810-1.1.28.800.030 | 28:107 |  | Colonel Bentley Mack |
+| 810-1.1.29.800.031 | 29:83 | no Seed, only skin | Firas Bacchus |
+| 810-1.1.29.800.032 | 29:149 |  | The Go Squad |
+| 810-1.1.30.800.033 | 30:59 |  | The Go Squad |
+| 810-1.1.30.800.034 | 30:181 | argues the world doesn't need them | Ruth Carter |
+| 810-1.1.30.800.035 | 30:293 | "real, genuine heroes" | The Go Squad |
+| 810-1.1.30.800.036 | 30:303 | "Because there's no one but us" | The Go Squad |
+| 810-1.1.30.800.037 | 30:333 | "we go when nobody else will" | The Go Squad |
+| 810-1.1.30.800.038 | 30:363 |  | Ahdia Bacchus |

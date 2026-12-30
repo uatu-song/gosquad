@@ -1,0 +1,227 @@
+@1-27 ahdia,ryu;29-119 ahdia,bourn;125-193 ruth,victor,leah,tess,ben;191-193 ahdia;197-281 ryu,bourn;285-319 ahdia,ruth,victor,leah,tess,ben;323-357 ruth,victor,leah,tess,ben;359-363 ahdia;349-361 storerobber;367-453 kain;379-381 aides;379-379 elevguard;391-451 caller
+say 121 intercomvoice
+say 381 aides
+say 339 ben,victor,leah,tess
+say 427 -
+1 ahdia act forehead on the glass; opscenter look glass floor to ceiling, four hundred feet down; ahdia feel low
+3 ryu act keeps a polite distance; ryu,ahdia bond
+5 ryu act
+7 ahdia body standing
+9 ryu act
+11 ahdia act
+13 ryu,ryutablet use not reading it; clock when twelve hours of debriefing; ryu,ahdia bond she drops the Dr.
+15 overseer use; ryu act
+17 ahdia,squad bond
+19 squad body clean, no degradation; ryu act
+21 ahdia feel guarded
+23 victor body arm in a sling from the pull; sling use
+25 ahdia feel no use for luck
+27 ahdia act
+29 bournoffice look same desk, same wall; bourn act sent her downtown alone, by Ahdia's account; ahdia,bourn bond
+31 bourn act; auerbach use
+33 bournoffice look a chair too low for the desk
+35 bourn act
+37 ahdia feel sarcastic
+39 bourn act
+41 bourn act gives condolences; firasgone use
+43 ahdia feel flat
+45 ahdia act
+47 ahdia feel flat; cadens,instfail theme sympathy like a form
+49 clock when the day after Main Street; bourn act
+51 bluefield use; heart use; bourn know; powersingularity use
+53 ahdia,squad bond
+55 squad act formed the chain; ahdia act
+57 bourn act
+59 terminus use; squad,ordinary theme; bourn act; squad fact unarmed
+61 ahdia,squad bond heads Bourn off
+63 ahdia,squad bond "Next time, they die."; ahdia act
+65 bourn act questions her; pushpower use
+67 ahdia act; ahdia feel wary
+69 ahdia act dodges
+71 bourn act
+73 ahdia act
+75 seed use channels through her only; ahdia know; pushpower fact
+77 bourn act raises Firas; bourn know
+79 ahdia feel raw
+81 ahdia feel doesn't take it back
+83 ahdia,grief theme "Don't analyze that."
+85 bourn act slides the badge over; badge use
+87 badge look silver, cracked shield; badge use; auerbach use; cadens use
+89 badge use; joincadens setup; bourn act
+91 seeddormant setup; ahdia,timepower limit says she can't use her powers; seed use
+93 bourn,worthy theme values her regardless; ahdia,worthy theme; bourn act; cadens use
+95 ahdia,badge use weighs a whole life in it
+97 ahdia,badge act sets it back
+99 ahdia act turns it down; joincadens pay; ahdia,avoid theme
+101 bourn act; cadensexposed use
+103 faeris use; ahdia,watched theme
+105 cadenswatch use; bourn act says there is no reason to monitor her
+107 ahdia,bourn bond a correct handshake; ahdia,worthy theme shelved with assets that stopped producing; ahdia act
+109 ahdia act
+111 bourn act
+113 lifeforce use; bourn act asks how close she came
+115 hallwaysaw setup she keeps it to herself; hall,bellatrix use; ahdia,secrets theme
+117 ahdia act leaves without answering; ahdia look the smile she used on cashiers
+119 bourn act calls Ryu
+121 intercomvoice act
+125 carl act; tuckershow use; tuckershow fact official story is a gas leak; walltv use; squad body exhausted; academy look a fireplace nobody used; caledonia fact evacuated; nationalguard use; carl,fearsell theme; clock when a day and a half; ccpd use; squad,secretid use
+127 ruth act mutes it; walltv use; carl use
+129 radio look tape on the battery doors; cases4,casemen use taken back; radio use; ropes use; clock when that morning
+131 cases4 use; victor feel wistful
+133 leah,victor bond teases
+135 victor body arm nearly taken off; cases4 use
+137 ruth act
+139 tess,radio use; tess feel doubtful
+141 squadmasks use; cases4 fact bulletproof
+143 ruth body no fuel
+145 quitfight setup; ruth act ends the Go Squad; disband use
+147 tess feel startled; radio use
+149 ruth act
+151 policeproof setup; ben act
+153 advocacy use lawsuit; kainpac use; victor body sling; victor act; sling use
+155 kainpac use money will be frozen; ahdia use; ben act
+157 ruth act
+159 kain,impunity theme rebuilding, campaign rolling; mansion use; kaincampaign use; ruth feel says what they did was insignificant
+161 policeproof setup; whitford use; ben act; payroll use
+163 kain,impunity theme "His hands will be clean."; victor feel resigned; kainpac use; whitford use
+165 tess,ahdia bond
+167 ahdia act sent them penthouse and bank access; penthouse use; victor act; victor,firas bond "It was always his."; quitfight setup; firasgone use; clock when since yesterday
+169 leah act
+171 leah,ruth bond
+173 ruth act
+175 leah,ruth bond holding them together
+177 leah,ruth bond thanks her; ruth act organized the chain
+179 ruth act
+181 ruth act; ruth,ordinary theme argues the world doesn't need them; quitfight setup; stealth use
+183 ruth,grief theme can't say his name
+185 ruth,firas bond; ruth,grief theme; firasgone use; clock when yesterday
+187 ruth feel holds level
+189 ruth,squad bond "I can't lose any of you, too."; ruth,nofix theme
+191 ahdia act; ahdia,squad bond
+193 ahdia look coat, hands in pockets; duffel1 use; ahdia act arrives to stay; academy use
+197 ryu act fixes his tie; ryu feel nervous; bournoffice use
+199 bourn act
+201 bourn act
+203 ryu act
+205 bourn act
+207 ryu act let Ahdia leave early; auerbach use
+209 bourn act
+211 bayscreens use medical panels; ryu know signed the top half; bourn act
+213 cr7tv use; bourn act
+215 ryu act
+217 eighthlie pay; ahdia,secrets theme "She lied to us."; bourn know
+219 eighthlie pay; hiddendose use; cr7tv use; bourn act
+221 ryu know; eighthlie pay
+223 ryu feel floored
+225 ahdia body one-third recovery; bourn know; bluefield use
+227 ahdia body critically compromised; terminus use; bourn act
+229 ryu,ahdia bond; eighthlie fact told him it was in, sleeve down; ryu know
+231 ryu act
+233 bourn act "And effective."
+235 kain use; bourn act
+237 powersingularity use; ryu feel confused
+239 bourn act
+241 ryu act was doing inventory
+243 kain look heavy rings, grave; rings wear; bourn act shows the podium
+245 kainlie setup; kain act on the monitor; kaincampaign use
+247 kainlie use; bourn act; powersingularity use
+249 ryu feel appalled
+251 heart use; ryu know has footage and readings; livefeeds use
+253 kain,impunity theme lawyers and a story; bourn act
+255 kain,impunity theme "We can't touch him."; ryu act
+257 lateauth look one sheet with a rare seal; clock when twice in three years; ryu,lateauth know
+259 lateauth use; warrant pay; ryu act
+261 lateauth use; warrant pay; clock when requested six hours before; auerbach use; bourn act
+263 lateauth fact came fourteen hours after the event; clock when forty-seven minutes ago; cadens,instfail theme; warrant pay; bourn act
+265 cadens,instfail theme "They wanted us hamstrung."; ryu feel cold
+267 instfail theme plausible deniability; bourn act; auerbach use
+269 kain,impunity theme walks free; ryu act; mainstreet look like a meteor strike
+271 ryu act
+273 bourn act document and wait
+275 ryu act
+277 instfail theme; bourn act; warrant use someone above them pulls strings
+279 bourn,lateauth act squares the sheet
+281 bourn act; ahdia look a depressed girl with time powers, in her words; seed fact there are Seed-bearers to track; ahdia,worthy theme
+285 duffel1 use; squad,ahdia bond all talk at once; academy use
+287 ahdia,squad bond thanks them
+289 squad act saved her life; powersingularity use; clock when yesterday
+291 ahdia act tells them she went somewhere else; hallwaysaw use; bluefield use; squad act
+293 squad,ordinary theme "real, genuine heroes"; ahdia,squad bond "the only family I have"; ahdia,avoid theme got off the couch; ahdia,worthy theme wanted to prove she wasn't a screwup; ahdia,firas bond; ahdiahelped use; ahdia,hope theme; quitfight use; coldwar use cataclysms
+295 leah feel moved
+297 ben act
+299 leah act
+301 victor act
+303 squad,ordinary theme "Because there's no one but us"; tess act
+305 squad,ruth bond wait on her
+307 ahdia,ruth bond "This doesn't work without you, boss"
+309 ruth feel weighing it; walltv use; ahdia,duffel1 use; hallwaysaw use
+311 quitfight pay start over from the bottom; ruth act
+313 ruth act; quitfight pay
+315 victor,ahdia bond; victor body one good arm
+317 leah feel hopeful
+319 ruth act; squad,ruth bond
+323 flightroof look the highest roof, sunset; clock when sunset, the day after; squad use five shadows
+325 cases4 wear matte black armor on all five; ben,vest wear; leah look skating pads strapped over; tess,hoodie wear hood up; victor,rebar use; ruth,ropes use a harness she rebuilt; bourncraft look forty feet of nothing, no shadow; bourncraft use
+327 ahdia act in their ears; earpieces use
+329 ruth act
+331 ruth act
+333 ruth,firas bond; ruth,hope theme; squad,ordinary theme "we go when nobody else will"; ruth act; clock when yesterday
+335 squad feel silent; flightroof use
+337 motto pay; ruth act; coldwar use; muggers use; caledonia use
+339 motto pay; squad act
+341 ruth,ahdia bond
+343 ahdia act on comms
+345 ruth act steps off backward
+347 squad,wingsuits use; squad fact drilled it on a stairwell; squad,formation able; caledonia look a floor rising
+349 ruth,wingsuits able lands; cornerstore use; storerobber act holding a bag; caledonia look streetlights coming on
+351 ruthlift setup her heels hang above the gravel; ruth act lifted an inch; ahdiahelped use
+353 bourncraft use
+355 ruth,ahdia bond thanks her; radio use
+357 ahdia,squad bond "I got your back."
+359 ahdia look coat and socks; ahdia,cigs use unlit; bourncraft look a horseshoe of monitors; ahdia act took it from a hangar; livefeeds use; ahdia fact no clearance
+361 cadens,instfail theme wait for the right signature; storerobber act; cadens use; cornerstore use
+363 cadens,instfail theme "Nobody down there was going to get to him tonight."; storerobber use; ahdia,ordinary theme
+367 kainlie setup; kain act
+369 kain,fearsell theme steadiness photographs well; kain feel calculating
+371 kainlie setup; kaincampaign use; kain act
+373 kainlie setup; kain act; kain,fearsell theme terrorist attack
+375 kaincampaign use thirty cameras, polling; mansion fact insured; kain know
+377 kain act
+379 aides act; elevguard act steps aside; elevguard look gray uniform
+381 aides act
+383 tankroom fact four levels on no drawing, forty-seven seconds down; kain act; clock when forty-seven seconds
+385 tankroom look a seamless white corridor; kain know priced it
+387 kainclones pay; kaincopies look nine, young, forty, fifty, heavier; tankroom look rows of glass, green light; kaincopies body asleep
+389 emptytank look dry, number stenciled; kain47 body lost; kainclones pay; kain feel an acceptable loss
+391 caller act
+393 caller look white coat, no badge, ageless, proportions a degree off; caller act appears
+395 kain47 fact the best integration; kainclones use; kain act
+397 heart fact had fully bonded; heart use; kain act
+399 caller act
+401 kain,kainclones know; kain act
+403 caller act
+405 emptytank use; kain feel
+407 caller act
+409 kain47 feel thought he was special; caller act; heart use
+411 heart use; kain act
+413 moreshearts setup; heart fact three more in storage; clock when within a week; caller act
+415 caller act
+417 kain act
+419 caller know Ahdia saw Bellatrix; hallwaysaw use; auerbach use; bellatrix use
+421 kain feel uneasy
+423 powersingularity use; kain act
+425 ahdia act transcended, briefly; caller know from CADENS readings; cadens use; callersecret use
+427 hall,hallwaysaw use an untagged line
+429 seeddormant use; kain act says they made sure; seed use
+431 seed fact scattered on purpose to see what happens; caller know; caller act
+433 emptytank use; caller act
+435 bellatrix fact observes, doesn't interfere; bellatrix,ahdia bond acknowledged her; caller know; auerbach use
+437 kain act
+439 ahdia fact more important than they thought; caller act; girlplan use
+441 caller act
+443 kain know has a thin file on her; clock when as of yesterday afternoon; ahdia use
+445 girlplan setup; kain act; seeddormant use
+447 girlplan setup changed; caller act
+449 electionplan setup; caller act gives the orders; kain,caller bond; kaincampaign use; ahdia use
+451 caller act leaves; tankroom use
+453 kaincopies body asleep, waiting to be worn; kain act stands among them; kainclones use; tankroom use

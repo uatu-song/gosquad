@@ -5,8 +5,8 @@ Abilities: trained skills.
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 1 |
-| 300 Uses ability | 7 |
-| 610 Used | 1 |
+| 300 Uses ability | 8 |
+| 610 Used | 5 |
 
 ## 110 Named
 
@@ -23,9 +23,14 @@ Abilities: trained skills.
 | 620-12.1.22.300.005 | 22:31 | back to back | Ben Bukowski, Victor Hernandez |
 | 620-12.1.22.300.006 | 22:47 |  | Victor Hernandez, Leah Turner, Ben Bukowski |
 | 620-12.1.22.300.007 | 22:51 |  | The Go Squad |
+| 620-12.1.30.300.008 | 30:347 |  | The Go Squad |
 
 ## 610 Used
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 620-12.1.22.610.001 | 22:55 | he built it | Firas Bacchus |
+| 620-12.1.26.610.002 | 26:29 |  | The Go Squad |
+| 620-12.1.26.610.003 | 26:175 |  | The Go Squad |
+| 620-12.1.27.610.004 | 27:21 |  | The Go Squad |
+| 620-12.1.28.610.005 | 28:27 |  | The Go Squad |

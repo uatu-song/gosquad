@@ -6,7 +6,8 @@ Places: the Academy. Older codex code: LOC-ACADEMY.
 |---|---|
 | 110 Named | 9 |
 | 200 Fact | 4 |
-| 610 Used | 10 |
+| 210 Looks | 1 |
+| 610 Used | 12 |
 
 ## 110 Named
 
@@ -20,6 +21,12 @@ Places: the Academy. Older codex code: LOC-ACADEMY.
 | 430-1.1.01.200.002 | 1:27 | where he started patrol |  |
 | 430-1.1.03.200.003 | 3:9 | Firas's business |  |
 | 430-1.1.04.200.004 | 4:58 | a recruiting station |  |
+
+## 210 Looks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 430-1.1.30.210.001 | 30:125 | a fireplace nobody used |  |
 
 ## 610 Used
 
@@ -35,3 +42,5 @@ Places: the Academy. Older codex code: LOC-ACADEMY.
 | 430-1.1.16.610.008 | 16:49 |  |  |
 | 430-1.1.21.610.009 | 21:133 |  |  |
 | 430-1.1.22.610.010 | 22:31 | drilled there |  |
+| 430-1.1.30.610.011 | 30:193 |  |  |
+| 430-1.1.30.610.012 | 30:285 |  |  |

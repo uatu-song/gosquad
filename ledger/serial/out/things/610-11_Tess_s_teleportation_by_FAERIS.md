@@ -5,9 +5,9 @@ Abilities: powers.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 1 |
-| 300 Uses ability | 9 |
+| 300 Uses ability | 11 |
 | 310 Ability limit | 3 |
-| 610 Used | 1 |
+| 610 Used | 2 |
 
 ## 200 Fact
 
@@ -28,6 +28,8 @@ Abilities: powers.
 | 610-11.1.22.300.007 | 22:93 | eleven jumps | Tess Whitford, Hand to hand fighting |
 | 610-11.1.22.300.008 | 22:111 | goes back for Victor | Tess Whitford |
 | 610-11.1.22.300.009 | 22:115 | bends the fall | Tess Whitford |
+| 610-11.1.27.300.010 | 27:13 | takes Firas out | Tess Whitford |
+| 610-11.1.27.300.011 | 27:21 |  | Tess Whitford |
 
 ## 310 Ability limit
 
@@ -42,3 +44,4 @@ Abilities: powers.
 | Code | Line | What | With |
 |---|---|---|---|
 | 610-11.1.21.610.001 | 21:103 |  | Tess Whitford |
+| 610-11.1.28.610.002 | 28:3 |  | Tess Whitford |

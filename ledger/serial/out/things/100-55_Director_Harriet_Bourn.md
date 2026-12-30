@@ -4,18 +4,18 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 9 |
-| 110 Named | 101 |
+| 100 On the page | 11 |
+| 110 Named | 116 |
 | 200 Fact | 10 |
 | 210 Looks | 10 |
 | 240 Mind | 6 |
-| 400 Speaks | 126 |
-| 500 Relationship | 7 |
-| 600 Acts | 86 |
+| 400 Speaks | 165 |
+| 500 Relationship | 9 |
+| 600 Acts | 128 |
 | 610 Used | 9 |
-| 620 Knows | 17 |
+| 620 Knows | 21 |
 | 630 Setup | 3 |
-| 800 Theme | 6 |
+| 800 Theme | 7 |
 
 ## 100 On the page
 
@@ -30,10 +30,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-55.1.19.100.007 | 19:121 | lines 121 to 203 |  |
 | 100-55.1.23.100.008 | 23:161 | lines 161 to 237 |  |
 | 100-55.1.24.100.009 | 24:95 | lines 95 to 157 |  |
+| 100-55.1.30.100.010 | 30:29 | lines 29 to 119 |  |
+| 100-55.1.30.100.011 | 30:197 | lines 197 to 281 |  |
 
 ## 110 Named
 
-13:15, 13:31, 13:35, 13:43, 13:53, 13:63, 13:67, 13:73, 13:77, 13:85, 13:89, 13:99, 13:103, 13:113, 13:123, 13:125, 13:139, 13:153, 13:161, 13:169, 13:173, 13:185, 13:191, 13:195, 13:201, 13:207, 13:219, 13:231, 13:239, 13:243, 13:247, 14a:3, 14a:15, 14a:17, 14a:27, 14a:43, 14a:47, 14a:57, 14a:75, 14a:81, 14b:101, 14b:105, 14b:111, 14b:117, 14b:135, 14b:141, 14b:149, 14b:157, 14b:169, 14b:173, 14b:179, 14b:185, 14b:189, 14b:191, 14b:195, 14b:207, 14b:211, 14b:217, 14b:221, 14b:225, 14b:229, 14b:235, 15:1, 15:7, 15:15, 15:25, 15:29, 15:37, 15:43, 15:49, 15:57, 15:59, 15:67, 15:69, 15:81, 15:85, 15:249, 15:311, 15:313, 19:127, 19:143, 19:157, 19:163, 19:173, 20:161, 23:161, 23:165, 23:169, 23:175, 23:183, 23:199, 23:217, 23:221, 23:233, 23:237, 24:95, 24:97, 24:105, 24:137, 24:147, 24:157
+13:15, 13:31, 13:35, 13:43, 13:53, 13:63, 13:67, 13:73, 13:77, 13:85, 13:89, 13:99, 13:103, 13:113, 13:123, 13:125, 13:139, 13:153, 13:161, 13:169, 13:173, 13:185, 13:191, 13:195, 13:201, 13:207, 13:219, 13:231, 13:239, 13:243, 13:247, 14a:3, 14a:15, 14a:17, 14a:27, 14a:43, 14a:47, 14a:57, 14a:75, 14a:81, 14b:101, 14b:105, 14b:111, 14b:117, 14b:135, 14b:141, 14b:149, 14b:157, 14b:169, 14b:173, 14b:179, 14b:185, 14b:189, 14b:191, 14b:195, 14b:207, 14b:211, 14b:217, 14b:221, 14b:225, 14b:229, 14b:235, 15:1, 15:7, 15:15, 15:25, 15:29, 15:37, 15:43, 15:49, 15:57, 15:59, 15:67, 15:69, 15:81, 15:85, 15:249, 15:311, 15:313, 19:127, 19:143, 19:157, 19:163, 19:173, 20:161, 23:161, 23:165, 23:169, 23:175, 23:183, 23:199, 23:217, 23:221, 23:233, 23:237, 24:95, 24:97, 24:105, 24:137, 24:147, 24:157, 30:29, 30:41, 30:49, 30:57, 30:77, 30:85, 30:89, 30:107, 30:113, 30:119, 30:199, 30:205, 30:211, 30:235, 30:263
 
 ## 200 Fact
 
@@ -206,6 +208,45 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-55.1.24.400.124 | 24:105 | We're out of time, |  |
 | 100-55.1.24.400.125 | 24:147 | Is that enough? |  |
 | 100-55.1.24.400.126 | 24:153 | It has to be. |  |
+| 100-55.1.28.400.127 | 28:93 | Confirmed kill? |  |
+| 100-55.1.30.400.128 | 30:31 | Auerbach. Have a seat. |  |
+| 100-55.1.30.400.129 | 30:35 | How are you recovering? |  |
+| 100-55.1.30.400.130 | 30:39 | Good. |  |
+| 100-55.1.30.400.131 | 30:41 | I'm very sorry for your loss. I wanted to make sure I told you that. |  |
+| 100-55.1.30.400.132 | 30:49 | That was quick thinking yesterday, |  |
+| 100-55.1.30.400.133 | 30:51 | Using opposing temporal forces to burn out the Tamois essence while co |  |
+| 100-55.1.30.400.134 | 30:57 | Of course, |  |
+| 100-55.1.30.400.135 | 30:59 | They held their ground against a Terminus-level gravitational anomaly. |  |
+| 100-55.1.30.400.136 | 30:65 | And yet, you let them help. That took guts. Leadership. How did you kn |  |
+| 100-55.1.30.400.137 | 30:71 | Yes, it is. |  |
+| 100-55.1.30.400.138 | 30:77 | That's a hell of a shot in the dark. And your brother— |  |
+| 100-55.1.30.400.139 | 30:89 | It's yours if you want it, |  |
+| 100-55.1.30.400.140 | 30:93 | We don't value that nearly as much as we value what you bring to the t |  |
+| 100-55.1.30.400.141 | 30:101 | Let me know if you ever change your mind. Until then, I trust you can  |  |
+| 100-55.1.30.400.142 | 30:105 | We have no reason to monitor you anymore, Ms. Bacchus. |  |
+| 100-55.1.30.400.143 | 30:111 | One last thing. |  |
+| 100-55.1.30.400.144 | 30:113 | How close did you come to draining all of your life force yesterday? |  |
+| 100-55.1.30.400.145 | 30:119 | Please send in Dr. Ryu, |  |
+| 100-55.1.30.400.146 | 30:199 | Dr. Ryu, come in, |  |
+| 100-55.1.30.400.147 | 30:201 | Are you anxious, doctor? |  |
+| 100-55.1.30.400.148 | 30:205 | It's why I asked, |  |
+| 100-55.1.30.400.149 | 30:209 | No, I understand why you did. |  |
+| 100-55.1.30.400.150 | 30:213 | But we need to discuss what happened with the treatment protocol. |  |
+| 100-55.1.30.400.151 | 30:217 | She lied to us. |  |
+| 100-55.1.30.400.152 | 30:219 | The eighth treatment. The one she told you she'd completed before leav |  |
+| 100-55.1.30.400.153 | 30:225 | Medical analysis confirms she left at approximately one-third cellular |  |
+| 100-55.1.30.400.154 | 30:227 | She walked into a Terminus-level event critically compromised. It's a  |  |
+| 100-55.1.30.400.155 | 30:233 | It was reckless. And effective. |  |
+| 100-55.1.30.400.156 | 30:235 | Which brings me to the second issue. Kain. |  |
+| 100-55.1.30.400.157 | 30:239 | You saw the press conference this morning? |  |
+| 100-55.1.30.400.158 | 30:247 | He's spinning it. Claims the entity at the singularity was a lookalike |  |
+| 100-55.1.30.400.159 | 30:253 | And he has lawyers. And a story that doesn't require the public to bel |  |
+| 100-55.1.30.400.160 | 30:261 | I requested executive clearance to intervene six hours before Auerbach |  |
+| 100-55.1.30.400.161 | 30:263 | Forty-seven minutes ago, |  |
+| 100-55.1.30.400.162 | 30:267 | They wanted plausible deniability. If Auerbach failed, no connection t |  |
+| 100-55.1.30.400.163 | 30:273 | We document everything. We build the file. And we wait. |  |
+| 100-55.1.30.400.164 | 30:277 | For Kain to make a mistake. For the authorization to mean something. F |  |
+| 100-55.1.30.400.165 | 30:281 | In the meantime, we do our job. Monitor cataclysm activity. Track the  |  |
 
 ## 500 Relationship
 
@@ -218,6 +259,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-55.1.15.500.005 | 15:49 |  | Ahdia Bacchus |
 | 100-55.1.15.500.006 | 15:57 |  | Dr. Ryu Matsuda |
 | 100-55.1.19.500.007 | 19:185 | calls her brilliant | Ruth Carter |
+| 100-55.1.30.500.008 | 30:29 |  | Ahdia Bacchus |
+| 100-55.1.30.500.009 | 30:107 | a correct handshake | Ahdia Bacchus |
 
 ## 600 Acts
 
@@ -309,6 +352,48 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-55.1.24.600.084 | 24:105 | changes sides |  |
 | 100-55.1.24.600.085 | 24:147 | asks if it's enough |  |
 | 100-55.1.24.600.086 | 24:153 | "It has to be." |  |
+| 100-55.1.28.600.087 | 28:91 | answers by earpiece |  |
+| 100-55.1.28.600.088 | 28:93 |  |  |
+| 100-55.1.30.600.089 | 30:29 | sent her downtown alone, by Ahdia's account |  |
+| 100-55.1.30.600.090 | 30:31 |  |  |
+| 100-55.1.30.600.091 | 30:35 |  |  |
+| 100-55.1.30.600.092 | 30:39 |  |  |
+| 100-55.1.30.600.093 | 30:41 | gives condolences |  |
+| 100-55.1.30.600.094 | 30:49 |  |  |
+| 100-55.1.30.600.095 | 30:57 |  |  |
+| 100-55.1.30.600.096 | 30:59 |  |  |
+| 100-55.1.30.600.097 | 30:65 | questions her |  |
+| 100-55.1.30.600.098 | 30:71 |  |  |
+| 100-55.1.30.600.099 | 30:77 | raises Firas |  |
+| 100-55.1.30.600.100 | 30:85 | slides the badge over |  |
+| 100-55.1.30.600.101 | 30:89 |  |  |
+| 100-55.1.30.600.102 | 30:93 |  |  |
+| 100-55.1.30.600.103 | 30:101 |  |  |
+| 100-55.1.30.600.104 | 30:105 | says there is no reason to monitor her |  |
+| 100-55.1.30.600.105 | 30:111 |  |  |
+| 100-55.1.30.600.106 | 30:113 | asks how close she came |  |
+| 100-55.1.30.600.107 | 30:119 | calls Ryu |  |
+| 100-55.1.30.600.108 | 30:199 |  |  |
+| 100-55.1.30.600.109 | 30:201 |  |  |
+| 100-55.1.30.600.110 | 30:205 |  |  |
+| 100-55.1.30.600.111 | 30:209 |  |  |
+| 100-55.1.30.600.112 | 30:211 |  |  |
+| 100-55.1.30.600.113 | 30:213 |  |  |
+| 100-55.1.30.600.114 | 30:219 |  |  |
+| 100-55.1.30.600.115 | 30:227 |  |  |
+| 100-55.1.30.600.116 | 30:233 | "And effective." |  |
+| 100-55.1.30.600.117 | 30:235 |  |  |
+| 100-55.1.30.600.118 | 30:239 |  |  |
+| 100-55.1.30.600.119 | 30:243 | shows the podium |  |
+| 100-55.1.30.600.120 | 30:247 |  |  |
+| 100-55.1.30.600.121 | 30:253 |  |  |
+| 100-55.1.30.600.122 | 30:261 |  |  |
+| 100-55.1.30.600.123 | 30:263 |  |  |
+| 100-55.1.30.600.124 | 30:267 |  |  |
+| 100-55.1.30.600.125 | 30:273 | document and wait |  |
+| 100-55.1.30.600.126 | 30:277 |  |  |
+| 100-55.1.30.600.127 | 30:279 | squares the sheet | The authorization that came late |
+| 100-55.1.30.600.128 | 30:281 |  |  |
 
 ## 610 Used
 
@@ -345,6 +430,10 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-55.1.19.620.015 | 19:127 | Ruth's record |  |
 | 100-55.1.19.620.016 | 19:143 |  |  |
 | 100-55.1.19.620.017 | 19:181 | her work |  |
+| 100-55.1.30.620.018 | 30:51 |  |  |
+| 100-55.1.30.620.019 | 30:77 |  |  |
+| 100-55.1.30.620.020 | 30:217 |  |  |
+| 100-55.1.30.620.021 | 30:225 |  |  |
 
 ## 630 Setup
 
@@ -364,3 +453,4 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-55.1.14b.800.004 | 14b:135 |  | Power and what it costs the body |
 | 100-55.1.15.800.005 | 15:27 | hope as a stabilizing asset | Hope and what sustains it |
 | 100-55.1.19.800.006 | 19:163 |  | Power without oversight |
+| 100-55.1.30.800.007 | 30:93 | values her regardless | Worthy vs useful |

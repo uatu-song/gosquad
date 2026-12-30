@@ -4,18 +4,19 @@ Props: artifacts.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 11 |
-| 200 Fact | 10 |
-| 210 Looks | 3 |
+| 110 Named | 16 |
+| 200 Fact | 12 |
+| 210 Looks | 4 |
 | 300 Uses ability | 1 |
 | 600 Acts | 1 |
-| 610 Used | 8 |
+| 610 Used | 18 |
 | 620 Knows | 2 |
 | 630 Setup | 6 |
+| 640 Payoff | 1 |
 
 ## 110 Named
 
-17:181, 17:229, 17:241, 17:255, 23:57, 23:65, 23:69, 23:91, 23:201, 24:65, 24:69
+17:181, 17:229, 17:241, 17:255, 23:57, 23:65, 23:69, 23:91, 23:201, 24:65, 24:69, 27:29, 27:53, 28:5, 28:129, 30:409
 
 ## 200 Fact
 
@@ -31,6 +32,8 @@ Props: artifacts.
 | 320-6.1.22.200.008 | 22:171 | sold to Tess as a clock |  |
 | 320-6.1.23.200.009 | 23:79 | organic, a seed from something vast |  |
 | 320-6.1.23.200.010 | 23:83 | irreversible, rewrites biology |  |
+| 320-6.1.30.200.011 | 30:397 | had fully bonded |  |
+| 320-6.1.30.200.012 | 30:413 | three more in storage |  |
 
 ## 210 Looks
 
@@ -39,6 +42,7 @@ Props: artifacts.
 | 320-6.1.17.210.001 | 17:191 | fist-sized crystal, pulses red to amber |  |
 | 320-6.1.17.210.002 | 17:221 | red light crossing his glasses |  |
 | 320-6.1.21.210.003 | 21:243 | red, gold, red, slower than a heartbeat |  |
+| 320-6.1.28.210.004 | 28:5 | red into gold |  |
 
 ## 300 Uses ability
 
@@ -64,13 +68,23 @@ Props: artifacts.
 | 320-6.1.23.610.006 | 23:41 | integrated | Harding Kain |
 | 320-6.1.23.610.007 | 23:57 |  |  |
 | 320-6.1.24.610.008 | 24:69 |  | Harding Kain |
+| 320-6.1.26.610.009 | 26:5 |  |  |
+| 320-6.1.27.610.010 | 27:25 |  | Harding Kain |
+| 320-6.1.27.610.011 | 27:53 | takes its fee |  |
+| 320-6.1.28.610.012 | 28:129 |  |  |
+| 320-6.1.28.610.013 | 28:163 | collapsing |  |
+| 320-6.1.30.610.014 | 30:51 |  |  |
+| 320-6.1.30.610.015 | 30:251 |  |  |
+| 320-6.1.30.610.016 | 30:397 |  |  |
+| 320-6.1.30.610.017 | 30:409 |  |  |
+| 320-6.1.30.610.018 | 30:411 |  |  |
 
 ## 620 Knows
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 320-6.1.17.620.001 | 17:255 | he has it | The woman on Kain's credenza phone |
-| 320-6.1.17.620.002 | 17:265 |  | The woman on Kain's credenza phone |
+| 320-6.1.17.620.001 | 17:255 | he has it | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
+| 320-6.1.17.620.002 | 17:265 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
 
 ## 630 Setup
 
@@ -82,3 +96,9 @@ Props: artifacts.
 | 320-6.1.22.630.004 | 22:167 | red and gold light |  |
 | 320-6.1.23.630.005 | 23:41 | "the things that left them here" |  |
 | 320-6.1.23.630.006 | 23:79 |  |  |
+
+## 640 Payoff
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 320-6.1.27.640.001 | 27:29 | whole again |  |

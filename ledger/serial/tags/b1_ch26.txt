@@ -1,0 +1,99 @@
+@1-195 ahdia,kain,edgar,ogden,philips,orlansky,ruth;29-29 tess,leah,ben,victor;111-185 firas;195-195 tess,leah,ben,victor
+1 ahdia body barefoot, bleeding down her arm; ahdia,gown wear; mainstreet use
+3 ahdia,avoid theme she does the voiceover from beside herself; ahdia feel detached
+5 kain look twenty-three feet, translucent, coal in a paper lantern; kain body bones moving; heart use; kainsize able still growing; kain fact stopped being human around fifteen feet
+7 fourtanks look ruined CCPD uniforms; ogden look scar through the left eyebrow; philips look thick through the neck; philips fact his hands closed on Ruth's throat; edgar look bald, wet knuckles; orlansky look young, eyes too wide; ryutablet use their faces; opscenter use; ruth,philips bond; ahdia know all four by name; ccpd use
+9 kain act speaks
+11 ahdia feel dry
+13 teen1,teen2 act carried off by someone in black; ahdia body hands shaking
+15 kain act mocks her; gown use
+17 ahdia act models the gown; gown use
+19 ahdia body nearly falls; gown use; ahdia act jokes
+21 philips act hand near his holster; philipsgun use; ahdia body losing blood
+23 kain know she was shot and fell three stories; ahdiashot pay; ahdiadead pay; warehouse use
+25 ahdia act
+27 ahdia body barely standing; kain act
+29 squad,formation use; tess act on the bank cornice; leah act behind the bus; ben act on the fire escape; victor,rebar use; ruth,callouts able; ruth,ruthtac wear; bank,bus use; pharmacy use; squad,liebroken use won't look at Ruth; ahdia know doesn't understand it; smokebelt use
+31 ahdia act stalls with a joke; kain look face shifting
+33 kain know she is stalling
+35 ahdia act banters; ahdia body exhausted
+37 kain act says she's no hero
+39 ahdia,worthy theme "I'm really, really not."
+41 ahdia,worthy theme the truest thing in weeks; ahdia feel cheerful about it; clock when in weeks
+43 seed use cold; ahdia body warm pain
+45 firas,donttell use; ahdia,firas bond he said she was dead inside; ahdia feel hurt; vault use; firascar setup coming fast
+47 ahdia act doesn't look; firascar use
+49 kain act asks what she is; gown use; ahdiadead use
+51 ahdia body cold feet, concussed; gown use
+53 ahdia look red teeth, smiling
+55 ahdia act promises fifteen seconds; clock when fifteen seconds
+57 kain act sends the four; fourtanks act charge
+59 ahdia,timepower able freeze; ahdia feel anger on top
+61 timepower limit cold up the forearms, dearer each time; ahdia body; bodycost theme
+63 ahdia,timepower use moves them a few degrees; ahdia,forceamp able; ahdia act; ogden,edgar,orlansky,philips body frozen, nudged
+65 ahdia,timepower act lets go
+67 forceamp pay the four collide; ogden,edgar,philips,orlansky body knocked down; mainstreet use
+69 ahdia body nose running, cold in the elbows; bodycost theme; ahdia,secrets theme doesn't look at her hand
+71 kain act swings
+73 ahdia,timepower able freeze
+75 ahdia act walks out of the strike; ahdia body heavy, shaking; bus use; ahdia,timepower act lets go
+77 kain act misses; kain,kainsize able fist through pavement; kain body on one knee; mainstreet use
+79 philips,philipsgun use draws
+81 kain act orders him to stop
+83 ahdia,timepower able freeze
+85 ahdia,philipsgun use empties it; ahdia act; ahdia,timepower act lets go
+87 philipsgun use clicks empty; gunsfail use
+89 philips feel bewildered
+91 ahdia body gives out
+93 ahdia body gray vision, on her knees, no air; mainstreet use
+95 kain act grabs and squeezes; ahdia body rib breaks; ahdia,timepower limit can't reach the cold; kain know learned not to swing
+97 kain feel pleased
+99 firascar look gray sedan, dented front quarter; firascar act wrong way up Main Street; mainstreet use
+101 firascar act keeps coming
+103 ahdia act
+105 kain act leans down
+107 ahdia act
+109 firascar act jumps a ramp and hits Kain; firas act; kain body hit
+111 ahdia,pushpower able takes the car and driver with her; pushpower limit never on this little; ahdia body ribs; seed use red; reddoor use; firascar use
+113 ahdia,pushpower use the street held; kain body caught mid-thought; fourtanks body scattered; firascar body hood folded on his shin
+115 ahdia act climbs out of the fist; ahdia body rib, cut-free fall; kain body hand loose
+117 ahdia act goes for the driver; firascar use
+119 firas act was the driver; ahdia,firas bond
+121 firas body dying in a hospital bed, she says; ahdia feel unsurprised
+123 ahdia act pulls him out; firas body lands hard; earpieces use dead earbud; donttell pay he sees her alive; gown wear; ahdia body bleeding heavily
+125 ahdia,avoid theme the voiceover cuts out; ahdia,firas bond
+127 firas,ahdia bond
+129 ahdia,firas bond
+131 firas body bandaged, breathing wrong; ahdia body ribs, arm, bare feet; firas act reads her injuries; firas,ruth bond does what Ruth does
+133 firas act
+135 ahdia feel jokes
+137 firas feel sorry; firas,ahdia bond apologizes; firasshot use; hospital use
+139 ahdia act
+141 ahdia,worthy theme he confirmed the case against herself; ahdia,firas bond not okay; ahdia feel hurt; firas act drove at a kaiju; clock when since she was a kid
+143 weneedtotalk setup; ahdia act
+145 weneedtotalk setup; firas act
+147 weneedtotalk setup
+149 armor1 look black plates, matte panels, worn buckles; firas,armor1 wear; armor1 fact years of use
+151 ahdia act
+153 firas,armor1 wear under his clothes, out of habit
+155 firas fact packs a go-bag; firasleft use
+157 firas act
+159 firas,armor1 use offers it; firas look t-shirt, thin, bandaged; firas,worthy theme the only thing he owned anyone took seriously
+161 gown use; firas act
+163 ahdia act
+165 firasleft use; armor1 use; firas,ahdia bond; ahdia look smaller than he is
+167 ahdia,armor1 use takes it; armor1 look heavy, smells of him; ahdia body left side
+169 ahdia,armor1 wear; ahdia,timepower able changes in no time
+171 armor1 look too big in the shoulders; ahdia,armor1 wear; ahdia body plate over the broken rib, bare feet; firas act; timepower use
+173 ahdia act asks for the team
+175 ruth,callouts able coordinating; squad,formation use; firas body unarmored in a t-shirt; squad act waiting on her signal
+177 ahdia act
+179 firas act
+181 ahdia act
+183 firas act takes the doorway; sandwichplace use; ahdia body small breaths; firas,ahdia bond his opinion of her
+185 ahdia act walks out; ahdia,armor1 wear; ahdia,timepower act lets the street go; ahdia body left side; kain,fourtanks body down
+187 kain act; firascar use steam and glass
+189 ahdia act
+191 ahdia body breath hurts
+193 motto pay Ahdia calls it; ahdia act
+195 motto pay the squad answers; squad act drops off the roofs; bus,bank use; ahdia,squad bond

@@ -4,20 +4,20 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 18 |
-| 110 Named | 154 |
-| 200 Fact | 23 |
+| 100 On the page | 25 |
+| 110 Named | 167 |
+| 200 Fact | 24 |
 | 210 Looks | 6 |
-| 220 Wears | 3 |
-| 230 Body | 18 |
-| 240 Mind | 41 |
-| 300 Uses ability | 20 |
+| 220 Wears | 4 |
+| 230 Body | 19 |
+| 240 Mind | 44 |
+| 300 Uses ability | 22 |
 | 310 Ability limit | 3 |
-| 400 Speaks | 86 |
-| 500 Relationship | 41 |
-| 600 Acts | 49 |
-| 610 Used | 25 |
-| 620 Knows | 13 |
+| 400 Speaks | 93 |
+| 500 Relationship | 43 |
+| 600 Acts | 54 |
+| 610 Used | 29 |
+| 620 Knows | 14 |
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
 | 800 Theme | 26 |
@@ -44,10 +44,17 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.23.100.016 | 23:1 | lines 1 to 237 |  |
 | 100-19.1.24.100.017 | 24:161 | lines 161 to 171 |  |
 | 100-19.1.25.100.018 | 25:1 | lines 1 to 97 |  |
+| 100-19.1.26.100.019 | 26:29 | line 29 |  |
+| 100-19.1.26.100.020 | 26:195 | line 195 |  |
+| 100-19.1.27.100.021 | 27:1 | lines 1 to 55 |  |
+| 100-19.1.29.100.022 | 29:23 | lines 23 to 195 |  |
+| 100-19.1.30.100.023 | 30:125 | lines 125 to 193 |  |
+| 100-19.1.30.100.024 | 30:285 | lines 285 to 319 |  |
+| 100-19.1.30.100.025 | 30:323 | lines 323 to 357 |  |
 
 ## 110 Named
 
-4:61, 4:63, 4:65, 5:46, 5:76, 7:60, 7:65, 8:15, 8:25, 8:34, 9:24, 9:25, 9:26, 9:30, 9:35, 9:41, 9:43, 9:44, 9:45, 9:46, 9:47, 9:49, 9:50, 9:53, 9:59, 9:60, 9:62, 9:63, 9:67, 10:8, 10:9, 10:16, 10:17, 10:21, 10:22, 10:24, 10:26, 10:27, 10:30, 10:33, 10:35, 10:36, 10:38, 10:40, 10:49, 10:51, 10:58, 10:61, 11:6, 12:9, 12:19, 12:25, 12:37, 12:39, 12:49, 12:53, 12:55, 12:69, 12:79, 12:95, 12:99, 12:103, 12:115, 12:169, 14b:77, 14b:93, 14b:111, 14b:113, 16:13, 16:73, 16:75, 16:77, 16:79, 16:83, 16:139, 16:153, 16:155, 18:13, 18:15, 18:17, 18:29, 18:31, 18:35, 18:55, 18:75, 18:101, 18:115, 18:141, 19:61, 20:233, 21:3, 21:25, 21:29, 21:37, 21:57, 21:61, 21:73, 21:97, 21:103, 21:119, 21:123, 21:125, 21:137, 21:147, 21:151, 21:159, 21:175, 21:189, 21:203, 21:221, 21:223, 21:239, 21:243, 21:247, 21:253, 21:273, 21:285, 21:287, 22:1, 22:11, 22:19, 22:21, 22:23, 22:27, 22:45, 22:49, 22:55, 22:61, 22:99, 22:125, 22:129, 22:141, 22:163, 22:167, 22:171, 22:177, 22:185, 23:1, 23:23, 23:31, 23:45, 23:127, 23:155, 23:179, 23:211, 23:215, 23:227, 24:15, 24:165, 25:3, 25:31, 25:33, 25:39, 25:95
+4:61, 4:63, 4:65, 5:46, 5:76, 7:60, 7:65, 8:15, 8:25, 8:34, 9:24, 9:25, 9:26, 9:30, 9:35, 9:41, 9:43, 9:44, 9:45, 9:46, 9:47, 9:49, 9:50, 9:53, 9:59, 9:60, 9:62, 9:63, 9:67, 10:8, 10:9, 10:16, 10:17, 10:21, 10:22, 10:24, 10:26, 10:27, 10:30, 10:33, 10:35, 10:36, 10:38, 10:40, 10:49, 10:51, 10:58, 10:61, 11:6, 12:9, 12:19, 12:25, 12:37, 12:39, 12:49, 12:53, 12:55, 12:69, 12:79, 12:95, 12:99, 12:103, 12:115, 12:169, 14b:77, 14b:93, 14b:111, 14b:113, 16:13, 16:73, 16:75, 16:77, 16:79, 16:83, 16:139, 16:153, 16:155, 18:13, 18:15, 18:17, 18:29, 18:31, 18:35, 18:55, 18:75, 18:101, 18:115, 18:141, 19:61, 20:233, 21:3, 21:25, 21:29, 21:37, 21:57, 21:61, 21:73, 21:97, 21:103, 21:119, 21:123, 21:125, 21:137, 21:147, 21:151, 21:159, 21:175, 21:189, 21:203, 21:221, 21:223, 21:239, 21:243, 21:247, 21:253, 21:273, 21:285, 21:287, 22:1, 22:11, 22:19, 22:21, 22:23, 22:27, 22:45, 22:49, 22:55, 22:61, 22:99, 22:125, 22:129, 22:141, 22:163, 22:167, 22:171, 22:177, 22:185, 23:1, 23:23, 23:31, 23:45, 23:127, 23:155, 23:179, 23:211, 23:215, 23:227, 24:15, 24:165, 25:3, 25:31, 25:33, 25:39, 25:95, 26:29, 27:13, 27:21, 28:3, 28:121, 29:23, 29:145, 30:139, 30:147, 30:165, 30:285, 30:303, 30:325
 
 ## 200 Fact
 
@@ -76,6 +83,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.21.200.021 | 21:125 | reads comments like vitamins |  |
 | 100-19.1.22.200.022 | 22:87 | four years of going around things |  |
 | 100-19.1.22.200.023 | 22:185 | picked the name at nineteen |  |
+| 100-19.1.28.200.024 | 28:3 | was the one who said "we killed them" |  |
 
 ## 210 Looks
 
@@ -95,6 +103,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.12.220.001 | 12:19 |  | Tess's hood |
 | 100-19.1.12.220.002 | 12:25 |  | Tess's hood |
 | 100-19.1.18.220.003 | 18:13 | hood up | Tess's hood |
+| 100-19.1.30.220.004 | 30:325 | hood up | Tess's hood |
 
 ## 230 Body
 
@@ -118,6 +127,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.22.230.016 | 22:185 | hands shaking |  |
 | 100-19.1.23.230.017 | 23:1 | tastes pennies, hides it |  |
 | 100-19.1.24.230.018 | 24:165 | on her knees |  |
+| 100-19.1.28.230.019 | 28:123 | safe | Firas Bacchus |
 
 ## 240 Mind
 
@@ -164,6 +174,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.25.240.039 | 25:3 | rigid |  |
 | 100-19.1.25.240.040 | 25:43 | betrayed |  |
 | 100-19.1.25.240.041 | 25:95 | carries her fury |  |
+| 100-19.1.27.240.042 | 27:41 | shaken |  |
+| 100-19.1.30.240.043 | 30:139 | doubtful |  |
+| 100-19.1.30.240.044 | 30:147 | startled |  |
 
 ## 300 Uses ability
 
@@ -189,6 +202,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.22.300.018 | 22:93 | eleven jumps | Tess's teleportation (by FAERIS), Hand to hand fighting |
 | 100-19.1.22.300.019 | 22:111 | goes back for Victor | Tess's teleportation (by FAERIS) |
 | 100-19.1.22.300.020 | 22:115 | bends the fall | Tess's teleportation (by FAERIS), Parkour and freerunning |
+| 100-19.1.27.300.021 | 27:13 | takes Firas out | Tess's teleportation (by FAERIS) |
+| 100-19.1.27.300.022 | 27:21 |  | Tess's teleportation (by FAERIS) |
 
 ## 310 Ability limit
 
@@ -288,6 +303,13 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.25.400.084 | 25:43 | This whole time? |  |
 | 100-19.1.25.400.085 | 25:45 | You've been working with CADENS. |  |
 | 100-19.1.25.400.086 | 25:47 | You knew. You've been lying. |  |
+| 100-19.1.27.400.087 | 27:3 | see line |  |
+| 100-19.1.27.400.088 | 27:41 | We killed them. |  |
+| 100-19.1.30.400.089 | 30:139 | Right, |  |
+| 100-19.1.30.400.090 | 30:147 | What? Why? |  |
+| 100-19.1.30.400.091 | 30:165 | And what about Ahdia? |  |
+| 100-19.1.30.400.092 | 30:303 | Because there's no one but us, |  |
+| 100-19.1.30.400.093 | 30:339 | see line |  |
 
 ## 500 Relationship
 
@@ -334,6 +356,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.25.500.039 | 25:33 |  | Ahdia Bacchus |
 | 100-19.1.25.500.040 | 25:41 |  | Ruth Carter |
 | 100-19.1.25.500.041 | 25:47 | "You've been lying." | Ruth Carter |
+| 100-19.1.29.500.042 | 29:145 |  | Ben Bukowski |
+| 100-19.1.30.500.043 | 30:165 |  | Ahdia Bacchus |
 
 ## 600 Acts
 
@@ -388,6 +412,11 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.25.600.047 | 25:35 | asks why not before |  |
 | 100-19.1.25.600.048 | 25:39 | stands |  |
 | 100-19.1.25.600.049 | 25:41 | accuses Ruth | The team finds out Ruth lied |
+| 100-19.1.26.600.050 | 26:29 | on the bank cornice |  |
+| 100-19.1.27.600.051 | 27:13 | raises her middle finger |  |
+| 100-19.1.28.600.052 | 28:3 | already translocated out | Firas Bacchus |
+| 100-19.1.29.600.053 | 29:23 | by the bus |  |
+| 100-19.1.30.600.054 | 30:303 |  |  |
 
 ## 610 Used
 
@@ -418,6 +447,10 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.21.610.023 | 21:103 |  | Tess's teleportation (by FAERIS) |
 | 100-19.1.22.610.024 | 22:177 |  | Tess's phone |
 | 100-19.1.23.610.025 | 23:215 |  | Tess's CADENS belt of smoke and flash |
+| 100-19.1.28.610.026 | 28:3 |  | Tess's teleportation (by FAERIS) |
+| 100-19.1.28.610.027 | 28:121 |  |  |
+| 100-19.1.28.610.028 | 28:125 | translocated out | Firas Bacchus |
+| 100-19.1.30.610.029 | 30:139 |  | The squad's ham radios |
 
 ## 620 Knows
 
@@ -434,8 +467,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.22.620.009 | 22:89 | sees Kain at the plinth |  |
 | 100-19.1.22.620.010 | 22:167 | space folding, like hers |  |
 | 100-19.1.25.620.011 | 25:31 | works it out |  |
-| 100-19.1.25.620.012 | 25:39 | catches "CADENS" |  |
+| 100-19.1.25.620.012 | 25:39 | catches the name CADENS |  |
 | 100-19.1.25.620.013 | 25:45 | Ruth works with CADENS |  |
+| 100-19.1.27.620.014 | 27:41 | named as the speaker in chapter 28 |  |
 
 ## 630 Setup
 

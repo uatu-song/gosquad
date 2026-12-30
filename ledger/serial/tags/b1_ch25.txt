@@ -24,7 +24,7 @@ say 93 -
 33 ahdia,tess bond
 35 tess act asks why not before
 37 clock when figured it out about fifteen minutes ago; ahdia fact needed a drone to travel; ahdia body rocks on her heels; opscenter use; ahdia act; drone use
-39 tess know catches "CADENS"; tess act stands
+39 tess know catches the name CADENS; tess act stands
 41 tess,liebroken act accuses Ruth; tess,ruth bond
 43 tess feel betrayed
 45 tess know Ruth works with CADENS; liebroken pay; liaison use

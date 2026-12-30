@@ -7,6 +7,7 @@ Story: setups and payoffs.
 | 200 Fact | 4 |
 | 610 Used | 2 |
 | 630 Setup | 2 |
+| 640 Payoff | 1 |
 
 ## 200 Fact
 
@@ -30,3 +31,9 @@ Story: setups and payoffs.
 |---|---|---|---|
 | 710-29.1.15.630.001 | 15:115 |  |  |
 | 710-29.1.15.630.002 | 15:117 | "It's replacing parts of you." |  |
+
+## 640 Payoff
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-29.1.29.640.001 | 29:71 |  |  |

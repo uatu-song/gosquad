@@ -4,7 +4,7 @@ Themes. Older codex code: THM-SECRETS-AND-THEIR-COST.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 46 |
+| 800 Theme | 51 |
 
 ## 800 Theme
 
@@ -56,3 +56,8 @@ Themes. Older codex code: THM-SECRETS-AND-THEIR-COST.
 | 810-4.1.25.800.044 | 25:65 | "I asked her not to." | Ahdia Bacchus |
 | 810-4.1.25.800.045 | 25:69 |  | Ahdia Bacchus |
 | 810-4.1.25.800.046 | 25:85 |  | Ruth Carter |
+| 810-4.1.26.800.047 | 26:69 | doesn't look at her hand | Ahdia Bacchus |
+| 810-4.1.28.800.048 | 28:33 | lies that she can run | Ahdia Bacchus |
+| 810-4.1.29.800.049 | 29:103 |  | Ahdia Bacchus |
+| 810-4.1.30.800.050 | 30:115 |  | Ahdia Bacchus |
+| 810-4.1.30.800.051 | 30:217 | "She lied to us." | Ahdia Bacchus |

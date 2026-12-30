@@ -4,18 +4,18 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 17 |
-| 110 Named | 126 |
+| 100 On the page | 25 |
+| 110 Named | 147 |
 | 200 Fact | 12 |
-| 210 Looks | 7 |
+| 210 Looks | 8 |
 | 220 Wears | 6 |
-| 230 Body | 15 |
-| 240 Mind | 39 |
-| 300 Uses ability | 32 |
-| 400 Speaks | 85 |
-| 500 Relationship | 45 |
-| 600 Acts | 46 |
-| 610 Used | 21 |
+| 230 Body | 16 |
+| 240 Mind | 42 |
+| 300 Uses ability | 33 |
+| 400 Speaks | 94 |
+| 500 Relationship | 53 |
+| 600 Acts | 57 |
+| 610 Used | 22 |
 | 620 Knows | 6 |
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
@@ -42,10 +42,18 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.23.100.015 | 23:1 | lines 1 to 237 |  |
 | 100-21.1.24.100.016 | 24:161 | lines 161 to 171 |  |
 | 100-21.1.25.100.017 | 25:1 | lines 1 to 97 |  |
+| 100-21.1.26.100.018 | 26:29 | line 29 |  |
+| 100-21.1.26.100.019 | 26:195 | line 195 |  |
+| 100-21.1.27.100.020 | 27:1 | lines 1 to 55 |  |
+| 100-21.1.28.100.021 | 28:1 | lines 1 to 169 |  |
+| 100-21.1.29.100.022 | 29:1 | lines 1 to 195 |  |
+| 100-21.1.30.100.023 | 30:125 | lines 125 to 193 |  |
+| 100-21.1.30.100.024 | 30:285 | lines 285 to 319 |  |
+| 100-21.1.30.100.025 | 30:323 | lines 323 to 357 |  |
 
 ## 110 Named
 
-4:61, 4:63, 7:61, 7:66, 8:19, 8:29, 8:38, 9:21, 9:23, 9:30, 9:31, 9:33, 9:37, 9:39, 9:41, 9:42, 9:46, 9:50, 9:51, 9:52, 9:54, 9:58, 9:61, 9:65, 9:69, 10:23, 10:24, 10:25, 10:27, 10:30, 10:32, 10:33, 10:35, 10:36, 10:39, 10:40, 10:46, 11:6, 11:7, 11:10, 11:11, 11:14, 11:17, 11:24, 11:30, 11:33, 11:41, 11:43, 11:50, 11:51, 12:21, 12:35, 12:61, 12:63, 12:67, 12:85, 12:87, 12:107, 12:173, 14b:111, 16:47, 16:49, 16:53, 18:9, 18:15, 18:23, 18:29, 18:67, 18:81, 18:103, 18:111, 19:61, 20:233, 21:11, 21:25, 21:33, 21:47, 21:57, 21:71, 21:81, 21:97, 21:101, 21:115, 21:123, 21:129, 21:135, 21:139, 21:147, 21:195, 21:207, 21:213, 21:219, 21:237, 21:243, 21:249, 21:267, 21:281, 22:7, 22:19, 22:21, 22:27, 22:47, 22:49, 22:51, 22:63, 22:65, 22:69, 22:73, 22:93, 22:107, 22:131, 22:155, 22:175, 23:1, 23:11, 23:43, 23:85, 23:141, 23:145, 23:181, 23:211, 24:163, 24:165, 25:11, 25:83, 25:95
+4:61, 4:63, 7:61, 7:66, 8:19, 8:29, 8:38, 9:21, 9:23, 9:30, 9:31, 9:33, 9:37, 9:39, 9:41, 9:42, 9:46, 9:50, 9:51, 9:52, 9:54, 9:58, 9:61, 9:65, 9:69, 10:23, 10:24, 10:25, 10:27, 10:30, 10:32, 10:33, 10:35, 10:36, 10:39, 10:40, 10:46, 11:6, 11:7, 11:10, 11:11, 11:14, 11:17, 11:24, 11:30, 11:33, 11:41, 11:43, 11:50, 11:51, 12:21, 12:35, 12:61, 12:63, 12:67, 12:85, 12:87, 12:107, 12:173, 14b:111, 16:47, 16:49, 16:53, 18:9, 18:15, 18:23, 18:29, 18:67, 18:81, 18:103, 18:111, 19:61, 20:233, 21:11, 21:25, 21:33, 21:47, 21:57, 21:71, 21:81, 21:97, 21:101, 21:115, 21:123, 21:129, 21:135, 21:139, 21:147, 21:195, 21:207, 21:213, 21:219, 21:237, 21:243, 21:249, 21:267, 21:281, 22:7, 22:19, 22:21, 22:27, 22:47, 22:49, 22:51, 22:63, 22:65, 22:69, 22:73, 22:93, 22:107, 22:131, 22:155, 22:175, 23:1, 23:11, 23:43, 23:85, 23:141, 23:145, 23:181, 23:211, 24:163, 24:165, 25:11, 25:83, 25:95, 26:29, 27:11, 28:5, 28:21, 28:27, 28:39, 28:53, 28:55, 28:57, 28:71, 29:23, 29:43, 29:145, 30:133, 30:169, 30:175, 30:177, 30:295, 30:305, 30:317, 30:325
 
 ## 200 Fact
 
@@ -75,6 +83,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.21.210.005 | 21:57 | walks like a fighter |  |
 | 100-21.1.21.210.006 | 21:97 | weight on one hip, eyebrow |  |
 | 100-21.1.22.210.007 | 22:27 | crosses in one piece of movement |  |
+| 100-21.1.30.210.008 | 30:325 | skating pads strapped over |  |
 
 ## 220 Wears
 
@@ -106,6 +115,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.23.230.013 | 23:141 | still barefoot |  |
 | 100-21.1.24.230.014 | 24:165 | pulled off the asphalt |  |
 | 100-21.1.25.230.015 | 25:83 | holding her ribs |  |
+| 100-21.1.28.230.016 | 28:57 | lands on her shoulder |  |
 
 ## 240 Mind
 
@@ -150,6 +160,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.22.240.037 | 22:131 | laughs |  |
 | 100-21.1.23.240.038 | 23:181 | likes the chair |  |
 | 100-21.1.25.240.039 | 25:11 | panicked |  |
+| 100-21.1.28.240.040 | 28:71 | stricken | Ben Bukowski |
+| 100-21.1.30.240.041 | 30:295 | moved |  |
+| 100-21.1.30.240.042 | 30:317 | hopeful |  |
 
 ## 300 Uses ability
 
@@ -187,6 +200,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.22.300.030 | 22:27 | slings her across the room | Ben Bukowski, Squad formations, Parkour and freerunning |
 | 100-21.1.22.300.031 | 22:29 | heel to the sternum | Hand to hand fighting |
 | 100-21.1.22.300.032 | 22:47 | off the bookcase | Victor Hernandez, Ben Bukowski, Squad formations, Parkour and freerunning |
+| 100-21.1.27.300.033 | 27:11 |  | Leah's speed charge (by Ahdia and FAERIS) |
 
 ## 400 Speaks
 
@@ -277,6 +291,15 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.25.400.083 | 25:11 | What the hell is going on? Are we dead? We're dead, right? |  |
 | 100-21.1.25.400.084 | 25:15 | Oh yeah? How do you know? |  |
 | 100-21.1.25.400.085 | 25:83 | Can we? |  |
+| 100-21.1.27.400.086 | 27:3 | see line |  |
+| 100-21.1.30.400.087 | 30:133 | Lot of good it did you, |  |
+| 100-21.1.30.400.088 | 30:171 | Ruth . . . |  |
+| 100-21.1.30.400.089 | 30:175 | You've been holding us together, |  |
+| 100-21.1.30.400.090 | 30:177 | You're the one who made sure we all got out. You organized the chain.  |  |
+| 100-21.1.30.400.091 | 30:295 | How can we say no to that? |  |
+| 100-21.1.30.400.092 | 30:299 | We keep up the fight. We stay vigilant. We stay ready. |  |
+| 100-21.1.30.400.093 | 30:317 | Oh, my, |  |
+| 100-21.1.30.400.094 | 30:339 | see line |  |
 
 ## 500 Relationship
 
@@ -327,6 +350,14 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.25.500.043 | 25:11 | grips his sleeve | Ben Bukowski |
 | 100-21.1.25.500.044 | 25:17 | flirts at the end of the world | Victor Hernandez |
 | 100-21.1.25.500.045 | 25:83 | doubts her | Ruth Carter |
+| 100-21.1.28.500.046 | 28:53 | runs to him | Victor Hernandez |
+| 100-21.1.28.500.047 | 28:57 |  | Victor Hernandez |
+| 100-21.1.29.500.048 | 29:23 | carries him | Victor Hernandez |
+| 100-21.1.29.500.049 | 29:145 |  | Victor Hernandez, Ben Bukowski |
+| 100-21.1.30.500.050 | 30:133 | teases | Victor Hernandez |
+| 100-21.1.30.500.051 | 30:171 |  | Ruth Carter |
+| 100-21.1.30.500.052 | 30:175 | holding them together | Ruth Carter |
+| 100-21.1.30.500.053 | 30:177 | thanks her | Ruth Carter |
 
 ## 600 Acts
 
@@ -378,6 +409,17 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.23.600.044 | 23:181 |  |  |
 | 100-21.1.25.600.045 | 25:15 |  |  |
 | 100-21.1.25.600.046 | 25:95 |  |  |
+| 100-21.1.26.600.047 | 26:29 | behind the bus |  |
+| 100-21.1.28.600.048 | 28:5 | back off | Victor Hernandez |
+| 100-21.1.28.600.049 | 28:19 | knocks her clear |  |
+| 100-21.1.28.600.050 | 28:21 | tackles Ahdia out |  |
+| 100-21.1.28.600.051 | 28:27 | draws him | Hand to hand fighting |
+| 100-21.1.28.600.052 | 28:39 | changes direction |  |
+| 100-21.1.28.600.053 | 28:53 |  |  |
+| 100-21.1.28.600.054 | 28:57 | rolls under the hand |  |
+| 100-21.1.29.600.055 | 29:43 | try to reach her | Ruth Carter |
+| 100-21.1.30.600.056 | 30:169 |  |  |
+| 100-21.1.30.600.057 | 30:299 |  |  |
 
 ## 610 Used
 
@@ -404,6 +446,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.22.610.019 | 22:47 |  | The chair armrests |
 | 100-21.1.22.610.020 | 22:49 |  | The drape |
 | 100-21.1.22.610.021 | 22:65 | a rifle as leverage | The mansion guards' weapons |
+| 100-21.1.28.610.022 | 28:39 | derby instinct | Caledonia Roller Derby team |
 
 ## 620 Knows
 

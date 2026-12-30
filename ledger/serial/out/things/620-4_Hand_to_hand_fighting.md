@@ -4,7 +4,8 @@ Abilities: trained skills.
 
 | Concept | Book 1 count |
 |---|---|
-| 300 Uses ability | 31 |
+| 300 Uses ability | 33 |
+| 600 Acts | 1 |
 
 ## 300 Uses ability
 
@@ -41,3 +42,11 @@ Abilities: trained skills.
 | 620-4.1.22.300.029 | 22:45 | in the clear against rifles | The Go Squad |
 | 620-4.1.22.300.030 | 22:49 | bookcase | Ben Bukowski |
 | 620-4.1.22.300.031 | 22:93 | eleven jumps | Tess Whitford, Tess's teleportation (by FAERIS) |
+| 620-4.1.27.300.032 | 27:11 | goes through his guard | Ben Bukowski, Ruth Carter |
+| 620-4.1.27.300.033 | 27:21 | restraint hold | Ben Bukowski |
+
+## 600 Acts
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 620-4.1.28.600.001 | 28:27 | draws him | Leah Turner |

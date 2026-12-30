@@ -5,11 +5,12 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 10 |
-| 200 Fact | 12 |
+| 200 Fact | 14 |
 | 210 Looks | 7 |
+| 310 Ability limit | 2 |
 | 500 Relationship | 1 |
 | 600 Acts | 8 |
-| 610 Used | 14 |
+| 610 Used | 22 |
 | 620 Knows | 1 |
 | 630 Setup | 2 |
 
@@ -33,6 +34,8 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 | 320-4.1.15.200.010 | 15:115 | wired into her heart, nerves and skeleton |  |
 | 320-4.1.16.200.011 | 16:5 | cold, never warms |  |
 | 320-4.1.16.200.012 | 16:163 | colder, heavier |  |
+| 320-4.1.30.200.013 | 30:281 | there are Seed-bearers to track |  |
+| 320-4.1.30.200.014 | 30:431 | scattered on purpose to see what happens |  |
 
 ## 210 Looks
 
@@ -45,6 +48,13 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 | 320-4.1.24.210.005 | 24:9 | blue light |  |
 | 320-4.1.24.210.006 | 24:109 | red for the first time |  |
 | 320-4.1.24.210.007 | 24:161 | blue again |  |
+
+## 310 Ability limit
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 320-4.1.29.310.001 | 29:69 | "the wire was not rated for this" | Pushing and pulling at once |
+| 320-4.1.29.310.002 | 29:89 | has no Seed | Firas Bacchus |
 
 ## 500 Relationship
 
@@ -83,6 +93,14 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 | 320-4.1.23.610.012 | 23:79 |  |  |
 | 320-4.1.24.610.013 | 24:5 | nothing answers, then it leans | Ahdia Bacchus |
 | 320-4.1.24.610.014 | 24:171 |  | The hospital gown |
+| 320-4.1.26.610.015 | 26:43 | cold |  |
+| 320-4.1.26.610.016 | 26:111 | red |  |
+| 320-4.1.28.610.017 | 28:15 | reaches | Ahdia Bacchus |
+| 320-4.1.28.610.018 | 28:75 |  |  |
+| 320-4.1.29.610.019 | 29:55 | asks for the red | Ahdia Bacchus |
+| 320-4.1.30.610.020 | 30:75 | channels through her only |  |
+| 320-4.1.30.610.021 | 30:91 |  |  |
+| 320-4.1.30.610.022 | 30:429 |  |  |
 
 ## 620 Knows
 

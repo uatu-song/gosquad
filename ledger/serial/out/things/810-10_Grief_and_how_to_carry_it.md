@@ -4,7 +4,7 @@ Themes. Older codex code: THM-GRIEF-AND-HOW-TO-CARRY-IT.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 23 |
+| 800 Theme | 27 |
 
 ## 800 Theme
 
@@ -33,3 +33,7 @@ Themes. Older codex code: THM-GRIEF-AND-HOW-TO-CARRY-IT.
 | 810-10.1.14a.800.021 | 14a:117 | "I can't do this again" | Ahdia Bacchus |
 | 810-10.1.14b.800.022 | 14b:177 |  | Ahdia Bacchus |
 | 810-10.1.24.800.023 | 24:19 |  | Ahdia Bacchus |
+| 810-10.1.29.800.024 | 29:195 |  | Ahdia Bacchus |
+| 810-10.1.30.800.025 | 30:83 | "Don't analyze that." | Ahdia Bacchus |
+| 810-10.1.30.800.026 | 30:183 | can't say his name | Ruth Carter |
+| 810-10.1.30.800.027 | 30:185 |  | Ruth Carter |

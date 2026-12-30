@@ -12,7 +12,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 400 Speaks | 35 |
 | 500 Relationship | 10 |
 | 600 Acts | 21 |
-| 610 Used | 4 |
+| 610 Used | 6 |
 | 620 Knows | 6 |
 | 630 Setup | 1 |
 | 800 Theme | 4 |
@@ -148,6 +148,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-32.1.17.610.002 | 17:15 |  | The CLASSIFIED folder |
 | 100-32.1.17.610.003 | 17:81 |  | The VULNERABILITIES document |
 | 100-32.1.17.610.004 | 17:131 | barely touched | Whitford's scotch |
+| 100-32.1.30.610.005 | 30:161 |  |  |
+| 100-32.1.30.610.006 | 30:163 |  |  |
 
 ## 620 Knows
 

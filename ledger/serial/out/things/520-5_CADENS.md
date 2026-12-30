@@ -4,18 +4,18 @@ Organizations: police, military, government. Older codex code: ORG-CADENS.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 32 |
+| 110 Named | 36 |
 | 200 Fact | 18 |
 | 500 Relationship | 3 |
 | 600 Acts | 2 |
-| 610 Used | 3 |
+| 610 Used | 7 |
 | 620 Knows | 4 |
 | 630 Setup | 4 |
-| 800 Theme | 7 |
+| 800 Theme | 13 |
 
 ## 110 Named
 
-13:15, 13:43, 13:53, 14a:9, 14a:17, 14a:43, 14b:179, 14b:205, 15:131, 15:163, 15:179, 15:189, 15:309, 17:29, 17:51, 17:63, 17:79, 17:135, 17:155, 17:159, 17:297, 17:299, 19:107, 19:109, 19:127, 20:57, 20:111, 20:119, 23:37, 25:37, 25:45, 25:61
+13:15, 13:43, 13:53, 14a:9, 14a:17, 14a:43, 14b:179, 14b:205, 15:131, 15:163, 15:179, 15:189, 15:309, 17:29, 17:51, 17:63, 17:79, 17:135, 17:155, 17:159, 17:297, 17:299, 19:107, 19:109, 19:127, 20:57, 20:111, 20:119, 23:37, 25:37, 25:45, 25:61, 30:93, 30:101, 30:267, 30:425
 
 ## 200 Fact
 
@@ -62,13 +62,17 @@ Organizations: police, military, government. Older codex code: ORG-CADENS.
 | 520-5.1.13.610.001 | 13:15 | named |  |
 | 520-5.1.13.610.002 | 13:153 |  |  |
 | 520-5.1.17.610.003 | 17:135 |  |  |
+| 520-5.1.30.610.004 | 30:87 |  |  |
+| 520-5.1.30.610.005 | 30:93 |  |  |
+| 520-5.1.30.610.006 | 30:361 |  |  |
+| 520-5.1.30.610.007 | 30:425 |  |  |
 
 ## 620 Knows
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 520-5.1.17.620.001 | 17:29 |  | Harding Kain |
-| 520-5.1.17.620.002 | 17:299 |  | The woman on Kain's credenza phone |
+| 520-5.1.17.620.002 | 17:299 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
 | 520-5.1.19.620.003 | 19:127 |  | Ruth Carter |
 | 520-5.1.23.620.004 | 23:37 |  | The Go Squad |
 
@@ -92,3 +96,9 @@ Organizations: police, military, government. Older codex code: ORG-CADENS.
 | 520-5.1.23.800.005 | 23:207 |  | Institutions fail the people they serve |
 | 520-5.1.23.800.006 | 23:211 |  | Institutions fail the people they serve |
 | 520-5.1.23.800.007 | 23:237 |  | Institutions fail the people they serve |
+| 520-5.1.28.800.008 | 28:103 | "We stopped waiting." | Institutions fail the people they serve |
+| 520-5.1.30.800.009 | 30:47 | sympathy like a form | Institutions fail the people they serve |
+| 520-5.1.30.800.010 | 30:263 |  | Institutions fail the people they serve |
+| 520-5.1.30.800.011 | 30:265 | "They wanted us hamstrung." | Institutions fail the people they serve |
+| 520-5.1.30.800.012 | 30:361 | wait for the right signature | Institutions fail the people they serve |
+| 520-5.1.30.800.013 | 30:363 | "Nobody down there was going to get to him tonight." | Institutions fail the people they serve |

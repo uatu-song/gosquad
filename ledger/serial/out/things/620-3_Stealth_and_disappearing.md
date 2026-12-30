@@ -6,6 +6,7 @@ Abilities: trained skills.
 |---|---|
 | 300 Uses ability | 18 |
 | 310 Ability limit | 1 |
+| 610 Used | 1 |
 
 ## 300 Uses ability
 
@@ -35,3 +36,9 @@ Abilities: trained skills.
 | Code | Line | What | With |
 |---|---|---|---|
 | 620-3.1.01.310.001 | 1:59 | no real way to vanish, so an Irish exit | Firas Bacchus |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 620-3.1.30.610.001 | 30:181 |  |  |

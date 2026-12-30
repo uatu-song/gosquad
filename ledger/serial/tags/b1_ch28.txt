@@ -1,0 +1,100 @@
+@1-169 ahdia,ruth,victor,leah,ben;1-81 kain;5-5 kain;83-169 mack,mackteam;113-125 medicop
+say 23 -
+say 25 -
+say 35 -
+say 37 -
+say 51 -
+say 61 victor
+say 115 medicop
+say 123 medicop
+say 125 medicop
+say 131 -
+say 139 -
+say 157 singop
+say 159 singop
+say 163 -
+1 ahdia body legs give out, gray vision; ahdia,armor1 wear
+3 ogden,philips,edgar,orlansky body husks; tess fact was the one who said "we killed them"; tess,firas act already translocated out; tess,teleport use; ahdia know; squad,nokill use
+5 kain look forty feet, clear skin, bones cracking; kain,kainsize able still growing; heart look red into gold; leah,victor act back off
+7 ruth act
+9 ruth act lifts her; ruth,ahdia bond
+11 ruth act
+13 kain act swings
+15 ahdia,seed use reaches
+17 timepower limit nothing comes back; ahdia body spent; ahdia know what it cost; armor1 use
+19 leah act knocks her clear
+21 kain,kainsize able craters the street; leah act tackles Ahdia out; mainstreet use
+23 squad act an untagged shout
+25 squad,tactics able an untagged shout
+27 leah,fighting act draws him; victor,ben act spread out; squad,formation use; pharmacy use
+29 ruth act hauls her up; armor1 use
+31 ruth act
+33 ahdia,secrets theme lies that she can run; ruth know
+35 squad act an untagged shout
+37 squad act an untagged shout
+39 kain act grabs at Leah; leah,derby use derby instinct; leah act changes direction
+41 victor,rebar use bounces; victor body shock in his shoulders; kain,kainsize able
+43 victor feel desperate
+45 victor feel grief
+47 victor act
+49 kain act backhands Victor; victor body thrown thirty feet into the pharmacy; pharmacy use
+51 squad act an untagged cry
+53 leah,victor bond runs to him; leah act
+55 ruth act
+57 leah act rolls under the hand; leah body lands on her shoulder; victor body breathing; leah,victor bond
+59 victor body okay, barely
+61 victor act
+63 ben act tackles them all clear; kain act misses
+65 kain act
+67 kain fact his voice hums the glass; pharmacy use
+69 kain act gloats; fragments4 use
+71 ahdia,squad bond; ben,leah feel stricken; victor body down; ben act; mainstreet use
+73 ahdia act reaches again
+75 ahdia,timepower limit a flicker, nothing slows; seed use; ruth act runs; ahdia feel helpless; clock when an hour ago
+77 missile setup
+79 missile use hits Kain's chest; kain body struck
+81 missile use; kain body falls; mainstreet use; ahdia body thrown on her side
+83 mackteam look twenty, black kit, long guns; opsguns use; mackteam act ring the crater
+85 mack act; ahdia,mack bond met underground; mack look dry then, now in the street; opscenter use
+87 mack act reports to Bourn
+89 mack act
+91 bourn act answers by earpiece; earpieces use
+93 bourn act
+95 mack act
+97 kain body reported dead
+99 mack feel flat
+101 warrant pay he engaged without it; overseer use; mack act
+103 pentagon,secdef use; cadens,instfail theme "We stopped waiting."; mack act; warrant pay
+105 mack act
+107 mack,ordinary theme; mack feel sure
+109 ahdia body sits down, breath too fast; kain body in the crater
+111 kain body dead, she thinks; ahdia feel "They'd won."
+113 medicop act; medbag use
+115 medicop act
+117 ruth,medicine able
+119 ruth,ahdia bond; ruth act
+121 ruth,firas bond asks where he is; tess use
+123 firas,tess body safe; medicop act
+125 tess,firas use translocated out; translocation use
+127 mainstreet act the ground moves
+129 kain body folding toward the Heart; heart use; powersingularity setup
+131 mackteam act an untagged cry
+133 mack act
+135 mack act
+137 mackteam act regroup
+139 mackteam act an untagged shout
+141 kain body collapses to a point; powersingularity look basketball-sized, two feet up, cold
+143 ahdia feel confused
+145 ruth,ahdia bond
+147 ruth know doesn't know
+149 ruth act
+151 ruth act
+153 powersingularity act pulls
+155 powersingularity act takes debris; rebar use swallowed
+157 powersingularity use; singop act
+159 singop act; powersingularity use
+161 ahdia body dragged; ruth act hauls her; armor1 wear
+163 heart use collapsing; mackteam act an untagged call
+165 bank use; ahdia act looks past it
+167 bank body leaning, windows out
+169 bank setup about to fall; mainstreet use; ahdia know everyone is under it

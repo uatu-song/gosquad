@@ -4,15 +4,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 2 |
-| 400 Speaks | 8 |
+| 110 Named | 3 |
+| 400 Speaks | 9 |
 | 500 Relationship | 1 |
-| 600 Acts | 2 |
-| 800 Theme | 2 |
+| 600 Acts | 3 |
+| 610 Used | 1 |
+| 800 Theme | 3 |
 
 ## 110 Named
 
-1:6, 9:8
+1:6, 9:8, 30:125
 
 ## 400 Speaks
 
@@ -26,6 +27,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-3.1.09.400.006 | 9:12 | The only crime I see Mr. Kain committing is being a hard working Ameri |  |
 | 100-3.1.09.400.007 | 9:14 | He asks the big questions that matter, like questions of whether statu |  |
 | 100-3.1.09.400.008 | 9:16 | This does seem like a turning point, not just on the right but on the  |  |
+| 100-3.1.30.400.009 | 30:125 | Welcome to Carl Tucker Tonight, |  |
 
 ## 500 Relationship
 
@@ -39,6 +41,13 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|---|---|
 | 100-3.1.09.600.001 | 9:12 | praises him |  |
 | 100-3.1.09.600.002 | 9:14 | defends statues |  |
+| 100-3.1.30.600.003 | 30:125 |  |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-3.1.30.610.001 | 30:127 |  |  |
 
 ## 800 Theme
 
@@ -46,3 +55,4 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|---|---|
 | 100-3.1.01.800.001 | 1:16 | crime sold as fear | Fear sold as safety |
 | 100-3.1.09.800.002 | 9:16 | "thugs with Uzis" | Fear sold as safety |
+| 100-3.1.30.800.003 | 30:125 |  | Fear sold as safety |

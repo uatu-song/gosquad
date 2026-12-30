@@ -5,6 +5,7 @@ Story: setups and payoffs.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 1 |
+| 610 Used | 1 |
 | 630 Setup | 5 |
 
 ## 200 Fact
@@ -12,6 +13,12 @@ Story: setups and payoffs.
 | Code | Line | What | With |
 |---|---|---|---|
 | 710-51.1.23.200.001 | 23:99 | sixty percent he completes |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-51.1.27.610.001 | 27:53 |  |  |
 
 ## 630 Setup
 

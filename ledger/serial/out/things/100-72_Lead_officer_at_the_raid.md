@@ -1,0 +1,20 @@
+# 100-72 Lead officer at the raid
+
+People, one number each, named or not (thugs, bystanders, voices).
+
+| Concept | Book 1 count |
+|---|---|
+| 100 On the page | 1 |
+| 230 Body | 1 |
+
+## 100 On the page
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-72.1.16.100.001 | 16:83 | line 83 |  |
+
+## 230 Body
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-72.1.16.230.001 | 16:83 | zip-tied to a bench |  |

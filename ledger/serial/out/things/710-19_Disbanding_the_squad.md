@@ -5,7 +5,7 @@ Story: setups and payoffs.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 1 |
-| 610 Used | 2 |
+| 610 Used | 3 |
 | 640 Payoff | 1 |
 
 ## 600 Acts
@@ -20,6 +20,7 @@ Story: setups and payoffs.
 |---|---|---|---|
 | 710-19.1.12.610.001 | 12:37 |  |  |
 | 710-19.1.12.610.002 | 12:39 |  |  |
+| 710-19.1.30.610.003 | 30:145 |  |  |
 
 ## 640 Payoff
 

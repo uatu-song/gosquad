@@ -5,7 +5,7 @@ Themes. Older codex code: THM-SURVEILLANCE-AND-BEING-WATCHED.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 3 |
-| 800 Theme | 42 |
+| 800 Theme | 43 |
 
 ## 610 Used
 
@@ -61,3 +61,4 @@ Themes. Older codex code: THM-SURVEILLANCE-AND-BEING-WATCHED.
 | 810-8.1.23.800.040 | 23:179 |  | CADENS |
 | 810-8.1.23.800.041 | 23:181 |  | Victor Hernandez |
 | 810-8.1.23.800.042 | 23:183 |  | The Go Squad |
+| 810-8.1.30.800.043 | 30:103 |  | Ahdia Bacchus |

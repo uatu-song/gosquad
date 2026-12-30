@@ -5,7 +5,7 @@ Themes. Older codex code: THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 1 |
-| 800 Theme | 33 |
+| 800 Theme | 41 |
 
 ## 610 Used
 
@@ -50,3 +50,11 @@ Themes. Older codex code: THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE.
 | 810-2.1.23.800.031 | 23:207 |  | CADENS |
 | 810-2.1.23.800.032 | 23:211 |  | CADENS |
 | 810-2.1.23.800.033 | 23:237 |  | CADENS |
+| 810-2.1.28.800.034 | 28:103 | "We stopped waiting." | CADENS |
+| 810-2.1.30.800.035 | 30:47 | sympathy like a form | CADENS |
+| 810-2.1.30.800.036 | 30:263 |  | CADENS |
+| 810-2.1.30.800.037 | 30:265 | "They wanted us hamstrung." | CADENS |
+| 810-2.1.30.800.038 | 30:267 | plausible deniability |  |
+| 810-2.1.30.800.039 | 30:277 |  |  |
+| 810-2.1.30.800.040 | 30:361 | wait for the right signature | CADENS |
+| 810-2.1.30.800.041 | 30:363 | "Nobody down there was going to get to him tonight." | CADENS |

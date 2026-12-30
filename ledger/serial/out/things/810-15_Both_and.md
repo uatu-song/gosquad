@@ -4,7 +4,7 @@ Themes. Older codex code: THM-BOTH-AND.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 5 |
+| 800 Theme | 6 |
 
 ## 800 Theme
 
@@ -15,3 +15,4 @@ Themes. Older codex code: THM-BOTH-AND.
 | 810-15.1.14b.800.003 | 14b:49 | "neither one canceled the other" | Ahdia Bacchus |
 | 810-15.1.16.800.004 | 16:131 | FAERIS or Ruth herself, both left standing | Ruth's callouts |
 | 810-15.1.25.800.005 | 25:91 | "a liar with a plan beat four honest people without one" | Ruth Carter |
+| 810-15.1.29.800.006 | 29:67 |  | Ahdia Bacchus |

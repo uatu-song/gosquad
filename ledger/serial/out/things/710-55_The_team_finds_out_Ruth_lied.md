@@ -5,6 +5,7 @@ Story: setups and payoffs.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 1 |
+| 610 Used | 1 |
 | 640 Payoff | 2 |
 
 ## 600 Acts
@@ -12,6 +13,12 @@ Story: setups and payoffs.
 | Code | Line | What | With |
 |---|---|---|---|
 | 710-55.1.25.600.001 | 25:41 | accuses Ruth | Tess Whitford |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-55.1.26.610.001 | 26:29 | won't look at Ruth | The Go Squad |
 
 ## 640 Payoff
 

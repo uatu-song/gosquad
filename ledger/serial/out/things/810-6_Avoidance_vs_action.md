@@ -5,7 +5,7 @@ Themes. Older codex code: THM-AVOIDANCE-VS-ACTION.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 3 |
-| 800 Theme | 56 |
+| 800 Theme | 62 |
 
 ## 610 Used
 
@@ -75,3 +75,9 @@ Themes. Older codex code: THM-AVOIDANCE-VS-ACTION.
 | 810-6.1.24.800.054 | 24:29 | "That means you're moving." | Eight-year-old Ahdia in the dream |
 | 810-6.1.24.800.055 | 24:31 | everything she had avoided | Ahdia Bacchus |
 | 810-6.1.25.800.056 | 25:57 | table it | Ahdia Bacchus |
+| 810-6.1.26.800.057 | 26:3 | she does the voiceover from beside herself | Ahdia Bacchus |
+| 810-6.1.26.800.058 | 26:125 | the voiceover cuts out | Ahdia Bacchus |
+| 810-6.1.29.800.059 | 29:75 | refuses it | Ahdia Bacchus |
+| 810-6.1.29.800.060 | 29:119 |  | Ahdia Bacchus |
+| 810-6.1.30.800.061 | 30:99 |  | Ahdia Bacchus |
+| 810-6.1.30.800.062 | 30:293 | got off the couch | Ahdia Bacchus |

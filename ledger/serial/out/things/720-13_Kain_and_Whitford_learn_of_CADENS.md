@@ -5,9 +5,16 @@ Story: secrets.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 1 |
+| 610 Used | 1 |
 
 ## 600 Acts
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 720-13.1.17.600.001 | 17:29 | Whitford names CADENS |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 720-13.1.30.610.001 | 30:101 |  |  |

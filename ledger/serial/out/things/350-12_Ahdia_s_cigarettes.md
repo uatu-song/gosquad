@@ -4,12 +4,12 @@ Props: personal and household.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 2 |
-| 610 Used | 2 |
+| 110 Named | 3 |
+| 610 Used | 3 |
 
 ## 110 Named
 
-5:63, 5:74
+5:63, 5:74, 30:359
 
 ## 610 Used
 
@@ -17,3 +17,4 @@ Props: personal and household.
 |---|---|---|---|
 | 350-12.1.05.610.001 | 5:63 |  | Ahdia's penthouse, 7-Eleven |
 | 350-12.1.05.610.002 | 5:74 |  | Ahdia Bacchus |
+| 350-12.1.30.610.003 | 30:359 | unlit | Ahdia Bacchus |

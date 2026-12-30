@@ -6,7 +6,7 @@ Story: setups and payoffs.
 |---|---|
 | 610 Used | 1 |
 | 630 Setup | 3 |
-| 640 Payoff | 1 |
+| 640 Payoff | 2 |
 
 ## 610 Used
 
@@ -27,3 +27,4 @@ Story: setups and payoffs.
 | Code | Line | What | With |
 |---|---|---|---|
 | 710-38.1.18.640.001 | 18:93 |  |  |
+| 710-38.1.27.640.002 | 27:29 |  |  |

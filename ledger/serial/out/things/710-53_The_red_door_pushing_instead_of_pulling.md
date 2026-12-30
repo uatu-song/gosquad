@@ -5,6 +5,7 @@ Story: setups and payoffs.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 1 |
+| 610 Used | 2 |
 | 630 Setup | 5 |
 | 640 Payoff | 2 |
 
@@ -13,6 +14,13 @@ Story: setups and payoffs.
 | Code | Line | What | With |
 |---|---|---|---|
 | 710-53.1.24.600.001 | 24:35 | reaches for it | Ahdia Bacchus |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-53.1.26.610.001 | 26:111 |  |  |
+| 710-53.1.29.610.002 | 29:55 |  |  |
 
 ## 630 Setup
 

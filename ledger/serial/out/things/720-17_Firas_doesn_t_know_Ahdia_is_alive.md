@@ -4,9 +4,10 @@ Story: secrets.
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 4 |
+| 610 Used | 6 |
 | 620 Knows | 1 |
 | 630 Setup | 1 |
+| 640 Payoff | 1 |
 
 ## 610 Used
 
@@ -16,6 +17,8 @@ Story: secrets.
 | 720-17.1.23.610.002 | 23:61 |  |  |
 | 720-17.1.25.610.003 | 25:9 | still doesn't know | Firas Bacchus |
 | 720-17.1.25.610.004 | 25:65 |  |  |
+| 720-17.1.26.610.005 | 26:45 |  | Firas Bacchus |
+| 720-17.1.27.610.006 | 27:13 |  | Firas Bacchus |
 
 ## 620 Knows
 
@@ -28,3 +31,9 @@ Story: secrets.
 | Code | Line | What | With |
 |---|---|---|---|
 | 720-17.1.20.630.001 | 20:293 |  |  |
+
+## 640 Payoff
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 720-17.1.26.640.001 | 26:123 | he sees her alive |  |

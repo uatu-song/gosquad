@@ -4,12 +4,13 @@ Abilities: powers.
 
 | Concept | Book 1 count |
 |---|---|
-| 200 Fact | 2 |
-| 300 Uses ability | 4 |
-| 310 Ability limit | 7 |
+| 200 Fact | 3 |
+| 300 Uses ability | 7 |
+| 310 Ability limit | 9 |
 | 600 Acts | 1 |
-| 610 Used | 2 |
+| 610 Used | 4 |
 | 630 Setup | 1 |
+| 640 Payoff | 1 |
 
 ## 200 Fact
 
@@ -17,6 +18,7 @@ Abilities: powers.
 |---|---|---|---|
 | 610-15.1.25.200.001 | 25:29 | the giants are untouched |  |
 | 610-15.1.25.200.002 | 25:93 | they move while the rest stands in normal time |  |
+| 610-15.1.30.200.003 | 30:75 |  |  |
 
 ## 300 Uses ability
 
@@ -26,6 +28,9 @@ Abilities: powers.
 | 610-15.1.24.300.002 | 24:111 | speeds herself | Ahdia Bacchus |
 | 610-15.1.24.300.003 | 24:155 | gone | Ahdia Bacchus |
 | 610-15.1.24.300.004 | 24:163 |  | Ahdia Bacchus |
+| 610-15.1.26.300.005 | 26:111 | takes the car and driver with her | Ahdia Bacchus |
+| 610-15.1.27.300.006 | 27:9 | speeds up all five | Ahdia Bacchus |
+| 610-15.1.29.300.007 | 29:57 | lets the core burn out | Ahdia Bacchus |
 
 ## 310 Ability limit
 
@@ -38,6 +43,8 @@ Abilities: powers.
 | 610-15.1.24.310.005 | 24:133 | try 1:1500 |  |
 | 610-15.1.24.310.006 | 24:137 | fifty percent at best |  |
 | 610-15.1.25.310.007 | 25:89 | can't hold forever | Ahdia Bacchus |
+| 610-15.1.26.310.008 | 26:111 | never on this little |  |
+| 610-15.1.29.310.009 | 29:61 | too slow alone |  |
 
 ## 600 Acts
 
@@ -51,9 +58,17 @@ Abilities: powers.
 |---|---|---|---|
 | 610-15.1.24.610.001 | 24:113 | an untagged shout, she's accelerating |  |
 | 610-15.1.24.610.002 | 24:115 | an untagged shout, giving herself the three weeks |  |
+| 610-15.1.26.610.003 | 26:113 | the street held | Ahdia Bacchus |
+| 610-15.1.30.610.004 | 30:65 |  |  |
 
 ## 630 Setup
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 610-15.1.24.630.001 | 24:35 | red light, forward |  |
+
+## 640 Payoff
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 610-15.1.29.640.001 | 29:179 |  |  |

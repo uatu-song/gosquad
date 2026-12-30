@@ -5,7 +5,9 @@ Groups with no countable members (crowds, squads of police).
 | Concept | Book 1 count |
 |---|---|
 | 100 On the page | 1 |
-| 210 Looks | 2 |
+| 210 Looks | 3 |
+| 230 Body | 4 |
+| 600 Acts | 1 |
 | 610 Used | 2 |
 
 ## 100 On the page
@@ -20,6 +22,22 @@ Groups with no countable members (crowds, squads of police).
 |---|---|---|---|
 | 190-31.1.23.210.001 | 23:201 | torn CCPD uniforms, seven feet each |  |
 | 190-31.1.24.210.002 | 24:163 | torn uniforms |  |
+| 190-31.1.26.210.003 | 26:7 | ruined CCPD uniforms |  |
+
+## 230 Body
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 190-31.1.26.230.001 | 26:113 | scattered |  |
+| 190-31.1.26.230.002 | 26:185 | down | Harding Kain |
+| 190-31.1.27.230.003 | 27:15 | down |  |
+| 190-31.1.27.230.004 | 27:45 | husks |  |
+
+## 600 Acts
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 190-31.1.26.600.001 | 26:57 | charge |  |
 
 ## 610 Used
 

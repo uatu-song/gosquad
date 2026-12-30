@@ -4,7 +4,7 @@ Props: clothing and worn items.
 
 | Concept | Book 1 count |
 |---|---|
-| 220 Wears | 3 |
+| 220 Wears | 4 |
 | 610 Used | 14 |
 
 ## 220 Wears
@@ -14,6 +14,7 @@ Props: clothing and worn items.
 | 340-4.1.07.220.001 | 7:42 |  | Harding Kain, Kain's gray suit and blazer |
 | 340-4.1.12.220.002 | 12:15 |  | Harding Kain, Kain's gray suit and blazer |
 | 340-4.1.17.220.003 | 17:5 | dinner rings | Harding Kain |
+| 340-4.1.30.220.004 | 30:243 |  |  |
 
 ## 610 Used
 

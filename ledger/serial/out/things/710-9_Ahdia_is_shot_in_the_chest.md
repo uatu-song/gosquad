@@ -8,7 +8,7 @@ Story: setups and payoffs.
 | 610 Used | 7 |
 | 620 Knows | 1 |
 | 630 Setup | 1 |
-| 640 Payoff | 1 |
+| 640 Payoff | 2 |
 
 ## 600 Acts
 
@@ -45,3 +45,4 @@ Story: setups and payoffs.
 | Code | Line | What | With |
 |---|---|---|---|
 | 710-9.1.13.640.001 | 13:121 | healed |  |
+| 710-9.1.26.640.002 | 26:23 |  |  |

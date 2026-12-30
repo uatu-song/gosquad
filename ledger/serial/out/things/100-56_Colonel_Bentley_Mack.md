@@ -4,19 +4,20 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 7 |
-| 110 Named | 32 |
+| 100 On the page | 9 |
+| 110 Named | 37 |
 | 200 Fact | 1 |
-| 210 Looks | 6 |
+| 210 Looks | 7 |
 | 220 Wears | 1 |
-| 240 Mind | 5 |
+| 240 Mind | 7 |
 | 310 Ability limit | 1 |
-| 400 Speaks | 26 |
-| 500 Relationship | 4 |
-| 600 Acts | 12 |
+| 400 Speaks | 36 |
+| 500 Relationship | 5 |
+| 600 Acts | 24 |
 | 610 Used | 3 |
 | 620 Knows | 7 |
 | 630 Setup | 1 |
+| 800 Theme | 1 |
 
 ## 100 On the page
 
@@ -29,10 +30,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-56.1.15.100.005 | 15:1 | lines 1 to 37 |  |
 | 100-56.1.15.100.006 | 15:41 | lines 41 to 85 |  |
 | 100-56.1.23.100.007 | 23:205 | lines 205 to 211 |  |
+| 100-56.1.28.100.008 | 28:83 | lines 83 to 169 |  |
+| 100-56.1.29.100.009 | 29:1 | lines 1 to 13 |  |
 
 ## 110 Named
 
-13:15, 13:39, 13:51, 13:71, 13:83, 13:93, 13:131, 13:137, 13:151, 13:165, 13:179, 13:181, 13:215, 13:225, 14a:11, 14a:21, 14a:37, 14a:51, 14b:95, 14b:115, 14b:121, 14b:133, 14b:139, 14b:153, 14b:183, 14b:199, 14b:205, 14b:231, 15:31, 15:35, 15:85, 23:205
+13:15, 13:39, 13:51, 13:71, 13:83, 13:93, 13:131, 13:137, 13:151, 13:165, 13:179, 13:181, 13:215, 13:225, 14a:11, 14a:21, 14a:37, 14a:51, 14b:95, 14b:115, 14b:121, 14b:133, 14b:139, 14b:153, 14b:183, 14b:199, 14b:205, 14b:231, 15:31, 15:35, 15:85, 23:205, 28:87, 28:95, 28:101, 28:133, 29:13
 
 ## 200 Fact
 
@@ -50,6 +53,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-56.1.13.210.004 | 13:137 | almost-smile |  |
 | 100-56.1.14a.210.005 | 14a:11 | brief dissent on the coffee |  |
 | 100-56.1.15.210.006 | 15:85 | sympathy or warning |  |
+| 100-56.1.28.210.007 | 28:85 | dry then, now in the street |  |
 
 ## 220 Wears
 
@@ -66,6 +70,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-56.1.14b.240.003 | 14b:199 | still |  |
 | 100-56.1.15.240.004 | 15:35 | looks away |  |
 | 100-56.1.23.240.005 | 23:209 | furious |  |
+| 100-56.1.28.240.006 | 28:99 | flat |  |
+| 100-56.1.28.240.007 | 28:107 | sure |  |
 
 ## 310 Ability limit
 
@@ -103,6 +109,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-56.1.15.400.024 | 15:31 | Everyone wins, |  |
 | 100-56.1.23.400.025 | 23:205 | Override that, |  |
 | 100-56.1.23.400.026 | 23:209 | I said NOW! |  |
+| 100-56.1.28.400.027 | 28:87 | Overseer, |  |
+| 100-56.1.28.400.028 | 28:89 | Target is down. Repeat, target is down. |  |
+| 100-56.1.28.400.029 | 28:95 | Confirmed, |  |
+| 100-56.1.28.400.030 | 28:97 | Kain is dead. |  |
+| 100-56.1.28.400.031 | 28:101 | Overseer wanted authorization before engaging, |  |
+| 100-56.1.28.400.032 | 28:103 | Pentagon wanted assurances. SecDef wanted contingencies. We stopped wa |  |
+| 100-56.1.28.400.033 | 28:107 | Some things are more important than careers, ma'am. |  |
+| 100-56.1.28.400.034 | 28:135 | Fall back! |  |
+| 100-56.1.29.400.035 | 29:9 | Everyone back! |  |
+| 100-56.1.29.400.036 | 29:11 | Fall back! NOW! |  |
 
 ## 500 Relationship
 
@@ -112,6 +128,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-56.1.13.500.002 | 13:225 | kind | Ahdia Bacchus |
 | 100-56.1.14a.500.003 | 14a:51 | gives her water | Ahdia Bacchus |
 | 100-56.1.14b.500.004 | 14b:133 | credits her | Ahdia Bacchus |
+| 100-56.1.28.500.005 | 28:85 | met underground | Ahdia Bacchus |
 
 ## 600 Acts
 
@@ -129,6 +146,18 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-56.1.15.600.010 | 15:31 | "Everyone wins" |  |
 | 100-56.1.15.600.011 | 15:85 | leave | Director Harriet Bourn |
 | 100-56.1.23.600.012 | 23:205 | overrides |  |
+| 100-56.1.28.600.013 | 28:85 |  |  |
+| 100-56.1.28.600.014 | 28:87 | reports to Bourn |  |
+| 100-56.1.28.600.015 | 28:89 |  |  |
+| 100-56.1.28.600.016 | 28:95 |  |  |
+| 100-56.1.28.600.017 | 28:101 |  |  |
+| 100-56.1.28.600.018 | 28:103 |  |  |
+| 100-56.1.28.600.019 | 28:105 |  |  |
+| 100-56.1.28.600.020 | 28:133 |  |  |
+| 100-56.1.28.600.021 | 28:135 |  |  |
+| 100-56.1.29.600.022 | 29:9 |  |  |
+| 100-56.1.29.600.023 | 29:11 |  |  |
+| 100-56.1.29.600.024 | 29:13 |  |  |
 
 ## 610 Used
 
@@ -155,3 +184,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-56.1.19.630.001 | 19:119 | a man calm about protocols |  |
+
+## 800 Theme
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.28.800.001 | 28:107 |  | Ordinary people choosing to act |

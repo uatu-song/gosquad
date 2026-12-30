@@ -4,7 +4,7 @@ Tech: surveillance and communications.
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 5 |
+| 610 Used | 7 |
 
 ## 610 Used
 
@@ -15,3 +15,5 @@ Tech: surveillance and communications.
 | 250-10.1.23.610.003 | 23:179 |  |  |
 | 250-10.1.24.610.004 | 24:65 |  |  |
 | 250-10.1.24.610.005 | 24:157 |  |  |
+| 250-10.1.30.610.006 | 30:251 |  |  |
+| 250-10.1.30.610.007 | 30:359 |  |  |

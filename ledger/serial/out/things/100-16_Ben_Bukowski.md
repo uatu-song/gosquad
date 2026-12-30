@@ -4,16 +4,17 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 15 |
-| 110 Named | 109 |
+| 100 On the page | 23 |
+| 110 Named | 122 |
 | 200 Fact | 10 |
 | 210 Looks | 1 |
-| 230 Body | 9 |
-| 240 Mind | 13 |
-| 300 Uses ability | 20 |
-| 400 Speaks | 66 |
-| 500 Relationship | 15 |
-| 600 Acts | 45 |
+| 220 Wears | 1 |
+| 230 Body | 10 |
+| 240 Mind | 14 |
+| 300 Uses ability | 22 |
+| 400 Speaks | 72 |
+| 500 Relationship | 16 |
+| 600 Acts | 53 |
 | 610 Used | 13 |
 | 620 Knows | 6 |
 | 630 Setup | 1 |
@@ -39,10 +40,18 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.23.100.013 | 23:1 | lines 1 to 237 |  |
 | 100-16.1.24.100.014 | 24:161 | lines 161 to 171 |  |
 | 100-16.1.25.100.015 | 25:1 | lines 1 to 97 |  |
+| 100-16.1.26.100.016 | 26:29 | line 29 |  |
+| 100-16.1.26.100.017 | 26:195 | line 195 |  |
+| 100-16.1.27.100.018 | 27:1 | lines 1 to 55 |  |
+| 100-16.1.28.100.019 | 28:1 | lines 1 to 169 |  |
+| 100-16.1.29.100.020 | 29:1 | lines 1 to 195 |  |
+| 100-16.1.30.100.021 | 30:125 | lines 125 to 193 |  |
+| 100-16.1.30.100.022 | 30:285 | lines 285 to 319 |  |
+| 100-16.1.30.100.023 | 30:323 | lines 323 to 357 |  |
 
 ## 110 Named
 
-4:27, 4:61, 4:63, 4:64, 5:46, 7:59, 7:60, 8:15, 8:23, 8:31, 8:36, 9:23, 10:41, 10:42, 12:1, 12:7, 12:29, 12:43, 12:45, 12:59, 12:89, 12:95, 12:109, 12:125, 12:177, 13:7, 14b:111, 14b:113, 16:21, 16:29, 16:41, 16:139, 16:167, 18:1, 18:7, 18:15, 18:21, 18:23, 18:61, 18:91, 18:105, 18:109, 18:111, 19:61, 19:113, 20:233, 21:7, 21:11, 21:27, 21:33, 21:93, 21:103, 21:107, 21:123, 21:147, 21:157, 21:159, 21:163, 21:173, 21:177, 21:181, 21:211, 21:227, 21:239, 21:255, 21:259, 21:271, 21:279, 21:287, 22:1, 22:11, 22:25, 22:27, 22:31, 22:39, 22:47, 22:49, 22:51, 22:71, 22:75, 22:91, 22:93, 22:97, 22:107, 22:125, 22:137, 22:173, 23:1, 23:7, 23:19, 23:35, 23:49, 23:55, 23:97, 23:101, 23:109, 23:115, 23:149, 23:179, 23:185, 23:193, 23:201, 23:211, 23:219, 24:165, 24:167, 25:11, 25:79, 25:95
+4:27, 4:61, 4:63, 4:64, 5:46, 7:59, 7:60, 8:15, 8:23, 8:31, 8:36, 9:23, 10:41, 10:42, 12:1, 12:7, 12:29, 12:43, 12:45, 12:59, 12:89, 12:95, 12:109, 12:125, 12:177, 13:7, 14b:111, 14b:113, 16:21, 16:29, 16:41, 16:139, 16:167, 18:1, 18:7, 18:15, 18:21, 18:23, 18:61, 18:91, 18:105, 18:109, 18:111, 19:61, 19:113, 20:233, 21:7, 21:11, 21:27, 21:33, 21:93, 21:103, 21:107, 21:123, 21:147, 21:157, 21:159, 21:163, 21:173, 21:177, 21:181, 21:211, 21:227, 21:239, 21:255, 21:259, 21:271, 21:279, 21:287, 22:1, 22:11, 22:25, 22:27, 22:31, 22:39, 22:47, 22:49, 22:51, 22:71, 22:75, 22:91, 22:93, 22:97, 22:107, 22:125, 22:137, 22:173, 23:1, 23:7, 23:19, 23:35, 23:49, 23:55, 23:97, 23:101, 23:109, 23:115, 23:149, 23:179, 23:185, 23:193, 23:201, 23:211, 23:219, 24:165, 24:167, 25:11, 25:79, 25:95, 26:29, 27:11, 27:21, 28:27, 28:63, 28:71, 29:23, 29:145, 30:151, 30:161, 30:285, 30:297, 30:325
 
 ## 200 Fact
 
@@ -65,6 +74,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|---|---|
 | 100-16.1.07.210.001 | 7:57 | like a "fleshy brick wall" |  |
 
+## 220 Wears
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-16.1.30.220.001 | 30:325 |  | The bulletproof vest |
+
 ## 230 Body
 
 | Code | Line | What | With |
@@ -78,6 +93,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.19.230.007 | 19:113 | shoulder to set, bruised airway | Victor Hernandez |
 | 100-16.1.22.230.008 | 22:75 | under the knife |  |
 | 100-16.1.23.230.009 | 23:19 | color drains |  |
+| 100-16.1.29.230.010 | 29:23 | elbow against his ribs |  |
 
 ## 240 Mind
 
@@ -96,6 +112,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.23.240.011 | 23:189 | doubtful |  |
 | 100-16.1.23.240.012 | 23:201 | horrified |  |
 | 100-16.1.24.240.013 | 24:167 | disbelief |  |
+| 100-16.1.28.240.014 | 28:71 | stricken | Leah Turner |
 
 ## 300 Uses ability
 
@@ -121,6 +138,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.22.300.018 | 22:49 | bookcase | Hand to hand fighting |
 | 100-16.1.23.300.019 | 23:19 | four years of plans built on a lie | Tactics and planning |
 | 100-16.1.25.300.020 | 25:95 | reads the gaps | Tactics and planning |
+| 100-16.1.27.300.021 | 27:11 |  | Hand to hand fighting |
+| 100-16.1.27.300.022 | 27:21 | restraint hold | Hand to hand fighting |
 
 ## 400 Speaks
 
@@ -192,6 +211,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.23.400.064 | 23:219 | We've been without powers before, |  |
 | 100-16.1.24.400.065 | 24:167 | Is that— |  |
 | 100-16.1.25.400.066 | 25:79 | We trusted you. |  |
+| 100-16.1.27.400.067 | 27:3 | see line |  |
+| 100-16.1.30.400.068 | 30:151 | We have the proof to expose the cops, |  |
+| 100-16.1.30.400.069 | 30:155 | Ahdia may not get her money back but neither will Kain. That money wil |  |
+| 100-16.1.30.400.070 | 30:161 | When we expose the Police Chief, it's gotta connect to him, though, |  |
+| 100-16.1.30.400.071 | 30:297 | We don't, |  |
+| 100-16.1.30.400.072 | 30:339 | see line |  |
 
 ## 500 Relationship
 
@@ -212,6 +237,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.24.500.013 | 24:165 |  | Leah Turner |
 | 100-16.1.25.500.014 | 25:11 | grips his sleeve | Leah Turner |
 | 100-16.1.25.500.015 | 25:79 | "We trusted you." | Ruth Carter |
+| 100-16.1.29.500.016 | 29:145 |  | Leah Turner, Tess Whitford |
 
 ## 600 Acts
 
@@ -262,6 +288,14 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.23.600.043 | 23:185 | names the offer |  |
 | 100-16.1.23.600.044 | 23:193 | wants to think |  |
 | 100-16.1.23.600.045 | 23:211 |  |  |
+| 100-16.1.26.600.046 | 26:29 | on the fire escape |  |
+| 100-16.1.28.600.047 | 28:27 | spread out | Victor Hernandez |
+| 100-16.1.28.600.048 | 28:63 | tackles them all clear |  |
+| 100-16.1.28.600.049 | 28:71 |  |  |
+| 100-16.1.30.600.050 | 30:151 |  |  |
+| 100-16.1.30.600.051 | 30:155 |  |  |
+| 100-16.1.30.600.052 | 30:161 |  |  |
+| 100-16.1.30.600.053 | 30:297 |  |  |
 
 ## 610 Used
 

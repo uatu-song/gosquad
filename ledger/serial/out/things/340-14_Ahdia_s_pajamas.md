@@ -4,13 +4,13 @@ Props: clothing and worn items.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 3 |
+| 110 Named | 4 |
 | 220 Wears | 1 |
 | 610 Used | 2 |
 
 ## 110 Named
 
-13:79, 13:83, 13:87
+13:79, 13:83, 13:87, 30:181
 
 ## 220 Wears
 

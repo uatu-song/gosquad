@@ -4,7 +4,7 @@ Abilities: trained skills.
 
 | Concept | Book 1 count |
 |---|---|
-| 300 Uses ability | 19 |
+| 300 Uses ability | 20 |
 
 ## 300 Uses ability
 
@@ -29,3 +29,4 @@ Abilities: trained skills.
 | 620-7.1.23.300.017 | 23:19 | four years of plans built on a lie | Ben Bukowski |
 | 620-7.1.25.300.018 | 25:91 |  | Ruth Carter |
 | 620-7.1.25.300.019 | 25:95 | reads the gaps | Ben Bukowski |
+| 620-7.1.28.300.020 | 28:25 | an untagged shout | The Go Squad |

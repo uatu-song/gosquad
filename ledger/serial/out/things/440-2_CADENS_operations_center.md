@@ -5,8 +5,8 @@ Places: CADENS sites. Older codex code: LOC-CADENS-HQ.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 2 |
-| 210 Looks | 5 |
-| 610 Used | 3 |
+| 210 Looks | 6 |
+| 610 Used | 5 |
 
 ## 200 Fact
 
@@ -24,6 +24,7 @@ Places: CADENS sites. Older codex code: LOC-CADENS-HQ.
 | 440-2.1.14b.210.003 | 14b:195 | levels descending, screens of disasters |  |
 | 440-2.1.15.210.004 | 15:41 | railed walkway, acronym corridors |  |
 | 440-2.1.20.210.005 | 20:1 | a hundred-yard windowless corridor |  |
+| 440-2.1.30.210.006 | 30:1 | glass floor to ceiling, four hundred feet down |  |
 
 ## 610 Used
 
@@ -32,3 +33,5 @@ Places: CADENS sites. Older codex code: LOC-CADENS-HQ.
 | 440-2.1.14a.610.001 | 14a:5 |  |  |
 | 440-2.1.15.610.002 | 15:303 |  |  |
 | 440-2.1.25.610.003 | 25:37 |  |  |
+| 440-2.1.26.610.004 | 26:7 |  |  |
+| 440-2.1.28.610.005 | 28:85 |  |  |

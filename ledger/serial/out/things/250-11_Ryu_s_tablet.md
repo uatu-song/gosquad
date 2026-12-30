@@ -4,7 +4,7 @@ Tech: surveillance and communications.
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 6 |
+| 610 Used | 8 |
 
 ## 610 Used
 
@@ -16,3 +16,5 @@ Tech: surveillance and communications.
 | 250-11.1.20.610.004 | 20:101 |  |  |
 | 250-11.1.20.610.005 | 20:175 |  |  |
 | 250-11.1.24.610.006 | 24:119 | writes to her | Dr. Ryu Matsuda |
+| 250-11.1.26.610.007 | 26:7 | their faces |  |
+| 250-11.1.30.610.008 | 30:13 | not reading it | Dr. Ryu Matsuda |
