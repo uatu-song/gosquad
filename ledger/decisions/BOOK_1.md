@@ -139,3 +139,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Faraz and Naima have no vested interest in the Hyper Seed. They are surveyors on a planet they know the Hyper Seed exists in, there to prepare it for the Helminth arrival, drawn to its energy. Same ruling as B-0263, filed under Faraz, Naima and Jericho (Jericho is Faraz, ruled 2026-12-26).
 
 **Filed:** ARCS:CHR-FARAZ, ARCS:CHR-NAIMA, ARCS:CHR-JERICHO
+
+## 2026-12-29: When Bellatrix takes an interest in the Seed (B-0265)
+
+**Joe, verbatim:** "Naima/Bellatrix only develops an interest in it once she comes up with the plan to have Ahdia transcend. But then, why Ahdia and not Firas as well?"
+
+**Ruled:** Naima/Bellatrix only develops an interest in the Hyper Seed once she comes up with the plan to have Ahdia transcend. Open question from Joe: why Ahdia and not Firas as well.
+
+**Filed:** ARCS:CHR-BELLATRIX, ARCS:CHR-NAIMA, MECHANICS:MEC-HYPER-SEED
