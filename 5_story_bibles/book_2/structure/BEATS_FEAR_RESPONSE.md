@@ -324,7 +324,7 @@ Joe (B-0394): "Cut to her going home. Collapsing on the couch or something, lost
 1. TESS'S PLACE. She comes in and collapses on the couch, lost in her thoughts (Joe). Maybe recording a post (Joe): phone held up over her face, a take started and abandoned.
 2. Leta comes home (Joe). A touching, intimate moment between the two of them (Joe; what it is, is not set).
 3. Tess: "I have something to tell you." (Joe.) CUT TO:
-4. DINNER. Korede is there (Joe), and they are already talking about the ball: the chief, every commander, Kain's people, one room, and she has a way in. Reconnaissance.
+4. DINNER. Korede is there (Joe), and they are already talking about the ball: the chief, every commander, Kain's people, one room, and she has a way in. Leta wants it for the march (Joe, B-0396): intel that could be useful for the protest organizing. Leta and Korede do not know Tess is Go Squad, or who any of the squad are (Joe, B-0396); to them this is the chief's daughter doing a favour for the movement.
 5. Tess's reluctance (Joe's lines): "No... I don't want... my dad doesn't know about..." and she points to herself and Leta.
 6. Leta laughs (Joe's line). "The man has more of a problem with me than his daughter moonlighting as a stripper. Men."
 7. Korede's offer (Joe's line). He blurts: "I'll go."
@@ -334,7 +334,7 @@ Joe (B-0394): "Cut to her going home. Collapsing on the couch or something, lost
 
 Joe (B-0394): "Cut to the dress up scene at the penthouse, both her and Korede wearing a tux that Victor lends him." Reading (Claude's): both of them are being dressed, Tess in the dress Leah picks, Korede in a tux Victor lends him.
 
-Joe (B-0395): "Treat it like a prom scene with proud parents".
+Joe (B-0395): "Treat it like a prom scene with proud parents". Korede does not know these people are the Go Squad (Joe, B-0396): to him they are Tess's friends with a very nice apartment. Nothing in the room gives it away.
 
 1. THE PENTHOUSE. Leah with garment bags over one arm and her phone up in the other hand, filming: her revenge. Tess goes behind a door and comes out in dress after dress, Leah narrating for the camera the way Tess once narrated her.
 2. Across the room Victor is fitting Korede into his own tux: cuffs turned, a pin in the back of the jacket, a lesson in the tie.
@@ -351,7 +351,7 @@ Rests on (ruled): the ball sits at move 15, where Kain moves to safety beside th
 4. KAIN ARRIVES LATE inside a ring of the security outfit's jackets. (Cut on Joe's word 2026-12-30, "Ben is working detail? No.": Ben is not on the door at the ball.) Kain crosses the floor to applause and takes the empty chair, between the chief and the Secretary. He sits down like a man getting indoors out of weather.
 5. Tess takes Korede onto the floor and steers him, badly, toward the head table. In passes, between turns, she gets pieces of three men talking shop. One piece sounds like nonsense (the line itself is not set; Joe's to give). One is about Bourn's house guest not being a problem much longer. Neither means anything to her.
 6. What she can read is the two older men: her father and the Secretary finishing each other's sentences, a nickname, a hand on a shoulder. They have known each other a long time and they are in something together. Kain between them, raising a glass.
-7. THE STEPS OUTSIDE. Her father walks her to the door, kisses her forehead, says come to dinner. Heels off on the pavement. Korede: "Did we get anything?" Tess: "I don't know. Something that sounded like nonsense." She hands him the shoes and goes up a drainpipe in the dress. He takes the bus with the heels in his lap.
+7. THE STEPS OUTSIDE. Her father walks her to the door, kisses her forehead, says come to dinner. Heels off on the pavement. Korede: "Did we get anything?" Tess: "I don't know. Something that sounded like nonsense." They ride the bus home together, her heels in her lap, his bow tie undone. (Changed 2026-12-30 for B-0396: Korede does not know she is Go Squad, so she does not climb in front of him.)
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 

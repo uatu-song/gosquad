@@ -851,3 +851,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** The dress-up scene at the penthouse is treated like a prom scene with proud parents (the squad seeing Tess and Korede off).
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-KOREDE; amends B-0394
+
+## 2026-12-30: Leta and Korede do not know the Go Squad's identities (B-0396)
+
+**Joe, verbatim:** "maintain that Leta and Korede do not know about their Go Squad identities. Leta's motivation is to get Intel that could be useful for the protest organizing."
+
+**Ruled:** Maintained: Leta and Korede do not know the Go Squad identities (Tess's included). Leta's motivation for the ball is to get intel that could be useful for the protest organizing.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-KOREDE, REL:CHR-TESS+CHR-LETA
