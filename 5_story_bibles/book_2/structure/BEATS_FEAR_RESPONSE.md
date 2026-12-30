@@ -481,6 +481,23 @@ Rulings B-0242 to B-0244: the scene exists; Bellatrix may appear on the page; th
 9. She closes a shape with too many sides around it and holds out a scrap of fear. It refuses. She waits. It feeds.
 10. Back to the same window. The hands are shaking again, and this time they're checking the lock. Above the city the haze isn't clearing any more.
 
+### Move 20: Eidolon takes Ruth inside CADENS — shots laid out by Claude 2026-12-30 from Joe's shape; PROPOSED, not ratified
+
+What it means: the one person the drone was shielding is alone in the building, and the thing that has been working on everyone else there reaches her. Shots, no prose. Joe's pieces are marked; the rest are Claude's holding picks.
+
+1. A CADENS CORRIDOR, low and moving, with no body behind the camera (Joe, B-0473: "the POV camera from Evil Dead"). It is already inside the building (Joe, B-0474).
+2. It passes operatives at their desks: the one whose hands shake, the one who has not slept (the people Ruth noticed at move 10; Joe, B-0476). Each one stiffens as it goes by and does not know why.
+3. It turns a corner. Jericho's door, closing. Ruth walking away from it down the hall, alone. Nothing rides over her shoulder where the drone used to.
+4. The camera closes on her back, fast. Cut to her face. She stops walking. Nothing else shows.
+5. She touches her earpiece: dead. She says Tess's name. Nothing. Her way out of this building was the drone, and it is gone (Joe, B-0472: no FAERIS to extract her; "She's abandoned.").
+6. THE PANIC, in her body (Joe, B-0484: she panics). A doctor taking her own pulse and losing count. Walking, then not walking. Every corridor looks the same. She sees the shaking hands everywhere now.
+7. Her old lab. She goes in, and comes out with an auto injector in her coat pocket (Joe's own option, B-0501: she "already had some from CADENS before she is taken care of by Ryu. She basically steals it because she's scared"; placed here by Claude).
+8. Ryu comes round a corner and finds her (Joe: "She runs into Ryu"). He asks where her drone is. She cannot give him a straight answer. He calls his own (Joe, B-0479).
+9. THE PENTHOUSE, dark. They land. Ryu looks at Ahdia's closed door, says he can't stay, and goes (Joe).
+10. Ruth alone. Leah asleep with her knee braced. Ahdia's door closed. She says their names into the room and nobody is there (Joe). Her hand stays on the pocket.
+
+Open: Ryu's and Ruth's lines are Joe's to give. Whether the theft sits here or at move 22.
+
 ## Ruth's journey from move 20 to the end — LOCKED by Joe 2026-12-30 (B-0504: "okay so that should lock in Ruth's journey for the rest of the way.")
 
 Not shots. The order of what happens to her, in Joe's words where quoted. Move numbers marked (reading) are Claude's and not placed by Joe.
