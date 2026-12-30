@@ -171,3 +171,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Faraz and Naima were secretly CADENS consultants on cataclysms. They were basically CADENS operatives but never wanted to join: government contractors who were occasionally, as in Montana, sent to investigate a possible cataclysm that CADENS detected. Offered by Joe with 'How's that?'; holding. This is the content for the chapter 14b Montana lines.
 
 **Filed:** ARCS:CHR-FARAZ, ARCS:CHR-NAIMA, ARCS:CHR-BELLATRIX
+
+## 2026-12-30: ch14b Montana lines (applied) (B-0270)
+
+**Joe, verbatim:** "I like all of them. I think line 23 doesn't work."
+
+**Ruled:** Chapter 14b lines 179, 181, 183 and 185 were replaced with the contractor version (items 19 to 22, wording Claude's, approved by Joe). Item 23, cutting the two 'Until Kain had it' lines, was rejected; those lines and line 191 are unchanged.
+
+**Filed:** ARCS:CHR-FARAZ, ARCS:CHR-NAIMA, MECHANICS:MEC-HYPER-SEED; amends B-0262
