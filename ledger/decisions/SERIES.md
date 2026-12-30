@@ -235,3 +235,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Clarifies the one-drone ruling: the FAERIS drones are a flock (Ryu has his own, Tess hers), and they have the capability of being many. They teleport through mechanized quantum entanglement and can be wherever they need to be at any time (everything everywhere all at once) within their field range. Being many is one of their field adaptive capabilities, and no one knows the upper limits of those.
 
 **Filed:** MECHANICS:MEC-FAERIS-TELEPORT; amends B-0465
+
+## 2026-12-30: Jericho learns about Mother FAERIS; his scheme grows from it across the books (B-0481)
+
+**Joe, verbatim:** "Jericho learns about Mother FAERIS and develops the scheme across the many books he enacts."
+
+**Ruled:** Jericho learns about Mother FAERIS and develops the scheme that he enacts across the many books.
+
+**Filed:** ARCS:CHR-JERICHO, ARCS:CHR-MOTHER-FAERIS
