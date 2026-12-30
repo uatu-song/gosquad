@@ -31,6 +31,23 @@ Seen from Korede. He never sees Ahdia or any palm press; the squad simply has po
 9. The squad is already leaving, with no speech and no pose.
 10. Korede checks his stream. A million views. Cut.
 
+## Chapter 3 (the early Firas flashback) — codified on Joe's word 2026-12-29, B-0235
+
+Joe: "Codify flashback". Tess's memory, years ago. Plants Firas's line as nonsense.
+
+1. Match cut. The view counter on Korede's phone becomes a view counter on another phone, years ago, reading 12.
+2. A rooftop at night. Tess, new, phone in hand, at the edge of a gap between buildings. She has been standing there a while.
+3. The others are already across and waiting. Nobody calls to her.
+4. Firas walks back and stands beside her. He doesn't look at the gap. He asks what she's filming.
+5. She says she can't. He says the line (B-0191, Joe's wording): fight, flight or freeze, it's all three and you can use it as fuel. She tells him that's a fortune cookie.
+6. He laughs, agrees, and jumps back across without another word.
+7. She is alone with it. She pockets the phone, still recording. Black screen, breathing.
+8. She jumps. We hear it land, we don't see it.
+9. She pulls the phone out. It caught nothing but the dark and her own yell. She posts it anyway.
+10. Cut on the counter ticking from 12 to 13.
+
+Theme tags (Claude's readings, not rulings): fear response NEW (3.2 freeze, 3.5 the line, 3.8 the jump); THM-AVOIDANCE-VS-ACTION (3.2, 3.7, 3.8); THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH (3.3 nobody calls to her, 3.6 Firas leaves her to it); THM-HOPE-AND-WHAT-SUSTAINS-IT (3.9, 3.10 the first post); THM-GRIEF-AND-HOW-TO-CARRY-IT (the whole chapter: Firas alive, placed right after the present-day win).
+
 ## Theme tags, chapters 1 and 2 — for the codex agent to ingest
 
 Asked for by Joe 2026-12-29: "State and tag existing themes in chapters 1 and 2". These are Claude's readings of the ratified shots, NOT rulings; Joe has not confirmed any tag. Codes are the existing ones in `ledger/THEMES.jsonl`. One theme is not in that ledger yet and is marked NEW; it comes from Joe's title and Firas's line (B-0191, B-0192).
