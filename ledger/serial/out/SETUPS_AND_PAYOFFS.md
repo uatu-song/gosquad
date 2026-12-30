@@ -88,7 +88,7 @@
 
 | Setup | Planted | Returns | Pays off |
 |---|---|---|---|
-| 312-2 The dagger on Firas's filing cabinet | **12:121** "The dagger sat on the filing cabinet" (set where he can see it)<br>**12:179** "the dagger lay where he had put it" ("meaning what he had put it there to mean") |  | open |
+| 350-134 The dagger on Firas's filing cabinet | **12:121** "The dagger sat on the filing cabinet" (set where he can see it)<br>**12:179** "the dagger lay where he had put it" ("meaning what he had put it there to mean") |  | open |
 | 220-8 Panic-button watch | **15:253** "This is your panic button" (calls the nearest FAERIS unit) |  | open |
 | 610-13 Ruth's callouts | **16:127** "the team moved half a beat early"<br>**16:131** "Maybe Ruth was that good and always had been" | **18:43** "Everyone half a step early, tight on her callouts"<br>**18:83** "In herself she felt no change at all" (she loses nothing)<br>**19:63** "set it down unsolved" (left unsolved)<br>**30:351** "the gravel let go of her" | open |
 | 100-76 The Secretary of Defense | **17:57** "the Secretary had wanted it carried" (delivered it on purpose) | **28:103** "SecDef wanted contingencies" | open |

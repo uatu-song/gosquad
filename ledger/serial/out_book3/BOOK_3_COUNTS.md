@@ -13,7 +13,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 100-1 | Firas Bacchus | 1 |  | 1 |
+| 100-1 | Firas Bacchus | 1 |  | 2 |
 | 100-2 | Ruth Carter | 3 | 4 | 2 |
 | 100-12 | Ahdia Bacchus | 19 | 8 | 47 |
 | 100-19 | Tess Whitford | 1 | 2 | 2 |

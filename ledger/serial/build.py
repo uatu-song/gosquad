@@ -143,6 +143,7 @@ for k in S:
             t+=['| Story time | Lines |','|---|---|']+[f"| {a} | {', '.join(b)} |" for a,b in tm.items()]
         else:t+=['| Code | Line | What | With | Story time |','|---|---|---|---|---|']+[f"| {o[0]} | {o[3]}:{o[4]} | {o[5].replace('|','/')} | {', '.join(reg[x]['name'] for x in o[6] if x in reg)} | {when(o)} |" for o in g[co]]
     open(f'{H}/out/things/{code(k)}_{fn}.md','w').write('\n'.join(t)+'\n')
+numreg.pointers(H+'/out/things',reg,code)
 t=['# Book 1 counts','',f'Chapters coded: {len(cov)} of {len(CH)}'+(' (**NOT COMPLETE**, missing '+', '.join(c for c in CH if c not in [x[0] for x in cov])+')' if len(cov)<len(CH) else ' (all)')+f'. Rows: {len(out)}. Things: {len(S)}.','','## By chapter','','| Chapter | Paragraphs | Coded by hand | Uncoded | Rows | Humor, device, point-of-view and action rows |','|---|---|---|---|---|---|']
 t+=[f'| {a} | {b} | {c} | {d} | {e} | {g} |' for a,b,c,d,e,g in cov]
 t+=['','## Whose point of view, by chapter','','Paragraphs, not lines. The narrator column is narration outside any one person, or moving between people.','','| Chapter | Point of view |','|---|---|']

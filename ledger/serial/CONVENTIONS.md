@@ -163,7 +163,7 @@ New readers checked chapters 1, 19 and 27. Their unmatched lines were each check
 
 ## Books without finished pages (Books 2 to 7)
 
-`python3 build_book.py N` builds Book N; `books.txt` lists the books and the rulings filed under an older book number. A thing has one number in every book. Numbers are permanent (`numbers.tsv`, written by the build, never edited): new things take the next free number and nothing already numbered moves. A P number means the thing first came in through a beat or a ruling, and it keeps it. Books 3 to 7 have rulings only, so their files are called RULINGS and hold no page counts. A ruling for the whole series is numbered once, with Book 2.
+`python3 build_book.py N` builds Book N; `books.txt` lists the books and the rulings filed under an older book number. A thing has one number in every book. Numbers are permanent (`numbers.tsv`, written by the build, never edited): new things take the next free number and nothing already numbered moves. A P number means the thing first came in through a beat or a ruling, and it keeps it. The one exception is a thing Joe rules to be something else: `moves.txt` gives it a new number on the right shelf, and the old number stays retired with a page pointing to the new one (the dagger, 312-2, is an ornament: B-0367). Books 3 to 7 have rulings only, so their files are called RULINGS and hold no page counts. A ruling for the whole series is numbered once, with Book 2.
 
 There are no finished pages, so nothing in Book 2 is a page count. `build_book.py 2` numbers three other kinds of source, kept apart from pages in the code itself:
 

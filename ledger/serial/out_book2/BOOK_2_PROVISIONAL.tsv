@@ -354,7 +354,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-1.2.v00.610.004	Firas Bacchus	Used	PROVISIONAL move 9 6d	pictures	The pictures in the Academy	T5.2020.0575	
 350-P10.2.v00.610.001	The pictures in the Academy	Used	PROVISIONAL move 9 6d	pictures	Firas Bacchus	T5.2020.0575	
 100-1.2.v00.610.005	Firas Bacchus	Used	PROVISIONAL move 9 6d	on top of the filing cabinet, where Firas set it	The dagger on Firas's filing cabinet	T5.2020.0575	
-312-2.2.v00.610.001	The dagger on Firas's filing cabinet	Used	PROVISIONAL move 9 6d	on top of the filing cabinet, where Firas set it	Firas Bacchus	T5.2020.0575	
+350-134.2.v00.610.001	The dagger on Firas's filing cabinet	Used	PROVISIONAL move 9 6d	on top of the filing cabinet, where Firas set it	Firas Bacchus	T5.2020.0575	
 100-1.2.v00.610.006	Firas Bacchus	Used	PROVISIONAL move 9 6d	just inside the office door	Firas's filing cabinet	T5.2020.0575	
 350-39.2.v00.610.001	Firas's filing cabinet	Used	PROVISIONAL move 9 6d	just inside the office door	Firas Bacchus	T5.2020.0575	
 430-2.2.v00.610.001	Firas's office at the Academy	Used	PROVISIONAL move 9 6d	its door		T5.2020.0575	
@@ -367,7 +367,7 @@ code	thing	concept	source	what	with	story time	tells of
 430-5.2.v00.610.001	The room over the Academy office	Used	PROVISIONAL move 9 6d	where Tess slept		T5.2020.0575	
 350-41.2.v00.610.001	The Academy's air-conditioning unit	Used	PROVISIONAL move 9 6d	on the roof		T5.2020.0575	
 710-16.2.v00.610.001	Firas goes into the singularity	Used	PROVISIONAL move 9 6d			T5.2020.0575	
-312-2.2.v00.635.001	The dagger on Firas's filing cabinet	Setup returns	PROVISIONAL move 9 6d	from Book 1		T5.2020.0575	
+350-134.2.v00.635.001	The dagger on Firas's filing cabinet	Setup returns	PROVISIONAL move 9 6d	from Book 1		T5.2020.0575	
 830-8.2.v00.650.001	Personification	Occurs	PROVISIONAL move 9 6d	Nobody explains him; the room does		T5.2020.0575	
 830-20.2.v00.650.004	Symbol	Occurs	PROVISIONAL move 9 6d	the dagger on top where he set it		T5.2020.0575	
 830-13.2.v00.650.005	Callback to an earlier page	Occurs	PROVISIONAL move 9 6d	the whiteboard nobody could read		T5.2020.0575	
@@ -406,7 +406,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-1.2.v00.610.008	Firas Bacchus	Used	PROVISIONAL move 9 8	Bourn stands beside it	Firas's filing cabinet	T5.2020.060	T5.2020.056~2020.060 (920-P70)
 350-39.2.v00.610.002	Firas's filing cabinet	Used	PROVISIONAL move 9 8	Bourn stands beside it	Firas Bacchus	T5.2020.060	T5.2020.056~2020.060 (920-P70)
 100-1.2.v00.610.009	Firas Bacchus	Used	PROVISIONAL move 9 8	on the filing cabinet	The dagger on Firas's filing cabinet	T5.2020.060	T5.2020.056~2020.060 (920-P70)
-312-2.2.v00.610.002	The dagger on Firas's filing cabinet	Used	PROVISIONAL move 9 8	on the filing cabinet	Firas Bacchus	T5.2020.060	T5.2020.056~2020.060 (920-P70)
+350-134.2.v00.610.002	The dagger on Firas's filing cabinet	Used	PROVISIONAL move 9 8	on the filing cabinet	Firas Bacchus	T5.2020.060	T5.2020.056~2020.060 (920-P70)
 100-1.2.v00.610.010	Firas Bacchus	Used	PROVISIONAL move 9 8		The Academy shows who Firas was	T5.2020.060	T5.2020.056~2020.060 (920-P70)
 710-P52.2.v00.610.003	The Academy shows who Firas was	Used	PROVISIONAL move 9 8		Firas Bacchus	T5.2020.060	T5.2020.056~2020.060 (920-P70)
 100-55.2.v00.610.001	Director Harriet Bourn	Used	PROVISIONAL move 9 8	comes out of the coat, in a sleeve	The crossed-out page Bourn keeps	T5.2020.060	T5.2020.056~2020.060 (920-P70)
@@ -414,7 +414,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-P6.2.v00.610.003	Geneva Windrow	Used	PROVISIONAL move 9 8	her speech		T5.2020.060	T5.2020.056~2020.060 (920-P70)
 710-P27.2.v00.610.001	Geneva and Bourn's scene before the speech	Used	PROVISIONAL move 9 8			T5.2020.060	T5.2020.056~2020.060 (920-P70)
 710-P18.2.v00.610.002	Ruth investigates inside CADENS	Used	PROVISIONAL move 9 8			T5.2020.060	T5.2020.056~2020.060 (920-P70)
-312-2.2.v00.635.002	The dagger on Firas's filing cabinet	Setup returns	PROVISIONAL move 9 8	from Book 1		T5.2020.060	T5.2020.056~2020.060 (920-P70)
+350-134.2.v00.635.002	The dagger on Firas's filing cabinet	Setup returns	PROVISIONAL move 9 8	from Book 1		T5.2020.060	T5.2020.056~2020.060 (920-P70)
 830-20.2.v00.650.005	Symbol	Occurs	PROVISIONAL move 9 8	The crossed-out page		T5.2020.060	T5.2020.056~2020.060 (920-P70)
 830-20.2.v00.650.006	Symbol	Occurs	PROVISIONAL move 9 8	the dagger on it		T5.2020.060	T5.2020.056~2020.060 (920-P70)
 920-P57.2.v00.650.001	Event: In Firas's office Bourn asks Ruth to look for whoever did it	Occurs	PROVISIONAL move 9 8	8 to 11	Ruth Carter, Director Harriet Bourn	T5.2020.060	T5.2020.056~2020.060 (920-P70)
@@ -448,7 +448,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P44.2.v00.610.005	Ruth takes the chair	Used	PROVISIONAL move 9 11	her first decision as the one leading		T5.2020.060	
 430-2.2.v00.610.004	Firas's office at the Academy	Used	PROVISIONAL move 9 11	Firas's office		T5.2020.060	
 100-1.2.v00.610.011	Firas Bacchus	Used	PROVISIONAL move 9 11	in the corner of her eye	The dagger on Firas's filing cabinet	T5.2020.060	
-312-2.2.v00.610.003	The dagger on Firas's filing cabinet	Used	PROVISIONAL move 9 11	in the corner of her eye	Firas Bacchus	T5.2020.060	
+350-134.2.v00.610.003	The dagger on Firas's filing cabinet	Used	PROVISIONAL move 9 11	in the corner of her eye	Firas Bacchus	T5.2020.060	
 710-P18.2.v00.610.004	Ruth investigates inside CADENS	Used	PROVISIONAL move 9 11			T5.2020.060	
 100-2.2.v00.620.003	Ruth Carter	Knows	PROVISIONAL move 9 11	both notice	Director Harriet Bourn	T5.2020.060	
 100-55.2.v00.620.002	Director Harriet Bourn	Knows	PROVISIONAL move 9 11	both notice	Ruth Carter	T5.2020.060	

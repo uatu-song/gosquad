@@ -442,11 +442,10 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 ## 312 Props, weapons: blades
 
-| Code | Name | First | 110 Named | 210 Looks | 600 Acts | 610 Used | 630 Setup planted |
-|---|---|---|---|---|---|---|---|
-| 312-1 | Night Knight's combat knife | 7:60 | 1 |  |  | 1 |  |
-| 312-2 | The dagger on Firas's filing cabinet | 12:121 | 2 | 1 |  | 1 | 2 |
-| 312-3 | The mansion guard's knife | 22:75 |  |  | 1 | 4 |  |
+| Code | Name | First | 110 Named | 600 Acts | 610 Used |
+|---|---|---|---|---|---|
+| 312-1 | Night Knight's combat knife | 7:60 | 1 |  | 1 |
+| 312-3 | The mansion guard's knife | 22:75 |  | 1 | 4 |
 
 ## 313 Props, weapons: blunt and improvised
 
@@ -716,6 +715,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 350-131 | Ahdia's packed duffel | 30:193 |  |  |  |  | 3 |  |
 | 350-132 | The podium and flags at Kain's press conference | 30:243 |  |  |  |  | 1 |  |
 | 350-133 | The empty tank, number forty-seven | 30:389 |  |  | 1 |  | 2 |  |
+| 350-134 | The dagger on Firas's filing cabinet | 12:121 | 2 |  | 1 |  | 1 | 2 |
 
 ## 360 Props: restraints and fixtures
 

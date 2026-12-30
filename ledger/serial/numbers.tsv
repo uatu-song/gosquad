@@ -352,7 +352,7 @@
 311	15	opsguns		The operatives' long guns
 311	P1	regcopgun		The cop's holstered gun at the counter
 312	1	knife1	ITM-NIGHT-KNIGHT-COMBAT-KNIFE	Night Knight's combat knife
-312	2	dagger	ITM-DAGGER	The dagger on Firas's filing cabinet
+312	2	moved: dagger		(moved off this shelf) The dagger on Firas's filing cabinet
 312	3	knife2		The mansion guard's knife
 313	1	brokenbottle		The bottle broken over Firas in the park
 313	2	winebottle		The wine bottle
@@ -606,6 +606,7 @@
 350	131	duffel1	ITM-AHDIA-DUFFEL-BAG	Ahdia's packed duffel
 350	132	podium		The podium and flags at Kain's press conference
 350	133	emptytank		The empty tank, number forty-seven
+350	134	dagger	ITM-DAGGER	The dagger on Firas's filing cabinet
 350	P1	cageshape		The shape with too many sides
 350	P2	lunchbag		Ryu's lunch bag and ice pack
 350	P3	bailmoney		Leah's bail money in singles

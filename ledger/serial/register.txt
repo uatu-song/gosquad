@@ -240,7 +240,7 @@ playback|210|FAERIS holographic playback||
 plyobox|350|The plyo box||plyo box
 walltv|350|The gym's wall TV||wall TV
 vault|350|The blue foam vault||foam vault/blue vault
-dagger|312|The dagger on Firas's filing cabinet|ITM-DAGGER|dagger
+dagger|350|The dagger on Firas's filing cabinet|ITM-DAGGER|dagger
 singles|350|Tess's singles||singles
 heelstess|340|Tess's stripper heels||
 hoodie|340|Tess's hood||

@@ -7398,15 +7398,15 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 100-2.1.12.400.137	Ruth Carter	Speaks	12:119	Firas,		T5.1140.010	
 100-2.1.12.600.077	Ruth Carter	Acts	12:119	asks about Ahdia		T5.1140.010	
 830-15.1.12.650.069	Foreshadowing	Occurs	12:119	What about Ahdia		T5.1140.010	
-312-2.1.12.110.001	The dagger on Firas's filing cabinet	Named	12:121			T5.1140.010	T5.1140.005 (920-70)
-312-2.1.12.210.001	The dagger on Firas's filing cabinet	Looks	12:121	on the filing cabinet		T5.1140.010	T5.1140.005 (920-70)
+350-134.1.12.110.001	The dagger on Firas's filing cabinet	Named	12:121			T5.1140.010	T5.1140.005 (920-70)
+350-134.1.12.210.001	The dagger on Firas's filing cabinet	Looks	12:121	on the filing cabinet		T5.1140.010	T5.1140.005 (920-70)
 100-1.1.12.600.056	Firas Bacchus	Acts	12:121	avoids Ruth's eyes		T5.1140.010	T5.1140.005 (920-70)
-100-1.1.12.610.027	Firas Bacchus	Used	12:121		312-2 The dagger on Firas's filing cabinet	T5.1140.010	T5.1140.005 (920-70)
-312-2.1.12.610.001	The dagger on Firas's filing cabinet	Used	12:121		100-1 Firas Bacchus	T5.1140.010	T5.1140.005 (920-70)
+100-1.1.12.610.027	Firas Bacchus	Used	12:121		350-134 The dagger on Firas's filing cabinet	T5.1140.010	T5.1140.005 (920-70)
+350-134.1.12.610.001	The dagger on Firas's filing cabinet	Used	12:121		100-1 Firas Bacchus	T5.1140.010	T5.1140.005 (920-70)
 330-1.1.12.610.003	Firas's phone	Used	12:121	waiting for it to ring		T5.1140.010	T5.1140.005 (920-70)
 350-39.1.12.610.001	Firas's filing cabinet	Used	12:121			T5.1140.010	T5.1140.005 (920-70)
 430-2.1.12.610.002	Firas's office at the Academy	Used	12:121			T5.1140.010	T5.1140.005 (920-70)
-312-2.1.12.630.001	The dagger on Firas's filing cabinet	Setup planted	12:121	"The dagger sat on the filing cabinet" (set where he can see it)		T5.1140.010	T5.1140.005 (920-70)
+350-134.1.12.630.001	The dagger on Firas's filing cabinet	Setup planted	12:121	"The dagger sat on the filing cabinet" (set where he can see it)		T5.1140.010	T5.1140.005 (920-70)
 830-20.1.12.650.005	Symbol	Occurs	12:121	The dagger sat on the filing cabinet		T5.1140.010	T5.1140.005 (920-70)
 920-70.1.12.670.001	Event: Firas sets the dagger on the filing cabinet and stops waiting for the phone	Remembered	12:121	line 121		T5.1140.010	T5.1140.005 (920-70)
 910-1.1.12.700.133	The story clock	Time	12:121	that morning		T5.1140.010	T5.1140.005 (920-70)
@@ -7632,9 +7632,9 @@ code	thing	concept	chapter:line	what	with	story time	tells of
 830-11.1.12.650.014	Contrast (not this, that)	Occurs	12:177	Grieving doesn’t make you cruel		T5.1140.030	
 100-16.1.12.800.003	Ben Bukowski	Theme	12:177		810-11 Grief and how to carry it	T5.1140.030	
 810-11.1.12.800.017	Grief and how to carry it	Theme	12:177		100-16 Ben Bukowski	T5.1140.030	
-312-2.1.12.110.002	The dagger on Firas's filing cabinet	Named	12:179			T5.1140.030	
+350-134.1.12.110.002	The dagger on Firas's filing cabinet	Named	12:179			T5.1140.030	
 350-39.1.12.610.002	Firas's filing cabinet	Used	12:179			T5.1140.030	
-312-2.1.12.630.002	The dagger on Firas's filing cabinet	Setup planted	12:179	"the dagger lay where he had put it" ("meaning what he had put it there to mean")		T5.1140.030	
+350-134.1.12.630.002	The dagger on Firas's filing cabinet	Setup planted	12:179	"the dagger lay where he had put it" ("meaning what he had put it there to mean")		T5.1140.030	
 830-12.1.12.650.007	Paradox	Occurs	12:179	He had meant every word		T5.1140.030	
 830-20.1.12.650.007	Symbol	Occurs	12:179	On the filing cabinet the dagger lay		T5.1140.030	
 830-2.1.12.650.097	Repetition, refrain and parallel structure	Occurs	12:179	and he had not meant one of them		T5.1140.030	

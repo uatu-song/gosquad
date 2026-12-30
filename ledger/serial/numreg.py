@@ -10,8 +10,18 @@ def load():
             if l[0]!='#' and l.strip():
                 s,n,k,c,nm=l.rstrip('\n').split('\t');L.append([int(s),n,k,c,nm])
     return L
+M=os.path.join(os.path.dirname(F),'moves.txt')
+MOVES=[l.rstrip('\n').split('|') for l in open(M) if l.strip() and l[0]!='#']
+def pointers(folder,reg,code):
+    """a page under each old number that says where the thing is now"""
+    for k,s,n,why in MOVES:
+        if k in reg and reg[k].get('num'):open(f'{folder}/{s}-{n}_MOVED.md','w').write(f"# {s}-{n} is now {code(k)} {reg[k]['name']}\n\n{why}. The old number is not used for anything else.\n")
 def assign(reg,keys,bad,P=False):
-    L=load();used={(r[0],r[1]) for r in L};assert len(used)==len(L),'numbers.tsv has a number twice'
+    L=load()
+    for k,s,n,why in MOVES:   # retire the old number: its line stays, under a key nothing else has
+        for r in L:
+            if (r[0],r[1],r[2])==(int(s),n,k):r[2:]=['moved: '+k,'',f'(moved off this shelf) {r[4]}']
+    used={(r[0],r[1]) for r in L};assert len(used)==len(L),'numbers.tsv has a number twice'
     sk=lambda k:'scene: '+reg[k]['name'] if reg[k]['shelf']==850 and k[0]=='s' and k[1:].isdigit() else k
     byk={r[2]:r for r in L};byc={c:r for r in L for c in r[3].split()};byn={(r[0],r[4]):r for r in L}
     claimed={sk(k) for k in reg};new=[];took={}

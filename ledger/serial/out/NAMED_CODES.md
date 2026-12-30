@@ -59,7 +59,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-CONSTRUCTION-SITE-WRENCH | 313-6 | The wrench |
 | ITM-COPIED-DRIVES | 330-24 | Data drives |
 | ITM-CR-7 | 230-4 | CR-7 |
-| ITM-DAGGER | 312-2 | The dagger on Firas's filing cabinet |
+| ITM-DAGGER | 350-134 | The dagger on Firas's filing cabinet |
 | ITM-EMP | 260-5 | The EMP |
 | ITM-EXECUTIVE-AUTHORIZATION-SHEET | 330-31 | The authorization that came late |
 | ITM-FAERIS-DRONE | 210-1 | FAERIS drone (the unit that tracks Ahdia) |
