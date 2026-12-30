@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (37)
+## In the ratified shots (38)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -43,6 +43,7 @@ Beats and rulings, not finished pages.
 | 420-2.2.b00.610.035 | move 19 2 | Used |  |  |
 | 420-2.2.b00.610.036 | move 20 9 | Used | dark |  |
 | 420-2.2.b00.610.037 | move 20 10 | Used |  |  |
+| 420-2.2.b00.610.038 | move 21 10 | Used | where she takes them |  |
 
 ## Rulings (18)
 
@@ -61,7 +62,7 @@ Beats and rulings, not finished pages.
 | 420-2.2.r00.900.011 | B-0415, changed in part by B-0430 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Leah Turner, Ruth Carter, Ahdia Bacchus, The Go Squad, The anonymous call to the squad is Ryu |
 | 420-2.2.r00.900.012 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Tess Whitford, Victor Hernandez, Ruth Carter, CADENS, FAERIS, Tess's own FAERIS drone, The squad gets Leah out without Ahdia, The arena parking structure |
 | 420-2.2.r20.900.013 | B-0471, changed in part by B-0472 | Ruled | After her conversation with Jericho, Ruth arrives back at the penthouse and inexplicably tries to tell the team they need to disband. (Eidolon targeting her, B-0470.) | Ruth Carter, Dr. Jericho, Disbanding the squad, Eidolon |
-| 420-2.2.r20.900.014 | B-0472, changed in part by B-0495 | Ruled | Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben. | Ruth Carter, Victor Hernandez, Ben Bukowski, Tess Whitford, Dr. Ryu Matsuda, Ahdia Bacchus, The Go Squad, Leah Turner, CADENS, FAERIS, Disbanding the squad, Leta Owolowo, Eidolon targets Ruth, Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |
+| 420-2.2.r20.900.014 | B-0472, changed in part by B-0495 | Ruled | Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben. | Ruth Carter, Victor Hernandez, Ben Bukowski, Tess Whitford, Dr. Ryu Matsuda, Ahdia Bacchus, The Go Squad, Leah Turner, CADENS, FAERIS, Disbanding the squad, Leta Owolowo, Eidolon targets Ruth, Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them, Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta |
 | 420-2.2.r00.900.015 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ruth Carter, Ahdia Bacchus |
 | 420-2.2.r00.900.016 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | The Go Squad |
 | 420-2.2.r00.900.017 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia Bacchus, The MCC |

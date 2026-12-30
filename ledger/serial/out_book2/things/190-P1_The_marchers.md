@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (19)
+## In the ratified shots (28)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,6 +25,15 @@ Beats and rulings, not finished pages.
 | 190-P1.2.b00.600.005 | move 18 4 | Acts | make a run for it |  |
 | 190-P1.2.b00.230.002 | move 19 13 | Body | cuts on the wrists |  |
 | 190-P1.2.b00.610.007 | move 19 14 | Used | why they are there |  |
+| 190-P1.2.b00.600.006 | move 21 2 | Acts | march |  |
+| 190-P1.2.b00.400.002 | move 21 5 | Speaks | the chant frays |  |
+| 190-P1.2.b00.600.007 | move 21 5 | Acts | look at the person next to them |  |
+| 190-P1.2.b00.800.004 | move 21 5 | Theme | they start to look at each other | Fear response: fight, flight or freeze as fuel |
+| 190-P1.2.b00.600.008 | move 21 6 | Acts | close on them |  |
+| 190-P1.2.b00.620.002 | move 21 6 | Knows | not that Eidolon is doing it |  |
+| 190-P1.2.b00.800.005 | move 21 6 | Theme | they turn on the masks | Fear response: fight, flight or freeze as fuel |
+| 190-P1.2.b00.610.008 | move 21 7 | Used |  |  |
+| 190-P1.2.b00.600.009 | move 21 11 | Acts | walk around them |  |
 
 ## Rulings (10)
 

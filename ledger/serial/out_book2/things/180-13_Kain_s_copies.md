@@ -2,13 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 180-13.2.b03.120.001 | debate 9 | In this class |  | Kain has copies of himself |
 | 180-13.2.b00.120.002 | move 19 7 | In this class |  | Kain has copies of himself |
 | 180-13.2.b00.120.003 | move 19 14 | In this class |  | Kain has copies of himself |
+| 180-13.2.b00.120.004 | move 21 1 | In this class |  | Kain has copies of himself |
 
 ## Rulings (9)
 

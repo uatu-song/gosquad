@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (8)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,13 +14,15 @@ Beats and rulings, not finished pages.
 | 710-P87.2.b00.610.002 | move 20 3 | Used | she has no watch over her |  |
 | 710-P87.2.b00.640.002 | move 20 3 | Pays off | "Nothing rides over her shoulder where the drone used to" (named by Joe) |  |
 | 710-P87.2.b00.610.003 | move 20 8a | Used | too late for Ruth |  |
+| 710-P87.2.b00.610.004 | move 21 9 | Used |  |  |
+| 710-P87.2.b00.640.003 | move 21 9 | Pays off | "the drone is holding over her" (reader's pick) |  |
 
 ## Setups and payoffs that are ruled and have no beat yet (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P87.2.r20.640.003 | ruling B-0470 | Pays off | "Ruth is exposed, and Eidolon targets her" (named by Joe) |  |
-| 710-P87.2.r00.640.004 | ruling B-0478 | Pays off | "With the drone gone at move 19, Ruth is exposed" (named by Joe) |  |
+| 710-P87.2.r20.640.004 | ruling B-0470 | Pays off | "Ruth is exposed, and Eidolon targets her" (named by Joe) |  |
+| 710-P87.2.r00.640.005 | ruling B-0478 | Pays off | "With the drone gone at move 19, Ruth is exposed" (named by Joe) |  |
 
 ## Rulings (3)
 

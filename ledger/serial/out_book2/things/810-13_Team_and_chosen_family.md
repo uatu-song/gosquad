@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (8)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,6 +14,8 @@ Beats and rulings, not finished pages.
 | 810-13.2.b00.800.006 | move 18 4 | Theme | cannot carry one out past the rest | Victor Hernandez |
 | 810-13.2.b00.800.007 | move 18 6 | Theme | they do it without Ahdia | The Go Squad |
 | 810-13.2.b00.800.008 | move 19 4 | Theme | she leaves Ruth unwatched | Tess Whitford |
+| 810-13.2.b00.800.009 | move 21 9 | Theme | what she took off Ruth | Tess Whitford |
+| 810-13.2.b00.800.010 | move 21 10 | Theme | goes to the squad | Tess Whitford |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 

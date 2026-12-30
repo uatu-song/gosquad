@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (14)
+## In the ratified shots (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,6 +20,8 @@ Beats and rulings, not finished pages.
 | 810-1.2.b00.800.012 | move 16 2 | Theme | goes as himself | Ben Bukowski |
 | 810-1.2.b00.800.013 | move 18 2 | Theme | goes as himself | Ben Bukowski |
 | 810-1.2.b00.800.014 | move 18 5 | Theme | they film it themselves | The people held with Leah |
+| 810-1.2.b00.800.015 | move 21 2 | Theme | leads it from the front | Leta Owolowo |
+| 810-1.2.b00.800.016 | move 21 7 | Theme | cover the one who fell | Victor Hernandez, Ben Bukowski |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (2)
 

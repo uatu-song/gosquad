@@ -42,10 +42,6 @@ e r_decoy T5.2040.020~2050.010 span | Ahdia tries to take Kain and gets a decoy,
  b B-0147 B-0217
 e r_eidoloncadens T5.2010.110~2030.010 span | Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there | before Ruth's first visit, where she sees them; when it began is not ruled, the start here is only the night of the shooting
  b B-0474 B-0476
-e r_eidolontakesruth T5.2100.171~2899.900 span | Eidolon targets Ruth inside CADENS, and Ruth panics | after the drone leaves with Tess in move 19; how long after is not set; move 20 puts it the same night
- b B-0470 B-0484 B-0498 B-0499
-e r_vbattacked T5.2110.100~2899.910 span | Victor and Ben are attacked by the civilians they are helping, and Tess saves them | moves 20 to 21, shape only
- b B-0472 B-0495
 e r_lowest T5.2110.110~2899.920 span | Ruth's lowest point | move 22; what happens in it is not laid out
  b B-0500 B-0504 B-0505
 e r_disbands T5.2110.120~2899.930 span | Ruth disbands the squad | move 24, moved there from 22; no beats yet
@@ -54,15 +50,11 @@ e r_unmasks T5.2110.200~2899.980 span | Ruth has the Firas flashback, tells the 
  b B-0491
 e r_injectsleah T5.2110.190~2899.970 span | Ruth takes CR-7 for herself in a panic and injects Leah instead | before the unmasking; which move is not placed
  b B-0501 B-0502 B-0504
-e r_infected T5.2100.183~2899.907 span | Leta and Korede are infected by Eidolon at the march: Leta is petrified, Korede cries hysterically | at the march; the moment in it is not placed
- b B-0525
 e r_leahback T5.2110.195~2899.975 span | Leah arrives with Ruth, still limping | move 29; no beats yet
  b B-0506 B-0507
 e r_mobforgets T5.2110.210~2899.990 span | The squad neutralize Eidolon, and the mob remembers nothing | after the unmasking, at least through the end of this book; no beats yet
  b B-0510 B-0186
-e r_onemarch T5.2100.181~2899.905 span | The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency | after Tess is home with Leta; moves 21 to 36 are held as one day
- b B-0509 B-0520 B-0521 B-0522
-e r_webbruling T5.2100.182~2899.906 span | The news breaks that Webb will not be indicted | during the march; when in the day is not placed
+e r_webbruling T5.2110.031~2899.906 span | The news breaks that Webb will not be indicted | during the march; when in the day is not placed
  b B-0522 B-0137
 e r_letastepsin T5.2110.205~2899.985 span | Leta steps in front of the people turning on Ruth, and they back off | moves 33 and 34, after the unmasking and Eidolon's pivot; no beats yet
  b B-0219 B-0526

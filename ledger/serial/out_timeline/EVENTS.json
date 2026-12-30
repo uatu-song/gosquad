@@ -12517,27 +12517,17 @@
 ]
 },
 {
-"code": "920-P155",
-"at": "T5.2100.171~2899.900",
-"how": "span",
-"title": "Eidolon targets Ruth inside CADENS, and Ruth panics",
-"why": "after the drone leaves with Tess in move 19; how long after is not set; move 20 puts it the same night",
+"code": "920-P163",
+"at": "T5.2100.172",
+"how": "order",
+"title": "Eidolon moves through CADENS and closes on Ruth, and she panics",
+"why": "M20 1 to 6; read as the same night, straight after Jericho's door",
 "by": [
 "B-0470",
 "B-0484",
 "B-0498",
 "B-0499"
 ],
-"part": [],
-"seen": []
-},
-{
-"code": "920-P163",
-"at": "T5.2100.172",
-"how": "order",
-"title": "Eidolon moves through CADENS and closes on Ruth, and she panics",
-"why": "M20 1 to 6; read as the same night, straight after Jericho's door",
-"by": [],
 "part": [],
 "seen": [
 {
@@ -12693,46 +12683,6 @@
 ]
 },
 {
-"code": "920-P169",
-"at": "T5.2100.181~2899.905",
-"how": "span",
-"title": "The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency",
-"why": "after Tess is home with Leta; moves 21 to 36 are held as one day",
-"by": [
-"B-0509",
-"B-0520",
-"B-0521",
-"B-0522"
-],
-"part": [],
-"seen": []
-},
-{
-"code": "920-P170",
-"at": "T5.2100.182~2899.906",
-"how": "span",
-"title": "The news breaks that Webb will not be indicted",
-"why": "during the march; when in the day is not placed",
-"by": [
-"B-0522",
-"B-0137"
-],
-"part": [],
-"seen": []
-},
-{
-"code": "920-P161",
-"at": "T5.2100.183~2899.907",
-"how": "span",
-"title": "Leta and Korede are infected by Eidolon at the march: Leta is petrified, Korede cries hysterically",
-"why": "at the march; the moment in it is not placed",
-"by": [
-"B-0525"
-],
-"part": [],
-"seen": []
-},
-{
 "code": "920-P152",
 "at": "T5.2100.190",
 "how": "order",
@@ -12778,17 +12728,133 @@
 ]
 },
 {
-"code": "920-P156",
-"at": "T5.2110.100~2899.910",
+"code": "920-P172",
+"at": "T5.2110.030",
+"how": "order",
+"title": "The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front",
+"why": "M21 1 to 4, morning; read as the morning after the night at CADENS, because Tess comes straight from it; the order against M18 8 is not stated",
+"by": [
+"B-0509",
+"B-0520",
+"B-0521"
+],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M21",
+"a": 1,
+"z": 4,
+"who": [
+"100-19",
+"100-P2",
+"100-P1",
+"190-P1",
+"100-20",
+"100-16"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P170",
+"at": "T5.2110.031~2899.906",
 "how": "span",
-"title": "Victor and Ben are attacked by the civilians they are helping, and Tess saves them",
-"why": "moves 20 to 21, shape only",
+"title": "The news breaks that Webb will not be indicted",
+"why": "during the march; when in the day is not placed",
+"by": [
+"B-0522",
+"B-0137"
+],
+"part": [],
+"seen": []
+},
+{
+"code": "920-P173",
+"at": "T5.2110.040",
+"how": "order",
+"title": "Eidolon passes through the march, and the people Victor and Ben come to help turn on them",
+"why": "M21 5 to 7",
 "by": [
 "B-0472",
 "B-0495"
 ],
 "part": [],
-"seen": []
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M21",
+"a": 5,
+"z": 7,
+"who": [
+"195-P4",
+"190-P1",
+"100-P33",
+"100-20",
+"100-16"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P174",
+"at": "T5.2110.042",
+"how": "order",
+"title": "Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth",
+"why": "M21 8 and 9",
+"by": [
+"B-0525",
+"B-0511"
+],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M21",
+"a": 8,
+"z": 9,
+"who": [
+"100-P2",
+"100-P1",
+"100-19"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P175",
+"at": "T5.2110.050",
+"how": "order",
+"title": "Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta",
+"why": "M21 10 and 11",
+"by": [
+"B-0472"
+],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M21",
+"a": 10,
+"z": 11,
+"who": [
+"100-19",
+"100-20",
+"100-16",
+"190-P1",
+"100-P2",
+"100-P1"
+],
+"prop": ""
+}
+]
 },
 {
 "code": "920-P159",
@@ -13454,6 +13520,10 @@
 ],
 "100-P31": [
 "The cop who takes Leah's phone and punches her",
+""
+],
+"100-P33": [
+"The marcher who goes down in the crush",
 ""
 ]
 }

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (61)
+## In the ratified shots (62)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -67,6 +67,7 @@ Beats and rulings, not finished pages.
 | 180-1.2.b00.120.059 | move 19 7 | In this class |  | Chief John Whitford |
 | 180-1.2.b00.120.060 | move 19 8 | In this class |  | Chief John Whitford |
 | 180-1.2.b00.120.061 | move 19 13 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.062 | move 21 1 | In this class |  | Chief John Whitford |
 
 ## Rulings (74)
 

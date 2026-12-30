@@ -165,6 +165,7 @@
 100	P30	downcop		The cop Leah tells to stop
 100	P31	punchcop		The cop who takes Leah's phone and punches her
 100	P32	moved: CHR-MOTHER-FAERIS		(moved off this shelf) Mother FAERIS
+100	P33	fallenmarcher		The marcher who goes down in the crush
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -542,6 +543,7 @@
 340	P6	tessdress		The dress Tess wears to the ball
 340	P7	victortux		Victor's tux, lent to Korede
 340	P8	ballheels		Tess's heels at the ball
+340	P9	letajacket		Leta's jacket
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
@@ -699,6 +701,7 @@
 350	P21	phonebin		The bin of confiscated phones
 350	P22	podium2		Kain's podium the morning after the arena
 350	P23	kneebrace		Leah's knee brace
+350	P24	marchsigns		The marchers' signs
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -798,6 +801,7 @@
 410	P21	roundupst		The street of the demonstration that is rounded up
 410	P22	arenapark		The arena parking structure
 410	P23	carparkroof		The rooftop car park where Tess takes the patrol apart
+410	P24	marchavenue		The avenue the march takes
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -872,6 +876,7 @@
 450	27	tankroom	ITM-KAIN-CLONE-TANKS	The tank room under the building
 450	28	tanks		The tanks with the Kain copies
 450	P1	triomfgarage		The TRIOMF Security garage
+450	P2	triomfhq		TRIOMF headquarters, the tower at the end of the street
 460	1	usa		The United States
 460	2	glacier	LOC-MONTANA	Glacier National Park, Montana
 460	3	childcare		The Army base childcare
@@ -1211,6 +1216,7 @@
 710	P120	recordingpays		The FAERIS recording of Eidolon teaches the team about it
 710	P121	webbtrial		The ongoing Webb trial, and the ruling that breaks during the march
 710	P122	letapetrified		Leta is petrified at the march, then steps in front of a mob
+710	P123	march2		The one march to TRIOMF headquarters
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1665,6 +1671,8 @@
 850	P15	scene: Scene: The held people run for it		Scene: The held people run for it
 850	P16	scene: Scene: Tess takes a TRIOMF Security patrol apart alone		Scene: Tess takes a TRIOMF Security patrol apart alone
 850	P17	scene: Scene: Tess and her FAERIS follow Kain and her father through the garage		Scene: Tess and her FAERIS follow Kain and her father through the garage
+850	P18	scene: Scene: The march turns on Victor and Ben, who will not hit back		Scene: The march turns on Victor and Ben, who will not hit back
+850	P19	scene: Scene: Tess gets Victor and Ben out of the march		Scene: Tess gets Victor and Ben out of the march
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
 920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
 920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts
@@ -2061,3 +2069,7 @@
 920	P169	r_onemarch		Event: The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency
 920	P170	r_webbruling		Event: The news breaks that Webb will not be indicted
 920	P171	r_letastepsin		Event: Leta steps in front of the people turning on Ruth, and they back off
+920	P172	b_marchsets		Event: The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front
+920	P173	b_marchturns		Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them
+920	P174	b_infected		Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth
+920	P175	b_tesssaves		Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta

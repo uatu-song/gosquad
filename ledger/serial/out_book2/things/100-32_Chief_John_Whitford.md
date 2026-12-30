@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (55)
+## In the ratified shots (56)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -61,6 +61,7 @@ Beats and rulings, not finished pages.
 | 100-32.2.b00.500.020 | move 19 8 | Relationship | the boss and his man | Harding Kain |
 | 100-32.2.b00.600.008 | move 19 8 | Acts | stops when Kain stops |  |
 | 100-32.2.b00.610.014 | move 19 13 | Used | the subject |  |
+| 100-32.2.b00.610.015 | move 21 1 | Used | her father, what she has just come from |  |
 
 ## Rulings (9)
 

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (54)
+## In the ratified shots (55)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -60,6 +60,7 @@ Beats and rulings, not finished pages.
 | 100-23.2.b00.600.009 | move 19 14 | Acts | does not pull back, sends TRIOMF Security into the neighbourhoods |  |
 | 100-23.2.b00.620.002 | move 19 14 | Knows | the way in and out belongs to one outfit |  |
 | 100-23.2.b00.800.008 | move 19 14 | Theme | he does not pull back | Power without oversight |
+| 100-23.2.b00.610.009 | move 21 2 | Used | whose presidency they oppose |  |
 
 ## Rulings (44)
 
@@ -98,7 +99,7 @@ Beats and rulings, not finished pages.
 | 100-23.2.r19.900.031 | B-0469, changed in part by B-0514 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Tess Whitford, Leah Turner, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
 | 100-23.2.r00.900.032 | B-0492, changed in part by B-0493 | Ruled | Both stand (Joe: 'Can it be both?' then 'word' to Claude's wording): earlier, the idea of unmasking is put on the table as a plan, with Jericho's help, reasoned from the rule that Eidolon can only turn up fear that is already there (the city fears masked strangers Kain called terrorists). The squad does not act on it then. At the climax, after her flashback, Ruth makes the call and they trust her. The idea has merit and works until Eidolon pivots; Jericho looks helpful and is not to blame as far as anyone can tell. The reasoning as worded is Claude's, approved by Joe. | Ruth Carter, Dr. Jericho, The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Eidolon, The Go Squad called terrorists |
 | 100-23.2.r00.900.033 | B-0493 | Ruled | Conditional: Kain, as a public taunt or dare, is the one who first puts 'unmask' on the table (ironic, since Ruth later takes it). Joe: it works as long as it fits. Where and how it is said is not placed. Jericho's part (telling Ruth why it would work) stands from B-0492. | Ruth Carter, Dr. Jericho, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order |
-| 100-23.2.r00.900.034 | B-0509 | Ruled | The march is organized to march on TRIOMF headquarters, to oppose Kain's presidency, which 'represents everything wrong with the country' or something. Which march this is (the one at moves 20-21, or the climax march at 31-34) was asked of Joe and is not yet answered. | Leta Owolowo, TRIOMF, TRIOMF and what Kain runs through it, everything, The march, Event: The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency |
+| 100-23.2.r00.900.034 | B-0509 | Ruled | The march is organized to march on TRIOMF headquarters, to oppose Kain's presidency, which 'represents everything wrong with the country' or something. Which march this is (the one at moves 20-21, or the climax march at 31-34) was asked of Joe and is not yet answered. | Leta Owolowo, TRIOMF, TRIOMF and what Kain runs through it, everything, The march, TRIOMF headquarters, the tower at the end of the street, Event: The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front |
 | 100-23.2.r19.900.035 | B-0516 | Ruled | Confirmed by Joe: the TRIOMF Security garage is where Tess learns about the Kain clones (move 19, shots 5 to 8). The teleport change (B-0515) leaves that as it is. | Tess Whitford, TRIOMF, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires |
 | 100-23.2.r00.900.036 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
 | 100-23.2.r00.900.037 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |

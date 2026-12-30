@@ -291,6 +291,7 @@ e b_eidolonnamed 2100.165 order | Jericho names Eidolon to Ruth | M19 6 and 9 to
  s M19:9-11 -tess
 e b_eidolontakes 2100.172 order | Eidolon moves through CADENS and closes on Ruth, and she panics | M20 1 to 6; read as the same night, straight after Jericho's door
  s M20:1-6
+ b B-0470 B-0484 B-0498 B-0499
 e b_takesinjector 2100.173 order | Ruth takes an auto injector from her old lab | M20 7; whether it belongs here or at move 22 is open
  s M20:7-7
 e b_ryufindsruth 2100.174 order | Ryu finds Ruth in the corridor and gets her out | M20 8
@@ -317,3 +318,15 @@ e b_takeover 2110.010 order | Kain says the police have failed the city; his sec
  t D:9-9 =ahdia,tess,ruth,ben,leah
 + v_stolen
  m R:9-9
+e b_marchsets 2110.030 order | The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front | M21 1 to 4, morning; read as the morning after the night at CADENS, because Tess comes straight from it; the order against M18 8 is not stated
+ s M21:1-4
+ b B-0509 B-0520 B-0521
+e b_marchturns 2110.040 order | Eidolon passes through the march, and the people Victor and Ben come to help turn on them | M21 5 to 7
+ s M21:5-7
+ b B-0472 B-0495
+e b_infected 2110.042 order | Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth | M21 8 and 9
+ s M21:8-9
+ b B-0525 B-0511
+e b_tesssaves 2110.050 order | Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta | M21 10 and 11
+ s M21:10-11
+ b B-0472

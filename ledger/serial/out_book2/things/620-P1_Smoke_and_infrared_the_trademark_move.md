@@ -2,12 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 620-P1.2.b00.640.001 | move 18 3 | Pays off | "their trademark move" (named by Joe) |  |
 | 620-P1.2.b00.610.001 | move 18 3b | Used |  |  |
+| 620-P1.2.b00.610.002 | move 21 10 | Used |  |  |
 
 ## Rulings (1)
 

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (16)
+## In the ratified shots (20)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,8 +20,12 @@ Beats and rulings, not finished pages.
 | 810-P1.2.b00.800.012 | move 20 4 | Theme | nothing else shows | Eidolon |
 | 810-P1.2.b00.800.013 | move 20 6 | Theme | the panic in her body | Ruth Carter |
 | 810-P1.2.b00.800.014 | move 20 8a | Theme | the whole building is in it now | CADENS staff |
-| 810-P1.2.b00.800.015 | tearing 3 | Theme | the fear is eased | The whole being Eidolon is torn from, The person awake at the window |
-| 810-P1.2.b00.800.016 | tearing 10 | Theme | the shaking is back | The person awake at the window |
+| 810-P1.2.b00.800.015 | move 21 5 | Theme | they start to look at each other | The marchers |
+| 810-P1.2.b00.800.016 | move 21 6 | Theme | they turn on the masks | The marchers |
+| 810-P1.2.b00.800.017 | move 21 8 | Theme | freeze | Leta Owolowo |
+| 810-P1.2.b00.800.018 | move 21 8 | Theme | sobbing | Korede Owolowo |
+| 810-P1.2.b00.800.019 | tearing 3 | Theme | the fear is eased | The whole being Eidolon is torn from, The person awake at the window |
+| 810-P1.2.b00.800.020 | tearing 10 | Theme | the shaking is back | The person awake at the window |
 
 ## Rulings (4)
 

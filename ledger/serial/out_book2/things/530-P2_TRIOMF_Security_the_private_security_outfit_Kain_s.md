@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (11)
+## In the ratified shots (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,6 +17,9 @@ Beats and rulings, not finished pages.
 | 530-P2.2.b00.610.009 | move 19 5 | Used | its garage |  |
 | 530-P2.2.b00.600.001 | move 19 14 | Acts | rolls out to the marchers' blocks |  |
 | 530-P2.2.b00.620.001 | move 19 14 | Knows | not who else lives there |  |
+| 530-P2.2.b00.600.002 | move 21 4 | Acts | lines the route and does nothing |  |
+| 530-P2.2.b00.610.010 | move 21 4 | Used |  | Kain's security takes over from the police |
+| 530-P2.2.b00.800.001 | move 21 4 | Theme | they stand and do nothing | Institutions fail the people they serve |
 
 ## Rulings (3)
 

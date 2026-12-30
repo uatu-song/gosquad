@@ -2,9 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P122.2.r00.630.001 | ruling B-0525 | Setup planted | "Leta is petrified" |  |
+| 710-P122.2.b00.630.001 | move 21 8 | Setup planted | "Leta is petrified" |  |
+| 710-P122.2.b00.635.001 | move 21 11 | Setup returns | "around Leta, who has not moved" |  |
+
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
 | 710-P122.2.r00.640.001 | ruling B-0526 | Pays off | "Leta steps in front of the people turning on Ruth" |  |

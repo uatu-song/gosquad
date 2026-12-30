@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (19)
+## In the ratified shots (20)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,7 +24,8 @@ Beats and rulings, not finished pages.
 | 830-13.2.b00.650.016 | move 18 5 | Occurs | The counter from chapter 2 runs again |  |
 | 830-13.2.b00.650.017 | move 19 6 | Occurs | The good chair again |  |
 | 830-13.2.b00.650.018 | move 20 2 | Occurs | The people Ruth noticed at move 10 |  |
-| 830-13.2.b00.650.019 | tearing 10 | Occurs | Back to the same window |  |
+| 830-13.2.b00.650.019 | move 21 2 | Occurs | bigger than the first one |  |
+| 830-13.2.b00.650.020 | tearing 10 | Occurs | Back to the same window |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 

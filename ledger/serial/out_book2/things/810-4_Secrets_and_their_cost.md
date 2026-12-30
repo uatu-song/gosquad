@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (28)
+## In the ratified shots (29)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -34,6 +34,7 @@ Beats and rulings, not finished pages.
 | 810-4.2.b00.800.026 | move 17 5b | Theme | covers for her | Dr. Ryu Matsuda |
 | 810-4.2.b00.800.027 | move 18 7 | Theme | it plays | Ahdia Bacchus |
 | 810-4.2.b00.800.028 | move 19 13 | Theme | she cannot say how she knows | Tess Whitford |
+| 810-4.2.b00.800.029 | move 21 1 | Theme | she says yes and tells her nothing | Tess Whitford |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 

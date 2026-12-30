@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (19)
+## In the ratified shots (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,6 +25,10 @@ Beats and rulings, not finished pages.
 | 210-P1.2.b00.500.002 | move 20 8a | Relationship | it protects her | Tess Whitford |
 | 210-P1.2.b00.600.005 | move 20 8a | Acts | arrive | Tess Whitford |
 | 210-P1.2.b00.600.006 | move 20 8a | Acts | turns on the spot, detects Eidolon, takes Tess home before she can be infected |  |
+| 210-P1.2.b00.610.008 | move 21 1 | Used | brings her home |  |
+| 210-P1.2.b00.300.003 | move 21 3 | Uses ability | unseen | Stealth and disappearing |
+| 210-P1.2.b00.600.007 | move 21 3 | Acts | over Tess, unseen |  |
+| 210-P1.2.b00.600.008 | move 21 9 | Acts | holds over her |  |
 
 ## Rulings (11)
 

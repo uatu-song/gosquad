@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (11)
+## In the ratified shots (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,6 +17,8 @@ Beats and rulings, not finished pages.
 | 850-1.2.b00.650.009 | move 18 3b | Occurs | Victor and Tess drop the guards in the smoke, lines 3b to 3c | Victor Hernandez, Tess Whitford, The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her |
 | 850-1.2.b00.650.010 | move 18 4 | Occurs | The held people run for it, lines 4 to 5 | Victor Hernandez, The people held with Leah, The marchers, The cops guarding the arena parking structure |
 | 850-1.2.b00.650.011 | move 19 3 | Occurs | Tess and her FAERIS follow Kain and her father through the garage, lines 3 to 12 | Ruth Carter, Tess Whitford, Harding Kain, Chief John Whitford, Dr. Jericho |
+| 850-1.2.b00.650.012 | move 21 5 | Occurs | The march turns on Victor and Ben, who will not hit back, lines 5 to 7 | Eidolon, The marchers, The marcher who goes down in the crush, Victor Hernandez, Ben Bukowski |
+| 850-1.2.b00.650.013 | move 21 10 | Occurs | Tess gets Victor and Ben out of the march, line 10 | Tess Whitford, Victor Hernandez, Ben Bukowski |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 

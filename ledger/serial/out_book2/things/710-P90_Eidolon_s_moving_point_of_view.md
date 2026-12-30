@@ -2,11 +2,12 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P90.2.b00.610.001 | move 20 1 | Used |  |  |
+| 710-P90.2.b00.610.002 | move 21 5 | Used | the bodiless camera from CADENS |  |
 
 ## Rulings (1)
 

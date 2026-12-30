@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (13)
+## In the ratified shots (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,3 +19,4 @@ Beats and rulings, not finished pages.
 | 610-3.2.b00.610.006 | move 19 5 | Used | how they arrive |  |
 | 610-3.2.b00.610.007 | move 19 12 | Used | not on her order |  |
 | 610-3.2.b00.610.008 | move 20 8a | Used | twice, there and home |  |
+| 610-3.2.b00.610.009 | move 21 1 | Used | lands where Leta cannot see |  |

@@ -2,13 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 720-27.2.b03.635.001 | debate 9 | Setup returns | "Kain should be dead, but he is on TV" (reader's pick) |  |
 | 720-27.2.b00.640.001 | move 19 7 | Pays off | "what they cost to grow" (named by Joe) |  |
 | 720-27.2.b00.610.001 | move 19 14 | Used | the one taken |  |
+| 720-27.2.b00.610.002 | move 21 1 | Used | what she has just come from |  |
 
 ## Setups and payoffs that are ruled and have no beat yet (2)
 

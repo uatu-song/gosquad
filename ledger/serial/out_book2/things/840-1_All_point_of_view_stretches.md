@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (25)
+## In the ratified shots (26)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -30,7 +30,8 @@ Beats and rulings, not finished pages.
 | 840-1.2.b00.650.022 | move 18 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 8; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
 | 840-1.2.b00.650.023 | move 19 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 14; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
 | 840-1.2.b00.650.024 | move 20 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 10; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
-| 840-1.2.b00.650.025 | tearing 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 10; outside any one person | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.025 | move 21 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 11; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.026 | tearing 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 10; outside any one person | Narrator outside any one person, or moving between people |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 

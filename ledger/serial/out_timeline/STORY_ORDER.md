@@ -7,10 +7,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
-| ratified shots |  | 81 | 15 |  | 96 |
+| ratified shots |  | 85 | 15 |  | 100 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 17 | 16 | 33 |
+| ruling only |  |  | 13 | 16 | 29 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1782,12 +1782,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M19 6 and 9 to 11; the first time anyone in the story is told its name; cut against the garage
 - Shown: Book 2 move 19 6 (Dr. Jericho, Ruth Carter); Book 2 move 19 9-11 (Dr. Jericho, Ruth Carter)
 
-**T5.2100.171~2899.900** Eidolon targets Ruth inside CADENS, and Ruth panics (920-P155; somewhere between)
-- Placed by: after the drone leaves with Tess in move 19; how long after is not set; move 20 puts it the same night
-- Rulings: B-0470, B-0484, B-0498, B-0499
-
 **T5.2100.172** Eidolon moves through CADENS and closes on Ruth, and she panics (920-P163; before/after only)
 - Placed by: M20 1 to 6; read as the same night, straight after Jericho's door
+- Rulings: B-0470, B-0484, B-0498, B-0499
 - Shown: Book 2 move 20 1-6 (Eidolon, CADENS staff, Ruth Carter)
 
 **T5.2100.173** Ruth takes an auto injector from her old lab (920-P164; before/after only)
@@ -1814,18 +1811,6 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M19 13 "later that night"; after M20 8a
 - Shown: Book 2 move 19 13 (Leta Owolowo, The marchers, Tess Whitford)
 
-**T5.2100.181~2899.905** The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency (920-P169; somewhere between)
-- Placed by: after Tess is home with Leta; moves 21 to 36 are held as one day
-- Rulings: B-0509, B-0520, B-0521, B-0522
-
-**T5.2100.182~2899.906** The news breaks that Webb will not be indicted (920-P170; somewhere between)
-- Placed by: during the march; when in the day is not placed
-- Rulings: B-0522, B-0137
-
-**T5.2100.183~2899.907** Leta and Korede are infected by Eidolon at the march: Leta is petrified, Korede cries hysterically (920-P161; somewhere between)
-- Placed by: at the march; the moment in it is not placed
-- Rulings: B-0525
-
 **T5.2100.190** Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods (920-P152; before/after only)
 - Placed by: M19 14; before the podium by order of the garage scene, the beat does not say
 - Shown: Book 2 move 19 14 (Harding Kain)
@@ -1836,9 +1821,29 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M18 8, morning to evening
 - Shown: Book 2 move 18 8 (Chief John Whitford, Harding Kain)
 
-**T5.2110.100~2899.910** Victor and Ben are attacked by the civilians they are helping, and Tess saves them (920-P156; somewhere between)
-- Placed by: moves 20 to 21, shape only
+**T5.2110.030** The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front (920-P172; before/after only)
+- Placed by: M21 1 to 4, morning; read as the morning after the night at CADENS, because Tess comes straight from it; the order against M18 8 is not stated
+- Rulings: B-0509, B-0520, B-0521
+- Shown: Book 2 move 21 1-4 (Tess Whitford, Leta Owolowo, Korede Owolowo, The marchers, Victor Hernandez, Ben Bukowski)
+
+**T5.2110.031~2899.906** The news breaks that Webb will not be indicted (920-P170; somewhere between)
+- Placed by: during the march; when in the day is not placed
+- Rulings: B-0522, B-0137
+
+**T5.2110.040** Eidolon passes through the march, and the people Victor and Ben come to help turn on them (920-P173; before/after only)
+- Placed by: M21 5 to 7
 - Rulings: B-0472, B-0495
+- Shown: Book 2 move 21 5-7 (Eidolon, The marchers, The marcher who goes down in the crush, Victor Hernandez, Ben Bukowski)
+
+**T5.2110.042** Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth (920-P174; before/after only)
+- Placed by: M21 8 and 9
+- Rulings: B-0525, B-0511
+- Shown: Book 2 move 21 8-9 (Leta Owolowo, Korede Owolowo, Tess Whitford)
+
+**T5.2110.050** Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta (920-P175; before/after only)
+- Placed by: M21 10 and 11
+- Rulings: B-0472
+- Shown: Book 2 move 21 10-11 (Tess Whitford, Victor Hernandez, Ben Bukowski, The marchers, Leta Owolowo, Korede Owolowo)
 
 **T5.2110.110~2899.920** Ruth's lowest point (920-P159; somewhere between)
 - Placed by: move 22; what happens in it is not laid out

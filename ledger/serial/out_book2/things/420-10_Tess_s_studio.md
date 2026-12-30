@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (9)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,3 +15,4 @@ Beats and rulings, not finished pages.
 | 420-10.2.b00.610.007 | dinner at Tess's 7 | Used |  |  |
 | 420-10.2.b00.610.008 | dinner at Tess's 8 | Used |  |  |
 | 420-10.2.b00.610.009 | move 19 13 | Used |  |  |
+| 420-10.2.b00.610.010 | move 21 1 | Used |  |  |

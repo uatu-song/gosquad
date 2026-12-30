@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Beats and rulings, not finished pages.
 | 720-P18.2.b00.610.002 | dinner at Tess's 5 | Used | the chief does not know |  |
 | 720-P18.2.b00.610.003 | dinner at Tess's 6 | Used |  |  |
 | 720-P18.2.b00.610.004 | move 19 13 | Used |  |  |
+| 720-P18.2.b00.610.005 | move 21 1 | Used |  |  |
 
 ## Rulings (3)
 

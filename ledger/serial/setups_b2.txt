@@ -83,8 +83,7 @@ J B-0457 "The scene needs her to abandon Ruth or leave Ruth unprotected, right?"
 J B-0472 "Tess finally gets her head right to appear and save them"
 S M13:5 Tess does not celebrate
 S* M19:4 Nothing is left watching the building
-P* B-0472 Tess finally gets her head right, appears, saves them
-N The save has no beat.
+P* M21:10 Tess finally gets her head right
 = faeriswatch
 J B-0457 "how is she even doing that to begin with? That needs light setup"
 J B-0478 "the reason she was protected from previous infection"
@@ -96,6 +95,7 @@ P M19:10 She goes on without it
 P* B-0478 With the drone gone at move 19, Ruth is exposed
 P* B-0470 Ruth is exposed, and Eidolon targets her
 P* M20:3 Nothing rides over her shoulder where the drone used to
+P M21:9 the drone is holding over her
 N That the drone was hiding Ruth from Eidolon is ruled; when the reader or the squad learns it is not set.
 = insidecomms
 J B-0462 "the only way they can maintain comms in their secure facility. That should be shared in move 10"
@@ -713,9 +713,9 @@ J B-0521 "It should just be one march."
 J? B-0496 "This march may need a SETUP, mentioned by Leta to Tess in one of their interactions"
 J? B-0495 "Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta"
 S*? B-0496 mentioned by Leta to Tess in one of their interactions
-S*? B-0520 hey hon, ready to go to the march?
-P* B-0496 the march itself, where Victor and Ben are overwatch and civilians turn on them
-N Joe's holding idea is that Leta says it when the drone brings Tess home (B-0520); no beat yet. There is one march from here (B-0521), to TRIOMF headquarters (B-0509). Whether move 21 is that march has not been answered.
+S* M21:1 hey hon, ready to go to the march?
+P* M21:6 Victor and Ben get attacked by civilians they're trying to help
+N The mention and the march are both in move 21, a few shots apart. Joe asked for the line as "something like that", so its wording is a placeholder.
 = firasrhyme|710|Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself
 J B-0502 "It also rhymes with Firas injecting Ahdia instead of himself at the end of book 1"
 J B-0501 "instead of injecting herself, she injects Leah (off page)"
@@ -739,8 +739,8 @@ J B-0512 "She'll be fine, we'll be right back"
 S* M19:4 She'll be fine, we'll be right back, we have to
 R* B-0511 prevent, not neutralize, Eidolon from infecting someone it protects
 R M20:8a Ruth is already gone
-P* B-0511 it makes Tess realize how she failed Ruth
-N The realization has no beat and no move. The reason Tess gives the drone is still a blank Joe left to fill.
+P* M21:9 She understands what it would have been doing over Ruth
+N The place of the realization is Claude's pick, ratified with the move. The reason Tess gives the drone is still a blank Joe left to fill.
 = recordingpays|710|The FAERIS recording of Eidolon teaches the team about it
 J B-0517 "now they have a FAERIS recording and analysis of Eidolon for more information that the team learns about it"
 S* M20:8a The drone turns on the spot, reading something Tess cannot see
@@ -763,6 +763,7 @@ R 1:30:125 Welcome to Carl Tucker Tonight
 P* B-0524 its return in Book 2
 N Joe said it can come back. Where it appears is not placed. Using it to carry the missing dictators and the Webb trial is Claude's reading.
 = letapetrified|710|Leta is petrified at the march, then steps in front of a mob
-S B-0525 Leta is petrified
+S M21:8 Leta is petrified
+R M21:11 around Leta, who has not moved
 P B-0526 Leta steps in front of the people turning on Ruth
 N Joe ruled both halves; putting them together is Claude's reading. What brings Leta out of it, and how she stops them, are not decided.

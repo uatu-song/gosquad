@@ -33,7 +33,7 @@ EX={'c_police':['riotpolice','puller','riotshields','riotbatons','webb','ball','
 CLS=[(k,m+EX.get(k,[])) for k,m in CLS]
 D2,E2,M2=timeline.load(H+'/timeline/b2.txt',reg,bad,old=EV);D3,E3=timeline.load(H+'/timeline/ruled.txt',reg,bad)   # events, in story order
 BY=collections.defaultdict(list)
-for e in E3:
+for e in E2+E3:
     for i in e['by']:BY[i].append(e)
 AT2={};TELL2=collections.defaultdict(list)
 NOMATCH={k for k,_ in CLS}-{'c_police','c_triomf','c_brute','c_tank','c_swat'}

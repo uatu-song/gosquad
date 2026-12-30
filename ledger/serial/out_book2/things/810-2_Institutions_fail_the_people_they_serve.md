@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (11)
+## In the ratified shots (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ Beats and rulings, not finished pages.
 | 810-2.2.b00.800.009 | move 17 1 | Theme | excessive force | The police at the roundup |
 | 810-2.2.b00.800.010 | move 17 3b | Theme | nobody booked, nobody charged | The cops guarding the arena parking structure |
 | 810-2.2.b00.800.011 | move 18 8 | Theme | cannot explain it | Chief John Whitford |
+| 810-2.2.b00.800.012 | move 21 4 | Theme | they stand and do nothing | TRIOMF Security, the private security outfit Kain's foundation hires |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (1)
 

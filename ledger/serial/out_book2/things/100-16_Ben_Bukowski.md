@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (91)
+## In the ratified shots (105)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -97,6 +97,20 @@ Beats and rulings, not finished pages.
 | 100-16.2.b00.600.019 | move 18 2 | Acts | causes a scene, bare-faced |  |
 | 100-16.2.b00.800.009 | move 18 2 | Theme | goes as himself | Ordinary people choosing to act |
 | 100-16.2.b00.860.006 | move 18 2 | Makes a joke | wanting his shift back | Comic irony |
+| 100-16.2.b00.500.013 | move 21 3 | Relationship | on overwatch together | Victor Hernandez |
+| 100-16.2.b00.600.020 | move 21 3 | Acts | pace the march from above, as overwatch | Victor Hernandez |
+| 100-16.2.b00.220.007 | move 21 6 | Wears | masked | Victor Hernandez |
+| 100-16.2.b00.600.021 | move 21 6 | Acts | drop in to get them up | Victor Hernandez |
+| 100-16.2.b00.610.005 | move 21 6 | Used | attacked by the people they are helping | Victor Hernandez |
+| 100-16.2.b00.230.003 | move 21 7 | Body | nearly dies |  |
+| 100-16.2.b00.310.001 | move 21 7 | Ability limit | they will not use their strength on the crowd | Victor Hernandez |
+| 100-16.2.b00.600.022 | move 21 7 | Acts | will not hit back | Victor Hernandez |
+| 100-16.2.b00.600.023 | move 21 7 | Acts | covers the one who fell |  |
+| 100-16.2.b00.800.010 | move 21 7 | Theme | they do not use what they have | Victor Hernandez, Choosing what to do with power |
+| 100-16.2.b00.800.011 | move 21 7 | Theme | cover the one who fell | Victor Hernandez, Ordinary people choosing to act |
+| 100-16.2.b00.230.004 | move 21 10 | Body | dying | Victor Hernandez |
+| 100-16.2.b00.500.014 | move 21 10 | Relationship | she comes for them | Tess Whitford, Victor Hernandez |
+| 100-16.2.b00.610.006 | move 21 10 | Used | dying, thirty yards away | Victor Hernandez |
 
 ## Rulings (31)
 
@@ -129,8 +143,8 @@ Beats and rulings, not finished pages.
 | 100-16.2.r00.900.025 | B-0431, changed in part by B-0447 | Ruled | Nobody calls Ben. After the first ring to Ahdia the cops confiscate the phone, so there is no voicemail and no second call. The detention is to be made a dire situation. | Leah Turner, Ahdia Bacchus, THE POLICE, everything |
 | 100-16.2.r00.900.026 | B-0437 | Ruled | Ben's diversion: barefaced, he causes a scene for being taken off detail or something. |  |
 | 100-16.2.r00.900.027 | B-0450 | Ruled | The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security. | Harding Kain, TRIOMF, Kain's foundation, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires |
-| 100-16.2.r20.900.028 | B-0472, changed in part by B-0495 | Ruled | Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben. | Ruth Carter, Victor Hernandez, Tess Whitford, Dr. Ryu Matsuda, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, Leah Turner, CADENS, FAERIS, Disbanding the squad, Leta Owolowo, Eidolon targets Ruth, Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |
-| 100-16.2.r00.900.029 | B-0495, changed in part by B-0509, holding idea | Ruled | Holding ('Let's say'): Victor and Ben serve as overwatch for another Isaiah Bennett march organized by Leta. Tess and Korede are by Leta's side. Joe asked whether it tracks; Korede's presence is shown to him against the earlier ruling that his last Book 2 scene comes after the ball, and awaits his word. | Victor Hernandez, Leta Owolowo, Tess Whitford, Korede Owolowo, Isaiah Bennett, The policeman's ball, Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |
+| 100-16.2.r20.900.028 | B-0472, changed in part by B-0495 | Ruled | Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben. | Ruth Carter, Victor Hernandez, Tess Whitford, Dr. Ryu Matsuda, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, Leah Turner, CADENS, FAERIS, Disbanding the squad, Leta Owolowo, Eidolon targets Ruth, Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them, Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta |
+| 100-16.2.r00.900.029 | B-0495, changed in part by B-0509, holding idea | Ruled | Holding ('Let's say'): Victor and Ben serve as overwatch for another Isaiah Bennett march organized by Leta. Tess and Korede are by Leta's side. Joe asked whether it tracks; Korede's presence is shown to him against the earlier ruling that his last Book 2 scene comes after the ball, and awaits his word. | Victor Hernandez, Leta Owolowo, Tess Whitford, Korede Owolowo, Isaiah Bennett, The policeman's ball, Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them |
 | 100-16.2.r00.900.030 | B-0496, changed in part by B-0520 | Ruled | SETUP (stated by Joe as such): the Isaiah Bennett march of moves 20-21 may need a setup, mentioned by Leta to Tess in one of their interactions. PAYOFF: the march itself, where Victor and Ben are overwatch and civilians turn on them (B-0495, B-0472). Which Leta and Tess interaction carries it is not placed. | Leta Owolowo, Tess Whitford, Victor Hernandez, Isaiah Bennett, The march |
 | 100-16.2.r00.900.031 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
 
