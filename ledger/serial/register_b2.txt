@@ -139,3 +139,7 @@ jerichohelp|710|Jericho's helpful act||seemingly helpful
 tesssuspect|710|Suspicion falls on Tess||suspicion
 drain|730|Ahdia drains whether or not she turns time back||drains regardless
 fearamp|730|Eidolon's fear amplification|MEC-EIDOLON-FEAR|
+# added 2026-12-30 (B-0344 to B-0347, debate beats 1 and 3 reworded)
+tessdrone|210|Tess's own FAERIS drone||
+stripes|220|The suit stripes, one colour per member||stripe/stripes
+ahdiarobe|340|Ahdia's bathrobe and slippers||bathrobe

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (39)
+## Rulings (40)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -36,21 +36,23 @@ Beats and rulings, not finished pages.
 | 100-2.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding |
 | 100-2.2.r03.900.029 | B-0301 | Ruled | The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum. | Tess Whitford, Isaiah Bennett, The squad's debate after the march |
 | 100-2.2.r03.900.030 | B-0318 | Ruled | Ruth should check on Ahdia; she cares about her. Ahdia puts on a brave face, says she's fine, and lies to Ruth. Hence the joking. (Replaces Claude's proposed beat in which nobody checks Ahdia.) | Ahdia Bacchus, Ahdia hides how bad she is |
-| 100-2.2.r00.900.031 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.032 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.033 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.034 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.035 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.036 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.037 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.038 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.039 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r00.900.031 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ben Bukowski, Leah Turner, The suit stripes, one colour per member |
+| 100-2.2.r00.900.032 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.033 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.034 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.035 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.036 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.037 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.038 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.039 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.040 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
-## PROPOSED beats, not ratified, not in any total (37)
+## PROPOSED beats, not ratified, not in any total (38)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-2.2.p03.200.001 | PROPOSED debate 3 | Fact | rebuilt it herself |  |
+| 100-2.2.p03.220.001 | PROPOSED debate 3 | Wears | green, a holding place | The suit stripes, one colour per member |
 | 100-2.2.p03.610.001 | PROPOSED debate 3 | Used | hung like a stethoscope | Ruth's rebuilt harness |
 | 100-2.2.p03.500.001 | PROPOSED debate 5 | Relationship | on the same side | Tess Whitford |
 | 100-2.2.p03.300.001 | PROPOSED debate 6 | Uses ability | examines them while she argues | Medicine |

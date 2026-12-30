@@ -12,6 +12,6 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 610-3.2.p03.300.001 | PROPOSED debate 1 | Uses ability | lands everyone | Tess Whitford |
+| 610-3.2.p03.300.001 | PROPOSED debate 1 | Uses ability | one group lands with her | Tess Whitford, Tess's own FAERIS drone |
 | 610-3.2.p03.610.001 | PROPOSED debate 8 | Used |  |  |
 | 610-3.2.p00.610.002 | PROPOSED station 4 | Used | why nobody just came to get him |  |

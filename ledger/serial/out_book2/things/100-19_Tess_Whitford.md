@@ -32,7 +32,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.b03.860.002 | shot 3.9 | Makes a joke | She posts it anyway | Comic irony, Self-deprecating |
 | 100-19.2.b03.800.008 | shot 3.10 | Theme | the first post | Hope and what sustains it |
 
-## Rulings (27)
+## Rulings (28)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -60,17 +60,19 @@ Beats and rulings, not finished pages.
 | 100-19.2.r03.900.022 | B-0307 | Ruled | The Book 1 recap in the debate, Joe's sequence after his edit: Ahdia's 'Previously, on Go Squad' line; Tess: 'Who are you explaining this to? We were all there.'; Ahdia answers: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' The line 'Somebody might've missed it.' is dropped. | Ahdia Bacchus, The Go Squad, The squad's debate after the march, The Book 1 recap joke |
 | 100-19.2.r00.900.023 | B-0332 | Ruled | Book 2 has to establish early, before the suspicion at move 11, that Tess relies on a personal FAERIS for her powers. Joe can picture where; the place is not yet stated. | FAERIS, Suspicion falls on Tess |
 | 100-19.2.r00.900.024 | B-0333 | Ruled | It is established at the teleport to the MCC that opens the debate: a few people arrive with Tess and her FAERIS, the rest with Ahdia and her FAERIS. Shown only; nobody says anything to draw attention to it. | Ahdia Bacchus, FAERIS, The MCC, The squad's debate after the march |
-| 100-19.2.r00.900.025 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.026 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.027 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r00.900.025 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Ruth Carter, Ben Bukowski, Leah Turner, The suit stripes, one colour per member |
+| 100-19.2.r00.900.026 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.027 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.028 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
-## PROPOSED beats, not ratified, not in any total (24)
+## PROPOSED beats, not ratified, not in any total (25)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-19.2.p03.300.001 | PROPOSED debate 1 | Uses ability | lands everyone | Tess's teleportation (by FAERIS) |
+| 100-19.2.p03.300.001 | PROPOSED debate 1 | Uses ability | one group lands with her | Tess's own FAERIS drone, Tess's teleportation (by FAERIS) |
 | 100-19.2.p03.610.001 | PROPOSED debate 1 | Used | already on it | Tess's phone |
 | 100-19.2.p03.220.001 | PROPOSED debate 3 | Wears | hood still up | Tess's hood |
+| 100-19.2.p03.220.002 | PROPOSED debate 3 | Wears | purple | The suit stripes, one colour per member |
 | 100-19.2.p03.610.002 | PROPOSED debate 3 | Used | unzips it one-handed | Tess's armor |
 | 100-19.2.p03.610.003 | PROPOSED debate 3 | Used |  | Tess's phone |
 | 100-19.2.p03.400.001 | PROPOSED debate 5 | Speaks | reads him the stream's numbers |  |

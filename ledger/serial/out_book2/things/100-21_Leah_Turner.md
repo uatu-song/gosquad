@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (19)
+## Rulings (20)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,11 +25,13 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.017 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
 | 100-21.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding |
 | 100-21.2.r00.900.019 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Victor Hernandez, Ben Bukowski, Victor and Leah, The police station (desk, lobby, interview room, steps), Leah bails Victor out of holding |
+| 100-21.2.r00.900.020 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ruth Carter, Ben Bukowski, The suit stripes, one colour per member |
 
-## PROPOSED beats, not ratified, not in any total (28)
+## PROPOSED beats, not ratified, not in any total (29)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
+| 100-21.2.p03.220.001 | PROPOSED debate 3 | Wears | red, a holding place | The suit stripes, one colour per member |
 | 100-21.2.p03.610.001 | PROPOSED debate 3 | Used | unlaces them hopping | Leah's boots with derby laces |
 | 100-21.2.p03.610.002 | PROPOSED debate 3 | Used | under one arm | Leah's skating pads |
 | 100-21.2.p03.860.001 | PROPOSED debate 3 | Makes a joke | Leah is hopping, unlacing boots as she goes | Physical comedy |
@@ -43,7 +45,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.p03.500.003 | PROPOSED debate 11 | Relationship |  | Victor Hernandez |
 | 100-21.2.p03.600.002 | PROPOSED debate 11 | Acts | is the one who goes |  |
 | 100-21.2.p03.610.003 | PROPOSED debate 11 | Used | face down three times, then it rings | Leah's phone |
-| 100-21.2.p00.220.001 | PROPOSED station 1 | Wears | laces still on | Leah's boots with derby laces |
+| 100-21.2.p00.220.002 | PROPOSED station 1 | Wears | laces still on | Leah's boots with derby laces |
 | 100-21.2.p00.610.004 | PROPOSED station 1 | Used | counts out small bills | Leah's bail money in singles |
 | 100-21.2.p00.500.004 | PROPOSED station 2 | Relationship |  | Victor Hernandez |
 | 100-21.2.p00.200.002 | PROPOSED station 3 | Fact | she was not closest |  |

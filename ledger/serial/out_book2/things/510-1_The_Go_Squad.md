@@ -100,7 +100,7 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 510-1.2.p03.600.001 | PROPOSED debate 1 | Acts | argue mid-sentence |  |
-| 510-1.2.p03.610.001 | PROPOSED debate 1 | Used | four people land |  |
+| 510-1.2.p03.610.001 | PROPOSED debate 1 | Used | two landings, a beat apart |  |
 | 510-1.2.p03.500.001 | PROPOSED debate 8 | Relationship | talked about like equipment | Ahdia Bacchus |
 | 510-1.2.p03.600.002 | PROPOSED debate 11 | Acts | talk at once about bail |  |
 | 510-1.2.p03.620.001 | PROPOSED debate 12 | Knows | nobody sees her go |  |

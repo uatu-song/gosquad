@@ -2,6 +2,12 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
+## Rulings (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 195-P4.3.r00.900.001 | B-0349 | Ruled | In Book 3 Ahdia has explaining to do (the island and her secret campaign). Her explanation is both expected of her and unexpected of stories in general. It is not just a gag: it plays a pivotal role in undercutting Eidolon in a climactic scene. How it undercuts Eidolon is not stated here. (Connects to B-0168: Eidolon is neutralized by Ahdia's dictator show airing on all screens at the Book 3 climax, and to Joe's Dec 20 note that the island broadcast is a late arriving unexpected save.) | Ahdia Bacchus, Exile Island |
+
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 
 - B-0168: Eidolon is not removed in Book 2; his presence lingers. He is only neutralized by Ahdia's dictator show airing on all screens during the climax of Book 3.

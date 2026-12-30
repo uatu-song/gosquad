@@ -2,8 +2,8 @@
 
 - Ratified shots coded: 41: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the tearing (chapter not set) = 10.
 - PROPOSED beats coded: 99: the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 8 (chapter not set) = 8, move 9 (chapter not set) = 7, move 10 (chapter not set) = 7, move 11 (chapter not set) = 7. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 465 in force (292 for Book 2, 173 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
-- Not here: 99 rulings filed under another book.
+- Rulings coded: 472 in force (295 for Book 2, 177 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
 - Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.
@@ -14,21 +14,21 @@
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 4 | 17 | 2 |
-| 100-2 | Ruth Carter |  | 39 | 19 |
+| 100-2 | Ruth Carter |  | 40 | 19 |
 | 100-10 | Faraz Bacchus |  | 21 |  |
 | 100-11 | Naima Bacchus |  | 16 |  |
-| 100-12 | Ahdia Bacchus | 4 | 111 | 30 |
-| 100-16 | Ben Bukowski |  | 18 | 24 |
-| 100-19 | Tess Whitford | 10 | 27 | 11 |
+| 100-12 | Ahdia Bacchus | 4 | 112 | 30 |
+| 100-16 | Ben Bukowski |  | 19 | 24 |
+| 100-19 | Tess Whitford | 10 | 28 | 11 |
 | 100-20 | Victor Hernandez | 1 | 21 | 11 |
-| 100-21 | Leah Turner |  | 19 | 11 |
+| 100-21 | Leah Turner |  | 20 | 11 |
 | 100-22 | Dr. Jericho |  | 29 | 4 |
 | 100-23 | Harding Kain |  | 33 | 3 |
 | 100-32 | Chief John Whitford |  | 8 | 4 |
 | 100-55 | Director Harriet Bourn |  | 17 | 24 |
 | 100-66 | Dr. Ryu Matsuda |  | 25 | 19 |
 | 100-76 | The Secretary of Defense |  | 8 | 1 |
-| 100-P1 | Korede Owolowo | 11 | 33 | 2 |
+| 100-P1 | Korede Owolowo | 11 | 34 | 2 |
 | 100-P2 | Leta Owolowo | 4 | 18 |  |
 | 100-P3 | Isaiah Bennett | 1 | 8 | 5 |
 | 100-P4 | The riot cop kicked half a block | 1 |  |  |
@@ -88,9 +88,10 @@
 
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
-| 210-1 | FAERIS drone (the unit that tracks Ahdia) |  |  | 1 |
-| 210-2 | FAERIS |  | 20 | 1 |
+| 210-1 | FAERIS drone (the unit that tracks Ahdia) |  |  | 2 |
+| 210-2 | FAERIS |  | 20 | 2 |
 | 210-5 | AR-Ryu |  | 2 |  |
+| 210-P1 | Tess's own FAERIS drone |  |  | 1 |
 
 ## 220 Tech: suits and powered gear
 
@@ -99,7 +100,8 @@
 | 220-7 | HUD visor |  | 1 |  |
 | 220-11 | Tess's armor |  |  | 1 |
 | 220-P1 | The battlesuit palm button |  | 2 | 3 |
-| 220-P2 | The squad's battle suits |  | 1 | 1 |
+| 220-P2 | The squad's battle suits |  | 2 | 2 |
+| 220-P3 | The suit stripes, one colour per member |  | 2 | 2 |
 
 ## 230 Tech: medical
 
@@ -177,6 +179,7 @@
 | 340-P1 | Ben's security suit, earpiece and lanyard |  |  | 2 |
 | 340-P2 | Geneva's shoes |  |  | 1 |
 | 340-P3 | Bourn's collar and jacket |  |  | 2 |
+| 340-P4 | Ahdia's bathrobe and slippers |  | 1 | 1 |
 
 ## 350 Props: personal and household
 
@@ -222,7 +225,7 @@
 
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse |  | 9 | 10 |
+| 420-2 | Ahdia's penthouse |  | 10 | 10 |
 | 420-8 | Ahdia's kitchen |  |  | 2 |
 | 420-P1 | The bathroom mirror | 2 | 4 |  |
 | 420-P2 | Ahdia's room |  | 2 | 4 |
@@ -233,7 +236,7 @@
 |---|---|---|---|---|
 | 440-2 | The CADENS facility as a whole |  |  | 3 |
 | 440-22 | Bourn's office |  |  | 1 |
-| 440-P1 | The MCC |  | 11 | 2 |
+| 440-P1 | The MCC |  | 12 | 2 |
 | 440-P2 | The glass-sided lab where Jericho works |  |  | 3 |
 
 ## 460 Places: outside Caledonia
@@ -241,7 +244,7 @@
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
 | 460-2 | Glacier National Park, Montana |  | 1 |  |
-| 460-P1 | Exile Island |  | 13 |  |
+| 460-P1 | Exile Island |  | 14 |  |
 
 ## 470 Places: not physical
 
@@ -276,7 +279,7 @@
 |---|---|---|---|---|
 | 610-1 | Time power |  | 6 | 6 |
 | 610-3 | Tess's teleportation (by FAERIS) | 1 |  | 3 |
-| 610-5 | Translocation (FAERIS) |  | 7 | 2 |
+| 610-5 | Translocation (FAERIS) |  | 7 | 3 |
 | 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 1 |  |  |
 | 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 1 |  |  |
 | 610-13 | Ruth's callouts | 1 |  |  |
@@ -287,7 +290,7 @@
 
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
-| 620-1 | Parkour and freerunning | 2 | 3 |  |
+| 620-1 | Parkour and freerunning | 2 | 4 |  |
 | 620-4 | Hand to hand fighting | 2 |  |  |
 | 620-6 | Medicine |  |  | 1 |
 | 620-7 | Tactics and planning |  |  | 3 |
@@ -326,7 +329,7 @@
 | 710-79 | The Seed has gone dormant |  | 2 |  |
 | 710-P1 | The march | 3 | 13 | 3 |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 | 3 | 3 |
-| 710-P3 | The kettle and the pile | 4 | 6 | 4 |
+| 710-P3 | The kettle and the pile | 4 | 7 | 5 |
 | 710-P4 | The million views | 1 | 4 |  |
 | 710-P5 | Firas's line on fear | 1 | 3 |  |
 | 710-P6 | The tearing: Eidolon's origin | 10 | 6 |  |
@@ -344,7 +347,7 @@
 | 710-P18 | Ruth investigates inside CADENS |  | 1 | 7 |
 | 710-P19 | Ahdia and Ryu's crush |  | 2 | 6 |
 | 710-P20 | Kain's run for president |  | 2 | 1 |
-| 710-P21 | The squad's debate after the march |  | 13 | 13 |
+| 710-P21 | The squad's debate after the march |  | 15 | 13 |
 | 710-P22 | Leah bails Victor out of holding |  | 2 | 4 |
 | 710-P23 | The Book 1 recap joke |  | 3 | 1 |
 | 710-P24 | The squad's days on protest watch |  | 1 | 1 |
@@ -599,6 +602,8 @@ About method, tone or the book as a whole.
 - B-0236: Chapter 4 comes back to the present day.
 - B-0340: Joe is pretty sure Book 4 (originally Book 3, before Book 2 was split) will need to be split in two, as Book 2 was. (Reading: this makes Books 4 and 5 and moves every later book up one.)
 - B-0341: Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
+- B-0343: Alongside show, don't tell, Joe prefers the series to be dialogue heavy too. The two hold together; one does not cancel the other.
+- B-0345: In any scene, either the characters' bodies are moving, or the camera is, or both. Joe does not fully know how to define 'camera' in prose, but can feel it when reading and writing it. This is the working form of show, don't tell together with dialogue heavy.
 - TM-0010: Each utopia fails for its own reasons (paperwork: book_2/planning/Time_Loop_Utopia_Iterations.md).
 
 ## Entries that only record beats being proposed, not counted

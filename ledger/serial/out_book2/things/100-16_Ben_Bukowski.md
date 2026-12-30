@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (18)
+## Rulings (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,9 +23,10 @@ Beats and rulings, not finished pages.
 | 100-16.2.r03.900.015 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps) |
 | 100-16.2.r00.900.016 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Leah Turner, Victor Hernandez, Victor and Leah, The police station (desk, lobby, interview room, steps), Leah bails Victor out of holding |
 | 100-16.2.r00.900.017 | B-0315, holding idea | Ruled | Holding idea (Joe: 'maybe', 'Let's say'): move 3 is where the reason for the Go Squad to be at the convention goes in. Ben moonlights as security; he is not there as Go Squad, he is there as a bodyguard. Bourn got him the gig, which then transitions to Geneva and Bourn's interaction. | Geneva Windrow, Director Harriet Bourn, The Go Squad, The convention and Geneva's speech, Ben's security job at the convention, Geneva and Bourn's scene before the speech |
-| 100-16.2.r00.900.018 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
+| 100-16.2.r00.900.018 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ruth Carter, Leah Turner, The suit stripes, one colour per member |
+| 100-16.2.r00.900.019 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
 
-## PROPOSED beats, not ratified, not in any total (58)
+## PROPOSED beats, not ratified, not in any total (59)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -35,6 +36,7 @@ Beats and rulings, not finished pages.
 | 100-16.2.p03.600.001 | PROPOSED debate 2 | Acts | counts heads and comes up one short |  |
 | 100-16.2.p03.620.001 | PROPOSED debate 2 | Knows | assumes Victor peeled off |  |
 | 100-16.2.p03.860.001 | PROPOSED debate 2 | Makes a joke | He starts a debrief nobody asked for | Comic irony |
+| 100-16.2.p03.220.002 | PROPOSED debate 3 | Wears | blue, a holding place | The suit stripes, one colour per member |
 | 100-16.2.p03.600.002 | PROPOSED debate 3 | Acts | folds the armor, every strap in order |  |
 | 100-16.2.p03.610.001 | PROPOSED debate 3 | Used | undone first | Ben's old vest |
 | 100-16.2.p03.200.001 | PROPOSED debate 4 | Fact | ex-military, the most conservative on the team |  |
@@ -47,7 +49,7 @@ Beats and rulings, not finished pages.
 | 100-16.2.p03.500.002 | PROPOSED debate 6 | Relationship | against each other | Ruth Carter |
 | 100-16.2.p03.500.003 | PROPOSED debate 7 | Relationship | in the middle | Leah Turner, Tess Whitford |
 | 100-16.2.p03.600.003 | PROPOSED debate 7 | Acts | stays standing |  |
-| 100-16.2.p00.220.002 | PROPOSED convention 1 | Wears | tight across the shoulders | Ben's security suit, earpiece and lanyard |
+| 100-16.2.p00.220.003 | PROPOSED convention 1 | Wears | tight across the shoulders | Ben's security suit, earpiece and lanyard |
 | 100-16.2.p00.240.002 | PROPOSED convention 1 | Mind | easier than in the penthouse |  |
 | 100-16.2.p00.600.004 | PROPOSED convention 1 | Acts | works a shift |  |
 | 100-16.2.p00.300.002 | PROPOSED convention 2 | Uses ability | counts the ways in | Tactics and planning |
@@ -76,7 +78,7 @@ Beats and rulings, not finished pages.
 | 100-16.2.p00.400.007 | PROPOSED hall afterward 3 | Speaks | calls sniper and a direction |  |
 | 100-16.2.p00.610.003 | PROPOSED hall afterward 4 | Used | the gap he flagged |  |
 | 100-16.2.p00.500.008 | PROPOSED hall afterward 7 | Relationship | she trusts him | Director Harriet Bourn |
-| 100-16.2.p00.220.003 | PROPOSED move 8 8 | Wears | still in it | Ben's security suit, earpiece and lanyard |
+| 100-16.2.p00.220.004 | PROPOSED move 8 8 | Wears | still in it | Ben's security suit, earpiece and lanyard |
 | 100-16.2.p00.400.008 | PROPOSED move 8 8 | Speaks | says he saw nothing |  |
 | 100-16.2.p00.620.006 | PROPOSED move 8 8 | Knows | knows one group that comes and goes like that |  |
 | 100-16.2.p00.800.003 | PROPOSED move 8 8 | Theme | says he saw nothing | Secrets and their cost |

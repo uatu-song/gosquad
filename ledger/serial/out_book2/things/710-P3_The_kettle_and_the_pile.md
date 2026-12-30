@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 710-P3.2.b02.610.003 | shot 2.2 | Used |  |  |
 | 710-P3.2.b02.610.004 | shot 2.8 | Used | breaks |  |
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -21,12 +21,14 @@ Beats and rulings, not finished pages.
 | 710-P3.2.r00.900.004 | B-0231 | Ruled | The riot police at the march are not issued guns. No firearms in the kettle scenes (chapters 1 and 2); riot gear only: shields, batons, and the like. | Caledonia Police (CCPD), THE POLICE, everything, The riot police at the march, The march, Riot shields |
 | 710-P3.2.r02.900.005 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, "No better place, no better time", THE POLICE, everything, The million views |
 | 710-P3.2.r00.900.006 | B-0330 | Ruled | The long stretch without danger between the kettle and the assassination (five scenes of people talking in rooms) is by design, so that the assassination lands like a jolt. Not a flaw to fix. Said by Joe in the Book 1 beta thread about Book 2's opening beats. | Geneva's assassination |
+| 710-P3.2.r02.900.007 | B-0344 | Ruled | In the opening protest scene Korede sees a blur of black battle suit striped with a colour (blue, red, green, etc.), one per member. When the suits come off on the roof in the debate, each suit's stripe colour matches, so the reader connects each person to the puncher, the jumper or the rusher from the kettle. Which colour belongs to whom, and which member is which, is not set. | Korede Owolowo, The squad's debate after the march, The suit stripes, one colour per member |
 
-## PROPOSED beats, not ratified, not in any total (4)
+## PROPOSED beats, not ratified, not in any total (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P3.2.p03.610.001 | PROPOSED debate 4 | Used |  |  |
-| 710-P3.2.p03.610.002 | PROPOSED debate 5 | Used |  |  |
-| 710-P3.2.p03.610.003 | PROPOSED debate 6 | Used |  |  |
-| 710-P3.2.p00.610.004 | PROPOSED station 5 | Used |  |  |
+| 710-P3.2.p03.610.001 | PROPOSED debate 3 | Used | the colours come from it |  |
+| 710-P3.2.p03.610.002 | PROPOSED debate 4 | Used |  |  |
+| 710-P3.2.p03.610.003 | PROPOSED debate 5 | Used |  |  |
+| 710-P3.2.p03.610.004 | PROPOSED debate 6 | Used |  |  |
+| 710-P3.2.p00.610.005 | PROPOSED station 5 | Used |  |  |

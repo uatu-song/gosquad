@@ -1,14 +1,25 @@
 code	thing	concept	source	what	with	story time	tells of
-100-19.2.p03.300.001	Tess Whitford	Uses ability	PROPOSED debate 1	lands everyone	Tess's teleportation (by FAERIS)	T5.2000.070	
-610-3.2.p03.300.001	Tess's teleportation (by FAERIS)	Uses ability	PROPOSED debate 1	lands everyone	Tess Whitford	T5.2000.070	
+210-2.2.p03.200.001	FAERIS	Fact	PROPOSED debate 1	the drones are the cameras that let Ahdia do her job, invisible only in stealth		T5.2000.070	
+100-12.2.p03.220.001	Ahdia Bacchus	Wears	PROPOSED debate 1	bathrobe and slippers	Ahdia's bathrobe and slippers	T5.2000.070	
+340-P4.2.p03.220.001	Ahdia's bathrobe and slippers	Wears	PROPOSED debate 1	bathrobe and slippers	Ahdia Bacchus	T5.2000.070	
+100-19.2.p03.300.001	Tess Whitford	Uses ability	PROPOSED debate 1	one group lands with her	Tess's own FAERIS drone, Tess's teleportation (by FAERIS)	T5.2000.070	
+210-P1.2.p03.300.001	Tess's own FAERIS drone	Uses ability	PROPOSED debate 1	one group lands with her	Tess Whitford, Tess's teleportation (by FAERIS)	T5.2000.070	
+610-3.2.p03.300.001	Tess's teleportation (by FAERIS)	Uses ability	PROPOSED debate 1	one group lands with her	Tess Whitford, Tess's own FAERIS drone	T5.2000.070	
+100-12.2.p03.300.001	Ahdia Bacchus	Uses ability	PROPOSED debate 1	the rest land with her	FAERIS drone (the unit that tracks Ahdia), Translocation (FAERIS)	T5.2000.070	
+210-1.2.p03.300.001	FAERIS drone (the unit that tracks Ahdia)	Uses ability	PROPOSED debate 1	the rest land with her	Ahdia Bacchus, Translocation (FAERIS)	T5.2000.070	
+610-5.2.p03.300.001	Translocation (FAERIS)	Uses ability	PROPOSED debate 1	the rest land with her	Ahdia Bacchus, FAERIS drone (the unit that tracks Ahdia)	T5.2000.070	
 100-12.2.p03.600.001	Ahdia Bacchus	Acts	PROPOSED debate 1	back in the chair		T5.2000.070	
 510-1.2.p03.600.001	The Go Squad	Acts	PROPOSED debate 1	argue mid-sentence		T5.2000.070	
 710-P21.2.p03.610.001	The squad's debate after the march	Used	PROPOSED debate 1	starts before they land		T5.2000.070	
 440-P1.2.p03.610.001	The MCC	Used	PROPOSED debate 1	a horseshoe of monitors		T5.2000.070	
 420-2.2.p03.610.001	Ahdia's penthouse	Used	PROPOSED debate 1	its roof		T5.2000.070	
+210-1.2.p03.610.001	FAERIS drone (the unit that tracks Ahdia)	Used	PROPOSED debate 1	visible, out of stealth, nobody remarks on it	Tess's own FAERIS drone	T5.2000.070	
+210-P1.2.p03.610.001	Tess's own FAERIS drone	Used	PROPOSED debate 1	visible, out of stealth, nobody remarks on it	FAERIS drone (the unit that tracks Ahdia)	T5.2000.070	
+220-P2.2.p03.610.001	The squad's battle suits	Used	PROPOSED debate 1	on everyone around her	The suit stripes, one colour per member	T5.2000.070	
+220-P3.2.p03.610.001	The suit stripes, one colour per member	Used	PROPOSED debate 1	on everyone around her	The squad's battle suits	T5.2000.070	
 100-19.2.p03.610.001	Tess Whitford	Used	PROPOSED debate 1	already on it	Tess's phone	T5.2000.070	
 330-20.2.p03.610.001	Tess's phone	Used	PROPOSED debate 1	already on it	Tess Whitford	T5.2000.070	
-510-1.2.p03.610.001	The Go Squad	Used	PROPOSED debate 1	four people land		T5.2000.070	
+510-1.2.p03.610.001	The Go Squad	Used	PROPOSED debate 1	two landings, a beat apart		T5.2000.070	
 720-8.2.p03.610.001	Ahdia caused the squad's "powers"	Used	PROPOSED debate 1			T5.2000.070	
 830-1.2.p03.650.001	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	PROPOSED debate 1	Cut from the counter to a hard arrival		T5.2000.070	
 920-P28.2.p03.650.001	Event: The squad argues from the landing to the penthouse	Occurs	PROPOSED debate 1	1 to 11	Tess Whitford, Ahdia Bacchus, Ben Bukowski, Ruth Carter, Leah Turner	T5.2000.070	
@@ -35,9 +46,17 @@ code	thing	concept	source	what	with	story time	tells of
 100-2.2.p03.200.001	Ruth Carter	Fact	PROPOSED debate 3	rebuilt it herself		T5.2000.070	T5.2000.050 (920-P6)
 100-19.2.p03.220.001	Tess Whitford	Wears	PROPOSED debate 3	hood still up	Tess's hood	T5.2000.070	T5.2000.050 (920-P6)
 340-16.2.p03.220.001	Tess's hood	Wears	PROPOSED debate 3	hood still up	Tess Whitford	T5.2000.070	T5.2000.050 (920-P6)
+100-19.2.p03.220.002	Tess Whitford	Wears	PROPOSED debate 3	purple	The suit stripes, one colour per member	T5.2000.070	T5.2000.050 (920-P6)
+220-P3.2.p03.220.001	The suit stripes, one colour per member	Wears	PROPOSED debate 3	purple	Tess Whitford	T5.2000.070	T5.2000.050 (920-P6)
+100-16.2.p03.220.002	Ben Bukowski	Wears	PROPOSED debate 3	blue, a holding place	The suit stripes, one colour per member	T5.2000.070	T5.2000.050 (920-P6)
+220-P3.2.p03.220.002	The suit stripes, one colour per member	Wears	PROPOSED debate 3	blue, a holding place	Ben Bukowski	T5.2000.070	T5.2000.050 (920-P6)
+100-21.2.p03.220.001	Leah Turner	Wears	PROPOSED debate 3	red, a holding place	The suit stripes, one colour per member	T5.2000.070	T5.2000.050 (920-P6)
+220-P3.2.p03.220.003	The suit stripes, one colour per member	Wears	PROPOSED debate 3	red, a holding place	Leah Turner	T5.2000.070	T5.2000.050 (920-P6)
+100-2.2.p03.220.001	Ruth Carter	Wears	PROPOSED debate 3	green, a holding place	The suit stripes, one colour per member	T5.2000.070	T5.2000.050 (920-P6)
+220-P3.2.p03.220.004	The suit stripes, one colour per member	Wears	PROPOSED debate 3	green, a holding place	Ruth Carter	T5.2000.070	T5.2000.050 (920-P6)
 100-16.2.p03.600.002	Ben Bukowski	Acts	PROPOSED debate 3	folds the armor, every strap in order		T5.2000.070	T5.2000.050 (920-P6)
 420-2.2.p03.610.002	Ahdia's penthouse	Used	PROPOSED debate 3	out on the roof		T5.2000.070	T5.2000.050 (920-P6)
-220-P2.2.p03.610.001	The squad's battle suits	Used	PROPOSED debate 3	come off in pieces		T5.2000.070	T5.2000.050 (920-P6)
+220-P2.2.p03.610.002	The squad's battle suits	Used	PROPOSED debate 3	come off in pieces		T5.2000.070	T5.2000.050 (920-P6)
 100-16.2.p03.610.001	Ben Bukowski	Used	PROPOSED debate 3	undone first	Ben's old vest	T5.2000.070	T5.2000.050 (920-P6)
 340-46.2.p03.610.001	Ben's old vest	Used	PROPOSED debate 3	undone first	Ben Bukowski	T5.2000.070	T5.2000.050 (920-P6)
 100-21.2.p03.610.001	Leah Turner	Used	PROPOSED debate 3	unlaces them hopping	Leah's boots with derby laces	T5.2000.070	T5.2000.050 (920-P6)
@@ -51,6 +70,10 @@ code	thing	concept	source	what	with	story time	tells of
 100-2.2.p03.610.001	Ruth Carter	Used	PROPOSED debate 3	hung like a stethoscope	Ruth's rebuilt harness	T5.2000.070	T5.2000.050 (920-P6)
 340-48.2.p03.610.001	Ruth's rebuilt harness	Used	PROPOSED debate 3	hung like a stethoscope	Ruth Carter	T5.2000.070	T5.2000.050 (920-P6)
 710-P21.2.p03.610.003	The squad's debate after the march	Used	PROPOSED debate 3			T5.2000.070	T5.2000.050 (920-P6)
+220-P2.2.p03.610.003	The squad's battle suits	Used	PROPOSED debate 3	one stripe colour each, matching what Korede saw	The suit stripes, one colour per member	T5.2000.070	T5.2000.050 (920-P6)
+220-P3.2.p03.610.002	The suit stripes, one colour per member	Used	PROPOSED debate 3	one stripe colour each, matching what Korede saw	The squad's battle suits	T5.2000.070	T5.2000.050 (920-P6)
+710-P3.2.p03.610.001	The kettle and the pile	Used	PROPOSED debate 3	the colours come from it		T5.2000.070	T5.2000.050 (920-P6)
+220-P3.2.p03.635.001	The suit stripes, one colour per member	Setup returns	PROPOSED debate 3	the blurs in the kettle		T5.2000.070	T5.2000.050 (920-P6)
 830-5.2.p03.650.001	Simile	Occurs	PROPOSED debate 3	like a stethoscope		T5.2000.070	T5.2000.050 (920-P6)
 820-11.2.p03.650.001	Physical comedy	Occurs	PROPOSED debate 3	Leah is hopping, unlacing boots as she goes	Leah Turner	T5.2000.070	T5.2000.050 (920-P6)
 820-1.2.p03.650.002	All jokes	Occurs	PROPOSED debate 3	Leah is hopping, unlacing boots as she goes (Physical comedy)	Leah Turner	T5.2000.070	T5.2000.050 (920-P6)
@@ -59,12 +82,12 @@ code	thing	concept	source	what	with	story time	tells of
 180-1.2.p03.120.002	THE POLICE, everything	In this class	PROPOSED debate 4		The riot police at the march, Regular police officers	T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
 100-16.2.p03.200.001	Ben Bukowski	Fact	PROPOSED debate 4	ex-military, the most conservative on the team		T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
 100-16.2.p03.240.001	Ben Bukowski	Mind	PROPOSED debate 4	tired of protest watch		T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
-100-12.2.p03.300.001	Ahdia Bacchus	Uses ability	PROPOSED debate 4	beat them unseen		T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
+100-12.2.p03.300.002	Ahdia Bacchus	Uses ability	PROPOSED debate 4	beat them unseen		T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
 100-16.2.p03.400.002	Ben Bukowski	Speaks	PROPOSED debate 4	protesting is a right, wrecking the neighborhood is not		T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
 100-16.2.p03.400.003	Ben Bukowski	Speaks	PROPOSED debate 4	the line between a vigilante team and a street gang blurs		T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
 710-P24.2.p03.610.001	The squad's days on protest watch	Used	PROPOSED debate 4	for days		T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
 710-P1.2.p03.610.001	The march	Used	PROPOSED debate 4	kettled almost at once		T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
-710-P3.2.p03.610.001	The kettle and the pile	Used	PROPOSED debate 4			T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
+710-P3.2.p03.610.002	The kettle and the pile	Used	PROPOSED debate 4			T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
 190-P2.2.p03.610.002	The riot police at the march	Used	PROPOSED debate 4	doing their jobs for once		T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
 610-1.2.p03.610.001	Time power	Used	PROPOSED debate 4			T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
 720-8.2.p03.610.002	Ahdia caused the squad's "powers"	Used	PROPOSED debate 4			T5.2000.070	T5.1900.020~2000.000 (920-P29), T5.2000.050 (920-P6)
@@ -86,7 +109,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-19.2.p03.610.005	Tess Whitford	Used	PROPOSED debate 5	turned to show the kid	Tess's phone	T5.2000.070	T5.2000.040 (920-P5)
 330-20.2.p03.610.003	Tess's phone	Used	PROPOSED debate 5	turned to show the kid	Tess Whitford	T5.2000.070	T5.2000.040 (920-P5)
 100-P1.2.p03.610.001	Korede Owolowo	Used	PROPOSED debate 5	at the bottom of the pile		T5.2000.070	T5.2000.040 (920-P5)
-710-P3.2.p03.610.002	The kettle and the pile	Used	PROPOSED debate 5			T5.2000.070	T5.2000.040 (920-P5)
+710-P3.2.p03.610.003	The kettle and the pile	Used	PROPOSED debate 5			T5.2000.070	T5.2000.040 (920-P5)
 710-P21.2.p03.610.005	The squad's debate after the march	Used	PROPOSED debate 5			T5.2000.070	T5.2000.040 (920-P5)
 920-P5.2.p03.680.001	Event: The kettle closes; Korede at the bottom of the pile; Tess pulls him out	Played back	PROPOSED debate 5		Tess Whitford, Ben Bukowski	T5.2000.070	T5.2000.040 (920-P5)
 190-P2.2.p03.800.001	The riot police at the march	Theme	PROPOSED debate 5	turned on the people they work for	Institutions fail the people they serve	T5.2000.070	T5.2000.040 (920-P5)
@@ -115,7 +138,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P2.2.p03.610.001	Webb's killing of Isaiah Bennett	Used	PROPOSED debate 6			T5.2000.070	T5.1900.010 (920-P3), T5.2000.040 (920-P5)
 710-P1.2.p03.610.002	The march	Used	PROPOSED debate 6	the chant		T5.2000.070	T5.1900.010 (920-P3), T5.2000.040 (920-P5)
 720-P3.2.p03.610.001	Ahdia hides how bad she is	Used	PROPOSED debate 6			T5.2000.070	T5.1900.010 (920-P3), T5.2000.040 (920-P5)
-710-P3.2.p03.610.003	The kettle and the pile	Used	PROPOSED debate 6			T5.2000.070	T5.1900.010 (920-P3), T5.2000.040 (920-P5)
+710-P3.2.p03.610.004	The kettle and the pile	Used	PROPOSED debate 6			T5.2000.070	T5.1900.010 (920-P3), T5.2000.040 (920-P5)
 710-P21.2.p03.610.006	The squad's debate after the march	Used	PROPOSED debate 6			T5.2000.070	T5.1900.010 (920-P3), T5.2000.040 (920-P5)
 100-2.2.p03.620.001	Ruth Carter	Knows	PROPOSED debate 6	takes the lie		T5.2000.070	T5.1900.010 (920-P3), T5.2000.040 (920-P5)
 830-14.2.p03.650.002	Dramatic irony (the reader knows more than a character)	Occurs	PROPOSED debate 6	It is a lie, and Ruth takes it		T5.2000.070	T5.1900.010 (920-P3), T5.2000.040 (920-P5)
@@ -360,7 +383,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-12.2.p04.500.007	Ahdia Bacchus	Relationship	PROPOSED treatment 9		Dr. Ryu Matsuda	T5.2010.010	T5.1510.440~1520.070 (920-221)
 100-66.2.p04.500.003	Dr. Ryu Matsuda	Relationship	PROPOSED treatment 9		Ahdia Bacchus	T5.2010.010	T5.1510.440~1520.070 (920-221)
 710-P28.2.p04.610.002	Ryu asks Ahdia for a lift	Used	PROPOSED treatment 9			T5.2010.010	T5.1510.440~1520.070 (920-221)
-210-1.2.p04.610.001	FAERIS drone (the unit that tracks Ahdia)	Used	PROPOSED treatment 9			T5.2010.010	T5.1510.440~1520.070 (920-221)
+210-1.2.p04.610.002	FAERIS drone (the unit that tracks Ahdia)	Used	PROPOSED treatment 9			T5.2010.010	T5.1510.440~1520.070 (920-221)
 440-2.2.p04.610.001	The CADENS facility as a whole	Used	PROPOSED treatment 9			T5.2010.010	T5.1510.440~1520.070 (920-221)
 710-P19.2.p04.610.005	Ahdia and Ryu's crush	Used	PROPOSED treatment 9	flirting		T5.2010.010	T5.1510.440~1520.070 (920-221)
 710-P29.2.p04.610.001	Ahdia took CADENS gear at the end of Book 1	Used	PROPOSED treatment 9			T5.2010.010	T5.1510.440~1520.070 (920-221)
@@ -378,8 +401,8 @@ code	thing	concept	source	what	with	story time	tells of
 920-221.2.p04.670.001	Event: Ahdia takes the machine out of a hangar	Remembered	PROPOSED treatment 9			T5.2010.010	T5.1510.440~1520.070 (920-221)
 100-12.2.p04.860.005	Ahdia Bacchus	Makes a joke	PROPOSED treatment 9	So are you, Ryu	Banter and teasing, Deadpan and dry wit	T5.2010.010	T5.1510.440~1520.070 (920-221)
 100-66.2.p04.860.002	Dr. Ryu Matsuda	Makes a joke	PROPOSED treatment 9	Okay, so what, too far?	Banter and teasing, Awkwardness	T5.2010.010	T5.1510.440~1520.070 (920-221)
-100-12.2.p04.300.002	Ahdia Bacchus	Uses ability	PROPOSED treatment 10	they are simply there	Translocation (FAERIS)	T5.2010.030	
-610-5.2.p04.300.001	Translocation (FAERIS)	Uses ability	PROPOSED treatment 10	they are simply there	Ahdia Bacchus	T5.2010.030	
+100-12.2.p04.300.003	Ahdia Bacchus	Uses ability	PROPOSED treatment 10	they are simply there	Translocation (FAERIS)	T5.2010.030	
+610-5.2.p04.300.002	Translocation (FAERIS)	Uses ability	PROPOSED treatment 10	they are simply there	Ahdia Bacchus	T5.2010.030	
 100-66.2.p04.600.006	Dr. Ryu Matsuda	Acts	PROPOSED treatment 10	goes to find Overseer		T5.2010.030	
 100-12.2.p04.600.006	Ahdia Bacchus	Acts	PROPOSED treatment 10	does not go yet		T5.2010.030	
 410-P5.2.p04.610.003	The convention center	Used	PROPOSED treatment 10	a service corridor		T5.2010.030	
@@ -388,7 +411,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P8.2.p04.610.002	The convention and Geneva's speech	Used	PROPOSED treatment 10			T5.2010.030	
 830-18.2.p04.650.002	Cliffhanger or closing hook	Occurs	PROPOSED treatment 10	She does not go yet		T5.2010.030	
 920-P35.2.p04.650.001	Event: Ahdia drops Ryu in a service corridor and does not go home	Occurs	PROPOSED treatment 10		Ahdia Bacchus, Dr. Ryu Matsuda	T5.2010.030	
-100-21.2.p00.220.001	Leah Turner	Wears	PROPOSED station 1	laces still on	Leah's boots with derby laces	T5.2000.080~2010.040	
+100-21.2.p00.220.002	Leah Turner	Wears	PROPOSED station 1	laces still on	Leah's boots with derby laces	T5.2000.080~2010.040	
 340-39.2.p00.220.001	Leah's boots with derby laces	Wears	PROPOSED station 1	laces still on	Leah Turner	T5.2000.080~2010.040	
 190-P3.2.p00.600.001	The marchers' families at the station	Acts	PROPOSED station 1	fill the room		T5.2000.080~2010.040	
 410-P4.2.p00.610.002	The police station (desk, lobby, interview room, steps)	Used	PROPOSED station 1	front desk		T5.2000.080~2010.040	
@@ -426,7 +449,7 @@ code	thing	concept	source	what	with	story time	tells of
 190-P4.2.p00.400.001	The people Victor meets in holding	Speaks	PROPOSED station 5	talk about the fight		T5.2000.080~2010.040	T5.2000.050 (920-P6), T5.2000.040~2000.070 (920-P30)
 100-21.2.p00.500.006	Leah Turner	Relationship	PROPOSED station 5		Victor Hernandez	T5.2000.080~2010.040	T5.2000.050 (920-P6), T5.2000.040~2000.070 (920-P30)
 100-20.2.p00.500.004	Victor Hernandez	Relationship	PROPOSED station 5		Leah Turner	T5.2000.080~2010.040	T5.2000.050 (920-P6), T5.2000.040~2000.070 (920-P30)
-710-P3.2.p00.610.004	The kettle and the pile	Used	PROPOSED station 5			T5.2000.080~2010.040	T5.2000.050 (920-P6), T5.2000.040~2000.070 (920-P30)
+710-P3.2.p00.610.005	The kettle and the pile	Used	PROPOSED station 5			T5.2000.080~2010.040	T5.2000.050 (920-P6), T5.2000.040~2000.070 (920-P30)
 100-20.2.p00.620.002	Victor Hernandez	Knows	PROPOSED station 5	what the people they saved said		T5.2000.080~2010.040	T5.2000.050 (920-P6), T5.2000.040~2000.070 (920-P30)
 830-15.2.p00.650.001	Foreshadowing	Occurs	PROPOSED station 5	He does not tell her all of it		T5.2000.080~2010.040	T5.2000.050 (920-P6), T5.2000.040~2000.070 (920-P30)
 920-P6.2.p00.660.003	Event: The squad breaks the kettle	Told of	PROPOSED station 5		Leah Turner, Victor Hernandez	T5.2000.080~2010.040	T5.2000.050 (920-P6), T5.2000.040~2000.070 (920-P30)
@@ -447,7 +470,7 @@ code	thing	concept	source	what	with	story time	tells of
 830-18.2.p00.650.003	Cliffhanger or closing hook	Occurs	PROPOSED station 6	Then she needs it for her keys		T5.2000.080~2010.040	
 100-21.2.p00.800.003	Leah Turner	Theme	PROPOSED station 6	then she needs it for her keys	Avoidance vs action	T5.2000.080~2010.040	
 810-6.2.p00.800.003	Avoidance vs action	Theme	PROPOSED station 6	then she needs it for her keys	Leah Turner	T5.2000.080~2010.040	
-100-16.2.p00.220.002	Ben Bukowski	Wears	PROPOSED convention 1	tight across the shoulders	Ben's security suit, earpiece and lanyard	T5.2010.020	
+100-16.2.p00.220.003	Ben Bukowski	Wears	PROPOSED convention 1	tight across the shoulders	Ben's security suit, earpiece and lanyard	T5.2010.020	
 340-P1.2.p00.220.001	Ben's security suit, earpiece and lanyard	Wears	PROPOSED convention 1	tight across the shoulders	Ben Bukowski	T5.2010.020	
 100-16.2.p00.240.002	Ben Bukowski	Mind	PROPOSED convention 1	easier than in the penthouse		T5.2010.020	
 100-16.2.p00.600.004	Ben Bukowski	Acts	PROPOSED convention 1	works a shift		T5.2010.020	
@@ -603,7 +626,7 @@ code	thing	concept	source	what	with	story time	tells of
 410-P7.2.p00.610.003	Geneva's dressing room	Used	PROPOSED backstage scene 8			T5.2010.050	
 830-20.2.p00.650.006	Symbol	Occurs	PROPOSED backstage scene 8	the page in her hand		T5.2010.050	
 910-1.2.p00.700.013	The story clock	Time	PROPOSED backstage scene 8	one second		T5.2010.050	
-100-12.2.p00.220.001	Ahdia Bacchus	Wears	PROPOSED speech and shot 1	hood up	Tess's hood	T5.2010.060	
+100-12.2.p00.220.002	Ahdia Bacchus	Wears	PROPOSED speech and shot 1	hood up	Tess's hood	T5.2010.060	
 340-16.2.p00.220.002	Tess's hood	Wears	PROPOSED speech and shot 1	hood up	Ahdia Bacchus	T5.2010.060	
 100-P6.2.p00.600.004	Geneva Windrow	Acts	PROPOSED speech and shot 1	walks out		T5.2010.060	
 190-P6.2.p00.600.001	The convention crowd	Acts	PROPOSED speech and shot 1	make the noise		T5.2010.060	
@@ -647,7 +670,7 @@ code	thing	concept	source	what	with	story time	tells of
 830-4.2.p00.650.010	Irony (words or situation)	Occurs	PROPOSED speech and shot 4	in good clothes		T5.2010.060	
 190-P6.2.p00.800.001	The convention crowd	Theme	PROPOSED speech and shot 4	somebody answers it, then more	Ordinary people choosing to act	T5.2010.060	
 810-1.2.p00.800.003	Ordinary people choosing to act	Theme	PROPOSED speech and shot 4	somebody answers it, then more	The convention crowd	T5.2010.060	
-100-12.2.p00.220.002	Ahdia Bacchus	Wears	PROPOSED speech and shot 5	come down	Tess's hood	T5.2010.060	
+100-12.2.p00.220.003	Ahdia Bacchus	Wears	PROPOSED speech and shot 5	come down	Tess's hood	T5.2010.060	
 340-16.2.p00.220.003	Tess's hood	Wears	PROPOSED speech and shot 5	come down	Ahdia Bacchus	T5.2010.060	
 100-12.2.p00.240.001	Ahdia Bacchus	Mind	PROPOSED speech and shot 5	hasn't noticed her hood is down		T5.2010.060	
 100-12.2.p00.600.008	Ahdia Bacchus	Acts	PROPOSED speech and shot 5	stays		T5.2010.060	
@@ -703,7 +726,7 @@ code	thing	concept	source	what	with	story time	tells of
 830-11.2.p00.650.003	Contrast (not this, that)	Occurs	PROPOSED rewind 1	Everyone is moving except Ahdia		T5.2010.070	
 920-P44.2.p00.650.002	Event: Geneva is shot, the first time; undone by the rewind	Occurs	PROPOSED rewind 1		Ahdia Bacchus	T5.2010.070	
 100-P6.2.p00.230.003	Geneva Windrow	Body	PROPOSED rewind 2	rises into her turn		T5.2010.080	
-100-12.2.p00.300.003	Ahdia Bacchus	Uses ability	PROPOSED rewind 2	stops the crowd, then turns it back		T5.2010.080	
+100-12.2.p00.300.004	Ahdia Bacchus	Uses ability	PROPOSED rewind 2	stops the crowd, then turns it back		T5.2010.080	
 610-1.2.p00.610.003	Time power	Used	PROPOSED rewind 2			T5.2010.080	
 610-P1.2.p00.610.001	Rewinding time	Used	PROPOSED rewind 2			T5.2010.080	
 330-P4.2.p00.610.005	Geneva's printed speech	Used	PROPOSED rewind 2	lift off the floor		T5.2010.080	
@@ -944,7 +967,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P11.2.p00.630.001	The squad goes back to basics without powers	Setup planted	PROPOSED move 8 7			T5.2020.020	
 830-2.2.p00.650.011	Repetition, refrain and parallel structure	Occurs	PROPOSED move 8 7	so no buttons. Ryu: no buttons		T5.2020.020	
 830-20.2.p00.650.013	Symbol	Occurs	PROPOSED move 8 7	the palm of her own glove		T5.2020.020	
-100-16.2.p00.220.003	Ben Bukowski	Wears	PROPOSED move 8 8	still in it	Ben's security suit, earpiece and lanyard	T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
+100-16.2.p00.220.004	Ben Bukowski	Wears	PROPOSED move 8 8	still in it	Ben's security suit, earpiece and lanyard	T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
 340-P1.2.p00.220.002	Ben's security suit, earpiece and lanyard	Wears	PROPOSED move 8 8	still in it	Ben Bukowski	T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
 100-P17.2.p00.400.001	The detective who questions Ben	Speaks	PROPOSED move 8 8	asks what he saw on the catwalk		T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
 100-16.2.p00.400.008	Ben Bukowski	Speaks	PROPOSED move 8 8	says he saw nothing		T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)

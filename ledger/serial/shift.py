@@ -14,3 +14,5 @@ for f in(f'{H}/tags/b1_ch{lab}.txt',f'{H}/tags/craft/{lab}'):
     s=open(f).read().split('\n');open(f,'w').write('\n'.join(map(tag,s)))
 f=H+'/setups.txt';s=open(f).read()
 open(f,'w').write(re.sub(rf'(?m)^([SRP] {c}:)(\d+)',lambda m:m[1]+F(m[2]),s))
+f=H+'/timeline/b1.txt';s=open(f).read()
+open(f,'w').write(re.sub(rf'(?<![\d.:]){c}:(\d+)(?:(-| to )(\d+)(?![\d:ab]))?',lambda m:f'{c}:{F(m[1])}'+(m[2]+F(m[3]) if m[2] else ''),s))

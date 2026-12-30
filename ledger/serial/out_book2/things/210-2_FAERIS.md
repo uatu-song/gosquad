@@ -27,8 +27,9 @@ Beats and rulings, not finished pages.
 | 210-2.2.r00.900.019 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, Tess Whitford |
 | 210-2.2.r00.900.020 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Geneva's assassination, Dr. Jericho, CADENS, The shooter, no face shown |
 
-## PROPOSED beats, not ratified, not in any total (1)
+## PROPOSED beats, not ratified, not in any total (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
+| 210-2.2.p03.200.001 | PROPOSED debate 1 | Fact | the drones are the cameras that let Ahdia do her job, invisible only in stealth |  |
 | 210-2.2.p00.610.001 | PROPOSED move 11 3 | Used | the drones, how many exist |  |

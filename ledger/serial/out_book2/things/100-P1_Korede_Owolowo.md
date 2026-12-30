@@ -38,7 +38,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.b02.800.009 | shot 2.10 | Theme | a million views | Hope and what sustains it |
 | 100-P1.2.b02.800.010 | shot 2.10 | Theme | the whole thing went out on his stream | Surveillance and being watched |
 
-## Rulings (33)
+## Rulings (34)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -73,8 +73,9 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r03.900.029 | B-0234 | Ruled | Chapter 3 is a flashback that segues from the end of chapter 2 (Korede's million views). It is the one Firas flashback kept early (B-0214). | Firas Bacchus, The million views |
 | 100-P1.2.r03.900.030 | B-0235 | Ruled | Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | Tess Whitford, Firas Bacchus, Firas's line on fear |
 | 100-P1.2.r02.900.031 | B-0296 | Ruled | At the end of chapter 2 Korede can be showing Leta the views counter (a million views). | Leta Owolowo, The million views |
-| 100-P1.2.r00.900.032 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
-| 100-P1.2.r00.900.033 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |
+| 100-P1.2.r02.900.032 | B-0344 | Ruled | In the opening protest scene Korede sees a blur of black battle suit striped with a colour (blue, red, green, etc.), one per member. When the suits come off on the roof in the debate, each suit's stripe colour matches, so the reader connects each person to the puncher, the jumper or the rusher from the kettle. Which colour belongs to whom, and which member is which, is not set. | The kettle and the pile, The squad's debate after the march, The suit stripes, one colour per member |
+| 100-P1.2.r00.900.033 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
+| 100-P1.2.r00.900.034 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |
 
 ## PROPOSED beats, not ratified, not in any total (3)
 

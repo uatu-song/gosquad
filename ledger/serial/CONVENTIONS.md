@@ -91,11 +91,41 @@ occurrence is coded, so a count is a lookup.
 | 635 | Setup returns (a reminder between plant and payoff) |
 | 640 | Pays off |
 | 650 | Occurs (jokes, devices, moves, scenes: one row each time) |
+| 660 | An event is told aloud, read or written about (people = who hears it) |
+| 670 | An event is remembered or narrated, and nobody on the page is told |
+| 680 | An event is played back as footage (people = who watches) |
 | 700 | Time placement |
 | 800 | Theme |
 | 850 | Holds the point of view (one row per unbroken stretch) |
 | 860 | Makes a joke |
 | 870 | Makes a pop culture reference |
+
+## Story time (added 2026-12-30: "A timeline code for every event")
+
+Page order is already in the code (book, chapter). Story time says when a thing happens. Every event has one, and every page row, shot and beat carries the one its line belongs to.
+
+**Shape:** `T5.1510.030` = timeline 5, day slot 1510, place 030 within that day.
+
+- **T** is which of Ahdia's timelines. T5 is ours, the one the pages show. T1 to T4 are the earlier ones. T0 is a ruling that holds in all of them. The same slot is the same moment in every timeline: `T1.2010.100` and `T5.2010.100` are both the shot that kills Geneva.
+- **Day slot** (4 digits) and **place** (3 digits) are an order, not a date or a clock. A slot runs until dawn. Below 1000 is before Book 1; 1000 to 1999 is Book 1; 2000 to 2999 is the period of Books 2 and 3, which cover the same months; 3000 on is Book 4 and after.
+- **To add an event later**, use a gap (slots and places are spaced by tens) or add a digit: `.035`, then `.0355`. Codes sort as text. Nothing already placed moves.
+- `T5.1510.040~1510.240` means somewhere between those two points.
+- **How it was placed** is on every event: *stated* (a page fixes it), *before/after only* (the page gives only the order), *somewhere between*, or *ruled*. Nothing has an invented date. Where pages disagree, both lines are given.
+- An event is a thing like any other: shelf 920, permanent number, one page in `things/`. Concept 650 is where it is shown, 660 where someone tells it, 670 where it is remembered, 680 where footage of it plays.
+- An occurrence row's `story time` is the time of the scene its line is in. A flashback line takes the flashback's time, not the time of the chapter around it. `tells of` lists other events that line speaks of, with their times.
+- Something done in secret inside a scene is its own event (the eighth dose, 24:141), so that being in the room does not count as knowing it.
+- An event a rewind undoes keeps its place and says so. Only the people who keep the memory are listed.
+- A ruling is not an event, so its story time is blank unless it says when something happens (`timeline/ruled.txt`).
+
+**Files:** `timeline/b1.txt`, `b2.txt`, `ruled.txt` are the source, by hand. `out_timeline/STORY_ORDER.md` is every event in order. `when.py` answers the knowledge questions:
+
+- `when.py who RUTH --at 1:21:7`: what Ruth has seen, been told, cannot know yet, and what has happened with no page showing that she learned it.
+- `when.py event eighth dose`: when it happens, who was there, who was told and when.
+- `when.py order T5.1500 T5.1520`: a stretch in order.
+
+*Seen* and *told* say the person was there and conscious, or heard it. They do not say the person believed it or understood it. "No page shows it" is not proof of ignorance. The older `KNOWLEDGE.jsonl` rows (learns, suspects, believes wrongly) are printed below, sorted by the same story time.
+
+When Book 1 lines move, `shift.py` moves the line numbers in `timeline/b1.txt` with the others. The build stops if a page line or a beat has no scene or two, or if a quoted word is no longer on its line.
 
 ## Humor, devices, point of view, action (added 2026-12-30, on Joe's list)
 
@@ -131,16 +161,17 @@ New readers checked chapters 1, 19 and 27. Their unmatched lines were each check
 - **The Heart on the powers shelf (610).** The Heart itself is an artifact (320). What it does is a power, in three kinds: bonding with a body and remaking it; its light leaving people and going back into Kain; its effect on time and things near it. Kain's growth and strength is a separate power, coded wherever his changed body acts or its size is described.
 - **More time cues that count:** questions about how long, short intervals between actions ("a moment later", "in seconds"), and "soon", "lately", "recently". Not counted: countdowns ("on three"), greetings ("good evening"), "right now", a pause or look that lasts "for a while" or "a long moment", and sayings ("clock's ticking").
 
-## Book 2 while it is being rebuilt
+## Books without finished pages (Books 2 to 7)
 
-There are no finished pages, so nothing in Book 2 is a page count. `build_b2.py` numbers three other kinds of source, kept apart from pages in the code itself:
+`python3 build_book.py N` builds Book N; `books.txt` lists the books and the rulings filed under an older book number. A thing has one number in every book. Numbers are permanent (`numbers.tsv`, written by the build, never edited): new things take the next free number and nothing already numbered moves. A P number means the thing first came in through a beat or a ruling, and it keeps it. Books 3 to 7 have rulings only, so their files are called RULINGS and hold no page counts. A ruling for the whole series is numbered once, with Book 2.
+
+There are no finished pages, so nothing in Book 2 is a page count. `build_book.py 2` numbers three other kinds of source, kept apart from pages in the code itself:
 
 - `100-P1.2.b01.600.002`: a ratified shot (b01 = beats for chapter 1; b00 = ratified, chapter not set, which is the tearing). Tagged by hand in `tags/b2_beats.txt`.
 - `100-12.2.p03.600.004`: a PROPOSED beat (p03 = filed under chapter 3; p00 = place not set). Joe has not ratified it. Proposed beats are numbered apart from the ratified ones, sit in their own file (`BOOK_2_PROPOSED.tsv`), their own section on each thing's page and their own column in the lookup, and are in no other total. The heading in `BEATS_FEAR_RESPONSE.md` decides: when a section stops saying PROPOSED, its rows move over on the next build. No point of view is coded for them.
 - A ruling Joe gave as a maybe says "holding idea" in its source column.
 - Beats take the Setup planted, Setup returns and Pays off concepts straight from their tags; for Book 1 pages these come only from `setups.txt`.
-- `100-2.2.r00.900.014`: a ruling (concept 900; r00 = not tied to one chapter). Read live from the ledgers, so running it again takes in every new ruling. Last run on rulings through B-0331 (branch claude/project-thread-du8nhk at 3483483). Replaced rulings are listed but not counted.
-- A person or thing new in Book 2 has a provisional number (P1, P2...). It gets its real number from the order of appearance on the finished pages.
+- `100-2.2.r00.900.014`: a ruling (concept 900; r00 = not tied to one chapter). Read live from the ledgers, so running it again takes in every new ruling. The counts file says how many are in force. Replaced rulings are listed but not counted.
 - `out_book2/BOOK_2_COUNTS.md` is the lookup; `out_book2/things/` has one document per thing.
 
 ## Calls made while coding Book 1 (change any of them and rebuild)
@@ -169,7 +200,7 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 
 - `register.txt`: every thing, with a short key, its shelf, its name, the older codex code it matches, and the names it goes by.
 - `tags/b1_chNN.txt`: the reading, line by line, using keys instead of numbers.
-- `build.py`: turns keys into numbers and writes `out/`. A renamed shelf or a new order means a rebuild, not a reread.
+- `build.py`: turns keys into numbers and writes `out/`. Item numbers are permanent. Occurrence serials follow the pages, so adding an occurrence moves the later ones of that same thing and concept in that book.
 - `out/NAMED_CODES.md`: each named code in the other ledgers (CHR-, ITM-, SEC-...) and its number here.
 - `out/BOOK_1_COUNTS.md`: every count. `out/BOOK_1_OCCURRENCES.tsv`: every row. `out/things/`: one document per thing.
 

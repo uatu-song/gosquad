@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (13)
+## Rulings (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,6 +19,8 @@ Beats and rulings, not finished pages.
 | 710-P21.2.r03.900.011 | B-0307 | Ruled | The Book 1 recap in the debate, Joe's sequence after his edit: Ahdia's 'Previously, on Go Squad' line; Tess: 'Who are you explaining this to? We were all there.'; Ahdia answers: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' The line 'Somebody might've missed it.' is dropped. | Ahdia Bacchus, Tess Whitford, The Go Squad, The Book 1 recap joke |
 | 710-P21.2.r03.900.012 | B-0312 | Ruled | Move 2 is the debate (MCC, roof, penthouse) together with the CR-7 treatment with Ryu that follows it. The debate's beats are move 2's shots; it is not a piece outside the move map. | Ahdia Bacchus, Ahdia's penthouse, CR-7, Dr. Ryu Matsuda, The MCC, Ahdia's CR-7 treatment with Ryu |
 | 710-P21.2.r00.900.013 | B-0333 | Ruled | It is established at the teleport to the MCC that opens the debate: a few people arrive with Tess and her FAERIS, the rest with Ahdia and her FAERIS. Shown only; nobody says anything to draw attention to it. | Tess Whitford, Ahdia Bacchus, FAERIS, The MCC |
+| 710-P21.2.r02.900.014 | B-0344 | Ruled | In the opening protest scene Korede sees a blur of black battle suit striped with a colour (blue, red, green, etc.), one per member. When the suits come off on the roof in the debate, each suit's stripe colour matches, so the reader connects each person to the puncher, the jumper or the rusher from the kettle. Which colour belongs to whom, and which member is which, is not set. | Korede Owolowo, The kettle and the pile, The suit stripes, one colour per member |
+| 710-P21.2.r03.900.015 | B-0347 | Ruled | In the MCC, roof and penthouse scene after the rescue (the debate), Ahdia is wearing a bathrobe and slippers while the others come out of their battle suits. | Ahdia Bacchus, Ahdia's penthouse, The MCC, The squad's battle suits, Ahdia's bathrobe and slippers |
 
 ## PROPOSED beats, not ratified, not in any total (13)
 

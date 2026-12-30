@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 35 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 36 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 20, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,7 +15,7 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 1 |
 | 100-2 | Ruth Carter | 3 | 4 | 2 |
-| 100-12 | Ahdia Bacchus | 18 | 8 | 47 |
+| 100-12 | Ahdia Bacchus | 19 | 8 | 47 |
 | 100-19 | Tess Whitford | 1 | 2 | 2 |
 | 100-20 | Victor Hernandez |  | 2 | 1 |
 | 100-21 | Leah Turner |  | 4 | 2 |
@@ -41,7 +41,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-P4 | Eidolon |  | 3 | 1 |
+| 195-P4 | Eidolon | 1 | 3 | 1 |
 
 ## 410 Places: city and public
 
@@ -53,7 +53,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 3 |  | 6 |
+| 460-P1 | Exile Island | 4 |  | 7 |
 
 ## 510 Organizations: squad and community
 
@@ -113,6 +113,7 @@
 - B-0133: Book 3 is almost like Deadpool.
 - B-0147: Book 3 reveals that Ahdia tried to take Kain, but it was a decoy that melted into a puddle when brought to the island.
 - B-0336: The melting of the Kain decoy does not need a move in Book 3's own game. Book 3 imports a move from Book 2's game for it; by then it is basically a flashback. (Reading, not said by Joe in this message: the move is Book 2's move 12, where B-0217 already places Ahdia's attempt to take Kain, withheld until Book 3.) Context: said in the Book 3 thread after Claude, proposing the 28-move game, said nothing in its opening reads as the decoy melting; Joe has not explicitly ruled that the 28-move game is Book 3's game. Re-filed here from commit f3e694c on claude/project-thread-63d9od, whose ids collided.
+- B-0349: In Book 3 Ahdia has explaining to do (the island and her secret campaign). Her explanation is both expected of her and unexpected of stories in general. It is not just a gag: it plays a pivotal role in undercutting Eidolon in a climactic scene. How it undercuts Eidolon is not stated here. (Connects to B-0168: Eidolon is neutralized by Ahdia's dictator show airing on all screens at the Book 3 climax, and to Joe's Dec 20 note that the island broadcast is a late arriving unexpected save.)
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
