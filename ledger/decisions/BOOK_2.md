@@ -1646,3 +1646,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Leta and Korede also become infected by Eidolon and turn on Tess. Which move is not placed. This brings Korede back into Book 2 after the ball (changes B-0412 to that extent).
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-TESS, ARCS:CHR-EIDOLON, REL:CHR-TESS+CHR-LETA; amends B-0412
+
+## 2026-12-30: The march goes to TRIOMF headquarters, against Kain's presidency (B-0509)
+
+**Joe, verbatim:** "The march is organized to march against TRIOMF headquarters to oppose his presidency that "represents everything wrong with the country" or something."
+
+**Ruled:** The march is organized to march on TRIOMF headquarters, to oppose Kain's presidency, which 'represents everything wrong with the country' or something. Which march this is (the one at moves 20-21, or the climax march at 31-34) was asked of Joe and is not yet answered.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-KAIN; amends B-0495
