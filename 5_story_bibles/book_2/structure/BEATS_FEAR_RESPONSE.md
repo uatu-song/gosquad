@@ -15,3 +15,18 @@ Ratified by Joe chapter by chapter. Shots, not prose. Source rows in `ledger/BOO
 9. Evening. The police line, riot gear. The kettle closes.
 10. The pile. Korede at the bottom, under police and marchers. A patch of sky; he can't breathe. He thinks this is it.
 11. A hand pulls him out (Tess). Disoriented. Someone yells, "No better place!" Cut.
+
+## Chapter 2 (move 1, second half) — ratified 2026-12-29
+
+Seen from Korede. He never sees Ahdia or any palm press; the squad simply has powers. Riot police carry shields and batons, no guns.
+
+1. "No better time!" Korede, on the ground, looks up.
+2. The one who pulled him out is suddenly elsewhere in the kettle, then elsewhere again.
+3. The squad hits the police line. They are attacking cops. Hold it.
+4. A figure drops from far too high and scatters the cops.
+5. A battle cry, and then she arrives at a speed nobody runs.
+6. One kick, perfect form, and a cop in riot gear lands half a block away with his shield.
+7. A voice above is calling it, and they move before the words finish.
+8. The kettle breaks. The marchers pour out.
+9. The squad is already leaving, with no speech and no pose.
+10. Korede checks his stream. A million views. Cut.
