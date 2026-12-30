@@ -5,7 +5,7 @@ Story: secrets. Named code in the ledgers: SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-I
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 1 |
-| 610 Used | 2 |
+| 610 Used | 3 |
 | 620 Knows | 2 |
 | 630 Setup | 4 |
 | 640 Payoff | 1 |
@@ -20,8 +20,9 @@ Story: secrets. Named code in the ledgers: SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-I
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 720-2.1.14b.610.001 | 14b:183 |  |  |
-| 720-2.1.14b.610.002 | 14b:185 |  |  |
+| 720-2.1.14b.610.001 | 14b:181 |  |  |
+| 720-2.1.14b.610.002 | 14b:183 |  |  |
+| 720-2.1.14b.610.003 | 14b:185 |  |  |
 
 ## 620 Knows
 
@@ -43,4 +44,4 @@ Story: secrets. Named code in the ledgers: SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-I
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 720-2.1.14b.640.001 | 14b:179 | worked adjacent to CADENS |  |
+| 720-2.1.14b.640.001 | 14b:179 | contractors CADENS sent when its instruments picked up something it could not explain |  |

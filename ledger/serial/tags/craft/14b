@@ -53,7 +53,6 @@ act 111-119 replay Ahdia's three rescues the night of the ambush, played back
 169 J dry bourn stick your tongue out at your brother
 177 met The words needed a running start
 179 met seemed to weigh each word before spending it
-185 for Someone else did too
 191 per The echo sat on the table
 193 J sarc ahdia Lucky me
 195 met every other way a planet can go wrong
@@ -106,7 +105,6 @@ act 111-119 replay Ahdia's three rescues the night of the ambush, played back
 173 rep You were regressing
 175 per the one question that outranked the rest
 177 per The words needed a running start
-185 for An explosion
 187 rep Until Kain had it
 189 rep Until Kain had it
 191 met collected it before it could cool
@@ -129,3 +127,5 @@ act 111-119 replay Ahdia's three rescues the night of the ambush, played back
 9 AP n,j JoJo's Bizarre Adventure, the villain (not named) = an anime villain | AP n,j Star Wars, the Force choke = the Force-choke hand
 65 AP n,j "That roller derby movie" (not named) = that roller derby movie
 9 J pop narr the Force-choke hand
+183 rep They said no every time
+185 for We never learned what they found

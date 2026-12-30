@@ -4,21 +4,21 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 | Concept | Book 1 count |
 |---|---|
+| 200 Fact | 1 |
 | 500 Relationship | 1 |
-| 610 Used | 1 |
 | 630 Setup | 1 |
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-15.1.14b.200.001 | 14b:179 | CADENS says it sent them |  |
 
 ## 500 Relationship
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-15.1.02.500.001 | 2:70 | works for him or her | Faraz Bacchus |
-
-## 610 Used
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-15.1.14b.610.001 | 14b:179 |  |  |
 
 ## 630 Setup
 

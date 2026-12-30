@@ -33,7 +33,7 @@ Story: real-world references (films, games, brands, songs, people).
 | 740-1.1.05.650.021 | 5:62 | playing Batman (Batman; spoken, a joke) | Ahdia Bacchus |
 | 740-1.1.05.650.022 | 5:62 | like you're Batgirl (Batgirl; spoken, a joke) | Ahdia Bacchus |
 | 740-1.1.05.650.023 | 5:68 | doing karate against the putty patrol (Power Rangers (not named); spoken, a joke) | Ahdia Bacchus |
-| 740-1.1.05.650.024 | 5:75 | a wannabe-superhero team (Superheroes (genre); narrated, not a joke) | Ahdia Bacchus |
+| 740-1.1.05.650.024 | 5:75 | a wannabe-superhero team (Superheroes (genre); narrated, a joke) | Ahdia Bacchus |
 | 740-1.1.05.650.025 | 5:78 | all the YouTube videos she watched (YouTube videos; narrated, a joke) | Ahdia Bacchus |
 | 740-1.1.06.650.026 | 6:8 | fly to the tops of them in single bounds (Superman (not named); narrated, a joke) | Ahdia Bacchus |
 | 740-1.1.06.650.027 | 6:17 | she saw once on Animal Planet (Animal Planet; narrated, a joke) | Ahdia Bacchus |
@@ -68,7 +68,7 @@ Story: real-world references (films, games, brands, songs, people).
 | 740-1.1.15.650.056 | 15:163 | the superhero aesthetic (Superheroes (genre); spoken, a joke) | Ahdia Bacchus |
 | 740-1.1.15.650.057 | 15:195 | It's over 9,000 (Dragon Ball Z, "over 9,000"; spoken, a joke) | Ahdia Bacchus |
 | 740-1.1.15.650.058 | 15:199 | I contain multitudes (Walt Whitman, "Song of Myself" (not named); spoken, a joke) | Ahdia Bacchus |
-| 740-1.1.15.650.059 | 15:203 | I watched a lot of anime (Anime (genre); spoken, not a joke) | Ahdia Bacchus |
+| 740-1.1.15.650.059 | 15:203 | I watched a lot of anime (Anime (genre); spoken, a joke) | Ahdia Bacchus |
 | 740-1.1.15.650.060 | 15:227 | What show did I reference earlier (Dragon Ball Z (not named); spoken, not a joke) | Ahdia Bacchus |
 | 740-1.1.15.650.061 | 15:241 | I'm either cosplaying (Cosplay; spoken, a joke) | Ahdia Bacchus |
 | 740-1.1.15.650.062 | 15:241 | about to brood on a rooftop (Batman (not named); spoken, a joke) | Ahdia Bacchus |

@@ -147,7 +147,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-55.1.14b.400.062 | 14b:169 | That was two days ago, |  |
 | 100-55.1.14b.400.063 | 14b:173 | You were regressing, |  |
 | 100-55.1.14b.400.064 | 14b:179 | Your parents, |  |
-| 100-55.1.14b.400.065 | 14b:185 | The Montana excavation wasn't an accident, |  |
+| 100-55.1.14b.400.065 | 14b:185 | Montana wasn't an accident, |  |
 | 100-55.1.14b.400.066 | 14b:189 | Until Kain had it, |  |
 | 100-55.1.14b.400.067 | 14b:191 | We don't know how he acquired it. But we'd been tracking him for month |  |
 | 100-55.1.14b.400.068 | 14b:197 | Our analysis suggests you're running on a finite energy source, |  |

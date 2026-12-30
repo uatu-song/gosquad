@@ -84,10 +84,6 @@
 173 bourn act "You were regressing"; ahdia,firas bond heard what he thought; ahdia fact saved the team twice
 175 ahdia body hands shaking
 177 ahdia,montanabait act asks about her parents; ahdia,grief theme
-179 montanabait pay worked adjacent to CADENS; faraz,naima fact tracked a Hyper Seed manifestation; bourn know; sender use; ahdia,montanabait know
-181 ahdia feel stricken; seed use
-183 faraz,naima fact said to have died protecting the Seed; mack know; kain use; parentsgone act
-185 clock when Montana, years ago; parentsgone fact a confrontation, an explosion; seed fact found in Montana, then lost; bourn know; cadens act arrived too late
 187 kain,seed bond had it
 189 bourn act agrees
 191 bourn fact doesn't know how Kain got it; ahdia fact inherited her parents' legacy; clock when tracked Kain for months; seedvision use; kain,watched use; seed use
@@ -227,8 +223,10 @@ not 61 pharmacy
 173 timepower use
 91 timepower use
 105 timepower use
-181 parentsgone use
-183 montanabait use
-185 montanabait use
 187 kainseed use
 189 kainseed use
+
+179 montanabait pay contractors CADENS sent when its instruments picked up something it could not explain; faraz,naima fact outside contractors for CADENS; faraz,naima,cadens bond worked adjacent to CADENS; sender fact CADENS says it sent them; bourn know; ahdia,montanabait know; coldwar use; cadens,secrets theme
+181 ahdia feel stricken; parentsgone use; montanabait use; cadens use
+183 faraz,naima fact asked to join more than once, refused every time, then went anyway; faraz,naima,cadens bond never worked for CADENS; mack know; montanabait use; parentsgone use
+185 clock when Montana, years ago; parentsgone fact CADENS detected a possible cataclysm and asked them to look, and they were gone when its team arrived; montanabait use; cadens act asked them to look, arrived too late; parentsgone setup never learned what they found; bourn know; coldwar use

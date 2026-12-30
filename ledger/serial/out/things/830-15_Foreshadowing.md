@@ -4,7 +4,7 @@ Craft: literary devices.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 210 |
+| 650 Occurs | 209 |
 
 ## 650 Occurs
 
@@ -100,123 +100,122 @@ Craft: literary devices.
 | 830-15.1.14b.650.088 | 14b:115 | Someone fed Chief Whitford |  |
 | 830-15.1.14b.650.089 | 14b:127 | Twenty-three percent |  |
 | 830-15.1.14b.650.090 | 14b:143 | the color went out of her |  |
-| 830-15.1.14b.650.091 | 14b:185 | Someone else did too |  |
-| 830-15.1.14b.650.092 | 14b:185 | An explosion |  |
-| 830-15.1.14b.650.093 | 14b:201 | maybe eighteen months |  |
-| 830-15.1.14b.650.094 | 14b:235 | whatever cosmic threat is coming |  |
-| 830-15.1.15.650.095 | 15:111 | Cellular degradation markers are |  |
-| 830-15.1.15.650.096 | 15:117 | It’s replacing parts of you |  |
-| 830-15.1.15.650.097 | 15:125 | turning into a Hyper Seed |  |
-| 830-15.1.15.650.098 | 15:127 | more Seed than human |  |
-| 830-15.1.15.650.099 | 15:249 | panic button |  |
-| 830-15.1.15.650.100 | 15:311 | Director Bourn picked yours herself |  |
-| 830-15.1.15.650.101 | 15:313 | The word meant nothing she could trace |  |
-| 830-15.1.16.650.102 | 16:85 | Her fingers came away red |  |
-| 830-15.1.16.650.103 | 16:97 | The line went down and did not come back |  |
-| 830-15.1.16.650.104 | 16:109 | Quality of life degrades faster |  |
-| 830-15.1.16.650.105 | 16:111 | stiffened |  |
-| 830-15.1.16.650.106 | 16:127 | The feeds kept disagreeing |  |
-| 830-15.1.16.650.107 | 16:131 | Maybe Ruth was that good |  |
-| 830-15.1.16.650.108 | 16:157 | took notes of their own |  |
-| 830-15.1.16.650.109 | 16:163 | Something big was coming |  |
-| 830-15.1.16.650.110 | 16:165 | going to be fine |  |
-| 830-15.1.16.650.111 | 16:167 | The dread kept its seat |  |
-| 830-15.1.17.650.112 | 17:1 | SETTING THE TRAP |  |
-| 830-15.1.17.650.113 | 17:11 | unaccounted capital |  |
-| 830-15.1.17.650.114 | 17:99 | She challenged the chief of surgery |  |
-| 830-15.1.17.650.115 | 17:107 | She’s the weak point |  |
-| 830-15.1.17.650.116 | 17:145 | Set the trap |  |
-| 830-15.1.17.650.117 | 17:155 | Something else is happening |  |
-| 830-15.1.17.650.118 | 17:221 | solutions still work |  |
-| 830-15.1.17.650.119 | 17:245 | watch her team fall apart |  |
-| 830-15.1.17.650.120 | 17:263 | He will fail |  |
-| 830-15.1.17.650.121 | 17:267 | His civilization |  |
-| 830-15.1.17.650.122 | 17:277 | “subjects.” |  |
-| 830-15.1.17.650.123 | 17:287 | I will provide them when Dr. Jericho |  |
-| 830-15.1.17.650.124 | 17:301 | source of their abilities is irrelevant |  |
-| 830-15.1.17.650.125 | 17:305 | I know they must be removed |  |
-| 830-15.1.18.650.126 | 18:7 | the man had been right about enough of them |  |
-| 830-15.1.18.650.127 | 18:9 | we’re early |  |
-| 830-15.1.18.650.128 | 18:15 | nineteen to spare |  |
-| 830-15.1.18.650.129 | 18:37 | a named thing draws eyes |  |
-| 830-15.1.18.650.130 | 18:43 | quit questioning |  |
-| 830-15.1.18.650.131 | 18:49 | stayed quiet enough |  |
-| 830-15.1.18.650.132 | 18:53 | empty had stopped feeling early |  |
-| 830-15.1.18.650.133 | 18:57 | Three heat signatures, and nobody home |  |
-| 830-15.1.18.650.134 | 18:63 | the tip had never been intelligence |  |
-| 830-15.1.18.650.135 | 18:75 | That would not last |  |
-| 830-15.1.18.650.136 | 18:83 | In herself she felt no change |  |
-| 830-15.1.18.650.137 | 18:129 | face assembled from features nobody would swear to |  |
-| 830-15.1.18.650.138 | 18:141 | Somebody had put a file together |  |
-| 830-15.1.18.650.139 | 18:145 | your research will be very valuable |  |
-| 830-15.1.18.650.140 | 18:151 | EMP hit. Ours didn’t |  |
-| 830-15.1.19.650.141 | 19:63 | set it down unsolved |  |
-| 830-15.1.19.650.142 | 19:163 | Cosmic-level incidents |  |
-| 830-15.1.19.650.143 | 19:167 | FAERIS drones are learning |  |
-| 830-15.1.20.650.144 | 20:103 | The papers I published were incomplete |  |
-| 830-15.1.20.650.145 | 20:117 | FAERIS learns fast enough |  |
-| 830-15.1.20.650.146 | 20:143 | the team won’t lose their powers |  |
-| 830-15.1.20.650.147 | 20:147 | becoming sentient |  |
-| 830-15.1.20.650.148 | 20:151 | don’t need her anymore |  |
-| 830-15.1.20.650.149 | 20:169 | facing the observation window |  |
-| 830-15.1.20.650.150 | 20:173 | environmental awareness |  |
-| 830-15.1.20.650.151 | 20:293 | Don’t tell him |  |
-| 830-15.1.21.650.152 | 21:17 | photo folded inside that picture frame |  |
-| 830-15.1.21.650.153 | 21:19 | He had never mentioned it |  |
-| 830-15.1.21.650.154 | 21:47 | breaking his hand |  |
-| 830-15.1.21.650.155 | 21:133 | Think something’s happening tonight |  |
-| 830-15.1.21.650.156 | 21:155 | easier than expected |  |
-| 830-15.1.21.650.157 | 21:157 | You’ll jinx it |  |
-| 830-15.1.21.650.158 | 21:175 | slow regular pulse |  |
-| 830-15.1.21.650.159 | 21:223 | a long bright tear opened in the sky |  |
-| 830-15.1.21.650.160 | 21:235 | If I leave now |  |
-| 830-15.1.21.650.161 | 21:243 | slower than a heartbeat |  |
-| 830-15.1.21.650.162 | 21:245 | Distributed to whoever I choose |  |
-| 830-15.1.21.650.163 | 21:247 | He wanted to be the supplier |  |
-| 830-15.1.21.650.164 | 21:257 | it’s doing something |  |
-| 830-15.1.21.650.165 | 21:279 | His heel was still on it |  |
-| 830-15.1.22.650.166 | 22:21 | The hand had been open before |  |
-| 830-15.1.22.650.167 | 22:37 | planned for the end of it |  |
-| 830-15.1.22.650.168 | 22:49 | starred across one corner |  |
-| 830-15.1.22.650.169 | 22:57 | stopped moving his head |  |
-| 830-15.1.22.650.170 | 22:59 | the place was not the fight |  |
-| 830-15.1.22.650.171 | 22:61 | He looked at it for a long while |  |
-| 830-15.1.22.650.172 | 22:77 | went on looking at the plinth |  |
-| 830-15.1.22.650.173 | 22:89 | on his hands and knees at the plinth |  |
-| 830-15.1.22.650.174 | 22:95 | the light had changed color |  |
-| 830-15.1.23.650.175 | 23:3 | when you think you may need it |  |
-| 830-15.1.23.650.176 | 23:25 | someone dying to keep you safe |  |
-| 830-15.1.23.650.177 | 23:29 | once they’re stable |  |
-| 830-15.1.23.650.178 | 23:91 | lab notes on it and a pale blue vial |  |
-| 830-15.1.23.650.179 | 23:107 | Another Temporalist |  |
-| 830-15.1.23.650.180 | 23:233 | said the name low |  |
-| 830-15.1.24.650.181 | 24:11 | What if you pushed |  |
-| 830-15.1.24.650.182 | 24:17 | she had only ever opened blue |  |
-| 830-15.1.24.650.183 | 24:21 | You’ve been stuck here |  |
-| 830-15.1.24.650.184 | 24:25 | looked forward instead |  |
-| 830-15.1.24.650.185 | 24:33 | it was old and it was curious |  |
-| 830-15.1.24.650.186 | 24:37 | did not belong to the Seed |  |
-| 830-15.1.24.650.187 | 24:39 | Wake up |  |
-| 830-15.1.24.650.188 | 24:97 | You need eight more doses |  |
-| 830-15.1.24.650.189 | 24:141 | nothing went in |  |
-| 830-15.1.26.650.190 | 26:45 | dent in the front quarter panel |  |
-| 830-15.1.26.650.191 | 26:55 | really bad fifteen seconds |  |
-| 830-15.1.26.650.192 | 26:155 | the guy who packs a go-bag |  |
-| 830-15.1.28.650.193 | 28:167 | It was leaning |  |
-| 830-15.1.29.650.194 | 29:75 | a corridor with doors in it |  |
-| 830-15.1.29.650.195 | 29:119 | Firas alive, and no Ahdia |  |
-| 830-15.1.29.650.196 | 29:123 | It had never been human |  |
-| 830-15.1.29.650.197 | 29:129 | It acknowledged her |  |
-| 830-15.1.30.650.198 | 30:63 | Next time, they die |  |
-| 830-15.1.30.650.199 | 30:67 | the little room with the chair and the camera |  |
-| 830-15.1.30.650.200 | 30:277 | whoever’s pulling strings above us |  |
-| 830-15.1.30.650.201 | 30:351 | An inch, maybe |  |
-| 830-15.1.30.650.202 | 30:401 | That’s the point of redundancy |  |
-| 830-15.1.30.650.203 | 30:409 | special too |  |
-| 830-15.1.30.650.204 | 30:413 | three more in storage |  |
-| 830-15.1.30.650.205 | 30:419 | saw Bellatrix |  |
-| 830-15.1.30.650.206 | 30:435 | That means something |  |
-| 830-15.1.30.650.207 | 30:439 | her death might have consequences |  |
-| 830-15.1.30.650.208 | 30:443 | it had a line through it |  |
-| 830-15.1.30.650.209 | 30:449 | Ask yourself why |  |
-| 830-15.1.30.650.210 | 30:451 | She isn’t done with you, Kain |  |
+| 830-15.1.14b.650.091 | 14b:185 | We never learned what they found |  |
+| 830-15.1.14b.650.092 | 14b:201 | maybe eighteen months |  |
+| 830-15.1.14b.650.093 | 14b:235 | whatever cosmic threat is coming |  |
+| 830-15.1.15.650.094 | 15:111 | Cellular degradation markers are |  |
+| 830-15.1.15.650.095 | 15:117 | It’s replacing parts of you |  |
+| 830-15.1.15.650.096 | 15:125 | turning into a Hyper Seed |  |
+| 830-15.1.15.650.097 | 15:127 | more Seed than human |  |
+| 830-15.1.15.650.098 | 15:249 | panic button |  |
+| 830-15.1.15.650.099 | 15:311 | Director Bourn picked yours herself |  |
+| 830-15.1.15.650.100 | 15:313 | The word meant nothing she could trace |  |
+| 830-15.1.16.650.101 | 16:85 | Her fingers came away red |  |
+| 830-15.1.16.650.102 | 16:97 | The line went down and did not come back |  |
+| 830-15.1.16.650.103 | 16:109 | Quality of life degrades faster |  |
+| 830-15.1.16.650.104 | 16:111 | stiffened |  |
+| 830-15.1.16.650.105 | 16:127 | The feeds kept disagreeing |  |
+| 830-15.1.16.650.106 | 16:131 | Maybe Ruth was that good |  |
+| 830-15.1.16.650.107 | 16:157 | took notes of their own |  |
+| 830-15.1.16.650.108 | 16:163 | Something big was coming |  |
+| 830-15.1.16.650.109 | 16:165 | going to be fine |  |
+| 830-15.1.16.650.110 | 16:167 | The dread kept its seat |  |
+| 830-15.1.17.650.111 | 17:1 | SETTING THE TRAP |  |
+| 830-15.1.17.650.112 | 17:11 | unaccounted capital |  |
+| 830-15.1.17.650.113 | 17:99 | She challenged the chief of surgery |  |
+| 830-15.1.17.650.114 | 17:107 | She’s the weak point |  |
+| 830-15.1.17.650.115 | 17:145 | Set the trap |  |
+| 830-15.1.17.650.116 | 17:155 | Something else is happening |  |
+| 830-15.1.17.650.117 | 17:221 | solutions still work |  |
+| 830-15.1.17.650.118 | 17:245 | watch her team fall apart |  |
+| 830-15.1.17.650.119 | 17:263 | He will fail |  |
+| 830-15.1.17.650.120 | 17:267 | His civilization |  |
+| 830-15.1.17.650.121 | 17:277 | “subjects.” |  |
+| 830-15.1.17.650.122 | 17:287 | I will provide them when Dr. Jericho |  |
+| 830-15.1.17.650.123 | 17:301 | source of their abilities is irrelevant |  |
+| 830-15.1.17.650.124 | 17:305 | I know they must be removed |  |
+| 830-15.1.18.650.125 | 18:7 | the man had been right about enough of them |  |
+| 830-15.1.18.650.126 | 18:9 | we’re early |  |
+| 830-15.1.18.650.127 | 18:15 | nineteen to spare |  |
+| 830-15.1.18.650.128 | 18:37 | a named thing draws eyes |  |
+| 830-15.1.18.650.129 | 18:43 | quit questioning |  |
+| 830-15.1.18.650.130 | 18:49 | stayed quiet enough |  |
+| 830-15.1.18.650.131 | 18:53 | empty had stopped feeling early |  |
+| 830-15.1.18.650.132 | 18:57 | Three heat signatures, and nobody home |  |
+| 830-15.1.18.650.133 | 18:63 | the tip had never been intelligence |  |
+| 830-15.1.18.650.134 | 18:75 | That would not last |  |
+| 830-15.1.18.650.135 | 18:83 | In herself she felt no change |  |
+| 830-15.1.18.650.136 | 18:129 | face assembled from features nobody would swear to |  |
+| 830-15.1.18.650.137 | 18:141 | Somebody had put a file together |  |
+| 830-15.1.18.650.138 | 18:145 | your research will be very valuable |  |
+| 830-15.1.18.650.139 | 18:151 | EMP hit. Ours didn’t |  |
+| 830-15.1.19.650.140 | 19:63 | set it down unsolved |  |
+| 830-15.1.19.650.141 | 19:163 | Cosmic-level incidents |  |
+| 830-15.1.19.650.142 | 19:167 | FAERIS drones are learning |  |
+| 830-15.1.20.650.143 | 20:103 | The papers I published were incomplete |  |
+| 830-15.1.20.650.144 | 20:117 | FAERIS learns fast enough |  |
+| 830-15.1.20.650.145 | 20:143 | the team won’t lose their powers |  |
+| 830-15.1.20.650.146 | 20:147 | becoming sentient |  |
+| 830-15.1.20.650.147 | 20:151 | don’t need her anymore |  |
+| 830-15.1.20.650.148 | 20:169 | facing the observation window |  |
+| 830-15.1.20.650.149 | 20:173 | environmental awareness |  |
+| 830-15.1.20.650.150 | 20:293 | Don’t tell him |  |
+| 830-15.1.21.650.151 | 21:17 | photo folded inside that picture frame |  |
+| 830-15.1.21.650.152 | 21:19 | He had never mentioned it |  |
+| 830-15.1.21.650.153 | 21:47 | breaking his hand |  |
+| 830-15.1.21.650.154 | 21:133 | Think something’s happening tonight |  |
+| 830-15.1.21.650.155 | 21:155 | easier than expected |  |
+| 830-15.1.21.650.156 | 21:157 | You’ll jinx it |  |
+| 830-15.1.21.650.157 | 21:175 | slow regular pulse |  |
+| 830-15.1.21.650.158 | 21:223 | a long bright tear opened in the sky |  |
+| 830-15.1.21.650.159 | 21:235 | If I leave now |  |
+| 830-15.1.21.650.160 | 21:243 | slower than a heartbeat |  |
+| 830-15.1.21.650.161 | 21:245 | Distributed to whoever I choose |  |
+| 830-15.1.21.650.162 | 21:247 | He wanted to be the supplier |  |
+| 830-15.1.21.650.163 | 21:257 | it’s doing something |  |
+| 830-15.1.21.650.164 | 21:279 | His heel was still on it |  |
+| 830-15.1.22.650.165 | 22:21 | The hand had been open before |  |
+| 830-15.1.22.650.166 | 22:37 | planned for the end of it |  |
+| 830-15.1.22.650.167 | 22:49 | starred across one corner |  |
+| 830-15.1.22.650.168 | 22:57 | stopped moving his head |  |
+| 830-15.1.22.650.169 | 22:59 | the place was not the fight |  |
+| 830-15.1.22.650.170 | 22:61 | He looked at it for a long while |  |
+| 830-15.1.22.650.171 | 22:77 | went on looking at the plinth |  |
+| 830-15.1.22.650.172 | 22:89 | on his hands and knees at the plinth |  |
+| 830-15.1.22.650.173 | 22:95 | the light had changed color |  |
+| 830-15.1.23.650.174 | 23:3 | when you think you may need it |  |
+| 830-15.1.23.650.175 | 23:25 | someone dying to keep you safe |  |
+| 830-15.1.23.650.176 | 23:29 | once they’re stable |  |
+| 830-15.1.23.650.177 | 23:91 | lab notes on it and a pale blue vial |  |
+| 830-15.1.23.650.178 | 23:107 | Another Temporalist |  |
+| 830-15.1.23.650.179 | 23:233 | said the name low |  |
+| 830-15.1.24.650.180 | 24:11 | What if you pushed |  |
+| 830-15.1.24.650.181 | 24:17 | she had only ever opened blue |  |
+| 830-15.1.24.650.182 | 24:21 | You’ve been stuck here |  |
+| 830-15.1.24.650.183 | 24:25 | looked forward instead |  |
+| 830-15.1.24.650.184 | 24:33 | it was old and it was curious |  |
+| 830-15.1.24.650.185 | 24:37 | did not belong to the Seed |  |
+| 830-15.1.24.650.186 | 24:39 | Wake up |  |
+| 830-15.1.24.650.187 | 24:97 | You need eight more doses |  |
+| 830-15.1.24.650.188 | 24:141 | nothing went in |  |
+| 830-15.1.26.650.189 | 26:45 | dent in the front quarter panel |  |
+| 830-15.1.26.650.190 | 26:55 | really bad fifteen seconds |  |
+| 830-15.1.26.650.191 | 26:155 | the guy who packs a go-bag |  |
+| 830-15.1.28.650.192 | 28:167 | It was leaning |  |
+| 830-15.1.29.650.193 | 29:75 | a corridor with doors in it |  |
+| 830-15.1.29.650.194 | 29:119 | Firas alive, and no Ahdia |  |
+| 830-15.1.29.650.195 | 29:123 | It had never been human |  |
+| 830-15.1.29.650.196 | 29:129 | It acknowledged her |  |
+| 830-15.1.30.650.197 | 30:63 | Next time, they die |  |
+| 830-15.1.30.650.198 | 30:67 | the little room with the chair and the camera |  |
+| 830-15.1.30.650.199 | 30:277 | whoever’s pulling strings above us |  |
+| 830-15.1.30.650.200 | 30:351 | An inch, maybe |  |
+| 830-15.1.30.650.201 | 30:401 | That’s the point of redundancy |  |
+| 830-15.1.30.650.202 | 30:409 | special too |  |
+| 830-15.1.30.650.203 | 30:413 | three more in storage |  |
+| 830-15.1.30.650.204 | 30:419 | saw Bellatrix |  |
+| 830-15.1.30.650.205 | 30:435 | That means something |  |
+| 830-15.1.30.650.206 | 30:439 | her death might have consequences |  |
+| 830-15.1.30.650.207 | 30:443 | it had a line through it |  |
+| 830-15.1.30.650.208 | 30:449 | Ask yourself why |  |
+| 830-15.1.30.650.209 | 30:451 | She isn’t done with you, Kain |  |

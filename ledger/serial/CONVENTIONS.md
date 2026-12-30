@@ -92,6 +92,7 @@ occurrence is coded, so a count is a lookup.
 | 800 | Theme |
 | 850 | Holds the point of view (one row per unbroken stretch) |
 | 860 | Makes a joke |
+| 870 | Makes a pop culture reference |
 
 ## Humor, devices, point of view, action (added 2026-12-30, on Joe's list)
 
@@ -165,3 +166,15 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 - `build.py`: turns keys into numbers and writes `out/`. A renamed shelf or a new order means a rebuild, not a reread.
 - `out/NAMED_CODES.md`: each named code in the other ledgers (CHR-, ITM-, SEC-...) and its number here.
 - `out/BOOK_1_COUNTS.md`: every count. `out/BOOK_1_OCCURRENCES.tsv`: every row. `out/things/`: one document per thing.
+
+## Ahdia's pop culture references (740-1 to 740-5)
+- One row for each reference Ahdia makes in Book 1, in 740-1. The same rows are split into spoken or narrated, and joke or not a joke, in 740-2 to 740-5. The count is the last serial number. They also sit on Ahdia's own page under concept 870.
+- Spoken means Ahdia says it. Narrated means the narration says it while Ahdia holds the point of view.
+- Counted: films, shows, games, comics, songs, books, public figures and children's games, by name or as a nod; whole genres (TV medical dramas, kaiju movies); and film-making terms used as a comparison (dailies, boom mic, voiceover).
+- Left out: plain mentions of watching TV, and brands or food with no joke on the brand (Big Gulps, 7-Eleven). References other people make (Firas, Ryu, Ben) are not Ahdia's, though the titles are still on shelf 740.
+- "Possible nod" marks an unnamed one that could be chance (20:199, 26:25). Unnamed nods and joke-or-not are readings.
+- Tag line: `37 AP s,j Title = exact words` (s or n, j or p).
+
+## Third reading, the shelves the second pass left out
+- All 31 files read again on 2026-12-30 for people, props, tech, organizations, themes, setups and payoffs, point of view, action scenes and moves. Per chapter: THIRD_READING_B1.md. Same reader as before, so gaps can remain. Devices and jokes in general were not reread.
+- Book 1 pages coded: branch claude/project-thread-du8nhk at be243a0 (Kain edits, and the chapter 14b Montana lines).

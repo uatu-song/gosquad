@@ -104,7 +104,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-56.1.14b.400.018 | 14b:133 | You gave them confidence, |  |
 | 100-56.1.14b.400.019 | 14b:139 | Ten minutes before you could stand, |  |
 | 100-56.1.14b.400.020 | 14b:153 | That's when you realized, |  |
-| 100-56.1.14b.400.021 | 14b:183 | They died protecting it, |  |
+| 100-56.1.14b.400.021 | 14b:183 | They never worked for us, |  |
 | 100-56.1.14b.400.022 | 14b:205 | Unless we can find another way, |  |
 | 100-56.1.14b.400.023 | 14b:231 | But we do need an answer. Are you in or not? |  |
 | 100-56.1.15.400.024 | 15:31 | Everyone wins, |  |

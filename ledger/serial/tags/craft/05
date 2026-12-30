@@ -73,4 +73,4 @@ act 32-36 escape Firas escapes the warehouse (told by Firas)
 62 AP s,j Batman = playing Batman | AP s,j Batgirl = like you're Batgirl
 68 AP s,j Power Rangers (not named) = doing karate against the putty patrol
 78 AP n,j YouTube videos = all the YouTube videos she watched
-75 AP n,p Superheroes (genre) = a wannabe-superhero team
+75 AP n,j Superheroes (genre) = a wannabe-superhero team

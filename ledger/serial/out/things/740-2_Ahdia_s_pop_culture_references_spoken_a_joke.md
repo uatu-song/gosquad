@@ -4,7 +4,7 @@ Story: real-world references (films, games, brands, songs, people).
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 19 |
+| 650 Occurs | 20 |
 
 ## 650 Occurs
 
@@ -20,12 +20,13 @@ Story: real-world references (films, games, brands, songs, people).
 | 740-2.1.15.650.008 | 15:163 | the superhero aesthetic (Superheroes (genre); spoken, a joke) | Ahdia Bacchus |
 | 740-2.1.15.650.009 | 15:195 | It's over 9,000 (Dragon Ball Z, "over 9,000"; spoken, a joke) | Ahdia Bacchus |
 | 740-2.1.15.650.010 | 15:199 | I contain multitudes (Walt Whitman, "Song of Myself" (not named); spoken, a joke) | Ahdia Bacchus |
-| 740-2.1.15.650.011 | 15:241 | I'm either cosplaying (Cosplay; spoken, a joke) | Ahdia Bacchus |
-| 740-2.1.15.650.012 | 15:241 | about to brood on a rooftop (Batman (not named); spoken, a joke) | Ahdia Bacchus |
-| 740-2.1.15.650.013 | 15:289 | I watch a lot of training montages (Training montages; spoken, a joke) | Ahdia Bacchus |
-| 740-2.1.20.650.014 | 20:199 | died and came back wrong (Back-from-the-dead horror (possible nod); spoken, a joke) | Ahdia Bacchus |
-| 740-2.1.25.650.015 | 25:7 | first-time caller, long-time fan (Radio call-in shows; spoken, a joke) | Ahdia Bacchus |
-| 740-2.1.25.650.016 | 25:27 | Marky Mark and the Funky Bunch (Marky Mark and the Funky Bunch; spoken, a joke) | Ahdia Bacchus |
-| 740-2.1.25.650.017 | 25:57 | Godzilla over there (Godzilla; spoken, a joke) | Ahdia Bacchus |
-| 740-2.1.26.650.018 | 26:25 | I got better (Monty Python and the Holy Grail (possible nod); spoken, a joke) | Ahdia Bacchus |
-| 740-2.1.26.650.019 | 26:35 | in like, every action movie (Action movies; spoken, a joke) | Ahdia Bacchus |
+| 740-2.1.15.650.011 | 15:203 | I watched a lot of anime (Anime (genre); spoken, a joke) | Ahdia Bacchus |
+| 740-2.1.15.650.012 | 15:241 | I'm either cosplaying (Cosplay; spoken, a joke) | Ahdia Bacchus |
+| 740-2.1.15.650.013 | 15:241 | about to brood on a rooftop (Batman (not named); spoken, a joke) | Ahdia Bacchus |
+| 740-2.1.15.650.014 | 15:289 | I watch a lot of training montages (Training montages; spoken, a joke) | Ahdia Bacchus |
+| 740-2.1.20.650.015 | 20:199 | died and came back wrong (Back-from-the-dead horror (possible nod); spoken, a joke) | Ahdia Bacchus |
+| 740-2.1.25.650.016 | 25:7 | first-time caller, long-time fan (Radio call-in shows; spoken, a joke) | Ahdia Bacchus |
+| 740-2.1.25.650.017 | 25:27 | Marky Mark and the Funky Bunch (Marky Mark and the Funky Bunch; spoken, a joke) | Ahdia Bacchus |
+| 740-2.1.25.650.018 | 25:57 | Godzilla over there (Godzilla; spoken, a joke) | Ahdia Bacchus |
+| 740-2.1.26.650.019 | 26:25 | I got better (Monty Python and the Holy Grail (possible nod); spoken, a joke) | Ahdia Bacchus |
+| 740-2.1.26.650.020 | 26:35 | in like, every action movie (Action movies; spoken, a joke) | Ahdia Bacchus |

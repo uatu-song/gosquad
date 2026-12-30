@@ -4,19 +4,19 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 40 |
-| 200 Fact | 14 |
+| 110 Named | 38 |
+| 200 Fact | 13 |
 | 210 Looks | 7 |
 | 310 Ability limit | 2 |
 | 500 Relationship | 1 |
 | 600 Acts | 8 |
-| 610 Used | 27 |
+| 610 Used | 26 |
 | 620 Knows | 1 |
 | 630 Setup | 2 |
 
 ## 110 Named
 
-13:1, 13:27, 13:53, 14a:91, 14b:11, 14b:151, 14b:177, 14b:179, 14b:185, 14b:201, 15:91, 15:115, 15:125, 15:127, 15:147, 16:5, 16:163, 17:281, 20:29, 20:63, 20:281, 24:5, 24:37, 24:109, 24:111, 24:155, 24:161, 26:43, 28:15, 28:75, 29:69, 29:83, 29:89, 30:19, 30:75, 30:91, 30:281, 30:429, 30:445, 30:449
+13:1, 13:27, 13:53, 14a:91, 14b:11, 14b:151, 14b:177, 14b:201, 15:91, 15:115, 15:125, 15:127, 15:147, 16:5, 16:163, 17:281, 20:29, 20:63, 20:281, 24:5, 24:37, 24:109, 24:111, 24:155, 24:161, 26:43, 28:15, 28:75, 29:69, 29:83, 29:89, 30:19, 30:75, 30:91, 30:281, 30:429, 30:445, 30:449
 
 ## 200 Fact
 
@@ -29,13 +29,12 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 | 320-5.1.14a.200.005 | 14a:91 | a cold spot in her chest |  |
 | 320-5.1.14b.200.006 | 14b:11 | a cold ember under the wound |  |
 | 320-5.1.14b.200.007 | 14b:151 | cold in use, takes something after |  |
-| 320-5.1.14b.200.008 | 14b:185 | found in Montana, then lost |  |
-| 320-5.1.14b.200.009 | 14b:201 | replaced half her life force |  |
-| 320-5.1.15.200.010 | 15:115 | wired into her heart, nerves and skeleton |  |
-| 320-5.1.16.200.011 | 16:5 | cold, never warms |  |
-| 320-5.1.16.200.012 | 16:163 | colder, heavier |  |
-| 320-5.1.30.200.013 | 30:281 | there are Seed-bearers to track |  |
-| 320-5.1.30.200.014 | 30:431 | scattered on purpose to see what happens |  |
+| 320-5.1.14b.200.008 | 14b:201 | replaced half her life force |  |
+| 320-5.1.15.200.009 | 15:115 | wired into her heart, nerves and skeleton |  |
+| 320-5.1.16.200.010 | 16:5 | cold, never warms |  |
+| 320-5.1.16.200.011 | 16:163 | colder, heavier |  |
+| 320-5.1.30.200.012 | 30:281 | there are Seed-bearers to track |  |
+| 320-5.1.30.200.013 | 30:431 | scattered on purpose to see what happens |  |
 
 ## 210 Looks
 
@@ -88,24 +87,23 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 | 320-5.1.13.610.007 | 13:123 |  |  |
 | 320-5.1.14a.610.008 | 14a:115 | patient, waiting |  |
 | 320-5.1.14b.610.009 | 14b:103 |  |  |
-| 320-5.1.14b.610.010 | 14b:181 |  |  |
-| 320-5.1.14b.610.011 | 14b:191 |  |  |
-| 320-5.1.15.610.012 | 15:235 | in her chest |  |
-| 320-5.1.17.610.013 | 17:281 | what Kain wants |  |
-| 320-5.1.19.610.014 | 19:161 |  |  |
-| 320-5.1.20.610.015 | 20:281 |  |  |
-| 320-5.1.23.610.016 | 23:79 |  |  |
-| 320-5.1.24.610.017 | 24:5 | nothing answers, then it leans | Ahdia Bacchus |
-| 320-5.1.24.610.018 | 24:171 |  | The hospital gown |
-| 320-5.1.26.610.019 | 26:43 | cold |  |
-| 320-5.1.26.610.020 | 26:111 | red |  |
-| 320-5.1.28.610.021 | 28:15 | reaches | Ahdia Bacchus |
-| 320-5.1.28.610.022 | 28:75 |  |  |
-| 320-5.1.29.610.023 | 29:55 | asks for the red | Ahdia Bacchus |
-| 320-5.1.30.610.024 | 30:75 | channels through her only |  |
-| 320-5.1.30.610.025 | 30:91 |  |  |
-| 320-5.1.30.610.026 | 30:429 |  |  |
-| 320-5.1.30.610.027 | 30:449 | lost |  |
+| 320-5.1.14b.610.010 | 14b:191 |  |  |
+| 320-5.1.15.610.011 | 15:235 | in her chest |  |
+| 320-5.1.17.610.012 | 17:281 | what Kain wants |  |
+| 320-5.1.19.610.013 | 19:161 |  |  |
+| 320-5.1.20.610.014 | 20:281 |  |  |
+| 320-5.1.23.610.015 | 23:79 |  |  |
+| 320-5.1.24.610.016 | 24:5 | nothing answers, then it leans | Ahdia Bacchus |
+| 320-5.1.24.610.017 | 24:171 |  | The hospital gown |
+| 320-5.1.26.610.018 | 26:43 | cold |  |
+| 320-5.1.26.610.019 | 26:111 | red |  |
+| 320-5.1.28.610.020 | 28:15 | reaches | Ahdia Bacchus |
+| 320-5.1.28.610.021 | 28:75 |  |  |
+| 320-5.1.29.610.022 | 29:55 | asks for the red | Ahdia Bacchus |
+| 320-5.1.30.610.023 | 30:75 | channels through her only |  |
+| 320-5.1.30.610.024 | 30:91 |  |  |
+| 320-5.1.30.610.025 | 30:429 |  |  |
+| 320-5.1.30.610.026 | 30:449 | lost |  |
 
 ## 620 Knows
 

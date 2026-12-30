@@ -6,12 +6,12 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 |---|---|
 | 110 Named | 36 |
 | 200 Fact | 18 |
-| 500 Relationship | 3 |
+| 500 Relationship | 5 |
 | 600 Acts | 2 |
-| 610 Used | 9 |
+| 610 Used | 10 |
 | 620 Knows | 4 |
 | 630 Setup | 4 |
-| 800 Theme | 14 |
+| 800 Theme | 15 |
 
 ## 110 Named
 
@@ -45,14 +45,16 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 | Code | Line | What | With |
 |---|---|---|---|
 | 520-5.1.13.500.001 | 13:205 |  | Ahdia Bacchus |
-| 520-5.1.14b.500.002 | 14b:207 |  | Ahdia Bacchus |
-| 520-5.1.19.500.003 | 19:165 | suspects them | Ruth Carter |
+| 520-5.1.14b.500.002 | 14b:179 | worked adjacent to CADENS | Faraz Bacchus, Naima Bacchus |
+| 520-5.1.14b.500.003 | 14b:183 | never worked for CADENS | Faraz Bacchus, Naima Bacchus |
+| 520-5.1.14b.500.004 | 14b:207 |  | Ahdia Bacchus |
+| 520-5.1.19.500.005 | 19:165 | suspects them | Ruth Carter |
 
 ## 600 Acts
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 520-5.1.14b.600.001 | 14b:185 | arrived too late |  |
+| 520-5.1.14b.600.001 | 14b:185 | asked them to look, arrived too late |  |
 | 520-5.1.25.600.002 | 25:61 | approached Ruth |  |
 
 ## 610 Used
@@ -61,13 +63,14 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 |---|---|---|---|
 | 520-5.1.13.610.001 | 13:15 | named |  |
 | 520-5.1.13.610.002 | 13:153 |  |  |
-| 520-5.1.17.610.003 | 17:135 |  |  |
-| 520-5.1.19.610.004 | 19:127 |  |  |
-| 520-5.1.19.610.005 | 19:187 |  |  |
-| 520-5.1.30.610.006 | 30:87 |  |  |
-| 520-5.1.30.610.007 | 30:93 |  |  |
-| 520-5.1.30.610.008 | 30:361 |  |  |
-| 520-5.1.30.610.009 | 30:425 |  |  |
+| 520-5.1.14b.610.003 | 14b:181 |  |  |
+| 520-5.1.17.610.004 | 17:135 |  |  |
+| 520-5.1.19.610.005 | 19:127 |  |  |
+| 520-5.1.19.610.006 | 19:187 |  |  |
+| 520-5.1.30.610.007 | 30:87 |  |  |
+| 520-5.1.30.610.008 | 30:93 |  |  |
+| 520-5.1.30.610.009 | 30:361 |  |  |
+| 520-5.1.30.610.010 | 30:425 |  |  |
 
 ## 620 Knows
 
@@ -91,17 +94,18 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 520-5.1.17.800.001 | 17:35 |  | Power without oversight |
-| 520-5.1.17.800.002 | 17:59 |  | Power without oversight |
-| 520-5.1.17.800.003 | 17:63 |  | The Go Squad, Surveillance and being watched |
-| 520-5.1.19.800.004 | 19:165 |  | Worthy vs useful |
-| 520-5.1.23.800.005 | 23:179 |  | Surveillance and being watched |
-| 520-5.1.23.800.006 | 23:207 |  | Institutions fail the people they serve |
-| 520-5.1.23.800.007 | 23:211 |  | Institutions fail the people they serve |
-| 520-5.1.23.800.008 | 23:237 |  | Institutions fail the people they serve |
-| 520-5.1.28.800.009 | 28:103 | "We stopped waiting." | Institutions fail the people they serve |
-| 520-5.1.30.800.010 | 30:47 | sympathy like a form | Institutions fail the people they serve |
-| 520-5.1.30.800.011 | 30:263 |  | Institutions fail the people they serve |
-| 520-5.1.30.800.012 | 30:265 | "They wanted us hamstrung." | Institutions fail the people they serve |
-| 520-5.1.30.800.013 | 30:361 | wait for the right signature | Institutions fail the people they serve |
-| 520-5.1.30.800.014 | 30:363 | "Nobody down there was going to get to him tonight." | Institutions fail the people they serve |
+| 520-5.1.14b.800.001 | 14b:179 |  | Secrets and their cost |
+| 520-5.1.17.800.002 | 17:35 |  | Power without oversight |
+| 520-5.1.17.800.003 | 17:59 |  | Power without oversight |
+| 520-5.1.17.800.004 | 17:63 |  | The Go Squad, Surveillance and being watched |
+| 520-5.1.19.800.005 | 19:165 |  | Worthy vs useful |
+| 520-5.1.23.800.006 | 23:179 |  | Surveillance and being watched |
+| 520-5.1.23.800.007 | 23:207 |  | Institutions fail the people they serve |
+| 520-5.1.23.800.008 | 23:211 |  | Institutions fail the people they serve |
+| 520-5.1.23.800.009 | 23:237 |  | Institutions fail the people they serve |
+| 520-5.1.28.800.010 | 28:103 | "We stopped waiting." | Institutions fail the people they serve |
+| 520-5.1.30.800.011 | 30:47 | sympathy like a form | Institutions fail the people they serve |
+| 520-5.1.30.800.012 | 30:263 |  | Institutions fail the people they serve |
+| 520-5.1.30.800.013 | 30:265 | "They wanted us hamstrung." | Institutions fail the people they serve |
+| 520-5.1.30.800.014 | 30:361 | wait for the right signature | Institutions fail the people they serve |
+| 520-5.1.30.800.015 | 30:363 | "Nobody down there was going to get to him tonight." | Institutions fail the people they serve |

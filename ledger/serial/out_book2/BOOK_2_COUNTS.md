@@ -1,8 +1,8 @@
 # Book 2 so far: beats and rulings, NOT finished pages
 
 - Shots coded: 31, in chapters 1, 2, 3.
-- Rulings coded: 416 in force (249 for Book 2, 167 for the series). 10 replaced rulings are left out of the counts and listed at the end.
-- Not here: 81 rulings filed under another book.
+- Rulings coded: 417 in force (249 for Book 2, 168 for the series). 10 replaced rulings are left out of the counts and listed at the end.
+- Not here: 83 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - P numbers are provisional. Real numbers follow the order things appear on the finished pages.
 - Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.
@@ -95,7 +95,7 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 320-5 | The Hyper Seed |  | 14 |
+| 320-5 | The Hyper Seed |  | 15 |
 | 320-7 | The Heart of Tamois |  | 1 |
 
 ## 330 Props: phones, drives, documents
@@ -212,12 +212,12 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 710-2 | "No better place, no better time" | 2 | 3 |
-| 710-3 | The parents' disappearance in Montana |  | 6 |
-| 710-8 | Squad rule: no guns |  | 1 |
-| 710-27 | Eighteen months to live |  | 1 |
-| 710-30 | Kain collects artifacts |  | 1 |
-| 710-34 | Tess can't repeat the teleport |  | 1 |
+| 710-3 | "No better place, no better time" | 2 | 3 |
+| 710-4 | The parents' disappearance in Montana |  | 6 |
+| 710-9 | Squad rule: no guns |  | 1 |
+| 710-28 | Eighteen months to live |  | 1 |
+| 710-31 | Kain collects artifacts |  | 1 |
+| 710-35 | Tess can't repeat the teleport |  | 1 |
 | 710-58 | Firas goes into the singularity |  | 1 |
 | 710-59 | The Seed has gone dormant |  | 2 |
 | 710-P1 | The march | 3 | 11 |
@@ -245,9 +245,9 @@
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
 | 720-1 | The Go Squad's identities are secret | 1 | 2 |
-| 720-5 | Ahdia caused the squad's "powers" | 4 | 6 |
-| 720-7 | Tess posts about the Go Squad | 1 |  |
-| 720-14 | The Overseer is Bourn |  | 1 |
+| 720-7 | Ahdia caused the squad's "powers" | 4 | 6 |
+| 720-9 | Tess posts about the Go Squad | 1 |  |
+| 720-15 | The Overseer is Bourn |  | 1 |
 | 720-16 | The caller works with Kain |  | 1 |
 | 720-24 | Kain has copies of himself |  | 9 |
 | 720-P1 | Ahdia secret campaign |  | 6 |

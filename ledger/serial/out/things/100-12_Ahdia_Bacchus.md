@@ -887,7 +887,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.14b.400.145 | 14b:161 | Permanent, |  |
 | 100-12.1.14b.400.146 | 14b:171 | I was processing, |  |
 | 100-12.1.14b.400.147 | 14b:177 | My parents, |  |
-| 100-12.1.14b.400.148 | 14b:181 | They died looking for this thing? For the thing that's inside me now? |  |
+| 100-12.1.14b.400.148 | 14b:181 | They died working for you? |  |
 | 100-12.1.14b.400.149 | 14b:187 | Until Kain had it, |  |
 | 100-12.1.14b.400.150 | 14b:193 | Lucky me. |  |
 | 100-12.1.14b.400.151 | 14b:203 | Eighteen months, |  |
@@ -2031,7 +2031,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.05.870.021 | 5:62 | playing Batman (Batman; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
 | 100-12.1.05.870.022 | 5:62 | like you're Batgirl (Batgirl; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
 | 100-12.1.05.870.023 | 5:68 | doing karate against the putty patrol (Power Rangers (not named); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
-| 100-12.1.05.870.024 | 5:75 | a wannabe-superhero team (Superheroes (genre); narrated, not a joke) | Ahdia's pop culture references: narrated, not a joke |
+| 100-12.1.05.870.024 | 5:75 | a wannabe-superhero team (Superheroes (genre); narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
 | 100-12.1.05.870.025 | 5:78 | all the YouTube videos she watched (YouTube videos; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
 | 100-12.1.06.870.026 | 6:8 | fly to the tops of them in single bounds (Superman (not named); narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
 | 100-12.1.06.870.027 | 6:17 | she saw once on Animal Planet (Animal Planet; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
@@ -2066,7 +2066,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.15.870.056 | 15:163 | the superhero aesthetic (Superheroes (genre); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
 | 100-12.1.15.870.057 | 15:195 | It's over 9,000 (Dragon Ball Z, "over 9,000"; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
 | 100-12.1.15.870.058 | 15:199 | I contain multitudes (Walt Whitman, "Song of Myself" (not named); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
-| 100-12.1.15.870.059 | 15:203 | I watched a lot of anime (Anime (genre); spoken, not a joke) | Ahdia's pop culture references: spoken, not a joke |
+| 100-12.1.15.870.059 | 15:203 | I watched a lot of anime (Anime (genre); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
 | 100-12.1.15.870.060 | 15:227 | What show did I reference earlier (Dragon Ball Z (not named); spoken, not a joke) | Ahdia's pop culture references: spoken, not a joke |
 | 100-12.1.15.870.061 | 15:241 | I'm either cosplaying (Cosplay; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
 | 100-12.1.15.870.062 | 15:241 | about to brood on a rooftop (Batman (not named); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |

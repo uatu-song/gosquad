@@ -1,6 +1,6 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 22741. Things: 1126.
+Chapters coded: 31 of 31 (all). Rows: 22748. Things: 1126.
 
 ## By chapter
 
@@ -20,7 +20,7 @@ Chapters coded: 31 of 31 (all). Rows: 22741. Things: 1126.
 | 12 | 93 | 93 | 0 | 560 | 192 |
 | 13 | 123 | 123 | 0 | 642 | 313 |
 | 14a | 62 | 62 | 0 | 321 | 259 |
-| 14b | 118 | 118 | 0 | 748 | 298 |
+| 14b | 118 | 118 | 0 | 755 | 298 |
 | 15 | 166 | 166 | 0 | 800 | 323 |
 | 16 | 74 | 74 | 0 | 517 | 254 |
 | 17 | 153 | 153 | 0 | 766 | 175 |
@@ -90,12 +90,12 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-7 | Left mugger | 1:39 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 6 |  |  |  |  |  |  |  |  |
 | 100-8 | Right mugger | 1:39 | 1 |  |  |  |  | 1 |  |  |  |  | 1 |  |  | 5 |  |  |  |  |  |  |  |  |
 | 100-9 | The old lady with the cat | 1:71 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |  |
-| 100-10 | Faraz Bacchus | 2:5 | 1 | 26 | 7 |  |  |  | 1 | 3 |  |  |  | 20 | 17 | 11 | 6 |  | 3 |  |  | 2 | 7 |  |
-| 100-11 | Naima Bacchus | 2:5 | 2 | 21 | 8 | 2 | 1 |  | 3 | 2 |  |  |  | 15 | 14 | 10 | 5 | 1 | 3 |  | 5 | 1 | 5 |  |
+| 100-10 | Faraz Bacchus | 2:5 | 1 | 26 | 7 |  |  |  | 1 | 3 |  |  |  | 20 | 19 | 11 | 6 |  | 3 |  |  | 2 | 7 |  |
+| 100-11 | Naima Bacchus | 2:5 | 2 | 21 | 8 | 2 | 1 |  | 3 | 2 |  |  |  | 15 | 16 | 10 | 5 | 1 | 3 |  | 5 | 1 | 5 |  |
 | 100-12 | Ahdia Bacchus | 2:5 | 33 | 312 | 57 | 22 | 28 | 177 | 236 | 71 | 7 | 11 | 13 | 344 | 197 | 259 | 44 | 54 | 16 | 1 | 166 | 28 | 109 | 85 |
 | 100-13 | The Bacchus children's nanny | 2:8 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
 | 100-14 | The chosen one of the legend | 2:11 |  | 6 | 2 |  |  | 1 |  | 2 |  |  |  |  |  |  | 1 |  | 1 |  | 2 |  |  |  |
-| 100-15 | The person who sent the Bacchuses to Montana | 2:70 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  | 1 |  |  |  |  |  |
+| 100-15 | The person who sent the Bacchuses to Montana | 2:70 |  |  | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |
 | 100-16 | Ben Bukowski | 4:27 | 23 | 122 | 10 | 1 | 2 | 10 | 14 | 22 |  | 12 | 10 | 72 | 16 | 53 | 14 | 6 | 1 | 1 | 5 |  | 14 |  |
 | 100-17 | The person beaten in the park | 4:48 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
 | 100-18 | Leader of the Overlook gang | 4:54 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
@@ -103,7 +103,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 |  | 23 | 29 | 19 | 1 | 4 | 25 | 81 | 29 | 44 | 23 | 2 | 1 | 1 | 6 | 1 | 25 |  |
 | 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 27 | 94 | 53 | 57 | 23 | 6 | 1 | 1 | 7 | 3 | 35 |  |
 | 100-22 | Dr. Jericho | 5:14 | 4 | 29 | 7 | 2 | 5 | 7 | 7 |  |  |  |  | 24 | 1 | 12 |  | 5 |  |  |  |  | 1 |  |
-| 100-23 | Harding Kain | 5:27 | 14 | 154 | 22 | 16 | 6 | 29 | 35 | 7 |  |  | 7 | 111 | 15 | 98 | 33 | 25 | 8 | 1 | 26 | 3 | 15 |  |
+| 100-23 | Harding Kain | 5:27 | 14 | 153 | 22 | 16 | 6 | 29 | 35 | 7 |  |  | 7 | 111 | 15 | 98 | 32 | 25 | 8 | 1 | 26 | 3 | 15 |  |
 | 100-24 | The man with the shotgun at the trapdoor | 5:36 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |  |
 | 100-25 | The warehouse guard with the handgun | 6:41 | 2 |  |  | 2 | 1 | 1 |  |  |  |  |  | 5 |  | 4 | 4 |  |  |  |  |  |  |  |
 | 100-26 | Kain's man who knocks Ruth out | 7:30 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |
@@ -481,7 +481,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 320-2 | The battle axe from Cambodia | 2:11 | 1 |  |  |  |  |  |  | 1 |  |  |  |
 | 320-3 | The royal weapons and tea sets | 2:11 | 3 |  |  |  |  |  |  | 4 |  |  |  |
 | 320-4 | The scrolls of the chosen one | 2:65 | 1 |  |  |  |  |  |  | 1 |  |  |  |
-| 320-5 | The Hyper Seed | 5:32 | 40 | 14 | 7 |  | 2 | 1 | 8 | 27 | 1 | 2 |  |
+| 320-5 | The Hyper Seed | 5:32 | 38 | 13 | 7 |  | 2 | 1 | 8 | 26 | 1 | 2 |  |
 | 320-6 | The twenty-three cased artifacts | 17:175 |  | 4 | 1 |  |  |  |  | 3 |  |  |  |
 | 320-7 | The Heart of Tamois | 17:181 | 29 | 12 | 4 | 1 |  |  | 1 | 21 | 2 | 6 | 1 |
 | 320-8 | The Heart fragments in the four officers | 27:25 |  |  | 1 |  |  |  | 2 | 4 |  |  | 1 |
@@ -927,7 +927,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 520-2 | U.S. Army | 2:8 | 1 |  |  |  | 1 |  | 1 |  |
 | 520-3 | The Marines | 4:63 | 1 |  | 1 |  |  |  |  |  |
 | 520-4 | SWAT | 11:37 | 3 |  |  | 2 | 1 |  |  |  |
-| 520-5 | CADENS | 13:15 | 36 | 18 | 3 | 2 | 9 | 4 | 4 | 14 |
+| 520-5 | CADENS | 13:15 | 36 | 18 | 5 | 2 | 10 | 4 | 4 | 15 |
 | 520-6 | FBI | 17:23 | 1 |  |  |  | 1 |  |  |  |
 | 520-7 | CIA | 17:23 | 1 |  |  |  | 1 |  |  |  |
 | 520-8 | Special Access Programs | 17:35 | 1 |  |  |  | 1 |  |  |  |
@@ -1067,7 +1067,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-1 | Squad rule: stay secret, stay hidden, never take credit | 1:15 |  |  |  | 1 | 3 |  | 2 |  |  |
 | 710-2 | The charity gala for the rich | 1:31 |  |  |  |  | 1 |  | 2 |  |  |
 | 710-3 | "No better place, no better time" | 1:77 | 14 |  |  |  | 12 |  |  | 5 |  |
-| 710-4 | The parents' disappearance in Montana | 2:9 |  | 2 |  | 3 | 7 |  | 2 |  |  |
+| 710-4 | The parents' disappearance in Montana | 2:9 |  | 2 |  | 2 | 8 |  | 3 |  |  |
 | 710-5 | Freezing time costs Ahdia something | 2:71 |  | 1 |  |  | 14 | 2 | 5 | 2 |  |
 | 710-6 | Who shot Firas | 3:33 |  |  |  | 1 | 3 |  | 3 | 1 |  |
 | 710-7 | CR-7 tested on Firas | 3:60 |  |  |  | 4 | 1 |  | 6 |  |  |
@@ -1135,7 +1135,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | Code | Name | First | 110 Named | 200 Fact | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff |
 |---|---|---|---|---|---|---|---|---|---|
 | 720-1 | The Go Squad's identities are secret | 1:12 |  |  |  | 27 |  | 3 | 7 |
-| 720-2 | The parents worked beside CADENS in Montana | 2:7 |  |  | 1 | 2 | 2 | 4 | 1 |
+| 720-2 | The parents worked beside CADENS in Montana | 2:7 |  |  | 1 | 3 | 2 | 4 | 1 |
 | 720-3 | Firas is a vigilante | 3:33 |  |  | 1 | 1 | 2 |  |  |
 | 720-4 | Why Ruth's career was buried | 3:62 |  | 2 |  |  |  | 2 |  |
 | 720-5 | Kain has the Hyper Seed | 5:31 |  |  |  | 4 |  | 1 |  |
@@ -1169,7 +1169,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 730-4 | The Temporalist lineage | 13:123 | 13 | 6 |  |  |  |  | 2 |  |
 | 730-5 | The Unmoving | 13:139 | 1 | 1 |  |  |  |  |  |  |
 | 730-6 | Life force and what the Seed replaced | 13:239 | 8 | 3 |  |  |  |  | 2 |  |
-| 730-7 | Cataclysm history since the Cold War | 15:43 |  | 2 |  |  |  |  | 4 |  |
+| 730-7 | Cataclysm history since the Cold War | 14b:179 |  | 2 |  |  |  |  | 6 |  |
 | 730-8 | "Power Extempore", another name for the Seed | 16:5 | 1 | 1 |  |  |  |  |  |  |
 | 730-9 | How the Kain fortune was made | 17:11 |  | 1 |  |  |  |  | 2 |  |
 | 730-10 | The singularity | 28:129 | 6 |  | 1 | 1 |  | 6 | 13 | 1 |
@@ -1180,10 +1180,10 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | Code | Name | First | 610 Used | 650 Occurs |
 |---|---|---|---|---|
 | 740-1 | Ahdia's pop culture references, all | 2:81 |  | 85 |
-| 740-2 | Ahdia's pop culture references: spoken, a joke | 5:58 |  | 19 |
-| 740-3 | Ahdia's pop culture references: spoken, not a joke | 2:81 |  | 5 |
-| 740-4 | Ahdia's pop culture references: narrated, a joke | 3:30 |  | 50 |
-| 740-5 | Ahdia's pop culture references: narrated, not a joke | 2:82 |  | 11 |
+| 740-2 | Ahdia's pop culture references: spoken, a joke | 5:58 |  | 20 |
+| 740-3 | Ahdia's pop culture references: spoken, not a joke | 2:81 |  | 4 |
+| 740-4 | Ahdia's pop culture references: narrated, a joke | 3:30 |  | 51 |
+| 740-5 | Ahdia's pop culture references: narrated, not a joke | 2:82 |  | 10 |
 | 740-6 | Star Wars | 1:18 | 3 |  |
 | 740-7 | Batman | 1:35 | 5 |  |
 | 740-8 | Daredevil | 1:35 | 2 |  |
@@ -1287,7 +1287,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 810-1 | Ordinary people choosing to act | 1:9 | 2 | 42 |
 | 810-2 | Institutions fail the people they serve | 1:9 | 1 | 43 |
 | 810-3 | Hope and what sustains it | 1:13 |  | 20 |
-| 810-4 | Secrets and their cost | 1:14 |  | 54 |
+| 810-4 | Secrets and their cost | 1:14 |  | 55 |
 | 810-5 | Fear sold as safety | 1:16 | 1 | 9 |
 | 810-6 | Avoidance vs action | 1:44 | 3 | 62 |
 | 810-7 | You don't have to fix things for others | 2:32 | 8 | 19 |
@@ -1332,7 +1332,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | Code | Name | First | 110 Named | 650 Occurs |
 |---|---|---|---|---|
 | 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 1:8 |  | 24 |
-| 830-2 | Repetition, refrain and parallel structure | 1:9 |  | 425 |
+| 830-2 | Repetition, refrain and parallel structure | 1:9 |  | 426 |
 | 830-3 | Rhetorical question | 1:9 |  | 24 |
 | 830-4 | Irony (words or situation) | 1:10 |  | 405 |
 | 830-5 | Simile | 1:13 |  | 256 |
@@ -1345,7 +1345,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 830-12 | Paradox | 1:35 |  | 44 |
 | 830-13 | Callback to an earlier page | 1:36 |  | 116 |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 1:43 |  | 118 |
-| 830-15 | Foreshadowing | 1:46 |  | 210 |
+| 830-15 | Foreshadowing | 1:46 |  | 209 |
 | 830-16 | Understatement | 1:57 |  | 29 |
 | 830-17 | Story within the story | 2:11 |  | 6 |
 | 830-18 | Cliffhanger or closing hook | 2:97 |  | 47 |
