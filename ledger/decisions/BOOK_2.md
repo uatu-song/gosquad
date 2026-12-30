@@ -1398,3 +1398,51 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked.
 
 **Filed:** CHAPTERS:CH-2-19
+
+## 2026-12-30: Move 20: Ruth is exposed and Eidolon targets her (B-0470)
+
+**Joe, verbatim:** "Ruth is exposed. Eidolon targets her."
+
+**Ruled:** At move 20 Ruth is exposed, and Eidolon targets her.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-20
+
+## 2026-12-30: Move 20: Ruth comes back from Jericho and inexplicably tries to disband the team (B-0471)
+
+**Joe, verbatim:** "After her conversation with Jericho, she arrives back at the penthouse. She inexplicably tries to tell the team they need to disband."
+
+**Ruled:** After her conversation with Jericho, Ruth arrives back at the penthouse and inexplicably tries to tell the team they need to disband. (Eidolon targeting her, B-0470.)
+
+**Filed:** ARCS:CHR-RUTH, CHAPTERS:CH-2-20; amends B-0470
+
+## 2026-12-30: Moves 20 to 22, the shape: things go off the rails before Ruth disbands (B-0472)
+
+**Joe, verbatim:** "Okay, I think it makes sense for things to go off the rails a bit for the squad before she disbands them. First thing that comes to mind, Ruth doesn't have a FAERIS to extract her from the CADENS HQ. She's abandoned. That might trigger the beginning of her fear state. She runs into Ryu who brings her back to the penthouse. From there, the squad is missing, aside from Leah who is sleeping. She's alone, Ahdia's door is closed. Ryu can't stay. Victor and Ben are on patrol, maybe another march is happening, Tess is maybe with Leta again? I'm sure we can place them appropriately with more context. Victor and Ben get attacked by civilians they're trying to help. They almost die. Tess finally gets her head right to appear and save them, bring them all back to the penthouse. Ruth disbands them. Something in that shape of things."
+
+**Ruled:** Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-VICTOR, ARCS:CHR-BEN, ARCS:CHR-TESS, ARCS:CHR-RYU, CHAPTERS:CH-2-20, CHAPTERS:CH-2-21, CHAPTERS:CH-2-22; amends B-0471
+
+## 2026-12-30: Move 20 opens with Eidolon's presence, as a moving POV camera (B-0473)
+
+**Joe, verbatim:** "What I'd like is for Eidolon to make their presence felt at the start of Move 20. Something like the POV camera from Evil Dead that tracks through the forest into the house."
+
+**Ruled:** Eidolon makes their presence felt at the start of move 20, with something like the POV camera from Evil Dead that tracks through the forest into the house: a bodiless point of view in motion.
+
+**Filed:** ARCS:CHR-EIDOLON, CHAPTERS:CH-2-20
+
+## 2026-12-30: Background: Eidolon is already in CADENS, influenced by Jericho, who planned to affect Ruth (B-0474)
+
+**Joe, verbatim:** "No, Eidolon is already in CADENS, somehow secretly being influenced by Jericho. Not written into the story beat, just background knowledge. The how will depend on the way Eidolon works, but he planned on affecting Ruth the next time he saw her. Motive?"
+
+**Ruled:** Background knowledge, not written into the story beat: Eidolon is already in CADENS, somehow secretly being influenced by Jericho. The how depends on the way Eidolon works. Jericho planned on affecting Ruth the next time he saw her. His motive is an open question.
+
+**Filed:** ARCS:CHR-JERICHO, ARCS:CHR-EIDOLON, ARCS:CHR-RUTH; amends B-0473
+
+## 2026-12-30: CADENS operatives were already affected by Eidolon; Ruth is the latest (B-0476)
+
+**Joe, verbatim:** "CADENS operatives were already affected, from Ruth's observations. She just is the latest to succumb."
+
+**Ruled:** CADENS operatives were already affected by Eidolon, as seen in Ruth's observations inside the building (move 10). Ruth is just the latest to succumb.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-10, CHAPTERS:CH-2-20; amends B-0474
