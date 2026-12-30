@@ -227,3 +227,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** Ben's stance is about not destroying the neighborhood: 'Protesting is okay, it's an American right', that old yarn. Ben is ex-military, so he has the most conservative views on the team.
 
 **Filed:** CHAPTERS:CH-2-03, ARCS:CHR-BEN; amends B-0297
+
+## 2026-12-30: The debate scene: the recap joke (B-0303)
+
+**Joe, verbatim:** ""They called it "plainly planted," softened by the joke." I think we just need to punch up the joke. Lean heavily into the meta."
+
+**Ruled:** The Book 1 recap joke in the debate (Kain, the black hole) needs punching up; lean heavily into the meta. Options offered by Claude, none chosen yet.
+
+**Filed:** CHAPTERS:CH-2-03; amends B-0297
