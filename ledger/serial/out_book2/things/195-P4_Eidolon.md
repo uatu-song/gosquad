@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (25)
+## In the ratified shots (26)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,11 +25,12 @@ Beats and rulings, not finished pages.
 | 195-P4.2.b00.500.001 | move 20 4 | Relationship | it reaches her | Ruth Carter |
 | 195-P4.2.b00.600.004 | move 20 4 | Acts | closes on her back, fast |  |
 | 195-P4.2.b00.800.002 | move 20 4 | Theme | nothing else shows | Fear response: fight, flight or freeze as fuel |
+| 195-P4.2.b00.610.003 | move 20 8a | Used | still in the corridor, detected |  |
 | 195-P4.2.b00.600.005 | tearing 8 | Acts | strains after the others |  |
 | 195-P4.2.b00.800.003 | tearing 8 | Theme | strains after what it lost | Grief and how to carry it |
 | 195-P4.2.b00.500.002 | tearing 9 | Relationship | keeper and kept | Bellatrix |
 | 195-P4.2.b00.600.006 | tearing 9 | Acts | refuses, then feeds |  |
-| 195-P4.2.b00.610.003 | tearing 10 | Used | at work |  |
+| 195-P4.2.b00.610.004 | tearing 10 | Used | at work |  |
 | 195-P4.2.b00.630.005 | tearing 10 | Setup planted | "The hands are shaking again" (reader's pick) |  |
 
 ## Setups and payoffs that are ruled and have no beat yet (1)
@@ -38,7 +39,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
 
-## Rulings (48)
+## Rulings (49)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -90,6 +91,7 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.046 | B-0510 | Ruled | There is lots of leeway in what the infected crowd does and sees, because the mob will not remember anything after the squad neutralize Eidolon, at least for the conclusion of this book. (Covers Leta and Korede turning on Tess, and what the crowd sees at the unmasking.) | The Go Squad, Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Korede Owolowo, Leta Owolowo, Event: The squad neutralize Eidolon, and the mob remembers nothing |
 | 195-P4.2.r00.900.047 | B-0511, series | Ruled | A step further than detection (B-0478): with its field adaptive abilities FAERIS can prevent, not neutralize, Eidolon from infecting someone it protects. Joe notes field adaptive abilities are the magic wand so far. Two uses: it keeps the heroes unimpaired in that moment, and it makes Tess realize how she failed Ruth (SETUP: Tess takes her drone off Ruth at move 19; PAYOFF: Tess's realization). | Tess Whitford, Translocation (FAERIS), Ruth Carter, FAERIS, FAERIS's field adaptive abilities (limited range) |
 | 195-P4.2.r20.900.048 | B-0513 | Ruled | Move 20 (Eidolon takes Ruth inside CADENS; ten shots) is ratified as laid out. Ryu's and Ruth's lines there are Joe's to give when it is time. Claude's holding picks inside stay marked. | Ruth Carter, CADENS, Dr. Ryu Matsuda |
+| 195-P4.2.r19.900.049 | B-0517 | Ruled | The FAERIS teleports Tess away from the garage before she wants to leave, because it is concerned about Ruth. Back to CADENS HQ, but Ruth is already gone. There FAERIS detects Eidolon and, before Tess can be infected, teleports her home. SETUP: they now have a FAERIS recording and analysis of Eidolon. PAYOFF: this is how the team learns more about Eidolon (where is not placed). Replaces Claude's reading in B-0514 and B-0515 that the drone only moves on her order at the end of move 19. | Tess Whitford, Translocation (FAERIS), Ruth Carter, The Go Squad, CADENS, FAERIS, The FAERIS recording and analysis of Eidolon |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

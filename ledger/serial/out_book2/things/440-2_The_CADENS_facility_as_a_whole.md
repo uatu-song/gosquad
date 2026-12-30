@@ -2,13 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 440-2.2.b04.610.001 | treatment 9 | Used |  |  |
 | 440-2.2.b00.610.002 | move 19 3 | Used |  |  |
 | 440-2.2.b00.610.003 | move 20 1 | Used |  |  |
+| 440-2.2.b00.610.004 | move 20 8a | Used |  |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (6)
 

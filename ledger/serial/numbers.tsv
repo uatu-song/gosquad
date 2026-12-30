@@ -484,6 +484,7 @@
 330	P14	koredelaptop		Korede's laptop
 330	P15	deskphone		The desk phone in the room where Leah is held
 330	P16	leahvoicemail		Leah's voicemail to Ahdia
+330	P17	eidolonrec		The FAERIS recording and analysis of Eidolon
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -1207,6 +1208,7 @@
 710	P117	leahback		Leah is out for months, and comes back at the last minute for the unmasking
 710	P118	firasrhyme		Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself
 710	P119	failedruth		Tess takes her drone off Ruth, then realizes she failed her
+710	P120	recordingpays		The FAERIS recording of Eidolon teaches the team about it
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2048,5 +2050,7 @@
 920	P162	r_mobforgets		Event: The squad neutralize Eidolon, and the mob remembers nothing
 920	P163	b_eidolontakes		Event: Eidolon moves through CADENS and closes on Ruth, and she panics
 920	P164	b_takesinjector		Event: Ruth takes an auto injector from her old lab
-920	P165	b_ryufindsruth		Event: Ryu finds Ruth and brings her back to the dark penthouse
-920	P166	b_teleportshome		Event: The drone teleports Tess out of the garage on her order and stays with her
+920	P165	b_ryufindsruth		Event: Ryu finds Ruth in the corridor and gets her out
+920	P166	b_teleportshome		Event: Tess's FAERIS teleports her out of the garage before she wants to leave, worried about Ruth
+920	P167	b_dronedetects		Event: Tess and her FAERIS reach CADENS after Ruth is gone; it detects Eidolon, records it and takes Tess home
+920	P168	b_ruthalone		Event: Ryu leaves Ruth alone in the dark penthouse

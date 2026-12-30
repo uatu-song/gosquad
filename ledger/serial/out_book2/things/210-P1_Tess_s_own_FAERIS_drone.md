@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (15)
+## In the ratified shots (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,11 +16,15 @@ Beats and rulings, not finished pages.
 | 210-P1.2.b00.300.002 | move 19 5 | Uses ability | unseen above the lights | Stealth and disappearing |
 | 210-P1.2.b00.600.002 | move 19 5 | Acts | arrive together on the roofline opposite | Tess Whitford |
 | 210-P1.2.b00.600.003 | move 19 5 | Acts | paces them above the lights, unseen |  |
-| 210-P1.2.b00.500.001 | move 19 12 | Relationship | it goes where she says and stays with her | Tess Whitford |
-| 210-P1.2.b00.600.004 | move 19 12 | Acts | teleports her out and stays with her |  |
+| 210-P1.2.b00.240.001 | move 19 12 | Mind | concerned about Ruth |  |
+| 210-P1.2.b00.500.001 | move 19 12 | Relationship | it decides, and takes her with it | Tess Whitford |
+| 210-P1.2.b00.600.004 | move 19 12 | Acts | teleports Tess out before she wants to leave |  |
 | 210-P1.2.b00.610.005 | move 20 3 | Used | not there, nothing rides over her shoulder |  |
 | 210-P1.2.b00.610.006 | move 20 5 | Used | her way out, and gone |  |
 | 210-P1.2.b00.610.007 | move 20 8 | Used | asked about |  |
+| 210-P1.2.b00.500.002 | move 20 8a | Relationship | it protects her | Tess Whitford |
+| 210-P1.2.b00.600.005 | move 20 8a | Acts | arrive | Tess Whitford |
+| 210-P1.2.b00.600.006 | move 20 8a | Acts | turns on the spot, detects Eidolon, takes Tess home before she can be infected |  |
 
 ## Rulings (11)
 

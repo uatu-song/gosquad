@@ -8,7 +8,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 210-2.2.b03.200.001 | debate 1 | Fact | the drones are the cameras that let Ahdia do her job, invisible only in stealth |  |
 
-## Rulings (39)
+## Rulings (40)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -39,18 +39,19 @@ Beats and rulings, not finished pages.
 | 210-2.2.r00.900.025 | B-0483, series | Ruled | Bourn (Overseer, Director of CADENS) is the series' Nick Fury stand-in: the spymaster who runs the secret agency, with secrets of her own. (Read as Bourn, said right after the ruling that she is culpable for Mother FAERIS.) | Director Harriet Bourn, CADENS, The Overseer is Bourn, Mother FAERIS, Nick Fury (Bourn as the stand-in) |
 | 210-2.2.r00.900.026 | B-0511, series | Ruled | A step further than detection (B-0478): with its field adaptive abilities FAERIS can prevent, not neutralize, Eidolon from infecting someone it protects. Joe notes field adaptive abilities are the magic wand so far. Two uses: it keeps the heroes unimpaired in that moment, and it makes Tess realize how she failed Ruth (SETUP: Tess takes her drone off Ruth at move 19; PAYOFF: Tess's realization). | Tess Whitford, Eidolon, Translocation (FAERIS), Ruth Carter, FAERIS's field adaptive abilities (limited range) |
 | 210-2.2.r19.900.027 | B-0512 | Ruled | Tess's line to her drone at move 19 is Joe's, replacing Claude's ('She's fine. It's one night.'): "She'll be fine, we'll be right back, we have to [whatever reason she feels compelled to peel away]". The bracket is his placeholder; the reason is not written. SETUP for Tess realizing she failed Ruth (B-0511). | Tess Whitford, Ruth Carter, Tess's own FAERIS drone |
-| 210-2.2.r00.900.028 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow |
-| 210-2.2.r00.900.029 | MC-0001, series | Ruled | Translocation is FAERIS tech, never Ahdia's power. It costs no baseline. | Translocation (FAERIS), Ahdia Bacchus |
-| 210-2.2.r00.900.030 | MC-0002, series | Ruled | In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power. | Translocation (FAERIS), Ahdia Bacchus, The MCC |
-| 210-2.2.r00.900.031 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow |
-| 210-2.2.r00.900.032 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, Dr. Ryu Matsuda |
-| 210-2.2.r00.900.033 | MC-0031, series | Ruled | The island is filmed by FAERIS drones. | Exile Island |
-| 210-2.2.r00.900.034 | PW-0001, series | Ruled | She does not teleport herself. FAERIS moves her. | Ahdia Bacchus, Translocation (FAERIS) |
-| 210-2.2.r00.900.035 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Tess Whitford, Translocation (FAERIS) |
-| 210-2.2.r00.900.036 | T-0604 | Ruled | She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, The MCC, Geneva's assassination |
-| 210-2.2.r00.900.037 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Tess Whitford, Geneva's assassination |
-| 210-2.2.r00.900.038 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, Tess Whitford |
-| 210-2.2.r00.900.039 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Geneva's assassination, Dr. Jericho, CADENS, The shooter, no face shown |
+| 210-2.2.r19.900.028 | B-0517 | Ruled | The FAERIS teleports Tess away from the garage before she wants to leave, because it is concerned about Ruth. Back to CADENS HQ, but Ruth is already gone. There FAERIS detects Eidolon and, before Tess can be infected, teleports her home. SETUP: they now have a FAERIS recording and analysis of Eidolon. PAYOFF: this is how the team learns more about Eidolon (where is not placed). Replaces Claude's reading in B-0514 and B-0515 that the drone only moves on her order at the end of move 19. | Tess Whitford, Eidolon, Translocation (FAERIS), Ruth Carter, The Go Squad, CADENS, The FAERIS recording and analysis of Eidolon |
+| 210-2.2.r00.900.029 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow |
+| 210-2.2.r00.900.030 | MC-0001, series | Ruled | Translocation is FAERIS tech, never Ahdia's power. It costs no baseline. | Translocation (FAERIS), Ahdia Bacchus |
+| 210-2.2.r00.900.031 | MC-0002, series | Ruled | In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power. | Translocation (FAERIS), Ahdia Bacchus, The MCC |
+| 210-2.2.r00.900.032 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow |
+| 210-2.2.r00.900.033 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, Dr. Ryu Matsuda |
+| 210-2.2.r00.900.034 | MC-0031, series | Ruled | The island is filmed by FAERIS drones. | Exile Island |
+| 210-2.2.r00.900.035 | PW-0001, series | Ruled | She does not teleport herself. FAERIS moves her. | Ahdia Bacchus, Translocation (FAERIS) |
+| 210-2.2.r00.900.036 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Tess Whitford, Translocation (FAERIS) |
+| 210-2.2.r00.900.037 | T-0604 | Ruled | She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, The MCC, Geneva's assassination |
+| 210-2.2.r00.900.038 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Tess Whitford, Geneva's assassination |
+| 210-2.2.r00.900.039 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, Tess Whitford |
+| 210-2.2.r00.900.040 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Geneva's assassination, Dr. Jericho, CADENS, The shooter, no face shown |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (1)
 

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (49)
+## In the ratified shots (50)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -53,8 +53,9 @@ Beats and rulings, not finished pages.
 | 910-1.2.b00.700.045 | move 18 8 | Time | morning, then evening |  |
 | 910-1.2.b00.700.046 | move 19 1 | Time | night |  |
 | 910-1.2.b00.700.047 | move 19 13 | Time | later that night |  |
-| 910-1.2.b00.700.048 | tearing 1 | Time | night |  |
-| 910-1.2.b00.700.049 | tearing 3 | Time | 3 a.m. |  |
+| 910-1.2.b00.700.048 | move 20 8a | Time | moments later |  |
+| 910-1.2.b00.700.049 | tearing 1 | Time | night |  |
+| 910-1.2.b00.700.050 | tearing 3 | Time | 3 a.m. |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 

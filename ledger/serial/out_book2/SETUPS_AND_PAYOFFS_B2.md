@@ -1,11 +1,11 @@
 # Setups and payoffs, Book 2 so far
 
-118 setups. Joe's own: 90. Worded by Claude and approved by Joe: 1. A reader's picks: 27. The three kinds are in separate parts of this page.
+119 setups. Joe's own: 91. Worded by Claude and approved by Joe: 1. A reader's picks: 27. The three kinds are in separate parts of this page.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
 | No payoff yet | 8 |  | 7 | 15 |
-| Payoff ruled, no beat yet | 22 |  |  | 22 |
+| Payoff ruled, no beat yet | 23 |  |  | 23 |
 | Pays off in a later book | 24 |  |  | 24 |
 | Pays off in a provisional beat, expected to change | 5 |  | 4 | 9 |
 | Pays off in a ratified beat | 31 | 1 | 16 | 48 |
@@ -17,7 +17,7 @@
 - "Ruling" means Joe ruled it and no beat has it yet. "Provisional" means moves 8 to 11, which hold the place. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (90)
+## Joe's own (91)
 
 ### No payoff yet (8)
 
@@ -32,7 +32,7 @@
 | 720-P23 The anonymous call to the squad is Ryu | "the anonymous call came from him (which we can reveal later)" (B-0430) | **move 17 5** "He does not need to hear the voicemail"<br>**move 17 5a** "the squad gets a tip from nobody" | **move 18 1** "The tip from nobody" [reader's pick] | open | When it comes out that the caller was Ryu is not set. |
 | 710-P91 Ryu's backstory with the FAERIS drones | "There's a whole backstory between Ryu and FAERIS drones" (B-0479) | **ruling B-0479** "There is a whole backstory between Ryu and the FAERIS drones" | **move 20 8** "He calls his own" [reader's pick] | open | The backstory itself is not laid out and has no beat. |
 
-### Payoff ruled, no beat yet (22)
+### Payoff ruled, no beat yet (23)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -57,13 +57,14 @@
 | 710-P116 Leta tells Tess about the coming march | "This march may need a SETUP, mentioned by Leta to Tess in one of their interactions" (B-0496, a maybe)<br>"Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta" (B-0495, a maybe) | **ruling B-0496** "mentioned by Leta to Tess in one of their interactions" [Joe: maybe] |  | **ruling B-0496** "the march itself, where Victor and Ben are overwatch and civilians turn on them" | Which scene between Leta and Tess carries it is not placed, and the march has no beat. Joe has since said there is one too many march scenes; which one goes is not ruled. It goes to TRIOMF headquarters, against Kain's presidency (B-0509); which of the marches that is has not been answered. |
 | 710-P118 Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself | "It also rhymes with Firas injecting Ahdia instead of himself at the end of book 1" (B-0502)<br>"instead of injecting herself, she injects Leah (off page)" (B-0501) | **Book 1 29:141** "The autoinjector stood against her with his thumb still on the plunger" |  | **ruling B-0502** "Ruth giving the injection to Leah instead of herself" | Joe first offered the scene as a maybe (B-0501), then locked Ruth's journey with it in (B-0504). No beat yet, and which move carries it is not placed. |
 | 710-P117 Leah is out for months, and comes back at the last minute for the unmasking | "Leah arrives with Ruth in move 29" (B-0506)<br>"Leah should still be limping but functional enough" (B-0507)<br>"Leah makes a surprise last minute appearance, makes her able to take part of the unmasking event" (B-0501) | **move 18 7** "Leah is out" [reader's pick]<br>**Book 1 20:41** "designed for trauma patients" [reader's pick] | **move 20 7** "comes out with an auto injector in her coat pocket" [reader's pick]<br>**ruling B-0503** "CR-7 treats physical injury, which is what lets it work on Leah's knee" | **ruling B-0506** "Leah arrives with Ruth in move 29"<br>**ruling B-0501** "Leah makes a surprise last-minute appearance" | Joe first offered this as a maybe, then locked Ruth's journey with it in (B-0504). No beat yet. How Ruth gets the CR-7, and where she is when she has the flashback, are both open. |
-| 710-P119 Tess takes her drone off Ruth, then realizes she failed her | "making Tess realize how she failed Ruth" (B-0511)<br>"She'll be fine, we'll be right back" (B-0512) | **move 19 4** "She'll be fine, we'll be right back, we have to" | **ruling B-0511** "prevent, not neutralize, Eidolon from infecting someone it protects" | **ruling B-0511** "it makes Tess realize how she failed Ruth" | The realization has no beat and no move. The reason Tess gives the drone is still a blank Joe left to fill. |
+| 710-P119 Tess takes her drone off Ruth, then realizes she failed her | "making Tess realize how she failed Ruth" (B-0511)<br>"She'll be fine, we'll be right back" (B-0512) | **move 19 4** "She'll be fine, we'll be right back, we have to" | **ruling B-0511** "prevent, not neutralize, Eidolon from infecting someone it protects"<br>**move 20 8a** "Ruth is already gone" [reader's pick] | **ruling B-0511** "it makes Tess realize how she failed Ruth" | The realization has no beat and no move. The reason Tess gives the drone is still a blank Joe left to fill. |
+| 710-P120 The FAERIS recording of Eidolon teaches the team about it | "now they have a FAERIS recording and analysis of Eidolon for more information that the team learns about it" (B-0517) | **move 20 8a** "The drone turns on the spot, reading something Tess cannot see" |  | **ruling B-0517** "this is how the team learns more about Eidolon" | Where the team learns it is not placed. |
 
 ### Pays off in a later book (24)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
-| 710-P88 Tess and her FAERIS, a relationship | "This is to set up and hint at the AI sentience plotline in later books" (B-0457) | **Book 1 20:147** "They're becoming sentient" [reader's pick]<br>**Book 1 25:3** "It crossed the intersection and did not leave" [reader's pick]<br>**move 19 4** "It does not go" |  | **ruling B-0457** "this sets up and hints at the AI sentience plotline of later books" [later books] | The payoff is in later books; which one is not set. |
+| 710-P88 Tess and her FAERIS, a relationship | "This is to set up and hint at the AI sentience plotline in later books" (B-0457) | **Book 1 20:147** "They're becoming sentient" [reader's pick]<br>**Book 1 25:3** "It crossed the intersection and did not leave" [reader's pick]<br>**move 19 4** "It does not go" | **move 19 12** "She has not given the order" [reader's pick] | **ruling B-0457** "this sets up and hints at the AI sentience plotline of later books" [later books] | The payoff is in later books; which one is not set. |
 | 710-P14 Jericho's helpful act | "That will hopefully make his heel turn in future books less retrofit and improvised" (B-0141)<br>"overt and seemingly helpful act in the story at some point" (B-0142)<br>"the true hidden hand isn't eidolon, it's Raz Jericho. The reader will have no clue" (B-0139)<br>"to the reader, it's not Jericho's intention or fault" (B-0185) | **Book 1 15:131** "we're still behind Dr. Raz Jericho" [reader's pick]<br>**provisional move 11 3** "nobody can, except by the drones"<br>**provisional move 11 5** "He means it. He holds the door" [reader's pick] | **move 19 9** "Jericho gives it a name" [reader's pick]<br>**move 19 11** "He walks her to the door himself" [reader's pick]<br>**ruling B-0185** "on a plan Jericho helps with" [reader's pick]<br>**ruling B-0492** "Jericho looks helpful and is not to blame" [reader's pick] | **ruling B-0141** "seed his later heel turn" [later books] | The turn itself is in a later book, not placed. |
 | 710-P92 Jericho's scheme across the books | "Jericho learns about Mother FAERIS and develops the scheme across the many books he enacts" (B-0481) | **ruling B-0481** "Jericho learns about Mother FAERIS" [reader's pick] |  | **ruling B-0481** "the scheme that he enacts across the many books" [later books] | When Jericho learns of Mother FAERIS is not placed; no beat. |
 | 710-P42 Bourn's agency hangs on the election | "the danger of Kain winning the presidency is dismantling Cadens, which ends up happening in future books" (B-0129) | **backstage scene 5** "The Secretary of Defense wants Bourn's shop gone" | **provisional move 10 4** "Federal partners thanked and shown the door" [reader's pick]<br>**move 19 14** "about Bourn's agency" [reader's pick] | **ruling B-0129** "the dismantling of CADENS, which happens in later books" [later books] |  |

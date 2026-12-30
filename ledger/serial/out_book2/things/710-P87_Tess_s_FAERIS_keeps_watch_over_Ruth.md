@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,8 +10,10 @@ Beats and rulings, not finished pages.
 | 710-P87.2.b00.635.002 | move 19 3 | Setup returns | "where it has hung for weeks whenever Ruth is inside" (reader's pick) |  |
 | 710-P87.2.b00.635.003 | move 19 4 | Setup returns | "It turns, slowly, back toward the building Ruth just walked into" (reader's pick) |  |
 | 710-P87.2.b00.640.001 | move 19 10 | Pays off | "She goes on without it" (reader's pick) |  |
-| 710-P87.2.b00.610.001 | move 20 3 | Used | she has no watch over her |  |
+| 710-P87.2.b00.610.001 | move 19 12 | Used | it is Ruth it wants to get back to |  |
+| 710-P87.2.b00.610.002 | move 20 3 | Used | she has no watch over her |  |
 | 710-P87.2.b00.640.002 | move 20 3 | Pays off | "Nothing rides over her shoulder where the drone used to" (named by Joe) |  |
+| 710-P87.2.b00.610.003 | move 20 8a | Used | too late for Ruth |  |
 
 ## Setups and payoffs that are ruled and have no beat yet (2)
 

@@ -316,3 +316,4 @@ nickfury|740|Nick Fury (Bourn as the stand-in)||Nick Fury
 oldlab|440|Ruth's old lab at CADENS||
 cr7inj|230|The CR-7 auto injector Ruth takes||auto injector in
 kneebrace|350|Leah's knee brace||
+eidolonrec|330|The FAERIS recording and analysis of Eidolon||recording and analysis

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (26)
+## In the ratified shots (27)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@ Beats and rulings, not finished pages.
 | 830-14.2.b00.650.024 | move 19 14 | Occurs | They do not know who else lives there |  |
 | 830-14.2.b00.650.025 | move 20 2 | Occurs | does not know why |  |
 | 830-14.2.b00.650.026 | move 20 3 | Occurs | Nothing rides over her shoulder where the drone used to |  |
+| 830-14.2.b00.650.027 | move 20 8a | Occurs | reading something Tess cannot see |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

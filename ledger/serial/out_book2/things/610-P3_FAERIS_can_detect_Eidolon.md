@@ -2,11 +2,12 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 610-P3.2.b00.610.001 | move 19 4 | Used | its leaving is what exposes her (B-0478) |  |
+| 610-P3.2.b00.610.002 | move 20 8a | Used | it detects Eidolon |  |
 
 ## Rulings (1)
 

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (52)
+## In the ratified shots (53)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -57,7 +57,8 @@ Beats and rulings, not finished pages.
 | 830-4.2.b00.650.049 | move 19 6 | Occurs | delighted to have a visitor so late |  |
 | 830-4.2.b00.650.050 | move 19 14 | Occurs | They are there for the marchers |  |
 | 830-4.2.b00.650.051 | move 20 6 | Occurs | A doctor taking her own pulse and losing count |  |
-| 830-4.2.b00.650.052 | tearing 5 | Occurs | there is nothing there |  |
+| 830-4.2.b00.650.052 | move 20 8a | Occurs | Ruth is already gone |  |
+| 830-4.2.b00.650.053 | tearing 5 | Occurs | there is nothing there |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (9)
 

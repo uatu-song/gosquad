@@ -17,5 +17,5 @@ Beats and rulings, not finished pages.
 | 610-3.2.b00.300.005 | move 19 4 | Uses ability | by her FAERIS | Tess Whitford |
 | 610-3.2.b00.610.005 | move 19 4 | Used | on her order |  |
 | 610-3.2.b00.610.006 | move 19 5 | Used | how they arrive |  |
-| 610-3.2.b00.300.006 | move 19 12 | Uses ability | by her FAERIS | Tess Whitford |
-| 610-3.2.b00.610.007 | move 19 12 | Used | on her order, where to is read as home |  |
+| 610-3.2.b00.610.007 | move 19 12 | Used | not on her order |  |
+| 610-3.2.b00.610.008 | move 20 8a | Used | twice, there and home |  |

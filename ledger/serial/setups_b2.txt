@@ -114,6 +114,7 @@ J B-0457 "This is to set up and hint at the AI sentience plotline in later books
 S 1:20:147 They're becoming sentient
 S 1:25:3 It crossed the intersection and did not leave
 S* M19:4 It does not go
+R M19:12 She has not given the order
 P* B-0457@later this sets up and hints at the AI sentience plotline of later books
 N The payoff is in later books; which one is not set.
 = motherfaerissecret
@@ -731,5 +732,11 @@ J B-0511 "making Tess realize how she failed Ruth"
 J B-0512 "She'll be fine, we'll be right back"
 S* M19:4 She'll be fine, we'll be right back, we have to
 R* B-0511 prevent, not neutralize, Eidolon from infecting someone it protects
+R M20:8a Ruth is already gone
 P* B-0511 it makes Tess realize how she failed Ruth
 N The realization has no beat and no move. The reason Tess gives the drone is still a blank Joe left to fill.
+= recordingpays|710|The FAERIS recording of Eidolon teaches the team about it
+J B-0517 "now they have a FAERIS recording and analysis of Eidolon for more information that the team learns about it"
+S* M20:8a The drone turns on the spot, reading something Tess cannot see
+P* B-0517 this is how the team learns more about Eidolon
+N Where the team learns it is not placed.

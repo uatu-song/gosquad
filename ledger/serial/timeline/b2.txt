@@ -289,15 +289,19 @@ e b_garage 2100.160 order | Kain, furious that one of his was taken, orders the 
 e b_eidolonnamed 2100.165 order | Jericho names Eidolon to Ruth | M19 6 and 9 to 11; the first time anyone in the story is told its name; cut against the garage
  s M19:6-6
  s M19:9-11 -tess
-e b_teleportshome 2100.170 order | The drone teleports Tess out of the garage on her order and stays with her | M19 12; where it takes her is read as home
- s M19:12-12
 e b_eidolontakes 2100.172 order | Eidolon moves through CADENS and closes on Ruth, and she panics | M20 1 to 6; read as the same night, straight after Jericho's door
  s M20:1-6
-e b_takesinjector 2100.174 order | Ruth takes an auto injector from her old lab | M20 7; whether it belongs here or at move 22 is open
+e b_takesinjector 2100.173 order | Ruth takes an auto injector from her old lab | M20 7; whether it belongs here or at move 22 is open
  s M20:7-7
-e b_ryufindsruth 2100.176 order | Ryu finds Ruth and brings her back to the dark penthouse | M20 8 to 10
- s M20:8-10
-e b_tessleta 2100.180 order | Leta and Tess at the apartment | M19 13 "later that night"
+e b_ryufindsruth 2100.174 order | Ryu finds Ruth in the corridor and gets her out | M20 8
+ s M20:8-8
+e b_teleportshome 2100.175 order | Tess's FAERIS teleports her out of the garage before she wants to leave, worried about Ruth | M19 12; told in move 19, and it leads straight to M20 8a
+ s M19:12-12
+e b_dronedetects 2100.176 order | Tess and her FAERIS reach CADENS after Ruth is gone; it detects Eidolon, records it and takes Tess home | M20 8a "moments later"
+ s M20:8a-8a
+e b_ruthalone 2100.177 order | Ryu leaves Ruth alone in the dark penthouse | M20 9 and 10; told after 8a, the order against it is not stated
+ s M20:9-10
+e b_tessleta 2100.180 order | Leta and Tess at the apartment | M19 13 "later that night"; after M20 8a
  s M19:13-13
 e b_kainhalf 2100.190 order | Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods | M19 14; before the podium by order of the garage scene, the beat does not say
  s M19:14-14

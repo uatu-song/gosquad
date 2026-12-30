@@ -7,7 +7,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
-| ratified shots |  | 79 | 15 |  | 94 |
+| ratified shots |  | 81 | 15 |  | 96 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
 | ruling only |  |  | 14 | 16 | 30 |
@@ -1782,10 +1782,6 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M19 6 and 9 to 11; the first time anyone in the story is told its name; cut against the garage
 - Shown: Book 2 move 19 6 (Dr. Jericho, Ruth Carter); Book 2 move 19 9-11 (Dr. Jericho, Ruth Carter)
 
-**T5.2100.170** The drone teleports Tess out of the garage on her order and stays with her (920-P166; before/after only)
-- Placed by: M19 12; where it takes her is read as home
-- Shown: Book 2 move 19 12 (Tess Whitford)
-
 **T5.2100.171~2899.900** Eidolon targets Ruth inside CADENS, and Ruth panics (920-P155; somewhere between)
 - Placed by: after the drone leaves with Tess in move 19; how long after is not set; move 20 puts it the same night
 - Rulings: B-0470, B-0484, B-0498, B-0499
@@ -1794,16 +1790,28 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M20 1 to 6; read as the same night, straight after Jericho's door
 - Shown: Book 2 move 20 1-6 (Eidolon, CADENS staff, Ruth Carter)
 
-**T5.2100.174** Ruth takes an auto injector from her old lab (920-P164; before/after only)
+**T5.2100.173** Ruth takes an auto injector from her old lab (920-P164; before/after only)
 - Placed by: M20 7; whether it belongs here or at move 22 is open
 - Shown: Book 2 move 20 7 (Ruth Carter)
 
-**T5.2100.176** Ryu finds Ruth and brings her back to the dark penthouse (920-P165; before/after only)
-- Placed by: M20 8 to 10
-- Shown: Book 2 move 20 8-10 (Dr. Ryu Matsuda, Ruth Carter, Leah Turner)
+**T5.2100.174** Ryu finds Ruth in the corridor and gets her out (920-P165; before/after only)
+- Placed by: M20 8
+- Shown: Book 2 move 20 8 (Dr. Ryu Matsuda, Ruth Carter)
+
+**T5.2100.175** Tess's FAERIS teleports her out of the garage before she wants to leave, worried about Ruth (920-P166; before/after only)
+- Placed by: M19 12; told in move 19, and it leads straight to M20 8a
+- Shown: Book 2 move 19 12 (nobody on the page)
+
+**T5.2100.176** Tess and her FAERIS reach CADENS after Ruth is gone; it detects Eidolon, records it and takes Tess home (920-P167; before/after only)
+- Placed by: M20 8a "moments later"
+- Shown: Book 2 move 20 8a (Tess Whitford)
+
+**T5.2100.177** Ryu leaves Ruth alone in the dark penthouse (920-P168; before/after only)
+- Placed by: M20 9 and 10; told after 8a, the order against it is not stated
+- Shown: Book 2 move 20 9-10 (Dr. Ryu Matsuda, Ruth Carter, Leah Turner)
 
 **T5.2100.180** Leta and Tess at the apartment (920-P151; before/after only)
-- Placed by: M19 13 "later that night"
+- Placed by: M19 13 "later that night"; after M20 8a
 - Shown: Book 2 move 19 13 (Leta Owolowo, The marchers, Tess Whitford)
 
 **T5.2100.190** Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods (920-P152; before/after only)
