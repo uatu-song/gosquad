@@ -83,3 +83,35 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
 
 **Filed:** book-level
+
+## 2026-12-30: Craft: the series relies on show, don't tell (B-0342)
+
+**Joe, verbatim:** "this book series couldn't rely more on show don't tell than most books, I would argue"
+
+**Ruled:** The series relies on show, don't tell more than most books. Context: said after Claude laid out moves 8 to 11 of Book 2 as 29 beats of people talking in rooms with no physical action, and Joe had to force parkour into them ('you still came up with beat of people talking in rooms. I've had to force you to add parkour'). Beats and scenes are to be checked for showing through movement and action before Joe sees them.
+
+**Filed:** book-level
+
+## 2026-12-30: Craft: dialogue heavy as well (B-0343)
+
+**Joe, verbatim:** "At the same time, I prefer it being dialogue heavy, too."
+
+**Ruled:** Alongside show, don't tell, Joe prefers the series to be dialogue heavy too. The two hold together; one does not cancel the other.
+
+**Filed:** book-level; amends B-0342
+
+## 2026-12-30: Craft: bodies moving, or the camera, or both (B-0345)
+
+**Joe, verbatim:** "either their bodies are moving, or the camera is or tboth. And I don't fully know what I mean by camera in prose, but I can feel it when I read/write it"
+
+**Ruled:** In any scene, either the characters' bodies are moving, or the camera is, or both. Joe does not fully know how to define 'camera' in prose, but can feel it when reading and writing it. This is the working form of show, don't tell together with dialogue heavy.
+
+**Filed:** book-level; amends B-0342
+
+## 2026-12-30: Craft: whack-a-doodle tone and the unexpected (B-0348)
+
+**Joe, verbatim:** "I tried to set a whack a doodle tone in book 1: the slacker who gets an ironic power set and she uses it the way she does; it's unexpected. And, without making it the point, the unexpected is something I take seriously. In a book series that I'm actively trying to use familiar tropes, when it's time to pull the rug, I'm going for broke every time, but not blindly or randomly. I'm really excited for peoples' reactions to Exile Island. That's genuinely nuts!"
+
+**Ruled:** Series tone, in Joe's words: Book 1 set a 'whack a doodle' tone, the slacker who gets an ironic power set and uses it the way she does; it is unexpected. Without making it the point, the unexpected is something he takes seriously. The series actively uses familiar tropes, and when it is time to pull the rug he goes for broke every time, but not blindly or randomly. Exile Island is the example he is most excited about.
+
+**Filed:** book-level
