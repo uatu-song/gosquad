@@ -971,3 +971,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her.
 
 **Filed:** book-level
+
+## 2026-12-30: Korede's story in Book 2 ends after the ball; no exit scene (B-0412)
+
+**Joe, verbatim:** "What does the move actually do for the game? This scene is definitely unnecessary. If we don't hear from Korede again in this book in any meaningful way, it's fine. That's what I thought I said his story could end, after the ball."
+
+**Ruled:** Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18.
+
+**Filed:** ARCS:CHR-KOREDE
