@@ -167,13 +167,28 @@ Joe's: Geneva is shot at move 6; the reader does not know who did it; the shoote
 5. The back of the hall. Ahdia has stopped standing like someone about to leave. Her hood has come down and she has not noticed.
 6. Ben looks at the one way in that worried him most. There is a guard on it now, where there was none an hour ago. He lets his shoulders down.
 7. Geneva gets to the thing she is not supposed to say: she does not have the answer, and here is what she will do anyway. The room is hers. She turns toward the wings to find Harriet, smiling, about to say something only for her.
-8. One sound. Geneva does not finish the turn.
-9. Ben is moving before the sound is over, toward her, which is the wrong direction for catching anyone. Every door he counted is still shut. Nobody is running. There is nobody to chase.
-10. In the wings, Ryu is not looking at the stage. He is looking up, at empty air above the lighting rig, with the face he has when a number is wrong.
-11. Bourn is on the stage on her knees with both hands on her friend. The page is on the floor.
-12. The back of the hall. Where Ahdia was standing, nobody.
+8. The shot, shown in full (from the old draft). Something goes through the podium. A sound like a whip crack and a wet thud at once. A fine spray catches the stage lights. She drops, not dramatically: like a marionette with its strings cut. Her pages go up in the air.
+9. Silence. The buzz of the lights. The pages coming down. Blood moving across the polished floor, slowly, as though it has not heard that the hurry is over.
+10. Then the first scream, and the hall breaks.
 
-After this: the ten shots of the tearing (below), then move 7.
+### Move 7: Ahdia's part — beats PROPOSED by Claude 2026-12-30, NOT ratified
+
+Joe, 2026-12-30: "Ahdia's part is just as important as Geneva getting killed." Ruled before (placeholder, B-0179/B-0180): she rewinds time to try to save Geneva and spends more than she can spare; her sidelining begins; the rewind is limited by her life-force drain; readers may take the rewind as what took its toll. Told from outside her head. HOW the rewind fails is Claude's proposal and the main thing for Joe to rule on: here, rewinding leaves her with nothing left to stop the clock, so she has the seconds back and has to cross the hall on foot like anyone.
+
+1. THE BACK OF THE HALL. Everyone is moving except Ahdia. Her hands come up in front of her as if to hold something that is falling.
+2. The sound goes out of the room. The crowd slows and stops, mid-scream, the way the world stops for her. And then it does what it has never done. It goes the other way. The pages lift off the floor. The spray gathers itself out of the light. Geneva rises into her turn.
+3. Sound comes back in the middle of a sentence she has already said. The room is hers again. Nobody knows. At the back Ahdia is down on one knee, grey, with blood on her lip. In the wings Ryu's head snaps round, not to the stage, to the back of the hall, with the face he has when a number is wrong.
+4. She reaches for the clock to stop it and walk up there, the way she has a hundred times. Her hand closes on nothing. There is nothing left to stop it with.
+5. So she runs. At the speed anyone runs. Down the aisle through people on their feet, shouting.
+6. Ben hears a commotion at the back and turns to it, because that is the job. For those seconds his eyes are off the stage.
+7. Geneva hears it too and looks for the voice. She does not find it. She finds Harriet in the wings instead, and smiles, about to say something only for her.
+8. One sound. The same sound. The same drop. The pages.
+9. Ahdia has stopped halfway down the aisle. The hall breaks around her and she goes down among the legs.
+10. THE STAGE. Bourn on her knees with both hands on her friend, the crossed-out page on the floor beside them. Ben caught between the stage and whoever he was going after. Every door he counted is still shut. Nobody is running out. There is nobody to chase.
+11. Ryu is not going to the stage. He is fighting the crowd the other way, toward the aisle.
+12. High in the lighting rig, a gap nobody was guarding. Empty. The dust in the beam is still settling, as if something has just left.
+
+After this: the ten shots of the tearing (below).
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 

@@ -433,3 +433,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Ahdia's jokes come out of her mouth, not in the narration. The book stays out of her head for the most part, with slight bends such as the Firas flashback.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-0326
+
+## 2026-12-30: The assassination: Ahdia's part (B-0328)
+
+**Joe, verbatim:** "Wait, what about the actual assassination / Ahdia's part is just as important as Geneva getting killed"
+
+**Ruled:** In the assassination chapter, Ahdia's part is just as important as Geneva getting killed. The killing itself is shown, not skipped. (Beats for move 6 revised and move 7 proposed in BEATS_FEAR_RESPONSE.md; how the rewind fails is unruled.)
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-GENEVA
