@@ -184,9 +184,20 @@ Joe, 2026-12-30: "Ahdia's part is just as important as Geneva getting killed." R
 7. Geneva hears it too and looks for the voice. She does not find it. She finds Harriet in the wings instead, and smiles, about to say something only for her.
 8. One sound. The same sound. The same drop. The pages.
 9. Ahdia has stopped halfway down the aisle. The hall breaks around her and she goes down among the legs.
-10. THE STAGE. Bourn on her knees with both hands on her friend, the crossed-out page on the floor beside them. Ben caught between the stage and whoever he was going after. Every door he counted is still shut. Nobody is running out. There is nobody to chase.
-11. Ryu is not going to the stage. He is fighting the crowd the other way, toward the aisle.
-12. High in the lighting rig, a gap nobody was guarding. Empty. The dust in the beam is still settling, as if something has just left.
+
+### Move 6 and 7, the rest: the hall afterward and the shooter's side — beats PROPOSED by Claude 2026-12-30, NOT ratified
+
+Joe: "finish all of them to complete the move." This covers the aftermath in the hall and the shooter's side, with no face. Ruled before: the reader does not know who did it; clean entry and exit; a hint that FAERIS drones were used, which is why CADENS cannot investigate it itself; the squad never closes in on the shooter; Bourn does not know who she can trust inside CADENS. The old draft has Ben call "SNIPER!" with a direction and find the perch empty. Jericho is not on the page. The rest is Claude's proposal.
+
+1. THE STAMPEDE. People in good clothes who were chanting a man's name a minute ago are climbing over each other. Chairs go over. A shoe is left behind in the aisle. This is ordinary fear, with nothing helping it along yet.
+2. Ben goes against the crowd and gets to the stage. He puts himself between her and the room, because that is the training, and there is nothing left to shield. His hands know what to do and there is nothing to do.
+3. He calls it: sniper, and a direction. High. The lighting rig. The security lead is already sealing the doors. Every door Ben counted is shut, and nobody went out through any of them.
+4. THE RIG. Men go up. It is the gap Ben flagged an hour ago. The guard who was put on it is standing at the wrong door, unhurt, and saw nothing. On the catwalk there is no weapon, no casing, no person, and no way down that was not being watched. Dust in the beam, still settling.
+5. THE SHOOTER'S SIDE, with no face. The hall from that gap, a moment earlier: the whole room laid out below, the podium dead centre, a woman turning to smile at someone in the wings. One held breath. The sound. And then the view is simply not there any more. Nobody climbs down. Nobody walks away. A low hum that was under everything stops.
+6. THE STAGE. Bourn on her knees with both hands on her friend until the medics take her hands away. The crossed-out page is on the floor. She picks it up and puts it inside her jacket.
+7. Then she is the Director. She looks up at the rig for a long moment. Then she looks at her own people in the hall, one face at a time, and does not give any of them the next order. She gives it to Ben.
+8. THE AISLE. Ryu reaches Ahdia among the overturned chairs. He reads her number and his fingers never start drumming. She cannot take them anywhere. He gets her up and out through a service corridor the slow way, a man with a badge helping a guest who fainted. Nobody stops them.
+9. A phone face up on the floor among the chairs, still recording the ceiling. The counter on it is climbing.
 
 After this: the ten shots of the tearing (below).
 

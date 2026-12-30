@@ -441,3 +441,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** In the assassination chapter, Ahdia's part is just as important as Geneva getting killed. The killing itself is shown, not skipped. (Beats for move 6 revised and move 7 proposed in BEATS_FEAR_RESPONSE.md; how the rewind fails is unruled.)
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-GENEVA
+
+## 2026-12-30: The assassination chapter: all four parts (B-0329)
+
+**Joe, verbatim:** "just make the kill more explicit / finish all of them to complete the move"
+
+**Ruled:** The assassination is completed with all four parts: the moment itself shown, the aftermath in the hall, something of the shooter's side without a face, and Ahdia's part. Beats proposed in BEATS_FEAR_RESPONSE.md, not ratified.
+
+**Filed:** ARCS:CHR-GENEVA, ARCS:CHR-AHDIA; amends B-0328
