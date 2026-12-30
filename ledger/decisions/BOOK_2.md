@@ -1614,3 +1614,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Locked by Joe: Ruth is infected by Eidolon at move 20 and panics; she disbands the squad (22); move 24 is her lowest point; in her panic she steals CR-7 for herself; with the auto injector in her grip she has her Firas flashback (maybe at the parkour academy, the dagger); she injects Leah instead of herself, off page, as Firas injected Ahdia; she comes out of it after a few moves, closer to the climax; at the climax she tells the team what she has realized (together they are unbeatable) just before the fear-driven civilians swarm, tells them to unmask, and they trust her; Leah makes a surprise last-minute appearance for the unmasking. Which exact moves carry the theft, the flashback and the injection is not placed by Joe (24 and 25 are Claude's reading).
 
 **Filed:** ARCS:CHR-RUTH; amends B-0501
+
+## 2026-12-30: Moves 22 and 24 swap: lowest point at 22, disbanding at 24 (B-0505)
+
+**Joe, verbatim:** "22 and 24 need to swap"
+
+**Ruled:** Ruth's lowest point moves to move 22 and her disbanding of the squad moves to move 24. (Was: disbands at 22, B-0205 and B-0472; lowest point at 24, B-0500.)
+
+**Filed:** ARCS:CHR-RUTH; amends B-0504
