@@ -393,3 +393,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The convention does not have to be on the same night as the chapter 1 march. (Claude's assumption, to confirm: the treatment with Ryu moves to the convention day too, since the lift ties them together.)
 
 **Filed:** ARCS:CHR-GENEVA, CHAPTERS:CH-2-04
+
+## 2026-12-30: CR-7 for Ahdia is not smuggled (B-0323)
+
+**Joe, verbatim:** "Okay, so Ryu smuggling meds out is maybe overdoing it. Overseer would want Ahdia taken care of, because she tried recruiting her and is trying to attract her with honey. It's like a badly kept secret and it could be something that sets up SecDef calling her out for it, saying a single injection costs taxpayers hundreds of thousands of dollars"
+
+**Ruled:** Ryu smuggling the treatment out of CADENS is dropped (maybe overdoing it). Overseer would want Ahdia taken care of, because she tried recruiting her and is trying to attract her with honey. It is like a badly kept secret, and it could set up the SecDef calling Bourn out for it, saying a single injection costs taxpayers hundreds of thousands of dollars.
+
+**Filed:** CHAPTERS:CH-2-04, ARCS:CHR-RYU, ARCS:CHR-AHDIA, REL:CHR-AHDIA+CHR-BOURN, MECHANICS:MEC-CR7; replaces B-0237

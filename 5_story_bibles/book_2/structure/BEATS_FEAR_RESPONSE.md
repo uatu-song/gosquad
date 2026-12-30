@@ -90,7 +90,7 @@ Outlined like a Curb script (Joe, B-0295): what happens and who takes which side
 Rulings B-0236 to B-0241. What is fixed:
 
 - Present day; follows the debate (Ahdia has slipped into her room).
-- The scene is Ahdia's CR-7 treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her.
+- The scene is Ahdia's CR-7 treatment with Ryu at the penthouse. CHANGED by Joe 2026-12-30: Ryu is not smuggling it ("maybe overdoing it"). Overseer wants Ahdia taken care of: she tried recruiting her and is trying to attract her with honey. It is a badly kept secret. It could set up the SecDef calling Bourn out for it: a single injection costs taxpayers hundreds of thousands of dollars.
 - Ryu is on the spectrum. The narrative never states it.
 - Ryu has a crush on Ahdia. She ignores her own mutual interest because of her anxieties about her new life.
 - "ingenue of an illusionist troupe" is used as a line of dialogue. Speaker to be settled in prose.
@@ -112,11 +112,11 @@ Same outline style as the debate. Joe's: the scene, Ryu's traits, the crush, the
 
 1. AHDIA'S ROOM. The door shuts on the noise and the jokes go off her face like a light. She sits on the floor with her back against the bed. The gas-station drink goes down beside her, full. She holds one hand in the other to keep it still.
 2. ANOTHER DAY (Joe: the convention does not have to be the same night as the march; Claude's assumption: the treatment moves with it, since the lift ties the two together). The penthouse is empty. A knock at the front door, three, evenly spaced. Ryu, with a lunch bag.
-3. He does not come in until she says so. In the bag, under an ice pack, a row of autoinjectors. He lays them on the counter and squares them to the edge. He is here a little early for someone who is only doing a favor.
+3. He does not come in until she says so. In the bag, under an ice pack, a row of autoinjectors. He lays them on the counter and squares them to the edge. He is here a little early for someone who is only doing his job.
 4. He reads her numbers off a tablet, fingers drumming on the counter. The drumming stops. He tells her what today cost, as a number, flat. He does not soften it and does not know he should.
 5. She makes a joke of it. He answers the joke as if it were a question. This is where the "ingenue of an illusionist troupe" line goes. She is funny at him and he is accurate at her, and it is the easiest either of them has been all day.
 6. The injection. Ruth asked and got "fine." He does not ask; he has the number. He has brought the drink she likes, the right flavor, and does not mention it. She sees it. She reaches to straighten his badge, which is always crooked, and takes her hand back before it gets there.
-7. The CR-7 takes a few hours to do its job. He stays for it. Afternoon goes to evening in the windows. He packs up one injector short and counts the empties twice. He has to be back before inventory, because he is the one who does inventory. Nobody says "stolen."
+7. The CR-7 takes a few hours to do its job. He stays for it. Afternoon goes to evening in the windows. He packs up and logs the dose. It is not stolen: Overseer wants her looked after, and everyone at CADENS half knows it. He lets slip what one of these costs.
 8. He makes it official. He calls in for extraction: Howitzer, or Greyhound. They cannot get to him anytime soon, and they give a reason. He can go out with Overseer instead; Director Bourn is at the convention center tonight. (This is where a new reader learns Overseer and Bourn are one person.)
 9. The lift. He has his answer and asks her anyway, and it is the two of them flirting (Joe's dialogue, as typed): "Um Ahdia, can you give me a lift back to HQ?" / "No." / "Why not? That Faeris drone is CADENS property technically." / "So are you, Ryu." / "Okay, so what, too far? What about the convention center. Overseer can take me home." Under her "No": she took CADENS gear at the end of Book 1 and thinks they will nab her if she sets foot in HQ. Bourn knows about it and let it happen. Ahdia does not know that.
 10. CONVENTION CENTER, a service corridor. They are simply there. Ryu thanks her and goes to find Overseer, checking door numbers. She should go home. She does not go yet.
