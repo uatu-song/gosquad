@@ -1846,3 +1846,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** At the unmasking the squad not only take their masks off, they also take off their tactical gear, so they are just wearing the shirts they had on underneath: any t-shirt they might be wearing. This replaces Ahdia bringing a change of clothes and the pajamas joke ('the close thing' in his voice message is read as 'the clothes thing'): funny, but this just makes sense.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-AHDIA; replaces B-0531
+
+## 2026-12-30: Chosen: Ahdia-Prime does the unseen work at the climax; gear off to t-shirts (B-0535)
+
+**Joe, verbatim:** "I think this is the way to go. The others feel a tad gimmicky"
+
+**Ruled:** Joe chooses this as the way to go (read as covering both things said just before it in the project chat): (1) the work done at the climax that the squad credit to Ahdia is Ahdia-Prime's; nobody sees her; our Ahdia never got out of bed to help. (2) At the unmasking they take off masks and tactical gear and stand in the t-shirts underneath. The others (our Ahdia turning up herself, as in the Dec 29 direction; the change of clothes and pajamas) feel a tad gimmicky and are set aside. SETUP: unseen help the squad take for Ahdia. PAYOFF: Ahdia-Prime revealed at the end of the next book.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-DIANA; amends B-0532
