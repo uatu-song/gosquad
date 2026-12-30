@@ -1668,3 +1668,11 @@ Claude's reading: at the second march, after the unmasking and Eidolon's pivot, 
 **Joe, verbatim:** "Makes her death that much more tragic in the next book. Ok"
 
 **Coded:** BOOKS B-0219. How she stops them is not decided.
+
+## 2026-12-29 (evening): What Firas left them is his line; the Eidolon offensive is the climax (31-36)
+
+Joe had asked, about the climax: "Use the eidolon offensive we  devised? For the climax?" Claude mapped it onto the new pieces: 31 Jericho's plan (the unmasking) goes forward; 32 it seems to work; 33 the crowd wakes and Eidolon pivots, Leta steps in; 34 Leta turns them back and the line to source Kain opens; 35 Ruth goes at Kain, who hides behind the crowd; 36 the small step. Firas's line (B-0191) is the thing he left them: it holds at 27, where the enemy's finishing stroke must be a fear play made without the crowd, and the squad acts on it from 29 and at 33-36. Claude then said these two were not yet in the outline because Joe had not said yes.
+
+**Joe, verbatim:** "Yes"
+
+**Coded:** BOOKS B-0220 (Firas's line), B-0221 (climax).
