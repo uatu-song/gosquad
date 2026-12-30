@@ -123,3 +123,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** After Geneva is assassinated, Kain gets into the presidential race by simply announcing it.
 
 **Filed:** ARCS:CHR-KAIN
+
+## 2026-12-30: Kain's candidacy: independent (B-0289)
+
+**Joe, verbatim:** "run as an independent. there's no way he's in the same party as geneva"
+
+**Ruled:** Kain runs for president as an independent. He is not in the same party as Geneva.
+
+**Filed:** ARCS:CHR-KAIN, REL:CHR-KAIN+CHR-GENEVA; amends B-0288
