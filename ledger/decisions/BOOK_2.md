@@ -1726,3 +1726,19 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** SETUP: back at CADENS, Tess glimpses Jericho doing something that he did not expect her to see, but which means nothing to her. What he is doing is not given. PAYOFF: not named yet.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-JERICHO, CHAPTERS:CH-2-20; amends B-0518
+
+## 2026-12-30: Tess is teleported home to Leta, who asks if she is ready for the march (B-0520)
+
+**Joe, verbatim:** "so Tess gets teleported home, to Leta? Leta says hey hon, ready to go to the march? or something like that?"
+
+**Ruled:** Holding (asked as a question by Joe): after CADENS the drone teleports Tess home, to Leta. Leta says something like 'hey hon, ready to go to the march?'. This is the Leta-to-Tess mention of the march (SETUP, B-0496), and it leads straight into the march as the next thing. Whether move 21 is therefore the march was asked of Joe.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA, REL:CHR-TESS+CHR-LETA; amends B-0496
+
+## 2026-12-30: From move 21 on there is just one march (B-0521)
+
+**Joe, verbatim:** "It should just be one march. can the rest of the way be part of one day?"
+
+**Ruled:** It should just be one march from here: the march Leta asks Tess about (B-0520) and the climax march are the same march (to TRIOMF headquarters, B-0509). Resolves 'one too many march scenes' (B-0497). Joe also asks whether the rest of the way can be part of one day; asked, not ruled.
+
+**Filed:** book-level; amends B-0497
