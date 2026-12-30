@@ -1478,3 +1478,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The Firas flashback that frees Ruth from Eidolon should be very tender and sweet. Her fear in it is not heights or fights, but how much she loves him.
 
 **Filed:** ARCS:CHR-RUTH, REL:CHR-RUTH+CHR-FIRAS; amends B-0484
+
+## 2026-12-30: Ruth's fear and Firas's answer to it (B-0486)
+
+**Joe, verbatim:** "Her fear is losing people she loves. That's what gets heightened. Firas words to her, to love him means to trust him, not just that he won't hurt her, but that he's the strongest person she'll ever know. That same reassurance eventually gets applied to her teammates."
+
+**Ruled:** Ruth's fear is losing people she loves; that is what Eidolon heightens. Firas's words to her in the flashback: to love him means to trust him, not just that he won't hurt her, but that he's the strongest person she'll ever know. That same reassurance eventually gets applied to her teammates.
+
+**Filed:** ARCS:CHR-RUTH, REL:CHR-RUTH+CHR-FIRAS, ARCS:CHR-EIDOLON; amends B-0485
