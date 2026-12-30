@@ -195,3 +195,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Earlier, individual drones are said to tail each character. The cooler explanation, preferred by Joe: the FAERIS drones are actually just the one drone, using quantum mechanics displacement to be everywhere it needs to be simultaneously. It is a sentient AI that no one considers sentient.
 
 **Filed:** MECHANICS:MEC-FAERIS-TELEPORT, ARCS:CHR-MOTHER-FAERIS
+
+## 2026-12-30: FAERIS: everywhere at once only within a range (B-0466)
+
+**Joe, verbatim:** "It can be within a range, how's that?"
+
+**Ruled:** The one FAERIS drone can be in many places simultaneously only within a range. (Given to square the one-drone idea with move 19, where sending it after Kain has to leave Ruth without it.)
+
+**Filed:** MECHANICS:MEC-FAERIS-TELEPORT; amends B-0465
