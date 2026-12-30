@@ -1027,3 +1027,230 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Joe finds the Leah arrest and rescue (moves 17 and 18) superfluous and therefore bloat. They probably need revisiting to be more impactful, to have any necessity to exist. Not cut; flagged to revisit. Context: asked what causal impact the scenes have on the rest of the story beyond character moments, most of the answer was hooks nothing yet depends on.
 
 **Filed:** book-level
+
+## 2026-12-30: Move 17 rework: a police roundup, and Leah is caught up in it (B-0419)
+
+**Joe, verbatim:** "Okay then sounds Like we need a drastic escalation in police tactics. They do a roundup and Leah gets caught up in it. Maybe wild cheese. In civilian clothes, she notices a demonstration being dealt with excessive force. She can't stand by and watch, and sticks her nose in where it doesn't belong. She gets rounded up."
+
+**Ruled:** Move 17 needs a drastic escalation in police tactics. They do a roundup and Leah gets caught up in it. In civilian clothes, she notices a demonstration being dealt with by excessive force. She can't stand by and watch, and sticks her nose in where it doesn't belong. She gets rounded up. This replaces the arrest in her coffee shop. ("Maybe wild cheese" in the message is not understood; asked.)
+
+**Filed:** ARCS:CHR-LEAH; amends B-0410
+
+## 2026-12-30: Move 17: the police use a sound cannon and tear gas (B-0420)
+
+**Joe, verbatim:** "use some of the more known extreme police tactics like Sonnet disruptors or whatever they're called that just blasts noise and tear gas."
+
+**Ruled:** The roundup uses some of the better known extreme police tactics: the sonic device that just blasts noise (a sound cannon; the real device is the long range acoustic device, LRAD) and tear gas.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0419
+
+## 2026-12-30: Move 17: what the roundup means for Leah (B-0421)
+
+**Joe, verbatim:** "This works because symbolically she moves from the moderate white to the person getting actively involved, but also getting stomped up with the rest of them."
+
+**Ruled:** The roundup works because symbolically Leah moves from the white moderate to the person getting actively involved, and also gets stomped with the rest of them.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0419
+
+## 2026-12-30: Move 18: Victor finds Leah (Joe's lines) (B-0422)
+
+**Joe, verbatim:** ""Victor?" Leah manages.
+"Sable," he says before kissing her long and deep. "Crimson Sable."
+She is equal parts relieved and breathless as she says, "Really? That's your line?""
+
+**Ruled:** When Victor reaches Leah in the rescue: "Victor?" Leah manages. "Sable," he says before kissing her long and deep. "Crimson Sable." She is equal parts relieved and breathless as she says, "Really? That's your line?" (Joe's own wording; placed by Claude at the moment he finds her.)
+
+**Filed:** REL:CHR-LEAH+CHR-VICTOR, ARCS:CHR-VICTOR
+
+## 2026-12-30: Move 18: smoke bombs and infrared; no one sees them (B-0423)
+
+**Joe, verbatim:** "They use smoke bombs and infrared, their trademark move. No one sees them."
+
+**Ruled:** In the rescue the squad use smoke bombs and infrared, their trademark move. No one sees them.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-LEAH; amends B-0413
+
+## 2026-12-30: Move 18: Leah's line is That codename sucks. (B-0424)
+
+**Joe, verbatim:** "Change her line to "That codename sucks." She's saying something her feelings don't match, that's the joke in that moment."
+
+**Ruled:** Leah's reply changes from "Really? That's your line?" to "That codename sucks." She is saying something her feelings don't match; that is the joke in that moment.
+
+**Filed:** REL:CHR-LEAH+CHR-VICTOR; amends B-0422
+
+## 2026-12-30: Move 18: he smiles; she sees it once her visor is on (B-0425)
+
+**Joe, verbatim:** "He smiles and she only sees it after he slides her visor onto her head"
+
+**Ruled:** After her line Victor smiles, and Leah only sees it after he slides her visor onto her head. (So he brought her visor into the smoke.)
+
+**Filed:** REL:CHR-LEAH+CHR-VICTOR; amends B-0424
+
+## 2026-12-30: Move 18: Victor's comeback, Battle-Leah and Victory Man (B-0426)
+
+**Joe, verbatim:** ""The codename sucks."
+Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I should change it to Victory Man or something.""
+
+**Ruled:** After her codename line, visor on her head, Victor says with a grin: "Oh, okay Battle-Leah. Maybe I should change it to Victory Man or something." (Joe quotes her line here as "The codename sucks."; B-0424 has "That codename sucks."; not settled which.)
+
+**Filed:** REL:CHR-LEAH+CHR-VICTOR; amends B-0425
+
+## 2026-12-30: Move 18: her line is That codename sucks. (confirmed) (B-0427)
+
+**Joe, verbatim:** ""That". Leah calls Ahdia because her name is "A" in her contacts and her hands are tied. She has to rely on her fellow detainees to help her get the phone out of her shoe."
+
+**Ruled:** Leah's line is "That codename sucks.", not "The".
+
+**Filed:** REL:CHR-LEAH+CHR-VICTOR; amends B-0426
+
+## 2026-12-30: Move 17: why Leah calls Ahdia; the phone in her shoe (B-0428)
+
+**Joe, verbatim:** ""That". Leah calls Ahdia because her name is "A" in her contacts and her hands are tied. She has to rely on her fellow detainees to help her get the phone out of her shoe."
+
+**Ruled:** Leah calls Ahdia because Ahdia's name is "A" in her contacts and her hands are tied. The phone is in her own shoe and she has to rely on her fellow detainees to help her get it out. Replaces the money reason for not calling Victor.
+
+**Filed:** ARCS:CHR-LEAH, REL:CHR-LEAH+CHR-AHDIA; amends B-0414
+
+## 2026-12-30: Move 17: Leah's knee is jacked up; no contortionist move (B-0429)
+
+**Joe, verbatim:** "Her knee is jacked up now, no contortionist moves now"
+
+**Ruled:** Leah's knee is injured in the roundup, so she does not step her legs over her tied wrists. The legs-over-the-wrists move is cut; the detainees get the phone from her shoe instead.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0414
+
+## 2026-12-30: Move 17: how Ryu knows and tips; revealed later (B-0430)
+
+**Joe, verbatim:** "No, Ryu is a member of CADENS. They literally said they can get surveillance anywhere. Just assume he uses his resources. It's enough that he knows the phone call came, and the anonymous call came from him (which we can reveal later)."
+
+**Ruled:** Ryu does not need to hear the voicemail. He is a member of CADENS, which can get surveillance anywhere; assume he uses his resources. It is enough that he knows the phone call came. The anonymous call came from him, which can be revealed later.
+
+**Filed:** ARCS:CHR-RYU; amends B-0415
+
+## 2026-12-30: Move 17: one ring, phone confiscated, dire situation (B-0431)
+
+**Joe, verbatim:** "Nobody calls Ben. After the first ring, cops confiscate the phone. Create a dire situation"
+
+**Ruled:** Nobody calls Ben. After the first ring to Ahdia the cops confiscate the phone, so there is no voicemail and no second call. The detention is to be made a dire situation.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0428
+
+## 2026-12-30: Move 17: Leah's answer to who she was calling (B-0432)
+
+**Joe, verbatim:** "3. "Your mom. I wanted to tell her what an outstanding job her Hitler youth son is doing, protecting and serving.""
+
+**Ruled:** Asked who she was calling, Leah answers: "Your mom. I wanted to tell her what an outstanding job her Hitler youth son is doing, protecting and serving." (Replaces Claude's "She gives him nothing.")
+
+**Filed:** ARCS:CHR-LEAH; amends B-0431
+
+## 2026-12-30: Move 17: her line invites more pain, knowingly (B-0433)
+
+**Joe, verbatim:** "It invites more pain, which she knew was going to happen."
+
+**Ruled:** Leah's Your mom line invites more pain, and she knew that was going to happen when she said it.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0432
+
+## 2026-12-30: Move 17: Leah is punched in the face (B-0434)
+
+**Joe, verbatim:** "punched in the face"
+
+**Ruled:** The pain her line invites: she is punched in the face (not the knee, which was Claude's pick).
+
+**Filed:** ARCS:CHR-LEAH; amends B-0433
+
+## 2026-12-30: Move 17: Leah's confiscated phone is not a concern (B-0435)
+
+**Joe, verbatim:** "It doesn't matter. It's locked. And like most people, she has tons of people on her phone. It's not a concern. Ahdia can come out of her room, looking exhausted. Plays, because she teleports. 3. Barefaced, he causes a scene for being taken off detail or something. 4. Ruth... what was she doing during this time? What does she have coming up next?"
+
+**Ruled:** The phone the cops take is locked, and like most people she has tons of people on it. It is not a concern.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0431
+
+## 2026-12-30: Move 18: Ahdia comes out of her room, exhausted (B-0436)
+
+**Joe, verbatim:** "It doesn't matter. It's locked. And like most people, she has tons of people on her phone. It's not a concern. Ahdia can come out of her room, looking exhausted. Plays, because she teleports. 3. Barefaced, he causes a scene for being taken off detail or something. 4. Ruth... what was she doing during this time? What does she have coming up next?"
+
+**Ruled:** When Leah is brought home, Ahdia can come out of her room looking exhausted. It plays because she teleports (she can be back in the room).
+
+**Filed:** ARCS:CHR-AHDIA
+
+## 2026-12-30: Move 18: Ben's diversion is barefaced, about his detail (B-0437)
+
+**Joe, verbatim:** "It doesn't matter. It's locked. And like most people, she has tons of people on her phone. It's not a concern. Ahdia can come out of her room, looking exhausted. Plays, because she teleports. 3. Barefaced, he causes a scene for being taken off detail or something. 4. Ruth... what was she doing during this time? What does she have coming up next?"
+
+**Ruled:** Ben's diversion: barefaced, he causes a scene for being taken off detail or something.
+
+**Filed:** ARCS:CHR-BEN; amends B-0413
+
+## 2026-12-30: Move 18: Ruth is medical support; Tess and Victor teleport Leah out (B-0438)
+
+**Joe, verbatim:** "So yeah, Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport her out."
+
+**Ruled:** Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-TESS, ARCS:CHR-VICTOR; amends B-0413
+
+## 2026-12-30: Move 17: detainees held at the arena parking structure (B-0439)
+
+**Joe, verbatim:** "The cops take all the detainees to a city sports arena parking structure because there are busloads of people, too many to detain at the station."
+
+**Ruled:** The cops take all the detainees to a city sports arena parking structure, because there are busloads of people, too many to detain at the station. (Replaces Claude's bus depot.)
+
+**Filed:** ARCS:CHR-LEAH; amends B-0413
+
+## 2026-12-30: Move 18: the parking structure holds a rescue, a fight, and the protesters' run (B-0440)
+
+**Joe, verbatim:** "This gives space for both a rescue, a fight with the cops, and an opening for the protesters to make a run for it."
+
+**Ruled:** The arena parking structure gives space for three things in move 18: a rescue, a fight with the cops, and an opening for the protesters to make a run for it.
+
+**Filed:** book-level; amends B-0439
+
+## 2026-12-30: Move 18: the fight is Victor and Tess; Victor knocks out the cop who punched Leah (B-0441)
+
+**Joe, verbatim:** "Victor and Tess. There are only a handful of cops watching the detainees who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening before knocking him out."
+
+**Ruled:** The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.)
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-TESS, REL:CHR-LEAH+CHR-VICTOR; amends B-0440
+
+## 2026-12-30: Move 17: the arrest exchange is cut (B-0442)
+
+**Joe, verbatim:** ""You're under arrest." "For what?" "We'll figure that out." Is this line still in? It shouldn't be, makes no sense anymore"
+
+**Ruled:** The exchange "You're under arrest." "For what?" "We'll figure that out." is out of move 17. It makes no sense now that Leah is swept up in a mass roundup.
+
+**Filed:** ARCS:CHR-LEAH; replaces B-0407
+
+## 2026-12-30: Move 17: Webb is not at the roundup; his line is cut (B-0443)
+
+**Joe, verbatim:** "It goes. No need for Webb there. Anyway, have victor say "And they say chivalry was dead.""
+
+**Ruled:** The line "Hey, Webb, get a load of this broad mouthing off." is cut and Webb is not needed at the roundup.
+
+**Filed:** ARCS:CHR-LEAH; replaces B-0410
+
+## 2026-12-30: Move 18: Victor's line to the cop who punched Leah (B-0444)
+
+**Joe, verbatim:** "It goes. No need for Webb there. Anyway, have victor say "And they say chivalry was dead.""
+
+**Ruled:** Before knocking out the cop who punched Leah, Victor says: "And they say chivalry was dead."
+
+**Filed:** ARCS:CHR-VICTOR, REL:CHR-LEAH+CHR-VICTOR; amends B-0441
+
+## 2026-12-30: Move 18: no 'this is what I meant' (B-0445)
+
+**Joe, verbatim:** "no this is what I meant. too on the nose"
+
+**Ruled:** The "this is what I meant" exchange between Leah and Victor is cut. Too on the nose.
+
+**Filed:** REL:CHR-LEAH+CHR-VICTOR
+
+## 2026-12-30: Moves 17 and 18 ratified (reworked version) (B-0446)
+
+**Joe, verbatim:** "ratify"
+
+**Ruled:** Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.
+
+**Filed:** CHAPTERS:CH-2-17, CHAPTERS:CH-2-18; amends B-0418
