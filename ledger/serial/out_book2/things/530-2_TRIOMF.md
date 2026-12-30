@@ -8,13 +8,14 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 530-2.2.b00.610.001 | move 19 14 | Used |  |  |
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 530-2.2.r00.900.001 | B-0450 | Ruled | The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security. | Ben Bukowski, Harding Kain, Kain's foundation, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires |
 | 530-2.2.r00.900.002 | B-0451, series | Ruled | TRIOMF is the name of the diamond mining company as well as the private security firm. | TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires |
 | 530-2.2.r00.900.003 | B-0509 | Ruled | The march is organized to march on TRIOMF headquarters, to oppose Kain's presidency, which 'represents everything wrong with the country' or something. Which march this is (the one at moves 20-21, or the climax march at 31-34) was asked of Joe and is not yet answered. | Leta Owolowo, Harding Kain, TRIOMF and what Kain runs through it, everything, The march |
-| 530-2.2.r00.900.004 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, Ahdia Bacchus, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun |
-| 530-2.2.r00.900.005 | OG-0010, series | Ruled | Funds the mini-sun behind the Book 4 rift. | The mini sun |
-| 530-2.2.r00.900.006 | LC-0018, series | Ruled | The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun. | The mini sun, Bellatrix, TRIOMF and what Kain runs through it, everything |
+| 530-2.2.r19.900.004 | B-0516 | Ruled | Confirmed by Joe: the TRIOMF Security garage is where Tess learns about the Kain clones (move 19, shots 5 to 8). The teleport change (B-0515) leaves that as it is. | Tess Whitford, Harding Kain, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires |
+| 530-2.2.r00.900.005 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, Ahdia Bacchus, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun |
+| 530-2.2.r00.900.006 | OG-0010, series | Ruled | Funds the mini-sun behind the Book 4 rift. | The mini sun |
+| 530-2.2.r00.900.007 | LC-0018, series | Ruled | The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun. | The mini sun, Bellatrix, TRIOMF and what Kain runs through it, everything |

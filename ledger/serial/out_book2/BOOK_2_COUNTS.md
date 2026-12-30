@@ -3,7 +3,7 @@
 - Ratified shots coded: 220: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 634 in force (436 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 635 in force (437 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -59,11 +59,11 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-12 | Ahdia Bacchus | 2.2 | 41 | 132 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 34 | 31 | 4 |  | 2 |  | 6 | 2 | 5 | 3 |  |  |  | 16 | 12 | 19 | 4 | 7 | 9 |  | 6 |  |
-| 100-19 | Tess Whitford | 1.11 | 62 | 75 | 7 |  | 3 |  | 7 | 2 | 7 | 13 |  | 8 | 1 | 17 | 33 | 37 | 11 | 7 | 21 | 1 | 6 |  |
+| 100-19 | Tess Whitford | 1.11 | 62 | 76 | 7 |  | 3 |  | 7 | 2 | 7 | 13 |  | 8 | 1 | 17 | 33 | 37 | 11 | 7 | 21 | 1 | 6 |  |
 | 100-20 | Victor Hernandez | 1.6 | 20 | 44 | 5 |  | 3 | 1 | 1 |  | 2 | 1 |  |  | 2 | 7 | 11 | 13 | 3 | 3 | 4 |  | 3 |  |
 | 100-21 | Leah Turner | debate 3 | 39 | 76 | 4 | 1 | 2 |  | 6 | 8 | 2 | 2 | 2 | 4 |  | 13 | 19 | 21 | 10 | 4 | 11 |  | 5 |  |
 | 100-22 | Dr. Jericho | move 19 6 | 6 | 41 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 2 | 5 | 1 | 1 |  |  |  |  |
-| 100-23 | Harding Kain | debate 9 | 23 | 43 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 8 | 2 | 8 |  | 1 |  |
+| 100-23 | Harding Kain | debate 9 | 23 | 44 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 8 | 2 | 8 |  | 1 |  |
 | 100-32 | Chief John Whitford | debate 9 | 28 | 9 | 3 |  |  |  |  |  | 2 |  |  |  |  | 7 | 20 | 8 | 14 | 1 | 3 |  |  |  |
 | 100-55 | Director Harriet Bourn | treatment 7 | 21 | 30 | 11 |  | 1 |  |  |  | 1 |  |  |  |  | 5 | 12 | 9 | 7 | 3 | 2 |  | 1 |  |
 | 100-66 | Dr. Ryu Matsuda | treatment 2 | 18 | 40 | 5 |  |  | 1 | 2 | 2 | 1 | 1 |  |  |  | 9 | 9 | 14 | 4 | 4 | 3 |  | 3 |  |
@@ -106,7 +106,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | In this class |
 |---|---|---|---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 1.9 | 61 | 72 | 6 |  | 61 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | debate 9 | 19 | 16 | 2 |  | 19 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | debate 9 | 19 | 17 | 2 |  | 19 |
 | 180-5 | Regular police officers | 1.9 | 32 | 15 | 3 |  | 32 |
 | 180-12 | Cosmic beings | tearing 4 | 5 | 43 |  |  | 5 |
 | 180-13 | Kain's copies | debate 9 | 3 | 9 | 1 |  | 3 |
@@ -445,10 +445,10 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Acts | Used | Knows |
 |---|---|---|---|---|---|---|---|---|---|
-| 530-2 | TRIOMF | move 19 14 | 1 | 6 |  |  |  | 1 |  |
+| 530-2 | TRIOMF | move 19 14 | 1 | 7 |  |  |  | 1 |  |
 | 530-3 | Kain's foundation | move 14 3 | 4 | 1 |  |  |  | 4 |  |
 | 530-P1 | The Conclave |  |  | 20 |  |  |  |  |  |
-| 530-P2 | TRIOMF Security, the private security outfit Kain's foundation hires | move 14 1 | 10 | 2 |  |  | 1 | 9 | 1 |
+| 530-P2 | TRIOMF Security, the private security outfit Kain's foundation hires | move 14 1 | 10 | 3 |  |  | 1 | 9 | 1 |
 
 ## 610 Abilities: powers
 

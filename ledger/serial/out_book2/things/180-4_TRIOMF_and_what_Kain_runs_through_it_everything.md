@@ -26,7 +26,7 @@ Beats and rulings, not finished pages.
 | 180-4.2.b00.120.018 | move 19 7 | In this class |  | Kain's copies |
 | 180-4.2.b00.120.019 | move 19 14 | In this class |  | TRIOMF Security, the private security outfit Kain's foundation hires, TRIOMF, Kain's copies |
 
-## Rulings (16)
+## Rulings (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -37,15 +37,16 @@ Beats and rulings, not finished pages.
 | 180-4.2.r00.900.005 | B-0450 | Ruled | The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security. | Ben Bukowski, Harding Kain, TRIOMF, Kain's foundation, TRIOMF Security, the private security outfit Kain's foundation hires |
 | 180-4.2.r00.900.006 | B-0451, series | Ruled | TRIOMF is the name of the diamond mining company as well as the private security firm. | TRIOMF, TRIOMF Security, the private security outfit Kain's foundation hires |
 | 180-4.2.r00.900.007 | B-0509 | Ruled | The march is organized to march on TRIOMF headquarters, to oppose Kain's presidency, which 'represents everything wrong with the country' or something. Which march this is (the one at moves 20-21, or the climax march at 31-34) was asked of Joe and is not yet answered. | Leta Owolowo, Harding Kain, TRIOMF, The march |
-| 180-4.2.r00.900.008 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain's copies |
-| 180-4.2.r00.900.009 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain's copies |
-| 180-4.2.r00.900.010 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain's copies |
-| 180-4.2.r00.900.011 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, Ahdia Bacchus, TRIOMF, Bellatrix, The mini sun |
-| 180-4.2.r00.900.012 | OG-0010, series | Ruled | Funds the mini-sun behind the Book 4 rift. | TRIOMF |
-| 180-4.2.r00.900.013 | LC-0018, series | Ruled | The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun. | The mini sun, TRIOMF, Bellatrix |
-| 180-4.2.r00.900.014 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain's copies |
-| 180-4.2.r00.900.015 | K-0496 | Ruled | TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15. | Kain's copies |
-| 180-4.2.r00.900.016 | K-0497 | Ruled | PUBLIC: does-not-know. Punch #15. | Kain's copies |
+| 180-4.2.r19.900.008 | B-0516 | Ruled | Confirmed by Joe: the TRIOMF Security garage is where Tess learns about the Kain clones (move 19, shots 5 to 8). The teleport change (B-0515) leaves that as it is. | Tess Whitford, Harding Kain, TRIOMF, TRIOMF Security, the private security outfit Kain's foundation hires |
+| 180-4.2.r00.900.009 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain's copies |
+| 180-4.2.r00.900.010 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain's copies |
+| 180-4.2.r00.900.011 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain's copies |
+| 180-4.2.r00.900.012 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, Ahdia Bacchus, TRIOMF, Bellatrix, The mini sun |
+| 180-4.2.r00.900.013 | OG-0010, series | Ruled | Funds the mini-sun behind the Book 4 rift. | TRIOMF |
+| 180-4.2.r00.900.014 | LC-0018, series | Ruled | The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun. | The mini sun, TRIOMF, Bellatrix |
+| 180-4.2.r00.900.015 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain's copies |
+| 180-4.2.r00.900.016 | K-0496 | Ruled | TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15. | Kain's copies |
+| 180-4.2.r00.900.017 | K-0497 | Ruled | PUBLIC: does-not-know. Punch #15. | Kain's copies |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (2)
 

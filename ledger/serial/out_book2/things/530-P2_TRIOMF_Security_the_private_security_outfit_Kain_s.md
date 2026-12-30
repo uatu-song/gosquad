@@ -18,9 +18,10 @@ Beats and rulings, not finished pages.
 | 530-P2.2.b00.600.001 | move 19 14 | Acts | rolls out to the marchers' blocks |  |
 | 530-P2.2.b00.620.001 | move 19 14 | Knows | not who else lives there |  |
 
-## Rulings (2)
+## Rulings (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 530-P2.2.r00.900.001 | B-0450 | Ruled | The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security. | Ben Bukowski, Harding Kain, TRIOMF, Kain's foundation, TRIOMF and what Kain runs through it, everything |
 | 530-P2.2.r00.900.002 | B-0451, series | Ruled | TRIOMF is the name of the diamond mining company as well as the private security firm. | TRIOMF, TRIOMF and what Kain runs through it, everything |
+| 530-P2.2.r19.900.003 | B-0516 | Ruled | Confirmed by Joe: the TRIOMF Security garage is where Tess learns about the Kain clones (move 19, shots 5 to 8). The teleport change (B-0515) leaves that as it is. | Tess Whitford, Harding Kain, TRIOMF, TRIOMF and what Kain runs through it, everything |

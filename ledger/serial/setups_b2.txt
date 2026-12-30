@@ -274,6 +274,7 @@ R M12:6 The wet slipper is drying on the radiator
 N No payoff placed. It points at where Ahdia was that night, which Joe holds for Book 3.
 = kainclones
 J B-0460 "Tess learns about the Kain clones, that's pretty valuable"
+J B-0516 "The garage is where she learns about the clones"
 J? LOG "Maybe the Go Squad discover the clone factory that's the epilogue of book 1"
 S 1:30:387 Himself at forty, at fifty
 S 1:30:451 every one of them asleep and waiting to be worn
