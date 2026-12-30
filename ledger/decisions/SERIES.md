@@ -219,3 +219,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Jericho has no fears, which makes him immune to Eidolon (who can only amplify fear that is already there). Said as background to how Jericho can be near Eidolon inside CADENS and influence it.
 
 **Filed:** ARCS:CHR-JERICHO, ARCS:CHR-EIDOLON
+
+## 2026-12-30: FAERIS can detect Eidolon; that is why Ruth was protected (B-0478)
+
+**Joe, verbatim:** "FAERIS can detect Eidolon and would have if it was still with Ruth, the reason she was protected from previous infection; Eidolon didn't want to be detected to they steered clear of FAERIS field of view."
+
+**Ruled:** FAERIS can detect Eidolon, and would have if it had still been with Ruth. That is the reason she was protected from infection before: Eidolon did not want to be detected, so they steered clear of FAERIS's field of view. With the drone gone at move 19, Ruth is exposed.
+
+**Filed:** MECHANICS:MEC-FAERIS-TELEPORT, ARCS:CHR-EIDOLON, ARCS:CHR-RUTH
