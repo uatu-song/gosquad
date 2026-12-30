@@ -457,3 +457,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The long stretch without danger between the kettle and the assassination (five scenes of people talking in rooms) is by design, so that the assassination lands like a jolt. Not a flaw to fix. Said by Joe in the Book 1 beta thread about Book 2's opening beats.
 
 **Filed:** book-level
+
+## 2026-12-30: Beats for moves 8 to 11 laid out as proposals (B-0331)
+
+**Joe, verbatim:** "okay, go to 11 and we'll work from there"
+
+**Ruled:** On Joe's word, Claude laid out beats for moves 8 to 11 in BEATS_FEAR_RESPONSE.md, PROPOSED and not ratified, to be worked from: move 8 the morning after (Leah's counter, Ryu benches Ahdia, Ben held as a witness), move 9 Victor gets Ben out, Kain announces, Ruth takes the chair, move 10 Ruth goes inside CADENS for Bourn, move 11 Jericho's helpful answer turns suspicion on Tess. Nothing in them is canon until Joe marks it.
+
+**Filed:** book-level
