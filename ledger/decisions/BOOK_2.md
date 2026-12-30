@@ -401,3 +401,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Ryu smuggling the treatment out of CADENS is dropped (maybe overdoing it). Overseer would want Ahdia taken care of, because she tried recruiting her and is trying to attract her with honey. It is like a badly kept secret, and it could set up the SecDef calling Bourn out for it, saying a single injection costs taxpayers hundreds of thousands of dollars.
 
 **Filed:** CHAPTERS:CH-2-04, ARCS:CHR-RYU, ARCS:CHR-AHDIA, REL:CHR-AHDIA+CHR-BOURN, MECHANICS:MEC-CR7; replaces B-0237
+
+## 2026-12-30: The 'u up?' text (B-0324)
+
+**Joe, verbatim:** "I think having Ahdia, after she slips into her room, texting someone "u up?" and then cut to Ryu showing up with the CR-7 would be a nice touch"
+
+**Ruled:** After Ahdia slips into her room she texts someone 'u up?', and then the book cuts to Ryu showing up with the CR-7. A nice touch (Joe).
+
+**Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA, REL:CHR-AHDIA+CHR-RYU
