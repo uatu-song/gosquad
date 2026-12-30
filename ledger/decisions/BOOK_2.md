@@ -489,3 +489,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** FAERIS drones are the invisible cameras that allow Ahdia to do her job. They are not seen.
 
 **Filed:** MECHANICS:MEC-FAERIS
+
+## 2026-12-30: FAERIS drones: stealth (B-0335)
+
+**Joe, verbatim:** "They're only invisible when they're in stealth. Visible, otherwise."
+
+**Ruled:** FAERIS drones are invisible only when they are in stealth. Otherwise they are visible.
+
+**Filed:** book-level; amends B-0334
