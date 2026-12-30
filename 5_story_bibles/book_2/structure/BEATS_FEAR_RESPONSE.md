@@ -48,6 +48,34 @@ Joe: "Codify flashback". Tess's memory, years ago. Plants Firas's line as nonsen
 
 Theme tags (Claude's readings, not rulings): fear response NEW (3.2 freeze, 3.5 the line, 3.8 the jump); THM-AVOIDANCE-VS-ACTION (3.2, 3.7, 3.8); THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH (3.3 nobody calls to her, 3.6 Firas leaves her to it); THM-HOPE-AND-WHAT-SUSTAINS-IT (3.9, 3.10 the first post); THM-GRIEF-AND-HOW-TO-CARRY-IT (the whole chapter: Firas alive, placed right after the present-day win).
 
+## Chapter 4 (move 2, present day) — scene set by Joe 2026-12-29; shots NOT laid out yet
+
+Rulings B-0236 to B-0241. What is fixed:
+
+- Back to the present day after the flashback.
+- The scene is Ahdia's CR-7 treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her.
+- Ryu is on the spectrum. The narrative never states it.
+- Ryu has a crush on Ahdia. She ignores her own mutual interest because of her anxieties about her new life.
+- "ingenue of an illusionist troupe" is used as a line of dialogue. Speaker to be settled in prose.
+- What the move means (Joe): "She puts her life at risk and nobody takes care of it, except Ryu who has to do it in secret."
+- Eidolon does not "show up" here. Working reading (accepted as "the best we have to work with"): the whole being is already over Caledonia and harmless until Geneva is shot.
+- Kain is not a presidential candidate yet. His run begins only after Geneva is assassinated (B-0245).
+
+## The tearing (Eidolon's origin) — shots PROPOSED by Claude, NOT ratified; sits after Geneva is shot (after move 6), exact place not set
+
+Rulings B-0242 to B-0244: the scene exists; Bellatrix may appear on the page; the writing "can be very esoteric and poetic". Matches Book 1 ch29's way of showing her (far end and directly in front at once, never human, no words). Nobody is named and nothing is explained. The window, the dogs and the cage shape are Claude's picks.
+
+1. No ground and no sky. Far below is a city at night, and something rises off it like heat off a road. It is what the people in it are feeling.
+2. Something vast moves through that haze, slowly, the way an animal grazes. Every colour goes into it, and the air behind it is clear.
+3. Close on one window below. Someone is awake at 3 a.m. with their hands shaking. The thing passes overhead, and the hands go still.
+4. Attention turns on it, from the far end of everything and from right in front of it, both at once. Nothing has ever looked at it before.
+5. It does the only thing it knows how to do. It reaches to take in what she is giving off, and there is nothing there.
+6. She reaches in. She isn't angry and it isn't a fight. She sorts it, the way you'd pull threads out of cloth by colour. Each colour comes free and drifts.
+7. The first sound in the scene. In the city, every dog starts barking at once.
+8. She keeps one thread, the dark one. The others scatter out of reach, and it strains after them.
+9. She closes a shape with too many sides around it and holds out a scrap of fear. It refuses. She waits. It feeds.
+10. Back to the same window. The hands are shaking again, and this time they're checking the lock. Above the city the haze isn't clearing any more.
+
 ## Theme tags, chapters 1 and 2 — for the codex agent to ingest
 
 Asked for by Joe 2026-12-29: "State and tag existing themes in chapters 1 and 2". These are Claude's readings of the ratified shots, NOT rulings; Joe has not confirmed any tag. Codes are the existing ones in `ledger/THEMES.jsonl`. One theme is not in that ledger yet and is marked NEW; it comes from Joe's title and Firas's line (B-0191, B-0192).
