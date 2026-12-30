@@ -287,3 +287,11 @@ Ahdia answers, "I'm saying it out loud to see if it sounds less insane." A eyes 
 **Ruled:** The tearing becomes Book 2's prologue: brief, less than a page, poetic more than descriptive. It replaces the full tearing chapter after Geneva is shot; there is no separate tearing chapter later. Joe: it could also streamline things.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX; replaces B-0308; amends B-0287
+
+## 2026-12-30: When Eidolon is torn and when it is deployed (B-0310)
+
+**Joe, verbatim:** "the tearing happens but we can assume that it takes Eidolon time to become a weapon, so they get deployed after Geneva's shot."
+
+**Ruled:** The tearing happens before the book's events (it is the prologue). It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. This replaces the working reading that the tearing itself happens after Geneva's death; the rest of that ruling (Geneva was Bellatrix's avatar; she then backs Kain) stands.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX; amends B-0244

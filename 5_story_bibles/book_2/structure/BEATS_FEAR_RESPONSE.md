@@ -93,12 +93,14 @@ Rulings B-0236 to B-0241. What is fixed:
 - Ryu has a crush on Ahdia. She ignores her own mutual interest because of her anxieties about her new life.
 - "ingenue of an illusionist troupe" is used as a line of dialogue. Speaker to be settled in prose.
 - What the move means (Joe): "She puts her life at risk and nobody takes care of it, except Ryu who has to do it in secret."
-- Eidolon does not "show up" here. Working reading (accepted as "the best we have to work with"): the whole being is already over Caledonia and harmless until Geneva is shot.
+- Eidolon does not "show up" here. Torn already (the prologue), but not yet a weapon; deployed only after Geneva is shot (Joe, 2026-12-30).
 - Kain is not a presidential candidate yet. His run begins only after Geneva is assassinated (B-0245).
 
 ## Prologue: the tearing (Eidolon's origin) — Joe 2026-12-30: a brief prologue, less than a page, poetic more than descriptive; it REPLACES the full chapter after the shooting ("I think replace. I think it could also streamline things.")
 
 The ten shots below were ratified as a full chapter earlier the same night; as a prologue under a page they are the material to draw from, not a shot list to cover. Listed here in the file where they were written; in the book the prologue comes before chapter 1.
+
+Timing (Joe, 2026-12-30): the tearing has already happened when the book opens. It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. (This replaces the earlier working reading that the tearing itself comes after the shooting.)
 
 Rulings B-0242 to B-0244: the scene exists; Bellatrix may appear on the page; the writing "can be very esoteric and poetic". Matches Book 1 ch29's way of showing her (far end and directly in front at once, never human, no words). Nobody is named and nothing is explained. The window, the dogs and the cage shape are Claude's picks.
 
