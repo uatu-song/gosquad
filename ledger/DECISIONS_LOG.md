@@ -1742,3 +1742,9 @@ Claude's chapter 2 shot 6 had a hand closing on a rifle barrel and folding it, t
 **Joe, verbatim:** "Super strength isn't part of their act. At least not a hand closing on a barrel"
 
 **Coded:** BOOKS B-0229. Told to Joe: the Book 1 ch16 page as it stands has that barrel fold and a six-hundred-pound machine torn off its bolts (16:65-67); not changed, his call.
+
+## 2026-12-29 (evening): Chapter 2 ends on Korede's stream at a million views
+
+**Joe, verbatim:** "End on korede checking to see a million views on his stream."
+
+**Coded:** BOOKS B-0230. Adds the last shot after the squad leaves and the marchers get away (B-0103).
