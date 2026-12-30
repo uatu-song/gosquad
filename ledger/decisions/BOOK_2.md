@@ -769,3 +769,12 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** On the roof deck (move 14) the thing Tess hides is a text, not a call.
 
 **Filed:** ARCS:CHR-TESS; amends B-0384
+
+## 2026-12-30: Tess in a dress reverses Book 1; Leah gets her revenge (B-0386)
+
+**Joe, verbatim:** "Ruth works hard at her face. Tess: "Don't."
+This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and hates it. Leah gets her "revenge""
+
+**Ruled:** Tess having to go to the ball in a dress can be a reversal of Book 1, where Leah wore a dress to infiltrate and hated it. Leah gets her "revenge". Attached to the end of the Ruth and Tess confrontation ("Ruth works hard at her face. Tess: Don't.").
+
+**Filed:** REL:CHR-LEAH+CHR-TESS, ARCS:CHR-LEAH

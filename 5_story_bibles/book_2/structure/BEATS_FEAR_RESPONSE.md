@@ -315,6 +315,7 @@ Joe: "Honestly, maybe we can use this even more. Tess is hiding something, growi
 3. Tess, cornered: her father reached out.
 4. Ruth: "What did he want?"
 5. The embarrassing reveal (Joe; what it is, is Claude's holding pick): Tess plays the voicemail. The chief, warm and easy, inviting his daughter to the policeman's ball, Saturday, a seat at his table, and he would love a dance. Ruth works hard at her face. Tess: "Don't."
+6. Leah's "revenge" (Joe 2026-12-30, B-0386): a reversal of Book 1, where Leah had to wear a dress to infiltrate and hated it (B1 21:39 to 21:47: "Playing dress-up for a billionaire creep", "But I'm picking the dress"; Tess filmed her being talked into it, 21:37). Holding beat (Claude's): Leah has been in the roof doorway with a coffee for all of it. Phone already up, filming. "I'm picking the dress."
 
 ### Before the ball: dinner at Tess's — PROPOSED, laid out by Claude 2026-12-30, not ratified
 
