@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (25)
+## In the ratified shots (26)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@ Beats and rulings, not finished pages.
 | 810-4.2.b00.800.023 | move 15 6a | Theme | back before the song ends | Tess Whitford |
 | 810-4.2.b00.800.024 | move 17 3b | Theme | covers for her | Dr. Ryu Matsuda |
 | 810-4.2.b00.800.025 | move 17 4 | Theme | she is not where they think | Ahdia Bacchus |
+| 810-4.2.b00.800.026 | move 17 4a | Theme | so they suspect nothing | Leah Turner |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 

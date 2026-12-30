@@ -461,6 +461,7 @@
 330	P12	prompics		The prom night pictures
 330	P13	clip		The clip of Ben and the cheque
 330	P14	koredelaptop		Korede's laptop
+330	P15	deskphone		The desk phone in the room where Leah is held
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -1873,7 +1874,7 @@
 920	P106	b_webbshop		Event: The cops walk in on Leah, she turns on Webb, and they arrest her with no charge
 920	P107	b_stationroom		Event: Leah is held in an office at the station, not booked
 920	P108	b_ryucovers		Event: Ryu tells Ruth that Ahdia is asleep
-920	P109	b_ringsout		Event: Leah calls Ahdia and the phone rings out on an empty bed
+920	P109	b_ringsout		Event: Leah sneaks a call to Ahdia and it goes to voicemail on an empty bed
 920	P110	b_release		Event: Victor comes for Leah at the station
 920	P111	b_ahdiagone		Event: Ahdia is not in her room
 920	P112	b_koredeposts		Event: Korede cuts the arrest and the ball together and posts it

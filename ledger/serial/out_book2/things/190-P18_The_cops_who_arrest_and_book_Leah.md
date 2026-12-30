@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (10)
+## In the ratified shots (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,3 +16,4 @@ Beats and rulings, not finished pages.
 | 190-P18.2.b00.600.003 | move 17 3a | Acts | hold her without charges or booking, take turns |  |
 | 190-P18.2.b00.800.003 | move 17 3a | Theme | nothing she could name on a form | Institutions fail the people they serve |
 | 190-P18.2.b00.800.004 | move 17 3a | Theme | a room that is not protocol | Power without oversight |
+| 190-P18.2.b00.610.001 | move 17 4a | Used | the door opens |  |

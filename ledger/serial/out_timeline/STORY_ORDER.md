@@ -1693,9 +1693,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M17 3a
 - Shown: Book 2 move 17 3a (The cops who arrest and book Leah, Leah Turner)
 
-**T5.2100.030** Leah calls Ahdia and the phone rings out on an empty bed (920-P109; before/after only)
+**T5.2100.030** Leah sneaks a call to Ahdia and it goes to voicemail on an empty bed (920-P109; before/after only)
 - Placed by: M17 4
-- Shown: Book 2 move 17 4 (Leah Turner)
+- Shown: Book 2 move 17 4-4a (Leah Turner)
 
 **T5.2100.035~2100.050** The squad tries Ahdia, gets nothing, and plans without her (920-P120; somewhere between; PROPOSED)
 - Placed by: M18 1; holding place

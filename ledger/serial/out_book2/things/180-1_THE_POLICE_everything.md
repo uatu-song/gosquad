@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (39)
+## In the ratified shots (41)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -45,6 +45,8 @@ Beats and rulings, not finished pages.
 | 180-1.2.b00.120.037 | move 16 3 | In this class |  | Chief John Whitford |
 | 180-1.2.b00.120.038 | move 17 2a | In this class |  | Officer Webb, Regular police officers |
 | 180-1.2.b00.120.039 | move 17 3 | In this class |  | Officer Webb, Police handcuffs, Regular police officers |
+| 180-1.2.b00.120.040 | move 17 4 | In this class |  | Police handcuffs |
+| 180-1.2.b00.120.041 | move 17 4a | In this class |  | Police handcuffs |
 
 ## Rulings (61)
 
@@ -104,7 +106,7 @@ Beats and rulings, not finished pages.
 | 180-1.2.r00.900.052 | B-0410, holding idea | Ruled | Offered as a maybe: the cop who got reamed out for leaking info goes into the shop to harass Leah and brings a few friends; Webb is one of them. The cop talking to her says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and she can't help but react angrily at the cop who killed Bennett. It triggers Leah; they retaliate (the arrest). So Webb is back in the scene, but as one of the group, with no personal history with Leah. | Leah Turner, Officer Webb |
 | 180-1.2.r00.900.053 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, Officer Webb, The police station (desk, lobby, interview room, steps) |
 | 180-1.2.r00.900.054 | B-0412 | Ruled | Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18. | The policeman's ball |
-| 180-1.2.r00.900.055 | B-0413 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
+| 180-1.2.r00.900.055 | B-0413, changed in part by B-0414 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
 | 180-1.2.r00.900.056 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
 | 180-1.2.r00.900.057 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
 | 180-1.2.r00.900.058 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |

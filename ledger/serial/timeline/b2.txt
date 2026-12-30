@@ -244,8 +244,8 @@ e b_ryucovers 2100.015~2100.030 span | Ryu tells Ruth that Ahdia is asleep | M17
 e b_ahdiagone 2100.010~2100.050 span | Ahdia is not in her room | M17 4: an empty bed; where she is and since when is not said
  w ahdia
  m M17:4-4
-e b_ringsout 2100.030 order | Leah calls Ahdia and the phone rings out on an empty bed | M17 4
- s M17:4-4
+e b_ringsout 2100.030 order | Leah sneaks a call to Ahdia and it goes to voicemail on an empty bed | M17 4
+ s M17:4-4a
 e b_stillheld 2100.040 order | Leah is still in the room when nobody comes from the penthouse | M17 6
  s M17:6-6
 e b_noahdia 2100.035~2100.050 span | The squad tries Ahdia, gets nothing, and plans without her | M18 1; holding place

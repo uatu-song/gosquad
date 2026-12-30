@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (83)
+## In the ratified shots (86)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -84,13 +84,16 @@ Beats and rulings, not finished pages.
 | 100-21.2.b00.620.004 | move 17 3 | Knows | she could put any of them through a wall and cannot |  |
 | 100-21.2.b00.800.005 | move 17 3 | Theme | she does not use what she has | Choosing what to do with power |
 | 100-21.2.b00.230.002 | move 17 3a | Body | held for hours |  |
+| 100-21.2.b00.230.003 | move 17 4 | Body | cuffed, folds herself through her own arms |  |
 | 100-21.2.b00.240.002 | move 17 4 | Mind | thinks she is choosing wisely |  |
 | 100-21.2.b00.500.017 | move 17 4 | Relationship | the promise fails | Ahdia Bacchus |
-| 100-21.2.b00.600.019 | move 17 4 | Acts | calls Ahdia, not Victor, her one phone call, how she gets one is not set |  |
-| 100-21.2.b00.620.005 | move 17 4 | Knows | getting out will cost money and Victor has none |  |
-| 100-21.2.b00.230.003 | move 17 6 | Body | still in that room when the move ends |  |
+| 100-21.2.b00.600.019 | move 17 4 | Acts | lifts her legs over her cuffed wrists, gets to a phone and sneaks a call to Ahdia, not Victor (Joe: maybe) |  |
+| 100-21.2.b00.620.005 | move 17 4 | Knows | Victor has no money |  |
+| 100-21.2.b00.600.020 | move 17 4a | Acts | steps back through her arms, hands behind her again, sitting exactly as they left her |  |
+| 100-21.2.b00.800.006 | move 17 4a | Theme | so they suspect nothing | Secrets and their cost |
+| 100-21.2.b00.230.004 | move 17 6 | Body | still in that room when the move ends |  |
 
-## Rulings (37)
+## Rulings (38)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -130,7 +133,8 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.034 | B-0409 | Ruled | Leah's arrest is even cuttable, but it earns its place by showing Ahdia failing her team (the promise, then the call that rings out). | Ahdia Bacchus |
 | 100-21.2.r00.900.035 | B-0410, holding idea | Ruled | Offered as a maybe: the cop who got reamed out for leaking info goes into the shop to harass Leah and brings a few friends; Webb is one of them. The cop talking to her says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and she can't help but react angrily at the cop who killed Bennett. It triggers Leah; they retaliate (the arrest). So Webb is back in the scene, but as one of the group, with no personal history with Leah. | THE POLICE, everything, Officer Webb |
 | 100-21.2.r00.900.036 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
-| 100-21.2.r00.900.037 | B-0413 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
+| 100-21.2.r00.900.037 | B-0413, changed in part by B-0414 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
+| 100-21.2.r00.900.038 | B-0414, holding idea | Ruled | Offered as a maybe: Leah sneaks the phone call. She lifts her legs over her restrained wrists from behind her back to get them in front of her. When the call goes to voicemail she places them behind her again to avoid arousing suspicion. | Suspicion falls on Tess |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
 

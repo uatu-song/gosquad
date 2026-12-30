@@ -7,4 +7,4 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 330-3.2.b04.610.001 | treatment 1 | Used |  |  |
-| 330-3.2.b00.610.002 | move 17 4 | Used | rings out on an empty bed |  |
+| 330-3.2.b00.610.002 | move 17 4 | Used | rings on an empty bed, goes to voicemail |  |
