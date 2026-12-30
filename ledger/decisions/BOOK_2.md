@@ -1854,3 +1854,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Joe chooses this as the way to go (read as covering both things said just before it in the project chat): (1) the work done at the climax that the squad credit to Ahdia is Ahdia-Prime's; nobody sees her; our Ahdia never got out of bed to help. (2) At the unmasking they take off masks and tactical gear and stand in the t-shirts underneath. The others (our Ahdia turning up herself, as in the Dec 29 direction; the change of clothes and pajamas) feel a tad gimmicky and are set aside. SETUP: unseen help the squad take for Ahdia. PAYOFF: Ahdia-Prime revealed at the end of the next book.
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-DIANA; amends B-0532
+
+## 2026-12-30: Ahdia-Prime was present where Geneva was shot; her help at the climax is not deus ex machina (B-0536)
+
+**Joe, verbatim:** "And remember, Ahdia Prime was present where Geneva was shot. So whether or not readers realize it, it's not Deus Ex Machina."
+
+**Ruled:** SETUP (stated by Joe): Ahdia-Prime was present where Geneva was shot (move 6 to 7). PAYOFF: her unseen help at the climax (B-0535). Whether or not readers realize it, it is therefore not deus ex machina. Until now Prime at the shooting was only in Joe's Dec 29 brainstorm, which he marked not canon; this states it. No ratified beat shows her there; nothing in the beats conflicts (our Ahdia stands at the back, hood up, and her rewind fails).
+
+**Filed:** ARCS:CHR-DIANA, ARCS:CHR-AHDIA; amends B-0535
