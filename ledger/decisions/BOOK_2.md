@@ -1182,3 +1182,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ben's diversion: barefaced, he causes a scene for being taken off detail or something.
 
 **Filed:** ARCS:CHR-BEN; amends B-0413
+
+## 2026-12-30: Move 18: Ruth is medical support; Tess and Victor teleport Leah out (B-0438)
+
+**Joe, verbatim:** "So yeah, Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport her out."
+
+**Ruled:** Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-TESS, ARCS:CHR-VICTOR; amends B-0413
