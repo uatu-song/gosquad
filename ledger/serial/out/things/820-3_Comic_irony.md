@@ -53,8 +53,8 @@ Craft: humor.
 | 820-3.1.14b.650.041 | 14b:47 | Oh shit! | Ahdia Bacchus |
 | 820-3.1.14b.650.042 | 14b:59 | feeling offended on her behalf | The narration, as a joke teller |
 | 820-3.1.14b.650.043 | 14b:123 | for effect or for math | The narration, as a joke teller |
-| 820-3.1.15.650.044 | 15:213 | don’t freak out when you see me | Dr. Ryu Matsuda |
-| 820-3.1.15.650.045 | 15:235 | And I have a cosmic artifact in my chest | Ahdia Bacchus |
+| 820-3.1.15.650.044 | 15:217 | don’t freak out when you see me | Dr. Ryu Matsuda |
+| 820-3.1.15.650.045 | 15:239 | And I have a cosmic artifact in my chest | Ahdia Bacchus |
 | 820-3.1.17.650.046 | 17:71 | parkour enthusiasts can do it better | Chief John Whitford |
 | 820-3.1.18.650.047 | 18:65 | managed to sound bored | The narration, as a joke teller |
 | 820-3.1.18.650.048 | 18:97 | staying clear had never once been Victor’s discipline | The narration, as a joke teller |

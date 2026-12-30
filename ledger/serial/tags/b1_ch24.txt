@@ -9,22 +9,22 @@ say 115 -
 1 dreamstreet look rain going up
 3 dreamstreet look time runs backward; dreamman act pours coffee back; pigeon act flies tail-first; ahdia act stands in it
 5 ahdia,seed use nothing answers, then it leans; seed act leans in a direction; ahdia feel
-7 seed act "Wrong direction."; reddoor setup
+7 seed act "Wrong direction."
 9 ahdia,timepower able the street rewinds with her pulse; seed look blue light; ahdia,dreamhoodie wear; ahdia body heart and light together
-11 reddoor setup "What if you pushed?"; timepower limit she has only ever pulled; seed act
+11 timepower limit she has only ever pulled; seed act
 13 ahdia,timepower limit "You can't freeze moments. Only delay them."; ahdia,avoid theme; seed act; ahdia act tries to stop it
 15 ahdia,avoid theme moments that never stopped waiting; warehouse,gloomjump,ambushreplay use; ahdia act falls
-17 hall look blue doors left, red doors right; reddoor setup she has only opened blue; ahdia know
+17 hall look blue doors left, red doors right; ahdia know
 19 dreamgirl look eight, on a log with a stick; montanalog use; clock when Ahdia at eight; ahdia,grief theme
 21 dreamgirl,avoid theme "You've been stuck here."
 23 montanalog look sparks stay up
-25 dreamgirl act tells her to look forward; reddoor setup
+25 dreamgirl act tells her to look forward
 27 ahdia feel scared
 29 dreamgirl,avoid theme "That means you're moving."
-31 reddoor setup warm, alive, unsafe; ahdia,avoid theme everything she had avoided; hall use
-33 hallthing act passes, looks at her; hallthing look too big for the hallway, old, curious; hallthing setup
-35 ahdia,reddoor act reaches for it; pushpower setup red light, forward; ahdia body spread across every moment
-37 coldvoice setup not the Seed; coldvoice look cold and final
+31 ahdia,avoid theme everything she had avoided; hall use
+33 hallthing act passes, looks at her; hallthing look too big for the hallway, old, curious
+35 ahdia,reddoor act reaches for it; pushpower use red light, forward; ahdia body spread across every moment
+37 coldvoice look cold and final
 39 coldvoice act wakes her
 43 ahdia body gasping, IV torn out; patientroom use; ivline use
 45 ryu look crooked glasses, a week without sleep; ryu,ryuglasses wear; ryu,ahdia bond
@@ -59,7 +59,7 @@ say 115 -
 103 ahdia body severe cellular damage; cr7tv limit doses too close together; clock when unconscious twenty-six hours; ryu act; ruth fact developed the treatment
 105 bourn act changes sides
 107 autoinj use eight in foam; bourn feel turns; ahdia act lines them up
-109 ahdia,pushpower able first push; seed look red for the first time; reddoor pay; gown use; ahdia know only the direction is new
+109 ahdia,pushpower able first push; seed look red for the first time; gown use; ahdia know only the direction is new
 111 ahdia,autoinj use first dose; ahdia,pushpower able speeds herself; ahdia body cold through her
 113 pushpower use an untagged shout, she's accelerating
 115 pushpower use an untagged shout, giving herself the three weeks; cr7tv use
@@ -75,7 +75,7 @@ say 115 -
 135 ahdia,autoinj use sixth and seventh
 137 pushpower limit fifty percent at best; ryu know
 139 ryu act tells her to slow down
-141 ahdia,hiddendose setup hides the eighth in her fist; autoinj use; clock when fifteen seconds passed; ahdia,secrets theme; ahdia body hands shaking; gown use
+141 autoinj use; clock when fifteen seconds passed; ahdia,secrets theme; ahdia body hands shaking; gown use
 143 ahdia act asks if it worked
 145 ahdia body thirty percent regeneration; cr7tv fact last doses barely worked; ryu know
 147 bourn act asks if it's enough
@@ -88,8 +88,8 @@ say 115 -
 163 kain body stopped at twenty-three feet; teen1,teen2 body alive in his fist; edgar act holding Victor; ogden act fist an inch from Leah; philips,orlansky act mid-charge; ahdia,pushpower able; fourtanks look torn uniforms; victor body in Edgar's grip
 165 mainpublic act run; squad act stay; ruth body bruise across her throat; victor body arm across his ribs; leah body pulled off the asphalt; tess body on her knees; ben,leah bond
 167 ben feel disbelief
-169 ruth,ahdia bond names her; ahdiaalive pay
-171 ahdiaalive pay the team sees her; ahdia body arms shaking, nosebleed; ahdia,bodycost theme pays standing; squad feel stunned; ruth body ruined throat; ahdia,worthy use; gown,seed use; ahdiadead pay
+169 ruth,ahdia bond names her
+171 ahdia body arms shaking, nosebleed; ahdia,bodycost theme pays standing; squad feel stunned; ruth body ruined throat; ahdia,worthy use; gown,seed use
 # second pass: things on the line that the first pass left out
 15 bridge use
 43 quietmachines use

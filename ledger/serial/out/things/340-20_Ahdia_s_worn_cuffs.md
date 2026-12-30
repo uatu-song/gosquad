@@ -4,10 +4,10 @@ Props: clothing and worn items.
 
 | Concept | Book 1 count |
 |---|---|
-| 630 Setup | 1 |
+| 610 Used | 1 |
 
-## 630 Setup
+## 610 Used
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 340-20.1.14b.630.001 | 14b:51 | cuffs gone soft and pale | Ahdia's clothes wear out from freezing |
+| 340-20.1.14b.610.001 | 14b:51 | cuffs gone soft and pale |  |

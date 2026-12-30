@@ -6,6 +6,9 @@ Tech: suits and powered gear. Named code in the ledgers: ITM-INFRARED-GOGGLES.
 |---|---|
 | 110 Named | 3 |
 | 610 Used | 9 |
+| 630 Setup planted | 1 |
+| 635 Setup returns | 2 |
+| 640 Pays off | 1 |
 
 ## 110 Named
 
@@ -24,3 +27,22 @@ Tech: suits and powered gear. Named code in the ledgers: ITM-INFRARED-GOGGLES.
 | 220-3.1.18.610.007 | 18:73 | dead | GPS unit, The squad's ham radios |
 | 220-3.1.18.610.008 | 18:77 |  | GPS unit |
 | 220-3.1.18.610.009 | 18:153 |  | The squad's ham radios |
+
+## 630 Setup planted
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 220-3.1.07.630.001 | 7:60 | "infrared vision goggles" |  |
+
+## 635 Setup returns
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 220-3.1.11.635.001 | 11:25 | "put on her infrared goggles" |  |
+| 220-3.1.18.635.002 | 18:69 | "IR goggles" |  |
+
+## 640 Pays off
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 220-3.1.18.640.001 | 18:73 | "Then her goggles died" |  |

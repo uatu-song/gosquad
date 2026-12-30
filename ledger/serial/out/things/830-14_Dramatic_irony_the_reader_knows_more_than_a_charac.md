@@ -66,8 +66,8 @@ Craft: literary devices.
 | 830-14.1.14b.650.054 | 14b:113 | leaned her weight into other people’s punches |  |
 | 830-14.1.14b.650.055 | 14b:113 | a hand closed around his ankle |  |
 | 830-14.1.15.650.056 | 15:35 | Nobody in the room offered a correction |  |
-| 830-14.1.15.650.057 | 15:181 | slightly to the left of her |  |
-| 830-14.1.15.650.058 | 15:191 | heart rate went up |  |
+| 830-14.1.15.650.057 | 15:185 | slightly to the left of her |  |
+| 830-14.1.15.650.058 | 15:195 | heart rate went up |  |
 | 830-14.1.16.650.059 | 16:107 | He let the rest of it stand there |  |
 | 830-14.1.16.650.060 | 16:127 | whatever the rest of them had caught |  |
 | 830-14.1.16.650.061 | 16:129 | He didn’t type a question mark, but she could hear it |  |

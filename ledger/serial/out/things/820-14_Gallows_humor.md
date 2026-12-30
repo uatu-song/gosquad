@@ -57,8 +57,8 @@ Craft: humor.
 | 820-14.1.14a.650.045 | 14a:127 | for the crime of saying good morning | The narration, as a joke teller |
 | 820-14.1.14b.650.046 | 14b:81 | being her last idea | The narration, as a joke teller |
 | 820-14.1.15.650.047 | 15:33 | Except I’m still dying | Ahdia Bacchus |
-| 820-14.1.15.650.048 | 15:329 | dying slowly | Dr. Ryu Matsuda |
-| 820-14.1.15.650.049 | 15:329 | but you’re handling it better | Dr. Ryu Matsuda |
+| 820-14.1.15.650.048 | 15:333 | dying slowly | Dr. Ryu Matsuda |
+| 820-14.1.15.650.049 | 15:333 | but you’re handling it better | Dr. Ryu Matsuda |
 | 820-14.1.16.650.050 | 16:17 | paying for every ticket in the house | The narration, as a joke teller |
 | 820-14.1.16.650.051 | 16:123 | For science | Dr. Ryu Matsuda |
 | 820-14.1.17.650.052 | 17:109 | with any appetite at all | The narration, as a joke teller |

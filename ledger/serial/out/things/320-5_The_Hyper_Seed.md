@@ -11,11 +11,12 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 | 600 Acts | 8 |
 | 610 Used | 26 |
 | 620 Knows | 1 |
-| 630 Setup | 2 |
+| 630 Setup planted | 6 |
+| 640 Pays off | 1 |
 
 ## 110 Named
 
-13:1, 13:27, 13:53, 14a:91, 14b:11, 14b:151, 14b:177, 14b:185, 14b:195, 15:91, 15:115, 15:125, 15:127, 15:147, 16:5, 16:163, 17:281, 20:29, 20:63, 20:281, 24:5, 24:37, 24:109, 24:111, 24:155, 24:161, 26:43, 28:15, 28:75, 29:69, 29:83, 29:89, 30:19, 30:75, 30:91, 30:281, 30:429, 30:445, 30:449
+13:1, 13:27, 13:53, 14a:91, 14b:11, 14b:151, 14b:177, 14b:185, 14b:195, 15:91, 15:115, 15:125, 15:127, 15:151, 16:5, 16:163, 17:281, 20:29, 20:63, 20:281, 24:5, 24:37, 24:109, 24:111, 24:155, 24:161, 26:43, 28:15, 28:75, 29:69, 29:83, 29:89, 30:19, 30:75, 30:91, 30:281, 30:429, 30:445, 30:449
 
 ## 200 Fact
 
@@ -81,7 +82,7 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 | 320-5.1.14a.610.008 | 14a:115 | patient, waiting |  |
 | 320-5.1.14b.610.009 | 14b:103 |  |  |
 | 320-5.1.14b.610.010 | 14b:185 |  |  |
-| 320-5.1.15.610.011 | 15:235 | in her chest |  |
+| 320-5.1.15.610.011 | 15:239 | in her chest |  |
 | 320-5.1.17.610.012 | 17:281 | what Kain wants |  |
 | 320-5.1.19.610.013 | 19:161 |  |  |
 | 320-5.1.20.610.014 | 20:281 |  |  |
@@ -104,9 +105,19 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 |---|---|---|---|
 | 320-5.1.13.620.001 | 13:27 | bond | Ahdia Bacchus |
 
-## 630 Setup
+## 630 Setup planted
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 320-5.1.05.630.001 | 5:32 | no one could describe it |  |
-| 320-5.1.05.630.002 | 5:78 |  |  |
+| 320-5.1.05.630.001 | 5:32 | "I can't describe what I saw" (no one could describe it) |  |
+| 320-5.1.05.630.002 | 5:34 | "I could see all sides of it" |  |
+| 320-5.1.05.630.003 | 5:36 | "going in and out of itself" |  |
+| 320-5.1.05.630.004 | 5:78 | "an object in four dimensions" |  |
+| 320-5.1.06.630.005 | 6:35 | "Until she saw the four-dimensional object for her own" |  |
+| 320-5.1.07.630.006 | 7:5 | "Until she saw a mystical object" |  |
+
+## 640 Pays off
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 320-5.1.13.640.001 | 13:109 | "The thing that refused to be three-dimensional" |  |

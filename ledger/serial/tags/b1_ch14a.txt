@@ -5,8 +5,8 @@
 7 ahdia feel wary
 9 opscenter fact secure, climate controlled
 11 mack look brief dissent on the coffee
-13 ahdia act asks if she has a choice
-15 bourn,montanabait setup "what your parents were actually doing in Montana"; bourn,secrets theme uses it as bait; bourn,ahdia bond
+13 ahdia act asks if she has a choice; choice theme
+15 bourn,secrets theme uses it as bait; bourn,ahdia bond; choice theme
 17 clock when nineteen years since Montana; parentsgone fact no wreckage, no theory; rangers use; ahdia,montanabait know CADENS knows something; ahdia feel hates that it works; ahdia,grief theme; bourn know
 19 ahdia act agrees to go
 21 mack feel dry
@@ -28,7 +28,7 @@
 55 ahdia act asks how
 57 bourn act has the drone show her; drone use
 61 playback use; ahdia feel pulled into memory
-63 clock when the warehouse night, hours after the bonding; ahdia act runs home ten blocks uphill; seed fact "ice" in her chest; ahdia,avoid theme the couch for her breakdown; penthouse use; docks use
+63 clock when the warehouse night, hours after the bonding; ahdia act runs home ten blocks uphill; seed fact "ice" in her chest; ahdia,avoid theme the couch for her breakdown; penthouse use; docks use; depressed theme
 65 ahdia feel strange night
 67 dog1 body frozen mid-bark; watchman,expwatch use; argwoman,argman body frozen mid-argument; taxi,taxidriver use; ahdia,avoid theme files it away; ahdia,timepower able
 69 ahdia,timepower able carries a bubble the size of a living room; timepower fact those near it lose about thirty seconds; frozenpublic act lose half a minute
@@ -42,7 +42,7 @@
 85 doorman body frozen mid-wave; timepower limit no electricity inside the freeze; penthouse fact thirty-fourth floor; ahdia know time is her doing
 87 ahdia feel dismayed
 89 ahdia act climbs in the dark; ahdia body near heart attack, heart like a hummingbird; ahdia fact twenty-seven, never used the gym; clock when she is twenty-seven; penthouse fact building has a residents' gym
-91 timepower know has an edge, so it can shrink; seed fact a cold spot in her chest; ahdia,slowself setup asks her heart to slow
+91 timepower know has an edge, so it can shrink; seed fact a cold spot in her chest; ahdia act asks her heart to slow
 93 ahdia,slowself able slows her own heart; seed act answers; ahdia body pulse calm
 95 ahdia body dizzy
 97 slowself limit postponed beats come back at once; ahdia body legs suffocating; ahdia,avoid theme redistributed the crisis; ahdia act reaches the top

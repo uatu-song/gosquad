@@ -10,6 +10,6 @@ Props, weapons: firearms and launchers.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 311-9.1.15.610.001 | 15:169 |  | Dr. Ryu Matsuda |
-| 311-9.1.15.610.002 | 15:171 | shoots the mannequin | Dr. Ryu Matsuda |
-| 311-9.1.15.610.003 | 15:173 | set down gingerly |  |
+| 311-9.1.15.610.001 | 15:173 |  | Dr. Ryu Matsuda |
+| 311-9.1.15.610.002 | 15:175 | shoots the mannequin | Dr. Ryu Matsuda |
+| 311-9.1.15.610.003 | 15:177 | set down gingerly |  |

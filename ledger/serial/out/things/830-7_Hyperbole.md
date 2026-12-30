@@ -4,7 +4,7 @@ Craft: literary devices.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 30 |
+| 650 Occurs | 31 |
 
 ## 650 Occurs
 
@@ -29,14 +29,15 @@ Craft: literary devices.
 | 830-7.1.11.650.017 | 11:50 | ten feet straight up |  |
 | 830-7.1.14a.650.018 | 14a:115 | whatever the opposite of a scream was |  |
 | 830-7.1.14b.650.019 | 14b:59 | wide enough to count fillings by |  |
-| 830-7.1.16.650.020 | 16:49 | older than any comic |  |
-| 830-7.1.16.650.021 | 16:53 | at freeway speed |  |
-| 830-7.1.18.650.022 | 18:103 | used less time than the naming of it |  |
-| 830-7.1.19.650.023 | 19:23 | a man’s whole punch would take a week |  |
-| 830-7.1.21.650.024 | 21:199 | talk your ear off |  |
-| 830-7.1.21.650.025 | 21:237 | making me a god |  |
-| 830-7.1.22.650.026 | 22:51 | inside the lane before it finished existing |  |
-| 830-7.1.26.650.027 | 26:121 | even if he were dying in a hospital bed |  |
-| 830-7.1.27.650.028 | 27:53 | clear enough to read by |  |
-| 830-7.1.30.650.029 | 30:135 | taken clean off without it |  |
-| 830-7.1.30.650.030 | 30:181 | just a bunch of crazies |  |
+| 830-7.1.15.650.020 | 15:133 | count the hairs in my nose |  |
+| 830-7.1.16.650.021 | 16:49 | older than any comic |  |
+| 830-7.1.16.650.022 | 16:53 | at freeway speed |  |
+| 830-7.1.18.650.023 | 18:103 | used less time than the naming of it |  |
+| 830-7.1.19.650.024 | 19:23 | a man’s whole punch would take a week |  |
+| 830-7.1.21.650.025 | 21:199 | talk your ear off |  |
+| 830-7.1.21.650.026 | 21:237 | making me a god |  |
+| 830-7.1.22.650.027 | 22:51 | inside the lane before it finished existing |  |
+| 830-7.1.26.650.028 | 26:121 | even if he were dying in a hospital bed |  |
+| 830-7.1.27.650.029 | 27:53 | clear enough to read by |  |
+| 830-7.1.30.650.030 | 30:135 | taken clean off without it |  |
+| 830-7.1.30.650.031 | 30:181 | just a bunch of crazies |  |

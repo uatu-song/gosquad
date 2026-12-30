@@ -1,0 +1,90 @@
+# 810-12 Worthy vs useful
+
+Themes. Named code in the ledgers: THM-WORTHY-VS-USEFUL.
+
+| Concept | Book 1 count |
+|---|---|
+| 610 Used | 4 |
+| 800 Theme | 68 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 810-12.1.15.610.001 | 15:21 |  |  |
+| 810-12.1.16.610.002 | 16:117 |  | Ahdia Bacchus |
+| 810-12.1.22.610.003 | 22:55 |  | Firas Bacchus |
+| 810-12.1.24.610.004 | 24:171 |  | Ahdia Bacchus |
+
+## 800 Theme
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 810-12.1.03.800.001 | 3:9 | "Anything, unlike her" | Ahdia Bacchus |
+| 810-12.1.04.800.002 | 4:34 |  | Ruth Carter |
+| 810-12.1.04.800.003 | 4:37 | "hoped it would be enough" |  |
+| 810-12.1.04.800.004 | 4:38 |  | Ahdia Bacchus |
+| 810-12.1.05.800.005 | 5:42 | "I kept you alive" | Ruth Carter |
+| 810-12.1.05.800.006 | 5:51 | "just not well enough" | Ruth Carter |
+| 810-12.1.05.800.007 | 5:52 | "That's enough." |  |
+| 810-12.1.05.800.008 | 5:54 |  | Ahdia Bacchus |
+| 810-12.1.12.800.009 | 12:129 | "maybe it's for the best" | Firas Bacchus, Grief and how to carry it |
+| 810-12.1.12.800.010 | 12:169 | "Already dead inside" | Tess Whitford |
+| 810-12.1.12.800.011 | 12:185 | good enough to deserve being alive | Ruth Carter |
+| 810-12.1.13.800.012 | 13:29 |  | Ahdia Bacchus |
+| 810-12.1.13.800.013 | 13:129 | the universe cast the wrong woman | Ahdia Bacchus |
+| 810-12.1.13.800.014 | 13:223 | maybe they'd be proud | Ahdia Bacchus |
+| 810-12.1.13.800.015 | 13:227 | "I wanted to not be useless" | Ahdia Bacchus |
+| 810-12.1.13.800.016 | 13:239 |  | Ahdia Bacchus |
+| 810-12.1.13.800.017 | 13:241 | kind words have nowhere to land | Ahdia Bacchus |
+| 810-12.1.14b.800.018 | 14b:231 | never spent on herself | Ahdia Bacchus |
+| 810-12.1.15.800.019 | 15:269 | someone who wasn't Ahdia | Ahdia Bacchus |
+| 810-12.1.16.800.020 | 16:147 | vindication over self-preservation | Ahdia Bacchus |
+| 810-12.1.16.800.021 | 16:161 |  | Firas Bacchus |
+| 810-12.1.17.800.022 | 17:105 | priced as an asset | Ruth Carter |
+| 810-12.1.19.800.023 | 19:77 | "Worth it." | Ahdia Bacchus |
+| 810-12.1.19.800.024 | 19:85 | "might as well be useful" | Ahdia Bacchus |
+| 810-12.1.19.800.025 | 19:101 |  | Ahdia Bacchus |
+| 810-12.1.19.800.026 | 19:103 | "The 'asset' is a person" | Ruth Carter |
+| 810-12.1.19.800.027 | 19:155 |  | Ahdia Bacchus |
+| 810-12.1.19.800.028 | 19:165 |  | CADENS |
+| 810-12.1.19.800.029 | 19:183 | "You knew I'd be useful." | Ruth Carter |
+| 810-12.1.19.800.030 | 19:185 |  | Ruth Carter |
+| 810-12.1.20.800.031 | 20:71 | "You knew I'd be useful." | Ruth Carter |
+| 810-12.1.20.800.032 | 20:73 | "We knew you were brilliant." | Dr. Ryu Matsuda, Ruth Carter |
+| 810-12.1.20.800.033 | 20:119 |  | Ruth Carter |
+| 810-12.1.20.800.034 | 20:205 |  | Ahdia Bacchus |
+| 810-12.1.20.800.035 | 20:209 | "That's all I needed to do." | Ahdia Bacchus |
+| 810-12.1.20.800.036 | 20:215 | "useful instead of worthy" | Ruth Carter |
+| 810-12.1.20.800.037 | 20:217 | "It's the same thing." | Ahdia Bacchus |
+| 810-12.1.20.800.038 | 20:219 | "It's not." | Ruth Carter |
+| 810-12.1.20.800.039 | 20:223 | "If I'm not useful, what am I?" | Ahdia Bacchus |
+| 810-12.1.20.800.040 | 20:227 |  | Ahdia Bacchus |
+| 810-12.1.20.800.041 | 20:231 | "Nothing." | Ahdia Bacchus |
+| 810-12.1.20.800.042 | 20:233 |  | Ruth Carter |
+| 810-12.1.20.800.043 | 20:237 | "You're a person too." | Ruth Carter |
+| 810-12.1.20.800.044 | 20:239 | "a tool that wears skin" | Ahdia Bacchus |
+| 810-12.1.20.800.045 | 20:243 | used to think it too | Ruth Carter |
+| 810-12.1.20.800.046 | 20:247 | "That's not nothing. That's everything." | Ruth Carter |
+| 810-12.1.20.800.047 | 20:265 | "Because you're worth saving." | Ruth Carter |
+| 810-12.1.20.800.048 | 20:269 |  | Ahdia Bacchus |
+| 810-12.1.20.800.049 | 20:271 |  | Ruth Carter |
+| 810-12.1.21.800.050 | 21:9 | "maybe never had them" | Tess Whitford |
+| 810-12.1.21.800.051 | 21:17 |  | Tess Whitford |
+| 810-12.1.21.800.052 | 21:73 |  | Leah Turner |
+| 810-12.1.23.800.053 | 23:25 | thought it was worth her life | Ahdia Bacchus |
+| 810-12.1.25.800.054 | 25:65 |  | Ahdia Bacchus |
+| 810-12.1.25.800.055 | 25:69 | "Like I didn't deserve it." | Ahdia Bacchus |
+| 810-12.1.26.800.056 | 26:39 | "I'm really, really not." | Ahdia Bacchus |
+| 810-12.1.26.800.057 | 26:41 | the truest thing in weeks | Ahdia Bacchus |
+| 810-12.1.26.800.058 | 26:141 | he confirmed the case against herself | Ahdia Bacchus |
+| 810-12.1.26.800.059 | 26:159 | the only thing he owned anyone took seriously | Firas Bacchus |
+| 810-12.1.29.800.060 | 29:149 |  | Ahdia Bacchus |
+| 810-12.1.29.800.061 | 29:163 |  | Ahdia Bacchus |
+| 810-12.1.29.800.062 | 29:193 |  | Ahdia Bacchus |
+| 810-12.1.30.800.063 | 30:93 | values her regardless | Director Harriet Bourn, Ahdia Bacchus |
+| 810-12.1.30.800.064 | 30:107 | shelved with assets that stopped producing | Ahdia Bacchus |
+| 810-12.1.30.800.065 | 30:281 |  | Ahdia Bacchus |
+| 810-12.1.30.800.066 | 30:293 | wanted to prove she wasn't a screwup | Ahdia Bacchus |
+| 810-12.1.30.800.067 | 30:401 | a copy kept for its use |  |
+| 810-12.1.30.800.068 | 30:409 | a copy kept for its use |  |

@@ -36,7 +36,7 @@ say 43 whguard
 37 ahdia body goosebumps; ahdia feel wishes for spidey-senses
 38 ahdia,ruth,stealth able down the stairs, behind crates
 39 ruth act "Stick together."
-40 crate look TRIOMF diamond logo; triomf setup logo on the crate; ahdia,ruth know TRIOMF's name on the crate; ahdia body heart pounding; ruth feel nervous; ruth,crate use hands on the lid; ahdia,ruth,stealth able
+40 crate look TRIOMF diamond logo; triomf use logo on the crate; ahdia,ruth know TRIOMF's name on the crate; ahdia body heart pounding; ruth feel nervous; ruth,crate use hands on the lid; ahdia,ruth,stealth able
 41 whguard act catches them
 42 whguard,gun1 use trains it on both
 43 whguard act orders hands up

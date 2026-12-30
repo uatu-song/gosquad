@@ -8,7 +8,7 @@ Beings that are not people. Named code in the ledgers: SEC-UNKNOWN-VOICE-WOKE-AH
 | 210 Looks | 1 |
 | 400 Speaks | 1 |
 | 600 Acts | 1 |
-| 630 Setup | 1 |
+| 630 Setup planted | 2 |
 
 ## 100 On the page
 
@@ -34,8 +34,9 @@ Beings that are not people. Named code in the ledgers: SEC-UNKNOWN-VOICE-WOKE-AH
 |---|---|---|---|
 | 195-7.1.24.600.001 | 24:39 | wakes her |  |
 
-## 630 Setup
+## 630 Setup planted
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 195-7.1.24.630.001 | 24:37 | not the Seed |  |
+| 195-7.1.24.630.001 | 24:37 | "cold and final, and it did not belong to the Seed" (not the Seed) |  |
+| 195-7.1.24.630.002 | 24:39 | "Wake up" |  |

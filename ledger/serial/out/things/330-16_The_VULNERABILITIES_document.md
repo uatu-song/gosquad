@@ -7,7 +7,8 @@ Props: phones, drives, documents. Named code in the ledgers: ITM-CADENS-VULNERAB
 | 110 Named | 1 |
 | 210 Looks | 1 |
 | 610 Used | 3 |
-| 630 Setup | 1 |
+| 630 Setup planted | 1 |
+| 640 Pays off | 2 |
 
 ## 110 Named
 
@@ -27,8 +28,15 @@ Props: phones, drives, documents. Named code in the ledgers: ITM-CADENS-VULNERAB
 | 330-16.1.17.610.002 | 17:83 | squared with the first |  |
 | 330-16.1.17.610.003 | 17:151 | collected |  |
 
-## 630 Setup
+## 630 Setup planted
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 330-16.1.17.630.001 | 17:81 |  |  |
+| 330-16.1.17.630.001 | 17:81 | "VULNERABILITIES" |  |
+
+## 640 Pays off
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 330-16.1.18.640.001 | 18:73 | "Then her goggles died" |  |
+| 330-16.1.18.640.002 | 18:151 | "the moment the EMP hit" |  |

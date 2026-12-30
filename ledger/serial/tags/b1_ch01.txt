@@ -34,9 +34,8 @@ say 55 mugwoman
 28 firas body breathing heavily; firas,radio use
 29 ruth,firas bond teases his mood
 30 firas feel "Just feeling it tonight"
-31 ruth act tells him to wait; galasetup setup a benefit event nearby is ending
+31 ruth act tells him to wait
 32 firas act asks about the event
-33 galasetup setup "Some charity gala for the rich"
 34 firas act wants to know the crowd
 35 firas,armor1 wear all black, no cape, no markings; firas,skimask wear; firas,belt wear; firas feel wants no name, "I'm just me"; firas,secretid use; firas look all black tactical gear, Lycra ski mask and gloves
 36 firas feel imagines Batman and Daredevil
@@ -72,7 +71,7 @@ say 55 mugwoman
 72 ruth fact callsign Nightingale; firas,ruth bond praise
 73 ruth,firas bond uses his first name on comms
 74 firas feel annoyed; firas,secretid use "No first names over comms"
-75 ruth,firas bond dinner plans; firas,armor1 use; clock when dinner tonight; ruth,firas setup dinner tonight
+75 ruth,firas bond dinner plans; firas,armor1 use; clock when dinner tonight
 76 firas feel embarrassed
 77 ruth,motto use
 78 firas,motto use; firas,ruth bond thanks her by name; firas,radio use
@@ -147,7 +146,7 @@ not 18 c_police
 78 clock when a moment later
 10 overpolicing use
 16 gangs use
-75 restaurant setup the dinner plans
+75 restaurant use the dinner plans
 74 rulesecret use
 15 rulesecret use
 58 rulesecret use no credit taken

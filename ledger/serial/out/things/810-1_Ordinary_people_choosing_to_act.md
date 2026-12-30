@@ -5,7 +5,7 @@ Themes. Named code in the ledgers: THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 2 |
-| 800 Theme | 42 |
+| 800 Theme | 45 |
 
 ## 610 Used
 
@@ -32,31 +32,34 @@ Themes. Named code in the ledgers: THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT.
 | 810-1.1.10.800.012 | 10:21 | breaks the order | Tess Whitford |
 | 810-1.1.10.800.013 | 10:23 | goes in | Leah Turner |
 | 810-1.1.10.800.014 | 10:53 | "But a child was being arrested." | Tess Whitford |
-| 810-1.1.12.800.015 | 12:33 |  | The Go Squad |
-| 810-1.1.12.800.016 | 12:69 |  | Tess Whitford |
-| 810-1.1.12.800.017 | 12:165 |  | Ruth Carter |
-| 810-1.1.13.800.018 | 13:239 |  | Ahdia Bacchus |
-| 810-1.1.14b.800.019 | 14b:71 | "They were special because they kept showing up." | Ahdia Bacchus |
-| 810-1.1.15.800.020 | 15:9 | "Real people standing up to corruption" | Ahdia Bacchus |
-| 810-1.1.18.800.021 | 18:85 | "You don't need them. You're trained." | Ruth Carter |
-| 810-1.1.20.800.022 | 20:247 |  | Ruth Carter |
-| 810-1.1.22.800.023 | 22:33 | they hold without powers |  |
-| 810-1.1.22.800.024 | 22:55 |  | The Go Squad |
-| 810-1.1.23.800.025 | 23:211 | "We're not waiting." | The Go Squad |
-| 810-1.1.23.800.026 | 23:219 | "We've been without powers before" | Ben Bukowski |
-| 810-1.1.23.800.027 | 23:223 | "Our city" | Victor Hernandez |
-| 810-1.1.23.800.028 | 23:227 |  | Tess Whitford |
-| 810-1.1.23.800.029 | 23:237 | "nobody else would go without a signature" | The Go Squad |
-| 810-1.1.25.800.030 | 25:65 | "actual heroes" | Ahdia Bacchus |
-| 810-1.1.25.800.031 | 25:73 | "guts and gear and giving a damn" | Ahdia Bacchus |
-| 810-1.1.25.800.032 | 25:77 |  | Ahdia Bacchus |
-| 810-1.1.28.800.033 | 28:107 |  | Colonel Bentley Mack |
-| 810-1.1.29.800.034 | 29:83 | no Seed, only skin | Firas Bacchus |
-| 810-1.1.29.800.035 | 29:149 |  | The Go Squad |
-| 810-1.1.30.800.036 | 30:59 |  | The Go Squad |
-| 810-1.1.30.800.037 | 30:181 | argues the world doesn't need them | Ruth Carter |
-| 810-1.1.30.800.038 | 30:293 | "real, genuine heroes" | The Go Squad |
-| 810-1.1.30.800.039 | 30:301 |  |  |
-| 810-1.1.30.800.040 | 30:303 | "Because there's no one but us" | The Go Squad |
-| 810-1.1.30.800.041 | 30:333 | "we go when nobody else will" | The Go Squad |
-| 810-1.1.30.800.042 | 30:363 |  | Ahdia Bacchus |
+| 810-1.1.11.800.015 | 11:22 |  |  |
+| 810-1.1.11.800.016 | 11:41 |  |  |
+| 810-1.1.12.800.017 | 12:33 |  | The Go Squad |
+| 810-1.1.12.800.018 | 12:69 |  | Tess Whitford |
+| 810-1.1.12.800.019 | 12:165 |  | Ruth Carter |
+| 810-1.1.13.800.020 | 13:225 |  |  |
+| 810-1.1.13.800.021 | 13:239 |  | Ahdia Bacchus |
+| 810-1.1.14b.800.022 | 14b:71 | "They were special because they kept showing up." | Ahdia Bacchus |
+| 810-1.1.15.800.023 | 15:9 | "Real people standing up to corruption" | Ahdia Bacchus |
+| 810-1.1.18.800.024 | 18:85 | "You don't need them. You're trained." | Ruth Carter |
+| 810-1.1.20.800.025 | 20:247 |  | Ruth Carter |
+| 810-1.1.22.800.026 | 22:33 | they hold without powers |  |
+| 810-1.1.22.800.027 | 22:55 |  | The Go Squad |
+| 810-1.1.23.800.028 | 23:211 | "We're not waiting." | The Go Squad |
+| 810-1.1.23.800.029 | 23:219 | "We've been without powers before" | Ben Bukowski |
+| 810-1.1.23.800.030 | 23:223 | "Our city" | Victor Hernandez |
+| 810-1.1.23.800.031 | 23:227 |  | Tess Whitford |
+| 810-1.1.23.800.032 | 23:237 | "nobody else would go without a signature" | The Go Squad |
+| 810-1.1.25.800.033 | 25:65 | "actual heroes" | Ahdia Bacchus |
+| 810-1.1.25.800.034 | 25:73 | "guts and gear and giving a damn" | Ahdia Bacchus |
+| 810-1.1.25.800.035 | 25:77 |  | Ahdia Bacchus |
+| 810-1.1.28.800.036 | 28:107 |  | Colonel Bentley Mack |
+| 810-1.1.29.800.037 | 29:83 | no Seed, only skin | Firas Bacchus |
+| 810-1.1.29.800.038 | 29:149 |  | The Go Squad |
+| 810-1.1.30.800.039 | 30:59 |  | The Go Squad |
+| 810-1.1.30.800.040 | 30:181 | argues the world doesn't need them | Ruth Carter |
+| 810-1.1.30.800.041 | 30:293 | "real, genuine heroes" | The Go Squad |
+| 810-1.1.30.800.042 | 30:301 |  |  |
+| 810-1.1.30.800.043 | 30:303 | "Because there's no one but us" | The Go Squad |
+| 810-1.1.30.800.044 | 30:333 | "we go when nobody else will" | The Go Squad |
+| 810-1.1.30.800.045 | 30:363 |  | Ahdia Bacchus |

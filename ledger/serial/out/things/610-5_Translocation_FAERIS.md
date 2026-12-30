@@ -13,13 +13,13 @@ Abilities: powers. Named code in the ledgers: MEC-FAERIS-TELEPORT.
 
 ## 110 Named
 
-13:11, 13:33, 13:67, 15:29, 15:111, 15:249, 15:291, 20:201
+13:11, 13:33, 13:67, 15:29, 15:111, 15:253, 15:295, 20:201
 
 ## 200 Fact
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 610-5.1.15.200.001 | 15:249 | emergency extraction |  |
+| 610-5.1.15.200.001 | 15:253 | emergency extraction |  |
 | 610-5.1.16.200.002 | 16:79 | goes where she looks |  |
 
 ## 300 Uses ability

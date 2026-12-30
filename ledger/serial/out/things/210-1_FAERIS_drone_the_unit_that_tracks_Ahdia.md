@@ -11,7 +11,6 @@ Tech: FAERIS and its parts. Named code in the ledgers: ITM-FAERIS-DRONE.
 | 500 Relationship | 2 |
 | 600 Acts | 5 |
 | 610 Used | 16 |
-| 630 Setup | 1 |
 | 800 Theme | 1 |
 
 ## 100 On the page
@@ -84,12 +83,6 @@ Tech: FAERIS and its parts. Named code in the ledgers: ITM-FAERIS-DRONE.
 | 210-1.1.23.610.014 | 23:29 |  |  |
 | 210-1.1.23.610.015 | 23:31 |  |  |
 | 210-1.1.25.610.016 | 25:37 |  |  |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 210-1.1.25.630.001 | 25:3 |  |  |
 
 ## 800 Theme
 

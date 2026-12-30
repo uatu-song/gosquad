@@ -16,11 +16,9 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 330 Hand-to-hand move | 10 |
 | 400 Speaks | 72 |
 | 500 Relationship | 16 |
-| 600 Acts | 53 |
+| 600 Acts | 54 |
 | 610 Used | 14 |
 | 620 Knows | 6 |
-| 630 Setup | 1 |
-| 640 Payoff | 1 |
 | 800 Theme | 5 |
 | 860 Makes a joke | 14 |
 
@@ -284,54 +282,55 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-16.1.10.600.003 | 10:44 | ambushed by police, running |  |
 | 100-16.1.12.600.004 | 12:1 | tries to jump high and can't |  |
 | 100-16.1.12.600.005 | 12:3 | mimes the arc |  |
-| 100-16.1.12.600.006 | 12:43 | asks how the cops knew |  |
-| 100-16.1.12.600.007 | 12:47 | accuses someone of a leak | How the police found the squad |
-| 100-16.1.13.600.008 | 13:7 | once tried a wall run on it |  |
-| 100-16.1.16.600.009 | 16:23 | keeps jumping |  |
-| 100-16.1.18.600.010 | 18:1 | delivers the tip |  |
-| 100-16.1.18.600.011 | 18:3 |  |  |
-| 100-16.1.18.600.012 | 18:21 |  |  |
-| 100-16.1.18.600.013 | 18:61 | too late |  |
-| 100-16.1.18.600.014 | 18:91 | sights something |  |
-| 100-16.1.21.600.015 | 21:7 | guesses somebody had the switch |  |
-| 100-16.1.21.600.016 | 21:33 | tries |  |
-| 100-16.1.21.600.017 | 21:93 | stops at the sight |  |
-| 100-16.1.21.600.018 | 21:107 |  |  |
-| 100-16.1.21.600.019 | 21:163 |  |  |
-| 100-16.1.21.600.020 | 21:173 | checks for biometrics |  |
-| 100-16.1.21.600.021 | 21:177 | improvise |  |
-| 100-16.1.21.600.022 | 21:181 | reads the door by hand |  |
-| 100-16.1.21.600.023 | 21:185 | heads upstairs |  |
-| 100-16.1.21.600.024 | 21:211 | warns he's testing her |  |
-| 100-16.1.21.600.025 | 21:227 | coming up |  |
-| 100-16.1.21.600.026 | 21:239 | takes him down |  |
-| 100-16.1.21.600.027 | 21:255 |  |  |
-| 100-16.1.21.600.028 | 21:259 | warns him off |  |
-| 100-16.1.22.600.029 | 22:71 | looks for Ruth on the roofline |  |
-| 100-16.1.22.600.030 | 22:93 | pulled clear | Leah Turner |
-| 100-16.1.22.600.031 | 22:97 | asks for Jericho |  |
-| 100-16.1.22.600.032 | 22:111 | falling | Leah Turner |
-| 100-16.1.22.600.033 | 22:137 |  |  |
-| 100-16.1.22.600.034 | 22:173 | wants to call someone |  |
-| 100-16.1.23.600.035 | 23:7 | wants explanations |  |
-| 100-16.1.23.600.036 | 23:35 | asks who CADENS is |  |
-| 100-16.1.23.600.037 | 23:49 | asks where he's going |  |
-| 100-16.1.23.600.038 | 23:55 | asks who |  |
-| 100-16.1.23.600.039 | 23:97 | asks the odds |  |
-| 100-16.1.23.600.040 | 23:101 |  |  |
-| 100-16.1.23.600.041 | 23:115 | presses |  |
-| 100-16.1.23.600.042 | 23:149 |  |  |
-| 100-16.1.23.600.043 | 23:185 | names the offer |  |
-| 100-16.1.23.600.044 | 23:193 | wants to think |  |
-| 100-16.1.23.600.045 | 23:211 |  |  |
-| 100-16.1.26.600.046 | 26:29 | on the fire escape |  |
-| 100-16.1.28.600.047 | 28:27 | spread out | Victor Hernandez |
-| 100-16.1.28.600.048 | 28:63 | tackles them all clear |  |
-| 100-16.1.28.600.049 | 28:71 |  |  |
-| 100-16.1.30.600.050 | 30:151 |  |  |
-| 100-16.1.30.600.051 | 30:155 |  |  |
-| 100-16.1.30.600.052 | 30:161 |  |  |
-| 100-16.1.30.600.053 | 30:297 |  |  |
+| 100-16.1.12.600.006 | 12:7 | a quarter-mile in one bound |  |
+| 100-16.1.12.600.007 | 12:43 | asks how the cops knew |  |
+| 100-16.1.12.600.008 | 12:47 | accuses someone of a leak | How the police found the squad |
+| 100-16.1.13.600.009 | 13:7 | once tried a wall run on it |  |
+| 100-16.1.16.600.010 | 16:23 | keeps jumping |  |
+| 100-16.1.18.600.011 | 18:1 | delivers the tip |  |
+| 100-16.1.18.600.012 | 18:3 |  |  |
+| 100-16.1.18.600.013 | 18:21 |  |  |
+| 100-16.1.18.600.014 | 18:61 | too late |  |
+| 100-16.1.18.600.015 | 18:91 | sights something |  |
+| 100-16.1.21.600.016 | 21:7 | guesses somebody had the switch |  |
+| 100-16.1.21.600.017 | 21:33 | tries |  |
+| 100-16.1.21.600.018 | 21:93 | stops at the sight |  |
+| 100-16.1.21.600.019 | 21:107 |  |  |
+| 100-16.1.21.600.020 | 21:163 |  |  |
+| 100-16.1.21.600.021 | 21:173 | checks for biometrics |  |
+| 100-16.1.21.600.022 | 21:177 | improvise |  |
+| 100-16.1.21.600.023 | 21:181 | reads the door by hand |  |
+| 100-16.1.21.600.024 | 21:185 | heads upstairs |  |
+| 100-16.1.21.600.025 | 21:211 | warns he's testing her |  |
+| 100-16.1.21.600.026 | 21:227 | coming up |  |
+| 100-16.1.21.600.027 | 21:239 | takes him down |  |
+| 100-16.1.21.600.028 | 21:255 |  |  |
+| 100-16.1.21.600.029 | 21:259 | warns him off |  |
+| 100-16.1.22.600.030 | 22:71 | looks for Ruth on the roofline |  |
+| 100-16.1.22.600.031 | 22:93 | pulled clear | Leah Turner |
+| 100-16.1.22.600.032 | 22:97 | asks for Jericho |  |
+| 100-16.1.22.600.033 | 22:111 | falling | Leah Turner |
+| 100-16.1.22.600.034 | 22:137 |  |  |
+| 100-16.1.22.600.035 | 22:173 | wants to call someone |  |
+| 100-16.1.23.600.036 | 23:7 | wants explanations |  |
+| 100-16.1.23.600.037 | 23:35 | asks who CADENS is |  |
+| 100-16.1.23.600.038 | 23:49 | asks where he's going |  |
+| 100-16.1.23.600.039 | 23:55 | asks who |  |
+| 100-16.1.23.600.040 | 23:97 | asks the odds |  |
+| 100-16.1.23.600.041 | 23:101 |  |  |
+| 100-16.1.23.600.042 | 23:115 | presses |  |
+| 100-16.1.23.600.043 | 23:149 |  |  |
+| 100-16.1.23.600.044 | 23:185 | names the offer |  |
+| 100-16.1.23.600.045 | 23:193 | wants to think |  |
+| 100-16.1.23.600.046 | 23:211 |  |  |
+| 100-16.1.26.600.047 | 26:29 | on the fire escape |  |
+| 100-16.1.28.600.048 | 28:27 | spread out | Victor Hernandez |
+| 100-16.1.28.600.049 | 28:63 | tackles them all clear |  |
+| 100-16.1.28.600.050 | 28:71 |  |  |
+| 100-16.1.30.600.051 | 30:151 |  |  |
+| 100-16.1.30.600.052 | 30:155 |  |  |
+| 100-16.1.30.600.053 | 30:161 |  |  |
+| 100-16.1.30.600.054 | 30:297 |  |  |
 
 ## 610 Used
 
@@ -362,18 +361,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-16.1.22.620.004 | 22:71 | nobody knew where she was |  |
 | 100-16.1.23.620.005 | 23:109 | works out who it is |  |
 | 100-16.1.23.620.006 | 23:111 |  |  |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-16.1.12.630.001 | 12:7 | a quarter-mile in one bound | Night Knight's quarter-mile jump |
-
-## 640 Payoff
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-16.1.12.640.001 | 12:89 |  | The Go Squad's identities are secret |
 
 ## 800 Theme
 

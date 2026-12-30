@@ -6,7 +6,9 @@ Story: lore and world history. Named code in the ledgers: THR-CHOSEN-ONE-LEGEND-
 |---|---|
 | 200 Fact | 7 |
 | 610 Used | 2 |
-| 630 Setup | 4 |
+| 630 Setup planted | 6 |
+| 635 Setup returns | 1 |
+| 640 Pays off | 2 |
 
 ## 200 Fact
 
@@ -27,11 +29,26 @@ Story: lore and world history. Named code in the ledgers: THR-CHOSEN-ONE-LEGEND-
 | 730-3.1.02.610.001 | 2:52 |  |  |
 | 730-3.1.13.610.002 | 13:127 |  |  |
 
-## 630 Setup
+## 630 Setup planted
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 730-3.1.02.630.001 | 2:51 |  |  |
-| 730-3.1.02.630.002 | 2:58 | every few thousand years "something . . . escapes!" | The black hole and what escapes it |
-| 730-3.1.02.630.003 | 2:65 |  |  |
-| 730-3.1.02.630.004 | 2:71 | "Not in this timeline!" |  |
+| 730-3.1.02.630.001 | 2:11 | "the supposed chosen one in the cave" |  |
+| 730-3.1.02.630.002 | 2:13 | "a chosen one must have Maghrebi, too" |  |
+| 730-3.1.02.630.003 | 2:51 | "directly affects our little world" |  |
+| 730-3.1.02.630.004 | 2:58 | "something . . . escapes" (every few thousand years "something . . . escapes!") |  |
+| 730-3.1.02.630.005 | 2:65 | "a victory by the chosen one for the king" |  |
+| 730-3.1.02.630.006 | 2:71 | "revered as gods themselves" ("Not in this timeline!") |  |
+
+## 635 Setup returns
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 730-3.1.02.635.001 | 2:90 | "You thought you were the chosen one" |  |
+
+## 640 Pays off
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 730-3.1.13.640.001 | 13:127 | "seven over the past three millennia" |  |
+| 730-3.1.13.640.002 | 13:129 | "the universe had cast a woman who once cried at a yogurt commercial" |  |

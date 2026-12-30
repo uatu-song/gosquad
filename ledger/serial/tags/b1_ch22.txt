@@ -24,21 +24,20 @@ say 157 robewoman
 27 ben,leah,formation able slings her across the room; leah look crosses in one piece of movement; derby use; leah,parkour able
 29 leah,fighting able heel to the sternum; farguard body hits the wall
 31 ben,victor,formation able back to back; academy use drilled there
-33 unpowered setup they hold without powers; tess feel cold under the pride; laptops3 use; ruth use
+33 tess feel cold under the pride; laptops3 use; ruth use
 35 kain feel not frightened, wants to buy it; tess,whitford bond compares him to her father; kain fact sees people as equipment; kain look chin up; housecams use
 37 smoke3 limit buys a minute; clock when a minute
 39 balcguard act finds a firing position; ben,parkour able runs the paneling; balcguard body through the west glass
 41 moffice look a four-foot hole in the glass; smoke3 use drains out; mansionguards act get their eyes back
-43 unpowered setup "And they kept winning."
-45 squad,fighting able in the clear against rifles; unpowered setup; tess feel can't explain it; armrests use
+45 squad,fighting able in the clear against rifles; tess feel can't explain it; armrests use
 47 victor,leah,ben,formation able; throwguard body thrown and set down; leah,parkour able off the bookcase; leah,armrests use
-49 leah,drape use; drapeguard body blinded; victor,armrests use; armguard body laid out with courtesy; victor,nokill theme; plinth use the case cracks; ben,fighting able bookcase; heart setup; tess know clocks it and loses it
+49 leah,drape use; drapeguard body blinded; victor,armrests use; armguard body laid out with courtesy; victor,nokill theme; plinth use the case cracks; ben,fighting able bookcase; heart use; tess know clocks it and loses it
 51 squad,formation able; squad,nokill theme every gun thrown out the window; mansionguns use
 53 mansionguards feel stop closing
 55 firas,formation use he built it; firas body can't get up the stairs; tess feel proud; squad,ordinary theme; firas,worthy use
 57 kain act stops tracking the fight
-59 kain,heart act looks only at the case; kainheart setup; plinth use
-61 kainheart setup; tess know misreads it as inventory; clock when eleven seconds on the bar
+59 kain,heart act looks only at the case; plinth use
+61 tess know misreads it as inventory; clock when eleven seconds on the bar
 63 victor act warns; mansionguards act fresh men arrive
 65 headguard act headbutts Victor; victor body down on one knee; leah,hostage act takes a hostage; leah,mansionguns use a rifle as leverage; clock when ten seconds
 67 leah,ruth bond calls for Gale
@@ -46,16 +45,16 @@ say 157 robewoman
 71 ben act looks for Ruth on the roofline; ben know nobody knew where she was
 73 leah act asks for help; hostage act fights her grip
 75 knifeguard,knife2 act on Ben; victor act surrenders himself; ben body under the knife; victor body cornered; mansionguns use
-77 tieguard act cuts Kain loose; kain body freed; kainheart setup keeps looking at the plinth; knife2 use; zipties use; kainchair use
+77 tieguard act cuts Kain loose; kain body freed; knife2 use; zipties use; kainchair use
 79 tess act the lights die
 81 clock when one second of dark; mansion use
 83 tess,teleport able five jumps in; elecroom use pulls the breakers; tess body lands badly, stomach late; westlawn use; tess,teleport limit slow, off by a foot
-85 tess,teleport able carries Jericho out; loadingdock use; jericho body on his side, unconscious; jerichoglasses use; tess body tastes pennies; jericho_rescue pay; linencloset use
+85 tess,teleport able carries Jericho out; loadingdock use; jericho body on his side, unconscious; jerichoglasses use; tess body tastes pennies; linencloset use
 87 tess fact four years of going around things; tess,avoid theme "going around was the answer"; tess act on the crown molding; thermgog use; chandelier,desk use
-89 tess know sees Kain at the plinth; kainheart setup; kain act on hands and knees; clock when one second
+89 tess know sees Kain at the plinth; kain act on hands and knees; clock when one second
 91 tess,ben bond picks Ben over the plinth
 93 tess,teleport,fighting able eleven jumps; knifeguard body driven into the carpet; doorway1,doorway2 body knocked down; chandelier use; ben,leah act pulled clear; hostage act left blinking
-95 kainheart setup empty chair, the light changed color; kain act free; plinth use
+95 kain act free; plinth use
 97 ben act asks for Jericho
 99 tess act has him; drives use
 101 ben,drives use downloaded
@@ -77,7 +76,7 @@ say 157 robewoman
 135 firas,squad bond checks on them
 137 ben act
 139 firas act asks for Jericho
-141 tess act reports; jericho body unconscious but breathing; jerichofiles use; loadingdock use; jericho_rescue pay
+141 tess act reports; jericho body unconscious but breathing; jerichofiles use; loadingdock use
 143 robewoman look in her sixties, bathrobe and slippers; robewoman fact in her sixties; robewoman act comes out
 145 robewoman act recognizes them
 147 squad feel speechless; clock when never in four years
@@ -90,19 +89,19 @@ say 157 robewoman
 161 victor feel uneasy
 163 tess feel touched
 165 victor act wants out
-167 heart setup red and gold light; tess know space folding, like hers; tess body feels it in her teeth and shins
+167 heart use red and gold light; tess know space folding, like hers; tess body feels it in her teeth and shins
 169 tess feel alarmed
-171 kain,kainheart pay the Heart sunk in his chest; kain look red-gold chest, flickering eyes, smiling; heart,translocation able folds space through stone; kain act walks through walls; heart fact sold to Tess as a clock; mansion use; kain body bonded with the Heart
+171 kain look red-gold chest, flickering eyes, smiling; heart,translocation able folds space through stone; kain act walks through walls; heart fact sold to Tess as a clock; mansion use; kain body bonded with the Heart
 173 ben act wants to call someone
 175 leah act asks who
 177 tess,instfail theme "The cops who work for him?"; tess,tessphone use; payroll use
 179 tessphone use unknown number
 181 tess act answers
-183 ruth,motto use; rutherisback pay
-185 gloomname setup; tess fact picked the name at nineteen; tess feel moved; clock when four years, picked at nineteen; tess body hands shaking
+183 ruth,motto use
+185 tess fact picked the name at nineteen; tess feel moved; clock when four years, picked at nineteen; tess body hands shaking
 187 ruth act goes on
 189 ruth know saw Kain; ruth act sends help
-191 transport look the size of a bus, invisible, a ramp; ruth,ruthtac wear matte black, armored; rutherisback pay; ruth look full tactical gear
+191 transport look the size of a bus, invisible, a ramp; ruth,ruthtac wear matte black, armored; ruth look full tactical gear
 193 ruth act offers a ride
 # second pass: things on the line that the first pass left out
 7 clutchcam use; kainchair use

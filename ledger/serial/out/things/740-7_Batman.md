@@ -14,4 +14,4 @@ Story: real-world references (films, games, brands, songs, people).
 | 740-7.1.01.610.002 | 1:36 | on patrol |  |
 | 740-7.1.01.610.003 | 1:59 | how he disappears in the movies |  |
 | 740-7.1.05.610.004 | 5:62 |  |  |
-| 740-7.1.15.610.005 | 15:241 |  | Cosplay |
+| 740-7.1.15.610.005 | 15:245 |  | Cosplay |

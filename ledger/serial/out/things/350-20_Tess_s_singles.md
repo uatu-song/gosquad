@@ -6,7 +6,6 @@ Props: personal and household.
 |---|---|
 | 110 Named | 2 |
 | 610 Used | 1 |
-| 640 Payoff | 1 |
 
 ## 110 Named
 
@@ -17,9 +16,3 @@ Props: personal and household.
 | Code | Line | What | With |
 |---|---|---|---|
 | 350-20.1.12.610.001 | 12:57 |  |  |
-
-## 640 Payoff
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-20.1.12.640.001 | 12:57 |  |  |

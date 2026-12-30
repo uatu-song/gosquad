@@ -40,7 +40,7 @@ Craft: humor.
 | 820-7.1.14b.650.028 | 14b:49 | one long-suffering ottoman | The narration, as a joke teller |
 | 820-7.1.14b.650.029 | 14b:59 | wide enough to count fillings by | The narration, as a joke teller |
 | 820-7.1.15.650.030 | 15:89 | pooled their ambitions | The narration, as a joke teller |
-| 820-7.1.15.650.031 | 15:221 | Time travel grammar is confusing | Dr. Ryu Matsuda |
+| 820-7.1.15.650.031 | 15:225 | Time travel grammar is confusing | Dr. Ryu Matsuda |
 | 820-7.1.16.650.032 | 16:65 | relocated like patio furniture | The narration, as a joke teller |
 | 820-7.1.16.650.033 | 16:83 | a targeting ritual | The narration, as a joke teller |
 | 820-7.1.21.650.034 | 21:163 | screaming at a salamander | The narration, as a joke teller |

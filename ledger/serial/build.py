@@ -4,9 +4,9 @@ Tag lines:  '@5-78 key,key'  on the page;   'say 19 ruth[,x]'  speaker override 
             'not 24 key'  the machine matched a name that is not this thing;
             '37 key[,key] concept text; key concept text'."""
 import re,sys,json,glob,os,collections
-H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);import craft;R=os.path.dirname(os.path.dirname(H))
-CON=dict(on=100,named=110,fact=200,look=210,wear=220,body=230,feel=240,able=300,limit=310,say=400,bond=500,act=600,use=610,know=620,setup=630,pay=640,when=700,theme=800)
-CN={100:'On the page',110:'Named',200:'Fact',210:'Looks',220:'Wears',230:'Body',240:'Mind',300:'Uses ability',310:'Ability limit',400:'Speaks',500:'Relationship',600:'Acts',610:'Used',620:'Knows',630:'Setup',640:'Payoff',700:'Time',800:'Theme'}
+H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);import craft,setups;R=os.path.dirname(os.path.dirname(H))
+CON=dict(on=100,named=110,fact=200,look=210,wear=220,body=230,feel=240,able=300,limit=310,say=400,bond=500,act=600,use=610,know=620,when=700,theme=800)
+CN={100:'On the page',110:'Named',200:'Fact',210:'Looks',220:'Wears',230:'Body',240:'Mind',300:'Uses ability',310:'Ability limit',400:'Speaks',500:'Relationship',600:'Acts',610:'Used',620:'Knows',630:'Setup planted',635:'Setup returns',640:'Pays off',700:'Time',800:'Theme'}
 CN.update(craft.CON2)
 PIN=['firas','ruth']+craft.PIN2
 SH={int(a):b.strip() for a,b in re.findall(r'^\| (\d{3}) \| (.+?) \|$',open(H+'/CONVENTIONS.md').read().split('## Concepts')[0],re.M)}
@@ -27,6 +27,7 @@ for l in open(H+'/register.txt'):
     if k in reg:bad.append('DUP KEY '+k)
     if int(s) not in SH:bad.append('SHELF? '+l)
     reg[k]=dict(shelf=int(s),name=n,old=old,al=[a for a in al.split('/') if a])
+setups.register(H,reg,bad)
 CLS=craft.load(H,reg)
 by_old={c:k for k,v in reg.items() for c in v['old'].split()}
 for k,v in reg.items():
@@ -35,13 +36,18 @@ bank=collections.defaultdict(list)
 for l in open(R+'/ledger/DIALOGUE_BANK.jsonl'):
     r=json.loads(l)
     if r.get('book')==1 and r['kind']=='speech': bank[r['chapter'].lstrip('0'),r['line']].append(r)
+TXT={}
+def line(c,n):
+    if c not in TXT:TXT[c]=open(path(c)).read().split('\n')
+    return TXT[c][n-1]
+SU=setups.read(H,reg,CH,line,bad)
 rows=[];cov=[];POV={};CR=[]
 for ci,c in enumerate(CH):
     f=f'{H}/tags/b1_ch{lab(c)}.txt'
     if not os.path.exists(f):continue
     L=[norm(x.rstrip('\n')) for x in open(path(c))]
     body=[i+1 for i,x in enumerate(L) if x.strip() and not x.startswith('<!--') and not re.match(r'(#( |$)|---+$)',x.strip())]
-    seen=set();over={};mine=[];no=set()
+    seen={x[1] for x in SU if x[0]==ci};over={};mine=[];no=set()
     for t in open(f):
         t=norm(t.strip())
         if not t or t[0]=='#':continue
@@ -98,6 +104,7 @@ for ci,c in enumerate(CH):
     if miss:bad.append(f'{c}: no hand code on lines {miss}')
 def pos(x):
     a,b=x.split(':');return CH.index(a),int(b)
+rows+=SU
 rows+=craft.classes(CLS,rows,pos)
 rows.sort(key=lambda r:(r[0],r[1],r[3]))
 first={}
@@ -141,14 +148,16 @@ for k in S:
     v=reg[k]
     if v['shelf']!=cur:
         cur=v['shelf'];us=sorted({o[2] for x in S if reg[x]['shelf']==cur for o in per[x]})
-        t+=['',f'## {cur} {SH[cur]}','']+(['**These totals are one reader\'s picks, not exact counts.** Which lines are a '+{820:'joke',830:'device'}[cur]+' is a judgment, and a second careful reader picks many different ones. Every row listed is a real quote on a real line; the list is not every one there is.',''] if cur in(820,830) else [])+['| Code | Name | First | '+' | '.join(f'{u} {CN[u]}' for u in us)+' |','|---'*(3+len(us))+'|']
+        t+=['',f'## {cur} {SH[cur]}','']+(['**These totals are one reader\'s picks, not exact counts.** Which lines are a '+{810:'theme',820:'joke',830:'device'}[cur]+' is a judgment, and a second careful reader picks many different ones. Every row listed is a real quote on a real line; the list is not every one there is.',''] if cur in(810,820,830) else [])+['| Code | Name | First | '+' | '.join(f'{u} {CN[u]}' for u in us)+' |','|---'*(3+len(us))+'|']
     c=collections.Counter(o[2] for o in per[k]);o=per[k][0]
     t.append(f"| {code(k)} | {v['name']} | {o[3]}:{o[4]} | "+' | '.join(str(c[u] or '') for u in us)+' |')
+t+=['','Concepts 630, 635 and 640 (setups, reminders, payoffs) are one reader\'s picks too; every setup is on one page in SETUPS_AND_PAYOFFS.md.']
 if ZERO:t+=['','## Checked for and not in Book 1','']+[f"- {reg[k]['name']}: 0" for k in ZERO]
 open(H+'/out/BOOK_1_COUNTS.md','w').write('\n'.join(t)+'\n')
 x=[(c,k) for k in S for c in reg[k]['old'].split()]
 open(H+'/out/NAMED_CODES.md','w').write('# Named code to number\n\nThe other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row here.\n\n| Named code | Number | Thing |\n|---|---|---|\n'+''.join(f"| {c} | {code(k)} | {reg[k]['name']} |\n" for c,k in sorted(x)))
 un=[k for k in reg if k not in first]
+print('setups, paid, open, plants, reminders, payoffs:',setups.page(H,out,reg,code,SH))
 print('craft rows',len(CR));print('chapters',len(cov),'rows',len(out),'things',len(S),'| last chapters',cov[-4:])
 if un:print('never appear yet:',un)
 for b in bad:print('!',b)

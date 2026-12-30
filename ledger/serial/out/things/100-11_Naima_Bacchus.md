@@ -13,10 +13,9 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 300 Uses ability | 2 |
 | 400 Speaks | 15 |
 | 500 Relationship | 16 |
-| 600 Acts | 10 |
+| 600 Acts | 11 |
 | 610 Used | 5 |
 | 620 Knows | 1 |
-| 630 Setup | 3 |
 | 800 Theme | 5 |
 | 850 Holds point of view | 1 |
 | 860 Makes a joke | 5 |
@@ -118,16 +117,17 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-11.1.02.600.001 | 2:10 | tell stories | Faraz Bacchus |
-| 100-11.1.02.600.002 | 2:24 | sets the challenge |  |
-| 100-11.1.02.600.003 | 2:27 | judges and timers | Faraz Bacchus |
-| 100-11.1.02.600.004 | 2:29 | starts the race |  |
-| 100-11.1.02.600.005 | 2:35 | sends Firas and Faraz off |  |
-| 100-11.1.02.600.006 | 2:37 | raises the tent poles |  |
-| 100-11.1.02.600.007 | 2:47 | starts dinner |  |
-| 100-11.1.02.600.008 | 2:97 | vanish | Faraz Bacchus |
-| 100-11.1.07.600.009 | 7:31 | calls her "Ahdi" | Ahdia's dream of her mother's kitchen |
-| 100-11.1.07.600.010 | 7:34 | calls her to dinner |  |
+| 100-11.1.02.600.001 | 2:8 | unexplained military ties |  |
+| 100-11.1.02.600.002 | 2:10 | tell stories | Faraz Bacchus |
+| 100-11.1.02.600.003 | 2:24 | sets the challenge |  |
+| 100-11.1.02.600.004 | 2:27 | judges and timers | Faraz Bacchus |
+| 100-11.1.02.600.005 | 2:29 | starts the race |  |
+| 100-11.1.02.600.006 | 2:35 | sends Firas and Faraz off |  |
+| 100-11.1.02.600.007 | 2:37 | raises the tent poles |  |
+| 100-11.1.02.600.008 | 2:47 | starts dinner |  |
+| 100-11.1.02.600.009 | 2:97 | vanish | Faraz Bacchus |
+| 100-11.1.07.600.010 | 7:31 | calls her "Ahdi" | Ahdia's dream of her mother's kitchen |
+| 100-11.1.07.600.011 | 7:34 | calls her to dinner |  |
 
 ## 610 Used
 
@@ -144,14 +144,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-11.1.02.620.001 | 2:34 | Ahdia helped |  |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-11.1.02.630.001 | 2:7 | connections in the military | Faraz Bacchus |
-| 100-11.1.02.630.002 | 2:8 | unexplained military ties | Faraz Bacchus |
-| 100-11.1.02.630.003 | 2:43 | the advice she will carry | Ahdia Bacchus |
 
 ## 800 Theme
 

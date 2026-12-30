@@ -6,9 +6,9 @@ say 47 tess
 say 59 ruth
 say 93 -
 1 ahdia,drone bond sends it off, "your mama"
-3 drone,tess bond settles on her shoulder; tess feel rigid; drone setup
+3 drone,tess bond settles on her shoulder; tess feel rigid
 5 squad feel stare; ahdia look shoulders up, a wave; ahdia feel breaks first; ahdiadead use
-7 ahdia act introduces herself; ahdia fact Firas's big sister; ahdiaalive pay; ahdia feel nervous jokes
+7 ahdia act introduces herself; ahdia fact Firas's big sister; ahdia feel nervous jokes
 9 firas,donttell use still doesn't know; ruth,secrets theme; firas body bandaged
 11 leah feel panicked; leah,ben bond grips his sleeve
 13 victor act
@@ -18,7 +18,7 @@ say 93 -
 21 ruth body bruised throat; ruth know she took the doses; autoinj use; ruth,ahdia bond
 23 ahdia feel jokes
 25 ruth act reads the blood; ahdia body bleeding
-27 ahdia,pushpower act explains she's speeding them up; reddoor pay; fourtanks use
+27 ahdia,pushpower act explains she's speeding them up; fourtanks use
 29 ruth know they are the ones moving fast; pushpower fact the giants are untouched
 31 tess know works it out
 33 ahdia,tess bond
@@ -27,7 +27,7 @@ say 93 -
 39 tess know catches the name CADENS; tess act stands
 41 tess,liebroken act accuses Ruth; tess,ruth bond
 43 tess feel betrayed
-45 tess know Ruth works with CADENS; liebroken pay; liaison use
+45 tess know Ruth works with CADENS; liaison use
 47 tess,ruth bond "You've been lying."; secrets theme
 49 ruth feel caught
 51 victor,rebar use leans on it; victor,ruth bond accuses; victor,secrets theme; victor feel knuckles pale
@@ -37,14 +37,14 @@ say 93 -
 59 ruth act tries
 61 ahdia,ruth bond "It's not her fault"; ahdia body blood at her lip; cadens act approached Ruth
 63 ahdia act starts again
-65 ahdia,secrets theme "I asked her not to."; ahdia,worthy theme; ahdia,ordinary theme "actual heroes"; donttell use; ahdia act; ahdia,avoid use
+65 ahdia,secrets theme "I asked her not to."; ahdia,worthy theme; ahdia,ordinary theme "actual heroes"; donttell use; ahdia act; ahdia,avoid use; depressed theme
 67 ahdia body swaying
 69 ahdia,worthy theme "Like I didn't deserve it."; ahdia,secrets theme
 71 ahdia body blood on her chin
 73 ahdia,ordinary theme "guts and gear and giving a damn"; ahdia fact kept it secret from anger at Firas and shyness; ahdia,firas bond
 75 ahdia feel loses the thread
 77 ahdia,squad bond "even without me"; ahdia,ordinary theme
-79 ben,ruth bond "We trusted you."; liebroken pay
+79 ben,ruth bond "We trusted you."
 81 ruth feel the floor tilt; ruth,squad bond; clock when four years
 83 leah,ruth bond doubts her; leah body holding her ribs
 85 ruth feel loses her voice with them; ruth,squad bond; ruth,secrets theme

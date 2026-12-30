@@ -8,6 +8,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 110 Named | 135 |
 | 200 Fact | 9 |
 | 210 Looks | 4 |
+| 220 Wears | 1 |
 | 230 Body | 23 |
 | 240 Mind | 29 |
 | 300 Uses ability | 19 |
@@ -19,8 +20,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 600 Acts | 44 |
 | 610 Used | 23 |
 | 620 Knows | 2 |
-| 630 Setup | 1 |
-| 640 Payoff | 1 |
 | 800 Theme | 6 |
 | 850 Holds point of view | 1 |
 | 860 Makes a joke | 25 |
@@ -80,6 +79,12 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-20.1.16.210.002 | 16:59 | fingers curled for rebar |  |
 | 100-20.1.18.210.003 | 18:11 | cracks his knuckles |  |
 | 100-20.1.21.210.004 | 21:161 | cracks his knuckles |  |
+
+## 220 Wears
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-20.1.11.220.001 | 11:47 | black tactical gear | Victor's black tactical gear |
 
 ## 230 Body
 
@@ -415,18 +420,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-20.1.12.620.001 | 12:17 | guesses they teleported |  |
 | 100-20.1.23.620.002 | 23:133 | she was asked not to tell |  |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-20.1.04.630.001 | 4:63 | hides his reasons | The Go Squad's identities are secret |
-
-## 640 Payoff
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-20.1.12.640.001 | 12:83 | gives his name | The Go Squad's identities are secret |
 
 ## 800 Theme
 

@@ -47,23 +47,23 @@ say 79 vanmom
 40 leah,tess feel avoid her eyes; leah,tess,avoid theme; tess act squashes an imaginary bug
 41 leah act names it reluctantly
 42 ruth act makes them talk about it; rocketmystery use
-43 tess,meds use raised her dose; tess body panic attacks; tess,avoid theme "I can't think about it"
+43 tess,meds use raised her dose; tess body panic attacks; tess,avoid theme "I can't think about it"; depressed theme
 44 ruth feel sorry; ruth,tess bond
 45 leah,tess bond comforts her
-46 ruth,avoid theme "we all just wanted to accept it"; rocketmystery setup; rocket use; smoke1 use suspected; ruth feel searching
+46 ruth,avoid theme "we all just wanted to accept it"; rocket use; smoke1 use suspected; ruth feel searching
 47 squad feel silent
 48 tess act goes street-level alone; tess,squadmasks,belt use; tess,avoid theme; tess act hides her face
 49 leah,tess bond protective; tess fact sensitive; leah,ruth bond scolds her
-50 ruth feel angry with herself; meds use; leah,secretid setup Ruth calls her "Lea"
+50 ruth feel angry with herself; meds use; leah act Ruth calls her "Lea"
 51 leah,ruth bond backs her; tess,avoid theme avoids dealing with things head-on; ruth act had called for backup before going in; rocketmystery use; leah fact deals with things head-on
 52 ruth feel can't let it go; ahdiadead use; tess act takes a spot in the alley
 53 leah know Ahdia is Firas's sister
 54 ruth know saw her shot, then gone; ahdiashot use; ahdiadead use; ruth body was knocked out
 55 leah act offers an explanation; crate use; ahdiashot use
-56 rocketmystery setup none of it makes sense; ruth body head knocked hard; ruth feel
+56 ruth body head knocked hard; ruth feel
 57 leah feel as bewildered as Ruth
 58 tess,radio use reports police
-59 squadcar,minivan use; minivanstop setup; minivanstop act the stop begins
+59 squadcar,minivan use; minivanstop act the stop begins
 60 leah feel jokes
 61 ruth,radio use orders eyes on
 62 tess,gopro use puts it on

@@ -231,17 +231,17 @@ Time: the story clock. Named code in the ledgers: THR-TIMELINE-SINCE-THE-DOCKS.
 | 910-1.1.15.700.219 | 15:61 | thirty hours since he slept |  |
 | 910-1.1.15.700.220 | 15:77 | since the warehouse |  |
 | 910-1.1.15.700.221 | 15:127 | eighteen months at this rate |  |
-| 910-1.1.15.700.222 | 15:131 | decades of study |  |
-| 910-1.1.15.700.223 | 15:139 | the eighteen months |  |
-| 910-1.1.15.700.224 | 15:145 | another hour |  |
-| 910-1.1.15.700.225 | 15:203 | 4 AM |  |
-| 910-1.1.15.700.226 | 15:237 | a freeze for hours |  |
-| 910-1.1.15.700.227 | 15:267 | eighteen months |  |
-| 910-1.1.15.700.228 | 15:283 | another year, maybe more |  |
-| 910-1.1.15.700.229 | 15:287 | one hour |  |
-| 910-1.1.15.700.230 | 15:291 | training starts tomorrow |  |
-| 910-1.1.15.700.231 | 15:295 | evening |  |
-| 910-1.1.15.700.232 | 15:339 | one day |  |
+| 910-1.1.15.700.222 | 15:131 | decades of study; "that night" |  |
+| 910-1.1.15.700.223 | 15:143 | the eighteen months |  |
+| 910-1.1.15.700.224 | 15:149 | another hour |  |
+| 910-1.1.15.700.225 | 15:207 | 4 AM |  |
+| 910-1.1.15.700.226 | 15:241 | a freeze for hours |  |
+| 910-1.1.15.700.227 | 15:271 | eighteen months |  |
+| 910-1.1.15.700.228 | 15:287 | another year, maybe more |  |
+| 910-1.1.15.700.229 | 15:291 | one hour |  |
+| 910-1.1.15.700.230 | 15:295 | training starts tomorrow |  |
+| 910-1.1.15.700.231 | 15:299 | evening |  |
+| 910-1.1.15.700.232 | 15:343 | one day |  |
 | 910-1.1.16.700.233 | 16:1 | twelve-hour shifts |  |
 | 910-1.1.16.700.234 | 16:3 | days blur |  |
 | 910-1.1.16.700.235 | 16:9 | a week, with a deadline |  |

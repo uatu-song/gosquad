@@ -7,7 +7,9 @@ Places: city and public.
 | 200 Fact | 1 |
 | 230 Body | 4 |
 | 610 Used | 8 |
-| 630 Setup | 1 |
+| 630 Setup planted | 3 |
+| 635 Setup returns | 2 |
+| 640 Pays off | 1 |
 
 ## 200 Fact
 
@@ -37,8 +39,23 @@ Places: city and public.
 | 410-42.1.28.610.007 | 28:165 |  |  |
 | 410-42.1.29.610.008 | 29:61 |  |  |
 
-## 630 Setup
+## 630 Setup planted
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 410-42.1.28.630.001 | 28:169 | about to fall |  |
+| 410-42.1.28.630.001 | 28:165 | "past it, at the bank" |  |
+| 410-42.1.28.630.002 | 28:167 | "It was leaning" |  |
+| 410-42.1.28.630.003 | 28:169 | "It was going to come down" (about to fall) |  |
+
+## 635 Setup returns
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 410-42.1.29.635.001 | 29:1 | "The bank leaned another degree" |  |
+| 410-42.1.29.635.002 | 29:19 | "The rest of it went under the bank" |  |
+
+## 640 Pays off
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 410-42.1.29.640.001 | 29:183 | "The bank groaned. It held" |  |

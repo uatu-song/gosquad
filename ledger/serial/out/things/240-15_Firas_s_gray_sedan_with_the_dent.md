@@ -8,7 +8,8 @@ Tech: vehicles. Named code in the ledgers: ITM-FIRAS-SEDAN, SEC-FIRAS-IS-THE-DRI
 | 230 Body | 1 |
 | 600 Acts | 3 |
 | 610 Used | 6 |
-| 630 Setup | 1 |
+| 630 Setup planted | 2 |
+| 640 Pays off | 1 |
 
 ## 210 Looks
 
@@ -41,8 +42,15 @@ Tech: vehicles. Named code in the ledgers: ITM-FIRAS-SEDAN, SEC-FIRAS-IS-THE-DRI
 | 240-15.1.26.610.005 | 26:141 |  |  |
 | 240-15.1.26.610.006 | 26:187 | steam and glass |  |
 
-## 630 Setup
+## 630 Setup planted
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 240-15.1.26.630.001 | 26:45 | coming fast |  |
+| 240-15.1.26.630.001 | 26:45 | "the dent in the front quarter panel" (coming fast) |  |
+| 240-15.1.26.630.002 | 26:99 | "a front-quarter dent nobody had ever gotten around to fixing" |  |
+
+## 640 Pays off
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 240-15.1.26.640.001 | 26:109 | "The sedan jumped a ramp from broken asphalt and crushed into him" |  |

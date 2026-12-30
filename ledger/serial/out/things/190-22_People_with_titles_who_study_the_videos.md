@@ -4,10 +4,10 @@ Groups with no countable members (crowds, squads of police).
 
 | Concept | Book 1 count |
 |---|---|
-| 630 Setup | 1 |
+| 600 Acts | 1 |
 
-## 630 Setup
+## 600 Acts
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 190-22.1.16.630.001 | 16:157 | study the videos |  |
+| 190-22.1.16.600.001 | 16:157 | study the videos |  |

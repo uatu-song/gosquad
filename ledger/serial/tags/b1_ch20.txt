@@ -9,7 +9,7 @@
 15 ruth feel mostly fine; ruth act running three words behind
 17 mainlab use; ryubadge use
 19 mainlab look sixty feet back, leaded glass; benches use four; isotopes use; ruth fact three years of grant applications, never got one; ruth feel
-21 readydesk setup kept ready for her; ruth,watched theme
+21 readydesk use kept ready for her; ruth,watched theme
 23 ryu act offers full access; mainlab use; ryu feel nervous
 25 ruth act asks for the data
 27 ahdia body threads through her, thin at the fingertips; seedspread use; holodisplays use; ruth act walks around the model
@@ -24,7 +24,7 @@
 45 ruth fact built it in stolen hours; cr7 fact never approved; ruth,instfail theme
 47 ryu act offers resources
 49 ruth feel takes in the benches; ryu look waiting; benches use
-51 cr7tv setup must change the isotope ratios; ruth,medicine able; cr7tv limit too much speeds the transformation; isotopes use
+51 ruth,medicine able; cr7tv limit too much speeds the transformation; isotopes use
 53 ryu,handling able can make it in hours; isotopes use; clock when a test batch in hours
 55 ruth feel surprised
 57 cadens fact doesn't wait for grant approval
@@ -54,26 +54,26 @@
 107 ruth,secrets theme didn't tell the administrators; ruth,medicine able the art of dosing; ruth fact; benches use
 109 ryu,ruth bond "That's why we needed you."
 111 ruth act asks why CADENS needs Ahdia
-113 cadens setup cosmic threats, dimensional breaches; ahdia fact maybe the only Temporalist who can stop them
+113 cadens use cosmic threats, dimensional breaches; ahdia fact maybe the only Temporalist who can stop them
 115 ruth act asks if she dies
-117 faerislearn setup; ryu act
+117 ryu act
 119 ruth,ahdia bond "she's my friend"; ruth,worthy theme; cr7tv use in her fist
 121 ryu,ruth bond believes in her
 125 ryu act shows her one more thing
 127 dronechamber look padded floor, observation window; testdummy use; dronetest use; foldedrifle use
 129 ryu,dronetest use
 131 dronetest,dilation able two-meter sleeve, arm travels four times its hinge; testdummy use; ruth act reads the numbers twice
-133 faerislearn setup no Ahdia needed; ryu know
+133 ryu know
 135 ruth feel startled
 137 faerislearn fact ten percent effectiveness; faeris fact learning from Ahdia on its own
 139 ruth act asks how long
 141 faerislearn fact fifty percent in six months, full in a year or eighteen months; clock when three days so far
-143 ruth know the team would keep its powers after Ahdia dies; faerislearn setup
+143 ruth know the team would keep its powers after Ahdia dies
 145 ryu act
-147 faerisaware setup "They're becoming sentient"; ruth know
-149 ryu act hedges; faerisaware setup
+147 ruth know
+149 ryu act hedges
 151 ruth act asks what happens then
-153 faerislearn setup finding better methods than hers; ryu feel unsure
+153 ryu feel unsure
 155 ruth feel skeptical
 157 ryu act
 159 ruth act asks if Ahdia knows
@@ -81,9 +81,9 @@
 163 ruth know she won't stop
 165 ryu act turns it on her
 167 ruth,nofix theme "I wouldn't."; squad act searching the docks for her body; ruth fact stays past her shifts
-169 dronetest,faerisaware setup turns to face them
+169 dronetest use turns to face them
 171 ruth act asks
-173 faerisaware setup aware of its surroundings; clock when not yesterday
+173 clock when not yesterday
 175 ryu feel uneasy; ryutablet use
 177 ryu act takes her to medical
 181 patientroom look white ceiling, no water stain; ahdia act wakes
@@ -109,7 +109,7 @@
 221 ahdia feel withdrawn
 223 ahdia,worthy theme "If I'm not useful, what am I?"
 225 ruth act lets her answer it herself
-227 ahdia,avoid theme hides from being a person; ahdia fact no job, twelve hours of TV, gas station food; ahdia,worthy theme
+227 ahdia,avoid theme hides from being a person; ahdia fact no job, twelve hours of TV, gas station food; ahdia,worthy theme; depressed theme
 229 ruth act asks "Just what?"
 231 ahdia,worthy theme "Nothing."
 233 ruth,worthy theme; ruth,hope theme dying to give them hope; ahdia fact has saved every one of them; ruth,ahdia bond; clock when months
@@ -131,7 +131,7 @@
 265 ruth,worthy theme "Because you're worth saving."; ruth,ahdia bond
 267 ahdia feel no answer
 269 ahdia,worthy theme
-271 teachworth setup; ruth,worthy theme; ruth,ahdia bond
+271 ruth,worthy theme; ruth,ahdia bond
 273 ahdia act asks how long
 275 ruth,cr7tv use first dose given; clock when a few hours, then every three weeks; ivline use
 277 ahdia feel resigned
@@ -142,7 +142,7 @@
 287 ahdia act stops her
 289 ahdia act
 291 ruth act waits
-293 donttell setup; ahdia,secrets theme "Don't tell him"; ahdia,firas bond
+293 ahdia,secrets theme "Don't tell him"; ahdia,firas bond
 295 ruth,donttell know keeps it, doesn't ask who; ahdia feel waiting; ahdia body outcome unknown; clock when a few hours to know; quietmachines use
 # second pass: things on the line that the first pass left out
 25 seedspread use

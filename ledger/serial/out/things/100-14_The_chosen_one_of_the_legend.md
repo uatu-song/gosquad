@@ -9,7 +9,6 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 230 Body | 1 |
 | 300 Uses ability | 2 |
 | 610 Used | 1 |
-| 630 Setup | 1 |
 | 800 Theme | 2 |
 
 ## 110 Named
@@ -41,12 +40,6 @@ People, one number each, named or not (thugs, bystanders, voices).
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-14.1.02.610.001 | 2:90 | teases her as the chosen one | Firas Bacchus |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-14.1.02.630.001 | 2:90 | "You thought you were the chosen one" | Ahdia Bacchus |
 
 ## 800 Theme
 

@@ -9,10 +9,8 @@ Props: artifacts. Named code in the ledgers: MEC-TAMOIS-HEART, ITM-TAMOIS-HEART,
 | 210 Looks | 4 |
 | 300 Uses ability | 1 |
 | 600 Acts | 1 |
-| 610 Used | 21 |
+| 610 Used | 26 |
 | 620 Knows | 2 |
-| 630 Setup | 6 |
-| 640 Payoff | 1 |
 
 ## 110 Named
 
@@ -64,23 +62,28 @@ Props: artifacts. Named code in the ledgers: MEC-TAMOIS-HEART, ITM-TAMOIS-HEART,
 | 320-7.1.17.610.002 | 17:241 |  |  |
 | 320-7.1.17.610.003 | 17:281 |  |  |
 | 320-7.1.21.610.004 | 21:15 | "The Tamois Heart" |  |
-| 320-7.1.21.610.005 | 21:241 |  |  |
-| 320-7.1.22.610.006 | 22:5 | lit in its case | The plinth and case |
-| 320-7.1.22.610.007 | 22:95 | the light changed color |  |
-| 320-7.1.23.610.008 | 23:41 | integrated | Harding Kain |
-| 320-7.1.23.610.009 | 23:57 |  |  |
-| 320-7.1.23.610.010 | 23:65 |  |  |
-| 320-7.1.24.610.011 | 24:69 |  | Harding Kain |
-| 320-7.1.26.610.012 | 26:5 |  |  |
-| 320-7.1.27.610.013 | 27:25 |  | Harding Kain |
-| 320-7.1.27.610.014 | 27:53 | takes its fee |  |
-| 320-7.1.28.610.015 | 28:129 |  |  |
-| 320-7.1.28.610.016 | 28:163 | collapsing |  |
-| 320-7.1.30.610.017 | 30:51 |  |  |
-| 320-7.1.30.610.018 | 30:251 |  |  |
-| 320-7.1.30.610.019 | 30:397 |  |  |
-| 320-7.1.30.610.020 | 30:409 |  |  |
-| 320-7.1.30.610.021 | 30:411 |  |  |
+| 320-7.1.21.610.005 | 21:175 | warmth on a slow pulse |  |
+| 320-7.1.21.610.006 | 21:241 |  |  |
+| 320-7.1.21.610.007 | 21:257 |  |  |
+| 320-7.1.22.610.008 | 22:5 | lit in its case | The plinth and case |
+| 320-7.1.22.610.009 | 22:49 |  |  |
+| 320-7.1.22.610.010 | 22:95 | the light changed color |  |
+| 320-7.1.22.610.011 | 22:167 | red and gold light |  |
+| 320-7.1.23.610.012 | 23:41 | integrated | Harding Kain |
+| 320-7.1.23.610.013 | 23:57 |  |  |
+| 320-7.1.23.610.014 | 23:65 |  |  |
+| 320-7.1.24.610.015 | 24:69 |  | Harding Kain |
+| 320-7.1.26.610.016 | 26:5 |  |  |
+| 320-7.1.27.610.017 | 27:25 |  | Harding Kain |
+| 320-7.1.27.610.018 | 27:29 | whole again |  |
+| 320-7.1.27.610.019 | 27:53 | takes its fee |  |
+| 320-7.1.28.610.020 | 28:129 |  |  |
+| 320-7.1.28.610.021 | 28:163 | collapsing |  |
+| 320-7.1.30.610.022 | 30:51 |  |  |
+| 320-7.1.30.610.023 | 30:251 |  |  |
+| 320-7.1.30.610.024 | 30:397 |  |  |
+| 320-7.1.30.610.025 | 30:409 |  |  |
+| 320-7.1.30.610.026 | 30:411 |  |  |
 
 ## 620 Knows
 
@@ -88,20 +91,3 @@ Props: artifacts. Named code in the ledgers: MEC-TAMOIS-HEART, ITM-TAMOIS-HEART,
 |---|---|---|---|
 | 320-7.1.17.620.001 | 17:255 | he has it | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
 | 320-7.1.17.620.002 | 17:265 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 320-7.1.21.630.001 | 21:175 | warmth on a slow pulse |  |
-| 320-7.1.21.630.002 | 21:257 |  |  |
-| 320-7.1.22.630.003 | 22:49 |  |  |
-| 320-7.1.22.630.004 | 22:167 | red and gold light |  |
-| 320-7.1.23.630.005 | 23:41 | "the things that left them here" |  |
-| 320-7.1.23.630.006 | 23:79 |  |  |
-
-## 640 Payoff
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 320-7.1.27.640.001 | 27:29 | whole again |  |

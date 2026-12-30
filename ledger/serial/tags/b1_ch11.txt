@@ -7,9 +7,9 @@ say 40 swatlead
 say 42 swatlead
 say 48 swatyell
 5 clock when the same night
-6 leah fact faster than Gloom Girl, team-first; tess fact agile, "downright bendy"; helo use goes after Gloom Girl; leah feel partly relieved
+6 leah fact faster than Gloom Girl, team-first; tess fact agile, "downright bendy"; helo use goes after Gloom Girl; leah feel partly relieved; teamfirst theme
 7 leah act runs for a stash; stash fact baseball cap, overalls, bomber coat; firas fact his idea; leah,firas bond had thought it paranoid
-8 leah act cut off by two blockades; ccpd act blockade; academy use training; leah,parkour use "there was always an out"
+8 leah act cut off by two blockades; ccpd act blockade; academy use training; leah,parkour use "there was always an out"; hope theme
 9 leah,parkour able over the fence from a hole the size of a Coke can; site use
 10 leah,parkour able rolls down the hill; leah act trapped by a twenty foot wall; site look twenty foot sheer wall, concrete floor on girders
 11 sitecops act come in with flashlights; leah,stealth able
@@ -23,7 +23,7 @@ say 48 swatyell
 19 flashcop,flashbang use rolls it
 20 leah,parkour able kicks it back; flashbang use; leah fact knows grenade timing
 21 leah body ears ringing; flashcop act dives; flashbang use goes off
-22 leah feel accepts going down fighting; sitecops act ten flashlights left; sitecops,instfail theme lethal force; leah,parkour able kip-up
+22 leah feel accepts going down fighting; sitecops act ten flashlights left; sitecops,instfail theme lethal force; leah,parkour able kip-up; ordinary theme
 23 shootercop,copguns use; leah body shot in the armor under the right clavicle; leaharmor use; leah feel knows it's over
 24 victor act arrives; leah body catching her breath; rebar,smoke1 use
 25 leah,irgoggles use; victor,fighting,rebar able fluid successive strikes; leah know it's Crimson
@@ -42,18 +42,18 @@ say 48 swatyell
 38 victor,leah bond stands between her and the cops
 39 swatteam,swatguns use; swat act file onto the roof; victor act hands up
 40 swatlead act orders kneel
-41 victor,leah bond agree to go down fighting; victor act doesn't move
+41 victor,leah bond agree to go down fighting; victor act doesn't move; teamfirst theme; ordinary theme
 42 swatlead,swatguns use muzzle in his face
 43 victor,fighting able deflects the muzzle, jabs the throat; swatlead body throat hit, knee broken; leah,fighting able kicks his knee; swatguns use fires once; victor body ears ringing
 44 swatteam act pull their triggers
-45 gunsfail setup none of the weapons fire; victor,fighting able sidekick; swatguns use dead
-46 superkick setup kicked clear to the next building; victor,strength able; swatfar body kicked off the roof
-47 swatteam feel frozen; victor look "a normal looking dude in black tactical gear"; victor feel shocked; swatfar body writhing a block away
+45 victor,fighting able sidekick; swatguns use dead
+46 victor,strength able; swatfar body kicked off the roof
+47 swatteam feel frozen; victor look "a normal looking dude in black tactical gear"; victor feel shocked; swatfar body writhing a block away; victorgear,victor wear black tactical gear
 48 swatyell act orders fire
-49 victor,strength able kicks one into a crater; swatcrater body driven into the ground; gunsfail setup; swatguns use dead
-50 leah,strength able charges two through the ledge; swatpair1,swatpair2 body thrown ten yards; victor,strength able; swatup body ten feet into the air; swatteam act retreat; superkick setup; leah,victor feel dumbfounded
+49 victor,strength able kicks one into a crater; swatcrater body driven into the ground; swatguns use dead
+50 leah,strength able charges two through the ledge; swatpair1,swatpair2 body thrown ten yards; victor,strength able; swatup body ten feet into the air; swatteam act retreat; leah,victor feel dumbfounded
 51 leah feel stunned
-52 victor feel jubilant; superkick setup "I'm a freakin' superhero!"; victor act; swatteam act retreat down the fire escape
+52 victor feel jubilant; victor act; swatteam act retreat down the fire escape
 # second pass: things on the line that the first pass left out
 28 smoke1 use
 32 smoke1 use

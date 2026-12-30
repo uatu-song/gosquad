@@ -32,12 +32,12 @@ say 155 -
 59 powersingularity act brightens
 61 pushpower limit too slow alone; bank use
 63 ahdia act opens her left hand
-65 ahdia,timepower able a blue shell holds the edge; bluefield setup; powersingularity use
+65 ahdia,timepower able a blue shell holds the edge; powersingularity use
 67 ahdia,bluefield able both directions at once; ahdia,bothand theme
 69 seed,bluefield limit "the wire was not rated for this"; ahdia,bodycost theme
-71 fissures pay white light in the splits; ahdia body skin opens; seedspread pay
+71 ahdia body skin opens
 73 ahdia body screaming
-75 hall use at the edge of her sight; hallwaysaw setup; ahdia,avoid theme refuses it
+75 hall use at the edge of her sight; ahdia,avoid theme refuses it
 77 firas act hands over hers
 79 firas,ahdia bond
 81 firas,ahdia bond "I'm not losing you again!"
@@ -49,9 +49,9 @@ say 155 -
 93 ahdia act
 95 ahdia,firas bond
 97 firas act
-99 firas,ahdia bond "We do this together."
+99 firas,ahdia bond "We do this together."; teamfirst theme
 101 firas fact never reopens a decision; ahdia know
-103 hiddendose pay; ahdia,autoinj use the eighth, meant for him; ahdia,firas bond; ahdia,secrets theme
+103 ahdia,autoinj use the eighth, meant for him; ahdia,firas bond; ahdia,secrets theme; choice theme
 105 ahdia body can't turn her hand
 107 ahdia body fingers in many places at once; autoinj use
 109 ahdia act
@@ -59,21 +59,21 @@ say 155 -
 113 hall look every door a different color; ahdia act inside it
 115 ahdia body light in the shape of her, older selves overlapping; fissures use
 117 ahdia body no mouth, no lungs
-119 hall fact the doors are lives; ahdia,whatif theme; firas,ahdia bond a door where he lives and she doesn't; warehouse use; ahdia,avoid theme
+119 hall fact the doors are lives; ahdia,whatif theme; firas,ahdia bond a door where he lives and she doesn't; warehouse use; ahdia,avoid theme; depressed theme
 121 bellatrix act turns its attention on her
 123 bellatrix look far and near at once, never human
 125 bellatrix,ahdia bond recognition both ways
 127 ahdia feel full of questions; clock when since the warehouse; warehouse use
-129 bellatrix act acknowledges her and turns away; hallwaysaw setup
+129 bellatrix act acknowledges her and turns away
 131 ahdia act put back
 133 ahdia body torn open and remade; hall use shatters
 135 ahdia body flesh again
 137 ahdia body lungs, knees; mainstreet use
 139 firas act inches from her
-141 firas,autoinj use puts the eighth dose in her; ahdia body sharp pain in the abdomen; hiddendose pay
+141 firas,autoinj use puts the eighth dose in her; ahdia body sharp pain in the abdomen
 143 firas look smiling; firas feel at peace
-145 squad act the chain; ruth,ahdia bond; victor,ruth bond; leah,victor bond; ben,leah bond; tess,ben bond; bus use
-147 squad,ahdia bond hauling
+145 squad act the chain; ruth,ahdia bond; victor,ruth bond; leah,victor bond; ben,leah bond; tess,ben bond; bus use; teamfirst theme
+147 squad,ahdia bond hauling; teamfirst theme
 149 squad,ahdia bond came without being asked; squad,ordinary theme; ahdia,worthy theme
 151 ahdia act
 153 ahdia act tries to stop him; autoinj use
@@ -87,17 +87,17 @@ say 155 -
 169 firas act moves with the space
 171 firas,ahdia bond keeps his eyes on her
 173 firas act looks back once
-175 firasgone pay; firas body absorbed; powersingularity use; ahdia,firas bond
+175 firas body absorbed; powersingularity use; ahdia,firas bond
 177 firas body gone
-179 powersingularity body burned out and gone; pushpower pay
+179 powersingularity body burned out and gone; pushpower use
 181 mainstreet act air slams in, debris falls
 183 bank body holds
 185 squad body collapse in a heap
 187 ruth,ahdia bond never let go; squad,ahdia bond
 189 ahdia,squad bond lets them hold on
 191 mainstreet look a fading scorch, no body; firasgone use
-193 firas,ahdia bond "because he decided she would be"; ahdia,worthy theme; firas,nofix theme; ahdia body alive
-195 ahdia,grief theme; weneedtotalk pay the talk never comes; ahdia,firas bond
+193 firas,ahdia bond "because he decided she would be"; ahdia,worthy theme; firas,nofix theme; ahdia body alive; choice theme
+195 ahdia,grief theme; ahdia,firas bond
 # second pass: things on the line that the first pass left out
 25 ruthtac use
 119 penthouse use

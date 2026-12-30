@@ -5,8 +5,7 @@ Places: city and public.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 1 |
-| 610 Used | 2 |
-| 630 Setup | 1 |
+| 610 Used | 3 |
 
 ## 200 Fact
 
@@ -18,11 +17,6 @@ Places: city and public.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 410-8.1.03.610.001 | 3:10 |  |  |
-| 410-8.1.03.610.002 | 3:17 |  |  |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 410-8.1.01.630.001 | 1:75 | the dinner plans |  |
+| 410-8.1.01.610.001 | 1:75 | the dinner plans |  |
+| 410-8.1.03.610.002 | 3:10 |  |  |
+| 410-8.1.03.610.003 | 3:17 |  |  |

@@ -14,7 +14,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 600 Acts | 21 |
 | 610 Used | 8 |
 | 620 Knows | 6 |
-| 630 Setup | 1 |
 | 800 Theme | 4 |
 | 860 Makes a joke | 7 |
 
@@ -164,12 +163,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-32.1.17.620.004 | 17:39 |  |  |
 | 100-32.1.17.620.005 | 17:59 |  |  |
 | 100-32.1.17.620.006 | 17:155 | something else is helping them |  |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-32.1.12.630.001 | 12:77 | means to track Tess |  |
 
 ## 800 Theme
 

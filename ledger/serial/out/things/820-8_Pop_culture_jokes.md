@@ -65,15 +65,15 @@ Craft: humor.
 | 820-8.1.15.650.053 | 15:71 | guy in the chair | Dr. Ryu Matsuda |
 | 820-8.1.15.650.054 | 15:73 | Homecoming like six times | Ahdia Bacchus |
 | 820-8.1.15.650.055 | 15:75 | eight if you count the time I fell asleep | Dr. Ryu Matsuda |
-| 820-8.1.15.650.056 | 15:163 | superhero aesthetic, huh | Ahdia Bacchus |
-| 820-8.1.15.650.057 | 15:195 | It’s over 9,000 | Ahdia Bacchus |
-| 820-8.1.15.650.058 | 15:199 | I contain multitudes | Ahdia Bacchus |
-| 820-8.1.15.650.059 | 15:203 | anime at 4 AM | Ahdia Bacchus |
-| 820-8.1.15.650.060 | 15:241 | about to brood on a rooftop | Ahdia Bacchus |
-| 820-8.1.15.650.061 | 15:257 | it’s very comic book | Dr. Ryu Matsuda |
-| 820-8.1.15.650.062 | 15:265 | no complaints about the casting | The narration, as a joke teller |
-| 820-8.1.15.650.063 | 15:289 | training montages | Ahdia Bacchus |
-| 820-8.1.15.650.064 | 15:315 | Freeze Frame | Dr. Ryu Matsuda |
+| 820-8.1.15.650.056 | 15:167 | superhero aesthetic, huh | Ahdia Bacchus |
+| 820-8.1.15.650.057 | 15:199 | It’s over 9,000 | Ahdia Bacchus |
+| 820-8.1.15.650.058 | 15:203 | I contain multitudes | Ahdia Bacchus |
+| 820-8.1.15.650.059 | 15:207 | anime at 4 AM | Ahdia Bacchus |
+| 820-8.1.15.650.060 | 15:245 | about to brood on a rooftop | Ahdia Bacchus |
+| 820-8.1.15.650.061 | 15:261 | it’s very comic book | Dr. Ryu Matsuda |
+| 820-8.1.15.650.062 | 15:269 | no complaints about the casting | The narration, as a joke teller |
+| 820-8.1.15.650.063 | 15:293 | training montages | Ahdia Bacchus |
+| 820-8.1.15.650.064 | 15:319 | Freeze Frame | Dr. Ryu Matsuda |
 | 820-8.1.16.650.065 | 16:1 | leaned in to say enhance | The narration, as a joke teller |
 | 820-8.1.16.650.066 | 16:3 | she was also the network | The narration, as a joke teller |
 | 820-8.1.16.650.067 | 16:15 | clicked her heels three times | The narration, as a joke teller |

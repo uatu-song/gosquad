@@ -7,7 +7,8 @@ Story: setups and payoffs. Named code in the ledgers: THR-BACCHUS-PARENTS, SEC-W
 | 200 Fact | 2 |
 | 600 Acts | 2 |
 | 610 Used | 7 |
-| 630 Setup | 3 |
+| 630 Setup planted | 2 |
+| 635 Setup returns | 5 |
 
 ## 200 Fact
 
@@ -35,10 +36,19 @@ Story: setups and payoffs. Named code in the ledgers: THR-BACCHUS-PARENTS, SEC-W
 | 710-4.1.14b.610.006 | 14b:181 |  |  |
 | 710-4.1.14b.610.007 | 14b:183 |  |  |
 
-## 630 Setup
+## 630 Setup planted
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-4.1.02.630.001 | 2:9 | the Army provides the truck | U.S. Army |
-| 710-4.1.02.630.002 | 2:97 | "Mom and dad. They aren't here." |  |
-| 710-4.1.14b.630.003 | 14b:185 | never learned what they found |  |
+| 710-4.1.02.630.001 | 2:9 | "the U.S. Army conveniently provided" (the Army provides the truck) |  |
+| 710-4.1.02.630.002 | 2:97 | "Mom and dad. They aren't here" ("Mom and dad. They aren't here.") |  |
+
+## 635 Setup returns
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-4.1.03.635.001 | 3:8 | "their parents disappeared after a trip they took to Montana" |  |
+| 710-4.1.05.635.002 | 5:67 | "our parents are gone" |  |
+| 710-4.1.14a.635.003 | 14a:17 | "Nineteen years of no rangers" |  |
+| 710-4.1.14b.635.004 | 14b:185 | "We never learned what they found" (never learned what they found) |  |
+| 710-4.1.24.635.005 | 24:19 | "One blue door stood open on Montana" |  |

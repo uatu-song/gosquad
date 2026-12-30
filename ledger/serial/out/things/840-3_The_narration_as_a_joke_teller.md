@@ -249,12 +249,12 @@ Craft: point of view.
 | 840-3.1.15.860.237 | 15:85 | entire federal apparatus shrank | Satire (police, media, politics, bureaucracy), Ahdia Bacchus |
 | 840-3.1.15.860.238 | 15:89 | pooled their ambitions | Absurd image or comparison, Ahdia Bacchus |
 | 840-3.1.15.860.239 | 15:95 | the size of everything | Exaggeration, Ahdia Bacchus |
-| 840-3.1.15.860.240 | 15:151 | located one somewhere behind her | Physical comedy, Ahdia Bacchus |
-| 840-3.1.15.860.241 | 15:179 | efficient and creepy in that order | Deadpan and dry wit, Ahdia Bacchus |
-| 840-3.1.15.860.242 | 15:181 | something urgent to check at a console | Awkwardness, Ahdia Bacchus |
-| 840-3.1.15.860.243 | 15:265 | no complaints about the casting | Pop-culture jokes, Ahdia Bacchus |
-| 840-3.1.15.860.244 | 15:337 | uniquely qualified to certify | Self-deprecating, Ahdia Bacchus |
-| 840-3.1.15.860.245 | 15:339 | but it was doing | Deadpan and dry wit, Ahdia Bacchus |
+| 840-3.1.15.860.240 | 15:155 | located one somewhere behind her | Physical comedy, Ahdia Bacchus |
+| 840-3.1.15.860.241 | 15:183 | efficient and creepy in that order | Deadpan and dry wit, Ahdia Bacchus |
+| 840-3.1.15.860.242 | 15:185 | something urgent to check at a console | Awkwardness, Ahdia Bacchus |
+| 840-3.1.15.860.243 | 15:269 | no complaints about the casting | Pop-culture jokes, Ahdia Bacchus |
+| 840-3.1.15.860.244 | 15:341 | uniquely qualified to certify | Self-deprecating, Ahdia Bacchus |
+| 840-3.1.15.860.245 | 15:343 | but it was doing | Deadpan and dry wit, Ahdia Bacchus |
 | 840-3.1.16.860.246 | 16:1 | leaned in to say enhance | Pop-culture jokes, Ahdia Bacchus |
 | 840-3.1.16.860.247 | 16:1 | seriously undersold the basement | Deadpan and dry wit, Ahdia Bacchus |
 | 840-3.1.16.860.248 | 16:1 | government office building that happened | Satire (police, media, politics, bureaucracy), Ahdia Bacchus |

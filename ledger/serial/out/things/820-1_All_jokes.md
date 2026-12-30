@@ -4,7 +4,7 @@ Craft: humor.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 792 |
+| 650 Occurs | 794 |
 
 ## 650 Occurs
 
@@ -451,354 +451,356 @@ Craft: humor.
 | 820-1.1.15.650.439 | 15:99 | Well, lie there (Awkwardness) | Dr. Ryu Matsuda |
 | 820-1.1.15.650.440 | 15:105 | Not remotely (Deadpan and dry wit) | Ahdia Bacchus |
 | 820-1.1.15.650.441 | 15:107 | Great! That’s (Awkwardness) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.442 | 15:147 | you’re alive, so obviously (Nervous rambling) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.443 | 15:151 | located one somewhere behind her (Physical comedy) | The narration, as a joke teller |
-| 820-1.1.15.650.444 | 15:163 | superhero aesthetic, huh (Sarcasm, Pop-culture jokes) | Ahdia Bacchus |
-| 820-1.1.15.650.445 | 15:179 | efficient and creepy in that order (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.15.650.446 | 15:181 | something urgent to check at a console (Awkwardness) | The narration, as a joke teller |
-| 820-1.1.15.650.447 | 15:191 | your heart rate went up (Banter and teasing) | Ahdia Bacchus |
-| 820-1.1.15.650.448 | 15:193 | I get excited about tech (Awkwardness) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.449 | 15:195 | It’s over 9,000 (Pop-culture jokes, Banter and teasing) | Ahdia Bacchus |
-| 820-1.1.15.650.450 | 15:199 | I contain multitudes (Wordplay and puns, Pop-culture jokes) | Ahdia Bacchus |
-| 820-1.1.15.650.451 | 15:203 | anime at 4 AM (Self-deprecating, Pop-culture jokes) | Ahdia Bacchus |
-| 820-1.1.15.650.452 | 15:205 | raising your clearance level (Banter and teasing) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.453 | 15:209 | I don’t have that authority (Self-deprecating) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.454 | 15:213 | don’t freak out when you see me (Comic irony) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.455 | 15:221 | Time travel grammar is confusing (Absurd image or comparison) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.456 | 15:223 | deeply weird (Comic understatement) | Ahdia Bacchus |
-| 820-1.1.15.650.457 | 15:235 | And I have a cosmic artifact in my chest (Comic irony) | Ahdia Bacchus |
-| 820-1.1.15.650.458 | 15:237 | Sort of (Self-deprecating) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.459 | 15:241 | about to brood on a rooftop (Self-deprecating, Pop-culture jokes) | Ahdia Bacchus |
-| 820-1.1.15.650.460 | 15:247 | Just for dinner (Deadpan and dry wit) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.461 | 15:257 | it’s very comic book (Pop-culture jokes) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.462 | 15:261 | I look ridiculous (Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.15.650.463 | 15:265 | no complaints about the casting (Pop-culture jokes) | The narration, as a joke teller |
-| 820-1.1.15.650.464 | 15:289 | training montages (Pop-culture jokes, Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.15.650.465 | 15:295 | better than the penthouse (Banter and teasing) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.466 | 15:297 | My penthouse has excellent TV (Banter and teasing, Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.15.650.467 | 15:299 | didn’t come from a gas station (Banter and teasing) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.468 | 15:301 | Sold (Banter and teasing) | Ahdia Bacchus |
-| 820-1.1.15.650.469 | 15:315 | Freeze Frame (Wordplay and puns, Pop-culture jokes, Self-deprecating) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.470 | 15:327 | Desperately (Deadpan and dry wit) | Ahdia Bacchus |
-| 820-1.1.15.650.471 | 15:329 | dying slowly (Gallows humor) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.472 | 15:329 | but you’re handling it better (Gallows humor) | Dr. Ryu Matsuda |
-| 820-1.1.15.650.473 | 15:337 | uniquely qualified to certify (Self-deprecating) | The narration, as a joke teller |
-| 820-1.1.15.650.474 | 15:339 | but it was doing (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.16.650.475 | 16:1 | leaned in to say enhance (Pop-culture jokes) | The narration, as a joke teller |
-| 820-1.1.16.650.476 | 16:1 | seriously undersold the basement (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.16.650.477 | 16:1 | government office building that happened (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.16.650.478 | 16:1 | actively hated the human back (Exaggeration) | The narration, as a joke teller |
-| 820-1.1.16.650.479 | 16:3 | she was also the network (Pop-culture jokes) | The narration, as a joke teller |
-| 820-1.1.16.650.480 | 16:7 | Ryu treated as a Tuesday (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.16.650.481 | 16:9 | we don’t like the people who gather here (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.16.650.482 | 16:15 | clicked her heels three times (Pop-culture jokes, Physical comedy) | The narration, as a joke teller |
-| 820-1.1.16.650.483 | 16:15 | landed squarely in Kansas (Pop-culture jokes) | The narration, as a joke teller |
-| 820-1.1.16.650.484 | 16:15 | worked strictly as shoes (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.16.650.485 | 16:17 | paying for every ticket in the house (Gallows humor) | The narration, as a joke teller |
-| 820-1.1.16.650.486 | 16:17 | the man behind the curtain (Pop-culture jokes, Self-deprecating) | The narration, as a joke teller |
-| 820-1.1.16.650.487 | 16:23 | a ceiling he had no business reaching (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.16.650.488 | 16:39 | Much sweatier (Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.16.650.489 | 16:47 | Jean Grey style (Pop-culture jokes) | The narration, as a joke teller |
-| 820-1.1.16.650.490 | 16:47 | dramatic fists (Physical comedy) | The narration, as a joke teller |
-| 820-1.1.16.650.491 | 16:49 | left its chain and met a wall (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.16.650.492 | 16:65 | relocated like patio furniture (Absurd image or comparison) | The narration, as a joke teller |
-| 820-1.1.16.650.493 | 16:67 | set down gently on the gym mats (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.16.650.494 | 16:75 | solemnly, raised her middle finger (Crude, Physical comedy) | The narration, as a joke teller |
-| 820-1.1.16.650.495 | 16:77 | the truest sentence Tess owned (Crude) | The narration, as a joke teller |
-| 820-1.1.16.650.496 | 16:79 | almost respectable (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.16.650.497 | 16:83 | worst night of his career (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.16.650.498 | 16:83 | a targeting ritual (Absurd image or comparison) | The narration, as a joke teller |
-| 820-1.1.16.650.499 | 16:123 | For science (Gallows humor) | Dr. Ryu Matsuda |
-| 820-1.1.16.650.500 | 16:141 | Hong Kong action movie (Pop-culture jokes) | The narration, as a joke teller |
-| 820-1.1.17.650.501 | 17:5 | billed it for monthly (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.17.650.502 | 17:7 | precisely as useful as he cost (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.17.650.503 | 17:11 | the family albums called it grit (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.17.650.504 | 17:13 | serviceable asset, but depreciating (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.17.650.505 | 17:45 | Golf (Comic understatement) | Chief John Whitford |
-| 820-1.1.17.650.506 | 17:45 | Golf (Satire (police, media, politics, bureaucracy)) | Chief John Whitford |
-| 820-1.1.17.650.507 | 17:49 | Montclair Country Club (Satire (police, media, politics, bureaucracy)) | Chief John Whitford |
-| 820-1.1.17.650.508 | 17:51 | He was less than pleased (Comic understatement) | Chief John Whitford |
-| 820-1.1.17.650.509 | 17:55 | After his third whiskey (Deadpan and dry wit) | Chief John Whitford |
-| 820-1.1.17.650.510 | 17:69 | Your ego is showing (Deadpan and dry wit) | Harding Kain |
-| 820-1.1.17.650.511 | 17:71 | parkour enthusiasts can do it better (Comic irony) | Chief John Whitford |
-| 820-1.1.17.650.512 | 17:109 | with any appetite at all (Gallows humor) | The narration, as a joke teller |
-| 820-1.1.17.650.513 | 17:119 | call the theft providence (Gallows humor, Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.17.650.514 | 17:173 | furnish the man’s cage (Gallows humor) | The narration, as a joke teller |
-| 820-1.1.17.650.515 | 17:235 | died billions of years ago (Deadpan and dry wit) | Chief John Whitford |
-| 820-1.1.18.650.516 | 18:13 | I like it when they’re not organized (Deadpan and dry wit) | Tess Whitford |
-| 820-1.1.18.650.517 | 18:31 | Hypothetically (Awkwardness) | Tess Whitford |
-| 820-1.1.18.650.518 | 18:33 | Firas is going to love this (Sarcasm) | Ruth Carter |
-| 820-1.1.18.650.519 | 18:35 | Or kill me (Deadpan and dry wit) | Tess Whitford |
-| 820-1.1.18.650.520 | 18:63 | she had RSVP’d for five (Deadpan and dry wit, Gallows humor) | The narration, as a joke teller |
-| 820-1.1.18.650.521 | 18:65 | managed to sound bored (Comic irony) | The narration, as a joke teller |
-| 820-1.1.18.650.522 | 18:79 | went wherever it went (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.18.650.523 | 18:93 | if he was unlucky (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.18.650.524 | 18:97 | staying clear had never once been Victor’s discipline (Comic irony) | The narration, as a joke teller |
-| 820-1.1.19.650.525 | 19:5 | strictly out of habit (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.19.650.526 | 19:31 | Can’t hold it as steady (Comic understatement) | Ahdia Bacchus |
-| 820-1.1.19.650.527 | 19:33 | Nothing in Ruth’s training (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.19.650.528 | 19:35 | going to be weird (Comic understatement) | Ahdia Bacchus |
-| 820-1.1.19.650.529 | 19:37 | don’t freak out, okay (Awkwardness) | Ahdia Bacchus |
-| 820-1.1.19.650.530 | 19:85 | blood pressure has opinions (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.19.650.531 | 19:111 | a scientist doing fieldwork badly (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.19.650.532 | 19:119 | said something calm about protocols (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.19.650.533 | 19:121 | people with no budget ceiling (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.19.650.534 | 19:123 | when boardrooms are dark (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.19.650.535 | 19:141 | three weeks and a grant application (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.19.650.536 | 19:179 | like a mint on a pillow (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.20.650.537 | 20:1 | the tone other people save for parking garage (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.20.650.538 | 20:3 | kept turning into a jog (Comic irony) | The narration, as a joke teller |
-| 820-1.1.20.650.539 | 20:5 | I’m talking too much (Nervous rambling) | Dr. Ryu Matsuda |
-| 820-1.1.20.650.540 | 20:7 | nearly took his heels off (Physical comedy) | The narration, as a joke teller |
-| 820-1.1.20.650.541 | 20:13 | my mouth tries to catch up (Self-deprecating) | Dr. Ryu Matsuda |
-| 820-1.1.20.650.542 | 20:17 | took two full seconds to decide about him (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.20.650.543 | 20:57 | We don’t wait for grant approval (Deadpan and dry wit) | Dr. Ryu Matsuda |
-| 820-1.1.20.650.544 | 20:97 | Good luck with that (Sarcasm) | Dr. Ryu Matsuda |
-| 820-1.1.20.650.545 | 20:101 | sat on it wrong (Physical comedy) | The narration, as a joke teller |
-| 820-1.1.20.650.546 | 20:181 | no water stain on it (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.20.650.547 | 20:199 | died and came back wrong (Gallows humor, Pop-culture jokes) | Ahdia Bacchus |
-| 820-1.1.20.650.548 | 20:201 | Close (Gallows humor) | Ruth Carter |
-| 820-1.1.20.650.549 | 20:227 | gas station food (Self-deprecating, Gallows humor) | Ahdia Bacchus |
-| 820-1.1.20.650.550 | 20:277 | Then I had weeks anyway (Gallows humor) | Ahdia Bacchus |
-| 820-1.1.21.650.551 | 21:1 | nobody talked about losing their superpowers (Pop-culture jokes, Comic irony) | The narration, as a joke teller |
-| 820-1.1.21.650.552 | 21:3 | either dead or I finally got the guts (Gallows humor) | Tess Whitford |
-| 820-1.1.21.650.553 | 21:3 | She left the cans in frame (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.21.650.554 | 21:5 | Well, most of them (Deadpan and dry wit) | Tess Whitford |
-| 820-1.1.21.650.555 | 21:7 | raised her middle finger at the lens (Crude) | The narration, as a joke teller |
-| 820-1.1.21.650.556 | 21:7 | regular people with really expensive (Self-deprecating) | Tess Whitford |
-| 820-1.1.21.650.557 | 21:11 | pissed at literally everything (Sarcasm) | Tess Whitford |
-| 820-1.1.21.650.558 | 21:15 | whatever cosmic bullshit (Sarcasm) | Tess Whitford |
-| 820-1.1.21.650.559 | 21:17 | Great plan, right (Sarcasm) | Tess Whitford |
-| 820-1.1.21.650.560 | 21:17 | even if I sucked at it (Self-deprecating) | Tess Whitford |
-| 820-1.1.21.650.561 | 21:19 | brave or just idiots (Self-deprecating) | Tess Whitford |
-| 820-1.1.21.650.562 | 21:19 | Probably both (Self-deprecating) | Tess Whitford |
-| 820-1.1.21.650.563 | 21:25 | obviously pretending not to need (Comic irony) | The narration, as a joke teller |
-| 820-1.1.21.650.564 | 21:27 | usual corrupt assholes (Crude) | Ben Bukowski |
-| 820-1.1.21.650.565 | 21:37 | which was cowardice (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.21.650.566 | 21:39 | Playing dress-up (Sarcasm) | Leah Turner |
-| 820-1.1.21.650.567 | 21:43 | tight dress and smile (Sarcasm) | Leah Turner |
-| 820-1.1.21.650.568 | 21:47 | I’m picking the dress (Deadpan and dry wit) | Leah Turner |
-| 820-1.1.21.650.569 | 21:53 | She picked red (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.21.650.570 | 21:57 | clearly a tactical decision (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.21.650.571 | 21:59 | auditioning for a spy movie (Pop-culture jokes) | Leah Turner |
-| 820-1.1.21.650.572 | 21:61 | You look hot (Banter and teasing) | Tess Whitford |
-| 820-1.1.21.650.573 | 21:63 | I look like bait (Self-deprecating) | Leah Turner |
-| 820-1.1.21.650.574 | 21:65 | hot bait (Banter and teasing, Wordplay and puns) | Tess Whitford |
-| 820-1.1.21.650.575 | 21:69 | duh (Banter and teasing) | Tess Whitford |
-| 820-1.1.21.650.576 | 21:71 | with my tits (Crude) | Leah Turner |
-| 820-1.1.21.650.577 | 21:75 | punching cops in the face (Deadpan and dry wit) | Leah Turner |
-| 820-1.1.21.650.578 | 21:77 | after we rescue Jericho (Deadpan and dry wit) | Tess Whitford |
-| 820-1.1.21.650.579 | 21:79 | forgotten what they were for (Comic irony) | The narration, as a joke teller |
-| 820-1.1.21.650.580 | 21:79 | Wow (Awkwardness) | Victor Hernandez |
-| 820-1.1.21.650.581 | 21:81 | Don’t (Banter and teasing) | Leah Turner |
-| 820-1.1.21.650.582 | 21:85 | I know what you’re saying. Don’t (Banter and teasing) | Leah Turner |
-| 820-1.1.21.650.583 | 21:87 | That’s all I’m saying (Awkwardness) | Victor Hernandez |
-| 820-1.1.21.650.584 | 21:89 | seduce a Bond villain (Pop-culture jokes) | Leah Turner |
-| 820-1.1.21.650.585 | 21:91 | Technically you are (Banter and teasing, Deadpan and dry wit) | Victor Hernandez |
-| 820-1.1.21.650.586 | 21:93 | Oh (Awkwardness) | Ben Bukowski |
-| 820-1.1.21.650.587 | 21:95 | Yeah (Banter and teasing) | Victor Hernandez |
-| 820-1.1.21.650.588 | 21:97 | We done objectifying me (Sarcasm) | Leah Turner |
-| 820-1.1.21.650.589 | 21:99 | You’re being weaponized (Wordplay and puns) | Firas Bacchus |
-| 820-1.1.21.650.590 | 21:101 | makes me feel better (Comic irony) | Leah Turner |
-| 820-1.1.21.650.591 | 21:105 | haunting all of you (Gallows humor) | Leah Turner |
-| 820-1.1.21.650.592 | 21:107 | Noted (Deadpan and dry wit) | Ben Bukowski |
-| 820-1.1.21.650.593 | 21:109 | I may be fine with that (Banter and teasing) | Victor Hernandez |
-| 820-1.1.21.650.594 | 21:109 | took a shoe for it (Physical comedy) | The narration, as a joke teller |
-| 820-1.1.21.650.595 | 21:111 | Let’s rob a billionaire (Deadpan and dry wit) | Firas Bacchus |
-| 820-1.1.21.650.596 | 21:123 | one of Ben’s favors (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.21.650.597 | 21:125 | sitting down abruptly (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.21.650.598 | 21:137 | Looking good, by the way (Banter and teasing) | Tess Whitford |
-| 820-1.1.21.650.599 | 21:139 | Feeling like bait (Self-deprecating) | Leah Turner |
-| 820-1.1.21.650.600 | 21:141 | Hot bait (Banter and teasing) | Tess Whitford |
-| 820-1.1.21.650.601 | 21:143 | Not helping (Banter and teasing) | Leah Turner |
-| 820-1.1.21.650.602 | 21:147 | signed it out of his sister’s estate (Comic irony) | The narration, as a joke teller |
-| 820-1.1.21.650.603 | 21:155 | easier than expected (Comic understatement) | Victor Hernandez |
-| 820-1.1.21.650.604 | 21:157 | You’ll jinx it (Banter and teasing) | Ben Bukowski |
-| 820-1.1.21.650.605 | 21:163 | screaming at a salamander (Absurd image or comparison) | The narration, as a joke teller |
-| 820-1.1.21.650.606 | 21:179 | My powers are more, like (Awkwardness, Self-deprecating) | Victor Hernandez |
-| 820-1.1.21.650.607 | 21:189 | past any schedule Tess recognized (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.21.650.608 | 21:195 | He’s so gross (Banter and teasing) | Leah Turner |
-| 820-1.1.21.650.609 | 21:199 | talk your ear off (Satire (police, media, politics, bureaucracy)) | Firas Bacchus |
-| 820-1.1.21.650.610 | 21:201 | I know nothing about art (Self-deprecating) | Leah Turner |
-| 820-1.1.21.650.611 | 21:203 | felt helpful for a second (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.21.650.612 | 21:203 | You know it when you see it (Banter and teasing) | Tess Whitford |
-| 820-1.1.21.650.613 | 21:205 | That’s porn (Crude) | Leah Turner |
-| 820-1.1.21.650.614 | 21:207 | gazing nobly at nothing (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.21.650.615 | 21:207 | It’s . . . magnificent (Sarcasm) | Leah Turner |
-| 820-1.1.21.650.616 | 21:209 | It’s nothing, really (Satire (police, media, politics, bureaucracy)) | Harding Kain |
-| 820-1.1.21.650.617 | 21:215 | refined tastes (Comic irony) | Harding Kain |
-| 820-1.1.21.650.618 | 21:217 | that worked (Comic irony) | Victor Hernandez |
-| 820-1.1.21.650.619 | 21:237 | making me a god (Comic irony) | Harding Kain |
-| 820-1.1.21.650.620 | 21:249 | Sorry about this (Comic understatement) | Leah Turner |
-| 820-1.1.21.650.621 | 21:253 | no photographer had been allowed (Comic irony) | The narration, as a joke teller |
-| 820-1.1.21.650.622 | 21:263 | Concerned citizens (Deadpan and dry wit) | Victor Hernandez |
-| 820-1.1.21.650.623 | 21:267 | TRIOMF executive, diamond heir (Sarcasm) | Leah Turner |
-| 820-1.1.21.650.624 | 21:269 | Yeah, we know (Deadpan and dry wit) | Victor Hernandez |
-| 820-1.1.22.650.625 | 22:7 | turning slowly under his own chandelier (Physical comedy) | The narration, as a joke teller |
-| 820-1.1.22.650.626 | 22:7 | nine-figure obstruction (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.22.650.627 | 22:9 | at whatever speed the casters gave him (Comic irony) | The narration, as a joke teller |
-| 820-1.1.22.650.628 | 22:11 | the only honest cover (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.22.650.629 | 22:19 | nobody at the table had believed her (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.22.650.630 | 22:23 | men walking into furniture (Comic irony) | The narration, as a joke teller |
-| 820-1.1.22.650.631 | 22:25 | walked into a bookcase and said sorry (Physical comedy) | The narration, as a joke teller |
-| 820-1.1.22.650.632 | 22:25 | called the same corner back (Comic irony) | The narration, as a joke teller |
-| 820-1.1.22.650.633 | 22:27 | She had never once seen it done in a gown (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.22.650.634 | 22:29 | the wall behind him did the rest (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.22.650.635 | 22:35 | then he would buy two (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.22.650.636 | 22:35 | at a car dealership (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.22.650.637 | 22:39 | stayed audible longer than she wanted (Gallows humor, Comic understatement) | The narration, as a joke teller |
-| 820-1.1.22.650.638 | 22:47 | it was delivery (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.22.650.639 | 22:49 | wearing his own window (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.22.650.640 | 22:49 | something close to courtesy (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.22.650.641 | 22:73 | Little help (Comic understatement) | Leah Turner |
-| 820-1.1.22.650.642 | 22:77 | the obvious service (Comic irony) | The narration, as a joke teller |
-| 820-1.1.22.650.643 | 22:93 | did not strictly need, and took anyway (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.22.650.644 | 22:115 | refusing the straight line down (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.22.650.645 | 22:123 | asked the alley generally (Comic irony) | The narration, as a joke teller |
-| 820-1.1.22.650.646 | 22:125 | Gloom Girl happened (Deadpan and dry wit) | Ben Bukowski |
-| 820-1.1.22.650.647 | 22:129 | That was fun (Comic irony) | Tess Whitford |
-| 820-1.1.22.650.648 | 22:131 | wrung a pint of fountain (Physical comedy) | The narration, as a joke teller |
-| 820-1.1.22.650.649 | 22:137 | Mostly (Deadpan and dry wit) | Ben Bukowski |
-| 820-1.1.22.650.650 | 22:147 | nobody had ever had to (Comic irony) | The narration, as a joke teller |
-| 820-1.1.22.650.651 | 22:149 | She won’t believe me otherwise (Comic understatement) | The woman in the bathrobe |
-| 820-1.1.22.650.652 | 22:153 | The thing with the guys and the (Comic understatement) | The woman in the bathrobe |
-| 820-1.1.22.650.653 | 22:155 | did what phones do (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.22.650.654 | 22:161 | That was weird (Deadpan and dry wit) | Victor Hernandez |
-| 820-1.1.22.650.655 | 22:163 | That was nice (Deadpan and dry wit) | Tess Whitford |
-| 820-1.1.22.650.656 | 22:171 | patient about it (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.22.650.657 | 22:177 | cops who work for him (Sarcasm) | Tess Whitford |
-| 820-1.1.22.650.658 | 22:185 | once with her mouth full (Self-deprecating) | The narration, as a joke teller |
-| 820-1.1.22.650.659 | 22:193 | Need a ride (Pop-culture jokes) | Ruth Carter |
-| 820-1.1.23.650.660 | 23:1 | useless in the air (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.23.650.661 | 23:5 | Long version or short version (Deadpan and dry wit) | Ruth Carter |
-| 820-1.1.23.650.662 | 23:7 | Medium version (Deadpan and dry wit) | Ben Bukowski |
-| 820-1.1.23.650.663 | 23:45 | A monster with a grudge (Comic irony) | Ruth Carter |
-| 820-1.1.23.650.664 | 23:69 | Enthusiastically (Sarcasm) | Ruth Carter |
-| 820-1.1.23.650.665 | 23:75 | sounds great (Deadpan and dry wit) | Dr. Jericho |
-| 820-1.1.23.650.666 | 23:119 | which nobody is supposed to do (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.23.650.667 | 23:161 | when nobody’s should be (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.23.650.668 | 23:179 | people who hardly looked up (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.23.650.669 | 23:181 | I could get used to this (Banter and teasing) | Leah Turner |
-| 820-1.1.23.650.670 | 23:197 | Hell of a sales pitch (Sarcasm) | Victor Hernandez |
-| 820-1.1.23.650.671 | 23:207 | protocol requires (Satire (police, media, politics, bureaucracy)) | The technician who reports to Bourn |
-| 820-1.1.23.650.672 | 23:215 | Don’t care (Deadpan and dry wit) | Tess Whitford |
-| 820-1.1.23.650.673 | 23:227 | Probably (Gallows humor) | Tess Whitford |
-| 820-1.1.23.650.674 | 23:237 | nobody else would go without a signature (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.24.650.675 | 24:43 | loudly disagreeing with itself (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.24.650.676 | 24:45 | wearing a week without sleep (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.24.650.677 | 24:131 | Or a needle gauge to monitor (Sarcasm) | Ahdia Bacchus |
-| 820-1.1.24.650.678 | 24:165 | running worked again (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.25.650.679 | 25:1 | Go on to your mama (Banter and teasing) | Ahdia Bacchus |
-| 820-1.1.25.650.680 | 25:7 | first-time caller, long-time fan (Awkwardness, Pop-culture jokes) | Ahdia Bacchus |
-| 820-1.1.25.650.681 | 25:11 | We’re dead, right (Gallows humor) | Leah Turner |
-| 820-1.1.25.650.682 | 25:13 | Definitely not (Deadpan and dry wit) | Victor Hernandez |
-| 820-1.1.25.650.683 | 25:17 | you’d be wearing (Banter and teasing) | Victor Hernandez |
-| 820-1.1.25.650.684 | 25:23 | what gave it away (Comic irony) | Ahdia Bacchus |
-| 820-1.1.25.650.685 | 25:25 | you’re here at all for one (Deadpan and dry wit) | Ruth Carter |
-| 820-1.1.25.650.686 | 25:27 | Marky Mark and the Funky Bunch (Pop-culture jokes) | Ahdia Bacchus |
-| 820-1.1.25.650.687 | 25:27 | turns out I could do it all along (Comic irony) | Ahdia Bacchus |
-| 820-1.1.25.650.688 | 25:33 | penny for the pretty lady (Banter and teasing) | Ahdia Bacchus |
-| 820-1.1.25.650.689 | 25:37 | figured out that I could about fifteen minutes ago (Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.25.650.690 | 25:37 | cleaning up their toys (Satire (police, media, politics, bureaucracy)) | Ahdia Bacchus |
-| 820-1.1.25.650.691 | 25:53 | Time’s been weird (Comic understatement) | Ahdia Bacchus |
-| 820-1.1.25.650.692 | 25:57 | Godzilla over there (Pop-culture jokes, Sarcasm) | Ahdia Bacchus |
-| 820-1.1.25.650.693 | 25:57 | trust-issues intervention (Sarcasm) | Ahdia Bacchus |
-| 820-1.1.25.650.694 | 25:65 | couldn’t even leave her apartment for dinner (Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.25.650.695 | 25:69 | screwed up the distribution (Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.25.650.696 | 25:73 | painfully, audaciously, anti-social (Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.25.650.697 | 25:77 | well . . . super (Wordplay and puns) | Ahdia Bacchus |
-| 820-1.1.25.650.698 | 25:89 | I don’t know, make a plan (Comic irony) | Ahdia Bacchus |
-| 820-1.1.25.650.699 | 25:91 | a liar with a plan beat four honest people (Comic irony) | The narration, as a joke teller |
-| 820-1.1.26.650.700 | 26:1 | hospital’s idea of calm (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.26.650.701 | 26:3 | really ought to help her (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.26.650.702 | 26:5 | around the fifteen-foot mark (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.26.650.703 | 26:9 | This is unexpected (Comic understatement) | Harding Kain |
-| 820-1.1.26.650.704 | 26:11 | getting that a lot tonight (Comic understatement) | Ahdia Bacchus |
-| 820-1.1.26.650.705 | 26:13 | badly enough to be interesting (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.26.650.706 | 26:15 | escaped from psychiatric (Sarcasm) | Harding Kain |
-| 820-1.1.26.650.707 | 26:15 | with that fashion choice (Sarcasm) | Harding Kain |
-| 820-1.1.26.650.708 | 26:17 | small model’s turn, badly (Physical comedy) | The narration, as a joke teller |
-| 820-1.1.26.650.709 | 26:19 | hospital chic (Self-deprecating, Wordplay and puns) | Ahdia Bacchus |
-| 820-1.1.26.650.710 | 26:23 | smear on warehouse concrete (Gallows humor) | Harding Kain |
-| 820-1.1.26.650.711 | 26:25 | I got better (Pop-culture jokes, Comic understatement) | Ahdia Bacchus |
-| 820-1.1.26.650.712 | 26:31 | worse Tuesdays (Self-deprecating, Absurd image or comparison) | Ahdia Bacchus |
-| 820-1.1.26.650.713 | 26:31 | make pad thai from scratch (Absurd image or comparison) | Ahdia Bacchus |
-| 820-1.1.26.650.714 | 26:31 | that thing you’re doing with your face (Sarcasm) | Ahdia Bacchus |
-| 820-1.1.26.650.715 | 26:35 | pre-fight banter (Pop-culture jokes, Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.26.650.716 | 26:35 | limited material (Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.26.650.717 | 26:35 | comedic timing (Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.26.650.718 | 26:39 | I’m really, really not (Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.26.650.719 | 26:51 | My feet are cold (Comic understatement, Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.26.650.720 | 26:51 | having a stroke (Self-deprecating, Gallows humor) | Ahdia Bacchus |
-| 820-1.1.26.650.721 | 26:55 | bad fifteen seconds (Comic understatement) | Ahdia Bacchus |
-| 820-1.1.26.650.722 | 26:63 | the kid was already going to miss (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.26.650.723 | 26:67 | the coyote arriving at a wall (Pop-culture jokes, Physical comedy) | The narration, as a joke teller |
-| 820-1.1.26.650.724 | 26:67 | Four very large men ran into each other (Physical comedy) | The narration, as a joke teller |
-| 820-1.1.26.650.725 | 26:69 | somewhere less convenient (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.26.650.726 | 26:75 | in no particular hurry (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.26.650.727 | 26:81 | nothing that size wants lead flying around (Comic irony) | The narration, as a joke teller |
-| 820-1.1.26.650.728 | 26:85 | mostly a problem of levers (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.26.650.729 | 26:89 | entire personality had failed him (Comic irony) | The narration, as a joke teller |
-| 820-1.1.26.650.730 | 26:97 | Not so clever now (Sarcasm) | Harding Kain |
-| 820-1.1.26.650.731 | 26:107 | had . . . enough? (Deadpan and dry wit) | Ahdia Bacchus |
-| 820-1.1.26.650.732 | 26:111 | the idiot driver (Banter and teasing) | The narration, as a joke teller |
-| 820-1.1.26.650.733 | 26:121 | wouldn’t miss a kaiju (Pop-culture jokes, Gallows humor) | The narration, as a joke teller |
-| 820-1.1.26.650.734 | 26:127 | Hey, Ahdia (Comic understatement) | Firas Bacchus |
-| 820-1.1.26.650.735 | 26:129 | Hey, little bro (Comic understatement) | Ahdia Bacchus |
-| 820-1.1.26.650.736 | 26:135 | how fat or skinny you’ve gotten (Banter and teasing, Comic irony) | Ahdia Bacchus |
-| 820-1.1.26.650.737 | 26:141 | driven his car at a kaiju anyway (Comic irony, Pop-culture jokes) | The narration, as a joke teller |
-| 820-1.1.26.650.738 | 26:143 | more polite company (Deadpan and dry wit) | Ahdia Bacchus |
-| 820-1.1.26.650.739 | 26:153 | Stupid, probably (Self-deprecating) | Firas Bacchus |
-| 820-1.1.26.650.740 | 26:155 | the guy who packs a go-bag (Banter and teasing) | Ahdia Bacchus |
-| 820-1.1.26.650.741 | 26:159 | a little ridiculous (Self-deprecating) | The narration, as a joke teller |
-| 820-1.1.26.650.742 | 26:175 | wholly untroubled by the arrangement (Comic irony) | The narration, as a joke teller |
-| 820-1.1.27.650.743 | 27:5 | generally cheap (Gallows humor) | The narration, as a joke teller |
-| 820-1.1.27.650.744 | 27:7 | acquired a costume (Comic irony) | The narration, as a joke teller |
-| 820-1.1.27.650.745 | 27:13 | raised her middle finger (Crude) | The narration, as a joke teller |
-| 820-1.1.27.650.746 | 27:13 | no business standing there (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.27.650.747 | 27:21 | faintly sentimental (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.27.650.748 | 27:45 | It was inefficient of them (Gallows humor) | The narration, as a joke teller |
-| 820-1.1.27.650.749 | 27:47 | Thank you (Comic irony) | Harding Kain |
-| 820-1.1.27.650.750 | 27:49 | courtesy is the cheapest instrument (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.27.650.751 | 27:51 | how to reclaim those fragments (Comic irony) | Harding Kain |
-| 820-1.1.28.650.752 | 28:1 | without any negotiation (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.28.650.753 | 28:49 | almost courteous (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.28.650.754 | 28:85 | he had been dry then (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.28.650.755 | 28:103 | SecDef wanted contingencies (Satire (police, media, politics, bureaucracy)) | Colonel Bentley Mack |
-| 820-1.1.28.650.756 | 28:107 | more important than careers (Deadpan and dry wit) | Colonel Bentley Mack |
-| 820-1.1.30.650.757 | 30:29 | written it up as a result (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.30.650.758 | 30:33 | still not going to mention it (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.30.650.759 | 30:37 | fine, just dandy (Sarcasm) | Ahdia Bacchus |
-| 820-1.1.30.650.760 | 30:47 | arrived stamped and dated (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.30.650.761 | 30:61 | shouldn’t give you ideas (Deadpan and dry wit) | Ahdia Bacchus |
-| 820-1.1.30.650.762 | 30:67 | workplace comedy she had ever watched (Pop-culture jokes) | The narration, as a joke teller |
-| 820-1.1.30.650.763 | 30:69 | guess and theorize (Comic irony) | Ahdia Bacchus |
-| 820-1.1.30.650.764 | 30:99 | booty calling me (Crude, Self-deprecating) | Ahdia Bacchus |
-| 820-1.1.30.650.765 | 30:101 | under your hat (Banter and teasing) | Director Harriet Bourn |
-| 820-1.1.30.650.766 | 30:103 | tracking me anyway (Sarcasm) | Ahdia Bacchus |
-| 820-1.1.30.650.767 | 30:117 | the one she used on cashiers (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.30.650.768 | 30:125 | scream like chicken little (Satire (police, media, politics, bureaucracy)) | Carl Tucker |
-| 820-1.1.30.650.769 | 30:125 | Carl Tucker Tonight (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.30.650.770 | 30:127 | went on talking into the carpet (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.30.650.771 | 30:131 | let us keep the suits (Comic irony) | Victor Hernandez |
-| 820-1.1.30.650.772 | 30:133 | Lot of good it did you (Banter and teasing, Sarcasm) | Leah Turner |
-| 820-1.1.30.650.773 | 30:135 | taken clean off (Comic irony) | Victor Hernandez |
-| 820-1.1.30.650.774 | 30:141 | being bulletproof (Comic irony) | Tess Whitford |
-| 820-1.1.30.650.775 | 30:181 | rooftops in our pajamas (Self-deprecating) | Leah Turner |
-| 820-1.1.30.650.776 | 30:197 | had never once helped (Comic irony) | The narration, as a joke teller |
-| 820-1.1.30.650.777 | 30:203 | Do I seem anxious (Awkwardness) | Dr. Ryu Matsuda |
-| 820-1.1.30.650.778 | 30:205 | It’s why I asked (Deadpan and dry wit) | Director Harriet Bourn |
-| 820-1.1.30.650.779 | 30:231 | tactically unsound (Comic understatement) | Dr. Ryu Matsuda |
-| 820-1.1.30.650.780 | 30:263 | patience and restraint (Satire (police, media, politics, bureaucracy)) | Director Harriet Bourn |
-| 820-1.1.30.650.781 | 30:281 | a depressed girl with time powers (Gallows humor) | Director Harriet Bourn |
-| 820-1.1.30.650.782 | 30:311 | getting old ladies safely across (Self-deprecating) | Ruth Carter |
-| 820-1.1.30.650.783 | 30:357 | Go get ’em (Comic understatement) | Ahdia Bacchus |
-| 820-1.1.30.650.784 | 30:359 | without filling in anything (Comic understatement) | The narration, as a joke teller |
-| 820-1.1.30.650.785 | 30:361 | log it, and file it (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.30.650.786 | 30:369 | Grief photographs badly (Gallows humor) | The narration, as a joke teller |
-| 820-1.1.30.650.787 | 30:373 | because the room wanted one (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-| 820-1.1.30.650.788 | 30:375 | which was insured (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.30.650.789 | 30:385 | It came in over. Worth it (Deadpan and dry wit) | The narration, as a joke teller |
-| 820-1.1.30.650.790 | 30:389 | An acceptable loss (Gallows humor) | The narration, as a joke teller |
-| 820-1.1.30.650.791 | 30:405 | I’m living it (Gallows humor) | Harding Kain |
-| 820-1.1.30.650.792 | 30:443 | thin and it was cheap (Gallows humor) | The narration, as a joke teller |
+| 820-1.1.15.650.442 | 15:133 | count the hairs in my nose (Sarcasm) | Ahdia Bacchus |
+| 820-1.1.15.650.443 | 15:133 | peek over his shoulder during the exam (Sarcasm) | Ahdia Bacchus |
+| 820-1.1.15.650.444 | 15:151 | you’re alive, so obviously (Nervous rambling) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.445 | 15:155 | located one somewhere behind her (Physical comedy) | The narration, as a joke teller |
+| 820-1.1.15.650.446 | 15:167 | superhero aesthetic, huh (Sarcasm, Pop-culture jokes) | Ahdia Bacchus |
+| 820-1.1.15.650.447 | 15:183 | efficient and creepy in that order (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.15.650.448 | 15:185 | something urgent to check at a console (Awkwardness) | The narration, as a joke teller |
+| 820-1.1.15.650.449 | 15:195 | your heart rate went up (Banter and teasing) | Ahdia Bacchus |
+| 820-1.1.15.650.450 | 15:197 | I get excited about tech (Awkwardness) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.451 | 15:199 | It’s over 9,000 (Pop-culture jokes, Banter and teasing) | Ahdia Bacchus |
+| 820-1.1.15.650.452 | 15:203 | I contain multitudes (Wordplay and puns, Pop-culture jokes) | Ahdia Bacchus |
+| 820-1.1.15.650.453 | 15:207 | anime at 4 AM (Self-deprecating, Pop-culture jokes) | Ahdia Bacchus |
+| 820-1.1.15.650.454 | 15:209 | raising your clearance level (Banter and teasing) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.455 | 15:213 | I don’t have that authority (Self-deprecating) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.456 | 15:217 | don’t freak out when you see me (Comic irony) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.457 | 15:225 | Time travel grammar is confusing (Absurd image or comparison) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.458 | 15:227 | deeply weird (Comic understatement) | Ahdia Bacchus |
+| 820-1.1.15.650.459 | 15:239 | And I have a cosmic artifact in my chest (Comic irony) | Ahdia Bacchus |
+| 820-1.1.15.650.460 | 15:241 | Sort of (Self-deprecating) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.461 | 15:245 | about to brood on a rooftop (Self-deprecating, Pop-culture jokes) | Ahdia Bacchus |
+| 820-1.1.15.650.462 | 15:251 | Just for dinner (Deadpan and dry wit) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.463 | 15:261 | it’s very comic book (Pop-culture jokes) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.464 | 15:265 | I look ridiculous (Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.15.650.465 | 15:269 | no complaints about the casting (Pop-culture jokes) | The narration, as a joke teller |
+| 820-1.1.15.650.466 | 15:293 | training montages (Pop-culture jokes, Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.15.650.467 | 15:299 | better than the penthouse (Banter and teasing) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.468 | 15:301 | My penthouse has excellent TV (Banter and teasing, Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.15.650.469 | 15:303 | didn’t come from a gas station (Banter and teasing) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.470 | 15:305 | Sold (Banter and teasing) | Ahdia Bacchus |
+| 820-1.1.15.650.471 | 15:319 | Freeze Frame (Wordplay and puns, Pop-culture jokes, Self-deprecating) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.472 | 15:331 | Desperately (Deadpan and dry wit) | Ahdia Bacchus |
+| 820-1.1.15.650.473 | 15:333 | dying slowly (Gallows humor) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.474 | 15:333 | but you’re handling it better (Gallows humor) | Dr. Ryu Matsuda |
+| 820-1.1.15.650.475 | 15:341 | uniquely qualified to certify (Self-deprecating) | The narration, as a joke teller |
+| 820-1.1.15.650.476 | 15:343 | but it was doing (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.16.650.477 | 16:1 | leaned in to say enhance (Pop-culture jokes) | The narration, as a joke teller |
+| 820-1.1.16.650.478 | 16:1 | seriously undersold the basement (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.16.650.479 | 16:1 | government office building that happened (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.16.650.480 | 16:1 | actively hated the human back (Exaggeration) | The narration, as a joke teller |
+| 820-1.1.16.650.481 | 16:3 | she was also the network (Pop-culture jokes) | The narration, as a joke teller |
+| 820-1.1.16.650.482 | 16:7 | Ryu treated as a Tuesday (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.16.650.483 | 16:9 | we don’t like the people who gather here (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.16.650.484 | 16:15 | clicked her heels three times (Pop-culture jokes, Physical comedy) | The narration, as a joke teller |
+| 820-1.1.16.650.485 | 16:15 | landed squarely in Kansas (Pop-culture jokes) | The narration, as a joke teller |
+| 820-1.1.16.650.486 | 16:15 | worked strictly as shoes (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.16.650.487 | 16:17 | paying for every ticket in the house (Gallows humor) | The narration, as a joke teller |
+| 820-1.1.16.650.488 | 16:17 | the man behind the curtain (Pop-culture jokes, Self-deprecating) | The narration, as a joke teller |
+| 820-1.1.16.650.489 | 16:23 | a ceiling he had no business reaching (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.16.650.490 | 16:39 | Much sweatier (Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.16.650.491 | 16:47 | Jean Grey style (Pop-culture jokes) | The narration, as a joke teller |
+| 820-1.1.16.650.492 | 16:47 | dramatic fists (Physical comedy) | The narration, as a joke teller |
+| 820-1.1.16.650.493 | 16:49 | left its chain and met a wall (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.16.650.494 | 16:65 | relocated like patio furniture (Absurd image or comparison) | The narration, as a joke teller |
+| 820-1.1.16.650.495 | 16:67 | set down gently on the gym mats (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.16.650.496 | 16:75 | solemnly, raised her middle finger (Crude, Physical comedy) | The narration, as a joke teller |
+| 820-1.1.16.650.497 | 16:77 | the truest sentence Tess owned (Crude) | The narration, as a joke teller |
+| 820-1.1.16.650.498 | 16:79 | almost respectable (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.16.650.499 | 16:83 | worst night of his career (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.16.650.500 | 16:83 | a targeting ritual (Absurd image or comparison) | The narration, as a joke teller |
+| 820-1.1.16.650.501 | 16:123 | For science (Gallows humor) | Dr. Ryu Matsuda |
+| 820-1.1.16.650.502 | 16:141 | Hong Kong action movie (Pop-culture jokes) | The narration, as a joke teller |
+| 820-1.1.17.650.503 | 17:5 | billed it for monthly (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.17.650.504 | 17:7 | precisely as useful as he cost (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.17.650.505 | 17:11 | the family albums called it grit (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.17.650.506 | 17:13 | serviceable asset, but depreciating (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.17.650.507 | 17:45 | Golf (Comic understatement) | Chief John Whitford |
+| 820-1.1.17.650.508 | 17:45 | Golf (Satire (police, media, politics, bureaucracy)) | Chief John Whitford |
+| 820-1.1.17.650.509 | 17:49 | Montclair Country Club (Satire (police, media, politics, bureaucracy)) | Chief John Whitford |
+| 820-1.1.17.650.510 | 17:51 | He was less than pleased (Comic understatement) | Chief John Whitford |
+| 820-1.1.17.650.511 | 17:55 | After his third whiskey (Deadpan and dry wit) | Chief John Whitford |
+| 820-1.1.17.650.512 | 17:69 | Your ego is showing (Deadpan and dry wit) | Harding Kain |
+| 820-1.1.17.650.513 | 17:71 | parkour enthusiasts can do it better (Comic irony) | Chief John Whitford |
+| 820-1.1.17.650.514 | 17:109 | with any appetite at all (Gallows humor) | The narration, as a joke teller |
+| 820-1.1.17.650.515 | 17:119 | call the theft providence (Gallows humor, Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.17.650.516 | 17:173 | furnish the man’s cage (Gallows humor) | The narration, as a joke teller |
+| 820-1.1.17.650.517 | 17:235 | died billions of years ago (Deadpan and dry wit) | Chief John Whitford |
+| 820-1.1.18.650.518 | 18:13 | I like it when they’re not organized (Deadpan and dry wit) | Tess Whitford |
+| 820-1.1.18.650.519 | 18:31 | Hypothetically (Awkwardness) | Tess Whitford |
+| 820-1.1.18.650.520 | 18:33 | Firas is going to love this (Sarcasm) | Ruth Carter |
+| 820-1.1.18.650.521 | 18:35 | Or kill me (Deadpan and dry wit) | Tess Whitford |
+| 820-1.1.18.650.522 | 18:63 | she had RSVP’d for five (Deadpan and dry wit, Gallows humor) | The narration, as a joke teller |
+| 820-1.1.18.650.523 | 18:65 | managed to sound bored (Comic irony) | The narration, as a joke teller |
+| 820-1.1.18.650.524 | 18:79 | went wherever it went (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.18.650.525 | 18:93 | if he was unlucky (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.18.650.526 | 18:97 | staying clear had never once been Victor’s discipline (Comic irony) | The narration, as a joke teller |
+| 820-1.1.19.650.527 | 19:5 | strictly out of habit (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.19.650.528 | 19:31 | Can’t hold it as steady (Comic understatement) | Ahdia Bacchus |
+| 820-1.1.19.650.529 | 19:33 | Nothing in Ruth’s training (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.19.650.530 | 19:35 | going to be weird (Comic understatement) | Ahdia Bacchus |
+| 820-1.1.19.650.531 | 19:37 | don’t freak out, okay (Awkwardness) | Ahdia Bacchus |
+| 820-1.1.19.650.532 | 19:85 | blood pressure has opinions (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.19.650.533 | 19:111 | a scientist doing fieldwork badly (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.19.650.534 | 19:119 | said something calm about protocols (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.19.650.535 | 19:121 | people with no budget ceiling (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.19.650.536 | 19:123 | when boardrooms are dark (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.19.650.537 | 19:141 | three weeks and a grant application (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.19.650.538 | 19:179 | like a mint on a pillow (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.20.650.539 | 20:1 | the tone other people save for parking garage (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.20.650.540 | 20:3 | kept turning into a jog (Comic irony) | The narration, as a joke teller |
+| 820-1.1.20.650.541 | 20:5 | I’m talking too much (Nervous rambling) | Dr. Ryu Matsuda |
+| 820-1.1.20.650.542 | 20:7 | nearly took his heels off (Physical comedy) | The narration, as a joke teller |
+| 820-1.1.20.650.543 | 20:13 | my mouth tries to catch up (Self-deprecating) | Dr. Ryu Matsuda |
+| 820-1.1.20.650.544 | 20:17 | took two full seconds to decide about him (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.20.650.545 | 20:57 | We don’t wait for grant approval (Deadpan and dry wit) | Dr. Ryu Matsuda |
+| 820-1.1.20.650.546 | 20:97 | Good luck with that (Sarcasm) | Dr. Ryu Matsuda |
+| 820-1.1.20.650.547 | 20:101 | sat on it wrong (Physical comedy) | The narration, as a joke teller |
+| 820-1.1.20.650.548 | 20:181 | no water stain on it (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.20.650.549 | 20:199 | died and came back wrong (Gallows humor, Pop-culture jokes) | Ahdia Bacchus |
+| 820-1.1.20.650.550 | 20:201 | Close (Gallows humor) | Ruth Carter |
+| 820-1.1.20.650.551 | 20:227 | gas station food (Self-deprecating, Gallows humor) | Ahdia Bacchus |
+| 820-1.1.20.650.552 | 20:277 | Then I had weeks anyway (Gallows humor) | Ahdia Bacchus |
+| 820-1.1.21.650.553 | 21:1 | nobody talked about losing their superpowers (Pop-culture jokes, Comic irony) | The narration, as a joke teller |
+| 820-1.1.21.650.554 | 21:3 | either dead or I finally got the guts (Gallows humor) | Tess Whitford |
+| 820-1.1.21.650.555 | 21:3 | She left the cans in frame (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.21.650.556 | 21:5 | Well, most of them (Deadpan and dry wit) | Tess Whitford |
+| 820-1.1.21.650.557 | 21:7 | raised her middle finger at the lens (Crude) | The narration, as a joke teller |
+| 820-1.1.21.650.558 | 21:7 | regular people with really expensive (Self-deprecating) | Tess Whitford |
+| 820-1.1.21.650.559 | 21:11 | pissed at literally everything (Sarcasm) | Tess Whitford |
+| 820-1.1.21.650.560 | 21:15 | whatever cosmic bullshit (Sarcasm) | Tess Whitford |
+| 820-1.1.21.650.561 | 21:17 | Great plan, right (Sarcasm) | Tess Whitford |
+| 820-1.1.21.650.562 | 21:17 | even if I sucked at it (Self-deprecating) | Tess Whitford |
+| 820-1.1.21.650.563 | 21:19 | brave or just idiots (Self-deprecating) | Tess Whitford |
+| 820-1.1.21.650.564 | 21:19 | Probably both (Self-deprecating) | Tess Whitford |
+| 820-1.1.21.650.565 | 21:25 | obviously pretending not to need (Comic irony) | The narration, as a joke teller |
+| 820-1.1.21.650.566 | 21:27 | usual corrupt assholes (Crude) | Ben Bukowski |
+| 820-1.1.21.650.567 | 21:37 | which was cowardice (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.21.650.568 | 21:39 | Playing dress-up (Sarcasm) | Leah Turner |
+| 820-1.1.21.650.569 | 21:43 | tight dress and smile (Sarcasm) | Leah Turner |
+| 820-1.1.21.650.570 | 21:47 | I’m picking the dress (Deadpan and dry wit) | Leah Turner |
+| 820-1.1.21.650.571 | 21:53 | She picked red (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.21.650.572 | 21:57 | clearly a tactical decision (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.21.650.573 | 21:59 | auditioning for a spy movie (Pop-culture jokes) | Leah Turner |
+| 820-1.1.21.650.574 | 21:61 | You look hot (Banter and teasing) | Tess Whitford |
+| 820-1.1.21.650.575 | 21:63 | I look like bait (Self-deprecating) | Leah Turner |
+| 820-1.1.21.650.576 | 21:65 | hot bait (Banter and teasing, Wordplay and puns) | Tess Whitford |
+| 820-1.1.21.650.577 | 21:69 | duh (Banter and teasing) | Tess Whitford |
+| 820-1.1.21.650.578 | 21:71 | with my tits (Crude) | Leah Turner |
+| 820-1.1.21.650.579 | 21:75 | punching cops in the face (Deadpan and dry wit) | Leah Turner |
+| 820-1.1.21.650.580 | 21:77 | after we rescue Jericho (Deadpan and dry wit) | Tess Whitford |
+| 820-1.1.21.650.581 | 21:79 | forgotten what they were for (Comic irony) | The narration, as a joke teller |
+| 820-1.1.21.650.582 | 21:79 | Wow (Awkwardness) | Victor Hernandez |
+| 820-1.1.21.650.583 | 21:81 | Don’t (Banter and teasing) | Leah Turner |
+| 820-1.1.21.650.584 | 21:85 | I know what you’re saying. Don’t (Banter and teasing) | Leah Turner |
+| 820-1.1.21.650.585 | 21:87 | That’s all I’m saying (Awkwardness) | Victor Hernandez |
+| 820-1.1.21.650.586 | 21:89 | seduce a Bond villain (Pop-culture jokes) | Leah Turner |
+| 820-1.1.21.650.587 | 21:91 | Technically you are (Banter and teasing, Deadpan and dry wit) | Victor Hernandez |
+| 820-1.1.21.650.588 | 21:93 | Oh (Awkwardness) | Ben Bukowski |
+| 820-1.1.21.650.589 | 21:95 | Yeah (Banter and teasing) | Victor Hernandez |
+| 820-1.1.21.650.590 | 21:97 | We done objectifying me (Sarcasm) | Leah Turner |
+| 820-1.1.21.650.591 | 21:99 | You’re being weaponized (Wordplay and puns) | Firas Bacchus |
+| 820-1.1.21.650.592 | 21:101 | makes me feel better (Comic irony) | Leah Turner |
+| 820-1.1.21.650.593 | 21:105 | haunting all of you (Gallows humor) | Leah Turner |
+| 820-1.1.21.650.594 | 21:107 | Noted (Deadpan and dry wit) | Ben Bukowski |
+| 820-1.1.21.650.595 | 21:109 | I may be fine with that (Banter and teasing) | Victor Hernandez |
+| 820-1.1.21.650.596 | 21:109 | took a shoe for it (Physical comedy) | The narration, as a joke teller |
+| 820-1.1.21.650.597 | 21:111 | Let’s rob a billionaire (Deadpan and dry wit) | Firas Bacchus |
+| 820-1.1.21.650.598 | 21:123 | one of Ben’s favors (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.21.650.599 | 21:125 | sitting down abruptly (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.21.650.600 | 21:137 | Looking good, by the way (Banter and teasing) | Tess Whitford |
+| 820-1.1.21.650.601 | 21:139 | Feeling like bait (Self-deprecating) | Leah Turner |
+| 820-1.1.21.650.602 | 21:141 | Hot bait (Banter and teasing) | Tess Whitford |
+| 820-1.1.21.650.603 | 21:143 | Not helping (Banter and teasing) | Leah Turner |
+| 820-1.1.21.650.604 | 21:147 | signed it out of his sister’s estate (Comic irony) | The narration, as a joke teller |
+| 820-1.1.21.650.605 | 21:155 | easier than expected (Comic understatement) | Victor Hernandez |
+| 820-1.1.21.650.606 | 21:157 | You’ll jinx it (Banter and teasing) | Ben Bukowski |
+| 820-1.1.21.650.607 | 21:163 | screaming at a salamander (Absurd image or comparison) | The narration, as a joke teller |
+| 820-1.1.21.650.608 | 21:179 | My powers are more, like (Awkwardness, Self-deprecating) | Victor Hernandez |
+| 820-1.1.21.650.609 | 21:189 | past any schedule Tess recognized (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.21.650.610 | 21:195 | He’s so gross (Banter and teasing) | Leah Turner |
+| 820-1.1.21.650.611 | 21:199 | talk your ear off (Satire (police, media, politics, bureaucracy)) | Firas Bacchus |
+| 820-1.1.21.650.612 | 21:201 | I know nothing about art (Self-deprecating) | Leah Turner |
+| 820-1.1.21.650.613 | 21:203 | felt helpful for a second (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.21.650.614 | 21:203 | You know it when you see it (Banter and teasing) | Tess Whitford |
+| 820-1.1.21.650.615 | 21:205 | That’s porn (Crude) | Leah Turner |
+| 820-1.1.21.650.616 | 21:207 | gazing nobly at nothing (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.21.650.617 | 21:207 | It’s . . . magnificent (Sarcasm) | Leah Turner |
+| 820-1.1.21.650.618 | 21:209 | It’s nothing, really (Satire (police, media, politics, bureaucracy)) | Harding Kain |
+| 820-1.1.21.650.619 | 21:215 | refined tastes (Comic irony) | Harding Kain |
+| 820-1.1.21.650.620 | 21:217 | that worked (Comic irony) | Victor Hernandez |
+| 820-1.1.21.650.621 | 21:237 | making me a god (Comic irony) | Harding Kain |
+| 820-1.1.21.650.622 | 21:249 | Sorry about this (Comic understatement) | Leah Turner |
+| 820-1.1.21.650.623 | 21:253 | no photographer had been allowed (Comic irony) | The narration, as a joke teller |
+| 820-1.1.21.650.624 | 21:263 | Concerned citizens (Deadpan and dry wit) | Victor Hernandez |
+| 820-1.1.21.650.625 | 21:267 | TRIOMF executive, diamond heir (Sarcasm) | Leah Turner |
+| 820-1.1.21.650.626 | 21:269 | Yeah, we know (Deadpan and dry wit) | Victor Hernandez |
+| 820-1.1.22.650.627 | 22:7 | turning slowly under his own chandelier (Physical comedy) | The narration, as a joke teller |
+| 820-1.1.22.650.628 | 22:7 | nine-figure obstruction (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.22.650.629 | 22:9 | at whatever speed the casters gave him (Comic irony) | The narration, as a joke teller |
+| 820-1.1.22.650.630 | 22:11 | the only honest cover (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.22.650.631 | 22:19 | nobody at the table had believed her (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.22.650.632 | 22:23 | men walking into furniture (Comic irony) | The narration, as a joke teller |
+| 820-1.1.22.650.633 | 22:25 | walked into a bookcase and said sorry (Physical comedy) | The narration, as a joke teller |
+| 820-1.1.22.650.634 | 22:25 | called the same corner back (Comic irony) | The narration, as a joke teller |
+| 820-1.1.22.650.635 | 22:27 | She had never once seen it done in a gown (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.22.650.636 | 22:29 | the wall behind him did the rest (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.22.650.637 | 22:35 | then he would buy two (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.22.650.638 | 22:35 | at a car dealership (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.22.650.639 | 22:39 | stayed audible longer than she wanted (Gallows humor, Comic understatement) | The narration, as a joke teller |
+| 820-1.1.22.650.640 | 22:47 | it was delivery (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.22.650.641 | 22:49 | wearing his own window (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.22.650.642 | 22:49 | something close to courtesy (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.22.650.643 | 22:73 | Little help (Comic understatement) | Leah Turner |
+| 820-1.1.22.650.644 | 22:77 | the obvious service (Comic irony) | The narration, as a joke teller |
+| 820-1.1.22.650.645 | 22:93 | did not strictly need, and took anyway (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.22.650.646 | 22:115 | refusing the straight line down (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.22.650.647 | 22:123 | asked the alley generally (Comic irony) | The narration, as a joke teller |
+| 820-1.1.22.650.648 | 22:125 | Gloom Girl happened (Deadpan and dry wit) | Ben Bukowski |
+| 820-1.1.22.650.649 | 22:129 | That was fun (Comic irony) | Tess Whitford |
+| 820-1.1.22.650.650 | 22:131 | wrung a pint of fountain (Physical comedy) | The narration, as a joke teller |
+| 820-1.1.22.650.651 | 22:137 | Mostly (Deadpan and dry wit) | Ben Bukowski |
+| 820-1.1.22.650.652 | 22:147 | nobody had ever had to (Comic irony) | The narration, as a joke teller |
+| 820-1.1.22.650.653 | 22:149 | She won’t believe me otherwise (Comic understatement) | The woman in the bathrobe |
+| 820-1.1.22.650.654 | 22:153 | The thing with the guys and the (Comic understatement) | The woman in the bathrobe |
+| 820-1.1.22.650.655 | 22:155 | did what phones do (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.22.650.656 | 22:161 | That was weird (Deadpan and dry wit) | Victor Hernandez |
+| 820-1.1.22.650.657 | 22:163 | That was nice (Deadpan and dry wit) | Tess Whitford |
+| 820-1.1.22.650.658 | 22:171 | patient about it (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.22.650.659 | 22:177 | cops who work for him (Sarcasm) | Tess Whitford |
+| 820-1.1.22.650.660 | 22:185 | once with her mouth full (Self-deprecating) | The narration, as a joke teller |
+| 820-1.1.22.650.661 | 22:193 | Need a ride (Pop-culture jokes) | Ruth Carter |
+| 820-1.1.23.650.662 | 23:1 | useless in the air (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.23.650.663 | 23:5 | Long version or short version (Deadpan and dry wit) | Ruth Carter |
+| 820-1.1.23.650.664 | 23:7 | Medium version (Deadpan and dry wit) | Ben Bukowski |
+| 820-1.1.23.650.665 | 23:45 | A monster with a grudge (Comic irony) | Ruth Carter |
+| 820-1.1.23.650.666 | 23:69 | Enthusiastically (Sarcasm) | Ruth Carter |
+| 820-1.1.23.650.667 | 23:75 | sounds great (Deadpan and dry wit) | Dr. Jericho |
+| 820-1.1.23.650.668 | 23:119 | which nobody is supposed to do (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.23.650.669 | 23:161 | when nobody’s should be (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.23.650.670 | 23:179 | people who hardly looked up (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.23.650.671 | 23:181 | I could get used to this (Banter and teasing) | Leah Turner |
+| 820-1.1.23.650.672 | 23:197 | Hell of a sales pitch (Sarcasm) | Victor Hernandez |
+| 820-1.1.23.650.673 | 23:207 | protocol requires (Satire (police, media, politics, bureaucracy)) | The technician who reports to Bourn |
+| 820-1.1.23.650.674 | 23:215 | Don’t care (Deadpan and dry wit) | Tess Whitford |
+| 820-1.1.23.650.675 | 23:227 | Probably (Gallows humor) | Tess Whitford |
+| 820-1.1.23.650.676 | 23:237 | nobody else would go without a signature (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.24.650.677 | 24:43 | loudly disagreeing with itself (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.24.650.678 | 24:45 | wearing a week without sleep (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.24.650.679 | 24:131 | Or a needle gauge to monitor (Sarcasm) | Ahdia Bacchus |
+| 820-1.1.24.650.680 | 24:165 | running worked again (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.25.650.681 | 25:1 | Go on to your mama (Banter and teasing) | Ahdia Bacchus |
+| 820-1.1.25.650.682 | 25:7 | first-time caller, long-time fan (Awkwardness, Pop-culture jokes) | Ahdia Bacchus |
+| 820-1.1.25.650.683 | 25:11 | We’re dead, right (Gallows humor) | Leah Turner |
+| 820-1.1.25.650.684 | 25:13 | Definitely not (Deadpan and dry wit) | Victor Hernandez |
+| 820-1.1.25.650.685 | 25:17 | you’d be wearing (Banter and teasing) | Victor Hernandez |
+| 820-1.1.25.650.686 | 25:23 | what gave it away (Comic irony) | Ahdia Bacchus |
+| 820-1.1.25.650.687 | 25:25 | you’re here at all for one (Deadpan and dry wit) | Ruth Carter |
+| 820-1.1.25.650.688 | 25:27 | Marky Mark and the Funky Bunch (Pop-culture jokes) | Ahdia Bacchus |
+| 820-1.1.25.650.689 | 25:27 | turns out I could do it all along (Comic irony) | Ahdia Bacchus |
+| 820-1.1.25.650.690 | 25:33 | penny for the pretty lady (Banter and teasing) | Ahdia Bacchus |
+| 820-1.1.25.650.691 | 25:37 | figured out that I could about fifteen minutes ago (Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.25.650.692 | 25:37 | cleaning up their toys (Satire (police, media, politics, bureaucracy)) | Ahdia Bacchus |
+| 820-1.1.25.650.693 | 25:53 | Time’s been weird (Comic understatement) | Ahdia Bacchus |
+| 820-1.1.25.650.694 | 25:57 | Godzilla over there (Pop-culture jokes, Sarcasm) | Ahdia Bacchus |
+| 820-1.1.25.650.695 | 25:57 | trust-issues intervention (Sarcasm) | Ahdia Bacchus |
+| 820-1.1.25.650.696 | 25:65 | couldn’t even leave her apartment for dinner (Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.25.650.697 | 25:69 | screwed up the distribution (Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.25.650.698 | 25:73 | painfully, audaciously, anti-social (Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.25.650.699 | 25:77 | well . . . super (Wordplay and puns) | Ahdia Bacchus |
+| 820-1.1.25.650.700 | 25:89 | I don’t know, make a plan (Comic irony) | Ahdia Bacchus |
+| 820-1.1.25.650.701 | 25:91 | a liar with a plan beat four honest people (Comic irony) | The narration, as a joke teller |
+| 820-1.1.26.650.702 | 26:1 | hospital’s idea of calm (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.26.650.703 | 26:3 | really ought to help her (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.26.650.704 | 26:5 | around the fifteen-foot mark (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.26.650.705 | 26:9 | This is unexpected (Comic understatement) | Harding Kain |
+| 820-1.1.26.650.706 | 26:11 | getting that a lot tonight (Comic understatement) | Ahdia Bacchus |
+| 820-1.1.26.650.707 | 26:13 | badly enough to be interesting (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.26.650.708 | 26:15 | escaped from psychiatric (Sarcasm) | Harding Kain |
+| 820-1.1.26.650.709 | 26:15 | with that fashion choice (Sarcasm) | Harding Kain |
+| 820-1.1.26.650.710 | 26:17 | small model’s turn, badly (Physical comedy) | The narration, as a joke teller |
+| 820-1.1.26.650.711 | 26:19 | hospital chic (Self-deprecating, Wordplay and puns) | Ahdia Bacchus |
+| 820-1.1.26.650.712 | 26:23 | smear on warehouse concrete (Gallows humor) | Harding Kain |
+| 820-1.1.26.650.713 | 26:25 | I got better (Pop-culture jokes, Comic understatement) | Ahdia Bacchus |
+| 820-1.1.26.650.714 | 26:31 | worse Tuesdays (Self-deprecating, Absurd image or comparison) | Ahdia Bacchus |
+| 820-1.1.26.650.715 | 26:31 | make pad thai from scratch (Absurd image or comparison) | Ahdia Bacchus |
+| 820-1.1.26.650.716 | 26:31 | that thing you’re doing with your face (Sarcasm) | Ahdia Bacchus |
+| 820-1.1.26.650.717 | 26:35 | pre-fight banter (Pop-culture jokes, Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.26.650.718 | 26:35 | limited material (Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.26.650.719 | 26:35 | comedic timing (Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.26.650.720 | 26:39 | I’m really, really not (Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.26.650.721 | 26:51 | My feet are cold (Comic understatement, Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.26.650.722 | 26:51 | having a stroke (Self-deprecating, Gallows humor) | Ahdia Bacchus |
+| 820-1.1.26.650.723 | 26:55 | bad fifteen seconds (Comic understatement) | Ahdia Bacchus |
+| 820-1.1.26.650.724 | 26:63 | the kid was already going to miss (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.26.650.725 | 26:67 | the coyote arriving at a wall (Pop-culture jokes, Physical comedy) | The narration, as a joke teller |
+| 820-1.1.26.650.726 | 26:67 | Four very large men ran into each other (Physical comedy) | The narration, as a joke teller |
+| 820-1.1.26.650.727 | 26:69 | somewhere less convenient (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.26.650.728 | 26:75 | in no particular hurry (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.26.650.729 | 26:81 | nothing that size wants lead flying around (Comic irony) | The narration, as a joke teller |
+| 820-1.1.26.650.730 | 26:85 | mostly a problem of levers (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.26.650.731 | 26:89 | entire personality had failed him (Comic irony) | The narration, as a joke teller |
+| 820-1.1.26.650.732 | 26:97 | Not so clever now (Sarcasm) | Harding Kain |
+| 820-1.1.26.650.733 | 26:107 | had . . . enough? (Deadpan and dry wit) | Ahdia Bacchus |
+| 820-1.1.26.650.734 | 26:111 | the idiot driver (Banter and teasing) | The narration, as a joke teller |
+| 820-1.1.26.650.735 | 26:121 | wouldn’t miss a kaiju (Pop-culture jokes, Gallows humor) | The narration, as a joke teller |
+| 820-1.1.26.650.736 | 26:127 | Hey, Ahdia (Comic understatement) | Firas Bacchus |
+| 820-1.1.26.650.737 | 26:129 | Hey, little bro (Comic understatement) | Ahdia Bacchus |
+| 820-1.1.26.650.738 | 26:135 | how fat or skinny you’ve gotten (Banter and teasing, Comic irony) | Ahdia Bacchus |
+| 820-1.1.26.650.739 | 26:141 | driven his car at a kaiju anyway (Comic irony, Pop-culture jokes) | The narration, as a joke teller |
+| 820-1.1.26.650.740 | 26:143 | more polite company (Deadpan and dry wit) | Ahdia Bacchus |
+| 820-1.1.26.650.741 | 26:153 | Stupid, probably (Self-deprecating) | Firas Bacchus |
+| 820-1.1.26.650.742 | 26:155 | the guy who packs a go-bag (Banter and teasing) | Ahdia Bacchus |
+| 820-1.1.26.650.743 | 26:159 | a little ridiculous (Self-deprecating) | The narration, as a joke teller |
+| 820-1.1.26.650.744 | 26:175 | wholly untroubled by the arrangement (Comic irony) | The narration, as a joke teller |
+| 820-1.1.27.650.745 | 27:5 | generally cheap (Gallows humor) | The narration, as a joke teller |
+| 820-1.1.27.650.746 | 27:7 | acquired a costume (Comic irony) | The narration, as a joke teller |
+| 820-1.1.27.650.747 | 27:13 | raised her middle finger (Crude) | The narration, as a joke teller |
+| 820-1.1.27.650.748 | 27:13 | no business standing there (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.27.650.749 | 27:21 | faintly sentimental (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.27.650.750 | 27:45 | It was inefficient of them (Gallows humor) | The narration, as a joke teller |
+| 820-1.1.27.650.751 | 27:47 | Thank you (Comic irony) | Harding Kain |
+| 820-1.1.27.650.752 | 27:49 | courtesy is the cheapest instrument (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.27.650.753 | 27:51 | how to reclaim those fragments (Comic irony) | Harding Kain |
+| 820-1.1.28.650.754 | 28:1 | without any negotiation (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.28.650.755 | 28:49 | almost courteous (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.28.650.756 | 28:85 | he had been dry then (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.28.650.757 | 28:103 | SecDef wanted contingencies (Satire (police, media, politics, bureaucracy)) | Colonel Bentley Mack |
+| 820-1.1.28.650.758 | 28:107 | more important than careers (Deadpan and dry wit) | Colonel Bentley Mack |
+| 820-1.1.30.650.759 | 30:29 | written it up as a result (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.30.650.760 | 30:33 | still not going to mention it (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.30.650.761 | 30:37 | fine, just dandy (Sarcasm) | Ahdia Bacchus |
+| 820-1.1.30.650.762 | 30:47 | arrived stamped and dated (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.30.650.763 | 30:61 | shouldn’t give you ideas (Deadpan and dry wit) | Ahdia Bacchus |
+| 820-1.1.30.650.764 | 30:67 | workplace comedy she had ever watched (Pop-culture jokes) | The narration, as a joke teller |
+| 820-1.1.30.650.765 | 30:69 | guess and theorize (Comic irony) | Ahdia Bacchus |
+| 820-1.1.30.650.766 | 30:99 | booty calling me (Crude, Self-deprecating) | Ahdia Bacchus |
+| 820-1.1.30.650.767 | 30:101 | under your hat (Banter and teasing) | Director Harriet Bourn |
+| 820-1.1.30.650.768 | 30:103 | tracking me anyway (Sarcasm) | Ahdia Bacchus |
+| 820-1.1.30.650.769 | 30:117 | the one she used on cashiers (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.30.650.770 | 30:125 | scream like chicken little (Satire (police, media, politics, bureaucracy)) | Carl Tucker |
+| 820-1.1.30.650.771 | 30:125 | Carl Tucker Tonight (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.30.650.772 | 30:127 | went on talking into the carpet (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.30.650.773 | 30:131 | let us keep the suits (Comic irony) | Victor Hernandez |
+| 820-1.1.30.650.774 | 30:133 | Lot of good it did you (Banter and teasing, Sarcasm) | Leah Turner |
+| 820-1.1.30.650.775 | 30:135 | taken clean off (Comic irony) | Victor Hernandez |
+| 820-1.1.30.650.776 | 30:141 | being bulletproof (Comic irony) | Tess Whitford |
+| 820-1.1.30.650.777 | 30:181 | rooftops in our pajamas (Self-deprecating) | Leah Turner |
+| 820-1.1.30.650.778 | 30:197 | had never once helped (Comic irony) | The narration, as a joke teller |
+| 820-1.1.30.650.779 | 30:203 | Do I seem anxious (Awkwardness) | Dr. Ryu Matsuda |
+| 820-1.1.30.650.780 | 30:205 | It’s why I asked (Deadpan and dry wit) | Director Harriet Bourn |
+| 820-1.1.30.650.781 | 30:231 | tactically unsound (Comic understatement) | Dr. Ryu Matsuda |
+| 820-1.1.30.650.782 | 30:263 | patience and restraint (Satire (police, media, politics, bureaucracy)) | Director Harriet Bourn |
+| 820-1.1.30.650.783 | 30:281 | a depressed girl with time powers (Gallows humor) | Director Harriet Bourn |
+| 820-1.1.30.650.784 | 30:311 | getting old ladies safely across (Self-deprecating) | Ruth Carter |
+| 820-1.1.30.650.785 | 30:357 | Go get ’em (Comic understatement) | Ahdia Bacchus |
+| 820-1.1.30.650.786 | 30:359 | without filling in anything (Comic understatement) | The narration, as a joke teller |
+| 820-1.1.30.650.787 | 30:361 | log it, and file it (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.30.650.788 | 30:369 | Grief photographs badly (Gallows humor) | The narration, as a joke teller |
+| 820-1.1.30.650.789 | 30:373 | because the room wanted one (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.1.30.650.790 | 30:375 | which was insured (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.30.650.791 | 30:385 | It came in over. Worth it (Deadpan and dry wit) | The narration, as a joke teller |
+| 820-1.1.30.650.792 | 30:389 | An acceptable loss (Gallows humor) | The narration, as a joke teller |
+| 820-1.1.30.650.793 | 30:405 | I’m living it (Gallows humor) | Harding Kain |
+| 820-1.1.30.650.794 | 30:443 | thin and it was cheap (Gallows humor) | The narration, as a joke teller |

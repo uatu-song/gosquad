@@ -13,7 +13,7 @@ say 213 tech2
 7 ben act wants explanations
 9 ruth act begins; emp use
 11 leah act
-13 ruth act tells them the powers were never theirs; ahdiahelped pay; squad feel stunned; clock when a second and a half
+13 ruth act tells them the powers were never theirs; squad feel stunned; clock when a second and a half
 15 victor act
 17 ruth,ahdiahelped act explains drones and a real source; dilation fact temporal manipulation through drone networks; squad,ahdiahelped know
 19 ben feel shaken; ben body color drains; ben,tactics able four years of plans built on a lie; ruth,medicine able reads his face
@@ -21,21 +21,21 @@ say 213 tech2
 23 tess act asks who
 25 ruth,secrets theme a sentence with no pronoun; ruth act rehearsed it twice; ahdia,bodycost theme; ahdia,worthy theme thought it was worth her life
 27 victor feel frustrated
-29 ruth act withholds the name; whosgiving setup; ahdia body in treatment, nearly died; faerislearn use
+29 ruth act withholds the name; ahdia body in treatment, nearly died; faerislearn use
 31 tess feel startled by "drones"
 33 ruth act
 35 ben act asks who CADENS is
 37 cadens fact full name, black budget, international; ruth act; squad,cadens know
 39 victor act names Kain
-41 ruth act shows the feed; kain body transforming; kain,heart use integrated; clock when the next few hours; kainclock setup; heart setup "the things that left them here"
+41 ruth act shows the feed; kain body transforming; kain,heart use integrated; clock when the next few hours
 43 leah act asks what's worse
-45 kainclock setup unstoppable once complete; tess feel laughs badly; kain fact "A monster with a grudge."
+45 tess feel laughs badly; kain fact "A monster with a grudge."
 47 hazard act reports Kain heading northeast; kain act smashing through the city; caledonia use
 49 caledonia look the map, a red thread through gray; rivers use; ben act asks where he's going
 51 kain act razing Caledonia block by block; ruth act
 53 victor act wants to slow him
 55 ben act asks who
-57 ruth,secrets theme withholds the name; whosgiving setup; ruth act turns to Jericho for intel; cockpit use; loadingdock use; heart use
+57 ruth,secrets theme withholds the name; ruth act turns to Jericho for intel; cockpit use; loadingdock use; heart use
 61 firas,jericho bond puts a jacket on him; firas fact can't leave anyone on cold concrete; ruth,ruthtac wear; ruth,firas bond doesn't look long; ruth,secrets theme; jericho body zip-tied, awake; jericho feel terrified; jericho,jerichoglasses wear; ruth,interrogate able; zipties use; donttell use
 63 jericho feel pleading
 65 ruth,jerichofile use; ruth,interrogate able; jericho fact helped weaponize the Heart for six weeks; clock when six weeks; clock when four minutes at eleven thousand feet
@@ -44,15 +44,15 @@ say 213 tech2
 71 jericho act
 73 ruth,interrogate able threatens him with Kain; kaingod use
 75 jericho act agrees; ruth feel not proud, puts it away; ruth,avoid theme; ruth body knees ache
-79 heart fact organic, a seed from something vast; jericho know; kain body being consumed; transport use; seed use; heart setup
+79 heart fact organic, a seed from something vast; jericho know; kain body being consumed; transport use; seed use
 81 ruth act asks if it's reversible
 83 heart fact irreversible, rewrites biology; kain body muscle and bone growth; jericho act
 85 leah act
-87 kainsize fact fifteen feet or more, conventional weapons barely scratch; kain body rejecting the change, dying; kainclock setup; fourtanks use enhanced officers
+87 kainsize fact fifteen feet or more, conventional weapons barely scratch; kain body rejecting the change, dying; fourtanks use enhanced officers
 89 ruth act asks how fast
-91 clock when hours, twelve at most; kain body catastrophic cellular stress; ruth know the same disease as Ahdia's; ruth,secrets theme; cr7tv use; kainclock setup
+91 clock when hours, twelve at most; kain body catastrophic cellular stress; ruth know the same disease as Ahdia's; ruth,secrets theme; cr7tv use
 93 victor act
-95 kainclock setup full integration, a twenty-foot monster; jericho,jerichoglasses wear; zipties use
+95 jericho,jerichoglasses wear; zipties use
 97 ben act asks the odds
 99 kainclock fact sixty percent he completes; jericho know
 101 ben act
@@ -60,11 +60,11 @@ say 213 tech2
 105 victor act
 107 jericho fact says only a Temporalist can stop him; temporalistlore use; jericho know; timepower use
 109 ben know works out who it is
-111 whosgiving setup; ben know
+111 ben know
 113 ruth act not cleared
 115 ben act presses
 117 ruth feel sick at the word; ahdia,bodycost theme
-119 victor act stands and accuses; ruth,victor bond; whosgiving setup
+119 victor act stands and accuses; ruth,victor bond
 121 ruth,secrets theme; ahdia,squad bond thinks they're worth dying for
 123 victor feel angry
 125 ruth act holds the line
@@ -79,8 +79,8 @@ say 213 tech2
 143 ruth act stalls
 145 leah act won't let her look away; leah,ruth bond
 147 ruth act answers; clock when weeks, maybe less; ahdia body; squad feel stunned silent
-149 ben,nofix use won't ask someone to die for them; ben act
-151 ruth act "It's theirs."; ahdia,nofix use
+149 ben,nofix use won't ask someone to die for them; ben act; teamfirst theme
+151 ruth act "It's theirs."; ahdia,nofix use; choice theme
 153 hazard act reports Main Street; mainstreet use; kain act destroying everything
 155 tess act
 157 ruth act leaves them on board; transport use landing
@@ -91,7 +91,7 @@ say 213 tech2
 169 clock when days, a week if lucky, if she fights; ahdia,bodycost theme; ryu act estimated it; bourn act
 171 ruth,squad bond wants them brought in; briefing use
 173 bourn act
-175 ruth act takes ten minutes alone; clock when ten minutes; ruth setup where the ten minutes went
+175 ruth act takes ten minutes alone; clock when ten minutes
 179 briefing look two floors, thirty-one crises, a gallery; metaboard use hundreds of meta-humans; tess feel amazed; cadens,watched theme; livefeeds use; coldwar use; gallery act
 181 personnelwall use Victor's face and legal name; victor,watched theme; victor,victorwife use; leah feel likes the chair; leah act
 183 cases4,newstaff,grapple,smokebelt,derbyboots use offered; cases4 look matte black, cut to measurements never given; bourn act shows them; squad,watched theme; derby use
@@ -104,7 +104,7 @@ say 213 tech2
 197 victor feel unimpressed; cases4 use; victor act closes the case
 199 tech1 act reports cosmic-level signatures; briefing look amber light; gallery act
 201 kain look twenty feet, translucent skin, the Heart like a coal; fourtanks look torn CCPD uniforms, seven feet each; bus use on its side; bank use camera; main3 body killed; mainstreet use; ben feel horrified; ruth know; kain act; ccpd use
-203 tech1,warrant act waits on clearance; warrant setup
+203 tech1,warrant act waits on clearance
 205 mack act overrides
 207 tech1 act protocol; cadens,instfail theme
 209 mack feel furious

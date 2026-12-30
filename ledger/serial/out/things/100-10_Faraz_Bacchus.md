@@ -11,9 +11,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 300 Uses ability | 3 |
 | 400 Speaks | 20 |
 | 500 Relationship | 19 |
-| 600 Acts | 11 |
+| 600 Acts | 12 |
 | 610 Used | 6 |
-| 630 Setup | 3 |
 | 850 Holds point of view | 2 |
 | 860 Makes a joke | 7 |
 
@@ -106,17 +105,18 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-10.1.02.600.001 | 2:9 | takes the truck |  |
-| 100-10.1.02.600.002 | 2:10 | tell stories | Naima Bacchus |
-| 100-10.1.02.600.003 | 2:20 | relents |  |
-| 100-10.1.02.600.004 | 2:22 | proposes a contest |  |
-| 100-10.1.02.600.005 | 2:27 | judges and timers | Naima Bacchus |
-| 100-10.1.02.600.006 | 2:31 | watches |  |
-| 100-10.1.02.600.007 | 2:36 | go for kindling | Firas Bacchus |
-| 100-10.1.02.600.008 | 2:47 | return with kindling | Firas Bacchus |
-| 100-10.1.02.600.009 | 2:50 | goes on with the story |  |
-| 100-10.1.02.600.010 | 2:54 | pauses for effect |  |
-| 100-10.1.02.600.011 | 2:97 | vanish | Naima Bacchus |
+| 100-10.1.02.600.001 | 2:8 | unexplained military ties |  |
+| 100-10.1.02.600.002 | 2:9 | takes the truck |  |
+| 100-10.1.02.600.003 | 2:10 | tell stories | Naima Bacchus |
+| 100-10.1.02.600.004 | 2:20 | relents |  |
+| 100-10.1.02.600.005 | 2:22 | proposes a contest |  |
+| 100-10.1.02.600.006 | 2:27 | judges and timers | Naima Bacchus |
+| 100-10.1.02.600.007 | 2:31 | watches |  |
+| 100-10.1.02.600.008 | 2:36 | go for kindling | Firas Bacchus |
+| 100-10.1.02.600.009 | 2:47 | return with kindling | Firas Bacchus |
+| 100-10.1.02.600.010 | 2:50 | goes on with the story |  |
+| 100-10.1.02.600.011 | 2:54 | pauses for effect |  |
+| 100-10.1.02.600.012 | 2:97 | vanish | Naima Bacchus |
 
 ## 610 Used
 
@@ -128,14 +128,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-10.1.03.610.004 | 3:6 |  | Naima Bacchus |
 | 100-10.1.03.610.005 | 3:10 |  |  |
 | 100-10.1.03.610.006 | 3:23 |  | Naima Bacchus |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-10.1.02.630.001 | 2:7 | connections in the military | Naima Bacchus |
-| 100-10.1.02.630.002 | 2:8 | unexplained military ties | Naima Bacchus |
-| 100-10.1.02.630.003 | 2:79 | last talk with him on the page | Ahdia Bacchus |
 
 ## 850 Holds point of view
 

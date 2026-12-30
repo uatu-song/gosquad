@@ -35,46 +35,46 @@ say 31 ryu
 73 ruth act asks the right question; tess fact unsolved
 75 tess act raises her middle finger; gloomjump use
 77 ryu look both eyebrows; ahdia,dilation able; ahdia,tess bond
-79 tess,teleport able; faeris act reads her eyes and folds space; tess feel screaming happily; tessteleport pay; translocation fact goes where she looks
+79 tess,teleport able; faeris act reads her eyes and folds space; tess feel screaming happily; translocation fact goes where she looks
 81 teleport fact trigger: gesture plus eye-tracking; ryu,missionlog use
 83 tess,teleport able torments him; raidlead body zip-tied to a bench; zipties use; commcenter use
-85 ahdia body nosebleed; ahdia,bodycost theme; biodecline setup
+85 ahdia body nosebleed; ahdia,bodycost theme
 89 ryu,tissues use; biometrics use; ryu,ahdia bond had held it back for days; ryu,secrets theme
-91 ahdia body hemoglobin dropping, microbleeds; biodecline setup; timepower limit capillaries can't take it; ryu know
+91 ahdia body hemoglobin dropping, microbleeds; timepower limit capillaries can't take it; ryu know
 93 ahdia,avoid theme "I'm fine."
 95 ryu,ahdia bond contradicts her
-97 biodecline setup aging microseconds faster, compounds; ahdia body; timepower limit; biometrics use graph
+97 ahdia body; timepower limit; biometrics use graph
 99 ahdia,avoid theme looks at the line
 101 ahdia act asks how long
-103 eighteen pay the year she gained is spent; clock when a year gained, spent in a week; ryu feel grave; ahdia,squad bond spent it on them; trainroom use
+103 clock when a year gained, spent in a week; ryu feel grave; ahdia,squad bond spent it on them; trainroom use
 105 eighteen use eighteen months, maybe two years; clock when eighteen months to two years
 107 ryu feel leaves it unsaid
-109 ahdia,bodycost theme quality of life goes first; biodecline setup
+109 ahdia,bodycost theme quality of life goes first
 111 tissues use stiff with blood; ahdia act folds it smaller
 113 ahdia act asks for a fix
 115 ryu fact not a doctor; ryu act says only she can stop it
 117 ahdia,bodycost theme "That's not an option."; ahdia,worthy use
 119 ryu,ahdia bond promises to tell her when to stop
 121 ahdia act asks if she doesn't
-123 ryu feel hides behind science; ryu setup "Then I'll document what happens."
+123 ryu feel hides behind science
 127 ruth fact believes she has no power; ruth,callouts able team moves half a beat early; squad act
 129 callouts fact trigger: leadership vocalizations plus team proximity; ryu,missionlog use; clock when four sessions
 131 callouts,bothand theme FAERIS or Ruth herself, both left standing; ahdia feel unsure
-133 firas,firasleft setup at the edge of the mats; firas feel left behind; ahdia,firas bond knows the look; academyfeeds use; firas look
+133 firas feel left behind; ahdia,firas bond knows the look; academyfeeds use; firas look
 137 clock when the raid ran thirty seconds
 139 raidcops act five officers through the front doors; ruth,callouts able calls it from two blocks out; ben,leap able; leah,charge able; victor,grip able; tess,teleport able; ahdia,dilation able layered across the whole team; earpieces use; commcenter use; clock when 2 AM; raidguns,foldedrifle use; faeris act threads her voice; raidkids use; ccpd,instfail theme
-141 squad,nokill theme nobody died; raidcops,zipties body zip-tied in a row; squad act gone before the radios ask; raidkids act see blur and salvation; commcenter pay the raid is beaten
-143 ahdia body nosebleed won't close, hands shake; ryu,ahdia bond hands her tissues; tissues use; biodecline setup
-145 ryu,missionlog use "Power reliability: 100%."; deal pay
+141 squad,nokill theme nobody died; raidcops,zipties body zip-tied in a row; squad act gone before the radios ask; raidkids act see blur and salvation
+143 ahdia body nosebleed won't close, hands shake; ryu,ahdia bond hands her tissues; tissues use
+145 ryu,missionlog use "Power reliability: 100%."
 147 ryu,assessfile use; ahdia,worthy theme vindication over self-preservation; ahdia body deteriorating; ahdia know reads it; ryu know
 149 ryu,ahdia bond only documents; ahdia,avoid theme files it under kindness
 153 tess,laptoptess use; tess,hope theme posts the footage; tessapt use; tess look hood up, lit by the laptop; ahdia,watched theme FAERIS watches her; tess act; clock when that night
 155 followers act comments in thousands; commenter1 act asks why; tess,hope theme; clock when inside the hour
-157 squad fact trending locally, then regionally; titlepeople setup study the videos; squad,watched theme; clock when by morning, by the next night
-161 ahdia,secrets theme three manufactured beliefs; clock when end of the week; firas,firasleft setup believes he isn't good enough; ahdiahelped use; firas,worthy theme
-163 bigmission setup bigger than anything trained for; ryu act pulls the file; seed fact colder, heavier; ahdia body still bleeding
+157 squad fact trending locally, then regionally; titlepeople act study the videos; squad,watched theme; clock when by morning, by the next night
+161 ahdia,secrets theme three manufactured beliefs; clock when end of the week; ahdiahelped use; firas,worthy theme
+163 ryu act pulls the file; seed fact colder, heavier; ahdia body still bleeding
 165 ahdia,avoid theme "They were going to be fine"
-167 ahdia,squad bond easier together than before her; ahdia feel dread; academyfeeds use; squad feel laughing; bigmission setup
+167 ahdia,squad bond easier together than before her; ahdia feel dread; academyfeeds use; squad feel laughing; teamfirst theme
 # second pass: things on the line that the first pass left out
 15 academyfeeds use; bridge use
 47 academyfeeds,foamblock use

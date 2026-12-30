@@ -27,8 +27,8 @@ Craft: humor.
 | 820-9.1.07.650.015 | 7:17 | Sur la Tombstone | Ahdia Bacchus |
 | 820-9.1.07.650.016 | 7:19 | Crate and Shallow Burial | Ahdia Bacchus |
 | 820-9.1.07.650.017 | 7:21 | Target | Ahdia Bacchus |
-| 820-9.1.15.650.018 | 15:199 | I contain multitudes | Ahdia Bacchus |
-| 820-9.1.15.650.019 | 15:315 | Freeze Frame | Dr. Ryu Matsuda |
+| 820-9.1.15.650.018 | 15:203 | I contain multitudes | Ahdia Bacchus |
+| 820-9.1.15.650.019 | 15:319 | Freeze Frame | Dr. Ryu Matsuda |
 | 820-9.1.21.650.020 | 21:65 | hot bait | Tess Whitford |
 | 820-9.1.21.650.021 | 21:99 | You’re being weaponized | Firas Bacchus |
 | 820-9.1.25.650.022 | 25:77 | well . . . super | Ahdia Bacchus |

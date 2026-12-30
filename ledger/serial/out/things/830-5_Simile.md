@@ -120,17 +120,17 @@ Craft: literary devices.
 | 830-5.1.15.650.108 | 15:49 | like other people kept spare batteries |  |
 | 830-5.1.15.650.109 | 15:89 | like a dentist’s chair and a tanning bed |  |
 | 830-5.1.15.650.110 | 15:115 | like a foreign object |  |
-| 830-5.1.15.650.111 | 15:151 | Like running a car engine |  |
-| 830-5.1.15.650.112 | 15:155 | like the difference between flailing in water |  |
-| 830-5.1.15.650.113 | 15:159 | wash over her like weather |  |
-| 830-5.1.15.650.114 | 15:173 | a man returning a borrowed thing |  |
-| 830-5.1.15.650.115 | 15:201 | like a man whose birthday had arrived early |  |
-| 830-5.1.15.650.116 | 15:221 | like it just happened |  |
-| 830-5.1.15.650.117 | 15:241 | I’m either cosplaying |  |
-| 830-5.1.15.650.118 | 15:261 | light as paper |  |
-| 830-5.1.15.650.119 | 15:277 | as the burn in her legs had been |  |
-| 830-5.1.15.650.120 | 15:279 | came up like a trophy |  |
-| 830-5.1.15.650.121 | 15:281 | Like it was part of me |  |
+| 830-5.1.15.650.111 | 15:155 | Like running a car engine |  |
+| 830-5.1.15.650.112 | 15:159 | like the difference between flailing in water |  |
+| 830-5.1.15.650.113 | 15:163 | wash over her like weather |  |
+| 830-5.1.15.650.114 | 15:177 | a man returning a borrowed thing |  |
+| 830-5.1.15.650.115 | 15:205 | like a man whose birthday had arrived early |  |
+| 830-5.1.15.650.116 | 15:225 | like it just happened |  |
+| 830-5.1.15.650.117 | 15:245 | I’m either cosplaying |  |
+| 830-5.1.15.650.118 | 15:265 | light as paper |  |
+| 830-5.1.15.650.119 | 15:281 | as the burn in her legs had been |  |
+| 830-5.1.15.650.120 | 15:283 | came up like a trophy |  |
+| 830-5.1.15.650.121 | 15:285 | Like it was part of me |  |
 | 830-5.1.16.650.122 | 16:3 | as she used to watch television |  |
 | 830-5.1.16.650.123 | 16:29 | like a man on wires |  |
 | 830-5.1.16.650.124 | 16:41 | scattered them like pins |  |

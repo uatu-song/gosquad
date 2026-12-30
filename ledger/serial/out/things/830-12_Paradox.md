@@ -29,9 +29,9 @@ Craft: literary devices.
 | 830-12.1.14b.650.017 | 14b:51 | crossed the border from temperature into pain |  |
 | 830-12.1.14b.650.018 | 14b:147 | burning through me |  |
 | 830-12.1.14b.650.019 | 14b:147 | Every time I used the powers, it got colder |  |
-| 830-12.1.15.650.020 | 15:221 | I’m not actually me right now |  |
-| 830-12.1.15.650.021 | 15:233 | I was there, but also I wasn’t |  |
-| 830-12.1.15.650.022 | 15:313 | She could be the history herself |  |
+| 830-12.1.15.650.020 | 15:225 | I’m not actually me right now |  |
+| 830-12.1.15.650.021 | 15:237 | I was there, but also I wasn’t |  |
+| 830-12.1.15.650.022 | 15:317 | She could be the history herself |  |
 | 830-12.1.16.650.023 | 16:133 | present for all of it and part of none |  |
 | 830-12.1.16.650.024 | 16:139 | Tess was everywhere and nowhere |  |
 | 830-12.1.20.650.025 | 20:131 | traveled four times as far as its own hinge permitted |  |

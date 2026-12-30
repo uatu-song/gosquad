@@ -27,8 +27,8 @@ Craft: humor.
 | 820-10.1.15.650.015 | 15:63 | not YOU, obviously | Dr. Ryu Matsuda |
 | 820-10.1.15.650.016 | 15:99 | Well, lie there | Dr. Ryu Matsuda |
 | 820-10.1.15.650.017 | 15:107 | Great! That’s | Dr. Ryu Matsuda |
-| 820-10.1.15.650.018 | 15:181 | something urgent to check at a console | The narration, as a joke teller |
-| 820-10.1.15.650.019 | 15:193 | I get excited about tech | Dr. Ryu Matsuda |
+| 820-10.1.15.650.018 | 15:185 | something urgent to check at a console | The narration, as a joke teller |
+| 820-10.1.15.650.019 | 15:197 | I get excited about tech | Dr. Ryu Matsuda |
 | 820-10.1.18.650.020 | 18:31 | Hypothetically | Tess Whitford |
 | 820-10.1.19.650.021 | 19:37 | don’t freak out, okay | Ahdia Bacchus |
 | 820-10.1.21.650.022 | 21:79 | Wow | Victor Hernandez |

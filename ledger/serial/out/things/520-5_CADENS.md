@@ -5,17 +5,18 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 36 |
-| 200 Fact | 18 |
+| 200 Fact | 19 |
+| 300 Uses ability | 1 |
+| 310 Ability limit | 1 |
 | 500 Relationship | 5 |
 | 600 Acts | 2 |
-| 610 Used | 10 |
+| 610 Used | 14 |
 | 620 Knows | 4 |
-| 630 Setup | 4 |
 | 800 Theme | 15 |
 
 ## 110 Named
 
-13:15, 13:43, 13:53, 14a:9, 14a:17, 14a:43, 14b:179, 14b:199, 15:131, 15:163, 15:179, 15:189, 15:309, 17:29, 17:51, 17:63, 17:79, 17:135, 17:155, 17:159, 17:297, 17:299, 19:107, 19:109, 19:127, 20:57, 20:111, 20:119, 23:37, 25:37, 25:45, 25:61, 30:93, 30:101, 30:267, 30:425
+13:15, 13:43, 13:53, 14a:9, 14a:17, 14a:43, 14b:179, 14b:199, 15:131, 15:167, 15:183, 15:193, 15:313, 17:29, 17:51, 17:63, 17:79, 17:135, 17:155, 17:159, 17:297, 17:299, 19:107, 19:109, 19:127, 20:57, 20:111, 20:119, 23:37, 25:37, 25:45, 25:61, 30:93, 30:101, 30:267, 30:425
 
 ## 200 Fact
 
@@ -30,15 +31,28 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 | 520-5.1.14b.200.007 | 14b:199 | has studied Temporalists for decades |  |
 | 520-5.1.15.200.008 | 15:7 | aware and unmoved | Director Harriet Bourn |
 | 520-5.1.15.200.009 | 15:43 | 247 active sites, down from 890 in the Cold War |  |
-| 520-5.1.15.200.010 | 15:131 | has studied Temporalists for decades |  |
-| 520-5.1.16.200.011 | 16:1 | on paper a government office building |  |
-| 520-5.1.17.200.012 | 17:31 | full name |  |
-| 520-5.1.17.200.013 | 17:35 | black budget, autonomous, only the Secretary of Defense has contact |  |
-| 520-5.1.17.200.014 | 17:59 | monitors enhanced people in cities |  |
-| 520-5.1.17.200.015 | 17:299 | observes, does not enhance |  |
-| 520-5.1.20.200.016 | 20:39 | treated it as a temporal problem |  |
-| 520-5.1.20.200.017 | 20:57 | doesn't wait for grant approval |  |
-| 520-5.1.23.200.018 | 23:37 | full name, black budget, international |  |
+| 520-5.1.15.200.010 | 15:131 | has studied Temporalists for decades; behind Jericho and doesn't know how |  |
+| 520-5.1.15.200.011 | 15:133 | she thought they could count the hairs in her nose |  |
+| 520-5.1.16.200.012 | 16:1 | on paper a government office building |  |
+| 520-5.1.17.200.013 | 17:31 | full name |  |
+| 520-5.1.17.200.014 | 17:35 | black budget, autonomous, only the Secretary of Defense has contact |  |
+| 520-5.1.17.200.015 | 17:59 | monitors enhanced people in cities |  |
+| 520-5.1.17.200.016 | 17:299 | observes, does not enhance |  |
+| 520-5.1.20.200.017 | 20:39 | treated it as a temporal problem |  |
+| 520-5.1.20.200.018 | 20:57 | doesn't wait for grant approval |  |
+| 520-5.1.23.200.019 | 23:37 | full name, black budget, international |  |
+
+## 300 Uses ability
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 520-5.1.15.300.001 | 15:135 | monitors the warehouse, Kain and Ahdia |  |
+
+## 310 Ability limit
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 520-5.1.15.310.001 | 15:135 | only "to some extent"; can't decipher the man's math |  |
 
 ## 500 Relationship
 
@@ -62,15 +76,19 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 | Code | Line | What | With |
 |---|---|---|---|
 | 520-5.1.13.610.001 | 13:15 | named |  |
-| 520-5.1.13.610.002 | 13:153 |  |  |
-| 520-5.1.14b.610.003 | 14b:181 |  |  |
-| 520-5.1.17.610.004 | 17:135 |  |  |
-| 520-5.1.19.610.005 | 19:127 |  |  |
-| 520-5.1.19.610.006 | 19:187 |  |  |
-| 520-5.1.30.610.007 | 30:87 |  |  |
-| 520-5.1.30.610.008 | 30:93 |  |  |
-| 520-5.1.30.610.009 | 30:361 |  |  |
-| 520-5.1.30.610.010 | 30:425 |  |  |
+| 520-5.1.13.610.002 | 13:37 | knew she'd need a chair |  |
+| 520-5.1.13.610.003 | 13:153 |  |  |
+| 520-5.1.14b.610.004 | 14b:181 |  |  |
+| 520-5.1.14b.610.005 | 14b:223 | "what's coming" |  |
+| 520-5.1.17.610.006 | 17:135 |  |  |
+| 520-5.1.19.610.007 | 19:127 |  |  |
+| 520-5.1.19.610.008 | 19:163 | cosmic-level incidents |  |
+| 520-5.1.19.610.009 | 19:187 |  |  |
+| 520-5.1.20.610.010 | 20:113 | cosmic threats, dimensional breaches |  |
+| 520-5.1.30.610.011 | 30:87 |  |  |
+| 520-5.1.30.610.012 | 30:93 |  |  |
+| 520-5.1.30.610.013 | 30:361 |  |  |
+| 520-5.1.30.610.014 | 30:425 |  |  |
 
 ## 620 Knows
 
@@ -80,15 +98,6 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 | 520-5.1.17.620.002 | 17:299 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
 | 520-5.1.19.620.003 | 19:127 |  | Ruth Carter |
 | 520-5.1.23.620.004 | 23:37 |  | The Go Squad |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 520-5.1.13.630.001 | 13:37 | knew she'd need a chair |  |
-| 520-5.1.14b.630.002 | 14b:223 | "what's coming" |  |
-| 520-5.1.19.630.003 | 19:163 | cosmic-level incidents |  |
-| 520-5.1.20.630.004 | 20:113 | cosmic threats, dimensional breaches |  |
 
 ## 800 Theme
 

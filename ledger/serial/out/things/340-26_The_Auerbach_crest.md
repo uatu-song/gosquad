@@ -11,12 +11,12 @@ Props: clothing and worn items. Named code in the ledgers: ITM-AUERBACH-CREST.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 340-26.1.15.210.001 | 15:309 | silver shield with a crack, CADENS above, AUERBACH below |  |
+| 340-26.1.15.210.001 | 15:313 | silver shield with a crack, CADENS above, AUERBACH below |  |
 
 ## 610 Used
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 340-26.1.15.610.001 | 15:305 |  | Dr. Ryu Matsuda |
-| 340-26.1.15.610.002 | 15:317 |  |  |
-| 340-26.1.15.610.003 | 15:337 | on the nightstand |  |
+| 340-26.1.15.610.001 | 15:309 |  | Dr. Ryu Matsuda |
+| 340-26.1.15.610.002 | 15:321 |  |  |
+| 340-26.1.15.610.003 | 15:341 | on the nightstand |  |

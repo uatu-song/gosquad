@@ -17,8 +17,8 @@ Tech: surveillance and communications.
 | 250-12.1.14b.610.005 | 14b:167 |  |  |
 | 250-12.1.14b.610.006 | 14b:189 |  |  |
 | 250-12.1.15.610.007 | 15:41 |  |  |
-| 250-12.1.15.610.008 | 15:179 | the footage her size was taken from |  |
-| 250-12.1.15.610.009 | 15:333 | the surveillance footage |  |
+| 250-12.1.15.610.008 | 15:183 | the footage her size was taken from |  |
+| 250-12.1.15.610.009 | 15:337 | the surveillance footage |  |
 | 250-12.1.19.610.010 | 19:113 |  | The FAERIS drone at the docks extraction |
 | 250-12.1.23.610.011 | 23:161 |  |  |
 | 250-12.1.23.610.012 | 23:179 |  |  |

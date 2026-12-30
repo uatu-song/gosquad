@@ -6,7 +6,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P1.2.b01.630.001 | shot 1.3 | Setup | she is organizing it |  |
+| 710-P1.2.b01.600.001 | shot 1.3 | Acts | she is organizing it |  |
 | 710-P1.2.b01.610.001 | shot 1.4 | Used | a big crowd |  |
 | 710-P1.2.b01.610.002 | shot 1.7 | Used |  |  |
 

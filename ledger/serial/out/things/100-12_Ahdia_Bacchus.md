@@ -6,25 +6,23 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|
 | 100 On the page | 33 |
 | 110 Named | 311 |
-| 200 Fact | 56 |
+| 200 Fact | 57 |
 | 210 Looks | 22 |
 | 220 Wears | 28 |
 | 230 Body | 177 |
-| 240 Mind | 236 |
+| 240 Mind | 237 |
 | 300 Uses ability | 71 |
 | 310 Ability limit | 7 |
 | 320 Parkour move | 11 |
 | 330 Hand-to-hand move | 13 |
-| 400 Speaks | 343 |
+| 400 Speaks | 344 |
 | 500 Relationship | 197 |
-| 600 Acts | 259 |
+| 600 Acts | 264 |
 | 610 Used | 44 |
 | 620 Knows | 54 |
-| 630 Setup | 16 |
-| 640 Payoff | 1 |
 | 800 Theme | 166 |
 | 850 Holds point of view | 28 |
-| 860 Makes a joke | 109 |
+| 860 Makes a joke | 111 |
 | 870 Makes a pop culture reference | 85 |
 
 ## 100 On the page
@@ -46,7 +44,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.14a.100.013 | 14a:1 | lines 1 to 127 |  |
 | 100-12.1.14b.100.014 | 14b:1 | lines 1 to 237 |  |
 | 100-12.1.15.100.015 | 15:1 | lines 1 to 37 |  |
-| 100-12.1.15.100.016 | 15:41 | lines 41 to 341 |  |
+| 100-12.1.15.100.016 | 15:41 | lines 41 to 345 |  |
 | 100-12.1.16.100.017 | 16:1 | lines 1 to 167 |  |
 | 100-12.1.19.100.018 | 19:7 | lines 7 to 119 |  |
 | 100-12.1.19.100.019 | 19:121 | lines 121 to 161 |  |
@@ -67,7 +65,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 ## 110 Named
 
-2:8, 2:10, 2:14, 2:19, 2:23, 2:26, 2:30, 2:32, 2:34, 2:37, 2:38, 2:40, 2:41, 2:42, 2:43, 2:46, 2:52, 2:53, 2:57, 2:60, 2:63, 2:66, 2:68, 2:73, 2:74, 2:76, 2:79, 2:80, 2:88, 2:89, 2:96, 2:97, 3:7, 3:8, 3:9, 3:11, 3:12, 3:13, 3:14, 3:16, 3:18, 3:21, 3:23, 3:30, 3:38, 3:40, 3:43, 3:46, 3:47, 3:49, 3:50, 3:52, 3:53, 3:54, 3:55, 3:57, 3:58, 3:61, 3:69, 3:74, 3:77, 3:81, 3:82, 3:83, 4:5, 4:7, 4:9, 4:12, 4:13, 4:15, 4:17, 4:22, 4:28, 4:30, 4:33, 4:37, 4:39, 4:41, 4:42, 4:44, 4:45, 5:5, 5:7, 5:9, 5:10, 5:11, 5:12, 5:13, 5:15, 5:19, 5:28, 5:30, 5:35, 5:47, 5:50, 5:54, 5:57, 5:58, 5:60, 5:62, 5:64, 5:66, 5:70, 5:71, 5:73, 5:79, 6:5, 6:10, 6:11, 6:13, 6:15, 6:16, 6:17, 6:19, 6:21, 6:22, 6:23, 6:24, 6:25, 6:26, 6:27, 6:28, 6:29, 6:30, 6:31, 6:32, 6:35, 6:37, 6:40, 7:5, 7:7, 7:12, 7:14, 7:16, 7:20, 7:23, 7:24, 7:25, 7:27, 7:28, 7:29, 7:30, 7:31, 7:32, 7:34, 7:36, 7:37, 8:27, 8:35, 8:40, 9:52, 12:119, 12:135, 12:143, 13:5, 13:9, 13:15, 13:37, 13:63, 13:81, 13:87, 13:101, 13:109, 13:115, 13:119, 13:125, 13:135, 13:167, 13:171, 13:177, 13:203, 13:211, 13:217, 13:221, 13:227, 13:241, 14a:15, 14a:17, 14a:19, 14a:25, 14a:57, 14a:83, 14b:1, 14b:59, 14b:61, 14b:63, 14b:65, 14b:79, 14b:99, 14b:107, 14b:113, 14b:143, 14b:145, 14b:155, 14b:161, 14b:163, 14b:171, 14b:197, 14b:207, 14b:213, 15:3, 15:9, 15:23, 15:27, 15:41, 15:49, 15:59, 15:73, 15:85, 15:157, 15:163, 15:195, 15:235, 15:265, 15:313, 15:317, 16:17, 16:49, 16:55, 16:77, 16:85, 16:131, 16:139, 16:153, 19:11, 19:13, 19:21, 19:25, 19:29, 19:41, 19:43, 19:51, 19:55, 19:77, 19:89, 19:91, 19:121, 20:27, 20:63, 20:113, 20:133, 20:137, 20:143, 20:145, 20:153, 20:159, 20:161, 20:177, 20:183, 20:203, 20:221, 20:235, 20:249, 20:267, 20:287, 20:293, 20:295, 23:233, 24:27, 24:85, 24:101, 24:107, 24:143, 24:151, 24:161, 24:169, 25:7, 25:33, 25:53, 25:61, 25:85, 25:87, 25:95, 26:29, 26:127, 28:3, 28:15, 28:33, 28:41, 28:71, 28:75, 28:85, 28:91, 28:109, 28:119, 28:141, 28:161, 28:165, 29:39, 29:119, 29:155, 29:187, 29:189, 30:31, 30:105, 30:155, 30:165, 30:191, 30:207, 30:261, 30:267, 30:285, 30:287, 30:307, 30:315, 30:327, 30:341, 30:343, 30:359, 30:419, 30:435
+2:8, 2:10, 2:14, 2:19, 2:23, 2:26, 2:30, 2:32, 2:34, 2:37, 2:38, 2:40, 2:41, 2:42, 2:43, 2:46, 2:52, 2:53, 2:57, 2:60, 2:63, 2:66, 2:68, 2:73, 2:74, 2:76, 2:79, 2:80, 2:88, 2:89, 2:96, 2:97, 3:7, 3:8, 3:9, 3:11, 3:12, 3:13, 3:14, 3:16, 3:18, 3:21, 3:23, 3:30, 3:38, 3:40, 3:43, 3:46, 3:47, 3:49, 3:50, 3:52, 3:53, 3:54, 3:55, 3:57, 3:58, 3:61, 3:69, 3:74, 3:77, 3:81, 3:82, 3:83, 4:5, 4:7, 4:9, 4:12, 4:13, 4:15, 4:17, 4:22, 4:28, 4:30, 4:33, 4:37, 4:39, 4:41, 4:42, 4:44, 4:45, 5:5, 5:7, 5:9, 5:10, 5:11, 5:12, 5:13, 5:15, 5:19, 5:28, 5:30, 5:35, 5:47, 5:50, 5:54, 5:57, 5:58, 5:60, 5:62, 5:64, 5:66, 5:70, 5:71, 5:73, 5:79, 6:5, 6:10, 6:11, 6:13, 6:15, 6:16, 6:17, 6:19, 6:21, 6:22, 6:23, 6:24, 6:25, 6:26, 6:27, 6:28, 6:29, 6:30, 6:31, 6:32, 6:35, 6:37, 6:40, 7:5, 7:7, 7:12, 7:14, 7:16, 7:20, 7:23, 7:24, 7:25, 7:27, 7:28, 7:29, 7:30, 7:31, 7:32, 7:34, 7:36, 7:37, 8:27, 8:35, 8:40, 9:52, 12:119, 12:135, 12:143, 13:5, 13:9, 13:15, 13:37, 13:63, 13:81, 13:87, 13:101, 13:109, 13:115, 13:119, 13:125, 13:135, 13:167, 13:171, 13:177, 13:203, 13:211, 13:217, 13:221, 13:227, 13:241, 14a:15, 14a:17, 14a:19, 14a:25, 14a:57, 14a:83, 14b:1, 14b:59, 14b:61, 14b:63, 14b:65, 14b:79, 14b:99, 14b:107, 14b:113, 14b:143, 14b:145, 14b:155, 14b:161, 14b:163, 14b:171, 14b:197, 14b:207, 14b:213, 15:3, 15:9, 15:23, 15:27, 15:41, 15:49, 15:59, 15:73, 15:85, 15:161, 15:167, 15:199, 15:239, 15:269, 15:317, 15:321, 16:17, 16:49, 16:55, 16:77, 16:85, 16:131, 16:139, 16:153, 19:11, 19:13, 19:21, 19:25, 19:29, 19:41, 19:43, 19:51, 19:55, 19:77, 19:89, 19:91, 19:121, 20:27, 20:63, 20:113, 20:133, 20:137, 20:143, 20:145, 20:153, 20:159, 20:161, 20:177, 20:183, 20:203, 20:221, 20:235, 20:249, 20:267, 20:287, 20:293, 20:295, 23:233, 24:27, 24:85, 24:101, 24:107, 24:143, 24:151, 24:161, 24:169, 25:7, 25:33, 25:53, 25:61, 25:85, 25:87, 25:95, 26:29, 26:127, 28:3, 28:15, 28:33, 28:41, 28:71, 28:75, 28:85, 28:91, 28:109, 28:119, 28:141, 28:161, 28:165, 29:39, 29:119, 29:155, 29:187, 29:189, 30:31, 30:105, 30:155, 30:165, 30:191, 30:207, 30:261, 30:267, 30:285, 30:287, 30:307, 30:315, 30:327, 30:341, 30:343, 30:359, 30:419, 30:435
 
 ## 200 Fact
 
@@ -116,19 +114,20 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.14b.200.041 | 14b:231 | lonely for years |  |
 | 100-12.1.15.200.042 | 15:59 | "Our Temporalist" |  |
 | 100-12.1.15.200.043 | 15:73 | has seen Homecoming six times |  |
-| 100-12.1.15.200.044 | 15:155 | works by instinct |  |
-| 100-12.1.15.200.045 | 15:203 | watched anime at 4 AM, insomnia |  |
-| 100-12.1.15.200.046 | 15:287 | fast learner |  |
-| 100-12.1.16.200.047 | 16:1 | film references |  |
-| 100-12.1.19.200.048 | 19:67 | twenty-seven, presumed dead since August |  |
-| 100-12.1.20.200.049 | 20:113 | maybe the only Temporalist who can stop them |  |
-| 100-12.1.20.200.050 | 20:227 | no job, twelve hours of TV, gas station food |  |
-| 100-12.1.20.200.051 | 20:233 | has saved every one of them |  |
-| 100-12.1.25.200.052 | 25:7 | Firas's big sister |  |
-| 100-12.1.25.200.053 | 25:37 | needed a drone to travel |  |
-| 100-12.1.25.200.054 | 25:73 | kept it secret from anger at Firas and shyness |  |
-| 100-12.1.30.200.055 | 30:359 | no clearance |  |
-| 100-12.1.30.200.056 | 30:439 | more important than they thought |  |
+| 100-12.1.15.200.044 | 15:135 | tracked when she uses her powers |  |
+| 100-12.1.15.200.045 | 15:159 | works by instinct |  |
+| 100-12.1.15.200.046 | 15:207 | watched anime at 4 AM, insomnia |  |
+| 100-12.1.15.200.047 | 15:291 | fast learner |  |
+| 100-12.1.16.200.048 | 16:1 | film references |  |
+| 100-12.1.19.200.049 | 19:67 | twenty-seven, presumed dead since August |  |
+| 100-12.1.20.200.050 | 20:113 | maybe the only Temporalist who can stop them |  |
+| 100-12.1.20.200.051 | 20:227 | no job, twelve hours of TV, gas station food |  |
+| 100-12.1.20.200.052 | 20:233 | has saved every one of them |  |
+| 100-12.1.25.200.053 | 25:7 | Firas's big sister |  |
+| 100-12.1.25.200.054 | 25:37 | needed a drone to travel |  |
+| 100-12.1.25.200.055 | 25:73 | kept it secret from anger at Firas and shyness |  |
+| 100-12.1.30.200.056 | 30:359 | no clearance |  |
+| 100-12.1.30.200.057 | 30:439 | more important than they thought |  |
 
 ## 210 Looks
 
@@ -141,8 +140,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.13.210.005 | 13:79 | in the footage, small, in pajamas |  |
 | 100-12.1.14a.210.006 | 14a:41 | on the floor |  |
 | 100-12.1.14a.210.007 | 14a:127 |  |  |
-| 100-12.1.15.210.008 | 15:207 | raised eyebrow |  |
-| 100-12.1.15.210.009 | 15:265 | armored, masked, capable |  |
+| 100-12.1.15.210.008 | 15:211 | raised eyebrow |  |
+| 100-12.1.15.210.009 | 15:269 | armored, masked, capable |  |
 | 100-12.1.19.210.010 | 19:7 | a small figure, one hand out |  |
 | 100-12.1.19.210.011 | 19:9 | shoulders squared, chin up, arm out as if holding a door |  |
 | 100-12.1.19.210.012 | 19:21 | matte black torn gear |  |
@@ -169,11 +168,11 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.13.220.006 | 13:241 |  | Ahdia's sneakers |
 | 100-12.1.15.220.007 | 15:41 | sneakers | Ahdia's sneakers |
 | 100-12.1.15.220.008 | 15:101 |  | Gray scrubs |
-| 100-12.1.15.220.009 | 15:145 | her own clothes |  |
-| 100-12.1.15.220.010 | 15:179 | fits exactly | The Temporalist suit |
-| 100-12.1.15.220.011 | 15:183 |  | HUD visor |
-| 100-12.1.15.220.012 | 15:249 |  | Panic-button watch |
-| 100-12.1.15.220.013 | 15:261 |  | The domino mask |
+| 100-12.1.15.220.009 | 15:149 | her own clothes |  |
+| 100-12.1.15.220.010 | 15:183 | fits exactly | The Temporalist suit |
+| 100-12.1.15.220.011 | 15:187 |  | HUD visor |
+| 100-12.1.15.220.012 | 15:253 |  | Panic-button watch |
+| 100-12.1.15.220.013 | 15:265 |  | The domino mask |
 | 100-12.1.19.220.014 | 19:21 | torn at the shoulder; hanging off one corner | The Temporalist suit, The domino mask |
 | 100-12.1.24.220.015 | 24:9 |  | Ahdia's hoodie |
 | 100-12.1.24.220.016 | 24:161 |  | The hospital gown |
@@ -253,11 +252,11 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.15.230.057 | 15:111 | elevated heart rate, cellular degradation markers |  |
 | 100-12.1.15.230.058 | 15:115 | bright threads through her ribs and arms |  |
 | 100-12.1.15.230.059 | 15:117 |  |  |
-| 100-12.1.15.230.060 | 15:147 | adapting, no rejection |  |
-| 100-12.1.15.230.061 | 15:171 | ears ring |  |
-| 100-12.1.15.230.062 | 15:285 | legs shaking |  |
-| 100-12.1.15.230.063 | 15:327 | exhausted |  |
-| 100-12.1.15.230.064 | 15:341 | asleep |  |
+| 100-12.1.15.230.060 | 15:151 | adapting, no rejection |  |
+| 100-12.1.15.230.061 | 15:175 | ears ring |  |
+| 100-12.1.15.230.062 | 15:289 | legs shaking |  |
+| 100-12.1.15.230.063 | 15:331 | exhausted |  |
+| 100-12.1.15.230.064 | 15:345 | asleep |  |
 | 100-12.1.16.230.065 | 16:43 | a pull in her chest, grips the armrest |  |
 | 100-12.1.16.230.066 | 16:55 | a vein at her temple |  |
 | 100-12.1.16.230.067 | 16:69 | sweat everywhere |  |
@@ -544,74 +543,75 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.15.240.166 | 15:105 | uncomfortable |  |
 | 100-12.1.15.240.167 | 15:109 | wants it over |  |
 | 100-12.1.15.240.168 | 15:125 | stark |  |
-| 100-12.1.15.240.169 | 15:163 | wry |  |
-| 100-12.1.15.240.170 | 15:167 | confused |  |
-| 100-12.1.15.240.171 | 15:179 | finds it creepy |  |
-| 100-12.1.15.240.172 | 15:199 | playful |  |
-| 100-12.1.15.240.173 | 15:223 | unnerved |  |
-| 100-12.1.15.240.174 | 15:235 | amazed |  |
-| 100-12.1.15.240.175 | 15:241 | wry |  |
-| 100-12.1.15.240.176 | 15:261 | feels ridiculous |  |
-| 100-12.1.15.240.177 | 15:265 | pleased |  |
-| 100-12.1.15.240.178 | 15:285 | hopeful, suspicious |  |
-| 100-12.1.15.240.179 | 15:289 | jokes |  |
-| 100-12.1.15.240.180 | 15:297 | mock offended |  |
-| 100-12.1.15.240.181 | 15:301 | sold |  |
-| 100-12.1.15.240.182 | 15:313 | likes a name with no history |  |
-| 100-12.1.15.240.183 | 15:331 | guarded |  |
-| 100-12.1.15.240.184 | 15:335 | no answer ready |  |
-| 100-12.1.15.240.185 | 15:337 | approves the bed |  |
-| 100-12.1.15.240.186 | 15:339 | accomplished |  |
-| 100-12.1.16.240.187 | 16:5 | stopped waiting for warmth |  |
-| 100-12.1.16.240.188 | 16:17 | is the wizard |  |
-| 100-12.1.16.240.189 | 16:35 | relieved |  |
-| 100-12.1.16.240.190 | 16:39 | jokes |  |
-| 100-12.1.16.240.191 | 16:131 | unsure |  |
-| 100-12.1.16.240.192 | 16:167 | dread |  |
-| 100-12.1.19.240.193 | 19:13 | flat, certain |  |
-| 100-12.1.20.240.194 | 20:191 | weak |  |
-| 100-12.1.20.240.195 | 20:195 | surprised to be alive |  |
-| 100-12.1.20.240.196 | 20:203 | silent |  |
-| 100-12.1.20.240.197 | 20:205 | wanted to be let go |  |
-| 100-12.1.20.240.198 | 20:209 | done |  |
-| 100-12.1.20.240.199 | 20:221 | withdrawn |  |
-| 100-12.1.20.240.200 | 20:235 | invisible |  |
-| 100-12.1.20.240.201 | 20:239 | level, used up |  |
-| 100-12.1.20.240.202 | 20:255 | doubtful |  |
-| 100-12.1.20.240.203 | 20:267 | no answer |  |
-| 100-12.1.20.240.204 | 20:277 | resigned |  |
-| 100-12.1.20.240.205 | 20:295 | waiting |  |
-| 100-12.1.24.240.206 | 24:5 |  |  |
-| 100-12.1.24.240.207 | 24:27 | scared |  |
-| 100-12.1.24.240.208 | 24:67 | horrified |  |
-| 100-12.1.24.240.209 | 24:79 | afraid |  |
-| 100-12.1.24.240.210 | 24:131 | frustrated |  |
-| 100-12.1.25.240.211 | 25:5 | breaks first |  |
-| 100-12.1.25.240.212 | 25:7 | nervous jokes |  |
-| 100-12.1.25.240.213 | 25:23 | jokes |  |
-| 100-12.1.25.240.214 | 25:75 | loses the thread |  |
-| 100-12.1.25.240.215 | 25:87 | smiles |  |
-| 100-12.1.26.240.216 | 26:3 | detached |  |
-| 100-12.1.26.240.217 | 26:11 | dry |  |
-| 100-12.1.26.240.218 | 26:41 | cheerful about it |  |
-| 100-12.1.26.240.219 | 26:45 | hurt |  |
-| 100-12.1.26.240.220 | 26:59 | anger on top |  |
-| 100-12.1.26.240.221 | 26:121 | unsurprised |  |
-| 100-12.1.26.240.222 | 26:135 | jokes |  |
-| 100-12.1.26.240.223 | 26:141 | hurt |  |
-| 100-12.1.28.240.224 | 28:75 | helpless |  |
-| 100-12.1.28.240.225 | 28:111 | "They'd won." |  |
-| 100-12.1.28.240.226 | 28:143 | confused |  |
-| 100-12.1.29.240.227 | 29:127 | full of questions |  |
-| 100-12.1.30.240.228 | 30:1 | low |  |
-| 100-12.1.30.240.229 | 30:21 | guarded |  |
-| 100-12.1.30.240.230 | 30:25 | no use for luck |  |
-| 100-12.1.30.240.231 | 30:37 | sarcastic |  |
-| 100-12.1.30.240.232 | 30:43 | flat |  |
-| 100-12.1.30.240.233 | 30:47 | flat |  |
-| 100-12.1.30.240.234 | 30:67 | wary |  |
-| 100-12.1.30.240.235 | 30:79 | raw |  |
-| 100-12.1.30.240.236 | 30:81 | doesn't take it back |  |
+| 100-12.1.15.240.169 | 15:133 | surprised |  |
+| 100-12.1.15.240.170 | 15:167 | wry |  |
+| 100-12.1.15.240.171 | 15:171 | confused |  |
+| 100-12.1.15.240.172 | 15:183 | finds it creepy |  |
+| 100-12.1.15.240.173 | 15:203 | playful |  |
+| 100-12.1.15.240.174 | 15:227 | unnerved |  |
+| 100-12.1.15.240.175 | 15:239 | amazed |  |
+| 100-12.1.15.240.176 | 15:245 | wry |  |
+| 100-12.1.15.240.177 | 15:265 | feels ridiculous |  |
+| 100-12.1.15.240.178 | 15:269 | pleased |  |
+| 100-12.1.15.240.179 | 15:289 | hopeful, suspicious |  |
+| 100-12.1.15.240.180 | 15:293 | jokes |  |
+| 100-12.1.15.240.181 | 15:301 | mock offended |  |
+| 100-12.1.15.240.182 | 15:305 | sold |  |
+| 100-12.1.15.240.183 | 15:317 | likes a name with no history |  |
+| 100-12.1.15.240.184 | 15:335 | guarded |  |
+| 100-12.1.15.240.185 | 15:339 | no answer ready |  |
+| 100-12.1.15.240.186 | 15:341 | approves the bed |  |
+| 100-12.1.15.240.187 | 15:343 | accomplished |  |
+| 100-12.1.16.240.188 | 16:5 | stopped waiting for warmth |  |
+| 100-12.1.16.240.189 | 16:17 | is the wizard |  |
+| 100-12.1.16.240.190 | 16:35 | relieved |  |
+| 100-12.1.16.240.191 | 16:39 | jokes |  |
+| 100-12.1.16.240.192 | 16:131 | unsure |  |
+| 100-12.1.16.240.193 | 16:167 | dread |  |
+| 100-12.1.19.240.194 | 19:13 | flat, certain |  |
+| 100-12.1.20.240.195 | 20:191 | weak |  |
+| 100-12.1.20.240.196 | 20:195 | surprised to be alive |  |
+| 100-12.1.20.240.197 | 20:203 | silent |  |
+| 100-12.1.20.240.198 | 20:205 | wanted to be let go |  |
+| 100-12.1.20.240.199 | 20:209 | done |  |
+| 100-12.1.20.240.200 | 20:221 | withdrawn |  |
+| 100-12.1.20.240.201 | 20:235 | invisible |  |
+| 100-12.1.20.240.202 | 20:239 | level, used up |  |
+| 100-12.1.20.240.203 | 20:255 | doubtful |  |
+| 100-12.1.20.240.204 | 20:267 | no answer |  |
+| 100-12.1.20.240.205 | 20:277 | resigned |  |
+| 100-12.1.20.240.206 | 20:295 | waiting |  |
+| 100-12.1.24.240.207 | 24:5 |  |  |
+| 100-12.1.24.240.208 | 24:27 | scared |  |
+| 100-12.1.24.240.209 | 24:67 | horrified |  |
+| 100-12.1.24.240.210 | 24:79 | afraid |  |
+| 100-12.1.24.240.211 | 24:131 | frustrated |  |
+| 100-12.1.25.240.212 | 25:5 | breaks first |  |
+| 100-12.1.25.240.213 | 25:7 | nervous jokes |  |
+| 100-12.1.25.240.214 | 25:23 | jokes |  |
+| 100-12.1.25.240.215 | 25:75 | loses the thread |  |
+| 100-12.1.25.240.216 | 25:87 | smiles |  |
+| 100-12.1.26.240.217 | 26:3 | detached |  |
+| 100-12.1.26.240.218 | 26:11 | dry |  |
+| 100-12.1.26.240.219 | 26:41 | cheerful about it |  |
+| 100-12.1.26.240.220 | 26:45 | hurt |  |
+| 100-12.1.26.240.221 | 26:59 | anger on top |  |
+| 100-12.1.26.240.222 | 26:121 | unsurprised |  |
+| 100-12.1.26.240.223 | 26:135 | jokes |  |
+| 100-12.1.26.240.224 | 26:141 | hurt |  |
+| 100-12.1.28.240.225 | 28:75 | helpless |  |
+| 100-12.1.28.240.226 | 28:111 | "They'd won." |  |
+| 100-12.1.28.240.227 | 28:143 | confused |  |
+| 100-12.1.29.240.228 | 29:127 | full of questions |  |
+| 100-12.1.30.240.229 | 30:1 | low |  |
+| 100-12.1.30.240.230 | 30:21 | guarded |  |
+| 100-12.1.30.240.231 | 30:25 | no use for luck |  |
+| 100-12.1.30.240.232 | 30:37 | sarcastic |  |
+| 100-12.1.30.240.233 | 30:43 | flat |  |
+| 100-12.1.30.240.234 | 30:47 | flat |  |
+| 100-12.1.30.240.235 | 30:67 | wary |  |
+| 100-12.1.30.240.236 | 30:79 | raw |  |
+| 100-12.1.30.240.237 | 30:81 | doesn't take it back |  |
 
 ## 300 Uses ability
 
@@ -657,11 +657,11 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.14b.300.038 | 14b:123 | six hours across the sites; 47 times | Time power, Force amplification |
 | 100-12.1.14b.300.039 | 14b:143 |  | Time power |
 | 100-12.1.14b.300.040 | 14b:163 |  | Time power |
-| 100-12.1.15.300.041 | 15:215 |  | Time power |
-| 100-12.1.15.300.042 | 15:233 | releases | Time power |
-| 100-12.1.15.300.043 | 15:273 | halts the pendulum and timer at 00:03.87 | Time power |
-| 100-12.1.15.300.044 | 15:277 | first shrink | Shrinking the time field |
-| 100-12.1.15.300.045 | 15:281 | snug to the room | Shrinking the time field |
+| 100-12.1.15.300.041 | 15:219 |  | Time power |
+| 100-12.1.15.300.042 | 15:237 | releases | Time power |
+| 100-12.1.15.300.043 | 15:277 | halts the pendulum and timer at 00:03.87 | Time power |
+| 100-12.1.15.300.044 | 15:281 | first shrink | Shrinking the time field |
+| 100-12.1.15.300.045 | 15:285 | snug to the room | Shrinking the time field |
 | 100-12.1.16.300.046 | 16:29 |  | Time bubbles around others, amplified by FAERIS |
 | 100-12.1.16.300.047 | 16:49 | answers before deciding | Time bubbles around others, amplified by FAERIS |
 | 100-12.1.16.300.048 | 16:69 | holds | Time bubbles around others, amplified by FAERIS |
@@ -916,172 +916,173 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.15.400.175 | 15:121 | Replacing me with what? |  |
 | 100-12.1.15.400.176 | 15:125 | So I'm turning into a Hyper Seed. |  |
 | 100-12.1.15.400.177 | 15:129 | Can you stop it? |  |
-| 100-12.1.15.400.178 | 15:137 | And if you can't? |  |
-| 100-12.1.15.400.179 | 15:149 | And the bad news? |  |
-| 100-12.1.15.400.180 | 15:153 | Can you fix it? |  |
-| 100-12.1.15.400.181 | 15:163 | CADENS is really going all-in on the superhero aesthetic, huh? |  |
-| 100-12.1.15.400.182 | 15:167 | What? |  |
-| 100-12.1.15.400.183 | 15:175 | Changing room? |  |
-| 100-12.1.15.400.184 | 15:183 | Whoa. |  |
-| 100-12.1.15.400.185 | 15:191 | I can see your heart rate went up. |  |
-| 100-12.1.15.400.186 | 15:195 | I'm also detecting, |  |
-| 100-12.1.15.400.187 | 15:199 | I contain multitudes. |  |
-| 100-12.1.15.400.188 | 15:203 | Also I watched a lot of anime at 4 AM when sleep wouldn't come. |  |
-| 100-12.1.15.400.189 | 15:223 | This is deeply weird. |  |
-| 100-12.1.15.400.190 | 15:227 | What show did I reference earlier? |  |
-| 100-12.1.15.400.191 | 15:235 | That, |  |
-| 100-12.1.15.400.192 | 15:241 | I feel like I'm either cosplaying, |  |
-| 100-12.1.15.400.193 | 15:245 | Does it have to be black? |  |
-| 100-12.1.15.400.194 | 15:251 | Anything else? |  |
-| 100-12.1.15.400.195 | 15:255 | A mask. |  |
-| 100-12.1.15.400.196 | 15:259 | I'll take it. |  |
-| 100-12.1.15.400.197 | 15:261 | I look ridiculous, |  |
-| 100-12.1.15.400.198 | 15:265 | What now? |  |
-| 100-12.1.15.400.199 | 15:281 | I felt it, |  |
-| 100-12.1.15.400.200 | 15:285 | Really? |  |
-| 100-12.1.15.400.201 | 15:289 | I watch a lot of training montages. |  |
-| 100-12.1.15.400.202 | 15:293 | Where am I supposed to sleep? |  |
-| 100-12.1.15.400.203 | 15:297 | Hey. My penthouse has excellent TV. |  |
-| 100-12.1.15.400.204 | 15:301 | Sold. |  |
-| 100-12.1.15.400.205 | 15:307 | What's this? |  |
-| 100-12.1.15.400.206 | 15:313 | Auerbach, |  |
-| 100-12.1.15.400.207 | 15:317 | No. |  |
-| 100-12.1.15.400.208 | 15:321 | Yeah. |  |
-| 100-12.1.15.400.209 | 15:327 | Desperately. |  |
-| 100-12.1.15.400.210 | 15:331 | You don't know how I'm handling it. |  |
-| 100-12.1.16.400.211 | 16:35 | This is much better than what I thought I'd have to do. |  |
-| 100-12.1.16.400.212 | 16:39 | Much sweatier. |  |
-| 100-12.1.16.400.213 | 16:93 | I'm fine. |  |
-| 100-12.1.16.400.214 | 16:101 | How much time do I have? |  |
-| 100-12.1.16.400.215 | 16:113 | Can you fix it? |  |
-| 100-12.1.16.400.216 | 16:117 | That's not an option. |  |
-| 100-12.1.16.400.217 | 16:121 | And if I don't stop? |  |
-| 100-12.1.19.400.218 | 19:13 | Don't move, |  |
-| 100-12.1.19.400.219 | 19:19 | You're at the edge of the . . . the freeze. If you step outside, you'l |  |
-| 100-12.1.19.400.220 | 19:31 | Sorry. Can't hold it as steady as I used to. |  |
-| 100-12.1.19.400.221 | 19:35 | This is going to be weird, |  |
-| 100-12.1.19.400.222 | 19:37 | When I unfreeze him, he's going to keep punching. But you won't be the |  |
-| 100-12.1.19.400.223 | 19:41 | On three, |  |
-| 100-12.1.19.400.224 | 19:43 | One . . . two . . . |  |
-| 100-12.1.19.400.225 | 19:57 | Saved you . . . like I saved all of them . . . |  |
-| 100-12.1.19.400.226 | 19:73 | They needed . . . to believe . . . |  |
-| 100-12.1.19.400.227 | 19:77 | Worth it. |  |
-| 100-12.1.19.400.228 | 19:83 | Since the warehouse. Since the explosion. Since you all . . . |  |
-| 100-12.1.19.400.229 | 19:85 | Needed to matter. Needed to help. He said I was already dead inside, s |  |
-| 100-12.1.20.400.230 | 20:191 | Hey. |  |
-| 100-12.1.20.400.231 | 20:195 | I'm alive? |  |
-| 100-12.1.20.400.232 | 20:199 | Like I died and came back wrong. |  |
-| 100-12.1.20.400.233 | 20:205 | Why didn't you let me? |  |
-| 100-12.1.20.400.234 | 20:209 | I was done. I saved you. That's all I needed to do. Why bring me back? |  |
-| 100-12.1.20.400.235 | 20:213 | You barely know me. |  |
-| 100-12.1.20.400.236 | 20:217 | It's the same thing. |  |
-| 100-12.1.20.400.237 | 20:223 | If I'm not useful, what am I? |  |
-| 100-12.1.20.400.238 | 20:227 | I'm not . . . I don't have anything else. No job. No life. I watch TV  |  |
-| 100-12.1.20.400.239 | 20:231 | Nothing. |  |
-| 100-12.1.20.400.240 | 20:235 | Because they don't know. |  |
-| 100-12.1.20.400.241 | 20:239 | I don't feel like one. |  |
-| 100-12.1.20.400.242 | 20:245 | What changed? |  |
-| 100-12.1.20.400.243 | 20:251 | What's in the vial? |  |
-| 100-12.1.20.400.244 | 20:255 | Should? |  |
-| 100-12.1.20.400.245 | 20:259 | And if it doesn't work? |  |
-| 100-12.1.20.400.246 | 20:263 | Why? |  |
-| 100-12.1.20.400.247 | 20:269 | I don't know how to be worth anything except this, |  |
-| 100-12.1.20.400.248 | 20:273 | How long? |  |
-| 100-12.1.20.400.249 | 20:277 | Then I had weeks anyway. |  |
-| 100-12.1.20.400.250 | 20:283 | Thank you, |  |
-| 100-12.1.20.400.251 | 20:289 | Ruth? |  |
-| 100-12.1.20.400.252 | 20:293 | Don't tell him, |  |
-| 100-12.1.24.400.253 | 24:27 | I'm scared, |  |
-| 100-12.1.24.400.254 | 24:51 | What happened? |  |
-| 100-12.1.24.400.255 | 24:55 | Where's Ruth? |  |
-| 100-12.1.24.400.256 | 24:59 | Where's Ruth? |  |
-| 100-12.1.24.400.257 | 24:63 | Left where? |  |
-| 100-12.1.24.400.258 | 24:67 | What the hell is that? |  |
-| 100-12.1.24.400.259 | 24:75 | They don't have powers, |  |
-| 100-12.1.24.400.260 | 24:79 | They're going to die. |  |
-| 100-12.1.24.400.261 | 24:87 | I need the treatment. |  |
-| 100-12.1.24.400.262 | 24:93 | Give me the treatment. |  |
-| 100-12.1.24.400.263 | 24:101 | I don't have six months, |  |
-| 100-12.1.24.400.264 | 24:131 | It's not like there's a dial I can turn! |  |
-| 100-12.1.24.400.265 | 24:143 | Did it work? |  |
-| 100-12.1.25.400.266 | 25:1 | Go, |  |
-| 100-12.1.25.400.267 | 25:7 | Uh . . . hi, guys, first-time caller, long-time fan, I'm Ahdia, Firas' |  |
-| 100-12.1.25.400.268 | 25:23 | Yeah, what gave it away? |  |
-| 100-12.1.25.400.269 | 25:27 | Oh, about that, yeah, turns out I could do it all along. |  |
-| 100-12.1.25.400.270 | 25:33 | Oh, yeah, look at you, Gloom Girl, penny for the pretty lady, |  |
-| 100-12.1.25.400.271 | 25:37 | To be fair, I just figured out that I could about fifteen minutes ago. |  |
-| 100-12.1.25.400.272 | 25:53 | Okay, whoa, hold on. |  |
-| 100-12.1.25.400.273 | 25:57 | And she's been trying to help me not die, so maybe we could table the  |  |
-| 100-12.1.25.400.274 | 25:61 | It's not her fault, |  |
-| 100-12.1.25.400.275 | 25:65 | Look, I know what you're thinking. Why didn't she tell you? Why all th |  |
-| 100-12.1.25.400.276 | 25:69 | And I didn't want you to know that someone like me had powers when you |  |
-| 100-12.1.25.400.277 | 25:73 | But you guys? You've been doing this with no powers at all. Just . . . |  |
-| 100-12.1.25.400.278 | 25:77 | I started wanting you guys to look all enhanced and amazing because .  |  |
-| 100-12.1.25.400.279 | 25:89 | I can hold this, |  |
-| 100-12.1.26.400.280 | 26:11 | Yeah, |  |
-| 100-12.1.26.400.281 | 26:19 | It's called 'hospital chic.' |  |
-| 100-12.1.26.400.282 | 26:25 | I got better, |  |
-| 100-12.1.26.400.283 | 26:31 | I've had worse Tuesdays, |  |
-| 100-12.1.26.400.284 | 26:35 | Am I? |  |
-| 100-12.1.26.400.285 | 26:39 | No, |  |
-| 100-12.1.26.400.286 | 26:51 | Something like that, |  |
-| 100-12.1.26.400.287 | 26:55 | But you're about to have a really bad fifteen seconds. |  |
-| 100-12.1.26.400.288 | 26:103 | You . . . |  |
-| 100-12.1.26.400.289 | 26:107 | you . . . had . . . enough? |  |
-| 100-12.1.26.400.290 | 26:129 | Hey, little bro. |  |
-| 100-12.1.26.400.291 | 26:135 | Gonna stop you right there. |  |
-| 100-12.1.26.400.292 | 26:139 | I know, |  |
-| 100-12.1.26.400.293 | 26:143 | We need to talk about it, |  |
-| 100-12.1.26.400.294 | 26:147 | Later, |  |
-| 100-12.1.26.400.295 | 26:151 | Why are you— |  |
-| 100-12.1.26.400.296 | 26:155 | But you're the guy who packs a go-bag, |  |
-| 100-12.1.26.400.297 | 26:163 | Firas, you need— |  |
-| 100-12.1.26.400.298 | 26:173 | The team? |  |
-| 100-12.1.26.400.299 | 26:177 | Okay, |  |
-| 100-12.1.26.400.300 | 26:181 | Yeah. |  |
-| 100-12.1.26.400.301 | 26:189 | Let's give them an opening. |  |
-| 100-12.1.26.400.302 | 26:193 | No better place than here! |  |
-| 100-12.1.28.400.303 | 28:143 | What's happening? |  |
-| 100-12.1.29.400.304 | 29:25 | Go, |  |
-| 100-12.1.29.400.305 | 29:31 | GO! |  |
-| 100-12.1.29.400.306 | 29:35 | Get them out! All of them! |  |
-| 100-12.1.29.400.307 | 29:87 | No— |  |
-| 100-12.1.29.400.308 | 29:89 | You can't—no Seed—you'll— |  |
-| 100-12.1.29.400.309 | 29:93 | Let go! |  |
-| 100-12.1.29.400.310 | 29:95 | Firas, let GO! |  |
-| 100-12.1.29.400.311 | 29:109 | Firas— |  |
-| 100-12.1.29.400.312 | 29:151 | NO! |  |
-| 100-12.1.29.400.313 | 29:165 | Firas, please— |  |
-| 100-12.1.30.400.314 | 30:7 | I'm standing, |  |
-| 100-12.1.30.400.315 | 30:11 | It does. |  |
-| 100-12.1.30.400.316 | 30:17 | How's the team? |  |
-| 100-12.1.30.400.317 | 30:27 | Let's get this over with. |  |
-| 100-12.1.30.400.318 | 30:37 | Fine, just dandy. |  |
-| 100-12.1.30.400.319 | 30:43 | Sure, |  |
-| 100-12.1.30.400.320 | 30:45 | Thanks. |  |
-| 100-12.1.30.400.321 | 30:53 | I had the Go Squad, |  |
-| 100-12.1.30.400.322 | 30:55 | They formed the chain. Pulled me back. They almost died doing it. |  |
-| 100-12.1.30.400.323 | 30:61 | It probably shouldn't give you ideas, |  |
-| 100-12.1.30.400.324 | 30:63 | It just happened to work out this time. They used timing and positioni |  |
-| 100-12.1.30.400.325 | 30:69 | Oh, you know. Most of what we do is guess and theorize because catacly |  |
-| 100-12.1.30.400.326 | 30:73 | I guessed, |  |
-| 100-12.1.30.400.327 | 30:75 | The Seed was channeling through me, not them. They were pulling on fle |  |
-| 100-12.1.30.400.328 | 30:79 | Don't. |  |
-| 100-12.1.30.400.329 | 30:83 | Don't analyze that. |  |
-| 100-12.1.30.400.330 | 30:91 | I can't use my powers anymore. The Seed's dormant. Maybe permanently. |  |
-| 100-12.1.30.400.331 | 30:97 | I'm flattered, |  |
-| 100-12.1.30.400.332 | 30:99 | But I'm ready to go back to my life. The couch has been booty calling  |  |
-| 100-12.1.30.400.333 | 30:103 | It's not like you won't have FAERIS tracking me anyway. |  |
-| 100-12.1.30.400.334 | 30:109 | It's been a pleasure and a privilege, |  |
-| 100-12.1.30.400.335 | 30:191 | You won't, |  |
-| 100-12.1.30.400.336 | 30:287 | Guys, |  |
-| 100-12.1.30.400.337 | 30:289 | You guys saved my life yesterday. Downtown. The singularity. |  |
-| 100-12.1.30.400.338 | 30:291 | When I was channeling those opposing forces, when I went . . . somewhe |  |
-| 100-12.1.30.400.339 | 30:293 | Even without me helping you in the background, you guys are real, genu |  |
-| 100-12.1.30.400.340 | 30:307 | This doesn't work without you, boss, |  |
-| 100-12.1.30.400.341 | 30:327 | All clear, |  |
-| 100-12.1.30.400.342 | 30:343 | Everyone's in position, |  |
-| 100-12.1.30.400.343 | 30:357 | Go get 'em. I got your back. |  |
+| 100-12.1.15.400.178 | 15:133 | What? I thought you guys could count the hairs in my nose. You can't p |  |
+| 100-12.1.15.400.179 | 15:141 | And if you can't? |  |
+| 100-12.1.15.400.180 | 15:153 | And the bad news? |  |
+| 100-12.1.15.400.181 | 15:157 | Can you fix it? |  |
+| 100-12.1.15.400.182 | 15:167 | CADENS is really going all-in on the superhero aesthetic, huh? |  |
+| 100-12.1.15.400.183 | 15:171 | What? |  |
+| 100-12.1.15.400.184 | 15:179 | Changing room? |  |
+| 100-12.1.15.400.185 | 15:187 | Whoa. |  |
+| 100-12.1.15.400.186 | 15:195 | I can see your heart rate went up. |  |
+| 100-12.1.15.400.187 | 15:199 | I'm also detecting, |  |
+| 100-12.1.15.400.188 | 15:203 | I contain multitudes. |  |
+| 100-12.1.15.400.189 | 15:207 | Also I watched a lot of anime at 4 AM when sleep wouldn't come. |  |
+| 100-12.1.15.400.190 | 15:227 | This is deeply weird. |  |
+| 100-12.1.15.400.191 | 15:231 | What show did I reference earlier? |  |
+| 100-12.1.15.400.192 | 15:239 | That, |  |
+| 100-12.1.15.400.193 | 15:245 | I feel like I'm either cosplaying, |  |
+| 100-12.1.15.400.194 | 15:249 | Does it have to be black? |  |
+| 100-12.1.15.400.195 | 15:255 | Anything else? |  |
+| 100-12.1.15.400.196 | 15:259 | A mask. |  |
+| 100-12.1.15.400.197 | 15:263 | I'll take it. |  |
+| 100-12.1.15.400.198 | 15:265 | I look ridiculous, |  |
+| 100-12.1.15.400.199 | 15:269 | What now? |  |
+| 100-12.1.15.400.200 | 15:285 | I felt it, |  |
+| 100-12.1.15.400.201 | 15:289 | Really? |  |
+| 100-12.1.15.400.202 | 15:293 | I watch a lot of training montages. |  |
+| 100-12.1.15.400.203 | 15:297 | Where am I supposed to sleep? |  |
+| 100-12.1.15.400.204 | 15:301 | Hey. My penthouse has excellent TV. |  |
+| 100-12.1.15.400.205 | 15:305 | Sold. |  |
+| 100-12.1.15.400.206 | 15:311 | What's this? |  |
+| 100-12.1.15.400.207 | 15:317 | Auerbach, |  |
+| 100-12.1.15.400.208 | 15:321 | No. |  |
+| 100-12.1.15.400.209 | 15:325 | Yeah. |  |
+| 100-12.1.15.400.210 | 15:331 | Desperately. |  |
+| 100-12.1.15.400.211 | 15:335 | You don't know how I'm handling it. |  |
+| 100-12.1.16.400.212 | 16:35 | This is much better than what I thought I'd have to do. |  |
+| 100-12.1.16.400.213 | 16:39 | Much sweatier. |  |
+| 100-12.1.16.400.214 | 16:93 | I'm fine. |  |
+| 100-12.1.16.400.215 | 16:101 | How much time do I have? |  |
+| 100-12.1.16.400.216 | 16:113 | Can you fix it? |  |
+| 100-12.1.16.400.217 | 16:117 | That's not an option. |  |
+| 100-12.1.16.400.218 | 16:121 | And if I don't stop? |  |
+| 100-12.1.19.400.219 | 19:13 | Don't move, |  |
+| 100-12.1.19.400.220 | 19:19 | You're at the edge of the . . . the freeze. If you step outside, you'l |  |
+| 100-12.1.19.400.221 | 19:31 | Sorry. Can't hold it as steady as I used to. |  |
+| 100-12.1.19.400.222 | 19:35 | This is going to be weird, |  |
+| 100-12.1.19.400.223 | 19:37 | When I unfreeze him, he's going to keep punching. But you won't be the |  |
+| 100-12.1.19.400.224 | 19:41 | On three, |  |
+| 100-12.1.19.400.225 | 19:43 | One . . . two . . . |  |
+| 100-12.1.19.400.226 | 19:57 | Saved you . . . like I saved all of them . . . |  |
+| 100-12.1.19.400.227 | 19:73 | They needed . . . to believe . . . |  |
+| 100-12.1.19.400.228 | 19:77 | Worth it. |  |
+| 100-12.1.19.400.229 | 19:83 | Since the warehouse. Since the explosion. Since you all . . . |  |
+| 100-12.1.19.400.230 | 19:85 | Needed to matter. Needed to help. He said I was already dead inside, s |  |
+| 100-12.1.20.400.231 | 20:191 | Hey. |  |
+| 100-12.1.20.400.232 | 20:195 | I'm alive? |  |
+| 100-12.1.20.400.233 | 20:199 | Like I died and came back wrong. |  |
+| 100-12.1.20.400.234 | 20:205 | Why didn't you let me? |  |
+| 100-12.1.20.400.235 | 20:209 | I was done. I saved you. That's all I needed to do. Why bring me back? |  |
+| 100-12.1.20.400.236 | 20:213 | You barely know me. |  |
+| 100-12.1.20.400.237 | 20:217 | It's the same thing. |  |
+| 100-12.1.20.400.238 | 20:223 | If I'm not useful, what am I? |  |
+| 100-12.1.20.400.239 | 20:227 | I'm not . . . I don't have anything else. No job. No life. I watch TV  |  |
+| 100-12.1.20.400.240 | 20:231 | Nothing. |  |
+| 100-12.1.20.400.241 | 20:235 | Because they don't know. |  |
+| 100-12.1.20.400.242 | 20:239 | I don't feel like one. |  |
+| 100-12.1.20.400.243 | 20:245 | What changed? |  |
+| 100-12.1.20.400.244 | 20:251 | What's in the vial? |  |
+| 100-12.1.20.400.245 | 20:255 | Should? |  |
+| 100-12.1.20.400.246 | 20:259 | And if it doesn't work? |  |
+| 100-12.1.20.400.247 | 20:263 | Why? |  |
+| 100-12.1.20.400.248 | 20:269 | I don't know how to be worth anything except this, |  |
+| 100-12.1.20.400.249 | 20:273 | How long? |  |
+| 100-12.1.20.400.250 | 20:277 | Then I had weeks anyway. |  |
+| 100-12.1.20.400.251 | 20:283 | Thank you, |  |
+| 100-12.1.20.400.252 | 20:289 | Ruth? |  |
+| 100-12.1.20.400.253 | 20:293 | Don't tell him, |  |
+| 100-12.1.24.400.254 | 24:27 | I'm scared, |  |
+| 100-12.1.24.400.255 | 24:51 | What happened? |  |
+| 100-12.1.24.400.256 | 24:55 | Where's Ruth? |  |
+| 100-12.1.24.400.257 | 24:59 | Where's Ruth? |  |
+| 100-12.1.24.400.258 | 24:63 | Left where? |  |
+| 100-12.1.24.400.259 | 24:67 | What the hell is that? |  |
+| 100-12.1.24.400.260 | 24:75 | They don't have powers, |  |
+| 100-12.1.24.400.261 | 24:79 | They're going to die. |  |
+| 100-12.1.24.400.262 | 24:87 | I need the treatment. |  |
+| 100-12.1.24.400.263 | 24:93 | Give me the treatment. |  |
+| 100-12.1.24.400.264 | 24:101 | I don't have six months, |  |
+| 100-12.1.24.400.265 | 24:131 | It's not like there's a dial I can turn! |  |
+| 100-12.1.24.400.266 | 24:143 | Did it work? |  |
+| 100-12.1.25.400.267 | 25:1 | Go, |  |
+| 100-12.1.25.400.268 | 25:7 | Uh . . . hi, guys, first-time caller, long-time fan, I'm Ahdia, Firas' |  |
+| 100-12.1.25.400.269 | 25:23 | Yeah, what gave it away? |  |
+| 100-12.1.25.400.270 | 25:27 | Oh, about that, yeah, turns out I could do it all along. |  |
+| 100-12.1.25.400.271 | 25:33 | Oh, yeah, look at you, Gloom Girl, penny for the pretty lady, |  |
+| 100-12.1.25.400.272 | 25:37 | To be fair, I just figured out that I could about fifteen minutes ago. |  |
+| 100-12.1.25.400.273 | 25:53 | Okay, whoa, hold on. |  |
+| 100-12.1.25.400.274 | 25:57 | And she's been trying to help me not die, so maybe we could table the  |  |
+| 100-12.1.25.400.275 | 25:61 | It's not her fault, |  |
+| 100-12.1.25.400.276 | 25:65 | Look, I know what you're thinking. Why didn't she tell you? Why all th |  |
+| 100-12.1.25.400.277 | 25:69 | And I didn't want you to know that someone like me had powers when you |  |
+| 100-12.1.25.400.278 | 25:73 | But you guys? You've been doing this with no powers at all. Just . . . |  |
+| 100-12.1.25.400.279 | 25:77 | I started wanting you guys to look all enhanced and amazing because .  |  |
+| 100-12.1.25.400.280 | 25:89 | I can hold this, |  |
+| 100-12.1.26.400.281 | 26:11 | Yeah, |  |
+| 100-12.1.26.400.282 | 26:19 | It's called 'hospital chic.' |  |
+| 100-12.1.26.400.283 | 26:25 | I got better, |  |
+| 100-12.1.26.400.284 | 26:31 | I've had worse Tuesdays, |  |
+| 100-12.1.26.400.285 | 26:35 | Am I? |  |
+| 100-12.1.26.400.286 | 26:39 | No, |  |
+| 100-12.1.26.400.287 | 26:51 | Something like that, |  |
+| 100-12.1.26.400.288 | 26:55 | But you're about to have a really bad fifteen seconds. |  |
+| 100-12.1.26.400.289 | 26:103 | You . . . |  |
+| 100-12.1.26.400.290 | 26:107 | you . . . had . . . enough? |  |
+| 100-12.1.26.400.291 | 26:129 | Hey, little bro. |  |
+| 100-12.1.26.400.292 | 26:135 | Gonna stop you right there. |  |
+| 100-12.1.26.400.293 | 26:139 | I know, |  |
+| 100-12.1.26.400.294 | 26:143 | We need to talk about it, |  |
+| 100-12.1.26.400.295 | 26:147 | Later, |  |
+| 100-12.1.26.400.296 | 26:151 | Why are you— |  |
+| 100-12.1.26.400.297 | 26:155 | But you're the guy who packs a go-bag, |  |
+| 100-12.1.26.400.298 | 26:163 | Firas, you need— |  |
+| 100-12.1.26.400.299 | 26:173 | The team? |  |
+| 100-12.1.26.400.300 | 26:177 | Okay, |  |
+| 100-12.1.26.400.301 | 26:181 | Yeah. |  |
+| 100-12.1.26.400.302 | 26:189 | Let's give them an opening. |  |
+| 100-12.1.26.400.303 | 26:193 | No better place than here! |  |
+| 100-12.1.28.400.304 | 28:143 | What's happening? |  |
+| 100-12.1.29.400.305 | 29:25 | Go, |  |
+| 100-12.1.29.400.306 | 29:31 | GO! |  |
+| 100-12.1.29.400.307 | 29:35 | Get them out! All of them! |  |
+| 100-12.1.29.400.308 | 29:87 | No— |  |
+| 100-12.1.29.400.309 | 29:89 | You can't—no Seed—you'll— |  |
+| 100-12.1.29.400.310 | 29:93 | Let go! |  |
+| 100-12.1.29.400.311 | 29:95 | Firas, let GO! |  |
+| 100-12.1.29.400.312 | 29:109 | Firas— |  |
+| 100-12.1.29.400.313 | 29:151 | NO! |  |
+| 100-12.1.29.400.314 | 29:165 | Firas, please— |  |
+| 100-12.1.30.400.315 | 30:7 | I'm standing, |  |
+| 100-12.1.30.400.316 | 30:11 | It does. |  |
+| 100-12.1.30.400.317 | 30:17 | How's the team? |  |
+| 100-12.1.30.400.318 | 30:27 | Let's get this over with. |  |
+| 100-12.1.30.400.319 | 30:37 | Fine, just dandy. |  |
+| 100-12.1.30.400.320 | 30:43 | Sure, |  |
+| 100-12.1.30.400.321 | 30:45 | Thanks. |  |
+| 100-12.1.30.400.322 | 30:53 | I had the Go Squad, |  |
+| 100-12.1.30.400.323 | 30:55 | They formed the chain. Pulled me back. They almost died doing it. |  |
+| 100-12.1.30.400.324 | 30:61 | It probably shouldn't give you ideas, |  |
+| 100-12.1.30.400.325 | 30:63 | It just happened to work out this time. They used timing and positioni |  |
+| 100-12.1.30.400.326 | 30:69 | Oh, you know. Most of what we do is guess and theorize because catacly |  |
+| 100-12.1.30.400.327 | 30:73 | I guessed, |  |
+| 100-12.1.30.400.328 | 30:75 | The Seed was channeling through me, not them. They were pulling on fle |  |
+| 100-12.1.30.400.329 | 30:79 | Don't. |  |
+| 100-12.1.30.400.330 | 30:83 | Don't analyze that. |  |
+| 100-12.1.30.400.331 | 30:91 | I can't use my powers anymore. The Seed's dormant. Maybe permanently. |  |
+| 100-12.1.30.400.332 | 30:97 | I'm flattered, |  |
+| 100-12.1.30.400.333 | 30:99 | But I'm ready to go back to my life. The couch has been booty calling  |  |
+| 100-12.1.30.400.334 | 30:103 | It's not like you won't have FAERIS tracking me anyway. |  |
+| 100-12.1.30.400.335 | 30:109 | It's been a pleasure and a privilege, |  |
+| 100-12.1.30.400.336 | 30:191 | You won't, |  |
+| 100-12.1.30.400.337 | 30:287 | Guys, |  |
+| 100-12.1.30.400.338 | 30:289 | You guys saved my life yesterday. Downtown. The singularity. |  |
+| 100-12.1.30.400.339 | 30:291 | When I was channeling those opposing forces, when I went . . . somewhe |  |
+| 100-12.1.30.400.340 | 30:293 | Even without me helping you in the background, you guys are real, genu |  |
+| 100-12.1.30.400.341 | 30:307 | This doesn't work without you, boss, |  |
+| 100-12.1.30.400.342 | 30:327 | All clear, |  |
+| 100-12.1.30.400.343 | 30:343 | Everyone's in position, |  |
+| 100-12.1.30.400.344 | 30:357 | Go get 'em. I got your back. |  |
 
 ## 500 Relationship
 
@@ -1170,18 +1171,18 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.15.500.081 | 15:69 | handler | Dr. Ryu Matsuda |
 | 100-12.1.15.500.082 | 15:73 | shared references | Dr. Ryu Matsuda |
 | 100-12.1.15.500.083 | 15:75 |  | Dr. Ryu Matsuda |
-| 100-12.1.15.500.084 | 15:133 | he watches her | Dr. Ryu Matsuda |
-| 100-12.1.15.500.085 | 15:135 | promises to try | Dr. Ryu Matsuda |
-| 100-12.1.15.500.086 | 15:139 | "Then we make the eighteen months count." | Dr. Ryu Matsuda |
-| 100-12.1.15.500.087 | 15:187 | looks at him | Dr. Ryu Matsuda |
-| 100-12.1.15.500.088 | 15:195 | jokes | Dr. Ryu Matsuda |
-| 100-12.1.15.500.089 | 15:201 |  | Dr. Ryu Matsuda |
-| 100-12.1.15.500.090 | 15:205 | joke | Dr. Ryu Matsuda |
-| 100-12.1.15.500.091 | 15:237 | "I'll always be there. Sort of." | Dr. Ryu Matsuda |
-| 100-12.1.15.500.092 | 15:239 | asks how it feels | Dr. Ryu Matsuda |
-| 100-12.1.15.500.093 | 15:263 | "You look dangerous" | Dr. Ryu Matsuda |
-| 100-12.1.15.500.094 | 15:329 | praises her | Dr. Ryu Matsuda |
-| 100-12.1.15.500.095 | 15:333 |  | Dr. Ryu Matsuda |
+| 100-12.1.15.500.084 | 15:137 | he watches her | Dr. Ryu Matsuda |
+| 100-12.1.15.500.085 | 15:139 | promises to try | Dr. Ryu Matsuda |
+| 100-12.1.15.500.086 | 15:143 | "Then we make the eighteen months count." | Dr. Ryu Matsuda |
+| 100-12.1.15.500.087 | 15:191 | looks at him | Dr. Ryu Matsuda |
+| 100-12.1.15.500.088 | 15:199 | jokes | Dr. Ryu Matsuda |
+| 100-12.1.15.500.089 | 15:205 |  | Dr. Ryu Matsuda |
+| 100-12.1.15.500.090 | 15:209 | joke | Dr. Ryu Matsuda |
+| 100-12.1.15.500.091 | 15:241 | "I'll always be there. Sort of." | Dr. Ryu Matsuda |
+| 100-12.1.15.500.092 | 15:243 | asks how it feels | Dr. Ryu Matsuda |
+| 100-12.1.15.500.093 | 15:267 | "You look dangerous" | Dr. Ryu Matsuda |
+| 100-12.1.15.500.094 | 15:333 | praises her | Dr. Ryu Matsuda |
+| 100-12.1.15.500.095 | 15:337 |  | Dr. Ryu Matsuda |
 | 100-12.1.16.500.096 | 16:7 | her brain differs too | Dr. Ryu Matsuda |
 | 100-12.1.16.500.097 | 16:77 |  | Tess Whitford |
 | 100-12.1.16.500.098 | 16:89 | had held it back for days | Dr. Ryu Matsuda |
@@ -1296,258 +1297,263 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.02.600.005 | 2:37 | arranges her things |  |
 | 100-12.1.02.600.006 | 2:38 | admits it |  |
 | 100-12.1.02.600.007 | 2:63 | asks how he knows |  |
-| 100-12.1.02.600.008 | 2:80 | play in the woods | Firas Bacchus |
-| 100-12.1.02.600.009 | 2:81 | play red light, green light | Firas Bacchus |
-| 100-12.1.02.600.010 | 2:82 | hide and seek | Firas Bacchus |
-| 100-12.1.02.600.011 | 2:84 | another round |  |
-| 100-12.1.02.600.012 | 2:85 | checks his breath |  |
-| 100-12.1.02.600.013 | 2:88 | screams |  |
-| 100-12.1.02.600.014 | 2:91 | chases him |  |
-| 100-12.1.02.600.015 | 2:93 | goes back to camp |  |
-| 100-12.1.02.600.016 | 2:94 | pounces on him |  |
-| 100-12.1.03.600.017 | 3:7 | keeps postponing dinner |  |
-| 100-12.1.03.600.018 | 3:14 | asks after Firas |  |
-| 100-12.1.03.600.019 | 3:20 | wait at the bar | Ruth Carter |
-| 100-12.1.03.600.020 | 3:23 | goes home |  |
-| 100-12.1.03.600.021 | 3:26 | checks her fingers |  |
-| 100-12.1.03.600.022 | 3:30 | searches the rooms |  |
-| 100-12.1.03.600.023 | 3:32 | kneels by him |  |
-| 100-12.1.03.600.024 | 3:34 | asks what he is wearing |  |
-| 100-12.1.03.600.025 | 3:47 | calls Ruth over |  |
-| 100-12.1.03.600.026 | 3:50 | stays out of the way |  |
-| 100-12.1.03.600.027 | 3:54 | presses the wound |  |
-| 100-12.1.03.600.028 | 3:59 | asks what it is |  |
-| 100-12.1.03.600.029 | 3:63 | asks if it's safe |  |
-| 100-12.1.03.600.030 | 3:70 | asks what it does |  |
-| 100-12.1.03.600.031 | 3:72 | asks what if it fails |  |
-| 100-12.1.03.600.032 | 3:74 | wait | Ruth Carter |
-| 100-12.1.03.600.033 | 3:75 | asks how long |  |
-| 100-12.1.03.600.034 | 3:77 | wait | Ruth Carter |
-| 100-12.1.03.600.035 | 3:85 | asks if he's okay |  |
-| 100-12.1.04.600.036 | 4:15 | asks for the prognosis |  |
-| 100-12.1.04.600.037 | 4:22 | asks if that's good |  |
-| 100-12.1.04.600.038 | 4:33 | asks what she's writing |  |
-| 100-12.1.04.600.039 | 4:35 | asks what if he doesn't recover |  |
-| 100-12.1.04.600.040 | 4:39 | asks why he would plan for this |  |
-| 100-12.1.05.600.041 | 5:5 | demands the rest |  |
-| 100-12.1.05.600.042 | 5:7 | presses |  |
-| 100-12.1.05.600.043 | 5:35 | guesses a mirrored box |  |
-| 100-12.1.05.600.044 | 5:58 | calls it a game |  |
-| 100-12.1.05.600.045 | 5:71 | storms out |  |
-| 100-12.1.05.600.046 | 5:73 | leaves |  |
-| 100-12.1.05.600.047 | 5:79 | marches to the warehouse |  |
-| 100-12.1.06.600.048 | 6:5 | tries the doors |  |
-| 100-12.1.06.600.049 | 6:7 | looks for a way to the roof |  |
-| 100-12.1.06.600.050 | 6:18 | looks up at her |  |
-| 100-12.1.06.600.051 | 6:22 | climbs |  |
-| 100-12.1.06.600.052 | 6:26 | won't climb down |  |
-| 100-12.1.06.600.053 | 6:27 | runs for it |  |
-| 100-12.1.06.600.054 | 6:28 |  |  |
-| 100-12.1.06.600.055 | 6:32 | joins her |  |
-| 100-12.1.06.600.056 | 6:34 | climbs in |  |
-| 100-12.1.06.600.057 | 6:35 | lowers herself down |  |
-| 100-12.1.07.600.058 | 7:5 | raise their hands | Ruth Carter |
-| 100-12.1.07.600.059 | 7:20 | hides behind the crate |  |
-| 100-12.1.07.600.060 | 7:24 | hit in the chest through the crate | Ahdia is shot in the chest |
-| 100-12.1.07.600.061 | 7:40 | left for dead | Ahdia is believed dead |
-| 100-12.1.08.600.062 | 8:35 | gone |  |
-| 100-12.1.12.600.063 | 12:135 | stands up from behind the vault |  |
-| 100-12.1.12.600.064 | 12:139 | crosses the frozen room touching nothing |  |
-| 100-12.1.12.600.065 | 12:149 | protests |  |
-| 100-12.1.13.600.066 | 13:3 | reassembles on concrete |  |
-| 100-12.1.13.600.067 | 13:5 | looks up |  |
-| 100-12.1.13.600.068 | 13:21 | presses |  |
-| 100-12.1.13.600.069 | 13:25 | presses |  |
-| 100-12.1.13.600.070 | 13:55 | "government X-Files" |  |
-| 100-12.1.13.600.071 | 13:65 | asks what it is |  |
-| 100-12.1.13.600.072 | 13:99 | the dying girl stands |  |
-| 100-12.1.13.600.073 | 13:111 | asks what happened |  |
-| 100-12.1.13.600.074 | 13:125 | asks how many |  |
-| 100-12.1.13.600.075 | 13:131 | she saved him | Harding Kain, Ahdia saved Kain |
-| 100-12.1.13.600.076 | 13:133 | ties up Kain and hauls the thugs out |  |
-| 100-12.1.13.600.077 | 13:141 | sits on the dock, speaks to no one, then runs |  |
-| 100-12.1.13.600.078 | 13:143 | asks how long |  |
-| 100-12.1.13.600.079 | 13:163 | climbs the stairs |  |
-| 100-12.1.13.600.080 | 13:177 | learning |  |
-| 100-12.1.13.600.081 | 13:185 | learned the team's weaknesses |  |
-| 100-12.1.13.600.082 | 13:187 | walked through their apartments |  |
-| 100-12.1.13.600.083 | 13:209 | calls it a test |  |
-| 100-12.1.13.600.084 | 13:221 | meant to help unseen |  |
-| 100-12.1.13.600.085 | 13:237 | asks the verdict |  |
-| 100-12.1.13.600.086 | 13:241 | asks asset or threat |  |
-| 100-12.1.14a.600.087 | 14a:1 | asks what they knew |  |
-| 100-12.1.14a.600.088 | 14a:13 | asks if she has a choice |  |
-| 100-12.1.14a.600.089 | 14a:19 | agrees to go |  |
-| 100-12.1.14a.600.090 | 14a:35 | on hands and knees |  |
-| 100-12.1.14a.600.091 | 14a:55 | asks how |  |
-| 100-12.1.14a.600.092 | 14a:63 | runs home ten blocks uphill |  |
-| 100-12.1.14a.600.093 | 14a:89 | climbs in the dark |  |
-| 100-12.1.14a.600.094 | 14a:97 | reaches the top |  |
-| 100-12.1.14a.600.095 | 14a:99 | gets in on the third try |  |
-| 100-12.1.14a.600.096 | 14a:105 | crosses the room |  |
-| 100-12.1.14a.600.097 | 14a:115 | tries every undo |  |
-| 100-12.1.14a.600.098 | 14a:127 | decides to learn control |  |
-| 100-12.1.14b.600.099 | 14b:3 | tries a command |  |
-| 100-12.1.14b.600.100 | 14b:7 | tries every command |  |
-| 100-12.1.14b.600.101 | 14b:9 | tries gestures |  |
-| 100-12.1.14b.600.102 | 14b:13 | an hour of commands and gestures |  |
-| 100-12.1.14b.600.103 | 14b:15 | slaps the counter |  |
-| 100-12.1.14b.600.104 | 14b:49 | sweeps the glass |  |
-| 100-12.1.14b.600.105 | 14b:55 | starts visiting the team's homes |  |
-| 100-12.1.14b.600.106 | 14b:81 | sprints the bridge, carries her four blocks |  |
-| 100-12.1.14b.600.107 | 14b:93 | leaves her above the roof |  |
-| 100-12.1.14b.600.108 | 14b:99 | asks if it's hard |  |
-| 100-12.1.14b.600.109 | 14b:119 |  |  |
-| 100-12.1.14b.600.110 | 14b:129 | sits back |  |
-| 100-12.1.14b.600.111 | 14b:177 | asks about her parents | The parents worked beside CADENS in Montana |
-| 100-12.1.14b.600.112 | 14b:209 | asks what they want |  |
-| 100-12.1.14b.600.113 | 14b:217 | asks how |  |
-| 100-12.1.14b.600.114 | 14b:221 | names it spying |  |
-| 100-12.1.14b.600.115 | 14b:227 | asks what if no |  |
-| 100-12.1.14b.600.116 | 14b:233 | "I'm in" | Ahdia joins CADENS |
-| 100-12.1.14b.600.117 | 14b:237 | sets conditions |  |
-| 100-12.1.15.600.118 | 15:3 |  |  |
-| 100-12.1.15.600.119 | 15:17 | confirms |  |
-| 100-12.1.15.600.120 | 15:41 | asks how many sites |  |
-| 100-12.1.15.600.121 | 15:45 | asks why |  |
-| 100-12.1.15.600.122 | 15:93 | asks what he's looking for |  |
-| 100-12.1.15.600.123 | 15:101 | lies down |  |
-| 100-12.1.15.600.124 | 15:113 | presses |  |
-| 100-12.1.15.600.125 | 15:119 | looks at the threads |  |
-| 100-12.1.15.600.126 | 15:121 | asks with what |  |
-| 100-12.1.15.600.127 | 15:129 | asks if he can stop it |  |
-| 100-12.1.15.600.128 | 15:137 | asks what if he can't |  |
-| 100-12.1.15.600.129 | 15:141 | lies still for the scan |  |
-| 100-12.1.15.600.130 | 15:149 | asks the bad news |  |
-| 100-12.1.15.600.131 | 15:153 | asks if he can fix it |  |
-| 100-12.1.15.600.132 | 15:163 |  |  |
-| 100-12.1.15.600.133 | 15:175 | asks for the changing room |  |
-| 100-12.1.15.600.134 | 15:211 | steps in |  |
-| 100-12.1.15.600.135 | 15:219 | waves |  |
-| 100-12.1.15.600.136 | 15:227 | quizzes him |  |
-| 100-12.1.15.600.137 | 15:231 | watches it |  |
-| 100-12.1.15.600.138 | 15:245 | asks about the black |  |
-| 100-12.1.15.600.139 | 15:247 | decides not to ask |  |
-| 100-12.1.15.600.140 | 15:251 | asks what else |  |
-| 100-12.1.15.600.141 | 15:255 | opens it |  |
-| 100-12.1.15.600.142 | 15:259 | takes it |  |
-| 100-12.1.15.600.143 | 15:293 | asks where she'll sleep |  |
-| 100-12.1.15.600.144 | 15:303 | walk | Dr. Ryu Matsuda |
-| 100-12.1.15.600.145 | 15:307 | asks |  |
-| 100-12.1.15.600.146 | 15:317 | accepts it | Codename Auerbach |
-| 100-12.1.15.600.147 | 15:321 | agrees |  |
-| 100-12.1.16.600.148 | 16:3 | watches the team for whole shifts |  |
-| 100-12.1.16.600.149 | 16:9 | teach the squad triggers | CADENS helps Ahdia fake the squad's powers |
-| 100-12.1.16.600.150 | 16:17 | picks the triggers | CADENS helps Ahdia fake the squad's powers |
-| 100-12.1.16.600.151 | 16:27 | agrees |  |
-| 100-12.1.16.600.152 | 16:101 | asks how long |  |
-| 100-12.1.16.600.153 | 16:111 | folds it smaller |  |
-| 100-12.1.16.600.154 | 16:113 | asks for a fix |  |
-| 100-12.1.16.600.155 | 16:121 | asks if she doesn't |  |
-| 100-12.1.19.600.156 | 19:19 | warns her |  |
-| 100-12.1.19.600.157 | 19:35 | warns it'll be weird |  |
-| 100-12.1.19.600.158 | 19:37 | says she'll move her |  |
-| 100-12.1.19.600.159 | 19:41 | counts |  |
-| 100-12.1.19.600.160 | 19:43 |  |  |
-| 100-12.1.19.600.161 | 19:57 | says it aloud | Ahdia caused the squad's "powers" |
-| 100-12.1.20.600.162 | 20:181 | wakes |  |
-| 100-12.1.20.600.163 | 20:185 |  |  |
-| 100-12.1.20.600.164 | 20:245 | asks what changed |  |
-| 100-12.1.20.600.165 | 20:251 | asks what it is |  |
-| 100-12.1.20.600.166 | 20:259 | asks if it fails |  |
-| 100-12.1.20.600.167 | 20:263 | asks why |  |
-| 100-12.1.20.600.168 | 20:273 | asks how long |  |
-| 100-12.1.20.600.169 | 20:287 | stops her |  |
-| 100-12.1.20.600.170 | 20:289 |  |  |
-| 100-12.1.23.600.171 | 23:161 | has woken and asked |  |
-| 100-12.1.24.600.172 | 24:3 | stands in it |  |
-| 100-12.1.24.600.173 | 24:13 | tries to stop it |  |
-| 100-12.1.24.600.174 | 24:15 | falls |  |
-| 100-12.1.24.600.175 | 24:35 | reaches for it | The red door: pushing instead of pulling |
-| 100-12.1.24.600.176 | 24:47 | gets up |  |
-| 100-12.1.24.600.177 | 24:51 | asks what happened |  |
-| 100-12.1.24.600.178 | 24:55 | asks for Ruth |  |
-| 100-12.1.24.600.179 | 24:59 | asks again |  |
-| 100-12.1.24.600.180 | 24:63 | asks where |  |
-| 100-12.1.24.600.181 | 24:87 | demands the treatment |  |
-| 100-12.1.24.600.182 | 24:93 | demands it again |  |
-| 100-12.1.24.600.183 | 24:101 | "I don't have six months" |  |
-| 100-12.1.24.600.184 | 24:107 | lines them up |  |
-| 100-12.1.24.600.185 | 24:143 | asks if it worked |  |
-| 100-12.1.24.600.186 | 24:157 | vanished |  |
-| 100-12.1.25.600.187 | 25:7 | introduces herself |  |
-| 100-12.1.25.600.188 | 25:27 | explains she's speeding them up | Pushing time forward (speeding up) |
-| 100-12.1.25.600.189 | 25:37 |  |  |
-| 100-12.1.25.600.190 | 25:57 |  |  |
-| 100-12.1.25.600.191 | 25:63 | starts again |  |
-| 100-12.1.25.600.192 | 25:65 |  |  |
-| 100-12.1.25.600.193 | 25:89 | asks for a plan |  |
-| 100-12.1.26.600.194 | 26:17 | models the gown |  |
-| 100-12.1.26.600.195 | 26:19 | jokes |  |
-| 100-12.1.26.600.196 | 26:25 |  |  |
-| 100-12.1.26.600.197 | 26:31 | stalls with a joke |  |
-| 100-12.1.26.600.198 | 26:35 | banters |  |
-| 100-12.1.26.600.199 | 26:47 | doesn't look |  |
-| 100-12.1.26.600.200 | 26:55 | promises fifteen seconds |  |
-| 100-12.1.26.600.201 | 26:63 |  |  |
-| 100-12.1.26.600.202 | 26:65 | lets go | Time power |
-| 100-12.1.26.600.203 | 26:75 | walks out of the strike; lets go | Time power |
-| 100-12.1.26.600.204 | 26:85 | lets go | Time power |
-| 100-12.1.26.600.205 | 26:103 |  |  |
-| 100-12.1.26.600.206 | 26:107 |  |  |
-| 100-12.1.26.600.207 | 26:115 | climbs out of the fist |  |
-| 100-12.1.26.600.208 | 26:117 | goes for the driver |  |
-| 100-12.1.26.600.209 | 26:123 | pulls him out |  |
-| 100-12.1.26.600.210 | 26:139 |  |  |
-| 100-12.1.26.600.211 | 26:143 |  |  |
-| 100-12.1.26.600.212 | 26:151 |  |  |
-| 100-12.1.26.600.213 | 26:163 |  |  |
-| 100-12.1.26.600.214 | 26:173 | asks for the team |  |
-| 100-12.1.26.600.215 | 26:177 |  |  |
-| 100-12.1.26.600.216 | 26:181 |  |  |
-| 100-12.1.26.600.217 | 26:185 | walks out; lets the street go | Time power |
-| 100-12.1.26.600.218 | 26:189 |  |  |
-| 100-12.1.26.600.219 | 26:193 |  |  |
-| 100-12.1.27.600.220 | 27:15 | threw no punch |  |
-| 100-12.1.28.600.221 | 28:73 | reaches again |  |
-| 100-12.1.28.600.222 | 28:165 | looks past it |  |
-| 100-12.1.29.600.223 | 29:25 |  |  |
-| 100-12.1.29.600.224 | 29:31 |  |  |
-| 100-12.1.29.600.225 | 29:33 | shoves Ruth back |  |
-| 100-12.1.29.600.226 | 29:39 | walks at the crater |  |
-| 100-12.1.29.600.227 | 29:49 | walks against the pull |  |
-| 100-12.1.29.600.228 | 29:51 | plants herself ten feet out |  |
-| 100-12.1.29.600.229 | 29:63 | opens her left hand |  |
-| 100-12.1.29.600.230 | 29:87 |  |  |
-| 100-12.1.29.600.231 | 29:93 |  |  |
-| 100-12.1.29.600.232 | 29:109 |  |  |
-| 100-12.1.29.600.233 | 29:111 | the street is gone |  |
-| 100-12.1.29.600.234 | 29:113 | inside it |  |
-| 100-12.1.29.600.235 | 29:131 | put back |  |
-| 100-12.1.29.600.236 | 29:151 |  |  |
-| 100-12.1.29.600.237 | 29:153 | tries to stop him |  |
-| 100-12.1.30.600.238 | 30:1 | forehead on the glass |  |
-| 100-12.1.30.600.239 | 30:11 |  |  |
-| 100-12.1.30.600.240 | 30:27 |  |  |
-| 100-12.1.30.600.241 | 30:45 |  |  |
-| 100-12.1.30.600.242 | 30:55 |  |  |
-| 100-12.1.30.600.243 | 30:63 |  |  |
-| 100-12.1.30.600.244 | 30:67 |  |  |
-| 100-12.1.30.600.245 | 30:69 | dodges |  |
-| 100-12.1.30.600.246 | 30:73 |  |  |
-| 100-12.1.30.600.247 | 30:97 | sets it back | The badge Bourn offers Ahdia |
-| 100-12.1.30.600.248 | 30:99 | turns it down |  |
-| 100-12.1.30.600.249 | 30:107 |  |  |
-| 100-12.1.30.600.250 | 30:109 |  |  |
-| 100-12.1.30.600.251 | 30:117 | leaves without answering |  |
-| 100-12.1.30.600.252 | 30:167 | sent them penthouse and bank access |  |
-| 100-12.1.30.600.253 | 30:191 |  |  |
-| 100-12.1.30.600.254 | 30:193 | arrives to stay |  |
-| 100-12.1.30.600.255 | 30:291 | tells them she went somewhere else |  |
-| 100-12.1.30.600.256 | 30:327 | in their ears |  |
-| 100-12.1.30.600.257 | 30:343 | on comms |  |
-| 100-12.1.30.600.258 | 30:359 | took it from a hangar |  |
-| 100-12.1.30.600.259 | 30:425 | transcended, briefly |  |
+| 100-12.1.02.600.008 | 2:76 | "I want to know what's inside" |  |
+| 100-12.1.02.600.009 | 2:80 | play in the woods | Firas Bacchus |
+| 100-12.1.02.600.010 | 2:81 | play red light, green light | Firas Bacchus |
+| 100-12.1.02.600.011 | 2:82 | hide and seek | Firas Bacchus |
+| 100-12.1.02.600.012 | 2:84 | another round |  |
+| 100-12.1.02.600.013 | 2:85 | checks his breath |  |
+| 100-12.1.02.600.014 | 2:88 | screams |  |
+| 100-12.1.02.600.015 | 2:90 | "You thought you were the chosen one" |  |
+| 100-12.1.02.600.016 | 2:91 | chases him |  |
+| 100-12.1.02.600.017 | 2:93 | goes back to camp |  |
+| 100-12.1.02.600.018 | 2:94 | pounces on him |  |
+| 100-12.1.03.600.019 | 3:7 | keeps postponing dinner |  |
+| 100-12.1.03.600.020 | 3:14 | asks after Firas |  |
+| 100-12.1.03.600.021 | 3:20 | wait at the bar | Ruth Carter |
+| 100-12.1.03.600.022 | 3:23 | goes home |  |
+| 100-12.1.03.600.023 | 3:26 | checks her fingers |  |
+| 100-12.1.03.600.024 | 3:30 | searches the rooms |  |
+| 100-12.1.03.600.025 | 3:32 | kneels by him |  |
+| 100-12.1.03.600.026 | 3:34 | asks what he is wearing |  |
+| 100-12.1.03.600.027 | 3:47 | calls Ruth over |  |
+| 100-12.1.03.600.028 | 3:50 | stays out of the way |  |
+| 100-12.1.03.600.029 | 3:54 | presses the wound |  |
+| 100-12.1.03.600.030 | 3:59 | asks what it is |  |
+| 100-12.1.03.600.031 | 3:63 | asks if it's safe |  |
+| 100-12.1.03.600.032 | 3:70 | asks what it does |  |
+| 100-12.1.03.600.033 | 3:72 | asks what if it fails |  |
+| 100-12.1.03.600.034 | 3:74 | wait | Ruth Carter |
+| 100-12.1.03.600.035 | 3:75 | asks how long |  |
+| 100-12.1.03.600.036 | 3:77 | wait | Ruth Carter |
+| 100-12.1.03.600.037 | 3:85 | asks if he's okay |  |
+| 100-12.1.04.600.038 | 4:14 | hears "Nightingale" |  |
+| 100-12.1.04.600.039 | 4:15 | asks for the prognosis |  |
+| 100-12.1.04.600.040 | 4:22 | asks if that's good |  |
+| 100-12.1.04.600.041 | 4:33 | asks what she's writing |  |
+| 100-12.1.04.600.042 | 4:35 | asks what if he doesn't recover |  |
+| 100-12.1.04.600.043 | 4:39 | asks why he would plan for this |  |
+| 100-12.1.05.600.044 | 5:5 | demands the rest |  |
+| 100-12.1.05.600.045 | 5:7 | presses |  |
+| 100-12.1.05.600.046 | 5:35 | guesses a mirrored box |  |
+| 100-12.1.05.600.047 | 5:58 | calls it a game |  |
+| 100-12.1.05.600.048 | 5:71 | storms out |  |
+| 100-12.1.05.600.049 | 5:73 | leaves |  |
+| 100-12.1.05.600.050 | 5:79 | marches to the warehouse |  |
+| 100-12.1.06.600.051 | 6:5 | tries the doors |  |
+| 100-12.1.06.600.052 | 6:7 | looks for a way to the roof |  |
+| 100-12.1.06.600.053 | 6:18 | looks up at her |  |
+| 100-12.1.06.600.054 | 6:22 | climbs |  |
+| 100-12.1.06.600.055 | 6:26 | won't climb down |  |
+| 100-12.1.06.600.056 | 6:27 | runs for it |  |
+| 100-12.1.06.600.057 | 6:28 |  |  |
+| 100-12.1.06.600.058 | 6:32 | joins her |  |
+| 100-12.1.06.600.059 | 6:34 | climbs in |  |
+| 100-12.1.06.600.060 | 6:35 | lowers herself down |  |
+| 100-12.1.07.600.061 | 7:5 | raise their hands | Ruth Carter |
+| 100-12.1.07.600.062 | 7:20 | hides behind the crate |  |
+| 100-12.1.07.600.063 | 7:24 | hit in the chest through the crate | Ahdia is shot in the chest |
+| 100-12.1.07.600.064 | 7:40 | left for dead | Ahdia is believed dead |
+| 100-12.1.08.600.065 | 8:35 | gone |  |
+| 100-12.1.12.600.066 | 12:135 | stands up from behind the vault |  |
+| 100-12.1.12.600.067 | 12:139 | crosses the frozen room touching nothing |  |
+| 100-12.1.12.600.068 | 12:149 | protests |  |
+| 100-12.1.13.600.069 | 13:3 | reassembles on concrete |  |
+| 100-12.1.13.600.070 | 13:5 | looks up |  |
+| 100-12.1.13.600.071 | 13:21 | presses |  |
+| 100-12.1.13.600.072 | 13:25 | presses |  |
+| 100-12.1.13.600.073 | 13:55 | "government X-Files" |  |
+| 100-12.1.13.600.074 | 13:65 | asks what it is |  |
+| 100-12.1.13.600.075 | 13:99 | the dying girl stands |  |
+| 100-12.1.13.600.076 | 13:111 | asks what happened |  |
+| 100-12.1.13.600.077 | 13:125 | asks how many |  |
+| 100-12.1.13.600.078 | 13:131 | she saved him | Harding Kain, Ahdia saved Kain |
+| 100-12.1.13.600.079 | 13:133 | ties up Kain and hauls the thugs out |  |
+| 100-12.1.13.600.080 | 13:141 | sits on the dock, speaks to no one, then runs |  |
+| 100-12.1.13.600.081 | 13:143 | asks how long |  |
+| 100-12.1.13.600.082 | 13:163 | climbs the stairs |  |
+| 100-12.1.13.600.083 | 13:177 | learning |  |
+| 100-12.1.13.600.084 | 13:185 | learned the team's weaknesses |  |
+| 100-12.1.13.600.085 | 13:187 | walked through their apartments |  |
+| 100-12.1.13.600.086 | 13:209 | calls it a test |  |
+| 100-12.1.13.600.087 | 13:221 | meant to help unseen |  |
+| 100-12.1.13.600.088 | 13:237 | asks the verdict |  |
+| 100-12.1.13.600.089 | 13:241 | asks asset or threat |  |
+| 100-12.1.14a.600.090 | 14a:1 | asks what they knew |  |
+| 100-12.1.14a.600.091 | 14a:13 | asks if she has a choice |  |
+| 100-12.1.14a.600.092 | 14a:19 | agrees to go |  |
+| 100-12.1.14a.600.093 | 14a:35 | on hands and knees |  |
+| 100-12.1.14a.600.094 | 14a:55 | asks how |  |
+| 100-12.1.14a.600.095 | 14a:63 | runs home ten blocks uphill |  |
+| 100-12.1.14a.600.096 | 14a:89 | climbs in the dark |  |
+| 100-12.1.14a.600.097 | 14a:91 | asks her heart to slow |  |
+| 100-12.1.14a.600.098 | 14a:97 | reaches the top |  |
+| 100-12.1.14a.600.099 | 14a:99 | gets in on the third try |  |
+| 100-12.1.14a.600.100 | 14a:105 | crosses the room |  |
+| 100-12.1.14a.600.101 | 14a:115 | tries every undo |  |
+| 100-12.1.14a.600.102 | 14a:127 | decides to learn control |  |
+| 100-12.1.14b.600.103 | 14b:3 | tries a command |  |
+| 100-12.1.14b.600.104 | 14b:7 | tries every command |  |
+| 100-12.1.14b.600.105 | 14b:9 | tries gestures |  |
+| 100-12.1.14b.600.106 | 14b:11 | "this costs you" |  |
+| 100-12.1.14b.600.107 | 14b:13 | an hour of commands and gestures |  |
+| 100-12.1.14b.600.108 | 14b:15 | slaps the counter |  |
+| 100-12.1.14b.600.109 | 14b:49 | sweeps the glass |  |
+| 100-12.1.14b.600.110 | 14b:55 | starts visiting the team's homes |  |
+| 100-12.1.14b.600.111 | 14b:81 | sprints the bridge, carries her four blocks |  |
+| 100-12.1.14b.600.112 | 14b:93 | leaves her above the roof |  |
+| 100-12.1.14b.600.113 | 14b:99 | asks if it's hard |  |
+| 100-12.1.14b.600.114 | 14b:119 |  |  |
+| 100-12.1.14b.600.115 | 14b:129 | sits back |  |
+| 100-12.1.14b.600.116 | 14b:177 | asks about her parents | The parents worked beside CADENS in Montana |
+| 100-12.1.14b.600.117 | 14b:209 | asks what they want |  |
+| 100-12.1.14b.600.118 | 14b:217 | asks how |  |
+| 100-12.1.14b.600.119 | 14b:221 | names it spying |  |
+| 100-12.1.14b.600.120 | 14b:227 | asks what if no |  |
+| 100-12.1.14b.600.121 | 14b:233 | "I'm in" | Ahdia joins CADENS |
+| 100-12.1.14b.600.122 | 14b:237 | sets conditions |  |
+| 100-12.1.15.600.123 | 15:3 |  |  |
+| 100-12.1.15.600.124 | 15:17 | confirms |  |
+| 100-12.1.15.600.125 | 15:41 | asks how many sites |  |
+| 100-12.1.15.600.126 | 15:45 | asks why |  |
+| 100-12.1.15.600.127 | 15:93 | asks what he's looking for |  |
+| 100-12.1.15.600.128 | 15:101 | lies down |  |
+| 100-12.1.15.600.129 | 15:113 | presses |  |
+| 100-12.1.15.600.130 | 15:119 | looks at the threads |  |
+| 100-12.1.15.600.131 | 15:121 | asks with what |  |
+| 100-12.1.15.600.132 | 15:129 | asks if he can stop it |  |
+| 100-12.1.15.600.133 | 15:141 | asks what if he can't |  |
+| 100-12.1.15.600.134 | 15:145 | lies still for the scan |  |
+| 100-12.1.15.600.135 | 15:153 | asks the bad news |  |
+| 100-12.1.15.600.136 | 15:157 | asks if he can fix it |  |
+| 100-12.1.15.600.137 | 15:167 |  |  |
+| 100-12.1.15.600.138 | 15:179 | asks for the changing room |  |
+| 100-12.1.15.600.139 | 15:215 | steps in |  |
+| 100-12.1.15.600.140 | 15:223 | waves |  |
+| 100-12.1.15.600.141 | 15:231 | quizzes him |  |
+| 100-12.1.15.600.142 | 15:235 | watches it |  |
+| 100-12.1.15.600.143 | 15:249 | asks about the black |  |
+| 100-12.1.15.600.144 | 15:251 | decides not to ask |  |
+| 100-12.1.15.600.145 | 15:255 | asks what else |  |
+| 100-12.1.15.600.146 | 15:259 | opens it |  |
+| 100-12.1.15.600.147 | 15:263 | takes it |  |
+| 100-12.1.15.600.148 | 15:297 | asks where she'll sleep |  |
+| 100-12.1.15.600.149 | 15:307 | walk | Dr. Ryu Matsuda |
+| 100-12.1.15.600.150 | 15:311 | asks |  |
+| 100-12.1.15.600.151 | 15:321 | accepts it | Codename Auerbach |
+| 100-12.1.15.600.152 | 15:325 | agrees |  |
+| 100-12.1.16.600.153 | 16:3 | watches the team for whole shifts |  |
+| 100-12.1.16.600.154 | 16:9 | teach the squad triggers | CADENS helps Ahdia fake the squad's powers |
+| 100-12.1.16.600.155 | 16:17 | picks the triggers | CADENS helps Ahdia fake the squad's powers |
+| 100-12.1.16.600.156 | 16:27 | agrees |  |
+| 100-12.1.16.600.157 | 16:101 | asks how long |  |
+| 100-12.1.16.600.158 | 16:111 | folds it smaller |  |
+| 100-12.1.16.600.159 | 16:113 | asks for a fix |  |
+| 100-12.1.16.600.160 | 16:121 | asks if she doesn't |  |
+| 100-12.1.19.600.161 | 19:19 | warns her |  |
+| 100-12.1.19.600.162 | 19:35 | warns it'll be weird |  |
+| 100-12.1.19.600.163 | 19:37 | says she'll move her |  |
+| 100-12.1.19.600.164 | 19:41 | counts |  |
+| 100-12.1.19.600.165 | 19:43 |  |  |
+| 100-12.1.19.600.166 | 19:57 | says it aloud | Ahdia caused the squad's "powers" |
+| 100-12.1.20.600.167 | 20:181 | wakes |  |
+| 100-12.1.20.600.168 | 20:185 |  |  |
+| 100-12.1.20.600.169 | 20:245 | asks what changed |  |
+| 100-12.1.20.600.170 | 20:251 | asks what it is |  |
+| 100-12.1.20.600.171 | 20:259 | asks if it fails |  |
+| 100-12.1.20.600.172 | 20:263 | asks why |  |
+| 100-12.1.20.600.173 | 20:273 | asks how long |  |
+| 100-12.1.20.600.174 | 20:287 | stops her |  |
+| 100-12.1.20.600.175 | 20:289 |  |  |
+| 100-12.1.23.600.176 | 23:161 | has woken and asked |  |
+| 100-12.1.24.600.177 | 24:3 | stands in it |  |
+| 100-12.1.24.600.178 | 24:13 | tries to stop it |  |
+| 100-12.1.24.600.179 | 24:15 | falls |  |
+| 100-12.1.24.600.180 | 24:35 | reaches for it | The red door: pushing instead of pulling |
+| 100-12.1.24.600.181 | 24:47 | gets up |  |
+| 100-12.1.24.600.182 | 24:51 | asks what happened |  |
+| 100-12.1.24.600.183 | 24:55 | asks for Ruth |  |
+| 100-12.1.24.600.184 | 24:59 | asks again |  |
+| 100-12.1.24.600.185 | 24:63 | asks where |  |
+| 100-12.1.24.600.186 | 24:87 | demands the treatment |  |
+| 100-12.1.24.600.187 | 24:93 | demands it again |  |
+| 100-12.1.24.600.188 | 24:101 | "I don't have six months" |  |
+| 100-12.1.24.600.189 | 24:107 | lines them up |  |
+| 100-12.1.24.600.190 | 24:143 | asks if it worked |  |
+| 100-12.1.24.600.191 | 24:157 | vanished |  |
+| 100-12.1.25.600.192 | 25:7 | introduces herself |  |
+| 100-12.1.25.600.193 | 25:27 | explains she's speeding them up | Pushing time forward (speeding up) |
+| 100-12.1.25.600.194 | 25:37 |  |  |
+| 100-12.1.25.600.195 | 25:57 |  |  |
+| 100-12.1.25.600.196 | 25:63 | starts again |  |
+| 100-12.1.25.600.197 | 25:65 |  |  |
+| 100-12.1.25.600.198 | 25:89 | asks for a plan |  |
+| 100-12.1.26.600.199 | 26:17 | models the gown |  |
+| 100-12.1.26.600.200 | 26:19 | jokes |  |
+| 100-12.1.26.600.201 | 26:25 |  |  |
+| 100-12.1.26.600.202 | 26:31 | stalls with a joke |  |
+| 100-12.1.26.600.203 | 26:35 | banters |  |
+| 100-12.1.26.600.204 | 26:47 | doesn't look |  |
+| 100-12.1.26.600.205 | 26:55 | promises fifteen seconds |  |
+| 100-12.1.26.600.206 | 26:63 |  |  |
+| 100-12.1.26.600.207 | 26:65 | lets go | Time power |
+| 100-12.1.26.600.208 | 26:75 | walks out of the strike; lets go | Time power |
+| 100-12.1.26.600.209 | 26:85 | lets go | Time power |
+| 100-12.1.26.600.210 | 26:103 |  |  |
+| 100-12.1.26.600.211 | 26:107 |  |  |
+| 100-12.1.26.600.212 | 26:115 | climbs out of the fist |  |
+| 100-12.1.26.600.213 | 26:117 | goes for the driver |  |
+| 100-12.1.26.600.214 | 26:123 | pulls him out |  |
+| 100-12.1.26.600.215 | 26:139 |  |  |
+| 100-12.1.26.600.216 | 26:143 |  |  |
+| 100-12.1.26.600.217 | 26:151 |  |  |
+| 100-12.1.26.600.218 | 26:163 |  |  |
+| 100-12.1.26.600.219 | 26:173 | asks for the team |  |
+| 100-12.1.26.600.220 | 26:177 |  |  |
+| 100-12.1.26.600.221 | 26:181 |  |  |
+| 100-12.1.26.600.222 | 26:185 | walks out; lets the street go | Time power |
+| 100-12.1.26.600.223 | 26:189 |  |  |
+| 100-12.1.26.600.224 | 26:193 |  |  |
+| 100-12.1.27.600.225 | 27:15 | threw no punch |  |
+| 100-12.1.28.600.226 | 28:73 | reaches again |  |
+| 100-12.1.28.600.227 | 28:165 | looks past it |  |
+| 100-12.1.29.600.228 | 29:25 |  |  |
+| 100-12.1.29.600.229 | 29:31 |  |  |
+| 100-12.1.29.600.230 | 29:33 | shoves Ruth back |  |
+| 100-12.1.29.600.231 | 29:39 | walks at the crater |  |
+| 100-12.1.29.600.232 | 29:49 | walks against the pull |  |
+| 100-12.1.29.600.233 | 29:51 | plants herself ten feet out |  |
+| 100-12.1.29.600.234 | 29:63 | opens her left hand |  |
+| 100-12.1.29.600.235 | 29:87 |  |  |
+| 100-12.1.29.600.236 | 29:93 |  |  |
+| 100-12.1.29.600.237 | 29:109 |  |  |
+| 100-12.1.29.600.238 | 29:111 | the street is gone |  |
+| 100-12.1.29.600.239 | 29:113 | inside it |  |
+| 100-12.1.29.600.240 | 29:131 | put back |  |
+| 100-12.1.29.600.241 | 29:151 |  |  |
+| 100-12.1.29.600.242 | 29:153 | tries to stop him |  |
+| 100-12.1.30.600.243 | 30:1 | forehead on the glass |  |
+| 100-12.1.30.600.244 | 30:11 |  |  |
+| 100-12.1.30.600.245 | 30:27 |  |  |
+| 100-12.1.30.600.246 | 30:45 |  |  |
+| 100-12.1.30.600.247 | 30:55 |  |  |
+| 100-12.1.30.600.248 | 30:63 |  |  |
+| 100-12.1.30.600.249 | 30:67 |  |  |
+| 100-12.1.30.600.250 | 30:69 | dodges |  |
+| 100-12.1.30.600.251 | 30:73 |  |  |
+| 100-12.1.30.600.252 | 30:97 | sets it back | The badge Bourn offers Ahdia |
+| 100-12.1.30.600.253 | 30:99 | turns it down |  |
+| 100-12.1.30.600.254 | 30:107 |  |  |
+| 100-12.1.30.600.255 | 30:109 |  |  |
+| 100-12.1.30.600.256 | 30:117 | leaves without answering |  |
+| 100-12.1.30.600.257 | 30:167 | sent them penthouse and bank access |  |
+| 100-12.1.30.600.258 | 30:191 |  |  |
+| 100-12.1.30.600.259 | 30:193 | arrives to stay |  |
+| 100-12.1.30.600.260 | 30:291 | tells them she went somewhere else |  |
+| 100-12.1.30.600.261 | 30:327 | in their ears |  |
+| 100-12.1.30.600.262 | 30:343 | on comms |  |
+| 100-12.1.30.600.263 | 30:359 | took it from a hangar |  |
+| 100-12.1.30.600.264 | 30:425 | transcended, briefly |  |
 
 ## 610 Used
 
@@ -1573,7 +1579,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.14b.610.018 | 14b:229 |  | You don't have to fix things for others |
 | 100-12.1.15.610.019 | 15:3 | stalls for two seconds | The water bottle |
 | 100-12.1.15.610.020 | 15:77 |  | Surveillance and being watched |
-| 100-12.1.15.610.021 | 15:253 | anonymity | The Go Squad's identities are secret |
+| 100-12.1.15.610.021 | 15:257 | anonymity | The Go Squad's identities are secret |
 | 100-12.1.16.610.022 | 16:117 |  | Worthy vs useful |
 | 100-12.1.23.610.023 | 23:69 | in a bed under the building |  |
 | 100-12.1.23.610.024 | 23:151 |  | You don't have to fix things for others |
@@ -1633,11 +1639,11 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.14b.620.029 | 14b:197 |  | Eighteen months to live |
 | 100-12.1.15.620.030 | 15:5 | Caledonia's state |  |
 | 100-12.1.15.620.031 | 15:125 | she is turning into a Seed |  |
-| 100-12.1.15.620.032 | 15:157 |  | Selective time control of her own body |
-| 100-12.1.15.620.033 | 15:191 |  |  |
-| 100-12.1.15.620.034 | 15:273 | her field is wastefully wide |  |
-| 100-12.1.15.620.035 | 15:281 | feels the field as part of her |  |
-| 100-12.1.15.620.036 | 15:313 | doesn't know what it means | Codename Auerbach |
+| 100-12.1.15.620.032 | 15:161 |  | Selective time control of her own body |
+| 100-12.1.15.620.033 | 15:195 |  |  |
+| 100-12.1.15.620.034 | 15:277 | her field is wastefully wide |  |
+| 100-12.1.15.620.035 | 15:285 | feels the field as part of her |  |
+| 100-12.1.15.620.036 | 15:317 | doesn't know what it means | Codename Auerbach |
 | 100-12.1.16.620.037 | 16:147 | reads it |  |
 | 100-12.1.19.620.038 | 19:83 |  |  |
 | 100-12.1.20.620.039 | 20:161 | Bourn told her | FAERIS learns to enhance without Ahdia |
@@ -1656,33 +1662,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.29.620.052 | 29:101 |  |  |
 | 100-12.1.29.620.053 | 29:159 | hears it |  |
 | 100-12.1.30.620.054 | 30:75 |  |  |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-12.1.02.630.001 | 2:43 | the advice she will carry | Naima Bacchus |
-| 100-12.1.02.630.002 | 2:45 | "The world needs your gifts" |  |
-| 100-12.1.02.630.003 | 2:76 | "I want to know what's inside" | The black hole and what escapes it |
-| 100-12.1.02.630.004 | 2:79 | last talk with him on the page | Faraz Bacchus |
-| 100-12.1.02.630.005 | 2:90 | "You thought you were the chosen one" | The chosen one of the legend |
-| 100-12.1.03.630.006 | 3:82 | shared blood | Firas Bacchus |
-| 100-12.1.04.630.007 | 4:14 | hears "Nightingale" | The Go Squad's identities are secret |
-| 100-12.1.13.630.008 | 13:115 | a moon forming, something massive, a wrong Earth | What Ahdia saw when she bonded |
-| 100-12.1.13.630.009 | 13:121 | watched by something huge | What Ahdia saw when she bonded |
-| 100-12.1.13.630.010 | 13:141 | words no sensor caught |  |
-| 100-12.1.13.630.011 | 13:167 | "using it was costing me something" | Freezing time costs Ahdia something |
-| 100-12.1.14a.630.012 | 14a:91 | asks her heart to slow | Selective time control of her own body |
-| 100-12.1.14b.630.013 | 14b:11 | "this costs you" | Freezing time costs Ahdia something |
-| 100-12.1.14b.630.014 | 14b:35 |  | Freezing time costs Ahdia something |
-| 100-12.1.14b.630.015 | 14b:81 | only the burn | Selective time control of her own body |
-| 100-12.1.24.630.016 | 24:141 | hides the eighth in her fist | Ahdia keeps the eighth dose |
-
-## 640 Payoff
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-12.1.14b.640.001 | 14b:123 | 23% of total reserves | Freezing time costs Ahdia something |
 
 ## 800 Theme
 
@@ -1766,12 +1745,12 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.15.800.076 | 15:29 |  | Surveillance and being watched |
 | 100-12.1.15.800.077 | 15:101 | her size guessed | Surveillance and being watched |
 | 100-12.1.15.800.078 | 15:123 |  | Power and what it costs the body |
-| 100-12.1.15.800.079 | 15:157 | keeps the leg trick to herself | Secrets and their cost |
-| 100-12.1.15.800.080 | 15:179 | measured from footage | Surveillance and being watched |
-| 100-12.1.15.800.081 | 15:265 | someone who wasn't Ahdia | Worthy vs useful |
-| 100-12.1.15.800.082 | 15:295 |  | Avoidance vs action |
-| 100-12.1.15.800.083 | 15:333 |  | Surveillance and being watched |
-| 100-12.1.15.800.084 | 15:339 | "doing was new" | Avoidance vs action |
+| 100-12.1.15.800.079 | 15:161 | keeps the leg trick to herself | Secrets and their cost |
+| 100-12.1.15.800.080 | 15:183 | measured from footage | Surveillance and being watched |
+| 100-12.1.15.800.081 | 15:269 | someone who wasn't Ahdia | Worthy vs useful |
+| 100-12.1.15.800.082 | 15:299 |  | Avoidance vs action |
+| 100-12.1.15.800.083 | 15:337 |  | Surveillance and being watched |
+| 100-12.1.15.800.084 | 15:343 | "doing was new" | Avoidance vs action |
 | 100-12.1.16.800.085 | 16:3 | now she is the watcher | Surveillance and being watched |
 | 100-12.1.16.800.086 | 16:17 | pays for every ticket | Power and what it costs the body, Secrets and their cost |
 | 100-12.1.16.800.087 | 16:43 |  | Power and what it costs the body |
@@ -1878,7 +1857,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.13.850.017 | 13:1 | lines 1 to 247 |  |
 | 100-12.1.14a.850.018 | 14a:1 | lines 1 to 127 |  |
 | 100-12.1.14b.850.019 | 14b:1 | lines 1 to 237 |  |
-| 100-12.1.15.850.020 | 15:1 | lines 1 to 341 |  |
+| 100-12.1.15.850.020 | 15:1 | lines 1 to 345 |  |
 | 100-12.1.16.850.021 | 16:1 | lines 1 to 167 |  |
 | 100-12.1.20.850.022 | 20:181 | lines 181 to 295 |  |
 | 100-12.1.24.850.023 | 24:1 | lines 1 to 155 |  |
@@ -1940,67 +1919,69 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.15.860.046 | 15:65 | my baseline for most conversations | Self-deprecating |
 | 100-12.1.15.860.047 | 15:73 | Homecoming like six times | Pop-culture jokes |
 | 100-12.1.15.860.048 | 15:105 | Not remotely | Deadpan and dry wit |
-| 100-12.1.15.860.049 | 15:163 | superhero aesthetic, huh | Sarcasm, Pop-culture jokes |
-| 100-12.1.15.860.050 | 15:191 | your heart rate went up | Banter and teasing |
-| 100-12.1.15.860.051 | 15:195 | It’s over 9,000 | Pop-culture jokes, Banter and teasing |
-| 100-12.1.15.860.052 | 15:199 | I contain multitudes | Wordplay and puns, Pop-culture jokes |
-| 100-12.1.15.860.053 | 15:203 | anime at 4 AM | Self-deprecating, Pop-culture jokes |
-| 100-12.1.15.860.054 | 15:223 | deeply weird | Comic understatement |
-| 100-12.1.15.860.055 | 15:235 | And I have a cosmic artifact in my chest | Comic irony |
-| 100-12.1.15.860.056 | 15:241 | about to brood on a rooftop | Self-deprecating, Pop-culture jokes |
-| 100-12.1.15.860.057 | 15:261 | I look ridiculous | Self-deprecating |
-| 100-12.1.15.860.058 | 15:289 | training montages | Pop-culture jokes, Self-deprecating |
-| 100-12.1.15.860.059 | 15:297 | My penthouse has excellent TV | Banter and teasing, Self-deprecating |
-| 100-12.1.15.860.060 | 15:301 | Sold | Banter and teasing |
-| 100-12.1.15.860.061 | 15:327 | Desperately | Deadpan and dry wit |
-| 100-12.1.16.860.062 | 16:39 | Much sweatier | Self-deprecating |
-| 100-12.1.19.860.063 | 19:31 | Can’t hold it as steady | Comic understatement |
-| 100-12.1.19.860.064 | 19:35 | going to be weird | Comic understatement |
-| 100-12.1.19.860.065 | 19:37 | don’t freak out, okay | Awkwardness |
-| 100-12.1.20.860.066 | 20:199 | died and came back wrong | Gallows humor, Pop-culture jokes |
-| 100-12.1.20.860.067 | 20:227 | gas station food | Self-deprecating, Gallows humor |
-| 100-12.1.20.860.068 | 20:277 | Then I had weeks anyway | Gallows humor |
-| 100-12.1.24.860.069 | 24:131 | Or a needle gauge to monitor | Sarcasm |
-| 100-12.1.25.860.070 | 25:1 | Go on to your mama | Banter and teasing |
-| 100-12.1.25.860.071 | 25:7 | first-time caller, long-time fan | Awkwardness, Pop-culture jokes |
-| 100-12.1.25.860.072 | 25:23 | what gave it away | Comic irony |
-| 100-12.1.25.860.073 | 25:27 | Marky Mark and the Funky Bunch | Pop-culture jokes |
-| 100-12.1.25.860.074 | 25:27 | turns out I could do it all along | Comic irony |
-| 100-12.1.25.860.075 | 25:33 | penny for the pretty lady | Banter and teasing |
-| 100-12.1.25.860.076 | 25:37 | figured out that I could about fifteen minutes ago | Self-deprecating |
-| 100-12.1.25.860.077 | 25:37 | cleaning up their toys | Satire (police, media, politics, bureaucracy) |
-| 100-12.1.25.860.078 | 25:53 | Time’s been weird | Comic understatement |
-| 100-12.1.25.860.079 | 25:57 | Godzilla over there | Pop-culture jokes, Sarcasm |
-| 100-12.1.25.860.080 | 25:57 | trust-issues intervention | Sarcasm |
-| 100-12.1.25.860.081 | 25:65 | couldn’t even leave her apartment for dinner | Self-deprecating |
-| 100-12.1.25.860.082 | 25:69 | screwed up the distribution | Self-deprecating |
-| 100-12.1.25.860.083 | 25:73 | painfully, audaciously, anti-social | Self-deprecating |
-| 100-12.1.25.860.084 | 25:77 | well . . . super | Wordplay and puns |
-| 100-12.1.25.860.085 | 25:89 | I don’t know, make a plan | Comic irony |
-| 100-12.1.26.860.086 | 26:11 | getting that a lot tonight | Comic understatement |
-| 100-12.1.26.860.087 | 26:19 | hospital chic | Self-deprecating, Wordplay and puns |
-| 100-12.1.26.860.088 | 26:25 | I got better | Pop-culture jokes, Comic understatement |
-| 100-12.1.26.860.089 | 26:31 | worse Tuesdays | Self-deprecating, Absurd image or comparison |
-| 100-12.1.26.860.090 | 26:31 | make pad thai from scratch | Absurd image or comparison |
-| 100-12.1.26.860.091 | 26:31 | that thing you’re doing with your face | Sarcasm |
-| 100-12.1.26.860.092 | 26:35 | pre-fight banter | Pop-culture jokes, Self-deprecating |
-| 100-12.1.26.860.093 | 26:35 | limited material | Self-deprecating |
-| 100-12.1.26.860.094 | 26:35 | comedic timing | Self-deprecating |
-| 100-12.1.26.860.095 | 26:39 | I’m really, really not | Self-deprecating |
-| 100-12.1.26.860.096 | 26:51 | My feet are cold | Comic understatement, Self-deprecating |
-| 100-12.1.26.860.097 | 26:51 | having a stroke | Self-deprecating, Gallows humor |
-| 100-12.1.26.860.098 | 26:55 | bad fifteen seconds | Comic understatement |
-| 100-12.1.26.860.099 | 26:107 | had . . . enough? | Deadpan and dry wit |
-| 100-12.1.26.860.100 | 26:129 | Hey, little bro | Comic understatement |
-| 100-12.1.26.860.101 | 26:135 | how fat or skinny you’ve gotten | Banter and teasing, Comic irony |
-| 100-12.1.26.860.102 | 26:143 | more polite company | Deadpan and dry wit |
-| 100-12.1.26.860.103 | 26:155 | the guy who packs a go-bag | Banter and teasing |
-| 100-12.1.30.860.104 | 30:37 | fine, just dandy | Sarcasm |
-| 100-12.1.30.860.105 | 30:61 | shouldn’t give you ideas | Deadpan and dry wit |
-| 100-12.1.30.860.106 | 30:69 | guess and theorize | Comic irony |
-| 100-12.1.30.860.107 | 30:99 | booty calling me | Crude, Self-deprecating |
-| 100-12.1.30.860.108 | 30:103 | tracking me anyway | Sarcasm |
-| 100-12.1.30.860.109 | 30:357 | Go get ’em | Comic understatement |
+| 100-12.1.15.860.049 | 15:133 | count the hairs in my nose | Sarcasm |
+| 100-12.1.15.860.050 | 15:133 | peek over his shoulder during the exam | Sarcasm |
+| 100-12.1.15.860.051 | 15:167 | superhero aesthetic, huh | Sarcasm, Pop-culture jokes |
+| 100-12.1.15.860.052 | 15:195 | your heart rate went up | Banter and teasing |
+| 100-12.1.15.860.053 | 15:199 | It’s over 9,000 | Pop-culture jokes, Banter and teasing |
+| 100-12.1.15.860.054 | 15:203 | I contain multitudes | Wordplay and puns, Pop-culture jokes |
+| 100-12.1.15.860.055 | 15:207 | anime at 4 AM | Self-deprecating, Pop-culture jokes |
+| 100-12.1.15.860.056 | 15:227 | deeply weird | Comic understatement |
+| 100-12.1.15.860.057 | 15:239 | And I have a cosmic artifact in my chest | Comic irony |
+| 100-12.1.15.860.058 | 15:245 | about to brood on a rooftop | Self-deprecating, Pop-culture jokes |
+| 100-12.1.15.860.059 | 15:265 | I look ridiculous | Self-deprecating |
+| 100-12.1.15.860.060 | 15:293 | training montages | Pop-culture jokes, Self-deprecating |
+| 100-12.1.15.860.061 | 15:301 | My penthouse has excellent TV | Banter and teasing, Self-deprecating |
+| 100-12.1.15.860.062 | 15:305 | Sold | Banter and teasing |
+| 100-12.1.15.860.063 | 15:331 | Desperately | Deadpan and dry wit |
+| 100-12.1.16.860.064 | 16:39 | Much sweatier | Self-deprecating |
+| 100-12.1.19.860.065 | 19:31 | Can’t hold it as steady | Comic understatement |
+| 100-12.1.19.860.066 | 19:35 | going to be weird | Comic understatement |
+| 100-12.1.19.860.067 | 19:37 | don’t freak out, okay | Awkwardness |
+| 100-12.1.20.860.068 | 20:199 | died and came back wrong | Gallows humor, Pop-culture jokes |
+| 100-12.1.20.860.069 | 20:227 | gas station food | Self-deprecating, Gallows humor |
+| 100-12.1.20.860.070 | 20:277 | Then I had weeks anyway | Gallows humor |
+| 100-12.1.24.860.071 | 24:131 | Or a needle gauge to monitor | Sarcasm |
+| 100-12.1.25.860.072 | 25:1 | Go on to your mama | Banter and teasing |
+| 100-12.1.25.860.073 | 25:7 | first-time caller, long-time fan | Awkwardness, Pop-culture jokes |
+| 100-12.1.25.860.074 | 25:23 | what gave it away | Comic irony |
+| 100-12.1.25.860.075 | 25:27 | Marky Mark and the Funky Bunch | Pop-culture jokes |
+| 100-12.1.25.860.076 | 25:27 | turns out I could do it all along | Comic irony |
+| 100-12.1.25.860.077 | 25:33 | penny for the pretty lady | Banter and teasing |
+| 100-12.1.25.860.078 | 25:37 | figured out that I could about fifteen minutes ago | Self-deprecating |
+| 100-12.1.25.860.079 | 25:37 | cleaning up their toys | Satire (police, media, politics, bureaucracy) |
+| 100-12.1.25.860.080 | 25:53 | Time’s been weird | Comic understatement |
+| 100-12.1.25.860.081 | 25:57 | Godzilla over there | Pop-culture jokes, Sarcasm |
+| 100-12.1.25.860.082 | 25:57 | trust-issues intervention | Sarcasm |
+| 100-12.1.25.860.083 | 25:65 | couldn’t even leave her apartment for dinner | Self-deprecating |
+| 100-12.1.25.860.084 | 25:69 | screwed up the distribution | Self-deprecating |
+| 100-12.1.25.860.085 | 25:73 | painfully, audaciously, anti-social | Self-deprecating |
+| 100-12.1.25.860.086 | 25:77 | well . . . super | Wordplay and puns |
+| 100-12.1.25.860.087 | 25:89 | I don’t know, make a plan | Comic irony |
+| 100-12.1.26.860.088 | 26:11 | getting that a lot tonight | Comic understatement |
+| 100-12.1.26.860.089 | 26:19 | hospital chic | Self-deprecating, Wordplay and puns |
+| 100-12.1.26.860.090 | 26:25 | I got better | Pop-culture jokes, Comic understatement |
+| 100-12.1.26.860.091 | 26:31 | worse Tuesdays | Self-deprecating, Absurd image or comparison |
+| 100-12.1.26.860.092 | 26:31 | make pad thai from scratch | Absurd image or comparison |
+| 100-12.1.26.860.093 | 26:31 | that thing you’re doing with your face | Sarcasm |
+| 100-12.1.26.860.094 | 26:35 | pre-fight banter | Pop-culture jokes, Self-deprecating |
+| 100-12.1.26.860.095 | 26:35 | limited material | Self-deprecating |
+| 100-12.1.26.860.096 | 26:35 | comedic timing | Self-deprecating |
+| 100-12.1.26.860.097 | 26:39 | I’m really, really not | Self-deprecating |
+| 100-12.1.26.860.098 | 26:51 | My feet are cold | Comic understatement, Self-deprecating |
+| 100-12.1.26.860.099 | 26:51 | having a stroke | Self-deprecating, Gallows humor |
+| 100-12.1.26.860.100 | 26:55 | bad fifteen seconds | Comic understatement |
+| 100-12.1.26.860.101 | 26:107 | had . . . enough? | Deadpan and dry wit |
+| 100-12.1.26.860.102 | 26:129 | Hey, little bro | Comic understatement |
+| 100-12.1.26.860.103 | 26:135 | how fat or skinny you’ve gotten | Banter and teasing, Comic irony |
+| 100-12.1.26.860.104 | 26:143 | more polite company | Deadpan and dry wit |
+| 100-12.1.26.860.105 | 26:155 | the guy who packs a go-bag | Banter and teasing |
+| 100-12.1.30.860.106 | 30:37 | fine, just dandy | Sarcasm |
+| 100-12.1.30.860.107 | 30:61 | shouldn’t give you ideas | Deadpan and dry wit |
+| 100-12.1.30.860.108 | 30:69 | guess and theorize | Comic irony |
+| 100-12.1.30.860.109 | 30:99 | booty calling me | Crude, Self-deprecating |
+| 100-12.1.30.860.110 | 30:103 | tracking me anyway | Sarcasm |
+| 100-12.1.30.860.111 | 30:357 | Go get ’em | Comic understatement |
 
 ## 870 Makes a pop culture reference
 
@@ -2061,15 +2042,15 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.14b.870.053 | 14b:9 | the Force-choke hand (Star Wars, the Force choke; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
 | 100-12.1.14b.870.054 | 14b:65 | that roller derby movie ("That roller derby movie" (not named); narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
 | 100-12.1.15.870.055 | 15:73 | I've seen Homecoming like six times (Spider-Man: Homecoming; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
-| 100-12.1.15.870.056 | 15:163 | the superhero aesthetic (Superheroes (genre); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
-| 100-12.1.15.870.057 | 15:195 | It's over 9,000 (Dragon Ball Z, "over 9,000"; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
-| 100-12.1.15.870.058 | 15:199 | I contain multitudes (Walt Whitman, "Song of Myself" (not named); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
-| 100-12.1.15.870.059 | 15:203 | I watched a lot of anime (Anime (genre); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
-| 100-12.1.15.870.060 | 15:227 | What show did I reference earlier (Dragon Ball Z (not named); spoken, not a joke) | Ahdia's pop culture references: spoken, not a joke |
-| 100-12.1.15.870.061 | 15:241 | I'm either cosplaying (Cosplay; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
-| 100-12.1.15.870.062 | 15:241 | about to brood on a rooftop (Batman (not named); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
-| 100-12.1.15.870.063 | 15:265 | no complaints about the casting (Casting for a film or show; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
-| 100-12.1.15.870.064 | 15:289 | I watch a lot of training montages (Training montages; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.056 | 15:167 | the superhero aesthetic (Superheroes (genre); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.057 | 15:199 | It's over 9,000 (Dragon Ball Z, "over 9,000"; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.058 | 15:203 | I contain multitudes (Walt Whitman, "Song of Myself" (not named); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.059 | 15:207 | I watched a lot of anime (Anime (genre); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.060 | 15:231 | What show did I reference earlier (Dragon Ball Z (not named); spoken, not a joke) | Ahdia's pop culture references: spoken, not a joke |
+| 100-12.1.15.870.061 | 15:245 | I'm either cosplaying (Cosplay; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.062 | 15:245 | about to brood on a rooftop (Batman (not named); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.063 | 15:269 | no complaints about the casting (Casting for a film or show; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.15.870.064 | 15:293 | I watch a lot of training montages (Training montages; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
 | 100-12.1.16.870.065 | 16:1 | The movies had promised her (Command centers on TV and in movies; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
 | 100-12.1.16.870.066 | 16:1 | helpfully leaned in to say enhance ("Enhance," from TV crime shows (not named); narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
 | 100-12.1.16.870.067 | 16:3 | she was also the network (Television networks; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |

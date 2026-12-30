@@ -57,6 +57,7 @@ occurrence is coded, so a count is a lookup.
 | 720 | Story: secrets |
 | 730 | Story: lore and world history |
 | 740 | Story: real-world references (films, games, brands, songs, people) |
+| 750 | Story: small callbacks and returning lines |
 | 810 | Themes |
 | 820 | Craft: humor |
 | 830 | Craft: literary devices |
@@ -85,8 +86,9 @@ occurrence is coded, so a count is a lookup.
 | 600 | Acts, or something happens to it |
 | 610 | Used, handled or shown (things and places) |
 | 620 | Learns or knows |
-| 630 | Setup |
-| 640 | Payoff |
+| 630 | Setup planted |
+| 635 | Setup returns (a reminder between plant and payoff) |
+| 640 | Pays off |
 | 650 | Occurs (jokes, devices, moves, scenes: one row each time) |
 | 700 | Time placement |
 | 800 | Theme |
@@ -177,4 +179,14 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 
 ## Third reading, the shelves the second pass left out
 - All 31 files read again on 2026-12-30 for people, props, tech, organizations, themes, setups and payoffs, point of view, action scenes and moves. Per chapter: THIRD_READING_B1.md. Same reader as before, so gaps can remain. Devices and jokes in general were not reread.
-- Book 1 pages coded: branch claude/project-thread-du8nhk at be243a0 (Kain edits, and the chapter 14b Montana lines).
+- Book 1 pages coded: branch claude/project-thread-du8nhk at f56bdd0.
+
+## Setups, reminders and payoffs (concepts 630, 635, 640)
+- setups.txt is the only source. One block per setup: `= key|shelf|name` for a new thread (`= key` for a thing already in register.txt), then `S`, `R` or `P`, chapter:line, and the exact words, which the build checks against the line. Text after ` ## ` is a note.
+- S is where something is planted, R is a reminder or return along the way, P is where it pays off. Every payoff sits in the same block as its setup, so the link is the shared number.
+- Shelf 710 to 730 hold threads, secrets and lore; 750 holds small callbacks and returning lines. A few setups stay on the object or power they belong to.
+- Open means no payoff was found in Book 1. Only Joe labels a setup a red herring or unimportant.
+- One page for all of it: out/SETUPS_AND_PAYOFFS.md. Rows per chapter, before and after: SETUPS_PASS_B1.md.
+- Which lines count is one reader's judgment, like themes, jokes and devices. Gaps can remain.
+- Three themes (team and chosen family; depression and isolation; choosing what to do with power) were added on 2026-12-30 from a word search and memory of the read, not a separate full reread.
+- When lines are added to or cut from a chapter, run `shift.py CHAPTER FIRST_OLD_LINE DELTA` first, then code the new lines.

@@ -7,7 +7,6 @@ Beings that are not people.
 | 100 On the page | 1 |
 | 210 Looks | 1 |
 | 600 Acts | 1 |
-| 630 Setup | 1 |
 
 ## 100 On the page
 
@@ -26,9 +25,3 @@ Beings that are not people.
 | Code | Line | What | With |
 |---|---|---|---|
 | 195-6.1.24.600.001 | 24:33 | passes, looks at her |  |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 195-6.1.24.630.001 | 24:33 |  |  |

@@ -19,5 +19,5 @@ Props: clothing and worn items.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 340-27.1.15.610.001 | 15:325 |  | Dr. Ryu Matsuda |
+| 340-27.1.15.610.001 | 15:329 |  | Dr. Ryu Matsuda |
 | 340-27.1.20.610.002 | 20:17 |  |  |

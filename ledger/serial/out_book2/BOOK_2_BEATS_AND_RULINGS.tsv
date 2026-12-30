@@ -19,8 +19,8 @@ code	thing	concept	source	what	with
 100-P2.2.b01.500.001	Leta Owolowo	Relationship	shot 1.3	sister and brother	Korede Owolowo
 100-P1.2.b01.500.001	Korede Owolowo	Relationship	shot 1.3	sister and brother	Leta Owolowo
 100-P2.2.b01.600.001	Leta Owolowo	Acts	shot 1.3	waits at the door	
+710-P1.2.b01.600.001	The march	Acts	shot 1.3	she is organizing it	
 100-P1.2.b01.600.003	Korede Owolowo	Acts	shot 1.3	goes because of her	
-710-P1.2.b01.630.001	The march	Setup	shot 1.3	she is organizing it	
 100-P2.2.b01.800.001	Leta Owolowo	Theme	shot 1.3	organizing it is why he goes	Ordinary people choosing to act
 810-1.2.b01.800.001	Ordinary people choosing to act	Theme	shot 1.3	organizing it is why he goes	Leta Owolowo
 190-P1.2.b01.600.001	The marchers	Acts	shot 1.4	march	
@@ -119,13 +119,13 @@ code	thing	concept	source	what	with
 610-3.2.b02.300.001	Tess's teleportation (by FAERIS)	Uses ability	shot 2.2	suddenly elsewhere, twice	Tess Whitford
 100-P1.2.b02.600.006	Korede Owolowo	Acts	shot 2.2	watches	
 710-P2.2.b02.610.003	The kettle and the pile	Used	shot 2.2		
-720-7.2.b02.610.001	Ahdia caused the squad's "powers"	Used	shot 2.2		
+720-8.2.b02.610.001	Ahdia caused the squad's "powers"	Used	shot 2.2		
 830-2.2.b02.650.002	Repetition, refrain and parallel structure	Occurs	shot 2.2	suddenly elsewhere in the kettle, then elsewhere again	
 830-14.2.b02.650.002	Dramatic irony (the reader knows more than a character)	Occurs	shot 2.2	suddenly elsewhere	
 100-19.2.b02.800.001	Tess Whitford	Theme	shot 2.2	the source of the powers is hidden	Secrets and their cost
 810-4.2.b02.800.002	Secrets and their cost	Theme	shot 2.2	the source of the powers is hidden	Tess Whitford
 100-12.2.b02.800.001	Ahdia Bacchus	Theme	shot 2.2	paying for it unseen	Power and what it costs the body
-810-9.2.b02.800.001	Power and what it costs the body	Theme	shot 2.2	paying for it unseen	Ahdia Bacchus
+810-10.2.b02.800.001	Power and what it costs the body	Theme	shot 2.2	paying for it unseen	Ahdia Bacchus
 180-5.2.b02.120.003	Regular police officers	In this class	shot 2.3		The riot police at the march
 180-1.2.b02.120.003	THE POLICE, everything	In this class	shot 2.3		The riot police at the march, Regular police officers
 510-1.2.b02.300.001	The Go Squad	Uses ability	shot 2.3		Hand to hand fighting
@@ -145,26 +145,26 @@ code	thing	concept	source	what	with
 610-10.2.b02.300.001	Ben's super-jump (by Ahdia and FAERIS)	Uses ability	shot 2.4	drops from far too high	The Go Squad
 510-1.2.b02.320.001	The Go Squad	Parkour move	shot 2.4	drops from far too high	Drop
 190-P2.2.b02.600.004	The riot police at the march	Acts	shot 2.4	scattered	
-720-7.2.b02.610.002	Ahdia caused the squad's "powers"	Used	shot 2.4		
+720-8.2.b02.610.002	Ahdia caused the squad's "powers"	Used	shot 2.4		
 830-14.2.b02.650.003	Dramatic irony (the reader knows more than a character)	Occurs	shot 2.4	from far too high	
 630-6.2.b02.650.001	Drop	Occurs	shot 2.4	drops from far too high	The Go Squad
 630-1.2.b02.650.001	All parkour and freerunning moves	Occurs	shot 2.4	drops from far too high	Drop, The Go Squad
 510-1.2.b02.800.003	The Go Squad	Theme	shot 2.4	the drop from far too high	Secrets and their cost
 810-4.2.b02.800.003	Secrets and their cost	Theme	shot 2.4	the drop from far too high	The Go Squad
 100-12.2.b02.800.002	Ahdia Bacchus	Theme	shot 2.4	paying for it unseen	Power and what it costs the body
-810-9.2.b02.800.002	Power and what it costs the body	Theme	shot 2.4	paying for it unseen	Ahdia Bacchus
+810-10.2.b02.800.002	Power and what it costs the body	Theme	shot 2.4	paying for it unseen	Ahdia Bacchus
 510-1.2.b02.300.003	The Go Squad	Uses ability	shot 2.5	arrives at a speed nobody runs	Leah's speed charge (by Ahdia and FAERIS)
 610-11.2.b02.300.001	Leah's speed charge (by Ahdia and FAERIS)	Uses ability	shot 2.5	arrives at a speed nobody runs	The Go Squad
 510-1.2.b02.320.002	The Go Squad	Parkour move	shot 2.5	arrives at a speed nobody runs	Sprint or running line
 510-1.2.b02.600.002	The Go Squad	Acts	shot 2.5	battle cry	
-720-7.2.b02.610.003	Ahdia caused the squad's "powers"	Used	shot 2.5		
+720-8.2.b02.610.003	Ahdia caused the squad's "powers"	Used	shot 2.5		
 830-14.2.b02.650.004	Dramatic irony (the reader knows more than a character)	Occurs	shot 2.5	at a speed nobody runs	
 630-2.2.b02.650.001	Sprint or running line	Occurs	shot 2.5	arrives at a speed nobody runs	The Go Squad
 630-1.2.b02.650.002	All parkour and freerunning moves	Occurs	shot 2.5	arrives at a speed nobody runs	Sprint or running line, The Go Squad
 510-1.2.b02.800.004	The Go Squad	Theme	shot 2.5	the speed nobody runs	Secrets and their cost
 810-4.2.b02.800.004	Secrets and their cost	Theme	shot 2.5	the speed nobody runs	The Go Squad
 100-12.2.b02.800.003	Ahdia Bacchus	Theme	shot 2.5	paying for it unseen	Power and what it costs the body
-810-9.2.b02.800.003	Power and what it costs the body	Theme	shot 2.5	paying for it unseen	Ahdia Bacchus
+810-10.2.b02.800.003	Power and what it costs the body	Theme	shot 2.5	paying for it unseen	Ahdia Bacchus
 180-5.2.b02.120.005	Regular police officers	In this class	shot 2.6		The riot cop kicked half a block
 180-1.2.b02.120.005	THE POLICE, everything	In this class	shot 2.6		The riot cop kicked half a block, Riot shields, Regular police officers
 100-P3.2.b02.230.001	The riot cop kicked half a block	Body	shot 2.6	lands half a block away	
@@ -172,14 +172,14 @@ code	thing	concept	source	what	with
 620-4.2.b02.300.002	Hand to hand fighting	Uses ability	shot 2.6	one kick, perfect form	The Go Squad
 510-1.2.b02.330.002	The Go Squad	Hand-to-hand move	shot 2.6	One kick, perfect form	Kick
 360-P1.2.b02.610.001	Riot shields	Used	shot 2.6		
-720-7.2.b02.610.004	Ahdia caused the squad's "powers"	Used	shot 2.6		
+720-8.2.b02.610.004	Ahdia caused the squad's "powers"	Used	shot 2.6		
 830-14.2.b02.650.005	Dramatic irony (the reader knows more than a character)	Occurs	shot 2.6	lands half a block away	
 640-15.2.b02.650.001	Kick	Occurs	shot 2.6	One kick, perfect form	The Go Squad
 640-1.2.b02.650.002	All hand-to-hand moves	Occurs	shot 2.6	One kick, perfect form	Kick, The Go Squad
 510-1.2.b02.800.005	The Go Squad	Theme	shot 2.6	the kick	Secrets and their cost
 810-4.2.b02.800.005	Secrets and their cost	Theme	shot 2.6	the kick	The Go Squad
 100-12.2.b02.800.004	Ahdia Bacchus	Theme	shot 2.6	paying for it unseen	Power and what it costs the body
-810-9.2.b02.800.004	Power and what it costs the body	Theme	shot 2.6	paying for it unseen	Ahdia Bacchus
+810-10.2.b02.800.004	Power and what it costs the body	Theme	shot 2.6	paying for it unseen	Ahdia Bacchus
 610-13.2.b02.300.001	Ruth's callouts	Uses ability	shot 2.7	calls it from above	
 510-1.2.b02.600.003	The Go Squad	Acts	shot 2.7	move before the words finish	
 190-P1.2.b02.600.004	The marchers	Acts	shot 2.8	pour out	
@@ -197,7 +197,7 @@ code	thing	concept	source	what	with
 100-P1.2.b02.800.009	Korede Owolowo	Theme	shot 2.10	a million views	Hope and what sustains it
 810-3.2.b02.800.004	Hope and what sustains it	Theme	shot 2.10	a million views	Korede Owolowo
 100-P1.2.b02.800.010	Korede Owolowo	Theme	shot 2.10	the whole thing went out on his stream	Surveillance and being watched
-810-8.2.b02.800.001	Surveillance and being watched	Theme	shot 2.10	the whole thing went out on his stream	Korede Owolowo
+810-9.2.b02.800.001	Surveillance and being watched	Theme	shot 2.10	the whole thing went out on his stream	Korede Owolowo
 330-P2.2.b03.210.001	Tess's phone, years ago	Looks	shot 3.1	reading 12	
 330-P1.2.b03.610.004	Korede's phone and stream	Used	shot 3.1	match cut, one counter to another	Tess's phone, years ago
 330-P2.2.b03.610.001	Tess's phone, years ago	Used	shot 3.1	match cut, one counter to another	Korede's phone and stream
@@ -207,7 +207,7 @@ code	thing	concept	source	what	with
 830-13.2.b03.650.003	Callback to an earlier page	Occurs	shot 3.1	The view counter on Korede's phone becomes a view counter on another phone	
 910-1.2.b03.700.004	The story clock	Time	shot 3.1	years ago	
 100-1.2.b03.800.001	Firas Bacchus	Theme	shot 3.1	the whole chapter, Firas alive	Grief and how to carry it
-810-10.2.b03.800.001	Grief and how to carry it	Theme	shot 3.1	the whole chapter, Firas alive	Firas Bacchus
+810-11.2.b03.800.001	Grief and how to carry it	Theme	shot 3.1	the whole chapter, Firas alive	Firas Bacchus
 100-19.2.b03.850.001	Tess Whitford	Holds point of view	shot 3.1	lines 1 to 10; Tess's memory	
 100-19.2.b03.200.001	Tess Whitford	Fact	shot 3.2	new to the squad	
 100-19.2.b03.240.001	Tess Whitford	Mind	shot 3.2	stuck at the gap	
@@ -232,8 +232,7 @@ code	thing	concept	source	what	with
 100-19.2.b03.500.001	Tess Whitford	Relationship	shot 3.4		Firas Bacchus
 100-1.2.b03.600.001	Firas Bacchus	Acts	shot 3.4	walks back and stands beside her	
 100-19.2.b03.400.001	Tess Whitford	Speaks	shot 3.5	says she can't, calls it a fortune cookie	
-100-1.2.b03.400.002	Firas Bacchus	Speaks	shot 3.5	fight, flight or freeze as fuel	
-710-P4.2.b03.630.001	Firas's line on fear	Setup	shot 3.5		
+100-1.2.b03.400.002	Firas Bacchus	Speaks	shot 3.5	fight, flight or freeze as fuel; firasline setup	
 830-15.2.b03.650.002	Foreshadowing	Occurs	shot 3.5	He says the line	
 830-4.2.b03.650.003	Irony (words or situation)	Occurs	shot 3.5	She tells him that's a fortune cookie	
 830-6.2.b03.650.001	Metaphor	Occurs	shot 3.5	use it as fuel	
@@ -271,7 +270,7 @@ code	thing	concept	source	what	with
 100-19.2.b03.800.006	Tess Whitford	Theme	shot 3.8	the jump	Avoidance vs action
 810-6.2.b03.800.006	Avoidance vs action	Theme	shot 3.8	the jump	Tess Whitford
 100-19.2.b03.600.003	Tess Whitford	Acts	shot 3.9	posts it anyway	Tess posts about the Go Squad
-720-9.2.b03.600.001	Tess posts about the Go Squad	Acts	shot 3.9	posts it anyway	Tess Whitford
+720-2.2.b03.600.001	Tess posts about the Go Squad	Acts	shot 3.9	posts it anyway	Tess Whitford
 100-19.2.b03.610.003	Tess Whitford	Used	shot 3.9	the dark and her own yell	Tess's phone, years ago
 330-P2.2.b03.610.004	Tess's phone, years ago	Used	shot 3.9	the dark and her own yell	Tess Whitford
 830-4.2.b03.650.004	Irony (words or situation)	Occurs	shot 3.9	It caught nothing but the dark and her own yell	
@@ -306,7 +305,7 @@ code	thing	concept	source	what	with
 100-P1.2.r00.900.001	Korede Owolowo	Ruled	B-0058	Korede is not a member of the Go Squad in Book 2, and appears only where the plot needs him.	The Go Squad
 510-1.2.r00.900.004	The Go Squad	Ruled	B-0059	No guns: Ben and the rest of the Go Squad don't use or carry them.	Ben Bukowski, Squad rule: no guns
 100-16.2.r00.900.001	Ben Bukowski	Ruled	B-0059	No guns: Ben and the rest of the Go Squad don't use or carry them.	The Go Squad, Squad rule: no guns
-710-9.2.r00.900.001	Squad rule: no guns	Ruled	B-0059	No guns: Ben and the rest of the Go Squad don't use or carry them.	The Go Squad, Ben Bukowski
+710-12.2.r00.900.001	Squad rule: no guns	Ruled	B-0059	No guns: Ben and the rest of the Go Squad don't use or carry them.	The Go Squad, Ben Bukowski
 100-16.2.r00.900.002	Ben Bukowski	Ruled	B-0061	Ben can have binoculars or a scope on its own (no gun attached). Otherwise he carries nothing in the field as Night Knight.	
 510-1.2.r00.900.005	The Go Squad	Ruled	B-0062, changed in part by B-0186	The Go Squad never reveal their identities to the city.	
 510-1.2.r00.900.006	The Go Squad	Ruled	B-0063	Kain doesn't know in Book 2 that the people he goes after are the Go Squad.	Harding Kain
@@ -332,7 +331,7 @@ code	thing	concept	source	what	with
 100-2.2.r00.900.004	Ruth Carter	Ruled	B-0075	Ruth accepts leadership and finally embodies it.	What makes for good leadership
 810-P2.2.r00.900.001	What makes for good leadership	Ruled	B-0075	Ruth accepts leadership and finally embodies it.	Ruth Carter
 510-1.2.r00.900.011	The Go Squad	Ruled	B-0076	Thematic spine: what makes for good leadership, alongside grief and what it makes people do (withdraw, overcompensate, and the other responses the squad members show).	Grief and how to carry it, What makes for good leadership
-810-10.2.r00.900.001	Grief and how to carry it	Ruled	B-0076	Thematic spine: what makes for good leadership, alongside grief and what it makes people do (withdraw, overcompensate, and the other responses the squad members show).	The Go Squad, What makes for good leadership
+810-11.2.r00.900.001	Grief and how to carry it	Ruled	B-0076	Thematic spine: what makes for good leadership, alongside grief and what it makes people do (withdraw, overcompensate, and the other responses the squad members show).	The Go Squad, What makes for good leadership
 810-P2.2.r00.900.002	What makes for good leadership	Ruled	B-0076	Thematic spine: what makes for good leadership, alongside grief and what it makes people do (withdraw, overcompensate, and the other responses the squad members show).	The Go Squad, Grief and how to carry it
 410-1.2.r00.900.002	Caledonia	Ruled	B-0079	The backdrop is a city protesting the police for the days and weeks the book covers.	THE POLICE, everything
 180-1.2.r00.900.003	THE POLICE, everything	Ruled	B-0079	The backdrop is a city protesting the police for the days and weeks the book covers.	Caledonia
@@ -416,7 +415,7 @@ code	thing	concept	source	what	with
 100-2.2.r00.900.005	Ruth Carter	Ruled	B-0113	Director Harriet Bourn (Overseer) approaches Ruth through back channels and asks for the squad's help. She does not know who she can trust inside CADENS.	Director Harriet Bourn, The Go Squad, CADENS, The Overseer is Bourn
 510-1.2.r00.900.021	The Go Squad	Ruled	B-0113	Director Harriet Bourn (Overseer) approaches Ruth through back channels and asks for the squad's help. She does not know who she can trust inside CADENS.	Director Harriet Bourn, Ruth Carter, CADENS, The Overseer is Bourn
 520-5.2.r00.900.003	CADENS	Ruled	B-0113	Director Harriet Bourn (Overseer) approaches Ruth through back channels and asks for the squad's help. She does not know who she can trust inside CADENS.	Director Harriet Bourn, Ruth Carter, The Go Squad, The Overseer is Bourn
-720-15.2.r00.900.001	The Overseer is Bourn	Ruled	B-0113	Director Harriet Bourn (Overseer) approaches Ruth through back channels and asks for the squad's help. She does not know who she can trust inside CADENS.	Director Harriet Bourn, Ruth Carter, The Go Squad, CADENS
+720-20.2.r00.900.001	The Overseer is Bourn	Ruled	B-0113	Director Harriet Bourn (Overseer) approaches Ruth through back channels and asks for the squad's help. She does not know who she can trust inside CADENS.	Director Harriet Bourn, Ruth Carter, The Go Squad, CADENS
 100-19.2.r00.900.004	Tess Whitford	Ruled	B-0114	Red herring in the Geneva mystery: suspicion is drawn at first to Tess, the squad member most likely to be suspected because she uses the drones to teleport.	The Go Squad, Geneva Windrow
 510-1.2.r00.900.022	The Go Squad	Ruled	B-0114	Red herring in the Geneva mystery: suspicion is drawn at first to Tess, the squad member most likely to be suspected because she uses the drones to teleport.	Tess Whitford, Geneva Windrow
 100-P4.2.r00.900.007	Geneva Windrow	Ruled	B-0114	Red herring in the Geneva mystery: suspicion is drawn at first to Tess, the squad member most likely to be suspected because she uses the drones to teleport.	Tess Whitford, The Go Squad
@@ -433,7 +432,7 @@ code	thing	concept	source	what	with
 180-1.2.r00.900.010	THE POLICE, everything	Ruled	B-0121	Tess's Book 2 storyline sets up the emotional loss of Leta's murder (Book 3), so her arc and Leta's are tied. It also fleshes out Police Chief Whitford.	Tess Whitford, Leta Owolowo, Chief John Whitford
 100-19.2.r00.900.006	Tess Whitford	Ruled	B-0122	Tess's storyline and Korede's are tied through the policeman's ball; information about government corruption is uncovered through that undercover operation.	Korede Owolowo, The policeman's ball
 100-P1.2.r00.900.018	Korede Owolowo	Ruled	B-0122	Tess's storyline and Korede's are tied through the policeman's ball; information about government corruption is uncovered through that undercover operation.	Tess Whitford, The policeman's ball
-710-P5.2.r00.900.001	The policeman's ball	Ruled	B-0122	Tess's storyline and Korede's are tied through the policeman's ball; information about government corruption is uncovered through that undercover operation.	Tess Whitford, Korede Owolowo
+710-P4.2.r00.900.001	The policeman's ball	Ruled	B-0122	Tess's storyline and Korede's are tied through the policeman's ball; information about government corruption is uncovered through that undercover operation.	Tess Whitford, Korede Owolowo
 180-1.2.r00.900.011	THE POLICE, everything	Ruled	B-0122	Tess's storyline and Korede's are tied through the policeman's ball; information about government corruption is uncovered through that undercover operation.	The policeman's ball
 100-20.2.r00.900.005	Victor Hernandez	Ruled	B-0123	Victor and Leah: an established romance is their line in Book 2.	Leah Turner
 100-21.2.r00.900.002	Leah Turner	Ruled	B-0123	Victor and Leah: an established romance is their line in Book 2.	Victor Hernandez
@@ -452,8 +451,8 @@ code	thing	concept	source	what	with
 510-1.2.r00.900.023	The Go Squad	Ruled	B-0130	Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too.	Firas Bacchus, Ruth Carter, Ahdia Bacchus, Grief and how to carry it, Firas goes into the singularity
 100-2.2.r00.900.008	Ruth Carter	Ruled	B-0130	Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too.	Firas Bacchus, The Go Squad, Ahdia Bacchus, Grief and how to carry it, Firas goes into the singularity
 100-12.2.r00.900.011	Ahdia Bacchus	Ruled	B-0130	Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too.	Firas Bacchus, The Go Squad, Ruth Carter, Grief and how to carry it, Firas goes into the singularity
-810-10.2.r00.900.002	Grief and how to carry it	Ruled	B-0130	Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too.	Firas Bacchus, The Go Squad, Ruth Carter, Ahdia Bacchus, Firas goes into the singularity
-710-58.2.r00.900.001	Firas goes into the singularity	Ruled	B-0130	Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too.	Firas Bacchus, The Go Squad, Ruth Carter, Ahdia Bacchus, Grief and how to carry it
+810-11.2.r00.900.002	Grief and how to carry it	Ruled	B-0130	Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too.	Firas Bacchus, The Go Squad, Ruth Carter, Ahdia Bacchus, Firas goes into the singularity
+710-16.2.r00.900.001	Firas goes into the singularity	Ruled	B-0130	Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too.	Firas Bacchus, The Go Squad, Ruth Carter, Ahdia Bacchus, Grief and how to carry it
 100-12.2.r00.900.012	Ahdia Bacchus	Ruled	B-0131	Ahdia's withdrawal after Geneva's death is a red herring. Book 3 shows she was more motivated than ever after it, on a global political cleansing crusade.	Geneva Windrow
 100-P4.2.r00.900.011	Geneva Windrow	Ruled	B-0131	Ahdia's withdrawal after Geneva's death is a red herring. Book 3 shows she was more motivated than ever after it, on a global political cleansing crusade.	Ahdia Bacchus
 100-P5.2.r00.900.001	Isaiah Bennett	Ruled	B-0134	The murder of Isaiah (Isaiah Bennett on the draft's pages), the killing the city is protesting, cannot be sidelined in Book 2.	
@@ -465,7 +464,7 @@ code	thing	concept	source	what	with
 100-P2.2.r00.900.008	Leta Owolowo	Ruled	B-0136	Leta does not die in Book 2; her death is in Book 3. Supersedes the tentative move-22 assignment in B-0125; the riot of B-0124 goes with her death.	
 100-P6.2.r00.900.002	Officer Webb	Ruled	B-0137	A second march or demonstration happens the day it is ruled that Webb will not be indicted; another riot. Idea: this is where the mob turns on Victor, instead of a routine patrol.	Victor Hernandez, The second march and riot
 100-20.2.r00.900.007	Victor Hernandez	Ruled	B-0137	A second march or demonstration happens the day it is ruled that Webb will not be indicted; another riot. Idea: this is where the mob turns on Victor, instead of a routine patrol.	Officer Webb, The second march and riot
-710-P6.2.r00.900.001	The second march and riot	Ruled	B-0137	A second march or demonstration happens the day it is ruled that Webb will not be indicted; another riot. Idea: this is where the mob turns on Victor, instead of a routine patrol.	Officer Webb, Victor Hernandez
+710-P5.2.r00.900.001	The second march and riot	Ruled	B-0137	A second march or demonstration happens the day it is ruled that Webb will not be indicted; another riot. Idea: this is where the mob turns on Victor, instead of a routine patrol.	Officer Webb, Victor Hernandez
 180-5.2.r00.900.004	Regular police officers	Ruled	B-0137	A second march or demonstration happens the day it is ruled that Webb will not be indicted; another riot. Idea: this is where the mob turns on Victor, instead of a routine patrol.	Officer Webb
 180-1.2.r00.900.013	THE POLICE, everything	Ruled	B-0137	A second march or demonstration happens the day it is ruled that Webb will not be indicted; another riot. Idea: this is where the mob turns on Victor, instead of a routine patrol.	Officer Webb, Regular police officers
 195-P1.2.r00.900.001	Eidolon	Ruled	B-0138, changed in part by B-0216	Eidolon's triplet in Book 2's game (Black): the dark bishop from f8, the knight from g8, and the a-pawn. Hidden: the reader sees their effects, not the cause.	
@@ -516,43 +515,43 @@ code	thing	concept	source	what	with
 730-P2.2.r00.900.002	The disappearing dictators	Ruled	B-0155	Ryu: Ahdia's support, for the CR-7 treatments and intel on dictators.	Dr. Ryu Matsuda, Ahdia Bacchus, CR-7
 100-55.2.r00.900.004	Director Harriet Bourn	Ruled	B-0156	Bourn: the personal, direct relationship with Geneva; protecting the agency, for which the election is pivotal.	Geneva Windrow, The election
 100-P4.2.r00.900.013	Geneva Windrow	Ruled	B-0156	Bourn: the personal, direct relationship with Geneva; protecting the agency, for which the election is pivotal.	Director Harriet Bourn, The election
-710-P7.2.r00.900.001	The election	Ruled	B-0156	Bourn: the personal, direct relationship with Geneva; protecting the agency, for which the election is pivotal.	Director Harriet Bourn, Geneva Windrow
+710-P6.2.r00.900.001	The election	Ruled	B-0156	Bourn: the personal, direct relationship with Geneva; protecting the agency, for which the election is pivotal.	Director Harriet Bourn, Geneva Windrow
 100-55.2.r00.900.005	Director Harriet Bourn	Ruled	B-0157	A Secretary of Defense character, also present in Book 1, needs an interaction with Bourn that makes the threat of the agency being shut down known.	The Secretary of Defense
 100-76.2.r00.900.001	The Secretary of Defense	Ruled	B-0157	A Secretary of Defense character, also present in Book 1, needs an interaction with Bourn that makes the threat of the agency being shut down known.	Director Harriet Bourn
 100-23.2.r00.900.007	Harding Kain	Ruled	B-0158	Kain: on the election campaign, winning only because of Eidolon's influence and other cheating measures.	Eidolon, The election
 195-P1.2.r00.900.005	Eidolon	Ruled	B-0158	Kain: on the election campaign, winning only because of Eidolon's influence and other cheating measures.	Harding Kain, The election
-710-P7.2.r00.900.002	The election	Ruled	B-0158	Kain: on the election campaign, winning only because of Eidolon's influence and other cheating measures.	Harding Kain, Eidolon
+710-P6.2.r00.900.002	The election	Ruled	B-0158	Kain: on the election campaign, winning only because of Eidolon's influence and other cheating measures.	Harding Kain, Eidolon
 100-P4.2.r00.900.014	Geneva Windrow	Ruled	B-0159	Geneva dies, but she is only Bellatrix's human avatar; Bellatrix exists remotely at the same time. This is not made known in Book 2.	Human avatars of the superior beings, Bellatrix
 730-P3.2.r00.900.001	Human avatars of the superior beings	Ruled	B-0159	Geneva dies, but she is only Bellatrix's human avatar; Bellatrix exists remotely at the same time. This is not made known in Book 2.	Geneva Windrow, Bellatrix
 195-8.2.r00.900.003	Bellatrix	Ruled	B-0159	Geneva dies, but she is only Bellatrix's human avatar; Bellatrix exists remotely at the same time. This is not made known in Book 2.	Geneva Windrow, Human avatars of the superior beings
 180-12.2.r00.900.003	Cosmic beings	Ruled	B-0159	Geneva dies, but she is only Bellatrix's human avatar; Bellatrix exists remotely at the same time. This is not made known in Book 2.	Bellatrix
 100-P4.2.r00.900.015	Geneva Windrow	Ruled	B-0160	After her death Geneva is the 'what if' everyone laments; her policies that would have changed the world are mentioned and make her seem a saint. Part of Bellatrix's motivation to create utopias always doomed to fail.	What if, Bellatrix
-810-14.2.r00.900.001	What if	Ruled	B-0160	After her death Geneva is the 'what if' everyone laments; her policies that would have changed the world are mentioned and make her seem a saint. Part of Bellatrix's motivation to create utopias always doomed to fail.	Geneva Windrow, Bellatrix
+810-16.2.r00.900.001	What if	Ruled	B-0160	After her death Geneva is the 'what if' everyone laments; her policies that would have changed the world are mentioned and make her seem a saint. Part of Bellatrix's motivation to create utopias always doomed to fail.	Geneva Windrow, Bellatrix
 195-8.2.r00.900.004	Bellatrix	Ruled	B-0160	After her death Geneva is the 'what if' everyone laments; her policies that would have changed the world are mentioned and make her seem a saint. Part of Bellatrix's motivation to create utopias always doomed to fail.	Geneva Windrow, What if
 180-12.2.r00.900.004	Cosmic beings	Ruled	B-0160	After her death Geneva is the 'what if' everyone laments; her policies that would have changed the world are mentioned and make her seem a saint. Part of Bellatrix's motivation to create utopias always doomed to fail.	Bellatrix
 100-19.2.r00.900.009	Tess Whitford	Ruled	B-0161	At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots.	Chief John Whitford, The Secretary of Defense, The policeman's ball
 100-32.2.r00.900.002	Chief John Whitford	Ruled	B-0161	At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots.	Tess Whitford, The Secretary of Defense, The policeman's ball
 100-76.2.r00.900.002	The Secretary of Defense	Ruled	B-0161	At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots.	Tess Whitford, Chief John Whitford, The policeman's ball
-710-P5.2.r00.900.002	The policeman's ball	Ruled	B-0161	At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots.	Tess Whitford, Chief John Whitford, The Secretary of Defense
+710-P4.2.r00.900.002	The policeman's ball	Ruled	B-0161	At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots.	Tess Whitford, Chief John Whitford, The Secretary of Defense
 180-1.2.r00.900.014	THE POLICE, everything	Ruled	B-0161	At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots.	Chief John Whitford, The policeman's ball
 100-32.2.r00.900.003	Chief John Whitford	Ruled	B-0162	The Secretary of Defense and Chief Whitford being in cahoots is part of the conspiracy the squad's separate investigations coalesce into.	The Go Squad, The Secretary of Defense
 510-1.2.r00.900.024	The Go Squad	Ruled	B-0162	The Secretary of Defense and Chief Whitford being in cahoots is part of the conspiracy the squad's separate investigations coalesce into.	Chief John Whitford, The Secretary of Defense
 100-76.2.r00.900.003	The Secretary of Defense	Ruled	B-0162	The Secretary of Defense and Chief Whitford being in cahoots is part of the conspiracy the squad's separate investigations coalesce into.	Chief John Whitford, The Go Squad
 180-1.2.r00.900.015	THE POLICE, everything	Ruled	B-0162	The Secretary of Defense and Chief Whitford being in cahoots is part of the conspiracy the squad's separate investigations coalesce into.	Chief John Whitford
 510-1.2.r00.900.025	The Go Squad	Ruled	B-0163, changed in part by B-0222	Placeholders: policeman's ball at move 23; the merge of the investigations at moves 27 to 29; moves 13 to 16 are a first, partial coming-together where the squad is confident too early. Supersedes the 13-16 merge placeholder in B-0151.	The policeman's ball
-710-P5.2.r00.900.003	The policeman's ball	Ruled	B-0163, changed in part by B-0222	Placeholders: policeman's ball at move 23; the merge of the investigations at moves 27 to 29; moves 13 to 16 are a first, partial coming-together where the squad is confident too early. Supersedes the 13-16 merge placeholder in B-0151.	The Go Squad
+710-P4.2.r00.900.003	The policeman's ball	Ruled	B-0163, changed in part by B-0222	Placeholders: policeman's ball at move 23; the merge of the investigations at moves 27 to 29; moves 13 to 16 are a first, partial coming-together where the squad is confident too early. Supersedes the 13-16 merge placeholder in B-0151.	The Go Squad
 180-1.2.r00.900.016	THE POLICE, everything	Ruled	B-0163, changed in part by B-0222	Placeholders: policeman's ball at move 23; the merge of the investigations at moves 27 to 29; moves 13 to 16 are a first, partial coming-together where the squad is confident too early. Supersedes the 13-16 merge placeholder in B-0151.	The policeman's ball
 100-P5.2.r00.900.003	Isaiah Bennett	Ruled	B-0164, series	Isaiah (Bennett) is the engineer who designed and built the mini sun technology that is pivotal in future books.	The mini sun
 260-P1.2.r00.900.001	The mini sun	Ruled	B-0164, series	Isaiah (Bennett) is the engineer who designed and built the mini sun technology that is pivotal in future books.	Isaiah Bennett
 100-P6.2.r00.900.003	Officer Webb	Ruled	B-0165	The second march and riot (the day Webb is not indicted, B-0137) goes in the back third of the book.	The second march and riot
-710-P6.2.r00.900.002	The second march and riot	Ruled	B-0165	The second march and riot (the day Webb is not indicted, B-0137) goes in the back third of the book.	Officer Webb
+710-P5.2.r00.900.002	The second march and riot	Ruled	B-0165	The second march and riot (the day Webb is not indicted, B-0137) goes in the back third of the book.	Officer Webb
 180-5.2.r00.900.005	Regular police officers	Ruled	B-0165	The second march and riot (the day Webb is not indicted, B-0137) goes in the back third of the book.	Officer Webb
 180-1.2.r00.900.017	THE POLICE, everything	Ruled	B-0165	The second march and riot (the day Webb is not indicted, B-0137) goes in the back third of the book.	Officer Webb, Regular police officers
 100-19.2.r00.900.010	Tess Whitford	Ruled	B-0166	At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone.	Ben Bukowski, Leah Turner, Isaiah Bennett, The policeman's ball, The mini sun
 100-16.2.r00.900.007	Ben Bukowski	Ruled	B-0166	At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone.	Tess Whitford, Leah Turner, Isaiah Bennett, The policeman's ball, The mini sun
 100-21.2.r00.900.007	Leah Turner	Ruled	B-0166	At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone.	Tess Whitford, Ben Bukowski, Isaiah Bennett, The policeman's ball, The mini sun
 100-P5.2.r00.900.004	Isaiah Bennett	Ruled	B-0166	At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone.	Tess Whitford, Ben Bukowski, Leah Turner, The policeman's ball, The mini sun
-710-P5.2.r00.900.004	The policeman's ball	Ruled	B-0166	At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone.	Tess Whitford, Ben Bukowski, Leah Turner, Isaiah Bennett, The mini sun
+710-P4.2.r00.900.004	The policeman's ball	Ruled	B-0166	At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone.	Tess Whitford, Ben Bukowski, Leah Turner, Isaiah Bennett, The mini sun
 260-P1.2.r00.900.002	The mini sun	Ruled	B-0166	At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone.	Tess Whitford, Ben Bukowski, Leah Turner, Isaiah Bennett, The policeman's ball
 180-1.2.r00.900.018	THE POLICE, everything	Ruled	B-0166	At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone.	The policeman's ball
 100-2.2.r00.900.010	Ruth Carter	Ruled	B-0167	At Ruth's climax she is bailed out by dumb luck or an unforced error by the enemy. The enemy is the people, who by then are known to be under Eidolon's influence.	Eidolon
@@ -591,14 +590,14 @@ code	thing	concept	source	what	with
 100-2.2.r00.900.012	Ruth Carter	Ruled	B-0182	The unforced error at Ruth's climax is made by the hand that controls the crowd: Eidolon, Kain, or both.	Eidolon, Harding Kain
 100-23.2.r00.900.008	Harding Kain	Ruled	B-0182	The unforced error at Ruth's climax is made by the hand that controls the crowd: Eidolon, Kain, or both.	Eidolon, Ruth Carter
 100-23.2.r00.900.009	Harding Kain	Ruled	B-0183	The Kains seen in public are avatar clones. The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain: Kain-prime, the source.	Kain has copies of himself, Ruth Carter
-720-24.2.r00.900.001	Kain has copies of himself	Ruled	B-0183	The Kains seen in public are avatar clones. The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain: Kain-prime, the source.	Harding Kain, Ruth Carter
+720-25.2.r00.900.001	Kain has copies of himself	Ruled	B-0183	The Kains seen in public are avatar clones. The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain: Kain-prime, the source.	Harding Kain, Ruth Carter
 100-2.2.r00.900.013	Ruth Carter	Ruled	B-0183	The Kains seen in public are avatar clones. The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain: Kain-prime, the source.	Harding Kain, Kain has copies of himself
 180-13.2.r00.900.001	Kain's copies	Ruled	B-0183	The Kains seen in public are avatar clones. The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain: Kain-prime, the source.	Kain has copies of himself
 180-4.2.r00.900.001	TRIOMF and what Kain runs through it, everything	Ruled	B-0183	The Kains seen in public are avatar clones. The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain: Kain-prime, the source.	Kain's copies
 100-2.2.r00.900.014	Ruth Carter	Ruled	B-0184	Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon.	Harding Kain, The Go Squad, Kain has copies of himself, Eidolon
 100-23.2.r00.900.010	Harding Kain	Ruled	B-0184	Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon.	Ruth Carter, The Go Squad, Kain has copies of himself, Eidolon
 510-1.2.r00.900.027	The Go Squad	Ruled	B-0184	Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon.	Ruth Carter, Harding Kain, Kain has copies of himself, Eidolon
-720-24.2.r00.900.002	Kain has copies of himself	Ruled	B-0184	Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon.	Ruth Carter, Harding Kain, The Go Squad, Eidolon
+720-25.2.r00.900.002	Kain has copies of himself	Ruled	B-0184	Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon.	Ruth Carter, Harding Kain, The Go Squad, Eidolon
 195-P1.2.r00.900.009	Eidolon	Ruled	B-0184	Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon.	Ruth Carter, Harding Kain, The Go Squad, Kain has copies of himself
 180-13.2.r00.900.002	Kain's copies	Ruled	B-0184	Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon.	Kain has copies of himself
 180-4.2.r00.900.002	TRIOMF and what Kain runs through it, everything	Ruled	B-0184	Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon.	Kain's copies
@@ -627,7 +626,7 @@ code	thing	concept	source	what	with
 810-P1.2.r00.900.002	Fear response: fight, flight or freeze as fuel	Ruled	B-0190	Job: bring up Firas's training organically, with each squad member facing their fears; the flashbacks cannot be obviously about fear management.	Firas Bacchus
 100-1.2.r00.900.004	Firas Bacchus	Ruled	B-0191	Firas's teaching on fear (Joe's wording, 'something like that'): fight, flight or freeze are all three usable as fuel. Planted early where it sounds like fortune-cookie nonsense; pays off when it becomes useful in the moment.	Fear response: fight, flight or freeze as fuel, Firas's line on fear
 810-P1.2.r00.900.003	Fear response: fight, flight or freeze as fuel	Ruled	B-0191	Firas's teaching on fear (Joe's wording, 'something like that'): fight, flight or freeze are all three usable as fuel. Planted early where it sounds like fortune-cookie nonsense; pays off when it becomes useful in the moment.	Firas Bacchus, Firas's line on fear
-710-P4.2.r00.900.001	Firas's line on fear	Ruled	B-0191	Firas's teaching on fear (Joe's wording, 'something like that'): fight, flight or freeze are all three usable as fuel. Planted early where it sounds like fortune-cookie nonsense; pays off when it becomes useful in the moment.	Firas Bacchus, Fear response: fight, flight or freeze as fuel
+710-P7.2.r00.900.001	Firas's line on fear	Ruled	B-0191	Firas's teaching on fear (Joe's wording, 'something like that'): fight, flight or freeze are all three usable as fuel. Planted early where it sounds like fortune-cookie nonsense; pays off when it becomes useful in the moment.	Firas Bacchus, Fear response: fight, flight or freeze as fuel
 510-1.2.r00.900.032	The Go Squad	Ruled	B-0192	Working title for Book 2: Go Squad: Fear Response.	Fear response: fight, flight or freeze as fuel
 810-P1.2.r00.900.004	Fear response: fight, flight or freeze as fuel	Ruled	B-0192	Working title for Book 2: Go Squad: Fear Response.	The Go Squad
 100-12.2.r00.900.024	Ahdia Bacchus	Ruled	B-0193	In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175.	Ruth Carter, The Go Squad, Leah Turner
@@ -636,7 +635,7 @@ code	thing	concept	source	what	with
 100-21.2.r00.900.015	Leah Turner	Ruled	B-0193	In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175.	Ahdia Bacchus, Ruth Carter, The Go Squad
 100-P1.2.r00.900.023	Korede Owolowo	Ruled	B-0194	Korede's last scene in Book 2 comes after he serves as Tess's date to the policeman's ball.	Tess Whitford, The policeman's ball
 100-19.2.r00.900.011	Tess Whitford	Ruled	B-0194	Korede's last scene in Book 2 comes after he serves as Tess's date to the policeman's ball.	Korede Owolowo, The policeman's ball
-710-P5.2.r00.900.005	The policeman's ball	Ruled	B-0194	Korede's last scene in Book 2 comes after he serves as Tess's date to the policeman's ball.	Korede Owolowo, Tess Whitford
+710-P4.2.r00.900.005	The policeman's ball	Ruled	B-0194	Korede's last scene in Book 2 comes after he serves as Tess's date to the policeman's ball.	Korede Owolowo, Tess Whitford
 180-1.2.r00.900.019	THE POLICE, everything	Ruled	B-0194	Korede's last scene in Book 2 comes after he serves as Tess's date to the policeman's ball.	The policeman's ball
 100-55.2.r00.900.006	Director Harriet Bourn	Ruled	B-0195	The squad does not close in on the shooter's identity in Book 2. Bourn probably knew the task was a long shot, given the shooter's clean entry and exit.	The Go Squad
 510-1.2.r00.900.034	The Go Squad	Ruled	B-0195	The squad does not close in on the shooter's identity in Book 2. Bourn probably knew the task was a long shot, given the shooter's clean entry and exit.	Director Harriet Bourn
@@ -655,12 +654,12 @@ code	thing	concept	source	what	with
 520-5.2.r00.900.006	CADENS	Ruled	B-0200	Bourn hired Jericho after the end of Book 1 because he is an expert on the things CADENS deals with: cataclysms.	Dr. Jericho, Director Harriet Bourn
 100-19.2.r00.900.013	Tess Whitford	Ruled	B-0203	Move 19: Chief Whitford misses his daughter; she wants nothing to do with him. He calls or visits to invite her to the policeman's ball and she dismisses or ignores him, thinking that affects him. It doesn't. Refines B-0202.	Chief John Whitford, The policeman's ball
 100-32.2.r00.900.004	Chief John Whitford	Ruled	B-0203	Move 19: Chief Whitford misses his daughter; she wants nothing to do with him. He calls or visits to invite her to the policeman's ball and she dismisses or ignores him, thinking that affects him. It doesn't. Refines B-0202.	Tess Whitford, The policeman's ball
-710-P5.2.r00.900.006	The policeman's ball	Ruled	B-0203	Move 19: Chief Whitford misses his daughter; she wants nothing to do with him. He calls or visits to invite her to the policeman's ball and she dismisses or ignores him, thinking that affects him. It doesn't. Refines B-0202.	Tess Whitford, Chief John Whitford
+710-P4.2.r00.900.006	The policeman's ball	Ruled	B-0203	Move 19: Chief Whitford misses his daughter; she wants nothing to do with him. He calls or visits to invite her to the policeman's ball and she dismisses or ignores him, thinking that affects him. It doesn't. Refines B-0202.	Tess Whitford, Chief John Whitford
 180-1.2.r00.900.020	THE POLICE, everything	Ruled	B-0203	Move 19: Chief Whitford misses his daughter; she wants nothing to do with him. He calls or visits to invite her to the policeman's ball and she dismisses or ignores him, thinking that affects him. It doesn't. Refines B-0202.	Chief John Whitford, The policeman's ball
 100-19.2.r00.900.014	Tess Whitford	Ruled	B-0204	Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious.	Korede Owolowo, Leta Owolowo, The policeman's ball
 100-P1.2.r00.900.024	Korede Owolowo	Ruled	B-0204	Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious.	Tess Whitford, Leta Owolowo, The policeman's ball
 100-P2.2.r00.900.012	Leta Owolowo	Ruled	B-0204	Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious.	Tess Whitford, Korede Owolowo, The policeman's ball
-710-P5.2.r00.900.007	The policeman's ball	Ruled	B-0204	Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious.	Tess Whitford, Korede Owolowo, Leta Owolowo
+710-P4.2.r00.900.007	The policeman's ball	Ruled	B-0204	Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious.	Tess Whitford, Korede Owolowo, Leta Owolowo
 180-1.2.r00.900.021	THE POLICE, everything	Ruled	B-0204	Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious.	The policeman's ball
 100-2.2.r00.900.019	Ruth Carter	Ruled	B-0205	Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover.	The Go Squad, Victor Hernandez, Leah Turner, Leta Owolowo
 510-1.2.r00.900.035	The Go Squad	Ruled	B-0205	Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover.	Ruth Carter, Victor Hernandez, Leah Turner, Leta Owolowo
@@ -672,7 +671,7 @@ code	thing	concept	source	what	with
 100-32.2.r00.900.005	Chief John Whitford	Ruled	B-0206	Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision.	Director Harriet Bourn, Ruth Carter, CADENS, The Secretary of Defense, The policeman's ball
 520-5.2.r00.900.007	CADENS	Ruled	B-0206	Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision.	Director Harriet Bourn, Ruth Carter, Chief John Whitford, The Secretary of Defense, The policeman's ball
 100-76.2.r00.900.004	The Secretary of Defense	Ruled	B-0206	Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision.	Director Harriet Bourn, Ruth Carter, Chief John Whitford, CADENS, The policeman's ball
-710-P5.2.r00.900.008	The policeman's ball	Ruled	B-0206	Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision.	Director Harriet Bourn, Ruth Carter, Chief John Whitford, CADENS, The Secretary of Defense
+710-P4.2.r00.900.008	The policeman's ball	Ruled	B-0206	Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision.	Director Harriet Bourn, Ruth Carter, Chief John Whitford, CADENS, The Secretary of Defense
 180-1.2.r00.900.022	THE POLICE, everything	Ruled	B-0206	Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision.	Chief John Whitford, The policeman's ball
 100-12.2.r00.900.025	Ahdia Bacchus	Ruled	B-0207	Moves 25-26 (Joe's reading): Ahdia looks like she messed up, but her move is a sacrifice play, a hail-Mary diversion from defeat that the enemy can't resist. It gives her return weight after her long absence.	
 100-2.2.r00.900.021	Ruth Carter	Ruled	B-0208	What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good.	Eidolon's fear amplification, The Go Squad, Eidolon, What makes for good leadership
@@ -710,7 +709,7 @@ code	thing	concept	source	what	with
 180-5.2.r00.900.006	Regular police officers	Ruled	B-0216	Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged.	Officer Webb
 100-12.2.r00.900.027	Ahdia Bacchus	Ruled	B-0217	Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating.	Harding Kain, Kain has copies of himself
 100-23.2.r00.900.014	Harding Kain	Ruled	B-0217	Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating.	Ahdia Bacchus, Kain has copies of himself
-720-24.2.r00.900.003	Kain has copies of himself	Ruled	B-0217	Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating.	Ahdia Bacchus, Harding Kain
+720-25.2.r00.900.003	Kain has copies of himself	Ruled	B-0217	Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating.	Ahdia Bacchus, Harding Kain
 180-13.2.r00.900.003	Kain's copies	Ruled	B-0217	Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating.	Kain has copies of himself
 180-4.2.r00.900.003	TRIOMF and what Kain runs through it, everything	Ruled	B-0217	Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating.	Kain's copies
 100-P2.2.r00.900.015	Leta Owolowo	Ruled	B-0218	Leta Owolowo is Black, of Nigerian descent (as is her brother Korede). Relevant to the racist fear Eidolon stokes at the climax: she is a target of it too.	Korede Owolowo, Eidolon
@@ -719,12 +718,12 @@ code	thing	concept	source	what	with
 100-P2.2.r00.900.016	Leta Owolowo	Ruled	B-0219	Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided.	Ruth Carter, Eidolon, The second march and riot
 100-2.2.r00.900.025	Ruth Carter	Ruled	B-0219	Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided.	Leta Owolowo, Eidolon, The second march and riot
 195-P1.2.r00.900.018	Eidolon	Ruled	B-0219	Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided.	Leta Owolowo, Ruth Carter, The second march and riot
-710-P6.2.r00.900.003	The second march and riot	Ruled	B-0219	Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided.	Leta Owolowo, Ruth Carter, Eidolon
+710-P5.2.r00.900.003	The second march and riot	Ruled	B-0219	Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided.	Leta Owolowo, Ruth Carter, Eidolon
 730-P1.2.r00.900.008	Eidolon's fear amplification	Ruled	B-0220	What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening.	Firas Bacchus, Ruth Carter, The Go Squad, Firas's line on fear
 100-1.2.r00.900.009	Firas Bacchus	Ruled	B-0220	What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening.	Eidolon's fear amplification, Ruth Carter, The Go Squad, Firas's line on fear
 100-2.2.r00.900.026	Ruth Carter	Ruled	B-0220	What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening.	Eidolon's fear amplification, Firas Bacchus, The Go Squad, Firas's line on fear
 510-1.2.r00.900.038	The Go Squad	Ruled	B-0220	What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening.	Eidolon's fear amplification, Firas Bacchus, Ruth Carter, Firas's line on fear
-710-P4.2.r00.900.002	Firas's line on fear	Ruled	B-0220	What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening.	Eidolon's fear amplification, Firas Bacchus, Ruth Carter, The Go Squad
+710-P7.2.r00.900.002	Firas's line on fear	Ruled	B-0220	What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening.	Eidolon's fear amplification, Firas Bacchus, Ruth Carter, The Go Squad
 730-P1.2.r00.900.009	Eidolon's fear amplification	Ruled	B-0221	The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes.	Ruth Carter, Harding Kain, Dr. Jericho, Leta Owolowo, Eidolon
 100-2.2.r00.900.027	Ruth Carter	Ruled	B-0221	The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes.	Eidolon's fear amplification, Harding Kain, Dr. Jericho, Leta Owolowo, Eidolon
 100-23.2.r00.900.015	Harding Kain	Ruled	B-0221	The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes.	Eidolon's fear amplification, Ruth Carter, Dr. Jericho, Leta Owolowo, Eidolon
@@ -735,29 +734,29 @@ code	thing	concept	source	what	with
 100-23.2.r00.900.016	Harding Kain	Ruled	B-0222	The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163.	Tess Whitford, Chief John Whitford, The Secretary of Defense, The policeman's ball
 100-32.2.r00.900.008	Chief John Whitford	Ruled	B-0222	The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163.	Tess Whitford, Harding Kain, The Secretary of Defense, The policeman's ball
 100-76.2.r00.900.007	The Secretary of Defense	Ruled	B-0222	The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163.	Tess Whitford, Harding Kain, Chief John Whitford, The policeman's ball
-710-P5.2.r00.900.009	The policeman's ball	Ruled	B-0222	The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163.	Tess Whitford, Harding Kain, Chief John Whitford, The Secretary of Defense
+710-P4.2.r00.900.009	The policeman's ball	Ruled	B-0222	The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163.	Tess Whitford, Harding Kain, Chief John Whitford, The Secretary of Defense
 180-1.2.r00.900.025	THE POLICE, everything	Ruled	B-0222	The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163.	Chief John Whitford, The policeman's ball
 510-1.2.r01.900.039	The Go Squad	Ruled	B-0224	Chapter 1's eleven-shot beat structure is ratified, including the Go Squad talk on Korede's stream and the camera staying on Korede as the crowd thins. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md.	Korede Owolowo, Korede's phone and stream
 100-P1.2.r01.900.026	Korede Owolowo	Ruled	B-0224	Chapter 1's eleven-shot beat structure is ratified, including the Go Squad talk on Korede's stream and the camera staying on Korede as the crowd thins. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md.	The Go Squad, Korede's phone and stream
 330-P1.2.r01.900.002	Korede's phone and stream	Ruled	B-0224	Chapter 1's eleven-shot beat structure is ratified, including the Go Squad talk on Korede's stream and the camera staying on Korede as the crowd thins. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md.	The Go Squad, Korede Owolowo
 510-1.2.r00.900.040	The Go Squad	Ruled	B-0225	By Book 2 the squad has added moves to the powers and triggers established in Book 1 (ch16), because they now collaborate openly with Ahdia. Any Book 2 action beat starts from the Book 1 pages, then extends.	Ahdia caused the squad's "powers", Ahdia Bacchus
-720-7.2.r00.900.001	Ahdia caused the squad's "powers"	Ruled	B-0225	By Book 2 the squad has added moves to the powers and triggers established in Book 1 (ch16), because they now collaborate openly with Ahdia. Any Book 2 action beat starts from the Book 1 pages, then extends.	The Go Squad, Ahdia Bacchus
+720-8.2.r00.900.001	Ahdia caused the squad's "powers"	Ruled	B-0225	By Book 2 the squad has added moves to the powers and triggers established in Book 1 (ch16), because they now collaborate openly with Ahdia. Any Book 2 action beat starts from the Book 1 pages, then extends.	The Go Squad, Ahdia Bacchus
 100-12.2.r00.900.028	Ahdia Bacchus	Ruled	B-0225	By Book 2 the squad has added moves to the powers and triggers established in Book 1 (ch16), because they now collaborate openly with Ahdia. Any Book 2 action beat starts from the Book 1 pages, then extends.	The Go Squad, Ahdia caused the squad's "powers"
 510-1.2.r00.900.041	The Go Squad	Ruled	B-0226	In Book 2 each squad member's battlesuit has a palm button. Pressing it only lights a signal on Ahdia's monitor; she answers by having a FAERIS drone teleport her to that member's location and then back. This replaces the Book 1 gesture triggers as the way a power is called.	Ahdia caused the squad's "powers", Firas's ski mask, Ahdia Bacchus, FAERIS, The battlesuit palm button
-720-7.2.r00.900.002	Ahdia caused the squad's "powers"	Ruled	B-0226	In Book 2 each squad member's battlesuit has a palm button. Pressing it only lights a signal on Ahdia's monitor; she answers by having a FAERIS drone teleport her to that member's location and then back. This replaces the Book 1 gesture triggers as the way a power is called.	The Go Squad, Firas's ski mask, Ahdia Bacchus, FAERIS, The battlesuit palm button
+720-8.2.r00.900.002	Ahdia caused the squad's "powers"	Ruled	B-0226	In Book 2 each squad member's battlesuit has a palm button. Pressing it only lights a signal on Ahdia's monitor; she answers by having a FAERIS drone teleport her to that member's location and then back. This replaces the Book 1 gesture triggers as the way a power is called.	The Go Squad, Firas's ski mask, Ahdia Bacchus, FAERIS, The battlesuit palm button
 340-1.2.r00.900.001	Firas's ski mask	Ruled	B-0226	In Book 2 each squad member's battlesuit has a palm button. Pressing it only lights a signal on Ahdia's monitor; she answers by having a FAERIS drone teleport her to that member's location and then back. This replaces the Book 1 gesture triggers as the way a power is called.	The Go Squad, Ahdia caused the squad's "powers", Ahdia Bacchus, FAERIS, The battlesuit palm button
 100-12.2.r00.900.029	Ahdia Bacchus	Ruled	B-0226	In Book 2 each squad member's battlesuit has a palm button. Pressing it only lights a signal on Ahdia's monitor; she answers by having a FAERIS drone teleport her to that member's location and then back. This replaces the Book 1 gesture triggers as the way a power is called.	The Go Squad, Ahdia caused the squad's "powers", Firas's ski mask, FAERIS, The battlesuit palm button
 210-2.2.r00.900.003	FAERIS	Ruled	B-0226	In Book 2 each squad member's battlesuit has a palm button. Pressing it only lights a signal on Ahdia's monitor; she answers by having a FAERIS drone teleport her to that member's location and then back. This replaces the Book 1 gesture triggers as the way a power is called.	The Go Squad, Ahdia caused the squad's "powers", Firas's ski mask, Ahdia Bacchus, The battlesuit palm button
 220-P1.2.r00.900.001	The battlesuit palm button	Ruled	B-0226	In Book 2 each squad member's battlesuit has a palm button. Pressing it only lights a signal on Ahdia's monitor; she answers by having a FAERIS drone teleport her to that member's location and then back. This replaces the Book 1 gesture triggers as the way a power is called.	The Go Squad, Ahdia caused the squad's "powers", Firas's ski mask, Ahdia Bacchus, FAERIS
 100-12.2.r02.900.030	Ahdia Bacchus	Ruled	B-0227	Korede does not see Ahdia during the squad's fight in chapter 2. Her arrivals and departures are not visible to him; he sees only the squad and what they do.	Ahdia caused the squad's "powers", The Go Squad, Korede Owolowo
-720-7.2.r02.900.003	Ahdia caused the squad's "powers"	Ruled	B-0227	Korede does not see Ahdia during the squad's fight in chapter 2. Her arrivals and departures are not visible to him; he sees only the squad and what they do.	Ahdia Bacchus, The Go Squad, Korede Owolowo
+720-8.2.r02.900.003	Ahdia caused the squad's "powers"	Ruled	B-0227	Korede does not see Ahdia during the squad's fight in chapter 2. Her arrivals and departures are not visible to him; he sees only the squad and what they do.	Ahdia Bacchus, The Go Squad, Korede Owolowo
 510-1.2.r02.900.042	The Go Squad	Ruled	B-0227	Korede does not see Ahdia during the squad's fight in chapter 2. Her arrivals and departures are not visible to him; he sees only the squad and what they do.	Ahdia Bacchus, Ahdia caused the squad's "powers", Korede Owolowo
 100-P1.2.r02.900.027	Korede Owolowo	Ruled	B-0227	Korede does not see Ahdia during the squad's fight in chapter 2. Her arrivals and departures are not visible to him; he sees only the squad and what they do.	Ahdia Bacchus, Ahdia caused the squad's "powers", The Go Squad
 510-1.2.r00.900.043	The Go Squad	Ruled	B-0228	Nobody watching notices the palm button being pressed. From outside, the squad simply look like they have powers. The button is mechanism, not a visible beat.	Ahdia caused the squad's "powers", The battlesuit palm button
-720-7.2.r00.900.004	Ahdia caused the squad's "powers"	Ruled	B-0228	Nobody watching notices the palm button being pressed. From outside, the squad simply look like they have powers. The button is mechanism, not a visible beat.	The Go Squad, The battlesuit palm button
+720-8.2.r00.900.004	Ahdia caused the squad's "powers"	Ruled	B-0228	Nobody watching notices the palm button being pressed. From outside, the squad simply look like they have powers. The button is mechanism, not a visible beat.	The Go Squad, The battlesuit palm button
 220-P1.2.r00.900.002	The battlesuit palm button	Ruled	B-0228	Nobody watching notices the palm button being pressed. From outside, the squad simply look like they have powers. The button is mechanism, not a visible beat.	The Go Squad, Ahdia caused the squad's "powers"
 510-1.2.r00.900.044	The Go Squad	Ruled	B-0229	Super strength is not part of the squad's act in Book 2; in particular, no hand closing on and crushing a gun barrel. Victor's power is shown another way (Book 1 21:179 has him call it momentum based).	Ahdia caused the squad's "powers", Victor Hernandez
-720-7.2.r00.900.005	Ahdia caused the squad's "powers"	Ruled	B-0229	Super strength is not part of the squad's act in Book 2; in particular, no hand closing on and crushing a gun barrel. Victor's power is shown another way (Book 1 21:179 has him call it momentum based).	The Go Squad, Victor Hernandez
+720-8.2.r00.900.005	Ahdia caused the squad's "powers"	Ruled	B-0229	Super strength is not part of the squad's act in Book 2; in particular, no hand closing on and crushing a gun barrel. Victor's power is shown another way (Book 1 21:179 has him call it momentum based).	The Go Squad, Victor Hernandez
 100-20.2.r00.900.017	Victor Hernandez	Ruled	B-0229	Super strength is not part of the squad's act in Book 2; in particular, no hand closing on and crushing a gun barrel. Victor's power is shown another way (Book 1 21:179 has him call it momentum based).	The Go Squad, Ahdia caused the squad's "powers"
 100-P1.2.r02.900.028	Korede Owolowo	Ruled	B-0230	Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103).	The Go Squad, The marchers, Korede's phone and stream, The million views
 510-1.2.r02.900.045	The Go Squad	Ruled	B-0230	Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103).	Korede Owolowo, The marchers, Korede's phone and stream, The million views
@@ -782,7 +781,7 @@ code	thing	concept	source	what	with
 100-19.2.r03.900.017	Tess Whitford	Ruled	B-0235	Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md.	Firas Bacchus, Korede Owolowo, Firas's line on fear
 100-1.2.r03.900.011	Firas Bacchus	Ruled	B-0235	Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md.	Tess Whitford, Korede Owolowo, Firas's line on fear
 100-P1.2.r03.900.030	Korede Owolowo	Ruled	B-0235	Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md.	Tess Whitford, Firas Bacchus, Firas's line on fear
-710-P4.2.r03.900.003	Firas's line on fear	Ruled	B-0235	Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md.	Tess Whitford, Firas Bacchus, Korede Owolowo
+710-P7.2.r03.900.003	Firas's line on fear	Ruled	B-0235	Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md.	Tess Whitford, Firas Bacchus, Korede Owolowo
 100-66.2.r04.900.005	Dr. Ryu Matsuda	Ruled	B-0237	Chapter 4 (move 2) is a scene around Ahdia's CR-7: a treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her.	Ahdia Bacchus, CR-7, Ahdia's penthouse, CADENS
 100-12.2.r04.900.031	Ahdia Bacchus	Ruled	B-0237	Chapter 4 (move 2) is a scene around Ahdia's CR-7: a treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her.	Dr. Ryu Matsuda, CR-7, Ahdia's penthouse, CADENS
 230-4.2.r04.900.002	CR-7	Ruled	B-0237	Chapter 4 (move 2) is a scene around Ahdia's CR-7: a treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her.	Dr. Ryu Matsuda, Ahdia Bacchus, Ahdia's penthouse, CADENS
@@ -813,10 +812,15 @@ code	thing	concept	source	what	with
 100-22.2.r00.900.015	Dr. Jericho	Ruled	B-0266, series	The 2026-12-26 ruling that Jericho is Faraz was a placeholder, never a strong feeling, and no longer stands as fact. At best it could be a red herring. Joe wants to avoid an 'I am your father' moment. Faraz's present-day identity is unset. Rulings about Jericho himself (the shooter, the hidden hand, the schemer) are untouched.	Faraz Bacchus
 100-10.2.r00.900.001	Faraz Bacchus	Ruled	B-0266, series	The 2026-12-26 ruling that Jericho is Faraz was a placeholder, never a strong feeling, and no longer stands as fact. At best it could be a red herring. Joe wants to avoid an 'I am your father' moment. Faraz's present-day identity is unset. Rulings about Jericho himself (the shooter, the hidden hand, the schemer) are untouched.	Dr. Jericho
 320-5.2.r00.900.001	The Hyper Seed	Ruled	B-0271, series	The Hyper Seed was embedded in the Earth when it was just forming as a planet, before any life existed on Earth. Joe cites the universe bible; the repo's artifact file (5_story_bibles/artifacts/Hyper_Seed.md) says 65 million years ago, which this replaces.	
-100-12.2.r00.900.035	Ahdia Bacchus	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	CR-7, Dr. Ryu Matsuda
+100-22.2.r00.900.016	Dr. Jericho	Ruled	B-0272, series	Jericho studies radio waves (or something like them) that contain the clues of ancient histories. Joe recalls it as already written; found in a 2025 planning beat (5_story_bibles/book_4/early_planning_2025/book4_chapter20_beats.md:32: 'the ancient signals I study. Radio waves and light that have traveled for millions of years'). Not on a Book 1 page.	
+320-5.2.r00.900.002	The Hyper Seed	Ruled	B-0273, series	The seven previous Temporalists were all from different worlds. None was on Earth; Ahdia is Earth's first. Joe: cleaner and more expansive. (Detail in 5_story_bibles/artifacts/Hyper_Seed.md is plan, not ruled beyond this.)	Ahdia Bacchus, Time power, The Temporalist lineage
+100-12.2.r00.900.035	Ahdia Bacchus	Ruled	B-0273, series	The seven previous Temporalists were all from different worlds. None was on Earth; Ahdia is Earth's first. Joe: cleaner and more expansive. (Detail in 5_story_bibles/artifacts/Hyper_Seed.md is plan, not ruled beyond this.)	The Hyper Seed, Time power, The Temporalist lineage
+610-1.2.r00.900.002	Time power	Ruled	B-0273, series	The seven previous Temporalists were all from different worlds. None was on Earth; Ahdia is Earth's first. Joe: cleaner and more expansive. (Detail in 5_story_bibles/artifacts/Hyper_Seed.md is plan, not ruled beyond this.)	The Hyper Seed, Ahdia Bacchus, The Temporalist lineage
+730-4.2.r00.900.001	The Temporalist lineage	Ruled	B-0273, series	The seven previous Temporalists were all from different worlds. None was on Earth; Ahdia is Earth's first. Joe: cleaner and more expansive. (Detail in 5_story_bibles/artifacts/Hyper_Seed.md is plan, not ruled beyond this.)	The Hyper Seed, Ahdia Bacchus, Time power
+100-12.2.r00.900.036	Ahdia Bacchus	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	CR-7, Dr. Ryu Matsuda
 230-4.2.r00.900.003	CR-7	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, Dr. Ryu Matsuda
 100-66.2.r00.900.009	Dr. Ryu Matsuda	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, CR-7
-100-12.2.r00.900.036	Ahdia Bacchus	Ruled	AR-0803	Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes.	Ruth Carter, Exile Island
+100-12.2.r00.900.037	Ahdia Bacchus	Ruled	AR-0803	Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes.	Ruth Carter, Exile Island
 100-2.2.r00.900.028	Ruth Carter	Ruled	AR-0803	Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes.	Ahdia Bacchus, Exile Island
 460-P1.2.r00.900.005	Exile Island	Ruled	AR-0803	Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes.	Ahdia Bacchus, Ruth Carter
 195-8.2.r00.900.009	Bellatrix	Ruled	AR-0816, series	Her core across the series: confusion, trauma and loss with no guidance.	
@@ -824,15 +828,15 @@ code	thing	concept	source	what	with
 195-8.2.r00.900.010	Bellatrix	Ruled	AR-0817, series	Returns as Geneva to remake the world for her children, and fails with each utopia.	Geneva Windrow
 100-P4.2.r00.900.021	Geneva Windrow	Ruled	AR-0817, series	Returns as Geneva to remake the world for her children, and fails with each utopia.	Bellatrix
 180-12.2.r00.900.010	Cosmic beings	Ruled	AR-0817, series	Returns as Geneva to remake the world for her children, and fails with each utopia.	Bellatrix
-100-22.2.r00.900.016	Dr. Jericho	Ruled	AR-0818, series	Grand, self-serving ambition: to rule Earth, perhaps to usurp the Conclave.	The Conclave
+100-22.2.r00.900.017	Dr. Jericho	Ruled	AR-0818, series	Grand, self-serving ambition: to rule Earth, perhaps to usurp the Conclave.	The Conclave
 530-P1.2.r00.900.001	The Conclave	Ruled	AR-0818, series	Grand, self-serving ambition: to rule Earth, perhaps to usurp the Conclave.	Dr. Jericho
 100-P1.2.r00.900.031	Korede Owolowo	Ruled	AR-0821	Not on the Go Squad yet; barely present unless the plot turns on him.	The Go Squad
 510-1.2.r00.900.048	The Go Squad	Ruled	AR-0821	Not on the Go Squad yet; barely present unless the plot turns on him.	Korede Owolowo
 100-P4.2.r00.900.022	Geneva Windrow	Ruled	CF-0737, series	A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27	Ahdia Bacchus
-100-12.2.r00.900.037	Ahdia Bacchus	Ruled	CF-0737, series	A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27	Geneva Windrow
-100-22.2.r00.900.017	Dr. Jericho	Ruled	CF-0753, series	The Dr. Doom of this universe: grand ambition, wants to rule Earth, may usurp the Conclave.	The Conclave
+100-12.2.r00.900.038	Ahdia Bacchus	Ruled	CF-0737, series	A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27	Geneva Windrow
+100-22.2.r00.900.018	Dr. Jericho	Ruled	CF-0753, series	The Dr. Doom of this universe: grand ambition, wants to rule Earth, may usurp the Conclave.	The Conclave
 530-P1.2.r00.900.002	The Conclave	Ruled	CF-0753, series	The Dr. Doom of this universe: grand ambition, wants to rule Earth, may usurp the Conclave.	Dr. Jericho
-100-22.2.r00.900.018	Dr. Jericho	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	CADENS, FAERIS, THE POLICE, everything, Geneva Windrow
+100-22.2.r00.900.019	Dr. Jericho	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	CADENS, FAERIS, THE POLICE, everything, Geneva Windrow
 520-5.2.r00.900.010	CADENS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow
 210-2.2.r00.900.004	FAERIS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow
 180-1.2.r00.900.028	THE POLICE, everything	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, FAERIS, Geneva Windrow
@@ -845,7 +849,7 @@ code	thing	concept	source	what	with
 530-P1.2.r00.900.004	The Conclave	Ruled	CF-0756, series	A superior being sent to Earth by the Conclave as an infiltrator in a human avatar.	Faraz Bacchus
 100-11.2.r00.900.002	Naima Bacchus	Ruled	CF-0757, series	Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children.	Firas Bacchus, Ahdia Bacchus, Bellatrix
 100-1.2.r00.900.012	Firas Bacchus	Ruled	CF-0757, series	Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children.	Naima Bacchus, Ahdia Bacchus, Bellatrix
-100-12.2.r00.900.038	Ahdia Bacchus	Ruled	CF-0757, series	Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children.	Naima Bacchus, Firas Bacchus, Bellatrix
+100-12.2.r00.900.039	Ahdia Bacchus	Ruled	CF-0757, series	Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children.	Naima Bacchus, Firas Bacchus, Bellatrix
 195-8.2.r00.900.012	Bellatrix	Ruled	CF-0757, series	Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children.	Naima Bacchus, Firas Bacchus, Ahdia Bacchus
 180-12.2.r00.900.012	Cosmic beings	Ruled	CF-0757, series	Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children.	Bellatrix
 195-8.2.r00.900.013	Bellatrix	Ruled	CF-0758, series	Bellatrix was Naima. Diana does not know.	Naima Bacchus, Diana (Ahdia Prime)
@@ -864,20 +868,20 @@ code	thing	concept	source	what	with
 195-8.2.r00.900.017	Bellatrix	Ruled	CF-0762, series	Deeply confused; making sense of trauma and loss with no guidance in human emotion.	
 180-12.2.r00.900.017	Cosmic beings	Ruled	CF-0762, series	Deeply confused; making sense of trauma and loss with no guidance in human emotion.	Bellatrix
 100-P7.2.r00.900.002	Diana (Ahdia Prime)	Ruled	CF-0763, series	The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder.	Ahdia Bacchus, Geneva Windrow
-100-12.2.r00.900.039	Ahdia Bacchus	Ruled	CF-0763, series	The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder.	Diana (Ahdia Prime), Geneva Windrow
+100-12.2.r00.900.040	Ahdia Bacchus	Ruled	CF-0763, series	The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder.	Diana (Ahdia Prime), Geneva Windrow
 100-P4.2.r00.900.025	Geneva Windrow	Ruled	CF-0763, series	The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder.	Diana (Ahdia Prime), Ahdia Bacchus
 100-P7.2.r00.900.003	Diana (Ahdia Prime)	Ruled	CF-0764, series	Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad.	The Go Squad
 510-1.2.r00.900.049	The Go Squad	Ruled	CF-0764, series	Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad.	Diana (Ahdia Prime)
-100-12.2.r00.900.040	Ahdia Bacchus	Ruled	CF-0765, series	Extra-human by birth (daughter of two avatars); exists in one timeline only.	
+100-12.2.r00.900.041	Ahdia Bacchus	Ruled	CF-0765, series	Extra-human by birth (daughter of two avatars); exists in one timeline only.	
 195-P2.2.r00.900.001	The Helminth	Ruled	CF-0766, series	A giant tardigrade. One creature, not a thing that sends tardigrade agents.	
 195-P2.2.r00.900.002	The Helminth	Ruled	CF-0767, series	Massive, impossible to relate to, driven by instinct and natural purpose; devouring worlds is astrophysics at a scale humans can't grasp.	
 210-5.2.r00.900.001	AR-Ryu	Ruled	CF-0768, series	AR-Ryu and the real Ryu never meet.	Dr. Ryu Matsuda
 100-66.2.r00.900.010	Dr. Ryu Matsuda	Ruled	CF-0768, series	AR-Ryu and the real Ryu never meet.	AR-Ryu
 210-5.2.r00.900.002	AR-Ryu	Ruled	CF-0769, series	His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies.	Ahdia Bacchus, Dr. Ryu Matsuda
-100-12.2.r00.900.041	Ahdia Bacchus	Ruled	CF-0769, series	His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies.	AR-Ryu, Dr. Ryu Matsuda
+100-12.2.r00.900.042	Ahdia Bacchus	Ruled	CF-0769, series	His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies.	AR-Ryu, Dr. Ryu Matsuda
 100-66.2.r00.900.011	Dr. Ryu Matsuda	Ruled	CF-0769, series	His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies.	AR-Ryu, Ahdia Bacchus
 100-P1.2.r00.900.032	Korede Owolowo	Ruled	CF-0770, series	Trains parkour with Ahdia at the opening of the later book, as peers.	Ahdia Bacchus, Parkour and freerunning
-100-12.2.r00.900.042	Ahdia Bacchus	Ruled	CF-0770, series	Trains parkour with Ahdia at the opening of the later book, as peers.	Korede Owolowo, Parkour and freerunning
+100-12.2.r00.900.043	Ahdia Bacchus	Ruled	CF-0770, series	Trains parkour with Ahdia at the opening of the later book, as peers.	Korede Owolowo, Parkour and freerunning
 620-1.2.r00.900.002	Parkour and freerunning	Ruled	CF-0770, series	Trains parkour with Ahdia at the opening of the later book, as peers.	Korede Owolowo, Ahdia Bacchus
 100-10.2.r00.900.003	Faraz Bacchus	Ruled	CF-0771, series	Objected to Naima's return to Earth.	Naima Bacchus
 100-11.2.r00.900.004	Naima Bacchus	Ruled	CF-0771, series	Objected to Naima's return to Earth.	Faraz Bacchus
@@ -888,14 +892,14 @@ code	thing	concept	source	what	with
 180-12.2.r00.900.018	Cosmic beings	Ruled	CF-0773, series	Parenthood marked him too, differently from Bellatrix.	Bellatrix
 100-10.2.r00.900.006	Faraz Bacchus	Ruled	CF-0774, series	Sees Earth as a carrot to dangle in front of a horse to control it, never giving it the carrot.	
 610-5.2.r00.900.002	Translocation (FAERIS)	Ruled	MC-0001, series	Translocation is FAERIS tech, never Ahdia's power. It costs no baseline.	Ahdia Bacchus, FAERIS
-100-12.2.r00.900.043	Ahdia Bacchus	Ruled	MC-0001, series	Translocation is FAERIS tech, never Ahdia's power. It costs no baseline.	Translocation (FAERIS), FAERIS
+100-12.2.r00.900.044	Ahdia Bacchus	Ruled	MC-0001, series	Translocation is FAERIS tech, never Ahdia's power. It costs no baseline.	Translocation (FAERIS), FAERIS
 210-2.2.r00.900.005	FAERIS	Ruled	MC-0001, series	Translocation is FAERIS tech, never Ahdia's power. It costs no baseline.	Translocation (FAERIS), Ahdia Bacchus
 610-5.2.r00.900.003	Translocation (FAERIS)	Ruled	MC-0002, series	In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power.	Ahdia Bacchus, FAERIS, The MCC
-100-12.2.r00.900.044	Ahdia Bacchus	Ruled	MC-0002, series	In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power.	Translocation (FAERIS), FAERIS, The MCC
+100-12.2.r00.900.045	Ahdia Bacchus	Ruled	MC-0002, series	In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power.	Translocation (FAERIS), FAERIS, The MCC
 210-2.2.r00.900.006	FAERIS	Ruled	MC-0002, series	In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power.	Translocation (FAERIS), Ahdia Bacchus, The MCC
 440-P1.2.r00.900.003	The MCC	Ruled	MC-0002, series	In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power.	Translocation (FAERIS), Ahdia Bacchus, FAERIS
 610-5.2.r00.900.004	Translocation (FAERIS)	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Dr. Jericho, CADENS, FAERIS, THE POLICE, everything, Geneva Windrow
-100-22.2.r00.900.019	Dr. Jericho	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), CADENS, FAERIS, THE POLICE, everything, Geneva Windrow
+100-22.2.r00.900.020	Dr. Jericho	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), CADENS, FAERIS, THE POLICE, everything, Geneva Windrow
 520-5.2.r00.900.011	CADENS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow
 210-2.2.r00.900.007	FAERIS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow
 180-1.2.r00.900.029	THE POLICE, everything	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow
@@ -904,58 +908,58 @@ code	thing	concept	source	what	with
 520-5.2.r00.900.012	CADENS	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda
 210-2.2.r00.900.008	FAERIS	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), CADENS, Dr. Ryu Matsuda
 100-66.2.r00.900.012	Dr. Ryu Matsuda	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), CADENS, FAERIS
-320-5.2.r00.900.002	The Hyper Seed	Ruled	MC-0005, series	The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader.	CADENS
+320-5.2.r00.900.003	The Hyper Seed	Ruled	MC-0005, series	The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader.	CADENS
 520-5.2.r00.900.013	CADENS	Ruled	MC-0005, series	The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader.	The Hyper Seed
-320-5.2.r00.900.003	The Hyper Seed	Ruled	MC-0007, series	Direction: a time crystal, more than a space magic rock.	
-320-5.2.r00.900.004	The Hyper Seed	Ruled	MC-0008, series	A time crystal plus a property the Conclave adds. Which property is open.	The Conclave
+320-5.2.r00.900.004	The Hyper Seed	Ruled	MC-0007, series	Direction: a time crystal, more than a space magic rock.	
+320-5.2.r00.900.005	The Hyper Seed	Ruled	MC-0008, series	A time crystal plus a property the Conclave adds. Which property is open.	The Conclave
 530-P1.2.r00.900.005	The Conclave	Ruled	MC-0008, series	A time crystal plus a property the Conclave adds. Which property is open.	The Hyper Seed
-320-5.2.r00.900.005	The Hyper Seed	Ruled	MC-0009, series	There are several Hyper Seeds.	
+320-5.2.r00.900.006	The Hyper Seed	Ruled	MC-0009, series	There are several Hyper Seeds.	
 730-P4.2.r00.900.001	The Helminth and the Seeds as chum	Ruled	MC-0010, series	Joe's latest idea, logged, not ruled: Seeds are chum; Earth is one in a long line; surveyors tend each Seed until the Helminth arrives, then extract it and move it on.	The Hyper Seed, The Helminth
-320-5.2.r00.900.006	The Hyper Seed	Ruled	MC-0010, series	Joe's latest idea, logged, not ruled: Seeds are chum; Earth is one in a long line; surveyors tend each Seed until the Helminth arrives, then extract it and move it on.	The Helminth and the Seeds as chum, The Helminth
+320-5.2.r00.900.007	The Hyper Seed	Ruled	MC-0010, series	Joe's latest idea, logged, not ruled: Seeds are chum; Earth is one in a long line; surveyors tend each Seed until the Helminth arrives, then extract it and move it on.	The Helminth and the Seeds as chum, The Helminth
 195-P2.2.r00.900.003	The Helminth	Ruled	MC-0010, series	Joe's latest idea, logged, not ruled: Seeds are chum; Earth is one in a long line; surveyors tend each Seed until the Helminth arrives, then extract it and move it on.	The Helminth and the Seeds as chum, The Hyper Seed
-320-5.2.r00.900.007	The Hyper Seed	Ruled	MC-0011, series	Soft yes, set aside: each Seed carries its own power (Ahdia's is time; the Tamois Heart may be one).	Ahdia Bacchus, The Heart of Tamois
-100-12.2.r00.900.045	Ahdia Bacchus	Ruled	MC-0011, series	Soft yes, set aside: each Seed carries its own power (Ahdia's is time; the Tamois Heart may be one).	The Hyper Seed, The Heart of Tamois
+320-5.2.r00.900.008	The Hyper Seed	Ruled	MC-0011, series	Soft yes, set aside: each Seed carries its own power (Ahdia's is time; the Tamois Heart may be one).	Ahdia Bacchus, The Heart of Tamois
+100-12.2.r00.900.046	Ahdia Bacchus	Ruled	MC-0011, series	Soft yes, set aside: each Seed carries its own power (Ahdia's is time; the Tamois Heart may be one).	The Hyper Seed, The Heart of Tamois
 320-7.2.r00.900.001	The Heart of Tamois	Ruled	MC-0011, series	Soft yes, set aside: each Seed carries its own power (Ahdia's is time; the Tamois Heart may be one).	The Hyper Seed, Ahdia Bacchus
 730-P5.2.r00.900.001	Seed bonding	Ruled	MC-0012, series	Ahdia getting the Seed is a constant in every timeline.	Ahdia Bacchus, The Hyper Seed
-100-12.2.r00.900.046	Ahdia Bacchus	Ruled	MC-0012, series	Ahdia getting the Seed is a constant in every timeline.	Seed bonding, The Hyper Seed
-320-5.2.r00.900.008	The Hyper Seed	Ruled	MC-0012, series	Ahdia getting the Seed is a constant in every timeline.	Seed bonding, Ahdia Bacchus
+100-12.2.r00.900.047	Ahdia Bacchus	Ruled	MC-0012, series	Ahdia getting the Seed is a constant in every timeline.	Seed bonding, The Hyper Seed
+320-5.2.r00.900.009	The Hyper Seed	Ruled	MC-0012, series	Ahdia getting the Seed is a constant in every timeline.	Seed bonding, Ahdia Bacchus
 730-P6.2.r00.900.001	Constants across timelines	Ruled	MC-0013, series	Ahdia's bonding is a constant. The word for it is constant.	Ahdia Bacchus
-100-12.2.r00.900.047	Ahdia Bacchus	Ruled	MC-0013, series	Ahdia's bonding is a constant. The word for it is constant.	Constants across timelines
+100-12.2.r00.900.048	Ahdia Bacchus	Ruled	MC-0013, series	Ahdia's bonding is a constant. The word for it is constant.	Constants across timelines
 730-P6.2.r00.900.002	Constants across timelines	Ruled	MC-0014, series	Geneva's shooting is not a given. It recurs because Faraz makes it happen each time.	Faraz Bacchus, Geneva Windrow
 100-10.2.r00.900.007	Faraz Bacchus	Ruled	MC-0014, series	Geneva's shooting is not a given. It recurs because Faraz makes it happen each time.	Constants across timelines, Geneva Windrow
 100-P4.2.r00.900.027	Geneva Windrow	Ruled	MC-0014, series	Geneva's shooting is not a given. It recurs because Faraz makes it happen each time.	Constants across timelines, Faraz Bacchus
 730-P6.2.r00.900.003	Constants across timelines	Ruled	MC-0015, series	Everything after the recall can differ between timelines.	
 730-P7.2.r00.900.001	Time travel and timeline erasure	Ruled	MC-0016, series	Each timeline Ahdia jumps from is erased; she exists in one timeline only, so there is no multiverse of her.	Ahdia Bacchus
-100-12.2.r00.900.048	Ahdia Bacchus	Ruled	MC-0016, series	Each timeline Ahdia jumps from is erased; she exists in one timeline only, so there is no multiverse of her.	Time travel and timeline erasure
+100-12.2.r00.900.049	Ahdia Bacchus	Ruled	MC-0016, series	Each timeline Ahdia jumps from is erased; she exists in one timeline only, so there is no multiverse of her.	Time travel and timeline erasure
 730-P7.2.r00.900.002	Time travel and timeline erasure	Ruled	MC-0017, series	Bellatrix will not go back earlier than the recall, or the children would not be hers.	Bellatrix
 195-8.2.r00.900.019	Bellatrix	Ruled	MC-0017, series	Bellatrix will not go back earlier than the recall, or the children would not be hers.	Time travel and timeline erasure
 180-12.2.r00.900.019	Cosmic beings	Ruled	MC-0017, series	Bellatrix will not go back earlier than the recall, or the children would not be hers.	Bellatrix
 730-P7.2.r00.900.003	Time travel and timeline erasure	Ruled	MC-0018, series	The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.	Ahdia Bacchus
-100-12.2.r00.900.049	Ahdia Bacchus	Ruled	MC-0018, series	The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.	Time travel and timeline erasure
+100-12.2.r00.900.050	Ahdia Bacchus	Ruled	MC-0018, series	The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.	Time travel and timeline erasure
 730-P7.2.r00.900.004	Time travel and timeline erasure	Ruled	MC-0019, series	How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.	Ahdia Bacchus
-100-12.2.r00.900.050	Ahdia Bacchus	Ruled	MC-0019, series	How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.	Time travel and timeline erasure
+100-12.2.r00.900.051	Ahdia Bacchus	Ruled	MC-0019, series	How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.	Time travel and timeline erasure
 730-P3.2.r00.900.002	Human avatars of the superior beings	Ruled	MC-0020, series	Superior beings live extradimensionally and take human avatars to be on Earth.	
 730-P3.2.r00.900.003	Human avatars of the superior beings	Ruled	MC-0021, series	Why she can't return in the Naima avatar is not decided.	Naima Bacchus
 100-11.2.r00.900.006	Naima Bacchus	Ruled	MC-0021, series	Why she can't return in the Naima avatar is not decided.	Human avatars of the superior beings
 730-P3.2.r00.900.004	Human avatars of the superior beings	Ruled	MC-0022, series	Out of their avatars they lack the substrate to feel as humans do.	
-720-24.2.r00.900.004	Kain has copies of himself	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Harding Kain, Exile Island
+720-25.2.r00.900.004	Kain has copies of himself	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Harding Kain, Exile Island
 100-23.2.r00.900.021	Harding Kain	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Kain has copies of himself, Exile Island
 460-P1.2.r00.900.006	Exile Island	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Kain has copies of himself, Harding Kain
 180-13.2.r00.900.004	Kain's copies	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Kain has copies of himself
 180-4.2.r00.900.004	TRIOMF and what Kain runs through it, everything	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Kain's copies
-720-24.2.r00.900.005	Kain has copies of himself	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Harding Kain, Bellatrix
+720-25.2.r00.900.005	Kain has copies of himself	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Harding Kain, Bellatrix
 100-23.2.r00.900.022	Harding Kain	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Kain has copies of himself, Bellatrix
 195-8.2.r00.900.020	Bellatrix	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Kain has copies of himself, Harding Kain
 180-13.2.r00.900.005	Kain's copies	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Kain has copies of himself
 180-12.2.r00.900.020	Cosmic beings	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Bellatrix
 180-4.2.r00.900.005	TRIOMF and what Kain runs through it, everything	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Kain's copies
-720-24.2.r00.900.006	Kain has copies of himself	Ruled	MC-0025, series	Sept 2026: the team learns Kain can't be killed; the public never does.	Harding Kain
+720-25.2.r00.900.006	Kain has copies of himself	Ruled	MC-0025, series	Sept 2026: the team learns Kain can't be killed; the public never does.	Harding Kain
 100-23.2.r00.900.023	Harding Kain	Ruled	MC-0025, series	Sept 2026: the team learns Kain can't be killed; the public never does.	Kain has copies of himself
 180-13.2.r00.900.006	Kain's copies	Ruled	MC-0025, series	Sept 2026: the team learns Kain can't be killed; the public never does.	Kain has copies of himself
 180-4.2.r00.900.006	TRIOMF and what Kain runs through it, everything	Ruled	MC-0025, series	Sept 2026: the team learns Kain can't be killed; the public never does.	Kain's copies
 730-P8.2.r00.900.001	Cellular baseline and its decay	Ruled	MC-0026, series	Each use converts a fraction of what remains, for good. Treatment adds back a fixed amount per dose.	
 230-4.2.r00.900.004	CR-7	Ruled	MC-0030, series	In Book 2 Ahdia gets CR-7 and intel by extorting Ryu.	Ahdia Bacchus, Dr. Ryu Matsuda
-100-12.2.r00.900.051	Ahdia Bacchus	Ruled	MC-0030, series	In Book 2 Ahdia gets CR-7 and intel by extorting Ryu.	CR-7, Dr. Ryu Matsuda
+100-12.2.r00.900.052	Ahdia Bacchus	Ruled	MC-0030, series	In Book 2 Ahdia gets CR-7 and intel by extorting Ryu.	CR-7, Dr. Ryu Matsuda
 100-66.2.r00.900.013	Dr. Ryu Matsuda	Ruled	MC-0030, series	In Book 2 Ahdia gets CR-7 and intel by extorting Ryu.	CR-7, Ahdia Bacchus
 460-P1.2.r00.900.007	Exile Island	Ruled	MC-0031, series	The island is filmed by FAERIS drones.	FAERIS
 210-2.2.r00.900.009	FAERIS	Ruled	MC-0031, series	The island is filmed by FAERIS drones.	Exile Island
@@ -967,7 +971,7 @@ code	thing	concept	source	what	with
 730-P4.2.r00.900.002	The Helminth and the Seeds as chum	Ruled	MC-0036, series	The Helminth devours worlds by instinct; it is nature at a scale too large to grasp.	The Helminth
 195-P2.2.r00.900.004	The Helminth	Ruled	MC-0036, series	The Helminth devours worlds by instinct; it is nature at a scale too large to grasp.	The Helminth and the Seeds as chum
 470-P1.2.r00.900.001	The Between	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	Ahdia Bacchus, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun
-100-12.2.r00.900.052	Ahdia Bacchus	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	The Between, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun
+100-12.2.r00.900.053	Ahdia Bacchus	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	The Between, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun
 530-2.2.r00.900.001	TRIOMF	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	The Between, Ahdia Bacchus, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun
 195-8.2.r00.900.021	Bellatrix	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	The Between, Ahdia Bacchus, TRIOMF, TRIOMF and what Kain runs through it, everything, The mini sun
 180-4.2.r00.900.007	TRIOMF and what Kain runs through it, everything	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	The Between, Ahdia Bacchus, TRIOMF, Bellatrix, The mini sun
@@ -983,31 +987,31 @@ code	thing	concept	source	what	with
 530-P1.2.r00.900.008	The Conclave	Ruled	OG-0013, series	Naima's return is against its wishes and puts its findings at risk.	Naima Bacchus
 100-11.2.r00.900.008	Naima Bacchus	Ruled	OG-0013, series	Naima's return is against its wishes and puts its findings at risk.	The Conclave
 530-P1.2.r00.900.009	The Conclave	Ruled	OG-0014, series	Jericho may aim to usurp it.	Dr. Jericho
-100-22.2.r00.900.020	Dr. Jericho	Ruled	OG-0014, series	Jericho may aim to usurp it.	The Conclave
+100-22.2.r00.900.021	Dr. Jericho	Ruled	OG-0014, series	Jericho may aim to usurp it.	The Conclave
 530-P1.2.r00.900.010	The Conclave	Ruled	OG-0015, series	Bellatrix wants the conditions for a Conclave to emerge on Earth.	Bellatrix
 195-8.2.r00.900.022	Bellatrix	Ruled	OG-0015, series	Bellatrix wants the conditions for a Conclave to emerge on Earth.	The Conclave
 180-12.2.r00.900.022	Cosmic beings	Ruled	OG-0015, series	Bellatrix wants the conditions for a Conclave to emerge on Earth.	Bellatrix
 520-5.2.r00.900.014	CADENS	Ruled	OG-0016, series	Jericho becomes chief science officer.	Dr. Jericho, THE POLICE, everything
-100-22.2.r00.900.021	Dr. Jericho	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, THE POLICE, everything
+100-22.2.r00.900.022	Dr. Jericho	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, THE POLICE, everything
 180-1.2.r00.900.030	THE POLICE, everything	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, Dr. Jericho
 520-5.2.r00.900.015	CADENS	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	The Hyper Seed
-320-5.2.r00.900.009	The Hyper Seed	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	CADENS
+320-5.2.r00.900.010	The Hyper Seed	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	CADENS
 510-1.2.r00.900.050	The Go Squad	Ruled	OG-0018, series	Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware.	Ahdia Bacchus, The MCC
-100-12.2.r00.900.053	Ahdia Bacchus	Ruled	OG-0018, series	Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware.	The Go Squad, The MCC
+100-12.2.r00.900.054	Ahdia Bacchus	Ruled	OG-0018, series	Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware.	The Go Squad, The MCC
 440-P1.2.r00.900.004	The MCC	Ruled	OG-0018, series	Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware.	The Go Squad, Ahdia Bacchus
 510-1.2.r00.900.051	The Go Squad	Ruled	OG-0019, series	Book 3: Ruth tells the team Ahdia's secret.	Ruth Carter, Ahdia Bacchus
 100-2.2.r00.900.029	Ruth Carter	Ruled	OG-0019, series	Book 3: Ruth tells the team Ahdia's secret.	The Go Squad, Ahdia Bacchus
-100-12.2.r00.900.054	Ahdia Bacchus	Ruled	OG-0019, series	Book 3: Ruth tells the team Ahdia's secret.	The Go Squad, Ruth Carter
+100-12.2.r00.900.055	Ahdia Bacchus	Ruled	OG-0019, series	Book 3: Ruth tells the team Ahdia's secret.	The Go Squad, Ruth Carter
 440-P1.2.r00.900.005	The MCC	Ruled	LC-0012, series	Book 2: Ahdia works from here and teleports to the team.	Ahdia Bacchus
-100-12.2.r00.900.055	Ahdia Bacchus	Ruled	LC-0012, series	Book 2: Ahdia works from here and teleports to the team.	The MCC
+100-12.2.r00.900.056	Ahdia Bacchus	Ruled	LC-0012, series	Book 2: Ahdia works from here and teleports to the team.	The MCC
 460-2.2.r00.900.001	Glacier National Park, Montana	Ruled	LC-0013, series	The children were at the campsite while the confrontation and explosion happened elsewhere.	
 460-P1.2.r00.900.011	Exile Island	Ruled	LC-0015, series	A tropical island; the despots live there on camera.	The disappearing dictators
 730-P2.2.r00.900.005	The disappearing dictators	Ruled	LC-0015, series	A tropical island; the despots live there on camera.	Exile Island
 420-2.2.r00.900.005	Ahdia's penthouse	Ruled	LC-0016, series	End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on.	Ruth Carter, Ahdia Bacchus
 100-2.2.r00.900.030	Ruth Carter	Ruled	LC-0016, series	End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on.	Ahdia's penthouse, Ahdia Bacchus
-100-12.2.r00.900.056	Ahdia Bacchus	Ruled	LC-0016, series	End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on.	Ahdia's penthouse, Ruth Carter
+100-12.2.r00.900.057	Ahdia Bacchus	Ruled	LC-0016, series	End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on.	Ahdia's penthouse, Ruth Carter
 470-P1.2.r00.900.002	The Between	Ruled	LC-0017, series	Ahdia is stranded here by the end of Book 4 (Joe, as a question).	Ahdia Bacchus
-100-12.2.r00.900.057	Ahdia Bacchus	Ruled	LC-0017, series	Ahdia is stranded here by the end of Book 4 (Joe, as a question).	The Between
+100-12.2.r00.900.058	Ahdia Bacchus	Ruled	LC-0017, series	Ahdia is stranded here by the end of Book 4 (Joe, as a question).	The Between
 260-P1.2.r00.900.005	The mini sun	Ruled	LC-0018, series	The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun.	TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything
 530-2.2.r00.900.003	TRIOMF	Ruled	LC-0018, series	The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun.	The mini sun, Bellatrix, TRIOMF and what Kain runs through it, everything
 195-8.2.r00.900.023	Bellatrix	Ruled	LC-0018, series	The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun.	The mini sun, TRIOMF, TRIOMF and what Kain runs through it, everything
@@ -1016,23 +1020,23 @@ code	thing	concept	source	what	with
 420-2.2.r00.900.006	Ahdia's penthouse	Ruled	LC-0079, series	The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such.	The Go Squad
 510-1.2.r00.900.052	The Go Squad	Ruled	LC-0079, series	The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such.	Ahdia's penthouse
 420-2.2.r00.900.007	Ahdia's penthouse	Ruled	LC-0080	In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there.	Ahdia Bacchus, The MCC
-100-12.2.r00.900.058	Ahdia Bacchus	Ruled	LC-0080	In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there.	Ahdia's penthouse, The MCC
+100-12.2.r00.900.059	Ahdia Bacchus	Ruled	LC-0080	In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there.	Ahdia's penthouse, The MCC
 440-P1.2.r00.900.006	The MCC	Ruled	LC-0080	In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there.	Ahdia's penthouse, Ahdia Bacchus
 410-1.2.r00.900.004	Caledonia	Ruled	LC-0081	Caledonia is described with Detroit as the stand-in: its worst-developed parts beside its gentrified parts.	
-100-12.2.r00.900.059	Ahdia Bacchus	Ruled	PW-0001, series	She does not teleport herself. FAERIS moves her.	Translocation (FAERIS), FAERIS
+100-12.2.r00.900.060	Ahdia Bacchus	Ruled	PW-0001, series	She does not teleport herself. FAERIS moves her.	Translocation (FAERIS), FAERIS
 610-5.2.r00.900.006	Translocation (FAERIS)	Ruled	PW-0001, series	She does not teleport herself. FAERIS moves her.	Ahdia Bacchus, FAERIS
 210-2.2.r00.900.010	FAERIS	Ruled	PW-0001, series	She does not teleport herself. FAERIS moves her.	Ahdia Bacchus, Translocation (FAERIS)
-100-12.2.r00.900.060	Ahdia Bacchus	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Time power, CADENS
-610-1.2.r00.900.002	Time power	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Ahdia Bacchus, CADENS
+100-12.2.r00.900.061	Ahdia Bacchus	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Time power, CADENS
+610-1.2.r00.900.003	Time power	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Ahdia Bacchus, CADENS
 520-5.2.r00.900.016	CADENS	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Ahdia Bacchus, Time power
-100-12.2.r00.900.061	Ahdia Bacchus	Ruled	PW-0003, series	In Book 2 she keeps using it and hides it better.	Time power
-610-1.2.r00.900.003	Time power	Ruled	PW-0003, series	In Book 2 she keeps using it and hides it better.	Ahdia Bacchus
+100-12.2.r00.900.062	Ahdia Bacchus	Ruled	PW-0003, series	In Book 2 she keeps using it and hides it better.	Time power
+610-1.2.r00.900.004	Time power	Ruled	PW-0003, series	In Book 2 she keeps using it and hides it better.	Ahdia Bacchus
 100-P7.2.r00.900.004	Diana (Ahdia Prime)	Ruled	PW-0004, series	Far better control of the same powers than Ahdia-5.	Time power, Ahdia Bacchus
-610-1.2.r00.900.004	Time power	Ruled	PW-0004, series	Far better control of the same powers than Ahdia-5.	Diana (Ahdia Prime), Ahdia Bacchus
-100-12.2.r00.900.062	Ahdia Bacchus	Ruled	PW-0004, series	Far better control of the same powers than Ahdia-5.	Diana (Ahdia Prime), Time power
+610-1.2.r00.900.005	Time power	Ruled	PW-0004, series	Far better control of the same powers than Ahdia-5.	Diana (Ahdia Prime), Ahdia Bacchus
+100-12.2.r00.900.063	Ahdia Bacchus	Ruled	PW-0004, series	Far better control of the same powers than Ahdia-5.	Diana (Ahdia Prime), Time power
 100-P7.2.r00.900.005	Diana (Ahdia Prime)	Ruled	PW-0005, series	Can travel back in time; has done it four times.	Time travel and timeline erasure
 730-P7.2.r00.900.005	Time travel and timeline erasure	Ruled	PW-0005, series	Can travel back in time; has done it four times.	Diana (Ahdia Prime)
-100-12.2.r00.900.063	Ahdia Bacchus	Ruled	PW-0006, series	Ahdia-5 is stopped from going back by Diana.	Time travel and timeline erasure, Diana (Ahdia Prime)
+100-12.2.r00.900.064	Ahdia Bacchus	Ruled	PW-0006, series	Ahdia-5 is stopped from going back by Diana.	Time travel and timeline erasure, Diana (Ahdia Prime)
 730-P7.2.r00.900.006	Time travel and timeline erasure	Ruled	PW-0006, series	Ahdia-5 is stopped from going back by Diana.	Ahdia Bacchus, Diana (Ahdia Prime)
 100-P7.2.r00.900.006	Diana (Ahdia Prime)	Ruled	PW-0006, series	Ahdia-5 is stopped from going back by Diana.	Ahdia Bacchus, Time travel and timeline erasure
 195-8.2.r00.900.024	Bellatrix	Ruled	PW-0007, series	Will not go back earlier than the recall.	Time travel and timeline erasure
@@ -1043,16 +1047,16 @@ code	thing	concept	source	what	with
 100-P4.2.r00.900.028	Geneva Windrow	Ruled	PW-0008, series	Can take a new human avatar (Geneva).	Bellatrix, Human avatars of the superior beings
 180-12.2.r00.900.025	Cosmic beings	Ruled	PW-0008, series	Can take a new human avatar (Geneva).	Bellatrix
 100-23.2.r00.900.024	Harding Kain	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain has copies of himself
-720-24.2.r00.900.007	Kain has copies of himself	Ruled	PW-0009, series	Countless clone decoys of himself.	Harding Kain
+720-25.2.r00.900.007	Kain has copies of himself	Ruled	PW-0009, series	Countless clone decoys of himself.	Harding Kain
 180-13.2.r00.900.007	Kain's copies	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain has copies of himself
 180-4.2.r00.900.010	TRIOMF and what Kain runs through it, everything	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain's copies
 100-19.2.r00.900.018	Tess Whitford	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Translocation (FAERIS), FAERIS
 610-5.2.r00.900.007	Translocation (FAERIS)	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, FAERIS
 210-2.2.r00.900.011	FAERIS	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, Translocation (FAERIS)
 100-20.2.r00.900.018	Victor Hernandez	Ruled	PW-0040, series	Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him.	Ahdia caused the squad's "powers", Crimson Sable's rebar staff
-720-7.2.r00.900.006	Ahdia caused the squad's "powers"	Ruled	PW-0040, series	Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him.	Victor Hernandez, Crimson Sable's rebar staff
+720-8.2.r00.900.006	Ahdia caused the squad's "powers"	Ruled	PW-0040, series	Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him.	Victor Hernandez, Crimson Sable's rebar staff
 313-7.2.r00.900.001	Crimson Sable's rebar staff	Ruled	PW-0040, series	Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him.	Victor Hernandez, Ahdia caused the squad's "powers"
-100-12.2.r00.900.064	Ahdia Bacchus	Ruled	RL-0198	She extorts him for treatments and intel.	Dr. Ryu Matsuda, CR-7
+100-12.2.r00.900.065	Ahdia Bacchus	Ruled	RL-0198	She extorts him for treatments and intel.	Dr. Ryu Matsuda, CR-7
 100-66.2.r00.900.014	Dr. Ryu Matsuda	Ruled	RL-0198	She extorts him for treatments and intel.	Ahdia Bacchus, CR-7
 230-4.2.r00.900.005	CR-7	Ruled	RL-0198	She extorts him for treatments and intel.	Ahdia Bacchus, Dr. Ryu Matsuda
 100-10.2.r00.900.009	Faraz Bacchus	Ruled	RL-0200, series	Fell in love in their human avatars and had a family.	Naima Bacchus
@@ -1065,24 +1069,24 @@ code	thing	concept	source	what	with
 100-P7.2.r00.900.007	Diana (Ahdia Prime)	Ruled	RL-0203, series	Her mother, which Diana does not know.	Bellatrix
 180-12.2.r00.900.026	Cosmic beings	Ruled	RL-0203, series	Her mother, which Diana does not know.	Bellatrix
 100-10.2.r00.900.012	Faraz Bacchus	Ruled	RL-0205, series	Marked by being her parent, in a different way than Bellatrix is.	Ahdia Bacchus, Bellatrix
-100-12.2.r00.900.065	Ahdia Bacchus	Ruled	RL-0205, series	Marked by being her parent, in a different way than Bellatrix is.	Faraz Bacchus, Bellatrix
+100-12.2.r00.900.066	Ahdia Bacchus	Ruled	RL-0205, series	Marked by being her parent, in a different way than Bellatrix is.	Faraz Bacchus, Bellatrix
 195-8.2.r00.900.027	Bellatrix	Ruled	RL-0205, series	Marked by being her parent, in a different way than Bellatrix is.	Faraz Bacchus, Ahdia Bacchus
 180-12.2.r00.900.027	Cosmic beings	Ruled	RL-0205, series	Marked by being her parent, in a different way than Bellatrix is.	Bellatrix
-100-12.2.r00.900.066	Ahdia Bacchus	Ruled	HL-0001	End of Book 2: exhausted from overwork, not in medical peril. She does not collapse.	
-100-12.2.r00.900.067	Ahdia Bacchus	Ruled	HL-0002	End of Book 2: Ruth finds her exhausted on her bed.	Ruth Carter
+100-12.2.r00.900.067	Ahdia Bacchus	Ruled	HL-0001	End of Book 2: exhausted from overwork, not in medical peril. She does not collapse.	
+100-12.2.r00.900.068	Ahdia Bacchus	Ruled	HL-0002	End of Book 2: Ruth finds her exhausted on her bed.	Ruth Carter
 100-2.2.r00.900.031	Ruth Carter	Ruled	HL-0002	End of Book 2: Ruth finds her exhausted on her bed.	Ahdia Bacchus
-100-12.2.r00.900.068	Ahdia Bacchus	Ruled	HL-0005, series	Her number falls by a fraction of what remains with each use; only treatment raises it.	
-100-12.2.r00.900.069	Ahdia Bacchus	Ruled	HL-0006	Book 2: CR-7 through Ryu.	CR-7, Dr. Ryu Matsuda
+100-12.2.r00.900.069	Ahdia Bacchus	Ruled	HL-0005, series	Her number falls by a fraction of what remains with each use; only treatment raises it.	
+100-12.2.r00.900.070	Ahdia Bacchus	Ruled	HL-0006	Book 2: CR-7 through Ryu.	CR-7, Dr. Ryu Matsuda
 230-4.2.r00.900.006	CR-7	Ruled	HL-0006	Book 2: CR-7 through Ryu.	Ahdia Bacchus, Dr. Ryu Matsuda
 100-66.2.r00.900.015	Dr. Ryu Matsuda	Ruled	HL-0006	Book 2: CR-7 through Ryu.	Ahdia Bacchus, CR-7
-100-12.2.r00.900.070	Ahdia Bacchus	Ruled	HL-0007	Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island.	Firas Bacchus, Grief and how to carry it, Exile Island
+100-12.2.r00.900.071	Ahdia Bacchus	Ruled	HL-0007	Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island.	Firas Bacchus, Grief and how to carry it, Exile Island
 100-1.2.r00.900.013	Firas Bacchus	Ruled	HL-0007	Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island.	Ahdia Bacchus, Grief and how to carry it, Exile Island
-810-10.2.r00.900.003	Grief and how to carry it	Ruled	HL-0007	Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island.	Ahdia Bacchus, Firas Bacchus, Exile Island
+810-11.2.r00.900.003	Grief and how to carry it	Ruled	HL-0007	Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island.	Ahdia Bacchus, Firas Bacchus, Exile Island
 460-P1.2.r00.900.012	Exile Island	Ruled	HL-0007	Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island.	Ahdia Bacchus, Firas Bacchus, Grief and how to carry it
-100-12.2.r00.900.071	Ahdia Bacchus	Ruled	HL-0008	Book 2: looks down and out after Geneva's assassination. It is a cover.	Geneva Windrow
+100-12.2.r00.900.072	Ahdia Bacchus	Ruled	HL-0008	Book 2: looks down and out after Geneva's assassination. It is a cover.	Geneva Windrow
 100-P4.2.r00.900.029	Geneva Windrow	Ruled	HL-0008	Book 2: looks down and out after Geneva's assassination. It is a cover.	Ahdia Bacchus
 100-P4.2.r00.900.030	Geneva Windrow	Ruled	HL-0010	Shot early in Book 2 and killed.	
-100-12.2.r00.900.072	Ahdia Bacchus	Ruled	TM-0001, series	The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel.	Geneva Windrow
+100-12.2.r00.900.073	Ahdia Bacchus	Ruled	TM-0001, series	The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel.	Geneva Windrow
 100-P4.2.r00.900.031	Geneva Windrow	Ruled	TM-0001, series	The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel.	Ahdia Bacchus
 195-8.2.r00.900.028	Bellatrix	Ruled	TM-0003, series	Geneva's assassination was not Bellatrix's plan.	Geneva Windrow
 100-P4.2.r00.900.032	Geneva Windrow	Ruled	TM-0003, series	Geneva's assassination was not Bellatrix's plan.	Bellatrix
@@ -1092,35 +1096,35 @@ code	thing	concept	source	what	with
 530-P1.2.r00.900.011	The Conclave	Ruled	TM-0004, series	Bellatrix first returns as Geneva here, against the Conclave's wishes.	Bellatrix, Geneva Windrow
 180-12.2.r00.900.029	Cosmic beings	Ruled	TM-0004, series	Bellatrix first returns as Geneva here, against the Conclave's wishes.	Bellatrix
 100-P7.2.r00.900.008	Diana (Ahdia Prime)	Ruled	TM-0005, series	Prime prevents the murder. The first utopia rises and fails.	
-100-12.2.r00.900.073	Ahdia Bacchus	Ruled	TM-0006, series	Prime, older and wiser, prevents the murder again and advises Ahdia-3. The second utopia rises and falls.	Diana (Ahdia Prime)
+100-12.2.r00.900.074	Ahdia Bacchus	Ruled	TM-0006, series	Prime, older and wiser, prevents the murder again and advises Ahdia-3. The second utopia rises and falls.	Diana (Ahdia Prime)
 100-P7.2.r00.900.009	Diana (Ahdia Prime)	Ruled	TM-0006, series	Prime, older and wiser, prevents the murder again and advises Ahdia-3. The second utopia rises and falls.	Ahdia Bacchus
 195-8.2.r00.900.030	Bellatrix	Ruled	TM-0008, series	In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix.	Geneva Windrow, Diana (Ahdia Prime)
 100-P4.2.r00.900.034	Geneva Windrow	Ruled	TM-0008, series	In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix.	Bellatrix, Diana (Ahdia Prime)
 100-P7.2.r00.900.010	Diana (Ahdia Prime)	Ruled	TM-0008, series	In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix.	Bellatrix, Geneva Windrow
 180-12.2.r00.900.030	Cosmic beings	Ruled	TM-0008, series	In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix.	Bellatrix
-100-12.2.r00.900.074	Ahdia Bacchus	Ruled	TM-0009, series	Ours. Diana lets Geneva die and stops Ahdia-5 from going back.	Geneva Windrow, Diana (Ahdia Prime)
+100-12.2.r00.900.075	Ahdia Bacchus	Ruled	TM-0009, series	Ours. Diana lets Geneva die and stops Ahdia-5 from going back.	Geneva Windrow, Diana (Ahdia Prime)
 100-P4.2.r00.900.035	Geneva Windrow	Ruled	TM-0009, series	Ours. Diana lets Geneva die and stops Ahdia-5 from going back.	Ahdia Bacchus, Diana (Ahdia Prime)
 100-P7.2.r00.900.011	Diana (Ahdia Prime)	Ruled	TM-0009, series	Ours. Diana lets Geneva die and stops Ahdia-5 from going back.	Ahdia Bacchus, Geneva Windrow
-100-12.2.r00.900.075	Ahdia Bacchus	Ruled	TM-0011, series	A timeline is erased the moment Ahdia jumps from it.	
+100-12.2.r00.900.076	Ahdia Bacchus	Ruled	TM-0011, series	A timeline is erased the moment Ahdia jumps from it.	
 100-10.2.r00.900.013	Faraz Bacchus	Ruled	TM-0012, series	In every timeline it is Faraz, as Jericho, who has Geneva shot.	Dr. Jericho, Geneva Windrow
-100-22.2.r00.900.022	Dr. Jericho	Ruled	TM-0012, series	In every timeline it is Faraz, as Jericho, who has Geneva shot.	Faraz Bacchus, Geneva Windrow
+100-22.2.r00.900.023	Dr. Jericho	Ruled	TM-0012, series	In every timeline it is Faraz, as Jericho, who has Geneva shot.	Faraz Bacchus, Geneva Windrow
 100-P4.2.r00.900.036	Geneva Windrow	Ruled	TM-0012, series	In every timeline it is Faraz, as Jericho, who has Geneva shot.	Faraz Bacchus, Dr. Jericho
-100-12.2.r00.900.076	Ahdia Bacchus	Ruled	TM-0013, series	Ahdia bonds with the Seed in every timeline.	The Hyper Seed
-320-5.2.r00.900.010	The Hyper Seed	Ruled	TM-0013, series	Ahdia bonds with the Seed in every timeline.	Ahdia Bacchus
+100-12.2.r00.900.077	Ahdia Bacchus	Ruled	TM-0013, series	Ahdia bonds with the Seed in every timeline.	The Hyper Seed
+320-5.2.r00.900.011	The Hyper Seed	Ruled	TM-0013, series	Ahdia bonds with the Seed in every timeline.	Ahdia Bacchus
 100-23.2.r00.900.025	Harding Kain	Ruled	TM-0014, series	Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition.	
 195-8.2.r00.900.031	Bellatrix	Ruled	TM-0015, series	Bellatrix's aim in each: reshape the world into one her children could enjoy. It fails each time.	
 180-12.2.r00.900.031	Cosmic beings	Ruled	TM-0015, series	Bellatrix's aim in each: reshape the world into one her children could enjoy. It fails each time.	Bellatrix
 440-P1.2.r00.900.007	The MCC	Ruled	I-0320	Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse.	Ahdia's penthouse
 420-2.2.r00.900.008	Ahdia's penthouse	Ruled	I-0320	Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse.	The MCC
-320-5.2.r00.900.011	The Hyper Seed	Ruled	I-0321, series	Direction: the Seed is a time crystal plus a property the Conclave adds. The added property is OPEN. Joe asked to move it past 'space magic rock'.	The Conclave
+320-5.2.r00.900.012	The Hyper Seed	Ruled	I-0321, series	Direction: the Seed is a time crystal plus a property the Conclave adds. The added property is OPEN. Joe asked to move it past 'space magic rock'.	The Conclave
 530-P1.2.r00.900.012	The Conclave	Ruled	I-0321, series	Direction: the Seed is a time crystal plus a property the Conclave adds. The added property is OPEN. Joe asked to move it past 'space magic rock'.	The Hyper Seed
-320-5.2.r00.900.012	The Hyper Seed	Ruled	I-0322, series	Answering 'one Seed moving planet to planet, or several, each with its own crew?' There are several Seeds. Matches the page's plural (ch30:431 'the Seeds', ch30:281 'Seed-bearers').	
+320-5.2.r00.900.013	The Hyper Seed	Ruled	I-0322, series	Answering 'one Seed moving planet to planet, or several, each with its own crew?' There are several Seeds. Matches the page's plural (ch30:431 'the Seeds', ch30:281 'Seed-bearers').	
 313-7.2.r00.900.002	Crimson Sable's rebar staff	Ruled	I-0368	Rebar was what he used in Book 1. It is not his signature and later books need not give it to him.	
 340-1.2.r00.900.002	Firas's ski mask	Ruled	I-0369	The squad doesn't use guns. Ben has no scope.	The Go Squad, Ben Bukowski
 510-1.2.r00.900.053	The Go Squad	Ruled	I-0369	The squad doesn't use guns. Ben has no scope.	Firas's ski mask, Ben Bukowski
 100-16.2.r00.900.010	Ben Bukowski	Ruled	I-0369	The squad doesn't use guns. Ben has no scope.	Firas's ski mask, The Go Squad
 340-1.2.r00.900.003	Firas's ski mask	Ruled	I-0371	Binoculars, or a scope with no gun, are allowed; nothing else in the field.	
-100-12.2.r00.900.077	Ahdia Bacchus	Ruled	K-0488	CHR-AHDIA: knows. It is hers.	Ahdia secret campaign
+100-12.2.r00.900.078	Ahdia Bacchus	Ruled	K-0488	CHR-AHDIA: knows. It is hers.	Ahdia secret campaign
 720-P1.2.r00.900.001	Ahdia secret campaign	Ruled	K-0488	CHR-AHDIA: knows. It is hers.	Ahdia Bacchus
 100-66.2.r00.900.016	Dr. Ryu Matsuda	Ruled	K-0489	CHR-RYU: knows. He is helping her, under pressure.	Ahdia secret campaign
 720-P1.2.r00.900.002	Ahdia secret campaign	Ruled	K-0489	CHR-RYU: knows. He is helping her, under pressure.	Dr. Ryu Matsuda
@@ -1132,25 +1136,25 @@ code	thing	concept	source	what	with
 100-2.2.r00.900.033	Ruth Carter	Ruled	K-0493	READER: learns. At the end of Book 2, with Ruth.	Ahdia secret campaign
 720-P2.2.r00.900.001	Ahdia power is live	Ruled	K-0494	TEAM: knows. The team knows her power is live. Punch #12.	
 720-P2.2.r00.900.002	Ahdia power is live	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	The Hyper Seed, CADENS
-320-5.2.r00.900.013	The Hyper Seed	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	Ahdia power is live, CADENS
+320-5.2.r00.900.014	The Hyper Seed	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	Ahdia power is live, CADENS
 520-5.2.r00.900.017	CADENS	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	Ahdia power is live, The Hyper Seed
-720-24.2.r00.900.008	Kain has copies of himself	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.	
+720-25.2.r00.900.008	Kain has copies of himself	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.	
 180-13.2.r00.900.008	Kain's copies	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.	Kain has copies of himself
 180-4.2.r00.900.011	TRIOMF and what Kain runs through it, everything	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.	Kain's copies
-720-24.2.r00.900.009	Kain has copies of himself	Ruled	K-0497	PUBLIC: does-not-know. Punch #15.	
+720-25.2.r00.900.009	Kain has copies of himself	Ruled	K-0497	PUBLIC: does-not-know. Punch #15.	
 180-13.2.r00.900.009	Kain's copies	Ruled	K-0497	PUBLIC: does-not-know. Punch #15.	Kain has copies of himself
 180-4.2.r00.900.012	TRIOMF and what Kain runs through it, everything	Ruled	K-0497	PUBLIC: does-not-know. Punch #15.	Kain's copies
-720-16.2.r00.900.001	The caller works with Kain	Ruled	K-0498	TEAM: does-not-know. The team never sees her in Book 2. Punch #17.	
+720-21.2.r00.900.001	The caller works with Kain	Ruled	K-0498	TEAM: does-not-know. The team never sees her in Book 2. Punch #17.	
 720-P3.2.r00.900.001	Ahdia teleports in from the MCC	Ruled	K-0499	TEAM: knows. The team knows and relies on it.	
 720-P3.2.r00.900.002	Ahdia teleports in from the MCC	Ruled	K-0500	READER: learns. Revealed in the assassination scene.	
 720-P4.2.r00.900.001	Earlier ahdias prevented Geneva’s death	Ruled	K-0501	READER: does-not-know. Not known when it happens; the reader finds out later.	
 720-P5.2.r00.900.001	What Ahdia is	Ruled	K-0502	READER: does-not-know. Clues only at this point.	
 720-P6.2.r00.900.001	Geneva is Bellatrix	Ruled	K-0507	READER: does-not-know. True in Book 2 but not revealed to the reader there. Joe flags it as the plot point that may need the most workshopping.	
-100-12.2.r00.900.078	Ahdia Bacchus	Ruled	K-0509	CHR-AHDIA: does-not-know. Prime is acting on our Ahdia's timeline without her knowing	Ahdia prime exists, Diana (Ahdia Prime)
+100-12.2.r00.900.079	Ahdia Bacchus	Ruled	K-0509	CHR-AHDIA: does-not-know. Prime is acting on our Ahdia's timeline without her knowing	Ahdia prime exists, Diana (Ahdia Prime)
 720-P7.2.r00.900.001	Ahdia prime exists	Ruled	K-0509	CHR-AHDIA: does-not-know. Prime is acting on our Ahdia's timeline without her knowing	Ahdia Bacchus, Diana (Ahdia Prime)
 100-P7.2.r00.900.012	Diana (Ahdia Prime)	Ruled	K-0509	CHR-AHDIA: does-not-know. Prime is acting on our Ahdia's timeline without her knowing	Ahdia Bacchus, Ahdia prime exists
 720-P6.2.r00.900.002	Geneva is Bellatrix	Ruled	K-0510, series	READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled.	Ahdia Bacchus, Bellatrix, Diana (Ahdia Prime)
-100-12.2.r00.900.079	Ahdia Bacchus	Ruled	K-0510, series	READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled.	Geneva is Bellatrix, Bellatrix, Diana (Ahdia Prime)
+100-12.2.r00.900.080	Ahdia Bacchus	Ruled	K-0510, series	READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled.	Geneva is Bellatrix, Bellatrix, Diana (Ahdia Prime)
 195-8.2.r00.900.032	Bellatrix	Ruled	K-0510, series	READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled.	Geneva is Bellatrix, Ahdia Bacchus, Diana (Ahdia Prime)
 100-P7.2.r00.900.013	Diana (Ahdia Prime)	Ruled	K-0510, series	READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled.	Geneva is Bellatrix, Ahdia Bacchus, Bellatrix
 180-12.2.r00.900.032	Cosmic beings	Ruled	K-0510, series	READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled.	Bellatrix
@@ -1166,7 +1170,7 @@ code	thing	concept	source	what	with
 100-23.2.r00.900.026	Harding Kain	Ruled	K-0598	CHR-KAIN: does-not-know. He goes after them as ordinary people.	The Go Squad's identities are secret
 720-1.2.r00.900.002	The Go Squad's identities are secret	Ruled	K-0598	CHR-KAIN: does-not-know. He goes after them as ordinary people.	Harding Kain
 710-P8.2.r00.900.001	Ahdia secret campaign	Ruled	T-0589	Ahdia keeps using her power and acting through Book 2, hidden.	Ahdia Bacchus
-100-12.2.r00.900.080	Ahdia Bacchus	Ruled	T-0589	Ahdia keeps using her power and acting through Book 2, hidden.	Ahdia secret campaign
+100-12.2.r00.900.081	Ahdia Bacchus	Ruled	T-0589	Ahdia keeps using her power and acting through Book 2, hidden.	Ahdia secret campaign
 710-P8.2.r00.900.002	Ahdia secret campaign	Ruled	T-0590	Ryu supplies treatments and intel under pressure.	CR-7, Dr. Ryu Matsuda
 230-4.2.r00.900.007	CR-7	Ruled	T-0590	Ryu supplies treatments and intel under pressure.	Ahdia secret campaign, Dr. Ryu Matsuda
 100-66.2.r00.900.017	Dr. Ryu Matsuda	Ruled	T-0590	Ryu supplies treatments and intel under pressure.	Ahdia secret campaign, CR-7
@@ -1174,20 +1178,20 @@ code	thing	concept	source	what	with
 710-P8.2.r00.900.004	Ahdia secret campaign	Ruled	T-0592	Why she is off the page.	
 710-P8.2.r00.900.005	Ahdia secret campaign	Ruled	T-0593	The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13.	Firas Bacchus, Grief and how to carry it
 100-1.2.r00.900.014	Firas Bacchus	Ruled	T-0593	The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13.	Ahdia secret campaign, Grief and how to carry it
-810-10.2.r00.900.004	Grief and how to carry it	Ruled	T-0593	The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13.	Ahdia secret campaign, Firas Bacchus
+810-11.2.r00.900.004	Grief and how to carry it	Ruled	T-0593	The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13.	Ahdia secret campaign, Firas Bacchus
 710-P8.2.r00.900.006	Ahdia secret campaign	Ruled	T-0594	Ruth's unplanned visit is the discovery.	Ruth Carter
 100-2.2.r00.900.034	Ruth Carter	Ruled	T-0594	Ruth's unplanned visit is the discovery.	Ahdia secret campaign
 710-P8.2.r00.900.007	Ahdia secret campaign	Ruled	T-0595	What Ruth recognizes on the TV.	Ruth Carter
 100-2.2.r00.900.035	Ruth Carter	Ruled	T-0595	What Ruth recognizes on the TV.	Ahdia secret campaign
 710-P8.2.r00.900.008	Ahdia secret campaign	Ruled	T-0596	Where Book 2 stops.	
 710-P8.2.r00.900.009	Ahdia secret campaign	Ruled	T-0597	Hidden all book, revealed at the end.	
-710-28.2.r00.900.001	Eighteen months to live	Ruled	T-0598	Her state at the end of Book 2.	
+710-46.2.r00.900.001	Eighteen months to live	Ruled	T-0598	Her state at the end of Book 2.	
 710-P9.2.r00.900.001	World news seeds	Ruled	T-0599	Replaces dictators vanishing early in Book 2.	The disappearing dictators
 730-P2.2.r00.900.006	The disappearing dictators	Ruled	T-0599	Replaces dictators vanishing early in Book 2.	World news seeds
-710-59.2.r00.900.001	The Seed has gone dormant	Ruled	T-0600	Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12.	Director Harriet Bourn
+710-72.2.r00.900.001	The Seed has gone dormant	Ruled	T-0600	Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12.	Director Harriet Bourn
 100-55.2.r00.900.011	Director Harriet Bourn	Ruled	T-0600	Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12.	The Seed has gone dormant
-710-59.2.r00.900.002	The Seed has gone dormant	Ruled	T-0601	How the reader should meet her power in Book 2. Punch #12.	
-710-31.2.r00.900.001	Kain collects artifacts	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Harding Kain, CADENS
+710-72.2.r00.900.002	The Seed has gone dormant	Ruled	T-0601	How the reader should meet her power in Book 2. Punch #12.	
+710-13.2.r00.900.001	Kain collects artifacts	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Harding Kain, CADENS
 100-23.2.r00.900.027	Harding Kain	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Kain collects artifacts, CADENS
 520-5.2.r00.900.018	CADENS	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Kain collects artifacts, Harding Kain
 710-P10.2.r00.900.001	Kain handler	Ruled	T-0603	Two or three scenes; the team never sees her; her identity is not ruled. Punch #17.	
@@ -1198,14 +1202,14 @@ code	thing	concept	source	what	with
 100-19.2.r00.900.019	Tess Whitford	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS
 210-2.2.r00.900.013	FAERIS	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Tess Whitford
 710-P11.2.r00.900.003	Ahdia runs support from the MCC	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia Bacchus
-100-12.2.r00.900.081	Ahdia Bacchus	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC
-710-35.2.r00.900.001	Tess can't repeat the teleport	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess Whitford, FAERIS
+100-12.2.r00.900.082	Ahdia Bacchus	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC
+710-30.2.r00.900.001	Tess can't repeat the teleport	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess Whitford, FAERIS
 100-19.2.r00.900.020	Tess Whitford	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, FAERIS
 210-2.2.r00.900.014	FAERIS	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, Tess Whitford
 710-P12.2.r00.900.001	Geneva assassination	Ruled	T-0608	Fixed: it happens, early in Book 2.	
 710-P12.2.r00.900.002	Geneva assassination	Ruled	T-0609	Earlier Ahdias stopped it and got utopias that failed. In this timeline it is not stopped. Where the reader learns this is not ruled.	
 710-P13.2.r00.900.001	Ahdia iterations	Ruled	T-0610	Series-wide. Everyone else has infinite parallel selves; Ahdia has only one per attempt to change the past. This Ahdia is the fifth.	Ahdia Bacchus
-100-12.2.r00.900.082	Ahdia Bacchus	Ruled	T-0610	Series-wide. Everyone else has infinite parallel selves; Ahdia has only one per attempt to change the past. This Ahdia is the fifth.	Ahdia iterations
+100-12.2.r00.900.083	Ahdia Bacchus	Ruled	T-0610	Series-wide. Everyone else has infinite parallel selves; Ahdia has only one per attempt to change the past. This Ahdia is the fifth.	Ahdia iterations
 710-P13.2.r00.900.002	Ahdia iterations	Ruled	T-0611	Her having so few versions is a clue to what she is.	
 710-P14.2.r00.900.001	What Ahdia is	Ruled	T-0612	Series-wide. Her parents were human avatars of extradimensional beings who fell in love, which the human body made possible.	
 710-4.2.r00.900.001	The parents' disappearance in Montana	Ruled	T-0639, series	Faraz and Naima are two superior beings sent to Earth by the conclave in human avatars. Naima is Bellatrix.	Faraz Bacchus, Naima Bacchus, Bellatrix, The Conclave
@@ -1223,7 +1227,7 @@ code	thing	concept	source	what	with
 530-P1.2.r00.900.015	The Conclave	Ruled	T-0643, series	Answering Claude's question 'Which of the two is the reason, or is it both?' The two, from the files: (1) survival, Earth is fed to the Helminth to keep it from the Conclave; (2) love, which exists only on mortal worlds. Joe ratified both as the reason. Details of each remain plan-level (7_characters/profiles/The_Conclave.md:42-80, Bellatrix_Naima.md:22-40).	Conclave interest in Earth, The Helminth
 710-4.2.r00.900.004	The parents' disappearance in Montana	Ruled	T-0644, series	Faraz's present-day identity is withheld. 'Dr. Jericho could be a returning Faraz' is a maybe, NOT ratified ('That could be a reveal, I don't know').	Faraz Bacchus, Dr. Jericho
 100-10.2.r00.900.015	Faraz Bacchus	Ruled	T-0644, series	Faraz's present-day identity is withheld. 'Dr. Jericho could be a returning Faraz' is a maybe, NOT ratified ('That could be a reveal, I don't know').	The parents' disappearance in Montana, Dr. Jericho
-100-22.2.r00.900.023	Dr. Jericho	Ruled	T-0644, series	Faraz's present-day identity is withheld. 'Dr. Jericho could be a returning Faraz' is a maybe, NOT ratified ('That could be a reveal, I don't know').	The parents' disappearance in Montana, Faraz Bacchus
+100-22.2.r00.900.024	Dr. Jericho	Ruled	T-0644, series	Faraz's present-day identity is withheld. 'Dr. Jericho could be a returning Faraz' is a maybe, NOT ratified ('That could be a reveal, I don't know').	The parents' disappearance in Montana, Faraz Bacchus
 710-P16.2.r00.900.001	Bellatrix returns as Geneva	Ruled	T-0645, series	Her motive. Ties to THR-UTOPIA-ITERATIONS and SEC-GENEVA-IS-BELLATRIX.	
 710-P16.2.r00.900.002	Bellatrix returns as Geneva	Ruled	T-0646, series	Her limit: nothing earlier than the recall, or the children stop being hers.	
 710-P17.2.r00.900.001	Utopia iterations	Ruled	T-0647, series	The utopias are Bellatrix's attempts, as Geneva, at a world for her children.	Bellatrix, Geneva Windrow
@@ -1231,23 +1235,23 @@ code	thing	concept	source	what	with
 100-P4.2.r00.900.038	Geneva Windrow	Ruled	T-0647, series	The utopias are Bellatrix's attempts, as Geneva, at a world for her children.	Utopia iterations, Bellatrix
 180-12.2.r00.900.035	Cosmic beings	Ruled	T-0647, series	The utopias are Bellatrix's attempts, as Geneva, at a world for her children.	Bellatrix
 710-P13.2.r00.900.003	Ahdia iterations	Ruled	T-0648, series	Prime = the first Ahdia; nobody stopped her. Diana = Ahdia Prime.	Ahdia Bacchus, Diana (Ahdia Prime)
-100-12.2.r00.900.083	Ahdia Bacchus	Ruled	T-0648, series	Prime = the first Ahdia; nobody stopped her. Diana = Ahdia Prime.	Ahdia iterations, Diana (Ahdia Prime)
+100-12.2.r00.900.084	Ahdia Bacchus	Ruled	T-0648, series	Prime = the first Ahdia; nobody stopped her. Diana = Ahdia Prime.	Ahdia iterations, Diana (Ahdia Prime)
 100-P7.2.r00.900.015	Diana (Ahdia Prime)	Ruled	T-0648, series	Prime = the first Ahdia; nobody stopped her. Diana = Ahdia Prime.	Ahdia iterations, Ahdia Bacchus
 710-P13.2.r00.900.004	Ahdia iterations	Ruled	T-0649, series	Ahdia-2 timeline: first utopia.	Ahdia Bacchus
-100-12.2.r00.900.084	Ahdia Bacchus	Ruled	T-0649, series	Ahdia-2 timeline: first utopia.	Ahdia iterations
+100-12.2.r00.900.085	Ahdia Bacchus	Ruled	T-0649, series	Ahdia-2 timeline: first utopia.	Ahdia iterations
 710-P13.2.r00.900.005	Ahdia iterations	Ruled	T-0650, series	Ahdia-3 timeline: second utopia. Prime advises the younger Ahdia.	Ahdia Bacchus, Diana (Ahdia Prime)
-100-12.2.r00.900.085	Ahdia Bacchus	Ruled	T-0650, series	Ahdia-3 timeline: second utopia. Prime advises the younger Ahdia.	Ahdia iterations, Diana (Ahdia Prime)
+100-12.2.r00.900.086	Ahdia Bacchus	Ruled	T-0650, series	Ahdia-3 timeline: second utopia. Prime advises the younger Ahdia.	Ahdia iterations, Diana (Ahdia Prime)
 100-P7.2.r00.900.016	Diana (Ahdia Prime)	Ruled	T-0650, series	Ahdia-3 timeline: second utopia. Prime advises the younger Ahdia.	Ahdia iterations, Ahdia Bacchus
 710-P13.2.r00.900.006	Ahdia iterations	Ruled	T-0651, series	Ahdia-4 timeline: third utopia.	Ahdia Bacchus
-100-12.2.r00.900.086	Ahdia Bacchus	Ruled	T-0651, series	Ahdia-4 timeline: third utopia.	Ahdia iterations
+100-12.2.r00.900.087	Ahdia Bacchus	Ruled	T-0651, series	Ahdia-4 timeline: third utopia.	Ahdia iterations
 710-P13.2.r00.900.007	Ahdia iterations	Ruled	T-0652, series	The series timeline. Diana lets the shooting happen and stops our Ahdia from going back.	Ahdia Bacchus, Diana (Ahdia Prime)
-100-12.2.r00.900.087	Ahdia Bacchus	Ruled	T-0652, series	The series timeline. Diana lets the shooting happen and stops our Ahdia from going back.	Ahdia iterations, Diana (Ahdia Prime)
+100-12.2.r00.900.088	Ahdia Bacchus	Ruled	T-0652, series	The series timeline. Diana lets the shooting happen and stops our Ahdia from going back.	Ahdia iterations, Diana (Ahdia Prime)
 100-P7.2.r00.900.017	Diana (Ahdia Prime)	Ruled	T-0652, series	The series timeline. Diana lets the shooting happen and stops our Ahdia from going back.	Ahdia iterations, Ahdia Bacchus
 710-P17.2.r00.900.002	Utopia iterations	Ruled	T-0653, series	Three utopias (timelines 2, 3, 4). Reasons per the paperwork: 5_story_bibles/book_2/planning/Time_Loop_Utopia_Iterations.md (plan rows already filed).	
 710-P12.2.r00.900.003	Geneva assassination	Ruled	T-0654, series	In our timeline the death stands because Diana chooses to let it.	Diana (Ahdia Prime)
 100-P7.2.r00.900.018	Diana (Ahdia Prime)	Ruled	T-0654, series	In our timeline the death stands because Diana chooses to let it.	Geneva assassination
 710-P13.2.r00.900.008	Ahdia iterations	Ruled	T-0655, series	The timeline she leaves is erased. Only one timeline with Ahdia exists at a time.	Ahdia Bacchus
-100-12.2.r00.900.088	Ahdia Bacchus	Ruled	T-0655, series	The timeline she leaves is erased. Only one timeline with Ahdia exists at a time.	Ahdia iterations
+100-12.2.r00.900.089	Ahdia Bacchus	Ruled	T-0655, series	The timeline she leaves is erased. Only one timeline with Ahdia exists at a time.	Ahdia iterations
 710-P16.2.r00.900.003	Bellatrix returns as Geneva	Ruled	T-0659, series	Geneva arrives on Earth after the recall. Joe: this 'invites philosophical musings about self and existence that we can keep in mind'.	Geneva Windrow
 100-P4.2.r00.900.039	Geneva Windrow	Ruled	T-0659, series	Geneva arrives on Earth after the recall. Joe: this 'invites philosophical musings about self and existence that we can keep in mind'.	Bellatrix returns as Geneva
 710-P16.2.r00.900.004	Bellatrix returns as Geneva	Ruled	T-0660, series	Her core: confusion, trauma and loss with no guidance. OPEN, asked by Joe: why would she want Diana to allow Geneva to be killed?	Geneva Windrow, Diana (Ahdia Prime)
@@ -1275,10 +1279,10 @@ code	thing	concept	source	what	with
 710-4.2.r00.900.006	The parents' disappearance in Montana	Ruled	T-0679, series	Out of the avatars they cannot love, but something of Earth stays with both.	
 710-P18.2.r00.900.001	Jericho ambition	Ruled	T-0680, series	Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded).	Faraz Bacchus, Dr. Jericho, The Conclave
 100-10.2.r00.900.017	Faraz Bacchus	Ruled	T-0680, series	Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded).	Jericho ambition, Dr. Jericho, The Conclave
-100-22.2.r00.900.024	Dr. Jericho	Ruled	T-0680, series	Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded).	Jericho ambition, Faraz Bacchus, The Conclave
+100-22.2.r00.900.025	Dr. Jericho	Ruled	T-0680, series	Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded).	Jericho ambition, Faraz Bacchus, The Conclave
 530-P1.2.r00.900.018	The Conclave	Ruled	T-0680, series	Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded).	Jericho ambition, Faraz Bacchus, Dr. Jericho
 710-P12.2.r00.900.005	Geneva assassination	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Dr. Jericho, CADENS, FAERIS
-100-22.2.r00.900.025	Dr. Jericho	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva assassination, CADENS, FAERIS
+100-22.2.r00.900.026	Dr. Jericho	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva assassination, CADENS, FAERIS
 520-5.2.r00.900.019	CADENS	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva assassination, Dr. Jericho, FAERIS
 210-2.2.r00.900.015	FAERIS	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva assassination, Dr. Jericho, CADENS
 710-P18.2.r00.900.002	Jericho ambition	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	CADENS, THE POLICE, everything
@@ -1295,25 +1299,25 @@ code	thing	concept	source	what	with
 195-P2.2.r00.900.006	The Helminth	Ruled	T-0693, series	His use for Earth: bait held out to steer something, never surrendered. Which 'horse' (the Helminth or the Conclave) is not stated; Claude read it as the Helminth and asked.	Jericho ambition, The Conclave
 530-P1.2.r00.900.020	The Conclave	Ruled	T-0693, series	His use for Earth: bait held out to steer something, never surrendered. Which 'horse' (the Helminth or the Conclave) is not stated; Claude read it as the Helminth and asked.	Jericho ambition, The Helminth
 710-P13.2.r00.900.010	Ahdia iterations	Ruled	T-0694, series	Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder).	Ahdia Bacchus, The Hyper Seed, Geneva Windrow
-100-12.2.r00.900.089	Ahdia Bacchus	Ruled	T-0694, series	Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder).	Ahdia iterations, The Hyper Seed, Geneva Windrow
-320-5.2.r00.900.014	The Hyper Seed	Ruled	T-0694, series	Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder).	Ahdia iterations, Ahdia Bacchus, Geneva Windrow
+100-12.2.r00.900.090	Ahdia Bacchus	Ruled	T-0694, series	Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder).	Ahdia iterations, The Hyper Seed, Geneva Windrow
+320-5.2.r00.900.015	The Hyper Seed	Ruled	T-0694, series	Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder).	Ahdia iterations, Ahdia Bacchus, Geneva Windrow
 100-P4.2.r00.900.043	Geneva Windrow	Ruled	T-0694, series	Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder).	Ahdia iterations, Ahdia Bacchus, The Hyper Seed
 710-P12.2.r00.900.006	Geneva assassination	Ruled	T-0695, series	Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant.	Ahdia Bacchus, The Hyper Seed
-100-12.2.r00.900.090	Ahdia Bacchus	Ruled	T-0695, series	Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant.	Geneva assassination, The Hyper Seed
-320-5.2.r00.900.015	The Hyper Seed	Ruled	T-0695, series	Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant.	Geneva assassination, Ahdia Bacchus
+100-12.2.r00.900.091	Ahdia Bacchus	Ruled	T-0695, series	Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant.	Geneva assassination, The Hyper Seed
+320-5.2.r00.900.016	The Hyper Seed	Ruled	T-0695, series	Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant.	Geneva assassination, Ahdia Bacchus
 710-P18.2.r00.900.005	Jericho ambition	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Dr. Jericho, CADENS, THE POLICE, everything
-100-22.2.r00.900.026	Dr. Jericho	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, CADENS, THE POLICE, everything
+100-22.2.r00.900.027	Dr. Jericho	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, CADENS, THE POLICE, everything
 520-5.2.r00.900.021	CADENS	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, THE POLICE, everything
 180-1.2.r00.900.032	THE POLICE, everything	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, CADENS
 710-P18.2.r00.900.006	Jericho ambition	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Dr. Jericho, CADENS, THE POLICE, everything
-100-22.2.r00.900.027	Dr. Jericho	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, CADENS, THE POLICE, everything
+100-22.2.r00.900.028	Dr. Jericho	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, CADENS, THE POLICE, everything
 520-5.2.r00.900.022	CADENS	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, THE POLICE, everything
 180-1.2.r00.900.033	THE POLICE, everything	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, CADENS
 100-10.2.r00.900.020	Faraz Bacchus	Ruled	Y-0069, series	The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to	Naima Bacchus, Bellatrix
 100-11.2.r00.900.016	Naima Bacchus	Ruled	Y-0069, series	The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to	Faraz Bacchus, Bellatrix
 195-8.2.r00.900.038	Bellatrix	Ruled	Y-0069, series	The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to	Faraz Bacchus, Naima Bacchus
 180-12.2.r00.900.038	Cosmic beings	Ruled	Y-0069, series	The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to	Bellatrix
-100-12.2.r00.900.091	Ahdia Bacchus	Ruled	Y-0070, series	After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia	Bellatrix, Geneva Windrow
+100-12.2.r00.900.092	Ahdia Bacchus	Ruled	Y-0070, series	After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia	Bellatrix, Geneva Windrow
 195-8.2.r00.900.039	Bellatrix	Ruled	Y-0070, series	After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia	Ahdia Bacchus, Geneva Windrow
 100-P4.2.r00.900.044	Geneva Windrow	Ruled	Y-0070, series	After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia	Ahdia Bacchus, Bellatrix
 180-12.2.r00.900.039	Cosmic beings	Ruled	Y-0070, series	After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia	Bellatrix
@@ -1321,7 +1325,7 @@ code	thing	concept	source	what	with
 180-12.2.r00.900.040	Cosmic beings	Ruled	Y-0071, series	Between the recall and the shooting, Bellatrix can change events from one timeline to the next	Bellatrix
 100-P4.2.r00.900.045	Geneva Windrow	Ruled	Y-0073	Early in Book 2: Geneva is shot. The split point between timelines	
 100-10.2.r00.900.021	Faraz Bacchus	Ruled	Y-0074, changed in part by B-0266	It recurs only because Faraz/Raz chooses it each time	Dr. Jericho
-100-22.2.r00.900.028	Dr. Jericho	Ruled	Y-0074, changed in part by B-0266	It recurs only because Faraz/Raz chooses it each time	Faraz Bacchus
+100-22.2.r00.900.029	Dr. Jericho	Ruled	Y-0074, changed in part by B-0266	It recurs only because Faraz/Raz chooses it each time	Faraz Bacchus
 100-2.2.r00.900.036	Ruth Carter	Ruled	Y-0075	End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	Ahdia Bacchus, Exile Island
-100-12.2.r00.900.092	Ahdia Bacchus	Ruled	Y-0075	End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	Ruth Carter, Exile Island
+100-12.2.r00.900.093	Ahdia Bacchus	Ruled	Y-0075	End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	Ruth Carter, Exile Island
 460-P1.2.r00.900.013	Exile Island	Ruled	Y-0075	End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	Ruth Carter, Ahdia Bacchus

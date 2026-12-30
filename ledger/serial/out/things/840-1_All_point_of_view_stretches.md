@@ -81,7 +81,7 @@ Craft: point of view.
 | 840-1.1.13.650.069 | 13:1 | Ahdia Bacchus: lines 1 to 247 | Ahdia Bacchus |
 | 840-1.1.14a.650.070 | 14a:1 | Ahdia Bacchus: lines 1 to 127 | Ahdia Bacchus |
 | 840-1.1.14b.650.071 | 14b:1 | Ahdia Bacchus: lines 1 to 237 | Ahdia Bacchus |
-| 840-1.1.15.650.072 | 15:1 | Ahdia Bacchus: lines 1 to 341 | Ahdia Bacchus |
+| 840-1.1.15.650.072 | 15:1 | Ahdia Bacchus: lines 1 to 345 | Ahdia Bacchus |
 | 840-1.1.16.650.073 | 16:1 | Ahdia Bacchus: lines 1 to 167 | Ahdia Bacchus |
 | 840-1.1.17.650.074 | 17:1 | Harding Kain: lines 1 to 313 | Harding Kain |
 | 840-1.1.18.650.075 | 18:1 | Ruth Carter: lines 1 to 167 | Ruth Carter |

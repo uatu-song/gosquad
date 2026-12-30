@@ -51,7 +51,6 @@ say 163 -
 71 ahdia,squad bond; ben,leah feel stricken; victor body down; ben act; mainstreet use
 73 ahdia act reaches again
 75 ahdia,timepower limit a flicker, nothing slows; seed use; ruth act runs; ahdia feel helpless; clock when an hour ago
-77 missile setup
 79 missile use hits Kain's chest; kain body struck
 81 missile use; kain body falls; mainstreet use; ahdia body thrown on her side
 83 mackteam look twenty, black kit, long guns; opsguns use; mackteam act ring the crater
@@ -63,8 +62,8 @@ say 163 -
 95 mack act
 97 kain body reported dead
 99 mack feel flat
-101 warrant pay he engaged without it; overseer use; mack act
-103 pentagon,secdef use; cadens,instfail theme "We stopped waiting."; mack act; warrant pay
+101 overseer use; mack act
+103 pentagon,secdef use; cadens,instfail theme "We stopped waiting."; mack act
 105 mack act
 107 mack,ordinary theme; mack feel sure
 109 ahdia body sits down, breath too fast; kain body in the crater
@@ -77,7 +76,7 @@ say 163 -
 123 firas,tess body safe; medicop act
 125 tess,firas use translocated out; translocation use
 127 mainstreet act the ground moves
-129 kain body folding toward the Heart; heart use; powersingularity setup
+129 kain body folding toward the Heart; heart use
 131 mackteam act an untagged cry
 133 mack act
 135 mack act
@@ -97,7 +96,7 @@ say 163 -
 163 heart use collapsing; mackteam act an untagged call
 165 bank use; ahdia act looks past it
 167 bank body leaning, windows out
-169 bank setup about to fall; mainstreet use; ahdia know everyone is under it
+169 mainstreet use; ahdia know everyone is under it
 # second pass: things on the line that the first pass left out
 83 mackteam look boots, black kit
 161 ruth body skidding on glass

@@ -4,7 +4,7 @@ say 91 ruth,firas,tess,victor,leah
 1 ben act tries to jump high and can't; ben,superjump use; ben feel disappointed; academy use; ben body ordinary jump
 3 ben act mimes the arc
 5 firas,plyobox use; firasrecovery act out of bed one morning only; firas body can't stand a whole meeting; ruth,firas bond ordered him to bed; clock when one morning
-7 ben,superjump setup a quarter-mile in one bound; clock when last night
+7 ben act a quarter-mile in one bound; clock when last night
 9 ruth know saw Gloom Girl vanish off the bridge; gloomjump use reappeared four blocks inland, unhurt; ruth look arms folded; ruth feel struggling to believe it
 11 victor,walltv use
 13 gloomjump use on the news, vanishing; anchor act reports it; helo use footage; tess,watched theme; ccpd act withhold speculation
@@ -12,24 +12,24 @@ say 91 ruth,firas,tess,victor,leah
 17 rocketmystery use; victor know guesses they teleported; rocket use; clock when the warehouse night
 19 tess look hood up, cross-legged; tess,hoodie wear; tess feel hopeful it was her; tess fact guesses her powers are panic-based
 21 leah act none can repeat it; leah body sore left shoulder; superkick use
-23 firas act asks about the police; leak setup; clock when last night
+23 firas act asks about the police; clock when last night
 25 tess,hoodie wear; tess feel
 27 firas,disband act raises it; firas,avoid theme; firas feel heavy
 29 ben feel shocked
 31 firas,fearsell use; firas feel unconvinced by himself
-33 victor act pushes back; squad,ordinary theme; victor,firas bond "jefe"; victor fact uses Spanish
+33 victor act pushes back; squad,ordinary theme; victor,firas bond "jefe"; victor fact uses Spanish; teamfirst theme
 35 leah act refuses to quit
 37 firas,squad bond responsible for them; firas body pushes himself upright; firas fact founder and trainer; firas,nofix theme; disband use
-39 tess act "We're safer together."; disband use
-41 firas feel has no counter; firas body sits back down; disband pay he loses the argument
-43 ben act asks how the cops knew; leak setup; ccpd fact kettled them in three areas at once
+39 tess act "We're safer together."; disband use; teamfirst theme
+41 firas feel has no counter; firas body sits back down
+43 ben act asks how the cops knew; ccpd fact kettled them in three areas at once
 45 firas act asks his meaning
 47 ben,leak act accuses someone of a leak
 49 squad,tess bond every eye finds her
 51 tess feel startled
 53 ruth,tessdad know
 55 tess act asks since when
-57 singles use; ruth know from the singles; tess fact carries singles; singles pay
+57 singles use; ruth know from the singles; tess fact carries singles
 59 heelstess use; ben know from the heels
 61 victor,tess bond a joke; leah,victor bond elbows him
 63 tessdad use the Police Chief's daughter; tess fact worked a pole, all over the feeds for a month; leah know from the news; clock when a month on the feeds
@@ -39,19 +39,19 @@ say 91 ruth,firas,tess,victor,leah
 71 tess feel wronged; tess fact knows nothing of the others
 73 firas fact recruited them individually; tess fact the most public figure in the room; secretid use
 75 tess,whitford bond doesn't speak to her father
-77 ruth act worries he can track her; whitford setup means to track Tess; leak setup; tess,watched theme; whitford fact Caledonia Police Chief
+77 ruth act worries he can track her; tess,watched theme; whitford fact Caledonia Police Chief
 79 tess feel unsure; tess look crossed arms, turned away
 81 squad feel tense silence
-83 victor fact director at a non-profit, food drives and consumer advocacy; victor fact real name Victor Hernandez; nonprofit fact community organizing; victor,secretid pay gives his name
-85 clock when four years of masks; secretid pay; leah look straightens up
-87 leah fact Leah Turner, barista at the Bean Post, roller derby jammer; beanpost,derby use; leah,secretid pay
-89 ben fact Ben Bukowski; ben,secretid pay
+83 victor fact director at a non-profit, food drives and consumer advocacy; victor fact real name Victor Hernandez; nonprofit fact community organizing
+85 clock when four years of masks; leah look straightens up
+87 leah fact Leah Turner, barista at the Bean Post, roller derby jammer; beanpost,derby use
+89 ben fact Ben Bukowski
 91 ben fact personal trainer; squad,ben bond all knew
 93 ben feel sheepish
-95 ruth fact a doctor, real name Ruth Carter; ruth,secretid pay; ruth,tess bond "We trust you, Tess."
-97 firas feel relieved it's out; firas,secretid pay
+95 ruth fact a doctor, real name Ruth Carter; ruth,tess bond "We trust you, Tess."
+97 firas feel relieved it's out
 99 squad feel first laugh of the morning; tess act stands
-101 tess,tesspost act confesses she started the videos and hashtags; tess,hope theme; tesspost pay; influencer fact it was Tess; tess,rulesecret act broke the rule
+101 tess,tesspost act confesses she started the videos and hashtags; tess,hope theme; influencer fact it was Tess; tess,rulesecret act broke the rule
 103 firas act tries to stop her
 105 tess,hope theme "It's working. People believe in us."; tess feel proud; tess,firas bond; tess,ordinary use
 107 leah,tess bond backs her
@@ -61,14 +61,14 @@ say 91 ruth,firas,tess,victor,leah
 115 tess act promises care
 117 ruth feel doesn't loosen
 119 ruth act asks about Ahdia
-121 dagger setup set where he can see it; firas,dagger use; firas act avoids Ruth's eyes; firasphone use waiting for it to ring; dagger look on the filing cabinet
+121 firas,dagger use; firas act avoids Ruth's eyes; firasphone use waiting for it to ring; dagger look on the filing cabinet
 123 firas,ahdiadead know believes she died
 125 ben,firas bond sorry
 127 firas,avoid theme "He outran it."; firas feel grief rising; firas,grief theme
-129 firas,ahdia bond calls her dead inside; firas feel one tear; ahdia fact raspberry freezes, gummy bears, TV all day; firas,grief,worthy theme "maybe it's for the best"; ahdia,avoid theme; penthouse use
+129 firas,ahdia bond calls her dead inside; firas feel one tear; ahdia fact raspberry freezes, gummy bears, TV all day; firas,grief,worthy theme "maybe it's for the best"; ahdia,avoid theme; penthouse use; depressed theme
 131 timepower use the tear stops
 133 ahdia,timepower able freezes the room; timepower fact everything stops, dust included; ruth look fixed mid-breath
-135 ahdia act stands up from behind the vault; vault use; ahdiaalive pay; ahdia look
+135 ahdia act stands up from behind the vault; vault use; ahdia look
 137 ahdia know heard all of it; ahdia feel won't sort it now; ahdia,avoid theme
 139 ahdia act crosses the frozen room touching nothing; timepower limit frozen time has no sound, and she touches nothing; ahdia wear sneakers
 141 ahdia,firas bond sticks out her tongue; ahdia,bothand theme "neither one canceled the other"
@@ -79,21 +79,21 @@ say 91 ruth,firas,tess,victor,leah
 151 drone,ahdia,translocation able folds space and takes her
 155 timepower use time resumes; clock when no time passed; firas body the tear falls
 157 ruth feel appalled
-159 firas feel senses someone was there; ahdiaalive setup; firas,grief theme "inventing company for him"; vault use
+159 firas feel senses someone was there; firas,grief theme "inventing company for him"; vault use
 161 ruth,firas bond angry
 163 firas act tries to answer
 165 ruth act defends Ahdia; ahdiashot use; ruth,ordinary theme; ruth,ahdiadead know believes she died
 167 firas act tries again
-169 tess,firas bond hurt; tess,worthy theme "Already dead inside"; tess fact depressed; tess look gone small, hood forward
+169 tess,firas bond hurt; tess,worthy theme "Already dead inside"; tess fact depressed; tess look gone small, hood forward; depressed theme
 171 firas feel panicking
 173 leah,firas bond presses him; leah look arms crossed
 175 firas,grief theme; firas feel no handholds
 177 ben,firas bond "That was cruel, man."; ben,grief theme
-179 dagger setup "meaning what he had put it there to mean"; firas,bothand theme meant it and didn't
+179 firas,bothand theme meant it and didn't
 181 firas feel breaks; firas,grief theme "I don't know how to do this."
 183 firas body legs give out, feels the wound; plyobox use; firas feel face in hands
 185 ruth,firas bond sits with him; ruth,grief theme "You process it"; ruth,worthy theme good enough to deserve being alive
-187 ahdiaalive setup empty air by the vault; vault use; squad act still
+187 vault use; squad act still
 # second pass: things on the line that the first pass left out
 7 patrolroof use
 9 bridge use

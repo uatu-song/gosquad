@@ -51,8 +51,8 @@ Themes. Named code in the ledgers: THM-AVOIDANCE-VS-ACTION.
 | 810-6.1.14b.800.030 | 14b:169 | hid behind a foam obstacle | Ahdia Bacchus |
 | 810-6.1.14b.800.031 | 14b:205 | hiding in the shadows | Ahdia Bacchus |
 | 810-6.1.14b.800.032 | 14b:215 |  | Ahdia Bacchus |
-| 810-6.1.15.800.033 | 15:295 |  | Ahdia Bacchus |
-| 810-6.1.15.800.034 | 15:339 | "doing was new" | Ahdia Bacchus |
+| 810-6.1.15.800.033 | 15:299 |  | Ahdia Bacchus |
+| 810-6.1.15.800.034 | 15:343 | "doing was new" | Ahdia Bacchus |
 | 810-6.1.16.800.035 | 16:93 | "I'm fine." | Ahdia Bacchus |
 | 810-6.1.16.800.036 | 16:99 | looks at the line | Ahdia Bacchus |
 | 810-6.1.16.800.037 | 16:149 | files it under kindness | Ahdia Bacchus |

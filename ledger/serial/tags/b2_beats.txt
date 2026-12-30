@@ -2,7 +2,7 @@
 # Shots 2.4 to 2.7 don't say which squad member it is, so they are coded to the squad and to the Book 1 power that matches.
 1.1 korede,bathroom act talks himself up; korede feel trying not to be scared; bathroom use; clock when midday; korede,fearresponse theme trying not to be scared; korede,avoid theme talking himself up and it isn't working
 1.2 korede act bargains about not going; bathroom use; korede,avoid theme "It isn't his problem"
-1.3 leta act waits at the door; leta say "Ready to go, little brother."; leta,korede bond sister and brother; march setup she is organizing it; korede act goes because of her; leta,ordinary theme organizing it is why he goes
+1.3 leta act waits at the door; leta say "Ready to go, little brother."; leta,korede bond sister and brother; march act she is organizing it; korede act goes because of her; leta,ordinary theme organizing it is why he goes
 1.4 march use a big crowd; marchers act march; leta act at the front; leta,ordinary theme the crowd, Leta at the front
 1.5 korede,koredephone use streams himself; korede say talks about the Go Squad, on-camera voice; squad use talked about; korede,squad bond a fan; korede,hope theme a fan on his stream
 1.6 victor act walks beside him; victor fact known to Korede only as a community center director; korede say brings up the Go Squad, off-camera voice; victor say acts like he has no idea; korede,victor bond; secretid use; victor,secrets theme acts like he has no idea what the kid means; koredephone use put down

@@ -167,11 +167,11 @@ Craft: literary devices.
 | 830-2.1.15.650.155 | 15:63 | Also when I’m nervous. Also in general |  |
 | 830-2.1.15.650.156 | 15:83 | Testing. I can do testing |  |
 | 830-2.1.15.650.157 | 15:91 | Or stop it. Ideally stop it |  |
-| 830-2.1.15.650.158 | 15:133 | She watched the threads. He watched her |  |
-| 830-2.1.15.650.159 | 15:179 | She filed that under |  |
-| 830-2.1.15.650.160 | 15:299 | Also running water, a bed |  |
-| 830-2.1.15.650.161 | 15:339 | one deal, one handler, one suit |  |
-| 830-2.1.15.650.162 | 15:341 | Small victories |  |
+| 830-2.1.15.650.158 | 15:137 | She watched the threads. He watched her |  |
+| 830-2.1.15.650.159 | 15:183 | She filed that under |  |
+| 830-2.1.15.650.160 | 15:303 | Also running water, a bed |  |
+| 830-2.1.15.650.161 | 15:343 | one deal, one handler, one suit |  |
+| 830-2.1.15.650.162 | 15:345 | Small victories |  |
 | 830-2.1.16.650.163 | 16:1 | Real surveillance had no soundtrack |  |
 | 830-2.1.16.650.164 | 16:5 | She had stopped waiting for it |  |
 | 830-2.1.16.650.165 | 16:13 | Tess went first, and Tess failed |  |

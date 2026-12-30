@@ -84,10 +84,10 @@ Craft: humor.
 | 820-12.1.15.650.072 | 15:81 | We’ll skip the presentation | Director Harriet Bourn |
 | 820-12.1.15.650.073 | 15:85 | a warning about the slides | The narration, as a joke teller |
 | 820-12.1.15.650.074 | 15:105 | Not remotely | Ahdia Bacchus |
-| 820-12.1.15.650.075 | 15:179 | efficient and creepy in that order | The narration, as a joke teller |
-| 820-12.1.15.650.076 | 15:247 | Just for dinner | Dr. Ryu Matsuda |
-| 820-12.1.15.650.077 | 15:327 | Desperately | Ahdia Bacchus |
-| 820-12.1.15.650.078 | 15:339 | but it was doing | The narration, as a joke teller |
+| 820-12.1.15.650.075 | 15:183 | efficient and creepy in that order | The narration, as a joke teller |
+| 820-12.1.15.650.076 | 15:251 | Just for dinner | Dr. Ryu Matsuda |
+| 820-12.1.15.650.077 | 15:331 | Desperately | Ahdia Bacchus |
+| 820-12.1.15.650.078 | 15:343 | but it was doing | The narration, as a joke teller |
 | 820-12.1.16.650.079 | 16:1 | seriously undersold the basement | The narration, as a joke teller |
 | 820-12.1.16.650.080 | 16:7 | Ryu treated as a Tuesday | The narration, as a joke teller |
 | 820-12.1.16.650.081 | 16:15 | worked strictly as shoes | The narration, as a joke teller |

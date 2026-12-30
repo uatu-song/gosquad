@@ -5,8 +5,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Concept | Book 1 count |
 |---|---|
 | 100 On the page | 4 |
-| 110 Named | 29 |
-| 200 Fact | 7 |
+| 110 Named | 30 |
+| 200 Fact | 9 |
 | 210 Looks | 2 |
 | 220 Wears | 5 |
 | 230 Body | 7 |
@@ -14,6 +14,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 400 Speaks | 24 |
 | 500 Relationship | 1 |
 | 600 Acts | 12 |
+| 610 Used | 1 |
 | 620 Knows | 5 |
 | 860 Makes a joke | 1 |
 
@@ -28,19 +29,21 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 ## 110 Named
 
-17:169, 17:173, 17:177, 17:181, 17:185, 17:213, 17:221, 17:259, 17:287, 17:307, 21:15, 21:29, 21:45, 21:77, 21:147, 21:183, 21:229, 21:239, 21:245, 21:263, 21:275, 22:13, 22:85, 22:97, 22:139, 23:57, 23:61, 23:95, 23:103
+15:131, 17:169, 17:173, 17:177, 17:181, 17:185, 17:213, 17:221, 17:259, 17:287, 17:307, 21:15, 21:29, 21:45, 21:77, 21:147, 21:183, 21:229, 21:239, 21:245, 21:263, 21:275, 22:13, 22:85, 22:97, 22:139, 23:57, 23:61, 23:95, 23:103
 
 ## 200 Fact
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-22.1.17.200.001 | 17:173 | curated the museum's sub-basement |  |
-| 100-22.1.17.200.002 | 17:211 | an anthropologist |  |
-| 100-22.1.21.200.003 | 21:15 | the artifact expert |  |
-| 100-22.1.21.200.004 | 21:245 | learning to copy it |  |
-| 100-22.1.23.200.005 | 23:65 | helped weaponize the Heart for six weeks |  |
-| 100-22.1.23.200.006 | 23:69 | wanted the breakthrough |  |
-| 100-22.1.23.200.007 | 23:107 | says only a Temporalist can stop him |  |
+| 100-22.1.15.200.001 | 15:131 | "leaps and bounds ahead" of CADENS |  |
+| 100-22.1.15.200.002 | 15:135 | his math |  |
+| 100-22.1.17.200.003 | 17:173 | curated the museum's sub-basement |  |
+| 100-22.1.17.200.004 | 17:211 | an anthropologist |  |
+| 100-22.1.21.200.005 | 21:15 | the artifact expert |  |
+| 100-22.1.21.200.006 | 21:245 | learning to copy it |  |
+| 100-22.1.23.200.007 | 23:65 | helped weaponize the Heart for six weeks |  |
+| 100-22.1.23.200.008 | 23:69 | wanted the breakthrough |  |
+| 100-22.1.23.200.009 | 23:107 | says only a Temporalist can stop him |  |
 
 ## 210 Looks
 
@@ -134,6 +137,12 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-22.1.23.600.010 | 23:75 | agrees |  |
 | 100-22.1.23.600.011 | 23:83 |  |  |
 | 100-22.1.23.600.012 | 23:103 |  |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-22.1.15.610.001 | 15:133 |  |  |
 
 ## 620 Knows
 

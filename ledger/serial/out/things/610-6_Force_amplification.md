@@ -9,7 +9,8 @@ Abilities: powers. Named code in the ledgers: SEC-AHDIA-S-FORCE-AMPLIFICATION-ON
 | 300 Uses ability | 14 |
 | 610 Used | 6 |
 | 620 Knows | 1 |
-| 640 Payoff | 2 |
+| 630 Setup planted | 5 |
+| 640 Pays off | 4 |
 
 ## 110 Named
 
@@ -59,9 +60,21 @@ Abilities: powers. Named code in the ledgers: SEC-AHDIA-S-FORCE-AMPLIFICATION-ON
 |---|---|---|---|
 | 610-6.1.13.620.001 | 13:217 | found it with a dropped book | Ahdia Bacchus |
 
-## 640 Payoff
+## 630 Setup planted
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 610-6.1.19.640.001 | 19:49 | four touches land at once |  |
-| 610-6.1.26.640.002 | 26:67 | the four collide |  |
+| 610-6.1.13.630.001 | 13:193 | "leaping off its chain into a wall" |  |
+| 610-6.1.13.630.002 | 13:197 | "47 times normal impact force" |  |
+| 610-6.1.13.630.003 | 13:217 | "it shot across the room like I'd thrown it" |  |
+| 610-6.1.19.630.004 | 19:25 | "The girl was marking incision points" |  |
+| 610-6.1.26.630.005 | 26:63 | "She moved Ogden's forearm gently" |  |
+
+## 640 Pays off
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 610-6.1.14b.640.001 | 14b:49 | "whatever went in gentle came out enormous" |  |
+| 610-6.1.14b.640.002 | 14b:67 | "It swung like it had taken a full baseball swing" |  |
+| 610-6.1.19.640.003 | 19:49 | "the four touches landed together" (four touches land at once) |  |
+| 610-6.1.26.640.004 | 26:67 | "made a sound like a filing cabinet coming off a truck" (the four collide) |  |

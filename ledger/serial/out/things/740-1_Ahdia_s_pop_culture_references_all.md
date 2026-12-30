@@ -65,15 +65,15 @@ Story: real-world references (films, games, brands, songs, people).
 | 740-1.1.14b.650.053 | 14b:9 | the Force-choke hand (Star Wars, the Force choke; narrated, a joke) | Ahdia Bacchus |
 | 740-1.1.14b.650.054 | 14b:65 | that roller derby movie ("That roller derby movie" (not named); narrated, a joke) | Ahdia Bacchus |
 | 740-1.1.15.650.055 | 15:73 | I've seen Homecoming like six times (Spider-Man: Homecoming; spoken, a joke) | Ahdia Bacchus |
-| 740-1.1.15.650.056 | 15:163 | the superhero aesthetic (Superheroes (genre); spoken, a joke) | Ahdia Bacchus |
-| 740-1.1.15.650.057 | 15:195 | It's over 9,000 (Dragon Ball Z, "over 9,000"; spoken, a joke) | Ahdia Bacchus |
-| 740-1.1.15.650.058 | 15:199 | I contain multitudes (Walt Whitman, "Song of Myself" (not named); spoken, a joke) | Ahdia Bacchus |
-| 740-1.1.15.650.059 | 15:203 | I watched a lot of anime (Anime (genre); spoken, a joke) | Ahdia Bacchus |
-| 740-1.1.15.650.060 | 15:227 | What show did I reference earlier (Dragon Ball Z (not named); spoken, not a joke) | Ahdia Bacchus |
-| 740-1.1.15.650.061 | 15:241 | I'm either cosplaying (Cosplay; spoken, a joke) | Ahdia Bacchus |
-| 740-1.1.15.650.062 | 15:241 | about to brood on a rooftop (Batman (not named); spoken, a joke) | Ahdia Bacchus |
-| 740-1.1.15.650.063 | 15:265 | no complaints about the casting (Casting for a film or show; narrated, a joke) | Ahdia Bacchus |
-| 740-1.1.15.650.064 | 15:289 | I watch a lot of training montages (Training montages; spoken, a joke) | Ahdia Bacchus |
+| 740-1.1.15.650.056 | 15:167 | the superhero aesthetic (Superheroes (genre); spoken, a joke) | Ahdia Bacchus |
+| 740-1.1.15.650.057 | 15:199 | It's over 9,000 (Dragon Ball Z, "over 9,000"; spoken, a joke) | Ahdia Bacchus |
+| 740-1.1.15.650.058 | 15:203 | I contain multitudes (Walt Whitman, "Song of Myself" (not named); spoken, a joke) | Ahdia Bacchus |
+| 740-1.1.15.650.059 | 15:207 | I watched a lot of anime (Anime (genre); spoken, a joke) | Ahdia Bacchus |
+| 740-1.1.15.650.060 | 15:231 | What show did I reference earlier (Dragon Ball Z (not named); spoken, not a joke) | Ahdia Bacchus |
+| 740-1.1.15.650.061 | 15:245 | I'm either cosplaying (Cosplay; spoken, a joke) | Ahdia Bacchus |
+| 740-1.1.15.650.062 | 15:245 | about to brood on a rooftop (Batman (not named); spoken, a joke) | Ahdia Bacchus |
+| 740-1.1.15.650.063 | 15:269 | no complaints about the casting (Casting for a film or show; narrated, a joke) | Ahdia Bacchus |
+| 740-1.1.15.650.064 | 15:293 | I watch a lot of training montages (Training montages; spoken, a joke) | Ahdia Bacchus |
 | 740-1.1.16.650.065 | 16:1 | The movies had promised her (Command centers on TV and in movies; narrated, a joke) | Ahdia Bacchus |
 | 740-1.1.16.650.066 | 16:1 | helpfully leaned in to say enhance ("Enhance," from TV crime shows (not named); narrated, a joke) | Ahdia Bacchus |
 | 740-1.1.16.650.067 | 16:3 | she was also the network (Television networks; narrated, a joke) | Ahdia Bacchus |

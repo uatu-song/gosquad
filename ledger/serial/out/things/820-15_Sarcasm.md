@@ -4,7 +4,7 @@ Craft: humor.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 66 |
+| 650 Occurs | 68 |
 
 ## 650 Occurs
 
@@ -52,27 +52,29 @@ Craft: humor.
 | 820-15.1.14b.650.040 | 14b:203 | Trust the shadow government | Ahdia Bacchus |
 | 820-15.1.14b.650.041 | 14b:213 | No pressure | Ahdia Bacchus |
 | 820-15.1.14b.650.042 | 14b:223 | whatever family drama | Director Harriet Bourn |
-| 820-15.1.15.650.043 | 15:163 | superhero aesthetic, huh | Ahdia Bacchus |
-| 820-15.1.18.650.044 | 18:33 | Firas is going to love this | Ruth Carter |
-| 820-15.1.20.650.045 | 20:97 | Good luck with that | Dr. Ryu Matsuda |
-| 820-15.1.21.650.046 | 21:11 | pissed at literally everything | Tess Whitford |
-| 820-15.1.21.650.047 | 21:15 | whatever cosmic bullshit | Tess Whitford |
-| 820-15.1.21.650.048 | 21:17 | Great plan, right | Tess Whitford |
-| 820-15.1.21.650.049 | 21:39 | Playing dress-up | Leah Turner |
-| 820-15.1.21.650.050 | 21:43 | tight dress and smile | Leah Turner |
-| 820-15.1.21.650.051 | 21:97 | We done objectifying me | Leah Turner |
-| 820-15.1.21.650.052 | 21:207 | It’s . . . magnificent | Leah Turner |
-| 820-15.1.21.650.053 | 21:267 | TRIOMF executive, diamond heir | Leah Turner |
-| 820-15.1.22.650.054 | 22:177 | cops who work for him | Tess Whitford |
-| 820-15.1.23.650.055 | 23:69 | Enthusiastically | Ruth Carter |
-| 820-15.1.23.650.056 | 23:197 | Hell of a sales pitch | Victor Hernandez |
-| 820-15.1.24.650.057 | 24:131 | Or a needle gauge to monitor | Ahdia Bacchus |
-| 820-15.1.25.650.058 | 25:57 | Godzilla over there | Ahdia Bacchus |
-| 820-15.1.25.650.059 | 25:57 | trust-issues intervention | Ahdia Bacchus |
-| 820-15.1.26.650.060 | 26:15 | escaped from psychiatric | Harding Kain |
-| 820-15.1.26.650.061 | 26:15 | with that fashion choice | Harding Kain |
-| 820-15.1.26.650.062 | 26:31 | that thing you’re doing with your face | Ahdia Bacchus |
-| 820-15.1.26.650.063 | 26:97 | Not so clever now | Harding Kain |
-| 820-15.1.30.650.064 | 30:37 | fine, just dandy | Ahdia Bacchus |
-| 820-15.1.30.650.065 | 30:103 | tracking me anyway | Ahdia Bacchus |
-| 820-15.1.30.650.066 | 30:133 | Lot of good it did you | Leah Turner |
+| 820-15.1.15.650.043 | 15:133 | count the hairs in my nose | Ahdia Bacchus |
+| 820-15.1.15.650.044 | 15:133 | peek over his shoulder during the exam | Ahdia Bacchus |
+| 820-15.1.15.650.045 | 15:167 | superhero aesthetic, huh | Ahdia Bacchus |
+| 820-15.1.18.650.046 | 18:33 | Firas is going to love this | Ruth Carter |
+| 820-15.1.20.650.047 | 20:97 | Good luck with that | Dr. Ryu Matsuda |
+| 820-15.1.21.650.048 | 21:11 | pissed at literally everything | Tess Whitford |
+| 820-15.1.21.650.049 | 21:15 | whatever cosmic bullshit | Tess Whitford |
+| 820-15.1.21.650.050 | 21:17 | Great plan, right | Tess Whitford |
+| 820-15.1.21.650.051 | 21:39 | Playing dress-up | Leah Turner |
+| 820-15.1.21.650.052 | 21:43 | tight dress and smile | Leah Turner |
+| 820-15.1.21.650.053 | 21:97 | We done objectifying me | Leah Turner |
+| 820-15.1.21.650.054 | 21:207 | It’s . . . magnificent | Leah Turner |
+| 820-15.1.21.650.055 | 21:267 | TRIOMF executive, diamond heir | Leah Turner |
+| 820-15.1.22.650.056 | 22:177 | cops who work for him | Tess Whitford |
+| 820-15.1.23.650.057 | 23:69 | Enthusiastically | Ruth Carter |
+| 820-15.1.23.650.058 | 23:197 | Hell of a sales pitch | Victor Hernandez |
+| 820-15.1.24.650.059 | 24:131 | Or a needle gauge to monitor | Ahdia Bacchus |
+| 820-15.1.25.650.060 | 25:57 | Godzilla over there | Ahdia Bacchus |
+| 820-15.1.25.650.061 | 25:57 | trust-issues intervention | Ahdia Bacchus |
+| 820-15.1.26.650.062 | 26:15 | escaped from psychiatric | Harding Kain |
+| 820-15.1.26.650.063 | 26:15 | with that fashion choice | Harding Kain |
+| 820-15.1.26.650.064 | 26:31 | that thing you’re doing with your face | Ahdia Bacchus |
+| 820-15.1.26.650.065 | 26:97 | Not so clever now | Harding Kain |
+| 820-15.1.30.650.066 | 30:37 | fine, just dandy | Ahdia Bacchus |
+| 820-15.1.30.650.067 | 30:103 | tracking me anyway | Ahdia Bacchus |
+| 820-15.1.30.650.068 | 30:133 | Lot of good it did you | Leah Turner |

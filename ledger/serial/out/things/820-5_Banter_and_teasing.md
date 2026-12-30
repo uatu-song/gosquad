@@ -58,13 +58,13 @@ Craft: humor.
 | 820-5.1.12.650.046 | 12:91 | Personal trainer | The Go Squad |
 | 820-5.1.12.650.047 | 12:97 | starting to get weird | Firas Bacchus |
 | 820-5.1.12.650.048 | 12:143 | Very mature, Ms. Bacchus | FAERIS |
-| 820-5.1.15.650.049 | 15:191 | your heart rate went up | Ahdia Bacchus |
-| 820-5.1.15.650.050 | 15:195 | It’s over 9,000 | Ahdia Bacchus |
-| 820-5.1.15.650.051 | 15:205 | raising your clearance level | Dr. Ryu Matsuda |
-| 820-5.1.15.650.052 | 15:295 | better than the penthouse | Dr. Ryu Matsuda |
-| 820-5.1.15.650.053 | 15:297 | My penthouse has excellent TV | Ahdia Bacchus |
-| 820-5.1.15.650.054 | 15:299 | didn’t come from a gas station | Dr. Ryu Matsuda |
-| 820-5.1.15.650.055 | 15:301 | Sold | Ahdia Bacchus |
+| 820-5.1.15.650.049 | 15:195 | your heart rate went up | Ahdia Bacchus |
+| 820-5.1.15.650.050 | 15:199 | It’s over 9,000 | Ahdia Bacchus |
+| 820-5.1.15.650.051 | 15:209 | raising your clearance level | Dr. Ryu Matsuda |
+| 820-5.1.15.650.052 | 15:299 | better than the penthouse | Dr. Ryu Matsuda |
+| 820-5.1.15.650.053 | 15:301 | My penthouse has excellent TV | Ahdia Bacchus |
+| 820-5.1.15.650.054 | 15:303 | didn’t come from a gas station | Dr. Ryu Matsuda |
+| 820-5.1.15.650.055 | 15:305 | Sold | Ahdia Bacchus |
 | 820-5.1.21.650.056 | 21:61 | You look hot | Tess Whitford |
 | 820-5.1.21.650.057 | 21:65 | hot bait | Tess Whitford |
 | 820-5.1.21.650.058 | 21:69 | duh | Tess Whitford |

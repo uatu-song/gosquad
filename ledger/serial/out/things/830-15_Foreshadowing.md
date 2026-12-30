@@ -107,9 +107,9 @@ Craft: literary devices.
 | 830-15.1.15.650.095 | 15:117 | It’s replacing parts of you |  |
 | 830-15.1.15.650.096 | 15:125 | turning into a Hyper Seed |  |
 | 830-15.1.15.650.097 | 15:127 | more Seed than human |  |
-| 830-15.1.15.650.098 | 15:249 | panic button |  |
-| 830-15.1.15.650.099 | 15:311 | Director Bourn picked yours herself |  |
-| 830-15.1.15.650.100 | 15:313 | The word meant nothing she could trace |  |
+| 830-15.1.15.650.098 | 15:253 | panic button |  |
+| 830-15.1.15.650.099 | 15:315 | Director Bourn picked yours herself |  |
+| 830-15.1.15.650.100 | 15:317 | The word meant nothing she could trace |  |
 | 830-15.1.16.650.101 | 16:85 | Her fingers came away red |  |
 | 830-15.1.16.650.102 | 16:97 | The line went down and did not come back |  |
 | 830-15.1.16.650.103 | 16:109 | Quality of life degrades faster |  |

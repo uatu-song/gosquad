@@ -17,11 +17,9 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 330 Hand-to-hand move | 7 |
 | 400 Speaks | 116 |
 | 500 Relationship | 131 |
-| 600 Acts | 90 |
+| 600 Acts | 91 |
 | 610 Used | 38 |
 | 620 Knows | 4 |
-| 630 Setup | 6 |
-| 640 Payoff | 1 |
 | 800 Theme | 26 |
 | 850 Holds point of view | 7 |
 | 860 Makes a joke | 34 |
@@ -645,36 +643,37 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-1.1.12.600.058 | 12:167 | tries again |  |
 | 100-1.1.13.600.059 | 13:7 | mourned the cost at dinner |  |
 | 100-1.1.14a.600.060 | 14a:99 | asleep on her couch |  |
-| 100-1.1.21.600.061 | 21:29 | looks at Leah for the bait |  |
-| 100-1.1.21.600.062 | 21:41 |  |  |
-| 100-1.1.21.600.063 | 21:103 |  |  |
-| 100-1.1.21.600.064 | 21:111 |  |  |
-| 100-1.1.21.600.065 | 21:147 | paid from his sister's estate |  |
-| 100-1.1.21.600.066 | 21:149 | guesses the basement |  |
-| 100-1.1.21.600.067 | 21:153 | fall back on the intel |  |
-| 100-1.1.21.600.068 | 21:165 |  |  |
-| 100-1.1.22.600.069 | 22:133 | walked there |  |
-| 100-1.1.22.600.070 | 22:139 | asks for Jericho |  |
-| 100-1.1.26.600.071 | 26:109 |  |  |
-| 100-1.1.26.600.072 | 26:119 | was the driver |  |
-| 100-1.1.26.600.073 | 26:131 | reads her injuries |  |
-| 100-1.1.26.600.074 | 26:133 |  |  |
-| 100-1.1.26.600.075 | 26:141 | drove at a kaiju |  |
-| 100-1.1.26.600.076 | 26:145 |  |  |
-| 100-1.1.26.600.077 | 26:157 |  |  |
-| 100-1.1.26.600.078 | 26:161 |  |  |
-| 100-1.1.26.600.079 | 26:171 |  |  |
-| 100-1.1.26.600.080 | 26:179 |  |  |
-| 100-1.1.26.600.081 | 26:183 | takes the doorway |  |
-| 100-1.1.28.600.082 | 28:3 | already translocated out | Tess Whitford |
-| 100-1.1.29.600.083 | 29:77 | hands over hers |  |
-| 100-1.1.29.600.084 | 29:83 |  |  |
-| 100-1.1.29.600.085 | 29:91 | doesn't move |  |
-| 100-1.1.29.600.086 | 29:97 |  |  |
-| 100-1.1.29.600.087 | 29:139 | inches from her |  |
-| 100-1.1.29.600.088 | 29:159 | speaks under the roar |  |
-| 100-1.1.29.600.089 | 29:169 | moves with the space |  |
-| 100-1.1.29.600.090 | 29:173 | looks back once |  |
+| 100-1.1.15.600.061 | 15:131 | tried to rescue Jericho at the warehouse |  |
+| 100-1.1.21.600.062 | 21:29 | looks at Leah for the bait |  |
+| 100-1.1.21.600.063 | 21:41 |  |  |
+| 100-1.1.21.600.064 | 21:103 |  |  |
+| 100-1.1.21.600.065 | 21:111 |  |  |
+| 100-1.1.21.600.066 | 21:147 | paid from his sister's estate |  |
+| 100-1.1.21.600.067 | 21:149 | guesses the basement |  |
+| 100-1.1.21.600.068 | 21:153 | fall back on the intel |  |
+| 100-1.1.21.600.069 | 21:165 |  |  |
+| 100-1.1.22.600.070 | 22:133 | walked there |  |
+| 100-1.1.22.600.071 | 22:139 | asks for Jericho |  |
+| 100-1.1.26.600.072 | 26:109 |  |  |
+| 100-1.1.26.600.073 | 26:119 | was the driver |  |
+| 100-1.1.26.600.074 | 26:131 | reads her injuries |  |
+| 100-1.1.26.600.075 | 26:133 |  |  |
+| 100-1.1.26.600.076 | 26:141 | drove at a kaiju |  |
+| 100-1.1.26.600.077 | 26:145 |  |  |
+| 100-1.1.26.600.078 | 26:157 |  |  |
+| 100-1.1.26.600.079 | 26:161 |  |  |
+| 100-1.1.26.600.080 | 26:171 |  |  |
+| 100-1.1.26.600.081 | 26:179 |  |  |
+| 100-1.1.26.600.082 | 26:183 | takes the doorway |  |
+| 100-1.1.28.600.083 | 28:3 | already translocated out | Tess Whitford |
+| 100-1.1.29.600.084 | 29:77 | hands over hers |  |
+| 100-1.1.29.600.085 | 29:83 |  |  |
+| 100-1.1.29.600.086 | 29:91 | doesn't move |  |
+| 100-1.1.29.600.087 | 29:97 |  |  |
+| 100-1.1.29.600.088 | 29:139 | inches from her |  |
+| 100-1.1.29.600.089 | 29:159 | speaks under the roar |  |
+| 100-1.1.29.600.090 | 29:169 | moves with the space |  |
+| 100-1.1.29.600.091 | 29:173 | looks back once |  |
 
 ## 610 Used
 
@@ -727,23 +726,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-1.1.09.620.002 | 9:13 | saw it before the rooftops |  |
 | 100-1.1.12.620.003 | 12:123 | believes she died | Ahdia is believed dead |
 | 100-1.1.21.620.004 | 21:199 |  |  |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-1.1.01.630.001 | 1:75 | dinner tonight | Ruth Carter |
-| 100-1.1.02.630.002 | 2:81 | standing frozen | Time power |
-| 100-1.1.02.630.003 | 2:85 | looks frozen in time | Time power |
-| 100-1.1.03.630.004 | 3:82 | shared blood | Ahdia Bacchus |
-| 100-1.1.16.630.005 | 16:133 | at the edge of the mats | Firas is left behind |
-| 100-1.1.16.630.006 | 16:161 | believes he isn't good enough | Firas is left behind |
-
-## 640 Payoff
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-1.1.12.640.001 | 12:97 |  | The Go Squad's identities are secret |
 
 ## 800 Theme
 

@@ -2,7 +2,7 @@
 5 ahdia,alarmclock use; ahdia,ahdiaphone use; ahdia feel wakes angry; ahdia fact waking is one of her hardest tasks; ahdia,avoid theme
 6 ahdia fact no job, sleeps past ten; ahdia,penthouse fact bought with the inheritance and insurance payout; penthouse fact midtown Caledonia; ahdia,avoid theme ivory tower
 7 ahdia fact a hermit; ahdia act keeps postponing dinner; ruth,firas bond his girlfriend; ruth act sets up the dinner; penthouse look luxuriously, nostalgically furnished; clock when dinner tonight; ahdia,avoid theme flimsy excuses
-8 ahdia fact smoking, drinking, video games, TV; clock when over fifteen years since the parents disappeared; parentsgone act parents proclaimed dead; insurer act pays out; ahdia,grief theme inadequate remedy; ahdia fact might have gone into engineering; faraz,naima fact proclaimed dead
+8 ahdia fact smoking, drinking, video games, TV; clock when over fifteen years since the parents disappeared; parentsgone act parents proclaimed dead; insurer act pays out; ahdia,grief theme inadequate remedy; ahdia fact might have gone into engineering; faraz,naima fact proclaimed dead; depressed theme
 9 firas fact started the freerunning school with his inheritance; academy fact Firas's business; firas,grief theme moved on; ahdia,firas bond envies and respects him; ahdia,worthy theme "Anything, unlike her"; ahdia,avoid theme; firas,parkour able; faraz,naima bond thought it trivial
 10 restaurant use; firas act does not show; firas fact responsible, serious, disciplined
 11 ruth,ahdia bond hug
@@ -37,9 +37,9 @@
 40 ahdia,towel use presses the wound; firas body slumps
 41 firas body unresponsive; ahdia feel panicked
 42 ahdia,ahdiaphone use hesitates to call an ambulance; ahdia feel wonders if he's a criminal
-43 ahdia fact knows a lot of movies; firas fact gym rat, professional parkour athlete, gentle soul; firasshot setup gunshot suspected; ahdia,firas bond
+43 ahdia fact knows a lot of movies; firas fact gym rat, professional parkour athlete, gentle soul; ahdia,firas bond
 44 clock when months, maybe a year, since they saw each other; ahdia,firas bond dodged his invites; ahdia,avoid theme
-45 ahdia,ahdiaphone use dials Ruth; firasshot setup; ahdia,firas fact money almost impossible to exhaust
+45 ahdia,ahdiaphone use dials Ruth; ahdia,firas fact money almost impossible to exhaust
 46 ruth,firasapt use at his place; ruth,ruthphone use
 47 ahdia act calls Ruth over; firas body bleeding badly
 49 clock when fifteen minutes later; ruth,medbag use; ruth act arrives; ruth fact doctor money
@@ -57,12 +57,12 @@
 61 ahdia feel stunned; ruth fact inventor of CR-7
 62 cr7 fact accelerates cellular repair; clock when three years in development; ruth fact laughed out of a conference; ruth,cr7 use; ruth,medicine able
 63 ahdia act asks if it's safe
-64 cr7 fact tested on tissue cultures and some animals; cr7thread setup; ruth feel hesitates
+64 cr7 fact tested on tissue cultures and some animals; ruth feel hesitates
 65 cr7 fact never tested on people
 66 cr7 fact never tested on people
 67 firas body pale, barely breathing
 68 firas body blood loss severe, shutting down; ruth act decides to use it
-69 ruth,cr7,ivline use injects it; firas act first human given CR-7; ruth,medicine able; cr7thread setup
+69 ruth,cr7,ivline use injects it; firas act first human given CR-7; ruth,medicine able
 70 ahdia act asks what it does
 71 cr7 fact about double normal healing speed; ivline use
 72 ahdia act asks what if it fails
@@ -74,7 +74,7 @@
 78 ahdia feel afraid he'll die; ruth act performs an illegal experiment; penthouse use guest bedroom
 79 clock when a Thursday night; ahdia feel wry
 81 clock when around 4 AM; ahdia,firas fact share a blood type; firas body needs blood
-82 ruth,transfusion use; ahdia,firas bond gives him blood; ahdia body needle in her arm; ahdia,firas setup shared blood; ruth,medicine able
+82 ruth,transfusion use; ahdia,firas bond gives him blood; ahdia body needle in her arm; ruth,medicine able
 83 ahdia body gave a pint, maybe two
 84 firas body stable; ruth act checks his pulse; cr7 fact working, less than hoped; clock when pulse every twenty minutes for hours
 85 ahdia act asks if he's okay
@@ -128,7 +128,7 @@
 17 restaurant use
 75 clock when how long until the results
 19 clock when any minute now
-62 ruthheld setup laughed out of a conference; instfail theme
+62 instfail theme
 30 moviedeath,finememe use
 43 crimemovies use
 74 medshows use

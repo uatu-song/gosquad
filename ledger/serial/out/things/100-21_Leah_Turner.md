@@ -13,14 +13,12 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 240 Mind | 42 |
 | 300 Uses ability | 33 |
 | 320 Parkour move | 25 |
-| 330 Hand-to-hand move | 27 |
+| 330 Hand-to-hand move | 28 |
 | 400 Speaks | 94 |
 | 500 Relationship | 53 |
-| 600 Acts | 57 |
+| 600 Acts | 58 |
 | 610 Used | 23 |
 | 620 Knows | 6 |
-| 630 Setup | 1 |
-| 640 Payoff | 1 |
 | 800 Theme | 7 |
 | 850 Holds point of view | 3 |
 | 860 Makes a joke | 35 |
@@ -249,25 +247,26 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-21.1.11.330.006 | 11:15 | double kick to the officer | Kick |
 | 100-21.1.11.330.007 | 11:15 | dragging the unsuspecting officer | Throw or takedown |
 | 100-21.1.11.330.008 | 11:15 | delivered an elbow to his face | Elbow |
-| 100-21.1.11.330.009 | 11:20 | kicked back the rolling | Kick |
-| 100-21.1.11.330.010 | 11:28 | vicious left overhand | Punch |
-| 100-21.1.11.330.011 | 11:43 | kicked the cop’s knee | Kick |
-| 100-21.1.11.330.012 | 11:50 | shoulder charged | Charge, tackle or shoulder |
-| 100-21.1.16.330.013 | 16:49 | an elbow found her ear | Elbow |
-| 100-21.1.16.330.014 | 16:49 | the training dummy left its chain | Charge, tackle or shoulder |
-| 100-21.1.16.330.015 | 16:53 | shoulder first | Charge, tackle or shoulder |
-| 100-21.1.18.330.016 | 18:103 | Two textbook strikes | Punch |
-| 100-21.1.21.330.017 | 21:253 | his wrist behind his shoulder blade | Arm lock |
-| 100-21.1.21.330.018 | 21:253 | her knee in his back | Pin or restraint |
-| 100-21.1.21.330.019 | 21:253 | She got him down | Throw or takedown |
-| 100-21.1.22.330.020 | 22:19 | put it through the eyebrow | Strike with something in the hand |
-| 100-21.1.22.330.021 | 22:29 | bare heel in the sternum | Kick |
-| 100-21.1.22.330.022 | 22:47 | second armrest already swinging | Strike with something in the hand |
-| 100-21.1.22.330.023 | 22:49 | pulled a drape down | Choke or crush |
-| 100-21.1.22.330.024 | 22:65 | got an arm around the nearest man’s throat | Choke or crush |
-| 100-21.1.22.330.025 | 22:65 | his rifle neatly into her free hand | Disarm |
-| 100-21.1.27.330.026 | 27:11 | took Ogden at the hip | Charge, tackle or shoulder |
-| 100-21.1.28.330.027 | 28:21 | half on top of her | Charge, tackle or shoulder |
+| 100-21.1.11.330.009 | 11:17 | turning him over on top of her | Grab |
+| 100-21.1.11.330.010 | 11:20 | kicked back the rolling | Kick |
+| 100-21.1.11.330.011 | 11:28 | vicious left overhand | Punch |
+| 100-21.1.11.330.012 | 11:43 | kicked the cop’s knee | Kick |
+| 100-21.1.11.330.013 | 11:50 | shoulder charged | Charge, tackle or shoulder |
+| 100-21.1.16.330.014 | 16:49 | an elbow found her ear | Elbow |
+| 100-21.1.16.330.015 | 16:49 | the training dummy left its chain | Charge, tackle or shoulder |
+| 100-21.1.16.330.016 | 16:53 | shoulder first | Charge, tackle or shoulder |
+| 100-21.1.18.330.017 | 18:103 | Two textbook strikes | Punch |
+| 100-21.1.21.330.018 | 21:253 | his wrist behind his shoulder blade | Arm lock |
+| 100-21.1.21.330.019 | 21:253 | her knee in his back | Pin or restraint |
+| 100-21.1.21.330.020 | 21:253 | She got him down | Throw or takedown |
+| 100-21.1.22.330.021 | 22:19 | put it through the eyebrow | Strike with something in the hand |
+| 100-21.1.22.330.022 | 22:29 | bare heel in the sternum | Kick |
+| 100-21.1.22.330.023 | 22:47 | second armrest already swinging | Strike with something in the hand |
+| 100-21.1.22.330.024 | 22:49 | pulled a drape down | Choke or crush |
+| 100-21.1.22.330.025 | 22:65 | got an arm around the nearest man’s throat | Choke or crush |
+| 100-21.1.22.330.026 | 22:65 | his rifle neatly into her free hand | Disarm |
+| 100-21.1.27.330.027 | 27:11 | took Ogden at the hip | Charge, tackle or shoulder |
+| 100-21.1.28.330.028 | 28:21 | half on top of her | Charge, tackle or shoulder |
 
 ## 400 Speaks
 
@@ -437,56 +436,57 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-21.1.09.600.005 | 9:29 | wins the race |  |
 | 100-21.1.09.600.006 | 9:38 | lists her sloppy passes |  |
 | 100-21.1.09.600.007 | 9:41 | names it reluctantly |  |
-| 100-21.1.09.600.008 | 9:55 | offers an explanation |  |
-| 100-21.1.09.600.009 | 9:68 | listen in | Ruth Carter |
-| 100-21.1.10.600.010 | 10:30 | run | Tess Whitford |
-| 100-21.1.10.600.011 | 10:33 | split up | Tess Whitford |
-| 100-21.1.10.600.012 | 10:39 | dogs chase her | Police dogs |
-| 100-21.1.11.600.013 | 11:7 | runs for a stash |  |
-| 100-21.1.11.600.014 | 11:8 | cut off by two blockades |  |
-| 100-21.1.11.600.015 | 11:10 | trapped by a twenty foot wall |  |
-| 100-21.1.11.600.016 | 11:17 | uses an officer as a shield |  |
-| 100-21.1.11.600.017 | 11:30 | wants out |  |
-| 100-21.1.12.600.018 | 12:21 | none can repeat it |  |
-| 100-21.1.12.600.019 | 12:35 | refuses to quit |  |
-| 100-21.1.16.600.020 | 16:47 | tries comics logic |  |
-| 100-21.1.18.600.021 | 18:29 | shows the proof |  |
-| 100-21.1.21.600.022 | 21:39 |  |  |
-| 100-21.1.21.600.023 | 21:43 | names what they want |  |
-| 100-21.1.21.600.024 | 21:47 | agrees on her terms |  |
-| 100-21.1.21.600.025 | 21:81 | cuts him off |  |
-| 100-21.1.21.600.026 | 21:85 |  |  |
-| 100-21.1.21.600.027 | 21:97 | calls it out |  |
-| 100-21.1.21.600.028 | 21:115 |  |  |
-| 100-21.1.21.600.029 | 21:147 | cover | Sophie Clement (Leah's cover) |
-| 100-21.1.21.600.030 | 21:197 | asked how |  |
-| 100-21.1.21.600.031 | 21:219 |  |  |
-| 100-21.1.21.600.032 | 21:243 | draws him on |  |
-| 100-21.1.21.600.033 | 21:249 | strikes |  |
-| 100-21.1.22.600.034 | 22:65 | takes a hostage | Leah's hostage |
-| 100-21.1.22.600.035 | 22:73 | asks for help |  |
-| 100-21.1.22.600.036 | 22:93 | pulled clear | Ben Bukowski |
-| 100-21.1.22.600.037 | 22:111 | falling | Ben Bukowski |
-| 100-21.1.22.600.038 | 22:175 | asks who |  |
-| 100-21.1.23.600.039 | 23:11 |  |  |
-| 100-21.1.23.600.040 | 23:43 | asks what's worse |  |
-| 100-21.1.23.600.041 | 23:85 |  |  |
-| 100-21.1.23.600.042 | 23:141 | asks how long |  |
-| 100-21.1.23.600.043 | 23:145 | won't let her look away |  |
-| 100-21.1.23.600.044 | 23:181 |  |  |
-| 100-21.1.25.600.045 | 25:15 |  |  |
-| 100-21.1.25.600.046 | 25:95 |  |  |
-| 100-21.1.26.600.047 | 26:29 | behind the bus |  |
-| 100-21.1.28.600.048 | 28:5 | back off | Victor Hernandez |
-| 100-21.1.28.600.049 | 28:19 | knocks her clear |  |
-| 100-21.1.28.600.050 | 28:21 | tackles Ahdia out |  |
-| 100-21.1.28.600.051 | 28:27 | draws him | Hand to hand fighting |
-| 100-21.1.28.600.052 | 28:39 | changes direction |  |
-| 100-21.1.28.600.053 | 28:53 |  |  |
-| 100-21.1.28.600.054 | 28:57 | rolls under the hand |  |
-| 100-21.1.29.600.055 | 29:43 | try to reach her | Ruth Carter |
-| 100-21.1.30.600.056 | 30:169 |  |  |
-| 100-21.1.30.600.057 | 30:299 |  |  |
+| 100-21.1.09.600.008 | 9:50 | Ruth calls her "Lea" |  |
+| 100-21.1.09.600.009 | 9:55 | offers an explanation |  |
+| 100-21.1.09.600.010 | 9:68 | listen in | Ruth Carter |
+| 100-21.1.10.600.011 | 10:30 | run | Tess Whitford |
+| 100-21.1.10.600.012 | 10:33 | split up | Tess Whitford |
+| 100-21.1.10.600.013 | 10:39 | dogs chase her | Police dogs |
+| 100-21.1.11.600.014 | 11:7 | runs for a stash |  |
+| 100-21.1.11.600.015 | 11:8 | cut off by two blockades |  |
+| 100-21.1.11.600.016 | 11:10 | trapped by a twenty foot wall |  |
+| 100-21.1.11.600.017 | 11:17 | uses an officer as a shield |  |
+| 100-21.1.11.600.018 | 11:30 | wants out |  |
+| 100-21.1.12.600.019 | 12:21 | none can repeat it |  |
+| 100-21.1.12.600.020 | 12:35 | refuses to quit |  |
+| 100-21.1.16.600.021 | 16:47 | tries comics logic |  |
+| 100-21.1.18.600.022 | 18:29 | shows the proof |  |
+| 100-21.1.21.600.023 | 21:39 |  |  |
+| 100-21.1.21.600.024 | 21:43 | names what they want |  |
+| 100-21.1.21.600.025 | 21:47 | agrees on her terms |  |
+| 100-21.1.21.600.026 | 21:81 | cuts him off |  |
+| 100-21.1.21.600.027 | 21:85 |  |  |
+| 100-21.1.21.600.028 | 21:97 | calls it out |  |
+| 100-21.1.21.600.029 | 21:115 |  |  |
+| 100-21.1.21.600.030 | 21:147 | cover | Sophie Clement (Leah's cover) |
+| 100-21.1.21.600.031 | 21:197 | asked how |  |
+| 100-21.1.21.600.032 | 21:219 |  |  |
+| 100-21.1.21.600.033 | 21:243 | draws him on |  |
+| 100-21.1.21.600.034 | 21:249 | strikes |  |
+| 100-21.1.22.600.035 | 22:65 | takes a hostage | Leah's hostage |
+| 100-21.1.22.600.036 | 22:73 | asks for help |  |
+| 100-21.1.22.600.037 | 22:93 | pulled clear | Ben Bukowski |
+| 100-21.1.22.600.038 | 22:111 | falling | Ben Bukowski |
+| 100-21.1.22.600.039 | 22:175 | asks who |  |
+| 100-21.1.23.600.040 | 23:11 |  |  |
+| 100-21.1.23.600.041 | 23:43 | asks what's worse |  |
+| 100-21.1.23.600.042 | 23:85 |  |  |
+| 100-21.1.23.600.043 | 23:141 | asks how long |  |
+| 100-21.1.23.600.044 | 23:145 | won't let her look away |  |
+| 100-21.1.23.600.045 | 23:181 |  |  |
+| 100-21.1.25.600.046 | 25:15 |  |  |
+| 100-21.1.25.600.047 | 25:95 |  |  |
+| 100-21.1.26.600.048 | 26:29 | behind the bus |  |
+| 100-21.1.28.600.049 | 28:5 | back off | Victor Hernandez |
+| 100-21.1.28.600.050 | 28:19 | knocks her clear |  |
+| 100-21.1.28.600.051 | 28:21 | tackles Ahdia out |  |
+| 100-21.1.28.600.052 | 28:27 | draws him | Hand to hand fighting |
+| 100-21.1.28.600.053 | 28:39 | changes direction |  |
+| 100-21.1.28.600.054 | 28:53 |  |  |
+| 100-21.1.28.600.055 | 28:57 | rolls under the hand |  |
+| 100-21.1.29.600.056 | 29:43 | try to reach her | Ruth Carter |
+| 100-21.1.30.600.057 | 30:169 |  |  |
+| 100-21.1.30.600.058 | 30:299 |  |  |
 
 ## 610 Used
 
@@ -526,18 +526,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-21.1.18.620.004 | 18:81 | the powers are gone |  |
 | 100-21.1.21.620.005 | 21:267 | what he is |  |
 | 100-21.1.21.620.006 | 21:281 |  |  |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-21.1.09.630.001 | 9:50 | Ruth calls her "Lea" | The Go Squad's identities are secret |
-
-## 640 Payoff
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-21.1.12.640.001 | 12:87 |  | The Go Squad's identities are secret |
 
 ## 800 Theme
 

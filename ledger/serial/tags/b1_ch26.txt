@@ -10,7 +10,7 @@
 17 ahdia act models the gown; gown use
 19 ahdia body nearly falls; gown use; ahdia act jokes
 21 philips act hand near his holster; philipsgun use; ahdia body losing blood
-23 kain know she was shot and fell three stories; ahdiashot pay; ahdiadead pay; warehouse use
+23 kain know she was shot and fell three stories; warehouse use
 25 ahdia act
 27 ahdia body barely standing; kain act
 29 squad,formation use; tess act on the bank cornice; leah act behind the bus; ben act on the fire escape; victor,rebar use; ruth,callouts able; ruth,ruthtac wear; bank,bus use; pharmacy use; squad,liebroken use won't look at Ruth; ahdia know doesn't understand it; smokebelt use
@@ -21,7 +21,7 @@
 39 ahdia,worthy theme "I'm really, really not."
 41 ahdia,worthy theme the truest thing in weeks; ahdia feel cheerful about it; clock when in weeks
 43 seed use cold; ahdia body warm pain
-45 firas,donttell use; ahdia,firas bond he said she was dead inside; ahdia feel hurt; vault use; firascar setup coming fast
+45 firas,donttell use; ahdia,firas bond he said she was dead inside; ahdia feel hurt; vault use; depressed theme
 47 ahdia act doesn't look; firascar use
 49 kain act asks what she is; gown use; ahdiadead use
 51 ahdia body cold feet, concussed; gown use
@@ -32,7 +32,7 @@
 61 timepower limit cold up the forearms, dearer each time; ahdia body; bodycost theme
 63 ahdia,timepower use moves them a few degrees; ahdia,forceamp able; ahdia act; ogden,edgar,orlansky,philips body frozen, nudged
 65 ahdia,timepower act lets go
-67 forceamp pay the four collide; ogden,edgar,philips,orlansky body knocked down; mainstreet use
+67 ogden,edgar,philips,orlansky body knocked down; mainstreet use
 69 ahdia body nose running, cold in the elbows; bodycost theme; ahdia,secrets theme doesn't look at her hand
 71 kain act swings
 73 ahdia,timepower able freeze
@@ -60,7 +60,7 @@
 117 ahdia act goes for the driver; firascar use
 119 firas act was the driver; ahdia,firas bond
 121 firas body dying in a hospital bed, she says; ahdia feel unsurprised
-123 ahdia act pulls him out; firas body lands hard; earpieces use dead earbud; donttell pay he sees her alive; gown wear; ahdia body bleeding heavily
+123 ahdia act pulls him out; firas body lands hard; earpieces use dead earbud; gown wear; ahdia body bleeding heavily
 125 ahdia,avoid theme the voiceover cuts out; ahdia,firas bond
 127 firas,ahdia bond
 129 ahdia,firas bond
@@ -70,9 +70,8 @@
 137 firas feel sorry; firas,ahdia bond apologizes; firasshot use; hospital use
 139 ahdia act
 141 ahdia,worthy theme he confirmed the case against herself; ahdia,firas bond not okay; ahdia feel hurt; firas act drove at a kaiju; clock when since she was a kid
-143 weneedtotalk setup; ahdia act
-145 weneedtotalk setup; firas act
-147 weneedtotalk setup
+143 ahdia act
+145 firas act
 149 armor1 look black plates, matte panels, worn buckles; firas,armor1 wear; armor1 fact years of use
 151 ahdia act
 153 firas,armor1 wear under his clothes, out of habit
@@ -95,8 +94,8 @@
 187 kain act; firascar use steam and glass
 189 ahdia act
 191 ahdia body breath hurts
-193 motto pay Ahdia calls it; ahdia act
-195 motto pay the squad answers; squad act drops off the roofs; bus,bank use; ahdia,squad bond
+193 ahdia act
+195 squad act drops off the roofs; bus,bank use; ahdia,squad bond
 # second pass: things on the line that the first pass left out
 57 fourtanks use
 89 philipsgun use

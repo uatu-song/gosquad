@@ -9,7 +9,8 @@ Story: lore and world history. Named code in the ledgers: THR-SINGULARITY-DOWNTO
 | 230 Body | 1 |
 | 600 Acts | 6 |
 | 610 Used | 13 |
-| 630 Setup | 1 |
+| 630 Setup planted | 2 |
+| 640 Pays off | 2 |
 
 ## 110 Named
 
@@ -56,8 +57,16 @@ Story: lore and world history. Named code in the ledgers: THR-SINGULARITY-DOWNTO
 | 730-10.1.30.610.012 | 30:291 |  |  |
 | 730-10.1.30.610.013 | 30:423 |  |  |
 
-## 630 Setup
+## 630 Setup planted
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 730-10.1.28.630.001 | 28:129 |  |  |
+| 730-10.1.28.630.001 | 28:129 | "like a heartbeat, coming up through her tailbone" |  |
+| 730-10.1.28.630.002 | 28:141 | "a point turning two feet above the crater floor" |  |
+
+## 640 Pays off
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 730-10.1.28.640.001 | 28:153 | "Then it pulled" |  |
+| 730-10.1.29.640.002 | 29:179 | "then it was not there" |  |

@@ -9,7 +9,9 @@ Tech: medical.
 | 210 Looks | 1 |
 | 310 Ability limit | 8 |
 | 610 Used | 13 |
-| 630 Setup | 1 |
+| 630 Setup planted | 4 |
+| 635 Setup returns | 3 |
+| 640 Pays off | 3 |
 
 ## 110 Named
 
@@ -62,8 +64,27 @@ Tech: medical.
 | 230-19.1.30.610.012 | 30:213 |  |  |
 | 230-19.1.30.610.013 | 30:219 |  |  |
 
-## 630 Setup
+## 630 Setup planted
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 230-19.1.20.630.001 | 20:51 | must change the isotope ratios |  |
+| 230-19.1.20.630.001 | 20:51 | "Too much could accelerate the transformation" (must change the isotope ratios) |  |
+| 230-19.1.20.630.002 | 20:59 | "it buys time" |  |
+| 230-19.1.20.630.003 | 20:89 | "Then she dies faster" |  |
+| 230-19.1.20.630.004 | 20:95 | "Every three weeks to start" |  |
+
+## 635 Setup returns
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 230-19.1.20.635.001 | 20:201 | "a vial of something pale blue" |  |
+| 230-19.1.23.635.002 | 23:91 | "a pale blue vial four hundred feet underground" |  |
+| 230-19.1.24.635.003 | 24:97 | "You need eight more doses" |  |
+
+## 640 Pays off
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 230-19.1.20.640.001 | 20:283 | "The breath went further down than it had gone in weeks" |  |
+| 230-19.1.24.640.002 | 24:117 | "The second dose, the third" |  |
+| 230-19.1.24.640.003 | 24:145 | "Maybe thirty percent total regeneration" |  |

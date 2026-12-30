@@ -54,7 +54,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.10.120.037 | 10:25 |  | Regular police officers |
 | 180-1.1.10.120.038 | 10:26 |  | Regular police officers |
 | 180-1.1.10.120.039 | 10:27 |  | Police handcuffs, Regular police officers |
-| 180-1.1.10.120.040 | 10:28 |  | Police helicopter |
+| 180-1.1.10.120.040 | 10:28 |  | How the police found the squad, Police helicopter |
 | 180-1.1.10.120.041 | 10:29 |  | Police helicopter |
 | 180-1.1.10.120.042 | 10:31 |  | Police megaphones, Police helicopter |
 | 180-1.1.10.120.043 | 10:34 |  | Police helicopter |
@@ -72,7 +72,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.10.120.055 | 10:59 |  | Police megaphones, Regular police officers |
 | 180-1.1.10.120.056 | 10:60 |  | Caledonia Police (CCPD) |
 | 180-1.1.11.120.057 | 11:6 |  | Police helicopter |
-| 180-1.1.11.120.058 | 11:8 |  | Caledonia Police (CCPD) |
+| 180-1.1.11.120.058 | 11:8 |  | Caledonia Police (CCPD), How the police found the squad |
 | 180-1.1.11.120.059 | 11:10 |  |  |
 | 180-1.1.11.120.060 | 11:11 |  | Police flashlights at the construction site and rooftop, Regular police officers |
 | 180-1.1.11.120.061 | 11:14 |  | Police flashlights at the construction site and rooftop, Regular police officers |
@@ -99,7 +99,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.11.120.082 | 11:44 |  | SWAT |
 | 180-1.1.11.120.083 | 11:45 |  | SWAT semi-automatic weapons, The SWAT guns do not fire, SWAT |
 | 180-1.1.11.120.084 | 11:46 |  | Police helmets and face masks, SWAT semi-automatic weapons, SWAT |
-| 180-1.1.11.120.085 | 11:47 |  | SWAT |
+| 180-1.1.11.120.085 | 11:47 |  | The SWAT guns do not fire, SWAT |
 | 180-1.1.11.120.086 | 11:48 |  | SWAT |
 | 180-1.1.11.120.087 | 11:49 |  | SWAT semi-automatic weapons, The SWAT guns do not fire, SWAT |
 | 180-1.1.11.120.088 | 11:50 |  | SWAT |
@@ -125,7 +125,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.14b.120.108 | 14b:219 |  | Chief John Whitford |
 | 180-1.1.14b.120.109 | 14b:223 |  | Chief John Whitford, Chief Whitford hunts the squad |
 | 180-1.1.14b.120.110 | 14b:229 |  | Chief John Whitford |
-| 180-1.1.15.120.111 | 15:5 |  | Caledonia Police (CCPD), Chief John Whitford, How Caledonia is policed |
+| 180-1.1.15.120.111 | 15:5 |  | Caledonia Police (CCPD), Chief John Whitford, How Caledonia is policed, Whitford is on Kain's payroll |
 | 180-1.1.16.120.112 | 16:9 |  | Caledonia Police (CCPD) |
 | 180-1.1.16.120.113 | 16:41 |  | Police weapons at the raid, Regular police officers |
 | 180-1.1.16.120.114 | 16:53 |  | Caledonia Police (CCPD), Police weapons at the raid, Regular police officers |
@@ -133,7 +133,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.16.120.116 | 16:83 |  | Regular police officers |
 | 180-1.1.16.120.117 | 16:139 |  | Caledonia Police (CCPD), Police weapons at the raid, The folded rifle, Regular police officers |
 | 180-1.1.16.120.118 | 16:141 |  | Regular police officers |
-| 180-1.1.17.120.119 | 17:13 |  | Chief John Whitford |
+| 180-1.1.17.120.119 | 17:13 |  | Chief John Whitford, Whitford is on Kain's payroll |
 | 180-1.1.17.120.120 | 17:15 |  | Chief John Whitford |
 | 180-1.1.17.120.121 | 17:19 |  | Chief John Whitford |
 | 180-1.1.17.120.122 | 17:21 |  | Chief John Whitford |
@@ -150,7 +150,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.17.120.133 | 17:59 |  | Chief John Whitford |
 | 180-1.1.17.120.134 | 17:61 |  | Chief John Whitford |
 | 180-1.1.17.120.135 | 17:65 |  | Chief John Whitford |
-| 180-1.1.17.120.136 | 17:67 |  | Caledonia Police (CCPD), Chief John Whitford |
+| 180-1.1.17.120.136 | 17:67 |  | Caledonia Police (CCPD), Chief John Whitford, Chief Whitford hunts the squad |
 | 180-1.1.17.120.137 | 17:69 |  | Chief John Whitford |
 | 180-1.1.17.120.138 | 17:71 |  | Caledonia Police (CCPD), Chief John Whitford |
 | 180-1.1.17.120.139 | 17:73 |  | Chief John Whitford |
@@ -178,7 +178,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.18.120.161 | 18:3 |  | Ben's precinct contact |
 | 180-1.1.18.120.162 | 18:7 |  | Ben's precinct contact |
 | 180-1.1.18.120.163 | 18:63 |  | SWAT vans and cruisers at the docks, Regular police officers, SWAT |
-| 180-1.1.18.120.164 | 18:65 |  | Caledonia Police (CCPD), Police megaphones, Regular police officers |
+| 180-1.1.18.120.164 | 18:65 |  | Caledonia Police (CCPD), Chief Whitford hunts the squad, Police megaphones, Regular police officers |
 | 180-1.1.18.120.165 | 18:71 |  | Police flashlights at the docks trap |
 | 180-1.1.18.120.166 | 18:93 |  | SWAT vans and cruisers at the docks, Regular police officers, Tanks (the four enhanced officers) |
 | 180-1.1.18.120.167 | 18:97 |  | Tanks (the four enhanced officers) |
@@ -215,7 +215,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.21.120.198 | 21:75 |  |  |
 | 180-1.1.21.120.199 | 21:77 |  |  |
 | 180-1.1.21.120.200 | 21:125 |  | Caledonia Police (CCPD) |
-| 180-1.1.21.120.201 | 21:271 |  | Chief John Whitford, Whitford is on Kain's payroll |
+| 180-1.1.21.120.201 | 21:271 |  | Chief John Whitford, Whitford is on Kain's payroll, The proof against the police |
 | 180-1.1.22.120.202 | 22:35 |  | Chief John Whitford |
 | 180-1.1.22.120.203 | 22:177 |  | Caledonia Police (CCPD), Whitford is on Kain's payroll |
 | 180-1.1.23.120.204 | 23:87 |  | Tanks (the four enhanced officers) |
@@ -236,8 +236,8 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.26.120.219 | 26:63 |  | Tanks (the four enhanced officers) |
 | 180-1.1.26.120.220 | 26:67 |  | Tanks (the four enhanced officers) |
 | 180-1.1.26.120.221 | 26:79 |  | Philips's sidearm, Tanks (the four enhanced officers) |
-| 180-1.1.26.120.222 | 26:85 |  | Philips's sidearm |
-| 180-1.1.26.120.223 | 26:87 |  | Philips's sidearm |
+| 180-1.1.26.120.222 | 26:85 |  | The SWAT guns do not fire, Philips's sidearm |
+| 180-1.1.26.120.223 | 26:87 |  | The SWAT guns do not fire, Philips's sidearm |
 | 180-1.1.26.120.224 | 26:89 |  | Philips's sidearm, Tanks (the four enhanced officers) |
 | 180-1.1.26.120.225 | 26:113 |  | Tanks (the four enhanced officers) |
 | 180-1.1.26.120.226 | 26:185 |  | Tanks (the four enhanced officers) |

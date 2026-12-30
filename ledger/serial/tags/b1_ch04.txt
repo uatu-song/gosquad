@@ -8,7 +8,7 @@
 11 firas body in a great deal of pain
 12 ahdia feel unamused
 13 ruth,firas bond takes his hand, tears; ruth feel relieved
-14 firas,ruth bond smiles, uses her callsign; ahdia,secretid setup hears "Nightingale"
+14 firas,ruth bond smiles, uses her callsign; ahdia act hears "Nightingale"
 15 ahdia feel touched; ahdia act asks for the prognosis; ruth,firas bond
 16 firas body lost a lot of blood; ruth,transfusion use credits Ahdia
 17 ahdia body bandage near the pit of her elbow; firas,ahdia bond thanks her for the blood; ahdia fact always hard to read
@@ -30,7 +30,7 @@
 33 ahdia act asks what she's writing
 34 ruth,cr7thread act proof of concept; ruth feel driven to prove it; clock when three years trying to prove it; ruth,worthy theme
 35 ahdia act asks what if he doesn't recover
-36 cr7 limit her equipment caps it; ruth,cr7thread setup needs better equipment
+36 cr7 limit her equipment caps it; ruth act needs better equipment
 37 ahdia,ruth bond hears "I did my best with what I had"; worthy theme "hoped it would be enough"
 38 ahdia feel recognizes the feeling; ahdia,worthy theme
 39 ahdia act asks why he would plan for this; ahdia,firasvig use
@@ -53,13 +53,13 @@
 56 ruth,winebottle use smashes one on the head; firas,ruth bond they fall in love; ruth act fights; firas,fighting able beats the gang in seconds; overlookgang act beaten
 57 ruth,firas bond inseparable since; ruth,armor1 use her idea; academy use; ruth,parkour able takes lessons; ruth,kravmaga,judo able learns; firas,kravmaga,judo able teaches after hours
 58 ruth act joins patrols; academy fact a recruiting station; squad,ordinary theme; clock when some time later; squad act recruits
-59 squad fact organized from reliable traceurs, works in shifts; squad act named and formed
-60 squad,secretid use codenames; clock when four years; squad,secrets theme; firas act introduced them all; rulesecret setup
+59 squad fact organized from reliable traceurs, works in shifts; squad act named and formed; teamfirst theme
+60 squad,secretid use codenames; clock when four years; squad,secrets theme; firas act introduced them all
 61 ruth fact codename Nightingale; ben,tess,victor,leah fact codenames; squad,secretid use don't know each other's names; squad act recently showed their faces
-62 firas fact never took a codename; rulesecret setup first and most important rule; firas,squad bond; firas,secrets theme
-63 ben fact ex-Marine, probably PTSD; tess fact depression; victor fact shares no reasons; leah fact anger issues; ben,tess,leah,ordinary theme patrol as an outlet; ben,marines bond; ben,fighting able; victor,secretid setup hides his reasons; ben,tess,leah body mental health
-64 ruth fact does it for the gunshot victims she couldn't save; ruleguns setup; ben fact argues for guns, never crosses the line; ruth,firas bond does it for him; ruth,patients act; ruleguns,nokill theme; ruth,nofix use
-65 ruth fact trained medic; ruth,medicine able; tess fact Ruth thinks she's an exotic dancer; tess fact bankrolls the squad hardest; squad fact mechanics and engineers; tess setup singles and footwear
+62 firas fact never took a codename; firas,squad bond; firas,secrets theme
+63 ben fact ex-Marine, probably PTSD; tess fact depression; victor fact shares no reasons; leah fact anger issues; ben,tess,leah,ordinary theme patrol as an outlet; ben,marines bond; ben,fighting able; ben,tess,leah body mental health; depressed theme
+64 ruth fact does it for the gunshot victims she couldn't save; ben fact argues for guns, never crosses the line; ruth,firas bond does it for him; ruth,patients act; ruleguns,nokill theme; ruth,nofix use
+65 ruth fact trained medic; ruth,medicine able; tess fact Ruth thinks she's an exotic dancer; tess fact bankrolls the squad hardest; squad fact mechanics and engineers
 66 squad,ordinary theme mostly helping people; ruth,catlady use got her cat down; clock when last night; ruth,stealth able stashes gear; ruth feel grateful for quiet nights; ruth,armor1,belt use
 67 squad,gangs use; ruth feel "I feel really bad for them"
 say 48 ruth

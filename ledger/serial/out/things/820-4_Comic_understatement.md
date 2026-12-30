@@ -33,7 +33,7 @@ Craft: humor.
 | 820-4.1.14a.650.021 | 14a:63 | artifact-shaped hole | The narration, as a joke teller |
 | 820-4.1.14b.650.022 | 14b:69 | Oops | Ahdia Bacchus |
 | 820-4.1.14b.650.023 | 14b:87 | Oh that’s way better | Ahdia Bacchus |
-| 820-4.1.15.650.024 | 15:223 | deeply weird | Ahdia Bacchus |
+| 820-4.1.15.650.024 | 15:227 | deeply weird | Ahdia Bacchus |
 | 820-4.1.16.650.025 | 16:23 | a ceiling he had no business reaching | The narration, as a joke teller |
 | 820-4.1.16.650.026 | 16:49 | left its chain and met a wall | The narration, as a joke teller |
 | 820-4.1.16.650.027 | 16:79 | almost respectable | The narration, as a joke teller |

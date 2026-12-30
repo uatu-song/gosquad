@@ -4,10 +4,10 @@ Props: personal and household.
 
 | Concept | Book 1 count |
 |---|---|
-| 630 Setup | 1 |
+| 610 Used | 1 |
 
-## 630 Setup
+## 610 Used
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 350-85.1.20.630.001 | 20:21 | kept ready for her |  |
+| 350-85.1.20.610.001 | 20:21 | kept ready for her |  |

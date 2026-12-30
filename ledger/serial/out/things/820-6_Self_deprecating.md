@@ -62,15 +62,15 @@ Craft: humor.
 | 820-6.1.15.650.050 | 15:67 | used to throw pillows at me | Dr. Ryu Matsuda |
 | 820-6.1.15.650.051 | 15:75 | eight if you count the time I fell asleep | Dr. Ryu Matsuda |
 | 820-6.1.15.650.052 | 15:79 | only forty-seven slides | Dr. Ryu Matsuda |
-| 820-6.1.15.650.053 | 15:203 | anime at 4 AM | Ahdia Bacchus |
-| 820-6.1.15.650.054 | 15:209 | I don’t have that authority | Dr. Ryu Matsuda |
-| 820-6.1.15.650.055 | 15:237 | Sort of | Dr. Ryu Matsuda |
-| 820-6.1.15.650.056 | 15:241 | about to brood on a rooftop | Ahdia Bacchus |
-| 820-6.1.15.650.057 | 15:261 | I look ridiculous | Ahdia Bacchus |
-| 820-6.1.15.650.058 | 15:289 | training montages | Ahdia Bacchus |
-| 820-6.1.15.650.059 | 15:297 | My penthouse has excellent TV | Ahdia Bacchus |
-| 820-6.1.15.650.060 | 15:315 | Freeze Frame | Dr. Ryu Matsuda |
-| 820-6.1.15.650.061 | 15:337 | uniquely qualified to certify | The narration, as a joke teller |
+| 820-6.1.15.650.053 | 15:207 | anime at 4 AM | Ahdia Bacchus |
+| 820-6.1.15.650.054 | 15:213 | I don’t have that authority | Dr. Ryu Matsuda |
+| 820-6.1.15.650.055 | 15:241 | Sort of | Dr. Ryu Matsuda |
+| 820-6.1.15.650.056 | 15:245 | about to brood on a rooftop | Ahdia Bacchus |
+| 820-6.1.15.650.057 | 15:265 | I look ridiculous | Ahdia Bacchus |
+| 820-6.1.15.650.058 | 15:293 | training montages | Ahdia Bacchus |
+| 820-6.1.15.650.059 | 15:301 | My penthouse has excellent TV | Ahdia Bacchus |
+| 820-6.1.15.650.060 | 15:319 | Freeze Frame | Dr. Ryu Matsuda |
+| 820-6.1.15.650.061 | 15:341 | uniquely qualified to certify | The narration, as a joke teller |
 | 820-6.1.16.650.062 | 16:17 | the man behind the curtain | The narration, as a joke teller |
 | 820-6.1.16.650.063 | 16:39 | Much sweatier | Ahdia Bacchus |
 | 820-6.1.20.650.064 | 20:13 | my mouth tries to catch up | Dr. Ryu Matsuda |

@@ -1,42 +1,42 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 22729. Things: 1126.
+Chapters coded: 31 of 31 (all). Rows: 23539. Things: 1225.
 
 ## By chapter
 
 | Chapter | Paragraphs | Coded by hand | Uncoded | Rows | Humor, device, point-of-view and action rows |
 |---|---|---|---|---|---|
-| 1 | 74 | 73 | 0 | 410 | 258 |
-| 2 | 93 | 93 | 0 | 548 | 221 |
-| 3 | 80 | 80 | 0 | 471 | 269 |
-| 4 | 63 | 63 | 0 | 420 | 186 |
-| 5 | 76 | 75 | 0 | 451 | 212 |
+| 1 | 74 | 73 | 0 | 406 | 258 |
+| 2 | 93 | 93 | 0 | 523 | 221 |
+| 3 | 80 | 80 | 0 | 465 | 269 |
+| 4 | 63 | 63 | 0 | 414 | 186 |
+| 5 | 76 | 75 | 0 | 442 | 212 |
 | 6 | 39 | 39 | 0 | 240 | 163 |
-| 7 | 67 | 67 | 0 | 348 | 250 |
-| 8 | 36 | 36 | 0 | 161 | 42 |
-| 9 | 76 | 75 | 0 | 447 | 148 |
-| 10 | 57 | 57 | 0 | 365 | 161 |
-| 11 | 48 | 48 | 0 | 310 | 203 |
-| 12 | 93 | 93 | 0 | 560 | 192 |
-| 13 | 123 | 123 | 0 | 642 | 313 |
+| 7 | 67 | 67 | 0 | 346 | 250 |
+| 8 | 36 | 36 | 0 | 146 | 42 |
+| 9 | 76 | 75 | 0 | 444 | 148 |
+| 10 | 57 | 57 | 0 | 361 | 161 |
+| 11 | 48 | 48 | 0 | 312 | 206 |
+| 12 | 93 | 93 | 0 | 540 | 192 |
+| 13 | 123 | 123 | 0 | 634 | 313 |
 | 14a | 62 | 62 | 0 | 321 | 259 |
-| 14b | 115 | 115 | 0 | 740 | 294 |
-| 15 | 166 | 166 | 0 | 800 | 323 |
-| 16 | 74 | 74 | 0 | 517 | 254 |
-| 17 | 153 | 153 | 0 | 766 | 175 |
-| 18 | 84 | 84 | 0 | 478 | 156 |
-| 19 | 100 | 100 | 0 | 519 | 156 |
-| 20 | 145 | 145 | 0 | 668 | 146 |
-| 21 | 139 | 139 | 0 | 896 | 381 |
-| 22 | 96 | 96 | 0 | 606 | 340 |
-| 23 | 115 | 115 | 0 | 691 | 124 |
-| 24 | 84 | 84 | 0 | 424 | 127 |
-| 25 | 49 | 49 | 0 | 287 | 123 |
-| 26 | 98 | 98 | 0 | 487 | 300 |
-| 27 | 28 | 28 | 0 | 216 | 128 |
-| 28 | 85 | 85 | 0 | 348 | 103 |
-| 29 | 98 | 98 | 0 | 323 | 95 |
-| 30 | 223 | 223 | 0 | 1084 | 312 |
+| 14b | 115 | 115 | 0 | 715 | 294 |
+| 15 | 168 | 168 | 0 | 807 | 332 |
+| 16 | 74 | 74 | 0 | 502 | 254 |
+| 17 | 153 | 153 | 0 | 746 | 175 |
+| 18 | 84 | 84 | 0 | 462 | 156 |
+| 19 | 100 | 100 | 0 | 509 | 156 |
+| 20 | 145 | 145 | 0 | 658 | 146 |
+| 21 | 139 | 139 | 0 | 879 | 381 |
+| 22 | 96 | 96 | 0 | 591 | 340 |
+| 23 | 115 | 115 | 0 | 679 | 124 |
+| 24 | 84 | 84 | 0 | 411 | 127 |
+| 25 | 49 | 49 | 0 | 283 | 123 |
+| 26 | 98 | 98 | 0 | 478 | 300 |
+| 27 | 28 | 28 | 0 | 212 | 128 |
+| 28 | 85 | 85 | 0 | 343 | 103 |
+| 29 | 98 | 98 | 0 | 320 | 95 |
+| 30 | 223 | 223 | 0 | 1057 | 312 |
 
 ## Whose point of view, by chapter
 
@@ -59,7 +59,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 13 | Ahdia Bacchus 123 |
 | 14a | Ahdia Bacchus 62 |
 | 14b | Ahdia Bacchus 115 |
-| 15 | Ahdia Bacchus 166 |
+| 15 | Ahdia Bacchus 168 |
 | 16 | Ahdia Bacchus 74 |
 | 17 | Harding Kain 153 |
 | 18 | Ruth Carter 84 |
@@ -75,14 +75,14 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 28 | Ahdia Bacchus 85 |
 | 29 | Ahdia Bacchus 98 |
 | 30 | Ahdia Bacchus 63, Ruth Carter 52, Harding Kain 45, Dr. Ryu Matsuda 43, the narrator 20 |
-| **Book 1** | Ahdia Bacchus 1241, Ruth Carter 699, Tess Whitford 250, Harding Kain 226, Firas Bacchus 164, the narrator 138, Dr. Ryu Matsuda 43, Leah Turner 29, Faraz Bacchus 19, Victor Hernandez 15, Naima Bacchus 13, The mugged woman 2 |
+| **Book 1** | Ahdia Bacchus 1243, Ruth Carter 699, Tess Whitford 250, Harding Kain 226, Firas Bacchus 164, the narrator 138, Dr. Ryu Matsuda 43, Leah Turner 29, Faraz Bacchus 19, Victor Hernandez 15, Naima Bacchus 13, The mugged woman 2 |
 
 ## 100 People, one number each, named or not (thugs, bystanders, voices)
 
-| Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 220 Wears | 230 Body | 240 Mind | 300 Uses ability | 310 Ability limit | 320 Parkour move | 330 Hand-to-hand move | 400 Speaks | 500 Relationship | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff | 800 Theme | 850 Holds point of view | 860 Makes a joke | 870 Makes a pop culture reference |
+| Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 220 Wears | 230 Body | 240 Mind | 300 Uses ability | 310 Ability limit | 320 Parkour move | 330 Hand-to-hand move | 400 Speaks | 500 Relationship | 600 Acts | 610 Used | 620 Knows | 630 Setup planted | 635 Setup returns | 800 Theme | 850 Holds point of view | 860 Makes a joke | 870 Makes a pop culture reference |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100-1 | Firas Bacchus | 1:14 | 17 | 204 | 33 | 10 | 7 | 70 | 53 | 20 | 2 | 25 | 7 | 116 | 131 | 90 | 38 | 4 | 6 | 1 | 26 | 7 | 34 |  |
-| 100-2 | Ruth Carter | 1:19 | 32 | 392 | 40 | 9 | 11 | 36 | 98 | 65 |  | 16 | 8 | 323 | 137 | 207 | 56 | 55 | 5 | 2 | 65 | 25 | 45 |  |
+| 100-1 | Firas Bacchus | 1:14 | 17 | 204 | 33 | 10 | 7 | 70 | 53 | 20 | 2 | 25 | 7 | 116 | 131 | 91 | 38 | 4 |  |  | 26 | 7 | 34 |  |
+| 100-2 | Ruth Carter | 1:19 | 32 | 392 | 40 | 9 | 11 | 36 | 98 | 65 |  | 16 | 8 | 323 | 137 | 208 | 56 | 55 |  |  | 65 | 25 | 45 |  |
 | 100-3 | Carl Tucker | 1:6 |  | 3 |  |  |  |  |  |  |  |  |  | 8 | 1 | 3 | 1 |  |  |  | 2 |  | 5 |  |
 | 100-4 | The influencer who named the Go Squad | 1:13 |  |  | 1 |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |
 | 100-5 | The mugged woman | 1:37 | 1 |  |  |  |  |  | 7 |  |  |  |  | 3 | 1 | 3 |  |  |  |  |  | 1 | 1 |  |
@@ -90,20 +90,20 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-7 | Left mugger | 1:39 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 6 |  |  |  |  |  |  |  |  |
 | 100-8 | Right mugger | 1:39 | 1 |  |  |  |  | 1 |  |  |  |  | 1 |  |  | 5 |  |  |  |  |  |  |  |  |
 | 100-9 | The old lady with the cat | 1:71 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |  |
-| 100-10 | Faraz Bacchus | 2:5 | 1 | 26 | 7 |  |  |  | 1 | 3 |  |  |  | 20 | 19 | 11 | 6 |  | 3 |  |  | 2 | 7 |  |
-| 100-11 | Naima Bacchus | 2:5 | 2 | 21 | 8 | 2 | 1 |  | 3 | 2 |  |  |  | 15 | 16 | 10 | 5 | 1 | 3 |  | 5 | 1 | 5 |  |
-| 100-12 | Ahdia Bacchus | 2:5 | 33 | 311 | 56 | 22 | 28 | 177 | 236 | 71 | 7 | 11 | 13 | 343 | 197 | 259 | 44 | 54 | 16 | 1 | 166 | 28 | 109 | 85 |
+| 100-10 | Faraz Bacchus | 2:5 | 1 | 26 | 7 |  |  |  | 1 | 3 |  |  |  | 20 | 19 | 12 | 6 |  |  |  |  | 2 | 7 |  |
+| 100-11 | Naima Bacchus | 2:5 | 2 | 21 | 8 | 2 | 1 |  | 3 | 2 |  |  |  | 15 | 16 | 11 | 5 | 1 |  |  | 5 | 1 | 5 |  |
+| 100-12 | Ahdia Bacchus | 2:5 | 33 | 311 | 57 | 22 | 28 | 177 | 237 | 71 | 7 | 11 | 13 | 344 | 197 | 264 | 44 | 54 |  |  | 166 | 28 | 111 | 85 |
 | 100-13 | The Bacchus children's nanny | 2:8 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
-| 100-14 | The chosen one of the legend | 2:11 |  | 6 | 2 |  |  | 1 |  | 2 |  |  |  |  |  |  | 1 |  | 1 |  | 2 |  |  |  |
-| 100-15 | The person who sent the Bacchuses to Montana | 2:70 |  |  | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |
-| 100-16 | Ben Bukowski | 4:27 | 23 | 122 | 10 | 1 | 2 | 10 | 14 | 22 |  | 12 | 10 | 72 | 16 | 53 | 14 | 6 | 1 | 1 | 5 |  | 14 |  |
+| 100-14 | The chosen one of the legend | 2:11 |  | 6 | 2 |  |  | 1 |  | 2 |  |  |  |  |  |  | 1 |  |  |  | 2 |  |  |  |
+| 100-15 | The person who sent the Bacchuses to Montana | 2:70 |  |  | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |
+| 100-16 | Ben Bukowski | 4:27 | 23 | 122 | 10 | 1 | 2 | 10 | 14 | 22 |  | 12 | 10 | 72 | 16 | 54 | 14 | 6 |  |  | 5 |  | 14 |  |
 | 100-17 | The person beaten in the park | 4:48 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
 | 100-18 | Leader of the Overlook gang | 4:54 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
-| 100-19 | Tess Whitford | 4:61 | 25 | 169 | 24 | 6 | 4 | 19 | 44 | 22 | 3 | 16 | 12 | 93 | 43 | 54 | 29 | 14 | 1 | 1 | 26 | 5 | 30 |  |
-| 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 |  | 23 | 29 | 19 | 1 | 4 | 25 | 81 | 29 | 44 | 23 | 2 | 1 | 1 | 6 | 1 | 25 |  |
-| 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 27 | 94 | 53 | 57 | 23 | 6 | 1 | 1 | 7 | 3 | 35 |  |
-| 100-22 | Dr. Jericho | 5:14 | 4 | 29 | 7 | 2 | 5 | 7 | 7 |  |  |  |  | 24 | 1 | 12 |  | 5 |  |  |  |  | 1 |  |
-| 100-23 | Harding Kain | 5:27 | 14 | 152 | 22 | 16 | 6 | 29 | 35 | 7 |  |  | 7 | 111 | 14 | 98 | 32 | 25 | 8 | 1 | 26 | 3 | 15 |  |
+| 100-19 | Tess Whitford | 4:61 | 25 | 169 | 24 | 6 | 4 | 19 | 44 | 22 | 3 | 16 | 12 | 93 | 43 | 55 | 29 | 14 |  |  | 26 | 5 | 30 |  |
+| 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 | 1 | 23 | 29 | 19 | 1 | 4 | 25 | 81 | 29 | 44 | 23 | 2 |  |  | 6 | 1 | 25 |  |
+| 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 28 | 94 | 53 | 58 | 23 | 6 |  |  | 7 | 3 | 35 |  |
+| 100-22 | Dr. Jericho | 5:14 | 4 | 30 | 9 | 2 | 5 | 7 | 7 |  |  |  |  | 24 | 1 | 12 | 1 | 5 |  |  |  |  | 1 |  |
+| 100-23 | Harding Kain | 5:27 | 14 | 153 | 22 | 16 | 6 | 29 | 35 | 7 |  |  | 7 | 111 | 14 | 104 | 33 | 25 |  |  | 26 | 3 | 15 |  |
 | 100-24 | The man with the shotgun at the trapdoor | 5:36 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |  |
 | 100-25 | The warehouse guard with the handgun | 6:41 | 2 |  |  | 2 | 1 | 1 |  |  |  |  |  | 5 |  | 4 | 4 |  |  |  |  |  |  |  |
 | 100-26 | Kain's man who knocks Ruth out | 7:30 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |
@@ -112,7 +112,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-29 | The guard Gloom Girl flips | 7:65 | 1 |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-30 | First guard Battlea knocks out | 7:66 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-31 | Second guard Battlea knocks out | 7:66 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-32 | Chief John Whitford | 9:11 | 3 | 24 | 5 | 2 |  |  | 8 |  |  |  |  | 35 | 10 | 21 | 8 | 6 | 1 |  | 4 |  | 7 |  |
+| 100-32 | Chief John Whitford | 9:11 | 3 | 24 | 5 | 2 |  |  | 8 |  |  |  |  | 35 | 10 | 21 | 8 | 6 |  |  | 4 |  | 7 |  |
 | 100-33 | Driver-side officer at the minivan stop | 9:63 | 2 |  |  |  |  | 2 |  |  |  |  | 2 | 8 |  | 11 | 1 |  |  |  | 1 |  | 1 |  |
 | 100-34 | Passenger-side officer at the minivan stop | 9:63 | 2 |  |  |  |  | 2 |  |  |  |  | 1 |  |  | 4 | 2 |  |  |  |  |  |  |  |
 | 100-35 | The minivan driver | 9:63 | 2 |  |  |  |  |  | 2 |  |  |  |  | 7 | 2 | 6 |  |  |  |  |  |  |  |  |
@@ -135,8 +135,8 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-52 | SWAT officer knocked through the ledge with him | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-53 | SWAT officer Crimson uppercuts | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-54 | TV news anchor | 12:13 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |
-| 100-55 | Director Harriet Bourn | 13:9 | 11 | 120 | 10 | 10 |  |  | 6 |  |  |  |  | 163 | 9 | 127 | 9 | 21 | 3 |  | 7 |  | 19 |  |
-| 100-56 | Colonel Bentley Mack | 13:9 | 9 | 37 | 1 | 7 | 1 |  | 7 |  | 1 |  |  | 36 | 5 | 24 | 3 | 7 | 1 |  | 1 |  | 11 |  |
+| 100-55 | Director Harriet Bourn | 13:9 | 11 | 120 | 10 | 10 |  |  | 6 |  |  |  |  | 163 | 9 | 127 | 9 | 21 |  |  | 7 |  | 19 |  |
+| 100-56 | Colonel Bentley Mack | 13:9 | 9 | 37 | 1 | 7 | 1 |  | 7 |  | 1 |  |  | 36 | 5 | 25 | 3 | 7 |  |  | 1 |  | 11 |  |
 | 100-57 | CADENS janitor | 14a:39 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-58 | Man checking an expensive watch | 14a:67 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-59 | Woman in the arguing couple | 14a:67 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -145,8 +145,8 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-62 | Ahdia's doorman | 14a:85 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-63 | Ruth's lobby guard | 14b:59 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-64 | Community center janitor | 14b:63 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-65 | The woman scratched out of Victor's wedding photo | 14b:63 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-66 | Dr. Ryu Matsuda | 15:55 | 8 | 60 | 14 | 11 | 6 | 4 | 37 | 6 |  |  |  | 156 | 33 | 81 | 23 | 22 | 3 |  | 2 | 1 | 30 |  |
+| 100-65 | The woman scratched out of Victor's wedding photo | 14b:63 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
+| 100-66 | Dr. Ryu Matsuda | 15:55 | 8 | 60 | 14 | 11 | 6 | 4 | 37 | 6 |  |  |  | 157 | 33 | 82 | 23 | 22 |  |  | 2 | 1 | 30 |  |
 | 100-67 | Ryu's last roommate | 15:67 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-68 | The officer who aims at the kids | 16:53 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
 | 100-69 | The officer whose rifle Victor folds | 16:67 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
@@ -156,11 +156,11 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-73 | Reed, Kain's aide | 17:7 | 2 | 8 | 1 |  |  |  | 2 |  |  |  |  | 7 | 2 | 5 |  | 1 |  |  |  |  |  |  |
 | 100-74 | Kain's grandfather | 17:11 |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-75 | Kain's father | 17:11 |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-76 | The Secretary of Defense | 17:35 |  | 5 |  |  |  |  | 1 |  |  |  |  |  | 1 | 1 | 3 |  | 1 |  |  |  |  |  |
+| 100-76 | The Secretary of Defense | 17:35 |  | 5 |  |  |  |  | 1 |  |  |  |  |  | 1 | 1 | 3 |  | 1 | 1 |  |  |  |  |
 | 100-77 | The chief of surgery Ruth crossed | 17:99 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  |
 | 100-78 | First vault guard | 17:173 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
 | 100-79 | Second vault guard | 17:173 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
-| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 17:249 | 2 |  | 4 | 2 | 1 |  |  |  |  |  |  | 31 | 4 | 23 |  | 9 | 6 |  | 1 |  |  |  |
+| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 17:249 | 2 |  | 4 | 2 | 1 |  |  |  |  |  |  | 31 | 4 | 27 |  | 9 |  |  | 1 |  |  |  |
 | 100-81 | Ben's precinct contact | 18:3 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-82 | Megaphone voice at the docks trap | 18:65 |  |  |  | 1 |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |
 | 100-83 | The officer the Tank throws | 18:93 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -220,7 +220,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 180-1 | THE POLICE, everything | 1:9 | 101 | 244 |
 | 180-2 | Street criminals and gangs | 1:16 | 14 | 25 |
 | 180-3 | Kain's hired muscle at the docks | 5:14 | 11 | 30 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 5:14 | 5 | 206 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 5:14 | 5 | 210 |
 | 180-5 | Regular police officers | 9:63 |  | 47 |
 | 180-6 | Police helicopter | 10:28 |  | 13 |
 | 180-7 | Police dogs | 10:39 |  | 3 |
@@ -233,141 +233,142 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 ## 190 Groups with no countable members (crowds, squads of police)
 
-| Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 230 Body | 240 Mind | 600 Acts | 610 Used | 630 Setup | 800 Theme |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 190-1 | Caledonia's gangs | 1:16 |  |  | 1 |  |  |  |  | 2 |  |  |
-| 190-2 | Army personnel at the airport | 2:9 |  |  |  |  |  |  |  | 1 |  |  |
-| 190-3 | The King's prophets | 2:11 |  | 1 |  |  |  |  |  |  |  |  |
-| 190-4 | The attackers in the park | 4:48 |  |  |  |  |  |  | 1 |  |  |  |
-| 190-5 | The Overlook gang | 4:54 |  |  |  |  |  |  | 2 |  |  |  |
-| 190-6 | Ruth's trauma patients | 4:64 |  |  |  |  |  |  | 1 |  |  |  |
-| 190-7 | Kain's men at the docks | 5:14 | 2 |  |  | 2 | 4 |  | 5 | 2 |  |  |
-| 190-8 | The muscle heads who wheel in the box | 5:32 |  |  |  |  |  |  | 2 |  |  |  |
-| 190-9 | The people of Caledonia | 9:11 |  |  |  |  |  | 2 |  |  |  |  |
-| 190-10 | Police on the bridge | 10:54 | 1 |  |  |  |  |  | 1 |  |  |  |
-| 190-11 | Police at the construction site | 11:11 | 1 |  |  |  | 1 |  | 3 |  |  | 1 |
-| 190-12 | SWAT team on the rooftop | 11:39 | 1 |  |  |  |  | 1 | 3 | 1 |  |  |
-| 190-13 | The previous Temporalists | 13:127 |  |  | 1 |  |  |  |  |  |  |  |
-| 190-14 | Ahdia's therapists | 13:231 |  |  |  |  |  |  |  | 1 |  |  |
-| 190-15 | Searchers and rangers in Montana | 14a:17 |  |  |  |  |  |  |  | 1 |  |  |
-| 190-16 | CADENS staff | 14a:41 |  |  |  |  |  |  | 1 |  |  |  |
-| 190-17 | Bystanders on Ahdia's run home | 14a:69 |  |  |  |  |  |  | 1 |  |  |  |
-| 190-18 | CADENS operatives by codename | 15:311 |  | 1 |  |  |  |  |  | 1 |  |  |
-| 190-19 | The five officers at the community center raid | 16:41 | 1 |  |  |  | 2 |  | 1 |  |  |  |
-| 190-20 | Kids and organizers at the community center | 16:53 | 2 |  |  |  |  |  | 1 | 2 |  |  |
-| 190-21 | Go Squad's online followers | 16:155 |  |  |  |  |  |  | 1 |  |  |  |
-| 190-22 | People with titles who study the videos | 16:157 |  |  |  |  |  |  |  |  | 1 |  |
-| 190-23 | Diamond miners and strikers | 17:11 |  |  |  |  |  |  |  | 1 |  |  |
-| 190-24 | The grandfather's union men | 17:173 |  |  | 1 |  |  |  |  |  |  |  |
-| 190-25 | Private collectors who funded the Maghreb dig | 17:185 |  |  |  |  |  |  |  | 1 |  |  |
-| 190-26 | Kain's engineers | 17:249 |  |  |  |  |  |  |  | 1 |  |  |
-| 190-27 | Police and SWAT at the docks trap | 18:63 | 1 |  |  |  |  |  | 1 |  |  |  |
-| 190-28 | Donors and politicians at the gala | 21:27 |  |  |  |  |  |  |  | 1 |  |  |
-| 190-29 | The four cooks | 21:163 | 1 |  |  |  |  |  |  |  |  |  |
-| 190-30 | Caterers at the mansion | 21:207 | 1 |  |  |  |  |  |  | 1 |  |  |
-| 190-31 | Kain's mansion guards | 21:273 | 2 |  |  |  |  | 1 | 8 |  |  |  |
-| 190-32 | Transport cockpit crew | 23:57 |  |  |  |  |  |  |  | 1 |  |  |
-| 190-33 | The four enhanced officers | 23:87 | 1 | 1 |  | 3 | 4 |  | 1 | 4 |  |  |
-| 190-34 | CADENS gallery console staff | 23:179 | 1 |  |  |  |  |  | 2 |  |  |  |
-| 190-35 | The three people lost on Main Street | 23:201 |  |  |  |  | 1 |  |  |  |  |  |
-| 190-36 | Civilians on Main Street | 24:161 | 1 |  |  |  |  |  | 1 |  |  |  |
-| 190-37 | Mack's twenty operatives | 28:83 | 2 |  |  | 1 |  |  | 6 |  |  |  |
-| 190-38 | The two men who sign for the armor cases | 30:129 |  |  |  |  |  |  |  | 1 |  |  |
-| 190-39 | The three muggers | 30:337 |  |  |  |  |  |  |  | 1 |  |  |
-| 190-40 | Kain's aides | 30:379 | 1 |  |  |  |  |  | 1 |  |  |  |
-| 190-41 | The other Kain copies in the tanks | 30:387 |  |  |  | 1 | 2 |  |  |  |  |  |
+| Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 230 Body | 240 Mind | 600 Acts | 610 Used | 800 Theme |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 190-1 | Caledonia's gangs | 1:16 |  |  | 1 |  |  |  |  | 2 |  |
+| 190-2 | Army personnel at the airport | 2:9 |  |  |  |  |  |  |  | 1 |  |
+| 190-3 | The King's prophets | 2:11 |  | 1 |  |  |  |  |  |  |  |
+| 190-4 | The attackers in the park | 4:48 |  |  |  |  |  |  | 1 |  |  |
+| 190-5 | The Overlook gang | 4:54 |  |  |  |  |  |  | 2 |  |  |
+| 190-6 | Ruth's trauma patients | 4:64 |  |  |  |  |  |  | 1 |  |  |
+| 190-7 | Kain's men at the docks | 5:14 | 2 |  |  | 2 | 4 |  | 5 | 2 |  |
+| 190-8 | The muscle heads who wheel in the box | 5:32 |  |  |  |  |  |  | 2 |  |  |
+| 190-9 | The people of Caledonia | 9:11 |  |  |  |  |  | 2 |  |  |  |
+| 190-10 | Police on the bridge | 10:54 | 1 |  |  |  |  |  | 1 |  |  |
+| 190-11 | Police at the construction site | 11:11 | 1 |  |  |  | 1 |  | 3 |  | 1 |
+| 190-12 | SWAT team on the rooftop | 11:39 | 1 |  |  |  |  | 1 | 3 | 1 |  |
+| 190-13 | The previous Temporalists | 13:127 |  |  | 1 |  |  |  |  |  |  |
+| 190-14 | Ahdia's therapists | 13:231 |  |  |  |  |  |  |  | 1 |  |
+| 190-15 | Searchers and rangers in Montana | 14a:17 |  |  |  |  |  |  |  | 1 |  |
+| 190-16 | CADENS staff | 14a:41 |  |  |  |  |  |  | 1 |  |  |
+| 190-17 | Bystanders on Ahdia's run home | 14a:69 |  |  |  |  |  |  | 1 |  |  |
+| 190-18 | CADENS operatives by codename | 15:315 |  | 1 |  |  |  |  |  | 1 |  |
+| 190-19 | The five officers at the community center raid | 16:41 | 1 |  |  |  | 2 |  | 1 |  |  |
+| 190-20 | Kids and organizers at the community center | 16:53 | 2 |  |  |  |  |  | 1 | 2 |  |
+| 190-21 | Go Squad's online followers | 16:155 |  |  |  |  |  |  | 1 |  |  |
+| 190-22 | People with titles who study the videos | 16:157 |  |  |  |  |  |  | 1 |  |  |
+| 190-23 | Diamond miners and strikers | 17:11 |  |  |  |  |  |  |  | 1 |  |
+| 190-24 | The grandfather's union men | 17:173 |  |  | 1 |  |  |  |  |  |  |
+| 190-25 | Private collectors who funded the Maghreb dig | 17:185 |  |  |  |  |  |  |  | 1 |  |
+| 190-26 | Kain's engineers | 17:249 |  |  |  |  |  |  |  | 1 |  |
+| 190-27 | Police and SWAT at the docks trap | 18:63 | 1 |  |  |  |  |  | 1 |  |  |
+| 190-28 | Donors and politicians at the gala | 21:27 |  |  |  |  |  |  |  | 1 |  |
+| 190-29 | The four cooks | 21:163 | 1 |  |  |  |  |  |  |  |  |
+| 190-30 | Caterers at the mansion | 21:207 | 1 |  |  |  |  |  |  | 1 |  |
+| 190-31 | Kain's mansion guards | 21:273 | 2 |  |  |  |  | 1 | 8 |  |  |
+| 190-32 | Transport cockpit crew | 23:57 |  |  |  |  |  |  |  | 1 |  |
+| 190-33 | The four enhanced officers | 23:87 | 1 | 1 |  | 3 | 4 |  | 1 | 4 |  |
+| 190-34 | CADENS gallery console staff | 23:179 | 1 |  |  |  |  |  | 2 |  |  |
+| 190-35 | The three people lost on Main Street | 23:201 |  |  |  |  | 1 |  |  |  |  |
+| 190-36 | Civilians on Main Street | 24:161 | 1 |  |  |  |  |  | 1 |  |  |
+| 190-37 | Mack's twenty operatives | 28:83 | 2 |  |  | 1 |  |  | 6 |  |  |
+| 190-38 | The two men who sign for the armor cases | 30:129 |  |  |  |  |  |  |  | 1 |  |
+| 190-39 | The three muggers | 30:337 |  |  |  |  |  |  |  | 1 |  |
+| 190-40 | Kain's aides | 30:379 | 1 |  |  |  |  |  | 1 |  |  |
+| 190-41 | The other Kain copies in the tanks | 30:387 |  |  |  | 1 | 2 |  |  |  |  |
 
 ## 195 Beings that are not people
 
-| Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 230 Body | 400 Speaks | 500 Relationship | 600 Acts | 610 Used | 630 Setup |
+| Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 230 Body | 400 Speaks | 500 Relationship | 600 Acts | 610 Used | 630 Setup planted |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 195-1 | The old lady's cat | 1:71 |  |  |  |  |  |  |  | 2 |  |  |
 | 195-2 | Police dogs | 10:39 |  |  |  |  |  |  |  | 1 | 2 |  |
 | 195-3 | The dog frozen mid-bark | 14a:67 | 1 |  |  |  | 1 |  |  |  |  |  |
 | 195-4 | The gull at the edge of the freeze | 19:17 | 1 | 1 |  |  |  |  |  |  | 1 |  |
 | 195-5 | The pigeon in the dream | 24:3 | 1 | 2 |  |  |  |  |  | 1 |  |  |
-| 195-6 | The old, curious thing in the dream hallway | 24:33 | 1 |  |  | 1 |  |  |  | 1 |  | 1 |
-| 195-7 | The cold voice that says "Wake up" | 24:37 | 1 |  |  | 1 |  | 1 |  | 1 |  | 1 |
+| 195-6 | The old, curious thing in the dream hallway | 24:33 | 1 |  |  | 1 |  |  |  | 1 |  |  |
+| 195-7 | The cold voice that says "Wake up" | 24:37 | 1 |  |  | 1 |  | 1 |  | 1 |  | 2 |
 | 195-8 | Bellatrix | 29:121 | 1 | 2 | 1 | 1 |  |  | 2 | 2 | 2 |  |
 
 ## 210 Tech: FAERIS and its parts
 
-| Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 240 Mind | 300 Uses ability | 400 Speaks | 500 Relationship | 600 Acts | 610 Used | 630 Setup | 800 Theme | 860 Makes a joke |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 210-1 | FAERIS drone (the unit that tracks Ahdia) | 12:143 | 7 |  | 1 | 2 |  | 3 |  | 2 | 5 | 16 | 1 | 1 |  |
-| 210-2 | FAERIS | 12:143 |  | 33 | 4 |  |  | 1 | 10 |  | 13 | 13 |  |  | 1 |
-| 210-3 | FAERIS holographic playback | 13:37 |  |  | 1 | 1 |  |  |  |  |  | 19 |  |  |  |
-| 210-4 | The three drones around the warehouse | 13:85 |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |
-| 210-5 | AR-Ryu | 15:215 | 1 | 1 | 3 | 1 | 1 |  | 5 |  | 3 |  |  |  |  |
-| 210-6 | The FAERIS drone at the docks extraction | 19:111 | 1 |  |  |  |  | 1 |  |  | 1 | 1 |  |  |  |
-| 210-7 | The FAERIS unit in the test chamber | 20:127 | 1 |  |  |  |  | 1 |  |  |  | 4 | 1 |  |  |
+| Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 240 Mind | 300 Uses ability | 400 Speaks | 500 Relationship | 600 Acts | 610 Used | 800 Theme | 860 Makes a joke |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 210-1 | FAERIS drone (the unit that tracks Ahdia) | 12:143 | 7 |  | 1 | 2 |  | 3 |  | 2 | 5 | 16 | 1 |  |
+| 210-2 | FAERIS | 12:143 |  | 33 | 4 |  |  | 1 | 10 |  | 13 | 13 |  | 1 |
+| 210-3 | FAERIS holographic playback | 13:37 |  |  | 1 | 1 |  |  |  |  |  | 19 |  |  |
+| 210-4 | The three drones around the warehouse | 13:85 |  | 1 |  |  |  |  |  |  |  | 1 |  |  |
+| 210-5 | AR-Ryu | 15:219 | 1 | 1 | 3 | 1 | 1 |  | 5 |  | 3 |  |  |  |
+| 210-6 | The FAERIS drone at the docks extraction | 19:111 | 1 |  |  |  |  | 1 |  |  | 1 | 1 |  |  |
+| 210-7 | The FAERIS unit in the test chamber | 20:127 | 1 |  |  |  |  | 1 |  |  |  | 5 |  |  |
 
 ## 220 Tech: suits and powered gear
 
-| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 220 Wears | 300 Uses ability | 610 Used | 630 Setup |
-|---|---|---|---|---|---|---|---|---|---|
-| 220-1 | Firas's black tactical body armor | 1:35 |  | 2 | 4 | 14 |  | 14 |  |
-| 220-2 | Ruth's body armor | 4:66 |  |  |  | 4 |  | 2 |  |
-| 220-3 | The squad's infrared goggles | 7:60 | 3 |  |  |  |  | 9 |  |
-| 220-4 | Battlea's body armor | 11:23 |  |  |  |  |  | 3 |  |
-| 220-5 | The Temporalist suit | 15:163 |  | 2 | 1 | 2 |  | 8 |  |
-| 220-6 | HUD visor | 15:181 | 5 | 3 |  | 1 |  | 5 |  |
-| 220-7 | Panic-button watch | 15:249 | 2 |  |  | 1 |  | 1 | 1 |
-| 220-8 | Tank armor | 18:93 |  |  |  |  |  | 3 |  |
-| 220-9 | Thermal goggles | 21:159 | 2 |  |  |  |  | 4 |  |
-| 220-10 | Tess's armor | 22:185 |  |  |  | 1 |  |  |  |
-| 220-11 | Ruth's CADENS tactical gear | 22:191 |  |  |  | 3 |  | 1 |  |
-| 220-12 | CADENS armor cases for the squad | 23:183 |  | 1 | 1 | 1 |  | 9 |  |
-| 220-13 | The squad's wings | 30:347 |  |  |  |  | 1 | 1 |  |
+| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 220 Wears | 300 Uses ability | 610 Used | 630 Setup planted | 635 Setup returns | 640 Pays off |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 220-1 | Firas's black tactical body armor | 1:35 |  | 2 | 4 | 14 |  | 14 |  |  |  |
+| 220-2 | Ruth's body armor | 4:66 |  |  |  | 4 |  | 2 |  |  |  |
+| 220-3 | The squad's infrared goggles | 7:60 | 3 |  |  |  |  | 9 | 1 | 2 | 1 |
+| 220-4 | Battlea's body armor | 11:23 |  |  |  |  |  | 3 |  |  |  |
+| 220-5 | Victor's black tactical gear | 11:47 |  |  |  | 1 |  |  |  |  |  |
+| 220-6 | The Temporalist suit | 15:167 |  | 2 | 1 | 2 |  | 8 |  |  |  |
+| 220-7 | HUD visor | 15:185 | 5 | 3 |  | 1 |  | 5 |  |  |  |
+| 220-8 | Panic-button watch | 15:253 | 2 |  |  | 1 |  | 1 | 1 |  |  |
+| 220-9 | Tank armor | 18:93 |  |  |  |  |  | 3 |  |  |  |
+| 220-10 | Thermal goggles | 21:159 | 2 |  |  |  |  | 4 |  |  |  |
+| 220-11 | Tess's armor | 22:185 |  |  |  | 1 |  |  |  |  |  |
+| 220-12 | Ruth's CADENS tactical gear | 22:191 |  |  |  | 3 |  | 1 |  |  |  |
+| 220-13 | CADENS armor cases for the squad | 23:183 |  | 1 | 1 | 1 |  | 9 |  |  |  |
+| 220-14 | The squad's wings | 30:347 |  |  |  |  | 1 | 1 |  |  |  |
 
 ## 230 Tech: medical
 
-| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 220 Wears | 310 Ability limit | 610 Used | 620 Knows | 630 Setup |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 230-1 | Ruth's medical gloves | 3:51 |  |  |  |  |  | 2 |  |  |
-| 230-2 | Ruth's scissors | 3:51 |  |  |  |  |  | 1 |  |  |
-| 230-3 | Ruth's tweezers and bowl | 3:55 |  |  |  |  |  | 1 |  |  |
-| 230-4 | CR-7 | 3:60 | 3 | 15 | 1 |  | 4 | 6 | 2 |  |
-| 230-5 | The CR-7 syringe | 3:60 |  |  |  |  |  | 5 |  |  |
-| 230-6 | Ruth's IV line | 3:69 |  |  |  |  |  | 7 |  |  |
-| 230-7 | Transfusion rig | 3:82 |  |  |  |  |  | 3 |  |  |
-| 230-8 | The bandage on Ahdia's arm | 4:17 |  |  |  | 1 |  |  |  |  |
-| 230-9 | Firas's stitches | 5:70 |  |  |  |  |  | 1 |  |  |
-| 230-10 | Ahdia's biometrics on Ryu's screen | 15:81 | 5 |  |  |  |  | 7 |  |  |
-| 230-11 | Articulated medical arms | 15:89 | 2 |  |  |  |  | 1 |  |  |
-| 230-12 | CADENS medical scanner | 15:89 |  | 1 | 1 |  |  | 6 |  |  |
-| 230-13 | Medical bay screens | 15:89 |  | 1 |  |  |  | 10 |  |  |
-| 230-14 | The violet surgical marking pen | 19:25 |  |  |  |  |  | 1 |  |  |
-| 230-15 | Ruth's field kit | 19:95 | 1 |  |  |  |  | 1 |  |  |
-| 230-16 | Self-carrying stretcher | 19:111 | 1 |  |  |  |  | 1 |  |  |
-| 230-17 | The isotope libraries | 19:177 | 5 |  |  |  |  | 4 |  |  |
-| 230-18 | Synthesis benches | 20:19 | 1 |  |  |  |  | 3 |  |  |
-| 230-19 | CR-7 Temporal Variant | 20:51 | 1 | 5 | 1 |  | 8 | 13 |  | 1 |
-| 230-20 | Ahdia's hospital-room machines | 20:183 |  |  | 1 |  |  | 4 |  |  |
-| 230-21 | Firas's bandages | 21:15 |  |  |  |  |  | 4 |  |  |
-| 230-22 | The eight autoinjectors | 24:107 | 2 |  |  |  |  | 15 |  |  |
-| 230-23 | Victor's sling | 30:23 |  |  |  |  |  | 2 |  |  |
+| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 220 Wears | 310 Ability limit | 610 Used | 620 Knows | 630 Setup planted | 635 Setup returns | 640 Pays off |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 230-1 | Ruth's medical gloves | 3:51 |  |  |  |  |  | 2 |  |  |  |  |
+| 230-2 | Ruth's scissors | 3:51 |  |  |  |  |  | 1 |  |  |  |  |
+| 230-3 | Ruth's tweezers and bowl | 3:55 |  |  |  |  |  | 1 |  |  |  |  |
+| 230-4 | CR-7 | 3:60 | 3 | 15 | 1 |  | 4 | 6 | 2 |  |  |  |
+| 230-5 | The CR-7 syringe | 3:60 |  |  |  |  |  | 5 |  |  |  |  |
+| 230-6 | Ruth's IV line | 3:69 |  |  |  |  |  | 7 |  |  |  |  |
+| 230-7 | Transfusion rig | 3:82 |  |  |  |  |  | 3 |  |  |  |  |
+| 230-8 | The bandage on Ahdia's arm | 4:17 |  |  |  | 1 |  |  |  |  |  |  |
+| 230-9 | Firas's stitches | 5:70 |  |  |  |  |  | 1 |  |  |  |  |
+| 230-10 | Ahdia's biometrics on Ryu's screen | 15:81 | 5 |  |  |  |  | 7 |  |  |  |  |
+| 230-11 | Articulated medical arms | 15:89 | 2 |  |  |  |  | 1 |  |  |  |  |
+| 230-12 | CADENS medical scanner | 15:89 |  | 1 | 1 |  |  | 6 |  |  |  |  |
+| 230-13 | Medical bay screens | 15:89 |  | 1 |  |  |  | 10 |  |  |  |  |
+| 230-14 | The violet surgical marking pen | 19:25 |  |  |  |  |  | 1 |  |  |  |  |
+| 230-15 | Ruth's field kit | 19:95 | 1 |  |  |  |  | 1 |  |  |  |  |
+| 230-16 | Self-carrying stretcher | 19:111 | 1 |  |  |  |  | 1 |  |  |  |  |
+| 230-17 | The isotope libraries | 19:177 | 5 |  |  |  |  | 4 |  |  |  |  |
+| 230-18 | Synthesis benches | 20:19 | 1 |  |  |  |  | 3 |  |  |  |  |
+| 230-19 | CR-7 Temporal Variant | 20:51 | 1 | 5 | 1 |  | 8 | 13 |  | 4 | 3 | 3 |
+| 230-20 | Ahdia's hospital-room machines | 20:183 |  |  | 1 |  |  | 4 |  |  |  |  |
+| 230-21 | Firas's bandages | 21:15 |  |  |  |  |  | 4 |  |  |  |  |
+| 230-22 | The eight autoinjectors | 24:107 | 2 |  |  |  |  | 15 |  |  |  |  |
+| 230-23 | Victor's sling | 30:23 |  |  |  |  |  | 2 |  |  |  |  |
 
 ## 240 Tech: vehicles
 
-| Code | Name | First | 110 Named | 210 Looks | 230 Body | 600 Acts | 610 Used | 630 Setup |
-|---|---|---|---|---|---|---|---|---|
-| 240-1 | The Army truck | 2:9 |  |  |  |  | 3 |  |
-| 240-2 | The truck at the museum | 5:14 |  |  |  | 1 | 1 |  |
-| 240-3 | The squad car | 9:59 | 1 |  |  |  | 1 |  |
-| 240-4 | The minivan | 9:59 | 6 |  |  |  | 8 |  |
-| 240-5 | Police helicopter | 10:28 | 13 |  |  |  | 8 |  |
-| 240-6 | The taxi in the freeze | 10:47 | 2 |  |  |  | 1 |  |
-| 240-7 | The train Crimson rides | 10:48 |  |  |  |  | 1 |  |
-| 240-8 | Police cars on the bridge | 10:54 |  |  |  |  | 1 |  |
-| 240-9 | Kain's father's armored cars | 17:11 |  |  |  |  | 1 |  |
-| 240-10 | SWAT vans and cruisers at the docks | 18:63 | 1 |  |  |  | 2 |  |
-| 240-11 | The hired car | 21:135 |  |  |  |  | 1 |  |
-| 240-12 | CADENS transport | 22:191 |  | 2 |  |  | 2 |  |
-| 240-13 | The overturned bus | 23:201 |  |  |  |  | 7 |  |
-| 240-14 | The sedan Kain throws | 24:99 |  |  |  |  | 1 |  |
-| 240-15 | Firas's gray sedan with the dent | 26:45 |  | 1 | 1 | 3 | 6 | 1 |
-| 240-16 | The craft Ahdia took from the CADENS hangar | 30:325 |  | 2 |  |  | 3 |  |
+| Code | Name | First | 110 Named | 210 Looks | 230 Body | 600 Acts | 610 Used | 630 Setup planted | 640 Pays off |
+|---|---|---|---|---|---|---|---|---|---|
+| 240-1 | The Army truck | 2:9 |  |  |  |  | 3 |  |  |
+| 240-2 | The truck at the museum | 5:14 |  |  |  | 1 | 1 |  |  |
+| 240-3 | The squad car | 9:59 | 1 |  |  |  | 1 |  |  |
+| 240-4 | The minivan | 9:59 | 6 |  |  |  | 8 |  |  |
+| 240-5 | Police helicopter | 10:28 | 13 |  |  |  | 8 |  |  |
+| 240-6 | The taxi in the freeze | 10:47 | 2 |  |  |  | 1 |  |  |
+| 240-7 | The train Crimson rides | 10:48 |  |  |  |  | 1 |  |  |
+| 240-8 | Police cars on the bridge | 10:54 |  |  |  |  | 1 |  |  |
+| 240-9 | Kain's father's armored cars | 17:11 |  |  |  |  | 1 |  |  |
+| 240-10 | SWAT vans and cruisers at the docks | 18:63 | 1 |  |  |  | 2 |  |  |
+| 240-11 | The hired car | 21:135 |  |  |  |  | 1 |  |  |
+| 240-12 | CADENS transport | 22:191 |  | 2 |  |  | 2 |  |  |
+| 240-13 | The overturned bus | 23:201 |  |  |  |  | 7 |  |  |
+| 240-14 | The sedan Kain throws | 24:99 |  |  |  |  | 1 |  |  |
+| 240-15 | Firas's gray sedan with the dent | 26:45 |  | 1 | 1 | 3 | 6 | 2 | 1 |
+| 240-16 | The craft Ahdia took from the CADENS hangar | 30:325 |  | 2 |  |  | 3 |  |  |
 
 ## 250 Tech: surveillance and communications
 
@@ -385,8 +386,8 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 250-10 | Police megaphones | 10:31 |  |  |  |  | 4 |
 | 250-11 | CADENS holographic displays | 14a:41 | 1 |  |  |  | 2 |
 | 250-12 | CADENS live feeds | 14a:41 |  |  |  |  | 21 |
-| 250-13 | Ryu's tablet | 15:275 |  |  |  |  | 10 |
-| 250-14 | Tablet in Temporary Quarters 7 | 15:325 |  |  |  |  | 1 |
+| 250-13 | Ryu's tablet | 15:279 |  |  |  |  | 10 |
+| 250-14 | Tablet in Temporary Quarters 7 | 15:329 |  |  |  |  | 1 |
 | 250-15 | FAERIS feeds of the Academy | 16:3 |  |  |  |  | 8 |
 | 250-16 | The bunker screens and consoles | 16:9 |  |  |  |  | 9 |
 | 250-17 | The squad's earpieces | 16:139 | 4 |  |  |  | 5 |
@@ -413,35 +414,35 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 200 Fact | 210 Looks | 600 Acts | 610 Used | 620 Knows |
 |---|---|---|---|---|---|---|---|---|
-| 260-1 | The testing circle | 15:209 | 2 |  | 1 |  | 1 |  |
-| 260-2 | The pendulum rig | 15:271 | 2 |  |  |  | 2 |  |
-| 260-3 | The suspended ball in the training room | 15:271 |  |  |  |  | 2 |  |
-| 260-4 | The training room timer | 15:271 |  |  |  |  | 2 |  |
+| 260-1 | The testing circle | 15:213 | 2 |  | 1 |  | 1 |  |
+| 260-2 | The pendulum rig | 15:275 | 2 |  |  |  | 2 |  |
+| 260-3 | The suspended ball in the training room | 15:275 |  |  |  |  | 2 |  |
+| 260-4 | The training room timer | 15:275 |  |  |  |  | 2 |  |
 | 260-5 | The EMP | 18:73 | 3 | 1 |  | 2 | 4 | 2 |
 
 ## 311 Props, weapons: firearms and launchers
 
-| Code | Name | First | 110 Named | 600 Acts | 610 Used | 630 Setup |
-|---|---|---|---|---|---|---|
-| 311-1 | The trapdoor man's shotgun | 5:8 | 3 |  | 2 |  |
-| 311-2 | The guns of Kain's men at the docks | 5:18 |  |  | 4 |  |
-| 311-3 | The warehouse guard's handgun | 6:42 |  |  | 4 |  |
-| 311-4 | The pistol that knocks Ruth out | 7:30 |  |  | 1 |  |
-| 311-5 | Kain's rocket launcher | 7:69 | 4 |  | 6 |  |
-| 311-6 | The two officers' pistols | 9:65 |  | 1 | 4 |  |
-| 311-7 | Police guns at the construction site | 11:17 |  |  | 2 |  |
-| 311-8 | SWAT semi-automatic weapons | 11:39 |  |  | 6 |  |
-| 311-9 | Ryu's handgun | 15:169 |  |  | 3 |  |
-| 311-10 | Police weapons at the raid | 16:41 |  | 1 | 2 |  |
-| 311-11 | The folded rifle | 16:67 |  |  | 4 |  |
-| 311-12 | The mansion guards' weapons | 21:287 |  | 2 | 8 |  |
-| 311-13 | Philips's sidearm | 26:21 |  |  | 5 |  |
-| 311-14 | The strike that drops Kain | 28:77 |  |  | 2 | 1 |
-| 311-15 | The operatives' long guns | 28:83 |  |  | 2 |  |
+| Code | Name | First | 110 Named | 600 Acts | 610 Used | 630 Setup planted | 640 Pays off |
+|---|---|---|---|---|---|---|---|
+| 311-1 | The trapdoor man's shotgun | 5:8 | 3 |  | 2 |  |  |
+| 311-2 | The guns of Kain's men at the docks | 5:18 |  |  | 4 |  |  |
+| 311-3 | The warehouse guard's handgun | 6:42 |  |  | 4 |  |  |
+| 311-4 | The pistol that knocks Ruth out | 7:30 |  |  | 1 |  |  |
+| 311-5 | Kain's rocket launcher | 7:69 | 4 |  | 6 |  |  |
+| 311-6 | The two officers' pistols | 9:65 |  | 1 | 4 |  |  |
+| 311-7 | Police guns at the construction site | 11:17 |  |  | 2 |  |  |
+| 311-8 | SWAT semi-automatic weapons | 11:39 |  |  | 6 |  |  |
+| 311-9 | Ryu's handgun | 15:173 |  |  | 3 |  |  |
+| 311-10 | Police weapons at the raid | 16:41 |  | 1 | 2 |  |  |
+| 311-11 | The folded rifle | 16:67 |  |  | 4 |  |  |
+| 311-12 | The mansion guards' weapons | 21:287 |  | 2 | 8 |  |  |
+| 311-13 | Philips's sidearm | 26:21 |  |  | 5 |  |  |
+| 311-14 | The strike that drops Kain | 28:77 |  |  | 2 | 1 | 1 |
+| 311-15 | The operatives' long guns | 28:83 |  |  | 2 |  |  |
 
 ## 312 Props, weapons: blades
 
-| Code | Name | First | 110 Named | 210 Looks | 600 Acts | 610 Used | 630 Setup |
+| Code | Name | First | 110 Named | 210 Looks | 600 Acts | 610 Used | 630 Setup planted |
 |---|---|---|---|---|---|---|---|
 | 312-1 | Night Knight's combat knife | 7:60 | 1 |  |  | 1 |  |
 | 312-2 | The dagger on Firas's filing cabinet | 12:121 | 2 | 1 |  | 1 | 2 |
@@ -475,246 +476,246 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 ## 320 Props: artifacts
 
-| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 300 Uses ability | 310 Ability limit | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 320-1 | The antiques and artifacts the Bacchus parents collect | 2:7 |  |  |  |  |  |  | 2 |  |  |  |
-| 320-2 | The battle axe from Cambodia | 2:11 | 1 |  |  |  |  |  | 1 |  |  |  |
-| 320-3 | The royal weapons and tea sets | 2:11 | 3 |  |  |  |  |  | 4 |  |  |  |
-| 320-4 | The scrolls of the chosen one | 2:65 | 1 |  |  |  |  |  | 1 |  |  |  |
-| 320-5 | The Hyper Seed | 5:32 | 39 | 13 | 7 |  | 2 | 8 | 26 | 1 | 2 |  |
-| 320-6 | The twenty-three cased artifacts | 17:175 |  | 4 | 1 |  |  |  | 3 |  |  |  |
-| 320-7 | The Heart of Tamois | 17:181 | 29 | 12 | 4 | 1 |  | 1 | 21 | 2 | 6 | 1 |
-| 320-8 | The Heart fragments in the four officers | 27:25 |  |  | 1 |  |  | 2 | 4 |  |  | 1 |
-| 320-9 | The three Hearts in storage | 30:413 |  |  |  |  |  |  | 1 |  |  |  |
+| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 300 Uses ability | 310 Ability limit | 600 Acts | 610 Used | 620 Knows | 630 Setup planted | 635 Setup returns | 640 Pays off |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 320-1 | The antiques and artifacts the Bacchus parents collect | 2:7 |  |  |  |  |  |  | 2 |  |  |  |  |
+| 320-2 | The battle axe from Cambodia | 2:11 | 1 |  |  |  |  |  | 1 |  |  |  |  |
+| 320-3 | The royal weapons and tea sets | 2:11 | 3 |  |  |  |  |  | 4 |  |  |  |  |
+| 320-4 | The scrolls of the chosen one | 2:65 | 1 |  |  |  |  |  | 1 |  |  |  |  |
+| 320-5 | The Hyper Seed | 5:32 | 39 | 13 | 7 |  | 2 | 8 | 26 | 1 | 6 |  | 1 |
+| 320-6 | The twenty-three cased artifacts | 17:175 |  | 4 | 1 |  |  |  | 3 |  |  |  |  |
+| 320-7 | The Heart of Tamois | 17:181 | 29 | 12 | 4 | 1 |  | 1 | 26 | 2 |  |  |  |
+| 320-8 | The Heart fragments in the four officers | 17:233 |  |  | 1 |  |  | 2 | 4 |  | 2 | 1 | 3 |
+| 320-9 | The three Hearts in storage | 30:413 |  |  |  |  |  |  | 1 |  |  |  |  |
 
 ## 330 Props: phones, drives, documents
 
-| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 600 Acts | 610 Used | 620 Knows | 630 Setup |
-|---|---|---|---|---|---|---|---|---|---|
-| 330-1 | Firas's phone | 1:17 |  |  |  |  | 3 |  |  |
-| 330-2 | Faraz's phone | 2:70 |  |  |  |  | 1 |  |  |
-| 330-3 | Ahdia's phone | 3:5 |  |  |  |  | 3 |  |  |
-| 330-4 | Penthouse keycard | 3:24 | 2 | 1 |  |  | 1 |  |  |
-| 330-5 | Ruth's phone | 3:46 |  |  |  |  | 2 |  |  |
-| 330-6 | Ruth's tablet | 4:7 |  |  |  |  | 5 |  |  |
-| 330-7 | Ahdia's front door key | 14a:99 |  |  |  |  | 1 |  |  |
-| 330-8 | The community center flyers | 14b:63 |  |  |  |  | 1 |  |  |
-| 330-9 | Ryu's presentation | 15:79 | 2 |  |  |  | 1 |  |  |
-| 330-10 | The raid paperwork | 16:9 |  |  |  |  | 1 |  |  |
-| 330-11 | Ryu's mission log | 16:33 | 1 |  |  |  | 7 |  |  |
-| 330-12 | Ryu's assessment file on Ahdia | 16:147 | 1 |  |  |  | 1 |  |  |
-| 330-13 | Tess's laptop | 16:153 |  |  |  |  | 1 |  |  |
-| 330-14 | Kain's parking-structure footage | 17:3 |  | 1 | 1 |  | 7 |  |  |
-| 330-15 | The CLASSIFIED folder | 17:13 |  |  | 1 |  | 7 |  |  |
-| 330-16 | The VULNERABILITIES document | 17:81 | 1 |  | 1 |  | 3 |  | 1 |
-| 330-17 | The Ruth Carter file | 17:89 |  |  | 1 |  | 9 |  |  |
-| 330-18 | Kain's credenza phone | 17:249 |  | 1 |  |  | 2 |  |  |
-| 330-19 | The warehouse schematics | 18:1 | 1 |  |  |  | 1 |  |  |
-| 330-20 | Tess's phone | 18:17 |  |  |  |  | 10 |  |  |
-| 330-21 | Leah's phone | 18:23 |  |  |  |  | 2 |  |  |
-| 330-22 | The photo in Whitford's frame | 21:17 |  | 1 |  |  | 1 |  |  |
-| 330-23 | The planning laptop | 21:25 |  |  |  |  | 2 |  |  |
-| 330-24 | Data drives | 21:153 | 2 |  |  |  | 7 |  |  |
-| 330-25 | Jericho's research files | 21:255 |  |  |  |  | 4 |  |  |
-| 330-26 | The bathrobe woman's phone | 22:149 |  |  |  |  | 2 |  |  |
-| 330-27 | Jericho's file | 23:65 |  |  |  |  | 1 |  |  |
-| 330-28 | The CADENS personnel files | 23:181 |  |  |  |  | 1 |  |  |
-| 330-29 | The folder on Bourn's desk | 30:41 |  |  |  |  | 2 |  |  |
-| 330-30 | The badge Bourn offers Ahdia | 30:85 |  |  | 1 | 1 | 4 |  |  |
-| 330-31 | The authorization that came late | 30:257 |  | 1 | 1 | 1 | 2 | 1 |  |
-| 330-32 | Kain's file on Ahdia | 30:443 |  |  |  |  | 1 |  |  |
+| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 600 Acts | 610 Used | 620 Knows | 630 Setup planted | 640 Pays off |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 330-1 | Firas's phone | 1:17 |  |  |  |  | 3 |  |  |  |
+| 330-2 | Faraz's phone | 2:70 |  |  |  |  | 1 |  |  |  |
+| 330-3 | Ahdia's phone | 3:5 |  |  |  |  | 3 |  |  |  |
+| 330-4 | Penthouse keycard | 3:24 | 2 | 1 |  |  | 1 |  |  |  |
+| 330-5 | Ruth's phone | 3:46 |  |  |  |  | 2 |  |  |  |
+| 330-6 | Ruth's tablet | 4:7 |  |  |  |  | 5 |  |  |  |
+| 330-7 | Ahdia's front door key | 14a:99 |  |  |  |  | 1 |  |  |  |
+| 330-8 | The community center flyers | 14b:63 |  |  |  |  | 1 |  |  |  |
+| 330-9 | Ryu's presentation | 15:79 | 2 |  |  |  | 1 |  |  |  |
+| 330-10 | The raid paperwork | 16:9 |  |  |  |  | 1 |  |  |  |
+| 330-11 | Ryu's mission log | 16:33 | 1 |  |  |  | 7 |  |  |  |
+| 330-12 | Ryu's assessment file on Ahdia | 16:147 | 1 |  |  |  | 1 |  |  |  |
+| 330-13 | Tess's laptop | 16:153 |  |  |  |  | 1 |  |  |  |
+| 330-14 | Kain's parking-structure footage | 17:3 |  | 1 | 1 |  | 7 |  |  |  |
+| 330-15 | The CLASSIFIED folder | 17:13 |  |  | 1 |  | 7 |  |  |  |
+| 330-16 | The VULNERABILITIES document | 17:81 | 1 |  | 1 |  | 3 |  | 1 | 2 |
+| 330-17 | The Ruth Carter file | 17:89 |  |  | 1 |  | 9 |  |  |  |
+| 330-18 | Kain's credenza phone | 17:249 |  | 1 |  |  | 2 |  |  |  |
+| 330-19 | The warehouse schematics | 18:1 | 1 |  |  |  | 1 |  |  |  |
+| 330-20 | Tess's phone | 18:17 |  |  |  |  | 10 |  |  |  |
+| 330-21 | Leah's phone | 18:23 |  |  |  |  | 2 |  |  |  |
+| 330-22 | The photo in Whitford's frame | 21:17 |  | 1 |  |  | 1 |  |  |  |
+| 330-23 | The planning laptop | 21:25 |  |  |  |  | 2 |  |  |  |
+| 330-24 | Data drives | 21:153 | 2 |  |  |  | 7 |  |  |  |
+| 330-25 | Jericho's research files | 21:255 |  |  |  |  | 4 |  |  |  |
+| 330-26 | The bathrobe woman's phone | 22:149 |  |  |  |  | 2 |  |  |  |
+| 330-27 | Jericho's file | 23:65 |  |  |  |  | 1 |  |  |  |
+| 330-28 | The CADENS personnel files | 23:181 |  |  |  |  | 1 |  |  |  |
+| 330-29 | The folder on Bourn's desk | 30:41 |  |  |  |  | 2 |  |  |  |
+| 330-30 | The badge Bourn offers Ahdia | 30:85 |  |  | 1 | 1 | 4 |  |  |  |
+| 330-31 | The authorization that came late | 30:257 |  | 1 | 1 | 1 | 2 | 1 |  |  |
+| 330-32 | Kain's file on Ahdia | 30:443 |  |  |  |  | 1 |  |  |  |
 
 ## 340 Props: clothing and worn items
 
-| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 220 Wears | 230 Body | 610 Used | 630 Setup |
-|---|---|---|---|---|---|---|---|---|---|
-| 340-1 | Firas's ski mask | 1:17 | 3 |  |  | 2 |  | 1 |  |
-| 340-2 | The utility belts | 1:23 | 6 |  |  | 1 |  | 7 |  |
-| 340-3 | Firas's gloves | 1:35 |  |  |  | 1 |  | 1 |  |
-| 340-4 | Ruth's watch | 3:86 |  |  |  |  |  | 3 |  |
-| 340-5 | The squad's masks | 4:66 |  |  |  | 1 |  | 11 |  |
-| 340-6 | Ruth's windbreaker | 6:10 | 2 |  |  | 2 |  |  |  |
-| 340-7 | Ahdia's dinner clothes | 6:12 |  |  |  | 1 |  | 1 |  |
-| 340-8 | The warehouse guard's blazer and turtleneck | 7:7 |  |  |  | 1 |  |  |  |
-| 340-9 | Naima's apron | 7:36 |  |  |  | 1 |  |  |  |
-| 340-10 | Kain's rings | 7:42 |  |  |  | 4 |  | 14 |  |
-| 340-11 | Kain's gray suit and blazer | 7:42 |  |  |  | 5 |  | 2 |  |
-| 340-12 | The hydration pack | 9:31 | 2 |  |  |  |  | 2 |  |
-| 340-13 | The squad's stash duffels | 11:7 |  | 1 |  |  |  | 1 |  |
-| 340-14 | Police helmets and face masks | 11:15 |  |  |  |  |  | 4 |  |
-| 340-15 | The bulletproof vest | 11:17 | 1 |  |  |  | 1 |  |  |
-| 340-16 | Tess's hood | 12:19 |  |  |  | 4 |  | 1 |  |
-| 340-17 | Tess's stripper heels | 12:59 |  |  |  |  |  | 2 |  |
-| 340-18 | Ahdia's sneakers | 12:139 |  |  |  | 4 |  |  |  |
-| 340-19 | Ahdia's pajamas | 13:79 | 3 |  |  | 1 |  | 3 |  |
-| 340-20 | Ahdia's worn cuffs | 14b:51 |  |  |  |  |  |  | 1 |
-| 340-21 | Leah's name tag | 14b:65 |  |  |  |  |  | 1 |  |
-| 340-22 | Leah's jammer helmet | 14b:65 |  |  |  |  |  | 2 |  |
-| 340-23 | Ryu's glasses | 15:61 |  |  |  | 3 |  | 4 |  |
-| 340-24 | Gray scrubs | 15:101 | 1 |  |  | 1 |  |  |  |
-| 340-25 | The domino mask | 15:253 | 2 |  | 1 | 2 |  | 5 |  |
-| 340-26 | The Auerbach crest | 15:305 |  |  | 1 |  |  | 3 |  |
-| 340-27 | Ryu's badge | 15:325 |  |  |  | 3 |  | 2 |  |
-| 340-28 | Jericho's glasses | 17:213 |  |  |  | 4 |  | 1 |  |
-| 340-29 | The squad's boots | 18:119 |  |  |  | 4 |  | 1 |  |
-| 340-30 | Ryu's windbreaker and lanyard | 19:111 |  |  |  | 1 |  |  |  |
-| 340-31 | Leah's red dress | 21:39 | 2 |  | 1 | 5 |  | 7 |  |
-| 340-32 | Leah's heels | 21:109 |  |  |  |  |  | 2 |  |
-| 340-33 | Catering aprons | 21:155 | 1 |  |  |  |  | 2 |  |
-| 340-34 | Jericho's cardigan | 21:229 | 1 |  |  | 1 |  |  |  |
-| 340-35 | Kain's shoe | 21:279 |  |  |  |  |  | 2 |  |
-| 340-36 | The woman's bathrobe and slippers | 22:143 |  |  |  | 1 |  | 1 |  |
-| 340-37 | The jacket Firas puts on Jericho | 23:61 |  |  |  | 1 |  |  |  |
-| 340-38 | The grapple spool | 23:183 | 1 |  |  |  |  | 1 |  |
-| 340-39 | Leah's boots with derby laces | 23:183 |  |  |  |  |  | 1 |  |
-| 340-40 | The enhanced officers' torn uniforms | 23:201 |  |  |  |  |  | 3 |  |
-| 340-41 | Ahdia's hoodie | 24:9 |  |  |  | 1 |  |  |  |
-| 340-42 | The hospital gown | 24:109 | 5 |  |  | 5 |  | 11 |  |
-| 340-43 | Firas's jacket and shirts | 26:123 |  |  |  |  |  | 5 |  |
-| 340-44 | Ahdia's coat and socks | 30:193 |  |  |  | 2 |  |  |  |
-| 340-45 | Ryu's tie | 30:197 |  |  |  | 1 |  |  |  |
-| 340-46 | Ben's old vest | 30:325 |  |  |  | 1 |  |  |  |
-| 340-47 | Leah's skating pads | 30:325 |  |  |  | 1 |  |  |  |
-| 340-48 | Ruth's rebuilt harness | 30:325 |  |  |  | 1 |  |  |  |
-| 340-49 | The Intermediary's white coat | 30:393 |  |  |  | 1 |  |  |  |
+| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 220 Wears | 230 Body | 610 Used |
+|---|---|---|---|---|---|---|---|---|
+| 340-1 | Firas's ski mask | 1:17 | 3 |  |  | 2 |  | 1 |
+| 340-2 | The utility belts | 1:23 | 6 |  |  | 1 |  | 7 |
+| 340-3 | Firas's gloves | 1:35 |  |  |  | 1 |  | 1 |
+| 340-4 | Ruth's watch | 3:86 |  |  |  |  |  | 3 |
+| 340-5 | The squad's masks | 4:66 |  |  |  | 1 |  | 11 |
+| 340-6 | Ruth's windbreaker | 6:10 | 2 |  |  | 2 |  |  |
+| 340-7 | Ahdia's dinner clothes | 6:12 |  |  |  | 1 |  | 1 |
+| 340-8 | The warehouse guard's blazer and turtleneck | 7:7 |  |  |  | 1 |  |  |
+| 340-9 | Naima's apron | 7:36 |  |  |  | 1 |  |  |
+| 340-10 | Kain's rings | 7:42 |  |  |  | 4 |  | 14 |
+| 340-11 | Kain's gray suit and blazer | 7:42 |  |  |  | 5 |  | 2 |
+| 340-12 | The hydration pack | 9:31 | 2 |  |  |  |  | 2 |
+| 340-13 | The squad's stash duffels | 11:7 |  | 1 |  |  |  | 1 |
+| 340-14 | Police helmets and face masks | 11:15 |  |  |  |  |  | 4 |
+| 340-15 | The bulletproof vest | 11:17 | 1 |  |  |  | 1 |  |
+| 340-16 | Tess's hood | 12:19 |  |  |  | 4 |  | 1 |
+| 340-17 | Tess's stripper heels | 12:59 |  |  |  |  |  | 2 |
+| 340-18 | Ahdia's sneakers | 12:139 |  |  |  | 4 |  |  |
+| 340-19 | Ahdia's pajamas | 13:79 | 3 |  |  | 1 |  | 3 |
+| 340-20 | Ahdia's worn cuffs | 14b:51 |  |  |  |  |  | 1 |
+| 340-21 | Leah's name tag | 14b:65 |  |  |  |  |  | 1 |
+| 340-22 | Leah's jammer helmet | 14b:65 |  |  |  |  |  | 2 |
+| 340-23 | Ryu's glasses | 15:61 |  |  |  | 3 |  | 4 |
+| 340-24 | Gray scrubs | 15:101 | 1 |  |  | 1 |  |  |
+| 340-25 | The domino mask | 15:257 | 2 |  | 1 | 2 |  | 5 |
+| 340-26 | The Auerbach crest | 15:309 |  |  | 1 |  |  | 3 |
+| 340-27 | Ryu's badge | 15:329 |  |  |  | 3 |  | 2 |
+| 340-28 | Jericho's glasses | 17:213 |  |  |  | 4 |  | 1 |
+| 340-29 | The squad's boots | 18:119 |  |  |  | 4 |  | 1 |
+| 340-30 | Ryu's windbreaker and lanyard | 19:111 |  |  |  | 1 |  |  |
+| 340-31 | Leah's red dress | 21:39 | 2 |  | 1 | 5 |  | 7 |
+| 340-32 | Leah's heels | 21:109 |  |  |  |  |  | 2 |
+| 340-33 | Catering aprons | 21:155 | 1 |  |  |  |  | 2 |
+| 340-34 | Jericho's cardigan | 21:229 | 1 |  |  | 1 |  |  |
+| 340-35 | Kain's shoe | 21:279 |  |  |  |  |  | 2 |
+| 340-36 | The woman's bathrobe and slippers | 22:143 |  |  |  | 1 |  | 1 |
+| 340-37 | The jacket Firas puts on Jericho | 23:61 |  |  |  | 1 |  |  |
+| 340-38 | The grapple spool | 23:183 | 1 |  |  |  |  | 1 |
+| 340-39 | Leah's boots with derby laces | 23:183 |  |  |  |  |  | 1 |
+| 340-40 | The enhanced officers' torn uniforms | 23:201 |  |  |  |  |  | 3 |
+| 340-41 | Ahdia's hoodie | 24:9 |  |  |  | 1 |  |  |
+| 340-42 | The hospital gown | 24:109 | 5 |  |  | 5 |  | 11 |
+| 340-43 | Firas's jacket and shirts | 26:123 |  |  |  |  |  | 5 |
+| 340-44 | Ahdia's coat and socks | 30:193 |  |  |  | 2 |  |  |
+| 340-45 | Ryu's tie | 30:197 |  |  |  | 1 |  |  |
+| 340-46 | Ben's old vest | 30:325 |  |  |  | 1 |  |  |
+| 340-47 | Leah's skating pads | 30:325 |  |  |  | 1 |  |  |
+| 340-48 | Ruth's rebuilt harness | 30:325 |  |  |  | 1 |  |  |
+| 340-49 | The Intermediary's white coat | 30:393 |  |  |  | 1 |  |  |
 
 ## 350 Props: personal and household
 
-| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 220 Wears | 610 Used | 630 Setup | 640 Payoff |
-|---|---|---|---|---|---|---|---|---|---|
-| 350-1 | The pierogies of Little Poland | 1:27 |  |  |  |  | 1 |  |  |
-| 350-2 | The dumpsters in the bakery alley | 1:42 |  |  |  |  | 3 |  |  |
-| 350-3 | The tent and sleeping bags | 2:21 |  |  |  |  | 11 |  |  |
-| 350-4 | The campfire and kindling | 2:21 |  |  |  |  | 5 |  |  |
-| 350-5 | Chocolate chip pancakes | 2:25 |  |  |  |  | 2 |  |  |
-| 350-6 | The parents' excavation equipment | 2:80 |  |  |  |  | 2 |  |  |
-| 350-7 | Ahdia's alarm | 3:5 |  |  |  |  | 2 |  |  |
-| 350-8 | Ahdia's nightstand | 3:5 |  |  |  |  | 1 |  |  |
-| 350-9 | Ahdia's TV | 3:8 |  |  |  |  | 10 |  |  |
-| 350-10 | Ahdia's cigarettes | 3:8 | 3 |  |  |  | 4 |  |  |
-| 350-11 | The drinks at the restaurant bar | 3:20 |  |  |  |  | 1 |  |  |
-| 350-12 | The bloody elevator button | 3:25 |  |  |  |  | 2 |  |  |
-| 350-13 | The towel on Firas's wound | 3:33 |  |  |  |  | 2 |  |  |
-| 350-14 | Ruth's medical bag | 3:49 |  |  |  |  | 2 |  |  |
-| 350-15 | Ahdia's couch | 3:49 |  |  |  |  | 11 |  |  |
-| 350-16 | Fragments from Firas's wound | 3:55 |  |  |  |  | 3 |  |  |
-| 350-17 | Ruth's metal case | 3:58 |  |  | 1 |  | 2 |  |  |
-| 350-18 | The guest bed's sheets and pillows | 3:78 |  |  |  |  | 4 |  |  |
-| 350-19 | The Overlook picnic | 4:53 |  |  |  |  | 1 |  |  |
-| 350-20 | Tess's singles | 4:65 | 2 |  |  |  | 1 |  | 1 |
-| 350-21 | The Kain family's diamonds | 5:28 |  |  |  |  | 4 |  |  |
-| 350-22 | The box that holds the Hyper Seed | 5:32 |  |  | 1 |  | 11 |  |  |
-| 350-23 | Other crates at the dockside warehouse | 5:36 |  |  |  |  | 3 |  |  |
-| 350-24 | Ahdia's snacks and drinks | 5:78 |  |  |  |  | 3 |  |  |
-| 350-25 | The dye pack Ahdia imagines | 5:78 |  |  |  |  | 1 |  |  |
-| 350-26 | The stacked shipping containers at the docks | 6:17 |  |  | 2 |  | 4 |  |  |
-| 350-27 | The garbage bin Ahdia climbs | 6:21 |  |  |  |  | 2 |  |  |
-| 350-28 | Naima's couscous and bagita | 7:35 |  |  |  |  | 1 |  |  |
-| 350-29 | Flashlights at the warehouse | 7:57 |  |  |  |  | 1 |  |  |
-| 350-30 | Gloom Girl's medication | 9:43 |  |  |  |  | 2 |  |  |
-| 350-31 | The minivan officers' flashlights | 9:65 |  |  |  |  | 2 |  |  |
-| 350-32 | The child's car seat | 10:18 |  |  |  |  | 2 |  |  |
-| 350-33 | Police flashlights at the construction site and rooftop | 11:11 |  |  |  |  | 5 |  |  |
-| 350-34 | The workbench at the construction site | 11:13 |  |  |  |  | 4 |  |  |
-| 350-35 | The Academy mats | 12:1 |  |  |  |  | 17 |  |  |
-| 350-36 | The plyo box | 12:5 | 3 |  |  |  | 3 |  |  |
-| 350-37 | The gym's wall TV | 12:11 | 1 |  |  |  | 5 |  |  |
-| 350-38 | The gym TV remote | 12:11 |  |  |  |  | 1 |  |  |
-| 350-39 | Firas's filing cabinet | 12:121 |  |  |  |  | 2 |  |  |
-| 350-40 | The blue foam vault | 12:135 | 5 |  |  |  | 7 |  |  |
-| 350-41 | The Academy's air-conditioning unit | 13:7 |  | 1 |  |  | 1 |  |  |
-| 350-42 | Mack's coffee cups | 13:9 |  |  |  | 1 | 14 |  |  |
-| 350-43 | The folding chair on the roof | 13:37 | 1 |  |  |  | 3 |  |  |
-| 350-44 | Ahdia's coffee mug | 13:177 |  |  |  |  | 9 |  |  |
-| 350-45 | Leah's punching bag | 13:193 | 3 |  |  |  | 3 |  |  |
-| 350-46 | The book Ahdia dropped in frozen time | 13:217 |  |  |  |  | 1 |  |  |
-| 350-47 | The janitor's mop cart | 14a:39 | 1 |  |  |  | 1 |  |  |
-| 350-48 | The CADENS conference table | 14a:49 |  |  |  |  | 5 |  |  |
-| 350-49 | The water bottle | 14a:51 | 2 |  |  |  | 3 |  |  |
-| 350-50 | The expensive watch | 14a:67 | 1 |  |  |  | 1 |  |  |
-| 350-51 | The wall clock that runs fast | 14a:111 | 1 | 1 |  |  | 3 |  |  |
-| 350-52 | Ahdia's microwave | 14b:9 |  |  |  |  | 1 |  |  |
-| 350-53 | Ahdia's stove clock | 14b:19 |  |  |  |  | 3 |  |  |
-| 350-54 | Ahdia's refrigerator | 14b:19 |  |  |  |  | 2 |  |  |
-| 350-55 | The test pillows | 14b:41 |  |  |  |  | 2 |  |  |
-| 350-56 | The framed photo Ahdia breaks | 14b:45 |  |  |  |  | 1 |  |  |
-| 350-57 | Ahdia's practice furniture (cushions, cereal boxes, ottoman) | 14b:49 |  |  |  |  | 1 |  |  |
-| 350-58 | Ruth's medical journal and textbook | 14b:59 |  |  |  |  | 1 |  |  |
-| 350-59 | Photos of Ruth and Firas | 14b:59 |  |  |  |  | 1 |  |  |
-| 350-60 | Tess's Sertraline bottle | 14b:61 | 1 |  |  |  | 1 |  |  |
-| 350-61 | Tess's futon | 14b:61 |  |  |  |  | 1 |  |  |
-| 350-62 | The donation jar | 14b:63 | 1 |  |  |  | 2 |  |  |
-| 350-63 | Victor's scratched wedding photo | 14b:63 | 1 |  |  |  | 1 |  |  |
-| 350-64 | The community center doorstop | 14b:63 |  |  |  |  | 1 |  |  |
-| 350-65 | Leah's anger workbooks | 14b:65 | 2 |  |  |  | 2 |  |  |
-| 350-66 | Ahdia's ibuprofen | 14b:139 |  |  |  |  | 1 |  |  |
-| 350-67 | Ryu's wheeled chair and stool | 15:55 |  |  |  |  | 5 |  |  |
-| 350-68 | Ryu's lab monitors, consoles and cables | 15:55 |  |  |  |  | 1 |  |  |
-| 350-69 | The armory mannequin | 15:163 | 3 |  |  |  | 2 |  |  |
-| 350-70 | The armory mirror | 15:261 |  |  |  |  | 2 |  |  |
-| 350-71 | The bed and nightstand in Temporary Quarters 7 | 15:337 |  |  |  |  | 1 |  |  |
-| 350-72 | The bunker chairs | 16:1 |  |  |  |  | 4 |  |  |
-| 350-73 | The foam block | 16:47 |  |  |  |  | 1 |  |  |
-| 350-74 | The training dummy | 16:49 | 1 |  |  |  | 1 |  |  |
-| 350-75 | The weight machine | 16:59 |  |  |  |  | 2 |  |  |
-| 350-76 | The community center bench | 16:83 |  |  |  |  | 1 |  |  |
-| 350-77 | Ryu's box of tissues | 16:89 | 2 |  |  |  | 3 |  |  |
-| 350-78 | Kain's dinner tray | 17:5 |  |  |  |  | 2 |  |  |
-| 350-79 | Kain's desk in the tower office | 17:13 |  |  |  |  | 9 |  |  |
-| 350-80 | Whitford's scotch | 17:131 | 1 |  |  |  | 1 |  |  |
-| 350-81 | The steel table in the vault | 17:173 |  |  |  |  | 3 |  |  |
-| 350-82 | Police flashlights at the docks trap | 18:71 |  |  |  |  | 1 |  |  |
-| 350-83 | The stacked pallet Leah goes through | 18:103 |  |  |  |  | 1 |  |  |
-| 350-84 | The chair in the CADENS medical bay | 19:157 |  |  |  |  | 1 |  |  |
-| 350-85 | The desk kept ready for Ruth | 20:21 |  |  |  |  |  | 1 |  |
-| 350-86 | The dummy in the test chamber | 20:127 |  |  |  |  | 2 |  |  |
-| 350-87 | The hard case of vials | 20:187 | 1 |  |  |  | 3 |  |  |
-| 350-88 | The tray table by Ahdia's bed | 20:197 |  |  |  |  | 3 |  |  |
-| 350-89 | Ahdia's bed in medical | 20:221 |  |  |  |  | 9 |  |  |
-| 350-90 | Tess's energy-drink cans | 21:3 |  |  |  |  | 1 |  |  |
-| 350-91 | The mattress and duffel upstairs | 21:3 |  |  |  |  | 1 |  |  |
-| 350-92 | The gear bag | 21:25 | 1 |  |  |  | 1 |  |  |
-| 350-93 | The Academy couch | 21:25 |  |  |  |  | 2 |  |  |
-| 350-94 | The chair Firas sits in for the gala plan | 21:25 |  |  |  |  | 2 |  |  |
-| 350-95 | The Academy mirrors | 21:71 |  |  |  |  | 4 |  |  |
-| 350-96 | Tess's milk crate | 21:123 |  |  |  |  | 6 |  |  |
-| 350-97 | The bodega chip rack | 21:125 |  |  |  |  | 1 |  |  |
-| 350-98 | Mr. Rodriguez's paper cup of coffee | 21:129 |  |  |  |  | 1 |  |  |
-| 350-99 | Ben's marker | 21:147 |  |  |  |  | 1 |  |  |
-| 350-100 | The caterers' warming trays | 21:155 |  |  |  |  | 1 |  |  |
-| 350-101 | The champagne bucket | 21:159 | 2 |  |  |  | 2 |  |  |
-| 350-102 | The bread basket and napkin dispenser | 21:159 | 2 |  |  |  | 1 |  |  |
-| 350-103 | The caterers' tablecloth | 21:159 |  |  |  |  | 2 |  |  |
-| 350-104 | The bronze Kain statue | 21:207 |  |  | 1 |  | 1 |  |  |
-| 350-105 | The gala tables on the west lawn | 21:207 |  |  |  |  | 1 |  |  |
-| 350-106 | The painting of the torn sky | 21:223 |  |  | 1 |  |  | 1 |  |
-| 350-107 | Jericho's workstation | 21:229 | 2 |  |  |  | 2 |  |  |
-| 350-108 | The coffee at Jericho's workstation | 21:229 |  |  |  |  | 1 |  |  |
-| 350-109 | The plinth and case | 21:241 | 10 |  |  |  | 7 |  |  |
-| 350-110 | The mansion office carpet | 21:253 |  |  |  |  | 5 |  |  |
-| 350-111 | The mansion office bookcases | 22:5 |  |  |  |  | 5 |  |  |
-| 350-112 | The chandelier | 22:7 | 3 |  |  |  | 3 |  |  |
-| 350-113 | Kain's office chair | 22:7 |  |  |  |  | 5 |  |  |
-| 350-114 | The oak desk | 22:11 |  |  |  |  | 6 |  |  |
-| 350-115 | The drape | 22:49 |  |  |  |  | 1 |  |  |
-| 350-116 | The Academy whiteboard | 22:55 |  |  |  |  | 1 |  |  |
-| 350-117 | The milk crate in the row house alley | 22:127 |  |  |  |  | 1 |  |  |
-| 350-118 | The transport benches | 23:3 |  |  |  |  | 1 |  |  |
-| 350-119 | The chair that adjusts itself | 23:181 |  |  |  |  | 1 |  |  |
-| 350-120 | The cart with the armor cases | 23:183 |  |  |  |  | 2 |  |  |
-| 350-121 | The coffee cup in the dream | 24:3 |  |  |  |  | 2 |  |  |
-| 350-122 | The medical cabinet | 24:107 |  |  |  |  | 2 |  |  |
-| 350-123 | The wall clock in Ahdia's medical room | 24:141 |  |  |  |  | 1 |  |  |
-| 350-124 | Ahdia's pad thai | 26:31 |  |  |  |  | 1 |  |  |
-| 350-125 | Ahdia's smoke alarm | 26:31 |  |  |  |  | 1 |  |  |
-| 350-126 | Firas's go-bag | 26:155 |  |  |  |  | 1 |  |  |
-| 350-127 | Bourn's desk and chair | 30:29 |  |  |  |  | 9 |  |  |
-| 350-128 | The fireplace in the team's room | 30:125 |  |  |  |  | 1 |  |  |
-| 350-129 | The coffee table covered in gear | 30:125 |  |  |  |  | 7 |  |  |
-| 350-130 | The coil of line | 30:129 |  |  |  |  | 1 |  |  |
-| 350-131 | Ahdia's packed duffel | 30:193 |  |  |  |  | 3 |  |  |
-| 350-132 | The podium and flags at Kain's press conference | 30:243 |  |  |  |  | 1 |  |  |
-| 350-133 | The empty tank, number forty-seven | 30:389 |  |  | 1 |  | 2 |  |  |
+| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 220 Wears | 610 Used | 630 Setup planted |
+|---|---|---|---|---|---|---|---|---|
+| 350-1 | The pierogies of Little Poland | 1:27 |  |  |  |  | 1 |  |
+| 350-2 | The dumpsters in the bakery alley | 1:42 |  |  |  |  | 3 |  |
+| 350-3 | The tent and sleeping bags | 2:21 |  |  |  |  | 11 |  |
+| 350-4 | The campfire and kindling | 2:21 |  |  |  |  | 5 |  |
+| 350-5 | Chocolate chip pancakes | 2:25 |  |  |  |  | 2 |  |
+| 350-6 | The parents' excavation equipment | 2:80 |  |  |  |  | 2 |  |
+| 350-7 | Ahdia's alarm | 3:5 |  |  |  |  | 2 |  |
+| 350-8 | Ahdia's nightstand | 3:5 |  |  |  |  | 1 |  |
+| 350-9 | Ahdia's TV | 3:8 |  |  |  |  | 10 |  |
+| 350-10 | Ahdia's cigarettes | 3:8 | 3 |  |  |  | 4 |  |
+| 350-11 | The drinks at the restaurant bar | 3:20 |  |  |  |  | 1 |  |
+| 350-12 | The bloody elevator button | 3:25 |  |  |  |  | 2 |  |
+| 350-13 | The towel on Firas's wound | 3:33 |  |  |  |  | 2 |  |
+| 350-14 | Ruth's medical bag | 3:49 |  |  |  |  | 2 |  |
+| 350-15 | Ahdia's couch | 3:49 |  |  |  |  | 11 |  |
+| 350-16 | Fragments from Firas's wound | 3:55 |  |  |  |  | 3 |  |
+| 350-17 | Ruth's metal case | 3:58 |  |  | 1 |  | 2 |  |
+| 350-18 | The guest bed's sheets and pillows | 3:78 |  |  |  |  | 4 |  |
+| 350-19 | The Overlook picnic | 4:53 |  |  |  |  | 1 |  |
+| 350-20 | Tess's singles | 4:65 | 2 |  |  |  | 1 |  |
+| 350-21 | The Kain family's diamonds | 5:28 |  |  |  |  | 4 |  |
+| 350-22 | The box that holds the Hyper Seed | 5:32 |  |  | 1 |  | 11 |  |
+| 350-23 | Other crates at the dockside warehouse | 5:36 |  |  |  |  | 3 |  |
+| 350-24 | Ahdia's snacks and drinks | 5:78 |  |  |  |  | 3 |  |
+| 350-25 | The dye pack Ahdia imagines | 5:78 |  |  |  |  | 1 |  |
+| 350-26 | The stacked shipping containers at the docks | 6:17 |  |  | 2 |  | 4 |  |
+| 350-27 | The garbage bin Ahdia climbs | 6:21 |  |  |  |  | 2 |  |
+| 350-28 | Naima's couscous and bagita | 7:35 |  |  |  |  | 1 |  |
+| 350-29 | Flashlights at the warehouse | 7:57 |  |  |  |  | 1 |  |
+| 350-30 | Gloom Girl's medication | 9:43 |  |  |  |  | 2 |  |
+| 350-31 | The minivan officers' flashlights | 9:65 |  |  |  |  | 2 |  |
+| 350-32 | The child's car seat | 10:18 |  |  |  |  | 2 |  |
+| 350-33 | Police flashlights at the construction site and rooftop | 11:11 |  |  |  |  | 5 |  |
+| 350-34 | The workbench at the construction site | 11:13 |  |  |  |  | 4 |  |
+| 350-35 | The Academy mats | 12:1 |  |  |  |  | 17 |  |
+| 350-36 | The plyo box | 12:5 | 3 |  |  |  | 3 |  |
+| 350-37 | The gym's wall TV | 12:11 | 1 |  |  |  | 5 |  |
+| 350-38 | The gym TV remote | 12:11 |  |  |  |  | 1 |  |
+| 350-39 | Firas's filing cabinet | 12:121 |  |  |  |  | 2 |  |
+| 350-40 | The blue foam vault | 12:135 | 5 |  |  |  | 7 |  |
+| 350-41 | The Academy's air-conditioning unit | 13:7 |  | 1 |  |  | 1 |  |
+| 350-42 | Mack's coffee cups | 13:9 |  |  |  | 1 | 14 |  |
+| 350-43 | The folding chair on the roof | 13:37 | 1 |  |  |  | 3 |  |
+| 350-44 | Ahdia's coffee mug | 13:177 |  |  |  |  | 9 |  |
+| 350-45 | Leah's punching bag | 13:193 | 3 |  |  |  | 3 |  |
+| 350-46 | The book Ahdia dropped in frozen time | 13:217 |  |  |  |  | 1 |  |
+| 350-47 | The janitor's mop cart | 14a:39 | 1 |  |  |  | 1 |  |
+| 350-48 | The CADENS conference table | 14a:49 |  |  |  |  | 5 |  |
+| 350-49 | The water bottle | 14a:51 | 2 |  |  |  | 3 |  |
+| 350-50 | The expensive watch | 14a:67 | 1 |  |  |  | 1 |  |
+| 350-51 | The wall clock that runs fast | 14a:111 | 1 | 1 |  |  | 3 |  |
+| 350-52 | Ahdia's microwave | 14b:9 |  |  |  |  | 1 |  |
+| 350-53 | Ahdia's stove clock | 14b:19 |  |  |  |  | 3 |  |
+| 350-54 | Ahdia's refrigerator | 14b:19 |  |  |  |  | 2 |  |
+| 350-55 | The test pillows | 14b:41 |  |  |  |  | 2 |  |
+| 350-56 | The framed photo Ahdia breaks | 14b:45 |  |  |  |  | 1 |  |
+| 350-57 | Ahdia's practice furniture (cushions, cereal boxes, ottoman) | 14b:49 |  |  |  |  | 1 |  |
+| 350-58 | Ruth's medical journal and textbook | 14b:59 |  |  |  |  | 1 |  |
+| 350-59 | Photos of Ruth and Firas | 14b:59 |  |  |  |  | 1 |  |
+| 350-60 | Tess's Sertraline bottle | 14b:61 | 1 |  |  |  | 1 |  |
+| 350-61 | Tess's futon | 14b:61 |  |  |  |  | 1 |  |
+| 350-62 | The donation jar | 14b:63 | 1 |  |  |  | 2 |  |
+| 350-63 | Victor's scratched wedding photo | 14b:63 | 1 |  |  |  | 1 |  |
+| 350-64 | The community center doorstop | 14b:63 |  |  |  |  | 1 |  |
+| 350-65 | Leah's anger workbooks | 14b:65 | 2 |  |  |  | 2 |  |
+| 350-66 | Ahdia's ibuprofen | 14b:139 |  |  |  |  | 1 |  |
+| 350-67 | Ryu's wheeled chair and stool | 15:55 |  |  |  |  | 5 |  |
+| 350-68 | Ryu's lab monitors, consoles and cables | 15:55 |  |  |  |  | 1 |  |
+| 350-69 | The armory mannequin | 15:167 | 3 |  |  |  | 2 |  |
+| 350-70 | The armory mirror | 15:265 |  |  |  |  | 2 |  |
+| 350-71 | The bed and nightstand in Temporary Quarters 7 | 15:341 |  |  |  |  | 1 |  |
+| 350-72 | The bunker chairs | 16:1 |  |  |  |  | 4 |  |
+| 350-73 | The foam block | 16:47 |  |  |  |  | 1 |  |
+| 350-74 | The training dummy | 16:49 | 1 |  |  |  | 1 |  |
+| 350-75 | The weight machine | 16:59 |  |  |  |  | 2 |  |
+| 350-76 | The community center bench | 16:83 |  |  |  |  | 1 |  |
+| 350-77 | Ryu's box of tissues | 16:89 | 2 |  |  |  | 3 |  |
+| 350-78 | Kain's dinner tray | 17:5 |  |  |  |  | 2 |  |
+| 350-79 | Kain's desk in the tower office | 17:13 |  |  |  |  | 9 |  |
+| 350-80 | Whitford's scotch | 17:131 | 1 |  |  |  | 1 |  |
+| 350-81 | The steel table in the vault | 17:173 |  |  |  |  | 3 |  |
+| 350-82 | Police flashlights at the docks trap | 18:71 |  |  |  |  | 1 |  |
+| 350-83 | The stacked pallet Leah goes through | 18:103 |  |  |  |  | 1 |  |
+| 350-84 | The chair in the CADENS medical bay | 19:157 |  |  |  |  | 1 |  |
+| 350-85 | The desk kept ready for Ruth | 20:21 |  |  |  |  | 1 |  |
+| 350-86 | The dummy in the test chamber | 20:127 |  |  |  |  | 2 |  |
+| 350-87 | The hard case of vials | 20:187 | 1 |  |  |  | 3 |  |
+| 350-88 | The tray table by Ahdia's bed | 20:197 |  |  |  |  | 3 |  |
+| 350-89 | Ahdia's bed in medical | 20:221 |  |  |  |  | 9 |  |
+| 350-90 | Tess's energy-drink cans | 21:3 |  |  |  |  | 1 |  |
+| 350-91 | The mattress and duffel upstairs | 21:3 |  |  |  |  | 1 |  |
+| 350-92 | The gear bag | 21:25 | 1 |  |  |  | 1 |  |
+| 350-93 | The Academy couch | 21:25 |  |  |  |  | 2 |  |
+| 350-94 | The chair Firas sits in for the gala plan | 21:25 |  |  |  |  | 2 |  |
+| 350-95 | The Academy mirrors | 21:71 |  |  |  |  | 4 |  |
+| 350-96 | Tess's milk crate | 21:123 |  |  |  |  | 6 |  |
+| 350-97 | The bodega chip rack | 21:125 |  |  |  |  | 1 |  |
+| 350-98 | Mr. Rodriguez's paper cup of coffee | 21:129 |  |  |  |  | 1 |  |
+| 350-99 | Ben's marker | 21:147 |  |  |  |  | 1 |  |
+| 350-100 | The caterers' warming trays | 21:155 |  |  |  |  | 1 |  |
+| 350-101 | The champagne bucket | 21:159 | 2 |  |  |  | 2 |  |
+| 350-102 | The bread basket and napkin dispenser | 21:159 | 2 |  |  |  | 1 |  |
+| 350-103 | The caterers' tablecloth | 21:159 |  |  |  |  | 2 |  |
+| 350-104 | The bronze Kain statue | 21:207 |  |  | 1 |  | 1 |  |
+| 350-105 | The gala tables on the west lawn | 21:207 |  |  |  |  | 1 |  |
+| 350-106 | The painting of the torn sky | 21:223 |  |  | 1 |  |  | 1 |
+| 350-107 | Jericho's workstation | 21:229 | 2 |  |  |  | 2 |  |
+| 350-108 | The coffee at Jericho's workstation | 21:229 |  |  |  |  | 1 |  |
+| 350-109 | The plinth and case | 21:241 | 10 |  |  |  | 7 |  |
+| 350-110 | The mansion office carpet | 21:253 |  |  |  |  | 5 |  |
+| 350-111 | The mansion office bookcases | 22:5 |  |  |  |  | 5 |  |
+| 350-112 | The chandelier | 22:7 | 3 |  |  |  | 3 |  |
+| 350-113 | Kain's office chair | 22:7 |  |  |  |  | 5 |  |
+| 350-114 | The oak desk | 22:11 |  |  |  |  | 6 |  |
+| 350-115 | The drape | 22:49 |  |  |  |  | 1 |  |
+| 350-116 | The Academy whiteboard | 22:55 |  |  |  |  | 1 |  |
+| 350-117 | The milk crate in the row house alley | 22:127 |  |  |  |  | 1 |  |
+| 350-118 | The transport benches | 23:3 |  |  |  |  | 1 |  |
+| 350-119 | The chair that adjusts itself | 23:181 |  |  |  |  | 1 |  |
+| 350-120 | The cart with the armor cases | 23:183 |  |  |  |  | 2 |  |
+| 350-121 | The coffee cup in the dream | 24:3 |  |  |  |  | 2 |  |
+| 350-122 | The medical cabinet | 24:107 |  |  |  |  | 2 |  |
+| 350-123 | The wall clock in Ahdia's medical room | 24:141 |  |  |  |  | 1 |  |
+| 350-124 | Ahdia's pad thai | 26:31 |  |  |  |  | 1 |  |
+| 350-125 | Ahdia's smoke alarm | 26:31 |  |  |  |  | 1 |  |
+| 350-126 | Firas's go-bag | 26:155 |  |  |  |  | 1 |  |
+| 350-127 | Bourn's desk and chair | 30:29 |  |  |  |  | 9 |  |
+| 350-128 | The fireplace in the team's room | 30:125 |  |  |  |  | 1 |  |
+| 350-129 | The coffee table covered in gear | 30:125 |  |  |  |  | 7 |  |
+| 350-130 | The coil of line | 30:129 |  |  |  |  | 1 |  |
+| 350-131 | Ahdia's packed duffel | 30:193 |  |  |  |  | 3 |  |
+| 350-132 | The podium and flags at Kain's press conference | 30:243 |  |  |  |  | 1 |  |
+| 350-133 | The empty tank, number forty-seven | 30:389 |  |  | 1 |  | 2 |  |
 
 ## 360 Props: restraints and fixtures
 
@@ -746,57 +747,57 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 ## 410 Places: city and public
 
-| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 230 Body | 600 Acts | 610 Used | 630 Setup | 640 Payoff | 800 Theme |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 410-1 | Caledonia | 1:5 | 33 | 6 | 3 |  |  | 26 |  |  | 1 |
-| 410-2 | State and Telegraph rooftop | 1:21 | 1 |  |  |  |  | 1 |  |  |  |
-| 410-3 | Little Poland | 1:22 | 4 | 3 |  |  |  | 1 |  |  |  |
-| 410-4 | The rooftop route to Little Poland | 1:24 |  | 1 | 1 |  |  | 3 |  |  |  |
-| 410-5 | Fire escapes | 1:39 |  |  |  |  |  | 12 |  |  |  |
-| 410-6 | Alley of Renata's Bakery | 1:40 | 1 |  |  |  |  | 3 |  |  |  |
-| 410-7 | Grand Avenue | 1:40 |  |  |  |  |  | 2 |  |  |  |
-| 410-8 | The dinner restaurant | 1:75 |  | 1 |  |  |  | 2 | 1 |  |  |
-| 410-9 | The airport | 2:9 |  |  |  |  |  | 1 |  |  |  |
-| 410-10 | The hospital where Ruth works | 3:13 |  |  |  |  |  | 20 |  |  |  |
-| 410-11 | The Caledonia subway | 3:21 |  |  |  |  |  | 1 |  |  |  |
-| 410-12 | The park | 4:48 |  |  |  |  |  | 1 |  |  |  |
-| 410-13 | The Overlook | 4:53 | 1 |  |  |  |  | 1 |  |  |  |
-| 410-14 | Natural History Museum | 5:14 | 6 |  |  |  |  | 3 |  |  |  |
-| 410-15 | The cafe across from the museum | 5:14 |  |  |  |  |  | 1 |  |  |  |
-| 410-16 | The docks, Caledonia Harbor | 5:24 | 23 |  |  |  |  | 19 |  |  |  |
-| 410-17 | 7-Eleven | 5:63 | 1 |  |  |  |  | 1 |  |  |  |
-| 410-18 | The twin rivers | 9:7 | 2 | 1 |  |  |  | 6 |  |  |  |
-| 410-19 | The Junctions | 9:22 | 1 |  |  |  |  | 1 |  |  |  |
-| 410-20 | The patrol rooftops above the minivan stop | 9:23 |  |  |  |  |  | 10 |  |  |  |
-| 410-21 | The alley by the minivan stop | 9:52 |  |  |  |  |  | 4 |  |  |  |
-| 410-22 | The street of the minivan stop | 9:59 |  |  |  |  |  | 10 |  |  |  |
-| 410-23 | The construction site | 10:51 | 4 | 2 | 1 |  |  | 9 |  |  |  |
-| 410-24 | Frederick Douglass Bridge | 10:51 | 2 |  |  |  |  | 20 |  |  |  |
-| 410-25 | The rooftop with the brick vestibule | 11:33 |  |  |  |  |  | 6 |  |  |  |
-| 410-26 | The Bean Post | 12:87 | 2 |  |  |  |  | 2 |  |  |  |
-| 410-27 | The community center, Old Caledonia | 14b:63 | 5 | 1 |  |  |  | 5 |  | 1 |  |
-| 410-28 | The fire stair where Ahdia carries Gloom Girl | 14b:81 |  |  |  |  |  | 4 |  |  |  |
-| 410-29 | The waterfront ambush site | 14b:111 | 1 |  |  |  |  | 2 |  |  |  |
-| 410-30 | The alley where Ahdia collapses | 14b:137 |  |  |  |  |  | 2 |  |  |  |
-| 410-31 | The parking structure | 17:3 | 4 |  |  |  |  | 4 |  |  |  |
-| 410-32 | Montclair Country Club | 17:49 | 1 |  |  |  |  | 1 |  |  |  |
-| 410-33 | The staging roof | 18:1 | 1 |  |  |  |  | 5 |  |  |  |
-| 410-34 | Rodriguez's Bodega, Morrison Street | 21:125 | 1 |  |  |  |  | 2 |  |  |  |
-| 410-35 | The roller derby track | 22:27 |  |  |  |  |  | 1 |  |  |  |
-| 410-36 | The loading dock where Tess leaves Jericho | 22:85 |  |  |  |  |  | 4 |  |  |  |
-| 410-37 | The row house alley | 22:121 |  |  |  |  |  | 6 |  |  |  |
-| 410-38 | The row house on the alley | 22:143 |  |  |  |  |  | 2 |  |  |  |
-| 410-39 | The apartment building Kain walks through | 22:171 |  |  |  |  |  | 1 |  |  |  |
-| 410-40 | Main Street | 23:153 | 8 |  | 3 |  | 2 | 63 |  |  |  |
-| 410-41 | Downtown Caledonia | 23:153 | 13 |  |  |  |  |  |  |  |  |
-| 410-42 | The bank | 23:201 |  | 1 |  | 4 |  | 8 | 1 |  |  |
-| 410-43 | The pharmacy on Main Street | 26:29 | 7 |  |  |  |  | 7 |  |  |  |
-| 410-44 | The alley mouth on Main Street | 26:29 |  |  |  |  |  | 3 |  |  |  |
-| 410-45 | The sandwich place doorway | 26:183 |  |  |  |  |  | 1 |  |  |  |
-| 410-46 | The highest roof in the city | 30:323 |  |  | 1 |  |  | 3 |  |  |  |
-| 410-47 | The residential roof under Ahdia's craft | 30:325 |  |  |  |  |  | 2 |  |  |  |
-| 410-48 | The school with the drill stairwell | 30:347 |  |  |  |  |  | 1 |  |  |  |
-| 410-49 | The corner store | 30:349 | 2 |  |  |  |  | 3 |  |  |  |
+| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 230 Body | 600 Acts | 610 Used | 630 Setup planted | 635 Setup returns | 640 Pays off | 800 Theme |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 410-1 | Caledonia | 1:5 | 33 | 6 | 3 |  |  | 26 |  |  |  | 1 |
+| 410-2 | State and Telegraph rooftop | 1:21 | 1 |  |  |  |  | 1 |  |  |  |  |
+| 410-3 | Little Poland | 1:22 | 4 | 3 |  |  |  | 1 |  |  |  |  |
+| 410-4 | The rooftop route to Little Poland | 1:24 |  | 1 | 1 |  |  | 3 |  |  |  |  |
+| 410-5 | Fire escapes | 1:39 |  |  |  |  |  | 12 |  |  |  |  |
+| 410-6 | Alley of Renata's Bakery | 1:40 | 1 |  |  |  |  | 3 |  |  |  |  |
+| 410-7 | Grand Avenue | 1:40 |  |  |  |  |  | 2 |  |  |  |  |
+| 410-8 | The dinner restaurant | 1:75 |  | 1 |  |  |  | 3 |  |  |  |  |
+| 410-9 | The airport | 2:9 |  |  |  |  |  | 1 |  |  |  |  |
+| 410-10 | The hospital where Ruth works | 3:13 |  |  |  |  |  | 20 |  |  |  |  |
+| 410-11 | The Caledonia subway | 3:21 |  |  |  |  |  | 1 |  |  |  |  |
+| 410-12 | The park | 4:48 |  |  |  |  |  | 1 |  |  |  |  |
+| 410-13 | The Overlook | 4:53 | 1 |  |  |  |  | 1 |  |  |  |  |
+| 410-14 | Natural History Museum | 5:14 | 6 |  |  |  |  | 3 |  |  |  |  |
+| 410-15 | The cafe across from the museum | 5:14 |  |  |  |  |  | 1 |  |  |  |  |
+| 410-16 | The docks, Caledonia Harbor | 5:24 | 23 |  |  |  |  | 19 |  |  |  |  |
+| 410-17 | 7-Eleven | 5:63 | 1 |  |  |  |  | 1 |  |  |  |  |
+| 410-18 | The twin rivers | 9:7 | 2 | 1 |  |  |  | 6 |  |  |  |  |
+| 410-19 | The Junctions | 9:22 | 1 |  |  |  |  | 1 |  |  |  |  |
+| 410-20 | The patrol rooftops above the minivan stop | 9:23 |  |  |  |  |  | 10 |  |  |  |  |
+| 410-21 | The alley by the minivan stop | 9:52 |  |  |  |  |  | 4 |  |  |  |  |
+| 410-22 | The street of the minivan stop | 9:59 |  |  |  |  |  | 10 |  |  |  |  |
+| 410-23 | The construction site | 10:51 | 4 | 2 | 1 |  |  | 9 |  |  |  |  |
+| 410-24 | Frederick Douglass Bridge | 10:51 | 2 |  |  |  |  | 20 |  |  |  |  |
+| 410-25 | The rooftop with the brick vestibule | 11:33 |  |  |  |  |  | 6 |  |  |  |  |
+| 410-26 | The Bean Post | 12:87 | 2 |  |  |  |  | 2 |  |  |  |  |
+| 410-27 | The community center, Old Caledonia | 14b:63 | 5 | 1 |  |  |  | 5 | 2 |  | 2 |  |
+| 410-28 | The fire stair where Ahdia carries Gloom Girl | 14b:81 |  |  |  |  |  | 4 |  |  |  |  |
+| 410-29 | The waterfront ambush site | 14b:111 | 1 |  |  |  |  | 2 |  |  |  |  |
+| 410-30 | The alley where Ahdia collapses | 14b:137 |  |  |  |  |  | 2 |  |  |  |  |
+| 410-31 | The parking structure | 17:3 | 4 |  |  |  |  | 4 |  |  |  |  |
+| 410-32 | Montclair Country Club | 17:49 | 1 |  |  |  |  | 1 |  |  |  |  |
+| 410-33 | The staging roof | 18:1 | 1 |  |  |  |  | 5 |  |  |  |  |
+| 410-34 | Rodriguez's Bodega, Morrison Street | 21:125 | 1 |  |  |  |  | 2 |  |  |  |  |
+| 410-35 | The roller derby track | 22:27 |  |  |  |  |  | 1 |  |  |  |  |
+| 410-36 | The loading dock where Tess leaves Jericho | 22:85 |  |  |  |  |  | 4 |  |  |  |  |
+| 410-37 | The row house alley | 22:121 |  |  |  |  |  | 6 |  |  |  |  |
+| 410-38 | The row house on the alley | 22:143 |  |  |  |  |  | 2 |  |  |  |  |
+| 410-39 | The apartment building Kain walks through | 22:171 |  |  |  |  |  | 1 |  |  |  |  |
+| 410-40 | Main Street | 23:153 | 8 |  | 3 |  | 2 | 63 |  |  |  |  |
+| 410-41 | Downtown Caledonia | 23:153 | 13 |  |  |  |  |  |  |  |  |  |
+| 410-42 | The bank | 23:201 |  | 1 |  | 4 |  | 8 | 3 | 2 | 1 |  |
+| 410-43 | The pharmacy on Main Street | 26:29 | 7 |  |  |  |  | 7 |  |  |  |  |
+| 410-44 | The alley mouth on Main Street | 26:29 |  |  |  |  |  | 3 |  |  |  |  |
+| 410-45 | The sandwich place doorway | 26:183 |  |  |  |  |  | 1 |  |  |  |  |
+| 410-46 | The highest roof in the city | 30:323 |  |  | 1 |  |  | 3 |  |  |  |  |
+| 410-47 | The residential roof under Ahdia's craft | 30:325 |  |  |  |  |  | 2 |  |  |  |  |
+| 410-48 | The school with the drill stairwell | 30:347 |  |  |  |  |  | 1 |  |  |  |  |
+| 410-49 | The corner store | 30:349 | 2 |  |  |  |  | 3 |  |  |  |  |
 
 ## 420 Places: homes
 
@@ -818,7 +819,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 200 Fact | 210 Looks | 610 Used |
 |---|---|---|---|---|---|---|
-| 430-1 | The parkour school (the Academy) | 1:26 | 10 | 4 | 1 | 38 |
+| 430-1 | The parkour school (the Academy) | 1:26 | 10 | 4 | 1 | 39 |
 | 430-2 | Firas's office at the Academy | 12:5 |  |  |  | 3 |
 | 430-3 | The Academy climbing wall | 12:79 |  |  |  | 3 |
 | 430-4 | The Academy roof | 13:7 | 1 |  |  | 9 |
@@ -836,10 +837,10 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 440-6 | CADENS Research Division | 15:51 |  |  | 2 | 1 |
 | 440-7 | CADENS medical bay | 15:85 | 5 |  | 2 | 4 |
 | 440-8 | The CADENS changing room | 15:101 |  |  |  | 3 |
-| 440-9 | CADENS armory | 15:159 | 3 |  | 1 | 2 |
-| 440-10 | The armory firing range | 15:163 |  |  |  | 3 |
-| 440-11 | CADENS training room | 15:271 | 2 |  | 1 | 3 |
-| 440-12 | Temporary Quarters 7 | 15:295 | 1 | 2 | 2 | 2 |
+| 440-9 | CADENS armory | 15:163 | 3 |  | 1 | 2 |
+| 440-10 | The armory firing range | 15:167 |  |  |  | 3 |
+| 440-11 | CADENS training room | 15:275 | 2 |  | 1 | 3 |
+| 440-12 | Temporary Quarters 7 | 15:299 | 1 | 2 | 2 | 2 |
 | 440-13 | The surveillance bunker | 16:1 | 5 |  | 1 | 2 |
 | 440-14 | The elevator at CADENS | 16:1 |  |  |  | 3 |
 | 440-15 | The observation window over Ahdia | 19:161 |  |  |  | 4 |
@@ -854,36 +855,36 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 ## 450 Places: Kain's sites
 
-| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 610 Used | 630 Setup |
-|---|---|---|---|---|---|---|---|
-| 450-1 | Kain's dockside warehouse | 5:20 |  | 1 | 9 | 52 | 1 |
-| 450-2 | The dockside warehouse's roof windows | 5:36 |  |  | 1 | 4 |  |
-| 450-3 | The dockside warehouse catwalk | 5:36 |  |  |  | 4 |  |
-| 450-4 | The dockside warehouse trapdoor | 5:36 |  |  |  | 1 |  |
-| 450-5 | The dockside warehouse stairs | 6:36 |  |  |  | 2 |  |
-| 450-6 | Kain's office over the city | 17:5 |  |  | 1 | 5 |  |
-| 450-7 | The window of Kain's tower office | 17:67 |  |  |  | 5 |  |
-| 450-8 | The vault under the tower | 17:173 |  | 1 | 1 | 9 |  |
-| 450-9 | The tower elevator | 17:225 |  |  |  | 2 |  |
-| 450-10 | The District 7 warehouse | 18:1 | 1 |  |  | 8 |  |
-| 450-11 | The loading dock at District 7 | 18:15 |  |  |  | 2 |  |
-| 450-12 | The container yard | 18:119 | 1 |  |  | 14 |  |
-| 450-13 | Kain's mansion | 21:27 | 7 | 3 |  | 11 |  |
-| 450-14 | The mansion basement vault | 21:149 |  | 1 | 2 | 3 |  |
-| 450-15 | The mansion kitchen | 21:163 |  |  |  | 2 |  |
-| 450-16 | The wine cellar | 21:163 | 1 |  |  | 2 |  |
-| 450-17 | The mansion office | 21:185 |  |  | 3 | 23 |  |
-| 450-18 | The mansion stairs | 21:189 |  |  |  | 2 |  |
-| 450-19 | The west lawn | 21:207 | 2 |  |  | 2 |  |
-| 450-20 | The linen closet | 21:211 | 1 |  |  | 3 |  |
-| 450-21 | The mansion office balcony | 21:287 |  |  |  | 3 |  |
-| 450-22 | The fountain | 22:5 | 5 |  |  | 4 |  |
-| 450-23 | The mansion office's west window | 22:5 |  |  |  | 7 |  |
-| 450-24 | The electrical room | 22:83 | 1 |  |  | 1 |  |
-| 450-25 | The mansion hedge | 22:83 |  |  |  | 1 |  |
-| 450-26 | The elevators down to the tank room | 30:379 |  |  |  | 2 |  |
-| 450-27 | The tank room under the building | 30:383 |  | 1 | 2 | 4 |  |
-| 450-28 | The tanks with the Kain copies | 30:387 |  |  |  | 2 |  |
+| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 610 Used |
+|---|---|---|---|---|---|---|
+| 450-1 | Kain's dockside warehouse | 5:20 |  | 1 | 9 | 55 |
+| 450-2 | The dockside warehouse's roof windows | 5:36 |  |  | 1 | 4 |
+| 450-3 | The dockside warehouse catwalk | 5:36 |  |  |  | 4 |
+| 450-4 | The dockside warehouse trapdoor | 5:36 |  |  |  | 1 |
+| 450-5 | The dockside warehouse stairs | 6:36 |  |  |  | 2 |
+| 450-6 | Kain's office over the city | 17:5 |  |  | 1 | 5 |
+| 450-7 | The window of Kain's tower office | 17:67 |  |  |  | 5 |
+| 450-8 | The vault under the tower | 17:173 |  | 1 | 1 | 9 |
+| 450-9 | The tower elevator | 17:225 |  |  |  | 2 |
+| 450-10 | The District 7 warehouse | 18:1 | 1 |  |  | 8 |
+| 450-11 | The loading dock at District 7 | 18:15 |  |  |  | 2 |
+| 450-12 | The container yard | 18:119 | 1 |  |  | 14 |
+| 450-13 | Kain's mansion | 21:27 | 7 | 3 |  | 11 |
+| 450-14 | The mansion basement vault | 21:149 |  | 1 | 2 | 3 |
+| 450-15 | The mansion kitchen | 21:163 |  |  |  | 2 |
+| 450-16 | The wine cellar | 21:163 | 1 |  |  | 2 |
+| 450-17 | The mansion office | 21:185 |  |  | 3 | 23 |
+| 450-18 | The mansion stairs | 21:189 |  |  |  | 2 |
+| 450-19 | The west lawn | 21:207 | 2 |  |  | 2 |
+| 450-20 | The linen closet | 21:211 | 1 |  |  | 3 |
+| 450-21 | The mansion office balcony | 21:287 |  |  |  | 3 |
+| 450-22 | The fountain | 22:5 | 5 |  |  | 4 |
+| 450-23 | The mansion office's west window | 22:5 |  |  |  | 7 |
+| 450-24 | The electrical room | 22:83 | 1 |  |  | 1 |
+| 450-25 | The mansion hedge | 22:83 |  |  |  | 1 |
+| 450-26 | The elevators down to the tank room | 30:379 |  |  |  | 2 |
+| 450-27 | The tank room under the building | 30:383 |  | 1 | 2 | 4 |
+| 450-28 | The tanks with the Kain copies | 30:387 |  |  |  | 2 |
 
 ## 460 Places: outside Caledonia
 
@@ -921,26 +922,26 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 ## 520 Organizations: police, military, government
 
-| Code | Name | First | 110 Named | 200 Fact | 500 Relationship | 600 Acts | 610 Used | 620 Knows | 630 Setup | 800 Theme |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 520-1 | Caledonia Police (CCPD) | 1:9 | 9 | 9 | 1 | 4 | 13 | 1 |  | 19 |
-| 520-2 | U.S. Army | 2:8 | 1 |  |  |  | 1 |  | 1 |  |
-| 520-3 | The Marines | 4:63 | 1 |  | 1 |  |  |  |  |  |
-| 520-4 | SWAT | 11:37 | 3 |  |  | 2 | 1 |  |  |  |
-| 520-5 | CADENS | 13:15 | 36 | 18 | 5 | 2 | 10 | 4 | 4 | 15 |
-| 520-6 | FBI | 17:23 | 1 |  |  |  | 1 |  |  |  |
-| 520-7 | CIA | 17:23 | 1 |  |  |  | 1 |  |  |  |
-| 520-8 | Special Access Programs | 17:35 | 1 |  |  |  | 1 |  |  |  |
-| 520-9 | The Pentagon | 17:59 | 2 |  |  |  | 2 |  |  |  |
-| 520-10 | The National Guard | 30:125 | 1 |  |  |  | 1 |  |  |  |
+| Code | Name | First | 110 Named | 200 Fact | 300 Uses ability | 310 Ability limit | 500 Relationship | 600 Acts | 610 Used | 620 Knows | 800 Theme |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 520-1 | Caledonia Police (CCPD) | 1:9 | 9 | 9 |  |  | 1 | 4 | 13 | 1 | 19 |
+| 520-2 | U.S. Army | 2:8 | 1 |  |  |  |  |  | 2 |  |  |
+| 520-3 | The Marines | 4:63 | 1 |  |  |  | 1 |  |  |  |  |
+| 520-4 | SWAT | 11:37 | 3 |  |  |  |  | 2 | 1 |  |  |
+| 520-5 | CADENS | 13:15 | 36 | 19 | 1 | 1 | 5 | 2 | 14 | 4 | 15 |
+| 520-6 | FBI | 17:23 | 1 |  |  |  |  |  | 1 |  |  |
+| 520-7 | CIA | 17:23 | 1 |  |  |  |  |  | 1 |  |  |
+| 520-8 | Special Access Programs | 17:35 | 1 |  |  |  |  |  | 1 |  |  |
+| 520-9 | The Pentagon | 17:59 | 2 |  |  |  |  |  | 2 |  |  |
+| 520-10 | The National Guard | 30:125 | 1 |  |  |  |  |  | 1 |  |  |
 
 ## 530 Organizations: business, politics, crime
 
-| Code | Name | First | 110 Named | 200 Fact | 600 Acts | 610 Used | 630 Setup |
-|---|---|---|---|---|---|---|---|
-| 530-1 | The insurance company | 3:8 |  |  | 1 |  |  |
-| 530-2 | TRIOMF | 5:32 | 5 | 3 |  | 7 | 1 |
-| 530-3 | Kain's PAC | 21:147 | 3 |  |  | 4 |  |
+| Code | Name | First | 110 Named | 200 Fact | 600 Acts | 610 Used |
+|---|---|---|---|---|---|---|
+| 530-1 | The insurance company | 3:8 |  |  | 1 |  |
+| 530-2 | TRIOMF | 5:32 | 5 | 3 |  | 8 |
+| 530-3 | Kain's PAC | 21:147 | 3 |  |  | 4 |
 
 ## 540 Organizations: media
 
@@ -958,30 +959,30 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 ## 610 Abilities: powers
 
-| Code | Name | First | 110 Named | 200 Fact | 300 Uses ability | 310 Ability limit | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff | 800 Theme |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 610-1 | Time power | 2:65 |  | 13 | 37 | 41 | 4 | 67 | 2 | 2 |  | 1 |
-| 610-2 | Enhanced strength | 11:46 |  |  | 3 |  | 1 |  |  |  |  |  |
-| 610-3 | Tess's teleportation (by FAERIS) | 12:17 |  | 1 | 11 | 3 | 1 | 4 |  |  |  |  |
-| 610-4 | The Go Squad's powers, spoken of as a set | 12:19 |  |  |  |  |  | 38 |  |  |  |  |
-| 610-5 | Translocation (FAERIS) | 12:151 | 8 | 2 | 6 | 4 | 1 | 1 |  |  |  |  |
-| 610-6 | Force amplification | 13:193 | 3 | 3 | 14 |  |  | 6 | 1 |  | 2 |  |
-| 610-7 | Selective time control of her own body | 14a:91 |  |  | 3 | 2 |  |  | 1 | 2 |  |  |
-| 610-8 | Shrinking the time field | 15:275 |  | 2 | 2 |  |  | 1 |  |  |  |  |
-| 610-9 | Time bubbles around others, amplified by FAERIS | 16:29 |  | 2 | 6 |  |  | 3 |  |  |  |  |
-| 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 16:29 |  |  | 3 |  |  |  |  |  |  |  |
-| 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 16:49 |  | 1 | 4 |  |  |  |  |  |  |  |
-| 610-12 | Victor's strength (by Ahdia and FAERIS) | 16:63 |  | 1 | 4 | 1 |  |  |  |  |  |  |
-| 610-13 | Ruth's callouts | 16:127 |  | 1 | 6 |  |  | 1 | 1 | 2 |  | 1 |
-| 610-14 | Tank strength | 17:165 |  |  | 4 |  |  | 8 |  | 1 |  |  |
-| 610-15 | The Heart's effect on time and things near it | 17:195 |  |  |  |  |  | 3 |  |  |  |  |
-| 610-16 | The Heart's power: bonding with a body and remaking it | 17:229 |  |  |  |  |  | 28 |  |  |  |  |
-| 610-17 | Kain's growth and strength | 23:41 |  | 2 | 8 |  |  | 23 |  |  |  |  |
-| 610-18 | Pushing time forward (speeding up) | 24:35 |  | 3 | 7 | 9 | 2 | 9 |  | 1 | 1 |  |
-| 610-19 | The Heart's light leaving people and going back into Kain | 27:25 |  |  |  |  |  | 8 |  |  |  |  |
-| 610-20 | Pushing and pulling at once | 29:65 |  |  | 1 | 1 |  | 3 |  | 1 |  |  |
-| 610-21 | Ahdia outside her body, in the hallway of doors | 29:113 |  |  |  |  | 13 |  |  |  |  |  |
-| 610-22 | Ruth's lift off the gravel (nothing on the page explains it) | 30:351 |  |  |  |  | 1 |  |  |  |  |  |
+| Code | Name | First | 110 Named | 200 Fact | 300 Uses ability | 310 Ability limit | 600 Acts | 610 Used | 620 Knows | 630 Setup planted | 635 Setup returns | 640 Pays off | 800 Theme |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 610-1 | Time power | 2:65 |  | 13 | 37 | 41 | 4 | 68 | 2 | 2 |  | 3 | 1 |
+| 610-2 | Enhanced strength | 11:46 |  |  | 3 |  | 1 |  |  |  |  |  |  |
+| 610-3 | Tess's teleportation (by FAERIS) | 12:17 |  | 1 | 11 | 3 | 1 | 4 |  |  |  |  |  |
+| 610-4 | The Go Squad's powers, spoken of as a set | 12:19 |  |  |  |  |  | 38 |  |  |  |  |  |
+| 610-5 | Translocation (FAERIS) | 12:151 | 8 | 2 | 6 | 4 | 1 | 1 |  |  |  |  |  |
+| 610-6 | Force amplification | 13:193 | 3 | 3 | 14 |  |  | 6 | 1 | 5 |  | 4 |  |
+| 610-7 | Selective time control of her own body | 14a:91 |  |  | 3 | 2 |  |  | 1 | 2 | 3 | 1 |  |
+| 610-8 | Shrinking the time field | 15:279 |  | 2 | 2 |  |  | 1 |  |  |  |  |  |
+| 610-9 | Time bubbles around others, amplified by FAERIS | 16:29 |  | 2 | 6 |  |  | 3 |  |  |  |  |  |
+| 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 16:29 |  |  | 3 |  |  |  |  |  |  |  |  |
+| 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 16:49 |  | 1 | 4 |  |  |  |  |  |  |  |  |
+| 610-12 | Victor's strength (by Ahdia and FAERIS) | 16:63 |  | 1 | 4 | 1 |  |  |  |  |  |  |  |
+| 610-13 | Ruth's callouts | 16:127 |  | 1 | 6 |  |  | 1 | 1 | 2 | 4 |  | 1 |
+| 610-14 | Tank strength | 17:165 |  |  | 4 |  |  | 9 |  |  |  |  |  |
+| 610-15 | The Heart's effect on time and things near it | 17:195 |  |  |  |  |  | 3 |  |  |  |  |  |
+| 610-16 | The Heart's power: bonding with a body and remaking it | 17:229 |  |  |  |  |  | 28 |  |  |  |  |  |
+| 610-17 | Kain's growth and strength | 23:41 |  | 2 | 8 |  |  | 23 |  |  |  |  |  |
+| 610-18 | Pushing and pulling at once | 24:11 |  |  | 1 | 1 |  | 3 |  | 1 | 1 | 2 |  |
+| 610-19 | Pushing time forward (speeding up) | 24:35 |  | 3 | 7 | 9 | 2 | 11 |  |  |  |  |  |
+| 610-20 | The Heart's light leaving people and going back into Kain | 27:25 |  |  |  |  |  | 8 |  |  |  |  |  |
+| 610-21 | Ahdia outside her body, in the hallway of doors | 29:113 |  |  |  |  | 13 |  |  |  |  |  |  |
+| 610-22 | Ruth's lift off the gravel (nothing on the page explains it) | 30:351 |  |  |  |  | 1 |  |  |  |  |  |  |
 
 ## 620 Abilities: trained skills
 
@@ -1035,12 +1036,12 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 650 Occurs |
 |---|---|---|---|
-| 640-1 | All hand-to-hand moves | 1:51 | 129 |
+| 640-1 | All hand-to-hand moves | 1:51 | 130 |
 | 640-2 | Elbow | 1:51 | 5 |
 | 640-3 | Punch | 1:51 | 12 |
 | 640-4 | Duck or dodge | 1:51 | 2 |
 | 640-5 | Block or parry | 1:52 | 6 |
-| 640-6 | Grab | 2:94 | 4 |
+| 640-6 | Grab | 2:94 | 5 |
 | 640-7 | Shove | 2:95 | 4 |
 | 640-8 | Throw or takedown | 4:55 | 17 |
 | 640-9 | Strike with something in the hand | 4:56 | 13 |
@@ -1062,118 +1063,133 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 ## 710 Story: setups and payoffs
 
-| Code | Name | First | 110 Named | 200 Fact | 230 Body | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff | 800 Theme |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 710-1 | Squad rule: stay secret, stay hidden, never take credit | 1:15 |  |  |  | 1 | 3 |  | 2 |  |  |
-| 710-2 | The charity gala for the rich | 1:31 |  |  |  |  | 1 |  | 2 |  |  |
-| 710-3 | "No better place, no better time" | 1:77 | 14 |  |  |  | 12 |  |  | 5 |  |
-| 710-4 | The parents' disappearance in Montana | 2:9 |  | 2 |  | 2 | 7 |  | 3 |  |  |
-| 710-5 | Freezing time costs Ahdia something | 2:71 |  | 1 |  |  | 14 | 2 | 5 | 2 |  |
-| 710-6 | Who shot Firas | 3:33 |  |  |  | 1 | 3 |  | 3 | 1 |  |
-| 710-7 | CR-7 tested on Firas | 3:60 |  |  |  | 4 | 1 |  | 6 |  |  |
-| 710-8 | Firas's recovery | 4:21 |  | 1 |  | 5 | 8 |  |  |  |  |
-| 710-9 | Squad rule: no guns | 4:64 | 1 |  |  |  |  |  | 1 |  | 1 |
-| 710-10 | Rescue Dr. Jericho | 5:14 |  |  |  |  | 4 |  | 5 | 3 |  |
-| 710-11 | Ahdia is shot in the chest | 7:24 |  |  |  | 1 | 7 | 1 | 1 | 2 |  |
-| 710-12 | Ahdia is believed dead | 7:40 |  |  |  | 3 | 9 | 2 | 3 | 2 |  |
-| 710-13 | How the squad survived the rocket | 7:71 |  |  |  |  | 8 |  | 13 | 2 | 1 |
-| 710-14 | Ahdia saved Kain | 8:17 |  | 1 |  | 1 |  |  | 1 |  |  |
-| 710-15 | The minivan stop | 9:59 |  |  |  | 1 |  |  | 1 | 1 |  |
-| 710-16 | How the police found the squad | 10:44 |  |  |  | 2 |  | 1 | 6 |  |  |
-| 710-17 | "Elvis has left the building" | 10:49 | 2 | 1 |  | 1 |  |  | 1 |  |  |
-| 710-18 | Gloom Girl jumps off the bridge | 10:60 |  |  |  | 2 | 7 |  | 1 | 2 |  |
-| 710-19 | The SWAT guns do not fire | 11:45 |  |  |  |  |  |  | 2 | 1 |  |
-| 710-20 | Sudden strength on the rooftop | 11:46 |  |  |  |  | 1 |  | 3 | 1 |  |
-| 710-21 | Night Knight's quarter-mile jump | 12:1 |  |  |  |  | 2 |  | 1 | 1 |  |
-| 710-22 | Disbanding the squad | 12:27 |  |  |  | 1 | 3 |  |  | 1 |  |
-| 710-23 | What Ahdia saw when she bonded | 13:113 |  |  |  |  |  |  | 3 |  |  |
-| 710-24 | The police ambush, shown | 13:201 |  |  |  |  | 6 |  | 2 |  |  |
-| 710-25 | Ahdia's clothes wear out from freezing | 14b:51 |  | 1 |  |  |  |  | 1 |  |  |
-| 710-26 | Ahdia joins CADENS | 14b:105 |  |  |  | 1 | 7 |  | 4 | 2 |  |
-| 710-27 | Ahdia's body is breaking down | 14b:159 |  | 5 |  |  | 10 |  | 5 |  |  |
-| 710-28 | Eighteen months to live | 14b:195 | 12 |  | 1 |  | 11 | 2 | 2 | 1 |  |
-| 710-29 | The Seed is replacing Ahdia | 14b:195 |  | 4 |  |  | 4 |  | 2 | 1 |  |
-| 710-30 | Chief Whitford hunts the squad | 14b:211 |  |  |  |  |  |  | 2 |  |  |
-| 710-31 | Kain collects artifacts | 14b:223 |  |  |  |  | 5 |  | 1 |  |  |
-| 710-32 | The bigger mission coming | 14b:223 |  |  |  |  |  |  | 4 |  |  |
-| 710-33 | Ryu's heart rate around Ahdia | 15:181 |  |  |  |  |  |  | 3 |  |  |
-| 710-34 | Codename Auerbach | 15:309 | 9 | 1 |  | 1 | 7 | 1 | 2 |  |  |
-| 710-35 | Tess can't repeat the teleport | 16:15 |  |  |  | 1 | 1 |  |  | 1 |  |
-| 710-36 | Firas is left behind | 16:133 |  |  |  |  | 2 |  | 2 |  |  |
-| 710-37 | The trap at District 7 | 17:1 |  |  |  |  | 1 |  | 12 | 1 |  |
-| 710-38 | Kain wants Ruth's research | 17:111 |  |  |  |  |  | 1 | 4 |  |  |
-| 710-39 | The Heart will be used on people | 17:221 |  |  |  |  | 1 |  | 3 | 2 |  |
-| 710-40 | The codenames are public | 18:21 |  |  |  |  | 3 |  | 3 |  |  |
-| 710-41 | The squad fights without powers | 18:81 |  |  |  |  | 13 |  | 3 |  |  |
-| 710-42 | FAERIS learns to enhance without Ahdia | 19:167 |  | 2 |  |  | 2 | 1 | 5 |  |  |
-| 710-43 | Ruth becomes CADENS liaison | 19:193 |  |  |  |  | 1 |  | 1 |  |  |
-| 710-44 | FAERIS becomes aware | 20:147 |  |  |  |  |  |  | 4 |  |  |
-| 710-45 | Ruth will teach Ahdia her worth | 20:271 |  |  |  |  |  |  | 1 |  |  |
-| 710-46 | Ruth returns with CADENS | 21:5 |  |  |  |  |  |  | 1 | 2 |  |
-| 710-47 | The photo folded in Whitford's frame | 21:17 |  |  |  |  |  |  | 2 |  |  |
-| 710-48 | Kain wants to supply god-like power | 21:237 |  |  |  |  | 2 |  | 3 |  |  |
-| 710-49 | Kain takes the Heart | 22:59 |  |  |  |  |  |  | 5 | 1 |  |
-| 710-50 | Tess wants a new name | 22:185 |  |  |  |  |  |  | 1 |  |  |
-| 710-51 | Kain will complete or die | 23:41 |  | 1 |  |  | 1 |  | 5 |  |  |
-| 710-52 | CADENS will not go without clearance | 23:203 |  |  |  | 1 | 3 |  | 1 | 5 |  |
-| 710-53 | The red door: pushing instead of pulling | 24:7 |  |  |  | 1 | 2 |  | 5 | 2 |  |
-| 710-54 | Ahdia keeps the eighth dose | 24:141 |  |  |  |  | 1 |  | 1 | 2 |  |
-| 710-55 | The team finds out Ruth lied | 25:41 |  |  |  | 1 | 4 |  |  | 2 |  |
-| 710-56 | "Later": Ahdia and Firas will talk | 26:143 |  |  |  |  |  |  | 3 | 1 |  |
-| 710-57 | Her skin opens and shows light | 29:71 |  |  |  |  | 1 |  |  | 1 |  |
-| 710-58 | Firas goes into the singularity | 29:175 |  |  |  |  | 4 |  |  | 1 |  |
-| 710-59 | The Seed has gone dormant | 30:91 |  |  |  |  | 2 |  | 1 |  |  |
-| 710-60 | Whether the Go Squad goes on | 30:145 |  |  |  |  | 1 |  | 3 | 2 |  |
-| 710-61 | The proof against the police | 30:151 |  |  |  |  |  |  | 2 |  |  |
-| 710-62 | Ruth's heels lift off the gravel | 30:351 |  |  |  |  |  |  | 1 |  |  |
-| 710-63 | Three more Hearts in storage | 30:413 |  |  |  |  |  |  | 1 |  |  |
-| 710-64 | The plan to eliminate Ahdia | 30:439 |  |  |  |  | 1 |  | 2 |  |  |
-| 710-65 | Someone is not done with Kain | 30:449 |  |  |  |  |  |  | 2 |  |  |
+| Code | Name | First | 110 Named | 200 Fact | 230 Body | 600 Acts | 610 Used | 620 Knows | 630 Setup planted | 635 Setup returns | 640 Pays off | 800 Theme |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 710-1 | Squad rule: stay secret, stay hidden, never take credit | 1:15 |  |  |  | 1 | 3 |  | 4 | 1 | 2 |  |
+| 710-2 | The charity gala for the rich | 1:31 |  |  |  |  | 1 |  | 2 |  | 1 |  |
+| 710-3 | "No better place, no better time" | 1:77 | 14 |  |  |  | 12 |  | 2 | 9 | 4 |  |
+| 710-4 | The parents' disappearance in Montana | 2:9 |  | 2 |  | 2 | 7 |  | 2 | 5 |  |  |
+| 710-5 | Ahdia fixes things for people without being seen | 2:32 |  |  |  |  |  |  | 5 | 4 | 2 |  |
+| 710-6 | The hallway of doors, and the other lives | 2:68 |  |  |  |  |  |  | 4 | 2 | 1 |  |
+| 710-7 | Freezing time costs Ahdia something | 2:71 |  | 1 |  |  | 14 | 2 | 5 | 7 | 3 |  |
+| 710-8 | Who shot Firas | 3:18 |  |  |  | 1 | 3 |  | 8 |  | 3 |  |
+| 710-9 | CR-7 tested on Firas | 3:58 |  |  |  | 4 | 1 |  | 8 | 1 | 5 |  |
+| 710-10 | Firas's recovery | 4:21 |  | 1 |  | 5 | 8 |  | 4 | 6 | 1 |  |
+| 710-11 | The codenames are public | 4:60 |  |  |  |  | 3 |  | 3 | 2 | 3 |  |
+| 710-12 | Squad rule: no guns | 4:64 | 1 |  |  |  |  |  | 1 |  | 1 | 1 |
+| 710-13 | Kain collects artifacts | 5:14 |  |  |  |  | 5 |  | 3 | 1 | 1 |  |
+| 710-14 | Rescue Dr. Jericho | 5:14 |  |  |  |  | 4 |  | 7 | 3 | 4 |  |
+| 710-15 | Firas is left behind | 5:47 |  |  |  |  | 2 |  | 3 | 1 | 3 |  |
+| 710-16 | Firas goes into the singularity | 5:65 |  |  |  |  | 4 |  | 3 | 3 | 1 |  |
+| 710-17 | "Already dead inside" | 5:67 |  |  |  |  |  |  | 2 | 7 | 2 |  |
+| 710-18 | Ahdia is shot in the chest | 7:24 |  |  |  | 1 | 7 | 1 | 2 | 4 | 1 |  |
+| 710-19 | Ahdia is believed dead | 7:40 |  |  |  | 3 | 9 | 2 | 4 | 6 | 3 |  |
+| 710-20 | How the squad survived the rocket | 7:71 |  |  |  |  | 8 |  | 9 | 7 | 2 | 1 |
+| 710-21 | Ahdia saved Kain | 8:17 |  | 1 |  | 1 |  |  | 1 |  | 3 |  |
+| 710-22 | The minivan stop | 9:59 |  |  |  | 1 |  |  | 2 |  | 2 |  |
+| 710-23 | How the police found the squad | 10:28 |  |  |  | 2 |  | 1 | 4 | 6 |  |  |
+| 710-24 | "Elvis has left the building" | 10:49 | 2 | 1 |  | 1 |  |  | 2 |  |  |  |
+| 710-25 | Gloom Girl jumps off the bridge | 10:58 |  |  |  | 2 | 7 |  | 2 | 4 | 2 |  |
+| 710-26 | Victor and Leah | 11:35 |  |  |  |  |  |  | 2 | 6 |  |  |
+| 710-27 | The SWAT guns do not fire | 11:45 |  |  |  |  |  |  | 2 | 2 | 2 |  |
+| 710-28 | Sudden strength on the rooftop | 11:46 |  |  |  |  | 1 |  | 3 | 3 | 3 |  |
+| 710-29 | Night Knight's quarter-mile jump | 12:1 |  |  |  |  | 2 |  | 2 | 2 | 1 |  |
+| 710-30 | Tess can't repeat the teleport | 12:19 |  |  |  | 1 | 1 |  | 3 | 1 | 2 |  |
+| 710-31 | Disbanding the squad | 12:27 |  |  |  | 1 | 3 |  | 1 | 1 | 1 |  |
+| 710-32 | The bigger mission coming | 13:53 |  |  |  |  |  |  | 8 | 2 |  |  |
+| 710-33 | Ahdia joins CADENS | 13:61 |  |  |  | 1 | 7 |  | 6 |  | 2 |  |
+| 710-34 | FAERIS learns to enhance without Ahdia | 13:71 |  | 2 |  |  | 2 | 1 | 7 | 2 |  |  |
+| 710-35 | Ahdia walked with no heartbeat | 13:99 |  |  |  |  |  |  | 2 | 1 |  |  |
+| 710-36 | What Ahdia saw when she bonded | 13:113 |  |  |  |  |  |  | 4 |  |  |  |
+| 710-37 | The huge thing that watches Ahdia | 13:115 |  |  |  |  |  |  | 3 | 1 | 4 |  |
+| 710-38 | Temporalists stuck in "The Unmoving" | 13:139 |  |  |  |  |  |  | 1 | 1 |  |  |
+| 710-39 | What Ahdia said on the dock | 13:141 |  |  |  |  |  |  | 1 |  |  |  |
+| 710-40 | Anger starts the freeze, calm ends it | 13:171 |  |  |  |  |  |  | 3 | 2 | 3 |  |
+| 710-41 | The police ambush, shown | 13:201 |  |  |  |  | 6 |  | 2 | 2 | 2 |  |
+| 710-42 | Ruth will teach Ahdia her worth | 13:227 |  |  |  |  |  |  | 5 |  | 2 |  |
+| 710-43 | Ahdia's clothes wear out from freezing | 14b:51 |  | 1 |  |  |  |  | 1 |  | 1 |  |
+| 710-44 | FAERIS becomes aware | 14b:123 |  |  |  |  |  |  | 5 | 1 |  |  |
+| 710-45 | Ahdia's body is breaking down | 14b:159 |  | 5 |  |  | 10 |  | 6 | 4 | 1 |  |
+| 710-46 | Eighteen months to live | 14b:195 | 12 |  | 1 |  | 11 | 2 | 2 | 6 | 1 |  |
+| 710-47 | The Seed is replacing Ahdia | 14b:195 |  | 4 |  |  | 4 |  | 3 | 1 | 2 |  |
+| 710-48 | Chief Whitford hunts the squad | 14b:211 |  |  |  |  |  |  | 3 |  | 1 |  |
+| 710-49 | Ryu's heart rate around Ahdia | 15:185 |  |  |  |  |  |  | 3 |  |  |  |
+| 710-50 | Codename Auerbach | 15:313 | 9 | 1 |  | 1 | 7 | 1 | 2 | 2 |  |  |
+| 710-51 | The trap at District 7 | 17:1 |  |  |  |  | 1 |  | 11 | 1 | 2 |  |
+| 710-52 | Kain wants Ruth's research | 17:111 |  |  |  |  |  | 1 | 3 | 2 |  |  |
+| 710-53 | CADENS will not go without clearance | 17:135 |  |  |  | 1 | 3 |  | 2 | 4 | 5 |  |
+| 710-54 | The Heart will be used on people | 17:167 |  |  |  |  | 1 |  | 4 |  | 3 |  |
+| 710-55 | The caller wants the squad gone | 17:275 |  |  |  |  |  |  | 3 | 2 |  |  |
+| 710-56 | The squad fights without powers | 18:81 |  |  |  |  | 13 |  | 3 | 2 | 3 |  |
+| 710-57 | Ruth returns with CADENS | 18:127 |  |  |  |  |  |  | 3 | 2 | 2 |  |
+| 710-58 | Ruth becomes CADENS liaison | 19:193 |  |  |  |  | 1 |  | 1 |  | 2 |  |
+| 710-59 | The team finds out Ruth lied | 19:195 |  |  |  | 1 | 4 |  | 5 | 1 | 4 |  |
+| 710-60 | The photo folded in Whitford's frame | 21:17 |  |  |  |  |  |  | 2 |  |  |  |
+| 710-61 | Kain takes the Heart | 21:175 |  |  |  |  |  |  | 8 | 1 | 2 |  |
+| 710-62 | Kain wants to supply god-like power | 21:237 |  |  |  |  | 2 |  | 3 | 2 | 1 |  |
+| 710-63 | The proof against the police | 21:271 |  |  |  |  |  |  | 1 | 2 |  |  |
+| 710-64 | Tess wants a new name | 22:185 |  |  |  |  |  |  | 1 |  |  |  |
+| 710-65 | Kain will complete or die | 23:41 |  | 1 |  |  | 1 |  | 5 | 1 | 2 |  |
+| 710-66 | The red door: pushing instead of pulling | 24:7 |  |  |  | 1 | 2 |  | 6 | 1 | 3 |  |
+| 710-67 | Ahdia keeps the eighth dose | 24:107 |  |  |  |  | 1 |  | 2 | 1 | 2 |  |
+| 710-68 | "Later": Ahdia and Firas will talk | 26:143 |  |  |  |  |  |  | 3 |  | 1 |  |
+| 710-69 | "We killed them" | 27:21 |  |  |  |  |  |  | 2 | 1 |  |  |
+| 710-70 | The squad pulls Ahdia back | 29:43 |  |  |  |  |  |  | 1 | 3 | 2 |  |
+| 710-71 | Her skin opens and shows light | 29:71 |  |  |  |  | 1 |  | 1 | 1 | 1 |  |
+| 710-72 | The Seed has gone dormant | 30:91 |  |  |  |  | 2 |  | 1 | 2 |  |  |
+| 710-73 | Whether the Go Squad goes on | 30:145 |  |  |  |  | 1 |  | 3 | 1 | 4 |  |
+| 710-74 | Ruth's heels lift off the gravel | 30:351 |  |  |  |  |  |  | 1 |  |  |  |
+| 710-75 | Three more Hearts in storage | 30:413 |  |  |  |  |  |  | 1 |  |  |  |
+| 710-76 | The plan to eliminate Ahdia | 30:439 |  |  |  |  | 1 |  | 4 |  |  |  |
+| 710-77 | Someone is not done with Kain | 30:449 |  |  |  |  |  |  | 2 |  |  |  |
 
 ## 720 Story: secrets
 
-| Code | Name | First | 110 Named | 200 Fact | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff |
-|---|---|---|---|---|---|---|---|---|---|
-| 720-1 | The Go Squad's identities are secret | 1:12 |  |  |  | 27 |  | 3 | 7 |
-| 720-2 | The parents worked beside CADENS in Montana | 2:7 |  |  | 1 | 3 | 2 | 4 | 1 |
-| 720-3 | Firas is a vigilante | 3:33 |  |  | 1 | 1 | 2 |  |  |
-| 720-4 | Why Ruth's career was buried | 3:62 |  | 2 |  |  |  | 2 |  |
-| 720-5 | Kain has the Hyper Seed | 5:31 |  | 1 |  | 2 |  | 1 |  |
-| 720-6 | Kain knows vigilantes are on to him | 7:41 |  |  |  |  | 1 |  |  |
-| 720-7 | Ahdia caused the squad's "powers" | 8:32 |  | 1 | 2 | 41 | 3 | 7 | 4 |
-| 720-8 | Tess is the Police Chief's daughter | 12:53 |  |  |  | 1 | 2 |  |  |
-| 720-9 | Tess posts about the Go Squad | 12:101 |  |  | 2 | 1 |  |  | 1 |
-| 720-10 | Ahdia is alive | 12:135 |  |  |  |  | 1 | 3 | 5 |
-| 720-11 | CADENS is watching Ahdia | 12:147 |  |  |  | 3 | 3 |  |  |
-| 720-12 | The woman scratched out of Victor's photo | 14b:63 |  |  |  | 1 |  | 1 |  |
-| 720-13 | CADENS helps Ahdia fake the squad's powers | 15:15 |  |  | 3 | 1 |  | 2 | 1 |
-| 720-14 | Kain and Whitford learn of CADENS | 17:29 |  |  | 1 | 1 |  |  |  |
-| 720-15 | The Overseer is Bourn | 17:39 | 7 | 3 |  | 2 |  | 1 | 1 |
-| 720-16 | The caller works with Kain | 17:249 |  |  |  | 1 |  | 2 |  |
-| 720-17 | Ruth learns the truth about the powers | 19:61 |  |  |  |  |  |  | 3 |
-| 720-18 | Firas doesn't know Ahdia is alive | 20:293 |  |  |  | 6 | 1 | 1 | 1 |
-| 720-19 | Whitford is on Kain's payroll | 21:271 |  |  |  | 2 |  |  | 1 |
-| 720-20 | Ahdia is the source of the powers (team doesn't know) | 23:29 |  |  |  |  |  | 4 |  |
-| 720-21 | What Ahdia saw in the hallway | 29:75 |  |  |  | 4 |  | 3 |  |
-| 720-22 | Ahdia lied about the eighth dose | 30:217 |  | 1 |  |  |  |  | 3 |
-| 720-23 | Kain blames an impersonator | 30:245 |  |  |  | 1 |  | 5 |  |
-| 720-24 | Kain has copies of himself | 30:387 |  |  |  | 2 | 1 |  | 2 |
+| Code | Name | First | 110 Named | 200 Fact | 600 Acts | 610 Used | 620 Knows | 630 Setup planted | 635 Setup returns | 640 Pays off |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 720-1 | The Go Squad's identities are secret | 1:12 |  |  |  | 27 |  | 4 | 2 | 5 |
+| 720-2 | Tess posts about the Go Squad | 1:13 |  |  | 2 | 1 |  | 2 |  | 1 |
+| 720-3 | The parents worked beside CADENS in Montana | 2:7 |  |  | 1 | 3 | 2 | 5 | 2 | 2 |
+| 720-4 | Firas is a vigilante | 3:33 |  |  | 1 | 1 | 2 | 5 |  | 2 |
+| 720-5 | Why Ruth's career was buried | 3:62 |  | 2 |  |  |  | 3 | 3 | 1 |
+| 720-6 | Kain has the Hyper Seed | 5:31 |  | 1 |  | 2 |  | 4 | 2 |  |
+| 720-7 | Kain knows vigilantes are on to him | 7:41 |  |  |  |  | 1 |  |  |  |
+| 720-8 | Ahdia caused the squad's "powers" | 8:32 |  | 1 | 2 | 41 | 3 | 2 | 11 | 5 |
+| 720-9 | Tess is the Police Chief's daughter | 9:11 |  |  |  | 1 | 2 | 1 | 3 | 1 |
+| 720-10 | Ruth learns the truth about the powers | 9:52 |  |  |  |  |  | 3 |  | 3 |
+| 720-11 | Ahdia is alive | 9:54 |  |  |  |  | 1 | 2 | 3 | 5 |
+| 720-12 | CADENS is watching Ahdia | 12:147 |  |  |  | 3 | 3 | 1 | 6 | 4 |
+| 720-13 | CADENS was watching Kain first | 13:27 |  |  |  |  |  | 1 | 3 |  |
+| 720-14 | CADENS was testing Ahdia | 13:153 |  |  |  |  |  | 1 | 1 | 2 |
+| 720-15 | The woman scratched out of Victor's photo | 14b:63 |  |  |  | 1 |  | 1 |  |  |
+| 720-16 | CADENS helps Ahdia fake the squad's powers | 14b:237 |  |  | 3 | 1 |  | 4 | 1 | 2 |
+| 720-17 | Whitford is on Kain's payroll | 15:5 |  |  |  | 2 |  | 2 | 1 | 1 |
+| 720-18 | Jericho is ahead of CADENS | 15:131 |  |  |  |  |  | 2 | 3 |  |
+| 720-19 | Kain and Whitford learn of CADENS | 17:29 |  |  | 1 | 1 |  |  |  |  |
+| 720-20 | The Overseer is Bourn | 17:39 | 7 | 3 |  | 2 |  | 2 |  | 1 |
+| 720-21 | The caller works with Kain | 17:249 |  |  |  | 1 |  | 9 |  | 2 |
+| 720-22 | Firas doesn't know Ahdia is alive | 20:293 |  |  |  | 6 | 1 | 1 | 3 | 2 |
+| 720-23 | Ahdia is the source of the powers (team doesn't know) | 23:23 |  |  |  |  |  | 3 | 4 | 3 |
+| 720-24 | Ahdia lied about the eighth dose | 24:141 |  | 1 |  |  |  | 2 |  | 3 |
+| 720-25 | Kain has copies of himself | 28:97 |  |  |  | 2 | 1 | 3 |  | 3 |
+| 720-26 | What Ahdia saw in the hallway | 29:75 |  |  |  | 4 |  | 3 | 2 | 2 |
+| 720-27 | Kain blames an impersonator | 30:245 |  |  |  | 1 |  | 3 | 3 |  |
 
 ## 730 Story: lore and world history
 
-| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 230 Body | 240 Mind | 600 Acts | 610 Used | 630 Setup |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 730-1 | How Caledonia is policed | 1:10 |  | 5 |  |  |  |  | 2 |  |
-| 730-2 | The black hole and what escapes it | 2:10 | 5 | 6 |  |  | 1 |  | 1 | 4 |
-| 730-3 | The chosen one legend | 2:11 |  | 7 |  |  |  |  | 2 | 4 |
-| 730-4 | The Temporalist lineage | 13:123 | 13 | 6 |  |  |  |  | 2 |  |
-| 730-5 | The Unmoving | 13:139 | 1 | 1 |  |  |  |  |  |  |
-| 730-6 | Life force and what the Seed replaced | 13:239 | 8 | 3 |  |  |  |  | 2 |  |
-| 730-7 | Cataclysm history since the Cold War | 14b:179 |  | 2 |  |  |  |  | 6 |  |
-| 730-8 | "Power Extempore", another name for the Seed | 16:5 | 1 | 1 |  |  |  |  |  |  |
-| 730-9 | How the Kain fortune was made | 17:11 |  | 1 |  |  |  |  | 2 |  |
-| 730-10 | The singularity | 28:129 | 6 |  | 1 | 1 |  | 6 | 13 | 1 |
-| 730-11 | Terminus-level events | 30:59 | 2 |  |  |  |  |  | 2 |  |
+| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 230 Body | 240 Mind | 600 Acts | 610 Used | 630 Setup planted | 635 Setup returns | 640 Pays off |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 730-1 | How Caledonia is policed | 1:10 |  | 5 |  |  |  |  | 2 |  |  |  |
+| 730-2 | The black hole and what escapes it | 2:10 | 5 | 6 |  |  | 1 |  | 1 | 7 | 1 | 3 |
+| 730-3 | The chosen one legend | 2:11 |  | 7 |  |  |  |  | 2 | 6 | 1 | 2 |
+| 730-4 | The Temporalist lineage | 13:123 | 13 | 6 |  |  |  |  | 2 | 2 | 3 |  |
+| 730-5 | The Unmoving | 13:139 | 1 | 1 |  |  |  |  |  |  |  |  |
+| 730-6 | Life force and what the Seed replaced | 13:239 | 8 | 3 |  |  |  |  | 2 |  |  |  |
+| 730-7 | Cataclysm history since the Cold War | 14b:179 |  | 2 |  |  |  |  | 6 |  |  |  |
+| 730-8 | "Power Extempore", another name for the Seed | 16:5 | 1 | 1 |  |  |  |  |  |  |  |  |
+| 730-9 | How the Kain fortune was made | 17:11 |  | 1 |  |  |  |  | 2 |  |  |  |
+| 730-10 | The singularity | 28:129 | 6 |  | 1 | 1 |  | 6 | 13 | 2 |  | 2 |
+| 730-11 | Terminus-level events | 30:59 | 2 |  |  |  |  |  | 2 |  |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
@@ -1256,11 +1272,11 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 740-75 | "That roller derby movie" | 14b:65 | 1 |  |
 | 740-76 | Thin Mints | 14b:65 | 1 |  |
 | 740-77 | Spider-Man: Homecoming | 15:71 | 3 |  |
-| 740-78 | Dragon Ball Z | 15:195 | 5 |  |
-| 740-79 | Walt Whitman, "Song of Myself" | 15:199 | 1 |  |
-| 740-80 | Anime | 15:203 | 1 |  |
-| 740-81 | Cosplay | 15:241 | 1 |  |
-| 740-82 | Training montages | 15:289 | 1 |  |
+| 740-78 | Dragon Ball Z | 15:199 | 5 |  |
+| 740-79 | Walt Whitman, "Song of Myself" | 15:203 | 1 |  |
+| 740-80 | Anime | 15:207 | 1 |  |
+| 740-81 | Cosplay | 15:245 | 1 |  |
+| 740-82 | Training montages | 15:293 | 1 |  |
 | 740-83 | TV crime shows that say "enhance" | 16:1 | 1 |  |
 | 740-84 | Television networks | 16:3 | 1 |  |
 | 740-85 | The Wizard of Oz | 16:15 | 2 |  |
@@ -1280,26 +1296,116 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 740-99 | Workplace comedies on TV | 30:67 | 1 |  |
 | 740-100 | Chicken Little | 30:125 | 1 |  |
 
+## 750 Story: small callbacks and returning lines
+
+| Code | Name | First | 630 Setup planted | 635 Setup returns | 640 Pays off |
+|---|---|---|---|---|---|
+| 750-1 | Carl Tucker Tonight | 1:6 | 1 | 2 | 1 |
+| 750-2 | "They GO when nobody else will" | 1:13 | 1 | 2 | 1 |
+| 750-3 | Nightingale is Ruth | 1:19 | 2 | 1 | 2 |
+| 750-4 | Drills in the dark | 1:26 | 2 | 1 | 4 |
+| 750-5 | Firas's own armor | 1:35 | 2 | 3 | 1 |
+| 750-6 | Smoke bombs | 1:59 | 1 | 4 | 2 |
+| 750-7 | The old lady's cat | 1:71 | 1 |  | 1 |
+| 750-8 | The dinner Firas misses | 1:75 | 2 | 3 | 1 |
+| 750-9 | "No body armor" | 1:75 | 1 | 2 | 1 |
+| 750-10 | Firas playing frozen | 2:85 | 1 | 1 | 2 |
+| 750-11 | The annoying ringtone | 3:5 | 1 |  | 1 |
+| 750-12 | Ahdia and the couch | 3:8 | 1 | 6 | 1 |
+| 750-13 | The lives they would have had | 3:8 | 1 |  | 1 |
+| 750-14 | "No hospital" | 3:37 | 2 |  | 1 |
+| 750-15 | Leah's anger | 4:63 | 1 |  | 1 |
+| 750-16 | Tess's depression and medication | 4:63 | 2 | 1 | 1 |
+| 750-17 | Tess's singles and heels | 4:65 | 1 |  | 2 |
+| 750-18 | Ahdia thinks it is a prank | 5:78 | 4 |  | 1 |
+| 750-19 | The wooden plank | 6:9 | 1 |  | 2 |
+| 750-20 | What Ahdia wore to the warehouse | 6:12 | 1 |  | 2 |
+| 750-21 | Kain's rings | 7:42 | 1 | 4 | 1 |
+| 750-22 | Ruth called for backup | 7:53 | 1 |  | 2 |
+| 750-23 | Ahdia's own funeral | 8:40 | 2 |  | 1 |
+| 750-24 | Tess's camera at the stop | 9:62 | 2 | 1 |  |
+| 750-25 | "Stand down" | 10:9 | 2 | 1 | 1 |
+| 750-26 | "Divide and conquer" | 10:32 | 2 |  | 1 |
+| 750-27 | The dogs | 10:39 | 1 | 1 | 1 |
+| 750-28 | Tess's middle finger | 10:60 | 1 | 6 | 1 |
+| 750-29 | The stash duffel | 11:7 | 1 |  |  |
+| 750-30 | "There was always an out" | 11:8 | 1 |  | 1 |
+| 750-31 | Battlea's utility belt | 11:13 | 1 |  | 1 |
+| 750-32 | The police's flashbang | 11:20 | 1 |  | 1 |
+| 750-33 | "Go down fighting" | 11:22 | 1 |  | 1 |
+| 750-34 | Battlea is shot in the armor | 11:23 | 1 | 1 | 2 |
+| 750-35 | Victor's rebar and the grip | 11:24 | 3 | 6 | 2 |
+| 750-36 | Ben's crouch before a jump | 12:1 | 1 | 1 | 1 |
+| 750-37 | Leah skates roller derby | 12:87 | 1 | 3 | 2 |
+| 750-38 | Ahdia sticks their tongue out at Firas | 12:141 | 1 | 2 | 1 |
+| 750-39 | Star Trek lied | 13:1 | 1 |  | 1 |
+| 750-40 | Translocation makes people throw up | 13:3 | 2 | 1 | 4 |
+| 750-41 | The three-thousand-dollar air conditioner | 13:5 | 1 | 1 | 1 |
+| 750-42 | "Some colder hour" | 13:29 | 1 |  | 1 |
+| 750-43 | "Better coffee" | 13:39 | 2 |  | 1 |
+| 750-44 | Mack's almost-smile | 13:51 | 1 |  | 1 |
+| 750-45 | The night of August 14th | 13:77 | 1 | 1 |  |
+| 750-46 | The number 47 | 13:105 | 1 | 10 | 2 |
+| 750-47 | "An asset or a threat" | 13:153 | 1 | 2 | 2 |
+| 750-48 | The thirty-four floors | 13:163 | 1 | 4 | 1 |
+| 750-49 | The coffee mug | 14a:127 | 1 |  | 1 |
+| 750-50 | Making the field smaller | 15:155 | 2 |  | 2 |
+| 750-51 | Ryu's copy inside the visor | 15:225 | 2 |  |  |
+| 750-52 | The domino mask | 15:265 | 1 |  | 1 |
+| 750-53 | Leah's battle cry | 16:49 | 1 | 1 | 1 |
+| 750-54 | Ryu documents it | 16:89 | 2 |  | 2 |
+| 750-55 | People study the squad's videos | 16:157 | 1 |  | 1 |
+| 750-56 | "You knew I'd be useful" | 19:183 | 1 | 1 |  |
+| 750-57 | The desk kept ready for Ruth | 20:21 | 1 |  |  |
+| 750-58 | The slit in the red dress | 21:47 | 2 |  | 1 |
+| 750-59 | "If he touches me" | 21:47 | 1 | 1 | 1 |
+| 750-60 | "Hot bait" | 21:65 | 1 |  | 1 |
+| 750-61 | Leah's cover as Sophie Clement | 21:147 | 2 |  | 1 |
+| 750-62 | The donation to Kain's PAC | 21:147 | 1 | 1 | 1 |
+| 750-63 | "You'll jinx it" | 21:155 | 2 |  | 1 |
+| 750-64 | The gear hidden in the catering | 21:159 | 1 |  | 3 |
+| 750-65 | The badge cloner | 21:165 | 2 |  | 1 |
+| 750-66 | Kain tied in the chair | 21:269 | 3 |  | 1 |
+| 750-67 | The alarm plate under Kain's heel | 21:273 | 1 |  | 1 |
+| 750-68 | The copy bar | 22:13 | 1 | 2 | 1 |
+| 750-69 | Tess's bad exit plan | 22:13 | 1 |  | 1 |
+| 750-70 | The invisible craft | 22:191 | 2 | 1 | 1 |
+| 750-71 | Ruth's ten minutes | 23:175 | 1 |  |  |
+| 750-72 | The CADENS suits | 23:183 | 3 |  | 1 |
+| 750-73 | Mack will not wait | 23:205 | 1 |  | 2 |
+| 750-74 | The teenagers in Kain's hand | 24:163 | 1 | 1 | 1 |
+| 750-75 | Ruth lets the wrong number stand | 25:53 | 2 |  |  |
+| 750-76 | The voiceover in Ahdia's head | 26:3 | 1 |  | 1 |
+| 750-77 | Philips's gun | 26:21 | 3 |  | 1 |
+| 750-78 | "A really bad fifteen seconds" | 26:55 | 1 |  | 1 |
+| 750-79 | "You had enough?" | 26:97 | 2 |  | 1 |
+| 750-80 | Ahdia's packed bag | 30:193 | 1 | 1 | 1 |
+
 ## 810 Themes
+
+**These totals are one reader's picks, not exact counts.** Which lines are a theme is a judgment, and a second careful reader picks many different ones. Every row listed is a real quote on a real line; the list is not every one there is.
 
 | Code | Name | First | 610 Used | 800 Theme |
 |---|---|---|---|---|
-| 810-1 | Ordinary people choosing to act | 1:9 | 2 | 42 |
+| 810-1 | Ordinary people choosing to act | 1:9 | 2 | 45 |
 | 810-2 | Institutions fail the people they serve | 1:9 | 1 | 43 |
-| 810-3 | Hope and what sustains it | 1:13 |  | 20 |
+| 810-3 | Hope and what sustains it | 1:13 |  | 21 |
 | 810-4 | Secrets and their cost | 1:14 |  | 55 |
 | 810-5 | Fear sold as safety | 1:16 | 1 | 9 |
 | 810-6 | Avoidance vs action | 1:44 | 3 | 62 |
 | 810-7 | You don't have to fix things for others | 2:32 | 8 | 19 |
-| 810-8 | Surveillance and being watched | 2:67 | 3 | 43 |
-| 810-9 | Power and what it costs the body | 2:71 |  | 34 |
-| 810-10 | Grief and how to carry it | 3:8 |  | 27 |
-| 810-11 | Worthy vs useful | 3:9 | 4 | 68 |
-| 810-12 | Refusing to kill | 4:64 | 2 | 14 |
-| 810-13 | Impunity of the powerful | 5:32 | 1 | 22 |
-| 810-14 | What if | 5:75 |  | 2 |
-| 810-15 | Both/and | 12:141 |  | 6 |
-| 810-16 | Power without oversight | 17:35 |  | 9 |
+| 810-8 | Depression and isolation | 2:43 |  | 19 |
+| 810-9 | Surveillance and being watched | 2:67 | 3 | 45 |
+| 810-10 | Power and what it costs the body | 2:71 |  | 34 |
+| 810-11 | Grief and how to carry it | 3:8 |  | 27 |
+| 810-12 | Worthy vs useful | 3:9 | 4 | 68 |
+| 810-13 | Team and chosen family | 4:59 |  | 19 |
+| 810-14 | Refusing to kill | 4:64 | 2 | 14 |
+| 810-15 | Impunity of the powerful | 5:32 | 1 | 22 |
+| 810-16 | What if | 5:75 |  | 2 |
+| 810-17 | Both/and | 12:141 |  | 6 |
+| 810-18 | Choosing what to do with power | 13:153 |  | 11 |
+| 810-19 | Power without oversight | 17:35 |  | 9 |
 
 ## 820 Craft: humor
 
@@ -1307,7 +1413,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 650 Occurs |
 |---|---|---|---|
-| 820-1 | All jokes | 1:9 | 792 |
+| 820-1 | All jokes | 1:9 | 794 |
 | 820-2 | Satire (police, media, politics, bureaucracy) | 1:9 | 55 |
 | 820-3 | Comic irony | 1:15 | 83 |
 | 820-4 | Comic understatement | 1:17 | 66 |
@@ -1321,7 +1427,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 820-12 | Deadpan and dry wit | 1:57 | 152 |
 | 820-13 | Exaggeration | 2:92 | 7 |
 | 820-14 | Gallows humor | 3:23 | 74 |
-| 820-15 | Sarcasm | 3:30 | 66 |
+| 820-15 | Sarcasm | 3:30 | 68 |
 | 820-16 | Crude | 5:30 | 11 |
 | 820-17 | Nervous rambling | 15:63 | 3 |
 
@@ -1336,14 +1442,14 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 830-3 | Rhetorical question | 1:9 |  | 24 |
 | 830-4 | Irony (words or situation) | 1:10 |  | 405 |
 | 830-5 | Simile | 1:13 |  | 256 |
-| 830-6 | Metaphor | 1:14 |  | 438 |
-| 830-7 | Hyperbole | 1:16 |  | 30 |
+| 830-6 | Metaphor | 1:14 |  | 439 |
+| 830-7 | Hyperbole | 1:16 |  | 31 |
 | 830-8 | Personification | 1:16 |  | 327 |
 | 830-9 | Sound words | 1:18 |  | 10 |
 | 830-10 | Direct thought | 1:35 |  | 18 |
 | 830-11 | Contrast (not this, that) | 1:35 |  | 40 |
 | 830-12 | Paradox | 1:35 |  | 44 |
-| 830-13 | Callback to an earlier page | 1:36 |  | 116 |
+| 830-13 | Callback to an earlier page | 1:36 |  | 117 |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 1:43 |  | 118 |
 | 830-15 | Foreshadowing | 1:46 |  | 209 |
 | 830-16 | Understatement | 1:57 |  | 29 |
@@ -1431,6 +1537,8 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | Code | Name | First | 700 Time |
 |---|---|---|---|
 | 910-1 | The story clock | 1:5 | 481 |
+
+Concepts 630, 635 and 640 (setups, reminders, payoffs) are one reader's picks too; every setup is on one page in SETUPS_AND_PAYOFFS.md.
 
 ## Checked for and not in Book 1
 

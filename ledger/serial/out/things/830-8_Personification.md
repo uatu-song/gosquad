@@ -133,17 +133,17 @@ Craft: literary devices.
 | 830-8.1.15.650.121 | 15:55 | equipment she couldn’t name crowded against |  |
 | 830-8.1.15.650.122 | 15:89 | pooled their ambitions |  |
 | 830-8.1.15.650.123 | 15:111 | data climbed the screens |  |
-| 830-8.1.15.650.124 | 15:145 | making the screens agree with each other |  |
-| 830-8.1.15.650.125 | 15:163 | waiting for her |  |
-| 830-8.1.15.650.126 | 15:171 | the round went whining away |  |
-| 830-8.1.15.650.127 | 15:183 | The armory grew a second layer |  |
-| 830-8.1.15.650.128 | 15:187 | The display obligingly tagged him |  |
-| 830-8.1.15.650.129 | 15:215 | light gathered itself beside the console |  |
-| 830-8.1.15.650.130 | 15:231 | pleased with itself |  |
-| 830-8.1.15.650.131 | 15:247 | it sat there being a joke or possibly not |  |
-| 830-8.1.15.650.132 | 15:273 | declined to move again |  |
-| 830-8.1.15.650.133 | 15:285 | before they could decide the matter |  |
-| 830-8.1.15.650.134 | 15:303 | hear the air system breathe |  |
+| 830-8.1.15.650.124 | 15:149 | making the screens agree with each other |  |
+| 830-8.1.15.650.125 | 15:167 | waiting for her |  |
+| 830-8.1.15.650.126 | 15:175 | the round went whining away |  |
+| 830-8.1.15.650.127 | 15:187 | The armory grew a second layer |  |
+| 830-8.1.15.650.128 | 15:191 | The display obligingly tagged him |  |
+| 830-8.1.15.650.129 | 15:219 | light gathered itself beside the console |  |
+| 830-8.1.15.650.130 | 15:235 | pleased with itself |  |
+| 830-8.1.15.650.131 | 15:251 | it sat there being a joke or possibly not |  |
+| 830-8.1.15.650.132 | 15:277 | declined to move again |  |
+| 830-8.1.15.650.133 | 15:289 | before they could decide the matter |  |
+| 830-8.1.15.650.134 | 15:307 | hear the air system breathe |  |
 | 830-8.1.16.650.135 | 16:1 | The paper seriously undersold the basement |  |
 | 830-8.1.16.650.136 | 16:7 | shaking hands with fourth-dimensional tech |  |
 | 830-8.1.16.650.137 | 16:9 | be ready when the paperwork grew boots |  |

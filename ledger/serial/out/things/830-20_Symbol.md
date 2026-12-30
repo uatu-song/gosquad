@@ -19,7 +19,7 @@ Craft: literary devices.
 | 830-20.1.12.650.007 | 12:179 | On the filing cabinet the dagger lay |  |
 | 830-20.1.14a.650.008 | 14a:127 | staring at the mug |  |
 | 830-20.1.14b.650.009 | 14b:137 | cried into her sleeve |  |
-| 830-20.1.15.650.010 | 15:309 | a shield with a crack down its center |  |
+| 830-20.1.15.650.010 | 15:313 | a shield with a crack down its center |  |
 | 830-20.1.16.650.011 | 16:75 | raised her middle finger |  |
 | 830-20.1.16.650.012 | 16:111 | The tissue in her hand had stiffened |  |
 | 830-20.1.17.650.013 | 17:11 | The stones were the blood |  |

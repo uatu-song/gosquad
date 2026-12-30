@@ -8,7 +8,7 @@
 11 ahdia feel holds back tears; ahdia,firas bond
 12 firas,ahdia bond had looked forward to seeing her; clock when last night was the dinner; firas act wasn't going to patrol
 13 ahdia feel sniffles, joking
-14 museum use closed for the night; truck2,kainsmen act a man forced into the truck; jericho act abducted from the museum; cafe1 use he watches; clock when after closing, last night; firas body hurts to laugh; firasshot setup; kainsmen look hard looking men; firas,stealth able
+14 museum use closed for the night; truck2,kainsmen act a man forced into the truck; jericho act abducted from the museum; cafe1 use he watches; clock when after closing, last night; firas body hurts to laugh; kainsmen look hard looking men; firas,stealth able
 15 ruth,ahdia feel curious
 16 ruth,firas bond disappointed; firas act followed the truck
 17 firas feel ashamed
@@ -24,23 +24,23 @@
 28 kain fact diamond billionaire; ahdia know Kain was there
 29 firas act confirms it
 30 kain look fake hair, fake tan, tailored suit hiding his gut; ahdia fact not planning on ever buying a diamond; diamonds use; ahdia,kain bond contempt
-31 ruth act wonders why Kain is there; kainseed setup; docks use
-32 muscleheads act wheel in the box; kain act snaps his fingers for the box; crate use wheeled in; kainsmen act; jericho feel trembling; seed act shown; seed setup no one could describe it; kainseed use; kain,impunity theme gangster tactics
+31 ruth act wonders why Kain is there; docks use
+32 muscleheads act wheel in the box; kain act snaps his fingers for the box; crate use wheeled in; kainsmen act; jericho feel trembling; seed act shown; kainseed use; kain,impunity theme gangster tactics
 33 ruth act presses him
 34 seed look seen from all sides at once; firas feel blank
 35 ahdia act guesses a mirrored box
-36 seed look egg, lemon or football shape, going in and out of itself; firas body falls through the glass; firas,parkour able catwalk run, kash vault, wall run, pop vault; kainsmen,dockguns use open fire; shotgunman,shotgun use shoots him; shotgunman act from a trapdoor; firasshot pay; firas body shotgun blast to the armor; armor1 use takes the hit; warehouse look scaffolding, catwalk, roof trapdoor; docks use he falls to the water; firas feel dumbfounded by it
+36 seed look egg, lemon or football shape, going in and out of itself; firas body falls through the glass; firas,parkour able catwalk run, kash vault, wall run, pop vault; kainsmen,dockguns use open fire; shotgunman,shotgun use shoots him; shotgunman act from a trapdoor; firas body shotgun blast to the armor; armor1 use takes the hit; warehouse look scaffolding, catwalk, roof trapdoor; docks use he falls to the water; firas feel dumbfounded by it
 37 firas body internal damage, organs uncertain; ruth act plans a proper exam; fragments use; clock when in the morning
 38 ruth act checks his pulse, pillows; ruth,tablet use; clock when ten minutes of talk
 40 firasrecovery act slowing to 1.5 times; cr7 limit plateaus after twelve hours; clock when the first twelve hours
-42 cr7 limit needs isotopes and synthesis equipment; ruth feel frustrated; ruth,tablet use; ruth,cr7thread setup; ruth,worthy theme "I kept you alive"
+42 cr7 limit needs isotopes and synthesis equipment; ruth feel frustrated; ruth,tablet use; ruth,worthy theme "I kept you alive"
 43 firas act asks how long
 44 firasrecovery act a month at least; clock when at least a month
 45 firas,squad bond worries for them
 46 ben,tactics able can lead; tess fact itching to take point; firas,squad bond "You built a good team"; ruth,medicine able
 47 ahdia,firas bond watches him struggle; firas feel can't sit still; firas fact the leader
 48 firas act asks if there's nothing more
-49 ruth,cr7thread setup needs a research facility; cr7 fact prototype-level; ruth,secrets theme unauthorized human trial; ruth,instfail theme laughed out the door
+49 cr7 fact prototype-level; ruth,secrets theme unauthorized human trial; ruth,instfail theme laughed out the door
 50 ahdia feel not amused
 51 ruth feel feels short; ruth,worthy theme "just not well enough"; ruth,tablet use; ruth,firas bond
 52 firas,ruth bond "That's enough."; worthy theme "That's enough."
@@ -57,7 +57,7 @@
 64 ahdia feel angry
 65 firas,avoid theme "At least we're out there doing something"; firas,ahdia bond
 66 ahdia feel furious
-67 firas,ahdia,grief theme "When are you going to let go"; firas body pain; firas,ahdia bond; parentsgone use
+67 firas,ahdia,grief theme "When are you going to let go"; firas body pain; firas,ahdia bond; parentsgone use; depressed theme
 68 ahdia,firas bond fight
 69 ruth act breaks up the fight
 70 firas body in pain, stitches; ruth act checks his stitches
@@ -68,7 +68,7 @@
 75 ahdia feel can't make it fit; ahdia,firas fact the lives they'd have had: engineer, parkour competitor; ahdia,grief theme; ahdia,whatif theme; parentsgone use
 76 ahdia feel feels like a bad dream; alarmclock use; tess,victor use their codenames
 77 ahdia,docks use walks there without meaning to
-78 ahdia feel suspects a prank; seed look an object in four dimensions; ahdia fact learns physics from YouTube; seed setup
+78 ahdia feel suspects a prank; seed look an object in four dimensions; ahdia fact learns physics from YouTube
 79 ahdia act marches to the warehouse; warehouse use; ahdia,avoid theme goes to see for herself
 80 ahdia feel defiant
 23 ruth feel hardly wants to hear more
@@ -109,7 +109,6 @@ not 42 isotopes
 74 caledonia use
 20 warehouse use retold
 43 clock when how long
-14 jericho_rescue setup taken from the museum
 36 muscleheads act chase him onto the roof
 65 firas,ordinary theme
 58 copsrobbers use

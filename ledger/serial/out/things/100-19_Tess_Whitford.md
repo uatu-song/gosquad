@@ -17,11 +17,9 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 330 Hand-to-hand move | 12 |
 | 400 Speaks | 93 |
 | 500 Relationship | 43 |
-| 600 Acts | 54 |
+| 600 Acts | 55 |
 | 610 Used | 29 |
 | 620 Knows | 14 |
-| 630 Setup | 1 |
-| 640 Payoff | 1 |
 | 800 Theme | 26 |
 | 850 Holds point of view | 5 |
 | 860 Makes a joke | 30 |
@@ -423,42 +421,43 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-19.1.12.600.016 | 12:101 | confesses she started the videos and hashtags; broke the rule | Tess posts about the Go Squad, Squad rule: stay secret, stay hidden, never take credit |
 | 100-19.1.12.600.017 | 12:115 | promises care |  |
 | 100-19.1.14b.600.018 | 14b:77 |  | Gloom Girl jumps off the bridge |
-| 100-19.1.16.600.019 | 16:13 | fails first |  |
-| 100-19.1.16.600.020 | 16:15 | two nights of failing | Tess can't repeat the teleport |
-| 100-19.1.16.600.021 | 16:75 | raises her middle finger |  |
-| 100-19.1.16.600.022 | 16:153 |  |  |
-| 100-19.1.18.600.023 | 18:31 | used the codenames in posts | Tess posts about the Go Squad |
-| 100-19.1.21.600.024 | 21:19 |  |  |
-| 100-19.1.21.600.025 | 21:37 | films it |  |
-| 100-19.1.21.600.026 | 21:69 | promises to blur it |  |
-| 100-19.1.21.600.027 | 21:73 | lowers the phone |  |
-| 100-19.1.21.600.028 | 21:77 |  |  |
-| 100-19.1.21.600.029 | 21:137 | cues her |  |
-| 100-19.1.21.600.030 | 21:151 | asks what if he isn't |  |
-| 100-19.1.21.600.031 | 21:159 | filmed it |  |
-| 100-19.1.21.600.032 | 21:203 | tries to help |  |
-| 100-19.1.21.600.033 | 21:221 | relays |  |
-| 100-19.1.21.600.034 | 21:277 | warns |  |
-| 100-19.1.22.600.035 | 22:15 | tells them to hold |  |
-| 100-19.1.22.600.036 | 22:79 | the lights die |  |
-| 100-19.1.22.600.037 | 22:87 | on the crown molding |  |
-| 100-19.1.22.600.038 | 22:99 | has him |  |
-| 100-19.1.22.600.039 | 22:103 | leaves |  |
-| 100-19.1.22.600.040 | 22:107 | takes two collars |  |
-| 100-19.1.22.600.041 | 22:109 |  |  |
-| 100-19.1.22.600.042 | 22:141 | reports |  |
-| 100-19.1.22.600.043 | 22:181 | answers |  |
-| 100-19.1.23.600.044 | 23:23 | asks who |  |
-| 100-19.1.23.600.045 | 23:155 |  |  |
-| 100-19.1.23.600.046 | 23:215 |  |  |
-| 100-19.1.25.600.047 | 25:35 | asks why not before |  |
-| 100-19.1.25.600.048 | 25:39 | stands |  |
-| 100-19.1.25.600.049 | 25:41 | accuses Ruth | The team finds out Ruth lied |
-| 100-19.1.26.600.050 | 26:29 | on the bank cornice |  |
-| 100-19.1.27.600.051 | 27:13 | raises her middle finger |  |
-| 100-19.1.28.600.052 | 28:3 | already translocated out | Firas Bacchus |
-| 100-19.1.29.600.053 | 29:23 | by the bus |  |
-| 100-19.1.30.600.054 | 30:303 |  |  |
+| 100-19.1.14b.600.019 | 14b:81 | Ahdia catches and carries her |  |
+| 100-19.1.16.600.020 | 16:13 | fails first |  |
+| 100-19.1.16.600.021 | 16:15 | two nights of failing | Tess can't repeat the teleport |
+| 100-19.1.16.600.022 | 16:75 | raises her middle finger |  |
+| 100-19.1.16.600.023 | 16:153 |  |  |
+| 100-19.1.18.600.024 | 18:31 | used the codenames in posts | Tess posts about the Go Squad |
+| 100-19.1.21.600.025 | 21:19 |  |  |
+| 100-19.1.21.600.026 | 21:37 | films it |  |
+| 100-19.1.21.600.027 | 21:69 | promises to blur it |  |
+| 100-19.1.21.600.028 | 21:73 | lowers the phone |  |
+| 100-19.1.21.600.029 | 21:77 |  |  |
+| 100-19.1.21.600.030 | 21:137 | cues her |  |
+| 100-19.1.21.600.031 | 21:151 | asks what if he isn't |  |
+| 100-19.1.21.600.032 | 21:159 | filmed it |  |
+| 100-19.1.21.600.033 | 21:203 | tries to help |  |
+| 100-19.1.21.600.034 | 21:221 | relays |  |
+| 100-19.1.21.600.035 | 21:277 | warns |  |
+| 100-19.1.22.600.036 | 22:15 | tells them to hold |  |
+| 100-19.1.22.600.037 | 22:79 | the lights die |  |
+| 100-19.1.22.600.038 | 22:87 | on the crown molding |  |
+| 100-19.1.22.600.039 | 22:99 | has him |  |
+| 100-19.1.22.600.040 | 22:103 | leaves |  |
+| 100-19.1.22.600.041 | 22:107 | takes two collars |  |
+| 100-19.1.22.600.042 | 22:109 |  |  |
+| 100-19.1.22.600.043 | 22:141 | reports |  |
+| 100-19.1.22.600.044 | 22:181 | answers |  |
+| 100-19.1.23.600.045 | 23:23 | asks who |  |
+| 100-19.1.23.600.046 | 23:155 |  |  |
+| 100-19.1.23.600.047 | 23:215 |  |  |
+| 100-19.1.25.600.048 | 25:35 | asks why not before |  |
+| 100-19.1.25.600.049 | 25:39 | stands |  |
+| 100-19.1.25.600.050 | 25:41 | accuses Ruth | The team finds out Ruth lied |
+| 100-19.1.26.600.051 | 26:29 | on the bank cornice |  |
+| 100-19.1.27.600.052 | 27:13 | raises her middle finger |  |
+| 100-19.1.28.600.053 | 28:3 | already translocated out | Firas Bacchus |
+| 100-19.1.29.600.054 | 29:23 | by the bus |  |
+| 100-19.1.30.600.055 | 30:303 |  |  |
 
 ## 610 Used
 
@@ -512,18 +511,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-19.1.25.620.012 | 25:39 | catches the name CADENS |  |
 | 100-19.1.25.620.013 | 25:45 | Ruth works with CADENS |  |
 | 100-19.1.27.620.014 | 27:41 | named as the speaker in chapter 28 |  |
-
-## 630 Setup
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-19.1.04.630.001 | 4:65 | singles and footwear |  |
-
-## 640 Payoff
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-19.1.14b.640.001 | 14b:81 | Ahdia catches and carries her | Gloom Girl jumps off the bridge |
 
 ## 800 Theme
 

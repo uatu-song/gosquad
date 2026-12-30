@@ -34,7 +34,7 @@ say 59 bridgevoice
 27 ruth,ruthbinocs use; ruth feel relieved; leah,vanmom bond helps her up; tess,leah,cuffs use on the officer; cop_driver body unconscious
 28 helo use closing in; ruth act watches it
 29 ruth,radio use calls the retreat
-30 tess,vankid bond smiles and waves, back in the car seat; minivan use drives off; minivanstop pay mother and child get away; leah,tess act run
+30 tess,vankid bond smiles and waves, back in the car seat; minivan use drives off; leah,tess act run
 31 helo use spotlight; helovoice act orders them to stop; tess,leah,watched theme
 32 leah,tactics able "Divide and conquer?"
 33 tess,leah act split up
@@ -44,7 +44,7 @@ say 59 bridgevoice
 37 ruth,parkour able best when not thinking; ruth fact finds an extra gear when a teammate needs help; ruth feel laser-focused; ruth body back in form
 38 tess fact balletic, not fast; tess,parkour able tight spaces; helo use; ruth,tactics able must anticipate her
 39 leah,policedogs act dogs chase her; leah,radio use
-40 ruth feel torn between two teammates; ruth,nofix use
+40 ruth feel torn between two teammates; ruth,nofix use; teamfirst theme
 41 ruth,radio use calls Night Knight
 42 ben,radio use
 43 ruth,ben bond asks if he's okay
@@ -54,7 +54,7 @@ say 59 bridgevoice
 47 ruth act teases
 48 victor,train use riding on top of it; victor,parkour able
 49 ruth,elvis act calls it; ruth,radio use
-50 elvis fact code to separate, lie low, wait for all clear; elvis setup; squad,secretid use didn't know police knew of them; clock when first time ever used
+50 elvis fact code to separate, lie low, wait for all clear; squad,secretid use didn't know police knew of them; clock when first time ever used
 51 tess body running out of breath, legs like jelly; helo use locked on; site,bridge,rivers use; tess,watched theme; tess act heads for the bridge
 52 tess,hydration use; tess,stealth able hides under an awning; tess body spent
 53 tess feel stands by disobeying; squad fact rule: record police and stay out; vankid use six years old; tess,ordinary theme "But a child was being arrested."; tess,gopro use; ccpd,instfail theme
@@ -64,7 +64,7 @@ say 59 bridgevoice
 57 bridgevoice act
 58 tess act climbs the railing; bridge,rivers use water below; tess body heart slows
 59 bridgevoice act
-60 tess,gloomjump act rude gesture, swan dive; gloomjump setup; ruth,ruthbinocs use; bridge use; tess fact defiant
+60 tess,gloomjump act rude gesture, swan dive; ruth,ruthbinocs use; bridge use; tess fact defiant
 61 ruth feel horrified; ruth,tess bond
 # second pass: things on the line that the first pass left out
 28 helo use
@@ -107,6 +107,4 @@ not 54 c_guards
 29 minivanstreet use
 30 minivanstreet use
 7 ccpd,instfail theme
-44 leak setup
-50 leak setup
 61 gloomjump use

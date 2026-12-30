@@ -962,3 +962,7 @@ backdead|740|Back-from-the-dead horror||
 callin|740|Radio call-in shows||
 montypython|740|Monty Python and the Holy Grail||
 actionmovies|740|Action movies||
+teamfirst|810|Team and chosen family||
+depressed|810|Depression and isolation||
+choice|810|Choosing what to do with power||
+victorgear|220|Victor's black tactical gear||

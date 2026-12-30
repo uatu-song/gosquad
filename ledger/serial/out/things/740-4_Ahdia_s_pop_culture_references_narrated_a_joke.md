@@ -49,7 +49,7 @@ Story: real-world references (films, games, brands, songs, people).
 | 740-4.1.14b.650.037 | 14b:9 | an anime villain (JoJo's Bizarre Adventure, the villain (not named); narrated, a joke) | Ahdia Bacchus |
 | 740-4.1.14b.650.038 | 14b:9 | the Force-choke hand (Star Wars, the Force choke; narrated, a joke) | Ahdia Bacchus |
 | 740-4.1.14b.650.039 | 14b:65 | that roller derby movie ("That roller derby movie" (not named); narrated, a joke) | Ahdia Bacchus |
-| 740-4.1.15.650.040 | 15:265 | no complaints about the casting (Casting for a film or show; narrated, a joke) | Ahdia Bacchus |
+| 740-4.1.15.650.040 | 15:269 | no complaints about the casting (Casting for a film or show; narrated, a joke) | Ahdia Bacchus |
 | 740-4.1.16.650.041 | 16:1 | The movies had promised her (Command centers on TV and in movies; narrated, a joke) | Ahdia Bacchus |
 | 740-4.1.16.650.042 | 16:1 | helpfully leaned in to say enhance ("Enhance," from TV crime shows (not named); narrated, a joke) | Ahdia Bacchus |
 | 740-4.1.16.650.043 | 16:3 | she was also the network (Television networks; narrated, a joke) | Ahdia Bacchus |

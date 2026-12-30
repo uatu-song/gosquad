@@ -1,8 +1,8 @@
 # Book 2 so far: beats and rulings, NOT finished pages
 
 - Shots coded: 31, in chapters 1, 2, 3.
-- Rulings coded: 417 in force (249 for Book 2, 168 for the series). 10 replaced rulings are left out of the counts and listed at the end.
-- Not here: 83 rulings filed under another book.
+- Rulings coded: 419 in force (249 for Book 2, 170 for the series). 10 replaced rulings are left out of the counts and listed at the end.
+- Not here: 90 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - P numbers are provisional. Real numbers follow the order things appear on the finished pages.
 - Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.
@@ -16,12 +16,12 @@
 | 100-2 | Ruth Carter |  | 36 |
 | 100-10 | Faraz Bacchus |  | 21 |
 | 100-11 | Naima Bacchus |  | 16 |
-| 100-12 | Ahdia Bacchus | 4 | 92 |
+| 100-12 | Ahdia Bacchus | 4 | 93 |
 | 100-16 | Ben Bukowski |  | 10 |
 | 100-19 | Tess Whitford | 10 | 20 |
 | 100-20 | Victor Hernandez | 1 | 18 |
 | 100-21 | Leah Turner |  | 17 |
-| 100-22 | Dr. Jericho |  | 28 |
+| 100-22 | Dr. Jericho |  | 29 |
 | 100-23 | Harding Kain |  | 27 |
 | 100-32 | Chief John Whitford |  | 8 |
 | 100-55 | Director Harriet Bourn |  | 11 |
@@ -95,7 +95,7 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 320-5 | The Hyper Seed |  | 15 |
+| 320-5 | The Hyper Seed |  | 16 |
 | 320-7 | The Heart of Tamois |  | 1 |
 
 ## 330 Props: phones, drives, documents
@@ -177,7 +177,7 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 610-1 | Time power |  | 4 |
+| 610-1 | Time power |  | 5 |
 | 610-3 | Tess's teleportation (by FAERIS) | 1 |  |
 | 610-5 | Translocation (FAERIS) |  | 7 |
 | 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 1 |  |
@@ -214,19 +214,19 @@
 |---|---|---|---|
 | 710-3 | "No better place, no better time" | 2 | 3 |
 | 710-4 | The parents' disappearance in Montana |  | 6 |
-| 710-9 | Squad rule: no guns |  | 1 |
-| 710-28 | Eighteen months to live |  | 1 |
-| 710-31 | Kain collects artifacts |  | 1 |
-| 710-35 | Tess can't repeat the teleport |  | 1 |
-| 710-58 | Firas goes into the singularity |  | 1 |
-| 710-59 | The Seed has gone dormant |  | 2 |
+| 710-12 | Squad rule: no guns |  | 1 |
+| 710-13 | Kain collects artifacts |  | 1 |
+| 710-16 | Firas goes into the singularity |  | 1 |
+| 710-30 | Tess can't repeat the teleport |  | 1 |
+| 710-46 | Eighteen months to live |  | 1 |
+| 710-72 | The Seed has gone dormant |  | 2 |
 | 710-P1 | The march | 3 | 11 |
 | 710-P2 | The kettle and the pile | 4 | 5 |
 | 710-P3 | The million views | 1 | 3 |
-| 710-P4 | Firas's line on fear | 1 | 3 |
-| 710-P5 | The policeman's ball |  | 9 |
-| 710-P6 | The second march and riot |  | 3 |
-| 710-P7 | The election |  | 2 |
+| 710-P4 | The policeman's ball |  | 9 |
+| 710-P5 | The second march and riot |  | 3 |
+| 710-P6 | The election |  | 2 |
+| 710-P7 | Firas's line on fear |  | 3 |
 | 710-P8 | Ahdia secret campaign |  | 9 |
 | 710-P9 | World news seeds |  | 1 |
 | 710-P10 | Kain handler |  | 1 |
@@ -245,11 +245,11 @@
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
 | 720-1 | The Go Squad's identities are secret | 1 | 2 |
-| 720-7 | Ahdia caused the squad's "powers" | 4 | 6 |
-| 720-9 | Tess posts about the Go Squad | 1 |  |
-| 720-15 | The Overseer is Bourn |  | 1 |
-| 720-16 | The caller works with Kain |  | 1 |
-| 720-24 | Kain has copies of himself |  | 9 |
+| 720-2 | Tess posts about the Go Squad | 1 |  |
+| 720-8 | Ahdia caused the squad's "powers" | 4 | 6 |
+| 720-20 | The Overseer is Bourn |  | 1 |
+| 720-21 | The caller works with Kain |  | 1 |
+| 720-25 | Kain has copies of himself |  | 9 |
 | 720-P1 | Ahdia secret campaign |  | 6 |
 | 720-P2 | Ahdia power is live |  | 2 |
 | 720-P3 | Ahdia teleports in from the MCC |  | 2 |
@@ -264,6 +264,7 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
+| 730-4 | The Temporalist lineage |  | 1 |
 | 730-P1 | Eidolon's fear amplification |  | 9 |
 | 730-P2 | The disappearing dictators |  | 6 |
 | 730-P3 | Human avatars of the superior beings |  | 5 |
@@ -283,10 +284,10 @@
 | 810-4 | Secrets and their cost | 5 |  |
 | 810-6 | Avoidance vs action | 6 |  |
 | 810-7 | You don't have to fix things for others | 2 |  |
-| 810-8 | Surveillance and being watched | 1 |  |
-| 810-9 | Power and what it costs the body | 4 |  |
-| 810-10 | Grief and how to carry it | 1 | 4 |
-| 810-14 | What if |  | 1 |
+| 810-9 | Surveillance and being watched | 1 |  |
+| 810-10 | Power and what it costs the body | 4 |  |
+| 810-11 | Grief and how to carry it | 1 | 4 |
+| 810-16 | What if |  | 1 |
 | 810-P1 | Fear response: fight, flight or freeze as fuel | 7 | 4 |
 | 810-P2 | What makes for good leadership |  | 5 |
 

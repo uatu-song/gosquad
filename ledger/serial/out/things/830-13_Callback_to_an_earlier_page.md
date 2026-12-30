@@ -4,7 +4,7 @@ Craft: literary devices.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 116 |
+| 650 Occurs | 117 |
 
 ## 650 Occurs
 
@@ -56,73 +56,74 @@ Craft: literary devices.
 | 830-13.1.14b.650.044 | 14b:231 | the alley and the sleeve |  |
 | 830-13.1.15.650.045 | 15:71 | I’m your guy in the chair |  |
 | 830-13.1.15.650.046 | 15:85 | warning about the slides |  |
-| 830-13.1.15.650.047 | 15:157 | the trick with her own burning legs |  |
-| 830-13.1.15.650.048 | 15:199 | I contain multitudes |  |
-| 830-13.1.15.650.049 | 15:229 | Over 9,000 joke |  |
-| 830-13.1.15.650.050 | 15:265 | the casting |  |
-| 830-13.1.15.650.051 | 15:277 | burn in her legs |  |
-| 830-13.1.16.650.052 | 16:1 | the movies had lied again |  |
-| 830-13.1.16.650.053 | 16:15 | She clicked her heels |  |
-| 830-13.1.16.650.054 | 16:39 | Much sweatier |  |
-| 830-13.1.16.650.055 | 16:59 | a grip shaped for rebar |  |
-| 830-13.1.16.650.056 | 16:75 | raised her middle finger |  |
-| 830-13.1.16.650.057 | 16:105 | Eighteen months baseline |  |
-| 830-13.1.17.650.058 | 17:199 | Thirty feet of concrete |  |
-| 830-13.1.17.650.059 | 17:289 | As you specified |  |
-| 830-13.1.18.650.060 | 18:45 | No better place than here |  |
-| 830-13.1.18.650.061 | 18:47 | No better time than now |  |
-| 830-13.1.19.650.062 | 19:61 | Tess off the bridge rail |  |
-| 830-13.1.19.650.063 | 19:61 | folding it like foil |  |
-| 830-13.1.19.650.064 | 19:65 | four powers off the board |  |
-| 830-13.1.19.650.065 | 19:73 | They needed . . . to believe |  |
-| 830-13.1.19.650.066 | 19:85 | already dead inside |  |
-| 830-13.1.19.650.067 | 19:87 | behind the blue foam vault |  |
-| 830-13.1.19.650.068 | 19:119 | on a slightly different schedule |  |
-| 830-13.1.19.650.069 | 19:171 | Months. Maybe a year |  |
-| 830-13.1.19.650.070 | 19:183 | You knew I’d be useful |  |
-| 830-13.1.20.650.071 | 20:71 | You knew I’d be useful |  |
-| 830-13.1.20.650.072 | 20:73 | We knew you were brilliant |  |
-| 830-13.1.20.650.073 | 20:127 | fold a rifle barrel like foil |  |
-| 830-13.1.20.650.074 | 20:185 | four points on a man |  |
-| 830-13.1.20.650.075 | 20:211 | Because you’re my friend |  |
-| 830-13.1.20.650.076 | 20:257 | Same art |  |
-| 830-13.1.21.650.077 | 21:1 | The first rule of |  |
-| 830-13.1.21.650.078 | 21:7 | raised her middle finger |  |
-| 830-13.1.21.650.079 | 21:73 | That’s not nothing |  |
-| 830-13.1.21.650.080 | 21:111 | No better place than here |  |
-| 830-13.1.21.650.081 | 21:111 | some sentences could not be delivered leaning |  |
-| 830-13.1.21.650.082 | 21:113 | No better time than now |  |
-| 830-13.1.21.650.083 | 21:115 | said the whole thing herself |  |
-| 830-13.1.21.650.084 | 21:117 | No better place than here. No better time |  |
-| 830-13.1.21.650.085 | 21:139 | like bait |  |
-| 830-13.1.21.650.086 | 21:141 | Hot bait |  |
-| 830-13.1.21.650.087 | 21:203 | You know it when you see it |  |
-| 830-13.1.22.650.088 | 22:19 | tactical decision |  |
-| 830-13.1.22.650.089 | 22:69 | four years of asking |  |
-| 830-13.1.22.650.090 | 22:167 | it was hers |  |
-| 830-13.1.22.650.091 | 22:183 | No better place than here |  |
-| 830-13.1.23.650.092 | 23:73 | told him it would make him a god |  |
-| 830-13.1.24.650.093 | 24:153 | It has to be |  |
-| 830-13.1.25.650.094 | 25:27 | Marky Mark and the Funky Bunch |  |
-| 830-13.1.25.650.095 | 25:33 | penny for the pretty lady |  |
-| 830-13.1.26.650.096 | 26:45 | already dead inside |  |
-| 830-13.1.26.650.097 | 26:67 | the anvil, the tunnel painted onto a rock face |  |
-| 830-13.1.26.650.098 | 26:131 | filing injuries |  |
-| 830-13.1.26.650.099 | 26:193 | No better place than here |  |
-| 830-13.1.27.650.100 | 27:3 | No better time than now |  |
-| 830-13.1.27.650.101 | 27:13 | raised her middle finger |  |
-| 830-13.1.27.650.102 | 27:17 | What are you? |  |
-| 830-13.1.27.650.103 | 27:55 | made five ordinary people into weapons |  |
-| 830-13.1.29.650.104 | 29:19 | one row and then the row |  |
-| 830-13.1.29.650.105 | 29:103 | the one she had faked |  |
-| 830-13.1.29.650.106 | 29:113 | every one of them was lit a different color |  |
-| 830-13.1.29.650.107 | 29:161 | Oh hey |  |
-| 830-13.1.29.650.108 | 29:163 | I knew you were in there somewhere |  |
-| 830-13.1.30.650.109 | 30:125 | Carl Tucker Tonight |  |
-| 830-13.1.30.650.110 | 30:293 | get off the couch |  |
-| 830-13.1.30.650.111 | 30:303 | no one but us |  |
-| 830-13.1.30.650.112 | 30:311 | getting old ladies safely across |  |
-| 830-13.1.30.650.113 | 30:333 | we go when nobody else will |  |
-| 830-13.1.30.650.114 | 30:337 | No better place |  |
-| 830-13.1.30.650.115 | 30:339 | No better time |  |
-| 830-13.1.30.650.116 | 30:405 | I’m living it |  |
+| 830-13.1.15.650.047 | 15:131 | the guy your brother tried rescuing |  |
+| 830-13.1.15.650.048 | 15:161 | the trick with her own burning legs |  |
+| 830-13.1.15.650.049 | 15:203 | I contain multitudes |  |
+| 830-13.1.15.650.050 | 15:233 | Over 9,000 joke |  |
+| 830-13.1.15.650.051 | 15:269 | the casting |  |
+| 830-13.1.15.650.052 | 15:281 | burn in her legs |  |
+| 830-13.1.16.650.053 | 16:1 | the movies had lied again |  |
+| 830-13.1.16.650.054 | 16:15 | She clicked her heels |  |
+| 830-13.1.16.650.055 | 16:39 | Much sweatier |  |
+| 830-13.1.16.650.056 | 16:59 | a grip shaped for rebar |  |
+| 830-13.1.16.650.057 | 16:75 | raised her middle finger |  |
+| 830-13.1.16.650.058 | 16:105 | Eighteen months baseline |  |
+| 830-13.1.17.650.059 | 17:199 | Thirty feet of concrete |  |
+| 830-13.1.17.650.060 | 17:289 | As you specified |  |
+| 830-13.1.18.650.061 | 18:45 | No better place than here |  |
+| 830-13.1.18.650.062 | 18:47 | No better time than now |  |
+| 830-13.1.19.650.063 | 19:61 | Tess off the bridge rail |  |
+| 830-13.1.19.650.064 | 19:61 | folding it like foil |  |
+| 830-13.1.19.650.065 | 19:65 | four powers off the board |  |
+| 830-13.1.19.650.066 | 19:73 | They needed . . . to believe |  |
+| 830-13.1.19.650.067 | 19:85 | already dead inside |  |
+| 830-13.1.19.650.068 | 19:87 | behind the blue foam vault |  |
+| 830-13.1.19.650.069 | 19:119 | on a slightly different schedule |  |
+| 830-13.1.19.650.070 | 19:171 | Months. Maybe a year |  |
+| 830-13.1.19.650.071 | 19:183 | You knew I’d be useful |  |
+| 830-13.1.20.650.072 | 20:71 | You knew I’d be useful |  |
+| 830-13.1.20.650.073 | 20:73 | We knew you were brilliant |  |
+| 830-13.1.20.650.074 | 20:127 | fold a rifle barrel like foil |  |
+| 830-13.1.20.650.075 | 20:185 | four points on a man |  |
+| 830-13.1.20.650.076 | 20:211 | Because you’re my friend |  |
+| 830-13.1.20.650.077 | 20:257 | Same art |  |
+| 830-13.1.21.650.078 | 21:1 | The first rule of |  |
+| 830-13.1.21.650.079 | 21:7 | raised her middle finger |  |
+| 830-13.1.21.650.080 | 21:73 | That’s not nothing |  |
+| 830-13.1.21.650.081 | 21:111 | No better place than here |  |
+| 830-13.1.21.650.082 | 21:111 | some sentences could not be delivered leaning |  |
+| 830-13.1.21.650.083 | 21:113 | No better time than now |  |
+| 830-13.1.21.650.084 | 21:115 | said the whole thing herself |  |
+| 830-13.1.21.650.085 | 21:117 | No better place than here. No better time |  |
+| 830-13.1.21.650.086 | 21:139 | like bait |  |
+| 830-13.1.21.650.087 | 21:141 | Hot bait |  |
+| 830-13.1.21.650.088 | 21:203 | You know it when you see it |  |
+| 830-13.1.22.650.089 | 22:19 | tactical decision |  |
+| 830-13.1.22.650.090 | 22:69 | four years of asking |  |
+| 830-13.1.22.650.091 | 22:167 | it was hers |  |
+| 830-13.1.22.650.092 | 22:183 | No better place than here |  |
+| 830-13.1.23.650.093 | 23:73 | told him it would make him a god |  |
+| 830-13.1.24.650.094 | 24:153 | It has to be |  |
+| 830-13.1.25.650.095 | 25:27 | Marky Mark and the Funky Bunch |  |
+| 830-13.1.25.650.096 | 25:33 | penny for the pretty lady |  |
+| 830-13.1.26.650.097 | 26:45 | already dead inside |  |
+| 830-13.1.26.650.098 | 26:67 | the anvil, the tunnel painted onto a rock face |  |
+| 830-13.1.26.650.099 | 26:131 | filing injuries |  |
+| 830-13.1.26.650.100 | 26:193 | No better place than here |  |
+| 830-13.1.27.650.101 | 27:3 | No better time than now |  |
+| 830-13.1.27.650.102 | 27:13 | raised her middle finger |  |
+| 830-13.1.27.650.103 | 27:17 | What are you? |  |
+| 830-13.1.27.650.104 | 27:55 | made five ordinary people into weapons |  |
+| 830-13.1.29.650.105 | 29:19 | one row and then the row |  |
+| 830-13.1.29.650.106 | 29:103 | the one she had faked |  |
+| 830-13.1.29.650.107 | 29:113 | every one of them was lit a different color |  |
+| 830-13.1.29.650.108 | 29:161 | Oh hey |  |
+| 830-13.1.29.650.109 | 29:163 | I knew you were in there somewhere |  |
+| 830-13.1.30.650.110 | 30:125 | Carl Tucker Tonight |  |
+| 830-13.1.30.650.111 | 30:293 | get off the couch |  |
+| 830-13.1.30.650.112 | 30:303 | no one but us |  |
+| 830-13.1.30.650.113 | 30:311 | getting old ladies safely across |  |
+| 830-13.1.30.650.114 | 30:333 | we go when nobody else will |  |
+| 830-13.1.30.650.115 | 30:337 | No better place |  |
+| 830-13.1.30.650.116 | 30:339 | No better time |  |
+| 830-13.1.30.650.117 | 30:405 | I’m living it |  |

@@ -175,14 +175,14 @@ Craft: literary devices.
 | 830-4.1.15.650.163 | 15:79 | I cut it down from ninety |  |
 | 830-4.1.15.650.164 | 15:81 | We’ll skip the presentation |  |
 | 830-4.1.15.650.165 | 15:95 | the size of everything |  |
-| 830-4.1.15.650.166 | 15:213 | don’t freak out when you see me |  |
-| 830-4.1.15.650.167 | 15:237 | Sort of |  |
-| 830-4.1.15.650.168 | 15:265 | someone who wasn’t Ahdia |  |
-| 830-4.1.15.650.169 | 15:295 | evening by facility decree |  |
-| 830-4.1.15.650.170 | 15:315 | Freeze Frame |  |
-| 830-4.1.15.650.171 | 15:329 | dying slowly |  |
-| 830-4.1.15.650.172 | 15:337 | a finding she was uniquely qualified to certify |  |
-| 830-4.1.15.650.173 | 15:339 | but it was doing, and doing was new |  |
+| 830-4.1.15.650.166 | 15:217 | don’t freak out when you see me |  |
+| 830-4.1.15.650.167 | 15:241 | Sort of |  |
+| 830-4.1.15.650.168 | 15:269 | someone who wasn’t Ahdia |  |
+| 830-4.1.15.650.169 | 15:299 | evening by facility decree |  |
+| 830-4.1.15.650.170 | 15:319 | Freeze Frame |  |
+| 830-4.1.15.650.171 | 15:333 | dying slowly |  |
+| 830-4.1.15.650.172 | 15:341 | a finding she was uniquely qualified to certify |  |
+| 830-4.1.15.650.173 | 15:343 | but it was doing, and doing was new |  |
 | 830-4.1.16.650.174 | 16:1 | building that happened to have alien technology |  |
 | 830-4.1.16.650.175 | 16:3 | she was also the network |  |
 | 830-4.1.16.650.176 | 16:9 | probable cause |  |

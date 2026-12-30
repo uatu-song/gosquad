@@ -9,7 +9,8 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 500 Relationship | 1 |
 | 600 Acts | 1 |
 | 610 Used | 3 |
-| 630 Setup | 1 |
+| 630 Setup planted | 1 |
+| 635 Setup returns | 1 |
 
 ## 110 Named
 
@@ -41,8 +42,14 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 100-76.1.17.610.002 | 17:75 |  |  |
 | 100-76.1.28.610.003 | 28:103 |  | The Pentagon |
 
-## 630 Setup
+## 630 Setup planted
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-76.1.17.630.001 | 17:57 | delivered it on purpose |  |
+| 100-76.1.17.630.001 | 17:57 | "the Secretary had wanted it carried" (delivered it on purpose) |  |
+
+## 635 Setup returns
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-76.1.28.635.001 | 28:103 | "SecDef wanted contingencies" |  |
