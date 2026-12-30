@@ -155,3 +155,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Ryu would not be wearing a CADENS badge. CADENS is like the CIA, not beat cops: its people do not go around with visible badges.
 
 **Filed:** ARCS:CHR-RYU
+
+## 2026-12-30: Firas's dagger is an ornament (B-0367)
+
+**Joe, verbatim:** "The dagger is an ornament, not a weapon"
+
+**Ruled:** The dagger on Firas's filing cabinet (Book 1 12:121, 12:179) is an ornament, not a weapon.
+
+**Filed:** ARCS:CHR-FIRAS
