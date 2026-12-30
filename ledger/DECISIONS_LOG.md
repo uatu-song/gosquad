@@ -1690,3 +1690,9 @@ Claude offered three places for the policeman's ball: 20, 15 (the source Kain mo
 **Joe, verbatim:** "I think 15"
 
 **Coded:** BOOKS B-0222. Replaces the placement at 23 (B-0161/0163). Told to Joe: the invite and reconnaissance (19, 20; B-0203/0204) now fall after the ball, and Korede's last scene after the ball (B-0194) now falls before his move at 18; both need his word.
+
+## 2026-12-29 (evening): Go with this scaffold; start beat structures; no more replay page updates
+
+**Joe, verbatim:** "Stop updating the replay page in the future. Let's go with this and start with beat structures. We'll find the answers for the soft parts as we go. Ch1 still opens with korede, yes?"
+
+**Coded:** BOOKS B-0223. The regenerated scaffold on the working piece set (B-0216) is the map to build from; soft spots get answered during the beat work. Replay page is frozen as of this evening.
