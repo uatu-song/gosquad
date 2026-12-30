@@ -1358,3 +1358,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Joe's go-ahead to lay move 19 out on the footing agreed in the thread: Ruth leaves from mending Leah and goes to Jericho alone, who names Eidolon; Tess takes her FAERIS off Ruth to spy on Kain and her father, learns of the clones and that her father is a goon. The shots are Claude's proposal, not ratified.
 
 **Filed:** CHAPTERS:CH-2-19
+
+## 2026-12-30: Move 10: comms inside CADENS run through Tess's FAERIS (B-0462)
+
+**Joe, verbatim:** "The drone's field adaptive abilities are the only way they can maintain comms in their secure facility. That should be shared in move 10."
+
+**Ruled:** The drone's field adaptive abilities are the only way Ruth and Tess can maintain comms inside the secure CADENS facility. That is shared in move 10.
+
+**Filed:** CHAPTERS:CH-2-10, ARCS:CHR-TESS, ARCS:CHR-RUTH
