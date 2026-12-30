@@ -585,3 +585,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The Parkour Academy scene at the end of the training run (move 9) is a setup, to pay off later at some point in Book 2 or a following book. The payoff is not set. Filed in PROMISES as open.
 
 **Filed:** book-level
+
+## 2026-12-30: The Academy's payoff is its reopening (B-0361)
+
+**Joe, verbatim:** "reopening"
+
+**Ruled:** The payoff for the shuttered Parkour Academy set up at move 9 is the Academy reopening, later in Book 2 or in a following book. Where and when is not set.
+
+**Filed:** book-level; amends B-0360
