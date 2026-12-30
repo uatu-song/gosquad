@@ -1051,3 +1051,13 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** The roundup works because symbolically Leah moves from the white moderate to the person getting actively involved, and also gets stomped with the rest of them.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0419
+
+## 2026-12-30: Move 18: Victor finds Leah (Joe's lines) (B-0422)
+
+**Joe, verbatim:** ""Victor?" Leah manages.
+"Sable," he says before kissing her long and deep. "Crimson Sable."
+She is equal parts relieved and breathless as she says, "Really? That's your line?""
+
+**Ruled:** When Victor reaches Leah in the rescue: "Victor?" Leah manages. "Sable," he says before kissing her long and deep. "Crimson Sable." She is equal parts relieved and breathless as she says, "Really? That's your line?" (Joe's own wording; placed by Claude at the moment he finds her.)
+
+**Filed:** REL:CHR-LEAH+CHR-VICTOR, ARCS:CHR-VICTOR
