@@ -268,6 +268,17 @@ Checked first: what is ruled about Jericho (hired by Bourn after Book 1 as the c
 6. ROOFTOPS, NIGHT, the squad out on a training run in the old suits, strung out in a line. Ruth tells them over the communicators what the expert said, between landings. Everyone works hard at not looking at Tess, which on a roof run is a physical act: nobody turns a head, nobody takes the gap beside her. Ben looks. He was on that catwalk.
 7. Tess stops on a parapet and lets them run on until they notice. Flat, on the open channel: "Say it." Nobody does. Four people standing on four different roofs. Below them, through a lit window, the chief's press conference replays to an empty couch. The city is having a quiet night for once.
 
+### Move 12: Kain escalates and nobody knows why — PROPOSED, laid out by Claude 2026-12-30, not ratified
+
+Rests on (ruled): this is the night Ahdia tries to take Kain and gets a decoy; that is withheld until Book 3. On the page, Kain is just suddenly escalating (B-0217). Ahdia appears quiet at this move. Everything below is Claude's unless marked.
+
+1. PENTHOUSE, EARLY. Ruth, still in the battle suit from her day at CADENS, knocks and goes in to check on Ahdia. Bathrobe, slippers, flat on the bed, worse than a day of rest should leave her. Ruth: "You look like you ran a marathon." Ahdia: "In these slippers?" Ruth takes her pulse while Ahdia makes jokes at the ceiling. One slipper is wet. Nobody remarks on it.
+2. A KAIN RALLY, outdoors, seen from above: the squad on the rooftops around the square, old suits, spread along the cornices. Yesterday he shook hands on a rope line. Today there is glass in front of the podium, a second ring of private security, and men on the opposite roofs. Victor counts them out loud. Leah: "Since when?" Ben: "Since last night."
+3. Kain at the podium, not smooth today. He names the Go Squad for the first time, as terrorists, and asks the chief, by first name, for emergency powers against masks. The crowd goes with him faster than it should. Tess, flat, on the channel: "What did we do last night?" Ruth: "Nothing. We trained."
+4. One of the men on the opposite roof points straight at them. A spotlight, then a second. They go: a roof run with people chasing them who are not police and are good at it. Sharp, fast, no battle suits. Talk between landings: who was out last night, where was everybody, who would he be afraid of. Nobody says Ahdia. She was in bed.
+5. They lose them by going down, not across: a descent, each a different way, into the grieving crowd around a Windrow shrine, masks off, heads down among the candles. Kain's voice is still going on a screen over the square.
+6. PENTHOUSE. Ahdia alone, bathrobe, watching the same speech with the sound off. She watches him the way you look at a word you have misspelled. She turns the screen off. The wet slipper is drying on the radiator.
+
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
 The prologue is brief and oblique and comes before chapter 1. The ten shots below are used right after Geneva is shot, as the full telling. Reading offered by Claude and accepted with "sure": shots 1 to 8 are what already happened; shots 9 and 10 (it feeds; the window, the lock) are the deployment, in the present. To be massaged into place when the book gets there.
