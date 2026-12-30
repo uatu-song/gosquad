@@ -284,3 +284,4 @@ noexpose|710|The squad's identity is not to be threatened||threaten the secret i
 # added 2026-12-30 (B-0465: every FAERIS drone is the one drone)
 +faerisaware||||sentience/sentient AI
 +drone||||individual drones
+CHR-MOTHER-FAERIS|210|Mother FAERIS|CHR-MOTHER-FAERIS|Mother FAERIS

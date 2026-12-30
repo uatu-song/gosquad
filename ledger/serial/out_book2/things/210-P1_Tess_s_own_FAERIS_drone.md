@@ -22,7 +22,7 @@ Beats and rulings, not finished pages.
 | 210-P1.2.r10.900.005 | B-0462 | Ruled | The drone's field adaptive abilities are the only way Ruth and Tess can maintain comms inside the secure CADENS facility. That is shared in move 10. | Tess Whitford, Ruth Carter, CADENS, FAERIS, Ruth and Tess's comms inside CADENS, through the drone |
 | 210-P1.2.r18.900.006 | B-0463, changed in part by B-0464 | Ruled | Tess teleports into the arena parking structure (by her FAERIS). Given in answer to whether a reminder of the drone is needed between moves 10 and 19: this is it. | Tess Whitford, FAERIS, The arena parking structure |
 | 210-P1.2.r00.900.007 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Tess Whitford, Victor Hernandez, Ruth Carter, Ahdia's penthouse, CADENS, FAERIS, The squad gets Leah out without Ahdia, The arena parking structure |
-| 210-P1.2.r00.900.008 | B-0465, series | Ruled | Earlier, individual drones are said to tail each character. The cooler explanation, preferred by Joe: the FAERIS drones are actually just the one drone, using quantum mechanics displacement to be everywhere it needs to be simultaneously. It is a sentient AI that no one considers sentient. | Mother FAERIS, Translocation (FAERIS), FAERIS, FAERIS drone (the unit that tracks Ahdia), FAERIS becomes aware |
+| 210-P1.2.r00.900.008 | B-0465, series, changed in part by B-0466 | Ruled | Earlier, individual drones are said to tail each character. The cooler explanation, preferred by Joe: the FAERIS drones are actually just the one drone, using quantum mechanics displacement to be everywhere it needs to be simultaneously. It is a sentient AI that no one considers sentient. | Mother FAERIS, Translocation (FAERIS), FAERIS, FAERIS drone (the unit that tracks Ahdia), FAERIS becomes aware |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
@@ -32,11 +32,12 @@ Beats and rulings, not finished pages.
 | 210-P1.2.v00.300.001 | PROVISIONAL move 10 1 | Uses ability | unseen inside CADENS | Stealth and disappearing |
 | 210-P1.2.v00.610.001 | PROVISIONAL move 10 1 | Used | rides with Ruth in stealth |  |
 
-## PROPOSED beats, not ratified, not in any total (6)
+## PROPOSED beats, not ratified, not in any total (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 210-P1.2.p00.610.001 | PROPOSED move 19 3 | Used | at her shoulder, where it has hung for weeks whenever Ruth is inside |  |
+| 210-P1.2.p00.310.001 | PROPOSED move 19 4 | Ability limit | in many places at once only within a range, so following Kain means leaving Ruth |  |
 | 210-P1.2.p00.600.001 | PROPOSED move 19 4 | Acts | does not go, turns back toward the building, then goes |  |
 | 210-P1.2.p00.300.001 | PROPOSED move 19 5 | Uses ability | unseen above the lights | Stealth and disappearing |
 | 210-P1.2.p00.600.002 | PROPOSED move 19 5 | Acts | paces them above the lights, unseen |  |

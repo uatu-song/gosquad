@@ -164,7 +164,7 @@
 100	P29	downman		The person on the ground Leah steps in for
 100	P30	downcop		The cop Leah tells to stop
 100	P31	punchcop		The cop who takes Leah's phone and punches her
-100	P32	CHR-MOTHER-FAERIS	CHR-MOTHER-FAERIS	Mother FAERIS
+100	P32	moved: CHR-MOTHER-FAERIS		(moved off this shelf) Mother FAERIS
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -265,6 +265,7 @@
 210	6	drone2		The FAERIS drone at the docks extraction
 210	7	dronetest		The FAERIS unit in the test chamber
 210	P1	tessdrone		Tess's own FAERIS drone
+210	P2	CHR-MOTHER-FAERIS	CHR-MOTHER-FAERIS	Mother FAERIS
 220	1	armor1	ITM-FIRAS-ARMOR	Firas's black tactical body armor
 220	2	ruthgear		Ruth's body armor
 220	3	irgoggles	ITM-INFRARED-GOGGLES	The squad's infrared goggles

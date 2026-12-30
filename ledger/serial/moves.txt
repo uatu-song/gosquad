@@ -1,3 +1,4 @@
 # Things that changed shelf because Joe ruled on what they are. key|old shelf|old number|why
 # The old number is kept in numbers.tsv, never reused, and its page points to the new one. Change the shelf in register.txt too.
 dagger|312|2|B-0367: "The dagger is an ornament, not a weapon"
+CHR-MOTHER-FAERIS|100|P32|FAERIS is tech, not a person (Joe, 2026-12-29)

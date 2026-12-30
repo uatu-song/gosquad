@@ -14,12 +14,12 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 2 |
-| 100-2 | Ruth Carter | 3 | 4 | 2 |
+| 100-2 | Ruth Carter | 3 | 4 | 3 |
 | 100-12 | Ahdia Bacchus | 19 | 8 | 47 |
 | 100-19 | Tess Whitford | 1 | 2 | 2 |
 | 100-20 | Victor Hernandez |  | 2 | 1 |
 | 100-21 | Leah Turner |  | 4 | 2 |
-| 100-23 | Harding Kain | 3 | 2 | 8 |
+| 100-23 | Harding Kain | 3 | 2 | 9 |
 | 100-32 | Chief John Whitford |  | 1 |  |
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 6 |
 | 100-P1 | Korede Owolowo |  | 3 | 5 |
