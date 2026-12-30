@@ -1286,3 +1286,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security.
 
 **Filed:** book-level
+
+## 2026-12-30: Tess's thematic arc: ashamed of her father (B-0452)
+
+**Joe, verbatim:** "Her arc has the thematic arc of her father being someone she's ashamed of. I think that's the pressure point we need to squeeze somehow"
+
+**Ruled:** Tess's arc carries the theme of her father being someone she is ashamed of. That is the pressure point to squeeze (said while reworking move 19).
+
+**Filed:** ARCS:CHR-TESS
