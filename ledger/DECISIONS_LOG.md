@@ -1772,3 +1772,9 @@ Earlier, same evening: "Codify as we ratify. I forgot ch1"
 **Joe, verbatim:** "I could swear I've asked for codifying before, and this shouldn't be new. It should actually adhere to the existing codex"
 
 Restates the standing rule of 2026-12-26 (codify as we go, one code system). No new row.
+
+## 2026-12-29 (evening): Backfill of the day's rulings into the category ledgers
+
+**Joe, verbatim:** "It pisses me off how you plainly ignore resources I invested time building"
+
+**Done:** of the 151 rulings B-0067 to B-0217 that sat only in BOOKS.jsonl, 125 were filed under existing codes in their category ledgers (153 rows, each carrying its B-id in `from`): CHARACTER_ARCS 100, CHAPTERS 20, MECHANICS 13, RELATIONSHIPS 7, ORGANIZATIONS 6, CHARACTER_FACTS 4, LOCATIONS 2, POWERS 1. The other 26 are book-level (method, game, tone, title, structure, whole-map placeholders) or superseded (B-0125, B-0201, B-0202) and stay in BOOKS. No new codes were created.
