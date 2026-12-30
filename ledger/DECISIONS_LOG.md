@@ -1640,3 +1640,9 @@ No row. The reading of 12 is open again.
 **Joe, verbatim (reading Claude's list of what move 12 must carry):** "Sounds like she tried to kidnap him."
 
 Reading, no row. It would place his earlier ruling B-0147 (Book 3 reveal: Ahdia attempted to abscond Kain and got a decoy that melts) at move 12 of Book 2, unseen. Board: the queen gives check and an enemy piece steps in between.
+
+## 2026-12-29 (evening): Move 12: the kidnap attempt is withheld until Book 3; in Book 2 Kain just escalates
+
+**Joe, verbatim:** "And we can actually withhold this detail until book 3. For book 2, kain is just suddenly escalating"
+
+**Coded:** BOOKS B-0217.
