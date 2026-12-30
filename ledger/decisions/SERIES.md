@@ -251,3 +251,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Mother FAERIS is the big dark secret CADENS holds. Bourn is culpable of basically enslaving her.
 
 **Filed:** ARCS:CHR-MOTHER-FAERIS, ARCS:CHR-BOURN
+
+## 2026-12-30: Bourn is the Nick Fury stand-in (B-0483)
+
+**Joe, verbatim:** "She's my Nick Fury stand-in if you couldn't tell"
+
+**Ruled:** Bourn (Overseer, Director of CADENS) is the series' Nick Fury stand-in: the spymaster who runs the secret agency, with secrets of her own. (Read as Bourn, said right after the ruling that she is culpable for Mother FAERIS.)
+
+**Filed:** ARCS:CHR-BOURN
