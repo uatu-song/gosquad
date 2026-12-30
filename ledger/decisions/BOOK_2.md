@@ -465,3 +465,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** On Joe's word, Claude laid out beats for moves 8 to 11 in BEATS_FEAR_RESPONSE.md, PROPOSED and not ratified, to be worked from: move 8 the morning after (Leah's counter, Ryu benches Ahdia, Ben held as a witness), move 9 Victor gets Ben out, Kain announces, Ruth takes the chair, move 10 Ruth goes inside CADENS for Bourn, move 11 Jericho's helpful answer turns suspicion on Tess. Nothing in them is canon until Joe marks it.
 
 **Filed:** book-level
+
+## 2026-12-30: Tess's personal FAERIS must be established early (B-0332)
+
+**Joe, verbatim:** "I think we need to establish earlier, and I can easily picture where, that Tess relies on a personal FAERIS for her powers."
+
+**Ruled:** Book 2 has to establish early, before the suspicion at move 11, that Tess relies on a personal FAERIS for her powers. Joe can picture where; the place is not yet stated.
+
+**Filed:** ARCS:CHR-TESS
