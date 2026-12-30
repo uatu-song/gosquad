@@ -12020,11 +12020,11 @@
 ]
 },
 {
-"code": "920-P128",
-"at": "T5.2100.050",
+"code": "920-P144",
+"at": "T5.2100.045",
 "how": "order",
-"title": "The phones are taken, the two who helped are hauled off, and Leah is punched for her answer",
-"why": "M17 4a and 4b",
+"title": "The phones and shoes are taken and the two who helped are hauled off",
+"why": "M17 4a",
 "by": [],
 "part": [],
 "seen": [
@@ -12033,11 +12033,55 @@
 "b": 2,
 "c": "M17",
 "a": 4.01,
-"z": 4.02,
+"z": 4.01,
 "who": [
 "100-P31",
 "190-P25",
-"190-P24",
+"190-P24"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P145",
+"at": "T5.2100.048",
+"how": "order",
+"title": "Leah, held and scared, thinks about Firas and fear",
+"why": "M17 4a-ii; placed as a maybe, so counted with the proposed; what the flashback shows is not set",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M17",
+"a": 4.0102,
+"z": 4.0102,
+"who": [
+"100-21"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P128",
+"at": "T5.2100.050",
+"how": "order",
+"title": "Leah is punched for her answer",
+"why": "M17 4b",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M17",
+"a": 4.02,
+"z": 4.02,
+"who": [
+"100-P31",
 "100-21"
 ],
 "prop": ""

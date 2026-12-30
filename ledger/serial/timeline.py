@@ -40,7 +40,7 @@ def load(f,reg,bad,line=None,CH=None,shelf=920,old=()):
             for k in cur['part']:
                 if k not in reg:bad.append(f'timeline: no key {k}: {l}')
         else:
-            m=re.match(r' ([stmr]) (\S+?):(\d+[a-z]?)(?:-(\d+[a-z]?))?(?: ([=+-])(\S+))?\s*$',l)
+            m=re.match(r' ([stmr]) (\S+?):(\d+[a-z]?(?:-[ivx]+)?)(?:-(\d+[a-z]?(?:-[ivx]+)?))?(?: ([=+-])(\S+))?\s*$',l)
             if not m:bad.append('timeline: cannot read '+l);continue
             ks=(m[6] or '').split(',') if m[6] else []
             for k in ks:

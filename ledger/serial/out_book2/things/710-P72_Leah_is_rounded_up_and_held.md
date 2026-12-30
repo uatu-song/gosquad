@@ -15,7 +15,7 @@ Beats and rulings, not finished pages.
 | 710-P72.2.b00.610.007 | move 17 4c | Used | farther out |  |
 | 710-P72.2.b00.610.008 | move 17 5a | Used |  |  |
 
-## Rulings (8)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -27,3 +27,10 @@ Beats and rulings, not finished pages.
 | 710-P72.2.r00.900.006 | B-0418, changed in part by B-0446 | Ruled | Joe finds the Leah arrest and rescue (moves 17 and 18) superfluous and therefore bloat. They probably need revisiting to be more impactful, to have any necessity to exist. Not cut; flagged to revisit. Context: asked what causal impact the scenes have on the rest of the story beyond character moments, most of the answer was hooks nothing yet depends on. | Leah Turner |
 | 710-P72.2.r00.900.007 | B-0419, changed in part by B-0421 | Ruled | Move 17 needs a drastic escalation in police tactics. They do a roundup and Leah gets caught up in it. In civilian clothes, she notices a demonstration being dealt with by excessive force. She can't stand by and watch, and sticks her nose in where it doesn't belong. She gets rounded up. This replaces the arrest in her coffee shop. ("Maybe wild cheese" in the message is not understood; asked.) | Leah Turner, THE POLICE, everything, The police roundup |
 | 710-P72.2.r00.900.008 | B-0442 | Ruled | The exchange "You're under arrest." "For what?" "We'll figure that out." is out of move 17. It makes no sense now that Leah is swept up in a mass roundup. | Leah Turner, The police roundup |
+| 710-P72.2.r17.900.009 | B-0454, holding idea | Ruled | Offered as a maybe: the extra fear-training flashback is Leah's, while she is detained and the detainees are being assaulted by the cops in a sketchy location. She is scared; she has time to think about Firas and about fear. Her Your mom joke is coping. | Leah Turner, Firas Bacchus, THE POLICE, everything, The people held with Leah, The fear training, in flashback |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P72.2.p00.610.001 | PROPOSED move 17 4a-ii | Used |  |  |

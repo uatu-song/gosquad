@@ -23,7 +23,7 @@ Beats and rulings, not finished pages.
 | 190-P23.2.b00.800.002 | move 18 5 | Theme | nobody had to be asked to film it | Surveillance and being watched |
 | 190-P23.2.b00.800.003 | move 18 5 | Theme | they film it themselves | Ordinary people choosing to act |
 
-## Rulings (4)
+## Rulings (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -31,3 +31,4 @@ Beats and rulings, not finished pages.
 | 190-P23.2.r00.900.002 | B-0429 | Ruled | Leah's knee is injured in the roundup, so she does not step her legs over her tied wrists. The legs-over-the-wrists move is cut; the detainees get the phone from her shoe instead. | Leah Turner, The police roundup, Leah's knee puts her out |
 | 190-P23.2.r00.900.003 | B-0439, changed in part by B-0440 | Ruled | The cops take all the detainees to a city sports arena parking structure, because there are busloads of people, too many to detain at the station. (Replaces Claude's bus depot.) | Leah Turner, The parking structure, THE POLICE, everything, The police station (desk, lobby, interview room, steps), The buses the detainees are moved in, The arena parking structure |
 | 190-P23.2.r00.900.004 | B-0441, changed in part by B-0444 | Ruled | The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.) | Victor Hernandez, Tess Whitford, Leah Turner, THE POLICE, everything, The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her |
+| 190-P23.2.r17.900.005 | B-0454, holding idea | Ruled | Offered as a maybe: the extra fear-training flashback is Leah's, while she is detained and the detainees are being assaulted by the cops in a sketchy location. She is scared; she has time to think about Firas and about fear. Her Your mom joke is coping. | Leah Turner, Firas Bacchus, THE POLICE, everything, Leah is rounded up and held, The fear training, in flashback |

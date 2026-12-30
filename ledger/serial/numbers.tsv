@@ -1159,6 +1159,7 @@
 710	P82	kaintakeover		Kain's security takes over from the police
 710	P83	tessvtriomf		Tess goes straight at Kain's side
 710	P84	tessshame		Tess is ashamed of her father, the chief
+710	P85	feartraining		The fear training, in flashback
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1930,7 +1931,7 @@
 920	P125	b_roundup		Event: The police round up a demonstration with a sound cannon and tear gas
 920	P126	b_leahsteps		Event: Leah steps in between a cop and someone on the ground, and is stomped and taken with the rest
 920	P127	b_arenaheld		Event: Leah and hundreds of others are held at the arena parking structure, unbooked
-920	P128	b_punched		Event: The phones are taken, the two who helped are hauled off, and Leah is punched for her answer
+920	P128	b_punched		Event: Leah is punched for her answer
 920	P129	b_loading		Event: The buses start again; Leah is put in line for the first
 920	P130	b_ryulooks		Event: Ryu finds out where the call came from, through CADENS; not shown
 920	P131	b_tip		Event: The squad gets a tip from nobody
@@ -1946,3 +1947,5 @@
 920	P141	b_everywhere		Event: The stream is everywhere and Tess is pleased
 920	P142	b_kainanswers		Event: Kain does not pull TRIOMF Security back, and it lands on one of the squad's own
 920	P143	b_tessletanight		Event: Tess and Leta, by video call or at their apartment
+920	P144	b_phonestaken		Event: The phones and shoes are taken and the two who helped are hauled off
+920	P145	b_leahfear		Event: Leah, held and scared, thinks about Firas and fear

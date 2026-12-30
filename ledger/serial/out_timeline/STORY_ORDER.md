@@ -7,9 +7,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
-| ratified shots |  | 68 | 15 |  | 83 |
+| ratified shots |  | 69 | 15 |  | 84 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  | 5 |  |  | 5 |
+| PROPOSED |  | 6 |  |  | 6 |
 | ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1699,9 +1699,17 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M17 5; the same call
 - Shown: Book 2 move 17 5 (Dr. Ryu Matsuda)
 
-**T5.2100.050** The phones are taken, the two who helped are hauled off, and Leah is punched for her answer (920-P128; before/after only)
-- Placed by: M17 4a and 4b
-- Shown: Book 2 move 17 4a-4b (The cop who takes Leah's phone and punches her, The two marchers who get Leah's phone out, The cops guarding the arena parking structure, Leah Turner)
+**T5.2100.045** The phones and shoes are taken and the two who helped are hauled off (920-P144; before/after only)
+- Placed by: M17 4a
+- Shown: Book 2 move 17 4a (The cop who takes Leah's phone and punches her, The two marchers who get Leah's phone out, The cops guarding the arena parking structure)
+
+**T5.2100.048** Leah, held and scared, thinks about Firas and fear (920-P145; before/after only; PROPOSED)
+- Placed by: M17 4a-ii; placed as a maybe, so counted with the proposed; what the flashback shows is not set
+- Shown: Book 2 move 17 4a-ii PROPOSED (Leah Turner)
+
+**T5.2100.050** Leah is punched for her answer (920-P128; before/after only)
+- Placed by: M17 4b
+- Shown: Book 2 move 17 4b (The cop who takes Leah's phone and punches her, Leah Turner)
 
 **T5.2100.055** Ryu finds out where the call came from, through CADENS; not shown (920-P130; before/after only)
 - Placed by: M17 5

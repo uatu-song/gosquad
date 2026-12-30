@@ -113,7 +113,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.b00.500.019 | move 18 7 | Relationship | gives it to her straight | Ruth Carter |
 | 100-21.2.b00.800.011 | move 18 7 | Theme | months | Power and what it costs the body |
 
-## Rulings (64)
+## Rulings (65)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -181,6 +181,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.062 | B-0445 | Ruled | The "this is what I meant" exchange between Leah and Victor is cut. Too on the nose. | Victor Hernandez |
 | 100-21.2.r17.900.063 | B-0446, changed in part by B-0448 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
 | 100-21.2.r00.900.064 | B-0447 | Ruled | Ahdia's phone should ring more than once before the cops confiscate Leah's phone ("right" read as "ring"). Changes the single ring of the earlier ruling. | Ahdia Bacchus, THE POLICE, everything |
+| 100-21.2.r17.900.065 | B-0454, holding idea | Ruled | Offered as a maybe: the extra fear-training flashback is Leah's, while she is detained and the detainees are being assaulted by the cops in a sketchy location. She is scared; she has time to think about Firas and about fear. Her Your mom joke is coping. | Firas Bacchus, THE POLICE, everything, Leah is rounded up and held, The people held with Leah, The fear training, in flashback |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
 
@@ -195,9 +196,13 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-21.2.p00.230.001 | PROPOSED move 19 1 | Body | knee braced, face swollen |  |
+| 100-21.2.p00.230.001 | PROPOSED move 17 4a-ii | Body | on the concrete, hands tied |  |
+| 100-21.2.p00.240.001 | PROPOSED move 17 4a-ii | Mind | scared, the joke that follows is how she copes |  |
+| 100-21.2.p00.620.001 | PROPOSED move 17 4a-ii | Knows | goes back in her mind to Firas and what he taught about fear |  |
+| 100-21.2.p00.800.001 | PROPOSED move 17 4a-ii | Theme | fear, and what Firas taught about it | Fear response: fight, flight or freeze as fuel |
+| 100-21.2.p00.230.002 | PROPOSED move 19 1 | Body | knee braced, face swollen |  |
 | 100-21.2.p00.500.001 | PROPOSED move 19 1 | Relationship | she looks at what was done to her | Tess Whitford |

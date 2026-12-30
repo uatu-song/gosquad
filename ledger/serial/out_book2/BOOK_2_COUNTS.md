@@ -2,8 +2,8 @@
 
 - Ratified shots coded: 195: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
-- PROPOSED beats coded: 6: move 19 (chapter not set) = 6. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 573 in force (388 for Book 2, 185 for the series). 17 replaced rulings are left out of the counts and listed at the end. 6 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- PROPOSED beats coded: 7: move 17 (chapter not set) = 1, move 19 (chapter not set) = 6. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
+- Rulings coded: 575 in force (390 for Book 2, 185 for the series). 17 replaced rulings are left out of the counts and listed at the end. 7 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -14,7 +14,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 100-1 | Firas Bacchus | 5 | 21 | 5 |  |
+| 100-1 | Firas Bacchus | 5 | 22 | 5 | 1 |
 | 100-2 | Ruth Carter | 16 | 69 | 22 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
@@ -22,7 +22,7 @@
 | 100-16 | Ben Bukowski | 34 | 28 | 4 |  |
 | 100-19 | Tess Whitford | 51 | 55 | 6 | 5 |
 | 100-20 | Victor Hernandez | 19 | 40 | 5 | 1 |
-| 100-21 | Leah Turner | 37 | 64 | 3 | 1 |
+| 100-21 | Leah Turner | 37 | 65 | 3 | 2 |
 | 100-22 | Dr. Jericho |  | 30 | 4 | 1 |
 | 100-23 | Harding Kain | 19 | 35 | 2 | 1 |
 | 100-32 | Chief John Whitford | 23 | 10 | 3 |  |
@@ -66,7 +66,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 56 | 70 | 6 |  |
+| 180-1 | THE POLICE, everything | 56 | 71 | 6 |  |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 16 | 15 | 1 | 3 |
 | 180-5 | Regular police officers | 32 | 15 | 3 |  |
 | 180-12 | Cosmic beings | 5 | 43 |  |  |
@@ -96,7 +96,7 @@
 | 190-P16 | The Secretary of Defense's own security | 1 |  |  |  |
 | 190-P17 | The crowd at Kain's town hall | 4 |  |  |  |
 | 190-P22 | The police at the roundup | 4 |  |  |  |
-| 190-P23 | The people held with Leah | 9 | 4 |  |  |
+| 190-P23 | The people held with Leah | 9 | 5 |  |  |
 | 190-P24 | The cops guarding the arena parking structure | 8 | 1 |  |  |
 | 190-P25 | The two marchers who get Leah's phone out | 2 | 1 |  |  |
 
@@ -295,7 +295,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 360-8 | Zip ties | 6 |  |  |  |
+| 360-8 | Zip ties | 6 |  |  | 1 |
 | 360-P1 | Riot shields | 2 | 1 |  |  |
 | 360-P2 | The police tape around the convention hall | 2 |  |  |  |
 | 360-P3 | The drainpipe at the mansion | 1 | 1 |  |  |
@@ -328,7 +328,7 @@
 | 410-P17 | The mansion where the ball is held | 10 | 1 |  |  |
 | 410-P18 | The high-school gym of Kain's town hall | 6 |  |  |  |
 | 410-P21 | The street of the demonstration that is rounded up | 5 |  |  |  |
-| 410-P22 | The arena parking structure | 14 | 3 |  |  |
+| 410-P22 | The arena parking structure | 14 | 3 |  | 1 |
 | 410-P23 | The rooftop car park where Tess takes the patrol apart |  |  |  | 1 |
 
 ## 420 Places: homes
@@ -476,7 +476,7 @@
 | 710-P2 | Webb's killing of Isaiah Bennett | 4 | 3 |  |  |
 | 710-P3 | The kettle and the pile | 9 | 8 |  |  |
 | 710-P4 | The million views | 3 | 4 |  |  |
-| 710-P5 | Firas's line on fear | 1 | 3 |  |  |
+| 710-P5 | Firas's line on fear | 1 | 3 |  | 1 |
 | 710-P6 | The tearing: Eidolon's origin | 10 | 6 |  |  |
 | 710-P7 | Geneva's assassination | 19 | 32 | 5 |  |
 | 710-P8 | The convention and Geneva's speech | 13 | 10 |  |  |
@@ -540,7 +540,7 @@
 | 710-P68 | Kain's town hall | 4 |  |  |  |
 | 710-P69 | Ben's evidence is turned into "Fake news!" | 2 | 2 |  |  |
 | 710-P71 | Ryu covers for Ahdia to Ruth | 3 | 1 |  |  |
-| 710-P72 | Leah is rounded up and held | 8 | 8 |  |  |
+| 710-P72 | Leah is rounded up and held | 8 | 9 |  | 1 |
 | 710-P73 | Korede's part in Book 2 ends after the ball | 1 | 2 |  |  |
 | 710-P75 | The squad gets Leah out without Ahdia | 9 | 4 |  |  |
 | 710-P76 | The police roundup | 8 | 7 |  |  |
@@ -552,6 +552,7 @@
 | 710-P82 | Kain's security takes over from the police | 1 |  |  | 1 |
 | 710-P83 | Tess goes straight at Kain's side |  |  |  | 5 |
 | 710-P84 | Tess is ashamed of her father, the chief |  | 1 |  |  |
+| 710-P85 | The fear training, in flashback | 1 | 2 |  | 1 |
 
 ## 720 Story: secrets
 
@@ -638,7 +639,7 @@
 | 810-17 | Both/and | 1 |  |  |  |
 | 810-18 | Choosing what to do with power | 7 |  | 1 | 1 |
 | 810-19 | Power without oversight | 8 |  | 2 | 1 |
-| 810-P1 | Fear response: fight, flight or freeze as fuel | 12 | 4 | 3 |  |
+| 810-P1 | Fear response: fight, flight or freeze as fuel | 12 | 4 | 3 | 1 |
 | 810-P2 | What makes for good leadership | 1 | 6 | 2 |  |
 
 ## 820 Craft: humor
@@ -677,7 +678,7 @@
 | 830-15 | Foreshadowing | 18 |  | 7 |  |
 | 830-16 | Understatement | 3 |  |  |  |
 | 830-18 | Cliffhanger or closing hook | 15 |  | 2 |  |
-| 830-19 | Flashback or playback | 3 |  |  |  |
+| 830-19 | Flashback or playback | 3 |  |  | 1 |
 | 830-20 | Symbol | 24 |  | 7 |  |
 
 ## 840 Craft: point of view
@@ -839,7 +840,7 @@
 | 920-P125 | Event: The police round up a demonstration with a sound cannon and tear gas | 1 |  |  |  |
 | 920-P126 | Event: Leah steps in between a cop and someone on the ground, and is stomped and taken with the rest | 1 |  |  |  |
 | 920-P127 | Event: Leah and hundreds of others are held at the arena parking structure, unbooked | 1 |  |  |  |
-| 920-P128 | Event: The phones are taken, the two who helped are hauled off, and Leah is punched for her answer | 1 |  |  |  |
+| 920-P128 | Event: Leah is punched for her answer | 1 |  |  |  |
 | 920-P129 | Event: The buses start again; Leah is put in line for the first | 1 |  |  |  |
 | 920-P130 | Event: Ryu finds out where the call came from, through CADENS; not shown | 1 |  |  |  |
 | 920-P131 | Event: The squad gets a tip from nobody | 2 |  |  |  |
@@ -855,6 +856,8 @@
 | 920-P141 | Event: The stream is everywhere and Tess is pleased |  |  |  | 1 |
 | 920-P142 | Event: Kain does not pull TRIOMF Security back, and it lands on one of the squad's own |  |  |  | 1 |
 | 920-P143 | Event: Tess and Leta, by video call or at their apartment |  |  |  | 1 |
+| 920-P144 | Event: The phones and shoes are taken and the two who helped are hauled off | 1 |  |  |  |
+| 920-P145 | Event: Leah, held and scared, thinks about Firas and fear |  |  |  | 1 |
 
 ## Rulings that name no one thing
 

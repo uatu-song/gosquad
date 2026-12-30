@@ -262,6 +262,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-19.2.b03.400.001	Tess Whitford	Speaks	shot 3.5	says she can't, calls it a fortune cookie		T5.0440.010~1090.000	
 100-1.2.b03.400.002	Firas Bacchus	Speaks	shot 3.5	fight, flight or freeze as fuel		T5.0440.010~1090.000	
 710-P5.2.b03.630.001	Firas's line on fear	Setup planted	shot 3.5			T5.0440.010~1090.000	
+710-P85.2.b03.630.001	The fear training, in flashback	Setup planted	shot 3.5	the line at the gap		T5.0440.010~1090.000	
 830-15.2.b03.650.002	Foreshadowing	Occurs	shot 3.5	He says the line		T5.0440.010~1090.000	
 830-4.2.b03.650.003	Irony (words or situation)	Occurs	shot 3.5	She tells him that's a fortune cookie		T5.0440.010~1090.000	
 830-6.2.b03.650.001	Metaphor	Occurs	shot 3.5	use it as fuel		T5.0440.010~1090.000	
@@ -2328,22 +2329,22 @@ code	thing	concept	source	what	with	story time	tells of
 920-P111.2.b00.670.001	Event: Ahdia is not in her room	Remembered	move 17 4			T5.2100.040	T5.2080.020~2080.900 (920-P98), T5.2100.010~2100.120 (920-P111)
 190-P25.2.b00.800.001	The two marchers who get Leah's phone out	Theme	move 17 4	strangers help her	Team and chosen family	T5.2100.040	T5.2080.020~2080.900 (920-P98), T5.2100.010~2100.120 (920-P111)
 810-13.2.b00.800.004	Team and chosen family	Theme	move 17 4	strangers help her	The two marchers who get Leah's phone out	T5.2100.040	T5.2080.020~2080.900 (920-P98), T5.2100.010~2100.120 (920-P111)
-180-5.2.b00.120.025	Regular police officers	In this class	move 17 4a		The cop who takes Leah's phone and punches her, The cops guarding the arena parking structure	T5.2100.050	
-180-1.2.b00.120.048	THE POLICE, everything	In this class	move 17 4a		The cop who takes Leah's phone and punches her, The cops guarding the arena parking structure, Regular police officers	T5.2100.050	
-190-P25.2.b00.230.001	The two marchers who get Leah's phone out	Body	move 17 4a	hauled out of sight, we hear it		T5.2100.050	
-100-P31.2.b00.600.002	The cop who takes Leah's phone and punches her	Acts	move 17 4a	pockets the phone		T5.2100.050	
-190-P24.2.b00.600.003	The cops guarding the arena parking structure	Acts	move 17 4a	haul the two away, take every shoe and every phone		T5.2100.050	
-330-21.2.b00.610.006	Leah's phone	Used	move 17 4a	locked, not a concern		T5.2100.050	
-350-P21.2.b00.610.001	The bin of confiscated phones	Used	move 17 4a	every phone goes in		T5.2100.050	
-190-P23.2.b00.610.002	The people held with Leah	Used	move 17 4a	every shoe comes off		T5.2100.050	
-710-P72.2.b00.610.005	Leah is rounded up and held	Used	move 17 4a	nobody outside knows where they are		T5.2100.050	
-410-P22.2.b00.610.003	The arena parking structure	Used	move 17 4a	the level		T5.2100.050	
-830-4.2.b00.650.042	Irony (words or situation)	Occurs	move 17 4a	Nobody outside knows where any of them are now		T5.2100.050	
-920-P128.2.b00.650.001	Event: The phones are taken, the two who helped are hauled off, and Leah is punched for her answer	Occurs	move 17 4a	4a to 4b	The cop who takes Leah's phone and punches her, The two marchers who get Leah's phone out, The cops guarding the arena parking structure, Leah Turner	T5.2100.050	
-190-P24.2.b00.800.003	The cops guarding the arena parking structure	Theme	move 17 4a	we hear it	Power without oversight	T5.2100.050	
-810-19.2.b00.800.004	Power without oversight	Theme	move 17 4a	we hear it	The cops guarding the arena parking structure	T5.2100.050	
-190-P24.2.b00.800.004	The cops guarding the arena parking structure	Theme	move 17 4a	nobody outside knows	Impunity of the powerful	T5.2100.050	
-810-15.2.b00.800.005	Impunity of the powerful	Theme	move 17 4a	nobody outside knows	The cops guarding the arena parking structure	T5.2100.050	
+180-5.2.b00.120.025	Regular police officers	In this class	move 17 4a		The cop who takes Leah's phone and punches her, The cops guarding the arena parking structure	T5.2100.045	
+180-1.2.b00.120.048	THE POLICE, everything	In this class	move 17 4a		The cop who takes Leah's phone and punches her, The cops guarding the arena parking structure, Regular police officers	T5.2100.045	
+190-P25.2.b00.230.001	The two marchers who get Leah's phone out	Body	move 17 4a	hauled out of sight, we hear it		T5.2100.045	
+100-P31.2.b00.600.002	The cop who takes Leah's phone and punches her	Acts	move 17 4a	pockets the phone		T5.2100.045	
+190-P24.2.b00.600.003	The cops guarding the arena parking structure	Acts	move 17 4a	haul the two away, take every shoe and every phone		T5.2100.045	
+330-21.2.b00.610.006	Leah's phone	Used	move 17 4a	locked, not a concern		T5.2100.045	
+350-P21.2.b00.610.001	The bin of confiscated phones	Used	move 17 4a	every phone goes in		T5.2100.045	
+190-P23.2.b00.610.002	The people held with Leah	Used	move 17 4a	every shoe comes off		T5.2100.045	
+710-P72.2.b00.610.005	Leah is rounded up and held	Used	move 17 4a	nobody outside knows where they are		T5.2100.045	
+410-P22.2.b00.610.003	The arena parking structure	Used	move 17 4a	the level		T5.2100.045	
+830-4.2.b00.650.042	Irony (words or situation)	Occurs	move 17 4a	Nobody outside knows where any of them are now		T5.2100.045	
+920-P144.2.b00.650.001	Event: The phones and shoes are taken and the two who helped are hauled off	Occurs	move 17 4a		The cop who takes Leah's phone and punches her, The two marchers who get Leah's phone out, The cops guarding the arena parking structure	T5.2100.045	
+190-P24.2.b00.800.003	The cops guarding the arena parking structure	Theme	move 17 4a	we hear it	Power without oversight	T5.2100.045	
+810-19.2.b00.800.004	Power without oversight	Theme	move 17 4a	we hear it	The cops guarding the arena parking structure	T5.2100.045	
+190-P24.2.b00.800.004	The cops guarding the arena parking structure	Theme	move 17 4a	nobody outside knows	Impunity of the powerful	T5.2100.045	
+810-15.2.b00.800.005	Impunity of the powerful	Theme	move 17 4a	nobody outside knows	The cops guarding the arena parking structure	T5.2100.045	
 180-5.2.b00.120.026	Regular police officers	In this class	move 17 4b		The cop who takes Leah's phone and punches her	T5.2100.050	
 180-1.2.b00.120.049	THE POLICE, everything	In this class	move 17 4b		The cop who takes Leah's phone and punches her, Regular police officers	T5.2100.050	
 100-21.2.b00.230.004	Leah Turner	Body	move 17 4b	her knee pressed, punched in the face		T5.2100.050	
@@ -2362,6 +2363,7 @@ code	thing	concept	source	what	with	story time	tells of
 640-3.2.b00.650.001	Punch	Occurs	move 17 4b	She is punched in the face	The cop who takes Leah's phone and punches her	T5.2100.050	
 640-1.2.b00.650.004	All hand-to-hand moves	Occurs	move 17 4b	She is punched in the face	Punch, The cop who takes Leah's phone and punches her	T5.2100.050	
 830-4.2.b00.650.043	Irony (words or situation)	Occurs	move 17 4b	protecting and serving		T5.2100.050	
+920-P128.2.b00.650.001	Event: Leah is punched for her answer	Occurs	move 17 4b		The cop who takes Leah's phone and punches her, Leah Turner	T5.2100.050	
 100-21.2.b00.800.009	Leah Turner	Theme	move 17 4b	she knew what it would bring	Choosing what to do with power	T5.2100.050	
 810-18.2.b00.800.006	Choosing what to do with power	Theme	move 17 4b	she knew what it would bring	Leah Turner	T5.2100.050	
 100-P31.2.b00.800.001	The cop who takes Leah's phone and punches her	Theme	move 17 4b	presses on the knee	Power without oversight	T5.2100.050	
@@ -4003,6 +4005,13 @@ code	thing	concept	source	what	with	story time	tells of
 530-P2.2.r00.900.002	TRIOMF Security, the private security outfit Kain's foundation hires	Ruled	B-0451, series	TRIOMF is the name of the diamond mining company as well as the private security firm.	TRIOMF, TRIOMF and what Kain runs through it, everything		
 100-19.2.r00.900.052	Tess Whitford	Ruled	B-0452	Tess's arc carries the theme of her father being someone she is ashamed of. That is the pressure point to squeeze (said while reworking move 19).	Tess is ashamed of her father, the chief		
 710-P84.2.r00.900.001	Tess is ashamed of her father, the chief	Ruled	B-0452	Tess's arc carries the theme of her father being someone she is ashamed of. That is the pressure point to squeeze (said while reworking move 19).	Tess Whitford		
+710-P85.2.r00.900.001	The fear training, in flashback	Ruled	B-0453, changed in part by B-0454	Book 2 needs at least one more flashback scene, somewhere, that subtly furthers the fear-resistant training and messaging (as the chapter 3 flashback does). Placement and character not set.			
+100-21.2.r17.900.065	Leah Turner	Ruled	B-0454, holding idea	Offered as a maybe: the extra fear-training flashback is Leah's, while she is detained and the detainees are being assaulted by the cops in a sketchy location. She is scared; she has time to think about Firas and about fear. Her Your mom joke is coping.	Firas Bacchus, THE POLICE, everything, Leah is rounded up and held, The people held with Leah, The fear training, in flashback		
+100-1.2.r17.900.019	Firas Bacchus	Ruled	B-0454, holding idea	Offered as a maybe: the extra fear-training flashback is Leah's, while she is detained and the detainees are being assaulted by the cops in a sketchy location. She is scared; she has time to think about Firas and about fear. Her Your mom joke is coping.	Leah Turner, THE POLICE, everything, Leah is rounded up and held, The people held with Leah, The fear training, in flashback		
+180-1.2.r17.900.065	THE POLICE, everything	Ruled	B-0454, holding idea	Offered as a maybe: the extra fear-training flashback is Leah's, while she is detained and the detainees are being assaulted by the cops in a sketchy location. She is scared; she has time to think about Firas and about fear. Her Your mom joke is coping.	Leah Turner, Firas Bacchus, Leah is rounded up and held, The people held with Leah, The fear training, in flashback		
+710-P72.2.r17.900.009	Leah is rounded up and held	Ruled	B-0454, holding idea	Offered as a maybe: the extra fear-training flashback is Leah's, while she is detained and the detainees are being assaulted by the cops in a sketchy location. She is scared; she has time to think about Firas and about fear. Her Your mom joke is coping.	Leah Turner, Firas Bacchus, THE POLICE, everything, The people held with Leah, The fear training, in flashback		
+190-P23.2.r17.900.005	The people held with Leah	Ruled	B-0454, holding idea	Offered as a maybe: the extra fear-training flashback is Leah's, while she is detained and the detainees are being assaulted by the cops in a sketchy location. She is scared; she has time to think about Firas and about fear. Her Your mom joke is coping.	Leah Turner, Firas Bacchus, THE POLICE, everything, Leah is rounded up and held, The fear training, in flashback		
+710-P85.2.r17.900.002	The fear training, in flashback	Ruled	B-0454, holding idea	Offered as a maybe: the extra fear-training flashback is Leah's, while she is detained and the detainees are being assaulted by the cops in a sketchy location. She is scared; she has time to think about Firas and about fear. Her Your mom joke is coping.	Leah Turner, Firas Bacchus, THE POLICE, everything, Leah is rounded up and held, The people held with Leah		
 100-12.2.r00.900.072	Ahdia Bacchus	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	CR-7, Dr. Ryu Matsuda		
 230-4.2.r00.900.007	CR-7	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, Dr. Ryu Matsuda		
 100-66.2.r00.900.027	Dr. Ryu Matsuda	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, CR-7		
@@ -4025,7 +4034,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-22.2.r00.900.020	Dr. Jericho	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	CADENS, FAERIS, THE POLICE, everything, Geneva Windrow		
 520-5.2.r00.900.022	CADENS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow		
 210-2.2.r00.900.009	FAERIS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow		
-180-1.2.r00.900.065	THE POLICE, everything	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, FAERIS, Geneva Windrow		
+180-1.2.r00.900.066	THE POLICE, everything	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, FAERIS, Geneva Windrow		
 100-P6.2.r00.900.038	Geneva Windrow	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, FAERIS, THE POLICE, everything		
 195-8.2.r00.900.014	Bellatrix	Ruled	CF-0755, series	A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima).	Naima Bacchus, The Conclave		
 100-11.2.r00.900.001	Naima Bacchus	Ruled	CF-0755, series	A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima).	Bellatrix, The Conclave		
@@ -4034,7 +4043,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-10.2.r00.900.002	Faraz Bacchus	Ruled	CF-0756, series	A superior being sent to Earth by the Conclave as an infiltrator in a human avatar.	The Conclave		
 530-P1.2.r00.900.004	The Conclave	Ruled	CF-0756, series	A superior being sent to Earth by the Conclave as an infiltrator in a human avatar.	Faraz Bacchus		
 100-11.2.r00.900.002	Naima Bacchus	Ruled	CF-0757, series	Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children.	Firas Bacchus, Ahdia Bacchus, Bellatrix		
-100-1.2.r00.900.019	Firas Bacchus	Ruled	CF-0757, series	Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children.	Naima Bacchus, Ahdia Bacchus, Bellatrix		
+100-1.2.r00.900.020	Firas Bacchus	Ruled	CF-0757, series	Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children.	Naima Bacchus, Ahdia Bacchus, Bellatrix		
 100-12.2.r00.900.075	Ahdia Bacchus	Ruled	CF-0757, series	Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children.	Naima Bacchus, Firas Bacchus, Bellatrix		
 195-8.2.r00.900.015	Bellatrix	Ruled	CF-0757, series	Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children.	Naima Bacchus, Firas Bacchus, Ahdia Bacchus		
 180-12.2.r00.900.015	Cosmic beings	Ruled	CF-0757, series	Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children.	Bellatrix		
@@ -4088,7 +4097,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-22.2.r00.900.021	Dr. Jericho	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), CADENS, FAERIS, THE POLICE, everything, Geneva Windrow		
 520-5.2.r00.900.023	CADENS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow		
 210-2.2.r00.900.012	FAERIS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow		
-180-1.2.r00.900.066	THE POLICE, everything	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow		
+180-1.2.r00.900.067	THE POLICE, everything	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow		
 100-P6.2.r00.900.041	Geneva Windrow	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, THE POLICE, everything		
 610-5.2.r00.900.005	Translocation (FAERIS)	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	CADENS, FAERIS, Dr. Ryu Matsuda		
 520-5.2.r00.900.024	CADENS	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda		
@@ -4179,7 +4188,7 @@ code	thing	concept	source	what	with	story time	tells of
 180-12.2.r00.900.025	Cosmic beings	Ruled	OG-0015, series	Bellatrix wants the conditions for a Conclave to emerge on Earth.	Bellatrix		
 520-5.2.r00.900.026	CADENS	Ruled	OG-0016, series	Jericho becomes chief science officer.	Dr. Jericho, THE POLICE, everything		
 100-22.2.r00.900.023	Dr. Jericho	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, THE POLICE, everything		
-180-1.2.r00.900.067	THE POLICE, everything	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, Dr. Jericho		
+180-1.2.r00.900.068	THE POLICE, everything	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, Dr. Jericho		
 520-5.2.r00.900.027	CADENS	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	The Hyper Seed		
 320-5.2.r00.900.010	The Hyper Seed	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	CADENS		
 510-1.2.r00.900.070	The Go Squad	Ruled	OG-0018, series	Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware.	Ahdia Bacchus, The MCC		
@@ -4266,7 +4275,7 @@ code	thing	concept	source	what	with	story time	tells of
 230-4.2.r00.900.010	CR-7	Ruled	HL-0006	Book 2: CR-7 through Ryu.	Ahdia Bacchus, Dr. Ryu Matsuda		
 100-66.2.r00.900.033	Dr. Ryu Matsuda	Ruled	HL-0006	Book 2: CR-7 through Ryu.	Ahdia Bacchus, CR-7		
 100-12.2.r00.900.107	Ahdia Bacchus	Ruled	HL-0007	Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island.	Firas Bacchus, Grief and how to carry it, Exile Island		
-100-1.2.r00.900.020	Firas Bacchus	Ruled	HL-0007	Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island.	Ahdia Bacchus, Grief and how to carry it, Exile Island		
+100-1.2.r00.900.021	Firas Bacchus	Ruled	HL-0007	Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island.	Ahdia Bacchus, Grief and how to carry it, Exile Island		
 810-11.2.r00.900.003	Grief and how to carry it	Ruled	HL-0007	Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island.	Ahdia Bacchus, Firas Bacchus, Exile Island		
 460-P1.2.r00.900.013	Exile Island	Ruled	HL-0007	Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island.	Ahdia Bacchus, Firas Bacchus, Grief and how to carry it		
 100-12.2.r00.900.108	Ahdia Bacchus	Ruled	HL-0008	Book 2: looks down and out after Geneva's assassination. It is a cover.	Geneva Windrow, Geneva's assassination		
@@ -4380,7 +4389,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P31.2.r00.900.003	Ahdia secret campaign	Ruled	T-0591	The team and the reader are both fooled.			
 710-P31.2.r00.900.004	Ahdia secret campaign	Ruled	T-0592	Why she is off the page.			
 710-P31.2.r00.900.005	Ahdia secret campaign	Ruled	T-0593	The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13.	Firas Bacchus, Grief and how to carry it		
-100-1.2.r00.900.021	Firas Bacchus	Ruled	T-0593	The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13.	Ahdia secret campaign, Grief and how to carry it		
+100-1.2.r00.900.022	Firas Bacchus	Ruled	T-0593	The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13.	Ahdia secret campaign, Grief and how to carry it		
 810-11.2.r00.900.004	Grief and how to carry it	Ruled	T-0593	The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13.	Ahdia secret campaign, Firas Bacchus		
 710-P31.2.r00.900.006	Ahdia secret campaign	Ruled	T-0594	Ruth's unplanned visit is the discovery.	Ruth Carter		
 100-2.2.r00.900.067	Ruth Carter	Ruled	T-0594	Ruth's unplanned visit is the discovery.	Ahdia secret campaign		
@@ -4494,7 +4503,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-P7.2.r00.900.009	The shooter, no face shown	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, CADENS, FAERIS		
 710-P40.2.r00.900.002	Jericho ambition	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	CADENS, THE POLICE, everything		
 520-5.2.r00.900.032	CADENS	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, THE POLICE, everything		
-180-1.2.r00.900.068	THE POLICE, everything	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, CADENS		
+180-1.2.r00.900.069	THE POLICE, everything	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, CADENS		
 710-P41.2.r00.900.001	The Helminth	Ruled	T-0686, series	A living thing driven by instinct, not a mindless force and not a villain. Adjusts the profile's 'not a creature, a fundamental force' (7_characters/profiles/The_Helminth.md:3-18).			
 710-P41.2.r00.900.002	The Helminth	Ruled	T-0689, series	One creature. Overrules the profile's separate tardigrade agents (plan row T-0687).			
 710-P38.2.r00.900.009	Bellatrix returns as Geneva	Ruled	T-0691, series	What the utopia is for: raising Earth into a Conclave-like civilization. 'Maybe this is what Faraz wants to prevent' is a maybe.	Faraz Bacchus, The Conclave		
@@ -4515,11 +4524,11 @@ code	thing	concept	source	what	with	story time	tells of
 710-P40.2.r00.900.005	Jericho ambition	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Dr. Jericho, CADENS, THE POLICE, everything		
 100-22.2.r00.900.028	Dr. Jericho	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, CADENS, THE POLICE, everything		
 520-5.2.r00.900.033	CADENS	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, THE POLICE, everything		
-180-1.2.r00.900.069	THE POLICE, everything	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, CADENS		
+180-1.2.r00.900.070	THE POLICE, everything	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, CADENS		
 710-P40.2.r00.900.006	Jericho ambition	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Dr. Jericho, CADENS, THE POLICE, everything		
 100-22.2.r00.900.029	Dr. Jericho	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, CADENS, THE POLICE, everything		
 520-5.2.r00.900.034	CADENS	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, THE POLICE, everything		
-180-1.2.r00.900.070	THE POLICE, everything	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, CADENS		
+180-1.2.r00.900.071	THE POLICE, everything	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, CADENS		
 920-P24.2.r00.900.001	Event: Two superior beings are sent to Earth in human avatars	Ruled	Y-0068, series	Before the children are born: two superior beings are sent to Earth in human avatars		T0.0150.010	
 100-10.2.r00.900.020	Faraz Bacchus	Ruled	Y-0069, series	The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to	Naima Bacchus, Bellatrix, Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to	T0.0320.020	
 100-11.2.r00.900.016	Naima Bacchus	Ruled	Y-0069, series	The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to	Faraz Bacchus, Bellatrix, Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to	T0.0320.020	

@@ -244,8 +244,12 @@ e b_ahdiagone 2100.010~2100.120 span | Ahdia is not in her room | M17 4: an empt
  m M17:5-5 =ryu
 e b_ringsout 2100.040 order | Leah gets a call out to Ahdia's phone; it rings on an empty bed until the cops take hers | M17 4
  s M17:4-4
-e b_punched 2100.050 order | The phones are taken, the two who helped are hauled off, and Leah is punched for her answer | M17 4a and 4b
- s M17:4a-4b
+e b_phonestaken 2100.045 order | The phones and shoes are taken and the two who helped are hauled off | M17 4a
+ s M17:4a-4a
+e b_leahfear 2100.048 order | Leah, held and scared, thinks about Firas and fear | M17 4a-ii; placed as a maybe, so counted with the proposed; what the flashback shows is not set
+ s M17:4a-ii-4a-ii
+e b_punched 2100.050 order | Leah is punched for her answer | M17 4b
+ s M17:4b-4b
 e b_loading 2100.080 order | The buses start again; Leah is put in line for the first | M17 4c; placed after Ryu's part because the squad must still find her there, the pages do not say
  s M17:4c-4c
 e b_ryuhears 2100.042 order | Ryu lets Ahdia's phone ring beside her empty bed | M17 5; the same call

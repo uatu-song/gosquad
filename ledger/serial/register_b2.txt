@@ -275,3 +275,5 @@ carparkroof|410|The rooftop car park where Tess takes the patrol apart||
 tessvtriomf|710|Tess goes straight at Kain's side||
 # added 2026-12-30 (B-0452)
 tessshame|710|Tess is ashamed of her father, the chief||she is ashamed of/she's ashamed of
+# added 2026-12-30 (B-0453, B-0454)
+feartraining|710|The fear training, in flashback||fear-training flashback/fear-resistant training/fear training

@@ -73,6 +73,8 @@ PO={'':0,'PROPOSED':2,'PROVISIONAL':3};PS2={0:'',1:'',2:'PROPOSED',3:'PROVISIONA
 SECT=[('The debate (MOVE 2','D','debate',3),('The treatment','R','treatment',4),('Leah bails Victor out','S','station',0),('Move 3 and move 4','C','convention',0),('Move 5: Geneva','N','backstage scene',0),('Move 6: the speech','H','speech and shot',0),('Move 7: Ahdia','W','rewind',0),('Move 6 and 7, the rest','A','hall afterward',0),('Move 8:','M8','move 8',0),('Move 9:','M9','move 9',0),('Move 10:','M10','move 10',0),('Move 11:','M11','move 11',0),('Ruth confronts Tess','RT','Ruth and Tess confrontation',0),('Tess goes home','DN','dinner at Tess\'s',0),('The dress-up','DR','dress-up',0),('Late night: Leah','LA','late night with Leah and Ahdia',0),*[(f'Move {i}:',f'M{i}',f'move {i}',0) for i in range(12,37)],('The tearing','T','tearing',0)]
 ORD=[str(i) for i in range(1,4)]+['D','R','S','C','N','H','W','A','M8','M9','M10','M11','M12','M13','M14','RT','DN','DR','LA',*(f'M{i}' for i in range(15,37))]+[str(i) for i in range(4,90)]+['T']
 BEATS={2:'../../5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md'}   # a later book: add its beats file here, its headings to SECT, tags/bN_beats.txt and tags/craft_bN/
+MAYBE=set()   # beats Joe offered as a maybe inside a ratified section: kept with the PROPOSED ones, in no ratified total
+stat=lambda c,n:'PROPOSED' if (c,n) in MAYBE and not INFO[c][0] else INFO[c][0]
 want=[];ST={};INFO={};seen=set();nb=npr=npv=0
 if N in BEATS:
     sec=None;head='';NOTE=collections.defaultdict(str)   # NOTE = text of a section outside its numbered beats
@@ -82,14 +84,15 @@ if N in BEATS:
             if m:sec=m[1];INFO[sec]=(prop,'shot',int(m[1]))
             for w,k,n,c in SECT:
                 if re.match('#+ '+re.escape(w),l):sec=k;INFO[k]=(prop,n,c)
-        m=re.match(r'(\d+[a-z]?)\. ',l)
+        m=re.match(r'(\d+[a-z]?(?:-[ivx]+)?)\. ',l)
         if m:
             if not sec:bad.append('numbered beats under a heading with no code: '+head[:80]);continue
             want.append((sec,craft.bn(m[1])));ST[want[-1]]=norm(l)
+            if 'placed here as a maybe' in l:MAYBE.add(want[-1])
         elif l.startswith('   ') and want and want[-1][0]==sec:ST[want[-1]]+=norm(l)
         elif sec and l[0]!='#' and l.strip():NOTE[sec]+=norm(l)
     def place(c,n):
-        p,nm,ch=INFO[c]
+        _,nm,ch=INFO[c];p=stat(c,n)
         return (PO[p],ORD.index(c),n),{'':'b','PROPOSED':'p','PROVISIONAL':'v'}[p]+f'{ch:02d}',(p+' ' if p else '')+(f'shot {c}.{n}' if c.isdigit() else f'{nm} {n}')
     # the wording each beat had when its tags were last read; a beat reworded since then stops the build until it is reread (--reread SECTION.N ... or all)
     import hashlib
@@ -127,10 +130,10 @@ if N in BEATS:
         if not os.path.exists(f):bad.append(f'{c} has no craft file');continue
         i=ORD.index(c)
         who=lambda a,b:list(dict.fromkeys(r[3] for r in rows if r[0][0]!=1 and r[0][1]==i and a<=r[0][2]<=b and CN[r[4]] in(CN[CON['act']],CN[CON['able']],CN[CON['say']],CN[CON['body']]) and reg[r[3]]['shelf'] in(100,190,195,510)))
-        cr,_=craft.read(f,reg,lambda n:ST.get((c,n),''),[] if INFO[c][0]=='PROPOSED' else [s for d,s in ST if d==c],bad,c,who)
+        cr,_=craft.read(f,reg,lambda n:ST.get((c,n),''),[] if INFO[c][0]=='PROPOSED' else [s for d,s in ST if d==c and (d,s) not in MAYBE],bad,c,who)
         rows+=[(*place(c,n),k,co,t,list(w)) for n,k,co,t,w in cr]
     if N==2:timeline.attach_shots(E2+M2,want,rows,reg,place,CN,CON,bad,AT2,TELL2)
-    nb,npr,npv=(sum(INFO[c][0]==x for c,_ in seen) for x in ('','PROPOSED','PROVISIONAL'))
+    nb,npr,npv=(sum(stat(c,n)==x for c,n in seen) for x in ('','PROPOSED','PROVISIONAL'))
 # rulings
 J=lambda f:[json.loads(l) for l in open('../'+f+'.jsonl') if l.strip()]
 cat=collections.defaultdict(list);own=[]
@@ -225,7 +228,7 @@ for k in S:
     open(f"{O}/things/{code(k)}_"+re.sub(r'[^A-Za-z0-9]+','_',reg[k]['name']).strip('_')[:50]+'.md','w').write('\n'.join(t))
 if N==2:numreg.pointers(O+'/things',reg,code)
 firm=[k for k in S if any(not o[5] for o in per[k])]
-sect=lambda p:', '.join((f'chapter {c}' if c.isdigit() else ('' if INFO[c][1][:4]=='move' else 'the ')+INFO[c][1]+('' if INFO[c][2] else ' (chapter not set)'))+f' = {sum(x==c for x,_ in seen)}' for c in INFO if INFO[c][0]==p and any(x==c for x,_ in seen))
+sect=lambda p:', '.join((f'chapter {c}' if c.isdigit() else ('' if INFO[c][1][:4]=='move' else 'the ')+INFO[c][1]+('' if INFO[c][2] else ' (chapter not set)'))+f' = {sum(x==c and stat(x,n)==p for x,n in seen)}' for c in INFO if any(x==c and stat(x,n)==p for x,n in seen))
 t=['# Book 2 so far: beats and rulings, NOT finished pages','',f'- Ratified shots coded: {nb}: {sect('')}.',f'- Beats ratified PROVISIONALLY: {npv}: '+(sect('PROVISIONAL') or 'none')+'. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.',f'- PROPOSED beats coded: {npr}'+(f': {sect("PROPOSED")}. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.' if npr else '. Every beat laid out so far is ratified or ratified provisionally.'),f'- Rulings coded: {len(rul)} in force ({sum(x[2]=="Book 2" for x in rul)} for Book 2, {sum(x[2]!="Book 2" for x in rul)} for the series). {len(gone)} replaced rulings are left out of the counts and listed at the end. {nh} in force are holding ideas, marked so in the source column. {len(pend)} entry only records that beats were proposed and is not counted.',f'- Not here: {other} rulings filed under another book.','- Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.','- Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.','- Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.','']
 if N not in BEATS:
     t=[f'# Book {N} so far: rulings only','',f'- No pages and no beats of Book {N} exist, so nothing here is a page count or a shot count.',f'- Rulings coded: {len(rul)} in force, filed under Book {N}. {len(gone)} replaced.',f'- Filed elsewhere and naming Book {N}: {len(near)}, listed below and not counted.',f'- Rulings for the whole series apply here too. They are numbered once, in Book 2\'s files; the last column says how many name each thing.','- Planning files and chess games are not coded.','- Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.',f'- About this book: {BOOK[N][2]}.'+(f' Game: {BOOK[N][1]}, a reading that Joe has not ruled in words.' if BOOK[N][1] else ''),'']
@@ -245,8 +248,8 @@ if N in BEATS:
 print('book',N,'named elsewhere',len(near),'| ratified shots',nb,'provisional',npv,'proposed beats',npr,'holding',nh,'provisional rows',nr['PROVISIONAL'],'proposed rows',nr['PROPOSED'],'proposed-only things',sum(1 for k in per if k not in firm),'rulings in force',len(rul),'replaced',len(gone),'proposal notes',len(pend),'other books',other,'rows',nr[''],'things',len(firm),'no thing',len(nothing))
 if N==2:
     B1=collections.OrderedDict((e['key'],dict(e,all=[(k,1,c,a,z,w,'') for k,c,a,z,w in e['say']])) for e in EV)
-    for e in M2:B1[e['key']]['all']+=[(k,2,c,a,z,w,INFO[c][0]) for k,c,a,z,w in e['say'] if c in INFO]
-    ev=[(e,1,DAYS) for e in B1.values()]+[(dict(e,all=[(k,2,c,a,z,w,INFO[c][0]) for k,c,a,z,w in e['say']]),2,D2) for e in E2]+[(dict(e,all=[]),2,D2) for e in E3]
+    for e in M2:B1[e['key']]['all']+=[(k,2,c,a,z,w,stat(c,a)) for k,c,a,z,w in e['say'] if c in INFO]
+    ev=[(e,1,DAYS) for e in B1.values()]+[(dict(e,all=[(k,2,c,a,z,w,stat(c,a)) for k,c,a,z,w in e['say']]),2,D2) for e in E2]+[(dict(e,all=[]),2,D2) for e in E3]
     numreg.assign(reg,[e['key'] for e in E3],bad,P=True)
     n,J=timeline.series(H+'/out_timeline',[x[0] for x in ev] and ev,reg,code,CN,lambda c:'chapter '+c+' shot' if c.isdigit() else INFO[c][1])
     print('events placed',len(J),dict(n))
