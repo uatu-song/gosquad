@@ -1,0 +1,37 @@
+@5-40 ruth,ben,tess,victor,leah;16-40 kain,kainsmen
+5 squad act dive for the walls; squad feel think of loved ones
+6 rocket use explosion
+7 rocketmystery setup the blast is distant, wrong
+8 ruth body unhurt when she should be dead; rocketmystery setup
+9 ruth act looks up
+10 ruth body feels wet concrete; docks use
+11 rocketmystery setup she is outside
+12 warehouse use on fire, fifty feet away; ruth body moves carefully
+13 rocketmystery setup they'd been inside
+14 ruth body no burns, no blood; ruth,armor1 wear not singed; rocketmystery setup
+15 victor feel checks his own face; ben feel frozen; tess body hyperventilating; squad body on their feet like sleepwalkers
+16 kainsmen body unconscious, all outside, all breathing; rocketmystery setup; rocketmystery,nokill theme everyone saved, enemies too
+17 kain,kainsmen body tied up; ropes use roped, zip-tied, chained; rocketmystery setup "The kind that takes time."
+18 rocketmystery setup none were restrained when the rocket fired; clock when no time between the rocket and this
+19 leah feel bewildered; warehouse use burning
+20 ruth feel can't process it; rocketmystery setup
+21 ruth act checks each of them; squad body uninjured, in shock; ruth,medicine able
+22 victor act takes off his mask; victor,squadmasks use; victor feel shaken
+23 ben act orders the mask back on; ben,secretid use; squadmasks use
+24 victor feel flustered
+25 tess feel scared
+26 ruth act counts heads; ruth feel heart drops
+27 ruth act calls for Ahdia; ruth feel panic; ahdiadead act missing
+28 squad act search the dock; ahdiadead act not found
+29 leah body voice shaking; crate use; leah act last saw Ahdia by the crate
+30 ruth act starts for the fire
+31 ben,ruth bond holds her back; ahdiadead setup
+32 ruth know "She saved us somehow!"; rocketmystery setup; ruth feel voice cracks
+33 warehouse use roof collapses
+34 tess,ruth bond
+35 ahdiadead setup; ruth feel; ahdiashot use; ahdia act gone; ruth,grief theme
+36 ben act says move before cops come; ccpd use expected
+37 ruth feel can't look away
+38 leah,ruth bond firm with her
+39 ruth body numb; ruth act is led away
+40 ahdiadead,warehouse setup "Ahdia's pyre"; ruth,grief theme

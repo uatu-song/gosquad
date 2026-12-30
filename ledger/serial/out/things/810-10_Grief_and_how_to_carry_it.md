@@ -1,0 +1,24 @@
+# 810-10 Grief and how to carry it
+
+Themes. Older codex code: THM-GRIEF-AND-HOW-TO-CARRY-IT.
+
+| Concept | Book 1 count |
+|---|---|
+| 800 Theme | 12 |
+
+## 800 Theme
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 810-10.1.03.800.001 | 3:8 | inadequate remedy | Ahdia Bacchus |
+| 810-10.1.03.800.002 | 3:9 | moved on | Firas Bacchus |
+| 810-10.1.03.800.003 | 3:23 | "brought to her by dead parents" | Ahdia Bacchus |
+| 810-10.1.03.800.004 | 3:24 | worry last time cost her family | Ahdia Bacchus |
+| 810-10.1.04.800.005 | 4:48 | the void | Firas Bacchus |
+| 810-10.1.05.800.006 | 5:10 | couldn't eat or sleep after the parents | Firas Bacchus |
+| 810-10.1.05.800.007 | 5:67 | "When are you going to let go" | Firas Bacchus, Ahdia Bacchus |
+| 810-10.1.05.800.008 | 5:75 |  | Ahdia Bacchus |
+| 810-10.1.07.800.009 | 7:35 |  | Ahdia Bacchus, Naima Bacchus |
+| 810-10.1.07.800.010 | 7:36 | alive as in memory | Ahdia Bacchus |
+| 810-10.1.08.800.011 | 8:35 |  | Ruth Carter |
+| 810-10.1.08.800.012 | 8:40 |  | Ruth Carter |

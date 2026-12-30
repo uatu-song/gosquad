@@ -1,0 +1,96 @@
+@7-79 faraz,naima,ahdia,firas;80-97 ahdia,firas
+say 13 faraz
+say 71 naima,faraz
+5 faraz,naima fact seldom bring the children on excavations; ahdia,firas act allowed to come
+6 faraz,naima fact work brings politics and local customs; clock when a weekend; glacier fact in the States
+7 faraz,naima fact ancient art and antique specialists and collectors; faraz,naima,archaeology able; faraz,naima setup connections in the military; clock when gone days or weeks at a time
+8 ahdia fact eight years old; firas fact six years old; clock when Ahdia is eight, Firas is six; childcare,usarmy use; nanny act minds the children; ahdia,firas feel ecstatic to come; faraz,naima setup unexplained military ties
+9 glacier use destination; bacchushome fact Caledonian suburbs; truck1,usarmy_staff use handed to Faraz; airport use; usarmy,parentsgone setup the Army provides the truck; faraz act takes the truck
+10 ahdia,firas feel enthralled by their parents; faraz,naima act tell stories; blackhole setup talk of space
+11 faraz,truck1 use drives; faraz,cambodia,axe use found the axe; legend,chosen fact hidden in a cave under aligned stars; faraz,archaeology able
+12 naima,teasets use
+13 teasets use; legend fact the chosen one is Maghrebi, too
+14 ahdia feel curious
+15 legend fact every thousand years or longer, by the stars; faraz,ahdia bond "my queen"
+16 naima,faraz bond chides him
+17 faraz,ahdia,firas bond "my king and queen"
+18 naima,faraz bond gentle doubt; legend fact mostly his own interpretations
+19 firas,ahdia feel love listening to him; naima feel amused
+20 faraz act relents
+21 clock when after sunset; tent use
+22 faraz act proposes a contest; faraz,ahdia,firas bond
+23 ahdia,firas feel eager; clock when weeks since real time with their parents
+24 naima act sets the challenge; naima look eyes twinkling; tent use
+25 firas feel excited
+26 ahdia feel excited
+27 faraz,naima act judges and timers
+28 ahdia,firas act eye the bags; tent use
+29 naima act starts the race
+30 firas fact always faster; ahdia fact more measured; tent,truck1 use
+31 firas feel frustrated; firas,tent use fumbles the poles; faraz act watches; firas look small hands
+32 ahdia act steadies the pole in secret; ahdia,firas bond; ahdia,nofix theme helps without saying; tent use
+33 firas act thinks he did it alone; firas,ahdia bond doesn't notice her help
+34 naima,faraz bond a look between them; naima know Ahdia helped; ahdia act hides it
+35 naima act sends Firas and Faraz off
+36 firas,faraz act go for kindling
+37 naima act raises the tent poles; ahdia act arranges her things
+38 ahdia act admits it
+39 naima,ahdia bond tucks her hair back; naima,nofix theme "let them struggle a little"
+40 ahdia feel confused; ahdia,firas bond didn't want him to feel bad
+41 naima,ahdia,nofix theme "If you always smooth the way for him"; naima,ahdia bond pulls her close; firas fact needs to learn to solve problems himself
+42 ahdia feel worried for him; ahdia,nofix theme "what if he can't do it"
+43 naima,nofix theme "You don't always have to fix things for other people"; naima,ahdia bond kiss; naima,ahdia setup the advice she will carry
+44 ahdia,nofix theme
+45 naima,nofix theme "trust others to find their own strength"; naima,ahdia bond; ahdia setup "The world needs your gifts"
+46 ahdia,naima bond leans into the embrace
+47 faraz,firas act return with kindling; naima act starts dinner; firas feel proud; faraz,firas bond examines each stick
+48 faraz,firas bond praise
+49 firas feel beams
+50 clock when night, after the meal; faraz act goes on with the story
+51 blackhole fact something in the deep universe stirs every few millennia; legend fact it affects one of Earth's inhabitants; legend setup; clock when discovered nearly fifty years ago
+52 ahdia,firas feel entranced
+53 ahdia feel wonder
+54 blackhole fact named; faraz act pauses for effect
+55 firas feel let down
+56 blackhole fact nothing escapes it
+57 ahdia feel curious
+58 blackhole fact bends light, event horizon; blackhole,legend setup every few thousand years "something . . . escapes!"
+59 ahdia,firas feel gasp; naima feel charmed
+60 ahdia feel curious
+61 ahdia fact curious, driven to know; faraz,ahdia bond proud of her
+62 blackhole fact Hawking's radiation, theory only
+63 ahdia act asks how he knows
+64 naima,faraz bond teases him
+65 faraz fact not a scientist, "humble art and antiquities collector"; faraz,naima fact many finds tied to the legend; mit use; scrolls,teasets use; chosen fact immense powers, fed nations, defeated armies; chosen,timepower able froze enemy armies and made them vanish; legend setup; faraz,naima,archaeology able
+66 ahdia feel curious
+67 chosen,timepower able made armies never have arrived and lost all memory of the place; legend fact other nations came to seize the chosen one; chosen,watched theme coveted by nations
+68 ahdia fact grasps Schrodinger's cat at eight
+69 faraz,naima feel stunned
+70 firas act explains; sender setup on the phone with Faraz; ahdia know overheard the phone call; faraz,sender bond works for him or her
+71 chosen body burn out and die quickly once powered; timepower limit burns out the bearer; chosen,bodycost theme; legend fact a royal guard always protects them; legend setup "Not in this timeline!"
+72 firas body falls asleep; clock when late that night; naima,faraz bond
+73 ahdia,blackhole feel wants to know more
+74 naima,firas bond carries him to bed; ahdia body fighting sleep; tent use
+75 blackhole fact too far, too powerful; faraz,ahdia bond carries her
+76 ahdia,blackhole setup "I want to know what's inside"
+77 faraz,ahdia bond tucks her in; blackhole setup "What if you get sucked in?"
+78 ahdia body falls asleep
+79 faraz,ahdia bond "you are already trapped in one event horizon"; faraz,ahdia setup last talk with him on the page
+80 clock when the next day; faraz,naima,parentsgear use setting up; ahdia feel at ease in the woods; ahdia,firas act play in the woods
+81 ahdia,firas act play red light, green light; firas act freezes for the game; firas,timepower setup standing frozen
+82 firas,stealth able good at hiding; firas,parkour able off like a shot; clock when fifteen minutes of searching; ahdia,firas act hide and seek
+83 firas act stands as if frozen mid-stride
+84 ahdia act another round
+85 firas act does not move or breathe; ahdia act checks his breath; firas,timepower setup looks frozen in time
+86 ahdia feel afraid
+87 firas act does not answer
+88 firas act jabs her; ahdia act screams
+89 firas,ahdia bond pranks her
+90 firas,chosen use teases her as the chosen one; ahdia,chosen setup "You thought you were the chosen one"
+91 ahdia feel rage; ahdia act chases him; firas fact faster than her
+92 firas fact runs at top speed to escape consequences; firas,parkour able; firas,avoid theme running from consequences
+93 ahdia feel scared and set on revenge; ahdia act goes back to camp; clock when nearly lunch time; bacchushome fact a subdivision
+94 ahdia act pounces on him; firas act stands still
+95 firas act shoves her off
+96 ahdia feel startled
+97 firas,parentsgone act finds the parents gone; faraz,naima act vanish; parentsgone setup "Mom and dad. They aren't here."; clock when the day after arrival, near lunch

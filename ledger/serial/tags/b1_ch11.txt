@@ -1,0 +1,56 @@
+@5-52 leah;11-32 sitecops;15-17 pole_cop,kicked_cop;24-52 victor;39-50 swatteam;39-43 swatlead;45-47 swatfar
+say 16 foundcop
+say 18 ceasecop
+say 19 flashcop
+say 37 swatlead
+say 40 swatlead
+say 42 swatlead
+say 48 swatyell
+5 clock when the same night
+6 leah fact faster than Gloom Girl, team-first; tess fact agile, "downright bendy"; helo use goes after Gloom Girl; leah feel partly relieved
+7 leah act runs for a stash; stash fact baseball cap, overalls, bomber coat; firas fact his idea; leah,firas bond had thought it paranoid
+8 leah act cut off by two blockades; ccpd act blockade; academy use training; leah,parkour use "there was always an out"
+9 leah,parkour able over the fence from a hole the size of a Coke can; site use
+10 leah,parkour able rolls down the hill; leah act trapped by a twenty foot wall; site look twenty foot sheer wall, concrete floor on girders
+11 sitecops act come in with flashlights; leah,stealth able
+12 leah feel cornered; site fact foundations of a new skyscraper
+13 leah,stealth able behind a workbench; leah feel imagines arrest; leah,belt use; leah,secretid use
+14 leah,wrench use throws it as a distraction; sitecops act canvass the dark; leah,tactics able
+15 leah,fighting able swings on one, kicks another, elbows; pole_cop,kicked_cop body taken down; helmets use
+16 foundcop act calls open fire; ccpd,instfail theme
+17 leah act uses an officer as a shield; kicked_cop,vest body shot by his own side; copguns use; leah feel "Seemed a bit excessive"
+18 ceasecop act
+19 flashcop,flashbang use rolls it
+20 leah,parkour able kicks it back; flashbang use; leah fact knows grenade timing
+21 leah body ears ringing; flashcop act dives; flashbang use goes off
+22 leah feel accepts going down fighting; sitecops act ten flashlights left; sitecops,instfail theme lethal force; leah,parkour able kip-up
+23 shootercop,copguns use; leah body shot in the armor under the right clavicle; leaharmor use; leah feel knows it's over
+24 victor act arrives; leah body catching her breath; rebar,smoke1 use
+25 leah,irgoggles use; victor,fighting,rebar able fluid successive strikes; leah know it's Crimson
+26 leah body choking pain in her chest; leah,victor bond goes to him; smoke1 use
+27 leah,victor bond covers his back
+28 leah,fighting able; neckcop body hit in the neck
+29 victor,leah bond "Thanks, chica"; victor,rebar,fighting able; buttcop body kicked in the helmet, down; victor fact uses Spanish
+30 leah act wants out
+31 victor,flashbang use throws one; rebar use dropped
+32 sitecops body dazed; victor,leah,stealth able out of sight
+33 vestibule use; leah body collapses; victor,leah bond checks her for wounds; victor body has been shot in the armor before; irgoggles use
+34 leah body bruise coming; leaharmor use
+35 leah,victor bond flirts
+36 victor,leah bond flirts; victor fact uses Spanish; policedogs use
+37 swatlead act catches them; swat act
+38 victor,leah bond stands between her and the cops
+39 swatteam,swatguns use; swat act file onto the roof; victor act hands up
+40 swatlead act orders kneel
+41 victor,leah bond agree to go down fighting; victor act doesn't move
+42 swatlead,swatguns use muzzle in his face
+43 victor,fighting able deflects the muzzle, jabs the throat; swatlead body throat hit, knee broken; leah,fighting able kicks his knee; swatguns use fires once; victor body ears ringing
+44 swatteam act pull their triggers
+45 gunsfail setup none of the weapons fire; victor,fighting able sidekick; swatguns use dead
+46 superkick setup kicked clear to the next building; victor,strength able; swatfar body kicked off the roof
+47 swatteam feel frozen; victor look "a normal looking dude in black tactical gear"; victor feel shocked; swatfar body writhing a block away
+48 swatyell act orders fire
+49 victor,strength able kicks one into a crater; swatcrater body driven into the ground; gunsfail setup; swatguns use dead
+50 leah,strength able charges two through the ledge; swatpair1,swatpair2 body thrown ten yards; victor,strength able; swatup body ten feet into the air; swatteam act retreat; superkick setup; leah,victor feel dumbfounded
+51 leah feel stunned
+52 victor feel jubilant; superkick setup "I'm a freakin' superhero!"; victor act; swatteam act retreat down the fire escape

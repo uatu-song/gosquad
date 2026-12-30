@@ -1,0 +1,20 @@
+# 410-3 Little Poland
+
+Places: city and public. Older codex code: LOC-LITTLE-POLAND.
+
+| Concept | Book 1 count |
+|---|---|
+| 110 Named | 3 |
+| 200 Fact | 3 |
+
+## 110 Named
+
+1:22, 1:24, 1:27
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 410-3.1.01.200.001 | 1:22 | burglary and muggings up |  |
+| 410-3.1.01.200.002 | 1:24 | 30 blocks from the rooftop |  |
+| 410-3.1.01.200.003 | 1:27 | four block radius, best pierogies |  |

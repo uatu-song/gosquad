@@ -1,0 +1,48 @@
+# 100-3 Carl Tucker
+
+People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-CARL-TUCKER.
+
+| Concept | Book 1 count |
+|---|---|
+| 110 Named | 2 |
+| 400 Speaks | 8 |
+| 500 Relationship | 1 |
+| 600 Acts | 2 |
+| 800 Theme | 2 |
+
+## 110 Named
+
+1:6, 9:8
+
+## 400 Speaks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-3.1.01.400.001 | 1:6 | Good evening and welcome to Carl Tucker Tonight. |  |
+| 100-3.1.01.400.002 | 1:8 | Caledonia is the third biggest city in the United States. Millions of  |  |
+| 100-3.1.01.400.003 | 1:16 | For a hundred and fifty years, it has been the hub of American commerc |  |
+| 100-3.1.09.400.004 | 9:8 | Well, good evening and welcome to Carl Tucker Tonight. Presumptive pre |  |
+| 100-3.1.09.400.005 | 9:10 | Mr. Kain has been forthright about the burglary and subsequent explosi |  |
+| 100-3.1.09.400.006 | 9:12 | The only crime I see Mr. Kain committing is being a hard working Ameri |  |
+| 100-3.1.09.400.007 | 9:14 | He asks the big questions that matter, like questions of whether statu |  |
+| 100-3.1.09.400.008 | 9:16 | This does seem like a turning point, not just on the right but on the  |  |
+
+## 500 Relationship
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-3.1.09.500.001 | 9:12 |  | Harding Kain |
+
+## 600 Acts
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-3.1.09.600.001 | 9:12 | praises him |  |
+| 100-3.1.09.600.002 | 9:14 | defends statues |  |
+
+## 800 Theme
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-3.1.01.800.001 | 1:16 | crime sold as fear | Fear sold as safety |
+| 100-3.1.09.800.002 | 9:16 | "thugs with Uzis" | Fear sold as safety |

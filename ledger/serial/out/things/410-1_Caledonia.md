@@ -1,0 +1,37 @@
+# 410-1 Caledonia
+
+Places: city and public. Older codex code: LOC-CALEDONIA.
+
+| Concept | Book 1 count |
+|---|---|
+| 110 Named | 18 |
+| 200 Fact | 5 |
+| 610 Used | 2 |
+| 800 Theme | 1 |
+
+## 110 Named
+
+1:5, 1:8, 1:9, 1:11, 1:16, 3:6, 4:53, 4:54, 4:58, 5:31, 6:30, 7:33, 9:6, 9:7, 9:8, 9:10, 9:29, 9:64
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 410-1.1.01.200.001 | 1:7 | one of the largest metropolises in the country |  |
+| 410-1.1.01.200.002 | 1:8 | third biggest city in the U.S., millions of people |  |
+| 410-1.1.01.200.003 | 1:16 | 150 years the hub of American commerce |  |
+| 410-1.1.09.200.004 | 9:7 | between twin rivers, mild in all seasons |  |
+| 410-1.1.09.200.005 | 9:9 | busy economy by day, decent theater, tourists |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 410-1.1.01.610.001 | 1:5 | the city at night |  |
+| 410-1.1.09.610.002 | 9:6 | the city again |  |
+
+## 800 Theme
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 410-1.1.09.800.001 | 9:11 |  | Fear sold as safety |

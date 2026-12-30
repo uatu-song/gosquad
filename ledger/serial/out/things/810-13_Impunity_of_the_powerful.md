@@ -1,0 +1,20 @@
+# 810-13 Impunity of the powerful
+
+Themes. Older codex code: THM-IMPUNITY-OF-THE-POWERFUL.
+
+| Concept | Book 1 count |
+|---|---|
+| 800 Theme | 8 |
+
+## 800 Theme
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 810-13.1.05.800.001 | 5:32 | gangster tactics | Harding Kain |
+| 810-13.1.07.800.002 | 7:49 |  | Harding Kain |
+| 810-13.1.07.800.003 | 7:51 | "get away with it" | Harding Kain |
+| 810-13.1.07.800.004 | 7:69 |  | Harding Kain |
+| 810-13.1.09.800.005 | 9:10 |  | Harding Kain |
+| 810-13.1.09.800.006 | 9:12 |  | Harding Kain |
+| 810-13.1.09.800.007 | 9:13 |  | Caledonia Police (CCPD) |
+| 810-13.1.09.800.008 | 9:15 |  | Chief John Whitford |

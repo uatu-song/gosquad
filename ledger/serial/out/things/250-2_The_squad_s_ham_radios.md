@@ -1,0 +1,40 @@
+# 250-2 The squad's ham radios
+
+Tech: surveillance and communications.
+
+| Concept | Book 1 count |
+|---|---|
+| 110 Named | 2 |
+| 610 Used | 23 |
+
+## 110 Named
+
+1:18, 1:20
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 250-2.1.01.610.001 | 1:18 |  | Firas Bacchus |
+| 250-2.1.01.610.002 | 1:19 |  | Ruth Carter |
+| 250-2.1.01.610.003 | 1:23 |  | Firas Bacchus, The utility belts |
+| 250-2.1.01.610.004 | 1:28 |  | Firas Bacchus |
+| 250-2.1.01.610.005 | 1:40 |  | Firas Bacchus |
+| 250-2.1.01.610.006 | 1:60 |  | Ruth Carter |
+| 250-2.1.01.610.007 | 1:61 |  | Firas Bacchus |
+| 250-2.1.01.610.008 | 1:62 |  | Ruth Carter |
+| 250-2.1.01.610.009 | 1:67 |  | Firas Bacchus |
+| 250-2.1.01.610.010 | 1:78 |  | Firas Bacchus |
+| 250-2.1.09.610.011 | 9:23 |  | Ben Bukowski |
+| 250-2.1.09.610.012 | 9:59 | reports police | Tess Whitford |
+| 250-2.1.09.610.013 | 9:62 | orders eyes on | Ruth Carter |
+| 250-2.1.09.610.014 | 9:67 |  | Ruth Carter |
+| 250-2.1.09.610.015 | 9:68 |  | Tess Whitford, The utility belts |
+| 250-2.1.10.610.016 | 10:8 |  | Tess Whitford |
+| 250-2.1.10.610.017 | 10:22 |  | Ruth Carter |
+| 250-2.1.10.610.018 | 10:29 | calls the retreat | Ruth Carter |
+| 250-2.1.10.610.019 | 10:35 |  | Leah Turner |
+| 250-2.1.10.610.020 | 10:39 |  | Leah Turner |
+| 250-2.1.10.610.021 | 10:41 | calls Night Knight | Ruth Carter |
+| 250-2.1.10.610.022 | 10:42 |  | Ben Bukowski |
+| 250-2.1.10.610.023 | 10:49 |  | Ruth Carter |

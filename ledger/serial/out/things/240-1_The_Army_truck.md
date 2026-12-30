@@ -1,0 +1,15 @@
+# 240-1 The Army truck
+
+Tech: vehicles.
+
+| Concept | Book 1 count |
+|---|---|
+| 610 Used | 3 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 240-1.1.02.610.001 | 2:9 | handed to Faraz | Army personnel at the airport |
+| 240-1.1.02.610.002 | 2:11 | drives | Faraz Bacchus |
+| 240-1.1.02.610.003 | 2:30 |  | The tent and sleeping bags |

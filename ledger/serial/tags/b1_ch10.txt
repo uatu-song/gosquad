@@ -1,0 +1,68 @@
+@6-61 ruth,tess;6-27 cop_driver,cop_pass;6-30 vanmom,vankid;8-39 leah;31-60 helovoice;42-44 ben;46-48 victor;54-60 bridgevoice,bridgecops
+say 6 cop_driver
+say 11 cop_driver
+say 12 vankid
+say 13 vanmom
+say 14 cop_driver
+say 19 vanmom
+say 31 helovoice
+say 55 bridgevoice
+say 57 bridgevoice
+say 59 bridgevoice
+5 clock when the same night
+6 cop_driver act orders her out
+7 cop_pass,coppistols use points it at the child
+8 tess,radio use; tess feel alarmed
+9 ruth act orders them not to engage
+10 vanmom act opens the door; minivan use
+11 cop_driver act shouts for hands
+12 vankid feel terrified
+13 vankid fact six years old; vanmom act raises her hands, pleads; vanmom,vankid bond mother and daughter
+14 cop_driver act orders her out
+15 cop_driver act pulls the mother to the ground; ccpd,instfail theme
+16 tess feel outraged
+17 ruth feel forced calm; ruth act orders stand down
+18 cop_pass,coppistols act smashes the door, aims at the child, pulls her out; cop_driver act kneels on the mother; vankid,vanmom feel terrified; ccpd,instfail theme
+19 vanmom feel desperate
+20 cop_pass,cuffs use on a six-year-old; vankid body kicked in the knee pit; ccpd,instfail theme
+21 tess,ordinary theme breaks the order; tess act cuts the audio
+22 ruth act orders her back; ruth,radio use
+23 leah,ordinary theme goes in; leah,parkour able drops down the building face; leah,squadmasks wear
+24 tess,fighting able kicks the gun away, sidekick to the knees; tess,gopro,squadmasks use; cop_pass body knees kicked; coppistols use kicked away
+25 leah,fighting able flying double sidekick; cop_driver body thrown through the minivan; minivan use
+26 tess,bending,fighting able elbow, leg lock, arm bar; cop_pass body arm locked, yelps; vankid feel flinches
+27 ruth,ruthbinocs use; ruth feel relieved; leah,vanmom bond helps her up; tess,leah,cuffs use on the officer; cop_driver body unconscious
+28 helo use closing in; ruth act watches it
+29 ruth,radio use calls the retreat
+30 tess,vankid bond smiles and waves, back in the car seat; minivan use drives off; minivanstop pay mother and child get away; leah,tess act run
+31 helo use spotlight; helovoice act orders them to stop; tess,leah,watched theme
+32 leah,tactics able "Divide and conquer?"
+33 tess,leah act split up
+34 ruth,parkour able follows by rooftop; helo use turns west
+35 leah,radio use
+36 ruth act pursues
+37 ruth,parkour able best when not thinking; ruth fact finds an extra gear when a teammate needs help; ruth feel laser-focused; ruth body back in form
+38 tess fact balletic, not fast; tess,parkour able tight spaces; helo use; ruth,tactics able must anticipate her
+39 leah,policedogs act dogs chase her; leah,radio use
+40 ruth feel torn between two teammates; ruth,nofix use
+41 ruth,radio use calls Night Knight
+42 ben,radio use
+43 ruth,ben bond asks if he's okay
+44 ben act ambushed by police, running
+45 ruth act asks for Crimson
+46 victor act heads for Battlea; victor feel relaxed; victor,leah bond
+47 ruth act teases
+48 victor,train use riding on top of it; victor,parkour able
+49 ruth,elvis act calls it; ruth,radio use
+50 elvis fact code to separate, lie low, wait for all clear; elvis setup; squad,secretid use didn't know police knew of them; clock when first time ever used
+51 tess body running out of breath, legs like jelly; helo use locked on; site,bridge,rivers use; tess,watched theme; tess act heads for the bridge
+52 tess,hydration use; tess,stealth able hides under an awning; tess body spent
+53 tess feel stands by disobeying; squad fact rule: record police and stay out; vankid use six years old; tess,ordinary theme "But a child was being arrested."; tess,gopro use; ccpd,instfail theme
+54 tess,bridge use runs for it; bridgecars use cut her off both sides; tess body controls her breathing; bridgecops act trap her
+55 bridgevoice act orders her down
+56 tess body heart pounding, lungs burning
+57 bridgevoice act
+58 tess act climbs the railing; bridge,rivers use water below; tess body heart slows
+59 bridgevoice act
+60 tess,gloomjump act rude gesture, swan dive; gloomjump setup; ruth,ruthbinocs use; bridge use; tess fact defiant
+61 ruth feel horrified; ruth,tess bond

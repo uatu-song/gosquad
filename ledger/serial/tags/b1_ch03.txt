@@ -1,0 +1,81 @@
+@5-86 ahdia;10-23 ruth;30-86 firas;49-86 ruth
+5 ahdia,alarmclock use; ahdia,ahdiaphone use; ahdia feel wakes angry; ahdia fact waking is one of her hardest tasks; ahdia,avoid theme
+6 ahdia fact no job, sleeps past ten; ahdia,penthouse fact bought with the inheritance and insurance payout; penthouse fact midtown Caledonia; ahdia,avoid theme ivory tower
+7 ahdia fact a hermit; ahdia act keeps postponing dinner; ruth,firas bond his girlfriend; ruth act sets up the dinner; penthouse look luxuriously, nostalgically furnished; clock when dinner tonight; ahdia,avoid theme flimsy excuses
+8 ahdia fact smoking, drinking, video games, TV; clock when over fifteen years since the parents disappeared; parentsgone act parents proclaimed dead; insurer act pays out; ahdia,grief theme inadequate remedy; ahdia fact might have gone into engineering; faraz,naima fact proclaimed dead
+9 firas fact started the freerunning school with his inheritance; academy fact Firas's business; firas,grief theme moved on; ahdia,firas bond envies and respects him; ahdia,worthy theme "Anything, unlike her"; ahdia,avoid theme; firas,parkour able; faraz,naima bond thought it trivial
+10 restaurant use; firas act does not show; firas fact responsible, serious, disciplined
+11 ruth,ahdia bond hug
+12 ahdia fact hates hugs; ahdia,ruth bond half meets her warmth
+13 ruth fact ER doctor; ahdia,ruth bond has known her as long as she has dated Firas; ahdia feel feels like another species; ruth fact brainy, persistent, stalwart; clock when years; ruth,medicine able
+14 ahdia act asks after Firas
+15 firas act running late
+16 restaurant fact won't seat an incomplete party
+17 firasphone use goes to voicemail; ruth act shrugs
+18 firas fact punctual and considerate
+19 ruth,firas bond defends him; ruth look smiles
+20 ahdia,ruth act wait at the bar; clock when an hour passes; ruth feel worried
+21 ahdia feel nervous; ahdia,ruth bond reassures her
+22 ruth feel unconvinced
+23 ruth act goes to check his apartment; firasapt use; ahdia act goes home; ahdia,grief theme "brought to her by dead parents"
+24 ahdia feel tries not to worry; ahdia,keycard use; ahdia,grief theme worry last time cost her family; penthouse use elevator
+25 elevbutton use blood on it
+26 ahdia act checks her fingers; elevbutton use; ahdia fact hasn't left home in days; ahdia feel anxious
+27 keycard fact only she and Firas have one; ahdia know it must be Firas; firas body bleeding; firas fact reluctant to come to her place
+28 penthouse use door ajar
+29 ahdia feel frantic
+30 ahdia act searches the rooms; firas body gripping his midsection on the bathroom floor; ahdia feel cycles through TV death scenes; penthouse look unnecessarily large; ahdia fact thinks in TV references
+31 firas body weak; firas,ahdia bond "Long time."
+32 ahdia act kneels by him
+33 ahdia feel frozen by the sight; firas look black tactical gear; firas,armor1 wear; skimask use on the floor; ahdia fact once a teen camp counselor with first aid; ahdia,firasvig know sees the gear
+34 ahdia act asks what he is wearing
+35 firas body wincing, breathing hard; firas act asks for Ruth
+36 ahdia,firas bond "baby bro"
+37 firas act refuses the hospital; firas body groans; firas,secrets theme "No hospital"; firas,secretid use
+38 ahdia feel hysterical
+39 firas body loses consciousness
+40 ahdia,towel use presses the wound; firas body slumps
+41 firas body unresponsive; ahdia feel panicked
+42 ahdia,ahdiaphone use hesitates to call an ambulance; ahdia feel wonders if he's a criminal
+43 ahdia fact knows a lot of movies; firas fact gym rat, professional parkour athlete, gentle soul; firasshot setup gunshot suspected; ahdia,firas bond
+44 clock when months, maybe a year, since they saw each other; ahdia,firas bond dodged his invites; ahdia,avoid theme
+45 ahdia,ahdiaphone use dials Ruth; firasshot setup; ahdia,firas fact money almost impossible to exhaust
+46 ruth,firasapt use at his place; ruth,ruthphone use
+47 ahdia act calls Ruth over; firas body bleeding badly
+49 clock when fifteen minutes later; ruth,medbag use; ruth act arrives; ruth fact doctor money
+50 ruth fact moves fast, professional; ahdia act stays out of the way; ruth,medicine able
+51 firas act moved to the guest bedroom; ruth act cuts off his gear; armor1 use cut away; ruth,medicine able; penthouse use guest bedroom
+52 ahdia feel can't look away
+53 ruth act guides Ahdia's hands
+54 ahdia act presses the wound; ahdia feel terrified; firas body bleeding
+55 ruth,fragments use four or five pieces of metal; ruth,medicine able; ahdia body lightheaded
+56 fragments use all out; firas body damage extensive
+57 ahdia feel recognizes the tone
+58 ruth,cr7case use; cr7case look metal, the size of a jewelry box
+59 ahdia act asks what it is
+60 ruth,cr7 use; cr7 fact cellular regeneration therapy; cr7 look vials of clear liquid; cr7case use
+61 ahdia feel stunned; ruth fact inventor of CR-7
+62 cr7 fact accelerates cellular repair; clock when three years in development; ruth fact laughed out of a conference; ruth,cr7 use; ruth,medicine able
+63 ahdia act asks if it's safe
+64 cr7 fact tested on tissue cultures and some animals; cr7thread setup; ruth feel hesitates
+65 cr7 fact never tested on people
+66 cr7 fact never tested on people
+67 firas body pale, barely breathing
+68 firas body blood loss severe, shutting down; ruth act decides to use it
+69 ruth,cr7,ivline use injects it; firas act first human given CR-7; ruth,medicine able; cr7thread setup
+70 ahdia act asks what it does
+71 cr7 fact about double normal healing speed; ivline use
+72 ahdia act asks what if it fails
+73 ruth,firas bond "experimented on my boyfriend without his consent"; ruth feel mask cracks; ruth,cr7thread act; ruth,secrets theme
+74 firas body breathing shallow but steady; ahdia,ruth act wait
+75 ahdia act asks how long
+76 clock when a few hours, by morning; firas body vitals uncertain
+77 ahdia,ruth act wait
+78 ahdia feel afraid he'll die; ruth act performs an illegal experiment; penthouse use guest bedroom
+79 clock when a Thursday night; ahdia feel wry
+81 clock when around 4 AM; ahdia,firas fact share a blood type; firas body needs blood
+82 ruth,transfusion use; ahdia,firas bond gives him blood; ahdia body needle in her arm; ahdia,firas setup shared blood; ruth,medicine able
+83 ahdia body gave a pint, maybe two
+84 firas body stable; ruth act checks his pulse; cr7 fact working, less than hoped; clock when pulse every twenty minutes for hours
+85 ahdia act asks if he's okay
+86 firas body alive; ruth act counts his pulse; clock when before morning

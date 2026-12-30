@@ -1,0 +1,92 @@
+# Go Squad codex: code conventions
+
+Joe's rule (2026-12-29): "Character. Book. Chapter. Concept. Serial number." Numbered by
+appearance, 1 is Firas, 2 is Ruth. Dewey style: real classes, real subcategories. Every
+occurrence is coded, so a count is a lookup.
+
+**Shape:** `SHELF-ITEM . BOOK . CHAPTER . CONCEPT . SERIAL`
+
+`100-1.1.07.310.004` = person 1 (Firas), Book 1, chapter 7, uses an ability, 4th time in Book 1.
+
+- **Shelf** is the kind of thing (table below). **Item** is its number on that shelf, by first appearance.
+- **Serial** runs through one book, per thing and concept. Editing one book never renumbers another.
+  The last serial in a book is the count for that book.
+- One passage can carry several codes. A passage about two things is one row under each of them.
+- The unit is the paragraph: one row per thing, concept and paragraph.
+
+## Shelves (what it is)
+
+| Shelf | Holds |
+|---|---|
+| 100 | People, one number each, named or not (thugs, bystanders, voices) |
+| 190 | Groups with no countable members (crowds, squads of police) |
+| 195 | Beings that are not people |
+| 210 | Tech: FAERIS and its parts |
+| 220 | Tech: suits and powered gear |
+| 230 | Tech: medical |
+| 240 | Tech: vehicles |
+| 250 | Tech: surveillance and communications |
+| 260 | Tech: other devices |
+| 311 | Props, weapons: firearms and launchers |
+| 312 | Props, weapons: blades |
+| 313 | Props, weapons: blunt and improvised |
+| 314 | Props, weapons: grenades and smoke |
+| 320 | Props: artifacts |
+| 330 | Props: phones, drives, documents |
+| 340 | Props: clothing and worn items |
+| 350 | Props: personal and household |
+| 360 | Props: restraints and fixtures |
+| 410 | Places: city and public |
+| 420 | Places: homes |
+| 430 | Places: the Academy |
+| 440 | Places: CADENS sites |
+| 450 | Places: Kain's sites |
+| 460 | Places: outside Caledonia |
+| 470 | Places: not physical |
+| 510 | Organizations: squad and community |
+| 520 | Organizations: police, military, government |
+| 530 | Organizations: business, politics, crime |
+| 540 | Organizations: media |
+| 550 | Organizations: schools and research |
+| 610 | Abilities: powers |
+| 620 | Abilities: trained skills |
+| 710 | Story: setups and payoffs |
+| 720 | Story: secrets |
+| 730 | Story: lore and world history |
+| 810 | Themes |
+| 910 | Time: the story clock |
+
+## Concepts (what is happening)
+
+| Concept | Means |
+|---|---|
+| 100 | On the page (one row per unbroken stretch) |
+| 110 | Named (every paragraph that uses the name; found by machine) |
+| 200 | Fact or trait |
+| 210 | Physical description |
+| 220 | Wears or carries |
+| 230 | Body and health |
+| 240 | State of mind |
+| 300 | Uses an ability |
+| 310 | Limit, cost or rule of an ability |
+| 400 | Speaks (one row per speaker per paragraph) |
+| 500 | Relationship |
+| 600 | Acts, or something happens to it |
+| 610 | Used, handled or shown (things and places) |
+| 620 | Learns or knows |
+| 630 | Setup |
+| 640 | Payoff |
+| 700 | Time placement |
+| 800 | Theme |
+
+## What is judgment
+
+Names, quotes, line numbers and serials are checked by machine. Which theme a line carries, what
+counts as a setup or payoff, and who speaks an untagged line are Claude's reading until Joe rules.
+
+## How it is kept
+
+- `register.txt`: every thing, with a short key, its shelf, its name, the older codex code it matches, and the names it goes by.
+- `tags/b1_chNN.txt`: the reading, line by line, using keys instead of numbers.
+- `build.py`: turns keys into numbers and writes `out/`. A renamed shelf or a new order means a rebuild, not a reread.
+- `out/BOOK_1_COUNTS.md`: every count. `out/BOOK_1_OCCURRENCES.tsv`: every row. `out/things/`: one document per thing.

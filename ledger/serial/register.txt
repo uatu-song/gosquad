@@ -1,0 +1,228 @@
+# key|shelf|name|older codex code|names it goes by
+firas|100|Firas Bacchus|CHR-FIRAS|Firas/Rogue leader/Rogue
+ruth|100|Ruth Carter|CHR-RUTH|Ruth/Nightingale/Gale/Dr. Carter
+carl|100|Carl Tucker|CHR-CARL-TUCKER|Carl Tucker
+influencer|100|The influencer who named the Go Squad||
+mugwoman|100|The mugged woman||
+mug1|100|Lead mugger||
+mug2|100|Left mugger||
+mug3|100|Right mugger||
+catlady|100|The old lady with the cat||
+faraz|100|Faraz Bacchus|CHR-FARAZ|Faraz
+naima|100|Naima Bacchus|CHR-NAIMA|Naima
+ahdia|100|Ahdia Bacchus|CHR-AHDIA|Ahdia
+nanny|100|The Bacchus children's nanny||
+sender|100|The person who sent the Bacchuses to Montana||
+chosen|100|The chosen one of the legend||chosen one
+patients|190|Ruth's trauma patients||
+public|190|The people of Caledonia||
+muggers|190|The three muggers||
+usarmy_staff|190|Army personnel at the airport||
+ccpd|520|Caledonia Police (CCPD)|ORG-CCPD|Caledonia Police/CCPD
+usarmy|520|U.S. Army||U.S. Army
+squad|510|The Go Squad|ORG-GO-SQUAD|Go Squad/GoSquad
+tuckershow|540|Carl Tucker Tonight|ORG-CARL-TUCKER-TONIGHT|Carl Tucker Tonight
+insurer|530|The insurance company||
+mit|550|MIT||MIT
+caledonia|410|Caledonia|LOC-CALEDONIA|Caledonia
+rooftop1|410|State and Telegraph rooftop||State and Telegraph
+lpoland|410|Little Poland|LOC-LITTLE-POLAND|Little Poland
+renata|410|Alley of Renata's Bakery||Renata's Bakery
+restaurant|410|The dinner restaurant||
+airport|410|The airport||
+hospital|410|The hospital where Ruth works||
+academy|430|The parkour school (the Academy)|LOC-ACADEMY|Academy/Parkour Instructional School
+bacchushome|420|The Bacchus family home||
+penthouse|420|Ahdia's penthouse|LOC-PENTHOUSE|penthouse
+firasapt|420|Firas's apartment||
+glacier|460|Glacier National Park, Montana||Montana/Glacial National Park
+cambodia|460|Cambodia||Cambodia
+childcare|460|The Army base childcare||
+scanner|250|Police scanner||police scanner
+radio|250|The squad's ham radios||ham radio
+firasphone|330|Firas's phone||
+ahdiaphone|330|Ahdia's phone||
+keycard|330|Penthouse keycard||keycard
+armor1|220|Firas's black tactical body armor||body armor
+skimask|340|Firas's ski mask||ski mask
+belt|340|The utility belts||utility belt
+truck1|240|The Army truck||
+tent|350|The tent and sleeping bags||
+parentsgear|350|The parents' excavation equipment||
+towel|350|The towel on Firas's wound||
+alarmclock|350|Ahdia's alarm||
+elevbutton|350|The bloody elevator button||
+medbag|350|Ruth's medical bag||
+cr7case|350|Ruth's metal case||
+fragments|350|Fragments from Firas's wound||
+cr7|230|CR-7||CR-7
+ivline|230|Ruth's IV line||
+transfusion|230|Transfusion rig||
+axe|320|The battle axe from Cambodia||battle axe
+teasets|320|The royal weapons and tea sets||tea sets
+scrolls|320|The scrolls of the chosen one||scrolls
+timepower|610|Time power|MEC-TIME-POWER|
+parkour|620|Parkour and freerunning||parkour/freerunning/Parkour
+fighting|620|Hand to hand fighting||
+stealth|620|Stealth and disappearing||
+jargon|620|Radio jargon||
+medicine|620|Medicine||
+archaeology|620|Archaeology and antiquities||
+legend|730|The chosen one legend||
+blackhole|730|The black hole and what escapes it||black hole
+parentsgone|710|The parents' disappearance in Montana||
+galasetup|710|The politician's benefit event||
+firasshot|710|Who shot Firas||
+cr7thread|710|CR-7 tested on Firas||
+secretid|720|The Go Squad's identities are secret||
+firasvig|720|Firas is a vigilante||
+motto|710|"No better place, no better time"||No better place/No better time/no better time/no better place
+clock|910|The story clock||
+avoid|810|Avoidance vs action|THM-AVOIDANCE-VS-ACTION|
+fearsell|810|Fear sold as safety|THM-FEAR-SOLD-AS-SAFETY|
+ordinary|810|Ordinary people choosing to act|THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT|
+instfail|810|Institutions fail the people they serve|THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE|
+nofix|810|You don't have to fix things for others|THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH|
+secrets|810|Secrets and their cost|THM-SECRETS-AND-THEIR-COST|
+bodycost|810|Power and what it costs the body|THM-POWER-AND-WHAT-IT-COSTS-THE-BODY|
+hope|810|Hope and what sustains it|THM-HOPE-AND-WHAT-SUSTAINS-IT|
+grief|810|Grief and how to carry it|THM-GRIEF-AND-HOW-TO-CARRY-IT|
+worthy|810|Worthy vs useful|THM-WORTHY-VS-USEFUL|
+nokill|810|Refusing to kill|THM-REFUSING-TO-KILL|
+impunity|810|Impunity of the powerful|THM-IMPUNITY-OF-THE-POWERFUL|
+watched|810|Surveillance and being watched|THM-SURVEILLANCE-AND-BEING-WATCHED|
+whatif|810|What if|THM-WHAT-IF|
+bothand|810|Both/and|THM-BOTH-AND|
+powerover|810|Power without oversight|THM-POWER-WITHOUT-OVERSIGHT|
+ruthphone|330|Ruth's phone||
+ben|100|Ben Bukowski|CHR-BEN|Ben/Night Knight/Knight/Bukowski
+tess|100|Tess Whitford|CHR-TESS|Tess/Gloom Girl/Gloomy
+victor|100|Victor Hernandez|CHR-VICTOR|Victor/Crimson Sable/Sable/Crimson/Hernandez
+leah|100|Leah Turner|CHR-LEAH|Leah/Battlea/Lea
+kain|100|Harding Kain|CHR-KAIN|Kain/Harding
+jericho|100|Dr. Jericho|CHR-JERICHO|Jericho
+parkvictim|100|The person beaten in the park||
+overlookboss|100|Leader of the Overlook gang||
+shotgunman|100|The man with the shotgun at the trapdoor||
+parkattackers|190|The attackers in the park||
+overlookgang|190|The Overlook gang||
+kainsmen|190|Kain's men at the docks||
+gangs|190|Caledonia's gangs||
+marines|520|The Marines||Marine/Marines
+kaincampaign|530|Kain's campaign||
+park|410|The park||
+overlook|410|The Overlook||Overlook
+museum|410|Natural History Museum|LOC-MUSEUM|Natural History Museum/museum
+cafe1|410|The cafe across from the museum||
+docks|410|The docks, Caledonia Harbor|LOC-DOCKS|docks/Caledonia Harbor
+seveneleven|410|7-Eleven||7-Eleven
+warehouse|450|Kain's dockside warehouse|LOC-WAREHOUSE|
+truck2|240|The truck at the museum||
+tablet|330|Ruth's tablet||
+binocs|250|Firas's binoculars||binocs
+winebottle|313|The wine bottle||wine bottle
+shotgun|311|The trapdoor man's shotgun||shotgun
+dockguns|311|The guns of Kain's men at the docks||
+crate|350|The box that holds the Hyper Seed||
+seed|320|The Hyper Seed|ITM-HYPER-SEED|Hyper Seed
+cigs|350|Ahdia's cigarettes||cigarette/cigarettes/Parliaments
+martialarts|620|Krav Maga and judo||Krav Maga
+tactics|620|Tactics and planning||
+rulesecret|710|Squad rule: stay secret, stay hidden, never take credit||
+ruleguns|710|Squad rule: no guns||No guns
+firasrecovery|710|Firas's recovery||
+kainseed|720|Kain has the Hyper Seed||
+whguard|100|The warehouse guard with the handgun||
+whitford|100|Chief John Whitford|CHR-WHITFORD|Whitford
+cop_driver|100|Driver-side officer at the minivan stop||
+cop_pass|100|Passenger-side officer at the minivan stop||
+vanmom|100|The minivan driver||
+vankid|100|The minivan driver's daughter||
+pistolwhip|100|Kain's man who knocks Ruth out||
+coatrack|100|Kain's man who hands him the pipe||
+breakerthug|100|The thug who reaches the breakers||
+flippedguard|100|The guard Gloom Girl flips||
+smashed1|100|First guard Battlea knocks out||
+smashed2|100|Second guard Battlea knocks out||
+triomf|530|TRIOMF|ORG-TRIOMF|TRIOMF
+rivers|410|The twin rivers||twin rivers
+junctions|410|The Junctions||Junctions
+patrolroof|410|The patrol rooftops above the minivan stop||
+kitchen_dream|470|Ahdia's dream of her mother's kitchen||
+containers|350|The stacked shipping containers at the docks||
+plank|313|The broken crate plank||plank
+windbreaker|340|Ruth's windbreaker||windbreaker
+gun1|311|The warehouse guard's handgun||
+pistolbutt|311|The pistol that knocks Ruth out||
+guardradio|250|The warehouse guard's hand radio||hand radio
+pipe|313|The lead pipe||
+rings|340|Kain's rings||
+kainsuit|340|Kain's gray suit and blazer||
+batons|313|The squad's batons||baton
+knife1|312|Night Knight's combat knife||combat knife
+irgoggles|220|The squad's infrared goggles||infrared
+smoke1|314|Smoke grenades||smoke grenades/smoke bombs
+rocket|311|Kain's rocket launcher||rocket launcher/RPG
+flashlights|350|Flashlights at the warehouse||
+ropes|360|The ropes, zip ties and chains||
+squadmasks|340|The squad's masks||
+gloombinocs|250|Gloom Girl's binoculars||
+hydration|340|The hydration pack||hydration pack
+meds|350|Gloom Girl's medication||
+squadcar|240|The squad car||squad car
+minivan|240|The minivan||minivan
+gopro|250|GoPro headband camera||GoPro
+amp|250|Sound amplifier||
+coppistols|311|The two officers' pistols||
+ahdiashot|710|Ahdia is shot in the chest||
+rocketmystery|710|How the squad survived the rocket||
+ahdiadead|710|Ahdia is believed dead||
+kainknows|720|Kain knows vigilantes are on to him||
+minivanstop|710|The minivan stop||
+overpolicing|730|How Caledonia is policed||
+helovoice|100|Police helicopter megaphone voice||
+bridgevoice|100|Megaphone voice on the bridge||
+pole_cop|100|Officer Battlea swings around||
+kicked_cop|100|Officer Battlea double-kicks and uses as a shield||
+foundcop|100|Officer who shouts "Found her!"||
+ceasecop|100|Officer who calls cease fire||
+flashcop|100|Officer who rolls the flashbang||
+shootercop|100|Unseen shooter who hits Battlea's armor||
+neckcop|100|Officer Battlea hits in the neck||
+buttcop|100|Officer with the rifle butt||
+swatlead|100|Lead SWAT officer on the roof||
+swatfar|100|SWAT officer kicked to the next roof||
+swatyell|100|SWAT officer who yells "Open fire!"||
+swatcrater|100|SWAT officer kicked into a crater||
+swatpair1|100|SWAT officer Battlea charges through the ledge||
+swatpair2|100|SWAT officer knocked through the ledge with him||
+swatup|100|SWAT officer Crimson uppercuts||
+bridgecops|190|Police on the bridge||
+sitecops|190|Police at the construction site||
+swatteam|190|SWAT team on the rooftop||
+swat|520|SWAT||SWAT
+helo|240|Police helicopter||helicopter/helo
+train|240|The train Crimson rides||
+bridgecars|240|Police cars on the bridge||
+cuffs|360|Police handcuffs||handcuffs
+policedogs|195|Police dogs||
+ruthbinocs|250|Ruth's binoculars||
+bridge|410|Frederick Douglass Bridge|LOC-DOUGLASS-BRIDGE|Frederick Douglass Bridge/Douglass Bridge
+site|410|The construction site||construction site/construction yard
+vestibule|410|The rooftop with the brick vestibule||
+stash|340|The squad's stash duffels||
+helmets|340|Police helmets and face masks||
+vest|340|The bulletproof vest||bulletproof vest
+wrench|313|The wrench||wrench
+flashbang|314|Flashbang||flashbang
+rebar|313|Crimson Sable's rebar staff||rebar
+copguns|311|Police guns at the construction site||
+swatguns|311|SWAT semi-automatic weapons||
+leaharmor|220|Battlea's body armor||
+elvis|710|"Elvis has left the building"||Elvis
+gloomjump|710|Gloom Girl jumps off the bridge||
+gunsfail|710|The SWAT guns do not fire||
+superkick|710|Sudden strength on the rooftop||
+strength|610|Enhanced strength||
+bending|620|Flexibility and close grappling||
+driving|620|Driving||

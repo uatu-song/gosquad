@@ -1,0 +1,18 @@
+# 410-9 The Overlook
+
+Places: city and public.
+
+| Concept | Book 1 count |
+|---|---|
+| 110 Named | 1 |
+| 610 Used | 1 |
+
+## 110 Named
+
+4:53
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 410-9.1.04.610.001 | 4:53 | first date |  |

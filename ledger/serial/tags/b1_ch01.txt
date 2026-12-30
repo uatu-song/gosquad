@@ -1,0 +1,83 @@
+@17-78 firas;39-57 mugwoman;39-52 mug1,mug2,mug3
+say 13 influencer
+say 19 ruth
+say 22 ruth
+say 38 mugwoman
+say 43 mug1
+say 46 mug1
+say 50 mug1
+say 53 mugwoman
+say 55 mugwoman
+5 clock when night; caledonia use the city at night
+6 tuckershow use broadcast opens
+7 caledonia fact one of the largest metropolises in the country
+8 caledonia fact third biggest city in the U.S., millions of people
+9 squad fact only team to patrol a major city at night, "feared and revered vigilantes"; ccpd fact what counts as a felony to them; squad,ordinary theme; ccpd,instfail theme
+10 ccpd fact possession a felony, loitering villainy, search and seizure on whatever they feel; ccpd,instfail theme
+11 squad fact all about the neighborhood; ccpd fact "immune to true justice"; ccpd,instfail theme; squad,ordinary theme
+12 squad fact hardly ever caught on camera; squad,secretid use footage too dark to prove anything
+13 influencer act coins the name and hashtags it; squad act first broadcast, they stopped a mugging; squad,hope theme called heroes
+14 firas feel hates the name; squad act adopts the name; firas,squad bond at odds over the name; firas,secrets theme shadows and rumors
+15 firas,squad bond argues against it in team meetings; firas,secretid use; squad,hope theme "Hope mattered"; secrets theme secrecy argued
+16 caledonia fact 150 years the hub of American commerce; ccpd fact arrest rates skyrocketed; carl,fearsell theme crime sold as fear
+17 firas,firasphone use; firas,skimask wear pulls it on; firas,scanner use bought at a pawn shop; firas fact no enhanced senses; firasphone use
+18 firas,radio use
+19 ruth,radio use
+20 firas feel loves radio jargon; squad,jargon able learned the codes; firas,jargon able; firas,squad bond he makes them learn it
+21 firas,rooftop1 use
+22 ruth act sends him to Little Poland; ruth,scanner use reports radio band talk; lpoland fact burglary and muggings up
+23 firas feel eager; firas,radio,belt use
+24 firas act heads for Little Poland; lpoland fact 30 blocks from the rooftop; firas feel almost loves this part
+25 firas,parkour able wall run, kong vault, lache, diveroll across the rooftops
+26 firas fact freerunning since he was a young boy; firas,parkour able could do it blindfolded; academy fact training facility with a spotter; squad act practices there
+27 firas body heart races, not winded; clock when crosses in seven minutes; firas fact owns the Parkour Instructional School; lpoland fact four block radius, best pierogies; firas,parkour able; academy fact where he started patrol; firas act eats lunch in Little Poland by day
+28 firas body breathing heavily; firas,radio use
+29 ruth,firas bond teases his mood
+30 firas feel "Just feeling it tonight"
+31 ruth act tells him to wait; galasetup setup a benefit event nearby is ending
+32 firas act asks about the event
+33 galasetup setup "Some campaign stop for a politician"
+34 firas act wants to know the crowd
+35 firas,armor1 wear all black, no cape, no markings; firas,skimask wear; firas,belt wear; firas feel wants no name, "I'm just me"; firas,secretid use; firas look all black tactical gear, Lycra ski mask and gloves
+36 firas feel imagines Batman and Daredevil
+37 mugwoman act screams; firas act snaps to standing
+39 firas,parkour able fire escape descent; firas,stealth able hides behind the corner; mug1,mug2,mug3 act surround her; mugwoman feel terrified
+40 firas act reports the assault; firas,radio use; renata use scene of the mugging
+41 ruth,firas bond "Be careful"
+42 firas,stealth able behind a dumpster; mug1,mug2,mug3 act taunt her
+43 mug1 act demands her things
+44 firas fact 64th engagement; firas body mild shake, legs shook badly the first time; firas,avoid theme acts through the fear; clock when 64 engagements since patrols began
+45 mug1,mug2,mug3 act corner her; mugwoman feel afraid
+46 mug1 act moves in
+47 mug1 act puts a hand toward her shoulder; mugwoman act screams; firas act appears behind him; mug1 look smiles, shrugs
+48 firas act botched quip
+49 mug1,mug2,mug3 act turn on Firas
+51 firas,fighting able elbow to the lead, uppercut to the right; mug1 body floored; mug2 act bails; mug3 body knocked off his feet by an uppercut; firas feel fumbles the joke
+52 mug1,mug2,mug3 act flee; firas act checks for more; mugwoman feel stunned
+53 mugwoman feel grateful
+54 firas act hides his eyes; firas,secretid use; firas,mugwoman bond asks her to keep the joke quiet
+56 firas,stealth able distracts her and dives behind a dumpster
+57 mugwoman feel wonders if it happened; mugwoman act walks away
+58 firas act reemerges; firas feel satisfied, "no credit taken"; firas,secretid use mystique kept
+59 firas,stealth limit no real way to vanish, so an Irish exit; firas feel finds this part awkward
+61 firas,radio use
+63 firas feel bragging
+64 ruth act queries the word
+65 firas act insists on "meted"
+67 firas feel flares; firas,radio use
+68 firas feel talking is the hard part
+69 ruth,firas bond humors him
+70 firas body unhurt
+71 catlady act cat stuck on a telephone pole; ruth act got the cat down; ruth,ordinary theme
+72 ruth fact callsign Nightingale; firas,ruth bond praise
+73 ruth,firas bond uses his first name on comms
+74 firas feel annoyed; firas,secretid use "No first names over comms"
+75 ruth,firas bond dinner plans; firas,armor1 use; clock when dinner tonight; ruth,firas setup dinner tonight
+76 firas feel embarrassed
+77 ruth,motto use
+78 firas,motto use; firas,ruth bond thanks her by name; firas,radio use
+38 mugwoman feel afraid
+50 mug1 feel confused
+55 mugwoman feel confused
+60 ruth,radio use
+62 ruth,radio use

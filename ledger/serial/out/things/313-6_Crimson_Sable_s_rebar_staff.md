@@ -1,0 +1,27 @@
+# 313-6 Crimson Sable's rebar staff
+
+Props, weapons: blunt and improvised.
+
+| Concept | Book 1 count |
+|---|---|
+| 110 Named | 2 |
+| 300 Uses ability | 2 |
+| 610 Used | 2 |
+
+## 110 Named
+
+11:29, 11:31
+
+## 300 Uses ability
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 313-6.1.11.300.001 | 11:25 | fluid successive strikes | Victor Hernandez, Hand to hand fighting |
+| 313-6.1.11.300.002 | 11:29 |  | Victor Hernandez, Hand to hand fighting |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 313-6.1.11.610.001 | 11:24 |  | Smoke grenades |
+| 313-6.1.11.610.002 | 11:31 | dropped |  |

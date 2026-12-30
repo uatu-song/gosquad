@@ -1,0 +1,82 @@
+@5-67 ahdia,firas;7-7 ruth;13-67 ruth
+5 ahdia,firas bond watches him breathe; clock when three hours watching; penthouse use guest bedroom
+6 ahdia feel uneasy, joking to herself
+7 ruth act checks vitals every twenty minutes; ruth,tablet use typing notes; ruth,cr7thread act documenting; clock when all night; ruth,medicine able
+8 firas body wakes, eyes blurry; ahdia look staring crossly; firas,ahdia bond; ahdia fact his older sister
+9 firas body groggy; firas act asks the time
+10 clock when afternoon
+11 firas body in a great deal of pain
+12 ahdia feel unamused
+13 ruth,firas bond takes his hand, tears; ruth feel relieved
+14 firas,ruth bond smiles, uses her callsign; ahdia,secretid setup hears "Nightingale"
+15 ahdia feel touched; ahdia act asks for the prognosis; ruth,firas bond
+16 firas body lost a lot of blood; ruth,transfusion use credits Ahdia
+17 ahdia body bandage near the pit of her elbow; firas,ahdia bond thanks her for the blood; ahdia fact always hard to read
+18 ahdia feel loses her temper; ahdia,instfail use points him to hospitals; transfusion use
+19 firas,ahdia bond she "were always the emergency plan"; firas fact planned for being wounded
+20 ruth act checks vitals; ruth,medicine able
+21 firasrecovery act 1.8 times normal repair; cr7 fact about 1.8 times normal rate; ruth,cr7thread act
+22 ahdia act asks if that's good
+23 ruth feel pride and terror; firasrecovery act stable in days, recovery in weeks; clock when weeks, maybe longer
+24 firas body winces; firas feel wants out
+25 ruth,firas bond orders him to bed; cr7 fact not a miracle cure; cr7 limit only speeds healing
+26 firas,squad bond worries for them
+27 ben fact has led the tactical side for years; ben,tactics able; clock when years
+28 firas feel stubborn; firas look jaw tightens; ahdia,firas bond knows that look; firas fact can't stand being told he can't
+29 firas,avoid use would die to prove it
+30 ahdia,firas bond asks him to listen; cr7 use "science fiction medicine"
+31 firas feel gives in, hating it
+32 ruth,tablet use taking notes
+33 ahdia act asks what she's writing
+34 ruth,cr7thread act proof of concept; ruth feel driven to prove it; clock when three years trying to prove it; ruth,worthy theme
+35 ahdia act asks what if he doesn't recover
+36 cr7 limit her equipment caps it; ruth,cr7thread setup needs better equipment
+37 ahdia,ruth bond hears "I did my best with what I had"; worthy theme "hoped it would be enough"
+38 ahdia feel recognizes the feeling; ahdia,worthy theme
+39 ahdia act asks why he would plan for this; ahdia,firasvig use
+40 ruth feel alarmed; firas,firasvig act begins to confess
+41 ahdia feel braces herself
+42 ruth act tries to stop it; ruth,secretid use
+43 firas act chooses to tell her; firas,ahdia bond; firas,secrets theme "she deserves to know"
+44 ruth act stands down
+45 ahdia feel worried
+46 firas body exhausted; firas act asks Ruth to tell it
+47 ruth,firas bond "sweetheart"
+48 firas feel an emptiness consuming him; firas,parkvictim act saves him; parkattackers act beat a man, break a bottle; firas body hurt hand; clock when a few years ago, after the school opened; park use; hospital use; firas,ordinary theme first rescue; firas,grief theme the void; firas,ruth bond first meeting
+49 firas body head gashed, then cracked ribs; clock when a week later, then a few weeks; ruth,firas bond; ruth,medicine able
+50 ruth,firas bond
+51 firas,ruth bond says he comes back to see her
+52 firas,ruth bond asks her out; ruth fact likes corny
+53 overlook use first date; firas,ruth bond picnic at sunset; clock when sunset; winebottle use; ruth feel happy
+54 overlookgang act surround them and demand a tax; overlookboss act does the talking; ruth feel frightened; firas act stands up to them; gangs fact terrorizing Caledonia; clock when the first date
+55 firas,fighting able uses their weight against them; ruth feel awed; firas look moves "like watching water move between rocks"
+56 ruth,winebottle use smashes one on the head; firas,ruth bond they fall in love; ruth act fights; firas,fighting able beats the gang in seconds; overlookgang act beaten
+57 ruth,firas bond inseparable since; ruth,armor1 use her idea; academy use; ruth,parkour able takes lessons; ruth,martialarts able learns; firas,martialarts able teaches after hours
+58 ruth act joins patrols; academy fact a recruiting station; squad,ordinary theme; clock when some time later; squad act recruits
+59 squad fact organized from reliable traceurs, works in shifts; squad act named and formed
+60 squad,secretid use codenames; clock when four years; squad,secrets theme; firas act introduced them all; rulesecret setup
+61 ruth fact codename Nightingale; ben,tess,victor,leah fact codenames; squad,secretid use don't know each other's names; squad act recently showed their faces
+62 firas fact never took a codename; rulesecret setup first and most important rule; firas,squad bond; firas,secrets theme
+63 ben fact ex-Marine, probably PTSD; tess fact depression; victor fact shares no reasons; leah fact anger issues; ben,tess,leah,ordinary theme patrol as an outlet; ben,marines bond; ben,fighting able; victor,secretid setup hides his reasons; ben,tess,leah body mental health
+64 ruth fact does it for the gunshot victims she couldn't save; ruleguns setup; ben fact argues for guns, never crosses the line; ruth,firas bond does it for him; ruth,patients act; ruleguns,nokill theme; ruth,nofix use
+65 ruth fact trained medic; ruth,medicine able; tess fact Ruth thinks she's an exotic dancer; tess fact bankrolls the squad hardest; squad fact mechanics and engineers; tess setup singles and footwear
+66 squad,ordinary theme mostly helping people; ruth,catlady use got her cat down; clock when last night; ruth,stealth able stashes gear; ruth feel grateful for quiet nights; ruth,armor1,belt use
+67 squad,gangs use; ruth feel "I feel really bad for them"
+say 48 ruth
+say 49 ruth
+say 52 ruth
+say 53 ruth
+say 54 ruth
+say 55 ruth
+say 56 ruth
+say 57 ruth
+say 58 ruth
+say 59 ruth
+say 60 ruth
+say 61 ruth
+say 62 ruth
+say 63 ruth
+say 64 ruth
+say 65 ruth
+say 66 ruth
+say 67 ruth

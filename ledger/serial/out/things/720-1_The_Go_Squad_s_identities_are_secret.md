@@ -1,0 +1,34 @@
+# 720-1 The Go Squad's identities are secret
+
+Story: secrets.
+
+| Concept | Book 1 count |
+|---|---|
+| 610 Used | 13 |
+| 630 Setup | 3 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 720-1.1.01.610.001 | 1:12 | footage too dark to prove anything | The Go Squad |
+| 720-1.1.01.610.002 | 1:15 |  | Firas Bacchus |
+| 720-1.1.01.610.003 | 1:35 |  | Firas Bacchus |
+| 720-1.1.01.610.004 | 1:54 |  | Firas Bacchus |
+| 720-1.1.01.610.005 | 1:58 | mystique kept | Firas Bacchus |
+| 720-1.1.01.610.006 | 1:74 | "No first names over comms" | Firas Bacchus |
+| 720-1.1.03.610.007 | 3:37 |  | Firas Bacchus |
+| 720-1.1.04.610.008 | 4:42 |  | Ruth Carter |
+| 720-1.1.04.610.009 | 4:60 | codenames | The Go Squad |
+| 720-1.1.04.610.010 | 4:61 | don't know each other's names | The Go Squad |
+| 720-1.1.08.610.011 | 8:23 |  | Ben Bukowski |
+| 720-1.1.10.610.012 | 10:50 | didn't know police knew of them | The Go Squad |
+| 720-1.1.11.610.013 | 11:13 |  | Leah Turner |
+
+## 630 Setup
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 720-1.1.04.630.001 | 4:14 | hears "Nightingale" | Ahdia Bacchus |
+| 720-1.1.04.630.002 | 4:63 | hides his reasons | Victor Hernandez |
+| 720-1.1.09.630.003 | 9:51 | Ruth calls her "Lea" | Leah Turner |

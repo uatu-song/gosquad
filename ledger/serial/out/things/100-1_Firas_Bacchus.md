@@ -1,0 +1,468 @@
+# 100-1 Firas Bacchus
+
+People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-FIRAS.
+
+| Concept | Book 1 count |
+|---|---|
+| 100 On the page | 6 |
+| 110 Named | 140 |
+| 200 Fact | 25 |
+| 210 Looks | 5 |
+| 220 Wears | 4 |
+| 230 Body | 40 |
+| 240 Mind | 37 |
+| 300 Uses ability | 17 |
+| 310 Ability limit | 1 |
+| 400 Speaks | 70 |
+| 500 Relationship | 72 |
+| 600 Acts | 50 |
+| 610 Used | 22 |
+| 620 Knows | 2 |
+| 630 Setup | 4 |
+| 800 Theme | 12 |
+
+## 100 On the page
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.100.001 | 1:17 | lines 17 to 78 |  |
+| 100-1.1.02.100.002 | 2:7 | lines 7 to 79 |  |
+| 100-1.1.02.100.003 | 2:80 | lines 80 to 97 |  |
+| 100-1.1.03.100.004 | 3:30 | lines 30 to 86 |  |
+| 100-1.1.04.100.005 | 4:5 | lines 5 to 67 |  |
+| 100-1.1.05.100.006 | 5:5 | lines 5 to 73 |  |
+
+## 110 Named
+
+1:14, 1:17, 1:18, 1:19, 1:20, 1:23, 1:27, 1:28, 1:29, 1:33, 1:35, 1:39, 1:40, 1:42, 1:47, 1:49, 1:51, 1:52, 1:54, 1:56, 1:58, 1:61, 1:65, 1:72, 1:73, 1:74, 1:76, 1:78, 2:8, 2:10, 2:19, 2:23, 2:25, 2:30, 2:31, 2:32, 2:33, 2:35, 2:36, 2:41, 2:47, 2:49, 2:52, 2:55, 2:70, 2:72, 2:74, 2:80, 2:81, 2:82, 2:84, 2:85, 2:86, 2:87, 2:89, 2:90, 2:92, 2:93, 2:94, 2:95, 2:97, 3:8, 3:9, 3:10, 3:13, 3:14, 3:20, 3:24, 3:27, 3:29, 3:30, 3:32, 3:33, 3:35, 3:39, 3:41, 3:42, 3:44, 3:46, 3:47, 3:51, 3:67, 3:69, 3:74, 3:81, 4:8, 4:10, 4:13, 4:14, 4:16, 4:17, 4:24, 4:28, 4:30, 4:40, 4:43, 4:46, 4:48, 4:54, 4:55, 4:56, 4:60, 4:62, 4:64, 4:65, 5:7, 5:8, 5:10, 5:12, 5:14, 5:17, 5:20, 5:34, 5:38, 5:39, 5:43, 5:45, 5:46, 5:52, 5:58, 5:59, 5:63, 5:69, 5:70, 5:72, 5:78, 6:7, 6:8, 6:33, 6:35, 6:40, 9:13, 9:18, 9:29, 9:30, 9:35, 9:40, 9:54, 11:7, 11:8
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.200.001 | 1:17 | no enhanced senses |  |
+| 100-1.1.01.200.002 | 1:26 | freerunning since he was a young boy |  |
+| 100-1.1.01.200.003 | 1:27 | owns the Parkour Instructional School |  |
+| 100-1.1.01.200.004 | 1:44 | 64th engagement |  |
+| 100-1.1.02.200.005 | 2:8 | six years old |  |
+| 100-1.1.02.200.006 | 2:30 | always faster |  |
+| 100-1.1.02.200.007 | 2:41 | needs to learn to solve problems himself |  |
+| 100-1.1.02.200.008 | 2:91 | faster than her |  |
+| 100-1.1.02.200.009 | 2:92 | runs at top speed to escape consequences |  |
+| 100-1.1.03.200.010 | 3:9 | started the freerunning school with his inheritance |  |
+| 100-1.1.03.200.011 | 3:10 | responsible, serious, disciplined |  |
+| 100-1.1.03.200.012 | 3:18 | punctual and considerate |  |
+| 100-1.1.03.200.013 | 3:27 | reluctant to come to her place |  |
+| 100-1.1.03.200.014 | 3:43 | gym rat, professional parkour athlete, gentle soul |  |
+| 100-1.1.03.200.015 | 3:45 | money almost impossible to exhaust | Ahdia Bacchus |
+| 100-1.1.03.200.016 | 3:81 | share a blood type | Ahdia Bacchus |
+| 100-1.1.04.200.017 | 4:19 | planned for being wounded |  |
+| 100-1.1.04.200.018 | 4:28 | can't stand being told he can't |  |
+| 100-1.1.04.200.019 | 4:62 | never took a codename |  |
+| 100-1.1.05.200.020 | 5:10 | started the business to cope |  |
+| 100-1.1.05.200.021 | 5:47 | the leader |  |
+| 100-1.1.05.200.022 | 5:75 | the lives they'd have had: engineer, parkour competitor | Ahdia Bacchus |
+| 100-1.1.09.200.023 | 9:18 | trained them in the dark to move as one | The Go Squad |
+| 100-1.1.09.200.024 | 9:29 | spent his life honing the training |  |
+| 100-1.1.11.200.025 | 11:7 | his idea |  |
+
+## 210 Looks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.210.001 | 1:35 | all black tactical gear, Lycra ski mask and gloves |  |
+| 100-1.1.02.210.002 | 2:31 | small hands |  |
+| 100-1.1.03.210.003 | 3:33 | black tactical gear |  |
+| 100-1.1.04.210.004 | 4:28 | jaw tightens |  |
+| 100-1.1.04.210.005 | 4:55 | moves "like watching water move between rocks" |  |
+
+## 220 Wears
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.220.001 | 1:17 | pulls it on | Firas's ski mask |
+| 100-1.1.01.220.002 | 1:35 | all black, no cape, no markings | Firas's black tactical body armor, Firas's ski mask, The utility belts |
+| 100-1.1.03.220.003 | 3:33 |  | Firas's black tactical body armor |
+| 100-1.1.05.220.004 | 5:24 | changes into it | Firas's black tactical body armor |
+
+## 230 Body
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.230.001 | 1:27 | heart races, not winded |  |
+| 100-1.1.01.230.002 | 1:28 | breathing heavily |  |
+| 100-1.1.01.230.003 | 1:44 | mild shake, legs shook badly the first time |  |
+| 100-1.1.01.230.004 | 1:70 | unhurt |  |
+| 100-1.1.02.230.005 | 2:72 | falls asleep |  |
+| 100-1.1.03.230.006 | 3:27 | bleeding |  |
+| 100-1.1.03.230.007 | 3:30 | gripping his midsection on the bathroom floor |  |
+| 100-1.1.03.230.008 | 3:31 | weak |  |
+| 100-1.1.03.230.009 | 3:35 | wincing, breathing hard |  |
+| 100-1.1.03.230.010 | 3:37 | groans |  |
+| 100-1.1.03.230.011 | 3:39 | loses consciousness |  |
+| 100-1.1.03.230.012 | 3:40 | slumps |  |
+| 100-1.1.03.230.013 | 3:41 | unresponsive |  |
+| 100-1.1.03.230.014 | 3:47 | bleeding badly |  |
+| 100-1.1.03.230.015 | 3:54 | bleeding |  |
+| 100-1.1.03.230.016 | 3:56 | damage extensive |  |
+| 100-1.1.03.230.017 | 3:67 | pale, barely breathing |  |
+| 100-1.1.03.230.018 | 3:68 | blood loss severe, shutting down |  |
+| 100-1.1.03.230.019 | 3:74 | breathing shallow but steady |  |
+| 100-1.1.03.230.020 | 3:76 | vitals uncertain |  |
+| 100-1.1.03.230.021 | 3:81 | needs blood |  |
+| 100-1.1.03.230.022 | 3:84 | stable |  |
+| 100-1.1.03.230.023 | 3:86 | alive |  |
+| 100-1.1.04.230.024 | 4:8 | wakes, eyes blurry |  |
+| 100-1.1.04.230.025 | 4:9 | groggy |  |
+| 100-1.1.04.230.026 | 4:11 | in a great deal of pain |  |
+| 100-1.1.04.230.027 | 4:16 | lost a lot of blood |  |
+| 100-1.1.04.230.028 | 4:24 | winces |  |
+| 100-1.1.04.230.029 | 4:46 | exhausted |  |
+| 100-1.1.04.230.030 | 4:48 | hurt hand |  |
+| 100-1.1.04.230.031 | 4:49 | head gashed, then cracked ribs |  |
+| 100-1.1.05.230.032 | 5:7 | gunshot to the stomach |  |
+| 100-1.1.05.230.033 | 5:8 |  |  |
+| 100-1.1.05.230.034 | 5:10 | couldn't eat or sleep |  |
+| 100-1.1.05.230.035 | 5:14 | hurts to laugh |  |
+| 100-1.1.05.230.036 | 5:36 | falls through the glass; shotgun blast to the armor |  |
+| 100-1.1.05.230.037 | 5:37 | internal damage, organs uncertain |  |
+| 100-1.1.05.230.038 | 5:56 | color back |  |
+| 100-1.1.05.230.039 | 5:67 | pain |  |
+| 100-1.1.05.230.040 | 5:70 | in pain, stitches |  |
+
+## 240 Mind
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.240.001 | 1:14 | hates the name |  |
+| 100-1.1.01.240.002 | 1:20 | loves radio jargon |  |
+| 100-1.1.01.240.003 | 1:23 | eager |  |
+| 100-1.1.01.240.004 | 1:24 | almost loves this part |  |
+| 100-1.1.01.240.005 | 1:30 | "Just feeling it tonight" |  |
+| 100-1.1.01.240.006 | 1:35 | wants no name, "I'm just me" |  |
+| 100-1.1.01.240.007 | 1:36 | imagines Batman and Daredevil |  |
+| 100-1.1.01.240.008 | 1:51 | fumbles the joke |  |
+| 100-1.1.01.240.009 | 1:58 | satisfied, "no credit taken" |  |
+| 100-1.1.01.240.010 | 1:59 | finds this part awkward |  |
+| 100-1.1.01.240.011 | 1:63 | bragging |  |
+| 100-1.1.01.240.012 | 1:67 | flares |  |
+| 100-1.1.01.240.013 | 1:68 | talking is the hard part |  |
+| 100-1.1.01.240.014 | 1:74 | annoyed |  |
+| 100-1.1.01.240.015 | 1:76 | embarrassed |  |
+| 100-1.1.02.240.016 | 2:8 | ecstatic to come | Ahdia Bacchus |
+| 100-1.1.02.240.017 | 2:10 | enthralled by their parents | Ahdia Bacchus |
+| 100-1.1.02.240.018 | 2:19 | love listening to him | Ahdia Bacchus |
+| 100-1.1.02.240.019 | 2:23 | eager | Ahdia Bacchus |
+| 100-1.1.02.240.020 | 2:25 | excited |  |
+| 100-1.1.02.240.021 | 2:31 | frustrated |  |
+| 100-1.1.02.240.022 | 2:47 | proud |  |
+| 100-1.1.02.240.023 | 2:49 | beams |  |
+| 100-1.1.02.240.024 | 2:52 | entranced | Ahdia Bacchus |
+| 100-1.1.02.240.025 | 2:55 | let down |  |
+| 100-1.1.02.240.026 | 2:59 | gasp | Ahdia Bacchus |
+| 100-1.1.04.240.027 | 4:24 | wants out |  |
+| 100-1.1.04.240.028 | 4:28 | stubborn |  |
+| 100-1.1.04.240.029 | 4:31 | gives in, hating it |  |
+| 100-1.1.04.240.030 | 4:48 | an emptiness consuming him |  |
+| 100-1.1.05.240.031 | 5:8 | sheepish |  |
+| 100-1.1.05.240.032 | 5:10 | was near suicide |  |
+| 100-1.1.05.240.033 | 5:17 | ashamed |  |
+| 100-1.1.05.240.034 | 5:20 | knows he was wrong |  |
+| 100-1.1.05.240.035 | 5:34 | blank |  |
+| 100-1.1.05.240.036 | 5:36 | dumbfounded by it |  |
+| 100-1.1.05.240.037 | 5:47 | can't sit still |  |
+
+## 300 Uses ability
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.300.001 | 1:20 |  | Radio jargon |
+| 100-1.1.01.300.002 | 1:25 | wall run, kong vault, lache, diveroll across the rooftops | Parkour and freerunning |
+| 100-1.1.01.300.003 | 1:26 | could do it blindfolded | Parkour and freerunning |
+| 100-1.1.01.300.004 | 1:27 |  | Parkour and freerunning |
+| 100-1.1.01.300.005 | 1:39 | fire escape descent; hides behind the corner | Parkour and freerunning, Stealth and disappearing |
+| 100-1.1.01.300.006 | 1:42 | behind a dumpster | Stealth and disappearing |
+| 100-1.1.01.300.007 | 1:51 | elbow to the lead, uppercut to the right | Hand to hand fighting |
+| 100-1.1.01.300.008 | 1:56 | distracts her and dives behind a dumpster | Stealth and disappearing |
+| 100-1.1.02.300.009 | 2:82 | good at hiding; off like a shot | Stealth and disappearing, Parkour and freerunning |
+| 100-1.1.02.300.010 | 2:92 |  | Parkour and freerunning |
+| 100-1.1.03.300.011 | 3:9 |  | Parkour and freerunning |
+| 100-1.1.04.300.012 | 4:55 | uses their weight against them | Hand to hand fighting |
+| 100-1.1.04.300.013 | 4:56 | beats the gang in seconds | Hand to hand fighting |
+| 100-1.1.04.300.014 | 4:57 | teaches after hours | Krav Maga and judo |
+| 100-1.1.05.300.015 | 5:14 |  | Stealth and disappearing |
+| 100-1.1.05.300.016 | 5:24 |  | Stealth and disappearing |
+| 100-1.1.05.300.017 | 5:36 | catwalk run, kash vault, wall run, pop vault | Parkour and freerunning |
+
+## 310 Ability limit
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.310.001 | 1:59 | no real way to vanish, so an Irish exit | Stealth and disappearing |
+
+## 400 Speaks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.400.001 | 1:15 | We're supposed to be secret. |  |
+| 100-1.1.01.400.002 | 1:18 | This is Rogue leader. Radio check-check, cop-copy, |  |
+| 100-1.1.01.400.003 | 1:21 | I'm on the rooftop on State and Telegraph. Any action on the waves ton |  |
+| 100-1.1.01.400.004 | 1:23 | Loud copy, |  |
+| 100-1.1.01.400.005 | 1:28 | This is Rogue leader, |  |
+| 100-1.1.01.400.006 | 1:30 | Just feeling it tonight, I guess, |  |
+| 100-1.1.01.400.007 | 1:32 | What's the event? |  |
+| 100-1.1.01.400.008 | 1:34 | Just wanted to know the type of crowd to expect. |  |
+| 100-1.1.01.400.009 | 1:40 | This is Rogue leader, assault in progress. Alley of Renata's Bakery on |  |
+| 100-1.1.01.400.010 | 1:48 | This ain't Burger King, |  |
+| 100-1.1.01.400.011 | 1:51 | You know. You said, 'Have it your way,' |  |
+| 100-1.1.01.400.012 | 1:54 | Don't thank me, |  |
+| 100-1.1.01.400.013 | 1:56 | What's that? |  |
+| 100-1.1.01.400.014 | 1:61 | Go for Rogue leader, |  |
+| 100-1.1.01.400.015 | 1:63 | Justice has been meted, |  |
+| 100-1.1.01.400.016 | 1:65 | Meted, |  |
+| 100-1.1.01.400.017 | 1:67 | No, 'meted.' Look it up, |  |
+| 100-1.1.01.400.018 | 1:70 | More than, |  |
+| 100-1.1.01.400.019 | 1:72 | You've earned it, Nightingale, |  |
+| 100-1.1.01.400.020 | 1:74 | No first names over comms. |  |
+| 100-1.1.01.400.021 | 1:76 | Aright, aright, |  |
+| 100-1.1.01.400.022 | 1:78 | No better time, |  |
+| 100-1.1.02.400.023 | 2:25 | Pancakes! |  |
+| 100-1.1.02.400.024 | 2:33 | I got it! |  |
+| 100-1.1.02.400.025 | 2:36 | Okay! |  |
+| 100-1.1.02.400.026 | 2:55 | A hole? |  |
+| 100-1.1.02.400.027 | 2:70 | She heard you talking about it on the phone the other day to the perso |  |
+| 100-1.1.02.400.028 | 2:90 | You thought you were the chosen one, didn't you? |  |
+| 100-1.1.02.400.029 | 2:95 | Get off me! |  |
+| 100-1.1.02.400.030 | 2:97 | No, Ahdia, stop, |  |
+| 100-1.1.03.400.031 | 3:31 | Hey, sis, |  |
+| 100-1.1.03.400.032 | 3:35 | Can we . . . |  |
+| 100-1.1.03.400.033 | 3:37 | No! |  |
+| 100-1.1.03.400.034 | 3:39 | Ruth. Please . . . no hospital . . . |  |
+| 100-1.1.04.400.035 | 4:9 | Hey, Ahdia, |  |
+| 100-1.1.04.400.036 | 4:11 | Not bad. Been better, I suppose. |  |
+| 100-1.1.04.400.037 | 4:14 | Hey, Nightingale, |  |
+| 100-1.1.04.400.038 | 4:17 | Thanks for the blood. |  |
+| 100-1.1.04.400.039 | 4:19 | Yeah, well, |  |
+| 100-1.1.04.400.040 | 4:24 | Weeks? I need to— |  |
+| 100-1.1.04.400.041 | 4:26 | But the team— |  |
+| 100-1.1.04.400.042 | 4:40 | Because . . . |  |
+| 100-1.1.04.400.043 | 4:43 | No, |  |
+| 100-1.1.04.400.044 | 4:46 | Ruth, can you please? I'm really exhausted. |  |
+| 100-1.1.04.400.045 | 4:51 | Or I'm just getting into accidents so I can come back and see you. |  |
+| 100-1.1.05.400.046 | 5:8 | Shotgun, actually, |  |
+| 100-1.1.05.400.047 | 5:10 | Look, Ahdia, |  |
+| 100-1.1.05.400.048 | 5:12 | I wasn't planning on going out on patrol last night. I had the night b |  |
+| 100-1.1.05.400.049 | 5:14 | Don't make me laugh. Anyway, I was on my way when I was passing the Na |  |
+| 100-1.1.05.400.050 | 5:17 | Yeah . . . |  |
+| 100-1.1.05.400.051 | 5:20 | Yes, I know. I should have done a lot of things differently. |  |
+| 100-1.1.05.400.052 | 5:22 | I know, |  |
+| 100-1.1.05.400.053 | 5:24 | As the truck was pulling away, I hopped on the back and rode it all th |  |
+| 100-1.1.05.400.054 | 5:27 | I made it to the roof of the warehouse they pulled him into and peeked |  |
+| 100-1.1.05.400.055 | 5:29 | The one and only, |  |
+| 100-1.1.05.400.056 | 5:32 | Exactly. When I saw it was him staring down a trembling . . . I don't  |  |
+| 100-1.1.05.400.057 | 5:34 | It was like . . . like I could see all sides of it, even though I was  |  |
+| 100-1.1.05.400.058 | 5:36 | No, |  |
+| 100-1.1.05.400.059 | 5:39 | What? |  |
+| 100-1.1.05.400.060 | 5:41 | That's . . . bad? |  |
+| 100-1.1.05.400.061 | 5:43 | How long? |  |
+| 100-1.1.05.400.062 | 5:45 | The team— |  |
+| 100-1.1.05.400.063 | 5:48 | There's nothing you can do? |  |
+| 100-1.1.05.400.064 | 5:52 | You saved my life. That's enough. |  |
+| 100-1.1.05.400.065 | 5:55 | I'm fine. I'm going to be okay. |  |
+| 100-1.1.05.400.066 | 5:59 | Sis . . . |  |
+| 100-1.1.05.400.067 | 5:63 | And sitting in your penthouse all day every day is doing anybody any g |  |
+| 100-1.1.05.400.068 | 5:65 | At least we're out there doing something with our lives instead of cou |  |
+| 100-1.1.05.400.069 | 5:67 | All you do is waste time feeling bad for yourself that our parents are |  |
+| 100-1.1.05.400.070 | 5:72 | Where are you going? |  |
+
+## 500 Relationship
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.500.001 | 1:14 | at odds over the name | The Go Squad |
+| 100-1.1.01.500.002 | 1:15 | argues against it in team meetings | The Go Squad |
+| 100-1.1.01.500.003 | 1:20 | he makes them learn it | The Go Squad |
+| 100-1.1.01.500.004 | 1:29 | teases his mood | Ruth Carter |
+| 100-1.1.01.500.005 | 1:41 | "Be careful" | Ruth Carter |
+| 100-1.1.01.500.006 | 1:54 | asks her to keep the joke quiet | The mugged woman |
+| 100-1.1.01.500.007 | 1:69 | humors him | Ruth Carter |
+| 100-1.1.01.500.008 | 1:72 | praise | Ruth Carter |
+| 100-1.1.01.500.009 | 1:73 | uses his first name on comms | Ruth Carter |
+| 100-1.1.01.500.010 | 1:75 | dinner plans | Ruth Carter |
+| 100-1.1.01.500.011 | 1:78 | thanks her by name | Ruth Carter |
+| 100-1.1.02.500.012 | 2:17 | "my king and queen" | Faraz Bacchus, Ahdia Bacchus |
+| 100-1.1.02.500.013 | 2:22 |  | Faraz Bacchus, Ahdia Bacchus |
+| 100-1.1.02.500.014 | 2:32 |  | Ahdia Bacchus |
+| 100-1.1.02.500.015 | 2:33 | doesn't notice her help | Ahdia Bacchus |
+| 100-1.1.02.500.016 | 2:40 | didn't want him to feel bad | Ahdia Bacchus |
+| 100-1.1.02.500.017 | 2:47 | examines each stick | Faraz Bacchus |
+| 100-1.1.02.500.018 | 2:48 | praise | Faraz Bacchus |
+| 100-1.1.02.500.019 | 2:74 | carries him to bed | Naima Bacchus |
+| 100-1.1.02.500.020 | 2:89 | pranks her | Ahdia Bacchus |
+| 100-1.1.03.500.021 | 3:7 | his girlfriend | Ruth Carter |
+| 100-1.1.03.500.022 | 3:9 | envies and respects him | Ahdia Bacchus |
+| 100-1.1.03.500.023 | 3:19 | defends him | Ruth Carter |
+| 100-1.1.03.500.024 | 3:31 | "Long time." | Ahdia Bacchus |
+| 100-1.1.03.500.025 | 3:36 | "baby bro" | Ahdia Bacchus |
+| 100-1.1.03.500.026 | 3:43 |  | Ahdia Bacchus |
+| 100-1.1.03.500.027 | 3:44 | dodged his invites | Ahdia Bacchus |
+| 100-1.1.03.500.028 | 3:73 | "experimented on my boyfriend without his consent" | Ruth Carter |
+| 100-1.1.03.500.029 | 3:82 | gives him blood | Ahdia Bacchus |
+| 100-1.1.04.500.030 | 4:5 | watches him breathe | Ahdia Bacchus |
+| 100-1.1.04.500.031 | 4:8 |  | Ahdia Bacchus |
+| 100-1.1.04.500.032 | 4:13 | takes his hand, tears | Ruth Carter |
+| 100-1.1.04.500.033 | 4:14 | smiles, uses her callsign | Ruth Carter |
+| 100-1.1.04.500.034 | 4:15 |  | Ruth Carter |
+| 100-1.1.04.500.035 | 4:17 | thanks her for the blood | Ahdia Bacchus |
+| 100-1.1.04.500.036 | 4:19 | she "were always the emergency plan" | Ahdia Bacchus |
+| 100-1.1.04.500.037 | 4:25 | orders him to bed | Ruth Carter |
+| 100-1.1.04.500.038 | 4:26 | worries for them | The Go Squad |
+| 100-1.1.04.500.039 | 4:28 | knows that look | Ahdia Bacchus |
+| 100-1.1.04.500.040 | 4:30 | asks him to listen | Ahdia Bacchus |
+| 100-1.1.04.500.041 | 4:43 |  | Ahdia Bacchus |
+| 100-1.1.04.500.042 | 4:47 | "sweetheart" | Ruth Carter |
+| 100-1.1.04.500.043 | 4:48 | first meeting | Ruth Carter |
+| 100-1.1.04.500.044 | 4:49 |  | Ruth Carter |
+| 100-1.1.04.500.045 | 4:50 |  | Ruth Carter |
+| 100-1.1.04.500.046 | 4:51 | says he comes back to see her | Ruth Carter |
+| 100-1.1.04.500.047 | 4:52 | asks her out | Ruth Carter |
+| 100-1.1.04.500.048 | 4:53 | picnic at sunset | Ruth Carter |
+| 100-1.1.04.500.049 | 4:56 | they fall in love | Ruth Carter |
+| 100-1.1.04.500.050 | 4:57 | inseparable since | Ruth Carter |
+| 100-1.1.04.500.051 | 4:62 |  | The Go Squad |
+| 100-1.1.04.500.052 | 4:64 | does it for him | Ruth Carter |
+| 100-1.1.05.500.053 | 5:11 |  | Ahdia Bacchus |
+| 100-1.1.05.500.054 | 5:12 | had looked forward to seeing her | Ahdia Bacchus |
+| 100-1.1.05.500.055 | 5:16 | disappointed | Ruth Carter |
+| 100-1.1.05.500.056 | 5:21 | "You should have called!" | Ruth Carter |
+| 100-1.1.05.500.057 | 5:25 | angry about the armor | Ruth Carter |
+| 100-1.1.05.500.058 | 5:26 | knows he can't help himself | Ruth Carter |
+| 100-1.1.05.500.059 | 5:45 | worries for them | The Go Squad |
+| 100-1.1.05.500.060 | 5:46 | "You built a good team" | The Go Squad |
+| 100-1.1.05.500.061 | 5:47 | watches him struggle | Ahdia Bacchus |
+| 100-1.1.05.500.062 | 5:51 |  | Ruth Carter |
+| 100-1.1.05.500.063 | 5:52 | "That's enough." | Ruth Carter |
+| 100-1.1.05.500.064 | 5:55 | squeezes her hand | Ruth Carter |
+| 100-1.1.05.500.065 | 5:62 | rebukes them | Ahdia Bacchus, Ruth Carter |
+| 100-1.1.05.500.066 | 5:63 | throws her isolation back | Ahdia Bacchus |
+| 100-1.1.05.500.067 | 5:65 |  | Ahdia Bacchus |
+| 100-1.1.05.500.068 | 5:67 |  | Ahdia Bacchus |
+| 100-1.1.05.500.069 | 5:68 | fight | Ahdia Bacchus |
+| 100-1.1.06.500.070 | 6:8 |  | Ahdia Bacchus |
+| 100-1.1.09.500.071 | 9:36 | worried | Ruth Carter |
+| 100-1.1.11.500.072 | 11:7 | had thought it paranoid | Leah Turner |
+
+## 600 Acts
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.600.001 | 1:24 | heads for Little Poland |  |
+| 100-1.1.01.600.002 | 1:27 | eats lunch in Little Poland by day |  |
+| 100-1.1.01.600.003 | 1:32 | asks about the event |  |
+| 100-1.1.01.600.004 | 1:34 | wants to know the crowd |  |
+| 100-1.1.01.600.005 | 1:37 | snaps to standing |  |
+| 100-1.1.01.600.006 | 1:40 | reports the assault |  |
+| 100-1.1.01.600.007 | 1:47 | appears behind him |  |
+| 100-1.1.01.600.008 | 1:48 | botched quip |  |
+| 100-1.1.01.600.009 | 1:52 | checks for more |  |
+| 100-1.1.01.600.010 | 1:54 | hides his eyes |  |
+| 100-1.1.01.600.011 | 1:58 | reemerges |  |
+| 100-1.1.01.600.012 | 1:65 | insists on "meted" |  |
+| 100-1.1.02.600.013 | 2:5 | allowed to come | Ahdia Bacchus |
+| 100-1.1.02.600.014 | 2:28 | eye the bags | Ahdia Bacchus |
+| 100-1.1.02.600.015 | 2:33 | thinks he did it alone |  |
+| 100-1.1.02.600.016 | 2:36 | go for kindling | Faraz Bacchus |
+| 100-1.1.02.600.017 | 2:47 | return with kindling | Faraz Bacchus |
+| 100-1.1.02.600.018 | 2:70 | explains |  |
+| 100-1.1.02.600.019 | 2:80 | play in the woods | Ahdia Bacchus |
+| 100-1.1.02.600.020 | 2:81 | play red light, green light; freezes for the game | Ahdia Bacchus |
+| 100-1.1.02.600.021 | 2:82 | hide and seek | Ahdia Bacchus |
+| 100-1.1.02.600.022 | 2:83 | stands as if frozen mid-stride |  |
+| 100-1.1.02.600.023 | 2:85 | does not move or breathe |  |
+| 100-1.1.02.600.024 | 2:87 | does not answer |  |
+| 100-1.1.02.600.025 | 2:88 | jabs her |  |
+| 100-1.1.02.600.026 | 2:94 | stands still |  |
+| 100-1.1.02.600.027 | 2:95 | shoves her off |  |
+| 100-1.1.02.600.028 | 2:97 | finds the parents gone | The parents' disappearance in Montana |
+| 100-1.1.03.600.029 | 3:10 | does not show |  |
+| 100-1.1.03.600.030 | 3:15 | running late |  |
+| 100-1.1.03.600.031 | 3:35 | asks for Ruth |  |
+| 100-1.1.03.600.032 | 3:37 | refuses the hospital |  |
+| 100-1.1.03.600.033 | 3:51 | moved to the guest bedroom |  |
+| 100-1.1.03.600.034 | 3:69 | first human given CR-7 |  |
+| 100-1.1.04.600.035 | 4:9 | asks the time |  |
+| 100-1.1.04.600.036 | 4:40 | begins to confess | Firas is a vigilante |
+| 100-1.1.04.600.037 | 4:43 | chooses to tell her |  |
+| 100-1.1.04.600.038 | 4:46 | asks Ruth to tell it |  |
+| 100-1.1.04.600.039 | 4:48 | saves him | The person beaten in the park |
+| 100-1.1.04.600.040 | 4:54 | stands up to them |  |
+| 100-1.1.04.600.041 | 4:60 | introduced them all |  |
+| 100-1.1.05.600.042 | 5:12 | wasn't going to patrol |  |
+| 100-1.1.05.600.043 | 5:16 | followed the truck |  |
+| 100-1.1.05.600.044 | 5:22 | meant it as recon |  |
+| 100-1.1.05.600.045 | 5:29 | confirms it |  |
+| 100-1.1.05.600.046 | 5:39 | notices her worry |  |
+| 100-1.1.05.600.047 | 5:43 | asks how long |  |
+| 100-1.1.05.600.048 | 5:48 | asks if there's nothing more |  |
+| 100-1.1.05.600.049 | 5:59 | tries to calm her |  |
+| 100-1.1.05.600.050 | 5:72 | calls after her |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.610.001 | 1:15 |  | The Go Squad's identities are secret |
+| 100-1.1.01.610.002 | 1:17 | bought at a pawn shop | Firas's phone, Police scanner |
+| 100-1.1.01.610.003 | 1:18 |  | The squad's ham radios |
+| 100-1.1.01.610.004 | 1:21 |  | State and Telegraph rooftop |
+| 100-1.1.01.610.005 | 1:23 |  | The squad's ham radios, The utility belts |
+| 100-1.1.01.610.006 | 1:28 |  | The squad's ham radios |
+| 100-1.1.01.610.007 | 1:35 |  | The Go Squad's identities are secret |
+| 100-1.1.01.610.008 | 1:40 |  | The squad's ham radios |
+| 100-1.1.01.610.009 | 1:54 |  | The Go Squad's identities are secret |
+| 100-1.1.01.610.010 | 1:58 | mystique kept | The Go Squad's identities are secret |
+| 100-1.1.01.610.011 | 1:61 |  | The squad's ham radios |
+| 100-1.1.01.610.012 | 1:67 |  | The squad's ham radios |
+| 100-1.1.01.610.013 | 1:74 | "No first names over comms" | The Go Squad's identities are secret |
+| 100-1.1.01.610.014 | 1:75 |  | Firas's black tactical body armor |
+| 100-1.1.01.610.015 | 1:78 |  | "No better place, no better time", The squad's ham radios |
+| 100-1.1.02.610.016 | 2:31 | fumbles the poles | The tent and sleeping bags |
+| 100-1.1.02.610.017 | 2:90 | teases her as the chosen one | The chosen one of the legend |
+| 100-1.1.03.610.018 | 3:37 |  | The Go Squad's identities are secret |
+| 100-1.1.04.610.019 | 4:29 | would die to prove it | Avoidance vs action |
+| 100-1.1.05.610.020 | 5:24 | rides the back to the docks | The truck at the museum |
+| 100-1.1.05.610.021 | 5:27 |  | Firas's binoculars |
+| 100-1.1.06.610.022 | 6:8 |  | Parkour and freerunning |
+
+## 620 Knows
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.05.620.001 | 5:27 | it was Kain |  |
+| 100-1.1.09.620.002 | 9:13 | saw it before the rooftops |  |
+
+## 630 Setup
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.630.001 | 1:75 | dinner tonight | Ruth Carter |
+| 100-1.1.02.630.002 | 2:81 | standing frozen | Time power |
+| 100-1.1.02.630.003 | 2:85 | looks frozen in time | Time power |
+| 100-1.1.03.630.004 | 3:82 | shared blood | Ahdia Bacchus |
+
+## 800 Theme
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.800.001 | 1:14 | shadows and rumors | Secrets and their cost |
+| 100-1.1.01.800.002 | 1:44 | acts through the fear | Avoidance vs action |
+| 100-1.1.02.800.003 | 2:92 | running from consequences | Avoidance vs action |
+| 100-1.1.03.800.004 | 3:9 | moved on | Grief and how to carry it |
+| 100-1.1.03.800.005 | 3:37 | "No hospital" | Secrets and their cost |
+| 100-1.1.04.800.006 | 4:43 | "she deserves to know" | Secrets and their cost |
+| 100-1.1.04.800.007 | 4:48 | first rescue; the void | Ordinary people choosing to act, Grief and how to carry it |
+| 100-1.1.04.800.008 | 4:62 |  | Secrets and their cost |
+| 100-1.1.05.800.009 | 5:10 | couldn't eat or sleep after the parents | Grief and how to carry it |
+| 100-1.1.05.800.010 | 5:22 | didn't tell her | Secrets and their cost |
+| 100-1.1.05.800.011 | 5:65 | "At least we're out there doing something" | Avoidance vs action |
+| 100-1.1.05.800.012 | 5:67 | "When are you going to let go" | Ahdia Bacchus, Grief and how to carry it |

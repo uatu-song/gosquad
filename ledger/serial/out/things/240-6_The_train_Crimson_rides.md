@@ -1,0 +1,13 @@
+# 240-6 The train Crimson rides
+
+Tech: vehicles.
+
+| Concept | Book 1 count |
+|---|---|
+| 610 Used | 1 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 240-6.1.10.610.001 | 10:48 | riding on top of it | Victor Hernandez |

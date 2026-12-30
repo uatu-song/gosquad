@@ -1,0 +1,72 @@
+@5-29 ahdia,ruth,whguard;26-71 kainsmen;31-36 ahdia,naima;38-71 ahdia,ruth;30-30 pistolwhip;41-71 kain;50-52 coatrack;54-71 ben;56-71 tess,victor,leah;64-64 breakerthug;65-65 flippedguard;66-66 smashed1,smashed2
+say 6 whguard
+say 9 whguard
+say 10 whguard
+say 56 tess,victor,leah
+5 ahdia,ruth act raise their hands; ahdia feel denial over panic; seed use
+6 whguard act questions them
+7 whguard look stocky, black blazer, gray turtleneck, crewcut; ahdia feel jokes to herself
+8 ruth act bluffs
+9 whguard look too much Fahrenheit cologne
+10 whguard,guardradio use calls it in
+11 ahdia feel calms herself with fake store names
+12 ruth act signals her; ahdia feel calms herself with fake store names
+13 ahdia feel fake store names
+14 ruth act motions at the crate; crate use
+15 ahdia feel fake store names
+16 ahdia feel panic
+17 ahdia feel fake store names
+18 ruth,fighting able steps inside the line of fire; whguard act distracted by his radio; guardradio use
+19 ahdia feel fake store names
+20 ahdia act hides behind the crate; crate use
+21 ahdia feel fake store names
+22 ruth,fighting able breaks his elbow, elbows his head, throws him; whguard,gun1 use fires; whguard body broken elbow, unconscious
+23 ruth,parkour able catpass over the crate; ruth know backup is coming; crate use
+24 ahdia,ahdiashot act hit in the chest through the crate; ahdia body bullet to the chest; ruth body speaks weakly; crate use
+25 ahdia body in shock, blood on her hands; ruth feel defeated
+26 kainsmen act file in; kainsmen look dressed alike
+27 ruth act wants out; ahdia body fading fast
+28 ahdia body vision closing in; ahdiashot setup the light gets brighter
+29 ahdia body slumps over
+30 pistolwhip,pistolbutt use hits Ruth; ruth body struck in the back of the head; ahdia body passes out
+31 naima,kitchen_dream act calls her "Ahdi"; naima,ahdia bond
+32 ahdia feel unsure
+33 kitchen_dream,bacchushome use; bacchushome fact Caledonia suburbs, lived there from birth
+34 naima act calls her to dinner
+35 kitchen_dream look couscous with dried fruit, fresh bagita; ahdia,naima,grief theme; naima fact baked and cooked her own recipes
+36 naima look warm smile, apron; ahdia,naima bond; ahdia,grief theme alive as in memory
+37 ahdia body ears ringing
+38 ahdia body wakes
+39 warehouse look vast, dim, dusty; ruth body arms tied, kneeling; kainsmen,dockguns use surround her; ropes use Ruth's bonds
+40 ahdia,ahdiadead act left for dead; kainsmen act
+41 kain act mocks them; kain,kainknows know of the "boy wonder"
+42 kain look rotund, stubby ringed fists, three-piece gray suit, black shirt, "hair-hat"; kain,rings,kainsuit wear
+43 kain act first appears in person
+44 ruth feel snark, unwavering
+45 kain act grabs her chin
+46 ruth act stays quiet
+47 kain,rings use backhands her; ruth body spits blood; ruth feel teasing
+48 ruth act threatens him with voters; kaincampaign use; ruth know he is Kain
+49 kain act threatens to kill her; kain,impunity theme
+50 kain,pipe use tests its weight; coatrack act hands him the pipe, holds his blazer; kain,kainsuit wear takes off the blazer
+51 kain,impunity theme "get away with it"; ruth feel terrified; kain,pipe use; kain look jaunty; ruth body bound
+52 kain,pipe use raises it at her face; kain feel lust for violence; ruth feel closes her eyes
+53 kain feel startled; warehouse use lights go out
+54 ben,motto use
+55 ruth act runs for a gap; ruth,stealth able
+56 squad,motto use; tess,victor,leah act arrive
+57 ben look like a "fleshy brick wall"; smoke1,flashlights use; kainsmen act fumble in the smoke; ruth act runs into Night Knight
+58 ben,ruth bond holds her by the shoulders
+59 ruth feel nearly crying in relief; ruth,ben bond; squad act the rescue
+60 ben,knife1 use cuts her free; tess,ruth,irgoggles use hands them over; ropes use cut
+61 irgoggles use shows heat in blue; squad,fighting able; victor,leah,fighting,batons able kicks, batons, takedowns; ruth know the squad by motion
+62 ruth body wipes blood from her mouth; ruth act goes back in
+63 squad,fighting,parkour able coordinated in the smoke; kainsmen body beaten; smoke1 use
+64 breakerthug act turns the lights on; irgoggles use removed; kainsmen body most down, three left
+65 tess,fighting able flips him, kicks him out; flippedguard body unconscious; tess look low center of gravity; flippedguard look a hundred pounds on her
+66 leah,fighting able smashes their heads together; smashed1,smashed2 body knocked out; tess look a clearly smaller girl
+67 squad act every guard down; ruth feel relaxes, then notices; smoke1 use clears
+68 ruth act looks for Kain
+69 kain,rocket use from the catwalk; kain,impunity theme
+70 ruth act "Scatter!"
+71 kain,rocket use fires; rocketmystery setup

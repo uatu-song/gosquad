@@ -1,0 +1,42 @@
+@5-43 ahdia;10-43 ruth;41-43 whguard
+say 41 whguard
+say 43 whguard
+5 ahdia act tries the doors; warehouse look locked door, bay doors; ahdia fact not strong enough to lift a bay door; clock when same night, middle of the night
+6 ahdia feel vindicated, still needs certainty; clock when rain starts
+7 ahdia act looks for a way to the roof; warehouse look windows only under the top tiered roof; seed use
+8 ahdia feel starts to be impressed by Firas; warehouse look sheer walls; firas,parkour use; ahdia,firas bond
+9 ahdia,plank use hoists it at the door; ahdia look wet strands of hair; ahdia body out of breath
+10 ruth act arrives behind her; ruth,windbreaker wear North Face, hood up; ahdia body startled; ruth,ahdia bond teases her
+11 ahdia feel dismissive
+12 ahdia wear dinner wear; ruth act teases; docks use closed; clock when middle of the night
+13 ahdia,plank use raises it; ahdia feel sneering
+14 ruth act warns her off the noise; ruth,tactics able
+15 ahdia feel hesitates
+16 ruth look raised eyebrows, pout; ruth act walks off; ahdia,plank use; ahdia feel stubborn
+17 ruth,parkour able leaps from the containers to the roof; containers use; ahdia feel jaw drops; ruth look a stride like a gazelle; ahdia fact TV references; plank use dropped
+18 ruth look hands in pockets, smug smile; ruth,windbreaker wear; ahdia act looks up at her
+19 ahdia feel amazed
+20 ruth,parkour able "Easy when you know how"
+21 ahdia,containers use climbs with a garbage bin; ahdia feel pissed; containers look stacks of one, two, three and four
+22 ruth feel amused, then impressed; ahdia look above average height and reach; containers look a stack of two is eight and a half feet; ahdia act climbs
+23 ahdia feel hesitates at the height; containers use
+24 ahdia feel refuses to believe it
+25 ruth act presents herself as proof
+26 ahdia feel "pot-committed"; ahdia act won't climb down; ahdia fact TV references
+27 ahdia act runs for it; ahdia,avoid theme goes before her nerves stop her; ruth feel didn't think she had the courage
+28 ahdia,parkour able first leap, clears it by a foot; ahdia body legs give way; ahdia act; ahdia fact drinks Pabst, watches bowling
+29 ruth,ahdia bond proud of her
+30 ahdia body urge to vomit, slight vertigo; warehouse look about 35 feet high; penthouse fact highest rise in Caledonia
+31 ruth act scouts the roof; ruth,tactics able
+32 warehouse look broken pane of glass; ahdia act joins her
+33 firasshot use where Firas broke through; ruth know
+34 ruth,parkour able drops to the catwalk; warehouse look chipped paint from bullets; dockguns use marks; ahdia act climbs in
+35 ahdia act lowers herself down; ahdia feel skeptical still; ahdia know the story holds up; seed use
+36 ruth act picks the way; warehouse use
+37 ahdia body goosebumps; ahdia feel wishes for spidey-senses
+38 ahdia,ruth,stealth able down the stairs, behind crates
+39 ruth act "Stick together."
+40 crate look TRIOMF diamond logo; triomf setup logo on the crate; ahdia,ruth know TRIOMF's name on the crate; ahdia body heart pounding; ruth feel nervous; ruth,crate use hands on the lid; ahdia,ruth,stealth able
+41 whguard act catches them
+42 whguard,gun1 use trains it on both
+43 whguard act orders hands up

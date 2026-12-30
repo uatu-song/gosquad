@@ -1,0 +1,34 @@
+# 810-2 Institutions fail the people they serve
+
+Themes. Older codex code: THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE.
+
+| Concept | Book 1 count |
+|---|---|
+| 610 Used | 1 |
+| 800 Theme | 15 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 810-2.1.04.610.001 | 4:18 | points him to hospitals | Ahdia Bacchus |
+
+## 800 Theme
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 810-2.1.01.800.001 | 1:9 |  | Caledonia Police (CCPD) |
+| 810-2.1.01.800.002 | 1:10 |  | Caledonia Police (CCPD) |
+| 810-2.1.01.800.003 | 1:11 |  | Caledonia Police (CCPD) |
+| 810-2.1.05.800.004 | 5:49 | laughed out the door | Ruth Carter |
+| 810-2.1.09.800.005 | 9:11 | gestapo tactics | Caledonia Police (CCPD) |
+| 810-2.1.09.800.006 | 9:13 | drug flooding, shooting first, protection money | Caledonia Police (CCPD) |
+| 810-2.1.09.800.007 | 9:17 |  | Caledonia Police (CCPD) |
+| 810-2.1.09.800.008 | 9:79 | obstruction | Driver-side officer at the minivan stop |
+| 810-2.1.09.800.009 | 9:81 |  | Caledonia Police (CCPD) |
+| 810-2.1.10.800.010 | 10:15 |  | Caledonia Police (CCPD) |
+| 810-2.1.10.800.011 | 10:18 |  | Caledonia Police (CCPD) |
+| 810-2.1.10.800.012 | 10:20 |  | Caledonia Police (CCPD) |
+| 810-2.1.10.800.013 | 10:53 |  | Caledonia Police (CCPD) |
+| 810-2.1.11.800.014 | 11:16 |  | Caledonia Police (CCPD) |
+| 810-2.1.11.800.015 | 11:22 | lethal force | Police at the construction site |
