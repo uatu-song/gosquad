@@ -187,3 +187,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Removed from chapter 14b: the two 'Until Kain had it' lines. Removed from chapter 15 line 131: Ryu's clause 'but most of them died before we could collect meaningful data'. Applied.
 
 **Filed:** MECHANICS:MEC-HYPER-SEED, ARCS:CHR-RYU; amends B-0270
+
+## 2026-12-30: ch14b and ch15 pared (B-0275)
+
+**Joe, verbatim:** "just pare it down unless it absolutely just needs a substitute."
+
+**Ruled:** Chapter 14b: the hanging paragraph after the cut was pared and joined to Bourn's speech; 'The echo...' narration and 'you inherited your parents' legacy' removed; 'he'/'it' made 'Kain'/'the Seed'. Chapter 15 line 131: 'You're the first one we've had access to this early in the bonding process.' cut. Applied.
+
+**Filed:** MECHANICS:MEC-HYPER-SEED; amends B-0274

@@ -276,3 +276,28 @@ Content from Joe (B-0269); wording Claude's, approved by number. Item 23 (cuttin
 
 > “I don’t know. Maybe? CADENS has been studying Temporalists for decades. You’re the first one we’ve had access to this early in the bonding process.”
 
+
+## Added 2026-12-30: Joe, "just pare it down unless it absolutely just needs a substitute."
+
+### 26. Chapter 14b, lines 185 to 187, pared and joined (two substitutes: "he" to "Kain", "it" to "the Seed")
+
+**Before**
+
+> “Montana wasn’t an accident,” Bourn told her. “We detected a possible cataclysm and asked them to look. By the time our team arrived, your parents were gone. We never learned what they found.”
+>
+> The echo sat on the table between them, and Bourn collected it before it could cool. “We don’t know how he acquired it. But we’d been tracking him for months before the warehouse. When you bonded with it—when you became it—you inherited your parents’ legacy.”
+
+**After**
+
+> “Montana wasn’t an accident,” Bourn told her. “We detected a possible cataclysm and asked them to look. By the time our team arrived, your parents were gone. We never learned what they found. We don’t know how Kain acquired the Seed. But we’d been tracking him for months before the warehouse.”
+
+### 27. Chapter 15, line 131, last sentence cut
+
+**Before**
+
+> “I don’t know. Maybe? CADENS has been studying Temporalists for decades. You’re the first one we’ve had access to this early in the bonding process.”
+
+**After**
+
+> “I don’t know. Maybe? CADENS has been studying Temporalists for decades.”
+
