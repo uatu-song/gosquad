@@ -178,7 +178,7 @@ There are no finished pages, so nothing in Book 2 is a page count. `build_book.p
 
 ### FAERIS is one drone
 
-Joe ruled for the whole series (B-0465, 2026-12-30) that the FAERIS drones are one drone in many places at once, within a range (B-0466). The entries on shelf 210 for single units (the one that tracks Ahdia, Tess's own, the test chamber unit and so on) stay, because their numbers are permanent. Read them as places where the one drone is seen, not as different drones.
+Joe ruled for the whole series (B-0465, 2026-12-30) that the FAERIS drones are one drone in many places at once. It can teleport anywhere; its field adaptive abilities have a limited range (B-0466, sharpened by B-0467). The entries on shelf 210 for single units (the one that tracks Ahdia, Tess's own, the test chamber unit and so on) stay, because their numbers are permanent. Read them as places where the one drone is seen, not as different drones.
 
 ### When beats are ratified
 

@@ -49,7 +49,8 @@ code	thing	concept	source	what	with	story time	tells of
 850-12.2.p00.650.001	Break-ins and infiltration	Occurs	PROPOSED move 19 3	Tess and her FAERIS follow Kain and her father through the garage, lines 3 to 12	Ruth Carter, Tess Whitford, Harding Kain, Chief John Whitford, Dr. Jericho	T5.2100.150	
 850-1.2.p00.650.001	All action scenes	Occurs	PROPOSED move 19 3	Tess and her FAERIS follow Kain and her father through the garage, lines 3 to 12	Ruth Carter, Tess Whitford, Harding Kain, Chief John Whitford, Dr. Jericho	T5.2100.150	
 920-P147.2.p00.650.001	Event: Tess sends her FAERIS off Ruth to follow Kain	Occurs	PROPOSED move 19 3	3 to 4	Ruth Carter, Tess Whitford	T5.2100.150	
-210-P1.2.p00.310.001	Tess's own FAERIS drone	Ability limit	PROPOSED move 19 4	in many places at once only within a range, so following Kain means leaving Ruth		T5.2100.150	
+210-P1.2.p00.310.001	Tess's own FAERIS drone	Ability limit	PROPOSED move 19 4	goes anywhere, but these work only within a range, so following Kain leaves Ruth without comms	FAERIS's field adaptive abilities (limited range)	T5.2100.150	
+610-P2.2.p00.310.001	FAERIS's field adaptive abilities (limited range)	Ability limit	PROPOSED move 19 4	goes anywhere, but these work only within a range, so following Kain leaves Ruth without comms	Tess's own FAERIS drone	T5.2100.150	
 100-19.2.p00.400.001	Tess Whitford	Speaks	PROPOSED move 19 4	"She's fine. It's one night."		T5.2100.150	
 100-19.2.p00.600.003	Tess Whitford	Acts	PROPOSED move 19 4	sends the drone away and does not look at the building again		T5.2100.150	
 210-P1.2.p00.600.001	Tess's own FAERIS drone	Acts	PROPOSED move 19 4	does not go, turns back toward the building, then goes		T5.2100.150	
@@ -144,6 +145,7 @@ code	thing	concept	source	what	with	story time	tells of
 920-P149.2.p00.650.002	Event: Jericho names Eidolon to Ruth	Occurs	PROPOSED move 19 9	9 to 11	Dr. Jericho, Ruth Carter	T5.2100.165	
 195-P4.2.p00.800.001	Eidolon	Theme	PROPOSED move 19 9	it finds what is there and turns it up	Fear response: fight, flight or freeze as fuel	T5.2100.165	
 810-P1.2.p00.800.002	Fear response: fight, flight or freeze as fuel	Theme	PROPOSED move 19 9	it finds what is there and turns it up	Eidolon	T5.2100.165	
+610-P2.2.p00.310.002	FAERIS's field adaptive abilities (limited range)	Ability limit	PROPOSED move 19 10	out of range		T5.2100.165	
 100-2.2.p00.400.003	Ruth Carter	Speaks	PROPOSED move 19 10	asks the next question to her ear		T5.2100.165	
 100-2.2.p00.500.002	Ruth Carter	Relationship	PROPOSED move 19 10	the way she has for weeks	Tess Whitford	T5.2100.165	
 100-19.2.p00.500.001	Tess Whitford	Relationship	PROPOSED move 19 10	the way she has for weeks	Ruth Carter	T5.2100.165	
@@ -152,7 +154,7 @@ code	thing	concept	source	what	with	story time	tells of
 250-17.2.p00.610.001	The squad's earpieces	Used	PROPOSED move 19 10	nothing comes back		T5.2100.165	
 100-19.2.p00.610.001	Tess Whitford	Used	PROPOSED move 19 10	does not answer		T5.2100.165	
 440-P2.2.p00.610.003	The glass-sided lab where Jericho works	Used	PROPOSED move 19 10			T5.2100.165	
-250-P13.2.p00.635.001	Ruth and Tess's comms inside CADENS, through the drone	Setup returns	PROPOSED move 19 10	the drone is gone, so is the line		T5.2100.165	
+250-P13.2.p00.635.001	Ruth and Tess's comms inside CADENS, through the drone	Setup returns	PROPOSED move 19 10	the drone is out of range, so the line is dead		T5.2100.165	
 710-P87.2.p00.640.001	Tess's FAERIS keeps watch over Ruth	Pays off	PROPOSED move 19 10	she is alone		T5.2100.165	
 830-2.2.p00.650.002	Repetition, refrain and parallel structure	Occurs	PROPOSED move 19 10	Nothing comes back		T5.2100.165	
 100-2.2.p00.310.001	Ruth Carter	Ability limit	PROPOSED move 19 11	cannot check it		T5.2100.165	
