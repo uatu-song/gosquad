@@ -203,3 +203,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The one FAERIS drone can be in many places simultaneously only within a range. (Given to square the one-drone idea with move 19, where sending it after Kain has to leave Ruth without it.)
 
 **Filed:** MECHANICS:MEC-FAERIS-TELEPORT; amends B-0465
+
+## 2026-12-30: FAERIS: teleports anywhere; field adaptive abilities have limited range (B-0467)
+
+**Joe, verbatim:** "They can teleport anywhere, but their field adaptive abilities have limited range"
+
+**Ruled:** FAERIS can teleport anywhere, but its field adaptive abilities have limited range. (So the range limit sits on the field adaptive abilities, such as keeping comms alive inside secure CADENS, not on where it can go.)
+
+**Filed:** MECHANICS:MEC-FAERIS-TELEPORT; amends B-0466
