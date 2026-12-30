@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 820-1.2.b03.650.003 | shot 3.6 | Occurs | He laughs, agrees (Banter and teasing) | Firas Bacchus |
 | 820-1.2.b03.650.004 | shot 3.9 | Occurs | She posts it anyway (Comic irony, Self-deprecating) | Tess Whitford |
 
-## PROPOSED beats, not ratified, not in any total (14)
+## PROPOSED beats, not ratified, not in any total (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -29,3 +29,7 @@ Beats and rulings, not finished pages.
 | 820-1.2.p00.650.012 | PROPOSED convention 4 | Occurs | She says it is a paycheck (Deadpan and dry wit) | Director Harriet Bourn |
 | 820-1.2.p00.650.013 | PROPOSED backstage scene 2 | Occurs | hands her half the dinner (Banter and teasing) | Geneva Windrow |
 | 820-1.2.p00.650.014 | PROPOSED backstage scene 5 | Occurs | a joke about how much Harriet worries (Banter and teasing) | Geneva Windrow |
+| 820-1.2.p00.650.015 | PROPOSED move 8 6 | Occurs | gets it wrong socially by being too interested (Awkwardness) | Dr. Ryu Matsuda |
+| 820-1.2.p00.650.016 | PROPOSED move 9 2 | Occurs | Leah did it for me (Deadpan and dry wit, Banter and teasing) | Victor Hernandez |
+| 820-1.2.p00.650.017 | PROPOSED move 9 7 | Occurs | Ms. Bacchus's physician (Awkwardness) | Dr. Ryu Matsuda |
+| 820-1.2.p00.650.018 | PROPOSED move 10 6 | Occurs | Federal partners thanked and shown the door (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |

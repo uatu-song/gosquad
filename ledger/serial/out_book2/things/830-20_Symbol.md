@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 830-20.2.b00.650.006 | tearing 9 | Occurs | a shape with too many sides |  |
 | 830-20.2.b00.650.007 | tearing 10 | Occurs | checking the lock |  |
 
-## PROPOSED beats, not ratified, not in any total (12)
+## PROPOSED beats, not ratified, not in any total (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -30,3 +30,8 @@ Beats and rulings, not finished pages.
 | 830-20.2.p00.650.010 | PROPOSED hall afterward 4 | Occurs | Dust in the beam |  |
 | 830-20.2.p00.650.011 | PROPOSED hall afterward 6 | Occurs | The crossed-out page |  |
 | 830-20.2.p00.650.012 | PROPOSED hall afterward 9 | Occurs | still recording the ceiling |  |
+| 830-20.2.p00.650.013 | PROPOSED move 8 7 | Occurs | the palm of her own glove |  |
+| 830-20.2.p00.650.014 | PROPOSED move 9 6 | Occurs | stands where he is, next to her |  |
+| 830-20.2.p00.650.015 | PROPOSED move 10 2 | Occurs | The crossed-out page |  |
+| 830-20.2.p00.650.016 | PROPOSED move 11 5 | Occurs | He holds the door |  |
+| 830-20.2.p00.650.017 | PROPOSED move 11 7 | Occurs | replays to an empty couch |  |

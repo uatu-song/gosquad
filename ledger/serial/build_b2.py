@@ -49,8 +49,8 @@ def key(c):
     return by[c]
 rows=[]   # order, slot, ref, key, concept, text, with. order[0]: 0 ratified shot, 1 ruling, 2 proposed beat
 # sections of the beats file: words in the heading, tag letter, name, chapter it is filed under (0 = not set)
-SECT=[('The debate (MOVE 2','D','debate',3),('The treatment','R','treatment',4),('Leah bails Victor out','S','station',0),('Move 3 and move 4','C','convention',0),('Move 5: Geneva','N','backstage scene',0),('Move 6: the speech','H','speech and shot',0),('Move 7: Ahdia','W','rewind',0),('Move 6 and 7, the rest','A','hall afterward',0),('The tearing','T','tearing',0)]
-ORD=[str(i) for i in range(1,4)]+['D','R','S','C','N','H','W','A']+[str(i) for i in range(4,90)]+['T']
+SECT=[('The debate (MOVE 2','D','debate',3),('The treatment','R','treatment',4),('Leah bails Victor out','S','station',0),('Move 3 and move 4','C','convention',0),('Move 5: Geneva','N','backstage scene',0),('Move 6: the speech','H','speech and shot',0),('Move 7: Ahdia','W','rewind',0),('Move 6 and 7, the rest','A','hall afterward',0),('Move 8:','M8','move 8',0),('Move 9:','M9','move 9',0),('Move 10:','M10','move 10',0),('Move 11:','M11','move 11',0),('The tearing','T','tearing',0)]
+ORD=[str(i) for i in range(1,4)]+['D','R','S','C','N','H','W','A','M8','M9','M10','M11']+[str(i) for i in range(4,90)]+['T']
 want=[];ST={};INFO={};sec=None;head=''
 for l in open('../../5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md'):
     if l[0]=='#':
@@ -109,12 +109,13 @@ def codes(r):
 def match(t):
     t=norm(t);u=re.sub(r'Ahdia[- ]Prime',' ',t)
     return [k for k,p in pat.items() if p.search(u if k=='ahdia' else t)]
-gone=[];rul=[];other=0
+gone=[];pend=[];rul=[];other=0
 for r in J('BOOKS'):
     if r.get('source')!='ruling':continue
     b=re.match(r'BK-(\d+)',r['code'])
     if (b and b[1]!='2') : other+=1;continue
     if r.get('superseded_by'):gone.append(r);continue
+    if 'Nothing in them is canon' in str(r['value']):pend.append(r);continue   # only records that beats were proposed
     scope='Book 2' if b or 'Book 2' in str(r['field']) else 'series'
     m=re.match(r'chapter (\d+)',str(r['field']))
     ch=int(m[1]) if m else 0
@@ -167,16 +168,16 @@ for k in S:
         if g:t+=[f'## {nm} ({len(g)})','','| Code | Source | Concept | What | With |','|---|---|---|---|---|']+[f"| {o[0]} | {o[2]} | {CN[o[1]]} | {o[3].replace('|','/')} | {o[4]} |" for o in g]+['']
     open(f"{O}/things/{code(k)}_"+re.sub(r'[^A-Za-z0-9]+','_',reg[k]['name']).strip('_')[:50]+'.md','w').write('\n'.join(t))
 firm=[k for k in S if any(not o[5] for o in per[k])]
-sect=lambda p:', '.join((f'chapter {c}' if c.isdigit() else f'the {INFO[c][1]}'+('' if INFO[c][2] else ' (chapter not set)'))+f' = {sum(x==c for x,_ in seen)}' for c in INFO if INFO[c][0]==p and any(x==c for x,_ in seen))
-t=['# Book 2 so far: beats and rulings, NOT finished pages','',f'- Ratified shots coded: {nb}: {sect(False)}.',f'- PROPOSED beats coded: {npr}: {sect(True)}. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.',f'- Rulings coded: {len(rul)} in force ({sum(x[2]=="Book 2" for x in rul)} for Book 2, {sum(x[2]!="Book 2" for x in rul)} for the series). {len(gone)} replaced rulings are left out of the counts and listed at the end. {nh} in force are holding ideas, marked so in the source column.',f'- Not here: {other} rulings filed under another book.','- Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.','- P numbers are provisional. Real numbers follow the order things appear on the finished pages.','- Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.','']
+sect=lambda p:', '.join((f'chapter {c}' if c.isdigit() else ('' if INFO[c][1][:4]=='move' else 'the ')+INFO[c][1]+('' if INFO[c][2] else ' (chapter not set)'))+f' = {sum(x==c for x,_ in seen)}' for c in INFO if INFO[c][0]==p and any(x==c for x,_ in seen))
+t=['# Book 2 so far: beats and rulings, NOT finished pages','',f'- Ratified shots coded: {nb}: {sect(False)}.',f'- PROPOSED beats coded: {npr}: {sect(True)}. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.',f'- Rulings coded: {len(rul)} in force ({sum(x[2]=="Book 2" for x in rul)} for Book 2, {sum(x[2]!="Book 2" for x in rul)} for the series). {len(gone)} replaced rulings are left out of the counts and listed at the end. {nh} in force are holding ideas, marked so in the source column. {len(pend)} entry only records that beats were proposed and is not counted.',f'- Not here: {other} rulings filed under another book.','- Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.','- P numbers are provisional. Real numbers follow the order things appear on the finished pages.','- Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.','']
 cur=None
 for k in S:
     if reg[k]['shelf']!=cur:
         cur=reg[k]['shelf'];t+=['',f'## {cur} {SH[cur]}','','| Code | Name | In ratified shots | Rulings | Proposed, not counted |','|---|---|---|---|---|']
     a=len({o[2] for o in per[k] if o[1]!=900 and not o[5]});q=len({o[2] for o in per[k] if o[5]});b=sum(o[1]==900 for o in per[k])
     t.append(f"| {code(k)} | {reg[k]['name']} | {a or ''} | {b or ''} | {q or ''} |")
-t+=['','## Rulings that name no one thing','','About method, tone or the book as a whole.','']+[f'- {i}: {v}' for i,v in nothing]+['','## Replaced rulings, not counted','']+[f"- {r['id']}: {r['value']} (replaced by {r['superseded_by']})" for r in gone]
+t+=['','## Rulings that name no one thing','','About method, tone or the book as a whole.','']+[f'- {i}: {v}' for i,v in nothing]+['','## Entries that only record beats being proposed, not counted','']+[f"- {r['id']}: {r['value']}" for r in pend]+['','## Replaced rulings, not counted','']+[f"- {r['id']}: {r['value']} (replaced by {r['superseded_by']})" for r in gone]
 open(O+'/BOOK_2_COUNTS.md','w').write('\n'.join(t)+'\n')
-print('ratified shots',nb,'proposed beats',npr,'holding',nh,'proposed rows',nr[1],'proposed-only things',len(S)-len(firm),'rulings in force',len(rul),'replaced',len(gone),'other books',other,'rows',nr[0],'things',len(firm),'no thing',len(nothing))
+print('ratified shots',nb,'proposed beats',npr,'holding',nh,'proposed rows',nr[1],'proposed-only things',len(S)-len(firm),'rulings in force',len(rul),'replaced',len(gone),'proposal notes',len(pend),'other books',other,'rows',nr[0],'things',len(firm),'no thing',len(nothing))
 for b in bad:print('!',b)
 sys.exit(1 if bad else 0)

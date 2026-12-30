@@ -10,10 +10,10 @@ Beats and rulings, not finished pages.
 | 100-22.2.r00.900.002 | B-0139 | Ruled | The true hidden hand of Book 2 is Raz Jericho, not Eidolon. The reader has no clue; for story structure he is the invisible hand. | Eidolon |
 | 100-22.2.r00.900.003 | B-0140 | Ruled | Jericho plays both sides. He has no loyalty to Kain or Bellatrix; he is an opportunist looking to become a god. | Harding Kain, Bellatrix |
 | 100-22.2.r00.900.004 | B-0141 | Ruled | Jericho's pieces in Book 2's game come from both colours: White's a-pawn (11.a3) and Black pieces that never act and survive. Reading to confirm: White a-pawn, Black b-pawn, Black f-pawn. Purpose: seed his later heel turn. |  |
-| 100-22.2.r00.900.005 | B-0142 | Ruled | Jericho may still have to appear in Book 2: mentioned in passing, or through an overt and seemingly helpful act. |  |
+| 100-22.2.r00.900.005 | B-0142 | Ruled | Jericho may still have to appear in Book 2: mentioned in passing, or through an overt and seemingly helpful act. | Jericho's helpful act |
 | 100-22.2.r00.900.006 | B-0143 | Ruled | Eidolon is an agent of Bellatrix and Kain. Idea (maybe): Jericho is part of uncovering Eidolon. | Eidolon, Harding Kain, Bellatrix |
 | 100-22.2.r00.900.007 | B-0144 | Ruled | Jericho knows about the hyper seed and the temporalists from his field expertise, so he is the brief exposition source who describes Eidolon. | Eidolon's fear amplification, Eidolon |
-| 100-22.2.r00.900.008 | B-0151, changed in part by B-0163 | Ruled | Placeholders accepted: move 6 Geneva shot; 9-10 Bourn comes to Ruth; 11 suspicion on Tess (and Jericho's seeming help); 3, 14, 16 Ben follows the money; 13-16 the investigations merge; 12, 15, 17 Ahdia appears to go quiet; 23 and 30 Tess gets what she came for, then pays. | Ruth Carter, Ahdia Bacchus, Ben Bukowski, Tess Whitford, Director Harriet Bourn, Geneva Windrow |
+| 100-22.2.r00.900.008 | B-0151, changed in part by B-0163 | Ruled | Placeholders accepted: move 6 Geneva shot; 9-10 Bourn comes to Ruth; 11 suspicion on Tess (and Jericho's seeming help); 3, 14, 16 Ben follows the money; 13-16 the investigations merge; 12, 15, 17 Ahdia appears to go quiet; 23 and 30 Tess gets what she came for, then pays. | Ruth Carter, Ahdia Bacchus, Ben Bukowski, Tess Whitford, Director Harriet Bourn, Geneva Windrow, Suspicion falls on Tess |
 | 100-22.2.r00.900.009 | B-0185, changed in part by B-0221 | Ruled | Placeholder for 31 to 35: the squad sets a trap to eliminate Eidolon on a plan Jericho helps with (31); the mob, turned on the Go Squad, wrecks it (33); a line opens to the real Kain (34); Ruth takes it (35). To the reader the failure is not Jericho's intention or fault. | Ruth Carter, The Go Squad, Harding Kain, Eidolon |
 | 100-22.2.r00.900.010 | B-0198 | Ruled | No one 'finds' Eidolon as a discovery scene, least of all Ben, who is just following the money. It is Jericho who shares the entity's name and what is known about it. | Ben Bukowski, Eidolon |
 | 100-22.2.r00.900.011 | B-0200 | Ruled | Bourn hired Jericho after the end of Book 1 because he is an expert on the things CADENS deals with: cataclysms. | Director Harriet Bourn, CADENS |
@@ -35,3 +35,17 @@ Beats and rulings, not finished pages.
 | 100-22.2.r00.900.027 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, CADENS, THE POLICE, everything |
 | 100-22.2.r00.900.028 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, CADENS, THE POLICE, everything |
 | 100-22.2.r00.900.029 | Y-0074, changed in part by B-0266 | Ruled | It recurs only because Faraz/Raz chooses it each time | Faraz Bacchus |
+
+## PROPOSED beats, not ratified, not in any total (9)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-22.2.p00.200.001 | PROPOSED move 11 1 | Fact | hired by Bourn after last year |  |
+| 100-22.2.p00.210.001 | PROPOSED move 11 1 | Looks | rumpled, kind |  |
+| 100-22.2.p00.500.001 | PROPOSED move 11 1 | Relationship |  | Ruth Carter |
+| 100-22.2.p00.600.001 | PROPOSED move 11 1 | Acts | offers the good chair |  |
+| 100-22.2.p00.400.001 | PROPOSED move 11 2 | Speaks | treats it as a lovely problem |  |
+| 100-22.2.p00.400.002 | PROPOSED move 11 3 | Speaks | nobody can, except by the drones |  |
+| 100-22.2.p00.620.001 | PROPOSED move 11 3 | Knows | how many there are |  |
+| 100-22.2.p00.240.001 | PROPOSED move 11 5 | Mind | hopes Ahdia is resting |  |
+| 100-22.2.p00.600.002 | PROPOSED move 11 5 | Acts | walks her out and holds the door |  |

@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 910-1.2.b00.700.006 | tearing 1 | Time | night |  |
 | 910-1.2.b00.700.007 | tearing 3 | Time | 3 a.m. |  |
 
-## PROPOSED beats, not ratified, not in any total (19)
+## PROPOSED beats, not ratified, not in any total (24)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -37,3 +37,8 @@ Beats and rulings, not finished pages.
 | 910-1.2.p00.700.017 | PROPOSED hall afterward 1 | Time | a minute ago |  |
 | 910-1.2.p00.700.018 | PROPOSED hall afterward 4 | Time | an hour ago |  |
 | 910-1.2.p00.700.019 | PROPOSED hall afterward 5 | Time | a moment earlier |  |
+| 910-1.2.p00.700.020 | PROPOSED move 8 1 | Time | early |  |
+| 910-1.2.p00.700.021 | PROPOSED move 8 5 | Time | last night |  |
+| 910-1.2.p00.700.022 | PROPOSED move 9 1 | Time | yesterday |  |
+| 910-1.2.p00.700.023 | PROPOSED move 11 1 | Time | last year |  |
+| 910-1.2.p00.700.024 | PROPOSED move 11 6 | Time | night |  |

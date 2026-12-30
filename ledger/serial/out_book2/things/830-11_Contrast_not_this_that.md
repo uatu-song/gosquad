@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 830-11.2.b02.650.003 | shot 2.9 | Occurs | with no speech and no pose |  |
 | 830-11.2.b00.650.004 | tearing 6 | Occurs | She isn't angry and it isn't a fight |  |
 
-## PROPOSED beats, not ratified, not in any total (4)
+## PROPOSED beats, not ratified, not in any total (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,3 +19,4 @@ Beats and rulings, not finished pages.
 | 830-11.2.p00.650.002 | PROPOSED speech and shot 3 | Occurs | scheduled for fifteen minutes |  |
 | 830-11.2.p00.650.003 | PROPOSED rewind 1 | Occurs | Everyone is moving except Ahdia |  |
 | 830-11.2.p00.650.004 | PROPOSED rewind 5 | Occurs | At the speed anyone runs |  |
+| 830-11.2.p00.650.005 | PROPOSED move 10 4 | Occurs | Anyone who looks at her too long, or not at all |  |

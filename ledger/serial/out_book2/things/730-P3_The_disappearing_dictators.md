@@ -12,3 +12,9 @@ Beats and rulings, not finished pages.
 | 730-P3.2.r00.900.004 | MC-0035, series | Ruled | Early signs in Book 2 start smaller than vanishing dictators. | Exile Island |
 | 730-P3.2.r00.900.005 | LC-0015, series | Ruled | A tropical island; the despots live there on camera. | Exile Island |
 | 730-P3.2.r00.900.006 | T-0599 | Ruled | Replaces dictators vanishing early in Book 2. | World news seeds |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 730-P3.2.p00.610.001 | PROPOSED move 8 4 | Used |  |  |

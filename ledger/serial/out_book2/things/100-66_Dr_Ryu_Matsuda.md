@@ -7,7 +7,7 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-66.2.r00.900.001 | B-0155 | Ruled | Ryu: Ahdia's support, for the CR-7 treatments and intel on dictators. | Ahdia Bacchus, CR-7, The disappearing dictators |
-| 100-66.2.r00.900.002 | B-0180 | Ruled | Her rewinding time is what readers may take as the thing that took its toll on her. The rewind is limited by her life-force drain, which drains regardless of turning time back; a paradox that fascinates Ryu. | Ahdia Bacchus, Time power, Rewinding time |
+| 100-66.2.r00.900.002 | B-0180 | Ruled | Her rewinding time is what readers may take as the thing that took its toll on her. The rewind is limited by her life-force drain, which drains regardless of turning time back; a paradox that fascinates Ryu. | Ahdia Bacchus, Time power, Rewinding time, Ahdia drains whether or not she turns time back |
 | 100-66.2.r00.900.003 | B-0181 | Ruled | Ryu diagnoses and explains the biological impact and the medical reasons Ahdia cannot use her powers for the time being. | Ahdia Bacchus |
 | 100-66.2.r00.900.004 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Chief John Whitford, Director Harriet Bourn, CADENS, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
 | 100-66.2.r00.900.005 | B-0238 | Ruled | Ryu is on the spectrum. It is never stated in the narrative. |  |
@@ -31,7 +31,7 @@ Beats and rulings, not finished pages.
 | 100-66.2.r00.900.023 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
 | 100-66.2.r00.900.024 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
 
-## PROPOSED beats, not ratified, not in any total (37)
+## PROPOSED beats, not ratified, not in any total (48)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -72,3 +72,14 @@ Beats and rulings, not finished pages.
 | 100-66.2.p00.600.010 | PROPOSED hall afterward 8 | Acts | gets her out the slow way |  |
 | 100-66.2.p00.610.004 | PROPOSED hall afterward 8 | Used | passes as staff | Ryu's badge |
 | 100-66.2.p00.620.003 | PROPOSED hall afterward 8 | Knows | reads her number |  |
+| 100-66.2.p00.400.008 | PROPOSED move 8 5 | Speaks | reads Ruth the number |  |
+| 100-66.2.p00.600.011 | PROPOSED move 8 5 | Acts | has not left |  |
+| 100-66.2.p00.400.009 | PROPOSED move 8 6 | Speaks | explains it to Ruth |  |
+| 100-66.2.p00.500.007 | PROPOSED move 8 6 | Relationship | doctor to doctor | Ruth Carter |
+| 100-66.2.p00.860.003 | PROPOSED move 8 6 | Makes a joke | gets it wrong socially by being too interested | Awkwardness |
+| 100-66.2.p00.400.010 | PROPOSED move 8 7 | Speaks | no buttons |  |
+| 100-66.2.p00.400.011 | PROPOSED move 9 7 | Speaks | Overseer wants Ahdia's physician to come in |  |
+| 100-66.2.p00.600.012 | PROPOSED move 9 7 | Acts | holds out a badge |  |
+| 100-66.2.p00.860.004 | PROPOSED move 9 7 | Makes a joke | Ms. Bacchus's physician | Awkwardness |
+| 100-66.2.p00.600.013 | PROPOSED move 10 1 | Acts | walks her through three doors |  |
+| 100-66.2.p00.600.014 | PROPOSED move 11 1 | Acts | introduces them |  |

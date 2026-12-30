@@ -13,8 +13,8 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.005 | B-0113 | Ruled | Director Harriet Bourn (Overseer) approaches Ruth through back channels and asks for the squad's help. She does not know who she can trust inside CADENS. | Director Harriet Bourn, The Go Squad, CADENS, The Overseer is Bourn |
 | 100-2.2.r00.900.006 | B-0118 | Ruled | Ruth steps up as leader but ultimately fails; the only thing that bails her out is a mistake by the enemy. The team still credits her for their success, and she doubts her leadership. | What makes for good leadership |
 | 100-2.2.r00.900.007 | B-0119 | Ruled | Ruth can enter Ahdia's room at the end of the book in that state: credited by everyone, doubting herself. | Ahdia Bacchus |
-| 100-2.2.r00.900.008 | B-0130 | Ruled | Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too. | Firas Bacchus, The Go Squad, Ahdia Bacchus, Grief and how to carry it, Firas goes into the singularity |
-| 100-2.2.r00.900.009 | B-0151, changed in part by B-0163 | Ruled | Placeholders accepted: move 6 Geneva shot; 9-10 Bourn comes to Ruth; 11 suspicion on Tess (and Jericho's seeming help); 3, 14, 16 Ben follows the money; 13-16 the investigations merge; 12, 15, 17 Ahdia appears to go quiet; 23 and 30 Tess gets what she came for, then pays. | Ahdia Bacchus, Ben Bukowski, Tess Whitford, Dr. Jericho, Director Harriet Bourn, Geneva Windrow |
+| 100-2.2.r00.900.008 | B-0130 | Ruled | Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too. | Firas Bacchus, The Go Squad, Ahdia Bacchus, Grief and how to carry it, Firas goes into the singularity, The squad goes back to basics without powers, Firas haunts Ruth |
+| 100-2.2.r00.900.009 | B-0151, changed in part by B-0163 | Ruled | Placeholders accepted: move 6 Geneva shot; 9-10 Bourn comes to Ruth; 11 suspicion on Tess (and Jericho's seeming help); 3, 14, 16 Ben follows the money; 13-16 the investigations merge; 12, 15, 17 Ahdia appears to go quiet; 23 and 30 Tess gets what she came for, then pays. | Ahdia Bacchus, Ben Bukowski, Tess Whitford, Dr. Jericho, Director Harriet Bourn, Geneva Windrow, Suspicion falls on Tess |
 | 100-2.2.r00.900.010 | B-0167 | Ruled | At Ruth's climax she is bailed out by dumb luck or an unforced error by the enemy. The enemy is the people, who by then are known to be under Eidolon's influence. | Eidolon |
 | 100-2.2.r00.900.011 | B-0175 | Ruled | Ahdia needs a cross-teammate interaction with each member of the squad. She is clearly tied to Ruth; her ties to the others are sparse (idea: that sparseness is why she goes solo on her secret missions). | Ahdia Bacchus, The Go Squad |
 | 100-2.2.r00.900.012 | B-0182 | Ruled | The unforced error at Ruth's climax is made by the hand that controls the crowd: Eidolon, Kain, or both. | Eidolon, Harding Kain |
@@ -23,7 +23,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.015 | B-0185, changed in part by B-0221 | Ruled | Placeholder for 31 to 35: the squad sets a trap to eliminate Eidolon on a plan Jericho helps with (31); the mob, turned on the Go Squad, wrecks it (33); a line opens to the real Kain (34); Ruth takes it (35). To the reader the failure is not Jericho's intention or fault. | Dr. Jericho, The Go Squad, Harding Kain, Eidolon |
 | 100-2.2.r00.900.016 | B-0187 | Ruled | The unmasking is an idea with real merit that seems to work until Eidolon pivots in an unexpected way. Racist fear is part of the pivot (Ruth is Black). It is an emotionally resonant pivotal scene near the climax, mirroring the first scene about the fear of taking action. | Eidolon's fear amplification, The Go Squad, Eidolon |
 | 100-2.2.r00.900.017 | B-0193 | Ruled | In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175. | Ahdia Bacchus, The Go Squad, Leah Turner |
-| 100-2.2.r00.900.018 | B-0196 | Ruled | Possible ('could'): Bourn's hope lies on Ruth, who serves as a CADENS liaison and gains access to headquarters as a secret investigator, watching for anyone she suspects and for leads to give the team. | Director Harriet Bourn, CADENS |
+| 100-2.2.r00.900.018 | B-0196 | Ruled | Possible ('could'): Bourn's hope lies on Ruth, who serves as a CADENS liaison and gains access to headquarters as a secret investigator, watching for anyone she suspects and for leads to give the team. | Director Harriet Bourn, CADENS, Ruth investigates inside CADENS |
 | 100-2.2.r00.900.019 | B-0205 | Ruled | Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover. | The Go Squad, Victor Hernandez, Leah Turner, Leta Owolowo |
 | 100-2.2.r00.900.020 | B-0206 | Ruled | Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision. | Director Harriet Bourn, Chief John Whitford, CADENS, The Secretary of Defense, The policeman's ball |
 | 100-2.2.r00.900.021 | B-0208 | Ruled | What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good. | Eidolon's fear amplification, The Go Squad, Eidolon, What makes for good leadership |
@@ -33,7 +33,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.025 | B-0219 | Ruled | Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided. | Leta Owolowo, Eidolon, The second march and riot |
 | 100-2.2.r00.900.026 | B-0220 | Ruled | What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening. | Eidolon's fear amplification, Firas Bacchus, The Go Squad, Firas's line on fear |
 | 100-2.2.r00.900.027 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Harding Kain, Dr. Jericho, Leta Owolowo, Eidolon |
-| 100-2.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The station where Victor is held, The squad's debate after the march, Leah bails Victor out of holding |
+| 100-2.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding |
 | 100-2.2.r03.900.029 | B-0301 | Ruled | The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum. | Tess Whitford, Isaiah Bennett, The squad's debate after the march |
 | 100-2.2.r03.900.030 | B-0318 | Ruled | Ruth should check on Ahdia; she cares about her. Ahdia puts on a brave face, says she's fine, and lies to Ruth. Hence the joking. (Replaces Claude's proposed beat in which nobody checks Ahdia.) | Ahdia Bacchus, Ahdia hides how bad she is |
 | 100-2.2.r00.900.031 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
@@ -46,7 +46,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.038 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
 | 100-2.2.r00.900.039 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island |
 
-## PROPOSED beats, not ratified, not in any total (13)
+## PROPOSED beats, not ratified, not in any total (37)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -63,3 +63,27 @@ Beats and rulings, not finished pages.
 | 100-2.2.p03.620.001 | PROPOSED debate 6 | Knows | takes the lie |  |
 | 100-2.2.p03.600.003 | PROPOSED debate 7 | Acts | won't sit until she has looked everyone over |  |
 | 100-2.2.p04.610.002 | PROPOSED treatment 6 | Used | asked and got "fine." |  |
+| 100-2.2.p00.500.004 | PROPOSED move 8 6 | Relationship | doctor to doctor | Dr. Ryu Matsuda |
+| 100-2.2.p00.620.002 | PROPOSED move 8 6 | Knows | Ahdia tried to take it back |  |
+| 100-2.2.p00.400.003 | PROPOSED move 8 7 | Speaks | no buttons |  |
+| 100-2.2.p00.400.004 | PROPOSED move 9 4 | Speaks | tells them what Ryu told her |  |
+| 100-2.2.p00.400.005 | PROPOSED move 9 5 | Speaks | they do it the way they did before |  |
+| 100-2.2.p00.400.006 | PROPOSED move 9 5 | Speaks | one of Firas's lines, and stops |  |
+| 100-2.2.p00.800.001 | PROPOSED move 9 5 | Theme | what comes out is one of his | Grief and how to carry it |
+| 100-2.2.p00.800.002 | PROPOSED move 9 5 | Theme | Ruth says it | What makes for good leadership |
+| 100-2.2.p00.500.005 | PROPOSED move 9 6 | Relationship | at her side from here on | Victor Hernandez |
+| 100-2.2.p00.500.006 | PROPOSED move 9 6 | Relationship | he objects | Ben Bukowski |
+| 100-2.2.p00.800.003 | PROPOSED move 9 6 | Theme | Victor stands with her | What makes for good leadership |
+| 100-2.2.p00.600.004 | PROPOSED move 10 1 | Acts | walks in as a visitor |  |
+| 100-2.2.p00.500.007 | PROPOSED move 10 3 | Relationship |  | Director Harriet Bourn |
+| 100-2.2.p00.400.007 | PROPOSED move 10 4 | Speaks | asks what to look for |  |
+| 100-2.2.p00.400.008 | PROPOSED move 10 5 | Speaks | yes, too fast |  |
+| 100-2.2.p00.500.008 | PROPOSED move 10 5 | Relationship |  | Director Harriet Bourn |
+| 100-2.2.p00.600.005 | PROPOSED move 10 5 | Acts | decides alone |  |
+| 100-2.2.p00.800.004 | PROPOSED move 10 5 | Theme | made it alone | What makes for good leadership |
+| 100-2.2.p00.600.006 | PROPOSED move 10 7 | Acts | keeps walking |  |
+| 100-2.2.p00.500.009 | PROPOSED move 11 1 | Relationship |  | Dr. Jericho |
+| 100-2.2.p00.400.009 | PROPOSED move 11 2 | Speaks | asks how a person gets into a sealed room and out |  |
+| 100-2.2.p00.500.010 | PROPOSED move 11 4 | Relationship | neither speaks | Tess Whitford |
+| 100-2.2.p00.620.003 | PROPOSED move 11 4 | Knows | does the arithmetic |  |
+| 100-2.2.p00.400.010 | PROPOSED move 11 6 | Speaks | tells the room what the expert said |  |

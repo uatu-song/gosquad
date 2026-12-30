@@ -12,7 +12,7 @@ Beats and rulings, not finished pages.
 | 830-2.2.b00.650.004 | tearing 1 | Occurs | No ground and no sky |  |
 | 830-2.2.b00.650.005 | tearing 9 | Occurs | It refuses. She waits. It feeds |  |
 
-## PROPOSED beats, not ratified, not in any total (9)
+## PROPOSED beats, not ratified, not in any total (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,3 +25,6 @@ Beats and rulings, not finished pages.
 | 830-2.2.p00.650.007 | PROPOSED rewind 8 | Occurs | One sound. The same sound. The same drop |  |
 | 830-2.2.p00.650.008 | PROPOSED hall afterward 2 | Occurs | there is nothing left to shield |  |
 | 830-2.2.p00.650.009 | PROPOSED hall afterward 5 | Occurs | Nobody climbs down. Nobody walks away |  |
+| 830-2.2.p00.650.010 | PROPOSED move 8 2 | Occurs | the table facing the door instead of the window |  |
+| 830-2.2.p00.650.011 | PROPOSED move 8 7 | Occurs | so no buttons. Ryu: no buttons |  |
+| 830-2.2.p00.650.012 | PROPOSED move 9 7 | Occurs | About her care |  |

@@ -16,7 +16,7 @@ Beats and rulings, not finished pages.
 | 420-2.2.r00.900.008 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia Bacchus, The MCC |
 | 420-2.2.r00.900.009 | I-0320 | Ruled | Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse. | The MCC |
 
-## PROPOSED beats, not ratified, not in any total (5)
+## PROPOSED beats, not ratified, not in any total (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,3 +25,8 @@ Beats and rulings, not finished pages.
 | 420-2.2.p03.610.003 | PROPOSED debate 7 | Used |  | Ahdia's kitchen |
 | 420-2.2.p04.610.004 | PROPOSED treatment 2 | Used | gone quiet |  |
 | 420-2.2.p00.610.005 | PROPOSED convention 1 | Used |  |  |
+| 420-2.2.p00.610.006 | PROPOSED move 8 5 | Used |  |  |
+| 420-2.2.p00.610.007 | PROPOSED move 9 4 | Used |  |  |
+| 420-2.2.p00.610.008 | PROPOSED move 9 7 | Used |  |  |
+| 420-2.2.p00.610.009 | PROPOSED move 10 1 | Used | where Tess sits | Ahdia's couch |
+| 420-2.2.p00.610.010 | PROPOSED move 11 6 | Used |  |  |

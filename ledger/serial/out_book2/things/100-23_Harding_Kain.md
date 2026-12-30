@@ -23,8 +23,8 @@ Beats and rulings, not finished pages.
 | 100-23.2.r00.900.015 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Ruth Carter, Dr. Jericho, Leta Owolowo, Eidolon |
 | 100-23.2.r00.900.016 | B-0222 | Ruled | The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163. | Tess Whitford, Chief John Whitford, The Secretary of Defense, The policeman's ball |
 | 100-23.2.r00.900.017 | B-0244, changed in part by B-0310 | Ruled | Geneva was the avatar Bellatrix was going to use. When Geneva dies, Bellatrix has to back the remaining horse, Kain. The tearing of the fear fragment after Geneva's death is accepted as the best working reading ('the best we have to work with'). | Bellatrix, Eidolon, Geneva Windrow, Geneva's assassination, The tearing: Eidolon's origin |
-| 100-23.2.r00.900.018 | B-0245 | Ruled | Kain's presidential run is a Book 2 development. The presidency only becomes a thing after Geneva is assassinated. | Geneva Windrow, Geneva's assassination |
-| 100-23.2.r00.900.019 | B-0288, changed in part by B-0289 | Ruled | After Geneva is assassinated, Kain gets into the presidential race by simply announcing it. | Geneva Windrow, Geneva's assassination |
+| 100-23.2.r00.900.018 | B-0245 | Ruled | Kain's presidential run is a Book 2 development. The presidency only becomes a thing after Geneva is assassinated. | Geneva Windrow, Geneva's assassination, Kain's run for president |
+| 100-23.2.r00.900.019 | B-0288, changed in part by B-0289 | Ruled | After Geneva is assassinated, Kain gets into the presidential race by simply announcing it. | Geneva Windrow, Geneva's assassination, Kain's run for president |
 | 100-23.2.r00.900.020 | B-0289, changed in part by B-0290 | Ruled | Kain runs for president as an independent. He is not in the same party as Geneva. | Geneva Windrow |
 | 100-23.2.r00.900.021 | B-0290 | Ruled | Ballot mechanics are not needed on the page: Kain announces, and that is all that matters. He runs opposed, but it does not matter who the other candidate is; they don't stand a chance. |  |
 | 100-23.2.r03.900.022 | B-0297, changed in part by B-0303 | Ruled | In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?' | Ben Bukowski, Tess Whitford, Ahdia Bacchus, The black hole and what escapes it, THE POLICE, everything, The squad's debate after the march, The Book 1 recap joke |
@@ -40,10 +40,15 @@ Beats and rulings, not finished pages.
 | 100-23.2.r00.900.032 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
 | 100-23.2.r00.900.033 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
 
-## PROPOSED beats, not ratified, not in any total (3)
+## PROPOSED beats, not ratified, not in any total (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-23.2.p03.200.001 | PROPOSED debate 9 | Fact | should be dead, on TV |  |
 | 100-23.2.p03.500.001 | PROPOSED debate 9 | Relationship | in bed with him | Chief John Whitford |
 | 100-23.2.p03.800.001 | PROPOSED debate 9 | Theme | now he's doing morning shows | Impunity of the powerful |
+| 100-23.2.p00.400.001 | PROPOSED move 9 3 | Speaks | the dead woman's name twice |  |
+| 100-23.2.p00.600.001 | PROPOSED move 9 3 | Acts | announces, no party behind him |  |
+| 100-23.2.p00.800.002 | PROPOSED move 9 3 | Theme | should be dead, asks for their vote | Impunity of the powerful |
+| 100-23.2.p00.400.002 | PROPOSED move 10 6 | Speaks | praises the chief by first name |  |
+| 100-23.2.p00.500.002 | PROPOSED move 10 6 | Relationship | first name | Chief John Whitford |

@@ -12,7 +12,7 @@ Beats and rulings, not finished pages.
 | 830-4.2.b03.650.004 | shot 3.9 | Occurs | It caught nothing but the dark and her own yell |  |
 | 830-4.2.b00.650.005 | tearing 5 | Occurs | there is nothing there |  |
 
-## PROPOSED beats, not ratified, not in any total (15)
+## PROPOSED beats, not ratified, not in any total (24)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -31,3 +31,12 @@ Beats and rulings, not finished pages.
 | 830-4.2.p00.650.013 | PROPOSED hall afterward 1 | Occurs | chanting a man's name a minute ago |  |
 | 830-4.2.p00.650.014 | PROPOSED hall afterward 4 | Occurs | The guard who was put on it is standing at the wrong door |  |
 | 830-4.2.p00.650.015 | PROPOSED hall afterward 8 | Occurs | a guest who fainted |  |
+| 830-4.2.p00.650.016 | PROPOSED move 8 3 | Occurs | has his hand on his holster before he knows he moved it |  |
+| 830-4.2.p00.650.017 | PROPOSED move 9 1 | Occurs | who walked out of this building yesterday with a summons, walks back in |  |
+| 830-4.2.p00.650.018 | PROPOSED move 9 2 | Occurs | disagreed loudest are on the same side |  |
+| 830-4.2.p00.650.019 | PROPOSED move 9 3 | Occurs | a man who should be dead ask for their vote |  |
+| 830-4.2.p00.650.020 | PROPOSED move 9 7 | Occurs | It is not about her care |  |
+| 830-4.2.p00.650.021 | PROPOSED move 10 6 | Occurs | Kain, praising the chief by first name |  |
+| 830-4.2.p00.650.022 | PROPOSED move 11 2 | Occurs | He treats it as a lovely problem |  |
+| 830-4.2.p00.650.023 | PROPOSED move 11 6 | Occurs | Everyone works hard at not looking at Tess |  |
+| 830-4.2.p00.650.024 | PROPOSED move 11 7 | Occurs | having a quiet night for once |  |

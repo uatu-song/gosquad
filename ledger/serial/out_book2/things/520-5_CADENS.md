@@ -10,7 +10,7 @@ Beats and rulings, not finished pages.
 | 520-5.2.r00.900.002 | B-0112 | Ruled | CADENS cannot investigate Geneva's assassination itself, because of the hint that FAERIS drones were used to teleport the shooter in and out of the scene. | Translocation (FAERIS), FAERIS, Geneva Windrow, Geneva's assassination, The shooter, no face shown, The hint that FAERIS drones were used |
 | 520-5.2.r00.900.003 | B-0113 | Ruled | Director Harriet Bourn (Overseer) approaches Ruth through back channels and asks for the squad's help. She does not know who she can trust inside CADENS. | Director Harriet Bourn, Ruth Carter, The Go Squad, The Overseer is Bourn |
 | 520-5.2.r00.900.004 | B-0129, series | Ruled | The danger of Kain winning the presidency is the dismantling of CADENS, which happens in later books. | Harding Kain |
-| 520-5.2.r00.900.005 | B-0196 | Ruled | Possible ('could'): Bourn's hope lies on Ruth, who serves as a CADENS liaison and gains access to headquarters as a secret investigator, watching for anyone she suspects and for leads to give the team. | Ruth Carter, Director Harriet Bourn |
+| 520-5.2.r00.900.005 | B-0196 | Ruled | Possible ('could'): Bourn's hope lies on Ruth, who serves as a CADENS liaison and gains access to headquarters as a secret investigator, watching for anyone she suspects and for leads to give the team. | Ruth Carter, Director Harriet Bourn, Ruth investigates inside CADENS |
 | 520-5.2.r00.900.006 | B-0200 | Ruled | Bourn hired Jericho after the end of Book 1 because he is an expert on the things CADENS deals with: cataclysms. | Dr. Jericho, Director Harriet Bourn |
 | 520-5.2.r00.900.007 | B-0206 | Ruled | Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision. | Director Harriet Bourn, Ruth Carter, Chief John Whitford, The Secretary of Defense, The policeman's ball |
 | 520-5.2.r00.900.008 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Chief John Whitford, Director Harriet Bourn, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
@@ -31,7 +31,7 @@ Beats and rulings, not finished pages.
 | 520-5.2.r00.900.023 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, THE POLICE, everything |
 | 520-5.2.r00.900.024 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, THE POLICE, everything |
 
-## PROPOSED beats, not ratified, not in any total (4)
+## PROPOSED beats, not ratified, not in any total (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -39,3 +39,5 @@ Beats and rulings, not finished pages.
 | 520-5.2.p00.610.001 | PROPOSED convention 3 | Used | her own people in the building |  |
 | 520-5.2.p00.610.002 | PROPOSED backstage scene 5 | Used |  |  |
 | 520-5.2.p00.610.003 | PROPOSED hall afterward 7 | Used | looked at one by one |  |
+| 520-5.2.p00.610.004 | PROPOSED move 10 3 | Used | can't ask her own floor |  |
+| 520-5.2.p00.610.005 | PROPOSED move 10 6 | Used | federal partners shown the door |  |

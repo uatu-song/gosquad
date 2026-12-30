@@ -63,7 +63,7 @@ leahkeys|330|Leah's keys||
 banners|350|The Geneva banners||
 cageshape|350|The shape with too many sides||
 convcenter|410|The convention center||convention center
-precinct|410|The station where Victor is held||precinct/the station/in holding/of holding
+precinct|410|The police station (desk, lobby, interview room, steps)||precinct/the station/in holding/of holding
 ahdiaroom|420|Ahdia's room||into her room
 genevadoor|410|The door with Geneva's name, backstage||
 skyplace|470|The place with no ground and no sky||
@@ -111,3 +111,31 @@ cadensfuture|710|Bourn's agency hangs on the election||
 sidelined|710|Ahdia's sidelining||sidelining begins
 shooterwho|720|Who shot Geneva: the reader isn't told||who did it/shooter's identity/shooter's side
 dronehint|720|The hint that FAERIS drones were used||drones were used
+# added 2026-12-30 (proposed beats for moves 8 to 11)
+regulars|190|The regulars at Leah's counter||
+regcops|190|The two cops who order from Leah every morning||
+backpackkid|100|The kid with the backpack||
+detective|100|The detective who questions Ben||
+lawyer|100|The legal-aid lawyer||
+missinghead|100|The head of state who has missed three events||
+shoptv|250|The TV over Leah's counter||
+lobbytv|250|The station lobby TV||
+penttv|250|The penthouse TV||
+regcopgun|311|The cop's holstered gun at the counter||
+pastries|350|Victor's box of pastries||
+visitorbadge|330|Ruth's CADENS visitor's badge||
+floorplan|330|The CADENS floor plan Tess reads from||
+screenwall|250|The wall of screens at CADENS||
+glasslab|440|The glass-sided lab where Jericho works||
+drawing|350|Jericho's drawing on the glass||
+benheld|710|Ben is held as a witness||held as a witness
+kainrun|710|Kain's run for president||presidential run/presidential race/simply announcing/announces, runs
+basics|710|The squad goes back to basics without powers||back to basics
+ruthleads|710|Ruth takes the chair||takes the chair
+firashaunts|710|Firas haunts Ruth||haunts Ruth/haunting Ruth
+ruthinside|710|Ruth investigates inside CADENS||secret investigator
+caseseized|710|Caledonia PD takes over the convention hall case||
+jerichohelp|710|Jericho's helpful act||seemingly helpful
+tesssuspect|710|Suspicion falls on Tess||suspicion
+drain|730|Ahdia drains whether or not she turns time back||drains regardless
+fearamp|730|Eidolon's fear amplification|MEC-EIDOLON-FEAR|

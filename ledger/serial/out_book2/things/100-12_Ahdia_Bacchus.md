@@ -25,10 +25,10 @@ Beats and rulings, not finished pages.
 | 100-12.2.r00.900.008 | B-0081 | Ruled | Move 1 (d4, the d-pawn) is Ahdia, read metaphorically: she is the center of the storm because her powers keep everyone safe, from the MCC. She need not be mentioned or be the focus of the prose at this move. | The MCC |
 | 100-12.2.r00.900.009 | B-0110 | Ruled | Book 2 is built like its chapter 1: start, end, then the bridge. The ending is the same struggle Korede shows at the beginning (forced to act for justice), carried by Ahdia to the fullest and beyond: she becomes the benevolent dictator, using her powers for good in a way that is morally, ethically and philosophically dubious. | Korede Owolowo |
 | 100-12.2.r00.900.010 | B-0119 | Ruled | Ruth can enter Ahdia's room at the end of the book in that state: credited by everyone, doubting herself. | Ruth Carter |
-| 100-12.2.r00.900.011 | B-0130 | Ruled | Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too. | Firas Bacchus, The Go Squad, Ruth Carter, Grief and how to carry it, Firas goes into the singularity |
+| 100-12.2.r00.900.011 | B-0130 | Ruled | Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too. | Firas Bacchus, The Go Squad, Ruth Carter, Grief and how to carry it, Firas goes into the singularity, The squad goes back to basics without powers, Firas haunts Ruth |
 | 100-12.2.r00.900.012 | B-0131 | Ruled | Ahdia's withdrawal after Geneva's death is a red herring. Book 3 shows she was more motivated than ever after it, on a global political cleansing crusade. | Geneva Windrow, Geneva's assassination |
 | 100-12.2.r00.900.013 | B-0150 | Ruled | Move 1 still also reads as Ahdia unseen at the center. Placements hold their places even though everything may change. |  |
-| 100-12.2.r00.900.014 | B-0151, changed in part by B-0163 | Ruled | Placeholders accepted: move 6 Geneva shot; 9-10 Bourn comes to Ruth; 11 suspicion on Tess (and Jericho's seeming help); 3, 14, 16 Ben follows the money; 13-16 the investigations merge; 12, 15, 17 Ahdia appears to go quiet; 23 and 30 Tess gets what she came for, then pays. | Ruth Carter, Ben Bukowski, Tess Whitford, Dr. Jericho, Director Harriet Bourn, Geneva Windrow |
+| 100-12.2.r00.900.014 | B-0151, changed in part by B-0163 | Ruled | Placeholders accepted: move 6 Geneva shot; 9-10 Bourn comes to Ruth; 11 suspicion on Tess (and Jericho's seeming help); 3, 14, 16 Ben follows the money; 13-16 the investigations merge; 12, 15, 17 Ahdia appears to go quiet; 23 and 30 Tess gets what she came for, then pays. | Ruth Carter, Ben Bukowski, Tess Whitford, Dr. Jericho, Director Harriet Bourn, Geneva Windrow, Suspicion falls on Tess |
 | 100-12.2.r00.900.015 | B-0155 | Ruled | Ryu: Ahdia's support, for the CR-7 treatments and intel on dictators. | Dr. Ryu Matsuda, CR-7, The disappearing dictators |
 | 100-12.2.r00.900.016 | B-0168, series | Ruled | Eidolon is not removed in Book 2; his presence lingers. He is only neutralized by Ahdia's dictator show airing on all screens during the climax of Book 3. | Eidolon, Eidolon's fear amplification |
 | 100-12.2.r00.900.017 | B-0172 | Ruled | Leah derives her self-value from being Battlea. She has a day job as a barista, is on a roller derby team, and squats in Ahdia's penthouse at Ahdia's invitation, which gives her self-esteem issues. | Leah Turner, Ahdia's penthouse |
@@ -36,7 +36,7 @@ Beats and rulings, not finished pages.
 | 100-12.2.r00.900.019 | B-0175 | Ruled | Ahdia needs a cross-teammate interaction with each member of the squad. She is clearly tied to Ruth; her ties to the others are sparse (idea: that sparseness is why she goes solo on her secret missions). | Ruth Carter, The Go Squad |
 | 100-12.2.r00.900.020 | B-0176, series | Ruled | Part of Ahdia's growth is becoming personally involved and invested in her teammates. She loves them for who they are to her but does not allow that love to come back to her; a defense mechanism that she and Leah mirror. | Leah Turner, The bathroom mirror |
 | 100-12.2.r00.900.021 | B-0179, changed in part by B-0216 | Ruled | Move 7 = Ahdia rewinds time to try to save Geneva, spending more power than she can spare; her sidelining begins. White's c-pawn joins her pieces (queen, b-pawn, c-pawn). Placeholder. | Geneva Windrow, Rewinding time, Ahdia's sidelining |
-| 100-12.2.r00.900.022 | B-0180 | Ruled | Her rewinding time is what readers may take as the thing that took its toll on her. The rewind is limited by her life-force drain, which drains regardless of turning time back; a paradox that fascinates Ryu. | Time power, Dr. Ryu Matsuda, Rewinding time |
+| 100-12.2.r00.900.022 | B-0180 | Ruled | Her rewinding time is what readers may take as the thing that took its toll on her. The rewind is limited by her life-force drain, which drains regardless of turning time back; a paradox that fascinates Ryu. | Time power, Dr. Ryu Matsuda, Rewinding time, Ahdia drains whether or not she turns time back |
 | 100-12.2.r00.900.023 | B-0181 | Ruled | Ryu diagnoses and explains the biological impact and the medical reasons Ahdia cannot use her powers for the time being. | Dr. Ryu Matsuda |
 | 100-12.2.r00.900.024 | B-0193 | Ruled | In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175. | Ruth Carter, The Go Squad, Leah Turner |
 | 100-12.2.r00.900.025 | B-0207 | Ruled | Moves 25-26 (Joe's reading): Ahdia looks like she messed up, but her move is a sacrifice play, a hail-Mary diversion from defeat that the enemy can't resist. It gives her return weight after her long absence. |  |
@@ -124,7 +124,7 @@ Beats and rulings, not finished pages.
 | 100-12.2.r00.900.107 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Bellatrix, Geneva Windrow |
 | 100-12.2.r00.900.108 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ruth Carter, Exile Island |
 
-## PROPOSED beats, not ratified, not in any total (68)
+## PROPOSED beats, not ratified, not in any total (74)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -196,3 +196,9 @@ Beats and rulings, not finished pages.
 | 100-12.2.p00.230.006 | PROPOSED hall afterward 8 | Body | can't walk out alone |  |
 | 100-12.2.p00.500.008 | PROPOSED hall afterward 8 | Relationship |  | Dr. Ryu Matsuda |
 | 100-12.2.p00.800.017 | PROPOSED hall afterward 8 | Theme | her number | Power and what it costs the body |
+| 100-12.2.p00.230.007 | PROPOSED move 8 5 | Body | in bed, out |  |
+| 100-12.2.p00.800.018 | PROPOSED move 8 5 | Theme | lower than last night's | Power and what it costs the body |
+| 100-12.2.p00.310.003 | PROPOSED move 8 6 | Ability limit | can't use her powers for now |  |
+| 100-12.2.p00.800.019 | PROPOSED move 8 6 | Theme | spent what she had left | Power and what it costs the body |
+| 100-12.2.p00.610.007 | PROPOSED move 9 4 | Used | behind her door |  |
+| 100-12.2.p00.610.008 | PROPOSED move 11 5 | Used |  |  |

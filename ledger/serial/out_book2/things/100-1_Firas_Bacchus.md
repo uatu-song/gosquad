@@ -22,7 +22,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-1.2.r00.900.001 | B-0130 | Ruled | Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too. | The Go Squad, Ruth Carter, Ahdia Bacchus, Grief and how to carry it, Firas goes into the singularity |
+| 100-1.2.r00.900.001 | B-0130 | Ruled | Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too. | The Go Squad, Ruth Carter, Ahdia Bacchus, Grief and how to carry it, Firas goes into the singularity, The squad goes back to basics without powers, Firas haunts Ruth |
 | 100-1.2.r00.900.002 | B-0188 | Ruled | The Go Squad are not immune or resistant to Eidolon; they should be terrified. Spitball, needing earlier setup: Firas's training in fear management (the fear a parkour master has to overcome, nearly a superpower), learned by each of them, is what lets them function. | Eidolon's fear amplification, The Go Squad, Parkour and freerunning, Eidolon, Fear response: fight, flight or freeze as fuel |
 | 100-1.2.r00.900.003 | B-0190 | Ruled | Job: bring up Firas's training organically, with each squad member facing their fears; the flashbacks cannot be obviously about fear management. | Fear response: fight, flight or freeze as fuel |
 | 100-1.2.r00.900.004 | B-0191 | Ruled | Firas's teaching on fear (Joe's wording, 'something like that'): fight, flight or freeze are all three usable as fuel. Planted early where it sounds like fortune-cookie nonsense; pays off when it becomes useful in the moment. | Fear response: fight, flight or freeze as fuel, Firas's line on fear |
@@ -40,9 +40,10 @@ Beats and rulings, not finished pages.
 | 100-1.2.r00.900.016 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
 | 100-1.2.r00.900.017 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-1.2.p04.400.001 | PROPOSED treatment 1 | Speaks | "Oh hey, I knew you were in there somewhere." |  |
 | 100-1.2.p04.500.001 | PROPOSED treatment 1 | Relationship |  | Ahdia Bacchus |
+| 100-1.2.p00.610.001 | PROPOSED move 9 5 | Used |  |  |

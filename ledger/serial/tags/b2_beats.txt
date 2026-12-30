@@ -1,5 +1,5 @@
 # Book 2, shots Joe ratified or had codified (BEATS_FEAR_RESPONSE.md). Beats, not pages. Theme tags are the Book 2 thread's readings.
-# Letters: T the tearing (ratified, chapter not set). D debate, R treatment, S station, C convention, N backstage, H speech and shot, W rewind, A hall afterward are PROPOSED: the heading in the beats file decides.
+# Letters: T the tearing (ratified, chapter not set). D debate, R treatment, S station, C convention, N backstage, H speech and shot, W rewind, A hall afterward, M8 to M11 moves 8 to 11 are PROPOSED: the heading in the beats file decides.
 # Shots 2.4 to 2.7 don't say which squad member it is, so they are coded to the squad and to the Book 1 power that matches.
 1.1 korede,bathroom act talks himself up; korede feel trying not to be scared; bathroom use; clock when midday; korede,fearresponse theme trying not to be scared; korede,avoid theme talking himself up and it isn't working
 1.2 korede act bargains about not going; bathroom use; korede,avoid theme "It isn't his problem"
@@ -112,3 +112,32 @@ A.6 bourn act both hands on her friend; hallmedics act take her hands away; bour
 A.7 bourn act the Director again; bourn know doesn't trust her own people; cadens use looked at one by one; bourn say gives the next order to Ben; bourn,ben bond she trusts him; rig use; dronehint use; bourn,secrets theme one face at a time
 A.8 ryu act gets her out the slow way; ryu know reads her number; ryu body fingers never start drumming; ahdia body can't walk out alone; translocation limit she can't take them anywhere; ryu,ryubadge use passes as staff; ryu,ahdia bond; ahdiaryu use; ahdia,bodycost theme her number; powercost use; biometrics use; sidelined use; convcenter use a service corridor
 A.9 hallphone use still recording, the counter climbing; hallstage use; hallphone,watched theme the counter is climbing
+M8.1 beanpost use; leah act opens, mutes the TV; shoptv use eleven seconds on a loop; genevashot use on TV; clock when early
+M8.2 regulars act come in wrong; regcops act take the table facing the door; beanpost use; regulars,fearresponse theme asks if the back exit is unlocked; eidolon use effect only, not shown; fearamp use effect only, not shown
+M8.3 backpackkid act reaches into his backpack; regcops act a hand on the holster; regcopgun use; regulars know everybody sees; regcops,fearresponse theme before he knows he moved it; regcops,instfail theme a cop's hand on his gun over a wallet; eidolon use effect only, not shown; fearamp use effect only, not shown; beanpost use
+M8.4 shoptv use muted crawl; dictators use; missinghead use; geneva use the candidate; leah act turns it off; beanpost use
+M8.5 penthouse use; ahdiaroom use; ahdia body in bed, out; ryu act has not left; lunchbag use empty; ryu say reads Ruth the number; biometrics use; ahdia,bodycost theme lower than last night's; clock when last night; sidelined use
+M8.6 ryu say explains it to Ruth; ryu,ruth bond doctor to doctor; ruth know Ahdia tried to take it back; rewind use; timepower limit cannot use any of it for now; ahdia limit can't use her powers for now; drain use; powercost use; sidelined use; ahdia,bodycost theme spent what she had left
+M8.7 ruth say no buttons; ryu say no buttons; palmbutton use looked at, no use now; ahdiahelped use; unpowered use; basics setup
+M8.8 precinct use interview room; ben,bensuit wear still in it; detective say asks what he saw on the catwalk; ben say says he saw nothing; ben know knows one group that comes and goes like that; rig use; dronehint use; benheld use; ben,secrets theme says he saw nothing; tesssuspect setup knows exactly one group; shooterwho use; bengig use
+M9.1 precinct use lobby; victor act comes back with a lawyer and pastries; lawyer use; pastries use; commcenter use; desksergeant use; victor know the sergeant's kid by name; benheld use; clock when yesterday
+M9.2 ben say "You didn't have to."; victor say "Leah did it for me."; ben,victor bond on the same side; bailout use; benheld use he comes out; debate use who disagreed loudest
+M9.3 lobbytv use; kain act announces, no party behind him; kain say the dead woman's name twice; kainrun use; elect use; geneva use; podium use; desksergeant act turns it up; ben,victor act watch; kain,impunity theme should be dead, asks for their vote; precinct use
+M9.4 penthouse use; squad act together but for Ahdia; ruth say tells them what Ryu told her; squad limit nobody has a button; unpowered use; ahdia use behind her door; sidelined use; palmbutton use gone; ahdiaroom use her door
+M9.5 ruth say they do it the way they did before; basics use; ruthleads use; firashaunts use; ruth say one of Firas's lines, and stops; firas use; ruth,grief theme what comes out is one of his; ruth,leadership theme Ruth says it
+M9.6 ben say objects, on tactics; victor say answers him; victor act stands next to Ruth; victor,ruth bond at her side from here on; ruth,ben bond he objects; ruthleads use; ruth,leadership theme Victor stands with her
+M9.7 ryu act holds out a badge; ryu say Overseer wants Ahdia's physician to come in; overseer use; bourn use back channel; visitorbadge use; ruthinside setup; penthouse use
+M10.1 cadenshq use; ruth act walks in as a visitor; visitorbadge wear; ryu act walks her through three doors; tess say reads the floor plan; floorplan use; earpieces use; penthouse,couch use where Tess sits; ruthinside use
+M10.2 bournoffice use; bourn act does not sit behind the desk; crossedpage use in a sleeve; bourndesk use; genevabourn use; bourn,grief theme keeps the page in a sleeve
+M10.3 bourn say asks Ruth to look for whoever did it; shooterwho use left nothing; ruth,bourn bond; cadens use can't ask her own floor; ruthinside use; bourn,secrets theme cannot ask her own floor
+M10.4 ruth say asks what to look for; bourn say doesn't know; ruthinside use; cadensstaff use anyone who looks at her too long, or not at all
+M10.5 ruth say yes, too fast; ruth act decides alone; ruthleads use; ruthinside use; ruth,leadership theme made it alone; ruth,bourn bond
+M10.6 screenwall use; whitford act press conference; caseseized use; ccpd act takes the hall and everything in it; cadens use federal partners shown the door; kain say praises the chief by first name; kain,whitford bond first name; payroll use; convcenter use; whitford,impunity theme takes the hall and everything in it; cadenshq use
+M10.7 tess say "That's my dad."; tess,whitford bond father and daughter; tessdad use; earpieces use; ruth act keeps walking
+M11.1 glasslab use; ryu act introduces them; jericho fact hired by Bourn after last year; jericho look rumpled, kind; jericho act offers the good chair; ruth,jericho bond; clock when last year; ruthinside use
+M11.2 ruth say asks how a person gets into a sealed room and out; jericho say treats it as a lovely problem; drawing use; ruthinside use; shooterwho use; glasslab use
+M11.3 jericho say nobody can, except by the drones; dronehint use; faeris use the drones, how many exist; jerichohelp use; stolengear use not all in the building; tesssuspect use; jericho know how many there are
+M11.4 ruth know does the arithmetic; tess know has heard all of it; tesssuspect use; earpieces use; ruth,tess bond neither speaks; tess,secrets theme neither speaks
+M11.5 jericho act walks her out and holds the door; jericho feel hopes Ahdia is resting; ahdia use; jerichohelp use; glasslab use
+M11.6 penthouse use; ruth say tells the room what the expert said; squad act don't look at Tess; ben act looks; tess,ben bond he looks; tesssuspect use; rig use he was on that catwalk; clock when night; squad,teamfirst theme everyone works hard at not looking
+M11.7 tess say "Say it."; squad act nobody does; penttv use the chief's press conference; whitford use; couch use empty; caledonia use a quiet night for once; tesssuspect use; tess,squad bond; caseseized use

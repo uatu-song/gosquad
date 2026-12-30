@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 710-26.2.r00.900.003 | B-0153 | Ruled | Victor: the romance with Leah, not tacked on; aim for crowd-pleasing. | Victor Hernandez, Leah Turner |
 | 710-26.2.r00.900.004 | B-0169 | Ruled | Victor and Leah became a couple only between Books 1 and 2. Book 1 shows their flirtation; the reader has not seen them together as a couple before Book 2. | Victor Hernandez, Leah Turner |
 | 710-26.2.r00.900.005 | B-0170 | Ruled | The romance turns on a fear of commitment that comes from their line of work: they could lose each other in an instant. Leah is the skeptic about closer ties; she wants it but is too practical to indulge fully. Victor pushes for deeper commitment, romantic, caring and vulnerable. Her later incapacitation proves her right and devastates him. | Victor Hernandez, Leah Turner |
-| 710-26.2.r00.900.006 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Leah Turner, Victor Hernandez, Ben Bukowski, The station where Victor is held, Leah bails Victor out of holding |
+| 710-26.2.r00.900.006 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Leah Turner, Victor Hernandez, Ben Bukowski, The police station (desk, lobby, interview room, steps), Leah bails Victor out of holding |
 
 ## PROPOSED beats, not ratified, not in any total (4)
 
