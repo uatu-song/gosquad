@@ -1350,3 +1350,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Tess might catch something Kain says that is out of context for her. Working knowledge behind it: Kain is furious about having one of his clones kidnapped. Tess learns about the Kain clones, which is valuable, and learns that her father is a goon, not a boss.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN, CHAPTERS:CH-2-19
+
+## 2026-12-30: Move 19: go-ahead to lay it out on this footing (B-0461)
+
+**Joe, verbatim:** "Make it happen"
+
+**Ruled:** Joe's go-ahead to lay move 19 out on the footing agreed in the thread: Ruth leaves from mending Leah and goes to Jericho alone, who names Eidolon; Tess takes her FAERIS off Ruth to spy on Kain and her father, learns of the clones and that her father is a goon. The shots are Claude's proposal, not ratified.
+
+**Filed:** CHAPTERS:CH-2-19
