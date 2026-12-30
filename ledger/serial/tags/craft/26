@@ -54,7 +54,7 @@ act 185-195 fight The Go Squad take down the four officers
 129 J undr ahdia Hey, little bro
 131 cal filing injuries
 135 J bant,irn ahdia how fat or skinny you’ve gotten
-141 sim like rounds through drywall | J irn narr driven his car at a kaiju anyway
+141 sim like rounds through drywall | J irn,pop narr driven his car at a kaiju anyway
 143 J dry ahdia more polite company
 145 rep Later
 147 rep Later
@@ -114,3 +114,10 @@ act 185-195 fight The Go Squad take down the four officers
 175 iro wholly untroubled by the arrangement
 185 met let the whole street go
 63 J undr narr the kid was already going to miss
+25 AP s,j Monty Python and the Holy Grail (possible nod) = I got better
+3 AP n,p Movie voiceover = you do the voiceover
+35 AP s,j Action movies = in like, every action movie
+67 AP n,j Saturday morning cartoons, Wile E. Coyote and the Road Runner (not named) = the anvil, the tunnel painted onto a rock face, the coyote
+121 AP n,j Kaiju movies = He wouldn't miss a kaiju
+125 AP n,p Movie voiceover = the voiceover cut out
+141 AP n,j Kaiju movies = driven his car at a kaiju

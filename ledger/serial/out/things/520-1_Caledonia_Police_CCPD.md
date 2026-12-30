@@ -10,7 +10,7 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CCPD
 | 600 Acts | 4 |
 | 610 Used | 13 |
 | 620 Knows | 1 |
-| 800 Theme | 18 |
+| 800 Theme | 19 |
 
 ## 110 Named
 
@@ -80,14 +80,15 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CCPD
 | 520-1.1.09.800.005 | 9:13 | drug flooding, shooting first, protection money | Institutions fail the people they serve, Impunity of the powerful |
 | 520-1.1.09.800.006 | 9:16 |  | Institutions fail the people they serve |
 | 520-1.1.09.800.007 | 9:80 |  | Institutions fail the people they serve |
-| 520-1.1.10.800.008 | 10:15 |  | Institutions fail the people they serve |
-| 520-1.1.10.800.009 | 10:18 |  | Institutions fail the people they serve |
-| 520-1.1.10.800.010 | 10:20 |  | Institutions fail the people they serve |
-| 520-1.1.10.800.011 | 10:53 |  | Institutions fail the people they serve |
-| 520-1.1.11.800.012 | 11:16 |  | Institutions fail the people they serve |
-| 520-1.1.15.800.013 | 15:5 | beating people for existing while Black | Chief John Whitford, Institutions fail the people they serve |
-| 520-1.1.16.800.014 | 16:9 | a raid on people who gather | Institutions fail the people they serve |
-| 520-1.1.16.800.015 | 16:53 |  | Institutions fail the people they serve |
-| 520-1.1.16.800.016 | 16:139 |  | Institutions fail the people they serve |
-| 520-1.1.17.800.017 | 17:71 | institutional credibility | Chief John Whitford, Institutions fail the people they serve |
-| 520-1.1.21.800.018 | 21:125 |  | Institutions fail the people they serve |
+| 520-1.1.10.800.008 | 10:7 |  | Institutions fail the people they serve |
+| 520-1.1.10.800.009 | 10:15 |  | Institutions fail the people they serve |
+| 520-1.1.10.800.010 | 10:18 |  | Institutions fail the people they serve |
+| 520-1.1.10.800.011 | 10:20 |  | Institutions fail the people they serve |
+| 520-1.1.10.800.012 | 10:53 |  | Institutions fail the people they serve |
+| 520-1.1.11.800.013 | 11:16 |  | Institutions fail the people they serve |
+| 520-1.1.15.800.014 | 15:5 | beating people for existing while Black | Chief John Whitford, Institutions fail the people they serve |
+| 520-1.1.16.800.015 | 16:9 | a raid on people who gather | Institutions fail the people they serve |
+| 520-1.1.16.800.016 | 16:53 |  | Institutions fail the people they serve |
+| 520-1.1.16.800.017 | 16:139 |  | Institutions fail the people they serve |
+| 520-1.1.17.800.018 | 17:71 | institutional credibility | Chief John Whitford, Institutions fail the people they serve |
+| 520-1.1.21.800.019 | 21:125 |  | Institutions fail the people they serve |

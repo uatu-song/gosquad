@@ -141,3 +141,6 @@ say 65 trapvoice
 81 squadpowers use
 151 tankstrength use
 157 tankstrength use
+81 unpowered use
+83 unpowered use
+87 unpowered use

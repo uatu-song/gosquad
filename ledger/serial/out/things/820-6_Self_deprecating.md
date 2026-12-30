@@ -4,7 +4,7 @@ Craft: humor.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 90 |
+| 650 Occurs | 91 |
 
 ## 650 Occurs
 
@@ -71,32 +71,33 @@ Craft: humor.
 | 820-6.1.15.650.059 | 15:297 | My penthouse has excellent TV | Ahdia Bacchus |
 | 820-6.1.15.650.060 | 15:315 | Freeze Frame | Dr. Ryu Matsuda |
 | 820-6.1.15.650.061 | 15:337 | uniquely qualified to certify | The narration, as a joke teller |
-| 820-6.1.16.650.062 | 16:39 | Much sweatier | Ahdia Bacchus |
-| 820-6.1.20.650.063 | 20:13 | my mouth tries to catch up | Dr. Ryu Matsuda |
-| 820-6.1.20.650.064 | 20:227 | gas station food | Ahdia Bacchus |
-| 820-6.1.21.650.065 | 21:7 | regular people with really expensive | Tess Whitford |
-| 820-6.1.21.650.066 | 21:17 | even if I sucked at it | Tess Whitford |
-| 820-6.1.21.650.067 | 21:19 | brave or just idiots | Tess Whitford |
-| 820-6.1.21.650.068 | 21:19 | Probably both | Tess Whitford |
-| 820-6.1.21.650.069 | 21:63 | I look like bait | Leah Turner |
-| 820-6.1.21.650.070 | 21:139 | Feeling like bait | Leah Turner |
-| 820-6.1.21.650.071 | 21:179 | My powers are more, like | Victor Hernandez |
-| 820-6.1.21.650.072 | 21:201 | I know nothing about art | Leah Turner |
-| 820-6.1.22.650.073 | 22:185 | once with her mouth full | The narration, as a joke teller |
-| 820-6.1.25.650.074 | 25:37 | figured out that I could about fifteen minutes ago | Ahdia Bacchus |
-| 820-6.1.25.650.075 | 25:65 | couldn’t even leave her apartment for dinner | Ahdia Bacchus |
-| 820-6.1.25.650.076 | 25:69 | screwed up the distribution | Ahdia Bacchus |
-| 820-6.1.25.650.077 | 25:73 | painfully, audaciously, anti-social | Ahdia Bacchus |
-| 820-6.1.26.650.078 | 26:19 | hospital chic | Ahdia Bacchus |
-| 820-6.1.26.650.079 | 26:31 | worse Tuesdays | Ahdia Bacchus |
-| 820-6.1.26.650.080 | 26:35 | pre-fight banter | Ahdia Bacchus |
-| 820-6.1.26.650.081 | 26:35 | limited material | Ahdia Bacchus |
-| 820-6.1.26.650.082 | 26:35 | comedic timing | Ahdia Bacchus |
-| 820-6.1.26.650.083 | 26:39 | I’m really, really not | Ahdia Bacchus |
-| 820-6.1.26.650.084 | 26:51 | My feet are cold | Ahdia Bacchus |
-| 820-6.1.26.650.085 | 26:51 | having a stroke | Ahdia Bacchus |
-| 820-6.1.26.650.086 | 26:153 | Stupid, probably | Firas Bacchus |
-| 820-6.1.26.650.087 | 26:159 | a little ridiculous | The narration, as a joke teller |
-| 820-6.1.30.650.088 | 30:99 | booty calling me | Ahdia Bacchus |
-| 820-6.1.30.650.089 | 30:181 | rooftops in our pajamas | Leah Turner |
-| 820-6.1.30.650.090 | 30:311 | getting old ladies safely across | Ruth Carter |
+| 820-6.1.16.650.062 | 16:17 | the man behind the curtain | The narration, as a joke teller |
+| 820-6.1.16.650.063 | 16:39 | Much sweatier | Ahdia Bacchus |
+| 820-6.1.20.650.064 | 20:13 | my mouth tries to catch up | Dr. Ryu Matsuda |
+| 820-6.1.20.650.065 | 20:227 | gas station food | Ahdia Bacchus |
+| 820-6.1.21.650.066 | 21:7 | regular people with really expensive | Tess Whitford |
+| 820-6.1.21.650.067 | 21:17 | even if I sucked at it | Tess Whitford |
+| 820-6.1.21.650.068 | 21:19 | brave or just idiots | Tess Whitford |
+| 820-6.1.21.650.069 | 21:19 | Probably both | Tess Whitford |
+| 820-6.1.21.650.070 | 21:63 | I look like bait | Leah Turner |
+| 820-6.1.21.650.071 | 21:139 | Feeling like bait | Leah Turner |
+| 820-6.1.21.650.072 | 21:179 | My powers are more, like | Victor Hernandez |
+| 820-6.1.21.650.073 | 21:201 | I know nothing about art | Leah Turner |
+| 820-6.1.22.650.074 | 22:185 | once with her mouth full | The narration, as a joke teller |
+| 820-6.1.25.650.075 | 25:37 | figured out that I could about fifteen minutes ago | Ahdia Bacchus |
+| 820-6.1.25.650.076 | 25:65 | couldn’t even leave her apartment for dinner | Ahdia Bacchus |
+| 820-6.1.25.650.077 | 25:69 | screwed up the distribution | Ahdia Bacchus |
+| 820-6.1.25.650.078 | 25:73 | painfully, audaciously, anti-social | Ahdia Bacchus |
+| 820-6.1.26.650.079 | 26:19 | hospital chic | Ahdia Bacchus |
+| 820-6.1.26.650.080 | 26:31 | worse Tuesdays | Ahdia Bacchus |
+| 820-6.1.26.650.081 | 26:35 | pre-fight banter | Ahdia Bacchus |
+| 820-6.1.26.650.082 | 26:35 | limited material | Ahdia Bacchus |
+| 820-6.1.26.650.083 | 26:35 | comedic timing | Ahdia Bacchus |
+| 820-6.1.26.650.084 | 26:39 | I’m really, really not | Ahdia Bacchus |
+| 820-6.1.26.650.085 | 26:51 | My feet are cold | Ahdia Bacchus |
+| 820-6.1.26.650.086 | 26:51 | having a stroke | Ahdia Bacchus |
+| 820-6.1.26.650.087 | 26:153 | Stupid, probably | Firas Bacchus |
+| 820-6.1.26.650.088 | 26:159 | a little ridiculous | The narration, as a joke teller |
+| 820-6.1.30.650.089 | 30:99 | booty calling me | Ahdia Bacchus |
+| 820-6.1.30.650.090 | 30:181 | rooftops in our pajamas | Leah Turner |
+| 820-6.1.30.650.091 | 30:311 | getting old ladies safely across | Ruth Carter |

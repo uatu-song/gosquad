@@ -29,7 +29,7 @@ act 32-36 escape Firas escapes the warehouse (told by Firas)
 52 iro That’s enough
 54 dir Ahdia understood that feeling too
 57 J sarc ahdia You stupid idiots
-58 met playing cops and robbers | J sarc ahdia playing cops and robbers
+58 met playing cops and robbers | J sarc,pop ahdia playing cops and robbers
 62 J sarc,pop ahdia like you’re Batgirl or something | sim like you’re Batgirl | rep It’s a joke
 63 J sarc firas more Slurpees and Parliaments
 64 J sarc ahdia Nice
@@ -39,7 +39,7 @@ act 32-36 escape Firas escapes the warehouse (told by Firas)
 74 tho This is insane
 75 J sarc narr wannabe-superhero team | rep wannabe-superheroes | iro This would never have happened
 76 J sarc narr What a joke | sim like a bad dream, like a nightmare | cal that annoying ringtone | tho Crimson Sable? What a joke
-78 J dry narr YouTube videos she watched while eating her cereal | iro elaborate prank he was pulling | dir elaborate prank | J dark narr dye pack of blood
+78 J dry,pop narr YouTube videos she watched while eating her cereal | iro elaborate prank he was pulling | dir elaborate prank | J dark narr dye pack of blood
 80 cli We’ll see
 5 iro Is this normal
 7 iro That is engaging armed enemies
@@ -69,3 +69,8 @@ act 32-36 escape Firas escapes the warehouse (told by Firas)
 8 dir that’s why . . . it went through
 12 und Sorry it was like this
 60 rep You of all people should know better
+58 AP s,j Cops and robbers (children's game) = playing cops and robbers
+62 AP s,j Batman = playing Batman | AP s,j Batgirl = like you're Batgirl
+68 AP s,j Power Rangers (not named) = doing karate against the putty patrol
+78 AP n,j YouTube videos = all the YouTube videos she watched
+75 AP n,p Superheroes (genre) = a wannabe-superhero team

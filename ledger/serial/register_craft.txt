@@ -97,3 +97,8 @@ h_closein|640|Closing the distance||
 h_pressure|640|Touch placed in frozen time||
 h_knockout|640|Knockout, method not shown||
 h_krav|640|Reads as Krav Maga: close defense against a gun (Claude's reading)||
+aref_all|740|Ahdia's pop culture references, all||
+aref_sj|740|Ahdia's pop culture references: spoken, a joke||
+aref_sp|740|Ahdia's pop culture references: spoken, not a joke||
+aref_nj|740|Ahdia's pop culture references: narrated, a joke||
+aref_np|740|Ahdia's pop culture references: narrated, not a joke||

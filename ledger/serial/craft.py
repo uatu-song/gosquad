@@ -3,9 +3,10 @@ Used by build.py and build_b2.py. Tag lines (tags/craft/):
  pov 5-23 who [note]      who holds the point of view, one line per unbroken stretch (narr = outside any one person)
  act 5-23 kind name       an action scene; name '^' = the scene before it goes on
  37 met words | J dry,self who words | PK roll who words | HH kick who words
-   device, joke, parkour move, hand-to-hand move. The words are exact and checked against the line."""
+   device, joke, parkour move, hand-to-hand move.
+ 37 AP s,j Title = words  a pop culture reference of Ahdia's: s spoken by Ahdia, n narrated from Ahdia's point of view; j a joke, p not. The words are exact and checked against the line."""
 import re,os
-CON2={120:'In this class',320:'Parkour move',330:'Hand-to-hand move',650:'Occurs',850:'Holds point of view',860:'Makes a joke'}
+CON2={120:'In this class',320:'Parkour move',330:'Hand-to-hand move',650:'Occurs',850:'Holds point of view',860:'Makes a joke',870:'Makes a pop culture reference'}
 Z=lambda s:re.sub(r'[^a-z0-9]','',s.lower())
 def load(H,reg):
     for l in open(H+'/register_craft.txt'):
@@ -20,7 +21,7 @@ def load(H,reg):
             reg[k]=dict(shelf=int(s),name=n,old='',al=[a for a in al.split('/') if a])
             C.append((k,[m for m in mem.split(',') if m]))
     return C
-PIN2=['alljokes','allpov','allacts','p_all','h_all']
+PIN2=['aref_all','aref_sj','aref_sp','aref_nj','aref_np','alljokes','allpov','allacts','p_all','h_all']
 SC={'last':None,'n':0}
 def read(f,reg,line,body,bad,ref,people):
     """line(n) gives the text; body = line numbers that must have a point of view; people(a,b) = who acts in it"""
@@ -57,6 +58,12 @@ def read(f,reg,line,body,bad,ref,people):
                 for k in ty:add(n,k,650,q,[who])
                 add(n,'alljokes',650,q+' ('+', '.join(reg[k]['name'] if k in reg else k for k in ty)+')',[who])
                 add(n,who,860,q,ty+([pov.get(n)] if w[2]=='narr' and pov.get(n) and pov[n]!='narr' else []))
+            elif w[0]=='AP':
+                ty=w[1].replace(',','');nm,q=' '.join(w[2:]).split(' = ')
+                t=f"{q} ({nm}; {'spoken' if ty[0]=='s' else 'narrated'}, {'a joke' if ty[1]=='j' else 'not a joke'})"
+                for k in('aref_all','aref_'+ty):add(n,k,650,t,['ahdia'])
+                add(n,'ahdia',870,t,['aref_'+ty])
+                if (pov.get(n)!='ahdia' and ty[0]=='n'):bad.append(f'{ref}:{n} narrated reference outside Ahdia point of view')
             elif w[0] in('PK','HH'):
                 k=('p_' if w[0]=='PK' else 'h_')+w[1];ks=w[2].split(',');q=' '.join(w[3:]);al=k[:2]+'all'
                 add(n,k,650,q,ks)

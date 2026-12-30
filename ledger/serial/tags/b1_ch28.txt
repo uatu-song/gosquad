@@ -135,3 +135,4 @@ say 163 -
 141 heartbond use
 163 heartbond use
 69 heartdraw use
+17 powercost use

@@ -9,12 +9,12 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 230 Body | 9 |
 | 240 Mind | 14 |
 | 300 Uses ability | 13 |
-| 320 Parkour move | 6 |
+| 320 Parkour move | 8 |
 | 330 Hand-to-hand move | 3 |
 | 500 Relationship | 54 |
 | 600 Acts | 36 |
 | 610 Used | 39 |
-| 620 Knows | 3 |
+| 620 Knows | 4 |
 | 800 Theme | 34 |
 | 860 Makes a joke | 1 |
 
@@ -102,11 +102,13 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | Code | Line | What | With |
 |---|---|---|---|
 | 510-1.1.07.320.001 | 7:63 | an amorphous freerunning track | Sprint or running line |
-| 510-1.1.08.320.002 | 8:5 | dove, each in a direction | Dive |
-| 510-1.1.09.320.003 | 9:27 | jumped, bounced, rolled and dove | Leap or jump |
-| 510-1.1.09.320.004 | 9:27 | rolled and dove | Roll (safety roll, dive roll) |
-| 510-1.1.18.320.005 | 18:71 | crossing gaps the flashlights | Sprint or running line |
-| 510-1.1.22.320.006 | 22:111 | They went through together | Dive |
+| 510-1.1.07.320.002 | 7:63 | jumped and pushed the muscle heads | Leap or jump |
+| 510-1.1.08.320.003 | 8:5 | dove, each in a direction | Dive |
+| 510-1.1.09.320.004 | 9:27 | jumped, bounced, rolled and dove | Leap or jump |
+| 510-1.1.09.320.005 | 9:27 | rolled and dove | Roll (safety roll, dive roll) |
+| 510-1.1.09.320.006 | 9:27 | rolled and dove | Dive |
+| 510-1.1.18.320.007 | 18:71 | crossing gaps the flashlights | Sprint or running line |
+| 510-1.1.22.320.008 | 22:111 | They went through together | Dive |
 
 ## 330 Hand-to-hand move
 
@@ -266,7 +268,8 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 |---|---|---|---|
 | 510-1.1.23.620.001 | 23:17 |  | Ahdia caused the squad's "powers" |
 | 510-1.1.23.620.002 | 23:37 |  | CADENS |
-| 510-1.1.25.620.003 | 25:93 | works it out, untagged speaker |  |
+| 510-1.1.24.620.003 | 24:171 |  |  |
+| 510-1.1.25.620.004 | 25:93 | works it out, untagged speaker |  |
 
 ## 800 Theme
 

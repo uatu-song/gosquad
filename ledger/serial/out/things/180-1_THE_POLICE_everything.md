@@ -16,7 +16,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | Code | Line | What | With |
 |---|---|---|---|
 | 180-1.1.01.120.001 | 1:9 |  | Caledonia Police (CCPD) |
-| 180-1.1.01.120.002 | 1:10 |  | Caledonia Police (CCPD) |
+| 180-1.1.01.120.002 | 1:10 |  | Caledonia Police (CCPD), How Caledonia is policed |
 | 180-1.1.01.120.003 | 1:11 |  | Caledonia Police (CCPD) |
 | 180-1.1.01.120.004 | 1:16 |  | Caledonia Police (CCPD) |
 | 180-1.1.01.120.005 | 1:17 |  | Police scanner |
@@ -42,7 +42,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.09.120.025 | 9:78 |  | Regular police officers |
 | 180-1.1.09.120.026 | 9:80 |  | Caledonia Police (CCPD), The two officers' pistols, Regular police officers |
 | 180-1.1.10.120.027 | 10:6 |  | Regular police officers |
-| 180-1.1.10.120.028 | 10:7 |  | The two officers' pistols, Regular police officers |
+| 180-1.1.10.120.028 | 10:7 |  | Caledonia Police (CCPD), The two officers' pistols, Regular police officers |
 | 180-1.1.10.120.029 | 10:11 |  | Regular police officers |
 | 180-1.1.10.120.030 | 10:13 |  |  |
 | 180-1.1.10.120.031 | 10:14 |  | Regular police officers |
@@ -61,8 +61,8 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.10.120.044 | 10:35 |  | Police helicopter |
 | 180-1.1.10.120.045 | 10:38 |  | Police helicopter |
 | 180-1.1.10.120.046 | 10:39 |  | Police dogs |
-| 180-1.1.10.120.047 | 10:44 |  | Caledonia Police (CCPD) |
-| 180-1.1.10.120.048 | 10:50 |  |  |
+| 180-1.1.10.120.047 | 10:44 |  | Caledonia Police (CCPD), How the police found the squad |
+| 180-1.1.10.120.048 | 10:50 |  | How the police found the squad |
 | 180-1.1.10.120.049 | 10:51 |  | Police helicopter |
 | 180-1.1.10.120.050 | 10:52 |  | Police helicopter |
 | 180-1.1.10.120.051 | 10:53 |  | Caledonia Police (CCPD), Police helicopter |

@@ -4,7 +4,7 @@ Themes. Named code in the ledgers: THM-POWER-AND-WHAT-IT-COSTS-THE-BODY.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 31 |
+| 800 Theme | 34 |
 
 ## 800 Theme
 
@@ -25,19 +25,22 @@ Themes. Named code in the ledgers: THM-POWER-AND-WHAT-IT-COSTS-THE-BODY.
 | 810-9.1.16.800.013 | 16:43 |  | Ahdia Bacchus |
 | 810-9.1.16.800.014 | 16:55 |  | Ahdia Bacchus |
 | 810-9.1.16.800.015 | 16:85 |  | Ahdia Bacchus |
-| 810-9.1.16.800.016 | 16:109 | quality of life goes first | Ahdia Bacchus |
-| 810-9.1.16.800.017 | 16:117 | "That's not an option." | Ahdia Bacchus |
-| 810-9.1.19.800.018 | 19:75 | "dying to give us powers we never had" | Ruth Carter |
-| 810-9.1.19.800.019 | 19:143 |  | Ahdia Bacchus |
-| 810-9.1.20.800.020 | 20:161 |  | Ahdia Bacchus |
-| 810-9.1.23.800.021 | 23:25 |  | Ahdia Bacchus |
-| 810-9.1.23.800.022 | 23:117 |  | Ahdia Bacchus |
-| 810-9.1.23.800.023 | 23:169 |  | Ahdia Bacchus |
-| 810-9.1.24.800.024 | 24:125 |  |  |
-| 810-9.1.24.800.025 | 24:171 | pays standing | Ahdia Bacchus |
-| 810-9.1.26.800.026 | 26:61 |  |  |
-| 810-9.1.26.800.027 | 26:69 |  |  |
-| 810-9.1.27.800.028 | 27:9 | paying openly | Ahdia Bacchus |
-| 810-9.1.27.800.029 | 27:53 |  | Harding Kain |
-| 810-9.1.27.800.030 | 27:55 |  | Ahdia Bacchus |
-| 810-9.1.29.800.031 | 29:69 |  | Ahdia Bacchus |
+| 810-9.1.16.800.016 | 16:103 |  |  |
+| 810-9.1.16.800.017 | 16:109 | quality of life goes first | Ahdia Bacchus |
+| 810-9.1.16.800.018 | 16:117 | "That's not an option." | Ahdia Bacchus |
+| 810-9.1.19.800.019 | 19:75 | "dying to give us powers we never had" | Ruth Carter |
+| 810-9.1.19.800.020 | 19:143 |  | Ahdia Bacchus |
+| 810-9.1.20.800.021 | 20:31 |  | Ahdia Bacchus |
+| 810-9.1.20.800.022 | 20:161 |  | Ahdia Bacchus |
+| 810-9.1.23.800.023 | 23:25 |  | Ahdia Bacchus |
+| 810-9.1.23.800.024 | 23:117 |  | Ahdia Bacchus |
+| 810-9.1.23.800.025 | 23:169 |  | Ahdia Bacchus |
+| 810-9.1.24.800.026 | 24:87 |  |  |
+| 810-9.1.24.800.027 | 24:125 |  |  |
+| 810-9.1.24.800.028 | 24:171 | pays standing | Ahdia Bacchus |
+| 810-9.1.26.800.029 | 26:61 |  |  |
+| 810-9.1.26.800.030 | 26:69 |  |  |
+| 810-9.1.27.800.031 | 27:9 | paying openly | Ahdia Bacchus |
+| 810-9.1.27.800.032 | 27:53 |  | Harding Kain |
+| 810-9.1.27.800.033 | 27:55 |  | Ahdia Bacchus |
+| 810-9.1.29.800.034 | 29:69 |  | Ahdia Bacchus |

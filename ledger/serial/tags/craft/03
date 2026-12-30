@@ -29,7 +29,7 @@ pov 5-86 ahdia
 54 J pop narr nothing like Grey’s Anatomy | rep Terrifying. Real
 55 per mean-looking
 57 J pop,dark narr don’t you die on me
-58 J pop,dark narr definitely drugs | sim about the size of a jewelry box
+58 J dark narr definitely drugs | sim about the size of a jewelry box
 60 for Cellular regeneration therapy
 62 J pop,dark narr less meth and more saving her brother’s life
 67 rep Barely breathing
@@ -79,3 +79,13 @@ pov 5-86 ahdia
 18 iro annoyingly so
 39 rep no hospital
 71 rep But double might be enough
+30 AP n,p Movie death scenes = every movie death scene she'd ever watched | AP n,j "This is fine" meme (not named) = This is fine. Totally fine | AP n,j Grey's Anatomy = Just like that Grey's Anatomy episode
+42 AP n,j TV crime shows on USA Network = every crime show on USA Network at 2 AM | AP n,j Breaking Bad = some Breaking Bad situation
+43 AP n,j Crime movies = From what Ahdia knew of movies
+50 AP n,j TV medical dramas = The kind of fast you see in TV medical dramas
+54 AP n,j Grey's Anatomy = This was nothing like Grey's Anatomy
+57 AP n,j TV medical dramas = recognized that tone from TV medical dramas
+62 AP n,j Breaking Bad = Very Breaking Bad
+74 AP n,j TV medical dramas = The TV would have dramatic music here
+82 AP n,p TV medical dramas = more TV medical drama stuff | AP n,j Online review ratings = Zero out of ten, would not recommend
+30 J pop,dark narr Just like that Grey's Anatomy episode

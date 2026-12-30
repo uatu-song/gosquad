@@ -6,7 +6,7 @@ Abilities: trained skills.
 |---|---|
 | 110 Named | 1 |
 | 300 Uses ability | 8 |
-| 610 Used | 5 |
+| 610 Used | 6 |
 
 ## 110 Named
 
@@ -31,6 +31,7 @@ Abilities: trained skills.
 |---|---|---|---|
 | 620-13.1.22.610.001 | 22:55 | he built it | Firas Bacchus |
 | 620-13.1.26.610.002 | 26:29 |  | The Go Squad |
-| 620-13.1.26.610.003 | 26:175 |  | The Go Squad |
-| 620-13.1.27.610.004 | 27:21 |  | The Go Squad |
-| 620-13.1.28.610.005 | 28:27 |  | The Go Squad |
+| 620-13.1.26.610.003 | 26:173 |  |  |
+| 620-13.1.26.610.004 | 26:175 |  | The Go Squad |
+| 620-13.1.27.610.005 | 27:21 |  | The Go Squad |
+| 620-13.1.28.610.006 | 28:27 |  | The Go Squad |

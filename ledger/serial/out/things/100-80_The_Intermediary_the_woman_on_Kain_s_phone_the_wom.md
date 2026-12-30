@@ -13,6 +13,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 600 Acts | 23 |
 | 620 Knows | 9 |
 | 630 Setup | 6 |
+| 800 Theme | 1 |
 
 ## 100 On the page
 
@@ -140,3 +141,9 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-80.1.17.630.004 | 17:275 |  |  |
 | 100-80.1.17.630.005 | 17:289 | repeats what was said underground |  |
 | 100-80.1.17.630.006 | 17:309 | all ready in forty-eight hours | The trap at District 7 |
+
+## 800 Theme
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-80.1.17.800.001 | 17:275 |  | Power without oversight |

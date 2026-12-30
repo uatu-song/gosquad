@@ -13,12 +13,12 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 240 Mind | 53 |
 | 300 Uses ability | 20 |
 | 310 Ability limit | 2 |
-| 320 Parkour move | 24 |
+| 320 Parkour move | 25 |
 | 330 Hand-to-hand move | 7 |
 | 400 Speaks | 116 |
 | 500 Relationship | 131 |
 | 600 Acts | 90 |
-| 610 Used | 37 |
+| 610 Used | 38 |
 | 620 Knows | 4 |
 | 630 Setup | 6 |
 | 640 Payoff | 1 |
@@ -298,18 +298,19 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-1.1.01.320.010 | 1:25 | safety landing | Safety landing |
 | 100-1.1.01.320.011 | 1:39 | shimmied down the side of it | Climb |
 | 100-1.1.01.320.012 | 1:39 | sprinted to where the crime | Sprint or running line |
-| 100-1.1.01.320.013 | 1:56 | dashed down the alleyway | Sprint or running line |
-| 100-1.1.01.320.014 | 1:56 | dove behind a nearby dumpster | Dive |
-| 100-1.1.02.320.015 | 2:30 | sprinted back to the clearing first | Sprint or running line |
-| 100-1.1.02.320.016 | 2:82 | take off like a shot | Sprint or running line |
-| 100-1.1.02.320.017 | 2:89 | he was off like a bolt | Sprint or running line |
-| 100-1.1.05.320.018 | 5:24 | hopped on the back | Leap or jump |
-| 100-1.1.05.320.019 | 5:36 | booking it across this narrow catwalk | Sprint or running line |
-| 100-1.1.05.320.020 | 5:36 | I kash vaulted over some crates | Kash vault |
-| 100-1.1.05.320.021 | 5:36 | rolled into a room | Roll (safety roll, dive roll) |
-| 100-1.1.05.320.022 | 5:36 | did a wall run | Wall run |
-| 100-1.1.05.320.023 | 5:36 | climbed out | Climb |
-| 100-1.1.05.320.024 | 5:36 | I pop vaulted over him | Pop vault |
+| 100-1.1.01.320.013 | 1:39 | dove down below to the fire escape | Drop |
+| 100-1.1.01.320.014 | 1:56 | dashed down the alleyway | Sprint or running line |
+| 100-1.1.01.320.015 | 1:56 | dove behind a nearby dumpster | Dive |
+| 100-1.1.02.320.016 | 2:30 | sprinted back to the clearing first | Sprint or running line |
+| 100-1.1.02.320.017 | 2:82 | take off like a shot | Sprint or running line |
+| 100-1.1.02.320.018 | 2:89 | he was off like a bolt | Sprint or running line |
+| 100-1.1.05.320.019 | 5:24 | hopped on the back | Leap or jump |
+| 100-1.1.05.320.020 | 5:36 | booking it across this narrow catwalk | Sprint or running line |
+| 100-1.1.05.320.021 | 5:36 | I kash vaulted over some crates | Kash vault |
+| 100-1.1.05.320.022 | 5:36 | rolled into a room | Roll (safety roll, dive roll) |
+| 100-1.1.05.320.023 | 5:36 | did a wall run | Wall run |
+| 100-1.1.05.320.024 | 5:36 | climbed out | Climb |
+| 100-1.1.05.320.025 | 5:36 | I pop vaulted over him | Pop vault |
 
 ## 330 Hand-to-hand move
 
@@ -702,20 +703,21 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-1.1.05.610.021 | 5:27 |  | Firas's binoculars |
 | 100-1.1.05.610.022 | 5:58 |  | Ruth Carter |
 | 100-1.1.06.610.023 | 6:8 |  | Parkour and freerunning |
-| 100-1.1.12.610.024 | 12:5 |  | The plyo box |
-| 100-1.1.12.610.025 | 12:31 |  | Fear sold as safety |
-| 100-1.1.12.610.026 | 12:121 |  | The dagger on Firas's filing cabinet |
-| 100-1.1.13.610.027 | 13:31 | downstairs |  |
-| 100-1.1.18.610.028 | 18:33 |  |  |
-| 100-1.1.21.610.029 | 21:111 |  | "No better place, no better time" |
-| 100-1.1.22.610.030 | 22:55 | he built it | Squad formations, Worthy vs useful |
-| 100-1.1.23.610.031 | 23:1 | takes them | Data drives |
-| 100-1.1.25.610.032 | 25:9 | still doesn't know | Firas doesn't know Ahdia is alive |
-| 100-1.1.26.610.033 | 26:45 |  | Firas doesn't know Ahdia is alive |
-| 100-1.1.26.610.034 | 26:159 | offers it | Firas's black tactical body armor |
-| 100-1.1.27.610.035 | 27:13 |  | Firas doesn't know Ahdia is alive |
-| 100-1.1.28.610.036 | 28:125 | translocated out | Tess Whitford |
-| 100-1.1.29.610.037 | 29:141 | puts the eighth dose in her | The eight autoinjectors |
+| 100-1.1.07.610.024 | 7:41 | the boy wonder |  |
+| 100-1.1.12.610.025 | 12:5 |  | The plyo box |
+| 100-1.1.12.610.026 | 12:31 |  | Fear sold as safety |
+| 100-1.1.12.610.027 | 12:121 |  | The dagger on Firas's filing cabinet |
+| 100-1.1.13.610.028 | 13:31 | downstairs |  |
+| 100-1.1.18.610.029 | 18:33 |  |  |
+| 100-1.1.21.610.030 | 21:111 |  | "No better place, no better time" |
+| 100-1.1.22.610.031 | 22:55 | he built it | Squad formations, Worthy vs useful |
+| 100-1.1.23.610.032 | 23:1 | takes them | Data drives |
+| 100-1.1.25.610.033 | 25:9 | still doesn't know | Firas doesn't know Ahdia is alive |
+| 100-1.1.26.610.034 | 26:45 |  | Firas doesn't know Ahdia is alive |
+| 100-1.1.26.610.035 | 26:159 | offers it | Firas's black tactical body armor |
+| 100-1.1.27.610.036 | 27:13 |  | Firas doesn't know Ahdia is alive |
+| 100-1.1.28.610.037 | 28:125 | translocated out | Tess Whitford |
+| 100-1.1.29.610.038 | 29:141 | puts the eighth dose in her | The eight autoinjectors |
 
 ## 620 Knows
 
@@ -757,7 +759,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-1.1.04.800.008 | 4:62 |  | Secrets and their cost |
 | 100-1.1.05.800.009 | 5:10 | couldn't eat or sleep after the parents | Grief and how to carry it |
 | 100-1.1.05.800.010 | 5:22 | didn't tell her | Secrets and their cost |
-| 100-1.1.05.800.011 | 5:65 | "At least we're out there doing something" | Avoidance vs action |
+| 100-1.1.05.800.011 | 5:65 | "At least we're out there doing something" | Avoidance vs action, Ordinary people choosing to act |
 | 100-1.1.05.800.012 | 5:67 | "When are you going to let go" | Ahdia Bacchus, Grief and how to carry it |
 | 100-1.1.12.800.013 | 12:27 |  | Avoidance vs action |
 | 100-1.1.12.800.014 | 12:37 |  | You don't have to fix things for others |

@@ -10,7 +10,7 @@ act 17-35 infiltration Ruth and Ahdia get into the warehouse
 act 41-43 standoff The guard catches Ruth and Ahdia
 6 J irn narr definitely not four-dimensional objects
 7 J sarc narr legitimately call shenanigans
-8 J sarc narr Since when could he fly | rhq Since when could he fly
+8 J sarc,pop narr Since when could he fly | rhq Since when could he fly
 10 J bant ruth might get a splinter
 11 J sarc ahdia Don’t be dumb
 12 J bant,sarc ruth Besides the dinner wear | und really gives off the wrong impression
@@ -52,3 +52,8 @@ act 41-43 standoff The guard catches Ruth and Ahdia
 21 rep next to a stack of two, next to a stack of three
 34 iro another not-so-safe activity
 34 J undr narr another not-so-safe activity
+8 AP n,j Superman (not named) = fly to the tops of them in single bounds
+17 AP n,j Animal Planet = she saw once on Animal Planet
+26 AP n,j Phil Hellmuth and the World Series of Poker = Phil Hellmuth was in the World Series of Poker
+28 AP n,j Professional Bowlers Association on ESPN2 = Professional Bowlers Association broadcasts
+37 AP n,j Spider-Man = spidey-senses, like Spider-Man does

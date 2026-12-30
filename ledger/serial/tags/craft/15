@@ -44,7 +44,7 @@ pov 1-341 ahdia
 191 J bant ahdia your heart rate went up | dir heart rate went up
 193 J awk ryu I get excited about tech
 195 J pop,bant ahdia It’s over 9,000
-199 J word ahdia I contain multitudes
+199 J word,pop ahdia I contain multitudes
 201 sim like a man whose birthday had arrived early
 203 J self,pop ahdia anime at 4 AM
 205 J bant ryu raising your clearance level
@@ -127,3 +127,12 @@ pov 1-341 ahdia
 335 met before she could build an answer
 215 per light gathered itself beside the console
 15 J dry bourn a handful of parkour vigilantes
+73 AP s,j Spider-Man: Homecoming = I've seen Homecoming like six times
+163 AP s,j Superheroes (genre) = the superhero aesthetic
+195 AP s,j Dragon Ball Z, "over 9,000" = It's over 9,000
+199 AP s,j Walt Whitman, "Song of Myself" (not named) = I contain multitudes
+203 AP s,p Anime (genre) = I watched a lot of anime
+227 AP s,p Dragon Ball Z (not named) = What show did I reference earlier
+241 AP s,j Cosplay = I'm either cosplaying | AP s,j Batman (not named) = about to brood on a rooftop
+289 AP s,j Training montages = I watch a lot of training montages
+265 AP n,j Casting for a film or show = no complaints about the casting

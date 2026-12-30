@@ -102,7 +102,7 @@ rows+=craft.classes(CLS,rows,pos)
 rows.sort(key=lambda r:(r[0],r[1],r[3]))
 first={}
 for i,r in enumerate(rows):
-    if r[2] not in first and r[3]!=0 and (r[3] not in(320,330,850,860) or reg[r[2]]['shelf']==840):first[r[2]]=i
+    if r[2] not in first and r[3]!=0 and (r[3] not in(320,330,850,860,870) or reg[r[2]]['shelf']==840):first[r[2]]=i
 order=sorted(first,key=lambda k:(k not in PIN,PIN.index(k) if k in PIN else 0,first[k]))
 num=collections.Counter()
 for k in order:num[reg[k]['shelf']]+=1;reg[k]['num']=num[reg[k]['shelf']]

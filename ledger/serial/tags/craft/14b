@@ -4,7 +4,7 @@ act 111-119 replay Ahdia's three rescues the night of the ambush, played back
 1 per The mug had survived the night | J absd narr ready to negotiate
 5 J dry narr The mug declined | per The mug declined
 7 J pop ahdia Za Warudo | met full menu
-9 J pop,self narr feel as stupid as she looked | J pop narr anime villain | per the universe had already shown a taste
+9 J self narr feel as stupid as she looked | J pop narr anime villain | per the universe had already shown a taste
 11 met a cold ember | for this costs you | per the instinct that had ridden with her
 13 J absd narr threatening a beverage | J absd narr Meaningful eye contact | rep Commands. Gestures. | met hit the floor of her patience
 19 met a white ribbon parked in the air
@@ -125,3 +125,7 @@ act 111-119 replay Ahdia's three rescues the night of the ambush, played back
 221 rep Exactly the right amount of pressure
 241 iro presumably for some future footage session
 229 und whatever family drama you’re processing
+7 AP s,j JoJo's Bizarre Adventure, "Za Warudo" (not named) = Za Warudo
+9 AP n,j JoJo's Bizarre Adventure, the villain (not named) = an anime villain | AP n,j Star Wars, the Force choke = the Force-choke hand
+65 AP n,j "That roller derby movie" (not named) = that roller derby movie
+9 J pop narr the Force-choke hand

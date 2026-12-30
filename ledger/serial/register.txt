@@ -939,3 +939,26 @@ scaffold0|360|The scaffolding on Firas's route||
 lumber1|360|The stack of lumber on Firas's route||
 violetpen|230|The violet surgical marking pen||
 tankuniforms|340|The enhanced officers' torn uniforms||
+tarzan|740|Tarzan||
+moviedeath|740|Movie death scenes||
+finememe|740|The "This is fine" meme||
+crimemovies|740|Crime movies||
+starreview|740|Online star reviews||
+scifigenre|740|Science fiction||
+copsrobbers|740|Cops and robbers (the game)||
+supergenre|740|Superheroes as a genre||
+moviehench|740|Movie villains and their henchmen||
+filmsets|740|Film and TV sets, crews, casting and voiceover||
+disastermovies|740|Disaster movies||
+cmdmovies|740|Movie command centers||
+enhance|740|TV crime shows that say "enhance"||
+whitman|740|Walt Whitman, "Song of Myself"||
+animegenre|740|Anime||
+cosplay|740|Cosplay||
+montages|740|Training montages||
+tvnetwork|740|Television networks||
+comicbooks|740|Comic books||
+backdead|740|Back-from-the-dead horror||
+callin|740|Radio call-in shows||
+montypython|740|Monty Python and the Holy Grail||
+actionmovies|740|Action movies||

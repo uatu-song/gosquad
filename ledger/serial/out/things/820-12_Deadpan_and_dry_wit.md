@@ -4,7 +4,7 @@ Craft: humor.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 151 |
+| 650 Occurs | 152 |
 
 ## 650 Occurs
 
@@ -37,127 +37,128 @@ Craft: humor.
 | 820-12.1.11.650.025 | 11:10 | trouble the cops put themselves through | The narration, as a joke teller |
 | 820-12.1.11.650.026 | 11:47 | Nope, just a normal looking dude | The narration, as a joke teller |
 | 820-12.1.12.650.027 | 12:25 | extra as hell | Tess Whitford |
-| 820-12.1.13.650.028 | 13:7 | mourning the three grand | The narration, as a joke teller |
-| 820-12.1.13.650.029 | 13:33 | She decided, officially | The narration, as a joke teller |
-| 820-12.1.13.650.030 | 13:39 | It’s terrible | Colonel Bentley Mack |
-| 820-12.1.13.650.031 | 13:57 | Something like that | Director Harriet Bourn |
-| 820-12.1.13.650.032 | 13:71 | Among other things | Colonel Bentley Mack |
-| 820-12.1.13.650.033 | 13:83 | Business casual pajamas | Colonel Bentley Mack |
-| 820-12.1.13.650.034 | 13:83 | And a wooden plank | Colonel Bentley Mack |
-| 820-12.1.13.650.035 | 13:87 | as much as advertised | The narration, as a joke teller |
-| 820-12.1.13.650.036 | 13:93 | You should have died | Colonel Bentley Mack |
-| 820-12.1.13.650.037 | 13:119 | ‘Insane’ is baseline | Director Harriet Bourn |
-| 820-12.1.13.650.038 | 13:121 | the terrible coffee did nothing against it | The narration, as a joke teller |
-| 820-12.1.13.650.039 | 13:169 | lasted about six hours | Director Harriet Bourn |
-| 820-12.1.13.650.040 | 13:171 | I had to get angry | Ahdia Bacchus |
-| 820-12.1.13.650.041 | 13:179 | Time gets weird | Colonel Bentley Mack |
-| 820-12.1.13.650.042 | 13:181 | Then you got ambitious | Colonel Bentley Mack |
-| 820-12.1.13.650.043 | 13:229 | three-thousand-dollar hum | The narration, as a joke teller |
-| 820-12.1.14a.650.044 | 14a:11 | brief professional dissent | The narration, as a joke teller |
-| 820-12.1.14a.650.045 | 14a:15 | finish being technically true | The narration, as a joke teller |
-| 820-12.1.14a.650.046 | 14a:17 | She hated that it worked | The narration, as a joke teller |
-| 820-12.1.14a.650.047 | 14a:21 | We have protocols | Colonel Bentley Mack |
-| 820-12.1.14a.650.048 | 14a:23 | Somehow that was scarier | The narration, as a joke teller |
-| 820-12.1.14a.650.049 | 14a:27 | It doesn’t help, but people feel better | Director Harriet Bourn |
-| 820-12.1.14a.650.050 | 14a:29 | Space inverted anyway | The narration, as a joke teller |
-| 820-12.1.14a.650.051 | 14a:47 | Better is relative | Director Harriet Bourn |
-| 820-12.1.14a.650.052 | 14a:51 | sitting stopped being optional | The narration, as a joke teller |
-| 820-12.1.14a.650.053 | 14a:65 | on an installment plan | The narration, as a joke teller |
-| 820-12.1.14a.650.054 | 14a:81 | flat delivery was what awe looked like | The narration, as a joke teller |
-| 820-12.1.14a.650.055 | 14a:97 | called it a fix | The narration, as a joke teller |
-| 820-12.1.14a.650.056 | 14a:125 | no consonants in it | The narration, as a joke teller |
-| 820-12.1.14b.650.057 | 14b:5 | The mug declined | The narration, as a joke teller |
-| 820-12.1.14b.650.058 | 14b:39 | apparently the only member | The narration, as a joke teller |
-| 820-12.1.14b.650.059 | 14b:41 | got scientific about it | The narration, as a joke teller |
-| 820-12.1.14b.650.060 | 14b:57 | which made her two for three | The narration, as a joke teller |
-| 820-12.1.14b.650.061 | 14b:61 | hadn’t done much for her either | The narration, as a joke teller |
-| 820-12.1.14b.650.062 | 14b:63 | suggesting the ladder had been optional | The narration, as a joke teller |
-| 820-12.1.14b.650.063 | 14b:89 | effort still had to go somewhere | The narration, as a joke teller |
-| 820-12.1.14b.650.064 | 14b:141 | do it again | Director Harriet Bourn |
-| 820-12.1.14b.650.065 | 14b:169 | stick your tongue out at your brother | Director Harriet Bourn |
-| 820-12.1.14b.650.066 | 14b:221 | Exactly the right amount of pressure | Director Harriet Bourn |
-| 820-12.1.15.650.067 | 15:15 | a handful of parkour vigilantes | Director Harriet Bourn |
-| 820-12.1.15.650.068 | 15:49 | interchangeable and in a drawer | The narration, as a joke teller |
-| 820-12.1.15.650.069 | 15:55 | loudly arguing both sides | The narration, as a joke teller |
-| 820-12.1.15.650.070 | 15:61 | running on enthusiasm instead | The narration, as a joke teller |
-| 820-12.1.15.650.071 | 15:81 | We’ll skip the presentation | Director Harriet Bourn |
-| 820-12.1.15.650.072 | 15:85 | a warning about the slides | The narration, as a joke teller |
-| 820-12.1.15.650.073 | 15:105 | Not remotely | Ahdia Bacchus |
-| 820-12.1.15.650.074 | 15:179 | efficient and creepy in that order | The narration, as a joke teller |
-| 820-12.1.15.650.075 | 15:247 | Just for dinner | Dr. Ryu Matsuda |
-| 820-12.1.15.650.076 | 15:327 | Desperately | Ahdia Bacchus |
-| 820-12.1.15.650.077 | 15:339 | but it was doing | The narration, as a joke teller |
-| 820-12.1.16.650.078 | 16:1 | seriously undersold the basement | The narration, as a joke teller |
-| 820-12.1.16.650.079 | 16:7 | Ryu treated as a Tuesday | The narration, as a joke teller |
-| 820-12.1.16.650.080 | 16:15 | worked strictly as shoes | The narration, as a joke teller |
-| 820-12.1.16.650.081 | 16:67 | set down gently on the gym mats | The narration, as a joke teller |
-| 820-12.1.17.650.082 | 17:5 | billed it for monthly | The narration, as a joke teller |
-| 820-12.1.17.650.083 | 17:7 | precisely as useful as he cost | The narration, as a joke teller |
-| 820-12.1.17.650.084 | 17:13 | serviceable asset, but depreciating | The narration, as a joke teller |
-| 820-12.1.17.650.085 | 17:55 | After his third whiskey | Chief John Whitford |
-| 820-12.1.17.650.086 | 17:69 | Your ego is showing | Harding Kain |
-| 820-12.1.17.650.087 | 17:235 | died billions of years ago | Chief John Whitford |
-| 820-12.1.18.650.088 | 18:13 | I like it when they’re not organized | Tess Whitford |
-| 820-12.1.18.650.089 | 18:35 | Or kill me | Tess Whitford |
-| 820-12.1.18.650.090 | 18:63 | she had RSVP’d for five | The narration, as a joke teller |
-| 820-12.1.19.650.091 | 19:5 | strictly out of habit | The narration, as a joke teller |
-| 820-12.1.19.650.092 | 19:85 | blood pressure has opinions | The narration, as a joke teller |
-| 820-12.1.19.650.093 | 19:111 | a scientist doing fieldwork badly | The narration, as a joke teller |
-| 820-12.1.19.650.094 | 19:179 | like a mint on a pillow | The narration, as a joke teller |
-| 820-12.1.20.650.095 | 20:17 | took two full seconds to decide about him | The narration, as a joke teller |
-| 820-12.1.20.650.096 | 20:57 | We don’t wait for grant approval | Dr. Ryu Matsuda |
-| 820-12.1.20.650.097 | 20:181 | no water stain on it | The narration, as a joke teller |
-| 820-12.1.21.650.098 | 21:3 | She left the cans in frame | The narration, as a joke teller |
-| 820-12.1.21.650.099 | 21:5 | Well, most of them | Tess Whitford |
-| 820-12.1.21.650.100 | 21:37 | which was cowardice | The narration, as a joke teller |
-| 820-12.1.21.650.101 | 21:47 | I’m picking the dress | Leah Turner |
-| 820-12.1.21.650.102 | 21:57 | clearly a tactical decision | The narration, as a joke teller |
-| 820-12.1.21.650.103 | 21:75 | punching cops in the face | Leah Turner |
-| 820-12.1.21.650.104 | 21:77 | after we rescue Jericho | Tess Whitford |
-| 820-12.1.21.650.105 | 21:91 | Technically you are | Victor Hernandez |
-| 820-12.1.21.650.106 | 21:107 | Noted | Ben Bukowski |
-| 820-12.1.21.650.107 | 21:111 | Let’s rob a billionaire | Firas Bacchus |
-| 820-12.1.21.650.108 | 21:123 | one of Ben’s favors | The narration, as a joke teller |
-| 820-12.1.21.650.109 | 21:189 | past any schedule Tess recognized | The narration, as a joke teller |
-| 820-12.1.21.650.110 | 21:203 | felt helpful for a second | The narration, as a joke teller |
-| 820-12.1.21.650.111 | 21:263 | Concerned citizens | Victor Hernandez |
-| 820-12.1.21.650.112 | 21:269 | Yeah, we know | Victor Hernandez |
-| 820-12.1.22.650.113 | 22:11 | the only honest cover | The narration, as a joke teller |
-| 820-12.1.22.650.114 | 22:19 | nobody at the table had believed her | The narration, as a joke teller |
-| 820-12.1.22.650.115 | 22:47 | it was delivery | The narration, as a joke teller |
-| 820-12.1.22.650.116 | 22:49 | wearing his own window | The narration, as a joke teller |
-| 820-12.1.22.650.117 | 22:49 | something close to courtesy | The narration, as a joke teller |
-| 820-12.1.22.650.118 | 22:93 | did not strictly need, and took anyway | The narration, as a joke teller |
-| 820-12.1.22.650.119 | 22:115 | refusing the straight line down | The narration, as a joke teller |
-| 820-12.1.22.650.120 | 22:125 | Gloom Girl happened | Ben Bukowski |
-| 820-12.1.22.650.121 | 22:137 | Mostly | Ben Bukowski |
-| 820-12.1.22.650.122 | 22:155 | did what phones do | The narration, as a joke teller |
-| 820-12.1.22.650.123 | 22:161 | That was weird | Victor Hernandez |
-| 820-12.1.22.650.124 | 22:163 | That was nice | Tess Whitford |
-| 820-12.1.22.650.125 | 22:171 | patient about it | The narration, as a joke teller |
-| 820-12.1.23.650.126 | 23:5 | Long version or short version | Ruth Carter |
-| 820-12.1.23.650.127 | 23:7 | Medium version | Ben Bukowski |
-| 820-12.1.23.650.128 | 23:75 | sounds great | Dr. Jericho |
-| 820-12.1.23.650.129 | 23:215 | Don’t care | Tess Whitford |
-| 820-12.1.24.650.130 | 24:43 | loudly disagreeing with itself | The narration, as a joke teller |
-| 820-12.1.24.650.131 | 24:45 | wearing a week without sleep | The narration, as a joke teller |
-| 820-12.1.25.650.132 | 25:13 | Definitely not | Victor Hernandez |
-| 820-12.1.25.650.133 | 25:25 | you’re here at all for one | Ruth Carter |
-| 820-12.1.26.650.134 | 26:1 | hospital’s idea of calm | The narration, as a joke teller |
-| 820-12.1.26.650.135 | 26:5 | around the fifteen-foot mark | The narration, as a joke teller |
-| 820-12.1.26.650.136 | 26:69 | somewhere less convenient | The narration, as a joke teller |
-| 820-12.1.26.650.137 | 26:75 | in no particular hurry | The narration, as a joke teller |
-| 820-12.1.26.650.138 | 26:85 | mostly a problem of levers | The narration, as a joke teller |
-| 820-12.1.26.650.139 | 26:107 | had . . . enough? | Ahdia Bacchus |
-| 820-12.1.26.650.140 | 26:143 | more polite company | Ahdia Bacchus |
-| 820-12.1.27.650.141 | 27:21 | faintly sentimental | The narration, as a joke teller |
-| 820-12.1.27.650.142 | 27:49 | courtesy is the cheapest instrument | The narration, as a joke teller |
-| 820-12.1.28.650.143 | 28:85 | he had been dry then | The narration, as a joke teller |
-| 820-12.1.28.650.144 | 28:107 | more important than careers | Colonel Bentley Mack |
-| 820-12.1.30.650.145 | 30:29 | written it up as a result | The narration, as a joke teller |
-| 820-12.1.30.650.146 | 30:33 | still not going to mention it | The narration, as a joke teller |
-| 820-12.1.30.650.147 | 30:61 | shouldn’t give you ideas | Ahdia Bacchus |
-| 820-12.1.30.650.148 | 30:117 | the one she used on cashiers | The narration, as a joke teller |
-| 820-12.1.30.650.149 | 30:205 | It’s why I asked | Director Harriet Bourn |
-| 820-12.1.30.650.150 | 30:375 | which was insured | The narration, as a joke teller |
-| 820-12.1.30.650.151 | 30:385 | It came in over. Worth it | The narration, as a joke teller |
+| 820-12.1.12.650.028 | 12:139 | you don’t smudge the screen | The narration, as a joke teller |
+| 820-12.1.13.650.029 | 13:7 | mourning the three grand | The narration, as a joke teller |
+| 820-12.1.13.650.030 | 13:33 | She decided, officially | The narration, as a joke teller |
+| 820-12.1.13.650.031 | 13:39 | It’s terrible | Colonel Bentley Mack |
+| 820-12.1.13.650.032 | 13:57 | Something like that | Director Harriet Bourn |
+| 820-12.1.13.650.033 | 13:71 | Among other things | Colonel Bentley Mack |
+| 820-12.1.13.650.034 | 13:83 | Business casual pajamas | Colonel Bentley Mack |
+| 820-12.1.13.650.035 | 13:83 | And a wooden plank | Colonel Bentley Mack |
+| 820-12.1.13.650.036 | 13:87 | as much as advertised | The narration, as a joke teller |
+| 820-12.1.13.650.037 | 13:93 | You should have died | Colonel Bentley Mack |
+| 820-12.1.13.650.038 | 13:119 | ‘Insane’ is baseline | Director Harriet Bourn |
+| 820-12.1.13.650.039 | 13:121 | the terrible coffee did nothing against it | The narration, as a joke teller |
+| 820-12.1.13.650.040 | 13:169 | lasted about six hours | Director Harriet Bourn |
+| 820-12.1.13.650.041 | 13:171 | I had to get angry | Ahdia Bacchus |
+| 820-12.1.13.650.042 | 13:179 | Time gets weird | Colonel Bentley Mack |
+| 820-12.1.13.650.043 | 13:181 | Then you got ambitious | Colonel Bentley Mack |
+| 820-12.1.13.650.044 | 13:229 | three-thousand-dollar hum | The narration, as a joke teller |
+| 820-12.1.14a.650.045 | 14a:11 | brief professional dissent | The narration, as a joke teller |
+| 820-12.1.14a.650.046 | 14a:15 | finish being technically true | The narration, as a joke teller |
+| 820-12.1.14a.650.047 | 14a:17 | She hated that it worked | The narration, as a joke teller |
+| 820-12.1.14a.650.048 | 14a:21 | We have protocols | Colonel Bentley Mack |
+| 820-12.1.14a.650.049 | 14a:23 | Somehow that was scarier | The narration, as a joke teller |
+| 820-12.1.14a.650.050 | 14a:27 | It doesn’t help, but people feel better | Director Harriet Bourn |
+| 820-12.1.14a.650.051 | 14a:29 | Space inverted anyway | The narration, as a joke teller |
+| 820-12.1.14a.650.052 | 14a:47 | Better is relative | Director Harriet Bourn |
+| 820-12.1.14a.650.053 | 14a:51 | sitting stopped being optional | The narration, as a joke teller |
+| 820-12.1.14a.650.054 | 14a:65 | on an installment plan | The narration, as a joke teller |
+| 820-12.1.14a.650.055 | 14a:81 | flat delivery was what awe looked like | The narration, as a joke teller |
+| 820-12.1.14a.650.056 | 14a:97 | called it a fix | The narration, as a joke teller |
+| 820-12.1.14a.650.057 | 14a:125 | no consonants in it | The narration, as a joke teller |
+| 820-12.1.14b.650.058 | 14b:5 | The mug declined | The narration, as a joke teller |
+| 820-12.1.14b.650.059 | 14b:39 | apparently the only member | The narration, as a joke teller |
+| 820-12.1.14b.650.060 | 14b:41 | got scientific about it | The narration, as a joke teller |
+| 820-12.1.14b.650.061 | 14b:57 | which made her two for three | The narration, as a joke teller |
+| 820-12.1.14b.650.062 | 14b:61 | hadn’t done much for her either | The narration, as a joke teller |
+| 820-12.1.14b.650.063 | 14b:63 | suggesting the ladder had been optional | The narration, as a joke teller |
+| 820-12.1.14b.650.064 | 14b:89 | effort still had to go somewhere | The narration, as a joke teller |
+| 820-12.1.14b.650.065 | 14b:141 | do it again | Director Harriet Bourn |
+| 820-12.1.14b.650.066 | 14b:169 | stick your tongue out at your brother | Director Harriet Bourn |
+| 820-12.1.14b.650.067 | 14b:221 | Exactly the right amount of pressure | Director Harriet Bourn |
+| 820-12.1.15.650.068 | 15:15 | a handful of parkour vigilantes | Director Harriet Bourn |
+| 820-12.1.15.650.069 | 15:49 | interchangeable and in a drawer | The narration, as a joke teller |
+| 820-12.1.15.650.070 | 15:55 | loudly arguing both sides | The narration, as a joke teller |
+| 820-12.1.15.650.071 | 15:61 | running on enthusiasm instead | The narration, as a joke teller |
+| 820-12.1.15.650.072 | 15:81 | We’ll skip the presentation | Director Harriet Bourn |
+| 820-12.1.15.650.073 | 15:85 | a warning about the slides | The narration, as a joke teller |
+| 820-12.1.15.650.074 | 15:105 | Not remotely | Ahdia Bacchus |
+| 820-12.1.15.650.075 | 15:179 | efficient and creepy in that order | The narration, as a joke teller |
+| 820-12.1.15.650.076 | 15:247 | Just for dinner | Dr. Ryu Matsuda |
+| 820-12.1.15.650.077 | 15:327 | Desperately | Ahdia Bacchus |
+| 820-12.1.15.650.078 | 15:339 | but it was doing | The narration, as a joke teller |
+| 820-12.1.16.650.079 | 16:1 | seriously undersold the basement | The narration, as a joke teller |
+| 820-12.1.16.650.080 | 16:7 | Ryu treated as a Tuesday | The narration, as a joke teller |
+| 820-12.1.16.650.081 | 16:15 | worked strictly as shoes | The narration, as a joke teller |
+| 820-12.1.16.650.082 | 16:67 | set down gently on the gym mats | The narration, as a joke teller |
+| 820-12.1.17.650.083 | 17:5 | billed it for monthly | The narration, as a joke teller |
+| 820-12.1.17.650.084 | 17:7 | precisely as useful as he cost | The narration, as a joke teller |
+| 820-12.1.17.650.085 | 17:13 | serviceable asset, but depreciating | The narration, as a joke teller |
+| 820-12.1.17.650.086 | 17:55 | After his third whiskey | Chief John Whitford |
+| 820-12.1.17.650.087 | 17:69 | Your ego is showing | Harding Kain |
+| 820-12.1.17.650.088 | 17:235 | died billions of years ago | Chief John Whitford |
+| 820-12.1.18.650.089 | 18:13 | I like it when they’re not organized | Tess Whitford |
+| 820-12.1.18.650.090 | 18:35 | Or kill me | Tess Whitford |
+| 820-12.1.18.650.091 | 18:63 | she had RSVP’d for five | The narration, as a joke teller |
+| 820-12.1.19.650.092 | 19:5 | strictly out of habit | The narration, as a joke teller |
+| 820-12.1.19.650.093 | 19:85 | blood pressure has opinions | The narration, as a joke teller |
+| 820-12.1.19.650.094 | 19:111 | a scientist doing fieldwork badly | The narration, as a joke teller |
+| 820-12.1.19.650.095 | 19:179 | like a mint on a pillow | The narration, as a joke teller |
+| 820-12.1.20.650.096 | 20:17 | took two full seconds to decide about him | The narration, as a joke teller |
+| 820-12.1.20.650.097 | 20:57 | We don’t wait for grant approval | Dr. Ryu Matsuda |
+| 820-12.1.20.650.098 | 20:181 | no water stain on it | The narration, as a joke teller |
+| 820-12.1.21.650.099 | 21:3 | She left the cans in frame | The narration, as a joke teller |
+| 820-12.1.21.650.100 | 21:5 | Well, most of them | Tess Whitford |
+| 820-12.1.21.650.101 | 21:37 | which was cowardice | The narration, as a joke teller |
+| 820-12.1.21.650.102 | 21:47 | I’m picking the dress | Leah Turner |
+| 820-12.1.21.650.103 | 21:57 | clearly a tactical decision | The narration, as a joke teller |
+| 820-12.1.21.650.104 | 21:75 | punching cops in the face | Leah Turner |
+| 820-12.1.21.650.105 | 21:77 | after we rescue Jericho | Tess Whitford |
+| 820-12.1.21.650.106 | 21:91 | Technically you are | Victor Hernandez |
+| 820-12.1.21.650.107 | 21:107 | Noted | Ben Bukowski |
+| 820-12.1.21.650.108 | 21:111 | Let’s rob a billionaire | Firas Bacchus |
+| 820-12.1.21.650.109 | 21:123 | one of Ben’s favors | The narration, as a joke teller |
+| 820-12.1.21.650.110 | 21:189 | past any schedule Tess recognized | The narration, as a joke teller |
+| 820-12.1.21.650.111 | 21:203 | felt helpful for a second | The narration, as a joke teller |
+| 820-12.1.21.650.112 | 21:263 | Concerned citizens | Victor Hernandez |
+| 820-12.1.21.650.113 | 21:269 | Yeah, we know | Victor Hernandez |
+| 820-12.1.22.650.114 | 22:11 | the only honest cover | The narration, as a joke teller |
+| 820-12.1.22.650.115 | 22:19 | nobody at the table had believed her | The narration, as a joke teller |
+| 820-12.1.22.650.116 | 22:47 | it was delivery | The narration, as a joke teller |
+| 820-12.1.22.650.117 | 22:49 | wearing his own window | The narration, as a joke teller |
+| 820-12.1.22.650.118 | 22:49 | something close to courtesy | The narration, as a joke teller |
+| 820-12.1.22.650.119 | 22:93 | did not strictly need, and took anyway | The narration, as a joke teller |
+| 820-12.1.22.650.120 | 22:115 | refusing the straight line down | The narration, as a joke teller |
+| 820-12.1.22.650.121 | 22:125 | Gloom Girl happened | Ben Bukowski |
+| 820-12.1.22.650.122 | 22:137 | Mostly | Ben Bukowski |
+| 820-12.1.22.650.123 | 22:155 | did what phones do | The narration, as a joke teller |
+| 820-12.1.22.650.124 | 22:161 | That was weird | Victor Hernandez |
+| 820-12.1.22.650.125 | 22:163 | That was nice | Tess Whitford |
+| 820-12.1.22.650.126 | 22:171 | patient about it | The narration, as a joke teller |
+| 820-12.1.23.650.127 | 23:5 | Long version or short version | Ruth Carter |
+| 820-12.1.23.650.128 | 23:7 | Medium version | Ben Bukowski |
+| 820-12.1.23.650.129 | 23:75 | sounds great | Dr. Jericho |
+| 820-12.1.23.650.130 | 23:215 | Don’t care | Tess Whitford |
+| 820-12.1.24.650.131 | 24:43 | loudly disagreeing with itself | The narration, as a joke teller |
+| 820-12.1.24.650.132 | 24:45 | wearing a week without sleep | The narration, as a joke teller |
+| 820-12.1.25.650.133 | 25:13 | Definitely not | Victor Hernandez |
+| 820-12.1.25.650.134 | 25:25 | you’re here at all for one | Ruth Carter |
+| 820-12.1.26.650.135 | 26:1 | hospital’s idea of calm | The narration, as a joke teller |
+| 820-12.1.26.650.136 | 26:5 | around the fifteen-foot mark | The narration, as a joke teller |
+| 820-12.1.26.650.137 | 26:69 | somewhere less convenient | The narration, as a joke teller |
+| 820-12.1.26.650.138 | 26:75 | in no particular hurry | The narration, as a joke teller |
+| 820-12.1.26.650.139 | 26:85 | mostly a problem of levers | The narration, as a joke teller |
+| 820-12.1.26.650.140 | 26:107 | had . . . enough? | Ahdia Bacchus |
+| 820-12.1.26.650.141 | 26:143 | more polite company | Ahdia Bacchus |
+| 820-12.1.27.650.142 | 27:21 | faintly sentimental | The narration, as a joke teller |
+| 820-12.1.27.650.143 | 27:49 | courtesy is the cheapest instrument | The narration, as a joke teller |
+| 820-12.1.28.650.144 | 28:85 | he had been dry then | The narration, as a joke teller |
+| 820-12.1.28.650.145 | 28:107 | more important than careers | Colonel Bentley Mack |
+| 820-12.1.30.650.146 | 30:29 | written it up as a result | The narration, as a joke teller |
+| 820-12.1.30.650.147 | 30:33 | still not going to mention it | The narration, as a joke teller |
+| 820-12.1.30.650.148 | 30:61 | shouldn’t give you ideas | Ahdia Bacchus |
+| 820-12.1.30.650.149 | 30:117 | the one she used on cashiers | The narration, as a joke teller |
+| 820-12.1.30.650.150 | 30:205 | It’s why I asked | Director Harriet Bourn |
+| 820-12.1.30.650.151 | 30:375 | which was insured | The narration, as a joke teller |
+| 820-12.1.30.650.152 | 30:385 | It came in over. Worth it | The narration, as a joke teller |

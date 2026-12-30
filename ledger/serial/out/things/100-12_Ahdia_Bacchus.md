@@ -13,7 +13,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 240 Mind | 236 |
 | 300 Uses ability | 71 |
 | 310 Ability limit | 7 |
-| 320 Parkour move | 10 |
+| 320 Parkour move | 11 |
 | 330 Hand-to-hand move | 13 |
 | 400 Speaks | 344 |
 | 500 Relationship | 197 |
@@ -22,9 +22,10 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 620 Knows | 54 |
 | 630 Setup | 16 |
 | 640 Payoff | 1 |
-| 800 Theme | 165 |
+| 800 Theme | 166 |
 | 850 Holds point of view | 28 |
 | 860 Makes a joke | 109 |
+| 870 Makes a pop culture reference | 85 |
 
 ## 100 On the page
 
@@ -705,16 +706,17 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-12.1.06.320.001 | 6:21 | struggling onto the crate | Climb |
-| 100-12.1.06.320.002 | 6:22 | The stack of two | Climb |
-| 100-12.1.06.320.003 | 6:27 | she darted forward | Sprint or running line |
-| 100-12.1.06.320.004 | 6:28 | cleared the gap by a good foot | Leap or jump |
-| 100-12.1.06.320.005 | 6:35 | let go to drop a few feet | Drop |
-| 100-12.1.14a.320.006 | 14a:63 | ran for home | Sprint or running line |
-| 100-12.1.14a.320.007 | 14a:89 | hauling herself up the railing | Climb |
-| 100-12.1.14b.320.008 | 14b:81 | sprinted the deck flat out | Sprint or running line |
-| 100-12.1.14b.320.009 | 14b:81 | then up a fire stair | Climb |
-| 100-12.1.14b.320.010 | 14b:93 | crossed three rooftops | Sprint or running line |
+| 100-12.1.02.320.001 | 2:91 | took off running after him | Sprint or running line |
+| 100-12.1.06.320.002 | 6:21 | struggling onto the crate | Climb |
+| 100-12.1.06.320.003 | 6:22 | The stack of two | Climb |
+| 100-12.1.06.320.004 | 6:27 | she darted forward | Sprint or running line |
+| 100-12.1.06.320.005 | 6:28 | cleared the gap by a good foot | Leap or jump |
+| 100-12.1.06.320.006 | 6:35 | let go to drop a few feet | Drop |
+| 100-12.1.14a.320.007 | 14a:63 | ran for home | Sprint or running line |
+| 100-12.1.14a.320.008 | 14a:89 | hauling herself up the railing | Climb |
+| 100-12.1.14b.320.009 | 14b:81 | sprinted the deck flat out | Sprint or running line |
+| 100-12.1.14b.320.010 | 14b:81 | then up a fire stair | Climb |
+| 100-12.1.14b.320.011 | 14b:93 | crossed three rooftops | Sprint or running line |
 
 ## 330 Hand-to-hand move
 
@@ -1794,65 +1796,66 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.19.800.104 | 19:155 |  | Worthy vs useful |
 | 100-12.1.19.800.105 | 19:157 | burning out for people who don't know | You don't have to fix things for others |
 | 100-12.1.19.800.106 | 19:161 |  | Surveillance and being watched |
-| 100-12.1.20.800.107 | 20:65 |  | Surveillance and being watched |
-| 100-12.1.20.800.108 | 20:161 | can't step back | You don't have to fix things for others, Power and what it costs the body |
-| 100-12.1.20.800.109 | 20:205 |  | Worthy vs useful |
-| 100-12.1.20.800.110 | 20:209 | "That's all I needed to do." | Worthy vs useful |
-| 100-12.1.20.800.111 | 20:215 | can't stand watching people get hurt | You don't have to fix things for others |
-| 100-12.1.20.800.112 | 20:217 | "It's the same thing." | Worthy vs useful |
-| 100-12.1.20.800.113 | 20:223 | "If I'm not useful, what am I?" | Worthy vs useful |
-| 100-12.1.20.800.114 | 20:227 | hides from being a person | Avoidance vs action, Worthy vs useful |
-| 100-12.1.20.800.115 | 20:231 | "Nothing." | Worthy vs useful |
-| 100-12.1.20.800.116 | 20:235 | they don't know it's her; "Fixing everything" | Secrets and their cost, You don't have to fix things for others |
-| 100-12.1.20.800.117 | 20:239 | "a tool that wears skin" | Worthy vs useful |
-| 100-12.1.20.800.118 | 20:249 | looks at the vial instead | Avoidance vs action |
-| 100-12.1.20.800.119 | 20:269 |  | Worthy vs useful |
-| 100-12.1.20.800.120 | 20:293 | "Don't tell him" | Secrets and their cost |
-| 100-12.1.23.800.121 | 23:25 | thought it was worth her life | Power and what it costs the body, Worthy vs useful |
-| 100-12.1.23.800.122 | 23:117 |  | Power and what it costs the body |
-| 100-12.1.23.800.123 | 23:165 | already asking to deploy | You don't have to fix things for others |
-| 100-12.1.23.800.124 | 23:169 |  | Power and what it costs the body |
-| 100-12.1.24.800.125 | 24:13 |  | Avoidance vs action |
-| 100-12.1.24.800.126 | 24:15 | moments that never stopped waiting | Avoidance vs action |
-| 100-12.1.24.800.127 | 24:19 |  | Grief and how to carry it |
-| 100-12.1.24.800.128 | 24:31 | everything she had avoided | Avoidance vs action |
-| 100-12.1.24.800.129 | 24:87 |  | You don't have to fix things for others |
-| 100-12.1.24.800.130 | 24:141 |  | Secrets and their cost |
-| 100-12.1.24.800.131 | 24:151 | hides the cost | Secrets and their cost |
-| 100-12.1.24.800.132 | 24:171 | pays standing | Power and what it costs the body |
-| 100-12.1.25.800.133 | 25:57 | table it | Avoidance vs action |
-| 100-12.1.25.800.134 | 25:65 | "I asked her not to."; "actual heroes" | Secrets and their cost, Worthy vs useful, Ordinary people choosing to act |
-| 100-12.1.25.800.135 | 25:69 | "Like I didn't deserve it." | Worthy vs useful, Secrets and their cost |
-| 100-12.1.25.800.136 | 25:73 | "guts and gear and giving a damn" | Ordinary people choosing to act |
-| 100-12.1.25.800.137 | 25:77 |  | Ordinary people choosing to act |
-| 100-12.1.26.800.138 | 26:3 | she does the voiceover from beside herself | Avoidance vs action |
-| 100-12.1.26.800.139 | 26:39 | "I'm really, really not." | Worthy vs useful |
-| 100-12.1.26.800.140 | 26:41 | the truest thing in weeks | Worthy vs useful |
-| 100-12.1.26.800.141 | 26:69 | doesn't look at her hand | Secrets and their cost |
-| 100-12.1.26.800.142 | 26:125 | the voiceover cuts out | Avoidance vs action |
-| 100-12.1.26.800.143 | 26:141 | he confirmed the case against herself | Worthy vs useful |
-| 100-12.1.27.800.144 | 27:9 | paying openly | Power and what it costs the body |
-| 100-12.1.27.800.145 | 27:55 |  | Power and what it costs the body |
-| 100-12.1.28.800.146 | 28:33 | lies that she can run | Secrets and their cost |
-| 100-12.1.29.800.147 | 29:67 |  | Both/and |
-| 100-12.1.29.800.148 | 29:69 |  | Power and what it costs the body |
-| 100-12.1.29.800.149 | 29:75 | refuses it | Avoidance vs action |
-| 100-12.1.29.800.150 | 29:103 |  | Secrets and their cost |
-| 100-12.1.29.800.151 | 29:119 |  | What if, Avoidance vs action |
-| 100-12.1.29.800.152 | 29:149 |  | Worthy vs useful |
-| 100-12.1.29.800.153 | 29:163 |  | Worthy vs useful |
-| 100-12.1.29.800.154 | 29:193 |  | Worthy vs useful |
-| 100-12.1.29.800.155 | 29:195 |  | Grief and how to carry it |
-| 100-12.1.30.800.156 | 30:83 | "Don't analyze that." | Grief and how to carry it |
-| 100-12.1.30.800.157 | 30:93 |  | Worthy vs useful |
-| 100-12.1.30.800.158 | 30:99 |  | Avoidance vs action |
-| 100-12.1.30.800.159 | 30:103 |  | Surveillance and being watched |
-| 100-12.1.30.800.160 | 30:107 | shelved with assets that stopped producing | Worthy vs useful |
-| 100-12.1.30.800.161 | 30:115 |  | Secrets and their cost |
-| 100-12.1.30.800.162 | 30:217 | "She lied to us." | Secrets and their cost |
-| 100-12.1.30.800.163 | 30:281 |  | Worthy vs useful |
-| 100-12.1.30.800.164 | 30:293 | got off the couch; wanted to prove she wasn't a screwup | Avoidance vs action, Worthy vs useful, Hope and what sustains it |
-| 100-12.1.30.800.165 | 30:363 |  | Ordinary people choosing to act |
+| 100-12.1.20.800.107 | 20:31 |  | Power and what it costs the body |
+| 100-12.1.20.800.108 | 20:65 |  | Surveillance and being watched |
+| 100-12.1.20.800.109 | 20:161 | can't step back | You don't have to fix things for others, Power and what it costs the body |
+| 100-12.1.20.800.110 | 20:205 |  | Worthy vs useful |
+| 100-12.1.20.800.111 | 20:209 | "That's all I needed to do." | Worthy vs useful |
+| 100-12.1.20.800.112 | 20:215 | can't stand watching people get hurt | You don't have to fix things for others |
+| 100-12.1.20.800.113 | 20:217 | "It's the same thing." | Worthy vs useful |
+| 100-12.1.20.800.114 | 20:223 | "If I'm not useful, what am I?" | Worthy vs useful |
+| 100-12.1.20.800.115 | 20:227 | hides from being a person | Avoidance vs action, Worthy vs useful |
+| 100-12.1.20.800.116 | 20:231 | "Nothing." | Worthy vs useful |
+| 100-12.1.20.800.117 | 20:235 | they don't know it's her; "Fixing everything" | Secrets and their cost, You don't have to fix things for others |
+| 100-12.1.20.800.118 | 20:239 | "a tool that wears skin" | Worthy vs useful |
+| 100-12.1.20.800.119 | 20:249 | looks at the vial instead | Avoidance vs action |
+| 100-12.1.20.800.120 | 20:269 |  | Worthy vs useful |
+| 100-12.1.20.800.121 | 20:293 | "Don't tell him" | Secrets and their cost |
+| 100-12.1.23.800.122 | 23:25 | thought it was worth her life | Power and what it costs the body, Worthy vs useful |
+| 100-12.1.23.800.123 | 23:117 |  | Power and what it costs the body |
+| 100-12.1.23.800.124 | 23:165 | already asking to deploy | You don't have to fix things for others |
+| 100-12.1.23.800.125 | 23:169 |  | Power and what it costs the body |
+| 100-12.1.24.800.126 | 24:13 |  | Avoidance vs action |
+| 100-12.1.24.800.127 | 24:15 | moments that never stopped waiting | Avoidance vs action |
+| 100-12.1.24.800.128 | 24:19 |  | Grief and how to carry it |
+| 100-12.1.24.800.129 | 24:31 | everything she had avoided | Avoidance vs action |
+| 100-12.1.24.800.130 | 24:87 |  | You don't have to fix things for others |
+| 100-12.1.24.800.131 | 24:141 |  | Secrets and their cost |
+| 100-12.1.24.800.132 | 24:151 | hides the cost | Secrets and their cost |
+| 100-12.1.24.800.133 | 24:171 | pays standing | Power and what it costs the body |
+| 100-12.1.25.800.134 | 25:57 | table it | Avoidance vs action |
+| 100-12.1.25.800.135 | 25:65 | "I asked her not to."; "actual heroes" | Secrets and their cost, Worthy vs useful, Ordinary people choosing to act |
+| 100-12.1.25.800.136 | 25:69 | "Like I didn't deserve it." | Worthy vs useful, Secrets and their cost |
+| 100-12.1.25.800.137 | 25:73 | "guts and gear and giving a damn" | Ordinary people choosing to act |
+| 100-12.1.25.800.138 | 25:77 |  | Ordinary people choosing to act |
+| 100-12.1.26.800.139 | 26:3 | she does the voiceover from beside herself | Avoidance vs action |
+| 100-12.1.26.800.140 | 26:39 | "I'm really, really not." | Worthy vs useful |
+| 100-12.1.26.800.141 | 26:41 | the truest thing in weeks | Worthy vs useful |
+| 100-12.1.26.800.142 | 26:69 | doesn't look at her hand | Secrets and their cost |
+| 100-12.1.26.800.143 | 26:125 | the voiceover cuts out | Avoidance vs action |
+| 100-12.1.26.800.144 | 26:141 | he confirmed the case against herself | Worthy vs useful |
+| 100-12.1.27.800.145 | 27:9 | paying openly | Power and what it costs the body |
+| 100-12.1.27.800.146 | 27:55 |  | Power and what it costs the body |
+| 100-12.1.28.800.147 | 28:33 | lies that she can run | Secrets and their cost |
+| 100-12.1.29.800.148 | 29:67 |  | Both/and |
+| 100-12.1.29.800.149 | 29:69 |  | Power and what it costs the body |
+| 100-12.1.29.800.150 | 29:75 | refuses it | Avoidance vs action |
+| 100-12.1.29.800.151 | 29:103 |  | Secrets and their cost |
+| 100-12.1.29.800.152 | 29:119 |  | What if, Avoidance vs action |
+| 100-12.1.29.800.153 | 29:149 |  | Worthy vs useful |
+| 100-12.1.29.800.154 | 29:163 |  | Worthy vs useful |
+| 100-12.1.29.800.155 | 29:193 |  | Worthy vs useful |
+| 100-12.1.29.800.156 | 29:195 |  | Grief and how to carry it |
+| 100-12.1.30.800.157 | 30:83 | "Don't analyze that." | Grief and how to carry it |
+| 100-12.1.30.800.158 | 30:93 |  | Worthy vs useful |
+| 100-12.1.30.800.159 | 30:99 |  | Avoidance vs action |
+| 100-12.1.30.800.160 | 30:103 |  | Surveillance and being watched |
+| 100-12.1.30.800.161 | 30:107 | shelved with assets that stopped producing | Worthy vs useful |
+| 100-12.1.30.800.162 | 30:115 |  | Secrets and their cost |
+| 100-12.1.30.800.163 | 30:217 | "She lied to us." | Secrets and their cost |
+| 100-12.1.30.800.164 | 30:281 |  | Worthy vs useful |
+| 100-12.1.30.800.165 | 30:293 | got off the couch; wanted to prove she wasn't a screwup | Avoidance vs action, Worthy vs useful, Hope and what sustains it |
+| 100-12.1.30.800.166 | 30:363 |  | Ordinary people choosing to act |
 
 ## 850 Holds point of view
 
@@ -1903,7 +1906,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.05.860.010 | 5:13 | dramatic much | Sarcasm |
 | 100-12.1.05.860.011 | 5:19 | Look at him | Sarcasm |
 | 100-12.1.05.860.012 | 5:57 | You stupid idiots | Sarcasm |
-| 100-12.1.05.860.013 | 5:58 | playing cops and robbers | Sarcasm |
+| 100-12.1.05.860.013 | 5:58 | playing cops and robbers | Sarcasm, Pop-culture jokes |
 | 100-12.1.05.860.014 | 5:62 | like you’re Batgirl or something | Sarcasm, Pop-culture jokes |
 | 100-12.1.05.860.015 | 5:64 | Nice | Sarcasm |
 | 100-12.1.05.860.016 | 5:68 | karate against the putty patrol | Sarcasm, Pop-culture jokes |
@@ -1942,7 +1945,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.15.860.049 | 15:163 | superhero aesthetic, huh | Sarcasm, Pop-culture jokes |
 | 100-12.1.15.860.050 | 15:191 | your heart rate went up | Banter and teasing |
 | 100-12.1.15.860.051 | 15:195 | It’s over 9,000 | Pop-culture jokes, Banter and teasing |
-| 100-12.1.15.860.052 | 15:199 | I contain multitudes | Wordplay and puns |
+| 100-12.1.15.860.052 | 15:199 | I contain multitudes | Wordplay and puns, Pop-culture jokes |
 | 100-12.1.15.860.053 | 15:203 | anime at 4 AM | Self-deprecating, Pop-culture jokes |
 | 100-12.1.15.860.054 | 15:223 | deeply weird | Comic understatement |
 | 100-12.1.15.860.055 | 15:235 | And I have a cosmic artifact in my chest | Comic irony |
@@ -1956,7 +1959,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.19.860.063 | 19:31 | Can’t hold it as steady | Comic understatement |
 | 100-12.1.19.860.064 | 19:35 | going to be weird | Comic understatement |
 | 100-12.1.19.860.065 | 19:37 | don’t freak out, okay | Awkwardness |
-| 100-12.1.20.860.066 | 20:199 | died and came back wrong | Gallows humor |
+| 100-12.1.20.860.066 | 20:199 | died and came back wrong | Gallows humor, Pop-culture jokes |
 | 100-12.1.20.860.067 | 20:227 | gas station food | Self-deprecating, Gallows humor |
 | 100-12.1.20.860.068 | 20:277 | Then I had weeks anyway | Gallows humor |
 | 100-12.1.24.860.069 | 24:131 | Or a needle gauge to monitor | Sarcasm |
@@ -2000,3 +2003,93 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.30.860.107 | 30:99 | booty calling me | Crude, Self-deprecating |
 | 100-12.1.30.860.108 | 30:103 | tracking me anyway | Sarcasm |
 | 100-12.1.30.860.109 | 30:357 | Go get ’em | Comic understatement |
+
+## 870 Makes a pop culture reference
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-12.1.02.870.001 | 2:81 | Red light, green light, one, two, three (Red light, green light (children's game); spoken, not a joke) | Ahdia's pop culture references: spoken, not a joke |
+| 100-12.1.02.870.002 | 2:82 | they played hide-and-go-seek (Hide and seek (children's game); narrated, not a joke) | Ahdia's pop culture references: narrated, not a joke |
+| 100-12.1.02.870.003 | 2:82 | swinging through them on vines (Tarzan (not named); narrated, not a joke) | Ahdia's pop culture references: narrated, not a joke |
+| 100-12.1.02.870.004 | 2:83 | playing stoplight (Red light, green light (children's game); narrated, not a joke) | Ahdia's pop culture references: narrated, not a joke |
+| 100-12.1.02.870.005 | 2:84 | Red light, green light, one, two, three (Red light, green light (children's game); spoken, not a joke) | Ahdia's pop culture references: spoken, not a joke |
+| 100-12.1.03.870.006 | 3:30 | every movie death scene she'd ever watched (Movie death scenes; narrated, not a joke) | Ahdia's pop culture references: narrated, not a joke |
+| 100-12.1.03.870.007 | 3:30 | This is fine. Totally fine ("This is fine" meme (not named); narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.03.870.008 | 3:30 | Just like that Grey's Anatomy episode (Grey's Anatomy; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.03.870.009 | 3:42 | every crime show on USA Network at 2 AM (TV crime shows on USA Network; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.03.870.010 | 3:42 | some Breaking Bad situation (Breaking Bad; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.03.870.011 | 3:43 | From what Ahdia knew of movies (Crime movies; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.03.870.012 | 3:50 | The kind of fast you see in TV medical dramas (TV medical dramas; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.03.870.013 | 3:54 | This was nothing like Grey's Anatomy (Grey's Anatomy; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.03.870.014 | 3:57 | recognized that tone from TV medical dramas (TV medical dramas; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.03.870.015 | 3:62 | Very Breaking Bad (Breaking Bad; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.03.870.016 | 3:74 | The TV would have dramatic music here (TV medical dramas; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.03.870.017 | 3:82 | more TV medical drama stuff (TV medical dramas; narrated, not a joke) | Ahdia's pop culture references: narrated, not a joke |
+| 100-12.1.03.870.018 | 3:82 | Zero out of ten, would not recommend (Online review ratings; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.04.870.019 | 4:30 | She saved your life with science fiction medicine (Science fiction (genre); spoken, not a joke) | Ahdia's pop culture references: spoken, not a joke |
+| 100-12.1.05.870.020 | 5:58 | playing cops and robbers (Cops and robbers (children's game); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.05.870.021 | 5:62 | playing Batman (Batman; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.05.870.022 | 5:62 | like you're Batgirl (Batgirl; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.05.870.023 | 5:68 | doing karate against the putty patrol (Power Rangers (not named); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.05.870.024 | 5:75 | a wannabe-superhero team (Superheroes (genre); narrated, not a joke) | Ahdia's pop culture references: narrated, not a joke |
+| 100-12.1.05.870.025 | 5:78 | all the YouTube videos she watched (YouTube videos; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.06.870.026 | 6:8 | fly to the tops of them in single bounds (Superman (not named); narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.06.870.027 | 6:17 | she saw once on Animal Planet (Animal Planet; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.06.870.028 | 6:26 | Phil Hellmuth was in the World Series of Poker (Phil Hellmuth and the World Series of Poker; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.06.870.029 | 6:28 | Professional Bowlers Association broadcasts (Professional Bowlers Association on ESPN2; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.06.870.030 | 6:37 | spidey-senses, like Spider-Man does (Spider-Man; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.07.870.031 | 7:7 | evil henchman catalog that villains subscribed to (Movie henchmen and villains; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.07.870.032 | 7:11 | Wiseguy & Sonoma (Williams Sonoma, with a mob movie wiseguy; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.07.870.033 | 7:13 | Amazon Prime Suspect (Amazon Prime and Prime Suspect; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.07.870.034 | 7:15 | Blood, Bath, and Beyond (Bed Bath & Beyond; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.07.870.035 | 7:17 | Sur la Tombstone (Sur la Table, with a tombstone; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.07.870.036 | 7:19 | Crate and Shallow Burial (Crate & Barrel; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.07.870.037 | 7:21 | Target (Target; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.13.870.038 | 13:1 | Star Trek had prepared her for a shimmer (Star Trek; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.13.870.039 | 13:1 | recast mid-episode (TV recasting; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.13.870.040 | 13:41 | like disaster-movie survivors (Disaster movies; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.13.870.041 | 13:55 | government X-Files (The X-Files; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.13.870.042 | 13:75 | it had been a set the whole time (Starring in a TV show without knowing it; narrated, not a joke) | Ahdia's pop culture references: narrated, not a joke |
+| 100-12.1.13.870.043 | 13:95 | watched her own death scene in dailies (Movie dailies; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.13.870.044 | 13:129 | once cried at a yogurt commercial (Yogurt commercials and casting directors; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.13.870.045 | 13:229 | like a boom mic dropped into the frame (A boom mic in the shot; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.14a.870.046 | 14a:33 | Star Trek still owed her an apology (Star Trek; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.14a.870.047 | 14a:41 | every underground command center she had ever watched (Command centers on TV and in movies; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.14a.870.048 | 14a:61 | memory has better production values than any hologram (Movie production values; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.14a.870.049 | 14a:71 | she was the Flash now (The Flash, DC; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.14a.870.050 | 14a:71 | the X-Men were Marvel (The X-Men, Marvel; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.14b.870.051 | 14b:7 | Za Warudo (JoJo's Bizarre Adventure, "Za Warudo" (not named); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.14b.870.052 | 14b:9 | an anime villain (JoJo's Bizarre Adventure, the villain (not named); narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.14b.870.053 | 14b:9 | the Force-choke hand (Star Wars, the Force choke; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.14b.870.054 | 14b:65 | that roller derby movie ("That roller derby movie" (not named); narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.15.870.055 | 15:73 | I've seen Homecoming like six times (Spider-Man: Homecoming; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.056 | 15:163 | the superhero aesthetic (Superheroes (genre); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.057 | 15:195 | It's over 9,000 (Dragon Ball Z, "over 9,000"; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.058 | 15:199 | I contain multitudes (Walt Whitman, "Song of Myself" (not named); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.059 | 15:203 | I watched a lot of anime (Anime (genre); spoken, not a joke) | Ahdia's pop culture references: spoken, not a joke |
+| 100-12.1.15.870.060 | 15:227 | What show did I reference earlier (Dragon Ball Z (not named); spoken, not a joke) | Ahdia's pop culture references: spoken, not a joke |
+| 100-12.1.15.870.061 | 15:241 | I'm either cosplaying (Cosplay; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.062 | 15:241 | about to brood on a rooftop (Batman (not named); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.15.870.063 | 15:265 | no complaints about the casting (Casting for a film or show; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.15.870.064 | 15:289 | I watch a lot of training montages (Training montages; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.16.870.065 | 16:1 | The movies had promised her (Command centers on TV and in movies; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.16.870.066 | 16:1 | helpfully leaned in to say enhance ("Enhance," from TV crime shows (not named); narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.16.870.067 | 16:3 | she was also the network (Television networks; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.16.870.068 | 16:15 | the full Dorothy method (The Wizard of Oz, Dorothy; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.16.870.069 | 16:17 | the full Oz of it (The Wizard of Oz, the man behind the curtain; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.16.870.070 | 16:29 | like a man on wires nobody had rigged (Movie wire stunts; narrated, not a joke) | Ahdia's pop culture references: narrated, not a joke |
+| 100-12.1.16.870.071 | 16:47 | Jean Grey style (Jean Grey, X-Men; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.16.870.072 | 16:49 | older than any comic (Comic books; narrated, not a joke) | Ahdia's pop culture references: narrated, not a joke |
+| 100-12.1.16.870.073 | 16:141 | like a Hong Kong action movie (Hong Kong action movies; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.20.870.074 | 20:199 | died and came back wrong (Back-from-the-dead horror (possible nod); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.25.870.075 | 25:7 | first-time caller, long-time fan (Radio call-in shows; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.25.870.076 | 25:27 | Marky Mark and the Funky Bunch (Marky Mark and the Funky Bunch; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.25.870.077 | 25:57 | Godzilla over there (Godzilla; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.26.870.078 | 26:3 | you do the voiceover (Movie voiceover; narrated, not a joke) | Ahdia's pop culture references: narrated, not a joke |
+| 100-12.1.26.870.079 | 26:25 | I got better (Monty Python and the Holy Grail (possible nod); spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.26.870.080 | 26:35 | in like, every action movie (Action movies; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
+| 100-12.1.26.870.081 | 26:67 | the anvil, the tunnel painted onto a rock face, the coyote (Saturday morning cartoons, Wile E. Coyote and the Road Runner (not named); narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.26.870.082 | 26:121 | He wouldn't miss a kaiju (Kaiju movies; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.26.870.083 | 26:125 | the voiceover cut out (Movie voiceover; narrated, not a joke) | Ahdia's pop culture references: narrated, not a joke |
+| 100-12.1.26.870.084 | 26:141 | driven his car at a kaiju (Kaiju movies; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |
+| 100-12.1.30.870.085 | 30:67 | every workplace comedy she had ever watched (Workplace comedies on TV; narrated, a joke) | Ahdia's pop culture references: narrated, a joke |

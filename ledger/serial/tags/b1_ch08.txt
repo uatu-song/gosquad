@@ -53,3 +53,5 @@ not 16 c_street
 17 timepower use hidden: tied up in frozen time
 18 timepower use hidden
 20 timepower use hidden
+17 mercykain setup Kain and his men tied up outside
+32 ahdiahelped setup

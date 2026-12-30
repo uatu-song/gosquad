@@ -541,7 +541,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-19.1.12.800.010 | 12:13 |  | Surveillance and being watched |
 | 100-19.1.12.800.011 | 12:69 |  | Secrets and their cost, Ordinary people choosing to act |
 | 100-19.1.12.800.012 | 12:77 |  | Surveillance and being watched |
-| 100-19.1.12.800.013 | 12:101 |  | Hope and what sustains it |
+| 100-19.1.12.800.013 | 12:101 |  | Hope and what sustains it, Secrets and their cost |
 | 100-19.1.12.800.014 | 12:105 | "It's working. People believe in us." | Hope and what sustains it |
 | 100-19.1.12.800.015 | 12:169 | "Already dead inside" | Worthy vs useful |
 | 100-19.1.16.800.016 | 16:153 | posts the footage | Hope and what sustains it |

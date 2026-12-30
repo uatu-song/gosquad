@@ -1,0 +1,20 @@
+# 710-25 Ahdia's clothes wear out from freezing
+
+Story: setups and payoffs. Named code in the ledgers: ITM-AHDIA-CLOTHES.
+
+| Concept | Book 1 count |
+|---|---|
+| 200 Fact | 1 |
+| 630 Setup | 1 |
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-25.1.15.200.001 | 15:173 | normal fibers can't take the stress |  |
+
+## 630 Setup
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-25.1.14b.630.001 | 14b:51 | cuffs gone soft and pale | Ahdia's worn cuffs |

@@ -69,3 +69,4 @@ say 43 whguard
 7 clock when calling it a night
 14 clock when the night
 17 clock when a moment later
+8 superman use

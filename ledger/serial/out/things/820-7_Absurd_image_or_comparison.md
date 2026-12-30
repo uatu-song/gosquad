@@ -4,7 +4,7 @@ Craft: humor.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 35 |
+| 650 Occurs | 36 |
 
 ## 650 Occurs
 
@@ -31,17 +31,18 @@ Craft: humor.
 | 820-7.1.14a.650.019 | 14a:49 | chairs with opinions | The narration, as a joke teller |
 | 820-7.1.14a.650.020 | 14a:69 | docked half a minute | The narration, as a joke teller |
 | 820-7.1.14a.650.021 | 14a:85 | special rhythm people reserve for elevators | The narration, as a joke teller |
-| 820-7.1.14b.650.022 | 14b:1 | ready to negotiate | The narration, as a joke teller |
-| 820-7.1.14b.650.023 | 14b:13 | threatening a beverage | The narration, as a joke teller |
-| 820-7.1.14b.650.024 | 14b:13 | Meaningful eye contact | The narration, as a joke teller |
-| 820-7.1.14b.650.025 | 14b:27 | un-slam the counter | The narration, as a joke teller |
-| 820-7.1.14b.650.026 | 14b:49 | furniture that couldn’t sue | The narration, as a joke teller |
-| 820-7.1.14b.650.027 | 14b:49 | one long-suffering ottoman | The narration, as a joke teller |
-| 820-7.1.14b.650.028 | 14b:59 | wide enough to count fillings by | The narration, as a joke teller |
-| 820-7.1.15.650.029 | 15:89 | pooled their ambitions | The narration, as a joke teller |
-| 820-7.1.15.650.030 | 15:221 | Time travel grammar is confusing | Dr. Ryu Matsuda |
-| 820-7.1.16.650.031 | 16:65 | relocated like patio furniture | The narration, as a joke teller |
-| 820-7.1.16.650.032 | 16:83 | a targeting ritual | The narration, as a joke teller |
-| 820-7.1.21.650.033 | 21:163 | screaming at a salamander | The narration, as a joke teller |
-| 820-7.1.26.650.034 | 26:31 | worse Tuesdays | Ahdia Bacchus |
-| 820-7.1.26.650.035 | 26:31 | make pad thai from scratch | Ahdia Bacchus |
+| 820-7.1.14a.650.022 | 14a:115 | mental equivalent of Ctrl-Z | The narration, as a joke teller |
+| 820-7.1.14b.650.023 | 14b:1 | ready to negotiate | The narration, as a joke teller |
+| 820-7.1.14b.650.024 | 14b:13 | threatening a beverage | The narration, as a joke teller |
+| 820-7.1.14b.650.025 | 14b:13 | Meaningful eye contact | The narration, as a joke teller |
+| 820-7.1.14b.650.026 | 14b:27 | un-slam the counter | The narration, as a joke teller |
+| 820-7.1.14b.650.027 | 14b:49 | furniture that couldn’t sue | The narration, as a joke teller |
+| 820-7.1.14b.650.028 | 14b:49 | one long-suffering ottoman | The narration, as a joke teller |
+| 820-7.1.14b.650.029 | 14b:59 | wide enough to count fillings by | The narration, as a joke teller |
+| 820-7.1.15.650.030 | 15:89 | pooled their ambitions | The narration, as a joke teller |
+| 820-7.1.15.650.031 | 15:221 | Time travel grammar is confusing | Dr. Ryu Matsuda |
+| 820-7.1.16.650.032 | 16:65 | relocated like patio furniture | The narration, as a joke teller |
+| 820-7.1.16.650.033 | 16:83 | a targeting ritual | The narration, as a joke teller |
+| 820-7.1.21.650.034 | 21:163 | screaming at a salamander | The narration, as a joke teller |
+| 820-7.1.26.650.035 | 26:31 | worse Tuesdays | Ahdia Bacchus |
+| 820-7.1.26.650.036 | 26:31 | make pad thai from scratch | Ahdia Bacchus |

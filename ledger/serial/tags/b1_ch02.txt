@@ -147,3 +147,8 @@ not 65 prophets
 94 montanalog use the camp, empty of parents
 7 antiques use
 10 antiques use
+7 montanabait setup connections in the military
+8 montanabait setup
+9 montanabait setup
+71 powercost setup
+82 tarzan use

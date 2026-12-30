@@ -158,3 +158,4 @@ say 91 ruth,firas,tess,victor,leah
 27 squadpowers use
 105 squadpowers use
 113 squadpowers use
+101 tess,secrets theme

@@ -17,7 +17,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 |---|---|---|---|
 | 180-3.1.05.120.001 | 5:14 |  | Kain's men at the docks |
 | 180-3.1.05.120.002 | 5:32 |  | Kain's men at the docks, The muscle heads who wheel in the box |
-| 180-3.1.05.120.003 | 5:36 |  | Kain's men at the docks, The man with the shotgun at the trapdoor |
+| 180-3.1.05.120.003 | 5:36 |  | Kain's men at the docks, The muscle heads who wheel in the box, The man with the shotgun at the trapdoor |
 | 180-3.1.06.120.004 | 6:35 |  |  |
 | 180-3.1.06.120.005 | 6:41 |  | The warehouse guard with the handgun |
 | 180-3.1.06.120.006 | 6:42 |  | The warehouse guard with the handgun |
