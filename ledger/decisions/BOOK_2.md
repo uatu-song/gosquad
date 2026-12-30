@@ -1446,3 +1446,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** CADENS operatives were already affected by Eidolon, as seen in Ruth's observations inside the building (move 10). Ruth is just the latest to succumb.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-10, CHAPTERS:CH-2-20; amends B-0474
+
+## 2026-12-30: Jericho's motive for now: a fear-infected CADENS is play doh in his hands; Bourn off-site (B-0477)
+
+**Joe, verbatim:** "That works well enough for now. The CADENS base full of fear-infected operatives become like play doh in his hands, more easily manipulated and steered. Bourn is off-site for spy reasons, who knows."
+
+**Ruled:** Good enough for now as motive: Ruth is simply the latest to succumb. The CADENS base full of fear-infected operatives becomes like play doh in Jericho's hands, more easily manipulated and steered. Bourn is off-site during this (for spy reasons, unspecified).
+
+**Filed:** ARCS:CHR-JERICHO, ARCS:CHR-BOURN, CHAPTERS:CH-2-20; amends B-0474
