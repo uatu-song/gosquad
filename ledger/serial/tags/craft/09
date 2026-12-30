@@ -35,3 +35,7 @@ pov 59-81 ruth
 74 iro Yeah, right
 79 J sat cop_driver it’s obstruction if you don’t do what I say | iro Right now, it’s obstruction
 81 cli frightened cry of a child
+act 27-30 run The Go Squad cross the rooftops to the Junctions
+act 59-81 standoff The minivan traffic stop (continues in chapter 10)
+28 PK leap squad jumped, bounced, rolled and dove | PK roll squad rolled and dove
+30 PK run leah,tess,ruth the unspoken race
