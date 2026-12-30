@@ -88,6 +88,15 @@ if N in BEATS:
     def place(c,n):
         p,nm,ch=INFO[c]
         return (2 if p else 0,ORD.index(c),n),('p' if p else 'b')+f'{ch:02d}',('PROPOSED ' if p else '')+(f'shot {c}.{n}' if c.isdigit() else f'{nm} {n}')
+    # the wording each beat had when its tags were last read; a beat reworded since then stops the build until it is reread (--reread SECTION.N ... or all)
+    import hashlib
+    F=f'tags/b{N}_wording.tsv';was=dict(l.split() for l in open(F)) if os.path.exists(F) else {};rr=sys.argv[sys.argv.index('--reread')+1:] if '--reread' in sys.argv else []
+    for k,v in ST.items():
+        i=f'{k[0]}.{k[1]}';h=hashlib.sha1(re.sub(r'\s+',' ',v).strip().encode()).hexdigest()[:12]
+        if i in rr or 'all' in rr:was[i]=h
+        elif was.get(i)!=h:bad.append(f'beat {i} is '+('reworded' if i in was else 'new')+f': reread its tags, craft tags and story time, then run with --reread {i}')
+    was={i:h for i,h in was.items() if (i.rsplit('.',1)[0],int(i.rsplit('.',1)[1])) in ST}
+    open(F,'w').write(''.join(f'{i} {h}\n' for i,h in was.items()))
     seen=set()
     for l in open(f'tags/b{N}_beats.txt'):
         l=l.strip()
