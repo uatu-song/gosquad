@@ -219,3 +219,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum.
 
 **Filed:** CHAPTERS:CH-2-03, ARCS:CHR-RUTH, ARCS:CHR-TESS; amends B-0300
+
+## 2026-12-30: Ben's stance in the debate; his politics (B-0302)
+
+**Joe, verbatim:** "Ben's stance is about not destroying the neighborhood. "Protesting is okay, it's an American right" that old yarn. Ben's ex-military so he's got the most conservative views on the team."
+
+**Ruled:** Ben's stance is about not destroying the neighborhood: 'Protesting is okay, it's an American right', that old yarn. Ben is ex-military, so he has the most conservative views on the team.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-BEN; amends B-0297
