@@ -99,3 +99,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Alongside show, don't tell, Joe prefers the series to be dialogue heavy too. The two hold together; one does not cancel the other.
 
 **Filed:** book-level; amends B-0342
+
+## 2026-12-30: Craft: bodies moving, or the camera, or both (B-0345)
+
+**Joe, verbatim:** "either their bodies are moving, or the camera is or tboth. And I don't fully know what I mean by camera in prose, but I can feel it when I read/write it"
+
+**Ruled:** In any scene, either the characters' bodies are moving, or the camera is, or both. Joe does not fully know how to define 'camera' in prose, but can feel it when reading and writing it. This is the working form of show, don't tell together with dialogue heavy.
+
+**Filed:** book-level; amends B-0342
