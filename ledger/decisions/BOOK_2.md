@@ -689,3 +689,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The three are not met all at once. Howitzer is Overseer's second. Greyhound and Mercury are operatives Ruth runs into separately while moving through the base.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-BOURN; amends B-0374
+
+## 2026-12-30: Move 10: Greyhound and Mercury are met at their jobs (B-0376)
+
+**Joe, verbatim:** "Quartermaster, surveillance, whatever they may be doing"
+
+**Ruled:** Ruth runs into Greyhound and Mercury at whatever work they do on the base, for example quartermaster or surveillance. The jobs are loose examples; which is whose is not set.
+
+**Filed:** ARCS:CHR-RUTH; amends B-0375
