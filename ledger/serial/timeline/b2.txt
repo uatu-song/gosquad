@@ -8,14 +8,18 @@ day 1900 order | Before the march: the killing the city is protesting | rulings 
 e b_tearing 0000.000~2000.005 span | The tearing: Bellatrix pulls the fear thread out of the whole being | B-0310: before Book 2 opens. Before or after Book 1 is not set
  s T:1-8
 e b_isaiahkilled 1900.010 order | Officer Webb kills Isaiah Bennett | before the march that chants his name; the day is not set
+ w webb,isaiah
  t 1:4-4 +korede,victor
  t D:6-6 =ruth,ben,tess,leah,ahdia
  t H:3-3 +ahdia,ben,ryu,bourn,hallcrowd
 e b_protestwatch 1900.020~2000.000 span | The squad's days on protest watch | D 4 "for days"
+ w ruth,ben,tess,leah,victor,ahdia
  m D:4-4
 e b_benhired 1900.030~2010.040 span | Bourn gets Ben the security job | C 3; before his shift
+ w ben,bourn
  t C:3-3 =ben,bourn
 e b_genevavisit 2000.005~2000.065 span | Geneva visits Isaiah Bennett's mother | H 3 "yesterday", the day before the convention
+ w geneva,isaiahmother
  t N:6-6 =geneva,bourn
  t H:3-3 +ahdia,ben,ryu,bourn,hallcrowd
 day 2000 order | The day of the march and the night after it | 1.1 midday; how long after Book 1 is not set
@@ -35,6 +39,7 @@ e b_rescue 2000.050 order | The squad breaks the kettle | straight after
  t R:4-4 =ahdia,ryu
  t S:5-5 =leah,victor
 e b_victorheld 2000.040~2000.070 span | Victor is swept up with the marchers and held | D 11
+ w victor
  t D:11-11 =leah,ben,tess,ruth,ahdia
  t S:5-5 =leah,victor
 e b_million 2000.060 order | Korede shows Leta a million views | 2.10
@@ -67,6 +72,7 @@ e b_badgecrooked 2010.040 order | Ryu comes through the wrong door; Bourn goes t
 e b_backstage 2010.050 order | Geneva and Bourn in the dressing room | N 4 "an hour ago"
  s N:1-8
 e b_guardonrig 2010.021~2010.060 span | A guard is put on the lighting rig | H 6: none there an hour ago
+ w rigguard
  m H:6-6
 e b_speech 2010.060 order | Geneva's speech, up to the turn toward the wings | H 1 to 7
  s H:1-7

@@ -365,7 +365,7 @@ Time: the story clock. Named code in the ledgers: THR-TIMELINE-SINCE-THE-DOCKS.
 | 910-1.1.20.700.353 | 20:275 | a few hours, then every three weeks |  | T5.1510.040 |
 | 910-1.1.20.700.354 | 20:283 | in weeks |  | T5.1510.040 |
 | 910-1.1.20.700.355 | 20:285 | an hour |  | T5.1510.040 |
-| 910-1.1.20.700.356 | 20:295 | a few hours to know |  | T5.1510.040 |
+| 910-1.1.20.700.356 | 20:295 | a few hours to know |  | T5.1510.041 |
 | 910-1.1.21.700.357 | 21:3 | since the docks |  | T5.1510.050 |
 | 910-1.1.21.700.358 | 21:5 | one day since the docks |  | T5.1510.050 |
 | 910-1.1.21.700.359 | 21:13 | since the docks |  | T5.1510.050 |
@@ -386,7 +386,7 @@ Time: the story clock. Named code in the ledgers: THR-TIMELINE-SINCE-THE-DOCKS.
 | 910-1.1.21.700.374 | 21:197 | the night before |  | T5.1510.075 |
 | 910-1.1.21.700.375 | 21:225 | sunset |  | T5.1510.110 |
 | 910-1.1.21.700.376 | 21:237 | ten minutes |  | T5.1510.120 |
-| 910-1.1.21.700.377 | 21:239 | nine seconds |  | T5.1510.120 |
+| 910-1.1.21.700.377 | 21:239 | nine seconds |  | T5.1510.125 |
 | 910-1.1.21.700.378 | 21:247 | eleven minutes |  | T5.1510.130 |
 | 910-1.1.22.700.379 | 22:1 | half a second late |  | T5.1510.150 |
 | 910-1.1.22.700.380 | 22:5 | all night |  | T5.1510.150 |

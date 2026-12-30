@@ -101,8 +101,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 920-P61 | Event: Book 3 covers the same period as Book 2, from Ahdia's side | 1 |  |  |
-| 920-P62 | Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down | 1 |  |  |
+| 920-P61 | Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down | 1 |  |  |
 
 ## Every ruling filed under Book 3
 

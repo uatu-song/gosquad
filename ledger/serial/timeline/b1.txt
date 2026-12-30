@@ -2,7 +2,7 @@
 # day SLOT how | title | page words that place it
 # e KEY SLOT.MOMENT[~SLOT.MOMENT] how | title | why it sits there
 #   how: fixed = the page states it; order = the page gives only before and after; span = somewhere between two points
-#   s shown as it happens; t told aloud (or read, or written); m remembered or narrated, nobody on the page is told; r played back as footage
+#   w was part of it though no page shows it; s shown as it happens; t told aloud (or read, or written); m remembered or narrated, nobody on the page is told; r played back as footage
 #   after the lines: =a,b only these people see or hear it; +a also; -a not (hidden from, unconscious, frozen, out of earshot). Default: everyone tagged on the page there.
 # x KEY = the pages disagree; both are given.
 
@@ -34,21 +34,27 @@ e v_kainfather 0100.020 order | Kain's father builds the armored cars | 17:11
  m 17:11
  m 17:119
 e v_triomfpublic 0110.010~0990.000 span | Harding Kain takes TRIOMF public | 17:11; after his father, before the book
+ w kain
  m 17:11
 day 0120 order | The Cold War to the 1960s | 15:43
 e v_coldwar 0120.010 order | CADENS watches 890 sites; activity drops after the 1960s | 15:43
  t 15:43-47
 e v_kainspends 0130.000~0990.000 span | Kain spends thirty years mapping federal money and never meets CADENS | 17:29
+ w kain
  m 17:29
 e v_parentsrefuse 0200.000~0300.000 span | Faraz and Naima turn CADENS down, and take its jobs as contractors | 14b:179 to 14b:183; before Montana
+ w faraz,naima
  t 14b:179-183
 e v_battleaxe 0200.000~0300.000 span | Faraz and Naima find the battle axe in Cambodia | 2:11; before Montana
+ w faraz,naima
  t 2:11-19
 e v_childhome 0200.000~0300.010 span | Life in the house in the suburbs before Montana | 7:33
+ w ahdia,firas,faraz,naima
  m 7:33-36
  m 2:8
 day 0300 fixed | The days before Montana | 2:70 "the other day"
 e v_phonecall 0300.010 fixed | Ahdia overhears Faraz on the phone with the person who sent them | 2:70
+ w ahdia,faraz
  t 2:70
 day 0310 fixed | Montana, the first day; nineteen years before Book 1; Ahdia is eight, Firas six | 14a:17 "Nineteen years"
 e v_mtdrive 0310.010 fixed | The family flies and drives to the park in Montana | 2:9
@@ -76,43 +82,58 @@ e v_mtgone 0320.020 fixed | Their parents are gone | 2:97, near lunch (2:93); x 
  t 14b:177-185
  m 3:24
 e v_mtcadens 0320.030 order | A CADENS team arrives and finds them gone | 14b:185
+ w ahdia,firas
  t 14b:185
 e v_mtsearch 0320.040 order | Rangers search and find no wreckage | 14a:17
+ w ahdia,firas
  m 14a:17
 day 0330 order | The parents are declared dead | 3:8
 e v_inherit 0330.010 order | The parents are declared dead; the inheritance and insurance come | 3:6, 3:8
+ w ahdia,firas
  m 3:6
  m 3:8
  m 3:9
  m 3:24
 e v_firstaid 0330.000~0400.000 span | Ahdia takes a first-aid course as a teenager | 3:33 "years ago"
+ w ahdia
  m 3:33
 e v_therapists 0340.000~1090.000 span | Ahdia sees several therapists; no job longer than three months | 13:231 "over the past decade"
+ w ahdia
  t 13:231
 day 0400 order | Firas opens the Parkour Academy | 4:48 "after Firas opened his freerunning school"
 e v_school 0400.010 order | Firas opens the school | 3:9, 4:48
+ w firas
  m 3:9
  t 4:48
  t 5:10
 day 0410 order | Firas's first fights and the ER; more than four years before Book 1 | 4:48 "A few years ago"
 e v_park 0410.010 order | Firas steps in when someone is beaten in the park | 4:48
+ w firas
  t 4:48
 e v_firstfight 0400.010~0440.000 span | Firas's first engagement, legs shaking | 1:44; the page does not say whether this is the park fight
+ w firas
  m 1:44
 e v_er1 0410.020 order | Ruth patches him up in the ER | 4:48, 4:49
+ w firas,ruth
  t 4:48-49
 e v_er2 0410.030 order | He is back a week later with a gashed head | 4:49
+ w firas,ruth
  t 4:49
 e v_er3 0410.040 order | He is back a few weeks later with cracked ribs | 4:49
+ w firas,ruth
  t 4:49-51
 e v_askout 0410.050 order | He comes back to ask her out | 4:52
+ w firas,ruth
  t 4:52
 e v_overlook 0420.010 order | The first date at the Overlook; the gang | 4:53 to 4:56
+ w firas,ruth
  t 4:53-56
 e v_ruthtrains 0430.010 order | Ruth trains at the Academy and joins the patrols | 4:57, 4:58
+ w firas,ruth
  t 4:57-58
 day 0440 order | The Go Squad is founded, four years before Book 1 | 4:60 "for four years"
 e v_founded 0440.010 order | The Go Squad is founded; codenames; no real names | 4:59 to 4:62
+ w firas,ruth,ben,tess,victor,leah
  t 4:59-65
  m 12:85
  t 12:73
@@ -121,34 +142,42 @@ e v_founded 0440.010 order | The Go Squad is founded; codenames; no real names |
  m 22:55
  t 30:167
 e v_acunit 0440.010~1090.000 span | Ben breaks the Academy air conditioner on a wall run; Firas mourns the bill over dinner | 13:7 "once"
+ w ben,firas
  m 13:7
 e v_stash 0440.010~1090.000 span | Firas has quick-change bags hidden round the city | 11:7
+ w firas
  m 11:7
 e v_tessname 0440.000~1090.000 span | Tess picks the name Gloom Girl at nineteen | 22:185
+ w tess
  m 22:185
 e v_tessphoto 0400.000~1090.000 span | Tess hides the photo of both her parents in her father's frame | 21:19 "years ago"
+ w tess
  m 21:19
  t 21:17 =tess
 day 0500 order | Three years before Book 1 | 3:62, 17:95
 e v_cr7start 0500.010 order | Ruth starts developing CR-7 | 3:62 "for three years"
+ w ruth
  t 3:60-62 -firas
  t 4:34
  t 20:41-45
  t 20:103
  t 20:257
 e v_published 0500.020 order | Ruth publishes on cellular regeneration | 17:95 and 20:5, three years ago; x 19:181 and 20:69 count two years since her first paper
+ w ruth
  t 17:95
  t 20:5
  t 20:103-107
  t 3:62 -firas
  m 18:147
 e v_laughedout 0500.030 order | A conference laughs her work out of the room | 3:62
+ w ruth
  t 3:62 -firas
  t 5:49
  m 17:101
  t 19:127 -ahdia
  m 19:187
 e v_surgeon 0400.000~0990.000 span | Ruth challenges the chief of surgery and is moved to the ER | 17:99, 20:243; no page dates it
+ w ruth
  t 17:99
  t 20:243-247
 e v_watchruth 0510.010 order | CADENS starts watching Ruth's research, two years before Book 1 | 19:181
@@ -157,42 +186,52 @@ e v_watchruth 0510.010 order | CADENS starts watching Ruth's research, two years
 e v_dig 0440.000~0600.000 span | The Heart of Tamois is dug up in the Maghreb by a private expedition | 17:185; years before Jericho's study of it
  t 17:185 -vguard1,vguard2
 e v_museumstudy 0510.000~1090.000 span | Jericho documents the artifacts at the museum for years | 17:173, 17:209
+ w jericho
  t 17:175-199 -vguard1,vguard2
  t 17:209 -vguard1,vguard2
  m 17:173
 day 0600 order | The half year before Book 1's end of summer | 17:249 "the third call in six months"
 e v_call1 0600.010 order | The Intermediary's first call to Kain | 17:249, 17:313; within six months of the third call
+ w kain,caller
  m 17:249
  m 17:313
  m 17:283
 e v_call2 0600.020~1390.000 span | The Intermediary's second call to Kain | 17:249; between the first and the third
+ w kain,caller
  m 17:249
  m 17:283
 e v_trackkain 0610.010 order | CADENS tracks Kain for months before the warehouse | 14b:185
  t 13:27
  t 14b:185
 e v_seedgot 0600.000~1090.000 span | Kain gets hold of the Hyper Seed | 14b:185 says nobody knows how
+ w kain
  t 14b:185
  t 17:281
  t 30:445
 e v_tesspole 0440.000~1090.000 span | The Chief's daughter working a pole is on every feed for a month | 12:63
+ w tess
  t 12:55-69
  t 4:65
 e v_named 0440.010~1090.000 span | Shaky footage names them the Go Squad; Tess started the posts | 1:13, 12:101
+ w tess
  m 1:13-15
  t 12:101-109
  t 4:62
 e v_codenamepost 0610.000~1390.000 span | Tess uses the codenames in a few posts | 18:31 "Months ago"
+ w tess
  t 18:31
  m 18:141
 e v_recordedcops 0440.010~1130.000 span | On past patrols the squad films the police and stays out of it | 10:53
+ w firas,ruth,ben,tess,victor,leah
  m 10:53
  m 9:13
  m 9:16
 day 0700 order | Shortly before Book 1 | 4:61 "only recently"
 e v_faces 0700.010 order | The squad starts showing each other their faces | 4:61
+ w firas,ruth,ben,tess,victor,leah
  t 4:61
 e v_lastseen 0500.000~1090.000 span | Ahdia and Firas last see each other before the dinner night | 3:44, months or a year
+ w ahdia,firas
  m 3:44
  t 3:31
 e v_clones 0440.000~1510.450 span | Kain's copies are grown in the tank room | 30:397 "Years of work"
@@ -209,6 +248,7 @@ e v_mugging 1100.030 order | Firas stops the mugging behind Renata's Bakery | 1:
  s 1:37-59
  t 1:60-70 =ruth,firas
 e v_cat 1100.030 order | Ruth gets an old lady's cat down from a pole | 1:71, 4:66 "last night"
+ w ruth
  t 1:71 =ruth,firas
  t 4:66
 e v_signoff 1100.040 order | Ruth and Firas sign off: dinner tonight, no body armor | 1:75
@@ -218,19 +258,20 @@ e v_restaurant 1100.060 fixed | Ahdia and Ruth wait an hour for Firas | 3:10, 3:
  s 3:10-23
  t 5:12
 e v_jerichotaken 1100.050 order | Kain's men take Jericho from the museum, past closing; Firas follows the truck | 5:14, on his way to the dinner
+ w jericho,firas
  t 5:14-24
  m 17:173
- t 17:173 =jericho,kain
  t 21:15 =tess
  t 21:147
  t 23:67
  t 15:131
 e v_firassees 1100.060 order | Kain questions Jericho at the docks; Firas sees the thing in the box | 5:27 to 5:36
+ w kain,jericho,firas
  t 5:27-36
  t 7:41 =ruth,ahdia,kain,kainsmen
- t 5:78 =ahdia
  m 6:40
 e v_firasshot 1100.070 order | Firas falls through the skylight, runs, and is shot with a shotgun as he dives | 5:36
+ w firas
  t 5:8
  t 5:36-37
  t 6:32-35
@@ -280,7 +321,10 @@ e v_ahdiashot 1110.080 order | A guard holds them up; Ruth takes him down; Ahdia
  t 12:165
 e v_motherdream 1110.085 order | Ahdia, unconscious, is called to dinner by her mother | 7:31
  s 7:31-37 =ahdia
-e v_kainruth 1110.090 order | Kain questions and strikes Ruth; Ahdia lies there, taken for dead | 7:38 to 7:53
+e v_awake 1110.089 fixed | Ahdia comes to on the floor and watches | 7:38 to 7:40; Kain's men take her for dead
+ w ahdia
+ m 7:38-40
+e v_kainruth 1110.090 order | Kain questions and strikes Ruth; Ahdia lies on the floor | 7:38 to 7:53
  s 7:38-53
 e v_rescue 1110.100 order | The Go Squad arrives in smoke and drops the guards | 7:54
  s 7:54-67
@@ -293,6 +337,7 @@ e v_rpg 1110.110 order | Kain fires the rocket launcher | 7:69 to 7:71
  t 12:17
  t 26:23
 e v_bonding 1110.120 fixed | Time stops; Ahdia takes in the Hyper Seed and carries everyone out | 13:147 "Real-time passage: 0.00 seconds"
+ w ahdia
  r 13:99-151
  m 14b:11
  t 14b:195
@@ -303,7 +348,7 @@ e v_bonding 1110.120 fixed | Time stops; Ahdia takes in the Hyper Seed and carri
  t 15:57
  m 24:109
 e v_outside 1110.130 fixed | The squad finds itself outside, Kain's men tied up, Ahdia gone | 8:11 to 8:40
- s 8:5-40
+ s 8:5-40 -kain,kainsmen
  m 9:17-18
  t 9:39-48 =ruth,leah,tess
  t 12:17
@@ -324,7 +369,6 @@ e v_stairs 1110.150 fixed | She climbs thirty-four floors and slows her own hear
 e v_firasfrozen 1110.160 fixed | She freezes Firas by fear, and learns that calm lets go | 14a:99 to 14a:127
  s 14a:83
  s 14a:99-127 =ahdia
- t 13:171-173
 e v_dronewindow 1110.160~1130.900 span | The drone waits outside her window at three in the morning, and finds her twice more | 12:147
  m 12:147
  t 13:67-73
@@ -342,6 +386,7 @@ e v_practice2 1130.010 fixed | She finds that a gentle push lands as a blow | 14
  s 14b:39-49 =ahdia
  t 13:215-221
 e v_kainpress1 1130.020 fixed | Kain gives a press conference about the warehouse | 9:10 "earlier today"
+ w kain
  t 9:8-12 =ruth
 e v_sixhours 1130.030 fixed | By day's end she has about six frozen hours | 14b:51
  s 14b:51 =ahdia
@@ -368,6 +413,7 @@ e v_scatter 1130.090 fixed | The helicopter comes; the squad scatters | 10:28
  t 12:43-47
  r 14b:117-121
 e v_benleap 1130.090~1130.140 span | Ben is ambushed and clears a quarter mile in one jump | 10:44, 12:7
+ w ben
  t 10:42-44 =ruth,tess,leah,ben,victor
  t 12:3-7
  r 14b:113
@@ -398,11 +444,13 @@ e v_swat 1130.120 fixed | SWAT corner Leah and Victor on a roof; the guns do not
  s 11:34-52
  t 12:21 =ruth,firas,ben,tess,victor,leah
 e v_alleycry 1130.130 fixed | Ahdia cries in an alley, limps home and passes out | 14b:137 to 14b:139
+ w ahdia
  r 14b:137-139
  t 14b:123-135
  m 14b:231
 day 1140 fixed | Day 5. The morning after the ambush | 12:19 "last night", 12:99 "morning"
 e v_daggerset 1140.005 fixed | Firas sets the dagger on the filing cabinet and stops waiting for the phone | 12:121 "that morning"
+ w firas
  m 12:121
 e v_dronesseen 1140.010~1390.000 span | Police detect surveillance drones at seventeen Go Squad operations | 17:19
  t 17:19-21
@@ -448,7 +496,7 @@ e v_training 1140.090 fixed | She learns to shrink the field | 15:275 to 15:297
  t 16:103
 e v_quarters 1140.100 fixed | Evening: she is given the name Auerbach and sleeps at CADENS | 15:299
  s 15:299-345
- t 30:87 =ahdia,bourn
+ m 30:87
 day 1200 order | The training weeks begin, from the day after | 15:295 "Tomorrow"
 e v_shifts 1200.010 order | Twelve-hour shifts watching the Academy feeds; a raid is on the police paperwork | 16:3 "Days blurred"
  s 16:1-9
@@ -483,8 +531,10 @@ e v_trend 1290.010 fixed | #GoSquad trends by morning, and wider by the next nig
 e v_weekend 1300.010 fixed | By the end of the week everyone believes in the powers | 16:161
  s 16:161-167
 e v_golf 1200.000~1390.000 span | The Secretary of Defense tells Whitford about CADENS over golf | 17:49 to 17:59; between the first drone sightings and Whitford's report
+ w whitford,secdef
  t 17:45-61
 e v_saves 1300.000~1500.000 span | The squad's street rescues that month: the bodega, a cousin, the nephew | 21:125 to 21:129, 22:153
+ w ben,tess,victor,leah
  r 21:125-131 =tess
  t 22:153
 day 1400 order | About six weeks after the warehouse. Kain sets the trap | 17:19 "over the past six weeks", 17:173
@@ -508,10 +558,12 @@ e v_corridor 1400.060 fixed | Kain tells Whitford he will test the Heart | 17:22
 e v_call3 1400.070 fixed | Eleven: the Intermediary calls | 17:249
  s 17:249-313
 e v_heartwork 1400.060~1510.120 span | Jericho works on the Heart for Kain | 17:287, 21:229 to 21:245, 23:65; his captivity is about six weeks in all
+ w jericho
  t 21:231-239 =tess,leah,kain,jericho
  t 21:245 =tess,leah,kain
  t 23:65-75
 e v_fragments 1410.000~1500.030 span | Kain cuts the Heart and puts pieces of it in four officers | 27:29, 27:45; before the Tank walks at the docks
+ w kain,edgar,ogden,philips,orlansky
  m 27:29
  m 27:45
  t 18:149-157
@@ -521,6 +573,7 @@ e v_dronesalone 1480.010 fixed | The drones begin making the effect without Ahdi
  t 20:133-145
 day 1500 order | The docks night, at least two days after the call | 17:309 forty-eight hours; 19:161 "Six weeks of monitoring"; x 24:49 counts back twenty-six hours from Ahdia's waking
 e v_tip 1500.000~1500.010 span | Ben's precinct contact passes the false tip | 18:3, 18:7
+ w ben
  t 18:1-7
  m 18:63
 e v_staging 1500.010 fixed | The squad stages on a roof for a 2100 deal | 18:3
@@ -549,16 +602,18 @@ e v_ruthknows 1500.070 fixed | Ahdia collapses; Ruth works out that the powers w
  t 24:53
  t 24:103
  m 25:55
- t 21:13 =tess
  t 25:53 -kain,edgar,ogden,philips,orlansky
 e v_medbay 1500.080 fixed | CADENS takes them in; Bourn gives the number | 19:119 to 19:157
  s 19:119-157 -ahdia
  t 20:201
  m 20:1
- m 22:69-71
- t 21:45
+
 e v_search 1500.070~1510.050 span | The squad searches the docks for Ruth | 20:167
+ w ben,tess,victor,leah
  m 20:167
+ t 21:13 =tess
+ t 21:45
+ m 22:69-71
 e v_bargain 1500.090 fixed | 2 AM: Bourn asks Ruth to keep Ahdia alive | 19:161, 19:179
  s 19:161-203 -ahdia
  m 20:1
@@ -570,14 +625,17 @@ e v_vial 1510.020 fixed | Four hours later the first dose is ready | 20:79
  s 20:79-121
 e v_dronetest 1510.030 fixed | Ruth sees a drone do it alone | 20:125 to 20:177
  s 20:125-177
-e v_dose1 1510.040 fixed | Ruth gives Ahdia the first dose; Ahdia asks her not to tell him | 20:181 to 20:295
- s 20:181-295
+e v_dose1 1510.040 fixed | Ruth gives Ahdia the first dose | 20:181 to 20:285
+ s 20:181-285
  t 24:103
  t 23:17-31 =ruth,ben,victor,leah,tess
  t 24:53
  t 25:57-65 -kain,edgar,ogden,philips,orlansky
  m 23:69
  m 23:91
+e v_donttell 1510.041 fixed | Ahdia asks Ruth not to tell "him"; the page does not name him | 20:287 to 20:295
+ s 20:287-295
+ m 23:139
 e v_vlog 1510.050 order | Tess records her message | 21:5 "one day since the docks"
  s 21:1-19 =tess
 e v_plan 1510.060 order | The squad plans the gala job | 21:23 to 21:49; x 21:27 says "tomorrow night", 25:55 has it all in one day
@@ -587,29 +645,34 @@ e v_dress 1510.070 order | Leah tries on the red dress; the call | 21:53 to 21:1
  m 22:19
 e v_nightbefore 1510.075 order | Firas hands over the cloner and coaches Leah | 21:165 and 21:197 "the night before"; x the night before the gala is also the docks night by 25:55
  s 21:165-169
- s 21:197-205
+ s 21:197-205 =leah,firas,tess
 e v_donation 1110.130~1510.080 span | Firas buys Leah's cover a place on the list with money from his sister's estate | 21:147; while he thinks she is dead
+ w firas
  m 21:147
  t 30:153-155
 e v_table 1510.080 order | Ben lays out the plan with a marker | 21:147 "That morning"
  s 21:147-153
  s 21:159-161
 e v_surfaced 1510.040~1510.240 span | Ahdia surfaces, asks when she can deploy, and goes under again | 23:161 to 23:167
+ w ahdia,ryu
  t 23:161-167 =ruth,bourn
 e v_authrequest 1510.090~1510.130 span | Bourn asks for clearance to act on Kain | 30:261, six hours before Ahdia goes downtown
+ w bourn
  t 30:261-267
  t 28:101-107
 e v_parking 1510.100 fixed | After nine: Tess watches the feeds from the parking structure | 21:123
  s 21:123-143
 e v_entry2 1510.110 order | Ben and Victor go in as caterers; the vault will not open | 21:155 to 21:187
- s 21:155-157
- s 21:163
+ s 21:155-157 -firas
+ s 21:163 -firas
  s 21:171-185
 e v_leahkain 1510.110 order | Kain walks Leah round the house | 21:189 to 21:223; while the others search the basement
  s 21:189-195 +leah
  s 21:207-227 +leah
-e v_office 1510.120 order | Kain sends Jericho out; Ben and Victor take him in the hall | 21:229 to 21:239
- s 21:229-239 +leah
+e v_office 1510.120 order | Kain sends Jericho out of the room | 21:229 to 21:237
+ s 21:229-237 +leah
+e v_hall 1510.125 order | Ben and Victor take Jericho in the hall | 21:239 "Nine seconds later"
+ s 21:239 =jericho,ben,victor,tess
  m 22:13
 e v_heartshown 1510.130 order | Kain shows Leah the Heart; she takes him down; they copy the files | 21:241 to 21:271
  s 21:241-271 -jericho
@@ -626,6 +689,7 @@ e v_lightsout 1510.170 fixed | The lights go out; Tess gets them all out by the 
  s 22:87-117
  t 22:123-131
 e v_heartmerge 1510.170~1510.190 span | Kain takes the Heart into his chest | 22:89 has him at the plinth in the dark; 22:171 has it in him
+ w kain,jericho
  m 22:89
  m 22:95
  t 23:41
@@ -648,9 +712,10 @@ e v_flight 1510.230 fixed | In the air Jericho explains the Heart; the squad lea
 e v_pad 1510.240 fixed | Bourn tells Ruth that Ahdia is asking to deploy | 23:161 to 23:175
  s 23:161-175 =ruth,bourn
 e v_briefing 1510.250 fixed | The squad sees CADENS, takes the armor and leaves without clearance | 23:179 to 23:237
- s 23:179-237
+ s 23:179-237 -kain,fourtanks
  m 24:95
 e v_mainstreet 1510.260 fixed | Kain grows on Main Street; the squad fights him and the four Tanks | 24:69 to 24:73, the hour before Ahdia comes
+ w kain,fourtanks,ruth,ben,tess,victor,leah
  r 23:201 -kain,fourtanks
  r 24:65-73
  m 24:165
@@ -661,14 +726,18 @@ e v_wakes26 1510.270 fixed | Ahdia wakes after twenty-six hours | 24:49
  s 24:43-107
  t 25:23-27 -kain,edgar,ogden,philips,orlansky
 e v_ryufaces 1510.270~1510.290 span | Ryu shows Ahdia the faces of the four officers | 26:7
+ w ahdia,ryu
  m 26:7
-e v_doses 1510.280 fixed | She takes seven doses in fifteen seconds and hides the eighth | 24:109 to 24:157
+e v_doses 1510.280 fixed | She takes the doses in fifteen seconds and goes | 24:109 to 24:157
  s 24:109-157
  t 25:21-37 -kain,edgar,ogden,philips,orlansky
  t 24:145
+ m 26:111
+e v_eighth 1510.281 fixed | The eighth dose goes nowhere; she hides it in her fist | 24:141; nobody in the room sees
+ w ahdia
+ m 24:141
  t 30:217-229
  m 29:103
- m 26:111
 e v_arrives 1510.290 fixed | She folds into Main Street and holds five giants still | 24:161 to 24:171
  s 24:161-171 -kain,edgar,ogden,philips,orlansky,teen1,teen2
 e v_reveal 1510.300 fixed | The squad meets Ahdia and learns that Ruth lied | 25:1 to 25:97, inside the held moment
@@ -681,7 +750,7 @@ e v_carcrash 1510.330 fixed | Kain squeezes her; Firas drives into him | 26:95 t
  s 26:95-111
 e v_siblings 1510.340 fixed | In the held moment Firas says he is sorry and gives her his armor | 26:113 to 26:185
  s 26:113-185 =ahdia,firas
- t 29:81
+ m 29:81
  m 28:17
 e v_drop 1510.350 fixed | The squad comes off the roofs; the Tanks go down | 26:187 to 27:23
  s 26:187-195
@@ -720,6 +789,7 @@ e v_after 1510.440 fixed | It closes; the squad holds on to her | 29:179 to 29:1
  t 30:55
  t 30:289-291
 e v_debrief 1510.450~1520.020 span | Twelve hours of debriefing | 30:13
+ w ryu,ahdia
  m 30:13
 e v_kainpress2 1510.460~1520.070 span | Kain tells the cameras he was nowhere near downtown | x 30:239 calls it "this morning"; at 30:377 he ends with "That's all for tonight"
  s 30:367-379
@@ -727,22 +797,27 @@ e v_kainpress2 1510.460~1520.070 span | Kain tells the cameras he was nowhere ne
 e v_tankroom 1510.470~1520.080 span | Under the tower the Intermediary tells Kain that Bellatrix saw the girl | 30:381 to 30:451; straight after the cameras, whenever that was
  s 30:381-451 -aides
 e v_lawsuit 1510.440~1520.040 span | Victor's group sues over the money paid to the Kain Foundation | 30:153
+ w victor
  t 30:153-155
 day 1520 fixed | The day after Main Street | 30:113 "yesterday"
 e v_armorback 1520.010 fixed | Two men take the armored suits back | 30:129 "that morning"
+ w ruth
  m 30:129
 e v_glass 1520.020 fixed | Ahdia at the command center glass with Ryu | 30:1 to 30:27
  s 30:1-27
-e v_badge 1520.030 fixed | Bourn offers her the badge; she leaves it, and does not mention the corridor | 30:29 to 30:119
+e v_badge 1520.030 fixed | Bourn offers her the badge; she leaves it | 30:29 to 30:119
  s 30:29-121
  t 30:207-209
 e v_authcomes 1520.020 fixed | The clearance arrives, fourteen hours after it was over | 30:263
+ w bourn
  t 30:259-267
 e v_ryubourn 1520.040 fixed | Bourn tells Ryu that Ahdia faked the eighth dose, and that Kain walks free | 30:119, straight after Ahdia leaves
  s 30:197-281
 e v_access 1510.450~1520.040 span | Ahdia sends Ruth access to her penthouse and bank account | 30:167
+ w ahdia
  t 30:167
 e v_stolen 1510.440~1520.070 span | Ahdia takes the machine out of a hangar | 30:359
+ w ahdia
  m 30:359
 e v_itsover 1520.040 order | In the penthouse Ruth says the Go Squad is over | 30:125 to 30:189; the same day, before Ahdia comes in
  s 30:125-189

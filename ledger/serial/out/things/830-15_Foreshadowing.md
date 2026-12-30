@@ -159,7 +159,7 @@ Craft: literary devices.
 | 830-15.1.20.650.147 | 20:151 | don’t need her anymore |  | T5.1510.030 |
 | 830-15.1.20.650.148 | 20:169 | facing the observation window |  | T5.1510.030 |
 | 830-15.1.20.650.149 | 20:173 | environmental awareness |  | T5.1510.030 |
-| 830-15.1.20.650.150 | 20:293 | Don’t tell him |  | T5.1510.040 |
+| 830-15.1.20.650.150 | 20:293 | Don’t tell him |  | T5.1510.041 |
 | 830-15.1.21.650.151 | 21:17 | photo folded inside that picture frame |  | T5.1510.050 |
 | 830-15.1.21.650.152 | 21:19 | He had never mentioned it |  | T5.1510.050 |
 | 830-15.1.21.650.153 | 21:47 | breaking his hand |  | T5.1510.060 |

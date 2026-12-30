@@ -252,7 +252,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-20.1.11.330.013 | 11:50 | uppercut another SWAT cop | Punch | T5.1130.120 |
 | 100-20.1.16.330.014 | 16:67 | The barrel folded like foil | Disarm | T5.1280.010 |
 | 100-20.1.16.330.015 | 16:67 | lifted, carried, and set down gently | Throw or takedown | T5.1280.010 |
-| 100-20.1.21.330.016 | 21:239 | soft double thud | Knockout, method not shown | T5.1510.120 |
+| 100-20.1.21.330.016 | 21:239 | soft double thud | Knockout, method not shown | T5.1510.125 |
 | 100-20.1.22.330.017 | 22:47 | Victor caught him at the far end and set him down | Throw or takedown | T5.1510.150 |
 | 100-20.1.22.330.018 | 22:49 | armrest to a knee | Strike with something in the hand | T5.1510.150 |
 | 100-20.1.22.330.019 | 22:49 | then to a wrist | Strike with something in the hand | T5.1510.150 |

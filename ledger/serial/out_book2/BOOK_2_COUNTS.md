@@ -503,10 +503,10 @@
 
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
-| 920-194 | Event: Kain takes the pieces back; the four men die |  |  | 1 |
-| 920-198 | Event: The body folds into a singularity |  |  | 1 |
-| 920-202 | Event: Firas gives her the dose and goes into the point |  |  | 1 |
-| 920-217 | Event: Ahdia takes the machine out of a hangar |  |  | 1 |
+| 920-198 | Event: Kain takes the pieces back; the four men die |  |  | 1 |
+| 920-202 | Event: The body folds into a singularity |  |  | 1 |
+| 920-206 | Event: Firas gives her the dose and goes into the point |  |  | 1 |
+| 920-221 | Event: Ahdia takes the machine out of a hangar |  |  | 1 |
 | 920-P1 | Event: Korede at the mirror; Leta waits | 1 |  |  |
 | 920-P2 | Event: The march crosses the city; Korede streams, Victor beside him | 1 |  |  |
 | 920-P3 | Event: Officer Webb kills Isaiah Bennett | 1 |  | 2 |

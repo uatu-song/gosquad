@@ -248,7 +248,7 @@ Craft: literary devices.
 | 830-4.1.20.650.236 | 20:201 | Close |  | T5.1510.040 |
 | 830-4.1.20.650.237 | 20:235 | they get to be . . . people |  | T5.1510.040 |
 | 830-4.1.20.650.238 | 20:277 | Then I had weeks anyway |  | T5.1510.040 |
-| 830-4.1.20.650.239 | 20:295 | which she could not read |  | T5.1510.040 |
+| 830-4.1.20.650.239 | 20:295 | which she could not read |  | T5.1510.041 |
 | 830-4.1.21.650.240 | 21:3 | finally got the guts to post it |  | T5.1510.050 |
 | 830-4.1.21.650.241 | 21:7 | regular people with really expensive |  | T5.1510.050 |
 | 830-4.1.21.650.242 | 21:9 | never had them to begin with |  | T5.1510.050 |

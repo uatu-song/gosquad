@@ -58,7 +58,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 920-P63 | Event: Book 4 opens on Prime standing over Ahdia | 1 |  |  |
+| 920-P62 | Event: Book 4 opens on Prime standing over Ahdia | 1 |  |  |
 
 ## Every ruling filed under Book 4
 

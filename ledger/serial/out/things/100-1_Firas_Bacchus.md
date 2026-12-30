@@ -596,7 +596,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-1.1.14b.500.091 | 14b:173 | heard what he thought | Ahdia Bacchus | T5.1140.040 |
 | 100-1.1.16.500.092 | 16:133 | knows the look | Ahdia Bacchus | T5.1200.010~1280.000 |
 | 100-1.1.19.500.093 | 19:85 | "already dead inside" | Ahdia Bacchus | T5.1500.070 |
-| 100-1.1.20.500.094 | 20:293 |  | Ahdia Bacchus | T5.1510.040 |
+| 100-1.1.20.500.094 | 20:293 |  | Ahdia Bacchus | T5.1510.041 |
 | 100-1.1.21.500.095 | 21:29 | watches | Tess Whitford | T5.1510.060 |
 | 100-1.1.21.500.096 | 21:45 | honest with her | Leah Turner | T5.1510.060 |
 | 100-1.1.21.500.097 | 21:49 | "Deal" | Leah Turner | T5.1510.060 |

@@ -25,13 +25,13 @@ Story: secrets. Named code in the ledgers: SEC-AHDIA-OVERHEARD-FIRAS.
 
 | Code | Line | What | With | Story time |
 |---|---|---|---|---|
-| 720-22.1.20.620.001 | 20:295 | keeps it, doesn't ask who | Ruth Carter | T5.1510.040 |
+| 720-22.1.20.620.001 | 20:295 | keeps it, doesn't ask who | Ruth Carter | T5.1510.041 |
 
 ## 630 Setup planted
 
 | Code | Line | What | With | Story time |
 |---|---|---|---|---|
-| 720-22.1.20.630.001 | 20:293 | "Don't tell him" |  | T5.1510.040 |
+| 720-22.1.20.630.001 | 20:293 | "Don't tell him" |  | T5.1510.041 |
 
 ## 635 Setup returns
 

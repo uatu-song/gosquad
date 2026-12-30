@@ -32,8 +32,6 @@ e r_t4reveal T4.2500.020 ruled | Fourth timeline: Bellatrix reveals herself, and
  b TM-0008
 e r_t5letdie T5.2010.095 ruled | Ours: Diana lets Geneva die and stops Ahdia from going back |
  b TM-0009
-e r_book3span T5.2000.000~2900.030 span | Book 3 covers the same period as Book 2, from Ahdia's side |
- b Y-0076
 e r_exilefound T5.2900.010 ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
  b Y-0075
 e r_primeknocks T5.2900.030 ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down |

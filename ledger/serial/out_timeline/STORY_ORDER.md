@@ -6,10 +6,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
-| Book 1 | 112 | 64 | 44 |  | 220 |
+| Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 8 | 2 |  | 10 |
 | PROPOSED |  | 27 | 6 |  | 33 |
-| ruling only |  |  | 4 | 16 | 20 |
+| ruling only |  |  | 3 | 16 | 19 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -112,15 +112,15 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.0010 Before the solar system
 
-**T5.0010.010** The Heart of Tamois comes into being, older than the solar system (920-128; before/after only)
+**T5.0010.010** The Heart of Tamois comes into being, older than the solar system (920-129; before/after only)
 - Placed by: 17:185, 17:189
 - Told: 1:17:185-189 (Harding Kain, Dr. Jericho); 1:17:231-237 (Harding Kain, Chief John Whitford)
 
-**T5.0010.020** The Seeds are laid down before the world has cooled (920-220; before/after only)
+**T5.0010.020** The Seeds are laid down before the world has cooled (920-224; before/after only)
 - Placed by: 30:431
 - Told: 1:30:431 (Harding Kain, The Intermediary (the woman on Kain's phone; the woman in the white coat))
 
-**T5.0010.030** A moon forms over the early Earth, seen in the bonding vision (920-77; before/after only)
+**T5.0010.030** A moon forms over the early Earth, seen in the bonding vision (920-78; before/after only)
 - Placed by: 13:115
 - Told: 1:13:115 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia))
 
@@ -130,56 +130,62 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: 2:15, 2:65 to 2:71
 - Told: 1:2:11-19 (Ahdia Bacchus, Faraz Bacchus, Firas Bacchus, Naima Bacchus); 1:2:51-58 (Ahdia Bacchus, Faraz Bacchus, Firas Bacchus, Naima Bacchus); 1:2:65-71 (Ahdia Bacchus, Faraz Bacchus, Firas Bacchus, Naima Bacchus)
 
-**T5.0020.020** Seven earlier Temporalists over three thousand years, the last four hundred years ago (920-78; before/after only)
+**T5.0020.020** Seven earlier Temporalists over three thousand years, the last four hundred years ago (920-79; before/after only)
 - Placed by: 13:127
 - Told: 1:13:123-129 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia)); 1:13:139 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia)); 1:14b:101-105 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack); 1:15:131 (Ahdia Bacchus, Dr. Ryu Matsuda); 1:15:291 (Ahdia Bacchus, Dr. Ryu Matsuda)
 
 ## T5.0100 Three generations of Kains
 
-**T5.0100.010** Kain's grandfather pulls diamonds and breaks three strikes (920-116; before/after only)
+**T5.0100.010** Kain's grandfather pulls diamonds and breaks three strikes (920-117; before/after only)
 - Placed by: 17:11
 - Remembered or narrated: 1:17:11; 1:17:119; 1:17:173
 
-**T5.0100.020** Kain's father builds the armored cars (920-117; before/after only)
+**T5.0100.020** Kain's father builds the armored cars (920-118; before/after only)
 - Placed by: 17:11
 - Remembered or narrated: 1:17:11; 1:17:119
 
 ## T5.0110
 
-**T5.0110.010~0990.000** Harding Kain takes TRIOMF public (920-118; somewhere between)
+**T5.0110.010~0990.000** Harding Kain takes TRIOMF public (920-119; somewhere between)
 - Placed by: 17:11; after his father, before the book
+- Part of it, off the page: Harding Kain
 - Remembered or narrated: 1:17:11
 
 ## T5.0120 The Cold War to the 1960s
 
-**T5.0120.010** CADENS watches 890 sites; activity drops after the 1960s (920-97; before/after only)
+**T5.0120.010** CADENS watches 890 sites; activity drops after the 1960s (920-98; before/after only)
 - Placed by: 15:43
 - Told: 1:15:43-47 (Director Harriet Bourn, Colonel Bentley Mack, Ahdia Bacchus)
 
 ## T5.0130
 
-**T5.0130.000~0990.000** Kain spends thirty years mapping federal money and never meets CADENS (920-121; somewhere between)
+**T5.0130.000~0990.000** Kain spends thirty years mapping federal money and never meets CADENS (920-122; somewhere between)
 - Placed by: 17:29
+- Part of it, off the page: Harding Kain
 - Remembered or narrated: 1:17:29
 
 ## T5.0200
 
-**T5.0200.000~0300.000** Faraz and Naima turn CADENS down, and take its jobs as contractors (920-93; somewhere between)
+**T5.0200.000~0300.000** Faraz and Naima turn CADENS down, and take its jobs as contractors (920-94; somewhere between)
 - Placed by: 14b:179 to 14b:183; before Montana
+- Part of it, off the page: Faraz Bacchus, Naima Bacchus
 - Told: 1:14b:179-183 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 
 **T5.0200.000~0300.000** Faraz and Naima find the battle axe in Cambodia (920-10; somewhere between)
 - Placed by: 2:11; before Montana
+- Part of it, off the page: Faraz Bacchus, Naima Bacchus
 - Told: 1:2:11-19 (Ahdia Bacchus, Faraz Bacchus, Firas Bacchus, Naima Bacchus)
 
 **T5.0200.000~0300.010** Life in the house in the suburbs before Montana (920-8; somewhere between)
 - Placed by: 7:33
+- Part of it, off the page: Ahdia Bacchus, Firas Bacchus, Faraz Bacchus, Naima Bacchus
 - Remembered or narrated: 1:7:33-36; 1:2:8
 
 ## T5.0300 The days before Montana
 
 **T5.0300.010** Ahdia overhears Faraz on the phone with the person who sent them (920-14; stated)
 - Placed by: 2:70
+- Part of it, off the page: Ahdia Bacchus, Faraz Bacchus
 - Told: 1:2:70 (Ahdia Bacchus, Faraz Bacchus, Firas Bacchus, Naima Bacchus)
 
 ## T5.0310 Montana, the first day; nineteen years before Book 1; Ahdia is eight, Firas six
@@ -217,117 +223,139 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Told: 1:5:10 (Ahdia Bacchus, Firas Bacchus, Ruth Carter); 1:5:67 (Ahdia Bacchus, Firas Bacchus, Ruth Carter); 1:14a:15 (Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack, Ahdia Bacchus); 1:14b:177-185 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 - Remembered or narrated: 1:3:8; 1:14a:17; 1:3:24
 
-**T5.0320.030** A CADENS team arrives and finds them gone (920-94; before/after only)
+**T5.0320.030** A CADENS team arrives and finds them gone (920-95; before/after only)
 - Placed by: 14b:185
+- Part of it, off the page: Ahdia Bacchus, Firas Bacchus
 - Told: 1:14b:185 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 
 **T5.0320.040** Rangers search and find no wreckage (920-87; before/after only)
 - Placed by: 14a:17
+- Part of it, off the page: Ahdia Bacchus, Firas Bacchus
 - Remembered or narrated: 1:14a:17
 
 ## T5.0330 The parents are declared dead
 
 **T5.0330.000~0400.000** Ahdia takes a first-aid course as a teenager (920-24; somewhere between)
 - Placed by: 3:33 "years ago"
+- Part of it, off the page: Ahdia Bacchus
 - Remembered or narrated: 1:3:33
 
 **T5.0330.010** The parents are declared dead; the inheritance and insurance come (920-19; before/after only)
 - Placed by: 3:6, 3:8
+- Part of it, off the page: Ahdia Bacchus, Firas Bacchus
 - Remembered or narrated: 1:3:6; 1:3:8; 1:3:9; 1:3:24
 
 ## T5.0340
 
 **T5.0340.000~1090.000** Ahdia sees several therapists; no job longer than three months (920-86; somewhere between)
 - Placed by: 13:231 "over the past decade"
+- Part of it, off the page: Ahdia Bacchus
 - Told: 1:13:231 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia))
 
 ## T5.0400 Firas opens the Parkour Academy
 
-**T5.0400.000~0990.000** Ruth challenges the chief of surgery and is moved to the ER (920-124; somewhere between)
+**T5.0400.000~0990.000** Ruth challenges the chief of surgery and is moved to the ER (920-125; somewhere between)
 - Placed by: 17:99, 20:243; no page dates it
+- Part of it, off the page: Ruth Carter
 - Told: 1:17:99 (Harding Kain, Reed, Kain's aide); 1:20:243-247 (Ahdia Bacchus, Ruth Carter)
 
-**T5.0400.000~1090.000** Tess hides the photo of both her parents in her father's frame (920-154; somewhere between)
+**T5.0400.000~1090.000** Tess hides the photo of both her parents in her father's frame (920-156; somewhere between)
 - Placed by: 21:19 "years ago"
+- Part of it, off the page: Tess Whitford
 - Told: 1:21:17 (Tess Whitford)
 - Remembered or narrated: 1:21:19
 
 **T5.0400.010** Firas opens the school (920-20; before/after only)
 - Placed by: 3:9, 4:48
+- Part of it, off the page: Firas Bacchus
 - Told: 1:4:48 (Ahdia Bacchus, Firas Bacchus, Ruth Carter); 1:5:10 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 - Remembered or narrated: 1:3:9
 
 **T5.0400.010~0440.000** Firas's first engagement, legs shaking (920-4; somewhere between)
 - Placed by: 1:44; the page does not say whether this is the park fight
+- Part of it, off the page: Firas Bacchus
 - Remembered or narrated: 1:1:44
 
 ## T5.0410 Firas's first fights and the ER; more than four years before Book 1
 
 **T5.0410.010** Firas steps in when someone is beaten in the park (920-32; before/after only)
 - Placed by: 4:48
+- Part of it, off the page: Firas Bacchus
 - Told: 1:4:48 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 
 **T5.0410.020** Ruth patches him up in the ER (920-33; before/after only)
 - Placed by: 4:48, 4:49
+- Part of it, off the page: Firas Bacchus, Ruth Carter
 - Told: 1:4:48-49 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 
 **T5.0410.030** He is back a week later with a gashed head (920-34; before/after only)
 - Placed by: 4:49
+- Part of it, off the page: Firas Bacchus, Ruth Carter
 - Told: 1:4:49 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 
 **T5.0410.040** He is back a few weeks later with cracked ribs (920-35; before/after only)
 - Placed by: 4:49
+- Part of it, off the page: Firas Bacchus, Ruth Carter
 - Told: 1:4:49-51 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 
 **T5.0410.050** He comes back to ask her out (920-36; before/after only)
 - Placed by: 4:52
+- Part of it, off the page: Firas Bacchus, Ruth Carter
 - Told: 1:4:52 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 
 ## T5.0420
 
 **T5.0420.010** The first date at the Overlook; the gang (920-37; before/after only)
 - Placed by: 4:53 to 4:56
+- Part of it, off the page: Firas Bacchus, Ruth Carter
 - Told: 1:4:53-56 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 
 ## T5.0430
 
 **T5.0430.010** Ruth trains at the Academy and joins the patrols (920-38; before/after only)
 - Placed by: 4:57, 4:58
+- Part of it, off the page: Firas Bacchus, Ruth Carter
 - Told: 1:4:57-58 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 
 ## T5.0440 The Go Squad is founded, four years before Book 1
 
-**T5.0440.000~0600.000** The Heart of Tamois is dug up in the Maghreb by a private expedition (920-129; somewhere between)
+**T5.0440.000~0600.000** The Heart of Tamois is dug up in the Maghreb by a private expedition (920-130; somewhere between)
 - Placed by: 17:185; years before Jericho's study of it
 - Told: 1:17:185 (Harding Kain, Dr. Jericho)
 
-**T5.0440.000~1090.000** Tess picks the name Gloom Girl at nineteen (920-175; somewhere between)
+**T5.0440.000~1090.000** Tess picks the name Gloom Girl at nineteen (920-178; somewhere between)
 - Placed by: 22:185
+- Part of it, off the page: Tess Whitford
 - Remembered or narrated: 1:22:185
 
 **T5.0440.000~1090.000** The Chief's daughter working a pole is on every feed for a month (920-41; somewhere between)
 - Placed by: 12:63
+- Part of it, off the page: Tess Whitford
 - Told: 1:12:55-69 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:4:65 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 
-**T5.0440.000~1510.450** Kain's copies are grown in the tank room (920-219; somewhere between)
+**T5.0440.000~1510.450** Kain's copies are grown in the tank room (920-223; somewhere between)
 - Placed by: 30:397 "Years of work"
 - Told: 1:30:387-401 (Harding Kain, The Intermediary (the woman on Kain's phone; the woman in the white coat))
 
 **T5.0440.010** The Go Squad is founded; codenames; no real names (920-39; before/after only)
 - Placed by: 4:59 to 4:62
+- Part of it, off the page: Firas Bacchus, Ruth Carter, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner
 - Told: 1:4:59-65 (Ahdia Bacchus, Firas Bacchus, Ruth Carter); 1:12:73 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:12:37 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:30:167 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 - Remembered or narrated: 1:12:85; 1:18:45; 1:22:55
 
-**T5.0440.010~1090.000** Ben breaks the Academy air conditioner on a wall run; Firas mourns the bill over dinner (920-74; somewhere between)
+**T5.0440.010~1090.000** Ben breaks the Academy air conditioner on a wall run; Firas mourns the bill over dinner (920-75; somewhere between)
 - Placed by: 13:7 "once"
+- Part of it, off the page: Ben Bukowski, Firas Bacchus
 - Remembered or narrated: 1:13:7
 
-**T5.0440.010~1090.000** Firas has quick-change bags hidden round the city (920-66; somewhere between)
+**T5.0440.010~1090.000** Firas has quick-change bags hidden round the city (920-67; somewhere between)
 - Placed by: 11:7
+- Part of it, off the page: Firas Bacchus
 - Remembered or narrated: 1:11:7
 
 **T5.0440.010~1090.000** Shaky footage names them the Go Squad; Tess started the posts (920-2; somewhere between)
 - Placed by: 1:13, 12:101
+- Part of it, off the page: Tess Whitford
 - Told: 1:12:101-109 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:4:62 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 - Remembered or narrated: 1:1:13-15
 
@@ -335,64 +363,74 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: chapter 3: years ago, after the squad was founded; the year is not set
 - Shown: Book 2 chapter 3 shot 1-10 (Tess Whitford, Firas Bacchus)
 
-**T5.0440.010~1130.000** On past patrols the squad films the police and stays out of it (920-58; somewhere between)
+**T5.0440.010~1130.000** On past patrols the squad films the police and stays out of it (920-59; somewhere between)
 - Placed by: 10:53
+- Part of it, off the page: Firas Bacchus, Ruth Carter, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner
 - Remembered or narrated: 1:10:53; 1:9:13; 1:9:16
 
 ## T5.0500 Three years before Book 1
 
 **T5.0500.000~1090.000** Ahdia and Firas last see each other before the dinner night (920-23; somewhere between)
 - Placed by: 3:44, months or a year
+- Part of it, off the page: Ahdia Bacchus, Firas Bacchus
 - Told: 1:3:31 (Ahdia Bacchus, Firas Bacchus)
 - Remembered or narrated: 1:3:44
 
 **T5.0500.010** Ruth starts developing CR-7 (920-26; before/after only)
 - Placed by: 3:62 "for three years"
+- Part of it, off the page: Ruth Carter
 - Told: 1:3:60-62 (Ahdia Bacchus, Ruth Carter); 1:4:34 (Ahdia Bacchus, Firas Bacchus, Ruth Carter); 1:20:41-45 (Ruth Carter, Dr. Ryu Matsuda); 1:20:103 (Ruth Carter, Dr. Ryu Matsuda); 1:20:257 (Ahdia Bacchus, Ruth Carter)
 
 **T5.0500.020** Ruth publishes on cellular regeneration (920-27; before/after only)
 - PAGES DISAGREE: 17:95 and 20:5, three years ago; 19:181 and 20:69 count two years since her first paper
+- Part of it, off the page: Ruth Carter
 - Told: 1:17:95 (Harding Kain, Reed, Kain's aide); 1:20:5 (Ruth Carter, Dr. Ryu Matsuda); 1:20:103-107 (Ruth Carter, Dr. Ryu Matsuda); 1:3:62 (Ahdia Bacchus, Ruth Carter)
 - Remembered or narrated: 1:18:147
 
 **T5.0500.030** A conference laughs her work out of the room (920-28; before/after only)
 - Placed by: 3:62
+- Part of it, off the page: Ruth Carter
 - Told: 1:3:62 (Ahdia Bacchus, Ruth Carter); 1:5:49 (Ahdia Bacchus, Firas Bacchus, Ruth Carter); 1:19:127 (Ruth Carter, Dr. Ryu Matsuda, Director Harriet Bourn)
 - Remembered or narrated: 1:17:101; 1:19:187
 
 ## T5.0510
 
-**T5.0510.000~1090.000** Jericho documents the artifacts at the museum for years (920-127; somewhere between)
+**T5.0510.000~1090.000** Jericho documents the artifacts at the museum for years (920-128; somewhere between)
 - Placed by: 17:173, 17:209
+- Part of it, off the page: Dr. Jericho
 - Told: 1:17:175-199 (Harding Kain, Dr. Jericho); 1:17:209 (Harding Kain, Dr. Jericho)
 - Remembered or narrated: 1:17:173
 
-**T5.0510.010** CADENS starts watching Ruth's research, two years before Book 1 (920-146; before/after only)
+**T5.0510.010** CADENS starts watching Ruth's research, two years before Book 1 (920-147; before/after only)
 - Placed by: 19:181
 - Told: 1:19:179-185 (Ruth Carter, Director Harriet Bourn); 1:20:67-73 (Ruth Carter, Dr. Ryu Matsuda)
 
 ## T5.0600 The half year before Book 1's end of summer
 
-**T5.0600.000~1090.000** Kain gets hold of the Hyper Seed (920-95; somewhere between)
+**T5.0600.000~1090.000** Kain gets hold of the Hyper Seed (920-96; somewhere between)
 - Placed by: 14b:185 says nobody knows how
+- Part of it, off the page: Harding Kain
 - Told: 1:14b:185 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack); 1:17:281 (Harding Kain, The Intermediary (the woman on Kain's phone; the woman in the white coat)); 1:30:445 (Harding Kain, The Intermediary (the woman on Kain's phone; the woman in the white coat))
 
-**T5.0600.010** The Intermediary's first call to Kain (920-132; before/after only)
+**T5.0600.010** The Intermediary's first call to Kain (920-133; before/after only)
 - Placed by: 17:249, 17:313; within six months of the third call
+- Part of it, off the page: Harding Kain, The Intermediary (the woman on Kain's phone; the woman in the white coat)
 - Remembered or narrated: 1:17:249; 1:17:313; 1:17:283
 
-**T5.0600.020~1390.000** The Intermediary's second call to Kain (920-133; somewhere between)
+**T5.0600.020~1390.000** The Intermediary's second call to Kain (920-134; somewhere between)
 - Placed by: 17:249; between the first and the third
+- Part of it, off the page: Harding Kain, The Intermediary (the woman on Kain's phone; the woman in the white coat)
 - Remembered or narrated: 1:17:249; 1:17:283
 
 ## T5.0610
 
-**T5.0610.000~1390.000** Tess uses the codenames in a few posts (920-136; somewhere between)
+**T5.0610.000~1390.000** Tess uses the codenames in a few posts (920-137; somewhere between)
 - Placed by: 18:31 "Months ago"
+- Part of it, off the page: Tess Whitford
 - Told: 1:18:31 (Ben Bukowski, Leah Turner, Tess Whitford, Victor Hernandez, Ruth Carter)
 - Remembered or narrated: 1:18:141
 
-**T5.0610.010** CADENS tracks Kain for months before the warehouse (920-75; before/after only)
+**T5.0610.010** CADENS tracks Kain for months before the warehouse (920-76; before/after only)
 - Placed by: 14b:185
 - Told: 1:13:27 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack); 1:14b:185 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 
@@ -400,6 +438,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.0700.010** The squad starts showing each other their faces (920-40; before/after only)
 - Placed by: 4:61
+- Part of it, off the page: Firas Bacchus, Ruth Carter, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner
 - Told: 1:4:61 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 
 ## T5.1100 Day 1. The dinner day, a Thursday; the day before the warehouse night
@@ -420,6 +459,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.1100.030** Ruth gets an old lady's cat down from a pole (920-6; before/after only)
 - Placed by: 1:71, 4:66 "last night"
+- Part of it, off the page: Ruth Carter
 - Told: 1:1:71 (Ruth Carter, Firas Bacchus); 1:4:66 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 
 **T5.1100.040** Ruth and Firas sign off: dinner tonight, no body armor (920-5; before/after only)
@@ -429,7 +469,8 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.1100.050** Kain's men take Jericho from the museum, past closing; Firas follows the truck (920-44; before/after only)
 - Placed by: 5:14, on his way to the dinner
-- Told: 1:5:14-24 (Ahdia Bacchus, Firas Bacchus, Ruth Carter); 1:17:173 (Dr. Jericho, Harding Kain); 1:21:15 (Tess Whitford); 1:21:147 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez); 1:23:67 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, Dr. Jericho); 1:15:131 (Ahdia Bacchus, Dr. Ryu Matsuda)
+- Part of it, off the page: Dr. Jericho, Firas Bacchus
+- Told: 1:5:14-24 (Ahdia Bacchus, Firas Bacchus, Ruth Carter); 1:21:15 (Tess Whitford); 1:21:147 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez); 1:23:67 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, Dr. Jericho); 1:15:131 (Ahdia Bacchus, Dr. Ryu Matsuda)
 - Remembered or narrated: 1:17:173
 
 **T5.1100.060** Ahdia and Ruth wait an hour for Firas (920-21; stated)
@@ -439,11 +480,13 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.1100.060** Kain questions Jericho at the docks; Firas sees the thing in the box (920-45; before/after only)
 - Placed by: 5:27 to 5:36
-- Told: 1:5:27-36 (Ahdia Bacchus, Firas Bacchus, Ruth Carter); 1:7:41 (Ruth Carter, Ahdia Bacchus, Harding Kain, Kain's men at the docks); 1:5:78 (Ahdia Bacchus)
+- Part of it, off the page: Harding Kain, Dr. Jericho, Firas Bacchus
+- Told: 1:5:27-36 (Ahdia Bacchus, Firas Bacchus, Ruth Carter); 1:7:41 (Ruth Carter, Ahdia Bacchus, Harding Kain, Kain's men at the docks)
 - Remembered or narrated: 1:6:40
 
 **T5.1100.070** Firas falls through the skylight, runs, and is shot with a shotgun as he dives (920-43; before/after only)
 - Placed by: 5:36
+- Part of it, off the page: Firas Bacchus
 - Told: 1:5:8 (Ahdia Bacchus, Firas Bacchus, Ruth Carter); 1:5:36-37 (Ahdia Bacchus, Firas Bacchus, Ruth Carter); 1:6:32-35 (Ahdia Bacchus, Ruth Carter)
 - Remembered or narrated: 1:23:1
 
@@ -508,36 +551,43 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: 7:31
 - Shown: 1:7:31-37 (Ahdia Bacchus)
 
-**T5.1110.090** Kain questions and strikes Ruth; Ahdia lies there, taken for dead (920-52; before/after only)
+**T5.1110.089** Ahdia comes to on the floor and watches (920-53; stated)
+- Placed by: 7:38 to 7:40; Kain's men take her for dead
+- Part of it, off the page: Ahdia Bacchus
+- Remembered or narrated: 1:7:38-40
+
+**T5.1110.090** Kain questions and strikes Ruth; Ahdia lies on the floor (920-52; before/after only)
 - Placed by: 7:38 to 7:53
 - Shown: 1:7:38-53 (Kain's men at the docks, Ahdia Bacchus, Ruth Carter, Harding Kain, Kain's man who hands him the pipe)
 
-**T5.1110.100** The Go Squad arrives in smoke and drops the guards (920-53; before/after only)
+**T5.1110.100** The Go Squad arrives in smoke and drops the guards (920-54; before/after only)
 - Placed by: 7:54
 - Shown: 1:7:54-67 (Kain's men at the docks, Ahdia Bacchus, Ruth Carter, Harding Kain, Ben Bukowski, Leah Turner, Tess Whitford, Victor Hernandez, The thug who reaches the breakers, The guard Gloom Girl flips, First guard Battlea knocks out, Second guard Battlea knocks out)
 - Played back: 1:13:97 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia))
 - Told: 1:9:51 (Ruth Carter, Leah Turner)
 
-**T5.1110.110** Kain fires the rocket launcher (920-54; before/after only)
+**T5.1110.110** Kain fires the rocket launcher (920-55; before/after only)
 - Placed by: 7:69 to 7:71
 - Shown: 1:7:68-71 (Kain's men at the docks, Ahdia Bacchus, Ruth Carter, Harding Kain, Ben Bukowski, Leah Turner, Tess Whitford, Victor Hernandez)
 - Played back: 1:13:97-99 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia))
 - Told: 1:9:46 (Ruth Carter, Leah Turner, Tess Whitford); 1:12:17 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:26:23 (Ahdia Bacchus, Edgar, enhanced officer, Harding Kain, Ogden, enhanced officer, Orlansky, enhanced officer, Philips, enhanced officer (the Tank at the docks), Ruth Carter)
 
-**T5.1110.120** Time stops; Ahdia takes in the Hyper Seed and carries everyone out (920-76; stated)
+**T5.1110.120** Time stops; Ahdia takes in the Hyper Seed and carries everyone out (920-77; stated)
 - Placed by: 13:147 "Real-time passage: 0.00 seconds"
+- Part of it, off the page: Ahdia Bacchus
 - Played back: 1:13:99-151 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia))
 - Told: 1:14b:195 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack); 1:15:91 (Ahdia Bacchus, Dr. Ryu Matsuda); 1:19:161 (Ruth Carter, Director Harriet Bourn); 1:15:57 (Director Harriet Bourn, Colonel Bentley Mack, Ahdia Bacchus, Dr. Ryu Matsuda)
 - Remembered or narrated: 1:14b:11; 1:14a:63; 1:14b:27; 1:24:109
 
-**T5.1110.130** The squad finds itself outside, Kain's men tied up, Ahdia gone (920-55; stated)
+**T5.1110.130** The squad finds itself outside, Kain's men tied up, Ahdia gone (920-56; stated)
 - Placed by: 8:11 to 8:40
-- Shown: 1:8:5-40 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, Harding Kain, Kain's men at the docks)
+- Shown: 1:8:5-40 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 - Told: 1:9:39-48 (Ruth Carter, Leah Turner, Tess Whitford); 1:12:17 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:12:123-125 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:19:161 (Ruth Carter, Director Harriet Bourn); 1:9:49-56 (Ruth Carter, Leah Turner)
 - Remembered or narrated: 1:9:17-18; 1:24:15; 1:19:67; 1:19:203
 
-**T5.1110.130~1510.080** Firas buys Leah's cover a place on the list with money from his sister's estate (920-160; somewhere between)
+**T5.1110.130~1510.080** Firas buys Leah's cover a place on the list with money from his sister's estate (920-162; somewhere between)
 - Placed by: 21:147; while he thinks she is dead
+- Part of it, off the page: Firas Bacchus
 - Told: 1:30:153-155 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 - Remembered or narrated: 1:21:147
 
@@ -546,25 +596,24 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Shown: 1:14a:61-71 (Ahdia Bacchus)
 - Told: 1:14a:73-81 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 
-**T5.1110.150** She climbs thirty-four floors and slows her own heart (920-79; stated)
+**T5.1110.150** She climbs thirty-four floors and slows her own heart (920-80; stated)
 - Placed by: 14a:85 to 14a:97
 - Shown: 1:14a:85-97 (Ahdia Bacchus)
 - Played back: 1:13:163-171 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia))
 - Told: 1:13:239 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia)); 1:15:189 (Ahdia Bacchus, Dr. Ryu Matsuda)
 
-**T5.1110.160** She freezes Firas by fear, and learns that calm lets go (920-80; stated)
+**T5.1110.160** She freezes Firas by fear, and learns that calm lets go (920-90; stated)
 - Placed by: 14a:99 to 14a:127
 - Shown: 1:14a:83 (Ahdia Bacchus); 1:14a:99-127 (Ahdia Bacchus)
-- Told: 1:13:171-173 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia))
 
-**T5.1110.160~1130.900** The drone waits outside her window at three in the morning, and finds her twice more (920-71; somewhere between)
+**T5.1110.160~1130.900** The drone waits outside her window at three in the morning, and finds her twice more (920-72; somewhere between)
 - Placed by: 12:147
 - Told: 1:13:67-73 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia))
 - Remembered or narrated: 1:12:147
 
 ## T5.1120 Day 3. The day after the warehouse
 
-**T5.1120.010** Ahdia tries to freeze a mug (920-90; stated)
+**T5.1120.010** Ahdia tries to freeze a mug (920-91; stated)
 - Placed by: 14b:1
 - Shown: 1:14b:1-15 (Ahdia Bacchus)
 
@@ -585,8 +634,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Shown: 1:14b:39-49 (Ahdia Bacchus)
 - Told: 1:13:215-221 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia))
 
-**T5.1130.020** Kain gives a press conference about the warehouse (920-57; stated)
+**T5.1130.020** Kain gives a press conference about the warehouse (920-58; stated)
 - Placed by: 9:10 "earlier today"
+- Part of it, off the page: Harding Kain
 - Told: 1:9:8-12 (Ruth Carter)
 
 **T5.1130.030** By day's end she has about six frozen hours (920-83; stated)
@@ -600,94 +650,97 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Played back: 1:13:185-201 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia))
 - Told: 1:13:205-207 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia))
 
-**T5.1130.050** Ruth listens to Carl Tucker on patrol (920-56; stated)
+**T5.1130.050** Ruth listens to Carl Tucker on patrol (920-57; stated)
 - Placed by: 9:8, 9:16
 - Shown: 1:9:5-18 (Ruth Carter)
 
-**T5.1130.060** Ruth, Leah and Tess on a quiet roof; the race to the Junctions (920-59; stated)
+**T5.1130.060** Ruth, Leah and Tess on a quiet roof; the race to the Junctions (920-60; stated)
 - Placed by: 9:19 to 9:29
 - Shown: 1:9:19-29 (Leah Turner, Ruth Carter, Tess Whitford)
 
-**T5.1130.070** They talk about what happened at the warehouse; Tess leaves (920-60; stated)
+**T5.1130.070** They talk about what happened at the warehouse; Tess leaves (920-61; stated)
 - Placed by: 9:30 to 9:57
 - Shown: 1:9:30-57 (Leah Turner, Ruth Carter, Tess Whitford)
 
-**T5.1130.080** Two officers stop a minivan; Tess and Leah step in (920-61; stated)
+**T5.1130.080** Two officers stop a minivan; Tess and Leah step in (920-62; stated)
 - Placed by: 9:58, 10:5
 - Shown: 1:9:58-80 (Leah Turner, Ruth Carter, Tess Whitford, Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop, The minivan driver's daughter, The minivan driver); 1:10:5-27 (Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop, The minivan driver's daughter, The minivan driver, Ruth Carter, Tess Whitford, Leah Turner)
 - Remembered or narrated: 1:10:52-53
 
-**T5.1130.090** The helicopter comes; the squad scatters (920-62; stated)
+**T5.1130.090** The helicopter comes; the squad scatters (920-63; stated)
 - Placed by: 10:28
 - Shown: 1:10:28-52 (The minivan driver's daughter, The minivan driver, Ruth Carter, Tess Whitford, Leah Turner, Police helicopter megaphone voice, Ben Bukowski, Victor Hernandez)
 - Played back: 1:14b:117-121 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 - Told: 1:12:23-25 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:14a:53 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack); 1:14b:115 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack); 1:12:43-47 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1130.090~1130.140** Ben is ambushed and clears a quarter mile in one jump (920-64; somewhere between)
+**T5.1130.090~1130.140** Ben is ambushed and clears a quarter mile in one jump (920-65; somewhere between)
 - Placed by: 10:44, 12:7
+- Part of it, off the page: Ben Bukowski
 - Played back: 1:14b:113 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 - Told: 1:10:42-44 (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez); 1:12:3-7 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 - Remembered or narrated: 1:19:61
 
-**T5.1130.100** Leah is cornered at the construction site; Victor gets her out (920-63; stated)
+**T5.1130.100** Leah is cornered at the construction site; Victor gets her out (920-64; stated)
 - Placed by: 11:5 "That same night"
 - Shown: 1:11:5-33 (Leah Turner, Police at the construction site, Officer Battlea double-kicks and uses as a shield, Officer Battlea swings around, Victor Hernandez)
 - Played back: 1:14b:111-113 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 - Told: 1:10:39 (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez); 1:12:21 (Ruth Carter, Firas Bacchus, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner)
 
-**T5.1130.110** Tess goes off the bridge (920-65; stated)
+**T5.1130.110** Tess goes off the bridge (920-66; stated)
 - Placed by: 10:53 to 10:61
 - Shown: 1:10:53-61 (Ruth Carter, Tess Whitford, Police helicopter megaphone voice, Police on the bridge, Megaphone voice on the bridge); 1:14b:75-77 (Ahdia Bacchus, Tess Whitford)
 - Played back: 1:12:13 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, TV news anchor); 1:14b:111-113 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 - Told: 1:12:9 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:12:19 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:16:73-75 (Ahdia Bacchus, Dr. Ryu Matsuda, Ruth Carter, Tess Whitford)
 - Remembered or narrated: 1:16:15; 1:24:15
 
-**T5.1130.115** In stopped time Ahdia catches Tess and carries her four blocks (920-91; stated)
+**T5.1130.115** In stopped time Ahdia catches Tess and carries her four blocks (920-92; stated)
 - Placed by: 14b:79 to 14b:93
 - Shown: 1:14b:79-93 (Ahdia Bacchus)
 - Played back: 1:14b:111-113 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack); 1:14b:119 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 - Remembered or narrated: 1:15:161; 1:19:61; 1:24:109
 
-**T5.1130.120** SWAT corner Leah and Victor on a roof; the guns do not fire, the punches land (920-67; stated)
+**T5.1130.120** SWAT corner Leah and Victor on a roof; the guns do not fire, the punches land (920-68; stated)
 - Placed by: 11:33 to 11:52
 - Shown: 1:11:34-52 (Leah Turner, Victor Hernandez, Lead SWAT officer on the roof, SWAT team on the rooftop, SWAT officer kicked to the next roof)
 - Told: 1:12:21 (Ruth Carter, Firas Bacchus, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner)
 
-**T5.1130.130** Ahdia cries in an alley, limps home and passes out (920-92; stated)
+**T5.1130.130** Ahdia cries in an alley, limps home and passes out (920-93; stated)
 - Placed by: 14b:137 to 14b:139
+- Part of it, off the page: Ahdia Bacchus
 - Played back: 1:14b:137-139 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 - Told: 1:14b:123-135 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 - Remembered or narrated: 1:14b:231
 
 ## T5.1140 Day 5. The morning after the ambush
 
-**T5.1140.005** Firas sets the dagger on the filing cabinet and stops waiting for the phone (920-69; stated)
+**T5.1140.005** Firas sets the dagger on the filing cabinet and stops waiting for the phone (920-70; stated)
 - Placed by: 12:121 "that morning"
+- Part of it, off the page: Firas Bacchus
 - Remembered or narrated: 1:12:121
 
-**T5.1140.010** The squad meets at the Academy, trades real names, and Firas says his sister was already dead inside (920-68; stated)
+**T5.1140.010** The squad meets at the Academy, trades real names, and Firas says his sister was already dead inside (920-69; stated)
 - Placed by: 12:1 to 12:129
 - Shown: 1:12:1-129 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, TV news anchor, Ahdia Bacchus)
 - Told: 1:13:31-33 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack); 1:19:85 (Ruth Carter, Ahdia Bacchus); 1:14b:173 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack); 1:30:293 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 - Remembered or narrated: 1:19:87; 1:26:45; 1:26:141
 
-**T5.1140.010~1390.000** Police detect surveillance drones at seventeen Go Squad operations (920-120; somewhere between)
+**T5.1140.010~1390.000** Police detect surveillance drones at seventeen Go Squad operations (920-121; somewhere between)
 - Placed by: 17:19
 - Told: 1:17:19-21 (Harding Kain, Chief John Whitford)
 
-**T5.1140.020** Ahdia stops the room, sticks her tongue out at Firas, and the drone takes her (920-70; stated)
+**T5.1140.020** Ahdia stops the room, sticks her tongue out at Firas, and the drone takes her (920-71; stated)
 - PAGES DISAGREE: 12:131 to 12:151; 14b:143 to 14b:169 replays the frozen Academy, has her walk away, and calls it "two days ago"
 - Shown: 1:12:131-151 (Ahdia Bacchus, FAERIS drone (the unit that tracks Ahdia))
 - Played back: 1:14b:143-163 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 - Told: 1:14b:169 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack); 1:14b:205 (Ahdia Bacchus, Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack)
 - Remembered or narrated: 1:13:37
 
-**T5.1140.030** The tear falls; the squad turns on Firas for what he said (920-72; stated)
+**T5.1140.030** The tear falls; the squad turns on Firas for what he said (920-73; stated)
 - Placed by: 12:155 to 12:187
 - Shown: 1:12:155-187 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 - Told: 1:13:31 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack); 1:14a:5 (Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack, Ahdia Bacchus)
 
-**T5.1140.030** Bourn and Mack show Ahdia the warehouse footage on the Academy roof (920-73; stated)
+**T5.1140.030** Bourn and Mack show Ahdia the warehouse footage on the Academy roof (920-74; stated)
 - Placed by: 13:7, 13:31, while the squad is still downstairs
 - Shown: 1:13:1-247 (Ahdia Bacchus, Director Harriet Bourn, Colonel Bentley Mack, FAERIS drone (the unit that tracks Ahdia)); 1:14a:1-29 (Director Harriet Bourn, FAERIS drone (the unit that tracks Ahdia), Colonel Bentley Mack, Ahdia Bacchus)
 
@@ -697,215 +750,222 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Told: 1:20:161 (Ruth Carter, Dr. Ryu Matsuda)
 - Remembered or narrated: 1:28:85
 
-**T5.1140.050** She meets Ryu (920-96; stated)
+**T5.1140.050** She meets Ryu (920-97; stated)
 - Placed by: 15:41 to 15:85
 - Shown: 1:15:41-85 (Director Harriet Bourn, Colonel Bentley Mack, Ahdia Bacchus, Dr. Ryu Matsuda)
 
-**T5.1140.060** The scan: the Seed is replacing her (920-98; stated)
+**T5.1140.060** The scan: the Seed is replacing her (920-99; stated)
 - Placed by: 15:89 to 15:145
 - Shown: 1:15:89-145 (Ahdia Bacchus, Dr. Ryu Matsuda)
 
-**T5.1140.070** Ryu gives her the good news and the bad (920-99; stated)
+**T5.1140.070** Ryu gives her the good news and the bad (920-100; stated)
 - Placed by: 15:149 "another hour"
 - Shown: 1:15:149-163 (Ahdia Bacchus, Dr. Ryu Matsuda)
 
-**T5.1140.080** The suit, the visor, the panic button and the mask (920-100; stated)
+**T5.1140.080** The suit, the visor, the panic button and the mask (920-101; stated)
 - Placed by: 15:167 to 15:271
 - Shown: 1:15:167-271 (Ahdia Bacchus, Dr. Ryu Matsuda, AR-Ryu)
 
-**T5.1140.090** She learns to shrink the field (920-101; stated)
+**T5.1140.090** She learns to shrink the field (920-102; stated)
 - Placed by: 15:275 to 15:297
 - Shown: 1:15:275-297 (Ahdia Bacchus, Dr. Ryu Matsuda)
 - Told: 1:16:103 (Ahdia Bacchus, Dr. Ryu Matsuda)
 
-**T5.1140.100** Evening: she is given the name Auerbach and sleeps at CADENS (920-102; stated)
+**T5.1140.100** Evening: she is given the name Auerbach and sleeps at CADENS (920-103; stated)
 - Placed by: 15:299
 - Shown: 1:15:299-345 (Ahdia Bacchus, Dr. Ryu Matsuda)
-- Told: 1:30:87 (Ahdia Bacchus, Director Harriet Bourn)
+- Remembered or narrated: 1:30:87
 
 ## T5.1200 The training weeks begin, from the day after
 
-**T5.1200.000~1390.000** The Secretary of Defense tells Whitford about CADENS over golf (920-122; somewhere between)
+**T5.1200.000~1390.000** The Secretary of Defense tells Whitford about CADENS over golf (920-123; somewhere between)
 - Placed by: 17:49 to 17:59; between the first drone sightings and Whitford's report
+- Part of it, off the page: Chief John Whitford, The Secretary of Defense
 - Told: 1:17:45-61 (Harding Kain, Chief John Whitford)
 
-**T5.1200.010** Twelve-hour shifts watching the Academy feeds; a raid is on the police paperwork (920-103; before/after only)
+**T5.1200.010** Twelve-hour shifts watching the Academy feeds; a raid is on the police paperwork (920-104; before/after only)
 - Placed by: 16:3 "Days blurred"
 - Shown: 1:16:1-9 (Ahdia Bacchus, Dr. Ryu Matsuda)
 
-**T5.1200.010~1280.000** Ruth's callouts seem to move the team early, over four sessions (920-111; somewhere between)
+**T5.1200.010~1280.000** Ruth's callouts seem to move the team early, over four sessions (920-112; somewhere between)
 - Placed by: 16:127 to 16:133
 - Shown: 1:16:127-133 (Ahdia Bacchus, Dr. Ryu Matsuda, Ruth Carter, Firas Bacchus)
 - Remembered or narrated: 1:19:63
 
 ## T5.1210
 
-**T5.1210.010** Over two nights Tess tries to teleport and fails (920-104; before/after only)
+**T5.1210.010** Over two nights Tess tries to teleport and fails (920-105; before/after only)
 - Placed by: 16:15
 - Shown: 1:16:13-17 (Ahdia Bacchus, Dr. Ryu Matsuda, Tess Whitford)
 
 ## T5.1220
 
-**T5.1220.010** Ben's crouch becomes his trigger (920-105; before/after only)
+**T5.1220.010** Ben's crouch becomes his trigger (920-106; before/after only)
 - Placed by: 16:21 to 16:39
 - Shown: 1:16:21-39 (Ahdia Bacchus, Dr. Ryu Matsuda, Ben Bukowski)
 - Remembered or narrated: 1:19:61
 
 ## T5.1230
 
-**T5.1230.010** Leah's cry becomes hers (920-107; before/after only)
+**T5.1230.010** Leah's cry becomes hers (920-108; before/after only)
 - Placed by: 16:47 to 16:51
 - Shown: 1:16:47-51 (Ahdia Bacchus, Dr. Ryu Matsuda, Leah Turner)
 
 ## T5.1240
 
-**T5.1240.010** Victor's grip becomes his (920-108; before/after only)
+**T5.1240.010** Victor's grip becomes his (920-109; before/after only)
 - Placed by: 16:59 to 16:65
 - Shown: 1:16:59-65 (Ahdia Bacchus, Dr. Ryu Matsuda, Victor Hernandez)
 
 ## T5.1250
 
-**T5.1250.010** Ruth asks the right question; Tess's finger becomes hers (920-109; before/after only)
+**T5.1250.010** Ruth asks the right question; Tess's finger becomes hers (920-110; before/after only)
 - Placed by: 16:73 to 16:81
 - Shown: 1:16:73-81 (Ahdia Bacchus, Dr. Ryu Matsuda, Ruth Carter, Tess Whitford)
 
 ## T5.1260
 
-**T5.1260.010** Ryu shows Ahdia her blood count falling (920-110; before/after only)
+**T5.1260.010** Ryu shows Ahdia her blood count falling (920-111; before/after only)
 - Placed by: 16:89 to 16:123; told between Tess's trigger and the raid, and the page gives no day
 - Shown: 1:16:89-123 (Ahdia Bacchus, Dr. Ryu Matsuda)
 
 ## T5.1280
 
-**T5.1280.010** 2 AM: five officers raid the community center and the squad stops them (920-106; stated)
+**T5.1280.010** 2 AM: five officers raid the community center and the squad stops them (920-107; stated)
 - Placed by: 16:139
 - Shown: 1:16:41-43 (Ahdia Bacchus, Dr. Ryu Matsuda, Ben Bukowski); 1:16:53-55 (Ahdia Bacchus, Dr. Ryu Matsuda, Leah Turner, The officer who aims at the kids, Kids and organizers at the community center); 1:16:67-69 (Ahdia Bacchus, Dr. Ryu Matsuda, The officer whose rifle Victor folds, The organizer who sprints for the exit, Victor Hernandez); 1:16:83-85 (Ahdia Bacchus, Dr. Ryu Matsuda, Lead officer at the raid, Tess Whitford); 1:16:137-149 (Ahdia Bacchus, Dr. Ryu Matsuda, Ben Bukowski, Leah Turner, The five officers at the community center raid, Kids and organizers at the community center, Ruth Carter, Tess Whitford, Victor Hernandez)
 - Remembered or narrated: 1:19:61; 1:20:127
 
-**T5.1280.020** Tess posts the footage that night (920-112; stated)
+**T5.1280.020** Tess posts the footage that night (920-113; stated)
 - Placed by: 16:153
 - Shown: 1:16:153-155 (Ahdia Bacchus, Dr. Ryu Matsuda, Tess Whitford)
 
 ## T5.1290
 
-**T5.1290.010** #GoSquad trends by morning, and wider by the next night (920-113; stated)
+**T5.1290.010** #GoSquad trends by morning, and wider by the next night (920-114; stated)
 - Placed by: 16:157
 - Shown: 1:16:157 (Ahdia Bacchus, Dr. Ryu Matsuda)
 
 ## T5.1300
 
-**T5.1300.000~1500.000** The squad's street rescues that month: the bodega, a cousin, the nephew (920-158; somewhere between)
+**T5.1300.000~1500.000** The squad's street rescues that month: the bodega, a cousin, the nephew (920-160; somewhere between)
 - Placed by: 21:125 to 21:129, 22:153
+- Part of it, off the page: Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner
 - Played back: 1:21:125-131 (Tess Whitford)
 - Told: 1:22:153 (Tess Whitford, Ben Bukowski, Firas Bacchus, Leah Turner, Victor Hernandez, The woman in the bathrobe)
 
-**T5.1300.010** By the end of the week everyone believes in the powers (920-114; stated)
+**T5.1300.010** By the end of the week everyone believes in the powers (920-115; stated)
 - Placed by: 16:161
 - Shown: 1:16:161-167 (Ahdia Bacchus, Dr. Ryu Matsuda)
 
 ## T5.1400 About six weeks after the warehouse. Kain sets the trap
 
-**T5.1400.010** 7 AM: Kain reads the file on Ruth and decides to take her research (920-123; stated)
+**T5.1400.010** 7 AM: Kain reads the file on Ruth and decides to take her research (920-124; stated)
 - Placed by: 17:89 "That morning"; told out of order
 - Shown: 1:17:89-127 (Harding Kain, Reed, Kain's aide)
 - Told: 1:18:135-147 (Ruth Carter, Philips, enhanced officer (the Tank at the docks))
 
-**T5.1400.020** Dinner at seven: Kain watches the footage a fourteenth time (920-115; stated)
+**T5.1400.020** Dinner at seven: Kain watches the footage a fourteenth time (920-116; stated)
 - Placed by: 17:3, 17:5
 - Shown: 1:17:1-11 (Harding Kain, Reed, Kain's aide)
 
-**T5.1400.030** Half past eight: Whitford tells Kain about CADENS (920-119; stated)
+**T5.1400.030** Half past eight: Whitford tells Kain about CADENS (920-120; stated)
 - Placed by: 17:13
 - Shown: 1:17:13-85 (Harding Kain, Chief John Whitford)
 - Remembered or narrated: 1:17:299
 
-**T5.1400.040** Nine: Kain orders the trap (920-125; stated)
+**T5.1400.040** Nine: Kain orders the trap (920-126; stated)
 - Placed by: 17:131
 - Shown: 1:17:131-169 (Harding Kain, Chief John Whitford)
 
-**T5.1400.050** In the vault Kain gives Jericho forty-eight hours with the Heart (920-126; stated)
+**T5.1400.050** In the vault Kain gives Jericho forty-eight hours with the Heart (920-127; stated)
 - Placed by: 17:173 to 17:221; an hour before the call (17:289)
 - Shown: 1:17:173-221 (Harding Kain, Dr. Jericho, First vault guard, Second vault guard)
 - Told: 1:17:223-225 (Harding Kain, Chief John Whitford); 1:17:259-263 (Harding Kain, The Intermediary (the woman on Kain's phone; the woman in the white coat))
 - Remembered or narrated: 1:17:289
 
-**T5.1400.060** Kain tells Whitford he will test the Heart (920-130; stated)
+**T5.1400.060** Kain tells Whitford he will test the Heart (920-131; stated)
 - Placed by: 17:223 to 17:245
 - Shown: 1:17:223-245 (Harding Kain, Chief John Whitford)
 
-**T5.1400.060~1510.120** Jericho works on the Heart for Kain (920-165; somewhere between)
+**T5.1400.060~1510.120** Jericho works on the Heart for Kain (920-167; somewhere between)
 - Placed by: 17:287, 21:229 to 21:245, 23:65; his captivity is about six weeks in all
+- Part of it, off the page: Dr. Jericho
 - Told: 1:21:231-239 (Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho); 1:21:245 (Tess Whitford, Leah Turner, Harding Kain); 1:23:65-75 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, Dr. Jericho)
 
-**T5.1400.070** Eleven: the Intermediary calls (920-131; stated)
+**T5.1400.070** Eleven: the Intermediary calls (920-132; stated)
 - Placed by: 17:249
 - Shown: 1:17:249-313 (Harding Kain, The Intermediary (the woman on Kain's phone; the woman in the white coat))
 
 ## T5.1410
 
-**T5.1410.000~1500.030** Kain cuts the Heart and puts pieces of it in four officers (920-141; somewhere between)
+**T5.1410.000~1500.030** Kain cuts the Heart and puts pieces of it in four officers (920-142; somewhere between)
 - Placed by: 27:29, 27:45; before the Tank walks at the docks
+- Part of it, off the page: Harding Kain, Edgar, enhanced officer, Ogden, enhanced officer, Philips, enhanced officer (the Tank at the docks), Orlansky, enhanced officer
 - Told: 1:18:149-157 (Ruth Carter, Philips, enhanced officer (the Tank at the docks)); 1:27:51 (Harding Kain, Ahdia Bacchus, Ruth Carter, Ben Bukowski, Victor Hernandez, Leah Turner)
 - Remembered or narrated: 1:27:29; 1:27:45
 
 ## T5.1480 Three days before the lab night
 
-**T5.1480.010** The drones begin making the effect without Ahdia (920-150; stated)
+**T5.1480.010** The drones begin making the effect without Ahdia (920-151; stated)
 - Placed by: 20:141
 - Told: 1:20:133-145 (Ruth Carter, Dr. Ryu Matsuda, The FAERIS unit in the test chamber)
 
 ## T5.1500 The docks night, at least two days after the call
 
-**T5.1500.000~1500.010** Ben's precinct contact passes the false tip (920-135; somewhere between)
+**T5.1500.000~1500.010** Ben's precinct contact passes the false tip (920-136; somewhere between)
 - Placed by: 18:3, 18:7
+- Part of it, off the page: Ben Bukowski
 - Told: 1:18:1-7 (Ben Bukowski, Leah Turner, Tess Whitford, Victor Hernandez, Ruth Carter)
 - Remembered or narrated: 1:18:63
 
-**T5.1500.010** The squad stages on a roof for a 2100 deal (920-134; stated)
+**T5.1500.010** The squad stages on a roof for a 2100 deal (920-135; stated)
 - Placed by: 18:3
 - Shown: 1:18:1-37 (Ben Bukowski, Leah Turner, Tess Whitford, Victor Hernandez, Ruth Carter)
 
-**T5.1500.020** They go in; the warehouse is empty (920-137; stated)
+**T5.1500.020** They go in; the warehouse is empty (920-138; stated)
 - Placed by: 18:39 to 18:61
 - Shown: 1:18:39-61 (Ben Bukowski, Leah Turner, Tess Whitford, Victor Hernandez, Ruth Carter)
 
-**T5.1500.030** Floodlights, police, and the pulse that kills their powers (920-138; stated)
+**T5.1500.030** Floodlights, police, and the pulse that kills their powers (920-139; stated)
 - Placed by: 18:63 to 18:89
 - Shown: 1:18:63-89 (Ben Bukowski, Leah Turner, Tess Whitford, Victor Hernandez, Ruth Carter, Police and SWAT at the docks trap)
 - Told: 1:23:9 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:21:5 (Tess Whitford); 1:21:9-15 (Tess Whitford)
 - Remembered or narrated: 1:19:65
 
-**T5.1500.040** The Tank breaks the squad; Ruth draws him off (920-139; stated)
+**T5.1500.040** The Tank breaks the squad; Ruth draws him off (920-140; stated)
 - Placed by: 18:91 to 18:117
 - Shown: 1:18:91-117 (Ben Bukowski, Leah Turner, Tess Whitford, Victor Hernandez, Ruth Carter, Police and SWAT at the docks trap, The officer the Tank throws, Philips, enhanced officer (the Tank at the docks))
 - Told: 1:21:5 (Tess Whitford)
 
-**T5.1500.050** He corners Ruth at the water (920-140; stated)
+**T5.1500.050** He corners Ruth at the water (920-141; stated)
 - Placed by: 18:119 to 18:167
 - Shown: 1:18:119-167 (Ruth Carter, Philips, enhanced officer (the Tank at the docks))
 
-**T5.1500.060** Ahdia stops the punch and moves Ruth (920-142; stated)
+**T5.1500.060** Ahdia stops the punch and moves Ruth (920-143; stated)
 - Placed by: 19:1 to 19:53
 - Shown: 1:19:1-53 (Ruth Carter, Ahdia Bacchus, The gull at the edge of the freeze)
 - Remembered or narrated: 1:19:145; 1:20:185
 
-**T5.1500.070** Ahdia collapses; Ruth works out that the powers were hers (920-143; stated)
+**T5.1500.070** Ahdia collapses; Ruth works out that the powers were hers (920-144; stated)
 - Placed by: 19:55 to 19:89
 - Shown: 1:19:55-117 (Ruth Carter, Ahdia Bacchus, The FAERIS drone at the docks extraction, Dr. Ryu Matsuda)
-- Told: 1:20:215 (Ahdia Bacchus, Ruth Carter); 1:20:233 (Ahdia Bacchus, Ruth Carter); 1:24:53 (Ahdia Bacchus, Dr. Ryu Matsuda); 1:24:103 (Ahdia Bacchus, Dr. Ryu Matsuda, Director Harriet Bourn); 1:21:13 (Tess Whitford); 1:25:53 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
+- Told: 1:20:215 (Ahdia Bacchus, Ruth Carter); 1:20:233 (Ahdia Bacchus, Ruth Carter); 1:24:53 (Ahdia Bacchus, Dr. Ryu Matsuda); 1:24:103 (Ahdia Bacchus, Dr. Ryu Matsuda, Director Harriet Bourn); 1:25:53 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 - Remembered or narrated: 1:25:55
 
-**T5.1500.070~1510.050** The squad searches the docks for Ruth (920-151; somewhere between)
+**T5.1500.070~1510.050** The squad searches the docks for Ruth (920-152; somewhere between)
 - Placed by: 20:167
-- Remembered or narrated: 1:20:167
+- Part of it, off the page: Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner
+- Told: 1:21:13 (Tess Whitford); 1:21:45 (Tess Whitford, Ben Bukowski, Firas Bacchus, Leah Turner, Victor Hernandez)
+- Remembered or narrated: 1:20:167; 1:22:69-71
 
-**T5.1500.080** CADENS takes them in; Bourn gives the number (920-144; stated)
+**T5.1500.080** CADENS takes them in; Bourn gives the number (920-145; stated)
 - Placed by: 19:119 to 19:157
 - Shown: 1:19:119-157 (Ruth Carter, The FAERIS drone at the docks extraction, Dr. Ryu Matsuda, Director Harriet Bourn)
-- Told: 1:20:201 (Ahdia Bacchus, Ruth Carter); 1:21:45 (Tess Whitford, Ben Bukowski, Firas Bacchus, Leah Turner, Victor Hernandez)
-- Remembered or narrated: 1:20:1; 1:22:69-71
+- Told: 1:20:201 (Ahdia Bacchus, Ruth Carter)
+- Remembered or narrated: 1:20:1
 
-**T5.1500.090** 2 AM: Bourn asks Ruth to keep Ahdia alive (920-145; stated)
+**T5.1500.090** 2 AM: Bourn asks Ruth to keep Ahdia alive (920-146; stated)
 - Placed by: 19:161, 19:179
 - Shown: 1:19:161-203 (Ruth Carter, Dr. Ryu Matsuda, Director Harriet Bourn)
 - Told: 1:25:61 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
@@ -913,293 +973,318 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.1510 The day after the docks; the mansion and Main Street that night
 
-**T5.1510.010** Ryu shows Ruth the lab (920-147; stated)
+**T5.1510.010** Ryu shows Ruth the lab (920-148; stated)
 - Placed by: 20:1 "An hour ago"
 - Shown: 1:20:1-75 (Ruth Carter, Dr. Ryu Matsuda)
 
-**T5.1510.020** Four hours later the first dose is ready (920-148; stated)
+**T5.1510.020** Four hours later the first dose is ready (920-149; stated)
 - Placed by: 20:79
 - Shown: 1:20:79-121 (Ruth Carter, Dr. Ryu Matsuda)
 
-**T5.1510.030** Ruth sees a drone do it alone (920-149; stated)
+**T5.1510.030** Ruth sees a drone do it alone (920-150; stated)
 - Placed by: 20:125 to 20:177
 - Shown: 1:20:125-177 (Ruth Carter, Dr. Ryu Matsuda, The FAERIS unit in the test chamber)
 
-**T5.1510.040** Ruth gives Ahdia the first dose; Ahdia asks her not to tell him (920-152; stated)
-- Placed by: 20:181 to 20:295
-- Shown: 1:20:181-295 (Ahdia Bacchus, Ruth Carter)
+**T5.1510.040** Ruth gives Ahdia the first dose (920-153; stated)
+- Placed by: 20:181 to 20:285
+- Shown: 1:20:181-285 (Ahdia Bacchus, Ruth Carter)
 - Told: 1:24:103 (Ahdia Bacchus, Dr. Ryu Matsuda, Director Harriet Bourn); 1:23:17-31 (Ruth Carter, Ben Bukowski, Victor Hernandez, Leah Turner, Tess Whitford); 1:24:53 (Ahdia Bacchus, Dr. Ryu Matsuda); 1:25:57-65 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 - Remembered or narrated: 1:23:69; 1:23:91
 
-**T5.1510.040~1510.240** Ahdia surfaces, asks when she can deploy, and goes under again (920-180; somewhere between)
+**T5.1510.040~1510.240** Ahdia surfaces, asks when she can deploy, and goes under again (920-183; somewhere between)
 - Placed by: 23:161 to 23:167
+- Part of it, off the page: Ahdia Bacchus, Dr. Ryu Matsuda
 - Told: 1:23:161-167 (Ruth Carter, Director Harriet Bourn)
 
-**T5.1510.050** Tess records her message (920-153; before/after only)
+**T5.1510.041** Ahdia asks Ruth not to tell "him"; the page does not name him (920-154; stated)
+- Placed by: 20:287 to 20:295
+- Shown: 1:20:287-295 (Ahdia Bacchus, Ruth Carter)
+- Remembered or narrated: 1:23:139
+
+**T5.1510.050** Tess records her message (920-155; before/after only)
 - Placed by: 21:5 "one day since the docks"
 - Shown: 1:21:1-19 (Tess Whitford)
 
-**T5.1510.060** The squad plans the gala job (920-155; before/after only)
+**T5.1510.060** The squad plans the gala job (920-157; before/after only)
 - PAGES DISAGREE: 21:23 to 21:49; 21:27 says "tomorrow night", 25:55 has it all in one day
 - Shown: 1:21:23-49 (Tess Whitford, Ben Bukowski, Firas Bacchus, Leah Turner, Victor Hernandez)
 
-**T5.1510.070** Leah tries on the red dress; the call (920-156; before/after only)
+**T5.1510.070** Leah tries on the red dress; the call (920-158; before/after only)
 - Placed by: 21:53 to 21:119
 - Shown: 1:21:53-119 (Tess Whitford, Ben Bukowski, Firas Bacchus, Leah Turner, Victor Hernandez)
 - Remembered or narrated: 1:22:19
 
-**T5.1510.075** Firas hands over the cloner and coaches Leah (920-162; before/after only)
+**T5.1510.075** Firas hands over the cloner and coaches Leah (920-164; before/after only)
 - Placed by: 21:165 and 21:197 "the night before"; x the night before the gala is also the docks night by 25:55
-- Shown: 1:21:165-169 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Firas Bacchus); 1:21:197-205 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Harding Kain)
+- Shown: 1:21:165-169 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Firas Bacchus); 1:21:197-205 (Leah Turner, Firas Bacchus, Tess Whitford)
 
-**T5.1510.080** Ben lays out the plan with a marker (920-159; before/after only)
+**T5.1510.080** Ben lays out the plan with a marker (920-161; before/after only)
 - Placed by: 21:147 "That morning"
 - Shown: 1:21:147-153 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Firas Bacchus); 1:21:159-161 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Firas Bacchus)
 
-**T5.1510.090~1510.130** Bourn asks for clearance to act on Kain (920-197; somewhere between)
+**T5.1510.090~1510.130** Bourn asks for clearance to act on Kain (920-201; somewhere between)
 - Placed by: 30:261, six hours before Ahdia goes downtown
+- Part of it, off the page: Director Harriet Bourn
 - Told: 1:30:261-267 (Director Harriet Bourn, Dr. Ryu Matsuda); 1:28:101-107 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez, Colonel Bentley Mack, Mack's twenty operatives)
 
-**T5.1510.100** After nine: Tess watches the feeds from the parking structure (920-157; stated)
+**T5.1510.100** After nine: Tess watches the feeds from the parking structure (920-159; stated)
 - Placed by: 21:123
 - Shown: 1:21:123-143 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez)
 
-**T5.1510.110** Ben and Victor go in as caterers; the vault will not open (920-161; before/after only)
+**T5.1510.110** Ben and Victor go in as caterers; the vault will not open (920-163; before/after only)
 - Placed by: 21:155 to 21:187
-- Shown: 1:21:155-157 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Firas Bacchus, The man with the clipboard at the service door); 1:21:163 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Firas Bacchus, The four cooks, The sous chef); 1:21:171-185 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez)
+- Shown: 1:21:155-157 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, The man with the clipboard at the service door); 1:21:163 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, The four cooks, The sous chef); 1:21:171-185 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez)
 
-**T5.1510.110** Kain walks Leah round the house (920-163; before/after only)
+**T5.1510.110** Kain walks Leah round the house (920-165; before/after only)
 - Placed by: 21:189 to 21:223; while the others search the basement
 - Shown: 1:21:189-195 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Harding Kain); 1:21:207-227 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Harding Kain, Caterers at the mansion)
 
-**T5.1510.120** Kain sends Jericho out; Ben and Victor take him in the hall (920-164; before/after only)
-- Placed by: 21:229 to 21:239
-- Shown: 1:21:229-239 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Harding Kain, Dr. Jericho)
+**T5.1510.120** Kain sends Jericho out of the room (920-166; before/after only)
+- Placed by: 21:229 to 21:237
+- Shown: 1:21:229-237 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Harding Kain, Dr. Jericho)
+
+**T5.1510.125** Ben and Victor take Jericho in the hall (920-168; before/after only)
+- Placed by: 21:239 "Nine seconds later"
+- Shown: 1:21:239 (Dr. Jericho, Ben Bukowski, Victor Hernandez, Tess Whitford)
 - Remembered or narrated: 1:22:13
 
-**T5.1510.130** Kain shows Leah the Heart; she takes him down; they copy the files (920-166; before/after only)
+**T5.1510.130** Kain shows Leah the Heart; she takes him down; they copy the files (920-169; before/after only)
 - Placed by: 21:241 to 21:271
 - Shown: 1:21:241-271 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Harding Kain)
 - Told: 1:30:151-161 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1510.140** The guards fill the office (920-167; before/after only)
+**T5.1510.140** The guards fill the office (920-170; before/after only)
 - Placed by: 21:273 to 21:287
 - Shown: 1:21:273-287 (Tess Whitford, Ben Bukowski, Leah Turner, Victor Hernandez, Harding Kain, Kain's mansion guards)
 
-**T5.1510.150** The fight in the office (920-168; before/after only)
+**T5.1510.150** The fight in the office (920-171; before/after only)
 - Placed by: 22:1 to 22:77
 - Shown: 1:22:1-77 (Tess Whitford, Ben Bukowski, Leah Turner, Kain's mansion guards, Victor Hernandez, Harding Kain)
 - Remembered or narrated: 1:23:139
 
-**T5.1510.160** Tess leaves the crate and jumps in to cut the power (920-170; stated)
+**T5.1510.160** Tess leaves the crate and jumps in to cut the power (920-173; stated)
 - Placed by: 22:83 "two minutes before that"
 - Shown: 1:22:83-85 (Tess Whitford)
 
-**T5.1510.170** The lights go out; Tess gets them all out by the window (920-169; stated)
+**T5.1510.170** The lights go out; Tess gets them all out by the window (920-172; stated)
 - Placed by: 22:79 to 22:117
 - Shown: 1:22:79-81 (Tess Whitford, Ben Bukowski, Leah Turner, Kain's mansion guards, Victor Hernandez, Harding Kain); 1:22:87-117 (Tess Whitford, Ben Bukowski, Leah Turner, Kain's mansion guards, Victor Hernandez, Harding Kain)
 - Told: 1:22:123-131 (Tess Whitford, Ben Bukowski, Firas Bacchus, Leah Turner, Victor Hernandez)
 
-**T5.1510.170~1510.190** Kain takes the Heart into his chest (920-171; somewhere between)
+**T5.1510.170~1510.190** Kain takes the Heart into his chest (920-174; somewhere between)
 - Placed by: 22:89 has him at the plinth in the dark; 22:171 has it in him
+- Part of it, off the page: Harding Kain, Dr. Jericho
 - Told: 1:23:41 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:23:79-103 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, Dr. Jericho); 1:24:69 (Ahdia Bacchus, Dr. Ryu Matsuda); 1:30:251 (Director Harriet Bourn, Dr. Ryu Matsuda)
 - Remembered or narrated: 1:22:89; 1:22:95
 
-**T5.1510.180** The alley: Firas, the woman in the bathrobe (920-172; stated)
+**T5.1510.180** The alley: Firas, the woman in the bathrobe (920-175; stated)
 - Placed by: 22:121 to 22:165
 - Shown: 1:22:121-165 (Tess Whitford, Ben Bukowski, Firas Bacchus, Leah Turner, Victor Hernandez, The woman in the bathrobe)
 
-**T5.1510.190** Kain walks out through his own wall (920-173; stated)
+**T5.1510.190** Kain walks out through his own wall (920-176; stated)
 - Placed by: 22:167 to 22:175
 - Shown: 1:22:167-177 (Tess Whitford, Ben Bukowski, Firas Bacchus, Leah Turner, Victor Hernandez, Harding Kain)
 - Told: 1:23:41-51 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1510.200** Ruth calls, and comes down in the transport (920-174; stated)
+**T5.1510.200** Ruth calls, and comes down in the transport (920-177; stated)
 - Placed by: 22:179 to 22:193
 - Shown: 1:22:179-193 (Tess Whitford, Ben Bukowski, Firas Bacchus, Leah Turner, Victor Hernandez, Ruth Carter)
 
-**T5.1510.210** Ruth tells them the powers were never theirs; she will not say whose (920-176; stated)
+**T5.1510.210** Ruth tells them the powers were never theirs; she will not say whose (920-179; stated)
 - Placed by: 23:1 to 23:57
 - Shown: 1:23:1-57 (Firas Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1510.220** Ruth questions Jericho at the dock (920-177; stated)
+**T5.1510.220** Ruth questions Jericho at the dock (920-180; stated)
 - Placed by: 23:61 to 23:75
 - Shown: 1:23:61-75 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, Firas Bacchus, Dr. Jericho)
 
-**T5.1510.230** In the air Jericho explains the Heart; the squad learns the person may have weeks (920-178; stated)
+**T5.1510.230** In the air Jericho explains the Heart; the squad learns the person may have weeks (920-181; stated)
 - Placed by: 23:79 to 23:157
 - Shown: 1:23:79-157 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, Dr. Jericho)
 
-**T5.1510.240** Bourn tells Ruth that Ahdia is asking to deploy (920-179; stated)
+**T5.1510.240** Bourn tells Ruth that Ahdia is asking to deploy (920-182; stated)
 - Placed by: 23:161 to 23:175
 - Shown: 1:23:161-175 (Ruth Carter, Director Harriet Bourn)
 
-**T5.1510.250** The squad sees CADENS, takes the armor and leaves without clearance (920-181; stated)
+**T5.1510.250** The squad sees CADENS, takes the armor and leaves without clearance (920-184; stated)
 - Placed by: 23:179 to 23:237
-- Shown: 1:23:179-237 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, Director Harriet Bourn, CADENS gallery console staff, The technician who reports to Bourn, The four enhanced officers, Harding Kain, Colonel Bentley Mack)
+- Shown: 1:23:179-237 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, Director Harriet Bourn, CADENS gallery console staff, The technician who reports to Bourn, Colonel Bentley Mack)
 - Remembered or narrated: 1:24:95
 
-**T5.1510.260** Kain grows on Main Street; the squad fights him and the four Tanks (920-182; stated)
+**T5.1510.260** Kain grows on Main Street; the squad fights him and the four Tanks (920-185; stated)
 - Placed by: 24:69 to 24:73, the hour before Ahdia comes
+- Part of it, off the page: Harding Kain, The four enhanced officers, Ruth Carter, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner
 - Played back: 1:23:201 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, Director Harriet Bourn, CADENS gallery console staff, The technician who reports to Bourn); 1:24:65-73 (Ahdia Bacchus, Dr. Ryu Matsuda)
 - Remembered or narrated: 1:24:165; 1:26:7
 
-**T5.1510.260** Ahdia dreams of the street running backward and the hallway of doors (920-183; before/after only)
+**T5.1510.260** Ahdia dreams of the street running backward and the hallway of doors (920-186; before/after only)
 - Placed by: 24:1 to 24:39; just before she wakes
 - Shown: 1:24:1-39 (Ahdia Bacchus)
 
-**T5.1510.270** Ahdia wakes after twenty-six hours (920-184; stated)
+**T5.1510.270** Ahdia wakes after twenty-six hours (920-187; stated)
 - Placed by: 24:49
 - Shown: 1:24:43-107 (Ahdia Bacchus, Dr. Ryu Matsuda, Director Harriet Bourn)
 - Told: 1:25:23-27 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1510.270~1510.290** Ryu shows Ahdia the faces of the four officers (920-189; somewhere between)
+**T5.1510.270~1510.290** Ryu shows Ahdia the faces of the four officers (920-193; somewhere between)
 - Placed by: 26:7
+- Part of it, off the page: Ahdia Bacchus, Dr. Ryu Matsuda
 - Remembered or narrated: 1:26:7
 
-**T5.1510.280** She takes seven doses in fifteen seconds and hides the eighth (920-185; stated)
+**T5.1510.280** She takes the doses in fifteen seconds and goes (920-188; stated)
 - Placed by: 24:109 to 24:157
 - Shown: 1:24:109-157 (Ahdia Bacchus, Dr. Ryu Matsuda, Director Harriet Bourn)
-- Told: 1:25:21-37 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:24:145 (Ahdia Bacchus, Dr. Ryu Matsuda, Director Harriet Bourn); 1:30:217-229 (Director Harriet Bourn, Dr. Ryu Matsuda)
-- Remembered or narrated: 1:29:103; 1:26:111
+- Told: 1:25:21-37 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:24:145 (Ahdia Bacchus, Dr. Ryu Matsuda, Director Harriet Bourn)
+- Remembered or narrated: 1:26:111
 
-**T5.1510.290** She folds into Main Street and holds five giants still (920-186; stated)
+**T5.1510.281** The eighth dose goes nowhere; she hides it in her fist (920-189; stated)
+- Placed by: 24:141; nobody in the room sees
+- Part of it, off the page: Ahdia Bacchus
+- Told: 1:30:217-229 (Director Harriet Bourn, Dr. Ryu Matsuda)
+- Remembered or narrated: 1:24:141; 1:29:103
+
+**T5.1510.290** She folds into Main Street and holds five giants still (920-190; stated)
 - Placed by: 24:161 to 24:171
 - Shown: 1:24:161-171 (Ahdia Bacchus, Ben Bukowski, FAERIS drone (the unit that tracks Ahdia), Leah Turner, Civilians on Main Street, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1510.300** The squad meets Ahdia and learns that Ruth lied (920-187; stated)
+**T5.1510.300** The squad meets Ahdia and learns that Ruth lied (920-191; stated)
 - Placed by: 25:1 to 25:97, inside the held moment
 - Shown: 1:25:1-97 (FAERIS drone (the unit that tracks Ahdia), Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1510.310** Ahdia stalls Kain (920-188; stated)
+**T5.1510.310** Ahdia stalls Kain (920-192; stated)
 - Placed by: 26:1 to 26:55
 - Shown: 1:26:1-55 (Ahdia Bacchus, Edgar, enhanced officer, Harding Kain, Ogden, enhanced officer, Orlansky, enhanced officer, Philips, enhanced officer (the Tank at the docks), Ruth Carter, Ben Bukowski, Leah Turner, Tess Whitford, Victor Hernandez)
 
-**T5.1510.320** She turns the four Tanks into each other, and empties the gun (920-190; stated)
+**T5.1510.320** She turns the four Tanks into each other, and empties the gun (920-194; stated)
 - Placed by: 26:57 to 26:93
 - Shown: 1:26:57-93 (Ahdia Bacchus, Edgar, enhanced officer, Harding Kain, Ogden, enhanced officer, Orlansky, enhanced officer, Philips, enhanced officer (the Tank at the docks), Ruth Carter)
 
-**T5.1510.330** Kain squeezes her; Firas drives into him (920-191; stated)
+**T5.1510.330** Kain squeezes her; Firas drives into him (920-195; stated)
 - Placed by: 26:95 to 26:111
 - Shown: 1:26:95-111 (Ahdia Bacchus, Edgar, enhanced officer, Harding Kain, Ogden, enhanced officer, Orlansky, enhanced officer, Philips, enhanced officer (the Tank at the docks), Ruth Carter, Firas Bacchus)
 
-**T5.1510.340** In the held moment Firas says he is sorry and gives her his armor (920-192; stated)
+**T5.1510.340** In the held moment Firas says he is sorry and gives her his armor (920-196; stated)
 - Placed by: 26:113 to 26:185
 - Shown: 1:26:113-185 (Ahdia Bacchus, Firas Bacchus)
-- Told: 1:29:81 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez, Tess Whitford, Firas Bacchus)
-- Remembered or narrated: 1:28:17
+- Remembered or narrated: 1:29:81; 1:28:17
 
-**T5.1510.350** The squad comes off the roofs; the Tanks go down (920-193; stated)
+**T5.1510.350** The squad comes off the roofs; the Tanks go down (920-197; stated)
 - Placed by: 26:187 to 27:23
 - Shown: 1:26:187-195 (Ahdia Bacchus, Edgar, enhanced officer, Harding Kain, Ogden, enhanced officer, Orlansky, enhanced officer, Philips, enhanced officer (the Tank at the docks), Ruth Carter, Ben Bukowski, Leah Turner, Tess Whitford, Victor Hernandez); 1:27:1-23 (Ahdia Bacchus, Ben Bukowski, Edgar, enhanced officer, Harding Kain, Leah Turner, Ogden, enhanced officer, Orlansky, enhanced officer, Philips, enhanced officer (the Tank at the docks), Ruth Carter, Tess Whitford, Victor Hernandez, Firas Bacchus)
 - Told: 1:28:121-125 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez, Colonel Bentley Mack, Mack's twenty operatives, The CADENS medic on Main Street)
 
-**T5.1510.360** Kain takes the pieces back; the four men die (920-194; stated)
+**T5.1510.360** Kain takes the pieces back; the four men die (920-198; stated)
 - Placed by: 27:25 to 27:55
 - Shown: 1:27:25-55 (Ahdia Bacchus, Ben Bukowski, Edgar, enhanced officer, Harding Kain, Leah Turner, Ogden, enhanced officer, Orlansky, enhanced officer, Philips, enhanced officer (the Tank at the docks), Ruth Carter, Victor Hernandez); 1:28:1-3 (Harding Kain, Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez)
 - Told: 1:28:69 (Harding Kain, Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez); Book 2 debate 9 PROPOSED (Ahdia Bacchus, Tess Whitford, Ruth Carter, Ben Bukowski, Leah Turner)
 
-**T5.1510.370** They run from him and cannot hurt him (920-195; stated)
+**T5.1510.370** They run from him and cannot hurt him (920-199; stated)
 - Placed by: 28:5 to 28:75
 - Shown: 1:28:5-75 (Harding Kain, Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez)
 
-**T5.1510.380** Mack's missile brings Kain down without clearance (920-196; stated)
+**T5.1510.380** Mack's missile brings Kain down without clearance (920-200; stated)
 - Placed by: 28:77 to 28:125
 - Shown: 1:28:77-125 (Harding Kain, Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez, Colonel Bentley Mack, Mack's twenty operatives, The CADENS medic on Main Street)
 
-**T5.1510.390** The body folds into a singularity (920-198; stated)
+**T5.1510.390** The body folds into a singularity (920-202; stated)
 - Placed by: 28:127 to 28:169
 - Shown: 1:28:127-169 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez, Colonel Bentley Mack, Mack's twenty operatives)
 - Told: 1:30:59 (Ahdia Bacchus, Director Harriet Bourn); 1:30:269 (Director Harriet Bourn, Dr. Ryu Matsuda); Book 2 debate 9 PROPOSED (Ahdia Bacchus, Tess Whitford, Ruth Carter, Ben Bukowski, Leah Turner)
 
-**T5.1510.400** Ahdia sends Ruth away and pushes and pulls at once (920-199; stated)
+**T5.1510.400** Ahdia sends Ruth away and pushes and pulls at once (920-203; stated)
 - Placed by: 29:1 to 29:75
 - Shown: 1:29:1-75 (Colonel Bentley Mack, Mack's twenty operatives, Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez, Tess Whitford)
 - Told: 1:30:49-75 (Ahdia Bacchus, Director Harriet Bourn); 1:30:289-291 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1510.410** Firas puts his hands over hers (920-200; stated)
+**T5.1510.410** Firas puts his hands over hers (920-204; stated)
 - Placed by: 29:77 to 29:109
 - Shown: 1:29:77-109 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez, Tess Whitford, Firas Bacchus)
 
-**T5.1510.420** The corridor of doors; something looks at her (920-201; stated)
+**T5.1510.420** The corridor of doors; something looks at her (920-205; stated)
 - Placed by: 29:111 to 29:133
 - Shown: 1:29:111-133 (Ahdia Bacchus, Bellatrix)
 - Told: 1:30:419-441 (Harding Kain, The Intermediary (the woman on Kain's phone; the woman in the white coat))
 - Remembered or narrated: 1:30:115
 
-**T5.1510.430** Firas gives her the dose and goes into the point (920-202; stated)
+**T5.1510.430** Firas gives her the dose and goes into the point (920-206; stated)
 - Placed by: 29:135 to 29:177
 - Shown: 1:29:135-177 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez, Tess Whitford, Firas Bacchus)
 - Told: 1:30:41 (Ahdia Bacchus, Director Harriet Bourn); 1:30:77-83 (Ahdia Bacchus, Director Harriet Bourn); 1:30:175-189 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:30:333 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 - Remembered or narrated: Book 2 treatment 1 PROPOSED
 
-**T5.1510.440** It closes; the squad holds on to her (920-203; stated)
+**T5.1510.440** It closes; the squad holds on to her (920-207; stated)
 - Placed by: 29:179 to 29:195
 - Shown: 1:29:179-195 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez, Tess Whitford)
 - Told: 1:30:55 (Ahdia Bacchus, Director Harriet Bourn); 1:30:289-291 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1510.440~1520.040** Victor's group sues over the money paid to the Kain Foundation (920-209; somewhere between)
+**T5.1510.440~1520.040** Victor's group sues over the money paid to the Kain Foundation (920-213; somewhere between)
 - Placed by: 30:153
+- Part of it, off the page: Victor Hernandez
 - Told: 1:30:153-155 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1510.440~1520.070** Ahdia takes the machine out of a hangar (920-217; somewhere between)
+**T5.1510.440~1520.070** Ahdia takes the machine out of a hangar (920-221; somewhere between)
 - Placed by: 30:359
+- Part of it, off the page: Ahdia Bacchus
 - Remembered or narrated: 1:30:359; Book 2 treatment 9 PROPOSED
 
-**T5.1510.450~1520.020** Twelve hours of debriefing (920-205; somewhere between)
+**T5.1510.450~1520.020** Twelve hours of debriefing (920-209; somewhere between)
 - Placed by: 30:13
+- Part of it, off the page: Dr. Ryu Matsuda, Ahdia Bacchus
 - Remembered or narrated: 1:30:13
 
-**T5.1510.450~1520.040** Ahdia sends Ruth access to her penthouse and bank account (920-210; somewhere between)
+**T5.1510.450~1520.040** Ahdia sends Ruth access to her penthouse and bank account (920-214; somewhere between)
 - Placed by: 30:167
+- Part of it, off the page: Ahdia Bacchus
 - Told: 1:30:167 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1510.460~1520.070** Kain tells the cameras he was nowhere near downtown (920-213; somewhere between)
+**T5.1510.460~1520.070** Kain tells the cameras he was nowhere near downtown (920-217; somewhere between)
 - PAGES DISAGREE: 30:239 calls it "this morning"; at 30:377 he ends with "That's all for tonight"
 - Shown: 1:30:367-379 (Harding Kain, The man in the gray uniform at the elevator, Kain's aides)
 - Played back: 1:30:239-249 (Director Harriet Bourn, Dr. Ryu Matsuda)
 
-**T5.1510.470~1520.080** Under the tower the Intermediary tells Kain that Bellatrix saw the girl (920-218; somewhere between)
+**T5.1510.470~1520.080** Under the tower the Intermediary tells Kain that Bellatrix saw the girl (920-222; somewhere between)
 - Placed by: 30:381 to 30:451; straight after the cameras, whenever that was
 - Shown: 1:30:381-451 (Harding Kain, The Intermediary (the woman on Kain's phone; the woman in the white coat))
 
 ## T5.1520 The day after Main Street
 
-**T5.1520.010** Two men take the armored suits back (920-208; stated)
+**T5.1520.010** Two men take the armored suits back (920-212; stated)
 - Placed by: 30:129 "that morning"
+- Part of it, off the page: Ruth Carter
 - Remembered or narrated: 1:30:129
 
-**T5.1520.020** Ahdia at the command center glass with Ryu (920-204; stated)
+**T5.1520.020** Ahdia at the command center glass with Ryu (920-208; stated)
 - Placed by: 30:1 to 30:27
 - Shown: 1:30:1-27 (Ahdia Bacchus, Dr. Ryu Matsuda)
 
-**T5.1520.020** The clearance arrives, fourteen hours after it was over (920-214; stated)
+**T5.1520.020** The clearance arrives, fourteen hours after it was over (920-218; stated)
 - Placed by: 30:263
+- Part of it, off the page: Director Harriet Bourn
 - Told: 1:30:259-267 (Director Harriet Bourn, Dr. Ryu Matsuda)
 
-**T5.1520.030** Bourn offers her the badge; she leaves it, and does not mention the corridor (920-206; stated)
+**T5.1520.030** Bourn offers her the badge; she leaves it (920-210; stated)
 - Placed by: 30:29 to 30:119
 - Shown: 1:30:29-121 (Ahdia Bacchus, Director Harriet Bourn)
 - Told: 1:30:207-209 (Director Harriet Bourn, Dr. Ryu Matsuda)
 
-**T5.1520.040** Bourn tells Ryu that Ahdia faked the eighth dose, and that Kain walks free (920-212; stated)
+**T5.1520.040** Bourn tells Ryu that Ahdia faked the eighth dose, and that Kain walks free (920-216; stated)
 - Placed by: 30:119, straight after Ahdia leaves
 - Shown: 1:30:197-281 (Director Harriet Bourn, Dr. Ryu Matsuda)
 
-**T5.1520.040** In the penthouse Ruth says the Go Squad is over (920-207; before/after only)
+**T5.1520.040** In the penthouse Ruth says the Go Squad is over (920-211; before/after only)
 - Placed by: 30:125 to 30:189; the same day, before Ahdia comes in
 - Shown: 1:30:125-189 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1520.050** Ahdia comes in with a bag and they decide to go on (920-211; before/after only)
+**T5.1520.050** Ahdia comes in with a bag and they decide to go on (920-215; before/after only)
 - Placed by: 30:191 to 30:319
 - Shown: 1:30:191-193 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, Ahdia Bacchus); 1:30:285-319 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 
-**T5.1520.060** Sunset: Ruth's speech on the highest roof (920-215; stated)
+**T5.1520.060** Sunset: Ruth's speech on the highest roof (920-219; stated)
 - Placed by: 30:323
 - Shown: 1:30:323-343 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
 - Told: 1:30:327-343 (Ruth Carter, Victor Hernandez, Leah Turner, Tess Whitford, Ben Bukowski, Ahdia Bacchus)
 
-**T5.1520.070** Dusk: they fly, and Ahdia watches over them from a stolen machine (920-216; stated)
+**T5.1520.070** Dusk: they fly, and Ahdia watches over them from a stolen machine (920-220; stated)
 - Placed by: 30:345 to 30:363
 - Shown: 1:30:345-363 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez, The man with the bag in the corner store, Ahdia Bacchus)
 
@@ -1207,23 +1292,24 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.1900.010** Officer Webb kills Isaiah Bennett (920-P3; before/after only)
 - Placed by: before the march that chants his name; the day is not set
+- Part of it, off the page: Officer Webb, Isaiah Bennett
 - Told: Book 2 chapter 1 shot 4 (The marchers, Leta Owolowo, Korede Owolowo, Victor Hernandez); Book 2 debate 6 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Ahdia Bacchus); Book 2 speech and shot 3 PROPOSED (Geneva Windrow, Ahdia Bacchus, Ben Bukowski, Dr. Ryu Matsuda, Director Harriet Bourn, The convention crowd)
 
 **T5.1900.020~2000.000** The squad's days on protest watch (920-P29; somewhere between; PROPOSED)
 - Placed by: D 4 "for days"
+- Part of it, off the page: Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, Ahdia Bacchus
 - Remembered or narrated: Book 2 debate 4 PROPOSED
 
 **T5.1900.030~2010.040** Bourn gets Ben the security job (920-P38; somewhere between; PROPOSED)
 - Placed by: C 3; before his shift
+- Part of it, off the page: Ben Bukowski, Director Harriet Bourn
 - Told: Book 2 convention 3 PROPOSED (Ben Bukowski, Director Harriet Bourn)
 
 ## T5.2000 The day of the march and the night after it
 
-**T5.2000.000~2900.030** Book 3 covers the same period as Book 2, from Ahdia's side (920-P61; somewhere between)
-- Rulings: Y-0076
-
 **T5.2000.005~2000.065** Geneva visits Isaiah Bennett's mother (920-P41; somewhere between; PROPOSED)
 - Placed by: H 3 "yesterday", the day before the convention
+- Part of it, off the page: Geneva Windrow, Isaiah Bennett's mother
 - Told: Book 2 backstage scene 6 PROPOSED (Geneva Windrow, Director Harriet Bourn); Book 2 speech and shot 3 PROPOSED (Geneva Windrow, Ahdia Bacchus, Ben Bukowski, Dr. Ryu Matsuda, Director Harriet Bourn, The convention crowd)
 
 **T5.2000.010** Korede at the mirror; Leta waits (920-P1; before/after only)
@@ -1246,6 +1332,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2000.040~2000.070** Victor is swept up with the marchers and held (920-P30; somewhere between; PROPOSED)
 - Placed by: D 11
+- Part of it, off the page: Victor Hernandez
 - Told: Book 2 debate 11 PROPOSED (Leah Turner, Ben Bukowski, Tess Whitford, Ruth Carter, Ahdia Bacchus); Book 2 station 5 PROPOSED (Leah Turner, Victor Hernandez)
 
 **T5.2000.050** The squad breaks the kettle (920-P6; before/after only)
@@ -1294,6 +1381,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2010.021~2010.060** A guard is put on the lighting rig (920-P43; somewhere between; PROPOSED)
 - Placed by: H 6: none there an hour ago
+- Part of it, off the page: The guard put on the lighting rig
 - Remembered or narrated: Book 2 speech and shot 6 PROPOSED
 
 **T5.2010.030** Ahdia drops Ryu in a service corridor and does not go home (920-P35; before/after only; PROPOSED)
@@ -1407,10 +1495,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2900.010** End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on (920-P27; ruled)
 - Rulings: Y-0075
 
-**T5.2900.030** End of Book 3: Ahdia tries to time travel and Prime knocks her down (920-P62; ruled)
+**T5.2900.030** End of Book 3: Ahdia tries to time travel and Prime knocks her down (920-P61; ruled)
 - Rulings: Y-0077
 
 ## T5.3000
 
-**T5.3000.010** Book 4 opens on Prime standing over Ahdia (920-P63; ruled)
+**T5.3000.010** Book 4 opens on Prime standing over Ahdia (920-P62; ruled)
 - Rulings: Y-0078

@@ -18,5 +18,5 @@ Craft: literary devices.
 | 830-9.1.11.650.006 | 11:43 | in a sickening crunch |  | T5.1130.120 |
 | 830-9.1.12.650.007 | 12:3 | Fffffwwwweeeuuuuhhhh |  | T5.1140.010 |
 | 830-9.1.19.650.008 | 19:1 | low whistle |  | T5.1500.060 |
-| 830-9.1.21.650.009 | 21:239 | soft double thud |  | T5.1510.120 |
+| 830-9.1.21.650.009 | 21:239 | soft double thud |  | T5.1510.125 |
 | 830-9.1.26.650.010 | 26:87 | Click. Click |  | T5.1510.320 |

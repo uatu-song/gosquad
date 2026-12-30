@@ -40,7 +40,7 @@ Craft: literary devices.
 | 830-18.1.18.650.028 | 18:167 | The fist came back |  | T5.1500.050 |
 | 830-18.1.19.650.029 | 19:3 | Then the whistle stopped |  | T5.1500.060 |
 | 830-18.1.19.650.030 | 19:89 | Ahdia stopped breathing |  | T5.1500.070 |
-| 830-18.1.20.650.031 | 20:295 | waited to find out |  | T5.1510.040 |
+| 830-18.1.20.650.031 | 20:295 | waited to find out |  | T5.1510.041 |
 | 830-18.1.21.650.032 | 21:287 | watched every screen stop moving |  | T5.1510.140 |
 | 830-18.1.22.650.033 | 22:79 | Then the lights died |  | T5.1510.170 |
 | 830-18.1.22.650.034 | 22:91 | She picked Ben |  | T5.1510.170 |

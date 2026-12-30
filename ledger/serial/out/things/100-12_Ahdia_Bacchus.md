@@ -113,7 +113,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | T5.1510.010 | 20:27, 20:63 |
 | T5.1510.020 | 20:113 |
 | T5.1510.030 | 20:133, 20:137, 20:143, 20:145, 20:153, 20:159, 20:161, 20:177 |
-| T5.1510.040 | 20:183, 20:203, 20:221, 20:235, 20:249, 20:267, 20:287, 20:293, 20:295 |
+| T5.1510.040 | 20:183, 20:203, 20:221, 20:235, 20:249, 20:267 |
+| T5.1510.041 | 20:287, 20:293, 20:295 |
 | T5.1510.250 | 23:233 |
 | T5.1510.260 | 24:27 |
 | T5.1510.270 | 24:85, 24:101, 24:107 |
@@ -364,7 +365,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.20.230.099 | 20:201 | nearly died on the docks, in transit and twice in medical |  | T5.1510.040 |
 | 100-12.1.20.230.100 | 20:281 | cold, then warm, the Seed's cold "just less wrong" |  | T5.1510.040 |
 | 100-12.1.20.230.101 | 20:283 | breathes deeper than in weeks |  | T5.1510.040 |
-| 100-12.1.20.230.102 | 20:295 | outcome unknown |  | T5.1510.040 |
+| 100-12.1.20.230.102 | 20:295 | outcome unknown |  | T5.1510.041 |
 | 100-12.1.23.230.103 | 23:29 | in treatment, nearly died |  | T5.1510.210 |
 | 100-12.1.23.230.104 | 23:147 |  |  | T5.1510.230 |
 | 100-12.1.23.230.105 | 23:167 | surfaced and went under again |  | T5.1510.240 |
@@ -650,7 +651,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.20.240.203 | 20:255 | doubtful |  | T5.1510.040 |
 | 100-12.1.20.240.204 | 20:267 | no answer |  | T5.1510.040 |
 | 100-12.1.20.240.205 | 20:277 | resigned |  | T5.1510.040 |
-| 100-12.1.20.240.206 | 20:295 | waiting |  | T5.1510.040 |
+| 100-12.1.20.240.206 | 20:295 | waiting |  | T5.1510.041 |
 | 100-12.1.24.240.207 | 24:5 |  |  | T5.1510.260 |
 | 100-12.1.24.240.208 | 24:27 | scared |  | T5.1510.260 |
 | 100-12.1.24.240.209 | 24:67 | horrified |  | T5.1510.270 |
@@ -1060,8 +1061,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.20.400.249 | 20:273 | How long? |  | T5.1510.040 |
 | 100-12.1.20.400.250 | 20:277 | Then I had weeks anyway. |  | T5.1510.040 |
 | 100-12.1.20.400.251 | 20:283 | Thank you, |  | T5.1510.040 |
-| 100-12.1.20.400.252 | 20:289 | Ruth? |  | T5.1510.040 |
-| 100-12.1.20.400.253 | 20:293 | Don't tell him, |  | T5.1510.040 |
+| 100-12.1.20.400.252 | 20:289 | Ruth? |  | T5.1510.041 |
+| 100-12.1.20.400.253 | 20:293 | Don't tell him, |  | T5.1510.041 |
 | 100-12.1.24.400.254 | 24:27 | I'm scared, |  | T5.1510.260 |
 | 100-12.1.24.400.255 | 24:51 | What happened? |  | T5.1510.270 |
 | 100-12.1.24.400.256 | 24:55 | Where's Ruth? |  | T5.1510.270 |
@@ -1280,7 +1281,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.20.500.120 | 20:265 |  | Ruth Carter | T5.1510.040 |
 | 100-12.1.20.500.121 | 20:271 |  | Ruth Carter | T5.1510.040 |
 | 100-12.1.20.500.122 | 20:283 | thanks her | Ruth Carter | T5.1510.040 |
-| 100-12.1.20.500.123 | 20:293 |  | Firas Bacchus | T5.1510.040 |
+| 100-12.1.20.500.123 | 20:293 |  | Firas Bacchus | T5.1510.041 |
 | 100-12.1.23.500.124 | 23:121 | thinks they're worth dying for | The Go Squad | T5.1510.230 |
 | 100-12.1.23.500.125 | 23:233 |  | Ruth Carter | T5.1510.250 |
 | 100-12.1.24.500.126 | 24:45 |  | Dr. Ryu Matsuda | T5.1510.270 |
@@ -1533,8 +1534,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.20.600.171 | 20:259 | asks if it fails |  | T5.1510.040 |
 | 100-12.1.20.600.172 | 20:263 | asks why |  | T5.1510.040 |
 | 100-12.1.20.600.173 | 20:273 | asks how long |  | T5.1510.040 |
-| 100-12.1.20.600.174 | 20:287 | stops her |  | T5.1510.040 |
-| 100-12.1.20.600.175 | 20:289 |  |  | T5.1510.040 |
+| 100-12.1.20.600.174 | 20:287 | stops her |  | T5.1510.041 |
+| 100-12.1.20.600.175 | 20:289 |  |  | T5.1510.041 |
 | 100-12.1.23.600.176 | 23:161 | has woken and asked |  | T5.1510.240 |
 | 100-12.1.24.600.177 | 24:3 | stands in it |  | T5.1510.260 |
 | 100-12.1.24.600.178 | 24:13 | tries to stop it |  | T5.1510.260 |
@@ -1857,7 +1858,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.20.800.118 | 20:239 | "a tool that wears skin" | Worthy vs useful | T5.1510.040 |
 | 100-12.1.20.800.119 | 20:249 | looks at the vial instead | Avoidance vs action | T5.1510.040 |
 | 100-12.1.20.800.120 | 20:269 |  | Worthy vs useful | T5.1510.040 |
-| 100-12.1.20.800.121 | 20:293 | "Don't tell him" | Secrets and their cost | T5.1510.040 |
+| 100-12.1.20.800.121 | 20:293 | "Don't tell him" | Secrets and their cost | T5.1510.041 |
 | 100-12.1.23.800.122 | 23:25 | thought it was worth her life | Power and what it costs the body, Worthy vs useful | T5.1510.210 |
 | 100-12.1.23.800.123 | 23:117 |  | Power and what it costs the body | T5.1510.230 |
 | 100-12.1.23.800.124 | 23:165 | already asking to deploy | You don't have to fix things for others | T5.1510.240 |

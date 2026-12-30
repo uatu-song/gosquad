@@ -27,13 +27,17 @@ def load(f,reg,bad,line=None,CH=None,shelf=920,old=()):
             if (h=='span')!=('~' in at):bad.append('timeline: a span needs two ends, and only a span: '+k)
             if '~' in at and re.sub(r'^T\d\.','',at.split('~')[0])>=at.split('~')[1]:bad.append('timeline: span backwards '+k)
             if k in reg:bad.append('DUP event '+k)
-            cur=dict(key=k,at=T(at),how=h,title=t,why=w,say=[],by=[]);E.append(cur);cite(w,k)
+            cur=dict(key=k,at=T(at),how=h,title=t,why=w,say=[],by=[],part=[]);E.append(cur);cite(w,k)
             reg[k]=dict(shelf=shelf,name='Event: '+t,old='',al=[],re=None)
         elif l[:2]=='+ ':   # more places for an event of an earlier book
             o=[e for e in old if e['key']==l[2:]]
             if not o:bad.append('timeline: no earlier event '+l);continue
             cur=dict(o[0],say=[],by=[]);more.append(cur)
         elif l[:3]==' b ':cur['by']+=l[3:].split()   # the rulings that say it
+        elif l[:3]==' w ':   # part of it, though no page shows it
+            cur['part']=l[3:].split(',')
+            for k in cur['part']:
+                if k not in reg:bad.append(f'timeline: no key {k}: {l}')
         else:
             m=re.match(r' ([stmr]) (\S+?):(\d+)(?:-(\d+))?(?: ([=+-])(\S+))?\s*$',l)
             if not m:bad.append('timeline: cannot read '+l);continue
@@ -97,9 +101,9 @@ def series(path,evs,reg,code,CN,secname):
     os.makedirs(path,exist_ok=True)
     raw=evs;evs=[x[0] for x in raw];J=[];key=lambda e:(e['at'][:2],e['at'][3:].split('~')[0],e['at'])
     for e in sorted(evs,key=key):
-        J.append(dict(code=code(e['key']),at=e['at'],how=e['how'],title=e['title'],why=e['why'],by=e['by'],
+        J.append(dict(code=code(e['key']),at=e['at'],how=e['how'],title=e['title'],why=e['why'],by=e['by'],part=[code(x) for x in e['part']],
             seen=[dict(k=k,b=b,c=c,a=a,z=z,who=[code(x) for x in w],prop=p) for k,b,c,a,z,w,p in e['all']]))
-    names={code(x):(reg[x]['name'],reg[x]['old']) for e in evs for s in e['all'] for x in s[5]}
+    names={code(x):(reg[x]['name'],reg[x]['old']) for e in evs for x in [y for s in e['all'] for y in s[5]]+e['part']}
     json.dump(dict(events=J,names=names),open(path+'/EVENTS.json','w'),ensure_ascii=False,indent=0)
     pl=lambda s:(f"{s['b']}:{s['c']}:{s['a']}"+(f"-{s['z']}" if s['z']!=s['a'] else '') if s['b']==1 else f"Book 2 {secname(s['c'])} {s['a']}"+(f"-{s['z']}" if s['z']!=s['a'] else '')+(' PROPOSED' if s['prop'] else ''))
     W=lambda s:', '.join(names[x][0] for x in s['who']) or 'nobody on the page'
@@ -122,6 +126,7 @@ def series(path,evs,reg,code,CN,secname):
         t+=['',f"**{j['at']}** {j['title']} ({j['code']}; {H[j['how']]}{'; PROPOSED' if st(j)=='PROPOSED' else ''})"]
         if j['why']:t.append(('- PAGES DISAGREE: '+re.sub(r'(^|, |; )x ',r'\1',j['why'])) if re.search(r'(^|[ ,;])x \d',j['why']) else '- Placed by: '+j['why'])
         if j['by']:t.append('- Rulings: '+', '.join(j['by']))
+        if j['part']:t.append('- Part of it, off the page: '+', '.join(names[x][0] for x in j['part']))
         for k,l in (('s','Shown'),('r','Played back'),('t','Told'),('m','Remembered or narrated')):
             g=[s for s in j['seen'] if s['k']==k]
             if g:t.append(f'- {l}: '+'; '.join(pl(s)+('' if k=='m' else f' ({W(s)})') for s in g))

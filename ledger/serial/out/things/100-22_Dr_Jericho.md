@@ -40,7 +40,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | T5.1510.070 | 21:77 |
 | T5.1510.080 | 21:147 |
 | T5.1510.110 | 21:183 |
-| T5.1510.120 | 21:229, 21:239 |
+| T5.1510.120 | 21:229 |
+| T5.1510.125 | 21:239 |
 | T5.1510.130 | 21:245, 21:263 |
 | T5.1510.140 | 21:275 |
 | T5.1510.150 | 22:13 |
@@ -88,7 +89,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|---|
 | 100-22.1.17.230.001 | 17:173 | weight loss, shaking hands |  | T5.1400.050 |
 | 100-22.1.17.230.002 | 17:195 | shaking to the shoulders |  | T5.1400.050 |
-| 100-22.1.21.230.003 | 21:239 | knocked out |  | T5.1510.120 |
+| 100-22.1.21.230.003 | 21:239 | knocked out |  | T5.1510.125 |
 | 100-22.1.22.230.004 | 22:13 | out cold on a linen shelf |  | T5.1510.150 |
 | 100-22.1.22.230.005 | 22:85 | on his side, unconscious |  | T5.1510.160 |
 | 100-22.1.22.230.006 | 22:141 | unconscious but breathing |  | T5.1510.180 |

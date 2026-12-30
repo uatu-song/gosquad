@@ -55,6 +55,10 @@ def who(w,x,about):
     for e in EV:
         if e['at'][:2]!=N.t[:2] or (about and not re.search('|'.join(map(re.escape,about)),e['title'],re.I)):continue
         got=None;m=None
+        if p in e['part']:
+            r=N.past(e['at'])
+            if r=='yes':got=(e['at'],'took part, off the page')
+            elif r=='maybe':m=(e['at'],'takes part, off the page')
         for s in sorted(e['seen'],key=lambda s:'srtm'.index(s['k'])):
             if p not in s['who']:continue
             if s['k']=='s':t,ev=e['at'],e
@@ -63,16 +67,16 @@ def who(w,x,about):
                 if not ev:continue
                 t=ev['at']
             r=N.past(t,(s['b'],s['c'],s['a']),ev);how={'s':'saw','t':'told','r':'saw footage'}[s['k']];z=(t,f"{how} at {pl(s['b'],s['c'],s['a'],s['z'])}{P(s)}"+('' if s['k']=='s' else f' = {t}'))
-            if r=='yes' and (got is None or (z[0]<got[0] and got[1][:3]!='saw')):got=z
+            if r=='yes' and (got is None or (z[0]<got[0] and got[1][:3] not in('saw','too'))):got=z
             elif r=='maybe' and not m:m=z
         h=N.past(e['at'],(e['seen'][0]['b'],e['seen'][0]['c'],e['seen'][0]['a']) if e['seen'] else (0,'',0),e if any(s['k']=='s' for s in e['seen']) else None)
         l=f"  {e['at']}  {e['title']}  ["
-        if got:(saw if got[1][:4]=='saw ' and 'footage' not in got[1] else told).append(l+got[1]+']')
+        if got:(saw if got[1][:4] in('saw ','took') and 'footage' not in got[1] else told).append(l+got[1]+']')
         elif m:may.append(l+m[1]+', and that could be before or after now]')
         elif h=='yes':un.append(l[:-3]+('' if any(s['k']=='s' and s['who'] for s in e['seen']) or not e['seen'] else ' [never shown, only spoken of or narrated]'))
         elif h=='maybe':may.append(l+'may not have happened yet; no page shows this person learning it]')
         else:later+=1
-    for t,g in (('SEEN',saw),('TOLD OR SHOWN FOOTAGE',told),('NOT CERTAIN, the pages leave the order open',may),('HAPPENED, and no page shows this person seeing or hearing it by now',un)):
+    for t,g in (('SEEN OR TOOK PART',saw),('TOLD OR SHOWN FOOTAGE',told),('NOT CERTAIN, the pages leave the order open',may),('HAPPENED, and no page shows this person seeing or hearing it by now',un)):
         print(f'\n{t} ({len(g)})');print('\n'.join(g))
     print(f'\nNOT HAPPENED YET: {later} events')
     k=[];code=NM[p][1].split()
@@ -88,6 +92,7 @@ def event(w):
     g=[e for e in EV if e['code']==w] or [e for e in EV if all(re.search(re.escape(x),e['title'],re.I) for x in w.split())]
     for e in g:
         print(f"\n{e['at']}  {e['title']}  ({e['code']}, {e['how']})"+(f"\n  placed by: {e['why']}" if e['why'] else '')+(f"\n  rulings: {', '.join(e['by'])}" if e['by'] else ''))
+        if e['part']:print('  part of it, off the page: '+', '.join(NM[c][0] for c in e['part']))
         for s in sorted(e['seen'],key=lambda s:lo((at(s['b'],s['c'],s['a']) or e)['at'])):
             x=at(s['b'],s['c'],s['a']);print(f"  {dict(s='shown',t='told',m='remembered or narrated',r='played back')[s['k']]} {pl(s['b'],s['c'],s['a'],s['z'])}{P(s)}"+(f" = {x['at']}" if s['k']!='s' and x else '')+('' if s['k']=='m' else ': '+(', '.join(NM[c][0] for c in s['who']) or 'nobody')))
     if not g:print('no event has those words')

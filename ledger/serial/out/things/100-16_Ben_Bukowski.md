@@ -78,7 +78,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | T5.1510.080 | 21:147, 21:159 |
 | T5.1510.100 | 21:123 |
 | T5.1510.110 | 21:157, 21:163, 21:173, 21:177, 21:181, 21:211, 21:227 |
-| T5.1510.120 | 21:239 |
+| T5.1510.125 | 21:239 |
 | T5.1510.130 | 21:255, 21:259, 21:271 |
 | T5.1510.140 | 21:279, 21:287 |
 | T5.1510.150 | 22:1, 22:11, 22:25, 22:27, 22:31, 22:39, 22:47, 22:49, 22:51, 22:71, 22:75 |
@@ -210,7 +210,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With | Story time |
 |---|---|---|---|---|
 | 100-16.1.16.330.001 | 16:41 | scattered them like pins | Charge, tackle or shoulder | T5.1280.010 |
-| 100-16.1.21.330.002 | 21:239 | soft double thud | Knockout, method not shown | T5.1510.120 |
+| 100-16.1.21.330.002 | 21:239 | soft double thud | Knockout, method not shown | T5.1510.125 |
 | 100-16.1.22.330.003 | 22:27 | turned his hips into her and let go | Throw or takedown | T5.1510.150 |
 | 100-16.1.22.330.004 | 22:39 | came off it sideways | Kick | T5.1510.150 |
 | 100-16.1.22.330.005 | 22:47 | Ben threw a guard | Throw or takedown | T5.1510.150 |
@@ -348,7 +348,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-16.1.21.600.024 | 21:185 | heads upstairs |  | T5.1510.110 |
 | 100-16.1.21.600.025 | 21:211 | warns he's testing her |  | T5.1510.110 |
 | 100-16.1.21.600.026 | 21:227 | coming up |  | T5.1510.110 |
-| 100-16.1.21.600.027 | 21:239 | takes him down |  | T5.1510.120 |
+| 100-16.1.21.600.027 | 21:239 | takes him down |  | T5.1510.125 |
 | 100-16.1.21.600.028 | 21:255 |  |  | T5.1510.130 |
 | 100-16.1.21.600.029 | 21:259 | warns him off |  | T5.1510.130 |
 | 100-16.1.22.600.030 | 22:71 | looks for Ruth on the roofline |  | T5.1510.150 |

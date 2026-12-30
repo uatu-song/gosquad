@@ -85,7 +85,7 @@ Abilities: hand-to-hand moves.
 | 640-1.1.19.650.073 | 19:25 | set two fingertips against the outside of his right knee | Touch placed in frozen time, Ahdia Bacchus | T5.1500.060 |
 | 640-1.1.19.650.074 | 19:43 | laid her palm against the man’s sternum | Touch placed in frozen time, Ahdia Bacchus | T5.1500.060 |
 | 640-1.1.19.650.075 | 19:49 | the four touches landed | Touch placed in frozen time, Ahdia Bacchus | T5.1500.060 |
-| 640-1.1.21.650.076 | 21:239 | soft double thud | Knockout, method not shown, Ben Bukowski, Victor Hernandez | T5.1510.120 |
+| 640-1.1.21.650.076 | 21:239 | soft double thud | Knockout, method not shown, Ben Bukowski, Victor Hernandez | T5.1510.125 |
 | 640-1.1.21.650.077 | 21:253 | his wrist behind his shoulder blade | Arm lock, Leah Turner | T5.1510.130 |
 | 640-1.1.21.650.078 | 21:253 | her knee in his back | Pin or restraint, Leah Turner | T5.1510.130 |
 | 640-1.1.21.650.079 | 21:253 | She got him down | Throw or takedown, Leah Turner | T5.1510.130 |
