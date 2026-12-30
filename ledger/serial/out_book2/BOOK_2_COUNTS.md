@@ -309,7 +309,6 @@
 | 410-1 | Caledonia | 6 | 5 | 2 |  |
 | 410-26 | The Bean Post | 1 |  | 4 |  |
 | 410-27 | The community center, Old Caledonia |  | 1 | 1 |  |
-| 410-31 | The parking structure |  | 5 |  |  |
 | 410-P1 | The march route, worst-off blocks to gentrified | 1 |  |  |  |
 | 410-P2 | The street where the police line closes | 1 |  |  |  |
 | 410-P3 | The rooftop gap in the flashback | 3 |  |  |  |

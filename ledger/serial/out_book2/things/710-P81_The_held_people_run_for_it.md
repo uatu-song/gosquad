@@ -14,4 +14,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P81.2.r00.900.001 | B-0440, changed in part by B-0441 | Ruled | The arena parking structure gives space for three things in move 18: a rescue, a fight with the cops, and an opening for the protesters to make a run for it. | The parking structure, THE POLICE, everything, The marchers, The arena parking structure |
+| 710-P81.2.r00.900.001 | B-0440, changed in part by B-0441 | Ruled | The arena parking structure gives space for three things in move 18: a rescue, a fight with the cops, and an opening for the protesters to make a run for it. | THE POLICE, everything, The marchers, The arena parking structure |

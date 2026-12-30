@@ -146,7 +146,7 @@ def codes(r):
     return [c for f in ('code','a','b','who','secret','mec','holder') for c in re.findall(r'\b(?:CHR|LOC|ORG|ITM|MEC|SEC|THR|THM)-[A-Z0-9-]*[A-Z0-9]',str(r.get(f) or ''))]
 def match(t):
     t=norm(t);u=re.sub(r'Ahdia[- ]Prime',' ',t)
-    return [k for k,p in pat.items() if p.search(u if k=='ahdia' else t)]
+    return [k for k,p in pat.items() if p.search(u if k=='ahdia' else '' if k=='parkstruct' and 'arena' in t.lower() else t)]   # the arena's parking structure is not Book 1's
 def evs(id):return [e['key'] for e in BY[id]]
 def gather(N):
     """rulings of book N. Rulings for the whole series are numbered once, with Book 2, where they were first coded."""
