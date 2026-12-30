@@ -1502,3 +1502,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Tess's final act before the end of Book 2 is coalescing the squad back together.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: Right before the unmasking, Tess brings the team together (B-0489)
+
+**Joe, verbatim:** "Okay then, that's all connected. Right before they unmask, she motivates the team to come together, maybe surrounded by a vicious mob, she brings everyone together."
+
+**Ruled:** It all connects: right before the squad unmask, she (read as Tess, whose final act this is) motivates the team to come together, maybe while they are surrounded by a vicious mob. She brings everyone together.
+
+**Filed:** ARCS:CHR-TESS; amends B-0488
