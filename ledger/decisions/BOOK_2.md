@@ -1019,3 +1019,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** At Ahdia's door Ruth does not know there is an emergency. She thinks Ahdia is sleeping, or at least that is what she is being told to believe, and she has no choice. (Said in the reader thread, answering why Ruth would not go in and find the empty bed; relayed by the coordinator.)
 
 **Filed:** ARCS:CHR-RUTH; amends B-0403
+
+## 2026-12-30: Moves 17 and 18 are bloat as they stand; to be revisited (B-0418)
+
+**Joe, verbatim:** "I find all this superfluous and therefore bloat. We probably need to revisit this to make it more impactful, to have any kind of necessity to exist"
+
+**Ruled:** Joe finds the Leah arrest and rescue (moves 17 and 18) superfluous and therefore bloat. They probably need revisiting to be more impactful, to have any necessity to exist. Not cut; flagged to revisit. Context: asked what causal impact the scenes have on the rest of the story beyond character moments, most of the answer was hooks nothing yet depends on.
+
+**Filed:** book-level

@@ -375,6 +375,8 @@ Rests on (ruled): at move 16 Ben's evidence lands and Kain turns it into "conspi
 6. Ben's own coworkers walk him out, kindly, one of them apologizing. At the door they ask for the jacket back.
 7. THE KERB. By the time he reaches it he is a clip. Leah holds her phone out without a word: his face, the cheque, a caption. Nobody says they were sure yesterday. Ben does not run home. He walks.
 
+> TO REVISIT, moves 17 and 18 (Joe 2026-12-30, B-0418): "I find all this superfluous and therefore bloat. We probably need to revisit this to make it more impactful, to have any kind of necessity to exist". Not cut; not to be built on until revisited.
+
 ### Move 17: the turn. Leah mouths off at Webb and is arrested on nothing, and Ahdia is not where they think she is — laid out by Claude 2026-12-30; RATIFIED by Joe 2026-12-30 ("great ratify anything that hasn't been ratified yet."), B-0404
 
 Rests on (ruled): Ahdia appears quiet at 12, 15 and 17 (B-0151); Ryu is her support, the treatment and intel (B-0155); a taken piece is not a death; the police are one force on the map (B-0216); Leah bailed Victor out earlier, "Leah did it for me" (B-0314); Leah is the skeptic about closer ties and Victor wants more (B-0170, B-0173); Leah and Ahdia are basically roommates (B-0174). The reading that this is where the squad's good run ends, and everything below, is Claude's. Joe 2026-12-30 (B-0409): the arrest is "even cuttable, tbh, but it does show value of Ahdia failing her team". What the scene is for is the unanswered call.
