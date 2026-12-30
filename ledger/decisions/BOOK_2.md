@@ -11,3 +11,59 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md.
 
 **Filed:** CHAPTERS:CH-2-02, ORGS:ORG-GO-SQUAD
+
+## 2026-12-29: chapter 3 (B-0234)
+
+**Joe, verbatim:** "Chapter three now. Flashback that segues from the end of ch 2"
+
+**Ruled:** Chapter 3 is a flashback that segues from the end of chapter 2 (Korede's million views). It is the one Firas flashback kept early (B-0214).
+
+**Filed:** book-level
+
+## 2026-12-29: chapter 3 beats (B-0235)
+
+**Joe, verbatim:** "Then ch. 4 comes back to present day, what's the move? Codify flashback, assuming you haven't."
+
+**Ruled:** Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-TESS
+
+## 2026-12-29: chapter 4 (B-0236)
+
+**Joe, verbatim:** "Then ch. 4 comes back to present day, what's the move? Codify flashback, assuming you haven't."
+
+**Ruled:** Chapter 4 comes back to the present day.
+
+**Filed:** CHAPTERS:CH-2-04
+
+## 2026-12-29: chapter 4 scene (B-0237)
+
+**Joe, verbatim:** "It should be a scene involving her cr7. Treatment with ryu at the penthouse. He arrives and the implication is that ryu has been sneaking the treatment out from CADENS for her. Ryu is on the spectrum, never stated in narrative. He also has a crush on ahdia, who ignores her own mutual interest due to her anxieties about her new life as ingenue of an illusionist troupe. Use that line as dialogue."
+
+**Ruled:** Chapter 4 (move 2) is a scene around Ahdia's CR-7: a treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her.
+
+**Filed:** CHAPTERS:CH-2-04, MECHANICS:MEC-CR7, ARCS:CHR-RYU, ARCS:CHR-AHDIA
+
+## 2026-12-29: Ryu (B-0238)
+
+**Joe, verbatim:** "It should be a scene involving her cr7. Treatment with ryu at the penthouse. He arrives and the implication is that ryu has been sneaking the treatment out from CADENS for her. Ryu is on the spectrum, never stated in narrative. He also has a crush on ahdia, who ignores her own mutual interest due to her anxieties about her new life as ingenue of an illusionist troupe. Use that line as dialogue."
+
+**Ruled:** Ryu is on the spectrum. It is never stated in the narrative.
+
+**Filed:** ARCS:CHR-RYU
+
+## 2026-12-29: Ryu and Ahdia (B-0239)
+
+**Joe, verbatim:** "It should be a scene involving her cr7. Treatment with ryu at the penthouse. He arrives and the implication is that ryu has been sneaking the treatment out from CADENS for her. Ryu is on the spectrum, never stated in narrative. He also has a crush on ahdia, who ignores her own mutual interest due to her anxieties about her new life as ingenue of an illusionist troupe. Use that line as dialogue."
+
+**Ruled:** Ryu has a crush on Ahdia. She ignores her own mutual interest because of her anxieties about her new life.
+
+**Filed:** REL:CHR-RYU+CHR-AHDIA
+
+## 2026-12-29: chapter 4 dialogue (B-0240)
+
+**Joe, verbatim:** "It should be a scene involving her cr7. Treatment with ryu at the penthouse. He arrives and the implication is that ryu has been sneaking the treatment out from CADENS for her. Ryu is on the spectrum, never stated in narrative. He also has a crush on ahdia, who ignores her own mutual interest due to her anxieties about her new life as ingenue of an illusionist troupe. Use that line as dialogue."
+
+**Ruled:** The phrase 'ingenue of an illusionist troupe' (Ahdia's new life with the squad) is to be used as a line of dialogue in the chapter 4 scene.
+
+**Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA
