@@ -1766,3 +1766,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Book 1 starts with the Carl Tucker Show. That show can make a reappearance in Book 2, as the vehicle for seeding the missing dictators and the ongoing Webb trial (B-0523). SETUP: Book 1's opening. PAYOFF: its return in Book 2. Where it appears is not placed.
 
 **Filed:** book-level; amends B-0523
+
+## 2026-12-30: Infected, Leta is petrified and Korede cries hysterically; they do not attack Tess (B-0525)
+
+**Joe, verbatim:** "Instead of attacking her, Leta is petrified and korede cries hysterically."
+
+**Ruled:** Changes B-0508: when Eidolon's infection takes them at the march, Leta and Korede do not attack Tess. Leta is petrified and Korede cries hysterically.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-TESS, ARCS:CHR-EIDOLON; replaces B-0508

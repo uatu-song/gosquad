@@ -516,12 +516,12 @@ What it means: the squad's whole job is helping people, and this morning the peo
 5. The bodiless camera from CADENS, low, moving through legs and signs. Where it passes, the chant frays. People start looking at the person next to them.
 6. Somebody goes down in the crush. Victor and Ben drop in to get them up. The crowd sees the masks, and closes on them (Joe: "Victor and Ben get attacked by civilians they're trying to help").
 7. They will not hit back. Ben covers the one who fell. Victor goes under (Joe: "They almost die.").
-8. Beside Tess, Leta and Korede turn on her (Joe, B-0508). What comes out of them is Joe's to give; it has to be something already there, turned up (ratified at 19: Eidolon cannot make anyone afraid of what they are not afraid of already).
+8. Beside Tess, the infection takes Leta and Korede, and they do not attack her (Joe, B-0525, changing B-0508): "Instead of attacking her, Leta is petrified and korede cries hysterically." Leta, who leads marches, cannot move. Korede, seventeen, is sobbing. Tess cannot get through to either of them.
 9. Tess is not changed. She looks up: the drone is holding over her (Joe, B-0511). She understands what it would have been doing over Ruth (Joe: "making Tess realize how she failed Ruth". PAYOFF of the drone leaving Ruth at 19; placed here by Claude).
-10. She cannot reach Leta, and thirty yards away two of hers are dying. She goes (Joe: "Tess finally gets her head right"). Out of sight, then smoke, then the dark the squad works in. She gets Victor and Ben out and back to the penthouse (Joe).
-11. The march keeps walking toward the tower. Leta at the front of it, not herself.
+10. She cannot bring Leta or Korede back, and thirty yards away two of hers are dying. She goes (Joe: "Tess finally gets her head right"). Out of sight, then smoke, then the dark the squad works in. She gets Victor and Ben out and back to the penthouse (Joe).
+11. The march keeps walking toward the tower, around Leta, who has not moved, and Korede beside her.
 
-Open: Leta's and Korede's words to Tess are Joe's to give. When the Webb news breaks.
+Open: when the Webb news breaks.
 
 ## Ruth's journey from move 20 to the end — LOCKED by Joe 2026-12-30 (B-0504: "okay so that should lock in Ruth's journey for the rest of the way.")
 
