@@ -561,3 +561,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Ruth makes the back-to-basics announcement to the squad while shucking off her battle suit, immediately followed by jumping off the side of a building. She performs an advanced parkour move that brings her safely to the landing. Which move is not yet picked.
 
 **Filed:** ARCS:CHR-RUTH
+
+## 2026-12-30: Move 9: the outing is training and ends at the shuttered Academy (B-0357)
+
+**Joe, verbatim:** "Or simply training. They need to sharpen their skills without the battle suits. The team smirk and are excited about the fun. followed by a description of each of them doing cool parkour stuff. They end up back at the Parkour Academy. It's shuttered and dusty. I don't recall. Does book 1 end at the parkour academy? It did in one draft, it may not have in the final."
+
+**Ruled:** After Ruth's announcement and jump, what the squad is doing is simply training: they need to sharpen their skills without the battle suits. The team smirk and are excited about the fun. Then a description of each of them doing cool parkour stuff. They end up back at the Parkour Academy, which is shuttered and dusty.
+
+**Filed:** book-level
