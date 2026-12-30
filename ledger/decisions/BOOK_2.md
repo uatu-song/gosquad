@@ -203,3 +203,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** During chapter 1 the marchers do a call and response: 'Say his name!' / 'Isaiah Bennett!'
 
 **Filed:** CHAPTERS:CH-2-01
+
+## 2026-12-30: The debate scene: a line about Isaiah (B-0300)
+
+**Joe, verbatim:** ""He wasn't some junkie or ex-con. The man was an engineer.""
+
+**Ruled:** A dialogue line for the debate, about Isaiah Bennett, Joe's wording: "He wasn't some junkie or ex-con. The man was an engineer." Speaker not set.
+
+**Filed:** CHAPTERS:CH-2-03; amends B-0298
