@@ -41,7 +41,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.b03.800.011 | debate 5 | Theme | how many people were watching the pile | Surveillance and being watched |
 | 100-P1.2.b03.610.004 | debate 7 | Used | the kid mattered |  |
 
-## Rulings (34)
+## Rulings (35)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -68,7 +68,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r01.900.021 | B-0149 | Ruled | Korede's phone and stream are in. | Korede's phone and stream |
 | 100-P1.2.r00.900.022 | B-0152 | Ruled | Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death. | Leah Turner, Victor Hernandez, Harding Kain, Victor and Leah, Leta Owolowo, Geneva's assassination |
 | 100-P1.2.r00.900.023 | B-0194 | Ruled | Korede's last scene in Book 2 comes after he serves as Tess's date to the policeman's ball. | Tess Whitford, The policeman's ball |
-| 100-P1.2.r00.900.024 | B-0204 | Ruled | Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious. | Tess Whitford, Leta Owolowo, The policeman's ball |
+| 100-P1.2.r00.900.024 | B-0204, changed in part by B-0382 | Ruled | Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious. | Tess Whitford, Leta Owolowo, The policeman's ball |
 | 100-P1.2.r00.900.025 | B-0218 | Ruled | Leta Owolowo is Black, of Nigerian descent (as is her brother Korede). Relevant to the racist fear Eidolon stokes at the climax: she is a target of it too. | Leta Owolowo, Eidolon |
 | 100-P1.2.r01.900.026 | B-0224 | Ruled | Chapter 1's eleven-shot beat structure is ratified, including the Go Squad talk on Korede's stream and the camera staying on Korede as the crowd thins. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, Korede's phone and stream |
 | 100-P1.2.r02.900.027 | B-0227 | Ruled | Korede does not see Ahdia during the squad's fight in chapter 2. Her arrivals and departures are not visible to him; he sees only the squad and what they do. | Ahdia Bacchus, Ahdia caused the squad's "powers", The Go Squad |
@@ -77,5 +77,6 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r03.900.030 | B-0235 | Ruled | Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | Tess Whitford, Firas Bacchus, Firas's line on fear |
 | 100-P1.2.r02.900.031 | B-0296 | Ruled | At the end of chapter 2 Korede can be showing Leta the views counter (a million views). | Leta Owolowo, The million views |
 | 100-P1.2.r02.900.032 | B-0344 | Ruled | In the opening protest scene Korede sees a blur of black battle suit striped with a colour (blue, red, green, etc.), one per member. When the suits come off on the roof in the debate, each suit's stripe colour matches, so the reader connects each person to the puncher, the jumper or the rusher from the kettle. Which colour belongs to whom, and which member is which, is not set. | The kettle and the pile, The squad's debate after the march, The suit stripes, one colour per member |
-| 100-P1.2.r00.900.033 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
-| 100-P1.2.r00.900.034 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |
+| 100-P1.2.r00.900.033 | B-0382 | Ruled | The scene where Tess is convinced to go to the ball: Tess goes home, Leta joins her eventually, and it can be conflated with Korede coming over for dinner; the three of them discuss it there. (Context: the ball is at move 15, while this discussion was recorded at move 20 and the invitation at 19; where the invitation now goes is not set.) | Tess Whitford, Leta Owolowo, The policeman's ball |
+| 100-P1.2.r00.900.034 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
+| 100-P1.2.r00.900.035 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |

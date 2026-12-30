@@ -3,7 +3,7 @@
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 21: move 12 (chapter not set) = 6, move 13 (chapter not set) = 9, move 14 (chapter not set) = 6. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 504 in force (321 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 3 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 505 in force (322 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 3 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -20,7 +20,7 @@
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 30 | 114 | 4 | 2 |
 | 100-16 | Ben Bukowski | 19 | 21 | 4 | 7 |
-| 100-19 | Tess Whitford | 16 | 34 | 6 | 4 |
+| 100-19 | Tess Whitford | 16 | 35 | 6 | 4 |
 | 100-20 | Victor Hernandez | 8 | 23 | 5 | 3 |
 | 100-21 | Leah Turner | 9 | 24 | 3 | 8 |
 | 100-22 | Dr. Jericho |  | 30 | 4 |  |
@@ -32,8 +32,8 @@
 | 100-132 | Howitzer, CADENS operative | 1 | 4 | 1 |  |
 | 100-133 | Greyhound, CADENS operative | 1 | 5 | 1 |  |
 | 100-134 | Mercury, CADENS operative |  | 3 | 1 |  |
-| 100-P1 | Korede Owolowo | 13 | 34 |  |  |
-| 100-P2 | Leta Owolowo | 4 | 18 |  | 1 |
+| 100-P1 | Korede Owolowo | 13 | 35 |  |  |
+| 100-P2 | Leta Owolowo | 4 | 19 |  | 1 |
 | 100-P3 | Isaiah Bennett | 6 | 8 |  |  |
 | 100-P4 | The riot cop kicked half a block | 1 |  |  |  |
 | 100-P5 | The person awake at the window | 2 |  |  |  |
@@ -59,7 +59,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 13 | 39 | 3 | 5 |
+| 180-1 | THE POLICE, everything | 13 | 40 | 3 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 1 | 12 | 1 | 1 |
 | 180-5 | Regular police officers | 10 | 8 |  |  |
 | 180-12 | Cosmic beings | 5 | 43 |  |  |
@@ -402,7 +402,7 @@
 | 710-P7 | Geneva's assassination | 17 | 32 | 5 | 1 |
 | 710-P8 | The convention and Geneva's speech | 12 | 10 |  | 1 |
 | 710-P9 | Suspicion falls on Tess |  | 5 | 4 |  |
-| 710-P10 | The policeman's ball |  | 9 |  |  |
+| 710-P10 | The policeman's ball |  | 10 |  |  |
 | 710-P11 | The squad goes back to basics without powers |  | 2 | 8 |  |
 | 710-P12 | Firas haunts Ruth |  | 1 | 1 |  |
 | 710-P13 | The second march and riot |  | 3 |  |  |
