@@ -315,36 +315,37 @@ Joe: "Honestly, maybe we can use this even more. Tess is hiding something, growi
 3. Tess, cornered: her father reached out.
 4. Ruth: "What did he want?"
 5. The embarrassing reveal (Joe; what it is, is Claude's holding pick): Tess plays the voicemail. The chief, warm and easy, inviting his daughter to the policeman's ball, Saturday, a seat at his table, and he would love a dance. Ruth works hard at her face. Tess: "Don't."
-6. Leah is there for it too (Joe 2026-12-30, B-0393: "Reveal to Ruth and Leah"): in the roof doorway with a coffee, hearing the voicemail. She says nothing yet. Her turn comes after the dinner.
+6. Leah is there for it too (Joe: "Reveal to Ruth and Leah"), in the roof doorway with a coffee, hearing the voicemail. She does say her line here (Joe, B-0394: "That doesn't commit Tess"): "I'm picking the dress." It is the reversal of Book 1, where Leah had to wear a dress to infiltrate and hated it (B1 21:39 to 21:47: "But I'm picking the dress"; Tess filmed her being talked into it, 21:37). Tess has agreed to nothing. CUT TO:
 
-### Before the ball: dinner at Tess's — PROPOSED, laid out by Claude 2026-12-30, not ratified
+### Tess goes home; Leta; the dinner — PROPOSED; sequence is Joe's 2026-12-30 (B-0382, B-0390 to B-0394); details marked Claude's are holding picks
 
-TONE (Joe 2026-12-30, B-0387): "like in book 1, the perspective being from Tess's can be a different tone, like a livestreamer" (Book 1 ch21 is told through Tess's video). Reading (Claude's, not set): this covers the Tess stretch, the dinner and the ball; which scenes exactly is Joe's call.
+Joe (B-0394): "Cut to her going home. Collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home, they have a touching intimate moment. \"I have something to tell you.\" Cut to dinner, Korede is there, and they talk about the ball. Tess' reluctance, Korede's offer." Ruled earlier: they see the ball as a chance for reconnaissance, and she scrambles to accept without seeming suspicious; Korede is her date (B-0194). TONE (Joe, B-0387): where the perspective is Tess's it can take a different tone, like a livestreamer, as in Book 1 ch21; which scenes exactly is not set.
 
-Joe (B-0382): "Tess goes home--Leta joins her eventually. That scene can be conflated with Korede coming over for dinner--they discuss". Ruled 2026-12-29: "after she, Leta, Korede discuss it, they view it as a chance to do some reconnaissance so she scrambles to accept the invite without seeming suspicious." Korede is her date (B-0194). Tess and Leta are together and her father does not know (B-0390, from Joe's lines in beat 6). Everything else below is Claude's.
+1. TESS'S PLACE. She comes in and collapses on the couch, lost in her thoughts (Joe). Maybe recording a post (Joe): phone held up over her face, a take started and abandoned.
+2. Leta comes home (Joe). A touching, intimate moment between the two of them (Joe; what it is, is not set).
+3. Tess: "I have something to tell you." (Joe.) CUT TO:
+4. DINNER. Korede is there (Joe), and they are already talking about the ball: the chief, every commander, Kain's people, one room, and she has a way in. Reconnaissance.
+5. Tess's reluctance (Joe's lines): "No... I don't want... my dad doesn't know about..." and she points to herself and Leta.
+6. Leta laughs (Joe's line). "The man has more of a problem with me than his daughter moonlighting as a stripper. Men."
+7. Korede's offer (Joe's line). He blurts: "I'll go."
+8. THE SCRAMBLE (ruled 2026-12-29; beat is Claude's). She has ignored her father for days; now she has to say yes without it looking like anything. She drafts the text out loud, pacing, and the other two veto each one from the table. What she sends in the end is three words about whether there is food. CUT TO:
 
-1. TESS'S KITCHEN, evening. She is cooking angrily, knife going. Her phone is face up on the counter for once, and it lights with another missed call from him. She deletes the voicemail unheard with a wet thumb and keeps chopping.
-2. Leta comes in hoarse from the bullhorn and drops onto a stool. Half the crowd of last week. Tess puts a spoon in her hand to taste. Then, at the stove, back turned: "My father wants me at the policeman's ball." Leta laughs until she sees Tess is not laughing.
-3. Korede arrives for dinner and is put to work laying the table. He hears it second-hand and stops with a fork in each hand: the chief, every commander, Kain's people, an open bar, and she has a ticket to the room they all talk in.
-4. Leta comes round to it slower, eating standing up. She does not like Tess on that man's arm. She likes not knowing less. "Go. Don't talk. Listen."
-5. THE SCRAMBLE. Tess has ignored him for days and just deleted the voicemail; now she has to say yes without it looking like anything. She drafts the text out loud, pacing with the phone, and the other two veto each one from the table: too nice, too sudden, since when do you say "lovely". What she sends in the end is three words about whether there is food.
-6. (Joe's lines and order, 2026-12-30, B-0390 to B-0392.) The sticking point is the plus-one. Tess: "No... I don't want... my dad doesn't know about..." and she points to herself and Leta.
-7. Leta laughs. "The man has more of a problem with me than his daughter moonlighting as a stripper. Men."
-8. Korede blurts: "I'll go."
+### The dress-up at the penthouse — PROPOSED; Joe's scene 2026-12-30 (B-0386, B-0393, B-0394); beats are Claude's holding picks
 
-### The dress-up, with Leah — PROPOSED; Joe's scene and order 2026-12-30 (B-0386, B-0393); beats are Claude's holding picks
+Joe (B-0394): "Cut to the dress up scene at the penthouse, both her and Korede wearing a tux that Victor lends him." Reading (Claude's): both of them are being dressed, Tess in the dress Leah picks, Korede in a tux Victor lends him.
 
-Order (Joe): "Tess suspicion. Reveal to Ruth and Leah. Dinner. Then the dress up scene with Leah? I think that's the order". Leah's "revenge" is a reversal of Book 1, where Leah had to wear a dress to infiltrate and hated it (B1 21:39 to 21:47: "Playing dress-up for a billionaire creep", "But I'm picking the dress"; Tess filmed her being talked into it, 21:37).
+Joe (B-0395): "Treat it like a prom scene with proud parents".
 
-1. Tess has said yes to the ball and has nothing to wear to it. Leah arrives with garment bags over one arm and her phone already up in the other hand, filming. "I'm picking the dress."
-2. Dress after dress, Tess in and out from behind a door, worse each time, Leah narrating for the camera the way Tess narrated her. Tess, in the one that fits: "If you post that." Leah keeps filming.
-3. Korede's borrowed suit gets pinned up in the same room. (Whose suit it is, is not set.)
+1. THE PENTHOUSE. Leah with garment bags over one arm and her phone up in the other hand, filming: her revenge. Tess goes behind a door and comes out in dress after dress, Leah narrating for the camera the way Tess once narrated her.
+2. Across the room Victor is fitting Korede into his own tux: cuffs turned, a pin in the back of the jacket, a lesson in the tie.
+3. PROM NIGHT. The two of them come out dressed and the squad are the proud parents (Joe). They are stood side by side for pictures. Somebody fixes Korede's collar, somebody tells Tess to stand up straight, somebody is a bit misty. Tess, to Leah's phone: "If you post that." Leah keeps filming.
+4. They are sent off from the door like a couple going to prom: be home by midnight, be careful, a wave.
 
 ### Move 15: the policeman's ball — PROPOSED, laid out by Claude 2026-12-30, not ratified
 
 Rests on (ruled): the ball sits at move 15, where Kain moves to safety beside the Secretary of Defense and Chief Whitford; Tess is a guest and overhears a line that almost sounds like nonsense, which clicks later (B-0222, B-0166); she uncovers that the SecDef and her father are in cahoots (B-0161); something they say alludes to Bourn removing Ruth (B-0206); Korede is her date (B-0194); the narrative does not reveal the machinations, only the blindness of the people going through them (B-0211). Everything else below is Claude's.
 
-1. A HOTEL BALLROOM, dress uniforms, a band. Tess in a dress, Korede beside her in a borrowed suit a size too big. The chief sees her from across the room and comes straight over, delighted, arms out. He is a good host and a happy man.
+1. A HOTEL BALLROOM, dress uniforms, a band. Tess in a dress, Korede beside her in Victor's tux (Joe, B-0394). The chief sees her from across the room and comes straight over, delighted, arms out. He is a good host and a happy man.
 2. THE FATHER-DAUGHTER DANCE. He leads well. He asks about her life like a man who has missed her, and she fences, turning. Over his shoulder, each time they come round, she reads the head table: an empty chair, and a man with his own security who is not police. Her father, pleased: the Secretary of Defense, an old friend.
 3. Korede works the room with a plate, seventeen and invisible, phone in his breast pocket with the lens out. Cops ruffle his hair. One squints at him: he looks like that kid from the video. Korede, chewing: "I get that a lot."
 4. KAIN ARRIVES LATE inside a ring of the security outfit's jackets. (Cut on Joe's word 2026-12-30, "Ben is working detail? No.": Ben is not on the door at the ball.) Kain crosses the floor to applause and takes the empty chair, between the chief and the Secretary. He sits down like a man getting indoors out of weather.

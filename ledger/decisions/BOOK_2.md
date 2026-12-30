@@ -835,3 +835,19 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Sequence: Tess's suspicious behaviour; the reveal, to Ruth and Leah; the dinner (with Leta and Korede); then the dress-up scene with Leah; then the ball. So Leah is present at the reveal, and her dress revenge is its own scene after the dinner.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-LEAH; amends B-0386
+
+## 2026-12-30: The ball thread, scene by scene (B-0394)
+
+**Joe, verbatim:** "Leah does say her line then. That doesn't commit Tess. Cut to her going home. Collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home, they have a touching intimate moment. "I have something to tell you." Cut to dinner, Korede is there, and they talk about the ball. Tess' reluctance, Korede's offer. Cut to the dress up scene at the penthouse, both her and Korede wearing a tux that Victor lends him."
+
+**Ruled:** Leah does say her line (I'm picking the dress) at the reveal; it does not commit Tess. Cut to Tess going home: collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home and they have a touching intimate moment. Tess: "I have something to tell you." Cut to dinner, Korede is there, and they talk about the ball: Tess's reluctance, Korede's offer. Cut to the dress-up scene at the penthouse, Tess and Korede both dressed, Korede in a tux that Victor lends him.
+
+**Filed:** ARCS:CHR-TESS, REL:CHR-TESS+CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-VICTOR, ARCS:CHR-LEAH; amends B-0393
+
+## 2026-12-30: The dress-up is a prom scene with proud parents (B-0395)
+
+**Joe, verbatim:** "Treat it like a prom scene with proud parents"
+
+**Ruled:** The dress-up scene at the penthouse is treated like a prom scene with proud parents (the squad seeing Tess and Korede off).
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KOREDE; amends B-0394
