@@ -1526,3 +1526,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Sequence near the climax: Ruth has her Firas flashback and her realization (together they are unbeatable), and tells her team that right before they are about to be swarmed by fear-induced civilians. Then she tells them what to do: unmask. They trust her.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON; amends B-0490
+
+## 2026-12-30: The unmasking is both: Jericho's idea put on the table earlier, Ruth's call at the climax (B-0492)
+
+**Joe, verbatim:** "word"
+
+**Ruled:** Both stand (Joe: 'Can it be both?' then 'word' to Claude's wording): earlier, the idea of unmasking is put on the table as a plan, with Jericho's help, reasoned from the rule that Eidolon can only turn up fear that is already there (the city fears masked strangers Kain called terrorists). The squad does not act on it then. At the climax, after her flashback, Ruth makes the call and they trust her. The idea has merit and works until Eidolon pivots; Jericho looks helpful and is not to blame as far as anyone can tell. The reasoning as worded is Claude's, approved by Joe.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-JERICHO; amends B-0491
