@@ -859,3 +859,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Maintained: Leta and Korede do not know the Go Squad identities (Tess's included). Leta's motivation for the ball is to get intel that could be useful for the protest organizing.
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-KOREDE, REL:CHR-TESS+CHR-LETA
+
+## 2026-12-30: Move 15: Tess climbs the drainpipe in the dress to eavesdrop, at the mansion (B-0397)
+
+**Joe, verbatim:** ""I miss the drainpipe, but her heels in her lap and his bow tie undone is sweeter. And she has to sit there being ordinary, which is its own strain." She should do this still, just at the mansion where the ball is being held so that she can get into position to eavesdrop"
+
+**Ruled:** Tess should still go up a drainpipe in the dress, but at the mansion where the ball is being held, so that she can get into position to eavesdrop. (So the ball is at a mansion, not a hotel; whose is not said. Said in the reader thread, quoting that reader on the cut drainpipe; relayed by the coordinator.)
+
+**Filed:** ARCS:CHR-TESS
