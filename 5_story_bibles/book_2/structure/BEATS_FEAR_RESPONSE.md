@@ -321,14 +321,14 @@ Joe: "Honestly, maybe we can use this even more. Tess is hiding something, growi
 
 TONE (Joe 2026-12-30, B-0387): "like in book 1, the perspective being from Tess's can be a different tone, like a livestreamer" (Book 1 ch21 is told through Tess's video). Reading (Claude's, not set): this covers the Tess stretch, the dinner and the ball; which scenes exactly is Joe's call.
 
-Joe (B-0382): "Tess goes home--Leta joins her eventually. That scene can be conflated with Korede coming over for dinner--they discuss". Ruled 2026-12-29: "after she, Leta, Korede discuss it, they view it as a chance to do some reconnaissance so she scrambles to accept the invite without seeming suspicious." Korede is her date (B-0194). Everything else below is Claude's.
+Joe (B-0382): "Tess goes home--Leta joins her eventually. That scene can be conflated with Korede coming over for dinner--they discuss". Ruled 2026-12-29: "after she, Leta, Korede discuss it, they view it as a chance to do some reconnaissance so she scrambles to accept the invite without seeming suspicious." Korede is her date (B-0194). Tess and Leta are together and her father does not know (B-0390, from Joe's lines in beat 6). Everything else below is Claude's.
 
 1. TESS'S KITCHEN, evening. She is cooking angrily, knife going. Her phone is face up on the counter for once, and it lights with another missed call from him. She deletes the voicemail unheard with a wet thumb and keeps chopping.
 2. Leta comes in hoarse from the bullhorn and drops onto a stool. Half the crowd of last week. Tess puts a spoon in her hand to taste. Then, at the stove, back turned: "My father wants me at the policeman's ball." Leta laughs until she sees Tess is not laughing.
 3. Korede arrives for dinner and is put to work laying the table. He hears it second-hand and stops with a fork in each hand: the chief, every commander, Kain's people, an open bar, and she has a ticket to the room they all talk in.
 4. Leta comes round to it slower, eating standing up. She does not like Tess on that man's arm. She likes not knowing less. "Go. Don't talk. Listen."
 5. THE SCRAMBLE. Tess has ignored him for days and just deleted the voicemail; now she has to say yes without it looking like anything. She drafts the text out loud, pacing with the phone, and the other two veto each one from the table: too nice, too sudden, since when do you say "lovely". What she sends in the end is three words about whether there is food.
-6. He answers in seconds: wonderful, and who is she bringing. Tess looks at Leta. Leta: not into a room full of the men who kettle her. They both look at Korede, mid-mouthful. Korede: "I don't own a suit."
+6. (Joe's lines, 2026-12-30, B-0390.) The sticking point is the plus-one. Tess: "No... I don't want... my dad doesn't know about..." and she points to herself and Leta. Korede blurts: "I'll go."
 
 ### Move 15: the policeman's ball — PROPOSED, laid out by Claude 2026-12-30, not ratified
 

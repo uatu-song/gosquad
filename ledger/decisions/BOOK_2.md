@@ -802,3 +802,12 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Ben is just not working the detail at the ball. His taking the security job in move 14 is not affected.
 
 **Filed:** ARCS:CHR-BEN; amends B-0388
+
+## 2026-12-30: Dinner: Tess's father doesn't know about her and Leta; Korede blurts I'll go (B-0390)
+
+**Joe, verbatim:** ""No... I don't want... my dad doesn't know about..." points to herself and Leta.
+"I'll go." Korede blurts."
+
+**Ruled:** How Korede ends up as her date: Tess balks, "No... I don't want... my dad doesn't know about..." and points to herself and Leta. Korede blurts "I'll go." (So Tess and Leta are together, and Chief Whitford does not know.)
+
+**Filed:** REL:CHR-TESS+CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-TESS
