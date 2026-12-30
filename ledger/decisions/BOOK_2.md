@@ -171,3 +171,19 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** The debate scene is written with care to drop characteristics of each member through their behaviors, not just their words. Beats are outlined like a Larry David Curb script (what happens and who takes which side, no dialogue lines); the dialogue itself is written during prose writing. Beats proposed in BEATS_FEAR_RESPONSE.md, not yet ratified.
 
 **Filed:** CHAPTERS:CH-2-03; amends B-0292
+
+## 2026-12-30: Chapter 2 ending (B-0296)
+
+**Joe, verbatim:** "Korede can be showing Leta the views counter at the end of chapter 2. So part of the team dynamic should be Ben complaining that the line between vigilante team and street gang starts to blur when they're beating up cops that are actually finally doing their jobs. The enemy should be made to be the police against its citizens, Tess's father being the police chief should get a mention, and how he's in bed with Kain, who should be dead but is on TV (check his appearance on TV after the final battle in book 1 for presidency candidacy mentions). "Remember how he got almost as tall as this building before we dropped a mini black hole on him?" Something that reads as obvious recapping of book 1 but in a way that's funny and something that one of them, maybe Ahdia, would say"
+
+**Ruled:** At the end of chapter 2 Korede can be showing Leta the views counter (a million views).
+
+**Filed:** CHAPTERS:CH-2-02, ARCS:CHR-KOREDE, ARCS:CHR-LETA
+
+## 2026-12-30: The debate scene: Ben's complaint, the enemy, the chief, Kain, the recap joke (B-0297)
+
+**Joe, verbatim:** "Korede can be showing Leta the views counter at the end of chapter 2. So part of the team dynamic should be Ben complaining that the line between vigilante team and street gang starts to blur when they're beating up cops that are actually finally doing their jobs. The enemy should be made to be the police against its citizens, Tess's father being the police chief should get a mention, and how he's in bed with Kain, who should be dead but is on TV (check his appearance on TV after the final battle in book 1 for presidency candidacy mentions). "Remember how he got almost as tall as this building before we dropped a mini black hole on him?" Something that reads as obvious recapping of book 1 but in a way that's funny and something that one of them, maybe Ahdia, would say"
+
+**Ruled:** In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?'
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-BEN, ARCS:CHR-TESS, ARCS:CHR-KAIN, ARCS:CHR-AHDIA; amends B-0292

@@ -29,7 +29,7 @@ Seen from Korede. He never sees Ahdia or any palm press; the squad simply has po
 7. A voice above is calling it, and they move before the words finish.
 8. The kettle breaks. The marchers pour out.
 9. The squad is already leaving, with no speech and no pose.
-10. Korede checks his stream. A million views. Cut.
+10. Korede checks his stream. A million views. He is showing Leta the counter. Cut. (Leta added by Joe 2026-12-30.)
 
 ## Chapter 3 (the early Firas flashback) — codified on Joe's word 2026-12-29, B-0235
 
@@ -69,14 +69,15 @@ Joe: "written with care to drop characteristics of each member through their beh
 1. THE MCC, ROOF. Cut from the counter to a hard arrival: five people who were in a street a second ago are standing inside a horseshoe of monitors. Ahdia is already back in the chair. Tess is already on her phone. The argument is mid-sentence; it started before they landed.
 2. Ben has not taken his mask off. He is counting heads and comes up one short, and assumes Victor peeled off on his own. He starts a debrief nobody asked for. His point comes out as tactics first: riot shields and batons, no guns, and they went through that line like it wasn't there.
 3. OUT ONTO THE ROOF. They walk. The suits come off in pieces, each person their own way. Ben undoes his old vest first, then the black armor under it, every strap in order, and carries it folded. Leah is hopping, unlacing boots as she goes, pads under one arm. Tess unzips one-handed without looking up from the phone, hood still up. Ruth unbuckles the harness she rebuilt herself and hangs it over her shoulder like a stethoscope.
-4. Ben gets to what he means. For once the cops were doing the job: there were windows going in two blocks back, and that line was there to stop a neighborhood getting wrecked. And the squad didn't beat them. Ahdia did, forty times in four minutes, and nobody on that line could even see her.
-5. Tess, without looking up, reads him numbers off the stream: how many people were watching the pile. She has not said that she knows exactly how police think. She turns the phone around to show him the kid at the bottom of it.
+4. Ben gets to what he means (Joe): the line between a vigilante team and a street gang starts to blur when they are beating up cops who are, for once, actually doing their jobs. And the squad didn't beat them. Ahdia did, and nobody on that line could even see her.
+5. Tess, without looking up, reads him numbers off the stream: how many people were watching the pile. She turns the phone around to show him the kid at the bottom of it. Her side, and Ruth's (Joe): the enemy here is the police turned against its own citizens.
 6. Ruth takes Tess's side as a doctor. While she argues she is working: she turns Leah's wrist over, presses along Ben's ribs until he flinches and denies it, tells Tess to follow her finger. She says what a pile like that does to a chest and how long a person has. She checks everyone who was in the street. Ahdia was not in the street, so nobody checks Ahdia.
 7. INTO THE PENTHOUSE, still going. Leah goes straight to the kitchen because she lives here, then remembers she is a guest and starts feeding everybody instead. She wants both of them to be right: the kid mattered, and some of those cops order from her every morning. Nobody is persuaded. Tess takes the corner of the couch, knees up. Ben stays standing. Ruth will not sit until she has finished looking everyone over.
 8. The powers get said out loud, as ammunition. Somebody says what the button does: a light on Ahdia's board, and then she is there and gone before anyone can see it. Somebody says the cops never had a chance against a person who can stop the clock. Somebody says what each of those costs her. They talk about her the way people talk about equipment, with her standing in the room.
-9. Ahdia keeps it light the whole way through. She has a gas-station drink and a joke for every turn, and she makes herself the punchline before anyone can make her the subject. It works. Nobody looks at her for longer than the joke lasts.
-10. Leah has checked her phone three times and put it face down each time. The fourth time it rings. It is Victor, from holding. He marched as a civilian and got swept up with the marchers. The argument about whether the cops were doing their jobs stops, because the cops have one of theirs. Everyone talks at once about bail.
-11. In the noise, Ahdia's door closes. Nobody sees her go.
+9. Tess's father comes up (Joe): he is the police chief, and he is in bed with Kain. And Kain should be dead, but he is on TV. Ahdia, or one of them, gets the funny recap (Joe's sample, wording his): "Remember how he got almost as tall as this building before we dropped a mini black hole on him?" It plays as a joke and it catches a new reader up on Book 1. (Book 1 pages: Kain grew to forty feet and folded into a singularity, 27:53, 28:5, 28:141-159; afterward he tells a press conference it was criminals impersonating him, 30:243-247 and 30:365-375, with no mention of running for anything.)
+10. Ahdia keeps it light the whole way through. She has a gas-station drink and a joke for every turn, and she makes herself the punchline before anyone can make her the subject. It works. Nobody looks at her for longer than the joke lasts.
+11. Leah has checked her phone three times and put it face down each time. The fourth time it rings. It is Victor, from holding. He marched as a civilian and got swept up with the marchers. The argument about whether the cops were doing their jobs stops, because the cops have one of theirs. Everyone talks at once about bail.
+12. In the noise, Ahdia's door closes. Nobody sees her go.
 
 ## Chapter 4 (move 2, present day) — scene set by Joe 2026-12-29; shots NOT laid out yet
 
