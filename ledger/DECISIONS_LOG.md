@@ -1756,3 +1756,13 @@ Claude's chapter 2 shot 6 had guns clicking on nothing.
 **Joe, verbatim:** "Guns wouldn't be issued during a riot"
 
 **Coded:** BOOKS B-0231.
+
+## 2026-12-29 (evening): Group codified rulings by category
+
+Claude had reported the evening's rulings as a list of B-numbers.
+
+**Joe, verbatim:** "this coding system doesn't make sense to me. It's just a bunch of numbers. You need to group by category."
+
+Earlier, same evening: "Codify as we ratify. I forgot ch1"
+
+**Done:** the evening's rulings (B-0218 to B-0231) were also filed under their categories: characters, character arcs, powers, items, organizations, chapters, mechanics. From here on each ratified point goes to its category ledger in the same turn, and reports to Joe are grouped by category with plain names.
