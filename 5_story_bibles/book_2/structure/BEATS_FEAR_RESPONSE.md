@@ -403,13 +403,13 @@ Joe's pieces kept (B-0413, B-0415): Victor infiltrates, Ben creates a diversion,
 
 1. The tip from nobody. They try Ahdia. Nothing. They go without her.
 2. THE DEPOT GATE. Ben's diversion: he walks up bare-faced, the man from the Fake news clip, demanding to know who is in there, loudly and at length. Every guard comes to look. The cameras go to snow; we never see Tess do it.
-3. Victor goes in over the roof in the old suit, looking for one woman, and drops into a floor full of them: a hundred people in zip ties. He finds Leah. She cannot stand.
+3. SMOKE BOMBS AND INFRARED, their trademark move (Joe 2026-12-30, B-0423). Canisters through the roof lights; the depot fills grey in seconds. No one sees them (Joe): not the guards, not the people on the floor. Victor comes down through it in the old suit, visor on infrared, looking for one heat shape and finding a hundred, all in zip ties. He finds Leah. She cannot stand, and she cannot see who has her.
 3a. JOE'S LINES (2026-12-30, B-0422), when he finds her:
    "Victor?" Leah manages.
    "Sable," he says before kissing her long and deep. "Crimson Sable."
    She is equal parts relieved and breathless as she says, "Really? That's your line?"
-4. He cannot carry one out past ninety-nine. He cuts her ties, then the next person's, and hands that person the knife. The doors go up from the inside.
-5. They come out into the street with their phones already up. The counter from chapter 2 runs again, on a hundred screens at once: the depot, the ties, the concrete. Nobody had to be asked to film it.
+4. He cannot carry one out past ninety-nine. In the smoke he cuts her ties, then the next person's, and puts the knife in that person's hand. Nobody sees who did it. The doors go up from the inside.
+5. They come out of the smoke into the street with their phones already up. Nobody filmed a rescuer, because nobody saw one. The counter from chapter 2 runs again, on a hundred screens at once: the depot, the ties, the concrete. Nobody had to be asked to film it.
 6. ROOFTOPS. Victor carrying her; she is not running anything for a long time. He starts in on the two of them and she cuts across it: this is what she meant. This, right here. He keeps carrying her.
 7. THE PENTHOUSE. Ruth, hands on the knee, gives it to her straight: months. Leah is out. Ahdia's door is shut, ten feet away.
 8. MORNING. The chief cannot explain the depot, and does not try for long. Kain at a podium, grave: the police have failed this city. His foundation's security will assist until order is restored. By evening the outfit's jackets are on every corner, and the chief is standing next to him, nodding.

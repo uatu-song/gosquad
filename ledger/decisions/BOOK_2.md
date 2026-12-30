@@ -1061,3 +1061,11 @@ She is equal parts relieved and breathless as she says, "Really? That's your lin
 **Ruled:** When Victor reaches Leah in the rescue: "Victor?" Leah manages. "Sable," he says before kissing her long and deep. "Crimson Sable." She is equal parts relieved and breathless as she says, "Really? That's your line?" (Joe's own wording; placed by Claude at the moment he finds her.)
 
 **Filed:** REL:CHR-LEAH+CHR-VICTOR, ARCS:CHR-VICTOR
+
+## 2026-12-30: Move 18: smoke bombs and infrared; no one sees them (B-0423)
+
+**Joe, verbatim:** "They use smoke bombs and infrared, their trademark move. No one sees them."
+
+**Ruled:** In the rescue the squad use smoke bombs and infrared, their trademark move. No one sees them.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-LEAH; amends B-0413
