@@ -1085,3 +1085,12 @@ She is equal parts relieved and breathless as she says, "Really? That's your lin
 **Ruled:** After her line Victor smiles, and Leah only sees it after he slides her visor onto her head. (So he brought her visor into the smoke.)
 
 **Filed:** REL:CHR-LEAH+CHR-VICTOR; amends B-0424
+
+## 2026-12-30: Move 18: Victor's comeback, Battle-Leah and Victory Man (B-0426)
+
+**Joe, verbatim:** ""The codename sucks."
+Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I should change it to Victory Man or something.""
+
+**Ruled:** After her codename line, visor on her head, Victor says with a grin: "Oh, okay Battle-Leah. Maybe I should change it to Victory Man or something." (Joe quotes her line here as "The codename sucks."; B-0424 has "That codename sucks."; not settled which.)
+
+**Filed:** REL:CHR-LEAH+CHR-VICTOR; amends B-0425
