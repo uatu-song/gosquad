@@ -301,3 +301,14 @@ Content from Joe (B-0269); wording Claude's, approved by number. Item 23 (cuttin
 
 > “I don’t know. Maybe? CADENS has been studying Temporalists for decades.”
 
+
+### 28. Chapter 15, line 131, one clause added (Joe: say it plainly; "behind one man by a large margin" is his phrase)
+
+**Before**
+
+> “I don’t know. Maybe? CADENS has been studying Temporalists for decades.”
+
+**After**
+
+> “I don’t know. Maybe? CADENS has been studying Temporalists for decades, and we’re still behind one man by a large margin.”
+
