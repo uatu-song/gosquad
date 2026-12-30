@@ -1678,3 +1678,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Move 20 (Eidolon takes Ruth inside CADENS; ten shots) is ratified as laid out. Ryu's and Ruth's lines there are Joe's to give when it is time. Claude's holding picks inside stay marked.
 
 **Filed:** ARCS:CHR-RUTH, CHAPTERS:CH-2-20
+
+## 2026-12-30: Move 19: the drone does not head back alone; it teleports Tess away on her order (B-0514)
+
+**Joe, verbatim:** "Well, then take back your doing. that complicates things unnecessarily. Instead of leaving her behind, just have it teleport her somewhere with her order."
+
+**Ruled:** Claude's shot at the end of move 19 (the drone heads back toward CADENS before Tess tells it to and leaves her behind) is taken back: it complicates things unnecessarily. Instead the drone teleports Tess somewhere on her order and stays with her. So it is with Tess, not Ruth, through move 20, and with her at move 21.
+
+**Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-19, MECHANICS:MEC-FAERIS-TELEPORT; amends B-0469
