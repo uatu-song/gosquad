@@ -3156,10 +3156,13 @@ code	thing	concept	source	what	with	story time	tells of
 190-16.2.b00.230.002	CADENS staff	Body	move 20 8a	screams and moans, distant, deep in the infection		T5.2100.176	
 210-P1.2.b00.500.002	Tess's own FAERIS drone	Relationship	move 20 8a	it protects her	Tess Whitford	T5.2100.176	
 100-19.2.b00.500.034	Tess Whitford	Relationship	move 20 8a	it protects her	Tess's own FAERIS drone	T5.2100.176	
+100-19.2.b00.500.035	Tess Whitford	Relationship	move 20 8a	a glimpse, one way	Dr. Jericho	T5.2100.176	
+100-22.2.b00.500.003	Dr. Jericho	Relationship	move 20 8a	a glimpse, one way	Tess Whitford	T5.2100.176	
 100-19.2.b00.600.038	Tess Whitford	Acts	move 20 8a	arrive	Tess's own FAERIS drone	T5.2100.176	
 210-P1.2.b00.600.005	Tess's own FAERIS drone	Acts	move 20 8a	arrive	Tess Whitford	T5.2100.176	
 210-P1.2.b00.600.006	Tess's own FAERIS drone	Acts	move 20 8a	turns on the spot, detects Eidolon, takes Tess home before she can be infected		T5.2100.176	
 100-19.2.b00.600.039	Tess Whitford	Acts	move 20 8a	gone before she has taken a step		T5.2100.176	
+100-22.2.b00.600.006	Dr. Jericho	Acts	move 20 8a	does something he did not expect Tess to see, not said what		T5.2100.176	
 440-5.2.b00.610.005	CADENS corridors	Used	move 20 8a	the same corridor, empty		T5.2100.176	
 440-2.2.b00.610.004	The CADENS facility as a whole	Used	move 20 8a			T5.2100.176	
 520-5.2.b00.610.011	CADENS	Used	move 20 8a			T5.2100.176	
@@ -3171,15 +3174,20 @@ code	thing	concept	source	what	with	story time	tells of
 710-P87.2.b00.610.003	Tess's FAERIS keeps watch over Ruth	Used	move 20 8a	too late for Ruth		T5.2100.176	
 730-P2.2.b00.610.006	Eidolon's fear amplification	Used	move 20 8a			T5.2100.176	
 720-P25.2.b00.610.003	Eidolon is already inside CADENS, influenced by Jericho	Used	move 20 8a	heard through the building		T5.2100.176	
+720-P38.2.b00.610.001	What Tess glimpses Jericho doing at CADENS	Used	move 20 8a			T5.2100.176	
+440-P2.2.b00.610.007	The glass-sided lab where Jericho works	Used	move 20 8a	seen through the glass		T5.2100.176	
 100-19.2.b00.620.008	Tess Whitford	Knows	move 20 8a	not what the drone is reading		T5.2100.176	
 100-19.2.b00.620.009	Tess Whitford	Knows	move 20 8a	the sound of it, not what it is		T5.2100.176	
+100-19.2.b00.620.010	Tess Whitford	Knows	move 20 8a	saw Jericho, and it means nothing to her		T5.2100.176	
 710-P120.2.b00.630.001	The FAERIS recording of Eidolon teaches the team about it	Setup planted	move 20 8a	"The drone turns on the spot, reading something Tess cannot see" (named by Joe)		T5.2100.176	
+720-P38.2.b00.630.001	What Tess glimpses Jericho doing at CADENS	Setup planted	move 20 8a	"She glimpses Jericho doing something" (named by Joe)		T5.2100.176	
 710-P119.2.b00.635.001	Tess takes her drone off Ruth, then realizes she failed her	Setup returns	move 20 8a	"Ruth is already gone" (reader's pick)		T5.2100.176	
 720-P25.2.b00.640.002	Eidolon is already inside CADENS, influenced by Jericho	Pays off	move 20 8a	"Distant screams and moans from people deep in the throes of the infection" (reader's pick)		T5.2100.176	
 830-9.2.b00.650.002	Sound words	Occurs	move 20 8a	Distant screams and moans		T5.2100.176	
+830-15.2.b00.650.019	Foreshadowing	Occurs	move 20 8a	something that he didn't expect her to see		T5.2100.176	
 830-14.2.b00.650.027	Dramatic irony (the reader knows more than a character)	Occurs	move 20 8a	reading something Tess cannot see		T5.2100.176	
 830-4.2.b00.650.052	Irony (words or situation)	Occurs	move 20 8a	Ruth is already gone		T5.2100.176	
-920-P167.2.b00.650.001	Event: Tess and her FAERIS reach CADENS after Ruth is gone; it detects Eidolon, records it and takes Tess home	Occurs	move 20 8a		Tess Whitford, CADENS staff	T5.2100.176	
+920-P167.2.b00.650.001	Event: Tess and her FAERIS reach CADENS after Ruth is gone; it detects Eidolon, records it and takes Tess home	Occurs	move 20 8a		Tess Whitford, CADENS staff, Dr. Jericho	T5.2100.176	
 910-1.2.b00.700.048	The story clock	Time	move 20 8a	moments later		T5.2100.176	
 190-16.2.b00.800.001	CADENS staff	Theme	move 20 8a	the whole building is in it now	Fear response: fight, flight or freeze as fuel	T5.2100.176	
 810-P1.2.b00.800.014	Fear response: fight, flight or freeze as fuel	Theme	move 20 8a	the whole building is in it now	CADENS staff	T5.2100.176	
@@ -3256,7 +3264,7 @@ code	thing	concept	source	what	with	story time	tells of
 410-1.2.b00.610.004	Caledonia	Used	tearing 7			T5.0000.000~2000.005	
 710-P6.2.b00.610.008	The tearing: Eidolon's origin	Used	tearing 7			T5.0000.000~2000.005	
 750-P8.2.b00.630.001	Every dog barking	Setup planted	tearing 7	"every dog starts barking at once"		T5.0000.000~2000.005	
-830-15.2.b00.650.019	Foreshadowing	Occurs	tearing 7	every dog starts barking at once		T5.0000.000~2000.005	
+830-15.2.b00.650.020	Foreshadowing	Occurs	tearing 7	every dog starts barking at once		T5.0000.000~2000.005	
 180-12.2.b00.120.004	Cosmic beings	In this class	tearing 8		Bellatrix	T5.0000.000~2000.005	
 195-8.2.b00.600.003	Bellatrix	Acts	tearing 8	keeps one thread, the dark one		T5.0000.000~2000.005	
 195-P4.2.b00.600.005	Eidolon	Acts	tearing 8	strains after the others		T5.0000.000~2000.005	
@@ -4987,9 +4995,12 @@ code	thing	concept	source	what	with	story time	tells of
 520-5.2.r19.900.038	CADENS	Ruled	B-0517, changed in part by B-0518	The FAERIS teleports Tess away from the garage before she wants to leave, because it is concerned about Ruth. Back to CADENS HQ, but Ruth is already gone. There FAERIS detects Eidolon and, before Tess can be infected, teleports her home. SETUP: they now have a FAERIS recording and analysis of Eidolon. PAYOFF: this is how the team learns more about Eidolon (where is not placed). Replaces Claude's reading in B-0514 and B-0515 that the drone only moves on her order at the end of move 19.	Tess Whitford, Eidolon, Translocation (FAERIS), Ruth Carter, The Go Squad, FAERIS, The FAERIS recording and analysis of Eidolon		
 210-2.2.r19.900.028	FAERIS	Ruled	B-0517, changed in part by B-0518	The FAERIS teleports Tess away from the garage before she wants to leave, because it is concerned about Ruth. Back to CADENS HQ, but Ruth is already gone. There FAERIS detects Eidolon and, before Tess can be infected, teleports her home. SETUP: they now have a FAERIS recording and analysis of Eidolon. PAYOFF: this is how the team learns more about Eidolon (where is not placed). Replaces Claude's reading in B-0514 and B-0515 that the drone only moves on her order at the end of move 19.	Tess Whitford, Eidolon, Translocation (FAERIS), Ruth Carter, The Go Squad, CADENS, The FAERIS recording and analysis of Eidolon		
 330-P17.2.r19.900.001	The FAERIS recording and analysis of Eidolon	Ruled	B-0517, changed in part by B-0518	The FAERIS teleports Tess away from the garage before she wants to leave, because it is concerned about Ruth. Back to CADENS HQ, but Ruth is already gone. There FAERIS detects Eidolon and, before Tess can be infected, teleports her home. SETUP: they now have a FAERIS recording and analysis of Eidolon. PAYOFF: this is how the team learns more about Eidolon (where is not placed). Replaces Claude's reading in B-0514 and B-0515 that the drone only moves on her order at the end of move 19.	Tess Whitford, Eidolon, Translocation (FAERIS), Ruth Carter, The Go Squad, CADENS, FAERIS		
-100-19.2.r20.900.075	Tess Whitford	Ruled	B-0518	When the drone brings Tess back to CADENS she returns to an almost horror movie scene: distant screams and moans from people deep in the throes of the infection.	Eidolon, CADENS		
-195-P4.2.r20.900.050	Eidolon	Ruled	B-0518	When the drone brings Tess back to CADENS she returns to an almost horror movie scene: distant screams and moans from people deep in the throes of the infection.	Tess Whitford, CADENS		
-520-5.2.r20.900.039	CADENS	Ruled	B-0518	When the drone brings Tess back to CADENS she returns to an almost horror movie scene: distant screams and moans from people deep in the throes of the infection.	Tess Whitford, Eidolon		
+100-19.2.r20.900.075	Tess Whitford	Ruled	B-0518, changed in part by B-0519	When the drone brings Tess back to CADENS she returns to an almost horror movie scene: distant screams and moans from people deep in the throes of the infection.	Eidolon, CADENS		
+195-P4.2.r20.900.050	Eidolon	Ruled	B-0518, changed in part by B-0519	When the drone brings Tess back to CADENS she returns to an almost horror movie scene: distant screams and moans from people deep in the throes of the infection.	Tess Whitford, CADENS		
+520-5.2.r20.900.039	CADENS	Ruled	B-0518, changed in part by B-0519	When the drone brings Tess back to CADENS she returns to an almost horror movie scene: distant screams and moans from people deep in the throes of the infection.	Tess Whitford, Eidolon		
+100-19.2.r20.900.076	Tess Whitford	Ruled	B-0519	SETUP: back at CADENS, Tess glimpses Jericho doing something that he did not expect her to see, but which means nothing to her. What he is doing is not given. PAYOFF: not named yet.	Dr. Jericho, CADENS		
+100-22.2.r20.900.029	Dr. Jericho	Ruled	B-0519	SETUP: back at CADENS, Tess glimpses Jericho doing something that he did not expect her to see, but which means nothing to her. What he is doing is not given. PAYOFF: not named yet.	Tess Whitford, CADENS		
+520-5.2.r20.900.040	CADENS	Ruled	B-0519	SETUP: back at CADENS, Tess glimpses Jericho doing something that he did not expect her to see, but which means nothing to her. What he is doing is not given. PAYOFF: not named yet.	Tess Whitford, Dr. Jericho		
 100-12.2.r00.900.075	Ahdia Bacchus	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	CR-7, Dr. Ryu Matsuda		
 230-4.2.r00.900.011	CR-7	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, Dr. Ryu Matsuda		
 100-66.2.r00.900.032	Dr. Ryu Matsuda	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, CR-7		
@@ -5001,16 +5012,16 @@ code	thing	concept	source	what	with	story time	tells of
 195-8.2.r00.900.013	Bellatrix	Ruled	AR-0817, series	Returns as Geneva to remake the world for her children, and fails with each utopia.	Geneva Windrow		
 100-P6.2.r00.900.036	Geneva Windrow	Ruled	AR-0817, series	Returns as Geneva to remake the world for her children, and fails with each utopia.	Bellatrix		
 180-12.2.r00.900.013	Cosmic beings	Ruled	AR-0817, series	Returns as Geneva to remake the world for her children, and fails with each utopia.	Bellatrix		
-100-22.2.r00.900.029	Dr. Jericho	Ruled	AR-0818, series	Grand, self-serving ambition: to rule Earth, perhaps to usurp the Conclave.	The Conclave		
+100-22.2.r00.900.030	Dr. Jericho	Ruled	AR-0818, series	Grand, self-serving ambition: to rule Earth, perhaps to usurp the Conclave.	The Conclave		
 530-P1.2.r00.900.001	The Conclave	Ruled	AR-0818, series	Grand, self-serving ambition: to rule Earth, perhaps to usurp the Conclave.	Dr. Jericho		
 100-P1.2.r00.900.046	Korede Owolowo	Ruled	AR-0821	Not on the Go Squad yet; barely present unless the plot turns on him.	The Go Squad		
 510-1.2.r00.900.077	The Go Squad	Ruled	AR-0821	Not on the Go Squad yet; barely present unless the plot turns on him.	Korede Owolowo		
 100-P6.2.r00.900.037	Geneva Windrow	Ruled	CF-0737, series	A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27	Ahdia Bacchus		
 100-12.2.r00.900.077	Ahdia Bacchus	Ruled	CF-0737, series	A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27	Geneva Windrow		
-100-22.2.r00.900.030	Dr. Jericho	Ruled	CF-0753, series	The Dr. Doom of this universe: grand ambition, wants to rule Earth, may usurp the Conclave.	The Conclave		
+100-22.2.r00.900.031	Dr. Jericho	Ruled	CF-0753, series	The Dr. Doom of this universe: grand ambition, wants to rule Earth, may usurp the Conclave.	The Conclave		
 530-P1.2.r00.900.002	The Conclave	Ruled	CF-0753, series	The Dr. Doom of this universe: grand ambition, wants to rule Earth, may usurp the Conclave.	Dr. Jericho		
-100-22.2.r00.900.031	Dr. Jericho	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	CADENS, FAERIS, THE POLICE, everything, Geneva Windrow		
-520-5.2.r00.900.040	CADENS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow		
+100-22.2.r00.900.032	Dr. Jericho	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	CADENS, FAERIS, THE POLICE, everything, Geneva Windrow		
+520-5.2.r00.900.041	CADENS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow		
 210-2.2.r00.900.029	FAERIS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow		
 180-1.2.r00.900.067	THE POLICE, everything	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, FAERIS, Geneva Windrow		
 100-P6.2.r00.900.038	Geneva Windrow	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, FAERIS, THE POLICE, everything		
@@ -5073,17 +5084,17 @@ code	thing	concept	source	what	with	story time	tells of
 210-2.2.r00.900.031	FAERIS	Ruled	MC-0002, series	In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power.	Translocation (FAERIS), Ahdia Bacchus, The MCC		
 440-P1.2.r00.900.007	The MCC	Ruled	MC-0002, series	In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power.	Translocation (FAERIS), Ahdia Bacchus, FAERIS		
 610-5.2.r00.900.013	Translocation (FAERIS)	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Dr. Jericho, CADENS, FAERIS, THE POLICE, everything, Geneva Windrow		
-100-22.2.r00.900.032	Dr. Jericho	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), CADENS, FAERIS, THE POLICE, everything, Geneva Windrow		
-520-5.2.r00.900.041	CADENS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow		
+100-22.2.r00.900.033	Dr. Jericho	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), CADENS, FAERIS, THE POLICE, everything, Geneva Windrow		
+520-5.2.r00.900.042	CADENS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow		
 210-2.2.r00.900.032	FAERIS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow		
 180-1.2.r00.900.068	THE POLICE, everything	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow		
 100-P6.2.r00.900.041	Geneva Windrow	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, THE POLICE, everything		
 610-5.2.r00.900.014	Translocation (FAERIS)	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	CADENS, FAERIS, Dr. Ryu Matsuda		
-520-5.2.r00.900.042	CADENS	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda		
+520-5.2.r00.900.043	CADENS	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda		
 210-2.2.r00.900.033	FAERIS	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), CADENS, Dr. Ryu Matsuda		
 100-66.2.r00.900.035	Dr. Ryu Matsuda	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), CADENS, FAERIS		
 320-5.2.r00.900.003	The Hyper Seed	Ruled	MC-0005, series	The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader.	CADENS		
-520-5.2.r00.900.043	CADENS	Ruled	MC-0005, series	The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader.	The Hyper Seed		
+520-5.2.r00.900.044	CADENS	Ruled	MC-0005, series	The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader.	The Hyper Seed		
 320-5.2.r00.900.004	The Hyper Seed	Ruled	MC-0007, series	Direction: a time crystal, more than a space magic rock.			
 320-5.2.r00.900.005	The Hyper Seed	Ruled	MC-0008, series	A time crystal plus a property the Conclave adds. Which property is open.	The Conclave		
 530-P1.2.r00.900.005	The Conclave	Ruled	MC-0008, series	A time crystal plus a property the Conclave adds. Which property is open.	The Hyper Seed		
@@ -5161,14 +5172,14 @@ code	thing	concept	source	what	with	story time	tells of
 530-P1.2.r00.900.008	The Conclave	Ruled	OG-0013, series	Naima's return is against its wishes and puts its findings at risk.	Naima Bacchus		
 100-11.2.r00.900.008	Naima Bacchus	Ruled	OG-0013, series	Naima's return is against its wishes and puts its findings at risk.	The Conclave		
 530-P1.2.r00.900.009	The Conclave	Ruled	OG-0014, series	Jericho may aim to usurp it.	Dr. Jericho		
-100-22.2.r00.900.033	Dr. Jericho	Ruled	OG-0014, series	Jericho may aim to usurp it.	The Conclave		
+100-22.2.r00.900.034	Dr. Jericho	Ruled	OG-0014, series	Jericho may aim to usurp it.	The Conclave		
 530-P1.2.r00.900.010	The Conclave	Ruled	OG-0015, series	Bellatrix wants the conditions for a Conclave to emerge on Earth.	Bellatrix		
 195-8.2.r00.900.025	Bellatrix	Ruled	OG-0015, series	Bellatrix wants the conditions for a Conclave to emerge on Earth.	The Conclave		
 180-12.2.r00.900.025	Cosmic beings	Ruled	OG-0015, series	Bellatrix wants the conditions for a Conclave to emerge on Earth.	Bellatrix		
-520-5.2.r00.900.044	CADENS	Ruled	OG-0016, series	Jericho becomes chief science officer.	Dr. Jericho, THE POLICE, everything		
-100-22.2.r00.900.034	Dr. Jericho	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, THE POLICE, everything		
+520-5.2.r00.900.045	CADENS	Ruled	OG-0016, series	Jericho becomes chief science officer.	Dr. Jericho, THE POLICE, everything		
+100-22.2.r00.900.035	Dr. Jericho	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, THE POLICE, everything		
 180-1.2.r00.900.069	THE POLICE, everything	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, Dr. Jericho		
-520-5.2.r00.900.045	CADENS	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	The Hyper Seed		
+520-5.2.r00.900.046	CADENS	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	The Hyper Seed		
 320-5.2.r00.900.010	The Hyper Seed	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	CADENS		
 510-1.2.r00.900.079	The Go Squad	Ruled	OG-0018, series	Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware.	Ahdia Bacchus, The MCC		
 100-12.2.r00.900.093	Ahdia Bacchus	Ruled	OG-0018, series	Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware.	The Go Squad, The MCC		
@@ -5204,7 +5215,7 @@ code	thing	concept	source	what	with	story time	tells of
 210-2.2.r00.900.035	FAERIS	Ruled	PW-0001, series	She does not teleport herself. FAERIS moves her.	Ahdia Bacchus, Translocation (FAERIS)		
 100-12.2.r00.900.100	Ahdia Bacchus	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Time power, CADENS		
 610-1.2.r00.900.004	Time power	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Ahdia Bacchus, CADENS		
-520-5.2.r00.900.046	CADENS	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Ahdia Bacchus, Time power		
+520-5.2.r00.900.047	CADENS	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Ahdia Bacchus, Time power		
 100-12.2.r00.900.101	Ahdia Bacchus	Ruled	PW-0003, series	In Book 2 she keeps using it and hides it better.	Time power		
 610-1.2.r00.900.005	Time power	Ruled	PW-0003, series	In Book 2 she keeps using it and hides it better.	Ahdia Bacchus		
 100-P9.2.r00.900.004	Diana (Ahdia Prime)	Ruled	PW-0004, series	Far better control of the same powers than Ahdia-5.	Time power, Ahdia Bacchus		
@@ -5226,7 +5237,7 @@ code	thing	concept	source	what	with	story time	tells of
 720-27.2.r00.900.007	Kain has copies of himself	Ruled	PW-0009, series	Countless clone decoys of himself.	Harding Kain		
 180-13.2.r00.900.007	Kain's copies	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain has copies of himself		
 180-4.2.r00.900.015	TRIOMF and what Kain runs through it, everything	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain's copies		
-100-19.2.r00.900.076	Tess Whitford	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Translocation (FAERIS), FAERIS		
+100-19.2.r00.900.077	Tess Whitford	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Translocation (FAERIS), FAERIS		
 610-5.2.r00.900.016	Translocation (FAERIS)	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, FAERIS		
 210-2.2.r00.900.036	FAERIS	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, Translocation (FAERIS)		
 100-20.2.r00.900.044	Victor Hernandez	Ruled	PW-0040, series	Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him.	Ahdia caused the squad's "powers", Crimson Sable's rebar staff		
@@ -5298,7 +5309,7 @@ code	thing	concept	source	what	with	story time	tells of
 920-P22.2.r00.900.001	Event: Ours: Diana lets Geneva die and stops Ahdia from going back	Ruled	TM-0009, series	Ours. Diana lets Geneva die and stops Ahdia-5 from going back.	Ahdia Bacchus, Geneva Windrow, Diana (Ahdia Prime)	T5.2010.095	
 100-12.2.r00.900.115	Ahdia Bacchus	Ruled	TM-0011, series	A timeline is erased the moment Ahdia jumps from it.			
 100-10.2.r00.900.013	Faraz Bacchus	Ruled	TM-0012, series	In every timeline it is Faraz, as Jericho, who has Geneva shot.	Dr. Jericho, Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline	T0.2010.100	
-100-22.2.r00.900.035	Dr. Jericho	Ruled	TM-0012, series	In every timeline it is Faraz, as Jericho, who has Geneva shot.	Faraz Bacchus, Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline	T0.2010.100	
+100-22.2.r00.900.036	Dr. Jericho	Ruled	TM-0012, series	In every timeline it is Faraz, as Jericho, who has Geneva shot.	Faraz Bacchus, Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline	T0.2010.100	
 100-P6.2.r00.900.052	Geneva Windrow	Ruled	TM-0012, series	In every timeline it is Faraz, as Jericho, who has Geneva shot.	Faraz Bacchus, Dr. Jericho, Event: Faraz, as Jericho, has Geneva shot, in every timeline	T0.2010.100	
 920-P11.2.r00.900.002	Event: Faraz, as Jericho, has Geneva shot, in every timeline	Ruled	TM-0012, series	In every timeline it is Faraz, as Jericho, who has Geneva shot.	Faraz Bacchus, Dr. Jericho, Geneva Windrow	T0.2010.100	
 100-12.2.r00.900.116	Ahdia Bacchus	Ruled	TM-0013, series	Ahdia bonds with the Seed in every timeline.	The Hyper Seed, Event: Ahdia bonds with the Seed, in every timeline	T0.1110.120	
@@ -5330,7 +5341,7 @@ code	thing	concept	source	what	with	story time	tells of
 720-P6.2.r00.900.001	Ahdia power is live	Ruled	K-0494	TEAM: knows. The team knows her power is live. Punch #12.			
 720-P6.2.r00.900.002	Ahdia power is live	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	The Hyper Seed, CADENS		
 320-5.2.r00.900.014	The Hyper Seed	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	Ahdia power is live, CADENS		
-520-5.2.r00.900.047	CADENS	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	Ahdia power is live, The Hyper Seed		
+520-5.2.r00.900.048	CADENS	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	Ahdia power is live, The Hyper Seed		
 720-27.2.r00.900.008	Kain has copies of himself	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.			
 180-13.2.r00.900.008	Kain's copies	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.	Kain has copies of himself		
 180-4.2.r00.900.016	TRIOMF and what Kain runs through it, everything	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.	Kain's copies		
@@ -5388,21 +5399,21 @@ code	thing	concept	source	what	with	story time	tells of
 710-79.2.r00.900.002	The Seed has gone dormant	Ruled	T-0601	How the reader should meet her power in Book 2. Punch #12.			
 710-13.2.r00.900.001	Kain collects artifacts	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Harding Kain, CADENS		
 100-23.2.r00.900.044	Harding Kain	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Kain collects artifacts, CADENS		
-520-5.2.r00.900.048	CADENS	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Kain collects artifacts, Harding Kain		
+520-5.2.r00.900.049	CADENS	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Kain collects artifacts, Harding Kain		
 710-P33.2.r00.900.001	Kain handler	Ruled	T-0603	Two or three scenes; the team never sees her; her identity is not ruled. Punch #17.			
 710-P34.2.r00.900.001	Ahdia runs support from the MCC	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	FAERIS, The MCC, Geneva's assassination		
 210-2.2.r00.900.037	FAERIS	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, The MCC, Geneva's assassination		
 440-P1.2.r00.900.012	The MCC	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
 710-P7.2.r00.900.023	Geneva's assassination	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, The MCC		
 710-P34.2.r00.900.002	Ahdia runs support from the MCC	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Tess Whitford, FAERIS, Geneva's assassination		
-100-19.2.r00.900.077	Tess Whitford	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
+100-19.2.r00.900.078	Tess Whitford	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
 210-2.2.r00.900.038	FAERIS	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Tess Whitford, Geneva's assassination		
 710-P7.2.r00.900.024	Geneva's assassination	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Tess Whitford, FAERIS		
 710-P34.2.r00.900.003	Ahdia runs support from the MCC	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia Bacchus, Geneva's assassination		
 100-12.2.r00.900.121	Ahdia Bacchus	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Geneva's assassination		
 710-P7.2.r00.900.025	Geneva's assassination	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Ahdia Bacchus		
 710-30.2.r00.900.001	Tess can't repeat the teleport	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess Whitford, FAERIS		
-100-19.2.r00.900.078	Tess Whitford	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, FAERIS		
+100-19.2.r00.900.079	Tess Whitford	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, FAERIS		
 210-2.2.r00.900.039	FAERIS	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, Tess Whitford		
 710-P7.2.r00.900.026	Geneva's assassination	Ruled	T-0608	Fixed: it happens, early in Book 2.			
 720-P34.2.r00.640.001	Earlier Ahdias stopped Geneva's death	Pays off	ruling T-0609	"Earlier Ahdias stopped it" (named by Joe) (happens in a later book)			
@@ -5427,7 +5438,7 @@ code	thing	concept	source	what	with	story time	tells of
 530-P1.2.r00.900.015	The Conclave	Ruled	T-0643, series	Answering Claude's question 'Which of the two is the reason, or is it both?' The two, from the files: (1) survival, Earth is fed to the Helminth to keep it from the Conclave; (2) love, which exists only on mortal worlds. Joe ratified both as the reason. Details of each remain plan-level (7_characters/profiles/The_Conclave.md:42-80, Bellatrix_Naima.md:22-40).	Conclave interest in Earth, The Helminth		
 710-4.2.r00.900.004	The parents' disappearance in Montana	Ruled	T-0644, series	Faraz's present-day identity is withheld. 'Dr. Jericho could be a returning Faraz' is a maybe, NOT ratified ('That could be a reveal, I don't know').	Faraz Bacchus, Dr. Jericho		
 100-10.2.r00.900.015	Faraz Bacchus	Ruled	T-0644, series	Faraz's present-day identity is withheld. 'Dr. Jericho could be a returning Faraz' is a maybe, NOT ratified ('That could be a reveal, I don't know').	The parents' disappearance in Montana, Dr. Jericho		
-100-22.2.r00.900.036	Dr. Jericho	Ruled	T-0644, series	Faraz's present-day identity is withheld. 'Dr. Jericho could be a returning Faraz' is a maybe, NOT ratified ('That could be a reveal, I don't know').	The parents' disappearance in Montana, Faraz Bacchus		
+100-22.2.r00.900.037	Dr. Jericho	Ruled	T-0644, series	Faraz's present-day identity is withheld. 'Dr. Jericho could be a returning Faraz' is a maybe, NOT ratified ('That could be a reveal, I don't know').	The parents' disappearance in Montana, Faraz Bacchus		
 710-P38.2.r00.900.001	Bellatrix returns as Geneva	Ruled	T-0645, series	Her motive. Ties to THR-UTOPIA-ITERATIONS and SEC-GENEVA-IS-BELLATRIX.			
 710-P38.2.r00.900.002	Bellatrix returns as Geneva	Ruled	T-0646, series	Her limit: nothing earlier than the recall, or the children stop being hers.			
 710-P39.2.r00.900.001	Utopia iterations	Ruled	T-0647, series	The utopias are Bellatrix's attempts, as Geneva, at a world for her children.	Bellatrix, Geneva Windrow		
@@ -5479,16 +5490,16 @@ code	thing	concept	source	what	with	story time	tells of
 710-4.2.r00.900.006	The parents' disappearance in Montana	Ruled	T-0679, series	Out of the avatars they cannot love, but something of Earth stays with both.			
 710-P40.2.r00.900.001	Jericho ambition	Ruled	T-0680, series	Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded).	Faraz Bacchus, Dr. Jericho, The Conclave		
 100-10.2.r00.900.017	Faraz Bacchus	Ruled	T-0680, series	Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded).	Jericho ambition, Dr. Jericho, The Conclave		
-100-22.2.r00.900.037	Dr. Jericho	Ruled	T-0680, series	Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded).	Jericho ambition, Faraz Bacchus, The Conclave		
+100-22.2.r00.900.038	Dr. Jericho	Ruled	T-0680, series	Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded).	Jericho ambition, Faraz Bacchus, The Conclave		
 530-P1.2.r00.900.018	The Conclave	Ruled	T-0680, series	Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded).	Jericho ambition, Faraz Bacchus, Dr. Jericho		
 720-P2.2.r00.640.001	Who shot Geneva: the reader isn't told	Pays off	ruling T-0684	"The shooter is Jericho" (reader's pick) (happens in a later book)			
 710-P7.2.r00.900.030	Geneva's assassination	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Dr. Jericho, CADENS, FAERIS, The shooter, no face shown		
-100-22.2.r00.900.038	Dr. Jericho	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, CADENS, FAERIS, The shooter, no face shown		
-520-5.2.r00.900.049	CADENS	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, FAERIS, The shooter, no face shown		
+100-22.2.r00.900.039	Dr. Jericho	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, CADENS, FAERIS, The shooter, no face shown		
+520-5.2.r00.900.050	CADENS	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, FAERIS, The shooter, no face shown		
 210-2.2.r00.900.040	FAERIS	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, CADENS, The shooter, no face shown		
 100-P7.2.r00.900.009	The shooter, no face shown	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, CADENS, FAERIS		
 710-P40.2.r00.900.002	Jericho ambition	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	CADENS, THE POLICE, everything		
-520-5.2.r00.900.050	CADENS	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, THE POLICE, everything		
+520-5.2.r00.900.051	CADENS	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, THE POLICE, everything		
 180-1.2.r00.900.070	THE POLICE, everything	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, CADENS		
 710-P41.2.r00.900.001	The Helminth	Ruled	T-0686, series	A living thing driven by instinct, not a mindless force and not a villain. Adjusts the profile's 'not a creature, a fundamental force' (7_characters/profiles/The_Helminth.md:3-18).			
 710-P41.2.r00.900.002	The Helminth	Ruled	T-0689, series	One creature. Overrules the profile's separate tardigrade agents (plan row T-0687).			
@@ -5509,12 +5520,12 @@ code	thing	concept	source	what	with	story time	tells of
 320-5.2.r00.900.016	The Hyper Seed	Ruled	T-0695, series	Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant.	Geneva's assassination, Ahdia Bacchus		
 710-P112.2.r00.630.001	Jericho named as CADENS chief science officer	Setup planted	ruling T-0844	"at least named as CADENS chief science officer" (named by Joe)			
 710-P40.2.r00.900.005	Jericho ambition	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Dr. Jericho, CADENS, THE POLICE, everything		
-100-22.2.r00.900.039	Dr. Jericho	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, CADENS, THE POLICE, everything		
-520-5.2.r00.900.051	CADENS	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, THE POLICE, everything		
+100-22.2.r00.900.040	Dr. Jericho	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, CADENS, THE POLICE, everything		
+520-5.2.r00.900.052	CADENS	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, THE POLICE, everything		
 180-1.2.r00.900.071	THE POLICE, everything	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, CADENS		
 710-P40.2.r00.900.006	Jericho ambition	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Dr. Jericho, CADENS, THE POLICE, everything		
-100-22.2.r00.900.040	Dr. Jericho	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, CADENS, THE POLICE, everything		
-520-5.2.r00.900.052	CADENS	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, THE POLICE, everything		
+100-22.2.r00.900.041	Dr. Jericho	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, CADENS, THE POLICE, everything		
+520-5.2.r00.900.053	CADENS	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, THE POLICE, everything		
 180-1.2.r00.900.072	THE POLICE, everything	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, CADENS		
 920-P24.2.r00.900.001	Event: Two superior beings are sent to Earth in human avatars	Ruled	Y-0068, series	Before the children are born: two superior beings are sent to Earth in human avatars		T0.0150.010	
 100-10.2.r00.900.020	Faraz Bacchus	Ruled	Y-0069, series	The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to	Naima Bacchus, Bellatrix, Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to	T0.0320.020	
@@ -5534,7 +5545,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P7.2.r00.900.032	Geneva's assassination	Ruled	Y-0073	Early in Book 2: Geneva is shot. The split point between timelines	Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline	T0.2010.100	
 920-P11.2.r00.900.003	Event: Faraz, as Jericho, has Geneva shot, in every timeline	Ruled	Y-0073	Early in Book 2: Geneva is shot. The split point between timelines	Geneva Windrow, Geneva's assassination	T0.2010.100	
 100-10.2.r00.900.021	Faraz Bacchus	Ruled	Y-0074, changed in part by B-0266	It recurs only because Faraz/Raz chooses it each time	Dr. Jericho, Event: Faraz, as Jericho, has Geneva shot, in every timeline	T0.2010.100	
-100-22.2.r00.900.041	Dr. Jericho	Ruled	Y-0074, changed in part by B-0266	It recurs only because Faraz/Raz chooses it each time	Faraz Bacchus, Event: Faraz, as Jericho, has Geneva shot, in every timeline	T0.2010.100	
+100-22.2.r00.900.042	Dr. Jericho	Ruled	Y-0074, changed in part by B-0266	It recurs only because Faraz/Raz chooses it each time	Faraz Bacchus, Event: Faraz, as Jericho, has Geneva shot, in every timeline	T0.2010.100	
 920-P11.2.r00.900.004	Event: Faraz, as Jericho, has Geneva shot, in every timeline	Ruled	Y-0074, changed in part by B-0266	It recurs only because Faraz/Raz chooses it each time	Faraz Bacchus, Dr. Jericho	T0.2010.100	
 100-2.2.r00.900.109	Ruth Carter	Ruled	Y-0075	End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	T5.2900.010	
 100-12.2.r00.900.132	Ahdia Bacchus	Ruled	Y-0075	End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	Ruth Carter, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	T5.2900.010	

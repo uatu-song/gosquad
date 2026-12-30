@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Beats and rulings, not finished pages.
 | 440-P2.2.b00.610.004 | move 19 10 | Used |  |  |
 | 440-P2.2.b00.610.005 | move 19 11 | Used |  |  |
 | 440-P2.2.b00.610.006 | move 20 3 | Used | his door |  |
+| 440-P2.2.b00.610.007 | move 20 8a | Used | seen through the glass |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 

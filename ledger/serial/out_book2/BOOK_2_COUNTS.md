@@ -3,7 +3,7 @@
 - Ratified shots coded: 221: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 637 in force (439 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 638 in force (440 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -45,7 +45,7 @@ Every shot in a coded section has rows; the build stops if one has none. "Rows" 
 | move 18 | ratified | 11 | 191 | 38 | the narrator |
 | move 19 | ratified | 15 | 234 | 23 | the narrator |
 | tearing | ratified | 10 | 70 | 16 | the narrator |
-| move 20 | ratified | 11 | 114 | 11 | the narrator |
+| move 20 | ratified | 11 | 121 | 12 | the narrator |
 
 Laid out and not coded yet, because the shots are still changing and none is ratified: move 21.
 
@@ -59,10 +59,10 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-12 | Ahdia Bacchus | 2.2 | 41 | 132 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 34 | 31 | 4 |  | 2 |  | 6 | 2 | 5 | 3 |  |  |  | 16 | 12 | 19 | 4 | 7 | 9 |  | 6 |  |
-| 100-19 | Tess Whitford | 1.11 | 63 | 78 | 7 |  | 3 |  | 7 | 2 | 7 | 12 | 1 | 8 | 1 | 16 | 34 | 39 | 12 | 9 | 21 | 1 | 6 |  |
+| 100-19 | Tess Whitford | 1.11 | 63 | 79 | 7 |  | 3 |  | 7 | 2 | 7 | 12 | 1 | 8 | 1 | 16 | 35 | 39 | 12 | 10 | 21 | 1 | 6 |  |
 | 100-20 | Victor Hernandez | 1.6 | 20 | 44 | 5 |  | 3 | 1 | 1 |  | 2 | 1 |  |  | 2 | 7 | 11 | 13 | 3 | 3 | 4 |  | 3 |  |
 | 100-21 | Leah Turner | debate 3 | 39 | 76 | 4 | 1 | 2 |  | 6 | 8 | 2 | 2 | 2 | 4 |  | 13 | 19 | 21 | 10 | 4 | 11 |  | 5 |  |
-| 100-22 | Dr. Jericho | move 19 6 | 6 | 41 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 2 | 5 | 1 | 1 |  |  |  |  |
+| 100-22 | Dr. Jericho | move 19 6 | 7 | 42 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 3 | 6 | 1 | 1 |  |  |  |  |
 | 100-23 | Harding Kain | debate 9 | 23 | 44 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 8 | 2 | 8 |  | 1 |  |
 | 100-32 | Chief John Whitford | debate 9 | 28 | 9 | 3 |  |  |  |  |  | 2 |  |  |  |  | 7 | 20 | 8 | 14 | 1 | 3 |  |  |  |
 | 100-55 | Director Harriet Bourn | treatment 7 | 21 | 30 | 11 |  | 1 |  |  |  | 1 |  |  |  |  | 5 | 12 | 9 | 7 | 3 | 2 |  | 1 |  |
@@ -403,7 +403,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 440-5 | CADENS corridors | move 20 1 | 5 |  | 1 |  | 5 |
 | 440-22 | Bourn's office |  |  |  | 1 |  |  |
 | 440-P1 | The MCC | debate 1 | 2 | 12 |  |  | 2 |
-| 440-P2 | The glass-sided lab where Jericho works | move 19 6 | 6 |  | 3 |  | 6 |
+| 440-P2 | The glass-sided lab where Jericho works | move 19 6 | 7 |  | 3 |  | 7 |
 | 440-P3 | Ruth's old lab at CADENS | move 20 7 | 1 |  |  |  | 1 |
 
 ## 450 Places: Kain's sites
@@ -439,7 +439,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Knows |
 |---|---|---|---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | debate 7 | 2 | 1 | 1 |  | 2 |  |
-| 520-5 | CADENS | treatment 7 | 12 | 52 | 6 |  | 11 | 1 |
+| 520-5 | CADENS | treatment 7 | 12 | 53 | 6 |  | 11 | 1 |
 | 520-7 | CIA |  |  | 1 |  |  |  |  |
 
 ## 530 Organizations: business, politics, crime
@@ -689,6 +689,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 720-P34 | Earlier Ahdias stopped Geneva's death | speech and 8 | 2 |  |  |  |  |  | 2 |  |  |
 | 720-P35 | Bellatrix was Naima, Ahdia and Firas's mother |  |  |  |  |  |  |  |  |  |  |
 | 720-P36 | A clue to what Ahdia is |  |  |  |  |  |  |  |  |  |  |
+| 720-P38 | What Tess glimpses Jericho doing at CADENS | move 20 8a | 1 |  |  |  |  | 1 | 1 |  |  |
 
 ## 730 Story: lore and world history
 
@@ -803,7 +804,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 830-12 | Paradox | tearing 4 | 1 |  | 1 |  | 1 |
 | 830-13 | Callback to an earlier page | 1.11 | 19 |  | 7 |  | 19 |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 1.6 | 27 |  | 5 |  | 27 |
-| 830-15 | Foreshadowing | 1.8 | 18 |  | 7 |  | 19 |
+| 830-15 | Foreshadowing | 1.8 | 19 |  | 7 |  | 20 |
 | 830-16 | Understatement | treatment 4 | 3 |  |  |  | 3 |
 | 830-18 | Cliffhanger or closing hook | 1.11 | 16 |  | 2 |  | 16 |
 | 830-19 | Flashback or playback | 3.1 | 3 |  |  | 1 | 3 |

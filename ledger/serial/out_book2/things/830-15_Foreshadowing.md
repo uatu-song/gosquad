@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (19)
+## In the ratified shots (20)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,7 +24,8 @@ Beats and rulings, not finished pages.
 | 830-15.2.b00.650.016 | late night with Leah and Ahdia 2 | Occurs | they can always count on her |  |
 | 830-15.2.b00.650.017 | move 15 5b | Occurs | One piece sounds like nonsense |  |
 | 830-15.2.b00.650.018 | move 16 1 | Occurs | He'll eat you |  |
-| 830-15.2.b00.650.019 | tearing 7 | Occurs | every dog starts barking at once |  |
+| 830-15.2.b00.650.019 | move 20 8a | Occurs | something that he didn't expect her to see |  |
+| 830-15.2.b00.650.020 | tearing 7 | Occurs | every dog starts barking at once |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 

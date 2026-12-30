@@ -741,3 +741,7 @@ J B-0517 "now they have a FAERIS recording and analysis of Eidolon for more info
 S* M20:8a The drone turns on the spot, reading something Tess cannot see
 P* B-0517 this is how the team learns more about Eidolon
 N Where the team learns it is not placed.
+= jerichosecret|720|What Tess glimpses Jericho doing at CADENS
+J B-0519 "She glimpses Jericho doing something that he didn't expect her to see but to her means nothing"
+S* M20:8a She glimpses Jericho doing something
+N What Jericho is doing and what it pays off into are not named yet.

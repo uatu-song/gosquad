@@ -1,10 +1,10 @@
 # Setups and payoffs, Book 2 so far
 
-119 setups. Joe's own: 91. Worded by Claude and approved by Joe: 1. A reader's picks: 27. The three kinds are in separate parts of this page.
+120 setups. Joe's own: 92. Worded by Claude and approved by Joe: 1. A reader's picks: 27. The three kinds are in separate parts of this page.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
-| No payoff yet | 8 |  | 7 | 15 |
+| No payoff yet | 9 |  | 7 | 16 |
 | Payoff ruled, no beat yet | 23 |  |  | 23 |
 | Pays off in a later book | 24 |  |  | 24 |
 | Pays off in a provisional beat, expected to change | 5 |  | 4 | 9 |
@@ -17,9 +17,9 @@
 - "Ruling" means Joe ruled it and no beat has it yet. "Provisional" means moves 8 to 11, which hold the place. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (91)
+## Joe's own (92)
 
-### No payoff yet (8)
+### No payoff yet (9)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -31,6 +31,7 @@
 | 710-P51 The Academy is shuttered; its reopening is the payoff | "let's set up the parkour academy here to payoff later at some point in this book or a following book" (B-0360)<br>"reopening" (B-0361) | **provisional move 9 6e** "the Academy is planted here to pay off later" | **move 19 14** "the block with the shuttered Academy on it" [reader's pick] | open | The payoff is the Academy reopening (Joe). Which book, and where, is not set. |
 | 720-P23 The anonymous call to the squad is Ryu | "the anonymous call came from him (which we can reveal later)" (B-0430) | **move 17 5** "He does not need to hear the voicemail"<br>**move 17 5a** "the squad gets a tip from nobody" | **move 18 1** "The tip from nobody" [reader's pick] | open | When it comes out that the caller was Ryu is not set. |
 | 710-P91 Ryu's backstory with the FAERIS drones | "There's a whole backstory between Ryu and FAERIS drones" (B-0479) | **ruling B-0479** "There is a whole backstory between Ryu and the FAERIS drones" | **move 20 8** "He calls his own" [reader's pick] | open | The backstory itself is not laid out and has no beat. |
+| 720-P38 What Tess glimpses Jericho doing at CADENS | "She glimpses Jericho doing something that he didn't expect her to see but to her means nothing" (B-0519) | **move 20 8a** "She glimpses Jericho doing something" |  | open | What Jericho is doing and what it pays off into are not named yet. |
 
 ### Payoff ruled, no beat yet (23)
 
