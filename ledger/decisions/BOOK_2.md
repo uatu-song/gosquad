@@ -995,3 +995,19 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Offered as a maybe: Leah sneaks the phone call. She lifts her legs over her restrained wrists from behind her back to get them in front of her. When the call goes to voicemail she places them behind her again to avoid arousing suspicion.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0413
+
+## 2026-12-30: Ryu tips the squad off anonymously, covering for Ahdia (B-0415)
+
+**Joe, verbatim:** "Anonymous call tipping them off--it's Ryu covering for Ahdia. So we have to change the timing of Ryu curving the phone on her way out of the penthouse."
+
+**Ruled:** How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.)
+
+**Filed:** ARCS:CHR-RYU, ARCS:CHR-LEAH; amends B-0403
+
+## 2026-12-30: Ryu avoids Ahdia's phone (B-0416)
+
+**Joe, verbatim:** "curving means avoiding"
+
+**Ruled:** "Curving" means avoiding: Ryu avoids Ahdia's ringing phone (does not answer it). This corrects Claude's reading in the previous entry; the anonymous tip and the changed timing stand.
+
+**Filed:** ARCS:CHR-RYU; amends B-0415
