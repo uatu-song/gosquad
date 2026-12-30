@@ -24,4 +24,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 810-18.2.p00.800.001 | PROPOSED move 19 2 | Theme | goes straight at them, alone | Tess Whitford |
+| 810-18.2.p00.800.001 | PROPOSED move 19 2 | Theme | the first thing in the book she decides alone | Ruth Carter |

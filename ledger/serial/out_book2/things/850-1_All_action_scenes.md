@@ -29,4 +29,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 850-1.2.p00.650.001 | PROPOSED move 19 2 | Occurs | Tess takes a TRIOMF Security patrol apart alone, line 2 | Tess Whitford |
+| 850-1.2.p00.650.001 | PROPOSED move 19 3 | Occurs | Tess and her FAERIS follow Kain and her father through the garage, lines 3 to 12 | Ruth Carter, Tess Whitford, Harding Kain, Chief John Whitford, Dr. Jericho |

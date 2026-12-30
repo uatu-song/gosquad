@@ -18,3 +18,9 @@ Beats and rulings, not finished pages.
 | 630-2.2.v00.650.001 | PROVISIONAL move 9 6b | Occurs | runs the length of it | Ben Bukowski |
 | 630-2.2.v00.650.002 | PROVISIONAL move 10 1 | Occurs | on a line of her own along rooftops and rail tops | Tess Whitford |
 | 630-2.2.v00.650.003 | PROVISIONAL move 11 6 | Occurs | strung out in a line | The Go Squad |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 630-2.2.p00.650.001 | PROPOSED move 19 5 | Occurs | running to keep the feed | Tess Whitford |

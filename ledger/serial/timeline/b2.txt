@@ -279,22 +279,25 @@ e b_teleportout 2100.115 order | Tess and Victor teleport Leah out | M18 6
  s M18:6-6
 e b_legmonths 2100.130 order | Ruth tells Leah months; Ahdia comes out of her room exhausted | M18 7
  s M18:7-7 +tess,victor
+e b_ruthleaves 2100.140 order | Ruth finishes mending Leah and goes to CADENS alone | M19 1 and 2, PROPOSED; read as the same night because M18 7 and M19 1 show the same mending
+ s M19:1-2
+e b_droneoff 2100.150 order | Tess sends her FAERIS off Ruth to follow Kain | M19 3 and 4, PROPOSED
+ s M19:3-4
+e b_garage 2100.160 order | Kain, furious that one of his was taken, orders the chief about; Tess listens | M19 5, 7 and 8, PROPOSED; cut against the lab; "tomorrow" fits the podium of M18 8
+ s M19:5-5
+ s M19:7-8
+e b_eidolonnamed 2100.165 order | Jericho names Eidolon to Ruth | M19 6 and 9 to 11, PROPOSED; cut against the garage
+ s M19:6-6
+ s M19:9-11 -tess
+e b_droneback 2100.170 order | The drone goes back to CADENS on its own | M19 12, PROPOSED
+ s M19:12-12
+e b_tessleta 2100.180 order | Leta and Tess at the apartment | M19 13 "later that night", PROPOSED
+ s M19:13-13
+e b_kainhalf 2100.190 order | Kain calls the Secretary and sends TRIOMF Security into the neighbourhoods | M19 14, PROPOSED; before the podium by order of the garage scene, the beat does not say
+ s M19:14-14
 day 2110 order | Kain steps into the middle | M18 8 "MORNING"
 e b_takeover 2110.010 order | Kain says the police have failed the city; his security takes the corners | M18 8, morning to evening
  s M18:8-8
-
-day 2120 order | Tess goes at them | M19 1 "the morning after"; PROPOSED; after the evening of M18 8, because TRIOMF Security is already on the corner
-e b_looksatleah 2120.010 order | Tess looks at Leah, and at TRIOMF Security on the corner | M19 1
- s M19:1-1
-e b_carpark 2120.020 order | Tess takes a TRIOMF Security patrol apart and streams it | M19 2, "NIGHT"
- s M19:2-2
-day 2130 order | What it brings home | M19 3 "by breakfast"; PROPOSED
-e b_everywhere 2130.010 order | The stream is everywhere and Tess is pleased | M19 3
- s M19:3-3
-e b_kainanswers 2130.020 order | Kain does not pull TRIOMF Security back, and it lands on one of the squad's own | M19 4 and 5; which one is not picked
- s M19:4-5 -victor,ryu,jericho
-e b_tessletanight 2130.030 order | Tess and Leta, by video call or at their apartment | M19 6 "later that night"; which night is not set
- s M19:6-6
 
 + v_firasdies
  m R:1-1

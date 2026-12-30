@@ -66,11 +66,9 @@ Beats and rulings, not finished pages.
 | 910-1.2.v00.700.006 | PROVISIONAL move 11 1 | Time | last year |  |
 | 910-1.2.v00.700.007 | PROVISIONAL move 11 6 | Time | night |  |
 
-## PROPOSED beats, not ratified, not in any total (4)
+## PROPOSED beats, not ratified, not in any total (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 910-1.2.p00.700.001 | PROPOSED move 19 1 | Time | the morning after |  |
-| 910-1.2.p00.700.002 | PROPOSED move 19 2 | Time | night |  |
-| 910-1.2.p00.700.003 | PROPOSED move 19 3 | Time | by breakfast |  |
-| 910-1.2.p00.700.004 | PROPOSED move 19 6 | Time | later that night |  |
+| 910-1.2.p00.700.001 | PROPOSED move 19 1 | Time | night |  |
+| 910-1.2.p00.700.002 | PROPOSED move 19 13 | Time | later that night |  |

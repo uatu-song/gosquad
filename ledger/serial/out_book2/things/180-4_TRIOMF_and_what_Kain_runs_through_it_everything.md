@@ -53,6 +53,6 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 180-4.2.p00.120.001 | PROPOSED move 19 1 | In this class |  | TRIOMF Security, the private security outfit Kain's foundation hires |
-| 180-4.2.p00.120.002 | PROPOSED move 19 2 | In this class |  | TRIOMF Security, the private security outfit Kain's foundation hires |
-| 180-4.2.p00.120.003 | PROPOSED move 19 4 | In this class |  | TRIOMF Security, the private security outfit Kain's foundation hires, Kain's foundation |
+| 180-4.2.p00.120.001 | PROPOSED move 19 5 | In this class |  | TRIOMF Security, the private security outfit Kain's foundation hires |
+| 180-4.2.p00.120.002 | PROPOSED move 19 7 | In this class |  | Kain's copies |
+| 180-4.2.p00.120.003 | PROPOSED move 19 14 | In this class |  | TRIOMF Security, the private security outfit Kain's foundation hires, Kain's copies |

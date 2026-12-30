@@ -113,7 +113,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.b00.500.019 | move 18 7 | Relationship | gives it to her straight | Ruth Carter |
 | 100-21.2.b00.800.011 | move 18 7 | Theme | months | Power and what it costs the body |
 
-## Rulings (66)
+## Rulings (68)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -183,6 +183,8 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.064 | B-0447 | Ruled | Ahdia's phone should ring more than once before the cops confiscate Leah's phone ("right" read as "ring"). Changes the single ring of the earlier ruling. | Ahdia Bacchus, THE POLICE, everything |
 | 100-21.2.r17.900.065 | B-0454, changed in part by B-0455, holding idea | Ruled | Offered as a maybe: the extra fear-training flashback is Leah's, while she is detained and the detainees are being assaulted by the cops in a sketchy location. She is scared; she has time to think about Firas and about fear. Her Your mom joke is coping. | Firas Bacchus, THE POLICE, everything, Leah is rounded up and held, The people held with Leah, The fear training, in flashback |
 | 100-21.2.r00.900.066 | B-0455 | Ruled | Leah's fear flashback sits before her Your mom joke. | The fear training, in flashback |
+| 100-21.2.r00.900.067 | B-0459, part of it a maybe | Ruled | Offered as questions and an opportunity: Ruth comes from mending Leah's injury; that may motivate her to step up her investigation inside CADENS, and bring her to Jericho to talk about Eidolon. Jericho has not yet told anyone about Eidolon; this could be the opportunity. | Ruth Carter, Dr. Jericho, Eidolon, CADENS |
+| 100-21.2.r19.900.068 | B-0461 | Ruled | Joe's go-ahead to lay move 19 out on the footing agreed in the thread: Ruth leaves from mending Leah and goes to Jericho alone, who names Eidolon; Tess takes her FAERIS off Ruth to spy on Kain and her father, learns of the clones and that her father is a goon. The shots are Claude's proposal, not ratified. | Ruth Carter, Tess Whitford, Harding Kain, Dr. Jericho, FAERIS, Eidolon, Tess's own FAERIS drone, Tess's FAERIS keeps watch over Ruth |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
 
@@ -197,7 +199,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
 
-## PROPOSED beats, not ratified, not in any total (6)
+## PROPOSED beats, not ratified, not in any total (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -205,5 +207,4 @@ Beats and rulings, not finished pages.
 | 100-21.2.p00.240.001 | PROPOSED move 17 4a-ii | Mind | scared, the joke that follows is how she copes |  |
 | 100-21.2.p00.620.001 | PROPOSED move 17 4a-ii | Knows | goes back in her mind to Firas and what he taught about fear |  |
 | 100-21.2.p00.800.001 | PROPOSED move 17 4a-ii | Theme | fear, and what Firas taught about it | Fear response: fight, flight or freeze as fuel |
-| 100-21.2.p00.230.002 | PROPOSED move 19 1 | Body | knee braced, face swollen |  |
-| 100-21.2.p00.500.001 | PROPOSED move 19 1 | Relationship | she looks at what was done to her | Tess Whitford |
+| 100-21.2.p00.230.002 | PROPOSED move 19 1 | Body | the knee and the face |  |

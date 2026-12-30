@@ -14,3 +14,9 @@ Beats and rulings, not finished pages.
 | 420-10.2.b00.610.006 | dinner at Tess's 6 | Used |  |  |
 | 420-10.2.b00.610.007 | dinner at Tess's 7 | Used |  |  |
 | 420-10.2.b00.610.008 | dinner at Tess's 8 | Used |  |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 420-10.2.p00.610.001 | PROPOSED move 19 13 | Used |  |  |

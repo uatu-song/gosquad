@@ -77,3 +77,18 @@ Beats and rulings, not finished pages.
 | 100-32.2.v00.500.002 | PROVISIONAL move 10 5 | Relationship | father and daughter | Tess Whitford |
 | 100-32.2.v00.610.001 | PROVISIONAL move 10 5 | Used | on TV |  |
 | 100-32.2.v00.610.002 | PROVISIONAL move 11 7 | Used | on TV |  |
+
+## PROPOSED beats, not ratified, not in any total (10)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-32.2.p00.610.001 | PROPOSED move 19 1 | Used | his work |  |
+| 100-32.2.p00.500.001 | PROPOSED move 19 5 | Relationship | half a step behind, with his coat | Harding Kain |
+| 100-32.2.p00.600.001 | PROPOSED move 19 5 | Acts | follows half a step behind, carrying Kain's coat |  |
+| 100-32.2.p00.400.001 | PROPOSED move 19 7 | Speaks | yes anyway |  |
+| 100-32.2.p00.500.002 | PROPOSED move 19 7 | Relationship | he says yes anyway | Harding Kain |
+| 100-32.2.p00.620.001 | PROPOSED move 19 7 | Knows | not what Kain means |  |
+| 100-32.2.p00.400.002 | PROPOSED move 19 8 | Speaks | "Yes, sir." |  |
+| 100-32.2.p00.500.003 | PROPOSED move 19 8 | Relationship | the boss and his man | Harding Kain |
+| 100-32.2.p00.600.002 | PROPOSED move 19 8 | Acts | stops when Kain stops |  |
+| 100-32.2.p00.610.002 | PROPOSED move 19 13 | Used | the subject |  |

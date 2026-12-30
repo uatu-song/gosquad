@@ -36,4 +36,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 220-P3.2.p00.610.001 | PROPOSED move 19 2 | Used | purple |  |
+| 220-P3.2.p00.610.001 | PROPOSED move 19 3 | Used | purple |  |

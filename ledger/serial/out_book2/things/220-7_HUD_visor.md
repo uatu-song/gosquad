@@ -22,3 +22,9 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 220-7.2.v00.220.001 | PROVISIONAL move 9 4 | Wears | stays on | Ruth Carter |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 220-7.2.p00.610.001 | PROPOSED move 19 5 | Used | visor down |  |

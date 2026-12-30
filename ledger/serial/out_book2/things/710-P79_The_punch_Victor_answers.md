@@ -14,3 +14,9 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P79.2.r00.900.001 | B-0434 | Ruled | The pain her line invites: she is punched in the face (not the knee, which was Claude's pick). | Leah Turner |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P79.2.p00.610.001 | PROPOSED move 19 6 | Used | one of the cases |  |

@@ -14,3 +14,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P14.2.v00.610.001 | PROVISIONAL move 11 3 | Used |  |  |
 | 710-P14.2.v00.610.002 | PROVISIONAL move 11 5 | Used |  |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P14.2.p00.635.001 | PROPOSED move 19 11 | Setup returns |  |  |

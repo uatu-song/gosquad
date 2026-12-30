@@ -16,3 +16,10 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 830-8.2.v00.650.001 | PROVISIONAL move 9 6d | Occurs | Nobody explains him; the room does |  |
 | 830-8.2.v00.650.002 | PROVISIONAL move 9 6e | Occurs | with all of that looking at them |  |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-8.2.p00.650.001 | PROPOSED move 19 4 | Occurs | It does not go |  |
+| 830-8.2.p00.650.002 | PROPOSED move 19 12 | Occurs | She says its name. It keeps going. |  |

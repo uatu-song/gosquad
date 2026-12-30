@@ -32,3 +32,9 @@ Beats and rulings, not finished pages.
 | 220-P2.2.v00.610.001 | PROVISIONAL move 9 4 | Used | coming off | Ruth Carter |
 | 220-P2.2.v00.610.002 | PROVISIONAL move 9 6a | Used | without them |  |
 | 220-P2.2.v00.610.003 | PROVISIONAL move 10 1 | Used | Ruth's, back on |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 220-P2.2.p00.610.001 | PROPOSED move 19 2 | Used | she pulls it on |  |

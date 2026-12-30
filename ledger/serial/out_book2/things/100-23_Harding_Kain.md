@@ -49,7 +49,7 @@ Beats and rulings, not finished pages.
 | 100-23.2.b00.800.005 | move 18 8 | Theme | until order is restored | Power without oversight |
 | 100-23.2.b00.800.006 | move 18 8 | Theme | until order is restored | Fear sold as safety |
 
-## Rulings (35)
+## Rulings (38)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -79,15 +79,18 @@ Beats and rulings, not finished pages.
 | 100-23.2.r00.900.024 | B-0310 | Ruled | The tearing happens before the book's events (it is the prologue). It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. This replaces the working reading that the tearing itself happens after Geneva's death; the rest of that ruling (Geneva was Bellatrix's avatar; she then backs Kain) stands. | Eidolon, Bellatrix, Geneva Windrow, Geneva's assassination, The tearing: Eidolon's origin |
 | 100-23.2.r00.900.025 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
 | 100-23.2.r00.900.026 | B-0450 | Ruled | The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security. | Ben Bukowski, TRIOMF, Kain's foundation, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires |
-| 100-23.2.r00.900.027 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
-| 100-23.2.r00.900.028 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
-| 100-23.2.r00.900.029 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
-| 100-23.2.r00.900.030 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
-| 100-23.2.r00.900.031 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
-| 100-23.2.r00.900.032 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
-| 100-23.2.r00.900.033 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
-| 100-23.2.r00.900.034 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
-| 100-23.2.r00.900.035 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
+| 100-23.2.r19.900.027 | B-0457, part of it a maybe | Ruled | Move 19 should involve Tess's FAERIS drone, which is a relationship and not just a tool constantly trailing her; this sets up and hints at the AI sentience plotline of later books. Offered as maybes: she uses her FAERIS to infiltrate and spy on Kain in a meeting with her father, or she taps a server holding CCTV footage of them talking. The scene needs her to abandon Ruth or leave Ruth unprotected, and how she is protecting Ruth in the first place needs light setup. | Tess Whitford, Ruth Carter, FAERIS, Tess's own FAERIS drone, Tess's FAERIS keeps watch over Ruth, Tess and her FAERIS, a relationship |
+| 100-23.2.r19.900.028 | B-0460 | Ruled | Tess might catch something Kain says that is out of context for her. Working knowledge behind it: Kain is furious about having one of his clones kidnapped. Tess learns about the Kain clones, which is valuable, and learns that her father is a goon, not a boss. | Tess Whitford |
+| 100-23.2.r19.900.029 | B-0461 | Ruled | Joe's go-ahead to lay move 19 out on the footing agreed in the thread: Ruth leaves from mending Leah and goes to Jericho alone, who names Eidolon; Tess takes her FAERIS off Ruth to spy on Kain and her father, learns of the clones and that her father is a goon. The shots are Claude's proposal, not ratified. | Ruth Carter, Tess Whitford, Leah Turner, Dr. Jericho, FAERIS, Eidolon, Tess's own FAERIS drone, Tess's FAERIS keeps watch over Ruth |
+| 100-23.2.r00.900.030 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
+| 100-23.2.r00.900.031 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
+| 100-23.2.r00.900.032 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
+| 100-23.2.r00.900.033 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
+| 100-23.2.r00.900.034 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
+| 100-23.2.r00.900.035 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
+| 100-23.2.r00.900.036 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
+| 100-23.2.r00.900.037 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
+| 100-23.2.r00.900.038 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
@@ -99,9 +102,19 @@ Beats and rulings, not finished pages.
 | 100-23.2.v00.400.002 | PROVISIONAL move 10 4 | Speaks | praises the chief by first name |  |
 | 100-23.2.v00.500.001 | PROVISIONAL move 10 4 | Relationship | first name | Chief John Whitford |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-23.2.p00.600.001 | PROPOSED move 19 4 | Acts | does not pull TRIOMF Security back, which target it lands on is Joe's to pick |  |
-| 100-23.2.p00.800.001 | PROPOSED move 19 4 | Theme | for your protection | Power without oversight |
+| 100-23.2.p00.500.001 | PROPOSED move 19 5 | Relationship | half a step behind, with his coat | Chief John Whitford |
+| 100-23.2.p00.600.001 | PROPOSED move 19 5 | Acts | walks fast |  |
+| 100-23.2.p00.240.001 | PROPOSED move 19 7 | Mind | furious, not about the arena |  |
+| 100-23.2.p00.400.001 | PROPOSED move 19 7 | Speaks | one of his was taken, did not last the trip, what they cost to grow |  |
+| 100-23.2.p00.500.002 | PROPOSED move 19 7 | Relationship | he says yes anyway | Chief John Whitford |
+| 100-23.2.p00.500.003 | PROPOSED move 19 8 | Relationship | the boss and his man | Chief John Whitford |
+| 100-23.2.p00.600.002 | PROPOSED move 19 8 | Acts | stops, takes his coat back, tells the chief where to stand and when to nod |  |
+| 100-23.2.p00.800.001 | PROPOSED move 19 8 | Theme | tells the chief when to nod | Power without oversight |
+| 100-23.2.p00.400.002 | PROPOSED move 19 14 | Speaks | a call to the Secretary of Defense about Bourn's agency |  |
+| 100-23.2.p00.600.003 | PROPOSED move 19 14 | Acts | does not pull back, sends TRIOMF Security into the neighbourhoods |  |
+| 100-23.2.p00.620.001 | PROPOSED move 19 14 | Knows | the way in and out belongs to one outfit |  |
+| 100-23.2.p00.800.002 | PROPOSED move 19 14 | Theme | he does not pull back | Power without oversight |

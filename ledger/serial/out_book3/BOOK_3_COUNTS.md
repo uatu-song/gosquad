@@ -59,7 +59,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad |  | 3 | 6 |
+| 510-1 | The Go Squad |  | 3 | 7 |
 
 ## 710 Story: setups and payoffs
 

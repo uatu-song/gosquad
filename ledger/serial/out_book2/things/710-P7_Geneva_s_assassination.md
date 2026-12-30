@@ -72,3 +72,9 @@ Beats and rulings, not finished pages.
 | 710-P7.2.v00.610.003 | PROVISIONAL move 9 7 | Used | on the news |  |
 | 710-P7.2.v00.610.004 | PROVISIONAL move 9 8 | Used | on the news |  |
 | 710-P7.2.v00.610.005 | PROVISIONAL move 9 11 | Used | not the end of it |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P7.2.p00.610.001 | PROPOSED move 19 6 | Used |  |  |

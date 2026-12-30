@@ -70,8 +70,9 @@ Beats and rulings, not finished pages.
 | 830-4.2.v00.650.008 | PROVISIONAL move 10 4 | Occurs | Kain, praising the chief by first name |  |
 | 830-4.2.v00.650.009 | PROVISIONAL move 11 2 | Occurs | He treats it as a lovely problem |  |
 
-## PROPOSED beats, not ratified, not in any total (1)
+## PROPOSED beats, not ratified, not in any total (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 830-4.2.p00.650.001 | PROPOSED move 19 4 | Occurs | "for your protection" |  |
+| 830-4.2.p00.650.001 | PROPOSED move 19 6 | Occurs | delighted to have a visitor so late |  |
+| 830-4.2.p00.650.002 | PROPOSED move 19 14 | Occurs | They are there for the marchers |  |

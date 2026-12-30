@@ -22,4 +22,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-P18.2.p00.610.001 | PROPOSED move 19 6 | Used |  |  |
+| 720-P18.2.p00.610.001 | PROPOSED move 19 13 | Used |  |  |

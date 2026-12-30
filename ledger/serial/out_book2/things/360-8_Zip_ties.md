@@ -13,8 +13,9 @@ Beats and rulings, not finished pages.
 | 360-8.2.b00.610.005 | move 18 4 | Used | cut |  |
 | 360-8.2.b00.610.006 | move 18 5 | Used | on film |  |
 
-## PROPOSED beats, not ratified, not in any total (1)
+## PROPOSED beats, not ratified, not in any total (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 360-8.2.p00.610.001 | PROPOSED move 17 4a-ii | Used |  |  |
+| 360-8.2.p00.610.002 | PROPOSED move 19 13 | Used | the cuts |  |

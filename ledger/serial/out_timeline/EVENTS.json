@@ -12384,6 +12384,193 @@
 ]
 },
 {
+"code": "920-P146",
+"at": "T5.2100.140",
+"how": "order",
+"title": "Ruth finishes mending Leah and goes to CADENS alone",
+"why": "M19 1 and 2, PROPOSED; read as the same night because M18 7 and M19 1 show the same mending",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 1,
+"z": 2,
+"who": [
+"100-2",
+"100-21",
+"100-19"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P147",
+"at": "T5.2100.150",
+"how": "order",
+"title": "Tess sends her FAERIS off Ruth to follow Kain",
+"why": "M19 3 and 4, PROPOSED",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 3,
+"z": 4,
+"who": [
+"100-2",
+"100-19"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P148",
+"at": "T5.2100.160",
+"how": "order",
+"title": "Kain, furious that one of his was taken, orders the chief about; Tess listens",
+"why": "M19 5, 7 and 8, PROPOSED; cut against the lab; \"tomorrow\" fits the podium of M18 8",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 5,
+"z": 5,
+"who": [
+"100-23",
+"100-32",
+"100-19"
+],
+"prop": "PROPOSED"
+},
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 7,
+"z": 8,
+"who": [
+"100-23",
+"100-19",
+"100-32"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P149",
+"at": "T5.2100.165",
+"how": "order",
+"title": "Jericho names Eidolon to Ruth",
+"why": "M19 6 and 9 to 11, PROPOSED; cut against the garage",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 6,
+"z": 6,
+"who": [
+"100-22",
+"100-2"
+],
+"prop": "PROPOSED"
+},
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 9,
+"z": 11,
+"who": [
+"100-22",
+"100-2"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P150",
+"at": "T5.2100.170",
+"how": "order",
+"title": "The drone goes back to CADENS on its own",
+"why": "M19 12, PROPOSED",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 12,
+"z": 12,
+"who": [
+"100-19"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P151",
+"at": "T5.2100.180",
+"how": "order",
+"title": "Leta and Tess at the apartment",
+"why": "M19 13 \"later that night\", PROPOSED",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 13,
+"z": 13,
+"who": [
+"100-P2",
+"190-P1",
+"100-19"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P152",
+"at": "T5.2100.190",
+"how": "order",
+"title": "Kain calls the Secretary and sends TRIOMF Security into the neighbourhoods",
+"why": "M19 14, PROPOSED; before the podium by order of the garage scene, the beat does not say",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 14,
+"z": 14,
+"who": [
+"100-23"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
 "code": "920-P138",
 "at": "T5.2110.010",
 "how": "order",
@@ -12403,116 +12590,6 @@
 "100-23"
 ],
 "prop": ""
-}
-]
-},
-{
-"code": "920-P139",
-"at": "T5.2120.010",
-"how": "order",
-"title": "Tess looks at Leah, and at TRIOMF Security on the corner",
-"why": "M19 1",
-"by": [],
-"part": [],
-"seen": [
-{
-"k": "s",
-"b": 2,
-"c": "M19",
-"a": 1,
-"z": 1,
-"who": [
-"100-21",
-"100-19"
-],
-"prop": "PROPOSED"
-}
-]
-},
-{
-"code": "920-P140",
-"at": "T5.2120.020",
-"how": "order",
-"title": "Tess takes a TRIOMF Security patrol apart and streams it",
-"why": "M19 2, \"NIGHT\"",
-"by": [],
-"part": [],
-"seen": [
-{
-"k": "s",
-"b": 2,
-"c": "M19",
-"a": 2,
-"z": 2,
-"who": [
-"100-19"
-],
-"prop": "PROPOSED"
-}
-]
-},
-{
-"code": "920-P141",
-"at": "T5.2130.010",
-"how": "order",
-"title": "The stream is everywhere and Tess is pleased",
-"why": "M19 3",
-"by": [],
-"part": [],
-"seen": [
-{
-"k": "s",
-"b": 2,
-"c": "M19",
-"a": 3,
-"z": 3,
-"who": [
-"100-19"
-],
-"prop": "PROPOSED"
-}
-]
-},
-{
-"code": "920-P142",
-"at": "T5.2130.020",
-"how": "order",
-"title": "Kain does not pull TRIOMF Security back, and it lands on one of the squad's own",
-"why": "M19 4 and 5; which one is not picked",
-"by": [],
-"part": [],
-"seen": [
-{
-"k": "s",
-"b": 2,
-"c": "M19",
-"a": 4,
-"z": 5,
-"who": [
-"100-23",
-"100-19"
-],
-"prop": "PROPOSED"
-}
-]
-},
-{
-"code": "920-P143",
-"at": "T5.2130.030",
-"how": "order",
-"title": "Tess and Leta, by video call or at their apartment",
-"why": "M19 6 \"later that night\"; which night is not set",
-"by": [],
-"part": [],
-"seen": [
-{
-"k": "s",
-"b": 2,
-"c": "M19",
-"a": 6,
-"z": 6,
-"who": [],
-"prop": "PROPOSED"
 }
 ]
 },

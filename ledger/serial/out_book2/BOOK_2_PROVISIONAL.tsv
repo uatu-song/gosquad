@@ -493,14 +493,19 @@ code	thing	concept	source	what	with	story time	tells of
 100-55.2.v00.620.002	Director Harriet Bourn	Knows	PROVISIONAL move 9 12	doesn't know what Ruth would be looking for		T5.2020.060	
 830-11.2.v00.650.002	Contrast (not this, that)	Occurs	PROVISIONAL move 9 12	Anyone who looks at her too long, or not at all		T5.2020.060	
 220-P6.2.v00.200.001	The authorization circuitry in the CADENS battle suit	Fact	PROVISIONAL move 10 1	embedded in the battle suit, gives the wearer authorization inside CADENS		T5.2030.010	
+210-P1.2.v00.200.001	Tess's own FAERIS drone	Fact	PROVISIONAL move 10 1	its field adaptive abilities are the only way they keep comms		T5.2030.010	
 100-2.2.v00.220.005	Ruth Carter	Wears	PROVISIONAL move 10 1	the CADENS battle suit again, the one she shucked off on the roof		T5.2030.010	
 100-19.2.v00.220.002	Tess Whitford	Wears	PROVISIONAL move 10 1		The squad's original suits	T5.2030.010	
 220-P4.2.v00.220.002	The squad's original suits	Wears	PROVISIONAL move 10 1		Tess Whitford	T5.2030.010	
 100-19.2.v00.230.001	Tess Whitford	Body	PROVISIONAL move 10 1	her breathing is in Ruth's ear the whole time		T5.2030.010	
 100-19.2.v00.300.002	Tess Whitford	Uses ability	PROVISIONAL move 10 1	a line of her own along rooftops and rail tops	Parkour and freerunning	T5.2030.010	
 620-1.2.v00.300.007	Parkour and freerunning	Uses ability	PROVISIONAL move 10 1	a line of her own along rooftops and rail tops	Tess Whitford	T5.2030.010	
+210-P1.2.v00.300.001	Tess's own FAERIS drone	Uses ability	PROVISIONAL move 10 1	unseen inside CADENS	Stealth and disappearing	T5.2030.010	
+620-3.2.v00.300.001	Stealth and disappearing	Uses ability	PROVISIONAL move 10 1	unseen inside CADENS	Tess's own FAERIS drone	T5.2030.010	
 100-19.2.v00.320.004	Tess Whitford	Parkour move	PROVISIONAL move 10 1	on a line of her own along rooftops and rail tops	Sprint or running line	T5.2030.010	
 100-19.2.v00.400.001	Tess Whitford	Speaks	PROVISIONAL move 10 1	reads the floor plan in the gaps between landings		T5.2030.010	
+100-2.2.v00.500.009	Ruth Carter	Relationship	PROVISIONAL move 10 1	the drone is how they stay in contact	Tess Whitford	T5.2030.010	
+100-19.2.v00.500.001	Tess Whitford	Relationship	PROVISIONAL move 10 1	the drone is how they stay in contact	Ruth Carter	T5.2030.010	
 100-2.2.v00.600.008	Ruth Carter	Acts	PROVISIONAL move 10 1	walks in, doors open for the suit		T5.2030.010	
 440-2.2.v00.610.002	The CADENS facility as a whole	Used	PROVISIONAL move 10 1			T5.2030.010	
 220-P2.2.v00.610.003	The squad's battle suits	Used	PROVISIONAL move 10 1	Ruth's, back on		T5.2030.010	
@@ -511,6 +516,9 @@ code	thing	concept	source	what	with	story time	tells of
 250-17.2.v00.610.001	The squad's earpieces	Used	PROVISIONAL move 10 1			T5.2030.010	
 710-59.2.v00.610.007	The squad fights without powers	Used	PROVISIONAL move 10 1			T5.2030.010	
 710-P18.2.v00.610.006	Ruth investigates inside CADENS	Used	PROVISIONAL move 10 1			T5.2030.010	
+210-P1.2.v00.610.001	Tess's own FAERIS drone	Used	PROVISIONAL move 10 1	rides with Ruth in stealth		T5.2030.010	
+250-P13.2.v00.630.001	Ruth and Tess's comms inside CADENS, through the drone	Setup planted	PROVISIONAL move 10 1	shared in talk between them, the line is not written		T5.2030.010	
+710-P87.2.v00.630.001	Tess's FAERIS keeps watch over Ruth	Setup planted	PROVISIONAL move 10 1	the drone is in there with Ruth		T5.2030.010	
 840-1.2.v00.650.003	All point-of-view stretches	Occurs	PROVISIONAL move 10 1	Narrator outside any one person, or moving between people: lines 1 to 5; third person omniscient (B-0326)	Narrator outside any one person, or moving between people	T5.2030.010	
 850-P5.2.v00.650.001	Scene: Tess runs a line of rooftops while she reads Ruth the floor plan	Occurs	PROVISIONAL move 10 1	line 1	Ruth Carter, Tess Whitford	T5.2030.010	
 850-3.2.v00.650.002	Runs and traversals	Occurs	PROVISIONAL move 10 1	Tess runs a line of rooftops while she reads Ruth the floor plan, line 1	Ruth Carter, Tess Whitford	T5.2030.010	
@@ -527,11 +535,11 @@ code	thing	concept	source	what	with	story time	tells of
 100-134.2.v00.200.001	Mercury, CADENS operative	Fact	PROVISIONAL move 10 2	work a job on the base, quartermaster or surveillance for example, which is whose is not set	Greyhound, CADENS operative	T5.2030.010	
 100-55.2.v00.500.006	Director Harriet Bourn	Relationship	PROVISIONAL move 10 2	second to the Director	Howitzer, CADENS operative	T5.2030.010	
 100-132.2.v00.500.001	Howitzer, CADENS operative	Relationship	PROVISIONAL move 10 2	second to the Director	Director Harriet Bourn	T5.2030.010	
-100-2.2.v00.500.009	Ruth Carter	Relationship	PROVISIONAL move 10 2	ally	Howitzer, CADENS operative	T5.2030.010	
+100-2.2.v00.500.010	Ruth Carter	Relationship	PROVISIONAL move 10 2	ally	Howitzer, CADENS operative	T5.2030.010	
 100-132.2.v00.500.002	Howitzer, CADENS operative	Relationship	PROVISIONAL move 10 2	ally	Ruth Carter	T5.2030.010	
-100-2.2.v00.500.010	Ruth Carter	Relationship	PROVISIONAL move 10 2	ally	Greyhound, CADENS operative	T5.2030.010	
+100-2.2.v00.500.011	Ruth Carter	Relationship	PROVISIONAL move 10 2	ally	Greyhound, CADENS operative	T5.2030.010	
 100-133.2.v00.500.001	Greyhound, CADENS operative	Relationship	PROVISIONAL move 10 2	ally	Ruth Carter	T5.2030.010	
-100-2.2.v00.500.011	Ruth Carter	Relationship	PROVISIONAL move 10 2	ally	Mercury, CADENS operative	T5.2030.010	
+100-2.2.v00.500.012	Ruth Carter	Relationship	PROVISIONAL move 10 2	ally	Mercury, CADENS operative	T5.2030.010	
 100-134.2.v00.500.001	Mercury, CADENS operative	Relationship	PROVISIONAL move 10 2	ally	Ruth Carter	T5.2030.010	
 190-16.2.v00.600.001	CADENS staff	Acts	PROVISIONAL move 10 2	look, and nobody asks		T5.2030.010	
 100-132.2.v00.600.001	Howitzer, CADENS operative	Acts	PROVISIONAL move 10 2	recognizes Ruth as an ally, where she meets this one is not set		T5.2030.010	
@@ -569,10 +577,10 @@ code	thing	concept	source	what	with	story time	tells of
 100-2.2.v00.240.004	Ruth Carter	Mind	PROVISIONAL move 10 3a	surprised		T5.2030.005~2030.020	
 100-55.2.v00.400.004	Director Harriet Bourn	Speaks	PROVISIONAL move 10 3a	"And tell Ms. Whitford I say hello."		T5.2030.005~2030.020	
 100-2.2.v00.400.008	Ruth Carter	Speaks	PROVISIONAL move 10 3a	"I . . . will."		T5.2030.005~2030.020	
-100-2.2.v00.500.012	Ruth Carter	Relationship	PROVISIONAL move 10 3a	Bourn lets her know she knows	Director Harriet Bourn	T5.2030.005~2030.020	
+100-2.2.v00.500.013	Ruth Carter	Relationship	PROVISIONAL move 10 3a	Bourn lets her know she knows	Director Harriet Bourn	T5.2030.005~2030.020	
 100-55.2.v00.500.007	Director Harriet Bourn	Relationship	PROVISIONAL move 10 3a	Bourn lets her know she knows	Ruth Carter	T5.2030.005~2030.020	
-100-2.2.v00.500.013	Ruth Carter	Relationship	PROVISIONAL move 10 3a	in it together	Tess Whitford	T5.2030.005~2030.020	
-100-19.2.v00.500.001	Tess Whitford	Relationship	PROVISIONAL move 10 3a	in it together	Ruth Carter	T5.2030.005~2030.020	
+100-2.2.v00.500.014	Ruth Carter	Relationship	PROVISIONAL move 10 3a	in it together	Tess Whitford	T5.2030.005~2030.020	
+100-19.2.v00.500.002	Tess Whitford	Relationship	PROVISIONAL move 10 3a	in it together	Ruth Carter	T5.2030.005~2030.020	
 100-55.2.v00.600.005	Director Harriet Bourn	Acts	PROVISIONAL move 10 3a	leaves Ruth behind in a room		T5.2030.005~2030.020	
 440-2.2.v00.610.005	The CADENS facility as a whole	Used	PROVISIONAL move 10 3a	a room there, where in the move is not set		T5.2030.005~2030.020	
 100-19.2.v00.610.002	Tess Whitford	Used	PROVISIONAL move 10 3a	named to Ruth's face		T5.2030.005~2030.020	
@@ -613,7 +621,7 @@ code	thing	concept	source	what	with	story time	tells of
 620-1.2.v00.300.008	Parkour and freerunning	Uses ability	PROVISIONAL move 10 5	mid-stride along a parapet	Tess Whitford	T5.2030.020	
 100-19.2.v00.320.005	Tess Whitford	Parkour move	PROVISIONAL move 10 5	mid-stride along a parapet	Balance	T5.2030.020	
 100-19.2.v00.400.002	Tess Whitford	Speaks	PROVISIONAL move 10 5	"That's my dad."		T5.2030.020	
-100-19.2.v00.500.002	Tess Whitford	Relationship	PROVISIONAL move 10 5	father and daughter	Chief John Whitford	T5.2030.020	
+100-19.2.v00.500.003	Tess Whitford	Relationship	PROVISIONAL move 10 5	father and daughter	Chief John Whitford	T5.2030.020	
 100-32.2.v00.500.002	Chief John Whitford	Relationship	PROVISIONAL move 10 5	father and daughter	Tess Whitford	T5.2030.020	
 100-19.2.v00.600.001	Tess Whitford	Acts	PROVISIONAL move 10 5	stops dead on the edge		T5.2030.020	
 100-2.2.v00.600.011	Ruth Carter	Acts	PROVISIONAL move 10 5	keeps walking		T5.2030.020	
@@ -629,7 +637,7 @@ code	thing	concept	source	what	with	story time	tells of
 830-1.2.v00.650.002	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	PROVISIONAL move 10 5	sees the same press conference through somebody's window		T5.2030.020	
 100-22.2.v00.200.001	Dr. Jericho	Fact	PROVISIONAL move 11 1	hired by Bourn after last year		T5.2040.010	
 100-22.2.v00.210.001	Dr. Jericho	Looks	PROVISIONAL move 11 1	rumpled, kind		T5.2040.010	
-100-2.2.v00.500.014	Ruth Carter	Relationship	PROVISIONAL move 11 1		Dr. Jericho	T5.2040.010	
+100-2.2.v00.500.015	Ruth Carter	Relationship	PROVISIONAL move 11 1		Dr. Jericho	T5.2040.010	
 100-22.2.v00.500.001	Dr. Jericho	Relationship	PROVISIONAL move 11 1		Ruth Carter	T5.2040.010	
 100-66.2.v00.600.002	Dr. Ryu Matsuda	Acts	PROVISIONAL move 11 1	introduces them		T5.2040.010	
 100-22.2.v00.600.001	Dr. Jericho	Acts	PROVISIONAL move 11 1	offers the good chair		T5.2040.010	
@@ -656,8 +664,8 @@ code	thing	concept	source	what	with	story time	tells of
 100-22.2.v00.620.001	Dr. Jericho	Knows	PROVISIONAL move 11 3	how many there are		T5.2040.010	T5.2010.100 (920-P47)
 830-15.2.v00.650.007	Foreshadowing	Occurs	PROVISIONAL move 11 3	not all of them are in the building		T5.2040.010	T5.2010.100 (920-P47)
 100-2.2.v00.240.005	Ruth Carter	Mind	PROVISIONAL move 11 4	does not buy it for a second, and it shows		T5.2040.010	
-100-2.2.v00.500.015	Ruth Carter	Relationship	PROVISIONAL move 11 4	Ruth trusts her	Tess Whitford	T5.2040.010	
-100-19.2.v00.500.003	Tess Whitford	Relationship	PROVISIONAL move 11 4	Ruth trusts her	Ruth Carter	T5.2040.010	
+100-2.2.v00.500.016	Ruth Carter	Relationship	PROVISIONAL move 11 4	Ruth trusts her	Tess Whitford	T5.2040.010	
+100-19.2.v00.500.004	Tess Whitford	Relationship	PROVISIONAL move 11 4	Ruth trusts her	Ruth Carter	T5.2040.010	
 710-P9.2.v00.610.002	Suspicion falls on Tess	Used	PROVISIONAL move 11 4	the team does not share it, it is Bourn's and maybe the reader's		T5.2040.010	
 100-55.2.v00.610.003	Director Harriet Bourn	Used	PROVISIONAL move 11 4	hers is the suspicion		T5.2040.010	
 250-17.2.v00.610.004	The squad's earpieces	Used	PROVISIONAL move 11 4			T5.2040.010	
@@ -676,7 +684,7 @@ code	thing	concept	source	what	with	story time	tells of
 620-1.2.v00.300.009	Parkour and freerunning	Uses ability	PROVISIONAL move 11 6	strung out in a line	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 510-1.2.v00.320.001	The Go Squad	Parkour move	PROVISIONAL move 11 6	strung out in a line	Sprint or running line	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 100-2.2.v00.400.010	Ruth Carter	Speaks	PROVISIONAL move 11 6	tells them what the expert said, between landings		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-100-19.2.v00.500.004	Tess Whitford	Relationship	PROVISIONAL move 11 6	the line does not change shape	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+100-19.2.v00.500.005	Tess Whitford	Relationship	PROVISIONAL move 11 6	the line does not change shape	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 510-1.2.v00.500.001	The Go Squad	Relationship	PROVISIONAL move 11 6	the line does not change shape	Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 510-1.2.v00.600.006	The Go Squad	Acts	PROVISIONAL move 11 6	treat Tess no differently, the same gaps beside her, the same ribbing		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 410-P11.2.v00.610.004	The rooftops of the squad's training runs	Used	PROVISIONAL move 11 6			T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)

@@ -45,3 +45,10 @@ Beats and rulings, not finished pages.
 | 830-20.2.v00.650.007 | PROVISIONAL move 10 1 | Occurs | the suit signifies enough |  |
 | 830-20.2.v00.650.008 | PROVISIONAL move 11 5 | Occurs | He holds the door |  |
 | 830-20.2.v00.650.009 | PROVISIONAL move 11 7 | Occurs | replays to an empty couch |  |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-20.2.p00.650.001 | PROPOSED move 19 5 | Occurs | carrying Kain's coat |  |
+| 830-20.2.p00.650.002 | PROPOSED move 19 8 | Occurs | Kain takes his coat back without looking at him |  |

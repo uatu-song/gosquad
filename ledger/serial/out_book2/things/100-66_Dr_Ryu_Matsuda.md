@@ -106,9 +106,3 @@ Beats and rulings, not finished pages.
 | 100-66.2.v00.860.001 | PROVISIONAL move 8 6 | Makes a joke | gets it wrong socially by being too interested | Awkwardness |
 | 100-66.2.v00.400.003 | PROVISIONAL move 8 7 | Speaks | no buttons |  |
 | 100-66.2.v00.600.002 | PROVISIONAL move 11 1 | Acts | introduces them |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-66.2.p00.610.001 | PROPOSED move 19 4 | Used | one option, men asking after him |  |

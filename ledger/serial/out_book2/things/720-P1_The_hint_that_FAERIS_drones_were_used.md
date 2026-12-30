@@ -21,3 +21,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 720-P1.2.v00.610.001 | PROVISIONAL move 8 8 | Used |  |  |
 | 720-P1.2.v00.610.002 | PROVISIONAL move 11 3 | Used |  |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 720-P1.2.p00.610.001 | PROPOSED move 19 11 | Used |  |  |

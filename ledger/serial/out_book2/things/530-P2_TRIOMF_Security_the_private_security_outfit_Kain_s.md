@@ -26,6 +26,6 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 530-P2.2.p00.610.001 | PROPOSED move 19 1 | Used | down on the corner |  |
-| 530-P2.2.p00.610.002 | PROPOSED move 19 2 | Used | the patrol |  |
-| 530-P2.2.p00.610.003 | PROPOSED move 19 4 | Used |  |  |
+| 530-P2.2.p00.610.001 | PROPOSED move 19 5 | Used | its garage |  |
+| 530-P2.2.p00.600.001 | PROPOSED move 19 14 | Acts | rolls out to the marchers' blocks |  |
+| 530-P2.2.p00.620.001 | PROPOSED move 19 14 | Knows | not who else lives there |  |

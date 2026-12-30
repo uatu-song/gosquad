@@ -18,3 +18,9 @@ Beats and rulings, not finished pages.
 | 440-2.2.v00.610.004 | PROVISIONAL move 10 3 | Used |  |  |
 | 440-2.2.v00.610.005 | PROVISIONAL move 10 3a | Used | a room there, where in the move is not set |  |
 | 440-2.2.v00.610.006 | PROVISIONAL move 10 4 | Used |  |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 440-2.2.p00.610.001 | PROPOSED move 19 3 | Used |  |  |

@@ -9,7 +9,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 69 | 15 |  | 84 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  | 6 |  |  | 6 |
+| PROPOSED |  | 8 |  |  | 8 |
 | ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1762,35 +1762,39 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M18 7
 - Shown: Book 2 move 18 7 (Ruth Carter, Leah Turner, Ahdia Bacchus, Tess Whitford, Victor Hernandez)
 
+**T5.2100.140** Ruth finishes mending Leah and goes to CADENS alone (920-P146; before/after only; PROPOSED)
+- Placed by: M19 1 and 2, PROPOSED; read as the same night because M18 7 and M19 1 show the same mending
+- Shown: Book 2 move 19 1-2 PROPOSED (Ruth Carter, Leah Turner, Tess Whitford)
+
+**T5.2100.150** Tess sends her FAERIS off Ruth to follow Kain (920-P147; before/after only; PROPOSED)
+- Placed by: M19 3 and 4, PROPOSED
+- Shown: Book 2 move 19 3-4 PROPOSED (Ruth Carter, Tess Whitford)
+
+**T5.2100.160** Kain, furious that one of his was taken, orders the chief about; Tess listens (920-P148; before/after only; PROPOSED)
+- Placed by: M19 5, 7 and 8, PROPOSED; cut against the lab; "tomorrow" fits the podium of M18 8
+- Shown: Book 2 move 19 5 PROPOSED (Harding Kain, Chief John Whitford, Tess Whitford); Book 2 move 19 7-8 PROPOSED (Harding Kain, Tess Whitford, Chief John Whitford)
+
+**T5.2100.165** Jericho names Eidolon to Ruth (920-P149; before/after only; PROPOSED)
+- Placed by: M19 6 and 9 to 11, PROPOSED; cut against the garage
+- Shown: Book 2 move 19 6 PROPOSED (Dr. Jericho, Ruth Carter); Book 2 move 19 9-11 PROPOSED (Dr. Jericho, Ruth Carter)
+
+**T5.2100.170** The drone goes back to CADENS on its own (920-P150; before/after only; PROPOSED)
+- Placed by: M19 12, PROPOSED
+- Shown: Book 2 move 19 12 PROPOSED (Tess Whitford)
+
+**T5.2100.180** Leta and Tess at the apartment (920-P151; before/after only; PROPOSED)
+- Placed by: M19 13 "later that night", PROPOSED
+- Shown: Book 2 move 19 13 PROPOSED (Leta Owolowo, The marchers, Tess Whitford)
+
+**T5.2100.190** Kain calls the Secretary and sends TRIOMF Security into the neighbourhoods (920-P152; before/after only; PROPOSED)
+- Placed by: M19 14, PROPOSED; before the podium by order of the garage scene, the beat does not say
+- Shown: Book 2 move 19 14 PROPOSED (Harding Kain)
+
 ## T5.2110 Kain steps into the middle
 
 **T5.2110.010** Kain says the police have failed the city; his security takes the corners (920-P138; before/after only)
 - Placed by: M18 8, morning to evening
 - Shown: Book 2 move 18 8 (Chief John Whitford, Harding Kain)
-
-## T5.2120 Tess goes at them
-
-**T5.2120.010** Tess looks at Leah, and at TRIOMF Security on the corner (920-P139; before/after only; PROPOSED)
-- Placed by: M19 1
-- Shown: Book 2 move 19 1 PROPOSED (Leah Turner, Tess Whitford)
-
-**T5.2120.020** Tess takes a TRIOMF Security patrol apart and streams it (920-P140; before/after only; PROPOSED)
-- Placed by: M19 2, "NIGHT"
-- Shown: Book 2 move 19 2 PROPOSED (Tess Whitford)
-
-## T5.2130 What it brings home
-
-**T5.2130.010** The stream is everywhere and Tess is pleased (920-P141; before/after only; PROPOSED)
-- Placed by: M19 3
-- Shown: Book 2 move 19 3 PROPOSED (Tess Whitford)
-
-**T5.2130.020** Kain does not pull TRIOMF Security back, and it lands on one of the squad's own (920-P142; before/after only; PROPOSED)
-- Placed by: M19 4 and 5; which one is not picked
-- Shown: Book 2 move 19 4-5 PROPOSED (Harding Kain, Tess Whitford)
-
-**T5.2130.030** Tess and Leta, by video call or at their apartment (920-P143; before/after only; PROPOSED)
-- Placed by: M19 6 "later that night"; which night is not set
-- Shown: Book 2 move 19 6 PROPOSED (nobody on the page)
 
 ## T5.2900
 

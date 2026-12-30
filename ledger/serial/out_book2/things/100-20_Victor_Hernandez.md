@@ -127,9 +127,3 @@ Beats and rulings, not finished pages.
 | 100-20.2.v00.800.001 | PROVISIONAL move 9 6b | Theme | the two who disagree loudest move as one thing | Ben Bukowski, Team and chosen family |
 | 100-20.2.v00.500.003 | PROVISIONAL move 9 6c | Relationship | at her side from here on | Ruth Carter |
 | 100-20.2.v00.600.004 | PROVISIONAL move 9 6c | Acts | lands next to Ruth and stays there |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-20.2.p00.610.001 | PROPOSED move 19 4 | Used | one option |  |

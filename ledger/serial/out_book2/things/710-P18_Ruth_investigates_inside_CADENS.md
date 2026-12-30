@@ -30,3 +30,10 @@ Beats and rulings, not finished pages.
 | 710-P18.2.v00.610.009 | PROVISIONAL move 10 3a | Used |  |  |
 | 710-P18.2.v00.610.010 | PROVISIONAL move 11 1 | Used |  |  |
 | 710-P18.2.v00.610.011 | PROVISIONAL move 11 2 | Used |  |  |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P18.2.p00.635.001 | PROPOSED move 19 2 | Setup returns |  |  |
+| 710-P18.2.p00.635.002 | PROPOSED move 19 6 | Setup returns |  |  |

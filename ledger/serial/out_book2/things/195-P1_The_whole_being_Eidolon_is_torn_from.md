@@ -21,3 +21,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 195-P1.2.r00.900.001 | B-0242 | Ruled | Book 2 gets a scene showing Bellatrix tearing a fragment of fear out of a single whole being. The being is not from Earth or the third dimension. Placement in the book not set. | Eidolon, Bellatrix, The tearing: Eidolon's origin |
 | 195-P1.2.r00.900.002 | B-0287, changed in part by B-0309 | Ruled | The ten tearing shots (Bellatrix tears the fear fragment out of the whole being; Eidolon's origin) are ratified. The tearing is its own chapter, no part of chapter 4. It sits after Geneva is shot; chapter number not set. Shots: BEATS_FEAR_RESPONSE.md. | Eidolon, Bellatrix, Geneva Windrow, Geneva's assassination, The tearing: Eidolon's origin |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 195-P1.2.p00.610.001 | PROPOSED move 19 9 | Used |  |  |

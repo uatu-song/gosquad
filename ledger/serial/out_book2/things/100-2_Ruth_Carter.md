@@ -54,7 +54,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.500.011 | move 18 7 | Relationship | gives it to her straight | Leah Turner |
 | 100-2.2.b00.600.011 | move 18 7 | Acts | waits with the kit, examines the knee, then the face |  |
 
-## Rulings (69)
+## Rulings (74)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -118,17 +118,22 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.058 | B-0417 | Ruled | At Ahdia's door Ruth does not know there is an emergency. She thinks Ahdia is sleeping, or at least that is what she is being told to believe, and she has no choice. (Said in the reader thread, answering why Ruth would not go in and find the empty bed; relayed by the coordinator.) | Ahdia Bacchus |
 | 100-2.2.r00.900.059 | B-0438 | Ruled | Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in. | Tess Whitford, Victor Hernandez, Leah Turner, The squad gets Leah out without Ahdia |
 | 100-2.2.r17.900.060 | B-0446, changed in part by B-0448 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
-| 100-2.2.r00.900.061 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.062 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.063 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.064 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.065 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.066 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.067 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.068 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.069 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r19.900.061 | B-0457, part of it a maybe | Ruled | Move 19 should involve Tess's FAERIS drone, which is a relationship and not just a tool constantly trailing her; this sets up and hints at the AI sentience plotline of later books. Offered as maybes: she uses her FAERIS to infiltrate and spy on Kain in a meeting with her father, or she taps a server holding CCTV footage of them talking. The scene needs her to abandon Ruth or leave Ruth unprotected, and how she is protecting Ruth in the first place needs light setup. | Tess Whitford, Harding Kain, FAERIS, Tess's own FAERIS drone, Tess's FAERIS keeps watch over Ruth, Tess and her FAERIS, a relationship |
+| 100-2.2.r00.900.062 | B-0458 | Ruled | To address here, in order of priority: (1) Ruth's story arc, with her actually doing some investigation; (2) Eidolon's presence more explicitly detailed, perhaps for the first time, and the extent of his abilities to stoke fear; (3) Tess's relationship with her FAERIS. | Eidolon, Tess Whitford, FAERIS, Tess's own FAERIS drone, Tess and her FAERIS, a relationship |
+| 100-2.2.r00.900.063 | B-0459, part of it a maybe | Ruled | Offered as questions and an opportunity: Ruth comes from mending Leah's injury; that may motivate her to step up her investigation inside CADENS, and bring her to Jericho to talk about Eidolon. Jericho has not yet told anyone about Eidolon; this could be the opportunity. | Dr. Jericho, Eidolon, Leah Turner, CADENS |
+| 100-2.2.r19.900.064 | B-0461 | Ruled | Joe's go-ahead to lay move 19 out on the footing agreed in the thread: Ruth leaves from mending Leah and goes to Jericho alone, who names Eidolon; Tess takes her FAERIS off Ruth to spy on Kain and her father, learns of the clones and that her father is a goon. The shots are Claude's proposal, not ratified. | Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, FAERIS, Eidolon, Tess's own FAERIS drone, Tess's FAERIS keeps watch over Ruth |
+| 100-2.2.r10.900.065 | B-0462 | Ruled | The drone's field adaptive abilities are the only way Ruth and Tess can maintain comms inside the secure CADENS facility. That is shared in move 10. | Tess Whitford, CADENS, FAERIS, Tess's own FAERIS drone, Ruth and Tess's comms inside CADENS, through the drone |
+| 100-2.2.r00.900.066 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.067 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.068 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.069 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.070 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.071 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.072 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.073 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.074 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (69)
+## Ratified PROVISIONALLY, expected to change, counted apart (70)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -179,10 +184,11 @@ Beats and rulings, not finished pages.
 | 100-2.2.v00.400.007 | PROVISIONAL move 9 12 | Speaks | asks what she would be looking for |  |
 | 100-2.2.v00.500.008 | PROVISIONAL move 9 12 | Relationship | her answer is not set here | Director Harriet Bourn |
 | 100-2.2.v00.220.005 | PROVISIONAL move 10 1 | Wears | the CADENS battle suit again, the one she shucked off on the roof |  |
+| 100-2.2.v00.500.009 | PROVISIONAL move 10 1 | Relationship | the drone is how they stay in contact | Tess Whitford |
 | 100-2.2.v00.600.008 | PROVISIONAL move 10 1 | Acts | walks in, doors open for the suit |  |
-| 100-2.2.v00.500.009 | PROVISIONAL move 10 2 | Relationship | ally | Howitzer, CADENS operative |
-| 100-2.2.v00.500.010 | PROVISIONAL move 10 2 | Relationship | ally | Greyhound, CADENS operative |
-| 100-2.2.v00.500.011 | PROVISIONAL move 10 2 | Relationship | ally | Mercury, CADENS operative |
+| 100-2.2.v00.500.010 | PROVISIONAL move 10 2 | Relationship | ally | Howitzer, CADENS operative |
+| 100-2.2.v00.500.011 | PROVISIONAL move 10 2 | Relationship | ally | Greyhound, CADENS operative |
+| 100-2.2.v00.500.012 | PROVISIONAL move 10 2 | Relationship | ally | Mercury, CADENS operative |
 | 100-2.2.v00.600.009 | PROVISIONAL move 10 2 | Acts | runs into them one at a time while moving through the base |  |
 | 100-2.2.v00.600.010 | PROVISIONAL move 10 2 | Acts | walks, and looks at who looks at her |  |
 | 100-2.2.v00.610.004 | PROVISIONAL move 10 2 | Used | there, end of story |  |
@@ -192,12 +198,34 @@ Beats and rulings, not finished pages.
 | 100-2.2.v00.240.003 | PROVISIONAL move 10 3a | Mind | think they are being sneaky | Tess Whitford |
 | 100-2.2.v00.240.004 | PROVISIONAL move 10 3a | Mind | surprised |  |
 | 100-2.2.v00.400.008 | PROVISIONAL move 10 3a | Speaks | "I . . . will." |  |
-| 100-2.2.v00.500.012 | PROVISIONAL move 10 3a | Relationship | Bourn lets her know she knows | Director Harriet Bourn |
-| 100-2.2.v00.500.013 | PROVISIONAL move 10 3a | Relationship | in it together | Tess Whitford |
+| 100-2.2.v00.500.013 | PROVISIONAL move 10 3a | Relationship | Bourn lets her know she knows | Director Harriet Bourn |
+| 100-2.2.v00.500.014 | PROVISIONAL move 10 3a | Relationship | in it together | Tess Whitford |
 | 100-2.2.v00.800.006 | PROVISIONAL move 10 3a | Theme | they think they are being sneaky | Tess Whitford, Secrets and their cost |
 | 100-2.2.v00.600.011 | PROVISIONAL move 10 5 | Acts | keeps walking |  |
-| 100-2.2.v00.500.014 | PROVISIONAL move 11 1 | Relationship |  | Dr. Jericho |
+| 100-2.2.v00.500.015 | PROVISIONAL move 11 1 | Relationship |  | Dr. Jericho |
 | 100-2.2.v00.400.009 | PROVISIONAL move 11 2 | Speaks | asks sideways, with no cover story, how a person gets into a sealed room and out |  |
 | 100-2.2.v00.240.005 | PROVISIONAL move 11 4 | Mind | does not buy it for a second, and it shows |  |
-| 100-2.2.v00.500.015 | PROVISIONAL move 11 4 | Relationship | Ruth trusts her | Tess Whitford |
+| 100-2.2.v00.500.016 | PROVISIONAL move 11 4 | Relationship | Ruth trusts her | Tess Whitford |
 | 100-2.2.v00.400.010 | PROVISIONAL move 11 6 | Speaks | tells them what the expert said, between landings |  |
+
+## PROPOSED beats, not ratified, not in any total (17)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-2.2.p00.230.001 | PROPOSED move 19 1 | Body | hands steady, her jaw is not |  |
+| 100-2.2.p00.300.001 | PROPOSED move 19 1 | Uses ability | mends her | Medicine |
+| 100-2.2.p00.600.001 | PROPOSED move 19 1 | Acts | finishes Leah's knee, then the face |  |
+| 100-2.2.p00.220.001 | PROPOSED move 19 2 | Wears | the CADENS suit |  |
+| 100-2.2.p00.400.001 | PROPOSED move 19 2 | Speaks | "What does that to people?", to nobody |  |
+| 100-2.2.p00.600.002 | PROPOSED move 19 2 | Acts | packs the kit, puts on the CADENS suit and leaves, unasked |  |
+| 100-2.2.p00.800.001 | PROPOSED move 19 2 | Theme | the first thing in the book she decides alone | Choosing what to do with power |
+| 100-2.2.p00.600.003 | PROPOSED move 19 3 | Acts | crosses the forecourt |  |
+| 100-2.2.p00.400.002 | PROPOSED move 19 6 | Speaks | asks as a doctor what the cause is |  |
+| 100-2.2.p00.500.001 | PROPOSED move 19 6 | Relationship | she puts it as a doctor | Dr. Jericho |
+| 100-2.2.p00.600.004 | PROPOSED move 19 6 | Acts | does not ask who shot Geneva |  |
+| 100-2.2.p00.620.001 | PROPOSED move 19 6 | Knows | the cases, a hand on a holster, a stampede, a man punching a tied woman in the face |  |
+| 100-2.2.p00.620.002 | PROPOSED move 19 9 | Knows | Eidolon's name and what it does |  |
+| 100-2.2.p00.400.003 | PROPOSED move 19 10 | Speaks | asks the next question to her ear |  |
+| 100-2.2.p00.500.002 | PROPOSED move 19 10 | Relationship | the way she has for weeks | Tess Whitford |
+| 100-2.2.p00.600.005 | PROPOSED move 19 10 | Acts | touches the earpiece, goes on without it |  |
+| 100-2.2.p00.310.001 | PROPOSED move 19 11 | Ability limit | cannot check it |  |

@@ -62,8 +62,10 @@ Beats and rulings, not finished pages.
 | 100-P2.2.r00.900.026 | B-0399, series | Ruled | The benevolent racism at the ball is low-key character defining for Korede. He slowly gets radicalized, rendered complete when his sister (Leta) is killed. The ball is the slow simmer of rage he builds below the surface. | Korede Owolowo, The policeman's ball, Benevolent racism at the ball, Korede's slow radicalization |
 | 100-P2.2.r00.900.027 | B-0449 | Ruled | Around move 19 Tess needs another scene with Leta: either she is on a video call with her, or they are at Leta and Tess's apartment later that night. | Tess Whitford |
 
-## PROPOSED beats, not ratified, not in any total (1)
+## PROPOSED beats, not ratified, not in any total (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-P2.2.p00.500.001 | PROPOSED move 19 6 | Relationship | another scene together, by video call or at their apartment, what passes is not set | Tess Whitford |
+| 100-P2.2.p00.400.001 | PROPOSED move 19 13 | Speaks | something about the chief, a holding shape |  |
+| 100-P2.2.p00.500.001 | PROPOSED move 19 13 | Relationship | what passes is Joe's to give | Tess Whitford |
+| 100-P2.2.p00.600.001 | PROPOSED move 19 13 | Acts | cleans zip-tie cuts on a marcher's wrists |  |

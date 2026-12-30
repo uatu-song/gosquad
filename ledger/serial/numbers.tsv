@@ -374,6 +374,7 @@
 250	P10	shopnewtv		The TV in Leah's new shop
 250	P11	stationfeed		The station's camera feed
 250	P12	arenacams		The cameras where Leah is held
+250	P13	insidecomms		Ruth and Tess's comms inside CADENS, through the drone
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -861,6 +862,7 @@
 450	26	kainlift		The elevators down to the tank room
 450	27	tankroom	ITM-KAIN-CLONE-TANKS	The tank room under the building
 450	28	tanks		The tanks with the Kain copies
+450	P1	triomfgarage		The TRIOMF Security garage
 460	1	usa		The United States
 460	2	glacier	LOC-MONTANA	Glacier National Park, Montana
 460	3	childcare		The Army base childcare
@@ -1160,6 +1162,9 @@
 710	P83	tessvtriomf		Tess goes straight at Kain's side
 710	P84	tessshame		Tess is ashamed of her father, the chief
 710	P85	feartraining		The fear training, in flashback
+710	P86	noexpose		The squad's identity is not to be threatened
+710	P87	faeriswatch		Tess's FAERIS keeps watch over Ruth
+710	P88	tessfaeris		Tess and her FAERIS, a relationship
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1579,6 +1584,7 @@
 850	P14	scene: Scene: Victor and Tess drop the guards in the smoke		Scene: Victor and Tess drop the guards in the smoke
 850	P15	scene: Scene: The held people run for it		Scene: The held people run for it
 850	P16	scene: Scene: Tess takes a TRIOMF Security patrol apart alone		Scene: Tess takes a TRIOMF Security patrol apart alone
+850	P17	scene: Scene: Tess and her FAERIS follow Kain and her father through the garage		Scene: Tess and her FAERIS follow Kain and her father through the garage
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
 920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
 920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts
@@ -1949,3 +1955,10 @@
 920	P143	b_tessletanight		Event: Tess and Leta, by video call or at their apartment
 920	P144	b_phonestaken		Event: The phones and shoes are taken and the two who helped are hauled off
 920	P145	b_leahfear		Event: Leah, held and scared, thinks about Firas and fear
+920	P146	b_ruthleaves		Event: Ruth finishes mending Leah and goes to CADENS alone
+920	P147	b_droneoff		Event: Tess sends her FAERIS off Ruth to follow Kain
+920	P148	b_garage		Event: Kain, furious that one of his was taken, orders the chief about; Tess listens
+920	P149	b_eidolonnamed		Event: Jericho names Eidolon to Ruth
+920	P150	b_droneback		Event: The drone goes back to CADENS on its own
+920	P151	b_tessleta		Event: Leta and Tess at the apartment
+920	P152	b_kainhalf		Event: Kain calls the Secretary and sends TRIOMF Security into the neighbourhoods

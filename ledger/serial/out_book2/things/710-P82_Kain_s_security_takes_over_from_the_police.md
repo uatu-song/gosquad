@@ -8,8 +8,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P82.2.b00.630.001 | move 18 8 | Setup planted |  |  |
 
-## PROPOSED beats, not ratified, not in any total (1)
+## PROPOSED beats, not ratified, not in any total (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P82.2.p00.635.001 | PROPOSED move 19 1 | Setup returns |  |  |
+| 710-P82.2.p00.630.001 | PROPOSED move 19 8 | Setup planted | where he will stand tomorrow |  |
+| 710-P82.2.p00.610.001 | PROPOSED move 19 14 | Used |  |  |

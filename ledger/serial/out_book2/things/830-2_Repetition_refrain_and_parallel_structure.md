@@ -33,3 +33,10 @@ Beats and rulings, not finished pages.
 | 830-2.2.v00.650.002 | PROVISIONAL move 8 7 | Occurs | so no buttons. Ryu: no buttons |  |
 | 830-2.2.v00.650.003 | PROVISIONAL move 10 2 | Occurs | she looks at who looks at her |  |
 | 830-2.2.v00.650.004 | PROVISIONAL move 11 6 | Occurs | the same gaps taken beside her, the same ribbing |  |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-2.2.p00.650.001 | PROPOSED move 19 9 | Occurs | A room. A crowd. A city. |  |
+| 830-2.2.p00.650.002 | PROPOSED move 19 10 | Occurs | Nothing comes back |  |
