@@ -64,3 +64,11 @@ Beats and rulings, not finished pages.
 | 830-4.2.v00.650.007 | PROVISIONAL move 10 3a | Occurs | Ruth and Tess think they are being sneaky |  |
 | 830-4.2.v00.650.008 | PROVISIONAL move 10 4 | Occurs | Kain, praising the chief by first name |  |
 | 830-4.2.v00.650.009 | PROVISIONAL move 11 2 | Occurs | He treats it as a lovely problem |  |
+
+## PROPOSED beats, not ratified, not in any total (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-4.2.p00.650.001 | PROPOSED move 18 2 | Occurs | to file a complaint, loudly and at length |  |
+| 830-4.2.p00.650.002 | PROPOSED move 18 3 | Occurs | nobody is watching it |  |
+| 830-4.2.p00.650.003 | PROPOSED move 18 6 | Occurs | thanks the officers for their time |  |

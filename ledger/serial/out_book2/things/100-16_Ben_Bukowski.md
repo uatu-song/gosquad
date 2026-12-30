@@ -94,7 +94,7 @@ Beats and rulings, not finished pages.
 | 100-16.2.b00.610.004 | move 17 1 | Used | in the clip |  |
 | 100-16.2.b00.610.005 | move 17 2 | Used | the boyfriend with the cheque, he guesses |  |
 
-## Rulings (24)
+## Rulings (25)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -121,7 +121,8 @@ Beats and rulings, not finished pages.
 | 100-16.2.r00.900.021 | B-0388, changed in part by B-0389 | Ruled | Ben is not on the security detail at the policeman's ball (this removes Claude's holding pick). Whether the No also covers Ben taking the security job in move 14 is not clear from the words; asked. Said in the reader thread; relayed by the coordinator. | The policeman's ball |
 | 100-16.2.r00.900.022 | B-0389 | Ruled | Ben is just not working the detail at the ball. His taking the security job in move 14 is not affected. | The policeman's ball |
 | 100-16.2.r00.900.023 | B-0400 | Ruled | Where Ben's evidence is turned on him, the words are "Fake news!", not "conspiracy theory". | Ben's evidence is turned into "Fake news!" |
-| 100-16.2.r00.900.024 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
+| 100-16.2.r00.900.024 | B-0413 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
+| 100-16.2.r00.900.025 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (20)
 
@@ -147,3 +148,14 @@ Beats and rulings, not finished pages.
 | 100-16.2.v00.600.002 | PROVISIONAL move 9 6b | Acts | go over the same rail together, neither remarks on it | Victor Hernandez |
 | 100-16.2.v00.800.002 | PROVISIONAL move 9 6b | Theme | the two who disagree loudest move as one thing | Victor Hernandez, Team and chosen family |
 | 100-16.2.v00.860.001 | PROVISIONAL move 9 6b | Makes a joke | a good way to break an ankle before anybody needs them | Deadpan and dry wit |
+
+## PROPOSED beats, not ratified, not in any total (6)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-16.2.p00.400.001 | PROPOSED move 18 2 | Speaks | the complaint |  |
+| 100-16.2.p00.600.001 | PROPOSED move 18 2 | Acts | walks in bare-faced and files a complaint, loudly and at length |  |
+| 100-16.2.p00.800.001 | PROPOSED move 18 2 | Theme | goes as himself | Ordinary people choosing to act |
+| 100-16.2.p00.400.002 | PROPOSED move 18 4 | Speaks | his voice carries from the front |  |
+| 100-16.2.p00.400.003 | PROPOSED move 18 6 | Speaks | runs out of complaint, thanks the officers |  |
+| 100-16.2.p00.600.002 | PROPOSED move 18 6 | Acts | leaves |  |

@@ -143,7 +143,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.400.013 | move 16 1 | Speaks | three men behind a door and a line that sounded like nonsense |  |
 | 100-19.2.b00.400.014 | move 16 1 | Speaks | "He'll eat you." |  |
 
-## Rulings (49)
+## Rulings (50)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -193,9 +193,10 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.044 | B-0396 | Ruled | Maintained: Leta and Korede do not know the Go Squad identities (Tess's included). Leta's motivation for the ball is to get intel that could be useful for the protest organizing. | Leta Owolowo, Korede Owolowo, The Go Squad, The policeman's ball |
 | 100-19.2.r00.900.045 | B-0397 | Ruled | Tess should still go up a drainpipe in the dress, but at the mansion where the ball is being held, so that she can get into position to eavesdrop. (So the ball is at a mansion, not a hotel; whose is not said. Said in the reader thread, quoting that reader on the cut drainpipe; relayed by the coordinator.) | Kain's mansion, The policeman's ball, The mansion where the ball is held, The drainpipe at the mansion, The dress Tess wears to the ball |
 | 100-19.2.r00.900.046 | B-0404 | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | Ruth Carter, Ahdia Bacchus, Leah Turner, The policeman's ball |
-| 100-19.2.r00.900.047 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.048 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.049 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r00.900.047 | B-0413 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Ben Bukowski, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
+| 100-19.2.r00.900.048 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.049 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.050 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (26)
 
@@ -227,3 +228,10 @@ Beats and rulings, not finished pages.
 | 100-19.2.v00.500.003 | PROVISIONAL move 11 4 | Relationship | Ruth trusts her | Ruth Carter |
 | 100-19.2.v00.620.001 | PROVISIONAL move 11 4 | Knows | has heard all of it |  |
 | 100-19.2.v00.500.004 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | The Go Squad |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-19.2.p00.600.001 | PROPOSED move 18 1 | Acts | has it on her phone, tries Ahdia with the others |  |
+| 100-19.2.p00.600.002 | PROPOSED move 18 3 | Acts | cuts the feed, off the page |  |

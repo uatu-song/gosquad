@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (17)
+## In the ratified shots (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,9 +20,8 @@ Beats and rulings, not finished pages.
 | 830-2.2.b00.650.012 | hall afterward 5 | Occurs | Nobody climbs down. Nobody walks away |  |
 | 830-2.2.b00.650.013 | move 13 1a | Occurs | the same soft thing |  |
 | 830-2.2.b00.650.014 | move 14 5a | Occurs | Ruth catches it again |  |
-| 830-2.2.b00.650.015 | move 17 6 | Occurs | He does not make the joke. He does not make the joke |  |
-| 830-2.2.b00.650.016 | tearing 1 | Occurs | No ground and no sky |  |
-| 830-2.2.b00.650.017 | tearing 9 | Occurs | It refuses. She waits. It feeds |  |
+| 830-2.2.b00.650.015 | tearing 1 | Occurs | No ground and no sky |  |
+| 830-2.2.b00.650.016 | tearing 9 | Occurs | It refuses. She waits. It feeds |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 

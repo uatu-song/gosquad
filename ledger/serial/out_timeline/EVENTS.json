@@ -11916,12 +11916,26 @@
 "100-P8"
 ],
 "prop": ""
+},
+{
+"k": "r",
+"b": 2,
+"c": "M18",
+"a": 1,
+"z": 1,
+"who": [
+"100-19",
+"100-2",
+"100-16",
+"100-20"
+],
+"prop": "PROPOSED"
 }
 ]
 },
 {
 "code": "920-P111",
-"at": "T5.2100.010~2100.040",
+"at": "T5.2100.010~2100.050",
 "how": "span",
 "title": "Ahdia is not in her room",
 "why": "M17 4: an empty bed; where she is and since when is not said",
@@ -11968,7 +11982,7 @@
 "code": "920-P107",
 "at": "T5.2100.020",
 "how": "order",
-"title": "Leah is booked, slow, on purpose",
+"title": "Leah is held in an office at the station, not booked",
 "why": "M17 3a",
 "by": [],
 "part": [],
@@ -12010,10 +12024,35 @@
 ]
 },
 {
-"code": "920-P110",
+"code": "920-P120",
+"at": "T5.2100.035~2100.050",
+"how": "span",
+"title": "The squad tries Ahdia, gets nothing, and plans without her",
+"why": "M18 1; holding place",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 1,
+"z": 1,
+"who": [
+"100-19",
+"100-2",
+"100-16",
+"100-20"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P119",
 "at": "T5.2100.040",
 "how": "order",
-"title": "Victor comes for Leah at the station",
+"title": "Leah is still in the room when nobody comes from the penthouse",
 "why": "M17 6",
 "by": [],
 "part": [],
@@ -12025,10 +12064,58 @@
 "a": 6,
 "z": 6,
 "who": [
-"100-20",
 "100-21"
 ],
 "prop": ""
+}
+]
+},
+{
+"code": "920-P121",
+"at": "T5.2100.060",
+"how": "order",
+"title": "Ben talks, Tess cuts the feed, and Victor gets Leah out",
+"why": "M18 2 to 6",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 2,
+"z": 6,
+"who": [
+"100-16",
+"190-P21",
+"100-19",
+"100-20",
+"100-21"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P122",
+"at": "T5.2100.070",
+"how": "order",
+"title": "On a rooftop Leah cuts across what Victor has been building to",
+"why": "M18 7",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 7,
+"z": 7,
+"who": [
+"100-20",
+"100-21"
+],
+"prop": "PROPOSED"
 }
 ]
 },
@@ -12584,6 +12671,10 @@
 ],
 "190-P18": [
 "The cops who arrest and book Leah",
+""
+],
+"190-P21": [
+"The cops at the station who come to look",
 ""
 ]
 }

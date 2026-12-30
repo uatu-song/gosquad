@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (7)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,9 +10,8 @@ Beats and rulings, not finished pages.
 | 410-P4.2.b00.610.002 | station 1 | Used | front desk |  |
 | 410-P4.2.b00.610.003 | station 4 | Used |  |  |
 | 410-P4.2.b00.610.004 | station 6 | Used | the steps outside |  |
-| 410-P4.2.b00.610.005 | move 17 3a | Used | the same desk where she bailed Victor out |  |
-| 410-P4.2.b00.610.006 | move 17 4 | Used |  |  |
-| 410-P4.2.b00.610.007 | move 17 6 | Used | the same bench, the other way round |  |
+| 410-P4.2.b00.610.005 | move 17 3a | Used | she is walked past the desk where she bailed Victor out |  |
+| 410-P4.2.b00.610.006 | move 17 6 | Used |  |  |
 
 ## Rulings (7)
 
@@ -33,3 +32,12 @@ Beats and rulings, not finished pages.
 | 410-P4.2.v00.610.001 | PROVISIONAL move 8 8 | Used | interview room |  |
 | 410-P4.2.v00.610.002 | PROVISIONAL move 9 1 | Used | lobby |  |
 | 410-P4.2.v00.610.003 | PROVISIONAL move 9 3 | Used |  |  |
+
+## PROPOSED beats, not ratified, not in any total (4)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 410-P4.2.p00.610.001 | PROPOSED move 18 2 | Used | the front desk |  |
+| 410-P4.2.p00.610.002 | PROPOSED move 18 3 | Used | a monitor behind the desk turns to snow |  |
+| 410-P4.2.p00.610.003 | PROPOSED move 18 4 | Used | corridors, offices, wrong doors |  |
+| 410-P4.2.p00.610.004 | PROPOSED move 18 6 | Used | the window and the front desk |  |

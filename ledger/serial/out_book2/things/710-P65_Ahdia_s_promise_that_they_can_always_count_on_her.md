@@ -14,3 +14,9 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P65.2.r00.900.001 | B-0401 | Ruled | The Leah and Ahdia late-night chat comes before move 17 and holds a promise: Ahdia says she will be there for everyone, Leah included; if they are ever in trouble they can always count on her; something about having more money than she can spend on all the slurpees and twizzlers she wants. So at the station Leah, instead of calling Victor (no money, a non-profit operator), thinks she chooses wisely and calls Ahdia. No dice. | Leah Turner, Ahdia Bacchus, Victor Hernandez, The police station (desk, lobby, interview room, steps), Twizzlers |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P65.2.p00.610.001 | PROPOSED move 18 5 | Used | broken |  |

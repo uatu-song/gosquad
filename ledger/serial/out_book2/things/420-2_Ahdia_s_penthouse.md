@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (28)
+## In the ratified shots (29)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -34,6 +34,7 @@ Beats and rulings, not finished pages.
 | 420-2.2.b00.610.026 | late night with Leah and Ahdia 2 | Used |  |  |
 | 420-2.2.b00.610.027 | move 16 1 | Used | the roof |  |
 | 420-2.2.b00.610.028 | move 17 3b | Used | the hall |  |
+| 420-2.2.b00.610.029 | move 17 6 | Used | nobody is coming from it |  |
 
 ## Rulings (14)
 

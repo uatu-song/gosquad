@@ -22,3 +22,9 @@ Beats and rulings, not finished pages.
 | 220-P4.2.v00.220.001 | PROVISIONAL move 9 4 | Wears | under it | Ruth Carter |
 | 220-P4.2.v00.220.002 | PROVISIONAL move 10 1 | Wears |  | Tess Whitford |
 | 220-P4.2.v00.220.003 | PROVISIONAL move 11 6 | Wears |  | The Go Squad |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 220-P4.2.p00.220.001 | PROPOSED move 18 4 | Wears |  |  |

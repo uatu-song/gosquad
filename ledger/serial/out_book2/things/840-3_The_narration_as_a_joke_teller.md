@@ -14,3 +14,9 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 840-3.2.v00.860.001 | PROVISIONAL move 10 4 | Makes a joke | Federal partners thanked and shown the door | Satire (police, media, politics, bureaucracy) |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 840-3.2.p00.860.001 | PROPOSED move 18 2 | Makes a joke | every cop in the building comes to look | Comic irony |

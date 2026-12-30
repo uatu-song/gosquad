@@ -235,6 +235,7 @@
 190	P18	arrestcops		The cops who arrest and book Leah
 190	P19	shopqueue		The queue in Leah's new shop
 190	P20	homecrowd		The people outside Korede's building who are not marchers
+190	P21	stationcops		The cops at the station who come to look
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -362,6 +363,7 @@
 250	P8	bullhorn		Leta's bullhorn
 250	P9	townmic		The town hall microphone
 250	P10	shopnewtv		The TV in Leah's new shop
+250	P11	stationfeed		The station's camera feed
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -764,6 +766,7 @@
 410	P17	ballmansion		The mansion where the ball is held
 410	P18	hsgym		The high-school gym of Kain's town hall
 410	P19	busstation		The bus station
+410	P20	offroom		The room at the station where Leah is held
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -1123,6 +1126,7 @@
 710	P72	leaharrest		Leah is arrested on nothing
 710	P73	koredeout		Korede's part in Book 2 ends after the ball
 710	P74	koredevideo		Korede's video of the arrest and the ball
+710	P75	leahrescue		The squad gets Leah out without Ahdia
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1535,6 +1539,7 @@
 850	P8	scene: Scene: Leah crosses the roofs with a tray of six coffees		Scene: Leah crosses the roofs with a tray of six coffees
 850	P9	scene: Scene: A night training run where nobody buys the case against Tess		Scene: A night training run where nobody buys the case against Tess
 850	P10	scene: Scene: Tess climbs the mansion in a ball dress to eavesdrop		Scene: Tess climbs the mansion in a ball dress to eavesdrop
+850	P11	scene: Scene: Ben talks, Tess cuts the feed, and Victor gets Leah out of the station		Scene: Ben talks, Tess cuts the feed, and Victor gets Leah out of the station
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
 920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
 920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts
@@ -1866,7 +1871,7 @@
 920	P104	b_townhall		Event: Ben confronts Kain at the town hall; "Fake news!"; he is walked out
 920	P105	b_kerb		Event: On the kerb Leah shows Ben that he is already a clip
 920	P106	b_webbshop		Event: The cops walk in on Leah, she turns on Webb, and they arrest her with no charge
-920	P107	b_stationroom		Event: Leah is booked, slow, on purpose
+920	P107	b_stationroom		Event: Leah is held in an office at the station, not booked
 920	P108	b_ryucovers		Event: Ryu tells Ruth that Ahdia is asleep
 920	P109	b_ringsout		Event: Leah calls Ahdia and the phone rings out on an empty bed
 920	P110	b_release		Event: Victor comes for Leah at the station
@@ -1878,3 +1883,7 @@
 920	P116	b_koredenamed		Event: Kain's side puts Korede's name and face on the air
 920	P117	b_packs		Event: Leta packs Korede's bag and sends him out of the city
 920	P118	b_koredeleaves		Event: Korede leaves on the bus
+920	P119	b_stillheld		Event: Leah is still in the room when nobody comes from the penthouse
+920	P120	b_noahdia		Event: The squad tries Ahdia, gets nothing, and plans without her
+920	P121	b_breakout		Event: Ben talks, Tess cuts the feed, and Victor gets Leah out
+920	P122	b_cutsacross		Event: On a rooftop Leah cuts across what Victor has been building to

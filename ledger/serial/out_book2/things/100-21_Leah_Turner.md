@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (86)
+## In the ratified shots (83)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -83,17 +83,14 @@ Beats and rulings, not finished pages.
 | 100-21.2.b00.600.018 | move 17 3 | Acts | does not fight, goes in cuffs |  |
 | 100-21.2.b00.620.004 | move 17 3 | Knows | she could put any of them through a wall and cannot |  |
 | 100-21.2.b00.800.005 | move 17 3 | Theme | she does not use what she has | Choosing what to do with power |
-| 100-21.2.b00.230.002 | move 17 3a | Body | kept there through booking |  |
+| 100-21.2.b00.230.002 | move 17 3a | Body | held for hours |  |
 | 100-21.2.b00.240.002 | move 17 4 | Mind | thinks she is choosing wisely |  |
 | 100-21.2.b00.500.017 | move 17 4 | Relationship | the promise fails | Ahdia Bacchus |
-| 100-21.2.b00.600.019 | move 17 4 | Acts | calls Ahdia, not Victor, her one phone call |  |
-| 100-21.2.b00.620.005 | move 17 4 | Knows | bail costs money and Victor has none |  |
-| 100-21.2.b00.400.013 | move 17 6 | Speaks | this is what she meant |  |
-| 100-21.2.b00.500.018 | move 17 6 | Relationship | she cuts across it | Victor Hernandez |
-| 100-21.2.b00.600.020 | move 17 6 | Acts | cuts across it and keeps walking |  |
-| 100-21.2.b00.800.006 | move 17 6 | Theme | keeps walking | Avoidance vs action |
+| 100-21.2.b00.600.019 | move 17 4 | Acts | calls Ahdia, not Victor, her one phone call, how she gets one is not set |  |
+| 100-21.2.b00.620.005 | move 17 4 | Knows | getting out will cost money and Victor has none |  |
+| 100-21.2.b00.230.003 | move 17 6 | Body | still in that room when the move ends |  |
 
-## Rulings (36)
+## Rulings (37)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -127,12 +124,13 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.028 | B-0401 | Ruled | The Leah and Ahdia late-night chat comes before move 17 and holds a promise: Ahdia says she will be there for everyone, Leah included; if they are ever in trouble they can always count on her; something about having more money than she can spend on all the slurpees and twizzlers she wants. So at the station Leah, instead of calling Victor (no money, a non-profit operator), thinks she chooses wisely and calls Ahdia. No dice. | Ahdia Bacchus, Victor Hernandez, The police station (desk, lobby, interview room, steps), Ahdia's promise that they can always count on her, Twizzlers |
 | 100-21.2.r00.900.029 | B-0402, changed in part by B-0406 | Ruled | Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered. | Officer Webb, Leah is arrested on nothing |
 | 100-21.2.r00.900.030 | B-0404 | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | Ruth Carter, Ahdia Bacchus, Tess Whitford, The policeman's ball |
-| 100-21.2.r00.900.031 | B-0406, changed in part by B-0407 | Ruled | Leah should be arrested after all, to show an overreach of the cops. (Reverses the 'arrested makes no sense' part of the earlier ruling; the harassment, the sexism and her being unable to fight back in public stand. Context: Joe noted that if she is not arrested she does not need a phone call.) | THE POLICE, everything, Leah is arrested on nothing |
+| 100-21.2.r00.900.031 | B-0406, changed in part by B-0413 | Ruled | Leah should be arrested after all, to show an overreach of the cops. (Reverses the 'arrested makes no sense' part of the earlier ruling; the harassment, the sexism and her being unable to fight back in public stand. Context: Joe noted that if she is not arrested she does not need a phone call.) | THE POLICE, everything, Leah is arrested on nothing |
 | 100-21.2.r00.900.032 | B-0407, changed in part by B-0408 | Ruled | The arrest: "You're under arrest." "For what?" "We'll figure that out." (Webb and Leah; no charge is named.) | Officer Webb, Leah is arrested on nothing |
 | 100-21.2.r00.900.033 | B-0408, changed in part by B-0410 | Ruled | Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise). | Victor Hernandez, THE POLICE, everything, Officer Webb, The kettle and the pile, The police station (desk, lobby, interview room, steps) |
 | 100-21.2.r00.900.034 | B-0409 | Ruled | Leah's arrest is even cuttable, but it earns its place by showing Ahdia failing her team (the promise, then the call that rings out). | Ahdia Bacchus |
 | 100-21.2.r00.900.035 | B-0410, holding idea | Ruled | Offered as a maybe: the cop who got reamed out for leaking info goes into the shop to harass Leah and brings a few friends; Webb is one of them. The cop talking to her says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and she can't help but react angrily at the cop who killed Bennett. It triggers Leah; they retaliate (the arrest). So Webb is back in the scene, but as one of the group, with no personal history with Leah. | THE POLICE, everything, Officer Webb |
 | 100-21.2.r00.900.036 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
+| 100-21.2.r00.900.037 | B-0413 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
 
@@ -146,3 +144,19 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.002 | PROVISIONAL move 9 6b | Parkour move | straight into a roll | Roll (safety roll, dive roll) |
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
+
+## PROPOSED beats, not ratified, not in any total (11)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-21.2.p00.230.001 | PROPOSED move 18 5 | Body | on the chair after hours of them |  |
+| 100-21.2.p00.500.001 | PROPOSED move 18 5 | Relationship | neither of them makes a joke | Victor Hernandez |
+| 100-21.2.p00.620.001 | PROPOSED move 18 5 | Knows | the person she called did not come |  |
+| 100-21.2.p00.220.001 | PROPOSED move 18 6 | Wears | an apron and no suit |  |
+| 100-21.2.p00.300.001 | PROPOSED move 18 6 | Uses ability | window to ledge to the next roof | Victor Hernandez, Parkour and freerunning |
+| 100-21.2.p00.320.001 | PROPOSED move 18 6 | Parkour move | window to ledge to the next roof | Leap or jump |
+| 100-21.2.p00.600.001 | PROPOSED move 18 6 | Acts | go out the way he came in | Victor Hernandez |
+| 100-21.2.p00.400.001 | PROPOSED move 18 7 | Speaks | this is what she meant |  |
+| 100-21.2.p00.500.002 | PROPOSED move 18 7 | Relationship | she cuts across it | Victor Hernandez |
+| 100-21.2.p00.600.002 | PROPOSED move 18 7 | Acts | cuts across it and keeps moving |  |
+| 100-21.2.p00.800.001 | PROPOSED move 18 7 | Theme | keeps moving | Avoidance vs action |

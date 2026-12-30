@@ -1,4 +1,4 @@
-# 920-P107 Event: Leah is booked, slow, on purpose: Book 2 so far
+# 920-P107 Event: Leah is held in an office at the station, not booked: Book 2 so far
 
 Beats and rulings, not finished pages.
 

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (37)
+## In the ratified shots (34)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -40,11 +40,8 @@ Beats and rulings, not finished pages.
 | 100-20.2.b00.610.002 | move 15 1 | Used | the tux is his |  |
 | 100-20.2.b00.610.003 | move 17 3a | Used | she bailed him out here |  |
 | 100-20.2.b00.610.004 | move 17 4 | Used | runs a non-profit |  |
-| 100-20.2.b00.400.006 | move 17 6 | Speaks | the thing about the two of them |  |
-| 100-20.2.b00.500.009 | move 17 6 | Relationship | she cuts across it | Leah Turner |
-| 100-20.2.b00.600.007 | move 17 6 | Acts | comes for her anyway, does not make the joke, keeps up |  |
 
-## Rulings (27)
+## Rulings (28)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -74,7 +71,8 @@ Beats and rulings, not finished pages.
 | 100-20.2.r00.900.024 | B-0401 | Ruled | The Leah and Ahdia late-night chat comes before move 17 and holds a promise: Ahdia says she will be there for everyone, Leah included; if they are ever in trouble they can always count on her; something about having more money than she can spend on all the slurpees and twizzlers she wants. So at the station Leah, instead of calling Victor (no money, a non-profit operator), thinks she chooses wisely and calls Ahdia. No dice. | Leah Turner, Ahdia Bacchus, The police station (desk, lobby, interview room, steps), Ahdia's promise that they can always count on her, Twizzlers |
 | 100-20.2.r00.900.025 | B-0408, changed in part by B-0410 | Ruled | Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise). | Leah Turner, THE POLICE, everything, Officer Webb, The kettle and the pile, The police station (desk, lobby, interview room, steps) |
 | 100-20.2.r00.900.026 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
-| 100-20.2.r00.900.027 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
+| 100-20.2.r00.900.027 | B-0413 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
+| 100-20.2.r00.900.028 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (19)
 
@@ -99,3 +97,20 @@ Beats and rulings, not finished pages.
 | 100-20.2.v00.800.001 | PROVISIONAL move 9 6b | Theme | the two who disagree loudest move as one thing | Ben Bukowski, Team and chosen family |
 | 100-20.2.v00.500.003 | PROVISIONAL move 9 6c | Relationship | at her side from here on | Ruth Carter |
 | 100-20.2.v00.600.004 | PROVISIONAL move 9 6c | Acts | lands next to Ruth and stays there |  |
+
+## PROPOSED beats, not ratified, not in any total (12)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-20.2.p00.220.001 | PROPOSED move 18 4 | Wears | the old suit |  |
+| 100-20.2.p00.300.001 | PROPOSED move 18 4 | Uses ability | up the outside of the building and in through a window | Parkour and freerunning |
+| 100-20.2.p00.320.001 | PROPOSED move 18 4 | Parkour move | up the outside of the building | Climb |
+| 100-20.2.p00.600.001 | PROPOSED move 18 4 | Acts | infiltrates |  |
+| 100-20.2.p00.500.001 | PROPOSED move 18 5 | Relationship | neither of them makes a joke | Leah Turner |
+| 100-20.2.p00.600.002 | PROPOSED move 18 5 | Acts | stands in the doorway |  |
+| 100-20.2.p00.300.002 | PROPOSED move 18 6 | Uses ability | window to ledge to the next roof | Leah Turner, Parkour and freerunning |
+| 100-20.2.p00.320.002 | PROPOSED move 18 6 | Parkour move | window to ledge to the next roof | Leap or jump |
+| 100-20.2.p00.600.003 | PROPOSED move 18 6 | Acts | go out the way he came in | Leah Turner |
+| 100-20.2.p00.400.001 | PROPOSED move 18 7 | Speaks | the thing about the two of them |  |
+| 100-20.2.p00.500.002 | PROPOSED move 18 7 | Relationship | she cuts across it | Leah Turner |
+| 100-20.2.p00.600.004 | PROPOSED move 18 7 | Acts | keeps up |  |

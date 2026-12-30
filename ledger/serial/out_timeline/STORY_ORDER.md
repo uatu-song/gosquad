@@ -9,7 +9,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 53 | 16 |  | 69 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  |  |  |  | 0 |
+| PROPOSED |  | 2 | 1 |  | 3 |
 | ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1678,8 +1678,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2100.010** The cops walk in on Leah, she turns on Webb, and they arrest her with no charge (920-P106; before/after only)
 - Placed by: M17 1 to 3
 - Shown: Book 2 move 17 1-3 (The cop waiting on his order who looks at Leah, The cop who complains about his overtime, The cops who arrest and book Leah, Leah Turner, Officer Webb)
+- Played back: Book 2 move 18 1 PROPOSED (Tess Whitford, Ruth Carter, Ben Bukowski, Victor Hernandez)
 
-**T5.2100.010~2100.040** Ahdia is not in her room (920-P111; somewhere between)
+**T5.2100.010~2100.050** Ahdia is not in her room (920-P111; somewhere between)
 - Placed by: M17 4: an empty bed; where she is and since when is not said
 - Part of it, off the page: Ahdia Bacchus
 - Remembered or narrated: Book 2 move 17 4
@@ -1688,7 +1689,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M17 3b "MEANWHILE"; before the call is a holding place
 - Shown: Book 2 move 17 3b (Dr. Ryu Matsuda, Ruth Carter)
 
-**T5.2100.020** Leah is booked, slow, on purpose (920-P107; before/after only)
+**T5.2100.020** Leah is held in an office at the station, not booked (920-P107; before/after only)
 - Placed by: M17 3a
 - Shown: Book 2 move 17 3a (The cops who arrest and book Leah, Leah Turner)
 
@@ -1696,9 +1697,21 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M17 4
 - Shown: Book 2 move 17 4 (Leah Turner)
 
-**T5.2100.040** Victor comes for Leah at the station (920-P110; before/after only)
+**T5.2100.035~2100.050** The squad tries Ahdia, gets nothing, and plans without her (920-P120; somewhere between; PROPOSED)
+- Placed by: M18 1; holding place
+- Shown: Book 2 move 18 1 PROPOSED (Tess Whitford, Ruth Carter, Ben Bukowski, Victor Hernandez)
+
+**T5.2100.040** Leah is still in the room when nobody comes from the penthouse (920-P119; before/after only)
 - Placed by: M17 6
-- Shown: Book 2 move 17 6 (Victor Hernandez, Leah Turner)
+- Shown: Book 2 move 17 6 (Leah Turner)
+
+**T5.2100.060** Ben talks, Tess cuts the feed, and Victor gets Leah out (920-P121; before/after only; PROPOSED)
+- Placed by: M18 2 to 6
+- Shown: Book 2 move 18 2-6 PROPOSED (Ben Bukowski, The cops at the station who come to look, Tess Whitford, Victor Hernandez, Leah Turner)
+
+**T5.2100.070** On a rooftop Leah cuts across what Victor has been building to (920-P122; before/after only; PROPOSED)
+- Placed by: M18 7
+- Shown: Book 2 move 18 7 PROPOSED (Victor Hernandez, Leah Turner)
 
 ## T5.2900
 

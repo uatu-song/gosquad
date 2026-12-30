@@ -242,3 +242,8 @@ ryucase|350|Ryu's treatment case||
 bushome|240|The bus home from the ball||
 twizzlers|740|Twizzlers||twizzlers
 koredeout|710|Korede's part in Book 2 ends after the ball||taken out of the fight/leaves the board/his story ends
+# added 2026-12-30 (B-0413: Leah held off protocol, move 18)
+stationcops|190|The cops at the station who come to look||
+offroom|410|The room at the station where Leah is held||
+stationfeed|250|The station's camera feed||camera feed
+leahrescue|710|The squad gets Leah out without Ahdia||gets her out/compensates for Ahdia missing

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (9)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,5 +13,6 @@ Beats and rulings, not finished pages.
 | 190-P18.2.b00.800.002 | move 17 3 | Theme | "We'll figure that out." | Impunity of the powerful |
 | 190-P18.2.b00.860.001 | move 17 3 | Makes a joke | We'll figure that out | Gallows humor |
 | 190-P18.2.b00.400.002 | move 17 3a | Speaks | things she could not name on a form |  |
-| 190-P18.2.b00.600.003 | move 17 3a | Acts | book her, slow, on purpose, and take turns |  |
+| 190-P18.2.b00.600.003 | move 17 3a | Acts | hold her without charges or booking, take turns |  |
 | 190-P18.2.b00.800.003 | move 17 3a | Theme | nothing she could name on a form | Institutions fail the people they serve |
+| 190-P18.2.b00.800.004 | move 17 3a | Theme | a room that is not protocol | Power without oversight |

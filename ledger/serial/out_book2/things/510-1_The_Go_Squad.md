@@ -62,7 +62,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b00.800.009 | dress-up 4 | Theme | sent off like a couple going to prom | Team and chosen family |
 | 510-1.2.b00.600.016 | move 16 1 | Acts | mid-drill |  |
 
-## Rulings (71)
+## Rulings (72)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -130,13 +130,14 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.062 | B-0381 | Ruled | The night roof run at the end of move 11 does not need an ending. Leaving it open feels like the squad is continuing on. (Said in the reader thread; relayed by the coordinator.) |  |
 | 510-1.2.r00.900.063 | B-0395 | Ruled | The dress-up scene at the penthouse is treated like a prom scene with proud parents (the squad seeing Tess and Korede off). | Tess Whitford, Korede Owolowo, Ahdia's penthouse, Prom night: the squad as proud parents |
 | 510-1.2.r00.900.064 | B-0396 | Ruled | Maintained: Leta and Korede do not know the Go Squad identities (Tess's included). Leta's motivation for the ball is to get intel that could be useful for the protest organizing. | Leta Owolowo, Korede Owolowo, Tess Whitford, The policeman's ball |
-| 510-1.2.r00.900.065 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.066 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.067 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.068 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.069 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.070 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.071 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r00.900.065 | B-0413 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
+| 510-1.2.r00.900.066 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.067 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.068 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.069 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.070 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.071 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.072 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (22)
 
@@ -164,3 +165,12 @@ Beats and rulings, not finished pages.
 | 510-1.2.v00.500.001 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | Tess Whitford |
 | 510-1.2.v00.600.006 | PROVISIONAL move 11 6 | Acts | treat Tess no differently, the same gaps beside her, the same ribbing |  |
 | 510-1.2.v00.800.006 | PROVISIONAL move 11 6 | Theme | they do not treat Tess any differently | Team and chosen family |
+
+## PROPOSED beats, not ratified, not in any total (4)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 510-1.2.p00.600.001 | PROPOSED move 18 1 | Acts | stop trying and plan without her |  |
+| 510-1.2.p00.620.001 | PROPOSED move 18 1 | Knows | Leah has been taken |  |
+| 510-1.2.p00.800.001 | PROPOSED move 18 1 | Theme | they plan without her | Team and chosen family |
+| 510-1.2.p00.800.002 | PROPOSED move 18 6 | Theme | they do it without Ahdia | Team and chosen family |

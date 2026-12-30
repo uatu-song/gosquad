@@ -64,3 +64,9 @@ Beats and rulings, not finished pages.
 | 910-1.2.v00.700.005 | PROVISIONAL move 10 2 | Time | her first day inside |  |
 | 910-1.2.v00.700.006 | PROVISIONAL move 11 1 | Time | last year |  |
 | 910-1.2.v00.700.007 | PROVISIONAL move 11 6 | Time | night |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 910-1.2.p00.700.001 | PROPOSED move 18 5 | Time | hours |  |
