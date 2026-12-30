@@ -107,3 +107,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** In any scene, either the characters' bodies are moving, or the camera is, or both. Joe does not fully know how to define 'camera' in prose, but can feel it when reading and writing it. This is the working form of show, don't tell together with dialogue heavy.
 
 **Filed:** book-level; amends B-0342
+
+## 2026-12-30: Craft: whack-a-doodle tone and the unexpected (B-0348)
+
+**Joe, verbatim:** "I tried to set a whack a doodle tone in book 1: the slacker who gets an ironic power set and she uses it the way she does; it's unexpected. And, without making it the point, the unexpected is something I take seriously. In a book series that I'm actively trying to use familiar tropes, when it's time to pull the rug, I'm going for broke every time, but not blindly or randomly. I'm really excited for peoples' reactions to Exile Island. That's genuinely nuts!"
+
+**Ruled:** Series tone, in Joe's words: Book 1 set a 'whack a doodle' tone, the slacker who gets an ironic power set and uses it the way she does; it is unexpected. Without making it the point, the unexpected is something he takes seriously. The series actively uses familiar tropes, and when it is time to pull the rug he goes for broke every time, but not blindly or randomly. Exile Island is the example he is most excited about.
+
+**Filed:** book-level
