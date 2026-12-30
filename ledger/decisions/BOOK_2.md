@@ -1246,3 +1246,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The "this is what I meant" exchange between Leah and Victor is cut. Too on the nose.
 
 **Filed:** REL:CHR-LEAH+CHR-VICTOR
+
+## 2026-12-30: Moves 17 and 18 ratified (reworked version) (B-0446)
+
+**Joe, verbatim:** "ratify"
+
+**Ruled:** Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.
+
+**Filed:** CHAPTERS:CH-2-17, CHAPTERS:CH-2-18; amends B-0418
