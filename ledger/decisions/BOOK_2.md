@@ -1438,3 +1438,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Background knowledge, not written into the story beat: Eidolon is already in CADENS, somehow secretly being influenced by Jericho. The how depends on the way Eidolon works. Jericho planned on affecting Ruth the next time he saw her. His motive is an open question.
 
 **Filed:** ARCS:CHR-JERICHO, ARCS:CHR-EIDOLON, ARCS:CHR-RUTH; amends B-0473
+
+## 2026-12-30: CADENS operatives were already affected by Eidolon; Ruth is the latest (B-0476)
+
+**Joe, verbatim:** "CADENS operatives were already affected, from Ruth's observations. She just is the latest to succumb."
+
+**Ruled:** CADENS operatives were already affected by Eidolon, as seen in Ruth's observations inside the building (move 10). Ruth is just the latest to succumb.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-10, CHAPTERS:CH-2-20; amends B-0474
