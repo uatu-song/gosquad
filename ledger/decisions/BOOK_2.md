@@ -211,3 +211,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** A dialogue line for the debate, about Isaiah Bennett, Joe's wording: "He wasn't some junkie or ex-con. The man was an engineer." Speaker not set.
 
 **Filed:** CHAPTERS:CH-2-03; amends B-0298
+
+## 2026-12-30: The debate scene: who says the Isaiah line; how tight (B-0301)
+
+**Joe, verbatim:** "Probably Ruth, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum."
+
+**Ruled:** The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-RUTH, ARCS:CHR-TESS; amends B-0300
