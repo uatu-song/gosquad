@@ -268,7 +268,7 @@ Checked first: what is ruled about Jericho (hired by Bourn after Book 1 as the c
 6. ROOFTOPS, NIGHT, the squad out on a training run in the old suits, strung out in a line. Ruth tells them over the communicators what the expert said, between landings. Nobody buys it (Joe 2026-12-30). They do not treat Tess any differently: the same gaps taken beside her, the same ribbing, the line does not change shape. The suspicion is Bourn's, and maybe the reader's. It is not the team's.
 7. (Cut on Joe's word 2026-12-30: Tess's "Say it." and the four roofs. The team never suspects her, so there is nothing for her to dare them to say.) The run has no ending, on purpose (Joe 2026-12-30): left open, it feels like they are continuing on. Below them, through a lit window, the chief's press conference replays to an empty couch.
 
-### Move 12: Kain escalates and nobody knows why — PROPOSED, laid out by Claude 2026-12-30, not ratified
+### Move 12: Kain escalates and nobody knows why — laid out by Claude 2026-12-30; RATIFIED by Joe 2026-12-30 ("great ratify anything that hasn't been ratified yet."), B-0404
 
 Rests on (ruled): this is the night Ahdia tries to take Kain and gets a decoy; that is withheld until Book 3. On the page, Kain is just suddenly escalating (B-0217). Ahdia appears quiet at this move. Everything below is Claude's unless marked.
 
@@ -279,7 +279,7 @@ Rests on (ruled): this is the night Ahdia tries to take Kain and gets a decoy; t
 5. They lose them by going down, not across: a descent, each a different way, into the grieving crowd around a Windrow shrine, masks off, heads down among the candles. Kain's voice is still going on a screen over the square.
 6. PENTHOUSE. Ahdia alone, bathrobe, watching the same speech with the sound off. She watches him the way you look at a word you have misspelled. She turns the screen off. The wet slipper is drying on the radiator.
 
-### Move 13: Leah brings something in, and they think they have it — PROPOSED, laid out by Claude 2026-12-30, not ratified
+### Move 13: Leah brings something in, and they think they have it — laid out by Claude 2026-12-30; RATIFIED by Joe 2026-12-30 ("great ratify anything that hasn't been ratified yet."), B-0404
 
 Rests on (ruled): Leah investigates the assassination and helps uncover Kain's involvement; moves 13 to 16 are a first, partial coming-together where the squad is confident too early (B-0163); the fear is at work in the city after the shooting. Everything below is Claude's unless marked.
 
@@ -291,9 +291,10 @@ Rests on (ruled): Leah investigates the assassination and helps uncover Kain's i
 3. PENTHOUSE ROOF, the squad mid-drill in the old suits. She hands the coffees round as they land and tells it in pieces, to whoever is in front of her. Ben, catching his breath: "That's a man complaining about overtime." Leah: "He tipped. Liars don't tip." Victor takes his cup last and looks at her like she hung the moon.
 4. They put it together fast, out loud, still moving: the chief cleared his own people off the hall, the chief took the hall back the morning after, the chief is on first names with Kain. Victor: "He didn't need a way into the room. It was his room." Nobody has an answer to the sealed room and nobody asks for one.
 5. Tess does not celebrate. It is her father they are happy about. She finishes the coffee, crushes the cup, and runs the line again, harder than anyone.
+5a. (Joe 2026-12-30, B-0383 and B-0384.) Mid-line, her phone rings. Fishy behaviour: she looks, kills it, and hides the screen from everyone, then takes the next gap. The reader is not let in on who was calling. Ruth catches it.
 6. STREET LEVEL, the same hour. Leta with a bullhorn and half the crowd she had last week. People cross the road to avoid the march. A woman pulls her child off the kerb as it passes. Every dog on the block is barking.
 
-### Move 14: Ben follows the money — PROPOSED, laid out by Claude 2026-12-30, not ratified
+### Move 14: Ben follows the money — laid out by Claude 2026-12-30; RATIFIED by Joe 2026-12-30 ("great ratify anything that hasn't been ratified yet."), B-0404
 
 Rests on (ruled): Ben's part of the investigation is following the money, through his own connections and methods; at move 16 his evidence lands and Kain turns it into "conspiracy theory" (B-0199); 13 to 16 the squad is confident too early. Why he does it (Claude's): he is the one who called Leah's lead a man complaining about overtime, and he goes to settle it with paper, either way. Everything below is Claude's.
 
@@ -302,11 +303,89 @@ Rests on (ruled): Ben's part of the investigation is following the money, throug
 3. THE DEPOT, payday. A line of large men at a window. Behind the glass, a job board in marker: dates down one side, clients down the other. Ben reads it while the line shuffles him forward. The convention hall is on it, booked two days before the speech. The client is Kain's foundation. The same name is on the cheque the clerk slides him.
 4. He walks home in the jacket. Past a Windrow shrine, candles, people. A woman sees the name on his back and spits at his feet. He takes it, and keeps walking, and does not take the jacket off.
 5. PENTHOUSE ROOF, the squad mid-drill. He lands, peels the jacket off and drops it on the deck with the cheque on top. "Booked two days before. Paid by Kain." Leah does not say I told you so. She hands him a coffee. Now they have a cop's mouth and a cheque, and they are sure.
+5a. (Joe, B-0383 and B-0384: growing suspicions.) On the roof deck it is a text this time (Joe: "Make it a text on the roof deck"). Her phone lights; she reads it and turns it face down before anyone else can. The reader still does not know who it is. Ruth catches it again and says nothing yet.
 6. Tess picks the jacket up, reads the back, and folds it. Her father pulled the police off; Kain paid for what replaced them. She puts it down neatly, which is worse than throwing it.
 
-### Before the ball: dinner at Tess's — NOT LAID OUT; Joe's scene, 2026-12-30 (B-0382)
+### Ruth confronts Tess — RATIFIED by Joe 2026-12-30 ("great ratify anything that hasn't been ratified yet."), B-0404; Joe's idea 2026-12-30 ("maybe"), B-0383, B-0384; placement and beats are Claude's holding picks
 
-Joe: "Tess goes home--Leta joins her eventually. That scene can be conflated with Korede coming over for dinner--they discuss". This is the scene ruled on 2026-12-29 at move 20 ("after she, Leta, Korede discuss it, they view it as a chance to do some reconnaissance so she scrambles to accept the invite without seeming suspicious"), now needed before the ball at move 15. Holding place (Claude's): it sits here, after move 14 and before the ball. Not set: where the chief's invitation and her brush-off (ruled at move 19) now go. No beats yet.
+Joe: "Honestly, maybe we can use this even more. Tess is hiding something, growing suspicions. Ruth confronts her eventually. Tess confesses, her father reached out to her. \"What did he want?\" And then an embarrassing reveal." And: "when her phone rings, she does that fishy behavior, but the reader isn't let in on who was calling. She just hides it from everyone, Ruth catches." So this is where the reader finds out, with Ruth. Holding place (Claude's): after move 14, before the dinner, so the ball is still ahead. Reading (Claude's): what Ruth wonders is what Tess is hiding, not whether she shot anyone (B-0380 stands).
+
+1. THE PENTHOUSE ROOF after the others have gone in. Tess is last off the deck, phone already back in her hand. Ruth drops down off the parapet in front of her and holds out a palm for it.
+2. Tess does not hand it over. Ruth, level: the call she killed on the run, the text she hid on the deck. Whatever it is, she says it.
+3. Tess, cornered: her father reached out.
+4. Ruth: "What did he want?"
+5. The embarrassing reveal (Joe; what it is, is Claude's holding pick): Tess plays the voicemail. The chief, warm and easy, inviting his daughter to the policeman's ball, Saturday, a seat at his table, and he would love a dance. Ruth works hard at her face. Tess: "Don't."
+6. Leah is there for it too (Joe: "Reveal to Ruth and Leah"), in the roof doorway with a coffee, hearing the voicemail. She does say her line here (Joe, B-0394: "That doesn't commit Tess"): "I'm picking the dress." It is the reversal of Book 1, where Leah had to wear a dress to infiltrate and hated it (B1 21:39 to 21:47: "But I'm picking the dress"; Tess filmed her being talked into it, 21:37). Tess has agreed to nothing. CUT TO:
+
+### Tess goes home; Leta; the dinner — RATIFIED by Joe 2026-12-30 ("great ratify anything that hasn't been ratified yet."), B-0404; sequence is Joe's 2026-12-30 (B-0382, B-0390 to B-0394); details marked Claude's are holding picks
+
+Joe (B-0394): "Cut to her going home. Collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home, they have a touching intimate moment. \"I have something to tell you.\" Cut to dinner, Korede is there, and they talk about the ball. Tess' reluctance, Korede's offer." Ruled earlier: they see the ball as a chance for reconnaissance, and she scrambles to accept without seeming suspicious; Korede is her date (B-0194). TONE (Joe, B-0387): where the perspective is Tess's it can take a different tone, like a livestreamer, as in Book 1 ch21; which scenes exactly is not set.
+
+1. TESS'S PLACE. She comes in and collapses on the couch, lost in her thoughts (Joe). Maybe recording a post (Joe): phone held up over her face, a take started and abandoned.
+2. Leta comes home (Joe). A touching, intimate moment between the two of them (Joe; what it is, is not set).
+3. Tess: "I have something to tell you." (Joe.) CUT TO:
+4. DINNER. Korede is there (Joe), and they are already talking about the ball: the chief, every commander, Kain's people, one room, and she has a way in. Leta wants it for the march (Joe, B-0396): intel that could be useful for the protest organizing. Leta and Korede do not know Tess is Go Squad, or who any of the squad are (Joe, B-0396); to them this is the chief's daughter doing a favour for the movement.
+5. Tess's reluctance (Joe's lines): "No... I don't want... my dad doesn't know about..." and she points to herself and Leta.
+6. Leta laughs (Joe's line). "The man has more of a problem with me than his daughter moonlighting as a stripper. Men."
+7. Korede's offer (Joe's line). He blurts: "I'll go."
+8. THE SCRAMBLE (ruled 2026-12-29; beat is Claude's). She has ignored her father for days; now she has to say yes without it looking like anything. She drafts the text out loud, pacing, and the other two veto each one from the table. What she sends in the end is three words about whether there is food. CUT TO:
+
+### The dress-up at the penthouse — RATIFIED by Joe 2026-12-30 ("great ratify anything that hasn't been ratified yet."), B-0404; Joe's scene 2026-12-30 (B-0386, B-0393, B-0394); beats are Claude's holding picks
+
+Joe (B-0394): "Cut to the dress up scene at the penthouse, both her and Korede wearing a tux that Victor lends him." Reading (Claude's): both of them are being dressed, Tess in the dress Leah picks, Korede in a tux Victor lends him.
+
+Joe (B-0395): "Treat it like a prom scene with proud parents". Korede does not know these people are the Go Squad (Joe, B-0396): to him they are Tess's friends with a very nice apartment. Nothing in the room gives it away.
+
+1. THE PENTHOUSE. Leah with garment bags over one arm and her phone up in the other hand, filming: her revenge. Tess goes behind a door and comes out in dress after dress, Leah narrating for the camera the way Tess once narrated her.
+2. Across the room Victor is fitting Korede into his own tux: cuffs turned, a pin in the back of the jacket, a lesson in the tie.
+3. PROM NIGHT. The two of them come out dressed and the squad are the proud parents (Joe). They are stood side by side for pictures. Somebody fixes Korede's collar, somebody tells Tess to stand up straight, somebody is a bit misty. Tess, to Leah's phone: "If you post that." Leah keeps filming.
+4. They are sent off from the door like a couple going to prom: be home by midnight, be careful, a wave.
+
+### Late night: Leah and Ahdia — RATIFIED by Joe 2026-12-30 ("great ratify anything that hasn't been ratified yet."), B-0404 (only two beats laid out); Joe's scene (B-0174, B-0193, and 2026-12-30 B-0401); placement is Claude's holding pick
+
+Joe (B-0401): "It should be a conversation where Ahdia promises she'll be there for everyone, including her. If they're ever in trouble, they can always count on her. Something about having more money than she can buy all the slurpees and twizzlers she wants." This is the set-up for Leah's one phone call at move 17. Ruled earlier: Leah and Ahdia are basically roommates and get a late-night, slice-of-life scene (B-0174); it could highlight Ahdia keeping the squad at arm's length (B-0193). Holding place (Claude's): the night of the prom send-off, after Tess and Korede have left and the penthouse has emptied. Not set: where it sits, and the rest of what they say.
+
+1. THE PENTHOUSE, late. Leah and Ahdia, roommates, up at the same hour. Ahdia in the bathrobe and slippers.
+2. Ahdia makes the promise (Joe), out loud and as a joke first: more money than she can spend on all the slurpees and twizzlers she wants. Then straight: she will be there for everyone, Leah included. If any of them is ever in trouble, they can always count on her.
+
+### Move 15: the policeman's ball — laid out by Claude 2026-12-30; RATIFIED by Joe 2026-12-30 ("great ratify anything that hasn't been ratified yet."), B-0404
+
+Rests on (ruled): the ball sits at move 15, where Kain moves to safety beside the Secretary of Defense and Chief Whitford; Tess is a guest and overhears a line that almost sounds like nonsense, which clicks later (B-0222, B-0166); she uncovers that the SecDef and her father are in cahoots (B-0161); something they say alludes to Bourn removing Ruth (B-0206); Korede is her date (B-0194); the narrative does not reveal the machinations, only the blindness of the people going through them (B-0211). Everything else below is Claude's.
+
+1. A MANSION (Joe 2026-12-30, B-0397; whose mansion is not set), its ballroom, dress uniforms, a band. Tess in a dress, Korede beside her in Victor's tux (Joe, B-0394). The chief sees her from across the room and comes straight over, delighted, arms out. He is a good host and a happy man.
+2. THE FATHER-DAUGHTER DANCE. He leads well. He asks about her life like a man who has missed her, and she fences, turning. Over his shoulder, each time they come round, she reads the head table: an empty chair, and a man with his own security who is not police. Her father, pleased: the Secretary of Defense, an old friend.
+3. Korede works the room with a plate, seventeen, phone in his breast pocket with the lens out. The cops at the ball challenge him for being Black, the benevolent way (Joe 2026-12-30, B-0398): smiling, a hand on his shoulder, "So well-spoken." Where is he from, no, originally; whose boy is he; good for the chief's daughter, bringing him. He takes each one with the plate in his hand and a polite face. (Joe, B-0399: this is low-key character defining for him. He is slowly radicalized, complete when his sister is killed; this is the slow simmer of rage building below the surface. So it stays below the surface here: the face holds, and the camera finds what the face is costing him.) One squints at him: he looks like that kid from the video. Korede, chewing: "I get that a lot."
+4. KAIN ARRIVES LATE inside a ring of the security outfit's jackets. (Cut on Joe's word 2026-12-30, "Ben is working detail? No.": Ben is not on the door at the ball.) Kain crosses the floor to applause and takes the empty chair, between the chief and the Secretary. He sits down like a man getting indoors out of weather.
+5. The three men leave the head table and go upstairs, a door closing behind them. Tess sends Korede for drinks and slips out a side door alone. (Korede does not see what follows, B-0396.)
+5a. THE DRAINPIPE (Joe, B-0397: she still does this, at the mansion, to get into position to eavesdrop). Heels off and left in a flowerbed. Up the drainpipe in the gown, hem in her teeth, along a ledge, to a balcony rail under a lit window. She hangs there in a ball dress and listens.
+5b. Pieces of three men talking shop. One piece sounds like nonsense (the line itself is not set; Joe's to give). One is about Bourn's house guest not being a problem much longer. Neither means anything to her.
+6. What she can read, through the gap in the curtain, is the two older men: her father and the Secretary finishing each other's sentences, a nickname, a hand on a shoulder. They have known each other a long time and they are in something together. Kain between them, raising a glass.
+6a. Down again, shoes back on, a leaf out of her hair, and onto the floor beside Korede before the song ends.
+7. THE STEPS OUTSIDE. Her father walks her to the door, kisses her forehead, says come to dinner. Heels off on the pavement. Korede: "Did we get anything?" Tess: "I don't know. Something that sounded like nonsense." They ride the bus home together, her heels in her lap, his bow tie undone. (Changed 2026-12-30 for B-0396: Korede does not know she is Go Squad, so she does not climb in front of him.)
+
+### Move 16: Ben's evidence lands, and Kain turns it into "Fake news!" — laid out by Claude 2026-12-30; RATIFIED by Joe 2026-12-30 ("great ratify anything that hasn't been ratified yet."), B-0404
+
+Rests on (ruled): at move 16 Ben's evidence lands and Kain turns it into "conspiracy theory", discrediting him (B-0199); 13 to 16 the squad is confident too early (B-0163); the narrative shows the blindness of the people going through it, not the machinations (B-0211). Why Ben, and why in the open (Claude's): he is the one who believes in the proper way of doing things, and he is the only one who can stand up bare-faced; a mask is a terrorist since move 12. Everything below is Claude's.
+
+1. PENTHOUSE ROOF, the morning after the ball, mid-drill. Tess gives them what she got: three men behind a door, and a line that sounded like nonsense. Ben, between reps, has decided: the cheque is enough, and it goes to Kain's face, in public, the proper way. Tess: "He'll eat you." Ben: "I'm a veteran holding his cheque." He goes as himself.
+2. A KAIN TOWN HALL in a high-school gym. Bleachers full. Ben in the line for the microphone, shuffling forward, the cheque in his inside pocket. The men in the outfit's jackets on the doors nod to him; he works with them.
+3. His turn. He says it plainly, the way he would give a report: the police shift pulled off the hall by the chief's office, private guards booked two days before, paid for by Kain's foundation. He holds the cheque up. The gym goes quiet.
+4. Kain does not flinch. He is not the rattled man of move 12; he is comfortable. He knows Ben's name. "Mr. Bukowski. You work for me." The first laugh. Then, grave: yes, the foundation paid. A threat came in, the city was stretched, he put up his own money to protect a rival, and it was not enough, and he lives with that.
+5. He turns it over gently, to the room: and this gentleman has worked out that he paid to protect her in order to hurt her. Grief goes looking for a villain. Somebody in the bleachers supplies the words for him, shouted: "Fake news!" (Joe 2026-12-30, B-0400; this replaces "conspiracy theory"). The crowd goes with it at once, faster than a crowd should. Phones come up.
+6. Ben's own coworkers walk him out, kindly, one of them apologizing. At the door they ask for the jacket back.
+7. THE KERB. By the time he reaches it he is a clip. Leah holds her phone out without a word: his face, the cheque, a caption. Nobody says they were sure yesterday. Ben does not run home. He walks.
+
+### Move 17: the turn. Webb and his men detain and humiliate Leah, and Ahdia is not where they think she is — laid out by Claude 2026-12-30; RATIFIED by Joe 2026-12-30 ("great ratify anything that hasn't been ratified yet."), B-0404
+
+Rests on (ruled): Ahdia appears quiet at 12, 15 and 17 (B-0151); Ryu is her support, the treatment and intel (B-0155); a taken piece is not a death; Webb and the police are one force on the map (B-0216); Leah bailed Victor out earlier, "Leah did it for me" (B-0314); Leah is the skeptic about closer ties and Victor wants more (B-0170, B-0173); Leah and Ahdia are basically roommates (B-0174). The reading that this is where the squad's good run ends, and everything below, is Claude's.
+
+1. LEAH'S NEW SHOP by the cordon, morning. Ben's clip is on the shop television with FAKE NEWS under it. At the end of the clip, on the kerb, a woman holds a phone out to him. A cop waiting on his order looks at the screen, then at her.
+2. OFFICER WEBB comes in, and he is not alone. (Reworked on Joe's word 2026-12-30, B-0402: "arrested makes no sense. Harassed. Detained. Victimized, though not exactly sexually, maybe sexist.") He orders, reads her name tag, asks her to put his name on the cup. She has to write it. He asks about the free coffee on the cordon and all those names she took. It is sweetheart, and smile, and whose idea was it really, hers or the boyfriend with the cheque.
+3. No arrest, no charge, no cuffs. They would just like her to come and answer a few questions. Four of them round one barista, in her own shop, in front of her new manager and a queue with phones. She could put him through a wall (Joe). She does not: she is too exposed, too public, and outnumbered (Joe), and a barista could not. She goes.
+3a. A ROOM AT THE STATION, hours. Nobody writes anything down. They take turns. Nothing is done to her that she could name on a form; all of it is said. Her phone sits on the table between them, face up, and they read her messages aloud to each other.
+3b. MEANWHILE, THE PENTHOUSE (Joe 2026-12-30, B-0403; placing it before the call is Claude's holding pick). Ryu is on his way out with the treatment case. Ruth catches him in the hall and asks how their favourite patient is doing. She knows the CR-7 treatments; she was the lead researcher on it in Book 1. They talk a bit of shop, walking. She notices he is being a bit cagey. She turns toward Ahdia's door. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!" He goes. Ruth looks at the door, and lets her sleep.
+4. They let her have a call, for a lawyer, as a joke: lawyers cost money. (Joe 2026-12-30, B-0401.) She does not call Victor: he runs a non-profit and has no money. She thinks she is choosing wisely, and calls Ahdia, who promised. INTERCUT: Ahdia's phone ringing on an empty bed. No bathrobe. No slippers. It rings out. No dice.
+6. They let her go when they are bored, with nothing to show she was ever there. Victor is on the station steps (how he heard is not set). He does not make the joke. He does not make the joke. Outside, walking, he says the thing he has been building to, about the two of them, and she cuts across it: this is what she meant. This, right here. She keeps walking. He keeps up.
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 

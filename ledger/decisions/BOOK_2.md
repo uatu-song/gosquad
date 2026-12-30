@@ -745,3 +745,173 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The scene where Tess is convinced to go to the ball: Tess goes home, Leta joins her eventually, and it can be conflated with Korede coming over for dinner; the three of them discuss it there. (Context: the ball is at move 15, while this discussion was recorded at move 20 and the invitation at 19; where the invitation now goes is not set.)
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-KOREDE; amends B-0204
+
+## 2026-12-30: Tess hides her father's contact; Ruth confronts her; an embarrassing reveal (B-0383)
+
+**Joe, verbatim:** "Honestly, maybe we can use this even more. Tess is hiding something, growing suspicions. Ruth confronts her eventually. Tess confesses, her father reached out to her. "What did he want?" And then an embarrassing reveal."
+
+**Ruled:** Offered as a maybe, to use the ball thread more: Tess is hiding something and suspicions grow. Ruth eventually confronts her. Tess confesses that her father reached out to her. Ruth asks "What did he want?" and then comes an embarrassing reveal. (What the reveal is and where the confrontation sits are not said.)
+
+**Filed:** ARCS:CHR-TESS, REL:CHR-RUTH+CHR-TESS
+
+## 2026-12-30: Tess's calls: the reader is not told who is calling (B-0384)
+
+**Joe, verbatim:** "Well, no, when her phone rings, she does that fishy behavior, but the reader isn't let in on who was calling. She just hides it from everyone, Ruth catches."
+
+**Ruled:** When Tess's phone rings she does the fishy behaviour, but the reader is not let in on who was calling. She just hides it from everyone, and Ruth catches it. (So the reader learns it was her father only when Ruth confronts her.)
+
+**Filed:** ARCS:CHR-TESS, REL:CHR-RUTH+CHR-TESS; amends B-0383
+
+## 2026-12-30: Tess's second hidden contact is a text on the roof deck (B-0385)
+
+**Joe, verbatim:** "Make it a text on the roof deck"
+
+**Ruled:** On the roof deck (move 14) the thing Tess hides is a text, not a call.
+
+**Filed:** ARCS:CHR-TESS; amends B-0384
+
+## 2026-12-30: Tess in a dress reverses Book 1; Leah gets her revenge (B-0386)
+
+**Joe, verbatim:** "Ruth works hard at her face. Tess: "Don't."
+This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and hates it. Leah gets her "revenge""
+
+**Ruled:** Tess having to go to the ball in a dress can be a reversal of Book 1, where Leah wore a dress to infiltrate and hated it. Leah gets her "revenge". Attached to the end of the Ruth and Tess confrontation ("Ruth works hard at her face. Tess: Don't.").
+
+**Filed:** REL:CHR-LEAH+CHR-TESS, ARCS:CHR-LEAH
+
+## 2026-12-30: Tess's perspective can carry a livestreamer tone (B-0387)
+
+**Joe, verbatim:** "And like in book 1, the perspective being from Tess's can be a different tone, like a livestreamer"
+
+**Ruled:** As in Book 1, where the perspective is Tess's the telling can take a different tone, like a livestreamer. Said about the ball thread (the confrontation, the dinner, the ball); which scenes exactly is not set.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: Move 15: Ben is not working the detail at the ball (B-0388)
+
+**Joe, verbatim:** "Ben is working detail? No."
+
+**Ruled:** Ben is not on the security detail at the policeman's ball (this removes Claude's holding pick). Whether the No also covers Ben taking the security job in move 14 is not clear from the words; asked. Said in the reader thread; relayed by the coordinator.
+
+**Filed:** ARCS:CHR-BEN
+
+## 2026-12-30: Ben's No covers only the ball (B-0389)
+
+**Joe, verbatim:** "He's just not working the detail at the ball"
+
+**Ruled:** Ben is just not working the detail at the ball. His taking the security job in move 14 is not affected.
+
+**Filed:** ARCS:CHR-BEN; amends B-0388
+
+## 2026-12-30: Dinner: Tess's father doesn't know about her and Leta; Korede blurts I'll go (B-0390)
+
+**Joe, verbatim:** ""No... I don't want... my dad doesn't know about..." points to herself and Leta.
+"I'll go." Korede blurts."
+
+**Ruled:** How Korede ends up as her date: Tess balks, "No... I don't want... my dad doesn't know about..." and points to herself and Leta. Korede blurts "I'll go." (So Tess and Leta are together, and Chief Whitford does not know.)
+
+**Filed:** REL:CHR-TESS+CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-TESS
+
+## 2026-12-30: Dinner: Leta's line about the chief (B-0391)
+
+**Joe, verbatim:** "Leta laughs. "The man has more of a problem with me than his daughter moonlighting as a stripper. Men.""
+
+**Ruled:** At the dinner Leta laughs and says: "The man has more of a problem with me than his daughter moonlighting as a stripper. Men." (Follows Tess's line that her father doesn't know about her and Leta.)
+
+**Filed:** ARCS:CHR-LETA, REL:CHR-TESS+CHR-LETA
+
+## 2026-12-30: Dinner: order of the three lines (B-0392)
+
+**Joe, verbatim:** "Say so"
+
+**Ruled:** Order: Tess's line (her dad doesn't know about her and Leta), then Leta's laugh and line about the chief, then Korede blurts I'll go. (Joe's answer to being told to say so if he wanted Leta's line between the other two.)
+
+**Filed:** ARCS:CHR-LETA; amends B-0391
+
+## 2026-12-30: Order of the ball thread (B-0393)
+
+**Joe, verbatim:** "What's the sequence? Tess suspicion. Reveal to Ruth and Leah. Dinner. Then the dress up scene with Leah? I think that's the order"
+
+**Ruled:** Sequence: Tess's suspicious behaviour; the reveal, to Ruth and Leah; the dinner (with Leta and Korede); then the dress-up scene with Leah; then the ball. So Leah is present at the reveal, and her dress revenge is its own scene after the dinner.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-LEAH; amends B-0386
+
+## 2026-12-30: The ball thread, scene by scene (B-0394)
+
+**Joe, verbatim:** "Leah does say her line then. That doesn't commit Tess. Cut to her going home. Collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home, they have a touching intimate moment. "I have something to tell you." Cut to dinner, Korede is there, and they talk about the ball. Tess' reluctance, Korede's offer. Cut to the dress up scene at the penthouse, both her and Korede wearing a tux that Victor lends him."
+
+**Ruled:** Leah does say her line (I'm picking the dress) at the reveal; it does not commit Tess. Cut to Tess going home: collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home and they have a touching intimate moment. Tess: "I have something to tell you." Cut to dinner, Korede is there, and they talk about the ball: Tess's reluctance, Korede's offer. Cut to the dress-up scene at the penthouse, Tess and Korede both dressed, Korede in a tux that Victor lends him.
+
+**Filed:** ARCS:CHR-TESS, REL:CHR-TESS+CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-VICTOR, ARCS:CHR-LEAH; amends B-0393
+
+## 2026-12-30: The dress-up is a prom scene with proud parents (B-0395)
+
+**Joe, verbatim:** "Treat it like a prom scene with proud parents"
+
+**Ruled:** The dress-up scene at the penthouse is treated like a prom scene with proud parents (the squad seeing Tess and Korede off).
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KOREDE; amends B-0394
+
+## 2026-12-30: Leta and Korede do not know the Go Squad's identities (B-0396)
+
+**Joe, verbatim:** "maintain that Leta and Korede do not know about their Go Squad identities. Leta's motivation is to get Intel that could be useful for the protest organizing."
+
+**Ruled:** Maintained: Leta and Korede do not know the Go Squad identities (Tess's included). Leta's motivation for the ball is to get intel that could be useful for the protest organizing.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-KOREDE, REL:CHR-TESS+CHR-LETA
+
+## 2026-12-30: Move 15: Tess climbs the drainpipe in the dress to eavesdrop, at the mansion (B-0397)
+
+**Joe, verbatim:** ""I miss the drainpipe, but her heels in her lap and his bow tie undone is sweeter. And she has to sit there being ordinary, which is its own strain." She should do this still, just at the mansion where the ball is being held so that she can get into position to eavesdrop"
+
+**Ruled:** Tess should still go up a drainpipe in the dress, but at the mansion where the ball is being held, so that she can get into position to eavesdrop. (So the ball is at a mansion, not a hotel; whose is not said. Said in the reader thread, quoting that reader on the cut drainpipe; relayed by the coordinator.)
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: Move 15: Korede meets benevolent racism at the ball (B-0398)
+
+**Joe, verbatim:** "Does Korede get challenged for being Black by the racist cops at the ball? Benevolent racism. "So well-spoken.""
+
+**Ruled:** At the ball Korede is challenged for being Black by the racist cops, in the form of benevolent racism: "So well-spoken."
+
+**Filed:** ARCS:CHR-KOREDE
+
+## 2026-12-30: Move 16: the cry is Fake news! (B-0400)
+
+**Joe, verbatim:** "Change conspiracy theory to "Fake news!""
+
+**Ruled:** Where Ben's evidence is turned on him, the words are "Fake news!", not "conspiracy theory".
+
+**Filed:** ARCS:CHR-BEN; amends B-0199
+
+## 2026-12-30: Ahdia's promise to Leah sets up the unanswered call at move 17 (B-0401)
+
+**Joe, verbatim:** ""Her one call goes to her roommate at the penthouse. Cut to Ahdia's phone ringing on an empty bed." This can be set up better. Did they have their late night chat yet? It should be a conversation where Ahdia promises she'll be there for everyone, including her. If they're ever in trouble, they can always count on her. Something about having more money than she can buy all the slurpees and twizzlers she wants. So when Leah comes to the phone in this scene, instead of calling Victor, who has no money as a non-profit operator, she thinks she chooses wisely to call Ahdia. No dice."
+
+**Ruled:** The Leah and Ahdia late-night chat comes before move 17 and holds a promise: Ahdia says she will be there for everyone, Leah included; if they are ever in trouble they can always count on her; something about having more money than she can spend on all the slurpees and twizzlers she wants. So at the station Leah, instead of calling Victor (no money, a non-profit operator), thinks she chooses wisely and calls Ahdia. No dice.
+
+**Filed:** REL:CHR-AHDIA+CHR-LEAH, ARCS:CHR-LEAH, ARCS:CHR-AHDIA
+
+## 2026-12-30: Move 17: Leah is not arrested; harassed, detained, victimized (B-0402)
+
+**Joe, verbatim:** "I think arrested makes no sense. Harassed. Detained. Victimized, though not exactly sexually, maybe sexist. And she can put him through a wall but she's maybe too exposed, public, or just outnumbered."
+
+**Ruled:** Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered.
+
+**Filed:** ARCS:CHR-LEAH
+
+## 2026-12-30: Move 17: Ryu covers for Ahdia to Ruth at the penthouse (B-0403)
+
+**Joe, verbatim:** "Maybe he's on his way out of the penthouse, Ruth catches him, asks how their favorite patient is doing (Ruth knows about the CR-7 treatments, she's the lead researcher for it in book 1), they talk a bit of shop, but she notices he's being a bit cagey. "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!""
+
+**Ruled:** Offered as a maybe: Ryu is on his way out of the penthouse when Ruth catches him and asks how their favorite patient is doing. Ruth knows about the CR-7 treatments; she is the lead researcher for it in Book 1. They talk a bit of shop, but she notices he is being a bit cagey. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!"
+
+**Filed:** ARCS:CHR-RYU, REL:CHR-RUTH+CHR-RYU, ARCS:CHR-RUTH
+
+## 2026-12-30: Beat structures ratified through move 17 (B-0404)
+
+**Joe, verbatim:** "great ratify anything that hasn't been ratified yet."
+
+**Ruled:** Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark.
+
+**Filed:** book-level
