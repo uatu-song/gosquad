@@ -115,3 +115,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The Hyper Seed was never in Montana. The Seed is not the reason the family went camping there in chapter 2. (Chapter 14b's page currently has Bourn and Mack saying the parents found the Seed's location in Montana and died protecting it; page not changed.)
 
 **Filed:** MECHANICS:MEC-HYPER-SEED, ARCS:CHR-BELLATRIX
+
+## 2026-12-29: ch14b Montana lines (B-0262)
+
+**Joe, verbatim:** "I think they change. Faraz and Naima have no vested interest in the hyper seed. They're there as surveyors on a planet they know the hyper seed exists in, to prepare it for the Helminth arrival, drawn to its energy"
+
+**Ruled:** The chapter 14b lines tying the parents and Montana to the Hyper Seed (Bourn and Mack to Ahdia) are to change. Page not yet changed.
+
+**Filed:** MECHANICS:MEC-HYPER-SEED; amends B-0261
+
+## 2026-12-29: Faraz and Naima's purpose on Earth (B-0263)
+
+**Joe, verbatim:** "I think they change. Faraz and Naima have no vested interest in the hyper seed. They're there as surveyors on a planet they know the hyper seed exists in, to prepare it for the Helminth arrival, drawn to its energy"
+
+**Ruled:** Faraz and Naima have no vested interest in the Hyper Seed. They are surveyors on a planet they know the Hyper Seed exists in, there to prepare it for the Helminth arrival, drawn to its energy.
+
+**Filed:** ARCS:CHR-BELLATRIX, MECHANICS:MEC-HYPER-SEED
