@@ -225,23 +225,29 @@ Rests on: the squad goes back to basics with Ahdia out; Firas haunts Ruth; Kain 
 3. The lobby TV: Harding Kain at a podium, no party behind him, announcing. He says the dead woman's name twice. The desk sergeant turns it up. Ben and Victor watch a man who should be dead ask for their vote.
 4. THE PENTHOUSE ROOF, the whole squad for the first time in the book, minus Ahdia behind her door. Ruth tells them what Ryu told her: nobody has a button anymore. She makes the announcement while shucking off the battle suit (Joe 2026-12-30), piece by piece, green stripe and all, down to the original suit under it. The visor and the communicator stay on.
 5. Nobody wants the next sentence. Ruth says it: they do it the way they did before. She starts to say how and what comes out is one of his. She hears it and stops. Then, immediately, she jumps off the side of the building (Joe).
-6. Ruth's descent (Joe): an advanced parkour move that brings her safely to the landing. Which move is not picked yet; it comes from the new height and descent work, and is to be shown in full. The others at the edge, looking down at her looking up.
+6. Ruth's descent (Joe): an advanced parkour move that brings her safely to the landing, shown in full. Holding place for the move (Claude's, from the guide's descents, not yet checked against a clip): she lowers to arm's length off the parapet and lets go, takes the building face balcony to balcony, a hang, a swing in, a drop to the rail below, again and again so fast it reads as one fall, then from the last balcony out to the arm of a street light, one swing to bleed the speed, release, roll, standing. The others at the edge, looking down at her looking up.
 6a. It is simply training (Joe 2026-12-30): they need to sharpen their skills without the battle suits. The team smirk; they are excited about the fun.
-6b. Each of them doing cool parkour stuff, one after another, described (Joe). The new height and descent work goes here. Over the communicators they keep talking: Ben objects, on tactics, while he is doing it; Victor answers him before Ruth has to and lands next to her. From here on that is where he stands. (Claude's: that the Ben and Victor exchange rides on the run.)
-6c. They end up back at the Parkour Academy (Joe). It is shuttered and dusty.
-7. Ryu, at the door, on his way out, awkward: Overseer would like Ms. Bacchus's physician to come in. About her care. He holds out a visitor's badge. It is not about her care.
+6b. Each of them doing cool parkour stuff, one after another, described (Joe), while the talk carries on over the communicators. Moves are from the first clip Joe shared; who gets which is a holding place (Claude's):
+   - LEAH goes first and shows off. Along the top of an old brick wall, stands on the edge facing in, arms up, over backwards, a storey down, feet first and straight into a roll. Then a stone arch: hands on the crown, body over it flat as a plank, a roll on the far side. She is laughing on the open channel.
+   - BEN takes the efficient way. A gap from one roof to a flat roof a storey lower, no flourish. Lands, rolls once (he is the heaviest; he rolls where Leah sticks), runs the length of it and goes off the far edge without slowing. He objects, on tactics, the whole way: this is a good way to break an ankle before anybody needs them.
+   - VICTOR answers him before Ruth has to, mid-line: onto the top of an iron railing with both feet, a stride along it rail to rail, a jump to a building's cornice caught at the chest, a sidestep along the ledge with his face to the stone, down onto a stair handrail, off it to the pavement.
+   - BEN AND VICTOR, still arguing, reach the same rail at the same instant and go over it together, hands down onto a row of bin lids, across them, down, and run out in step. Neither remarks on it. The two who disagree loudest still move as one thing.
+   - TESS has no drone to lean on. Hood up, phone zipped away for once. A step onto a low coping, a kick off one brick wall, a reach to the top of the taller one beside it, hang, feet walk up, over. She is out of breath and pleased and hides both.
+   - They pay for it a little, all of them: forearms, palms, breath. Nobody misses.
+6c. Victor lands next to Ruth. From here on that is where he stands. They end up back at the Parkour Academy (Joe). It is shuttered and dusty.
+7. Ryu is waiting at the Academy door when they get there, awkward, out of place in the dust (Claude's; he was at the penthouse door before the scene moved): Overseer would like Ms. Bacchus's physician to come in. About her care. He holds out a visitor's badge. It is not about her care.
 
 ### Move 10: Ruth goes inside CADENS — laid out by Claude 2026-12-30; RATIFIED PROVISIONALLY by Joe 2026-12-30 ("okay ratify 8 to 11 provisionally"), B-0354: holds the place, expected to change (no action or new parkour in it yet)
 
 Rests on: Bourn knows finding the shooter is a long shot given the clean entry and exit; her hope is Ruth, who gets into headquarters as a liaison and works as a secret investigator, watching for anyone she suspects; Bourn does not trust her own people (Claude's, from the hall beats). Claude's, ratified with this section 2026-12-30: the cover (Ahdia's physician); Tess in Ruth's ear; the police taking the case as the other side's overreach.
 
-1. CADENS HQ. Ruth in civilian clothes and a visitor's badge, walked through three doors by Ryu. In her ear, Tess, from the couch, reading her the floor plan off something she should not have.
+1. CADENS HQ. Ruth in civilian clothes and a visitor's badge, walked through three doors by Ryu. INTERCUT: Tess, across the city, in her old suit, on a line of her own along rooftops and rail tops, reading Ruth the floor plan off something she should not have, in the gaps between landings. Her breathing is in Ruth's ear the whole time.
 2. BOURN'S OFFICE. Door shut, blinds. Bourn does not sit behind the desk. The crossed-out page from Geneva's speech is on it, in a sleeve.
 3. Bourn says it plain: whoever did it left nothing, and people who leave nothing work somewhere like here. She cannot ask her own floor. She is asking a doctor with a reason to be in the building once a week.
 4. Ruth asks what she is looking for. Bourn does not know. Anyone who looks at her too long, or not at all.
 5. Ruth says yes too fast, and both of them notice. It is the first decision she has made as the one in the chair and she made it alone.
 6. A WALL OF SCREENS on the way out. Chief Whitford at a press conference: Caledonia PD has taken the convention hall and everything in it. Federal partners thanked and shown the door. Cut to Kain, praising the chief by first name.
-7. Tess, in her ear, goes quiet for the first time. Then: "That's my dad." Ruth keeps walking.
+7. Tess, mid-stride along a parapet, sees the same press conference through somebody's window and stops dead on the edge. In Ruth's ear the breathing cuts out for the first time. Then: "That's my dad." Ruth keeps walking.
 
 ### Move 11: Jericho helps — laid out by Claude 2026-12-30; RATIFIED PROVISIONALLY by Joe 2026-12-30 ("okay ratify 8 to 11 provisionally"), B-0354: holds the place, expected to change (no action or new parkour in it yet)
 
@@ -252,8 +258,8 @@ Checked first: what is ruled about Jericho (hired by Bourn after Book 1 as the c
 3. His answer, courteous and complete: nobody can, except by the drones. He names how many exist. He is sorry to say that not all of them are in the building.
 4. Ruth does the arithmetic on her own face. In her ear, Tess has heard all of it. Neither speaks.
 5. He walks her to the door himself and hopes Ms. Bacchus is resting. He means it. He holds the door.
-6. THE PENTHOUSE, NIGHT. Ruth tells the room what the expert said. Everyone works hard at not looking at Tess. Ben looks. He was on that catwalk.
-7. Tess, flat: "Say it." Nobody does. On the muted TV behind them, the chief's press conference replays to an empty couch. Outside, the city is having a quiet night for once.
+6. ROOFTOPS, NIGHT, the squad out on a training run in the old suits, strung out in a line. Ruth tells them over the communicators what the expert said, between landings. Everyone works hard at not looking at Tess, which on a roof run is a physical act: nobody turns a head, nobody takes the gap beside her. Ben looks. He was on that catwalk.
+7. Tess stops on a parapet and lets them run on until they notice. Flat, on the open channel: "Say it." Nobody does. Four people standing on four different roofs. Below them, through a lit window, the chief's press conference replays to an empty couch. The city is having a quiet night for once.
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
