@@ -1462,3 +1462,83 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ryu does not walk Ruth home. He teleports her with his own FAERIS. They are a flock, or group of drones. There is a whole backstory between Ryu and the FAERIS drones (not laid out here).
 
 **Filed:** ARCS:CHR-RYU, ARCS:CHR-RUTH, MECHANICS:MEC-FAERIS-TELEPORT, CHAPTERS:CH-2-20; amends B-0472
+
+## 2026-12-30: Move 20: Ruth panics; she gets out of Eidolon's hold later through a Firas flashback (B-0484)
+
+**Joe, verbatim:** "I think she panics. because the way that I envision she eventually gets out of the hold of Eidolon is another Firas flashback."
+
+**Ruled:** Under Eidolon, Ruth panics (not cold certainty). The way she eventually gets out of Eidolon's hold is another Firas flashback.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-20
+
+## 2026-12-30: Ruth's Firas flashback: tender and sweet; her fear is how much she loves him (B-0485)
+
+**Joe, verbatim:** "The flashback should be very tender and sweet, her fear not being heights or fights, but how much she loves him."
+
+**Ruled:** The Firas flashback that frees Ruth from Eidolon should be very tender and sweet. Her fear in it is not heights or fights, but how much she loves him.
+
+**Filed:** ARCS:CHR-RUTH, REL:CHR-RUTH+CHR-FIRAS; amends B-0484
+
+## 2026-12-30: Ruth's fear and Firas's answer to it (B-0486)
+
+**Joe, verbatim:** "Her fear is losing people she loves. That's what gets heightened. Firas words to her, to love him means to trust him, not just that he won't hurt her, but that he's the strongest person she'll ever know. That same reassurance eventually gets applied to her teammates."
+
+**Ruled:** Ruth's fear is losing people she loves; that is what Eidolon heightens. Firas's words to her in the flashback: to love him means to trust him, not just that he won't hurt her, but that he's the strongest person she'll ever know. That same reassurance eventually gets applied to her teammates.
+
+**Filed:** ARCS:CHR-RUTH, REL:CHR-RUTH+CHR-FIRAS, ARCS:CHR-EIDOLON; amends B-0485
+
+## 2026-12-30: Ruth's turn: together they are unbeatable (B-0487)
+
+**Joe, verbatim:** "Not that they're individually the strongest, but the realization that together, they're unbeatable."
+
+**Ruled:** When Firas's reassurance is applied to her teammates, it is not that they are individually the strongest, but the realization that together they are unbeatable.
+
+**Filed:** ARCS:CHR-RUTH; amends B-0486
+
+## 2026-12-30: Tess's final act: bringing the squad back together (B-0488)
+
+**Joe, verbatim:** "Tess' final act before the end is coalescing the squad back together. Is the unmasking for the end of book 1 or 2? remind me"
+
+**Ruled:** Tess's final act before the end of Book 2 is coalescing the squad back together.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: Right before the unmasking, Tess brings the team together (B-0489)
+
+**Joe, verbatim:** "Okay then, that's all connected. Right before they unmask, she motivates the team to come together, maybe surrounded by a vicious mob, she brings everyone together."
+
+**Ruled:** It all connects: right before the squad unmask, she (read as Tess, whose final act this is) motivates the team to come together, maybe while they are surrounded by a vicious mob. She brings everyone together.
+
+**Filed:** ARCS:CHR-TESS; amends B-0488
+
+## 2026-12-30: Right before the unmasking, Ruth brings the team together (B-0490)
+
+**Joe, verbatim:** "No, "she" refers to Ruth"
+
+**Ruled:** Correction of who 'she' is: right before the squad unmask, it is Ruth who motivates the team to come together, maybe while they are surrounded by a vicious mob. Ruth brings everyone together. (Tess's final act, coalescing the squad back together, stands separately as B-0488.)
+
+**Filed:** ARCS:CHR-RUTH; replaces B-0489
+
+## 2026-12-30: The unmasking sequence: Ruth's flashback, her realization, her order, their trust (B-0491)
+
+**Joe, verbatim:** "Ruth has her flashback, she has her realization, tells her team that right before they are about to get swarmed by fear induced civilians. Then she tells them what to do: unmask. They trust her."
+
+**Ruled:** Sequence near the climax: Ruth has her Firas flashback and her realization (together they are unbeatable), and tells her team that right before they are about to be swarmed by fear-induced civilians. Then she tells them what to do: unmask. They trust her.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON; amends B-0490
+
+## 2026-12-30: The unmasking is both: Jericho's idea put on the table earlier, Ruth's call at the climax (B-0492)
+
+**Joe, verbatim:** "word"
+
+**Ruled:** Both stand (Joe: 'Can it be both?' then 'word' to Claude's wording): earlier, the idea of unmasking is put on the table as a plan, with Jericho's help, reasoned from the rule that Eidolon can only turn up fear that is already there (the city fears masked strangers Kain called terrorists). The squad does not act on it then. At the climax, after her flashback, Ruth makes the call and they trust her. The idea has merit and works until Eidolon pivots; Jericho looks helpful and is not to blame as far as anyone can tell. The reasoning as worded is Claude's, approved by Joe.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-JERICHO; amends B-0491
+
+## 2026-12-30: Kain may be the one who first says 'unmask' in public, if it fits (B-0493)
+
+**Joe, verbatim:** "Who says that? Kain? That would be ironic. / It works as long as it fits"
+
+**Ruled:** Conditional: Kain, as a public taunt or dare, is the one who first puts 'unmask' on the table (ironic, since Ruth later takes it). Joe: it works as long as it fits. Where and how it is said is not placed. Jericho's part (telling Ruth why it would work) stands from B-0492.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0492
