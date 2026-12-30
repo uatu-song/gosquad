@@ -450,7 +450,7 @@ LIGHT SETUP: done in move 10 on Joe's word (B-0462): Tess's FAERIS rides with Ru
 13. LETA AND TESS'S APARTMENT, later that night (Joe). Leta at the kitchen table cleaning zip-tie cuts on a marcher's wrists; her people were on that concrete. What passes between them is Joe's to give. Holding shape: Leta says something about the chief, and Tess starts to answer, "He's not even", and stops. She knows two things she cannot say how she knows.
 14. KAIN'S HALF. He does not pull back. Whoever took his clone used a way in and out that only one outfit owns. A call to the Secretary of Defense, about Bourn's agency. And TRIOMF Security rolls out of the garage into the neighbourhoods the marchers came from: the block with the shuttered Academy on it, the block with Victor's non-profit on it. They are there for the marchers. They do not know who else lives there.
 
-### Moves 20 to 22: things go off the rails, then Ruth disbands them — SHAPE given by Joe 2026-12-30 (B-0470, B-0472); shots not laid out, not ratified
+### Moves 20 to 24: things go off the rails, then Ruth disbands them (disbanding moved to 24, B-0505) — SHAPE given by Joe 2026-12-30 (B-0470, B-0472); shots not laid out, not ratified
 
 Joe (B-0470): "Ruth is exposed. Eidolon targets her." Joe (B-0472), the shape, in his words: "I think it makes sense for things to go off the rails a bit for the squad before she disbands them. First thing that comes to mind, Ruth doesn't have a FAERIS to extract her from the CADENS HQ. She's abandoned. That might trigger the beginning of her fear state. She runs into Ryu who brings her back to the penthouse. From there, the squad is missing, aside from Leah who is sleeping. She's alone, Ahdia's door is closed. Ryu can't stay. Victor and Ben are on patrol, maybe another march is happening, Tess is maybe with Leta again? I'm sure we can place them appropriately with more context. Victor and Ben get attacked by civilians they're trying to help. They almost die. Tess finally gets her head right to appear and save them, bring them all back to the penthouse. Ruth disbands them. Something in that shape of things."
 
@@ -480,6 +480,24 @@ Rulings B-0242 to B-0244: the scene exists; Bellatrix may appear on the page; th
 8. She keeps one thread, the dark one. The others scatter out of reach, and it strains after them.
 9. She closes a shape with too many sides around it and holds out a scrap of fear. It refuses. She waits. It feeds.
 10. Back to the same window. The hands are shaking again, and this time they're checking the lock. Above the city the haze isn't clearing any more.
+
+## Ruth's journey from move 20 to the end — LOCKED by Joe 2026-12-30 (B-0504: "okay so that should lock in Ruth's journey for the rest of the way.")
+
+Not shots. The order of what happens to her, in Joe's words where quoted. Move numbers marked (reading) are Claude's and not placed by Joe.
+
+- Move 20: Eidolon gets her inside CADENS. She panics. Her fear is losing people she loves (B-0484 to B-0486).
+- SWAPPED by Joe (B-0505): "22 and 24 need to swap".
+- Move 22: "her lowest point." (B-0500, moved here by B-0505). Bourn removing her from CADENS is dropped: "She's been infected. That's now the consequence" (B-0499).
+- Move 24: she disbands the squad (B-0472, moved here by B-0505).
+- In her panic she steals CR-7 (B-0501): she "concocts more CR-7 (or already had some from CADENS before she is taken care of by Ryu. She basically steals it because she's scared), and thinks it might help her, even if it's in her mind." (reading: move 22, with her lowest point)
+- The flashback (B-0501): "She has the auto injector in her grip--has her flashback (for some reason. Maybe she's actually at the parkour academy and looking at the dagger again reminds her of Firas)". Tender and sweet; to love him is to trust that he is the strongest person she will ever know (B-0485, B-0486). (reading: move 25, where Firas's line was already held)
+- The choice (B-0501): "instead of injecting herself, she injects Leah (off page)". It "rhymes with Firas injecting Ahdia instead of himself at the end of book 1" (B-0502). CR-7 was made for wounds: "Firas is the first CR-7 recipient in book 1, from a bullet wound" (B-0503).
+- She comes out of it "after a few moves, closer to the climax" (B-0498). Move 29, she steps up (earlier holding ruling).
+- The climax, moves 31 to 34 (B-0491, B-0492): she "has her realization, tells her team that right before they are about to get swarmed by fear induced civilians. Then she tells them what to do: unmask. They trust her." The realization: "Not that they're individually the strongest, but the realization that together, they're unbeatable." (B-0487). The idea of unmasking was put on the table earlier (Kain's dare if it fits, B-0493; Jericho's reasoning, B-0492).
+- PAYOFF (B-0501): "Leah makes a surprise last minute appearance, makes her able to take part of the unmasking event."
+- Moves 35 to 36 and the last image (earlier holding rulings): Ruth at the clone factory; Ruth finds Ahdia asleep with the island show on.
+
+Still open: B-0491 has the flashback right before the swarm and B-0501 has it with the injector in her grip, earlier; which part of it happens where is Joe's to say. Whether the march at 20 to 21 stays a march ("There are one too many march scenes", B-0497; "Maybe").
 
 ## Theme tags, chapters 1 and 2 — for the codex agent to ingest
 
