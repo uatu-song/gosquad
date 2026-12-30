@@ -115,3 +115,27 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Series tone, in Joe's words: Book 1 set a 'whack a doodle' tone, the slacker who gets an ironic power set and uses it the way she does; it is unexpected. Without making it the point, the unexpected is something he takes seriously. The series actively uses familiar tropes, and when it is time to pull the rug he goes for broke every time, but not blindly or randomly. Exile Island is the example he is most excited about.
 
 **Filed:** book-level
+
+## 2026-12-30: Method: stewards are consulted for voice only (B-0350)
+
+**Joe, verbatim:** "The stewards don't get to dictate the plot anymore, they're as bad at that as you are. But what they can do is be consulted for what their character would say. So it's limited, shackled prompt for the stewards. "Method acting""
+
+**Ruled:** The character stewards do not get to dictate the plot anymore; they are as bad at that as Claude is. They can be consulted for what their character would say. It is a limited, shackled prompt: method acting.
+
+**Filed:** book-level
+
+## 2026-12-30: Method: dice decide condition, the beats decide where (B-0351)
+
+**Joe, verbatim:** "But what we've done here is create the beat structure. My ruling was the dice roll aspect is not where they go in the story, but in what condition they arrive at each point"
+
+**Ruled:** The beat structure (built by Joe's rulings on the game) decides where the characters go in the story. The dice-roll aspect does not decide where they go; it decides in what condition they arrive at each point. Joe states this as his earlier ruling.
+
+**Filed:** book-level
+
+## 2026-12-30: Standing rule: a ratified beat structure triggers a codex update (B-0352)
+
+**Joe, verbatim:** "Every beat structure that gets ratified requires a codex update automatically"
+
+**Ruled:** Every beat structure that gets ratified requires a codex update automatically. Routine (the coordinator's, from Joe's rule): when Joe ratifies a section, take PROPOSED off its heading in the beats file, push, and message the codex thread at once with the commit and the sections; the same when he changes a beat already ratified. Praise or silence is not ratifying. The story thread still does no codex work itself.
+
+**Filed:** book-level
