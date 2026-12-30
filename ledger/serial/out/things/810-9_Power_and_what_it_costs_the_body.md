@@ -18,8 +18,8 @@ Themes. Named code in the ledgers: THM-POWER-AND-WHAT-IT-COSTS-THE-BODY.
 | 810-9.1.14b.800.006 | 14b:135 |  | Director Harriet Bourn |
 | 810-9.1.14b.800.007 | 14b:151 |  | Ahdia Bacchus |
 | 810-9.1.14b.800.008 | 14b:155 |  | Ahdia Bacchus |
-| 810-9.1.14b.800.009 | 14b:197 |  | Ahdia Bacchus |
-| 810-9.1.14b.800.010 | 14b:207 |  | Ahdia Bacchus |
+| 810-9.1.14b.800.009 | 14b:195 |  | Ahdia Bacchus |
+| 810-9.1.14b.800.010 | 14b:205 |  | Ahdia Bacchus |
 | 810-9.1.15.800.011 | 15:123 |  | Ahdia Bacchus |
 | 810-9.1.16.800.012 | 16:17 | pays for every ticket | Ahdia Bacchus |
 | 810-9.1.16.800.013 | 16:43 |  | Ahdia Bacchus |

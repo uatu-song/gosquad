@@ -419,12 +419,12 @@ Craft: humor.
 | 820-1.1.14b.650.407 | 14b:123 | for effect or for math (Comic irony) | The narration, as a joke teller |
 | 820-1.1.14b.650.408 | 14b:141 | do it again (Deadpan and dry wit) | Director Harriet Bourn |
 | 820-1.1.14b.650.409 | 14b:169 | stick your tongue out at your brother (Deadpan and dry wit) | Director Harriet Bourn |
-| 820-1.1.14b.650.410 | 14b:189 | Lucky me (Sarcasm) | Ahdia Bacchus |
-| 820-1.1.14b.650.411 | 14b:205 | Trust the shadow government (Sarcasm) | Ahdia Bacchus |
-| 820-1.1.14b.650.412 | 14b:215 | No pressure (Sarcasm) | Ahdia Bacchus |
-| 820-1.1.14b.650.413 | 14b:217 | Exactly the right amount of pressure (Deadpan and dry wit) | Director Harriet Bourn |
-| 820-1.1.14b.650.414 | 14b:225 | whatever family drama (Sarcasm) | Director Harriet Bourn |
-| 820-1.1.14b.650.415 | 14b:237 | some future footage session (Self-deprecating) | The narration, as a joke teller |
+| 820-1.1.14b.650.410 | 14b:187 | Lucky me (Sarcasm) | Ahdia Bacchus |
+| 820-1.1.14b.650.411 | 14b:203 | Trust the shadow government (Sarcasm) | Ahdia Bacchus |
+| 820-1.1.14b.650.412 | 14b:213 | No pressure (Sarcasm) | Ahdia Bacchus |
+| 820-1.1.14b.650.413 | 14b:215 | Exactly the right amount of pressure (Deadpan and dry wit) | Director Harriet Bourn |
+| 820-1.1.14b.650.414 | 14b:223 | whatever family drama (Sarcasm) | Director Harriet Bourn |
+| 820-1.1.14b.650.415 | 14b:235 | some future footage session (Self-deprecating) | The narration, as a joke teller |
 | 820-1.1.15.650.416 | 15:7 | tone of a form letter (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
 | 820-1.1.15.650.417 | 15:15 | a handful of parkour vigilantes (Deadpan and dry wit) | Director Harriet Bourn |
 | 820-1.1.15.650.418 | 15:25 | sociopolitical stability of authoritarian regimes (Satire (police, media, politics, bureaucracy)) | Director Harriet Bourn |

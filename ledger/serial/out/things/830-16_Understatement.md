@@ -20,7 +20,7 @@ Craft: literary devices.
 | 830-16.1.12.650.008 | 12:109 | kind of . . . public now |  |
 | 830-16.1.13.650.009 | 13:85 | unexpected variables |  |
 | 830-16.1.13.650.010 | 13:161 | informative |  |
-| 830-16.1.14b.650.011 | 14b:225 | whatever family drama you’re processing |  |
+| 830-16.1.14b.650.011 | 14b:223 | whatever family drama you’re processing |  |
 | 830-16.1.15.650.012 | 15:223 | deeply weird |  |
 | 830-16.1.15.650.013 | 15:235 | the weirdest thing that’s happened to me |  |
 | 830-16.1.17.650.014 | 17:313 | Problematic |  |

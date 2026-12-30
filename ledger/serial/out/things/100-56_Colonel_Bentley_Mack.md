@@ -27,7 +27,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-56.1.13.100.001 | 13:9 | lines 9 to 247 |  |
 | 100-56.1.14a.100.002 | 14a:1 | lines 1 to 29 |  |
 | 100-56.1.14a.100.003 | 14a:33 | lines 33 to 81 |  |
-| 100-56.1.14b.100.004 | 14b:95 | lines 95 to 239 |  |
+| 100-56.1.14b.100.004 | 14b:95 | lines 95 to 237 |  |
 | 100-56.1.15.100.005 | 15:1 | lines 1 to 37 |  |
 | 100-56.1.15.100.006 | 15:41 | lines 41 to 85 |  |
 | 100-56.1.23.100.007 | 23:205 | lines 205 to 211 |  |
@@ -36,7 +36,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 ## 110 Named
 
-13:15, 13:39, 13:51, 13:71, 13:83, 13:93, 13:131, 13:137, 13:151, 13:165, 13:179, 13:181, 13:215, 13:225, 14a:11, 14a:21, 14a:37, 14a:51, 14b:95, 14b:115, 14b:121, 14b:133, 14b:139, 14b:153, 14b:183, 14b:195, 14b:201, 14b:227, 15:31, 15:35, 15:85, 23:205, 28:87, 28:95, 28:101, 28:133, 29:13
+13:15, 13:39, 13:51, 13:71, 13:83, 13:93, 13:131, 13:137, 13:151, 13:165, 13:179, 13:181, 13:215, 13:225, 14a:11, 14a:21, 14a:37, 14a:51, 14b:95, 14b:115, 14b:121, 14b:133, 14b:139, 14b:153, 14b:183, 14b:193, 14b:199, 14b:225, 15:31, 15:35, 15:85, 23:205, 28:87, 28:95, 28:101, 28:133, 29:13
 
 ## 200 Fact
 
@@ -68,7 +68,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-56.1.14a.240.001 | 14a:21 | dry |  |
 | 100-56.1.14b.240.002 | 14b:95 | impressed |  |
-| 100-56.1.14b.240.003 | 14b:195 | still |  |
+| 100-56.1.14b.240.003 | 14b:193 | still |  |
 | 100-56.1.15.240.004 | 15:35 | looks away |  |
 | 100-56.1.23.240.005 | 23:209 | furious |  |
 | 100-56.1.28.240.006 | 28:99 | flat |  |
@@ -105,8 +105,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-56.1.14b.400.019 | 14b:139 | Ten minutes before you could stand, |  |
 | 100-56.1.14b.400.020 | 14b:153 | That's when you realized, |  |
 | 100-56.1.14b.400.021 | 14b:183 | They never worked for us, |  |
-| 100-56.1.14b.400.022 | 14b:201 | Unless we can find another way, |  |
-| 100-56.1.14b.400.023 | 14b:227 | But we do need an answer. Are you in or not? |  |
+| 100-56.1.14b.400.022 | 14b:199 | Unless we can find another way, |  |
+| 100-56.1.14b.400.023 | 14b:225 | But we do need an answer. Are you in or not? |  |
 | 100-56.1.15.400.024 | 15:31 | Everyone wins, |  |
 | 100-56.1.23.400.025 | 23:205 | Override that, |  |
 | 100-56.1.23.400.026 | 23:209 | I said NOW! |  |
@@ -142,8 +142,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-56.1.13.600.005 | 13:215 | asks about the amplification |  |
 | 100-56.1.14a.600.006 | 14a:37 | calls Protocol Sigma |  |
 | 100-56.1.14b.600.007 | 14b:153 | prompts |  |
-| 100-56.1.14b.600.008 | 14b:201 | offers research |  |
-| 100-56.1.14b.600.009 | 14b:227 | asks for an answer |  |
+| 100-56.1.14b.600.008 | 14b:199 | offers research |  |
+| 100-56.1.14b.600.009 | 14b:225 | asks for an answer |  |
 | 100-56.1.15.600.010 | 15:31 | "Everyone wins" |  |
 | 100-56.1.15.600.011 | 15:85 | leave | Director Harriet Bourn |
 | 100-56.1.23.600.012 | 23:205 | overrides |  |

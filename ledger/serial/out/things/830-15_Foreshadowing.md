@@ -101,8 +101,8 @@ Craft: literary devices.
 | 830-15.1.14b.650.089 | 14b:127 | Twenty-three percent |  |
 | 830-15.1.14b.650.090 | 14b:143 | the color went out of her |  |
 | 830-15.1.14b.650.091 | 14b:185 | We never learned what they found |  |
-| 830-15.1.14b.650.092 | 14b:197 | maybe eighteen months |  |
-| 830-15.1.14b.650.093 | 14b:231 | whatever cosmic threat is coming |  |
+| 830-15.1.14b.650.092 | 14b:195 | maybe eighteen months |  |
+| 830-15.1.14b.650.093 | 14b:229 | whatever cosmic threat is coming |  |
 | 830-15.1.15.650.094 | 15:111 | Cellular degradation markers are |  |
 | 830-15.1.15.650.095 | 15:117 | It’s replacing parts of you |  |
 | 830-15.1.15.650.096 | 15:125 | turning into a Hyper Seed |  |

@@ -1,6 +1,6 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 22736. Things: 1126.
+Chapters coded: 31 of 31 (all). Rows: 22729. Things: 1126.
 
 ## By chapter
 
@@ -20,7 +20,7 @@ Chapters coded: 31 of 31 (all). Rows: 22736. Things: 1126.
 | 12 | 93 | 93 | 0 | 560 | 192 |
 | 13 | 123 | 123 | 0 | 642 | 313 |
 | 14a | 62 | 62 | 0 | 321 | 259 |
-| 14b | 116 | 116 | 0 | 745 | 296 |
+| 14b | 115 | 115 | 0 | 740 | 294 |
 | 15 | 166 | 166 | 0 | 800 | 323 |
 | 16 | 74 | 74 | 0 | 517 | 254 |
 | 17 | 153 | 153 | 0 | 766 | 175 |
@@ -58,7 +58,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 12 | Firas Bacchus 83, Ahdia Bacchus 10 |
 | 13 | Ahdia Bacchus 123 |
 | 14a | Ahdia Bacchus 62 |
-| 14b | Ahdia Bacchus 116 |
+| 14b | Ahdia Bacchus 115 |
 | 15 | Ahdia Bacchus 166 |
 | 16 | Ahdia Bacchus 74 |
 | 17 | Harding Kain 153 |
@@ -75,7 +75,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 28 | Ahdia Bacchus 85 |
 | 29 | Ahdia Bacchus 98 |
 | 30 | Ahdia Bacchus 63, Ruth Carter 52, Harding Kain 45, Dr. Ryu Matsuda 43, the narrator 20 |
-| **Book 1** | Ahdia Bacchus 1242, Ruth Carter 699, Tess Whitford 250, Harding Kain 226, Firas Bacchus 164, the narrator 138, Dr. Ryu Matsuda 43, Leah Turner 29, Faraz Bacchus 19, Victor Hernandez 15, Naima Bacchus 13, The mugged woman 2 |
+| **Book 1** | Ahdia Bacchus 1241, Ruth Carter 699, Tess Whitford 250, Harding Kain 226, Firas Bacchus 164, the narrator 138, Dr. Ryu Matsuda 43, Leah Turner 29, Faraz Bacchus 19, Victor Hernandez 15, Naima Bacchus 13, The mugged woman 2 |
 
 ## 100 People, one number each, named or not (thugs, bystanders, voices)
 
@@ -92,7 +92,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-9 | The old lady with the cat | 1:71 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |  |
 | 100-10 | Faraz Bacchus | 2:5 | 1 | 26 | 7 |  |  |  | 1 | 3 |  |  |  | 20 | 19 | 11 | 6 |  | 3 |  |  | 2 | 7 |  |
 | 100-11 | Naima Bacchus | 2:5 | 2 | 21 | 8 | 2 | 1 |  | 3 | 2 |  |  |  | 15 | 16 | 10 | 5 | 1 | 3 |  | 5 | 1 | 5 |  |
-| 100-12 | Ahdia Bacchus | 2:5 | 33 | 311 | 57 | 22 | 28 | 177 | 236 | 71 | 7 | 11 | 13 | 343 | 197 | 259 | 44 | 54 | 16 | 1 | 166 | 28 | 109 | 85 |
+| 100-12 | Ahdia Bacchus | 2:5 | 33 | 311 | 56 | 22 | 28 | 177 | 236 | 71 | 7 | 11 | 13 | 343 | 197 | 259 | 44 | 54 | 16 | 1 | 166 | 28 | 109 | 85 |
 | 100-13 | The Bacchus children's nanny | 2:8 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
 | 100-14 | The chosen one of the legend | 2:11 |  | 6 | 2 |  |  | 1 |  | 2 |  |  |  |  |  |  | 1 |  | 1 |  | 2 |  |  |  |
 | 100-15 | The person who sent the Bacchuses to Montana | 2:70 |  |  | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |
@@ -103,7 +103,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 |  | 23 | 29 | 19 | 1 | 4 | 25 | 81 | 29 | 44 | 23 | 2 | 1 | 1 | 6 | 1 | 25 |  |
 | 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 27 | 94 | 53 | 57 | 23 | 6 | 1 | 1 | 7 | 3 | 35 |  |
 | 100-22 | Dr. Jericho | 5:14 | 4 | 29 | 7 | 2 | 5 | 7 | 7 |  |  |  |  | 24 | 1 | 12 |  | 5 |  |  |  |  | 1 |  |
-| 100-23 | Harding Kain | 5:27 | 14 | 151 | 22 | 16 | 6 | 29 | 35 | 7 |  |  | 7 | 111 | 14 | 98 | 32 | 25 | 8 | 1 | 26 | 3 | 15 |  |
+| 100-23 | Harding Kain | 5:27 | 14 | 152 | 22 | 16 | 6 | 29 | 35 | 7 |  |  | 7 | 111 | 14 | 98 | 32 | 25 | 8 | 1 | 26 | 3 | 15 |  |
 | 100-24 | The man with the shotgun at the trapdoor | 5:36 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |  |
 | 100-25 | The warehouse guard with the handgun | 6:41 | 2 |  |  | 2 | 1 | 1 |  |  |  |  |  | 5 |  | 4 | 4 |  |  |  |  |  |  |  |
 | 100-26 | Kain's man who knocks Ruth out | 7:30 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |
@@ -135,7 +135,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-52 | SWAT officer knocked through the ledge with him | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-53 | SWAT officer Crimson uppercuts | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-54 | TV news anchor | 12:13 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |
-| 100-55 | Director Harriet Bourn | 13:9 | 11 | 121 | 10 | 10 |  |  | 6 |  |  |  |  | 164 | 9 | 127 | 9 | 21 | 3 |  | 7 |  | 19 |  |
+| 100-55 | Director Harriet Bourn | 13:9 | 11 | 120 | 10 | 10 |  |  | 6 |  |  |  |  | 163 | 9 | 127 | 9 | 21 | 3 |  | 7 |  | 19 |  |
 | 100-56 | Colonel Bentley Mack | 13:9 | 9 | 37 | 1 | 7 | 1 |  | 7 |  | 1 |  |  | 36 | 5 | 24 | 3 | 7 | 1 |  | 1 |  | 11 |  |
 | 100-57 | CADENS janitor | 14a:39 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-58 | Man checking an expensive watch | 14a:67 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
@@ -481,7 +481,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 320-2 | The battle axe from Cambodia | 2:11 | 1 |  |  |  |  |  | 1 |  |  |  |
 | 320-3 | The royal weapons and tea sets | 2:11 | 3 |  |  |  |  |  | 4 |  |  |  |
 | 320-4 | The scrolls of the chosen one | 2:65 | 1 |  |  |  |  |  | 1 |  |  |  |
-| 320-5 | The Hyper Seed | 5:32 | 38 | 13 | 7 |  | 2 | 8 | 26 | 1 | 2 |  |
+| 320-5 | The Hyper Seed | 5:32 | 39 | 13 | 7 |  | 2 | 8 | 26 | 1 | 2 |  |
 | 320-6 | The twenty-three cased artifacts | 17:175 |  | 4 | 1 |  |  |  | 3 |  |  |  |
 | 320-7 | The Heart of Tamois | 17:181 | 29 | 12 | 4 | 1 |  | 1 | 21 | 2 | 6 | 1 |
 | 320-8 | The Heart fragments in the four officers | 27:25 |  |  | 1 |  |  | 2 | 4 |  |  | 1 |
@@ -629,7 +629,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 350-45 | Leah's punching bag | 13:193 | 3 |  |  |  | 3 |  |  |
 | 350-46 | The book Ahdia dropped in frozen time | 13:217 |  |  |  |  | 1 |  |  |
 | 350-47 | The janitor's mop cart | 14a:39 | 1 |  |  |  | 1 |  |  |
-| 350-48 | The CADENS conference table | 14a:49 |  |  |  |  | 6 |  |  |
+| 350-48 | The CADENS conference table | 14a:49 |  |  |  |  | 5 |  |  |
 | 350-49 | The water bottle | 14a:51 | 2 |  |  |  | 3 |  |  |
 | 350-50 | The expensive watch | 14a:67 | 1 |  |  |  | 1 |  |  |
 | 350-51 | The wall clock that runs fast | 14a:111 | 1 | 1 |  |  | 3 |  |  |
@@ -831,7 +831,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 440-1 | CADENS operations center | 14a:5 |  | 2 | 6 | 5 |
 | 440-2 | The CADENS facility as a whole | 14a:5 |  |  |  | 25 |
 | 440-3 | CADENS conference room | 14a:47 | 6 |  | 1 | 5 |
-| 440-4 | The window over the CADENS facility | 14b:191 |  |  |  | 4 |
+| 440-4 | The window over the CADENS facility | 14b:189 |  |  |  | 4 |
 | 440-5 | CADENS corridors | 15:41 |  |  |  | 10 |
 | 440-6 | CADENS Research Division | 15:51 |  |  | 2 | 1 |
 | 440-7 | CADENS medical bay | 15:85 | 5 |  | 2 | 4 |
@@ -1067,7 +1067,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-1 | Squad rule: stay secret, stay hidden, never take credit | 1:15 |  |  |  | 1 | 3 |  | 2 |  |  |
 | 710-2 | The charity gala for the rich | 1:31 |  |  |  |  | 1 |  | 2 |  |  |
 | 710-3 | "No better place, no better time" | 1:77 | 14 |  |  |  | 12 |  |  | 5 |  |
-| 710-4 | The parents' disappearance in Montana | 2:9 |  | 2 |  | 2 | 8 |  | 3 |  |  |
+| 710-4 | The parents' disappearance in Montana | 2:9 |  | 2 |  | 2 | 7 |  | 3 |  |  |
 | 710-5 | Freezing time costs Ahdia something | 2:71 |  | 1 |  |  | 14 | 2 | 5 | 2 |  |
 | 710-6 | Who shot Firas | 3:33 |  |  |  | 1 | 3 |  | 3 | 1 |  |
 | 710-7 | CR-7 tested on Firas | 3:60 |  |  |  | 4 | 1 |  | 6 |  |  |
@@ -1086,16 +1086,16 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-20 | Sudden strength on the rooftop | 11:46 |  |  |  |  | 1 |  | 3 | 1 |  |
 | 710-21 | Night Knight's quarter-mile jump | 12:1 |  |  |  |  | 2 |  | 1 | 1 |  |
 | 710-22 | Disbanding the squad | 12:27 |  |  |  | 1 | 3 |  |  | 1 |  |
-| 710-23 | What Ahdia saw when she bonded | 13:113 |  |  |  |  | 1 |  | 3 |  |  |
+| 710-23 | What Ahdia saw when she bonded | 13:113 |  |  |  |  |  |  | 3 |  |  |
 | 710-24 | The police ambush, shown | 13:201 |  |  |  |  | 6 |  | 2 |  |  |
 | 710-25 | Ahdia's clothes wear out from freezing | 14b:51 |  | 1 |  |  |  |  | 1 |  |  |
 | 710-26 | Ahdia joins CADENS | 14b:105 |  |  |  | 1 | 7 |  | 4 | 2 |  |
 | 710-27 | Ahdia's body is breaking down | 14b:159 |  | 5 |  |  | 10 |  | 5 |  |  |
-| 710-28 | Eighteen months to live | 14b:197 | 12 |  | 1 |  | 11 | 2 | 2 | 1 |  |
-| 710-29 | The Seed is replacing Ahdia | 14b:197 |  | 4 |  |  | 4 |  | 2 | 1 |  |
-| 710-30 | Chief Whitford hunts the squad | 14b:213 |  |  |  |  |  |  | 2 |  |  |
-| 710-31 | Kain collects artifacts | 14b:225 |  |  |  |  | 5 |  | 1 |  |  |
-| 710-32 | The bigger mission coming | 14b:225 |  |  |  |  |  |  | 4 |  |  |
+| 710-28 | Eighteen months to live | 14b:195 | 12 |  | 1 |  | 11 | 2 | 2 | 1 |  |
+| 710-29 | The Seed is replacing Ahdia | 14b:195 |  | 4 |  |  | 4 |  | 2 | 1 |  |
+| 710-30 | Chief Whitford hunts the squad | 14b:211 |  |  |  |  |  |  | 2 |  |  |
+| 710-31 | Kain collects artifacts | 14b:223 |  |  |  |  | 5 |  | 1 |  |  |
+| 710-32 | The bigger mission coming | 14b:223 |  |  |  |  |  |  | 4 |  |  |
 | 710-33 | Ryu's heart rate around Ahdia | 15:181 |  |  |  |  |  |  | 3 |  |  |
 | 710-34 | Codename Auerbach | 15:309 | 9 | 1 |  | 1 | 7 | 1 | 2 |  |  |
 | 710-35 | Tess can't repeat the teleport | 16:15 |  |  |  | 1 | 1 |  |  | 1 |  |
@@ -1138,7 +1138,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 720-2 | The parents worked beside CADENS in Montana | 2:7 |  |  | 1 | 3 | 2 | 4 | 1 |
 | 720-3 | Firas is a vigilante | 3:33 |  |  | 1 | 1 | 2 |  |  |
 | 720-4 | Why Ruth's career was buried | 3:62 |  | 2 |  |  |  | 2 |  |
-| 720-5 | Kain has the Hyper Seed | 5:31 |  |  |  | 3 |  | 1 |  |
+| 720-5 | Kain has the Hyper Seed | 5:31 |  | 1 |  | 2 |  | 1 |  |
 | 720-6 | Kain knows vigilantes are on to him | 7:41 |  |  |  |  | 1 |  |  |
 | 720-7 | Ahdia caused the squad's "powers" | 8:32 |  | 1 | 2 | 41 | 3 | 7 | 4 |
 | 720-8 | Tess is the Police Chief's daughter | 12:53 |  |  |  | 1 | 2 |  |  |
@@ -1336,9 +1336,9 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 830-3 | Rhetorical question | 1:9 |  | 24 |
 | 830-4 | Irony (words or situation) | 1:10 |  | 405 |
 | 830-5 | Simile | 1:13 |  | 256 |
-| 830-6 | Metaphor | 1:14 |  | 439 |
+| 830-6 | Metaphor | 1:14 |  | 438 |
 | 830-7 | Hyperbole | 1:16 |  | 30 |
-| 830-8 | Personification | 1:16 |  | 328 |
+| 830-8 | Personification | 1:16 |  | 327 |
 | 830-9 | Sound words | 1:18 |  | 10 |
 | 830-10 | Direct thought | 1:35 |  | 18 |
 | 830-11 | Contrast (not this, that) | 1:35 |  | 40 |
@@ -1430,7 +1430,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 700 Time |
 |---|---|---|---|
-| 910-1 | The story clock | 1:5 | 482 |
+| 910-1 | The story clock | 1:5 | 481 |
 
 ## Checked for and not in Book 1
 

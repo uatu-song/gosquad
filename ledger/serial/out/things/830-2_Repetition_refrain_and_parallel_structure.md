@@ -152,14 +152,14 @@ Craft: literary devices.
 | 830-2.1.14b.650.140 | 14b:131 | I wanted them to be okay. I wanted them |  |
 | 830-2.1.14b.650.141 | 14b:173 | You were regressing |  |
 | 830-2.1.14b.650.142 | 14b:183 | They said no every time |  |
-| 830-2.1.14b.650.143 | 14b:197 | short freezes, small corrections |  |
-| 830-2.1.14b.650.144 | 14b:199 | Eighteen months |  |
-| 830-2.1.14b.650.145 | 14b:207 | Trust the organization |  |
-| 830-2.1.14b.650.146 | 14b:217 | Exactly the right amount of pressure |  |
-| 830-2.1.14b.650.147 | 14b:221 | is escalating |  |
-| 830-2.1.14b.650.148 | 14b:221 | Training. Research. Mission support |  |
-| 830-2.1.14b.650.149 | 14b:231 | Alone |  |
-| 830-2.1.14b.650.150 | 14b:233 | She thought of the alley and the sleeve |  |
+| 830-2.1.14b.650.143 | 14b:195 | short freezes, small corrections |  |
+| 830-2.1.14b.650.144 | 14b:197 | Eighteen months |  |
+| 830-2.1.14b.650.145 | 14b:205 | Trust the organization |  |
+| 830-2.1.14b.650.146 | 14b:215 | Exactly the right amount of pressure |  |
+| 830-2.1.14b.650.147 | 14b:219 | is escalating |  |
+| 830-2.1.14b.650.148 | 14b:219 | Training. Research. Mission support |  |
+| 830-2.1.14b.650.149 | 14b:229 | Alone |  |
+| 830-2.1.14b.650.150 | 14b:231 | She thought of the alley and the sleeve |  |
 | 830-2.1.15.650.151 | 15:9 | Not some government agency |  |
 | 830-2.1.15.650.152 | 15:27 | There was no rest of it |  |
 | 830-2.1.15.650.153 | 15:33 | eighteen months |  |

@@ -28,7 +28,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 ## 110 Named
 
-9:11, 9:15, 14b:115, 14b:213, 14b:221, 14b:225, 14b:231, 15:5, 17:13, 17:19, 17:33, 17:49, 17:51, 17:59, 17:61, 17:69, 17:71, 17:77, 17:131, 17:151, 17:155, 17:157, 17:223, 17:245
+9:11, 9:15, 14b:115, 14b:211, 14b:219, 14b:223, 14b:229, 15:5, 17:13, 17:19, 17:33, 17:49, 17:51, 17:59, 17:61, 17:69, 17:71, 17:77, 17:131, 17:151, 17:155, 17:157, 17:223, 17:245
 
 ## 200 Fact
 
@@ -38,7 +38,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-32.1.09.200.002 | 9:15 | has outlasted many mayors |  |
 | 100-32.1.12.200.003 | 12:69 | harm to the city and family |  |
 | 100-32.1.12.200.004 | 12:77 | Caledonia Police Chief |  |
-| 100-32.1.14b.200.005 | 14b:213 | still active | Harding Kain |
+| 100-32.1.14b.200.005 | 14b:211 | still active | Harding Kain |
 
 ## 210 Looks
 
@@ -147,7 +147,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-32.1.12.610.001 | 12:63 | the Police Chief's daughter |  |
 | 100-32.1.12.610.002 | 12:77 | "the Caledonia Police Chief" |  |
-| 100-32.1.14b.610.003 | 14b:221 | escalating | Harding Kain |
+| 100-32.1.14b.610.003 | 14b:219 | escalating | Harding Kain |
 | 100-32.1.17.610.004 | 17:15 |  | The CLASSIFIED folder |
 | 100-32.1.17.610.005 | 17:81 |  | The VULNERABILITIES document |
 | 100-32.1.17.610.006 | 17:131 | barely touched | Whitford's scotch |

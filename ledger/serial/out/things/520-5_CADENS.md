@@ -15,7 +15,7 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 
 ## 110 Named
 
-13:15, 13:43, 13:53, 14a:9, 14a:17, 14a:43, 14b:179, 14b:201, 15:131, 15:163, 15:179, 15:189, 15:309, 17:29, 17:51, 17:63, 17:79, 17:135, 17:155, 17:159, 17:297, 17:299, 19:107, 19:109, 19:127, 20:57, 20:111, 20:119, 23:37, 25:37, 25:45, 25:61, 30:93, 30:101, 30:267, 30:425
+13:15, 13:43, 13:53, 14a:9, 14a:17, 14a:43, 14b:179, 14b:199, 15:131, 15:163, 15:179, 15:189, 15:309, 17:29, 17:51, 17:63, 17:79, 17:135, 17:155, 17:159, 17:297, 17:299, 19:107, 19:109, 19:127, 20:57, 20:111, 20:119, 23:37, 25:37, 25:45, 25:61, 30:93, 30:101, 30:267, 30:425
 
 ## 200 Fact
 
@@ -27,7 +27,7 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 | 520-5.1.14a.200.004 | 14a:37 | has a protocol for vomit |  |
 | 520-5.1.14a.200.005 | 14a:53 | monitored police communications |  |
 | 520-5.1.14b.200.006 | 14b:111 | eyes on all three sites |  |
-| 520-5.1.14b.200.007 | 14b:201 | has studied Temporalists for decades |  |
+| 520-5.1.14b.200.007 | 14b:199 | has studied Temporalists for decades |  |
 | 520-5.1.15.200.008 | 15:7 | aware and unmoved | Director Harriet Bourn |
 | 520-5.1.15.200.009 | 15:43 | 247 active sites, down from 890 in the Cold War |  |
 | 520-5.1.15.200.010 | 15:131 | has studied Temporalists for decades |  |
@@ -47,7 +47,7 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 | 520-5.1.13.500.001 | 13:205 |  | Ahdia Bacchus |
 | 520-5.1.14b.500.002 | 14b:179 | worked adjacent to CADENS | Faraz Bacchus, Naima Bacchus |
 | 520-5.1.14b.500.003 | 14b:183 | never worked for CADENS | Faraz Bacchus, Naima Bacchus |
-| 520-5.1.14b.500.004 | 14b:203 |  | Ahdia Bacchus |
+| 520-5.1.14b.500.004 | 14b:201 |  | Ahdia Bacchus |
 | 520-5.1.19.500.005 | 19:165 | suspects them | Ruth Carter |
 
 ## 600 Acts
@@ -86,7 +86,7 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 | Code | Line | What | With |
 |---|---|---|---|
 | 520-5.1.13.630.001 | 13:37 | knew she'd need a chair |  |
-| 520-5.1.14b.630.002 | 14b:225 | "what's coming" |  |
+| 520-5.1.14b.630.002 | 14b:223 | "what's coming" |  |
 | 520-5.1.19.630.003 | 19:163 | cosmic-level incidents |  |
 | 520-5.1.20.630.004 | 20:113 | cosmic threats, dimensional breaches |  |
 

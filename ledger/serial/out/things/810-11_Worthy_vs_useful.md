@@ -37,7 +37,7 @@ Themes. Named code in the ledgers: THM-WORTHY-VS-USEFUL.
 | 810-11.1.13.800.015 | 13:227 | "I wanted to not be useless" | Ahdia Bacchus |
 | 810-11.1.13.800.016 | 13:239 |  | Ahdia Bacchus |
 | 810-11.1.13.800.017 | 13:241 | kind words have nowhere to land | Ahdia Bacchus |
-| 810-11.1.14b.800.018 | 14b:233 | never spent on herself | Ahdia Bacchus |
+| 810-11.1.14b.800.018 | 14b:231 | never spent on herself | Ahdia Bacchus |
 | 810-11.1.15.800.019 | 15:265 | someone who wasn't Ahdia | Ahdia Bacchus |
 | 810-11.1.16.800.020 | 16:147 | vindication over self-preservation | Ahdia Bacchus |
 | 810-11.1.16.800.021 | 16:161 |  | Firas Bacchus |

@@ -4,7 +4,7 @@ Craft: literary devices.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 439 |
+| 650 Occurs | 438 |
 
 ## 650 Occurs
 
@@ -205,247 +205,246 @@ Craft: literary devices.
 | 830-6.1.14b.650.193 | 14b:155 | the power wasn’t free |  |
 | 830-6.1.14b.650.194 | 14b:177 | The words needed a running start |  |
 | 830-6.1.14b.650.195 | 14b:179 | seemed to weigh each word before spending it |  |
-| 830-6.1.14b.650.196 | 14b:187 | collected it before it could cool |  |
-| 830-6.1.14b.650.197 | 14b:191 | every other way a planet can go wrong |  |
-| 830-6.1.14b.650.198 | 14b:191 | the well of the facility |  |
-| 830-6.1.14b.650.199 | 14b:195 | enough mass that the room felt it |  |
-| 830-6.1.14b.650.200 | 14b:233 | Alone was not a threat you could aim at her |  |
-| 830-6.1.15.650.201 | 15:3 | That bought her two seconds |  |
-| 830-6.1.15.650.202 | 15:5 | in bed with all of it |  |
-| 830-6.1.15.650.203 | 15:27 | hope was a stabilizing asset |  |
-| 830-6.1.15.650.204 | 15:41 | slow parade of disasters |  |
-| 830-6.1.15.650.205 | 15:41 | in patient rotation |  |
-| 830-6.1.15.650.206 | 15:55 | the facility changed dialect |  |
-| 830-6.1.15.650.207 | 15:61 | thirty hours past his last sleep and running on enthusiasm |  |
-| 830-6.1.15.650.208 | 15:63 | He ran out of runway |  |
-| 830-6.1.15.650.209 | 15:85 | the entire federal apparatus shrank down |  |
-| 830-6.1.15.650.210 | 15:111 | data climbed the screens |  |
-| 830-6.1.15.650.211 | 15:165 | upgraded his plan |  |
-| 830-6.1.15.650.212 | 15:183 | The armory grew a second layer |  |
-| 830-6.1.15.650.213 | 15:265 | no complaints about the casting |  |
-| 830-6.1.15.650.214 | 15:273 | instead of spending it |  |
-| 830-6.1.15.650.215 | 15:281 | a bubble she wore instead of a weather system |  |
-| 830-6.1.15.650.216 | 15:285 | looking for the catch |  |
-| 830-6.1.15.650.217 | 15:335 | before she could build an answer |  |
-| 830-6.1.16.650.218 | 16:3 | she was also the network |  |
-| 830-6.1.16.650.219 | 16:3 | Days blurred down there |  |
-| 830-6.1.16.650.220 | 16:7 | treated as a Tuesday |  |
-| 830-6.1.16.650.221 | 16:9 | when the paperwork grew boots |  |
-| 830-6.1.16.650.222 | 16:17 | She was the wizard |  |
-| 830-6.1.16.650.223 | 16:17 | paying for every ticket in the house |  |
-| 830-6.1.16.650.224 | 16:29 | a sleeve of air |  |
-| 830-6.1.16.650.225 | 16:77 | truest sentence Tess owned |  |
-| 830-6.1.16.650.226 | 16:85 | The ladder topped out there |  |
-| 830-6.1.16.650.227 | 16:103 | spent it on them |  |
-| 830-6.1.16.650.228 | 16:161 | none of the customers knew the factory existed |  |
-| 830-6.1.16.650.229 | 16:161 | She had manufactured all three |  |
-| 830-6.1.17.650.230 | 17:3 | hunting the one number |  |
-| 830-6.1.17.650.231 | 17:5 | glittered on services |  |
-| 830-6.1.17.650.232 | 17:9 | That phrase had a catalog price |  |
-| 830-6.1.17.650.233 | 17:11 | unaccounted capital |  |
-| 830-6.1.17.650.234 | 17:11 | The stones were the blood |  |
-| 830-6.1.17.650.235 | 17:11 | fourteenth viewing’s dividend |  |
-| 830-6.1.17.650.236 | 17:13 | well past its book value |  |
-| 830-6.1.17.650.237 | 17:15 | copies of copies and years of hands |  |
-| 830-6.1.17.650.238 | 17:29 | He kept his face shut |  |
-| 830-6.1.17.650.239 | 17:37 | every chart had a top box |  |
-| 830-6.1.17.650.240 | 17:41 | Kain reached for a price |  |
-| 830-6.1.17.650.241 | 17:57 | same clubhouse weather |  |
-| 830-6.1.17.650.242 | 17:63 | rats in the maze |  |
-| 830-6.1.17.650.243 | 17:73 | the market had found a way to route around him |  |
-| 830-6.1.17.650.244 | 17:73 | priced the recognition for later use |  |
-| 830-6.1.17.650.245 | 17:103 | a career went into storage |  |
-| 830-6.1.17.650.246 | 17:105 | Mispriced assets |  |
-| 830-6.1.17.650.247 | 17:109 | with any appetite at all |  |
-| 830-6.1.17.650.248 | 17:121 | Personal feelings are expensive luxuries |  |
-| 830-6.1.17.650.249 | 17:131 | Whitford had heard the shape of it |  |
-| 830-6.1.17.650.250 | 17:163 | markets with fewer entrants |  |
-| 830-6.1.17.650.251 | 17:173 | fraction of the unit cost |  |
-| 830-6.1.17.650.252 | 17:173 | furnish the man’s cage |  |
-| 830-6.1.17.650.253 | 17:233 | leveling the playing field |  |
-| 830-6.1.17.650.254 | 17:275 | removal from the board |  |
-| 830-6.1.17.650.255 | 17:283 | cost, return, counterparty |  |
-| 830-6.1.17.650.256 | 17:283 | He weighed it like any position |  |
-| 830-6.1.17.650.257 | 17:311 | filed all capital with unclear terms |  |
-| 830-6.1.18.650.258 | 18:1 | quit negotiating with cold |  |
-| 830-6.1.18.650.259 | 18:15 | see the whole patient |  |
-| 830-6.1.18.650.260 | 18:37 | cheap sedation |  |
-| 830-6.1.18.650.261 | 18:37 | the window they were burning |  |
-| 830-6.1.18.650.262 | 18:43 | tonight working was the whole chart |  |
-| 830-6.1.18.650.263 | 18:57 | trusted the patient over the chart |  |
-| 830-6.1.18.650.264 | 18:63 | It had been an invitation |  |
-| 830-6.1.18.650.265 | 18:71 | the lot became weather |  |
-| 830-6.1.18.650.266 | 18:83 | breathing thinner air |  |
-| 830-6.1.18.650.267 | 18:93 | a seam in the smoke |  |
-| 830-6.1.18.650.268 | 18:97 | It’s a goddamn tank |  |
-| 830-6.1.18.650.269 | 18:109 | the trade on offer |  |
-| 830-6.1.18.650.270 | 18:111 | The board sorted itself |  |
-| 830-6.1.18.650.271 | 18:111 | The math had only the one answer |  |
-| 830-6.1.18.650.272 | 18:119 | steel canyons |  |
-| 830-6.1.18.650.273 | 18:147 | in a hired mouth |  |
-| 830-6.1.18.650.274 | 18:153 | bought her nothing at this range |  |
-| 830-6.1.19.650.275 | 19:7 | container canyon |  |
-| 830-6.1.19.650.276 | 19:17 | being underwater and surfacing |  |
-| 830-6.1.19.650.277 | 19:17 | She could see the seam |  |
-| 830-6.1.19.650.278 | 19:25 | marking incision points |  |
-| 830-6.1.19.650.279 | 19:59 | hunting the one disease |  |
-| 830-6.1.19.650.280 | 19:97 | came up out of its static |  |
-| 830-6.1.19.650.281 | 19:129 | learning to hear that sentence without flinching |  |
-| 830-6.1.19.650.282 | 19:141 | filed it for a night she could afford |  |
-| 830-6.1.19.650.283 | 19:145 | hold the number where she could see it |  |
-| 830-6.1.20.650.284 | 20:15 | three words behind him |  |
-| 830-6.1.20.650.285 | 20:19 | the quiet that costs money |  |
-| 830-6.1.20.650.286 | 20:33 | falling off a shelf |  |
-| 830-6.1.20.650.287 | 20:39 | looked at the threads and saw a burn |  |
-| 830-6.1.20.650.288 | 20:45 | The sentence had a groove worn into it |  |
-| 830-6.1.20.650.289 | 20:75 | left the compliment lying |  |
-| 830-6.1.20.650.290 | 20:85 | She did not dress the word up |  |
-| 830-6.1.20.650.291 | 20:159 | climbing over its own numbers |  |
-| 830-6.1.20.650.292 | 20:193 | The word came out thin and used |  |
-| 830-6.1.20.650.293 | 20:233 | dying by inches |  |
-| 830-6.1.20.650.294 | 20:239 | taking up space |  |
-| 830-6.1.20.650.295 | 20:241 | a machine changed its note |  |
-| 830-6.1.20.650.296 | 20:253 | Hope |  |
-| 830-6.1.20.650.297 | 20:267 | nothing to put against that |  |
-| 830-6.1.20.650.298 | 20:281 | along the same roads |  |
-| 830-6.1.21.650.299 | 21:5 | let it sit two seconds and then ruined it |  |
-| 830-6.1.21.650.300 | 21:7 | really expensive invisible support |  |
-| 830-6.1.21.650.301 | 21:11 | turned it on her own team |  |
-| 830-6.1.21.650.302 | 21:17 | The laugh she hung on the end of it |  |
-| 830-6.1.21.650.303 | 21:23 | gave her hands a job |  |
-| 830-6.1.21.650.304 | 21:29 | watched him spend it |  |
-| 830-6.1.21.650.305 | 21:45 | took the weight of it |  |
-| 830-6.1.21.650.306 | 21:63 | I look like bait |  |
-| 830-6.1.21.650.307 | 21:155 | walked into a billionaire’s house on two rented aprons |  |
-| 830-6.1.21.650.308 | 21:179 | There was a whole day in it |  |
-| 830-6.1.21.650.309 | 21:189 | The clutch feed had been climbing the steps |  |
-| 830-6.1.21.650.310 | 21:211 | He’s fishing |  |
-| 830-6.1.21.650.311 | 21:223 | the window ran the office |  |
-| 830-6.1.22.650.312 | 22:7 | a nine-figure obstruction |  |
-| 830-6.1.22.650.313 | 22:17 | lost the room in one breath |  |
-| 830-6.1.22.650.314 | 22:19 | came off as ordnance |  |
-| 830-6.1.22.650.315 | 22:25 | lose an argument with a room |  |
-| 830-6.1.22.650.316 | 22:33 | had its own cold under it |  |
-| 830-6.1.22.650.317 | 22:37 | Smoke buys a minute |  |
-| 830-6.1.22.650.318 | 22:41 | Their advantage had been the weather |  |
-| 830-6.1.22.650.319 | 22:41 | the window it lived behind |  |
-| 830-6.1.22.650.320 | 22:45 | could not find a shelf for |  |
-| 830-6.1.22.650.321 | 22:47 | it was delivery |  |
-| 830-6.1.22.650.322 | 22:49 | let it settle the argument |  |
-| 830-6.1.22.650.323 | 22:49 | left him wearing his own window |  |
-| 830-6.1.22.650.324 | 22:65 | which bought ten seconds and cost her both hands |  |
-| 830-6.1.22.650.325 | 22:85 | tasting pennies |  |
-| 830-6.1.22.650.326 | 22:87 | the whole room a route instead of a fight |  |
-| 830-6.1.22.650.327 | 22:111 | the night took them |  |
-| 830-6.1.22.650.328 | 22:111 | doing the honest math of a man with nothing left |  |
-| 830-6.1.22.650.329 | 22:115 | refusing the straight line down |  |
-| 830-6.1.22.650.330 | 22:115 | She bent it |  |
-| 830-6.1.22.650.331 | 22:191 | the air developed an edge |  |
-| 830-6.1.23.650.332 | 23:1 | the four questions coming up the aisle |  |
-| 830-6.1.23.650.333 | 23:19 | tactics built on a lie |  |
-| 830-6.1.23.650.334 | 23:25 | The sentence had no pronoun in it |  |
-| 830-6.1.23.650.335 | 23:49 | a red thread stitching itself |  |
-| 830-6.1.23.650.336 | 23:57 | the withholding cost what she expected |  |
-| 830-6.1.23.650.337 | 23:61 | the second thing she spent |  |
-| 830-6.1.23.650.338 | 23:61 | look at him longer than she could afford |  |
-| 830-6.1.23.650.339 | 23:69 | burned off what she kept in reserve |  |
-| 830-6.1.23.650.340 | 23:167 | heard the timestamp |  |
-| 830-6.1.24.650.341 | 24:9 | every pulse took the world back |  |
-| 830-6.1.24.650.342 | 24:19 | One blue door stood open on Montana |  |
-| 830-6.1.24.650.343 | 24:45 | wearing a week without sleep |  |
-| 830-6.1.24.650.344 | 24:83 | stood up into the sway |  |
-| 830-6.1.24.650.345 | 24:107 | the sentence change sides |  |
-| 830-6.1.24.650.346 | 24:111 | every corridor of her |  |
-| 830-6.1.24.650.347 | 24:117 | Her cells took the payment |  |
-| 830-6.1.24.650.348 | 24:119 | the glass of her speed |  |
-| 830-6.1.24.650.349 | 24:123 | tapped a metronome |  |
-| 830-6.1.24.650.350 | 24:131 | air gone thick |  |
-| 830-6.1.24.650.351 | 24:151 | what that cost |  |
-| 830-6.1.24.650.352 | 24:163 | the cage of his fingers |  |
-| 830-6.1.24.650.353 | 24:171 | paid it standing |  |
-| 830-6.1.24.650.354 | 24:171 | the ruin of her throat |  |
-| 830-6.1.25.650.355 | 25:21 | they cost more than three should |  |
-| 830-6.1.25.650.356 | 25:57 | trust-issues intervention |  |
-| 830-6.1.25.650.357 | 25:57 | Godzilla over there |  |
-| 830-6.1.25.650.358 | 25:63 | picked it up again |  |
-| 830-6.1.25.650.359 | 25:67 | she rode it standing |  |
-| 830-6.1.25.650.360 | 25:75 | The sentence went out from under her |  |
-| 830-6.1.25.650.361 | 25:81 | felt the floor tilt |  |
-| 830-6.1.25.650.362 | 25:85 | the voice these people went through doors on |  |
-| 830-6.1.25.650.363 | 25:93 | treating the stillness as a wall |  |
-| 830-6.1.25.650.364 | 25:95 | carry her fury the whole distance |  |
-| 830-6.1.26.650.365 | 26:3 | you do the voiceover |  |
-| 830-6.1.26.650.366 | 26:63 | forest of enormous men |  |
-| 830-6.1.26.650.367 | 26:67 | the anvil, the tunnel painted |  |
-| 830-6.1.26.650.368 | 26:71 | foreboding weather system |  |
-| 830-6.1.26.650.369 | 26:93 | drowning standing up |  |
-| 830-6.1.26.650.370 | 26:95 | a long way off with the lights out |  |
-| 830-6.1.26.650.371 | 26:99 | the barricade of dead traffic |  |
-| 830-6.1.26.650.372 | 26:113 | the loudest moment of her life |  |
-| 830-6.1.26.650.373 | 26:115 | the fingers stood there in stone |  |
-| 830-6.1.26.650.374 | 26:125 | the voiceover cut out |  |
-| 830-6.1.26.650.375 | 26:141 | the whole case she had been building against herself |  |
-| 830-6.1.26.650.376 | 26:183 | a door frame and his opinion of her |  |
-| 830-6.1.26.650.377 | 26:183 | She took her air in small careful helpings |  |
-| 830-6.1.26.650.378 | 26:185 | let the whole street go |  |
-| 830-6.1.27.650.379 | 27:5 | priced out as suicide |  |
-| 830-6.1.27.650.380 | 27:7 | He set it down without turning it over |  |
-| 830-6.1.27.650.381 | 27:9 | the Go Squad hit the street as blurs |  |
-| 830-6.1.27.650.382 | 27:9 | ate ground at a rate no stride buys |  |
-| 830-6.1.27.650.383 | 27:27 | Four streams converging on one body |  |
-| 830-6.1.27.650.384 | 27:29 | delivery on a thing already paid for |  |
-| 830-6.1.27.650.385 | 27:29 | made four weapons out of four men |  |
-| 830-6.1.27.650.386 | 27:45 | Grief is a luxury good |  |
-| 830-6.1.27.650.387 | 27:45 | The husks lay |  |
-| 830-6.1.27.650.388 | 27:49 | weather in them |  |
-| 830-6.1.27.650.389 | 27:49 | cheapest instrument in the case |  |
-| 830-6.1.27.650.390 | 27:53 | taking its fee |  |
-| 830-6.1.27.650.391 | 27:53 | He had priced that |  |
-| 830-6.1.27.650.392 | 27:55 | drowning in armor |  |
-| 830-6.1.28.650.393 | 28:67 | The word came down over the intersection |  |
-| 830-6.1.28.650.394 | 28:71 | listened to the sentence land |  |
-| 830-6.1.28.650.395 | 28:81 | a small sun standing over downtown |  |
-| 830-6.1.28.650.396 | 28:91 | affect sanded off |  |
-| 830-6.1.28.650.397 | 28:141 | fell off a cliff |  |
-| 830-6.1.29.650.398 | 29:43 | Then her feet stopped being hers |  |
-| 830-6.1.29.650.399 | 29:51 | opened in a spiderweb |  |
-| 830-6.1.29.650.400 | 29:57 | it was permission |  |
-| 830-6.1.29.650.401 | 29:63 | gave the city the other direction |  |
-| 830-6.1.29.650.402 | 29:69 | she was only the wire |  |
-| 830-6.1.29.650.403 | 29:75 | came apart into panes |  |
-| 830-6.1.29.650.404 | 29:113 | the doors ran away from her |  |
-| 830-6.1.29.650.405 | 29:167 | more of it every second and less of him |  |
-| 830-6.1.29.650.406 | 29:175 | everything that had ever been her brother |  |
-| 830-6.1.30.650.407 | 30:13 | worn the Dr. off his name |  |
-| 830-6.1.30.650.408 | 30:21 | let that sit where it landed |  |
-| 830-6.1.30.650.409 | 30:25 | She turned that one over |  |
-| 830-6.1.30.650.410 | 30:61 | She saw where the road went and got out in front of it |  |
-| 830-6.1.30.650.411 | 30:77 | a hell of a shot in the dark |  |
-| 830-6.1.30.650.412 | 30:81 | She did not go back for it |  |
-| 830-6.1.30.650.413 | 30:85 | let the silence run its whole length |  |
-| 830-6.1.30.650.414 | 30:95 | A whole life came attached |  |
-| 830-6.1.30.650.415 | 30:101 | under your hat |  |
-| 830-6.1.30.650.416 | 30:107 | shelved with the assets |  |
-| 830-6.1.30.650.417 | 30:115 | Behind her eyes there was a corridor with doors |  |
-| 830-6.1.30.650.418 | 30:115 | She could put all of that on this desk |  |
-| 830-6.1.30.650.419 | 30:125 | steering the ship |  |
-| 830-6.1.30.650.420 | 30:129 | the color of weather |  |
-| 830-6.1.30.650.421 | 30:143 | no fuel for the walk |  |
-| 830-6.1.30.650.422 | 30:143 | walk them up to this |  |
-| 830-6.1.30.650.423 | 30:163 | His hands will be clean |  |
-| 830-6.1.30.650.424 | 30:177 | took a different road |  |
-| 830-6.1.30.650.425 | 30:229 | the worst hour of the city’s life |  |
-| 830-6.1.30.650.426 | 30:229 | it came out where it had to |  |
-| 830-6.1.30.650.427 | 30:265 | Something in him went cold |  |
-| 830-6.1.30.650.428 | 30:277 | pulling strings |  |
-| 830-6.1.30.650.429 | 30:287 | The room came off the boil |  |
-| 830-6.1.30.650.430 | 30:319 | have the whole length of it |  |
-| 830-6.1.30.650.431 | 30:349 | the streetlights coming on underneath her in a wave |  |
-| 830-6.1.30.650.432 | 30:359 | a horseshoe of monitors |  |
-| 830-6.1.30.650.433 | 30:385 | He had priced this corridor |  |
-| 830-6.1.30.650.434 | 30:389 | An acceptable loss |  |
-| 830-6.1.30.650.435 | 30:389 | The accounting on it was clean |  |
-| 830-6.1.30.650.436 | 30:393 | a degree off in a direction |  |
-| 830-6.1.30.650.437 | 30:449 | decided in a room he had not been invited into |  |
-| 830-6.1.30.650.438 | 30:455 | waiting to be worn |  |
-| 830-6.1.30.650.439 | 30:455 | the rows of himself |  |
+| 830-6.1.14b.650.196 | 14b:189 | every other way a planet can go wrong |  |
+| 830-6.1.14b.650.197 | 14b:189 | the well of the facility |  |
+| 830-6.1.14b.650.198 | 14b:193 | enough mass that the room felt it |  |
+| 830-6.1.14b.650.199 | 14b:231 | Alone was not a threat you could aim at her |  |
+| 830-6.1.15.650.200 | 15:3 | That bought her two seconds |  |
+| 830-6.1.15.650.201 | 15:5 | in bed with all of it |  |
+| 830-6.1.15.650.202 | 15:27 | hope was a stabilizing asset |  |
+| 830-6.1.15.650.203 | 15:41 | slow parade of disasters |  |
+| 830-6.1.15.650.204 | 15:41 | in patient rotation |  |
+| 830-6.1.15.650.205 | 15:55 | the facility changed dialect |  |
+| 830-6.1.15.650.206 | 15:61 | thirty hours past his last sleep and running on enthusiasm |  |
+| 830-6.1.15.650.207 | 15:63 | He ran out of runway |  |
+| 830-6.1.15.650.208 | 15:85 | the entire federal apparatus shrank down |  |
+| 830-6.1.15.650.209 | 15:111 | data climbed the screens |  |
+| 830-6.1.15.650.210 | 15:165 | upgraded his plan |  |
+| 830-6.1.15.650.211 | 15:183 | The armory grew a second layer |  |
+| 830-6.1.15.650.212 | 15:265 | no complaints about the casting |  |
+| 830-6.1.15.650.213 | 15:273 | instead of spending it |  |
+| 830-6.1.15.650.214 | 15:281 | a bubble she wore instead of a weather system |  |
+| 830-6.1.15.650.215 | 15:285 | looking for the catch |  |
+| 830-6.1.15.650.216 | 15:335 | before she could build an answer |  |
+| 830-6.1.16.650.217 | 16:3 | she was also the network |  |
+| 830-6.1.16.650.218 | 16:3 | Days blurred down there |  |
+| 830-6.1.16.650.219 | 16:7 | treated as a Tuesday |  |
+| 830-6.1.16.650.220 | 16:9 | when the paperwork grew boots |  |
+| 830-6.1.16.650.221 | 16:17 | She was the wizard |  |
+| 830-6.1.16.650.222 | 16:17 | paying for every ticket in the house |  |
+| 830-6.1.16.650.223 | 16:29 | a sleeve of air |  |
+| 830-6.1.16.650.224 | 16:77 | truest sentence Tess owned |  |
+| 830-6.1.16.650.225 | 16:85 | The ladder topped out there |  |
+| 830-6.1.16.650.226 | 16:103 | spent it on them |  |
+| 830-6.1.16.650.227 | 16:161 | none of the customers knew the factory existed |  |
+| 830-6.1.16.650.228 | 16:161 | She had manufactured all three |  |
+| 830-6.1.17.650.229 | 17:3 | hunting the one number |  |
+| 830-6.1.17.650.230 | 17:5 | glittered on services |  |
+| 830-6.1.17.650.231 | 17:9 | That phrase had a catalog price |  |
+| 830-6.1.17.650.232 | 17:11 | unaccounted capital |  |
+| 830-6.1.17.650.233 | 17:11 | The stones were the blood |  |
+| 830-6.1.17.650.234 | 17:11 | fourteenth viewing’s dividend |  |
+| 830-6.1.17.650.235 | 17:13 | well past its book value |  |
+| 830-6.1.17.650.236 | 17:15 | copies of copies and years of hands |  |
+| 830-6.1.17.650.237 | 17:29 | He kept his face shut |  |
+| 830-6.1.17.650.238 | 17:37 | every chart had a top box |  |
+| 830-6.1.17.650.239 | 17:41 | Kain reached for a price |  |
+| 830-6.1.17.650.240 | 17:57 | same clubhouse weather |  |
+| 830-6.1.17.650.241 | 17:63 | rats in the maze |  |
+| 830-6.1.17.650.242 | 17:73 | the market had found a way to route around him |  |
+| 830-6.1.17.650.243 | 17:73 | priced the recognition for later use |  |
+| 830-6.1.17.650.244 | 17:103 | a career went into storage |  |
+| 830-6.1.17.650.245 | 17:105 | Mispriced assets |  |
+| 830-6.1.17.650.246 | 17:109 | with any appetite at all |  |
+| 830-6.1.17.650.247 | 17:121 | Personal feelings are expensive luxuries |  |
+| 830-6.1.17.650.248 | 17:131 | Whitford had heard the shape of it |  |
+| 830-6.1.17.650.249 | 17:163 | markets with fewer entrants |  |
+| 830-6.1.17.650.250 | 17:173 | fraction of the unit cost |  |
+| 830-6.1.17.650.251 | 17:173 | furnish the man’s cage |  |
+| 830-6.1.17.650.252 | 17:233 | leveling the playing field |  |
+| 830-6.1.17.650.253 | 17:275 | removal from the board |  |
+| 830-6.1.17.650.254 | 17:283 | cost, return, counterparty |  |
+| 830-6.1.17.650.255 | 17:283 | He weighed it like any position |  |
+| 830-6.1.17.650.256 | 17:311 | filed all capital with unclear terms |  |
+| 830-6.1.18.650.257 | 18:1 | quit negotiating with cold |  |
+| 830-6.1.18.650.258 | 18:15 | see the whole patient |  |
+| 830-6.1.18.650.259 | 18:37 | cheap sedation |  |
+| 830-6.1.18.650.260 | 18:37 | the window they were burning |  |
+| 830-6.1.18.650.261 | 18:43 | tonight working was the whole chart |  |
+| 830-6.1.18.650.262 | 18:57 | trusted the patient over the chart |  |
+| 830-6.1.18.650.263 | 18:63 | It had been an invitation |  |
+| 830-6.1.18.650.264 | 18:71 | the lot became weather |  |
+| 830-6.1.18.650.265 | 18:83 | breathing thinner air |  |
+| 830-6.1.18.650.266 | 18:93 | a seam in the smoke |  |
+| 830-6.1.18.650.267 | 18:97 | It’s a goddamn tank |  |
+| 830-6.1.18.650.268 | 18:109 | the trade on offer |  |
+| 830-6.1.18.650.269 | 18:111 | The board sorted itself |  |
+| 830-6.1.18.650.270 | 18:111 | The math had only the one answer |  |
+| 830-6.1.18.650.271 | 18:119 | steel canyons |  |
+| 830-6.1.18.650.272 | 18:147 | in a hired mouth |  |
+| 830-6.1.18.650.273 | 18:153 | bought her nothing at this range |  |
+| 830-6.1.19.650.274 | 19:7 | container canyon |  |
+| 830-6.1.19.650.275 | 19:17 | being underwater and surfacing |  |
+| 830-6.1.19.650.276 | 19:17 | She could see the seam |  |
+| 830-6.1.19.650.277 | 19:25 | marking incision points |  |
+| 830-6.1.19.650.278 | 19:59 | hunting the one disease |  |
+| 830-6.1.19.650.279 | 19:97 | came up out of its static |  |
+| 830-6.1.19.650.280 | 19:129 | learning to hear that sentence without flinching |  |
+| 830-6.1.19.650.281 | 19:141 | filed it for a night she could afford |  |
+| 830-6.1.19.650.282 | 19:145 | hold the number where she could see it |  |
+| 830-6.1.20.650.283 | 20:15 | three words behind him |  |
+| 830-6.1.20.650.284 | 20:19 | the quiet that costs money |  |
+| 830-6.1.20.650.285 | 20:33 | falling off a shelf |  |
+| 830-6.1.20.650.286 | 20:39 | looked at the threads and saw a burn |  |
+| 830-6.1.20.650.287 | 20:45 | The sentence had a groove worn into it |  |
+| 830-6.1.20.650.288 | 20:75 | left the compliment lying |  |
+| 830-6.1.20.650.289 | 20:85 | She did not dress the word up |  |
+| 830-6.1.20.650.290 | 20:159 | climbing over its own numbers |  |
+| 830-6.1.20.650.291 | 20:193 | The word came out thin and used |  |
+| 830-6.1.20.650.292 | 20:233 | dying by inches |  |
+| 830-6.1.20.650.293 | 20:239 | taking up space |  |
+| 830-6.1.20.650.294 | 20:241 | a machine changed its note |  |
+| 830-6.1.20.650.295 | 20:253 | Hope |  |
+| 830-6.1.20.650.296 | 20:267 | nothing to put against that |  |
+| 830-6.1.20.650.297 | 20:281 | along the same roads |  |
+| 830-6.1.21.650.298 | 21:5 | let it sit two seconds and then ruined it |  |
+| 830-6.1.21.650.299 | 21:7 | really expensive invisible support |  |
+| 830-6.1.21.650.300 | 21:11 | turned it on her own team |  |
+| 830-6.1.21.650.301 | 21:17 | The laugh she hung on the end of it |  |
+| 830-6.1.21.650.302 | 21:23 | gave her hands a job |  |
+| 830-6.1.21.650.303 | 21:29 | watched him spend it |  |
+| 830-6.1.21.650.304 | 21:45 | took the weight of it |  |
+| 830-6.1.21.650.305 | 21:63 | I look like bait |  |
+| 830-6.1.21.650.306 | 21:155 | walked into a billionaire’s house on two rented aprons |  |
+| 830-6.1.21.650.307 | 21:179 | There was a whole day in it |  |
+| 830-6.1.21.650.308 | 21:189 | The clutch feed had been climbing the steps |  |
+| 830-6.1.21.650.309 | 21:211 | He’s fishing |  |
+| 830-6.1.21.650.310 | 21:223 | the window ran the office |  |
+| 830-6.1.22.650.311 | 22:7 | a nine-figure obstruction |  |
+| 830-6.1.22.650.312 | 22:17 | lost the room in one breath |  |
+| 830-6.1.22.650.313 | 22:19 | came off as ordnance |  |
+| 830-6.1.22.650.314 | 22:25 | lose an argument with a room |  |
+| 830-6.1.22.650.315 | 22:33 | had its own cold under it |  |
+| 830-6.1.22.650.316 | 22:37 | Smoke buys a minute |  |
+| 830-6.1.22.650.317 | 22:41 | Their advantage had been the weather |  |
+| 830-6.1.22.650.318 | 22:41 | the window it lived behind |  |
+| 830-6.1.22.650.319 | 22:45 | could not find a shelf for |  |
+| 830-6.1.22.650.320 | 22:47 | it was delivery |  |
+| 830-6.1.22.650.321 | 22:49 | let it settle the argument |  |
+| 830-6.1.22.650.322 | 22:49 | left him wearing his own window |  |
+| 830-6.1.22.650.323 | 22:65 | which bought ten seconds and cost her both hands |  |
+| 830-6.1.22.650.324 | 22:85 | tasting pennies |  |
+| 830-6.1.22.650.325 | 22:87 | the whole room a route instead of a fight |  |
+| 830-6.1.22.650.326 | 22:111 | the night took them |  |
+| 830-6.1.22.650.327 | 22:111 | doing the honest math of a man with nothing left |  |
+| 830-6.1.22.650.328 | 22:115 | refusing the straight line down |  |
+| 830-6.1.22.650.329 | 22:115 | She bent it |  |
+| 830-6.1.22.650.330 | 22:191 | the air developed an edge |  |
+| 830-6.1.23.650.331 | 23:1 | the four questions coming up the aisle |  |
+| 830-6.1.23.650.332 | 23:19 | tactics built on a lie |  |
+| 830-6.1.23.650.333 | 23:25 | The sentence had no pronoun in it |  |
+| 830-6.1.23.650.334 | 23:49 | a red thread stitching itself |  |
+| 830-6.1.23.650.335 | 23:57 | the withholding cost what she expected |  |
+| 830-6.1.23.650.336 | 23:61 | the second thing she spent |  |
+| 830-6.1.23.650.337 | 23:61 | look at him longer than she could afford |  |
+| 830-6.1.23.650.338 | 23:69 | burned off what she kept in reserve |  |
+| 830-6.1.23.650.339 | 23:167 | heard the timestamp |  |
+| 830-6.1.24.650.340 | 24:9 | every pulse took the world back |  |
+| 830-6.1.24.650.341 | 24:19 | One blue door stood open on Montana |  |
+| 830-6.1.24.650.342 | 24:45 | wearing a week without sleep |  |
+| 830-6.1.24.650.343 | 24:83 | stood up into the sway |  |
+| 830-6.1.24.650.344 | 24:107 | the sentence change sides |  |
+| 830-6.1.24.650.345 | 24:111 | every corridor of her |  |
+| 830-6.1.24.650.346 | 24:117 | Her cells took the payment |  |
+| 830-6.1.24.650.347 | 24:119 | the glass of her speed |  |
+| 830-6.1.24.650.348 | 24:123 | tapped a metronome |  |
+| 830-6.1.24.650.349 | 24:131 | air gone thick |  |
+| 830-6.1.24.650.350 | 24:151 | what that cost |  |
+| 830-6.1.24.650.351 | 24:163 | the cage of his fingers |  |
+| 830-6.1.24.650.352 | 24:171 | paid it standing |  |
+| 830-6.1.24.650.353 | 24:171 | the ruin of her throat |  |
+| 830-6.1.25.650.354 | 25:21 | they cost more than three should |  |
+| 830-6.1.25.650.355 | 25:57 | trust-issues intervention |  |
+| 830-6.1.25.650.356 | 25:57 | Godzilla over there |  |
+| 830-6.1.25.650.357 | 25:63 | picked it up again |  |
+| 830-6.1.25.650.358 | 25:67 | she rode it standing |  |
+| 830-6.1.25.650.359 | 25:75 | The sentence went out from under her |  |
+| 830-6.1.25.650.360 | 25:81 | felt the floor tilt |  |
+| 830-6.1.25.650.361 | 25:85 | the voice these people went through doors on |  |
+| 830-6.1.25.650.362 | 25:93 | treating the stillness as a wall |  |
+| 830-6.1.25.650.363 | 25:95 | carry her fury the whole distance |  |
+| 830-6.1.26.650.364 | 26:3 | you do the voiceover |  |
+| 830-6.1.26.650.365 | 26:63 | forest of enormous men |  |
+| 830-6.1.26.650.366 | 26:67 | the anvil, the tunnel painted |  |
+| 830-6.1.26.650.367 | 26:71 | foreboding weather system |  |
+| 830-6.1.26.650.368 | 26:93 | drowning standing up |  |
+| 830-6.1.26.650.369 | 26:95 | a long way off with the lights out |  |
+| 830-6.1.26.650.370 | 26:99 | the barricade of dead traffic |  |
+| 830-6.1.26.650.371 | 26:113 | the loudest moment of her life |  |
+| 830-6.1.26.650.372 | 26:115 | the fingers stood there in stone |  |
+| 830-6.1.26.650.373 | 26:125 | the voiceover cut out |  |
+| 830-6.1.26.650.374 | 26:141 | the whole case she had been building against herself |  |
+| 830-6.1.26.650.375 | 26:183 | a door frame and his opinion of her |  |
+| 830-6.1.26.650.376 | 26:183 | She took her air in small careful helpings |  |
+| 830-6.1.26.650.377 | 26:185 | let the whole street go |  |
+| 830-6.1.27.650.378 | 27:5 | priced out as suicide |  |
+| 830-6.1.27.650.379 | 27:7 | He set it down without turning it over |  |
+| 830-6.1.27.650.380 | 27:9 | the Go Squad hit the street as blurs |  |
+| 830-6.1.27.650.381 | 27:9 | ate ground at a rate no stride buys |  |
+| 830-6.1.27.650.382 | 27:27 | Four streams converging on one body |  |
+| 830-6.1.27.650.383 | 27:29 | delivery on a thing already paid for |  |
+| 830-6.1.27.650.384 | 27:29 | made four weapons out of four men |  |
+| 830-6.1.27.650.385 | 27:45 | Grief is a luxury good |  |
+| 830-6.1.27.650.386 | 27:45 | The husks lay |  |
+| 830-6.1.27.650.387 | 27:49 | weather in them |  |
+| 830-6.1.27.650.388 | 27:49 | cheapest instrument in the case |  |
+| 830-6.1.27.650.389 | 27:53 | taking its fee |  |
+| 830-6.1.27.650.390 | 27:53 | He had priced that |  |
+| 830-6.1.27.650.391 | 27:55 | drowning in armor |  |
+| 830-6.1.28.650.392 | 28:67 | The word came down over the intersection |  |
+| 830-6.1.28.650.393 | 28:71 | listened to the sentence land |  |
+| 830-6.1.28.650.394 | 28:81 | a small sun standing over downtown |  |
+| 830-6.1.28.650.395 | 28:91 | affect sanded off |  |
+| 830-6.1.28.650.396 | 28:141 | fell off a cliff |  |
+| 830-6.1.29.650.397 | 29:43 | Then her feet stopped being hers |  |
+| 830-6.1.29.650.398 | 29:51 | opened in a spiderweb |  |
+| 830-6.1.29.650.399 | 29:57 | it was permission |  |
+| 830-6.1.29.650.400 | 29:63 | gave the city the other direction |  |
+| 830-6.1.29.650.401 | 29:69 | she was only the wire |  |
+| 830-6.1.29.650.402 | 29:75 | came apart into panes |  |
+| 830-6.1.29.650.403 | 29:113 | the doors ran away from her |  |
+| 830-6.1.29.650.404 | 29:167 | more of it every second and less of him |  |
+| 830-6.1.29.650.405 | 29:175 | everything that had ever been her brother |  |
+| 830-6.1.30.650.406 | 30:13 | worn the Dr. off his name |  |
+| 830-6.1.30.650.407 | 30:21 | let that sit where it landed |  |
+| 830-6.1.30.650.408 | 30:25 | She turned that one over |  |
+| 830-6.1.30.650.409 | 30:61 | She saw where the road went and got out in front of it |  |
+| 830-6.1.30.650.410 | 30:77 | a hell of a shot in the dark |  |
+| 830-6.1.30.650.411 | 30:81 | She did not go back for it |  |
+| 830-6.1.30.650.412 | 30:85 | let the silence run its whole length |  |
+| 830-6.1.30.650.413 | 30:95 | A whole life came attached |  |
+| 830-6.1.30.650.414 | 30:101 | under your hat |  |
+| 830-6.1.30.650.415 | 30:107 | shelved with the assets |  |
+| 830-6.1.30.650.416 | 30:115 | Behind her eyes there was a corridor with doors |  |
+| 830-6.1.30.650.417 | 30:115 | She could put all of that on this desk |  |
+| 830-6.1.30.650.418 | 30:125 | steering the ship |  |
+| 830-6.1.30.650.419 | 30:129 | the color of weather |  |
+| 830-6.1.30.650.420 | 30:143 | no fuel for the walk |  |
+| 830-6.1.30.650.421 | 30:143 | walk them up to this |  |
+| 830-6.1.30.650.422 | 30:163 | His hands will be clean |  |
+| 830-6.1.30.650.423 | 30:177 | took a different road |  |
+| 830-6.1.30.650.424 | 30:229 | the worst hour of the city’s life |  |
+| 830-6.1.30.650.425 | 30:229 | it came out where it had to |  |
+| 830-6.1.30.650.426 | 30:265 | Something in him went cold |  |
+| 830-6.1.30.650.427 | 30:277 | pulling strings |  |
+| 830-6.1.30.650.428 | 30:287 | The room came off the boil |  |
+| 830-6.1.30.650.429 | 30:319 | have the whole length of it |  |
+| 830-6.1.30.650.430 | 30:349 | the streetlights coming on underneath her in a wave |  |
+| 830-6.1.30.650.431 | 30:359 | a horseshoe of monitors |  |
+| 830-6.1.30.650.432 | 30:385 | He had priced this corridor |  |
+| 830-6.1.30.650.433 | 30:389 | An acceptable loss |  |
+| 830-6.1.30.650.434 | 30:389 | The accounting on it was clean |  |
+| 830-6.1.30.650.435 | 30:393 | a degree off in a direction |  |
+| 830-6.1.30.650.436 | 30:449 | decided in a room he had not been invited into |  |
+| 830-6.1.30.650.437 | 30:455 | waiting to be worn |  |
+| 830-6.1.30.650.438 | 30:455 | the rows of himself |  |

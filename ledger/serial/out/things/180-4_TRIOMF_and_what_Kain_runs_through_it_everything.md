@@ -94,7 +94,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-4.1.13.120.077 | 13:141 |  | Kain's dockside warehouse |
 | 180-4.1.14a.120.078 | 14a:63 |  | Kain's dockside warehouse |
 | 180-4.1.14b.120.079 | 14b:75 |  | Kain's dockside warehouse |
-| 180-4.1.14b.120.080 | 14b:187 |  | Kain's dockside warehouse |
+| 180-4.1.14b.120.080 | 14b:185 |  | Kain's dockside warehouse |
 | 180-4.1.15.120.081 | 15:57 |  | Kain's dockside warehouse |
 | 180-4.1.15.120.082 | 15:77 |  | Kain's dockside warehouse |
 | 180-4.1.17.120.083 | 17:5 |  | Kain's office over the city |

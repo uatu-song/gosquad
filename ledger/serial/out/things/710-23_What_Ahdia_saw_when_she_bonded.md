@@ -4,14 +4,7 @@ Story: setups and payoffs. Named code in the ledgers: SEC-WHAT-AHDIA-EXPERIENCED
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 1 |
 | 630 Setup | 3 |
-
-## 610 Used
-
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-23.1.14b.610.001 | 14b:187 |  |  |
 
 ## 630 Setup
 

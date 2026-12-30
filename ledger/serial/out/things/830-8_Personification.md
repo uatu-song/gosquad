@@ -4,7 +4,7 @@ Craft: literary devices.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 328 |
+| 650 Occurs | 327 |
 
 ## 650 Occurs
 
@@ -125,216 +125,215 @@ Craft: literary devices.
 | 830-8.1.14b.650.113 | 14b:167 | the quiet had intentions |  |
 | 830-8.1.14b.650.114 | 14b:175 | the one question that outranked the rest |  |
 | 830-8.1.14b.650.115 | 14b:177 | The words needed a running start |  |
-| 830-8.1.14b.650.116 | 14b:187 | The echo sat on the table |  |
-| 830-8.1.14b.650.117 | 14b:195 | building keeping itself alive |  |
-| 830-8.1.14b.650.118 | 14b:195 | the room felt it before she spoke |  |
-| 830-8.1.14b.650.119 | 14b:207 | the edge went out of her |  |
-| 830-8.1.14b.650.120 | 14b:213 | let the third one stand in line |  |
-| 830-8.1.15.650.121 | 15:41 | in patient rotation |  |
-| 830-8.1.15.650.122 | 15:55 | equipment she couldn’t name crowded against |  |
-| 830-8.1.15.650.123 | 15:89 | pooled their ambitions |  |
-| 830-8.1.15.650.124 | 15:111 | data climbed the screens |  |
-| 830-8.1.15.650.125 | 15:145 | making the screens agree with each other |  |
-| 830-8.1.15.650.126 | 15:163 | waiting for her |  |
-| 830-8.1.15.650.127 | 15:171 | the round went whining away |  |
-| 830-8.1.15.650.128 | 15:183 | The armory grew a second layer |  |
-| 830-8.1.15.650.129 | 15:187 | The display obligingly tagged him |  |
-| 830-8.1.15.650.130 | 15:215 | light gathered itself beside the console |  |
-| 830-8.1.15.650.131 | 15:231 | pleased with itself |  |
-| 830-8.1.15.650.132 | 15:247 | it sat there being a joke or possibly not |  |
-| 830-8.1.15.650.133 | 15:273 | declined to move again |  |
-| 830-8.1.15.650.134 | 15:285 | before they could decide the matter |  |
-| 830-8.1.15.650.135 | 15:303 | hear the air system breathe |  |
-| 830-8.1.16.650.136 | 16:1 | The paper seriously undersold the basement |  |
-| 830-8.1.16.650.137 | 16:7 | shaking hands with fourth-dimensional tech |  |
-| 830-8.1.16.650.138 | 16:9 | be ready when the paperwork grew boots |  |
-| 830-8.1.16.650.139 | 16:29 | FAERIS leaned into the sleeve |  |
-| 830-8.1.16.650.140 | 16:41 | rafters no flashlight ever thought to check |  |
-| 830-8.1.16.650.141 | 16:43 | The armrest held, and so did she |  |
-| 830-8.1.16.650.142 | 16:47 | The universe politely took a pass |  |
-| 830-8.1.16.650.143 | 16:49 | an elbow found her ear |  |
-| 830-8.1.16.650.144 | 16:53 | The cry reached him out of the dark first |  |
-| 830-8.1.16.650.145 | 16:55 | kept its own time |  |
-| 830-8.1.16.650.146 | 16:85 | Warmth slid over Ahdia’s lip |  |
-| 830-8.1.16.650.147 | 16:139 | the cry came out of the dark |  |
-| 830-8.1.16.650.148 | 16:141 | finished asking their questions |  |
-| 830-8.1.16.650.149 | 16:167 | The dread kept its seat |  |
-| 830-8.1.17.650.150 | 17:3 | as if the camera itself had flinched |  |
-| 830-8.1.17.650.151 | 17:3 | the one number that refused to reconcile |  |
-| 830-8.1.17.650.152 | 17:11 | ground that fought him |  |
-| 830-8.1.17.650.153 | 17:173 | isolation did the work of violence |  |
-| 830-8.1.17.650.154 | 17:199 | A camera flinching at nothing |  |
-| 830-8.1.17.650.155 | 17:221 | The red light crossed the man’s glasses |  |
-| 830-8.1.17.650.156 | 17:249 | when it chose to |  |
-| 830-8.1.18.650.157 | 18:1 | quit negotiating with cold |  |
-| 830-8.1.18.650.158 | 18:31 | honesty caught up with her |  |
-| 830-8.1.18.650.159 | 18:43 | when the room already knows its shape |  |
-| 830-8.1.18.650.160 | 18:53 | empty had stopped feeling early |  |
-| 830-8.1.18.650.161 | 18:65 | The megaphone managed to sound bored |  |
-| 830-8.1.18.650.162 | 18:71 | crossing gaps the flashlights kept guessing at |  |
-| 830-8.1.18.650.163 | 18:73 | Then her goggles died |  |
-| 830-8.1.18.650.164 | 18:79 | the rest of it went wherever it went |  |
-| 830-8.1.18.650.165 | 18:89 | panic killed faster |  |
-| 830-8.1.18.650.166 | 18:91 | the smoke gave her nothing to confirm it with |  |
-| 830-8.1.18.650.167 | 18:119 | Black water at the toe of her boots, breathing |  |
-| 830-8.1.18.650.168 | 18:119 | the docks took a quarter mile |  |
-| 830-8.1.18.650.169 | 18:133 | armor that knew her name |  |
-| 830-8.1.18.650.170 | 18:147 | it surfaced here |  |
-| 830-8.1.18.650.171 | 18:167 | The water waited |  |
-| 830-8.1.19.650.172 | 19:1 | once they have finished deciding |  |
-| 830-8.1.19.650.173 | 19:1 | some old animal part of her preferred the dark |  |
-| 830-8.1.19.650.174 | 19:5 | the pain declined to arrive |  |
-| 830-8.1.19.650.175 | 19:5 | The yard lights held their hum |  |
-| 830-8.1.19.650.176 | 19:5 | The water quit slapping |  |
-| 830-8.1.19.650.177 | 19:13 | the words crossed the yard |  |
-| 830-8.1.19.650.178 | 19:17 | the world would still accept |  |
-| 830-8.1.19.650.179 | 19:17 | the night went on being a night |  |
-| 830-8.1.19.650.180 | 19:21 | Six meters of field traveled with her |  |
-| 830-8.1.19.650.181 | 19:23 | her mind refused the number |  |
-| 830-8.1.19.650.182 | 19:27 | Then the yard came back on |  |
-| 830-8.1.19.650.183 | 19:45 | her body reported no memory |  |
-| 830-8.1.19.650.184 | 19:47 | The world let go |  |
-| 830-8.1.19.650.185 | 19:63 | the rest of the list was answering |  |
-| 830-8.1.19.650.186 | 19:85 | when the blood pressure has opinions |  |
-| 830-8.1.19.650.187 | 19:103 | a pulse that kept declining to be found |  |
-| 830-8.1.19.650.188 | 19:111 | a stretcher that carried itself |  |
-| 830-8.1.19.650.189 | 19:119 | every cell she owned received the correction |  |
-| 830-8.1.19.650.190 | 19:121 | screens came down on their own |  |
-| 830-8.1.19.650.191 | 19:127 | conventional medicine laughed out of conferences |  |
-| 830-8.1.19.650.192 | 19:131 | The nearest screen wrote itself |  |
-| 830-8.1.19.650.193 | 19:187 | The word went in somewhere old and sat there |  |
-| 830-8.1.20.650.194 | 20:3 | a pace that kept turning into a jog |  |
-| 830-8.1.20.650.195 | 20:13 | my mouth tries to catch up |  |
-| 830-8.1.20.650.196 | 20:17 | two full seconds to decide about him |  |
-| 830-8.1.20.650.197 | 20:35 | The certainty arrived a full second before |  |
-| 830-8.1.20.650.198 | 20:141 | the line left the flat |  |
-| 830-8.1.20.650.199 | 20:281 | the pain the Seed always charged |  |
-| 830-8.1.20.650.200 | 20:281 | the cold turned over |  |
-| 830-8.1.20.650.201 | 20:295 | the room was down to its machines |  |
-| 830-8.1.21.650.202 | 21:7 | floor agreed to be a floor |  |
-| 830-8.1.21.650.203 | 21:7 | her stomach arriving late |  |
-| 830-8.1.21.650.204 | 21:17 | did not survive the trip out |  |
-| 830-8.1.21.650.205 | 21:27 | A house assembled itself in gray |  |
-| 830-8.1.21.650.206 | 21:189 | The clutch feed had been climbing the steps |  |
-| 830-8.1.21.650.207 | 21:207 | nine feet of bronze Harding Kain gazing |  |
-| 830-8.1.22.650.208 | 22:1 | The order reached her twice |  |
-| 830-8.1.22.650.209 | 22:9 | the room would come past him a piece at a time |  |
-| 830-8.1.22.650.210 | 22:11 | the only honest cover in the room |  |
-| 830-8.1.22.650.211 | 22:13 | declined to hurry |  |
-| 830-8.1.22.650.212 | 22:29 | the wall behind him did the rest |  |
-| 830-8.1.22.650.213 | 22:33 | remained in no hurry |  |
-| 830-8.1.22.650.214 | 22:37 | Smoke buys a minute |  |
-| 830-8.1.22.650.215 | 22:41 | Smoke poured out of the office and up the face |  |
-| 830-8.1.22.650.216 | 22:49 | The room worked with them |  |
-| 830-8.1.22.650.217 | 22:69 | four years of asking does not switch off in a day |  |
-| 830-8.1.22.650.218 | 22:75 | a dozen barrels finding him |  |
-| 830-8.1.22.650.219 | 22:75 | the only thing left that the barrels wanted |  |
-| 830-8.1.22.650.220 | 22:79 | Then the lights died |  |
-| 830-8.1.22.650.221 | 22:81 | dim with them out of politeness |  |
-| 830-8.1.22.650.222 | 22:83 | the world stepping a foot to the left |  |
-| 830-8.1.22.650.223 | 22:93 | before his hands understood they were empty |  |
-| 830-8.1.22.650.224 | 22:95 | The emergency circuit came up yellow and half-hearted |  |
-| 830-8.1.22.650.225 | 22:107 | One of them ran through those guns |  |
-| 830-8.1.22.650.226 | 22:111 | the night took them |  |
-| 830-8.1.22.650.227 | 22:115 | does with anything handed to it |  |
-| 830-8.1.22.650.228 | 22:117 | hands not willing |  |
-| 830-8.1.22.650.229 | 22:121 | It had arrived that week and meant it |  |
-| 830-8.1.22.650.230 | 22:153 | a small circle in the air that finished the sentence |  |
-| 830-8.1.22.650.231 | 22:155 | the phone came up unsteadily and did what phones do |  |
-| 830-8.1.22.650.232 | 22:171 | patient about it |  |
-| 830-8.1.22.650.233 | 22:191 | the engine pitch her ribs had been reading arrived |  |
-| 830-8.1.23.650.234 | 23:1 | The ramp came up and took the alley |  |
-| 830-8.1.23.650.235 | 23:49 | a red thread stitching itself |  |
-| 830-8.1.23.650.236 | 23:75 | her knees reported in |  |
-| 830-8.1.23.650.237 | 23:147 | the red thread added another block |  |
-| 830-8.1.23.650.238 | 23:167 | Awake had been an event |  |
-| 830-8.1.23.650.239 | 23:175 | the ten minutes went where they went |  |
-| 830-8.1.23.650.240 | 23:199 | The gallery came alive |  |
-| 830-8.1.23.650.241 | 23:201 | The camera was mounted high on a bank and did not look away |  |
-| 830-8.1.24.650.242 | 24:3 | coffee jumped out of the air |  |
-| 830-8.1.24.650.243 | 24:5 | it leaned |  |
-| 830-8.1.24.650.244 | 24:7 | The feeling said |  |
-| 830-8.1.24.650.245 | 24:13 | the moment ended because moments do |  |
-| 830-8.1.24.650.246 | 24:15 | The pavement quit pretending |  |
-| 830-8.1.24.650.247 | 24:33 | every door shivered in its frame |  |
-| 830-8.1.24.650.248 | 24:43 | a room loudly disagreeing with itself |  |
-| 830-8.1.24.650.249 | 24:49 | hovered uselessly and landed nowhere |  |
-| 830-8.1.24.650.250 | 24:83 | Her bare feet found the floor |  |
-| 830-8.1.24.650.251 | 24:83 | The cold of it climbed her ankles |  |
-| 830-8.1.24.650.252 | 24:107 | The whole shape of her had come in to say no |  |
-| 830-8.1.24.650.253 | 24:111 | the alarms stretching into long low notes |  |
-| 830-8.1.24.650.254 | 24:117 | Her cells took the payment |  |
-| 830-8.1.24.650.255 | 24:117 | the red haze came up |  |
-| 830-8.1.24.650.256 | 24:123 | his pen tapped a metronome |  |
-| 830-8.1.24.650.257 | 24:171 | The name barely crossed the ruin of her throat |  |
-| 830-8.1.24.650.258 | 24:171 | every line of her body reported |  |
-| 830-8.1.25.650.259 | 25:1 | Go on to your mama |  |
-| 830-8.1.25.650.260 | 25:69 | universe screwed up |  |
-| 830-8.1.25.650.261 | 25:71 | The nosebleed had found her chin |  |
-| 830-8.1.25.650.262 | 25:75 | The sentence went out from under her |  |
-| 830-8.1.25.650.263 | 25:87 | Her knees were traveling |  |
-| 830-8.1.26.650.264 | 26:1 | saving up all night |  |
-| 830-8.1.26.650.265 | 26:1 | The asphalt gave her feet everything |  |
-| 830-8.1.26.650.266 | 26:61 | set its teeth in her elbows |  |
-| 830-8.1.26.650.267 | 26:67 | arriving at a wall with a fresh idea |  |
-| 830-8.1.26.650.268 | 26:69 | went off to do damage |  |
-| 830-8.1.26.650.269 | 26:75 | Her legs had opinions |  |
-| 830-8.1.26.650.270 | 26:77 | took a bite out of the pavement |  |
-| 830-8.1.26.650.271 | 26:77 | The fist finished its trip |  |
-| 830-8.1.26.650.272 | 26:89 | whose entire personality had failed him |  |
-| 830-8.1.26.650.273 | 26:91 | her body quit arguing |  |
-| 830-8.1.26.650.274 | 26:95 | ribs creaked and complained |  |
-| 830-8.1.26.650.275 | 26:95 | the cold was a long way off with the lights out |  |
-| 830-8.1.26.650.276 | 26:115 | told her about it in a voice |  |
-| 830-8.1.26.650.277 | 26:123 | pavement that had stopped caring |  |
-| 830-8.1.26.650.278 | 26:187 | Kain finished the thought his face had been halfway through |  |
-| 830-8.1.27.650.279 | 27:1 | The answer came down ahead of them |  |
-| 830-8.1.27.650.280 | 27:7 | sleeves eating her hands |  |
-| 830-8.1.27.650.281 | 27:9 | stopped behaving like a drop |  |
-| 830-8.1.28.650.282 | 28:1 | Her legs went out from under her without any negotiation |  |
-| 830-8.1.28.650.283 | 28:3 | the sentence was still lying in the street |  |
-| 830-8.1.28.650.284 | 28:17 | asked it for the thing it had always given her |  |
-| 830-8.1.28.650.285 | 28:19 | Something took her in the hip |  |
-| 830-8.1.28.650.286 | 28:39 | The hand came down at Leah and closed on air |  |
-| 830-8.1.28.650.287 | 28:41 | The shock came back up the bar |  |
-| 830-8.1.28.650.288 | 28:67 | the glass left in the pharmacy front hummed |  |
-| 830-8.1.28.650.289 | 28:75 | The Seed answered her |  |
-| 830-8.1.28.650.290 | 28:77 | the sky screamed |  |
-| 830-8.1.28.650.291 | 28:79 | The air arrived before the sound |  |
-| 830-8.1.28.650.292 | 28:81 | every window for three blocks let go |  |
-| 830-8.1.28.650.293 | 28:167 | Steel does not scream |  |
-| 830-8.1.28.650.294 | 28:167 | The frame let out a sound |  |
-| 830-8.1.28.650.295 | 28:167 | It was leaning |  |
-| 830-8.1.29.650.296 | 29:1 | The bank leaned another degree |  |
-| 830-8.1.29.650.297 | 29:3 | gentle about it |  |
-| 830-8.1.29.650.298 | 29:3 | The pull found her hair first |  |
-| 830-8.1.29.650.299 | 29:5 | the pavement gave up what was lying on it |  |
-| 830-8.1.29.650.300 | 29:7 | Her body went third |  |
-| 830-8.1.29.650.301 | 29:13 | a floor that wanted them |  |
-| 830-8.1.29.650.302 | 29:19 | working out how it wanted to do this |  |
-| 830-8.1.29.650.303 | 29:43 | The pull took her at the hip and turned her |  |
-| 830-8.1.29.650.304 | 29:49 | The current wanted all of her |  |
-| 830-8.1.29.650.305 | 29:59 | the ground under her jumped |  |
-| 830-8.1.29.650.306 | 29:61 | It was drinking the road |  |
-| 830-8.1.29.650.307 | 29:103 | Her left hand knew what to do before |  |
-| 830-8.1.29.650.308 | 29:113 | the doors ran away from her |  |
-| 830-8.1.29.650.309 | 29:137 | stupid with reality |  |
-| 830-8.1.29.650.310 | 29:145 | something the roar took before it got anywhere |  |
-| 830-8.1.29.650.311 | 29:159 | the words came in under all of it |  |
-| 830-8.1.29.650.312 | 29:183 | The bank groaned |  |
-| 830-8.1.30.650.313 | 30:1 | held the cold of four hundred feet of rock |  |
-| 830-8.1.30.650.314 | 30:13 | Twelve hours of debriefing had worn the Dr. off |  |
-| 830-8.1.30.650.315 | 30:47 | Sympathy from this desk arrived stamped and dated |  |
-| 830-8.1.30.650.316 | 30:53 | The cold went through her fast and went out again |  |
-| 830-8.1.30.650.317 | 30:99 | The couch has been |  |
-| 830-8.1.30.650.318 | 30:125 | crime has been running rampant |  |
-| 830-8.1.30.650.319 | 30:183 | The name went out from under her |  |
-| 830-8.1.30.650.320 | 30:229 | the worst hour of the city’s life |  |
-| 830-8.1.30.650.321 | 30:285 | The duffel stayed by the door |  |
-| 830-8.1.30.650.322 | 30:323 | Sunset went across the city sideways |  |
-| 830-8.1.30.650.323 | 30:335 | The wind came up the face of the building and moved |  |
-| 830-8.1.30.650.324 | 30:347 | the city came up like a floor rising |  |
-| 830-8.1.30.650.325 | 30:351 | Then the gravel let go of her |  |
-| 830-8.1.30.650.326 | 30:353 | a machine that belonged to nobody hummed |  |
-| 830-8.1.30.650.327 | 30:373 | because the room wanted one |  |
-| 830-8.1.30.650.328 | 30:453 | The door took her and closed |  |
+| 830-8.1.14b.650.116 | 14b:193 | building keeping itself alive |  |
+| 830-8.1.14b.650.117 | 14b:193 | the room felt it before she spoke |  |
+| 830-8.1.14b.650.118 | 14b:205 | the edge went out of her |  |
+| 830-8.1.14b.650.119 | 14b:211 | let the third one stand in line |  |
+| 830-8.1.15.650.120 | 15:41 | in patient rotation |  |
+| 830-8.1.15.650.121 | 15:55 | equipment she couldn’t name crowded against |  |
+| 830-8.1.15.650.122 | 15:89 | pooled their ambitions |  |
+| 830-8.1.15.650.123 | 15:111 | data climbed the screens |  |
+| 830-8.1.15.650.124 | 15:145 | making the screens agree with each other |  |
+| 830-8.1.15.650.125 | 15:163 | waiting for her |  |
+| 830-8.1.15.650.126 | 15:171 | the round went whining away |  |
+| 830-8.1.15.650.127 | 15:183 | The armory grew a second layer |  |
+| 830-8.1.15.650.128 | 15:187 | The display obligingly tagged him |  |
+| 830-8.1.15.650.129 | 15:215 | light gathered itself beside the console |  |
+| 830-8.1.15.650.130 | 15:231 | pleased with itself |  |
+| 830-8.1.15.650.131 | 15:247 | it sat there being a joke or possibly not |  |
+| 830-8.1.15.650.132 | 15:273 | declined to move again |  |
+| 830-8.1.15.650.133 | 15:285 | before they could decide the matter |  |
+| 830-8.1.15.650.134 | 15:303 | hear the air system breathe |  |
+| 830-8.1.16.650.135 | 16:1 | The paper seriously undersold the basement |  |
+| 830-8.1.16.650.136 | 16:7 | shaking hands with fourth-dimensional tech |  |
+| 830-8.1.16.650.137 | 16:9 | be ready when the paperwork grew boots |  |
+| 830-8.1.16.650.138 | 16:29 | FAERIS leaned into the sleeve |  |
+| 830-8.1.16.650.139 | 16:41 | rafters no flashlight ever thought to check |  |
+| 830-8.1.16.650.140 | 16:43 | The armrest held, and so did she |  |
+| 830-8.1.16.650.141 | 16:47 | The universe politely took a pass |  |
+| 830-8.1.16.650.142 | 16:49 | an elbow found her ear |  |
+| 830-8.1.16.650.143 | 16:53 | The cry reached him out of the dark first |  |
+| 830-8.1.16.650.144 | 16:55 | kept its own time |  |
+| 830-8.1.16.650.145 | 16:85 | Warmth slid over Ahdia’s lip |  |
+| 830-8.1.16.650.146 | 16:139 | the cry came out of the dark |  |
+| 830-8.1.16.650.147 | 16:141 | finished asking their questions |  |
+| 830-8.1.16.650.148 | 16:167 | The dread kept its seat |  |
+| 830-8.1.17.650.149 | 17:3 | as if the camera itself had flinched |  |
+| 830-8.1.17.650.150 | 17:3 | the one number that refused to reconcile |  |
+| 830-8.1.17.650.151 | 17:11 | ground that fought him |  |
+| 830-8.1.17.650.152 | 17:173 | isolation did the work of violence |  |
+| 830-8.1.17.650.153 | 17:199 | A camera flinching at nothing |  |
+| 830-8.1.17.650.154 | 17:221 | The red light crossed the man’s glasses |  |
+| 830-8.1.17.650.155 | 17:249 | when it chose to |  |
+| 830-8.1.18.650.156 | 18:1 | quit negotiating with cold |  |
+| 830-8.1.18.650.157 | 18:31 | honesty caught up with her |  |
+| 830-8.1.18.650.158 | 18:43 | when the room already knows its shape |  |
+| 830-8.1.18.650.159 | 18:53 | empty had stopped feeling early |  |
+| 830-8.1.18.650.160 | 18:65 | The megaphone managed to sound bored |  |
+| 830-8.1.18.650.161 | 18:71 | crossing gaps the flashlights kept guessing at |  |
+| 830-8.1.18.650.162 | 18:73 | Then her goggles died |  |
+| 830-8.1.18.650.163 | 18:79 | the rest of it went wherever it went |  |
+| 830-8.1.18.650.164 | 18:89 | panic killed faster |  |
+| 830-8.1.18.650.165 | 18:91 | the smoke gave her nothing to confirm it with |  |
+| 830-8.1.18.650.166 | 18:119 | Black water at the toe of her boots, breathing |  |
+| 830-8.1.18.650.167 | 18:119 | the docks took a quarter mile |  |
+| 830-8.1.18.650.168 | 18:133 | armor that knew her name |  |
+| 830-8.1.18.650.169 | 18:147 | it surfaced here |  |
+| 830-8.1.18.650.170 | 18:167 | The water waited |  |
+| 830-8.1.19.650.171 | 19:1 | once they have finished deciding |  |
+| 830-8.1.19.650.172 | 19:1 | some old animal part of her preferred the dark |  |
+| 830-8.1.19.650.173 | 19:5 | the pain declined to arrive |  |
+| 830-8.1.19.650.174 | 19:5 | The yard lights held their hum |  |
+| 830-8.1.19.650.175 | 19:5 | The water quit slapping |  |
+| 830-8.1.19.650.176 | 19:13 | the words crossed the yard |  |
+| 830-8.1.19.650.177 | 19:17 | the world would still accept |  |
+| 830-8.1.19.650.178 | 19:17 | the night went on being a night |  |
+| 830-8.1.19.650.179 | 19:21 | Six meters of field traveled with her |  |
+| 830-8.1.19.650.180 | 19:23 | her mind refused the number |  |
+| 830-8.1.19.650.181 | 19:27 | Then the yard came back on |  |
+| 830-8.1.19.650.182 | 19:45 | her body reported no memory |  |
+| 830-8.1.19.650.183 | 19:47 | The world let go |  |
+| 830-8.1.19.650.184 | 19:63 | the rest of the list was answering |  |
+| 830-8.1.19.650.185 | 19:85 | when the blood pressure has opinions |  |
+| 830-8.1.19.650.186 | 19:103 | a pulse that kept declining to be found |  |
+| 830-8.1.19.650.187 | 19:111 | a stretcher that carried itself |  |
+| 830-8.1.19.650.188 | 19:119 | every cell she owned received the correction |  |
+| 830-8.1.19.650.189 | 19:121 | screens came down on their own |  |
+| 830-8.1.19.650.190 | 19:127 | conventional medicine laughed out of conferences |  |
+| 830-8.1.19.650.191 | 19:131 | The nearest screen wrote itself |  |
+| 830-8.1.19.650.192 | 19:187 | The word went in somewhere old and sat there |  |
+| 830-8.1.20.650.193 | 20:3 | a pace that kept turning into a jog |  |
+| 830-8.1.20.650.194 | 20:13 | my mouth tries to catch up |  |
+| 830-8.1.20.650.195 | 20:17 | two full seconds to decide about him |  |
+| 830-8.1.20.650.196 | 20:35 | The certainty arrived a full second before |  |
+| 830-8.1.20.650.197 | 20:141 | the line left the flat |  |
+| 830-8.1.20.650.198 | 20:281 | the pain the Seed always charged |  |
+| 830-8.1.20.650.199 | 20:281 | the cold turned over |  |
+| 830-8.1.20.650.200 | 20:295 | the room was down to its machines |  |
+| 830-8.1.21.650.201 | 21:7 | floor agreed to be a floor |  |
+| 830-8.1.21.650.202 | 21:7 | her stomach arriving late |  |
+| 830-8.1.21.650.203 | 21:17 | did not survive the trip out |  |
+| 830-8.1.21.650.204 | 21:27 | A house assembled itself in gray |  |
+| 830-8.1.21.650.205 | 21:189 | The clutch feed had been climbing the steps |  |
+| 830-8.1.21.650.206 | 21:207 | nine feet of bronze Harding Kain gazing |  |
+| 830-8.1.22.650.207 | 22:1 | The order reached her twice |  |
+| 830-8.1.22.650.208 | 22:9 | the room would come past him a piece at a time |  |
+| 830-8.1.22.650.209 | 22:11 | the only honest cover in the room |  |
+| 830-8.1.22.650.210 | 22:13 | declined to hurry |  |
+| 830-8.1.22.650.211 | 22:29 | the wall behind him did the rest |  |
+| 830-8.1.22.650.212 | 22:33 | remained in no hurry |  |
+| 830-8.1.22.650.213 | 22:37 | Smoke buys a minute |  |
+| 830-8.1.22.650.214 | 22:41 | Smoke poured out of the office and up the face |  |
+| 830-8.1.22.650.215 | 22:49 | The room worked with them |  |
+| 830-8.1.22.650.216 | 22:69 | four years of asking does not switch off in a day |  |
+| 830-8.1.22.650.217 | 22:75 | a dozen barrels finding him |  |
+| 830-8.1.22.650.218 | 22:75 | the only thing left that the barrels wanted |  |
+| 830-8.1.22.650.219 | 22:79 | Then the lights died |  |
+| 830-8.1.22.650.220 | 22:81 | dim with them out of politeness |  |
+| 830-8.1.22.650.221 | 22:83 | the world stepping a foot to the left |  |
+| 830-8.1.22.650.222 | 22:93 | before his hands understood they were empty |  |
+| 830-8.1.22.650.223 | 22:95 | The emergency circuit came up yellow and half-hearted |  |
+| 830-8.1.22.650.224 | 22:107 | One of them ran through those guns |  |
+| 830-8.1.22.650.225 | 22:111 | the night took them |  |
+| 830-8.1.22.650.226 | 22:115 | does with anything handed to it |  |
+| 830-8.1.22.650.227 | 22:117 | hands not willing |  |
+| 830-8.1.22.650.228 | 22:121 | It had arrived that week and meant it |  |
+| 830-8.1.22.650.229 | 22:153 | a small circle in the air that finished the sentence |  |
+| 830-8.1.22.650.230 | 22:155 | the phone came up unsteadily and did what phones do |  |
+| 830-8.1.22.650.231 | 22:171 | patient about it |  |
+| 830-8.1.22.650.232 | 22:191 | the engine pitch her ribs had been reading arrived |  |
+| 830-8.1.23.650.233 | 23:1 | The ramp came up and took the alley |  |
+| 830-8.1.23.650.234 | 23:49 | a red thread stitching itself |  |
+| 830-8.1.23.650.235 | 23:75 | her knees reported in |  |
+| 830-8.1.23.650.236 | 23:147 | the red thread added another block |  |
+| 830-8.1.23.650.237 | 23:167 | Awake had been an event |  |
+| 830-8.1.23.650.238 | 23:175 | the ten minutes went where they went |  |
+| 830-8.1.23.650.239 | 23:199 | The gallery came alive |  |
+| 830-8.1.23.650.240 | 23:201 | The camera was mounted high on a bank and did not look away |  |
+| 830-8.1.24.650.241 | 24:3 | coffee jumped out of the air |  |
+| 830-8.1.24.650.242 | 24:5 | it leaned |  |
+| 830-8.1.24.650.243 | 24:7 | The feeling said |  |
+| 830-8.1.24.650.244 | 24:13 | the moment ended because moments do |  |
+| 830-8.1.24.650.245 | 24:15 | The pavement quit pretending |  |
+| 830-8.1.24.650.246 | 24:33 | every door shivered in its frame |  |
+| 830-8.1.24.650.247 | 24:43 | a room loudly disagreeing with itself |  |
+| 830-8.1.24.650.248 | 24:49 | hovered uselessly and landed nowhere |  |
+| 830-8.1.24.650.249 | 24:83 | Her bare feet found the floor |  |
+| 830-8.1.24.650.250 | 24:83 | The cold of it climbed her ankles |  |
+| 830-8.1.24.650.251 | 24:107 | The whole shape of her had come in to say no |  |
+| 830-8.1.24.650.252 | 24:111 | the alarms stretching into long low notes |  |
+| 830-8.1.24.650.253 | 24:117 | Her cells took the payment |  |
+| 830-8.1.24.650.254 | 24:117 | the red haze came up |  |
+| 830-8.1.24.650.255 | 24:123 | his pen tapped a metronome |  |
+| 830-8.1.24.650.256 | 24:171 | The name barely crossed the ruin of her throat |  |
+| 830-8.1.24.650.257 | 24:171 | every line of her body reported |  |
+| 830-8.1.25.650.258 | 25:1 | Go on to your mama |  |
+| 830-8.1.25.650.259 | 25:69 | universe screwed up |  |
+| 830-8.1.25.650.260 | 25:71 | The nosebleed had found her chin |  |
+| 830-8.1.25.650.261 | 25:75 | The sentence went out from under her |  |
+| 830-8.1.25.650.262 | 25:87 | Her knees were traveling |  |
+| 830-8.1.26.650.263 | 26:1 | saving up all night |  |
+| 830-8.1.26.650.264 | 26:1 | The asphalt gave her feet everything |  |
+| 830-8.1.26.650.265 | 26:61 | set its teeth in her elbows |  |
+| 830-8.1.26.650.266 | 26:67 | arriving at a wall with a fresh idea |  |
+| 830-8.1.26.650.267 | 26:69 | went off to do damage |  |
+| 830-8.1.26.650.268 | 26:75 | Her legs had opinions |  |
+| 830-8.1.26.650.269 | 26:77 | took a bite out of the pavement |  |
+| 830-8.1.26.650.270 | 26:77 | The fist finished its trip |  |
+| 830-8.1.26.650.271 | 26:89 | whose entire personality had failed him |  |
+| 830-8.1.26.650.272 | 26:91 | her body quit arguing |  |
+| 830-8.1.26.650.273 | 26:95 | ribs creaked and complained |  |
+| 830-8.1.26.650.274 | 26:95 | the cold was a long way off with the lights out |  |
+| 830-8.1.26.650.275 | 26:115 | told her about it in a voice |  |
+| 830-8.1.26.650.276 | 26:123 | pavement that had stopped caring |  |
+| 830-8.1.26.650.277 | 26:187 | Kain finished the thought his face had been halfway through |  |
+| 830-8.1.27.650.278 | 27:1 | The answer came down ahead of them |  |
+| 830-8.1.27.650.279 | 27:7 | sleeves eating her hands |  |
+| 830-8.1.27.650.280 | 27:9 | stopped behaving like a drop |  |
+| 830-8.1.28.650.281 | 28:1 | Her legs went out from under her without any negotiation |  |
+| 830-8.1.28.650.282 | 28:3 | the sentence was still lying in the street |  |
+| 830-8.1.28.650.283 | 28:17 | asked it for the thing it had always given her |  |
+| 830-8.1.28.650.284 | 28:19 | Something took her in the hip |  |
+| 830-8.1.28.650.285 | 28:39 | The hand came down at Leah and closed on air |  |
+| 830-8.1.28.650.286 | 28:41 | The shock came back up the bar |  |
+| 830-8.1.28.650.287 | 28:67 | the glass left in the pharmacy front hummed |  |
+| 830-8.1.28.650.288 | 28:75 | The Seed answered her |  |
+| 830-8.1.28.650.289 | 28:77 | the sky screamed |  |
+| 830-8.1.28.650.290 | 28:79 | The air arrived before the sound |  |
+| 830-8.1.28.650.291 | 28:81 | every window for three blocks let go |  |
+| 830-8.1.28.650.292 | 28:167 | Steel does not scream |  |
+| 830-8.1.28.650.293 | 28:167 | The frame let out a sound |  |
+| 830-8.1.28.650.294 | 28:167 | It was leaning |  |
+| 830-8.1.29.650.295 | 29:1 | The bank leaned another degree |  |
+| 830-8.1.29.650.296 | 29:3 | gentle about it |  |
+| 830-8.1.29.650.297 | 29:3 | The pull found her hair first |  |
+| 830-8.1.29.650.298 | 29:5 | the pavement gave up what was lying on it |  |
+| 830-8.1.29.650.299 | 29:7 | Her body went third |  |
+| 830-8.1.29.650.300 | 29:13 | a floor that wanted them |  |
+| 830-8.1.29.650.301 | 29:19 | working out how it wanted to do this |  |
+| 830-8.1.29.650.302 | 29:43 | The pull took her at the hip and turned her |  |
+| 830-8.1.29.650.303 | 29:49 | The current wanted all of her |  |
+| 830-8.1.29.650.304 | 29:59 | the ground under her jumped |  |
+| 830-8.1.29.650.305 | 29:61 | It was drinking the road |  |
+| 830-8.1.29.650.306 | 29:103 | Her left hand knew what to do before |  |
+| 830-8.1.29.650.307 | 29:113 | the doors ran away from her |  |
+| 830-8.1.29.650.308 | 29:137 | stupid with reality |  |
+| 830-8.1.29.650.309 | 29:145 | something the roar took before it got anywhere |  |
+| 830-8.1.29.650.310 | 29:159 | the words came in under all of it |  |
+| 830-8.1.29.650.311 | 29:183 | The bank groaned |  |
+| 830-8.1.30.650.312 | 30:1 | held the cold of four hundred feet of rock |  |
+| 830-8.1.30.650.313 | 30:13 | Twelve hours of debriefing had worn the Dr. off |  |
+| 830-8.1.30.650.314 | 30:47 | Sympathy from this desk arrived stamped and dated |  |
+| 830-8.1.30.650.315 | 30:53 | The cold went through her fast and went out again |  |
+| 830-8.1.30.650.316 | 30:99 | The couch has been |  |
+| 830-8.1.30.650.317 | 30:125 | crime has been running rampant |  |
+| 830-8.1.30.650.318 | 30:183 | The name went out from under her |  |
+| 830-8.1.30.650.319 | 30:229 | the worst hour of the city’s life |  |
+| 830-8.1.30.650.320 | 30:285 | The duffel stayed by the door |  |
+| 830-8.1.30.650.321 | 30:323 | Sunset went across the city sideways |  |
+| 830-8.1.30.650.322 | 30:335 | The wind came up the face of the building and moved |  |
+| 830-8.1.30.650.323 | 30:347 | the city came up like a floor rising |  |
+| 830-8.1.30.650.324 | 30:351 | Then the gravel let go of her |  |
+| 830-8.1.30.650.325 | 30:353 | a machine that belonged to nobody hummed |  |
+| 830-8.1.30.650.326 | 30:373 | because the room wanted one |  |
+| 830-8.1.30.650.327 | 30:453 | The door took her and closed |  |

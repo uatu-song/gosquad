@@ -1,4 +1,4 @@
-@1-239 ahdia;59 lobbyguard;61 tess;63 janitor2;77-93 tess;81-93 ruth;95-239 bourn,mack,drone
+@1-237 ahdia;59 lobbyguard;61 tess;63 janitor2;77-93 tess;81-93 ruth;95-237 bourn,mack,drone
 1 mug use; clock when the next afternoon; ahdia body rested
 3 ahdia act tries a command
 5 timepower limit words don't work
@@ -84,33 +84,33 @@
 173 bourn act "You were regressing"; ahdia,firas bond heard what he thought; ahdia fact saved the team twice
 175 ahdia body hands shaking
 177 ahdia,montanabait act asks about her parents; ahdia,grief theme
-187 bourn fact doesn't know how Kain got it; ahdia fact inherited her parents' legacy; clock when tracked Kain for months; seedvision use; kain,watched use; seed use
-189 ahdia feel bitter
-191 opscenter look levels descending, screens of disasters; bourn act at the window
-193 lifeforce fact finite; timepower limit finite source
-195 ahdia feel braces; mack feel still
-197 eighteen setup; ahdia body half her life force replaced, a quarter of the rest spent; lifeforce fact; timepower limit four more such nights would kill her; clock when maybe eighteen months left; ahdia,bodycost theme; seed fact replaced half her life force; bourn know
-199 ahdia,eighteen know; ahdia feel flat, far away
-201 mack act offers research; cadens fact has studied Temporalists for decades; temporalistlore use; eighteen setup maybe a way to restore it
-203 bourn act asks for trust; ahdia,cadens bond
-205 ahdia,watched theme; ahdia feel distrust
-207 bourn feel edge, then gone; bourn,ahdia bond; ahdia,avoid theme hiding in the shadows; ahdia,bodycost theme
-209 ahdia feel quiet; drone use
-211 ahdia act asks what they want
-213 bourn act sets terms; kain,whitford fact still active; whitfordhunt setup; secretid use
-215 ahdia feel wry
-217 bourn act puts the question; ahdia,avoid theme
-219 ahdia act asks how
-221 joincadens setup training, research, missions; kain,whitford use escalating; bourn act; eighteen use
-223 ahdia act names it spying
-225 kainhunt setup; whitfordhunt setup police against the enhanced; bourn fact cares only about the next cataclysm; cadens setup "what's coming"; ahdia use
-227 mack act asks for an answer
-229 ahdia act asks what if no
-231 bourn act states the cost; eighteen use; ahdia,nofix use; bourn setup a cosmic threat is coming; clock when eighteen months, give or take
-233 ahdia,worthy theme never spent on herself; ahdia feel alone; ahdia fact lonely for years; penthouse use thirty-four flights; ahdia,squad bond
-235 ahdia,joincadens act "I'm in"
-237 drone use recording; ahdia,watched theme
-239 ahdia act sets conditions; joincadens setup conditions
+185 bourn,kainseed fact doesn't know how Kain got the Seed; clock when tracked Kain for months; kain,watched use; seed use; warehouse use
+187 ahdia feel bitter
+189 opscenter look levels descending, screens of disasters; bourn act at the window
+191 lifeforce fact finite; timepower limit finite source
+193 ahdia feel braces; mack feel still
+195 eighteen setup; ahdia body half her life force replaced, a quarter of the rest spent; lifeforce fact; timepower limit four more such nights would kill her; clock when maybe eighteen months left; ahdia,bodycost theme; seed fact replaced half her life force; bourn know
+197 ahdia,eighteen know; ahdia feel flat, far away
+199 mack act offers research; cadens fact has studied Temporalists for decades; temporalistlore use; eighteen setup maybe a way to restore it
+201 bourn act asks for trust; ahdia,cadens bond
+203 ahdia,watched theme; ahdia feel distrust
+205 bourn feel edge, then gone; bourn,ahdia bond; ahdia,avoid theme hiding in the shadows; ahdia,bodycost theme
+207 ahdia feel quiet; drone use
+209 ahdia act asks what they want
+211 bourn act sets terms; kain,whitford fact still active; whitfordhunt setup; secretid use
+213 ahdia feel wry
+215 bourn act puts the question; ahdia,avoid theme
+217 ahdia act asks how
+219 joincadens setup training, research, missions; kain,whitford use escalating; bourn act; eighteen use
+221 ahdia act names it spying
+223 kainhunt setup; whitfordhunt setup police against the enhanced; bourn fact cares only about the next cataclysm; cadens setup "what's coming"; ahdia use
+225 mack act asks for an answer
+227 ahdia act asks what if no
+229 bourn act states the cost; eighteen use; ahdia,nofix use; bourn setup a cosmic threat is coming; clock when eighteen months, give or take
+231 ahdia,worthy theme never spent on herself; ahdia feel alone; ahdia fact lonely for years; penthouse use thirty-four flights; ahdia,squad bond
+233 ahdia,joincadens act "I'm in"
+235 drone use recording; ahdia,watched theme
+237 ahdia act sets conditions; joincadens setup conditions
 # second pass: things on the line that the first pass left out
 5 mug use
 9 mug use
@@ -131,10 +131,9 @@
 151 timepower use
 167 livefeeds use
 177 parentsgone use
-187 warehouse use; parentsgone use
-191 livefeeds use
-195 drone use
-237 drone use
+189 livefeeds use
+193 drone use
+235 drone use
 # third pass: small props, places and real-world references
 1 penthouse use
 7 jojo use "Za Warudo!"
@@ -154,10 +153,9 @@
 137 cryalley use
 139 couch use; ibuprofen use eight
 175 conftable use
-187 conftable use
+189 wellwindow use
 191 wellwindow use
-193 wellwindow use
-233 cryalley use remembered; stairwell use thirty-four flights
+231 cryalley use remembered; stairwell use thirty-four flights
 39 mug use
 93 ruthbinocs use
 129 conftable use her chair
@@ -169,17 +167,17 @@
 167 acadroof use remembered
 159 biodecline fact
 169 powercost use
-197 powercost use; seedspread fact half her life force replaced
-225 squad use his team
+195 powercost use; seedspread fact half her life force replaced
+223 squad use his team
 135 powercost use
 151 powercost use
+215 joincadens use
 217 joincadens use
-219 joincadens use
-223 joincadens use
-225 bigmission setup
+221 joincadens use
+223 bigmission setup
+225 joincadens use
 227 joincadens use
-229 joincadens use
-231 joincadens use; bigmission setup
+229 joincadens use; bigmission setup
 not 59 c_guards
 not 61 pharmacy
 161 powercost use
@@ -198,11 +196,11 @@ not 61 pharmacy
 127 clock when one night
 167 clock when first time since the roof
 173 clock when decades of others' work
-199 clock when eighteen months
-201 clock when decades of study
-221 clock when eighteen months
-233 clock when for years in the apartment
-191 cadenshq use
+197 clock when eighteen months
+199 clock when decades of study
+219 clock when eighteen months
+231 clock when for years in the apartment
+189 cadenshq use
 45 penthouse use
 139 penthouse use
 67 leahapt use
@@ -210,7 +208,7 @@ not 61 pharmacy
 79 rivers use
 113 waterfront use the third feed
 129 confroom use
-195 confroom use
+193 confroom use
 3 timepower use
 9 timepower use
 55 timepower use
@@ -226,4 +224,3 @@ not 61 pharmacy
 181 ahdia feel stricken; parentsgone use; montanabait use; cadens use
 183 faraz,naima fact asked to join more than once, refused every time, then went anyway; faraz,naima,cadens bond never worked for CADENS; mack know; montanabait use; parentsgone use
 185 clock when Montana, years ago; parentsgone fact CADENS detected a possible cataclysm and asked them to look, and they were gone when its team arrived; montanabait use; cadens act asked them to look, arrived too late; parentsgone setup never learned what they found; bourn know; coldwar use
-187 kainseed use

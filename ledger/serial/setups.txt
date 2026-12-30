@@ -1,0 +1,1200 @@
+# Every setup, reminder and payoff in Book 1. This file is the only source of concepts 630, 635 and 640.
+# = key   or   = key|shelf|name   then   S / R / P chapter:line exact words   (S planted, R returns, P pays off; words are checked)
+= rocketmystery
+S 7:71 he had already pulled the trigger
+S 8:7 Like hearing thunder from the next county over
+S 8:8 She should be dead
+S 8:11 She was outside
+S 8:13 They'd been inside that
+S 8:14 wasn't even singed
+S 8:16 All of them outside. All of them breathing
+S 8:17 all tied up
+S 8:18 None of them had been restrained
+R 8:20 which wasn't possible
+R 8:32 She saved us somehow
+R 9:17 mysteriously survived what was all but certain doom
+R 9:39 more messed up about what happened at the warehouse
+R 9:46 Any explanations
+R 9:56 how did we all get out
+R 12:17 We all teleported out of there
+P 13:99 the dying girl stood up
+P 13:133 hauled Kain's bulk clear of the frozen fireball
+= mercykain
+S 8:17 Kain and his security detail were all tied up
+P 13:131 You saved him
+P 13:133 bound him methodically with rope and zip-ties
+P 13:135 that would make me a murderer
+= secrethelp|710|Ahdia fixes things for people without being seen
+S 2:32 her hand drifted to the problematic pole section
+S 2:37 You helped him with the tent poles
+S 2:41 If you always smooth the way for him
+S 2:43 You don't always have to fix things for other people
+S 2:45 trust others to find their own strength
+R 13:73 Helping your brother's team without them knowing
+R 13:221 help them without them knowing
+R 14b:131 I wanted them to think they could do this without me
+R 20:235 Fixing everything while they get to be
+P 25:77 even without me, you guys are
+P 30:293 Even without me helping you in the background, you guys are real
+= ahdiahelped
+S 8:32 She saved us somehow
+S 12:21 None of us can do it again
+P 13:73 Helping your brother's team without them knowing
+P 14b:113 a small gray Ahdia leaned her weight into other people's punches
+R 15:13 if Caledonia finds out it was all me
+R 16:17 She was also the man behind the curtain
+R 16:161 none of the customers knew the factory existed
+R 17:3 the image smeared
+R 17:155 Something else is happening
+R 17:161 maybe someone else did
+R 18:81 they're just gone
+R 18:151 Your tricks stopped working
+R 21:7 somebody else had the switch
+R 21:9 we maybe never had them to begin with
+R 21:131 had never been true
+P 23:13 They were never yours to begin with
+P 25:31 You're speeding us up
+P 27:9 this time he could see where it was coming from
+= ruthreadies
+S 9:52 the weirdest part is Ahdia
+S 18:83 she had no idea what that meant
+S 18:153 left it there, because it bought her nothing at this range
+P 19:61 Somebody carried her
+P 19:65 running on something outside their own bodies
+P 19:71 That was you
+= whosgiving
+S 23:23 By who
+S 23:25 By someone dying to keep you safe
+S 23:29 the person providing it nearly died
+R 23:57 The honest answer was a name and she did not give it
+R 23:111 The person who's been enhancing us
+R 23:119 Who are they
+R 23:127 we don't even get to know their name
+P 24:169 Ahdia
+P 25:7 I'm Ahdia, Firas's big sister
+P 25:31 You're speeding us up
+= superkick
+S 11:46 kicked like a rag doll clear off the roof
+S 11:49 in an impact crater
+S 11:50 ten feet straight up into the air
+R 11:51 What the hell is going on
+R 11:52 I'm a freakin' superhero
+P 13:197 47 times normal impact force
+P 13:219 A gentle push becomes a knockout blow
+P 14b:113 leaned her weight into other people's punches
+= gunsfail
+S 11:45 none of their weapons fired
+S 11:49 none of their weapons fired
+R 14b:113 a small gray Ahdia leaned her weight into other people's punches
+P 26:85 let the round that came out of it hang there
+P 26:87 Click. Click
+= superjump
+S 12:1 The team watched him expectantly
+S 12:7 it was like a quarter-mile
+R 16:23 jumped for a ceiling he had no business reaching
+P 14b:113 moved him two degrees
+R 16:29 Three feet became thirty
+= gloomjump
+S 10:58 wondering if she could survive the fall
+S 10:60 She did a swan dive off the bridge
+R 12:9 gone between one blink and the next
+R 12:13 vanishing into thin air
+P 14b:81 hauled a frozen, folded woman in out of the dark
+P 14b:93 a girl dropped out of an empty sky
+R 19:61 Tess off the bridge rail into open air
+R 24:15 Gloom Girl hung above the bridge
+= tessteleport
+S 12:19 I don't remember doing it last night
+S 12:21 None of us can do it again
+S 16:15 she spent two nights trying to do it again
+R 16:73 what she had been doing the one time it worked
+P 16:79 Tess vanished off the mats
+P 22:85 The sixth took her to the linen shelf
+= middlefinger|750|Tess's middle finger
+S 10:60 held up a rude gesture
+R 14b:77 one middle finger raised on the way down
+P 16:75 raised her middle finger to the sky
+R 16:83 the finger raised first every time
+R 16:139 finger first
+R 21:7 raised her middle finger at the lens
+R 22:83 the finger up
+R 27:13 raised her middle finger at the whole intersection
+= bencrouch|750|Ben's crouch before a jump
+S 12:1 reset into an athletic crouch
+P 16:23 he reset into his athletic crouch
+R 19:61 always on the same crouch
+= battlecry|750|Leah's battle cry
+S 16:49 It was a battle cry
+P 16:53 The cry reached him out of the dark first
+R 16:139 the cry came out of the dark
+= victorgrip|750|Victor's rebar and the grip
+S 11:24 what seemed to be a bo staff
+S 11:29 what turned out to be a rebar staff
+S 16:59 a grip shaped for rebar
+P 16:65 The next grip tore the machine off its bolts
+P 16:67 The barrel folded like foil
+R 19:61 Victor's hand closing on a rifle barrel
+R 20:127 fold a rifle barrel like foil
+R 28:41 came in under the ankle with the rebar
+R 30:325 Victor had rebar taped at one end
+= callouts
+S 16:127 the team moved half a beat early
+S 16:131 Maybe Ruth was that good and always had been
+R 18:43 Everyone half a step early, tight on her callouts
+R 18:83 In herself she felt no change at all
+R 19:63 set it down unsolved
+= ruthlift
+S 16:127 Ruth had no power
+S 30:351 the gravel let go of her
+= powercost
+S 2:71 would burn out and die very quickly
+S 13:167 using it was costing me something
+S 14b:11 this costs you
+S 14b:35 ached like a pulled tooth
+S 14b:51 The meter she couldn't see ran on
+P 14b:123 23% of total reserves
+R 14b:147 Every time I used the powers, it got colder
+P 14b:155 That the power wasn't free
+P 14b:159 permanent cellular depletion
+R 13:239 waste life force helping yourself
+R 15:123 Every time you use your powers, it spreads a little more
+R 19:145 Four percent
+R 26:61 it cost her more than the last one had
+R 27:9 she was paying it openly
+R 30:113 draining all of your life force
+= biodecline
+S 16:55 A vein rose at Ahdia's temple
+S 16:85 Her fingers came away red
+S 16:91 Your hemoglobin is dropping
+S 16:97 The line went down and did not come back
+S 16:109 You'll feel it before you die from it
+S 16:143 This time it did not close
+R 19:21 Blood from the left nostril
+R 19:31 Can't hold it as steady as I used to
+P 19:95 This was collapse, a whole system shutting down
+R 24:103 You collapsed at the docks
+R 25:71 The nosebleed had found her chin
+= eighteen
+S 14b:195 you have maybe eighteen months
+R 14b:199 Maybe there's a way to slow the drain
+R 15:33 I'm still dying in eighteen months
+R 15:127 eighteen months at current usage rates
+S 15:283 you've bought yourself another year
+P 16:103 This week you spent it on them
+R 16:105 Eighteen months baseline
+R 19:141 Eighteen months
+R 20:253 Eighteen months, maybe two years
+= seedspread
+S 15:115 fine bright threads running through the gray
+S 15:117 It's replacing parts of you
+S 15:127 more Seed than human
+R 20:39 Ruth looked at the threads and saw a burn
+P 29:71 what showed inside was not blood
+P 29:115 inside the light there was structure
+= fissures
+S 29:71 The fissures came up both forearms
+R 29:85 The cracks came up his forearms
+P 29:167 The cracks went up his neck and across his jaw
+= cr7thread
+S 3:58 a smaller case she'd brought separately
+S 3:60 Cellular regeneration therapy
+S 3:62 Been developing it for three years
+S 3:64 I've tested it on tissue cultures
+S 3:69 It looked like water. Probably wasn't water
+P 3:84 The treatment's working
+P 4:21 The treatment's working
+S 4:36 limitations I can't overcome with the equipment I have access to
+S 5:42 synthesis equipment I don't have
+S 5:49 I'd need access to a research facility
+R 19:175 I'd need to adapt the protocols
+P 19:177 Full lab. Synthesis equipment
+P 20:53 isotopes you can't get anywhere else
+P 20:79 Ruth had built it in a room where nothing had to be begged for
+= cr7tv
+S 20:51 Too much could accelerate the transformation
+S 20:59 it buys time
+S 20:89 Then she dies faster
+S 20:95 Every three weeks to start
+P 20:283 The breath went further down than it had gone in weeks
+R 24:97 You need eight more doses
+P 24:117 The second dose, the third
+P 24:145 Maybe thirty percent total regeneration
+= ruthheld
+S 3:62 got laughed out of a conference
+S 5:49 a research facility that wouldn't laugh me out the door
+S 17:99 She challenged the chief of surgery
+P 17:101 The file knew it was a man she had crossed
+R 19:127 conventional medicine laughed out of conferences
+R 19:187 A room of men had decided years ago
+R 20:243 Then I challenged the chief of surgery
+= kainwantsresearch
+S 17:111 I want her research
+S 17:115 Patent it under TRIOMF subsidiaries
+S 17:123 we move on her research
+R 18:145 Says your research will be very valuable
+R 18:147 She put it away with everything else she could not use yet
+= firasshot
+S 3:18 That's really unlike him
+S 3:25 There was blood on it
+S 3:27 He's definitely injured
+S 3:37 No hospital
+S 3:43 report a gunshot wound
+S 3:45 Was this a gunshot wound
+S 5:8 Shotgun, actually
+P 5:36 he fired his shotgun and it hit me square in the armor
+P 6:33 This must be where Firas broke through
+P 6:34 the chipped paint from the ricocheted bullets
+= misseddinner|750|The dinner Firas misses
+S 1:75 our dinner plans tonight
+S 3:7 a night out together
+R 3:10 Firas was nowhere in sight
+P 5:12 I had plans with the two of you for dinner
+R 6:12 the dinner wear you're sporting
+R 25:65 couldn't even leave her apartment for dinner
+= noarmor|750|"No body armor"
+S 1:75 No body armor
+R 5:24 changed into the suit
+P 5:25 I said no body armor
+R 26:153 Wore it under my clothes
+= catpole|750|The old lady's cat
+S 1:71 I just helped an old lady get her cat down
+P 4:66 I helped an old lady find her cat
+= firasvig
+S 3:33 Firas was dressed in black tactical gear
+S 3:34 What are you wearing
+S 3:42 Was Firas a criminal now
+S 4:19 always the emergency plan
+S 4:40 I do things sometimes that things like this might happen
+P 4:48 he saw someone getting beat up in the park
+P 4:59 called ourselves the Go Squad
+= galename|750|Nightingale is Ruth
+S 1:19 the voice crackled back
+S 1:72 You've earned it, Nightingale
+P 1:78 Thanks, Ruth
+R 4:14 Hey, Nightingale
+P 4:61 My codename is Nightingale
+= motto
+S 1:77 No better place
+S 1:78 No better time
+R 7:54 No better place than here
+R 7:56 No better time than now
+R 18:45 No better place than here
+R 18:47 No better time than now
+R 21:111 No better place than here
+R 21:113 No better time than now
+R 21:117 No better place than here. No better time than now
+P 22:183 No better place than here
+P 26:193 No better place than here
+P 26:195 the other half of it
+P 27:3 No better time than now
+R 30:337 No better place
+R 30:339 No better time
+= tesspost
+S 1:13 She'd coined a name for them
+S 1:14 Someone was posting their exploits
+P 12:101 posting about us
+= codenamesout
+S 4:60 We all took codenames
+S 12:113 be careful what you post
+S 16:153 the post went up while Ahdia watched it go
+P 18:21 How do they know our codenames
+P 18:23 hundreds of posts using them
+P 18:31 may have used them. In a few posts
+R 18:37 a named thing draws eyes
+R 18:141 The city knew the codenames
+= rulesecret
+S 1:15 We're supposed to be secret
+S 1:58 no credit taken
+S 4:60 stayed in the shadows
+S 4:62 stay secret, stay hidden, never take credit
+P 12:101 I know you said stay secret
+P 12:109 we're kind of . . . public now
+R 22:157 We see you
+= secretid
+S 4:61 We don't know each other's real names
+S 4:63 Sable never shares his reasons
+S 9:50 Lea
+P 12:83 My name is Victor
+P 12:87 I'm Leah Turner
+P 12:89 Ben. Bukowski
+P 12:95 I'm Ruth Carter
+R 12:97 It's about time you all did this
+R 18:133 armor that knew her name
+= ruleguns
+S 4:64 No guns
+P 22:51 Nobody on any of her screens held one longer than it took to throw it
+= singlesheels|750|Tess's singles and heels
+S 4:65 all the singles she pays with
+P 12:57 Nobody carries that many singles
+P 12:59 Only strippers ever wear those
+= leahanger|750|Leah's anger
+S 4:63 doing patrols helps her with her anger issues
+P 14b:65 anger-management books
+= tessmeds|750|Tess's depression and medication
+S 4:63 helps her depression
+S 9:43 I've just upped my medication
+R 12:169 what you think about people who are depressed
+P 14b:61 Sertraline 100mg
+= leahderby|750|Leah skates roller derby
+S 12:87 I'm also the jammer
+R 14b:65 carried a star for jammer
+P 22:27 on a flat track with a helmet on
+R 23:183 the derby laces already run through them
+P 28:39 derby instinct
+R 30:325 the pads she skated in
+= tessdad
+S 9:11 led by Police Chief John Whitford
+P 12:63 the Police Chief's daughter
+R 12:69 the actual way I was getting back at Dad
+R 21:17 tell my dad I tried
+R 22:35 what her father's face did at a car dealership
+= photothread
+S 21:17 there's a photo folded inside that picture frame on his desk
+S 21:19 He had never mentioned it
+= victorwife
+S 14b:63 the woman's face in it had been scratched out
+= victorleah|710|Victor and Leah
+S 11:35 I'll show it to you later
+S 11:36 you have a deal
+R 12:61 before Battlea's elbow found his ribs
+R 21:87 You look good
+R 21:109 took a shoe for it
+R 25:17 you'd be wearing
+R 28:53 toward him, out into the open
+R 28:57 She had a fist in his collar
+= dogsback|750|The dogs
+S 10:39 They've sicced dogs on me
+P 11:36 I thought you said there were dogs
+R 14b:113 a police dog hung mid-lunge
+= godownfighting|750|"Go down fighting"
+S 11:22 She'd go down fighting
+P 11:41 they'd go down fighting
+= flashback|750|The police's flashbang
+S 11:20 kicked back the rolling detonating device
+P 11:31 grabbed a flashbang from the cop he just felled
+= stashbag|750|The stash duffel
+S 11:7 a spot where she knew she had a stash
+= shellgame|750|"Divide and conquer"
+S 10:32 Divide and conquer
+P 11:6 in the shell game
+= elvis
+S 10:49 Elvis has left the building
+S 10:50 wait for an all clear transmission
+= leak
+S 10:28 it distinctly looked like it was heading straight for them
+S 10:44 I got ambushed by the fuzz
+S 10:50 They weren't even aware anyone
+S 11:8 A police blockade
+R 12:23 What was with the police presence last night
+R 12:43 How did the cops know where we were all going to be
+R 12:47 who among us
+R 12:77 doesn't have the means to track you anyway
+R 14a:53 They knew exactly where your brother's team would be
+R 14b:115 Someone fed Chief Whitford their locations
+= minivanstop
+S 9:59 It was apparently pulling over a minivan
+S 9:63 twice as likely to go wrong at night
+P 10:18 pulled the child out violently
+P 10:30 The minivan started off down the road
+= standdown|750|"Stand down"
+S 10:9 Do not engage
+S 10:17 Stand down, Gloomy
+P 10:21 That's it
+R 10:53 disobeyed the order from Nightingale to stand down
+= gopro|750|Tess's camera at the stop
+S 9:62 She pulled out a GoPro camera
+S 10:24 ripped off the GoPro and clipped it to her chest
+R 10:53 record it with their cameras
+= backup|750|Ruth called for backup
+S 7:53 The whole room was suddenly pitch black
+P 7:59 Thank God you all made it in time
+P 9:51 call us for backup before you went in that night
+= kainrings|750|Kain's rings
+S 7:42 thickset rings adorning his stubby fists
+R 7:47 embellished with heavy rings
+R 12:15 heavy rings catching the studio light
+R 17:5 His dinner rings clicked against the knife
+R 21:245 one ringed knuckle
+P 30:243 a man with heavy rings on both hands
+= ahdiashot
+S 7:24 went through the crate and hit Ahdia's chest
+S 7:28 the edges of her vision were closing in darkness
+R 8:35 the bullet wound that should have killed her
+R 9:54 I saw her get shot
+R 13:87 a dark stain opening across a tiny pajama shirt
+P 13:121 the bullet wound was healed
+R 26:23 The one who took a bullet to the chest
+= ahdiadead
+S 8:27 Where's Ahdia
+S 8:31 no one could have survived that blast
+S 8:35 now she was gone
+S 8:40 At Ahdia's pyre
+R 9:54 She was just gone. In the fire
+R 12:123 She didn't make it out
+R 12:129 Maybe it's for the best
+R 19:67 supposed to be dead since August
+R 21:147 out of his sister's estate
+P 24:171 the girl who should be dead
+R 25:5 Four people who had buried this woman
+P 26:23 the girl who should be dead
+P 29:81 I'm not losing you again
+= ahdiaalive
+S 12:159 Grief, he decided, inventing company for him
+S 12:187 the air stayed still, and stayed empty
+P 12:135 Ahdia Bacchus got to her feet
+R 19:7 a small figure stood with one hand out
+P 19:87 there had been nobody behind the blue foam vault
+P 24:169 Ahdia
+P 25:7 I'm Ahdia, Firas's big sister
+= donttell
+S 20:293 Don't tell him
+R 23:1 He asked nothing
+R 23:61 did not look at him longer than she could afford
+R 25:9 no idea, and Ruth had chosen that too
+P 26:123 looking at a world where nothing dripped
+P 26:127 Hey, Ahdia
+= deadinside|710|"Already dead inside"
+S 5:67 All you do is waste time feeling bad for yourself
+S 12:129 My sister was already dead inside anyway
+R 12:141 He had called her dead inside with wet eyes
+R 12:169 Already dead inside
+R 13:31 what he said about you
+R 13:33 was still circling the mats
+R 14b:173 you heard what he really thought of you
+R 19:85 He said I was already dead inside
+R 26:45 the part about her being already dead inside
+P 26:141 What he had said in that room went through her
+P 29:163 I knew you were in there somewhere
+= tongueout|750|Ahdia sticks their tongue out at Firas
+S 12:141 she stuck her tongue out, the full childhood version
+P 13:37 with her “tongue out” at her frozen brother
+R 14b:143 stuck her tongue out at her brother, the full childhood version
+R 14b:169 stick your tongue out at your brother
+= weneedtotalk
+S 26:143 We need to talk about it
+S 26:145 Later
+S 26:147 Later
+P 29:195 She never got to say goodbye
+= firasgone
+S 5:65 At least if we die, it'll be fighting
+S 14a:117 I can't lose
+S 29:89 You can't—no Seed
+R 29:101 he had decided it somewhere back before he ever touched her
+P 29:175 everything that had ever been her brother
+R 30:185 We just lost Firas
+R 30:333 Yesterday, we lost someone
+= firasrecovery
+S 4:23 full recovery is going to take weeks
+S 4:25 you'll undo everything
+S 4:28 prove them wrong or die trying
+S 5:44 at least a month
+R 12:5 standing for a whole meeting was past him
+R 21:15 he won't admit his chest wound isn't healed
+R 21:29 the lean cost him something across the ribs
+R 22:133 pressed over his ribs the whole way
+R 23:1 would be useless in the air
+P 26:119 It was Firas
+R 26:131 There was a bandage showing at his collar
+= firasleft
+S 5:47 The leader who had to watch his team operate without him
+S 16:133 somebody being left behind by the people he loved
+S 16:161 he wasn't good enough to stand with either one
+R 22:55 on the one night he could not get up the stairs
+P 26:119 It was Firas
+P 26:165 I'm benched. You're not
+P 29:99 We do this together
+= firascar
+S 26:45 the dent in the front quarter panel
+S 26:99 a front-quarter dent nobody had ever gotten around to fixing
+P 26:109 The sedan jumped a ramp from broken asphalt and crushed into him
+= firasarmor|750|Firas's own armor
+S 1:35 nondescript tactical body armor
+S 26:149 under the shirt was black armor
+P 26:169 She was already wearing it
+R 27:7 in black armor he had not seen her put on
+R 28:1 The suit hung off her in every direction
+R 30:325 cut to their measurements
+= voiceover2|750|The voiceover in Ahdia's head
+S 26:3 You stand slightly to the left of yourself
+P 26:125 the voiceover cut out
+= nohospital|750|"No hospital"
+S 3:37 No hospital
+S 4:18 whole-ass buildings called hospitals
+P 26:137 I should have just gone to the hospital
+= disband
+S 12:27 we may have to discuss . . . disbanding
+R 12:37 We have to consider ending it before it comes to that
+P 12:41 there wasn't one, so he sat back down
+= quitfight
+S 30:145 It's all over
+S 30:167 we're not the Go Squad without Firas
+S 30:181 this world . . . doesn't need us
+R 30:189 I can't lose any of you, too
+P 30:299 We keep up the fight
+P 30:311 we start over
+P 30:333 we go when nobody else will
+= gowhen|750|"They GO when nobody else will"
+S 1:13 Because they GO when nobody else will
+R 16:153 WhenNobodyElseWill
+P 30:333 we go when nobody else will
+= dagger
+S 12:121 The dagger sat on the filing cabinet
+S 12:179 the dagger lay where he had put it
+= montanabait
+S 2:7 their connections in the military
+S 2:8 a military complex of which apparently their parents had connections
+S 2:9 the U.S. Army conveniently provided
+S 2:70 the person who sent us here
+S 14a:15 what your parents were actually doing in Montana
+R 14a:17 CADENS knew something about her parents
+R 14b:177 was their work in Montana connected to this
+P 14b:179 We sent them when our instruments picked up something
+P 14b:183 We asked more than once
+= parentsgone
+S 2:97 Mom and dad. They aren't here
+R 3:8 their parents disappeared after a trip they took to Montana
+R 5:67 our parents are gone
+R 14a:17 Nineteen years of no rangers
+R 14b:185 We never learned what they found
+= legend
+S 2:11 the supposed chosen one in the cave
+S 2:13 a chosen one must have Maghrebi, too
+S 2:51 directly affects our little world
+S 2:58 something . . . escapes
+S 2:65 a victory by the chosen one for the king
+S 2:71 revered as gods themselves
+R 2:90 You thought you were the chosen one
+P 13:127 seven over the past three millennia
+P 13:129 the universe had cast a woman who once cried at a yogurt commercial
+= timepower
+S 2:65 making the enemy armies freeze in place
+S 2:85 His eyes were open but he wasn't breathing
+P 12:131 The tear stopped halfway down
+P 12:133 So did everything else
+P 13:121 I knew I could freeze time
+= freezeprank|750|Firas playing frozen
+S 2:85 exactly in the same position
+P 2:89 Firas was playing to her paranoia
+P 2:94 she saw Firas, once again frozen
+R 14a:115 Her fear for him had frozen him
+= blackhole
+S 2:56 nothing escapes
+S 2:58 devours anything that gets caught in its reach
+S 2:75 without getting trapped in its pull
+S 2:76 I want to know what's inside
+S 2:77 What if you get sucked in
+S 2:79 you are already trapped in one event horizon
+R 2:92 the pull from a black hole
+P 28:141 so dense the air bent going past it
+P 28:157 Singularity
+P 29:113 The corridor was not bleeding in at the edges any more
+= doors|710|The hallway of doors, and the other lives
+S 2:68 All possible things happening all at once
+S 2:71 Not in this timeline
+S 24:17 Blue doors ran down the left wall, red doors down the right
+S 24:35 spread across every possible moment at once
+R 29:75 there was a corridor with doors in it
+P 29:119 The doors were lives
+R 30:115 a corridor with doors down both sides of it
+= watcher|710|The huge thing that watches Ahdia
+S 13:115 Something massive
+S 13:121 I felt like I was being watched. By something huge
+S 24:33 It was too big for the hallway
+P 29:121 Something turned its attention on her
+P 29:123 It had never been human
+R 30:115 a thing at the far end that had turned its attention on her
+P 30:419 Agent Auerbach saw Bellatrix
+P 30:435 she acknowledged Auerbach
+= hallwaysaw
+S 29:127 She had questions, all of them
+S 29:129 nothing in the corridor was going to tell her
+R 30:115 a stranger explained it back to her
+R 30:291 when I went . . . somewhere else
+P 30:425 Made contact with higher-dimensional space
+P 30:427 She saw the hallway
+= coldvoice
+S 24:37 cold and final, and it did not belong to the Seed
+S 24:39 Wake up
+= seedvision
+S 13:113 Something that might have been communication
+S 13:115 A moon forming. Earth, but wrong
+S 13:117 The end of that sentence went somewhere she couldn't follow
+= reddoor
+S 24:7 Wrong direction
+S 24:11 What if you pushed
+S 24:17 she had only ever opened blue
+S 24:25 What if you looked forward instead
+S 24:31 a red door had swung open
+S 24:35 She put her hand out for the red door
+P 24:109 The light through the hospital gown went red
+P 25:27 I'm doing the other thing
+R 26:111 She knew this one now
+P 29:57 It came out of her right palm
+= bluefield
+S 24:11 You only ever pull
+P 29:65 The blue went out behind her
+P 29:67 Both directions at once, through one body
+R 30:51 Using opposing temporal forces
+= slowself
+S 14a:91 asked her own heart, silently and sincerely, to slow down
+S 14a:97 redistributed the crisis and called it a fix
+P 14b:81 asked time to run cold there, and only there
+R 14b:97 selective time dilation
+R 15:157 the trick with her own burning legs
+R 15:277 as the burn in her legs had been on the fire stair
+= shrinkfield|750|Making the field smaller
+S 15:151 burning way more energy than you need
+S 15:273 wastefully wide
+P 15:281 You just cut|
+P 15:283 You just cut your energy usage in half
+= clotheswear
+S 14b:51 Her sleeve cuffs had gone soft and pale
+P 15:173 Normal clothes deteriorate
+= mugback|750|The coffee mug
+S 14a:127 staring at the mug
+P 14b:1 Ahdia came back for it
+= angertrigger|710|Anger starts the freeze, calm ends it
+S 13:171 I had to get angry
+S 13:173 And then calm down to release it
+R 13:203 angry four seconds after the anger arrived
+S 14a:115 panic pulled the same trigger
+P 14a:123 emotion pulls the trigger. Calm releases it
+P 14b:33 Mad pulled the trigger
+R 14b:35 Getting angry on purpose turned out to be the easy half
+P 26:59 Getting angry on purpose used to be work
+= forceamp
+S 13:193 leaping off its chain into a wall
+S 13:197 47 times normal impact force
+S 13:217 it shot across the room like I'd thrown it
+P 14b:49 whatever went in gentle came out enormous
+P 14b:67 It swung like it had taken a full baseball swing
+S 19:25 The girl was marking incision points
+P 19:49 the four touches landed together
+S 26:63 She moved Ogden's forearm gently
+P 26:67 made a sound like a filing cabinet coming off a truck
+= fortyseven|750|The number 47
+S 13:105 47-meter radius
+R 13:147 47 minutes, 18 seconds
+R 13:197 1:47
+R 14b:103 12 to 47 years
+R 14b:123 applied 47 times
+R 15:79 forty-seven slides
+R 19:135 47%
+R 21:127 47 Confirmed Interventions
+R 21:135 read 47
+R 30:263 Forty-seven minutes ago
+R 30:383 Forty-seven seconds
+P 30:389 Forty-seven
+P 30:395 Forty-seven was our best integration
+= assetthreat|750|"An asset or a threat"
+S 13:153 if you were an asset or a threat
+P 13:241 Asset or threat
+P 13:243 depends on what you do next
+R 19:101 extract the asset
+R 19:103 is a person
+= ownfuneral|750|Ahdia's own funeral
+S 13:7 her own funeral was probably still in session
+P 13:223 the second funeral
+= acunit|750|The three-thousand-dollar air conditioner
+S 13:5 something large and humming
+P 13:7 the three grand it cost to replace
+R 13:229 three-thousand-dollar hum
+= macksmile|750|Mack's almost-smile
+S 13:51 Mack's mouth moved a quarter of an inch
+P 13:137 almost-smile made a second appearance
+= colderhour|750|"Some colder hour"
+S 13:29 some colder hour with the TV on
+P 13:107 would need a colder hour
+= jumpsick|750|Translocation makes people throw up
+S 13:3 threw up
+S 13:11 It doesn't improve with repetition
+R 14a:19 if I throw up on your fancy facility floor
+P 14a:33 The second trip was worse
+P 14a:35 watch her own reflection throw up
+P 14a:37 Protocol Sigma
+P 19:119 threw up twice, while above her a man said something calm about protocols
+= bettercoffee|750|"Better coffee"
+S 13:39 It's terrible
+S 14a:9 Better coffee
+P 14a:47 Better is relative
+= trekapology|750|Star Trek lied
+S 13:1 Star Trek had lied
+P 14a:33 Star Trek still owed her an apology
+= unmovingseed|710|Temporalists stuck in "The Unmoving"
+S 13:139 The Unmoving
+R 14b:27 This one might never end at all
+= temporalistlore
+S 13:123 Previous Temporalists took decades
+S 13:127 We thought the lineage was extinct
+R 14b:103 Average development time
+R 15:131 studying Temporalists for decades
+R 23:107 Another Temporalist
+= heartzero|710|Ahdia walked with no heartbeat
+S 13:105 heart rate zero
+R 13:107 She had walked around clinically dead
+= lipsmoving|710|What Ahdia said on the dock
+S 13:141 lips moving around something no sensor had caught
+= ambushreplay
+S 13:201 Then the police ambush happened
+S 13:247 That's when we knew for certain
+R 14a:57 Before the ambush makes sense
+P 14b:109 three gray miniatures of one long night
+P 14b:113 In one feed a police dog hung mid-lunge
+R 24:15 the ambush with its bullets parked in the air
+= plankback|750|The wooden plank
+S 6:9 an old broken piece of wood
+P 13:79 a wooden plank held like a sword
+P 13:83 a wooden plank
+= cadenswatch
+S 12:147 It had hung in the warehouse smoke
+P 13:17 You've been watching me
+P 13:63 It was the same one
+P 13:67 tracking you since the warehouse
+P 13:73 We've been watching since the beginning
+R 15:179 extrapolated her dimensions from surveillance footage
+R 17:19 surveillance drones detected
+R 30:103 FAERIS tracking me anyway
+R 30:105 no reason to monitor you anymore
+= bigmission
+S 14b:223 the next cataclysm
+S 14b:229 whatever cosmic threat is coming
+S 16:163 Something big was coming
+S 16:167 The dread kept its seat
+S 19:163 Things that would make Kain look like a playground bully
+S 20:113 Things we can't stop
+R 30:337 cosmic entities and things we don't have names for yet
+= joincadens
+S 13:61 Then we'll discuss what happens next
+S 13:243 depends on what you do next
+S 14b:105 decide you were worth recruiting
+S 14b:219 In exchange, we give you every resource we have
+S 14b:237 I have conditions
+P 15:29 We'll provide support
+S 30:89 It's yours if you want it
+P 30:99 I'm ready to go back to my life
+= deal
+S 14b:237 I have conditions
+S 15:15 help you maintain a deception
+S 15:29 They maintain belief in their capabilities
+S 16:9 Teach the squad its triggers
+P 16:33 You create the time bubble
+P 16:145 Full combat application successful
+R 20:161 Help us long enough for FAERIS to learn
+= auerbach
+S 15:309 AUERBACH
+S 15:313 The word meant nothing she could trace
+R 30:87 the name they had issued her
+R 30:419 Agent Auerbach
+= ryuheart
+S 15:181 a point slightly to the left of her
+S 15:191 I can see your heart rate went up
+S 15:247 Just for dinner
+= dominomask|750|The domino mask
+S 15:261 It was a black domino
+P 19:21 a black domino mask hanging off one corner of her face
+= arryu|750|Ryu's copy inside the visor
+S 15:221 a cybernetic mapping of my brain
+S 15:237 you'll never be alone during operations
+= panicwatch
+S 15:249 This is your panic button
+= ryudocs|750|Ryu documents it
+S 16:89 holding her biometrics on his center screen for days
+S 16:123 Then I'll document what happens
+P 16:147 Then he opened the assessment file
+P 16:149 He only documented
+= commcenter
+S 14b:63 The community center said “nonprofit”
+S 16:9 a raid on a community center
+P 16:41 the payoff arrived at the community center
+P 16:141 zip-tied in a neat row on the gym mats
+= trap
+S 17:135 I want her to make a choice
+S 17:145 Set the trap
+S 17:241 Then we set the trap
+S 17:245 Carter gets to watch her team fall apart
+S 17:309 Your trap will be ready
+S 18:3 Minimal security. Window's tight
+S 18:7 nobody in the room asked twice
+S 18:9 No vehicles in the lot yet
+S 18:53 empty had stopped feeling early
+S 18:55 Warehouse is empty
+R 18:57 Three heat signatures, and nobody home
+P 18:63 It had been an invitation
+P 18:113 I'll draw him off
+= whitfordhunt
+S 14b:211 Chief Whitford is still hunting your brother's team
+S 14b:223 Stop Whitford from weaponizing the police
+S 17:67 My officers look like fools
+P 18:65 You are surrounded
+= vulndoc
+S 17:81 VULNERABILITIES
+P 18:73 Then her goggles died
+P 18:151 the moment the EMP hit
+= heartuse
+S 17:167 What did you have in mind
+S 17:221 if their solutions still work
+S 17:229 strong enough to stop enhanced individuals
+S 17:287 you will have what you need
+P 18:93 Seven feet of armored figure
+P 18:157 The kind that matters
+= fragments4
+S 17:233 We're going to match them
+S 23:201 four men in torn CCPD uniforms, seven feet each
+P 27:25 The light came up out of Ogden first
+P 27:29 He had cut the Heart and distributed the fragments himself
+P 27:51 how to reclaim those fragments
+R 28:69 You fed me. Made me whole
+= kainheart
+S 21:175 a shape in the middle of it putting out warmth
+S 21:257 I can feel it
+S 22:49 came down starred across one corner
+S 22:59 It was the plinth between the bookcases
+S 22:61 Tess read that as a rich man taking inventory
+S 22:77 went on looking at the plinth
+S 22:89 his face turned up into the light
+S 22:95 the light had changed color
+R 22:167 Space folding, run backward
+P 22:171 The Heart sat sunk in the middle of his chest
+P 23:41 He used the Tamois Heart
+= kaingod
+S 21:237 making me a god
+S 21:245 Distributed to whoever I choose
+S 21:247 He wanted to be the supplier
+R 23:73 told him it would make him a god
+R 23:119 fight a temporal god
+P 23:201 Kain stood twenty feet in the middle of Main Street
+= kainclock
+S 23:41 he'll either die or become something worse
+S 23:45 A monster with a grudge
+S 23:87 He's dying. Fast
+S 23:91 the Heart will consume what's left
+S 23:95 A twenty-foot monster that won't stop
+R 27:53 taking its fee out of the muscle nearest it
+P 28:129 everything traveling toward the Heart
+P 28:141 Then there was no body at all
+= kainhunt
+S 5:14 shoving a man out
+S 14b:223 stop Kain from acquiring more artifacts
+S 17:175 twenty-three of them
+R 21:181 a collection on shelves
+P 21:255 The artifact from the museum
+= jericho_rescue
+S 5:14 They threw him into the truck and drove off
+S 5:32 a trembling
+S 17:169 Get Dr. Jericho from holding
+S 17:173 Two guards brought Jericho in
+S 21:15 Firas suggested we rescue Dr. Jericho
+S 21:27 Service entrance here, kitchen access
+S 21:147 We're looking for Dr. Jericho
+R 21:183 No Jericho
+P 21:229 Dr. Jericho, take a break
+P 21:263 we're taking Jericho and all this research
+P 22:85 took her and Jericho three blocks east
+P 22:141 Unconscious but breathing
+= clementcover|750|Leah's cover as Sophie Clement
+S 21:147 Sophie Clement, wealthy French donor
+S 21:211 He's fishing
+P 21:213 I prefer to stay in Paris
+= tacticalslit|750|The slit in the red dress
+S 21:47 I'm picking the dress
+S 21:57 a slit that was clearly a tactical decision
+P 22:19 She had told them the slit was a tactical decision
+= breakhishand|750|"If he touches me"
+S 21:47 if he touches me, I'm breaking his hand
+R 21:215 He put a hand on the small of her back
+P 21:253 She had his wrist behind his shoulder blade
+= hotbait|750|"Hot bait"
+S 21:65 You look like hot bait
+P 21:141 Hot bait
+= loadout|750|The gear hidden in the catering
+S 21:159 Smoke grenades in the champagne ice bucket
+P 21:255 Drives came out of the bread basket
+P 21:263 kneeling to run the zip ties
+P 22:17 Victor tipped the champagne bucket
+= clonerfail|750|The badge cloner
+S 21:165 Should open most of the electronic locks
+S 21:169 If there's biometric locks too
+P 21:171 The door did not move
+= jinxit|750|"You'll jinx it"
+S 21:155 easier than expected
+S 21:157 You'll jinx it
+P 21:287 Both office doors opened at once
+= alarmplate|750|The alarm plate under Kain's heel
+S 21:273 eight went busy at once
+P 21:279 His heel was still on it
+= payroll
+S 15:5 Kain in bed with all of it
+S 17:13 still a serviceable asset
+P 21:271 the police chief is on your payroll
+R 22:177 The cops who work for him
+= policeproof
+S 21:271 the police chief is on your payroll
+R 30:151 We have the proof to expose the cops
+R 30:161 When we expose the Police Chief
+= kainpacback|750|The donation to Kain's PAC
+S 21:147 had cost a donation to Kain's PAC
+P 30:153 has filed a lawsuit against the money we paid to the Kain PAC
+R 30:163 It'll connect to the PAC
+= galasetup
+S 1:31 A nearby benefit event is just ending
+S 1:33 Some charity gala for the rich
+= painting
+S 21:223 a long bright tear opened in the sky above it
+= copybar|750|The copy bar
+S 22:13 the copy bar sat at thirty seconds
+R 22:33 the bar moved a little
+R 22:61 which said eleven seconds
+P 22:101 Downloaded
+= tessexit|750|Tess's bad exit plan
+S 22:13 She had one and it was bad
+P 22:93 Eleven
+= kainchairback|750|Kain tied in the chair
+S 21:269 Victor pulled the last tie tight
+S 22:7 wrists zip-tied and turning slowly
+S 22:77 He got a knife under the ties
+P 22:95 lay on its side and empty, the ties cut through
+= darkdrill|750|Drills in the dark
+S 1:26 Doing this blindfolded
+S 9:17 the group sessions in the dark
+P 7:63 with their training
+P 18:71 a thousand hours of dark gym
+P 22:25 somebody standing at the mats saying do it again, softer
+P 22:31 in the smoke it looked no different
+R 22:55 Firas built this
+= unpowered
+S 18:85 You don't need them. You're trained
+S 21:131 a power they could not use anymore
+S 22:33 They were holding without her
+P 22:43 And they kept winning
+P 22:45 went on taking the office apart at the same rate
+R 23:219 We've been without powers before
+P 25:73 You've been doing this with no powers at all
+R 30:293 you guys are real, genuine heroes
+= gloomname
+S 22:185 she decided she wanted a different one
+= rutherisback
+S 18:127 Alone then at the edge of the water
+S 21:5 Since Gale disappeared
+S 21:13 nothing since the docks
+R 22:67 Gale
+R 22:71 Nobody had known where she was since the water
+P 22:183 Ruth said in her ear
+P 22:191 Ruth stood at the top of it in full tactical gear
+= warrant
+S 17:135 Make it public enough that CADENS can't intervene
+S 23:203 Waiting on clearance from
+R 23:211 nobody ever asked them for clearance
+R 23:227 Not waiting for authorization
+P 28:101 Overseer wanted authorization before engaging
+P 28:103 We stopped waiting
+P 30:259 The authorization that never came
+P 30:263 Fourteen hours after the event concluded
+R 30:361 wait for the right signature
+= mackoverride|750|Mack will not wait
+S 23:205 Override that
+P 28:89 Target is down
+P 28:107 Some things are more important than careers
+= liebroken
+S 19:195 You want me to manage the lie
+S 19:197 Manage the transition
+S 23:25 The sentence had no pronoun in it
+S 23:133 you're not telling us because they asked you not to
+S 23:139 It was the worst answer available and the only honest one
+P 25:41 You knew about her
+P 25:45 You've been working with CADENS
+P 25:51 How long have you been lying to us
+P 25:79 We trusted you
+R 25:83 you've been keeping a lot of secrets
+= liaison
+S 19:193 Be our liaison—they trust you
+P 22:191 Ruth stood at the top of it in full tactical gear
+P 25:45 You've been working with CADENS
+= wrongnumber|750|Ruth lets the wrong number stand
+S 25:53 two weeks ago? Maybe three
+S 25:55 She let the wrong number lie where it fell
+= hiddendose
+S 24:141 nothing went in
+P 29:103 the one she had faked
+R 29:107 the injector sat in a hand
+P 29:141 his thumb still on the plunger
+= eighthlie
+S 24:141 Her fist took it under the gown
+S 24:143 Did it work
+P 30:217 She lied to us
+P 30:219 The one she told you she'd completed
+P 30:221 She didn't take it
+= teachworth
+S 13:227 I wanted to not be useless
+S 19:85 might as well be useful while
+S 20:215 useful instead of worthy
+S 20:265 Not because you're useful
+S 20:271 Then I'll teach you
+P 29:149 nobody had asked her first
+P 30:293 you're the only family I have
+= faerislearn
+S 13:71 Among other things
+S 19:167 FAERIS drones are learning
+S 20:117 We hope FAERIS learns fast enough
+S 20:133 The drone did that by itself
+S 20:137 They're developing the capability independently
+S 20:143 the team won't lose their powers
+S 20:153 developing beyond it
+R 20:161 Help us long enough for FAERIS to learn
+R 23:29 the drones will resume operations
+= faerisaware
+S 14b:123 It paused, for effect or for math
+S 20:147 They're becoming sentient
+S 20:149 We don't use that word. Not yet
+S 20:169 stopped facing the observation window
+S 20:173 That level of environmental awareness
+R 25:3 It crossed the intersection and did not leave
+= missile
+S 28:77 Then the sky screamed
+P 28:79 It went into Kain's chest
+= powersingularity
+S 28:129 like a heartbeat, coming up through her tailbone
+S 28:141 a point turning two feet above the crater floor
+P 28:153 Then it pulled
+P 29:179 then it was not there
+= bank
+S 28:165 past it, at the bank
+S 28:167 It was leaning
+S 28:169 It was going to come down
+R 29:1 The bank leaned another degree
+R 29:19 The rest of it went under the bank
+P 29:183 The bank groaned. It held
+= chain|710|The squad pulls Ahdia back
+S 29:43 To cross the last of that ground
+P 29:145 Ruth had both hands locked on the arm
+P 29:147 All of them hauling
+R 30:55 They formed the chain
+R 30:177 You organized the chain
+R 30:291 Formed that chain and hauled me out
+= kainlie
+S 30:245 attempt by criminal elements to impersonate me
+S 30:247 Claims the entity at the singularity was a lookalike
+S 30:253 he has lawyers
+R 30:367 I was nowhere near downtown during this tragic incident
+R 30:371 attempt by criminal elements to impersonate me
+R 30:373 get to the bottom of this terrorist attack
+= kainclones
+S 28:97 Kain is dead
+S 30:159 Kain is no worse off than before
+S 30:245 I was, thankfully, nowhere near downtown at the time
+P 30:387 Himself at forty, at fifty
+P 30:389 An acceptable loss
+P 30:401 That's the point of redundancy
+= kainseed
+S 5:31 What's Harding Kain doing in the docks
+S 5:32 some muscle heads wheel in a box
+S 6:40 the word “TRIOMF” emblazoned below it
+S 14b:185 We don't know how Kain acquired the Seed
+R 17:281 You wish to hold the Seed again
+R 30:449 You lost the Seed
+= seed
+S 5:32 I can't describe what I saw
+S 5:34 I could see all sides of it
+S 5:36 going in and out of itself
+S 5:78 an object in four dimensions
+S 6:35 Until she saw the four-dimensional object for her own
+S 7:5 Until she saw a mystical object
+P 13:109 The thing that refused to be three-dimensional
+= pranktheory|750|Ahdia thinks it is a prank
+S 5:78 an elaborate prank he was pulling
+S 6:6 definitely not four-dimensional objects
+S 6:35 the elaboration of the prank
+S 7:5 part of the ploy
+P 7:25 I'm . . . shot
+= callersecret
+S 17:249 the one with no line into the building
+S 17:251 like someone who had learned English as a technical specification
+S 17:261 made behind a steel door in a room that recorded nothing
+S 17:267 His civilization. He let the phrasing go past
+S 17:271 I am offering partnership
+S 17:289 As you specified
+S 17:301 He had not asked the question she was answering
+S 17:311 usable, until the terms arrived
+P 30:391 a woman's voice said
+P 30:393 the proportions of her a degree off
+= callerkill|710|The caller wants the squad gone
+S 17:275 The subjects eliminated. Permanently
+S 17:305 I know they must be removed
+S 17:309 The subjects will be eliminated
+R 18:135 You should have stayed in the ER
+R 30:445 The plan was always to eliminate her
+= secdef
+S 17:57 the Secretary had wanted it carried
+R 28:103 SecDef wanted contingencies
+= overseer
+S 17:39 Codename: Overseer
+S 17:41 A person above the Secretary of Defense, with no name
+P 19:127 Director Overseer Bourn
+= craftback|750|The invisible craft
+S 22:191 something the size of a bus stopped being invisible
+S 30:325 forty feet of nothing hummed
+R 30:353 a machine that belonged to nobody hummed on a roof
+P 30:359 a machine she had taken out of a hangar
+= suitsback|750|The CADENS suits
+S 23:183 Matte black armor cut to measurements
+S 30:129 The armored cases had gone back down the elevator
+S 30:131 I wish they let us keep the suits
+P 30:325 the same suits that had come off them
+= duffelstay|750|Ahdia's packed bag
+S 30:193 There was a duffel bag on the floor at her feet
+R 30:285 The duffel stayed by the door a long while
+P 30:293 you're the only family I have
+= girlplan
+S 30:439 her death might have consequences we can't predict
+S 30:443 it had a line through it as of yesterday afternoon
+S 30:445 The plan was always to eliminate her
+S 30:447 Plans change
+= notdone
+S 30:449 Ask yourself why
+S 30:451 She isn't done with you
+= seeddormant
+S 30:91 The Seed's dormant. Maybe permanently
+R 30:429 The Seed was dormant, we made sure
+R 30:445 once the Seed went dormant
+= moreshearts
+S 30:413 We have three more in storage
+= couchlife|750|Ahdia and the couch
+S 3:8 endless hours of TV and ordering in
+R 5:63 sitting in your penthouse all day every day
+R 12:129 sit in that penthouse watching TV
+R 14a:63 Home meant the couch
+R 20:227 I watch TV twelve hours a day
+R 29:119 an apartment she never left, a couch, a television
+R 30:99 The couch has been booty calling me
+P 30:293 You inspired me to get off the couch
+= tucker|750|Carl Tucker Tonight
+S 1:6 welcome to Carl Tucker Tonight
+R 9:8 welcome to Carl Tucker Tonight
+R 30:125 Welcome to Carl Tucker Tonight
+P 30:127 Ruth reached over and killed the sound
+= ringtone|750|The annoying ringtone
+S 3:5 the most annoying ringtone
+P 5:76 that annoying ringtone she set to wake herself up
+= engineerlife|750|The lives they would have had
+S 3:8 encouraged her toward a career in engineering
+P 5:75 She would have been an engineer
+= teenskids|750|The teenagers in Kain's hand
+S 24:163 the teenagers it had caught
+P 26:13 The two kids were out of the intersection
+R 26:71 the fist that had been full of teenagers
+= philipsgunback|750|Philips's gun
+S 26:21 drifted casually to rest near his holster
+S 26:79 with his sidearm out
+S 26:85 put the empty weapon back into his hand
+P 26:87 Click. Click
+= fifteensec|750|"A really bad fifteen seconds"
+S 26:55 you're about to have a really bad fifteen seconds
+P 26:67 Four very large men ran into each other
+= hadenough|750|"You had enough?"
+S 26:97 Not so clever now
+S 26:107 you . . . had . . . enough
+P 26:109 The sedan jumped a ramp from broken asphalt and crushed into him
+= wekilledthem|710|"We killed them"
+S 27:21 They were taking people down rather than killing them
+S 27:41 We killed them
+R 28:3 Somebody in the ring had said we killed them
+= readydesk

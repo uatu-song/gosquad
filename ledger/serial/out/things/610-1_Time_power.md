@@ -96,8 +96,8 @@ Abilities: powers. Named code in the ledgers: MEC-TIME-POWER, THR-AHDIA-LEARNING
 | 610-1.1.14b.310.017 | 14b:33 | "Mad pulled the trigger. Calm released it" |  |
 | 610-1.1.14b.310.018 | 14b:155 | costs her each time |  |
 | 610-1.1.14b.310.019 | 14b:159 | permanent depletion |  |
-| 610-1.1.14b.310.020 | 14b:193 | finite source |  |
-| 610-1.1.14b.310.021 | 14b:197 | four more such nights would kill her |  |
+| 610-1.1.14b.310.020 | 14b:191 | finite source |  |
+| 610-1.1.14b.310.021 | 14b:195 | four more such nights would kill her |  |
 | 610-1.1.15.310.022 | 15:123 | each use converts tissue |  |
 | 610-1.1.15.310.023 | 15:151 | inefficient, wrecks the engine |  |
 | 610-1.1.15.310.024 | 15:155 | instinct is not efficient |  |

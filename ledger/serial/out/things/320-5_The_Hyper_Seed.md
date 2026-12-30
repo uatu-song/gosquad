@@ -4,7 +4,7 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 38 |
+| 110 Named | 39 |
 | 200 Fact | 13 |
 | 210 Looks | 7 |
 | 310 Ability limit | 2 |
@@ -15,7 +15,7 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 
 ## 110 Named
 
-13:1, 13:27, 13:53, 14a:91, 14b:11, 14b:151, 14b:177, 14b:197, 15:91, 15:115, 15:125, 15:127, 15:147, 16:5, 16:163, 17:281, 20:29, 20:63, 20:281, 24:5, 24:37, 24:109, 24:111, 24:155, 24:161, 26:43, 28:15, 28:75, 29:69, 29:83, 29:89, 30:19, 30:75, 30:91, 30:281, 30:429, 30:445, 30:449
+13:1, 13:27, 13:53, 14a:91, 14b:11, 14b:151, 14b:177, 14b:185, 14b:195, 15:91, 15:115, 15:125, 15:127, 15:147, 16:5, 16:163, 17:281, 20:29, 20:63, 20:281, 24:5, 24:37, 24:109, 24:111, 24:155, 24:161, 26:43, 28:15, 28:75, 29:69, 29:83, 29:89, 30:19, 30:75, 30:91, 30:281, 30:429, 30:445, 30:449
 
 ## 200 Fact
 
@@ -28,7 +28,7 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 | 320-5.1.14a.200.005 | 14a:91 | a cold spot in her chest |  |
 | 320-5.1.14b.200.006 | 14b:11 | a cold ember under the wound |  |
 | 320-5.1.14b.200.007 | 14b:151 | cold in use, takes something after |  |
-| 320-5.1.14b.200.008 | 14b:197 | replaced half her life force |  |
+| 320-5.1.14b.200.008 | 14b:195 | replaced half her life force |  |
 | 320-5.1.15.200.009 | 15:115 | wired into her heart, nerves and skeleton |  |
 | 320-5.1.16.200.010 | 16:5 | cold, never warms |  |
 | 320-5.1.16.200.011 | 16:163 | colder, heavier |  |
@@ -80,7 +80,7 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 | 320-5.1.13.610.007 | 13:123 |  |  |
 | 320-5.1.14a.610.008 | 14a:115 | patient, waiting |  |
 | 320-5.1.14b.610.009 | 14b:103 |  |  |
-| 320-5.1.14b.610.010 | 14b:187 |  |  |
+| 320-5.1.14b.610.010 | 14b:185 |  |  |
 | 320-5.1.15.610.011 | 15:235 | in her chest |  |
 | 320-5.1.17.610.012 | 17:281 | what Kain wants |  |
 | 320-5.1.19.610.013 | 19:161 |  |  |

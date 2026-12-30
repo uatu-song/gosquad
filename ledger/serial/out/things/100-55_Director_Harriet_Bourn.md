@@ -5,11 +5,11 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Concept | Book 1 count |
 |---|---|
 | 100 On the page | 11 |
-| 110 Named | 121 |
+| 110 Named | 120 |
 | 200 Fact | 10 |
 | 210 Looks | 10 |
 | 240 Mind | 6 |
-| 400 Speaks | 164 |
+| 400 Speaks | 163 |
 | 500 Relationship | 9 |
 | 600 Acts | 127 |
 | 610 Used | 9 |
@@ -25,7 +25,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-55.1.13.100.001 | 13:9 | lines 9 to 247 |  |
 | 100-55.1.14a.100.002 | 14a:1 | lines 1 to 29 |  |
 | 100-55.1.14a.100.003 | 14a:33 | lines 33 to 81 |  |
-| 100-55.1.14b.100.004 | 14b:95 | lines 95 to 239 |  |
+| 100-55.1.14b.100.004 | 14b:95 | lines 95 to 237 |  |
 | 100-55.1.15.100.005 | 15:1 | lines 1 to 37 |  |
 | 100-55.1.15.100.006 | 15:41 | lines 41 to 85 |  |
 | 100-55.1.19.100.007 | 19:121 | lines 121 to 203 |  |
@@ -36,7 +36,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 ## 110 Named
 
-13:15, 13:31, 13:35, 13:43, 13:53, 13:63, 13:67, 13:73, 13:77, 13:85, 13:89, 13:99, 13:103, 13:113, 13:123, 13:125, 13:139, 13:153, 13:161, 13:169, 13:173, 13:185, 13:191, 13:195, 13:201, 13:207, 13:219, 13:231, 13:239, 13:243, 13:247, 14a:3, 14a:15, 14a:17, 14a:27, 14a:43, 14a:47, 14a:57, 14a:75, 14a:81, 14b:101, 14b:105, 14b:111, 14b:117, 14b:135, 14b:141, 14b:149, 14b:157, 14b:169, 14b:173, 14b:179, 14b:185, 14b:187, 14b:191, 14b:203, 14b:207, 14b:213, 14b:217, 14b:221, 14b:225, 14b:231, 15:1, 15:7, 15:15, 15:25, 15:29, 15:37, 15:43, 15:49, 15:57, 15:59, 15:67, 15:69, 15:81, 15:85, 15:249, 15:311, 15:313, 17:39, 17:59, 17:79, 19:127, 19:143, 19:157, 19:163, 19:173, 20:161, 23:161, 23:165, 23:169, 23:175, 23:183, 23:199, 23:217, 23:221, 23:233, 23:237, 24:95, 24:97, 24:105, 24:137, 24:147, 24:157, 28:87, 28:101, 30:15, 30:29, 30:41, 30:49, 30:57, 30:77, 30:85, 30:89, 30:107, 30:113, 30:119, 30:199, 30:205, 30:211, 30:235, 30:263
+13:15, 13:31, 13:35, 13:43, 13:53, 13:63, 13:67, 13:73, 13:77, 13:85, 13:89, 13:99, 13:103, 13:113, 13:123, 13:125, 13:139, 13:153, 13:161, 13:169, 13:173, 13:185, 13:191, 13:195, 13:201, 13:207, 13:219, 13:231, 13:239, 13:243, 13:247, 14a:3, 14a:15, 14a:17, 14a:27, 14a:43, 14a:47, 14a:57, 14a:75, 14a:81, 14b:101, 14b:105, 14b:111, 14b:117, 14b:135, 14b:141, 14b:149, 14b:157, 14b:169, 14b:173, 14b:179, 14b:185, 14b:189, 14b:201, 14b:205, 14b:211, 14b:215, 14b:219, 14b:223, 14b:229, 15:1, 15:7, 15:15, 15:25, 15:29, 15:37, 15:43, 15:49, 15:57, 15:59, 15:67, 15:69, 15:81, 15:85, 15:249, 15:311, 15:313, 17:39, 17:59, 17:79, 19:127, 19:143, 19:157, 19:163, 19:173, 20:161, 23:161, 23:165, 23:169, 23:175, 23:183, 23:199, 23:217, 23:221, 23:233, 23:237, 24:95, 24:97, 24:105, 24:137, 24:147, 24:157, 28:87, 28:101, 30:15, 30:29, 30:41, 30:49, 30:57, 30:77, 30:85, 30:89, 30:107, 30:113, 30:119, 30:199, 30:205, 30:211, 30:235, 30:263
 
 ## 200 Fact
 
@@ -45,8 +45,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-55.1.13.200.001 | 13:9 | past fifty-five |  |
 | 100-55.1.13.200.002 | 13:15 | Director of CADENS |  |
 | 100-55.1.13.200.003 | 13:119 | seed is an interdimensional artifact |  |
-| 100-55.1.14b.200.004 | 14b:187 | doesn't know how Kain got it |  |
-| 100-55.1.14b.200.005 | 14b:225 | cares only about the next cataclysm |  |
+| 100-55.1.14b.200.004 | 14b:185 | doesn't know how Kain got the Seed | Kain has the Hyper Seed |
+| 100-55.1.14b.200.005 | 14b:223 | cares only about the next cataclysm |  |
 | 100-55.1.15.200.006 | 15:7 | aware and unmoved | CADENS |
 | 100-55.1.15.200.007 | 15:25 | thinks in strategic assets |  |
 | 100-55.1.15.200.008 | 15:49 | holds beliefs like spare batteries |  |
@@ -73,7 +73,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-55.1.14a.240.001 | 14a:81 | awe in a flat voice |  |
-| 100-55.1.14b.240.002 | 14b:207 | edge, then gone |  |
+| 100-55.1.14b.240.002 | 14b:205 | edge, then gone |  |
 | 100-55.1.19.240.003 | 19:203 | unreadable |  |
 | 100-55.1.23.240.004 | 23:237 | alone |  |
 | 100-55.1.24.240.005 | 24:107 | turns |  |
@@ -148,105 +148,104 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-55.1.14b.400.063 | 14b:173 | You were regressing, |  |
 | 100-55.1.14b.400.064 | 14b:179 | Your parents, |  |
 | 100-55.1.14b.400.065 | 14b:185 | Montana wasn't an accident, |  |
-| 100-55.1.14b.400.066 | 14b:187 | We don't know how he acquired it. But we'd been tracking him for month |  |
-| 100-55.1.14b.400.067 | 14b:193 | Our analysis suggests you're running on a finite energy source, |  |
-| 100-55.1.14b.400.068 | 14b:197 | The Hyper Seed bonding replaced approximately half your life force wit |  |
-| 100-55.1.14b.400.069 | 14b:203 | But we need your cooperation. We need you to work with us, not hide fr |  |
-| 100-55.1.14b.400.070 | 14b:207 | Trust the organization that knew you were at critical energy expenditu |  |
-| 100-55.1.14b.400.071 | 14b:213 | First, we want you to stop killing yourself. Second, we want you to le |  |
-| 100-55.1.14b.400.072 | 14b:217 | Exactly the right amount of pressure, |  |
-| 100-55.1.14b.400.073 | 14b:221 | Training. Research. Mission support. |  |
-| 100-55.1.14b.400.074 | 14b:225 | We want you to stop Kain from acquiring more artifacts. Stop Whitford  |  |
-| 100-55.1.14b.400.075 | 14b:231 | We keep monitoring, |  |
-| 100-55.1.15.400.076 | 15:1 | What conditions? |  |
-| 100-55.1.15.400.077 | 15:7 | We're aware of the sociopolitical climate, |  |
-| 100-55.1.15.400.078 | 15:11 | They've become symbols. |  |
-| 100-55.1.15.400.079 | 15:15 | You want us to help you maintain a deception so a handful of parkour v |  |
-| 100-55.1.15.400.080 | 15:19 | And you believe this matters. |  |
-| 100-55.1.15.400.081 | 15:25 | The sociopolitical stability of authoritarian regimes, |  |
-| 100-55.1.15.400.082 | 15:29 | We'll provide support, |  |
-| 100-55.1.15.400.083 | 15:37 | Which brings us to our research division, |  |
-| 100-55.1.15.400.084 | 15:43 | Currently? 247 active monitoring sites, |  |
-| 100-55.1.15.400.085 | 15:47 | Unknown. Working theory: dimensional barriers strengthened after atmos |  |
-| 100-55.1.15.400.086 | 15:59 | Dr. Ryu, |  |
-| 100-55.1.15.400.087 | 15:69 | Dr. Ryu will be your handler, |  |
-| 100-55.1.15.400.088 | 15:77 | Dr. Ryu has been monitoring your power usage since the warehouse incid |  |
-| 100-55.1.15.400.089 | 15:81 | We'll skip the presentation, |  |
-| 100-55.1.19.400.090 | 19:123 | She's dying. But you already knew that. |  |
-| 100-55.1.19.400.091 | 19:127 | Director Overseer Bourn. CADENS. And you're Dr. Ruth Carter—emergency  |  |
-| 100-55.1.19.400.092 | 19:131 | We need to talk. But first, let's stabilize your friend. |  |
-| 100-55.1.19.400.093 | 19:143 | That's if she stops using her powers completely, |  |
-| 100-55.1.19.400.094 | 19:147 | Weeks. Maybe less. |  |
-| 100-55.1.19.400.095 | 19:151 | Can you un-shoot someone? Put aged cells back together? |  |
-| 100-55.1.19.400.096 | 19:155 | Neither can we. We can only slow it. Make the time she has left . . .  |  |
-| 100-55.1.19.400.097 | 19:157 | Sit, |  |
-| 100-55.1.19.400.098 | 19:163 | You saw what she can do, |  |
-| 100-55.1.19.400.099 | 19:167 | We want to keep her alive long enough to transition the team to truth. |  |
-| 100-55.1.19.400.100 | 19:171 | Months. Maybe a year. If we're lucky. |  |
-| 100-55.1.19.400.101 | 19:173 | Your research, |  |
-| 100-55.1.19.400.102 | 19:177 | You'd have access to our resources. Full lab. Synthesis equipment. Iso |  |
-| 100-55.1.19.400.103 | 19:181 | For two years. Since your first paper. We knew you'd intersect with ou |  |
-| 100-55.1.19.400.104 | 19:185 | We knew you were brilliant. And that brilliance would be needed. |  |
-| 100-55.1.19.400.105 | 19:189 | We just didn't know how. |  |
-| 100-55.1.19.400.106 | 19:193 | Keep her alive as long as possible. Help transition Go Squad to truth  |  |
-| 100-55.1.19.400.107 | 19:197 | Manage the transition. There's a difference. |  |
-| 100-55.1.19.400.108 | 19:201 | Deal. Dr. Ryu will give you the tour. Then we'll discuss terms. |  |
-| 100-55.1.23.400.109 | 23:161 | Ryu says she's awake, |  |
-| 100-55.1.23.400.110 | 23:165 | She knows. |  |
-| 100-55.1.23.400.111 | 23:169 | Ryu estimates days. Maybe a week if we're lucky. The temporal strain o |  |
-| 100-55.1.23.400.112 | 23:173 | And you? |  |
-| 100-55.1.23.400.113 | 23:183 | You've seen what we do. You know what's at stake. |  |
-| 100-55.1.23.400.114 | 23:187 | I'm offering. |  |
-| 100-55.1.23.400.115 | 23:191 | Just like that. What you've seen here stays here. |  |
-| 100-55.1.23.400.116 | 23:195 | Of course. |  |
-| 100-55.1.23.400.117 | 23:217 | You can't, |  |
-| 100-55.1.23.400.118 | 23:221 | This isn't street gangs, |  |
-| 100-55.1.23.400.119 | 23:225 | You're making a mistake. You'll die out there. |  |
-| 100-55.1.23.400.120 | 23:229 | Dr. Carter— |  |
-| 100-55.1.23.400.121 | 23:233 | Ahdia— |  |
-| 100-55.1.24.400.122 | 24:97 | You don't understand, |  |
-| 100-55.1.24.400.123 | 24:105 | We're out of time, |  |
-| 100-55.1.24.400.124 | 24:147 | Is that enough? |  |
-| 100-55.1.24.400.125 | 24:153 | It has to be. |  |
-| 100-55.1.28.400.126 | 28:93 | Confirmed kill? |  |
-| 100-55.1.30.400.127 | 30:31 | Auerbach. Have a seat. |  |
-| 100-55.1.30.400.128 | 30:35 | How are you recovering? |  |
-| 100-55.1.30.400.129 | 30:39 | Good. |  |
-| 100-55.1.30.400.130 | 30:41 | I'm very sorry for your loss. I wanted to make sure I told you that. |  |
-| 100-55.1.30.400.131 | 30:49 | That was quick thinking yesterday, |  |
-| 100-55.1.30.400.132 | 30:51 | Using opposing temporal forces to burn out the Tamois essence while co |  |
-| 100-55.1.30.400.133 | 30:57 | Of course, |  |
-| 100-55.1.30.400.134 | 30:59 | They held their ground against a Terminus-level gravitational anomaly. |  |
-| 100-55.1.30.400.135 | 30:65 | And yet, you let them help. That took guts. Leadership. How did you kn |  |
-| 100-55.1.30.400.136 | 30:71 | Yes, it is. |  |
-| 100-55.1.30.400.137 | 30:77 | That's a hell of a shot in the dark. And your brother— |  |
-| 100-55.1.30.400.138 | 30:89 | It's yours if you want it, |  |
-| 100-55.1.30.400.139 | 30:93 | We don't value that nearly as much as we value what you bring to the t |  |
-| 100-55.1.30.400.140 | 30:101 | Let me know if you ever change your mind. Until then, I trust you can  |  |
-| 100-55.1.30.400.141 | 30:105 | We have no reason to monitor you anymore, Ms. Bacchus. |  |
-| 100-55.1.30.400.142 | 30:111 | One last thing. |  |
-| 100-55.1.30.400.143 | 30:113 | How close did you come to draining all of your life force yesterday? |  |
-| 100-55.1.30.400.144 | 30:119 | Please send in Dr. Ryu, |  |
-| 100-55.1.30.400.145 | 30:199 | Dr. Ryu, come in, |  |
-| 100-55.1.30.400.146 | 30:201 | Are you anxious, doctor? |  |
-| 100-55.1.30.400.147 | 30:205 | It's why I asked, |  |
-| 100-55.1.30.400.148 | 30:209 | No, I understand why you did. |  |
-| 100-55.1.30.400.149 | 30:213 | But we need to discuss what happened with the treatment protocol. |  |
-| 100-55.1.30.400.150 | 30:217 | She lied to us. |  |
-| 100-55.1.30.400.151 | 30:219 | The eighth treatment. The one she told you she'd completed before leav |  |
-| 100-55.1.30.400.152 | 30:225 | Medical analysis confirms she left at approximately one-third cellular |  |
-| 100-55.1.30.400.153 | 30:227 | She walked into a Terminus-level event critically compromised. It's a  |  |
-| 100-55.1.30.400.154 | 30:233 | It was reckless. And effective. |  |
-| 100-55.1.30.400.155 | 30:235 | Which brings me to the second issue. Kain. |  |
-| 100-55.1.30.400.156 | 30:239 | You saw the press conference this morning? |  |
-| 100-55.1.30.400.157 | 30:247 | He's spinning it. Claims the entity at the singularity was a lookalike |  |
-| 100-55.1.30.400.158 | 30:253 | And he has lawyers. And a story that doesn't require the public to bel |  |
-| 100-55.1.30.400.159 | 30:261 | I requested executive clearance to intervene six hours before Auerbach |  |
-| 100-55.1.30.400.160 | 30:263 | Forty-seven minutes ago, |  |
-| 100-55.1.30.400.161 | 30:267 | They wanted plausible deniability. If Auerbach failed, no connection t |  |
-| 100-55.1.30.400.162 | 30:273 | We document everything. We build the file. And we wait. |  |
-| 100-55.1.30.400.163 | 30:277 | For Kain to make a mistake. For the authorization to mean something. F |  |
-| 100-55.1.30.400.164 | 30:281 | In the meantime, we do our job. Monitor cataclysm activity. Track the  |  |
+| 100-55.1.14b.400.066 | 14b:191 | Our analysis suggests you're running on a finite energy source, |  |
+| 100-55.1.14b.400.067 | 14b:195 | The Hyper Seed bonding replaced approximately half your life force wit |  |
+| 100-55.1.14b.400.068 | 14b:201 | But we need your cooperation. We need you to work with us, not hide fr |  |
+| 100-55.1.14b.400.069 | 14b:205 | Trust the organization that knew you were at critical energy expenditu |  |
+| 100-55.1.14b.400.070 | 14b:211 | First, we want you to stop killing yourself. Second, we want you to le |  |
+| 100-55.1.14b.400.071 | 14b:215 | Exactly the right amount of pressure, |  |
+| 100-55.1.14b.400.072 | 14b:219 | Training. Research. Mission support. |  |
+| 100-55.1.14b.400.073 | 14b:223 | We want you to stop Kain from acquiring more artifacts. Stop Whitford  |  |
+| 100-55.1.14b.400.074 | 14b:229 | We keep monitoring, |  |
+| 100-55.1.15.400.075 | 15:1 | What conditions? |  |
+| 100-55.1.15.400.076 | 15:7 | We're aware of the sociopolitical climate, |  |
+| 100-55.1.15.400.077 | 15:11 | They've become symbols. |  |
+| 100-55.1.15.400.078 | 15:15 | You want us to help you maintain a deception so a handful of parkour v |  |
+| 100-55.1.15.400.079 | 15:19 | And you believe this matters. |  |
+| 100-55.1.15.400.080 | 15:25 | The sociopolitical stability of authoritarian regimes, |  |
+| 100-55.1.15.400.081 | 15:29 | We'll provide support, |  |
+| 100-55.1.15.400.082 | 15:37 | Which brings us to our research division, |  |
+| 100-55.1.15.400.083 | 15:43 | Currently? 247 active monitoring sites, |  |
+| 100-55.1.15.400.084 | 15:47 | Unknown. Working theory: dimensional barriers strengthened after atmos |  |
+| 100-55.1.15.400.085 | 15:59 | Dr. Ryu, |  |
+| 100-55.1.15.400.086 | 15:69 | Dr. Ryu will be your handler, |  |
+| 100-55.1.15.400.087 | 15:77 | Dr. Ryu has been monitoring your power usage since the warehouse incid |  |
+| 100-55.1.15.400.088 | 15:81 | We'll skip the presentation, |  |
+| 100-55.1.19.400.089 | 19:123 | She's dying. But you already knew that. |  |
+| 100-55.1.19.400.090 | 19:127 | Director Overseer Bourn. CADENS. And you're Dr. Ruth Carter—emergency  |  |
+| 100-55.1.19.400.091 | 19:131 | We need to talk. But first, let's stabilize your friend. |  |
+| 100-55.1.19.400.092 | 19:143 | That's if she stops using her powers completely, |  |
+| 100-55.1.19.400.093 | 19:147 | Weeks. Maybe less. |  |
+| 100-55.1.19.400.094 | 19:151 | Can you un-shoot someone? Put aged cells back together? |  |
+| 100-55.1.19.400.095 | 19:155 | Neither can we. We can only slow it. Make the time she has left . . .  |  |
+| 100-55.1.19.400.096 | 19:157 | Sit, |  |
+| 100-55.1.19.400.097 | 19:163 | You saw what she can do, |  |
+| 100-55.1.19.400.098 | 19:167 | We want to keep her alive long enough to transition the team to truth. |  |
+| 100-55.1.19.400.099 | 19:171 | Months. Maybe a year. If we're lucky. |  |
+| 100-55.1.19.400.100 | 19:173 | Your research, |  |
+| 100-55.1.19.400.101 | 19:177 | You'd have access to our resources. Full lab. Synthesis equipment. Iso |  |
+| 100-55.1.19.400.102 | 19:181 | For two years. Since your first paper. We knew you'd intersect with ou |  |
+| 100-55.1.19.400.103 | 19:185 | We knew you were brilliant. And that brilliance would be needed. |  |
+| 100-55.1.19.400.104 | 19:189 | We just didn't know how. |  |
+| 100-55.1.19.400.105 | 19:193 | Keep her alive as long as possible. Help transition Go Squad to truth  |  |
+| 100-55.1.19.400.106 | 19:197 | Manage the transition. There's a difference. |  |
+| 100-55.1.19.400.107 | 19:201 | Deal. Dr. Ryu will give you the tour. Then we'll discuss terms. |  |
+| 100-55.1.23.400.108 | 23:161 | Ryu says she's awake, |  |
+| 100-55.1.23.400.109 | 23:165 | She knows. |  |
+| 100-55.1.23.400.110 | 23:169 | Ryu estimates days. Maybe a week if we're lucky. The temporal strain o |  |
+| 100-55.1.23.400.111 | 23:173 | And you? |  |
+| 100-55.1.23.400.112 | 23:183 | You've seen what we do. You know what's at stake. |  |
+| 100-55.1.23.400.113 | 23:187 | I'm offering. |  |
+| 100-55.1.23.400.114 | 23:191 | Just like that. What you've seen here stays here. |  |
+| 100-55.1.23.400.115 | 23:195 | Of course. |  |
+| 100-55.1.23.400.116 | 23:217 | You can't, |  |
+| 100-55.1.23.400.117 | 23:221 | This isn't street gangs, |  |
+| 100-55.1.23.400.118 | 23:225 | You're making a mistake. You'll die out there. |  |
+| 100-55.1.23.400.119 | 23:229 | Dr. Carter— |  |
+| 100-55.1.23.400.120 | 23:233 | Ahdia— |  |
+| 100-55.1.24.400.121 | 24:97 | You don't understand, |  |
+| 100-55.1.24.400.122 | 24:105 | We're out of time, |  |
+| 100-55.1.24.400.123 | 24:147 | Is that enough? |  |
+| 100-55.1.24.400.124 | 24:153 | It has to be. |  |
+| 100-55.1.28.400.125 | 28:93 | Confirmed kill? |  |
+| 100-55.1.30.400.126 | 30:31 | Auerbach. Have a seat. |  |
+| 100-55.1.30.400.127 | 30:35 | How are you recovering? |  |
+| 100-55.1.30.400.128 | 30:39 | Good. |  |
+| 100-55.1.30.400.129 | 30:41 | I'm very sorry for your loss. I wanted to make sure I told you that. |  |
+| 100-55.1.30.400.130 | 30:49 | That was quick thinking yesterday, |  |
+| 100-55.1.30.400.131 | 30:51 | Using opposing temporal forces to burn out the Tamois essence while co |  |
+| 100-55.1.30.400.132 | 30:57 | Of course, |  |
+| 100-55.1.30.400.133 | 30:59 | They held their ground against a Terminus-level gravitational anomaly. |  |
+| 100-55.1.30.400.134 | 30:65 | And yet, you let them help. That took guts. Leadership. How did you kn |  |
+| 100-55.1.30.400.135 | 30:71 | Yes, it is. |  |
+| 100-55.1.30.400.136 | 30:77 | That's a hell of a shot in the dark. And your brother— |  |
+| 100-55.1.30.400.137 | 30:89 | It's yours if you want it, |  |
+| 100-55.1.30.400.138 | 30:93 | We don't value that nearly as much as we value what you bring to the t |  |
+| 100-55.1.30.400.139 | 30:101 | Let me know if you ever change your mind. Until then, I trust you can  |  |
+| 100-55.1.30.400.140 | 30:105 | We have no reason to monitor you anymore, Ms. Bacchus. |  |
+| 100-55.1.30.400.141 | 30:111 | One last thing. |  |
+| 100-55.1.30.400.142 | 30:113 | How close did you come to draining all of your life force yesterday? |  |
+| 100-55.1.30.400.143 | 30:119 | Please send in Dr. Ryu, |  |
+| 100-55.1.30.400.144 | 30:199 | Dr. Ryu, come in, |  |
+| 100-55.1.30.400.145 | 30:201 | Are you anxious, doctor? |  |
+| 100-55.1.30.400.146 | 30:205 | It's why I asked, |  |
+| 100-55.1.30.400.147 | 30:209 | No, I understand why you did. |  |
+| 100-55.1.30.400.148 | 30:213 | But we need to discuss what happened with the treatment protocol. |  |
+| 100-55.1.30.400.149 | 30:217 | She lied to us. |  |
+| 100-55.1.30.400.150 | 30:219 | The eighth treatment. The one she told you she'd completed before leav |  |
+| 100-55.1.30.400.151 | 30:225 | Medical analysis confirms she left at approximately one-third cellular |  |
+| 100-55.1.30.400.152 | 30:227 | She walked into a Terminus-level event critically compromised. It's a  |  |
+| 100-55.1.30.400.153 | 30:233 | It was reckless. And effective. |  |
+| 100-55.1.30.400.154 | 30:235 | Which brings me to the second issue. Kain. |  |
+| 100-55.1.30.400.155 | 30:239 | You saw the press conference this morning? |  |
+| 100-55.1.30.400.156 | 30:247 | He's spinning it. Claims the entity at the singularity was a lookalike |  |
+| 100-55.1.30.400.157 | 30:253 | And he has lawyers. And a story that doesn't require the public to bel |  |
+| 100-55.1.30.400.158 | 30:261 | I requested executive clearance to intervene six hours before Auerbach |  |
+| 100-55.1.30.400.159 | 30:263 | Forty-seven minutes ago, |  |
+| 100-55.1.30.400.160 | 30:267 | They wanted plausible deniability. If Auerbach failed, no connection t |  |
+| 100-55.1.30.400.161 | 30:273 | We document everything. We build the file. And we wait. |  |
+| 100-55.1.30.400.162 | 30:277 | For Kain to make a mistake. For the authorization to mean something. F |  |
+| 100-55.1.30.400.163 | 30:281 | In the meantime, we do our job. Monitor cataclysm activity. Track the  |  |
 
 ## 500 Relationship
 
@@ -254,7 +253,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-55.1.13.500.001 | 13:239 | credits her | Ahdia Bacchus |
 | 100-55.1.14a.500.002 | 14a:15 |  | Ahdia Bacchus |
-| 100-55.1.14b.500.003 | 14b:207 |  | Ahdia Bacchus |
+| 100-55.1.14b.500.003 | 14b:205 |  | Ahdia Bacchus |
 | 100-55.1.15.500.004 | 15:27 |  | Ahdia Bacchus |
 | 100-55.1.15.500.005 | 15:49 |  | Ahdia Bacchus |
 | 100-55.1.15.500.006 | 15:57 |  | Dr. Ryu Matsuda |
@@ -300,12 +299,12 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-55.1.14b.600.032 | 14b:149 | presses |  |
 | 100-55.1.14b.600.033 | 14b:169 | presses her |  |
 | 100-55.1.14b.600.034 | 14b:173 | "You were regressing" |  |
-| 100-55.1.14b.600.035 | 14b:191 | at the window |  |
-| 100-55.1.14b.600.036 | 14b:203 | asks for trust |  |
-| 100-55.1.14b.600.037 | 14b:213 | sets terms |  |
-| 100-55.1.14b.600.038 | 14b:217 | puts the question |  |
-| 100-55.1.14b.600.039 | 14b:221 |  |  |
-| 100-55.1.14b.600.040 | 14b:231 | states the cost |  |
+| 100-55.1.14b.600.035 | 14b:189 | at the window |  |
+| 100-55.1.14b.600.036 | 14b:201 | asks for trust |  |
+| 100-55.1.14b.600.037 | 14b:211 | sets terms |  |
+| 100-55.1.14b.600.038 | 14b:215 | puts the question |  |
+| 100-55.1.14b.600.039 | 14b:219 |  |  |
+| 100-55.1.14b.600.040 | 14b:229 | states the cost |  |
 | 100-55.1.15.600.041 | 15:1 | asks the conditions |  |
 | 100-55.1.15.600.042 | 15:15 | sums up the deception |  |
 | 100-55.1.15.600.043 | 15:19 | asks if it matters |  |
@@ -423,7 +422,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-55.1.14b.620.009 | 14b:111 |  |  |
 | 100-55.1.14b.620.010 | 14b:179 |  |  |
 | 100-55.1.14b.620.011 | 14b:185 |  |  |
-| 100-55.1.14b.620.012 | 14b:197 |  |  |
+| 100-55.1.14b.620.012 | 14b:195 |  |  |
 | 100-55.1.15.620.013 | 15:43 |  |  |
 | 100-55.1.19.620.014 | 19:123 |  |  |
 | 100-55.1.19.620.015 | 19:127 | Ruth's record |  |
@@ -439,7 +438,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-55.1.14a.630.001 | 14a:15 | "what your parents were actually doing in Montana" | The parents worked beside CADENS in Montana |
-| 100-55.1.14b.630.002 | 14b:231 | a cosmic threat is coming |  |
+| 100-55.1.14b.630.002 | 14b:229 | a cosmic threat is coming |  |
 | 100-55.1.19.630.003 | 19:203 | looks at Ahdia and gets nothing from her own reflection |  |
 
 ## 800 Theme
@@ -468,8 +467,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-55.1.14a.860.008 | 14a:47 | Better is relative | Deadpan and dry wit |
 | 100-55.1.14b.860.009 | 14b:141 | do it again | Deadpan and dry wit |
 | 100-55.1.14b.860.010 | 14b:169 | stick your tongue out at your brother | Deadpan and dry wit |
-| 100-55.1.14b.860.011 | 14b:217 | Exactly the right amount of pressure | Deadpan and dry wit |
-| 100-55.1.14b.860.012 | 14b:225 | whatever family drama | Sarcasm |
+| 100-55.1.14b.860.011 | 14b:215 | Exactly the right amount of pressure | Deadpan and dry wit |
+| 100-55.1.14b.860.012 | 14b:223 | whatever family drama | Sarcasm |
 | 100-55.1.15.860.013 | 15:15 | a handful of parkour vigilantes | Deadpan and dry wit |
 | 100-55.1.15.860.014 | 15:25 | sociopolitical stability of authoritarian regimes | Satire (police, media, politics, bureaucracy) |
 | 100-55.1.15.860.015 | 15:81 | We’ll skip the presentation | Deadpan and dry wit |

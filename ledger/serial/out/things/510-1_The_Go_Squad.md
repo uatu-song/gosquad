@@ -136,7 +136,7 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 510-1.1.13.500.012 | 13:189 |  | Ahdia Bacchus |
 | 510-1.1.14b.500.013 | 14b:71 |  | Ahdia Bacchus |
 | 510-1.1.14b.500.014 | 14b:131 |  | Ahdia Bacchus |
-| 510-1.1.14b.500.015 | 14b:233 |  | Ahdia Bacchus |
+| 510-1.1.14b.500.015 | 14b:231 |  | Ahdia Bacchus |
 | 510-1.1.15.500.016 | 15:9 |  | Ahdia Bacchus |
 | 510-1.1.15.500.017 | 15:21 | "It matters to them. That's enough." | Ahdia Bacchus |
 | 510-1.1.16.500.018 | 16:103 | spent it on them | Ahdia Bacchus |
@@ -233,7 +233,7 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 510-1.1.13.610.009 | 13:31 | his team |  |
 | 510-1.1.13.610.010 | 13:97 | in the footage |  |
 | 510-1.1.14b.610.011 | 14b:133 |  |  |
-| 510-1.1.14b.610.012 | 14b:225 | his team |  |
+| 510-1.1.14b.610.012 | 14b:223 | his team |  |
 | 510-1.1.15.610.013 | 15:15 | parkour vigilantes |  |
 | 510-1.1.16.610.014 | 16:163 |  |  |
 | 510-1.1.17.610.015 | 17:51 |  |  |
