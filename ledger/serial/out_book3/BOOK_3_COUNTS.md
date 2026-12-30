@@ -16,12 +16,12 @@
 | 100-1 | Firas Bacchus | 1 |  | 2 |
 | 100-2 | Ruth Carter | 3 | 4 | 4 |
 | 100-12 | Ahdia Bacchus | 19 | 8 | 47 |
-| 100-19 | Tess Whitford | 1 | 2 | 2 |
+| 100-19 | Tess Whitford | 1 | 2 | 3 |
 | 100-20 | Victor Hernandez |  | 2 | 1 |
 | 100-21 | Leah Turner |  | 4 | 2 |
 | 100-23 | Harding Kain | 3 | 2 | 9 |
 | 100-32 | Chief John Whitford |  | 1 |  |
-| 100-66 | Dr. Ryu Matsuda |  | 1 | 6 |
+| 100-66 | Dr. Ryu Matsuda |  | 1 | 7 |
 | 100-P1 | Korede Owolowo |  | 3 | 5 |
 | 100-P2 | Leta Owolowo |  | 7 | 3 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 23 |

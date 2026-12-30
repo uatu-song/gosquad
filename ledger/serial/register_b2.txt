@@ -151,7 +151,7 @@ tesssuspect|710|Suspicion falls on Tess||suspicion/suspects Tess
 drain|730|Ahdia drains whether or not she turns time back||drains regardless
 fearamp|730|Eidolon's fear amplification|MEC-EIDOLON-FEAR|
 # added 2026-12-30 (B-0344 to B-0347, debate beats 1 and 3 reworded)
-tessdrone|210|Tess's own FAERIS drone||Tess's FAERIS/her FAERIS/individual drones
+tessdrone|210|Tess's own FAERIS drone||Tess's FAERIS/her FAERIS/individual drones/Tess hers
 stripes|220|The suit stripes, one colour per member||stripe/stripes
 ahdiarobe|340|Ahdia's bathrobe and slippers||bathrobe
 +ryubadge||||CADENS badge
@@ -281,11 +281,11 @@ faeriswatch|710|Tess's FAERIS keeps watch over Ruth||protecting Ruth/leave Ruth 
 tessfaeris|710|Tess and her FAERIS, a relationship||relationship with her FAERIS/a relationship and not just a tool
 triomfgarage|450|The TRIOMF Security garage||
 noexpose|710|The squad's identity is not to be threatened||threaten the secret identity
-# added 2026-12-30 (B-0465: every FAERIS drone is the one drone)
+# added 2026-12-30 (B-0465, clarified by B-0480: the drones are a flock, each able to be many)
 +faerisaware||||sentience/sentient AI
 +drone||||individual drones
 CHR-MOTHER-FAERIS|210|Mother FAERIS|CHR-MOTHER-FAERIS|Mother FAERIS
-faerisfield|610|FAERIS's field adaptive abilities (limited range)||field adaptive abilities/field adaptive ability
+faerisfield|610|FAERIS's field adaptive abilities (limited range)||field adaptive abilities/field adaptive ability/field adaptive capabilities
 # added 2026-12-30 (move 19 ratified, B-0468, B-0469)
 eidolonreading|250|The CADENS reading over Caledonia since the shooting||CADENS reading
 ancientsignals|730|The ancient histories in the signals Jericho studies||ancient histories
@@ -299,3 +299,8 @@ eidolonpov|710|Eidolon's moving point of view||POV camera
 # added 2026-12-30 (B-0477, B-0478)
 drone_sees|610|FAERIS can detect Eidolon||detect Eidolon
 jerichomotive|720|Jericho's motive: a fear-infected CADENS he can steer||play doh/motive is an open question
+# added 2026-12-30 (B-0479, B-0480)
+ryudrone|210|Ryu's own FAERIS drone||his own FAERIS/Ryu has his own
+faerisflock|210|The FAERIS drones as a flock||a flock
+faerismany|610|A FAERIS drone being many places at once||being many/capability of being many/everywhere it needs to be
+ryufaeris|710|Ryu's backstory with the FAERIS drones||backstory between Ryu

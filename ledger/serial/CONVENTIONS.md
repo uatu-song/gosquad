@@ -176,9 +176,9 @@ There are no finished pages, so nothing in Book 2 is a page count. `build_book.p
 - `100-2.2.r00.900.014`: a ruling (concept 900; r00 = not tied to one chapter). Read live from the ledgers, so running it again takes in every new ruling. The counts file says how many are in force. Replaced rulings are listed but not counted.
 - `out_book2/BOOK_2_COUNTS.md` is the lookup; `out_book2/things/` has one document per thing.
 
-### FAERIS is one drone
+### The FAERIS drones are a flock
 
-Joe ruled for the whole series (B-0465, 2026-12-30) that the FAERIS drones are one drone in many places at once. It can teleport anywhere; its field adaptive abilities have a limited range (B-0466, sharpened by B-0467). The entries on shelf 210 for single units (the one that tracks Ahdia, Tess's own, the test chamber unit and so on) stay, because their numbers are permanent. Read them as places where the one drone is seen, not as different drones.
+Joe ruled for the whole series (B-0480, 2026-12-30, which clarifies B-0465) that the FAERIS drones are a flock: Tess has her own, Ryu has his own. Each one can be many, wherever it needs to be at any time, within its field range. That is one of their field adaptive abilities, and no one knows the upper limits of those. They can teleport anywhere (B-0467). So the entries on shelf 210 for single units are different drones, and stay separate. An "in many places at once" is still the same drone.
 
 ### When beats are ratified
 

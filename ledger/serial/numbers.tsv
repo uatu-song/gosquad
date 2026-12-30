@@ -266,6 +266,8 @@
 210	7	dronetest		The FAERIS unit in the test chamber
 210	P1	tessdrone		Tess's own FAERIS drone
 210	P2	CHR-MOTHER-FAERIS	CHR-MOTHER-FAERIS	Mother FAERIS
+210	P3	ryudrone		Ryu's own FAERIS drone
+210	P4	faerisflock		The FAERIS drones as a flock
 220	1	armor1	ITM-FIRAS-ARMOR	Firas's black tactical body armor
 220	2	ruthgear		Ruth's body armor
 220	3	irgoggles	ITM-INFRARED-GOGGLES	The squad's infrared goggles
@@ -933,6 +935,7 @@
 610	P1	rewind		Rewinding time
 610	P2	faerisfield		FAERIS's field adaptive abilities (limited range)
 610	P3	drone_sees		FAERIS can detect Eidolon
+610	P4	faerismany		A FAERIS drone being many places at once
 620	1	parkour		Parkour and freerunning
 620	2	jargon		Radio jargon
 620	3	stealth		Stealth and disappearing
@@ -1172,6 +1175,7 @@
 710	P88	tessfaeris		Tess and her FAERIS, a relationship
 710	P89	eidolonruth		Eidolon targets Ruth
 710	P90	eidolonpov		Eidolon's moving point of view
+710	P91	ryufaeris		Ryu's backstory with the FAERIS drones
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana

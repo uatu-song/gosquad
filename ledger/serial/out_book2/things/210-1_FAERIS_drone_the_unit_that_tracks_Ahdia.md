@@ -14,4 +14,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 210-1.2.r00.900.001 | B-0465, series, changed in part by B-0466 | Ruled | Earlier, individual drones are said to tail each character. The cooler explanation, preferred by Joe: the FAERIS drones are actually just the one drone, using quantum mechanics displacement to be everywhere it needs to be simultaneously. It is a sentient AI that no one considers sentient. | Mother FAERIS, Translocation (FAERIS), FAERIS, FAERIS becomes aware, Tess's own FAERIS drone |
+| 210-1.2.r00.900.001 | B-0465, series, changed in part by B-0480 | Ruled | Earlier, individual drones are said to tail each character. The cooler explanation, preferred by Joe: the FAERIS drones are actually just the one drone, using quantum mechanics displacement to be everywhere it needs to be simultaneously. It is a sentient AI that no one considers sentient. | Mother FAERIS, Translocation (FAERIS), FAERIS, FAERIS becomes aware, Tess's own FAERIS drone, A FAERIS drone being many places at once |

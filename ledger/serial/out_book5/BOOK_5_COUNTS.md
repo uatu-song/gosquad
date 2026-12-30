@@ -14,7 +14,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-12 | Ahdia Bacchus |  | 6 | 47 |
-| 100-66 | Dr. Ryu Matsuda |  | 1 | 6 |
+| 100-66 | Dr. Ryu Matsuda |  | 1 | 7 |
 | 100-P9 | Diana (Ahdia Prime) |  | 4 | 19 |
 
 ## 195 Beings that are not people
