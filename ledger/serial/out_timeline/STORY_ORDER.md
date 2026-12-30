@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 76 | 15 |  | 91 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 5 | 16 | 21 |
+| ruling only |  |  | 9 | 16 | 25 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1794,11 +1794,27 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M19 14; before the podium by order of the garage scene, the beat does not say
 - Shown: Book 2 move 19 14 (Harding Kain)
 
+**T5.2100.200~2899.900** Eidolon targets Ruth inside CADENS, and Ruth panics (920-P155; somewhere between)
+- Placed by: after the drone leaves in move 19; how long after is not set, no beats yet
+- Rulings: B-0470, B-0484
+
 ## T5.2110 Kain steps into the middle
 
 **T5.2110.010** Kain says the police have failed the city; his security takes the corners (920-P138; before/after only)
 - Placed by: M18 8, morning to evening
 - Shown: Book 2 move 18 8 (Chief John Whitford, Harding Kain)
+
+**T5.2110.100~2899.910** Victor and Ben are attacked by the civilians they are helping, and Tess saves them (920-P156; somewhere between)
+- Placed by: moves 20 to 21, shape only
+- Rulings: B-0472, B-0495
+
+**T5.2110.110~2899.920** Ruth disbands the squad (920-P154; somewhere between)
+- Placed by: after the attack, shape only
+- Rulings: B-0205
+
+**T5.2110.200~2899.980** Ruth has the Firas flashback, tells the team what it means, and orders them to unmask (920-P157; somewhere between)
+- Placed by: near the climax, after the disbanding; no beats yet
+- Rulings: B-0491
 
 ## T5.2900
 

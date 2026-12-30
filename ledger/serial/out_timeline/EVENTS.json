@@ -12585,6 +12585,19 @@
 ]
 },
 {
+"code": "920-P155",
+"at": "T5.2100.200~2899.900",
+"how": "span",
+"title": "Eidolon targets Ruth inside CADENS, and Ruth panics",
+"why": "after the drone leaves in move 19; how long after is not set, no beats yet",
+"by": [
+"B-0470",
+"B-0484"
+],
+"part": [],
+"seen": []
+},
+{
 "code": "920-P138",
 "at": "T5.2110.010",
 "how": "order",
@@ -12606,6 +12619,43 @@
 "prop": ""
 }
 ]
+},
+{
+"code": "920-P156",
+"at": "T5.2110.100~2899.910",
+"how": "span",
+"title": "Victor and Ben are attacked by the civilians they are helping, and Tess saves them",
+"why": "moves 20 to 21, shape only",
+"by": [
+"B-0472",
+"B-0495"
+],
+"part": [],
+"seen": []
+},
+{
+"code": "920-P154",
+"at": "T5.2110.110~2899.920",
+"how": "span",
+"title": "Ruth disbands the squad",
+"why": "after the attack, shape only",
+"by": [
+"B-0205"
+],
+"part": [],
+"seen": []
+},
+{
+"code": "920-P157",
+"at": "T5.2110.200~2899.980",
+"how": "span",
+"title": "Ruth has the Firas flashback, tells the team what it means, and orders them to unmask",
+"why": "near the climax, after the disbanding; no beats yet",
+"by": [
+"B-0491"
+],
+"part": [],
+"seen": []
 },
 {
 "code": "920-P27",

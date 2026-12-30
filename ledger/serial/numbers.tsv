@@ -2031,3 +2031,7 @@
 920	P151	b_tessleta		Event: Leta and Tess at the apartment
 920	P152	b_kainhalf		Event: Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods
 920	P153	r_eidoloncadens		Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there
+920	P154	r_disbands		Event: Ruth disbands the squad
+920	P155	r_eidolontakesruth		Event: Eidolon targets Ruth inside CADENS, and Ruth panics
+920	P156	r_vbattacked		Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them
+920	P157	r_unmasks		Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask

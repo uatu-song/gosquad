@@ -3,7 +3,7 @@
 - Ratified shots coded: 210: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 617 in force (421 for Book 2, 196 for the series). 18 replaced rulings are left out of the counts and listed at the end. 7 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 617 in force (421 for Book 2, 196 for the series). 18 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -937,6 +937,10 @@
 | 920-P151 | Event: Leta and Tess at the apartment | 1 |  |  |  |
 | 920-P152 | Event: Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods | 1 |  |  |  |
 | 920-P153 | Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |  | 2 |  |  |
+| 920-P154 | Event: Ruth disbands the squad |  | 1 |  |  |
+| 920-P155 | Event: Eidolon targets Ruth inside CADENS, and Ruth panics |  | 2 |  |  |
+| 920-P156 | Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |  | 2 |  |  |
+| 920-P157 | Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask |  | 1 |  |  |
 
 ## Rulings that name no one thing
 
