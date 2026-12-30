@@ -160,6 +160,7 @@
 100	P25	heckler		The person in the bleachers who shouts "Fake news!"
 100	P26	sorryguard		The guard who apologizes to Ben
 100	P27	waitingcop		The cop waiting on his order who looks at Leah
+100	P28	spokesman		The police spokesman reading a statement
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -233,6 +234,7 @@
 190	P17	townhallcrowd		The crowd at Kain's town hall
 190	P18	arrestcops		The cops who arrest and book Leah
 190	P19	shopqueue		The queue in Leah's new shop
+190	P20	homecrowd		The people outside Korede's building who are not marchers
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -314,6 +316,7 @@
 240	15	firascar	ITM-FIRAS-SEDAN SEC-FIRAS-IS-THE-DRIVER-OF-THE-SEDAN	Firas's gray sedan with the dent
 240	16	bourncraft	SEC-ENHANCEMENT-RESUMED-FROM-THE-CRAFT-AHDIA	The craft Ahdia took from the CADENS hangar
 240	P1	bushome		The bus home from the ball
+240	P2	citybus		The bus that takes Korede out of the city
 250	1	phoneclips		Phone footage and posts about the Go Squad
 250	2	scanner	ITM-FIRAS-POLICE-SCANNER	Police scanner
 250	3	radio	ITM-HAM-RADIOS ITM-RUTH-RADIO	The squad's ham radios
@@ -455,6 +458,7 @@
 330	P11	voicemail		The chief's voicemail to Tess
 330	P12	prompics		The prom night pictures
 330	P13	clip		The clip of Ben and the cheque
+330	P14	koredelaptop		Korede's laptop
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -665,6 +669,7 @@
 350	P17	headtable		The head table at the ball
 350	P18	ryucase		Ryu's treatment case
 350	P19	leahtag		Leah's name tag at the new shop
+350	P20	koredebag		Korede's packed bag
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -758,6 +763,7 @@
 410	P16	secdepot		The security outfit's depot
 410	P17	ballmansion		The mansion where the ball is held
 410	P18	hsgym		The high-school gym of Kain's town hall
+410	P19	busstation		The bus station
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -771,6 +777,7 @@
 420	11	leahapt		Leah's apartment
 420	P1	bathroom		The bathroom mirror
 420	P2	ahdiaroom		Ahdia's room
+420	P3	letaplace		Leta and Korede's place
 430	1	academy	LOC-ACADEMY ITM-ACADEMY	The parkour school (the Academy)
 430	2	academyoffice		Firas's office at the Academy
 430	3	climbwall		The Academy climbing wall
@@ -868,6 +875,7 @@
 530	P2	secoutfit		The private security outfit Kain's foundation hires
 540	1	tuckershow	ORG-CARL-TUCKER-TONIGHT THR-CARL-TUCKER-TONIGHT-MEDIA-NARRATIVE	Carl Tucker Tonight
 540	2	kainads		Harding Kain's TV ads
+540	P1	panelshow		The panel show that names Korede
 550	1	mit		MIT
 550	2	hopkins		Johns Hopkins
 610	1	timepower	MEC-TIME-POWER THR-AHDIA-LEARNING-HER-POWER SEC-AHDIA-FREEZE	Time power
@@ -1113,6 +1121,8 @@
 710	P70	leahdetained		Webb and his men detain Leah
 710	P71	ryucover		Ryu covers for Ahdia to Ruth
 710	P72	leaharrest		Leah is arrested on nothing
+710	P73	koredeout		Korede is taken out of the fight
+710	P74	koredevideo		Korede's video of the arrest and the ball
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1855,9 +1865,16 @@
 920	P103	b_decides		Event: Tess tells the squad what she got; Ben decides to face Kain
 920	P104	b_townhall		Event: Ben confronts Kain at the town hall; "Fake news!"; he is walked out
 920	P105	b_kerb		Event: On the kerb Leah shows Ben that he is already a clip
-920	P106	b_webbshop		Event: The cop from the cordon arrests Leah in her shop and names no charge
+920	P106	b_webbshop		Event: The cops walk in on Leah, she turns on Webb, and they arrest her with no charge
 920	P107	b_stationroom		Event: Leah is booked, slow, on purpose
 920	P108	b_ryucovers		Event: Ryu tells Ruth that Ahdia is asleep
 920	P109	b_ringsout		Event: Leah calls Ahdia and the phone rings out on an empty bed
 920	P110	b_release		Event: Victor comes for Leah at the station
 920	P111	b_ahdiagone		Event: Ahdia is not in her room
+920	P112	b_koredeposts		Event: Korede cuts the arrest and the ball together and posts it
+920	P113	b_counterruns		Event: The video spreads
+920	P114	b_onleave		Event: Officers are on leave and Leta's march has its crowd back
+920	P115	b_chiefwatches		Event: The chief watches Korede's video and knows who brought him to the ball
+920	P116	b_koredenamed		Event: Kain's side puts Korede's name and face on the air
+920	P117	b_packs		Event: Leta packs Korede's bag and sends him out of the city
+920	P118	b_koredeleaves		Event: Korede leaves on the bus

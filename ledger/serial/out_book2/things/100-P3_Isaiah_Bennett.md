@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (9)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Beats and rulings, not finished pages.
 | 100-P3.2.b00.610.004 | speech and shot 3 | Used |  |  |
 | 100-P3.2.b00.610.005 | speech and shot 4 | Used |  |  |
 | 100-P3.2.b00.610.006 | hall afterward 1 | Used | his name a minute ago |  |
+| 100-P3.2.b00.610.007 | move 17 2a | Used |  |  |
 
 ## Rulings (8)
 

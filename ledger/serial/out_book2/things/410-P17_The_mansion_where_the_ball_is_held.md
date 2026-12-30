@@ -22,3 +22,9 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 410-P17.2.r00.900.001 | B-0397 | Ruled | Tess should still go up a drainpipe in the dress, but at the mansion where the ball is being held, so that she can get into position to eavesdrop. (So the ball is at a mansion, not a hotel; whose is not said. Said in the reader thread, quoting that reader on the cut drainpipe; relayed by the coordinator.) | Tess Whitford, Kain's mansion, The policeman's ball, The drainpipe at the mansion, The dress Tess wears to the ball |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 410-P17.2.p00.610.001 | PROPOSED move 18 4 | Used | in the video |  |

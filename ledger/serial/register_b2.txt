@@ -241,3 +241,14 @@ ballheels|340|Tess's heels at the ball||
 ryucase|350|Ryu's treatment case||
 bushome|240|The bus home from the ball||
 twizzlers|740|Twizzlers||twizzlers
+# added 2026-12-30 (proposed beats for move 18)
+spokesman|100|The police spokesman reading a statement||
+homecrowd|190|The people outside Korede's building who are not marchers||
+panelshow|540|The panel show that names Korede||
+koredevideo|710|Korede's video of the arrest and the ball||
+koredeout|710|Korede is taken out of the fight||taken out of the fight/leaves the board
+letaplace|420|Leta and Korede's place||
+busstation|410|The bus station||
+citybus|240|The bus that takes Korede out of the city||
+koredelaptop|330|Korede's laptop||
+koredebag|350|Korede's packed bag||

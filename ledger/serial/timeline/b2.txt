@@ -234,8 +234,9 @@ e b_kerb 2090.030 order | On the kerb Leah shows Ben that he is already a clip |
  s M16:7-7
  r M17:1-1 =waitingcop,leah
 day 2100 order | The turn | M17 1 "morning"; after the clip is on the news
-e b_webbshop 2100.010 order | The cop from the cordon arrests Leah in her shop and names no charge | M17 1 to 3
+e b_webbshop 2100.010 order | The cops walk in on Leah, she turns on Webb, and they arrest her with no charge | M17 1 to 3
  s M17:1-3
+ r M18:1-1 =korede,leta
 e b_stationroom 2100.020 order | Leah is booked, slow, on purpose | M17 3a
  s M17:3a-3a
 e b_ryucovers 2100.015~2100.030 span | Ryu tells Ruth that Ahdia is asleep | M17 3b "MEANWHILE"; before the call is a holding place
@@ -247,6 +248,21 @@ e b_ringsout 2100.030 order | Leah calls Ahdia and the phone rings out on an emp
  s M17:4-4
 e b_release 2100.040 order | Victor comes for Leah at the station | M17 6
  s M17:6-6
+day 2110 order | Korede hits back | after the arrest; M18 1 "night"
+e b_koredeposts 2110.010 order | Korede cuts the arrest and the ball together and posts it | M18 1
+ s M18:1-1
+e b_counterruns 2110.020 order | The video spreads | M18 2
+ s M18:2-2
+e b_onleave 2110.030 order | Officers are on leave and Leta's march has its crowd back | M18 3 "By morning"
+ s M18:3-3
+e b_chiefwatches 2110.030~2110.050 span | The chief watches Korede's video and knows who brought him to the ball | M18 4; when that day is not stated
+ s M18:4-4
+e b_koredenamed 2110.050 order | Kain's side puts Korede's name and face on the air | M18 5 "by evening"
+ s M18:5-5
+e b_packs 2110.060 order | Leta packs Korede's bag and sends him out of the city | M18 6 "tonight"
+ s M18:6-6
+e b_koredeleaves 2110.070 order | Korede leaves on the bus | M18 7
+ s M18:7-7
 
 + v_firasdies
  m R:1-1

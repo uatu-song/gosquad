@@ -15,3 +15,9 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-18.2.v00.800.001 | PROVISIONAL move 9 10 | Theme | why should she | Ruth Carter |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-18.2.p00.800.001 | PROPOSED move 18 1 | Theme | he posts it | Korede Owolowo |

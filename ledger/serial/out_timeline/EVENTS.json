@@ -11897,7 +11897,7 @@
 "code": "920-P106",
 "at": "T5.2100.010",
 "how": "order",
-"title": "The cop from the cordon arrests Leah in her shop and names no charge",
+"title": "The cops walk in on Leah, she turns on Webb, and they arrest her with no charge",
 "why": "M17 1 to 3",
 "by": [],
 "part": [],
@@ -11912,9 +11912,22 @@
 "100-P27",
 "100-P19",
 "190-P18",
-"100-21"
+"100-21",
+"100-P8"
 ],
 "prop": ""
+},
+{
+"k": "r",
+"b": 2,
+"c": "M18",
+"a": 1,
+"z": 1,
+"who": [
+"100-P1",
+"100-P2"
+],
+"prop": "PROPOSED"
 }
 ]
 },
@@ -12028,6 +12041,164 @@
 "100-21"
 ],
 "prop": ""
+}
+]
+},
+{
+"code": "920-P112",
+"at": "T5.2110.010",
+"how": "order",
+"title": "Korede cuts the arrest and the ball together and posts it",
+"why": "M18 1",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 1,
+"z": 1,
+"who": [
+"100-P1",
+"100-P2"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P113",
+"at": "T5.2110.020",
+"how": "order",
+"title": "The video spreads",
+"why": "M18 2",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 2,
+"z": 2,
+"who": [
+"100-P19"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P114",
+"at": "T5.2110.030",
+"how": "order",
+"title": "Officers are on leave and Leta's march has its crowd back",
+"why": "M18 3 \"By morning\"",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 3,
+"z": 3,
+"who": [
+"100-P28",
+"190-P1"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P115",
+"at": "T5.2110.030~2110.050",
+"how": "span",
+"title": "The chief watches Korede's video and knows who brought him to the ball",
+"why": "M18 4; when that day is not stated",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 4,
+"z": 4,
+"who": [
+"100-32"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P116",
+"at": "T5.2110.050",
+"how": "order",
+"title": "Kain's side puts Korede's name and face on the air",
+"why": "M18 5 \"by evening\"",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 5,
+"z": 5,
+"who": [
+"190-P20"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P117",
+"at": "T5.2110.060",
+"how": "order",
+"title": "Leta packs Korede's bag and sends him out of the city",
+"why": "M18 6 \"tonight\"",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 6,
+"z": 6,
+"who": [
+"100-P2",
+"100-P1"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P118",
+"at": "T5.2110.070",
+"how": "order",
+"title": "Korede leaves on the bus",
+"why": "M18 7",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 7,
+"z": 7,
+"who": [
+"100-19",
+"100-P1"
+],
+"prop": "PROPOSED"
 }
 ]
 },
@@ -12583,6 +12754,14 @@
 ],
 "190-P18": [
 "The cops who arrest and book Leah",
+""
+],
+"100-P28": [
+"The police spokesman reading a statement",
+""
+],
+"190-P20": [
+"The people outside Korede's building who are not marchers",
 ""
 ]
 }

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Beats and rulings, not finished pages.
 | 710-P2.2.b03.610.002 | debate 6 | Used |  |  |
 | 710-P2.2.b00.610.003 | backstage scene 6 | Used |  |  |
 | 710-P2.2.b00.610.004 | speech and shot 3 | Used |  |  |
+| 710-P2.2.b00.635.001 | move 17 2a | Setup returns | she is face to face with his killer |  |
 
 ## Rulings (3)
 

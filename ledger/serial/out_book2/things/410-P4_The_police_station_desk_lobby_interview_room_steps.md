@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 410-P4.2.b00.610.006 | move 17 4 | Used |  |  |
 | 410-P4.2.b00.610.007 | move 17 6 | Used | the same bench, the other way round |  |
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,7 +23,8 @@ Beats and rulings, not finished pages.
 | 410-P4.2.r00.900.003 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Leah Turner, Victor Hernandez, Ben Bukowski, Victor and Leah, Leah bails Victor out of holding |
 | 410-P4.2.r00.900.004 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
 | 410-P4.2.r00.900.005 | B-0401 | Ruled | The Leah and Ahdia late-night chat comes before move 17 and holds a promise: Ahdia says she will be there for everyone, Leah included; if they are ever in trouble they can always count on her; something about having more money than she can spend on all the slurpees and twizzlers she wants. So at the station Leah, instead of calling Victor (no money, a non-profit operator), thinks she chooses wisely and calls Ahdia. No dice. | Leah Turner, Ahdia Bacchus, Victor Hernandez, Ahdia's promise that they can always count on her, Twizzlers |
-| 410-P4.2.r00.900.006 | B-0408 | Ruled | Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise). | Leah Turner, Victor Hernandez, THE POLICE, everything, Officer Webb, The kettle and the pile |
+| 410-P4.2.r00.900.006 | B-0408, changed in part by B-0410 | Ruled | Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise). | Leah Turner, Victor Hernandez, THE POLICE, everything, Officer Webb, The kettle and the pile |
+| 410-P4.2.r00.900.007 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
@@ -32,3 +33,9 @@ Beats and rulings, not finished pages.
 | 410-P4.2.v00.610.001 | PROVISIONAL move 8 8 | Used | interview room |  |
 | 410-P4.2.v00.610.002 | PROVISIONAL move 9 1 | Used | lobby |  |
 | 410-P4.2.v00.610.003 | PROVISIONAL move 9 3 | Used |  |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 410-P4.2.p00.610.001 | PROPOSED move 18 2 | Used | the desk ringing and ringing |  |

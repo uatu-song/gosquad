@@ -50,7 +50,7 @@ Beats and rulings, not finished pages.
 | 100-66.2.b00.800.001 | move 17 3b | Theme | covers for her | Secrets and their cost |
 | 100-66.2.b00.860.003 | move 17 3b | Makes a joke | she's real sleepy | Awkwardness |
 
-## Rulings (30)
+## Rulings (31)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -75,15 +75,16 @@ Beats and rulings, not finished pages.
 | 100-66.2.r00.900.019 | B-0365, changed in part by B-0366 | Ruled | Bourn approaches Ruth before move 10, herself and in person, at the Parkour Academy after the squad is done training. She makes the ask there; by move 10 Ruth is inside CADENS already knowing why. This replaces Ryu carrying the message, and Bourn's office conversation in move 10 moves to the Academy. | Director Harriet Bourn, Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, CADENS |
 | 100-66.2.r00.900.020 | B-0403, changed in part by B-0405, holding idea | Ruled | Offered as a maybe: Ryu is on his way out of the penthouse when Ruth catches him and asks how their favorite patient is doing. Ruth knows about the CR-7 treatments; she is the lead researcher for it in Book 1. They talk a bit of shop, but she notices he is being a bit cagey. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!" | Ruth Carter, Ahdia Bacchus, Ahdia's penthouse, CR-7, Ryu covers for Ahdia to Ruth |
 | 100-66.2.r00.900.021 | B-0405 | Ruled | In the penthouse hall scene Ruth also tries to talk to Ryu about his crush on her (Ahdia). He gets uncomfortable, so the discomfort can be read ambiguously: the crush, or what he is hiding. ("her" read as Ahdia, per the ruled crush.) | Ruth Carter, Ahdia Bacchus, Ahdia's penthouse, Ahdia and Ryu's crush |
-| 100-66.2.r00.900.022 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.023 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
-| 100-66.2.r00.900.024 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
-| 100-66.2.r00.900.025 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, FAERIS |
-| 100-66.2.r00.900.026 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Ahdia Bacchus |
-| 100-66.2.r00.900.027 | RL-0198 | Ruled | She extorts him for treatments and intel. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.028 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.029 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
-| 100-66.2.r00.900.030 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
+| 100-66.2.r00.900.022 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
+| 100-66.2.r00.900.023 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.024 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
+| 100-66.2.r00.900.025 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
+| 100-66.2.r00.900.026 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, FAERIS |
+| 100-66.2.r00.900.027 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Ahdia Bacchus |
+| 100-66.2.r00.900.028 | RL-0198 | Ruled | She extorts him for treatments and intel. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.029 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.030 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
+| 100-66.2.r00.900.031 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 

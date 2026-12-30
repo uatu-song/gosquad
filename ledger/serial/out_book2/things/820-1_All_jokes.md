@@ -40,7 +40,7 @@ Beats and rulings, not finished pages.
 | 820-1.2.b00.650.032 | move 15 3 | Occurs | I get that a lot (Deadpan and dry wit) | Korede Owolowo |
 | 820-1.2.b00.650.033 | move 16 1 | Occurs | I'm a veteran holding his cheque (Deadpan and dry wit) | Ben Bukowski |
 | 820-1.2.b00.650.034 | move 16 4 | Occurs | Mr. Bukowski. You work for me (Deadpan and dry wit) | Harding Kain |
-| 820-1.2.b00.650.035 | move 17 3 | Occurs | We'll figure that out (Gallows humor) | The cop who complains about his overtime |
+| 820-1.2.b00.650.035 | move 17 3 | Occurs | We'll figure that out (Gallows humor) | The cops who arrest and book Leah |
 | 820-1.2.b00.650.036 | move 17 3b | Occurs | she's real sleepy (Awkwardness) | Dr. Ryu Matsuda |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
@@ -52,3 +52,9 @@ Beats and rulings, not finished pages.
 | 820-1.2.v00.650.003 | PROVISIONAL move 9 6b | Occurs | a good way to break an ankle before anybody needs them (Deadpan and dry wit) | Ben Bukowski |
 | 820-1.2.v00.650.004 | PROVISIONAL move 10 3a | Occurs | And tell Ms. Whitford I say hello (Deadpan and dry wit) | Director Harriet Bourn |
 | 820-1.2.v00.650.005 | PROVISIONAL move 10 4 | Occurs | Federal partners thanked and shown the door (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 820-1.2.p00.650.001 | PROPOSED move 18 7 | Occurs | I'm not (Deadpan and dry wit) | Korede Owolowo |

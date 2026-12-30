@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (19)
+## In the ratified shots (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,11 +20,10 @@ Beats and rulings, not finished pages.
 | 830-13.2.b00.650.012 | Ruth and Tess confrontation 6 | Occurs | the reversal of Book 1 |  |
 | 830-13.2.b00.650.013 | dress-up 1 | Occurs | the way Tess once narrated her |  |
 | 830-13.2.b00.650.014 | move 17 1 | Occurs | a woman holds a phone out to him |  |
-| 830-13.2.b00.650.015 | move 17 2 | Occurs | all those names she took |  |
-| 830-13.2.b00.650.016 | move 17 3a | Occurs | the same desk where she bailed Victor out |  |
-| 830-13.2.b00.650.017 | move 17 4 | Occurs | who promised |  |
-| 830-13.2.b00.650.018 | move 17 6 | Occurs | The same bench, the other way round |  |
-| 830-13.2.b00.650.019 | tearing 10 | Occurs | Back to the same window |  |
+| 830-13.2.b00.650.015 | move 17 3a | Occurs | the same desk where she bailed Victor out |  |
+| 830-13.2.b00.650.016 | move 17 4 | Occurs | who promised |  |
+| 830-13.2.b00.650.017 | move 17 6 | Occurs | The same bench, the other way round |  |
+| 830-13.2.b00.650.018 | tearing 10 | Occurs | Back to the same window |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 
@@ -37,3 +36,10 @@ Beats and rulings, not finished pages.
 | 830-13.2.v00.650.005 | PROVISIONAL move 9 6d | Occurs | the whiteboard nobody could read |  |
 | 830-13.2.v00.650.006 | PROVISIONAL move 10 1 | Occurs | the one she shucked off on the roof |  |
 | 830-13.2.v00.650.007 | PROVISIONAL move 10 2 | Occurs | All three are named at Book 1 15:315 |  |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-13.2.p00.650.001 | PROPOSED move 18 1 | Occurs | a hand on his shoulder, "So well-spoken." |  |
+| 830-13.2.p00.650.002 | PROPOSED move 18 2 | Occurs | The same counter that ran in chapter 2 |  |

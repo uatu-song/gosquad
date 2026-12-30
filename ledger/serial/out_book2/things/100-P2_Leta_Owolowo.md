@@ -60,3 +60,13 @@ Beats and rulings, not finished pages.
 | 100-P2.2.r00.900.024 | B-0394, changed in part by B-0395 | Ruled | Leah does say her line (I'm picking the dress) at the reveal; it does not commit Tess. Cut to Tess going home: collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home and they have a touching intimate moment. Tess: "I have something to tell you." Cut to dinner, Korede is there, and they talk about the ball: Tess's reluctance, Korede's offer. Cut to the dress-up scene at the penthouse, Tess and Korede both dressed, Korede in a tux that Victor lends him. | Tess Whitford, Korede Owolowo, Victor Hernandez, Leah Turner, Ahdia's penthouse, The policeman's ball, Leah's revenge: Tess has to wear the dress, Victor's tux, lent to Korede |
 | 100-P2.2.r00.900.025 | B-0396 | Ruled | Maintained: Leta and Korede do not know the Go Squad identities (Tess's included). Leta's motivation for the ball is to get intel that could be useful for the protest organizing. | Korede Owolowo, Tess Whitford, The Go Squad, The policeman's ball |
 | 100-P2.2.r00.900.026 | B-0399, series | Ruled | The benevolent racism at the ball is low-key character defining for Korede. He slowly gets radicalized, rendered complete when his sister (Leta) is killed. The ball is the slow simmer of rage he builds below the surface. | Korede Owolowo, The policeman's ball, Benevolent racism at the ball, Korede's slow radicalization |
+
+## PROPOSED beats, not ratified, not in any total (5)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P2.2.p00.400.001 | PROPOSED move 18 1 | Speaks | once it is up it cannot come down |  |
+| 100-P2.2.p00.500.001 | PROPOSED move 18 1 | Relationship |  | Korede Owolowo |
+| 100-P2.2.p00.610.001 | PROPOSED move 18 3 | Used | her march |  |
+| 100-P2.2.p00.500.002 | PROPOSED move 18 6 | Relationship | she is not asking | Korede Owolowo |
+| 100-P2.2.p00.600.001 | PROPOSED move 18 6 | Acts | packs his bag, sends him out of the city to family |  |

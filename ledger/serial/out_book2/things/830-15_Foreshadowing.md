@@ -38,3 +38,9 @@ Beats and rulings, not finished pages.
 | 830-15.2.v00.650.005 | PROVISIONAL move 9 9 | Occurs | work somewhere like where she works |  |
 | 830-15.2.v00.650.006 | PROVISIONAL move 9 11 | Occurs | it doesn't stop with Geneva |  |
 | 830-15.2.v00.650.007 | PROVISIONAL move 11 3 | Occurs | not all of them are in the building |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-15.2.p00.650.001 | PROPOSED move 18 1 | Occurs | once it is up it cannot come down |  |

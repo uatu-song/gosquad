@@ -16,3 +16,9 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 190-P15.2.r00.900.001 | B-0398 | Ruled | At the ball Korede is challenged for being Black by the racist cops, in the form of benevolent racism: "So well-spoken." | Korede Owolowo, THE POLICE, everything, The policeman's ball, Benevolent racism at the ball |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 190-P15.2.p00.610.001 | PROPOSED move 18 1 | Used | in the footage |  |

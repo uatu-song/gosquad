@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (83)
+## In the ratified shots (86)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -74,23 +74,26 @@ Beats and rulings, not finished pages.
 | 100-21.2.b00.500.015 | move 16 7 | Relationship | without a word | Ben Bukowski |
 | 100-21.2.b00.600.016 | move 16 7 | Acts | holds her phone out without a word |  |
 | 100-21.2.b00.610.006 | move 17 1 | Used | the woman holding a phone out in the clip |  |
+| 100-21.2.b00.400.011 | move 17 2 | Speaks | gives some of it back |  |
 | 100-21.2.b00.500.016 | move 17 2 | Relationship | she got him to talk | The cop who complains about his overtime |
-| 100-21.2.b00.600.017 | move 17 2 | Acts | writes his name on the cup |  |
-| 100-21.2.b00.400.011 | move 17 3 | Speaks | "For what?" |  |
+| 100-21.2.b00.240.001 | move 17 2a | Mind | anger |  |
+| 100-21.2.b00.600.017 | move 17 2a | Acts | turns at the name and reacts angrily at him, what she says or does is not set, not a blow |  |
+| 100-21.2.b00.620.003 | move 17 2a | Knows | he killed Isaiah Bennett |  |
+| 100-21.2.b00.400.012 | move 17 3 | Speaks | "For what?" |  |
 | 100-21.2.b00.600.018 | move 17 3 | Acts | does not fight, goes in cuffs |  |
-| 100-21.2.b00.620.003 | move 17 3 | Knows | she could put him through a wall and cannot |  |
+| 100-21.2.b00.620.004 | move 17 3 | Knows | she could put any of them through a wall and cannot |  |
 | 100-21.2.b00.800.005 | move 17 3 | Theme | she does not use what she has | Choosing what to do with power |
 | 100-21.2.b00.230.002 | move 17 3a | Body | kept there through booking |  |
-| 100-21.2.b00.240.001 | move 17 4 | Mind | thinks she is choosing wisely |  |
+| 100-21.2.b00.240.002 | move 17 4 | Mind | thinks she is choosing wisely |  |
 | 100-21.2.b00.500.017 | move 17 4 | Relationship | the promise fails | Ahdia Bacchus |
 | 100-21.2.b00.600.019 | move 17 4 | Acts | calls Ahdia, not Victor, her one phone call |  |
-| 100-21.2.b00.620.004 | move 17 4 | Knows | bail costs money and Victor has none |  |
-| 100-21.2.b00.400.012 | move 17 6 | Speaks | this is what she meant |  |
+| 100-21.2.b00.620.005 | move 17 4 | Knows | bail costs money and Victor has none |  |
+| 100-21.2.b00.400.013 | move 17 6 | Speaks | this is what she meant |  |
 | 100-21.2.b00.500.018 | move 17 6 | Relationship | she cuts across it | Victor Hernandez |
 | 100-21.2.b00.600.020 | move 17 6 | Acts | cuts across it and keeps walking |  |
 | 100-21.2.b00.800.006 | move 17 6 | Theme | keeps walking | Avoidance vs action |
 
-## Rulings (33)
+## Rulings (36)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -126,7 +129,10 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.030 | B-0404 | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | Ruth Carter, Ahdia Bacchus, Tess Whitford, The policeman's ball |
 | 100-21.2.r00.900.031 | B-0406, changed in part by B-0407 | Ruled | Leah should be arrested after all, to show an overreach of the cops. (Reverses the 'arrested makes no sense' part of the earlier ruling; the harassment, the sexism and her being unable to fight back in public stand. Context: Joe noted that if she is not arrested she does not need a phone call.) | THE POLICE, everything, Leah is arrested on nothing |
 | 100-21.2.r00.900.032 | B-0407, changed in part by B-0408 | Ruled | The arrest: "You're under arrest." "For what?" "We'll figure that out." (Webb and Leah; no charge is named.) | Officer Webb, Leah is arrested on nothing |
-| 100-21.2.r00.900.033 | B-0408 | Ruled | Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise). | Victor Hernandez, THE POLICE, everything, Officer Webb, The kettle and the pile, The police station (desk, lobby, interview room, steps) |
+| 100-21.2.r00.900.033 | B-0408, changed in part by B-0410 | Ruled | Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise). | Victor Hernandez, THE POLICE, everything, Officer Webb, The kettle and the pile, The police station (desk, lobby, interview room, steps) |
+| 100-21.2.r00.900.034 | B-0409 | Ruled | Leah's arrest is even cuttable, but it earns its place by showing Ahdia failing her team (the promise, then the call that rings out). | Ahdia Bacchus |
+| 100-21.2.r00.900.035 | B-0410, holding idea | Ruled | Offered as a maybe: the cop who got reamed out for leaking info goes into the shop to harass Leah and brings a few friends; Webb is one of them. The cop talking to her says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and she can't help but react angrily at the cop who killed Bennett. It triggers Leah; they retaliate (the arrest). So Webb is back in the scene, but as one of the group, with no personal history with Leah. | THE POLICE, everything, Officer Webb |
+| 100-21.2.r00.900.036 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
 
@@ -140,3 +146,9 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.002 | PROVISIONAL move 9 6b | Parkour move | straight into a roll | Roll (safety roll, dive roll) |
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-21.2.p00.610.001 | PROPOSED move 18 1 | Used | one of Tess's friends to him |  |

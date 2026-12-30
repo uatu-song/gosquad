@@ -44,7 +44,7 @@ Beats and rulings, not finished pages.
 | 830-4.2.b00.650.036 | move 16 5 | Occurs | paid to protect her in order to hurt her |  |
 | 830-4.2.b00.650.037 | move 16 6 | Occurs | one of them apologizing |  |
 | 830-4.2.b00.650.038 | move 16 7 | Occurs | Nobody says they were sure yesterday |  |
-| 830-4.2.b00.650.039 | move 17 2 | Occurs | the sore one whose gripe about the shift swap went out on camera |  |
+| 830-4.2.b00.650.039 | move 17 2 | Occurs | his gripe about the shift swap went out on camera through Ben |  |
 | 830-4.2.b00.650.040 | move 17 3 | Occurs | a barista could not |  |
 | 830-4.2.b00.650.041 | move 17 3a | Occurs | Nothing is done to her that she could name on a form |  |
 | 830-4.2.b00.650.042 | move 17 3b | Occurs | has a reason for it that is wrong |  |
@@ -64,3 +64,9 @@ Beats and rulings, not finished pages.
 | 830-4.2.v00.650.007 | PROVISIONAL move 10 3a | Occurs | Ruth and Tess think they are being sneaky |  |
 | 830-4.2.v00.650.008 | PROVISIONAL move 10 4 | Occurs | Kain, praising the chief by first name |  |
 | 830-4.2.v00.650.009 | PROVISIONAL move 11 2 | Occurs | He treats it as a lovely problem |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-4.2.p00.650.001 | PROPOSED move 18 5 | Occurs | People gather outside the building who are not marchers |  |

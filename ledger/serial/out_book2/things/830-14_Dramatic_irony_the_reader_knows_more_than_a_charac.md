@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (19)
+## In the ratified shots (20)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,7 +24,8 @@ Beats and rulings, not finished pages.
 | 830-14.2.b00.650.016 | dinner at Tess's 4 | Occurs | Leta and Korede do not know Tess is Go Squad |  |
 | 830-14.2.b00.650.017 | dress-up 3 | Occurs | the squad are the proud parents |  |
 | 830-14.2.b00.650.018 | move 15 5b | Occurs | Neither means anything to her |  |
-| 830-14.2.b00.650.019 | move 17 3b | Occurs | Ruth looks at the door, and lets her sleep |  |
+| 830-14.2.b00.650.019 | move 17 2a | Occurs | The name pulls her head round |  |
+| 830-14.2.b00.650.020 | move 17 3b | Occurs | Ruth looks at the door, and lets her sleep |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
