@@ -166,3 +166,29 @@
 251 cr7tv use
 271 cr7tv use
 295 quietmachines use
+# third pass: small props, places and real-world references
+19 molmodel use
+95 medgloves use
+101 ryuchair use
+111 labsink use
+121 ryuchair use
+127 chamberwindow use
+131 chamberwindow use
+141 chamberwindow use
+159 chamberwindow use
+169 chamberwindow use
+197 traytable use
+201 traytable use
+221 patientbed use
+249 traytable use
+257 syringe use
+271 syringe use
+275 syringe use
+295 patientbed use
+15 bunkerlift use
+215 patientroom use the chair
+227 ahdiatv use twelve hours a day
+241 patientbed use
+133 dronetest use
+153 faeris use
+173 dronetest use

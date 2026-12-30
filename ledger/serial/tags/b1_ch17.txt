@@ -165,11 +165,47 @@
 125 hospital use; ruthfile use
 149 rings use
 173 artvault use
-195 seed fact temporal distortions; artifacts23 use
 197 dilation use
 225 artvault use
 233 ahdiahelped use
 245 ahdiahelped use; artvault use
 251 credphone use
 271 kainhunt use
+281 kaincampaign use
+# third pass: small props, places and real-world references
+11 diamonds use; armoredcars use
+13 intercom use; kaindesk use
+15 kaindesk use
+43 kaindesk use
+67 kainwindow use
+69 kainwindow use
+79 kainwindow use
+89 kaindesk use
+125 kaindesk use
+131 kainwindow use
+169 intercom use
+173 jtable use
+177 jtable use
+209 jtable use
+225 towerlift use
+245 towerlift use
+249 kainwindow use the skyline
+305 kaindesk use
+29 kaindesk use
+117 kainoffice use
+139 kaindesk use his chair
+147 kainoffice use
+165 kaindesk use
+9 dinnertray use the knife
+59 classfolder use face down
+83 vulndoc use squared with the first; classfolder use
+91 ruthfile use
+101 ruthfile use
+111 ruthfile use
+115 ruthfile use
+125 ruthfile use her badge photograph
+149 rings use
+151 classfolder use collected; vulndoc use collected
+209 artifacts23 use
+249 kainoffice use
 281 kaincampaign use

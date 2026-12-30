@@ -8,7 +8,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 110 Named | 122 |
 | 200 Fact | 10 |
 | 210 Looks | 1 |
-| 220 Wears | 1 |
+| 220 Wears | 2 |
 | 230 Body | 10 |
 | 240 Mind | 14 |
 | 300 Uses ability | 22 |
@@ -78,7 +78,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-16.1.30.220.001 | 30:325 |  | The bulletproof vest |
+| 100-16.1.29.220.001 | 29:145 | braced | The squad's boots |
+| 100-16.1.30.220.002 | 30:325 |  | Ben's old vest |
 
 ## 230 Body
 

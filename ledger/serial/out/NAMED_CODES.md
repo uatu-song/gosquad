@@ -6,7 +6,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 |---|---|---|
 | CHR-AHDIA | 100-12 | Ahdia Bacchus |
 | CHR-AR-RYU | 210-5 | AR-Ryu |
-| CHR-BELLATRIX | 195-7 | Bellatrix |
+| CHR-BELLATRIX | 195-8 | Bellatrix |
 | CHR-BEN | 100-16 | Ben Bukowski |
 | CHR-BOURN | 100-55 | Director Harriet Bourn |
 | CHR-CARL-TUCKER | 100-3 | Carl Tucker |
@@ -27,134 +27,134 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | CHR-WHITFORD | 100-32 | Chief John Whitford |
 | FAERIS | 210-2 | FAERIS |
 | ITM-ACADEMY | 430-1 | The parkour school (the Academy) |
-| ITM-ACADEMY-TRAINING-DUMMY | 350-37 | The training dummy |
-| ITM-ACADEMY-WEIGHT-MACHINE | 350-38 | The weight machine |
+| ITM-ACADEMY-TRAINING-DUMMY | 350-73 | The training dummy |
+| ITM-ACADEMY-WEIGHT-MACHINE | 350-74 | The weight machine |
 | ITM-AHDIA-CADENS-SUIT | 220-5 | The Temporalist suit |
 | ITM-AHDIA-CLOTHES | 710-24 | Ahdia's clothes wear out from freezing |
-| ITM-AHDIA-DOMINO-MASK | 340-19 | The domino mask |
-| ITM-AHDIA-DUFFEL-BAG | 350-58 | Ahdia's packed duffel |
-| ITM-AHDIA-HOSPITAL-GOWN | 340-31 | The hospital gown |
+| ITM-AHDIA-DOMINO-MASK | 340-25 | The domino mask |
+| ITM-AHDIA-DUFFEL-BAG | 350-131 | Ahdia's packed duffel |
+| ITM-AHDIA-HOSPITAL-GOWN | 340-41 | The hospital gown |
 | ITM-AHDIA-HUD-VISOR | 220-6 | HUD visor |
 | ITM-AHDIA-PANIC-BUTTON-WATCH | 220-7 | Panic-button watch |
 | ITM-AHDIA-PENTHOUSE | 420-2 | Ahdia's penthouse |
-| ITM-AHDIA-PHONE | 330-2 | Ahdia's phone |
-| ITM-AHDIA-PLANK-AND-PAJAMAS | 340-13 | Ahdia's pajamas |
-| ITM-AUERBACH-CREST | 340-20 | The Auerbach crest |
+| ITM-AHDIA-PHONE | 330-3 | Ahdia's phone |
+| ITM-AHDIA-PLANK-AND-PAJAMAS | 340-19 | Ahdia's pajamas |
+| ITM-AUERBACH-CREST | 340-26 | The Auerbach crest |
 | ITM-CADENS-ARMOR-CASES | 220-12 | CADENS armor cases for the squad |
-| ITM-CADENS-BADGE | 330-27 | The badge Bourn offers Ahdia |
-| ITM-CADENS-FEEDS-ON-THE-ACADEMY | 250-13 | FAERIS feeds of the Academy |
-| ITM-CADENS-MEDICAL-BAY | 440-4 | CADENS medical bay |
-| ITM-CADENS-MEDICAL-SCANNER | 230-7 | CADENS medical scanner |
-| ITM-CADENS-PERSONNEL-FILES-ON-THE-TEAM | 330-25 | The CADENS personnel files |
-| ITM-CADENS-RESEARCH-LAB | 440-9 | The main research lab |
-| ITM-CADENS-STRIKE-MUNITION | 311-14 | The strike that drops Kain |
-| ITM-CADENS-TRANSPORT | 240-11 | CADENS transport |
-| ITM-CADENS-VULNERABILITIES-DOCUMENT | 330-13 | The VULNERABILITIES document |
+| ITM-CADENS-BADGE | 330-30 | The badge Bourn offers Ahdia |
+| ITM-CADENS-FEEDS-ON-THE-ACADEMY | 250-14 | FAERIS feeds of the Academy |
+| ITM-CADENS-MEDICAL-BAY | 440-5 | CADENS medical bay |
+| ITM-CADENS-MEDICAL-SCANNER | 230-13 | CADENS medical scanner |
+| ITM-CADENS-PERSONNEL-FILES-ON-THE-TEAM | 330-28 | The CADENS personnel files |
+| ITM-CADENS-RESEARCH-LAB | 440-14 | The main research lab |
+| ITM-CADENS-STRIKE-MUNITION | 311-15 | The strike that drops Kain |
+| ITM-CADENS-TRANSPORT | 240-12 | CADENS transport |
+| ITM-CADENS-VULNERABILITIES-DOCUMENT | 330-16 | The VULNERABILITIES document |
 | ITM-CAMBODIAN-BATTLE-AXE | 320-1 | The battle axe from Cambodia |
-| ITM-CCPD-RAID-PAPERWORK | 330-7 | The raid paperwork |
-| ITM-CHAIR-ARMRESTS | 313-7 | The chair armrests |
+| ITM-CCPD-RAID-PAPERWORK | 330-10 | The raid paperwork |
+| ITM-CHAIR-ARMRESTS | 313-10 | The chair armrests |
 | ITM-CHOSEN-ONE-ARTIFACTS | 320-3 | The scrolls of the chosen one |
-| ITM-COFFEE-MUG | 350-21 | Ahdia's coffee mug |
-| ITM-COMMUNITY-CENTER-DONATION-JAR | 350-32 | The donation jar |
-| ITM-CONSTRUCTION-SITE-WRENCH | 313-5 | The wrench |
-| ITM-COPIED-DRIVES | 330-21 | Data drives |
-| ITM-CR-7 | 230-1 | CR-7 |
+| ITM-COFFEE-MUG | 350-43 | Ahdia's coffee mug |
+| ITM-COMMUNITY-CENTER-DONATION-JAR | 350-61 | The donation jar |
+| ITM-CONSTRUCTION-SITE-WRENCH | 313-6 | The wrench |
+| ITM-COPIED-DRIVES | 330-24 | Data drives |
+| ITM-CR-7 | 230-4 | CR-7 |
 | ITM-DAGGER | 312-2 | The dagger on Firas's filing cabinet |
-| ITM-EMP | 260-3 | The EMP |
-| ITM-EXECUTIVE-AUTHORIZATION-SHEET | 330-28 | The authorization that came late |
+| ITM-EMP | 260-5 | The EMP |
+| ITM-EXECUTIVE-AUTHORIZATION-SHEET | 330-31 | The authorization that came late |
 | ITM-FAERIS-DRONE | 210-1 | FAERIS drone (the unit that tracks Ahdia) |
-| ITM-FAMILY-TENT | 350-1 | The tent and sleeping bags |
+| ITM-FAMILY-TENT | 350-3 | The tent and sleeping bags |
 | ITM-FIRAS-ARMOR | 220-1 | Firas's black tactical body armor |
 | ITM-FIRAS-POLICE-SCANNER | 250-1 | Police scanner |
-| ITM-FIRAS-SEDAN | 240-14 | Firas's gray sedan with the dent |
-| ITM-FRAMED-PHOTO | 350-28 | The framed photo Ahdia breaks |
+| ITM-FIRAS-SEDAN | 240-15 | Firas's gray sedan with the dent |
+| ITM-FRAMED-PHOTO | 350-55 | The framed photo Ahdia breaks |
 | ITM-GLOOM-GIRL-AUDIO-AMPLIFIER | 250-7 | Sound amplifier |
 | ITM-GLOOM-GIRL-GOPRO | 250-6 | GoPro headband camera |
 | ITM-GO-SQUAD-MASKS-AND-GEAR | 340-2 | Firas's ski mask |
 | ITM-GUARD-HAND-RADIO | 250-4 | The warehouse guard's hand radio |
 | ITM-GUARD-HANDGUN | 311-3 | The warehouse guard's handgun |
 | ITM-HAM-RADIOS | 250-2 | The squad's ham radios |
-| ITM-HYDRATION-PACKS | 340-7 | The hydration pack |
+| ITM-HYDRATION-PACKS | 340-12 | The hydration pack |
 | ITM-HYPER-SEED | 320-4 | The Hyper Seed |
 | ITM-INFRARED-GOGGLES | 220-3 | The squad's infrared goggles |
 | ITM-JERICHO-ARTIFACT-COLLECTION | 320-5 | The twenty-three cased artifacts |
-| ITM-KAIN-BRONZE-STATUE | 350-50 | The bronze Kain statue |
-| ITM-KAIN-CLONE-TANKS | 450-16 | The tank room under the building |
-| ITM-KAIN-CREDENZA-PHONE | 330-15 | Kain's credenza phone |
-| ITM-KAIN-FILE-ON-RUTH | 330-14 | The Ruth Carter file |
-| ITM-KAIN-PANIC-PLATE | 360-4 | The floor plate alarm |
-| ITM-KAIN-RINGS-AND-SUIT | 340-5 | Kain's rings |
-| ITM-KAIN-VAULT | 450-3 | The vault under the tower |
+| ITM-KAIN-BRONZE-STATUE | 350-104 | The bronze Kain statue |
+| ITM-KAIN-CLONE-TANKS | 450-27 | The tank room under the building |
+| ITM-KAIN-CREDENZA-PHONE | 330-18 | Kain's credenza phone |
+| ITM-KAIN-FILE-ON-RUTH | 330-17 | The Ruth Carter file |
+| ITM-KAIN-PANIC-PLATE | 360-13 | The floor plate alarm |
+| ITM-KAIN-RINGS-AND-SUIT | 340-10 | Kain's rings |
+| ITM-KAIN-VAULT | 450-8 | The vault under the tower |
 | ITM-KAIN-WAREHOUSE | 450-1 | Kain's dockside warehouse |
 | ITM-KIDNAPPERS-TRUCK | 240-2 | The truck at the museum |
-| ITM-LEAD-PIPE | 313-3 | The lead pipe |
-| ITM-LEAH-BEAN-POST-NAME-TAG | 340-15 | Leah's name tag |
-| ITM-LEAH-CLUTCH-CAMERA | 250-21 | Pinhole camera in Leah's clutch |
-| ITM-LEAH-DERBY-HELMET | 340-16 | Leah's jammer helmet |
-| ITM-LEAH-PUNCHING-BAG | 350-22 | Leah's punching bag |
-| ITM-LEAH-RED-DRESS-AND-HEELS | 340-24 | Leah's red dress |
+| ITM-LEAD-PIPE | 313-4 | The lead pipe |
+| ITM-LEAH-BEAN-POST-NAME-TAG | 340-21 | Leah's name tag |
+| ITM-LEAH-CLUTCH-CAMERA | 250-26 | Pinhole camera in Leah's clutch |
+| ITM-LEAH-DERBY-HELMET | 340-22 | Leah's jammer helmet |
+| ITM-LEAH-PUNCHING-BAG | 350-44 | Leah's punching bag |
+| ITM-LEAH-RED-DRESS-AND-HEELS | 340-31 | Leah's red dress |
 | ITM-MINIVAN | 240-4 | The minivan |
 | ITM-NIGHT-KNIGHT-COMBAT-KNIFE | 312-1 | Night Knight's combat knife |
-| ITM-OFFICERS-HANDCUFFS | 360-3 | Police handcuffs |
-| ITM-OFFICERS-HANDGUNS | 311-6 | The two officers' pistols |
-| ITM-PAINTING-IN-KAIN-OFFICE | 350-51 | The painting of the torn sky |
-| ITM-PARENTS-EXCAVATION-EQUIPMENT | 350-2 | The parents' excavation equipment |
-| ITM-PARKING-STRUCTURE-FOOTAGE | 330-11 | Kain's parking-structure footage |
-| ITM-PENTHOUSE-WALL-CLOCK | 350-26 | The wall clock that runs fast |
-| ITM-PHILIPS-SIDEARM | 311-13 | Philips's sidearm |
-| ITM-PHOTO-IN-TESS-FATHER-PICTURE-FRAME | 330-19 | The photo in Whitford's frame |
+| ITM-OFFICERS-HANDCUFFS | 360-6 | Police handcuffs |
+| ITM-OFFICERS-HANDGUNS | 311-7 | The two officers' pistols |
+| ITM-PAINTING-IN-KAIN-OFFICE | 350-106 | The painting of the torn sky |
+| ITM-PARENTS-EXCAVATION-EQUIPMENT | 350-6 | The parents' excavation equipment |
+| ITM-PARKING-STRUCTURE-FOOTAGE | 330-14 | Kain's parking-structure footage |
+| ITM-PENTHOUSE-WALL-CLOCK | 350-50 | The wall clock that runs fast |
+| ITM-PHILIPS-SIDEARM | 311-14 | Philips's sidearm |
+| ITM-PHOTO-IN-TESS-FATHER-PICTURE-FRAME | 330-22 | The photo in Whitford's frame |
 | ITM-POLICE-FLASHBANGS | 314-2 | Flashbang |
 | ITM-POLICE-HELICOPTER | 240-5 | Police helicopter |
-| ITM-POLICE-RIFLE | 311-11 | The folded rifle |
-| ITM-QUICK-CHANGE-STASH-BAGS | 340-8 | The squad's stash duffels |
-| ITM-RESTRAINTS-ON-KAIN-AND-HIS-MEN | 360-1 | The ropes, zip ties and chains |
-| ITM-RFID-CLONER | 250-22 | RFID cloner |
+| ITM-POLICE-RIFLE | 311-12 | The folded rifle |
+| ITM-QUICK-CHANGE-STASH-BAGS | 340-13 | The squad's stash duffels |
+| ITM-RESTRAINTS-ON-KAIN-AND-HIS-MEN | 360-3 | The ropes, zip ties and chains |
+| ITM-RFID-CLONER | 250-27 | RFID cloner |
 | ITM-RPG-LAUNCHER | 311-5 | Kain's rocket launcher |
 | ITM-RUTH-CADENS-TACTICAL-GEAR | 220-11 | Ruth's CADENS tactical gear |
-| ITM-RUTH-FRIDGE-PHOTOS | 350-30 | Photos of Ruth and Firas |
-| ITM-RUTH-MEDICAL-KIT | 350-6 | Ruth's medical bag |
-| ITM-RUTH-NORTH-FACE-WINDBREAKER | 340-4 | Ruth's windbreaker |
-| ITM-RUTH-PHONE | 330-4 | Ruth's phone |
+| ITM-RUTH-FRIDGE-PHOTOS | 350-58 | Photos of Ruth and Firas |
+| ITM-RUTH-MEDICAL-KIT | 350-14 | Ruth's medical bag |
+| ITM-RUTH-NORTH-FACE-WINDBREAKER | 340-6 | Ruth's windbreaker |
+| ITM-RUTH-PHONE | 330-5 | Ruth's phone |
 | ITM-RUTH-RADIO | 250-2 | The squad's ham radios |
-| ITM-RUTH-TABLET | 330-5 | Ruth's tablet |
-| ITM-RYU-ASSESSMENT-FILE-ON-AHDIA | 330-9 | Ryu's assessment file on Ahdia |
-| ITM-SHIPPING-CONTAINER-STACKS | 350-12 | The stacked shipping containers at the docks |
-| ITM-SHIPPING-CRATE-PLANK | 313-2 | The broken crate plank |
-| ITM-SHOTGUN-FRAGMENTS | 350-7 | Fragments from Firas's wound |
+| ITM-RUTH-TABLET | 330-6 | Ruth's tablet |
+| ITM-RYU-ASSESSMENT-FILE-ON-AHDIA | 330-12 | Ryu's assessment file on Ahdia |
+| ITM-SHIPPING-CONTAINER-STACKS | 350-25 | The stacked shipping containers at the docks |
+| ITM-SHIPPING-CRATE-PLANK | 313-3 | The broken crate plank |
+| ITM-SHOTGUN-FRAGMENTS | 350-16 | Fragments from Firas's wound |
 | ITM-SMOKE-GRENADES | 314-1 | Smoke grenades |
-| ITM-SWAT-TEAM-WEAPONS | 311-8 | SWAT semi-automatic weapons |
+| ITM-SWAT-TEAM-WEAPONS | 311-9 | SWAT semi-automatic weapons |
 | ITM-TAMOIS-HEART | 320-6 | The Heart of Tamois |
 | ITM-TAMOIS-HEARTS-IN-STORAGE | 320-8 | The three Hearts in storage |
 | ITM-TANK-HELMET | 220-8 | Tank armor |
-| ITM-TESS-LAPTOPS-AND-FEEDS | 250-20 | The three laptops on the milk crate |
-| ITM-TESS-PHONE | 330-17 | Tess's phone |
-| ITM-TESS-SERTRALINE-BOTTLE | 350-31 | Tess's Sertraline bottle |
-| ITM-TRIOMF-CRATE | 350-10 | The box that holds the Hyper Seed |
+| ITM-TESS-LAPTOPS-AND-FEEDS | 250-25 | The three laptops on the milk crate |
+| ITM-TESS-PHONE | 330-20 | Tess's phone |
+| ITM-TESS-SERTRALINE-BOTTLE | 350-59 | Tess's Sertraline bottle |
+| ITM-TRIOMF-CRATE | 350-21 | The box that holds the Hyper Seed |
 | ITM-U-S-ARMY-TRUCK | 240-1 | The Army truck |
-| ITM-VICTOR-REBAR-STAFF | 313-6 | Crimson Sable's rebar staff |
-| ITM-VICTOR-WEDDING-PHOTO | 350-33 | Victor's scratched wedding photo |
-| ITM-WAREHOUSE-SCHEMATICS | 330-16 | The warehouse schematics |
-| ITM-WHITFORD-CLASSIFIED-FOLDER-ON-CADENS | 330-12 | The CLASSIFIED folder |
+| ITM-VICTOR-REBAR-STAFF | 313-7 | Crimson Sable's rebar staff |
+| ITM-VICTOR-WEDDING-PHOTO | 350-62 | Victor's scratched wedding photo |
+| ITM-WAREHOUSE-SCHEMATICS | 330-19 | The warehouse schematics |
+| ITM-WHITFORD-CLASSIFIED-FOLDER-ON-CADENS | 330-15 | The CLASSIFIED folder |
 | LOC-ACADEMY | 430-1 | The parkour school (the Academy) |
-| LOC-BEAN-POST | 410-20 | The Bean Post |
+| LOC-BEAN-POST | 410-25 | The Bean Post |
 | LOC-CADENS-HQ | 440-2 | CADENS operations center |
 | LOC-CALEDONIA | 410-1 | Caledonia |
-| LOC-DOCKS | 410-12 | The docks, Caledonia Harbor |
-| LOC-DOUGLASS-BRIDGE | 410-18 | Frederick Douglass Bridge |
-| LOC-HOSPITAL | 410-7 | The hospital where Ruth works |
-| LOC-KAIN-MANSION | 450-7 | Kain's mansion |
-| LOC-KAIN-TOWER | 450-2 | Kain's office over the city |
+| LOC-DOCKS | 410-16 | The docks, Caledonia Harbor |
+| LOC-DOUGLASS-BRIDGE | 410-23 | Frederick Douglass Bridge |
+| LOC-HOSPITAL | 410-11 | The hospital where Ruth works |
+| LOC-KAIN-MANSION | 450-13 | Kain's mansion |
+| LOC-KAIN-TOWER | 450-6 | Kain's office over the city |
 | LOC-LITTLE-POLAND | 410-3 | Little Poland |
-| LOC-MAIN-STREET | 410-30 | Main Street |
-| LOC-MONTANA | 460-1 | Glacier National Park, Montana |
-| LOC-MONTCLAIR | 410-25 | Montclair Country Club |
-| LOC-MUSEUM | 410-10 | Natural History Museum |
-| LOC-OLD-CALEDONIA | 410-22 | The community center, Old Caledonia |
-| LOC-OVERLOOK | 410-9 | The Overlook |
+| LOC-MAIN-STREET | 410-39 | Main Street |
+| LOC-MONTANA | 460-2 | Glacier National Park, Montana |
+| LOC-MONTCLAIR | 410-32 | Montclair Country Club |
+| LOC-MUSEUM | 410-14 | Natural History Museum |
+| LOC-OLD-CALEDONIA | 410-27 | The community center, Old Caledonia |
+| LOC-OVERLOOK | 410-13 | The Overlook |
 | LOC-PENTHOUSE | 420-2 | Ahdia's penthouse |
-| LOC-RODRIGUEZ-BODEGA | 410-27 | Rodriguez's Bodega, Morrison Street |
+| LOC-RODRIGUEZ-BODEGA | 410-34 | Rodriguez's Bodega, Morrison Street |
 | MEC-CLONE-AVATARS | 720-24 | Kain has copies of himself |
-| MEC-CR7 | 230-1 | CR-7 |
+| MEC-CR7 | 230-4 | CR-7 |
 | MEC-FAERIS-TELEPORT | 610-3 | Translocation (FAERIS) |
 | MEC-HYPER-SEED | 320-4 | The Hyper Seed |
 | MEC-TAMOIS-HEART | 320-6 | The Heart of Tamois |
@@ -181,22 +181,22 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | SEC-BOURN-IS-OVERSEER | 720-14 | The Overseer is Bourn |
 | SEC-CADENS | 520-5 | CADENS |
 | SEC-CADENS-AUTHORIZATION-WAS-STALLED-FROM-AB | 710-52 | CADENS will not go without clearance |
-| SEC-CADENS-TECH-VULNERABILITY | 330-13 | The VULNERABILITIES document |
+| SEC-CADENS-TECH-VULNERABILITY | 330-16 | The VULNERABILITIES document |
 | SEC-CADENS-WATCHING-TEAM | 720-9 | CADENS is watching Ahdia |
-| SEC-CCPD-PLANS-TO-RAID-THE-OLD-CALEDONIA-COM | 330-7 | The raid paperwork |
+| SEC-CCPD-PLANS-TO-RAID-THE-OLD-CALEDONIA-COM | 330-10 | The raid paperwork |
 | SEC-CHOSEN-ONE-LEGEND | 730-2 | The chosen one legend |
 | SEC-COSMIC-THREAT-IS-COMING | 710-35 | The bigger mission coming |
-| SEC-CR7 | 230-1 | CR-7 |
+| SEC-CR7 | 230-4 | CR-7 |
 | SEC-DOCK-WAREHOUSE-TIP-IS-A-KAIN-WHITFORD-TR | 710-36 | The trap at District 7 |
 | SEC-DOWNTOWN-COVER-STORY | 720-23 | Kain blames an impersonator |
-| SEC-ENHANCEMENT-RESUMED-FROM-THE-CRAFT-AHDIA | 240-15 | The craft Ahdia took from the CADENS hangar |
+| SEC-ENHANCEMENT-RESUMED-FROM-THE-CRAFT-AHDIA | 240-16 | The craft Ahdia took from the CADENS hangar |
 | SEC-ENHANCER-IS-AHDIA | 720-20 | Ahdia is the source of the powers (team doesn't know) |
 | SEC-ENTITY-IN-THE-HALLWAY | 720-21 | What Ahdia saw in the hallway |
 | SEC-FAERIS | 210-2 | FAERIS |
 | SEC-FAERIS-DRONES-ARE-BECOMING-AWARE | 710-42 | FAERIS becomes aware |
 | SEC-FAERIS-DRONES-ARE-LEARNING-TO-REPLICATE | 710-40 | FAERIS learns to enhance without Ahdia |
 | SEC-FIRAS-CONDITION | 710-6 | Firas's recovery |
-| SEC-FIRAS-IS-THE-DRIVER-OF-THE-SEDAN | 240-14 | Firas's gray sedan with the dent |
+| SEC-FIRAS-IS-THE-DRIVER-OF-THE-SEDAN | 240-15 | Firas's gray sedan with the dent |
 | SEC-FIRAS-LEADS | 720-2 | Firas is a vigilante |
 | SEC-FIRAS-S-FATE | 710-58 | Firas goes into the singularity |
 | SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA | 320-7 | The Heart fragments in the four officers |
@@ -223,11 +223,11 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | SEC-TEAM-S-BREAK-WITH-RUTH | 710-55 | The team finds out Ruth lied |
 | SEC-TEAM-WENT-AFTER-KAIN-WITHOUT-POWERS | 710-47 | The squad fights without powers |
 | SEC-TEMPORALISTS | 730-4 | The Temporalist lineage |
-| SEC-TESS-IS-ON-ANTIDEPRESSANTS | 350-31 | Tess's Sertraline bottle |
+| SEC-TESS-IS-ON-ANTIDEPRESSANTS | 350-59 | Tess's Sertraline bottle |
 | SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST | 720-7 | Tess posts about the Go Squad |
 | SEC-TESS-S-TELEPORTATION-STILL-WORKS | 710-32 | Tess can't repeat the teleport |
 | SEC-TESS-USED-THE-CODENAMES-IN-HER-POSTS | 710-39 | The codenames are public |
-| SEC-UNKNOWN-VOICE-WOKE-AHDIA | 195-6 | The cold voice that says "Wake up" |
+| SEC-UNKNOWN-VOICE-WOKE-AHDIA | 195-7 | The cold voice that says "Wake up" |
 | SEC-VICTOR-S-WEDDING-PHOTO-WITH-THE-WOMAN-S | 720-11 | The woman scratched out of Victor's photo |
 | SEC-WHAT-AHDIA-EXPERIENCED-DURING-THE-BONDIN | 710-20 | What Ahdia saw when she bonded |
 | SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA | 720-10 | The parents worked beside CADENS in Montana |
@@ -284,7 +284,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | THR-POLICE-VS-THE-GO-SQUAD | 710-27 | Chief Whitford hunts the squad |
 | THR-PUBLIC-COVER-STORY | 720-23 | Kain blames an impersonator |
 | THR-RUTH-AND-CADENS | 710-41 | Ruth becomes CADENS liaison |
-| THR-RUTH-CR-7-RESEARCH | 230-1 | CR-7 |
+| THR-RUTH-CR-7-RESEARCH | 230-4 | CR-7 |
 | THR-RUTH-MISSING-SINCE-THE-DOCKS | 710-44 | Ruth returns with CADENS |
 | THR-SINGULARITY-DOWNTOWN | 730-10 | The singularity |
 | THR-TANK | 610-13 | Tank strength |

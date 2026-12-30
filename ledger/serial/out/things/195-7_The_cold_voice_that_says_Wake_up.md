@@ -1,0 +1,41 @@
+# 195-7 The cold voice that says "Wake up"
+
+Beings that are not people. Named code in the ledgers: SEC-UNKNOWN-VOICE-WOKE-AHDIA.
+
+| Concept | Book 1 count |
+|---|---|
+| 100 On the page | 1 |
+| 210 Looks | 1 |
+| 400 Speaks | 1 |
+| 600 Acts | 1 |
+| 630 Setup | 1 |
+
+## 100 On the page
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 195-7.1.24.100.001 | 24:39 | line 39 |  |
+
+## 210 Looks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 195-7.1.24.210.001 | 24:37 | cold and final |  |
+
+## 400 Speaks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 195-7.1.24.400.001 | 24:39 | Wake up. |  |
+
+## 600 Acts
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 195-7.1.24.600.001 | 24:39 | wakes her |  |
+
+## 630 Setup
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 195-7.1.24.630.001 | 24:37 | not the Seed |  |

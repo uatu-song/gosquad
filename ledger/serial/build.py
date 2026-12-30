@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build the serial codex from register.txt + tags/. Usage: build.py [--quiet]
 Tag lines:  '@5-78 key,key'  on the page;   'say 19 ruth[,x]'  speaker override (replaces the bank);
+            'not 24 key'  the machine matched a name that is not this thing;
             '37 key[,key] concept text; key concept text'."""
 import re,sys,json,glob,os,collections
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(os.path.dirname(H))
@@ -38,7 +39,7 @@ for ci,c in enumerate(CH):
     if not os.path.exists(f):continue
     L=[norm(x.rstrip('\n')) for x in open(path(c))]
     body=[i+1 for i,x in enumerate(L) if x.strip() and not x.startswith('<!--') and not re.match(r'(#( |$)|---+$)',x.strip())]
-    seen=set();over={};mine=[]
+    seen=set();over={};mine=[];no=set()
     for t in open(f):
         t=norm(t.strip())
         if not t or t[0]=='#':continue
@@ -50,6 +51,8 @@ for ci,c in enumerate(CH):
             continue
         if t.startswith('say '):
             _,n,ks=t.split();over[int(n)]=[] if ks=='-' else ks.split(',');continue
+        if t.startswith('not '):
+            _,n,k=t.split();no.add((int(n),k));continue
         n,r=t.split(' ',1);n=int(n);seen.add(n)
         if n not in body:bad.append(f'{c}:{n} not a prose line')
         for p in re.split(r'; (?=[\w,-]+ (?:'+'|'.join(CON)+r')\b)',r):
@@ -75,7 +78,7 @@ for ci,c in enumerate(CH):
     for k,v in reg.items():
         if v['re']:
             for n in body:
-                if v['re'].search(L[n-1]):mine.append((k,'named',n,'',()))
+                if (n,k) not in no and v['re'].search(L[n-1]):mine.append((k,'named',n,'',()))
     for k,*_ in mine:
         if k not in reg:bad.append(f'{c}: key {k} not in register')
     mine=[m for m in mine if m[0] in reg]

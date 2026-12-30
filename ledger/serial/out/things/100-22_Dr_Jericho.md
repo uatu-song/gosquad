@@ -55,7 +55,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-22.1.17.220.001 | 17:213 | slid down | Jericho's glasses |
 | 100-22.1.17.220.002 | 17:221 |  | Jericho's glasses |
 | 100-22.1.21.220.003 | 21:229 | older, thin | Jericho's cardigan |
-| 100-22.1.23.220.004 | 23:61 |  | Jericho's glasses |
+| 100-22.1.23.220.004 | 23:61 |  | Jericho's glasses, The jacket Firas puts on Jericho |
 | 100-22.1.23.220.005 | 23:95 |  | Jericho's glasses |
 
 ## 230 Body

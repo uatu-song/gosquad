@@ -82,3 +82,19 @@
 36 warehouse use
 58 ruth,firas use
 25 armor1 use
+# third pass: small props, places and real-world references
+30 kainads use on every channel; biggulp use
+32 godfather use; goodfellas use
+36 skylight use Firas breaks through; catwalk use; trapdoor use; whcrates use vaulted over
+38 sheets use pillows
+58 guestroom use the window
+62 batmanref use; batgirl use
+63 slurpee use; parliaments use
+68 powerrangers use "the putty patrol"
+70 stitches use
+71 guestroom use
+75 bali use surfing
+78 youtube use; snacks use cereal; dyepack use
+5 kevlar use
+14 grandave use
+32 kaincampaign use

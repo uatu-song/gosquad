@@ -32,3 +32,9 @@ say 41 tess
 # second pass: things on the line that the first pass left out
 29 fourtanks use
 55 squad use
+# third pass: small props, places and real-world references
+1 fireescape use; mainalley use
+13 firasjacket use a t-shirt
+1 bus use
+11 rebar use
+29 fragments4 use

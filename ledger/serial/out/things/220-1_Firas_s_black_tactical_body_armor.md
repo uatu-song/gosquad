@@ -7,7 +7,7 @@ Tech: suits and powered gear. Named code in the ledgers: ITM-FIRAS-ARMOR.
 | 200 Fact | 2 |
 | 210 Looks | 4 |
 | 220 Wears | 14 |
-| 610 Used | 13 |
+| 610 Used | 14 |
 
 ## 200 Fact
 
@@ -61,3 +61,4 @@ Tech: suits and powered gear. Named code in the ledgers: ITM-FIRAS-ARMOR.
 | 220-1.1.26.610.011 | 26:167 | takes it | Ahdia Bacchus |
 | 220-1.1.28.610.012 | 28:17 |  |  |
 | 220-1.1.28.610.013 | 28:29 |  |  |
+| 220-1.1.29.610.014 | 29:71 |  |  |

@@ -137,3 +137,18 @@ say 213 tech2
 201 livefeeds use
 217 unpowered use
 237 unpowered use
+# third pass: small props, places and real-world references
+3 holdbench use
+41 holdpanel use
+47 holdpanel use
+49 holdpanel use
+61 jericho,docjacket wear
+147 holdpanel use
+153 holdpanel use
+181 selfchair use
+183 casecart use
+211 casecart use
+69 patientbed use
+1 loadingdock use
+65 heart use
+213 cases4 use the suits

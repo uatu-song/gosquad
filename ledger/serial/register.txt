@@ -10,7 +10,7 @@ mug3|100|Right mugger||
 catlady|100|The old lady with the cat||
 faraz|100|Faraz Bacchus|CHR-FARAZ|Faraz
 naima|100|Naima Bacchus|CHR-NAIMA|Naima
-ahdia|100|Ahdia Bacchus|CHR-AHDIA|Ahdia
+ahdia|100|Ahdia Bacchus|CHR-AHDIA|Ahdia/Ahdi/Ms. Bacchus/Auerbach
 nanny|100|The Bacchus children's nanny||
 sender|100|The person who sent the Bacchuses to Montana||
 chosen|100|The chosen one of the legend||chosen one
@@ -96,7 +96,7 @@ bothand|810|Both/and|THM-BOTH-AND|
 powerover|810|Power without oversight|THM-POWER-WITHOUT-OVERSIGHT|
 ruthphone|330|Ruth's phone|ITM-RUTH-PHONE|
 ben|100|Ben Bukowski|CHR-BEN|Ben/Night Knight/Knight/Bukowski
-tess|100|Tess Whitford|CHR-TESS|Tess/Gloom Girl/Gloomy
+tess|100|Tess Whitford|CHR-TESS|Tess/Gloom Girl/Gloomy/Glooms
 victor|100|Victor Hernandez|CHR-VICTOR|Victor/Crimson Sable/Sable/Crimson/Hernandez
 leah|100|Leah Turner|CHR-LEAH|Leah/Battlea/Lea
 kain|100|Harding Kain|CHR-KAIN|Kain/Harding
@@ -284,7 +284,7 @@ dog1|195|The dog frozen mid-bark||
 opscenter|440|CADENS operations center|LOC-CADENS-HQ|
 confroom|440|CADENS conference room||conference room/Conference room
 taxi|240|The taxi in the freeze||taxi
-livefeeds|250|CADENS wall of live feeds||
+livefeeds|250|CADENS live feeds||
 holodisplays|250|CADENS holographic displays||Holographic displays
 mopcart|350|The janitor's mop cart||mop cart
 waterbottle|350|The water bottle||water bottle
@@ -387,7 +387,7 @@ reed|100|Reed, Kain's aide|CHR-REED|Reed
 kgrand|100|Kain's grandfather||
 kfather|100|Kain's father||
 overseer|720|The Overseer is Bourn|THR-OVERSEER-IDENTITY SEC-BOURN-IS-OVERSEER|Overseer
-secdef|100|The Secretary of Defense||Secretary of Defense
+secdef|100|The Secretary of Defense||Secretary of Defense/SecDef
 surgchief|100|The chief of surgery Ruth crossed||chief of surgery
 vguard1|100|First vault guard||
 vguard2|100|Second vault guard||
@@ -672,3 +672,252 @@ ruthgear|220|Ruth's body armor||
 wetarmor|220|Tess's armor||
 jerichotablet|250|The tablet Jericho reads from||
 flightroof2|410|The residential roof under Ahdia's craft||
+# third pass: small props, places and real-world references
+batmanref|740|Batman||
+daredevil|740|Daredevil||
+burgerking|740|Burger King||
+tabletopfb|740|Electronic tabletop football||
+hawking|740|Hawking radiation||
+schrodinger|740|Schrödinger's cat||
+redlight|740|Red light, green light (the game)||
+hideseek|740|Hide-and-go-seek||
+greys|740|Grey's Anatomy||
+usanetwork|740|USA Network||
+breakingbad|740|Breaking Bad||
+medshows|740|TV medical dramas in general||
+subwaysand|740|Subway (sandwiches)||
+biggulp|740|Big Gulp||
+slurpee|740|Slurpee||
+parliaments|740|Parliament cigarettes||
+godfather|740|The Godfather||
+goodfellas|740|Goodfellas||
+batgirl|740|Batgirl||
+powerrangers|740|Power Rangers (the putty patrol)||
+youtube|740|YouTube||
+northface|740|The North Face||
+animalplanet|740|Animal Planet||
+hellmuth|740|Phil Hellmuth and the World Series of Poker||
+espn|740|ESPN and ESPN2||
+pba|740|Professional Bowlers Association||
+pabst|740|Pabst Blue Ribbon||
+spiderman|740|Spider-Man||
+disneyplus|740|Disney+||
+dior|740|Fahrenheit by Christian Dior||
+wsonoma|740|Williams Sonoma ("Wiseguy & Sonoma")||
+amazonprime|740|Amazon Prime ("Amazon Prime Suspect")||
+bedbath|740|Bed Bath & Beyond ("Blood, Bath, and Beyond")||
+surlatable|740|Sur La Table ("Sur la Tombstone")||
+cratebarrel|740|Crate and Barrel ("Crate and Shallow Burial")||
+targetstore|740|Target (the store)||
+robin|740|Robin, the Boy Wonder||
+starwars|740|Star Wars||
+goldilocks|740|Goldilocks||
+washington|740|George Washington||
+jefferson|740|Thomas Jefferson||
+superman|740|Superman||
+elvisref|740|Elvis Presley||
+coke|740|Coca-Cola||
+rocky|740|Rocky||
+cat|195|The old lady's cat||
+roofroute|410|The rooftop route to Little Poland||
+fireescape|410|Fire escapes||
+subway|410|The Caledonia subway||
+minivanalley|410|The alley by the minivan stop||
+elevator1|420|The penthouse elevator||
+pentbath|420|Ahdia's bathroom||
+guestroom|420|Ahdia's guest bedroom||
+skylight|450|The dockside warehouse's roof windows||
+catwalk|450|The dockside warehouse catwalk||
+trapdoor|450|The dockside warehouse trapdoor||
+whstairs|450|The dockside warehouse stairs||
+bali|460|Bali||
+canada|460|Canada||
+mexico|460|Mexico||
+academyoffice|430|Firas's office at the Academy||
+climbwall|430|The Academy climbing wall||
+kainads|540|Kain's campaign ads||
+dumpster1|350|The dumpsters in the bakery alley||
+gloves1|340|Firas's gloves||
+telepole|360|The telephone pole||
+pierogi|350|The pierogies of Little Poland||
+pancakes|350|Chocolate chip pancakes||
+campfire|350|The campfire and kindling||
+farazphone|330|Faraz's phone||
+nightstand|350|Ahdia's nightstand||
+bardrinks|350|The drinks at the restaurant bar||
+couch|350|Ahdia's couch||
+scissors|230|Ruth's scissors||
+medgloves|230|Ruth's medical gloves||
+tweezers|230|Ruth's tweezers and bowl||
+syringe|230|The CR-7 syringe||
+sheets|350|The guest bed's sheets and pillows||
+ruthwatch|340|Ruth's watch||
+ahdiabandage|230|The bandage on Ahdia's arm||
+brokenbottle|313|The bottle broken over Firas in the park||
+picnic|350|The Overlook picnic||
+snacks|350|Ahdia's snacks and drinks||
+dyepack|350|The dye pack Ahdia imagines||
+stitches|230|Firas's stitches||
+garbagebin|350|The garbage bin Ahdia climbs||
+dinnerwear|340|Ahdia's dinner clothes||
+whcrates|350|Other crates at the dockside warehouse||
+guardclothes|340|The warehouse guard's blazer and turtleneck||
+couscous|350|Naima's couscous and bagita||
+momapron|340|Naima's apron||
+whlight|360|The light over the crate||
+breakers|360|The warehouse breakers||
+uzis|311|The Uzis Carl Tucker describes||
+copflashlight|350|The minivan officers' flashlights||
+platform|360|The window cleaners' platform||
+carseat|350|The child's car seat||
+megaphone|250|Police megaphones||
+scaffold1|360|The scaffolding Gloom Girl hides under||
+workbench|350|The workbench at the construction site||
+siteflash|350|Police flashlights at the construction site and rooftop||
+mats|350|The Academy mats||
+remote|350|The gym TV remote||
+filecab|350|Firas's filing cabinet||
+sneakers|340|Ahdia's sneakers||
+startrek|740|Star Trek||
+xfiles|740|The X-Files||
+flash|740|The Flash||
+dccomics|740|DC Comics||
+xmen|740|The X-Men||
+marvel|740|Marvel||
+jojo|740|JoJo's Bizarre Adventure ("Za Warudo!")||
+nejm|740|The New England Journal of Medicine||
+sharpie|740|Sharpie||
+derbymovie|740|"That roller derby movie"||
+thinmints|740|Thin Mints||
+homecoming|740|Spider-Man: Homecoming||
+dbz|740|Dragon Ball Z||
+stairwell|420|The stairwell of Ahdia's building||
+kitchen|420|Ahdia's kitchen||
+firestair|410|The fire stair where Ahdia carries Gloom Girl||
+cryalley|410|The alley where Ahdia collapses||
+wellwindow|440|The window over the CADENS facility||
+changeroom|440|The CADENS changing room||
+firerange|440|The armory firing range||
+ahdiatv|350|Ahdia's TV||
+housekey|330|Ahdia's front door key||
+stoveclock|350|Ahdia's stove clock||
+fridge|350|Ahdia's refrigerator||
+microwave|350|Ahdia's microwave||
+cushions|350|Ahdia's practice furniture (cushions, cereal boxes, ottoman)||
+droppedbook|350|The book Ahdia dropped in frozen time||
+conftable|350|The CADENS conference table||
+ibuprofen|350|Ahdia's ibuprofen||
+futon|350|Tess's futon||
+doorstop|350|The community center doorstop||
+flyers|330|The community center flyers||
+ryuchair|350|Ryu's wheeled chair and stool||
+ryumonitors|350|Ryu's lab monitors, consoles and cables||
+armmirror|350|The armory mirror||
+testball|260|The suspended ball in the training room||
+walltimer|260|The training room timer||
+tq7bed|350|The bed and nightstand in Temporary Quarters 7||
+wizardoz|740|The Wizard of Oz||
+jeangrey|740|Jean Grey||
+hkmovies|740|Hong Kong action movies||
+fightclub|740|Fight Club ("The first rule of...")||
+bond|740|James Bond||
+bunkerlift|440|The elevator at CADENS||
+bunkerchairs|350|The bunker chairs||
+bunkerscreens|250|The bunker screens and consoles||
+bench1|350|The community center bench||
+towerlift|450|The tower elevator||
+kaindesk|350|Kain's desk in the tower office||
+intercom|250|Kain's intercom||
+kainwindow|450|The window of Kain's tower office||
+jtable|350|The steel table in the vault||
+armoredcars|240|Kain's father's armored cars||
+diamonds|350|The Kain family's diamonds||
+floodlights|360|Floodlights at the docks trap||
+trapflash|350|Police flashlights at the docks trap||
+pallet|350|The stacked pallet Leah goes through||
+bollard|360|The bollard||
+yardlights|360|The container yard lights||
+obswindow|440|The observation window over Ahdia||
+chamberwindow|440|The test chamber window||
+molmodel|250|The turning molecular model||
+labsink|360|The research lab sink||
+traytable|350|The tray table by Ahdia's bed||
+patientbed|350|Ahdia's bed in medical||
+acadcouch|350|The Academy couch||
+firaschair|350|The chair Firas sits in for the gala plan||
+firasbandage|230|Firas's bandages||
+gymmirrors|350|The Academy mirrors||
+commscase|250|Ben's comms case||
+planmarker|350|Ben's marker||
+warmtrays|350|The caterers' warming trays||
+tablecloth|350|The caterers' tablecloth||
+rodcup|350|Mr. Rodriguez's paper cup of coffee||
+chiprack|350|The bodega chip rack||
+milkcrate|350|Tess's milk crate||
+gardentables|350|The gala tables on the west lawn||
+mstairs|450|The mansion stairs||
+mbalcony|450|The mansion office balcony||
+kainshoe|340|Kain's shoe||
+jcoffee|350|The coffee at Jericho's workstation||
+godzilla|740|Godzilla||
+markymark|740|Marky Mark and the Funky Bunch||
+looney|740|Wile E. Coyote cartoons||
+kaiju|740|Kaiju films||
+workcomedy|740|Workplace comedies on TV||
+chickenlittle|740|Chicken Little||
+mainalley|410|The alley mouth on Main Street||
+aptbuilding|410|The apartment building Kain walks through||
+drillschool|410|The school with the drill stairwell||
+moffglass|450|The mansion office's west window||
+hedge|450|The mansion hedge||
+kainlift|450|The elevators down to the tank room||
+hangar|440|The CADENS hangar||
+bookcases|350|The mansion office bookcases||
+mbreakers|360|The mansion breaker box||
+molding|360|The mansion office crown molding||
+alleycrate|350|The milk crate in the row house alley||
+bathrobe|340|The woman's bathrobe and slippers||
+acadboard|350|The Academy whiteboard||
+holdbench|350|The transport benches||
+holdpanel|250|The transport's screen and comms panel||
+docjacket|340|The jacket Firas puts on Jericho||
+selfchair|350|The chair that adjusts itself||
+casecart|350|The cart with the armor cases||
+dreamcup|350|The coffee cup in the dream||
+dosecabinet|350|The medical cabinet||
+medclock|350|The wall clock in Ahdia's medical room||
+mailbox|360|The mailbox on Main Street||
+hydrant|360|The hydrant on Main Street||
+parksign|360|The parking sign on Main Street||
+meter|360|The parking meter on Main Street||
+lightpole|360|The light pole on Main Street||
+padthai|350|Ahdia's pad thai||
+smokealarm|350|Ahdia's smoke alarm||
+firasjacket|340|Firas's jacket and shirts||
+gobag|350|Firas's go-bag||
+forearmdev|250|The operative's forearm display||
+bourndesk|350|Bourn's desk and chair||
+bournintercom|250|Bourn's intercom||
+bournmonitor|250|Bourn's monitor||
+fireplace|350|The fireplace in the team's room||
+geartable|350|The coffee table covered in gear||
+coilline|350|The coil of line||
+ruthharness|340|Ruth's rebuilt harness||
+benvest|340|Ben's old vest||
+leahpads|340|Leah's skating pads||
+ahdiacoat|340|Ahdia's coat and socks||
+ryutie|340|Ryu's tie||
+podium|350|The podium and flags at Kain's press conference||
+presscams|250|The press cameras||
+tanks|450|The tanks with the Kain copies||
+whitecoat|340|The Intermediary's white coat||
+kevlar|740|Kevlar||
+lycra|740|Lycra||
+plexiglas|740|Plexiglas||
+usa|460|The United States||
+africa|460|The African plains||
+grandave|410|Grand Avenue||
+derbytrack|410|The roller derby track||
+squadboots|340|The squad's boots||
+officecarpet|350|The mansion office carpet||
+obschair|350|The chair in the CADENS medical bay||

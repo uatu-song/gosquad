@@ -8,7 +8,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 110 Named | 147 |
 | 200 Fact | 12 |
 | 210 Looks | 8 |
-| 220 Wears | 6 |
+| 220 Wears | 7 |
 | 230 Body | 16 |
 | 240 Mind | 42 |
 | 300 Uses ability | 33 |
@@ -95,6 +95,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-21.1.21.220.004 | 21:71 |  | Leah's red dress |
 | 100-21.1.22.220.005 | 22:19 | barefoot | Leah's red dress |
 | 100-21.1.23.220.006 | 23:1 | wrecked, barefoot | Leah's red dress |
+| 100-21.1.30.220.007 | 30:325 |  | Leah's skating pads |
 
 ## 230 Body
 

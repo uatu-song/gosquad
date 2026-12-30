@@ -66,7 +66,7 @@ say 427 -
 121 intercomvoice act
 125 carl act; tuckershow use; tuckershow fact official story is a gas leak; walltv use; squad body exhausted; academy look a fireplace nobody used; caledonia fact evacuated; nationalguard use; carl,fearsell theme; clock when a day and a half; ccpd use; squad,secretid use
 127 ruth act mutes it; walltv use; carl use
-129 radio look tape on the battery doors; cases4,casemen use taken back; radio use; ropes use; clock when that morning
+129 radio look tape on the battery doors; cases4,casemen use taken back; radio use; clock when that morning
 131 cases4 use; victor feel wistful
 133 leah,victor bond teases
 135 victor body arm nearly taken off; cases4 use
@@ -161,7 +161,7 @@ say 427 -
 317 leah feel hopeful
 319 ruth act; squad,ruth bond
 323 flightroof look the highest roof, sunset; clock when sunset, the day after; squad use five shadows
-325 cases4 wear matte black armor on all five; ben,vest wear; leah look skating pads strapped over; tess,hoodie wear hood up; victor,rebar use; ruth,ropes use a harness she rebuilt; bourncraft look forty feet of nothing, no shadow; bourncraft use
+325 cases4 wear matte black armor on all five; leah look skating pads strapped over; tess,hoodie wear hood up; victor,rebar use; bourncraft look forty feet of nothing, no shadow; bourncraft use
 327 ahdia act in their ears; earpieces use
 329 ruth act
 331 ruth act
@@ -239,3 +239,51 @@ say 427 -
 359 bourncraft use
 361 livefeeds use
 385 tankroom use
+# third pass: small props, places and real-world references
+1 wellwindow use
+13 wellwindow use
+29 bourndesk use
+33 bourndesk use
+41 bourndesk use
+67 workcomedy use
+85 bourndesk use the right-hand drawer
+89 bourndesk use
+97 bourndesk use
+99 couch use
+115 bourndesk use
+119 bournintercom use
+121 bournintercom use
+125 fireplace use; geartable use; chickenlittle use
+129 geartable use; coilline use; bunkerlift use
+143 geartable use
+183 geartable use
+193 ahdia,ahdiacoat wear
+197 ryu,ryutie wear
+211 bournmonitor use
+235 bournmonitor use
+243 bournmonitor use; podium use
+279 bourndesk use
+293 couch use
+305 geartable use
+309 geartable use
+325 ben,benvest wear; leah,leahpads wear; ruth,ruthharness wear
+347 drillschool use
+359 hangar use; ahdia,ahdiacoat wear
+375 presscams use
+379 kainlift use
+383 kainlift use
+387 tanks use
+389 tanks use
+393 caller,whitecoat wear
+not 181 pajamas
+251 bourndesk use the chair
+331 flightroof use; ruth,squadboots wear
+345 flightroof use
+349 ruth,squadboots wear
+355 cornerstore use the roof across from it
+385 kainshoe use
+159 kaincampaign use
+163 geartable use
+245 kaincampaign use
+349 cornerstore use the roof across from it
+371 kaincampaign use

@@ -19,4 +19,4 @@ Places: homes.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 420-1.1.07.610.001 | 7:33 |  | Ahdia's dream of her mother's kitchen |
+| 420-1.1.07.610.001 | 7:33 | the hallway and her bedroom | Ahdia's dream of her mother's kitchen |

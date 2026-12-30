@@ -31,4 +31,4 @@ Tech: FAERIS and its parts.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 210-6.1.19.610.001 | 19:113 | shows the feeds | CADENS wall of live feeds |
+| 210-6.1.19.610.001 | 19:113 | shows the feeds | CADENS live feeds |

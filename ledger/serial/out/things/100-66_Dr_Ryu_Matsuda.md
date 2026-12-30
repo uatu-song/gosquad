@@ -8,7 +8,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 110 Named | 60 |
 | 200 Fact | 14 |
 | 210 Looks | 11 |
-| 220 Wears | 5 |
+| 220 Wears | 6 |
 | 230 Body | 4 |
 | 240 Mind | 37 |
 | 300 Uses ability | 6 |
@@ -81,6 +81,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-66.1.19.220.003 | 19:111 |  | Ryu's windbreaker and lanyard, Ryu's badge |
 | 100-66.1.20.220.004 | 20:11 |  | Ryu's glasses, Ryu's badge |
 | 100-66.1.24.220.005 | 24:45 |  | Ryu's glasses |
+| 100-66.1.30.220.006 | 30:197 |  | Ryu's tie |
 
 ## 230 Body
 

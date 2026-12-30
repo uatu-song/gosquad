@@ -106,7 +106,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-1.1.01.220.001 | 1:17 | pulls it on | Firas's ski mask |
-| 100-1.1.01.220.002 | 1:35 | all black, no cape, no markings | Firas's black tactical body armor, Firas's ski mask, The utility belts |
+| 100-1.1.01.220.002 | 1:35 | all black, no cape, no markings; all black | Firas's black tactical body armor, Firas's ski mask, The utility belts, Firas's gloves |
 | 100-1.1.03.220.003 | 3:33 |  | Firas's black tactical body armor |
 | 100-1.1.05.220.004 | 5:24 | changes into it | Firas's black tactical body armor |
 | 100-1.1.14a.220.005 | 14a:99 | yesterday's clothes |  |

@@ -6,7 +6,7 @@ Places: not physical.
 |---|---|
 | 210 Looks | 1 |
 | 600 Acts | 1 |
-| 610 Used | 1 |
+| 610 Used | 2 |
 
 ## 210 Looks
 
@@ -25,3 +25,4 @@ Places: not physical.
 | Code | Line | What | With |
 |---|---|---|---|
 | 470-1.1.07.610.001 | 7:33 |  | The Bacchus family home |
+| 470-1.1.07.610.002 | 7:36 |  |  |

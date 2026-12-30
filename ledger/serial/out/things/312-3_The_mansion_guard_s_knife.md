@@ -5,7 +5,7 @@ Props, weapons: blades.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 1 |
-| 610 Used | 3 |
+| 610 Used | 4 |
 
 ## 600 Acts
 
@@ -20,3 +20,4 @@ Props, weapons: blades.
 | 312-3.1.22.610.001 | 22:77 |  |  |
 | 312-3.1.22.610.002 | 22:87 |  | The chandelier |
 | 312-3.1.22.610.003 | 22:89 |  | The oak desk |
+| 312-3.1.22.610.004 | 22:93 |  |  |

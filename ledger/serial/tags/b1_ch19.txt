@@ -110,3 +110,17 @@
 127 cadens use
 161 warehouse use; drone use
 167 ahdiahelped use
+# third pass: small props, places and real-world references
+5 yardlights use
+17 containeryard use
+29 yardlights use; containeryard use
+45 containeryard use
+49 containeryard use he goes through a container
+113 containeryard use
+161 obswindow use
+173 obswindow use
+199 obswindow use
+203 obswindow use
+157 obschair use
+21 docks use the dock edge
+113 docks use

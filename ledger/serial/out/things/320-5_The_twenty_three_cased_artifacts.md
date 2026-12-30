@@ -27,6 +27,6 @@ Props: artifacts. Named code in the ledgers: ITM-JERICHO-ARTIFACT-COLLECTION.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 320-5.1.17.610.001 | 17:195 |  |  |
+| 320-5.1.17.610.001 | 17:209 |  |  |
 | 320-5.1.21.610.002 | 21:153 |  |  |
 | 320-5.1.21.610.003 | 21:181 | on shelves |  |

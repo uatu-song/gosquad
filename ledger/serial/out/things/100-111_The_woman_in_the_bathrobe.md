@@ -7,6 +7,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 100 On the page | 1 |
 | 200 Fact | 1 |
 | 210 Looks | 1 |
+| 220 Wears | 1 |
 | 400 Speaks | 4 |
 | 500 Relationship | 2 |
 | 600 Acts | 4 |
@@ -30,6 +31,12 @@ People, one number each, named or not (thugs, bystanders, voices).
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-111.1.22.210.001 | 22:143 | in her sixties, bathrobe and slippers |  |
+
+## 220 Wears
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-111.1.22.220.001 | 22:143 |  | The woman's bathrobe and slippers |
 
 ## 400 Speaks
 

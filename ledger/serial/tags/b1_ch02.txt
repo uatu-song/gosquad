@@ -100,3 +100,28 @@ say 71 naima,faraz
 23 faraz,ahdia bond
 52 legend use
 93 faraz use
+# third pass: small props, places and real-world references
+21 campfire use
+25 pancakes use the prize
+26 pancakes use chocolate chips
+34 tent use Ahdia's sleeping bag
+35 campfire use kindling to gather
+37 tent use the poles
+47 campfire use kindling, the fire pit
+48 campfire use kindling
+50 campfire use
+62 hawking use Faraz explains it
+67 schrodinger use Faraz compares the legend to it
+70 farazphone use the call Ahdia overheard; schrodinger use "She thought we were getting a cat"
+71 schrodinger use
+77 tent use Ahdia's sleeping bag
+81 redlight use
+82 hideseek use
+83 redlight use
+84 redlight use
+85 redlight use
+92 childcare use the army base
+6 usa use "the States"
+8 usa use
+75 tent use
+93 parentsgear use setting up camp

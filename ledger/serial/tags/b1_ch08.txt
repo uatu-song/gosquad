@@ -41,3 +41,6 @@
 33 warehouse use
 35 ahdia body bullet wound
 39 warehouse use
+# third pass: small props, places and real-world references
+28 whcrates use
+35 crate use

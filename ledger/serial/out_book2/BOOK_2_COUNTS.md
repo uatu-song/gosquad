@@ -46,7 +46,7 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 195-7 | Bellatrix |  | 36 |
+| 195-8 | Bellatrix |  | 36 |
 | 195-P1 | Eidolon |  | 19 |
 | 195-P2 | The Helminth |  | 6 |
 
@@ -67,7 +67,7 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 230-1 | CR-7 |  | 7 |
+| 230-4 | CR-7 |  | 7 |
 
 ## 260 Tech: other devices
 
@@ -79,7 +79,7 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 313-6 | Crimson Sable's rebar staff |  | 2 |
+| 313-7 | Crimson Sable's rebar staff |  | 2 |
 
 ## 320 Props: artifacts
 
@@ -112,7 +112,7 @@
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
 | 410-1 | Caledonia | 1 | 4 |
-| 410-22 | The community center, Old Caledonia |  | 1 |
+| 410-27 | The community center, Old Caledonia |  | 1 |
 | 410-P1 | The march route, worst-off blocks to gentrified | 1 |  |
 | 410-P2 | The street where the police line closes | 1 |  |
 | 410-P3 | The rooftop gap in the flashback | 3 |  |
@@ -134,7 +134,7 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 460-1 | Glacier National Park, Montana |  | 1 |
+| 460-2 | Glacier National Park, Montana |  | 1 |
 | 460-P1 | Exile Island |  | 13 |
 
 ## 470 Places: not physical

@@ -7,6 +7,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100 On the page | 2 |
 | 200 Fact | 4 |
 | 210 Looks | 2 |
+| 220 Wears | 1 |
 | 400 Speaks | 30 |
 | 500 Relationship | 3 |
 | 600 Acts | 22 |
@@ -35,6 +36,12 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-80.1.17.210.001 | 17:251 | precise, clinical voice, learned English "as a technical specification" |  |
 | 100-80.1.30.210.002 | 30:393 | white coat, no badge, ageless, proportions a degree off |  |
+
+## 220 Wears
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-80.1.30.220.001 | 30:393 |  | The Intermediary's white coat |
 
 ## 400 Speaks
 

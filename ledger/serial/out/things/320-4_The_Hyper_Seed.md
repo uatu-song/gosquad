@@ -5,7 +5,7 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 38 |
-| 200 Fact | 15 |
+| 200 Fact | 14 |
 | 210 Looks | 7 |
 | 310 Ability limit | 2 |
 | 500 Relationship | 1 |
@@ -34,9 +34,8 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 | 320-4.1.15.200.010 | 15:115 | wired into her heart, nerves and skeleton |  |
 | 320-4.1.16.200.011 | 16:5 | cold, never warms |  |
 | 320-4.1.16.200.012 | 16:163 | colder, heavier |  |
-| 320-4.1.17.200.013 | 17:195 | temporal distortions |  |
-| 320-4.1.30.200.014 | 30:281 | there are Seed-bearers to track |  |
-| 320-4.1.30.200.015 | 30:431 | scattered on purpose to see what happens |  |
+| 320-4.1.30.200.013 | 30:281 | there are Seed-bearers to track |  |
+| 320-4.1.30.200.014 | 30:431 | scattered on purpose to see what happens |  |
 
 ## 210 Looks
 

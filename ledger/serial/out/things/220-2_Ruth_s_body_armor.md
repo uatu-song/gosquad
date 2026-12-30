@@ -5,7 +5,7 @@ Tech: suits and powered gear.
 | Concept | Book 1 count |
 |---|---|
 | 220 Wears | 4 |
-| 610 Used | 1 |
+| 610 Used | 2 |
 
 ## 220 Wears
 
@@ -21,3 +21,4 @@ Tech: suits and powered gear.
 | Code | Line | What | With |
 |---|---|---|---|
 | 220-2.1.04.610.001 | 4:66 |  |  |
+| 220-2.1.14b.610.002 | 14b:59 | hung behind the winter coats |  |

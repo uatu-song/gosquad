@@ -4,12 +4,12 @@ Props, weapons: grenades and smoke. Named code in the ledgers: ITM-SMOKE-GRENADE
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 4 |
+| 110 Named | 3 |
 | 610 Used | 11 |
 
 ## 110 Named
 
-1:59, 7:57, 9:47, 21:159
+1:59, 7:57, 9:47
 
 ## 610 Used
 

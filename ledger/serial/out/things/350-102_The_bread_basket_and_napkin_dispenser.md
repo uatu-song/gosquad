@@ -1,0 +1,18 @@
+# 350-102 The bread basket and napkin dispenser
+
+Props: personal and household.
+
+| Concept | Book 1 count |
+|---|---|
+| 110 Named | 2 |
+| 610 Used | 1 |
+
+## 110 Named
+
+21:159, 21:255
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 350-102.1.21.610.001 | 21:159 |  | The champagne bucket |

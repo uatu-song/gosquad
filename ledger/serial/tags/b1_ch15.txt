@@ -184,3 +184,42 @@
 265 suit,domino use
 267 timepower use
 339 suit,domino,panicwatch use
+# third pass: small props, places and real-world references
+3 conftable use
+41 ahdia,sneakers wear
+55 ryuchair use; ryumonitors use
+57 ryuchair use rides it into a filing cabinet
+71 spiderman use "guy in the chair"; homecoming use quoted, unnamed
+73 homecoming use seen six times
+75 homecoming use seen seven or eight times
+101 changeroom use
+147 ryuchair use
+157 firestair use remembered
+163 firerange use
+171 firerange use
+175 changeroom use
+177 changeroom use
+185 stairwell use thirty-four floors; elevator1 use
+195 dbz use "over 9,000"
+197 dbz use
+211 firerange use
+227 dbz use unnamed
+229 dbz use
+233 dbz use
+261 armmirror use
+265 armmirror use
+271 testball use; walltimer use
+273 testball use; walltimer use 00:03.87
+277 firestair use remembered
+297 ahdiatv use
+299 couch use "a bed that’s not a couch"
+337 tq7bed use; couch use
+299 tq7 use
+337 tq7bed use
+89 bayscreens use
+145 bayscreens use
+179 livefeeds use the footage her size was taken from
+185 suit use
+215 ryuglasses use
+233 ryuglasses use
+333 livefeeds use the surveillance footage

@@ -7,7 +7,7 @@ Tech: suits and powered gear. Named code in the ledgers: ITM-AHDIA-CADENS-SUIT.
 | 200 Fact | 2 |
 | 210 Looks | 1 |
 | 220 Wears | 2 |
-| 610 Used | 7 |
+| 610 Used | 8 |
 
 ## 200 Fact
 
@@ -34,9 +34,10 @@ Tech: suits and powered gear. Named code in the ledgers: ITM-AHDIA-CADENS-SUIT.
 | Code | Line | What | With |
 |---|---|---|---|
 | 220-5.1.15.610.001 | 15:171 | takes the round |  |
-| 220-5.1.15.610.002 | 15:209 |  | HUD visor |
-| 220-5.1.15.610.003 | 15:237 | hold up | HUD visor |
-| 220-5.1.15.610.004 | 15:241 |  |  |
-| 220-5.1.15.610.005 | 15:265 |  | The domino mask |
-| 220-5.1.15.610.006 | 15:339 |  | The domino mask, Panic-button watch |
-| 220-5.1.19.610.007 | 19:53 | torn |  |
+| 220-5.1.15.610.002 | 15:185 |  |  |
+| 220-5.1.15.610.003 | 15:209 |  | HUD visor |
+| 220-5.1.15.610.004 | 15:237 | hold up | HUD visor |
+| 220-5.1.15.610.005 | 15:241 |  |  |
+| 220-5.1.15.610.006 | 15:265 |  | The domino mask |
+| 220-5.1.15.610.007 | 15:339 |  | The domino mask, Panic-button watch |
+| 220-5.1.19.610.008 | 19:53 | torn |  |

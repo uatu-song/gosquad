@@ -101,3 +101,17 @@ say 115 -
 109 warehouse use; bridge use
 131 autoinj use
 165 mainstreet use
+# third pass: small props, places and real-world references
+3 dreamcup use
+13 dreamcup use
+43 patientbed use
+47 patientbed use
+107 dosecabinet use; patientbed use
+123 ryutablet use
+139 ryutablet use
+141 medclock use fifteen seconds
+157 dosecabinet use; patientbed use
+not 141 wallclock
+65 livefeeds use
+99 sedan use
+145 bayscreens use

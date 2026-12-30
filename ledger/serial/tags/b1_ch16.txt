@@ -85,5 +85,33 @@ say 31 ryu
 127 academyfeeds use; ahdiahelped use
 139 callouts use
 141 commcenter use
-147 assessfile use; tq7 use
+147 assessfile use
 153 laptoptess,hoodie use
+# third pass: small props, places and real-world references
+1 bunkerlift use; bunkerchairs use
+7 bunkerchairs use
+9 bunkerscreens use
+15 wizardoz use Dorothy's three heel clicks
+17 wizardoz use the wizard and the man behind the curtain; climbwall use
+29 mats use
+43 bunkerchairs use the armrest creaks
+47 jeangrey use
+67 mats use the community center's own
+77 bunkerscreens use
+79 mats use; climbwall use
+83 bench1 use the lead cop zip-tied to it
+89 bunkerscreens use
+103 bunkerscreens use
+123 bunkerscreens use
+133 mats use
+141 hkmovies use; mats use the community center's own
+143 bunkerscreens use
+147 bunkerchairs use; bunkerscreens use
+163 bunkerscreens use
+167 bunkerscreens use
+not 43 armrests
+3 ahdiatv use what she used to watch
+103 missionlog use the ledger of time bought and spent
+1 bunker look "alien technology in the basement"
+17 bunker use
+153 laptoptess use cutting the footage

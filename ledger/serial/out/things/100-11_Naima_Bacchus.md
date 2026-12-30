@@ -8,6 +8,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 110 Named | 21 |
 | 200 Fact | 8 |
 | 210 Looks | 2 |
+| 220 Wears | 1 |
 | 240 Mind | 3 |
 | 300 Uses ability | 2 |
 | 400 Speaks | 15 |
@@ -48,6 +49,12 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-11.1.02.210.001 | 2:24 | eyes twinkling |  |
 | 100-11.1.07.210.002 | 7:36 | warm smile, apron |  |
+
+## 220 Wears
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-11.1.07.220.001 | 7:36 |  | Naima's apron |
 
 ## 240 Mind
 

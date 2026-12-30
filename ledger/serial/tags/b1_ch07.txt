@@ -81,3 +81,24 @@ say 56 tess,victor,leah
 50 kainsuit use
 60 smoke1 use
 61 smoke1 use
+# third pass: small props, places and real-world references
+7 whguard,guardclothes wear
+9 dior use his cologne
+11 wsonoma use
+13 amazonprime use
+15 bedbath use
+17 surlatable use
+19 cratebarrel use
+21 targetstore use
+28 whlight use getting brighter
+35 couscous use
+36 naima,momapron wear
+39 whlight use
+41 robin use "a boy wonder"
+49 whlight use the edge of the ring of light
+57 starwars use "light sabers"
+64 breakers use
+69 catwalk use Kain fires from it
+26 crate use Ruth looks over it
+33 bacchushome use the hallway and her bedroom
+36 kitchen_dream use

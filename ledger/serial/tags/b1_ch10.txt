@@ -73,3 +73,19 @@ say 59 bridgevoice
 52 bridge use
 56 bridge use
 60 ccpd use
+# third pass: small props, places and real-world references
+18 copflashlight use breaks the door; carseat use
+23 platform use
+30 carseat use; minivanalley use
+31 megaphone use; minivanalley use
+32 minivanalley use
+49 elvisref use
+50 elvisref use
+52 scaffold1 use
+53 youtube use
+55 megaphone use
+59 megaphone use
+23 patrolroof use
+6 minivan use
+26 minivan use rocks on its sides
+34 patrolroof use

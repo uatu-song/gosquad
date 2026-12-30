@@ -6,6 +6,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 |---|---|
 | 100 On the page | 2 |
 | 210 Looks | 2 |
+| 220 Wears | 1 |
 | 230 Body | 1 |
 | 400 Speaks | 5 |
 | 600 Acts | 4 |
@@ -24,6 +25,12 @@ People, one number each, named or not (thugs, bystanders, voices).
 |---|---|---|---|
 | 100-25.1.07.210.001 | 7:7 | stocky, black blazer, gray turtleneck, crewcut |  |
 | 100-25.1.07.210.002 | 7:9 | too much Fahrenheit cologne |  |
+
+## 220 Wears
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-25.1.07.220.001 | 7:7 |  | The warehouse guard's blazer and turtleneck |
 
 ## 230 Body
 

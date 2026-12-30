@@ -6,7 +6,7 @@ Tech: FAERIS and its parts.
 |---|---|
 | 100 On the page | 1 |
 | 300 Uses ability | 1 |
-| 610 Used | 2 |
+| 610 Used | 4 |
 | 630 Setup | 1 |
 
 ## 100 On the page
@@ -27,6 +27,8 @@ Tech: FAERIS and its parts.
 |---|---|---|---|
 | 210-7.1.20.610.001 | 20:127 |  |  |
 | 210-7.1.20.610.002 | 20:129 |  | Dr. Ryu Matsuda |
+| 210-7.1.20.610.003 | 20:133 |  |  |
+| 210-7.1.20.610.004 | 20:173 |  |  |
 
 ## 630 Setup
 

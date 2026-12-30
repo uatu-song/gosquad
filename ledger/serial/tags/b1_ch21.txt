@@ -164,3 +164,44 @@ say 117 leah
 267 kaincampaign use
 279 clutchcam use
 285 laptops3 use
+# third pass: small props, places and real-world references
+1 fightclub use
+15 firasbandage use bleeding through
+25 acadcouch use; firaschair use
+29 acadcouch use
+57 mats use
+71 gymmirrors use
+81 gymmirrors use
+89 bond use "a Bond villain"
+93 commscase use
+97 gymmirrors use
+109 leahheels use thrown
+115 gymmirrors use
+123 milkcrate use
+125 chiprack use
+129 rodcup use
+147 planmarker use
+149 firaschair use
+155 warmtrays use
+159 tablecloth use
+175 milkcrate use
+189 mstairs use
+207 gardentables use
+221 milkcrate use
+229 jcoffee use
+273 mstairs use
+279 kainshoe use
+287 mbalcony use
+not 159 smoke1
+17 tessphoto use
+125 bodega use the ceiling camera
+253 officecarpet use
+261 officecarpet use
+287 aproncams use
+3 academyoffice use the room below
+183 mansion use empty offices
+185 moffice use
+215 moffice use
+217 moffice use
+273 laptops3 use
+287 moffice use

@@ -4,7 +4,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 4 |
+| 110 Named | 5 |
 | 240 Mind | 1 |
 | 500 Relationship | 1 |
 | 600 Acts | 1 |
@@ -13,7 +13,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 110 Named
 
-17:35, 17:41, 17:49, 17:75
+17:35, 17:41, 17:49, 17:75, 28:103
 
 ## 240 Mind
 

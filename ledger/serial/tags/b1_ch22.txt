@@ -124,3 +124,47 @@ say 157 robewoman
 107 mansionguns use
 177 ccpd use
 185 wetarmor wear; academy use
+# third pass: small props, places and real-world references
+5 moffglass use; mbalcony use; bookcases use
+15 milkcrate use
+17 tablecloth use the catering linen over the goggles
+25 bookcases use; mats use remembered
+33 laptops3 use
+39 mbalcony use; moffglass use a guard goes through it
+41 moffglass use the hole
+47 bookcases use
+49 bookcases use
+51 moffglass use rifles go out through it
+55 acadboard use; mats use; milkcrate use
+59 bookcases use
+61 laptops3 use
+71 moffglass use
+83 milkcrate use; hedge use; mbreakers use
+85 molding use
+87 molding use
+93 molding use
+107 moffglass use
+111 moffglass use
+127 alleycrate use
+143 robewoman,bathrobe wear
+149 bathrobe use the pocket
+171 aptbuilding use
+27 derbytrack use remembered; jammerhelmet use remembered
+45 armrests use
+49 officecarpet use
+57 housecams use
+77 officecarpet use
+93 officecarpet use
+123 rowalley use
+133 rowalley use
+155 rowalley use
+185 rowalley use
+9 moffice use
+23 mansionguns use
+27 moffice use; reddress use
+37 moffice use
+45 moffice use
+69 moffice use
+83 mkitchen use the kitchen door; parkstruct use
+85 moffice use
+93 knife2 use

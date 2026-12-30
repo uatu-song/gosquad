@@ -146,3 +146,18 @@
 217 timepower use
 229 acadroof use
 247 ambushreplay use
+# third pass: small props, places and real-world references
+1 startrek use
+7 ahdia,sneakers wear
+29 ahdiatv use
+55 xfiles use
+163 stairwell use thirty-four floors
+177 kitchen use shown on playback
+217 droppedbook use
+239 stairwell use thirty-four flights
+241 ahdia,sneakers wear
+33 mats use
+101 foldchair use
+37 playback use the footage they own
+63 coffeecups use
+79 drone use

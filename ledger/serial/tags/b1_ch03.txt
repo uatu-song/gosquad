@@ -93,3 +93,26 @@
 42 archaeology use
 25 elevbutton use
 82 ahdia,ruth bond
+# third pass: small props, places and real-world references
+5 nightstand use
+20 bardrinks use
+21 subway use where Firas might be stuck
+24 elevator1 use
+26 elevator1 use
+27 elevator1 use halfway up
+30 pentbath use where she finds Firas; greys use
+33 pentbath use
+42 usanetwork use crime shows at 2 AM; breakingbad use
+49 couch use cheaper than the medical bag
+50 medshows use
+51 guestroom use Firas is moved there; medgloves use; scissors use cut his gear off
+54 greys use nothing like it
+55 tweezers use
+57 medshows use
+60 syringe use in the metal case
+62 syringe use; breakingbad use
+78 guestroom use; sheets use
+82 medshows use
+86 ruthwatch use
+8 ahdiatv use; cigs use
+51 armor1 use

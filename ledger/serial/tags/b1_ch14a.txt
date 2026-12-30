@@ -74,3 +74,23 @@
 45 coffeecups use
 47 coffeecups use
 97 lifeforce use
+# third pass: small props, places and real-world references
+33 startrek use
+49 conftable use
+61 conftable use
+63 couch use where she plans her breakdown; ahdiatv use
+71 flash use; dccomics use; xmen use; marvel use
+85 elevator1 use dead in the freeze
+89 stairwell use pitch dark
+91 stairwell use the landing of twenty-two
+95 stairwell use
+97 stairwell use floors twenty-three to thirty-four
+99 housekey use; ahdiatv use off; couch use Firas asleep on it
+111 ahdiatv use the clock hangs above it
+121 couch use
+125 couch use
+127 kitchen use; penthouse use
+9 coffeecups use "Better coffee"
+11 coffeecups use
+115 wallclock use
+5 acadroof use

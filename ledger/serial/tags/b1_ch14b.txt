@@ -141,3 +141,35 @@
 195 livefeeds use
 199 drone use
 241 drone use
+# third pass: small props, places and real-world references
+1 penthouse use
+7 jojo use "Za Warudo!"
+9 jojo use the anime villain who stops time; starwars use "the Force-choke hand"; microwave use her reflection
+15 kitchen use the counter
+19 stoveclock use 2:47 PM; fridge use silent
+27 stoveclock use
+31 stoveclock use; fridge use
+41 kitchen use
+49 cushions use calibrating her force
+59 nejm use; ruthgear use hung behind the winter coats
+61 futon use; fireescape use her way in
+63 doorstop use; flyers use food drive and ESL classes
+65 sharpie use; derbymovie use; thinmints use
+81 firestair use; stairwell use remembered
+89 firestair use
+137 cryalley use
+139 couch use; ibuprofen use eight
+175 conftable use
+191 conftable use
+195 wellwindow use
+197 wellwindow use
+237 cryalley use remembered; stairwell use thirty-four flights
+39 mug use
+93 ruthbinocs use
+129 conftable use her chair
+143 mats use
+19 mug use
+63 commcenter use the back office
+81 patrolroof use where Ruth stands
+93 patrolroof use
+167 acadroof use remembered

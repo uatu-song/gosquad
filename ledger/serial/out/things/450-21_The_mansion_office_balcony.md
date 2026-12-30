@@ -1,0 +1,15 @@
+# 450-21 The mansion office balcony
+
+Places: Kain's sites.
+
+| Concept | Book 1 count |
+|---|---|
+| 610 Used | 3 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 450-21.1.21.610.001 | 21:287 |  |  |
+| 450-21.1.22.610.002 | 22:5 |  |  |
+| 450-21.1.22.610.003 | 22:39 |  |  |

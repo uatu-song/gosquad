@@ -101,3 +101,9 @@ say 155 -
 # second pass: things on the line that the first pass left out
 25 ruthtac use
 119 penthouse use
+# third pass: small props, places and real-world references
+5 parksign use
+43 meter use; lightpole use
+119 couch use imagined; ahdiatv use imagined
+145 ben,squadboots wear braced
+71 armor1 use

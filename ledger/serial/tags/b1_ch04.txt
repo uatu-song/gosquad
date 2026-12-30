@@ -87,3 +87,11 @@ say 67 ruth
 66 belt,squadmasks use
 66 ruthgear use
 57 armor1 use
+# third pass: small props, places and real-world references
+5 guestroom use
+8 sheets use bled on
+17 ahdia,ahdiabandage wear near the pit of her elbow; sheets use pillow
+20 ruthwatch use
+48 brokenbottle use Firas blocks it with his hand
+53 picnic use; subwaysand use
+66 cat act got down from a telephone pole; telepole use; fireescape use

@@ -6,7 +6,7 @@ Props: artifacts. Named code in the ledgers: SEC-FOUR-ENHANCED-OFFICERS-CARRIED-
 |---|---|
 | 210 Looks | 1 |
 | 600 Acts | 2 |
-| 610 Used | 3 |
+| 610 Used | 4 |
 | 640 Payoff | 1 |
 
 ## 210 Looks
@@ -28,7 +28,8 @@ Props: artifacts. Named code in the ledgers: SEC-FOUR-ENHANCED-OFFICERS-CARRIED-
 |---|---|---|---|
 | 320-7.1.27.610.001 | 27:25 |  |  |
 | 320-7.1.27.610.002 | 27:27 |  |  |
-| 320-7.1.28.610.003 | 28:69 |  |  |
+| 320-7.1.27.610.003 | 27:29 |  |  |
+| 320-7.1.28.610.004 | 28:69 |  |  |
 
 ## 640 Payoff
 

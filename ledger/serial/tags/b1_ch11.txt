@@ -60,3 +60,26 @@ say 48 swatyell
 39 vestibule use
 46 vestibule use
 23 leaharmor use
+# third pass: small props, places and real-world references
+9 coke use the size of the hole
+11 siteflash use
+13 workbench use
+14 siteflash use; workbench use
+15 siteflash use
+22 siteflash use
+23 workbench use
+24 workbench use
+37 fireescape use
+39 siteflash use
+50 fireescape use
+52 rocky use
+15 plexiglas use the face mask
+28 helmets use
+29 helmets use
+37 vestibule use
+46 helmets use left behind
+50 vestibule use
+52 vestibule use
+7 stash use
+33 leaharmor use
+46 swatguns use left behind

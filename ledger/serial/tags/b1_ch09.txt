@@ -95,3 +95,18 @@ say 80 vanmom
 50 squadmasks use; patrolroof use
 76 minivan use
 81 radio,gopro use; coppistols use
+# third pass: small props, places and real-world references
+7 goldilocks use; canada use; mexico use
+14 washington use; jefferson use
+16 uzis use
+28 superman use "birds or planes"
+50 fireescape use Gloom Girl drops to it
+53 minivanalley use
+66 copflashlight use
+16 usa use
+21 lycra use the ski mask
+29 fireescape use
+53 patrolroof use
+13 overpolicing use police looting pharmacies
+55 dinnerwear use blood on her clothes
+80 minivan use

@@ -104,3 +104,24 @@
 123 firascar use
 141 firascar use
 167 armor1 use; academy use
+# third pass: small props, places and real-world references
+29 fireescape use; mainalley use
+31 padthai use; smokealarm use
+67 looney use the anvil and the painted tunnel; mailbox use
+75 hydrant use
+79 mailbox use
+121 kaiju use
+123 firasjacket use
+131 firasbandage use
+141 kaiju use
+149 firasjacket use taken off
+155 gobag use
+159 firasjacket use a t-shirt; firasbandage use
+175 firasjacket use a t-shirt
+195 fireescape use; mainalley use
+7 livefeeds use
+111 patientbed use remembered
+153 gloves1 use
+175 fireescape use
+3 gown use
+29 bank use

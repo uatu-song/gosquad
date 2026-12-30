@@ -102,3 +102,22 @@ say 65 trapvoice
 133 ruthgear wear
 135 hospital use
 153 radio,irgoggles use
+# third pass: small props, places and real-world references
+15 ruthwatch use
+63 floodlights use
+65 megaphone use
+71 trapflash use
+93 floodlights use
+103 pallet use
+107 fireescape use
+119 containeryard use
+127 containeryard use
+129 yardlights use; containeryard use
+143 bollard use
+161 containeryard use
+9 stagingroof use
+119 ruth,squadboots wear
+15 loadingdock1 use
+63 stagingroof use
+93 swatvans use the patrol car door
+163 docks use

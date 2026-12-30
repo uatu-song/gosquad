@@ -14,8 +14,8 @@ Story: setups and payoffs.
 | 710-23.1.13.610.001 | 13:201 |  |  |
 | 710-23.1.13.610.002 | 13:247 |  |  |
 | 710-23.1.14a.610.003 | 14a:53 |  |  |
-| 710-23.1.14b.610.004 | 14b:111 |  | CADENS wall of live feeds |
-| 710-23.1.14b.610.005 | 14b:113 |  | CADENS wall of live feeds |
+| 710-23.1.14b.610.004 | 14b:111 |  | CADENS live feeds |
+| 710-23.1.14b.610.005 | 14b:113 |  | CADENS live feeds |
 | 710-23.1.24.610.006 | 24:15 |  | Kain's dockside warehouse, Gloom Girl jumps off the bridge |
 
 ## 630 Setup

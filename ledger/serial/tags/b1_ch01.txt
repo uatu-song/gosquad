@@ -91,3 +91,28 @@ say 55 mugwoman
 14 squadmasks use; firas,parkour fact calls no "power" his
 13 secretid use
 57 squad,ordinary theme
+# third pass: small props, places and real-world references
+24 roofroute use a good 30 blocks
+25 roofroute look vestibule, air conditioner, scaffolding, stack of lumber
+26 roofroute fact Firas knows it blind
+27 roofroute use seven minutes to Little Poland; pierogi use
+35 batmanref use Firas compares himself; daredevil use Firas compares himself; firas,gloves1 wear all black
+36 batmanref use on patrol; daredevil use on patrol
+39 fireescape use Firas climbs down it
+42 dumpster1 use Firas hides behind it
+44 tabletopfb use how hard his legs shook
+48 burgerking use the joke
+51 burgerking use explaining the joke
+54 burgerking use "This ain’t Burger King"
+56 dumpster1 use Firas dives behind it
+58 dumpster1 use Firas peeks out
+59 batmanref use how he disappears in the movies
+71 cat act helped down by Ruth; telepole use
+8 usa use
+25 roofroute use
+35 lycra use the ski mask
+39 fireescape use
+40 grandave use
+51 renata use the left mugger runs out of it
+56 renata use Firas runs down it
+33 kaincampaign use the campaign stop

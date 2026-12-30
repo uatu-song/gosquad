@@ -49,3 +49,20 @@ say 43 whguard
 23 warehouse use
 31 warehouse use
 41 warehouse use
+# third pass: small props, places and real-world references
+7 skylight use the only windows
+10 northface use the windbreaker
+12 ahdia,dinnerwear wear
+17 animalplanet use
+21 garbagebin use
+22 garbagebin use
+26 hellmuth use; espn use
+28 pba use; espn use ESPN2; pabst use; snacks use beer
+32 skylight look a broken pane
+34 skylight use climbed through; catwalk use
+35 skylight use kicks off the glass; catwalk use
+36 whstairs use
+37 spiderman use; disneyplus use
+38 whstairs use; whcrates use hiding place
+17 africa use
+7 warehouse use

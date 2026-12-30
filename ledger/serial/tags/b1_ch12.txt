@@ -108,3 +108,19 @@ say 91 ruth,firas,tess,victor,leah
 123 warehouse use
 147 warehouse use
 165 warehouse use
+# third pass: small props, places and real-world references
+1 mats use
+5 academyoffice use
+7 superman use
+11 remote use
+15 mats use
+19 mats use the crash mat
+79 climbwall use
+95 mats use the crash mat
+121 filecab use; academyoffice use
+129 snacks use raspberry freezes and gummy bears
+139 ahdia,sneakers wear; mats use
+159 mats use
+169 mats use
+179 filecab use
+129 ahdiatv use

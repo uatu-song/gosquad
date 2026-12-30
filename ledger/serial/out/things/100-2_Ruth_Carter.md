@@ -8,14 +8,14 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 110 Named | 390 |
 | 200 Fact | 40 |
 | 210 Looks | 9 |
-| 220 Wears | 7 |
+| 220 Wears | 11 |
 | 230 Body | 36 |
 | 240 Mind | 98 |
 | 300 Uses ability | 65 |
 | 400 Speaks | 323 |
 | 500 Relationship | 137 |
 | 600 Acts | 207 |
-| 610 Used | 57 |
+| 610 Used | 56 |
 | 620 Knows | 55 |
 | 630 Setup | 5 |
 | 640 Payoff | 2 |
@@ -129,9 +129,13 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.06.220.002 | 6:18 |  | Ruth's windbreaker |
 | 100-2.1.08.220.003 | 8:14 | not singed | Ruth's body armor |
 | 100-2.1.18.220.004 | 18:1 |  | Ruth's body armor |
-| 100-2.1.22.220.005 | 22:191 | matte black, armored | Ruth's CADENS tactical gear |
-| 100-2.1.23.220.006 | 23:61 |  | Ruth's CADENS tactical gear |
-| 100-2.1.26.220.007 | 26:29 |  | Ruth's CADENS tactical gear |
+| 100-2.1.18.220.005 | 18:119 |  | The squad's boots |
+| 100-2.1.22.220.006 | 22:191 | matte black, armored | Ruth's CADENS tactical gear |
+| 100-2.1.23.220.007 | 23:61 |  | Ruth's CADENS tactical gear |
+| 100-2.1.26.220.008 | 26:29 |  | Ruth's CADENS tactical gear |
+| 100-2.1.30.220.009 | 30:325 |  | Ruth's rebuilt harness |
+| 100-2.1.30.220.010 | 30:331 |  | The squad's boots |
+| 100-2.1.30.220.011 | 30:349 |  | The squad's boots |
 
 ## 230 Body
 
@@ -1089,7 +1093,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.22.610.054 | 22:183 |  | "No better place, no better time" |
 | 100-2.1.23.610.055 | 23:65 |  | Jericho's file |
 | 100-2.1.23.610.056 | 23:69 |  | Avoidance vs action |
-| 100-2.1.30.610.057 | 30:325 | a harness she rebuilt | The ropes, zip ties and chains |
 
 ## 620 Knows
 

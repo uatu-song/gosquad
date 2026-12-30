@@ -9,7 +9,7 @@ Tech: FAERIS and its parts. Named code in the ledgers: FAERIS, SEC-FAERIS.
 | 300 Uses ability | 1 |
 | 400 Speaks | 10 |
 | 600 Acts | 13 |
-| 610 Used | 12 |
+| 610 Used | 13 |
 
 ## 110 Named
 
@@ -78,4 +78,5 @@ Tech: FAERIS and its parts. Named code in the ledgers: FAERIS, SEC-FAERIS.
 | 210-2.1.14b.610.009 | 14b:121 |  | Colonel Bentley Mack |
 | 210-2.1.14b.610.010 | 14b:157 |  | Director Harriet Bourn |
 | 210-2.1.15.610.011 | 15:29 |  |  |
-| 210-2.1.30.610.012 | 30:103 |  |  |
+| 210-2.1.20.610.012 | 20:153 |  |  |
+| 210-2.1.30.610.013 | 30:103 |  |  |
