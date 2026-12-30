@@ -219,3 +219,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe's gloss on Ryu's line at 15:131: CADENS can monitor the warehouse, Kain, and even Ahdia when she uses her powers to some extent, but it cannot decipher Jericho's math. The line implies this; it is not spelled out on the page.
 
 **Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-30: ch15: the math line and Ahdia's snark (B-0279)
+
+**Joe, verbatim:** "I think we should. Insert a snarky comment from Ahdia after that. "What? I thought you guys could count the hairs in my nose, you can't peek over his shoulder during the exam?" Something stupid like that"
+
+**Ruled:** Ryu's line at 15:131 now spells it out in Joe's words ('We can monitor the warehouse, Kain, and even you when you're using your powers, to some extent, but we can't decipher the man's math.'), followed by a new line from Ahdia at 15:133: 'What? I thought you guys could count the hairs in my nose. You can't peek over his shoulder during the exam?' Applied.
+
+**Filed:** ARCS:CHR-JERICHO, ARCS:CHR-AHDIA; amends B-0278
