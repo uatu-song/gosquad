@@ -139,3 +139,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Every beat structure that gets ratified requires a codex update automatically. Routine (the coordinator's, from Joe's rule): when Joe ratifies a section, take PROPOSED off its heading in the beats file, push, and message the codex thread at once with the commit and the sections; the same when he changes a beat already ratified. Praise or silence is not ratifying. The story thread still does no codex work itself.
 
 **Filed:** book-level
+
+## 2026-12-30: Craft: baseline flow language for parkour (B-0358)
+
+**Joe, verbatim:** "It's a good baseline. Can maybe spice it up a bit with something clever but we'll figure that out as we go. Write this in somewhere to reference, probably along with existing writing style guides"
+
+**Ruled:** The baseline language for describing parkour is set and written into 1_writing_guides/Parkour_Guide.md section 6a: verbs sorted by phase of a move, verbs to retire (performed, executed, did, proceeded to), four ways to chain clauses (trailing verbs, preposition chain, hand-off, the stop), and a worked passage from the first clip. Joe may spice it up with something clever later. Flips are allowed, as in the clip.
+
+**Filed:** book-level

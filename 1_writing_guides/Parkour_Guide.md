@@ -106,9 +106,42 @@ Follows Joe's standing craft rules: cinematic and not interior, a chapter holds 
 5. **Use sound and hands.** Quiet landings, the ring of a rail, rust under the fingers, a held breath let go.
 6. **Give someone a reason to explain.** A watcher with a phone, a teammate calling the line over the communicator, an old lesson recalled in a spoken phrase.
 7. **Keep each person's way of moving distinct.** Who rolls and who sticks, who climbs and who jumps, who tests twice.
-8. **Parkour proper has no flips.** Efficiency is the point. A flip is freerunning and belongs to a character who is showing off.
+8. **Flips are in.** Strict parkour has none (efficiency is the point; a flip is freerunning), but the first clip Joe shared (parkour_clips/clip_01) is mostly flips and that is the feel he wants. An earlier version of this guide said otherwise; it was wrong for this book.
 
 **Things that break belief:** heel landings; catching a ledge one-handed out of a long fall; a straight drop of several storeys onto pavement with a roll; gloves that never cost any feel; wet metal treated like dry; glass treated like a floor.
+
+---
+
+## 6a. Flow language: the baseline (approved by Joe 2026-12-30)
+
+Joe: "let's first just focus on refining the language used to describe these scenes. Verbs and sentence constructions that are chained together to give a sense of flow". On the pass below: "It's a good baseline. Can maybe spice it up a bit with something clever but we'll figure that out as we go."
+
+**Starting point, Joe's own sentence (Book 1, 1:25):** "He reached a door vestibule and performed a wall run on its side, going into a kong vault, safety rolling over the industrial air conditioner, then fell down half a story to the landing below." The chain already flows: one main verb, trailing "-ing" verbs, then "then." What drags is the verbs that announce a move without doing it.
+
+**Verbs by the phase of a move**
+
+| Phase | Verbs |
+|---|---|
+| Leaving | kicked off, sprang, tipped, threw himself, let go |
+| In the air | hung, tucked, turned over, opened, sailed |
+| Contact | caught, met, planted, stuck, clamped, hooked, slapped |
+| Taking the weight | folded, sank, gave, rolled out of it |
+| Carrying on | was already running, spilled into, fed into, carried him |
+
+**Verbs to retire:** performed, executed, did, proceeded to.
+
+**Four ways to chain**
+
+1. **Trailing verbs** (Joe's): one main verb, then "-ing" verbs riding on it.
+2. **Preposition chain:** the direction words do the moving. "Off the ledge, onto the rail, along it, across to the cornice."
+3. **Hand-off:** each clause ends on the thing that launches the next. "The rail gave him the cornice. The cornice gave him the stairs."
+4. **The stop:** after a long chain, a short sentence for the landing.
+
+**All four on one line of movement** (clip 1, shot 9, described from stills):
+
+> He came off the ledge and stuck the top of the iron railing with both feet, strode it rail to rail, and sprang for the building. The cornice caught him at the chest. He sidestepped along it with his face to the stone, tipped backward off the ledge, dropped onto the stair rail, and turned over once on his way to the pavement. He landed running.
+
+Still to come, per Joe: something clever to spice it up, found as the work goes.
 
 ---
 
