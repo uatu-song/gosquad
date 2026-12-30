@@ -1494,3 +1494,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** When Firas's reassurance is applied to her teammates, it is not that they are individually the strongest, but the realization that together they are unbeatable.
 
 **Filed:** ARCS:CHR-RUTH; amends B-0486
+
+## 2026-12-30: Tess's final act: bringing the squad back together (B-0488)
+
+**Joe, verbatim:** "Tess' final act before the end is coalescing the squad back together. Is the unmasking for the end of book 1 or 2? remind me"
+
+**Ruled:** Tess's final act before the end of Book 2 is coalescing the squad back together.
+
+**Filed:** ARCS:CHR-TESS
