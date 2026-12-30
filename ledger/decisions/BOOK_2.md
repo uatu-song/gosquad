@@ -1069,3 +1069,11 @@ She is equal parts relieved and breathless as she says, "Really? That's your lin
 **Ruled:** In the rescue the squad use smoke bombs and infrared, their trademark move. No one sees them.
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-LEAH; amends B-0413
+
+## 2026-12-30: Move 18: Leah's line is That codename sucks. (B-0424)
+
+**Joe, verbatim:** "Change her line to "That codename sucks." She's saying something her feelings don't match, that's the joke in that moment."
+
+**Ruled:** Leah's reply changes from "Really? That's your line?" to "That codename sucks." She is saying something her feelings don't match; that is the joke in that moment.
+
+**Filed:** REL:CHR-LEAH+CHR-VICTOR; amends B-0422

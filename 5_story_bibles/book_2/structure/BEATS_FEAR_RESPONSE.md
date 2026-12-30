@@ -407,7 +407,8 @@ Joe's pieces kept (B-0413, B-0415): Victor infiltrates, Ben creates a diversion,
 3a. JOE'S LINES (2026-12-30, B-0422), when he finds her:
    "Victor?" Leah manages.
    "Sable," he says before kissing her long and deep. "Crimson Sable."
-   She is equal parts relieved and breathless as she says, "Really? That's your line?"
+   She is equal parts relieved and breathless as she says, "That codename sucks."
+   (Line changed by Joe, B-0424: she is saying something her feelings do not match; that is the joke in that moment.)
 4. He cannot carry one out past ninety-nine. In the smoke he cuts her ties, then the next person's, and puts the knife in that person's hand. Nobody sees who did it. The doors go up from the inside.
 5. They come out of the smoke into the street with their phones already up. Nobody filmed a rescuer, because nobody saw one. The counter from chapter 2 runs again, on a hundred screens at once: the depot, the ties, the concrete. Nobody had to be asked to film it.
 6. ROOFTOPS. Victor carrying her; she is not running anything for a long time. He starts in on the two of them and she cuts across it: this is what she meant. This, right here. He keeps carrying her.
