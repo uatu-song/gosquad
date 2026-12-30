@@ -251,3 +251,13 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** The recap joke is the sanity check, Ahdia's: "I'm saying it out loud to see if it sounds less insane. He got as tall as this building, we folded him into a hole in the universe like a lawn chair, and he's on channel six. Nope. Still insane." Wording by Claude, picked by Joe; his to adjust in prose.
 
 **Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA; amends B-0303
+
+## 2026-12-30: The debate scene: the recap exchange, Joe's assembly (B-0306)
+
+**Joe, verbatim:** ""Previously, on Go Squad: rich guy puts a magic rock in his chest, gets forty feet tall, we feed him to a black hole. Roll credits. And now he's doing morning shows."
+Tess asks, "Who are you explaining this to? We were all there." Ahdia answers, "Somebody might've missed it."
+"I'm saying it out loud to see if it sounds less insane." A eyes roll up and then she shrugs. "Nope. Still insane.""
+
+**Ruled:** The Book 1 recap in the debate is a three-part exchange, in Joe's sequence: Ahdia's 'Previously, on Go Squad' line (magic rock, forty feet, black hole, morning shows); Tess: 'Who are you explaining this to? We were all there.' Ahdia: 'Somebody might've missed it.'; then Ahdia: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' Full text in the said field and the beats file.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA, ARCS:CHR-TESS; replaces B-0305
