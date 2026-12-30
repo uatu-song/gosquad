@@ -143,6 +143,8 @@ Joe's (holding): Ben moonlights as security, there as a bodyguard and not as Go 
 6. Bourn checks the time and leaves them both. We go with her, backstage, to a door with a name on it. Hand-off to Geneva.
 7. THE HALL. At the very back, standing, hood up, Ahdia. Ben's eyes pass over that part of the room and keep going.
 
+Next (Joe 2026-12-30), not laid out: Geneva is a public figure, so the reader can know of her before this. The Geneva and Bourn interaction comes here, before she takes the stage to give her speech, and it has to move the needle on caring about her (move 5).
+
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
 The prologue is brief and oblique and comes before chapter 1. The ten shots below are used right after Geneva is shot, as the full telling. Reading offered by Claude and accepted with "sure": shots 1 to 8 are what already happened; shots 9 and 10 (it feeds; the window, the lock) are the deployment, in the present. To be massaged into place when the book gets there.

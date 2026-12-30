@@ -369,3 +369,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Ahdia stole CADENS gear at the end of Book 1 to use. She thinks they'll nab her or something if she goes to HQ, even though Bourn knows about it and let it happen. This is why she refuses Ryu a lift to HQ.
 
 **Filed:** ARCS:CHR-AHDIA, CHAPTERS:CH-2-04, REL:CHR-AHDIA+CHR-BOURN; amends B-0316
+
+## 2026-12-30: Geneva before the speech (B-0320)
+
+**Joe, verbatim:** ""Geneva is only a sound through a wall, so the pull forward is moderate." She's a public figure, for one. Two, by then we should have had a Geneva-Bourn interaction that moves the needle before she takes the stage to give a speech."
+
+**Ruled:** Geneva is a public figure. By the time she takes the stage to give her speech, the book has already had a Geneva-Bourn interaction that moves the needle (makes the reader care). That interaction comes before the speech.
+
+**Filed:** ARCS:CHR-GENEVA, REL:CHR-GENEVA+CHR-BOURN
