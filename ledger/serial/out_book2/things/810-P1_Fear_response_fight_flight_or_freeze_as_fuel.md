@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (15)
+## In the ratified shots (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,8 +19,9 @@ Beats and rulings, not finished pages.
 | 810-P1.2.b00.800.011 | move 19 9 | Theme | it finds what is there and turns it up | Eidolon |
 | 810-P1.2.b00.800.012 | move 20 4 | Theme | nothing else shows | Eidolon |
 | 810-P1.2.b00.800.013 | move 20 6 | Theme | the panic in her body | Ruth Carter |
-| 810-P1.2.b00.800.014 | tearing 3 | Theme | the fear is eased | The whole being Eidolon is torn from, The person awake at the window |
-| 810-P1.2.b00.800.015 | tearing 10 | Theme | the shaking is back | The person awake at the window |
+| 810-P1.2.b00.800.014 | move 20 8a | Theme | the whole building is in it now | CADENS staff |
+| 810-P1.2.b00.800.015 | tearing 3 | Theme | the fear is eased | The whole being Eidolon is torn from, The person awake at the window |
+| 810-P1.2.b00.800.016 | tearing 10 | Theme | the shaking is back | The person awake at the window |
 
 ## Rulings (4)
 

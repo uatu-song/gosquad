@@ -2,19 +2,21 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 720-P25.2.b00.610.001 | move 20 1 | Used | already inside the building |  |
 | 720-P25.2.b00.610.002 | move 20 2 | Used | the operatives Ruth noticed on her first day |  |
 | 720-P25.2.b00.640.001 | move 20 2 | Pays off | "the people Ruth noticed at move 10" (named by Joe) |  |
+| 720-P25.2.b00.610.003 | move 20 8a | Used | heard through the building |  |
+| 720-P25.2.b00.640.002 | move 20 8a | Pays off | "Distant screams and moans from people deep in the throes of the infection" (reader's pick) |  |
 
 ## Setups and payoffs that are ruled and have no beat yet (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-P25.2.r10.640.002 | ruling B-0476 | Pays off | "Ruth is just the latest to succumb" (named by Joe) |  |
+| 720-P25.2.r10.640.003 | ruling B-0476 | Pays off | "Ruth is just the latest to succumb" (named by Joe) |  |
 
 ## Rulings (3)
 

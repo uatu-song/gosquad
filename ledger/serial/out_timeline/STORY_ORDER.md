@@ -1804,7 +1804,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2100.176** Tess and her FAERIS reach CADENS after Ruth is gone; it detects Eidolon, records it and takes Tess home (920-P167; before/after only)
 - Placed by: M20 8a "moments later"
-- Shown: Book 2 move 20 8a (Tess Whitford)
+- Shown: Book 2 move 20 8a (Tess Whitford, CADENS staff)
 
 **T5.2100.177** Ryu leaves Ruth alone in the dark penthouse (920-P168; before/after only)
 - Placed by: M20 9 and 10; told after 8a, the order against it is not stated

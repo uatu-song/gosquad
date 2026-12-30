@@ -2,13 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 190-16.2.b00.230.001 | move 20 2 | Body | one whose hands shake, one who has not slept, each stiffens |  |
 | 190-16.2.b00.620.001 | move 20 2 | Knows | not why they stiffen |  |
 | 190-16.2.b00.610.001 | move 20 6 | Used | she sees the shaking hands everywhere |  |
+| 190-16.2.b00.230.002 | move 20 8a | Body | screams and moans, distant, deep in the infection |  |
+| 190-16.2.b00.800.001 | move 20 8a | Theme | the whole building is in it now | Fear response: fight, flight or freeze as fuel |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (6)
 

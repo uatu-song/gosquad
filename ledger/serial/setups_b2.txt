@@ -170,6 +170,7 @@ J B-0476 "CADENS operatives were already affected, from Ruth's observations. She
 S* M10:3 who is not sleeping, whose hands shake
 P* B-0476 Ruth is just the latest to succumb
 P* M20:2 the people Ruth noticed at move 10
+P M20:8a Distant screams and moans from people deep in the throes of the infection
 N It still reads as mourning in the beats. When anyone realizes what Ruth was looking at is not set.
 = squadconverge|710|Everyone's separate investigations come together
 J B-0162 "It is part of the conspiracy that they coalesce"

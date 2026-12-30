@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Beats and rulings, not finished pages.
 | 730-P2.2.b00.610.003 | move 19 9a | Used | the old cases |  |
 | 730-P2.2.b00.610.004 | move 20 2 | Used | they stiffen as it goes by |  |
 | 730-P2.2.b00.610.005 | move 20 4 | Used |  |  |
+| 730-P2.2.b00.610.006 | move 20 8a | Used |  |  |
 
 ## Rulings (9)
 

@@ -3,7 +3,7 @@
 - Ratified shots coded: 221: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 636 in force (438 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 637 in force (439 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -45,7 +45,7 @@ Every shot in a coded section has rows; the build stops if one has none. "Rows" 
 | move 18 | ratified | 11 | 191 | 38 | the narrator |
 | move 19 | ratified | 15 | 234 | 23 | the narrator |
 | tearing | ratified | 10 | 70 | 16 | the narrator |
-| move 20 | ratified | 11 | 107 | 10 | the narrator |
+| move 20 | ratified | 11 | 114 | 11 | the narrator |
 
 Laid out and not coded yet, because the shots are still changing and none is ratified: move 21.
 
@@ -59,7 +59,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-12 | Ahdia Bacchus | 2.2 | 41 | 132 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 34 | 31 | 4 |  | 2 |  | 6 | 2 | 5 | 3 |  |  |  | 16 | 12 | 19 | 4 | 7 | 9 |  | 6 |  |
-| 100-19 | Tess Whitford | 1.11 | 63 | 77 | 7 |  | 3 |  | 7 | 2 | 7 | 12 | 1 | 8 | 1 | 16 | 34 | 39 | 12 | 8 | 21 | 1 | 6 |  |
+| 100-19 | Tess Whitford | 1.11 | 63 | 78 | 7 |  | 3 |  | 7 | 2 | 7 | 12 | 1 | 8 | 1 | 16 | 34 | 39 | 12 | 9 | 21 | 1 | 6 |  |
 | 100-20 | Victor Hernandez | 1.6 | 20 | 44 | 5 |  | 3 | 1 | 1 |  | 2 | 1 |  |  | 2 | 7 | 11 | 13 | 3 | 3 | 4 |  | 3 |  |
 | 100-21 | Leah Turner | debate 3 | 39 | 76 | 4 | 1 | 2 |  | 6 | 8 | 2 | 2 | 2 | 4 |  | 13 | 19 | 21 | 10 | 4 | 11 |  | 5 |  |
 | 100-22 | Dr. Jericho | move 19 6 | 6 | 41 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 2 | 5 | 1 | 1 |  |  |  |  |
@@ -116,7 +116,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Looks | Body | Mind | Hand-to-hand move | Speaks | Acts | Used | Knows | Setup planted | Setup returns | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 190-9 | The people of Caledonia | move 13 6 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  | 1 |
-| 190-16 | CADENS staff | move 20 2 | 2 |  | 3 |  |  |  | 1 |  |  |  |  | 1 | 1 |  |  |  |
+| 190-16 | CADENS staff | move 20 2 | 3 |  | 3 |  |  |  | 2 |  |  |  |  | 1 | 1 |  |  | 1 |
 | 190-18 | CADENS operatives by codename | treatment 8 | 1 |  | 1 |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |
 | 190-P1 | The marchers | 1.4 | 14 | 10 |  |  |  |  | 2 |  |  | 1 | 5 | 7 | 1 |  |  | 3 |
 | 190-P2 | The riot police at the march | 1.9 | 9 | 3 |  |  |  | 1 |  |  |  |  | 4 | 4 |  |  |  | 3 |
@@ -147,7 +147,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 195-P1 | The whole being Eidolon is torn from | move 19 9 | 6 | 2 |  |  | 1 | 1 | 1 |  | 1 |  | 1 | 2 | 1 |  |  |  | 1 |
 | 195-P2 | The other colours, scattered when fear is torn out | tearing 6 | 2 |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |
 | 195-P3 | The city's dogs | move 13 6 | 2 |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |
-| 195-P4 | Eidolon | hall afterward 1 | 16 | 49 | 3 |  | 2 |  |  |  |  | 1 | 2 | 6 | 4 | 5 | 2 | 1 | 3 |
+| 195-P4 | Eidolon | hall afterward 1 | 16 | 50 | 3 |  | 2 |  |  |  |  | 1 | 2 | 6 | 4 | 5 | 2 | 1 | 3 |
 | 195-P5 | The Helminth |  |  | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ## 210 Tech: FAERIS and its parts
@@ -439,7 +439,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Knows |
 |---|---|---|---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | debate 7 | 2 | 1 | 1 |  | 2 |  |
-| 520-5 | CADENS | treatment 7 | 12 | 51 | 6 |  | 11 | 1 |
+| 520-5 | CADENS | treatment 7 | 12 | 52 | 6 |  | 11 | 1 |
 | 520-7 | CIA |  |  | 1 |  |  |  |  |
 
 ## 530 Organizations: business, politics, crime
@@ -677,7 +677,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 720-P22 | Ahdia is not where the squad thinks she is | move 12 1 | 5 |  |  |  |  | 3 | 2 | 2 |  |
 | 720-P23 | The anonymous call to the squad is Ryu | move 17 5 | 3 | 3 |  |  |  |  | 2 | 1 |  |
 | 720-P24 | How Jericho knows about Eidolon | move 19 9a | 1 | 1 |  |  |  |  | 1 |  | 1 |
-| 720-P25 | Eidolon is already inside CADENS, influenced by Jericho | move 20 1 | 2 | 3 | 1 |  |  | 2 |  |  | 1 |
+| 720-P25 | Eidolon is already inside CADENS, influenced by Jericho | move 20 1 | 3 | 3 | 1 |  |  | 3 |  |  | 2 |
 | 720-P26 | Jericho's motive: a fear-infected CADENS he can steer |  |  | 2 |  |  |  |  |  |  |  |
 | 720-P27 | Mother FAERIS is CADENS's dark secret, and Bourn is culpable |  |  | 1 |  |  |  |  |  |  |  |
 | 720-P28 | Korede and Leta don't know who the squad are | 1.6 | 4 |  |  |  |  |  | 1 | 3 |  |
@@ -697,7 +697,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 730-2 | The black hole and what escapes it | debate 9 | 1 | 2 |  |  | 1 |  |
 | 730-4 | The Temporalist lineage |  |  | 1 |  |  |  |  |
 | 730-P1 | The haze of what the city feels | tearing 1 | 3 |  |  |  | 3 |  |
-| 730-P2 | Eidolon's fear amplification | move 13 6 | 5 | 9 | 3 |  | 5 |  |
+| 730-P2 | Eidolon's fear amplification | move 13 6 | 6 | 9 | 3 |  | 6 |  |
 | 730-P3 | The disappearing dictators |  |  | 6 | 1 |  |  |  |
 | 730-P4 | Human avatars of the superior beings |  |  | 5 |  |  |  |  |
 | 730-P5 | Ahdia drains whether or not she turns time back |  |  | 1 | 1 |  |  |  |
@@ -763,7 +763,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 810-17 | Both/and | debate 7 | 1 |  |  |  |  | 1 |
 | 810-18 | Choosing what to do with power | move 16 1 | 8 |  | 1 |  |  | 8 |
 | 810-19 | Power without oversight | move 17 1 | 10 |  | 2 |  |  | 10 |
-| 810-P1 | Fear response: fight, flight or freeze as fuel | 1.1 | 15 | 4 | 3 | 1 |  | 15 |
+| 810-P1 | Fear response: fight, flight or freeze as fuel | 1.1 | 16 | 4 | 3 | 1 |  | 16 |
 | 810-P2 | What makes for good leadership | Ruth and Tess confrontation 1 | 1 | 6 | 2 |  |  | 1 |
 
 ## 820 Craft: humor
@@ -798,7 +798,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 830-5 | Simile | debate 3 | 14 |  | 2 |  | 15 |
 | 830-6 | Metaphor | 3.5 | 2 |  |  |  | 2 |
 | 830-8 | Personification | speech and 9 | 4 |  | 2 |  | 4 |
-| 830-9 | Sound words | speech and 8 | 1 |  |  |  | 1 |
+| 830-9 | Sound words | speech and 8 | 2 |  |  |  | 2 |
 | 830-11 | Contrast (not this, that) | 1.7 | 8 |  | 2 |  | 8 |
 | 830-12 | Paradox | tearing 4 | 1 |  | 1 |  | 1 |
 | 830-13 | Callback to an earlier page | 1.11 | 19 |  | 7 |  | 19 |
