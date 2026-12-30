@@ -93,3 +93,16 @@ say 59 bridgevoice
 44 ccpd use "the fuzz"
 not 26 pendulum
 not 54 c_guards
+53 clock when past patrols
+55 bridge use the megaphone on the bridge
+59 bridge use
+61 bridge use
+37 clock when after a night's patrol
+44 clock when a few minutes
+15 minivanstreet use
+18 minivanstreet use
+23 minivanstreet use
+25 minivanstreet use
+27 minivanstreet use
+29 minivanstreet use
+30 minivanstreet use

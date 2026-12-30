@@ -1,42 +1,42 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 20410. Things: 1080.
+Chapters coded: 31 of 31 (all). Rows: 22184. Things: 1091.
 
 ## By chapter
 
 | Chapter | Paragraphs | Coded by hand | Uncoded | Rows | Humor, device, point-of-view and action rows |
 |---|---|---|---|---|---|
-| 1 | 74 | 73 | 0 | 379 | 196 |
-| 2 | 93 | 93 | 0 | 524 | 156 |
-| 3 | 80 | 80 | 0 | 453 | 186 |
-| 4 | 63 | 63 | 0 | 415 | 155 |
-| 5 | 76 | 75 | 0 | 437 | 148 |
-| 6 | 39 | 39 | 0 | 236 | 125 |
-| 7 | 67 | 67 | 0 | 342 | 202 |
-| 8 | 36 | 36 | 0 | 154 | 36 |
-| 9 | 77 | 76 | 0 | 442 | 133 |
-| 10 | 57 | 57 | 0 | 347 | 145 |
-| 11 | 48 | 48 | 0 | 297 | 182 |
-| 12 | 93 | 93 | 0 | 525 | 152 |
-| 13 | 123 | 123 | 0 | 622 | 243 |
-| 14a | 62 | 62 | 0 | 302 | 203 |
-| 14b | 118 | 118 | 0 | 705 | 213 |
-| 15 | 166 | 166 | 0 | 773 | 242 |
-| 16 | 74 | 74 | 0 | 497 | 175 |
-| 17 | 153 | 153 | 0 | 733 | 114 |
-| 18 | 84 | 84 | 0 | 460 | 127 |
-| 19 | 100 | 100 | 0 | 483 | 97 |
-| 20 | 145 | 145 | 0 | 632 | 98 |
-| 21 | 139 | 139 | 0 | 867 | 318 |
-| 22 | 96 | 96 | 0 | 580 | 261 |
-| 23 | 115 | 115 | 0 | 650 | 89 |
-| 24 | 84 | 84 | 0 | 400 | 81 |
-| 25 | 49 | 49 | 0 | 278 | 88 |
-| 26 | 98 | 98 | 0 | 451 | 223 |
-| 27 | 28 | 28 | 0 | 190 | 98 |
-| 28 | 85 | 85 | 0 | 317 | 78 |
-| 29 | 98 | 98 | 0 | 295 | 58 |
-| 30 | 222 | 222 | 0 | 1018 | 216 |
+| 1 | 74 | 73 | 0 | 390 | 218 |
+| 2 | 93 | 93 | 0 | 543 | 203 |
+| 3 | 80 | 80 | 0 | 462 | 227 |
+| 4 | 63 | 63 | 0 | 417 | 183 |
+| 5 | 76 | 75 | 0 | 445 | 192 |
+| 6 | 39 | 39 | 0 | 238 | 147 |
+| 7 | 67 | 67 | 0 | 346 | 226 |
+| 8 | 36 | 36 | 0 | 159 | 42 |
+| 9 | 77 | 76 | 0 | 458 | 155 |
+| 10 | 57 | 57 | 0 | 360 | 161 |
+| 11 | 48 | 48 | 0 | 309 | 203 |
+| 12 | 93 | 93 | 0 | 557 | 192 |
+| 13 | 123 | 123 | 0 | 635 | 289 |
+| 14a | 62 | 62 | 0 | 319 | 244 |
+| 14b | 118 | 118 | 0 | 743 | 284 |
+| 15 | 166 | 166 | 0 | 793 | 292 |
+| 16 | 74 | 74 | 0 | 508 | 223 |
+| 17 | 153 | 153 | 0 | 755 | 175 |
+| 18 | 84 | 84 | 0 | 473 | 156 |
+| 19 | 100 | 100 | 0 | 499 | 129 |
+| 20 | 145 | 145 | 0 | 661 | 142 |
+| 21 | 139 | 139 | 0 | 892 | 381 |
+| 22 | 96 | 96 | 0 | 605 | 340 |
+| 23 | 115 | 115 | 0 | 669 | 124 |
+| 24 | 84 | 84 | 0 | 418 | 127 |
+| 25 | 49 | 49 | 0 | 285 | 114 |
+| 26 | 98 | 98 | 0 | 474 | 278 |
+| 27 | 28 | 28 | 0 | 199 | 112 |
+| 28 | 85 | 85 | 0 | 336 | 103 |
+| 29 | 98 | 98 | 0 | 323 | 95 |
+| 30 | 222 | 222 | 0 | 1069 | 308 |
 
 ## Whose point of view, by chapter
 
@@ -82,7 +82,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 220 Wears | 230 Body | 240 Mind | 300 Uses ability | 310 Ability limit | 320 Parkour move | 330 Hand-to-hand move | 400 Speaks | 500 Relationship | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff | 800 Theme | 850 Holds point of view | 860 Makes a joke |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1:14 | 17 | 204 | 33 | 10 | 7 | 70 | 53 | 20 | 2 | 23 | 6 | 116 | 131 | 90 | 37 | 4 | 6 | 1 | 26 | 7 | 33 |
-| 100-2 | Ruth Carter | 1:19 | 32 | 392 | 40 | 9 | 11 | 36 | 98 | 65 |  | 16 | 8 | 323 | 137 | 207 | 56 | 55 | 5 | 2 | 65 | 25 | 44 |
+| 100-2 | Ruth Carter | 1:19 | 32 | 392 | 40 | 9 | 11 | 36 | 98 | 65 |  | 16 | 8 | 323 | 137 | 207 | 56 | 55 | 5 | 2 | 65 | 25 | 45 |
 | 100-3 | Carl Tucker | 1:6 |  | 3 |  |  |  |  |  |  |  |  |  | 9 | 1 | 3 | 1 |  |  |  | 3 |  | 7 |
 | 100-4 | The influencer who named the Go Squad | 1:13 |  |  | 1 |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
 | 100-5 | The mugged woman | 1:37 | 1 |  |  |  |  |  | 7 |  |  |  |  | 3 | 1 | 3 |  |  |  |  |  | 1 |  |
@@ -90,20 +90,20 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-7 | Left mugger | 1:39 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 6 |  |  |  |  |  |  |  |
 | 100-8 | Right mugger | 1:39 | 1 |  |  |  |  | 1 |  |  |  |  | 1 |  |  | 5 |  |  |  |  |  |  |  |
 | 100-9 | The old lady with the cat | 1:71 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |
-| 100-10 | Faraz Bacchus | 2:5 | 1 | 26 | 7 |  |  |  | 1 | 3 |  |  |  | 20 | 17 | 11 | 6 |  | 3 |  |  | 2 | 6 |
+| 100-10 | Faraz Bacchus | 2:5 | 1 | 26 | 7 |  |  |  | 1 | 3 |  |  |  | 20 | 17 | 11 | 6 |  | 3 |  |  | 2 | 7 |
 | 100-11 | Naima Bacchus | 2:5 | 2 | 21 | 8 | 2 | 1 |  | 3 | 2 |  |  |  | 15 | 14 | 10 | 5 | 1 | 3 |  | 5 | 1 | 5 |
-| 100-12 | Ahdia Bacchus | 2:5 | 33 | 312 | 57 | 22 | 28 | 177 | 236 | 71 | 7 | 10 | 12 | 344 | 197 | 259 | 45 | 54 | 16 | 1 | 163 | 28 | 106 |
+| 100-12 | Ahdia Bacchus | 2:5 | 33 | 312 | 57 | 22 | 28 | 177 | 236 | 71 | 7 | 10 | 13 | 344 | 197 | 259 | 45 | 54 | 16 | 1 | 163 | 28 | 109 |
 | 100-13 | The Bacchus children's nanny | 2:8 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-14 | The chosen one of the legend | 2:11 |  | 6 | 2 |  |  | 1 |  | 2 |  |  |  |  |  |  | 1 |  | 1 |  | 2 |  |  |
 | 100-15 | The person who sent the Bacchuses to Montana | 2:70 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  | 1 |  |  |  |  |
 | 100-16 | Ben Bukowski | 4:27 | 23 | 122 | 10 | 1 | 2 | 10 | 14 | 22 |  | 12 | 10 | 72 | 16 | 53 | 14 | 6 | 1 | 1 | 5 |  | 14 |
 | 100-17 | The person beaten in the park | 4:48 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-18 | Leader of the Overlook gang | 4:54 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
-| 100-19 | Tess Whitford | 4:61 | 25 | 169 | 24 | 6 | 4 | 19 | 44 | 22 | 3 | 16 | 12 | 93 | 43 | 54 | 29 | 14 | 1 | 1 | 26 | 5 | 28 |
+| 100-19 | Tess Whitford | 4:61 | 25 | 169 | 24 | 6 | 4 | 19 | 44 | 22 | 3 | 16 | 12 | 93 | 43 | 54 | 29 | 14 | 1 | 1 | 26 | 5 | 30 |
 | 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 |  | 23 | 29 | 19 | 1 | 4 | 25 | 81 | 29 | 44 | 23 | 2 | 1 | 1 | 6 | 1 | 25 |
-| 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 27 | 94 | 53 | 57 | 23 | 6 | 1 | 1 | 7 | 3 | 34 |
+| 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 27 | 94 | 53 | 57 | 23 | 6 | 1 | 1 | 7 | 3 | 35 |
 | 100-22 | Dr. Jericho | 5:14 | 4 | 29 | 7 | 2 | 5 | 7 | 7 |  |  |  |  | 24 | 1 | 12 |  | 5 |  |  |  |  | 1 |
-| 100-23 | Harding Kain | 5:27 | 14 | 153 | 21 | 16 | 6 | 29 | 34 | 7 |  |  | 7 | 111 | 14 | 98 | 33 | 25 | 8 | 1 | 23 | 3 | 13 |
+| 100-23 | Harding Kain | 5:27 | 14 | 153 | 21 | 16 | 6 | 29 | 34 | 7 |  |  | 7 | 111 | 14 | 98 | 33 | 25 | 8 | 1 | 23 | 3 | 15 |
 | 100-24 | The man with the shotgun at the trapdoor | 5:36 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |
 | 100-25 | The warehouse guard with the handgun | 6:41 | 2 |  |  | 2 | 1 | 1 |  |  |  |  |  | 5 |  | 4 | 4 |  |  |  |  |  |  |
 | 100-26 | Kain's man who knocks Ruth out | 7:30 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |
@@ -112,7 +112,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-29 | The guard Gloom Girl flips | 7:65 | 1 |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-30 | First guard Battlea knocks out | 7:66 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-31 | Second guard Battlea knocks out | 7:66 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-32 | Chief John Whitford | 9:11 | 3 | 24 | 5 | 2 |  |  | 8 |  |  |  |  | 35 | 10 | 21 | 8 | 6 | 1 |  | 4 |  | 6 |
+| 100-32 | Chief John Whitford | 9:11 | 3 | 24 | 5 | 2 |  |  | 8 |  |  |  |  | 35 | 10 | 21 | 8 | 6 | 1 |  | 4 |  | 7 |
 | 100-33 | Driver-side officer at the minivan stop | 9:64 | 2 |  |  |  |  | 2 |  |  |  |  | 2 | 8 |  | 11 | 1 |  |  |  | 1 |  | 1 |
 | 100-34 | Passenger-side officer at the minivan stop | 9:64 | 2 |  |  |  |  | 2 |  |  |  |  | 1 |  |  | 4 | 2 |  |  |  |  |  |  |
 | 100-35 | The minivan driver | 9:64 | 2 |  |  |  |  |  | 2 |  |  |  |  | 7 | 2 | 6 |  |  |  |  |  |  |  |
@@ -135,7 +135,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-52 | SWAT officer knocked through the ledge with him | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-53 | SWAT officer Crimson uppercuts | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-54 | TV news anchor | 12:13 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
-| 100-55 | Director Harriet Bourn | 13:9 | 11 | 122 | 10 | 10 |  |  | 6 |  |  |  |  | 165 | 9 | 128 | 9 | 21 | 3 |  | 7 |  | 18 |
+| 100-55 | Director Harriet Bourn | 13:9 | 11 | 122 | 10 | 10 |  |  | 6 |  |  |  |  | 165 | 9 | 128 | 9 | 21 | 3 |  | 7 |  | 19 |
 | 100-56 | Colonel Bentley Mack | 13:9 | 9 | 37 | 1 | 7 | 1 |  | 7 |  | 1 |  |  | 36 | 5 | 24 | 3 | 7 | 1 |  | 1 |  | 11 |
 | 100-57 | CADENS janitor | 14a:39 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
 | 100-58 | Man checking an expensive watch | 14a:67 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
@@ -185,13 +185,13 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-102 | The guard under the drape | 22:49 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-103 | The guard Victor lays out with an armrest | 22:49 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-104 | The guard who headbutts Victor | 22:65 |  |  |  |  |  |  |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  |  |  |
-| 100-105 | Leah's hostage | 22:65 |  |  |  |  |  |  |  |  |  |  |  |  |  | 3 |  |  |  |  |  |  |  |
+| 100-105 | Leah's hostage | 22:65 |  |  |  |  |  |  |  |  |  |  | 1 |  |  | 3 |  |  |  |  |  |  |  |
 | 100-106 | The guard with the knife on Ben | 22:75 |  |  |  |  |  | 1 |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  |  |  |
 | 100-107 | The guard who cuts Kain's ties | 22:77 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-108 | First man under the doorway | 22:93 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-109 | Second man under the doorway | 22:93 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-110 | The guard who orders "Hands up!" | 22:105 |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
-| 100-111 | The woman in the bathrobe | 22:143 | 1 |  | 1 | 1 | 1 |  |  |  |  |  |  | 4 | 2 | 4 | 1 |  |  |  | 1 |  |  |
+| 100-111 | The woman in the bathrobe | 22:143 | 1 |  | 1 | 1 | 1 |  |  |  |  |  |  | 4 | 2 | 4 | 1 |  |  |  | 1 |  | 2 |
 | 100-112 | Her daughter | 22:149 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
 | 100-113 | Her nephew | 22:153 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
 | 100-114 | HAZARD, the voice on comms | 23:47 |  | 1 |  |  |  |  |  |  |  |  |  | 2 |  | 2 |  |  |  |  |  |  |  |
@@ -220,7 +220,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 180-1 | THE POLICE, everything | 1:9 | 101 | 244 |
 | 180-2 | Street criminals and gangs | 1:16 | 14 | 25 |
 | 180-3 | Kain's hired muscle at the docks | 5:14 | 12 | 31 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 5:14 | 5 | 202 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 5:14 | 5 | 213 |
 | 180-5 | Regular police officers | 9:64 |  | 47 |
 | 180-6 | Police helicopter | 10:28 |  | 13 |
 | 180-7 | Police dogs | 10:39 |  | 3 |
@@ -476,14 +476,15 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 200 Fact | 210 Looks | 300 Uses ability | 310 Ability limit | 500 Relationship | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 320-1 | The battle axe from Cambodia | 2:11 | 1 |  |  |  |  |  |  | 1 |  |  |  |
-| 320-2 | The royal weapons and tea sets | 2:11 | 3 |  |  |  |  |  |  | 4 |  |  |  |
-| 320-3 | The scrolls of the chosen one | 2:65 | 1 |  |  |  |  |  |  | 1 |  |  |  |
-| 320-4 | The Hyper Seed | 5:32 | 38 | 14 | 7 |  | 2 | 1 | 8 | 25 | 1 | 2 |  |
-| 320-5 | The twenty-three cased artifacts | 17:175 |  | 4 | 1 |  |  |  |  | 3 |  |  |  |
-| 320-6 | The Heart of Tamois | 17:181 | 29 | 12 | 4 | 1 |  |  | 1 | 21 | 2 | 6 | 1 |
-| 320-7 | The Heart fragments in the four officers | 27:25 |  |  | 1 |  |  |  | 2 | 4 |  |  | 1 |
-| 320-8 | The three Hearts in storage | 30:413 |  |  |  |  |  |  |  | 1 |  |  |  |
+| 320-1 | The antiques and artifacts the Bacchus parents collect | 2:7 |  |  |  |  |  |  |  | 2 |  |  |  |
+| 320-2 | The battle axe from Cambodia | 2:11 | 1 |  |  |  |  |  |  | 1 |  |  |  |
+| 320-3 | The royal weapons and tea sets | 2:11 | 3 |  |  |  |  |  |  | 4 |  |  |  |
+| 320-4 | The scrolls of the chosen one | 2:65 | 1 |  |  |  |  |  |  | 1 |  |  |  |
+| 320-5 | The Hyper Seed | 5:32 | 38 | 14 | 7 |  | 2 | 1 | 8 | 25 | 1 | 2 |  |
+| 320-6 | The twenty-three cased artifacts | 17:175 |  | 4 | 1 |  |  |  |  | 3 |  |  |  |
+| 320-7 | The Heart of Tamois | 17:181 | 29 | 12 | 4 | 1 |  |  | 1 | 21 | 2 | 6 | 1 |
+| 320-8 | The Heart fragments in the four officers | 27:25 |  |  | 1 |  |  |  | 2 | 4 |  |  | 1 |
+| 320-9 | The three Hearts in storage | 30:413 |  |  |  |  |  |  |  | 1 |  |  |  |
 
 ## 330 Props: phones, drives, documents
 
@@ -520,6 +521,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 330-29 | The folder on Bourn's desk | 30:41 |  |  |  |  | 2 |  |  |
 | 330-30 | The badge Bourn offers Ahdia | 30:85 |  |  | 1 | 1 | 4 |  |  |
 | 330-31 | The authorization that came late | 30:257 |  | 1 | 1 | 1 | 2 | 1 |  |
+| 330-32 | Kain's file on Ahdia | 30:443 |  |  |  |  | 1 |  |  |
 
 ## 340 Props: clothing and worn items
 
@@ -741,7 +743,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 200 Fact | 210 Looks | 230 Body | 600 Acts | 610 Used | 630 Setup | 640 Payoff | 800 Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 410-1 | Caledonia | 1:5 | 33 | 6 | 3 |  |  | 4 |  |  | 1 |
+| 410-1 | Caledonia | 1:5 | 33 | 6 | 3 |  |  | 27 |  |  | 1 |
 | 410-2 | State and Telegraph rooftop | 1:21 | 1 |  |  |  |  | 1 |  |  |  |
 | 410-3 | Little Poland | 1:22 | 4 | 3 |  |  |  |  |  |  |  |
 | 410-4 | The rooftop route to Little Poland | 1:24 |  | 1 | 1 |  |  | 3 |  |  |  |
@@ -749,51 +751,54 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 410-6 | Alley of Renata's Bakery | 1:40 | 1 |  |  |  |  | 3 |  |  |  |
 | 410-7 | Grand Avenue | 1:40 |  |  |  |  |  | 2 |  |  |  |
 | 410-8 | The airport | 2:9 |  |  |  |  |  | 1 |  |  |  |
-| 410-9 | The dinner restaurant | 3:10 |  | 1 |  |  |  | 1 |  |  |  |
-| 410-10 | The Caledonia subway | 3:21 |  |  |  |  |  | 1 |  |  |  |
-| 410-11 | The hospital where Ruth works | 3:36 |  |  |  |  |  | 14 |  |  |  |
+| 410-9 | The dinner restaurant | 3:10 |  | 1 |  |  |  | 2 |  |  |  |
+| 410-10 | The hospital where Ruth works | 3:13 |  |  |  |  |  | 20 |  |  |  |
+| 410-11 | The Caledonia subway | 3:21 |  |  |  |  |  | 1 |  |  |  |
 | 410-12 | The park | 4:48 |  |  |  |  |  | 1 |  |  |  |
 | 410-13 | The Overlook | 4:53 | 1 |  |  |  |  | 1 |  |  |  |
 | 410-14 | Natural History Museum | 5:14 | 6 |  |  |  |  | 3 |  |  |  |
 | 410-15 | The cafe across from the museum | 5:14 |  |  |  |  |  | 1 |  |  |  |
 | 410-16 | The docks, Caledonia Harbor | 5:24 | 23 |  |  |  |  | 18 |  |  |  |
 | 410-17 | 7-Eleven | 5:63 | 1 |  |  |  |  | 1 |  |  |  |
-| 410-18 | The twin rivers | 9:7 | 2 | 1 |  |  |  | 4 |  |  |  |
+| 410-18 | The twin rivers | 9:7 | 2 | 1 |  |  |  | 6 |  |  |  |
 | 410-19 | The Junctions | 9:23 | 1 |  |  |  |  | 1 |  |  |  |
-| 410-20 | The patrol rooftops above the minivan stop | 9:24 |  |  |  |  |  | 9 |  |  |  |
+| 410-20 | The patrol rooftops above the minivan stop | 9:24 |  |  |  |  |  | 10 |  |  |  |
 | 410-21 | The alley by the minivan stop | 9:53 |  |  |  |  |  | 4 |  |  |  |
-| 410-22 | The construction site | 10:51 | 4 | 2 | 1 |  |  | 3 |  |  |  |
-| 410-23 | Frederick Douglass Bridge | 10:51 | 2 |  |  |  |  | 17 |  |  |  |
-| 410-24 | The rooftop with the brick vestibule | 11:33 |  |  |  |  |  | 6 |  |  |  |
-| 410-25 | The Bean Post | 12:87 | 2 |  |  |  |  | 2 |  |  |  |
-| 410-26 | The community center, Old Caledonia | 14b:63 | 5 | 1 |  |  |  | 5 |  | 1 |  |
-| 410-27 | The fire stair where Ahdia carries Gloom Girl | 14b:81 |  |  |  |  |  | 4 |  |  |  |
-| 410-28 | The waterfront ambush site | 14b:111 | 1 |  |  |  |  | 1 |  |  |  |
-| 410-29 | The alley where Ahdia collapses | 14b:137 |  |  |  |  |  | 2 |  |  |  |
-| 410-30 | The parking structure | 17:3 | 4 |  |  |  |  | 4 |  |  |  |
-| 410-31 | Montclair Country Club | 17:49 | 1 |  |  |  |  | 1 |  |  |  |
-| 410-32 | The staging roof | 18:1 | 1 |  |  |  |  | 5 |  |  |  |
-| 410-33 | Rodriguez's Bodega, Morrison Street | 21:125 | 1 |  |  |  |  | 2 |  |  |  |
-| 410-34 | The roller derby track | 22:27 |  |  |  |  |  | 1 |  |  |  |
-| 410-35 | The loading dock where Tess leaves Jericho | 22:85 |  |  |  |  |  | 4 |  |  |  |
-| 410-36 | The row house alley | 22:121 |  |  |  |  |  | 6 |  |  |  |
-| 410-37 | The apartment building Kain walks through | 22:171 |  |  |  |  |  | 1 |  |  |  |
-| 410-38 | Main Street | 23:153 | 8 |  | 3 |  | 2 | 16 |  |  |  |
-| 410-39 | The bank | 23:201 |  | 1 |  | 4 |  | 8 | 1 |  |  |
-| 410-40 | The pharmacy on Main Street | 26:29 | 7 |  |  |  |  | 7 |  |  |  |
-| 410-41 | The alley mouth on Main Street | 26:29 |  |  |  |  |  | 3 |  |  |  |
-| 410-42 | The sandwich place doorway | 26:183 |  |  |  |  |  | 1 |  |  |  |
-| 410-43 | The highest roof in the city | 30:323 |  |  | 1 |  |  | 3 |  |  |  |
-| 410-44 | The residential roof under Ahdia's craft | 30:325 |  |  |  |  |  | 2 |  |  |  |
-| 410-45 | The school with the drill stairwell | 30:347 |  |  |  |  |  | 1 |  |  |  |
-| 410-46 | The corner store | 30:349 | 2 |  |  |  |  | 3 |  |  |  |
+| 410-22 | The street of the minivan stop | 9:60 |  |  |  |  |  | 10 |  |  |  |
+| 410-23 | The construction site | 10:51 | 4 | 2 | 1 |  |  | 9 |  |  |  |
+| 410-24 | Frederick Douglass Bridge | 10:51 | 2 |  |  |  |  | 20 |  |  |  |
+| 410-25 | The rooftop with the brick vestibule | 11:33 |  |  |  |  |  | 6 |  |  |  |
+| 410-26 | The Bean Post | 12:87 | 2 |  |  |  |  | 2 |  |  |  |
+| 410-27 | The community center, Old Caledonia | 14b:63 | 5 | 1 |  |  |  | 5 |  | 1 |  |
+| 410-28 | The fire stair where Ahdia carries Gloom Girl | 14b:81 |  |  |  |  |  | 4 |  |  |  |
+| 410-29 | The waterfront ambush site | 14b:111 | 1 |  |  |  |  | 2 |  |  |  |
+| 410-30 | The alley where Ahdia collapses | 14b:137 |  |  |  |  |  | 2 |  |  |  |
+| 410-31 | The parking structure | 17:3 | 4 |  |  |  |  | 4 |  |  |  |
+| 410-32 | Montclair Country Club | 17:49 | 1 |  |  |  |  | 1 |  |  |  |
+| 410-33 | The staging roof | 18:1 | 1 |  |  |  |  | 5 |  |  |  |
+| 410-34 | Rodriguez's Bodega, Morrison Street | 21:125 | 1 |  |  |  |  | 2 |  |  |  |
+| 410-35 | The roller derby track | 22:27 |  |  |  |  |  | 1 |  |  |  |
+| 410-36 | The loading dock where Tess leaves Jericho | 22:85 |  |  |  |  |  | 4 |  |  |  |
+| 410-37 | The row house alley | 22:121 |  |  |  |  |  | 6 |  |  |  |
+| 410-38 | The row house on the alley | 22:143 |  |  |  |  |  | 2 |  |  |  |
+| 410-39 | The apartment building Kain walks through | 22:171 |  |  |  |  |  | 1 |  |  |  |
+| 410-40 | Main Street | 23:153 | 8 |  | 3 |  | 2 | 63 |  |  |  |
+| 410-41 | Downtown Caledonia | 23:153 | 13 |  |  |  |  |  |  |  |  |
+| 410-42 | The bank | 23:201 |  | 1 |  | 4 |  | 8 | 1 |  |  |
+| 410-43 | The pharmacy on Main Street | 26:29 | 7 |  |  |  |  | 7 |  |  |  |
+| 410-44 | The alley mouth on Main Street | 26:29 |  |  |  |  |  | 3 |  |  |  |
+| 410-45 | The sandwich place doorway | 26:183 |  |  |  |  |  | 1 |  |  |  |
+| 410-46 | The highest roof in the city | 30:323 |  |  | 1 |  |  | 3 |  |  |  |
+| 410-47 | The residential roof under Ahdia's craft | 30:325 |  |  |  |  |  | 2 |  |  |  |
+| 410-48 | The school with the drill stairwell | 30:347 |  |  |  |  |  | 1 |  |  |  |
+| 410-49 | The corner store | 30:349 | 2 |  |  |  |  | 3 |  |  |  |
 
 ## 420 Places: homes
 
 | Code | Name | First | 110 Named | 200 Fact | 210 Looks | 610 Used |
 |---|---|---|---|---|---|---|
 | 420-1 | The Bacchus family home | 2:9 |  | 3 |  | 1 |
-| 420-2 | Ahdia's penthouse | 3:6 | 9 | 5 | 2 | 21 |
+| 420-2 | Ahdia's penthouse | 3:6 | 9 | 5 | 2 | 30 |
 | 420-3 | Firas's apartment | 3:23 |  |  |  | 2 |
 | 420-4 | The penthouse elevator | 3:24 |  |  |  | 5 |
 | 420-5 | Ahdia's bathroom | 3:30 |  |  |  | 2 |
@@ -802,65 +807,67 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 420-8 | Ahdia's kitchen | 13:177 |  |  |  | 4 |
 | 420-9 | Ruth's apartment | 14b:59 |  |  |  | 1 |
 | 420-10 | Tess's studio | 14b:61 |  |  |  | 2 |
-| 420-11 | Leah's apartment | 14b:65 |  |  |  | 1 |
+| 420-11 | Leah's apartment | 14b:65 |  |  |  | 3 |
 
 ## 430 Places: the Academy
 
 | Code | Name | First | 110 Named | 200 Fact | 210 Looks | 610 Used |
 |---|---|---|---|---|---|---|
-| 430-1 | The parkour school (the Academy) | 1:26 | 10 | 4 | 1 | 16 |
+| 430-1 | The parkour school (the Academy) | 1:26 | 10 | 4 | 1 | 38 |
 | 430-2 | Firas's office at the Academy | 12:5 |  |  |  | 3 |
 | 430-3 | The Academy climbing wall | 12:79 |  |  |  | 3 |
 | 430-4 | The Academy roof | 13:7 | 1 |  |  | 9 |
-| 430-5 | The room over the Academy office | 21:3 |  |  |  | 1 |
+| 430-5 | The room over the Academy office | 21:3 |  |  |  | 2 |
 
 ## 440 Places: CADENS sites
 
 | Code | Name | First | 110 Named | 200 Fact | 210 Looks | 610 Used |
 |---|---|---|---|---|---|---|
 | 440-1 | CADENS operations center | 14a:5 |  | 2 | 6 | 5 |
-| 440-2 | CADENS conference room | 14a:47 | 6 |  | 1 | 2 |
-| 440-3 | The window over the CADENS facility | 14b:195 |  |  |  | 4 |
-| 440-4 | CADENS Research Division | 15:51 |  |  | 2 | 1 |
-| 440-5 | CADENS medical bay | 15:85 | 5 |  | 2 | 2 |
-| 440-6 | The CADENS changing room | 15:101 |  |  |  | 3 |
-| 440-7 | CADENS armory | 15:159 | 3 |  | 1 | 1 |
-| 440-8 | The armory firing range | 15:163 |  |  |  | 3 |
-| 440-9 | CADENS training room | 15:271 | 2 |  | 1 | 1 |
-| 440-10 | Temporary Quarters 7 | 15:295 | 1 | 2 | 2 | 2 |
-| 440-11 | The surveillance bunker | 16:1 | 5 |  | 1 | 2 |
-| 440-12 | The elevator at CADENS | 16:1 |  |  |  | 3 |
-| 440-13 | The observation window over Ahdia | 19:161 |  |  |  | 4 |
-| 440-14 | The main research lab | 20:17 | 1 |  | 1 | 2 |
-| 440-15 | The drone test chamber | 20:127 | 1 |  | 1 |  |
-| 440-16 | The test chamber window | 20:127 |  |  |  | 5 |
-| 440-17 | Ahdia's room in medical | 20:181 |  |  | 2 | 3 |
-| 440-18 | The landing pad | 23:161 |  |  |  | 1 |
-| 440-19 | The briefing room | 23:171 | 3 |  | 2 | 1 |
-| 440-20 | Bourn's office | 30:29 |  |  | 2 | 1 |
-| 440-21 | The CADENS hangar | 30:359 |  |  |  | 1 |
+| 440-2 | The CADENS facility as a whole | 14a:5 |  |  |  | 25 |
+| 440-3 | CADENS conference room | 14a:47 | 6 |  | 1 | 5 |
+| 440-4 | The window over the CADENS facility | 14b:195 |  |  |  | 4 |
+| 440-5 | CADENS corridors | 15:41 |  |  |  | 10 |
+| 440-6 | CADENS Research Division | 15:51 |  |  | 2 | 1 |
+| 440-7 | CADENS medical bay | 15:85 | 5 |  | 2 | 4 |
+| 440-8 | The CADENS changing room | 15:101 |  |  |  | 3 |
+| 440-9 | CADENS armory | 15:159 | 3 |  | 1 | 2 |
+| 440-10 | The armory firing range | 15:163 |  |  |  | 3 |
+| 440-11 | CADENS training room | 15:271 | 2 |  | 1 | 3 |
+| 440-12 | Temporary Quarters 7 | 15:295 | 1 | 2 | 2 | 2 |
+| 440-13 | The surveillance bunker | 16:1 | 5 |  | 1 | 2 |
+| 440-14 | The elevator at CADENS | 16:1 |  |  |  | 3 |
+| 440-15 | The observation window over Ahdia | 19:161 |  |  |  | 4 |
+| 440-16 | The main research lab | 20:17 | 1 |  | 1 | 4 |
+| 440-17 | The drone test chamber | 20:127 | 1 |  | 1 |  |
+| 440-18 | The test chamber window | 20:127 |  |  |  | 5 |
+| 440-19 | Ahdia's room in medical | 20:181 |  |  | 2 | 11 |
+| 440-20 | The landing pad | 23:161 |  |  |  | 1 |
+| 440-21 | The briefing room | 23:171 | 3 |  | 2 | 1 |
+| 440-22 | Bourn's office | 30:29 |  |  | 2 | 3 |
+| 440-23 | The CADENS hangar | 30:359 |  |  |  | 1 |
 
 ## 450 Places: Kain's sites
 
 | Code | Name | First | 110 Named | 200 Fact | 210 Looks | 610 Used | 630 Setup |
 |---|---|---|---|---|---|---|---|
-| 450-1 | Kain's dockside warehouse | 5:27 |  | 1 | 9 | 49 | 1 |
+| 450-1 | Kain's dockside warehouse | 5:20 |  | 1 | 9 | 52 | 1 |
 | 450-2 | The dockside warehouse's roof windows | 5:36 |  |  | 1 | 4 |  |
 | 450-3 | The dockside warehouse catwalk | 5:36 |  |  |  | 4 |  |
 | 450-4 | The dockside warehouse trapdoor | 5:36 |  |  |  | 1 |  |
 | 450-5 | The dockside warehouse stairs | 6:36 |  |  |  | 2 |  |
-| 450-6 | Kain's office over the city | 17:5 |  |  | 1 | 4 |  |
+| 450-6 | Kain's office over the city | 17:5 |  |  | 1 | 5 |  |
 | 450-7 | The window of Kain's tower office | 17:67 |  |  |  | 5 |  |
-| 450-8 | The vault under the tower | 17:173 |  | 1 | 1 | 5 |  |
+| 450-8 | The vault under the tower | 17:173 |  | 1 | 1 | 9 |  |
 | 450-9 | The tower elevator | 17:225 |  |  |  | 2 |  |
-| 450-10 | The District 7 warehouse | 18:1 | 1 |  |  | 6 |  |
+| 450-10 | The District 7 warehouse | 18:1 | 1 |  |  | 8 |  |
 | 450-11 | The loading dock at District 7 | 18:15 |  |  |  | 2 |  |
-| 450-12 | The container yard | 18:119 | 1 |  |  | 10 |  |
-| 450-13 | Kain's mansion | 21:27 | 7 | 3 |  | 6 |  |
-| 450-14 | The mansion basement vault | 21:149 |  | 1 | 2 | 2 |  |
+| 450-12 | The container yard | 18:119 | 1 |  |  | 13 |  |
+| 450-13 | Kain's mansion | 21:27 | 7 | 3 |  | 11 |  |
+| 450-14 | The mansion basement vault | 21:149 |  | 1 | 2 | 3 |  |
 | 450-15 | The mansion kitchen | 21:163 |  |  |  | 2 |  |
 | 450-16 | The wine cellar | 21:163 | 1 |  |  | 2 |  |
-| 450-17 | The mansion office | 21:185 |  |  | 3 | 12 |  |
+| 450-17 | The mansion office | 21:185 |  |  | 3 | 23 |  |
 | 450-18 | The mansion stairs | 21:189 |  |  |  | 2 |  |
 | 450-19 | The west lawn | 21:207 | 2 |  |  | 2 |  |
 | 450-20 | The linen closet | 21:211 | 1 |  |  | 3 |  |
@@ -881,14 +888,14 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 460-2 | Glacier National Park, Montana | 2:6 | 8 | 1 |  | 1 |
 | 460-3 | The Army base childcare | 2:8 |  |  |  | 2 |
 | 460-4 | Cambodia | 2:11 | 1 |  |  | 1 |
-| 460-5 | Bali | 5:75 |  |  |  | 1 |
-| 460-6 | The African plains | 6:17 |  |  |  | 1 |
-| 460-7 | Canada | 9:7 |  |  |  | 1 |
-| 460-8 | Mexico | 9:7 |  |  |  | 1 |
-| 460-9 | The Maghreb dig site | 17:185 | 1 |  |  | 1 |
-| 460-10 | Marseille | 21:209 | 1 |  |  | 1 |
-| 460-11 | Paris | 21:213 | 1 |  |  | 1 |
-| 460-12 | The Montana campground | 24:19 |  |  | 1 | 1 |
+| 460-5 | The Montana campground | 2:20 |  |  | 1 | 13 |
+| 460-6 | Bali | 5:75 |  |  |  | 1 |
+| 460-7 | The African plains | 6:17 |  |  |  | 1 |
+| 460-8 | Canada | 9:7 |  |  |  | 1 |
+| 460-9 | Mexico | 9:7 |  |  |  | 1 |
+| 460-10 | The Maghreb dig site | 17:185 | 1 |  |  | 1 |
+| 460-11 | Marseille | 21:209 | 1 |  |  | 1 |
+| 460-12 | Paris | 21:213 | 1 |  |  | 1 |
 
 ## 470 Places: not physical
 
@@ -896,7 +903,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 |---|---|---|---|---|---|---|
 | 470-1 | Ahdia's dream of her mother's kitchen | 7:31 |  | 1 | 1 | 2 |
 | 470-2 | The rewinding street | 24:1 |  | 2 |  |  |
-| 470-3 | The hallway of doors | 24:17 | 1 | 2 |  | 5 |
+| 470-3 | The hallway of doors | 24:17 | 1 | 2 |  | 10 |
 
 ## 510 Organizations: squad and community
 
@@ -949,22 +956,25 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 200 Fact | 300 Uses ability | 310 Ability limit | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff | 800 Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 610-1 | Time power | 2:65 |  | 13 | 37 | 41 | 4 | 41 | 2 | 2 |  | 1 |
-| 610-2 | Enhanced strength | 11:46 |  |  | 3 |  |  |  |  |  |  |  |
-| 610-3 | Tess's teleportation (by FAERIS) | 12:17 |  | 1 | 11 | 3 |  | 4 |  |  |  |  |
-| 610-4 | Translocation (FAERIS) | 12:151 | 8 | 2 | 6 | 4 |  | 1 |  |  |  |  |
-| 610-5 | Force amplification | 13:193 | 3 | 3 | 14 |  |  | 6 | 1 |  | 2 |  |
-| 610-6 | Selective time control of her own body | 14a:91 |  |  | 3 | 2 |  |  | 1 | 2 |  |  |
-| 610-7 | Shrinking the time field | 15:275 |  | 2 | 2 |  |  | 1 |  |  |  |  |
-| 610-8 | Time bubbles around others, amplified by FAERIS | 16:29 |  | 2 | 6 |  |  | 3 |  |  |  |  |
-| 610-9 | Ben's super-jump (by Ahdia and FAERIS) | 16:29 |  |  | 3 |  |  |  |  |  |  |  |
-| 610-10 | Leah's speed charge (by Ahdia and FAERIS) | 16:49 |  | 1 | 4 |  |  |  |  |  |  |  |
-| 610-11 | Victor's strength (by Ahdia and FAERIS) | 16:63 |  | 1 | 4 | 1 |  |  |  |  |  |  |
-| 610-12 | Ruth's callouts | 16:127 |  | 1 | 6 |  |  | 1 | 1 | 2 |  | 1 |
-| 610-13 | Tank strength | 17:229 |  |  | 4 |  |  | 3 |  | 1 |  |  |
-| 610-14 | Kain's growth and strength | 23:87 |  | 2 | 8 |  |  |  |  |  |  |  |
-| 610-15 | Pushing time forward (speeding up) | 24:35 |  | 3 | 7 | 9 | 1 | 4 |  | 1 | 1 |  |
-| 610-16 | Pushing and pulling at once | 29:65 |  |  | 1 | 1 |  | 3 |  | 1 |  |  |
+| 610-1 | Time power | 2:65 |  | 13 | 37 | 41 | 4 | 66 | 2 | 2 |  | 1 |
+| 610-2 | Enhanced strength | 11:46 |  |  | 3 |  | 1 |  |  |  |  |  |
+| 610-3 | Tess's teleportation (by FAERIS) | 12:17 |  | 1 | 11 | 3 | 1 | 4 |  |  |  |  |
+| 610-4 | The Go Squad's powers, spoken of as a set | 12:19 |  |  |  |  |  | 38 |  |  |  |  |
+| 610-5 | Translocation (FAERIS) | 12:151 | 8 | 2 | 6 | 4 | 1 | 1 |  |  |  |  |
+| 610-6 | Force amplification | 13:193 | 3 | 3 | 14 |  |  | 6 | 1 |  | 2 |  |
+| 610-7 | Selective time control of her own body | 14a:91 |  |  | 3 | 2 |  |  | 1 | 2 |  |  |
+| 610-8 | Shrinking the time field | 15:275 |  | 2 | 2 |  |  | 1 |  |  |  |  |
+| 610-9 | Time bubbles around others, amplified by FAERIS | 16:29 |  | 2 | 6 |  |  | 3 |  |  |  |  |
+| 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 16:29 |  |  | 3 |  |  |  |  |  |  |  |
+| 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 16:49 |  | 1 | 4 |  |  |  |  |  |  |  |
+| 610-12 | Victor's strength (by Ahdia and FAERIS) | 16:63 |  | 1 | 4 | 1 |  |  |  |  |  |  |
+| 610-13 | Ruth's callouts | 16:127 |  | 1 | 6 |  |  | 1 | 1 | 2 |  | 1 |
+| 610-14 | Tank strength | 17:165 |  |  | 4 |  |  | 4 |  | 1 |  |  |
+| 610-15 | Kain's growth and strength | 23:87 |  | 2 | 8 |  |  | 2 |  |  |  |  |
+| 610-16 | Pushing time forward (speeding up) | 24:35 |  | 3 | 7 | 9 | 2 | 8 |  | 1 | 1 |  |
+| 610-17 | Pushing and pulling at once | 29:65 |  |  | 1 | 1 |  | 3 |  | 1 |  |  |
+| 610-18 | Ahdia outside her body, in the hallway of doors | 29:113 |  |  |  |  | 13 |  |  |  |  |  |
+| 610-19 | Ruth's lift off the gravel (nothing on the page explains it) | 30:351 |  |  |  |  | 1 |  |  |  |  |  |
 
 ## 620 Abilities: trained skills
 
@@ -1018,7 +1028,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 650 Occurs |
 |---|---|---|---|
-| 640-1 | All hand-to-hand moves | 1:51 | 125 |
+| 640-1 | All hand-to-hand moves | 1:51 | 127 |
 | 640-2 | Elbow | 1:51 | 5 |
 | 640-3 | Punch | 1:51 | 11 |
 | 640-4 | Duck or dodge | 1:51 | 2 |
@@ -1041,6 +1051,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 640-21 | Touch placed in frozen time | 14b:67 | 8 |
 | 640-22 | Choke or crush | 18:105 | 5 |
 | 640-23 | Knockout, method not shown | 21:239 | 1 |
+| 640-24 | Working out of a hold | 22:73 | 2 |
 
 ## 710 Story: setups and payoffs
 
@@ -1238,7 +1249,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 610 Used | 800 Theme |
 |---|---|---|---|---|
-| 810-1 | Ordinary people choosing to act | 1:9 | 2 | 39 |
+| 810-1 | Ordinary people choosing to act | 1:9 | 2 | 41 |
 | 810-2 | Institutions fail the people they serve | 1:9 | 1 | 41 |
 | 810-3 | Hope and what sustains it | 1:13 |  | 20 |
 | 810-4 | Secrets and their cost | 1:14 |  | 51 |
@@ -1248,32 +1259,32 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 810-8 | Surveillance and being watched | 2:67 | 3 | 43 |
 | 810-9 | Power and what it costs the body | 2:71 |  | 29 |
 | 810-10 | Grief and how to carry it | 3:8 |  | 27 |
-| 810-11 | Worthy vs useful | 3:9 | 4 | 64 |
+| 810-11 | Worthy vs useful | 3:9 | 4 | 66 |
 | 810-12 | Refusing to kill | 4:64 | 2 | 14 |
 | 810-13 | Impunity of the powerful | 5:32 | 1 | 20 |
 | 810-14 | What if | 5:75 |  | 2 |
 | 810-15 | Both/and | 12:141 |  | 6 |
-| 810-16 | Power without oversight | 17:35 |  | 5 |
+| 810-16 | Power without oversight | 17:35 |  | 7 |
 
 ## 820 Craft: humor
 
 | Code | Name | First | 650 Occurs |
 |---|---|---|---|
-| 820-1 | All jokes | 1:9 | 755 |
-| 820-2 | Satire (police, media, politics, bureaucracy) | 1:9 | 55 |
+| 820-1 | All jokes | 1:9 | 781 |
+| 820-2 | Satire (police, media, politics, bureaucracy) | 1:9 | 57 |
 | 820-3 | Comic irony | 1:15 | 82 |
-| 820-4 | Banter and teasing | 1:33 | 76 |
-| 820-5 | Self-deprecating | 1:35 | 88 |
-| 820-6 | Absurd image or comparison | 1:44 | 34 |
-| 820-7 | Pop-culture jokes | 1:48 | 80 |
-| 820-8 | Wordplay and puns | 1:48 | 22 |
-| 820-9 | Awkwardness | 1:51 | 25 |
-| 820-10 | Physical comedy | 1:56 | 25 |
-| 820-11 | Deadpan and dry wit | 1:57 | 146 |
-| 820-12 | Exaggeration | 2:92 | 7 |
-| 820-13 | Gallows humor | 3:23 | 70 |
-| 820-14 | Sarcasm | 3:30 | 65 |
-| 820-15 | Comic understatement | 3:31 | 50 |
+| 820-4 | Comic understatement | 1:20 | 62 |
+| 820-5 | Banter and teasing | 1:33 | 78 |
+| 820-6 | Self-deprecating | 1:35 | 90 |
+| 820-7 | Absurd image or comparison | 1:44 | 34 |
+| 820-8 | Pop-culture jokes | 1:48 | 80 |
+| 820-9 | Wordplay and puns | 1:48 | 22 |
+| 820-10 | Awkwardness | 1:51 | 26 |
+| 820-11 | Physical comedy | 1:56 | 25 |
+| 820-12 | Deadpan and dry wit | 1:57 | 150 |
+| 820-13 | Exaggeration | 2:92 | 7 |
+| 820-14 | Gallows humor | 3:23 | 73 |
+| 820-15 | Sarcasm | 3:30 | 66 |
 | 820-16 | Crude | 5:30 | 11 |
 | 820-17 | Nervous rambling | 15:63 | 3 |
 
@@ -1281,26 +1292,26 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 650 Occurs |
 |---|---|---|---|---|
-| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 1:8 |  | 21 |
-| 830-2 | Repetition, refrain and parallel structure | 1:9 |  | 170 |
-| 830-3 | Irony (words or situation) | 1:10 |  | 127 |
-| 830-4 | Simile | 1:13 |  | 246 |
-| 830-5 | Metaphor | 1:14 |  | 241 |
-| 830-6 | Hyperbole | 1:16 |  | 11 |
-| 830-7 | Sound words | 1:18 |  | 8 |
-| 830-8 | Direct thought | 1:35 |  | 18 |
-| 830-9 | Contrast (not this, that) | 1:35 |  | 16 |
-| 830-10 | Dramatic irony (the reader knows more than a character) | 1:43 |  | 90 |
-| 830-11 | Rhetorical question | 1:59 |  | 19 |
-| 830-12 | Foreshadowing | 1:75 |  | 153 |
-| 830-13 | Story within the story | 2:11 |  | 6 |
-| 830-14 | Personification | 2:50 |  | 137 |
-| 830-15 | Callback to an earlier page | 2:90 |  | 82 |
-| 830-16 | Cliffhanger or closing hook | 2:97 |  | 36 |
-| 830-17 | Understatement | 4:40 |  | 3 |
+| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 1:8 |  | 25 |
+| 830-2 | Repetition, refrain and parallel structure | 1:9 |  | 419 |
+| 830-3 | Irony (words or situation) | 1:10 |  | 405 |
+| 830-4 | Simile | 1:13 |  | 255 |
+| 830-5 | Metaphor | 1:14 |  | 428 |
+| 830-6 | Hyperbole | 1:16 |  | 31 |
+| 830-7 | Personification | 1:16 |  | 322 |
+| 830-8 | Sound words | 1:18 |  | 10 |
+| 830-9 | Direct thought | 1:35 |  | 18 |
+| 830-10 | Contrast (not this, that) | 1:35 |  | 37 |
+| 830-11 | Callback to an earlier page | 1:36 |  | 112 |
+| 830-12 | Dramatic irony (the reader knows more than a character) | 1:43 |  | 118 |
+| 830-13 | Rhetorical question | 1:59 |  | 23 |
+| 830-14 | Foreshadowing | 1:75 |  | 208 |
+| 830-15 | Story within the story | 2:11 |  | 6 |
+| 830-16 | Cliffhanger or closing hook | 2:97 |  | 47 |
+| 830-17 | Understatement | 4:11 |  | 25 |
 | 830-18 | Flashback or playback | 4:48 |  | 18 |
-| 830-19 | Paradox | 5:36 |  | 18 |
-| 830-20 | Symbol | 7:34 |  | 21 |
+| 830-19 | Paradox | 5:36 |  | 42 |
+| 830-20 | Symbol | 7:28 |  | 34 |
 | 830-21 | Recurring number: forty-seven | 13:105 | 19 |  |
 
 ## 840 Craft: point of view
@@ -1309,7 +1320,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 |---|---|---|---|---|---|
 | 840-1 | All point-of-view stretches | 1:5 | 99 |  |  |
 | 840-2 | Narrator outside any one person, or moving between people | 1:5 |  | 22 |  |
-| 840-3 | The narration, as a joke teller | 1:9 |  |  | 368 |
+| 840-3 | The narration, as a joke teller | 1:9 |  |  | 380 |
 | 840-4 | First-person telling | 4:48 | 1 |  |  |
 
 ## 850 Craft: action scenes
@@ -1380,7 +1391,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 700 Time |
 |---|---|---|---|
-| 910-1 | The story clock | 1:5 | 266 |
+| 910-1 | The story clock | 1:5 | 454 |
 
 ## Checked for and not in Book 1
 

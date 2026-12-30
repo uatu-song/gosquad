@@ -24,7 +24,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 640 Payoff | 1 |
 | 800 Theme | 26 |
 | 850 Holds point of view | 5 |
-| 860 Makes a joke | 28 |
+| 860 Makes a joke | 30 |
 
 ## 100 On the page
 
@@ -574,27 +574,29 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-19.1.12.860.002 | 12:19 | Maybe my powers are panic-based | Absurd image or comparison |
 | 100-19.1.12.860.003 | 12:19 | I don’t remember doing it last night | Comic irony |
 | 100-19.1.12.860.004 | 12:25 | extra as hell | Deadpan and dry wit |
-| 100-19.1.18.860.005 | 18:13 | I like it when they’re not organized | Deadpan and dry wit |
-| 100-19.1.18.860.006 | 18:31 | Hypothetically | Awkwardness |
-| 100-19.1.18.860.007 | 18:35 | Or kill me | Deadpan and dry wit |
-| 100-19.1.21.860.008 | 21:3 | either dead or I finally got the guts | Gallows humor |
-| 100-19.1.21.860.009 | 21:5 | Well, most of them | Deadpan and dry wit |
-| 100-19.1.21.860.010 | 21:7 | regular people with really expensive | Self-deprecating |
-| 100-19.1.21.860.011 | 21:11 | pissed at literally everything | Sarcasm |
-| 100-19.1.21.860.012 | 21:15 | whatever cosmic bullshit | Sarcasm |
-| 100-19.1.21.860.013 | 21:17 | Great plan, right | Sarcasm |
-| 100-19.1.21.860.014 | 21:17 | even if I sucked at it | Self-deprecating |
-| 100-19.1.21.860.015 | 21:19 | brave or just idiots | Self-deprecating |
-| 100-19.1.21.860.016 | 21:19 | Probably both | Self-deprecating |
-| 100-19.1.21.860.017 | 21:61 | You look hot | Banter and teasing |
-| 100-19.1.21.860.018 | 21:65 | hot bait | Banter and teasing, Wordplay and puns |
-| 100-19.1.21.860.019 | 21:69 | duh | Banter and teasing |
-| 100-19.1.21.860.020 | 21:77 | after we rescue Jericho | Deadpan and dry wit |
-| 100-19.1.21.860.021 | 21:137 | Looking good, by the way | Banter and teasing |
-| 100-19.1.21.860.022 | 21:141 | Hot bait | Banter and teasing |
-| 100-19.1.21.860.023 | 21:203 | You know it when you see it | Banter and teasing |
-| 100-19.1.22.860.024 | 22:129 | That was fun | Comic irony |
-| 100-19.1.22.860.025 | 22:177 | cops who work for him | Sarcasm |
-| 100-19.1.23.860.026 | 23:215 | Don’t care | Deadpan and dry wit |
-| 100-19.1.23.860.027 | 23:227 | Probably | Gallows humor |
-| 100-19.1.30.860.028 | 30:141 | being bulletproof | Comic irony |
+| 100-19.1.12.860.005 | 12:55 | Since when | Awkwardness |
+| 100-19.1.18.860.006 | 18:13 | I like it when they’re not organized | Deadpan and dry wit |
+| 100-19.1.18.860.007 | 18:31 | Hypothetically | Awkwardness |
+| 100-19.1.18.860.008 | 18:35 | Or kill me | Deadpan and dry wit |
+| 100-19.1.21.860.009 | 21:3 | either dead or I finally got the guts | Gallows humor |
+| 100-19.1.21.860.010 | 21:5 | Well, most of them | Deadpan and dry wit |
+| 100-19.1.21.860.011 | 21:7 | regular people with really expensive | Self-deprecating |
+| 100-19.1.21.860.012 | 21:11 | pissed at literally everything | Sarcasm |
+| 100-19.1.21.860.013 | 21:15 | whatever cosmic bullshit | Sarcasm |
+| 100-19.1.21.860.014 | 21:17 | Great plan, right | Sarcasm |
+| 100-19.1.21.860.015 | 21:17 | even if I sucked at it | Self-deprecating |
+| 100-19.1.21.860.016 | 21:19 | brave or just idiots | Self-deprecating |
+| 100-19.1.21.860.017 | 21:19 | Probably both | Self-deprecating |
+| 100-19.1.21.860.018 | 21:61 | You look hot | Banter and teasing |
+| 100-19.1.21.860.019 | 21:65 | hot bait | Banter and teasing, Wordplay and puns |
+| 100-19.1.21.860.020 | 21:69 | duh | Banter and teasing |
+| 100-19.1.21.860.021 | 21:77 | after we rescue Jericho | Deadpan and dry wit |
+| 100-19.1.21.860.022 | 21:137 | Looking good, by the way | Banter and teasing |
+| 100-19.1.21.860.023 | 21:141 | Hot bait | Banter and teasing |
+| 100-19.1.21.860.024 | 21:203 | You know it when you see it | Banter and teasing |
+| 100-19.1.22.860.025 | 22:129 | That was fun | Comic irony |
+| 100-19.1.22.860.026 | 22:163 | That was nice | Deadpan and dry wit |
+| 100-19.1.22.860.027 | 22:177 | cops who work for him | Sarcasm |
+| 100-19.1.23.860.028 | 23:215 | Don’t care | Deadpan and dry wit |
+| 100-19.1.23.860.029 | 23:227 | Probably | Gallows humor |
+| 100-19.1.30.860.030 | 30:141 | being bulletproof | Comic irony |

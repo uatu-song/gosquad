@@ -7,6 +7,7 @@ Abilities: powers.
 | 200 Fact | 1 |
 | 300 Uses ability | 11 |
 | 310 Ability limit | 3 |
+| 600 Acts | 1 |
 | 610 Used | 4 |
 
 ## 200 Fact
@@ -38,6 +39,12 @@ Abilities: powers.
 | 610-3.1.21.310.001 | 21:7 | slower since the docks | Tess Whitford |
 | 610-3.1.22.310.002 | 22:13 | four trips, slower each time | Tess Whitford |
 | 610-3.1.22.310.003 | 22:83 | slow, off by a foot | Tess Whitford |
+
+## 600 Acts
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 610-3.1.22.600.001 | 22:113 | takes Victor off the sill |  |
 
 ## 610 Used
 

@@ -169,3 +169,28 @@ say 157 robewoman
 85 moffice use
 93 knife2 use
 95 heart use the light changed color
+1 clock when half a second late
+5 clock when all night
+19 clock when rest of the night
+33 clock when since the docks
+55 clock when tonight
+71 clock when since the water
+83 clock when two minutes before the blackout; clock when since the docks
+87 clock when four years; clock when the one dark second
+107 clock when late in the year
+111 clock when the night
+5 mansion use a corridor in the house
+11 moffice use the room
+17 moffice use the room
+25 moffice use the room
+35 moffice use the room
+49 moffice use the room
+59 moffice use the room
+87 moffice use the room
+93 moffice use the room
+143 rowhouse use
+159 rowhouse use
+167 mansion use its whole east face lit
+167 translocation act an arrival, felt before it is seen
+33 ordinary theme they hold without powers
+113 teleport act takes Victor off the sill

@@ -48,3 +48,8 @@
 not 22 skimask
 22 squadmasks use Victor's
 not 16 c_street
+11 timepower use hidden: frozen time got them out
+16 timepower use hidden: the enemies moved out too
+17 timepower use hidden: tied up in frozen time
+18 timepower use hidden
+20 timepower use hidden

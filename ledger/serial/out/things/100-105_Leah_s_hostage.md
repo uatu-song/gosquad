@@ -4,7 +4,14 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 | Concept | Book 1 count |
 |---|---|
+| 330 Hand-to-hand move | 1 |
 | 600 Acts | 3 |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-105.1.22.330.001 | 22:73 | working his chin down toward her forearm | Working out of a hold |
 
 ## 600 Acts
 

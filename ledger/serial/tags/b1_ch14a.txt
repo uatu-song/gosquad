@@ -93,3 +93,20 @@
 11 coffeecups use
 115 wallclock use
 5 acadroof use
+57 clock when that night
+69 clock when thirty seconds lost per passerby
+81 clock when twenty-three minutes
+91 clock when all night
+99 clock when yesterday's clothes
+111 clock when six minutes fast on purpose
+53 caledonia use
+5 cadenshq use
+7 cadenshq use
+19 cadenshq use
+9 cadenshq use
+35 cadenshq use
+43 cadenshq use
+105 penthouse use
+115 penthouse use
+121 penthouse use
+127 timepower use

@@ -189,3 +189,41 @@
 not 59 c_guards
 not 61 pharmacy
 161 powercost use
+11 clock when since the docks
+13 clock when yesterday's coffee, this afternoon
+49 clock when the afternoon
+59 clock when years of photographs
+63 clock when evening crowd
+65 clock when 3 AM
+79 clock when the night
+93 clock when lets the night go
+103 clock when 12 to 47 years
+109 clock when one long night
+113 clock when half a second before
+123 clock when six hours continuous
+127 clock when one night
+167 clock when first time since the roof
+173 clock when decades of others' work
+203 clock when eighteen months
+205 clock when decades of study
+225 clock when eighteen months
+237 clock when for years in the apartment
+195 cadenshq use
+45 penthouse use
+139 penthouse use
+67 leahapt use
+69 leahapt use
+79 rivers use
+113 waterfront use the third feed
+129 confroom use
+199 confroom use
+3 timepower use
+9 timepower use
+55 timepower use
+101 timepower use
+121 timepower use
+147 timepower use
+169 timepower use
+173 timepower use
+91 timepower use
+105 timepower use

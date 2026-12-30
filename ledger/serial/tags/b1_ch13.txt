@@ -163,3 +163,16 @@
 79 drone use
 31 squad use his team
 not 9 confroom
+25 clock when since the warehouse
+37 clock when four seconds ago
+67 clock when since the warehouse
+73 clock when since the beginning
+109 clock when one full second late
+115 clock when two seconds of downloading; clock when billions of years ago
+123 clock when decades, for earlier Temporalists
+129 clock when three thousand years
+139 clock when decades and years aged in frozen time
+177 clock when six hours that felt like minutes
+203 clock when four seconds late
+239 clock when forty-eight hours against decades
+217 penthouse use

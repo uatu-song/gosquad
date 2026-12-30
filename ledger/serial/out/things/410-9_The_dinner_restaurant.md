@@ -5,7 +5,7 @@ Places: city and public.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 1 |
-| 610 Used | 1 |
+| 610 Used | 2 |
 
 ## 200 Fact
 
@@ -18,3 +18,4 @@ Places: city and public.
 | Code | Line | What | With |
 |---|---|---|---|
 | 410-9.1.03.610.001 | 3:10 |  |  |
+| 410-9.1.03.610.002 | 3:17 |  |  |

@@ -4,7 +4,7 @@ Abilities: hand-to-hand moves.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 125 |
+| 650 Occurs | 127 |
 
 ## 650 Occurs
 
@@ -104,34 +104,36 @@ Abilities: hand-to-hand moves.
 | 640-1.1.22.650.092 | 22:65 | put his forehead into Victor’s face | Head strike, The guard who headbutts Victor |
 | 640-1.1.22.650.093 | 22:65 | got an arm around the nearest man’s throat | Choke or crush, Leah Turner |
 | 640-1.1.22.650.094 | 22:65 | his rifle neatly into her free hand | Disarm, Leah Turner |
-| 640-1.1.22.650.095 | 22:75 | The knife came up | Strike with something in the hand, The guard with the knife on Ben |
-| 640-1.1.22.650.096 | 22:93 | put him into the carpet | Throw or takedown, Tess Whitford |
-| 640-1.1.22.650.097 | 22:93 | dropped her off it onto the two men | Kick, Tess Whitford |
-| 640-1.1.24.650.098 | 24:163 | Edgar with Victor in his grip | Grab, Edgar, enhanced officer |
-| 640-1.1.24.650.099 | 24:163 | his fist an inch from Leah | Punch, Ogden, enhanced officer |
-| 640-1.1.24.650.100 | 24:163 | mid-charge | Charge, tackle or shoulder, Philips, enhanced officer (the Tank at the docks), Orlansky, enhanced officer |
-| 640-1.1.26.650.101 | 26:63 | moved Ogden’s forearm | Touch placed in frozen time, Ahdia Bacchus |
-| 640-1.1.26.650.102 | 26:63 | turned Edgar’s hip | Touch placed in frozen time, Ahdia Bacchus |
-| 640-1.1.26.650.103 | 26:63 | Philips she barely touched | Touch placed in frozen time, Ahdia Bacchus |
-| 640-1.1.26.650.104 | 26:77 | The fist finished its trip | Punch, Harding Kain |
-| 640-1.1.26.650.105 | 26:85 | worked his fingers open | Disarm, Ahdia Bacchus |
-| 640-1.1.26.650.106 | 26:95 | then he squeezed | Choke or crush, Harding Kain |
-| 640-1.1.26.650.107 | 26:115 | braced both feet against the thumb and shoved | Shove, Ahdia Bacchus |
-| 640-1.1.27.650.108 | 27:11 | took Ogden at the hip | Charge, tackle or shoulder, Leah Turner |
-| 640-1.1.27.650.109 | 27:11 | rebar coming down two-handed | Strike with something in the hand, Victor Hernandez |
-| 640-1.1.27.650.110 | 27:11 | caught him center mass | Charge, tackle or shoulder, Ben Bukowski |
-| 640-1.1.27.650.111 | 27:11 | got a guard up | Block or parry, Orlansky, enhanced officer |
-| 640-1.1.27.650.112 | 27:11 | Nightingale went through it | Charge, tackle or shoulder, Ruth Carter |
-| 640-1.1.27.650.113 | 27:21 | rebar found his temple | Strike with something in the hand, Victor Hernandez |
-| 640-1.1.27.650.114 | 27:21 | low sweep | Kick, The Go Squad |
-| 640-1.1.27.650.115 | 27:21 | arrived on top of him | Throw or takedown, Tess Whitford |
-| 640-1.1.27.650.116 | 27:21 | restraint hold | Pin or restraint, Ben Bukowski |
-| 640-1.1.27.650.117 | 27:21 | Crimson Sable following it in | Pin or restraint, Victor Hernandez |
-| 640-1.1.27.650.118 | 27:21 | swung wild anyway | Punch, Orlansky, enhanced officer |
-| 640-1.1.28.650.119 | 28:13 | the fist came down | Punch, Harding Kain |
-| 640-1.1.28.650.120 | 28:21 | half on top of her | Charge, tackle or shoulder, Leah Turner |
-| 640-1.1.28.650.121 | 28:39 | The hand came down at Leah | Grab, Harding Kain |
-| 640-1.1.28.650.122 | 28:41 | rebar two-handed | Strike with something in the hand, Victor Hernandez |
-| 640-1.1.28.650.123 | 28:49 | The backhand | Punch, Harding Kain |
-| 640-1.1.28.650.124 | 28:63 | took all three of them out of the radius | Charge, tackle or shoulder, Ben Bukowski |
-| 640-1.1.29.650.125 | 29:33 | She shoved | Shove, Ahdia Bacchus |
+| 640-1.1.22.650.095 | 22:73 | working his chin down toward her forearm | Working out of a hold, Leah's hostage |
+| 640-1.1.22.650.096 | 22:75 | The knife came up | Strike with something in the hand, The guard with the knife on Ben |
+| 640-1.1.22.650.097 | 22:93 | put him into the carpet | Throw or takedown, Tess Whitford |
+| 640-1.1.22.650.098 | 22:93 | dropped her off it onto the two men | Kick, Tess Whitford |
+| 640-1.1.24.650.099 | 24:163 | Edgar with Victor in his grip | Grab, Edgar, enhanced officer |
+| 640-1.1.24.650.100 | 24:163 | his fist an inch from Leah | Punch, Ogden, enhanced officer |
+| 640-1.1.24.650.101 | 24:163 | mid-charge | Charge, tackle or shoulder, Philips, enhanced officer (the Tank at the docks), Orlansky, enhanced officer |
+| 640-1.1.26.650.102 | 26:63 | moved Ogden’s forearm | Touch placed in frozen time, Ahdia Bacchus |
+| 640-1.1.26.650.103 | 26:63 | turned Edgar’s hip | Touch placed in frozen time, Ahdia Bacchus |
+| 640-1.1.26.650.104 | 26:63 | Philips she barely touched | Touch placed in frozen time, Ahdia Bacchus |
+| 640-1.1.26.650.105 | 26:77 | The fist finished its trip | Punch, Harding Kain |
+| 640-1.1.26.650.106 | 26:85 | worked his fingers open | Disarm, Ahdia Bacchus |
+| 640-1.1.26.650.107 | 26:95 | then he squeezed | Choke or crush, Harding Kain |
+| 640-1.1.26.650.108 | 26:115 | braced both feet against the thumb and shoved | Shove, Ahdia Bacchus |
+| 640-1.1.26.650.109 | 26:115 | She worked an arm out, and then a shoulder | Working out of a hold, Ahdia Bacchus |
+| 640-1.1.27.650.110 | 27:11 | took Ogden at the hip | Charge, tackle or shoulder, Leah Turner |
+| 640-1.1.27.650.111 | 27:11 | rebar coming down two-handed | Strike with something in the hand, Victor Hernandez |
+| 640-1.1.27.650.112 | 27:11 | caught him center mass | Charge, tackle or shoulder, Ben Bukowski |
+| 640-1.1.27.650.113 | 27:11 | got a guard up | Block or parry, Orlansky, enhanced officer |
+| 640-1.1.27.650.114 | 27:11 | Nightingale went through it | Charge, tackle or shoulder, Ruth Carter |
+| 640-1.1.27.650.115 | 27:21 | rebar found his temple | Strike with something in the hand, Victor Hernandez |
+| 640-1.1.27.650.116 | 27:21 | low sweep | Kick, The Go Squad |
+| 640-1.1.27.650.117 | 27:21 | arrived on top of him | Throw or takedown, Tess Whitford |
+| 640-1.1.27.650.118 | 27:21 | restraint hold | Pin or restraint, Ben Bukowski |
+| 640-1.1.27.650.119 | 27:21 | Crimson Sable following it in | Pin or restraint, Victor Hernandez |
+| 640-1.1.27.650.120 | 27:21 | swung wild anyway | Punch, Orlansky, enhanced officer |
+| 640-1.1.28.650.121 | 28:13 | the fist came down | Punch, Harding Kain |
+| 640-1.1.28.650.122 | 28:21 | half on top of her | Charge, tackle or shoulder, Leah Turner |
+| 640-1.1.28.650.123 | 28:39 | The hand came down at Leah | Grab, Harding Kain |
+| 640-1.1.28.650.124 | 28:41 | rebar two-handed | Strike with something in the hand, Victor Hernandez |
+| 640-1.1.28.650.125 | 28:49 | The backhand | Punch, Harding Kain |
+| 640-1.1.28.650.126 | 28:63 | took all three of them out of the radius | Charge, tackle or shoulder, Ben Bukowski |
+| 640-1.1.29.650.127 | 29:33 | She shoved | Shove, Ahdia Bacchus |

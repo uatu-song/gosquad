@@ -6,7 +6,7 @@ Places: Kain's sites. Named code in the ledgers: LOC-KAIN-MANSION.
 |---|---|
 | 110 Named | 7 |
 | 200 Fact | 3 |
-| 610 Used | 6 |
+| 610 Used | 11 |
 
 ## 110 Named
 
@@ -26,7 +26,12 @@ Places: Kain's sites. Named code in the ledgers: LOC-KAIN-MANSION.
 |---|---|---|---|
 | 450-13.1.21.610.001 | 21:27 |  |  |
 | 450-13.1.21.610.002 | 21:155 |  |  |
-| 450-13.1.21.610.003 | 21:183 | empty offices |  |
-| 450-13.1.22.610.004 | 22:81 |  |  |
-| 450-13.1.22.610.005 | 22:171 |  |  |
-| 450-13.1.30.610.006 | 30:159 |  |  |
+| 450-13.1.21.610.003 | 21:163 | the basement corridor |  |
+| 450-13.1.21.610.004 | 21:183 | empty offices |  |
+| 450-13.1.21.610.005 | 21:273 | a corridor in the house |  |
+| 450-13.1.21.610.006 | 21:287 | a corridor in the house |  |
+| 450-13.1.22.610.007 | 22:5 | a corridor in the house |  |
+| 450-13.1.22.610.008 | 22:81 |  |  |
+| 450-13.1.22.610.009 | 22:167 | its whole east face lit |  |
+| 450-13.1.22.610.010 | 22:171 |  |  |
+| 450-13.1.30.610.011 | 30:159 |  |  |

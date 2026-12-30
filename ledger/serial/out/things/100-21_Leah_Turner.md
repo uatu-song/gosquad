@@ -23,7 +23,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 640 Payoff | 1 |
 | 800 Theme | 7 |
 | 850 Holds point of view | 3 |
-| 860 Makes a joke | 34 |
+| 860 Makes a joke | 35 |
 
 ## 100 On the page
 
@@ -580,20 +580,21 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-21.1.21.860.015 | 21:71 | with my tits | Crude |
 | 100-21.1.21.860.016 | 21:75 | punching cops in the face | Deadpan and dry wit |
 | 100-21.1.21.860.017 | 21:81 | Don’t | Banter and teasing |
-| 100-21.1.21.860.018 | 21:89 | seduce a Bond villain | Pop-culture jokes |
-| 100-21.1.21.860.019 | 21:97 | We done objectifying me | Sarcasm |
-| 100-21.1.21.860.020 | 21:101 | makes me feel better | Comic irony |
-| 100-21.1.21.860.021 | 21:105 | haunting all of you | Gallows humor |
-| 100-21.1.21.860.022 | 21:139 | Feeling like bait | Self-deprecating |
-| 100-21.1.21.860.023 | 21:143 | Not helping | Banter and teasing |
-| 100-21.1.21.860.024 | 21:195 | He’s so gross | Banter and teasing |
-| 100-21.1.21.860.025 | 21:201 | I know nothing about art | Self-deprecating |
-| 100-21.1.21.860.026 | 21:205 | That’s porn | Crude |
-| 100-21.1.21.860.027 | 21:207 | It’s . . . magnificent | Sarcasm |
-| 100-21.1.21.860.028 | 21:249 | Sorry about this | Comic understatement |
-| 100-21.1.21.860.029 | 21:267 | TRIOMF executive, presidential candidate | Sarcasm |
-| 100-21.1.22.860.030 | 22:73 | Little help | Comic understatement |
-| 100-21.1.23.860.031 | 23:181 | I could get used to this | Banter and teasing |
-| 100-21.1.25.860.032 | 25:11 | We’re dead, right | Gallows humor |
-| 100-21.1.30.860.033 | 30:133 | Lot of good it did you | Banter and teasing, Sarcasm |
-| 100-21.1.30.860.034 | 30:181 | rooftops in our pajamas | Self-deprecating |
+| 100-21.1.21.860.018 | 21:85 | I know what you’re saying. Don’t | Banter and teasing |
+| 100-21.1.21.860.019 | 21:89 | seduce a Bond villain | Pop-culture jokes |
+| 100-21.1.21.860.020 | 21:97 | We done objectifying me | Sarcasm |
+| 100-21.1.21.860.021 | 21:101 | makes me feel better | Comic irony |
+| 100-21.1.21.860.022 | 21:105 | haunting all of you | Gallows humor |
+| 100-21.1.21.860.023 | 21:139 | Feeling like bait | Self-deprecating |
+| 100-21.1.21.860.024 | 21:143 | Not helping | Banter and teasing |
+| 100-21.1.21.860.025 | 21:195 | He’s so gross | Banter and teasing |
+| 100-21.1.21.860.026 | 21:201 | I know nothing about art | Self-deprecating |
+| 100-21.1.21.860.027 | 21:205 | That’s porn | Crude |
+| 100-21.1.21.860.028 | 21:207 | It’s . . . magnificent | Sarcasm |
+| 100-21.1.21.860.029 | 21:249 | Sorry about this | Comic understatement |
+| 100-21.1.21.860.030 | 21:267 | TRIOMF executive, presidential candidate | Sarcasm |
+| 100-21.1.22.860.031 | 22:73 | Little help | Comic understatement |
+| 100-21.1.23.860.032 | 23:181 | I could get used to this | Banter and teasing |
+| 100-21.1.25.860.033 | 25:11 | We’re dead, right | Gallows humor |
+| 100-21.1.30.860.034 | 30:133 | Lot of good it did you | Banter and teasing, Sarcasm |
+| 100-21.1.30.860.035 | 30:181 | rooftops in our pajamas | Self-deprecating |

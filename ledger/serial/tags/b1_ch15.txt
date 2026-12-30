@@ -234,3 +234,23 @@
 271 timepower use
 275 smallfield use
 not 5 c_hired
+3 clock when two seconds
+139 clock when the eighteen months
+203 clock when 4 AM
+237 clock when a freeze for hours
+267 clock when eighteen months
+55 cadenshq use
+275 cadenshq use
+295 cadenshq use
+325 cadenshq use
+41 cadenshalls use
+159 cadenshalls use
+295 cadenshalls use
+323 cadenshalls use
+329 cadenshalls use
+35 confroom use
+215 armory use
+275 trainroom use
+281 trainroom use
+13 squadpowers use
+231 timepower use

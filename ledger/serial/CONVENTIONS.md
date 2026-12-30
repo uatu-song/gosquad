@@ -109,6 +109,16 @@ Method: one full read of all 31 files for these, a second pass over the lines wi
 
 Files: `tags/craft/` (Book 1), `tags/craft_b2/` (Book 2 shots), `register_craft.txt`, `classes.txt`, `craft.py`. To add a new kind of thing, add a shelf row above, a line in the register and the tags, and rebuild.
 
+### Second pass on Book 1 (2026-12-30)
+
+A blind check of chapters 2, 5, 22 and 30 found devices, jokes, places and time cues that had no code. All 31 files were then read again from the first line for devices, with jokes, places, powers and time cues rechecked in every chapter. After that: a second read of every paragraph of 14 or more words that still had no device, and a sweep of the book for time words, place words and power words. People, props, tech, organizations, themes, point of view, action scenes and moves were NOT reread in this pass; rows were added there only where the check named one. Two careful readers will still differ on what is a device, so a device or joke count is this reading's count, not a fact about the book.
+
+- **Time cues (910).** Every time phrase that dates or measures something in the story gets a row, including passing ones ("tonight", "yesterday", "ten minutes", "four years of masks"). Left out: names and titles (Night Knight, a show called Tonight) and idioms that measure nothing ("for a second").
+- **Powers with no explanation on the page.** If the page shows something no ordinary body can do, it is a power row even when nobody explains it. Ruth lifting off the gravel (30:351) is a power, "Ruth's lift off the gravel". Ahdia outside her body, in the hallway of doors (ch 29, and spoken of at 30:425), is a power, "Ahdia outside her body". Both keep their story-thread rows. This says what the page shows, not where the ability comes from.
+- **The squad's powers spoken of as a set** have their own number; a row there does not add to any one person's power.
+- **Working out of a hold** is its own hand-to-hand move.
+- Two devices of the same kind on the same words count once.
+
 ## Book 2 while it is being rebuilt
 
 There are no finished pages, so nothing in Book 2 is a page count. `build_b2.py` numbers two other kinds of source, kept apart from pages in the code itself:

@@ -92,6 +92,7 @@ h_pin|640|Pin or restraint||
 h_disarm|640|Disarm||
 h_block|640|Block or parry||
 h_dodge|640|Duck or dodge||
+h_escape|640|Working out of a hold||
 h_closein|640|Closing the distance||
 h_pressure|640|Touch placed in frozen time||
 h_knockout|640|Knockout, method not shown||

@@ -25,7 +25,6 @@ act 197-237 standoff The alarm for Main Street; the squad goes without clearance
 119 J sat narr which nobody is supposed to do
 121 dir Someone who’s been protecting you
 127 sim Like a ghost | iro Like a ghost
-139 iro the only honest one
 151 rep It’s not your choice
 161 J sat narr when nobody’s should be
 167 per Awake had been an event | met heard the timestamp
@@ -41,3 +40,37 @@ act 197-237 standoff The alarm for Main Street; the squad goes without clearance
 223 rep Our city
 227 J dark tess Probably | ant Not waiting for authorization
 237 cli without a signature | J sat narr nobody else would go without a signature | rep thirty-one crises
+1 per The ramp came up and took the alley | met the four questions coming up the aisle
+7 iro Medium version
+13 cli They were never yours to begin with
+21 rep Every fight. Every mission
+25 met The sentence had no pronoun in it
+41 rep Getting bigger. Stronger
+45 rep Fully transformed. Unstoppable
+47 rep Smashing through buildings, vehicles
+57 met the withholding cost what she expected
+61 met look at him longer than she could afford
+65 rep Resonance calibration. Cellular integration
+69 iro then you kept working. Enthusiastically | met burned off what she kept in reserve
+75 iro Protective custody sounds great
+75 rep she noticed she was not
+91 for lab notes on it and a pale blue vial
+107 rep Slow him down. Freeze him
+119 iro which nobody is supposed to do
+121 rep Someone who thinks you’re worth dying for
+127 dir don’t even get to know their name
+139 iro the worst answer available and the only honest one
+147 per the red thread added another block
+161 iro at an hour when nobody’s should be
+175 per the ten minutes went where they went
+197 iro Hell of a sales pitch
+199 per The gallery came alive
+201 per The camera was mounted high on a bank and did not look away
+207 iro protocol requires
+211 rep Seven minutes to muster. Eleven to the site
+219 iro We’ve been without powers before
+233 for said the name low
+237 iro because nobody else would go without a signature
+17 rep faster, stronger, more accurate
+181 iro I could get used to this
+183 iro measurements nobody had ever given anybody

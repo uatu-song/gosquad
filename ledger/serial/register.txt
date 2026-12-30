@@ -922,3 +922,13 @@ squadboots|340|The squad's boots||
 officecarpet|350|The mansion office carpet||
 obschair|350|The chair in the CADENS medical bay||
 judo|620|Judo||judo
+downtown|410|Downtown Caledonia||downtown/Downtown
+minivanstreet|410|The street of the minivan stop||
+rowhouse|410|The row house on the alley||
+cadenshq|440|The CADENS facility as a whole||
+cadenshalls|440|CADENS corridors||
+squadpowers|610|The Go Squad's powers, spoken of as a set||
+ruthlifted|610|Ruth's lift off the gravel (nothing on the page explains it)||
+transcend|610|Ahdia outside her body, in the hallway of doors||
+girlfile|330|Kain's file on Ahdia||
+antiques|320|The antiques and artifacts the Bacchus parents collect||

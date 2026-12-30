@@ -23,7 +23,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 640 Payoff | 2 |
 | 800 Theme | 65 |
 | 850 Holds point of view | 25 |
-| 860 Makes a joke | 44 |
+| 860 Makes a joke | 45 |
 
 ## 100 On the page
 
@@ -1332,28 +1332,29 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.04.860.017 | 4:66 | helped an old lady find her cat | Absurd image or comparison |
 | 100-2.1.04.860.018 | 4:67 | feel really bad for them | Comic understatement, Gallows humor |
 | 100-2.1.05.860.019 | 5:25 | I said no body armor | Banter and teasing |
-| 100-2.1.06.860.020 | 6:10 | might get a splinter | Banter and teasing |
-| 100-2.1.06.860.021 | 6:12 | Besides the dinner wear | Banter and teasing, Sarcasm |
-| 100-2.1.06.860.022 | 6:14 | and if we’re lucky, we’ll be behind bars | Deadpan and dry wit |
-| 100-2.1.06.860.023 | 6:20 | Easy when you know how | Banter and teasing |
-| 100-2.1.06.860.024 | 6:25 | Clearly not | Banter and teasing |
-| 100-2.1.07.860.025 | 7:8 | just out for a stroll | Sarcasm |
-| 100-2.1.07.860.026 | 7:44 | where the party was | Sarcasm |
-| 100-2.1.07.860.027 | 7:48 | your stance on women’s issues | Sarcasm, Satire (police, media, politics, bureaucracy) |
-| 100-2.1.07.860.028 | 7:48 | that particular demographic | Sarcasm, Gallows humor |
-| 100-2.1.07.860.029 | 7:59 | about to get brained | Gallows humor |
-| 100-2.1.09.860.030 | 9:34 | Do what | Awkwardness |
-| 100-2.1.09.860.031 | 9:47 | hallucinatory side effects | Absurd image or comparison |
-| 100-2.1.09.860.032 | 9:51 | whatever meds she’s on myself | Self-deprecating, Gallows humor |
-| 100-2.1.10.860.033 | 10:47 | taking a taxi | Banter and teasing |
-| 100-2.1.10.860.034 | 10:49 | Elvis has left the building | Pop-culture jokes |
-| 100-2.1.12.860.035 | 12:53 | Gloomy | Awkwardness |
-| 100-2.1.12.860.036 | 12:57 | Nobody carries that many singles | Banter and teasing |
-| 100-2.1.18.860.037 | 18:33 | Firas is going to love this | Sarcasm |
-| 100-2.1.20.860.038 | 20:201 | Close | Gallows humor |
-| 100-2.1.22.860.039 | 22:193 | Need a ride | Pop-culture jokes |
-| 100-2.1.23.860.040 | 23:5 | Long version or short version | Deadpan and dry wit |
-| 100-2.1.23.860.041 | 23:45 | A monster with a grudge | Comic irony |
-| 100-2.1.23.860.042 | 23:69 | Enthusiastically | Sarcasm |
-| 100-2.1.25.860.043 | 25:25 | you’re here at all for one | Deadpan and dry wit |
-| 100-2.1.30.860.044 | 30:311 | getting old ladies safely across | Self-deprecating |
+| 100-2.1.05.860.020 | 5:49 | arrest me for unauthorized human trials | Gallows humor |
+| 100-2.1.06.860.021 | 6:10 | might get a splinter | Banter and teasing |
+| 100-2.1.06.860.022 | 6:12 | Besides the dinner wear | Banter and teasing, Sarcasm |
+| 100-2.1.06.860.023 | 6:14 | and if we’re lucky, we’ll be behind bars | Deadpan and dry wit |
+| 100-2.1.06.860.024 | 6:20 | Easy when you know how | Banter and teasing |
+| 100-2.1.06.860.025 | 6:25 | Clearly not | Banter and teasing |
+| 100-2.1.07.860.026 | 7:8 | just out for a stroll | Sarcasm |
+| 100-2.1.07.860.027 | 7:44 | where the party was | Sarcasm |
+| 100-2.1.07.860.028 | 7:48 | your stance on women’s issues | Sarcasm, Satire (police, media, politics, bureaucracy) |
+| 100-2.1.07.860.029 | 7:48 | that particular demographic | Sarcasm, Gallows humor |
+| 100-2.1.07.860.030 | 7:59 | about to get brained | Gallows humor |
+| 100-2.1.09.860.031 | 9:34 | Do what | Awkwardness |
+| 100-2.1.09.860.032 | 9:47 | hallucinatory side effects | Absurd image or comparison |
+| 100-2.1.09.860.033 | 9:51 | whatever meds she’s on myself | Self-deprecating, Gallows humor |
+| 100-2.1.10.860.034 | 10:47 | taking a taxi | Banter and teasing |
+| 100-2.1.10.860.035 | 10:49 | Elvis has left the building | Pop-culture jokes |
+| 100-2.1.12.860.036 | 12:53 | Gloomy | Awkwardness |
+| 100-2.1.12.860.037 | 12:57 | Nobody carries that many singles | Banter and teasing |
+| 100-2.1.18.860.038 | 18:33 | Firas is going to love this | Sarcasm |
+| 100-2.1.20.860.039 | 20:201 | Close | Gallows humor |
+| 100-2.1.22.860.040 | 22:193 | Need a ride | Pop-culture jokes |
+| 100-2.1.23.860.041 | 23:5 | Long version or short version | Deadpan and dry wit |
+| 100-2.1.23.860.042 | 23:45 | A monster with a grudge | Comic irony |
+| 100-2.1.23.860.043 | 23:69 | Enthusiastically | Sarcasm |
+| 100-2.1.25.860.044 | 25:25 | you’re here at all for one | Deadpan and dry wit |
+| 100-2.1.30.860.045 | 30:311 | getting old ladies safely across | Self-deprecating |

@@ -106,3 +106,21 @@ say 163 -
 161 squadboots use
 3 teleport use
 163 powersingularity use
+1 mainstreet use
+3 mainstreet use
+13 mainstreet use
+19 mainstreet use
+49 mainstreet use
+67 mainstreet use
+75 mainstreet use
+79 mainstreet use
+83 mainstreet use
+95 mainstreet use
+109 mainstreet use
+129 mainstreet use
+141 mainstreet use
+155 mainstreet use
+85 cadenshq use
+117 hospital use the ER, Ruth's work
+15 timepower use
+81 kainsize use

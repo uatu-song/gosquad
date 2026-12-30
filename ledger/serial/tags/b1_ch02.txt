@@ -128,3 +128,22 @@ say 71 naima,faraz
 not 65 c_guards
 not 71 c_guards
 not 65 prophets
+15 clock when every thousand years or longer
+58 clock when every few thousand years
+70 clock when the other day
+24 clock when tomorrow's breakfast
+10 clock when a long drive
+20 montanalog use the campsite's approach, end of the drive
+21 montanalog use the campsite
+22 montanalog use the clearing
+30 montanalog use the clearing
+36 montanalog use the darkening woods
+47 montanalog use the fire pit
+50 montanalog use the dark wood around the fire
+80 montanalog use the campsite and the woods nearby
+82 montanalog use rock formations, roots, trees
+85 montanalog use the tree she counts from
+93 montanalog use the woods and the camp
+94 montanalog use the camp, empty of parents
+7 antiques use
+10 antiques use

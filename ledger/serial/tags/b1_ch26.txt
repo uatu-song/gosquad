@@ -127,3 +127,26 @@
 29 bank use
 61 powercost use
 131 firasrecovery use
+1 clock when all night
+11 clock when tonight
+31 clock when six hours straight
+67 clock when Saturday morning, remembered
+71 clock when a few minutes ago
+149 clock when years of use
+183 clock when the rest of the night
+5 mainstreet use
+13 mainstreet use
+45 mainstreet use
+59 mainstreet use
+73 mainstreet use
+109 mainstreet use
+115 mainstreet use
+123 mainstreet use
+171 mainstreet use
+183 mainstreet use
+185 mainstreet use
+29 caledonia use
+45 academy use the room
+141 academy use the room
+69 timepower use
+71 kainsize use

@@ -216,3 +216,28 @@ not 159 smoke1
 275 jericho_rescue use
 15 firasrecovery use
 255 kainhunt use "The artifact from the museum"
+13 clock when since the docks
+43 clock when an hour of Kain
+131 clock when this morning
+133 clock when tonight
+189 clock when a few hours early
+225 clock when sunset
+237 clock when ten minutes
+131 caledonia use
+163 mansion use the basement corridor
+273 mansion use a corridor in the house
+287 mansion use a corridor in the house
+25 academy use the room
+29 academy use the room
+7 upstairsroom use
+165 mvault use
+229 moffice use the room
+233 moffice use the room
+257 moffice use the room
+5 squadpowers use
+9 squadpowers use
+11 squadpowers use
+15 squadpowers use
+45 squadpowers use
+131 squadpowers use
+287 squadpowers use

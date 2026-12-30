@@ -117,3 +117,12 @@
 8 ahdiatv use; cigs use
 51 armor1 use
 60 cr7thread use
+5 clock when most days; clock when years into the alarm plan
+6 clock when double digits, or PM
+10 clock when that evening; clock when recent years
+26 clock when hasn't been out in days
+24 clock when last time she worried
+33 clock when years ago, a first aid course
+42 clock when 2 AM crime shows
+13 hospital use the ER, Ruth's work
+17 restaurant use

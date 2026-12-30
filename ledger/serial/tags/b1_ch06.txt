@@ -66,3 +66,5 @@ say 43 whguard
 38 whstairs use; whcrates use hiding place
 17 africa use
 7 warehouse use
+7 clock when calling it a night
+14 clock when the night

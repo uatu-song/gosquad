@@ -292,3 +292,45 @@ not 181 pajamas
 373 ccpd use "our law enforcement"
 161 whitford use "the Police Chief"
 not 125 c_guards
+95 clock when every morning
+113 clock when yesterday
+181 clock when middle of the night
+239 clock when this morning
+309 clock when yesterday
+347 clock when four seconds apart
+349 clock when dusk, the streetlights coming on
+361 clock when nights like this one
+363 clock when tonight
+375 clock when overnight
+377 clock when tonight
+387 clock when twenty years
+393 clock when a moment ago; clock when long ago
+397 clock when years of work
+229 caledonia use
+293 caledonia use
+323 caledonia use
+383 caledonia use
+1 cadenshq use
+207 cadenshq use
+219 cadenshq use
+361 cadenshq use
+229 cadenshalls use
+287 academy use the room
+319 academy use the room
+223 bournoffice use
+29 bournoffice use
+99 penthouse use
+293 penthouse use
+443 girlfile use thin, cheap, a line through it
+351 ruthlifted act an inch, maybe, then down
+115 transcend act
+291 transcend act
+425 transcend act
+427 transcend act
+301 ordinary theme
+401 worthy theme a copy kept for its use
+409 worthy theme a copy kept for its use
+449 powerover theme
+431 powerover theme
+291 hall use hauled back out of it
+425 hall use the higher-dimensional space

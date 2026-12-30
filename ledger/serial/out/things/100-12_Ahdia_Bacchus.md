@@ -14,7 +14,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 300 Uses ability | 71 |
 | 310 Ability limit | 7 |
 | 320 Parkour move | 10 |
-| 330 Hand-to-hand move | 12 |
+| 330 Hand-to-hand move | 13 |
 | 400 Speaks | 344 |
 | 500 Relationship | 197 |
 | 600 Acts | 259 |
@@ -24,7 +24,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 640 Payoff | 1 |
 | 800 Theme | 163 |
 | 850 Holds point of view | 28 |
-| 860 Makes a joke | 106 |
+| 860 Makes a joke | 109 |
 
 ## 100 On the page
 
@@ -731,7 +731,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.26.330.009 | 26:63 | Philips she barely touched | Touch placed in frozen time |
 | 100-12.1.26.330.010 | 26:85 | worked his fingers open | Disarm |
 | 100-12.1.26.330.011 | 26:115 | braced both feet against the thumb and shoved | Shove |
-| 100-12.1.29.330.012 | 29:33 | She shoved | Shove |
+| 100-12.1.26.330.012 | 26:115 | She worked an arm out, and then a shoulder | Working out of a hold |
+| 100-12.1.29.330.013 | 29:33 | She shoved | Shove |
 
 ## 400 Speaks
 
@@ -1928,70 +1929,73 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.14b.860.037 | 14b:7 | Za Warudo | Pop-culture jokes |
 | 100-12.1.14b.860.038 | 14b:47 | Oh shit! | Comic irony |
 | 100-12.1.14b.860.039 | 14b:69 | Oops | Comic understatement |
-| 100-12.1.14b.860.040 | 14b:91 | it sure is a sweaty one | Self-deprecating |
-| 100-12.1.14b.860.041 | 14b:193 | Lucky me | Sarcasm |
-| 100-12.1.14b.860.042 | 14b:209 | Trust the shadow government | Sarcasm |
-| 100-12.1.14b.860.043 | 14b:219 | No pressure | Sarcasm |
-| 100-12.1.15.860.044 | 15:33 | Except I’m still dying | Gallows humor |
-| 100-12.1.15.860.045 | 15:65 | my baseline for most conversations | Self-deprecating |
-| 100-12.1.15.860.046 | 15:73 | Homecoming like six times | Pop-culture jokes |
-| 100-12.1.15.860.047 | 15:105 | Not remotely | Deadpan and dry wit |
-| 100-12.1.15.860.048 | 15:163 | superhero aesthetic, huh | Sarcasm, Pop-culture jokes |
-| 100-12.1.15.860.049 | 15:191 | your heart rate went up | Banter and teasing |
-| 100-12.1.15.860.050 | 15:195 | It’s over 9,000 | Pop-culture jokes, Banter and teasing |
-| 100-12.1.15.860.051 | 15:199 | I contain multitudes | Wordplay and puns |
-| 100-12.1.15.860.052 | 15:203 | anime at 4 AM | Self-deprecating, Pop-culture jokes |
-| 100-12.1.15.860.053 | 15:223 | deeply weird | Comic understatement |
-| 100-12.1.15.860.054 | 15:235 | And I have a cosmic artifact in my chest | Comic irony |
-| 100-12.1.15.860.055 | 15:241 | about to brood on a rooftop | Self-deprecating, Pop-culture jokes |
-| 100-12.1.15.860.056 | 15:261 | I look ridiculous | Self-deprecating |
-| 100-12.1.15.860.057 | 15:289 | training montages | Pop-culture jokes, Self-deprecating |
-| 100-12.1.15.860.058 | 15:297 | My penthouse has excellent TV | Banter and teasing, Self-deprecating |
-| 100-12.1.15.860.059 | 15:301 | Sold | Banter and teasing |
-| 100-12.1.15.860.060 | 15:327 | Desperately | Deadpan and dry wit |
-| 100-12.1.16.860.061 | 16:39 | Much sweatier | Self-deprecating |
-| 100-12.1.19.860.062 | 19:31 | Can’t hold it as steady | Comic understatement |
-| 100-12.1.19.860.063 | 19:35 | going to be weird | Comic understatement |
-| 100-12.1.19.860.064 | 19:37 | don’t freak out, okay | Awkwardness |
-| 100-12.1.20.860.065 | 20:199 | died and came back wrong | Gallows humor |
-| 100-12.1.20.860.066 | 20:227 | gas station food | Self-deprecating, Gallows humor |
-| 100-12.1.24.860.067 | 24:131 | Or a needle gauge to monitor | Sarcasm |
-| 100-12.1.25.860.068 | 25:1 | Go on to your mama | Banter and teasing |
-| 100-12.1.25.860.069 | 25:7 | first-time caller, long-time fan | Awkwardness, Pop-culture jokes |
-| 100-12.1.25.860.070 | 25:23 | what gave it away | Comic irony |
-| 100-12.1.25.860.071 | 25:27 | Marky Mark and the Funky Bunch | Pop-culture jokes |
-| 100-12.1.25.860.072 | 25:27 | turns out I could do it all along | Comic irony |
-| 100-12.1.25.860.073 | 25:33 | penny for the pretty lady | Banter and teasing |
-| 100-12.1.25.860.074 | 25:37 | figured out that I could about fifteen minutes ago | Self-deprecating |
-| 100-12.1.25.860.075 | 25:37 | cleaning up their toys | Satire (police, media, politics, bureaucracy) |
-| 100-12.1.25.860.076 | 25:53 | Time’s been weird | Comic understatement |
-| 100-12.1.25.860.077 | 25:57 | Godzilla over there | Pop-culture jokes, Sarcasm |
-| 100-12.1.25.860.078 | 25:57 | trust-issues intervention | Sarcasm |
-| 100-12.1.25.860.079 | 25:65 | couldn’t even leave her apartment for dinner | Self-deprecating |
-| 100-12.1.25.860.080 | 25:69 | screwed up the distribution | Self-deprecating |
-| 100-12.1.25.860.081 | 25:73 | painfully, audaciously, anti-social | Self-deprecating |
-| 100-12.1.25.860.082 | 25:77 | well . . . super | Wordplay and puns |
-| 100-12.1.25.860.083 | 25:89 | I don’t know, make a plan | Comic irony |
-| 100-12.1.26.860.084 | 26:11 | getting that a lot tonight | Comic understatement |
-| 100-12.1.26.860.085 | 26:19 | hospital chic | Self-deprecating, Wordplay and puns |
-| 100-12.1.26.860.086 | 26:25 | I got better | Pop-culture jokes, Comic understatement |
-| 100-12.1.26.860.087 | 26:31 | worse Tuesdays | Self-deprecating, Absurd image or comparison |
-| 100-12.1.26.860.088 | 26:31 | make pad thai from scratch | Absurd image or comparison |
-| 100-12.1.26.860.089 | 26:31 | that thing you’re doing with your face | Sarcasm |
-| 100-12.1.26.860.090 | 26:35 | pre-fight banter | Pop-culture jokes, Self-deprecating |
-| 100-12.1.26.860.091 | 26:35 | limited material | Self-deprecating |
-| 100-12.1.26.860.092 | 26:35 | comedic timing | Self-deprecating |
-| 100-12.1.26.860.093 | 26:51 | My feet are cold | Comic understatement, Self-deprecating |
-| 100-12.1.26.860.094 | 26:51 | having a stroke | Self-deprecating, Gallows humor |
-| 100-12.1.26.860.095 | 26:55 | bad fifteen seconds | Comic understatement |
-| 100-12.1.26.860.096 | 26:107 | had . . . enough? | Deadpan and dry wit |
-| 100-12.1.26.860.097 | 26:129 | Hey, little bro | Comic understatement |
-| 100-12.1.26.860.098 | 26:135 | how fat or skinny you’ve gotten | Banter and teasing, Comic irony |
-| 100-12.1.26.860.099 | 26:143 | more polite company | Deadpan and dry wit |
-| 100-12.1.26.860.100 | 26:155 | the guy who packs a go-bag | Banter and teasing |
-| 100-12.1.30.860.101 | 30:37 | fine, just dandy | Sarcasm |
-| 100-12.1.30.860.102 | 30:61 | shouldn’t give you ideas | Deadpan and dry wit |
-| 100-12.1.30.860.103 | 30:69 | guess and theorize | Comic irony |
-| 100-12.1.30.860.104 | 30:99 | booty calling me | Crude, Self-deprecating |
-| 100-12.1.30.860.105 | 30:103 | tracking me anyway | Sarcasm |
-| 100-12.1.30.860.106 | 30:357 | Go get ’em | Comic understatement |
+| 100-12.1.14b.860.040 | 14b:87 | Oh that’s way better | Comic understatement |
+| 100-12.1.14b.860.041 | 14b:91 | it sure is a sweaty one | Self-deprecating |
+| 100-12.1.14b.860.042 | 14b:193 | Lucky me | Sarcasm |
+| 100-12.1.14b.860.043 | 14b:209 | Trust the shadow government | Sarcasm |
+| 100-12.1.14b.860.044 | 14b:219 | No pressure | Sarcasm |
+| 100-12.1.15.860.045 | 15:33 | Except I’m still dying | Gallows humor |
+| 100-12.1.15.860.046 | 15:65 | my baseline for most conversations | Self-deprecating |
+| 100-12.1.15.860.047 | 15:73 | Homecoming like six times | Pop-culture jokes |
+| 100-12.1.15.860.048 | 15:105 | Not remotely | Deadpan and dry wit |
+| 100-12.1.15.860.049 | 15:163 | superhero aesthetic, huh | Sarcasm, Pop-culture jokes |
+| 100-12.1.15.860.050 | 15:191 | your heart rate went up | Banter and teasing |
+| 100-12.1.15.860.051 | 15:195 | It’s over 9,000 | Pop-culture jokes, Banter and teasing |
+| 100-12.1.15.860.052 | 15:199 | I contain multitudes | Wordplay and puns |
+| 100-12.1.15.860.053 | 15:203 | anime at 4 AM | Self-deprecating, Pop-culture jokes |
+| 100-12.1.15.860.054 | 15:223 | deeply weird | Comic understatement |
+| 100-12.1.15.860.055 | 15:235 | And I have a cosmic artifact in my chest | Comic irony |
+| 100-12.1.15.860.056 | 15:241 | about to brood on a rooftop | Self-deprecating, Pop-culture jokes |
+| 100-12.1.15.860.057 | 15:261 | I look ridiculous | Self-deprecating |
+| 100-12.1.15.860.058 | 15:289 | training montages | Pop-culture jokes, Self-deprecating |
+| 100-12.1.15.860.059 | 15:297 | My penthouse has excellent TV | Banter and teasing, Self-deprecating |
+| 100-12.1.15.860.060 | 15:301 | Sold | Banter and teasing |
+| 100-12.1.15.860.061 | 15:327 | Desperately | Deadpan and dry wit |
+| 100-12.1.16.860.062 | 16:39 | Much sweatier | Self-deprecating |
+| 100-12.1.19.860.063 | 19:31 | Can’t hold it as steady | Comic understatement |
+| 100-12.1.19.860.064 | 19:35 | going to be weird | Comic understatement |
+| 100-12.1.19.860.065 | 19:37 | don’t freak out, okay | Awkwardness |
+| 100-12.1.20.860.066 | 20:199 | died and came back wrong | Gallows humor |
+| 100-12.1.20.860.067 | 20:227 | gas station food | Self-deprecating, Gallows humor |
+| 100-12.1.20.860.068 | 20:277 | Then I had weeks anyway | Gallows humor |
+| 100-12.1.24.860.069 | 24:131 | Or a needle gauge to monitor | Sarcasm |
+| 100-12.1.25.860.070 | 25:1 | Go on to your mama | Banter and teasing |
+| 100-12.1.25.860.071 | 25:7 | first-time caller, long-time fan | Awkwardness, Pop-culture jokes |
+| 100-12.1.25.860.072 | 25:23 | what gave it away | Comic irony |
+| 100-12.1.25.860.073 | 25:27 | Marky Mark and the Funky Bunch | Pop-culture jokes |
+| 100-12.1.25.860.074 | 25:27 | turns out I could do it all along | Comic irony |
+| 100-12.1.25.860.075 | 25:33 | penny for the pretty lady | Banter and teasing |
+| 100-12.1.25.860.076 | 25:37 | figured out that I could about fifteen minutes ago | Self-deprecating |
+| 100-12.1.25.860.077 | 25:37 | cleaning up their toys | Satire (police, media, politics, bureaucracy) |
+| 100-12.1.25.860.078 | 25:53 | Time’s been weird | Comic understatement |
+| 100-12.1.25.860.079 | 25:57 | Godzilla over there | Pop-culture jokes, Sarcasm |
+| 100-12.1.25.860.080 | 25:57 | trust-issues intervention | Sarcasm |
+| 100-12.1.25.860.081 | 25:65 | couldn’t even leave her apartment for dinner | Self-deprecating |
+| 100-12.1.25.860.082 | 25:69 | screwed up the distribution | Self-deprecating |
+| 100-12.1.25.860.083 | 25:73 | painfully, audaciously, anti-social | Self-deprecating |
+| 100-12.1.25.860.084 | 25:77 | well . . . super | Wordplay and puns |
+| 100-12.1.25.860.085 | 25:89 | I don’t know, make a plan | Comic irony |
+| 100-12.1.26.860.086 | 26:11 | getting that a lot tonight | Comic understatement |
+| 100-12.1.26.860.087 | 26:19 | hospital chic | Self-deprecating, Wordplay and puns |
+| 100-12.1.26.860.088 | 26:25 | I got better | Pop-culture jokes, Comic understatement |
+| 100-12.1.26.860.089 | 26:31 | worse Tuesdays | Self-deprecating, Absurd image or comparison |
+| 100-12.1.26.860.090 | 26:31 | make pad thai from scratch | Absurd image or comparison |
+| 100-12.1.26.860.091 | 26:31 | that thing you’re doing with your face | Sarcasm |
+| 100-12.1.26.860.092 | 26:35 | pre-fight banter | Pop-culture jokes, Self-deprecating |
+| 100-12.1.26.860.093 | 26:35 | limited material | Self-deprecating |
+| 100-12.1.26.860.094 | 26:35 | comedic timing | Self-deprecating |
+| 100-12.1.26.860.095 | 26:39 | I’m really, really not | Self-deprecating |
+| 100-12.1.26.860.096 | 26:51 | My feet are cold | Comic understatement, Self-deprecating |
+| 100-12.1.26.860.097 | 26:51 | having a stroke | Self-deprecating, Gallows humor |
+| 100-12.1.26.860.098 | 26:55 | bad fifteen seconds | Comic understatement |
+| 100-12.1.26.860.099 | 26:107 | had . . . enough? | Deadpan and dry wit |
+| 100-12.1.26.860.100 | 26:129 | Hey, little bro | Comic understatement |
+| 100-12.1.26.860.101 | 26:135 | how fat or skinny you’ve gotten | Banter and teasing, Comic irony |
+| 100-12.1.26.860.102 | 26:143 | more polite company | Deadpan and dry wit |
+| 100-12.1.26.860.103 | 26:155 | the guy who packs a go-bag | Banter and teasing |
+| 100-12.1.30.860.104 | 30:37 | fine, just dandy | Sarcasm |
+| 100-12.1.30.860.105 | 30:61 | shouldn’t give you ideas | Deadpan and dry wit |
+| 100-12.1.30.860.106 | 30:69 | guess and theorize | Comic irony |
+| 100-12.1.30.860.107 | 30:99 | booty calling me | Crude, Self-deprecating |
+| 100-12.1.30.860.108 | 30:103 | tracking me anyway | Sarcasm |
+| 100-12.1.30.860.109 | 30:357 | Go get ’em | Comic understatement |

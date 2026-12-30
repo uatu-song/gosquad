@@ -205,3 +205,32 @@
 not 243 scrubs
 not 127 dummy
 not 141 eighteen
+15 clock when since the elevator
+17 clock when two full seconds
+19 clock when three years
+103 clock when three years
+107 clock when four hours against four years
+161 clock when every night
+167 clock when twelve-hour shifts; clock when nights past them
+215 clock when every night
+227 clock when twelve hours a day
+243 clock when twelve-hour shifts
+247 clock when through the night
+283 clock when in weeks
+1 cadenshq use
+15 cadenshq use
+1 cadenshalls use
+177 medbay use
+201 medbay use
+45 hospital use the ER, Ruth's work
+103 hospital use the ER, Ruth's work
+75 mainlab use
+79 mainlab use
+241 patientroom use
+295 patientroom use
+127 squadpowers use
+135 squadpowers use
+143 squadpowers use
+153 squadpowers use
+215 squadpowers use
+235 squadpowers use

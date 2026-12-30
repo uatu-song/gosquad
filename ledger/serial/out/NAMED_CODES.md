@@ -43,17 +43,17 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-CADENS-ARMOR-CASES | 220-12 | CADENS armor cases for the squad |
 | ITM-CADENS-BADGE | 330-30 | The badge Bourn offers Ahdia |
 | ITM-CADENS-FEEDS-ON-THE-ACADEMY | 250-14 | FAERIS feeds of the Academy |
-| ITM-CADENS-MEDICAL-BAY | 440-5 | CADENS medical bay |
+| ITM-CADENS-MEDICAL-BAY | 440-7 | CADENS medical bay |
 | ITM-CADENS-MEDICAL-SCANNER | 230-12 | CADENS medical scanner |
 | ITM-CADENS-PERSONNEL-FILES-ON-THE-TEAM | 330-28 | The CADENS personnel files |
-| ITM-CADENS-RESEARCH-LAB | 440-14 | The main research lab |
+| ITM-CADENS-RESEARCH-LAB | 440-16 | The main research lab |
 | ITM-CADENS-STRIKE-MUNITION | 311-15 | The strike that drops Kain |
 | ITM-CADENS-TRANSPORT | 240-12 | CADENS transport |
 | ITM-CADENS-VULNERABILITIES-DOCUMENT | 330-16 | The VULNERABILITIES document |
-| ITM-CAMBODIAN-BATTLE-AXE | 320-1 | The battle axe from Cambodia |
+| ITM-CAMBODIAN-BATTLE-AXE | 320-2 | The battle axe from Cambodia |
 | ITM-CCPD-RAID-PAPERWORK | 330-10 | The raid paperwork |
 | ITM-CHAIR-ARMRESTS | 313-10 | The chair armrests |
-| ITM-CHOSEN-ONE-ARTIFACTS | 320-3 | The scrolls of the chosen one |
+| ITM-CHOSEN-ONE-ARTIFACTS | 320-4 | The scrolls of the chosen one |
 | ITM-COFFEE-MUG | 350-43 | Ahdia's coffee mug |
 | ITM-COMMUNITY-CENTER-DONATION-JAR | 350-61 | The donation jar |
 | ITM-CONSTRUCTION-SITE-WRENCH | 313-6 | The wrench |
@@ -75,9 +75,9 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-GUARD-HANDGUN | 311-3 | The warehouse guard's handgun |
 | ITM-HAM-RADIOS | 250-2 | The squad's ham radios |
 | ITM-HYDRATION-PACKS | 340-12 | The hydration pack |
-| ITM-HYPER-SEED | 320-4 | The Hyper Seed |
+| ITM-HYPER-SEED | 320-5 | The Hyper Seed |
 | ITM-INFRARED-GOGGLES | 220-3 | The squad's infrared goggles |
-| ITM-JERICHO-ARTIFACT-COLLECTION | 320-5 | The twenty-three cased artifacts |
+| ITM-JERICHO-ARTIFACT-COLLECTION | 320-6 | The twenty-three cased artifacts |
 | ITM-KAIN-BRONZE-STATUE | 350-104 | The bronze Kain statue |
 | ITM-KAIN-CLONE-TANKS | 450-27 | The tank room under the building |
 | ITM-KAIN-CREDENZA-PHONE | 330-18 | Kain's credenza phone |
@@ -123,8 +123,8 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-SHOTGUN-FRAGMENTS | 350-16 | Fragments from Firas's wound |
 | ITM-SMOKE-GRENADES | 314-1 | Smoke grenades |
 | ITM-SWAT-TEAM-WEAPONS | 311-9 | SWAT semi-automatic weapons |
-| ITM-TAMOIS-HEART | 320-6 | The Heart of Tamois |
-| ITM-TAMOIS-HEARTS-IN-STORAGE | 320-8 | The three Hearts in storage |
+| ITM-TAMOIS-HEART | 320-7 | The Heart of Tamois |
+| ITM-TAMOIS-HEARTS-IN-STORAGE | 320-9 | The three Hearts in storage |
 | ITM-TANK-HELMET | 220-8 | Tank armor |
 | ITM-TESS-LAPTOPS-AND-FEEDS | 250-25 | The three laptops on the milk crate |
 | ITM-TESS-PHONE | 330-20 | Tess's phone |
@@ -136,28 +136,28 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-WAREHOUSE-SCHEMATICS | 330-19 | The warehouse schematics |
 | ITM-WHITFORD-CLASSIFIED-FOLDER-ON-CADENS | 330-15 | The CLASSIFIED folder |
 | LOC-ACADEMY | 430-1 | The parkour school (the Academy) |
-| LOC-BEAN-POST | 410-25 | The Bean Post |
+| LOC-BEAN-POST | 410-26 | The Bean Post |
 | LOC-CADENS-HQ | 440-1 | CADENS operations center |
 | LOC-CALEDONIA | 410-1 | Caledonia |
 | LOC-DOCKS | 410-16 | The docks, Caledonia Harbor |
-| LOC-DOUGLASS-BRIDGE | 410-23 | Frederick Douglass Bridge |
-| LOC-HOSPITAL | 410-11 | The hospital where Ruth works |
+| LOC-DOUGLASS-BRIDGE | 410-24 | Frederick Douglass Bridge |
+| LOC-HOSPITAL | 410-10 | The hospital where Ruth works |
 | LOC-KAIN-MANSION | 450-13 | Kain's mansion |
 | LOC-KAIN-TOWER | 450-6 | Kain's office over the city |
 | LOC-LITTLE-POLAND | 410-3 | Little Poland |
-| LOC-MAIN-STREET | 410-38 | Main Street |
+| LOC-MAIN-STREET | 410-40 | Main Street |
 | LOC-MONTANA | 460-2 | Glacier National Park, Montana |
-| LOC-MONTCLAIR | 410-31 | Montclair Country Club |
+| LOC-MONTCLAIR | 410-32 | Montclair Country Club |
 | LOC-MUSEUM | 410-14 | Natural History Museum |
-| LOC-OLD-CALEDONIA | 410-26 | The community center, Old Caledonia |
+| LOC-OLD-CALEDONIA | 410-27 | The community center, Old Caledonia |
 | LOC-OVERLOOK | 410-13 | The Overlook |
 | LOC-PENTHOUSE | 420-2 | Ahdia's penthouse |
-| LOC-RODRIGUEZ-BODEGA | 410-33 | Rodriguez's Bodega, Morrison Street |
+| LOC-RODRIGUEZ-BODEGA | 410-34 | Rodriguez's Bodega, Morrison Street |
 | MEC-CLONE-AVATARS | 720-24 | Kain has copies of himself |
 | MEC-CR7 | 230-4 | CR-7 |
-| MEC-FAERIS-TELEPORT | 610-4 | Translocation (FAERIS) |
-| MEC-HYPER-SEED | 320-4 | The Hyper Seed |
-| MEC-TAMOIS-HEART | 320-6 | The Heart of Tamois |
+| MEC-FAERIS-TELEPORT | 610-5 | Translocation (FAERIS) |
+| MEC-HYPER-SEED | 320-5 | The Hyper Seed |
+| MEC-TAMOIS-HEART | 320-7 | The Heart of Tamois |
 | MEC-TEAM-TRIGGERS | 720-5 | Ahdia caused the squad's "powers" |
 | MEC-TIME-POWER | 610-1 | Time power |
 | ORG-CADENS | 520-5 | CADENS |
@@ -168,12 +168,12 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ORG-ROLLER-DERBY | 510-3 | Caledonia Roller Derby team |
 | ORG-TRIOMF | 530-3 | TRIOMF |
 | SEC-AHDIA-ALIVE | 720-8 | Ahdia is alive |
-| SEC-AHDIA-CAN-ALSO-ACCELERATE-TIME | 610-15 | Pushing time forward (speeding up) |
+| SEC-AHDIA-CAN-ALSO-ACCELERATE-TIME | 610-16 | Pushing time forward (speeding up) |
 | SEC-AHDIA-DYING | 710-27 | Eighteen months to live |
 | SEC-AHDIA-FREEZE | 610-1 | Time power |
 | SEC-AHDIA-IS-AUERBACH | 710-33 | Codename Auerbach |
 | SEC-AHDIA-OVERHEARD-FIRAS | 720-18 | Firas doesn't know Ahdia is alive |
-| SEC-AHDIA-S-FORCE-AMPLIFICATION-ON-RELEASE | 610-5 | Force amplification |
+| SEC-AHDIA-S-FORCE-AMPLIFICATION-ON-RELEASE | 610-6 | Force amplification |
 | SEC-AHDIA-S-SEED-IS-DORMANT | 710-59 | The Seed has gone dormant |
 | SEC-AHDIA-SAVED-KAIN-FROM-THE-WAREHOUSE-BLAS | 710-21 | Ahdia saved Kain |
 | SEC-AHDIA-SKIPPED-THE-EIGHTH-DOSE | 710-54 | Ahdia keeps the eighth dose |
@@ -199,27 +199,27 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | SEC-FIRAS-IS-THE-DRIVER-OF-THE-SEDAN | 240-15 | Firas's gray sedan with the dent |
 | SEC-FIRAS-LEADS | 720-2 | Firas is a vigilante |
 | SEC-FIRAS-S-FATE | 710-58 | Firas goes into the singularity |
-| SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA | 320-7 | The Heart fragments in the four officers |
+| SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA | 320-8 | The Heart fragments in the four officers |
 | SEC-GLOOM-GIRL-S-FATE-AFTER-THE-BRIDGE-JUMP | 710-14 | Gloom Girl jumps off the bridge |
 | SEC-GO-SQUAD-IDENTITIES | 720-1 | The Go Squad's identities are secret |
 | SEC-HEART-IS-CONSUMING-KAIN | 710-51 | Kain will complete or die |
 | SEC-HOW-KAIN-ACQUIRED-THE-HYPER-SEED | 720-3 | Kain has the Hyper Seed |
-| SEC-HYPER-SEED | 320-4 | The Hyper Seed |
+| SEC-HYPER-SEED | 320-5 | The Hyper Seed |
 | SEC-IDENTITY-OF-KAIN-S-UNNAMED-WOMAN-CALLER | 720-16 | The caller works with Kain |
 | SEC-JERICHO-KIDNAP | 710-46 | Rescue Dr. Jericho |
 | SEC-KAIN-FUSED-WITH-THE-TAMOIS-HEART | 710-49 | Kain takes the Heart |
 | SEC-KAIN-IS-ONE-OF-MANY-CLONED-VESSELS | 720-24 | Kain has copies of himself |
 | SEC-KAIN-PLANS | 710-30 | Kain collects artifacts |
 | SEC-LEAH-COVER | 100-94 | Sophie Clement (Leah's cover) |
-| SEC-OTHER-SEEDS-HEARTS-EXIST | 320-8 | The three Hearts in storage |
+| SEC-OTHER-SEEDS-HEARTS-EXIST | 320-9 | The three Hearts in storage |
 | SEC-POLICE-CHIEF-IS-ON-KAIN-S-PAYROLL | 720-19 | Whitford is on Kain's payroll |
 | SEC-POLICE-KNOW-ABOUT-AND-ARE-HUNTING-THE-GO | 710-29 | Chief Whitford hunts the squad |
 | SEC-POWERS-SOURCE | 720-5 | Ahdia caused the squad's "powers" |
 | SEC-RUTH-IS-WORKING-WITH-CADENS-KNEW-ABOUT-A | 710-55 | The team finds out Ruth lied |
 | SEC-RUTH-WHEREABOUTS | 710-45 | Ruth returns with CADENS |
-| SEC-SEED-CAN-RUN-BOTH-DIRECTIONS-AT-ONCE | 610-16 | Pushing and pulling at once |
-| SEC-SOURCE-OF-THE-TANK-S-ENHANCEMENT | 610-13 | Tank strength |
-| SEC-TAMOIS-HEART | 320-6 | The Heart of Tamois |
+| SEC-SEED-CAN-RUN-BOTH-DIRECTIONS-AT-ONCE | 610-17 | Pushing and pulling at once |
+| SEC-SOURCE-OF-THE-TANK-S-ENHANCEMENT | 610-14 | Tank strength |
+| SEC-TAMOIS-HEART | 320-7 | The Heart of Tamois |
 | SEC-TEAM-S-BREAK-WITH-RUTH | 710-55 | The team finds out Ruth lied |
 | SEC-TEAM-WENT-AFTER-KAIN-WITHOUT-POWERS | 710-40 | The squad fights without powers |
 | SEC-TEMPORALISTS | 730-4 | The Temporalist lineage |
@@ -233,7 +233,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA | 720-10 | The parents worked beside CADENS in Montana |
 | SEC-WHAT-HAPPENED-TO-THE-BACCHUS-PARENTS | 710-3 | The parents' disappearance in Montana |
 | SEC-WHAT-KAIN-KNOWS | 720-4 | Kain knows vigilantes are on to him |
-| SEC-WHETHER-RUTH-HAS-A-POWER-OF-HER-OWN | 610-12 | Ruth's callouts |
+| SEC-WHETHER-RUTH-HAS-A-POWER-OF-HER-OWN | 610-13 | Ruth's callouts |
 | SEC-WHO-FED-THE-POLICE-THE-TEAM-S-LOCATIONS | 710-18 | How the police found the squad |
 | SEC-WHO-SAVED-THE-TEAM-AT-THE-WAREHOUSE-AND | 710-11 | How the squad survived the rocket |
 | SEC-WHY-RUTH-S-CAREER-WAS-SIDELINED | 720-15 | Why Ruth's career was buried |
@@ -265,7 +265,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | THR-CARL-TUCKER-TONIGHT-MEDIA-NARRATIVE | 540-1 | Carl Tucker Tonight |
 | THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE | 730-2 | The chosen one legend |
 | THR-CODENAME-AUERBACH | 710-33 | Codename Auerbach |
-| THR-DOES-RUTH-HAVE-A-POWER | 610-12 | Ruth's callouts |
+| THR-DOES-RUTH-HAVE-A-POWER | 610-13 | Ruth's callouts |
 | THR-DOES-THE-GO-SQUAD-CONTINUE | 710-60 | Whether the Go Squad goes on |
 | THR-FAERIS-DRONES-LEARNING-AHDIA-POWER | 710-41 | FAERIS learns to enhance without Ahdia |
 | THR-FIRAS-SECRET-LIFE-REVEALED-TO-AHDIA | 720-2 | Firas is a vigilante |
@@ -287,7 +287,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | THR-RUTH-CR-7-RESEARCH | 230-4 | CR-7 |
 | THR-RUTH-MISSING-SINCE-THE-DOCKS | 710-45 | Ruth returns with CADENS |
 | THR-SINGULARITY-DOWNTOWN | 730-10 | The singularity |
-| THR-TANK | 610-13 | Tank strength |
+| THR-TANK | 610-14 | Tank strength |
 | THR-TEAM-SECRET-IDENTITIES | 720-1 | The Go Squad's identities are secret |
 | THR-TEAM-TRUST-IN-RUTH | 710-55 | The team finds out Ruth lied |
 | THR-TEMPORALIST-LINEAGE | 730-4 | The Temporalist lineage |

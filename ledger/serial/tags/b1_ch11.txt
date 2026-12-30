@@ -83,3 +83,15 @@ say 48 swatyell
 7 stash use
 33 leaharmor use
 46 swatguns use left behind
+13 site use the underway
+14 site use
+15 site use
+17 site use
+23 site use
+24 site use
+34 clock when tomorrow
+45 timepower use hidden: Ahdia stops the guns
+49 timepower use hidden: Ahdia stops the guns
+20 clock when six seconds on the pin
+7 caledonia use
+47 strength act the officer lands a block away

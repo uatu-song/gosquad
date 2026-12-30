@@ -13,6 +13,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 600 Acts | 4 |
 | 610 Used | 1 |
 | 800 Theme | 1 |
+| 860 Makes a joke | 2 |
 
 ## 100 On the page
 
@@ -74,3 +75,10 @@ People, one number each, named or not (thugs, bystanders, voices).
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-111.1.22.800.001 | 22:157 | "We see you." | Hope and what sustains it |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-111.1.22.860.001 | 22:149 | She won’t believe me otherwise | Comic understatement |
+| 100-111.1.22.860.002 | 22:153 | The thing with the guys and the | Comic understatement |

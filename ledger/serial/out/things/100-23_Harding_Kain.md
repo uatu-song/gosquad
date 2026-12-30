@@ -22,7 +22,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 640 Payoff | 1 |
 | 800 Theme | 23 |
 | 850 Holds point of view | 3 |
-| 860 Makes a joke | 13 |
+| 860 Makes a joke | 15 |
 
 ## 100 On the page
 
@@ -568,15 +568,17 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-23.1.07.860.001 | 7:41 | two little birdies | Banter and teasing |
-| 100-23.1.07.860.002 | 7:52 | I’ll get you to sing | Gallows humor |
-| 100-23.1.17.860.003 | 17:69 | Your ego is showing | Deadpan and dry wit |
-| 100-23.1.21.860.004 | 21:209 | It’s nothing, really | Satire (police, media, politics, bureaucracy) |
-| 100-23.1.21.860.005 | 21:215 | refined tastes | Comic irony |
-| 100-23.1.21.860.006 | 21:237 | making me a god | Comic irony |
-| 100-23.1.26.860.007 | 26:9 | This is unexpected | Comic understatement |
-| 100-23.1.26.860.008 | 26:15 | escaped from psychiatric | Sarcasm |
-| 100-23.1.26.860.009 | 26:15 | with that fashion choice | Sarcasm |
-| 100-23.1.26.860.010 | 26:23 | smear on warehouse concrete | Gallows humor |
-| 100-23.1.26.860.011 | 26:97 | Not so clever now | Sarcasm |
-| 100-23.1.27.860.012 | 27:47 | Thank you | Comic irony |
-| 100-23.1.27.860.013 | 27:51 | how to reclaim those fragments | Comic irony |
+| 100-23.1.07.860.002 | 7:41 | First we had a boy wonder bust through the roof | Sarcasm |
+| 100-23.1.07.860.003 | 7:52 | I’ll get you to sing | Gallows humor |
+| 100-23.1.17.860.004 | 17:69 | Your ego is showing | Deadpan and dry wit |
+| 100-23.1.21.860.005 | 21:209 | It’s nothing, really | Satire (police, media, politics, bureaucracy) |
+| 100-23.1.21.860.006 | 21:215 | refined tastes | Comic irony |
+| 100-23.1.21.860.007 | 21:237 | making me a god | Comic irony |
+| 100-23.1.26.860.008 | 26:9 | This is unexpected | Comic understatement |
+| 100-23.1.26.860.009 | 26:15 | escaped from psychiatric | Sarcasm |
+| 100-23.1.26.860.010 | 26:15 | with that fashion choice | Sarcasm |
+| 100-23.1.26.860.011 | 26:23 | smear on warehouse concrete | Gallows humor |
+| 100-23.1.26.860.012 | 26:97 | Not so clever now | Sarcasm |
+| 100-23.1.27.860.013 | 27:47 | Thank you | Comic irony |
+| 100-23.1.27.860.014 | 27:51 | how to reclaim those fragments | Comic irony |
+| 100-23.1.30.860.015 | 30:405 | I’m living it | Gallows humor |

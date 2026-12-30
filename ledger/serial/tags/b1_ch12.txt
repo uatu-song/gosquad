@@ -127,3 +127,34 @@ say 91 ruth,firas,tess,victor,leah
 17 teleport use Tess's first theory
 63 whitford use the Police Chief's daughter
 77 whitford use "the Caledonia Police Chief"
+9 timepower use hidden behind the vanishing; clock when last night, retold
+13 timepower use hidden behind the vanishing
+19 clock when last night
+21 clock when last night
+37 clock when last night
+69 clock when a month of shifts, tapering
+99 clock when morning
+121 clock when that morning
+129 clock when years ago
+9 rivers use
+33 clock when every night
+137 clock when eight hours a day, eight hours a night
+43 caledonia use
+69 caledonia use
+49 academy use the room
+73 academy use the room
+91 academy use the room
+113 academy use the room
+117 academy use the room
+133 academy use the room
+135 academy use the room
+139 academy use the room
+151 academy use the room
+155 academy use the room
+159 academy use the room
+171 academy use the room
+187 academy use the room
+19 squadpowers use
+27 squadpowers use
+105 squadpowers use
+113 squadpowers use

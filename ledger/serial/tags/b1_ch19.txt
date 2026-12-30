@@ -135,3 +135,19 @@
 173 biodecline use
 not 111 windbreaker
 not 179 isotopes
+23 clock when a week, for one punch
+29 clock when half a second
+65 clock when tonight; clock when inside one second
+113 clock when a week of sore breathing
+123 clock when late, when boardrooms are dark
+141 clock when three weeks against under a minute
+143 clock when tonight
+187 clock when years ago
+87 academy use the room
+13 containeryard use
+27 containeryard use
+111 containeryard use
+65 squadpowers use
+69 squadpowers use
+71 squadpowers use
+75 squadpowers use

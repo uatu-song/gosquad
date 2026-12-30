@@ -119,3 +119,20 @@ not 141 wallclock
 91 powercost use
 103 biodecline fact
 171 powercost use
+31 clock when years of avoiding
+45 clock when a week without sleep
+101 clock when six months
+115 clock when three weeks, given in one dose
+99 mainstreet use
+33 hall use
+81 patientroom use
+95 patientroom use
+107 patientroom use
+111 patientroom use
+117 patientroom use
+135 patientroom use
+75 squadpowers use
+5 timepower use
+171 timepower use
+139 pushpower use
+141 pushpower use

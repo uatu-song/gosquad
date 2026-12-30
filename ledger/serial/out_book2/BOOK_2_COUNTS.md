@@ -95,8 +95,8 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 320-4 | The Hyper Seed |  | 14 |
-| 320-6 | The Heart of Tamois |  | 1 |
+| 320-5 | The Hyper Seed |  | 14 |
+| 320-7 | The Heart of Tamois |  | 1 |
 
 ## 330 Props: phones, drives, documents
 
@@ -122,7 +122,7 @@
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
 | 410-1 | Caledonia | 1 | 4 |
-| 410-26 | The community center, Old Caledonia |  | 1 |
+| 410-27 | The community center, Old Caledonia |  | 1 |
 | 410-P1 | The march route, worst-off blocks to gentrified | 1 |  |
 | 410-P2 | The street where the police line closes | 1 |  |
 | 410-P3 | The rooftop gap in the flashback | 3 |  |
@@ -179,10 +179,10 @@
 |---|---|---|---|
 | 610-1 | Time power |  | 4 |
 | 610-3 | Tess's teleportation (by FAERIS) | 1 |  |
-| 610-4 | Translocation (FAERIS) |  | 7 |
-| 610-9 | Ben's super-jump (by Ahdia and FAERIS) | 1 |  |
-| 610-10 | Leah's speed charge (by Ahdia and FAERIS) | 1 |  |
-| 610-12 | Ruth's callouts | 1 |  |
+| 610-5 | Translocation (FAERIS) |  | 7 |
+| 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 1 |  |
+| 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 1 |  |
+| 610-13 | Ruth's callouts | 1 |  |
 
 ## 620 Abilities: trained skills
 
@@ -297,9 +297,9 @@
 |---|---|---|---|
 | 820-1 | All jokes | 4 |  |
 | 820-3 | Comic irony | 2 |  |
-| 820-4 | Banter and teasing | 2 |  |
-| 820-5 | Self-deprecating | 1 |  |
-| 820-11 | Deadpan and dry wit | 1 |  |
+| 820-5 | Banter and teasing | 2 |  |
+| 820-6 | Self-deprecating | 1 |  |
+| 820-12 | Deadpan and dry wit | 1 |  |
 
 ## 830 Craft: literary devices
 
@@ -309,10 +309,10 @@
 | 830-2 | Repetition, refrain and parallel structure | 3 |  |
 | 830-3 | Irony (words or situation) | 4 |  |
 | 830-5 | Metaphor | 1 |  |
-| 830-9 | Contrast (not this, that) | 3 |  |
-| 830-10 | Dramatic irony (the reader knows more than a character) | 5 |  |
-| 830-12 | Foreshadowing | 2 |  |
-| 830-15 | Callback to an earlier page | 3 |  |
+| 830-10 | Contrast (not this, that) | 3 |  |
+| 830-11 | Callback to an earlier page | 3 |  |
+| 830-12 | Dramatic irony (the reader knows more than a character) | 5 |  |
+| 830-14 | Foreshadowing | 2 |  |
 | 830-16 | Cliffhanger or closing hook | 3 |  |
 | 830-18 | Flashback or playback | 1 |  |
 | 830-20 | Symbol | 4 |  |

@@ -71,3 +71,10 @@ say 93 -
 65 secretid use; ahdiahelped use
 71 biodecline use
 73 secretid use; ahdiahelped use
+3 mainstreet use
+71 mainstreet use
+37 cadenshq use
+73 squadpowers use
+77 squadpowers use
+31 pushpower use
+19 pushpower use

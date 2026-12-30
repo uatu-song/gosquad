@@ -104,3 +104,7 @@ say 56 tess,victor,leah
 36 kitchen_dream use
 not 64 c_guards
 not 65 c_guards
+33 clock when birth to when the parents disappeared
+35 clock when so long since; clock when earlier in the day, in memory
+23 clock when precious few seconds
+64 warehouse use

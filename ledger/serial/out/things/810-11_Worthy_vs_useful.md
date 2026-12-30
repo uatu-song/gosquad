@@ -5,7 +5,7 @@ Themes. Named code in the ledgers: THM-WORTHY-VS-USEFUL.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 4 |
-| 800 Theme | 64 |
+| 800 Theme | 66 |
 
 ## 610 Used
 
@@ -84,3 +84,5 @@ Themes. Named code in the ledgers: THM-WORTHY-VS-USEFUL.
 | 810-11.1.30.800.062 | 30:107 | shelved with assets that stopped producing | Ahdia Bacchus |
 | 810-11.1.30.800.063 | 30:281 |  | Ahdia Bacchus |
 | 810-11.1.30.800.064 | 30:293 | wanted to prove she wasn't a screwup | Ahdia Bacchus |
+| 810-11.1.30.800.065 | 30:401 | a copy kept for its use |  |
+| 810-11.1.30.800.066 | 30:409 | a copy kept for its use |  |

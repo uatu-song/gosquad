@@ -40,3 +40,12 @@ say 41 tess
 29 fragments4 use
 9 powercost use
 not 11 c_guards
+45 clock when three seconds earlier
+53 clock when an hour ago
+1 mainstreet use
+9 mainstreet use
+13 mainstreet use
+21 mainstreet use
+25 mainstreet use
+29 mainstreet use
+49 mainstreet use

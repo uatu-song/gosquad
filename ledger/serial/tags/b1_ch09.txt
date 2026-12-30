@@ -115,3 +115,19 @@ say 80 vanmom
 not 21 skimask
 not 62 guardradio
 not 68 guardradio
+10 clock when earlier today
+14 clock when a hundred and fifty years ago
+17 clock when nightly patrols
+18 clock when tonight
+47 warehouse use where Kain had them
+11 clock when at night
+39 clock when all night
+8 clock when today, in the broadcast
+28 clock when at night
+29 clock when a few weeks to relearn a city
+52 clock when that night
+16 caledonia use
+49 patrolroof use
+60 minivanstreet use
+66 minivanstreet use
+81 minivanstreet use

@@ -5,7 +5,7 @@ Places: Kain's sites. Named code in the ledgers: LOC-KAIN-TOWER.
 | Concept | Book 1 count |
 |---|---|
 | 210 Looks | 1 |
-| 610 Used | 4 |
+| 610 Used | 5 |
 
 ## 210 Looks
 
@@ -18,6 +18,7 @@ Places: Kain's sites. Named code in the ledgers: LOC-KAIN-TOWER.
 | Code | Line | What | With |
 |---|---|---|---|
 | 450-6.1.17.610.001 | 17:117 |  |  |
-| 450-6.1.17.610.002 | 17:131 |  |  |
-| 450-6.1.17.610.003 | 17:147 |  |  |
-| 450-6.1.17.610.004 | 17:249 |  |  |
+| 450-6.1.17.610.002 | 17:119 |  |  |
+| 450-6.1.17.610.003 | 17:131 |  |  |
+| 450-6.1.17.610.004 | 17:147 |  |  |
+| 450-6.1.17.610.005 | 17:249 |  |  |

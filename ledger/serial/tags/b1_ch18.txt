@@ -126,3 +126,16 @@ say 65 trapvoice
 95 tankstrength use "Real enhanced"
 141 secretid use
 149 tankstrength use
+43 clock when tonight
+49 clock when the night
+63 clock when eight minutes
+83 clock when thirty seconds before
+89 clock when the night so far
+111 clock when the night
+129 clock when the night
+141 clock when months ago
+161 clock when ten minutes in the water
+141 caledonia use
+65 district7 use
+57 district7 use
+81 squadpowers use

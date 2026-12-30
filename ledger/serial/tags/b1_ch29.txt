@@ -107,3 +107,32 @@ say 155 -
 119 couch use imagined; ahdiatv use imagined
 145 ben,squadboots wear braced
 71 armor1 use
+103 clock when since the medical bay
+119 clock when forty years, in another life
+1 mainstreet use
+3 mainstreet use
+13 mainstreet use
+21 mainstreet use
+23 mainstreet use
+39 mainstreet use
+57 mainstreet use
+61 mainstreet use
+65 mainstreet use
+107 mainstreet use
+111 mainstreet use
+179 mainstreet use
+53 caledonia use
+63 caledonia use
+75 hall use
+123 hall use
+129 hall use
+113 transcend act
+115 transcend act
+117 transcend act
+121 transcend act
+123 transcend act
+125 transcend act
+129 transcend act
+131 transcend act
+133 transcend act
+55 pushpower act asks for the red

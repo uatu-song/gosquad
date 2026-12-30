@@ -98,3 +98,5 @@ say 67 ruth
 62 secretid use
 25 firasrecovery fact
 34 firasrecovery use
+9 clock when morning, he guesses
+59 clock when every night

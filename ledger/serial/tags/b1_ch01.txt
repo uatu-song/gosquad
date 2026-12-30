@@ -122,3 +122,14 @@ not 49 c_hired
 not 50 c_hired
 not 51 c_hired
 not 18 c_police
+9 clock when at night, on patrol
+16 clock when a hundred and fifty years
+17 clock when night air
+21 clock when tonight
+26 clock when years of freerunning
+29 clock when tonight
+30 clock when tonight
+58 clock when this night
+71 clock when calling it a night
+73 clock when tonight
+27 caledonia use

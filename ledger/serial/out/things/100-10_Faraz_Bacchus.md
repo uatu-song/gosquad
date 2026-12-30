@@ -15,7 +15,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 610 Used | 6 |
 | 630 Setup | 3 |
 | 850 Holds point of view | 2 |
-| 860 Makes a joke | 6 |
+| 860 Makes a joke | 7 |
 
 ## 100 On the page
 
@@ -151,4 +151,5 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-10.1.02.860.003 | 2:27 | very discerning judges | Banter and teasing |
 | 100-10.1.02.860.004 | 2:48 | natural eye for combustible materials | Banter and teasing |
 | 100-10.1.02.860.005 | 2:65 | bopped them on their eggheads | Banter and teasing |
-| 100-10.1.02.860.006 | 2:79 | trapped in one event horizon | Banter and teasing, Wordplay and puns |
+| 100-10.1.02.860.006 | 2:65 | Right you are, mother, father knows it all | Self-deprecating, Banter and teasing |
+| 100-10.1.02.860.007 | 2:79 | trapped in one event horizon | Banter and teasing, Wordplay and puns |

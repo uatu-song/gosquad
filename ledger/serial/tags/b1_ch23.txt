@@ -160,3 +160,20 @@ say 213 tech2
 211 warrant use
 227 warrant use
 237 unpowered use
+19 clock when four years of tactics
+121 clock when since the beginning
+223 caledonia use
+69 cadenshq use
+91 cadenshq use
+119 cadenshq use
+175 cadenshalls use
+227 cadenshalls use
+233 cadenshalls use
+19 hospital use the ER, Ruth's work
+61 hospital use the ER, Ruth's work
+9 squadpowers use
+25 squadpowers use
+29 squadpowers use
+217 squadpowers use
+219 squadpowers use
+237 squadpowers use

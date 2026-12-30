@@ -120,3 +120,14 @@ not 43 armrests
 33 forceamp use
 147 biodecline fact
 163 squad use
+83 clock when worst night of his career
+89 clock when for days
+141 clock when end of the night
+161 caledonia use
+1 cadenshq use
+17 cadenshq use
+7 cadenshq use
+15 academy use the room
+59 academy use the room
+161 squadpowers use
+141 squadpowers use
