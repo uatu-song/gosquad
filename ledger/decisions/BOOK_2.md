@@ -1262,3 +1262,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ahdia's phone should ring more than once before the cops confiscate Leah's phone ("right" read as "ring"). Changes the single ring of the earlier ruling.
 
 **Filed:** ARCS:CHR-LEAH, ARCS:CHR-AHDIA; amends B-0431
+
+## 2026-12-30: Moves 17 and 18 ratified again after the ring change (B-0448)
+
+**Joe, verbatim:** "ratify again if needed. move on"
+
+**Ruled:** The ratification of moves 17 and 18 stands with the later change (the phone rings more than once) included.
+
+**Filed:** CHAPTERS:CH-2-17; amends B-0446

@@ -421,6 +421,16 @@ Joe's pieces kept (B-0413, B-0415): Victor infiltrates, Ben creates a diversion,
 7. THE PENTHOUSE. Ruth is in on the job only as medical support, after the teleport (Joe, B-0438): she is waiting with the kit laid out when they arrive. Hands on the knee, then the face. She gives it to her straight: months. Leah is out. Ahdia comes out of her room, looking exhausted (Joe, B-0435). It plays, because she teleports: she is really there, and really spent, and nobody has a reason to doubt it.
 8. MORNING. The chief cannot explain the arena, and does not try for long. Kain at a podium, grave: the police have failed this city. His foundation's security will assist until order is restored. By evening the outfit's jackets are on every corner, and the chief is standing next to him, nodding.
 
+### Move 19: Tess goes straight at Kain's side, and instead of backing off it walks into the squad's home — PROPOSED by Claude 2026-12-30, not ratified
+
+From the board: Tess's own pawn lunges at Kain's side (the game notes call it a mistake). Kain's side does not retreat. It goes deep into the squad's own ground and sits where it touches four things at once: what Firas left them, Victor, Ryu, and Jericho's piece. The place Tess stepped away from is the way in to Ruth two moves later (21), and CADENS's pawn falls right after (22). The earlier ruling for this move (the chief's invitation) was moved before the ball, so 19 is open. Everything below is Claude's.
+
+1. THE PENTHOUSE, the morning after. Leah on the couch, knee braced, face swollen. Tess looks at her for a long time. Down on the corner: the outfit's jackets.
+2. NIGHT. Tess alone, purple stripe, no drones held back. She takes a patrol of jackets apart on a rooftop car park and streams it, in her streamer voice.
+3. It is everywhere by breakfast. She is pleased with herself.
+4. KAIN'S ANSWER is not to pull the jackets back. (Which of the four it lands on is Joe's to pick: a jacket posted at the door of Victor's non-profit "for your protection"; the foundation's name on the shuttered Academy; men asking after Dr. Matsuda at CADENS's gate; or something through Jericho.)
+5. Tess sees what she brought home.
+
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
 The prologue is brief and oblique and comes before chapter 1. The ten shots below are used right after Geneva is shot, as the full telling. Reading offered by Claude and accepted with "sure": shots 1 to 8 are what already happened; shots 9 and 10 (it feeds; the window, the lock) are the deployment, in the present. To be massaged into place when the book gets there.
