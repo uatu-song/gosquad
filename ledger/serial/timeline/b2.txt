@@ -181,10 +181,10 @@ e b_overtime 2060.010 order | Leah walks the cordon with coffee until a cop says
 e b_coffeerun 2060.020 order | Leah crosses the roofs with the coffees | M13 2, straight after
  s M13:2-2
 e b_earlywin 2060.030 order | The squad puts it together and thinks it has the chief | M13 3 to 5
- s M13:3-5 +ruth,tess,leah,ben,victor
+ s M13:3-5a +ruth,tess,leah,ben,victor
 e b_halfcrowd 2060.030 order | Leta marches with half the crowd; people cross the road | M13 6 "the same hour"
  s M13:6-6
-e b_fathercalls 2060.030~2070.050 span | Chief Whitford keeps contacting Tess, and she hides it from the squad | M13 5a the call, M14 5a the text; the reader is not told until RT 3
+e b_fathercalls 2060.030~2070.050 span | Chief Whitford keeps contacting Tess about the ball, and she hides it | M13 5a the call, M14 5a the text; the reader is not told until RT 3
  w whitford,tess
  t RT:3-5 =ruth
  t RT:6-6 =leah

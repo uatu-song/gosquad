@@ -15,7 +15,7 @@
 |---|---|---|---|---|
 | 100-12 | Ahdia Bacchus | 3 | 2 | 47 |
 | 100-66 | Dr. Ryu Matsuda | 3 |  | 6 |
-| 100-P1 | Korede Owolowo |  | 2 | 4 |
+| 100-P1 | Korede Owolowo |  | 2 | 5 |
 
 ## 210 Tech: FAERIS and its parts
 

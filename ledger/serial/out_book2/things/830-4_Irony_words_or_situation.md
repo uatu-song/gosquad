@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (42)
+## In the ratified shots (43)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -46,8 +46,9 @@ Beats and rulings, not finished pages.
 | 830-4.2.b00.650.038 | move 16 7 | Occurs | Nobody says they were sure yesterday |  |
 | 830-4.2.b00.650.039 | move 17 3 | Occurs | a barista could not |  |
 | 830-4.2.b00.650.040 | move 17 3a | Occurs | Nothing is done to her that she could name on a form |  |
-| 830-4.2.b00.650.041 | move 17 4 | Occurs | She thinks she is choosing wisely |  |
-| 830-4.2.b00.650.042 | tearing 5 | Occurs | there is nothing there |  |
+| 830-4.2.b00.650.041 | move 17 3b | Occurs | has a reason for it that is wrong |  |
+| 830-4.2.b00.650.042 | move 17 4 | Occurs | She thinks she is choosing wisely |  |
+| 830-4.2.b00.650.043 | tearing 5 | Occurs | there is nothing there |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (9)
 

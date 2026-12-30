@@ -8,4 +8,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 - B-0124: Leah is incapacitated in the riot in which Leta is killed, saving Korede. [That riot is in Book 3 by Joe's earlier words; reading.]
 - B-0152: Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death.
 
-4 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+5 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

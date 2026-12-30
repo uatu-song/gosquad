@@ -9487,6 +9487,19 @@
 "100-20"
 ],
 "prop": ""
+},
+{
+"k": "t",
+"b": 2,
+"c": "M16",
+"a": 3,
+"z": 4,
+"who": [
+"100-16",
+"100-23",
+"190-P17"
+],
+"prop": ""
 }
 ]
 },
@@ -10028,6 +10041,19 @@
 "z": 1.02,
 "who": [
 "100-21"
+],
+"prop": ""
+},
+{
+"k": "t",
+"b": 2,
+"c": "M16",
+"a": 3,
+"z": 3,
+"who": [
+"100-16",
+"100-23",
+"190-P17"
 ],
 "prop": ""
 }
@@ -11279,7 +11305,7 @@
 "b": 2,
 "c": "M13",
 "a": 3,
-"z": 5,
+"z": 5.01,
 "who": [
 "100-21",
 "100-16",
@@ -11310,6 +11336,54 @@
 "100-P2",
 "190-9",
 "195-P3"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P94",
+"at": "T5.2060.030~2070.050",
+"how": "span",
+"title": "Chief Whitford keeps contacting Tess, and she hides it from the squad",
+"why": "M13 5a the call, M14 5a the text; the reader is not told until RT 3",
+"by": [],
+"part": [
+"100-32",
+"100-19"
+],
+"seen": [
+{
+"k": "t",
+"b": 2,
+"c": "RT",
+"a": 3,
+"z": 5,
+"who": [
+"100-2"
+],
+"prop": ""
+},
+{
+"k": "t",
+"b": 2,
+"c": "RT",
+"a": 6,
+"z": 6,
+"who": [
+"100-21"
+],
+"prop": ""
+},
+{
+"k": "t",
+"b": 2,
+"c": "DN",
+"a": 3,
+"z": 4,
+"who": [
+"100-P2",
+"100-P1"
 ],
 "prop": ""
 }
@@ -11428,6 +11502,532 @@
 "100-19",
 "100-2",
 "100-20"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P93",
+"at": "T5.2070.060",
+"how": "order",
+"title": "Ruth confronts Tess; the reader learns the caller was her father",
+"why": "RT 1 to 6, after the others have gone in; placement is a holding place",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "RT",
+"a": 1,
+"z": 6,
+"who": [
+"100-19",
+"100-2",
+"100-21"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P95",
+"at": "T5.2070.070",
+"how": "order",
+"title": "Tess goes home; Leta comes in",
+"why": "DN 1 to 3 \"CUT TO\"",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "DN",
+"a": 1,
+"z": 3,
+"who": [
+"100-19",
+"100-P2"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P96",
+"at": "T5.2070.080",
+"how": "order",
+"title": "Tess, Leta and Korede talk about the ball at dinner; Korede offers to go; Tess says yes to her father",
+"why": "DN 4 to 8",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "DN",
+"a": 4,
+"z": 8,
+"who": [
+"100-P1",
+"100-19",
+"100-P2"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P97",
+"at": "T5.2080.010",
+"how": "order",
+"title": "Tess and Korede are dressed at the penthouse and sent off",
+"why": "DR 1 to 4",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "DR",
+"a": 1,
+"z": 4,
+"who": [
+"100-21",
+"100-19",
+"100-20",
+"100-P1",
+"100-2",
+"100-16"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P98",
+"at": "T5.2080.020~2080.900",
+"how": "span",
+"title": "Ahdia promises Leah she can always be counted on",
+"why": "LA 1 and 2; the night of the send-off is a holding place",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "LA",
+"a": 1,
+"z": 2,
+"who": [
+"100-21",
+"100-12"
+],
+"prop": ""
+},
+{
+"k": "m",
+"b": 2,
+"c": "M17",
+"a": 4,
+"z": 4,
+"who": [],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P99",
+"at": "T5.2080.030",
+"how": "order",
+"title": "The policeman's ball: the dance, Korede among the cops, Kain takes the empty chair",
+"why": "M15 1 to 4",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M15",
+"a": 1,
+"z": 4,
+"who": [
+"100-P1",
+"100-19",
+"100-32",
+"190-P15",
+"100-P24",
+"100-23",
+"190-P11"
+],
+"prop": ""
+},
+{
+"k": "t",
+"b": 2,
+"c": "M16",
+"a": 1,
+"z": 1,
+"who": [
+"100-2",
+"100-16",
+"100-21",
+"100-20",
+"100-19"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P100",
+"at": "T5.2080.040",
+"how": "order",
+"title": "Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony",
+"why": "M15 5 and 5a",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M15",
+"a": 5,
+"z": 5.01,
+"who": [
+"100-23",
+"100-32",
+"100-76",
+"100-19"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P101",
+"at": "T5.2080.050",
+"how": "order",
+"title": "Tess listens at the window and does not understand what she hears",
+"why": "M15 5b and 6",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M15",
+"a": 5.02,
+"z": 6,
+"who": [
+"100-23",
+"100-32",
+"100-76",
+"100-19"
+],
+"prop": ""
+},
+{
+"k": "t",
+"b": 2,
+"c": "M15",
+"a": 7,
+"z": 7,
+"who": [
+"100-P1"
+],
+"prop": ""
+},
+{
+"k": "t",
+"b": 2,
+"c": "M16",
+"a": 1,
+"z": 1,
+"who": [
+"100-2",
+"100-16",
+"100-21",
+"100-20",
+"100-19"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P102",
+"at": "T5.2080.060",
+"how": "order",
+"title": "Tess is back before the song ends; she and Korede ride the bus home",
+"why": "M15 6a and 7",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M15",
+"a": 6.01,
+"z": 7,
+"who": [
+"100-19",
+"100-P1",
+"100-32"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P103",
+"at": "T5.2090.010",
+"how": "order",
+"title": "Tess tells the squad what she got; Ben decides to face Kain",
+"why": "M16 1",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M16",
+"a": 1,
+"z": 1,
+"who": [
+"100-19",
+"100-16",
+"100-2",
+"100-21",
+"100-20"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P104",
+"at": "T5.2090.020",
+"how": "order",
+"title": "Ben confronts Kain at the town hall; \"Fake news!\"; he is walked out",
+"why": "M16 2 to 6; whether it is the same day is not stated",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M16",
+"a": 2,
+"z": 6,
+"who": [
+"100-16",
+"190-P11",
+"190-P17",
+"100-23",
+"100-P25",
+"100-P26"
+],
+"prop": ""
+},
+{
+"k": "r",
+"b": 2,
+"c": "M16",
+"a": 7,
+"z": 7,
+"who": [
+"100-21",
+"100-16"
+],
+"prop": ""
+},
+{
+"k": "r",
+"b": 2,
+"c": "M17",
+"a": 1,
+"z": 1,
+"who": [
+"100-P27",
+"100-21"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P105",
+"at": "T5.2090.030",
+"how": "order",
+"title": "On the kerb Leah shows Ben that he is already a clip",
+"why": "M16 7",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M16",
+"a": 7,
+"z": 7,
+"who": [
+"100-21",
+"100-16"
+],
+"prop": ""
+},
+{
+"k": "r",
+"b": 2,
+"c": "M17",
+"a": 1,
+"z": 1,
+"who": [
+"100-P27",
+"100-21"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P106",
+"at": "T5.2100.010",
+"how": "order",
+"title": "Webb and his men take Leah from her shop",
+"why": "M17 1 to 3",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M17",
+"a": 1,
+"z": 3,
+"who": [
+"100-P27",
+"100-P8",
+"190-P18",
+"100-21"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P111",
+"at": "T5.2100.010~2100.040",
+"how": "span",
+"title": "Ahdia is not in her room",
+"why": "M17 4: an empty bed; where she is and since when is not said",
+"by": [],
+"part": [
+"100-12"
+],
+"seen": [
+{
+"k": "m",
+"b": 2,
+"c": "M17",
+"a": 4,
+"z": 4,
+"who": [],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P108",
+"at": "T5.2100.015~2100.030",
+"how": "span",
+"title": "Ryu tells Ruth that Ahdia is asleep",
+"why": "M17 3b \"MEANWHILE\"; before the call is a holding place",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M17",
+"a": 3.02,
+"z": 3.02,
+"who": [
+"100-66",
+"100-2"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P107",
+"at": "T5.2100.020",
+"how": "order",
+"title": "Webb's men keep Leah for hours and read her messages aloud",
+"why": "M17 3a \"hours\"",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M17",
+"a": 3.01,
+"z": 3.01,
+"who": [
+"190-P18",
+"100-P8",
+"100-21"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P109",
+"at": "T5.2100.030",
+"how": "order",
+"title": "Leah calls Ahdia and the phone rings out on an empty bed",
+"why": "M17 4",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M17",
+"a": 4,
+"z": 4,
+"who": [
+"190-P18",
+"100-21"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P110",
+"at": "T5.2100.040",
+"how": "order",
+"title": "They let Leah go; Victor is on the steps",
+"why": "M17 6",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M17",
+"a": 6,
+"z": 6,
+"who": [
+"190-P18",
+"100-20",
+"100-21"
 ],
 "prop": ""
 }
@@ -11863,6 +12463,10 @@
 "Ben's old army friend who dispatches guards",
 ""
 ],
+"190-P17": [
+"The crowd at Kain's town hall",
+""
+],
 "530-P2": [
 "The private security outfit Kain's foundation hires",
 ""
@@ -11957,6 +12561,30 @@
 ],
 "100-P22": [
 "The woman who spits at Ben's feet",
+""
+],
+"190-P15": [
+"The cops at the ball",
+""
+],
+"100-P24": [
+"The cop at the ball who squints at Korede",
+""
+],
+"100-P25": [
+"The person in the bleachers who shouts \"Fake news!\"",
+""
+],
+"100-P26": [
+"The guard who apologizes to Ben",
+""
+],
+"100-P27": [
+"The cop waiting on his order who looks at Leah",
+""
+],
+"190-P18": [
+"Webb's men",
 ""
 ]
 }

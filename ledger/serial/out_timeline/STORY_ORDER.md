@@ -7,7 +7,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
-| ratified shots |  | 38 | 12 |  | 50 |
+| ratified shots |  | 53 | 16 |  | 69 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  |  |  |  | 0 |
 | ruling only |  |  | 4 | 16 | 20 |
@@ -1311,7 +1311,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.1999.900~2000.010** Kain's foundation books private security for the convention hall (920-P88; somewhere between)
 - Placed by: M14 3: two days before the speech, so the day before the march
 - Part of it, off the page: The private security outfit Kain's foundation hires
-- Told: Book 2 move 14 1 (Ben Bukowski, Ben's old army friend who dispatches guards); Book 2 move 14 3 (Ben Bukowski); Book 2 move 14 5 (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Told: Book 2 move 14 1 (Ben Bukowski, Ben's old army friend who dispatches guards); Book 2 move 14 3 (Ben Bukowski); Book 2 move 14 5 (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez); Book 2 move 16 3-4 (Ben Bukowski, Harding Kain, The crowd at Kain's town hall)
 
 ## T5.2000 The day of the march and the night after it
 
@@ -1390,7 +1390,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2010.020~2010.050** The chief's office swaps a police shift off the convention hall (920-P80; somewhere between)
 - Placed by: M13 1b "that afternoon", the day of the speech
 - Part of it, off the page: The cop who complains about his overtime
-- Told: Book 2 move 13 1b (Leah Turner)
+- Told: Book 2 move 13 1b (Leah Turner); Book 2 move 16 3 (Ben Bukowski, Harding Kain, The crowd at Kain's town hall)
 
 **T5.2010.021~2010.060** A guard is put on the lighting rig (920-P43; somewhere between)
 - Placed by: H 6: none there an hour ago
@@ -1583,11 +1583,16 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2060.030** The squad puts it together and thinks it has the chief (920-P82; before/after only)
 - Placed by: M13 3 to 5
-- Shown: Book 2 move 13 3-5 (Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, Ruth Carter)
+- Shown: Book 2 move 13 3-5a (Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, Ruth Carter)
 
 **T5.2060.030** Leta marches with half the crowd; people cross the road (920-P83; before/after only)
 - Placed by: M13 6 "the same hour"
 - Shown: Book 2 move 13 6 (Leta Owolowo, The people of Caledonia, The city's dogs)
+
+**T5.2060.030~2070.050** Chief Whitford keeps contacting Tess, and she hides it from the squad (920-P94; somewhere between)
+- Placed by: M13 5a the call, M14 5a the text; the reader is not told until RT 3
+- Part of it, off the page: Chief John Whitford, Tess Whitford
+- Told: Book 2 Ruth confronts Tess 3-5 (Ruth Carter); Book 2 Ruth confronts Tess 6 (Leah Turner); Book 2 Tess goes home and the dinner 3-4 (Leta Owolowo, Korede Owolowo)
 
 ## T5.2070 Ben follows the money
 
@@ -1610,6 +1615,90 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2070.050** Ben shows the squad the jacket and the cheque; they are sure (920-P92; before/after only)
 - Placed by: M14 5 and 6
 - Shown: Book 2 move 14 5-6 (Ben Bukowski, Leah Turner, Tess Whitford, Ruth Carter, Victor Hernandez)
+
+**T5.2070.060** Ruth confronts Tess; the reader learns the caller was her father (920-P93; before/after only)
+- Placed by: RT 1 to 6, after the others have gone in; placement is a holding place
+- Shown: Book 2 Ruth confronts Tess 1-6 (Tess Whitford, Ruth Carter, Leah Turner)
+
+**T5.2070.070** Tess goes home; Leta comes in (920-P95; before/after only)
+- Placed by: DN 1 to 3 "CUT TO"
+- Shown: Book 2 Tess goes home and the dinner 1-3 (Tess Whitford, Leta Owolowo)
+
+**T5.2070.080** Tess, Leta and Korede talk about the ball at dinner; Korede offers to go; Tess says yes to her father (920-P96; before/after only)
+- Placed by: DN 4 to 8
+- Shown: Book 2 Tess goes home and the dinner 4-8 (Korede Owolowo, Tess Whitford, Leta Owolowo)
+
+## T5.2080 The night of the ball
+
+**T5.2080.010** Tess and Korede are dressed at the penthouse and sent off (920-P97; before/after only)
+- Placed by: DR 1 to 4
+- Shown: Book 2 the dress-up 1-4 (Leah Turner, Tess Whitford, Victor Hernandez, Korede Owolowo, Ruth Carter, Ben Bukowski)
+
+**T5.2080.020~2080.900** Ahdia promises Leah she can always be counted on (920-P98; somewhere between)
+- Placed by: LA 1 and 2; the night of the send-off is a holding place
+- Shown: Book 2 late night, Leah and Ahdia 1-2 (Leah Turner, Ahdia Bacchus)
+- Remembered or narrated: Book 2 move 17 4
+
+**T5.2080.030** The policeman's ball: the dance, Korede among the cops, Kain takes the empty chair (920-P99; before/after only)
+- Placed by: M15 1 to 4
+- Shown: Book 2 move 15 1-4 (Korede Owolowo, Tess Whitford, Chief John Whitford, The cops at the ball, The cop at the ball who squints at Korede, Harding Kain, Kain's private security at the rally)
+- Told: Book 2 move 16 1 (Ruth Carter, Ben Bukowski, Leah Turner, Victor Hernandez, Tess Whitford)
+
+**T5.2080.040** Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (920-P100; before/after only)
+- Placed by: M15 5 and 5a
+- Shown: Book 2 move 15 5-5a (Harding Kain, Chief John Whitford, The Secretary of Defense, Tess Whitford)
+
+**T5.2080.050** Tess listens at the window and does not understand what she hears (920-P101; before/after only)
+- Placed by: M15 5b and 6
+- Shown: Book 2 move 15 5b-6 (Harding Kain, Chief John Whitford, The Secretary of Defense, Tess Whitford)
+- Told: Book 2 move 15 7 (Korede Owolowo); Book 2 move 16 1 (Ruth Carter, Ben Bukowski, Leah Turner, Victor Hernandez, Tess Whitford)
+
+**T5.2080.060** Tess is back before the song ends; she and Korede ride the bus home (920-P102; before/after only)
+- Placed by: M15 6a and 7
+- Shown: Book 2 move 15 6a-7 (Tess Whitford, Korede Owolowo, Chief John Whitford)
+
+## T5.2090 Ben and the cheque
+
+**T5.2090.010** Tess tells the squad what she got; Ben decides to face Kain (920-P103; before/after only)
+- Placed by: M16 1
+- Shown: Book 2 move 16 1 (Tess Whitford, Ben Bukowski, Ruth Carter, Leah Turner, Victor Hernandez)
+
+**T5.2090.020** Ben confronts Kain at the town hall; "Fake news!"; he is walked out (920-P104; before/after only)
+- Placed by: M16 2 to 6; whether it is the same day is not stated
+- Shown: Book 2 move 16 2-6 (Ben Bukowski, Kain's private security at the rally, The crowd at Kain's town hall, Harding Kain, The person in the bleachers who shouts "Fake news!", The guard who apologizes to Ben)
+- Played back: Book 2 move 16 7 (Leah Turner, Ben Bukowski); Book 2 move 17 1 (The cop waiting on his order who looks at Leah, Leah Turner)
+
+**T5.2090.030** On the kerb Leah shows Ben that he is already a clip (920-P105; before/after only)
+- Placed by: M16 7
+- Shown: Book 2 move 16 7 (Leah Turner, Ben Bukowski)
+- Played back: Book 2 move 17 1 (The cop waiting on his order who looks at Leah, Leah Turner)
+
+## T5.2100 The turn
+
+**T5.2100.010** Webb and his men take Leah from her shop (920-P106; before/after only)
+- Placed by: M17 1 to 3
+- Shown: Book 2 move 17 1-3 (The cop waiting on his order who looks at Leah, Officer Webb, Webb's men, Leah Turner)
+
+**T5.2100.010~2100.040** Ahdia is not in her room (920-P111; somewhere between)
+- Placed by: M17 4: an empty bed; where she is and since when is not said
+- Part of it, off the page: Ahdia Bacchus
+- Remembered or narrated: Book 2 move 17 4
+
+**T5.2100.015~2100.030** Ryu tells Ruth that Ahdia is asleep (920-P108; somewhere between)
+- Placed by: M17 3b "MEANWHILE"; before the call is a holding place
+- Shown: Book 2 move 17 3b (Dr. Ryu Matsuda, Ruth Carter)
+
+**T5.2100.020** Webb's men keep Leah for hours and read her messages aloud (920-P107; before/after only)
+- Placed by: M17 3a "hours"
+- Shown: Book 2 move 17 3a (Webb's men, Officer Webb, Leah Turner)
+
+**T5.2100.030** Leah calls Ahdia and the phone rings out on an empty bed (920-P109; before/after only)
+- Placed by: M17 4
+- Shown: Book 2 move 17 4 (Webb's men, Leah Turner)
+
+**T5.2100.040** They let Leah go; Victor is on the steps (920-P110; before/after only)
+- Placed by: M17 6
+- Shown: Book 2 move 17 6 (Webb's men, Victor Hernandez, Leah Turner)
 
 ## T5.2900
 

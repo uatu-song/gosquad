@@ -3,7 +3,7 @@
 - Ratified shots coded: 178: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth confronts Tess (chapter not set) = 6, the Tess goes home and the dinner (chapter not set) = 8, the the dress-up (chapter not set) = 4, the late night, Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 7, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 527 in force (343 for Book 2, 184 for the series). 15 replaced rulings are left out of the counts and listed at the end. 5 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 528 in force (344 for Book 2, 184 for the series). 15 replaced rulings are left out of the counts and listed at the end. 5 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -15,10 +15,10 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 5 | 21 | 5 |  |
-| 100-2 | Ruth Carter | 15 | 63 | 22 |  |
+| 100-2 | Ruth Carter | 15 | 64 | 22 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
-| 100-12 | Ahdia Bacchus | 36 | 117 | 4 |  |
+| 100-12 | Ahdia Bacchus | 36 | 118 | 4 |  |
 | 100-16 | Ben Bukowski | 34 | 24 | 4 |  |
 | 100-19 | Tess Whitford | 48 | 49 | 6 |  |
 | 100-20 | Victor Hernandez | 14 | 25 | 5 |  |
@@ -27,7 +27,7 @@
 | 100-23 | Harding Kain | 16 | 34 | 2 |  |
 | 100-32 | Chief John Whitford | 21 | 10 | 3 |  |
 | 100-55 | Director Harriet Bourn | 20 | 27 | 10 |  |
-| 100-66 | Dr. Ryu Matsuda | 14 | 29 | 4 |  |
+| 100-66 | Dr. Ryu Matsuda | 14 | 30 | 4 |  |
 | 100-76 | The Secretary of Defense | 6 | 8 |  |  |
 | 100-132 | Howitzer, CADENS operative | 1 | 4 | 1 |  |
 | 100-133 | Greyhound, CADENS operative | 1 | 5 | 1 |  |
@@ -212,7 +212,6 @@
 | 340-1 | Firas's ski mask |  | 3 |  |  |
 | 340-5 | The squad's masks | 3 |  |  |  |
 | 340-16 | Tess's hood | 3 |  |  |  |
-| 340-21 | Leah's name tag | 2 |  |  |  |
 | 340-27 | Ryu's badge |  | 1 |  |  |
 | 340-31 | Leah's red dress | 1 |  |  |  |
 | 340-39 | Leah's boots with derby laces | 2 |  |  |  |
@@ -263,6 +262,7 @@
 | 350-P16 | Leah's garment bags | 1 |  |  |  |
 | 350-P17 | The head table at the ball | 3 |  |  |  |
 | 350-P18 | Ryu's treatment case | 1 |  |  |  |
+| 350-P19 | Leah's name tag at the new shop | 2 |  |  |  |
 
 ## 360 Props: restraints and fixtures
 
@@ -302,7 +302,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 28 | 13 | 4 |  |
+| 420-2 | Ahdia's penthouse | 28 | 14 | 4 |  |
 | 420-8 | Ahdia's kitchen | 2 |  |  |  |
 | 420-10 | Tess's studio | 8 |  |  |  |
 | 420-P1 | The bathroom mirror | 2 | 4 |  |  |
@@ -452,7 +452,7 @@
 | 710-P16 | Geneva and Bourn's friendship | 5 | 1 |  |  |
 | 710-P17 | Ahdia's sidelining | 3 | 1 | 3 |  |
 | 710-P18 | Ruth investigates inside CADENS | 1 | 1 | 12 |  |
-| 710-P19 | Ahdia and Ryu's crush | 6 | 2 |  |  |
+| 710-P19 | Ahdia and Ryu's crush | 7 | 3 |  |  |
 | 710-P20 | Kain's run for president |  | 2 | 1 |  |
 | 710-P21 | The squad's debate after the march | 12 | 16 | 1 |  |
 | 710-P22 | Leah bails Victor out of holding | 4 | 2 | 1 |  |
@@ -613,7 +613,7 @@
 |---|---|---|---|---|---|
 | 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 8 |  | 2 |  |
 | 830-2 | Repetition, refrain and parallel structure | 17 |  | 4 |  |
-| 830-4 | Irony (words or situation) | 42 |  | 9 |  |
+| 830-4 | Irony (words or situation) | 43 |  | 9 |  |
 | 830-5 | Simile | 14 |  | 2 |  |
 | 830-6 | Metaphor | 2 |  |  |  |
 | 830-8 | Personification | 3 |  | 2 |  |
@@ -775,6 +775,7 @@
 | 920-P108 | Event: Ryu tells Ruth that Ahdia is asleep | 1 |  |  |  |
 | 920-P109 | Event: Leah calls Ahdia and the phone rings out on an empty bed | 1 |  |  |  |
 | 920-P110 | Event: They let Leah go; Victor is on the steps | 1 |  |  |  |
+| 920-P111 | Event: Ahdia is not in her room | 1 |  |  |  |
 
 ## Rulings that name no one thing
 

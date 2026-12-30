@@ -12,4 +12,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 - B-0154: Leta: in Book 2 primarily to set up the emotional toll of her death in Book 3; a trans woman (representation, no tokenism); leads the protests in Caledonia, which makes her a target.
 - B-0219: Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided.
 
-2 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+3 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

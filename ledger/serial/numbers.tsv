@@ -664,6 +664,7 @@
 350	P16	garmentbags		Leah's garment bags
 350	P17	headtable		The head table at the ball
 350	P18	ryucase		Ryu's treatment case
+350	P19	leahtag		Leah's name tag at the new shop
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -1858,3 +1859,4 @@
 920	P108	b_ryucovers		Event: Ryu tells Ruth that Ahdia is asleep
 920	P109	b_ringsout		Event: Leah calls Ahdia and the phone rings out on an empty bed
 920	P110	b_release		Event: They let Leah go; Victor is on the steps
+920	P111	b_ahdiagone		Event: Ahdia is not in her room

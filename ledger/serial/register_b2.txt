@@ -229,7 +229,7 @@ hsgym|410|The high-school gym of Kain's town hall||
 headtable|350|The head table at the ball||
 drainpipe|360|The drainpipe at the mansion||drainpipe
 garmentbags|350|Leah's garment bags||
-nametag|350|Leah's name tag at the new shop||
+leahtag|350|Leah's name tag at the new shop||
 townmic|250|The town hall microphone||
 shopnewtv|250|The TV in Leah's new shop||
 clip|330|The clip of Ben and the cheque||
