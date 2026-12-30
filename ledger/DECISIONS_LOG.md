@@ -1646,3 +1646,11 @@ Reading, no row. It would place his earlier ruling B-0147 (Book 3 reveal: Ahdia 
 **Joe, verbatim:** "And we can actually withhold this detail until book 3. For book 2, kain is just suddenly escalating"
 
 **Coded:** BOOKS B-0217.
+
+## 2026-12-29 (evening): Idea: what Firas left them is his wisdom, the fortune cookie line
+
+Claude had listed "what Firas left them" (the rook that never moves, decisive at 27) as the softest point of the new scaffold.
+
+**Joe, verbatim:** "1. Wisdom. The fortune cookie message. Does that fit?"
+
+A question, no row yet. Refers to Firas's line, B-0191.
