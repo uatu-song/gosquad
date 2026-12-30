@@ -298,7 +298,7 @@ Rests on (ruled): Leah investigates the assassination and helps uncover Kain's i
 
 Rests on (ruled): Ben's part of the investigation is following the money, through his own connections and methods; at move 16 his evidence lands and Kain turns it into "conspiracy theory" (B-0199); 13 to 16 the squad is confident too early. Why he does it (Claude's): he is the one who called Leah's lead a man complaining about overtime, and he goes to settle it with paper, either way. Everything below is Claude's.
 
-1. A BOXING GYM. Ben holding pads for an old army friend who now dispatches for a private security outfit. Between combinations Ben asks who covered the hall when the police shift got pulled. The friend, hitting: "We did. Two days' notice. Double time." Ben: "Who pays double?" The friend: "You want to know who signs the cheques, get on the payroll." He means it as a job offer.
+1. A BOXING GYM. Ben holding pads for an old army friend who now dispatches for a private security outfit, TRIOMF Security (named by Joe 2026-12-30, B-0450). Between combinations Ben asks who covered the hall when the police shift got pulled. The friend, hitting: "We did. Two days' notice. Double time." Ben: "Who pays double?" The friend: "You want to know who signs the cheques, get on the payroll." He means it as a job offer.
 2. Ben takes it. A KAIN EVENT, the outer ring. Ben in the outfit's jacket, walking a perimeter with the same men who chased the squad across the roofs in move 12. One of them is still annoyed about it: masks, on the cornices, quick. Ben: "Catch any?" "Not yet." Ben keeps walking his post.
 3. THE DEPOT, payday. A line of large men at a window. Behind the glass, a job board in marker: dates down one side, clients down the other. Ben reads it while the line shuffles him forward. The convention hall is on it, booked two days before the speech. The client is Kain's foundation. The same name is on the cheque the clerk slides him.
 4. He walks home in the jacket. Past a Windrow shrine, candles, people. A woman sees the name on his back and spits at his feet. He takes it, and keeps walking, and does not take the jacket off.
@@ -419,19 +419,19 @@ Joe's pieces kept (B-0413, B-0415): Victor infiltrates, Ben creates a diversion,
 5. They come out of the smoke into the street with their phones already up, pulled back out of the bin on the way past. Nobody filmed a rescuer, because nobody saw one. The counter from chapter 2 runs again, on hundreds of screens at once: the arena, the ties, the concrete. Nobody had to be asked to film it.
 6. OUT. Tess and Victor teleport her out (Joe, B-0438): Tess's drones close round the three of them in the smoke and they are gone. (The rooftop carry is cut with this. The "this is what I meant" exchange between Leah and Victor is cut: Joe, B-0445, "too on the nose".)
 7. THE PENTHOUSE. Ruth is in on the job only as medical support, after the teleport (Joe, B-0438): she is waiting with the kit laid out when they arrive. Hands on the knee, then the face. She gives it to her straight: months. Leah is out. Ahdia comes out of her room, looking exhausted (Joe, B-0435). It plays, because she teleports: she is really there, and really spent, and nobody has a reason to doubt it.
-8. MORNING. The chief cannot explain the arena, and does not try for long. Kain at a podium, grave: the police have failed this city. His foundation's security will assist until order is restored. By evening the outfit's jackets are on every corner, and the chief is standing next to him, nodding.
+8. MORNING. The chief cannot explain the arena, and does not try for long. Kain at a podium, grave: the police have failed this city. His foundation's security will assist until order is restored. By evening TRIOMF Security is on every corner, and the chief is standing next to him, nodding.
 
 ### Move 19: Tess goes straight at Kain's side, and instead of backing off it walks into the squad's home — PROPOSED by Claude 2026-12-30, not ratified
 
 From the board: Tess's own pawn lunges at Kain's side (the game notes call it a mistake). Kain's side does not retreat. It goes deep into the squad's own ground and sits where it touches four things at once: what Firas left them, Victor, Ryu, and Jericho's piece. The place Tess stepped away from is the way in to Ruth two moves later (21), and CADENS's pawn falls right after (22). The earlier ruling for this move (the chief's invitation) was moved before the ball, so 19 is open. Everything below is Claude's.
 
-1. THE PENTHOUSE, the morning after. Leah on the couch, knee braced, face swollen. Tess looks at her for a long time. Down on the corner: the outfit's jackets.
-2. NIGHT. Tess alone, purple stripe, no drones held back. She takes a patrol of jackets apart on a rooftop car park and streams it, in her streamer voice.
+1. THE PENTHOUSE, the morning after. Leah on the couch, knee braced, face swollen. Tess looks at her for a long time. Down on the corner: TRIOMF Security.
+2. NIGHT. Tess alone, purple stripe, no drones held back. She takes a TRIOMF Security patrol apart on a rooftop car park and streams it, in her streamer voice.
 3. It is everywhere by breakfast. She is pleased with herself.
-4. KAIN'S ANSWER is not to pull the jackets back. (Which of the four it lands on is Joe's to pick: a jacket posted at the door of Victor's non-profit "for your protection"; the foundation's name on the shuttered Academy; men asking after Dr. Matsuda at CADENS's gate; or something through Jericho.)
+4. KAIN'S ANSWER is not to pull TRIOMF Security back. (Which of the four it lands on is Joe's to pick: a TRIOMF guard posted at the door of Victor's non-profit "for your protection"; the foundation's name on the shuttered Academy; men asking after Dr. Matsuda at CADENS's gate; or something through Jericho.)
 5. Tess sees what she brought home.
 6. TESS AND LETA (Joe, B-0449): Tess needs another scene with Leta here. Either she is on a video call with her, or they are at Leta and Tess's apartment later that night. What passes between them is Joe's to give.
-("Jackets" in these beats means the men of the private security outfit paid by Kain's foundation, the one Ben took a job with at move 14. They are not cops.)
+(The private security outfit paid by Kain's foundation, the one Ben took a job with at move 14, is TRIOMF Security: Joe, B-0450. They are not cops.)
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 

@@ -1278,3 +1278,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Around move 19 Tess needs another scene with Leta: either she is on a video call with her, or they are at Leta and Tess's apartment later that night.
 
 **Filed:** REL:CHR-TESS+CHR-LETA, ARCS:CHR-TESS
+
+## 2026-12-30: The private security outfit is TRIOMF Security (B-0450)
+
+**Joe, verbatim:** "TRIOMF Security"
+
+**Ruled:** The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security.
+
+**Filed:** book-level
