@@ -1382,3 +1382,19 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-VICTOR, ARCS:CHR-RUTH; amends B-0463
+
+## 2026-12-30: Move 19: Jericho needs a plausible way of knowing about Eidolon (B-0468)
+
+**Joe, verbatim:** "What Jericho says Eidolon can do: here needs to be a plausible explanation for how he knows"
+
+**Ruled:** When Jericho tells Ruth what Eidolon can do, there needs to be a plausible explanation for how he knows.
+
+**Filed:** ARCS:CHR-JERICHO, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-19
+
+## 2026-12-30: Move 19 ratified (B-0469)
+
+**Joe, verbatim:** "Ratify"
+
+**Ruled:** Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked.
+
+**Filed:** CHAPTERS:CH-2-19
