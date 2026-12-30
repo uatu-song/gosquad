@@ -8,7 +8,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 26 | 8 |  | 34 |
-| PROVISIONAL |  | 11 |  |  | 11 |
+| PROVISIONAL |  | 13 |  |  | 13 |
 | PROPOSED |  |  |  |  | 0 |
 | ruling only |  |  | 3 | 16 | 19 |
 
@@ -1469,9 +1469,17 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M9 4 and 5; the day is not stated
 - Shown: Book 2 move 9 4-5 PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.055** Ruth jumps off the roof and the squad follows her down (920-P63; before/after only; PROVISIONAL)
-- Placed by: M9 5 to 6a "immediately"
-- Shown: Book 2 move 9 6-6a PROVISIONAL (Ruth Carter, Ben Bukowski, Victor Hernandez, Tess Whitford, Leah Turner)
+**T5.2020.055** Ruth jumps off the roof; the others watch from the edge (920-P63; before/after only; PROVISIONAL)
+- Placed by: M9 5 "immediately"
+- Shown: Book 2 move 9 6 PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
+
+**T5.2020.056** The squad trains on the move without the battle suits (920-P65; before/after only; PROVISIONAL)
+- Placed by: M9 6a and 6b; straight after the jump
+- Shown: Book 2 move 9 6a-6b PROVISIONAL (Ben Bukowski, Victor Hernandez, Ruth Carter, Tess Whitford, Leah Turner)
+
+**T5.2020.057** The squad ends up at the Academy, shuttered and dusty (920-P66; before/after only; PROVISIONAL)
+- Placed by: M9 6c
+- Shown: Book 2 move 9 6c PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
 **T5.2020.060** Ryu brings Ruth the visitor's badge from Overseer (920-P64; before/after only; PROVISIONAL)
 - Placed by: M9 7; after the others, the day is not stated

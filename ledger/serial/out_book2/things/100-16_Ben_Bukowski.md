@@ -91,8 +91,8 @@ Beats and rulings, not finished pages.
 | 100-16.2.v00.400.002 | PROVISIONAL move 9 2 | Speaks | "You didn't have to." |  |
 | 100-16.2.v00.500.001 | PROVISIONAL move 9 2 | Relationship | on the same side | Victor Hernandez |
 | 100-16.2.v00.600.001 | PROVISIONAL move 9 3 | Acts | watch | Victor Hernandez |
-| 100-16.2.v00.300.001 | PROVISIONAL move 9 6a | Uses ability | on the way down | Parkour and freerunning |
-| 100-16.2.v00.400.003 | PROVISIONAL move 9 6a | Speaks | objects, on tactics, while he is doing it |  |
-| 100-16.2.v00.500.002 | PROVISIONAL move 9 6a | Relationship | he objects | Ruth Carter |
+| 100-16.2.v00.300.001 | PROVISIONAL move 9 6b | Uses ability | while he objects | Parkour and freerunning |
+| 100-16.2.v00.400.003 | PROVISIONAL move 9 6b | Speaks | objects, on tactics, while he is doing it |  |
+| 100-16.2.v00.500.002 | PROVISIONAL move 9 6b | Relationship | he objects | Ruth Carter |
 | 100-16.2.v00.500.003 | PROVISIONAL move 11 6 | Relationship | he looks | Tess Whitford |
 | 100-16.2.v00.600.002 | PROVISIONAL move 11 6 | Acts | looks |  |

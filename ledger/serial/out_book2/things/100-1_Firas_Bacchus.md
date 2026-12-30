@@ -42,8 +42,9 @@ Beats and rulings, not finished pages.
 | 100-1.2.r00.900.016 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
 | 100-1.2.r00.900.017 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-1.2.v00.610.001 | PROVISIONAL move 9 5 | Used |  |  |
+| 100-1.2.v00.610.002 | PROVISIONAL move 9 6c | Used | his school | The parkour school (the Academy) |

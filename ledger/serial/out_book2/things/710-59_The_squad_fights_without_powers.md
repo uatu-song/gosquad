@@ -8,7 +8,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-59.2.b00.610.001 | rewind 5 | Used |  |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,3 +16,4 @@ Beats and rulings, not finished pages.
 | 710-59.2.v00.610.002 | PROVISIONAL move 9 4 | Used |  |  |
 | 710-59.2.v00.610.003 | PROVISIONAL move 9 6 | Used |  |  |
 | 710-59.2.v00.610.004 | PROVISIONAL move 9 6a | Used |  |  |
+| 710-59.2.v00.610.005 | PROVISIONAL move 9 6b | Used |  |  |

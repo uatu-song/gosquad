@@ -26,12 +26,13 @@ Beats and rulings, not finished pages.
 | 830-20.2.b00.650.018 | tearing 9 | Occurs | a shape with too many sides |  |
 | 830-20.2.b00.650.019 | tearing 10 | Occurs | checking the lock |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (5)
+## Ratified PROVISIONALLY, expected to change, counted apart (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-20.2.v00.650.001 | PROVISIONAL move 8 7 | Occurs | the palm of her own glove |  |
-| 830-20.2.v00.650.002 | PROVISIONAL move 9 6a | Occurs | lands next to her |  |
-| 830-20.2.v00.650.003 | PROVISIONAL move 10 2 | Occurs | The crossed-out page |  |
-| 830-20.2.v00.650.004 | PROVISIONAL move 11 5 | Occurs | He holds the door |  |
-| 830-20.2.v00.650.005 | PROVISIONAL move 11 7 | Occurs | replays to an empty couch |  |
+| 830-20.2.v00.650.002 | PROVISIONAL move 9 6b | Occurs | lands next to her |  |
+| 830-20.2.v00.650.003 | PROVISIONAL move 9 6c | Occurs | It is shuttered and dusty |  |
+| 830-20.2.v00.650.004 | PROVISIONAL move 10 2 | Occurs | The crossed-out page |  |
+| 830-20.2.v00.650.005 | PROVISIONAL move 11 5 | Occurs | He holds the door |  |
+| 830-20.2.v00.650.006 | PROVISIONAL move 11 7 | Occurs | replays to an empty couch |  |

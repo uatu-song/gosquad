@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 620-1.2.b03.300.001 | shot 3.6 | Uses ability |  | Firas Bacchus |
 | 620-1.2.b03.300.002 | shot 3.8 | Uses ability | jumps, heard not seen | Tess Whitford |
 
-## Rulings (8)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,13 +20,14 @@ Beats and rulings, not finished pages.
 | 620-1.2.r00.900.005 | B-0354 | Ruled | The beat structures for moves 8, 9, 10 and 11 are ratified provisionally: they hold the place and are expected to change (as laid out they have no action and none of the back-to-basics parkour). The sections through move 7 stay fully ratified. |  |
 | 620-1.2.r00.900.006 | B-0355 | Ruled | Parkour goes into the provisional beats (moves 8 to 11) by having the squad do parkour while they say whatever is being said. The words stay; the bodies move under them. | The Go Squad |
 | 620-1.2.r00.900.007 | B-0356 | Ruled | Ruth makes the back-to-basics announcement to the squad while shucking off her battle suit, immediately followed by jumping off the side of a building. She performs an advanced parkour move that brings her safely to the landing. Which move is not yet picked. | Ruth Carter, The Go Squad |
-| 620-1.2.r00.900.008 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Korede Owolowo, Ahdia Bacchus |
+| 620-1.2.r00.900.008 | B-0357 | Ruled | After Ruth's announcement and jump, what the squad is doing is simply training: they need to sharpen their skills without the battle suits. The team smirk and are excited about the fun. Then a description of each of them doing cool parkour stuff. They end up back at the Parkour Academy, which is shuttered and dusty. | Ruth Carter, The Go Squad, The parkour school (the Academy), The squad's battle suits, The squad trains without the battle suits |
+| 620-1.2.r00.900.009 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Korede Owolowo, Ahdia Bacchus |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 620-1.2.v00.300.001 | PROVISIONAL move 9 6 | Uses ability | an advanced move brings her down safely, which move is not picked yet | Ruth Carter |
-| 620-1.2.v00.300.002 | PROVISIONAL move 9 6a | Uses ability | follow her down, each their own way | The Go Squad |
-| 620-1.2.v00.300.003 | PROVISIONAL move 9 6a | Uses ability | on the way down | Ben Bukowski |
-| 620-1.2.v00.300.004 | PROVISIONAL move 9 6a | Uses ability | lands next to Ruth | Victor Hernandez |
+| 620-1.2.v00.300.002 | PROVISIONAL move 9 6b | Uses ability | each of them in turn, one after another, which moves are not picked yet | The Go Squad |
+| 620-1.2.v00.300.003 | PROVISIONAL move 9 6b | Uses ability | while he objects | Ben Bukowski |
+| 620-1.2.v00.300.004 | PROVISIONAL move 9 6b | Uses ability | lands next to Ruth | Victor Hernandez |

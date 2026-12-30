@@ -13,4 +13,4 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 220-P5.2.v00.220.001 | PROVISIONAL move 9 4 | Wears | stays on | Ruth Carter |
-| 220-P5.2.v00.610.001 | PROVISIONAL move 9 6a | Used | still talking |  |
+| 220-P5.2.v00.610.001 | PROVISIONAL move 9 6b | Used | still talking |  |

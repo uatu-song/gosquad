@@ -10611,8 +10611,8 @@
 "code": "920-P63",
 "at": "T5.2020.055",
 "how": "order",
-"title": "Ruth jumps off the roof and the squad follows her down",
-"why": "M9 5 to 6a \"immediately\"",
+"title": "Ruth jumps off the roof; the others watch from the edge",
+"why": "M9 5 \"immediately\"",
 "by": [],
 "part": [],
 "seen": [
@@ -10621,13 +10621,65 @@
 "b": 2,
 "c": "M9",
 "a": 6,
-"z": 6.01,
+"z": 6,
 "who": [
 "100-2",
+"100-19",
+"100-21",
+"100-16",
+"100-20"
+],
+"prop": "PROVISIONAL"
+}
+]
+},
+{
+"code": "920-P65",
+"at": "T5.2020.056",
+"how": "order",
+"title": "The squad trains on the move without the battle suits",
+"why": "M9 6a and 6b; straight after the jump",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M9",
+"a": 6.01,
+"z": 6.02,
+"who": [
 "100-16",
 "100-20",
+"100-2",
 "100-19",
 "100-21"
+],
+"prop": "PROVISIONAL"
+}
+]
+},
+{
+"code": "920-P66",
+"at": "T5.2020.057",
+"how": "order",
+"title": "The squad ends up at the Academy, shuttered and dusty",
+"why": "M9 6c",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M9",
+"a": 6.03,
+"z": 6.03,
+"who": [
+"100-2",
+"100-19",
+"100-21",
+"100-16",
+"100-20"
 ],
 "prop": "PROVISIONAL"
 }

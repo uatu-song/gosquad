@@ -38,7 +38,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b03.620.001 | debate 12 | Knows | nobody sees her go |  |
 | 510-1.2.b00.610.003 | convention 4 | Used |  |  |
 
-## Rulings (63)
+## Rulings (64)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -98,23 +98,29 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.054 | B-0337 | Ruled | Back to basics is not the squad doing it badly. They are still sharp, just out of some practice. The battlesuits are too clunky for it, so they switch back to their original suits, keeping the visor HUD and communicators. This is the place to start describing parkour moves not described before: the daredevil kind seen in online videos, scaling extreme heights, jumping from ridiculous heights and catching city infrastructure in unexpected ways to reach the ground safely. Joe may share clips; they are to be described using the writing style guides (fights, montages). | Parkour and freerunning, HUD visor, The squad's original suits, The squad's communicators, The squad goes back to basics without powers |
 | 510-1.2.r00.900.055 | B-0355 | Ruled | Parkour goes into the provisional beats (moves 8 to 11) by having the squad do parkour while they say whatever is being said. The words stay; the bodies move under them. | Parkour and freerunning |
 | 510-1.2.r00.900.056 | B-0356 | Ruled | Ruth makes the back-to-basics announcement to the squad while shucking off her battle suit, immediately followed by jumping off the side of a building. She performs an advanced parkour move that brings her safely to the landing. Which move is not yet picked. | Ruth Carter, Parkour and freerunning |
-| 510-1.2.r00.900.057 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.058 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.059 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.060 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.061 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.062 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.063 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r00.900.057 | B-0357 | Ruled | After Ruth's announcement and jump, what the squad is doing is simply training: they need to sharpen their skills without the battle suits. The team smirk and are excited about the fun. Then a description of each of them doing cool parkour stuff. They end up back at the Parkour Academy, which is shuttered and dusty. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, The squad's battle suits, The squad trains without the battle suits |
+| 510-1.2.r00.900.058 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.059 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.060 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.061 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.062 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.063 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.064 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (8)
+## Ratified PROVISIONALLY, expected to change, counted apart (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 510-1.2.v00.310.001 | PROVISIONAL move 9 4 | Ability limit | nobody has a button |  |
 | 510-1.2.v00.600.001 | PROVISIONAL move 9 4 | Acts | together but for Ahdia |  |
 | 510-1.2.v00.600.002 | PROVISIONAL move 9 6 | Acts | at the edge, looking down at her |  |
-| 510-1.2.v00.300.001 | PROVISIONAL move 9 6a | Uses ability | follow her down, each their own way | Parkour and freerunning |
-| 510-1.2.v00.600.003 | PROVISIONAL move 11 6 | Acts | don't look at Tess |  |
-| 510-1.2.v00.800.001 | PROVISIONAL move 11 6 | Theme | everyone works hard at not looking | Team and chosen family |
+| 510-1.2.v00.240.001 | PROVISIONAL move 9 6a | Mind | excited about the fun |  |
+| 510-1.2.v00.600.003 | PROVISIONAL move 9 6a | Acts | smirk |  |
+| 510-1.2.v00.620.001 | PROVISIONAL move 9 6a | Knows | they need to sharpen their skills |  |
+| 510-1.2.v00.800.001 | PROVISIONAL move 9 6a | Theme | excited together | Team and chosen family |
+| 510-1.2.v00.300.001 | PROVISIONAL move 9 6b | Uses ability | each of them in turn, one after another, which moves are not picked yet | Parkour and freerunning |
+| 510-1.2.v00.600.004 | PROVISIONAL move 9 6c | Acts | end up at the Academy |  |
+| 510-1.2.v00.600.005 | PROVISIONAL move 11 6 | Acts | don't look at Tess |  |
+| 510-1.2.v00.800.002 | PROVISIONAL move 11 6 | Theme | everyone works hard at not looking | Team and chosen family |
 | 510-1.2.v00.500.001 | PROVISIONAL move 11 7 | Relationship |  | Tess Whitford |
-| 510-1.2.v00.600.004 | PROVISIONAL move 11 7 | Acts | nobody does |  |
+| 510-1.2.v00.600.006 | PROVISIONAL move 11 7 | Acts | nobody does |  |

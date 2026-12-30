@@ -34,6 +34,6 @@ Beats and rulings, not finished pages.
 | 420-2.2.v00.610.001 | PROVISIONAL move 8 5 | Used |  |  |
 | 420-2.2.v00.610.002 | PROVISIONAL move 9 4 | Used | its roof |  |
 | 420-2.2.v00.610.003 | PROVISIONAL move 9 5 | Used | the edge of its roof |  |
-| 420-2.2.v00.610.004 | PROVISIONAL move 9 7 | Used |  |  |
+| 420-2.2.v00.610.004 | PROVISIONAL move 9 7 | Used | the beat says only "at the door", so the place is a reading |  |
 | 420-2.2.v00.610.005 | PROVISIONAL move 10 1 | Used | where Tess sits | Ahdia's couch |
 | 420-2.2.v00.610.006 | PROVISIONAL move 11 6 | Used |  |  |

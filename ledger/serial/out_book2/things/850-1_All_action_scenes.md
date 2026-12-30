@@ -14,4 +14,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 850-1.2.v00.650.001 | PROVISIONAL move 9 5 | Occurs | Ruth jumps off the penthouse roof and the squad follows, lines 5 to 6a | Ruth Carter, The Go Squad, Ben Bukowski, Victor Hernandez |
+| 850-1.2.v00.650.001 | PROVISIONAL move 9 5 | Occurs | Ruth jumps off the penthouse roof and the squad follows, lines 5 to 6b | Ruth Carter, The Go Squad, Ben Bukowski, Victor Hernandez |

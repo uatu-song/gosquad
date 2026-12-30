@@ -59,6 +59,7 @@ battlesuits|220|The squad's battle suits||battle suits
 origsuits|220|The squad's original suits||original suit/original suits
 squadcomms|220|The squad's communicators||communicator/communicators
 roofjump|710|Ruth jumps off the roof||
+training|710|The squad trains without the battle suits||simply training
 bensuit|340|Ben's security suit, earpiece and lanyard||
 lunchbag|350|Ryu's lunch bag and ice pack||
 bailmoney|350|Leah's bail money in singles||

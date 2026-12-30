@@ -1025,6 +1025,7 @@
 710	P47	THR-AHDIA-AND-FIRAS	THR-AHDIA-AND-FIRAS	Ahdia and Firas
 710	P48	ingenueline		The "ingenue of an illusionist troupe" line
 710	P49	roofjump		Ruth jumps off the roof
+710	P50	training		The squad trains without the battle suits
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1708,5 +1709,7 @@
 920	P60	b_sayit		Event: That night nobody will say it to Tess
 920	P61	r_primeknocks		Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down
 920	P62	r_primestands		Event: Book 4 opens on Prime standing over Ahdia
-920	P63	b_roofjump		Event: Ruth jumps off the roof and the squad follows her down
+920	P63	b_roofjump		Event: Ruth jumps off the roof; the others watch from the edge
 920	P64	b_badge		Event: Ryu brings Ruth the visitor's badge from Overseer
+920	P65	b_trainrun		Event: The squad trains on the move without the battle suits
+920	P66	b_academyback		Event: The squad ends up at the Academy, shuttered and dusty
