@@ -234,7 +234,7 @@ e b_kerb 2090.030 order | On the kerb Leah shows Ben that he is already a clip |
  s M16:7-7
  r M17:1-1 =waitingcop,leah
 day 2100 order | The turn | M17 1 "morning"; after the clip is on the news
-e b_webbshop 2100.010 order | Webb arrests Leah in her shop and names no charge | M17 1 to 3
+e b_webbshop 2100.010 order | The cop from the cordon arrests Leah in her shop and names no charge | M17 1 to 3
  s M17:1-3
 e b_stationroom 2100.020 order | Leah is booked, slow, on purpose | M17 3a
  s M17:3a-3a

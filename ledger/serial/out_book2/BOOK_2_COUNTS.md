@@ -3,7 +3,7 @@
 - Ratified shots coded: 178: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 7, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 530 in force (346 for Book 2, 184 for the series). 15 replaced rulings are left out of the counts and listed at the end. 5 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 531 in force (347 for Book 2, 184 for the series). 15 replaced rulings are left out of the counts and listed at the end. 5 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -21,8 +21,8 @@
 | 100-12 | Ahdia Bacchus | 36 | 118 | 4 |  |
 | 100-16 | Ben Bukowski | 34 | 24 | 4 |  |
 | 100-19 | Tess Whitford | 48 | 49 | 6 |  |
-| 100-20 | Victor Hernandez | 16 | 25 | 5 |  |
-| 100-21 | Leah Turner | 29 | 32 | 3 |  |
+| 100-20 | Victor Hernandez | 16 | 26 | 5 |  |
+| 100-21 | Leah Turner | 29 | 33 | 3 |  |
 | 100-22 | Dr. Jericho |  | 30 | 4 |  |
 | 100-23 | Harding Kain | 18 | 34 | 2 |  |
 | 100-32 | Chief John Whitford | 22 | 10 | 3 |  |
@@ -39,7 +39,7 @@
 | 100-P5 | The person awake at the window | 2 |  |  |  |
 | 100-P6 | Geneva Windrow | 26 | 61 | 7 |  |
 | 100-P7 | The shooter, no face shown | 1 | 9 |  |  |
-| 100-P8 | Officer Webb | 3 | 7 |  |  |
+| 100-P8 | Officer Webb | 1 | 8 |  |  |
 | 100-P9 | Diana (Ahdia Prime) |  | 20 |  |  |
 | 100-P10 | The desk sergeant | 1 |  | 2 |  |
 | 100-P11 | The convention security lead | 2 |  |  |  |
@@ -50,7 +50,7 @@
 | 100-P16 | The head of state who has missed three events |  |  | 1 |  |
 | 100-P17 | The detective who questions Ben |  |  | 1 |  |
 | 100-P18 | The legal-aid lawyer |  |  | 1 |  |
-| 100-P19 | The cop who complains about his overtime | 2 |  |  |  |
+| 100-P19 | The cop who complains about his overtime | 4 |  |  |  |
 | 100-P20 | Ben's old army friend who dispatches guards | 1 |  |  |  |
 | 100-P21 | The depot clerk behind the glass | 1 |  |  |  |
 | 100-P22 | The woman who spits at Ben's feet | 1 |  |  |  |
@@ -64,9 +64,9 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 39 | 56 | 3 |  |
+| 180-1 | THE POLICE, everything | 38 | 57 | 3 |  |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 4 | 13 | 1 |  |
-| 180-5 | Regular police officers | 12 | 10 |  |  |
+| 180-5 | Regular police officers | 10 | 11 |  |  |
 | 180-12 | Cosmic beings | 5 | 43 |  |  |
 | 180-13 | Kain's copies |  | 9 |  |  |
 
@@ -93,7 +93,7 @@
 | 190-P15 | The cops at the ball | 3 | 1 |  |  |
 | 190-P16 | The Secretary of Defense's own security | 1 |  |  |  |
 | 190-P17 | The crowd at Kain's town hall | 4 |  |  |  |
-| 190-P18 | Webb's men | 3 | 1 |  |  |
+| 190-P18 | The cops who arrest and book Leah | 3 |  |  |  |
 | 190-P19 | The queue in Leah's new shop | 1 |  |  |  |
 
 ## 195 Beings that are not people
@@ -203,7 +203,7 @@
 | 330-P10 | Ben's cheque from Kain's foundation | 6 |  |  |  |
 | 330-P11 | The chief's voicemail to Tess | 2 |  |  |  |
 | 330-P12 | The prom night pictures | 1 |  |  |  |
-| 330-P13 | The clip of Ben and the cheque | 2 |  |  |  |
+| 330-P13 | The clip of Ben and the cheque | 3 |  |  |  |
 
 ## 340 Props: clothing and worn items
 
@@ -283,7 +283,7 @@
 | 410-P1 | The march route, worst-off blocks to gentrified | 1 |  |  |  |
 | 410-P2 | The street where the police line closes | 1 |  |  |  |
 | 410-P3 | The rooftop gap in the flashback | 3 |  |  |  |
-| 410-P4 | The police station (desk, lobby, interview room, steps) | 7 | 5 | 3 |  |
+| 410-P4 | The police station (desk, lobby, interview room, steps) | 7 | 6 | 3 |  |
 | 410-P5 | The convention center | 10 | 2 | 1 |  |
 | 410-P6 | The door with Geneva's name, backstage | 1 |  |  |  |
 | 410-P7 | Geneva's dressing room | 3 |  |  |  |
@@ -437,7 +437,7 @@
 | 710-79 | The Seed has gone dormant |  | 2 |  |  |
 | 710-P1 | The march | 7 | 13 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 4 | 3 |  |  |
-| 710-P3 | The kettle and the pile | 9 | 7 |  |  |
+| 710-P3 | The kettle and the pile | 9 | 8 |  |  |
 | 710-P4 | The million views | 2 | 4 |  |  |
 | 710-P5 | Firas's line on fear | 1 | 3 |  |  |
 | 710-P6 | The tearing: Eidolon's origin | 10 | 6 |  |  |
@@ -503,7 +503,7 @@
 | 710-P68 | Kain's town hall | 4 |  |  |  |
 | 710-P69 | Ben's evidence is turned into "Fake news!" | 3 | 2 |  |  |
 | 710-P71 | Ryu covers for Ahdia to Ruth | 1 | 1 |  |  |
-| 710-P72 | Webb arrests Leah on nothing | 5 | 5 |  |  |
+| 710-P72 | Leah is arrested on nothing | 5 | 5 |  |  |
 
 ## 720 Story: secrets
 
@@ -533,7 +533,7 @@
 | 720-P13 | Jericho is the shooter |  | 1 |  |  |
 | 720-P14 | Who has access to CADENS tech and resources |  | 1 | 1 |  |
 | 720-P15 | Ahdia's wet slipper | 2 |  |  |  |
-| 720-P16 | The chief's office swapped the police shift off the hall | 6 |  |  |  |
+| 720-P16 | The chief's office swapped the police shift off the hall | 7 |  |  |  |
 | 720-P17 | Who is contacting Tess: her father | 6 | 3 |  |  |
 | 720-P18 | Tess and Leta are together, and her father doesn't know | 3 | 3 |  |  |
 | 720-P19 | The Secretary of Defense and the chief are in it together | 3 | 2 |  |  |
@@ -615,7 +615,7 @@
 |---|---|---|---|---|---|
 | 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 8 |  | 2 |  |
 | 830-2 | Repetition, refrain and parallel structure | 17 |  | 4 |  |
-| 830-4 | Irony (words or situation) | 43 |  | 9 |  |
+| 830-4 | Irony (words or situation) | 44 |  | 9 |  |
 | 830-5 | Simile | 14 |  | 2 |  |
 | 830-6 | Metaphor | 2 |  |  |  |
 | 830-8 | Personification | 3 |  | 2 |  |
@@ -772,7 +772,7 @@
 | 920-P103 | Event: Tess tells the squad what she got; Ben decides to face Kain | 1 |  |  |  |
 | 920-P104 | Event: Ben confronts Kain at the town hall; "Fake news!"; he is walked out | 3 |  |  |  |
 | 920-P105 | Event: On the kerb Leah shows Ben that he is already a clip | 2 |  |  |  |
-| 920-P106 | Event: Webb arrests Leah in her shop and names no charge | 1 |  |  |  |
+| 920-P106 | Event: The cop from the cordon arrests Leah in her shop and names no charge | 1 |  |  |  |
 | 920-P107 | Event: Leah is booked, slow, on purpose | 1 |  |  |  |
 | 920-P108 | Event: Ryu tells Ruth that Ahdia is asleep | 1 |  |  |  |
 | 920-P109 | Event: Leah calls Ahdia and the phone rings out on an empty bed | 1 |  |  |  |

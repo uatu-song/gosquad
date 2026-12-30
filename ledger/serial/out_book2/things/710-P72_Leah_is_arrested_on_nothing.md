@@ -1,4 +1,4 @@
-# 710-P72 Webb arrests Leah on nothing: Book 2 so far
+# 710-P72 Leah is arrested on nothing: Book 2 so far
 
 Beats and rulings, not finished pages.
 
@@ -20,4 +20,4 @@ Beats and rulings, not finished pages.
 | 710-P72.2.r03.900.002 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, Ben Bukowski, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps) |
 | 710-P72.2.r00.900.003 | B-0402, changed in part by B-0406 | Ruled | Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered. | Leah Turner, Officer Webb |
 | 710-P72.2.r00.900.004 | B-0406, changed in part by B-0407 | Ruled | Leah should be arrested after all, to show an overreach of the cops. (Reverses the 'arrested makes no sense' part of the earlier ruling; the harassment, the sexism and her being unable to fight back in public stand. Context: Joe noted that if she is not arrested she does not need a phone call.) | Leah Turner, THE POLICE, everything |
-| 710-P72.2.r00.900.005 | B-0407 | Ruled | The arrest: "You're under arrest." "For what?" "We'll figure that out." (Webb and Leah; no charge is named.) | Leah Turner, Officer Webb |
+| 710-P72.2.r00.900.005 | B-0407, changed in part by B-0408 | Ruled | The arrest: "You're under arrest." "For what?" "We'll figure that out." (Webb and Leah; no charge is named.) | Leah Turner, Officer Webb |

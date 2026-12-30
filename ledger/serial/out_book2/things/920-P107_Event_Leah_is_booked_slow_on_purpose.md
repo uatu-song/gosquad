@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P107.2.b00.650.001 | move 17 3a | Occurs |  | Webb's men, Leah Turner |
+| 920-P107.2.b00.650.001 | move 17 3a | Occurs |  | The cops who arrest and book Leah, Leah Turner |

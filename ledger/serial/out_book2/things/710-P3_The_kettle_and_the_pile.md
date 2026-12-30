@@ -16,7 +16,7 @@ Beats and rulings, not finished pages.
 | 710-P3.2.b03.610.008 | debate 6 | Used |  |  |
 | 710-P3.2.b00.610.009 | station 5 | Used |  |  |
 
-## Rulings (7)
+## Rulings (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -27,3 +27,4 @@ Beats and rulings, not finished pages.
 | 710-P3.2.r02.900.005 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, "No better place, no better time", THE POLICE, everything, The million views |
 | 710-P3.2.r00.900.006 | B-0330 | Ruled | The long stretch without danger between the kettle and the assassination (five scenes of people talking in rooms) is by design, so that the assassination lands like a jolt. Not a flaw to fix. Said by Joe in the Book 1 beta thread about Book 2's opening beats. | Geneva's assassination |
 | 710-P3.2.r02.900.007 | B-0344 | Ruled | In the opening protest scene Korede sees a blur of black battle suit striped with a colour (blue, red, green, etc.), one per member. When the suits come off on the roof in the debate, each suit's stripe colour matches, so the reader connects each person to the puncher, the jumper or the rusher from the kettle. Which colour belongs to whom, and which member is which, is not set. | Korede Owolowo, The squad's debate after the march, The suit stripes, one colour per member |
+| 710-P3.2.r00.900.008 | B-0408 | Ruled | Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise). | Leah Turner, Victor Hernandez, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |

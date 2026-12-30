@@ -231,7 +231,7 @@
 190	P15	ballcops		The cops at the ball
 190	P16	secdefguards		The Secretary of Defense's own security
 190	P17	townhallcrowd		The crowd at Kain's town hall
-190	P18	webbmen		Webb's men
+190	P18	arrestcops		The cops who arrest and book Leah
 190	P19	shopqueue		The queue in Leah's new shop
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
@@ -1112,7 +1112,7 @@
 710	P69	fakenews		Ben's evidence is turned into "Fake news!"
 710	P70	leahdetained		Webb and his men detain Leah
 710	P71	ryucover		Ryu covers for Ahdia to Ruth
-710	P72	leaharrest		Webb arrests Leah on nothing
+710	P72	leaharrest		Leah is arrested on nothing
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1855,7 +1855,7 @@
 920	P103	b_decides		Event: Tess tells the squad what she got; Ben decides to face Kain
 920	P104	b_townhall		Event: Ben confronts Kain at the town hall; "Fake news!"; he is walked out
 920	P105	b_kerb		Event: On the kerb Leah shows Ben that he is already a clip
-920	P106	b_webbshop		Event: Webb arrests Leah in her shop and names no charge
+920	P106	b_webbshop		Event: The cop from the cordon arrests Leah in her shop and names no charge
 920	P107	b_stationroom		Event: Leah is booked, slow, on purpose
 920	P108	b_ryucovers		Event: Ryu tells Ruth that Ahdia is asleep
 920	P109	b_ringsout		Event: Leah calls Ahdia and the phone rings out on an empty bed

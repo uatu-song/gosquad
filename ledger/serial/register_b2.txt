@@ -205,7 +205,7 @@ newmanager|100|Leah's new manager||
 ballcops|190|The cops at the ball||racist cops
 secdefguards|190|The Secretary of Defense's own security||
 townhallcrowd|190|The crowd at Kain's town hall||
-webbmen|190|Webb's men||his men/Webb and the police
+arrestcops|190|The cops who arrest and book Leah||
 shopqueue|190|The queue in Leah's new shop||
 tessfather|720|Who is contacting Tess: her father||Tess is hiding something/Tess's phone rings/thing Tess hides
 ballinvite|710|The chief invites Tess to the ball||accept the invitation/the invitation
@@ -221,7 +221,7 @@ houseguest|720|The talk of Bourn's house guest||
 cahoots|720|The Secretary of Defense and the chief are in it together||in cahoots
 fakenews|710|Ben's evidence is turned into "Fake news!"||Fake news/conspiracy theory
 townhall|710|Kain's town hall||
-leaharrest|710|Webb arrests Leah on nothing||detained/being arrested/should be arrested/under arrest
+leaharrest|710|Leah is arrested on nothing||detained/being arrested/should be arrested/under arrest
 ryucover|710|Ryu covers for Ahdia to Ruth||covers for Ahdia/Don't go in there
 ahdiaaway|720|Ahdia is not where the squad thinks she is||
 ballmansion|410|The mansion where the ball is held||the mansion where the ball

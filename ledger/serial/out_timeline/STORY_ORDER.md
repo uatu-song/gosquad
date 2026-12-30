@@ -1675,9 +1675,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.2100 The turn
 
-**T5.2100.010** Webb arrests Leah in her shop and names no charge (920-P106; before/after only)
+**T5.2100.010** The cop from the cordon arrests Leah in her shop and names no charge (920-P106; before/after only)
 - Placed by: M17 1 to 3
-- Shown: Book 2 move 17 1-3 (The cop waiting on his order who looks at Leah, Officer Webb, Webb's men, Leah Turner)
+- Shown: Book 2 move 17 1-3 (The cop waiting on his order who looks at Leah, The cop who complains about his overtime, The cops who arrest and book Leah, Leah Turner)
 
 **T5.2100.010~2100.040** Ahdia is not in her room (920-P111; somewhere between)
 - Placed by: M17 4: an empty bed; where she is and since when is not said
@@ -1690,7 +1690,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2100.020** Leah is booked, slow, on purpose (920-P107; before/after only)
 - Placed by: M17 3a
-- Shown: Book 2 move 17 3a (Webb's men, Leah Turner)
+- Shown: Book 2 move 17 3a (The cops who arrest and book Leah, Leah Turner)
 
 **T5.2100.030** Leah calls Ahdia and the phone rings out on an empty bed (920-P109; before/after only)
 - Placed by: M17 4

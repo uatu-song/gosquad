@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,3 +12,4 @@ Beats and rulings, not finished pages.
 | 720-P16.2.b00.610.003 | move 14 1 | Used |  |  |
 | 720-P16.2.b00.610.004 | move 14 6 | Used |  |  |
 | 720-P16.2.b00.610.005 | move 16 3 | Used |  |  |
+| 720-P16.2.b00.610.006 | move 17 2 | Used | his gripe about it went out on camera through Ben |  |
