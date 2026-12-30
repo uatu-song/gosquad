@@ -915,3 +915,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark.
 
 **Filed:** book-level
+
+## 2026-12-30: Move 17: Ruth raises Ryu's crush, so his discomfort reads two ways (B-0405)
+
+**Joe, verbatim:** "Ruth should also try to talk to him about his crush on her, and he gets uncomfortable so the discomfort can be read ambiguously."
+
+**Ruled:** In the penthouse hall scene Ruth also tries to talk to Ryu about his crush on her (Ahdia). He gets uncomfortable, so the discomfort can be read ambiguously: the crush, or what he is hiding. ("her" read as Ahdia, per the ruled crush.)
+
+**Filed:** ARCS:CHR-RYU, REL:CHR-RUTH+CHR-RYU; amends B-0403
