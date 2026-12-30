@@ -1822,3 +1822,27 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The funny part: Ahdia says something like 'I have costumes for you' or 'I have a change of outfits for you'. SETUP: in Book 1 she brought them the battle suits, so they (and the reader) expect suits again. PAYOFF: what she has actually brought is pajamas or something like it. Wording is Joe's 'or something'; not written as a line yet.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-0530
+
+## 2026-12-30: Alternate idea: the Ahdia who shows up at the climax is Ahdia-Prime (B-0532)
+
+**Joe, verbatim:** "Here's an alternate idea. It's not audio from this timeline. It's audio prime. And everyone just assumes naturally that Audia finally got out of bed, which she never did, or at least she never did to go help with the final climax."
+
+**Ruled:** Alternate idea (not ratified), written by Joe in the project chat by voice (audio / Audia read as Ahdia, audio prime as Ahdia-Prime): the Ahdia who turns up at the climax is not this timeline's Ahdia. It is Ahdia-Prime. Everyone naturally assumes Ahdia finally got out of bed, which she never did, or at least never did to go help with the final climax. SETUP if it holds: Prime's unrecognized appearance in Book 2. PAYOFF if it holds: Ahdia-Prime revealed at the end of the next book.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-DIANA; amends B-0530
+
+## 2026-12-30: At the climax nobody sees Ahdia-Prime, only her work (B-0533)
+
+**Joe, verbatim:** "Well, that's the thing. They never see her. They just see the work that she does. And Go squad think they know what they're looking at. And as funny as the close thing would be, I think that it just makes sense that they not only take their masks off, but they also take off their tactical gear. So they're just wearing shirts that they wear underneath, like just any t-shirt that they might be wearing."
+
+**Ruled:** Under the Ahdia-Prime idea (B-0532): the squad never see her. They just see the work that she does, and the Go Squad think they know what they are looking at (they take it for Ahdia). So how much Prime looks like Ahdia does not matter. SETUP: work the squad credit to Ahdia. PAYOFF: Ahdia-Prime revealed at the end of the next book.
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-DIANA; amends B-0532
+
+## 2026-12-30: At the unmasking they take off the masks and the tactical gear; t-shirts underneath (B-0534)
+
+**Joe, verbatim:** "Well, that's the thing. They never see her. They just see the work that she does. And Go squad think they know what they're looking at. And as funny as the close thing would be, I think that it just makes sense that they not only take their masks off, but they also take off their tactical gear. So they're just wearing shirts that they wear underneath, like just any t-shirt that they might be wearing."
+
+**Ruled:** At the unmasking the squad not only take their masks off, they also take off their tactical gear, so they are just wearing the shirts they had on underneath: any t-shirt they might be wearing. This replaces Ahdia bringing a change of clothes and the pajamas joke ('the close thing' in his voice message is read as 'the clothes thing'): funny, but this just makes sense.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-AHDIA; replaces B-0531
