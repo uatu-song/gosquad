@@ -41,3 +41,5 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The epilogue's 'Focus on the election. Win the presidency.' is to be replaced by something foreboding, along the lines of "I'm not done with you yet, Kain," over the image of a clone factory. Wording to be proposed; page not yet changed.
 
 **Filed:** ARCS:CHR-KAIN, REL:CHR-BELLATRIX+CHR-KAIN
+
+- IDEA 2026-12-29 (no row; Joe musing, not ruled): "I guess the unnamed woman can presumably and logically be Geneva." (the unnamed woman in the Book 1 epilogue / Kain's handler). Touches the 2026-09-02 ruling (she is "Not Bellatrix") and the 2026-09-07 ruling (she recurs in Book 2 as Kain's handler).
