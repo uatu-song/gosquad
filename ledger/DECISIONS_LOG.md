@@ -1748,3 +1748,11 @@ Claude's chapter 2 shot 6 had a hand closing on a rifle barrel and folding it, t
 **Joe, verbatim:** "End on korede checking to see a million views on his stream."
 
 **Coded:** BOOKS B-0230. Adds the last shot after the squad leaves and the marchers get away (B-0103).
+
+## 2026-12-29 (evening): Riot police carry no guns
+
+Claude's chapter 2 shot 6 had guns clicking on nothing.
+
+**Joe, verbatim:** "Guns wouldn't be issued during a riot"
+
+**Coded:** BOOKS B-0231.
