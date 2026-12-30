@@ -1110,3 +1110,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Leah calls Ahdia because Ahdia's name is "A" in her contacts and her hands are tied. The phone is in her own shoe and she has to rely on her fellow detainees to help her get it out. Replaces the money reason for not calling Victor.
 
 **Filed:** ARCS:CHR-LEAH, REL:CHR-LEAH+CHR-AHDIA; amends B-0414
+
+## 2026-12-30: Move 17: Leah's knee is jacked up; no contortionist move (B-0429)
+
+**Joe, verbatim:** "Her knee is jacked up now, no contortionist moves now"
+
+**Ruled:** Leah's knee is injured in the roundup, so she does not step her legs over her tied wrists. The legs-over-the-wrists move is cut; the detainees get the phone from her shoe instead.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0414
