@@ -59,7 +59,7 @@ Beats and rulings, not finished pages.
 | 100-23.2.v00.400.002 | PROVISIONAL move 10 4 | Speaks | praises the chief by first name |  |
 | 100-23.2.v00.500.001 | PROVISIONAL move 10 4 | Relationship | first name | Chief John Whitford |
 
-## PROPOSED beats, not ratified, not in any total (9)
+## PROPOSED beats, not ratified, not in any total (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -72,3 +72,5 @@ Beats and rulings, not finished pages.
 | 100-23.2.p00.800.001 | PROPOSED move 12 3 | Theme | terrorists, emergency powers | The crowd at Kain's rally, Fear sold as safety |
 | 100-23.2.p00.400.003 | PROPOSED move 12 5 | Speaks | his voice still going on a screen |  |
 | 100-23.2.p00.610.001 | PROPOSED move 12 6 | Used | on the screen |  |
+| 100-23.2.p00.500.002 | PROPOSED move 13 4 | Relationship | first names | Chief John Whitford |
+| 100-23.2.p00.610.002 | PROPOSED move 13 4 | Used |  |  |

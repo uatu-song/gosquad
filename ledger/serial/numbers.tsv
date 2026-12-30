@@ -151,6 +151,7 @@
 100	P16	missinghead		The head of state who has missed three events
 100	P17	detective		The detective who questions Ben
 100	P18	lawyer		The legal-aid lawyer
+100	P19	sorecop		The cop who complains about his overtime
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -217,6 +218,7 @@
 190	P10	mourners		The people of Caledonia crying over Geneva's death
 190	P11	rallyguards		Kain's private security at the rally
 190	P12	rallycrowd		The crowd at Kain's rally
+190	P13	detailcops		The two convention-detail cops at Leah's counter
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -339,6 +341,7 @@
 250	P5	officenews		The news broadcast playing in Firas's office
 250	P6	rallyspots		The spotlights at the rally
 250	P7	rallyscreen		The screen over the square
+250	P8	bullhorn		Leta's bullhorn
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -630,6 +633,7 @@
 350	P11	rallyglass		The glass in front of Kain's podium
 350	P12	kainpodium		Kain's podium at the rally
 350	P13	windrowshrine		The Windrow shrine
+350	P14	coffeetray		Leah's tray of six coffees
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -1054,6 +1058,8 @@
 710	P55	kainrally		Kain's rally in the square
 710	P56	terrorlabel		The Go Squad called terrorists
 710	P57	maskpowers		Kain asks for emergency powers against masks
+710	P58	earlywin		The squad is confident too early
+710	P59	leahprobe		Leah's investigation of the assassination
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1102,6 +1108,7 @@
 720	P13	SEC-JERICHO-IS-THE-SHOOTER	SEC-JERICHO-IS-THE-SHOOTER	Jericho is the shooter
 720	P14	cadensaccess		Who has access to CADENS tech and resources
 720	P15	wetslipper		Ahdia's wet slipper
+720	P16	shiftswap		The chief's office swapped the police shift off the hall
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
@@ -1455,6 +1462,7 @@
 850	P5	scene: Scene: Tess runs a line of rooftops while she reads Ruth the floor plan		Scene: Tess runs a line of rooftops while she reads Ruth the floor plan
 850	P6	scene: Scene: A night roof run where nobody will say it to Tess		Scene: A night roof run where nobody will say it to Tess
 850	P7	scene: Scene: The squad watches Kain's rally from the roofs and is chased off them		Scene: The squad watches Kain's rally from the roofs and is chased off them
+850	P8	scene: Scene: Leah crosses the roofs with a tray of six coffees		Scene: Leah crosses the roofs with a tray of six coffees
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
 920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
 920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts
@@ -1758,3 +1766,8 @@
 920	P76	b_roofchase		Event: Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine
 920	P77	b_watchesmuted		Event: Ahdia alone watches the same speech with the sound off
 920	P78	b_hello		Event: Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening
+920	P79	b_overtime		Event: A cop at Leah's counter says his shift was swapped off the hall
+920	P80	b_shiftswap		Event: The chief's office swaps a police shift off the convention hall
+920	P81	b_coffeerun		Event: Leah crosses the roofs with the coffees
+920	P82	b_earlywin		Event: The squad puts it together and thinks it has the chief
+920	P83	b_halfcrowd		Event: Leta marches with half the crowd; people cross the road

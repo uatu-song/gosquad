@@ -120,9 +120,14 @@ Beats and rulings, not finished pages.
 | 100-19.2.v00.500.005 | PROVISIONAL move 11 7 | Relationship | apart from them | The Go Squad |
 | 100-19.2.v00.600.002 | PROVISIONAL move 11 7 | Acts | stops on a parapet and lets them run on |  |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-19.2.p00.240.001 | PROPOSED move 12 3 | Mind | flat |  |
 | 100-19.2.p00.400.001 | PROPOSED move 12 3 | Speaks | "What did we do last night?" |  |
+| 100-19.2.p00.500.001 | PROPOSED move 13 4 | Relationship | somebody takes the gap beside her again | The Go Squad |
+| 100-19.2.p00.300.001 | PROPOSED move 13 5 | Uses ability | runs the line harder than anyone | Parkour and freerunning |
+| 100-19.2.p00.320.001 | PROPOSED move 13 5 | Parkour move | runs the line again, harder than anyone | Sprint or running line |
+| 100-19.2.p00.500.002 | PROPOSED move 13 5 | Relationship | it is her father they are happy about | Chief John Whitford |
+| 100-19.2.p00.600.001 | PROPOSED move 13 5 | Acts | does not celebrate, finishes the coffee, crushes the cup, runs the line again |  |

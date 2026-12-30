@@ -44,9 +44,11 @@ Beats and rulings, not finished pages.
 | 620-1.2.v00.300.008 | PROVISIONAL move 10 5 | Uses ability | mid-stride along a parapet | Tess Whitford |
 | 620-1.2.v00.300.009 | PROVISIONAL move 11 6 | Uses ability | strung out in a line | The Go Squad |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 620-1.2.p00.300.001 | PROPOSED move 12 4 | Uses ability | a roof run, sharp and fast | The Go Squad |
 | 620-1.2.p00.300.002 | PROPOSED move 12 5 | Uses ability | a descent, each a different way | The Go Squad |
+| 620-1.2.p00.300.003 | PROPOSED move 13 2 | Uses ability | over the back fence, up a fire escape, a roof run one-handed with the tray level | Leah Turner |
+| 620-1.2.p00.300.004 | PROPOSED move 13 5 | Uses ability | runs the line harder than anyone | Tess Whitford |

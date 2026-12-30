@@ -22,3 +22,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 810-1.2.v00.800.001 | PROVISIONAL move 9 5 | Theme | jumps with no button | Ruth Carter |
 | 810-1.2.v00.800.002 | PROVISIONAL move 9 6b | Theme | nobody has powers and nobody misses | The Go Squad |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-1.2.p00.800.001 | PROPOSED move 13 6 | Theme | still marching with half the crowd | Leta Owolowo |

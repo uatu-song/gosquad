@@ -174,3 +174,11 @@ rallyglass|350|The glass in front of Kain's podium||
 rallyspots|250|The spotlights at the rally||
 rallyscreen|250|The screen over the square||
 windrowshrine|350|The Windrow shrine||
+# added 2026-12-30 (proposed beats for move 13)
+sorecop|100|The cop who complains about his overtime||
+detailcops|190|The two convention-detail cops at Leah's counter||
+leahprobe|710|Leah's investigation of the assassination||Leah investigates
+shiftswap|720|The chief's office swapped the police shift off the hall||
+earlywin|710|The squad is confident too early||confident too early
+coffeetray|350|Leah's tray of six coffees||
+bullhorn|250|Leta's bullhorn||

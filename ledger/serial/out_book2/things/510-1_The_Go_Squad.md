@@ -66,7 +66,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.022 | B-0114 | Ruled | Red herring in the Geneva mystery: suspicion is drawn at first to Tess, the squad member most likely to be suspected because she uses the drones to teleport. | Tess Whitford, Geneva Windrow, Suspicion falls on Tess |
 | 510-1.2.r00.900.023 | B-0130 | Ruled | Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Grief and how to carry it, Firas goes into the singularity, The squad goes back to basics without powers, Firas haunts Ruth |
 | 510-1.2.r00.900.024 | B-0162 | Ruled | The Secretary of Defense and Chief Whitford being in cahoots is part of the conspiracy the squad's separate investigations coalesce into. | Chief John Whitford, The Secretary of Defense |
-| 510-1.2.r00.900.025 | B-0163, changed in part by B-0222 | Ruled | Placeholders: policeman's ball at move 23; the merge of the investigations at moves 27 to 29; moves 13 to 16 are a first, partial coming-together where the squad is confident too early. Supersedes the 13-16 merge placeholder in B-0151. | The policeman's ball |
+| 510-1.2.r00.900.025 | B-0163, changed in part by B-0222 | Ruled | Placeholders: policeman's ball at move 23; the merge of the investigations at moves 27 to 29; moves 13 to 16 are a first, partial coming-together where the squad is confident too early. Supersedes the 13-16 merge placeholder in B-0151. | The policeman's ball, The squad is confident too early |
 | 510-1.2.r00.900.026 | B-0175 | Ruled | Ahdia needs a cross-teammate interaction with each member of the squad. She is clearly tied to Ruth; her ties to the others are sparse (idea: that sparseness is why she goes solo on her secret missions). | Ahdia Bacchus, Ruth Carter |
 | 510-1.2.r00.900.027 | B-0184 | Ruled | Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon. | Ruth Carter, Harding Kain, Kain has copies of himself, Eidolon |
 | 510-1.2.r00.900.028 | B-0185, changed in part by B-0221 | Ruled | Placeholder for 31 to 35: the squad sets a trap to eliminate Eidolon on a plan Jericho helps with (31); the mob, turned on the Go Squad, wrecks it (33); a line opens to the real Kain (34); Ruth takes it (35). To the reader the failure is not Jericho's intention or fault. | Dr. Jericho, Ruth Carter, Harding Kain, Eidolon |
@@ -138,7 +138,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.v00.500.001 | PROVISIONAL move 11 7 | Relationship | apart from them | Tess Whitford |
 | 510-1.2.v00.600.007 | PROVISIONAL move 11 7 | Acts | nobody says it, four people on four different roofs |  |
 
-## PROPOSED beats, not ratified, not in any total (9)
+## PROPOSED beats, not ratified, not in any total (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -151,3 +151,9 @@ Beats and rulings, not finished pages.
 | 510-1.2.p00.320.002 | PROPOSED move 12 5 | Parkour move | a descent, each a different way | Drop |
 | 510-1.2.p00.600.003 | PROPOSED move 12 5 | Acts | lose them by going down, not across |  |
 | 510-1.2.p00.600.004 | PROPOSED move 12 5 | Acts | masks off, heads down among the candles |  |
+| 510-1.2.p00.220.002 | PROPOSED move 13 3 | Wears |  | The squad's original suits |
+| 510-1.2.p00.600.005 | PROPOSED move 13 3 | Acts | mid-drill, land one by one |  |
+| 510-1.2.p00.400.001 | PROPOSED move 13 4 | Speaks | put it together out loud, still moving |  |
+| 510-1.2.p00.500.001 | PROPOSED move 13 4 | Relationship | somebody takes the gap beside her again | Tess Whitford |
+| 510-1.2.p00.620.001 | PROPOSED move 13 4 | Knows | the chief cleared the hall, took it back the morning after, is on first names with Kain |  |
+| 510-1.2.p00.800.001 | PROPOSED move 13 4 | Theme | the gap beside Tess is filled | Team and chosen family |

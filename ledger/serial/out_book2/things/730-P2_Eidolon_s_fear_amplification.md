@@ -22,3 +22,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 730-P2.2.v00.610.001 | PROVISIONAL move 8 2 | Used | effect only, not shown |  |
 | 730-P2.2.v00.610.002 | PROVISIONAL move 8 3 | Used | effect only, not shown |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 730-P2.2.p00.610.001 | PROPOSED move 13 6 | Used | effect only, not shown |  |

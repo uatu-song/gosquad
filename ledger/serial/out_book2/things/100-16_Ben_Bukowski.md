@@ -108,9 +108,12 @@ Beats and rulings, not finished pages.
 | 100-16.2.v00.500.004 | PROVISIONAL move 11 6 | Relationship | he looks | Tess Whitford |
 | 100-16.2.v00.600.003 | PROVISIONAL move 11 6 | Acts | looks |  |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-16.2.p00.400.001 | PROPOSED move 12 2 | Speaks | "Since last night." |  |
 | 100-16.2.p00.860.001 | PROPOSED move 12 2 | Makes a joke | Since last night | Deadpan and dry wit |
+| 100-16.2.p00.230.001 | PROPOSED move 13 3 | Body | catching his breath |  |
+| 100-16.2.p00.400.002 | PROPOSED move 13 3 | Speaks | "That's a man complaining about overtime." |  |
+| 100-16.2.p00.860.002 | PROPOSED move 13 3 | Makes a joke | That's a man complaining about overtime | Deadpan and dry wit |

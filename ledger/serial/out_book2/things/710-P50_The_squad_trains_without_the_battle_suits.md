@@ -19,8 +19,10 @@ Beats and rulings, not finished pages.
 | 710-P50.2.v00.610.005 | PROVISIONAL move 9 7 | Used | just over |  |
 | 710-P50.2.v00.610.006 | PROVISIONAL move 11 6 | Used |  |  |
 
-## PROPOSED beats, not ratified, not in any total (1)
+## PROPOSED beats, not ratified, not in any total (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P50.2.p00.610.001 | PROPOSED move 12 3 | Used | last night |  |
+| 710-P50.2.p00.610.002 | PROPOSED move 13 3 | Used |  |  |
+| 710-P50.2.p00.610.003 | PROPOSED move 13 5 | Used |  |  |

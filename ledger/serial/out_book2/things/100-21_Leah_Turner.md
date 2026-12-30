@@ -74,8 +74,22 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
 
-## PROPOSED beats, not ratified, not in any total (1)
+## PROPOSED beats, not ratified, not in any total (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-21.2.p00.400.001 | PROPOSED move 12 2 | Speaks | "Since when?" |  |
+| 100-21.2.p00.600.001 | PROPOSED move 13 1 | Acts | works the machine, four orders at once |  |
+| 100-21.2.p00.600.002 | PROPOSED move 13 1 | Acts | steams milk and listens, writes his name on the cup and spells it right |  |
+| 100-21.2.p00.620.001 | PROPOSED move 13 1 | Knows | the shift was swapped off the hall |  |
+| 100-21.2.p00.300.001 | PROPOSED move 13 2 | Uses ability | over the back fence, up a fire escape, a roof run one-handed with the tray level | Parkour and freerunning |
+| 100-21.2.p00.320.001 | PROPOSED move 13 2 | Parkour move | over the back fence | Vault, kind not named |
+| 100-21.2.p00.320.002 | PROPOSED move 13 2 | Parkour move | up a fire escape | Climb |
+| 100-21.2.p00.320.003 | PROPOSED move 13 2 | Parkour move | A roof run to the penthouse done one-handed | Sprint or running line |
+| 100-21.2.p00.320.004 | PROPOSED move 13 2 | Parkour move | A gap she would normally take running, taken standing | Leap or jump |
+| 100-21.2.p00.600.003 | PROPOSED move 13 2 | Acts | takes the coffees to the penthouse over the roofs |  |
+| 100-21.2.p00.400.002 | PROPOSED move 13 3 | Speaks | tells it in pieces to whoever is in front of her |  |
+| 100-21.2.p00.400.003 | PROPOSED move 13 3 | Speaks | "He tipped. Liars don't tip." |  |
+| 100-21.2.p00.500.001 | PROPOSED move 13 3 | Relationship |  | Victor Hernandez |
+| 100-21.2.p00.600.004 | PROPOSED move 13 3 | Acts | hands the coffees round |  |
+| 100-21.2.p00.860.001 | PROPOSED move 13 3 | Makes a joke | He tipped. Liars don't tip | Deadpan and dry wit |

@@ -18,3 +18,9 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-2.2.v00.800.001 | PROVISIONAL move 8 3 | Theme | a cop's hand on his gun over a wallet | The two cops who order from Leah every morning |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-2.2.p00.800.001 | PROPOSED move 13 4 | Theme | it was his room | Chief John Whitford |

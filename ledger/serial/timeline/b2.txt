@@ -60,6 +60,10 @@ e b_bail 2000.080~2010.040 span | Leah bails Victor out; they walk a block holdi
 day 2010 order | The convention day | C 1 "The next day"
 e b_morninglift 2010.010 order | Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift | R 7: night goes to morning
  s R:7-9 =ahdia,ryu
+e b_shiftswap 2000.010~2010.050 span | The chief's office swaps a police shift off the convention hall | M13 1 "the afternoon before the speech"; the day before or the same day is not clear
+ w detailcops
+ t M13:1-1 =leah,detailcops
+ t M13:3-4 =ruth,ben,tess,victor,leah
 e b_benshift 2010.020 order | Ben walks the room and tells Bourn where it is weak | C 1 to 4; before Ryu arrives
  s C:1-4
  t N:4-4 =geneva,bourn
@@ -163,6 +167,15 @@ e b_roofchase 2050.030 order | Kain's men chase the squad off the roofs; they va
  s M12:4-5 +ruth,tess,leah,ben,victor
 e b_watchesmuted 2050.020~2050.040 span | Ahdia alone watches the same speech with the sound off | M12 6; the speech is still on
  s M12:6-6
+day 2060 order | They think they have it | after M12; the day is not stated
+e b_overtime 2060.010 order | A cop at Leah's counter says his shift was swapped off the hall | M13 1 the morning rush
+ s M13:1-1
+e b_coffeerun 2060.020 order | Leah crosses the roofs with the coffees | M13 2 end of shift
+ s M13:2-2
+e b_earlywin 2060.030 order | The squad puts it together and thinks it has the chief | M13 3 to 5
+ s M13:3-5 +ruth,tess,leah,ben,victor
+e b_halfcrowd 2060.030 order | Leta marches with half the crowd; people cross the road | M13 6 "the same hour"
+ s M13:6-6
 
 + v_firasdies
  m R:1-1

@@ -9,7 +9,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 26 | 8 |  | 34 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  | 3 | 1 |  | 4 |
+| PROPOSED |  | 7 | 2 |  | 9 |
 | ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1317,6 +1317,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: 1.1 "midday"
 - Shown: Book 2 chapter 1 shot 1-3 (Korede Owolowo, Leta Owolowo)
 
+**T5.2000.010~2010.050** The chief's office swaps a police shift off the convention hall (920-P80; somewhere between; PROPOSED)
+- Placed by: M13 1 "the afternoon before the speech"; the day before or the same day is not clear
+- Part of it, off the page: The two convention-detail cops at Leah's counter
+- Told: Book 2 move 13 1 PROPOSED (Leah Turner, The two convention-detail cops at Leah's counter); Book 2 move 13 3-4 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner)
+
 **T5.2000.020** The march crosses the city; Korede streams, Victor beside him (920-P2; before/after only)
 - Placed by: 1.7 midday toward evening
 - Shown: Book 2 chapter 1 shot 4-7 (The marchers, Leta Owolowo, Korede Owolowo, Victor Hernandez)
@@ -1554,6 +1559,24 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2050.030** Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine (920-P76; before/after only; PROPOSED)
 - Placed by: M12 4 and 5
 - Shown: Book 2 move 12 4-5 PROPOSED (Kain's private security at the rally, Harding Kain, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
+
+## T5.2060 They think they have it
+
+**T5.2060.010** A cop at Leah's counter says his shift was swapped off the hall (920-P79; before/after only; PROPOSED)
+- Placed by: M13 1 the morning rush
+- Shown: Book 2 move 13 1 PROPOSED (Leah Turner, The cop who complains about his overtime)
+
+**T5.2060.020** Leah crosses the roofs with the coffees (920-P81; before/after only; PROPOSED)
+- Placed by: M13 2 end of shift
+- Shown: Book 2 move 13 2 PROPOSED (Leah Turner)
+
+**T5.2060.030** The squad puts it together and thinks it has the chief (920-P82; before/after only; PROPOSED)
+- Placed by: M13 3 to 5
+- Shown: Book 2 move 13 3-5 PROPOSED (Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, Ruth Carter)
+
+**T5.2060.030** Leta marches with half the crowd; people cross the road (920-P83; before/after only; PROPOSED)
+- Placed by: M13 6 "the same hour"
+- Shown: Book 2 move 13 6 PROPOSED (Leta Owolowo, The people of Caledonia, The city's dogs)
 
 ## T5.2900
 

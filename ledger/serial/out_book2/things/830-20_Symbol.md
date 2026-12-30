@@ -39,3 +39,9 @@ Beats and rulings, not finished pages.
 | 830-20.2.v00.650.008 | PROVISIONAL move 11 5 | Occurs | He holds the door |  |
 | 830-20.2.v00.650.009 | PROVISIONAL move 11 7 | Occurs | Four people standing on four different roofs |  |
 | 830-20.2.v00.650.010 | PROVISIONAL move 11 7 | Occurs | replays to an empty couch |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-20.2.p00.650.001 | PROPOSED move 13 4 | Occurs | somebody takes the gap beside Tess |  |

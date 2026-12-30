@@ -25,3 +25,9 @@ Beats and rulings, not finished pages.
 | 830-18.2.v00.650.001 | PROVISIONAL move 8 8 | Occurs | They do not let him leave |  |
 | 830-18.2.v00.650.002 | PROVISIONAL move 10 5 | Occurs | Ruth keeps walking |  |
 | 830-18.2.v00.650.003 | PROVISIONAL move 11 7 | Occurs | having a quiet night for once |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-18.2.p00.650.001 | PROPOSED move 13 4 | Occurs | It was his room |  |

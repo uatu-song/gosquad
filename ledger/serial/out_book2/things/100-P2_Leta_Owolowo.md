@@ -39,3 +39,10 @@ Beats and rulings, not finished pages.
 | 100-P2.2.r00.900.016 | B-0219 | Ruled | Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided. | Ruth Carter, Eidolon, The second march and riot |
 | 100-P2.2.r00.900.017 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Ruth Carter, Harding Kain, Dr. Jericho, Eidolon |
 | 100-P2.2.r02.900.018 | B-0296 | Ruled | At the end of chapter 2 Korede can be showing Leta the views counter (a million views). | Korede Owolowo, The million views |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P2.2.p00.600.001 | PROPOSED move 13 6 | Acts | leads a march |  |
+| 100-P2.2.p00.800.001 | PROPOSED move 13 6 | Theme | still marching with half the crowd | Ordinary people choosing to act |

@@ -9505,6 +9505,46 @@
 ]
 },
 {
+"code": "920-P80",
+"at": "T5.2000.010~2010.050",
+"how": "span",
+"title": "The chief's office swaps a police shift off the convention hall",
+"why": "M13 1 \"the afternoon before the speech\"; the day before or the same day is not clear",
+"by": [],
+"part": [
+"190-P13"
+],
+"seen": [
+{
+"k": "t",
+"b": 2,
+"c": "M13",
+"a": 1,
+"z": 1,
+"who": [
+"100-21",
+"190-P13"
+],
+"prop": "PROPOSED"
+},
+{
+"k": "t",
+"b": 2,
+"c": "M13",
+"a": 3,
+"z": 4,
+"who": [
+"100-2",
+"100-16",
+"100-19",
+"100-20",
+"100-21"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
 "code": "920-P2",
 "at": "T5.2000.020",
 "how": "order",
@@ -11124,6 +11164,101 @@
 ]
 },
 {
+"code": "920-P79",
+"at": "T5.2060.010",
+"how": "order",
+"title": "A cop at Leah's counter says his shift was swapped off the hall",
+"why": "M13 1 the morning rush",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M13",
+"a": 1,
+"z": 1,
+"who": [
+"100-21",
+"100-P19"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P81",
+"at": "T5.2060.020",
+"how": "order",
+"title": "Leah crosses the roofs with the coffees",
+"why": "M13 2 end of shift",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M13",
+"a": 2,
+"z": 2,
+"who": [
+"100-21"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P82",
+"at": "T5.2060.030",
+"how": "order",
+"title": "The squad puts it together and thinks it has the chief",
+"why": "M13 3 to 5",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M13",
+"a": 3,
+"z": 5,
+"who": [
+"100-21",
+"100-16",
+"100-20",
+"100-19",
+"100-2"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P83",
+"at": "T5.2060.030",
+"how": "order",
+"title": "Leta marches with half the crowd; people cross the road",
+"why": "M13 6 \"the same hour\"",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M13",
+"a": 6,
+"z": 6,
+"who": [
+"100-P2",
+"190-9",
+"195-P3"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
 "code": "920-P27",
 "at": "T5.2900.010",
 "how": "ruled",
@@ -11549,6 +11684,10 @@
 "The people Victor meets in holding",
 ""
 ],
+"190-P13": [
+"The two convention-detail cops at Leah's counter",
+""
+],
 "100-P11": [
 "The convention security lead",
 ""
@@ -11619,6 +11758,14 @@
 ],
 "190-P12": [
 "The crowd at Kain's rally",
+""
+],
+"100-P19": [
+"The cop who complains about his overtime",
+""
+],
+"190-9": [
+"The people of Caledonia",
 ""
 ]
 }

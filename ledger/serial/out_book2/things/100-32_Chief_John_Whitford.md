@@ -34,9 +34,14 @@ Beats and rulings, not finished pages.
 | 100-32.2.v00.610.001 | PROVISIONAL move 10 5 | Used | on TV |  |
 | 100-32.2.v00.610.002 | PROVISIONAL move 11 7 | Used | on TV |  |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-32.2.p00.500.001 | PROPOSED move 12 3 | Relationship | first name | Harding Kain |
 | 100-32.2.p00.610.001 | PROPOSED move 12 3 | Used | the chief he asks |  |
+| 100-32.2.p00.610.002 | PROPOSED move 13 1 | Used | the chief's office gave the order |  |
+| 100-32.2.p00.500.002 | PROPOSED move 13 4 | Relationship | first names | Harding Kain |
+| 100-32.2.p00.610.003 | PROPOSED move 13 4 | Used |  |  |
+| 100-32.2.p00.800.001 | PROPOSED move 13 4 | Theme | it was his room | Institutions fail the people they serve |
+| 100-32.2.p00.500.003 | PROPOSED move 13 5 | Relationship | it is her father they are happy about | Tess Whitford |

@@ -32,9 +32,10 @@ Beats and rulings, not finished pages.
 | 830-15.2.v00.650.006 | PROVISIONAL move 9 11 | Occurs | it doesn't stop with Geneva |  |
 | 830-15.2.v00.650.007 | PROVISIONAL move 11 3 | Occurs | not all of them are in the building |  |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-15.2.p00.650.001 | PROPOSED move 12 1 | Occurs | One slipper is wet |  |
 | 830-15.2.p00.650.002 | PROPOSED move 12 6 | Occurs | The wet slipper is drying on the radiator |  |
+| 830-15.2.p00.650.003 | PROPOSED move 13 6 | Occurs | Every dog on the block is barking |  |

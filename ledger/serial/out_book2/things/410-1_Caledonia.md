@@ -29,3 +29,9 @@ Beats and rulings, not finished pages.
 | 410-1.2.v00.610.001 | PROVISIONAL move 9 6b | Used | the city under them |  |
 | 410-1.2.v00.610.002 | PROVISIONAL move 10 1 | Used |  |  |
 | 410-1.2.v00.610.003 | PROVISIONAL move 11 7 | Used | a quiet night for once |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 410-1.2.p00.610.001 | PROPOSED move 13 6 | Used | street level |  |

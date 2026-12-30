@@ -20,4 +20,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 850-3.2.p00.650.001 | PROPOSED move 12 2 | Occurs | The squad watches Kain's rally from the roofs and is chased off them, lines 2 to 5 | The Go Squad, Kain's private security at the rally, Victor Hernandez, Leah Turner, Ben Bukowski, Harding Kain, The crowd at Kain's rally, Tess Whitford, Ruth Carter |
+| 850-3.2.p00.650.001 | PROPOSED move 13 2 | Occurs | Leah crosses the roofs with a tray of six coffees, line 2 | Leah Turner |

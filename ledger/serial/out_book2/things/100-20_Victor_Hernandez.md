@@ -83,8 +83,12 @@ Beats and rulings, not finished pages.
 | 100-20.2.v00.500.003 | PROVISIONAL move 9 6c | Relationship | at her side from here on | Ruth Carter |
 | 100-20.2.v00.600.004 | PROVISIONAL move 9 6c | Acts | lands next to Ruth and stays there |  |
 
-## PROPOSED beats, not ratified, not in any total (1)
+## PROPOSED beats, not ratified, not in any total (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-20.2.p00.400.001 | PROPOSED move 12 2 | Speaks | counts them out loud |  |
+| 100-20.2.p00.240.001 | PROPOSED move 13 3 | Mind | looks at her like she hung the moon |  |
+| 100-20.2.p00.500.001 | PROPOSED move 13 3 | Relationship |  | Leah Turner |
+| 100-20.2.p00.600.001 | PROPOSED move 13 3 | Acts | takes his cup last |  |
+| 100-20.2.p00.400.002 | PROPOSED move 13 4 | Speaks | "He didn't need a way into the room. It was his room." |  |
