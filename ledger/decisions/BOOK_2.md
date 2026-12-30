@@ -327,3 +327,11 @@ Ahdia answers, "I'm saying it out loud to see if it sounds less insane." A eyes 
 **Ruled:** Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open.
 
 **Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR, REL:CHR-VICTOR+CHR-LEAH; amends B-0313
+
+## 2026-12-30: Move 3: why the squad is at the convention (B-0315)
+
+**Joe, verbatim:** "Well, maybe this can be where we inject a reason for go squad to be at the convention. Let's say Ben moonlights as security. So he's not there as Go Squad, he's there as a bodyguard. Bourn got him the gig, which we can then transition to Geneva and Bourn's interaction"
+
+**Ruled:** Holding idea (Joe: 'maybe', 'Let's say'): move 3 is where the reason for the Go Squad to be at the convention goes in. Ben moonlights as security; he is not there as Go Squad, he is there as a bodyguard. Bourn got him the gig, which then transitions to Geneva and Bourn's interaction.
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-GENEVA, REL:CHR-BEN+CHR-BOURN

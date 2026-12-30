@@ -91,6 +91,14 @@ Outlined like a Curb script (Joe, B-0295): what happens and who takes which side
 - It gives the two of them the chance to show their romance in the open for the first time.
 - On file for the pair: a couple only since between the books; she treats it as casual, he wants more; her skepticism comes from how fast they could lose each other.
 
+## Move 3: Ben at the convention — holding idea from Joe 2026-12-30 ("maybe... Let's say"); shots NOT laid out
+
+- This is where the reason for the Go Squad to be at the convention goes in.
+- Ben moonlights as security. He is not there as Go Squad; he is there as a bodyguard.
+- Bourn got him the gig.
+- From there the book can move to Geneva and Bourn's interaction (Geneva's scene, move 5).
+- Board, for reference: move 3 is Ben's knight coming out; move 4 is the Bourn and CADENS pawn stepping up; move 5 is Geneva's piece.
+
 ## Chapter 4 (move 2, present day) — scene set by Joe 2026-12-29; shots NOT laid out yet
 
 Rulings B-0236 to B-0241. What is fixed:
