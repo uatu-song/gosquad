@@ -1,0 +1,17 @@
+# 710-P51 The Academy is shuttered; its reopening is the payoff: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## Rulings (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P51.2.r00.900.001 | B-0361 | Ruled | The payoff for the shuttered Parkour Academy set up at move 9 is the Academy reopening, later in Book 2 or in a following book. Where and when is not set. | The parkour school (the Academy), Parkour and freerunning |
+| 710-P51.2.r00.900.002 | B-0362 | Ruled | Ruth leads the squad to the shuttered Parkour Academy to bring them back to their roots, and also to face their demons. It is her showing her leadership when all she is doing is what she feels is the right thing to do. They train there. | Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, What makes for good leadership |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P51.2.v00.610.001 | PROVISIONAL move 9 6c | Used | the Academy as it is now |  |
+| 710-P51.2.v00.630.001 | PROVISIONAL move 9 6d | Setup planted | its reopening, later in this book or a following one, where and when not set | The parkour school (the Academy) |

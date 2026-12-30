@@ -1,4 +1,4 @@
-# 920-P66 Event: The squad ends up at the Academy, shuttered and dusty: Book 2 so far
+# 920-P66 Event: Ruth has led the squad to the Academy, shuttered and dusty: Book 2 so far
 
 Beats and rulings, not finished pages.
 

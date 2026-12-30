@@ -27,9 +27,10 @@ Beats and rulings, not finished pages.
 | 810-P1.2.r00.900.003 | B-0191 | Ruled | Firas's teaching on fear (Joe's wording, 'something like that'): fight, flight or freeze are all three usable as fuel. Planted early where it sounds like fortune-cookie nonsense; pays off when it becomes useful in the moment. | Firas Bacchus, Firas's line on fear |
 | 810-P1.2.r00.900.004 | B-0192 | Ruled | Working title for Book 2: Go Squad: Fear Response. | The Go Squad |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-P1.2.v00.800.001 | PROVISIONAL move 8 2 | Theme | asks if the back exit is unlocked | The regulars at Leah's counter |
 | 810-P1.2.v00.800.002 | PROVISIONAL move 8 3 | Theme | before he knows he moved it | The two cops who order from Leah every morning |
+| 810-P1.2.v00.800.003 | PROVISIONAL move 9 6c | Theme | here to face their demons | The Go Squad |

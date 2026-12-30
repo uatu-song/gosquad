@@ -1031,6 +1031,7 @@
 710	P48	ingenueline		The "ingenue of an illusionist troupe" line
 710	P49	roofjump		Ruth jumps off the roof
 710	P50	training		The squad trains without the battle suits
+710	P51	reopening		The Academy is shuttered; its reopening is the payoff
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1719,4 +1720,5 @@
 920	P63	b_roofjump		Event: Ruth jumps off the roof; the others watch from the edge
 920	P64	b_badge		Event: Ryu brings Ruth the visitor's badge from Overseer
 920	P65	b_trainrun		Event: The squad trains on the move without the battle suits
-920	P66	b_academyback		Event: The squad ends up at the Academy, shuttered and dusty
+920	P66	b_academyback		Event: Ruth has led the squad to the Academy, shuttered and dusty
+920	P67	b_academytrain		Event: The squad trains inside the shuttered Academy

@@ -10663,7 +10663,7 @@
 "code": "920-P66",
 "at": "T5.2020.057",
 "how": "order",
-"title": "The squad ends up at the Academy, shuttered and dusty",
+"title": "Ruth has led the squad to the Academy, shuttered and dusty",
 "why": "M9 6c",
 "by": [],
 "part": [],
@@ -10686,11 +10686,37 @@
 ]
 },
 {
+"code": "920-P67",
+"at": "T5.2020.058",
+"how": "order",
+"title": "The squad trains inside the shuttered Academy",
+"why": "M9 6d",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M9",
+"a": 6.04,
+"z": 6.04,
+"who": [
+"100-2",
+"100-19",
+"100-21",
+"100-16",
+"100-20"
+],
+"prop": "PROVISIONAL"
+}
+]
+},
+{
 "code": "920-P64",
 "at": "T5.2020.060",
 "how": "order",
 "title": "Ryu brings Ruth the visitor's badge from Overseer",
-"why": "M9 7: waiting at the Academy when they get there",
+"why": "M9 7: \"Afterward\", at the Academy door as they come out",
 "by": [],
 "part": [],
 "seen": [

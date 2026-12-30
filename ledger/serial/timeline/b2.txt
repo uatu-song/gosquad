@@ -122,9 +122,11 @@ e b_roofjump 2020.055 order | Ruth jumps off the roof; the others watch from the
  s M9:6-6 +ruth,tess,leah,ben,victor
 e b_trainrun 2020.056 order | The squad trains on the move without the battle suits | M9 6a and 6b; straight after the jump
  s M9:6a-6b +ruth,tess,leah,ben,victor
-e b_academyback 2020.057 order | The squad ends up at the Academy, shuttered and dusty | M9 6c
+e b_academyback 2020.057 order | Ruth has led the squad to the Academy, shuttered and dusty | M9 6c
  s M9:6c-6c +ruth,tess,leah,ben,victor
-e b_badge 2020.060 order | Ryu brings Ruth the visitor's badge from Overseer | M9 7: waiting at the Academy when they get there
+e b_academytrain 2020.058 order | The squad trains inside the shuttered Academy | M9 6d
+ s M9:6d-6d +ruth,tess,leah,ben,victor
+e b_badge 2020.060 order | Ryu brings Ruth the visitor's badge from Overseer | M9 7: "Afterward", at the Academy door as they come out
  s M9:7-7 +ruth,tess,leah,ben,victor
 day 2030 order | Ruth's first visit to CADENS | after M9; the day is not stated
 e b_ruthhired 2030.010 order | Bourn asks Ruth to look for whoever did it | M10 1 to 5

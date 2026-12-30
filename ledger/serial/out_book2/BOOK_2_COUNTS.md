@@ -1,9 +1,9 @@
 # Book 2 so far: beats and rulings, NOT finished pages
 
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
-- Beats ratified PROVISIONALLY: 32: move 8 (chapter not set) = 8, move 9 (chapter not set) = 10, move 10 (chapter not set) = 7, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
+- Beats ratified PROVISIONALLY: 33: move 8 (chapter not set) = 8, move 9 (chapter not set) = 11, move 10 (chapter not set) = 7, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 482 in force (301 for Book 2, 181 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 485 in force (304 for Book 2, 181 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -15,7 +15,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 5 | 17 | 2 |  |
-| 100-2 | Ruth Carter | 5 | 44 | 16 |  |
+| 100-2 | Ruth Carter | 5 | 45 | 16 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 30 | 113 | 4 |  |
@@ -239,7 +239,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 430-1 | The parkour school (the Academy) |  | 2 | 2 |  |
+| 430-1 | The parkour school (the Academy) |  | 5 | 3 |  |
 
 ## 440 Places: CADENS sites
 
@@ -268,7 +268,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 510-1 | The Go Squad | 13 | 64 | 7 |  |
+| 510-1 | The Go Squad | 13 | 65 | 8 |  |
 
 ## 520 Organizations: police, military, government
 
@@ -301,7 +301,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 620-1 | Parkour and freerunning | 2 | 11 | 5 |  |
+| 620-1 | Parkour and freerunning | 2 | 14 | 5 |  |
 | 620-4 | Hand to hand fighting | 2 |  |  |  |
 | 620-6 | Medicine | 1 |  |  |  |
 | 620-7 | Tactics and planning | 3 |  |  |  |
@@ -345,7 +345,7 @@
 | 710-26 | Victor and Leah | 4 | 6 |  |  |
 | 710-30 | Tess can't repeat the teleport |  | 1 |  |  |
 | 710-48 | Eighteen months to live |  | 1 |  |  |
-| 710-59 | The squad fights without powers | 1 |  | 7 |  |
+| 710-59 | The squad fights without powers | 1 |  | 8 |  |
 | 710-79 | The Seed has gone dormant |  | 2 |  |  |
 | 710-P1 | The march | 6 | 13 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 4 | 3 |  |  |
@@ -357,7 +357,7 @@
 | 710-P8 | The convention and Geneva's speech | 12 | 9 |  |  |
 | 710-P9 | Suspicion falls on Tess |  | 4 | 5 |  |
 | 710-P10 | The policeman's ball |  | 9 |  |  |
-| 710-P11 | The squad goes back to basics without powers |  | 2 | 7 |  |
+| 710-P11 | The squad goes back to basics without powers |  | 2 | 8 |  |
 | 710-P12 | Firas haunts Ruth |  | 1 | 1 |  |
 | 710-P13 | The second march and riot |  | 3 |  |  |
 | 710-P14 | Jericho's helpful act |  | 1 | 2 |  |
@@ -394,7 +394,8 @@
 | 710-P45 | Caledonia PD takes over the convention hall case |  |  | 3 |  |
 | 710-P48 | The "ingenue of an illusionist troupe" line | 1 | 1 |  |  |
 | 710-P49 | Ruth jumps off the roof |  |  | 2 |  |
-| 710-P50 | The squad trains without the battle suits |  | 1 | 4 |  |
+| 710-P50 | The squad trains without the battle suits |  | 1 | 5 |  |
+| 710-P51 | The Academy is shuttered; its reopening is the payoff |  | 2 | 2 |  |
 
 ## 720 Story: secrets
 
@@ -460,8 +461,8 @@
 | 810-16 | What if |  | 1 |  |  |
 | 810-17 | Both/and | 1 |  |  |  |
 | 810-19 | Power without oversight | 2 |  |  |  |
-| 810-P1 | Fear response: fight, flight or freeze as fuel | 11 | 4 | 2 |  |
-| 810-P2 | What makes for good leadership |  | 5 | 3 |  |
+| 810-P1 | Fear response: fight, flight or freeze as fuel | 11 | 4 | 3 |  |
+| 810-P2 | What makes for good leadership |  | 6 | 3 |  |
 
 ## 820 Craft: humor
 
@@ -493,7 +494,7 @@
 | 830-12 | Paradox | 1 |  | 1 |  |
 | 830-13 | Callback to an earlier page | 10 |  | 4 |  |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 12 |  | 5 |  |
-| 830-15 | Foreshadowing | 12 |  | 6 |  |
+| 830-15 | Foreshadowing | 12 |  | 7 |  |
 | 830-16 | Understatement | 1 |  |  |  |
 | 830-18 | Cliffhanger or closing hook | 11 |  | 4 |  |
 | 830-19 | Flashback or playback | 3 |  |  |  |
@@ -526,7 +527,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 910-1 | The story clock | 26 |  | 5 |  |
+| 910-1 | The story clock | 26 |  | 6 |  |
 
 ## 920 Time: events, in story order
 
@@ -599,7 +600,8 @@
 | 920-P63 | Event: Ruth jumps off the roof; the others watch from the edge |  |  | 1 |  |
 | 920-P64 | Event: Ryu brings Ruth the visitor's badge from Overseer |  |  | 1 |  |
 | 920-P65 | Event: The squad trains on the move without the battle suits |  |  | 1 |  |
-| 920-P66 | Event: The squad ends up at the Academy, shuttered and dusty |  |  | 1 |  |
+| 920-P66 | Event: Ruth has led the squad to the Academy, shuttered and dusty |  |  | 1 |  |
+| 920-P67 | Event: The squad trains inside the shuttered Academy |  |  | 1 |  |
 
 ## Rulings that name no one thing
 

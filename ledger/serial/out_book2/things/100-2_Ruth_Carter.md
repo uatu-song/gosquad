@@ -21,7 +21,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.b03.600.003 | debate 7 | Acts | won't sit until she has looked everyone over |  |
 | 100-2.2.b04.610.002 | treatment 6 | Used | asked and got "fine." |  |
 
-## Rulings (44)
+## Rulings (45)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -60,17 +60,18 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.033 | B-0356 | Ruled | Ruth makes the back-to-basics announcement to the squad while shucking off her battle suit, immediately followed by jumping off the side of a building. She performs an advanced parkour move that brings her safely to the landing. Which move is not yet picked. | The Go Squad, Parkour and freerunning |
 | 100-2.2.r00.900.034 | B-0357 | Ruled | After Ruth's announcement and jump, what the squad is doing is simply training: they need to sharpen their skills without the battle suits. The team smirk and are excited about the fun. Then a description of each of them doing cool parkour stuff. They end up back at the Parkour Academy, which is shuttered and dusty. | The Go Squad, The parkour school (the Academy), Parkour and freerunning, The squad's battle suits, The squad trains without the battle suits |
 | 100-2.2.r00.900.035 | B-0359 | Ruled | On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional. | The parkour school (the Academy), Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda |
-| 100-2.2.r00.900.036 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.037 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.038 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.039 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.040 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.041 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.042 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.043 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.044 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r00.900.036 | B-0362 | Ruled | Ruth leads the squad to the shuttered Parkour Academy to bring them back to their roots, and also to face their demons. It is her showing her leadership when all she is doing is what she feels is the right thing to do. They train there. | The Go Squad, The parkour school (the Academy), Parkour and freerunning, What makes for good leadership, The Academy is shuttered; its reopening is the payoff |
+| 100-2.2.r00.900.037 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.038 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.039 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.040 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.041 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.042 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.043 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.044 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.045 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (42)
+## Ratified PROVISIONALLY, expected to change, counted apart (46)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -101,18 +102,22 @@ Beats and rulings, not finished pages.
 | 100-2.2.v00.320.007 | PROVISIONAL move 9 6 | Parkour move | roll, standing | Roll (safety roll, dive roll) |
 | 100-2.2.v00.600.004 | PROVISIONAL move 9 6 | Acts | looks up at them, standing |  |
 | 100-2.2.v00.500.002 | PROVISIONAL move 9 6b | Relationship | he objects | Ben Bukowski |
+| 100-2.2.v00.240.001 | PROVISIONAL move 9 6c | Mind | it is the right thing to do |  |
+| 100-2.2.v00.400.005 | PROVISIONAL move 9 6c | Speaks | does not announce it as a decision |  |
 | 100-2.2.v00.500.003 | PROVISIONAL move 9 6c | Relationship | at her side from here on | Victor Hernandez |
-| 100-2.2.v00.800.004 | PROVISIONAL move 9 6c | Theme | Victor stands with her | What makes for good leadership |
-| 100-2.2.v00.600.005 | PROVISIONAL move 10 1 | Acts | walks in as a visitor |  |
+| 100-2.2.v00.600.005 | PROVISIONAL move 9 6c | Acts | has led the run here on purpose, back to their roots |  |
+| 100-2.2.v00.620.002 | PROVISIONAL move 9 6c | Knows | where the run was going |  |
+| 100-2.2.v00.800.004 | PROVISIONAL move 9 6c | Theme | leads by doing what she feels is right | What makes for good leadership |
+| 100-2.2.v00.600.006 | PROVISIONAL move 10 1 | Acts | walks in as a visitor |  |
 | 100-2.2.v00.500.004 | PROVISIONAL move 10 3 | Relationship |  | Director Harriet Bourn |
-| 100-2.2.v00.400.005 | PROVISIONAL move 10 4 | Speaks | asks what to look for |  |
-| 100-2.2.v00.400.006 | PROVISIONAL move 10 5 | Speaks | yes, too fast |  |
+| 100-2.2.v00.400.006 | PROVISIONAL move 10 4 | Speaks | asks what to look for |  |
+| 100-2.2.v00.400.007 | PROVISIONAL move 10 5 | Speaks | yes, too fast |  |
 | 100-2.2.v00.500.005 | PROVISIONAL move 10 5 | Relationship |  | Director Harriet Bourn |
-| 100-2.2.v00.600.006 | PROVISIONAL move 10 5 | Acts | decides alone |  |
+| 100-2.2.v00.600.007 | PROVISIONAL move 10 5 | Acts | decides alone |  |
 | 100-2.2.v00.800.005 | PROVISIONAL move 10 5 | Theme | made it alone | What makes for good leadership |
-| 100-2.2.v00.600.007 | PROVISIONAL move 10 7 | Acts | keeps walking |  |
+| 100-2.2.v00.600.008 | PROVISIONAL move 10 7 | Acts | keeps walking |  |
 | 100-2.2.v00.500.006 | PROVISIONAL move 11 1 | Relationship |  | Dr. Jericho |
-| 100-2.2.v00.400.007 | PROVISIONAL move 11 2 | Speaks | asks how a person gets into a sealed room and out |  |
+| 100-2.2.v00.400.008 | PROVISIONAL move 11 2 | Speaks | asks how a person gets into a sealed room and out |  |
 | 100-2.2.v00.500.007 | PROVISIONAL move 11 4 | Relationship | neither speaks | Tess Whitford |
-| 100-2.2.v00.620.002 | PROVISIONAL move 11 4 | Knows | does the arithmetic |  |
-| 100-2.2.v00.400.008 | PROVISIONAL move 11 6 | Speaks | tells them what the expert said, between landings |  |
+| 100-2.2.v00.620.003 | PROVISIONAL move 11 4 | Knows | does the arithmetic |  |
+| 100-2.2.v00.400.009 | PROVISIONAL move 11 6 | Speaks | tells them what the expert said, between landings |  |

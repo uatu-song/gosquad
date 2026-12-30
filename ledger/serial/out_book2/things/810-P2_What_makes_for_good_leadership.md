@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (5)
+## Rulings (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,11 +11,12 @@ Beats and rulings, not finished pages.
 | 810-P2.2.r00.900.003 | B-0118 | Ruled | Ruth steps up as leader but ultimately fails; the only thing that bails her out is a mistake by the enemy. The team still credits her for their success, and she doubts her leadership. | Ruth Carter |
 | 810-P2.2.r00.900.004 | B-0208 | Ruled | What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good. | Ruth Carter, Eidolon's fear amplification, The Go Squad, Eidolon |
 | 810-P2.2.r00.900.005 | B-0212 | Ruled | Ruth in Book 2: doubt, failure, and eventually perseverance. It is fine that she reads as lucky at the end; she fully embodies leadership in Book 3. | Ruth Carter |
+| 810-P2.2.r00.900.006 | B-0362 | Ruled | Ruth leads the squad to the shuttered Parkour Academy to bring them back to their roots, and also to face their demons. It is her showing her leadership when all she is doing is what she feels is the right thing to do. They train there. | Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, The Academy is shuttered; its reopening is the payoff |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-P2.2.v00.800.001 | PROVISIONAL move 9 5 | Theme | Ruth says it, then goes first | Ruth Carter |
-| 810-P2.2.v00.800.002 | PROVISIONAL move 9 6c | Theme | Victor stands with her | Ruth Carter |
+| 810-P2.2.v00.800.002 | PROVISIONAL move 9 6c | Theme | leads by doing what she feels is right | Ruth Carter |
 | 810-P2.2.v00.800.003 | PROVISIONAL move 10 5 | Theme | made it alone | Ruth Carter |

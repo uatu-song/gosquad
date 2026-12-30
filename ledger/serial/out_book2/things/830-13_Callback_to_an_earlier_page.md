@@ -24,4 +24,4 @@ Beats and rulings, not finished pages.
 | 830-13.2.v00.650.001 | PROVISIONAL move 8 2 | Occurs | The two cops who order from her every morning |  |
 | 830-13.2.v00.650.002 | PROVISIONAL move 9 2 | Occurs | Leah did it for me |  |
 | 830-13.2.v00.650.003 | PROVISIONAL move 9 5 | Occurs | what comes out is one of his |  |
-| 830-13.2.v00.650.004 | PROVISIONAL move 9 6c | Occurs | back at the Parkour Academy |  |
+| 830-13.2.v00.650.004 | PROVISIONAL move 9 6c | Occurs | to bring them back to their roots |  |

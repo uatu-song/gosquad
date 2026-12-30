@@ -87,7 +87,7 @@ Beats and rulings, not finished pages.
 | 100-66.2.v00.400.003 | PROVISIONAL move 8 7 | Speaks | no buttons |  |
 | 100-66.2.v00.210.001 | PROVISIONAL move 9 7 | Looks | awkward, out of place in the dust |  |
 | 100-66.2.v00.400.004 | PROVISIONAL move 9 7 | Speaks | Overseer wants Ahdia's physician to come in |  |
-| 100-66.2.v00.600.002 | PROVISIONAL move 9 7 | Acts | waits for them there |  |
+| 100-66.2.v00.600.002 | PROVISIONAL move 9 7 | Acts | is waiting when they come out |  |
 | 100-66.2.v00.600.003 | PROVISIONAL move 9 7 | Acts | holds out a badge |  |
 | 100-66.2.v00.860.002 | PROVISIONAL move 9 7 | Makes a joke | Ms. Bacchus's physician | Awkwardness |
 | 100-66.2.v00.600.004 | PROVISIONAL move 10 1 | Acts | walks her through three doors |  |

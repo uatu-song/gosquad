@@ -8,7 +8,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 26 | 8 |  | 34 |
-| PROVISIONAL |  | 13 |  |  | 13 |
+| PROVISIONAL |  | 14 |  |  | 14 |
 | PROPOSED |  |  |  |  | 0 |
 | ruling only |  |  | 3 | 16 | 19 |
 
@@ -1477,12 +1477,16 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M9 6a and 6b; straight after the jump
 - Shown: Book 2 move 9 6a-6b PROVISIONAL (Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, Ruth Carter)
 
-**T5.2020.057** The squad ends up at the Academy, shuttered and dusty (920-P66; before/after only; PROVISIONAL)
+**T5.2020.057** Ruth has led the squad to the Academy, shuttered and dusty (920-P66; before/after only; PROVISIONAL)
 - Placed by: M9 6c
 - Shown: Book 2 move 9 6c PROVISIONAL (Victor Hernandez, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski)
 
+**T5.2020.058** The squad trains inside the shuttered Academy (920-P67; before/after only; PROVISIONAL)
+- Placed by: M9 6d
+- Shown: Book 2 move 9 6d PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
+
 **T5.2020.060** Ryu brings Ruth the visitor's badge from Overseer (920-P64; before/after only; PROVISIONAL)
-- Placed by: M9 7: waiting at the Academy when they get there
+- Placed by: M9 7: "Afterward", at the Academy door as they come out
 - Shown: Book 2 move 9 7 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
 ## T5.2030 Ruth's first visit to CADENS
