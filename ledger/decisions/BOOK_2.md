@@ -1510,3 +1510,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** It all connects: right before the squad unmask, she (read as Tess, whose final act this is) motivates the team to come together, maybe while they are surrounded by a vicious mob. She brings everyone together.
 
 **Filed:** ARCS:CHR-TESS; amends B-0488
+
+## 2026-12-30: Right before the unmasking, Ruth brings the team together (B-0490)
+
+**Joe, verbatim:** "No, "she" refers to Ruth"
+
+**Ruled:** Correction of who 'she' is: right before the squad unmask, it is Ruth who motivates the team to come together, maybe while they are surrounded by a vicious mob. Ruth brings everyone together. (Tess's final act, coalescing the squad back together, stands separately as B-0488.)
+
+**Filed:** ARCS:CHR-RUTH; replaces B-0489
