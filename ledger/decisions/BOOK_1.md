@@ -1,0 +1,19 @@
+# Decisions: Book 1
+
+Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; earlier rulings are in `ledger/DECISIONS_LOG.md`.
+
+## 2026-12-29: Kain in Book 1 (B-0246)
+
+**Joe, verbatim:** "I mean, it's the best we have to work with and it's better than the counterproductive actions she seems to take. Yeah, Geneva died, her avatar she was going to use. So, she has to back the remaining horse. But she was aligned with Kain in book 1. He's been a puppet to her. I think a fix can extend into book 1. He's not a presidential candidate at all. That's a book 2 development. For book 1, he's just a diamond magnate who wants the hyper seed after he learns about it and about Dr. Jericho, the leading and only expert on the subject matter. The presidency only becomes a thing after Geneva gets assassinated. In book 1, the reason Bellatrix uses Kain is initially to gain the hyper seed for herself, and... fill in some suggestions to finish this thought."
+
+**Ruled:** In Book 1 Kain is not a presidential candidate at all. He is just a diamond magnate who wants the Hyper Seed after he learns about it and about Dr. Jericho, the leading and only expert on the subject. A fix for this can extend into Book 1 (pages not yet changed).
+
+**Filed:** ARCS:CHR-KAIN
+
+## 2026-12-29: Why Bellatrix uses Kain in Book 1 (B-0247)
+
+**Joe, verbatim:** "I mean, it's the best we have to work with and it's better than the counterproductive actions she seems to take. Yeah, Geneva died, her avatar she was going to use. So, she has to back the remaining horse. But she was aligned with Kain in book 1. He's been a puppet to her. I think a fix can extend into book 1. He's not a presidential candidate at all. That's a book 2 development. For book 1, he's just a diamond magnate who wants the hyper seed after he learns about it and about Dr. Jericho, the leading and only expert on the subject matter. The presidency only becomes a thing after Geneva gets assassinated. In book 1, the reason Bellatrix uses Kain is initially to gain the hyper seed for herself, and... fill in some suggestions to finish this thought."
+
+**Ruled:** In Book 1 Bellatrix uses Kain, her puppet, initially to gain the Hyper Seed for herself. The rest of the thought is open; Joe asked for suggestions.
+
+**Filed:** REL:CHR-BELLATRIX+CHR-KAIN, ARCS:CHR-BELLATRIX
