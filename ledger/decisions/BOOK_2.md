@@ -1206,3 +1206,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The arena parking structure gives space for three things in move 18: a rescue, a fight with the cops, and an opening for the protesters to make a run for it.
 
 **Filed:** book-level; amends B-0439
+
+## 2026-12-30: Move 18: the fight is Victor and Tess; Victor knocks out the cop who punched Leah (B-0441)
+
+**Joe, verbatim:** "Victor and Tess. There are only a handful of cops watching the detainees who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening before knocking him out."
+
+**Ruled:** The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.)
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-TESS, REL:CHR-LEAH+CHR-VICTOR; amends B-0440
