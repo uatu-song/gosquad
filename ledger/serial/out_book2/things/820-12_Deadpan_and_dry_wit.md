@@ -30,9 +30,3 @@ Beats and rulings, not finished pages.
 | 820-12.2.v00.650.001 | PROVISIONAL move 9 2 | Occurs | Leah did it for me | Victor Hernandez |
 | 820-12.2.v00.650.002 | PROVISIONAL move 9 6b | Occurs | a good way to break an ankle before anybody needs them | Ben Bukowski |
 | 820-12.2.v00.650.003 | PROVISIONAL move 10 3a | Occurs | And tell Ms. Whitford I say hello | Director Harriet Bourn |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 820-12.2.p00.650.001 | PROPOSED move 18 7 | Occurs | I'm not | Korede Owolowo |

@@ -30,9 +30,3 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 410-1.2.v00.610.001 | PROVISIONAL move 9 6b | Used | the city under them |  |
 | 410-1.2.v00.610.002 | PROVISIONAL move 10 1 | Used |  |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 410-1.2.p00.610.001 | PROPOSED move 18 2 | Used | phones across the city |  |

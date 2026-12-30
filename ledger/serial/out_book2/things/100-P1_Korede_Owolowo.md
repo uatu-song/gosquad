@@ -64,7 +64,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.b00.500.007 | move 15 7 | Relationship |  | Tess Whitford |
 | 100-P1.2.b00.600.017 | move 15 7 | Acts | ride home together | Tess Whitford |
 
-## Rulings (43)
+## Rulings (44)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -81,7 +81,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r01.900.011 | B-0101 | Ruled | Chapter 1 ends with Korede pulled out of the pile, disoriented, hearing someone yell "No better place!" | "No better place, no better time", The kettle and the pile |
 | 100-P1.2.r02.900.012 | B-0102 | Ruled | Chapter 2 opens with the answer, "no better time" (the squad's battle cry from Book 1), then goes straight into the team's coordination and powers in use: the myth coming to life in front of Korede's eyes. | The Go Squad, "No better place, no better time" |
 | 100-P1.2.r01.900.013 | B-0104 | Ruled | Chapters 1 and 2 as Joe laid them out (Korede and the march; the squad in action) together count as move 1 of Book 2's game. One move can span more than one chapter. | The Go Squad, The march |
-| 100-P1.2.r00.900.014 | B-0106 | Ruled | Korede's arc in Book 2 can ride the White d-pawn (d4 on move 1; captured on move 18). His part in the book can end when the pawn leaves the board; his other triplet pieces could extend it but need not. | Korede is taken out of the fight |
+| 100-P1.2.r00.900.014 | B-0106 | Ruled | Korede's arc in Book 2 can ride the White d-pawn (d4 on move 1; captured on move 18). His part in the book can end when the pawn leaves the board; his other triplet pieces could extend it but need not. | Korede's part in Book 2 ends after the ball |
 | 100-P1.2.r00.900.015 | B-0107, series | Ruled | Korede is a developing character, not the main one. He will eventually join the squad, but not in Book 2 and not in the book after it. | The Go Squad |
 | 100-P1.2.r00.900.016 | B-0108, series | Ruled | Korede discovers who the Go Squad are, at least who Tess is, when his sister Leta dies in Book 3. That is as far as his move toward the team goes in that book. In Book 2 he does not know. | The Go Squad, Tess Whitford, Leta Owolowo |
 | 100-P1.2.r00.900.017 | B-0110 | Ruled | Book 2 is built like its chapter 1: start, end, then the bridge. The ending is the same struggle Korede shows at the beginning (forced to act for justice), carried by Ahdia to the fullest and beyond: she becomes the benevolent dictator, using her powers for good in a way that is morally, ethically and philosophically dubious. | Ahdia Bacchus |
@@ -109,26 +109,6 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r00.900.039 | B-0396 | Ruled | Maintained: Leta and Korede do not know the Go Squad identities (Tess's included). Leta's motivation for the ball is to get intel that could be useful for the protest organizing. | Leta Owolowo, Tess Whitford, The Go Squad, The policeman's ball |
 | 100-P1.2.r00.900.040 | B-0398 | Ruled | At the ball Korede is challenged for being Black by the racist cops, in the form of benevolent racism: "So well-spoken." | THE POLICE, everything, The policeman's ball, The cops at the ball, Benevolent racism at the ball |
 | 100-P1.2.r00.900.041 | B-0399, series | Ruled | The benevolent racism at the ball is low-key character defining for Korede. He slowly gets radicalized, rendered complete when his sister (Leta) is killed. The ball is the slow simmer of rage he builds below the surface. | Leta Owolowo, The policeman's ball, Benevolent racism at the ball, Korede's slow radicalization |
-| 100-P1.2.r00.900.042 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
-| 100-P1.2.r00.900.043 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |
-
-## PROPOSED beats, not ratified, not in any total (16)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-P1.2.p00.500.001 | PROPOSED move 18 1 | Relationship |  | Leta Owolowo |
-| 100-P1.2.p00.600.001 | PROPOSED move 18 1 | Acts | cuts it together with what his breast pocket took at the ball, and posts it |  |
-| 100-P1.2.p00.620.001 | PROPOSED move 18 1 | Knows | her, as one of Tess's friends |  |
-| 100-P1.2.p00.800.001 | PROPOSED move 18 1 | Theme | he posts it | Choosing what to do with power |
-| 100-P1.2.p00.800.002 | PROPOSED move 18 2 | Theme | a kid with a phone | Ordinary people choosing to act |
-| 100-P1.2.p00.800.003 | PROPOSED move 18 3 | Theme | for one day he has done what the squad could not | Hope and what sustains it |
-| 100-P1.2.p00.610.001 | PROPOSED move 18 4 | Used | the boy |  |
-| 100-P1.2.p00.610.002 | PROPOSED move 18 5 | Used | named on air |  |
-| 100-P1.2.p00.800.004 | PROPOSED move 18 5 | Theme | his street on the screen | Surveillance and being watched |
-| 100-P1.2.p00.240.001 | PROPOSED move 18 6 | Mind | does not want to go |  |
-| 100-P1.2.p00.500.002 | PROPOSED move 18 6 | Relationship | she is not asking | Leta Owolowo |
-| 100-P1.2.p00.600.002 | PROPOSED move 18 6 | Acts | argues |  |
-| 100-P1.2.p00.400.001 | PROPOSED move 18 7 | Speaks | "I'm not." |  |
-| 100-P1.2.p00.500.003 | PROPOSED move 18 7 | Relationship |  | Tess Whitford |
-| 100-P1.2.p00.600.003 | PROPOSED move 18 7 | Acts | gets on the bus |  |
-| 100-P1.2.p00.860.001 | PROPOSED move 18 7 | Makes a joke | I'm not | Deadpan and dry wit |
+| 100-P1.2.r00.900.042 | B-0412 | Ruled | Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18. | The policeman's ball, Korede's part in Book 2 ends after the ball |
+| 100-P1.2.r00.900.043 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
+| 100-P1.2.r00.900.044 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |

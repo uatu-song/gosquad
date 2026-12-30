@@ -2049,6 +2049,7 @@ code	thing	concept	source	what	with	story time	tells of
 240-P1.2.b00.610.001	The bus home from the ball	Used	move 15 7			T5.2080.060	T5.2080.050 (920-P101)
 340-P7.2.b00.610.002	Victor's tux, lent to Korede	Used	move 15 7	the bow tie undone		T5.2080.060	T5.2080.050 (920-P101)
 720-1.2.b00.610.008	The Go Squad's identities are secret	Used	move 15 7	Korede does not know she is Go Squad		T5.2080.060	T5.2080.050 (920-P101)
+710-P73.2.b00.610.001	Korede's part in Book 2 ends after the ball	Used	move 15 7	his part in Book 2 ends here		T5.2080.060	T5.2080.050 (920-P101)
 830-4.2.b00.650.034	Irony (words or situation)	Occurs	move 15 7	says come to dinner		T5.2080.060	T5.2080.050 (920-P101)
 830-18.2.b00.650.013	Cliffhanger or closing hook	Occurs	move 15 7	Something that sounded like nonsense		T5.2080.060	T5.2080.050 (920-P101)
 920-P101.2.b00.660.001	Event: Tess listens at the window and does not understand what she hears	Told of	move 15 7		Korede Owolowo	T5.2080.060	T5.2080.050 (920-P101)
@@ -2521,8 +2522,8 @@ code	thing	concept	source	what	with	story time	tells of
 510-1.2.r01.900.018	The Go Squad	Ruled	B-0104	Chapters 1 and 2 as Joe laid them out (Korede and the march; the squad in action) together count as move 1 of Book 2's game. One move can span more than one chapter.	Korede Owolowo, The march		
 100-P1.2.r01.900.013	Korede Owolowo	Ruled	B-0104	Chapters 1 and 2 as Joe laid them out (Korede and the march; the squad in action) together count as move 1 of Book 2's game. One move can span more than one chapter.	The Go Squad, The march		
 710-P1.2.r01.900.009	The march	Ruled	B-0104	Chapters 1 and 2 as Joe laid them out (Korede and the march; the squad in action) together count as move 1 of Book 2's game. One move can span more than one chapter.	The Go Squad, Korede Owolowo		
-100-P1.2.r00.900.014	Korede Owolowo	Ruled	B-0106	Korede's arc in Book 2 can ride the White d-pawn (d4 on move 1; captured on move 18). His part in the book can end when the pawn leaves the board; his other triplet pieces could extend it but need not.	Korede is taken out of the fight		
-710-P73.2.r00.900.001	Korede is taken out of the fight	Ruled	B-0106	Korede's arc in Book 2 can ride the White d-pawn (d4 on move 1; captured on move 18). His part in the book can end when the pawn leaves the board; his other triplet pieces could extend it but need not.	Korede Owolowo		
+100-P1.2.r00.900.014	Korede Owolowo	Ruled	B-0106	Korede's arc in Book 2 can ride the White d-pawn (d4 on move 1; captured on move 18). His part in the book can end when the pawn leaves the board; his other triplet pieces could extend it but need not.	Korede's part in Book 2 ends after the ball		
+710-P73.2.r00.900.001	Korede's part in Book 2 ends after the ball	Ruled	B-0106	Korede's arc in Book 2 can ride the White d-pawn (d4 on move 1; captured on move 18). His part in the book can end when the pawn leaves the board; his other triplet pieces could extend it but need not.	Korede Owolowo		
 100-P1.2.r00.900.015	Korede Owolowo	Ruled	B-0107, series	Korede is a developing character, not the main one. He will eventually join the squad, but not in Book 2 and not in the book after it.	The Go Squad		
 510-1.2.r00.900.019	The Go Squad	Ruled	B-0107, series	Korede is a developing character, not the main one. He will eventually join the squad, but not in Book 2 and not in the book after it.	Korede Owolowo		
 100-P1.2.r00.900.016	Korede Owolowo	Ruled	B-0108, series	Korede discovers who the Go Squad are, at least who Tess is, when his sister Leta dies in Book 3. That is as far as his move toward the team goes in that book. In Book 2 he does not know.	The Go Squad, Tess Whitford, Leta Owolowo		
@@ -3523,6 +3524,10 @@ code	thing	concept	source	what	with	story time	tells of
 100-P8.2.r00.900.010	Officer Webb	Ruled	B-0411	Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her.	Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, The police station (desk, lobby, interview room, steps)		
 410-P4.2.r00.900.007	The police station (desk, lobby, interview room, steps)	Ruled	B-0411	Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her.	Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb		
 180-5.2.r00.900.013	Regular police officers	Ruled	B-0411	Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her.	Officer Webb		
+100-P1.2.r00.900.042	Korede Owolowo	Ruled	B-0412	Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18.	The policeman's ball, Korede's part in Book 2 ends after the ball		
+710-P10.2.r00.900.023	The policeman's ball	Ruled	B-0412	Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18.	Korede Owolowo, Korede's part in Book 2 ends after the ball		
+710-P73.2.r00.900.002	Korede's part in Book 2 ends after the ball	Ruled	B-0412	Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18.	Korede Owolowo, The policeman's ball		
+180-1.2.r00.900.054	THE POLICE, everything	Ruled	B-0412	Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18.	The policeman's ball		
 100-12.2.r00.900.063	Ahdia Bacchus	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	CR-7, Dr. Ryu Matsuda		
 230-4.2.r00.900.007	CR-7	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, Dr. Ryu Matsuda		
 100-66.2.r00.900.023	Dr. Ryu Matsuda	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, CR-7		
@@ -3536,7 +3541,7 @@ code	thing	concept	source	what	with	story time	tells of
 180-12.2.r00.900.013	Cosmic beings	Ruled	AR-0817, series	Returns as Geneva to remake the world for her children, and fails with each utopia.	Bellatrix		
 100-22.2.r00.900.018	Dr. Jericho	Ruled	AR-0818, series	Grand, self-serving ambition: to rule Earth, perhaps to usurp the Conclave.	The Conclave		
 530-P1.2.r00.900.001	The Conclave	Ruled	AR-0818, series	Grand, self-serving ambition: to rule Earth, perhaps to usurp the Conclave.	Dr. Jericho		
-100-P1.2.r00.900.042	Korede Owolowo	Ruled	AR-0821	Not on the Go Squad yet; barely present unless the plot turns on him.	The Go Squad		
+100-P1.2.r00.900.043	Korede Owolowo	Ruled	AR-0821	Not on the Go Squad yet; barely present unless the plot turns on him.	The Go Squad		
 510-1.2.r00.900.065	The Go Squad	Ruled	AR-0821	Not on the Go Squad yet; barely present unless the plot turns on him.	Korede Owolowo		
 100-P6.2.r00.900.037	Geneva Windrow	Ruled	CF-0737, series	A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27	Ahdia Bacchus		
 100-12.2.r00.900.065	Ahdia Bacchus	Ruled	CF-0737, series	A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27	Geneva Windrow		
@@ -3545,7 +3550,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-22.2.r00.900.020	Dr. Jericho	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	CADENS, FAERIS, THE POLICE, everything, Geneva Windrow		
 520-5.2.r00.900.021	CADENS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow		
 210-2.2.r00.900.009	FAERIS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow		
-180-1.2.r00.900.054	THE POLICE, everything	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, FAERIS, Geneva Windrow		
+180-1.2.r00.900.055	THE POLICE, everything	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, FAERIS, Geneva Windrow		
 100-P6.2.r00.900.038	Geneva Windrow	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, FAERIS, THE POLICE, everything		
 195-8.2.r00.900.014	Bellatrix	Ruled	CF-0755, series	A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima).	Naima Bacchus, The Conclave		
 100-11.2.r00.900.001	Naima Bacchus	Ruled	CF-0755, series	A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima).	Bellatrix, The Conclave		
@@ -3586,7 +3591,7 @@ code	thing	concept	source	what	with	story time	tells of
 210-5.2.r00.900.002	AR-Ryu	Ruled	CF-0769, series	His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies.	Ahdia Bacchus, Dr. Ryu Matsuda		
 100-12.2.r00.900.069	Ahdia Bacchus	Ruled	CF-0769, series	His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies.	AR-Ryu, Dr. Ryu Matsuda		
 100-66.2.r00.900.025	Dr. Ryu Matsuda	Ruled	CF-0769, series	His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies.	AR-Ryu, Ahdia Bacchus		
-100-P1.2.r00.900.043	Korede Owolowo	Ruled	CF-0770, series	Trains parkour with Ahdia at the opening of the later book, as peers.	Ahdia Bacchus, Parkour and freerunning		
+100-P1.2.r00.900.044	Korede Owolowo	Ruled	CF-0770, series	Trains parkour with Ahdia at the opening of the later book, as peers.	Ahdia Bacchus, Parkour and freerunning		
 100-12.2.r00.900.070	Ahdia Bacchus	Ruled	CF-0770, series	Trains parkour with Ahdia at the opening of the later book, as peers.	Korede Owolowo, Parkour and freerunning		
 620-1.2.r00.900.016	Parkour and freerunning	Ruled	CF-0770, series	Trains parkour with Ahdia at the opening of the later book, as peers.	Korede Owolowo, Ahdia Bacchus		
 100-10.2.r00.900.003	Faraz Bacchus	Ruled	CF-0771, series	Objected to Naima's return to Earth.	Naima Bacchus		
@@ -3608,7 +3613,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-22.2.r00.900.021	Dr. Jericho	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), CADENS, FAERIS, THE POLICE, everything, Geneva Windrow		
 520-5.2.r00.900.022	CADENS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow		
 210-2.2.r00.900.012	FAERIS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow		
-180-1.2.r00.900.055	THE POLICE, everything	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow		
+180-1.2.r00.900.056	THE POLICE, everything	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow		
 100-P6.2.r00.900.041	Geneva Windrow	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, THE POLICE, everything		
 610-5.2.r00.900.005	Translocation (FAERIS)	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	CADENS, FAERIS, Dr. Ryu Matsuda		
 520-5.2.r00.900.023	CADENS	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda		
@@ -3699,7 +3704,7 @@ code	thing	concept	source	what	with	story time	tells of
 180-12.2.r00.900.025	Cosmic beings	Ruled	OG-0015, series	Bellatrix wants the conditions for a Conclave to emerge on Earth.	Bellatrix		
 520-5.2.r00.900.025	CADENS	Ruled	OG-0016, series	Jericho becomes chief science officer.	Dr. Jericho, THE POLICE, everything		
 100-22.2.r00.900.023	Dr. Jericho	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, THE POLICE, everything		
-180-1.2.r00.900.056	THE POLICE, everything	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, Dr. Jericho		
+180-1.2.r00.900.057	THE POLICE, everything	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, Dr. Jericho		
 520-5.2.r00.900.026	CADENS	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	The Hyper Seed		
 320-5.2.r00.900.010	The Hyper Seed	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	CADENS		
 510-1.2.r00.900.067	The Go Squad	Ruled	OG-0018, series	Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware.	Ahdia Bacchus, The MCC		
@@ -4014,7 +4019,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-P7.2.r00.900.009	The shooter, no face shown	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, CADENS, FAERIS		
 710-P40.2.r00.900.002	Jericho ambition	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	CADENS, THE POLICE, everything		
 520-5.2.r00.900.031	CADENS	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, THE POLICE, everything		
-180-1.2.r00.900.057	THE POLICE, everything	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, CADENS		
+180-1.2.r00.900.058	THE POLICE, everything	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, CADENS		
 710-P41.2.r00.900.001	The Helminth	Ruled	T-0686, series	A living thing driven by instinct, not a mindless force and not a villain. Adjusts the profile's 'not a creature, a fundamental force' (7_characters/profiles/The_Helminth.md:3-18).			
 710-P41.2.r00.900.002	The Helminth	Ruled	T-0689, series	One creature. Overrules the profile's separate tardigrade agents (plan row T-0687).			
 710-P38.2.r00.900.009	Bellatrix returns as Geneva	Ruled	T-0691, series	What the utopia is for: raising Earth into a Conclave-like civilization. 'Maybe this is what Faraz wants to prevent' is a maybe.	Faraz Bacchus, The Conclave		
@@ -4035,11 +4040,11 @@ code	thing	concept	source	what	with	story time	tells of
 710-P40.2.r00.900.005	Jericho ambition	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Dr. Jericho, CADENS, THE POLICE, everything		
 100-22.2.r00.900.028	Dr. Jericho	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, CADENS, THE POLICE, everything		
 520-5.2.r00.900.032	CADENS	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, THE POLICE, everything		
-180-1.2.r00.900.058	THE POLICE, everything	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, CADENS		
+180-1.2.r00.900.059	THE POLICE, everything	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, CADENS		
 710-P40.2.r00.900.006	Jericho ambition	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Dr. Jericho, CADENS, THE POLICE, everything		
 100-22.2.r00.900.029	Dr. Jericho	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, CADENS, THE POLICE, everything		
 520-5.2.r00.900.033	CADENS	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, THE POLICE, everything		
-180-1.2.r00.900.059	THE POLICE, everything	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, CADENS		
+180-1.2.r00.900.060	THE POLICE, everything	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, CADENS		
 920-P24.2.r00.900.001	Event: Two superior beings are sent to Earth in human avatars	Ruled	Y-0068, series	Before the children are born: two superior beings are sent to Earth in human avatars		T0.0150.010	
 100-10.2.r00.900.020	Faraz Bacchus	Ruled	Y-0069, series	The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to	Naima Bacchus, Bellatrix, Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to	T0.0320.020	
 100-11.2.r00.900.016	Naima Bacchus	Ruled	Y-0069, series	The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to	Faraz Bacchus, Bellatrix, Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to	T0.0320.020	

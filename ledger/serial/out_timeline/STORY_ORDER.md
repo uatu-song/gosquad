@@ -9,7 +9,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 53 | 16 |  | 69 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  | 6 | 1 |  | 7 |
+| PROPOSED |  |  |  |  | 0 |
 | ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1678,7 +1678,6 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2100.010** The cops walk in on Leah, she turns on Webb, and they arrest her with no charge (920-P106; before/after only)
 - Placed by: M17 1 to 3
 - Shown: Book 2 move 17 1-3 (The cop waiting on his order who looks at Leah, The cop who complains about his overtime, The cops who arrest and book Leah, Leah Turner, Officer Webb)
-- Played back: Book 2 move 18 1 PROPOSED (Korede Owolowo, Leta Owolowo)
 
 **T5.2100.010~2100.040** Ahdia is not in her room (920-P111; somewhere between)
 - Placed by: M17 4: an empty bed; where she is and since when is not said
@@ -1700,36 +1699,6 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2100.040** Victor comes for Leah at the station (920-P110; before/after only)
 - Placed by: M17 6
 - Shown: Book 2 move 17 6 (Victor Hernandez, Leah Turner)
-
-## T5.2110 Korede hits back
-
-**T5.2110.010** Korede cuts the arrest and the ball together and posts it (920-P112; before/after only; PROPOSED)
-- Placed by: M18 1
-- Shown: Book 2 move 18 1 PROPOSED (Korede Owolowo, Leta Owolowo)
-
-**T5.2110.020** The video spreads (920-P113; before/after only; PROPOSED)
-- Placed by: M18 2
-- Shown: Book 2 move 18 2 PROPOSED (The cop who complains about his overtime)
-
-**T5.2110.030** Officers are on leave and Leta's march has its crowd back (920-P114; before/after only; PROPOSED)
-- Placed by: M18 3 "By morning"
-- Shown: Book 2 move 18 3 PROPOSED (The police spokesman reading a statement, The marchers)
-
-**T5.2110.030~2110.050** The chief watches Korede's video and knows who brought him to the ball (920-P115; somewhere between; PROPOSED)
-- Placed by: M18 4; when that day is not stated
-- Shown: Book 2 move 18 4 PROPOSED (Chief John Whitford)
-
-**T5.2110.050** Kain's side puts Korede's name and face on the air (920-P116; before/after only; PROPOSED)
-- Placed by: M18 5 "by evening"
-- Shown: Book 2 move 18 5 PROPOSED (The people outside Korede's building who are not marchers)
-
-**T5.2110.060** Leta packs Korede's bag and sends him out of the city (920-P117; before/after only; PROPOSED)
-- Placed by: M18 6 "tonight"
-- Shown: Book 2 move 18 6 PROPOSED (Leta Owolowo, Korede Owolowo)
-
-**T5.2110.070** Korede leaves on the bus (920-P118; before/after only; PROPOSED)
-- Placed by: M18 7
-- Shown: Book 2 move 18 7 PROPOSED (Tess Whitford, Korede Owolowo)
 
 ## T5.2900
 

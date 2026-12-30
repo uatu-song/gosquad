@@ -33,9 +33,3 @@ Beats and rulings, not finished pages.
 | 410-P4.2.v00.610.001 | PROVISIONAL move 8 8 | Used | interview room |  |
 | 410-P4.2.v00.610.002 | PROVISIONAL move 9 1 | Used | lobby |  |
 | 410-P4.2.v00.610.003 | PROVISIONAL move 9 3 | Used |  |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 410-P4.2.p00.610.001 | PROPOSED move 18 2 | Used | the desk ringing and ringing |  |

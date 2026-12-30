@@ -13,7 +13,7 @@ Beats and rulings, not finished pages.
 | 710-P10.2.b00.610.005 | move 15 1 | Used |  |  |
 | 710-P10.2.b00.610.006 | move 16 1 | Used |  |  |
 
-## Rulings (22)
+## Rulings (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -39,3 +39,4 @@ Beats and rulings, not finished pages.
 | 710-P10.2.r00.900.020 | B-0398 | Ruled | At the ball Korede is challenged for being Black by the racist cops, in the form of benevolent racism: "So well-spoken." | Korede Owolowo, THE POLICE, everything, The cops at the ball, Benevolent racism at the ball |
 | 710-P10.2.r00.900.021 | B-0399, series | Ruled | The benevolent racism at the ball is low-key character defining for Korede. He slowly gets radicalized, rendered complete when his sister (Leta) is killed. The ball is the slow simmer of rage he builds below the surface. | Korede Owolowo, Leta Owolowo, Benevolent racism at the ball, Korede's slow radicalization |
 | 710-P10.2.r00.900.022 | B-0404 | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Leah Turner |
+| 710-P10.2.r00.900.023 | B-0412 | Ruled | Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18. | Korede Owolowo, Korede's part in Book 2 ends after the ball |

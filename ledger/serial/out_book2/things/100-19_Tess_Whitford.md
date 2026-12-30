@@ -227,14 +227,3 @@ Beats and rulings, not finished pages.
 | 100-19.2.v00.500.003 | PROVISIONAL move 11 4 | Relationship | Ruth trusts her | Ruth Carter |
 | 100-19.2.v00.620.001 | PROVISIONAL move 11 4 | Knows | has heard all of it |  |
 | 100-19.2.v00.500.004 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | The Go Squad |
-
-## PROPOSED beats, not ratified, not in any total (6)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-19.2.p00.500.001 | PROPOSED move 18 4 | Relationship | he knows it was her | Chief John Whitford |
-| 100-19.2.p00.610.001 | PROPOSED move 18 4 | Used | who brought him |  |
-| 100-19.2.p00.400.001 | PROPOSED move 18 7 | Speaks | sorry she took him there |  |
-| 100-19.2.p00.500.002 | PROPOSED move 18 7 | Relationship |  | Korede Owolowo |
-| 100-19.2.p00.600.001 | PROPOSED move 18 7 | Acts | comes to see him off, as the chief's daughter and nothing else |  |
-| 100-19.2.p00.800.001 | PROPOSED move 18 7 | Theme | the chief's daughter and nothing else | Secrets and their cost |

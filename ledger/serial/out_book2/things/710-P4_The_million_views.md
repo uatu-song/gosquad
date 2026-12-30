@@ -17,9 +17,3 @@ Beats and rulings, not finished pages.
 | 710-P4.2.r02.900.002 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, "No better place, no better time", THE POLICE, everything, The kettle and the pile |
 | 710-P4.2.r03.900.003 | B-0234 | Ruled | Chapter 3 is a flashback that segues from the end of chapter 2 (Korede's million views). It is the one Firas flashback kept early (B-0214). | Firas Bacchus, Korede Owolowo |
 | 710-P4.2.r02.900.004 | B-0296 | Ruled | At the end of chapter 2 Korede can be showing Leta the views counter (a million views). | Korede Owolowo, Leta Owolowo |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 710-P4.2.p00.635.001 | PROPOSED move 18 2 | Setup returns | the same counter, faster |  |

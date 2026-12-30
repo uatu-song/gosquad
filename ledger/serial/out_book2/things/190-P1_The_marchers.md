@@ -29,9 +29,3 @@ Beats and rulings, not finished pages.
 | 190-P1.2.r03.900.007 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is arrested on nothing |
 | 190-P1.2.r01.900.008 | B-0299 | Ruled | During chapter 1 the marchers do a call and response: 'Say his name!' / 'Isaiah Bennett!' | Isaiah Bennett, The march |
 | 190-P1.2.r03.900.009 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, Ben Bukowski, THE POLICE, everything, The police station (desk, lobby, interview room, steps), Leah is arrested on nothing |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 190-P1.2.p00.600.001 | PROPOSED move 18 3 | Acts | come back, the crowd and then some |  |

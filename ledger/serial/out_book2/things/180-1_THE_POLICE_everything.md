@@ -46,7 +46,7 @@ Beats and rulings, not finished pages.
 | 180-1.2.b00.120.038 | move 17 2a | In this class |  | Officer Webb, Regular police officers |
 | 180-1.2.b00.120.039 | move 17 3 | In this class |  | Officer Webb, Police handcuffs, Regular police officers |
 
-## Rulings (59)
+## Rulings (60)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -103,12 +103,13 @@ Beats and rulings, not finished pages.
 | 180-1.2.r00.900.051 | B-0408, changed in part by B-0410 | Ruled | Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise). | Leah Turner, Victor Hernandez, Officer Webb, The kettle and the pile, The police station (desk, lobby, interview room, steps) |
 | 180-1.2.r00.900.052 | B-0410, holding idea | Ruled | Offered as a maybe: the cop who got reamed out for leaking info goes into the shop to harass Leah and brings a few friends; Webb is one of them. The cop talking to her says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and she can't help but react angrily at the cop who killed Bennett. It triggers Leah; they retaliate (the arrest). So Webb is back in the scene, but as one of the group, with no personal history with Leah. | Leah Turner, Officer Webb |
 | 180-1.2.r00.900.053 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, Officer Webb, The police station (desk, lobby, interview room, steps) |
-| 180-1.2.r00.900.054 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.055 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.056 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
-| 180-1.2.r00.900.057 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
-| 180-1.2.r00.900.058 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
-| 180-1.2.r00.900.059 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.054 | B-0412 | Ruled | Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18. | The policeman's ball |
+| 180-1.2.r00.900.055 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.056 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.057 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
+| 180-1.2.r00.900.058 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
+| 180-1.2.r00.900.059 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.060 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
@@ -117,10 +118,3 @@ Beats and rulings, not finished pages.
 | 180-1.2.v00.120.001 | PROVISIONAL move 10 4 | In this class |  | Chief John Whitford, Caledonia Police (CCPD), Whitford is on Kain's payroll |
 | 180-1.2.v00.120.002 | PROVISIONAL move 10 5 | In this class |  | Chief John Whitford |
 | 180-1.2.v00.120.003 | PROVISIONAL move 11 7 | In this class |  | Chief John Whitford |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 180-1.2.p00.120.001 | PROPOSED move 18 3 | In this class |  | Caledonia Police (CCPD) |
-| 180-1.2.p00.120.002 | PROPOSED move 18 4 | In this class |  | Chief John Whitford |

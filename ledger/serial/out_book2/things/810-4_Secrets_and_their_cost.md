@@ -40,9 +40,3 @@ Beats and rulings, not finished pages.
 | 810-4.2.v00.800.002 | PROVISIONAL move 9 7 | Theme | does not reveal herself to them | Director Harriet Bourn |
 | 810-4.2.v00.800.003 | PROVISIONAL move 9 9 | Theme | cannot ask her own floor | Director Harriet Bourn |
 | 810-4.2.v00.800.004 | PROVISIONAL move 10 3a | Theme | they think they are being sneaky | Ruth Carter, Tess Whitford |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 810-4.2.p00.800.001 | PROPOSED move 18 7 | Theme | the chief's daughter and nothing else | Tess Whitford |

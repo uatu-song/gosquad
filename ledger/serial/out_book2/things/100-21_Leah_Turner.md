@@ -146,9 +146,3 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.002 | PROVISIONAL move 9 6b | Parkour move | straight into a roll | Roll (safety roll, dive roll) |
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-21.2.p00.610.001 | PROPOSED move 18 1 | Used | one of Tess's friends to him |  |

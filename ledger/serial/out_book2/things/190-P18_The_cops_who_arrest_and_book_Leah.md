@@ -15,9 +15,3 @@ Beats and rulings, not finished pages.
 | 190-P18.2.b00.400.002 | move 17 3a | Speaks | things she could not name on a form |  |
 | 190-P18.2.b00.600.003 | move 17 3a | Acts | book her, slow, on purpose, and take turns |  |
 | 190-P18.2.b00.800.003 | move 17 3a | Theme | nothing she could name on a form | Institutions fail the people they serve |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 190-P18.2.p00.610.001 | PROPOSED move 18 3 | Used | on leave pending review |  |

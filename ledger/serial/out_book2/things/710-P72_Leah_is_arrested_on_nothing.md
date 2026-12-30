@@ -22,9 +22,3 @@ Beats and rulings, not finished pages.
 | 710-P72.2.r00.900.003 | B-0402, changed in part by B-0406 | Ruled | Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered. | Leah Turner, Officer Webb |
 | 710-P72.2.r00.900.004 | B-0406, changed in part by B-0407 | Ruled | Leah should be arrested after all, to show an overreach of the cops. (Reverses the 'arrested makes no sense' part of the earlier ruling; the harassment, the sexism and her being unable to fight back in public stand. Context: Joe noted that if she is not arrested she does not need a phone call.) | Leah Turner, THE POLICE, everything |
 | 710-P72.2.r00.900.005 | B-0407, changed in part by B-0408 | Ruled | The arrest: "You're under arrest." "For what?" "We'll figure that out." (Webb and Leah; no charge is named.) | Leah Turner, Officer Webb |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 710-P72.2.p00.610.001 | PROPOSED move 18 1 | Used | online already |  |

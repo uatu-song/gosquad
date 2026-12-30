@@ -52,9 +52,3 @@ Beats and rulings, not finished pages.
 | 820-1.2.v00.650.003 | PROVISIONAL move 9 6b | Occurs | a good way to break an ankle before anybody needs them (Deadpan and dry wit) | Ben Bukowski |
 | 820-1.2.v00.650.004 | PROVISIONAL move 10 3a | Occurs | And tell Ms. Whitford I say hello (Deadpan and dry wit) | Director Harriet Bourn |
 | 820-1.2.v00.650.005 | PROVISIONAL move 10 4 | Occurs | Federal partners thanked and shown the door (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 820-1.2.p00.650.001 | PROPOSED move 18 7 | Occurs | I'm not (Deadpan and dry wit) | Korede Owolowo |

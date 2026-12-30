@@ -91,9 +91,3 @@ Beats and rulings, not finished pages.
 | 100-23.2.v00.800.001 | PROVISIONAL move 9 3 | Theme | should be dead, asks for their vote | Impunity of the powerful |
 | 100-23.2.v00.400.002 | PROVISIONAL move 10 4 | Speaks | praises the chief by first name |  |
 | 100-23.2.v00.500.001 | PROVISIONAL move 10 4 | Relationship | first name | Chief John Whitford |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-23.2.p00.610.001 | PROPOSED move 18 5 | Used | his side answers |  |

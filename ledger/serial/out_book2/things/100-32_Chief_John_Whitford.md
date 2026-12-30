@@ -74,11 +74,3 @@ Beats and rulings, not finished pages.
 | 100-32.2.v00.500.002 | PROVISIONAL move 10 5 | Relationship | father and daughter | Tess Whitford |
 | 100-32.2.v00.610.001 | PROVISIONAL move 10 5 | Used | on TV |  |
 | 100-32.2.v00.610.002 | PROVISIONAL move 11 7 | Used | on TV |  |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-32.2.p00.500.001 | PROPOSED move 18 4 | Relationship | he knows it was her | Tess Whitford |
-| 100-32.2.p00.600.001 | PROPOSED move 18 4 | Acts | watches the video once at his desk, with no expression |  |
-| 100-32.2.p00.620.001 | PROPOSED move 18 4 | Knows | the ballroom, the boy, and who brought him |  |

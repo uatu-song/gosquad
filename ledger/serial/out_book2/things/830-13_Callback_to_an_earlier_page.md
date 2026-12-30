@@ -36,10 +36,3 @@ Beats and rulings, not finished pages.
 | 830-13.2.v00.650.005 | PROVISIONAL move 9 6d | Occurs | the whiteboard nobody could read |  |
 | 830-13.2.v00.650.006 | PROVISIONAL move 10 1 | Occurs | the one she shucked off on the roof |  |
 | 830-13.2.v00.650.007 | PROVISIONAL move 10 2 | Occurs | All three are named at Book 1 15:315 |  |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-13.2.p00.650.001 | PROPOSED move 18 1 | Occurs | a hand on his shoulder, "So well-spoken." |  |
-| 830-13.2.p00.650.002 | PROPOSED move 18 2 | Occurs | The same counter that ran in chapter 2 |  |

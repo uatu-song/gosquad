@@ -20,9 +20,3 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 520-1.2.v00.600.001 | PROVISIONAL move 10 4 | Acts | takes the hall and everything in it |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 520-1.2.p00.610.001 | PROPOSED move 18 3 | Used | under pressure |  |

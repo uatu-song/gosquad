@@ -16,9 +16,3 @@ Beats and rulings, not finished pages.
 | 100-P19.2.b00.800.001 | move 17 2 | Theme | sweetheart, and smile | Institutions fail the people they serve |
 | 100-P19.2.b00.400.003 | move 17 2a | Speaks | "Hey, Webb, get a load of this broad mouthing off." |  |
 | 100-P19.2.b00.610.002 | move 17 3 | Used | one of the group |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-P19.2.p00.600.001 | PROPOSED move 18 2 | Acts | watches himself say it |  |

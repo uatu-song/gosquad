@@ -164,9 +164,3 @@ Beats and rulings, not finished pages.
 | 510-1.2.v00.500.001 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | Tess Whitford |
 | 510-1.2.v00.600.006 | PROVISIONAL move 11 6 | Acts | treat Tess no differently, the same gaps beside her, the same ribbing |  |
 | 510-1.2.v00.800.006 | PROVISIONAL move 11 6 | Theme | they do not treat Tess any differently | Team and chosen family |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 510-1.2.p00.610.001 | PROPOSED move 18 3 | Used | what they could not do |  |
