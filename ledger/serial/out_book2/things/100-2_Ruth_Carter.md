@@ -97,7 +97,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.600.022 | move 20 10 | Acts | says their names into the room |  |
 | 100-2.2.b00.800.004 | move 20 10 | Theme | nobody is there | Depression and isolation |
 
-## Rulings (107)
+## Rulings (108)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -198,16 +198,17 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.095 | B-0511, series | Ruled | A step further than detection (B-0478): with its field adaptive abilities FAERIS can prevent, not neutralize, Eidolon from infecting someone it protects. Joe notes field adaptive abilities are the magic wand so far. Two uses: it keeps the heroes unimpaired in that moment, and it makes Tess realize how she failed Ruth (SETUP: Tess takes her drone off Ruth at move 19; PAYOFF: Tess's realization). | Tess Whitford, Eidolon, Translocation (FAERIS), FAERIS, FAERIS's field adaptive abilities (limited range) |
 | 100-2.2.r19.900.096 | B-0512 | Ruled | Tess's line to her drone at move 19 is Joe's, replacing Claude's ('She's fine. It's one night.'): "She'll be fine, we'll be right back, we have to [whatever reason she feels compelled to peel away]". The bracket is his placeholder; the reason is not written. SETUP for Tess realizing she failed Ruth (B-0511). | Tess Whitford, FAERIS, Tess's own FAERIS drone |
 | 100-2.2.r20.900.097 | B-0513 | Ruled | Move 20 (Eidolon takes Ruth inside CADENS; ten shots) is ratified as laid out. Ryu's and Ruth's lines there are Joe's to give when it is time. Claude's holding picks inside stay marked. | CADENS, Dr. Ryu Matsuda, Eidolon |
-| 100-2.2.r19.900.098 | B-0514 | Ruled | Claude's shot at the end of move 19 (the drone heads back toward CADENS before Tess tells it to and leaves her behind) is taken back: it complicates things unnecessarily. Instead the drone teleports Tess somewhere on her order and stays with her. So it is with Tess, not Ruth, through move 20, and with her at move 21. | Tess Whitford, Translocation (FAERIS), CADENS |
-| 100-2.2.r00.900.099 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.100 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.101 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.102 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.103 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.104 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.105 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.106 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.107 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r19.900.098 | B-0514, changed in part by B-0515 | Ruled | Claude's shot at the end of move 19 (the drone heads back toward CADENS before Tess tells it to and leaves her behind) is taken back: it complicates things unnecessarily. Instead the drone teleports Tess somewhere on her order and stays with her. So it is with Tess, not Ruth, through move 20, and with her at move 21. | Tess Whitford, Translocation (FAERIS), CADENS |
+| 100-2.2.r19.900.099 | B-0515 | Ruled | Joe repeated his instruction after Claude applied it only to the end of the move. Read now as covering the whole move: the drone never goes off without Tess. On the rooftop across from CADENS, on her order, it teleports her with it to where she needs to be; at the end it teleports her out again. Which 'her' he means (Tess or Ruth) was asked. | Tess Whitford, CADENS |
+| 100-2.2.r00.900.100 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.101 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.102 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.103 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.104 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.105 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.106 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.107 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.108 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (71)
 

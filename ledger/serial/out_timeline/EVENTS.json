@@ -12425,7 +12425,7 @@
 "code": "920-P147",
 "at": "T5.2100.150",
 "how": "order",
-"title": "Tess sends her FAERIS off Ruth to follow Kain",
+"title": "Tess and her FAERIS teleport away from CADENS to follow Kain, and leave Ruth unwatched",
 "why": "M19 3 and 4",
 "by": [],
 "part": [],
@@ -12460,9 +12460,9 @@
 "a": 5,
 "z": 5,
 "who": [
+"100-19",
 "100-23",
-"100-32",
-"100-19"
+"100-32"
 ],
 "prop": ""
 },

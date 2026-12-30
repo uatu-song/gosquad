@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (14)
+## In the ratified shots (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,11 +12,12 @@ Beats and rulings, not finished pages.
 | 210-P1.2.b00.610.003 | move 18 6 | Used | close round the three of them |  |
 | 210-P1.2.b00.610.004 | move 19 3 | Used | at her shoulder, where it has hung for weeks whenever Ruth is inside |  |
 | 210-P1.2.b00.310.001 | move 19 4 | Ability limit | goes anywhere, but these work only within a range, so following Kain leaves Ruth without comms | FAERIS's field adaptive abilities (limited range) |
-| 210-P1.2.b00.600.001 | move 19 4 | Acts | does not go, turns back toward the building, then goes |  |
+| 210-P1.2.b00.600.001 | move 19 4 | Acts | does not go, turns back toward the building, then teleports her away with it |  |
 | 210-P1.2.b00.300.002 | move 19 5 | Uses ability | unseen above the lights | Stealth and disappearing |
-| 210-P1.2.b00.600.002 | move 19 5 | Acts | paces them above the lights, unseen |  |
+| 210-P1.2.b00.600.002 | move 19 5 | Acts | arrive together on the roofline opposite | Tess Whitford |
+| 210-P1.2.b00.600.003 | move 19 5 | Acts | paces them above the lights, unseen |  |
 | 210-P1.2.b00.500.001 | move 19 12 | Relationship | it goes where she says and stays with her | Tess Whitford |
-| 210-P1.2.b00.600.003 | move 19 12 | Acts | teleports her out and stays with her |  |
+| 210-P1.2.b00.600.004 | move 19 12 | Acts | teleports her out and stays with her |  |
 | 210-P1.2.b00.610.005 | move 20 3 | Used | not there, nothing rides over her shoulder |  |
 | 210-P1.2.b00.610.006 | move 20 5 | Used | her way out, and gone |  |
 | 210-P1.2.b00.610.007 | move 20 8 | Used | asked about |  |

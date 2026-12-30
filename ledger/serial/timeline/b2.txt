@@ -281,7 +281,7 @@ e b_legmonths 2100.130 order | Ruth tells Leah months; Ahdia comes out of her ro
  s M18:7-7 +tess,victor
 e b_ruthleaves 2100.140 order | Ruth finishes mending Leah and goes to CADENS alone | M19 1 and 2; read as the same night because M18 7 and M19 1 show the same mending
  s M19:1-2
-e b_droneoff 2100.150 order | Tess sends her FAERIS off Ruth to follow Kain | M19 3 and 4
+e b_droneoff 2100.150 order | Tess and her FAERIS teleport away from CADENS to follow Kain, and leave Ruth unwatched | M19 3 and 4
  s M19:3-4
 e b_garage 2100.160 order | Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones | M19 5, 7 and 8; cut against the lab; "tomorrow" fits the podium of M18 8
  s M19:5-5

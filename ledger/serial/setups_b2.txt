@@ -82,7 +82,7 @@ N Two payoffs, kept apart: Tess brings the squad back, Ruth rallies them right b
 J B-0457 "The scene needs her to abandon Ruth or leave Ruth unprotected, right?"
 J B-0472 "Tess finally gets her head right to appear and save them"
 S M13:5 Tess does not celebrate
-S* M19:4 does not look at the building again
+S* M19:4 Nothing is left watching the building
 P* B-0472 Tess finally gets her head right, appears, saves them
 N The save has no beat.
 = faeriswatch

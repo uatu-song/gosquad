@@ -1770,13 +1770,13 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M19 1 and 2; read as the same night because M18 7 and M19 1 show the same mending
 - Shown: Book 2 move 19 1-2 (Ruth Carter, Leah Turner, Tess Whitford)
 
-**T5.2100.150** Tess sends her FAERIS off Ruth to follow Kain (920-P147; before/after only)
+**T5.2100.150** Tess and her FAERIS teleport away from CADENS to follow Kain, and leave Ruth unwatched (920-P147; before/after only)
 - Placed by: M19 3 and 4
 - Shown: Book 2 move 19 3-4 (Ruth Carter, Tess Whitford)
 
 **T5.2100.160** Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones (920-P148; before/after only)
 - Placed by: M19 5, 7 and 8; cut against the lab; "tomorrow" fits the podium of M18 8
-- Shown: Book 2 move 19 5 (Harding Kain, Chief John Whitford, Tess Whitford); Book 2 move 19 7-8 (Harding Kain, Tess Whitford, Chief John Whitford)
+- Shown: Book 2 move 19 5 (Tess Whitford, Harding Kain, Chief John Whitford); Book 2 move 19 7-8 (Harding Kain, Tess Whitford, Chief John Whitford)
 
 **T5.2100.165** Jericho names Eidolon to Ruth (920-P149; before/after only)
 - Placed by: M19 6 and 9 to 11; the first time anyone in the story is told its name; cut against the garage

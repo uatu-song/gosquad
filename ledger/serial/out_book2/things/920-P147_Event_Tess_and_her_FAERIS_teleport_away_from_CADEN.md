@@ -1,4 +1,4 @@
-# 920-P147 Event: Tess sends her FAERIS off Ruth to follow Kain: Book 2 so far
+# 920-P147 Event: Tess and her FAERIS teleport away from CADENS to follow Kain, and leave Ruth unwatched: Book 2 so far
 
 Beats and rulings, not finished pages.
 

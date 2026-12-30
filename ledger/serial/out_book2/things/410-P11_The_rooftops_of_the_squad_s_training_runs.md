@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Beats and rulings, not finished pages.
 | 410-P11.2.b00.610.002 | move 12 4 | Used |  |  |
 | 410-P11.2.b00.610.003 | move 13 2 | Used |  |  |
 | 410-P11.2.b00.610.004 | move 19 3 | Used | a rooftop across from CADENS |  |
+| 410-P11.2.b00.610.005 | move 19 4 | Used | the rooftop left empty, nothing watching the building |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

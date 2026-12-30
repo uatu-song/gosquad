@@ -6,5 +6,5 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P148.2.b00.650.001 | move 19 5 | Occurs |  | Harding Kain, Chief John Whitford, Tess Whitford |
+| 920-P148.2.b00.650.001 | move 19 5 | Occurs |  | Tess Whitford, Harding Kain, Chief John Whitford |
 | 920-P148.2.b00.650.002 | move 19 7 | Occurs | 7 to 8 | Harding Kain, Tess Whitford, Chief John Whitford |
