@@ -4,11 +4,11 @@ Abilities: powers. Named code in the ledgers: MEC-TIME-POWER, THR-AHDIA-LEARNING
 
 | Concept | Book 1 count |
 |---|---|
-| 200 Fact | 11 |
-| 300 Uses ability | 36 |
+| 200 Fact | 13 |
+| 300 Uses ability | 37 |
 | 310 Ability limit | 41 |
 | 600 Acts | 4 |
-| 610 Used | 36 |
+| 610 Used | 41 |
 | 620 Knows | 2 |
 | 630 Setup | 2 |
 | 800 Theme | 1 |
@@ -24,10 +24,12 @@ Abilities: powers. Named code in the ledgers: MEC-TIME-POWER, THR-AHDIA-LEARNING
 | 610-1.1.14b.200.005 | 14b:23 | nothing on Earth moves but her |  |
 | 610-1.1.14b.200.006 | 14b:41 | objects moved in the freeze show no travel |  |
 | 610-1.1.15.200.007 | 15:221 | it runs in frozen time |  |
-| 610-1.1.15.200.008 | 15:273 | cold flows from her center |  |
-| 610-1.1.19.200.009 | 19:5 | water and light freeze |  |
-| 610-1.1.19.200.010 | 19:17 | six-meter field with a visible seam |  |
-| 610-1.1.19.200.011 | 19:23 | slowed, not stopped, a punch would take a week |  |
+| 610-1.1.15.200.008 | 15:237 |  |  |
+| 610-1.1.15.200.009 | 15:263 |  |  |
+| 610-1.1.15.200.010 | 15:273 | cold flows from her center |  |
+| 610-1.1.19.200.011 | 19:5 | water and light freeze |  |
+| 610-1.1.19.200.012 | 19:17 | six-meter field with a visible seam |  |
+| 610-1.1.19.200.013 | 19:23 | slowed, not stopped, a punch would take a week |  |
 
 ## 300 Uses ability
 
@@ -57,18 +59,19 @@ Abilities: powers. Named code in the ledgers: MEC-TIME-POWER, THR-AHDIA-LEARNING
 | 610-1.1.14b.300.022 | 14b:123 | six hours across the sites | Ahdia Bacchus |
 | 610-1.1.14b.300.023 | 14b:143 |  | Ahdia Bacchus |
 | 610-1.1.14b.300.024 | 14b:163 |  | Ahdia Bacchus |
-| 610-1.1.15.300.025 | 15:215 |  | Ahdia Bacchus |
-| 610-1.1.15.300.026 | 15:233 | releases | Ahdia Bacchus |
-| 610-1.1.15.300.027 | 15:273 | halts the pendulum and timer at 00:03.87 | Ahdia Bacchus |
-| 610-1.1.19.300.028 | 19:7 |  | Ahdia Bacchus |
-| 610-1.1.19.300.029 | 19:21 | the field moves with her | Ahdia Bacchus |
-| 610-1.1.19.300.030 | 19:45 | moves Ruth ten feet | Ahdia Bacchus |
-| 610-1.1.24.300.031 | 24:9 | the street rewinds with her pulse | Ahdia Bacchus |
-| 610-1.1.26.300.032 | 26:59 | freeze | Ahdia Bacchus |
-| 610-1.1.26.300.033 | 26:73 | freeze | Ahdia Bacchus |
-| 610-1.1.26.300.034 | 26:83 | freeze | Ahdia Bacchus |
-| 610-1.1.26.300.035 | 26:169 | changes in no time | Ahdia Bacchus |
-| 610-1.1.29.300.036 | 29:65 | a blue shell holds the edge | Ahdia Bacchus |
+| 610-1.1.15.300.025 | 15:213 |  |  |
+| 610-1.1.15.300.026 | 15:215 |  | Ahdia Bacchus |
+| 610-1.1.15.300.027 | 15:233 | releases | Ahdia Bacchus |
+| 610-1.1.15.300.028 | 15:273 | halts the pendulum and timer at 00:03.87 | Ahdia Bacchus |
+| 610-1.1.19.300.029 | 19:7 |  | Ahdia Bacchus |
+| 610-1.1.19.300.030 | 19:21 | the field moves with her | Ahdia Bacchus |
+| 610-1.1.19.300.031 | 19:45 | moves Ruth ten feet | Ahdia Bacchus |
+| 610-1.1.24.300.032 | 24:9 | the street rewinds with her pulse | Ahdia Bacchus |
+| 610-1.1.26.300.033 | 26:59 | freeze | Ahdia Bacchus |
+| 610-1.1.26.300.034 | 26:73 | freeze | Ahdia Bacchus |
+| 610-1.1.26.300.035 | 26:83 | freeze | Ahdia Bacchus |
+| 610-1.1.26.300.036 | 26:169 | changes in no time | Ahdia Bacchus |
+| 610-1.1.29.300.037 | 29:65 | a blue shell holds the edge | Ahdia Bacchus |
 
 ## 310 Ability limit
 
@@ -147,24 +150,29 @@ Abilities: powers. Named code in the ledgers: MEC-TIME-POWER, THR-AHDIA-LEARNING
 | 610-1.1.14b.610.016 | 14b:63 |  |  |
 | 610-1.1.14b.610.017 | 14b:93 |  |  |
 | 610-1.1.14b.610.018 | 14b:151 |  |  |
-| 610-1.1.15.610.019 | 15:63 |  |  |
-| 610-1.1.15.610.020 | 15:77 |  |  |
-| 610-1.1.15.610.021 | 15:81 |  |  |
-| 610-1.1.15.610.022 | 15:229 |  |  |
-| 610-1.1.15.610.023 | 15:253 |  |  |
-| 610-1.1.15.610.024 | 15:267 |  |  |
-| 610-1.1.16.610.025 | 16:115 |  |  |
-| 610-1.1.19.610.026 | 19:3 | the whistle stops mid-sound |  |
-| 610-1.1.19.610.027 | 19:47 | released |  |
-| 610-1.1.20.610.028 | 20:95 |  |  |
-| 610-1.1.23.610.029 | 23:107 |  |  |
-| 610-1.1.23.610.030 | 23:169 |  |  |
-| 610-1.1.24.610.031 | 24:91 |  |  |
-| 610-1.1.25.610.032 | 25:69 |  |  |
-| 610-1.1.26.610.033 | 26:63 | moves them a few degrees | Ahdia Bacchus |
-| 610-1.1.26.610.034 | 26:171 |  |  |
-| 610-1.1.30.610.035 | 30:23 |  |  |
-| 610-1.1.30.610.036 | 30:281 |  |  |
+| 610-1.1.15.610.019 | 15:29 |  |  |
+| 610-1.1.15.610.020 | 15:63 |  |  |
+| 610-1.1.15.610.021 | 15:77 |  |  |
+| 610-1.1.15.610.022 | 15:81 |  |  |
+| 610-1.1.15.610.023 | 15:229 |  |  |
+| 610-1.1.15.610.024 | 15:253 |  |  |
+| 610-1.1.15.610.025 | 15:267 |  |  |
+| 610-1.1.15.610.026 | 15:271 |  |  |
+| 610-1.1.16.610.027 | 16:115 |  |  |
+| 610-1.1.19.610.028 | 19:3 | the whistle stops mid-sound |  |
+| 610-1.1.19.610.029 | 19:37 |  |  |
+| 610-1.1.19.610.030 | 19:47 | released |  |
+| 610-1.1.20.610.031 | 20:95 |  |  |
+| 610-1.1.20.610.032 | 20:227 |  |  |
+| 610-1.1.23.610.033 | 23:107 |  |  |
+| 610-1.1.23.610.034 | 23:169 |  |  |
+| 610-1.1.24.610.035 | 24:91 |  |  |
+| 610-1.1.25.610.036 | 25:27 |  |  |
+| 610-1.1.25.610.037 | 25:69 |  |  |
+| 610-1.1.26.610.038 | 26:63 | moves them a few degrees | Ahdia Bacchus |
+| 610-1.1.26.610.039 | 26:171 |  |  |
+| 610-1.1.30.610.040 | 30:23 |  |  |
+| 610-1.1.30.610.041 | 30:281 |  |  |
 
 ## 620 Knows
 

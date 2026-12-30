@@ -4,12 +4,12 @@ Places: city and public. Named code in the ledgers: LOC-MUSEUM.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 7 |
+| 110 Named | 6 |
 | 610 Used | 3 |
 
 ## 110 Named
 
-5:14, 5:32, 17:173, 21:15, 21:147, 21:255, 23:67
+5:14, 17:173, 21:15, 21:147, 21:255, 23:67
 
 ## 610 Used
 

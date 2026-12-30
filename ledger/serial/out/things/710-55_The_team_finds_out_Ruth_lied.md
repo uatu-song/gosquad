@@ -5,7 +5,7 @@ Story: setups and payoffs. Named code in the ledgers: THR-TEAM-TRUST-IN-RUTH, SE
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 1 |
-| 610 Used | 1 |
+| 610 Used | 4 |
 | 640 Payoff | 2 |
 
 ## 600 Acts
@@ -18,7 +18,10 @@ Story: setups and payoffs. Named code in the ledgers: THR-TEAM-TRUST-IN-RUTH, SE
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-55.1.26.610.001 | 26:29 | won't look at Ruth | The Go Squad |
+| 710-55.1.25.610.001 | 25:47 |  |  |
+| 710-55.1.25.610.002 | 25:51 |  |  |
+| 710-55.1.26.610.003 | 26:29 | won't look at Ruth | The Go Squad |
+| 710-55.1.30.610.004 | 30:217 |  |  |
 
 ## 640 Payoff
 

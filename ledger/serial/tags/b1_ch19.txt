@@ -124,3 +124,14 @@
 157 obschair use
 21 docks use the dock edge
 113 docks use
+21 powercost use
+37 timepower use
+61 forceamp use
+63 squad use the team
+65 unpowered use
+143 powercost fact; biodecline fact
+161 forceamp use
+167 squad use the team
+173 biodecline use
+not 111 windbreaker
+not 179 isotopes

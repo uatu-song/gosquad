@@ -1,6 +1,6 @@
 # key|shelf|name|older codex code|names it goes by
 firas|100|Firas Bacchus|CHR-FIRAS|Firas/Rogue leader/Rogue
-ruth|100|Ruth Carter|CHR-RUTH|Ruth/Nightingale/Gale/Dr. Carter
+ruth|100|Ruth Carter|CHR-RUTH|Ruth/Nightingale/Gale/Dr. Carter/Carter
 carl|100|Carl Tucker|CHR-CARL-TUCKER|Carl Tucker
 influencer|100|The influencer who named the Go Squad||
 mugwoman|100|The mugged woman||

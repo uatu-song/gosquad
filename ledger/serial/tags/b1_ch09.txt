@@ -110,3 +110,8 @@ say 80 vanmom
 13 overpolicing use police looting pharmacies
 55 dinnerwear use blood on her clothes
 80 minivan use
+16 kaincampaign use "potential sitting President of the United States"
+49 secretid use turns away so they can't see her
+not 21 skimask
+not 62 guardradio
+not 68 guardradio

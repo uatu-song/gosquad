@@ -98,3 +98,6 @@
 5 kevlar use
 14 grandave use
 32 kaincampaign use
+47 squad use his team
+not 32 museum
+not 42 isotopes

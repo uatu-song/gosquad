@@ -173,3 +173,19 @@
 81 patrolroof use where Ruth stands
 93 patrolroof use
 167 acadroof use remembered
+159 biodecline fact
+169 powercost use
+201 powercost use; seedspread fact half her life force replaced
+229 squad use his team
+135 powercost use
+151 powercost use
+221 joincadens use
+223 joincadens use
+227 joincadens use
+229 bigmission setup
+231 joincadens use
+233 joincadens use
+235 joincadens use; bigmission setup
+not 59 c_guards
+not 61 pharmacy
+161 powercost use

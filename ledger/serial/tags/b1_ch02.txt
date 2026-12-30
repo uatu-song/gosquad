@@ -125,3 +125,6 @@ say 71 naima,faraz
 8 usa use
 75 tent use
 93 parentsgear use setting up camp
+not 65 c_guards
+not 71 c_guards
+not 65 prophets

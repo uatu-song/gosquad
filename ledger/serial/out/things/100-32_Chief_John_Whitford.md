@@ -12,7 +12,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 400 Speaks | 35 |
 | 500 Relationship | 10 |
 | 600 Acts | 21 |
-| 610 Used | 6 |
+| 610 Used | 8 |
 | 620 Knows | 6 |
 | 630 Setup | 1 |
 | 800 Theme | 4 |
@@ -145,12 +145,14 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-32.1.14b.610.001 | 14b:225 | escalating | Harding Kain |
-| 100-32.1.17.610.002 | 17:15 |  | The CLASSIFIED folder |
-| 100-32.1.17.610.003 | 17:81 |  | The VULNERABILITIES document |
-| 100-32.1.17.610.004 | 17:131 | barely touched | Whitford's scotch |
-| 100-32.1.30.610.005 | 30:161 |  |  |
-| 100-32.1.30.610.006 | 30:163 |  |  |
+| 100-32.1.12.610.001 | 12:63 | the Police Chief's daughter |  |
+| 100-32.1.12.610.002 | 12:77 | "the Caledonia Police Chief" |  |
+| 100-32.1.14b.610.003 | 14b:225 | escalating | Harding Kain |
+| 100-32.1.17.610.004 | 17:15 |  | The CLASSIFIED folder |
+| 100-32.1.17.610.005 | 17:81 |  | The VULNERABILITIES document |
+| 100-32.1.17.610.006 | 17:131 | barely touched | Whitford's scotch |
+| 100-32.1.30.610.007 | 30:161 | "the Police Chief" |  |
+| 100-32.1.30.610.008 | 30:163 |  |  |
 
 ## 620 Knows
 

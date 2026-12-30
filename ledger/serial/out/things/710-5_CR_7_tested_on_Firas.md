@@ -5,6 +5,7 @@ Story: setups and payoffs.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 4 |
+| 610 Used | 1 |
 | 630 Setup | 6 |
 
 ## 600 Acts
@@ -15,6 +16,12 @@ Story: setups and payoffs.
 | 710-5.1.04.600.002 | 4:7 | documenting | Ruth Carter |
 | 710-5.1.04.600.003 | 4:21 |  | Ruth Carter |
 | 710-5.1.04.600.004 | 4:34 | proof of concept | Ruth Carter |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-5.1.03.610.001 | 3:60 |  |  |
 
 ## 630 Setup
 

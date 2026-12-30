@@ -92,7 +92,7 @@ say 427 -
 175 leah,ruth bond holding them together
 177 leah,ruth bond thanks her; ruth act organized the chain
 179 ruth act
-181 ruth act; ruth,ordinary theme argues the world doesn't need them; quitfight setup; stealth use
+181 ruth act; ruth,ordinary theme argues the world doesn't need them; quitfight setup; parkour use
 183 ruth,grief theme can't say his name
 185 ruth,firas bond; ruth,grief theme; firasgone use; clock when yesterday
 187 ruth feel holds level
@@ -229,7 +229,6 @@ say 427 -
 23 timepower use
 181 pajamas use
 229 autoinj use
-253 temporalistlore use
 281 timepower use
 293 ccpd use
 313 ccpd use; coldwar use
@@ -287,3 +286,9 @@ not 181 pajamas
 245 kaincampaign use
 349 cornerstore use the roof across from it
 371 kaincampaign use
+19 biodecline use
+217 liebroken use
+291 powersingularity use
+373 ccpd use "our law enforcement"
+161 whitford use "the Police Chief"
+not 125 c_guards

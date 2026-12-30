@@ -102,3 +102,5 @@ say 56 tess,victor,leah
 26 crate use Ruth looks over it
 33 bacchushome use the hallway and her bedroom
 36 kitchen_dream use
+not 64 c_guards
+not 65 c_guards

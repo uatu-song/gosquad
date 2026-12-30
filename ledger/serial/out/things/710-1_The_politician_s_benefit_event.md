@@ -4,7 +4,14 @@ Story: setups and payoffs.
 
 | Concept | Book 1 count |
 |---|---|
+| 610 Used | 1 |
 | 630 Setup | 2 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-1.1.01.610.001 | 1:34 |  |  |
 
 ## 630 Setup
 

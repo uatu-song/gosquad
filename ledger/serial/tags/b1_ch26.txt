@@ -42,7 +42,7 @@
 81 kain act orders him to stop
 83 ahdia,timepower able freeze
 85 ahdia,philipsgun use empties it; ahdia act; ahdia,timepower act lets go
-87 philipsgun use clicks empty; gunsfail use
+87 philipsgun use clicks empty
 89 philips feel bewildered
 91 ahdia body gives out
 93 ahdia body gray vision, on her knees, no air; mainstreet use
@@ -125,3 +125,5 @@
 175 fireescape use
 3 gown use
 29 bank use
+61 powercost use
+131 firasrecovery use

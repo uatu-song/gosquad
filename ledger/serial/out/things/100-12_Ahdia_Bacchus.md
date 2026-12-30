@@ -14,7 +14,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 300 Uses ability | 71 |
 | 310 Ability limit | 7 |
 | 320 Parkour move | 10 |
-| 330 Hand-to-hand move | 11 |
+| 330 Hand-to-hand move | 12 |
 | 400 Speaks | 344 |
 | 500 Relationship | 197 |
 | 600 Acts | 259 |
@@ -730,7 +730,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.26.330.008 | 26:63 | turned Edgar’s hip | Touch placed in frozen time |
 | 100-12.1.26.330.009 | 26:63 | Philips she barely touched | Touch placed in frozen time |
 | 100-12.1.26.330.010 | 26:85 | worked his fingers open | Disarm |
-| 100-12.1.29.330.011 | 29:33 | She shoved | Shove |
+| 100-12.1.26.330.011 | 26:115 | braced both feet against the thumb and shoved | Shove |
+| 100-12.1.29.330.012 | 29:33 | She shoved | Shove |
 
 ## 400 Speaks
 

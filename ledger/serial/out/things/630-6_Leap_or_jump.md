@@ -4,7 +4,7 @@ Abilities: parkour and freerunning moves.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 17 |
+| 650 Occurs | 18 |
 
 ## 650 Occurs
 
@@ -19,11 +19,12 @@ Abilities: parkour and freerunning moves.
 | 630-6.1.10.650.007 | 10:48 | prepared to leap off the train | Victor Hernandez |
 | 630-6.1.11.650.008 | 11:9 | pushed herself up and over | Leah Turner |
 | 630-6.1.12.650.009 | 12:1 | jumped where he stood | Ben Bukowski |
-| 630-6.1.16.650.010 | 16:15 | jumped off the vault with her eyes shut | Tess Whitford |
-| 630-6.1.16.650.011 | 16:23 | jumped for a ceiling | Ben Bukowski |
-| 630-6.1.16.650.012 | 16:29 | He rose past the rafters | Ben Bukowski |
-| 630-6.1.16.650.013 | 16:41 | came through a second-story window | Ben Bukowski |
-| 630-6.1.16.650.014 | 16:41 | then went up into rafters | Ben Bukowski |
-| 630-6.1.16.650.015 | 16:139 | Ben came through the window | Ben Bukowski |
-| 630-6.1.22.650.016 | 22:47 | came off the bookcase into two men | Leah Turner |
-| 630-6.1.22.650.017 | 22:47 | over the desk from six feet in the air | Leah Turner |
+| 630-6.1.12.650.010 | 12:7 | on one particular jump | Ben Bukowski |
+| 630-6.1.16.650.011 | 16:15 | jumped off the vault with her eyes shut | Tess Whitford |
+| 630-6.1.16.650.012 | 16:23 | jumped for a ceiling | Ben Bukowski |
+| 630-6.1.16.650.013 | 16:29 | He rose past the rafters | Ben Bukowski |
+| 630-6.1.16.650.014 | 16:41 | came through a second-story window | Ben Bukowski |
+| 630-6.1.16.650.015 | 16:41 | then went up into rafters | Ben Bukowski |
+| 630-6.1.16.650.016 | 16:139 | Ben came through the window | Ben Bukowski |
+| 630-6.1.22.650.017 | 22:47 | came off the bookcase into two men | Leah Turner |
+| 630-6.1.22.650.018 | 22:47 | over the desk from six feet in the air | Leah Turner |

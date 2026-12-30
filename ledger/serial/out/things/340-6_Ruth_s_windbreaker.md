@@ -4,12 +4,12 @@ Props: clothing and worn items. Named code in the ledgers: ITM-RUTH-NORTH-FACE-W
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 3 |
+| 110 Named | 2 |
 | 220 Wears | 2 |
 
 ## 110 Named
 
-6:10, 6:18, 19:111
+6:10, 6:18
 
 ## 220 Wears
 

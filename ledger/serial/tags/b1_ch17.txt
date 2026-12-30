@@ -209,3 +209,10 @@
 209 artifacts23 use
 249 kainoffice use
 281 kaincampaign use
+137 squad use the team
+139 squad use the team
+163 kainwealth use
+209 artifacts23 use
+229 tankstrength setup
+245 squad use her team
+271 kainhunt use

@@ -8,7 +8,7 @@ Abilities: trained skills.
 | 200 Fact | 1 |
 | 300 Uses ability | 31 |
 | 310 Ability limit | 1 |
-| 610 Used | 3 |
+| 610 Used | 4 |
 
 ## 110 Named
 
@@ -69,3 +69,4 @@ Abilities: trained skills.
 | 620-1.1.03.610.001 | 3:43 |  |  |
 | 620-1.1.06.610.002 | 6:8 |  | Firas Bacchus |
 | 620-1.1.11.610.003 | 11:8 | "there was always an out" | Leah Turner |
+| 620-1.1.30.610.004 | 30:181 |  |  |

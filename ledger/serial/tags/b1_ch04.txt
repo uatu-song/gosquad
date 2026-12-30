@@ -95,3 +95,6 @@ say 67 ruth
 48 brokenbottle use Firas blocks it with his hand
 53 picnic use; subwaysand use
 66 cat act got down from a telephone pole; telepole use; fireescape use
+62 secretid use
+25 firasrecovery fact
+34 firasrecovery use

@@ -65,3 +65,9 @@ say 93 -
 57 godzilla use
 9 firasbandage use
 87 gown use blood on it
+27 timepower use
+47 liebroken use
+51 liebroken use
+65 secretid use; ahdiahelped use
+71 biodecline use
+73 secretid use; ahdiahelped use

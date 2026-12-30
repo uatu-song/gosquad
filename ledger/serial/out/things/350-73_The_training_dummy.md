@@ -4,12 +4,12 @@ Props: personal and household. Named code in the ledgers: ITM-ACADEMY-TRAINING-D
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 2 |
+| 110 Named | 1 |
 | 610 Used | 1 |
 
 ## 110 Named
 
-16:49, 20:127
+16:49
 
 ## 610 Used
 

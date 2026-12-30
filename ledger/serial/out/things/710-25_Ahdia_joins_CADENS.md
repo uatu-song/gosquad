@@ -5,7 +5,7 @@ Story: setups and payoffs. Named code in the ledgers: THR-AHDIA-AND-CADENS.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 1 |
-| 610 Used | 1 |
+| 610 Used | 7 |
 | 630 Setup | 4 |
 | 640 Payoff | 2 |
 
@@ -19,7 +19,13 @@ Story: setups and payoffs. Named code in the ledgers: THR-AHDIA-AND-CADENS.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-25.1.15.610.001 | 15:1 |  |  |
+| 710-25.1.14b.610.001 | 14b:221 |  |  |
+| 710-25.1.14b.610.002 | 14b:223 |  |  |
+| 710-25.1.14b.610.003 | 14b:227 |  |  |
+| 710-25.1.14b.610.004 | 14b:231 |  |  |
+| 710-25.1.14b.610.005 | 14b:233 |  |  |
+| 710-25.1.14b.610.006 | 14b:235 |  |  |
+| 710-25.1.15.610.007 | 15:1 |  |  |
 
 ## 630 Setup
 

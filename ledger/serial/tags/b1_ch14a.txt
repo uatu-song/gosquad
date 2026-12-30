@@ -73,7 +73,6 @@
 5 drone use
 45 coffeecups use
 47 coffeecups use
-97 lifeforce use
 # third pass: small props, places and real-world references
 33 startrek use
 49 conftable use

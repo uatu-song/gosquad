@@ -223,3 +223,14 @@
 215 ryuglasses use
 233 ryuglasses use
 333 livefeeds use the surveillance footage
+15 squad use parkour vigilantes
+29 timepower use
+91 biodecline use
+111 biodecline use markers
+123 powercost use
+213 timepower able
+237 timepower fact
+263 timepower fact
+271 timepower use
+275 smallfield use
+not 5 c_hired

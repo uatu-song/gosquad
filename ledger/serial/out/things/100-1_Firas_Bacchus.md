@@ -13,7 +13,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 240 Mind | 53 |
 | 300 Uses ability | 20 |
 | 310 Ability limit | 2 |
-| 320 Parkour move | 22 |
+| 320 Parkour move | 23 |
 | 330 Hand-to-hand move | 6 |
 | 400 Speaks | 116 |
 | 500 Relationship | 131 |
@@ -299,15 +299,16 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-1.1.01.320.011 | 1:39 | sprinted to where the crime | Sprint or running line |
 | 100-1.1.01.320.012 | 1:56 | dashed down the alleyway | Sprint or running line |
 | 100-1.1.01.320.013 | 1:56 | dove behind a nearby dumpster | Dive |
-| 100-1.1.02.320.014 | 2:82 | take off like a shot | Sprint or running line |
-| 100-1.1.02.320.015 | 2:89 | he was off like a bolt | Sprint or running line |
-| 100-1.1.05.320.016 | 5:24 | hopped on the back | Leap or jump |
-| 100-1.1.05.320.017 | 5:36 | booking it across this narrow catwalk | Sprint or running line |
-| 100-1.1.05.320.018 | 5:36 | I kash vaulted over some crates | Kash vault |
-| 100-1.1.05.320.019 | 5:36 | rolled into a room | Roll (safety roll, dive roll) |
-| 100-1.1.05.320.020 | 5:36 | did a wall run | Wall run |
-| 100-1.1.05.320.021 | 5:36 | climbed out | Climb |
-| 100-1.1.05.320.022 | 5:36 | I pop vaulted over him | Pop vault |
+| 100-1.1.02.320.014 | 2:30 | sprinted back to the clearing first | Sprint or running line |
+| 100-1.1.02.320.015 | 2:82 | take off like a shot | Sprint or running line |
+| 100-1.1.02.320.016 | 2:89 | he was off like a bolt | Sprint or running line |
+| 100-1.1.05.320.017 | 5:24 | hopped on the back | Leap or jump |
+| 100-1.1.05.320.018 | 5:36 | booking it across this narrow catwalk | Sprint or running line |
+| 100-1.1.05.320.019 | 5:36 | I kash vaulted over some crates | Kash vault |
+| 100-1.1.05.320.020 | 5:36 | rolled into a room | Roll (safety roll, dive roll) |
+| 100-1.1.05.320.021 | 5:36 | did a wall run | Wall run |
+| 100-1.1.05.320.022 | 5:36 | climbed out | Climb |
+| 100-1.1.05.320.023 | 5:36 | I pop vaulted over him | Pop vault |
 
 ## 330 Hand-to-hand move
 

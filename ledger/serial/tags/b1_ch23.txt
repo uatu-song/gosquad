@@ -152,3 +152,11 @@ say 213 tech2
 1 loadingdock use
 65 heart use
 213 cases4 use the suits
+17 forceamp use; ahdiahelped use
+21 ahdiahelped use
+79 squad use her team
+87 tankstrength use
+113 firasrecovery use
+211 warrant use
+227 warrant use
+237 unpowered use

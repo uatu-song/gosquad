@@ -205,3 +205,14 @@ not 159 smoke1
 217 moffice use
 273 laptops3 use
 287 moffice use
+15 unpowered use
+27 kaincampaign use donors at the gala
+77 jericho_rescue use
+153 kainhunt use
+183 jericho_rescue use no Jericho
+241 heart use
+263 jericho_rescue pay
+267 kainhunt use
+275 jericho_rescue use
+15 firasrecovery use
+255 kainhunt use "The artifact from the museum"

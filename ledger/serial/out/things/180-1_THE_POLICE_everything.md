@@ -4,12 +4,12 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 102 |
-| 120 In this class | 242 |
+| 110 Named | 101 |
+| 120 In this class | 244 |
 
 ## 110 Named
 
-1:9, 1:17, 1:18, 5:58, 8:36, 9:10, 9:11, 9:13, 9:17, 9:23, 9:59, 9:64, 9:66, 9:77, 9:81, 10:6, 10:11, 10:13, 10:14, 10:15, 10:18, 10:20, 10:23, 10:24, 10:25, 10:26, 10:27, 10:28, 10:31, 10:50, 10:53, 10:54, 10:55, 10:60, 11:8, 11:10, 11:14, 11:15, 11:16, 11:17, 11:21, 11:22, 11:28, 11:29, 11:31, 11:32, 11:38, 11:39, 11:42, 11:43, 11:44, 11:45, 11:46, 11:47, 11:49, 11:50, 11:52, 12:13, 12:23, 12:43, 12:63, 12:77, 13:201, 13:247, 14a:15, 14a:53, 14b:113, 14b:119, 14b:121, 14b:229, 15:5, 16:9, 16:41, 16:53, 16:67, 16:83, 16:139, 16:141, 17:67, 18:7, 18:63, 18:65, 18:93, 18:111, 19:107, 21:5, 21:75, 21:77, 21:125, 21:271, 22:177, 23:87, 23:201, 24:163, 26:7, 27:45, 30:125, 30:151, 30:161, 30:293, 30:313, 30:337
+1:9, 1:17, 5:58, 8:36, 9:10, 9:11, 9:13, 9:17, 9:23, 9:59, 9:64, 9:66, 9:77, 9:81, 10:6, 10:11, 10:13, 10:14, 10:15, 10:18, 10:20, 10:23, 10:24, 10:25, 10:26, 10:27, 10:28, 10:31, 10:50, 10:53, 10:54, 10:55, 10:60, 11:8, 11:10, 11:14, 11:15, 11:16, 11:17, 11:21, 11:22, 11:28, 11:29, 11:31, 11:32, 11:38, 11:39, 11:42, 11:43, 11:44, 11:45, 11:46, 11:47, 11:49, 11:50, 11:52, 12:13, 12:23, 12:43, 12:63, 12:77, 13:201, 13:247, 14a:15, 14a:53, 14b:113, 14b:119, 14b:121, 14b:229, 15:5, 16:9, 16:41, 16:53, 16:67, 16:83, 16:139, 16:141, 17:67, 18:7, 18:63, 18:65, 18:93, 18:111, 19:107, 21:5, 21:75, 21:77, 21:125, 21:271, 22:177, 23:87, 23:201, 24:163, 26:7, 27:45, 30:125, 30:151, 30:161, 30:293, 30:313, 30:337
 
 ## 120 In this class
 
@@ -20,48 +20,48 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.01.120.003 | 1:11 |  | Caledonia Police (CCPD) |
 | 180-1.1.01.120.004 | 1:16 |  | Caledonia Police (CCPD) |
 | 180-1.1.01.120.005 | 1:17 |  | Police scanner |
-| 180-1.1.01.120.006 | 1:18 |  |  |
-| 180-1.1.01.120.007 | 1:22 |  | Police scanner |
-| 180-1.1.05.120.008 | 5:58 |  |  |
-| 180-1.1.08.120.009 | 8:36 |  | Caledonia Police (CCPD) |
-| 180-1.1.09.120.010 | 9:10 |  | Caledonia Police (CCPD) |
-| 180-1.1.09.120.011 | 9:11 |  | Caledonia Police (CCPD), Chief John Whitford, How Caledonia is policed |
-| 180-1.1.09.120.012 | 9:13 |  | Caledonia Police (CCPD), How Caledonia is policed |
-| 180-1.1.09.120.013 | 9:15 |  | Caledonia Police (CCPD), Chief John Whitford, How Caledonia is policed |
-| 180-1.1.09.120.014 | 9:17 |  | Caledonia Police (CCPD) |
-| 180-1.1.09.120.015 | 9:23 |  |  |
-| 180-1.1.09.120.016 | 9:59 |  |  |
-| 180-1.1.09.120.017 | 9:60 |  | The squad car |
-| 180-1.1.09.120.018 | 9:64 |  | How Caledonia is policed, Regular police officers |
-| 180-1.1.09.120.019 | 9:65 |  | Regular police officers |
-| 180-1.1.09.120.020 | 9:66 |  | The two officers' pistols, The minivan officers' flashlights, Regular police officers |
-| 180-1.1.09.120.021 | 9:70 |  | Regular police officers |
-| 180-1.1.09.120.022 | 9:72 |  | Regular police officers |
-| 180-1.1.09.120.023 | 9:74 |  | Regular police officers |
-| 180-1.1.09.120.024 | 9:76 |  | Regular police officers |
-| 180-1.1.09.120.025 | 9:77 |  | Regular police officers |
-| 180-1.1.09.120.026 | 9:79 |  | Regular police officers |
-| 180-1.1.09.120.027 | 9:81 |  | Caledonia Police (CCPD), The two officers' pistols, Regular police officers |
-| 180-1.1.10.120.028 | 10:6 |  | Regular police officers |
-| 180-1.1.10.120.029 | 10:7 |  | The two officers' pistols, Regular police officers |
-| 180-1.1.10.120.030 | 10:11 |  | Regular police officers |
-| 180-1.1.10.120.031 | 10:13 |  |  |
-| 180-1.1.10.120.032 | 10:14 |  | Regular police officers |
-| 180-1.1.10.120.033 | 10:15 |  | Caledonia Police (CCPD), Regular police officers |
-| 180-1.1.10.120.034 | 10:18 |  | Caledonia Police (CCPD), The two officers' pistols, The minivan officers' flashlights, Regular police officers |
-| 180-1.1.10.120.035 | 10:20 |  | Caledonia Police (CCPD), Police handcuffs, Regular police officers |
-| 180-1.1.10.120.036 | 10:23 |  |  |
-| 180-1.1.10.120.037 | 10:24 |  | The two officers' pistols, Regular police officers |
-| 180-1.1.10.120.038 | 10:25 |  | Regular police officers |
-| 180-1.1.10.120.039 | 10:26 |  | Regular police officers |
-| 180-1.1.10.120.040 | 10:27 |  | Police handcuffs, Regular police officers |
-| 180-1.1.10.120.041 | 10:28 |  | Police helicopter |
-| 180-1.1.10.120.042 | 10:29 |  | Police helicopter |
-| 180-1.1.10.120.043 | 10:31 |  | Police megaphones, Police helicopter |
-| 180-1.1.10.120.044 | 10:34 |  | Police helicopter |
-| 180-1.1.10.120.045 | 10:35 |  | Police helicopter |
-| 180-1.1.10.120.046 | 10:38 |  | Police helicopter |
-| 180-1.1.10.120.047 | 10:39 |  | Police dogs |
+| 180-1.1.01.120.006 | 1:22 |  | Police scanner |
+| 180-1.1.05.120.007 | 5:58 |  |  |
+| 180-1.1.08.120.008 | 8:36 |  | Caledonia Police (CCPD) |
+| 180-1.1.09.120.009 | 9:10 |  | Caledonia Police (CCPD) |
+| 180-1.1.09.120.010 | 9:11 |  | Caledonia Police (CCPD), Chief John Whitford, How Caledonia is policed |
+| 180-1.1.09.120.011 | 9:13 |  | Caledonia Police (CCPD), How Caledonia is policed |
+| 180-1.1.09.120.012 | 9:15 |  | Caledonia Police (CCPD), Chief John Whitford, How Caledonia is policed |
+| 180-1.1.09.120.013 | 9:17 |  | Caledonia Police (CCPD) |
+| 180-1.1.09.120.014 | 9:23 |  |  |
+| 180-1.1.09.120.015 | 9:59 |  |  |
+| 180-1.1.09.120.016 | 9:60 |  | The squad car |
+| 180-1.1.09.120.017 | 9:64 |  | How Caledonia is policed, Regular police officers |
+| 180-1.1.09.120.018 | 9:65 |  | Regular police officers |
+| 180-1.1.09.120.019 | 9:66 |  | The two officers' pistols, The minivan officers' flashlights, Regular police officers |
+| 180-1.1.09.120.020 | 9:70 |  | Regular police officers |
+| 180-1.1.09.120.021 | 9:72 |  | Regular police officers |
+| 180-1.1.09.120.022 | 9:74 |  | Regular police officers |
+| 180-1.1.09.120.023 | 9:76 |  | Regular police officers |
+| 180-1.1.09.120.024 | 9:77 |  | Regular police officers |
+| 180-1.1.09.120.025 | 9:79 |  | Regular police officers |
+| 180-1.1.09.120.026 | 9:81 |  | Caledonia Police (CCPD), The two officers' pistols, Regular police officers |
+| 180-1.1.10.120.027 | 10:6 |  | Regular police officers |
+| 180-1.1.10.120.028 | 10:7 |  | The two officers' pistols, Regular police officers |
+| 180-1.1.10.120.029 | 10:11 |  | Regular police officers |
+| 180-1.1.10.120.030 | 10:13 |  |  |
+| 180-1.1.10.120.031 | 10:14 |  | Regular police officers |
+| 180-1.1.10.120.032 | 10:15 |  | Caledonia Police (CCPD), Regular police officers |
+| 180-1.1.10.120.033 | 10:18 |  | Caledonia Police (CCPD), The two officers' pistols, The minivan officers' flashlights, Regular police officers |
+| 180-1.1.10.120.034 | 10:20 |  | Caledonia Police (CCPD), Police handcuffs, Regular police officers |
+| 180-1.1.10.120.035 | 10:23 |  |  |
+| 180-1.1.10.120.036 | 10:24 |  | The two officers' pistols, Regular police officers |
+| 180-1.1.10.120.037 | 10:25 |  | Regular police officers |
+| 180-1.1.10.120.038 | 10:26 |  | Regular police officers |
+| 180-1.1.10.120.039 | 10:27 |  | Police handcuffs, Regular police officers |
+| 180-1.1.10.120.040 | 10:28 |  | Police helicopter |
+| 180-1.1.10.120.041 | 10:29 |  | Police helicopter |
+| 180-1.1.10.120.042 | 10:31 |  | Police megaphones, Police helicopter |
+| 180-1.1.10.120.043 | 10:34 |  | Police helicopter |
+| 180-1.1.10.120.044 | 10:35 |  | Police helicopter |
+| 180-1.1.10.120.045 | 10:38 |  | Police helicopter |
+| 180-1.1.10.120.046 | 10:39 |  | Police dogs |
+| 180-1.1.10.120.047 | 10:44 |  | Caledonia Police (CCPD) |
 | 180-1.1.10.120.048 | 10:50 |  |  |
 | 180-1.1.10.120.049 | 10:51 |  | Police helicopter |
 | 180-1.1.10.120.050 | 10:52 |  | Police helicopter |
@@ -108,7 +108,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.12.120.091 | 12:23 |  | How the police found the squad |
 | 180-1.1.12.120.092 | 12:43 |  | Caledonia Police (CCPD), How the police found the squad |
 | 180-1.1.12.120.093 | 12:47 |  | How the police found the squad |
-| 180-1.1.12.120.094 | 12:63 |  |  |
+| 180-1.1.12.120.094 | 12:63 |  | Chief John Whitford |
 | 180-1.1.12.120.095 | 12:69 |  | Chief John Whitford |
 | 180-1.1.12.120.096 | 12:75 |  | Chief John Whitford |
 | 180-1.1.12.120.097 | 12:77 |  | Caledonia Police (CCPD), Chief John Whitford, How the police found the squad |
@@ -220,40 +220,42 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.22.120.203 | 22:177 |  | Caledonia Police (CCPD), Whitford is on Kain's payroll |
 | 180-1.1.23.120.204 | 23:87 |  | Tanks (the four enhanced officers) |
 | 180-1.1.23.120.205 | 23:201 |  | Caledonia Police (CCPD), Tanks (the four enhanced officers) |
-| 180-1.1.24.120.206 | 24:161 |  | Tanks (the four enhanced officers) |
-| 180-1.1.24.120.207 | 24:163 |  | Caledonia Police (CCPD), Tanks (the four enhanced officers) |
-| 180-1.1.24.120.208 | 24:165 |  | Tanks (the four enhanced officers) |
-| 180-1.1.24.120.209 | 24:171 |  | Tanks (the four enhanced officers) |
-| 180-1.1.25.120.210 | 25:1 |  | Tanks (the four enhanced officers) |
-| 180-1.1.25.120.211 | 25:27 |  | Tanks (the four enhanced officers) |
-| 180-1.1.25.120.212 | 25:29 |  | Tanks (the four enhanced officers) |
-| 180-1.1.25.120.213 | 25:95 |  | Tanks (the four enhanced officers) |
-| 180-1.1.26.120.214 | 26:1 |  | Tanks (the four enhanced officers) |
-| 180-1.1.26.120.215 | 26:7 |  | Caledonia Police (CCPD), Tanks (the four enhanced officers) |
-| 180-1.1.26.120.216 | 26:21 |  | Philips's sidearm, Tanks (the four enhanced officers) |
-| 180-1.1.26.120.217 | 26:57 |  | Tanks (the four enhanced officers) |
-| 180-1.1.26.120.218 | 26:63 |  | Tanks (the four enhanced officers) |
-| 180-1.1.26.120.219 | 26:67 |  | Tanks (the four enhanced officers) |
-| 180-1.1.26.120.220 | 26:79 |  | Philips's sidearm, Tanks (the four enhanced officers) |
-| 180-1.1.26.120.221 | 26:85 |  | Philips's sidearm |
-| 180-1.1.26.120.222 | 26:87 |  | The SWAT guns do not fire, Philips's sidearm |
-| 180-1.1.26.120.223 | 26:89 |  | Philips's sidearm, Tanks (the four enhanced officers) |
-| 180-1.1.26.120.224 | 26:113 |  | Tanks (the four enhanced officers) |
-| 180-1.1.26.120.225 | 26:185 |  | Tanks (the four enhanced officers) |
-| 180-1.1.27.120.226 | 27:1 |  | Tanks (the four enhanced officers) |
-| 180-1.1.27.120.227 | 27:11 |  | Tanks (the four enhanced officers) |
-| 180-1.1.27.120.228 | 27:15 |  | Tanks (the four enhanced officers) |
-| 180-1.1.27.120.229 | 27:21 |  | Tanks (the four enhanced officers) |
-| 180-1.1.27.120.230 | 27:25 |  | Tanks (the four enhanced officers) |
-| 180-1.1.27.120.231 | 27:27 |  | Tanks (the four enhanced officers) |
-| 180-1.1.27.120.232 | 27:29 |  | Tanks (the four enhanced officers) |
-| 180-1.1.27.120.233 | 27:35 |  | Tanks (the four enhanced officers) |
-| 180-1.1.27.120.234 | 27:45 |  | Tanks (the four enhanced officers) |
-| 180-1.1.28.120.235 | 28:3 |  | Tanks (the four enhanced officers) |
-| 180-1.1.30.120.236 | 30:125 |  | Caledonia Police (CCPD) |
-| 180-1.1.30.120.237 | 30:151 |  | The proof against the police |
-| 180-1.1.30.120.238 | 30:161 |  | Chief John Whitford, Whitford is on Kain's payroll, The proof against the police |
-| 180-1.1.30.120.239 | 30:163 |  | Chief John Whitford |
-| 180-1.1.30.120.240 | 30:293 |  | Caledonia Police (CCPD) |
-| 180-1.1.30.120.241 | 30:313 |  | Caledonia Police (CCPD) |
-| 180-1.1.30.120.242 | 30:337 |  | Caledonia Police (CCPD) |
+| 180-1.1.24.120.206 | 24:65 |  | Caledonia Police (CCPD) |
+| 180-1.1.24.120.207 | 24:161 |  | Tanks (the four enhanced officers) |
+| 180-1.1.24.120.208 | 24:163 |  | Caledonia Police (CCPD), Tanks (the four enhanced officers) |
+| 180-1.1.24.120.209 | 24:165 |  | Tanks (the four enhanced officers) |
+| 180-1.1.24.120.210 | 24:171 |  | Tanks (the four enhanced officers) |
+| 180-1.1.25.120.211 | 25:1 |  | Tanks (the four enhanced officers) |
+| 180-1.1.25.120.212 | 25:27 |  | Tanks (the four enhanced officers) |
+| 180-1.1.25.120.213 | 25:29 |  | Tanks (the four enhanced officers) |
+| 180-1.1.25.120.214 | 25:95 |  | Tanks (the four enhanced officers) |
+| 180-1.1.26.120.215 | 26:1 |  | Tanks (the four enhanced officers) |
+| 180-1.1.26.120.216 | 26:7 |  | Caledonia Police (CCPD), Tanks (the four enhanced officers) |
+| 180-1.1.26.120.217 | 26:21 |  | Philips's sidearm, Tanks (the four enhanced officers) |
+| 180-1.1.26.120.218 | 26:57 |  | Tanks (the four enhanced officers) |
+| 180-1.1.26.120.219 | 26:63 |  | Tanks (the four enhanced officers) |
+| 180-1.1.26.120.220 | 26:67 |  | Tanks (the four enhanced officers) |
+| 180-1.1.26.120.221 | 26:79 |  | Philips's sidearm, Tanks (the four enhanced officers) |
+| 180-1.1.26.120.222 | 26:85 |  | Philips's sidearm |
+| 180-1.1.26.120.223 | 26:87 |  | Philips's sidearm |
+| 180-1.1.26.120.224 | 26:89 |  | Philips's sidearm, Tanks (the four enhanced officers) |
+| 180-1.1.26.120.225 | 26:113 |  | Tanks (the four enhanced officers) |
+| 180-1.1.26.120.226 | 26:185 |  | Tanks (the four enhanced officers) |
+| 180-1.1.27.120.227 | 27:1 |  | Tanks (the four enhanced officers) |
+| 180-1.1.27.120.228 | 27:11 |  | Tanks (the four enhanced officers) |
+| 180-1.1.27.120.229 | 27:15 |  | Tanks (the four enhanced officers) |
+| 180-1.1.27.120.230 | 27:21 |  | Tanks (the four enhanced officers) |
+| 180-1.1.27.120.231 | 27:25 |  | Tanks (the four enhanced officers) |
+| 180-1.1.27.120.232 | 27:27 |  | Tanks (the four enhanced officers) |
+| 180-1.1.27.120.233 | 27:29 |  | Tanks (the four enhanced officers) |
+| 180-1.1.27.120.234 | 27:35 |  | Tanks (the four enhanced officers) |
+| 180-1.1.27.120.235 | 27:45 |  | Tanks (the four enhanced officers) |
+| 180-1.1.28.120.236 | 28:3 |  | Tanks (the four enhanced officers) |
+| 180-1.1.30.120.237 | 30:125 |  | Caledonia Police (CCPD) |
+| 180-1.1.30.120.238 | 30:151 |  | The proof against the police |
+| 180-1.1.30.120.239 | 30:161 |  | Chief John Whitford, Whitford is on Kain's payroll, The proof against the police |
+| 180-1.1.30.120.240 | 30:163 |  | Chief John Whitford |
+| 180-1.1.30.120.241 | 30:293 |  | Caledonia Police (CCPD) |
+| 180-1.1.30.120.242 | 30:313 |  | Caledonia Police (CCPD) |
+| 180-1.1.30.120.243 | 30:337 |  | Caledonia Police (CCPD) |
+| 180-1.1.30.120.244 | 30:373 |  | Caledonia Police (CCPD) |

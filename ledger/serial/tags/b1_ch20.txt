@@ -16,7 +16,7 @@
 29 ruth know names the Seed integration
 31 seedspread fact spreads each use; ryu know; timepower limit
 33 ahdia body apoptosis, telomeres, mitochondria failing; ruth,medicine able has read these columns in burn patients
-35 ruth,medicine able sees cellular stress, like burns; ruth know; seedspread fact
+35 ruth,medicine able sees cellular stress, like burns; ruth know
 37 ryu feel struck; ryu act says nothing conventional works
 39 ruth,medicine able sees a burn; cadens fact treated it as a temporal problem
 41 cr7 fact built for trauma patients; ruth act
@@ -146,7 +146,6 @@
 295 ruth,donttell know keeps it, doesn't ask who; ahdia feel waiting; ahdia body outcome unknown; clock when a few hours to know; quietmachines use
 # second pass: things on the line that the first pass left out
 25 seedspread use
-37 seedspread use
 39 seedspread use
 65 warehouse use
 91 cr7tv use
@@ -192,3 +191,17 @@
 133 dronetest use
 153 faeris use
 173 dronetest use
+25 biodecline use
+35 biodecline fact
+37 biodecline use
+39 biodecline use
+51 biodecline use
+127 squad use her team
+143 squad use the team
+215 squad use my team
+227 timepower use
+233 ahdiahelped use
+253 biodecline use
+not 243 scrubs
+not 127 dummy
+not 141 eighteen

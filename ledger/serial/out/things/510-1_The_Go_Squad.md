@@ -13,7 +13,7 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 330 Hand-to-hand move | 3 |
 | 500 Relationship | 54 |
 | 600 Acts | 36 |
-| 610 Used | 23 |
+| 610 Used | 39 |
 | 620 Knows | 3 |
 | 800 Theme | 34 |
 | 860 Makes a joke | 1 |
@@ -224,25 +224,41 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 510-1.1.04.610.002 | 4:60 | codenames | The Go Squad's identities are secret |
 | 510-1.1.04.610.003 | 4:61 | don't know each other's names | The Go Squad's identities are secret |
 | 510-1.1.04.610.004 | 4:67 |  | Caledonia's gangs |
-| 510-1.1.07.610.005 | 7:56 |  | "No better place, no better time" |
-| 510-1.1.10.610.006 | 10:50 | didn't know police knew of them | The Go Squad's identities are secret |
-| 510-1.1.13.610.007 | 13:97 | in the footage |  |
-| 510-1.1.14b.610.008 | 14b:133 |  |  |
-| 510-1.1.17.610.009 | 17:51 |  |  |
-| 510-1.1.18.610.010 | 18:47 |  | "No better place, no better time" |
-| 510-1.1.21.610.011 | 21:113 |  | "No better place, no better time" |
-| 510-1.1.23.610.012 | 23:211 |  | CADENS armor cases for the squad |
-| 510-1.1.26.610.013 | 26:29 | won't look at Ruth | Squad formations, The team finds out Ruth lied |
-| 510-1.1.26.610.014 | 26:175 |  | Squad formations |
-| 510-1.1.27.610.015 | 27:9 |  | Ahdia caused the squad's "powers" |
-| 510-1.1.27.610.016 | 27:21 |  | Squad formations |
-| 510-1.1.27.610.017 | 27:29 |  | Ahdia caused the squad's "powers" |
-| 510-1.1.27.610.018 | 27:55 |  |  |
-| 510-1.1.28.610.019 | 28:3 |  | Refusing to kill |
-| 510-1.1.28.610.020 | 28:27 |  | Squad formations |
-| 510-1.1.30.610.021 | 30:125 |  | The Go Squad's identities are secret |
-| 510-1.1.30.610.022 | 30:323 | five shadows |  |
-| 510-1.1.30.610.023 | 30:347 |  | The squad's wings |
+| 510-1.1.05.610.005 | 5:47 | his team |  |
+| 510-1.1.07.610.006 | 7:56 |  | "No better place, no better time" |
+| 510-1.1.08.610.007 | 8:19 | her team |  |
+| 510-1.1.10.610.008 | 10:50 | didn't know police knew of them | The Go Squad's identities are secret |
+| 510-1.1.13.610.009 | 13:31 | his team |  |
+| 510-1.1.13.610.010 | 13:97 | in the footage |  |
+| 510-1.1.14b.610.011 | 14b:133 |  |  |
+| 510-1.1.14b.610.012 | 14b:229 | his team |  |
+| 510-1.1.15.610.013 | 15:15 | parkour vigilantes |  |
+| 510-1.1.16.610.014 | 16:163 |  |  |
+| 510-1.1.17.610.015 | 17:51 |  |  |
+| 510-1.1.17.610.016 | 17:137 | the team |  |
+| 510-1.1.17.610.017 | 17:139 | the team |  |
+| 510-1.1.17.610.018 | 17:245 | her team |  |
+| 510-1.1.18.610.019 | 18:47 |  | "No better place, no better time" |
+| 510-1.1.18.610.020 | 18:63 | her team |  |
+| 510-1.1.19.610.021 | 19:63 | the team |  |
+| 510-1.1.19.610.022 | 19:167 | the team |  |
+| 510-1.1.20.610.023 | 20:127 | her team |  |
+| 510-1.1.20.610.024 | 20:143 | the team |  |
+| 510-1.1.20.610.025 | 20:215 | my team |  |
+| 510-1.1.21.610.026 | 21:113 |  | "No better place, no better time" |
+| 510-1.1.23.610.027 | 23:79 | her team |  |
+| 510-1.1.23.610.028 | 23:211 |  | CADENS armor cases for the squad |
+| 510-1.1.26.610.029 | 26:29 | won't look at Ruth | Squad formations, The team finds out Ruth lied |
+| 510-1.1.26.610.030 | 26:175 |  | Squad formations |
+| 510-1.1.27.610.031 | 27:9 |  | Ahdia caused the squad's "powers" |
+| 510-1.1.27.610.032 | 27:21 |  | Squad formations |
+| 510-1.1.27.610.033 | 27:29 |  | Ahdia caused the squad's "powers" |
+| 510-1.1.27.610.034 | 27:55 |  |  |
+| 510-1.1.28.610.035 | 28:3 |  | Refusing to kill |
+| 510-1.1.28.610.036 | 28:27 |  | Squad formations |
+| 510-1.1.30.610.037 | 30:125 |  | The Go Squad's identities are secret |
+| 510-1.1.30.610.038 | 30:323 | five shadows |  |
+| 510-1.1.30.610.039 | 30:347 |  | The squad's wings |
 
 ## 620 Knows
 

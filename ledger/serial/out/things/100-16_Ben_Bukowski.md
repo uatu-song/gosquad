@@ -12,7 +12,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 230 Body | 10 |
 | 240 Mind | 14 |
 | 300 Uses ability | 22 |
-| 320 Parkour move | 10 |
+| 320 Parkour move | 12 |
 | 330 Hand-to-hand move | 10 |
 | 400 Speaks | 72 |
 | 500 Relationship | 16 |
@@ -150,15 +150,17 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-16.1.12.320.001 | 12:1 | jumped where he stood | Leap or jump |
-| 100-16.1.16.320.002 | 16:23 | jumped for a ceiling | Leap or jump |
-| 100-16.1.16.320.003 | 16:29 | He rose past the rafters | Leap or jump |
-| 100-16.1.16.320.004 | 16:41 | came through a second-story window | Leap or jump |
-| 100-16.1.16.320.005 | 16:41 | then went up into rafters | Leap or jump |
-| 100-16.1.16.320.006 | 16:139 | Ben came through the window | Leap or jump |
-| 100-16.1.22.320.007 | 22:39 | three steps up the paneling | Wall run |
-| 100-16.1.27.320.008 | 27:1 | dropping out of four directions | Drop |
-| 100-16.1.28.320.009 | 28:27 | up the face of the pharmacy | Climb |
-| 100-16.1.30.320.010 | 30:347 | The wings caught | Glide on the wings |
+| 100-16.1.12.320.002 | 12:7 | on one particular jump | Leap or jump |
+| 100-16.1.13.320.003 | 13:7 | tried a wall run on it | Wall run |
+| 100-16.1.16.320.004 | 16:23 | jumped for a ceiling | Leap or jump |
+| 100-16.1.16.320.005 | 16:29 | He rose past the rafters | Leap or jump |
+| 100-16.1.16.320.006 | 16:41 | came through a second-story window | Leap or jump |
+| 100-16.1.16.320.007 | 16:41 | then went up into rafters | Leap or jump |
+| 100-16.1.16.320.008 | 16:139 | Ben came through the window | Leap or jump |
+| 100-16.1.22.320.009 | 22:39 | three steps up the paneling | Wall run |
+| 100-16.1.27.320.010 | 27:1 | dropping out of four directions | Drop |
+| 100-16.1.28.320.011 | 28:27 | up the face of the pharmacy | Climb |
+| 100-16.1.30.320.012 | 30:347 | The wings caught | Glide on the wings |
 
 ## 330 Hand-to-hand move
 

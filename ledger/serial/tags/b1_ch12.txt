@@ -124,3 +124,6 @@ say 91 ruth,firas,tess,victor,leah
 169 mats use
 179 filecab use
 129 ahdiatv use
+17 teleport use Tess's first theory
+63 whitford use the Police Chief's daughter
+77 whitford use "the Caledonia Police Chief"

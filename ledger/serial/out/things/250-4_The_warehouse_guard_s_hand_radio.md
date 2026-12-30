@@ -4,12 +4,12 @@ Tech: surveillance and communications. Named code in the ledgers: ITM-GUARD-HAND
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 3 |
+| 110 Named | 1 |
 | 610 Used | 2 |
 
 ## 110 Named
 
-7:10, 9:62, 9:68
+7:10
 
 ## 610 Used
 

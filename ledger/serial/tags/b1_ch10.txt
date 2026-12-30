@@ -89,3 +89,7 @@ say 59 bridgevoice
 6 minivan use
 26 minivan use rocks on its sides
 34 patrolroof use
+24 secretid use masks up first
+44 ccpd use "the fuzz"
+not 26 pendulum
+not 54 c_guards

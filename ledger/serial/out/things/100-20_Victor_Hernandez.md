@@ -13,7 +13,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 300 Uses ability | 19 |
 | 310 Ability limit | 1 |
 | 320 Parkour move | 4 |
-| 330 Hand-to-hand move | 24 |
+| 330 Hand-to-hand move | 25 |
 | 400 Speaks | 81 |
 | 500 Relationship | 29 |
 | 600 Acts | 44 |
@@ -196,20 +196,21 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-20.1.11.330.008 | 11:43 | pushed the muzzle with his right hand | Block or parry |
 | 100-20.1.11.330.009 | 11:43 | open hand quick jab | Punch |
 | 100-20.1.11.330.010 | 11:45 | form perfect sidekick | Kick |
-| 100-20.1.11.330.011 | 11:49 | downward kick on the shoulder | Kick |
-| 100-20.1.11.330.012 | 11:50 | uppercut another SWAT cop | Punch |
-| 100-20.1.16.330.013 | 16:67 | The barrel folded like foil | Disarm |
-| 100-20.1.16.330.014 | 16:67 | lifted, carried, and set down gently | Throw or takedown |
-| 100-20.1.21.330.015 | 21:239 | soft double thud | Knockout, method not shown |
-| 100-20.1.22.330.016 | 22:47 | Victor caught him at the far end and set him down | Throw or takedown |
-| 100-20.1.22.330.017 | 22:49 | armrest to a knee | Strike with something in the hand |
-| 100-20.1.22.330.018 | 22:49 | then to a wrist | Strike with something in the hand |
-| 100-20.1.22.330.019 | 22:49 | laid the man out | Throw or takedown |
-| 100-20.1.22.330.020 | 22:51 | stripping a rifle off a third | Disarm |
-| 100-20.1.27.330.021 | 27:11 | rebar coming down two-handed | Strike with something in the hand |
-| 100-20.1.27.330.022 | 27:21 | rebar found his temple | Strike with something in the hand |
-| 100-20.1.27.330.023 | 27:21 | Crimson Sable following it in | Pin or restraint |
-| 100-20.1.28.330.024 | 28:41 | rebar two-handed | Strike with something in the hand |
+| 100-20.1.11.330.011 | 11:46 | the officer was kicked like a rag doll | Kick |
+| 100-20.1.11.330.012 | 11:49 | downward kick on the shoulder | Kick |
+| 100-20.1.11.330.013 | 11:50 | uppercut another SWAT cop | Punch |
+| 100-20.1.16.330.014 | 16:67 | The barrel folded like foil | Disarm |
+| 100-20.1.16.330.015 | 16:67 | lifted, carried, and set down gently | Throw or takedown |
+| 100-20.1.21.330.016 | 21:239 | soft double thud | Knockout, method not shown |
+| 100-20.1.22.330.017 | 22:47 | Victor caught him at the far end and set him down | Throw or takedown |
+| 100-20.1.22.330.018 | 22:49 | armrest to a knee | Strike with something in the hand |
+| 100-20.1.22.330.019 | 22:49 | then to a wrist | Strike with something in the hand |
+| 100-20.1.22.330.020 | 22:49 | laid the man out | Throw or takedown |
+| 100-20.1.22.330.021 | 22:51 | stripping a rifle off a third | Disarm |
+| 100-20.1.27.330.022 | 27:11 | rebar coming down two-handed | Strike with something in the hand |
+| 100-20.1.27.330.023 | 27:21 | rebar found his temple | Strike with something in the hand |
+| 100-20.1.27.330.024 | 27:21 | Crimson Sable following it in | Pin or restraint |
+| 100-20.1.28.330.025 | 28:41 | rebar two-handed | Strike with something in the hand |
 
 ## 400 Speaks
 

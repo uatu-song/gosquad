@@ -115,3 +115,8 @@ not 43 armrests
 1 bunker look "alien technology in the basement"
 17 bunker use
 153 laptoptess use cutting the footage
+15 teleport use
+29 forceamp use FAERIS amplifies the bubble
+33 forceamp use
+147 biodecline fact
+163 squad use

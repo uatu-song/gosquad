@@ -104,3 +104,5 @@ say 163 -
 # third pass: small props, places and real-world references
 123 forearmdev use
 161 squadboots use
+3 teleport use
+163 powersingularity use

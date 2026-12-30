@@ -38,3 +38,5 @@ say 41 tess
 1 bus use
 11 rebar use
 29 fragments4 use
+9 powercost use
+not 11 c_guards

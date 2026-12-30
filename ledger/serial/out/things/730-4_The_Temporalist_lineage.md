@@ -6,7 +6,7 @@ Story: lore and world history. Named code in the ledgers: THR-TEMPORALIST-LINEAG
 |---|---|
 | 110 Named | 13 |
 | 200 Fact | 6 |
-| 610 Used | 3 |
+| 610 Used | 2 |
 
 ## 110 Named
 
@@ -29,4 +29,3 @@ Story: lore and world history. Named code in the ledgers: THR-TEMPORALIST-LINEAG
 |---|---|---|---|
 | 730-4.1.14b.610.001 | 14b:205 |  |  |
 | 730-4.1.23.610.002 | 23:107 |  |  |
-| 730-4.1.30.610.003 | 30:253 |  |  |

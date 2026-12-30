@@ -121,3 +121,8 @@ say 65 trapvoice
 63 stagingroof use
 93 swatvans use the patrol car door
 163 docks use
+21 secretid use
+63 squad use her team
+95 tankstrength use "Real enhanced"
+141 secretid use
+149 tankstrength use
