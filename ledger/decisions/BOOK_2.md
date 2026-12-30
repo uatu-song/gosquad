@@ -1150,3 +1150,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Leah's Your mom line invites more pain, and she knew that was going to happen when she said it.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0432
+
+## 2026-12-30: Move 17: Leah is punched in the face (B-0434)
+
+**Joe, verbatim:** "punched in the face"
+
+**Ruled:** The pain her line invites: she is punched in the face (not the knee, which was Claude's pick).
+
+**Filed:** ARCS:CHR-LEAH; amends B-0433
