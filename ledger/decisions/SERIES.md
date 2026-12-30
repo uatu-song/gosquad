@@ -59,3 +59,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The seven previous Temporalists were all from different worlds. None was on Earth; Ahdia is Earth's first. Joe: cleaner and more expansive. (Detail in 5_story_bibles/artifacts/Hyper_Seed.md is plan, not ruled beyond this.)
 
 **Filed:** MECHANICS:MEC-HYPER-SEED, POWERS:CHR-AHDIA
+
+## 2026-12-30: Ahdia and Ryu: will they, won't they (B-0339)
+
+**Joe, verbatim:** "Something related to that plotline, the most important thing to foster up to that point is a will they won't they dynamic between Ahdia and Ryu."
+
+**Ruled:** The most important thing to foster up to the Book 4 cliffhanger where Ahdia is lost is a will-they-won't-they dynamic between Ahdia and Ryu. (Reading: 'that plotline' and 'that point' are the losing of Ahdia that ends the first half of Book 4, so this covers Books 2, 3 and the first half of Book 4.)
+
+**Filed:** REL:CHR-AHDIA+CHR-RYU
