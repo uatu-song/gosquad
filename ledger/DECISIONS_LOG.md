@@ -1726,3 +1726,11 @@ Claude had proposed that Korede sees a sixth person appearing at squad members' 
 **Joe, verbatim:** "No to korede seeing ahdia"
 
 **Coded:** BOOKS B-0227.
+
+## 2026-12-29 (evening): The palm button is invisible to onlookers
+
+Claude had written the palm closing as something Korede and the reader watch.
+
+**Joe, verbatim:** "No one can see that they close their palm. That's not something that anyone is going to clock. They just look like they have powers."
+
+**Coded:** BOOKS B-0228.
