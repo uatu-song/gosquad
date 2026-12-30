@@ -691,3 +691,9 @@ S D:10 Nobody looks at her for longer than the joke lasts
 S D:12 Nobody sees her go
 P* B-0176@later Part of Ahdia's growth is becoming personally involved
 N The late-night scene with Leah has two beats so far, and neither shows this.
+= marchtold|710|Leta tells Tess about the coming march
+J? B-0496 "This march may need a SETUP, mentioned by Leta to Tess in one of their interactions"
+J? B-0495 "Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta"
+S*? B-0496 mentioned by Leta to Tess in one of their interactions
+P* B-0496 the march itself, where Victor and Ben are overwatch and civilians turn on them
+N Which scene between Leta and Tess carries it is not placed, and the march has no beat. Joe has since said there is one too many march scenes; which one goes is not ruled.

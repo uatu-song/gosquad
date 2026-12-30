@@ -64,7 +64,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.b00.500.007 | move 15 7 | Relationship |  | Tess Whitford |
 | 100-P1.2.b00.600.017 | move 15 7 | Acts | ride home together | Tess Whitford |
 
-## Rulings (44)
+## Rulings (45)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -110,5 +110,6 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r00.900.040 | B-0398 | Ruled | At the ball Korede is challenged for being Black by the racist cops, in the form of benevolent racism: "So well-spoken." | THE POLICE, everything, The policeman's ball, The cops at the ball, Benevolent racism at the ball |
 | 100-P1.2.r00.900.041 | B-0399, series | Ruled | The benevolent racism at the ball is low-key character defining for Korede. He slowly gets radicalized, rendered complete when his sister (Leta) is killed. The ball is the slow simmer of rage he builds below the surface. | Leta Owolowo, The policeman's ball, Benevolent racism at the ball, Korede's slow radicalization |
 | 100-P1.2.r00.900.042 | B-0412 | Ruled | Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18. | The policeman's ball, Korede's part in Book 2 ends after the ball |
-| 100-P1.2.r00.900.043 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
-| 100-P1.2.r00.900.044 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |
+| 100-P1.2.r00.900.043 | B-0495, changed in part by B-0496 | Ruled | Holding ('Let's say'): Victor and Ben serve as overwatch for another Isaiah Bennett march organized by Leta. Tess and Korede are by Leta's side. Joe asked whether it tracks; Korede's presence is shown to him against the earlier ruling that his last Book 2 scene comes after the ball, and awaits his word. | Victor Hernandez, Ben Bukowski, Leta Owolowo, Tess Whitford, Isaiah Bennett, The policeman's ball |
+| 100-P1.2.r00.900.044 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
+| 100-P1.2.r00.900.045 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |

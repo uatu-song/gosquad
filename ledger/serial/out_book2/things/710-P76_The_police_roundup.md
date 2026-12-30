@@ -13,7 +13,7 @@ Beats and rulings, not finished pages.
 | 710-P76.2.b00.610.005 | move 17 3b | Used |  |  |
 | 710-P76.2.b00.610.006 | move 18 5 | Used | on hundreds of screens |  |
 
-## Rulings (7)
+## Rulings (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,3 +24,4 @@ Beats and rulings, not finished pages.
 | 710-P76.2.r00.900.005 | B-0442 | Ruled | The exchange "You're under arrest." "For what?" "We'll figure that out." is out of move 17. It makes no sense now that Leah is swept up in a mass roundup. | Leah Turner, Leah is rounded up and held |
 | 710-P76.2.r00.900.006 | B-0443 | Ruled | The line "Hey, Webb, get a load of this broad mouthing off." is cut and Webb is not needed at the roundup. | Leah Turner, Officer Webb |
 | 710-P76.2.r17.900.007 | B-0446, changed in part by B-0448 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, The sound cannon (LRAD), Tear gas, The arena parking structure |
+| 710-P76.2.r00.900.008 | B-0497 | Ruled | Joe's judgment on the map as it stands (opening march, move 17 roundup at a demonstration, the proposed march at moves 20-21, the climax march and riot at 31-34): one too many march scenes. Which one goes or changes is not ruled. |  |

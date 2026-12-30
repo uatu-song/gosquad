@@ -1,11 +1,11 @@
 # Setups and payoffs, Book 2 so far
 
-114 setups. Joe's own: 86. Worded by Claude and approved by Joe: 1. A reader's picks: 27. The three kinds are in separate parts of this page.
+115 setups. Joe's own: 87. Worded by Claude and approved by Joe: 1. A reader's picks: 27. The three kinds are in separate parts of this page.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
 | No payoff yet | 7 |  | 7 | 14 |
-| Payoff ruled, no beat yet | 21 |  |  | 21 |
+| Payoff ruled, no beat yet | 22 |  |  | 22 |
 | Pays off in a later book | 24 |  |  | 24 |
 | Pays off in a provisional beat, expected to change | 5 |  | 4 | 9 |
 | Pays off in a ratified beat | 29 | 1 | 16 | 46 |
@@ -17,7 +17,7 @@
 - "Ruling" means Joe ruled it and no beat has it yet. "Provisional" means moves 8 to 11, which hold the place. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (86)
+## Joe's own (87)
 
 ### No payoff yet (7)
 
@@ -31,7 +31,7 @@
 | 720-P23 The anonymous call to the squad is Ryu | "the anonymous call came from him (which we can reveal later)" (B-0430) | **move 17 5** "He does not need to hear the voicemail"<br>**move 17 5a** "the squad gets a tip from nobody" | **move 18 1** "The tip from nobody" [reader's pick] | open | When it comes out that the caller was Ryu is not set. |
 | 710-P91 Ryu's backstory with the FAERIS drones | "There's a whole backstory between Ryu and FAERIS drones" (B-0479) | **ruling B-0479** "There is a whole backstory between Ryu and the FAERIS drones" |  | open | The backstory itself is not laid out and has no beat. |
 
-### Payoff ruled, no beat yet (21)
+### Payoff ruled, no beat yet (22)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -56,6 +56,7 @@
 | 710-P107 Everyone credits Ruth, and Ruth doesn't believe it | "That can be how she enters Ahdia's room at the end of the book" (B-0119)<br>"she fully embodies leadership in book 3. In book 2, it's doubt, failure, and eventually perseverance" (B-0212) | **provisional move 9 6c** "she does not announce it as a decision" [reader's pick]<br>**ruling B-0118** "The team still credits her for their success, and she doubts her leadership" |  | **ruling B-0119** "credited by everyone, doubting herself"<br>**ruling B-0212** "she fully embodies leadership in Book 3" [Book 3] | No beat for the doubt after the climax or for the visit. |
 | 710-P12 Firas haunts Ruth | "Firas, who haunts Ruth specifically" (B-0130) | **provisional move 9 5** "She hears it and stops" | **provisional move 9 6d** "the room does" [reader's pick] | **ruling B-0485** "The Firas flashback that frees Ruth from Eidolon" | No beat for the payoff. |
 | 710-P2 Webb's killing of Isaiah Bennett | "Officer Webb is the killer and he's the one who kills Leta" (B-0135)<br>"a second march/demonstration in the book, the day it's ruled that webb won't be indicted" (B-0137) | **chapter 1 shot 4** "Say his name!" [reader's pick]<br>**debate 6** "the cop who killed him, Webb" [reader's pick] | **speech and shot 3** "She says his name" [reader's pick] | **ruling B-0137** "the day it is ruled that Webb will not be indicted"<br>**ruling B-0135** "he is the one who kills Leta" [Book 3] | The second march has no beat, and nothing in the beats says the case against Webb is still being decided. |
+| 710-P116 Leta tells Tess about the coming march | "This march may need a SETUP, mentioned by Leta to Tess in one of their interactions" (B-0496, a maybe)<br>"Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta" (B-0495, a maybe) | **ruling B-0496** "mentioned by Leta to Tess in one of their interactions" [Joe: maybe] |  | **ruling B-0496** "the march itself, where Victor and Ben are overwatch and civilians turn on them" | Which scene between Leta and Tess carries it is not placed, and the march has no beat. Joe has since said there is one too many march scenes; which one goes is not ruled. |
 
 ### Pays off in a later book (24)
 

@@ -3,7 +3,7 @@
 - Ratified shots coded: 210: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 613 in force (418 for Book 2, 195 for the series). 18 replaced rulings are left out of the counts and listed at the end. 7 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 617 in force (421 for Book 2, 196 for the series). 18 replaced rulings are left out of the counts and listed at the end. 7 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -20,9 +20,9 @@
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 39 | 130 | 4 |  |
-| 100-16 | Ben Bukowski | 34 | 29 | 4 |  |
-| 100-19 | Tess Whitford | 61 | 67 | 6 |  |
-| 100-20 | Victor Hernandez | 19 | 42 | 5 |  |
+| 100-16 | Ben Bukowski | 34 | 31 | 4 |  |
+| 100-19 | Tess Whitford | 61 | 69 | 6 |  |
+| 100-20 | Victor Hernandez | 19 | 44 | 5 |  |
 | 100-21 | Leah Turner | 38 | 70 | 3 | 1 |
 | 100-22 | Dr. Jericho | 5 | 41 | 4 |  |
 | 100-23 | Harding Kain | 23 | 42 | 2 |  |
@@ -33,9 +33,9 @@
 | 100-132 | Howitzer, CADENS operative | 1 | 4 | 1 |  |
 | 100-133 | Greyhound, CADENS operative | 1 | 5 | 1 |  |
 | 100-134 | Mercury, CADENS operative |  | 3 | 1 |  |
-| 100-P1 | Korede Owolowo | 24 | 44 |  |  |
-| 100-P2 | Leta Owolowo | 12 | 29 |  |  |
-| 100-P3 | Isaiah Bennett | 6 | 8 |  |  |
+| 100-P1 | Korede Owolowo | 24 | 45 |  |  |
+| 100-P2 | Leta Owolowo | 12 | 31 |  |  |
+| 100-P3 | Isaiah Bennett | 6 | 10 |  |  |
 | 100-P4 | The riot cop kicked half a block | 1 |  |  |  |
 | 100-P5 | The person awake at the window | 2 |  |  |  |
 | 100-P6 | Geneva Windrow | 26 | 61 | 7 |  |
@@ -67,7 +67,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 61 | 71 | 6 |  |
+| 180-1 | THE POLICE, everything | 61 | 72 | 6 |  |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 19 | 15 | 2 |  |
 | 180-5 | Regular police officers | 32 | 15 | 3 |  |
 | 180-12 | Cosmic beings | 5 | 43 |  |  |
@@ -483,7 +483,7 @@
 | 710-48 | Eighteen months to live |  | 1 |  |  |
 | 710-59 | The squad fights without powers | 4 |  | 8 |  |
 | 710-79 | The Seed has gone dormant |  | 2 |  |  |
-| 710-P1 | The march | 7 | 13 |  |  |
+| 710-P1 | The march | 7 | 14 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 4 | 3 |  |  |
 | 710-P3 | The kettle and the pile | 9 | 8 |  |  |
 | 710-P4 | The million views | 7 | 4 |  |  |
@@ -492,7 +492,7 @@
 | 710-P7 | Geneva's assassination | 21 | 32 | 5 |  |
 | 710-P8 | The convention and Geneva's speech | 13 | 10 |  |  |
 | 710-P9 | Suspicion falls on Tess |  | 6 | 4 |  |
-| 710-P10 | The policeman's ball | 6 | 23 |  |  |
+| 710-P10 | The policeman's ball | 6 | 24 |  |  |
 | 710-P11 | The squad goes back to basics without powers | 2 | 2 | 8 |  |
 | 710-P12 | Firas haunts Ruth |  | 1 | 2 |  |
 | 710-P13 | The second march and riot |  | 3 |  |  |
@@ -554,7 +554,7 @@
 | 710-P72 | Leah is rounded up and held | 8 | 9 |  | 1 |
 | 710-P73 | Korede's part in Book 2 ends after the ball | 1 | 2 |  |  |
 | 710-P75 | The squad gets Leah out without Ahdia | 8 | 5 |  |  |
-| 710-P76 | The police roundup | 6 | 7 |  |  |
+| 710-P76 | The police roundup | 6 | 8 |  |  |
 | 710-P77 | Leah goes from moderate to involved | 4 | 2 |  |  |
 | 710-P78 | Leah's knee puts her out | 4 | 1 |  |  |
 | 710-P79 | The punch Victor answers | 3 | 1 |  |  |
@@ -592,6 +592,7 @@
 | 710-P112 | Jericho named as CADENS chief science officer |  |  | 1 |  |
 | 710-P114 | Ahdia keeps the squad at arm's length | 2 |  |  |  |
 | 710-P115 | Ruth doesn't keep Ahdia's secret this time |  |  |  |  |
+| 710-P116 | Leta tells Tess about the coming march |  |  |  |  |
 
 ## 720 Story: secrets
 
@@ -974,6 +975,7 @@ About method, tone or the book as a whole.
 - B-0351: The beat structure (built by Joe's rulings on the game) decides where the characters go in the story. The dice-roll aspect does not decide where they go; it decides in what condition they arrive at each point. Joe states this as his earlier ruling.
 - B-0352: Every beat structure that gets ratified requires a codex update automatically. Routine (the coordinator's, from Joe's rule): when Joe ratifies a section, take PROPOSED off its heading in the beats file, push, and message the codex thread at once with the commit and the sections; the same when he changes a beat already ratified. Praise or silence is not ratifying. The story thread still does no codex work itself.
 - B-0448: The ratification of moves 17 and 18 stands with the later change (the phone rings more than once) included.
+- B-0494: Every setup and payoff Joe states is tracked in the codex. He states them himself as such and is specific, so his words are the source. Unambiguous.
 - TM-0010: Each utopia fails for its own reasons (paperwork: book_2/planning/Time_Loop_Utopia_Iterations.md).
 
 ## Entries that only record beats being proposed, not counted
