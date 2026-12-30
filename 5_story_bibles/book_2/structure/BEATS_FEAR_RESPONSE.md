@@ -279,6 +279,17 @@ Rests on (ruled): this is the night Ahdia tries to take Kain and gets a decoy; t
 5. They lose them by going down, not across: a descent, each a different way, into the grieving crowd around a Windrow shrine, masks off, heads down among the candles. Kain's voice is still going on a screen over the square.
 6. PENTHOUSE. Ahdia alone, bathrobe, watching the same speech with the sound off. She watches him the way you look at a word you have misspelled. She turns the screen off. The wet slipper is drying on the radiator.
 
+### Move 13: Leah brings something in, and they think they have it — PROPOSED, laid out by Claude 2026-12-30, not ratified
+
+Rests on (ruled): Leah investigates the assassination and helps uncover Kain's involvement; moves 13 to 16 are a first, partial coming-together where the squad is confident too early (B-0163); the fear is at work in the city after the shooting. Everything below is Claude's unless marked.
+
+1. LEAH'S COUNTER, the morning rush. She works the machine at speed, four orders at once. Two cops from the convention detail are regulars now. One complains to the other while she steams milk: their whole shift was swapped off the hall the afternoon before the speech, by the chief's office, no reason given. He's sore about the overtime. She writes his name on the cup and spells it right.
+2. End of shift. Apron off, over the back fence, up a fire escape with a cardboard tray of six coffees. A roof run to the penthouse done one-handed, tray level, nothing spilled. A gap she would normally take running, taken standing, because of the tray.
+3. PENTHOUSE ROOF, the squad mid-drill in the old suits. She hands the coffees round as they land and tells it in pieces, to whoever is in front of her. Ben, catching his breath: "That's a man complaining about overtime." Leah: "He tipped. Liars don't tip." Victor takes his cup last and looks at her like she hung the moon.
+4. They put it together fast, out loud, still moving: the chief cleared his own people off the hall, the chief took the hall back the morning after, the chief is on first names with Kain. Victor: "He didn't need a way into the room. It was his room." Nobody has an answer to the sealed room and nobody asks for one. For the first time since the lab, somebody takes the gap beside Tess.
+5. Tess does not celebrate. It is her father they are happy about. She finishes the coffee, crushes the cup, and runs the line again, harder than anyone.
+6. STREET LEVEL, the same hour. Leta with a bullhorn and half the crowd she had last week. People cross the road to avoid the march. A woman pulls her child off the kerb as it passes. Every dog on the block is barking.
+
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
 The prologue is brief and oblique and comes before chapter 1. The ten shots below are used right after Geneva is shot, as the full telling. Reading offered by Claude and accepted with "sure": shots 1 to 8 are what already happened; shots 9 and 10 (it feeds; the window, the lock) are the deployment, in the present. To be massaged into place when the book gets there.
