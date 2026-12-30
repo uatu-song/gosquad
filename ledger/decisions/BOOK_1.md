@@ -131,3 +131,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Faraz and Naima have no vested interest in the Hyper Seed. They are surveyors on a planet they know the Hyper Seed exists in, there to prepare it for the Helminth arrival, drawn to its energy.
 
 **Filed:** ARCS:CHR-BELLATRIX, MECHANICS:MEC-HYPER-SEED
+
+## 2026-12-29: Faraz and Naima's purpose on Earth (filed under the people) (B-0264)
+
+**Joe, verbatim:** "I think they change. Faraz and Naima have no vested interest in the hyper seed. They're there as surveyors on a planet they know the hyper seed exists in, to prepare it for the Helminth arrival, drawn to its energy"
+
+**Ruled:** Faraz and Naima have no vested interest in the Hyper Seed. They are surveyors on a planet they know the Hyper Seed exists in, there to prepare it for the Helminth arrival, drawn to its energy. Same ruling as B-0263, filed under Faraz, Naima and Jericho (Jericho is Faraz, ruled 2026-12-26).
+
+**Filed:** ARCS:CHR-FARAZ, ARCS:CHR-NAIMA, ARCS:CHR-JERICHO
