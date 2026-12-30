@@ -753,3 +753,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Offered as a maybe, to use the ball thread more: Tess is hiding something and suspicions grow. Ruth eventually confronts her. Tess confesses that her father reached out to her. Ruth asks "What did he want?" and then comes an embarrassing reveal. (What the reveal is and where the confrontation sits are not said.)
 
 **Filed:** ARCS:CHR-TESS, REL:CHR-RUTH+CHR-TESS
+
+## 2026-12-30: Tess's calls: the reader is not told who is calling (B-0384)
+
+**Joe, verbatim:** "Well, no, when her phone rings, she does that fishy behavior, but the reader isn't let in on who was calling. She just hides it from everyone, Ruth catches."
+
+**Ruled:** When Tess's phone rings she does the fishy behaviour, but the reader is not let in on who was calling. She just hides it from everyone, and Ruth catches it. (So the reader learns it was her father only when Ruth confronts her.)
+
+**Filed:** ARCS:CHR-TESS, REL:CHR-RUTH+CHR-TESS; amends B-0383

@@ -291,7 +291,7 @@ Rests on (ruled): Leah investigates the assassination and helps uncover Kain's i
 3. PENTHOUSE ROOF, the squad mid-drill in the old suits. She hands the coffees round as they land and tells it in pieces, to whoever is in front of her. Ben, catching his breath: "That's a man complaining about overtime." Leah: "He tipped. Liars don't tip." Victor takes his cup last and looks at her like she hung the moon.
 4. They put it together fast, out loud, still moving: the chief cleared his own people off the hall, the chief took the hall back the morning after, the chief is on first names with Kain. Victor: "He didn't need a way into the room. It was his room." Nobody has an answer to the sealed room and nobody asks for one.
 5. Tess does not celebrate. It is her father they are happy about. She finishes the coffee, crushes the cup, and runs the line again, harder than anyone.
-5a. (The chief's invitation, ruled 2026-12-29 at move 19, moved here by Claude 2026-12-30 so it comes before the ball at 15; Joe: "ok so make it happen".) Mid-line, her phone goes. DAD. She declines it without breaking stride, turns the screen away from whoever is nearest, and takes the next gap. Somebody sees her do it. (Joe 2026-12-30, B-0383: Tess is hiding something and suspicions grow.) He leaves a voicemail anyway. CUT TO the chief setting his phone down on a desk, untroubled, and going back to signing things. She thinks ignoring him costs him something. It does not.
+5a. (Joe 2026-12-30, B-0383 and B-0384.) Mid-line, her phone rings. Fishy behaviour: she looks, kills it, and hides the screen from everyone, then takes the next gap. The reader is not let in on who was calling. Ruth catches it.
 6. STREET LEVEL, the same hour. Leta with a bullhorn and half the crowd she had last week. People cross the road to avoid the march. A woman pulls her child off the kerb as it passes. Every dog on the block is barking.
 
 ### Move 14: Ben follows the money — PROPOSED, laid out by Claude 2026-12-30, not ratified
@@ -303,14 +303,24 @@ Rests on (ruled): Ben's part of the investigation is following the money, throug
 3. THE DEPOT, payday. A line of large men at a window. Behind the glass, a job board in marker: dates down one side, clients down the other. Ben reads it while the line shuffles him forward. The convention hall is on it, booked two days before the speech. The client is Kain's foundation. The same name is on the cheque the clerk slides him.
 4. He walks home in the jacket. Past a Windrow shrine, candles, people. A woman sees the name on his back and spits at his feet. He takes it, and keeps walking, and does not take the jacket off.
 5. PENTHOUSE ROOF, the squad mid-drill. He lands, peels the jacket off and drops it on the deck with the cheque on top. "Booked two days before. Paid by Kain." Leah does not say I told you so. She hands him a coffee. Now they have a cop's mouth and a cheque, and they are sure.
-5a. (Joe, B-0383: growing suspicions.) Her phone goes again on the deck. She turns it face down before anyone can read it. Ruth watches her do it and says nothing yet.
+5a. (Joe, B-0383 and B-0384: growing suspicions.) Her phone goes again on the deck. She turns it face down before anyone can read it. The reader still does not know who it is. Ruth catches it again and says nothing yet.
 6. Tess picks the jacket up, reads the back, and folds it. Her father pulled the police off; Kain paid for what replaced them. She puts it down neatly, which is worse than throwing it.
+
+### Ruth confronts Tess — PROPOSED; Joe's idea 2026-12-30 ("maybe"), B-0383, B-0384; placement and beats are Claude's holding picks
+
+Joe: "Honestly, maybe we can use this even more. Tess is hiding something, growing suspicions. Ruth confronts her eventually. Tess confesses, her father reached out to her. \"What did he want?\" And then an embarrassing reveal." And: "when her phone rings, she does that fishy behavior, but the reader isn't let in on who was calling. She just hides it from everyone, Ruth catches." So this is where the reader finds out, with Ruth. Holding place (Claude's): after move 14, before the dinner, so the ball is still ahead. Reading (Claude's): what Ruth wonders is what Tess is hiding, not whether she shot anyone (B-0380 stands).
+
+1. THE PENTHOUSE ROOF after the others have gone in. Tess is last off the deck, phone already back in her hand. Ruth drops down off the parapet in front of her and holds out a palm for it.
+2. Tess does not hand it over. Ruth, level: the calls she won't take in front of them, the screen turned away, twice now. Whatever it is, she says it.
+3. Tess, cornered: her father reached out.
+4. Ruth: "What did he want?"
+5. The embarrassing reveal (Joe; what it is, is Claude's holding pick): Tess plays the voicemail. The chief, warm and easy, inviting his daughter to the policeman's ball, Saturday, a seat at his table, and he would love a dance. Ruth works hard at her face. Tess: "Don't."
 
 ### Before the ball: dinner at Tess's — PROPOSED, laid out by Claude 2026-12-30, not ratified
 
 Joe (B-0382): "Tess goes home--Leta joins her eventually. That scene can be conflated with Korede coming over for dinner--they discuss". Ruled 2026-12-29: "after she, Leta, Korede discuss it, they view it as a chance to do some reconnaissance so she scrambles to accept the invite without seeming suspicious." Korede is her date (B-0194). Everything else below is Claude's.
 
-1. TESS'S KITCHEN, evening. She is cooking angrily, knife going. Her phone is on the counter playing the voicemail on speaker: her father, warm, easy. The policeman's ball, Saturday, a seat at his table, bring someone. She deletes it with a wet thumb and keeps chopping.
+1. TESS'S KITCHEN, evening. She is cooking angrily, knife going. Her phone is face up on the counter for once, and it lights with another missed call from him. She deletes the voicemail unheard with a wet thumb and keeps chopping.
 2. Leta comes in hoarse from the bullhorn and drops onto a stool. Half the crowd of last week. Tess puts a spoon in her hand to taste. Then, at the stove, back turned: "My father wants me at the policeman's ball." Leta laughs until she sees Tess is not laughing.
 3. Korede arrives for dinner and is put to work laying the table. He hears it second-hand and stops with a fork in each hand: the chief, every commander, Kain's people, an open bar, and she has a ticket to the room they all talk in.
 4. Leta comes round to it slower, eating standing up. She does not like Tess on that man's arm. She likes not knowing less. "Go. Don't talk. Listen."
@@ -328,16 +338,6 @@ Rests on (ruled): the ball sits at move 15, where Kain moves to safety beside th
 5. Tess takes Korede onto the floor and steers him, badly, toward the head table. In passes, between turns, she gets pieces of three men talking shop. One piece sounds like nonsense (the line itself is not set; Joe's to give). One is about Bourn's house guest not being a problem much longer. Neither means anything to her.
 6. What she can read is the two older men: her father and the Secretary finishing each other's sentences, a nickname, a hand on a shoulder. They have known each other a long time and they are in something together. Kain between them, raising a glass.
 7. THE STEPS OUTSIDE. Her father walks her to the door, kisses her forehead, says come to dinner. Heels off on the pavement. Korede: "Did we get anything?" Tess: "I don't know. Something that sounded like nonsense." She hands him the shoes and goes up a drainpipe in the dress. He takes the bus with the heels in his lap.
-
-### After the ball: Ruth confronts Tess — PROPOSED; Joe's idea 2026-12-30 ("maybe"), B-0383; placement and beats are Claude's holding picks
-
-Joe: "Honestly, maybe we can use this even more. Tess is hiding something, growing suspicions. Ruth confronts her eventually. Tess confesses, her father reached out to her. \"What did he want?\" And then an embarrassing reveal." The hiding is planted in moves 13 and 14 (the declined call, the phone turned face down). Reading (Claude's): what the team wonders is what she is hiding, not whether she shot anyone (B-0380 stands).
-
-1. THE PENTHOUSE ROOF, late. Tess comes over the parapet barefoot in a ball gown, hem in one fist. Ruth is sitting there waiting for her, old suit, arms on her knees.
-2. Ruth, level: the calls she won't take in front of them, the phone face down, and now this. Whatever it is, she says it now.
-3. Tess, cornered, in a dress: her father reached out.
-4. Ruth: "What did he want?"
-5. The embarrassing reveal (Joe; holding wording, Claude's): a dance. He wanted her at the policeman's ball, and she went, and he led. She is still holding the hem.
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
