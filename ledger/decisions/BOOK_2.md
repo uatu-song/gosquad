@@ -377,3 +377,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Geneva is a public figure. By the time she takes the stage to give her speech, the book has already had a Geneva-Bourn interaction that moves the needle (makes the reader care). That interaction comes before the speech.
 
 **Filed:** ARCS:CHR-GENEVA, REL:CHR-GENEVA+CHR-BOURN
+
+## 2026-12-30: Ryu's lift: flirting, and made official (B-0321)
+
+**Joe, verbatim:** "To help the contrivance of Ryu asking for a ride, a) they're flirting. b) maybe we can have him call Howitzer or Greyhound (npc's) and they give a reason for why they can't extract him anytime soon but he can head to the convention for extraction with Overseer. Make it more official than just "can I get a ride?""
+
+**Ruled:** To ease the contrivance of Ryu asking for a ride: (a) the exchange is the two of them flirting; (b) maybe he first calls Howitzer or Greyhound (NPCs), who give a reason they can't extract him anytime soon but say he can head to the convention for extraction with Overseer. It is more official than just 'can I get a ride?'
+
+**Filed:** CHAPTERS:CH-2-04, ARCS:CHR-RYU, REL:CHR-AHDIA+CHR-RYU; amends B-0316
