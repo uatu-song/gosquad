@@ -75,7 +75,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.600.016 | move 19 10 | Acts | touches the earpiece, goes on without it |  |
 | 100-2.2.b00.310.001 | move 19 11 | Ability limit | cannot check it |  |
 
-## Rulings (78)
+## Rulings (83)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -97,9 +97,9 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.016 | B-0187 | Ruled | The unmasking is an idea with real merit that seems to work until Eidolon pivots in an unexpected way. Racist fear is part of the pivot (Ruth is Black). It is an emotionally resonant pivotal scene near the climax, mirroring the first scene about the fear of taking action. | Eidolon's fear amplification, The Go Squad, Eidolon |
 | 100-2.2.r00.900.017 | B-0193 | Ruled | In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175. | Ahdia Bacchus, The Go Squad, Leah Turner |
 | 100-2.2.r00.900.018 | B-0196 | Ruled | Possible ('could'): Bourn's hope lies on Ruth, who serves as a CADENS liaison and gains access to headquarters as a secret investigator, watching for anyone she suspects and for leads to give the team. | Director Harriet Bourn, CADENS, Ruth investigates inside CADENS |
-| 100-2.2.r00.900.019 | B-0205 | Ruled | Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover. | The Go Squad, Victor Hernandez, Leah Turner, Leta Owolowo |
+| 100-2.2.r00.900.019 | B-0205 | Ruled | Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover. | The Go Squad, Victor Hernandez, Leah Turner, Disbanding the squad, Leta Owolowo |
 | 100-2.2.r00.900.020 | B-0206 | Ruled | Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision. | Director Harriet Bourn, Chief John Whitford, CADENS, The Secretary of Defense, The policeman's ball |
-| 100-2.2.r00.900.021 | B-0208 | Ruled | What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good. | Eidolon's fear amplification, The Go Squad, Eidolon, What makes for good leadership |
+| 100-2.2.r00.900.021 | B-0208 | Ruled | What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good. | Eidolon's fear amplification, The Go Squad, Disbanding the squad, Eidolon, What makes for good leadership |
 | 100-2.2.r00.900.022 | B-0212 | Ruled | Ruth in Book 2: doubt, failure, and eventually perseverance. It is fine that she reads as lucky at the end; she fully embodies leadership in Book 3. | What makes for good leadership |
 | 100-2.2.r00.900.023 | B-0215 | Ruled | Impulsiveness is not Tess's defining characteristic. Some of the impulsive, costly moves in Book 2 belong to Ruth. | Tess Whitford |
 | 100-2.2.r00.900.024 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ahdia Bacchus, Victor Hernandez, Leah Turner, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
@@ -148,17 +148,22 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.067 | B-0466, series, changed in part by B-0467 | Ruled | The one FAERIS drone can be in many places simultaneously only within a range. (Given to square the one-drone idea with move 19, where sending it after Kain has to leave Ruth without it.) | Translocation (FAERIS), Harding Kain, FAERIS |
 | 100-2.2.r19.900.068 | B-0468 | Ruled | When Jericho tells Ruth what Eidolon can do, there needs to be a plausible explanation for how he knows. | Dr. Jericho, Eidolon, How Jericho knows about Eidolon |
 | 100-2.2.r19.900.069 | B-0469 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
-| 100-2.2.r00.900.070 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.071 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.072 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.073 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.074 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.075 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.076 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.077 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.078 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r20.900.070 | B-0470, changed in part by B-0471 | Ruled | At move 20 Ruth is exposed, and Eidolon targets her. | Eidolon, Eidolon targets Ruth |
+| 100-2.2.r20.900.071 | B-0471, changed in part by B-0472 | Ruled | After her conversation with Jericho, Ruth arrives back at the penthouse and inexplicably tries to tell the team they need to disband. (Eidolon targeting her, B-0470.) | Ahdia's penthouse, Dr. Jericho, Disbanding the squad, Eidolon |
+| 100-2.2.r20.900.072 | B-0472 | Ruled | Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben. | Victor Hernandez, Ben Bukowski, Tess Whitford, Dr. Ryu Matsuda, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, Leah Turner, CADENS, FAERIS, Disbanding the squad, Leta Owolowo, Eidolon targets Ruth |
+| 100-2.2.r00.900.073 | B-0474, changed in part by B-0476 | Ruled | Background knowledge, not written into the story beat: Eidolon is already in CADENS, somehow secretly being influenced by Jericho. The how depends on the way Eidolon works. Jericho planned on affecting Ruth the next time he saw her. His motive is an open question. | Dr. Jericho, Eidolon, CADENS, Eidolon is already inside CADENS, influenced by Jericho, Eidolon targets Ruth, Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |
+| 100-2.2.r10.900.074 | B-0476 | Ruled | CADENS operatives were already affected by Eidolon, as seen in Ruth's observations inside the building (move 10). Ruth is just the latest to succumb. | Eidolon, CADENS, Eidolon is already inside CADENS, influenced by Jericho, Eidolon targets Ruth, Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |
+| 100-2.2.r00.900.075 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.076 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.077 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.078 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.079 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.080 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.081 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.082 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.083 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (70)
+## Ratified PROVISIONALLY, expected to change, counted apart (71)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -220,6 +225,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.v00.620.003 | PROVISIONAL move 10 2 | Knows | why she is there |  |
 | 100-2.2.v00.300.002 | PROVISIONAL move 10 3 | Uses ability | reads the building as a doctor | Medicine |
 | 100-2.2.v00.620.004 | PROVISIONAL move 10 3 | Knows | who isn't sleeping, whose hands shake, who has stopped eating |  |
+| 100-2.2.v00.620.005 | PROVISIONAL move 10 3 | Knows | not that it is Eidolon, she reads mourning |  |
 | 100-2.2.v00.240.003 | PROVISIONAL move 10 3a | Mind | think they are being sneaky | Tess Whitford |
 | 100-2.2.v00.240.004 | PROVISIONAL move 10 3a | Mind | surprised |  |
 | 100-2.2.v00.400.008 | PROVISIONAL move 10 3a | Speaks | "I . . . will." |  |

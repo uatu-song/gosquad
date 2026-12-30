@@ -21,13 +21,14 @@ Beats and rulings, not finished pages.
 | 730-P2.2.r00.900.004 | B-0186 | Ruled | Exception to B-0062: the squad can unmask to the city under these circumstances (to counter the fear). Eidolon's induced fear floods people with so much cortisol that they cannot remember who the Go Squad are after the event. A twist. | The Go Squad, Eidolon |
 | 730-P2.2.r00.900.005 | B-0187 | Ruled | The unmasking is an idea with real merit that seems to work until Eidolon pivots in an unexpected way. Racist fear is part of the pivot (Ruth is Black). It is an emotionally resonant pivotal scene near the climax, mirroring the first scene about the fear of taking action. | The Go Squad, Ruth Carter, Eidolon |
 | 730-P2.2.r00.900.006 | B-0188 | Ruled | The Go Squad are not immune or resistant to Eidolon; they should be terrified. Spitball, needing earlier setup: Firas's training in fear management (the fear a parkour master has to overcome, nearly a superpower), learned by each of them, is what lets them function. | Firas Bacchus, The Go Squad, Parkour and freerunning, Eidolon, Fear response: fight, flight or freeze as fuel |
-| 730-P2.2.r00.900.007 | B-0208 | Ruled | What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good. | Ruth Carter, The Go Squad, Eidolon, What makes for good leadership |
+| 730-P2.2.r00.900.007 | B-0208 | Ruled | What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good. | Ruth Carter, The Go Squad, Disbanding the squad, Eidolon, What makes for good leadership |
 | 730-P2.2.r00.900.008 | B-0220 | Ruled | What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening. | Firas Bacchus, Ruth Carter, The Go Squad, Firas's line on fear |
 | 730-P2.2.r00.900.009 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Ruth Carter, Harding Kain, Dr. Jericho, Leta Owolowo, Eidolon |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 730-P2.2.v00.610.001 | PROVISIONAL move 8 2 | Used | effect only, not shown |  |
 | 730-P2.2.v00.610.002 | PROVISIONAL move 8 3 | Used | effect only, not shown |  |
+| 730-P2.2.v00.610.003 | PROVISIONAL move 10 3 | Used |  |  |

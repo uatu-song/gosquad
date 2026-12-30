@@ -68,7 +68,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b00.800.011 | move 18 6 | Theme | they do it without Ahdia | Team and chosen family |
 | 510-1.2.b00.620.005 | move 18 7 | Knows | that Ahdia is home and exhausted, no reason to doubt it |  |
 
-## Rulings (75)
+## Rulings (76)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -106,8 +106,8 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.032 | B-0192 | Ruled | Working title for Book 2: Go Squad: Fear Response. | Fear response: fight, flight or freeze as fuel |
 | 510-1.2.r00.900.033 | B-0193 | Ruled | In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175. | Ahdia Bacchus, Ruth Carter, Leah Turner |
 | 510-1.2.r00.900.034 | B-0195 | Ruled | The squad does not close in on the shooter's identity in Book 2. Bourn probably knew the task was a long shot, given the shooter's clean entry and exit. | Director Harriet Bourn, The shooter, no face shown, Who shot Geneva: the reader isn't told |
-| 510-1.2.r00.900.035 | B-0205 | Ruled | Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover. | Ruth Carter, Victor Hernandez, Leah Turner, Leta Owolowo |
-| 510-1.2.r00.900.036 | B-0208 | Ruled | What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good. | Ruth Carter, Eidolon's fear amplification, Eidolon, What makes for good leadership |
+| 510-1.2.r00.900.035 | B-0205 | Ruled | Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover. | Ruth Carter, Victor Hernandez, Leah Turner, Disbanding the squad, Leta Owolowo |
+| 510-1.2.r00.900.036 | B-0208 | Ruled | What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good. | Ruth Carter, Eidolon's fear amplification, Disbanding the squad, Eidolon, What makes for good leadership |
 | 510-1.2.r00.900.037 | B-0209, changed in part by B-0213 | Ruled | Moves 2, 3, 4 (placeholder): flashbacks to the Go Squad's origins under Firas, near chapter 2. Replaces the march moments placed there (B-0082, B-0083, B-0085), which live in move 1. | Firas Bacchus, The march |
 | 510-1.2.r00.900.038 | B-0220 | Ruled | What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening. | Eidolon's fear amplification, Firas Bacchus, Ruth Carter, Firas's line on fear |
 | 510-1.2.r01.900.039 | B-0224 | Ruled | Chapter 1's eleven-shot beat structure is ratified, including the Go Squad talk on Korede's stream and the camera staying on Korede as the crowd thins. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | Korede Owolowo, Korede's phone and stream |
@@ -140,13 +140,14 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.066 | B-0415, changed in part by B-0430 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Leah Turner, Ruth Carter, Ahdia Bacchus, Ahdia's penthouse, The anonymous call to the squad is Ryu |
 | 510-1.2.r00.900.067 | B-0423 | Ruled | In the rescue the squad use smoke bombs and infrared, their trademark move. No one sees them. | Victor Hernandez, Leah Turner, The squad's infrared goggles, Smoke grenades, The squad gets Leah out without Ahdia, Smoke and infrared, the trademark move |
 | 510-1.2.r00.900.068 | B-0456, series | Ruled | Claude is to stop suggesting scenes that threaten the secret identity of the Go Squad. Exposing or endangering who they are is a seismic shift that changes the entire landscape, not something to reach for casually. Only Joe introduces such a turn. | The squad's identity is not to be threatened |
-| 510-1.2.r00.900.069 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.070 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.071 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.072 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.073 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.074 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.075 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r20.900.069 | B-0472 | Ruled | Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben. | Ruth Carter, Victor Hernandez, Ben Bukowski, Tess Whitford, Dr. Ryu Matsuda, Ahdia Bacchus, Ahdia's penthouse, Leah Turner, CADENS, FAERIS, Disbanding the squad, Leta Owolowo, Eidolon targets Ruth |
+| 510-1.2.r00.900.070 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.071 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.072 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.073 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.074 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.075 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.076 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (22)
 

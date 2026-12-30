@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 76 | 15 |  | 91 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 4 | 16 | 20 |
+| ruling only |  |  | 5 | 16 | 21 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1445,6 +1445,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: A 1 to 4
 - Shown: Book 2 hall afterward 1-4 (The convention crowd, Ben Bukowski, The convention security lead, The guard put on the lighting rig)
 - Told: Book 2 move 8 8 PROVISIONAL (Ben Bukowski, The detective who questions Ben); Book 2 move 11 6 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+
+**T5.2010.110~2030.010** Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there (920-P153; somewhere between)
+- Placed by: before Ruth's first visit, where she sees them; when it began is not ruled, the start here is only the night of the shooting
+- Rulings: B-0474, B-0476
 
 **T5.2010.120** Bourn on her knees, then she gives Ben the order (920-P50; before/after only)
 - Placed by: A 6 and 7

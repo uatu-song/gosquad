@@ -290,3 +290,9 @@ faerisfield|610|FAERIS's field adaptive abilities (limited range)||field adaptiv
 eidolonreading|250|The CADENS reading over Caledonia since the shooting||CADENS reading
 ancientsignals|730|The ancient histories in the signals Jericho studies||ancient histories
 jerichoknows|720|How Jericho knows about Eidolon||for how he knows
+# added 2026-12-30 (B-0470 to B-0476; moves 20 to 22 are a shape only)
+eidoloncadens|720|Eidolon is already inside CADENS, influenced by Jericho||already in CADENS/already affected by Eidolon
+eidolonruth|710|Eidolon targets Ruth||Eidolon targets her/affecting Ruth/affect Ruth/latest to succumb/beginning of her fear state
++disband||||disband/disbands/disbanding
+jerichoimmune|730|Jericho has no fears and is immune to Eidolon||immune to Eidolon
+eidolonpov|710|Eidolon's moving point of view||POV camera
