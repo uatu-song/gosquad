@@ -1636,3 +1636,7 @@ Claude had read move 12 as Ahdia's hidden strike at the source Kain and said its
 **Joe, verbatim:** "Ahdia's strike at 12 just needs to be a different metaphor"
 
 No row. The reading of 12 is open again.
+
+**Joe, verbatim (reading Claude's list of what move 12 must carry):** "Sounds like she tried to kidnap him."
+
+Reading, no row. It would place his earlier ruling B-0147 (Book 3 reveal: Ahdia attempted to abscond Kain and got a decoy that melts) at move 12 of Book 2, unseen. Board: the queen gives check and an enemy piece steps in between.
