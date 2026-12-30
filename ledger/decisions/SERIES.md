@@ -59,3 +59,27 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The seven previous Temporalists were all from different worlds. None was on Earth; Ahdia is Earth's first. Joe: cleaner and more expansive. (Detail in 5_story_bibles/artifacts/Hyper_Seed.md is plan, not ruled beyond this.)
 
 **Filed:** MECHANICS:MEC-HYPER-SEED, POWERS:CHR-AHDIA
+
+## 2026-12-30: Ahdia and Ryu: will they, won't they (B-0339)
+
+**Joe, verbatim:** "Something related to that plotline, the most important thing to foster up to that point is a will they won't they dynamic between Ahdia and Ryu."
+
+**Ruled:** The most important thing to foster up to the Book 4 cliffhanger where Ahdia is lost is a will-they-won't-they dynamic between Ahdia and Ryu. (Reading: 'that plotline' and 'that point' are the losing of Ahdia that ends the first half of Book 4, so this covers Books 2, 3 and the first half of Book 4.)
+
+**Filed:** REL:CHR-AHDIA+CHR-RYU
+
+## 2026-12-30: Book 4 will be split into two books (B-0340)
+
+**Joe, verbatim:** "I'm pretty sure book 4 will need to be split, just like book 2 was split into two books. Book 4, if I'm correct was originally book 3"
+
+**Ruled:** Joe is pretty sure Book 4 (originally Book 3, before Book 2 was split) will need to be split in two, as Book 2 was. (Reading: this makes Books 4 and 5 and moves every later book up one.)
+
+**Filed:** book-level
+
+## 2026-12-30: Five planned books, four with architecture in the PGNs (B-0341)
+
+**Joe, verbatim:** "That's 5 planned books, with basic architecture for 4 of them in the PGNs"
+
+**Ruled:** Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
+
+**Filed:** book-level

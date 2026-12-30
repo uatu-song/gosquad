@@ -465,3 +465,43 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** On Joe's word, Claude laid out beats for moves 8 to 11 in BEATS_FEAR_RESPONSE.md, PROPOSED and not ratified, to be worked from: move 8 the morning after (Leah's counter, Ryu benches Ahdia, Ben held as a witness), move 9 Victor gets Ben out, Kain announces, Ruth takes the chair, move 10 Ruth goes inside CADENS for Bourn, move 11 Jericho's helpful answer turns suspicion on Tess. Nothing in them is canon until Joe marks it.
 
 **Filed:** book-level
+
+## 2026-12-30: Tess's personal FAERIS must be established early (B-0332)
+
+**Joe, verbatim:** "I think we need to establish earlier, and I can easily picture where, that Tess relies on a personal FAERIS for her powers."
+
+**Ruled:** Book 2 has to establish early, before the suspicion at move 11, that Tess relies on a personal FAERIS for her powers. Joe can picture where; the place is not yet stated.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: Where Tess's personal FAERIS is established (B-0333)
+
+**Joe, verbatim:** "When they teleport to the MCC. No need to draw attention to it with anyone saying anything. A few people arrive with her and the rest with Ahdia and her FAERIS"
+
+**Ruled:** It is established at the teleport to the MCC that opens the debate: a few people arrive with Tess and her FAERIS, the rest with Ahdia and her FAERIS. Shown only; nobody says anything to draw attention to it.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: What the FAERIS drones are (B-0334)
+
+**Joe, verbatim:** "FAERIS drones are the invisible cameras that allows Ahdia to do her job"
+
+**Ruled:** FAERIS drones are the invisible cameras that allow Ahdia to do her job. They are not seen.
+
+**Filed:** MECHANICS:MEC-FAERIS
+
+## 2026-12-30: FAERIS drones: stealth (B-0335)
+
+**Joe, verbatim:** "They're only invisible when they're in stealth. Visible, otherwise."
+
+**Ruled:** FAERIS drones are invisible only when they are in stealth. Otherwise they are visible.
+
+**Filed:** book-level; amends B-0334
+
+## 2026-12-30: Back to basics: still sharp, original suits, new parkour (B-0337)
+
+**Joe, verbatim:** "I don't think they should do it badly. I think they are still sharp, just out of some practice and the battlesuits are too clunky for them so they have to switch back to their original suits, keeping their visor HUD and communicators. Also, this could be a perfect place to start describing parkour moves. And I mean things we didn't describe before, like the crazy daredevil videos online of people scaling crazy heights, or jumping from ridiculous heights to grab city infrastructure in unexpected ways to get to the ground safely. Just a verbal description of these videos--I can maybe find some and share clips here that you can use the writing style guide to describe. There are a few style guides for different types of writing like fights, and montages"
+
+**Ruled:** Back to basics is not the squad doing it badly. They are still sharp, just out of some practice. The battlesuits are too clunky for it, so they switch back to their original suits, keeping the visor HUD and communicators. This is the place to start describing parkour moves not described before: the daredevil kind seen in online videos, scaling extreme heights, jumping from ridiculous heights and catching city infrastructure in unexpected ways to reach the ground safely. Joe may share clips; they are to be described using the writing style guides (fights, montages).
+
+**Filed:** book-level
