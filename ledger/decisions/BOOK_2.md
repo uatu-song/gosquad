@@ -1118,3 +1118,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Leah's knee is injured in the roundup, so she does not step her legs over her tied wrists. The legs-over-the-wrists move is cut; the detainees get the phone from her shoe instead.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0414
+
+## 2026-12-30: Move 17: how Ryu knows and tips; revealed later (B-0430)
+
+**Joe, verbatim:** "No, Ryu is a member of CADENS. They literally said they can get surveillance anywhere. Just assume he uses his resources. It's enough that he knows the phone call came, and the anonymous call came from him (which we can reveal later)."
+
+**Ruled:** Ryu does not need to hear the voicemail. He is a member of CADENS, which can get surveillance anywhere; assume he uses his resources. It is enough that he knows the phone call came. The anonymous call came from him, which can be revealed later.
+
+**Filed:** ARCS:CHR-RYU; amends B-0415
