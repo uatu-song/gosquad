@@ -10686,11 +10686,11 @@
 ]
 },
 {
-"code": "920-P67",
-"at": "T5.2020.058",
+"code": "920-P68",
+"at": "T5.2020.0575",
 "how": "order",
-"title": "The squad trains inside the shuttered Academy",
-"why": "M9 6d",
+"title": "The squad is inside the Academy among Firas's things",
+"why": "M9 6d; between arriving and training",
 "by": [],
 "part": [],
 "seen": [
@@ -10700,6 +10700,32 @@
 "c": "M9",
 "a": 6.04,
 "z": 6.04,
+"who": [
+"100-2",
+"100-19",
+"100-21",
+"100-16",
+"100-20"
+],
+"prop": "PROVISIONAL"
+}
+]
+},
+{
+"code": "920-P67",
+"at": "T5.2020.058",
+"how": "order",
+"title": "The squad trains inside the shuttered Academy",
+"why": "M9 6e",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M9",
+"a": 6.05,
+"z": 6.05,
 "who": [
 "100-2",
 "100-19",

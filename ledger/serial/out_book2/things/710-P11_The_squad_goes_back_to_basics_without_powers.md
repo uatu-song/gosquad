@@ -19,5 +19,5 @@ Beats and rulings, not finished pages.
 | 710-P11.2.v00.610.003 | PROVISIONAL move 9 6 | Used |  |  |
 | 710-P11.2.v00.610.004 | PROVISIONAL move 9 6a | Used |  |  |
 | 710-P11.2.v00.610.005 | PROVISIONAL move 9 6b | Used |  |  |
-| 710-P11.2.v00.610.006 | PROVISIONAL move 9 6d | Used |  |  |
+| 710-P11.2.v00.610.006 | PROVISIONAL move 9 6e | Used |  |  |
 | 710-P11.2.v00.610.007 | PROVISIONAL move 11 6 | Used |  |  |

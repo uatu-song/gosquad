@@ -59,6 +59,8 @@ battlesuits|220|The squad's battle suits||battle suits
 origsuits|220|The squad's original suits||original suit/original suits
 squadcomms|220|The squad's communicators||communicator/communicators
 roofjump|710|Ruth jumps off the roof||
+firaspics|350|The pictures in the Academy||
+firasroom|710|The Academy shows who Firas was||show, not tell, as much about Firas
 reopening|710|The Academy is shuttered; its reopening is the payoff||reopening/shuttered Parkour Academy/Parkour Academy scene
 training|710|The squad trains without the battle suits||simply training
 runroofs|410|The rooftops of the squad's training runs||

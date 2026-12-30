@@ -8,7 +8,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 26 | 8 |  | 34 |
-| PROVISIONAL |  | 14 |  |  | 14 |
+| PROVISIONAL |  | 15 |  |  | 15 |
 | PROPOSED |  |  |  |  | 0 |
 | ruling only |  |  | 3 | 16 | 19 |
 
@@ -1481,9 +1481,13 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M9 6c
 - Shown: Book 2 move 9 6c PROVISIONAL (Victor Hernandez, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski)
 
-**T5.2020.058** The squad trains inside the shuttered Academy (920-P67; before/after only; PROVISIONAL)
-- Placed by: M9 6d
+**T5.2020.0575** The squad is inside the Academy among Firas's things (920-P68; before/after only; PROVISIONAL)
+- Placed by: M9 6d; between arriving and training
 - Shown: Book 2 move 9 6d PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
+
+**T5.2020.058** The squad trains inside the shuttered Academy (920-P67; before/after only; PROVISIONAL)
+- Placed by: M9 6e
+- Shown: Book 2 move 9 6e PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
 **T5.2020.060** Ryu gives Ruth a time and a door from Overseer (920-P64; before/after only; PROVISIONAL)
 - Placed by: M9 7: "Afterward", at the Academy door as they come out

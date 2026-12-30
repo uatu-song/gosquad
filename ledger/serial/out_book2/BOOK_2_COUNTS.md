@@ -1,9 +1,9 @@
 # Book 2 so far: beats and rulings, NOT finished pages
 
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
-- Beats ratified PROVISIONALLY: 33: move 8 (chapter not set) = 8, move 9 (chapter not set) = 11, move 10 (chapter not set) = 7, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
+- Beats ratified PROVISIONALLY: 34: move 8 (chapter not set) = 8, move 9 (chapter not set) = 12, move 10 (chapter not set) = 7, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 486 in force (304 for Book 2, 182 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 487 in force (305 for Book 2, 182 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -14,7 +14,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 100-1 | Firas Bacchus | 5 | 17 | 2 |  |
+| 100-1 | Firas Bacchus | 5 | 18 | 4 |  |
 | 100-2 | Ruth Carter | 5 | 45 | 16 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
@@ -136,6 +136,12 @@
 |---|---|---|---|---|---|
 | 311-P1 | The cop's holstered gun at the counter |  |  | 1 |  |
 
+## 312 Props, weapons: blades
+
+| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
+|---|---|---|---|---|---|
+| 312-2 | The dagger on Firas's filing cabinet |  | 1 | 1 |  |
+
 ## 313 Props, weapons: blunt and improvised
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
@@ -189,6 +195,13 @@
 |---|---|---|---|---|---|
 | 350-15 | Ahdia's couch | 1 |  |  |  |
 | 350-24 | Ahdia's snacks and drinks | 3 |  |  |  |
+| 350-35 | The Academy mats |  |  | 1 |  |
+| 350-36 | The plyo box |  |  | 1 |  |
+| 350-39 | Firas's filing cabinet |  |  | 1 |  |
+| 350-41 | The Academy's air-conditioning unit |  |  | 1 |  |
+| 350-93 | The Academy couch |  |  | 1 |  |
+| 350-95 | The Academy mirrors |  |  | 1 |  |
+| 350-116 | The Academy whiteboard |  |  | 1 |  |
 | 350-127 | Bourn's desk and chair |  |  | 1 |  |
 | 350-132 | The podium and flags at Kain's press conference |  |  | 1 |  |
 | 350-P1 | The shape with too many sides | 1 |  |  |  |
@@ -200,6 +213,7 @@
 | 350-P7 | Victor's box of pastries |  |  | 1 |  |
 | 350-P8 | Jericho's drawing on the glass |  |  | 1 |  |
 | 350-P9 | A stranger's TV seen through a window |  |  | 2 |  |
+| 350-P10 | The pictures in the Academy |  |  | 1 |  |
 
 ## 360 Props: restraints and fixtures
 
@@ -239,7 +253,10 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 430-1 | The parkour school (the Academy) |  | 5 | 3 |  |
+| 430-1 | The parkour school (the Academy) |  | 6 | 4 |  |
+| 430-2 | Firas's office at the Academy |  |  | 1 |  |
+| 430-3 | The Academy climbing wall |  |  | 1 |  |
+| 430-5 | The room over the Academy office |  |  | 1 |  |
 
 ## 440 Places: CADENS sites
 
@@ -268,7 +285,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 510-1 | The Go Squad | 13 | 65 | 8 |  |
+| 510-1 | The Go Squad | 13 | 65 | 9 |  |
 
 ## 520 Organizations: police, military, government
 
@@ -302,7 +319,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 620-1 | Parkour and freerunning | 2 | 14 | 5 |  |
+| 620-1 | Parkour and freerunning | 2 | 15 | 5 |  |
 | 620-4 | Hand to hand fighting | 2 |  |  |  |
 | 620-6 | Medicine | 1 |  |  |  |
 | 620-7 | Tactics and planning | 3 |  |  |  |
@@ -342,7 +359,7 @@
 | 710-7 | Freezing time costs Ahdia something | 5 |  | 1 |  |
 | 710-12 | Squad rule: no guns |  | 1 |  |  |
 | 710-13 | Kain collects artifacts |  | 1 |  |  |
-| 710-16 | Firas goes into the singularity | 1 | 2 |  |  |
+| 710-16 | Firas goes into the singularity | 1 | 2 | 1 |  |
 | 710-26 | Victor and Leah | 4 | 6 |  |  |
 | 710-30 | Tess can't repeat the teleport |  | 1 |  |  |
 | 710-48 | Eighteen months to live |  | 1 |  |  |
@@ -396,7 +413,8 @@
 | 710-P48 | The "ingenue of an illusionist troupe" line | 1 | 1 |  |  |
 | 710-P49 | Ruth jumps off the roof |  |  | 2 |  |
 | 710-P50 | The squad trains without the battle suits |  | 1 | 5 |  |
-| 710-P51 | The Academy is shuttered; its reopening is the payoff |  | 3 | 2 |  |
+| 710-P51 | The Academy is shuttered; its reopening is the payoff |  | 4 | 2 |  |
+| 710-P52 | The Academy shows who Firas was |  | 1 | 2 |  |
 
 ## 720 Story: secrets
 
@@ -455,7 +473,7 @@
 | 810-8 | Depression and isolation | 3 |  |  |  |
 | 810-9 | Surveillance and being watched | 3 |  |  |  |
 | 810-10 | Power and what it costs the body | 10 |  | 3 |  |
-| 810-11 | Grief and how to carry it | 5 | 4 | 2 |  |
+| 810-11 | Grief and how to carry it | 5 | 4 | 3 |  |
 | 810-12 | Worthy vs useful | 2 |  |  |  |
 | 810-13 | Team and chosen family |  |  | 3 |  |
 | 810-15 | Impunity of the powerful | 1 |  | 2 |  |
@@ -489,17 +507,17 @@
 | 830-4 | Irony (words or situation) | 20 |  | 10 |  |
 | 830-5 | Simile | 9 |  | 2 |  |
 | 830-6 | Metaphor | 2 |  |  |  |
-| 830-8 | Personification | 2 |  |  |  |
+| 830-8 | Personification | 2 |  | 2 |  |
 | 830-9 | Sound words | 1 |  |  |  |
 | 830-11 | Contrast (not this, that) | 8 |  | 2 |  |
 | 830-12 | Paradox | 1 |  | 1 |  |
-| 830-13 | Callback to an earlier page | 11 |  | 4 |  |
+| 830-13 | Callback to an earlier page | 11 |  | 5 |  |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 12 |  | 5 |  |
 | 830-15 | Foreshadowing | 12 |  | 7 |  |
 | 830-16 | Understatement | 1 |  |  |  |
 | 830-18 | Cliffhanger or closing hook | 11 |  | 4 |  |
 | 830-19 | Flashback or playback | 3 |  |  |  |
-| 830-20 | Symbol | 17 |  | 5 |  |
+| 830-20 | Symbol | 17 |  | 6 |  |
 
 ## 840 Craft: point of view
 
@@ -603,6 +621,7 @@
 | 920-P65 | Event: The squad trains on the move without the battle suits |  |  | 1 |  |
 | 920-P66 | Event: Ruth has led the squad to the Academy, shuttered and dusty |  |  | 1 |  |
 | 920-P67 | Event: The squad trains inside the shuttered Academy |  |  | 1 |  |
+| 920-P68 | Event: The squad is inside the Academy among Firas's things |  |  | 1 |  |
 
 ## Rulings that name no one thing
 

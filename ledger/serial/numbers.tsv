@@ -615,6 +615,7 @@
 350	P7	pastries		Victor's box of pastries
 350	P8	drawing		Jericho's drawing on the glass
 350	P9	windowtv		A stranger's TV seen through a window
+350	P10	firaspics		The pictures in the Academy
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -1032,6 +1033,7 @@
 710	P49	roofjump		Ruth jumps off the roof
 710	P50	training		The squad trains without the battle suits
 710	P51	reopening		The Academy is shuttered; its reopening is the payoff
+710	P52	firasroom		The Academy shows who Firas was
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1722,3 +1724,4 @@
 920	P65	b_trainrun		Event: The squad trains on the move without the battle suits
 920	P66	b_academyback		Event: Ruth has led the squad to the Academy, shuttered and dusty
 920	P67	b_academytrain		Event: The squad trains inside the shuttered Academy
+920	P68	b_academyinside		Event: The squad is inside the Academy among Firas's things
