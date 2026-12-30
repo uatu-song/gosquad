@@ -947,3 +947,27 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise).
 
 **Filed:** ARCS:CHR-LEAH; amends B-0407
+
+## 2026-12-30: Move 17: what the arrest is for (B-0409)
+
+**Joe, verbatim:** "Even cuttable, tbh, but it does show value of Ahdia failing her team"
+
+**Ruled:** Leah's arrest is even cuttable, but it earns its place by showing Ahdia failing her team (the promise, then the call that rings out).
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-LEAH; amends B-0408
+
+## 2026-12-30: Move 17: Webb is one of the friends; Leah reacts; they retaliate (B-0410)
+
+**Joe, verbatim:** "Maybe a group of cops walk in, and the one talking directly to Leah says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and maybe she can't help but react angrily at the cop the killed Bennett. So, the cop that got reamed out for leaking info goes into the shop to harass her, brings a few friends, and Webb is one of them. It triggers Leah, they retaliate."
+
+**Ruled:** Offered as a maybe: the cop who got reamed out for leaking info goes into the shop to harass Leah and brings a few friends; Webb is one of them. The cop talking to her says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and she can't help but react angrily at the cop who killed Bennett. It triggers Leah; they retaliate (the arrest). So Webb is back in the scene, but as one of the group, with no personal history with Leah.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0408
+
+## 2026-12-30: Move 17 ratified as reworked (B-0411)
+
+**Joe, verbatim:** "ratify, move forward"
+
+**Ruled:** Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her.
+
+**Filed:** book-level
