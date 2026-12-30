@@ -955,3 +955,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Leah's arrest is even cuttable, but it earns its place by showing Ahdia failing her team (the promise, then the call that rings out).
 
 **Filed:** ARCS:CHR-AHDIA, ARCS:CHR-LEAH; amends B-0408
+
+## 2026-12-30: Move 17: Webb is one of the friends; Leah reacts; they retaliate (B-0410)
+
+**Joe, verbatim:** "Maybe a group of cops walk in, and the one talking directly to Leah says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and maybe she can't help but react angrily at the cop the killed Bennett. So, the cop that got reamed out for leaking info goes into the shop to harass her, brings a few friends, and Webb is one of them. It triggers Leah, they retaliate."
+
+**Ruled:** Offered as a maybe: the cop who got reamed out for leaking info goes into the shop to harass Leah and brings a few friends; Webb is one of them. The cop talking to her says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and she can't help but react angrily at the cop who killed Bennett. It triggers Leah; they retaliate (the arrest). So Webb is back in the scene, but as one of the group, with no personal history with Leah.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0408
