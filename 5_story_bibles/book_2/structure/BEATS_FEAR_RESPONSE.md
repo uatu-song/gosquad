@@ -356,7 +356,7 @@ Rests on (ruled): the ball sits at move 15, where Kain moves to safety beside th
 6a. Down again, shoes back on, a leaf out of her hair, and onto the floor beside Korede before the song ends.
 7. THE STEPS OUTSIDE. Her father walks her to the door, kisses her forehead, says come to dinner. Heels off on the pavement. Korede: "Did we get anything?" Tess: "I don't know. Something that sounded like nonsense." They ride the bus home together, her heels in her lap, his bow tie undone. (Changed 2026-12-30 for B-0396: Korede does not know she is Go Squad, so she does not climb in front of him.)
 
-### Move 16: Ben's evidence lands, and Kain turns it into a conspiracy theory — PROPOSED, laid out by Claude 2026-12-30, not ratified
+### Move 16: Ben's evidence lands, and Kain turns it into "Fake news!" — PROPOSED, laid out by Claude 2026-12-30, not ratified
 
 Rests on (ruled): at move 16 Ben's evidence lands and Kain turns it into "conspiracy theory", discrediting him (B-0199); 13 to 16 the squad is confident too early (B-0163); the narrative shows the blindness of the people going through it, not the machinations (B-0211). Why Ben, and why in the open (Claude's): he is the one who believes in the proper way of doing things, and he is the only one who can stand up bare-faced; a mask is a terrorist since move 12. Everything below is Claude's.
 
@@ -364,7 +364,7 @@ Rests on (ruled): at move 16 Ben's evidence lands and Kain turns it into "conspi
 2. A KAIN TOWN HALL in a high-school gym. Bleachers full. Ben in the line for the microphone, shuffling forward, the cheque in his inside pocket. The men in the outfit's jackets on the doors nod to him; he works with them.
 3. His turn. He says it plainly, the way he would give a report: the police shift pulled off the hall by the chief's office, private guards booked two days before, paid for by Kain's foundation. He holds the cheque up. The gym goes quiet.
 4. Kain does not flinch. He is not the rattled man of move 12; he is comfortable. He knows Ben's name. "Mr. Bukowski. You work for me." The first laugh. Then, grave: yes, the foundation paid. A threat came in, the city was stretched, he put up his own money to protect a rival, and it was not enough, and he lives with that.
-5. He turns it over gently, to the room: and this gentleman has worked out that he paid to protect her in order to hurt her. Grief goes looking for a villain. Somebody in the bleachers supplies the words for him: conspiracy theory. The crowd goes with it at once, faster than a crowd should. Phones come up.
+5. He turns it over gently, to the room: and this gentleman has worked out that he paid to protect her in order to hurt her. Grief goes looking for a villain. Somebody in the bleachers supplies the words for him, shouted: "Fake news!" (Joe 2026-12-30, B-0400; this replaces "conspiracy theory"). The crowd goes with it at once, faster than a crowd should. Phones come up.
 6. Ben's own coworkers walk him out, kindly, one of them apologizing. At the door they ask for the jacket back.
 7. THE KERB. By the time he reaches it he is a clip. Leah holds her phone out without a word: his face, the cheque, a caption. Nobody says they were sure yesterday. Ben does not run home. He walks.
 

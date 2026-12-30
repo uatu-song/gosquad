@@ -875,3 +875,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** At the ball Korede is challenged for being Black by the racist cops, in the form of benevolent racism: "So well-spoken."
 
 **Filed:** ARCS:CHR-KOREDE
+
+## 2026-12-30: Move 16: the cry is Fake news! (B-0400)
+
+**Joe, verbatim:** "Change conspiracy theory to "Fake news!""
+
+**Ruled:** Where Ben's evidence is turned on him, the words are "Fake news!", not "conspiracy theory".
+
+**Filed:** ARCS:CHR-BEN; amends B-0199
