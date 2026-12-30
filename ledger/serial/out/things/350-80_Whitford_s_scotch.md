@@ -9,10 +9,12 @@ Props: personal and household.
 
 ## 110 Named
 
-17:131
+| Story time | Lines |
+|---|---|
+| T5.1400.040 | 17:131 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-80.1.17.610.001 | 17:131 | barely touched | Chief John Whitford |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-80.1.17.610.001 | 17:131 | barely touched | Chief John Whitford | T5.1400.040 |

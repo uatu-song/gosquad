@@ -8,6 +8,6 @@ Props: clothing and worn items.
 
 ## 220 Wears
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 340-47.1.30.220.001 | 30:325 |  | Leah Turner |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 340-47.1.30.220.001 | 30:325 |  | Leah Turner | T5.1520.060 |

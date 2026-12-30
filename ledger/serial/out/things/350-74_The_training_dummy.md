@@ -9,10 +9,12 @@ Props: personal and household. Named code in the ledgers: ITM-ACADEMY-TRAINING-D
 
 ## 110 Named
 
-16:49
+| Story time | Lines |
+|---|---|
+| T5.1230.010 | 16:49 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-74.1.16.610.001 | 16:49 | thrown into a wall |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-74.1.16.610.001 | 16:49 | thrown into a wall |  | T5.1230.010 |

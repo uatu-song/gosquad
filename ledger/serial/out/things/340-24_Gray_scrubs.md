@@ -9,10 +9,12 @@ Props: clothing and worn items.
 
 ## 110 Named
 
-15:101
+| Story time | Lines |
+|---|---|
+| T5.1140.060 | 15:101 |
 
 ## 220 Wears
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 340-24.1.15.220.001 | 15:101 |  | Ahdia Bacchus |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 340-24.1.15.220.001 | 15:101 |  | Ahdia Bacchus | T5.1140.060 |

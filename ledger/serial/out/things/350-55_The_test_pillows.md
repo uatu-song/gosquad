@@ -8,7 +8,7 @@ Props: personal and household.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-55.1.14b.610.001 | 14b:41 |  |  |
-| 350-55.1.14b.610.002 | 14b:45 | broken | The framed photo Ahdia breaks |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-55.1.14b.610.001 | 14b:41 |  |  | T5.1130.010 |
+| 350-55.1.14b.610.002 | 14b:45 | broken | The framed photo Ahdia breaks | T5.1130.010 |

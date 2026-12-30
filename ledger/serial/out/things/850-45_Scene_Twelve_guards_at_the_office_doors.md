@@ -8,6 +8,6 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-45.1.21.650.001 | 21:287 | line 287 | Kain's mansion guards, The guard at the balcony window |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-45.1.21.650.001 | 21:287 | line 287 | Kain's mansion guards, The guard at the balcony window | T5.1510.140 |

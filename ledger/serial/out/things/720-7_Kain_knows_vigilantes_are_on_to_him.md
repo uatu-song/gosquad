@@ -8,6 +8,6 @@ Story: secrets. Named code in the ledgers: SEC-WHAT-KAIN-KNOWS.
 
 ## 620 Knows
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 720-7.1.07.620.001 | 7:41 | of the "boy wonder" | Harding Kain |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 720-7.1.07.620.001 | 7:41 | of the "boy wonder" | Harding Kain | T5.1110.090 |

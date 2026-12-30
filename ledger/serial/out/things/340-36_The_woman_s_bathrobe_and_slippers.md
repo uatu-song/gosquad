@@ -9,12 +9,12 @@ Props: clothing and worn items.
 
 ## 220 Wears
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 340-36.1.22.220.001 | 22:143 |  | The woman in the bathrobe |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 340-36.1.22.220.001 | 22:143 |  | The woman in the bathrobe | T5.1510.180 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 340-36.1.22.610.001 | 22:149 | the pocket |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 340-36.1.22.610.001 | 22:149 | the pocket |  | T5.1510.180 |

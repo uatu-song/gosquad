@@ -9,12 +9,12 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-79.1.21.630.001 | 21:273 | "eight went busy at once" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-79.1.21.630.001 | 21:273 | "eight went busy at once" |  | T5.1510.140 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-79.1.21.640.001 | 21:279 | "His heel was still on it" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-79.1.21.640.001 | 21:279 | "His heel was still on it" |  | T5.1510.140 |

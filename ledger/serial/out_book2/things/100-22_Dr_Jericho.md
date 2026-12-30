@@ -6,7 +6,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-22.2.r00.900.001 | B-0016 | Ruled | Geneva Windrow is shot early and killed; the shooter is Jericho | Geneva Windrow, The shooter, no face shown |
+| 100-22.2.r00.900.001 | B-0016 | Ruled | Geneva Windrow is shot early and killed; the shooter is Jericho | Geneva Windrow, The shooter, no face shown, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 | 100-22.2.r00.900.002 | B-0139 | Ruled | The true hidden hand of Book 2 is Raz Jericho, not Eidolon. The reader has no clue; for story structure he is the invisible hand. | Eidolon |
 | 100-22.2.r00.900.003 | B-0140 | Ruled | Jericho plays both sides. He has no loyalty to Kain or Bellatrix; he is an opportunist looking to become a god. | Harding Kain, Bellatrix |
 | 100-22.2.r00.900.004 | B-0141 | Ruled | Jericho's pieces in Book 2's game come from both colours: White's a-pawn (11.a3) and Black pieces that never act and survive. Reading to confirm: White a-pawn, Black b-pawn, Black f-pawn. Purpose: seed his later heel turn. |  |
@@ -28,13 +28,13 @@ Beats and rulings, not finished pages.
 | 100-22.2.r00.900.020 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), CADENS, FAERIS, THE POLICE, everything, Geneva Windrow |
 | 100-22.2.r00.900.021 | OG-0014, series | Ruled | Jericho may aim to usurp it. | The Conclave |
 | 100-22.2.r00.900.022 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, THE POLICE, everything |
-| 100-22.2.r00.900.023 | TM-0012, series | Ruled | In every timeline it is Faraz, as Jericho, who has Geneva shot. | Faraz Bacchus, Geneva Windrow |
+| 100-22.2.r00.900.023 | TM-0012, series | Ruled | In every timeline it is Faraz, as Jericho, who has Geneva shot. | Faraz Bacchus, Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 | 100-22.2.r00.900.024 | T-0644, series | Ruled | Faraz's present-day identity is withheld. 'Dr. Jericho could be a returning Faraz' is a maybe, NOT ratified ('That could be a reveal, I don't know'). | The parents' disappearance in Montana, Faraz Bacchus |
 | 100-22.2.r00.900.025 | T-0680, series | Ruled | Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded). | Jericho ambition, Faraz Bacchus, The Conclave |
 | 100-22.2.r00.900.026 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Geneva's assassination, CADENS, FAERIS, The shooter, no face shown |
 | 100-22.2.r00.900.027 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, CADENS, THE POLICE, everything |
 | 100-22.2.r00.900.028 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, CADENS, THE POLICE, everything |
-| 100-22.2.r00.900.029 | Y-0074, changed in part by B-0266 | Ruled | It recurs only because Faraz/Raz chooses it each time | Faraz Bacchus |
+| 100-22.2.r00.900.029 | Y-0074, changed in part by B-0266 | Ruled | It recurs only because Faraz/Raz chooses it each time | Faraz Bacchus, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 
 ## PROPOSED beats, not ratified, not in any total (9)
 

@@ -9,11 +9,14 @@ Props, weapons: firearms and launchers.
 
 ## 110 Named
 
-5:8, 5:36, 14a:109
+| Story time | Lines |
+|---|---|
+| T5.1110.030 | 5:8, 5:36 |
+| T5.1110.160 | 14a:109 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 311-1.1.05.610.001 | 5:8 |  |  |
-| 311-1.1.05.610.002 | 5:36 | shoots him | The man with the shotgun at the trapdoor |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 311-1.1.05.610.001 | 5:8 |  |  | T5.1110.030 |
+| 311-1.1.05.610.002 | 5:36 | shoots him | The man with the shotgun at the trapdoor | T5.1110.030 |

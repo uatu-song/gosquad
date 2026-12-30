@@ -8,6 +8,6 @@ Props: restraints and fixtures.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 360-1.1.01.610.001 | 1:25 |  | The scaffolding on Firas's route, The stack of lumber on Firas's route |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 360-1.1.01.610.001 | 1:25 |  | The scaffolding on Firas's route, The stack of lumber on Firas's route | T5.1100.020 |

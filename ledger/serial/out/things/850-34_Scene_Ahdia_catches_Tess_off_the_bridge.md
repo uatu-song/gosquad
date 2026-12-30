@@ -8,6 +8,6 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-34.1.14b.650.001 | 14b:77 | lines 77 to 93 | Tess Whitford, Ahdia Bacchus |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-34.1.14b.650.001 | 14b:77 | lines 77 to 93 | Tess Whitford, Ahdia Bacchus | T5.1130.110 |

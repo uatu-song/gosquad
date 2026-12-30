@@ -9,10 +9,12 @@ Props: personal and household. Named code in the ledgers: ITM-TESS-SERTRALINE-BO
 
 ## 110 Named
 
-14b:61
+| Story time | Lines |
+|---|---|
+| T5.1130.040 | 14b:61 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-60.1.14b.610.001 | 14b:61 | 100mg |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-60.1.14b.610.001 | 14b:61 | 100mg |  | T5.1130.040 |

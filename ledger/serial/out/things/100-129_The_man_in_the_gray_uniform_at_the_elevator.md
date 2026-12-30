@@ -10,18 +10,18 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 100 On the page
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-129.1.30.100.001 | 30:379 | line 379 |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-129.1.30.100.001 | 30:379 | line 379 |  | T5.1510.460~1520.070 |
 
 ## 210 Looks
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-129.1.30.210.001 | 30:379 | gray uniform |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-129.1.30.210.001 | 30:379 | gray uniform |  | T5.1510.460~1520.070 |
 
 ## 600 Acts
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-129.1.30.600.001 | 30:379 | steps aside |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-129.1.30.600.001 | 30:379 | steps aside |  | T5.1510.460~1520.070 |

@@ -97,6 +97,13 @@
 | 810-16 | What if | 2 |  |  |
 | 810-P2 | What makes for good leadership |  | 1 |  |
 
+## 920 Time: events, in story order
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 920-P61 | Event: Book 3 covers the same period as Book 2, from Ahdia's side | 1 |  |  |
+| 920-P62 | Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down | 1 |  |  |
+
 ## Every ruling filed under Book 3
 
 - B-0021: Ahdia's retelling of what she did during Book 2, with ties back to Book 2; she learns the physics of time travel; ends with Ahdia Prime revealed

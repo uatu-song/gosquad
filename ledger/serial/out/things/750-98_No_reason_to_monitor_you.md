@@ -9,12 +9,12 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-98.1.30.630.001 | 30:105 | "We have no reason to monitor you anymore" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-98.1.30.630.001 | 30:105 | "We have no reason to monitor you anymore" |  | T5.1520.030 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-98.1.30.640.001 | 30:359 | "a machine she had taken out of a hangar" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-98.1.30.640.001 | 30:359 | "a machine she had taken out of a hangar" |  | T5.1520.070 |

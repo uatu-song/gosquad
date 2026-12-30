@@ -9,10 +9,12 @@ Story: lore and world history.
 
 ## 110 Named
 
-13:139
+| Story time | Lines |
+|---|---|
+| T5.1140.030 | 13:139 |
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 730-5.1.13.200.001 | 13:139 | first freeze trapped and aged them decades | The Temporalist lineage |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 730-5.1.13.200.001 | 13:139 | first freeze trapped and aged them decades | The Temporalist lineage | T5.1140.030 |

@@ -8,6 +8,6 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-56.1.28.650.001 | 28:5 | lines 5 to 75 | Harding Kain, Leah Turner, Victor Hernandez, Ruth Carter, Ahdia Bacchus, Ben Bukowski |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-56.1.28.650.001 | 28:5 | lines 5 to 75 | Harding Kain, Leah Turner, Victor Hernandez, Ruth Carter, Ahdia Bacchus, Ben Bukowski | T5.1510.370 |

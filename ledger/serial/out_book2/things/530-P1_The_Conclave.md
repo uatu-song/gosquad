@@ -16,7 +16,7 @@ Beats and rulings, not finished pages.
 | 530-P1.2.r00.900.008 | OG-0013, series | Ruled | Naima's return is against its wishes and puts its findings at risk. | Naima Bacchus |
 | 530-P1.2.r00.900.009 | OG-0014, series | Ruled | Jericho may aim to usurp it. | Dr. Jericho |
 | 530-P1.2.r00.900.010 | OG-0015, series | Ruled | Bellatrix wants the conditions for a Conclave to emerge on Earth. | Bellatrix |
-| 530-P1.2.r00.900.011 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Bellatrix, Geneva Windrow |
+| 530-P1.2.r00.900.011 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Bellatrix, Geneva Windrow, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
 | 530-P1.2.r00.900.012 | I-0321, series | Ruled | Direction: the Seed is a time crystal plus a property the Conclave adds. The added property is OPEN. Joe asked to move it past 'space magic rock'. | The Hyper Seed |
 | 530-P1.2.r00.900.013 | T-0639, series | Ruled | Faraz and Naima are two superior beings sent to Earth by the conclave in human avatars. Naima is Bellatrix. | The parents' disappearance in Montana, Faraz Bacchus, Naima Bacchus, Bellatrix |
 | 530-P1.2.r00.900.014 | T-0641, series | Ruled | The disappearance is a recall by the conclave, before they understand what they have. | The parents' disappearance in Montana |

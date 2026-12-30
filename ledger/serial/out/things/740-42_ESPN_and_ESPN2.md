@@ -8,7 +8,7 @@ Story: real-world references (films, games, brands, songs, people).
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 740-42.1.06.610.001 | 6:26 |  |  |
-| 740-42.1.06.610.002 | 6:28 | ESPN2 |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 740-42.1.06.610.001 | 6:26 |  |  | T5.1110.070 |
+| 740-42.1.06.610.002 | 6:28 | ESPN2 |  | T5.1110.070 |

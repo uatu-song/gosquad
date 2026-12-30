@@ -8,7 +8,7 @@ Story: real-world references (films, games, brands, songs, people).
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 740-45.1.06.610.001 | 6:37 |  |  |
-| 740-45.1.15.610.002 | 15:71 | "guy in the chair" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 740-45.1.06.610.001 | 6:37 |  |  | T5.1110.070 |
+| 740-45.1.15.610.002 | 15:71 | "guy in the chair" |  | T5.1140.050 |

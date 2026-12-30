@@ -9,12 +9,12 @@ Story: secrets. Named code in the ledgers: THR-VICTOR-SCRATCHED-OUT-WEDDING-PHOT
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 720-15.1.23.610.001 | 23:181 |  | Victor Hernandez |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 720-15.1.23.610.001 | 23:181 |  | Victor Hernandez | T5.1510.250 |
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 720-15.1.14b.630.001 | 14b:63 | "the woman's face in it had been scratched out" (face gouged out) |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 720-15.1.14b.630.001 | 14b:63 | "the woman's face in it had been scratched out" (face gouged out) |  | T5.1130.040 |

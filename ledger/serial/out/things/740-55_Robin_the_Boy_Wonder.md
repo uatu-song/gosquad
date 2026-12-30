@@ -8,6 +8,6 @@ Story: real-world references (films, games, brands, songs, people).
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 740-55.1.07.610.001 | 7:41 | "a boy wonder" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 740-55.1.07.610.001 | 7:41 | "a boy wonder" |  | T5.1110.090 |

@@ -8,8 +8,8 @@ Story: real-world references (films, games, brands, songs, people).
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 740-13.1.02.610.001 | 2:67 | Faraz compares the legend to it |  |
-| 740-13.1.02.610.002 | 2:70 | "She thought we were getting a cat" |  |
-| 740-13.1.02.610.003 | 2:71 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 740-13.1.02.610.001 | 2:67 | Faraz compares the legend to it |  | T5.0310.040 |
+| 740-13.1.02.610.002 | 2:70 | "She thought we were getting a cat" |  | T5.0310.040 |
+| 740-13.1.02.610.003 | 2:71 |  |  | T5.0310.040 |

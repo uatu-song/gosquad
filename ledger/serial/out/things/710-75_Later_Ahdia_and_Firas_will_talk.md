@@ -9,14 +9,14 @@ Story: setups and payoffs.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-75.1.26.630.001 | 26:143 | "We need to talk about it" |  |
-| 710-75.1.26.630.002 | 26:145 | "Later" |  |
-| 710-75.1.26.630.003 | 26:147 | "Later" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-75.1.26.630.001 | 26:143 | "We need to talk about it" |  | T5.1510.340 |
+| 710-75.1.26.630.002 | 26:145 | "Later" |  | T5.1510.340 |
+| 710-75.1.26.630.003 | 26:147 | "Later" |  | T5.1510.340 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-75.1.29.640.001 | 29:195 | "She never got to say goodbye" (the talk never comes) |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-75.1.29.640.001 | 29:195 | "She never got to say goodbye" (the talk never comes) |  | T5.1510.440 |

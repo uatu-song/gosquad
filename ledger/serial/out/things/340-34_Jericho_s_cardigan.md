@@ -9,10 +9,12 @@ Props: clothing and worn items.
 
 ## 110 Named
 
-21:229
+| Story time | Lines |
+|---|---|
+| T5.1510.120 | 21:229 |
 
 ## 220 Wears
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 340-34.1.21.220.001 | 21:229 | older, thin | Dr. Jericho |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 340-34.1.21.220.001 | 21:229 | older, thin | Dr. Jericho | T5.1510.120 |

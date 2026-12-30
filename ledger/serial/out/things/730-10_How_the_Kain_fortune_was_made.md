@@ -9,13 +9,13 @@ Story: lore and world history.
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 730-10.1.17.200.001 | 17:11 | three generations |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 730-10.1.17.200.001 | 17:11 | three generations |  | T5.1400.020 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 730-10.1.17.610.001 | 17:163 |  |  |
-| 730-10.1.21.610.002 | 21:267 | diamond heir |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 730-10.1.17.610.001 | 17:163 |  |  | T5.1400.040 |
+| 730-10.1.21.610.002 | 21:267 | diamond heir |  | T5.1510.130 |

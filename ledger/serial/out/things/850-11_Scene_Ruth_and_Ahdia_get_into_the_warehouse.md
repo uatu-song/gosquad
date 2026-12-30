@@ -8,6 +8,6 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-11.1.06.650.001 | 6:17 | lines 17 to 35 | Ruth Carter, Ahdia Bacchus |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-11.1.06.650.001 | 6:17 | lines 17 to 35 | Ruth Carter, Ahdia Bacchus | T5.1110.070 |

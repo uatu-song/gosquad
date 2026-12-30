@@ -8,6 +8,6 @@ Props: clothing and worn items.
 
 ## 220 Wears
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 340-45.1.30.220.001 | 30:197 |  | Dr. Ryu Matsuda |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 340-45.1.30.220.001 | 30:197 |  | Dr. Ryu Matsuda | T5.1520.040 |

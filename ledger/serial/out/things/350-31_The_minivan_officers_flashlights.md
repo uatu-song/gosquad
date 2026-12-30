@@ -8,7 +8,7 @@ Props: personal and household.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-31.1.09.610.001 | 9:65 |  |  |
-| 350-31.1.10.610.002 | 10:18 | breaks the door |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-31.1.09.610.001 | 9:65 |  |  | T5.1130.080 |
+| 350-31.1.10.610.002 | 10:18 | breaks the door |  | T5.1130.080 |

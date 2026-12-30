@@ -10,18 +10,18 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 400 Speaks
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-41.1.11.400.001 | 11:16 | Found her! She's here! Open fire! |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-41.1.11.400.001 | 11:16 | Found her! She's here! Open fire! |  | T5.1130.100 |
 
 ## 600 Acts
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-41.1.11.600.001 | 11:16 | calls open fire |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-41.1.11.600.001 | 11:16 | calls open fire |  | T5.1130.100 |
 
 ## 860 Makes a joke
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-41.1.11.860.001 | 11:16 | Open fire | Satire (police, media, politics, bureaucracy) |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-41.1.11.860.001 | 11:16 | Open fire | Satire (police, media, politics, bureaucracy) | T5.1130.100 |

@@ -11,7 +11,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-12.4.r00.900.003 | AR-0809, filed before the split: Book 4 or 5 | Ruled | Opens with Prime standing over her; ends stranded in The Between (Joe's statement, put as a question and answered from the files). | Diana (Ahdia Prime), The Between |
 | 100-12.4.r00.900.004 | AR-0810, filed before the split: Book 4 or 5 | Ruled | After the rift she is presumed dead again and stays off the page until least expected. |  |
 | 100-12.4.r00.900.005 | AR-0814, filed before the split: Book 4 or 5 | Ruled | While Ahdia is lost, Diana (Ahdia-Prime) is the team's Ahdia, with a better handle on the powers. | Diana (Ahdia Prime) |
-| 100-12.4.r00.900.006 | Y-0078, filed before the split: Book 4 or 5 | Ruled | Book 4 opens on Prime standing over Ahdia | Diana (Ahdia Prime) |
+| 100-12.4.r00.900.006 | Y-0078, filed before the split: Book 4 or 5 | Ruled | Book 4 opens on Prime standing over Ahdia | Diana (Ahdia Prime), Event: Book 4 opens on Prime standing over Ahdia |
 
 ## Filed elsewhere and naming Book 4 (3, not counted here)
 

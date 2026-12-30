@@ -8,8 +8,8 @@ Props: personal and household. Named code in the ledgers: ITM-AHDIA-DUFFEL-BAG.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-131.1.30.610.001 | 30:193 |  |  |
-| 350-131.1.30.610.002 | 30:285 |  |  |
-| 350-131.1.30.610.003 | 30:309 |  | Ahdia Bacchus |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-131.1.30.610.001 | 30:193 |  |  | T5.1520.050 |
+| 350-131.1.30.610.002 | 30:285 |  |  | T5.1520.050 |
+| 350-131.1.30.610.003 | 30:309 |  | Ahdia Bacchus | T5.1520.050 |

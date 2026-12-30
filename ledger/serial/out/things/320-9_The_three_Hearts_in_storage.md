@@ -8,6 +8,6 @@ Props: artifacts. Named code in the ledgers: ITM-TAMOIS-HEARTS-IN-STORAGE, SEC-O
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 320-9.1.30.610.001 | 30:413 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 320-9.1.30.610.001 | 30:413 |  |  | T5.1510.470~1520.080 |

@@ -8,6 +8,6 @@ Tech: vehicles.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 240-8.1.10.610.001 | 10:54 | cut her off both sides |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 240-8.1.10.610.001 | 10:54 | cut her off both sides |  | T5.1130.110 |

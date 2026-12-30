@@ -8,6 +8,6 @@ Groups with no countable members (crowds, squads of police).
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 190-24.1.17.200.001 | 17:173 | broke strikes | Kain's grandfather |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 190-24.1.17.200.001 | 17:173 | broke strikes | Kain's grandfather | T5.1400.050 |

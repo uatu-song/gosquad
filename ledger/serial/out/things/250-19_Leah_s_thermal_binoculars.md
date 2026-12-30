@@ -8,6 +8,6 @@ Tech: surveillance and communications.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 250-19.1.18.610.001 | 18:9 | three heat signatures | Leah Turner |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 250-19.1.18.610.001 | 18:9 | three heat signatures | Leah Turner | T5.1500.010 |

@@ -9,11 +9,14 @@ Props: personal and household.
 
 ## 110 Named
 
-21:159, 22:17
+| Story time | Lines |
+|---|---|
+| T5.1510.080 | 21:159 |
+| T5.1510.150 | 22:17 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-101.1.21.610.001 | 21:159 |  | The bread basket and napkin dispenser |
-| 350-101.1.22.610.002 | 22:17 |  | Victor Hernandez, Champagne-bucket smoke grenades |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-101.1.21.610.001 | 21:159 |  | The bread basket and napkin dispenser | T5.1510.080 |
+| 350-101.1.22.610.002 | 22:17 |  | Victor Hernandez, Champagne-bucket smoke grenades | T5.1510.150 |

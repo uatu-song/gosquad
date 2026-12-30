@@ -4,10 +4,10 @@ Tag lines:  '@5-78 key,key'  on the page;   'say 19 ruth[,x]'  speaker override 
             'not 24 key'  the machine matched a name that is not this thing;
             '37 key[,key] concept text; key concept text'."""
 import re,sys,json,glob,os,collections
-H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);import craft,setups,numreg;R=os.path.dirname(os.path.dirname(H))
+H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);import craft,setups,numreg,timeline;R=os.path.dirname(os.path.dirname(H))
 CON=dict(on=100,named=110,fact=200,look=210,wear=220,body=230,feel=240,able=300,limit=310,say=400,bond=500,act=600,use=610,know=620,when=700,theme=800)
 CN={100:'On the page',110:'Named',200:'Fact',210:'Looks',220:'Wears',230:'Body',240:'Mind',300:'Uses ability',310:'Ability limit',400:'Speaks',500:'Relationship',600:'Acts',610:'Used',620:'Knows',630:'Setup planted',635:'Setup returns',640:'Pays off',700:'Time',800:'Theme'}
-CN.update(craft.CON2)
+CN.update(craft.CON2);CN.update(timeline.CON3)
 PIN=['firas','ruth']+craft.PIN2
 SH={int(a):b.strip() for a,b in re.findall(r'^\| (\d{3}) \| (.+?) \|$',open(H+'/CONVENTIONS.md').read().split('## Concepts')[0],re.M)}
 def path(c):
@@ -41,12 +41,14 @@ def line(c,n):
     if c not in TXT:TXT[c]=open(path(c)).read().split('\n')
     return TXT[c][n-1]
 SU=setups.read(H,reg,CH,line,bad)
-rows=[];cov=[];POV={};CR=[]
+DAYS,EV=timeline.load(H+'/timeline/b1.txt',reg,bad,line,CH)
+rows=[];cov=[];POV={};CR=[];BODY={}
 for ci,c in enumerate(CH):
     f=f'{H}/tags/b1_ch{lab(c)}.txt'
     if not os.path.exists(f):continue
     L=[norm(x.rstrip('\n')) for x in open(path(c))]
     body=[i+1 for i,x in enumerate(L) if x.strip() and not x.startswith('<!--') and not re.match(r'(#( |$)|---+$)',x.strip())]
+    BODY[c]=body
     seen={x[1] for x in SU if x[0]==ci};over={};mine=[];no=set()
     for t in open(f):
         t=norm(t.strip())
@@ -105,6 +107,7 @@ for ci,c in enumerate(CH):
 def pos(x):
     a,b=x.split(':');return CH.index(a),int(b)
 rows+=SU
+AT,TELLS,x=timeline.attach(EV,CH,BODY,rows,bad);rows+=x
 rows+=craft.classes(CLS,rows,pos)
 rows.sort(key=lambda r:(r[0],r[1],r[3]))
 first={}
@@ -117,13 +120,14 @@ ser=collections.Counter();out=[]
 for ci,n,k,co,d,w in rows:
     ser[k,co]+=1
     out.append((f"{code(k)}.1.{lab(CH[ci])}.{co}.{ser[k,co]:03d}",k,co,CH[ci],n,d,w))
+when=lambda o:AT[o[3],o[4]]['at'] if (o[3],o[4]) in AT else '';tells=lambda o:', '.join(f"{e['at']} ({code(e['key'])})" for e in TELLS.get((o[3],o[4]),[]))
 os.makedirs(H+'/out/things',exist_ok=True)
 for f in glob.glob(H+'/out/things/*'):os.remove(f)
 NK=lambda k:(reg[k]['shelf'],str(reg[k]['num'])[0]=='P',int(str(reg[k]['num']).strip('P')))
 S=sorted(order,key=NK)
 with open(H+'/out/BOOK_1_OCCURRENCES.tsv','w') as f:
-    f.write('code\tthing\tconcept\tchapter:line\twhat\twith\n')
-    for o in out:f.write('\t'.join([o[0],reg[o[1]]['name'],CN[o[2]],f'{o[3]}:{o[4]}',o[5],', '.join(f'{code(x)} {reg[x]["name"]}' for x in o[6] if x in reg)])+'\n')
+    f.write('code\tthing\tconcept\tchapter:line\twhat\twith\tstory time\ttells of\n')
+    for o in out:f.write('\t'.join([o[0],reg[o[1]]['name'],CN[o[2]],f'{o[3]}:{o[4]}',o[5],', '.join(f'{code(x)} {reg[x]["name"]}' for x in o[6] if x in reg),when(o),tells(o)])+'\n')
 per=collections.defaultdict(list)
 for o in out:per[o[1]].append(o)
 for k in S:
@@ -133,8 +137,11 @@ for k in S:
     t=[f"# {code(k)} {v['name']}",'',f"{SH[v['shelf']]}."+(f" Named code in the ledgers: {v['old'].replace(' ',', ')}." if v['old'] else ''),'','| Concept | Book 1 count |','|---|---|']+[f'| {co} {CN[co]} | {len(g[co])} |' for co in sorted(g)]
     for co in sorted(g):
         t+=['',f'## {co} {CN[co]}','']
-        if co==110:t.append(', '.join(f'{o[3]}:{o[4]}' for o in g[co]))
-        else:t+=['| Code | Line | What | With |','|---|---|---|---|']+[f"| {o[0]} | {o[3]}:{o[4]} | {o[5].replace('|','/')} | {', '.join(reg[x]['name'] for x in o[6] if x in reg)} |" for o in g[co]]
+        if co==110:   # by story time
+            tm=collections.OrderedDict()
+            for o in sorted(g[co],key=lambda o:when(o)[3:]):tm.setdefault(when(o),[]).append(f'{o[3]}:{o[4]}')
+            t+=['| Story time | Lines |','|---|---|']+[f"| {a} | {', '.join(b)} |" for a,b in tm.items()]
+        else:t+=['| Code | Line | What | With | Story time |','|---|---|---|---|---|']+[f"| {o[0]} | {o[3]}:{o[4]} | {o[5].replace('|','/')} | {', '.join(reg[x]['name'] for x in o[6] if x in reg)} | {when(o)} |" for o in g[co]]
     open(f'{H}/out/things/{code(k)}_{fn}.md','w').write('\n'.join(t)+'\n')
 t=['# Book 1 counts','',f'Chapters coded: {len(cov)} of {len(CH)}'+(' (**NOT COMPLETE**, missing '+', '.join(c for c in CH if c not in [x[0] for x in cov])+')' if len(cov)<len(CH) else ' (all)')+f'. Rows: {len(out)}. Things: {len(S)}.','','## By chapter','','| Chapter | Paragraphs | Coded by hand | Uncoded | Rows | Humor, device, point-of-view and action rows |','|---|---|---|---|---|---|']
 t+=[f'| {a} | {b} | {c} | {d} | {e} | {g} |' for a,b,c,d,e,g in cov]

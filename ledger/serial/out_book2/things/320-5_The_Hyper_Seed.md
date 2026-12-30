@@ -16,7 +16,7 @@ Beats and rulings, not finished pages.
 | 320-5.2.r00.900.008 | MC-0011, series | Ruled | Soft yes, set aside: each Seed carries its own power (Ahdia's is time; the Tamois Heart may be one). | Ahdia Bacchus, The Heart of Tamois |
 | 320-5.2.r00.900.009 | MC-0012, series | Ruled | Ahdia getting the Seed is a constant in every timeline. | Seed bonding, Ahdia Bacchus |
 | 320-5.2.r00.900.010 | OG-0017, series | Ruled | CADENS believes the Seed is dormant through Book 2. | CADENS |
-| 320-5.2.r00.900.011 | TM-0013, series | Ruled | Ahdia bonds with the Seed in every timeline. | Ahdia Bacchus |
+| 320-5.2.r00.900.011 | TM-0013, series | Ruled | Ahdia bonds with the Seed in every timeline. | Ahdia Bacchus, Event: Ahdia bonds with the Seed, in every timeline |
 | 320-5.2.r00.900.012 | I-0321, series | Ruled | Direction: the Seed is a time crystal plus a property the Conclave adds. The added property is OPEN. Joe asked to move it past 'space magic rock'. | The Conclave |
 | 320-5.2.r00.900.013 | I-0322, series | Ruled | Answering 'one Seed moving planet to planet, or several, each with its own crew?' There are several Seeds. Matches the page's plural (ch30:431 'the Seeds', ch30:281 'Seed-bearers'). |  |
 | 320-5.2.r00.900.014 | K-0495 | Ruled | CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12. | Ahdia power is live, CADENS |

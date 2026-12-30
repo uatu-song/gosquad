@@ -9,10 +9,12 @@ Props: personal and household.
 
 ## 110 Named
 
-14a:67
+| Story time | Lines |
+|---|---|
+| T5.1110.140 | 14a:67 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-50.1.14a.610.001 | 14a:67 |  | Man checking an expensive watch |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-50.1.14a.610.001 | 14a:67 |  | Man checking an expensive watch | T5.1110.140 |

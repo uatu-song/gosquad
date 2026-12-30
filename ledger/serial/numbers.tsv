@@ -1414,3 +1414,286 @@
 850	P2	scene: Scene: The squad breaks the kettle		Scene: The squad breaks the kettle
 850	P3	scene: Scene: The rooftop gap: Tess's first jump		Scene: The rooftop gap: Tess's first jump
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
+920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
+920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts
+920	3	v_mugging		Event: Firas stops the mugging behind Renata's Bakery
+920	4	v_firstfight		Event: Firas's first engagement, legs shaking
+920	5	v_signoff		Event: Ruth and Firas sign off: dinner tonight, no body armor
+920	6	v_cat		Event: Ruth gets an old lady's cat down from a pole
+920	7	v_mtdrive		Event: The family flies and drives to the park in Montana
+920	8	v_childhome		Event: Life in the house in the suburbs before Montana
+920	9	v_chosen		Event: Chosen ones appear every few thousand years; armies vanish
+920	10	v_battleaxe		Event: Faraz and Naima find the battle axe in Cambodia
+920	11	v_mttent		Event: They arrive after sunset and race to set up the tent
+920	12	v_mttalk		Event: Naima tells Ahdia to let her brother struggle a little
+920	13	v_mtfire		Event: Faraz explains black holes and the chosen one at the fire
+920	14	v_phonecall		Event: Ahdia overhears Faraz on the phone with the person who sent them
+920	15	v_mtbed		Event: The children go to bed
+920	16	v_mtgames		Event: Ahdia and Firas play in the woods
+920	17	v_mtgone		Event: Their parents are gone
+920	18	v_wake		Event: Ahdia wakes; dinner is tonight
+920	19	v_inherit		Event: The parents are declared dead; the inheritance and insurance come
+920	20	v_school		Event: Firas opens the school
+920	21	v_restaurant		Event: Ahdia and Ruth wait an hour for Firas
+920	22	v_findfiras		Event: Ahdia finds Firas bleeding in her bathroom
+920	23	v_lastseen		Event: Ahdia and Firas last see each other before the dinner night
+920	24	v_firstaid		Event: Ahdia takes a first-aid course as a teenager
+920	25	v_surgery		Event: Ruth operates and gives him CR-7
+920	26	v_cr7start		Event: Ruth starts developing CR-7
+920	27	v_published		Event: Ruth publishes on cellular regeneration
+920	28	v_laughedout		Event: A conference laughs her work out of the room
+920	29	v_transfusion		Event: Around 4 AM Ahdia gives him her blood
+920	30	v_firaswakes		Event: Firas wakes in the afternoon
+920	31	v_ruthtells		Event: Ruth tells Ahdia how the Go Squad began
+920	32	v_park		Event: Firas steps in when someone is beaten in the park
+920	33	v_er1		Event: Ruth patches him up in the ER
+920	34	v_er2		Event: He is back a week later with a gashed head
+920	35	v_er3		Event: He is back a few weeks later with cracked ribs
+920	36	v_askout		Event: He comes back to ask her out
+920	37	v_overlook		Event: The first date at the Overlook; the gang
+920	38	v_ruthtrains		Event: Ruth trains at the Academy and joins the patrols
+920	39	v_founded		Event: The Go Squad is founded; codenames; no real names
+920	40	v_faces		Event: The squad starts showing each other their faces
+920	41	v_tesspole		Event: The Chief's daughter working a pole is on every feed for a month
+920	42	v_firastells		Event: Firas tells them how he was shot
+920	43	v_firasshot		Event: Firas falls through the skylight, runs, and is shot with a shotgun as he dives
+920	44	v_jerichotaken		Event: Kain's men take Jericho from the museum, past closing; Firas follows the truck
+920	45	v_firassees		Event: Kain questions Jericho at the docks; Firas sees the thing in the box
+920	46	v_benched		Event: Ruth tells Firas he is out for at least a month
+920	47	v_quarrel		Event: Ahdia and Firas fight; she walks out
+920	48	v_walk		Event: Ahdia walks to the docks
+920	49	v_climb		Event: Ruth catches up; they get into the warehouse by the roof
+920	50	v_ahdiashot		Event: A guard holds them up; Ruth takes him down; Ahdia is shot
+920	51	v_motherdream		Event: Ahdia, unconscious, is called to dinner by her mother
+920	52	v_kainruth		Event: Kain questions and strikes Ruth; Ahdia lies there, taken for dead
+920	53	v_rescue		Event: The Go Squad arrives in smoke and drops the guards
+920	54	v_rpg		Event: Kain fires the rocket launcher
+920	55	v_outside		Event: The squad finds itself outside, Kain's men tied up, Ahdia gone
+920	56	v_tuckerruth		Event: Ruth listens to Carl Tucker on patrol
+920	57	v_kainpress1		Event: Kain gives a press conference about the warehouse
+920	58	v_recordedcops		Event: On past patrols the squad films the police and stays out of it
+920	59	v_roof		Event: Ruth, Leah and Tess on a quiet roof; the race to the Junctions
+920	60	v_rooftalk		Event: They talk about what happened at the warehouse; Tess leaves
+920	61	v_minivan		Event: Two officers stop a minivan; Tess and Leah step in
+920	62	v_scatter		Event: The helicopter comes; the squad scatters
+920	63	v_site		Event: Leah is cornered at the construction site; Victor gets her out
+920	64	v_benleap		Event: Ben is ambushed and clears a quarter mile in one jump
+920	65	v_bridgejump		Event: Tess goes off the bridge
+920	66	v_stash		Event: Firas has quick-change bags hidden round the city
+920	67	v_swat		Event: SWAT corner Leah and Victor on a roof; the guns do not fire, the punches land
+920	68	v_meeting		Event: The squad meets at the Academy, trades real names, and Firas says his sister was already dead inside
+920	69	v_daggerset		Event: Firas sets the dagger on the filing cabinet and stops waiting for the phone
+920	70	v_tongue		Event: Ahdia stops the room, sticks her tongue out at Firas, and the drone takes her
+920	71	v_dronewindow		Event: The drone waits outside her window at three in the morning, and finds her twice more
+920	72	v_deadinside		Event: The tear falls; the squad turns on Firas for what he said
+920	73	v_bournroof		Event: Bourn and Mack show Ahdia the warehouse footage on the Academy roof
+920	74	v_acunit		Event: Ben breaks the Academy air conditioner on a wall run; Firas mourns the bill over dinner
+920	75	v_trackkain		Event: CADENS tracks Kain for months before the warehouse
+920	76	v_bonding		Event: Time stops; Ahdia takes in the Hyper Seed and carries everyone out
+920	77	v_moonforms		Event: A moon forms over the early Earth, seen in the bonding vision
+920	78	v_temporalists		Event: Seven earlier Temporalists over three thousand years, the last four hundred years ago
+920	79	v_stairs		Event: She climbs thirty-four floors and slows her own heart
+920	80	v_firasfrozen		Event: She freezes Firas by fear, and learns that calm lets go
+920	81	v_freeze247		Event: At 2:47 PM she stops time in anger
+920	82	v_practice1		Event: She practices until midnight, seventeen freezes
+920	83	v_sixhours		Event: By day's end she has about six frozen hours
+920	84	v_visits		Event: In frozen time she goes through Ruth's, Tess's, Victor's and Leah's places
+920	85	v_practice2		Event: She finds that a gentle push lands as a blow
+920	86	v_therapists		Event: Ahdia sees several therapists; no job longer than three months
+920	87	v_mtsearch		Event: Rangers search and find no wreckage
+920	88	v_conference		Event: At CADENS Ahdia sees the ambush footage, hears she has eighteen months, and says yes
+920	89	v_runhome		Event: Ahdia runs home, stopping time around her without knowing it
+920	90	v_mug		Event: Ahdia tries to freeze a mug
+920	91	v_catch		Event: In stopped time Ahdia catches Tess and carries her four blocks
+920	92	v_alleycry		Event: Ahdia cries in an alley, limps home and passes out
+920	93	v_parentsrefuse		Event: Faraz and Naima turn CADENS down, and take its jobs as contractors
+920	94	v_mtcadens		Event: A CADENS team arrives and finds them gone
+920	95	v_seedgot		Event: Kain gets hold of the Hyper Seed
+920	96	v_meetryu		Event: She meets Ryu
+920	97	v_coldwar		Event: CADENS watches 890 sites; activity drops after the 1960s
+920	98	v_scan		Event: The scan: the Seed is replacing her
+920	99	v_goodbad		Event: Ryu gives her the good news and the bad
+920	100	v_armory		Event: The suit, the visor, the panic button and the mask
+920	101	v_training		Event: She learns to shrink the field
+920	102	v_quarters		Event: Evening: she is given the name Auerbach and sleeps at CADENS
+920	103	v_shifts		Event: Twelve-hour shifts watching the Academy feeds; a raid is on the police paperwork
+920	104	v_tessfails		Event: Over two nights Tess tries to teleport and fails
+920	105	v_bentrigger		Event: Ben's crouch becomes his trigger
+920	106	v_raid		Event: 2 AM: five officers raid the community center and the squad stops them
+920	107	v_leahtrigger		Event: Leah's cry becomes hers
+920	108	v_victortrigger		Event: Victor's grip becomes his
+920	109	v_tesstrigger		Event: Ruth asks the right question; Tess's finger becomes hers
+920	110	v_microbleeds		Event: Ryu shows Ahdia her blood count falling
+920	111	v_ruthsessions		Event: Ruth's callouts seem to move the team early, over four sessions
+920	112	v_post		Event: Tess posts the footage that night
+920	113	v_trend		Event: #GoSquad trends by morning, and wider by the next night
+920	114	v_weekend		Event: By the end of the week everyone believes in the powers
+920	115	v_footage		Event: Dinner at seven: Kain watches the footage a fourteenth time
+920	116	v_kaingrand		Event: Kain's grandfather pulls diamonds and breaks three strikes
+920	117	v_kainfather		Event: Kain's father builds the armored cars
+920	118	v_triomfpublic		Event: Harding Kain takes TRIOMF public
+920	119	v_whitford		Event: Half past eight: Whitford tells Kain about CADENS
+920	120	v_dronesseen		Event: Police detect surveillance drones at seventeen Go Squad operations
+920	121	v_kainspends		Event: Kain spends thirty years mapping federal money and never meets CADENS
+920	122	v_golf		Event: The Secretary of Defense tells Whitford about CADENS over golf
+920	123	v_ruthfile		Event: 7 AM: Kain reads the file on Ruth and decides to take her research
+920	124	v_surgeon		Event: Ruth challenges the chief of surgery and is moved to the ER
+920	125	v_trapset		Event: Nine: Kain orders the trap
+920	126	v_vault		Event: In the vault Kain gives Jericho forty-eight hours with the Heart
+920	127	v_museumstudy		Event: Jericho documents the artifacts at the museum for years
+920	128	v_heartmade		Event: The Heart of Tamois comes into being, older than the solar system
+920	129	v_dig		Event: The Heart of Tamois is dug up in the Maghreb by a private expedition
+920	130	v_corridor		Event: Kain tells Whitford he will test the Heart
+920	131	v_call3		Event: Eleven: the Intermediary calls
+920	132	v_call1		Event: The Intermediary's first call to Kain
+920	133	v_call2		Event: The Intermediary's second call to Kain
+920	134	v_staging		Event: The squad stages on a roof for a 2100 deal
+920	135	v_tip		Event: Ben's precinct contact passes the false tip
+920	136	v_codenamepost		Event: Tess uses the codenames in a few posts
+920	137	v_entry		Event: They go in; the warehouse is empty
+920	138	v_trap		Event: Floodlights, police, and the pulse that kills their powers
+920	139	v_tank		Event: The Tank breaks the squad; Ruth draws him off
+920	140	v_edge		Event: He corners Ruth at the water
+920	141	v_fragments		Event: Kain cuts the Heart and puts pieces of it in four officers
+920	142	v_dockfreeze		Event: Ahdia stops the punch and moves Ruth
+920	143	v_ruthknows		Event: Ahdia collapses; Ruth works out that the powers were hers
+920	144	v_medbay		Event: CADENS takes them in; Bourn gives the number
+920	145	v_bargain		Event: 2 AM: Bourn asks Ruth to keep Ahdia alive
+920	146	v_watchruth		Event: CADENS starts watching Ruth's research, two years before Book 1
+920	147	v_lab		Event: Ryu shows Ruth the lab
+920	148	v_vial		Event: Four hours later the first dose is ready
+920	149	v_dronetest		Event: Ruth sees a drone do it alone
+920	150	v_dronesalone		Event: The drones begin making the effect without Ahdia
+920	151	v_search		Event: The squad searches the docks for Ruth
+920	152	v_dose1		Event: Ruth gives Ahdia the first dose; Ahdia asks her not to tell him
+920	153	v_vlog		Event: Tess records her message
+920	154	v_tessphoto		Event: Tess hides the photo of both her parents in her father's frame
+920	155	v_plan		Event: The squad plans the gala job
+920	156	v_dress		Event: Leah tries on the red dress; the call
+920	157	v_parking		Event: After nine: Tess watches the feeds from the parking structure
+920	158	v_saves		Event: The squad's street rescues that month: the bodega, a cousin, the nephew
+920	159	v_table		Event: Ben lays out the plan with a marker
+920	160	v_donation		Event: Firas buys Leah's cover a place on the list with money from his sister's estate
+920	161	v_entry2		Event: Ben and Victor go in as caterers; the vault will not open
+920	162	v_nightbefore		Event: Firas hands over the cloner and coaches Leah
+920	163	v_leahkain		Event: Kain walks Leah round the house
+920	164	v_office		Event: Kain sends Jericho out; Ben and Victor take him in the hall
+920	165	v_heartwork		Event: Jericho works on the Heart for Kain
+920	166	v_heartshown		Event: Kain shows Leah the Heart; she takes him down; they copy the files
+920	167	v_guards		Event: The guards fill the office
+920	168	v_officefight		Event: The fight in the office
+920	169	v_lightsout		Event: The lights go out; Tess gets them all out by the window
+920	170	v_tessgoes		Event: Tess leaves the crate and jumps in to cut the power
+920	171	v_heartmerge		Event: Kain takes the Heart into his chest
+920	172	v_alley		Event: The alley: Firas, the woman in the bathrobe
+920	173	v_kainwalks		Event: Kain walks out through his own wall
+920	174	v_ruthcalls		Event: Ruth calls, and comes down in the transport
+920	175	v_tessname		Event: Tess picks the name Gloom Girl at nineteen
+920	176	v_neveryours		Event: Ruth tells them the powers were never theirs; she will not say whose
+920	177	v_jerichotalks		Event: Ruth questions Jericho at the dock
+920	178	v_flight		Event: In the air Jericho explains the Heart; the squad learns the person may have weeks
+920	179	v_pad		Event: Bourn tells Ruth that Ahdia is asking to deploy
+920	180	v_surfaced		Event: Ahdia surfaces, asks when she can deploy, and goes under again
+920	181	v_briefing		Event: The squad sees CADENS, takes the armor and leaves without clearance
+920	182	v_mainstreet		Event: Kain grows on Main Street; the squad fights him and the four Tanks
+920	183	v_rewinddream		Event: Ahdia dreams of the street running backward and the hallway of doors
+920	184	v_wakes26		Event: Ahdia wakes after twenty-six hours
+920	185	v_doses		Event: She takes seven doses in fifteen seconds and hides the eighth
+920	186	v_arrives		Event: She folds into Main Street and holds five giants still
+920	187	v_reveal		Event: The squad meets Ahdia and learns that Ruth lied
+920	188	v_banter		Event: Ahdia stalls Kain
+920	189	v_ryufaces		Event: Ryu shows Ahdia the faces of the four officers
+920	190	v_fourdown		Event: She turns the four Tanks into each other, and empties the gun
+920	191	v_carcrash		Event: Kain squeezes her; Firas drives into him
+920	192	v_siblings		Event: In the held moment Firas says he is sorry and gives her his armor
+920	193	v_drop		Event: The squad comes off the roofs; the Tanks go down
+920	194	v_husks		Event: Kain takes the pieces back; the four men die
+920	195	v_losing		Event: They run from him and cannot hurt him
+920	196	v_missile		Event: Mack's missile brings Kain down without clearance
+920	197	v_authrequest		Event: Bourn asks for clearance to act on Kain
+920	198	v_collapse		Event: The body folds into a singularity
+920	199	v_bothhands		Event: Ahdia sends Ruth away and pushes and pulls at once
+920	200	v_firasholds		Event: Firas puts his hands over hers
+920	201	v_doors		Event: The corridor of doors; something looks at her
+920	202	v_firasdies		Event: Firas gives her the dose and goes into the point
+920	203	v_after		Event: It closes; the squad holds on to her
+920	204	v_glass		Event: Ahdia at the command center glass with Ryu
+920	205	v_debrief		Event: Twelve hours of debriefing
+920	206	v_badge		Event: Bourn offers her the badge; she leaves it, and does not mention the corridor
+920	207	v_itsover		Event: In the penthouse Ruth says the Go Squad is over
+920	208	v_armorback		Event: Two men take the armored suits back
+920	209	v_lawsuit		Event: Victor's group sues over the money paid to the Kain Foundation
+920	210	v_access		Event: Ahdia sends Ruth access to her penthouse and bank account
+920	211	v_duffel		Event: Ahdia comes in with a bag and they decide to go on
+920	212	v_ryubourn		Event: Bourn tells Ryu that Ahdia faked the eighth dose, and that Kain walks free
+920	213	v_kainpress2		Event: Kain tells the cameras he was nowhere near downtown
+920	214	v_authcomes		Event: The clearance arrives, fourteen hours after it was over
+920	215	v_sunset		Event: Sunset: Ruth's speech on the highest roof
+920	216	v_firstnight		Event: Dusk: they fly, and Ahdia watches over them from a stolen machine
+920	217	v_stolen		Event: Ahdia takes the machine out of a hangar
+920	218	v_tankroom		Event: Under the tower the Intermediary tells Kain that Bellatrix saw the girl
+920	219	v_clones		Event: Kain's copies are grown in the tank room
+920	220	v_seedslaid		Event: The Seeds are laid down before the world has cooled
+920	P1	b_bathroom		Event: Korede at the mirror; Leta waits
+920	P2	b_marching		Event: The march crosses the city; Korede streams, Victor beside him
+920	P3	b_isaiahkilled		Event: Officer Webb kills Isaiah Bennett
+920	P4	b_chance		Event: Leta stops the march a mile out; most go
+920	P5	b_pile		Event: The kettle closes; Korede at the bottom of the pile; Tess pulls him out
+920	P6	b_rescue		Event: The squad breaks the kettle
+920	P7	b_million		Event: Korede shows Leta a million views
+920	P8	b_flashtess		Event: Tess, new to the squad, freezes at a rooftop gap; Firas gives her the line; she jumps
+920	P9	b_tearing		Event: The tearing: Bellatrix pulls the fear thread out of the whole being
+920	P10	b_deployed		Event: Eidolon feeds; the hands at the window check the lock
+920	P11	r_jerichoshoots		Event: Faraz, as Jericho, has Geneva shot, in every timeline
+920	P12	r_t1killed		Event: First timeline: Geneva is killed and the world goes into chaos
+920	P13	r_t1travel		Event: First timeline: Ahdia stumbles on time travel
+920	P14	r_t1book1		Event: Book 1 happens in the first timeline too
+920	P15	r_genevaarrives		Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia
+920	P16	r_t2prevent		Event: Second timeline: Prime prevents the murder
+920	P17	r_t2utopia		Event: Second timeline: the first utopia rises and fails
+920	P18	r_t3prevent		Event: Third timeline: Prime prevents the murder again and advises Ahdia-3
+920	P19	r_t3utopia		Event: Third timeline: the second utopia rises and falls
+920	P20	r_t4utopia		Event: Fourth timeline: the third utopia rises and falls
+920	P21	r_t4reveal		Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again
+920	P22	r_t5letdie		Event: Ours: Diana lets Geneva die and stops Ahdia from going back
+920	P23	r_bondsall		Event: Ahdia bonds with the Seed, in every timeline
+920	P24	r_sent		Event: Two superior beings are sent to Earth in human avatars
+920	P25	r_recall		Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to
+920	P26	r_negotiable		Event: The years Bellatrix can change from one timeline to the next
+920	P27	r_exilefound		Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on
+920	P28	b_debate		Event: The squad argues from the landing to the penthouse
+920	P29	b_protestwatch		Event: The squad's days on protest watch
+920	P30	b_victorheld		Event: Victor is swept up with the marchers and held
+920	P31	b_slips		Event: Ahdia closes her door; nobody sees
+920	P32	b_uup		Event: Ahdia on her floor texts "u up?"
+920	P33	b_injection		Event: Ryu gives her the CR-7
+920	P34	b_morninglift		Event: Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift
+920	P35	b_corridor		Event: Ahdia drops Ryu in a service corridor and does not go home
+920	P36	b_bail		Event: Leah bails Victor out; they walk a block holding hands
+920	P37	b_benshift		Event: Ben walks the room and tells Bourn where it is weak
+920	P38	b_benhired		Event: Bourn gets Ben the security job
+920	P39	b_badgecrooked		Event: Ryu comes through the wrong door; Bourn goes to Geneva
+920	P40	b_backstage		Event: Geneva and Bourn in the dressing room
+920	P41	b_genevavisit		Event: Geneva visits Isaiah Bennett's mother
+920	P42	b_speech		Event: Geneva's speech, up to the turn toward the wings
+920	P43	b_guardonrig		Event: A guard is put on the lighting rig
+920	P44	b_firstshot		Event: Geneva is shot, the first time; undone by the rewind
+920	P45	b_rewind		Event: Ahdia turns the hall back and has nothing left
+920	P46	b_runs		Event: She runs for the stage; Ben turns to the noise
+920	P47	b_secondshot		Event: Geneva is shot, and this time it holds
+920	P48	b_stampede		Event: The stampede; Ben calls a sniper; the rig is empty
+920	P49	b_shooterside		Event: The shooter's view goes out; nobody climbs down
+920	P50	b_bournpage		Event: Bourn on her knees, then she gives Ben the order
+920	P51	b_ryucarries		Event: Ryu gets Ahdia out through a service corridor
+920	P52	b_counter		Event: Fear at Leah's counter
+920	P53	b_diagnosis		Event: Ryu explains to Ruth what the rewind cost
+920	P54	b_benheld		Event: A detective questions Ben and keeps him
+920	P55	b_benout		Event: Victor gets Ben out; Kain announces his run on the lobby TV
+920	P56	b_basics		Event: Ruth says they go back to doing it without a button; Ryu brings a badge
+920	P57	b_ruthhired		Event: Bourn asks Ruth to look for whoever did it
+920	P58	b_caseseized		Event: The chief takes the hall; Ruth and Tess see it on the screens
+920	P59	b_jericho		Event: Jericho explains that only the drones could do it
+920	P60	b_sayit		Event: That night nobody will say it to Tess
+920	P61	r_book3span		Event: Book 3 covers the same period as Book 2, from Ahdia's side
+920	P62	r_primeknocks		Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down
+920	P63	r_primestands		Event: Book 4 opens on Prime standing over Ahdia

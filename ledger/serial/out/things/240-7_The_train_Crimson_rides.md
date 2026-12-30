@@ -8,6 +8,6 @@ Tech: vehicles.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 240-7.1.10.610.001 | 10:48 | riding on top of it | Victor Hernandez |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 240-7.1.10.610.001 | 10:48 | riding on top of it | Victor Hernandez | T5.1130.090 |

@@ -10,18 +10,18 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-101.1.30.630.001 | 30:193 | "There was a duffel bag on the floor at her feet" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-101.1.30.630.001 | 30:193 | "There was a duffel bag on the floor at her feet" |  | T5.1520.050 |
 
 ## 635 Setup returns
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-101.1.30.635.001 | 30:285 | "The duffel stayed by the door a long while" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-101.1.30.635.001 | 30:285 | "The duffel stayed by the door a long while" |  | T5.1520.050 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-101.1.30.640.001 | 30:293 | "you're the only family I have" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-101.1.30.640.001 | 30:293 | "you're the only family I have" |  | T5.1520.050 |

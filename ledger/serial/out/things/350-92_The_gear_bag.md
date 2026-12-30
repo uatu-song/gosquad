@@ -9,10 +9,12 @@ Props: personal and household.
 
 ## 110 Named
 
-21:37
+| Story time | Lines |
+|---|---|
+| T5.1510.060 | 21:37 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-92.1.21.610.001 | 21:25 |  | Victor Hernandez |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-92.1.21.610.001 | 21:25 |  | Victor Hernandez | T5.1510.060 |

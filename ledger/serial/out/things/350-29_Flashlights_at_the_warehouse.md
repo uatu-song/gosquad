@@ -8,6 +8,6 @@ Props: personal and household.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-29.1.07.610.001 | 7:57 |  | Smoke grenades |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-29.1.07.610.001 | 7:57 |  | Smoke grenades | T5.1110.100 |

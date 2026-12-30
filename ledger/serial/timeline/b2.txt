@@ -1,0 +1,135 @@
+# Book 2 events in story order, from the ratified shots and the PROPOSED beats (BEATS_FEAR_RESPONSE.md). Format as in b1.txt, with the section
+# letters of tags/b2_beats.txt in place of chapters (D:1-12). Whether an event is ratified or proposed is read from the heading, never written here.
+# + KEY adds lines to an event of Book 1. How long after Book 1 this begins is not set anywhere: slot 2000 only says "later".
+
+e b_flashtess 0440.010~1090.000 span | Tess, new to the squad, freezes at a rooftop gap; Firas gives her the line; she jumps | chapter 3: years ago, after the squad was founded; the year is not set
+ s 3:1-10
+day 1900 order | Before the march: the killing the city is protesting | rulings B-0079, B-0134: days and weeks of protest
+e b_tearing 0000.000~2000.005 span | The tearing: Bellatrix pulls the fear thread out of the whole being | B-0310: before Book 2 opens. Before or after Book 1 is not set
+ s T:1-8
+e b_isaiahkilled 1900.010 order | Officer Webb kills Isaiah Bennett | before the march that chants his name; the day is not set
+ t 1:4-4 +korede,victor
+ t D:6-6 =ruth,ben,tess,leah,ahdia
+ t H:3-3 +ahdia,ben,ryu,bourn,hallcrowd
+e b_protestwatch 1900.020~2000.000 span | The squad's days on protest watch | D 4 "for days"
+ m D:4-4
+e b_benhired 1900.030~2010.040 span | Bourn gets Ben the security job | C 3; before his shift
+ t C:3-3 =ben,bourn
+e b_genevavisit 2000.005~2000.065 span | Geneva visits Isaiah Bennett's mother | H 3 "yesterday", the day before the convention
+ t N:6-6 =geneva,bourn
+ t H:3-3 +ahdia,ben,ryu,bourn,hallcrowd
+day 2000 order | The day of the march and the night after it | 1.1 midday; how long after Book 1 is not set
+e b_bathroom 2000.010 order | Korede at the mirror; Leta waits | 1.1 "midday"
+ s 1:1-3
+e b_marching 2000.020 order | The march crosses the city; Korede streams, Victor beside him | 1.7 midday toward evening
+ s 1:4-7
+e b_chance 2000.030 order | Leta stops the march a mile out; most go | 1.8
+ s 1:8-8
+e b_pile 2000.040 order | The kettle closes; Korede at the bottom of the pile; Tess pulls him out | 1.9 evening
+ s 1:9-11
+ r D:5-5 =tess,ben
+ t D:6-6 =ruth,ben,tess,leah,ahdia
+e b_rescue 2000.050 order | The squad breaks the kettle | straight after
+ s 2:1-9 +ahdia,ruth,ben,leah
+ t D:2-4 =ahdia,tess,ruth,ben,leah
+ t R:4-4 =ahdia,ryu
+ t S:5-5 =leah,victor
+e b_victorheld 2000.040~2000.070 span | Victor is swept up with the marchers and held | D 11
+ t D:11-11 =leah,ben,tess,ruth,ahdia
+ t S:5-5 =leah,victor
+e b_million 2000.060 order | Korede shows Leta a million views | 2.10
+ s 2:10-10
+e b_debate 2000.070 order | The squad argues from the landing to the penthouse | D 1: seconds after the street
+ s D:1-11 -victor
+e b_slips 2000.075 order | Ahdia closes her door; nobody sees | D 12
+ s D:12-12 =ahdia
+e b_uup 2000.080 order | Ahdia on her floor texts "u up?" | R 1
+ s R:1-1 =ahdia
+ t R:2-2 =ryu
+e b_injection 2000.090 order | Ryu gives her the CR-7 | R 2 "Same night"
+ s R:2-6
+ t M8:5-6 =ryu,ruth
+e b_bail 2000.080~2010.040 span | Leah bails Victor out; they walk a block holding hands | before or after the treatment is not set; M9 1 "yesterday" fits the next morning
+ s S:1-6
+ t M9:2-2 =ben,victor
+day 2010 order | The convention day | C 1 "The next day"
+e b_morninglift 2010.010 order | Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift | R 7: night goes to morning
+ s R:7-9 =ahdia,ryu
+e b_benshift 2010.020 order | Ben walks the room and tells Bourn where it is weak | C 1 to 4; before Ryu arrives
+ s C:1-4
+ t N:4-4 =geneva,bourn
+ m A:4-4
+e b_corridor 2010.030 order | Ahdia drops Ryu in a service corridor and does not go home | R 10
+ s R:10-10
+ t C:5-5 =ryu,bourn
+e b_badgecrooked 2010.040 order | Ryu comes through the wrong door; Bourn goes to Geneva | C 5 and 6
+ s C:5-6
+e b_backstage 2010.050 order | Geneva and Bourn in the dressing room | N 4 "an hour ago"
+ s N:1-8
+e b_guardonrig 2010.021~2010.060 span | A guard is put on the lighting rig | H 6: none there an hour ago
+ m H:6-6
+e b_speech 2010.060 order | Geneva's speech, up to the turn toward the wings | H 1 to 7
+ s H:1-7
+e b_firstshot 2010.070 order | Geneva is shot, the first time; undone by the rewind | H 8 to 10. Undone: only Ahdia keeps it
+ s H:8-10 =ahdia
+ s W:1-1 =ahdia
+ t M8:6-6 =ryu,ruth
+e b_rewind 2010.080 order | Ahdia turns the hall back and has nothing left | W 2 to 4
+ s W:2-4 =ahdia,ryu
+ t M8:6-6 =ryu,ruth
+ t M9:4-4 =ruth,ben,tess,leah,victor
+e b_runs 2010.090 order | She runs for the stage; Ben turns to the noise | W 5 to 7. The same seconds as the end of the speech, lived again
+ s W:5-7
+e b_secondshot 2010.100 order | Geneva is shot, and this time it holds | W 8 and 9
+ s W:8-9 +ben,bourn,ryu
+ r M8:1-1 =leah,regulars
+ t M8:8-8 =ben,detective
+ t M9:3-3 =ben,victor,desksergeant
+ t M10:3-4 =bourn,ruth,tess
+ t M11:2-3 =ruth,jericho,tess
+ t M11:6-7 =ruth,ben,tess,leah,victor
+e b_shooterside 2010.100 order | The shooter's view goes out; nobody climbs down | A 5 "a moment earlier": the same moment as the shot
+ s A:5-5 =shooter
+e b_stampede 2010.110 order | The stampede; Ben calls a sniper; the rig is empty | A 1 to 4
+ s A:1-4 -geneva
+ t M8:8-8 =ben,detective
+ t M11:6-6 =ruth,ben,tess,leah,victor
+e b_bournpage 2010.120 order | Bourn on her knees, then she gives Ben the order | A 6 and 7
+ s A:6-7
+e b_ryucarries 2010.120 order | Ryu gets Ahdia out through a service corridor | A 8 and 9; meanwhile
+ s A:8-9
+e b_deployed 2010.130 order | Eidolon feeds; the hands at the window check the lock | T 9 and 10; B-0311: after the shooting
+ s T:9-10
+day 2020 order | The morning after | M8 heading "the morning after"
+e b_counter 2020.010 order | Fear at Leah's counter | M8 1 "early"
+ s M8:1-4
+e b_diagnosis 2020.020 order | Ryu explains to Ruth what the rewind cost | M8 5; Ryu in the same clothes
+ s M8:5-7 -ahdia
+ t M9:4-4 =ruth,ben,tess,leah,victor
+e b_benheld 2020.030 order | A detective questions Ben and keeps him | M8 8
+ s M8:8-8
+e b_benout 2020.040 order | Victor gets Ben out; Kain announces his run on the lobby TV | M9 1 "yesterday"
+ s M9:1-3 -kain
+e b_basics 2020.050 order | Ruth says they go back to doing it without a button; Ryu brings a badge | M9 4 to 7; the day is not stated
+ s M9:4-7 +tess,leah
+day 2030 order | Ruth's first visit to CADENS | after M9; the day is not stated
+e b_ruthhired 2030.010 order | Bourn asks Ruth to look for whoever did it | M10 1 to 5
+ s M10:1-5
+e b_caseseized 2030.020 order | The chief takes the hall; Ruth and Tess see it on the screens | M10 6 and 7
+ s M10:6-7
+ r M11:7-7 =ruth,ben,tess,leah,victor
+day 2040 order | Jericho's help | after M10; the day is not stated
+e b_jericho 2040.010 order | Jericho explains that only the drones could do it | M11 1 to 5
+ s M11:1-5
+ t M11:6-7 =ruth,ben,tess,leah,victor
+e b_sayit 2040.020 order | That night nobody will say it to Tess | M11 6 "night"
+ s M11:6-7 +leah,victor
+
++ v_firasdies
+ m R:1-1
++ v_husks
+ t D:9-9 =ahdia,tess,ruth,ben,leah
++ v_collapse
+ t D:9-9 =ahdia,tess,ruth,ben,leah
++ v_stolen
+ m R:9-9

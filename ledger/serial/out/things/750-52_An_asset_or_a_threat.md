@@ -10,20 +10,20 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-52.1.13.630.001 | 13:153 | "if you were an asset or a threat" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-52.1.13.630.001 | 13:153 | "if you were an asset or a threat" |  | T5.1140.030 |
 
 ## 635 Setup returns
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-52.1.19.635.001 | 19:101 | "extract the asset" |  |
-| 750-52.1.19.635.002 | 19:103 | "is a person" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-52.1.19.635.001 | 19:101 | "extract the asset" |  | T5.1500.070 |
+| 750-52.1.19.635.002 | 19:103 | "is a person" |  | T5.1500.070 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-52.1.13.640.001 | 13:241 | "Asset or threat" |  |
-| 750-52.1.13.640.002 | 13:243 | "depends on what you do next" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-52.1.13.640.001 | 13:241 | "Asset or threat" |  | T5.1140.030 |
+| 750-52.1.13.640.002 | 13:243 | "depends on what you do next" |  | T5.1140.030 |

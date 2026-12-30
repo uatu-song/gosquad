@@ -8,6 +8,6 @@ Props: personal and household.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-90.1.21.610.001 | 21:3 |  | The room over the Academy office, The mattress and duffel upstairs |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-90.1.21.610.001 | 21:3 |  | The room over the Academy office, The mattress and duffel upstairs | T5.1510.050 |

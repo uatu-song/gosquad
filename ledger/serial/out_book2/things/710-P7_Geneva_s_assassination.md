@@ -35,7 +35,7 @@ Beats and rulings, not finished pages.
 | 710-P7.2.r00.900.027 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Bellatrix, Geneva Windrow |
 | 710-P7.2.r00.900.028 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Dr. Jericho, CADENS, FAERIS, The shooter, no face shown |
 | 710-P7.2.r00.900.029 | T-0695, series | Ruled | Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant. | Ahdia Bacchus, The Hyper Seed |
-| 710-P7.2.r00.900.030 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva Windrow |
+| 710-P7.2.r00.900.030 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 
 ## PROPOSED beats, not ratified, not in any total (18)
 

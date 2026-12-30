@@ -8,6 +8,6 @@ Props: clothing and worn items.
 
 ## 220 Wears
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 340-37.1.23.220.001 | 23:61 |  | Dr. Jericho |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 340-37.1.23.220.001 | 23:61 |  | Dr. Jericho | T5.1510.220 |

@@ -8,6 +8,6 @@ Props: personal and household.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-76.1.16.610.001 | 16:83 | the lead cop zip-tied to it |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-76.1.16.610.001 | 16:83 | the lead cop zip-tied to it |  | T5.1280.010 |

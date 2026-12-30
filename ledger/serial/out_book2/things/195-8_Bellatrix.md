@@ -53,8 +53,8 @@ Beats and rulings, not finished pages.
 | 195-8.2.r00.900.029 | RL-0203, series | Ruled | Her mother, which Diana does not know. | Diana (Ahdia Prime) |
 | 195-8.2.r00.900.030 | RL-0205, series | Ruled | Marked by being her parent, in a different way than Bellatrix is. | Faraz Bacchus, Ahdia Bacchus |
 | 195-8.2.r00.900.031 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Geneva Windrow, Geneva's assassination |
-| 195-8.2.r00.900.032 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Geneva Windrow, The Conclave |
-| 195-8.2.r00.900.033 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Geneva Windrow, Diana (Ahdia Prime) |
+| 195-8.2.r00.900.032 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Geneva Windrow, The Conclave, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 195-8.2.r00.900.033 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Geneva Windrow, Diana (Ahdia Prime), Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again |
 | 195-8.2.r00.900.034 | TM-0015, series | Ruled | Bellatrix's aim in each: reshape the world into one her children could enjoy. It fails each time. |  |
 | 195-8.2.r00.900.035 | K-0510, series | Ruled | READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled. | Geneva is Bellatrix, Ahdia Bacchus, Diana (Ahdia Prime) |
 | 195-8.2.r00.900.036 | K-0511, series | Ruled | CHR-AHDIA-PRIME: does-not-know. When Bellatrix reveals herself as Geneva in the last utopia, she holds back that she was Naima | Diana (Ahdia Prime), Bellatrix is Naima, Naima Bacchus, Geneva Windrow |
@@ -62,6 +62,6 @@ Beats and rulings, not finished pages.
 | 195-8.2.r00.900.038 | T-0647, series | Ruled | The utopias are Bellatrix's attempts, as Geneva, at a world for her children. | Utopia iterations, Geneva Windrow |
 | 195-8.2.r00.900.039 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Geneva's assassination, Geneva Windrow |
 | 195-8.2.r00.900.040 | T-0673, series | Ruled | Bellatrix can change anything after the recall, timeline to timeline. Events before the shooting are 'negotiable'. | Bellatrix returns as Geneva |
-| 195-8.2.r00.900.041 | Y-0069, series | Ruled | The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to | Faraz Bacchus, Naima Bacchus |
-| 195-8.2.r00.900.042 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Ahdia Bacchus, Geneva Windrow |
-| 195-8.2.r00.900.043 | Y-0071, series | Ruled | Between the recall and the shooting, Bellatrix can change events from one timeline to the next |  |
+| 195-8.2.r00.900.041 | Y-0069, series | Ruled | The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to | Faraz Bacchus, Naima Bacchus, Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to |
+| 195-8.2.r00.900.042 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Ahdia Bacchus, Geneva Windrow, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 195-8.2.r00.900.043 | Y-0071, series | Ruled | Between the recall and the shooting, Bellatrix can change events from one timeline to the next | Event: The years Bellatrix can change from one timeline to the next |

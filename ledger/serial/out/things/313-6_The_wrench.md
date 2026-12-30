@@ -9,10 +9,12 @@ Props, weapons: blunt and improvised. Named code in the ledgers: ITM-CONSTRUCTIO
 
 ## 110 Named
 
-11:14
+| Story time | Lines |
+|---|---|
+| T5.1130.100 | 11:14 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 313-6.1.11.610.001 | 11:14 | throws it as a distraction | Leah Turner |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 313-6.1.11.610.001 | 11:14 | throws it as a distraction | Leah Turner | T5.1130.100 |

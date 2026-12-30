@@ -8,6 +8,6 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-42.1.19.650.001 | 19:1 | lines 1 to 51 | Ruth Carter, Philips, enhanced officer (the Tank at the docks), Ahdia Bacchus |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-42.1.19.650.001 | 19:1 | lines 1 to 51 | Ruth Carter, Philips, enhanced officer (the Tank at the docks), Ahdia Bacchus | T5.1500.060 |

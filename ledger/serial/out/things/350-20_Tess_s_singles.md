@@ -9,10 +9,13 @@ Props: personal and household.
 
 ## 110 Named
 
-4:65, 12:57
+| Story time | Lines |
+|---|---|
+| T5.1110.020 | 4:65 |
+| T5.1140.010 | 12:57 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-20.1.12.610.001 | 12:57 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-20.1.12.610.001 | 12:57 |  |  | T5.1140.010 |

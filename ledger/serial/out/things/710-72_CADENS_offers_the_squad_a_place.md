@@ -9,13 +9,13 @@ Story: setups and payoffs.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-72.1.23.630.001 | 23:185 | "And you want us to join" |  |
-| 710-72.1.23.630.002 | 23:193 | "Can we think about it" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-72.1.23.630.001 | 23:185 | "And you want us to join" |  | T5.1510.250 |
+| 710-72.1.23.630.002 | 23:193 | "Can we think about it" |  | T5.1510.250 |
 
 ## 635 Setup returns
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-72.1.23.635.001 | 23:211 | "We're not waiting" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-72.1.23.635.001 | 23:211 | "We're not waiting" |  | T5.1510.250 |

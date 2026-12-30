@@ -10,19 +10,19 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 100 On the page
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-128.1.30.100.001 | 30:349 | lines 349 to 361 |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-128.1.30.100.001 | 30:349 | lines 349 to 361 |  | T5.1520.070 |
 
 ## 600 Acts
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-128.1.30.600.001 | 30:349 | holding a bag |  |
-| 100-128.1.30.600.002 | 30:361 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-128.1.30.600.001 | 30:349 | holding a bag |  | T5.1520.070 |
+| 100-128.1.30.600.002 | 30:361 |  |  | T5.1520.070 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-128.1.30.610.001 | 30:363 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-128.1.30.610.001 | 30:363 |  |  | T5.1520.070 |

@@ -9,10 +9,13 @@ Tech: surveillance and communications.
 
 ## 110 Named
 
-5:27, 9:24
+| Story time | Lines |
+|---|---|
+| T5.1110.030 | 5:27 |
+| T5.1130.060 | 9:24 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 250-4.1.05.610.001 | 5:27 |  | Firas Bacchus |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 250-4.1.05.610.001 | 5:27 |  | Firas Bacchus | T5.1110.030 |

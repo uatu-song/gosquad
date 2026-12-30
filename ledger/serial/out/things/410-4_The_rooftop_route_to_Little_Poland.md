@@ -10,20 +10,20 @@ Places: city and public.
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 410-4.1.01.200.001 | 1:26 | Firas knows it blind |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 410-4.1.01.200.001 | 1:26 | Firas knows it blind |  | T5.1100.020 |
 
 ## 210 Looks
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 410-4.1.01.210.001 | 1:25 | vestibule, air conditioner, scaffolding, stack of lumber |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 410-4.1.01.210.001 | 1:25 | vestibule, air conditioner, scaffolding, stack of lumber |  | T5.1100.020 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 410-4.1.01.610.001 | 1:24 | a good 30 blocks |  |
-| 410-4.1.01.610.002 | 1:25 |  |  |
-| 410-4.1.01.610.003 | 1:27 | seven minutes to Little Poland |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 410-4.1.01.610.001 | 1:24 | a good 30 blocks |  | T5.1100.020 |
+| 410-4.1.01.610.002 | 1:25 |  |  | T5.1100.020 |
+| 410-4.1.01.610.003 | 1:27 | seven minutes to Little Poland |  | T5.1100.020 |

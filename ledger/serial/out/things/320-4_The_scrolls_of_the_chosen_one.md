@@ -9,10 +9,12 @@ Props: artifacts. Named code in the ledgers: ITM-CHOSEN-ONE-ARTIFACTS.
 
 ## 110 Named
 
-2:65
+| Story time | Lines |
+|---|---|
+| T5.0310.040 | 2:65 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 320-4.1.02.610.001 | 2:65 |  | The royal weapons and tea sets |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 320-4.1.02.610.001 | 2:65 |  | The royal weapons and tea sets | T5.0310.040 |

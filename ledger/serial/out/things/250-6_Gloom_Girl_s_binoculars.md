@@ -8,6 +8,6 @@ Tech: surveillance and communications.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 250-6.1.09.610.001 | 9:23 |  | Tess Whitford |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 250-6.1.09.610.001 | 9:23 |  | Tess Whitford | T5.1130.060 |

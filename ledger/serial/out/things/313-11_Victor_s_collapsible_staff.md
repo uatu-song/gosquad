@@ -8,6 +8,6 @@ Props, weapons: blunt and improvised.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 313-11.1.23.610.001 | 23:183 | offered | CADENS armor cases for the squad, The grapple spool, Tess's CADENS belt of smoke and flash, Leah's boots with derby laces |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 313-11.1.23.610.001 | 23:183 | offered | CADENS armor cases for the squad, The grapple spool, Tess's CADENS belt of smoke and flash, Leah's boots with derby laces | T5.1510.250 |

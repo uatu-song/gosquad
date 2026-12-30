@@ -10,18 +10,22 @@ Organizations: media. Named code in the ledgers: ORG-CARL-TUCKER-TONIGHT, THR-CA
 
 ## 110 Named
 
-1:6, 9:8, 30:125
+| Story time | Lines |
+|---|---|
+| T5.1100.020 | 1:6 |
+| T5.1130.050 | 9:8 |
+| T5.1520.040 | 30:125 |
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 540-1.1.30.200.001 | 30:125 | official story is a gas leak |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 540-1.1.30.200.001 | 30:125 | official story is a gas leak |  | T5.1520.040 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 540-1.1.01.610.001 | 1:6 | broadcast opens |  |
-| 540-1.1.09.610.002 | 9:8 |  |  |
-| 540-1.1.30.610.003 | 30:125 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 540-1.1.01.610.001 | 1:6 | broadcast opens |  | T5.1100.020 |
+| 540-1.1.09.610.002 | 9:8 |  |  | T5.1130.050 |
+| 540-1.1.30.610.003 | 30:125 |  |  | T5.1520.040 |

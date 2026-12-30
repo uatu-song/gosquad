@@ -8,7 +8,7 @@ Props: personal and household.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-13.1.03.610.001 | 3:33 |  |  |
-| 350-13.1.03.610.002 | 3:40 | presses the wound | Ahdia Bacchus |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-13.1.03.610.001 | 3:33 |  |  | T5.1100.080 |
+| 350-13.1.03.610.002 | 3:40 | presses the wound | Ahdia Bacchus | T5.1100.080 |

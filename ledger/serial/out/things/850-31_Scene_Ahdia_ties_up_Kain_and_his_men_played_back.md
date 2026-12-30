@@ -8,6 +8,6 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-31.1.13.650.001 | 13:133 | lines 133 to 141 | Ahdia Bacchus, Harding Kain, Director Harriet Bourn |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-31.1.13.650.001 | 13:133 | lines 133 to 141 | Ahdia Bacchus, Harding Kain, Director Harriet Bourn | T5.1140.030 |

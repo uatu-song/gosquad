@@ -8,8 +8,8 @@ Props: personal and household.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-24.1.05.610.001 | 5:78 | cereal |  |
-| 350-24.1.06.610.002 | 6:28 | beer |  |
-| 350-24.1.12.610.003 | 12:129 | raspberry freezes and gummy bears |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-24.1.05.610.001 | 5:78 | cereal |  | T5.1110.060 |
+| 350-24.1.06.610.002 | 6:28 | beer |  | T5.1110.070 |
+| 350-24.1.12.610.003 | 12:129 | raspberry freezes and gummy bears |  | T5.1140.010 |

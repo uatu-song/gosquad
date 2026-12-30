@@ -8,6 +8,6 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-21.1.09.650.001 | 9:26 | lines 26 to 29 | Ruth Carter, Leah Turner, Tess Whitford |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-21.1.09.650.001 | 9:26 | lines 26 to 29 | Ruth Carter, Leah Turner, Tess Whitford | T5.1130.060 |

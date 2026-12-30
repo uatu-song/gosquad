@@ -9,11 +9,13 @@ Tech: surveillance and communications. Named code in the ledgers: ITM-GUARD-HAND
 
 ## 110 Named
 
-7:10
+| Story time | Lines |
+|---|---|
+| T5.1110.080 | 7:10 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 250-5.1.07.610.001 | 7:10 | calls it in | The warehouse guard with the handgun |
-| 250-5.1.07.610.002 | 7:18 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 250-5.1.07.610.001 | 7:10 | calls it in | The warehouse guard with the handgun | T5.1110.080 |
+| 250-5.1.07.610.002 | 7:18 |  |  | T5.1110.080 |

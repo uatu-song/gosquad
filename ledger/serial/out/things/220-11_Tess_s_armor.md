@@ -8,6 +8,6 @@ Tech: suits and powered gear.
 
 ## 220 Wears
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 220-11.1.22.220.001 | 22:185 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 220-11.1.22.220.001 | 22:185 |  |  | T5.1510.200 |

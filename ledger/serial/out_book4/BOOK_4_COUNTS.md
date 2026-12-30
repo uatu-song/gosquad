@@ -54,6 +54,12 @@
 |---|---|---|---|---|
 | 530-2 | TRIOMF |  | 2 | 3 |
 
+## 920 Time: events, in story order
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 920-P63 | Event: Book 4 opens on Prime standing over Ahdia | 1 |  |  |
+
 ## Every ruling filed under Book 4
 
 - B-0028, filed before the split: Book 4 or 5: opens with Ahdia Prime standing over Ahdia; by the end she is stranded in The Between as Bellatrix comes through a rift

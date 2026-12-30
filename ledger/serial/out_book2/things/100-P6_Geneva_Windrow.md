@@ -7,7 +7,7 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-P6.2.r00.900.001 | B-0013 | Ruled | Ahdia keeps working in secret while the Squad and the reader think she is down after Geneva's assassination; ends when Ruth finds her asleep with the Exile Island show on TV | Ruth Carter, Ahdia Bacchus, Exile Island, Geneva's assassination |
-| 100-P6.2.r00.900.002 | B-0016 | Ruled | Geneva Windrow is shot early and killed; the shooter is Jericho | Dr. Jericho, The shooter, no face shown |
+| 100-P6.2.r00.900.002 | B-0016 | Ruled | Geneva Windrow is shot early and killed; the shooter is Jericho | Dr. Jericho, The shooter, no face shown, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 | 100-P6.2.r00.900.003 | B-0054 | Ruled | Nothing Ahdia's steward wrote after Geneva's assassination is used in Book 2. | Ahdia Bacchus, Geneva's assassination |
 | 100-P6.2.r00.900.004 | B-0086 | Ruled | Geneva's speech before she is killed (draft chapter 2; 5_story_bibles/book_2/scenes/Geneva Speech.md) is in Book 2. | The convention and Geneva's speech |
 | 100-P6.2.r00.900.005 | B-0111 | Ruled | Book 2 is partly a mystery box: the reader does not know who assassinated Geneva. So the assassination happens early: chapter 3, chapter 4 at the latest. | Geneva's assassination |
@@ -47,12 +47,12 @@ Beats and rulings, not finished pages.
 | 100-P6.2.r00.900.039 | PW-0008, series | Ruled | Can take a new human avatar (Geneva). | Bellatrix, Human avatars of the superior beings |
 | 100-P6.2.r00.900.040 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Ahdia Bacchus, Geneva's assassination |
 | 100-P6.2.r00.900.041 | HL-0010 | Ruled | Shot early in Book 2 and killed. |  |
-| 100-P6.2.r00.900.042 | TM-0001, series | Ruled | The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel. | Ahdia Bacchus |
+| 100-P6.2.r00.900.042 | TM-0001, series | Ruled | The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel. | Ahdia Bacchus, Event: First timeline: Geneva is killed and the world goes into chaos, Event: First timeline: Ahdia stumbles on time travel |
 | 100-P6.2.r00.900.043 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Bellatrix, Geneva's assassination |
-| 100-P6.2.r00.900.044 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Bellatrix, The Conclave |
-| 100-P6.2.r00.900.045 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Bellatrix, Diana (Ahdia Prime) |
-| 100-P6.2.r00.900.046 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Ahdia Bacchus, Diana (Ahdia Prime) |
-| 100-P6.2.r00.900.047 | TM-0012, series | Ruled | In every timeline it is Faraz, as Jericho, who has Geneva shot. | Faraz Bacchus, Dr. Jericho |
+| 100-P6.2.r00.900.044 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Bellatrix, The Conclave, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 100-P6.2.r00.900.045 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Bellatrix, Diana (Ahdia Prime), Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again |
+| 100-P6.2.r00.900.046 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Ahdia Bacchus, Diana (Ahdia Prime), Event: Ours: Diana lets Geneva die and stops Ahdia from going back |
+| 100-P6.2.r00.900.047 | TM-0012, series | Ruled | In every timeline it is Faraz, as Jericho, who has Geneva shot. | Faraz Bacchus, Dr. Jericho, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 | 100-P6.2.r00.900.048 | K-0511, series | Ruled | CHR-AHDIA-PRIME: does-not-know. When Bellatrix reveals herself as Geneva in the last utopia, she holds back that she was Naima | Diana (Ahdia Prime), Bellatrix is Naima, Naima Bacchus, Bellatrix |
 | 100-P6.2.r00.900.049 | T-0647, series | Ruled | The utopias are Bellatrix's attempts, as Geneva, at a world for her children. | Utopia iterations, Bellatrix |
 | 100-P6.2.r00.900.050 | T-0659, series | Ruled | Geneva arrives on Earth after the recall. Joe: this 'invites philosophical musings about self and existence that we can keep in mind'. | Bellatrix returns as Geneva |
@@ -60,8 +60,8 @@ Beats and rulings, not finished pages.
 | 100-P6.2.r00.900.052 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Geneva's assassination, Bellatrix |
 | 100-P6.2.r00.900.053 | T-0677, series | Ruled | Geneva is a new avatar who arrives as a teenager. Why not Naima's body: TBD. | Bellatrix returns as Geneva, Naima Bacchus |
 | 100-P6.2.r00.900.054 | T-0694, series | Ruled | Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder). | Ahdia iterations, Ahdia Bacchus, The Hyper Seed |
-| 100-P6.2.r00.900.055 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Ahdia Bacchus, Bellatrix |
-| 100-P6.2.r00.900.056 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva's assassination |
+| 100-P6.2.r00.900.055 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Ahdia Bacchus, Bellatrix, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 100-P6.2.r00.900.056 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva's assassination, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 
 ## PROPOSED beats, not ratified, not in any total (43)
 

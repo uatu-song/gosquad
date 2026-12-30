@@ -9,10 +9,12 @@ Places: city and public. Named code in the ledgers: LOC-MONTCLAIR.
 
 ## 110 Named
 
-17:49
+| Story time | Lines |
+|---|---|
+| T5.1400.030 | 17:49 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 410-32.1.17.610.001 | 17:49 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 410-32.1.17.610.001 | 17:49 |  |  | T5.1400.030 |

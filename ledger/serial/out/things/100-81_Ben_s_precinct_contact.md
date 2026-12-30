@@ -9,12 +9,12 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-81.1.18.200.001 | 18:7 | usually right |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-81.1.18.200.001 | 18:7 | usually right |  | T5.1500.010 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-81.1.18.610.001 | 18:3 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-81.1.18.610.001 | 18:3 |  |  | T5.1500.010 |

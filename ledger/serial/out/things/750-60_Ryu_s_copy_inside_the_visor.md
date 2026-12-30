@@ -8,7 +8,7 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-60.1.15.630.001 | 15:225 | "a cybernetic mapping of my brain" |  |
-| 750-60.1.15.630.002 | 15:241 | "you'll never be alone during operations" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-60.1.15.630.001 | 15:225 | "a cybernetic mapping of my brain" |  | T5.1140.080 |
+| 750-60.1.15.630.002 | 15:241 | "you'll never be alone during operations" |  | T5.1140.080 |

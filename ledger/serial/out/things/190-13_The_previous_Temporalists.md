@@ -8,6 +8,6 @@ Groups with no countable members (crowds, squads of police).
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 190-13.1.13.200.001 | 13:127 | seven in three thousand years, "we think", none in four hundred | The Temporalist lineage |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 190-13.1.13.200.001 | 13:127 | seven in three thousand years, "we think", none in four hundred | The Temporalist lineage | T5.1140.030 |

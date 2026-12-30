@@ -8,7 +8,7 @@ Places: city and public.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 410-30.1.14b.610.001 | 14b:137 |  |  |
-| 410-30.1.14b.610.002 | 14b:231 | remembered |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 410-30.1.14b.610.001 | 14b:137 |  |  | T5.1140.040 |
+| 410-30.1.14b.610.002 | 14b:231 | remembered |  | T5.1140.040 |

@@ -8,7 +8,7 @@ Props: personal and household. Named code in the ledgers: ITM-RUTH-MEDICAL-KIT.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-14.1.03.610.001 | 3:49 |  | Ruth Carter |
-| 350-14.1.28.610.002 | 28:113 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-14.1.03.610.001 | 3:49 |  | Ruth Carter | T5.1100.090 |
+| 350-14.1.28.610.002 | 28:113 |  |  | T5.1510.380 |

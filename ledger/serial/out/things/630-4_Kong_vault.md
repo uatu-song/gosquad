@@ -8,6 +8,6 @@ Abilities: parkour and freerunning moves.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 630-4.1.01.650.001 | 1:25 | going into a kong vault | Firas Bacchus |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 630-4.1.01.650.001 | 1:25 | going into a kong vault | Firas Bacchus | T5.1100.020 |

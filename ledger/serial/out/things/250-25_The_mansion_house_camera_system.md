@@ -10,21 +10,25 @@ Tech: surveillance and communications.
 
 ## 110 Named
 
-21:123, 21:273, 22:1
+| Story time | Lines |
+|---|---|
+| T5.1510.100 | 21:123 |
+| T5.1510.140 | 21:273 |
+| T5.1510.150 | 22:1 |
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 250-25.1.22.200.001 | 22:9 | twelve angles, all inward |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 250-25.1.22.200.001 | 22:9 | twelve angles, all inward |  | T5.1510.150 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 250-25.1.21.610.001 | 21:123 |  | The three laptops on the milk crate, Apron cams, Pinhole camera in Leah's clutch |
-| 250-25.1.21.610.002 | 21:273 | twelve cameras |  |
-| 250-25.1.22.610.003 | 22:1 |  | Apron cams |
-| 250-25.1.22.610.004 | 22:25 |  | Champagne-bucket smoke grenades |
-| 250-25.1.22.610.005 | 22:35 |  |  |
-| 250-25.1.22.610.006 | 22:57 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 250-25.1.21.610.001 | 21:123 |  | The three laptops on the milk crate, Apron cams, Pinhole camera in Leah's clutch | T5.1510.100 |
+| 250-25.1.21.610.002 | 21:273 | twelve cameras |  | T5.1510.140 |
+| 250-25.1.22.610.003 | 22:1 |  | Apron cams | T5.1510.150 |
+| 250-25.1.22.610.004 | 22:25 |  | Champagne-bucket smoke grenades | T5.1510.150 |
+| 250-25.1.22.610.005 | 22:35 |  |  | T5.1510.150 |
+| 250-25.1.22.610.006 | 22:57 |  |  | T5.1510.150 |

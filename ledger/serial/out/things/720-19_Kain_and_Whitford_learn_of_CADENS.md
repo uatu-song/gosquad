@@ -9,12 +9,12 @@ Story: secrets. Named code in the ledgers: THR-KAIN-AND-WHITFORD-LEARN-OF-CADENS
 
 ## 600 Acts
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 720-19.1.17.600.001 | 17:29 | Whitford names CADENS |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 720-19.1.17.600.001 | 17:29 | Whitford names CADENS |  | T5.1400.030 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 720-19.1.30.610.001 | 30:101 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 720-19.1.30.610.001 | 30:101 |  |  | T5.1520.030 |

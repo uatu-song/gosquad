@@ -9,12 +9,12 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-67.1.20.630.001 | 20:261 | "Someone should fight for you as hard as you fight for everyone else" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-67.1.20.630.001 | 20:261 | "Someone should fight for you as hard as you fight for everyone else" |  | T5.1510.040 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-67.1.29.640.001 | 29:147 | "All of them hauling" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-67.1.29.640.001 | 29:147 | "All of them hauling" |  | T5.1510.430 |

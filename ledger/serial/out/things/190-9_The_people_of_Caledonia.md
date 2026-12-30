@@ -8,7 +8,7 @@ Groups with no countable members (crowds, squads of police).
 
 ## 240 Mind
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 190-9.1.09.240.001 | 9:11 | shutter their windows |  |
-| 190-9.1.15.240.002 | 15:5 | terrified |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 190-9.1.09.240.001 | 9:11 | shutter their windows |  | T5.1130.050 |
+| 190-9.1.15.240.002 | 15:5 | terrified |  | T5.1140.040 |

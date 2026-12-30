@@ -9,12 +9,12 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-55.1.14a.630.001 | 14a:127 | "staring at the mug" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-55.1.14a.630.001 | 14a:127 | "staring at the mug" |  | T5.1110.160 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-55.1.14b.640.001 | 14b:1 | "Ahdia came back for it" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-55.1.14b.640.001 | 14b:1 | "Ahdia came back for it" |  | T5.1120.010 |

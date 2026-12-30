@@ -9,10 +9,12 @@ Props: clothing and worn items.
 
 ## 110 Named
 
-23:183
+| Story time | Lines |
+|---|---|
+| T5.1510.250 | 23:183 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 340-38.1.23.610.001 | 23:183 | offered | CADENS armor cases for the squad, Victor's collapsible staff, Tess's CADENS belt of smoke and flash, Leah's boots with derby laces |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 340-38.1.23.610.001 | 23:183 | offered | CADENS armor cases for the squad, Victor's collapsible staff, Tess's CADENS belt of smoke and flash, Leah's boots with derby laces | T5.1510.250 |

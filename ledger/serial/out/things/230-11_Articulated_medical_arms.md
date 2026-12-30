@@ -9,10 +9,13 @@ Tech: medical.
 
 ## 110 Named
 
-15:89, 19:121
+| Story time | Lines |
+|---|---|
+| T5.1140.060 | 15:89 |
+| T5.1500.080 | 19:121 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 230-11.1.19.610.001 | 19:121 | lift Ahdia |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 230-11.1.19.610.001 | 19:121 | lift Ahdia |  | T5.1500.080 |

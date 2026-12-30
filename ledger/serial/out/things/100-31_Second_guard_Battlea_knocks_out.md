@@ -9,12 +9,12 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 100 On the page
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-31.1.07.100.001 | 7:66 | line 66 |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-31.1.07.100.001 | 7:66 | line 66 |  | T5.1110.100 |
 
 ## 230 Body
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-31.1.07.230.001 | 7:66 | knocked out | First guard Battlea knocks out |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-31.1.07.230.001 | 7:66 | knocked out | First guard Battlea knocks out | T5.1110.100 |

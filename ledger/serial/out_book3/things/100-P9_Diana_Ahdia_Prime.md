@@ -10,6 +10,6 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P9.3.r00.900.002 | B-0022 | Ruled | Ahdia tries to time travel and is knocked down by herself, Ahdia Prime | Ahdia Bacchus |
 | 100-P9.3.r00.900.003 | AR-0806 | Ruled | Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime. | Ahdia Bacchus |
 | 100-P9.3.r00.900.004 | T-0635 | Ruled | Prime's existence is revealed at the end of Book 3. | Ahdia iterations |
-| 100-P9.3.r00.900.005 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Ahdia Bacchus |
+| 100-P9.3.r00.900.005 | Y-0077 | Ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down | Ahdia Bacchus, Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down |
 
 19 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

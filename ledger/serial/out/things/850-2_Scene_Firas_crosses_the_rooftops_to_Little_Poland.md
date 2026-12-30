@@ -8,6 +8,6 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-2.1.01.650.001 | 1:23 | lines 23 to 27 | Firas Bacchus |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-2.1.01.650.001 | 1:23 | lines 23 to 27 | Firas Bacchus | T5.1100.020 |

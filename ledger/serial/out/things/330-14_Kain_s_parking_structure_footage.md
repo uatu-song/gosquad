@@ -10,24 +10,24 @@ Props: phones, drives, documents. Named code in the ledgers: ITM-PARKING-STRUCTU
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 330-14.1.17.200.001 | 17:7 | electromagnetic anomaly |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 330-14.1.17.200.001 | 17:7 | electromagnetic anomaly |  | T5.1400.020 |
 
 ## 210 Looks
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 330-14.1.17.210.001 | 17:3 | a figure climbs thirty feet in under two seconds, the image smears |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 330-14.1.17.210.001 | 17:3 | a figure climbs thirty feet in under two seconds, the image smears |  | T5.1400.020 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 330-14.1.17.610.001 | 17:3 | fourteenth viewing | Harding Kain |
-| 330-14.1.17.610.002 | 17:27 |  |  |
-| 330-14.1.17.610.003 | 17:61 |  |  |
-| 330-14.1.17.610.004 | 17:63 |  |  |
-| 330-14.1.17.610.005 | 17:145 |  |  |
-| 330-14.1.17.610.006 | 17:199 |  |  |
-| 330-14.1.17.610.007 | 17:311 | fifteenth viewing | Harding Kain |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 330-14.1.17.610.001 | 17:3 | fourteenth viewing | Harding Kain | T5.1400.020 |
+| 330-14.1.17.610.002 | 17:27 |  |  | T5.1400.030 |
+| 330-14.1.17.610.003 | 17:61 |  |  | T5.1400.030 |
+| 330-14.1.17.610.004 | 17:63 |  |  | T5.1400.030 |
+| 330-14.1.17.610.005 | 17:145 |  |  | T5.1400.040 |
+| 330-14.1.17.610.006 | 17:199 |  |  | T5.1400.050 |
+| 330-14.1.17.610.007 | 17:311 | fifteenth viewing | Harding Kain | T5.1400.070 |

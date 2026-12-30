@@ -8,6 +8,6 @@ Abilities: hand-to-hand moves.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 640-23.1.21.650.001 | 21:239 | soft double thud | Ben Bukowski, Victor Hernandez |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 640-23.1.21.650.001 | 21:239 | soft double thud | Ben Bukowski, Victor Hernandez | T5.1510.120 |

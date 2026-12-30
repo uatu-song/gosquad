@@ -11,24 +11,24 @@ Story: setups and payoffs.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-78.1.29.610.001 | 29:115 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-78.1.29.610.001 | 29:115 |  |  | T5.1510.420 |
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-78.1.29.630.001 | 29:71 | "The fissures came up both forearms" (white light in the splits) |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-78.1.29.630.001 | 29:71 | "The fissures came up both forearms" (white light in the splits) |  | T5.1510.400 |
 
 ## 635 Setup returns
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-78.1.29.635.001 | 29:85 | "The cracks came up his forearms" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-78.1.29.635.001 | 29:85 | "The cracks came up his forearms" |  | T5.1510.410 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-78.1.29.640.001 | 29:167 | "The cracks went up his neck and across his jaw" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-78.1.29.640.001 | 29:167 | "The cracks went up his neck and across his jaw" |  | T5.1510.430 |

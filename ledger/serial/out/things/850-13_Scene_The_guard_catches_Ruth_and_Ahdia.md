@@ -8,6 +8,6 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-13.1.06.650.001 | 6:41 | lines 41 to 43 | The warehouse guard with the handgun |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-13.1.06.650.001 | 6:41 | lines 41 to 43 | The warehouse guard with the handgun | T5.1110.080 |

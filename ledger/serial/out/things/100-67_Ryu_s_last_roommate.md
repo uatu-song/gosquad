@@ -8,6 +8,6 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-67.1.15.610.001 | 15:67 | threw pillows at him |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-67.1.15.610.001 | 15:67 | threw pillows at him |  | T5.1140.050 |

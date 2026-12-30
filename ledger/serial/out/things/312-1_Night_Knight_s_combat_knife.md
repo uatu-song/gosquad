@@ -9,10 +9,12 @@ Props, weapons: blades. Named code in the ledgers: ITM-NIGHT-KNIGHT-COMBAT-KNIFE
 
 ## 110 Named
 
-7:60
+| Story time | Lines |
+|---|---|
+| T5.1110.100 | 7:60 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 312-1.1.07.610.001 | 7:60 | cuts her free | Ben Bukowski |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 312-1.1.07.610.001 | 7:60 | cuts her free | Ben Bukowski | T5.1110.100 |

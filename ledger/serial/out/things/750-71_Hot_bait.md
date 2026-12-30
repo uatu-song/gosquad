@@ -9,12 +9,12 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-71.1.21.630.001 | 21:65 | "You look like hot bait" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-71.1.21.630.001 | 21:65 | "You look like hot bait" |  | T5.1510.070 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-71.1.21.640.001 | 21:141 | "Hot bait" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-71.1.21.640.001 | 21:141 | "Hot bait" |  | T5.1510.100 |

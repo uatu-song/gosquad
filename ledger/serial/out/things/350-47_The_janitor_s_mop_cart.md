@@ -9,10 +9,12 @@ Props: personal and household.
 
 ## 110 Named
 
-14a:39
+| Story time | Lines |
+|---|---|
+| T5.1140.040 | 14a:39 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-47.1.14a.610.001 | 14a:39 | cleans up | CADENS janitor |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-47.1.14a.610.001 | 14a:39 | cleans up | CADENS janitor | T5.1140.040 |

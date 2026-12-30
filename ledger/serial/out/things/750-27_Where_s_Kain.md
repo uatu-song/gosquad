@@ -9,12 +9,12 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-27.1.07.630.001 | 7:68 | "Where's Kain" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-27.1.07.630.001 | 7:68 | "Where's Kain" |  | T5.1110.110 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-27.1.07.640.001 | 7:69 | "yelled from the catwalk above them, holding a rocket launcher" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-27.1.07.640.001 | 7:69 | "yelled from the catwalk above them, holding a rocket launcher" |  | T5.1110.110 |

@@ -1,6 +1,6 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 23661. Things: 1261.
+Chapters coded: 31 of 31 (all). Rows: 24163. Things: 1481.
 
 ## By chapter
 
@@ -1573,6 +1573,231 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | Code | Name | First | 700 Time |
 |---|---|---|---|
 | 910-1 | The story clock | 1:5 | 482 |
+
+## 920 Time: events, in story order
+
+| Code | Name | First | 650 Occurs | 660 Told of | 670 Remembered | 680 Played back |
+|---|---|---|---|---|---|---|
+| 920-1 | Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland | 1:5 | 1 | 2 |  |  |
+| 920-2 | Event: Shaky footage names them the Go Squad; Tess started the posts | 1:13 |  | 2 | 1 |  |
+| 920-3 | Event: Firas stops the mugging behind Renata's Bakery | 1:37 | 1 | 1 |  |  |
+| 920-4 | Event: Firas's first engagement, legs shaking | 1:44 |  |  | 1 |  |
+| 920-5 | Event: Ruth and Firas sign off: dinner tonight, no body armor | 1:60 | 1 | 1 |  |  |
+| 920-6 | Event: Ruth gets an old lady's cat down from a pole | 1:71 |  | 2 |  |  |
+| 920-7 | Event: The family flies and drives to the park in Montana | 2:5 | 1 |  |  |  |
+| 920-8 | Event: Life in the house in the suburbs before Montana | 2:8 |  |  | 2 |  |
+| 920-9 | Event: Chosen ones appear every few thousand years; armies vanish | 2:11 |  | 3 |  |  |
+| 920-10 | Event: Faraz and Naima find the battle axe in Cambodia | 2:11 |  | 1 |  |  |
+| 920-11 | Event: They arrive after sunset and race to set up the tent | 2:21 | 1 |  |  |  |
+| 920-12 | Event: Naima tells Ahdia to let her brother struggle a little | 2:35 | 2 |  |  |  |
+| 920-13 | Event: Faraz explains black holes and the chosen one at the fire | 2:50 | 1 |  |  |  |
+| 920-14 | Event: Ahdia overhears Faraz on the phone with the person who sent them | 2:70 |  | 1 |  |  |
+| 920-15 | Event: The children go to bed | 2:72 | 1 |  |  |  |
+| 920-16 | Event: Ahdia and Firas play in the woods | 2:80 | 1 |  | 1 |  |
+| 920-17 | Event: Their parents are gone | 2:94 | 1 | 4 | 3 |  |
+| 920-18 | Event: Ahdia wakes; dinner is tonight | 3:5 | 1 |  |  |  |
+| 920-19 | Event: The parents are declared dead; the inheritance and insurance come | 3:6 |  |  | 4 |  |
+| 920-20 | Event: Firas opens the school | 3:9 |  | 2 | 1 |  |
+| 920-21 | Event: Ahdia and Ruth wait an hour for Firas | 3:10 | 1 | 1 |  |  |
+| 920-22 | Event: Ahdia finds Firas bleeding in her bathroom | 3:24 | 1 | 2 |  |  |
+| 920-23 | Event: Ahdia and Firas last see each other before the dinner night | 3:31 |  | 1 | 1 |  |
+| 920-24 | Event: Ahdia takes a first-aid course as a teenager | 3:33 |  |  | 1 |  |
+| 920-25 | Event: Ruth operates and gives him CR-7 | 3:49 | 1 | 4 | 1 |  |
+| 920-26 | Event: Ruth starts developing CR-7 | 3:60 |  | 5 |  |  |
+| 920-27 | Event: Ruth publishes on cellular regeneration | 3:62 |  | 4 | 1 |  |
+| 920-28 | Event: A conference laughs her work out of the room | 3:62 |  | 3 | 2 |  |
+| 920-29 | Event: Around 4 AM Ahdia gives him her blood | 3:81 | 1 | 1 |  |  |
+| 920-30 | Event: Firas wakes in the afternoon | 4:5 | 1 |  |  |  |
+| 920-31 | Event: Ruth tells Ahdia how the Go Squad began | 4:48 | 1 |  | 1 |  |
+| 920-32 | Event: Firas steps in when someone is beaten in the park | 4:48 |  | 1 |  |  |
+| 920-33 | Event: Ruth patches him up in the ER | 4:48 |  | 1 |  |  |
+| 920-34 | Event: He is back a week later with a gashed head | 4:49 |  | 1 |  |  |
+| 920-35 | Event: He is back a few weeks later with cracked ribs | 4:49 |  | 1 |  |  |
+| 920-36 | Event: He comes back to ask her out | 4:52 |  | 1 |  |  |
+| 920-37 | Event: The first date at the Overlook; the gang | 4:53 |  | 1 |  |  |
+| 920-38 | Event: Ruth trains at the Academy and joins the patrols | 4:57 |  | 1 |  |  |
+| 920-39 | Event: The Go Squad is founded; codenames; no real names | 4:59 |  | 4 | 3 |  |
+| 920-40 | Event: The squad starts showing each other their faces | 4:61 |  | 1 |  |  |
+| 920-41 | Event: The Chief's daughter working a pole is on every feed for a month | 4:65 |  | 2 |  |  |
+| 920-42 | Event: Firas tells them how he was shot | 5:5 | 1 |  | 2 |  |
+| 920-43 | Event: Firas falls through the skylight, runs, and is shot with a shotgun as he dives | 5:8 |  | 3 | 1 |  |
+| 920-44 | Event: Kain's men take Jericho from the museum, past closing; Firas follows the truck | 5:14 |  | 6 | 1 |  |
+| 920-45 | Event: Kain questions Jericho at the docks; Firas sees the thing in the box | 5:27 |  | 3 | 1 |  |
+| 920-46 | Event: Ruth tells Firas he is out for at least a month | 5:38 | 1 | 1 |  |  |
+| 920-47 | Event: Ahdia and Firas fight; she walks out | 5:57 | 1 |  |  |  |
+| 920-48 | Event: Ahdia walks to the docks | 5:74 | 1 |  |  |  |
+| 920-49 | Event: Ruth catches up; they get into the warehouse by the roof | 6:5 | 1 |  |  | 1 |
+| 920-50 | Event: A guard holds them up; Ruth takes him down; Ahdia is shot | 6:41 | 2 | 4 | 1 | 1 |
+| 920-51 | Event: Ahdia, unconscious, is called to dinner by her mother | 7:31 | 1 |  |  |  |
+| 920-52 | Event: Kain questions and strikes Ruth; Ahdia lies there, taken for dead | 7:38 | 1 |  |  |  |
+| 920-53 | Event: The Go Squad arrives in smoke and drops the guards | 7:54 | 1 | 1 |  | 1 |
+| 920-54 | Event: Kain fires the rocket launcher | 7:68 | 1 | 3 |  | 1 |
+| 920-55 | Event: The squad finds itself outside, Kain's men tied up, Ahdia gone | 8:5 | 1 | 5 | 4 |  |
+| 920-56 | Event: Ruth listens to Carl Tucker on patrol | 9:5 | 1 |  |  |  |
+| 920-57 | Event: Kain gives a press conference about the warehouse | 9:8 |  | 1 |  |  |
+| 920-58 | Event: On past patrols the squad films the police and stays out of it | 9:13 |  |  | 3 |  |
+| 920-59 | Event: Ruth, Leah and Tess on a quiet roof; the race to the Junctions | 9:19 | 1 |  |  |  |
+| 920-60 | Event: They talk about what happened at the warehouse; Tess leaves | 9:30 | 1 |  |  |  |
+| 920-61 | Event: Two officers stop a minivan; Tess and Leah step in | 9:58 | 2 |  | 1 |  |
+| 920-62 | Event: The helicopter comes; the squad scatters | 10:28 | 1 | 4 |  | 1 |
+| 920-63 | Event: Leah is cornered at the construction site; Victor gets her out | 10:39 | 1 | 2 |  | 1 |
+| 920-64 | Event: Ben is ambushed and clears a quarter mile in one jump | 10:42 |  | 2 | 1 | 1 |
+| 920-65 | Event: Tess goes off the bridge | 10:53 | 2 | 3 | 2 | 2 |
+| 920-66 | Event: Firas has quick-change bags hidden round the city | 11:7 |  |  | 1 |  |
+| 920-67 | Event: SWAT corner Leah and Victor on a roof; the guns do not fire, the punches land | 11:34 | 1 | 1 |  |  |
+| 920-68 | Event: The squad meets at the Academy, trades real names, and Firas says his sister was already dead inside | 12:1 | 1 | 4 | 3 |  |
+| 920-69 | Event: Firas sets the dagger on the filing cabinet and stops waiting for the phone | 12:121 |  |  | 1 |  |
+| 920-70 | Event: Ahdia stops the room, sticks her tongue out at Firas, and the drone takes her | 12:131 | 1 | 2 | 1 | 1 |
+| 920-71 | Event: The drone waits outside her window at three in the morning, and finds her twice more | 12:147 |  | 1 | 1 |  |
+| 920-72 | Event: The tear falls; the squad turns on Firas for what he said | 12:155 | 1 | 2 |  |  |
+| 920-73 | Event: Bourn and Mack show Ahdia the warehouse footage on the Academy roof | 13:1 | 2 |  |  |  |
+| 920-74 | Event: Ben breaks the Academy air conditioner on a wall run; Firas mourns the bill over dinner | 13:7 |  |  | 1 |  |
+| 920-75 | Event: CADENS tracks Kain for months before the warehouse | 13:27 |  | 2 |  |  |
+| 920-76 | Event: Time stops; Ahdia takes in the Hyper Seed and carries everyone out | 13:99 |  | 4 | 4 | 1 |
+| 920-77 | Event: A moon forms over the early Earth, seen in the bonding vision | 13:115 |  | 1 |  |  |
+| 920-78 | Event: Seven earlier Temporalists over three thousand years, the last four hundred years ago | 13:123 |  | 5 |  |  |
+| 920-79 | Event: She climbs thirty-four floors and slows her own heart | 13:163 | 1 | 2 |  | 1 |
+| 920-80 | Event: She freezes Firas by fear, and learns that calm lets go | 13:171 | 2 | 1 |  |  |
+| 920-81 | Event: At 2:47 PM she stops time in anger | 13:171 | 1 | 1 |  |  |
+| 920-82 | Event: She practices until midnight, seventeen freezes | 13:173 | 1 |  |  | 1 |
+| 920-83 | Event: By day's end she has about six frozen hours | 13:175 | 1 |  |  | 1 |
+| 920-84 | Event: In frozen time she goes through Ruth's, Tess's, Victor's and Leah's places | 13:185 | 1 | 1 |  | 1 |
+| 920-85 | Event: She finds that a gentle push lands as a blow | 13:215 | 1 | 1 |  |  |
+| 920-86 | Event: Ahdia sees several therapists; no job longer than three months | 13:231 |  | 1 |  |  |
+| 920-87 | Event: Rangers search and find no wreckage | 14a:17 |  |  | 1 |  |
+| 920-88 | Event: At CADENS Ahdia sees the ambush footage, hears she has eighteen months, and says yes | 14a:33 | 4 | 1 | 1 |  |
+| 920-89 | Event: Ahdia runs home, stopping time around her without knowing it | 14a:61 | 1 | 1 |  |  |
+| 920-90 | Event: Ahdia tries to freeze a mug | 14b:1 | 1 |  |  |  |
+| 920-91 | Event: In stopped time Ahdia catches Tess and carries her four blocks | 14b:79 | 1 |  | 3 | 2 |
+| 920-92 | Event: Ahdia cries in an alley, limps home and passes out | 14b:123 |  | 1 | 1 | 1 |
+| 920-93 | Event: Faraz and Naima turn CADENS down, and take its jobs as contractors | 14b:179 |  | 1 |  |  |
+| 920-94 | Event: A CADENS team arrives and finds them gone | 14b:185 |  | 1 |  |  |
+| 920-95 | Event: Kain gets hold of the Hyper Seed | 14b:185 |  | 3 |  |  |
+| 920-96 | Event: She meets Ryu | 15:41 | 1 |  |  |  |
+| 920-97 | Event: CADENS watches 890 sites; activity drops after the 1960s | 15:43 |  | 1 |  |  |
+| 920-98 | Event: The scan: the Seed is replacing her | 15:89 | 1 |  |  |  |
+| 920-99 | Event: Ryu gives her the good news and the bad | 15:149 | 1 |  |  |  |
+| 920-100 | Event: The suit, the visor, the panic button and the mask | 15:167 | 1 |  |  |  |
+| 920-101 | Event: She learns to shrink the field | 15:275 | 1 | 1 |  |  |
+| 920-102 | Event: Evening: she is given the name Auerbach and sleeps at CADENS | 15:299 | 1 | 1 |  |  |
+| 920-103 | Event: Twelve-hour shifts watching the Academy feeds; a raid is on the police paperwork | 16:1 | 1 |  |  |  |
+| 920-104 | Event: Over two nights Tess tries to teleport and fails | 16:13 | 1 |  |  |  |
+| 920-105 | Event: Ben's crouch becomes his trigger | 16:21 | 1 |  | 1 |  |
+| 920-106 | Event: 2 AM: five officers raid the community center and the squad stops them | 16:41 | 5 |  | 2 |  |
+| 920-107 | Event: Leah's cry becomes hers | 16:47 | 1 |  |  |  |
+| 920-108 | Event: Victor's grip becomes his | 16:59 | 1 |  |  |  |
+| 920-109 | Event: Ruth asks the right question; Tess's finger becomes hers | 16:73 | 1 |  |  |  |
+| 920-110 | Event: Ryu shows Ahdia her blood count falling | 16:89 | 1 |  |  |  |
+| 920-111 | Event: Ruth's callouts seem to move the team early, over four sessions | 16:127 | 1 |  | 1 |  |
+| 920-112 | Event: Tess posts the footage that night | 16:153 | 1 |  |  |  |
+| 920-113 | Event: #GoSquad trends by morning, and wider by the next night | 16:157 | 1 |  |  |  |
+| 920-114 | Event: By the end of the week everyone believes in the powers | 16:161 | 1 |  |  |  |
+| 920-115 | Event: Dinner at seven: Kain watches the footage a fourteenth time | 17:1 | 1 |  |  |  |
+| 920-116 | Event: Kain's grandfather pulls diamonds and breaks three strikes | 17:11 |  |  | 3 |  |
+| 920-117 | Event: Kain's father builds the armored cars | 17:11 |  |  | 2 |  |
+| 920-118 | Event: Harding Kain takes TRIOMF public | 17:11 |  |  | 1 |  |
+| 920-119 | Event: Half past eight: Whitford tells Kain about CADENS | 17:13 | 1 |  | 1 |  |
+| 920-120 | Event: Police detect surveillance drones at seventeen Go Squad operations | 17:19 |  | 1 |  |  |
+| 920-121 | Event: Kain spends thirty years mapping federal money and never meets CADENS | 17:29 |  |  | 1 |  |
+| 920-122 | Event: The Secretary of Defense tells Whitford about CADENS over golf | 17:45 |  | 1 |  |  |
+| 920-123 | Event: 7 AM: Kain reads the file on Ruth and decides to take her research | 17:89 | 1 | 1 |  |  |
+| 920-124 | Event: Ruth challenges the chief of surgery and is moved to the ER | 17:99 |  | 2 |  |  |
+| 920-125 | Event: Nine: Kain orders the trap | 17:131 | 1 |  |  |  |
+| 920-126 | Event: In the vault Kain gives Jericho forty-eight hours with the Heart | 17:173 | 1 | 2 | 1 |  |
+| 920-127 | Event: Jericho documents the artifacts at the museum for years | 17:173 |  | 2 | 1 |  |
+| 920-128 | Event: The Heart of Tamois comes into being, older than the solar system | 17:185 |  | 2 |  |  |
+| 920-129 | Event: The Heart of Tamois is dug up in the Maghreb by a private expedition | 17:185 |  | 1 |  |  |
+| 920-130 | Event: Kain tells Whitford he will test the Heart | 17:223 | 1 |  |  |  |
+| 920-131 | Event: Eleven: the Intermediary calls | 17:249 | 1 |  |  |  |
+| 920-132 | Event: The Intermediary's first call to Kain | 17:249 |  |  | 3 |  |
+| 920-133 | Event: The Intermediary's second call to Kain | 17:249 |  |  | 2 |  |
+| 920-134 | Event: The squad stages on a roof for a 2100 deal | 18:1 | 1 |  |  |  |
+| 920-135 | Event: Ben's precinct contact passes the false tip | 18:1 |  | 1 | 1 |  |
+| 920-136 | Event: Tess uses the codenames in a few posts | 18:31 |  | 1 | 1 |  |
+| 920-137 | Event: They go in; the warehouse is empty | 18:39 | 1 |  |  |  |
+| 920-138 | Event: Floodlights, police, and the pulse that kills their powers | 18:63 | 1 | 3 | 1 |  |
+| 920-139 | Event: The Tank breaks the squad; Ruth draws him off | 18:91 | 1 | 1 |  |  |
+| 920-140 | Event: He corners Ruth at the water | 18:119 | 1 |  |  |  |
+| 920-141 | Event: Kain cuts the Heart and puts pieces of it in four officers | 18:149 |  | 2 | 2 |  |
+| 920-142 | Event: Ahdia stops the punch and moves Ruth | 19:1 | 1 |  | 2 |  |
+| 920-143 | Event: Ahdia collapses; Ruth works out that the powers were hers | 19:55 | 1 | 6 | 1 |  |
+| 920-144 | Event: CADENS takes them in; Bourn gives the number | 19:119 | 1 | 2 | 2 |  |
+| 920-145 | Event: 2 AM: Bourn asks Ruth to keep Ahdia alive | 19:161 | 1 | 1 | 1 |  |
+| 920-146 | Event: CADENS starts watching Ruth's research, two years before Book 1 | 19:179 |  | 2 |  |  |
+| 920-147 | Event: Ryu shows Ruth the lab | 20:1 | 1 |  |  |  |
+| 920-148 | Event: Four hours later the first dose is ready | 20:79 | 1 |  |  |  |
+| 920-149 | Event: Ruth sees a drone do it alone | 20:125 | 1 |  |  |  |
+| 920-150 | Event: The drones begin making the effect without Ahdia | 20:133 |  | 1 |  |  |
+| 920-151 | Event: The squad searches the docks for Ruth | 20:167 |  |  | 1 |  |
+| 920-152 | Event: Ruth gives Ahdia the first dose; Ahdia asks her not to tell him | 20:181 | 1 | 4 | 2 |  |
+| 920-153 | Event: Tess records her message | 21:1 | 1 |  |  |  |
+| 920-154 | Event: Tess hides the photo of both her parents in her father's frame | 21:17 |  | 1 | 1 |  |
+| 920-155 | Event: The squad plans the gala job | 21:23 | 1 |  |  |  |
+| 920-156 | Event: Leah tries on the red dress; the call | 21:53 | 1 |  | 1 |  |
+| 920-157 | Event: After nine: Tess watches the feeds from the parking structure | 21:123 | 1 |  |  |  |
+| 920-158 | Event: The squad's street rescues that month: the bodega, a cousin, the nephew | 21:125 |  | 1 |  | 1 |
+| 920-159 | Event: Ben lays out the plan with a marker | 21:147 | 2 |  |  |  |
+| 920-160 | Event: Firas buys Leah's cover a place on the list with money from his sister's estate | 21:147 |  | 1 | 1 |  |
+| 920-161 | Event: Ben and Victor go in as caterers; the vault will not open | 21:155 | 3 |  |  |  |
+| 920-162 | Event: Firas hands over the cloner and coaches Leah | 21:165 | 2 |  |  |  |
+| 920-163 | Event: Kain walks Leah round the house | 21:189 | 2 |  |  |  |
+| 920-164 | Event: Kain sends Jericho out; Ben and Victor take him in the hall | 21:229 | 1 |  | 1 |  |
+| 920-165 | Event: Jericho works on the Heart for Kain | 21:231 |  | 3 |  |  |
+| 920-166 | Event: Kain shows Leah the Heart; she takes him down; they copy the files | 21:241 | 1 | 1 |  |  |
+| 920-167 | Event: The guards fill the office | 21:273 | 1 |  |  |  |
+| 920-168 | Event: The fight in the office | 22:1 | 1 |  | 1 |  |
+| 920-169 | Event: The lights go out; Tess gets them all out by the window | 22:79 | 2 | 1 |  |  |
+| 920-170 | Event: Tess leaves the crate and jumps in to cut the power | 22:83 | 1 |  |  |  |
+| 920-171 | Event: Kain takes the Heart into his chest | 22:89 |  | 4 | 2 |  |
+| 920-172 | Event: The alley: Firas, the woman in the bathrobe | 22:121 | 1 |  |  |  |
+| 920-173 | Event: Kain walks out through his own wall | 22:167 | 1 | 1 |  |  |
+| 920-174 | Event: Ruth calls, and comes down in the transport | 22:179 | 1 |  |  |  |
+| 920-175 | Event: Tess picks the name Gloom Girl at nineteen | 22:185 |  |  | 1 |  |
+| 920-176 | Event: Ruth tells them the powers were never theirs; she will not say whose | 23:1 | 1 |  |  |  |
+| 920-177 | Event: Ruth questions Jericho at the dock | 23:61 | 1 |  |  |  |
+| 920-178 | Event: In the air Jericho explains the Heart; the squad learns the person may have weeks | 23:79 | 1 |  |  |  |
+| 920-179 | Event: Bourn tells Ruth that Ahdia is asking to deploy | 23:161 | 1 |  |  |  |
+| 920-180 | Event: Ahdia surfaces, asks when she can deploy, and goes under again | 23:161 |  | 1 |  |  |
+| 920-181 | Event: The squad sees CADENS, takes the armor and leaves without clearance | 23:179 | 1 |  | 1 |  |
+| 920-182 | Event: Kain grows on Main Street; the squad fights him and the four Tanks | 23:201 |  |  | 2 | 2 |
+| 920-183 | Event: Ahdia dreams of the street running backward and the hallway of doors | 24:1 | 1 |  |  |  |
+| 920-184 | Event: Ahdia wakes after twenty-six hours | 24:43 | 1 | 1 |  |  |
+| 920-185 | Event: She takes seven doses in fifteen seconds and hides the eighth | 24:109 | 1 | 3 | 2 |  |
+| 920-186 | Event: She folds into Main Street and holds five giants still | 24:161 | 1 |  |  |  |
+| 920-187 | Event: The squad meets Ahdia and learns that Ruth lied | 25:1 | 1 |  |  |  |
+| 920-188 | Event: Ahdia stalls Kain | 26:1 | 1 |  |  |  |
+| 920-189 | Event: Ryu shows Ahdia the faces of the four officers | 26:7 |  |  | 1 |  |
+| 920-190 | Event: She turns the four Tanks into each other, and empties the gun | 26:57 | 1 |  |  |  |
+| 920-191 | Event: Kain squeezes her; Firas drives into him | 26:95 | 1 |  |  |  |
+| 920-192 | Event: In the held moment Firas says he is sorry and gives her his armor | 26:113 | 1 | 1 | 1 |  |
+| 920-193 | Event: The squad comes off the roofs; the Tanks go down | 26:187 | 2 | 1 |  |  |
+| 920-194 | Event: Kain takes the pieces back; the four men die | 27:25 | 2 | 1 |  |  |
+| 920-195 | Event: They run from him and cannot hurt him | 28:5 | 1 |  |  |  |
+| 920-196 | Event: Mack's missile brings Kain down without clearance | 28:77 | 1 |  |  |  |
+| 920-197 | Event: Bourn asks for clearance to act on Kain | 28:101 |  | 2 |  |  |
+| 920-198 | Event: The body folds into a singularity | 28:127 | 1 | 2 |  |  |
+| 920-199 | Event: Ahdia sends Ruth away and pushes and pulls at once | 29:1 | 1 | 2 |  |  |
+| 920-200 | Event: Firas puts his hands over hers | 29:77 | 1 |  |  |  |
+| 920-201 | Event: The corridor of doors; something looks at her | 29:111 | 1 | 1 | 1 |  |
+| 920-202 | Event: Firas gives her the dose and goes into the point | 29:135 | 1 | 4 |  |  |
+| 920-203 | Event: It closes; the squad holds on to her | 29:179 | 1 | 2 |  |  |
+| 920-204 | Event: Ahdia at the command center glass with Ryu | 30:1 | 1 |  |  |  |
+| 920-205 | Event: Twelve hours of debriefing | 30:13 |  |  | 1 |  |
+| 920-206 | Event: Bourn offers her the badge; she leaves it, and does not mention the corridor | 30:29 | 1 | 1 |  |  |
+| 920-207 | Event: In the penthouse Ruth says the Go Squad is over | 30:125 | 1 |  |  |  |
+| 920-208 | Event: Two men take the armored suits back | 30:129 |  |  | 1 |  |
+| 920-209 | Event: Victor's group sues over the money paid to the Kain Foundation | 30:153 |  | 1 |  |  |
+| 920-210 | Event: Ahdia sends Ruth access to her penthouse and bank account | 30:167 |  | 1 |  |  |
+| 920-211 | Event: Ahdia comes in with a bag and they decide to go on | 30:191 | 2 |  |  |  |
+| 920-212 | Event: Bourn tells Ryu that Ahdia faked the eighth dose, and that Kain walks free | 30:197 | 1 |  |  |  |
+| 920-213 | Event: Kain tells the cameras he was nowhere near downtown | 30:239 | 1 |  |  | 1 |
+| 920-214 | Event: The clearance arrives, fourteen hours after it was over | 30:259 |  | 1 |  |  |
+| 920-215 | Event: Sunset: Ruth's speech on the highest roof | 30:323 | 1 | 1 |  |  |
+| 920-216 | Event: Dusk: they fly, and Ahdia watches over them from a stolen machine | 30:345 | 1 |  |  |  |
+| 920-217 | Event: Ahdia takes the machine out of a hangar | 30:359 |  |  | 1 |  |
+| 920-218 | Event: Under the tower the Intermediary tells Kain that Bellatrix saw the girl | 30:381 | 1 |  |  |  |
+| 920-219 | Event: Kain's copies are grown in the tank room | 30:387 |  | 1 |  |  |
+| 920-220 | Event: The Seeds are laid down before the world has cooled | 30:431 |  | 1 |  |  |
 
 Concepts 630, 635 and 640 (setups, reminders, payoffs) are one reader's picks too; every setup is on one page in SETUPS_AND_PAYOFFS.md.
 

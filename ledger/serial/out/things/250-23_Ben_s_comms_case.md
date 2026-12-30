@@ -8,6 +8,6 @@ Tech: surveillance and communications.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 250-23.1.21.610.001 | 21:93 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 250-23.1.21.610.001 | 21:93 |  |  | T5.1510.070 |

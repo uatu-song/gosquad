@@ -9,12 +9,12 @@ Story: setups and payoffs.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-55.1.17.630.001 | 17:115 | "Once we've eliminated Go Squad" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-55.1.17.630.001 | 17:115 | "Once we've eliminated Go Squad" |  | T5.1400.010 |
 
 ## 635 Setup returns
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-55.1.18.635.001 | 18:135 | "You should have stayed in the ER" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-55.1.18.635.001 | 18:135 | "You should have stayed in the ER" |  | T5.1500.050 |

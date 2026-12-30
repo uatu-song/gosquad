@@ -8,7 +8,7 @@ Props: personal and household.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-30.1.09.610.001 | 9:43 | raised her dose | Tess Whitford |
-| 350-30.1.09.610.002 | 9:50 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-30.1.09.610.001 | 9:43 | raised her dose | Tess Whitford | T5.1130.070 |
+| 350-30.1.09.610.002 | 9:50 |  |  | T5.1130.070 |

@@ -9,10 +9,12 @@ Places: city and public.
 
 ## 110 Named
 
-9:22
+| Story time | Lines |
+|---|---|
+| T5.1130.060 | 9:22 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 410-19.1.09.610.001 | 9:22 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 410-19.1.09.610.001 | 9:22 |  |  | T5.1130.060 |

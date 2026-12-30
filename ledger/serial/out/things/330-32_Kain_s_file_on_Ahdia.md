@@ -8,6 +8,6 @@ Props: phones, drives, documents.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 330-32.1.30.610.001 | 30:443 | thin, cheap, a line through it |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 330-32.1.30.610.001 | 30:443 | thin, cheap, a line through it |  | T5.1510.470~1520.080 |

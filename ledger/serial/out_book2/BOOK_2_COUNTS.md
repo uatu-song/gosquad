@@ -499,6 +499,75 @@
 |---|---|---|---|---|
 | 910-1 | The story clock | 7 |  | 24 |
 
+## 920 Time: events, in story order
+
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 920-194 | Event: Kain takes the pieces back; the four men die |  |  | 1 |
+| 920-198 | Event: The body folds into a singularity |  |  | 1 |
+| 920-202 | Event: Firas gives her the dose and goes into the point |  |  | 1 |
+| 920-217 | Event: Ahdia takes the machine out of a hangar |  |  | 1 |
+| 920-P1 | Event: Korede at the mirror; Leta waits | 1 |  |  |
+| 920-P2 | Event: The march crosses the city; Korede streams, Victor beside him | 1 |  |  |
+| 920-P3 | Event: Officer Webb kills Isaiah Bennett | 1 |  | 2 |
+| 920-P4 | Event: Leta stops the march a mile out; most go | 1 |  |  |
+| 920-P5 | Event: The kettle closes; Korede at the bottom of the pile; Tess pulls him out | 1 |  | 2 |
+| 920-P6 | Event: The squad breaks the kettle | 1 |  | 3 |
+| 920-P7 | Event: Korede shows Leta a million views | 1 |  |  |
+| 920-P8 | Event: Tess, new to the squad, freezes at a rooftop gap; Firas gives her the line; she jumps | 1 |  |  |
+| 920-P9 | Event: The tearing: Bellatrix pulls the fear thread out of the whole being | 1 |  |  |
+| 920-P10 | Event: Eidolon feeds; the hands at the window check the lock | 1 |  |  |
+| 920-P11 | Event: Faraz, as Jericho, has Geneva shot, in every timeline |  | 4 |  |
+| 920-P12 | Event: First timeline: Geneva is killed and the world goes into chaos |  | 1 |  |
+| 920-P13 | Event: First timeline: Ahdia stumbles on time travel |  | 1 |  |
+| 920-P14 | Event: Book 1 happens in the first timeline too |  | 1 |  |
+| 920-P15 | Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |  | 2 |  |
+| 920-P16 | Event: Second timeline: Prime prevents the murder |  | 1 |  |
+| 920-P17 | Event: Second timeline: the first utopia rises and fails |  | 1 |  |
+| 920-P18 | Event: Third timeline: Prime prevents the murder again and advises Ahdia-3 |  | 1 |  |
+| 920-P19 | Event: Third timeline: the second utopia rises and falls |  | 1 |  |
+| 920-P20 | Event: Fourth timeline: the third utopia rises and falls |  | 1 |  |
+| 920-P21 | Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again |  | 1 |  |
+| 920-P22 | Event: Ours: Diana lets Geneva die and stops Ahdia from going back |  | 1 |  |
+| 920-P23 | Event: Ahdia bonds with the Seed, in every timeline |  | 1 |  |
+| 920-P24 | Event: Two superior beings are sent to Earth in human avatars |  | 1 |  |
+| 920-P25 | Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to |  | 1 |  |
+| 920-P26 | Event: The years Bellatrix can change from one timeline to the next |  | 1 |  |
+| 920-P27 | Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |  | 1 |  |
+| 920-P28 | Event: The squad argues from the landing to the penthouse |  |  | 1 |
+| 920-P29 | Event: The squad's days on protest watch |  |  | 1 |
+| 920-P30 | Event: Victor is swept up with the marchers and held |  |  | 2 |
+| 920-P31 | Event: Ahdia closes her door; nobody sees |  |  | 1 |
+| 920-P32 | Event: Ahdia on her floor texts "u up?" |  |  | 2 |
+| 920-P33 | Event: Ryu gives her the CR-7 |  |  | 2 |
+| 920-P34 | Event: Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift |  |  | 1 |
+| 920-P35 | Event: Ahdia drops Ryu in a service corridor and does not go home |  |  | 2 |
+| 920-P36 | Event: Leah bails Victor out; they walk a block holding hands |  |  | 2 |
+| 920-P37 | Event: Ben walks the room and tells Bourn where it is weak |  |  | 3 |
+| 920-P38 | Event: Bourn gets Ben the security job |  |  | 1 |
+| 920-P39 | Event: Ryu comes through the wrong door; Bourn goes to Geneva |  |  | 1 |
+| 920-P40 | Event: Geneva and Bourn in the dressing room |  |  | 1 |
+| 920-P41 | Event: Geneva visits Isaiah Bennett's mother |  |  | 2 |
+| 920-P42 | Event: Geneva's speech, up to the turn toward the wings |  |  | 1 |
+| 920-P43 | Event: A guard is put on the lighting rig |  |  | 1 |
+| 920-P44 | Event: Geneva is shot, the first time; undone by the rewind |  |  | 3 |
+| 920-P45 | Event: Ahdia turns the hall back and has nothing left |  |  | 3 |
+| 920-P46 | Event: She runs for the stage; Ben turns to the noise |  |  | 1 |
+| 920-P47 | Event: Geneva is shot, and this time it holds |  |  | 7 |
+| 920-P48 | Event: The stampede; Ben calls a sniper; the rig is empty |  |  | 3 |
+| 920-P49 | Event: The shooter's view goes out; nobody climbs down |  |  | 1 |
+| 920-P50 | Event: Bourn on her knees, then she gives Ben the order |  |  | 1 |
+| 920-P51 | Event: Ryu gets Ahdia out through a service corridor |  |  | 1 |
+| 920-P52 | Event: Fear at Leah's counter |  |  | 1 |
+| 920-P53 | Event: Ryu explains to Ruth what the rewind cost |  |  | 2 |
+| 920-P54 | Event: A detective questions Ben and keeps him |  |  | 1 |
+| 920-P55 | Event: Victor gets Ben out; Kain announces his run on the lobby TV |  |  | 1 |
+| 920-P56 | Event: Ruth says they go back to doing it without a button; Ryu brings a badge |  |  | 1 |
+| 920-P57 | Event: Bourn asks Ruth to look for whoever did it |  |  | 1 |
+| 920-P58 | Event: The chief takes the hall; Ruth and Tess see it on the screens |  |  | 2 |
+| 920-P59 | Event: Jericho explains that only the drones could do it |  |  | 2 |
+| 920-P60 | Event: That night nobody will say it to Tess |  |  | 1 |
+
 ## Rulings that name no one thing
 
 About method, tone or the book as a whole.
@@ -530,10 +599,7 @@ About method, tone or the book as a whole.
 - B-0236: Chapter 4 comes back to the present day.
 - B-0340: Joe is pretty sure Book 4 (originally Book 3, before Book 2 was split) will need to be split in two, as Book 2 was. (Reading: this makes Books 4 and 5 and moves every later book up one.)
 - B-0341: Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
-- TM-0002: Book 1 happens here too. It diverges only at Windrow's survival.
-- TM-0007: The third try. The third utopia rises and falls.
 - TM-0010: Each utopia fails for its own reasons (paperwork: book_2/planning/Time_Loop_Utopia_Iterations.md).
-- Y-0068: Before the children are born: two superior beings are sent to Earth in human avatars
 
 ## Entries that only record beats being proposed, not counted
 

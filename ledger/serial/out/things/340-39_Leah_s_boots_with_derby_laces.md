@@ -8,6 +8,6 @@ Props: clothing and worn items.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 340-39.1.23.610.001 | 23:183 | offered | CADENS armor cases for the squad, Victor's collapsible staff, The grapple spool, Tess's CADENS belt of smoke and flash |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 340-39.1.23.610.001 | 23:183 | offered | CADENS armor cases for the squad, Victor's collapsible staff, The grapple spool, Tess's CADENS belt of smoke and flash | T5.1510.250 |

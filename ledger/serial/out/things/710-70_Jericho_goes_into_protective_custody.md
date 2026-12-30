@@ -9,12 +9,12 @@ Story: setups and payoffs.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-70.1.23.630.001 | 23:69 | "you're going into protective custody until we clean up this mess" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-70.1.23.630.001 | 23:69 | "you're going into protective custody until we clean up this mess" |  | T5.1510.220 |
 
 ## 635 Setup returns
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-70.1.23.635.001 | 23:75 | "Protective custody sounds great" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-70.1.23.635.001 | 23:75 | "Protective custody sounds great" |  | T5.1510.220 |

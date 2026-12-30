@@ -10,18 +10,20 @@ Props: personal and household. Named code in the ledgers: ITM-PENTHOUSE-WALL-CLO
 
 ## 110 Named
 
-14a:111
+| Story time | Lines |
+|---|---|
+| T5.1110.160 | 14a:111 |
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-51.1.14a.200.001 | 14a:111 | six minutes fast on purpose |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-51.1.14a.200.001 | 14a:111 | six minutes fast on purpose |  | T5.1110.160 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-51.1.14a.610.001 | 14a:111 | second hand still |  |
-| 350-51.1.14a.610.002 | 14a:115 |  |  |
-| 350-51.1.14a.610.003 | 14a:119 | time restarts |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-51.1.14a.610.001 | 14a:111 | second hand still |  | T5.1110.160 |
+| 350-51.1.14a.610.002 | 14a:115 |  |  | T5.1110.160 |
+| 350-51.1.14a.610.003 | 14a:119 | time restarts |  | T5.1110.160 |

@@ -8,6 +8,6 @@ Props: personal and household.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-85.1.20.610.001 | 20:21 | kept ready for her |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-85.1.20.610.001 | 20:21 | kept ready for her |  | T5.1510.010 |

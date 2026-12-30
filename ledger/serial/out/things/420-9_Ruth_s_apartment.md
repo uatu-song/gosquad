@@ -8,6 +8,6 @@ Places: homes.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 420-9.1.14b.610.001 | 14b:59 | unlocked door |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 420-9.1.14b.610.001 | 14b:59 | unlocked door |  | T5.1130.040 |

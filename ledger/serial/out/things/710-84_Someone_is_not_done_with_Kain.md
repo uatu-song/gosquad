@@ -8,7 +8,7 @@ Story: setups and payoffs.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-84.1.30.630.001 | 30:445 | "Ask yourself why" |  |
-| 710-84.1.30.630.002 | 30:447 | "She isn't done with you" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-84.1.30.630.001 | 30:445 | "Ask yourself why" |  | T5.1510.470~1520.080 |
+| 710-84.1.30.630.002 | 30:447 | "She isn't done with you" |  | T5.1510.470~1520.080 |

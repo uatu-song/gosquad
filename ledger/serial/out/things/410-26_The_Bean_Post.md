@@ -9,11 +9,14 @@ Places: city and public. Named code in the ledgers: LOC-BEAN-POST.
 
 ## 110 Named
 
-12:87, 14b:65
+| Story time | Lines |
+|---|---|
+| T5.1130.040 | 14b:65 |
+| T5.1140.010 | 12:87 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 410-26.1.12.610.001 | 12:87 |  | Caledonia Roller Derby team |
-| 410-26.1.14b.610.002 | 14b:65 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 410-26.1.12.610.001 | 12:87 |  | Caledonia Roller Derby team | T5.1140.010 |
+| 410-26.1.14b.610.002 | 14b:65 |  |  | T5.1130.040 |

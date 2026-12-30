@@ -13,10 +13,10 @@ Beats and rulings, not finished pages.
 | 100-P9.2.r00.900.005 | PW-0005, series | Ruled | Can travel back in time; has done it four times. | Time travel and timeline erasure |
 | 100-P9.2.r00.900.006 | PW-0006, series | Ruled | Ahdia-5 is stopped from going back by Diana. | Ahdia Bacchus, Time travel and timeline erasure |
 | 100-P9.2.r00.900.007 | RL-0203, series | Ruled | Her mother, which Diana does not know. | Bellatrix |
-| 100-P9.2.r00.900.008 | TM-0005, series | Ruled | Prime prevents the murder. The first utopia rises and fails. |  |
-| 100-P9.2.r00.900.009 | TM-0006, series | Ruled | Prime, older and wiser, prevents the murder again and advises Ahdia-3. The second utopia rises and falls. | Ahdia Bacchus |
-| 100-P9.2.r00.900.010 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Bellatrix, Geneva Windrow |
-| 100-P9.2.r00.900.011 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Ahdia Bacchus, Geneva Windrow |
+| 100-P9.2.r00.900.008 | TM-0005, series | Ruled | Prime prevents the murder. The first utopia rises and fails. | Event: Second timeline: Prime prevents the murder, Event: Second timeline: the first utopia rises and fails |
+| 100-P9.2.r00.900.009 | TM-0006, series | Ruled | Prime, older and wiser, prevents the murder again and advises Ahdia-3. The second utopia rises and falls. | Ahdia Bacchus, Event: Third timeline: Prime prevents the murder again and advises Ahdia-3, Event: Third timeline: the second utopia rises and falls |
+| 100-P9.2.r00.900.010 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Bellatrix, Geneva Windrow, Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again |
+| 100-P9.2.r00.900.011 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Ahdia Bacchus, Geneva Windrow, Event: Ours: Diana lets Geneva die and stops Ahdia from going back |
 | 100-P9.2.r00.900.012 | K-0509 | Ruled | CHR-AHDIA: does-not-know. Prime is acting on our Ahdia's timeline without her knowing | Ahdia Bacchus, Ahdia prime exists |
 | 100-P9.2.r00.900.013 | K-0510, series | Ruled | READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled. | Geneva is Bellatrix, Ahdia Bacchus, Bellatrix |
 | 100-P9.2.r00.900.014 | K-0511, series | Ruled | CHR-AHDIA-PRIME: does-not-know. When Bellatrix reveals herself as Geneva in the last utopia, she holds back that she was Naima | Bellatrix is Naima, Naima Bacchus, Bellatrix, Geneva Windrow |

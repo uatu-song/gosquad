@@ -10,19 +10,19 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 230 Body
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-97.1.22.230.001 | 22:39 | through the west glass |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-97.1.22.230.001 | 22:39 | through the west glass |  | T5.1510.150 |
 
 ## 600 Acts
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-97.1.21.600.001 | 21:287 | at the window |  |
-| 100-97.1.22.600.002 | 22:39 | finds a firing position |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-97.1.21.600.001 | 21:287 | at the window |  | T5.1510.140 |
+| 100-97.1.22.600.002 | 22:39 | finds a firing position |  | T5.1510.150 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-97.1.22.610.001 | 22:5 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-97.1.22.610.001 | 22:5 |  |  | T5.1510.150 |

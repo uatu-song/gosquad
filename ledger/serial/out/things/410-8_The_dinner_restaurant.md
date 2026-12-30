@@ -9,14 +9,14 @@ Places: city and public.
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 410-8.1.03.200.001 | 3:16 | won't seat an incomplete party |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 410-8.1.03.200.001 | 3:16 | won't seat an incomplete party |  | T5.1100.060 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 410-8.1.01.610.001 | 1:75 | the dinner plans |  |
-| 410-8.1.03.610.002 | 3:10 |  |  |
-| 410-8.1.03.610.003 | 3:17 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 410-8.1.01.610.001 | 1:75 | the dinner plans |  | T5.1100.040 |
+| 410-8.1.03.610.002 | 3:10 |  |  | T5.1100.060 |
+| 410-8.1.03.610.003 | 3:17 |  |  | T5.1100.060 |

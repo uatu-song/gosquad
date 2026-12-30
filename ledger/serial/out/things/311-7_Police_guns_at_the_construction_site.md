@@ -8,7 +8,7 @@ Props, weapons: firearms and launchers.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 311-7.1.11.610.001 | 11:17 |  |  |
-| 311-7.1.11.610.002 | 11:23 |  | Unseen shooter who hits Battlea's armor |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 311-7.1.11.610.001 | 11:17 |  |  | T5.1130.100 |
+| 311-7.1.11.610.002 | 11:23 |  | Unseen shooter who hits Battlea's armor | T5.1130.100 |

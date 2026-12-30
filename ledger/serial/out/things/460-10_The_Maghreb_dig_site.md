@@ -9,10 +9,12 @@ Places: outside Caledonia.
 
 ## 110 Named
 
-17:185
+| Story time | Lines |
+|---|---|
+| T5.1400.050 | 17:185 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 460-10.1.17.610.001 | 17:185 |  | Private collectors who funded the Maghreb dig |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 460-10.1.17.610.001 | 17:185 |  | Private collectors who funded the Maghreb dig | T5.1400.050 |

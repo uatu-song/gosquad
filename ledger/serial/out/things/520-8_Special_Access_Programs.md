@@ -9,10 +9,12 @@ Organizations: police, military, government.
 
 ## 110 Named
 
-17:35
+| Story time | Lines |
+|---|---|
+| T5.1400.030 | 17:35 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 520-8.1.17.610.001 | 17:35 |  | The Secretary of Defense |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 520-8.1.17.610.001 | 17:35 |  | The Secretary of Defense | T5.1400.030 |

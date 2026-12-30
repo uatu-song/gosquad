@@ -8,6 +8,6 @@ Props: personal and household.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-91.1.21.610.001 | 21:3 |  | The room over the Academy office, Tess's energy-drink cans |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-91.1.21.610.001 | 21:3 |  | The room over the Academy office, Tess's energy-drink cans | T5.1510.050 |

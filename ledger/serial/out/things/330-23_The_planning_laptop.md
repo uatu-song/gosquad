@@ -8,7 +8,7 @@ Props: phones, drives, documents.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 330-23.1.21.610.001 | 21:25 |  |  |
-| 330-23.1.21.610.002 | 21:27 |  | Ben Bukowski |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 330-23.1.21.610.001 | 21:25 |  |  | T5.1510.060 |
+| 330-23.1.21.610.002 | 21:27 |  | Ben Bukowski | T5.1510.060 |

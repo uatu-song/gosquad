@@ -10,21 +10,21 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-8.1.01.630.001 | 1:75 | "our dinner plans tonight" |  |
-| 750-8.1.03.630.002 | 3:7 | "a night out together" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-8.1.01.630.001 | 1:75 | "our dinner plans tonight" |  | T5.1100.040 |
+| 750-8.1.03.630.002 | 3:7 | "a night out together" |  | T5.1100.010 |
 
 ## 635 Setup returns
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-8.1.03.635.001 | 3:10 | "Firas was nowhere in sight" |  |
-| 750-8.1.06.635.002 | 6:12 | "the dinner wear you're sporting" |  |
-| 750-8.1.25.635.003 | 25:65 | "couldn't even leave her apartment for dinner" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-8.1.03.635.001 | 3:10 | "Firas was nowhere in sight" |  | T5.1100.060 |
+| 750-8.1.06.635.002 | 6:12 | "the dinner wear you're sporting" |  | T5.1110.070 |
+| 750-8.1.25.635.003 | 25:65 | "couldn't even leave her apartment for dinner" |  | T5.1510.300 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-8.1.05.640.001 | 5:12 | "I had plans with the two of you for dinner" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-8.1.05.640.001 | 5:12 | "I had plans with the two of you for dinner" |  | T5.1110.030 |

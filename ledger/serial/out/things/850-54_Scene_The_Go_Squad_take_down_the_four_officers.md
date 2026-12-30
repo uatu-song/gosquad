@@ -8,7 +8,7 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-54.1.26.650.001 | 26:185 | lines 185 to 195 | Ahdia Bacchus, Harding Kain, The four enhanced officers |
-| 850-54.1.27.650.002 | 27:1 | lines 1 to 43; goes on from before | Ruth Carter, Ben Bukowski, Victor Hernandez, Leah Turner, Tess Whitford, Ahdia Bacchus, Edgar, enhanced officer, Orlansky, enhanced officer, Ogden, enhanced officer, Philips, enhanced officer (the Tank at the docks), The four enhanced officers, Harding Kain |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-54.1.26.650.001 | 26:185 | lines 185 to 195 | Ahdia Bacchus, Harding Kain, The four enhanced officers | T5.1510.340 |
+| 850-54.1.27.650.002 | 27:1 | lines 1 to 43; goes on from before | Ruth Carter, Ben Bukowski, Victor Hernandez, Leah Turner, Tess Whitford, Ahdia Bacchus, Edgar, enhanced officer, Orlansky, enhanced officer, Ogden, enhanced officer, Philips, enhanced officer (the Tank at the docks), The four enhanced officers, Harding Kain | T5.1510.350 |

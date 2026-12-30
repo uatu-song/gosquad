@@ -8,6 +8,6 @@ Props: restraints and fixtures.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 360-15.1.20.610.001 | 20:111 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 360-15.1.20.610.001 | 20:111 |  |  | T5.1510.020 |

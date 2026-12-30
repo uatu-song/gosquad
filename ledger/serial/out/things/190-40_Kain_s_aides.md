@@ -9,12 +9,12 @@ Groups with no countable members (crowds, squads of police).
 
 ## 100 On the page
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 190-40.1.30.100.001 | 30:379 | lines 379 to 381 |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 190-40.1.30.100.001 | 30:379 | lines 379 to 381 |  | T5.1510.460~1520.070 |
 
 ## 600 Acts
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 190-40.1.30.600.001 | 30:379 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 190-40.1.30.600.001 | 30:379 |  |  | T5.1510.460~1520.070 |

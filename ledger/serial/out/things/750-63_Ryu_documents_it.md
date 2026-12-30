@@ -9,14 +9,14 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-63.1.16.630.001 | 16:89 | "holding her biometrics on his center screen for days" |  |
-| 750-63.1.16.630.002 | 16:123 | "Then I'll document what happens" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-63.1.16.630.001 | 16:89 | "holding her biometrics on his center screen for days" |  | T5.1260.010 |
+| 750-63.1.16.630.002 | 16:123 | "Then I'll document what happens" |  | T5.1260.010 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-63.1.16.640.001 | 16:147 | "Then he opened the assessment file" |  |
-| 750-63.1.16.640.002 | 16:149 | "He only documented" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-63.1.16.640.001 | 16:147 | "Then he opened the assessment file" |  | T5.1280.010 |
+| 750-63.1.16.640.002 | 16:149 | "He only documented" |  | T5.1280.010 |

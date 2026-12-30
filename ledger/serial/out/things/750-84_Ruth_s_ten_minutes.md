@@ -8,6 +8,6 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-84.1.23.630.001 | 23:175 | "the ten minutes went where they went" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-84.1.23.630.001 | 23:175 | "the ten minutes went where they went" |  | T5.1510.240 |

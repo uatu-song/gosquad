@@ -8,6 +8,6 @@ Story: setups and payoffs.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-82.1.30.630.001 | 30:413 | "We have three more in storage" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-82.1.30.630.001 | 30:413 | "We have three more in storage" |  | T5.1510.470~1520.080 |

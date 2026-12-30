@@ -8,6 +8,6 @@ Story: real-world references (films, games, brands, songs, people).
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 740-35.1.05.610.001 | 5:68 | "the putty patrol" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 740-35.1.05.610.001 | 5:68 | "the putty patrol" |  | T5.1110.050 |

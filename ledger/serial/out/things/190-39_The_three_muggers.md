@@ -8,6 +8,6 @@ Groups with no countable members (crowds, squads of police).
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 190-39.1.30.610.001 | 30:337 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 190-39.1.30.610.001 | 30:337 |  |  | T5.1520.060 |

@@ -8,6 +8,6 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-68.1.21.630.001 | 21:3 | "I'm either dead or I finally got the guts to post it" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-68.1.21.630.001 | 21:3 | "I'm either dead or I finally got the guts to post it" |  | T5.1510.050 |

@@ -9,10 +9,12 @@ Abilities: trained skills.
 
 ## 110 Named
 
-4:57
+| Story time | Lines |
+|---|---|
+| T5.1110.020 | 4:57 |
 
 ## 300 Uses ability
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 620-8.1.04.300.001 | 4:57 | learns; teaches after hours | Ruth Carter, Judo, Firas Bacchus |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 620-8.1.04.300.001 | 4:57 | learns; teaches after hours | Ruth Carter, Judo, Firas Bacchus | T5.1110.020 |

@@ -9,12 +9,12 @@ Props: personal and household.
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-41.1.13.200.001 | 13:7 | three grand to replace |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-41.1.13.200.001 | 13:7 | three grand to replace |  | T5.1140.030 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-41.1.13.610.001 | 13:229 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-41.1.13.610.001 | 13:229 |  |  | T5.1140.030 |

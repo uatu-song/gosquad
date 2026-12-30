@@ -9,11 +9,13 @@ Props, weapons: blunt and improvised.
 
 ## 110 Named
 
-4:56
+| Story time | Lines |
+|---|---|
+| T5.1110.020 | 4:56 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 313-2.1.04.610.001 | 4:53 |  |  |
-| 313-2.1.04.610.002 | 4:56 | smashes one on the head | Ruth Carter |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 313-2.1.04.610.001 | 4:53 |  |  | T5.1110.020 |
+| 313-2.1.04.610.002 | 4:56 | smashes one on the head | Ruth Carter | T5.1110.020 |

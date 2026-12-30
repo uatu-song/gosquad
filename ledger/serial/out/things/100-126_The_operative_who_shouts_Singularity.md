@@ -9,14 +9,14 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 400 Speaks
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-126.1.28.400.001 | 28:157 | Singularity! |  |
-| 100-126.1.28.400.002 | 28:159 | It's forming a singularity! Everyone out! NOW! |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-126.1.28.400.001 | 28:157 | Singularity! |  | T5.1510.390 |
+| 100-126.1.28.400.002 | 28:159 | It's forming a singularity! Everyone out! NOW! |  | T5.1510.390 |
 
 ## 600 Acts
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-126.1.28.600.001 | 28:157 |  |  |
-| 100-126.1.28.600.002 | 28:159 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-126.1.28.600.001 | 28:157 |  |  | T5.1510.390 |
+| 100-126.1.28.600.002 | 28:159 |  |  | T5.1510.390 |

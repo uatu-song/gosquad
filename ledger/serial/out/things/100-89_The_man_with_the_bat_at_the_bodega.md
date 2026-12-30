@@ -8,6 +8,6 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-89.1.21.610.001 | 21:125 |  | Rodriguez's Bodega, Morrison Street, The bat at the bodega |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-89.1.21.610.001 | 21:125 |  | Rodriguez's Bodega, Morrison Street, The bat at the bodega | T5.1510.100 |

@@ -8,6 +8,6 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-18.1.07.650.001 | 7:68 | lines 68 to 71 | Ruth Carter, Harding Kain |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-18.1.07.650.001 | 7:68 | lines 68 to 71 | Ruth Carter, Harding Kain | T5.1110.110 |

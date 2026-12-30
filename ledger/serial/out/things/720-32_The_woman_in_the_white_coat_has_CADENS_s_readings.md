@@ -8,6 +8,6 @@ Story: secrets.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 720-32.1.30.630.001 | 30:425 | "According to the readings CADENS picked up" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 720-32.1.30.630.001 | 30:425 | "According to the readings CADENS picked up" |  | T5.1510.470~1520.080 |

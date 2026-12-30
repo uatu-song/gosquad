@@ -9,12 +9,12 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 400 Speaks
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-130.1.30.400.001 | 30:381 | Clear, |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-130.1.30.400.001 | 30:381 | Clear, |  | T5.1510.470~1520.080 |
 
 ## 600 Acts
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-130.1.30.600.001 | 30:381 | reports by earpiece |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-130.1.30.600.001 | 30:381 | reports by earpiece |  | T5.1510.470~1520.080 |

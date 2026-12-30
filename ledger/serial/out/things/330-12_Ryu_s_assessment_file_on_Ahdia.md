@@ -9,10 +9,12 @@ Props: phones, drives, documents. Named code in the ledgers: ITM-RYU-ASSESSMENT-
 
 ## 110 Named
 
-16:147
+| Story time | Lines |
+|---|---|
+| T5.1280.010 | 16:147 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 330-12.1.16.610.001 | 16:147 |  | Dr. Ryu Matsuda |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 330-12.1.16.610.001 | 16:147 |  | Dr. Ryu Matsuda | T5.1280.010 |

@@ -8,6 +8,6 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-48.1.22.650.001 | 22:167 | lines 167 to 171 | Tess Whitford, Harding Kain |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-48.1.22.650.001 | 22:167 | lines 167 to 171 | Tess Whitford, Harding Kain | T5.1510.190 |

@@ -9,11 +9,14 @@ Organizations: police, military, government.
 
 ## 110 Named
 
-17:59, 28:103
+| Story time | Lines |
+|---|---|
+| T5.1400.030 | 17:59 |
+| T5.1510.380 | 28:103 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 520-9.1.17.610.001 | 17:59 | bypassed |  |
-| 520-9.1.28.610.002 | 28:103 |  | The Secretary of Defense |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 520-9.1.17.610.001 | 17:59 | bypassed |  | T5.1400.030 |
+| 520-9.1.28.610.002 | 28:103 |  | The Secretary of Defense | T5.1510.380 |

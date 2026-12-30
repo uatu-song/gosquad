@@ -8,6 +8,6 @@ Props: clothing and worn items.
 
 ## 220 Wears
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 340-46.1.30.220.001 | 30:325 |  | Ben Bukowski |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 340-46.1.30.220.001 | 30:325 |  | Ben Bukowski | T5.1520.060 |

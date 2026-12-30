@@ -8,7 +8,7 @@ Abilities: hand-to-hand moves.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 640-13.1.07.650.001 | 7:22 | wrapping her legs around his neck | Ruth Carter |
-| 640-13.1.10.650.002 | 10:26 | locked the back of his neck under her knee | Tess Whitford |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 640-13.1.07.650.001 | 7:22 | wrapping her legs around his neck | Ruth Carter | T5.1110.080 |
+| 640-13.1.10.650.002 | 10:26 | locked the back of his neck under her knee | Tess Whitford | T5.1130.080 |

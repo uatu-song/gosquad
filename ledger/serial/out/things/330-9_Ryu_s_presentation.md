@@ -9,10 +9,12 @@ Props: phones, drives, documents.
 
 ## 110 Named
 
-15:79, 15:85
+| Story time | Lines |
+|---|---|
+| T5.1140.050 | 15:79, 15:85 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 330-9.1.15.610.001 | 15:79 | forty-seven slides, cut from ninety | Dr. Ryu Matsuda |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 330-9.1.15.610.001 | 15:79 | forty-seven slides, cut from ninety | Dr. Ryu Matsuda | T5.1140.050 |

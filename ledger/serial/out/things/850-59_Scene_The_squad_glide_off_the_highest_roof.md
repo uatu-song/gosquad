@@ -8,6 +8,6 @@ Craft: action scenes.
 
 ## 650 Occurs
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 850-59.1.30.650.001 | 30:345 | lines 345 to 353 | Ruth Carter, The man with the bag in the corner store |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 850-59.1.30.650.001 | 30:345 | lines 345 to 353 | Ruth Carter, The man with the bag in the corner store | T5.1520.070 |

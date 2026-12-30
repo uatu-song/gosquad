@@ -9,12 +9,12 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-37.1.11.630.001 | 11:20 | "kicked back the rolling detonating device" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-37.1.11.630.001 | 11:20 | "kicked back the rolling detonating device" |  | T5.1130.100 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-37.1.11.640.001 | 11:31 | "grabbed a flashbang from the cop he just felled" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-37.1.11.640.001 | 11:31 | "grabbed a flashbang from the cop he just felled" |  | T5.1130.100 |

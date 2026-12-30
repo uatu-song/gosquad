@@ -10,18 +10,18 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 210 Looks
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-82.1.18.210.001 | 18:65 | sounds bored |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-82.1.18.210.001 | 18:65 | sounds bored |  | T5.1500.030 |
 
 ## 400 Speaks
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-82.1.18.400.001 | 18:65 | This is CCPD. You are surrounded. Exit the building with your hands vi |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-82.1.18.400.001 | 18:65 | This is CCPD. You are surrounded. Exit the building with your hands vi |  | T5.1500.030 |
 
 ## 600 Acts
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-82.1.18.600.001 | 18:65 | orders surrender |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-82.1.18.600.001 | 18:65 | orders surrender |  | T5.1500.030 |

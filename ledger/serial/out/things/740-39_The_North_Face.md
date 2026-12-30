@@ -8,6 +8,6 @@ Story: real-world references (films, games, brands, songs, people).
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 740-39.1.06.610.001 | 6:10 | the windbreaker |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 740-39.1.06.610.001 | 6:10 | the windbreaker |  | T5.1110.070 |

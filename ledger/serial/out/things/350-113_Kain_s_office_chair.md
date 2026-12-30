@@ -8,10 +8,10 @@ Props: personal and household.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-113.1.22.610.001 | 22:7 | wheels Kain out as cover | Leah Turner |
-| 350-113.1.22.610.002 | 22:21 |  | The chair armrests |
-| 350-113.1.22.610.003 | 22:35 |  | Champagne-bucket smoke grenades |
-| 350-113.1.22.610.004 | 22:77 |  |  |
-| 350-113.1.22.610.005 | 22:95 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-113.1.22.610.001 | 22:7 | wheels Kain out as cover | Leah Turner | T5.1510.150 |
+| 350-113.1.22.610.002 | 22:21 |  | The chair armrests | T5.1510.150 |
+| 350-113.1.22.610.003 | 22:35 |  | Champagne-bucket smoke grenades | T5.1510.150 |
+| 350-113.1.22.610.004 | 22:77 |  |  | T5.1510.150 |
+| 350-113.1.22.610.005 | 22:95 |  |  | T5.1510.170 |

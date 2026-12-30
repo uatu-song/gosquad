@@ -1,0 +1,42 @@
+# Events Joe has ruled that no page or beat shows yet, by ruling id (b lines). T1 to T4 are Ahdia's earlier timelines, T5 is ours, T0 = the same in all of them.
+# The same slot is the same moment in every timeline: T1.2010.100 and T5.2010.100 are both the shot that kills Geneva.
+e r_sent T0.0150.010 ruled | Two superior beings are sent to Earth in human avatars | before the children are born
+ b Y-0068
+e r_recall T0.0320.020 ruled | The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to | the pages show only that they vanish in Montana
+ b Y-0069
+e r_genevaarrives T0.0330.900~1090.000 span | Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia | after the recall
+ b Y-0070 TM-0004
+e r_negotiable T0.0330.000~2010.100 span | The years Bellatrix can change from one timeline to the next | from the recall to the shooting
+ b Y-0071
+e r_bondsall T0.1110.120 ruled | Ahdia bonds with the Seed, in every timeline | the page for ours is Book 1's warehouse night
+ b Y-0072 TM-0013
+e r_jerichoshoots T0.2010.100 ruled | Faraz, as Jericho, has Geneva shot, in every timeline | the split point; he chooses it each time
+ b Y-0073 Y-0074 TM-0012 B-0016
+e r_t1book1 T1.1000.000~1999.000 span | Book 1 happens in the first timeline too |
+ b TM-0002
+e r_t1killed T1.2010.100 ruled | First timeline: Geneva is killed and the world goes into chaos |
+ b TM-0001
+e r_t1travel T1.2500.010 ruled | First timeline: Ahdia stumbles on time travel | how long after is not ruled
+ b TM-0001
+e r_t2prevent T2.2010.090 ruled | Second timeline: Prime prevents the murder |
+ b TM-0005
+e r_t2utopia T2.2500.010 ruled | Second timeline: the first utopia rises and fails | how long is not ruled
+ b TM-0005
+e r_t3prevent T3.2010.090 ruled | Third timeline: Prime prevents the murder again and advises Ahdia-3 |
+ b TM-0006
+e r_t3utopia T3.2500.010 ruled | Third timeline: the second utopia rises and falls | how long is not ruled
+ b TM-0006
+e r_t4utopia T4.2500.010 ruled | Fourth timeline: the third utopia rises and falls | how long is not ruled
+ b TM-0007
+e r_t4reveal T4.2500.020 ruled | Fourth timeline: Bellatrix reveals herself, and Diana jumps again |
+ b TM-0008
+e r_t5letdie T5.2010.095 ruled | Ours: Diana lets Geneva die and stops Ahdia from going back |
+ b TM-0009
+e r_book3span T5.2000.000~2900.030 span | Book 3 covers the same period as Book 2, from Ahdia's side |
+ b Y-0076
+e r_exilefound T5.2900.010 ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+ b Y-0075
+e r_primeknocks T5.2900.030 ruled | End of Book 3: Ahdia tries to time travel and Prime knocks her down |
+ b Y-0077
+e r_primestands T5.3000.010 ruled | Book 4 opens on Prime standing over Ahdia |
+ b Y-0078

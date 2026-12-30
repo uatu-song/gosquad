@@ -8,6 +8,6 @@ Props: clothing and worn items.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 340-20.1.14b.610.001 | 14b:51 | cuffs gone soft and pale |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 340-20.1.14b.610.001 | 14b:51 | cuffs gone soft and pale |  | T5.1130.030 |

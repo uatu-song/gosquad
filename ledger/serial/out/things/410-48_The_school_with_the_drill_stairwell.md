@@ -8,6 +8,6 @@ Places: city and public.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 410-48.1.30.610.001 | 30:347 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 410-48.1.30.610.001 | 30:347 |  |  | T5.1520.070 |

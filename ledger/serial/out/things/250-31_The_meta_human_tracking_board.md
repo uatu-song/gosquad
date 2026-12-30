@@ -9,10 +9,12 @@ Tech: surveillance and communications.
 
 ## 110 Named
 
-23:179
+| Story time | Lines |
+|---|---|
+| T5.1510.250 | 23:179 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 250-31.1.23.610.001 | 23:179 | hundreds of meta-humans |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 250-31.1.23.610.001 | 23:179 | hundreds of meta-humans |  | T5.1510.250 |

@@ -8,6 +8,6 @@ Story: real-world references (films, games, brands, songs, people).
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 740-27.1.05.610.001 | 5:5 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 740-27.1.05.610.001 | 5:5 |  |  | T5.1110.030 |

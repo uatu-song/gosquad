@@ -9,10 +9,12 @@ Story: lore and world history.
 
 ## 110 Named
 
-16:5
+| Story time | Lines |
+|---|---|
+| T5.1200.010 | 16:5 |
 
 ## 200 Fact
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 730-9.1.16.200.001 | 16:5 | another name |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 730-9.1.16.200.001 | 16:5 | another name |  | T5.1200.010 |

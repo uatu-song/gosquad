@@ -8,6 +8,6 @@ Abilities: trained skills.
 
 ## 300 Uses ability
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 620-2.1.01.300.001 | 1:20 | learned the codes | The Go Squad, Firas Bacchus |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 620-2.1.01.300.001 | 1:20 | learned the codes | The Go Squad, Firas Bacchus | T5.1100.020 |

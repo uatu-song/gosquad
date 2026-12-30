@@ -8,6 +8,6 @@ Props: personal and household.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 350-73.1.16.610.001 | 16:47 |  | FAERIS feeds of the Academy |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 350-73.1.16.610.001 | 16:47 |  | FAERIS feeds of the Academy | T5.1230.010 |

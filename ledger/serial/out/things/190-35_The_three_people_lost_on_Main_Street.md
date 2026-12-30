@@ -8,6 +8,6 @@ Groups with no countable members (crowds, squads of police).
 
 ## 230 Body
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 190-35.1.23.230.001 | 23:201 | killed |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 190-35.1.23.230.001 | 23:201 | killed |  | T5.1510.250 |

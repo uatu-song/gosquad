@@ -44,7 +44,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.036 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
 | 100-2.2.r00.900.037 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
 | 100-2.2.r00.900.038 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.039 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.039 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## PROPOSED beats, not ratified, not in any total (37)
 

@@ -9,14 +9,14 @@ Story: small callbacks and returning lines.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-85.1.23.630.001 | 23:183 | "Matte black armor cut to measurements" |  |
-| 750-85.1.30.630.002 | 30:129 | "The armored cases had gone back down the elevator" |  |
-| 750-85.1.30.630.003 | 30:131 | "I wish they let us keep the suits" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-85.1.23.630.001 | 23:183 | "Matte black armor cut to measurements" |  | T5.1510.250 |
+| 750-85.1.30.630.002 | 30:129 | "The armored cases had gone back down the elevator" |  | T5.1520.040 |
+| 750-85.1.30.630.003 | 30:131 | "I wish they let us keep the suits" |  | T5.1520.040 |
 
 ## 640 Pays off
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 750-85.1.30.640.001 | 30:325 | "the same suits that had come off them" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 750-85.1.30.640.001 | 30:325 | "the same suits that had come off them" |  | T5.1520.060 |

@@ -9,10 +9,12 @@ Props, weapons: blunt and improvised.
 
 ## 110 Named
 
-7:61
+| Story time | Lines |
+|---|---|
+| T5.1110.100 | 7:61 |
 
 ## 300 Uses ability
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 313-5.1.07.300.001 | 7:61 | kicks, batons, takedowns | Victor Hernandez, Leah Turner, Hand to hand fighting |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 313-5.1.07.300.001 | 7:61 | kicks, batons, takedowns | Victor Hernandez, Leah Turner, Hand to hand fighting | T5.1110.100 |

@@ -9,10 +9,12 @@ Tech: vehicles.
 
 ## 110 Named
 
-9:59
+| Story time | Lines |
+|---|---|
+| T5.1130.080 | 9:59 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 240-3.1.09.610.001 | 9:59 |  | The minivan |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 240-3.1.09.610.001 | 9:59 |  | The minivan | T5.1130.080 |

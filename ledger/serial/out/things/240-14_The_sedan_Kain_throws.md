@@ -8,6 +8,6 @@ Tech: vehicles.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 240-14.1.24.610.001 | 24:99 |  | The bank |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 240-14.1.24.610.001 | 24:99 |  | The bank | T5.1510.270 |

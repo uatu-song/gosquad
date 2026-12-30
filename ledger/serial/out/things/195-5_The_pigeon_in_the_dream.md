@@ -10,16 +10,18 @@ Beings that are not people.
 
 ## 100 On the page
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 195-5.1.24.100.001 | 24:3 | lines 3 to 13 |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 195-5.1.24.100.001 | 24:3 | lines 3 to 13 |  | T5.1510.260 |
 
 ## 110 Named
 
-24:3, 24:13
+| Story time | Lines |
+|---|---|
+| T5.1510.260 | 24:3, 24:13 |
 
 ## 600 Acts
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 195-5.1.24.600.001 | 24:3 | flies tail-first |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 195-5.1.24.600.001 | 24:3 | flies tail-first |  | T5.1510.260 |

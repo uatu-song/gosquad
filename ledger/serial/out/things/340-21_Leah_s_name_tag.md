@@ -8,6 +8,6 @@ Props: clothing and worn items. Named code in the ledgers: ITM-LEAH-BEAN-POST-NA
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 340-21.1.14b.610.001 | 14b:65 |  | Leah's jammer helmet |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 340-21.1.14b.610.001 | 14b:65 |  | Leah's jammer helmet | T5.1130.040 |

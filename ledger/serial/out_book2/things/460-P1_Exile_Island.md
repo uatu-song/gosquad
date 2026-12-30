@@ -18,4 +18,4 @@ Beats and rulings, not finished pages.
 | 460-P1.2.r00.900.010 | MC-0035, series | Ruled | Early signs in Book 2 start smaller than vanishing dictators. | The disappearing dictators |
 | 460-P1.2.r00.900.011 | LC-0015, series | Ruled | A tropical island; the despots live there on camera. | The disappearing dictators |
 | 460-P1.2.r00.900.012 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Firas Bacchus, Grief and how to carry it |
-| 460-P1.2.r00.900.013 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ruth Carter, Ahdia Bacchus |
+| 460-P1.2.r00.900.013 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ruth Carter, Ahdia Bacchus, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |

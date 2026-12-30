@@ -9,12 +9,14 @@ Places: city and public.
 
 ## 110 Named
 
-30:349, 30:361
+| Story time | Lines |
+|---|---|
+| T5.1520.070 | 30:349, 30:361 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 410-49.1.30.610.001 | 30:349 | the roof across from it |  |
-| 410-49.1.30.610.002 | 30:355 | the roof across from it |  |
-| 410-49.1.30.610.003 | 30:361 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 410-49.1.30.610.001 | 30:349 | the roof across from it |  | T5.1520.070 |
+| 410-49.1.30.610.002 | 30:355 | the roof across from it |  | T5.1520.070 |
+| 410-49.1.30.610.003 | 30:361 |  |  | T5.1520.070 |

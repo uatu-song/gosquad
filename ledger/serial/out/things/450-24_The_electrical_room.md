@@ -9,10 +9,12 @@ Places: Kain's sites.
 
 ## 110 Named
 
-22:83
+| Story time | Lines |
+|---|---|
+| T5.1510.160 | 22:83 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 450-24.1.22.610.001 | 22:83 | pulls the breakers |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 450-24.1.22.610.001 | 22:83 | pulls the breakers |  | T5.1510.160 |

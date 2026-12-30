@@ -105,11 +105,11 @@ Beats and rulings, not finished pages.
 | 100-12.2.r00.900.088 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | CR-7, Dr. Ryu Matsuda |
 | 100-12.2.r00.900.089 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Firas Bacchus, Grief and how to carry it, Exile Island |
 | 100-12.2.r00.900.090 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Geneva Windrow, Geneva's assassination |
-| 100-12.2.r00.900.091 | TM-0001, series | Ruled | The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel. | Geneva Windrow |
-| 100-12.2.r00.900.092 | TM-0006, series | Ruled | Prime, older and wiser, prevents the murder again and advises Ahdia-3. The second utopia rises and falls. | Diana (Ahdia Prime) |
-| 100-12.2.r00.900.093 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Geneva Windrow, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.091 | TM-0001, series | Ruled | The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel. | Geneva Windrow, Event: First timeline: Geneva is killed and the world goes into chaos, Event: First timeline: Ahdia stumbles on time travel |
+| 100-12.2.r00.900.092 | TM-0006, series | Ruled | Prime, older and wiser, prevents the murder again and advises Ahdia-3. The second utopia rises and falls. | Diana (Ahdia Prime), Event: Third timeline: Prime prevents the murder again and advises Ahdia-3, Event: Third timeline: the second utopia rises and falls |
+| 100-12.2.r00.900.093 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Geneva Windrow, Diana (Ahdia Prime), Event: Ours: Diana lets Geneva die and stops Ahdia from going back |
 | 100-12.2.r00.900.094 | TM-0011, series | Ruled | A timeline is erased the moment Ahdia jumps from it. |  |
-| 100-12.2.r00.900.095 | TM-0013, series | Ruled | Ahdia bonds with the Seed in every timeline. | The Hyper Seed |
+| 100-12.2.r00.900.095 | TM-0013, series | Ruled | Ahdia bonds with the Seed in every timeline. | The Hyper Seed, Event: Ahdia bonds with the Seed, in every timeline |
 | 100-12.2.r00.900.096 | K-0488 | Ruled | CHR-AHDIA: knows. It is hers. | Ahdia secret campaign |
 | 100-12.2.r00.900.097 | K-0509 | Ruled | CHR-AHDIA: does-not-know. Prime is acting on our Ahdia's timeline without her knowing | Ahdia prime exists, Diana (Ahdia Prime) |
 | 100-12.2.r00.900.098 | K-0510, series | Ruled | READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled. | Geneva is Bellatrix, Bellatrix, Diana (Ahdia Prime) |
@@ -124,8 +124,8 @@ Beats and rulings, not finished pages.
 | 100-12.2.r00.900.107 | T-0655, series | Ruled | The timeline she leaves is erased. Only one timeline with Ahdia exists at a time. | Ahdia iterations |
 | 100-12.2.r00.900.108 | T-0694, series | Ruled | Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder). | Ahdia iterations, The Hyper Seed, Geneva Windrow |
 | 100-12.2.r00.900.109 | T-0695, series | Ruled | Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant. | Geneva's assassination, The Hyper Seed |
-| 100-12.2.r00.900.110 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Bellatrix, Geneva Windrow |
-| 100-12.2.r00.900.111 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ruth Carter, Exile Island |
+| 100-12.2.r00.900.110 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Bellatrix, Geneva Windrow, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 100-12.2.r00.900.111 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ruth Carter, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## PROPOSED beats, not ratified, not in any total (74)
 

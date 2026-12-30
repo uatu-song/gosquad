@@ -1,0 +1,10671 @@
+{
+"events": [
+{
+"code": "920-P24",
+"at": "T0.0150.010",
+"how": "ruled",
+"title": "Two superior beings are sent to Earth in human avatars",
+"why": "before the children are born",
+"by": [
+"Y-0068"
+],
+"seen": []
+},
+{
+"code": "920-P25",
+"at": "T0.0320.020",
+"how": "ruled",
+"title": "The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to",
+"why": "the pages show only that they vanish in Montana",
+"by": [
+"Y-0069"
+],
+"seen": []
+},
+{
+"code": "920-P26",
+"at": "T0.0330.000~2010.100",
+"how": "span",
+"title": "The years Bellatrix can change from one timeline to the next",
+"why": "from the recall to the shooting",
+"by": [
+"Y-0071"
+],
+"seen": []
+},
+{
+"code": "920-P15",
+"at": "T0.0330.900~1090.000",
+"how": "span",
+"title": "Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia",
+"why": "after the recall",
+"by": [
+"Y-0070",
+"TM-0004"
+],
+"seen": []
+},
+{
+"code": "920-P23",
+"at": "T0.1110.120",
+"how": "ruled",
+"title": "Ahdia bonds with the Seed, in every timeline",
+"why": "the page for ours is Book 1's warehouse night",
+"by": [
+"Y-0072",
+"TM-0013"
+],
+"seen": []
+},
+{
+"code": "920-P11",
+"at": "T0.2010.100",
+"how": "ruled",
+"title": "Faraz, as Jericho, has Geneva shot, in every timeline",
+"why": "the split point; he chooses it each time",
+"by": [
+"Y-0073",
+"Y-0074",
+"TM-0012",
+"B-0016"
+],
+"seen": []
+},
+{
+"code": "920-P14",
+"at": "T1.1000.000~1999.000",
+"how": "span",
+"title": "Book 1 happens in the first timeline too",
+"why": "",
+"by": [
+"TM-0002"
+],
+"seen": []
+},
+{
+"code": "920-P12",
+"at": "T1.2010.100",
+"how": "ruled",
+"title": "First timeline: Geneva is killed and the world goes into chaos",
+"why": "",
+"by": [
+"TM-0001"
+],
+"seen": []
+},
+{
+"code": "920-P13",
+"at": "T1.2500.010",
+"how": "ruled",
+"title": "First timeline: Ahdia stumbles on time travel",
+"why": "how long after is not ruled",
+"by": [
+"TM-0001"
+],
+"seen": []
+},
+{
+"code": "920-P16",
+"at": "T2.2010.090",
+"how": "ruled",
+"title": "Second timeline: Prime prevents the murder",
+"why": "",
+"by": [
+"TM-0005"
+],
+"seen": []
+},
+{
+"code": "920-P17",
+"at": "T2.2500.010",
+"how": "ruled",
+"title": "Second timeline: the first utopia rises and fails",
+"why": "how long is not ruled",
+"by": [
+"TM-0005"
+],
+"seen": []
+},
+{
+"code": "920-P18",
+"at": "T3.2010.090",
+"how": "ruled",
+"title": "Third timeline: Prime prevents the murder again and advises Ahdia-3",
+"why": "",
+"by": [
+"TM-0006"
+],
+"seen": []
+},
+{
+"code": "920-P19",
+"at": "T3.2500.010",
+"how": "ruled",
+"title": "Third timeline: the second utopia rises and falls",
+"why": "how long is not ruled",
+"by": [
+"TM-0006"
+],
+"seen": []
+},
+{
+"code": "920-P20",
+"at": "T4.2500.010",
+"how": "ruled",
+"title": "Fourth timeline: the third utopia rises and falls",
+"why": "how long is not ruled",
+"by": [
+"TM-0007"
+],
+"seen": []
+},
+{
+"code": "920-P21",
+"at": "T4.2500.020",
+"how": "ruled",
+"title": "Fourth timeline: Bellatrix reveals herself, and Diana jumps again",
+"why": "",
+"by": [
+"TM-0008"
+],
+"seen": []
+},
+{
+"code": "920-P9",
+"at": "T5.0000.000~2000.005",
+"how": "span",
+"title": "The tearing: Bellatrix pulls the fear thread out of the whole being",
+"why": "B-0310: before Book 2 opens. Before or after Book 1 is not set",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "T",
+"a": 1,
+"z": 8,
+"who": [
+"195-P1",
+"100-P5",
+"195-8",
+"195-P3",
+"195-P4",
+"195-P2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-128",
+"at": "T5.0010.010",
+"how": "order",
+"title": "The Heart of Tamois comes into being, older than the solar system",
+"why": "17:185, 17:189",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 185,
+"z": 189,
+"who": [
+"100-23",
+"100-22"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 231,
+"z": 237,
+"who": [
+"100-23",
+"100-32"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-220",
+"at": "T5.0010.020",
+"how": "order",
+"title": "The Seeds are laid down before the world has cooled",
+"why": "30:431",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 431,
+"z": 431,
+"who": [
+"100-23",
+"100-80"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-77",
+"at": "T5.0010.030",
+"how": "order",
+"title": "A moon forms over the early Earth, seen in the bonding vision",
+"why": "13:115",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 115,
+"z": 115,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-9",
+"at": "T5.0020.010",
+"how": "order",
+"title": "Chosen ones appear every few thousand years; armies vanish",
+"why": "2:15, 2:65 to 2:71",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "2",
+"a": 11,
+"z": 19,
+"who": [
+"100-12",
+"100-10",
+"100-1",
+"100-11"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "2",
+"a": 51,
+"z": 58,
+"who": [
+"100-12",
+"100-10",
+"100-1",
+"100-11"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "2",
+"a": 65,
+"z": 71,
+"who": [
+"100-12",
+"100-10",
+"100-1",
+"100-11"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-78",
+"at": "T5.0020.020",
+"how": "order",
+"title": "Seven earlier Temporalists over three thousand years, the last four hundred years ago",
+"why": "13:127",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 123,
+"z": 129,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 139,
+"z": 139,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14b",
+"a": 101,
+"z": 105,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "15",
+"a": 131,
+"z": 131,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "15",
+"a": 291,
+"z": 291,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-116",
+"at": "T5.0100.010",
+"how": "order",
+"title": "Kain's grandfather pulls diamonds and breaks three strikes",
+"why": "17:11",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 11,
+"z": 11,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 119,
+"z": 119,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 173,
+"z": 173,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-117",
+"at": "T5.0100.020",
+"how": "order",
+"title": "Kain's father builds the armored cars",
+"why": "17:11",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 11,
+"z": 11,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 119,
+"z": 119,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-118",
+"at": "T5.0110.010~0990.000",
+"how": "span",
+"title": "Harding Kain takes TRIOMF public",
+"why": "17:11; after his father, before the book",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 11,
+"z": 11,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-97",
+"at": "T5.0120.010",
+"how": "order",
+"title": "CADENS watches 890 sites; activity drops after the 1960s",
+"why": "15:43",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "15",
+"a": 43,
+"z": 47,
+"who": [
+"100-55",
+"100-56",
+"100-12"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-121",
+"at": "T5.0130.000~0990.000",
+"how": "span",
+"title": "Kain spends thirty years mapping federal money and never meets CADENS",
+"why": "17:29",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 29,
+"z": 29,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-93",
+"at": "T5.0200.000~0300.000",
+"how": "span",
+"title": "Faraz and Naima turn CADENS down, and take its jobs as contractors",
+"why": "14b:179 to 14b:183; before Montana",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "14b",
+"a": 179,
+"z": 183,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-10",
+"at": "T5.0200.000~0300.000",
+"how": "span",
+"title": "Faraz and Naima find the battle axe in Cambodia",
+"why": "2:11; before Montana",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "2",
+"a": 11,
+"z": 19,
+"who": [
+"100-12",
+"100-10",
+"100-1",
+"100-11"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-8",
+"at": "T5.0200.000~0300.010",
+"how": "span",
+"title": "Life in the house in the suburbs before Montana",
+"why": "7:33",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "7",
+"a": 33,
+"z": 36,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "2",
+"a": 8,
+"z": 8,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-14",
+"at": "T5.0300.010",
+"how": "fixed",
+"title": "Ahdia overhears Faraz on the phone with the person who sent them",
+"why": "2:70",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "2",
+"a": 70,
+"z": 70,
+"who": [
+"100-12",
+"100-10",
+"100-1",
+"100-11"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-7",
+"at": "T5.0310.010",
+"how": "fixed",
+"title": "The family flies and drives to the park in Montana",
+"why": "2:9",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "2",
+"a": 5,
+"z": 20,
+"who": [
+"100-12",
+"100-10",
+"100-1",
+"100-11"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-11",
+"at": "T5.0310.020",
+"how": "fixed",
+"title": "They arrive after sunset and race to set up the tent",
+"why": "2:21",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "2",
+"a": 21,
+"z": 34,
+"who": [
+"100-12",
+"100-10",
+"100-1",
+"100-11"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-12",
+"at": "T5.0310.030",
+"how": "fixed",
+"title": "Naima tells Ahdia to let her brother struggle a little",
+"why": "2:35 to 2:46",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "2",
+"a": 35,
+"z": 46,
+"who": [
+"100-12",
+"100-11"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "2",
+"a": 47,
+"z": 49,
+"who": [
+"100-12",
+"100-10",
+"100-1",
+"100-11"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-13",
+"at": "T5.0310.040",
+"how": "fixed",
+"title": "Faraz explains black holes and the chosen one at the fire",
+"why": "2:50",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "2",
+"a": 50,
+"z": 71,
+"who": [
+"100-12",
+"100-10",
+"100-1",
+"100-11"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-15",
+"at": "T5.0310.050",
+"how": "fixed",
+"title": "The children go to bed",
+"why": "2:72",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "2",
+"a": 72,
+"z": 79,
+"who": [
+"100-12",
+"100-10",
+"100-1",
+"100-11"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-16",
+"at": "T5.0320.010",
+"how": "fixed",
+"title": "Ahdia and Firas play in the woods",
+"why": "2:80",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "2",
+"a": 80,
+"z": 93,
+"who": [
+"100-12",
+"100-1"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "24",
+"a": 19,
+"z": 29,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-17",
+"at": "T5.0320.020",
+"how": "fixed",
+"title": "Their parents are gone",
+"why": "2:97, near lunch (2:93); x 3:8 says \"over fifteen years ago\", 14a:17 nineteen years",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "2",
+"a": 94,
+"z": 97,
+"who": [
+"100-12",
+"100-1"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "3",
+"a": 8,
+"z": 8,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 10,
+"z": 10,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 67,
+"z": 67,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "14a",
+"a": 17,
+"z": 17,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14a",
+"a": 15,
+"z": 15,
+"who": [
+"100-55",
+"210-1",
+"100-56",
+"100-12"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14b",
+"a": 177,
+"z": 185,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "3",
+"a": 24,
+"z": 24,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-94",
+"at": "T5.0320.030",
+"how": "order",
+"title": "A CADENS team arrives and finds them gone",
+"why": "14b:185",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "14b",
+"a": 185,
+"z": 185,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-87",
+"at": "T5.0320.040",
+"how": "order",
+"title": "Rangers search and find no wreckage",
+"why": "14a:17",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "14a",
+"a": 17,
+"z": 17,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-24",
+"at": "T5.0330.000~0400.000",
+"how": "span",
+"title": "Ahdia takes a first-aid course as a teenager",
+"why": "3:33 \"years ago\"",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "3",
+"a": 33,
+"z": 33,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-19",
+"at": "T5.0330.010",
+"how": "order",
+"title": "The parents are declared dead; the inheritance and insurance come",
+"why": "3:6, 3:8",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "3",
+"a": 6,
+"z": 6,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "3",
+"a": 8,
+"z": 8,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "3",
+"a": 9,
+"z": 9,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "3",
+"a": 24,
+"z": 24,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-86",
+"at": "T5.0340.000~1090.000",
+"how": "span",
+"title": "Ahdia sees several therapists; no job longer than three months",
+"why": "13:231 \"over the past decade\"",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 231,
+"z": 231,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-124",
+"at": "T5.0400.000~0990.000",
+"how": "span",
+"title": "Ruth challenges the chief of surgery and is moved to the ER",
+"why": "17:99, 20:243; no page dates it",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 99,
+"z": 99,
+"who": [
+"100-23",
+"100-73"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "20",
+"a": 243,
+"z": 247,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-154",
+"at": "T5.0400.000~1090.000",
+"how": "span",
+"title": "Tess hides the photo of both her parents in her father's frame",
+"why": "21:19 \"years ago\"",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "21",
+"a": 19,
+"z": 19,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "21",
+"a": 17,
+"z": 17,
+"who": [
+"100-19"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-20",
+"at": "T5.0400.010",
+"how": "order",
+"title": "Firas opens the school",
+"why": "3:9, 4:48",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "3",
+"a": 9,
+"z": 9,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 48,
+"z": 48,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 10,
+"z": 10,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-4",
+"at": "T5.0400.010~0440.000",
+"how": "span",
+"title": "Firas's first engagement, legs shaking",
+"why": "1:44; the page does not say whether this is the park fight",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "1",
+"a": 44,
+"z": 44,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-32",
+"at": "T5.0410.010",
+"how": "order",
+"title": "Firas steps in when someone is beaten in the park",
+"why": "4:48",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 48,
+"z": 48,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-33",
+"at": "T5.0410.020",
+"how": "order",
+"title": "Ruth patches him up in the ER",
+"why": "4:48, 4:49",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 48,
+"z": 49,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-34",
+"at": "T5.0410.030",
+"how": "order",
+"title": "He is back a week later with a gashed head",
+"why": "4:49",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 49,
+"z": 49,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-35",
+"at": "T5.0410.040",
+"how": "order",
+"title": "He is back a few weeks later with cracked ribs",
+"why": "4:49",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 49,
+"z": 51,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-36",
+"at": "T5.0410.050",
+"how": "order",
+"title": "He comes back to ask her out",
+"why": "4:52",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 52,
+"z": 52,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-37",
+"at": "T5.0420.010",
+"how": "order",
+"title": "The first date at the Overlook; the gang",
+"why": "4:53 to 4:56",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 53,
+"z": 56,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-38",
+"at": "T5.0430.010",
+"how": "order",
+"title": "Ruth trains at the Academy and joins the patrols",
+"why": "4:57, 4:58",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 57,
+"z": 58,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-129",
+"at": "T5.0440.000~0600.000",
+"how": "span",
+"title": "The Heart of Tamois is dug up in the Maghreb by a private expedition",
+"why": "17:185; years before Jericho's study of it",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 185,
+"z": 185,
+"who": [
+"100-23",
+"100-22"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-175",
+"at": "T5.0440.000~1090.000",
+"how": "span",
+"title": "Tess picks the name Gloom Girl at nineteen",
+"why": "22:185",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "22",
+"a": 185,
+"z": 185,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-41",
+"at": "T5.0440.000~1090.000",
+"how": "span",
+"title": "The Chief's daughter working a pole is on every feed for a month",
+"why": "12:63",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 55,
+"z": 69,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 65,
+"z": 65,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-219",
+"at": "T5.0440.000~1510.450",
+"how": "span",
+"title": "Kain's copies are grown in the tank room",
+"why": "30:397 \"Years of work\"",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 387,
+"z": 401,
+"who": [
+"100-23",
+"100-80"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-39",
+"at": "T5.0440.010",
+"how": "order",
+"title": "The Go Squad is founded; codenames; no real names",
+"why": "4:59 to 4:62",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 59,
+"z": 65,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "12",
+"a": 85,
+"z": 85,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 73,
+"z": 73,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 37,
+"z": 37,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "18",
+"a": 45,
+"z": 45,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "22",
+"a": 55,
+"z": 55,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 167,
+"z": 167,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-74",
+"at": "T5.0440.010~1090.000",
+"how": "span",
+"title": "Ben breaks the Academy air conditioner on a wall run; Firas mourns the bill over dinner",
+"why": "13:7 \"once\"",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "13",
+"a": 7,
+"z": 7,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-66",
+"at": "T5.0440.010~1090.000",
+"how": "span",
+"title": "Firas has quick-change bags hidden round the city",
+"why": "11:7",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "11",
+"a": 7,
+"z": 7,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-2",
+"at": "T5.0440.010~1090.000",
+"how": "span",
+"title": "Shaky footage names them the Go Squad; Tess started the posts",
+"why": "1:13, 12:101",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "1",
+"a": 13,
+"z": 15,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 101,
+"z": 109,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 62,
+"z": 62,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-P8",
+"at": "T5.0440.010~1090.000",
+"how": "span",
+"title": "Tess, new to the squad, freezes at a rooftop gap; Firas gives her the line; she jumps",
+"why": "chapter 3: years ago, after the squad was founded; the year is not set",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "3",
+"a": 1,
+"z": 10,
+"who": [
+"100-19",
+"100-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-58",
+"at": "T5.0440.010~1130.000",
+"how": "span",
+"title": "On past patrols the squad films the police and stays out of it",
+"why": "10:53",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "10",
+"a": 53,
+"z": 53,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "9",
+"a": 13,
+"z": 13,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "9",
+"a": 16,
+"z": 16,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-23",
+"at": "T5.0500.000~1090.000",
+"how": "span",
+"title": "Ahdia and Firas last see each other before the dinner night",
+"why": "3:44, months or a year",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "3",
+"a": 44,
+"z": 44,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "3",
+"a": 31,
+"z": 31,
+"who": [
+"100-12",
+"100-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-26",
+"at": "T5.0500.010",
+"how": "order",
+"title": "Ruth starts developing CR-7",
+"why": "3:62 \"for three years\"",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "3",
+"a": 60,
+"z": 62,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 34,
+"z": 34,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "20",
+"a": 41,
+"z": 45,
+"who": [
+"100-2",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "20",
+"a": 103,
+"z": 103,
+"who": [
+"100-2",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "20",
+"a": 257,
+"z": 257,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-27",
+"at": "T5.0500.020",
+"how": "order",
+"title": "Ruth publishes on cellular regeneration",
+"why": "17:95 and 20:5, three years ago; x 19:181 and 20:69 count two years since her first paper",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 95,
+"z": 95,
+"who": [
+"100-23",
+"100-73"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "20",
+"a": 5,
+"z": 5,
+"who": [
+"100-2",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "20",
+"a": 103,
+"z": 107,
+"who": [
+"100-2",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "3",
+"a": 62,
+"z": 62,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "18",
+"a": 147,
+"z": 147,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-28",
+"at": "T5.0500.030",
+"how": "order",
+"title": "A conference laughs her work out of the room",
+"why": "3:62",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "3",
+"a": 62,
+"z": 62,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 49,
+"z": 49,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 101,
+"z": 101,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "19",
+"a": 127,
+"z": 127,
+"who": [
+"100-2",
+"100-66",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "19",
+"a": 187,
+"z": 187,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-127",
+"at": "T5.0510.000~1090.000",
+"how": "span",
+"title": "Jericho documents the artifacts at the museum for years",
+"why": "17:173, 17:209",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 175,
+"z": 199,
+"who": [
+"100-23",
+"100-22"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 209,
+"z": 209,
+"who": [
+"100-23",
+"100-22"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 173,
+"z": 173,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-146",
+"at": "T5.0510.010",
+"how": "order",
+"title": "CADENS starts watching Ruth's research, two years before Book 1",
+"why": "19:181",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "19",
+"a": 179,
+"z": 185,
+"who": [
+"100-2",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "20",
+"a": 67,
+"z": 73,
+"who": [
+"100-2",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-95",
+"at": "T5.0600.000~1090.000",
+"how": "span",
+"title": "Kain gets hold of the Hyper Seed",
+"why": "14b:185 says nobody knows how",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "14b",
+"a": 185,
+"z": 185,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 281,
+"z": 281,
+"who": [
+"100-23",
+"100-80"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 445,
+"z": 445,
+"who": [
+"100-23",
+"100-80"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-132",
+"at": "T5.0600.010",
+"how": "order",
+"title": "The Intermediary's first call to Kain",
+"why": "17:249, 17:313; within six months of the third call",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 249,
+"z": 249,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 313,
+"z": 313,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 283,
+"z": 283,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-133",
+"at": "T5.0600.020~1390.000",
+"how": "span",
+"title": "The Intermediary's second call to Kain",
+"why": "17:249; between the first and the third",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 249,
+"z": 249,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 283,
+"z": 283,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-136",
+"at": "T5.0610.000~1390.000",
+"how": "span",
+"title": "Tess uses the codenames in a few posts",
+"why": "18:31 \"Months ago\"",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "18",
+"a": 31,
+"z": 31,
+"who": [
+"100-16",
+"100-21",
+"100-19",
+"100-20",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "18",
+"a": 141,
+"z": 141,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-75",
+"at": "T5.0610.010",
+"how": "order",
+"title": "CADENS tracks Kain for months before the warehouse",
+"why": "14b:185",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 27,
+"z": 27,
+"who": [
+"100-12",
+"100-55",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14b",
+"a": 185,
+"z": 185,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-40",
+"at": "T5.0700.010",
+"how": "order",
+"title": "The squad starts showing each other their faces",
+"why": "4:61",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 61,
+"z": 61,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-18",
+"at": "T5.1100.010",
+"how": "fixed",
+"title": "Ahdia wakes; dinner is tonight",
+"why": "3:7",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "3",
+"a": 5,
+"z": 9,
+"who": [
+"100-12"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-1",
+"at": "T5.1100.020",
+"how": "order",
+"title": "Firas on patrol: the roof at State and Telegraph, the run to Little Poland",
+"why": "1:75 and 4:66 put this patrol on the dinner night; x 5:12 has him say he patrolled the night before the dinner and had not meant to go out that night",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "1",
+"a": 5,
+"z": 36,
+"who": [
+"100-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "1",
+"a": 17,
+"z": 36,
+"who": [
+"100-2",
+"100-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 12,
+"z": 12,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-3",
+"at": "T5.1100.030",
+"how": "order",
+"title": "Firas stops the mugging behind Renata's Bakery",
+"why": "1:37",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "1",
+"a": 37,
+"z": 59,
+"who": [
+"100-1",
+"100-6",
+"100-7",
+"100-8",
+"100-5"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "1",
+"a": 60,
+"z": 70,
+"who": [
+"100-2",
+"100-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-6",
+"at": "T5.1100.030",
+"how": "order",
+"title": "Ruth gets an old lady's cat down from a pole",
+"why": "1:71, 4:66 \"last night\"",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "1",
+"a": 71,
+"z": 71,
+"who": [
+"100-2",
+"100-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 66,
+"z": 66,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-5",
+"at": "T5.1100.040",
+"how": "order",
+"title": "Ruth and Firas sign off: dinner tonight, no body armor",
+"why": "1:75",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "1",
+"a": 60,
+"z": 78,
+"who": [
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 25,
+"z": 25,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-44",
+"at": "T5.1100.050",
+"how": "order",
+"title": "Kain's men take Jericho from the museum, past closing; Firas follows the truck",
+"why": "5:14, on his way to the dinner",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 14,
+"z": 24,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 173,
+"z": 173,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 173,
+"z": 173,
+"who": [
+"100-22",
+"100-23"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "21",
+"a": 15,
+"z": 15,
+"who": [
+"100-19"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "21",
+"a": 147,
+"z": 147,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "23",
+"a": 67,
+"z": 67,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20",
+"100-22"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "15",
+"a": 131,
+"z": 131,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-21",
+"at": "T5.1100.060",
+"how": "fixed",
+"title": "Ahdia and Ruth wait an hour for Firas",
+"why": "3:10, 3:20",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "3",
+"a": 10,
+"z": 23,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 12,
+"z": 12,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-45",
+"at": "T5.1100.060",
+"how": "order",
+"title": "Kain questions Jericho at the docks; Firas sees the thing in the box",
+"why": "5:27 to 5:36",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 27,
+"z": 36,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "7",
+"a": 41,
+"z": 41,
+"who": [
+"100-2",
+"100-12",
+"100-23",
+"190-7"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 78,
+"z": 78,
+"who": [
+"100-12"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "6",
+"a": 40,
+"z": 40,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-43",
+"at": "T5.1100.070",
+"how": "order",
+"title": "Firas falls through the skylight, runs, and is shot with a shotgun as he dives",
+"why": "5:36",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 8,
+"z": 8,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 36,
+"z": 37,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "6",
+"a": 32,
+"z": 35,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "23",
+"a": 1,
+"z": 1,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-22",
+"at": "T5.1100.080",
+"how": "fixed",
+"title": "Ahdia finds Firas bleeding in her bathroom",
+"why": "3:25 to 3:47",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "3",
+"a": 24,
+"z": 47,
+"who": [
+"100-12",
+"100-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "3",
+"a": 46,
+"z": 47,
+"who": [
+"100-2",
+"100-12"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "26",
+"a": 137,
+"z": 137,
+"who": [
+"100-12",
+"100-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-25",
+"at": "T5.1100.090",
+"how": "fixed",
+"title": "Ruth operates and gives him CR-7",
+"why": "3:49 \"fifteen minutes\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "3",
+"a": 49,
+"z": 79,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 16,
+"z": 25,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 34,
+"z": 34,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "5",
+"a": 37,
+"z": 50,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 30,
+"z": 30,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "4",
+"a": 7,
+"z": 7,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-29",
+"at": "T5.1100.100",
+"how": "fixed",
+"title": "Around 4 AM Ahdia gives him her blood",
+"why": "3:81",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "3",
+"a": 81,
+"z": 86,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "4",
+"a": 16,
+"z": 19,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-30",
+"at": "T5.1110.010",
+"how": "fixed",
+"title": "Firas wakes in the afternoon",
+"why": "4:10",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "4",
+"a": 5,
+"z": 47,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-31",
+"at": "T5.1110.020",
+"how": "fixed",
+"title": "Ruth tells Ahdia how the Go Squad began",
+"why": "4:48",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "4",
+"a": 48,
+"z": 67,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "5",
+"a": 75,
+"z": 76,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-42",
+"at": "T5.1110.030",
+"how": "order",
+"title": "Firas tells them how he was shot",
+"why": "5:5; the page says \"tonight\" here and 4:10 says afternoon",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "5",
+"a": 5,
+"z": 37,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "5",
+"a": 78,
+"z": 78,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "6",
+"a": 34,
+"z": 34,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-46",
+"at": "T5.1110.040",
+"how": "order",
+"title": "Ruth tells Firas he is out for at least a month",
+"why": "5:44",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "5",
+"a": 38,
+"z": 56,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 5,
+"z": 5,
+"who": [
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-47",
+"at": "T5.1110.050",
+"how": "order",
+"title": "Ahdia and Firas fight; she walks out",
+"why": "5:57 to 5:73",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "5",
+"a": 57,
+"z": 73,
+"who": [
+"100-12",
+"100-1",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-48",
+"at": "T5.1110.060",
+"how": "order",
+"title": "Ahdia walks to the docks",
+"why": "5:74",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "5",
+"a": 74,
+"z": 80,
+"who": [
+"100-12"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-49",
+"at": "T5.1110.070",
+"how": "fixed",
+"title": "Ruth catches up; they get into the warehouse by the roof",
+"why": "6:12 \"middle of the night\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "6",
+"a": 5,
+"z": 40,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "13",
+"a": 77,
+"z": 87,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-50",
+"at": "T5.1110.080",
+"how": "order",
+"title": "A guard holds them up; Ruth takes him down; Ahdia is shot",
+"why": "7:22 to 7:25",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "6",
+"a": 41,
+"z": 43,
+"who": [
+"100-12",
+"100-2",
+"100-25"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "7",
+"a": 5,
+"z": 30,
+"who": [
+"100-12",
+"100-2",
+"100-25",
+"190-7",
+"100-26"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "9",
+"a": 54,
+"z": 56,
+"who": [
+"100-2",
+"100-21"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "13",
+"a": 87,
+"z": 93,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 123,
+"z": 123,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "8",
+"a": 35,
+"z": 35,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "26",
+"a": 23,
+"z": 23,
+"who": [
+"100-12",
+"100-119",
+"100-23",
+"100-120",
+"100-121",
+"100-84",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 165,
+"z": 165,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-51",
+"at": "T5.1110.085",
+"how": "order",
+"title": "Ahdia, unconscious, is called to dinner by her mother",
+"why": "7:31",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "7",
+"a": 31,
+"z": 37,
+"who": [
+"100-12"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-52",
+"at": "T5.1110.090",
+"how": "order",
+"title": "Kain questions and strikes Ruth; Ahdia lies there, taken for dead",
+"why": "7:38 to 7:53",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "7",
+"a": 38,
+"z": 53,
+"who": [
+"190-7",
+"100-12",
+"100-2",
+"100-23",
+"100-27"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-53",
+"at": "T5.1110.100",
+"how": "order",
+"title": "The Go Squad arrives in smoke and drops the guards",
+"why": "7:54",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "7",
+"a": 54,
+"z": 67,
+"who": [
+"190-7",
+"100-12",
+"100-2",
+"100-23",
+"100-16",
+"100-21",
+"100-19",
+"100-20",
+"100-28",
+"100-29",
+"100-30",
+"100-31"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "9",
+"a": 51,
+"z": 51,
+"who": [
+"100-2",
+"100-21"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "13",
+"a": 97,
+"z": 97,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-54",
+"at": "T5.1110.110",
+"how": "order",
+"title": "Kain fires the rocket launcher",
+"why": "7:69 to 7:71",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "7",
+"a": 68,
+"z": 71,
+"who": [
+"190-7",
+"100-12",
+"100-2",
+"100-23",
+"100-16",
+"100-21",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "9",
+"a": 46,
+"z": 46,
+"who": [
+"100-2",
+"100-21",
+"100-19"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "13",
+"a": 97,
+"z": 99,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 17,
+"z": 17,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "26",
+"a": 23,
+"z": 23,
+"who": [
+"100-12",
+"100-119",
+"100-23",
+"100-120",
+"100-121",
+"100-84",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-76",
+"at": "T5.1110.120",
+"how": "fixed",
+"title": "Time stops; Ahdia takes in the Hyper Seed and carries everyone out",
+"why": "13:147 \"Real-time passage: 0.00 seconds\"",
+"by": [],
+"seen": [
+{
+"k": "r",
+"b": 1,
+"c": "13",
+"a": 99,
+"z": 151,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "14b",
+"a": 11,
+"z": 11,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14b",
+"a": 195,
+"z": 195,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "14a",
+"a": 63,
+"z": 63,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "15",
+"a": 91,
+"z": 91,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "19",
+"a": 161,
+"z": 161,
+"who": [
+"100-2",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "14b",
+"a": 27,
+"z": 27,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "15",
+"a": 57,
+"z": 57,
+"who": [
+"100-55",
+"100-56",
+"100-12",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "24",
+"a": 109,
+"z": 109,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-55",
+"at": "T5.1110.130",
+"how": "fixed",
+"title": "The squad finds itself outside, Kain's men tied up, Ahdia gone",
+"why": "8:11 to 8:40",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "8",
+"a": 5,
+"z": 40,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20",
+"100-23",
+"190-7"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "9",
+"a": 17,
+"z": 18,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "9",
+"a": 39,
+"z": 48,
+"who": [
+"100-2",
+"100-21",
+"100-19"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 17,
+"z": 17,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 123,
+"z": 125,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "19",
+"a": 161,
+"z": 161,
+"who": [
+"100-2",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "24",
+"a": 15,
+"z": 15,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "9",
+"a": 49,
+"z": 56,
+"who": [
+"100-2",
+"100-21"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "19",
+"a": 67,
+"z": 67,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "19",
+"a": 203,
+"z": 203,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-160",
+"at": "T5.1110.130~1510.080",
+"how": "span",
+"title": "Firas buys Leah's cover a place on the list with money from his sister's estate",
+"why": "21:147; while he thinks she is dead",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "21",
+"a": 147,
+"z": 147,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 153,
+"z": 155,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-89",
+"at": "T5.1110.140",
+"how": "fixed",
+"title": "Ahdia runs home, stopping time around her without knowing it",
+"why": "14a:63 \"Hours after the crate\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "14a",
+"a": 61,
+"z": 71,
+"who": [
+"100-12"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14a",
+"a": 73,
+"z": 81,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-79",
+"at": "T5.1110.150",
+"how": "fixed",
+"title": "She climbs thirty-four floors and slows her own heart",
+"why": "14a:85 to 14a:97",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "14a",
+"a": 85,
+"z": 97,
+"who": [
+"100-12"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "13",
+"a": 163,
+"z": 171,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 239,
+"z": 239,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "15",
+"a": 189,
+"z": 189,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-80",
+"at": "T5.1110.160",
+"how": "fixed",
+"title": "She freezes Firas by fear, and learns that calm lets go",
+"why": "14a:99 to 14a:127",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "14a",
+"a": 83,
+"z": 83,
+"who": [
+"100-12"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "14a",
+"a": 99,
+"z": 127,
+"who": [
+"100-12"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 171,
+"z": 173,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-71",
+"at": "T5.1110.160~1130.900",
+"how": "span",
+"title": "The drone waits outside her window at three in the morning, and finds her twice more",
+"why": "12:147",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "12",
+"a": 147,
+"z": 147,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 67,
+"z": 73,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-90",
+"at": "T5.1120.010",
+"how": "fixed",
+"title": "Ahdia tries to freeze a mug",
+"why": "14b:1",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "14b",
+"a": 1,
+"z": 15,
+"who": [
+"100-12"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-81",
+"at": "T5.1120.020",
+"how": "fixed",
+"title": "At 2:47 PM she stops time in anger",
+"why": "14b:19",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "14b",
+"a": 17,
+"z": 33,
+"who": [
+"100-12"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 171,
+"z": 173,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-82",
+"at": "T5.1120.030",
+"how": "fixed",
+"title": "She practices until midnight, seventeen freezes",
+"why": "14b:35",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "14b",
+"a": 35,
+"z": 35,
+"who": [
+"100-12"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "13",
+"a": 173,
+"z": 179,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-85",
+"at": "T5.1130.010",
+"how": "fixed",
+"title": "She finds that a gentle push lands as a blow",
+"why": "14b:39 to 14b:49",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "14b",
+"a": 39,
+"z": 49,
+"who": [
+"100-12"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 215,
+"z": 221,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-57",
+"at": "T5.1130.020",
+"how": "fixed",
+"title": "Kain gives a press conference about the warehouse",
+"why": "9:10 \"earlier today\"",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "9",
+"a": 8,
+"z": 12,
+"who": [
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-83",
+"at": "T5.1130.030",
+"how": "fixed",
+"title": "By day's end she has about six frozen hours",
+"why": "14b:51",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "14b",
+"a": 51,
+"z": 51,
+"who": [
+"100-12"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "13",
+"a": 175,
+"z": 177,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-84",
+"at": "T5.1130.040",
+"how": "fixed",
+"title": "In frozen time she goes through Ruth's, Tess's, Victor's and Leah's places",
+"why": "14b:55 to 14b:71, by the end of the second day",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "14b",
+"a": 55,
+"z": 71,
+"who": [
+"100-12"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "13",
+"a": 185,
+"z": 201,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 205,
+"z": 207,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-56",
+"at": "T5.1130.050",
+"how": "fixed",
+"title": "Ruth listens to Carl Tucker on patrol",
+"why": "9:8, 9:16",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "9",
+"a": 5,
+"z": 18,
+"who": [
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-59",
+"at": "T5.1130.060",
+"how": "fixed",
+"title": "Ruth, Leah and Tess on a quiet roof; the race to the Junctions",
+"why": "9:19 to 9:29",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "9",
+"a": 19,
+"z": 29,
+"who": [
+"100-21",
+"100-2",
+"100-19"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-60",
+"at": "T5.1130.070",
+"how": "fixed",
+"title": "They talk about what happened at the warehouse; Tess leaves",
+"why": "9:30 to 9:57",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "9",
+"a": 30,
+"z": 57,
+"who": [
+"100-21",
+"100-2",
+"100-19"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-61",
+"at": "T5.1130.080",
+"how": "fixed",
+"title": "Two officers stop a minivan; Tess and Leah step in",
+"why": "9:58, 10:5",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "9",
+"a": 58,
+"z": 80,
+"who": [
+"100-21",
+"100-2",
+"100-19",
+"100-33",
+"100-34",
+"100-36",
+"100-35"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "10",
+"a": 5,
+"z": 27,
+"who": [
+"100-33",
+"100-34",
+"100-36",
+"100-35",
+"100-2",
+"100-19",
+"100-21"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "10",
+"a": 52,
+"z": 53,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-62",
+"at": "T5.1130.090",
+"how": "fixed",
+"title": "The helicopter comes; the squad scatters",
+"why": "10:28",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "10",
+"a": 28,
+"z": 52,
+"who": [
+"100-36",
+"100-35",
+"100-2",
+"100-19",
+"100-21",
+"100-37",
+"100-16",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 23,
+"z": 25,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14a",
+"a": 53,
+"z": 53,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14b",
+"a": 115,
+"z": 115,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 43,
+"z": 47,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "14b",
+"a": 117,
+"z": 121,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-64",
+"at": "T5.1130.090~1130.140",
+"how": "span",
+"title": "Ben is ambushed and clears a quarter mile in one jump",
+"why": "10:44, 12:7",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "10",
+"a": 42,
+"z": 44,
+"who": [
+"100-2",
+"100-19",
+"100-21",
+"100-16",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 3,
+"z": 7,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "14b",
+"a": 113,
+"z": 113,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "19",
+"a": 61,
+"z": 61,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-63",
+"at": "T5.1130.100",
+"how": "fixed",
+"title": "Leah is cornered at the construction site; Victor gets her out",
+"why": "11:5 \"That same night\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "11",
+"a": 5,
+"z": 33,
+"who": [
+"100-21",
+"190-11",
+"100-40",
+"100-39",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "14b",
+"a": 111,
+"z": 113,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "10",
+"a": 39,
+"z": 39,
+"who": [
+"100-2",
+"100-19",
+"100-21",
+"100-16",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 21,
+"z": 21,
+"who": [
+"100-2",
+"100-1",
+"100-16",
+"100-19",
+"100-20",
+"100-21"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-65",
+"at": "T5.1130.110",
+"how": "fixed",
+"title": "Tess goes off the bridge",
+"why": "10:53 to 10:61",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "10",
+"a": 53,
+"z": 61,
+"who": [
+"100-2",
+"100-19",
+"100-37",
+"190-10",
+"100-38"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "14b",
+"a": 75,
+"z": 77,
+"who": [
+"100-12",
+"100-19"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 9,
+"z": 9,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "12",
+"a": 13,
+"z": 13,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20",
+"100-54"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 19,
+"z": 19,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "16",
+"a": 15,
+"z": 15,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "24",
+"a": 15,
+"z": 15,
+"who": [],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "14b",
+"a": 111,
+"z": 113,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "16",
+"a": 73,
+"z": 75,
+"who": [
+"100-12",
+"100-66",
+"100-2",
+"100-19"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-91",
+"at": "T5.1130.115",
+"how": "fixed",
+"title": "In stopped time Ahdia catches Tess and carries her four blocks",
+"why": "14b:79 to 14b:93",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "14b",
+"a": 79,
+"z": 93,
+"who": [
+"100-12"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "14b",
+"a": 111,
+"z": 113,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "15",
+"a": 161,
+"z": 161,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "19",
+"a": 61,
+"z": 61,
+"who": [],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "14b",
+"a": 119,
+"z": 119,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "24",
+"a": 109,
+"z": 109,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-67",
+"at": "T5.1130.120",
+"how": "fixed",
+"title": "SWAT corner Leah and Victor on a roof; the guns do not fire, the punches land",
+"why": "11:33 to 11:52",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "11",
+"a": 34,
+"z": 52,
+"who": [
+"100-21",
+"100-20",
+"100-47",
+"190-12",
+"100-48"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "12",
+"a": 21,
+"z": 21,
+"who": [
+"100-2",
+"100-1",
+"100-16",
+"100-19",
+"100-20",
+"100-21"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-92",
+"at": "T5.1130.130",
+"how": "fixed",
+"title": "Ahdia cries in an alley, limps home and passes out",
+"why": "14b:137 to 14b:139",
+"by": [],
+"seen": [
+{
+"k": "r",
+"b": 1,
+"c": "14b",
+"a": 137,
+"z": 139,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14b",
+"a": 123,
+"z": 135,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "14b",
+"a": 231,
+"z": 231,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-69",
+"at": "T5.1140.005",
+"how": "fixed",
+"title": "Firas sets the dagger on the filing cabinet and stops waiting for the phone",
+"why": "12:121 \"that morning\"",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "12",
+"a": 121,
+"z": 121,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-68",
+"at": "T5.1140.010",
+"how": "fixed",
+"title": "The squad meets at the Academy, trades real names, and Firas says his sister was already dead inside",
+"why": "12:1 to 12:129",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "12",
+"a": 1,
+"z": 129,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20",
+"100-54",
+"100-12"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 31,
+"z": 33,
+"who": [
+"100-12",
+"100-55",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "19",
+"a": 85,
+"z": 85,
+"who": [
+"100-2",
+"100-12"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "19",
+"a": 87,
+"z": 87,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "26",
+"a": 45,
+"z": 45,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14b",
+"a": 173,
+"z": 173,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "26",
+"a": 141,
+"z": 141,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 293,
+"z": 293,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-120",
+"at": "T5.1140.010~1390.000",
+"how": "span",
+"title": "Police detect surveillance drones at seventeen Go Squad operations",
+"why": "17:19",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 19,
+"z": 21,
+"who": [
+"100-23",
+"100-32"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-70",
+"at": "T5.1140.020",
+"how": "fixed",
+"title": "Ahdia stops the room, sticks her tongue out at Firas, and the drone takes her",
+"why": "12:131 to 12:151; x 14b:143 to 14b:169 replays the frozen Academy, has her walk away, and calls it \"two days ago\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "12",
+"a": 131,
+"z": 151,
+"who": [
+"100-12",
+"210-1"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "14b",
+"a": 143,
+"z": 163,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14b",
+"a": 169,
+"z": 169,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "13",
+"a": 37,
+"z": 37,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14b",
+"a": 205,
+"z": 205,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-72",
+"at": "T5.1140.030",
+"how": "fixed",
+"title": "The tear falls; the squad turns on Firas for what he said",
+"why": "12:155 to 12:187",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "12",
+"a": 155,
+"z": 187,
+"who": [
+"100-16",
+"100-1",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "13",
+"a": 31,
+"z": 31,
+"who": [
+"100-12",
+"100-55",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "14a",
+"a": 5,
+"z": 5,
+"who": [
+"100-55",
+"210-1",
+"100-56",
+"100-12"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-73",
+"at": "T5.1140.030",
+"how": "fixed",
+"title": "Bourn and Mack show Ahdia the warehouse footage on the Academy roof",
+"why": "13:7, 13:31, while the squad is still downstairs",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "13",
+"a": 1,
+"z": 247,
+"who": [
+"100-12",
+"100-55",
+"100-56",
+"210-1"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "14a",
+"a": 1,
+"z": 29,
+"who": [
+"100-55",
+"210-1",
+"100-56",
+"100-12"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-88",
+"at": "T5.1140.040",
+"how": "fixed",
+"title": "At CADENS Ahdia sees the ambush footage, hears she has eighteen months, and says yes",
+"why": "14a:33 to 15:37",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "14a",
+"a": 33,
+"z": 57,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56",
+"100-57"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "14a",
+"a": 73,
+"z": 81,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "14b",
+"a": 95,
+"z": 237,
+"who": [
+"100-12",
+"100-55",
+"210-1",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "15",
+"a": 1,
+"z": 37,
+"who": [
+"100-12",
+"100-55",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "20",
+"a": 161,
+"z": 161,
+"who": [
+"100-2",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "28",
+"a": 85,
+"z": 85,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-96",
+"at": "T5.1140.050",
+"how": "fixed",
+"title": "She meets Ryu",
+"why": "15:41 to 15:85",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "15",
+"a": 41,
+"z": 85,
+"who": [
+"100-55",
+"100-56",
+"100-12",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-98",
+"at": "T5.1140.060",
+"how": "fixed",
+"title": "The scan: the Seed is replacing her",
+"why": "15:89 to 15:145",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "15",
+"a": 89,
+"z": 145,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-99",
+"at": "T5.1140.070",
+"how": "fixed",
+"title": "Ryu gives her the good news and the bad",
+"why": "15:149 \"another hour\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "15",
+"a": 149,
+"z": 163,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-100",
+"at": "T5.1140.080",
+"how": "fixed",
+"title": "The suit, the visor, the panic button and the mask",
+"why": "15:167 to 15:271",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "15",
+"a": 167,
+"z": 271,
+"who": [
+"100-12",
+"100-66",
+"210-5"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-101",
+"at": "T5.1140.090",
+"how": "fixed",
+"title": "She learns to shrink the field",
+"why": "15:275 to 15:297",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "15",
+"a": 275,
+"z": 297,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "16",
+"a": 103,
+"z": 103,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-102",
+"at": "T5.1140.100",
+"how": "fixed",
+"title": "Evening: she is given the name Auerbach and sleeps at CADENS",
+"why": "15:299",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "15",
+"a": 299,
+"z": 345,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 87,
+"z": 87,
+"who": [
+"100-12",
+"100-55"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-122",
+"at": "T5.1200.000~1390.000",
+"how": "span",
+"title": "The Secretary of Defense tells Whitford about CADENS over golf",
+"why": "17:49 to 17:59; between the first drone sightings and Whitford's report",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 45,
+"z": 61,
+"who": [
+"100-23",
+"100-32"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-103",
+"at": "T5.1200.010",
+"how": "order",
+"title": "Twelve-hour shifts watching the Academy feeds; a raid is on the police paperwork",
+"why": "16:3 \"Days blurred\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 1,
+"z": 9,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-111",
+"at": "T5.1200.010~1280.000",
+"how": "span",
+"title": "Ruth's callouts seem to move the team early, over four sessions",
+"why": "16:127 to 16:133",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 127,
+"z": 133,
+"who": [
+"100-12",
+"100-66",
+"100-2",
+"100-1"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "19",
+"a": 63,
+"z": 63,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-104",
+"at": "T5.1210.010",
+"how": "order",
+"title": "Over two nights Tess tries to teleport and fails",
+"why": "16:15",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 13,
+"z": 17,
+"who": [
+"100-12",
+"100-66",
+"100-19"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-105",
+"at": "T5.1220.010",
+"how": "order",
+"title": "Ben's crouch becomes his trigger",
+"why": "16:21 to 16:39",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 21,
+"z": 39,
+"who": [
+"100-12",
+"100-66",
+"100-16"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "19",
+"a": 61,
+"z": 61,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-107",
+"at": "T5.1230.010",
+"how": "order",
+"title": "Leah's cry becomes hers",
+"why": "16:47 to 16:51",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 47,
+"z": 51,
+"who": [
+"100-12",
+"100-66",
+"100-21"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-108",
+"at": "T5.1240.010",
+"how": "order",
+"title": "Victor's grip becomes his",
+"why": "16:59 to 16:65",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 59,
+"z": 65,
+"who": [
+"100-12",
+"100-66",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-109",
+"at": "T5.1250.010",
+"how": "order",
+"title": "Ruth asks the right question; Tess's finger becomes hers",
+"why": "16:73 to 16:81",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 73,
+"z": 81,
+"who": [
+"100-12",
+"100-66",
+"100-2",
+"100-19"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-110",
+"at": "T5.1260.010",
+"how": "order",
+"title": "Ryu shows Ahdia her blood count falling",
+"why": "16:89 to 16:123; told between Tess's trigger and the raid, and the page gives no day",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 89,
+"z": 123,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-106",
+"at": "T5.1280.010",
+"how": "fixed",
+"title": "2 AM: five officers raid the community center and the squad stops them",
+"why": "16:139",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 41,
+"z": 43,
+"who": [
+"100-12",
+"100-66",
+"100-16"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 53,
+"z": 55,
+"who": [
+"100-12",
+"100-66",
+"100-21",
+"100-68",
+"190-20"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 67,
+"z": 69,
+"who": [
+"100-12",
+"100-66",
+"100-69",
+"100-70",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 83,
+"z": 85,
+"who": [
+"100-12",
+"100-66",
+"100-71",
+"100-19"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 137,
+"z": 149,
+"who": [
+"100-12",
+"100-66",
+"100-16",
+"100-21",
+"190-19",
+"190-20",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "19",
+"a": 61,
+"z": 61,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "20",
+"a": 127,
+"z": 127,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-112",
+"at": "T5.1280.020",
+"how": "fixed",
+"title": "Tess posts the footage that night",
+"why": "16:153",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 153,
+"z": 155,
+"who": [
+"100-12",
+"100-66",
+"100-19"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-113",
+"at": "T5.1290.010",
+"how": "fixed",
+"title": "#GoSquad trends by morning, and wider by the next night",
+"why": "16:157",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 157,
+"z": 157,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-158",
+"at": "T5.1300.000~1500.000",
+"how": "span",
+"title": "The squad's street rescues that month: the bodega, a cousin, the nephew",
+"why": "21:125 to 21:129, 22:153",
+"by": [],
+"seen": [
+{
+"k": "r",
+"b": 1,
+"c": "21",
+"a": 125,
+"z": 131,
+"who": [
+"100-19"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "22",
+"a": 153,
+"z": 153,
+"who": [
+"100-19",
+"100-16",
+"100-1",
+"100-21",
+"100-20",
+"100-111"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-114",
+"at": "T5.1300.010",
+"how": "fixed",
+"title": "By the end of the week everyone believes in the powers",
+"why": "16:161",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "16",
+"a": 161,
+"z": 167,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-123",
+"at": "T5.1400.010",
+"how": "fixed",
+"title": "7 AM: Kain reads the file on Ruth and decides to take her research",
+"why": "17:89 \"That morning\"; told out of order",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "17",
+"a": 89,
+"z": 127,
+"who": [
+"100-23",
+"100-73"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "18",
+"a": 135,
+"z": 147,
+"who": [
+"100-2",
+"100-84"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-115",
+"at": "T5.1400.020",
+"how": "fixed",
+"title": "Dinner at seven: Kain watches the footage a fourteenth time",
+"why": "17:3, 17:5",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "17",
+"a": 1,
+"z": 11,
+"who": [
+"100-23",
+"100-73"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-119",
+"at": "T5.1400.030",
+"how": "fixed",
+"title": "Half past eight: Whitford tells Kain about CADENS",
+"why": "17:13",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "17",
+"a": 13,
+"z": 85,
+"who": [
+"100-23",
+"100-32"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 299,
+"z": 299,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-125",
+"at": "T5.1400.040",
+"how": "fixed",
+"title": "Nine: Kain orders the trap",
+"why": "17:131",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "17",
+"a": 131,
+"z": 169,
+"who": [
+"100-23",
+"100-32"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-126",
+"at": "T5.1400.050",
+"how": "fixed",
+"title": "In the vault Kain gives Jericho forty-eight hours with the Heart",
+"why": "17:173 to 17:221; an hour before the call (17:289)",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "17",
+"a": 173,
+"z": 221,
+"who": [
+"100-23",
+"100-22",
+"100-78",
+"100-79"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 223,
+"z": 225,
+"who": [
+"100-23",
+"100-32"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "17",
+"a": 259,
+"z": 263,
+"who": [
+"100-23",
+"100-80"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "17",
+"a": 289,
+"z": 289,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-130",
+"at": "T5.1400.060",
+"how": "fixed",
+"title": "Kain tells Whitford he will test the Heart",
+"why": "17:223 to 17:245",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "17",
+"a": 223,
+"z": 245,
+"who": [
+"100-23",
+"100-32"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-165",
+"at": "T5.1400.060~1510.120",
+"how": "span",
+"title": "Jericho works on the Heart for Kain",
+"why": "17:287, 21:229 to 21:245, 23:65; his captivity is about six weeks in all",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "21",
+"a": 231,
+"z": 239,
+"who": [
+"100-19",
+"100-21",
+"100-23",
+"100-22"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "21",
+"a": 245,
+"z": 245,
+"who": [
+"100-19",
+"100-21",
+"100-23"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "23",
+"a": 65,
+"z": 75,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20",
+"100-22"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-131",
+"at": "T5.1400.070",
+"how": "fixed",
+"title": "Eleven: the Intermediary calls",
+"why": "17:249",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "17",
+"a": 249,
+"z": 313,
+"who": [
+"100-23",
+"100-80"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-141",
+"at": "T5.1410.000~1500.030",
+"how": "span",
+"title": "Kain cuts the Heart and puts pieces of it in four officers",
+"why": "27:29, 27:45; before the Tank walks at the docks",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "27",
+"a": 29,
+"z": 29,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "27",
+"a": 45,
+"z": 45,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "18",
+"a": 149,
+"z": 157,
+"who": [
+"100-2",
+"100-84"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "27",
+"a": 51,
+"z": 51,
+"who": [
+"100-23",
+"100-12",
+"100-2",
+"100-16",
+"100-20",
+"100-21"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-150",
+"at": "T5.1480.010",
+"how": "fixed",
+"title": "The drones begin making the effect without Ahdia",
+"why": "20:141",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "20",
+"a": 133,
+"z": 145,
+"who": [
+"100-2",
+"100-66",
+"210-7"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-135",
+"at": "T5.1500.000~1500.010",
+"how": "span",
+"title": "Ben's precinct contact passes the false tip",
+"why": "18:3, 18:7",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "18",
+"a": 1,
+"z": 7,
+"who": [
+"100-16",
+"100-21",
+"100-19",
+"100-20",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "18",
+"a": 63,
+"z": 63,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-134",
+"at": "T5.1500.010",
+"how": "fixed",
+"title": "The squad stages on a roof for a 2100 deal",
+"why": "18:3",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "18",
+"a": 1,
+"z": 37,
+"who": [
+"100-16",
+"100-21",
+"100-19",
+"100-20",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-137",
+"at": "T5.1500.020",
+"how": "fixed",
+"title": "They go in; the warehouse is empty",
+"why": "18:39 to 18:61",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "18",
+"a": 39,
+"z": 61,
+"who": [
+"100-16",
+"100-21",
+"100-19",
+"100-20",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-138",
+"at": "T5.1500.030",
+"how": "fixed",
+"title": "Floodlights, police, and the pulse that kills their powers",
+"why": "18:63 to 18:89",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "18",
+"a": 63,
+"z": 89,
+"who": [
+"100-16",
+"100-21",
+"100-19",
+"100-20",
+"100-2",
+"190-27"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "19",
+"a": 65,
+"z": 65,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "23",
+"a": 9,
+"z": 9,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "21",
+"a": 5,
+"z": 5,
+"who": [
+"100-19"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "21",
+"a": 9,
+"z": 15,
+"who": [
+"100-19"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-139",
+"at": "T5.1500.040",
+"how": "fixed",
+"title": "The Tank breaks the squad; Ruth draws him off",
+"why": "18:91 to 18:117",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "18",
+"a": 91,
+"z": 117,
+"who": [
+"100-16",
+"100-21",
+"100-19",
+"100-20",
+"100-2",
+"190-27",
+"100-83",
+"100-84"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "21",
+"a": 5,
+"z": 5,
+"who": [
+"100-19"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-140",
+"at": "T5.1500.050",
+"how": "fixed",
+"title": "He corners Ruth at the water",
+"why": "18:119 to 18:167",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "18",
+"a": 119,
+"z": 167,
+"who": [
+"100-2",
+"100-84"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-142",
+"at": "T5.1500.060",
+"how": "fixed",
+"title": "Ahdia stops the punch and moves Ruth",
+"why": "19:1 to 19:53",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "19",
+"a": 1,
+"z": 53,
+"who": [
+"100-2",
+"100-12",
+"195-4"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "19",
+"a": 145,
+"z": 145,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "20",
+"a": 185,
+"z": 185,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-143",
+"at": "T5.1500.070",
+"how": "fixed",
+"title": "Ahdia collapses; Ruth works out that the powers were hers",
+"why": "19:55 to 19:89",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "19",
+"a": 55,
+"z": 117,
+"who": [
+"100-2",
+"100-12",
+"210-6",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "20",
+"a": 215,
+"z": 215,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "20",
+"a": 233,
+"z": 233,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "24",
+"a": 53,
+"z": 53,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "24",
+"a": 103,
+"z": 103,
+"who": [
+"100-12",
+"100-66",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "25",
+"a": 55,
+"z": 55,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "21",
+"a": 13,
+"z": 13,
+"who": [
+"100-19"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "25",
+"a": 53,
+"z": 53,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-151",
+"at": "T5.1500.070~1510.050",
+"how": "span",
+"title": "The squad searches the docks for Ruth",
+"why": "20:167",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "20",
+"a": 167,
+"z": 167,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-144",
+"at": "T5.1500.080",
+"how": "fixed",
+"title": "CADENS takes them in; Bourn gives the number",
+"why": "19:119 to 19:157",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "19",
+"a": 119,
+"z": 157,
+"who": [
+"100-2",
+"210-6",
+"100-66",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "20",
+"a": 201,
+"z": 201,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "20",
+"a": 1,
+"z": 1,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "22",
+"a": 69,
+"z": 71,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "21",
+"a": 45,
+"z": 45,
+"who": [
+"100-19",
+"100-16",
+"100-1",
+"100-21",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-145",
+"at": "T5.1500.090",
+"how": "fixed",
+"title": "2 AM: Bourn asks Ruth to keep Ahdia alive",
+"why": "19:161, 19:179",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "19",
+"a": 161,
+"z": 203,
+"who": [
+"100-2",
+"100-66",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "20",
+"a": 1,
+"z": 1,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "25",
+"a": 61,
+"z": 61,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-147",
+"at": "T5.1510.010",
+"how": "fixed",
+"title": "Ryu shows Ruth the lab",
+"why": "20:1 \"An hour ago\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "20",
+"a": 1,
+"z": 75,
+"who": [
+"100-2",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-148",
+"at": "T5.1510.020",
+"how": "fixed",
+"title": "Four hours later the first dose is ready",
+"why": "20:79",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "20",
+"a": 79,
+"z": 121,
+"who": [
+"100-2",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-149",
+"at": "T5.1510.030",
+"how": "fixed",
+"title": "Ruth sees a drone do it alone",
+"why": "20:125 to 20:177",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "20",
+"a": 125,
+"z": 177,
+"who": [
+"100-2",
+"100-66",
+"210-7"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-152",
+"at": "T5.1510.040",
+"how": "fixed",
+"title": "Ruth gives Ahdia the first dose; Ahdia asks her not to tell him",
+"why": "20:181 to 20:295",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "20",
+"a": 181,
+"z": 295,
+"who": [
+"100-12",
+"100-2"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "24",
+"a": 103,
+"z": 103,
+"who": [
+"100-12",
+"100-66",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "23",
+"a": 17,
+"z": 31,
+"who": [
+"100-2",
+"100-16",
+"100-20",
+"100-21",
+"100-19"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "24",
+"a": 53,
+"z": 53,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "25",
+"a": 57,
+"z": 65,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "23",
+"a": 69,
+"z": 69,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "23",
+"a": 91,
+"z": 91,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-180",
+"at": "T5.1510.040~1510.240",
+"how": "span",
+"title": "Ahdia surfaces, asks when she can deploy, and goes under again",
+"why": "23:161 to 23:167",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "23",
+"a": 161,
+"z": 167,
+"who": [
+"100-2",
+"100-55"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-153",
+"at": "T5.1510.050",
+"how": "order",
+"title": "Tess records her message",
+"why": "21:5 \"one day since the docks\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 1,
+"z": 19,
+"who": [
+"100-19"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-155",
+"at": "T5.1510.060",
+"how": "order",
+"title": "The squad plans the gala job",
+"why": "21:23 to 21:49; x 21:27 says \"tomorrow night\", 25:55 has it all in one day",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 23,
+"z": 49,
+"who": [
+"100-19",
+"100-16",
+"100-1",
+"100-21",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-156",
+"at": "T5.1510.070",
+"how": "order",
+"title": "Leah tries on the red dress; the call",
+"why": "21:53 to 21:119",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 53,
+"z": 119,
+"who": [
+"100-19",
+"100-16",
+"100-1",
+"100-21",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "22",
+"a": 19,
+"z": 19,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-162",
+"at": "T5.1510.075",
+"how": "order",
+"title": "Firas hands over the cloner and coaches Leah",
+"why": "21:165 and 21:197 \"the night before\"; x the night before the gala is also the docks night by 25:55",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 165,
+"z": 169,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20",
+"100-1"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 197,
+"z": 205,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20",
+"100-23"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-159",
+"at": "T5.1510.080",
+"how": "order",
+"title": "Ben lays out the plan with a marker",
+"why": "21:147 \"That morning\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 147,
+"z": 153,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20",
+"100-1"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 159,
+"z": 161,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20",
+"100-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-197",
+"at": "T5.1510.090~1510.130",
+"how": "span",
+"title": "Bourn asks for clearance to act on Kain",
+"why": "30:261, six hours before Ahdia goes downtown",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 261,
+"z": 267,
+"who": [
+"100-55",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "28",
+"a": 101,
+"z": 107,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-20",
+"100-56",
+"190-37"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-157",
+"at": "T5.1510.100",
+"how": "fixed",
+"title": "After nine: Tess watches the feeds from the parking structure",
+"why": "21:123",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 123,
+"z": 143,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-161",
+"at": "T5.1510.110",
+"how": "order",
+"title": "Ben and Victor go in as caterers; the vault will not open",
+"why": "21:155 to 21:187",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 155,
+"z": 157,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20",
+"100-1",
+"100-95"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 163,
+"z": 163,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20",
+"100-1",
+"190-29",
+"100-96"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 171,
+"z": 185,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-163",
+"at": "T5.1510.110",
+"how": "order",
+"title": "Kain walks Leah round the house",
+"why": "21:189 to 21:223; while the others search the basement",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 189,
+"z": 195,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20",
+"100-23"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 207,
+"z": 227,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20",
+"100-23",
+"190-30"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-164",
+"at": "T5.1510.120",
+"how": "order",
+"title": "Kain sends Jericho out; Ben and Victor take him in the hall",
+"why": "21:229 to 21:239",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 229,
+"z": 239,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20",
+"100-23",
+"100-22"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "22",
+"a": 13,
+"z": 13,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-166",
+"at": "T5.1510.130",
+"how": "order",
+"title": "Kain shows Leah the Heart; she takes him down; they copy the files",
+"why": "21:241 to 21:271",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 241,
+"z": 271,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20",
+"100-23"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 151,
+"z": 161,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-167",
+"at": "T5.1510.140",
+"how": "order",
+"title": "The guards fill the office",
+"why": "21:273 to 21:287",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "21",
+"a": 273,
+"z": 287,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"100-20",
+"100-23",
+"190-31"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-168",
+"at": "T5.1510.150",
+"how": "order",
+"title": "The fight in the office",
+"why": "22:1 to 22:77",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "22",
+"a": 1,
+"z": 77,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"190-31",
+"100-20",
+"100-23"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "23",
+"a": 139,
+"z": 139,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-170",
+"at": "T5.1510.160",
+"how": "fixed",
+"title": "Tess leaves the crate and jumps in to cut the power",
+"why": "22:83 \"two minutes before that\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "22",
+"a": 83,
+"z": 85,
+"who": [
+"100-19"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-169",
+"at": "T5.1510.170",
+"how": "fixed",
+"title": "The lights go out; Tess gets them all out by the window",
+"why": "22:79 to 22:117",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "22",
+"a": 79,
+"z": 81,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"190-31",
+"100-20",
+"100-23"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "22",
+"a": 87,
+"z": 117,
+"who": [
+"100-19",
+"100-16",
+"100-21",
+"190-31",
+"100-20",
+"100-23"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "22",
+"a": 123,
+"z": 131,
+"who": [
+"100-19",
+"100-16",
+"100-1",
+"100-21",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-171",
+"at": "T5.1510.170~1510.190",
+"how": "span",
+"title": "Kain takes the Heart into his chest",
+"why": "22:89 has him at the plinth in the dark; 22:171 has it in him",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "22",
+"a": 89,
+"z": 89,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "22",
+"a": 95,
+"z": 95,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "23",
+"a": 41,
+"z": 41,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "23",
+"a": 79,
+"z": 103,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20",
+"100-22"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "24",
+"a": 69,
+"z": 69,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 251,
+"z": 251,
+"who": [
+"100-55",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-172",
+"at": "T5.1510.180",
+"how": "fixed",
+"title": "The alley: Firas, the woman in the bathrobe",
+"why": "22:121 to 22:165",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "22",
+"a": 121,
+"z": 165,
+"who": [
+"100-19",
+"100-16",
+"100-1",
+"100-21",
+"100-20",
+"100-111"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-173",
+"at": "T5.1510.190",
+"how": "fixed",
+"title": "Kain walks out through his own wall",
+"why": "22:167 to 22:175",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "22",
+"a": 167,
+"z": 177,
+"who": [
+"100-19",
+"100-16",
+"100-1",
+"100-21",
+"100-20",
+"100-23"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "23",
+"a": 41,
+"z": 51,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-174",
+"at": "T5.1510.200",
+"how": "fixed",
+"title": "Ruth calls, and comes down in the transport",
+"why": "22:179 to 22:193",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "22",
+"a": 179,
+"z": 193,
+"who": [
+"100-19",
+"100-16",
+"100-1",
+"100-21",
+"100-20",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-176",
+"at": "T5.1510.210",
+"how": "fixed",
+"title": "Ruth tells them the powers were never theirs; she will not say whose",
+"why": "23:1 to 23:57",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "23",
+"a": 1,
+"z": 57,
+"who": [
+"100-1",
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-177",
+"at": "T5.1510.220",
+"how": "fixed",
+"title": "Ruth questions Jericho at the dock",
+"why": "23:61 to 23:75",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "23",
+"a": 61,
+"z": 75,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20",
+"100-1",
+"100-22"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-178",
+"at": "T5.1510.230",
+"how": "fixed",
+"title": "In the air Jericho explains the Heart; the squad learns the person may have weeks",
+"why": "23:79 to 23:157",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "23",
+"a": 79,
+"z": 157,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20",
+"100-22"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-179",
+"at": "T5.1510.240",
+"how": "fixed",
+"title": "Bourn tells Ruth that Ahdia is asking to deploy",
+"why": "23:161 to 23:175",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "23",
+"a": 161,
+"z": 175,
+"who": [
+"100-2",
+"100-55"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-181",
+"at": "T5.1510.250",
+"how": "fixed",
+"title": "The squad sees CADENS, takes the armor and leaves without clearance",
+"why": "23:179 to 23:237",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "23",
+"a": 179,
+"z": 237,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20",
+"100-55",
+"190-34",
+"100-115",
+"190-33",
+"100-23",
+"100-56"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "24",
+"a": 95,
+"z": 95,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-182",
+"at": "T5.1510.260",
+"how": "fixed",
+"title": "Kain grows on Main Street; the squad fights him and the four Tanks",
+"why": "24:69 to 24:73, the hour before Ahdia comes",
+"by": [],
+"seen": [
+{
+"k": "r",
+"b": 1,
+"c": "23",
+"a": 201,
+"z": 201,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20",
+"100-55",
+"190-34",
+"100-115"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "24",
+"a": 65,
+"z": 73,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "24",
+"a": 165,
+"z": 165,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "26",
+"a": 7,
+"z": 7,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-183",
+"at": "T5.1510.260",
+"how": "order",
+"title": "Ahdia dreams of the street running backward and the hallway of doors",
+"why": "24:1 to 24:39; just before she wakes",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "24",
+"a": 1,
+"z": 39,
+"who": [
+"100-12"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-184",
+"at": "T5.1510.270",
+"how": "fixed",
+"title": "Ahdia wakes after twenty-six hours",
+"why": "24:49",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "24",
+"a": 43,
+"z": 107,
+"who": [
+"100-12",
+"100-66",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "25",
+"a": 23,
+"z": 27,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-189",
+"at": "T5.1510.270~1510.290",
+"how": "span",
+"title": "Ryu shows Ahdia the faces of the four officers",
+"why": "26:7",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "26",
+"a": 7,
+"z": 7,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-185",
+"at": "T5.1510.280",
+"how": "fixed",
+"title": "She takes seven doses in fifteen seconds and hides the eighth",
+"why": "24:109 to 24:157",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "24",
+"a": 109,
+"z": 157,
+"who": [
+"100-12",
+"100-66",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "25",
+"a": 21,
+"z": 37,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "24",
+"a": 145,
+"z": 145,
+"who": [
+"100-12",
+"100-66",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 217,
+"z": 229,
+"who": [
+"100-55",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "29",
+"a": 103,
+"z": 103,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "26",
+"a": 111,
+"z": 111,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-186",
+"at": "T5.1510.290",
+"how": "fixed",
+"title": "She folds into Main Street and holds five giants still",
+"why": "24:161 to 24:171",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "24",
+"a": 161,
+"z": 171,
+"who": [
+"100-12",
+"100-16",
+"210-1",
+"100-21",
+"190-36",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-187",
+"at": "T5.1510.300",
+"how": "fixed",
+"title": "The squad meets Ahdia and learns that Ruth lied",
+"why": "25:1 to 25:97, inside the held moment",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "25",
+"a": 1,
+"z": 97,
+"who": [
+"210-1",
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-188",
+"at": "T5.1510.310",
+"how": "fixed",
+"title": "Ahdia stalls Kain",
+"why": "26:1 to 26:55",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "26",
+"a": 1,
+"z": 55,
+"who": [
+"100-12",
+"100-119",
+"100-23",
+"100-120",
+"100-121",
+"100-84",
+"100-2",
+"100-16",
+"100-21",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-190",
+"at": "T5.1510.320",
+"how": "fixed",
+"title": "She turns the four Tanks into each other, and empties the gun",
+"why": "26:57 to 26:93",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "26",
+"a": 57,
+"z": 93,
+"who": [
+"100-12",
+"100-119",
+"100-23",
+"100-120",
+"100-121",
+"100-84",
+"100-2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-191",
+"at": "T5.1510.330",
+"how": "fixed",
+"title": "Kain squeezes her; Firas drives into him",
+"why": "26:95 to 26:111",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "26",
+"a": 95,
+"z": 111,
+"who": [
+"100-12",
+"100-119",
+"100-23",
+"100-120",
+"100-121",
+"100-84",
+"100-2",
+"100-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-192",
+"at": "T5.1510.340",
+"how": "fixed",
+"title": "In the held moment Firas says he is sorry and gives her his armor",
+"why": "26:113 to 26:185",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "26",
+"a": 113,
+"z": 185,
+"who": [
+"100-12",
+"100-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "29",
+"a": 81,
+"z": 81,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-20",
+"100-19",
+"100-1"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "28",
+"a": 17,
+"z": 17,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-193",
+"at": "T5.1510.350",
+"how": "fixed",
+"title": "The squad comes off the roofs; the Tanks go down",
+"why": "26:187 to 27:23",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "26",
+"a": 187,
+"z": 195,
+"who": [
+"100-12",
+"100-119",
+"100-23",
+"100-120",
+"100-121",
+"100-84",
+"100-2",
+"100-16",
+"100-21",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "27",
+"a": 1,
+"z": 23,
+"who": [
+"100-12",
+"100-16",
+"100-119",
+"100-23",
+"100-21",
+"100-120",
+"100-121",
+"100-84",
+"100-2",
+"100-19",
+"100-20",
+"100-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "28",
+"a": 121,
+"z": 125,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-20",
+"100-56",
+"190-37",
+"100-125"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-194",
+"at": "T5.1510.360",
+"how": "fixed",
+"title": "Kain takes the pieces back; the four men die",
+"why": "27:25 to 27:55",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "27",
+"a": 25,
+"z": 55,
+"who": [
+"100-12",
+"100-16",
+"100-119",
+"100-23",
+"100-21",
+"100-120",
+"100-121",
+"100-84",
+"100-2",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "28",
+"a": 1,
+"z": 3,
+"who": [
+"100-23",
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "28",
+"a": 69,
+"z": 69,
+"who": [
+"100-23",
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 2,
+"c": "D",
+"a": 9,
+"z": 9,
+"who": [
+"100-12",
+"100-19",
+"100-2",
+"100-16",
+"100-21"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-195",
+"at": "T5.1510.370",
+"how": "fixed",
+"title": "They run from him and cannot hurt him",
+"why": "28:5 to 28:75",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "28",
+"a": 5,
+"z": 75,
+"who": [
+"100-23",
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-196",
+"at": "T5.1510.380",
+"how": "fixed",
+"title": "Mack's missile brings Kain down without clearance",
+"why": "28:77 to 28:125",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "28",
+"a": 77,
+"z": 125,
+"who": [
+"100-23",
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-20",
+"100-56",
+"190-37",
+"100-125"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-198",
+"at": "T5.1510.390",
+"how": "fixed",
+"title": "The body folds into a singularity",
+"why": "28:127 to 28:169",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "28",
+"a": 127,
+"z": 169,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-20",
+"100-56",
+"190-37"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 59,
+"z": 59,
+"who": [
+"100-12",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 269,
+"z": 269,
+"who": [
+"100-55",
+"100-66"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 2,
+"c": "D",
+"a": 9,
+"z": 9,
+"who": [
+"100-12",
+"100-19",
+"100-2",
+"100-16",
+"100-21"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-199",
+"at": "T5.1510.400",
+"how": "fixed",
+"title": "Ahdia sends Ruth away and pushes and pulls at once",
+"why": "29:1 to 29:75",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "29",
+"a": 1,
+"z": 75,
+"who": [
+"100-56",
+"190-37",
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-20",
+"100-19"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 49,
+"z": 75,
+"who": [
+"100-12",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 289,
+"z": 291,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-200",
+"at": "T5.1510.410",
+"how": "fixed",
+"title": "Firas puts his hands over hers",
+"why": "29:77 to 29:109",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "29",
+"a": 77,
+"z": 109,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-20",
+"100-19",
+"100-1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-201",
+"at": "T5.1510.420",
+"how": "fixed",
+"title": "The corridor of doors; something looks at her",
+"why": "29:111 to 29:133",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "29",
+"a": 111,
+"z": 133,
+"who": [
+"100-12",
+"195-8"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 1,
+"c": "30",
+"a": 115,
+"z": 115,
+"who": [],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 419,
+"z": 441,
+"who": [
+"100-23",
+"100-80"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-202",
+"at": "T5.1510.430",
+"how": "fixed",
+"title": "Firas gives her the dose and goes into the point",
+"why": "29:135 to 29:177",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "29",
+"a": 135,
+"z": 177,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-20",
+"100-19",
+"100-1"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 41,
+"z": 41,
+"who": [
+"100-12",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 77,
+"z": 83,
+"who": [
+"100-12",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 175,
+"z": 189,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 333,
+"z": 333,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "m",
+"b": 2,
+"c": "R",
+"a": 1,
+"z": 1,
+"who": [],
+"prop": true
+}
+]
+},
+{
+"code": "920-203",
+"at": "T5.1510.440",
+"how": "fixed",
+"title": "It closes; the squad holds on to her",
+"why": "29:179 to 29:195",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "29",
+"a": 179,
+"z": 195,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-20",
+"100-19"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 55,
+"z": 55,
+"who": [
+"100-12",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 289,
+"z": 291,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-209",
+"at": "T5.1510.440~1520.040",
+"how": "span",
+"title": "Victor's group sues over the money paid to the Kain Foundation",
+"why": "30:153",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 153,
+"z": 155,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-217",
+"at": "T5.1510.440~1520.070",
+"how": "span",
+"title": "Ahdia takes the machine out of a hangar",
+"why": "30:359",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "30",
+"a": 359,
+"z": 359,
+"who": [],
+"prop": false
+},
+{
+"k": "m",
+"b": 2,
+"c": "R",
+"a": 9,
+"z": 9,
+"who": [],
+"prop": true
+}
+]
+},
+{
+"code": "920-205",
+"at": "T5.1510.450~1520.020",
+"how": "span",
+"title": "Twelve hours of debriefing",
+"why": "30:13",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "30",
+"a": 13,
+"z": 13,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-210",
+"at": "T5.1510.450~1520.040",
+"how": "span",
+"title": "Ahdia sends Ruth access to her penthouse and bank account",
+"why": "30:167",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 167,
+"z": 167,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-213",
+"at": "T5.1510.460~1520.070",
+"how": "span",
+"title": "Kain tells the cameras he was nowhere near downtown",
+"why": "x 30:239 calls it \"this morning\"; at 30:377 he ends with \"That's all for tonight\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "30",
+"a": 367,
+"z": 379,
+"who": [
+"100-23",
+"100-129",
+"190-40"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 1,
+"c": "30",
+"a": 239,
+"z": 249,
+"who": [
+"100-55",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-218",
+"at": "T5.1510.470~1520.080",
+"how": "span",
+"title": "Under the tower the Intermediary tells Kain that Bellatrix saw the girl",
+"why": "30:381 to 30:451; straight after the cameras, whenever that was",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "30",
+"a": 381,
+"z": 451,
+"who": [
+"100-23",
+"100-80"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-208",
+"at": "T5.1520.010",
+"how": "fixed",
+"title": "Two men take the armored suits back",
+"why": "30:129 \"that morning\"",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 1,
+"c": "30",
+"a": 129,
+"z": 129,
+"who": [],
+"prop": false
+}
+]
+},
+{
+"code": "920-204",
+"at": "T5.1520.020",
+"how": "fixed",
+"title": "Ahdia at the command center glass with Ryu",
+"why": "30:1 to 30:27",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "30",
+"a": 1,
+"z": 27,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-214",
+"at": "T5.1520.020",
+"how": "fixed",
+"title": "The clearance arrives, fourteen hours after it was over",
+"why": "30:263",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 259,
+"z": 267,
+"who": [
+"100-55",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-206",
+"at": "T5.1520.030",
+"how": "fixed",
+"title": "Bourn offers her the badge; she leaves it, and does not mention the corridor",
+"why": "30:29 to 30:119",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "30",
+"a": 29,
+"z": 121,
+"who": [
+"100-12",
+"100-55"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 207,
+"z": 209,
+"who": [
+"100-55",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-212",
+"at": "T5.1520.040",
+"how": "fixed",
+"title": "Bourn tells Ryu that Ahdia faked the eighth dose, and that Kain walks free",
+"why": "30:119, straight after Ahdia leaves",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "30",
+"a": 197,
+"z": 281,
+"who": [
+"100-55",
+"100-66"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-207",
+"at": "T5.1520.040",
+"how": "order",
+"title": "In the penthouse Ruth says the Go Squad is over",
+"why": "30:125 to 30:189; the same day, before Ahdia comes in",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "30",
+"a": 125,
+"z": 189,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-211",
+"at": "T5.1520.050",
+"how": "order",
+"title": "Ahdia comes in with a bag and they decide to go on",
+"why": "30:191 to 30:319",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "30",
+"a": 191,
+"z": 193,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20",
+"100-12"
+],
+"prop": false
+},
+{
+"k": "s",
+"b": 1,
+"c": "30",
+"a": 285,
+"z": 319,
+"who": [
+"100-12",
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-215",
+"at": "T5.1520.060",
+"how": "fixed",
+"title": "Sunset: Ruth's speech on the highest roof",
+"why": "30:323",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "30",
+"a": 323,
+"z": 343,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 1,
+"c": "30",
+"a": 327,
+"z": 343,
+"who": [
+"100-2",
+"100-20",
+"100-21",
+"100-19",
+"100-16",
+"100-12"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-216",
+"at": "T5.1520.070",
+"how": "fixed",
+"title": "Dusk: they fly, and Ahdia watches over them from a stolen machine",
+"why": "30:345 to 30:363",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 1,
+"c": "30",
+"a": 345,
+"z": 363,
+"who": [
+"100-16",
+"100-21",
+"100-2",
+"100-19",
+"100-20",
+"100-128",
+"100-12"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-P3",
+"at": "T5.1900.010",
+"how": "order",
+"title": "Officer Webb kills Isaiah Bennett",
+"why": "before the march that chants his name; the day is not set",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 2,
+"c": "1",
+"a": 4,
+"z": 4,
+"who": [
+"190-P1",
+"100-P2",
+"100-P1",
+"100-20"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 2,
+"c": "D",
+"a": 6,
+"z": 6,
+"who": [
+"100-2",
+"100-16",
+"100-19",
+"100-21",
+"100-12"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "H",
+"a": 3,
+"z": 3,
+"who": [
+"100-P6",
+"100-12",
+"100-16",
+"100-66",
+"100-55",
+"190-P6"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P29",
+"at": "T5.1900.020~2000.000",
+"how": "span",
+"title": "The squad's days on protest watch",
+"why": "D 4 \"for days\"",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 2,
+"c": "D",
+"a": 4,
+"z": 4,
+"who": [],
+"prop": true
+}
+]
+},
+{
+"code": "920-P38",
+"at": "T5.1900.030~2010.040",
+"how": "span",
+"title": "Bourn gets Ben the security job",
+"why": "C 3; before his shift",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 2,
+"c": "C",
+"a": 3,
+"z": 3,
+"who": [
+"100-16",
+"100-55"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P61",
+"at": "T5.2000.000~2900.030",
+"how": "span",
+"title": "Book 3 covers the same period as Book 2, from Ahdia's side",
+"why": "",
+"by": [
+"Y-0076"
+],
+"seen": []
+},
+{
+"code": "920-P41",
+"at": "T5.2000.005~2000.065",
+"how": "span",
+"title": "Geneva visits Isaiah Bennett's mother",
+"why": "H 3 \"yesterday\", the day before the convention",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 2,
+"c": "N",
+"a": 6,
+"z": 6,
+"who": [
+"100-P6",
+"100-55"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "H",
+"a": 3,
+"z": 3,
+"who": [
+"100-P6",
+"100-12",
+"100-16",
+"100-66",
+"100-55",
+"190-P6"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P1",
+"at": "T5.2000.010",
+"how": "order",
+"title": "Korede at the mirror; Leta waits",
+"why": "1.1 \"midday\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "1",
+"a": 1,
+"z": 3,
+"who": [
+"100-P1",
+"100-P2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-P2",
+"at": "T5.2000.020",
+"how": "order",
+"title": "The march crosses the city; Korede streams, Victor beside him",
+"why": "1.7 midday toward evening",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "1",
+"a": 4,
+"z": 7,
+"who": [
+"190-P1",
+"100-P2",
+"100-P1",
+"100-20"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-P4",
+"at": "T5.2000.030",
+"how": "order",
+"title": "Leta stops the march a mile out; most go",
+"why": "1.8",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "1",
+"a": 8,
+"z": 8,
+"who": [
+"100-P2",
+"190-P1",
+"100-P1"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-P5",
+"at": "T5.2000.040",
+"how": "order",
+"title": "The kettle closes; Korede at the bottom of the pile; Tess pulls him out",
+"why": "1.9 evening",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "1",
+"a": 9,
+"z": 11,
+"who": [
+"190-P2",
+"100-P1",
+"190-P1",
+"100-19"
+],
+"prop": false
+},
+{
+"k": "r",
+"b": 2,
+"c": "D",
+"a": 5,
+"z": 5,
+"who": [
+"100-19",
+"100-16"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "D",
+"a": 6,
+"z": 6,
+"who": [
+"100-2",
+"100-16",
+"100-19",
+"100-21",
+"100-12"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P30",
+"at": "T5.2000.040~2000.070",
+"how": "span",
+"title": "Victor is swept up with the marchers and held",
+"why": "D 11",
+"by": [],
+"seen": [
+{
+"k": "t",
+"b": 2,
+"c": "D",
+"a": 11,
+"z": 11,
+"who": [
+"100-21",
+"100-16",
+"100-19",
+"100-2",
+"100-12"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "S",
+"a": 5,
+"z": 5,
+"who": [
+"100-21",
+"100-20"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P6",
+"at": "T5.2000.050",
+"how": "order",
+"title": "The squad breaks the kettle",
+"why": "straight after",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "2",
+"a": 1,
+"z": 9,
+"who": [
+"100-P1",
+"100-19",
+"190-P2",
+"100-P4",
+"190-P1",
+"100-12",
+"100-2",
+"100-16",
+"100-21"
+],
+"prop": false
+},
+{
+"k": "t",
+"b": 2,
+"c": "D",
+"a": 2,
+"z": 4,
+"who": [
+"100-12",
+"100-19",
+"100-2",
+"100-16",
+"100-21"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "R",
+"a": 4,
+"z": 4,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "S",
+"a": 5,
+"z": 5,
+"who": [
+"100-21",
+"100-20"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P7",
+"at": "T5.2000.060",
+"how": "order",
+"title": "Korede shows Leta a million views",
+"why": "2.10",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "2",
+"a": 10,
+"z": 10,
+"who": [
+"100-P1",
+"100-P2"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-P28",
+"at": "T5.2000.070",
+"how": "order",
+"title": "The squad argues from the landing to the penthouse",
+"why": "D 1: seconds after the street",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "D",
+"a": 1,
+"z": 11,
+"who": [
+"100-19",
+"100-12",
+"100-16",
+"100-2",
+"100-21"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P31",
+"at": "T5.2000.075",
+"how": "order",
+"title": "Ahdia closes her door; nobody sees",
+"why": "D 12",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "D",
+"a": 12,
+"z": 12,
+"who": [
+"100-12"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P32",
+"at": "T5.2000.080",
+"how": "order",
+"title": "Ahdia on her floor texts \"u up?\"",
+"why": "R 1",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "R",
+"a": 1,
+"z": 1,
+"who": [
+"100-12"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "R",
+"a": 2,
+"z": 2,
+"who": [
+"100-66"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P36",
+"at": "T5.2000.080~2010.040",
+"how": "span",
+"title": "Leah bails Victor out; they walk a block holding hands",
+"why": "before or after the treatment is not set; M9 1 \"yesterday\" fits the next morning",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "S",
+"a": 1,
+"z": 6,
+"who": [
+"190-P3",
+"100-20",
+"100-21",
+"190-P4"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M9",
+"a": 2,
+"z": 2,
+"who": [
+"100-16",
+"100-20"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P33",
+"at": "T5.2000.090",
+"how": "order",
+"title": "Ryu gives her the CR-7",
+"why": "R 2 \"Same night\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "R",
+"a": 2,
+"z": 6,
+"who": [
+"100-66",
+"100-12"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M8",
+"a": 5,
+"z": 6,
+"who": [
+"100-66",
+"100-2"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P34",
+"at": "T5.2010.010",
+"how": "order",
+"title": "Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift",
+"why": "R 7: night goes to morning",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "R",
+"a": 7,
+"z": 9,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P37",
+"at": "T5.2010.020",
+"how": "order",
+"title": "Ben walks the room and tells Bourn where it is weak",
+"why": "C 1 to 4; before Ryu arrives",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "C",
+"a": 1,
+"z": 4,
+"who": [
+"100-16",
+"100-P11",
+"100-55"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "N",
+"a": 4,
+"z": 4,
+"who": [
+"100-P6",
+"100-55"
+],
+"prop": true
+},
+{
+"k": "m",
+"b": 2,
+"c": "A",
+"a": 4,
+"z": 4,
+"who": [],
+"prop": true
+}
+]
+},
+{
+"code": "920-P43",
+"at": "T5.2010.021~2010.060",
+"how": "span",
+"title": "A guard is put on the lighting rig",
+"why": "H 6: none there an hour ago",
+"by": [],
+"seen": [
+{
+"k": "m",
+"b": 2,
+"c": "H",
+"a": 6,
+"z": 6,
+"who": [],
+"prop": true
+}
+]
+},
+{
+"code": "920-P35",
+"at": "T5.2010.030",
+"how": "order",
+"title": "Ahdia drops Ryu in a service corridor and does not go home",
+"why": "R 10",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "R",
+"a": 10,
+"z": 10,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "C",
+"a": 5,
+"z": 5,
+"who": [
+"100-66",
+"100-55"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P39",
+"at": "T5.2010.040",
+"how": "order",
+"title": "Ryu comes through the wrong door; Bourn goes to Geneva",
+"why": "C 5 and 6",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "C",
+"a": 5,
+"z": 6,
+"who": [
+"100-66",
+"100-16",
+"100-55"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P40",
+"at": "T5.2010.050",
+"how": "order",
+"title": "Geneva and Bourn in the dressing room",
+"why": "N 4 \"an hour ago\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "N",
+"a": 1,
+"z": 8,
+"who": [
+"100-P6",
+"100-55",
+"100-P12",
+"190-P5"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P42",
+"at": "T5.2010.060",
+"how": "order",
+"title": "Geneva's speech, up to the turn toward the wings",
+"why": "H 1 to 7",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "H",
+"a": 1,
+"z": 7,
+"who": [
+"100-P6",
+"190-P6",
+"100-16",
+"100-66",
+"100-12",
+"100-55"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P44",
+"at": "T5.2010.070",
+"how": "order",
+"title": "Geneva is shot, the first time; undone by the rewind",
+"why": "H 8 to 10. Undone: only Ahdia keeps it",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "H",
+"a": 8,
+"z": 10,
+"who": [
+"100-12"
+],
+"prop": true
+},
+{
+"k": "s",
+"b": 2,
+"c": "W",
+"a": 1,
+"z": 1,
+"who": [
+"100-12"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M8",
+"a": 6,
+"z": 6,
+"who": [
+"100-66",
+"100-2"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P45",
+"at": "T5.2010.080",
+"how": "order",
+"title": "Ahdia turns the hall back and has nothing left",
+"why": "W 2 to 4",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "W",
+"a": 2,
+"z": 4,
+"who": [
+"100-12",
+"100-66"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M8",
+"a": 6,
+"z": 6,
+"who": [
+"100-66",
+"100-2"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M9",
+"a": 4,
+"z": 4,
+"who": [
+"100-2",
+"100-16",
+"100-19",
+"100-21",
+"100-20"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P46",
+"at": "T5.2010.090",
+"how": "order",
+"title": "She runs for the stage; Ben turns to the noise",
+"why": "W 5 to 7. The same seconds as the end of the speech, lived again",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "W",
+"a": 5,
+"z": 7,
+"who": [
+"100-12",
+"100-16",
+"100-P6"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P22",
+"at": "T5.2010.095",
+"how": "ruled",
+"title": "Ours: Diana lets Geneva die and stops Ahdia from going back",
+"why": "",
+"by": [
+"TM-0009"
+],
+"seen": []
+},
+{
+"code": "920-P47",
+"at": "T5.2010.100",
+"how": "order",
+"title": "Geneva is shot, and this time it holds",
+"why": "W 8 and 9",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "W",
+"a": 8,
+"z": 9,
+"who": [
+"100-P6",
+"100-12",
+"190-P6",
+"100-16",
+"100-55",
+"100-66"
+],
+"prop": true
+},
+{
+"k": "r",
+"b": 2,
+"c": "M8",
+"a": 1,
+"z": 1,
+"who": [
+"100-21",
+"190-P8"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M8",
+"a": 8,
+"z": 8,
+"who": [
+"100-16",
+"100-P17"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M9",
+"a": 3,
+"z": 3,
+"who": [
+"100-16",
+"100-20",
+"100-P10"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M10",
+"a": 3,
+"z": 4,
+"who": [
+"100-55",
+"100-2",
+"100-19"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M11",
+"a": 2,
+"z": 3,
+"who": [
+"100-2",
+"100-22",
+"100-19"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M11",
+"a": 6,
+"z": 7,
+"who": [
+"100-2",
+"100-16",
+"100-19",
+"100-21",
+"100-20"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P49",
+"at": "T5.2010.100",
+"how": "order",
+"title": "The shooter's view goes out; nobody climbs down",
+"why": "A 5 \"a moment earlier\": the same moment as the shot",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "A",
+"a": 5,
+"z": 5,
+"who": [
+"100-P7"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P48",
+"at": "T5.2010.110",
+"how": "order",
+"title": "The stampede; Ben calls a sniper; the rig is empty",
+"why": "A 1 to 4",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "A",
+"a": 1,
+"z": 4,
+"who": [
+"190-P6",
+"100-16",
+"100-P11",
+"100-P14"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M8",
+"a": 8,
+"z": 8,
+"who": [
+"100-16",
+"100-P17"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M11",
+"a": 6,
+"z": 6,
+"who": [
+"100-2",
+"100-16",
+"100-19",
+"100-21",
+"100-20"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P50",
+"at": "T5.2010.120",
+"how": "order",
+"title": "Bourn on her knees, then she gives Ben the order",
+"why": "A 6 and 7",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "A",
+"a": 6,
+"z": 7,
+"who": [
+"100-55",
+"190-P7"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P51",
+"at": "T5.2010.120",
+"how": "order",
+"title": "Ryu gets Ahdia out through a service corridor",
+"why": "A 8 and 9; meanwhile",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "A",
+"a": 8,
+"z": 9,
+"who": [
+"100-66",
+"100-12"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P10",
+"at": "T5.2010.130",
+"how": "order",
+"title": "Eidolon feeds; the hands at the window check the lock",
+"why": "T 9 and 10; B-0311: after the shooting",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "T",
+"a": 9,
+"z": 10,
+"who": [
+"195-8",
+"195-P4",
+"100-P5"
+],
+"prop": false
+}
+]
+},
+{
+"code": "920-P52",
+"at": "T5.2020.010",
+"how": "order",
+"title": "Fear at Leah's counter",
+"why": "M8 1 \"early\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M8",
+"a": 1,
+"z": 4,
+"who": [
+"100-21",
+"190-P8",
+"190-P9",
+"100-P15"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P53",
+"at": "T5.2020.020",
+"how": "order",
+"title": "Ryu explains to Ruth what the rewind cost",
+"why": "M8 5; Ryu in the same clothes",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M8",
+"a": 5,
+"z": 7,
+"who": [
+"100-66",
+"100-2"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M9",
+"a": 4,
+"z": 4,
+"who": [
+"100-2",
+"100-16",
+"100-19",
+"100-21",
+"100-20"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P54",
+"at": "T5.2020.030",
+"how": "order",
+"title": "A detective questions Ben and keeps him",
+"why": "M8 8",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M8",
+"a": 8,
+"z": 8,
+"who": [
+"100-P17",
+"100-16"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P55",
+"at": "T5.2020.040",
+"how": "order",
+"title": "Victor gets Ben out; Kain announces his run on the lobby TV",
+"why": "M9 1 \"yesterday\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M9",
+"a": 1,
+"z": 3,
+"who": [
+"100-20",
+"100-16",
+"100-P10"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P56",
+"at": "T5.2020.050",
+"how": "order",
+"title": "Ruth says they go back to doing it without a button; Ryu brings a badge",
+"why": "M9 4 to 7; the day is not stated",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M9",
+"a": 4,
+"z": 7,
+"who": [
+"100-2",
+"100-16",
+"100-20",
+"100-66",
+"100-19",
+"100-21"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P57",
+"at": "T5.2030.010",
+"how": "order",
+"title": "Bourn asks Ruth to look for whoever did it",
+"why": "M10 1 to 5",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M10",
+"a": 1,
+"z": 5,
+"who": [
+"100-2",
+"100-66",
+"100-19",
+"100-55"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P58",
+"at": "T5.2030.020",
+"how": "order",
+"title": "The chief takes the hall; Ruth and Tess see it on the screens",
+"why": "M10 6 and 7",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M10",
+"a": 6,
+"z": 7,
+"who": [
+"100-32",
+"100-23",
+"100-19",
+"100-2"
+],
+"prop": true
+},
+{
+"k": "r",
+"b": 2,
+"c": "M11",
+"a": 7,
+"z": 7,
+"who": [
+"100-2",
+"100-16",
+"100-19",
+"100-21",
+"100-20"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P59",
+"at": "T5.2040.010",
+"how": "order",
+"title": "Jericho explains that only the drones could do it",
+"why": "M11 1 to 5",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M11",
+"a": 1,
+"z": 5,
+"who": [
+"100-66",
+"100-22",
+"100-2",
+"100-19"
+],
+"prop": true
+},
+{
+"k": "t",
+"b": 2,
+"c": "M11",
+"a": 6,
+"z": 7,
+"who": [
+"100-2",
+"100-16",
+"100-19",
+"100-21",
+"100-20"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P60",
+"at": "T5.2040.020",
+"how": "order",
+"title": "That night nobody will say it to Tess",
+"why": "M11 6 \"night\"",
+"by": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M11",
+"a": 6,
+"z": 7,
+"who": [
+"100-2",
+"100-16",
+"100-19",
+"100-21",
+"100-20"
+],
+"prop": true
+}
+]
+},
+{
+"code": "920-P27",
+"at": "T5.2900.010",
+"how": "ruled",
+"title": "End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on",
+"why": "",
+"by": [
+"Y-0075"
+],
+"seen": []
+},
+{
+"code": "920-P62",
+"at": "T5.2900.030",
+"how": "ruled",
+"title": "End of Book 3: Ahdia tries to time travel and Prime knocks her down",
+"why": "",
+"by": [
+"Y-0077"
+],
+"seen": []
+},
+{
+"code": "920-P63",
+"at": "T5.3000.010",
+"how": "ruled",
+"title": "Book 4 opens on Prime standing over Ahdia",
+"why": "",
+"by": [
+"Y-0078"
+],
+"seen": []
+}
+],
+"names": {
+"100-23": [
+"Harding Kain",
+"CHR-KAIN"
+],
+"100-22": [
+"Dr. Jericho",
+"CHR-JERICHO"
+],
+"100-32": [
+"Chief John Whitford",
+"CHR-WHITFORD"
+],
+"100-80": [
+"The Intermediary (the woman on Kain's phone; the woman in the white coat)",
+"CHR-INTERMEDIARY"
+],
+"100-12": [
+"Ahdia Bacchus",
+"CHR-AHDIA"
+],
+"100-55": [
+"Director Harriet Bourn",
+"CHR-BOURN"
+],
+"100-56": [
+"Colonel Bentley Mack",
+"CHR-MACK"
+],
+"210-1": [
+"FAERIS drone (the unit that tracks Ahdia)",
+"ITM-FAERIS-DRONE"
+],
+"100-10": [
+"Faraz Bacchus",
+"CHR-FARAZ"
+],
+"100-1": [
+"Firas Bacchus",
+"CHR-FIRAS"
+],
+"100-11": [
+"Naima Bacchus",
+"CHR-NAIMA"
+],
+"100-66": [
+"Dr. Ryu Matsuda",
+"CHR-RYU"
+],
+"100-2": [
+"Ruth Carter",
+"CHR-RUTH"
+],
+"100-16": [
+"Ben Bukowski",
+"CHR-BEN"
+],
+"100-21": [
+"Leah Turner",
+"CHR-LEAH"
+],
+"100-19": [
+"Tess Whitford",
+"CHR-TESS"
+],
+"100-20": [
+"Victor Hernandez",
+"CHR-VICTOR"
+],
+"100-73": [
+"Reed, Kain's aide",
+"CHR-REED"
+],
+"100-6": [
+"Lead mugger",
+""
+],
+"100-7": [
+"Left mugger",
+""
+],
+"100-8": [
+"Right mugger",
+""
+],
+"100-5": [
+"The mugged woman",
+""
+],
+"190-7": [
+"Kain's men at the docks",
+""
+],
+"100-25": [
+"The warehouse guard with the handgun",
+""
+],
+"100-26": [
+"Kain's man who knocks Ruth out",
+""
+],
+"100-119": [
+"Edgar, enhanced officer",
+""
+],
+"100-120": [
+"Ogden, enhanced officer",
+""
+],
+"100-121": [
+"Orlansky, enhanced officer",
+""
+],
+"100-84": [
+"Philips, enhanced officer (the Tank at the docks)",
+"CHR-TANKS"
+],
+"100-27": [
+"Kain's man who hands him the pipe",
+""
+],
+"100-28": [
+"The thug who reaches the breakers",
+""
+],
+"100-29": [
+"The guard Gloom Girl flips",
+""
+],
+"100-30": [
+"First guard Battlea knocks out",
+""
+],
+"100-31": [
+"Second guard Battlea knocks out",
+""
+],
+"100-33": [
+"Driver-side officer at the minivan stop",
+""
+],
+"100-34": [
+"Passenger-side officer at the minivan stop",
+""
+],
+"100-36": [
+"The minivan driver's daughter",
+""
+],
+"100-35": [
+"The minivan driver",
+""
+],
+"100-37": [
+"Police helicopter megaphone voice",
+""
+],
+"190-11": [
+"Police at the construction site",
+""
+],
+"100-40": [
+"Officer Battlea double-kicks and uses as a shield",
+""
+],
+"100-39": [
+"Officer Battlea swings around",
+""
+],
+"190-10": [
+"Police on the bridge",
+""
+],
+"100-38": [
+"Megaphone voice on the bridge",
+""
+],
+"100-54": [
+"TV news anchor",
+""
+],
+"100-47": [
+"Lead SWAT officer on the roof",
+""
+],
+"190-12": [
+"SWAT team on the rooftop",
+""
+],
+"100-48": [
+"SWAT officer kicked to the next roof",
+""
+],
+"100-57": [
+"CADENS janitor",
+""
+],
+"210-5": [
+"AR-Ryu",
+"CHR-AR-RYU"
+],
+"100-68": [
+"The officer who aims at the kids",
+""
+],
+"190-20": [
+"Kids and organizers at the community center",
+""
+],
+"100-69": [
+"The officer whose rifle Victor folds",
+""
+],
+"100-70": [
+"The organizer who sprints for the exit",
+""
+],
+"100-71": [
+"Lead officer at the raid",
+""
+],
+"190-19": [
+"The five officers at the community center raid",
+""
+],
+"100-111": [
+"The woman in the bathrobe",
+""
+],
+"100-78": [
+"First vault guard",
+""
+],
+"100-79": [
+"Second vault guard",
+""
+],
+"210-7": [
+"The FAERIS unit in the test chamber",
+""
+],
+"190-27": [
+"Police and SWAT at the docks trap",
+""
+],
+"100-83": [
+"The officer the Tank throws",
+""
+],
+"195-4": [
+"The gull at the edge of the freeze",
+""
+],
+"210-6": [
+"The FAERIS drone at the docks extraction",
+""
+],
+"190-37": [
+"Mack's twenty operatives",
+""
+],
+"100-95": [
+"The man with the clipboard at the service door",
+""
+],
+"190-29": [
+"The four cooks",
+""
+],
+"100-96": [
+"The sous chef",
+""
+],
+"190-30": [
+"Caterers at the mansion",
+""
+],
+"190-31": [
+"Kain's mansion guards",
+""
+],
+"190-34": [
+"CADENS gallery console staff",
+""
+],
+"100-115": [
+"The technician who reports to Bourn",
+""
+],
+"190-33": [
+"The four enhanced officers",
+"THR-FOUR-OFFICERS-DEATHS"
+],
+"190-36": [
+"Civilians on Main Street",
+""
+],
+"100-125": [
+"The CADENS medic on Main Street",
+""
+],
+"195-8": [
+"Bellatrix",
+"CHR-BELLATRIX"
+],
+"100-129": [
+"The man in the gray uniform at the elevator",
+""
+],
+"190-40": [
+"Kain's aides",
+""
+],
+"100-128": [
+"The man with the bag in the corner store",
+""
+],
+"195-P1": [
+"The whole being Eidolon is torn from",
+""
+],
+"100-P5": [
+"The person awake at the window",
+""
+],
+"195-P3": [
+"The city's dogs",
+""
+],
+"195-P4": [
+"Eidolon",
+"CHR-EIDOLON"
+],
+"195-P2": [
+"The other colours, scattered when fear is torn out",
+""
+],
+"190-P1": [
+"The marchers",
+""
+],
+"100-P2": [
+"Leta Owolowo",
+"CHR-LETA"
+],
+"100-P1": [
+"Korede Owolowo",
+"CHR-KOREDE"
+],
+"100-P6": [
+"Geneva Windrow",
+"CHR-GENEVA"
+],
+"190-P6": [
+"The convention crowd",
+""
+],
+"190-P2": [
+"The riot police at the march",
+""
+],
+"100-P4": [
+"The riot cop kicked half a block",
+""
+],
+"190-P3": [
+"The marchers' families at the station",
+""
+],
+"190-P4": [
+"The people Victor meets in holding",
+""
+],
+"100-P11": [
+"The convention security lead",
+""
+],
+"100-P12": [
+"Geneva's staffer",
+""
+],
+"190-P5": [
+"Geneva's staff",
+""
+],
+"190-P8": [
+"The regulars at Leah's counter",
+""
+],
+"100-P17": [
+"The detective who questions Ben",
+""
+],
+"100-P10": [
+"The desk sergeant",
+""
+],
+"100-P7": [
+"The shooter, no face shown",
+""
+],
+"100-P14": [
+"The guard put on the lighting rig",
+""
+],
+"190-P7": [
+"The medics in the hall",
+""
+],
+"190-P9": [
+"The two cops who order from Leah every morning",
+""
+],
+"100-P15": [
+"The kid with the backpack",
+""
+]
+}
+}

@@ -8,6 +8,6 @@ Props, weapons: blunt and improvised.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 313-1.1.04.610.001 | 4:48 | Firas blocks it with his hand |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 313-1.1.04.610.001 | 4:48 | Firas blocks it with his hand |  | T5.1110.020 |

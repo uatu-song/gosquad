@@ -8,6 +8,6 @@ Story: real-world references (films, games, brands, songs, people).
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 740-81.1.15.610.001 | 15:245 |  | Batman |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 740-81.1.15.610.001 | 15:245 |  | Batman | T5.1140.080 |

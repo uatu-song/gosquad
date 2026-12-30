@@ -9,12 +9,12 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 ## 600 Acts
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-24.1.05.600.001 | 5:36 | from a trapdoor |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-24.1.05.600.001 | 5:36 | from a trapdoor |  | T5.1110.030 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 100-24.1.05.610.001 | 5:36 | shoots him | The trapdoor man's shotgun |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 100-24.1.05.610.001 | 5:36 | shoots him | The trapdoor man's shotgun | T5.1110.030 |

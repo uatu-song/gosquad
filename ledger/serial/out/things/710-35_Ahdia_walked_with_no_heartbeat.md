@@ -9,13 +9,13 @@ Story: setups and payoffs.
 
 ## 630 Setup planted
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-35.1.13.630.001 | 13:99 | "the dying girl stood up" |  |
-| 710-35.1.13.630.002 | 13:105 | "heart rate zero" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-35.1.13.630.001 | 13:99 | "the dying girl stood up" |  | T5.1140.030 |
+| 710-35.1.13.630.002 | 13:105 | "heart rate zero" |  | T5.1140.030 |
 
 ## 635 Setup returns
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 710-35.1.13.635.001 | 13:107 | "She had walked around clinically dead" |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 710-35.1.13.635.001 | 13:107 | "She had walked around clinically dead" |  | T5.1140.030 |

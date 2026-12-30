@@ -8,6 +8,6 @@ Abilities: trained skills.
 
 ## 300 Uses ability
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 620-10.1.10.300.001 | 10:26 | elbow, leg lock, arm bar | Tess Whitford, Hand to hand fighting |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 620-10.1.10.300.001 | 10:26 | elbow, leg lock, arm bar | Tess Whitford, Hand to hand fighting | T5.1130.080 |

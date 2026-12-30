@@ -9,10 +9,12 @@ Places: outside Caledonia.
 
 ## 110 Named
 
-21:209
+| Story time | Lines |
+|---|---|
+| T5.1510.110 | 21:209 |
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 460-11.1.21.610.001 | 21:209 |  |  |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 460-11.1.21.610.001 | 21:209 |  |  | T5.1510.110 |

@@ -27,6 +27,11 @@ for l in (l for f in sorted(glob.glob('register_b*.txt')) for l in open(f)):
     reg[a[0]]=dict(shelf=int(a[1]),name=a[2],old=a[3],al=[x for x in a[4].split('/') if x]);new.append(a[0])
 EX={'c_police':['riotpolice','puller','riotshields','riotbatons','webb','ball'],'c_patrol':['riotpolice','puller','webb'],'c_clones':['kainclones']}
 CLS=[(k,m+EX.get(k,[])) for k,m in CLS]
+D2,E2,M2=timeline.load(H+'/timeline/b2.txt',reg,bad,old=EV);D3,E3=timeline.load(H+'/timeline/ruled.txt',reg,bad)   # events, in story order
+BY=collections.defaultdict(list)
+for e in E3:
+    for i in e['by']:BY[i].append(e)
+AT2={};TELL2=collections.defaultdict(list)
 NOMATCH={k for k,_ in CLS}-{'c_police','c_triomf','c_brute','c_tank','c_swat'}
 pat={k:re.compile(r"(?<![\w-])(?:"+'|'.join(alt(x) for x in v['al']+extra.get(k,[]))+r")(?!\w)") for k,v in reg.items() if (v['al'] or k in extra) and k not in NOMATCH}
 by={c:k for k,v in reg.items() for c in v['old'].split()}
@@ -112,6 +117,7 @@ if N in BEATS:
         who=lambda a,b:list(dict.fromkeys(r[3] for r in rows if r[0][0]!=1 and r[0][1]==i and a<=r[0][2]<=b and CN[r[4]] in(CN[CON['act']],CN[CON['able']],CN[CON['say']],CN[CON['body']]) and reg[r[3]]['shelf'] in(100,190,195,510)))
         cr,_=craft.read(f,reg,lambda n:ST[c,n],[] if INFO[c][0] else [s for d,s in ST if d==c],bad,c,who)
         rows+=[(*place(c,n),k,co,t,list(w)) for n,k,co,t,w in cr]
+    if N==2:timeline.attach_shots(E2+M2,want,rows,reg,place,CN,CON,bad,AT2,TELL2)
     nb=sum(not INFO[c][0] for c,_ in seen);npr=len(seen)-nb
 # rulings
 J=lambda f:[json.loads(l) for l in open('../'+f+'.jsonl') if l.strip()]
@@ -126,6 +132,7 @@ def codes(r):
 def match(t):
     t=norm(t);u=re.sub(r'Ahdia[- ]Prime',' ',t)
     return [k for k,p in pat.items() if p.search(u if k=='ahdia' else t)]
+def evs(id):return [e['key'] for e in BY[id]]
 def gather(N):
     """rulings of book N. Rulings for the whole series are numbered once, with Book 2, where they were first coded."""
     gone=[];pend=[];rul=[];other=0;ids=set();mov=0
@@ -142,7 +149,7 @@ def gather(N):
         if not ch:
             c=[int(x['chapter']) for x in cat[r['id']] if str(x.get('code','')).startswith(f'CH-{N}-') and str(x.get('chapter')).isdigit()]
             ch=c[0] if c else 0
-        ks=[key(c) for x in cat[r['id']] for c in codes(x)]+([key(r['code'])] if r['code'].startswith('CHR-') else [])+match(f"{r['value']} {r['field']}")
+        ks=[key(c) for x in cat[r['id']] for c in codes(x)]+([key(r['code'])] if r['code'].startswith('CHR-') else [])+match(f"{r['value']} {r['field']}")+evs(r['id'])
         rul.append((r['id'],ch,scope,str(r['value']),ks,r.get('amended_by'),lb))
     for r in own:
         b,lb=bookof(r['id'],r.get('book'))
@@ -151,7 +158,7 @@ def gather(N):
         v=str(r.get('value') or r.get('note') or r.get('how') or r.get('title') or '')
         if r.get('superseded_by'):gone.append(dict(r,value=v));continue
         if r.get('secret'):v=f"{r.get('who')}: {r.get('state','')}. {v}"
-        rul.append((r['id'],0,f'Book {N}' if b==str(N) else 'series',v,[key(c) for c in codes(r)]+match(v),r.get('amended_by'),lb))
+        rul.append((r['id'],0,f'Book {N}' if b==str(N) else 'series',v,[key(c) for c in codes(r)]+match(v)+evs(r['id']),r.get('amended_by'),lb))
     return rul,gone,pend,other,ids
 rul,gone,pend,other,ids=gather(N)
 # rulings filed elsewhere that name this book, or have a category row under it. Listed, never numbered here.
@@ -184,14 +191,16 @@ numreg.assign(reg,list(dict.fromkeys([r[3] for r in rows]+[k for x in near for k
 O=f'{H}/out_book{N}';os.makedirs(O+'/things',exist_ok=True)
 for f in glob.glob(O+'/things/*'):os.remove(f)
 sr=collections.Counter();per=collections.defaultdict(list)
-HD='code\tthing\tconcept\tsource\twhat\twith\n'
+HD='code\tthing\tconcept\tsource\twhat\twith\tstory time\ttells of\n'
+at2=lambda o,ref:', '.join(dict.fromkeys(e['at'] for e in BY[ref.split(',')[0]])) if o[0]==1 else AT2[ORD[o[1]],o[2]]['at'] if o[0]!=1 and (ORD[o[1]],o[2]) in AT2 else ''
+tl2=lambda o:'' if o[0]==1 else ', '.join(f"{e['at']} ({code(e['key'])})" for e in TELL2.get((ORD[o[1]],o[2]),[]))
 nr=[0,0]
 with open(O+(f'/BOOK_{N}_BEATS_AND_RULINGS.tsv' if N in BEATS else f'/BOOK_{N}_RULINGS.tsv'),'w') as f,(open(O+f'/BOOK_{N}_PROPOSED.tsv','w') if N in BEATS else io.StringIO()) as g:
     f.write(HD);g.write(HD)
     for o,slot,ref,k,co,t,w in rows:
         p=o[0]==2;sr[k,co,p]+=1;c=f'{code(k)}.{N}.{slot}.{co}.{sr[k,co,p]:03d}';nr[p]+=1
         t=re.sub(r'\s+',' ',t);ws=', '.join(reg[x]['name'] for x in w)
-        (g if p else f).write('\t'.join([c,reg[k]['name'],CN[co],ref,t,ws])+'\n');per[k].append((c,co,ref,t,ws,p))
+        (g if p else f).write('\t'.join([c,reg[k]['name'],CN[co],ref,t,ws,at2(o,ref),tl2(o)])+'\n');per[k].append((c,co,ref,t,ws,p,at2(o,ref)))
 S=sorted(set(per)|{k for x in near for k in x[2]},key=NK)
 for k in S:
     t=[f"# {code(k)} {reg[k]['name']}: Book {N} so far",'','Beats and rulings, not finished pages.' if N in BEATS else 'Rulings only. No pages and no beats of this book exist, so nothing here is a page count.','']
@@ -217,5 +226,12 @@ if N not in BEATS:t+=['',f'## Every ruling filed under Book {N}','']+[f"- {x[0]}
 t+=['','## Rulings that name no one thing','','About method, tone or the book as a whole.','']+[f'- {i}: {v}' for i,v in nothing]+['','## Entries that only record beats being proposed, not counted','']+[f"- {r['id']}: {r['value']}" for r in pend]+['','## Replaced rulings, not counted','']+[f"- {r['id']}: {r['value']} (replaced by {r['superseded_by']})" for r in gone]
 open(O+f'/BOOK_{N}_COUNTS.md','w').write('\n'.join(t)+'\n')
 print('book',N,'named elsewhere',len(near),'| ratified shots',nb,'proposed beats',npr,'holding',nh,'proposed rows',nr[1],'proposed-only things',sum(1 for k in per if k not in firm),'rulings in force',len(rul),'replaced',len(gone),'proposal notes',len(pend),'other books',other,'rows',nr[0],'things',len(firm),'no thing',len(nothing))
+if N==2:
+    B1=collections.OrderedDict((e['key'],dict(e,all=[(k,1,c,a,z,w,False) for k,c,a,z,w in e['say']])) for e in EV)
+    for e in M2:B1[e['key']]['all']+=[(k,2,c,a,z,w,INFO[c][0]) for k,c,a,z,w in e['say'] if c in INFO]
+    ev=[(e,1,DAYS) for e in B1.values()]+[(dict(e,all=[(k,2,c,a,z,w,INFO[c][0]) for k,c,a,z,w in e['say']]),2,D2) for e in E2]+[(dict(e,all=[]),2,D2) for e in E3]
+    numreg.assign(reg,[e['key'] for e in E3],bad,P=True)
+    n,J=timeline.series(H+'/out_timeline',[x[0] for x in ev] and ev,reg,code,CN,lambda c:'chapter '+c+' shot' if c.isdigit() else INFO[c][1])
+    print('events placed',len(J),dict(n))
 for b in bad:print('!',b)
 sys.exit(1 if bad else 0)

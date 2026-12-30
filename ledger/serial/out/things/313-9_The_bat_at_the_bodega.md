@@ -8,6 +8,6 @@ Props, weapons: blunt and improvised.
 
 ## 610 Used
 
-| Code | Line | What | With |
-|---|---|---|---|
-| 313-9.1.21.610.001 | 21:125 |  | Rodriguez's Bodega, Morrison Street, The man with the bat at the bodega |
+| Code | Line | What | With | Story time |
+|---|---|---|---|---|
+| 313-9.1.21.610.001 | 21:125 |  | Rodriguez's Bodega, Morrison Street, The man with the bat at the bodega | T5.1510.100 |
