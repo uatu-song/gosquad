@@ -1806,3 +1806,19 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Approved by Joe (worded by Claude): at move 24 the enemy does not take the win because they simply cannot see it. No new drone power: they do not know who the squad are or where they live, so Ruth is beaten somewhere they cannot find, as a woman they have never seen unmasked. It stacks with B-0528 (blind to how close they are, the SecDef and Whitford make their own move instead of backing Kain). SETUP: the secret identity is what saves them at 24. PAYOFF: it is exactly what Ruth asks them to give up at the unmasking (B-0491).
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-RUTH; amends B-0528
+
+## 2026-12-30: Idea: part of Ahdia's part is bringing the squad different clothes to wear (B-0530)
+
+**Joe, verbatim:** "Can part of Adia's part in it to bring them different clothes to wear?"
+
+**Ruled:** Joe's idea, asked as a question (holding): part of Ahdia's part in the climax is to bring the squad different clothes to wear, so they are not in the suits when they unmask. Where it sits and what the clothes are is not set.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0491
+
+## 2026-12-30: Joke: Ahdia says she has a change of outfits for them; they expect battle suits and get pajamas (B-0531)
+
+**Joe, verbatim:** "The funny part would be that she can say, I have costumes for you or something, like I have a change of outfits for you. And because it happened last book, it's like she brought them the battle suits, but actually she brought them like pajamas or something. That would be pretty funny, actually."
+
+**Ruled:** The funny part: Ahdia says something like 'I have costumes for you' or 'I have a change of outfits for you'. SETUP: in Book 1 she brought them the battle suits, so they (and the reader) expect suits again. PAYOFF: what she has actually brought is pajamas or something like it. Wording is Joe's 'or something'; not written as a line yet.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0530
