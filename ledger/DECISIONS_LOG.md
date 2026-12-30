@@ -1676,3 +1676,9 @@ Joe had asked, about the climax: "Use the eidolon offensive we  devised? For the
 **Joe, verbatim:** "Yes"
 
 **Coded:** BOOKS B-0220 (Firas's line), B-0221 (climax).
+
+## 2026-12-29 (evening): Question: another move for the ball
+
+**Joe, verbatim:** "Can we find another move for the ball?"
+
+A question, no row. The ball was placed at 23 (B-0161/0163). Claude offered 20 (ball) with 23 as the click when notes are compared, plus 15 and 24 as alternatives.
