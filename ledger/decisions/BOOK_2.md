@@ -641,3 +641,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there).
 
 **Filed:** book-level
+
+## 2026-12-30: Move 9: the broadcast is Bourn getting Ruth's attention (B-0370)
+
+**Joe, verbatim:** "And it's Bourn to get her attention"
+
+**Ruled:** The news broadcast about Windrow's death that Ruth hears from the Academy office is Bourn's doing, to get her attention.
+
+**Filed:** ARCS:CHR-BOURN; amends B-0369
