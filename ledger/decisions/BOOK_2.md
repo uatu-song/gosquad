@@ -1758,3 +1758,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** SETUP work to do when it is time (not now): seed two running background threads through Book 2's beats. (1) SETUP: dictators going missing. PAYOFF: Ruth finds Ahdia asleep with the island show on (ending). (2) SETUP: the ongoing Webb trial. PAYOFF: the ruling that he is not indicted breaks during the march (B-0522).
 
 **Filed:** book-level; amends B-0522
+
+## 2026-12-30: The Carl Tucker Show can reappear in Book 2 (B-0524)
+
+**Joe, verbatim:** "Book 1 starts with the Carl Tucker Show. That show can make a reappearance."
+
+**Ruled:** Book 1 starts with the Carl Tucker Show. That show can make a reappearance in Book 2, as the vehicle for seeding the missing dictators and the ongoing Webb trial (B-0523). SETUP: Book 1's opening. PAYOFF: its return in Book 2. Where it appears is not placed.
+
+**Filed:** book-level; amends B-0523
