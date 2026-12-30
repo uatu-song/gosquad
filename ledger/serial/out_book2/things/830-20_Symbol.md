@@ -14,10 +14,19 @@ Beats and rulings, not finished pages.
 | 830-20.2.b00.650.006 | tearing 9 | Occurs | a shape with too many sides |  |
 | 830-20.2.b00.650.007 | tearing 10 | Occurs | checking the lock |  |
 
-## PROPOSED beats, not ratified, not in any total (3)
+## PROPOSED beats, not ratified, not in any total (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-20.2.p04.650.001 | PROPOSED treatment 6 | Occurs | takes her hand back before it gets there |  |
 | 830-20.2.p04.650.002 | PROPOSED treatment 6 | Occurs | his badge, which is always crooked |  |
 | 830-20.2.p00.650.003 | PROPOSED station 6 | Occurs | Two people with no masks on |  |
+| 830-20.2.p00.650.004 | PROPOSED backstage scene 7 | Occurs | She gives Bourn the crossed-out page |  |
+| 830-20.2.p00.650.005 | PROPOSED backstage scene 7 | Occurs | fixes Bourn's collar |  |
+| 830-20.2.p00.650.006 | PROPOSED backstage scene 8 | Occurs | the page in her hand |  |
+| 830-20.2.p00.650.007 | PROPOSED speech and shot 1 | Occurs | a folded page in her hand |  |
+| 830-20.2.p00.650.008 | PROPOSED speech and shot 5 | Occurs | Her hood has come down |  |
+| 830-20.2.p00.650.009 | PROPOSED hall afterward 1 | Occurs | A shoe is left behind |  |
+| 830-20.2.p00.650.010 | PROPOSED hall afterward 4 | Occurs | Dust in the beam |  |
+| 830-20.2.p00.650.011 | PROPOSED hall afterward 6 | Occurs | The crossed-out page |  |
+| 830-20.2.p00.650.012 | PROPOSED hall afterward 9 | Occurs | still recording the ceiling |  |

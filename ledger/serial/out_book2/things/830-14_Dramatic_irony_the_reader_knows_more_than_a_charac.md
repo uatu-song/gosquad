@@ -12,7 +12,7 @@ Beats and rulings, not finished pages.
 | 830-14.2.b02.650.004 | shot 2.5 | Occurs | at a speed nobody runs |  |
 | 830-14.2.b02.650.005 | shot 2.6 | Occurs | lands half a block away |  |
 
-## PROPOSED beats, not ratified, not in any total (4)
+## PROPOSED beats, not ratified, not in any total (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,3 +20,6 @@ Beats and rulings, not finished pages.
 | 830-14.2.p03.650.002 | PROPOSED debate 6 | Occurs | It is a lie, and Ruth takes it |  |
 | 830-14.2.p04.650.003 | PROPOSED treatment 9 | Occurs | Ahdia does not know that |  |
 | 830-14.2.p00.650.004 | PROPOSED convention 5 | Occurs | She knows exactly whose |  |
+| 830-14.2.p00.650.005 | PROPOSED speech and shot 1 | Occurs | Ben's eyes pass over that part of the room and keep going |  |
+| 830-14.2.p00.650.006 | PROPOSED rewind 3 | Occurs | Nobody knows |  |
+| 830-14.2.p00.650.007 | PROPOSED rewind 7 | Occurs | She does not find it |  |

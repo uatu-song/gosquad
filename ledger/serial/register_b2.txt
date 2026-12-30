@@ -79,7 +79,7 @@ ryulift|710|Ryu asks Ahdia for a lift||a lift/a ride
 convention|710|The convention and Geneva's speech||convention/speech before she is killed/her speech/Geneva's speech
 bengig|710|Ben's security job at the convention||moonlights
 genevabourn|710|Geneva and Bourn's scene before the speech||Geneva-Bourn/Geneva and Bourn's
-genevashot|710|Geneva's assassination|THR-GENEVA-ASSASSINATION|Geneva is shot/Geneva is assassinated
+genevashot|710|Geneva's assassination|THR-GENEVA-ASSASSINATION|Geneva is shot/Geneva is assassinated/the assassination/Geneva's assassination/Geneva getting killed/Geneva's death
 stolengear|710|Ahdia took CADENS gear at the end of Book 1||CADENS gear
 tearing|710|The tearing: Eidolon's origin||tearing/torn/prologue
 honey|720|Bourn has Ahdia looked after with CR-7, a badly kept secret||badly kept secret
@@ -87,3 +87,27 @@ imfine|720|Ahdia hides how bad she is||brave face/hiding deep pain
 haze|730|The haze of what the city feels||
 +victorleah||||romance/became a couple
 +narr||||third person omniscient/out of her head
+# added 2026-12-30 (B-0325 to B-0330 and the proposed beats for moves 5 to 7)
+staffer|100|Geneva's staffer||
+isaiahmother|100|Isaiah Bennett's mother||
+rigguard|100|The guard put on the lighting rig||
+shooter|100|The shooter, no face shown||the shooter
+hallcrowd|190|The convention crowd||
+genevastaff|190|Geneva's staff||
+hallmedics|190|The medics in the hall||
+dressingroom|410|Geneva's dressing room||
+hallstage|410|The convention hall: stage, aisle and wings||
+rig|410|The lighting rig and catwalk||
+venddinner|350|Geneva's vending-machine dinner||
+speechpages|330|Geneva's printed speech||
+crossedpage|330|The crossed-out page Bourn keeps||
+genevashoes|340|Geneva's shoes||
+genpodium|350|The convention podium||
+bourncollar|340|Bourn's collar and jacket||
+hallphone|330|The phone left recording on the hall floor||
+rewind|610|Rewinding time||rewinds time/rewind time/rewinds/the rewind
+bournfriend|710|Geneva and Bourn's friendship||personal, direct
+cadensfuture|710|Bourn's agency hangs on the election||
+sidelined|710|Ahdia's sidelining||sidelining begins
+shooterwho|720|Who shot Geneva: the reader isn't told||who did it/shooter's identity/shooter's side
+dronehint|720|The hint that FAERIS drones were used||drones were used

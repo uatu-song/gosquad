@@ -2,8 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## PROPOSED beats, not ratified, not in any total (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 230-10.2.p04.610.001 | PROPOSED treatment 4 | Used |  |  |
+| 230-10.2.p00.610.002 | PROPOSED hall afterward 8 | Used |  |  |

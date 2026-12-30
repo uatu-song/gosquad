@@ -18,8 +18,10 @@ Beats and rulings, not finished pages.
 | 810-11.2.r00.900.003 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Firas Bacchus, Exile Island |
 | 810-11.2.r00.900.004 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Firas Bacchus |
 
-## PROPOSED beats, not ratified, not in any total (1)
+## PROPOSED beats, not ratified, not in any total (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-11.2.p04.800.001 | PROPOSED treatment 1 | Theme | his death comes back before she reaches for her phone | Ahdia Bacchus |
+| 810-11.2.p00.800.002 | PROPOSED rewind 9 | Theme | stopped halfway | Ahdia Bacchus |
+| 810-11.2.p00.800.003 | PROPOSED hall afterward 6 | Theme | picks up the page | Director Harriet Bourn |

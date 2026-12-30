@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 820-1.2.b03.650.003 | shot 3.6 | Occurs | He laughs, agrees (Banter and teasing) | Firas Bacchus |
 | 820-1.2.b03.650.004 | shot 3.9 | Occurs | She posts it anyway (Comic irony, Self-deprecating) | Tess Whitford |
 
-## PROPOSED beats, not ratified, not in any total (12)
+## PROPOSED beats, not ratified, not in any total (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -27,3 +27,5 @@ Beats and rulings, not finished pages.
 | 820-1.2.p04.650.010 | PROPOSED treatment 9 | Occurs | So are you, Ryu (Banter and teasing, Deadpan and dry wit) | Ahdia Bacchus |
 | 820-1.2.p04.650.011 | PROPOSED treatment 9 | Occurs | Okay, so what, too far? (Banter and teasing, Awkwardness) | Dr. Ryu Matsuda |
 | 820-1.2.p00.650.012 | PROPOSED convention 4 | Occurs | She says it is a paycheck (Deadpan and dry wit) | Director Harriet Bourn |
+| 820-1.2.p00.650.013 | PROPOSED backstage scene 2 | Occurs | hands her half the dinner (Banter and teasing) | Geneva Windrow |
+| 820-1.2.p00.650.014 | PROPOSED backstage scene 5 | Occurs | a joke about how much Harriet worries (Banter and teasing) | Geneva Windrow |

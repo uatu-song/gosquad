@@ -1,5 +1,5 @@
 # Book 2, shots Joe ratified or had codified (BEATS_FEAR_RESPONSE.md). Beats, not pages. Theme tags are the Book 2 thread's readings.
-# Letters: T the tearing (ratified, chapter not set). D debate, R treatment, S station, C convention are PROPOSED: the heading in the beats file decides.
+# Letters: T the tearing (ratified, chapter not set). D debate, R treatment, S station, C convention, N backstage, H speech and shot, W rewind, A hall afterward are PROPOSED: the heading in the beats file decides.
 # Shots 2.4 to 2.7 don't say which squad member it is, so they are coded to the squad and to the Book 1 power that matches.
 1.1 korede,bathroom act talks himself up; korede feel trying not to be scared; bathroom use; clock when midday; korede,fearresponse theme trying not to be scared; korede,avoid theme talking himself up and it isn't working
 1.2 korede act bargains about not going; bathroom use; korede,avoid theme "It isn't his problem"
@@ -63,7 +63,7 @@ R.6 cr7 use the injection; ryu know has the number and doesn't ask; ruth use ask
 R.7 cr7 limit takes a few hours; ryu act stays, packs up, logs the dose; honey use; overseer use; bourn act wants her looked after; cadens know half knows it; ryu say lets slip what one costs; treatment use; clock when a few hours, night to morning
 R.8 ryu act calls in for extraction; operatives use Howitzer or Greyhound; operatives act can't get to him soon; bourn use at the convention center; overseer use a new reader learns she is Bourn; convcenter use; convention use; ryulift use; clock when tonight
 R.9 ryulift use; ryu say "Um Ahdia, can you give me a lift back to HQ?"; ahdia say "No."; ryu say "Why not? That Faeris drone is CADENS property technically."; ahdia say "So are you, Ryu."; ryu say "What about the convention center. Overseer can take me home."; drone use; cadenshq use; ahdiaryu use flirting; ahdia,ryu bond; stolengear use; ahdia know thinks CADENS will nab her; bourn know knows about the gear and let it happen; convcenter use; overseer use
-R.10 convcenter use a service corridor; ahdia,teleport able they are simply there; ryu act goes to find Overseer; ahdia act does not go yet; overseer use; ryulift use; convention use
+R.10 convcenter use a service corridor; ahdia,translocation able they are simply there; ryu act goes to find Overseer; ahdia act does not go yet; overseer use; ryulift use; convention use
 S.1 precinct use front desk; families act fill the room; leah,derbyboots wear laces still on; leah,bailmoney use counts out small bills; bailout use
 S.2 victor act sorts rides home; victor know the desk sergeant's name; desksergeant use; cellmates use three people; victor act sees her and stops; victor,leah bond; victorleah use; bailout use; victor,nofix theme already at work for people he met in the cell
 S.3 victor feel takes her coming as meaning something; leah say makes it an errand; leah fact she was not closest; victorleah use; leah,victor bond; leah,avoid theme makes it an errand
@@ -76,3 +76,39 @@ C.3 bourn act beside him before he notices; bourn act got him the job; bourn say
 C.4 ben say asks if it is a Go Squad thing; bourn say says it is a paycheck; ben feel likes that answer; bengig use; squad use; ben,bourn bond
 C.5 ryu act comes through the wrong door; ryu,ryubadge wear crooked; ben know reads him as lost staff; ben,ryu bond never met; ryu say says he got a ride; bourn know knows exactly whose; ryulift use; ahdia use; ryu,bourn bond
 C.6 bourn act checks the time and leaves them; genevadoor use; geneva use; genevabourn use the hand-off; convention use
+N.1 dressingroom use; geneva wear shoes off; venddinner use; geneva,speechpages use crosses out a page; geneva know knows the knock; crossedpage use; genevabourn use
+N.2 bourn act comes in as the Director; geneva say calls her Harriet, asks about something private; geneva,venddinner use hands her half; bourn say answers; geneva,bourn bond friends; bournfriend use first time in the book she is anyone's friend; genevabourn use; dressingroom use
+N.3 staffer act gives a time call; geneva know his name, his kid's name, the recital; staffer feel leaves taller; bourn act watches and says nothing; genevabourn use; geneva,worthy theme he leaves taller
+N.4 bourn say asks her to stay behind the podium; ben use the man she trusts; geneva say has never once stayed behind a podium; bourn,ben bond she trusts him; genpodium use; genevashot setup more ways in than the plan covers; genevabourn use; clock when an hour ago; geneva,bourn bond
+N.5 secdef use wants her agency gone; cadens use; elect use decides it; cadensfuture use; geneva say after November nobody touches it; geneva,bourn bond; genevabourn use; clock when after November
+N.6 geneva act went to see Isaiah's mother; isaiahmother use; isaiah use his name from the stage; isaiahkilling use; genevastaff act begged her not to; geneva,ordinary theme will say his name anyway; clock when fifteen minutes; genevabourn use; convention use the speech
+N.7 geneva,genevashoes wear puts them on; crossedpage use given to Bourn to hold; geneva act fixes her collar; bourncollar use; geneva,bourn bond; bourn fact never lets anyone near her; bournfriend use; genevabourn use; geneva act goes on
+N.8 bourn,crossedpage use; bourn act the Director again, walks fast to the wings; clock when one second; genevabourn use; dressingroom use
+H.1 hallstage use; geneva act walks out; hallcrowd act make the noise; ben act counts at his post; bengig use; bourn,crossedpage use; bourn use in the wings; ryu act tries to stay out of the way; ahdia act stands at the very back; ahdia,hoodie wear hood up; ben know doesn't notice her; convention use
+H.2 geneva act steps out from behind the podium; speechpages use left on it; genpodium use; bourn feel closes her eyes; genevashot setup out from behind the podium; hallstage use; convention use
+H.3 geneva say tells of the visit and says Isaiah's name; isaiah use; isaiahmother use; isaiahkilling use; convention use; clock when yesterday, fifteen minutes
+H.4 hallcrowd say the chant from the march; isaiah use; march use its chant; geneva act lets it run; convention use; hallcrowd,ordinary theme somebody answers it, then more; hallstage use
+H.5 ahdia act stays; ahdia feel hasn't noticed her hood is down; ahdia,hoodie wear come down; hallstage use the back; ahdia,hope theme no longer standing like someone about to leave; convention use
+H.6 ben act looks at the way in that worried him most; rigguard use on it now; ben feel lets his shoulders down; bengig use; rig use; genevashot setup the guard on the weak spot; clock when an hour ago
+H.7 geneva say doesn't have the answer, says what she will do anyway; geneva act turns to Harriet, smiling; geneva,bourn bond; bournfriend use; convention use; geneva,ordinary theme what she will do anyway; hallstage use
+H.8 genevashot use shown in full; geneva body shot, drops; genpodium use hit; speechpages use go up in the air; shooterwho use; hallstage use
+H.9 geneva body blood across the floor; speechpages use coming down; hallstage use; genevashot use
+H.10 hallcrowd act scream and break; genevashot use; hallstage use
+W.1 ahdia act stands still, hands up; hallcrowd act everyone moving; genevashot use; hallstage use the back
+W.2 ahdia able stops the crowd, then turns it back; timepower use; rewind use; geneva body rises into her turn; speechpages use lift off the floor; genevashot use undone; hallstage use
+W.3 geneva say a sentence already said; ahdia body down on one knee, grey, blood on her lip; ahdia,bodycost theme what the rewind took; powercost use; ryu act his head snaps round to her; ryu know that something is wrong with her; rewind use; timepower use; hallcrowd know nobody knows
+W.4 ahdia limit nothing left to stop time with; timepower limit nothing left; powercost use; ahdia,bodycost theme nothing left; clock when a hundred times
+W.5 ahdia act runs down the aisle shouting; ahdia limit the speed anyone runs; unpowered use; hallcrowd use on their feet; hallstage use; ahdia,avoid theme runs anyway
+W.6 ben act turns to the commotion; bengig use; ben know his eyes are off the stage; ahdia use the commotion; genevashot use
+W.7 geneva act looks for the voice, finds Harriet; geneva,bourn bond; bournfriend use; ahdia use unseen; hallstage use
+W.8 genevashot use the second time; geneva body the same drop; speechpages use; rewind use undone
+W.9 ahdia body goes down halfway along the aisle; hallcrowd act break around her; hallstage use; sidelined setup; ahdia,grief theme stopped halfway
+A.1 hallcrowd act climb over each other; hallcrowd,fearresponse theme ordinary fear, nothing helping it yet; eidolon setup nothing helping it along yet; isaiah use his name a minute ago; hallstage use; clock when a minute ago
+A.2 ben act goes against the crowd to shield her; ben fact trained for it; geneva body nothing left to shield; ben feel nothing left to do; genevashot use; bengig use; hallstage use; ben,fearresponse theme goes against the crowd
+A.3 ben say calls sniper and a direction; ben,tactics able; rig use; seclead act seals the doors; shooterwho use nobody went out; genevashot use
+A.4 rig use searched; rigguard act stands at the wrong door, unhurt; rigguard know saw nothing; shooterwho use no weapon, casing or person; genevashot use; clock when an hour ago; ben use the gap he flagged
+A.5 shooter act one held breath, the shot; shooter able simply not there any more; shooterwho use no face; dronehint use a low hum stops; rig use; geneva use seen from above; genevashot use; clock when a moment earlier
+A.6 bourn act both hands on her friend; hallmedics act take her hands away; bourn,crossedpage use inside her jacket; bourncollar use the jacket; geneva,bourn bond; bournfriend use; bourn,grief theme picks up the page; genevashot use; hallstage use
+A.7 bourn act the Director again; bourn know doesn't trust her own people; cadens use looked at one by one; bourn say gives the next order to Ben; bourn,ben bond she trusts him; rig use; dronehint use; bourn,secrets theme one face at a time
+A.8 ryu act gets her out the slow way; ryu know reads her number; ryu body fingers never start drumming; ahdia body can't walk out alone; translocation limit she can't take them anywhere; ryu,ryubadge use passes as staff; ryu,ahdia bond; ahdiaryu use; ahdia,bodycost theme her number; powercost use; biometrics use; sidelined use; convcenter use a service corridor
+A.9 hallphone use still recording, the counter climbing; hallstage use; hallphone,watched theme the counter is climbing

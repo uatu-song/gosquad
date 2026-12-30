@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 830-18.2.b03.650.003 | shot 3.10 | Occurs | Cut on the counter |  |
 | 830-18.2.b00.650.004 | tearing 10 | Occurs | the haze isn't clearing any more |  |
 
-## PROPOSED beats, not ratified, not in any total (4)
+## PROPOSED beats, not ratified, not in any total (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,3 +19,6 @@ Beats and rulings, not finished pages.
 | 830-18.2.p04.650.002 | PROPOSED treatment 10 | Occurs | She does not go yet |  |
 | 830-18.2.p00.650.003 | PROPOSED station 6 | Occurs | Then she needs it for her keys |  |
 | 830-18.2.p00.650.004 | PROPOSED convention 6 | Occurs | Hand-off |  |
+| 830-18.2.p00.650.005 | PROPOSED speech and shot 10 | Occurs | the hall breaks |  |
+| 830-18.2.p00.650.006 | PROPOSED rewind 9 | Occurs | she goes down among the legs |  |
+| 830-18.2.p00.650.007 | PROPOSED hall afterward 9 | Occurs | The counter on it is climbing |  |

@@ -138,7 +138,7 @@ There are no finished pages, so nothing in Book 2 is a page count. `build_b2.py`
 - `100-12.2.p03.600.004`: a PROPOSED beat (p03 = filed under chapter 3; p00 = place not set). Joe has not ratified it. Proposed beats are numbered apart from the ratified ones, sit in their own file (`BOOK_2_PROPOSED.tsv`), their own section on each thing's page and their own column in the lookup, and are in no other total. The heading in `BEATS_FEAR_RESPONSE.md` decides: when a section stops saying PROPOSED, its rows move over on the next build. No point of view is coded for them.
 - A ruling Joe gave as a maybe says "holding idea" in its source column.
 - Beats take the Setup planted, Setup returns and Pays off concepts straight from their tags; for Book 1 pages these come only from `setups.txt`.
-- `100-2.2.r00.900.014`: a ruling (concept 900; r00 = not tied to one chapter). Read live from the ledgers, so running it again takes in every new ruling. Last run on rulings through B-0327 (branch claude/project-thread-du8nhk at 935d7bc). Replaced rulings are listed but not counted.
+- `100-2.2.r00.900.014`: a ruling (concept 900; r00 = not tied to one chapter). Read live from the ledgers, so running it again takes in every new ruling. Last run on rulings through B-0330 (branch claude/project-thread-du8nhk at f4e8bd1). Replaced rulings are listed but not counted.
 - A person or thing new in Book 2 has a provisional number (P1, P2...). It gets its real number from the order of appearance on the finished pages.
 - `out_book2/BOOK_2_COUNTS.md` is the lookup; `out_book2/things/` has one document per thing.
 

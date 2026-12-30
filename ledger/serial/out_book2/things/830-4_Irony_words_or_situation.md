@@ -12,7 +12,7 @@ Beats and rulings, not finished pages.
 | 830-4.2.b03.650.004 | shot 3.9 | Occurs | It caught nothing but the dark and her own yell |  |
 | 830-4.2.b00.650.005 | tearing 5 | Occurs | there is nothing there |  |
 
-## PROPOSED beats, not ratified, not in any total (7)
+## PROPOSED beats, not ratified, not in any total (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,3 +23,11 @@ Beats and rulings, not finished pages.
 | 830-4.2.p04.650.005 | PROPOSED treatment 2 | Occurs | The text reads like a booty call |  |
 | 830-4.2.p00.650.006 | PROPOSED station 3 | Occurs | She was not closest |  |
 | 830-4.2.p00.650.007 | PROPOSED convention 2 | Occurs | The security lead treats him as a temp |  |
+| 830-4.2.p00.650.008 | PROPOSED backstage scene 2 | Occurs | is not allowed to stay that way |  |
+| 830-4.2.p00.650.009 | PROPOSED backstage scene 5 | Occurs | after November nobody touches it |  |
+| 830-4.2.p00.650.010 | PROPOSED speech and shot 4 | Occurs | in good clothes |  |
+| 830-4.2.p00.650.011 | PROPOSED speech and shot 6 | Occurs | He lets his shoulders down |  |
+| 830-4.2.p00.650.012 | PROPOSED rewind 6 | Occurs | because that is the job |  |
+| 830-4.2.p00.650.013 | PROPOSED hall afterward 1 | Occurs | chanting a man's name a minute ago |  |
+| 830-4.2.p00.650.014 | PROPOSED hall afterward 4 | Occurs | The guard who was put on it is standing at the wrong door |  |
+| 830-4.2.p00.650.015 | PROPOSED hall afterward 8 | Occurs | a guest who fainted |  |

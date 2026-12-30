@@ -11,9 +11,13 @@ Beats and rulings, not finished pages.
 | 830-13.2.b03.650.003 | shot 3.1 | Occurs | The view counter on Korede's phone becomes a view counter on another phone |  |
 | 830-13.2.b00.650.004 | tearing 10 | Occurs | Back to the same window |  |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-13.2.p03.650.001 | PROPOSED debate 9 | Occurs | we feed him to a black hole |  |
 | 830-13.2.p04.650.002 | PROPOSED treatment 1 | Occurs | I knew you were in there somewhere |  |
+| 830-13.2.p00.650.003 | PROPOSED backstage scene 6 | Occurs | say his name from that stage |  |
+| 830-13.2.p00.650.004 | PROPOSED speech and shot 4 | Occurs | The chant from the march |  |
+| 830-13.2.p00.650.005 | PROPOSED hall afterward 8 | Occurs | his fingers never start drumming |  |
+| 830-13.2.p00.650.006 | PROPOSED hall afterward 9 | Occurs | The counter on it is climbing |  |

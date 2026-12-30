@@ -59,7 +59,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.r03.900.021 | B-0301 | Ruled | The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum. | Ruth Carter, Isaiah Bennett, The squad's debate after the march |
 | 100-19.2.r03.900.022 | B-0307 | Ruled | The Book 1 recap in the debate, Joe's sequence after his edit: Ahdia's 'Previously, on Go Squad' line; Tess: 'Who are you explaining this to? We were all there.'; Ahdia answers: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' The line 'Somebody might've missed it.' is dropped. | Ahdia Bacchus, The Go Squad, The squad's debate after the march, The Book 1 recap joke |
 | 100-19.2.r00.900.023 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.024 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS |
+| 100-19.2.r00.900.024 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
 | 100-19.2.r00.900.025 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## PROPOSED beats, not ratified, not in any total (15)

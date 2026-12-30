@@ -12,3 +12,9 @@ Beats and rulings, not finished pages.
 | 810-3.2.b02.800.004 | shot 2.10 | Theme | a million views | Korede Owolowo |
 | 810-3.2.b03.800.005 | shot 3.9 | Theme | the first post | Tess Whitford |
 | 810-3.2.b03.800.006 | shot 3.10 | Theme | the first post | Tess Whitford |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-3.2.p00.800.001 | PROPOSED speech and shot 5 | Theme | no longer standing like someone about to leave | Ahdia Bacchus |

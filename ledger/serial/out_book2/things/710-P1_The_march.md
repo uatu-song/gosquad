@@ -28,9 +28,10 @@ Beats and rulings, not finished pages.
 | 710-P1.2.r01.900.012 | B-0299 | Ruled | During chapter 1 the marchers do a call and response: 'Say his name!' / 'Isaiah Bennett!' | Isaiah Bennett, The marchers |
 | 710-P1.2.r04.900.013 | B-0322 | Ruled | The convention does not have to be on the same night as the chapter 1 march. (Claude's assumption, to confirm: the treatment with Ryu moves to the convention day too, since the lift ties them together.) | Geneva Windrow, Dr. Ryu Matsuda, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P1.2.p03.610.001 | PROPOSED debate 4 | Used | kettled almost at once |  |
 | 710-P1.2.p03.610.002 | PROPOSED debate 6 | Used | the chant |  |
+| 710-P1.2.p00.610.003 | PROPOSED speech and shot 4 | Used | its chant |  |

@@ -15,7 +15,7 @@ Beats and rulings, not finished pages.
 | 440-P1.2.r00.900.007 | LC-0012, series | Ruled | Book 2: Ahdia works from here and teleports to the team. | Ahdia Bacchus |
 | 440-P1.2.r00.900.008 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia's penthouse, Ahdia Bacchus |
 | 440-P1.2.r00.900.009 | I-0320 | Ruled | Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse. | Ahdia's penthouse |
-| 440-P1.2.r00.900.010 | T-0604 | Ruled | She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS |
+| 440-P1.2.r00.900.010 | T-0604 | Ruled | She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
 
 ## PROPOSED beats, not ratified, not in any total (2)
 

@@ -6,7 +6,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 460-P1.2.r00.900.001 | B-0013 | Ruled | Ahdia keeps working in secret while the Squad and the reader think she is down after Geneva's assassination; ends when Ruth finds her asleep with the Exile Island show on TV | Ruth Carter, Ahdia Bacchus, Geneva Windrow |
+| 460-P1.2.r00.900.001 | B-0013 | Ruled | Ahdia keeps working in secret while the Squad and the reader think she is down after Geneva's assassination; ends when Ruth finds her asleep with the Exile Island show on TV | Ruth Carter, Ahdia Bacchus, Geneva Windrow, Geneva's assassination |
 | 460-P1.2.r00.900.002 | B-0014 | Ruled | Exile Island reveal, before Ahdia wakes | Ahdia Bacchus |
 | 460-P1.2.r00.900.003 | B-0145 | Ruled | Book 2 carries background information about the strange disappearance of dictators, maybe only as passing news that someone switches off. | The disappearing dictators |
 | 460-P1.2.r00.900.004 | B-0146 | Ruled | The disappearances are dropped casually and dismissed by the characters (trending talk, a joke, a list of weird things). The more casual the better. A line that lumps them with the protests and the weather comes later, after several drops. |  |

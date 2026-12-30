@@ -12,8 +12,11 @@ Beats and rulings, not finished pages.
 | 810-1.2.b02.800.004 | shot 2.8 | Theme | the kettle breaks | The marchers |
 | 810-1.2.b02.800.005 | shot 2.9 | Theme | no credit taken | The Go Squad |
 
-## PROPOSED beats, not ratified, not in any total (1)
+## PROPOSED beats, not ratified, not in any total (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-1.2.p03.800.001 | PROPOSED debate 4 | Theme | whether they are helping | Ben Bukowski |
+| 810-1.2.p00.800.002 | PROPOSED backstage scene 6 | Theme | will say his name anyway | Geneva Windrow |
+| 810-1.2.p00.800.003 | PROPOSED speech and shot 4 | Theme | somebody answers it, then more | The convention crowd |
+| 810-1.2.p00.800.004 | PROPOSED speech and shot 7 | Theme | what she will do anyway | Geneva Windrow |

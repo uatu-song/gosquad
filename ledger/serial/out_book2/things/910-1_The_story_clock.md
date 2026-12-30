@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 910-1.2.b00.700.006 | tearing 1 | Time | night |  |
 | 910-1.2.b00.700.007 | tearing 3 | Time | 3 a.m. |  |
 
-## PROPOSED beats, not ratified, not in any total (9)
+## PROPOSED beats, not ratified, not in any total (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -27,3 +27,13 @@ Beats and rulings, not finished pages.
 | 910-1.2.p04.700.007 | PROPOSED treatment 8 | Time | tonight |  |
 | 910-1.2.p00.700.008 | PROPOSED station 5 | Time | the evening |  |
 | 910-1.2.p00.700.009 | PROPOSED convention 1 | Time | the next day |  |
+| 910-1.2.p00.700.010 | PROPOSED backstage scene 4 | Time | an hour ago |  |
+| 910-1.2.p00.700.011 | PROPOSED backstage scene 5 | Time | after November |  |
+| 910-1.2.p00.700.012 | PROPOSED backstage scene 6 | Time | fifteen minutes |  |
+| 910-1.2.p00.700.013 | PROPOSED backstage scene 8 | Time | one second |  |
+| 910-1.2.p00.700.014 | PROPOSED speech and shot 3 | Time | yesterday, fifteen minutes |  |
+| 910-1.2.p00.700.015 | PROPOSED speech and shot 6 | Time | an hour ago |  |
+| 910-1.2.p00.700.016 | PROPOSED rewind 4 | Time | a hundred times |  |
+| 910-1.2.p00.700.017 | PROPOSED hall afterward 1 | Time | a minute ago |  |
+| 910-1.2.p00.700.018 | PROPOSED hall afterward 4 | Time | an hour ago |  |
+| 910-1.2.p00.700.019 | PROPOSED hall afterward 5 | Time | a moment earlier |  |

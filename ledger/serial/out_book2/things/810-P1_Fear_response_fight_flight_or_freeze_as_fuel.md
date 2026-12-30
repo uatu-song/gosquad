@@ -24,3 +24,10 @@ Beats and rulings, not finished pages.
 | 810-P1.2.r00.900.002 | B-0190 | Ruled | Job: bring up Firas's training organically, with each squad member facing their fears; the flashbacks cannot be obviously about fear management. | Firas Bacchus |
 | 810-P1.2.r00.900.003 | B-0191 | Ruled | Firas's teaching on fear (Joe's wording, 'something like that'): fight, flight or freeze are all three usable as fuel. Planted early where it sounds like fortune-cookie nonsense; pays off when it becomes useful in the moment. | Firas Bacchus, Firas's line on fear |
 | 810-P1.2.r00.900.004 | B-0192 | Ruled | Working title for Book 2: Go Squad: Fear Response. | The Go Squad |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-P1.2.p00.800.001 | PROPOSED hall afterward 1 | Theme | ordinary fear, nothing helping it yet | The convention crowd |
+| 810-P1.2.p00.800.002 | PROPOSED hall afterward 2 | Theme | goes against the crowd | Ben Bukowski |

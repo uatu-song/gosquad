@@ -49,8 +49,8 @@ def key(c):
     return by[c]
 rows=[]   # order, slot, ref, key, concept, text, with. order[0]: 0 ratified shot, 1 ruling, 2 proposed beat
 # sections of the beats file: words in the heading, tag letter, name, chapter it is filed under (0 = not set)
-SECT=[('The debate (MOVE 2','D','debate',3),('The treatment','R','treatment',4),('Leah bails Victor out','S','station',0),('Move 3 and move 4','C','convention',0),('The tearing','T','tearing',0)]
-ORD=[str(i) for i in range(1,4)]+['D','R','S','C']+[str(i) for i in range(4,90)]+['T']
+SECT=[('The debate (MOVE 2','D','debate',3),('The treatment','R','treatment',4),('Leah bails Victor out','S','station',0),('Move 3 and move 4','C','convention',0),('Move 5: Geneva','N','backstage scene',0),('Move 6: the speech','H','speech and shot',0),('Move 7: Ahdia','W','rewind',0),('Move 6 and 7, the rest','A','hall afterward',0),('The tearing','T','tearing',0)]
+ORD=[str(i) for i in range(1,4)]+['D','R','S','C','N','H','W','A']+[str(i) for i in range(4,90)]+['T']
 want=[];ST={};INFO={};sec=None;head=''
 for l in open('../../5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md'):
     if l[0]=='#':
