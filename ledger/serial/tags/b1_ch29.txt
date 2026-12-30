@@ -100,7 +100,7 @@ say 155 -
 195 ahdia,grief theme; ahdia,firas bond
 # second pass: things on the line that the first pass left out
 25 ruthtac use
-119 penthouse use
+119 penthouse use behind one of the doors
 # third pass: small props, places and real-world references
 5 parksign use
 43 meter use; lightpole use

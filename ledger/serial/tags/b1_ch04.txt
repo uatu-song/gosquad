@@ -51,7 +51,7 @@
 54 overlookgang act surround them and demand a tax; overlookboss act does the talking; ruth feel frightened; firas act stands up to them; gangs fact terrorizing Caledonia; clock when the first date
 55 firas,fighting able uses their weight against them; ruth feel awed; firas look moves "like watching water move between rocks"
 56 ruth,winebottle use smashes one on the head; firas,ruth bond they fall in love; ruth act fights; firas,fighting able beats the gang in seconds; overlookgang act beaten
-57 ruth,firas bond inseparable since; ruth,armor1 use her idea; academy use; ruth,parkour able takes lessons; ruth,kravmaga,judo able learns; firas,kravmaga,judo able teaches after hours
+57 ruth,firas bond inseparable since; ruth,armor1 use her idea; academy use spoken of: her lessons there; ruth,parkour able takes lessons; ruth,kravmaga,judo able learns; firas,kravmaga,judo able teaches after hours
 58 ruth act joins patrols; academy fact a recruiting station; squad,ordinary theme; clock when some time later; squad act recruits
 59 squad fact organized from reliable traceurs, works in shifts; squad act named and formed; teamfirst theme
 60 squad,secretid use codenames; clock when four years; squad,secrets theme; firas act introduced them all

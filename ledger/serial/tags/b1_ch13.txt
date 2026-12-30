@@ -2,7 +2,7 @@
 1 ahdia,translocation limit feels like being taken apart, "Every atom she owned screamed"; ahdia,seed fact sits where her heart should be; ahdia fact TV references; seed act reads the correction calmly
 3 ahdia body vomits twice, on hands and knees; ahdia act reassembles on concrete
 5 ahdia act looks up; ahdia body weak
-7 acadroof use; acunit fact three grand to replace; ben act once tried a wall run on it; clock when moments after the tear; firas act mourned the cost at dinner; ahdiadead use; academy use
+7 acadroof use; acunit fact three grand to replace; ben act once tried a wall run on it; clock when moments after the tear; firas act mourned the cost at dinner; ahdiadead use; academy use the building under the roof they sit on
 9 bourn look silver-gray, past fifty-five, conference-room clothes; mack look military posture, civilian clothes; mack,coffeecups wear two cups; bourn fact past fifty-five
 11 bourn act apologizes for the translocation; translocation limit disorients everyone, never improves
 13 ahdia feel wry
@@ -14,7 +14,7 @@
 25 ahdia act presses
 27 cadens fact monitoring Kain before the warehouse; bourn,cadenswatch know; seed use bonded with Ahdia; ahdia,seed know bond; kain,watched use; clock when before the warehouse
 29 ahdia,firas bond asks for him; ahdia feel hurt by "Relevant"; ahdia,worthy theme
-31 bourn act says time resumed; firas use downstairs; bourn look nothing in her face moves; clock when time resumed after extraction; academy use
+31 bourn act says time resumed; firas use downstairs; bourn look nothing in her face moves; clock when time resumed after extraction; academy use spoken of: downstairs
 33 ahdia,firas bond his words circle; ahdia body stomach rolls; ahdia,avoid theme calls it translocation; depressed theme
 35 bourn act tells her to sit
 37 foldchair use appears from nowhere; ahdia,watched theme; ahdia feel exposed; cadens use knew she'd need a chair; ahdia body legs weak
@@ -104,7 +104,7 @@
 207 bourn act justifies it; choice theme
 209 ahdia act calls it a test
 211 bourn,watched theme "Everything is a test"
-213 ahdia feel keeps her face still; ahdia,watched theme; coffeecups use; penthouse use
+213 ahdia feel keeps her face still; ahdia,watched theme; coffeecups use; penthouse use spoken of
 215 mack act asks about the amplification
 217 ahdia,forceamp know found it with a dropped book; ahdia,forceamp able
 219 forceamp fact a tap becomes a battering ram
@@ -117,7 +117,7 @@
 233 ahdia feel stung
 235 bourn act wants reliability
 237 ahdia act asks the verdict
-239 bourn,ahdia bond credits her; ahdia,ordinary theme; timepower,bodycost theme life force spent; ahdia,worthy theme; timepower limit spends life force; penthouse use thirty-four flights
+239 bourn,ahdia bond credits her; ahdia,ordinary theme; timepower,bodycost theme life force spent; ahdia,worthy theme; timepower limit spends life force; penthouse use spoken of, thirty-four flights
 241 ahdia,worthy theme kind words have nowhere to land; ahdia act asks asset or threat
 243 bourn act leaves it to her
 245 playback use; drone use
@@ -175,7 +175,7 @@ not 9 confroom
 177 clock when six hours that felt like minutes
 203 clock when four seconds late
 239 clock when forty-eight hours against decades
-217 penthouse use
+217 penthouse use spoken of
 143 clock when how long inside
 1 filmsets use
 41 disastermovies use

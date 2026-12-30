@@ -156,7 +156,7 @@
 143 ahdiahelped use
 183 quietmachines use
 215 ahdiahelped use
-227 penthouse use
+227 penthouse use spoken of
 233 patientroom use
 235 ahdiahelped use
 243 hospital use

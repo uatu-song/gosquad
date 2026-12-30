@@ -23,7 +23,7 @@ say 157 robewoman
 25 squad,stealth able silent; mansionguards act give themselves away by noise; firas fact four years of "do it again, softer"; clock when four years; housecams use
 27 ben,leah,formation able slings her across the room; leah look crosses in one piece of movement; derby use; leah,parkour able
 29 leah,fighting able heel to the sternum; farguard body hits the wall
-31 ben,victor,formation able back to back; academy use drilled there
+31 ben,victor,formation able back to back; academy use remembered: the gym where they drilled it
 33 tess feel cold under the pride; laptops3 use; ruth use
 35 kain feel not frightened, wants to buy it; tess,whitford bond compares him to her father; kain fact sees people as equipment; kain look chin up; housecams use
 37 smoke3 limit buys a minute; clock when a minute
@@ -115,14 +115,14 @@ say 157 robewoman
 45 mansionguns,armrests use
 47 desk use
 51 laptops3,mansionguns use
-55 academy use
+55 academy use remembered: the gym where Firas built it
 87 knife2,chandelier use
 89 knife2,desk use
 93 desk use
 95 kainchair use
 107 mansionguns use
 177 ccpd use
-185 wetarmor wear; academy use
+185 wetarmor wear; academy use remembered: a gym
 # third pass: small props, places and real-world references
 5 moffglass use; mbalcony use; bookcases use
 15 milkcrate use

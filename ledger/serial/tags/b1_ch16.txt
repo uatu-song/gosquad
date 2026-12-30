@@ -2,7 +2,7 @@
 say 25 ryu
 say 31 ryu
 1 bunker look long elevator, bad chairs, no soundtrack; ahdia fact film references; clock when twelve-hour shifts; cadens fact on paper a government office building
-3 ahdia act watches the team for whole shifts; academyfeeds use four angles, night-vision green; clock when days blur; ahdia,watched theme now she is the watcher; academy use
+3 ahdia act watches the team for whole shifts; academyfeeds use four angles, night-vision green; clock when days blur; ahdia,watched theme now she is the watcher; academy use on the feeds
 5 seed fact cold, never warms; extempore fact another name; ahdiashot use old wound; ahdia feel stopped waiting for warmth
 7 ryu fact only one who can interface with FAERIS, neurodivergent; ryu,ryubadge wear reads FAERIS Operations; ryu look fingers drumming, crooked badge; ahdia,ryu bond her brain differs too; ryu,handling able
 9 raidpaper use; ccpd,instfail theme a raid on people who gather; commcenter fact in Old Caledonia; ruth,tactics able patrol where the police hunt; clock when a week, with a deadline; ahdia,deal act teach the squad triggers; squad act patrols nearby
@@ -22,7 +22,7 @@ say 31 ryu
 41 ben,leap able scatters the raid cops; commcenter use; raidguns use; clock when nights later, the raid; ben,fighting able; raidcops body scattered
 43 ahdia body a pull in her chest, grips the armrest; ahdia,bodycost theme
 47 leah act tries comics logic; foamblock use; leah feel hopeful
-49 leah,charge able; leah body elbow to the ear; ahdia,dilation able answers before deciding; dummy use thrown into a wall; leah look battle cry; academy use
+49 leah,charge able; leah body elbow to the ear; ahdia,dilation able answers before deciding; dummy use thrown into a wall; leah look battle cry; academy use on the feeds
 51 charge fact trigger: vocalization plus forward momentum; ryu,missionlog use
 53 leah,charge able shoulder first at freeway speed; raidcopkids,raidguns act aims at the kids; raidkids use; leah,ordinary use; raidcopkids body hit; ccpd,instfail theme
 55 ahdia body a vein at her temple; ahdia,bodycost theme
@@ -79,7 +79,6 @@ say 31 ryu
 15 academyfeeds use; bridge use
 47 academyfeeds,foamblock use
 49 dummy use
-67 academy use
 75 academyfeeds use; bridge use
 115 timepower use
 127 academyfeeds use; ahdiahelped use
@@ -96,7 +95,7 @@ say 31 ryu
 29 mats use
 43 bunkerchairs use the armrest creaks
 47 jeangrey use
-67 mats use the community center's own
+67 mats use the community center's own; commcenter use the raid
 77 bunkerscreens use
 79 mats use; climbwall use
 83 bench1 use the lead cop zip-tied to it
@@ -127,8 +126,8 @@ not 43 armrests
 1 cadenshq use
 17 cadenshq use
 7 cadenshq use
-15 academy use the room
-59 academy use the room
+15 academy use on the feeds, the room
+59 academy use on the feeds, the room
 161 squadpowers use
 141 squadpowers use
 101 clock when how much time she has

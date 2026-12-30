@@ -67,7 +67,7 @@
 137 ahdia body cries in an alley; playback use; ahdia feel alone; clock when after the ambush
 139 ahdia body ten minutes to stand, limped home, eight ibuprofen; clock when ten minutes; mack know
 141 bourn act adds she did it again; clock when the next day
-143 clock when the day after, midmorning; ahdia,timepower able; firas,victor body frozen; ahdia body stumbles, goes pale; ahdia,firas bond tongue out; academy use; playback use
+143 clock when the day after, midmorning; ahdia,timepower able; firas,victor body frozen; ahdia body stumbles, goes pale; ahdia,firas bond tongue out; academy use on playback; playback use
 145 ahdia feel drawn in
 147 ahdia,powercost know "it got colder"; ahdia body burning through her
 149 bourn act presses
@@ -77,7 +77,7 @@
 157 bourn,faeris use
 159 ahdia body permanent cellular depletion; timepower limit permanent depletion; faeris act reports
 161 ahdia feel hit by it
-163 ahdia,firas bond looks at him a long moment and leaves; ahdia,avoid theme walks away before he can turn; ahdia,timepower able; academy use
+163 ahdia,firas bond looks at him a long moment and leaves; ahdia,avoid theme walks away before he can turn; ahdia,timepower able; academy use on playback
 167 playback use goes dark; ahdia feel uneasy
 169 clock when two days ago; bourn act presses her; vault use; ahdia,avoid theme hid behind a foam obstacle
 171 ahdia feel defensive
@@ -107,7 +107,7 @@
 225 mack act asks for an answer
 227 ahdia act asks what if no
 229 bourn act states the cost; eighteen use; ahdia,nofix use; clock when eighteen months, give or take; choice theme
-231 ahdia,worthy theme never spent on herself; ahdia feel alone; ahdia fact lonely for years; penthouse use thirty-four flights; ahdia,squad bond; teamfirst theme; depressed theme
+231 ahdia,worthy theme never spent on herself; ahdia feel alone; ahdia fact lonely for years; penthouse use remembered, thirty-four flights; ahdia,squad bond; teamfirst theme; depressed theme
 233 ahdia,joincadens act "I'm in"
 235 drone use recording; ahdia,watched theme
 237 ahdia act sets conditions
@@ -201,7 +201,7 @@ not 61 pharmacy
 231 clock when for years in the apartment
 189 cadenshq use
 45 penthouse use
-139 penthouse use
+139 penthouse use spoken of
 67 leahapt use
 69 leahapt use
 79 rivers use

@@ -1,6 +1,6 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 24165. Things: 1485.
+Chapters coded: 31 of 31 (all). Rows: 24164. Things: 1485.
 
 ## By chapter
 
@@ -32,7 +32,7 @@ Chapters coded: 31 of 31 (all). Rows: 24165. Things: 1485.
 | 23 | 115 | 115 | 0 | 679 | 124 |
 | 24 | 84 | 84 | 0 | 411 | 127 |
 | 25 | 49 | 49 | 0 | 283 | 123 |
-| 26 | 98 | 98 | 0 | 478 | 300 |
+| 26 | 98 | 98 | 0 | 477 | 300 |
 | 27 | 28 | 28 | 0 | 212 | 128 |
 | 28 | 85 | 85 | 0 | 343 | 103 |
 | 29 | 98 | 98 | 0 | 320 | 95 |
@@ -591,7 +591,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 350-6 | The parents' excavation equipment | 2:80 |  |  |  |  | 2 |  |
 | 350-7 | Ahdia's alarm | 3:5 |  |  |  |  | 2 |  |
 | 350-8 | Ahdia's nightstand | 3:5 |  |  |  |  | 1 |  |
-| 350-9 | Ahdia's TV | 3:8 |  |  |  |  | 10 |  |
+| 350-9 | Ahdia's TV | 3:8 |  |  |  |  | 13 |  |
 | 350-10 | Ahdia's cigarettes | 3:8 | 3 |  |  |  | 4 |  |
 | 350-11 | The drinks at the restaurant bar | 3:20 |  |  |  |  | 1 |  |
 | 350-12 | The bloody elevator button | 3:25 |  |  |  |  | 2 |  |
@@ -619,7 +619,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 350-34 | The workbench at the construction site | 11:13 |  |  |  |  | 4 |  |
 | 350-35 | The Academy mats | 12:1 |  |  |  |  | 17 |  |
 | 350-36 | The plyo box | 12:5 | 3 |  |  |  | 3 |  |
-| 350-37 | The gym's wall TV | 12:11 | 1 |  |  |  | 5 |  |
+| 350-37 | The gym's wall TV | 12:11 | 1 |  |  |  | 2 |  |
 | 350-38 | The gym TV remote | 12:11 |  |  |  |  | 1 |  |
 | 350-39 | Firas's filing cabinet | 12:121 |  |  |  |  | 2 |  |
 | 350-40 | The blue foam vault | 12:135 | 5 |  |  |  | 7 |  |
@@ -710,7 +710,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 350-125 | Ahdia's smoke alarm | 26:31 |  |  |  |  | 1 |  |
 | 350-126 | Firas's go-bag | 26:155 |  |  |  |  | 1 |  |
 | 350-127 | Bourn's desk and chair | 30:29 |  |  |  |  | 9 |  |
-| 350-128 | The fireplace in the team's room | 30:125 |  |  |  |  | 1 |  |
+| 350-128 | The fireplace in Ahdia's penthouse | 30:125 |  |  |  |  | 1 |  |
 | 350-129 | The coffee table covered in gear | 30:125 |  |  |  |  | 7 |  |
 | 350-130 | The coil of line | 30:129 |  |  |  |  | 1 |  |
 | 350-131 | Ahdia's packed duffel | 30:193 |  |  |  |  | 3 |  |
@@ -775,7 +775,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 410-24 | Frederick Douglass Bridge | 10:51 | 2 |  |  |  |  | 20 |  |  |  |  |
 | 410-25 | The rooftop with the brick vestibule | 11:33 |  |  |  |  |  | 6 |  |  |  |  |
 | 410-26 | The Bean Post | 12:87 | 2 |  |  |  |  | 2 |  |  |  |  |
-| 410-27 | The community center, Old Caledonia | 14b:63 | 5 | 1 |  |  |  | 5 | 2 |  | 2 |  |
+| 410-27 | The community center, Old Caledonia | 14b:63 | 5 | 1 |  |  |  | 6 | 2 |  | 2 |  |
 | 410-28 | The fire stair where Ahdia carries Gloom Girl | 14b:81 |  |  |  |  |  | 4 |  |  |  |  |
 | 410-29 | The waterfront ambush site | 14b:111 | 1 |  |  |  |  | 2 |  |  |  |  |
 | 410-30 | The alley where Ahdia collapses | 14b:137 |  |  |  |  |  | 2 |  |  |  |  |
@@ -804,9 +804,9 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | Code | Name | First | 110 Named | 200 Fact | 210 Looks | 610 Used |
 |---|---|---|---|---|---|---|
 | 420-1 | The Bacchus family home | 2:9 |  | 3 |  | 1 |
-| 420-2 | Ahdia's penthouse | 3:6 | 9 | 5 | 2 | 30 |
+| 420-2 | Ahdia's penthouse | 3:6 | 9 | 5 | 3 | 34 |
 | 420-3 | Firas's apartment | 3:23 |  |  |  | 2 |
-| 420-4 | The penthouse elevator | 3:24 |  |  |  | 5 |
+| 420-4 | The penthouse elevator | 3:24 |  |  |  | 6 |
 | 420-5 | Ahdia's bathroom | 3:30 |  |  |  | 2 |
 | 420-6 | Ahdia's guest bedroom | 3:51 |  |  |  | 5 |
 | 420-7 | The stairwell of Ahdia's building | 13:163 |  |  |  | 9 |
@@ -817,13 +817,13 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 ## 430 Places: the Academy
 
-| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 610 Used |
-|---|---|---|---|---|---|---|
-| 430-1 | The parkour school (the Academy) | 1:26 | 10 | 4 | 1 | 39 |
-| 430-2 | Firas's office at the Academy | 12:5 |  |  |  | 3 |
-| 430-3 | The Academy climbing wall | 12:79 |  |  |  | 3 |
-| 430-4 | The Academy roof | 13:7 | 1 |  |  | 9 |
-| 430-5 | The room over the Academy office | 21:3 |  |  |  | 2 |
+| Code | Name | First | 110 Named | 200 Fact | 610 Used |
+|---|---|---|---|---|---|
+| 430-1 | The parkour school (the Academy) | 1:26 | 10 | 4 | 33 |
+| 430-2 | Firas's office at the Academy | 12:5 |  |  | 3 |
+| 430-3 | The Academy climbing wall | 12:79 |  |  | 3 |
+| 430-4 | The Academy roof | 13:7 | 1 |  | 9 |
+| 430-5 | The room over the Academy office | 21:3 |  |  | 2 |
 
 ## 440 Places: CADENS sites
 
@@ -842,7 +842,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 440-11 | CADENS training room | 15:275 | 2 |  | 1 | 3 |
 | 440-12 | Temporary Quarters 7 | 15:299 | 1 | 2 | 2 | 2 |
 | 440-13 | The surveillance bunker | 16:1 | 5 |  | 1 | 2 |
-| 440-14 | The elevator at CADENS | 16:1 |  |  |  | 3 |
+| 440-14 | The elevator at CADENS | 16:1 |  |  |  | 2 |
 | 440-15 | The observation window over Ahdia | 19:161 |  |  |  | 4 |
 | 440-16 | The main research lab | 19:177 | 1 |  | 1 | 5 |
 | 440-17 | The drone test chamber | 20:127 | 1 |  | 1 |  |

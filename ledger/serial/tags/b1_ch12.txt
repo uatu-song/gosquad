@@ -65,7 +65,7 @@ say 91 ruth,firas,tess,victor,leah
 123 firas,ahdiadead know believes she died
 125 ben,firas bond sorry
 127 firas,avoid theme "He outran it."; firas feel grief rising; firas,grief theme
-129 firas,ahdia bond calls her dead inside; firas feel one tear; ahdia fact raspberry freezes, gummy bears, TV all day; firas,grief,worthy theme "maybe it's for the best"; ahdia,avoid theme; penthouse use; depressed theme
+129 firas,ahdia bond calls her dead inside; firas feel one tear; ahdia fact raspberry freezes, gummy bears, TV all day; firas,grief,worthy theme "maybe it's for the best"; ahdia,avoid theme; penthouse use spoken of; depressed theme
 131 timepower use the tear stops
 133 ahdia,timepower able freezes the room; timepower fact everything stops, dust included; ruth look fixed mid-breath
 135 ahdia act stands up from behind the vault; vault use; ahdia look

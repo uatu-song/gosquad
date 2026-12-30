@@ -194,6 +194,9 @@ Joe's standing rule (2026-12-30): "Every beat structure that gets ratified requi
 - The tank at the docks is Philips (26:7).
 - "We killed them" (27:41) is given to Tess, because 28:3 names her. Other untagged shouts have no speaker.
 
+- The room in chapter 30 where the squad quits and starts again (30:125 to 30:193 and 30:285 to 30:319) is coded as Ahdia's penthouse. The page never names it; the elevator (30:129), the fireplace and Ruth's line about access to the penthouse (30:167) are why. It was first coded as the Academy by mistake and corrected on 2026-12-30.
+- "Used" on a place covers a place that is only remembered, spoken of or on playback as well as the one a scene is set in. For the Academy and the penthouse those rows now say so in the "what" column ("remembered", "spoken of", "on playback"). For other places many do not yet.
+
 ## What is judgment
 
 Names, quotes, line numbers and serials are checked by machine. Which theme a line carries, what

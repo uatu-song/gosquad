@@ -57,7 +57,7 @@ say 93 -
 # second pass: things on the line that the first pass left out
 9 firas body bandage under his shirt
 11 ben,leah use
-65 penthouse use
+65 penthouse use spoken of
 69 timepower use
 73 unpowered use
 # third pass: small props, places and real-world references

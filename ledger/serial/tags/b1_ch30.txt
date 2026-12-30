@@ -64,8 +64,8 @@ say 427 -
 117 ahdia act leaves without answering; ahdia look the smile she used on cashiers
 119 bourn act calls Ryu
 121 intercomvoice act
-125 carl act; tuckershow use; tuckershow fact official story is a gas leak; walltv use; squad body exhausted; academy look a fireplace nobody used; caledonia fact evacuated; nationalguard use; carl,fearsell theme; clock when a day and a half; ccpd use; squad,secretid use
-127 ruth act mutes it; walltv use; carl use
+125 carl act; tuckershow use; tuckershow fact official story is a gas leak; ahdiatv use; squad body exhausted; penthouse look a fireplace nobody used; caledonia fact evacuated; nationalguard use; carl,fearsell theme; clock when a day and a half; ccpd use; squad,secretid use
+127 ruth act mutes it; ahdiatv use; carl use
 129 radio look tape on the battery doors; cases4,casemen use taken back; radio use; clock when that morning
 131 cases4 use; victor feel wistful
 133 leah,victor bond teases
@@ -98,7 +98,7 @@ say 427 -
 187 ruth feel holds level
 189 ruth,squad bond "I can't lose any of you, too."; ruth,nofix theme; teamfirst theme
 191 ahdia act; ahdia,squad bond
-193 ahdia look coat, hands in pockets; duffel1 use; ahdia act arrives to stay; academy use
+193 ahdia look coat, hands in pockets; duffel1 use; ahdia act arrives to stay; penthouse use the doorway
 197 ryu act fixes his tie; ryu feel nervous; bournoffice use
 199 bourn act
 201 bourn act
@@ -142,7 +142,7 @@ say 427 -
 277 instfail theme; bourn act; warrant use someone above them pulls strings
 279 bourn,lateauth act squares the sheet
 281 bourn act; ahdia look a depressed girl with time powers, in her words; seed fact there are Seed-bearers to track; ahdia,worthy theme; depressed theme
-285 duffel1 use; squad,ahdia bond all talk at once; academy use
+285 duffel1 use; squad,ahdia bond all talk at once; penthouse use by the door
 287 ahdia,squad bond thanks them
 289 squad act saved her life; powersingularity use; clock when yesterday
 291 ahdia act tells them she went somewhere else; hallwaysaw use; bluefield use; squad act
@@ -154,7 +154,7 @@ say 427 -
 303 squad,ordinary theme "Because there's no one but us"; tess act
 305 squad,ruth bond wait on her
 307 ahdia,ruth bond "This doesn't work without you, boss"
-309 ruth feel weighing it; walltv use; ahdia,duffel1 use; hallwaysaw use
+309 ruth feel weighing it; ahdiatv use; ahdia,duffel1 use; hallwaysaw use
 311 ruth act
 313 ruth act
 315 victor,ahdia bond; victor body one good arm
@@ -251,7 +251,7 @@ say 427 -
 119 bournintercom use
 121 bournintercom use
 125 fireplace use; geartable use; chickenlittle use
-129 geartable use; coilline use; bunkerlift use
+129 geartable use; coilline use; elevator1 use the armored cases went down in it
 143 geartable use
 183 geartable use
 193 ahdia,ahdiacoat wear
@@ -310,12 +310,12 @@ not 125 c_guards
 219 cadenshq use
 361 cadenshq use
 229 cadenshalls use
-287 academy use the room
-319 academy use the room
+287 penthouse use the room
+319 penthouse use the room
 223 bournoffice use
 29 bournoffice use
-99 penthouse use
-293 penthouse use
+99 penthouse use spoken of
+293 penthouse use spoken of, as the couch she got off
 443 girlfile use thin, cheap, a line through it
 351 ruthlifted act an inch, maybe, then down
 115 transcend act

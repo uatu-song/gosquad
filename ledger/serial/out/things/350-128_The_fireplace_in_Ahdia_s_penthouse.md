@@ -1,4 +1,4 @@
-# 350-128 The fireplace in the team's room
+# 350-128 The fireplace in Ahdia's penthouse
 
 Props: personal and household.
 

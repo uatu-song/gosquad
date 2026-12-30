@@ -64,7 +64,7 @@ say 117 leah
 127 compiler act 47 interventions; squad fact 47 confirmed interventions in a month; clock when this month
 129 rodriguez,leah bond gives her coffee; nightcomm act; bodega use; squad,hope theme; leah,nofix use wouldn't take payment
 131 tess,secrets theme she'd have to write that post; squad,hope theme loved for a power they lost; unpowered use
-133 westside act wishes them safe; squad,watched theme; squad,hope theme; academy use
+133 westside act wishes them safe; squad,watched theme; squad,hope theme; academy use spoken of in a post
 135 tess,leah bond saves it for her; hiredcar use; clutchcam use
 137 tess act cues her
 139 leah feel bait

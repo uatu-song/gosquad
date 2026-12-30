@@ -897,7 +897,7 @@ forearmdev|250|The operative's forearm display||
 bourndesk|350|Bourn's desk and chair||
 bournintercom|250|Bourn's intercom||
 bournmonitor|250|Bourn's monitor||
-fireplace|350|The fireplace in the team's room||
+fireplace|350|The fireplace in Ahdia's penthouse||
 geartable|350|The coffee table covered in gear||
 coilline|350|The coil of line||
 ruthharness|340|Ruth's rebuilt harness||

@@ -102,7 +102,7 @@
 117 firascar use
 123 firascar use
 141 firascar use
-167 armor1 use; academy use
+167 armor1 use
 # third pass: small props, places and real-world references
 29 fireescape use; mainalley use
 31 padthai use; smokealarm use
@@ -145,8 +145,8 @@
 183 mainstreet use
 185 mainstreet use
 29 caledonia use
-45 academy use the room
-141 academy use the room
+45 academy use remembered: the room where he said it
+141 academy use remembered: the room where he said it
 69 timepower use
 71 kainsize use
 9 kainsize use
