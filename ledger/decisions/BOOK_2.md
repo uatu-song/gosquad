@@ -1702,3 +1702,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Confirmed by Joe: the TRIOMF Security garage is where Tess learns about the Kain clones (move 19, shots 5 to 8). The teleport change (B-0515) leaves that as it is.
 
 **Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-19; amends B-0515
+
+## 2026-12-30: The drone pulls Tess back to CADENS for Ruth, detects Eidolon, takes her home; the squad now has its recording (B-0517)
+
+**Joe, verbatim:** "The FAERIS teleports her away from the garage before Tess wants to leave because it's concerned about Ruth. Back to CADENS HQ but Ruth is already gone. Instead, FAERIS detects Eidolon and before Tess can be infected, it then teleports her home. This is how it's also learned and now they have a FAERIS recording and analysis of Eidolon for more information that the team learns about it."
+
+**Ruled:** The FAERIS teleports Tess away from the garage before she wants to leave, because it is concerned about Ruth. Back to CADENS HQ, but Ruth is already gone. There FAERIS detects Eidolon and, before Tess can be infected, teleports her home. SETUP: they now have a FAERIS recording and analysis of Eidolon. PAYOFF: this is how the team learns more about Eidolon (where is not placed). Replaces Claude's reading in B-0514 and B-0515 that the drone only moves on her order at the end of move 19.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-19, CHAPTERS:CH-2-20, MECHANICS:MEC-FAERIS-TELEPORT; amends B-0515
