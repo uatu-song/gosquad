@@ -1682,3 +1682,11 @@ Joe had asked, about the climax: "Use the eidolon offensive we  devised? For the
 **Joe, verbatim:** "Can we find another move for the ball?"
 
 A question, no row. The ball was placed at 23 (B-0161/0163). Claude offered 20 (ball) with 23 as the click when notes are compared, plus 15 and 24 as alternatives.
+
+## 2026-12-29 (evening): The ball moves to 15
+
+Claude offered three places for the policeman's ball: 20, 15 (the source Kain moves to safety beside the SecDef and Whitford; Tess does nothing on that move), 24.
+
+**Joe, verbatim:** "I think 15"
+
+**Coded:** BOOKS B-0222. Replaces the placement at 23 (B-0161/0163). Told to Joe: the invite and reconnaissance (19, 20; B-0203/0204) now fall after the ball, and Korede's last scene after the ball (B-0194) now falls before his move at 18; both need his word.
