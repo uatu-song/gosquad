@@ -705,3 +705,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** At some point inside CADENS, Bourn surprises Ruth as she leaves her behind in a room: "And tell Ms. Whitford I say hello." Ruth and Tess think they are being sneaky. Ruth is surprised at first, then says "I . . . will." Where in the move it sits is not set.
 
 **Filed:** ARCS:CHR-BOURN, ARCS:CHR-RUTH, ARCS:CHR-TESS
+
+## 2026-12-30: Move 13: why Leah investigates (a plan with Tess, then a transfer) (B-0378)
+
+**Joe, verbatim:** "Maybe she asks her employer to transfer to a coffee shop near the convention center or something after she and Tess come up with a plan"
+
+**Ruled:** Offered as a maybe: Leah and Tess come up with a plan, after which Leah asks her employer to transfer her to a coffee shop near the convention center (or something like it). This is the impetus for her investigating. Context: Joe asked what the impetus was for Leah doing this at all; the proposed beats had given her none.
+
+**Filed:** ARCS:CHR-LEAH, REL:CHR-LEAH+CHR-TESS
