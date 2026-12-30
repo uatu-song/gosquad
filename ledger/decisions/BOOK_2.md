@@ -1326,3 +1326,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Move 19 should involve Tess's FAERIS drone, which is a relationship and not just a tool constantly trailing her; this sets up and hints at the AI sentience plotline of later books. Offered as maybes: she uses her FAERIS to infiltrate and spy on Kain in a meeting with her father, or she taps a server holding CCTV footage of them talking. The scene needs her to abandon Ruth or leave Ruth unprotected, and how she is protecting Ruth in the first place needs light setup.
 
 **Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-19
+
+## 2026-12-30: Priorities around move 19: Ruth's arc, Eidolon made explicit, Tess and her FAERIS (B-0458)
+
+**Joe, verbatim:** "I think we need to address three things here, in order of priority: Ruth's story arc, actually doing some investigation, Eidolon's presence more explicitly detailed (for the first time?) and the extent of his abilities to stoke fear, and Tess's relationship with her FAERIS."
+
+**Ruled:** To address here, in order of priority: (1) Ruth's story arc, with her actually doing some investigation; (2) Eidolon's presence more explicitly detailed, perhaps for the first time, and the extent of his abilities to stoke fear; (3) Tess's relationship with her FAERIS.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON, ARCS:CHR-TESS
