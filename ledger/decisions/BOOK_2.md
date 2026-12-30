@@ -1686,3 +1686,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Claude's shot at the end of move 19 (the drone heads back toward CADENS before Tess tells it to and leaves her behind) is taken back: it complicates things unnecessarily. Instead the drone teleports Tess somewhere on her order and stays with her. So it is with Tess, not Ruth, through move 20, and with her at move 21.
 
 **Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-19, MECHANICS:MEC-FAERIS-TELEPORT; amends B-0469
+
+## 2026-12-30: Move 19: the drone and Tess leave together by teleport, on her order (B-0515)
+
+**Joe, verbatim:** "I said Instead of leaving her behind, just have it teleport her somewhere with her order."
+
+**Ruled:** Joe repeated his instruction after Claude applied it only to the end of the move. Read now as covering the whole move: the drone never goes off without Tess. On the rooftop across from CADENS, on her order, it teleports her with it to where she needs to be; at the end it teleports her out again. Which 'her' he means (Tess or Ruth) was asked.
+
+**Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-19; amends B-0514
