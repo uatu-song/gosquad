@@ -465,3 +465,35 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** On Joe's word, Claude laid out beats for moves 8 to 11 in BEATS_FEAR_RESPONSE.md, PROPOSED and not ratified, to be worked from: move 8 the morning after (Leah's counter, Ryu benches Ahdia, Ben held as a witness), move 9 Victor gets Ben out, Kain announces, Ruth takes the chair, move 10 Ruth goes inside CADENS for Bourn, move 11 Jericho's helpful answer turns suspicion on Tess. Nothing in them is canon until Joe marks it.
 
 **Filed:** book-level
+
+## 2026-12-30: Tess's personal FAERIS must be established early (B-0332)
+
+**Joe, verbatim:** "I think we need to establish earlier, and I can easily picture where, that Tess relies on a personal FAERIS for her powers."
+
+**Ruled:** Book 2 has to establish early, before the suspicion at move 11, that Tess relies on a personal FAERIS for her powers. Joe can picture where; the place is not yet stated.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: Where Tess's personal FAERIS is established (B-0333)
+
+**Joe, verbatim:** "When they teleport to the MCC. No need to draw attention to it with anyone saying anything. A few people arrive with her and the rest with Ahdia and her FAERIS"
+
+**Ruled:** It is established at the teleport to the MCC that opens the debate: a few people arrive with Tess and her FAERIS, the rest with Ahdia and her FAERIS. Shown only; nobody says anything to draw attention to it.
+
+**Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: What the FAERIS drones are (B-0334)
+
+**Joe, verbatim:** "FAERIS drones are the invisible cameras that allows Ahdia to do her job"
+
+**Ruled:** FAERIS drones are the invisible cameras that allow Ahdia to do her job. They are not seen.
+
+**Filed:** MECHANICS:MEC-FAERIS
+
+## 2026-12-30: FAERIS drones: stealth (B-0335)
+
+**Joe, verbatim:** "They're only invisible when they're in stealth. Visible, otherwise."
+
+**Ruled:** FAERIS drones are invisible only when they are in stealth. Otherwise they are visible.
+
+**Filed:** book-level; amends B-0334
