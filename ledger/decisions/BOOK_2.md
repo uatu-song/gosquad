@@ -1294,3 +1294,19 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Tess's arc carries the theme of her father being someone she is ashamed of. That is the pressure point to squeeze (said while reworking move 19).
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: At least one more flashback on fear-resistant training (B-0453)
+
+**Joe, verbatim:** "The chapter 3 flashback reminds me. We need to add at least one more flashback scene somewhere that subtley furthers the fear resistent training/messaging"
+
+**Ruled:** Book 2 needs at least one more flashback scene, somewhere, that subtly furthers the fear-resistant training and messaging (as the chapter 3 flashback does). Placement and character not set.
+
+**Filed:** book-level
+
+## 2026-12-30: Move 17: the fear flashback may be Leah's, while detained (B-0454)
+
+**Joe, verbatim:** "Maybe Leah while she's detained and they're getting assaulted by the cops in a sketchy location. She's scared. Hence the your mama joke as coping. She has time to think about Firas and about fear."
+
+**Ruled:** Offered as a maybe: the extra fear-training flashback is Leah's, while she is detained and the detainees are being assaulted by the cops in a sketchy location. She is scared; she has time to think about Firas and about fear. Her Your mom joke is coping.
+
+**Filed:** ARCS:CHR-LEAH, CHAPTERS:CH-2-17; amends B-0453
