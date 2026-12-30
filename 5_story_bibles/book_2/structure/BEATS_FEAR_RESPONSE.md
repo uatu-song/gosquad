@@ -7,7 +7,7 @@ Ratified by Joe chapter by chapter. Shots, not prose. Source rows in `ledger/BOO
 1. Bathroom mirror, midday. Korede, close. He is talking himself up and it isn't working. He is trying not to be scared.
 2. Still the mirror. He bargains with himself about not going. It isn't his problem.
 3. Bathroom door opens. Leta is waiting. "Ready to go, little brother." She is organizing it, and that is why he goes.
-4. Hard cut to the march. Wide. A big crowd, Leta at the front.
+4. Hard cut to the march. Wide. A big crowd, Leta at the front. The crowd is in call and response: "Say his name!" "Isaiah Bennett!" (Added by Joe 2026-12-30.)
 5. Korede films himself, streaming. His on-camera voice. The Go Squad comes up, as a fan talking.
 6. Phone down. Victor walks beside him, to Korede only a community center director. A different voice. Korede brings up the Go Squad; Victor acts like he has no idea what the kid means.
 7. The city passes behind them, hours going by. The worst-off blocks, then the gentrified ones. Midday toward evening.

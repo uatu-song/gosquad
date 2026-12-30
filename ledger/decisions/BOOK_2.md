@@ -195,3 +195,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk.
 
 **Filed:** CHAPTERS:CH-2-03, ARCS:CHR-BEN; amends B-0297
+
+## 2026-12-30: Chapter 1: the march's chant (B-0299)
+
+**Joe, verbatim:** "Also, during chapter 1, they should be "say his name" call and response "Isaiah Bennett!""
+
+**Ruled:** During chapter 1 the marchers do a call and response: 'Say his name!' / 'Isaiah Bennett!'
+
+**Filed:** CHAPTERS:CH-2-01
