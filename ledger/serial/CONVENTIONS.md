@@ -104,7 +104,12 @@ counts as a setup or payoff, and who speaks an untagged line are Claude's readin
 
 ## How far it goes
 
-Every paragraph of prose carries at least one code. Names are matched by machine, so those counts are complete for the names listed in the register; pronouns are not counted as names. Everything else was read and coded by hand, then checked once against lists of common nouns (phones, feeds, weapons, vehicles, places, clothes). A small prop in passing, set dressing, or a pop-culture reference may not have a number.
+Every paragraph of prose carries at least one code. Names are matched by machine, so those counts are complete for the names listed in the register; pronouns are not counted as names. Everything else was read and coded by hand in three passes: a first read, a check against lists of common nouns, and a second full read of all 31 files for small props, places and real-world references. After that, about 70 patterns for repeated things (phones, chairs, windows, roofs, screens...) and every capitalized word in mid-sentence were checked against the codes, and the misses were added.
+
+Left out on purpose: things that exist only as a figure of speech ("like a truck"), passing words for a kind of thing with no particular one meant ("restaurants", "people's phones"), and bare fittings such as walls, floors, doorknobs. A hand count can still be off by one or two on a very common thing; a name count cannot, unless a new nickname appears.
+
+- A real-world reference (shelf 740) is counted under Used, once per paragraph, including jokes and unnamed nods ("the Force-choke hand" counts as Star Wars).
+- `not 24 key` in a tag file cancels a machine name match that is really something else.
 
 ## How it is kept
 

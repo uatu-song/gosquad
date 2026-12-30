@@ -1,7 +1,7 @@
 # Book 2 so far: beats and rulings, NOT finished pages
 
 - Shots coded: 31, in chapters 1, 2, 3.
-- Rulings coded: 412 in force (244 for Book 2, 168 for the series). 6 replaced rulings are left out of the counts and listed at the end.
+- Rulings coded: 413 in force (245 for Book 2, 168 for the series). 6 replaced rulings are left out of the counts and listed at the end.
 - Not here: 61 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - P numbers are provisional. Real numbers follow the order things appear on the finished pages.
@@ -16,7 +16,7 @@
 | 100-2 | Ruth Carter |  | 36 |
 | 100-10 | Faraz Bacchus |  | 23 |
 | 100-11 | Naima Bacchus |  | 16 |
-| 100-12 | Ahdia Bacchus | 4 | 91 |
+| 100-12 | Ahdia Bacchus | 4 | 92 |
 | 100-16 | Ben Bukowski |  | 10 |
 | 100-19 | Tess Whitford | 9 | 20 |
 | 100-20 | Victor Hernandez | 1 | 18 |
@@ -25,7 +25,7 @@
 | 100-23 | Harding Kain |  | 25 |
 | 100-32 | Chief John Whitford |  | 8 |
 | 100-55 | Director Harriet Bourn |  | 11 |
-| 100-66 | Dr. Ryu Matsuda |  | 16 |
+| 100-66 | Dr. Ryu Matsuda |  | 17 |
 | 100-76 | The Secretary of Defense |  | 7 |
 | 100-P1 | Korede Owolowo | 11 | 32 |
 | 100-P2 | Leta Owolowo | 3 | 17 |
