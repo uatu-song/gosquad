@@ -151,7 +151,7 @@ tesssuspect|710|Suspicion falls on Tess||suspicion/suspects Tess
 drain|730|Ahdia drains whether or not she turns time back||drains regardless
 fearamp|730|Eidolon's fear amplification|MEC-EIDOLON-FEAR|
 # added 2026-12-30 (B-0344 to B-0347, debate beats 1 and 3 reworded)
-tessdrone|210|Tess's own FAERIS drone||Tess's FAERIS/her FAERIS
+tessdrone|210|Tess's own FAERIS drone||Tess's FAERIS/her FAERIS/individual drones
 stripes|220|The suit stripes, one colour per member||stripe/stripes
 ahdiarobe|340|Ahdia's bathrobe and slippers||bathrobe
 +ryubadge||||CADENS badge
@@ -281,3 +281,6 @@ faeriswatch|710|Tess's FAERIS keeps watch over Ruth||protecting Ruth/leave Ruth 
 tessfaeris|710|Tess and her FAERIS, a relationship||relationship with her FAERIS/a relationship and not just a tool
 triomfgarage|450|The TRIOMF Security garage||
 noexpose|710|The squad's identity is not to be threatened||threaten the secret identity
+# added 2026-12-30 (B-0465: every FAERIS drone is the one drone)
++faerisaware||||sentience/sentient AI
++drone||||individual drones

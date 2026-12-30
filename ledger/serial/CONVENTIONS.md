@@ -176,6 +176,10 @@ There are no finished pages, so nothing in Book 2 is a page count. `build_book.p
 - `100-2.2.r00.900.014`: a ruling (concept 900; r00 = not tied to one chapter). Read live from the ledgers, so running it again takes in every new ruling. The counts file says how many are in force. Replaced rulings are listed but not counted.
 - `out_book2/BOOK_2_COUNTS.md` is the lookup; `out_book2/things/` has one document per thing.
 
+### FAERIS is one drone
+
+Joe ruled for the whole series (B-0465, 2026-12-30) that the FAERIS drones are one drone in many places at once. The entries on shelf 210 for single units (the one that tracks Ahdia, Tess's own, the test chamber unit and so on) stay, because their numbers are permanent. Read them as places where the one drone is seen, not as different drones.
+
 ### When beats are ratified
 
 Joe's standing rule (2026-12-30): "Every beat structure that gets ratified requires a codex update automatically". Nobody has to ask for it. Each time:
