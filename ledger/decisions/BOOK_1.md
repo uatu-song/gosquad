@@ -163,3 +163,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** On Joe's instruction the Book 1 chapter files were edited: 18 changes in chapters 1, 5, 7, 9, 12, 17, 21 and 30 (candidacy removed, ch17 bargain is the Seed, 9:16 line removed, epilogue closing lines). Chapter 14b's Montana lines were NOT changed and wait for Joe's words. Full before/after: ledger/rulings/2026-12-29_book1_kain_not_candidate_edit_sheet.md. Built copies not rebuilt.
 
 **Filed:** ARCS:CHR-KAIN
+
+## 2026-12-30: Faraz and Naima and CADENS (B-0269)
+
+**Joe, verbatim:** "Faraz and Naima were secretly CADENS consultants when it came to cataclysms. They were basically CADENS operatives themselves but they never wanted to join. They were government contractors who were occasionally, like in Montana, sent to investigate possible cataclysm that CADENS detected. How's that?"
+
+**Ruled:** Faraz and Naima were secretly CADENS consultants on cataclysms. They were basically CADENS operatives but never wanted to join: government contractors who were occasionally, as in Montana, sent to investigate a possible cataclysm that CADENS detected. Offered by Joe with 'How's that?'; holding. This is the content for the chapter 14b Montana lines.
+
+**Filed:** ARCS:CHR-FARAZ, ARCS:CHR-NAIMA, ARCS:CHR-BELLATRIX
