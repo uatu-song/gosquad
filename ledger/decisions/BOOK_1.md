@@ -203,3 +203,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ryu's line at 15:131 gains a plain clause: despite decades of study CADENS is still behind one man by a large margin, suggesting they do not know enough. No name, no museum. Applied: 'CADENS has been studying Temporalists for decades, and we're still behind one man by a large margin.'
 
 **Filed:** ARCS:CHR-JERICHO, ARCS:CHR-RYU
+
+## 2026-12-30: ch15: Ryu names Jericho (B-0277)
+
+**Joe, verbatim:** "No, name him. We're still behind Dr. Raz Jericho, the guy your brother tried rescuing at the warehouse that night. He's leaps and bounds ahead of us and even we don't know how."
+
+**Ruled:** Ryu's line at 15:131 names him, in Joe's words: 'we're still behind Dr. Raz Jericho, the guy your brother tried rescuing at the warehouse that night. He's leaps and bounds ahead of us and even we don't know how.' Applied. This is now the first place Book 1 gives Jericho's name, and Ahdia learns the man Firas followed is the leading expert.
+
+**Filed:** ARCS:CHR-JERICHO, ARCS:CHR-RYU; replaces B-0276
