@@ -143,7 +143,37 @@ Joe's (holding): Ben moonlights as security, there as a bodyguard and not as Go 
 5. Ryu comes through the wrong door looking for her, badge crooked. Ben has never met him and reads him as lost staff. Bourn is not surprised to see him. She asks how he got here; he says he got a ride. She knows exactly whose.
 6. Bourn checks the time and leaves them both. We go with her, backstage, to a door with Geneva's name on it. Hand-off.
 
-Next (Joe 2026-12-30), not laid out: MOVE 5. The Geneva and Bourn interaction, before she takes the stage. It has to move the needle on caring about her. After it: Geneva walks out to give her speech, and at the very back of the hall, standing, hood up, is Ahdia. Ben's eyes pass over that part of the room and keep going.
+### Move 5: Geneva and Bourn, backstage — beats PROPOSED by Claude 2026-12-30, NOT ratified
+
+Joe's: Geneva and Bourn have a personal, direct tie; their interaction comes before she takes the stage and has to make the reader care; Geneva is a public figure; the election is pivotal for Bourn's agency; Geneva's speech from the old draft is in the book. The rest is Claude's proposal. Nothing here shows what Geneva really is; that is not made known in Book 2.
+
+1. A DRESSING ROOM. Geneva with her shoes off, a vending-machine dinner open on the counter, a printed speech in front of her covered in other people's notes. She is crossing out a page of it. She does not look up; she knows the knock.
+2. Bourn comes in as the Director and is not allowed to stay that way. Geneva calls her Harriet, hands her half the dinner, and asks about something small and private that only a friend would know to ask. Bourn answers. It is the first time in the book she has been anyone's friend.
+3. A staffer puts a head in with a time call. Geneva knows his name, his kid's name, and that the kid had a recital. He leaves taller. Bourn watches her do it and says nothing.
+4. Bourn gets to why she came. The room has more ways in than the plan covers; a man she trusts told her so an hour ago. She asks for one thing: stay behind the podium. Geneva says she has never once stayed behind a podium and Harriet knows it.
+5. The agency comes up the way it would between these two: sideways. The Secretary of Defense wants Bourn's shop gone, and one election decides it. Geneva tells her to stop counting; after November nobody touches it. She says it as a promise and as a joke about how much Harriet worries.
+6. What she is going to say out there. She went to see Isaiah Bennett's mother and was meant to stay fifteen minutes. She is going to say his name from that stage. Her staff have begged her not to.
+7. She puts her shoes on. She gives Bourn the crossed-out page to hold, because she will not need it. At the door she fixes Bourn's collar, the way you would for someone who never lets anyone near her. Then she goes.
+8. Bourn alone for one second with the page in her hand, then the Director again, walking fast toward the wings.
+
+### Move 6: the speech and the shot — beats PROPOSED by Claude 2026-12-30, NOT ratified
+
+Joe's: Geneva is shot at move 6; the reader does not know who did it; the shooter's entry and exit are clean, with a hint that FAERIS drones were used; Ben is there as security; Ahdia stayed to listen; the speech from the old draft is in the book. Board: Geneva's piece and the shooter's piece go off together, and what is left behind is the shooter's trail. Note on the old draft speech (5_story_bibles/book_2/scenes/Geneva Speech.md): it is written as a debate against Kain and about a man named Daniel Farah; both are out under tonight's rulings, so its shape is kept here and its particulars are not. Minding Jericho: he is not on the page. The rest is Claude's proposal.
+
+1. THE HALL. Geneva walks out into the noise. Ben at his post, counting. In the wings, Bourn with a folded page in her hand, and Ryu beside her trying to stand where he is not in the way. At the very back, standing, hood up, Ahdia. Ben's eyes pass over that part of the room and keep going.
+2. Geneva sets the prepared speech on the podium and steps out from behind it. In the wings Bourn closes her eyes for a moment.
+3. She tells them where she was yesterday: a kitchen, a mother, a visit that was scheduled for fifteen minutes. She says what he did for a living. She says his name.
+4. Somebody in the hall answers it. Then more of them. The chant from the march, in a convention hall, in good clothes. She lets it run and does not conduct it.
+5. The back of the hall. Ahdia has stopped standing like someone about to leave. Her hood has come down and she has not noticed.
+6. Ben looks at the one way in that worried him most. There is a guard on it now, where there was none an hour ago. He lets his shoulders down.
+7. Geneva gets to the thing she is not supposed to say: she does not have the answer, and here is what she will do anyway. The room is hers. She turns toward the wings to find Harriet, smiling, about to say something only for her.
+8. One sound. Geneva does not finish the turn.
+9. Ben is moving before the sound is over, toward her, which is the wrong direction for catching anyone. Every door he counted is still shut. Nobody is running. There is nobody to chase.
+10. In the wings, Ryu is not looking at the stage. He is looking up, at empty air above the lighting rig, with the face he has when a number is wrong.
+11. Bourn is on the stage on her knees with both hands on her friend. The page is on the floor.
+12. The back of the hall. Where Ahdia was standing, nobody.
+
+After this: the ten shots of the tearing (below), then move 7.
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
