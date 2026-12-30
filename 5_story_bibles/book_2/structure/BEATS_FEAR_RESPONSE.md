@@ -66,7 +66,7 @@ Joe: chapter 3's flashback leads back into the present day, right after the Go S
 
 Outlined like a Curb script (Joe, B-0295): what happens and who takes which side, no dialogue lines except the ones Joe gave. Characteristics come through behaviour. The chapter's trick (Joe, B-0298): a lot of detail carried through conversation while they move from place to place. "The writing in this chapter has to be tight as a drum." Sources: suit details Book 1 30:325; Kain's size and end 27:53, 28:5, 28:141-159; his press conference 30:243-247, 30:365-375. Joe's own points: Ben's gang line, the enemy, the chief and Kain, the recap joke, Isaiah and Webb, the engineer line (probably Ruth's), Victor in holding, Ahdia light over pain, the staging, Ahdia slipping away. The rest is Claude's proposal.
 
-1. THE MCC, ROOF. Cut from the counter to a hard arrival: five people who were in a street a second ago are standing inside a horseshoe of monitors. Ahdia is already back in the chair. Tess is already on her phone. The argument is mid-sentence; it started before they landed.
+1. THE MCC, ROOF. Cut from the counter to a hard arrival: four people who were in a street a second ago are standing inside a horseshoe of monitors. Ahdia is already back in the chair. Tess is already on her phone. The argument is mid-sentence; it started before they landed.
 2. Ben has not taken his mask off. He is counting heads and comes up one short, and assumes Victor peeled off on his own. He starts a debrief nobody asked for. It comes out as tactics first: riot shields and batons, no guns, and they went through that line like it wasn't there.
 3. OUT ONTO THE ROOF. They walk. The suits come off in pieces, each person their own way. Ben undoes his old vest first, then the black armor under it, every strap in order, and carries it folded. Leah is hopping, unlacing boots as she goes, pads under one arm. Tess unzips one-handed without looking up from the phone, hood still up. Ruth unbuckles the harness she rebuilt herself and hangs it over her shoulder like a stethoscope.
 4. Ben gets to what he means: the line between a vigilante team and a street gang starts to blur when they are beating up cops who are, for once, actually doing their jobs. And the squad didn't beat them. Ahdia did, and nobody on that line could even see her.
@@ -83,7 +83,7 @@ Outlined like a Curb script (Joe, B-0295): what happens and who takes which side
 
 Rulings B-0236 to B-0241. What is fixed:
 
-- Back to the present day after the flashback.
+- Present day; follows the debate (Ahdia has slipped into her room).
 - The scene is Ahdia's CR-7 treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her.
 - Ryu is on the spectrum. The narrative never states it.
 - Ryu has a crush on Ahdia. She ignores her own mutual interest because of her anxieties about her new life.
