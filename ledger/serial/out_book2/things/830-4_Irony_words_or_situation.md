@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (49)
+## In the ratified shots (51)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -54,7 +54,9 @@ Beats and rulings, not finished pages.
 | 830-4.2.b00.650.046 | move 18 5 | Occurs | Nobody had to be asked to film it |  |
 | 830-4.2.b00.650.047 | move 18 7 | Occurs | she is really there, and really spent |  |
 | 830-4.2.b00.650.048 | move 18 8 | Occurs | nodding |  |
-| 830-4.2.b00.650.049 | tearing 5 | Occurs | there is nothing there |  |
+| 830-4.2.b00.650.049 | move 19 6 | Occurs | delighted to have a visitor so late |  |
+| 830-4.2.b00.650.050 | move 19 14 | Occurs | They are there for the marchers |  |
+| 830-4.2.b00.650.051 | tearing 5 | Occurs | there is nothing there |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (9)
 
@@ -69,10 +71,3 @@ Beats and rulings, not finished pages.
 | 830-4.2.v00.650.007 | PROVISIONAL move 10 3a | Occurs | Ruth and Tess think they are being sneaky |  |
 | 830-4.2.v00.650.008 | PROVISIONAL move 10 4 | Occurs | Kain, praising the chief by first name |  |
 | 830-4.2.v00.650.009 | PROVISIONAL move 11 2 | Occurs | He treats it as a lovely problem |  |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-4.2.p00.650.001 | PROPOSED move 19 6 | Occurs | delighted to have a visitor so late |  |
-| 830-4.2.p00.650.002 | PROPOSED move 19 14 | Occurs | They are there for the marchers |  |

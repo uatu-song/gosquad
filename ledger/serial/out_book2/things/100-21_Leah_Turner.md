@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (106)
+## In the ratified shots (107)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -112,8 +112,9 @@ Beats and rulings, not finished pages.
 | 100-21.2.b00.230.006 | move 18 7 | Body | the knee, months, then the face |  |
 | 100-21.2.b00.500.019 | move 18 7 | Relationship | gives it to her straight | Ruth Carter |
 | 100-21.2.b00.800.011 | move 18 7 | Theme | months | Power and what it costs the body |
+| 100-21.2.b00.230.007 | move 19 1 | Body | the knee and the face |  |
 
-## Rulings (68)
+## Rulings (69)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -185,6 +186,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.066 | B-0455 | Ruled | Leah's fear flashback sits before her Your mom joke. | The fear training, in flashback |
 | 100-21.2.r00.900.067 | B-0459, part of it a maybe | Ruled | Offered as questions and an opportunity: Ruth comes from mending Leah's injury; that may motivate her to step up her investigation inside CADENS, and bring her to Jericho to talk about Eidolon. Jericho has not yet told anyone about Eidolon; this could be the opportunity. | Ruth Carter, Dr. Jericho, Eidolon, CADENS |
 | 100-21.2.r19.900.068 | B-0461 | Ruled | Joe's go-ahead to lay move 19 out on the footing agreed in the thread: Ruth leaves from mending Leah and goes to Jericho alone, who names Eidolon; Tess takes her FAERIS off Ruth to spy on Kain and her father, learns of the clones and that her father is a goon. The shots are Claude's proposal, not ratified. | Ruth Carter, Tess Whitford, Harding Kain, Dr. Jericho, FAERIS, Eidolon, Tess's own FAERIS drone, Tess's FAERIS keeps watch over Ruth |
+| 100-21.2.r19.900.069 | B-0469 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Tess Whitford, Harding Kain, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
 
@@ -199,7 +201,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
 
-## PROPOSED beats, not ratified, not in any total (5)
+## PROPOSED beats, not ratified, not in any total (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -207,4 +209,3 @@ Beats and rulings, not finished pages.
 | 100-21.2.p00.240.001 | PROPOSED move 17 4a-ii | Mind | scared, the joke that follows is how she copes |  |
 | 100-21.2.p00.620.001 | PROPOSED move 17 4a-ii | Knows | goes back in her mind to Firas and what he taught about fear |  |
 | 100-21.2.p00.800.001 | PROPOSED move 17 4a-ii | Theme | fear, and what Firas taught about it | Fear response: fight, flight or freeze as fuel |
-| 100-21.2.p00.230.002 | PROPOSED move 19 1 | Body | the knee and the face |  |

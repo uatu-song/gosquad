@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (27)
+## In the ratified shots (28)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ Beats and rulings, not finished pages.
 | 810-4.2.b00.800.025 | move 17 5a | Theme | a tip from nobody | Dr. Ryu Matsuda |
 | 810-4.2.b00.800.026 | move 17 5b | Theme | covers for her | Dr. Ryu Matsuda |
 | 810-4.2.b00.800.027 | move 18 7 | Theme | it plays | Ahdia Bacchus |
+| 810-4.2.b00.800.028 | move 19 13 | Theme | she cannot say how she knows | Tess Whitford |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
@@ -42,9 +43,3 @@ Beats and rulings, not finished pages.
 | 810-4.2.v00.800.002 | PROVISIONAL move 9 7 | Theme | does not reveal herself to them | Director Harriet Bourn |
 | 810-4.2.v00.800.003 | PROVISIONAL move 9 9 | Theme | cannot ask her own floor | Director Harriet Bourn |
 | 810-4.2.v00.800.004 | PROVISIONAL move 10 3a | Theme | they think they are being sneaky | Ruth Carter, Tess Whitford |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 810-4.2.p00.800.001 | PROPOSED move 19 13 | Theme | she cannot say how she knows | Tess Whitford |

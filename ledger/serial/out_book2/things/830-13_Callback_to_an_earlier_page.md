@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (17)
+## In the ratified shots (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,7 +22,8 @@ Beats and rulings, not finished pages.
 | 830-13.2.b00.650.014 | move 17 4 | Occurs | the promise of B-0401 |  |
 | 830-13.2.b00.650.015 | move 18 1 | Occurs | The tip from nobody |  |
 | 830-13.2.b00.650.016 | move 18 5 | Occurs | The counter from chapter 2 runs again |  |
-| 830-13.2.b00.650.017 | tearing 10 | Occurs | Back to the same window |  |
+| 830-13.2.b00.650.017 | move 19 6 | Occurs | The good chair again |  |
+| 830-13.2.b00.650.018 | tearing 10 | Occurs | Back to the same window |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 
@@ -35,9 +36,3 @@ Beats and rulings, not finished pages.
 | 830-13.2.v00.650.005 | PROVISIONAL move 9 6d | Occurs | the whiteboard nobody could read |  |
 | 830-13.2.v00.650.006 | PROVISIONAL move 10 1 | Occurs | the one she shucked off on the roof |  |
 | 830-13.2.v00.650.007 | PROVISIONAL move 10 2 | Occurs | All three are named at Book 1 15:315 |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-13.2.p00.650.001 | PROPOSED move 19 6 | Occurs | The good chair again |  |

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (56)
+## In the ratified shots (61)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -62,6 +62,11 @@ Beats and rulings, not finished pages.
 | 180-1.2.b00.120.054 | move 18 3c | In this class |  | The cop who takes Leah's phone and punches her, Regular police officers |
 | 180-1.2.b00.120.055 | move 18 4 | In this class |  | The cops guarding the arena parking structure, Regular police officers |
 | 180-1.2.b00.120.056 | move 18 8 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.057 | move 19 1 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.058 | move 19 5 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.059 | move 19 7 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.060 | move 19 8 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.061 | move 19 13 | In this class |  | Chief John Whitford |
 
 ## Rulings (71)
 
@@ -149,13 +154,3 @@ Beats and rulings, not finished pages.
 | 180-1.2.v00.120.004 | PROVISIONAL move 10 4 | In this class |  | Chief John Whitford, Caledonia Police (CCPD), Whitford is on Kain's payroll |
 | 180-1.2.v00.120.005 | PROVISIONAL move 10 5 | In this class |  | Chief John Whitford |
 | 180-1.2.v00.120.006 | PROVISIONAL move 11 7 | In this class |  | Chief John Whitford |
-
-## PROPOSED beats, not ratified, not in any total (5)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 180-1.2.p00.120.001 | PROPOSED move 19 1 | In this class |  | Chief John Whitford |
-| 180-1.2.p00.120.002 | PROPOSED move 19 5 | In this class |  | Chief John Whitford |
-| 180-1.2.p00.120.003 | PROPOSED move 19 7 | In this class |  | Chief John Whitford |
-| 180-1.2.p00.120.004 | PROPOSED move 19 8 | In this class |  | Chief John Whitford |
-| 180-1.2.p00.120.005 | PROPOSED move 19 13 | In this class |  | Chief John Whitford |

@@ -1,4 +1,5 @@
-# Move 19, PROPOSED beats. No point of view: none is coded for proposed beats.
+# Move 19. Point of view: Book 2 is told in third person omniscient (B-0326).
+pov 1-14 narr third person omniscient (B-0326)
 act 3-12 infiltration Tess and her FAERIS follow Kain and her father through the garage
 2 dir "What does that to people?"
 4 per It does not go
@@ -7,6 +8,7 @@ act 3-12 infiltration Tess and her FAERIS follow Kain and her father through the
 7 dir Tess hears it without its context
 8 sym Kain takes his coat back without looking at him
 9 rep A room. A crowd. A city.
+9a sym The two match | rep a room, a crowd, a city
 10 rep Nothing comes back
 12 per She says its name. It keeps going.
 14 dir They do not know who else lives there | iro They are there for the marchers

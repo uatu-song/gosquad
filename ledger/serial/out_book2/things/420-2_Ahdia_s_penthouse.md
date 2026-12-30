@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (32)
+## In the ratified shots (34)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -38,6 +38,8 @@ Beats and rulings, not finished pages.
 | 420-2.2.b00.610.030 | move 17 5b | Used | the hall |  |
 | 420-2.2.b00.610.031 | move 18 3 | Used | Ruth is there |  |
 | 420-2.2.b00.610.032 | move 18 7 | Used |  |  |
+| 420-2.2.b00.610.033 | move 19 1 | Used |  |  |
+| 420-2.2.b00.610.034 | move 19 2 | Used |  |  |
 
 ## Rulings (16)
 
@@ -68,10 +70,3 @@ Beats and rulings, not finished pages.
 | 420-2.2.v00.610.002 | PROVISIONAL move 9 4 | Used | its roof |  |
 | 420-2.2.v00.610.003 | PROVISIONAL move 9 5 | Used | the edge of its roof |  |
 | 420-2.2.v00.610.004 | PROVISIONAL move 9 6 | Used | the face of the building |  |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 420-2.2.p00.610.001 | PROPOSED move 19 1 | Used |  |  |
-| 420-2.2.p00.610.002 | PROPOSED move 19 2 | Used |  |  |

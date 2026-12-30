@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (14)
+## In the ratified shots (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@ Beats and rulings, not finished pages.
 | 410-P22.2.b00.610.012 | move 18 5 | Used | on film |  |
 | 410-P22.2.b00.610.013 | move 18 6 | Used |  |  |
 | 410-P22.2.b00.610.014 | move 18 8 | Used | the chief cannot explain it |  |
+| 410-P22.2.b00.610.015 | move 19 7 | Used | not what he is angry about |  |
 
 ## Rulings (5)
 
@@ -31,9 +32,8 @@ Beats and rulings, not finished pages.
 | 410-P22.2.r18.900.004 | B-0463, changed in part by B-0464 | Ruled | Tess teleports into the arena parking structure (by her FAERIS). Given in answer to whether a reminder of the drone is needed between moves 10 and 19: this is it. | Tess Whitford, FAERIS, Tess's own FAERIS drone |
 | 410-P22.2.r00.900.005 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Tess Whitford, Victor Hernandez, Ruth Carter, Ahdia's penthouse, CADENS, FAERIS, Tess's own FAERIS drone, The squad gets Leah out without Ahdia |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 410-P22.2.p00.610.001 | PROPOSED move 17 4a-ii | Used |  |  |
-| 410-P22.2.p00.610.002 | PROPOSED move 19 7 | Used | not what he is angry about |  |

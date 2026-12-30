@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (13)
+## In the ratified shots (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,6 +19,8 @@ Beats and rulings, not finished pages.
 | 190-P1.2.b00.620.001 | move 17 1 | Knows | not what set it off |  |
 | 190-P1.2.b00.610.002 | move 17 3b | Used | she used to be reasonable about them |  |
 | 190-P1.2.b00.600.005 | move 18 4 | Acts | make a run for it |  |
+| 190-P1.2.b00.230.002 | move 19 13 | Body | cuts on the wrists |  |
+| 190-P1.2.b00.610.003 | move 19 14 | Used | why they are there |  |
 
 ## Rulings (10)
 
@@ -34,10 +36,3 @@ Beats and rulings, not finished pages.
 | 190-P1.2.r01.900.008 | B-0299 | Ruled | During chapter 1 the marchers do a call and response: 'Say his name!' / 'Isaiah Bennett!' | Isaiah Bennett, The march |
 | 190-P1.2.r03.900.009 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, Ben Bukowski, THE POLICE, everything, The police station (desk, lobby, interview room, steps), Leah is rounded up and held |
 | 190-P1.2.r00.900.010 | B-0440, changed in part by B-0441 | Ruled | The arena parking structure gives space for three things in move 18: a rescue, a fight with the cops, and an opening for the protesters to make a run for it. | THE POLICE, everything, The arena parking structure, The held people run for it |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 190-P1.2.p00.230.001 | PROPOSED move 19 13 | Body | cuts on the wrists |  |
-| 190-P1.2.p00.610.001 | PROPOSED move 19 14 | Used | why they are there |  |

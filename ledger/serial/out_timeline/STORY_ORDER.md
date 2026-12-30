@@ -7,9 +7,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
-| ratified shots |  | 69 | 15 |  | 84 |
+| ratified shots |  | 76 | 15 |  | 91 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  | 8 |  |  | 8 |
+| PROPOSED |  | 1 |  |  | 1 |
 | ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1762,33 +1762,33 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M18 7
 - Shown: Book 2 move 18 7 (Ruth Carter, Leah Turner, Ahdia Bacchus, Tess Whitford, Victor Hernandez)
 
-**T5.2100.140** Ruth finishes mending Leah and goes to CADENS alone (920-P146; before/after only; PROPOSED)
-- Placed by: M19 1 and 2, PROPOSED; read as the same night because M18 7 and M19 1 show the same mending
-- Shown: Book 2 move 19 1-2 PROPOSED (Ruth Carter, Leah Turner, Tess Whitford)
+**T5.2100.140** Ruth finishes mending Leah and goes to CADENS alone (920-P146; before/after only)
+- Placed by: M19 1 and 2; read as the same night because M18 7 and M19 1 show the same mending
+- Shown: Book 2 move 19 1-2 (Ruth Carter, Leah Turner, Tess Whitford)
 
-**T5.2100.150** Tess sends her FAERIS off Ruth to follow Kain (920-P147; before/after only; PROPOSED)
-- Placed by: M19 3 and 4, PROPOSED
-- Shown: Book 2 move 19 3-4 PROPOSED (Ruth Carter, Tess Whitford)
+**T5.2100.150** Tess sends her FAERIS off Ruth to follow Kain (920-P147; before/after only)
+- Placed by: M19 3 and 4
+- Shown: Book 2 move 19 3-4 (Ruth Carter, Tess Whitford)
 
-**T5.2100.160** Kain, furious that one of his was taken, orders the chief about; Tess listens (920-P148; before/after only; PROPOSED)
-- Placed by: M19 5, 7 and 8, PROPOSED; cut against the lab; "tomorrow" fits the podium of M18 8
-- Shown: Book 2 move 19 5 PROPOSED (Harding Kain, Chief John Whitford, Tess Whitford); Book 2 move 19 7-8 PROPOSED (Harding Kain, Tess Whitford, Chief John Whitford)
+**T5.2100.160** Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones (920-P148; before/after only)
+- Placed by: M19 5, 7 and 8; cut against the lab; "tomorrow" fits the podium of M18 8
+- Shown: Book 2 move 19 5 (Harding Kain, Chief John Whitford, Tess Whitford); Book 2 move 19 7-8 (Harding Kain, Tess Whitford, Chief John Whitford)
 
-**T5.2100.165** Jericho names Eidolon to Ruth (920-P149; before/after only; PROPOSED)
-- Placed by: M19 6 and 9 to 11, PROPOSED; cut against the garage
-- Shown: Book 2 move 19 6 PROPOSED (Dr. Jericho, Ruth Carter); Book 2 move 19 9-11 PROPOSED (Dr. Jericho, Ruth Carter)
+**T5.2100.165** Jericho names Eidolon to Ruth (920-P149; before/after only)
+- Placed by: M19 6 and 9 to 11; the first time anyone in the story is told its name; cut against the garage
+- Shown: Book 2 move 19 6 (Dr. Jericho, Ruth Carter); Book 2 move 19 9-11 (Dr. Jericho, Ruth Carter)
 
-**T5.2100.170** The drone goes back to CADENS on its own (920-P150; before/after only; PROPOSED)
-- Placed by: M19 12, PROPOSED
-- Shown: Book 2 move 19 12 PROPOSED (Tess Whitford)
+**T5.2100.170** The drone goes back to CADENS on its own (920-P150; before/after only)
+- Placed by: M19 12
+- Shown: Book 2 move 19 12 (Tess Whitford)
 
-**T5.2100.180** Leta and Tess at the apartment (920-P151; before/after only; PROPOSED)
-- Placed by: M19 13 "later that night", PROPOSED
-- Shown: Book 2 move 19 13 PROPOSED (Leta Owolowo, The marchers, Tess Whitford)
+**T5.2100.180** Leta and Tess at the apartment (920-P151; before/after only)
+- Placed by: M19 13 "later that night"
+- Shown: Book 2 move 19 13 (Leta Owolowo, The marchers, Tess Whitford)
 
-**T5.2100.190** Kain calls the Secretary and sends TRIOMF Security into the neighbourhoods (920-P152; before/after only; PROPOSED)
-- Placed by: M19 14, PROPOSED; before the podium by order of the garage scene, the beat does not say
-- Shown: Book 2 move 19 14 PROPOSED (Harding Kain)
+**T5.2100.190** Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods (920-P152; before/after only)
+- Placed by: M19 14; before the podium by order of the garage scene, the beat does not say
+- Shown: Book 2 move 19 14 (Harding Kain)
 
 ## T5.2110 Kain steps into the middle
 

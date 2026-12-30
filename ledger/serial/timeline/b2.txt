@@ -279,21 +279,21 @@ e b_teleportout 2100.115 order | Tess and Victor teleport Leah out | M18 6
  s M18:6-6
 e b_legmonths 2100.130 order | Ruth tells Leah months; Ahdia comes out of her room exhausted | M18 7
  s M18:7-7 +tess,victor
-e b_ruthleaves 2100.140 order | Ruth finishes mending Leah and goes to CADENS alone | M19 1 and 2, PROPOSED; read as the same night because M18 7 and M19 1 show the same mending
+e b_ruthleaves 2100.140 order | Ruth finishes mending Leah and goes to CADENS alone | M19 1 and 2; read as the same night because M18 7 and M19 1 show the same mending
  s M19:1-2
-e b_droneoff 2100.150 order | Tess sends her FAERIS off Ruth to follow Kain | M19 3 and 4, PROPOSED
+e b_droneoff 2100.150 order | Tess sends her FAERIS off Ruth to follow Kain | M19 3 and 4
  s M19:3-4
-e b_garage 2100.160 order | Kain, furious that one of his was taken, orders the chief about; Tess listens | M19 5, 7 and 8, PROPOSED; cut against the lab; "tomorrow" fits the podium of M18 8
+e b_garage 2100.160 order | Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones | M19 5, 7 and 8; cut against the lab; "tomorrow" fits the podium of M18 8
  s M19:5-5
  s M19:7-8
-e b_eidolonnamed 2100.165 order | Jericho names Eidolon to Ruth | M19 6 and 9 to 11, PROPOSED; cut against the garage
+e b_eidolonnamed 2100.165 order | Jericho names Eidolon to Ruth | M19 6 and 9 to 11; the first time anyone in the story is told its name; cut against the garage
  s M19:6-6
  s M19:9-11 -tess
-e b_droneback 2100.170 order | The drone goes back to CADENS on its own | M19 12, PROPOSED
+e b_droneback 2100.170 order | The drone goes back to CADENS on its own | M19 12
  s M19:12-12
-e b_tessleta 2100.180 order | Leta and Tess at the apartment | M19 13 "later that night", PROPOSED
+e b_tessleta 2100.180 order | Leta and Tess at the apartment | M19 13 "later that night"
  s M19:13-13
-e b_kainhalf 2100.190 order | Kain calls the Secretary and sends TRIOMF Security into the neighbourhoods | M19 14, PROPOSED; before the podium by order of the garage scene, the beat does not say
+e b_kainhalf 2100.190 order | Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods | M19 14; before the podium by order of the garage scene, the beat does not say
  s M19:14-14
 day 2110 order | Kain steps into the middle | M18 8 "MORNING"
 e b_takeover 2110.010 order | Kain says the police have failed the city; his security takes the corners | M18 8, morning to evening

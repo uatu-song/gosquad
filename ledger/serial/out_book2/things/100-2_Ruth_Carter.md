@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (48)
+## In the ratified shots (68)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -54,8 +54,28 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.400.007 | move 18 7 | Speaks | months |  |
 | 100-2.2.b00.500.011 | move 18 7 | Relationship | gives it to her straight | Leah Turner |
 | 100-2.2.b00.600.011 | move 18 7 | Acts | waits with the kit, examines the knee, then the face |  |
+| 100-2.2.b00.230.001 | move 19 1 | Body | hands steady, her jaw is not |  |
+| 100-2.2.b00.300.004 | move 19 1 | Uses ability | mends her | Medicine |
+| 100-2.2.b00.600.012 | move 19 1 | Acts | finishes Leah's knee, then the face |  |
+| 100-2.2.b00.220.003 | move 19 2 | Wears | the CADENS suit |  |
+| 100-2.2.b00.400.008 | move 19 2 | Speaks | "What does that to people?", to nobody |  |
+| 100-2.2.b00.600.013 | move 19 2 | Acts | packs the kit, puts on the CADENS suit and leaves, unasked |  |
+| 100-2.2.b00.800.002 | move 19 2 | Theme | the first thing in the book she decides alone | Choosing what to do with power |
+| 100-2.2.b00.600.014 | move 19 3 | Acts | crosses the forecourt |  |
+| 100-2.2.b00.400.009 | move 19 6 | Speaks | asks as a doctor what the cause is |  |
+| 100-2.2.b00.500.012 | move 19 6 | Relationship | she puts it as a doctor | Dr. Jericho |
+| 100-2.2.b00.600.015 | move 19 6 | Acts | does not ask who shot Geneva |  |
+| 100-2.2.b00.620.006 | move 19 6 | Knows | the cases, a hand on a holster, a stampede, a man punching a tied woman in the face |  |
+| 100-2.2.b00.620.007 | move 19 9 | Knows | Eidolon's name and what it does |  |
+| 100-2.2.b00.300.005 | move 19 9a | Uses ability | asks as a doctor would | Medicine |
+| 100-2.2.b00.400.010 | move 19 9a | Speaks | asks outright how he knows |  |
+| 100-2.2.b00.620.008 | move 19 9a | Knows | how he says he knows |  |
+| 100-2.2.b00.400.011 | move 19 10 | Speaks | asks the next question to her ear |  |
+| 100-2.2.b00.500.013 | move 19 10 | Relationship | the way she has for weeks | Tess Whitford |
+| 100-2.2.b00.600.016 | move 19 10 | Acts | touches the earpiece, goes on without it |  |
+| 100-2.2.b00.310.001 | move 19 11 | Ability limit | cannot check it |  |
 
-## Rulings (76)
+## Rulings (78)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -126,15 +146,17 @@ Beats and rulings, not finished pages.
 | 100-2.2.r10.900.065 | B-0462 | Ruled | The drone's field adaptive abilities are the only way Ruth and Tess can maintain comms inside the secure CADENS facility. That is shared in move 10. | Tess Whitford, CADENS, FAERIS, Tess's own FAERIS drone, Ruth and Tess's comms inside CADENS, through the drone, FAERIS's field adaptive abilities (limited range) |
 | 100-2.2.r00.900.066 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Tess Whitford, Victor Hernandez, Ahdia's penthouse, CADENS, FAERIS, Tess's own FAERIS drone, The squad gets Leah out without Ahdia, The arena parking structure |
 | 100-2.2.r00.900.067 | B-0466, series, changed in part by B-0467 | Ruled | The one FAERIS drone can be in many places simultaneously only within a range. (Given to square the one-drone idea with move 19, where sending it after Kain has to leave Ruth without it.) | Translocation (FAERIS), Harding Kain, FAERIS |
-| 100-2.2.r00.900.068 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.069 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.070 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.071 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.072 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.073 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.074 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.075 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.076 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r19.900.068 | B-0468 | Ruled | When Jericho tells Ruth what Eidolon can do, there needs to be a plausible explanation for how he knows. | Dr. Jericho, Eidolon, How Jericho knows about Eidolon |
+| 100-2.2.r19.900.069 | B-0469 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
+| 100-2.2.r00.900.070 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.071 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.072 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.073 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.074 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.075 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.076 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.077 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.078 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (70)
 
@@ -210,25 +232,3 @@ Beats and rulings, not finished pages.
 | 100-2.2.v00.240.005 | PROVISIONAL move 11 4 | Mind | does not buy it for a second, and it shows |  |
 | 100-2.2.v00.500.016 | PROVISIONAL move 11 4 | Relationship | Ruth trusts her | Tess Whitford |
 | 100-2.2.v00.400.010 | PROVISIONAL move 11 6 | Speaks | tells them what the expert said, between landings |  |
-
-## PROPOSED beats, not ratified, not in any total (17)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-2.2.p00.230.001 | PROPOSED move 19 1 | Body | hands steady, her jaw is not |  |
-| 100-2.2.p00.300.001 | PROPOSED move 19 1 | Uses ability | mends her | Medicine |
-| 100-2.2.p00.600.001 | PROPOSED move 19 1 | Acts | finishes Leah's knee, then the face |  |
-| 100-2.2.p00.220.001 | PROPOSED move 19 2 | Wears | the CADENS suit |  |
-| 100-2.2.p00.400.001 | PROPOSED move 19 2 | Speaks | "What does that to people?", to nobody |  |
-| 100-2.2.p00.600.002 | PROPOSED move 19 2 | Acts | packs the kit, puts on the CADENS suit and leaves, unasked |  |
-| 100-2.2.p00.800.001 | PROPOSED move 19 2 | Theme | the first thing in the book she decides alone | Choosing what to do with power |
-| 100-2.2.p00.600.003 | PROPOSED move 19 3 | Acts | crosses the forecourt |  |
-| 100-2.2.p00.400.002 | PROPOSED move 19 6 | Speaks | asks as a doctor what the cause is |  |
-| 100-2.2.p00.500.001 | PROPOSED move 19 6 | Relationship | she puts it as a doctor | Dr. Jericho |
-| 100-2.2.p00.600.004 | PROPOSED move 19 6 | Acts | does not ask who shot Geneva |  |
-| 100-2.2.p00.620.001 | PROPOSED move 19 6 | Knows | the cases, a hand on a holster, a stampede, a man punching a tied woman in the face |  |
-| 100-2.2.p00.620.002 | PROPOSED move 19 9 | Knows | Eidolon's name and what it does |  |
-| 100-2.2.p00.400.003 | PROPOSED move 19 10 | Speaks | asks the next question to her ear |  |
-| 100-2.2.p00.500.002 | PROPOSED move 19 10 | Relationship | the way she has for weeks | Tess Whitford |
-| 100-2.2.p00.600.005 | PROPOSED move 19 10 | Acts | touches the earpiece, goes on without it |  |
-| 100-2.2.p00.310.001 | PROPOSED move 19 11 | Ability limit | cannot check it |  |

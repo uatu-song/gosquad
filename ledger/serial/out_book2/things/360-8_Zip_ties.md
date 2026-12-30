@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,10 +12,10 @@ Beats and rulings, not finished pages.
 | 360-8.2.b00.610.004 | move 18 3 | Used | on all of them |  |
 | 360-8.2.b00.610.005 | move 18 4 | Used | cut |  |
 | 360-8.2.b00.610.006 | move 18 5 | Used | on film |  |
+| 360-8.2.b00.610.007 | move 19 13 | Used | the cuts |  |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 360-8.2.p00.610.001 | PROPOSED move 17 4a-ii | Used |  |  |
-| 360-8.2.p00.610.002 | PROPOSED move 19 13 | Used | the cuts |  |

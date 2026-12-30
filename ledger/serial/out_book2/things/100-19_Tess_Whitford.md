@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (145)
+## In the ratified shots (169)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -151,8 +151,32 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.600.029 | move 18 3b | Acts | drop the cops one at a time | Victor Hernandez |
 | 100-19.2.b00.300.010 | move 18 6 | Uses ability | teleports the three of them out | Tess's teleportation (by FAERIS) |
 | 100-19.2.b00.600.030 | move 18 6 | Acts | take her out | Victor Hernandez |
+| 100-19.2.b00.600.031 | move 19 1 | Acts | watches from the doorway |  |
+| 100-19.2.b00.220.007 | move 19 3 | Wears | old suit, purple stripe |  |
+| 100-19.2.b00.600.032 | move 19 3 | Acts | keeps watch |  |
+| 100-19.2.b00.400.015 | move 19 4 | Speaks | "She's fine. It's one night." |  |
+| 100-19.2.b00.600.033 | move 19 4 | Acts | sends the drone away and does not look at the building again |  |
+| 100-19.2.b00.800.019 | move 19 4 | Theme | she leaves Ruth unwatched | Team and chosen family |
+| 100-19.2.b00.300.011 | move 19 5 | Uses ability | running along the roofline opposite | Parkour and freerunning |
+| 100-19.2.b00.320.008 | move 19 5 | Parkour move | running to keep the feed | Sprint or running line |
+| 100-19.2.b00.600.034 | move 19 5 | Acts | runs the roofline to keep the feed |  |
+| 100-19.2.b00.800.020 | move 19 5 | Theme | she is the one watching | Surveillance and being watched |
+| 100-19.2.b00.620.003 | move 19 7 | Knows | Kain's line, without its context |  |
+| 100-19.2.b00.620.004 | move 19 7 | Knows | that Kain has clones, from that line (B-0469) |  |
+| 100-19.2.b00.600.035 | move 19 8 | Acts | stops running |  |
+| 100-19.2.b00.620.005 | move 19 8 | Knows | her father is a goon, not a boss |  |
+| 100-19.2.b00.500.030 | move 19 10 | Relationship | the way she has for weeks | Ruth Carter |
+| 100-19.2.b00.610.010 | move 19 10 | Used | does not answer |  |
+| 100-19.2.b00.610.011 | move 19 11 | Used | could have checked it |  |
+| 100-19.2.b00.400.016 | move 19 12 | Speaks | its name |  |
+| 100-19.2.b00.500.031 | move 19 12 | Relationship | it does not wait for her | Tess's own FAERIS drone |
+| 100-19.2.b00.400.017 | move 19 13 | Speaks | "He's not even" |  |
+| 100-19.2.b00.500.032 | move 19 13 | Relationship | what passes is Joe's to give | Leta Owolowo |
+| 100-19.2.b00.600.036 | move 19 13 | Acts | stops |  |
+| 100-19.2.b00.620.006 | move 19 13 | Knows | two things she cannot say how she knows |  |
+| 100-19.2.b00.800.021 | move 19 13 | Theme | she cannot say how she knows | Secrets and their cost |
 
-## Rulings (62)
+## Rulings (63)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -215,9 +239,10 @@ Beats and rulings, not finished pages.
 | 100-19.2.r10.900.057 | B-0462 | Ruled | The drone's field adaptive abilities are the only way Ruth and Tess can maintain comms inside the secure CADENS facility. That is shared in move 10. | Ruth Carter, CADENS, FAERIS, Tess's own FAERIS drone, Ruth and Tess's comms inside CADENS, through the drone, FAERIS's field adaptive abilities (limited range) |
 | 100-19.2.r18.900.058 | B-0463, changed in part by B-0464 | Ruled | Tess teleports into the arena parking structure (by her FAERIS). Given in answer to whether a reminder of the drone is needed between moves 10 and 19: this is it. | FAERIS, Tess's own FAERIS drone, The arena parking structure |
 | 100-19.2.r00.900.059 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Victor Hernandez, Ruth Carter, Ahdia's penthouse, CADENS, FAERIS, Tess's own FAERIS drone, The squad gets Leah out without Ahdia, The arena parking structure |
-| 100-19.2.r00.900.060 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.061 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.062 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r19.900.060 | B-0469 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Leah Turner, Harding Kain, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
+| 100-19.2.r00.900.061 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.062 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.063 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (27)
 
@@ -250,31 +275,3 @@ Beats and rulings, not finished pages.
 | 100-19.2.v00.500.004 | PROVISIONAL move 11 4 | Relationship | Ruth trusts her | Ruth Carter |
 | 100-19.2.v00.620.001 | PROVISIONAL move 11 4 | Knows | has heard all of it |  |
 | 100-19.2.v00.500.005 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | The Go Squad |
-
-## PROPOSED beats, not ratified, not in any total (23)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-19.2.p00.600.001 | PROPOSED move 19 1 | Acts | watches from the doorway |  |
-| 100-19.2.p00.220.001 | PROPOSED move 19 3 | Wears | old suit, purple stripe |  |
-| 100-19.2.p00.600.002 | PROPOSED move 19 3 | Acts | keeps watch |  |
-| 100-19.2.p00.400.001 | PROPOSED move 19 4 | Speaks | "She's fine. It's one night." |  |
-| 100-19.2.p00.600.003 | PROPOSED move 19 4 | Acts | sends the drone away and does not look at the building again |  |
-| 100-19.2.p00.800.001 | PROPOSED move 19 4 | Theme | she leaves Ruth unwatched | Team and chosen family |
-| 100-19.2.p00.300.001 | PROPOSED move 19 5 | Uses ability | running along the roofline opposite | Parkour and freerunning |
-| 100-19.2.p00.320.001 | PROPOSED move 19 5 | Parkour move | running to keep the feed | Sprint or running line |
-| 100-19.2.p00.600.004 | PROPOSED move 19 5 | Acts | runs the roofline to keep the feed |  |
-| 100-19.2.p00.800.002 | PROPOSED move 19 5 | Theme | she is the one watching | Surveillance and being watched |
-| 100-19.2.p00.620.001 | PROPOSED move 19 7 | Knows | Kain's line, without its context |  |
-| 100-19.2.p00.600.005 | PROPOSED move 19 8 | Acts | stops running |  |
-| 100-19.2.p00.620.002 | PROPOSED move 19 8 | Knows | her father is a goon, not a boss |  |
-| 100-19.2.p00.500.001 | PROPOSED move 19 10 | Relationship | the way she has for weeks | Ruth Carter |
-| 100-19.2.p00.610.001 | PROPOSED move 19 10 | Used | does not answer |  |
-| 100-19.2.p00.610.002 | PROPOSED move 19 11 | Used | could have checked it |  |
-| 100-19.2.p00.400.002 | PROPOSED move 19 12 | Speaks | its name |  |
-| 100-19.2.p00.500.002 | PROPOSED move 19 12 | Relationship | it does not wait for her | Tess's own FAERIS drone |
-| 100-19.2.p00.400.003 | PROPOSED move 19 13 | Speaks | "He's not even" |  |
-| 100-19.2.p00.500.003 | PROPOSED move 19 13 | Relationship | what passes is Joe's to give | Leta Owolowo |
-| 100-19.2.p00.600.006 | PROPOSED move 19 13 | Acts | stops |  |
-| 100-19.2.p00.620.003 | PROPOSED move 19 13 | Knows | two things she cannot say how she knows |  |
-| 100-19.2.p00.800.003 | PROPOSED move 19 13 | Theme | she cannot say how she knows | Secrets and their cost |

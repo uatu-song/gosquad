@@ -2,12 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 730-P2.2.b00.610.001 | move 13 6 | Used | effect only, not shown |  |
 | 730-P2.2.b00.610.002 | move 16 5 | Used | effect only, not shown |  |
+| 730-P2.2.b00.635.001 | move 19 9 | Setup returns | turns up what is already there |  |
+| 730-P2.2.b00.610.003 | move 19 9a | Used | the old cases |  |
 
 ## Rulings (9)
 
@@ -29,9 +31,3 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 730-P2.2.v00.610.001 | PROVISIONAL move 8 2 | Used | effect only, not shown |  |
 | 730-P2.2.v00.610.002 | PROVISIONAL move 8 3 | Used | effect only, not shown |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 730-P2.2.p00.635.001 | PROPOSED move 19 9 | Setup returns | turns up what is already there |  |

@@ -286,3 +286,7 @@ noexpose|710|The squad's identity is not to be threatened||threaten the secret i
 +drone||||individual drones
 CHR-MOTHER-FAERIS|210|Mother FAERIS|CHR-MOTHER-FAERIS|Mother FAERIS
 faerisfield|610|FAERIS's field adaptive abilities (limited range)||field adaptive abilities/field adaptive ability
+# added 2026-12-30 (move 19 ratified, B-0468, B-0469)
+eidolonreading|250|The CADENS reading over Caledonia since the shooting||CADENS reading
+ancientsignals|730|The ancient histories in the signals Jericho studies||ancient histories
+jerichoknows|720|How Jericho knows about Eidolon||for how he knows

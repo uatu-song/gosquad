@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (25)
+## In the ratified shots (28)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -28,9 +28,12 @@ Beats and rulings, not finished pages.
 | 830-20.2.b00.650.020 | move 15 6 | Occurs | raising a glass |  |
 | 830-20.2.b00.650.021 | move 16 7 | Occurs | He walks |  |
 | 830-20.2.b00.650.022 | move 18 4 | Occurs | puts the knife in that person's hand |  |
-| 830-20.2.b00.650.023 | tearing 8 | Occurs | the dark one |  |
-| 830-20.2.b00.650.024 | tearing 9 | Occurs | a shape with too many sides |  |
-| 830-20.2.b00.650.025 | tearing 10 | Occurs | checking the lock |  |
+| 830-20.2.b00.650.023 | move 19 5 | Occurs | carrying Kain's coat |  |
+| 830-20.2.b00.650.024 | move 19 8 | Occurs | Kain takes his coat back without looking at him |  |
+| 830-20.2.b00.650.025 | move 19 9a | Occurs | The two match |  |
+| 830-20.2.b00.650.026 | tearing 8 | Occurs | the dark one |  |
+| 830-20.2.b00.650.027 | tearing 9 | Occurs | a shape with too many sides |  |
+| 830-20.2.b00.650.028 | tearing 10 | Occurs | checking the lock |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (9)
 
@@ -45,10 +48,3 @@ Beats and rulings, not finished pages.
 | 830-20.2.v00.650.007 | PROVISIONAL move 10 1 | Occurs | the suit signifies enough |  |
 | 830-20.2.v00.650.008 | PROVISIONAL move 11 5 | Occurs | He holds the door |  |
 | 830-20.2.v00.650.009 | PROVISIONAL move 11 7 | Occurs | replays to an empty couch |  |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-20.2.p00.650.001 | PROPOSED move 19 5 | Occurs | carrying Kain's coat |  |
-| 830-20.2.p00.650.002 | PROPOSED move 19 8 | Occurs | Kain takes his coat back without looking at him |  |

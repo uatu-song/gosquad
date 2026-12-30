@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (23)
+## In the ratified shots (26)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -29,8 +29,11 @@ Beats and rulings, not finished pages.
 | 100-P2.2.b00.600.007 | dinner at Tess's 6 | Acts | laughs |  |
 | 100-P2.2.b00.860.001 | dinner at Tess's 6 | Makes a joke | The man has more of a problem with me than his daughter moonlighting as a stripper. Men | Deadpan and dry wit |
 | 100-P2.2.b00.600.008 | dinner at Tess's 8 | Acts | veto each one from the table | Korede Owolowo |
+| 100-P2.2.b00.400.005 | move 19 13 | Speaks | something about the chief, a holding shape |  |
+| 100-P2.2.b00.500.007 | move 19 13 | Relationship | what passes is Joe's to give | Tess Whitford |
+| 100-P2.2.b00.600.009 | move 19 13 | Acts | cleans zip-tie cuts on a marcher's wrists |  |
 
-## Rulings (27)
+## Rulings (28)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -61,11 +64,4 @@ Beats and rulings, not finished pages.
 | 100-P2.2.r00.900.025 | B-0396 | Ruled | Maintained: Leta and Korede do not know the Go Squad identities (Tess's included). Leta's motivation for the ball is to get intel that could be useful for the protest organizing. | Korede Owolowo, Tess Whitford, The Go Squad, The policeman's ball |
 | 100-P2.2.r00.900.026 | B-0399, series | Ruled | The benevolent racism at the ball is low-key character defining for Korede. He slowly gets radicalized, rendered complete when his sister (Leta) is killed. The ball is the slow simmer of rage he builds below the surface. | Korede Owolowo, The policeman's ball, Benevolent racism at the ball, Korede's slow radicalization |
 | 100-P2.2.r00.900.027 | B-0449 | Ruled | Around move 19 Tess needs another scene with Leta: either she is on a video call with her, or they are at Leta and Tess's apartment later that night. | Tess Whitford |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-P2.2.p00.400.001 | PROPOSED move 19 13 | Speaks | something about the chief, a holding shape |  |
-| 100-P2.2.p00.500.001 | PROPOSED move 19 13 | Relationship | what passes is Joe's to give | Tess Whitford |
-| 100-P2.2.p00.600.001 | PROPOSED move 19 13 | Acts | cleans zip-tie cuts on a marcher's wrists |  |
+| 100-P2.2.r19.900.028 | B-0469 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, CADENS, FAERIS, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |

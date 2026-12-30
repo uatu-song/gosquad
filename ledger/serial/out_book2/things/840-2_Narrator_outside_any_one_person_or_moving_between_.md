@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (20)
+## In the ratified shots (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,7 +25,8 @@ Beats and rulings, not finished pages.
 | 840-2.2.b00.850.017 | move 16 1 | Holds point of view | lines 1 to 7; third person omniscient (B-0326) |  |
 | 840-2.2.b00.850.018 | move 17 1 | Holds point of view | lines 1 to 5; third person omniscient (B-0326) |  |
 | 840-2.2.b00.850.019 | move 18 1 | Holds point of view | lines 1 to 8; third person omniscient (B-0326) |  |
-| 840-2.2.b00.850.020 | tearing 1 | Holds point of view | lines 1 to 10; outside any one person |  |
+| 840-2.2.b00.850.020 | move 19 1 | Holds point of view | lines 1 to 14; third person omniscient (B-0326) |  |
+| 840-2.2.b00.850.021 | tearing 1 | Holds point of view | lines 1 to 10; outside any one person |  |
 
 ## Rulings (2)
 

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (18)
+## In the ratified shots (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,8 +22,11 @@ Beats and rulings, not finished pages.
 | 830-2.2.b00.650.014 | move 14 5a | Occurs | Ruth catches it again |  |
 | 830-2.2.b00.650.015 | move 17 4 | Occurs | ring after ring |  |
 | 830-2.2.b00.650.016 | move 17 5 | Occurs | The phone rings and rings |  |
-| 830-2.2.b00.650.017 | tearing 1 | Occurs | No ground and no sky |  |
-| 830-2.2.b00.650.018 | tearing 9 | Occurs | It refuses. She waits. It feeds |  |
+| 830-2.2.b00.650.017 | move 19 9 | Occurs | A room. A crowd. A city. |  |
+| 830-2.2.b00.650.018 | move 19 9a | Occurs | a room, a crowd, a city |  |
+| 830-2.2.b00.650.019 | move 19 10 | Occurs | Nothing comes back |  |
+| 830-2.2.b00.650.020 | tearing 1 | Occurs | No ground and no sky |  |
+| 830-2.2.b00.650.021 | tearing 9 | Occurs | It refuses. She waits. It feeds |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
@@ -33,10 +36,3 @@ Beats and rulings, not finished pages.
 | 830-2.2.v00.650.002 | PROVISIONAL move 8 7 | Occurs | so no buttons. Ryu: no buttons |  |
 | 830-2.2.v00.650.003 | PROVISIONAL move 10 2 | Occurs | she looks at who looks at her |  |
 | 830-2.2.v00.650.004 | PROVISIONAL move 11 6 | Occurs | the same gaps taken beside her, the same ribbing |  |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-2.2.p00.650.001 | PROPOSED move 19 9 | Occurs | A room. A crowd. A city. |  |
-| 830-2.2.p00.650.002 | PROPOSED move 19 10 | Occurs | Nothing comes back |  |

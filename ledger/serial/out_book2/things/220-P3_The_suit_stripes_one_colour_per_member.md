@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (12)
+## In the ratified shots (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Beats and rulings, not finished pages.
 | 220-P3.2.b03.220.008 | debate 3 | Wears | green, the one who came in at a run, a holding place | Ruth Carter |
 | 220-P3.2.b03.610.002 | debate 3 | Used | one stripe colour each, matching what Korede saw | The squad's battle suits |
 | 220-P3.2.b03.635.001 | debate 3 | Setup returns | the blurs in the kettle |  |
+| 220-P3.2.b00.610.003 | move 19 3 | Used | purple |  |
 
 ## Rulings (2)
 
@@ -31,9 +32,3 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 220-P3.2.v00.220.001 | PROVISIONAL move 9 4 | Wears | green | Ruth Carter |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 220-P3.2.p00.610.001 | PROPOSED move 19 3 | Used | purple |  |

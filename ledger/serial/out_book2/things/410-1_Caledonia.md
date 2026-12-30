@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (7)
+## In the ratified shots (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,9 +10,10 @@ Beats and rulings, not finished pages.
 | 410-1.2.b01.800.001 | shot 1.7 | Theme | the worst-off blocks, then the gentrified ones | Institutions fail the people they serve |
 | 410-1.2.b00.610.001 | move 13 6 | Used | street level |  |
 | 410-1.2.b00.610.002 | move 14 4 | Used |  |  |
+| 410-1.2.b00.610.003 | move 19 9a | Used |  |  |
 | 410-1.2.b00.210.002 | tearing 1 | Looks | a city at night, far below |  |
-| 410-1.2.b00.610.003 | tearing 7 | Used |  |  |
-| 410-1.2.b00.610.004 | tearing 10 | Used |  |  |
+| 410-1.2.b00.610.004 | tearing 7 | Used |  |  |
+| 410-1.2.b00.610.005 | tearing 10 | Used |  |  |
 
 ## Rulings (5)
 

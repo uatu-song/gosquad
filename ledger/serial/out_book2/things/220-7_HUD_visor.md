@@ -2,12 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 220-7.2.b00.610.001 | move 18 3 | Used | his visor |  |
 | 220-7.2.b00.610.002 | move 18 3a | Used | her visor, he brought it |  |
+| 220-7.2.b00.610.003 | move 19 5 | Used | visor down |  |
 
 ## Rulings (3)
 
@@ -22,9 +23,3 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 220-7.2.v00.220.001 | PROVISIONAL move 9 4 | Wears | stays on | Ruth Carter |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 220-7.2.p00.610.001 | PROPOSED move 19 5 | Used | visor down |  |

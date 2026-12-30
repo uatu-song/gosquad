@@ -377,6 +377,7 @@
 250	P11	stationfeed		The station's camera feed
 250	P12	arenacams		The cameras where Leah is held
 250	P13	insidecomms		Ruth and Tess's comms inside CADENS, through the drone
+250	P14	eidolonreading		The CADENS reading over Caledonia since the shooting
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -1224,6 +1225,7 @@
 720	P21	houseguest		The talk of Bourn's house guest
 720	P22	ahdiaaway		Ahdia is not where the squad thinks she is
 720	P23	ryutip		The anonymous call to the squad is Ryu
+720	P24	jerichoknows		How Jericho knows about Eidolon
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
@@ -1246,6 +1248,7 @@
 730	P8	MEC-CONSTANTS	MEC-CONSTANTS	Constants across timelines
 730	P9	MEC-TIME-TRAVEL	MEC-TIME-TRAVEL	Time travel and timeline erasure
 730	P10	MEC-BASELINE	MEC-BASELINE	Cellular baseline and its decay
+730	P11	ancientsignals		The ancient histories in the signals Jericho studies
 740	1	aref_all		Ahdia's pop culture references, all
 740	2	aref_sj		Ahdia's pop culture references: spoken, a joke
 740	3	aref_sp		Ahdia's pop culture references: spoken, not a joke
@@ -1960,8 +1963,8 @@
 920	P145	b_leahfear		Event: Leah, held and scared, thinks about Firas and fear
 920	P146	b_ruthleaves		Event: Ruth finishes mending Leah and goes to CADENS alone
 920	P147	b_droneoff		Event: Tess sends her FAERIS off Ruth to follow Kain
-920	P148	b_garage		Event: Kain, furious that one of his was taken, orders the chief about; Tess listens
+920	P148	b_garage		Event: Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones
 920	P149	b_eidolonnamed		Event: Jericho names Eidolon to Ruth
 920	P150	b_droneback		Event: The drone goes back to CADENS on its own
 920	P151	b_tessleta		Event: Leta and Tess at the apartment
-920	P152	b_kainhalf		Event: Kain calls the Secretary and sends TRIOMF Security into the neighbourhoods
+920	P152	b_kainhalf		Event: Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (40)
+## In the ratified shots (41)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -46,6 +46,7 @@ Beats and rulings, not finished pages.
 | 100-55.2.b00.620.003 | hall afterward 7 | Knows | doesn't trust her own people |  |
 | 100-55.2.b00.800.002 | hall afterward 7 | Theme | one face at a time | Secrets and their cost |
 | 100-55.2.b00.610.006 | move 15 5b | Used | her house guest |  |
+| 100-55.2.b00.610.007 | move 19 14 | Used | her agency |  |
 
 ## Rulings (27)
 
@@ -113,9 +114,3 @@ Beats and rulings, not finished pages.
 | 100-55.2.v00.860.001 | PROVISIONAL move 10 3a | Makes a joke | And tell Ms. Whitford I say hello | Deadpan and dry wit |
 | 100-55.2.v00.610.003 | PROVISIONAL move 11 4 | Used | hers is the suspicion |  |
 | 100-55.2.v00.610.004 | PROVISIONAL move 11 6 | Used | hers is the suspicion |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-55.2.p00.610.001 | PROPOSED move 19 14 | Used | her agency |  |

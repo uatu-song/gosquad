@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (7)
+## In the ratified shots (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,15 +13,10 @@ Beats and rulings, not finished pages.
 | 810-18.2.b00.800.005 | move 17 3 | Theme | she does not use what she has | Leah Turner |
 | 810-18.2.b00.800.006 | move 17 4b | Theme | she knew what it would bring | Leah Turner |
 | 810-18.2.b00.800.007 | move 18 4 | Theme | the knife goes from hand to hand | The people held with Leah |
+| 810-18.2.b00.800.008 | move 19 2 | Theme | the first thing in the book she decides alone | Ruth Carter |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-18.2.v00.800.001 | PROVISIONAL move 9 10 | Theme | why should she | Ruth Carter |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 810-18.2.p00.800.001 | PROPOSED move 19 2 | Theme | the first thing in the book she decides alone | Ruth Carter |

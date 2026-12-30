@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 430-1.2.b00.610.001 | move 19 14 | Used | on one of the blocks |  |
+
 ## Rulings (10)
 
 | Code | Source | Concept | What | With |
@@ -30,9 +36,3 @@ Beats and rulings, not finished pages.
 | 430-1.2.v00.610.004 | PROVISIONAL move 9 6e | Used | on the old floor |  |
 | 430-1.2.v00.630.001 | PROVISIONAL move 9 6e | Setup planted | its reopening, later in this book or a following one, where and when not set | The Academy is shuttered; its reopening is the payoff |
 | 430-1.2.v00.610.005 | PROVISIONAL move 9 7 | Used | the old floor, shut for months |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 430-1.2.p00.610.001 | PROPOSED move 19 14 | Used | on one of the blocks |  |

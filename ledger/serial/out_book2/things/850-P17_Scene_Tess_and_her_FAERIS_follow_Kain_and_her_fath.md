@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 850-P17.2.p00.650.001 | PROPOSED move 19 3 | Occurs | lines 3 to 12 | Ruth Carter, Tess Whitford, Harding Kain, Chief John Whitford, Dr. Jericho |
+| 850-P17.2.b00.650.001 | move 19 3 | Occurs | lines 3 to 12 | Ruth Carter, Tess Whitford, Harding Kain, Chief John Whitford, Dr. Jericho |

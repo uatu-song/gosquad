@@ -2,20 +2,24 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (8)
+## In the ratified shots (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 195-P4.2.b00.630.001 | hall afterward 1 | Setup planted | nothing helping it along yet |  |
 | 195-P4.2.b00.610.001 | move 13 6 | Used | effect only, not shown |  |
 | 195-P4.2.b00.610.002 | move 16 5 | Used | effect only, not shown |  |
+| 195-P4.2.b00.200.001 | move 19 9 | Fact | part of a larger thing, torn off |  |
+| 195-P4.2.b00.310.001 | move 19 9 | Ability limit | cannot make anyone afraid of something they are not afraid of already |  |
+| 195-P4.2.b00.800.001 | move 19 9 | Theme | it finds what is there and turns it up | Fear response: fight, flight or freeze as fuel |
+| 195-P4.2.b00.200.002 | move 19 9a | Fact | the old accounts have a word for what was there |  |
 | 195-P4.2.b00.600.001 | tearing 8 | Acts | strains after the others |  |
-| 195-P4.2.b00.800.001 | tearing 8 | Theme | strains after what it lost | Grief and how to carry it |
+| 195-P4.2.b00.800.002 | tearing 8 | Theme | strains after what it lost | Grief and how to carry it |
 | 195-P4.2.b00.500.001 | tearing 9 | Relationship | keeper and kept | Bellatrix |
 | 195-P4.2.b00.600.002 | tearing 9 | Acts | refuses, then feeds |  |
 | 195-P4.2.b00.610.003 | tearing 10 | Used | at work |  |
 
-## Rulings (27)
+## Rulings (29)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -46,6 +50,8 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.025 | B-0458 | Ruled | To address here, in order of priority: (1) Ruth's story arc, with her actually doing some investigation; (2) Eidolon's presence more explicitly detailed, perhaps for the first time, and the extent of his abilities to stoke fear; (3) Tess's relationship with her FAERIS. | Ruth Carter, Tess Whitford, FAERIS, Tess's own FAERIS drone, Tess and her FAERIS, a relationship |
 | 195-P4.2.r00.900.026 | B-0459, part of it a maybe | Ruled | Offered as questions and an opportunity: Ruth comes from mending Leah's injury; that may motivate her to step up her investigation inside CADENS, and bring her to Jericho to talk about Eidolon. Jericho has not yet told anyone about Eidolon; this could be the opportunity. | Ruth Carter, Dr. Jericho, Leah Turner, CADENS |
 | 195-P4.2.r19.900.027 | B-0461 | Ruled | Joe's go-ahead to lay move 19 out on the footing agreed in the thread: Ruth leaves from mending Leah and goes to Jericho alone, who names Eidolon; Tess takes her FAERIS off Ruth to spy on Kain and her father, learns of the clones and that her father is a goon. The shots are Claude's proposal, not ratified. | Ruth Carter, Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, FAERIS, Tess's own FAERIS drone, Tess's FAERIS keeps watch over Ruth |
+| 195-P4.2.r19.900.028 | B-0468 | Ruled | When Jericho tells Ruth what Eidolon can do, there needs to be a plausible explanation for how he knows. | Dr. Jericho, Ruth Carter, How Jericho knows about Eidolon |
+| 195-P4.2.r19.900.029 | B-0469 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
@@ -53,11 +59,3 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 195-P4.2.v00.610.001 | PROVISIONAL move 8 2 | Used | effect only, not shown |  |
 | 195-P4.2.v00.610.002 | PROVISIONAL move 8 3 | Used | effect only, not shown |  |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 195-P4.2.p00.200.001 | PROPOSED move 19 9 | Fact | part of a larger thing, torn off |  |
-| 195-P4.2.p00.310.001 | PROPOSED move 19 9 | Ability limit | cannot make anyone afraid of something they are not afraid of already |  |
-| 195-P4.2.p00.800.001 | PROPOSED move 19 9 | Theme | it finds what is there and turns it up | Fear response: fight, flight or freeze as fuel |

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (42)
+## In the ratified shots (54)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -48,8 +48,20 @@ Beats and rulings, not finished pages.
 | 100-23.2.b00.600.006 | move 18 8 | Acts | takes over the city's security |  |
 | 100-23.2.b00.800.005 | move 18 8 | Theme | until order is restored | Power without oversight |
 | 100-23.2.b00.800.006 | move 18 8 | Theme | until order is restored | Fear sold as safety |
+| 100-23.2.b00.500.008 | move 19 5 | Relationship | half a step behind, with his coat | Chief John Whitford |
+| 100-23.2.b00.600.007 | move 19 5 | Acts | walks fast |  |
+| 100-23.2.b00.240.004 | move 19 7 | Mind | furious, not about the arena |  |
+| 100-23.2.b00.400.008 | move 19 7 | Speaks | one of his was taken, did not last the trip, what they cost to grow |  |
+| 100-23.2.b00.500.009 | move 19 7 | Relationship | he says yes anyway | Chief John Whitford |
+| 100-23.2.b00.500.010 | move 19 8 | Relationship | the boss and his man | Chief John Whitford |
+| 100-23.2.b00.600.008 | move 19 8 | Acts | stops, takes his coat back, tells the chief where to stand and when to nod |  |
+| 100-23.2.b00.800.007 | move 19 8 | Theme | tells the chief when to nod | Power without oversight |
+| 100-23.2.b00.400.009 | move 19 14 | Speaks | a call to the Secretary of Defense about Bourn's agency |  |
+| 100-23.2.b00.600.009 | move 19 14 | Acts | does not pull back, sends TRIOMF Security into the neighbourhoods |  |
+| 100-23.2.b00.620.002 | move 19 14 | Knows | the way in and out belongs to one outfit |  |
+| 100-23.2.b00.800.008 | move 19 14 | Theme | he does not pull back | Power without oversight |
 
-## Rulings (39)
+## Rulings (40)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -83,15 +95,16 @@ Beats and rulings, not finished pages.
 | 100-23.2.r19.900.028 | B-0460 | Ruled | Tess might catch something Kain says that is out of context for her. Working knowledge behind it: Kain is furious about having one of his clones kidnapped. Tess learns about the Kain clones, which is valuable, and learns that her father is a goon, not a boss. | Tess Whitford |
 | 100-23.2.r19.900.029 | B-0461 | Ruled | Joe's go-ahead to lay move 19 out on the footing agreed in the thread: Ruth leaves from mending Leah and goes to Jericho alone, who names Eidolon; Tess takes her FAERIS off Ruth to spy on Kain and her father, learns of the clones and that her father is a goon. The shots are Claude's proposal, not ratified. | Ruth Carter, Tess Whitford, Leah Turner, Dr. Jericho, FAERIS, Eidolon, Tess's own FAERIS drone, Tess's FAERIS keeps watch over Ruth |
 | 100-23.2.r00.900.030 | B-0466, series, changed in part by B-0467 | Ruled | The one FAERIS drone can be in many places simultaneously only within a range. (Given to square the one-drone idea with move 19, where sending it after Kain has to leave Ruth without it.) | Translocation (FAERIS), Ruth Carter, FAERIS |
-| 100-23.2.r00.900.031 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
-| 100-23.2.r00.900.032 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
-| 100-23.2.r00.900.033 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
-| 100-23.2.r00.900.034 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
-| 100-23.2.r00.900.035 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
-| 100-23.2.r00.900.036 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
-| 100-23.2.r00.900.037 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
-| 100-23.2.r00.900.038 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
-| 100-23.2.r00.900.039 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
+| 100-23.2.r19.900.031 | B-0469 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Tess Whitford, Leah Turner, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
+| 100-23.2.r00.900.032 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
+| 100-23.2.r00.900.033 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
+| 100-23.2.r00.900.034 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
+| 100-23.2.r00.900.035 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
+| 100-23.2.r00.900.036 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
+| 100-23.2.r00.900.037 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
+| 100-23.2.r00.900.038 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
+| 100-23.2.r00.900.039 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
+| 100-23.2.r00.900.040 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
@@ -102,20 +115,3 @@ Beats and rulings, not finished pages.
 | 100-23.2.v00.800.001 | PROVISIONAL move 9 3 | Theme | should be dead, asks for their vote | Impunity of the powerful |
 | 100-23.2.v00.400.002 | PROVISIONAL move 10 4 | Speaks | praises the chief by first name |  |
 | 100-23.2.v00.500.001 | PROVISIONAL move 10 4 | Relationship | first name | Chief John Whitford |
-
-## PROPOSED beats, not ratified, not in any total (12)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-23.2.p00.500.001 | PROPOSED move 19 5 | Relationship | half a step behind, with his coat | Chief John Whitford |
-| 100-23.2.p00.600.001 | PROPOSED move 19 5 | Acts | walks fast |  |
-| 100-23.2.p00.240.001 | PROPOSED move 19 7 | Mind | furious, not about the arena |  |
-| 100-23.2.p00.400.001 | PROPOSED move 19 7 | Speaks | one of his was taken, did not last the trip, what they cost to grow |  |
-| 100-23.2.p00.500.002 | PROPOSED move 19 7 | Relationship | he says yes anyway | Chief John Whitford |
-| 100-23.2.p00.500.003 | PROPOSED move 19 8 | Relationship | the boss and his man | Chief John Whitford |
-| 100-23.2.p00.600.002 | PROPOSED move 19 8 | Acts | stops, takes his coat back, tells the chief where to stand and when to nod |  |
-| 100-23.2.p00.800.001 | PROPOSED move 19 8 | Theme | tells the chief when to nod | Power without oversight |
-| 100-23.2.p00.400.002 | PROPOSED move 19 14 | Speaks | a call to the Secretary of Defense about Bourn's agency |  |
-| 100-23.2.p00.600.003 | PROPOSED move 19 14 | Acts | does not pull back, sends TRIOMF Security into the neighbourhoods |  |
-| 100-23.2.p00.620.001 | PROPOSED move 19 14 | Knows | the way in and out belongs to one outfit |  |
-| 100-23.2.p00.800.002 | PROPOSED move 19 14 | Theme | he does not pull back | Power without oversight |

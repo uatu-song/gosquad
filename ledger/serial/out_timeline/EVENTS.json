@@ -12389,7 +12389,7 @@
 "at": "T5.2100.140",
 "how": "order",
 "title": "Ruth finishes mending Leah and goes to CADENS alone",
-"why": "M19 1 and 2, PROPOSED; read as the same night because M18 7 and M19 1 show the same mending",
+"why": "M19 1 and 2; read as the same night because M18 7 and M19 1 show the same mending",
 "by": [],
 "part": [],
 "seen": [
@@ -12404,7 +12404,7 @@
 "100-21",
 "100-19"
 ],
-"prop": "PROPOSED"
+"prop": ""
 }
 ]
 },
@@ -12413,7 +12413,7 @@
 "at": "T5.2100.150",
 "how": "order",
 "title": "Tess sends her FAERIS off Ruth to follow Kain",
-"why": "M19 3 and 4, PROPOSED",
+"why": "M19 3 and 4",
 "by": [],
 "part": [],
 "seen": [
@@ -12427,7 +12427,7 @@
 "100-2",
 "100-19"
 ],
-"prop": "PROPOSED"
+"prop": ""
 }
 ]
 },
@@ -12435,8 +12435,8 @@
 "code": "920-P148",
 "at": "T5.2100.160",
 "how": "order",
-"title": "Kain, furious that one of his was taken, orders the chief about; Tess listens",
-"why": "M19 5, 7 and 8, PROPOSED; cut against the lab; \"tomorrow\" fits the podium of M18 8",
+"title": "Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones",
+"why": "M19 5, 7 and 8; cut against the lab; \"tomorrow\" fits the podium of M18 8",
 "by": [],
 "part": [],
 "seen": [
@@ -12451,7 +12451,7 @@
 "100-32",
 "100-19"
 ],
-"prop": "PROPOSED"
+"prop": ""
 },
 {
 "k": "s",
@@ -12464,7 +12464,7 @@
 "100-19",
 "100-32"
 ],
-"prop": "PROPOSED"
+"prop": ""
 }
 ]
 },
@@ -12473,7 +12473,7 @@
 "at": "T5.2100.165",
 "how": "order",
 "title": "Jericho names Eidolon to Ruth",
-"why": "M19 6 and 9 to 11, PROPOSED; cut against the garage",
+"why": "M19 6 and 9 to 11; the first time anyone in the story is told its name; cut against the garage",
 "by": [],
 "part": [],
 "seen": [
@@ -12487,7 +12487,7 @@
 "100-22",
 "100-2"
 ],
-"prop": "PROPOSED"
+"prop": ""
 },
 {
 "k": "s",
@@ -12499,7 +12499,7 @@
 "100-22",
 "100-2"
 ],
-"prop": "PROPOSED"
+"prop": ""
 }
 ]
 },
@@ -12508,7 +12508,7 @@
 "at": "T5.2100.170",
 "how": "order",
 "title": "The drone goes back to CADENS on its own",
-"why": "M19 12, PROPOSED",
+"why": "M19 12",
 "by": [],
 "part": [],
 "seen": [
@@ -12521,7 +12521,7 @@
 "who": [
 "100-19"
 ],
-"prop": "PROPOSED"
+"prop": ""
 }
 ]
 },
@@ -12530,7 +12530,7 @@
 "at": "T5.2100.180",
 "how": "order",
 "title": "Leta and Tess at the apartment",
-"why": "M19 13 \"later that night\", PROPOSED",
+"why": "M19 13 \"later that night\"",
 "by": [],
 "part": [],
 "seen": [
@@ -12545,7 +12545,7 @@
 "190-P1",
 "100-19"
 ],
-"prop": "PROPOSED"
+"prop": ""
 }
 ]
 },
@@ -12553,8 +12553,8 @@
 "code": "920-P152",
 "at": "T5.2100.190",
 "how": "order",
-"title": "Kain calls the Secretary and sends TRIOMF Security into the neighbourhoods",
-"why": "M19 14, PROPOSED; before the podium by order of the garage scene, the beat does not say",
+"title": "Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods",
+"why": "M19 14; before the podium by order of the garage scene, the beat does not say",
 "by": [],
 "part": [],
 "seen": [
@@ -12567,7 +12567,7 @@
 "who": [
 "100-23"
 ],
-"prop": "PROPOSED"
+"prop": ""
 }
 ]
 },

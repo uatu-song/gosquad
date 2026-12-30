@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (16)
+## In the ratified shots (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,6 +22,9 @@ Beats and rulings, not finished pages.
 | 180-4.2.b00.120.014 | move 16 6 | In this class |  | Kain's private security at the rally, The TRIOMF Security jacket, TRIOMF Security, the private security outfit Kain's foundation hires |
 | 180-4.2.b00.120.015 | move 18 2 | In this class |  | TRIOMF Security, the private security outfit Kain's foundation hires |
 | 180-4.2.b00.120.016 | move 18 8 | In this class |  | Kain's foundation, TRIOMF Security, the private security outfit Kain's foundation hires |
+| 180-4.2.b00.120.017 | move 19 5 | In this class |  | TRIOMF Security, the private security outfit Kain's foundation hires |
+| 180-4.2.b00.120.018 | move 19 7 | In this class |  | Kain's copies |
+| 180-4.2.b00.120.019 | move 19 14 | In this class |  | TRIOMF Security, the private security outfit Kain's foundation hires, Kain's copies |
 
 ## Rulings (15)
 
@@ -48,11 +51,3 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 180-4.2.v00.120.001 | PROVISIONAL move 10 4 | In this class |  | Whitford is on Kain's payroll |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 180-4.2.p00.120.001 | PROPOSED move 19 5 | In this class |  | TRIOMF Security, the private security outfit Kain's foundation hires |
-| 180-4.2.p00.120.002 | PROPOSED move 19 7 | In this class |  | Kain's copies |
-| 180-4.2.p00.120.003 | PROPOSED move 19 14 | In this class |  | TRIOMF Security, the private security outfit Kain's foundation hires, Kain's copies |

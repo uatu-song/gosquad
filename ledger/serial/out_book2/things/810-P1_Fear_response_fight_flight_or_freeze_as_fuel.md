@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (12)
+## In the ratified shots (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,8 +16,9 @@ Beats and rulings, not finished pages.
 | 810-P1.2.b00.800.008 | hall afterward 1 | Theme | ordinary fear, nothing helping it yet | The convention crowd |
 | 810-P1.2.b00.800.009 | hall afterward 2 | Theme | goes against the crowd | Ben Bukowski |
 | 810-P1.2.b00.800.010 | move 13 6 | Theme | avoid the march | The people of Caledonia |
-| 810-P1.2.b00.800.011 | tearing 3 | Theme | the fear is eased | The whole being Eidolon is torn from, The person awake at the window |
-| 810-P1.2.b00.800.012 | tearing 10 | Theme | the shaking is back | The person awake at the window |
+| 810-P1.2.b00.800.011 | move 19 9 | Theme | it finds what is there and turns it up | Eidolon |
+| 810-P1.2.b00.800.012 | tearing 3 | Theme | the fear is eased | The whole being Eidolon is torn from, The person awake at the window |
+| 810-P1.2.b00.800.013 | tearing 10 | Theme | the shaking is back | The person awake at the window |
 
 ## Rulings (4)
 
@@ -36,9 +37,8 @@ Beats and rulings, not finished pages.
 | 810-P1.2.v00.800.002 | PROVISIONAL move 8 3 | Theme | before he knows he moved it | The two cops who order from Leah every morning |
 | 810-P1.2.v00.800.003 | PROVISIONAL move 9 6c | Theme | here to face their demons | The Go Squad |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-P1.2.p00.800.001 | PROPOSED move 17 4a-ii | Theme | fear, and what Firas taught about it | Leah Turner |
-| 810-P1.2.p00.800.002 | PROPOSED move 19 9 | Theme | it finds what is there and turns it up | Eidolon |

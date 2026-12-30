@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (45)
+## In the ratified shots (55)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -51,6 +51,16 @@ Beats and rulings, not finished pages.
 | 100-32.2.b00.500.017 | move 18 8 | Relationship | the chief stands next to him | Harding Kain |
 | 100-32.2.b00.600.006 | move 18 8 | Acts | cannot explain the arena, by evening stands next to Kain nodding |  |
 | 100-32.2.b00.800.003 | move 18 8 | Theme | cannot explain it | Institutions fail the people they serve |
+| 100-32.2.b00.610.013 | move 19 1 | Used | his work |  |
+| 100-32.2.b00.500.018 | move 19 5 | Relationship | half a step behind, with his coat | Harding Kain |
+| 100-32.2.b00.600.007 | move 19 5 | Acts | follows half a step behind, carrying Kain's coat |  |
+| 100-32.2.b00.400.006 | move 19 7 | Speaks | yes anyway |  |
+| 100-32.2.b00.500.019 | move 19 7 | Relationship | he says yes anyway | Harding Kain |
+| 100-32.2.b00.620.001 | move 19 7 | Knows | not what Kain means |  |
+| 100-32.2.b00.400.007 | move 19 8 | Speaks | "Yes, sir." |  |
+| 100-32.2.b00.500.020 | move 19 8 | Relationship | the boss and his man | Harding Kain |
+| 100-32.2.b00.600.008 | move 19 8 | Acts | stops when Kain stops |  |
+| 100-32.2.b00.610.014 | move 19 13 | Used | the subject |  |
 
 ## Rulings (10)
 
@@ -77,18 +87,3 @@ Beats and rulings, not finished pages.
 | 100-32.2.v00.500.002 | PROVISIONAL move 10 5 | Relationship | father and daughter | Tess Whitford |
 | 100-32.2.v00.610.001 | PROVISIONAL move 10 5 | Used | on TV |  |
 | 100-32.2.v00.610.002 | PROVISIONAL move 11 7 | Used | on TV |  |
-
-## PROPOSED beats, not ratified, not in any total (10)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-32.2.p00.610.001 | PROPOSED move 19 1 | Used | his work |  |
-| 100-32.2.p00.500.001 | PROPOSED move 19 5 | Relationship | half a step behind, with his coat | Harding Kain |
-| 100-32.2.p00.600.001 | PROPOSED move 19 5 | Acts | follows half a step behind, carrying Kain's coat |  |
-| 100-32.2.p00.400.001 | PROPOSED move 19 7 | Speaks | yes anyway |  |
-| 100-32.2.p00.500.002 | PROPOSED move 19 7 | Relationship | he says yes anyway | Harding Kain |
-| 100-32.2.p00.620.001 | PROPOSED move 19 7 | Knows | not what Kain means |  |
-| 100-32.2.p00.400.002 | PROPOSED move 19 8 | Speaks | "Yes, sir." |  |
-| 100-32.2.p00.500.003 | PROPOSED move 19 8 | Relationship | the boss and his man | Harding Kain |
-| 100-32.2.p00.600.002 | PROPOSED move 19 8 | Acts | stops when Kain stops |  |
-| 100-32.2.p00.610.002 | PROPOSED move 19 13 | Used | the subject |  |

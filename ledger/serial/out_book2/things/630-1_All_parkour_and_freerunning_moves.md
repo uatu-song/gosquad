@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (17)
+## In the ratified shots (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ Beats and rulings, not finished pages.
 | 630-1.2.b00.650.015 | move 15 5a | Occurs | along a ledge | Balance, Tess Whitford |
 | 630-1.2.b00.650.016 | move 15 5a | Occurs | She hangs there | Hang, Tess Whitford |
 | 630-1.2.b00.650.017 | move 15 6a | Occurs | Down again | Climb, Tess Whitford |
+| 630-1.2.b00.650.018 | move 19 5 | Occurs | running to keep the feed | Sprint or running line, Tess Whitford |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (27)
 
@@ -55,9 +56,3 @@ Beats and rulings, not finished pages.
 | 630-1.2.v00.650.025 | PROVISIONAL move 10 1 | Occurs | on a line of her own along rooftops and rail tops | Sprint or running line, Tess Whitford |
 | 630-1.2.v00.650.026 | PROVISIONAL move 10 5 | Occurs | mid-stride along a parapet | Balance, Tess Whitford |
 | 630-1.2.v00.650.027 | PROVISIONAL move 11 6 | Occurs | strung out in a line | Sprint or running line, The Go Squad |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 630-1.2.p00.650.001 | PROPOSED move 19 5 | Occurs | running to keep the feed | Sprint or running line, Tess Whitford |

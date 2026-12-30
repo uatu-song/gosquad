@@ -2,12 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 720-P1.2.b00.610.001 | hall afterward 5 | Used | a low hum stops |  |
 | 720-P1.2.b00.610.002 | hall afterward 7 | Used |  |  |
+| 720-P1.2.b00.610.003 | move 19 11 | Used |  |  |
 
 ## Rulings (1)
 
@@ -21,9 +22,3 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 720-P1.2.v00.610.001 | PROVISIONAL move 8 8 | Used |  |  |
 | 720-P1.2.v00.610.002 | PROVISIONAL move 11 3 | Used |  |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 720-P1.2.p00.610.001 | PROPOSED move 19 11 | Used |  |  |

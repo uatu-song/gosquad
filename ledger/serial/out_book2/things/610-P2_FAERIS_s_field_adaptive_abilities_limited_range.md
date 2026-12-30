@@ -2,6 +2,13 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 610-P2.2.b00.310.001 | move 19 4 | Ability limit | goes anywhere, but these work only within a range, so following Kain leaves Ruth without comms | Tess's own FAERIS drone |
+| 610-P2.2.b00.310.002 | move 19 10 | Ability limit | out of range |  |
+
 ## Rulings (2)
 
 | Code | Source | Concept | What | With |
@@ -14,10 +21,3 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 610-P2.2.v00.300.001 | PROVISIONAL move 10 1 | Uses ability | keeps comms alive inside a secure facility | Tess's own FAERIS drone |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 610-P2.2.p00.310.001 | PROPOSED move 19 4 | Ability limit | goes anywhere, but these work only within a range, so following Kain leaves Ruth without comms | Tess's own FAERIS drone |
-| 610-P2.2.p00.310.002 | PROPOSED move 19 10 | Ability limit | out of range |  |

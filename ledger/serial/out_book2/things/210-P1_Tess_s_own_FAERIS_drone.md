@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,8 +10,15 @@ Beats and rulings, not finished pages.
 | 210-P1.2.b03.610.001 | debate 1 | Used | visible, out of stealth, nobody remarks on it | FAERIS drone (the unit that tracks Ahdia) |
 | 210-P1.2.b00.610.002 | move 18 3 | Used | brings them in |  |
 | 210-P1.2.b00.610.003 | move 18 6 | Used | close round the three of them |  |
+| 210-P1.2.b00.610.004 | move 19 3 | Used | at her shoulder, where it has hung for weeks whenever Ruth is inside |  |
+| 210-P1.2.b00.310.001 | move 19 4 | Ability limit | goes anywhere, but these work only within a range, so following Kain leaves Ruth without comms | FAERIS's field adaptive abilities (limited range) |
+| 210-P1.2.b00.600.001 | move 19 4 | Acts | does not go, turns back toward the building, then goes |  |
+| 210-P1.2.b00.300.002 | move 19 5 | Uses ability | unseen above the lights | Stealth and disappearing |
+| 210-P1.2.b00.600.002 | move 19 5 | Acts | paces them above the lights, unseen |  |
+| 210-P1.2.b00.500.001 | move 19 12 | Relationship | it does not wait for her | Tess Whitford |
+| 210-P1.2.b00.600.003 | move 19 12 | Acts | heads back toward CADENS before it is told, keeps going |  |
 
-## Rulings (8)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,6 +30,7 @@ Beats and rulings, not finished pages.
 | 210-P1.2.r18.900.006 | B-0463, changed in part by B-0464 | Ruled | Tess teleports into the arena parking structure (by her FAERIS). Given in answer to whether a reminder of the drone is needed between moves 10 and 19: this is it. | Tess Whitford, FAERIS, The arena parking structure |
 | 210-P1.2.r00.900.007 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Tess Whitford, Victor Hernandez, Ruth Carter, Ahdia's penthouse, CADENS, FAERIS, The squad gets Leah out without Ahdia, The arena parking structure |
 | 210-P1.2.r00.900.008 | B-0465, series, changed in part by B-0466 | Ruled | Earlier, individual drones are said to tail each character. The cooler explanation, preferred by Joe: the FAERIS drones are actually just the one drone, using quantum mechanics displacement to be everywhere it needs to be simultaneously. It is a sentient AI that no one considers sentient. | Mother FAERIS, Translocation (FAERIS), FAERIS, FAERIS drone (the unit that tracks Ahdia), FAERIS becomes aware |
+| 210-P1.2.r19.900.009 | B-0469 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
@@ -32,15 +40,3 @@ Beats and rulings, not finished pages.
 | 210-P1.2.v00.300.001 | PROVISIONAL move 10 1 | Uses ability | unseen inside CADENS | Stealth and disappearing |
 | 210-P1.2.v00.300.002 | PROVISIONAL move 10 1 | Uses ability | keeps comms alive inside a secure facility | FAERIS's field adaptive abilities (limited range) |
 | 210-P1.2.v00.610.001 | PROVISIONAL move 10 1 | Used | rides with Ruth in stealth |  |
-
-## PROPOSED beats, not ratified, not in any total (7)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 210-P1.2.p00.610.001 | PROPOSED move 19 3 | Used | at her shoulder, where it has hung for weeks whenever Ruth is inside |  |
-| 210-P1.2.p00.310.001 | PROPOSED move 19 4 | Ability limit | goes anywhere, but these work only within a range, so following Kain leaves Ruth without comms | FAERIS's field adaptive abilities (limited range) |
-| 210-P1.2.p00.600.001 | PROPOSED move 19 4 | Acts | does not go, turns back toward the building, then goes |  |
-| 210-P1.2.p00.300.001 | PROPOSED move 19 5 | Uses ability | unseen above the lights | Stealth and disappearing |
-| 210-P1.2.p00.600.002 | PROPOSED move 19 5 | Acts | paces them above the lights, unseen |  |
-| 210-P1.2.p00.500.001 | PROPOSED move 19 12 | Relationship | it does not wait for her | Tess Whitford |
-| 210-P1.2.p00.600.003 | PROPOSED move 19 12 | Acts | heads back toward CADENS before it is told, keeps going |  |

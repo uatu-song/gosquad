@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 250-P13.2.b00.635.001 | move 19 10 | Setup returns | the drone is out of range, so the line is dead |  |
+
 ## Rulings (1)
 
 | Code | Source | Concept | What | With |
@@ -13,9 +19,3 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 250-P13.2.v00.630.001 | PROVISIONAL move 10 1 | Setup planted | shared in talk between them, the line is not written |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 250-P13.2.p00.635.001 | PROPOSED move 19 10 | Setup returns | the drone is out of range, so the line is dead |  |

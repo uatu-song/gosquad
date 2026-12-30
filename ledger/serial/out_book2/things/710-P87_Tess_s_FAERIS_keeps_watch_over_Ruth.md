@@ -2,11 +2,16 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P87.2.b00.635.001 | move 18 3 | Setup returns | it is free because Ruth is on the rescue, not inside CADENS |  |
+| 710-P87.2.b00.635.002 | move 19 3 | Setup returns |  |  |
+| 710-P87.2.b00.635.003 | move 19 4 | Setup returns | she takes it off Ruth |  |
+| 710-P87.2.b00.640.001 | move 19 10 | Pays off | she is alone |  |
+| 710-P87.2.b00.610.001 | move 19 11 | Used | what it cost |  |
+| 710-P87.2.b00.635.004 | move 19 12 | Setup returns |  |  |
 
 ## Rulings (2)
 
@@ -20,13 +25,3 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P87.2.v00.630.001 | PROVISIONAL move 10 1 | Setup planted | the drone is in there with Ruth |  |
-
-## PROPOSED beats, not ratified, not in any total (5)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 710-P87.2.p00.635.001 | PROPOSED move 19 3 | Setup returns |  |  |
-| 710-P87.2.p00.635.002 | PROPOSED move 19 4 | Setup returns | she takes it off Ruth |  |
-| 710-P87.2.p00.640.001 | PROPOSED move 19 10 | Pays off | she is alone |  |
-| 710-P87.2.p00.610.001 | PROPOSED move 19 11 | Used | what it cost |  |
-| 710-P87.2.p00.635.003 | PROPOSED move 19 12 | Setup returns |  |  |

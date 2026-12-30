@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (19)
+## In the ratified shots (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,6 +25,8 @@ Beats and rulings, not finished pages.
 | 710-P7.2.b00.610.012 | hall afterward 6 | Used |  |  |
 | 710-P7.2.b00.610.013 | move 13 1a | Used | being here that night |  |
 | 710-P7.2.b00.610.014 | move 16 4 | Used |  |  |
+| 710-P7.2.b00.610.015 | move 19 6 | Used |  |  |
+| 710-P7.2.b00.610.016 | move 19 9a | Used | since that night |  |
 
 ## Rulings (32)
 
@@ -72,9 +74,3 @@ Beats and rulings, not finished pages.
 | 710-P7.2.v00.610.003 | PROVISIONAL move 9 7 | Used | on the news |  |
 | 710-P7.2.v00.610.004 | PROVISIONAL move 9 8 | Used | on the news |  |
 | 710-P7.2.v00.610.005 | PROVISIONAL move 9 11 | Used | not the end of it |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 710-P7.2.p00.610.001 | PROPOSED move 19 6 | Used |  |  |

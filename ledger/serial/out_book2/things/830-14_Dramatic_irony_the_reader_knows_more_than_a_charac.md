@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (21)
+## In the ratified shots (24)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -27,6 +27,9 @@ Beats and rulings, not finished pages.
 | 830-14.2.b00.650.019 | move 17 1 | Occurs | Nobody on the street knows what set it off |  |
 | 830-14.2.b00.650.020 | move 17 5a | Occurs | the reader is not shown who makes it |  |
 | 830-14.2.b00.650.021 | move 17 5b | Occurs | Ruth does not know there is an emergency |  |
+| 830-14.2.b00.650.022 | move 19 2 | Occurs | "What does that to people?" |  |
+| 830-14.2.b00.650.023 | move 19 7 | Occurs | Tess hears it without its context |  |
+| 830-14.2.b00.650.024 | move 19 14 | Occurs | They do not know who else lives there |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
@@ -37,11 +40,3 @@ Beats and rulings, not finished pages.
 | 830-14.2.v00.650.003 | PROVISIONAL move 8 8 | Occurs | He says he saw nothing |  |
 | 830-14.2.v00.650.004 | PROVISIONAL move 9 7 | Occurs | Bourn does not reveal herself to them |  |
 | 830-14.2.v00.650.005 | PROVISIONAL move 11 5 | Occurs | He means it |  |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-14.2.p00.650.001 | PROPOSED move 19 2 | Occurs | "What does that to people?" |  |
-| 830-14.2.p00.650.002 | PROPOSED move 19 7 | Occurs | Tess hears it without its context |  |
-| 830-14.2.p00.650.003 | PROPOSED move 19 14 | Occurs | They do not know who else lives there |  |

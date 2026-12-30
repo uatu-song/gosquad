@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (7)
+## In the ratified shots (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Beats and rulings, not finished pages.
 | 810-13.2.b00.800.005 | move 18 1 | Theme | they go without her | The Go Squad |
 | 810-13.2.b00.800.006 | move 18 4 | Theme | cannot carry one out past the rest | Victor Hernandez |
 | 810-13.2.b00.800.007 | move 18 6 | Theme | they do it without Ahdia | The Go Squad |
+| 810-13.2.b00.800.008 | move 19 4 | Theme | she leaves Ruth unwatched | Tess Whitford |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
@@ -21,9 +22,3 @@ Beats and rulings, not finished pages.
 | 810-13.2.v00.800.001 | PROVISIONAL move 9 6a | Theme | excited together | The Go Squad |
 | 810-13.2.v00.800.002 | PROVISIONAL move 9 6b | Theme | the two who disagree loudest move as one thing | Ben Bukowski, Victor Hernandez |
 | 810-13.2.v00.800.003 | PROVISIONAL move 11 6 | Theme | they do not treat Tess any differently | The Go Squad |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 810-13.2.p00.800.001 | PROPOSED move 19 4 | Theme | she leaves Ruth unwatched | Tess Whitford |
