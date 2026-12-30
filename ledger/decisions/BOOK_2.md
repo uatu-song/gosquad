@@ -1142,3 +1142,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Asked who she was calling, Leah answers: "Your mom. I wanted to tell her what an outstanding job her Hitler youth son is doing, protecting and serving." (Replaces Claude's "She gives him nothing.")
 
 **Filed:** ARCS:CHR-LEAH; amends B-0431
+
+## 2026-12-30: Move 17: her line invites more pain, knowingly (B-0433)
+
+**Joe, verbatim:** "It invites more pain, which she knew was going to happen."
+
+**Ruled:** Leah's Your mom line invites more pain, and she knew that was going to happen when she said it.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0432
