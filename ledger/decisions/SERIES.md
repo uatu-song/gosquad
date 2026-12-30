@@ -275,3 +275,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Firas is the first CR-7 recipient in Book 1, treated for a bullet wound. So CR-7 treats physical injury, which is what lets it work on Leah's knee (B-0501). Book 1 page: Ruth, 'It's designed for trauma patients. Gunshot wounds. Burns. Severe tissue damage.'
 
 **Filed:** MECHANICS:MEC-CR7, ARCS:CHR-FIRAS
+
+## 2026-12-30: FAERIS can prevent Eidolon from infecting someone it protects (B-0511)
+
+**Joe, verbatim:** "Let's take the FAERIS effect a step further. Not only can it detect Eidolon, it can prevent (not neutralize) Eidolon from infecting someone they protect with their field adaptive abilities (the magic wand so far, I know). This is helpful to keep our heroes unimpaired in that moment, but also making Tess realize how she failed Ruth."
+
+**Ruled:** A step further than detection (B-0478): with its field adaptive abilities FAERIS can prevent, not neutralize, Eidolon from infecting someone it protects. Joe notes field adaptive abilities are the magic wand so far. Two uses: it keeps the heroes unimpaired in that moment, and it makes Tess realize how she failed Ruth (SETUP: Tess takes her drone off Ruth at move 19; PAYOFF: Tess's realization).
+
+**Filed:** MECHANICS:MEC-FAERIS-TELEPORT, ARCS:CHR-TESS, ARCS:CHR-EIDOLON; amends B-0478

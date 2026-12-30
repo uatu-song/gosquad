@@ -1646,3 +1646,27 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Leta and Korede also become infected by Eidolon and turn on Tess. Which move is not placed. This brings Korede back into Book 2 after the ball (changes B-0412 to that extent).
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-TESS, ARCS:CHR-EIDOLON, REL:CHR-TESS+CHR-LETA; amends B-0412
+
+## 2026-12-30: The march goes to TRIOMF headquarters, against Kain's presidency (B-0509)
+
+**Joe, verbatim:** "The march is organized to march against TRIOMF headquarters to oppose his presidency that "represents everything wrong with the country" or something."
+
+**Ruled:** The march is organized to march on TRIOMF headquarters, to oppose Kain's presidency, which 'represents everything wrong with the country' or something. Which march this is (the one at moves 20-21, or the climax march at 31-34) was asked of Joe and is not yet answered.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-KAIN; amends B-0495
+
+## 2026-12-30: Leeway: the mob remembers nothing once Eidolon is neutralized (B-0510)
+
+**Joe, verbatim:** "Remember, we have lots of leeway here because the mob won't remember anything after they neutralize Eidolon at least for the conclusion of this book"
+
+**Ruled:** There is lots of leeway in what the infected crowd does and sees, because the mob will not remember anything after the squad neutralize Eidolon, at least for the conclusion of this book. (Covers Leta and Korede turning on Tess, and what the crowd sees at the unmasking.)
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0187
+
+## 2026-12-30: Move 19: Tess's line to her FAERIS as she takes it off Ruth (B-0512)
+
+**Joe, verbatim:** ""She'll be fine, we'll be right back, we have to [whatever reason she feels compelled to peel away]""
+
+**Ruled:** Tess's line to her drone at move 19 is Joe's, replacing Claude's ('She's fine. It's one night.'): "She'll be fine, we'll be right back, we have to [whatever reason she feels compelled to peel away]". The bracket is his placeholder; the reason is not written. SETUP for Tess realizing she failed Ruth (B-0511).
+
+**Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-19; amends B-0469
