@@ -107,3 +107,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Cataclysm totems are the whole reason CADENS exists.
 
 **Filed:** book-level
+
+## 2026-12-29: The Seed and Montana (B-0261)
+
+**Joe, verbatim:** "It was never in Montana. That's not the reason they went camping there in chapter 2 book 1"
+
+**Ruled:** The Hyper Seed was never in Montana. The Seed is not the reason the family went camping there in chapter 2. (Chapter 14b's page currently has Bourn and Mack saying the parents found the Seed's location in Montana and died protecting it; page not changed.)
+
+**Filed:** MECHANICS:MEC-HYPER-SEED, ARCS:CHR-BELLATRIX
