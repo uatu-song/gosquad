@@ -82,7 +82,7 @@ Outlined like a Curb script (Joe, B-0295): what happens and who takes which side
    - Ahdia answers, "I'm saying it out loud to see if it sounds less insane." Her eyes roll up and then she shrugs. "Nope. Still insane."
    It plays as a joke and it catches a new reader up.
 10. Ahdia keeps it light the whole way through. She has a gas-station drink and a joke for every turn, and she makes herself the punchline before anyone can make her the subject. It works. Nobody looks at her for longer than the joke lasts.
-11. Leah has checked her phone three times and put it face down each time. The fourth time it rings. It is Victor, from holding. He marched as a civilian and got swept up with the marchers. The argument about whether the cops were doing their jobs stops, because the cops have one of theirs. Everyone talks at once about bail.
+11. Leah has checked her phone three times and put it face down each time. The fourth time it rings. It is Victor, from holding. He marched as a civilian and got swept up with the marchers. The argument about whether the cops were doing their jobs stops, because the cops have one of theirs. Everyone talks at once. (Joe, later the same night: protesters aren't detained long before they're released with a summons, so nobody has to go and get him. His first note said "bailed out"; how this beat ends is his to settle.)
 12. In the noise, Ahdia's door closes. Nobody sees her go.
 
 ## Chapter 4 (move 2, present day) — scene set by Joe 2026-12-29; shots NOT laid out yet

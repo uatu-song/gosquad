@@ -311,3 +311,11 @@ Ahdia answers, "I'm saying it out loud to see if it sounds less insane." A eyes 
 **Ruled:** Move 2 is the debate (MCC, roof, penthouse) together with the CR-7 treatment with Ryu that follows it. The debate's beats are move 2's shots; it is not a piece outside the move map.
 
 **Filed:** CHAPTERS:CH-2-03, CHAPTERS:CH-2-04, ARCS:CHR-AHDIA
+
+## 2026-12-30: Detained protesters; Ben does not go to the precinct (B-0313)
+
+**Joe, verbatim:** "he doesn't need to do that. Protesters aren't detained long before they're released with a summons."
+
+**Ruled:** Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-BEN, CHAPTERS:CH-2-03; amends B-0292
