@@ -745,3 +745,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The scene where Tess is convinced to go to the ball: Tess goes home, Leta joins her eventually, and it can be conflated with Korede coming over for dinner; the three of them discuss it there. (Context: the ball is at move 15, while this discussion was recorded at move 20 and the invitation at 19; where the invitation now goes is not set.)
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-KOREDE; amends B-0204
+
+## 2026-12-30: Tess hides her father's contact; Ruth confronts her; an embarrassing reveal (B-0383)
+
+**Joe, verbatim:** "Honestly, maybe we can use this even more. Tess is hiding something, growing suspicions. Ruth confronts her eventually. Tess confesses, her father reached out to her. "What did he want?" And then an embarrassing reveal."
+
+**Ruled:** Offered as a maybe, to use the ball thread more: Tess is hiding something and suspicions grow. Ruth eventually confronts her. Tess confesses that her father reached out to her. Ruth asks "What did he want?" and then comes an embarrassing reveal. (What the reveal is and where the confrontation sits are not said.)
+
+**Filed:** ARCS:CHR-TESS, REL:CHR-RUTH+CHR-TESS
