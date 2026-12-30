@@ -577,3 +577,27 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional.
 
 **Filed:** book-level
+
+## 2026-12-30: The shuttered Academy is a setup (B-0360)
+
+**Joe, verbatim:** "let's set up the parkour academy here to payoff later at some point in this book or a following book."
+
+**Ruled:** The Parkour Academy scene at the end of the training run (move 9) is a setup, to pay off later at some point in Book 2 or a following book. The payoff is not set. Filed in PROMISES as open.
+
+**Filed:** book-level
+
+## 2026-12-30: The Academy's payoff is its reopening (B-0361)
+
+**Joe, verbatim:** "reopening"
+
+**Ruled:** The payoff for the shuttered Parkour Academy set up at move 9 is the Academy reopening, later in Book 2 or in a following book. Where and when is not set.
+
+**Filed:** book-level; amends B-0360
+
+## 2026-12-30: Move 9: Ruth leads them to the Academy; they train (B-0362)
+
+**Joe, verbatim:** "Ruth leads them there to bring them back to their roots, but also to face their demons. It's her showing her leadership when all she's doing is what she feels is the right thing to do. They train."
+
+**Ruled:** Ruth leads the squad to the shuttered Parkour Academy to bring them back to their roots, and also to face their demons. It is her showing her leadership when all she is doing is what she feels is the right thing to do. They train there.
+
+**Filed:** ARCS:CHR-RUTH
