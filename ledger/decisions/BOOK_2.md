@@ -609,3 +609,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The Parkour Academy scene needs to show, not tell, as much about Firas as it can: pictures, and the dagger mentioned in Book 1 (which is still on the Book 1 pages: on the filing cabinet inside his office door, 12:121 and 12:179).
 
 **Filed:** ARCS:CHR-FIRAS
+
+## 2026-12-30: Bourn herself comes to Ruth at the Academy (B-0365)
+
+**Joe, verbatim:** "Is Ruth in CADENS by move 10? That means Bourn approaches her before that? Maybe at the Parkour Academy after they're done training? [then, asked whether Ryu carries the message or Bourn comes herself:] Bourn herself"
+
+**Ruled:** Bourn approaches Ruth before move 10, herself and in person, at the Parkour Academy after the squad is done training. She makes the ask there; by move 10 Ruth is inside CADENS already knowing why. This replaces Ryu carrying the message, and Bourn's office conversation in move 10 moves to the Academy.
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-RUTH
