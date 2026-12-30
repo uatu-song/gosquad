@@ -227,3 +227,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ryu's line at 15:131 now spells it out in Joe's words ('We can monitor the warehouse, Kain, and even you when you're using your powers, to some extent, but we can't decipher the man's math.'), followed by a new line from Ahdia at 15:133: 'What? I thought you guys could count the hairs in my nose. You can't peek over his shoulder during the exam?' Applied.
 
 **Filed:** ARCS:CHR-JERICHO, ARCS:CHR-AHDIA; amends B-0278
+
+## 2026-12-30: ch15: order of the Jericho exchange (B-0280)
+
+**Joe, verbatim:** "(Joe typed the three lines in this order: Ryu's Jericho line; Ahdia's "What? I thought you guys could count the hairs in my nose. You can't peek over his shoulder during the exam?"; Ryu's "We can monitor the warehouse, Kain, and even you when you're using your powers, to some extent, but we can't decipher the man's math.")"
+
+**Ruled:** Order set by Joe: Ryu's Jericho line ending 'even we don't know how.'; then Ahdia's 'count the hairs in my nose' line; then Ryu's 'We can monitor the warehouse, Kain, and even you... but we can't decipher the man's math.' Applied at 15:131 to 135.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0279

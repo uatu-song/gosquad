@@ -336,3 +336,14 @@ Content from Joe (B-0269); wording Claude's, approved by number. Item 23 (cuttin
 >
 > “What? I thought you guys could count the hairs in my nose. You can’t peek over his shoulder during the exam?”
 
+
+### 31. Chapter 15, lines 131 to 135, reordered exactly as Joe typed it (replaces item 30)
+
+**After**
+
+> “I don’t know. Maybe? CADENS has been studying Temporalists for decades, and we’re still behind Dr. Raz Jericho, the guy your brother tried rescuing at the warehouse that night. He’s leaps and bounds ahead of us and even we don’t know how.”
+>
+> “What? I thought you guys could count the hairs in my nose. You can’t peek over his shoulder during the exam?”
+>
+> “We can monitor the warehouse, Kain, and even you when you’re using your powers, to some extent, but we can’t decipher the man’s math.”
+
