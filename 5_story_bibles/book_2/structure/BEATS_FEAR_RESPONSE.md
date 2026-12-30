@@ -430,6 +430,8 @@ From the board: Tess's own pawn lunges at Kain's side (the game notes call it a 
 3. It is everywhere by breakfast. She is pleased with herself.
 4. KAIN'S ANSWER is not to pull the jackets back. (Which of the four it lands on is Joe's to pick: a jacket posted at the door of Victor's non-profit "for your protection"; the foundation's name on the shuttered Academy; men asking after Dr. Matsuda at CADENS's gate; or something through Jericho.)
 5. Tess sees what she brought home.
+6. TESS AND LETA (Joe, B-0449): Tess needs another scene with Leta here. Either she is on a video call with her, or they are at Leta and Tess's apartment later that night. What passes between them is Joe's to give.
+("Jackets" in these beats means the men of the private security outfit paid by Kain's foundation, the one Ben took a job with at move 14. They are not cops.)
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
