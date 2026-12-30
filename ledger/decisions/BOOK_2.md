@@ -11,3 +11,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md.
 
 **Filed:** CHAPTERS:CH-2-02, ORGS:ORG-GO-SQUAD
+
+## 2026-12-29: chapter 3 (B-0234)
+
+**Joe, verbatim:** "Chapter three now. Flashback that segues from the end of ch 2"
+
+**Ruled:** Chapter 3 is a flashback that segues from the end of chapter 2 (Korede's million views). It is the one Firas flashback kept early (B-0214).
+
+**Filed:** book-level
