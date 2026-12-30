@@ -21,7 +21,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.b03.600.003 | debate 7 | Acts | won't sit until she has looked everyone over |  |
 | 100-2.2.b04.610.002 | treatment 6 | Used | asked and got "fine." |  |
 
-## Rulings (49)
+## Rulings (50)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -64,16 +64,17 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.037 | B-0365, changed in part by B-0366 | Ruled | Bourn approaches Ruth before move 10, herself and in person, at the Parkour Academy after the squad is done training. She makes the ask there; by move 10 Ruth is inside CADENS already knowing why. This replaces Ryu carrying the message, and Bourn's office conversation in move 10 moves to the Academy. | Director Harriet Bourn, The Go Squad, The parkour school (the Academy), Parkour and freerunning, CADENS, Dr. Ryu Matsuda |
 | 100-2.2.r00.900.038 | B-0366 | Ruled | At the Academy Bourn does not reveal herself to the rest of the squad. She waits until they leave. Ruth lingers behind and goes into the office, and Bourn is waiting for her there. | Director Harriet Bourn, Firas Bacchus, The Go Squad, The parkour school (the Academy) |
 | 100-2.2.r00.900.039 | B-0368 | Ruled | In Firas's office Bourn is asking for help. Ruth wonders why she should. Bourn makes a case: it doesn't stop with Geneva; nobody has any idea who can do what with possible access to CADENS tech and resources; everyone is in danger. This replaces Claude's line that Ruth says yes too fast. | Director Harriet Bourn, Firas Bacchus, CADENS, Geneva Windrow, Who has access to CADENS tech and resources |
-| 100-2.2.r00.900.040 | B-0369, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | The Go Squad, The parkour school (the Academy), Director Harriet Bourn, Geneva Windrow, Geneva's assassination, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
-| 100-2.2.r00.900.041 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.042 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.043 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.044 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.045 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.046 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.047 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.048 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.049 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r00.900.040 | B-0369, changed in part by B-0370, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | The Go Squad, The parkour school (the Academy), Director Harriet Bourn, Geneva Windrow, Geneva's assassination, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
+| 100-2.2.r00.900.041 | B-0370 | Ruled | The news broadcast about Windrow's death that Ruth hears from the Academy office is Bourn's doing, to get her attention. | Director Harriet Bourn, The parkour school (the Academy), Geneva Windrow, Geneva's assassination |
+| 100-2.2.r00.900.042 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.043 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.044 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.045 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.046 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.047 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.048 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.049 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.050 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (59)
 

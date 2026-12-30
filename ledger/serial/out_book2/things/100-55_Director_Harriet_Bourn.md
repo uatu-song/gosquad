@@ -46,7 +46,7 @@ Beats and rulings, not finished pages.
 | 100-55.2.b00.620.003 | hall afterward 7 | Knows | doesn't trust her own people |  |
 | 100-55.2.b00.800.002 | hall afterward 7 | Theme | one face at a time | Secrets and their cost |
 
-## Rulings (22)
+## Rulings (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -70,10 +70,11 @@ Beats and rulings, not finished pages.
 | 100-55.2.r00.900.018 | B-0365, changed in part by B-0366 | Ruled | Bourn approaches Ruth before move 10, herself and in person, at the Parkour Academy after the squad is done training. She makes the ask there; by move 10 Ruth is inside CADENS already knowing why. This replaces Ryu carrying the message, and Bourn's office conversation in move 10 moves to the Academy. | Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, CADENS, Dr. Ryu Matsuda |
 | 100-55.2.r00.900.019 | B-0366 | Ruled | At the Academy Bourn does not reveal herself to the rest of the squad. She waits until they leave. Ruth lingers behind and goes into the office, and Bourn is waiting for her there. | Ruth Carter, Firas Bacchus, The Go Squad, The parkour school (the Academy) |
 | 100-55.2.r00.900.020 | B-0368 | Ruled | In Firas's office Bourn is asking for help. Ruth wonders why she should. Bourn makes a case: it doesn't stop with Geneva; nobody has any idea who can do what with possible access to CADENS tech and resources; everyone is in danger. This replaces Claude's line that Ruth says yes too fast. | Ruth Carter, Firas Bacchus, CADENS, Geneva Windrow, Who has access to CADENS tech and resources |
-| 100-55.2.r00.900.021 | B-0369, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | Ruth Carter, The Go Squad, The parkour school (the Academy), Geneva Windrow, Geneva's assassination, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
-| 100-55.2.r00.900.022 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
+| 100-55.2.r00.900.021 | B-0369, changed in part by B-0370, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | Ruth Carter, The Go Squad, The parkour school (the Academy), Geneva Windrow, Geneva's assassination, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
+| 100-55.2.r00.900.022 | B-0370 | Ruled | The news broadcast about Windrow's death that Ruth hears from the Academy office is Bourn's doing, to get her attention. | Ruth Carter, The parkour school (the Academy), Geneva Windrow, Geneva's assassination |
+| 100-55.2.r00.900.023 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (22)
+## Ratified PROVISIONALLY, expected to change, counted apart (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -82,11 +83,12 @@ Beats and rulings, not finished pages.
 | 100-55.2.v00.220.001 | PROVISIONAL move 9 8 | Wears | the coat she wore backstage |  |
 | 100-55.2.v00.500.001 | PROVISIONAL move 9 8 | Relationship | alone together | Ruth Carter |
 | 100-55.2.v00.600.002 | PROVISIONAL move 9 8 | Acts | waits there for Ruth |  |
+| 100-55.2.v00.600.003 | PROVISIONAL move 9 8 | Acts | put the broadcast on to get Ruth's attention |  |
 | 100-55.2.v00.610.001 | PROVISIONAL move 9 8 | Used | comes out of the coat, in a sleeve | The crossed-out page Bourn keeps |
 | 100-55.2.v00.800.002 | PROVISIONAL move 9 8 | Theme | keeps the page in a sleeve | Grief and how to carry it |
 | 100-55.2.v00.400.001 | PROVISIONAL move 9 9 | Speaks | asks for help |  |
 | 100-55.2.v00.500.002 | PROVISIONAL move 9 9 | Relationship | Bourn needs her | Ruth Carter |
-| 100-55.2.v00.600.003 | PROVISIONAL move 9 9 | Acts | asks for help |  |
+| 100-55.2.v00.600.004 | PROVISIONAL move 9 9 | Acts | asks for help |  |
 | 100-55.2.v00.620.001 | PROVISIONAL move 9 9 | Knows | can't ask her own floor |  |
 | 100-55.2.v00.800.003 | PROVISIONAL move 9 9 | Theme | cannot ask her own floor | Secrets and their cost |
 | 100-55.2.v00.500.003 | PROVISIONAL move 9 10 | Relationship | Ruth pushes back | Ruth Carter |
@@ -97,5 +99,5 @@ Beats and rulings, not finished pages.
 | 100-55.2.v00.500.005 | PROVISIONAL move 9 12 | Relationship | her answer is not set here | Ruth Carter |
 | 100-55.2.v00.620.002 | PROVISIONAL move 9 12 | Knows | doesn't know what Ruth would be looking for |  |
 | 100-55.2.v00.500.006 | PROVISIONAL move 10 2 | Relationship | hidden | Ruth Carter |
-| 100-55.2.v00.600.004 | PROVISIONAL move 10 2 | Acts | passes her in a corridor and does not know her |  |
+| 100-55.2.v00.600.005 | PROVISIONAL move 10 2 | Acts | passes her in a corridor and does not know her |  |
 | 100-55.2.v00.800.005 | PROVISIONAL move 10 2 | Theme | does not know her | Secrets and their cost |

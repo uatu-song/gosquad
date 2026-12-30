@@ -3,7 +3,7 @@
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 37: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 5, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 492 in force (309 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 493 in force (310 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -15,7 +15,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 5 | 21 | 5 |  |
-| 100-2 | Ruth Carter | 5 | 49 | 21 |  |
+| 100-2 | Ruth Carter | 5 | 50 | 21 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 30 | 113 | 5 |  |
@@ -26,7 +26,7 @@
 | 100-22 | Dr. Jericho |  | 30 | 4 |  |
 | 100-23 | Harding Kain | 1 | 34 | 2 |  |
 | 100-32 | Chief John Whitford | 1 | 8 | 3 |  |
-| 100-55 | Director Harriet Bourn | 19 | 22 | 7 |  |
+| 100-55 | Director Harriet Bourn | 19 | 23 | 7 |  |
 | 100-66 | Dr. Ryu Matsuda | 13 | 28 | 5 |  |
 | 100-76 | The Secretary of Defense | 1 | 8 |  |  |
 | 100-P1 | Korede Owolowo | 13 | 34 |  |  |
@@ -34,7 +34,7 @@
 | 100-P3 | Isaiah Bennett | 6 | 8 |  |  |
 | 100-P4 | The riot cop kicked half a block | 1 |  |  |  |
 | 100-P5 | The person awake at the window | 2 |  |  |  |
-| 100-P6 | Geneva Windrow | 23 | 60 | 7 |  |
+| 100-P6 | Geneva Windrow | 23 | 61 | 7 |  |
 | 100-P7 | The shooter, no face shown | 1 | 8 |  |  |
 | 100-P8 | Officer Webb | 1 | 5 |  |  |
 | 100-P9 | Diana (Ahdia Prime) |  | 20 |  |  |
@@ -249,7 +249,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 430-1 | The parkour school (the Academy) |  | 9 | 4 |  |
+| 430-1 | The parkour school (the Academy) |  | 10 | 4 |  |
 | 430-2 | Firas's office at the Academy |  |  | 7 |  |
 | 430-3 | The Academy climbing wall |  |  | 1 |  |
 | 430-5 | The room over the Academy office |  |  | 1 |  |
@@ -368,7 +368,7 @@
 | 710-P4 | The million views | 1 | 4 |  |  |
 | 710-P5 | Firas's line on fear | 1 | 3 |  |  |
 | 710-P6 | The tearing: Eidolon's origin | 10 | 6 |  |  |
-| 710-P7 | Geneva's assassination | 17 | 31 | 5 |  |
+| 710-P7 | Geneva's assassination | 17 | 32 | 5 |  |
 | 710-P8 | The convention and Geneva's speech | 12 | 9 |  |  |
 | 710-P9 | Suspicion falls on Tess |  | 4 | 5 |  |
 | 710-P10 | The policeman's ball |  | 9 |  |  |
@@ -623,6 +623,7 @@
 | 920-P69 | Event: Ruth's first day inside CADENS, knowing why |  |  | 1 |  |
 | 920-P70 | Event: Bourn comes to the Academy herself and waits, unseen by the squad |  |  | 1 |  |
 | 920-P71 | Event: The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office |  |  | 1 |  |
+| 920-P72 | Event: Bourn puts the news of Geneva's death on in Firas's office to get Ruth's attention |  |  | 1 |  |
 
 ## Rulings that name no one thing
 

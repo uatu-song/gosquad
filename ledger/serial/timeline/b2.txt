@@ -135,6 +135,9 @@ e b_lingers 2020.059 order | The squad leaves the Academy; Ruth stays behind and
 e b_bourncomes 2020.056~2020.060 span | Bourn comes to the Academy herself and waits, unseen by the squad | M9 7: there before they leave; when she came is not set
  w bourn
  t M9:8-8 =ruth
+e b_bournsignal 2020.0585~2020.059 span | Bourn puts the news of Geneva's death on in Firas's office to get Ruth's attention | M9 8; playing before Ruth goes in, B-0370
+ w bourn
+ t M9:8-8 =ruth
 e b_ruthhired 2020.060 order | In Firas's office Bourn asks Ruth for help and makes her case | M9 8 to 12; Ruth's answer is not set
  s M9:8-12 =ruth,bourn
 day 2030 order | Ruth's first visit to CADENS | after M9; the day is not stated

@@ -10785,6 +10785,30 @@
 ]
 },
 {
+"code": "920-P72",
+"at": "T5.2020.0585~2020.059",
+"how": "span",
+"title": "Bourn puts the news of Geneva's death on in Firas's office to get Ruth's attention",
+"why": "M9 8; playing before Ruth goes in, B-0370",
+"by": [],
+"part": [
+"100-55"
+],
+"seen": [
+{
+"k": "t",
+"b": 2,
+"c": "M9",
+"a": 8,
+"z": 8,
+"who": [
+"100-2"
+],
+"prop": "PROVISIONAL"
+}
+]
+},
+{
 "code": "920-P71",
 "at": "T5.2020.059",
 "how": "order",

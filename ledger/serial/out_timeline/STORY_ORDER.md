@@ -8,7 +8,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 26 | 8 |  | 34 |
-| PROVISIONAL |  | 16 | 1 |  | 17 |
+| PROVISIONAL |  | 16 | 2 |  | 18 |
 | PROPOSED |  |  |  |  | 0 |
 | ruling only |  |  | 3 | 16 | 19 |
 
@@ -1493,6 +1493,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2020.058** The squad trains inside the shuttered Academy (920-P67; before/after only; PROVISIONAL)
 - Placed by: M9 6e
 - Shown: Book 2 move 9 6e PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
+
+**T5.2020.0585~2020.059** Bourn puts the news of Geneva's death on in Firas's office to get Ruth's attention (920-P72; somewhere between; PROVISIONAL)
+- Placed by: M9 8; playing before Ruth goes in, B-0370
+- Part of it, off the page: Director Harriet Bourn
+- Told: Book 2 move 9 8 PROVISIONAL (Ruth Carter)
 
 **T5.2020.059** The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office (920-P71; before/after only; PROVISIONAL)
 - Placed by: M9 7 "Afterward"; the broadcast is a maybe (B-0369)
