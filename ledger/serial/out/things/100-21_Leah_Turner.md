@@ -12,6 +12,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 230 Body | 16 |
 | 240 Mind | 42 |
 | 300 Uses ability | 33 |
+| 320 Parkour move | 25 |
+| 330 Hand-to-hand move | 27 |
 | 400 Speaks | 94 |
 | 500 Relationship | 53 |
 | 600 Acts | 57 |
@@ -20,6 +22,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
 | 800 Theme | 7 |
+| 850 Holds point of view | 3 |
+| 860 Makes a joke | 34 |
 
 ## 100 On the page
 
@@ -202,6 +206,68 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-21.1.22.300.031 | 22:29 | heel to the sternum | Hand to hand fighting |
 | 100-21.1.22.300.032 | 22:47 | off the bookcase | Victor Hernandez, Ben Bukowski, Squad formations, Parkour and freerunning |
 | 100-21.1.27.300.033 | 27:11 |  | Leah's speed charge (by Ahdia and FAERIS) |
+
+## 320 Parkour move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-21.1.09.320.001 | 9:30 | the unspoken race | Sprint or running line |
+| 100-21.1.10.320.002 | 10:23 | dropped down the face of the building | Drop |
+| 100-21.1.10.320.003 | 10:23 | immediately did a safety roll off the edge | Roll (safety roll, dive roll) |
+| 100-21.1.10.320.004 | 10:23 | grasping the platform to hang down | Hang |
+| 100-21.1.10.320.005 | 10:23 | turned to land on the street | Safety landing |
+| 100-21.1.10.320.006 | 10:30 | sprinted down the alleyway | Sprint or running line |
+| 100-21.1.11.320.007 | 11:7 | sprinting on street-level | Sprint or running line |
+| 100-21.1.11.320.008 | 11:9 | did a dead dash | Sprint or running line |
+| 100-21.1.11.320.009 | 11:9 | pushed herself up and over | Leap or jump |
+| 100-21.1.11.320.010 | 11:10 | one safety roll after the other | Roll (safety roll, dive roll) |
+| 100-21.1.11.320.011 | 11:15 | swung around him using his body like a pole | Swing |
+| 100-21.1.11.320.012 | 11:17 | dive towards the officer | Dive |
+| 100-21.1.11.320.013 | 11:17 | did a safety roll on top | Roll (safety roll, dive roll) |
+| 100-21.1.11.320.014 | 11:20 | modified stationary catpass | Catpass |
+| 100-21.1.11.320.015 | 11:22 | did a kip-up | Kip-up |
+| 100-21.1.11.320.016 | 11:23 | army crawl back | Crawl |
+| 100-21.1.22.320.017 | 22:27 | took the forearm at a dead run | Sprint or running line |
+| 100-21.1.22.320.018 | 22:47 | went up it to the top of the bookcase | Climb |
+| 100-21.1.22.320.019 | 22:47 | came off the bookcase into two men | Leap or jump |
+| 100-21.1.22.320.020 | 22:47 | over the desk from six feet in the air | Leap or jump |
+| 100-21.1.27.320.021 | 27:1 | dropping out of four directions | Drop |
+| 100-21.1.28.320.022 | 28:27 | Leah went left | Sprint or running line |
+| 100-21.1.28.320.023 | 28:39 | changed direction a half step | Change of direction |
+| 100-21.1.28.320.024 | 28:57 | rolled out of it and came up running | Roll (safety roll, dive roll) |
+| 100-21.1.30.320.025 | 30:347 | The wings caught | Glide on the wings |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-21.1.07.330.001 | 7:61 | flying kicks | Kick |
+| 100-21.1.07.330.002 | 7:61 | baton strikes | Strike with something in the hand |
+| 100-21.1.07.330.003 | 7:61 | body momentum takedowns | Throw or takedown |
+| 100-21.1.07.330.004 | 7:66 | smash their heads together | Head strike |
+| 100-21.1.10.330.005 | 10:25 | flying double sidekick | Kick |
+| 100-21.1.11.330.006 | 11:15 | double kick to the officer | Kick |
+| 100-21.1.11.330.007 | 11:15 | dragging the unsuspecting officer | Throw or takedown |
+| 100-21.1.11.330.008 | 11:15 | delivered an elbow to his face | Elbow |
+| 100-21.1.11.330.009 | 11:20 | kicked back the rolling | Kick |
+| 100-21.1.11.330.010 | 11:28 | vicious left overhand | Punch |
+| 100-21.1.11.330.011 | 11:43 | kicked the cop’s knee | Kick |
+| 100-21.1.11.330.012 | 11:50 | shoulder charged | Charge, tackle or shoulder |
+| 100-21.1.16.330.013 | 16:49 | an elbow found her ear | Elbow |
+| 100-21.1.16.330.014 | 16:49 | the training dummy left its chain | Charge, tackle or shoulder |
+| 100-21.1.16.330.015 | 16:53 | shoulder first | Charge, tackle or shoulder |
+| 100-21.1.18.330.016 | 18:103 | Two textbook strikes | Punch |
+| 100-21.1.21.330.017 | 21:253 | his wrist behind his shoulder blade | Arm lock |
+| 100-21.1.21.330.018 | 21:253 | her knee in his back | Pin or restraint |
+| 100-21.1.21.330.019 | 21:253 | She got him down | Throw or takedown |
+| 100-21.1.22.330.020 | 22:19 | put it through the eyebrow | Strike with something in the hand |
+| 100-21.1.22.330.021 | 22:29 | bare heel in the sternum | Kick |
+| 100-21.1.22.330.022 | 22:47 | second armrest already swinging | Strike with something in the hand |
+| 100-21.1.22.330.023 | 22:49 | pulled a drape down | Choke or crush |
+| 100-21.1.22.330.024 | 22:65 | got an arm around the nearest man’s throat | Choke or crush |
+| 100-21.1.22.330.025 | 22:65 | his rifle neatly into her free hand | Disarm |
+| 100-21.1.27.330.026 | 27:11 | took Ogden at the hip | Charge, tackle or shoulder |
+| 100-21.1.28.330.027 | 28:21 | half on top of her | Charge, tackle or shoulder |
 
 ## 400 Speaks
 
@@ -484,3 +550,50 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-21.1.21.800.005 | 21:73 |  | Worthy vs useful |
 | 100-21.1.21.800.006 | 21:253 | breaks nothing | Refusing to kill |
 | 100-21.1.21.800.007 | 21:267 |  | Impunity of the powerful |
+
+## 850 Holds point of view
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-21.1.09.850.001 | 9:58 | line 58 |  |
+| 100-21.1.10.850.002 | 10:23 | line 23 |  |
+| 100-21.1.11.850.003 | 11:5 | lines 5 to 31 |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-21.1.09.860.001 | 9:21 | Are you with us | Banter and teasing |
+| 100-21.1.09.860.002 | 9:39 | in la-la land all night | Banter and teasing |
+| 100-21.1.09.860.003 | 9:52 | clip your wings and keep you grounded | Gallows humor |
+| 100-21.1.09.860.004 | 9:52 | cozy with a straitjacket | Gallows humor |
+| 100-21.1.09.860.005 | 9:61 | soccer moms are at it again | Sarcasm |
+| 100-21.1.10.860.006 | 10:32 | Divide and conquer | Comic irony |
+| 100-21.1.11.860.007 | 11:8 | For little old me | Sarcasm |
+| 100-21.1.11.860.008 | 11:35 | I’ll show it to you later | Banter and teasing, Crude |
+| 100-21.1.12.860.009 | 12:63 | wasn’t hard math | Banter and teasing |
+| 100-21.1.21.860.010 | 21:39 | Playing dress-up | Sarcasm |
+| 100-21.1.21.860.011 | 21:43 | tight dress and smile | Sarcasm |
+| 100-21.1.21.860.012 | 21:47 | I’m picking the dress | Deadpan and dry wit |
+| 100-21.1.21.860.013 | 21:59 | auditioning for a spy movie | Pop-culture jokes |
+| 100-21.1.21.860.014 | 21:63 | I look like bait | Self-deprecating |
+| 100-21.1.21.860.015 | 21:71 | with my tits | Crude |
+| 100-21.1.21.860.016 | 21:75 | punching cops in the face | Deadpan and dry wit |
+| 100-21.1.21.860.017 | 21:81 | Don’t | Banter and teasing |
+| 100-21.1.21.860.018 | 21:89 | seduce a Bond villain | Pop-culture jokes |
+| 100-21.1.21.860.019 | 21:97 | We done objectifying me | Sarcasm |
+| 100-21.1.21.860.020 | 21:101 | makes me feel better | Comic irony |
+| 100-21.1.21.860.021 | 21:105 | haunting all of you | Gallows humor |
+| 100-21.1.21.860.022 | 21:139 | Feeling like bait | Self-deprecating |
+| 100-21.1.21.860.023 | 21:143 | Not helping | Banter and teasing |
+| 100-21.1.21.860.024 | 21:195 | He’s so gross | Banter and teasing |
+| 100-21.1.21.860.025 | 21:201 | I know nothing about art | Self-deprecating |
+| 100-21.1.21.860.026 | 21:205 | That’s porn | Crude |
+| 100-21.1.21.860.027 | 21:207 | It’s . . . magnificent | Sarcasm |
+| 100-21.1.21.860.028 | 21:249 | Sorry about this | Comic understatement |
+| 100-21.1.21.860.029 | 21:267 | TRIOMF executive, presidential candidate | Sarcasm |
+| 100-21.1.22.860.030 | 22:73 | Little help | Comic understatement |
+| 100-21.1.23.860.031 | 23:181 | I could get used to this | Banter and teasing |
+| 100-21.1.25.860.032 | 25:11 | We’re dead, right | Gallows humor |
+| 100-21.1.30.860.033 | 30:133 | Lot of good it did you | Banter and teasing, Sarcasm |
+| 100-21.1.30.860.034 | 30:181 | rooftops in our pajamas | Self-deprecating |

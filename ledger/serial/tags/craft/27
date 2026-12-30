@@ -1,5 +1,5 @@
 pov 1-55 kain
-act 1-43 fight The Go Squad take down the four officers
+act 1-43 fight ^
 act 25-55 standoff Kain takes the fragments back and grows
 1 PK drop leah,tess,ben,victor dropping out of four directions | PK run ruth at a dead run
 3 cal No better time than now
@@ -9,9 +9,12 @@ act 25-55 standoff Kain takes the fragments back and grows
 11 sim like a car coming through an intersection | sim a door somebody had left unlatched | HH charge leah took Ogden at the hip | HH weapon victor rebar coming down two-handed | HH charge ben caught him center mass | HH block orlansky got a guard up | HH charge ruth Nightingale went through it
 13 J crud narr raised her middle finger | cal raised her middle finger | sym raised her middle finger
 17 cal What are you?
+19 rep nothing left to answer with
 21 HH weapon victor rebar found his temple | HH kick squad low sweep | HH throw tess arrived on top of him | HH pin ben restraint hold | HH pin victor Crimson Sable following it in | HH punch orlansky swung wild anyway | J dry narr faintly sentimental
+23 rep Ozone. Copper
 25 sim like marrow leaves a bone | sim like iron filings | rep It hit Kain wet
 29 iro the Go Squad had done it beautifully | met delivery on a thing already paid for
+35 rep There was nothing to stop
 37 iro You’re feeding him
 45 met Grief is a luxury good | iro lose the fight they had won | J dark narr It was inefficient of them
 47 iro Thank you | J irn kain Thank you

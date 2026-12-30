@@ -1,21 +1,25 @@
 pov 1-169 ahdia
 act 5-75 fight Kain at forty feet against the squad
 act 77-97 explosion CADENS kills Kain from the air
-act 127-169 explosion The Heart collapses into a singularity
+act 127-169 rescue The singularity: the pull, Firas and the chain
 1 J undr narr without any negotiation
 3 per the sentence was still lying in the street
 5 sim cracked like gunshots | sim like a dying star
 13 sim like a building falling | HH punch kain the fist came down
 21 HH charge leah half on top of her
 27 PK climb ben up the face of the pharmacy | PK run leah Leah went left
+33 dir It was a lie
 39 HH grab kain The hand came down at Leah | PK dodge leah changed direction a half step
 41 HH weapon victor rebar two-handed
 49 J undr narr almost courteous | HH punch kain The backhand
 57 PK roll leah rolled out of it and came up running
 63 HH charge ben took all three of them out of the radius
+69 rep Made me whole
+71 met listened to the sentence land
 75 per The Seed answered her
 77 per the sky screamed
 81 met a small sun standing over downtown | sim like a falling building
+85 J dry narr he had been dry then
 91 met affect sanded off
 99 sim a man reading a report
 103 J sat mack SecDef wanted contingencies
@@ -24,4 +28,5 @@ act 127-169 explosion The Heart collapses into a singularity
 129 sim like a heartbeat
 141 rep Fifteen. Ten. Five | met fell off a cliff
 161 pdx a wind that was not wind
+167 for It was leaning | per Steel does not scream
 169 cli everyone still standing in it was underneath | rep It was going to come down

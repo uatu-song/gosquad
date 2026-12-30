@@ -4,7 +4,14 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 | Concept | Book 1 count |
 |---|---|
+| 330 Hand-to-hand move | 1 |
 | 600 Acts | 1 |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-104.1.22.330.001 | 22:65 | put his forehead into Victor’s face | Head strike |
 
 ## 600 Acts
 

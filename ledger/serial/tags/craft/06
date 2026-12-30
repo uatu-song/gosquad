@@ -6,6 +6,8 @@ pov 28-29 ahdia with Ruth
 pov 30-30 ahdia
 pov 31-31 ruth
 pov 32-43 ahdia
+act 17-35 infiltration Ruth and Ahdia get into the warehouse
+act 41-43 standoff The guard catches Ruth and Ahdia
 6 J irn narr definitely not four-dimensional objects
 7 J sarc narr legitimately call shenanigans
 8 J sarc narr Since when could he fly | rhq Since when could he fly
@@ -14,26 +16,19 @@ pov 32-43 ahdia
 12 J bant,sarc ruth Besides the dinner wear | und really gives off the wrong impression
 13 J sarc ahdia just because of the way I’m dressed
 14 J dry ruth and if we’re lucky, we’ll be behind bars | pdx if we’re lucky, we’ll be behind bars
-17 J pop narr African plains she saw once on Animal Planet | sim reminded her of a gazelle
+17 J pop narr African plains she saw once on Animal Planet | sim reminded her of a gazelle | PK leap ruth leaping from the top of a stack
 20 J bant ruth Easy when you know how
-21 J word narr Knowing how didn’t make it easier | J phys narr a garbage bin she tipped upside down
-22 J phys narr amused at her fumbling attempts
+21 J word narr Knowing how didn’t make it easier | J phys narr a garbage bin she tipped upside down | PK climb ahdia struggling onto the crate
+22 J phys narr amused at her fumbling attempts | PK climb ahdia The stack of two
 25 J bant ruth Clearly not
 26 J pop narr Phil Hellmuth was in the World Series of Poker | sim like the time Phil Hellmuth | J irn narr felt like nonsense | met pot-committed
-28 J pop narr drinking Pabst Blue Ribbons | sim as though she were bowling | J phys narr tumbling forward to the ground anyway
+27 PK run ahdia she darted forward
+28 J pop narr drinking Pabst Blue Ribbons | sim as though she were bowling | J phys narr tumbling forward to the ground anyway | PK leap ahdia cleared the gap by a good foot
 29 J undr narr success in not dying
 30 sim like an endless abyss | J irn narr lived on the highest rise in Caledonia | iro highest rise in Caledonia
-35 iro elaboration of the prank | dir elaboration of the prank
+34 PK drop ruth jumping gracefully feet first through
+35 iro elaboration of the prank | dir elaboration of the prank | PK drop ahdia let go to drop a few feet
 37 J pop narr like Spider-Man does on Disney | J irn narr The only tingle she felt
 38 ono slight “ting”
 40 for word “TRIOMF” | hyp felt her heart beating in her eyes
 43 cli Put your hands up
-act 17-35 infiltration Ruth and Ahdia get into the warehouse
-act 41-43 standoff The guard catches Ruth and Ahdia
-17 PK leap ruth leaping from the top of a stack
-21 PK climb ahdia struggling onto the crate
-22 PK climb ahdia The stack of two
-27 PK run ahdia she darted forward
-28 PK leap ahdia cleared the gap by a good foot
-34 PK drop ruth jumping gracefully feet first through
-35 PK drop ahdia let go to drop a few feet

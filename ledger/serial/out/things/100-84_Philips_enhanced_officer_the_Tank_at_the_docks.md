@@ -11,6 +11,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 230 Body | 9 |
 | 240 Mind | 3 |
 | 300 Uses ability | 4 |
+| 330 Hand-to-hand move | 7 |
 | 400 Speaks | 9 |
 | 500 Relationship | 1 |
 | 600 Acts | 15 |
@@ -81,6 +82,18 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-84.1.18.300.002 | 18:99 | breaks Victor's arm | Tank strength |
 | 100-84.1.18.300.003 | 18:105 | lifts Ben by the throat | Tank strength |
 | 100-84.1.18.300.004 | 18:163 | closes on her throat | Tank strength |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-84.1.18.330.001 | 18:93 | caught him one-handed and threw him | Throw or takedown |
+| 100-84.1.18.330.002 | 18:99 | took the staff on a forearm | Block or parry |
+| 100-84.1.18.330.003 | 18:99 | closed one hand over Victor’s wrist | Arm break |
+| 100-84.1.18.330.004 | 18:103 | she was through a stacked pallet | Throw or takedown |
+| 100-84.1.18.330.005 | 18:105 | lifted him by the throat | Choke or crush |
+| 100-84.1.18.330.006 | 18:163 | His hand closed on her throat | Choke or crush |
+| 100-84.1.24.330.007 | 24:163 | mid-charge | Charge, tackle or shoulder |
 
 ## 400 Speaks
 

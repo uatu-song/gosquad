@@ -16,6 +16,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 620 Knows | 6 |
 | 630 Setup | 1 |
 | 800 Theme | 4 |
+| 860 Makes a joke | 6 |
 
 ## 100 On the page
 
@@ -176,3 +177,14 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-32.1.15.800.002 | 15:5 | beating people for existing while Black | Caledonia Police (CCPD), Institutions fail the people they serve |
 | 100-32.1.17.800.003 | 17:71 | institutional credibility | Caledonia Police (CCPD), Institutions fail the people they serve |
 | 100-32.1.21.800.004 | 21:271 |  | Impunity of the powerful |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-32.1.17.860.001 | 17:45 | Golf | Comic understatement |
+| 100-32.1.17.860.002 | 17:45 | Golf | Satire (police, media, politics, bureaucracy) |
+| 100-32.1.17.860.003 | 17:49 | Montclair Country Club | Satire (police, media, politics, bureaucracy) |
+| 100-32.1.17.860.004 | 17:55 | After his third whiskey | Deadpan and dry wit |
+| 100-32.1.17.860.005 | 17:71 | parkour enthusiasts can do it better | Comic irony |
+| 100-32.1.17.860.006 | 17:235 | died billions of years ago | Deadpan and dry wit |

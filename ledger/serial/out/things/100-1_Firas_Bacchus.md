@@ -13,6 +13,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 240 Mind | 53 |
 | 300 Uses ability | 20 |
 | 310 Ability limit | 2 |
+| 320 Parkour move | 22 |
+| 330 Hand-to-hand move | 6 |
 | 400 Speaks | 116 |
 | 500 Relationship | 131 |
 | 600 Acts | 90 |
@@ -21,6 +23,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 630 Setup | 6 |
 | 640 Payoff | 1 |
 | 800 Theme | 26 |
+| 850 Holds point of view | 7 |
+| 860 Makes a joke | 33 |
 
 ## 100 On the page
 
@@ -263,7 +267,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-1.1.03.300.011 | 3:9 |  | Parkour and freerunning |
 | 100-1.1.04.300.012 | 4:55 | uses their weight against them | Hand to hand fighting |
 | 100-1.1.04.300.013 | 4:56 | beats the gang in seconds | Hand to hand fighting |
-| 100-1.1.04.300.014 | 4:57 | teaches after hours | Krav Maga and judo |
+| 100-1.1.04.300.014 | 4:57 | teaches after hours | Krav Maga, Judo |
 | 100-1.1.05.300.015 | 5:14 |  | Stealth and disappearing |
 | 100-1.1.05.300.016 | 5:24 |  | Stealth and disappearing |
 | 100-1.1.05.300.017 | 5:36 | catwalk run, kash vault, wall run, pop vault | Parkour and freerunning |
@@ -277,6 +281,44 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-1.1.01.310.001 | 1:59 | no real way to vanish, so an Irish exit | Stealth and disappearing |
 | 100-1.1.29.310.002 | 29:89 | has no Seed | The Hyper Seed |
+
+## 320 Parkour move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.320.001 | 1:25 | performed a wall run | Wall run |
+| 100-1.1.01.320.002 | 1:25 | going into a kong vault | Kong vault |
+| 100-1.1.01.320.003 | 1:25 | safety rolling over the industrial air conditioner | Roll (safety roll, dive roll) |
+| 100-1.1.01.320.004 | 1:25 | fell down half a story | Drop |
+| 100-1.1.01.320.005 | 1:25 | strode onto the next building | Leap or jump |
+| 100-1.1.01.320.006 | 1:25 | executed a lache | Lache |
+| 100-1.1.01.320.007 | 1:25 | diveroll over a stack of lumber | Roll (safety roll, dive roll) |
+| 100-1.1.01.320.008 | 1:25 | full sprinted | Sprint or running line |
+| 100-1.1.01.320.009 | 1:25 | safety landing | Safety landing |
+| 100-1.1.01.320.010 | 1:39 | shimmied down the side of it | Climb |
+| 100-1.1.01.320.011 | 1:39 | sprinted to where the crime | Sprint or running line |
+| 100-1.1.01.320.012 | 1:56 | dashed down the alleyway | Sprint or running line |
+| 100-1.1.01.320.013 | 1:56 | dove behind a nearby dumpster | Dive |
+| 100-1.1.02.320.014 | 2:82 | take off like a shot | Sprint or running line |
+| 100-1.1.02.320.015 | 2:89 | he was off like a bolt | Sprint or running line |
+| 100-1.1.05.320.016 | 5:24 | hopped on the back | Leap or jump |
+| 100-1.1.05.320.017 | 5:36 | booking it across this narrow catwalk | Sprint or running line |
+| 100-1.1.05.320.018 | 5:36 | I kash vaulted over some crates | Kash vault |
+| 100-1.1.05.320.019 | 5:36 | rolled into a room | Roll (safety roll, dive roll) |
+| 100-1.1.05.320.020 | 5:36 | did a wall run | Wall run |
+| 100-1.1.05.320.021 | 5:36 | climbed out | Climb |
+| 100-1.1.05.320.022 | 5:36 | I pop vaulted over him | Pop vault |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.330.001 | 1:51 | devastating elbow shiver | Elbow |
+| 100-1.1.01.330.002 | 1:51 | ducked under | Duck or dodge |
+| 100-1.1.01.330.003 | 1:51 | rising up with an uppercut | Punch |
+| 100-1.1.02.330.004 | 2:95 | roughly shoving her off | Shove |
+| 100-1.1.04.330.005 | 4:48 | one of them broke a bottle over him, which he blocked | Block or parry |
+| 100-1.1.04.330.006 | 4:55 | using their weight against themselves | Throw or takedown |
 
 ## 400 Speaks
 
@@ -728,3 +770,53 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-1.1.26.800.024 | 26:159 | the only thing he owned anyone took seriously | Worthy vs useful |
 | 100-1.1.29.800.025 | 29:83 | no Seed, only skin | Ordinary people choosing to act |
 | 100-1.1.29.800.026 | 29:193 |  | You don't have to fix things for others |
+
+## 850 Holds point of view
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.850.001 | 1:17 | lines 17 to 55 |  |
+| 100-1.1.01.850.002 | 1:58 | lines 58 to 78 |  |
+| 100-1.1.04.850.003 | 4:8 | lines 8 to 12 |  |
+| 100-1.1.04.850.004 | 4:17 | lines 17 to 31; 21 to 31 lean to Ahdia |  |
+| 100-1.1.09.850.005 | 9:13 | line 13 |  |
+| 100-1.1.12.850.006 | 12:1 | lines 1 to 131 |  |
+| 100-1.1.12.850.007 | 12:155 | lines 155 to 187 |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.01.860.001 | 1:35 | I have none | Comic irony |
+| 100-1.1.01.860.002 | 1:35 | that could be a good superhero name | Self-deprecating |
+| 100-1.1.01.860.003 | 1:48 | This ain’t Burger King | Pop-culture jokes, Wordplay and puns |
+| 100-1.1.01.860.004 | 1:51 | So I said, Burger King because | Awkwardness |
+| 100-1.1.01.860.005 | 1:54 | and we’re even | Self-deprecating |
+| 100-1.1.01.860.006 | 1:56 | What’s that | Physical comedy |
+| 100-1.1.01.860.007 | 1:63 | Justice has been meted | Wordplay and puns |
+| 100-1.1.01.860.008 | 1:67 | No, ‘meted.’ Look it up | Wordplay and puns |
+| 100-1.1.01.860.009 | 1:76 | Aright, aright | Awkwardness |
+| 100-1.1.01.860.010 | 1:78 | Thanks, Ruth | Awkwardness |
+| 100-1.1.02.860.011 | 2:55 | A hole? | Banter and teasing, Comic irony |
+| 100-1.1.02.860.012 | 2:55 | That’s it? | Comic irony |
+| 100-1.1.02.860.013 | 2:70 | She thought we were getting a cat | Comic irony |
+| 100-1.1.02.860.014 | 2:89 | howled with laughter | Physical comedy |
+| 100-1.1.02.860.015 | 2:90 | thought you were the chosen one | Banter and teasing |
+| 100-1.1.03.860.016 | 3:31 | Long time | Comic understatement |
+| 100-1.1.04.860.017 | 4:11 | Been better, I suppose | Comic understatement |
+| 100-1.1.04.860.018 | 4:17 | Thanks for the blood | Comic understatement |
+| 100-1.1.04.860.019 | 4:19 | always the emergency plan | Gallows humor |
+| 100-1.1.04.860.020 | 4:40 | things like this might happen | Comic understatement |
+| 100-1.1.04.860.021 | 4:51 | so I can come back and see you | Banter and teasing |
+| 100-1.1.05.860.022 | 5:8 | Shotgun, actually | Comic irony |
+| 100-1.1.05.860.023 | 5:14 | just movers, right | Comic irony |
+| 100-1.1.05.860.024 | 5:27 | a suit with a haircut | Deadpan and dry wit |
+| 100-1.1.05.860.025 | 5:32 | Godfather, Goodfellas nonsense | Pop-culture jokes |
+| 100-1.1.05.860.026 | 5:36 | A lemon? Or a football | Absurd image or comparison |
+| 100-1.1.05.860.027 | 5:63 | more Slurpees and Parliaments | Sarcasm |
+| 100-1.1.12.860.028 | 12:97 | starting to get weird | Banter and teasing |
+| 100-1.1.21.860.029 | 21:99 | You’re being weaponized | Wordplay and puns |
+| 100-1.1.21.860.030 | 21:111 | Let’s rob a billionaire | Deadpan and dry wit |
+| 100-1.1.21.860.031 | 21:199 | talk your ear off | Satire (police, media, politics, bureaucracy) |
+| 100-1.1.26.860.032 | 26:127 | Hey, Ahdia | Comic understatement |
+| 100-1.1.26.860.033 | 26:153 | Stupid, probably | Self-deprecating |

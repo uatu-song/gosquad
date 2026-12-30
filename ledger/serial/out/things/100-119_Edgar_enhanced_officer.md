@@ -9,6 +9,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 200 Fact | 1 |
 | 210 Looks | 1 |
 | 230 Body | 6 |
+| 330 Hand-to-hand move | 1 |
 | 600 Acts | 2 |
 
 ## 100 On the page
@@ -46,6 +47,12 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 100-119.1.27.230.004 | 27:21 | put down again | Ogden, enhanced officer, Philips, enhanced officer (the Tank at the docks), Orlansky, enhanced officer |
 | 100-119.1.27.230.005 | 27:27 | drained | Philips, enhanced officer (the Tank at the docks), Orlansky, enhanced officer |
 | 100-119.1.28.230.006 | 28:3 | husks | Ogden, enhanced officer, Philips, enhanced officer (the Tank at the docks), Orlansky, enhanced officer |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-119.1.24.330.001 | 24:163 | Edgar with Victor in his grip | Grab |
 
 ## 600 Acts
 

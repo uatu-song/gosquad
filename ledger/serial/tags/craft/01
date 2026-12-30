@@ -2,29 +2,36 @@ pov 5-16 narr outside any one person; 14 and 15 lean to Firas
 pov 17-55 firas
 pov 56-57 mugwoman
 pov 58-78 firas
+act 23-27 run Firas crosses the rooftops to Little Poland
+act 37-58 fight The alley fight behind Renata's Bakery
 8 cut Caledonia is the third
 9 rep misdeeds, transgressions, delinquency | J sat narr malfeasance? Felonies and villainy
 10 rep felony. Loitering | iro curfews being unconstitutional | J sat narr whatever they felt it was
 11 iro immune to true justice
+12 J sat narr outlandish claims for viral attention
 13 sim vanished like ghosts
 14 rep a name, a brand, a power | met shadows, rumors, figments
+15 iro even if it came with hashtags | J irn narr even if it came with hashtags
 16 cut For a hundred and fifty years | iro Our fine boys in blue | J sat carl bust a ca | hyp Crime has been never higher
 17 hyp hear the cries for help a mile away | J irn narr bought at a pawn shop
+18 ono check-check, cop-copy
 20 J irn narr originally miffed they had homework
 24 J irn narr almost loved this part as much
+25 PK wallrun firas performed a wall run | PK kong firas going into a kong vault | PK roll firas safety rolling over the industrial air conditioner | PK drop firas fell down half a story | PK leap firas strode onto the next building | PK lache firas executed a lache | PK roll firas diveroll over a stack of lumber | PK run firas full sprinted | PK land firas safety landing
 27 J irn narr best pierogies in the city
 31 met throw a line in the pond
 33 J bant ruth What do you care, Rogue leader
-35 tho Just like Batman | J irn firas I have none | J self firas that could be a good superhero name | met I’m a shadow | rep No cape | ant saved by me or feel the pain
+35 tho Just like Batman | J irn firas I have none | J self firas that could be a good superhero name | met I’m a shadow | rep No cape | ant saved by me or feel the pain | sim Just like Batman
+39 PK climb firas shimmied down the side of it | PK run firas sprinted to where the crime
 40 tho Perfect
 43 dir We won’t bite
 44 sim like an electronic tabletop football piece | J absd,self narr electronic tabletop football
 45 met awash with fear
 48 J pop,word firas This ain’t Burger King
 49 sim like a record scratch
-51 tho Darn it | J awk firas So I said, Burger King because
+51 tho Darn it | J awk firas So I said, Burger King because | HH elbow firas devastating elbow shiver | HH punch mug3 swinging a hook | HH dodge firas ducked under | HH punch firas rising up with an uppercut
 54 J self firas and we’re even
-56 J phys firas What’s that
+56 J phys firas What’s that | PK run firas dashed down the alleyway | PK dive firas dove behind a nearby dumpster
 57 J dry narr to reenter reality
 58 J irn narr mystique aura preserved | rep Citizen saved
 59 J pop narr ninjas and Batman | J self narr Irish exit with side of made-you-look | met Irish exit | rhq where does one go
@@ -37,11 +44,6 @@ pov 58-78 firas
 71 J absd ruth helped an old lady get her cat down
 74 J bant narr So unprofessional
 75 for No body armor | J bant ruth No body armor
+76 J awk firas Aright, aright
 77 rep No better place
 78 J awk firas Thanks, Ruth
-act 23-27 run Firas crosses the rooftops to Little Poland
-act 37-58 fight The alley fight behind Renata's Bakery
-25 PK wallrun firas performed a wall run | PK kong firas going into a kong vault | PK roll firas safety rolling over the industrial air conditioner | PK drop firas fell down half a story | PK leap firas strode onto the next building | PK lache firas executed a lache | PK roll firas diveroll over a stack of lumber | PK run firas full sprinted | PK land firas safety landing
-39 PK climb firas shimmied down the side of it | PK run firas sprinted to where the crime
-51 HH elbow firas devastating elbow shiver | HH punch mug3 swinging a hook | HH dodge firas ducked under | HH punch firas rising up with an uppercut
-56 PK run firas dashed down the alleyway | PK dive firas dove behind a nearby dumpster

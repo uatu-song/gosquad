@@ -3,6 +3,10 @@ pov 23-25 ruth
 pov 26-27 ruth
 pov 28-46 ahdia 31 to 37 are her dream
 pov 47-71 ruth
+act 5-30 fight Ruth fights the warehouse guard
+act 39-52 standoff Kain and the lead pipe
+act 53-67 rescue The Go Squad's warehouse fight in the smoke
+act 68-71 explosion Kain fires the rocket launcher
 5 iro as part of the ploy | dir as part of the ploy
 7 J pop,absd narr evil henchman catalog
 8 J sarc ruth just out for a stroll
@@ -12,42 +16,36 @@ pov 47-71 ruth
 13 J word,pop ahdia Amazon Prime Suspect | cut Amazon Prime Suspect | tho Amazon Prime Suspect
 15 J word,pop ahdia Blood, Bath, and Beyond | cut Blood, Bath, and Beyond | tho Blood, Bath, and Beyond
 17 J word,pop ahdia Sur la Tombstone | cut Sur la Tombstone | tho Sur la Tombstone
+18 HH krav ruth turning her back against him with his arm | HH dodge ruth ducking out of the way of the line of fire | HH closein ruth stepped in closer
 19 J word,pop ahdia Crate and Shallow Burial | cut Crate and Shallow Burial | tho Crate and Shallow Burial
 21 J word,pop ahdia Target | cut Target | tho Target | for Target
+22 HH armbreak ruth yanked it down over her right shoulder | HH scissor ruth wrapping her legs around his neck | HH elbow ruth two successive elbows down | HH throw ruth flip her quarry forward
+23 PK catpass ruth did a catpass over the crate
 28 sim like a spotlight | for getting brighter
+30 HH weapon pistolwhip hit in the back of the head
 31 cut Ahdi | fla Ahdi | for her mother called
 34 sym come wash up for dinner
 35 fla smell the couscous dish
+40 iro assuming she was dead | dir assuming she was dead
 41 met two little birdies stuck in the rafters | J bant kain two little birdies | met boy wonder
 42 J bant narr least convincing hair-hat
 44 J sarc ruth where the party was
+45 HH grab kain grabbing her face by the chin
+47 HH slap kain slapping Ruth with the back of his hand
 48 J sarc,sat ruth your stance on women’s issues | J sarc,dark ruth that particular demographic
 49 met little bird
 50 met human coat rack | J dry narr human coat rack
 51 sim like an unskilled drum major | J absd narr unskilled drum major | met windows into her fright
 52 met I’ll get you to sing | J dark kain I’ll get you to sing | sim as if he were winding up a golf swing
 54 cal No better place than here
+55 PK run ruth silent-ran in a direction
 56 rep No better time than now | cal No better time than now
 57 J pop narr cut through like light sabers | sim like light sabers | sim like a fleshy brick wall
 58 met the wall greeted | J irn narr the wall greeted
 59 J dark ruth about to get brained
-63 met amorphous freerunning track
-65 J undr narr kicked his lights out for good measure
-66 J phys narr smash their heads together
+61 HH kick leah,victor flying kicks | HH weapon leah,victor baton strikes | HH throw leah,victor body momentum takedowns
+63 met amorphous freerunning track | PK run squad an amorphous freerunning track | HH shove squad pushed the muscle heads around
+65 J undr narr kicked his lights out for good measure | HH throw tess flipped onto his back | HH kick tess she kicked his lights out
+66 J phys narr smash their heads together | HH headknock leah smash their heads together
 67 met sea of incapacitation
 71 cli already pulled the trigger
-act 5-30 fight Ruth fights the warehouse guard
-act 39-52 standoff Kain and the lead pipe
-act 53-67 rescue The Go Squad's warehouse fight in the smoke
-act 68-71 explosion Kain fires the rocket launcher
-18 HH dodge ruth ducking out of the way of the line of fire | HH closein ruth stepped in closer
-22 HH armbreak ruth yanked it down over her right shoulder | HH scissor ruth wrapping her legs around his neck | HH elbow ruth two successive elbows down | HH throw ruth flip her quarry forward
-23 PK catpass ruth did a catpass over the crate
-30 HH weapon pistolwhip hit in the back of the head
-45 HH grab kain grabbing her face by the chin
-47 HH slap kain slapping Ruth with the back of his hand
-55 PK run ruth silent-ran in a direction
-61 HH kick leah,victor flying kicks | HH weapon leah,victor baton strikes | HH throw leah,victor body momentum takedowns
-63 PK run squad an amorphous freerunning track | HH shove squad pushed the muscle heads around
-65 HH throw tess flipped onto his back | HH kick tess she kicked his lights out
-66 HH headknock leah smash their heads together

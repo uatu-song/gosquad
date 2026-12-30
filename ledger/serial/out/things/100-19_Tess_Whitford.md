@@ -13,6 +13,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 240 Mind | 44 |
 | 300 Uses ability | 22 |
 | 310 Ability limit | 3 |
+| 320 Parkour move | 16 |
+| 330 Hand-to-hand move | 12 |
 | 400 Speaks | 93 |
 | 500 Relationship | 43 |
 | 600 Acts | 54 |
@@ -21,6 +23,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
 | 800 Theme | 26 |
+| 850 Holds point of view | 5 |
+| 860 Makes a joke | 28 |
 
 ## 100 On the page
 
@@ -212,6 +216,44 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-19.1.21.310.001 | 21:7 | slower since the docks | Tess's teleportation (by FAERIS) |
 | 100-19.1.22.310.002 | 22:13 | four trips, slower each time | Tess's teleportation (by FAERIS) |
 | 100-19.1.22.310.003 | 22:83 | slow, off by a foot | Tess's teleportation (by FAERIS) |
+
+## 320 Parkour move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-19.1.09.320.001 | 9:30 | the unspoken race | Sprint or running line |
+| 100-19.1.09.320.002 | 9:50 | hopped over the roof edge onto the fire escape | Drop |
+| 100-19.1.10.320.003 | 10:24 | sprinted up from behind | Sprint or running line |
+| 100-19.1.10.320.004 | 10:30 | sprinted down the alleyway | Sprint or running line |
+| 100-19.1.10.320.005 | 10:52 | holding on to the bars to stay off the sidewalk | Hang |
+| 100-19.1.10.320.006 | 10:54 | bolted with everything she had left | Sprint or running line |
+| 100-19.1.10.320.007 | 10:58 | climbed up the railing | Climb |
+| 100-19.1.10.320.008 | 10:58 | balanced on the ledge | Balance |
+| 100-19.1.10.320.009 | 10:60 | swan dive off the bridge | Dive |
+| 100-19.1.16.320.010 | 16:15 | jumped off the vault with her eyes shut | Leap or jump |
+| 100-19.1.16.320.011 | 16:17 | drop off the climbing wall | Drop |
+| 100-19.1.22.320.012 | 22:93 | came off the molding onto the man | Drop |
+| 100-19.1.22.320.013 | 22:93 | It hung there and swung | Swing |
+| 100-19.1.22.320.014 | 22:113 | jumped them both off the sill | Dive |
+| 100-19.1.27.320.015 | 27:1 | dropping out of four directions | Drop |
+| 100-19.1.30.320.016 | 30:347 | The wings caught | Glide on the wings |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-19.1.07.330.001 | 7:65 | flipped onto his back | Throw or takedown |
+| 100-19.1.07.330.002 | 7:65 | she kicked his lights out | Kick |
+| 100-19.1.10.330.003 | 10:24 | roundhouse kicked the handgun | Kick |
+| 100-19.1.10.330.004 | 10:24 | the handgun out of his hand | Disarm |
+| 100-19.1.10.330.005 | 10:24 | sidekick with her left leg | Kick |
+| 100-19.1.10.330.006 | 10:26 | elbow strike the ribs | Elbow |
+| 100-19.1.10.330.007 | 10:26 | locked the back of his neck under her knee | Leg lock on the head or neck |
+| 100-19.1.10.330.008 | 10:26 | swing him to the ground | Throw or takedown |
+| 100-19.1.10.330.009 | 10:26 | locked in an arm bar | Arm lock |
+| 100-19.1.22.330.010 | 22:93 | put him into the carpet | Throw or takedown |
+| 100-19.1.22.330.011 | 22:93 | dropped her off it onto the two men | Kick |
+| 100-19.1.27.330.012 | 27:21 | arrived on top of him | Throw or takedown |
 
 ## 400 Speaks
 
@@ -513,3 +555,46 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-19.1.22.800.024 | 22:177 | "The cops who work for him?" | Institutions fail the people they serve |
 | 100-19.1.23.800.025 | 23:127 | "someone's been watching us" | Surveillance and being watched |
 | 100-19.1.23.800.026 | 23:227 | "at least we'll die doing something" | Avoidance vs action, Ordinary people choosing to act |
+
+## 850 Holds point of view
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-19.1.10.850.001 | 10:24 | line 24 |  |
+| 100-19.1.10.850.002 | 10:30 | lines 30 to 33; with Leah |  |
+| 100-19.1.10.850.003 | 10:51 | lines 51 to 60; the last sentence of 60 is Ruth's |  |
+| 100-19.1.21.850.004 | 21:1 | lines 1 to 287 |  |
+| 100-19.1.22.850.005 | 22:1 | lines 1 to 193 |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-19.1.09.860.001 | 9:44 | just upped my medication | Gallows humor |
+| 100-19.1.12.860.002 | 12:19 | Maybe my powers are panic-based | Absurd image or comparison |
+| 100-19.1.12.860.003 | 12:19 | I don’t remember doing it last night | Comic irony |
+| 100-19.1.12.860.004 | 12:25 | extra as hell | Deadpan and dry wit |
+| 100-19.1.18.860.005 | 18:13 | I like it when they’re not organized | Deadpan and dry wit |
+| 100-19.1.18.860.006 | 18:31 | Hypothetically | Awkwardness |
+| 100-19.1.18.860.007 | 18:35 | Or kill me | Deadpan and dry wit |
+| 100-19.1.21.860.008 | 21:3 | either dead or I finally got the guts | Gallows humor |
+| 100-19.1.21.860.009 | 21:5 | Well, most of them | Deadpan and dry wit |
+| 100-19.1.21.860.010 | 21:7 | regular people with really expensive | Self-deprecating |
+| 100-19.1.21.860.011 | 21:11 | pissed at literally everything | Sarcasm |
+| 100-19.1.21.860.012 | 21:15 | whatever cosmic bullshit | Sarcasm |
+| 100-19.1.21.860.013 | 21:17 | Great plan, right | Sarcasm |
+| 100-19.1.21.860.014 | 21:17 | even if I sucked at it | Self-deprecating |
+| 100-19.1.21.860.015 | 21:19 | brave or just idiots | Self-deprecating |
+| 100-19.1.21.860.016 | 21:19 | Probably both | Self-deprecating |
+| 100-19.1.21.860.017 | 21:61 | You look hot | Banter and teasing |
+| 100-19.1.21.860.018 | 21:65 | hot bait | Banter and teasing, Wordplay and puns |
+| 100-19.1.21.860.019 | 21:69 | duh | Banter and teasing |
+| 100-19.1.21.860.020 | 21:77 | after we rescue Jericho | Deadpan and dry wit |
+| 100-19.1.21.860.021 | 21:137 | Looking good, by the way | Banter and teasing |
+| 100-19.1.21.860.022 | 21:141 | Hot bait | Banter and teasing |
+| 100-19.1.21.860.023 | 21:203 | You know it when you see it | Banter and teasing |
+| 100-19.1.22.860.024 | 22:129 | That was fun | Comic irony |
+| 100-19.1.22.860.025 | 22:177 | cops who work for him | Sarcasm |
+| 100-19.1.23.860.026 | 23:215 | Don’t care | Deadpan and dry wit |
+| 100-19.1.23.860.027 | 23:227 | Probably | Gallows humor |
+| 100-19.1.30.860.028 | 30:141 | being bulletproof | Comic irony |

@@ -15,6 +15,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 500 Relationship | 1 |
 | 600 Acts | 12 |
 | 620 Knows | 5 |
+| 860 Makes a joke | 1 |
 
 ## 100 On the page
 
@@ -143,3 +144,9 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-22.1.23.620.003 | 23:79 |  |  |
 | 100-22.1.23.620.004 | 23:99 |  |  |
 | 100-22.1.23.620.005 | 23:107 |  |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-22.1.23.860.001 | 23:75 | sounds great | Deadpan and dry wit |

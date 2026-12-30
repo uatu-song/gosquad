@@ -1,5 +1,6 @@
 pov 5-40 ruth
-5 sim like a bursting firecracker of human bodies
+act 5-18 explosion The warehouse blast
+5 sim like a bursting firecracker of human bodies | PK dive squad dove, each in a direction
 6 per The explosion roared
 7 sim Like hearing thunder from the next county over
 8 rep Her body should be shredded
@@ -9,10 +10,13 @@ pov 5-40 ruth
 15 sim moving like sleepwalkers | sim like he was checking if it was still there
 16 rep All of them breathing
 17 rep Roped, zip-tied, chained
+20 dir somehow bound
 23 J irn ben We’re still on duty
+26 for her heart dropped
 27 dir Where’s Ahdia
+28 dir found nothing
+31 iro no one could have survived | dir no one could have survived
+32 dir She saved us somehow
 33 per warehouse groaned | per Flames roared higher
 35 dir now she was gone
 40 cli At Ahdia’s pyre | met Ahdia’s pyre | iro Ahdia’s pyre | dir Ahdia’s pyre
-act 5-18 explosion The warehouse blast
-5 PK dive squad dove, each in a direction

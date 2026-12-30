@@ -1,178 +1,235 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 14527. Things: 921.
+Chapters coded: 31 of 31 (all). Rows: 20331. Things: 1080.
 
 ## By chapter
 
-| Chapter | Paragraphs | Coded by hand | Uncoded | Rows |
-|---|---|---|---|---|
-| 1 | 74 | 73 | 0 | 372 |
-| 2 | 93 | 93 | 0 | 525 |
-| 3 | 80 | 80 | 0 | 452 |
-| 4 | 63 | 63 | 0 | 407 |
-| 5 | 76 | 75 | 0 | 435 |
-| 6 | 39 | 39 | 0 | 233 |
-| 7 | 67 | 67 | 0 | 337 |
-| 8 | 36 | 36 | 0 | 151 |
-| 9 | 77 | 76 | 0 | 432 |
-| 10 | 57 | 57 | 0 | 327 |
-| 11 | 48 | 48 | 0 | 274 |
-| 12 | 93 | 93 | 0 | 517 |
-| 13 | 123 | 123 | 0 | 614 |
-| 14a | 62 | 62 | 0 | 301 |
-| 14b | 118 | 118 | 0 | 681 |
-| 15 | 166 | 166 | 0 | 761 |
-| 16 | 74 | 74 | 0 | 485 |
-| 17 | 153 | 153 | 0 | 718 |
-| 18 | 84 | 84 | 0 | 443 |
-| 19 | 100 | 100 | 0 | 473 |
-| 20 | 145 | 145 | 0 | 626 |
-| 21 | 139 | 139 | 0 | 844 |
-| 22 | 96 | 96 | 0 | 574 |
-| 23 | 115 | 115 | 0 | 638 |
-| 24 | 84 | 84 | 0 | 393 |
-| 25 | 49 | 49 | 0 | 268 |
-| 26 | 98 | 98 | 0 | 445 |
-| 27 | 28 | 28 | 0 | 188 |
-| 28 | 85 | 85 | 0 | 316 |
-| 29 | 98 | 98 | 0 | 295 |
-| 30 | 222 | 222 | 0 | 1002 |
+| Chapter | Paragraphs | Coded by hand | Uncoded | Rows | Humor, device, point-of-view and action rows |
+|---|---|---|---|---|---|
+| 1 | 74 | 73 | 0 | 381 | 196 |
+| 2 | 93 | 93 | 0 | 527 | 153 |
+| 3 | 80 | 80 | 0 | 452 | 185 |
+| 4 | 63 | 63 | 0 | 412 | 155 |
+| 5 | 76 | 75 | 0 | 438 | 148 |
+| 6 | 39 | 39 | 0 | 236 | 125 |
+| 7 | 67 | 67 | 0 | 344 | 202 |
+| 8 | 36 | 36 | 0 | 154 | 36 |
+| 9 | 77 | 76 | 0 | 443 | 133 |
+| 10 | 57 | 57 | 0 | 347 | 145 |
+| 11 | 48 | 48 | 0 | 297 | 179 |
+| 12 | 93 | 93 | 0 | 522 | 149 |
+| 13 | 123 | 123 | 0 | 622 | 240 |
+| 14a | 62 | 62 | 0 | 303 | 203 |
+| 14b | 118 | 118 | 0 | 691 | 213 |
+| 15 | 166 | 166 | 0 | 764 | 242 |
+| 16 | 74 | 74 | 0 | 492 | 175 |
+| 17 | 153 | 153 | 0 | 726 | 114 |
+| 18 | 84 | 84 | 0 | 455 | 127 |
+| 19 | 100 | 100 | 0 | 475 | 97 |
+| 20 | 145 | 145 | 0 | 626 | 98 |
+| 21 | 139 | 139 | 0 | 857 | 318 |
+| 22 | 96 | 96 | 0 | 579 | 261 |
+| 23 | 115 | 115 | 0 | 643 | 89 |
+| 24 | 84 | 84 | 0 | 396 | 80 |
+| 25 | 49 | 49 | 0 | 270 | 88 |
+| 26 | 98 | 98 | 0 | 450 | 220 |
+| 27 | 28 | 28 | 0 | 190 | 98 |
+| 28 | 85 | 85 | 0 | 316 | 78 |
+| 29 | 98 | 98 | 0 | 295 | 58 |
+| 30 | 222 | 222 | 0 | 1016 | 216 |
+
+## Whose point of view, by chapter
+
+Paragraphs, not lines. The narrator column is narration outside any one person, or moving between people.
+
+| Chapter | Point of view |
+|---|---|
+| 1 | Firas Bacchus 60, the narrator 12, The mugged woman 2 |
+| 2 | the narrator 42, Ahdia Bacchus 19, Faraz Bacchus 19, Naima Bacchus 13 |
+| 3 | Ahdia Bacchus 80 |
+| 4 | Firas Bacchus 20, Ruth Carter 20, Ahdia Bacchus 19, the narrator 4 |
+| 5 | the narrator 32, Ruth Carter 23, Ahdia Bacchus 21 |
+| 6 | Ahdia Bacchus 36, Ruth Carter 3 |
+| 7 | Ahdia Bacchus 37, Ruth Carter 30 |
+| 8 | Ruth Carter 36 |
+| 9 | Ruth Carter 63, the narrator 12, Firas Bacchus 1, Leah Turner 1 |
+| 10 | Ruth Carter 39, Tess Whitford 15, the narrator 2, Leah Turner 1 |
+| 11 | Leah Turner 27, Victor Hernandez 15, the narrator 6 |
+| 12 | Firas Bacchus 83, Ahdia Bacchus 10 |
+| 13 | Ahdia Bacchus 123 |
+| 14a | Ahdia Bacchus 62 |
+| 14b | Ahdia Bacchus 118 |
+| 15 | Ahdia Bacchus 166 |
+| 16 | Ahdia Bacchus 74 |
+| 17 | Harding Kain 153 |
+| 18 | Ruth Carter 84 |
+| 19 | Ruth Carter 100 |
+| 20 | Ruth Carter 87, Ahdia Bacchus 58 |
+| 21 | Tess Whitford 139 |
+| 22 | Tess Whitford 96 |
+| 23 | Ruth Carter 113, the narrator 2 |
+| 24 | Ahdia Bacchus 77, the narrator 7 |
+| 25 | Ruth Carter 49 |
+| 26 | Ahdia Bacchus 98 |
+| 27 | Harding Kain 28 |
+| 28 | Ahdia Bacchus 85 |
+| 29 | Ahdia Bacchus 98 |
+| 30 | Ahdia Bacchus 63, Ruth Carter 52, Harding Kain 44, Dr. Ryu Matsuda 43, the narrator 20 |
+| **Book 1** | Ahdia Bacchus 1244, Ruth Carter 699, Tess Whitford 250, Harding Kain 225, Firas Bacchus 164, the narrator 139, Dr. Ryu Matsuda 43, Leah Turner 29, Faraz Bacchus 19, Victor Hernandez 15, Naima Bacchus 13, The mugged woman 2 |
 
 ## 100 People, one number each, named or not (thugs, bystanders, voices)
 
-| Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 220 Wears | 230 Body | 240 Mind | 300 Uses ability | 310 Ability limit | 400 Speaks | 500 Relationship | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff | 800 Theme |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100-1 | Firas Bacchus | 1:14 | 17 | 204 | 33 | 10 | 7 | 70 | 53 | 20 | 2 | 116 | 131 | 90 | 37 | 4 | 6 | 1 | 26 |
-| 100-2 | Ruth Carter | 1:19 | 32 | 390 | 40 | 9 | 11 | 36 | 98 | 65 |  | 323 | 137 | 207 | 56 | 55 | 5 | 2 | 65 |
-| 100-3 | Carl Tucker | 1:6 |  | 3 |  |  |  |  |  |  |  | 9 | 1 | 3 | 1 |  |  |  | 3 |
-| 100-4 | The influencer who named the Go Squad | 1:13 |  |  | 1 |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |
-| 100-5 | The mugged woman | 1:37 | 1 |  |  |  |  |  | 7 |  |  | 3 | 1 | 3 |  |  |  |  |  |
-| 100-6 | Lead mugger | 1:39 | 1 |  |  | 1 |  | 1 | 1 |  |  | 3 |  | 8 |  |  |  |  |  |
-| 100-7 | Left mugger | 1:39 | 1 |  |  |  |  |  |  |  |  |  |  | 6 |  |  |  |  |  |
-| 100-8 | Right mugger | 1:39 | 1 |  |  |  |  | 1 |  |  |  |  |  | 5 |  |  |  |  |  |
-| 100-9 | The old lady with the cat | 1:71 |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |
-| 100-10 | Faraz Bacchus | 2:5 | 1 | 26 | 7 |  |  |  | 1 | 3 |  | 20 | 17 | 11 | 6 |  | 3 |  |  |
-| 100-11 | Naima Bacchus | 2:5 | 2 | 21 | 8 | 2 | 1 |  | 3 | 2 |  | 15 | 14 | 10 | 5 | 1 | 3 |  | 5 |
-| 100-12 | Ahdia Bacchus | 2:5 | 33 | 312 | 57 | 22 | 28 | 177 | 236 | 71 | 7 | 344 | 197 | 259 | 45 | 54 | 16 | 1 | 163 |
-| 100-13 | The Bacchus children's nanny | 2:8 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-14 | The chosen one of the legend | 2:11 |  | 6 | 2 |  |  | 1 |  | 2 |  |  |  |  | 1 |  | 1 |  | 2 |
-| 100-15 | The person who sent the Bacchuses to Montana | 2:70 |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  | 1 |  |  |
-| 100-16 | Ben Bukowski | 4:27 | 23 | 122 | 10 | 1 | 2 | 10 | 14 | 22 |  | 72 | 16 | 53 | 14 | 6 | 1 | 1 | 5 |
-| 100-17 | The person beaten in the park | 4:48 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-18 | Leader of the Overlook gang | 4:54 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-19 | Tess Whitford | 4:61 | 25 | 169 | 24 | 6 | 4 | 19 | 44 | 22 | 3 | 93 | 43 | 54 | 29 | 14 | 1 | 1 | 26 |
-| 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 |  | 23 | 29 | 19 | 1 | 81 | 29 | 44 | 23 | 2 | 1 | 1 | 6 |
-| 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 94 | 53 | 57 | 23 | 6 | 1 | 1 | 7 |
-| 100-22 | Dr. Jericho | 5:14 | 4 | 29 | 7 | 2 | 5 | 7 | 7 |  |  | 24 | 1 | 12 |  | 5 |  |  |  |
-| 100-23 | Harding Kain | 5:27 | 14 | 153 | 21 | 16 | 6 | 29 | 34 | 7 |  | 111 | 14 | 98 | 33 | 25 | 8 | 1 | 23 |
-| 100-24 | The man with the shotgun at the trapdoor | 5:36 |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |
-| 100-25 | The warehouse guard with the handgun | 6:41 | 2 |  |  | 2 | 1 | 1 |  |  |  | 5 |  | 4 | 4 |  |  |  |  |
-| 100-26 | Kain's man who knocks Ruth out | 7:30 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
-| 100-27 | Kain's man who hands him the pipe | 7:50 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-28 | The thug who reaches the breakers | 7:64 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-29 | The guard Gloom Girl flips | 7:65 | 1 |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-30 | First guard Battlea knocks out | 7:66 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-31 | Second guard Battlea knocks out | 7:66 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-32 | Chief John Whitford | 9:11 | 3 | 24 | 5 | 2 |  |  | 8 |  |  | 35 | 10 | 21 | 6 | 6 | 1 |  | 4 |
-| 100-33 | Driver-side officer at the minivan stop | 9:64 | 2 |  |  |  |  | 2 |  |  |  | 8 |  | 11 | 1 |  |  |  | 1 |
-| 100-34 | Passenger-side officer at the minivan stop | 9:64 | 2 |  |  |  |  | 2 |  |  |  |  |  | 4 | 2 |  |  |  |  |
-| 100-35 | The minivan driver | 9:64 | 2 |  |  |  |  |  | 2 |  |  | 7 | 2 | 6 |  |  |  |  |  |
-| 100-36 | The minivan driver's daughter | 9:64 | 2 |  | 2 |  |  | 1 | 4 |  |  | 1 | 2 |  | 1 |  |  |  |  |
-| 100-37 | Police helicopter megaphone voice | 10:31 | 1 |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |
-| 100-38 | Megaphone voice on the bridge | 10:54 | 1 |  |  |  |  |  |  |  |  | 3 |  | 3 |  |  |  |  |  |
-| 100-39 | Officer Battlea swings around | 11:15 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-40 | Officer Battlea double-kicks and uses as a shield | 11:15 | 1 |  |  |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-41 | Officer who shouts "Found her!" | 11:16 |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |
-| 100-42 | Officer who calls cease fire | 11:18 |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |
-| 100-43 | Officer who rolls the flashbang | 11:19 |  |  |  |  |  |  |  |  |  | 1 |  | 1 | 1 |  |  |  |  |
-| 100-44 | Unseen shooter who hits Battlea's armor | 11:23 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
-| 100-45 | Officer Battlea hits in the neck | 11:28 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-46 | Officer with the rifle butt | 11:29 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-47 | Lead SWAT officer on the roof | 11:37 | 1 |  |  |  |  | 1 |  |  |  | 3 |  | 2 | 1 |  |  |  |  |
-| 100-48 | SWAT officer kicked to the next roof | 11:45 | 1 |  |  |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-49 | SWAT officer who yells "Open fire!" | 11:48 |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |
-| 100-50 | SWAT officer kicked into a crater | 11:49 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-51 | SWAT officer Battlea charges through the ledge | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-52 | SWAT officer knocked through the ledge with him | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-53 | SWAT officer Crimson uppercuts | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-54 | TV news anchor | 12:13 | 1 |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |
-| 100-55 | Director Harriet Bourn | 13:9 | 11 | 122 | 10 | 10 |  |  | 6 |  |  | 165 | 9 | 128 | 9 | 21 | 3 |  | 7 |
-| 100-56 | Colonel Bentley Mack | 13:9 | 9 | 37 | 1 | 7 | 1 |  | 7 |  | 1 | 36 | 5 | 24 | 3 | 7 | 1 |  | 1 |
-| 100-57 | CADENS janitor | 14a:39 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
-| 100-58 | Man checking an expensive watch | 14a:67 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
-| 100-59 | Woman in the arguing couple | 14a:67 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-60 | Man in the arguing couple | 14a:67 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-61 | Taxi driver slumped at the wheel | 14a:67 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
-| 100-62 | Ahdia's doorman | 14a:85 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-63 | Ruth's lobby guard | 14b:59 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-64 | Community center janitor | 14b:63 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-65 | The woman scratched out of Victor's wedding photo | 14b:63 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |
-| 100-66 | Dr. Ryu Matsuda | 15:55 | 8 | 60 | 14 | 11 | 6 | 4 | 37 | 6 |  | 156 | 33 | 81 | 23 | 22 | 3 |  | 2 |
-| 100-67 | Ryu's last roommate | 15:67 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
-| 100-68 | The officer who aims at the kids | 16:53 | 1 |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-69 | The officer whose rifle Victor folds | 16:67 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-70 | The organizer who sprints for the exit | 16:67 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-71 | Lead officer at the raid | 16:83 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-72 | The stranger in Tess's comments | 16:155 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-73 | Reed, Kain's aide | 17:7 | 2 | 8 | 1 |  |  |  | 2 |  |  | 7 | 2 | 5 |  | 1 |  |  |  |
-| 100-74 | Kain's grandfather | 17:11 |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-75 | Kain's father | 17:11 |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-76 | The Secretary of Defense | 17:35 |  | 5 |  |  |  |  | 1 |  |  |  | 1 | 1 | 3 |  | 1 |  |  |
-| 100-77 | The chief of surgery Ruth crossed | 17:99 |  | 2 |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |
-| 100-78 | First vault guard | 17:173 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-79 | Second vault guard | 17:173 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 17:249 | 2 |  | 4 | 2 | 1 |  |  |  |  | 30 | 3 | 22 |  | 9 | 6 |  |  |
-| 100-81 | Ben's precinct contact | 18:3 |  |  | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
-| 100-82 | Megaphone voice at the docks trap | 18:65 |  |  |  | 1 |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |
-| 100-83 | The officer the Tank throws | 18:93 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-84 | Philips, enhanced officer (the Tank at the docks) | 18:93 | 6 | 19 | 4 | 5 |  | 9 | 3 | 4 |  | 9 | 1 | 15 | 2 | 2 |  |  |  |
-| 100-85 | Tess's mother | 21:19 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
-| 100-86 | Commenter: "real police" | 21:125 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-87 | Commenter: "saved my cousin" | 21:125 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-88 | Commenter: "funding these people" | 21:125 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-89 | The man with the bat at the bodega | 21:125 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
-| 100-90 | Maker of the "47 Confirmed Interventions" compilation | 21:127 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-91 | Mr. Rodriguez | 21:129 |  | 1 |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
-| 100-92 | @CaledoniaNights | 21:129 |  | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-93 | @WestSideWatch | 21:133 |  | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-94 | Sophie Clement (Leah's cover) | 21:147 |  | 3 | 2 |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |
-| 100-95 | The man with the clipboard at the service door | 21:155 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-96 | The sous chef | 21:163 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-97 | The guard at the balcony window | 21:287 |  |  |  |  |  | 1 |  |  |  |  |  | 2 | 1 |  |  |  |  |
-| 100-98 | The guard who orders "Open fire!" | 22:3 |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |
-| 100-99 | The guard hit by Leah's heel | 22:19 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-100 | The guard at the far end (heel to the sternum) | 22:29 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-101 | The guard Ben throws to Victor | 22:47 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-102 | The guard under the drape | 22:49 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-103 | The guard Victor lays out with an armrest | 22:49 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-104 | The guard who headbutts Victor | 22:65 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-105 | Leah's hostage | 22:65 |  |  |  |  |  |  |  |  |  |  |  | 3 |  |  |  |  |  |
-| 100-106 | The guard with the knife on Ben | 22:75 |  |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-107 | The guard who cuts Kain's ties | 22:77 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-108 | First man under the doorway | 22:93 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-109 | Second man under the doorway | 22:93 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |
-| 100-110 | The guard who orders "Hands up!" | 22:105 |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |
-| 100-111 | The woman in the bathrobe | 22:143 | 1 |  | 1 | 1 | 1 |  |  |  |  | 4 | 2 | 4 | 1 |  |  |  | 1 |
-| 100-112 | Her daughter | 22:149 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
-| 100-113 | Her nephew | 22:153 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
-| 100-114 | HAZARD, the voice on comms | 23:47 |  | 1 |  |  |  |  |  |  |  | 2 |  | 2 |  |  |  |  |  |
-| 100-115 | The technician who reports to Bourn | 23:199 | 1 |  |  |  |  |  |  |  |  | 3 |  | 3 |  |  |  |  |  |
-| 100-116 | The technician who warns about the suits | 23:213 |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |
-| 100-117 | The man with the coffee in the dream | 24:3 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-118 | Eight-year-old Ahdia in the dream | 24:19 | 1 |  |  | 1 |  |  |  |  |  | 3 |  | 1 |  |  |  |  | 2 |
-| 100-119 | Edgar, enhanced officer | 24:161 | 4 | 9 | 1 | 1 |  | 6 |  |  |  |  |  | 2 |  |  |  |  |  |
-| 100-120 | Ogden, enhanced officer | 24:161 | 4 | 10 | 1 | 1 |  | 6 |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-121 | Orlansky, enhanced officer | 24:161 | 4 | 9 | 1 | 1 |  | 6 |  |  |  |  |  | 2 |  |  |  |  |  |
-| 100-122 | First teenager in Kain's hand | 24:161 | 1 |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-123 | Second teenager in Kain's hand | 24:161 | 1 |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-124 | The person in black who carries the two teenagers off | 26:13 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-125 | The CADENS medic on Main Street | 28:113 | 1 |  |  |  |  |  |  |  |  | 3 |  | 3 |  |  |  |  |  |
-| 100-126 | The operative who shouts "Singularity!" | 28:157 |  |  |  |  |  |  |  |  |  | 2 |  | 2 |  |  |  |  |  |
-| 100-127 | The voice on Bourn's intercom | 30:121 |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |
-| 100-128 | The man with the bag in the corner store | 30:349 | 1 |  |  |  |  |  |  |  |  |  |  | 2 | 1 |  |  |  |  |
-| 100-129 | The man in the gray uniform at the elevator | 30:379 | 1 |  |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-130 | The aide who says "Clear" | 30:381 |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |
-| 100-131 | Forty-seven, the Kain copy that took the Heart | 30:389 |  |  | 1 |  |  | 1 | 1 |  |  |  |  |  | 1 |  |  |  |  |
+| Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 220 Wears | 230 Body | 240 Mind | 300 Uses ability | 310 Ability limit | 320 Parkour move | 330 Hand-to-hand move | 400 Speaks | 500 Relationship | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff | 800 Theme | 850 Holds point of view | 860 Makes a joke |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 100-1 | Firas Bacchus | 1:14 | 17 | 204 | 33 | 10 | 7 | 70 | 53 | 20 | 2 | 22 | 6 | 116 | 131 | 90 | 37 | 4 | 6 | 1 | 26 | 7 | 33 |
+| 100-2 | Ruth Carter | 1:19 | 32 | 390 | 40 | 9 | 11 | 36 | 98 | 65 |  | 16 | 8 | 323 | 137 | 207 | 56 | 55 | 5 | 2 | 65 | 25 | 44 |
+| 100-3 | Carl Tucker | 1:6 |  | 3 |  |  |  |  |  |  |  |  |  | 9 | 1 | 3 | 1 |  |  |  | 3 |  | 7 |
+| 100-4 | The influencer who named the Go Squad | 1:13 |  |  | 1 |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
+| 100-5 | The mugged woman | 1:37 | 1 |  |  |  |  |  | 7 |  |  |  |  | 3 | 1 | 3 |  |  |  |  |  | 1 |  |
+| 100-6 | Lead mugger | 1:39 | 1 |  |  | 1 |  | 1 | 1 |  |  |  |  | 3 |  | 8 |  |  |  |  |  |  |  |
+| 100-7 | Left mugger | 1:39 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 6 |  |  |  |  |  |  |  |
+| 100-8 | Right mugger | 1:39 | 1 |  |  |  |  | 1 |  |  |  |  | 1 |  |  | 5 |  |  |  |  |  |  |  |
+| 100-9 | The old lady with the cat | 1:71 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |
+| 100-10 | Faraz Bacchus | 2:5 | 1 | 26 | 7 |  |  |  | 1 | 3 |  |  |  | 20 | 17 | 11 | 6 |  | 3 |  |  | 2 | 6 |
+| 100-11 | Naima Bacchus | 2:5 | 2 | 21 | 8 | 2 | 1 |  | 3 | 2 |  |  |  | 15 | 14 | 10 | 5 | 1 | 3 |  | 5 | 1 | 5 |
+| 100-12 | Ahdia Bacchus | 2:5 | 33 | 312 | 57 | 22 | 28 | 177 | 236 | 71 | 7 | 10 | 11 | 344 | 197 | 259 | 45 | 54 | 16 | 1 | 163 | 28 | 106 |
+| 100-13 | The Bacchus children's nanny | 2:8 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-14 | The chosen one of the legend | 2:11 |  | 6 | 2 |  |  | 1 |  | 2 |  |  |  |  |  |  | 1 |  | 1 |  | 2 |  |  |
+| 100-15 | The person who sent the Bacchuses to Montana | 2:70 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  | 1 |  |  |  |  |
+| 100-16 | Ben Bukowski | 4:27 | 23 | 122 | 10 | 1 | 2 | 10 | 14 | 22 |  | 10 | 10 | 72 | 16 | 53 | 14 | 6 | 1 | 1 | 5 |  | 14 |
+| 100-17 | The person beaten in the park | 4:48 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-18 | Leader of the Overlook gang | 4:54 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-19 | Tess Whitford | 4:61 | 25 | 169 | 24 | 6 | 4 | 19 | 44 | 22 | 3 | 16 | 12 | 93 | 43 | 54 | 29 | 14 | 1 | 1 | 26 | 5 | 28 |
+| 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 |  | 23 | 29 | 19 | 1 | 4 | 24 | 81 | 29 | 44 | 23 | 2 | 1 | 1 | 6 | 1 | 25 |
+| 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 27 | 94 | 53 | 57 | 23 | 6 | 1 | 1 | 7 | 3 | 34 |
+| 100-22 | Dr. Jericho | 5:14 | 4 | 29 | 7 | 2 | 5 | 7 | 7 |  |  |  |  | 24 | 1 | 12 |  | 5 |  |  |  |  | 1 |
+| 100-23 | Harding Kain | 5:27 | 14 | 153 | 21 | 16 | 6 | 29 | 34 | 7 |  |  | 7 | 111 | 14 | 98 | 33 | 25 | 8 | 1 | 23 | 3 | 13 |
+| 100-24 | The man with the shotgun at the trapdoor | 5:36 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |
+| 100-25 | The warehouse guard with the handgun | 6:41 | 2 |  |  | 2 | 1 | 1 |  |  |  |  |  | 5 |  | 4 | 4 |  |  |  |  |  |  |
+| 100-26 | Kain's man who knocks Ruth out | 7:30 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |
+| 100-27 | Kain's man who hands him the pipe | 7:50 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-28 | The thug who reaches the breakers | 7:64 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-29 | The guard Gloom Girl flips | 7:65 | 1 |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-30 | First guard Battlea knocks out | 7:66 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-31 | Second guard Battlea knocks out | 7:66 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-32 | Chief John Whitford | 9:11 | 3 | 24 | 5 | 2 |  |  | 8 |  |  |  |  | 35 | 10 | 21 | 6 | 6 | 1 |  | 4 |  | 6 |
+| 100-33 | Driver-side officer at the minivan stop | 9:64 | 2 |  |  |  |  | 2 |  |  |  |  | 2 | 8 |  | 11 | 1 |  |  |  | 1 |  | 1 |
+| 100-34 | Passenger-side officer at the minivan stop | 9:64 | 2 |  |  |  |  | 2 |  |  |  |  | 1 |  |  | 4 | 2 |  |  |  |  |  |  |
+| 100-35 | The minivan driver | 9:64 | 2 |  |  |  |  |  | 2 |  |  |  |  | 7 | 2 | 6 |  |  |  |  |  |  |  |
+| 100-36 | The minivan driver's daughter | 9:64 | 2 |  | 2 |  |  | 1 | 4 |  |  |  |  | 1 | 2 |  | 1 |  |  |  |  |  |  |
+| 100-37 | Police helicopter megaphone voice | 10:31 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
+| 100-38 | Megaphone voice on the bridge | 10:54 | 1 |  |  |  |  |  |  |  |  |  |  | 3 |  | 3 |  |  |  |  |  |  |  |
+| 100-39 | Officer Battlea swings around | 11:15 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-40 | Officer Battlea double-kicks and uses as a shield | 11:15 | 1 |  |  |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-41 | Officer who shouts "Found her!" | 11:16 |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  | 1 |
+| 100-42 | Officer who calls cease fire | 11:18 |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
+| 100-43 | Officer who rolls the flashbang | 11:19 |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 | 1 |  |  |  |  |  | 1 |
+| 100-44 | Unseen shooter who hits Battlea's armor | 11:23 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-45 | Officer Battlea hits in the neck | 11:28 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-46 | Officer with the rifle butt | 11:29 |  |  |  |  |  | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |
+| 100-47 | Lead SWAT officer on the roof | 11:37 | 1 |  |  |  |  | 1 |  |  |  |  |  | 3 |  | 2 | 1 |  |  |  |  |  |  |
+| 100-48 | SWAT officer kicked to the next roof | 11:45 | 1 |  |  |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-49 | SWAT officer who yells "Open fire!" | 11:48 |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
+| 100-50 | SWAT officer kicked into a crater | 11:49 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-51 | SWAT officer Battlea charges through the ledge | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-52 | SWAT officer knocked through the ledge with him | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-53 | SWAT officer Crimson uppercuts | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-54 | TV news anchor | 12:13 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
+| 100-55 | Director Harriet Bourn | 13:9 | 11 | 122 | 10 | 10 |  |  | 6 |  |  |  |  | 165 | 9 | 128 | 9 | 21 | 3 |  | 7 |  | 18 |
+| 100-56 | Colonel Bentley Mack | 13:9 | 9 | 37 | 1 | 7 | 1 |  | 7 |  | 1 |  |  | 36 | 5 | 24 | 3 | 7 | 1 |  | 1 |  | 11 |
+| 100-57 | CADENS janitor | 14a:39 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-58 | Man checking an expensive watch | 14a:67 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-59 | Woman in the arguing couple | 14a:67 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-60 | Man in the arguing couple | 14a:67 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-61 | Taxi driver slumped at the wheel | 14a:67 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-62 | Ahdia's doorman | 14a:85 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-63 | Ruth's lobby guard | 14b:59 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-64 | Community center janitor | 14b:63 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-65 | The woman scratched out of Victor's wedding photo | 14b:63 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
+| 100-66 | Dr. Ryu Matsuda | 15:55 | 8 | 60 | 14 | 11 | 6 | 4 | 37 | 6 |  |  |  | 156 | 33 | 81 | 23 | 22 | 3 |  | 2 | 1 | 30 |
+| 100-67 | Ryu's last roommate | 15:67 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-68 | The officer who aims at the kids | 16:53 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-69 | The officer whose rifle Victor folds | 16:67 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-70 | The organizer who sprints for the exit | 16:67 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-71 | Lead officer at the raid | 16:83 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-72 | The stranger in Tess's comments | 16:155 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-73 | Reed, Kain's aide | 17:7 | 2 | 8 | 1 |  |  |  | 2 |  |  |  |  | 7 | 2 | 5 |  | 1 |  |  |  |  |  |
+| 100-74 | Kain's grandfather | 17:11 |  |  | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-75 | Kain's father | 17:11 |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-76 | The Secretary of Defense | 17:35 |  | 5 |  |  |  |  | 1 |  |  |  |  |  | 1 | 1 | 3 |  | 1 |  |  |  |  |
+| 100-77 | The chief of surgery Ruth crossed | 17:99 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |
+| 100-78 | First vault guard | 17:173 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-79 | Second vault guard | 17:173 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 17:249 | 2 |  | 4 | 2 | 1 |  |  |  |  |  |  | 30 | 3 | 22 |  | 9 | 6 |  |  |  |  |
+| 100-81 | Ben's precinct contact | 18:3 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-82 | Megaphone voice at the docks trap | 18:65 |  |  |  | 1 |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
+| 100-83 | The officer the Tank throws | 18:93 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-84 | Philips, enhanced officer (the Tank at the docks) | 18:93 | 6 | 19 | 4 | 5 |  | 9 | 3 | 4 |  |  | 7 | 9 | 1 | 15 | 2 | 2 |  |  |  |  |  |
+| 100-85 | Tess's mother | 21:19 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-86 | Commenter: "real police" | 21:125 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-87 | Commenter: "saved my cousin" | 21:125 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-88 | Commenter: "funding these people" | 21:125 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-89 | The man with the bat at the bodega | 21:125 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-90 | Maker of the "47 Confirmed Interventions" compilation | 21:127 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-91 | Mr. Rodriguez | 21:129 |  | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
+| 100-92 | @CaledoniaNights | 21:129 |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-93 | @WestSideWatch | 21:133 |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-94 | Sophie Clement (Leah's cover) | 21:147 |  | 3 | 2 |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  |
+| 100-95 | The man with the clipboard at the service door | 21:155 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-96 | The sous chef | 21:163 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-97 | The guard at the balcony window | 21:287 |  |  |  |  |  | 1 |  |  |  |  |  |  |  | 2 | 1 |  |  |  |  |  |  |
+| 100-98 | The guard who orders "Open fire!" | 22:3 |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
+| 100-99 | The guard hit by Leah's heel | 22:19 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-100 | The guard at the far end (heel to the sternum) | 22:29 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-101 | The guard Ben throws to Victor | 22:47 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-102 | The guard under the drape | 22:49 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-103 | The guard Victor lays out with an armrest | 22:49 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-104 | The guard who headbutts Victor | 22:65 |  |  |  |  |  |  |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  |  |  |
+| 100-105 | Leah's hostage | 22:65 |  |  |  |  |  |  |  |  |  |  |  |  |  | 3 |  |  |  |  |  |  |  |
+| 100-106 | The guard with the knife on Ben | 22:75 |  |  |  |  |  | 1 |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  |  |  |
+| 100-107 | The guard who cuts Kain's ties | 22:77 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-108 | First man under the doorway | 22:93 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-109 | Second man under the doorway | 22:93 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-110 | The guard who orders "Hands up!" | 22:105 |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
+| 100-111 | The woman in the bathrobe | 22:143 | 1 |  | 1 | 1 | 1 |  |  |  |  |  |  | 4 | 2 | 4 | 1 |  |  |  | 1 |  |  |
+| 100-112 | Her daughter | 22:149 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-113 | Her nephew | 22:153 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-114 | HAZARD, the voice on comms | 23:47 |  | 1 |  |  |  |  |  |  |  |  |  | 2 |  | 2 |  |  |  |  |  |  |  |
+| 100-115 | The technician who reports to Bourn | 23:199 | 1 |  |  |  |  |  |  |  |  |  |  | 3 |  | 3 |  |  |  |  |  |  | 1 |
+| 100-116 | The technician who warns about the suits | 23:213 |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
+| 100-117 | The man with the coffee in the dream | 24:3 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-118 | Eight-year-old Ahdia in the dream | 24:19 | 1 |  |  | 1 |  |  |  |  |  |  |  | 3 |  | 1 |  |  |  |  | 2 |  |  |
+| 100-119 | Edgar, enhanced officer | 24:161 | 4 | 9 | 1 | 1 |  | 6 |  |  |  |  | 1 |  |  | 2 |  |  |  |  |  |  |  |
+| 100-120 | Ogden, enhanced officer | 24:161 | 4 | 10 | 1 | 1 |  | 6 |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  |  |  |
+| 100-121 | Orlansky, enhanced officer | 24:161 | 4 | 9 | 1 | 1 |  | 6 |  |  |  |  | 3 |  |  | 2 |  |  |  |  |  |  |  |
+| 100-122 | First teenager in Kain's hand | 24:161 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-123 | Second teenager in Kain's hand | 24:161 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-124 | The person in black who carries the two teenagers off | 26:13 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-125 | The CADENS medic on Main Street | 28:113 | 1 |  |  |  |  |  |  |  |  |  |  | 3 |  | 3 |  |  |  |  |  |  |  |
+| 100-126 | The operative who shouts "Singularity!" | 28:157 |  |  |  |  |  |  |  |  |  |  |  | 2 |  | 2 |  |  |  |  |  |  |  |
+| 100-127 | The voice on Bourn's intercom | 30:121 |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
+| 100-128 | The man with the bag in the corner store | 30:349 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 2 | 1 |  |  |  |  |  |  |
+| 100-129 | The man in the gray uniform at the elevator | 30:379 | 1 |  |  | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-130 | The aide who says "Clear" | 30:381 |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
+| 100-131 | Forty-seven, the Kain copy that took the Heart | 30:389 |  |  | 1 |  |  | 1 | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+
+## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
+
+| Code | Name | First | 110 Named | 120 In this class |
+|---|---|---|---|---|
+| 180-1 | THE POLICE, everything | 1:9 | 102 | 242 |
+| 180-2 | Street criminals and gangs | 1:24 | 9 | 24 |
+| 180-3 | TRIOMF and what Kain runs through it, everything | 1:31 | 5 | 215 |
+| 180-4 | Kain's hired muscle at the docks | 1:47 | 17 | 36 |
+| 180-5 | Kain's armed guards (tower and mansion) | 2:65 | 20 | 38 |
+| 180-6 | Regular police officers | 9:64 |  | 47 |
+| 180-7 | Police helicopter | 10:28 |  | 13 |
+| 180-8 | Police dogs | 10:39 |  | 3 |
+| 180-9 | SWAT | 11:37 |  | 14 |
+| 180-10 | Tanks (the four enhanced officers) | 18:93 | 13 | 56 |
+| 180-11 | The giant (Kain changed by the Heart) | 22:171 | 5 | 88 |
+| 180-12 | Cosmic beings | 24:33 |  | 10 |
+| 180-13 | Kain's copies | 30:387 |  | 5 |
 
 ## 190 Groups with no countable members (crowds, squads of police)
 
@@ -235,15 +292,15 @@ Chapters coded: 31 of 31 (all). Rows: 14527. Things: 921.
 
 ## 210 Tech: FAERIS and its parts
 
-| Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 240 Mind | 300 Uses ability | 400 Speaks | 500 Relationship | 600 Acts | 610 Used | 630 Setup | 800 Theme |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 210-1 | FAERIS drone (the unit that tracks Ahdia) | 12:143 | 7 |  | 1 | 2 |  | 3 |  | 2 | 5 | 16 | 1 | 1 |
-| 210-2 | FAERIS | 12:143 |  | 33 | 4 |  |  | 1 | 10 |  | 13 | 13 |  |  |
-| 210-3 | FAERIS holographic playback | 13:37 |  |  | 1 | 1 |  |  |  |  |  | 19 |  |  |
-| 210-4 | The three drones around the warehouse | 13:85 |  | 1 |  |  |  |  |  |  |  | 1 |  |  |
-| 210-5 | AR-Ryu | 15:215 | 1 | 1 | 3 | 1 | 1 |  | 5 |  | 3 |  |  |  |
-| 210-6 | The FAERIS drone at the docks extraction | 19:111 | 1 |  |  |  |  | 1 |  |  | 1 | 1 |  |  |
-| 210-7 | The FAERIS unit in the test chamber | 20:127 | 1 |  |  |  |  | 1 |  |  |  | 4 | 1 |  |
+| Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 240 Mind | 300 Uses ability | 400 Speaks | 500 Relationship | 600 Acts | 610 Used | 630 Setup | 800 Theme | 860 Makes a joke |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 210-1 | FAERIS drone (the unit that tracks Ahdia) | 12:143 | 7 |  | 1 | 2 |  | 3 |  | 2 | 5 | 16 | 1 | 1 |  |
+| 210-2 | FAERIS | 12:143 |  | 33 | 4 |  |  | 1 | 10 |  | 13 | 13 |  |  | 1 |
+| 210-3 | FAERIS holographic playback | 13:37 |  |  | 1 | 1 |  |  |  |  |  | 19 |  |  |  |
+| 210-4 | The three drones around the warehouse | 13:85 |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |
+| 210-5 | AR-Ryu | 15:215 | 1 | 1 | 3 | 1 | 1 |  | 5 |  | 3 |  |  |  |  |
+| 210-6 | The FAERIS drone at the docks extraction | 19:111 | 1 |  |  |  |  | 1 |  |  | 1 | 1 |  |  |  |
+| 210-7 | The FAERIS unit in the test chamber | 20:127 | 1 |  |  |  |  | 1 |  |  |  | 4 | 1 |  |  |
 
 ## 220 Tech: suits and powered gear
 
@@ -843,12 +900,12 @@ Chapters coded: 31 of 31 (all). Rows: 14527. Things: 921.
 
 ## 510 Organizations: squad and community
 
-| Code | Name | First | 110 Named | 200 Fact | 230 Body | 240 Mind | 300 Uses ability | 500 Relationship | 600 Acts | 610 Used | 620 Knows | 800 Theme |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 1:9 | 46 | 19 | 9 | 14 | 13 | 54 | 36 | 23 | 3 | 34 |
-| 510-2 | Victor's non-profit | 12:83 |  | 1 |  |  |  |  |  | 1 |  |  |
-| 510-3 | Caledonia Roller Derby team | 12:87 | 1 |  |  |  |  |  |  | 4 |  |  |
-| 510-4 | Victor's consumer advocacy group | 30:153 |  |  |  |  |  |  |  | 1 |  |  |
+| Code | Name | First | 110 Named | 200 Fact | 230 Body | 240 Mind | 300 Uses ability | 320 Parkour move | 330 Hand-to-hand move | 500 Relationship | 600 Acts | 610 Used | 620 Knows | 800 Theme | 860 Makes a joke |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 510-1 | The Go Squad | 1:9 | 46 | 19 | 9 | 14 | 13 | 6 | 3 | 54 | 36 | 23 | 3 | 34 | 1 |
+| 510-2 | Victor's non-profit | 12:83 |  | 1 |  |  |  |  |  |  |  | 1 |  |  |  |
+| 510-3 | Caledonia Roller Derby team | 12:87 | 1 |  |  |  |  |  |  |  |  | 4 |  |  |  |
+| 510-4 | Victor's consumer advocacy group | 30:153 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |
 
 ## 520 Organizations: police, military, government
 
@@ -920,15 +977,70 @@ Chapters coded: 31 of 31 (all). Rows: 14527. Things: 921.
 | 620-5 | Archaeology and antiquities | 2:7 |  |  | 3 |  |  | 2 |
 | 620-6 | Medicine | 3:13 |  |  | 32 |  |  | 1 |
 | 620-7 | Tactics and planning | 4:27 |  |  | 20 |  |  |  |
-| 620-8 | Krav Maga and judo | 4:57 | 1 |  | 1 |  |  |  |
-| 620-9 | Flexibility and close grappling | 10:26 |  |  | 1 |  |  |  |
-| 620-10 | Infiltration and reconnaissance | 14b:57 |  |  | 6 |  |  |  |
-| 620-11 | Ryu's FAERIS handling and science | 15:55 |  |  | 6 |  |  |  |
-| 620-12 | Squad formations | 18:69 | 1 |  | 8 |  |  | 5 |
-| 620-13 | Tess's filming and reading people | 21:3 |  |  | 5 |  |  |  |
-| 620-14 | Undercover disguise | 21:155 |  |  | 6 |  |  |  |
-| 620-15 | Building gadgets | 21:165 |  |  | 1 |  |  |  |
-| 620-16 | Interrogation and negotiation | 23:61 |  |  | 4 |  |  |  |
+| 620-8 | Krav Maga | 4:57 | 1 |  | 1 |  |  |  |
+| 620-9 | Judo | 4:57 | 1 |  | 1 |  |  |  |
+| 620-10 | Flexibility and close grappling | 10:26 |  |  | 1 |  |  |  |
+| 620-11 | Infiltration and reconnaissance | 14b:57 |  |  | 6 |  |  |  |
+| 620-12 | Ryu's FAERIS handling and science | 15:55 |  |  | 6 |  |  |  |
+| 620-13 | Squad formations | 18:69 | 1 |  | 8 |  |  | 5 |
+| 620-14 | Tess's filming and reading people | 21:3 |  |  | 5 |  |  |  |
+| 620-15 | Undercover disguise | 21:155 |  |  | 6 |  |  |  |
+| 620-16 | Building gadgets | 21:165 |  |  | 1 |  |  |  |
+| 620-17 | Interrogation and negotiation | 23:61 |  |  | 4 |  |  |  |
+
+## 630 Abilities: parkour and freerunning moves
+
+| Code | Name | First | 650 Occurs |
+|---|---|---|---|
+| 630-1 | All parkour and freerunning moves | 1:25 | 99 |
+| 630-2 | Wall run | 1:25 | 3 |
+| 630-3 | Kong vault | 1:25 | 1 |
+| 630-4 | Roll (safety roll, dive roll) | 1:25 | 8 |
+| 630-5 | Drop | 1:25 | 10 |
+| 630-6 | Leap or jump | 1:25 | 17 |
+| 630-7 | Lache | 1:25 | 1 |
+| 630-8 | Sprint or running line | 1:25 | 26 |
+| 630-9 | Safety landing | 1:25 | 3 |
+| 630-10 | Climb | 1:39 | 9 |
+| 630-11 | Dive | 1:56 | 7 |
+| 630-12 | Kash vault | 5:36 | 1 |
+| 630-13 | Pop vault | 5:36 | 1 |
+| 630-14 | Catpass | 7:23 | 2 |
+| 630-15 | Hang | 10:23 | 2 |
+| 630-16 | Balance | 10:58 | 1 |
+| 630-17 | Swing | 11:15 | 2 |
+| 630-18 | Kip-up | 11:22 | 1 |
+| 630-19 | Crawl | 11:23 | 1 |
+| 630-20 | Change of direction | 28:39 | 1 |
+| 630-21 | Glide on the wings | 30:347 | 2 |
+
+## 640 Abilities: hand-to-hand moves
+
+| Code | Name | First | 650 Occurs |
+|---|---|---|---|
+| 640-1 | All hand-to-hand moves | 1:51 | 123 |
+| 640-2 | Elbow | 1:51 | 5 |
+| 640-3 | Punch | 1:51 | 11 |
+| 640-4 | Duck or dodge | 1:51 | 2 |
+| 640-5 | Grab | 2:94 | 4 |
+| 640-6 | Shove | 2:95 | 3 |
+| 640-7 | Block or parry | 4:48 | 5 |
+| 640-8 | Throw or takedown | 4:55 | 17 |
+| 640-9 | Strike with something in the hand | 4:56 | 13 |
+| 640-10 | Reads as Krav Maga: close defense against a gun (Claude's reading) | 7:18 | 4 |
+| 640-11 | Closing the distance | 7:18 | 1 |
+| 640-12 | Arm break | 7:22 | 2 |
+| 640-13 | Leg lock on the head or neck | 7:22 | 2 |
+| 640-14 | Slap | 7:47 | 1 |
+| 640-15 | Kick | 7:61 | 17 |
+| 640-16 | Head strike | 7:66 | 2 |
+| 640-17 | Pin or restraint | 10:18 | 4 |
+| 640-18 | Disarm | 10:24 | 5 |
+| 640-19 | Arm lock | 10:26 | 2 |
+| 640-20 | Charge, tackle or shoulder | 11:50 | 13 |
+| 640-21 | Touch placed in frozen time | 14b:67 | 8 |
+| 640-22 | Choke or crush | 18:105 | 5 |
+| 640-23 | Knockout, method not shown | 21:239 | 1 |
 
 ## 710 Story: setups and payoffs
 
@@ -1143,8 +1255,133 @@ Chapters coded: 31 of 31 (all). Rows: 14527. Things: 921.
 | 810-15 | Both/and | 12:141 |  | 6 |
 | 810-16 | Power without oversight | 17:35 |  | 5 |
 
+## 820 Craft: humor
+
+| Code | Name | First | 650 Occurs |
+|---|---|---|---|
+| 820-1 | All jokes | 1:9 | 755 |
+| 820-2 | Satire (police, media, politics, bureaucracy) | 1:9 | 55 |
+| 820-3 | Comic irony | 1:15 | 82 |
+| 820-4 | Banter and teasing | 1:33 | 76 |
+| 820-5 | Self-deprecating | 1:35 | 88 |
+| 820-6 | Absurd image or comparison | 1:44 | 34 |
+| 820-7 | Pop-culture jokes | 1:48 | 80 |
+| 820-8 | Wordplay and puns | 1:48 | 22 |
+| 820-9 | Awkwardness | 1:51 | 25 |
+| 820-10 | Physical comedy | 1:56 | 25 |
+| 820-11 | Deadpan and dry wit | 1:57 | 146 |
+| 820-12 | Exaggeration | 2:92 | 7 |
+| 820-13 | Gallows humor | 3:23 | 70 |
+| 820-14 | Sarcasm | 3:30 | 65 |
+| 820-15 | Comic understatement | 3:31 | 50 |
+| 820-16 | Crude | 5:30 | 11 |
+| 820-17 | Nervous rambling | 15:63 | 3 |
+
+## 830 Craft: literary devices
+
+| Code | Name | First | 110 Named | 650 Occurs |
+|---|---|---|---|---|
+| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 1:8 |  | 21 |
+| 830-2 | Repetition, refrain and parallel structure | 1:9 |  | 170 |
+| 830-3 | Irony (words or situation) | 1:10 |  | 127 |
+| 830-4 | Simile | 1:13 |  | 246 |
+| 830-5 | Metaphor | 1:14 |  | 241 |
+| 830-6 | Hyperbole | 1:16 |  | 11 |
+| 830-7 | Sound words | 1:18 |  | 8 |
+| 830-8 | Direct thought | 1:35 |  | 18 |
+| 830-9 | Contrast (not this, that) | 1:35 |  | 16 |
+| 830-10 | Dramatic irony (the reader knows more than a character) | 1:43 |  | 90 |
+| 830-11 | Rhetorical question | 1:59 |  | 17 |
+| 830-12 | Foreshadowing | 1:75 |  | 153 |
+| 830-13 | Story within the story | 2:11 |  | 6 |
+| 830-14 | Personification | 2:50 |  | 137 |
+| 830-15 | Callback to an earlier page | 2:90 |  | 82 |
+| 830-16 | Cliffhanger or closing hook | 2:97 |  | 36 |
+| 830-17 | Understatement | 4:40 |  | 3 |
+| 830-18 | Flashback or playback | 4:48 |  | 18 |
+| 830-19 | Paradox | 5:36 |  | 18 |
+| 830-20 | Symbol | 7:34 |  | 21 |
+| 830-21 | Recurring number: forty-seven | 13:105 | 19 |  |
+
+## 840 Craft: point of view
+
+| Code | Name | First | 650 Occurs | 850 Holds point of view | 860 Makes a joke |
+|---|---|---|---|---|---|
+| 840-1 | All point-of-view stretches | 1:5 | 99 |  |  |
+| 840-2 | Narrator outside any one person, or moving between people | 1:5 |  | 22 |  |
+| 840-3 | The narration, as a joke teller | 1:9 |  |  | 368 |
+| 840-4 | First-person telling | 4:48 | 1 |  |  |
+
+## 850 Craft: action scenes
+
+| Code | Name | First | 650 Occurs |
+|---|---|---|---|
+| 850-1 | All action scenes | 1:23 | 45 |
+| 850-2 | Scene: Firas crosses the rooftops to Little Poland | 1:23 | 1 |
+| 850-3 | Runs and traversals | 1:23 | 5 |
+| 850-4 | Scene: The alley fight behind Renata's Bakery | 1:37 | 1 |
+| 850-5 | Fights | 1:37 | 12 |
+| 850-6 | Scene: Firas helps the person beaten in the park (told by Ruth) | 4:48 | 1 |
+| 850-7 | Rescues | 4:48 | 10 |
+| 850-8 | Scene: Firas against the Overlook gang (told by Ruth) | 4:54 | 1 |
+| 850-9 | Scene: Firas escapes the warehouse (told by Firas) | 5:32 | 1 |
+| 850-10 | Escapes | 5:32 | 1 |
+| 850-11 | Scene: Ruth and Ahdia get into the warehouse | 6:17 | 1 |
+| 850-12 | Break-ins and infiltration | 6:17 | 2 |
+| 850-13 | Scene: The guard catches Ruth and Ahdia | 6:41 | 1 |
+| 850-14 | Standoffs | 6:41 | 8 |
+| 850-15 | Scene: Ruth fights the warehouse guard | 7:5 | 1 |
+| 850-16 | Scene: Kain and the lead pipe | 7:39 | 1 |
+| 850-17 | Scene: The Go Squad's warehouse fight in the smoke | 7:53 | 1 |
+| 850-18 | Scene: Kain fires the rocket launcher | 7:68 | 1 |
+| 850-19 | Explosions and collapses | 7:68 | 3 |
+| 850-20 | Scene: The warehouse blast | 8:5 | 1 |
+| 850-21 | Scene: The Go Squad cross the rooftops to the Junctions | 9:27 | 1 |
+| 850-22 | Scene: The minivan traffic stop | 9:59 | 2 |
+| 850-23 | Scene: Leah and Tess take down the two officers | 10:23 | 1 |
+| 850-24 | Scene: The police helicopter chases Tess | 10:28 | 1 |
+| 850-25 | Chases | 10:28 | 3 |
+| 850-26 | Scene: The police corner Leah | 11:5 | 1 |
+| 850-27 | Scene: Leah and Victor fight the police at the construction site | 11:14 | 1 |
+| 850-28 | Scene: The rooftop fight with the SWAT team | 11:37 | 1 |
+| 850-29 | Scene: The warehouse fight, played back | 13:97 | 1 |
+| 850-30 | Earlier action played back on a screen (not counted as a new scene) | 13:97 | 3 |
+| 850-31 | Scene: Ahdia ties up Kain and his men, played back | 13:133 | 1 |
+| 850-32 | Scene: Ahdia runs home inside the freeze | 14a:63 | 1 |
+| 850-33 | Scene: The thirty-four flights of stairs | 14a:85 | 1 |
+| 850-34 | Scene: Ahdia catches Tess off the bridge | 14b:77 | 1 |
+| 850-35 | Scene: Ahdia's three rescues the night of the ambush, played back | 14b:111 | 1 |
+| 850-36 | Scene: The community center raid | 16:41 | 5 |
+| 850-37 | Scene: The docks trap: floodlights, smoke and the EMP | 18:63 | 1 |
+| 850-38 | Ambushes | 18:63 | 1 |
+| 850-39 | Scene: The Tank against the squad | 18:93 | 1 |
+| 850-40 | Scene: The Tank follows Ruth across the docks | 18:119 | 1 |
+| 850-41 | Scene: The Tank catches Ruth | 18:159 | 1 |
+| 850-42 | Scene: Ahdia freezes the Tank's punch and saves Ruth | 19:1 | 1 |
+| 850-43 | Scene: Ben and Victor inside the mansion | 21:155 | 1 |
+| 850-44 | Scene: Leah takes Kain down in his office | 21:249 | 1 |
+| 850-45 | Scene: Twelve guards at the office doors | 21:287 | 1 |
+| 850-46 | Scene: The fight in Kain's office | 22:1 | 1 |
+| 850-47 | Scene: Tess's jumps: Jericho, Ben, Leah, Victor and the fall to the fountain | 22:83 | 1 |
+| 850-48 | Scene: Kain walks out through his own wall | 22:167 | 1 |
+| 850-49 | Scene: The alarm for Main Street; the squad goes without clearance | 23:197 | 1 |
+| 850-50 | Scene: Ahdia stops Kain and the four officers on Main Street | 24:155 | 2 |
+| 850-51 | Scene: Ahdia stalls Kain on Main Street | 26:9 | 1 |
+| 850-52 | Scene: Ahdia against Kain and the four officers | 26:57 | 1 |
+| 850-53 | Scene: Firas drives into Kain | 26:99 | 1 |
+| 850-54 | Scene: The Go Squad take down the four officers | 26:185 | 2 |
+| 850-55 | Scene: Kain takes the fragments back and grows | 27:25 | 1 |
+| 850-56 | Scene: Kain at forty feet against the squad | 28:5 | 1 |
+| 850-57 | Scene: CADENS kills Kain from the air | 28:77 | 1 |
+| 850-58 | Scene: The singularity: the pull, Firas and the chain | 28:127 | 2 |
+| 850-59 | Scene: The squad glide off the highest roof | 30:345 | 1 |
+
 ## 910 Time: the story clock
 
 | Code | Name | First | 700 Time |
 |---|---|---|---|
 | 910-1 | The story clock | 1:5 | 266 |
+
+## Checked for and not in Book 1
+
+- Brutes: 0

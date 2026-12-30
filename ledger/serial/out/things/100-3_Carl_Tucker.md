@@ -10,6 +10,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 600 Acts | 3 |
 | 610 Used | 1 |
 | 800 Theme | 3 |
+| 860 Makes a joke | 7 |
 
 ## 110 Named
 
@@ -56,3 +57,15 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-3.1.01.800.001 | 1:16 | crime sold as fear | Fear sold as safety |
 | 100-3.1.09.800.002 | 9:16 | "thugs with Uzis" | Fear sold as safety |
 | 100-3.1.30.800.003 | 30:125 |  | Fear sold as safety |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-3.1.01.860.001 | 1:16 | bust a ca | Satire (police, media, politics, bureaucracy) |
+| 100-3.1.09.860.002 | 9:10 | Don’t believe the liberal press | Satire (police, media, politics, bureaucracy) |
+| 100-3.1.09.860.003 | 9:12 | being a hard working American | Satire (police, media, politics, bureaucracy) |
+| 100-3.1.09.860.004 | 9:12 | I mean, if he should win | Satire (police, media, politics, bureaucracy) |
+| 100-3.1.09.860.005 | 9:14 | whether statues are next | Satire (police, media, politics, bureaucracy) |
+| 100-3.1.09.860.006 | 9:16 | thugs with Uzis | Satire (police, media, politics, bureaucracy) |
+| 100-3.1.30.860.007 | 30:125 | scream like chicken little | Satire (police, media, politics, bureaucracy) |

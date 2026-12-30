@@ -19,6 +19,7 @@ occurrence is coded, so a count is a lookup.
 | Shelf | Holds |
 |---|---|
 | 100 | People, one number each, named or not (thugs, bystanders, voices) |
+| 180 | Enemy classes, the police and TRIOMF: everything that belongs to each, counted together |
 | 190 | Groups with no countable members (crowds, squads of police) |
 | 195 | Beings that are not people |
 | 210 | Tech: FAERIS and its parts |
@@ -50,11 +51,17 @@ occurrence is coded, so a count is a lookup.
 | 550 | Organizations: schools and research |
 | 610 | Abilities: powers |
 | 620 | Abilities: trained skills |
+| 630 | Abilities: parkour and freerunning moves |
+| 640 | Abilities: hand-to-hand moves |
 | 710 | Story: setups and payoffs |
 | 720 | Story: secrets |
 | 730 | Story: lore and world history |
 | 740 | Story: real-world references (films, games, brands, songs, people) |
 | 810 | Themes |
+| 820 | Craft: humor |
+| 830 | Craft: literary devices |
+| 840 | Craft: point of view |
+| 850 | Craft: action scenes |
 | 910 | Time: the story clock |
 
 ## Concepts (what is happening)
@@ -63,6 +70,7 @@ occurrence is coded, so a count is a lookup.
 |---|---|
 | 100 | On the page (one row per unbroken stretch) |
 | 110 | Named (every paragraph that uses the name; found by machine) |
+| 120 | Counts toward this class (one per paragraph where any member is coded; found by machine) |
 | 200 | Fact or trait |
 | 210 | Physical description |
 | 220 | Wears or carries |
@@ -70,6 +78,8 @@ occurrence is coded, so a count is a lookup.
 | 240 | State of mind |
 | 300 | Uses an ability |
 | 310 | Limit, cost or rule of an ability |
+| 320 | Does a parkour or freerunning move |
+| 330 | Does a hand-to-hand move |
 | 400 | Speaks (one row per speaker per paragraph) |
 | 500 | Relationship |
 | 600 | Acts, or something happens to it |
@@ -77,8 +87,11 @@ occurrence is coded, so a count is a lookup.
 | 620 | Learns or knows |
 | 630 | Setup |
 | 640 | Payoff |
+| 650 | Occurs (jokes, devices, moves, scenes: one row each time) |
 | 700 | Time placement |
 | 800 | Theme |
+| 850 | Holds the point of view (one row per unbroken stretch) |
+| 860 | Makes a joke |
 
 ## Book 2 while it is being rebuilt
 

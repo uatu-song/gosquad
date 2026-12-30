@@ -6,6 +6,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 |---|---|
 | 400 Speaks | 1 |
 | 600 Acts | 1 |
+| 860 Makes a joke | 1 |
 
 ## 400 Speaks
 
@@ -18,3 +19,9 @@ People, one number each, named or not (thugs, bystanders, voices).
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-41.1.11.600.001 | 11:16 | calls open fire |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-41.1.11.860.001 | 11:16 | Open fire | Satire (police, media, politics, bureaucracy) |

@@ -9,11 +9,14 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 230 Body | 9 |
 | 240 Mind | 14 |
 | 300 Uses ability | 13 |
+| 320 Parkour move | 6 |
+| 330 Hand-to-hand move | 3 |
 | 500 Relationship | 54 |
 | 600 Acts | 36 |
 | 610 Used | 23 |
 | 620 Knows | 3 |
 | 800 Theme | 34 |
+| 860 Makes a joke | 1 |
 
 ## 110 Named
 
@@ -93,6 +96,25 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 510-1.1.22.300.011 | 22:51 |  | Squad formations |
 | 510-1.1.28.300.012 | 28:25 | an untagged shout | Tactics and planning |
 | 510-1.1.30.300.013 | 30:347 |  | Squad formations |
+
+## 320 Parkour move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 510-1.1.07.320.001 | 7:63 | an amorphous freerunning track | Sprint or running line |
+| 510-1.1.08.320.002 | 8:5 | dove, each in a direction | Dive |
+| 510-1.1.09.320.003 | 9:28 | jumped, bounced, rolled and dove | Leap or jump |
+| 510-1.1.09.320.004 | 9:28 | rolled and dove | Roll (safety roll, dive roll) |
+| 510-1.1.18.320.005 | 18:71 | crossing gaps the flashlights | Sprint or running line |
+| 510-1.1.22.320.006 | 22:111 | They went through together | Dive |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 510-1.1.07.330.001 | 7:63 | pushed the muscle heads around | Shove |
+| 510-1.1.22.330.002 | 22:23 | a shoulder finding a sternum | Charge, tackle or shoulder |
+| 510-1.1.27.330.003 | 27:21 | low sweep | Kick |
 
 ## 500 Relationship
 
@@ -268,3 +290,9 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 510-1.1.30.800.032 | 30:293 | "real, genuine heroes" | Ordinary people choosing to act |
 | 510-1.1.30.800.033 | 30:303 | "Because there's no one but us" | Ordinary people choosing to act |
 | 510-1.1.30.800.034 | 30:333 | "we go when nobody else will" | Ordinary people choosing to act |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 510-1.1.12.860.001 | 12:91 | Personal trainer | Banter and teasing |

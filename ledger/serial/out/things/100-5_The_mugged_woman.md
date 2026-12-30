@@ -9,6 +9,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 400 Speaks | 3 |
 | 500 Relationship | 1 |
 | 600 Acts | 3 |
+| 850 Holds point of view | 1 |
 
 ## 100 On the page
 
@@ -49,3 +50,9 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 100-5.1.01.600.001 | 1:37 | screams |  |
 | 100-5.1.01.600.002 | 1:47 | screams |  |
 | 100-5.1.01.600.003 | 1:57 | walks away |  |
+
+## 850 Holds point of view
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-5.1.01.850.001 | 1:56 | lines 56 to 57 |  |

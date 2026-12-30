@@ -1,0 +1,15 @@
+# class key | shelf | name | words for it (counted as Named) | members, by register key. key@CH:LINE-CH:LINE keeps only that range.
+c_street|180|Street criminals and gangs|muggers/mugger/gangs/gang/gangbangers/baddies|mug1,mug2,mug3,muggers,parkattackers,overlookboss,overlookgang,gangs,storerobber
+c_hired|180|Kain's hired muscle at the docks|goon/goons/thug/thugs/muscle heads/hired bruiser/henchman/mobsters|kainsmen,muscleheads,shotgunman,whguard,pistolwhip,coatrack,breakerthug,flippedguard,smashed1,smashed2
+c_guards|180|Kain's armed guards (tower and mansion)|guard/guards|vguard1,vguard2,mansionguards,orderguard,doorguard,farguard,balcguard,drapeguard,armguard,throwguard,headguard,hostage,knifeguard,tieguard,doorway1,doorway2,handsguard,elevguard
+c_patrol|180|Regular police officers||cop_driver,cop_pass,bridgevoice,bridgecops,sitecops,pole_cop,kicked_cop,foundcop,ceasecop,flashcop,shootercop,neckcop,buttcop,raidcopkids,raidcoprifle,raidlead,raidcops,trapforce,trapvoice,throwncop
+c_swat|180|SWAT||swat,swatteam,swatlead,swatfar,swatyell,swatcrater,swatpair1,swatpair2,swatup
+c_dogs|180|Police dogs||policedogs
+c_helo|180|Police helicopter||helo,helovoice
+c_tank|180|Tanks (the four enhanced officers)|the Tank/The Tank/The Tanks/goddamn tank/tank cop/giants|edgar,ogden,philips,orlansky,fourtanks
+c_brute|180|Brutes|brute/brutes|
+c_giant|180|The giant (Kain changed by the Heart)|kaiju/monster|kain@22:171-28:200
+c_clones|180|Kain's copies||kain47,kaincopies
+c_cosmic|180|Cosmic beings||bellatrix,hallthing,coldvoice
+c_police|180|THE POLICE, everything|police/Police/cop/cops/officer/officers/CCPD/SWAT/precinct|ccpd,whitford,overpolicing,scanner,squadcar,bridgecars,cuffs,helmets,flashbang,copguns,coppistols,swatguns,gunsfail,leak,whitfordhunt,raidguns,foldedrifle,swatvans,payroll,policeproof,copflashlight,megaphone,siteflash,trapflash,bencontact,philipsgun,c_patrol,c_swat,c_dogs,c_helo,c_tank
+c_triomf|180|TRIOMF and what Kain runs through it, everything|TRIOMF|triomf,crate,kgrand,kfather,armoredcars,reed,strikers,unionmen,kainengineers,aides,clearaide,warehouse,district7,containeryard,artvault,kainoffice,kainwindow,towerlift,tankroom,kainlift,kaincampaign,kainpac,payroll,policeproof,mansion,girlplan,c_hired,c_guards,c_clones

@@ -14,6 +14,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 600 Acts | 11 |
 | 610 Used | 6 |
 | 630 Setup | 3 |
+| 850 Holds point of view | 2 |
+| 860 Makes a joke | 6 |
 
 ## 100 On the page
 
@@ -132,3 +134,21 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-10.1.02.630.001 | 2:7 | connections in the military | Naima Bacchus |
 | 100-10.1.02.630.002 | 2:8 | unexplained military ties | Naima Bacchus |
 | 100-10.1.02.630.003 | 2:79 | last talk with him on the page | Ahdia Bacchus |
+
+## 850 Holds point of view
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-10.1.02.850.001 | 2:61 | lines 61 to 62 |  |
+| 100-10.1.02.850.002 | 2:63 | lines 63 to 79 |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-10.1.02.860.001 | 2:13 | the royal weapons and the tea sets | Absurd image or comparison |
+| 100-10.1.02.860.002 | 2:13 | must have Maghrebi, too | Wordplay and puns |
+| 100-10.1.02.860.003 | 2:27 | very discerning judges | Banter and teasing |
+| 100-10.1.02.860.004 | 2:48 | natural eye for combustible materials | Banter and teasing |
+| 100-10.1.02.860.005 | 2:65 | bopped them on their eggheads | Banter and teasing |
+| 100-10.1.02.860.006 | 2:79 | trapped in one event horizon | Banter and teasing, Wordplay and puns |

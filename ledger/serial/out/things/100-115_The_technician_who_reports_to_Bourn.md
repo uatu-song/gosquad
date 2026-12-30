@@ -7,6 +7,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 100 On the page | 1 |
 | 400 Speaks | 3 |
 | 600 Acts | 3 |
+| 860 Makes a joke | 1 |
 
 ## 100 On the page
 
@@ -29,3 +30,9 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 100-115.1.23.600.001 | 23:199 | reports cosmic-level signatures |  |
 | 100-115.1.23.600.002 | 23:203 | waits on clearance | CADENS will not go without clearance |
 | 100-115.1.23.600.003 | 23:207 | protocol |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-115.1.23.860.001 | 23:207 | protocol requires | Satire (police, media, politics, bureaucracy) |

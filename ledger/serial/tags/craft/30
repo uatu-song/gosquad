@@ -8,7 +8,10 @@ pov 323-355 ruth
 pov 357-363 ahdia
 pov 367-453 kain
 act 345-353 run The squad glide off the highest roof
+13 met worn the Dr. off his name
+21 met let that sit where it landed
 23 iro They got lucky
+25 met She turned that one over
 29 J dry narr written it up as a result
 33 J dry narr still not going to mention it
 37 J sarc ahdia fine, just dandy
@@ -16,11 +19,15 @@ act 345-353 run The squad glide off the highest roof
 61 J dry ahdia shouldn’t give you ideas
 67 J pop narr workplace comedy she had ever watched
 69 J irn ahdia guess and theorize
+77 met a hell of a shot in the dark
+87 dir never once answered to in her own head
 95 met A whole life came attached
 99 J crud,self ahdia booty calling me | per The couch has been
+101 J bant bourn under your hat | met under your hat
 103 J sarc ahdia tracking me anyway
 107 met shelved with the assets
 115 fla there was a corridor with doors | iro explained it back to her
+117 sim the one she used on cashiers | J dry narr the one she used on cashiers
 125 cut Welcome to Carl Tucker Tonight | J sat carl scream like chicken little | sim scream like chicken little | iro overwhelming our city’s noble police force | cal Carl Tucker Tonight | dir a supposed critical gas leak | met steering the ship
 127 J sat narr went on talking into the carpet
 129 met the color of weather
@@ -28,7 +35,11 @@ act 345-353 run The squad glide off the highest roof
 133 J bant,sarc leah Lot of good it did you
 135 J irn victor taken clean off
 141 J irn tess being bulletproof
+143 met no fuel for the walk
 149 rhq have to spell out why
+159 iro no worse off than before
+163 met His hands will be clean
+177 met took a different road
 181 J self leah rooftops in our pajamas
 183 per The name went out from under her
 191 cli “You won’t,”
@@ -36,34 +47,50 @@ act 345-353 run The squad glide off the highest roof
 197 J irn narr had never once helped
 203 J awk ryu Do I seem anxious
 205 J dry bourn It’s why I asked
+229 dir with her sleeve already down
 231 J undr ryu tactically unsound
 233 rep It was reckless
 245 iro I was, thankfully, nowhere near downtown | dir impersonate me
+253 iro doesn’t require the public to believe
 263 J sat bourn patience and restraint | iro Fourteen hours after the event
+267 iro If she succeeded, no political fallout
 269 sim like a meteor strike
 277 for whoever’s pulling strings above us | met pulling strings
 281 J dark bourn a depressed girl with time powers
 285 per The duffel stayed by the door
 287 met The room came off the boil
+293 rep this city needs us. This world | cal get off the couch
 295 rhq How can we say no to that
 303 cal no one but us
 311 cal getting old ladies safely across | J self ruth getting old ladies safely across
+325 iro hummed on a residential roof
 333 cal we go when nobody else will | rep Because we’re the Go Squad
-339 cal No better time
 337 cal No better place
+339 cal No better time
 345 PK dive ruth went off it backward
 347 sim like a floor rising to meet them | PK glide leah,tess,ben,victor The wings caught
 349 PK glide ruth flew her lane | PK land ruth Her boots came down
 351 for An inch, maybe
+355 PK drop ruth went over the parapet
 357 J undr ahdia Go get ’em
 359 J undr narr without filling in anything
+361 iro wait for the right | J sat narr log it, and file it
 367 cut I want to assure the good people | iro nowhere near downtown
 369 J dark narr Grief photographs badly | rep Steadiness photographs well
+373 J sat narr because the room wanted one | iro our intelligence agencies
 375 J dry narr which was insured
 379 sim like a switch
+383 rep Past the garage. Past
+385 met He had priced this corridor | J dry narr It came in over. Worth it
 387 rep All of them asleep
+389 J dark narr An acceptable loss
 399 dir And yet you’re here
 409 for special too
+413 for three more in storage
 419 for saw Bellatrix
+433 sim as though something were still in there
+435 for That means something
 439 for her death might have consequences
+443 for it had a line through it | J dark narr thin and it was cheap
+449 for Let me worry about the girl
 453 cli waiting to be worn | met waiting to be worn

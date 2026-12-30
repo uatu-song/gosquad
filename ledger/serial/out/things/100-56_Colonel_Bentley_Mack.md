@@ -18,6 +18,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 620 Knows | 7 |
 | 630 Setup | 1 |
 | 800 Theme | 1 |
+| 860 Makes a joke | 11 |
 
 ## 100 On the page
 
@@ -190,3 +191,19 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-56.1.28.800.001 | 28:107 |  | Ordinary people choosing to act |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.13.860.001 | 13:39 | It’s terrible | Deadpan and dry wit |
+| 100-56.1.13.860.002 | 13:71 | Among other things | Deadpan and dry wit |
+| 100-56.1.13.860.003 | 13:83 | Business casual pajamas | Deadpan and dry wit |
+| 100-56.1.13.860.004 | 13:83 | And a wooden plank | Deadpan and dry wit |
+| 100-56.1.13.860.005 | 13:93 | You should have died | Deadpan and dry wit |
+| 100-56.1.13.860.006 | 13:179 | Time gets weird | Deadpan and dry wit |
+| 100-56.1.13.860.007 | 13:181 | Then you got ambitious | Deadpan and dry wit |
+| 100-56.1.14a.860.008 | 14a:21 | We have protocols | Deadpan and dry wit |
+| 100-56.1.14a.860.009 | 14a:37 | Protocol Sigma | Satire (police, media, politics, bureaucracy) |
+| 100-56.1.28.860.010 | 28:103 | SecDef wanted contingencies | Satire (police, media, politics, bureaucracy) |
+| 100-56.1.28.860.011 | 28:107 | more important than careers | Deadpan and dry wit |

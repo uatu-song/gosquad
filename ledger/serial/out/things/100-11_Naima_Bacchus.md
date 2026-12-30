@@ -18,6 +18,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 620 Knows | 1 |
 | 630 Setup | 3 |
 | 800 Theme | 5 |
+| 850 Holds point of view | 1 |
+| 860 Makes a joke | 5 |
 
 ## 100 On the page
 
@@ -158,3 +160,19 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-11.1.02.800.003 | 2:43 | "You don't always have to fix things for other people" | You don't have to fix things for others |
 | 100-11.1.02.800.004 | 2:45 | "trust others to find their own strength" | You don't have to fix things for others |
 | 100-11.1.07.800.005 | 7:35 |  | Ahdia Bacchus, Grief and how to carry it |
+
+## 850 Holds point of view
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-11.1.02.850.001 | 2:34 | lines 34 to 46; leans to Naima, with Ahdia |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-11.1.02.860.001 | 2:12 | and tea sets | Banter and teasing |
+| 100-11.1.02.860.002 | 2:16 | Dear | Banter and teasing |
+| 100-11.1.02.860.003 | 2:18 | Even astrophysicists | Banter and teasing |
+| 100-11.1.02.860.004 | 2:64 | Or so he says | Banter and teasing |
+| 100-11.1.02.860.005 | 2:71 | Not in this timeline | Wordplay and puns |

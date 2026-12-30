@@ -1,5 +1,4 @@
 pov 1-287 tess
-act 171-173 infiltration Ben and Victor at the vault door
 act 155-185 infiltration Ben and Victor inside the mansion
 act 249-269 fight Leah takes Kain down in his office
 act 287-287 standoff Twelve guards at the office doors
@@ -13,6 +12,7 @@ act 287-287 standoff Twelve guards at the office doors
 17 J sarc tess Great plan, right | iro nothing will go wrong | J self tess even if I sucked at it | for photo folded inside that picture frame | per did not survive the trip out | rhq Great plan, right
 19 J self tess brave or just idiots | J self tess Probably both | sym Folded behind her school photo
 23 met gave her hands a job
+25 J irn narr obviously pretending not to need | ant It was not attitude. It was terror
 27 J crud ben usual corrupt assholes
 29 met watched him spend it
 37 J dry narr which was cowardice
@@ -45,6 +45,7 @@ act 287-287 standoff Twelve guards at the office doors
 109 J bant victor I may be fine with that | J phys narr took a shoe for it
 111 J dry firas Let’s rob a billionaire | cal No better place than here
 113 cal No better time than now
+115 cal said the whole thing herself
 117 cal No better place than here. No better time
 123 J dry narr one of Ben’s favors
 125 sim like other people take vitamins | J undr narr sitting down abruptly
@@ -66,6 +67,7 @@ act 287-287 standoff Twelve guards at the office doors
 175 dir a shape in the middle of it | for slow regular pulse
 179 J awk,self victor My powers are more, like
 181 dir a collection on shelves | sim like you check a hood for heat | iro Nobody laughed
+183 rep No cell. No cot. No Jericho
 189 J dry narr past any schedule Tess recognized
 195 J bant leah He’s so gross
 197 fla the night before
@@ -75,18 +77,23 @@ act 287-287 standoff Twelve guards at the office doors
 205 J crud leah That’s porn
 207 J sat narr gazing nobly at nothing | J sarc leah It’s . . . magnificent | iro magnificent
 209 sim as other men say the time | J sat kain It’s nothing, really
+211 met He’s fishing
+215 J irn kain refined tastes
 217 J irn victor that worked
 223 met the window ran the office | for a long bright tear opened in the sky
+225 dir Very nice choice, isn’t it
+235 for If I leave now
 237 sim like a joke about staff | J irn kain making me a god | hyp making me a god
-239 J irn kain sharing it | ono soft double thud
+239 ono soft double thud | HH knockout ben,victor soft double thud
 243 for slower than a heartbeat
 245 sim like a man tapping a fish tank | for Distributed to whoever I choose
+247 rep He wanted to be
 249 J undr leah Sorry about this
 253 J irn narr no photographer had been allowed | HH armlock leah his wrist behind his shoulder blade | HH pin leah her knee in his back | HH throw leah She got him down
+257 for it’s doing something
 263 J dry victor Concerned citizens
 267 J sarc leah TRIOMF executive, presidential candidate
 269 J dry victor Yeah, we know
 277 iro Multiple guards heading
 279 for His heel was still on it
 287 cli watched every screen stop moving
-239 HH knockout ben,victor soft double thud

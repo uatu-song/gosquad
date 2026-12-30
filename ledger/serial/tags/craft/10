@@ -7,40 +7,36 @@ pov 30-33 tess with Leah
 pov 34-50 ruth 48 is on the train with Victor
 pov 51-60 tess the last sentence of 60 is Ruth's
 pov 61-61 ruth
-17 iro as calmly as she could
-26 sim Like a pendulum
-28 ono whop-whop
-31 met shattered the dark
-32 J irn leah Divide and conquer
-37 met found that extra gear for her motor
-39 met got bogeys
-44 J bant ben ambushed by the fuzz
-47 J bant ruth taking a taxi
-48 J undr victor Something like that | dir train he was riding on top of
-49 J pop ruth Elvis has left the building
-50 iro weren’t even aware anyone
-51 sim legs were beginning to feel like jelly
-52 sim like a hawk waiting for the mouse
-53 J irn,dark narr only appropriate that the helicopter chose her | rhq how could she stand down | J sat narr Let YouTube do the rest | rhq apply adult sized cuffs
-56 hyp pounding twice for every second
-58 iro harder than sprinting
-60 J dry narr held up a rude gesture | for rude gesture
-61 cli saw Gloom Girl jump
-act 5-22 standoff The minivan traffic stop
+act 5-22 standoff ^
 act 23-27 rescue Leah and Tess take down the two officers
 act 28-60 chase The police helicopter chases Tess
+15 HH throw cop_driver forcefully pulled her toward the ground
+17 iro as calmly as she could
+18 HH pin cop_driver kneeling on her back
+20 HH kick cop_pass kicked the child’s knee pit
 23 PK drop leah dropped down the face of the building | PK roll leah immediately did a safety roll off the edge | PK hang leah grasping the platform to hang down | PK land leah turned to land on the street
 24 PK run tess sprinted up from behind | HH kick tess roundhouse kicked the handgun | HH disarm tess the handgun out of his hand | HH kick tess sidekick with her left leg
 25 HH kick leah flying double sidekick
-26 HH elbow tess elbow strike the ribs | HH scissor tess locked the back of his neck under her knee | HH throw tess swing him to the ground | HH armlock tess locked in an arm bar
-15 HH throw cop_driver forcefully pulled her toward the ground
-18 HH pin cop_driver kneeling on her back
-20 HH kick cop_pass kicked the child’s knee pit
+26 sim Like a pendulum | HH elbow tess elbow strike the ribs | HH scissor tess locked the back of his neck under her knee | HH throw tess swing him to the ground | HH armlock tess locked in an arm bar
+28 ono whop-whop
 30 PK run tess,leah sprinted down the alleyway
+31 met shattered the dark | sim as clear as day
+32 J irn leah Divide and conquer
 34 PK leap ruth flitted from rooftop to rooftop
-37 PK run ruth Her best freerunning always came
-48 PK leap victor prepared to leap off the train
-52 PK hang tess holding on to the bars to stay off the sidewalk
+37 met found that extra gear for her motor | PK run ruth Her best freerunning always came
+38 for finding cover and maneuvering tight spaces
+39 met got bogeys
+40 for a choice to make
+44 J bant ben ambushed by the fuzz
+47 J bant ruth taking a taxi
+48 J undr victor Something like that | dir train he was riding on top of | PK leap victor prepared to leap off the train
+49 J pop ruth Elvis has left the building
+50 iro weren’t even aware anyone
+51 sim legs were beginning to feel like jelly
+52 sim like a hawk waiting for the mouse | PK hang tess holding on to the bars to stay off the sidewalk
+53 J irn,dark narr only appropriate that the helicopter chose her | rhq how could she stand down | J sat narr Let YouTube do the rest | rhq apply adult sized cuffs
 54 PK run tess bolted with everything she had left
-58 PK climb tess climbed up the railing | PK balance tess balanced on the ledge
-60 PK dive tess swan dive off the bridge
+56 hyp pounding twice for every second
+58 iro harder than sprinting | PK climb tess climbed up the railing | PK balance tess balanced on the ledge
+60 J dry narr held up a rude gesture | for rude gesture | PK dive tess swan dive off the bridge
+61 cli saw Gloom Girl jump

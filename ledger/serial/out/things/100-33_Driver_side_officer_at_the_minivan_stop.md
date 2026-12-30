@@ -6,10 +6,12 @@ People, one number each, named or not (thugs, bystanders, voices).
 |---|---|
 | 100 On the page | 2 |
 | 230 Body | 2 |
+| 330 Hand-to-hand move | 2 |
 | 400 Speaks | 8 |
 | 600 Acts | 11 |
 | 610 Used | 1 |
 | 800 Theme | 1 |
+| 860 Makes a joke | 1 |
 
 ## 100 On the page
 
@@ -24,6 +26,13 @@ People, one number each, named or not (thugs, bystanders, voices).
 |---|---|---|---|
 | 100-33.1.10.230.001 | 10:25 | thrown through the minivan |  |
 | 100-33.1.10.230.002 | 10:27 | unconscious |  |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-33.1.10.330.001 | 10:15 | forcefully pulled her toward the ground | Throw or takedown |
+| 100-33.1.10.330.002 | 10:18 | kneeling on her back | Pin or restraint |
 
 ## 400 Speaks
 
@@ -65,3 +74,9 @@ People, one number each, named or not (thugs, bystanders, voices).
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-33.1.09.800.001 | 9:79 | obstruction | Institutions fail the people they serve |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-33.1.09.860.001 | 9:79 | it’s obstruction if you don’t do what I say | Satire (police, media, politics, bureaucracy) |

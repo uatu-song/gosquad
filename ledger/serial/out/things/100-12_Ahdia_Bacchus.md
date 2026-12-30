@@ -13,6 +13,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 240 Mind | 236 |
 | 300 Uses ability | 71 |
 | 310 Ability limit | 7 |
+| 320 Parkour move | 10 |
+| 330 Hand-to-hand move | 11 |
 | 400 Speaks | 344 |
 | 500 Relationship | 197 |
 | 600 Acts | 259 |
@@ -21,6 +23,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 630 Setup | 16 |
 | 640 Payoff | 1 |
 | 800 Theme | 163 |
+| 850 Holds point of view | 28 |
+| 860 Makes a joke | 106 |
 
 ## 100 On the page
 
@@ -696,6 +700,37 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.26.310.005 | 26:95 | can't reach the cold | Time power |
 | 100-12.1.28.310.006 | 28:75 | a flicker, nothing slows | Time power |
 | 100-12.1.30.310.007 | 30:91 | says she can't use her powers | Time power |
+
+## 320 Parkour move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-12.1.06.320.001 | 6:21 | struggling onto the crate | Climb |
+| 100-12.1.06.320.002 | 6:22 | The stack of two | Climb |
+| 100-12.1.06.320.003 | 6:27 | she darted forward | Sprint or running line |
+| 100-12.1.06.320.004 | 6:28 | cleared the gap by a good foot | Leap or jump |
+| 100-12.1.06.320.005 | 6:35 | let go to drop a few feet | Drop |
+| 100-12.1.14a.320.006 | 14a:63 | ran for home | Sprint or running line |
+| 100-12.1.14a.320.007 | 14a:89 | hauling herself up the railing | Climb |
+| 100-12.1.14b.320.008 | 14b:81 | sprinted the deck flat out | Sprint or running line |
+| 100-12.1.14b.320.009 | 14b:81 | then up a fire stair | Climb |
+| 100-12.1.14b.320.010 | 14b:93 | crossed three rooftops | Sprint or running line |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-12.1.02.330.001 | 2:94 | wrapped her arm around his neck and shoulders | Grab |
+| 100-12.1.14b.330.002 | 14b:67 | set two fingers against the bag | Touch placed in frozen time |
+| 100-12.1.14b.330.003 | 14b:113 | leaned her weight into other people’s punches | Touch placed in frozen time |
+| 100-12.1.19.330.004 | 19:25 | set two fingertips against the outside of his right knee | Touch placed in frozen time |
+| 100-12.1.19.330.005 | 19:43 | laid her palm against the man’s sternum | Touch placed in frozen time |
+| 100-12.1.19.330.006 | 19:49 | the four touches landed | Touch placed in frozen time |
+| 100-12.1.26.330.007 | 26:63 | moved Ogden’s forearm | Touch placed in frozen time |
+| 100-12.1.26.330.008 | 26:63 | turned Edgar’s hip | Touch placed in frozen time |
+| 100-12.1.26.330.009 | 26:63 | Philips she barely touched | Touch placed in frozen time |
+| 100-12.1.26.330.010 | 26:85 | worked his fingers open | Disarm |
+| 100-12.1.29.330.011 | 29:33 | She shoved | Shove |
 
 ## 400 Speaks
 
@@ -1815,3 +1850,147 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.30.800.161 | 30:281 |  | Worthy vs useful |
 | 100-12.1.30.800.162 | 30:293 | got off the couch; wanted to prove she wasn't a screwup | Avoidance vs action, Worthy vs useful, Hope and what sustains it |
 | 100-12.1.30.800.163 | 30:363 |  | Ordinary people choosing to act |
+
+## 850 Holds point of view
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-12.1.02.850.001 | 2:52 | line 52; the children, entranced |  |
+| 100-12.1.02.850.002 | 2:80 | lines 80 to 97 |  |
+| 100-12.1.03.850.003 | 3:5 | lines 5 to 86 |  |
+| 100-12.1.04.850.004 | 4:5 | lines 5 to 7 |  |
+| 100-12.1.04.850.005 | 4:32 | lines 32 to 47 |  |
+| 100-12.1.05.850.006 | 5:30 | line 30 |  |
+| 100-12.1.05.850.007 | 5:47 | lines 47 to 55 |  |
+| 100-12.1.05.850.008 | 5:70 | lines 70 to 80 |  |
+| 100-12.1.06.850.009 | 6:5 | lines 5 to 21 |  |
+| 100-12.1.06.850.010 | 6:23 | lines 23 to 26 |  |
+| 100-12.1.06.850.011 | 6:28 | lines 28 to 29; with Ruth |  |
+| 100-12.1.06.850.012 | 6:30 | line 30 |  |
+| 100-12.1.06.850.013 | 6:32 | lines 32 to 43 |  |
+| 100-12.1.07.850.014 | 7:5 | lines 5 to 22; 11 to 21 are her own thoughts between the lines of action |  |
+| 100-12.1.07.850.015 | 7:28 | lines 28 to 46; 31 to 37 are her dream |  |
+| 100-12.1.12.850.016 | 12:133 | lines 133 to 151 |  |
+| 100-12.1.13.850.017 | 13:1 | lines 1 to 247 |  |
+| 100-12.1.14a.850.018 | 14a:1 | lines 1 to 127 |  |
+| 100-12.1.14b.850.019 | 14b:1 | lines 1 to 243 |  |
+| 100-12.1.15.850.020 | 15:1 | lines 1 to 341 |  |
+| 100-12.1.16.850.021 | 16:1 | lines 1 to 167 |  |
+| 100-12.1.20.850.022 | 20:181 | lines 181 to 295 |  |
+| 100-12.1.24.850.023 | 24:1 | lines 1 to 155 |  |
+| 100-12.1.26.850.024 | 26:1 | lines 1 to 195 |  |
+| 100-12.1.28.850.025 | 28:1 | lines 1 to 169 |  |
+| 100-12.1.29.850.026 | 29:1 | lines 1 to 195 |  |
+| 100-12.1.30.850.027 | 30:1 | lines 1 to 117 |  |
+| 100-12.1.30.850.028 | 30:357 | lines 357 to 363 |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-12.1.03.860.001 | 3:18 | annoyingly so | Banter and teasing |
+| 100-12.1.03.860.002 | 3:24 | If I end up with a yacht | Gallows humor |
+| 100-12.1.04.860.003 | 4:12 | I’ll bet | Sarcasm |
+| 100-12.1.04.860.004 | 4:15 | what’s the prognosis, doc | Banter and teasing |
+| 100-12.1.04.860.005 | 4:18 | whole-ass buildings called hospitals | Sarcasm, Gallows humor |
+| 100-12.1.04.860.006 | 4:18 | like it’s going out of style | Sarcasm, Gallows humor |
+| 100-12.1.04.860.007 | 4:30 | Maybe listen to her | Banter and teasing |
+| 100-12.1.05.860.008 | 5:5 | Because you get shot at regularly | Sarcasm |
+| 100-12.1.05.860.009 | 5:9 | Oh, that’s much better | Sarcasm |
+| 100-12.1.05.860.010 | 5:13 | dramatic much | Sarcasm |
+| 100-12.1.05.860.011 | 5:19 | Look at him | Sarcasm |
+| 100-12.1.05.860.012 | 5:57 | You stupid idiots | Sarcasm |
+| 100-12.1.05.860.013 | 5:58 | playing cops and robbers | Sarcasm |
+| 100-12.1.05.860.014 | 5:62 | like you’re Batgirl or something | Sarcasm, Pop-culture jokes |
+| 100-12.1.05.860.015 | 5:64 | Nice | Sarcasm |
+| 100-12.1.05.860.016 | 5:68 | karate against the putty patrol | Sarcasm, Pop-culture jokes |
+| 100-12.1.05.860.017 | 5:68 | taking artillery to the sternum | Sarcasm |
+| 100-12.1.06.860.018 | 6:11 | Don’t be dumb | Sarcasm |
+| 100-12.1.06.860.019 | 6:13 | just because of the way I’m dressed | Sarcasm |
+| 100-12.1.07.860.020 | 7:11 | Wiseguy & Sonoma | Wordplay and puns, Pop-culture jokes |
+| 100-12.1.07.860.021 | 7:13 | Amazon Prime Suspect | Wordplay and puns, Pop-culture jokes |
+| 100-12.1.07.860.022 | 7:15 | Blood, Bath, and Beyond | Wordplay and puns, Pop-culture jokes |
+| 100-12.1.07.860.023 | 7:17 | Sur la Tombstone | Wordplay and puns, Pop-culture jokes |
+| 100-12.1.07.860.024 | 7:19 | Crate and Shallow Burial | Wordplay and puns, Pop-culture jokes |
+| 100-12.1.07.860.025 | 7:21 | Target | Wordplay and puns, Pop-culture jokes |
+| 100-12.1.12.860.026 | 12:141 | stuck her tongue out | Physical comedy |
+| 100-12.1.13.860.027 | 13:45 | you kidnapped me with physics | Sarcasm |
+| 100-12.1.13.860.028 | 13:49 | kidnapping with better PR | Sarcasm |
+| 100-12.1.13.860.029 | 13:55 | government X-Files | Pop-culture jokes |
+| 100-12.1.13.860.030 | 13:81 | what I was wearing | Self-deprecating |
+| 100-12.1.13.860.031 | 13:135 | enough therapy topics | Self-deprecating, Gallows humor |
+| 100-12.1.13.860.032 | 13:171 | I had to get angry | Deadpan and dry wit |
+| 100-12.1.13.860.033 | 13:205 | just . . . took notes | Sarcasm |
+| 100-12.1.13.860.034 | 13:233 | Wow. You really did your homework | Sarcasm |
+| 100-12.1.14a.860.035 | 14a:19 | throw up on your fancy facility floor | Sarcasm |
+| 100-12.1.14a.860.036 | 14a:45 | You said better coffee | Sarcasm |
+| 100-12.1.14b.860.037 | 14b:7 | Za Warudo | Pop-culture jokes |
+| 100-12.1.14b.860.038 | 14b:47 | Oh shit! | Comic irony |
+| 100-12.1.14b.860.039 | 14b:69 | Oops | Comic understatement |
+| 100-12.1.14b.860.040 | 14b:91 | it sure is a sweaty one | Self-deprecating |
+| 100-12.1.14b.860.041 | 14b:193 | Lucky me | Sarcasm |
+| 100-12.1.14b.860.042 | 14b:209 | Trust the shadow government | Sarcasm |
+| 100-12.1.14b.860.043 | 14b:219 | No pressure | Sarcasm |
+| 100-12.1.15.860.044 | 15:33 | Except I’m still dying | Gallows humor |
+| 100-12.1.15.860.045 | 15:65 | my baseline for most conversations | Self-deprecating |
+| 100-12.1.15.860.046 | 15:73 | Homecoming like six times | Pop-culture jokes |
+| 100-12.1.15.860.047 | 15:105 | Not remotely | Deadpan and dry wit |
+| 100-12.1.15.860.048 | 15:163 | superhero aesthetic, huh | Sarcasm, Pop-culture jokes |
+| 100-12.1.15.860.049 | 15:191 | your heart rate went up | Banter and teasing |
+| 100-12.1.15.860.050 | 15:195 | It’s over 9,000 | Pop-culture jokes, Banter and teasing |
+| 100-12.1.15.860.051 | 15:199 | I contain multitudes | Wordplay and puns |
+| 100-12.1.15.860.052 | 15:203 | anime at 4 AM | Self-deprecating, Pop-culture jokes |
+| 100-12.1.15.860.053 | 15:223 | deeply weird | Comic understatement |
+| 100-12.1.15.860.054 | 15:235 | And I have a cosmic artifact in my chest | Comic irony |
+| 100-12.1.15.860.055 | 15:241 | about to brood on a rooftop | Self-deprecating, Pop-culture jokes |
+| 100-12.1.15.860.056 | 15:261 | I look ridiculous | Self-deprecating |
+| 100-12.1.15.860.057 | 15:289 | training montages | Pop-culture jokes, Self-deprecating |
+| 100-12.1.15.860.058 | 15:297 | My penthouse has excellent TV | Banter and teasing, Self-deprecating |
+| 100-12.1.15.860.059 | 15:301 | Sold | Banter and teasing |
+| 100-12.1.15.860.060 | 15:327 | Desperately | Deadpan and dry wit |
+| 100-12.1.16.860.061 | 16:39 | Much sweatier | Self-deprecating |
+| 100-12.1.19.860.062 | 19:31 | Can’t hold it as steady | Comic understatement |
+| 100-12.1.19.860.063 | 19:35 | going to be weird | Comic understatement |
+| 100-12.1.19.860.064 | 19:37 | don’t freak out, okay | Awkwardness |
+| 100-12.1.20.860.065 | 20:199 | died and came back wrong | Gallows humor |
+| 100-12.1.20.860.066 | 20:227 | gas station food | Self-deprecating, Gallows humor |
+| 100-12.1.24.860.067 | 24:131 | Or a needle gauge to monitor | Sarcasm |
+| 100-12.1.25.860.068 | 25:1 | Go on to your mama | Banter and teasing |
+| 100-12.1.25.860.069 | 25:7 | first-time caller, long-time fan | Awkwardness, Pop-culture jokes |
+| 100-12.1.25.860.070 | 25:23 | what gave it away | Comic irony |
+| 100-12.1.25.860.071 | 25:27 | Marky Mark and the Funky Bunch | Pop-culture jokes |
+| 100-12.1.25.860.072 | 25:27 | turns out I could do it all along | Comic irony |
+| 100-12.1.25.860.073 | 25:33 | penny for the pretty lady | Banter and teasing |
+| 100-12.1.25.860.074 | 25:37 | figured out that I could about fifteen minutes ago | Self-deprecating |
+| 100-12.1.25.860.075 | 25:37 | cleaning up their toys | Satire (police, media, politics, bureaucracy) |
+| 100-12.1.25.860.076 | 25:53 | Time’s been weird | Comic understatement |
+| 100-12.1.25.860.077 | 25:57 | Godzilla over there | Pop-culture jokes, Sarcasm |
+| 100-12.1.25.860.078 | 25:57 | trust-issues intervention | Sarcasm |
+| 100-12.1.25.860.079 | 25:65 | couldn’t even leave her apartment for dinner | Self-deprecating |
+| 100-12.1.25.860.080 | 25:69 | screwed up the distribution | Self-deprecating |
+| 100-12.1.25.860.081 | 25:73 | painfully, audaciously, anti-social | Self-deprecating |
+| 100-12.1.25.860.082 | 25:77 | well . . . super | Wordplay and puns |
+| 100-12.1.25.860.083 | 25:89 | I don’t know, make a plan | Comic irony |
+| 100-12.1.26.860.084 | 26:11 | getting that a lot tonight | Comic understatement |
+| 100-12.1.26.860.085 | 26:19 | hospital chic | Self-deprecating, Wordplay and puns |
+| 100-12.1.26.860.086 | 26:25 | I got better | Pop-culture jokes, Comic understatement |
+| 100-12.1.26.860.087 | 26:31 | worse Tuesdays | Self-deprecating, Absurd image or comparison |
+| 100-12.1.26.860.088 | 26:31 | make pad thai from scratch | Absurd image or comparison |
+| 100-12.1.26.860.089 | 26:31 | that thing you’re doing with your face | Sarcasm |
+| 100-12.1.26.860.090 | 26:35 | pre-fight banter | Pop-culture jokes, Self-deprecating |
+| 100-12.1.26.860.091 | 26:35 | limited material | Self-deprecating |
+| 100-12.1.26.860.092 | 26:35 | comedic timing | Self-deprecating |
+| 100-12.1.26.860.093 | 26:51 | My feet are cold | Comic understatement, Self-deprecating |
+| 100-12.1.26.860.094 | 26:51 | having a stroke | Self-deprecating, Gallows humor |
+| 100-12.1.26.860.095 | 26:55 | bad fifteen seconds | Comic understatement |
+| 100-12.1.26.860.096 | 26:107 | had . . . enough? | Deadpan and dry wit |
+| 100-12.1.26.860.097 | 26:129 | Hey, little bro | Comic understatement |
+| 100-12.1.26.860.098 | 26:135 | how fat or skinny you’ve gotten | Banter and teasing, Comic irony |
+| 100-12.1.26.860.099 | 26:143 | more polite company | Deadpan and dry wit |
+| 100-12.1.26.860.100 | 26:155 | the guy who packs a go-bag | Banter and teasing |
+| 100-12.1.30.860.101 | 30:37 | fine, just dandy | Sarcasm |
+| 100-12.1.30.860.102 | 30:61 | shouldn’t give you ideas | Deadpan and dry wit |
+| 100-12.1.30.860.103 | 30:69 | guess and theorize | Comic irony |
+| 100-12.1.30.860.104 | 30:99 | booty calling me | Crude, Self-deprecating |
+| 100-12.1.30.860.105 | 30:103 | tracking me anyway | Sarcasm |
+| 100-12.1.30.860.106 | 30:357 | Go get ’em | Comic understatement |

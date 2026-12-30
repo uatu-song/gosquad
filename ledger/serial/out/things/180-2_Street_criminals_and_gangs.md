@@ -1,0 +1,41 @@
+# 180-2 Street criminals and gangs
+
+Enemy classes, the police and TRIOMF: everything that belongs to each, counted together.
+
+| Concept | Book 1 count |
+|---|---|
+| 110 Named | 9 |
+| 120 In this class | 24 |
+
+## 110 Named
+
+1:24, 1:44, 4:54, 4:56, 4:66, 6:35, 23:221, 30:311, 30:337
+
+## 120 In this class
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 180-2.1.01.120.001 | 1:24 |  |  |
+| 180-2.1.01.120.002 | 1:39 |  | Lead mugger, Left mugger, Right mugger |
+| 180-2.1.01.120.003 | 1:42 |  | Lead mugger, Left mugger, Right mugger |
+| 180-2.1.01.120.004 | 1:43 |  | Lead mugger |
+| 180-2.1.01.120.005 | 1:44 |  |  |
+| 180-2.1.01.120.006 | 1:45 |  | Lead mugger, Left mugger, Right mugger |
+| 180-2.1.01.120.007 | 1:46 |  | Lead mugger |
+| 180-2.1.01.120.008 | 1:47 |  | Lead mugger |
+| 180-2.1.01.120.009 | 1:49 |  | Lead mugger, Left mugger, Right mugger |
+| 180-2.1.01.120.010 | 1:50 |  | Lead mugger |
+| 180-2.1.01.120.011 | 1:51 |  | Lead mugger, Left mugger, Right mugger |
+| 180-2.1.01.120.012 | 1:52 |  | Lead mugger, Left mugger, Right mugger |
+| 180-2.1.04.120.013 | 4:48 |  | The attackers in the park |
+| 180-2.1.04.120.014 | 4:54 |  | Leader of the Overlook gang, The Overlook gang, Caledonia's gangs |
+| 180-2.1.04.120.015 | 4:56 |  | The Overlook gang |
+| 180-2.1.04.120.016 | 4:66 |  |  |
+| 180-2.1.04.120.017 | 4:67 |  | Caledonia's gangs |
+| 180-2.1.06.120.018 | 6:35 |  |  |
+| 180-2.1.23.120.019 | 23:221 |  |  |
+| 180-2.1.30.120.020 | 30:311 |  |  |
+| 180-2.1.30.120.021 | 30:337 |  | The three muggers |
+| 180-2.1.30.120.022 | 30:349 |  | The man with the bag in the corner store |
+| 180-2.1.30.120.023 | 30:361 |  | The man with the bag in the corner store |
+| 180-2.1.30.120.024 | 30:363 |  | The man with the bag in the corner store |

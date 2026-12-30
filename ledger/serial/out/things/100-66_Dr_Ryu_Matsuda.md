@@ -19,6 +19,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 620 Knows | 22 |
 | 630 Setup | 3 |
 | 800 Theme | 2 |
+| 850 Holds point of view | 1 |
+| 860 Makes a joke | 30 |
 
 ## 100 On the page
 
@@ -499,3 +501,44 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-66.1.16.800.001 | 16:89 |  | Secrets and their cost |
 | 100-66.1.20.800.002 | 20:73 | "We knew you were brilliant." | Ruth Carter, Worthy vs useful |
+
+## 850 Holds point of view
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-66.1.30.850.001 | 30:197 | lines 197 to 281 |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-66.1.15.860.001 | 15:63 | not YOU, obviously | Awkwardness, Nervous rambling |
+| 100-66.1.15.860.002 | 15:63 | Also in general | Self-deprecating |
+| 100-66.1.15.860.003 | 15:67 | used to throw pillows at me | Self-deprecating |
+| 100-66.1.15.860.004 | 15:71 | guy in the chair | Pop-culture jokes |
+| 100-66.1.15.860.005 | 15:75 | eight if you count the time I fell asleep | Self-deprecating, Pop-culture jokes |
+| 100-66.1.15.860.006 | 15:79 | only forty-seven slides | Self-deprecating |
+| 100-66.1.15.860.007 | 15:95 | if it can be measured, I’m measuring it | Exaggeration |
+| 100-66.1.15.860.008 | 15:99 | Well, lie there | Awkwardness |
+| 100-66.1.15.860.009 | 15:107 | Great! That’s | Awkwardness |
+| 100-66.1.15.860.010 | 15:147 | you’re alive, so obviously | Nervous rambling |
+| 100-66.1.15.860.011 | 15:193 | I get excited about tech | Awkwardness |
+| 100-66.1.15.860.012 | 15:205 | raising your clearance level | Banter and teasing |
+| 100-66.1.15.860.013 | 15:209 | I don’t have that authority | Self-deprecating |
+| 100-66.1.15.860.014 | 15:213 | don’t freak out when you see me | Comic irony |
+| 100-66.1.15.860.015 | 15:221 | Time travel grammar is confusing | Absurd image or comparison |
+| 100-66.1.15.860.016 | 15:237 | Sort of | Self-deprecating |
+| 100-66.1.15.860.017 | 15:247 | Just for dinner | Deadpan and dry wit |
+| 100-66.1.15.860.018 | 15:257 | it’s very comic book | Pop-culture jokes |
+| 100-66.1.15.860.019 | 15:295 | better than the penthouse | Banter and teasing |
+| 100-66.1.15.860.020 | 15:299 | didn’t come from a gas station | Banter and teasing |
+| 100-66.1.15.860.021 | 15:315 | Freeze Frame | Wordplay and puns, Pop-culture jokes, Self-deprecating |
+| 100-66.1.15.860.022 | 15:329 | dying slowly | Gallows humor |
+| 100-66.1.15.860.023 | 15:329 | but you’re handling it better | Gallows humor |
+| 100-66.1.16.860.024 | 16:123 | For science | Gallows humor |
+| 100-66.1.20.860.025 | 20:5 | I’m talking too much | Nervous rambling |
+| 100-66.1.20.860.026 | 20:13 | my mouth tries to catch up | Self-deprecating |
+| 100-66.1.20.860.027 | 20:57 | We don’t wait for grant approval | Deadpan and dry wit |
+| 100-66.1.20.860.028 | 20:97 | Good luck with that | Sarcasm |
+| 100-66.1.30.860.029 | 30:203 | Do I seem anxious | Awkwardness |
+| 100-66.1.30.860.030 | 30:231 | tactically unsound | Comic understatement |

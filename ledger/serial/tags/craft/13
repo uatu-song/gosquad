@@ -1,6 +1,6 @@
 pov 1-247 ahdia
-act 97-99 rescue The warehouse fight, played back
-act 133-141 rescue Ahdia ties up Kain and his men, played back
+act 97-99 replay The warehouse fight, played back
+act 133-141 replay Ahdia ties up Kain and his men, played back
 1 J pop narr Star Trek had lied | per each one getting the memo | sim like being recast mid-episode | J pop,absd narr recast mid-episode | met the lie was being edited out | per Reality changed its mind about her address | sim as she used to read subtitles | J irn narr Reality changed its mind
 3 per until her arms agreed to hold her
 7 sim the exact color of dishwater | J dry narr mourning the three grand | J dark narr her own funeral was probably still in session | iro her own funeral
@@ -9,6 +9,7 @@ act 133-141 rescue Ahdia ties up Kain and his men, played back
 13 J sarc narr Something to look forward to
 15 met one you could have parked a car in | J exag narr parked a car in
 17 sim as if she had spent the trip
+27 for You became relevant
 29 J self narr some colder hour with the TV on | rep She filed the word away
 33 J dark narr flying wing behind it | per flying wing behind it | J dry narr She decided, officially | cal already dead inside | rep Processing
 37 J sat narr Somewhere a log entry read | J self narr mostly because her legs voted early | per her legs voted early
@@ -20,6 +21,7 @@ act 133-141 rescue Ahdia ties up Kain and his men, played back
 55 J pop ahdia government X-Files | sim government X-Files
 57 J dry bourn Something like that
 63 sim as a fish is there once the water settles | sim like oil on water | per without ever choosing one
+67 met worn smooth
 71 J dry mack Among other things
 75 met the show without ever once getting to read the script | iro Invisibility was the one thing | J self narr she had been so proud of
 77 fla Night of August 14th
@@ -30,11 +32,12 @@ act 133-141 rescue Ahdia ties up Kain and his men, played back
 87 sim fluid as water finding a drain | J dry narr as much as advertised
 93 J dry mack You should have died | J dark narr a man reporting weather | sim flat courtesy of a man reporting weather
 95 J pop,dark narr her own death scene in dailies | met death scene in dailies
+97 met choreography she recognized
 99 fla Then this happened
 107 J dark narr clinically dead and improvised | cal need a colder hour | pdx walked around clinically dead
 111 J self narr part of her had voted against knowing | per voted against knowing
 113 met dislike the taste of it
-115 sim like having a whole encyclopedia downloaded | sim like trying to describe a color | for A moon forming | for Something massive
+115 sim like having a whole encyclopedia downloaded | sim like trying to describe a color | for A moon forming | for Something massive | sim like from space billions of years ago
 117 met went somewhere she couldn’t follow
 119 J dry bourn ‘Insane’ is baseline
 121 for watched. By something huge | J dry narr the terrible coffee did nothing against it | cal terrible coffee
@@ -51,11 +54,13 @@ act 133-141 rescue Ahdia ties up Kain and his men, played back
 177 sim like a toddler god | J self narr toddler god
 179 J dry mack Time gets weird
 181 J dry mack Then you got ambitious
+191 per finish dying
 193 per folding itself gently around nothing
 203 J self narr about her average
 205 J sarc ahdia just . . . took notes
 211 rep Everything is a test
 213 rep Every private fumble, every pep talk
+217 sim like I’d thrown it
 219 met A tap becomes a battering ram | rep A gentle push becomes a knockout blow
 223 met The sentence ran out of road | J dark narr proud of her at the second funeral | cal second funeral
 229 sim like a boom mic dropped | J pop narr boom mic dropped | J dry narr three-thousand-dollar hum | cal three-thousand-dollar hum

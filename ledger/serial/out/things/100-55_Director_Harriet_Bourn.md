@@ -16,6 +16,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 620 Knows | 21 |
 | 630 Setup | 3 |
 | 800 Theme | 7 |
+| 860 Makes a joke | 18 |
 
 ## 100 On the page
 
@@ -454,3 +455,26 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-55.1.15.800.005 | 15:27 | hope as a stabilizing asset | Hope and what sustains it |
 | 100-55.1.19.800.006 | 19:163 |  | Power without oversight |
 | 100-55.1.30.800.007 | 30:93 | values her regardless | Worthy vs useful |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-55.1.13.860.001 | 13:57 | Something like that | Deadpan and dry wit |
+| 100-55.1.13.860.002 | 13:85 | unexpected variables | Comic understatement |
+| 100-55.1.13.860.003 | 13:119 | ‘Insane’ is baseline | Deadpan and dry wit |
+| 100-55.1.13.860.004 | 13:161 | informative | Comic understatement |
+| 100-55.1.13.860.005 | 13:169 | lasted about six hours | Deadpan and dry wit |
+| 100-55.1.14a.860.006 | 14a:9 | Climate controlled. Better coffee | Satire (police, media, politics, bureaucracy) |
+| 100-55.1.14a.860.007 | 14a:27 | It doesn’t help, but people feel better | Deadpan and dry wit |
+| 100-55.1.14a.860.008 | 14a:47 | Better is relative | Deadpan and dry wit |
+| 100-55.1.14b.860.009 | 14b:141 | do it again | Deadpan and dry wit |
+| 100-55.1.14b.860.010 | 14b:169 | stick your tongue out at your brother | Deadpan and dry wit |
+| 100-55.1.14b.860.011 | 14b:221 | Exactly the right amount of pressure | Deadpan and dry wit |
+| 100-55.1.14b.860.012 | 14b:229 | whatever family drama | Sarcasm |
+| 100-55.1.15.860.013 | 15:25 | sociopolitical stability of authoritarian regimes | Satire (police, media, politics, bureaucracy) |
+| 100-55.1.15.860.014 | 15:81 | We’ll skip the presentation | Deadpan and dry wit |
+| 100-55.1.30.860.015 | 30:101 | under your hat | Banter and teasing |
+| 100-55.1.30.860.016 | 30:205 | It’s why I asked | Deadpan and dry wit |
+| 100-55.1.30.860.017 | 30:263 | patience and restraint | Satire (police, media, politics, bureaucracy) |
+| 100-55.1.30.860.018 | 30:281 | a depressed girl with time powers | Gallows humor |

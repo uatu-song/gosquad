@@ -126,7 +126,7 @@ dockguns|311|The guns of Kain's men at the docks||
 crate|350|The box that holds the Hyper Seed|ITM-TRIOMF-CRATE|
 seed|320|The Hyper Seed|MEC-HYPER-SEED ITM-HYPER-SEED SEC-HYPER-SEED|Hyper Seed/Seed
 cigs|350|Ahdia's cigarettes||cigarette/cigarettes/Parliaments
-martialarts|620|Krav Maga and judo||Krav Maga
+kravmaga|620|Krav Maga||Krav Maga
 tactics|620|Tactics and planning||
 rulesecret|710|Squad rule: stay secret, stay hidden, never take credit|THR-GO-SQUAD-RULES|
 ruleguns|710|Squad rule: no guns||No guns
@@ -921,3 +921,4 @@ derbytrack|410|The roller derby track||
 squadboots|340|The squad's boots||
 officecarpet|350|The mansion office carpet||
 obschair|350|The chair in the CADENS medical bay||
+judo|620|Judo||judo

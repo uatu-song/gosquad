@@ -12,6 +12,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 240 Mind | 29 |
 | 300 Uses ability | 19 |
 | 310 Ability limit | 1 |
+| 320 Parkour move | 4 |
+| 330 Hand-to-hand move | 24 |
 | 400 Speaks | 81 |
 | 500 Relationship | 29 |
 | 600 Acts | 44 |
@@ -20,6 +22,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
 | 800 Theme | 6 |
+| 850 Holds point of view | 1 |
+| 860 Makes a joke | 25 |
 
 ## 100 On the page
 
@@ -168,6 +172,44 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-20.1.21.310.001 | 21:179 | gone | Victor's strength (by Ahdia and FAERIS) |
+
+## 320 Parkour move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-20.1.10.320.001 | 10:48 | prepared to leap off the train | Leap or jump |
+| 100-20.1.22.320.002 | 22:113 | jumped them both off the sill | Dive |
+| 100-20.1.27.320.003 | 27:1 | dropping out of four directions | Drop |
+| 100-20.1.30.320.004 | 30:347 | The wings caught | Glide on the wings |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-20.1.07.330.001 | 7:61 | flying kicks | Kick |
+| 100-20.1.07.330.002 | 7:61 | baton strikes | Strike with something in the hand |
+| 100-20.1.07.330.003 | 7:61 | body momentum takedowns | Throw or takedown |
+| 100-20.1.11.330.004 | 11:25 | elegant lines of successive strikes | Strike with something in the hand |
+| 100-20.1.11.330.005 | 11:29 | to block an attempt by a cop | Block or parry |
+| 100-20.1.11.330.006 | 11:29 | turning kick to the cop’s helmet | Kick |
+| 100-20.1.11.330.007 | 11:29 | two immediately successive kicks | Kick |
+| 100-20.1.11.330.008 | 11:43 | pushed the muzzle with his right hand | Block or parry |
+| 100-20.1.11.330.009 | 11:43 | open hand quick jab | Punch |
+| 100-20.1.11.330.010 | 11:45 | form perfect sidekick | Kick |
+| 100-20.1.11.330.011 | 11:49 | downward kick on the shoulder | Kick |
+| 100-20.1.11.330.012 | 11:50 | uppercut another SWAT cop | Punch |
+| 100-20.1.16.330.013 | 16:67 | The barrel folded like foil | Disarm |
+| 100-20.1.16.330.014 | 16:67 | lifted, carried, and set down gently | Throw or takedown |
+| 100-20.1.21.330.015 | 21:239 | soft double thud | Knockout, method not shown |
+| 100-20.1.22.330.016 | 22:47 | Victor caught him at the far end and set him down | Throw or takedown |
+| 100-20.1.22.330.017 | 22:49 | armrest to a knee | Strike with something in the hand |
+| 100-20.1.22.330.018 | 22:49 | then to a wrist | Strike with something in the hand |
+| 100-20.1.22.330.019 | 22:49 | laid the man out | Throw or takedown |
+| 100-20.1.22.330.020 | 22:51 | stripping a rifle off a third | Disarm |
+| 100-20.1.27.330.021 | 27:11 | rebar coming down two-handed | Strike with something in the hand |
+| 100-20.1.27.330.022 | 27:21 | rebar found his temple | Strike with something in the hand |
+| 100-20.1.27.330.023 | 27:21 | Crimson Sable following it in | Pin or restraint |
+| 100-20.1.28.330.024 | 28:41 | rebar two-handed | Strike with something in the hand |
 
 ## 400 Speaks
 
@@ -395,3 +437,39 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-20.1.23.800.004 | 23:181 |  | Surveillance and being watched |
 | 100-20.1.23.800.005 | 23:223 | "Our city" | Ordinary people choosing to act |
 | 100-20.1.25.800.006 | 25:51 |  | Secrets and their cost |
+
+## 850 Holds point of view
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-20.1.11.850.001 | 11:33 | lines 33 to 47; 33 to 36 with Leah |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-20.1.10.860.001 | 10:48 | Something like that | Comic understatement |
+| 100-20.1.11.860.002 | 11:29 | Thanks, chica | Banter and teasing |
+| 100-20.1.11.860.003 | 11:36 | you have a deal | Banter and teasing |
+| 100-20.1.11.860.004 | 11:36 | I thought you said there were dogs | Comic irony |
+| 100-20.1.11.860.005 | 11:38 | These guys won’t quit | Exaggeration |
+| 100-20.1.11.860.006 | 11:52 | I’m a freakin’ superhero | Pop-culture jokes, Comic irony |
+| 100-20.1.12.860.007 | 12:33 | dressed like urban ninjas | Self-deprecating, Banter and teasing |
+| 100-20.1.12.860.008 | 12:61 | the nice bod | Crude, Awkwardness |
+| 100-20.1.12.860.009 | 12:61 | The nice eye shadow | Awkwardness |
+| 100-20.1.21.860.010 | 21:79 | Wow | Awkwardness |
+| 100-20.1.21.860.011 | 21:87 | That’s all I’m saying | Awkwardness |
+| 100-20.1.21.860.012 | 21:91 | Technically you are | Banter and teasing, Deadpan and dry wit |
+| 100-20.1.21.860.013 | 21:95 | Yeah | Banter and teasing |
+| 100-20.1.21.860.014 | 21:109 | I may be fine with that | Banter and teasing |
+| 100-20.1.21.860.015 | 21:155 | easier than expected | Comic understatement |
+| 100-20.1.21.860.016 | 21:179 | My powers are more, like | Awkwardness, Self-deprecating |
+| 100-20.1.21.860.017 | 21:217 | that worked | Comic irony |
+| 100-20.1.21.860.018 | 21:263 | Concerned citizens | Deadpan and dry wit |
+| 100-20.1.21.860.019 | 21:269 | Yeah, we know | Deadpan and dry wit |
+| 100-20.1.22.860.020 | 22:161 | That was weird | Deadpan and dry wit |
+| 100-20.1.23.860.021 | 23:197 | Hell of a sales pitch | Sarcasm |
+| 100-20.1.25.860.022 | 25:13 | Definitely not | Deadpan and dry wit |
+| 100-20.1.25.860.023 | 25:17 | you’d be wearing | Banter and teasing |
+| 100-20.1.30.860.024 | 30:131 | let us keep the suits | Comic irony |
+| 100-20.1.30.860.025 | 30:135 | taken clean off | Comic irony |

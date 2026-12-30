@@ -1,0 +1,13 @@
+# 850-9 Scene: Firas escapes the warehouse (told by Firas)
+
+Craft: action scenes.
+
+| Concept | Book 1 count |
+|---|---|
+| 650 Occurs | 1 |
+
+## 650 Occurs
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 850-9.1.05.650.001 | 5:32 | lines 32 to 36 | The muscle heads who wheel in the box, Harding Kain, Kain's men at the docks, Firas Bacchus, Ruth Carter, Ahdia Bacchus, The man with the shotgun at the trapdoor |

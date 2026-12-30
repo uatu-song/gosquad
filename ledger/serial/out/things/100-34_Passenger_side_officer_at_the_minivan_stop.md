@@ -6,6 +6,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 |---|---|
 | 100 On the page | 2 |
 | 230 Body | 2 |
+| 330 Hand-to-hand move | 1 |
 | 600 Acts | 4 |
 | 610 Used | 2 |
 
@@ -22,6 +23,12 @@ People, one number each, named or not (thugs, bystanders, voices).
 |---|---|---|---|
 | 100-34.1.10.230.001 | 10:24 | knees kicked |  |
 | 100-34.1.10.230.002 | 10:26 | arm locked, yelps |  |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-34.1.10.330.001 | 10:20 | kicked the child’s knee pit | Kick |
 
 ## 600 Acts
 

@@ -12,6 +12,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 230 Body | 10 |
 | 240 Mind | 14 |
 | 300 Uses ability | 22 |
+| 320 Parkour move | 10 |
+| 330 Hand-to-hand move | 10 |
 | 400 Speaks | 72 |
 | 500 Relationship | 16 |
 | 600 Acts | 53 |
@@ -20,6 +22,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
 | 800 Theme | 5 |
+| 860 Makes a joke | 14 |
 
 ## 100 On the page
 
@@ -141,6 +144,36 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-16.1.25.300.020 | 25:95 | reads the gaps | Tactics and planning |
 | 100-16.1.27.300.021 | 27:11 |  | Hand to hand fighting |
 | 100-16.1.27.300.022 | 27:21 | restraint hold | Hand to hand fighting |
+
+## 320 Parkour move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-16.1.12.320.001 | 12:1 | jumped where he stood | Leap or jump |
+| 100-16.1.16.320.002 | 16:23 | jumped for a ceiling | Leap or jump |
+| 100-16.1.16.320.003 | 16:29 | He rose past the rafters | Leap or jump |
+| 100-16.1.16.320.004 | 16:41 | came through a second-story window | Leap or jump |
+| 100-16.1.16.320.005 | 16:41 | then went up into rafters | Leap or jump |
+| 100-16.1.16.320.006 | 16:139 | Ben came through the window | Leap or jump |
+| 100-16.1.22.320.007 | 22:39 | three steps up the paneling | Wall run |
+| 100-16.1.27.320.008 | 27:1 | dropping out of four directions | Drop |
+| 100-16.1.28.320.009 | 28:27 | up the face of the pharmacy | Climb |
+| 100-16.1.30.320.010 | 30:347 | The wings caught | Glide on the wings |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-16.1.16.330.001 | 16:41 | scattered them like pins | Charge, tackle or shoulder |
+| 100-16.1.21.330.002 | 21:239 | soft double thud | Knockout, method not shown |
+| 100-16.1.22.330.003 | 22:27 | turned his hips into her and let go | Throw or takedown |
+| 100-16.1.22.330.004 | 22:39 | came off it sideways | Kick |
+| 100-16.1.22.330.005 | 22:47 | Ben threw a guard | Throw or takedown |
+| 100-16.1.22.330.006 | 22:49 | got a shoulder into a bookcase | Charge, tackle or shoulder |
+| 100-16.1.22.330.007 | 22:51 | Ben’s shoulder opened a lane | Charge, tackle or shoulder |
+| 100-16.1.27.330.008 | 27:11 | caught him center mass | Charge, tackle or shoulder |
+| 100-16.1.27.330.009 | 27:21 | restraint hold | Pin or restraint |
+| 100-16.1.28.330.010 | 28:63 | took all three of them out of the radius | Charge, tackle or shoulder |
 
 ## 400 Speaks
 
@@ -349,3 +382,22 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-16.1.12.800.003 | 12:177 |  | Grief and how to carry it |
 | 100-16.1.21.800.004 | 21:11 | over-planning so he won't feel | Avoidance vs action |
 | 100-16.1.23.800.005 | 23:219 | "We've been without powers before" | Ordinary people choosing to act |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-16.1.08.860.001 | 8:23 | We’re still on duty | Comic irony |
+| 100-16.1.10.860.002 | 10:44 | ambushed by the fuzz | Banter and teasing |
+| 100-16.1.12.860.003 | 12:3 | Fffffwwww | Absurd image or comparison |
+| 100-16.1.12.860.004 | 12:7 | not like Superman flying | Pop-culture jokes |
+| 100-16.1.12.860.005 | 12:59 | Only strippers ever wear those | Banter and teasing, Comic irony |
+| 100-16.1.12.860.006 | 12:93 | That obvious, huh | Self-deprecating |
+| 100-16.1.12.860.007 | 12:109 | kind of . . . public now | Comic understatement |
+| 100-16.1.21.860.008 | 21:27 | usual corrupt assholes | Crude |
+| 100-16.1.21.860.009 | 21:93 | Oh | Awkwardness |
+| 100-16.1.21.860.010 | 21:107 | Noted | Deadpan and dry wit |
+| 100-16.1.21.860.011 | 21:157 | You’ll jinx it | Banter and teasing |
+| 100-16.1.22.860.012 | 22:125 | Gloom Girl happened | Deadpan and dry wit |
+| 100-16.1.22.860.013 | 22:137 | Mostly | Deadpan and dry wit |
+| 100-16.1.23.860.014 | 23:7 | Medium version | Deadpan and dry wit |

@@ -1,0 +1,98 @@
+# Craft and action things. Same columns as register.txt. Tagged in tags/craft/.
+alljokes|820|All jokes||
+j_sarc|820|Sarcasm||
+j_dry|820|Deadpan and dry wit||
+j_self|820|Self-deprecating||
+j_word|820|Wordplay and puns||
+j_pop|820|Pop-culture jokes||
+j_bant|820|Banter and teasing||
+j_exag|820|Exaggeration||
+j_absd|820|Absurd image or comparison||
+j_phys|820|Physical comedy||
+j_awk|820|Awkwardness||
+j_dark|820|Gallows humor||
+j_irn|820|Comic irony||
+j_crud|820|Crude||
+j_sat|820|Satire (police, media, politics, bureaucracy)||
+j_undr|820|Comic understatement||
+j_ramb|820|Nervous rambling||
+d_sim|830|Simile||
+d_met|830|Metaphor||
+d_per|830|Personification||
+d_hyp|830|Hyperbole||
+d_und|830|Understatement||
+d_iro|830|Irony (words or situation)||
+d_dir|830|Dramatic irony (the reader knows more than a character)||
+d_rep|830|Repetition, refrain and parallel structure||
+d_ant|830|Contrast (not this, that)||
+d_for|830|Foreshadowing||
+d_cli|830|Cliffhanger or closing hook||
+d_fla|830|Flashback or playback||
+d_ono|830|Sound words||
+d_tho|830|Direct thought||
+d_rhq|830|Rhetorical question||
+d_sym|830|Symbol||
+d_cal|830|Callback to an earlier page||
+d_pdx|830|Paradox||
+d_cut|830|Intercutting (broadcasts, notes or voices cut into the scene)||
+d_tale|830|Story within the story||
+n47|830|Recurring number: forty-seven||47/Forty-seven/forty-seven
+allpov|840|All point-of-view stretches||
+narr|840|Narrator outside any one person, or moving between people||
+firstperson|840|First-person telling||
+narrvoice|840|The narration, as a joke teller||
+allacts|850|All action scenes||
+a_fight|850|Fights||
+a_chase|850|Chases||
+a_rescue|850|Rescues||
+a_ambush|850|Ambushes||
+a_escape|850|Escapes||
+a_infiltration|850|Break-ins and infiltration||
+a_explosion|850|Explosions and collapses||
+a_standoff|850|Standoffs||
+a_run|850|Runs and traversals||
+a_replay|850|Earlier action played back on a screen (not counted as a new scene)||
+p_all|630|All parkour and freerunning moves||
+p_wallrun|630|Wall run||
+p_kong|630|Kong vault||
+p_kash|630|Kash vault||
+p_pop|630|Pop vault||
+p_lache|630|Lache||
+p_catpass|630|Catpass||
+p_kipup|630|Kip-up||
+p_roll|630|Roll (safety roll, dive roll)||
+p_land|630|Safety landing||
+p_leap|630|Leap or jump||
+p_drop|630|Drop||
+p_dive|630|Dive||
+p_climb|630|Climb||
+p_run|630|Sprint or running line||
+p_swing|630|Swing||
+p_hang|630|Hang||
+p_balance|630|Balance||
+p_crawl|630|Crawl||
+p_dodge|630|Change of direction||
+p_glide|630|Glide on the wings||
+h_all|640|All hand-to-hand moves||
+h_punch|640|Punch||
+h_kick|640|Kick||
+h_elbow|640|Elbow||
+h_slap|640|Slap||
+h_headknock|640|Head strike||
+h_weapon|640|Strike with something in the hand||
+h_charge|640|Charge, tackle or shoulder||
+h_shove|640|Shove||
+h_throw|640|Throw or takedown||
+h_grab|640|Grab||
+h_choke|640|Choke or crush||
+h_scissor|640|Leg lock on the head or neck||
+h_armlock|640|Arm lock||
+h_armbreak|640|Arm break||
+h_pin|640|Pin or restraint||
+h_disarm|640|Disarm||
+h_block|640|Block or parry||
+h_dodge|640|Duck or dodge||
+h_closein|640|Closing the distance||
+h_pressure|640|Touch placed in frozen time||
+h_knockout|640|Knockout, method not shown||
+h_krav|640|Reads as Krav Maga: close defense against a gun (Claude's reading)||

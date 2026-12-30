@@ -1,6 +1,6 @@
 pov 1-243 ahdia
 act 77-93 rescue Ahdia catches Tess off the bridge
-act 111-119 rescue Ahdia's three rescues the night of the ambush, played back
+act 111-119 replay Ahdia's three rescues the night of the ambush, played back
 1 per The mug had survived the night | J absd narr ready to negotiate
 5 J dry narr The mug declined | per The mug declined
 7 J pop ahdia Za Warudo | met full menu
@@ -14,6 +14,7 @@ act 111-119 rescue Ahdia's three rescues the night of the ambush, played back
 33 cal Mad pulled the trigger
 35 J self narr she owned years of material | sim ached like a pulled tooth
 39 J dry narr apparently the only member | met private gym the size of the universe
+41 J dry narr got scientific about it | per obeying her private physics
 45 sim like it had been fired out of something military
 47 J irn ahdia Oh shit!
 49 J absd narr furniture that couldn’t sue | cal neither one canceled the other | per one long-suffering ottoman | J absd narr one long-suffering ottoman
@@ -23,20 +24,26 @@ act 111-119 rescue Ahdia's three rescues the night of the ambush, played back
 61 J dry narr hadn’t done much for her either | iro Recognition, not pity
 63 J sat narr one grant away from closing | J dry narr suggesting the ladder had been optional | for had been scratched out | per The community center said
 65 J pop,self narr a box of Thin Mints, no witnesses | met held together with duct tape and spite | for star for jammer
-67 sim like you’d test a door | sim like it had taken a full baseball swing
+67 sim like you’d test a door | sim like it had taken a full baseball swing | HH pressure ahdia set two fingers against the bag
 69 J undr ahdia Oops
 71 met dose force from a nudge to a wrecking ball | rep Sticky notes, six dollars in coins
 75 cli what the practice had been for
 77 fla The Frederick Douglass Bridge | cal one middle finger raised
-81 per lungs went from burning to bargaining | met Wrong dial | J dark narr being her last idea | sim as she’d put two fingers on a punching bag
+81 per lungs went from burning to bargaining | met Wrong dial | J dark narr being her last idea | sim as she’d put two fingers on a punching bag | PK run ahdia sprinted the deck flat out | PK climb ahdia then up a fire stair
 85 per folded up obediently
 89 J dry narr effort still had to go somewhere
 91 J self ahdia it sure is a sweaty one
-93 dir Teleportation. The vanishing girl
+93 dir Teleportation. The vanishing girl | PK run ahdia crossed three rooftops
+99 per without consulting her
+105 per let the number finish landing
 107 sim compliment shaped like a lab result | J self narr to have feelings about later | rep filed it away
-113 sim like fruit off a high branch | dir leaned her weight into other people’s punches
+113 sim like fruit off a high branch | dir leaned her weight into other people’s punches | HH pressure ahdia leaned her weight into other people’s punches
+115 for Someone fed Chief Whitford
+119 met gray pleats
 123 J irn narr for effect or for math
 127 for Twenty-three percent
+131 iro I wanted them to think they could do this without me
+137 per kept counting anyway
 141 J dry bourn do it again
 143 cal stuck her tongue out | for the color went out of her
 147 sim Like something was burning through me | pdx burning through me
@@ -46,8 +53,10 @@ act 111-119 rescue Ahdia's three rescues the night of the ambush, played back
 169 J dry bourn stick your tongue out at your brother
 177 met The words needed a running start
 179 met seemed to weigh each word before spending it
+185 for Someone else did too
 191 per The echo sat on the table | met before it could cool
 193 J sarc ahdia Lucky me
+195 met every other way a planet can go wrong
 199 met enough mass that the room felt it | per building keeping itself alive
 201 for maybe eighteen months | rep short freezes, small corrections
 203 rep Eighteen months
@@ -56,6 +65,7 @@ act 111-119 rescue Ahdia's three rescues the night of the ambush, played back
 217 per let the third one stand in line
 219 J sarc ahdia No pressure
 221 J dry bourn Exactly the right amount of pressure
+225 rep is escalating
 229 J sarc bourn whatever family drama
 235 rep Alone
 237 rep She thought of the alley and the sleeve | met Alone was not a threat you could aim at her

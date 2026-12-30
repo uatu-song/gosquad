@@ -1,39 +1,44 @@
 pov 1-167 ahdia
-act 41-41 rescue Ben at the community center raid, told ahead of the full raid
-act 53-53 rescue Leah at the community center raid
-act 67-67 rescue Victor at the community center raid
-act 83-83 rescue Tess at the community center raid
-act 137-141 rescue The community center raid, end to end
+act 41-41 rescue The community center raid
+act 53-53 rescue ^
+act 67-67 rescue ^
+act 83-83 rescue ^
+act 137-141 rescue ^
 1 J pop narr leaned in to say enhance | cal the movies had lied again | J dry narr seriously undersold the basement | J sat narr government office building that happened | J exag narr actively hated the human back
 3 sim as she used to watch television | iro she was also the network | J pop narr she was also the network | met she was also the network
 5 rep She had stopped waiting for it
 7 J dry narr Ryu treated as a Tuesday | per shaking hands with fourth-dimensional tech | met treated as a Tuesday
 9 J sat narr we don’t like the people who gather here | met when the paperwork grew boots
 13 rep Tess went first, and Tess failed
-15 J pop,phys narr clicked her heels three times | J pop narr landed squarely in Kansas | J dry narr worked strictly as shoes
-17 met She was the wizard | J dark narr paying for every ticket in the house | rep She was the wizard | met paying for every ticket in the house
+15 J pop,phys narr clicked her heels three times | J pop narr landed squarely in Kansas | J dry narr worked strictly as shoes | PK leap tess jumped off the vault with her eyes shut
+17 met She was the wizard | J dark narr paying for every ticket in the house | rep She was the wizard | met paying for every ticket in the house | PK drop tess drop off the climbing wall
 21 rep Ben was easier. Ben already had a habit
-29 sim like a man on wires | rep Three feet became thirty
+23 PK leap ben jumped for a ceiling
+29 sim like a man on wires | rep Three feet became thirty | PK leap ben He rose past the rafters
 39 J self ahdia Much sweatier | cal Much sweatier
-41 sim scattered them like pins
+41 sim scattered them like pins | PK leap ben came through a second-story window | HH charge ben scattered them like pins | PK leap ben then went up into rafters
 43 rep The armrest held, and so did she
 47 J pop narr Jean Grey style | per The universe politely took a pass | J phys narr dramatic fists | rep running starts and cape physics and dramatic fists
-49 J undr narr left its chain and met a wall
+49 J undr narr left its chain and met a wall | HH elbow leah an elbow found her ear | HH charge leah the training dummy left its chain
+53 hyp at freeway speed | HH charge leah shoulder first
 55 per kept its own time
 65 sim like patio furniture | J absd narr relocated like patio furniture
-67 sim folded like foil | J dry narr set down gently on the gym mats
+67 sim folded like foil | J dry narr set down gently on the gym mats | HH disarm victor The barrel folded like foil | HH throw victor lifted, carried, and set down gently
+73 rep asked
 75 J crud,phys narr solemnly, raised her middle finger | sym raised her middle finger | cal raised her middle finger
 77 J crud narr the truest sentence Tess owned | met truest sentence Tess owned
 79 J undr narr almost respectable
 83 J undr narr worst night of his career | J absd narr a targeting ritual
 85 met The ladder topped out there
 103 met spent it on them
+105 cal Eighteen months baseline
 109 for Quality of life degrades faster
 111 for stiffened
 123 J dark ryu For science
+127 for The feeds kept disagreeing | dir whatever the rest of them had caught | iro whatever the rest of them had caught
 131 for Maybe Ruth was that good
 133 iro being left behind by the people he loved | dir expression she recognized from mirrors
-139 sim stacked like panes of slow glass
+139 sim stacked like panes of slow glass | PK leap ben Ben came through the window
 141 J pop narr Hong Kong action movie | sim like a Hong Kong action movie | per finished asking their questions
 149 rep She filed that under kindness
 153 dir watching her watch herself

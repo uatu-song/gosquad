@@ -10,6 +10,7 @@ Tech: FAERIS and its parts. Named code in the ledgers: FAERIS, SEC-FAERIS.
 | 400 Speaks | 10 |
 | 600 Acts | 13 |
 | 610 Used | 13 |
+| 860 Makes a joke | 1 |
 
 ## 110 Named
 
@@ -80,3 +81,9 @@ Tech: FAERIS and its parts. Named code in the ledgers: FAERIS, SEC-FAERIS.
 | 210-2.1.15.610.011 | 15:29 |  |  |
 | 210-2.1.20.610.012 | 20:153 |  |  |
 | 210-2.1.30.610.013 | 30:103 |  |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 210-2.1.12.860.001 | 12:143 | Very mature, Ms. Bacchus | Banter and teasing |

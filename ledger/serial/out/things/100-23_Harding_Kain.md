@@ -12,6 +12,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 230 Body | 29 |
 | 240 Mind | 34 |
 | 300 Uses ability | 7 |
+| 330 Hand-to-hand move | 7 |
 | 400 Speaks | 111 |
 | 500 Relationship | 14 |
 | 600 Acts | 98 |
@@ -20,6 +21,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 630 Setup | 8 |
 | 640 Payoff | 1 |
 | 800 Theme | 23 |
+| 850 Holds point of view | 3 |
+| 860 Makes a joke | 13 |
 
 ## 100 On the page
 
@@ -186,6 +189,18 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.28.300.005 | 28:5 | still growing | Kain's growth and strength |
 | 100-23.1.28.300.006 | 28:21 | craters the street | Kain's growth and strength |
 | 100-23.1.28.300.007 | 28:41 |  | Kain's growth and strength |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-23.1.07.330.001 | 7:45 | grabbing her face by the chin | Grab |
+| 100-23.1.07.330.002 | 7:47 | slapping Ruth with the back of his hand | Slap |
+| 100-23.1.26.330.003 | 26:77 | The fist finished its trip | Punch |
+| 100-23.1.26.330.004 | 26:95 | then he squeezed | Choke or crush |
+| 100-23.1.28.330.005 | 28:13 | the fist came down | Punch |
+| 100-23.1.28.330.006 | 28:39 | The hand came down at Leah | Grab |
+| 100-23.1.28.330.007 | 28:49 | The backhand | Punch |
 
 ## 400 Speaks
 
@@ -539,3 +554,29 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.30.800.021 | 30:269 | walks free | Impunity of the powerful |
 | 100-23.1.30.800.022 | 30:369 | steadiness photographs well | Fear sold as safety |
 | 100-23.1.30.800.023 | 30:373 | terrorist attack | Fear sold as safety |
+
+## 850 Holds point of view
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-23.1.17.850.001 | 17:1 | lines 1 to 313 |  |
+| 100-23.1.27.850.002 | 27:1 | lines 1 to 55 |  |
+| 100-23.1.30.850.003 | 30:367 | lines 367 to 453 |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-23.1.07.860.001 | 7:41 | two little birdies | Banter and teasing |
+| 100-23.1.07.860.002 | 7:52 | I’ll get you to sing | Gallows humor |
+| 100-23.1.17.860.003 | 17:69 | Your ego is showing | Deadpan and dry wit |
+| 100-23.1.21.860.004 | 21:209 | It’s nothing, really | Satire (police, media, politics, bureaucracy) |
+| 100-23.1.21.860.005 | 21:215 | refined tastes | Comic irony |
+| 100-23.1.21.860.006 | 21:237 | making me a god | Comic irony |
+| 100-23.1.26.860.007 | 26:9 | This is unexpected | Comic understatement |
+| 100-23.1.26.860.008 | 26:15 | escaped from psychiatric | Sarcasm |
+| 100-23.1.26.860.009 | 26:15 | with that fashion choice | Sarcasm |
+| 100-23.1.26.860.010 | 26:23 | smear on warehouse concrete | Gallows humor |
+| 100-23.1.26.860.011 | 26:97 | Not so clever now | Sarcasm |
+| 100-23.1.27.860.012 | 27:47 | Thank you | Comic irony |
+| 100-23.1.27.860.013 | 27:51 | how to reclaim those fragments | Comic irony |

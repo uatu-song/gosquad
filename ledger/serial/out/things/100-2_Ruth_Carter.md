@@ -12,6 +12,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 230 Body | 36 |
 | 240 Mind | 98 |
 | 300 Uses ability | 65 |
+| 320 Parkour move | 16 |
+| 330 Hand-to-hand move | 8 |
 | 400 Speaks | 323 |
 | 500 Relationship | 137 |
 | 600 Acts | 207 |
@@ -20,6 +22,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 630 Setup | 5 |
 | 640 Payoff | 2 |
 | 800 Theme | 65 |
+| 850 Holds point of view | 25 |
+| 860 Makes a joke | 44 |
 
 ## 100 On the page
 
@@ -295,7 +299,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.04.300.008 | 4:7 |  | Medicine |
 | 100-2.1.04.300.009 | 4:20 |  | Medicine |
 | 100-2.1.04.300.010 | 4:49 |  | Medicine |
-| 100-2.1.04.300.011 | 4:57 | takes lessons; learns | Parkour and freerunning, Krav Maga and judo |
+| 100-2.1.04.300.011 | 4:57 | takes lessons; learns | Parkour and freerunning, Krav Maga, Judo |
 | 100-2.1.04.300.012 | 4:65 |  | Medicine |
 | 100-2.1.04.300.013 | 4:66 | stashes gear | Stealth and disappearing |
 | 100-2.1.05.300.014 | 5:46 |  | Medicine |
@@ -350,6 +354,40 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.27.300.063 | 27:11 | goes through his guard | Hand to hand fighting |
 | 100-2.1.28.300.064 | 28:117 |  | Medicine |
 | 100-2.1.30.300.065 | 30:349 | lands | The squad's wings |
+
+## 320 Parkour move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-2.1.06.320.001 | 6:17 | leaping from the top of a stack | Leap or jump |
+| 100-2.1.06.320.002 | 6:34 | jumping gracefully feet first through | Drop |
+| 100-2.1.07.320.003 | 7:23 | did a catpass over the crate | Catpass |
+| 100-2.1.07.320.004 | 7:55 | silent-ran in a direction | Sprint or running line |
+| 100-2.1.09.320.005 | 9:30 | the unspoken race | Sprint or running line |
+| 100-2.1.10.320.006 | 10:34 | flitted from rooftop to rooftop | Leap or jump |
+| 100-2.1.10.320.007 | 10:37 | Her best freerunning always came | Sprint or running line |
+| 100-2.1.18.320.008 | 18:107 | dropping through the fire escape | Drop |
+| 100-2.1.18.320.009 | 18:119 | She ran east | Sprint or running line |
+| 100-2.1.18.320.010 | 18:161 | She went for the gap | Sprint or running line |
+| 100-2.1.27.320.011 | 27:1 | at a dead run | Sprint or running line |
+| 100-2.1.29.320.012 | 29:43 | came off the glass in a dead run | Sprint or running line |
+| 100-2.1.30.320.013 | 30:345 | went off it backward | Dive |
+| 100-2.1.30.320.014 | 30:349 | flew her lane | Glide on the wings |
+| 100-2.1.30.320.015 | 30:349 | Her boots came down | Safety landing |
+| 100-2.1.30.320.016 | 30:355 | went over the parapet | Drop |
+
+## 330 Hand-to-hand move
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-2.1.04.330.001 | 4:56 | smash one of them on the head | Strike with something in the hand |
+| 100-2.1.07.330.002 | 7:18 | ducking out of the way of the line of fire | Duck or dodge |
+| 100-2.1.07.330.003 | 7:18 | stepped in closer | Closing the distance |
+| 100-2.1.07.330.004 | 7:22 | yanked it down over her right shoulder | Arm break |
+| 100-2.1.07.330.005 | 7:22 | wrapping her legs around his neck | Leg lock on the head or neck |
+| 100-2.1.07.330.006 | 7:22 | two successive elbows down | Elbow |
+| 100-2.1.07.330.007 | 7:22 | flip her quarry forward | Throw or takedown |
+| 100-2.1.27.330.008 | 27:11 | Nightingale went through it | Charge, tackle or shoulder |
 
 ## 400 Speaks
 
@@ -1240,3 +1278,82 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.30.800.063 | 30:185 |  | Grief and how to carry it |
 | 100-2.1.30.800.064 | 30:189 |  | You don't have to fix things for others |
 | 100-2.1.30.800.065 | 30:333 |  | Hope and what sustains it |
+
+## 850 Holds point of view
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-2.1.04.850.001 | 4:48 | lines 48 to 67; first person, Ruth telling the story |  |
+| 100-2.1.05.850.002 | 5:20 | lines 20 to 26 |  |
+| 100-2.1.05.850.003 | 5:31 | lines 31 to 46 |  |
+| 100-2.1.06.850.004 | 6:22 | line 22 |  |
+| 100-2.1.06.850.005 | 6:27 | line 27 |  |
+| 100-2.1.06.850.006 | 6:31 | line 31 |  |
+| 100-2.1.07.850.007 | 7:23 | lines 23 to 25 |  |
+| 100-2.1.07.850.008 | 7:26 | lines 26 to 27 |  |
+| 100-2.1.07.850.009 | 7:47 | lines 47 to 71 |  |
+| 100-2.1.08.850.010 | 8:5 | lines 5 to 40 |  |
+| 100-2.1.09.850.011 | 9:17 | lines 17 to 40; 28 and 29 step back to the narrator |  |
+| 100-2.1.09.850.012 | 9:41 | lines 41 to 47 |  |
+| 100-2.1.09.850.013 | 9:49 | lines 49 to 57 |  |
+| 100-2.1.09.850.014 | 9:59 | lines 59 to 81 |  |
+| 100-2.1.10.850.015 | 10:5 | lines 5 to 22 |  |
+| 100-2.1.10.850.016 | 10:27 | lines 27 to 29 |  |
+| 100-2.1.10.850.017 | 10:34 | lines 34 to 50; 48 is on the train with Victor |  |
+| 100-2.1.10.850.018 | 10:61 | line 61 |  |
+| 100-2.1.18.850.019 | 18:1 | lines 1 to 167 |  |
+| 100-2.1.19.850.020 | 19:1 | lines 1 to 203 |  |
+| 100-2.1.20.850.021 | 20:1 | lines 1 to 177 |  |
+| 100-2.1.23.850.022 | 23:1 | lines 1 to 233 |  |
+| 100-2.1.25.850.023 | 25:1 | lines 1 to 97 |  |
+| 100-2.1.30.850.024 | 30:125 | lines 125 to 193 |  |
+| 100-2.1.30.850.025 | 30:323 | lines 323 to 355 |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-2.1.01.860.001 | 1:33 | What do you care, Rogue leader | Banter and teasing |
+| 100-2.1.01.860.002 | 1:64 | Justice has been what | Banter and teasing |
+| 100-2.1.01.860.003 | 1:66 | You mean ‘met’ | Wordplay and puns, Banter and teasing |
+| 100-2.1.01.860.004 | 1:69 | I’ll just assume you mean you’re okay | Banter and teasing |
+| 100-2.1.01.860.005 | 1:71 | helped an old lady get her cat down | Absurd image or comparison |
+| 100-2.1.01.860.006 | 1:75 | No body armor | Banter and teasing |
+| 100-2.1.03.860.007 | 3:19 | but definitely those other things | Banter and teasing |
+| 100-2.1.03.860.008 | 3:73 | experimented on my boyfriend without his consent | Gallows humor |
+| 100-2.1.04.860.009 | 4:50 | most accident prone man | Banter and teasing |
+| 100-2.1.04.860.010 | 4:52 | So corny! But I like corny | Self-deprecating |
+| 100-2.1.04.860.011 | 4:53 | I didn’t hold it against him | Banter and teasing, Self-deprecating |
+| 100-2.1.04.860.012 | 4:54 | had to pay a tax | Absurd image or comparison |
+| 100-2.1.04.860.013 | 4:56 | so I helped! | Comic irony |
+| 100-2.1.04.860.014 | 4:56 | the moment he fell in love with me | Banter and teasing |
+| 100-2.1.04.860.015 | 4:59 | more colorful than others | Comic understatement |
+| 100-2.1.04.860.016 | 4:65 | pretty sure Gloom Girl is an exotic dancer | Banter and teasing |
+| 100-2.1.04.860.017 | 4:66 | helped an old lady find her cat | Absurd image or comparison |
+| 100-2.1.04.860.018 | 4:67 | feel really bad for them | Comic understatement, Gallows humor |
+| 100-2.1.05.860.019 | 5:25 | I said no body armor | Banter and teasing |
+| 100-2.1.06.860.020 | 6:10 | might get a splinter | Banter and teasing |
+| 100-2.1.06.860.021 | 6:12 | Besides the dinner wear | Banter and teasing, Sarcasm |
+| 100-2.1.06.860.022 | 6:14 | and if we’re lucky, we’ll be behind bars | Deadpan and dry wit |
+| 100-2.1.06.860.023 | 6:20 | Easy when you know how | Banter and teasing |
+| 100-2.1.06.860.024 | 6:25 | Clearly not | Banter and teasing |
+| 100-2.1.07.860.025 | 7:8 | just out for a stroll | Sarcasm |
+| 100-2.1.07.860.026 | 7:44 | where the party was | Sarcasm |
+| 100-2.1.07.860.027 | 7:48 | your stance on women’s issues | Sarcasm, Satire (police, media, politics, bureaucracy) |
+| 100-2.1.07.860.028 | 7:48 | that particular demographic | Sarcasm, Gallows humor |
+| 100-2.1.07.860.029 | 7:59 | about to get brained | Gallows humor |
+| 100-2.1.09.860.030 | 9:34 | Do what | Awkwardness |
+| 100-2.1.09.860.031 | 9:47 | hallucinatory side effects | Absurd image or comparison |
+| 100-2.1.09.860.032 | 9:51 | whatever meds she’s on myself | Self-deprecating, Gallows humor |
+| 100-2.1.10.860.033 | 10:47 | taking a taxi | Banter and teasing |
+| 100-2.1.10.860.034 | 10:49 | Elvis has left the building | Pop-culture jokes |
+| 100-2.1.12.860.035 | 12:53 | Gloomy | Awkwardness |
+| 100-2.1.12.860.036 | 12:57 | Nobody carries that many singles | Banter and teasing |
+| 100-2.1.18.860.037 | 18:33 | Firas is going to love this | Sarcasm |
+| 100-2.1.20.860.038 | 20:201 | Close | Gallows humor |
+| 100-2.1.22.860.039 | 22:193 | Need a ride | Pop-culture jokes |
+| 100-2.1.23.860.040 | 23:5 | Long version or short version | Deadpan and dry wit |
+| 100-2.1.23.860.041 | 23:45 | A monster with a grudge | Comic irony |
+| 100-2.1.23.860.042 | 23:69 | Enthusiastically | Sarcasm |
+| 100-2.1.25.860.043 | 25:25 | you’re here at all for one | Deadpan and dry wit |
+| 100-2.1.30.860.044 | 30:311 | getting old ladies safely across | Self-deprecating |

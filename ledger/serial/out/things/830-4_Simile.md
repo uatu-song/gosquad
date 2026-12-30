@@ -1,0 +1,258 @@
+# 830-4 Simile
+
+Craft: literary devices.
+
+| Concept | Book 1 count |
+|---|---|
+| 650 Occurs | 246 |
+
+## 650 Occurs
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 830-4.1.01.650.001 | 1:13 | vanished like ghosts |  |
+| 830-4.1.01.650.002 | 1:35 | Just like Batman |  |
+| 830-4.1.01.650.003 | 1:44 | like an electronic tabletop football piece |  |
+| 830-4.1.01.650.004 | 1:49 | like a record scratch |  |
+| 830-4.1.02.650.005 | 2:9 | nothing more than a valet |  |
+| 830-4.1.02.650.006 | 2:51 | blacker than the darkest night |  |
+| 830-4.1.02.650.007 | 2:82 | swinging through them on vines |  |
+| 830-4.1.02.650.008 | 2:82 | take off like a shot |  |
+| 830-4.1.02.650.009 | 2:83 | as though he were in mid-movement |  |
+| 830-4.1.02.650.010 | 2:89 | off like a bolt |  |
+| 830-4.1.02.650.011 | 2:92 | as inescapable as the pull from a black hole |  |
+| 830-4.1.02.650.012 | 2:93 | like a fear multiplier |  |
+| 830-4.1.03.650.013 | 3:8 | some kind of balm for the searing pain |  |
+| 830-4.1.03.650.014 | 3:12 | coming in hot |  |
+| 830-4.1.03.650.015 | 3:13 | completely different species |  |
+| 830-4.1.03.650.016 | 3:30 | like he was literally holding his guts in |  |
+| 830-4.1.03.650.017 | 3:49 | like it cost more than Ahdia’s couch |  |
+| 830-4.1.03.650.018 | 3:51 | like it was tissue paper |  |
+| 830-4.1.03.650.019 | 3:58 | about the size of a jewelry box |  |
+| 830-4.1.04.650.020 | 4:18 | bleeding like it’s going out of style |  |
+| 830-4.1.04.650.021 | 4:48 | collapse into himself |  |
+| 830-4.1.04.650.022 | 4:53 | lighting up just for us |  |
+| 830-4.1.04.650.023 | 4:55 | like watching water move between rocks |  |
+| 830-4.1.04.650.024 | 4:55 | like a flow, like a dance |  |
+| 830-4.1.05.650.025 | 5:30 | as polished as a turd |  |
+| 830-4.1.05.650.026 | 5:34 | like I could see all sides of it |  |
+| 830-4.1.05.650.027 | 5:36 | like it was a projection |  |
+| 830-4.1.05.650.028 | 5:36 | like it wasn’t really there |  |
+| 830-4.1.05.650.029 | 5:38 | like it might spontaneously reveal better news |  |
+| 830-4.1.05.650.030 | 5:50 | She said it like a joke |  |
+| 830-4.1.05.650.031 | 5:62 | like you’re Batgirl |  |
+| 830-4.1.05.650.032 | 5:76 | like a bad dream, like a nightmare |  |
+| 830-4.1.06.650.033 | 6:17 | reminded her of a gazelle |  |
+| 830-4.1.06.650.034 | 6:26 | like the time Phil Hellmuth |  |
+| 830-4.1.06.650.035 | 6:28 | as though she were bowling |  |
+| 830-4.1.06.650.036 | 6:30 | like an endless abyss |  |
+| 830-4.1.07.650.037 | 7:28 | like a spotlight |  |
+| 830-4.1.07.650.038 | 7:51 | like an unskilled drum major |  |
+| 830-4.1.07.650.039 | 7:52 | as if he were winding up a golf swing |  |
+| 830-4.1.07.650.040 | 7:57 | like light sabers |  |
+| 830-4.1.07.650.041 | 7:57 | like a fleshy brick wall |  |
+| 830-4.1.08.650.042 | 8:5 | like a bursting firecracker of human bodies |  |
+| 830-4.1.08.650.043 | 8:7 | Like hearing thunder from the next county over |  |
+| 830-4.1.08.650.044 | 8:12 | like her body might fall apart |  |
+| 830-4.1.08.650.045 | 8:15 | moving like sleepwalkers |  |
+| 830-4.1.08.650.046 | 8:15 | like he was checking if it was still there |  |
+| 830-4.1.10.650.047 | 10:26 | Like a pendulum |  |
+| 830-4.1.10.650.048 | 10:31 | as clear as day |  |
+| 830-4.1.10.650.049 | 10:51 | legs were beginning to feel like jelly |  |
+| 830-4.1.10.650.050 | 10:52 | like a hawk waiting for the mouse |  |
+| 830-4.1.11.650.051 | 11:14 | like the tide flowing onto the coast |  |
+| 830-4.1.11.650.052 | 11:15 | using his body like a pole |  |
+| 830-4.1.11.650.053 | 11:28 | throwing a baseball to home from the outfield |  |
+| 830-4.1.11.650.054 | 11:46 | kicked like a rag doll |  |
+| 830-4.1.11.650.055 | 11:47 | some sort of three-headed beast |  |
+| 830-4.1.11.650.056 | 11:52 | hands up like Rocky |  |
+| 830-4.1.12.650.057 | 12:7 | like a super-jump |  |
+| 830-4.1.12.650.058 | 12:9 | cadence she saved for bad labs |  |
+| 830-4.1.12.650.059 | 12:33 | dressed like urban ninjas |  |
+| 830-4.1.12.650.060 | 12:127 | like water coming under a door |  |
+| 830-4.1.12.650.061 | 12:133 | hung like stars |  |
+| 830-4.1.12.650.062 | 12:139 | the exact look of a paused frame |  |
+| 830-4.1.13.650.063 | 13:1 | like being recast mid-episode |  |
+| 830-4.1.13.650.064 | 13:1 | as she used to read subtitles |  |
+| 830-4.1.13.650.065 | 13:7 | the exact color of dishwater |  |
+| 830-4.1.13.650.066 | 13:11 | airline announcing a delay it had caused |  |
+| 830-4.1.13.650.067 | 13:17 | as if she had spent the trip |  |
+| 830-4.1.13.650.068 | 13:41 | like disaster-movie survivors |  |
+| 830-4.1.13.650.069 | 13:55 | government X-Files |  |
+| 830-4.1.13.650.070 | 13:63 | as a fish is there once the water settles |  |
+| 830-4.1.13.650.071 | 13:63 | like oil on water |  |
+| 830-4.1.13.650.072 | 13:79 | like a sword nobody had issued her |  |
+| 830-4.1.13.650.073 | 13:87 | fluid as water finding a drain |  |
+| 830-4.1.13.650.074 | 13:93 | flat courtesy of a man reporting weather |  |
+| 830-4.1.13.650.075 | 13:115 | like having a whole encyclopedia downloaded |  |
+| 830-4.1.13.650.076 | 13:115 | like trying to describe a color |  |
+| 830-4.1.13.650.077 | 13:115 | like from space billions of years ago |  |
+| 830-4.1.13.650.078 | 13:163 | enthusiasm of a condemned prisoner |  |
+| 830-4.1.13.650.079 | 13:177 | like a toddler god |  |
+| 830-4.1.13.650.080 | 13:217 | like I’d thrown it |  |
+| 830-4.1.13.650.081 | 13:229 | like a boom mic dropped |  |
+| 830-4.1.14a.650.082 | 14a:3 | like an executive ending a meeting |  |
+| 830-4.1.14a.650.083 | 14a:17 | as casually as a room number |  |
+| 830-4.1.14a.650.084 | 14a:39 | serenity of a man doing a familiar chore |  |
+| 830-4.1.14a.650.085 | 14a:49 | like a housecat claiming a shelf |  |
+| 830-4.1.14a.650.086 | 14a:91 | like a bridal train made of stopped clocks |  |
+| 830-4.1.14a.650.087 | 14a:97 | released her heart like a held breath |  |
+| 830-4.1.14b.650.088 | 14b:27 | wheedling tone she saved for dying electronics |  |
+| 830-4.1.14b.650.089 | 14b:27 | like weather |  |
+| 830-4.1.14b.650.090 | 14b:35 | ached like a pulled tooth |  |
+| 830-4.1.14b.650.091 | 14b:45 | like it had been fired out of something military |  |
+| 830-4.1.14b.650.092 | 14b:51 | furred like rope just before it parts |  |
+| 830-4.1.14b.650.093 | 14b:67 | like you’d test a door |  |
+| 830-4.1.14b.650.094 | 14b:67 | like it had taken a full baseball swing |  |
+| 830-4.1.14b.650.095 | 14b:81 | as she’d put two fingers on a punching bag |  |
+| 830-4.1.14b.650.096 | 14b:107 | compliment shaped like a lab result |  |
+| 830-4.1.14b.650.097 | 14b:113 | like fruit off a high branch |  |
+| 830-4.1.14b.650.098 | 14b:147 | Like something was burning through me |  |
+| 830-4.1.14b.650.099 | 14b:151 | like it’s taking something from me |  |
+| 830-4.1.14b.650.100 | 14b:151 | Like I’m emptying out |  |
+| 830-4.1.14b.650.101 | 14b:155 | like running on a battery that doesn’t recharge |  |
+| 830-4.1.15.650.102 | 15:7 | in the tone of a form letter |  |
+| 830-4.1.15.650.103 | 15:49 | like other people kept spare batteries |  |
+| 830-4.1.15.650.104 | 15:89 | like a dentist’s chair and a tanning bed |  |
+| 830-4.1.15.650.105 | 15:115 | like a foreign object |  |
+| 830-4.1.15.650.106 | 15:151 | Like running a car engine |  |
+| 830-4.1.15.650.107 | 15:155 | like the difference between flailing in water |  |
+| 830-4.1.15.650.108 | 15:159 | wash over her like weather |  |
+| 830-4.1.15.650.109 | 15:173 | a man returning a borrowed thing |  |
+| 830-4.1.15.650.110 | 15:201 | like a man whose birthday had arrived early |  |
+| 830-4.1.15.650.111 | 15:221 | like it just happened |  |
+| 830-4.1.15.650.112 | 15:241 | I’m either cosplaying |  |
+| 830-4.1.15.650.113 | 15:261 | light as paper |  |
+| 830-4.1.15.650.114 | 15:277 | as the burn in her legs had been |  |
+| 830-4.1.15.650.115 | 15:279 | came up like a trophy |  |
+| 830-4.1.15.650.116 | 15:281 | Like it was part of me |  |
+| 830-4.1.16.650.117 | 16:3 | as she used to watch television |  |
+| 830-4.1.16.650.118 | 16:29 | like a man on wires |  |
+| 830-4.1.16.650.119 | 16:41 | scattered them like pins |  |
+| 830-4.1.16.650.120 | 16:65 | like patio furniture |  |
+| 830-4.1.16.650.121 | 16:67 | folded like foil |  |
+| 830-4.1.16.650.122 | 16:139 | stacked like panes of slow glass |  |
+| 830-4.1.16.650.123 | 16:141 | like a Hong Kong action movie |  |
+| 830-4.1.17.650.124 | 17:3 | like a quarterly report |  |
+| 830-4.1.17.650.125 | 17:17 | like a man at the top of a backswing |  |
+| 830-4.1.17.650.126 | 17:49 | like the answer embarrassed him |  |
+| 830-4.1.17.650.127 | 17:51 | tone of a business expense |  |
+| 830-4.1.17.650.128 | 17:89 | bound like a prospectus |  |
+| 830-4.1.17.650.129 | 17:145 | tone he used for confirming wire transfers |  |
+| 830-4.1.17.650.130 | 17:159 | like a man testing ice |  |
+| 830-4.1.17.650.131 | 17:185 | like catalog copy |  |
+| 830-4.1.17.650.132 | 17:191 | like a slow heartbeat |  |
+| 830-4.1.17.650.133 | 17:251 | English as a technical specification |  |
+| 830-4.1.18.650.134 | 18:1 | armor like it wasn’t there |  |
+| 830-4.1.18.650.135 | 18:1 | flat as a chart note |  |
+| 830-4.1.18.650.136 | 18:43 | like a good trauma bay |  |
+| 830-4.1.18.650.137 | 18:63 | white as an operating room |  |
+| 830-4.1.18.650.138 | 18:73 | as you re-check a flat line |  |
+| 830-4.1.18.650.139 | 18:83 | more like altitude |  |
+| 830-4.1.18.650.140 | 18:99 | read the arm as she would a film |  |
+| 830-4.1.18.650.141 | 18:105 | like a man holding a clipboard |  |
+| 830-4.1.18.650.142 | 18:119 | cold air coming down her throat like blades |  |
+| 830-4.1.18.650.143 | 18:127 | unhurried as a man walking his own property |  |
+| 830-4.1.18.650.144 | 18:143 | a man on shift |  |
+| 830-4.1.19.650.145 | 19:9 | as though holding a door for somebody slower |  |
+| 830-4.1.19.650.146 | 19:17 | difference between being underwater |  |
+| 830-4.1.19.650.147 | 19:21 | like a tide coming in |  |
+| 830-4.1.19.650.148 | 19:43 | the exact pressure you use on a door |  |
+| 830-4.1.19.650.149 | 19:49 | arrived as a truck |  |
+| 830-4.1.19.650.150 | 19:61 | folding it like foil |  |
+| 830-4.1.19.650.151 | 19:85 | as sentences do when |  |
+| 830-4.1.19.650.152 | 19:119 | folded inward like origami |  |
+| 830-4.1.19.650.153 | 19:157 | like a surgeon indicates an instrument |  |
+| 830-4.1.19.650.154 | 19:163 | look like a playground bully |  |
+| 830-4.1.19.650.155 | 19:179 | like a mint on a pillow |  |
+| 830-4.1.20.650.156 | 20:19 | like weather |  |
+| 830-4.1.20.650.157 | 20:27 | root-like |  |
+| 830-4.1.20.650.158 | 20:35 | Just like gunshot trauma |  |
+| 830-4.1.20.650.159 | 20:49 | a man reporting a temperature |  |
+| 830-4.1.20.650.160 | 20:127 | fold a rifle barrel like foil |  |
+| 830-4.1.20.650.161 | 20:161 | like it’s infinite |  |
+| 830-4.1.20.650.162 | 20:187 | tasted like metal |  |
+| 830-4.1.20.650.163 | 20:239 | a tool that wears skin |  |
+| 830-4.1.21.650.164 | 21:7 | like a magician |  |
+| 830-4.1.21.650.165 | 21:7 | like a light |  |
+| 830-4.1.21.650.166 | 21:57 | like a fighter |  |
+| 830-4.1.21.650.167 | 21:59 | auditioning for a spy movie |  |
+| 830-4.1.21.650.168 | 21:71 | like a stranger’s ID |  |
+| 830-4.1.21.650.169 | 21:89 | seduce a Bond villain |  |
+| 830-4.1.21.650.170 | 21:125 | like other people take vitamins |  |
+| 830-4.1.21.650.171 | 21:135 | climbed like a fare meter |  |
+| 830-4.1.21.650.172 | 21:139 | like bait |  |
+| 830-4.1.21.650.173 | 21:163 | like the front of a bank |  |
+| 830-4.1.21.650.174 | 21:181 | like you check a hood for heat |  |
+| 830-4.1.21.650.175 | 21:209 | as other men say the time |  |
+| 830-4.1.21.650.176 | 21:237 | like a joke about staff |  |
+| 830-4.1.21.650.177 | 21:245 | like a man tapping a fish tank |  |
+| 830-4.1.22.650.178 | 22:7 | like snow |  |
+| 830-4.1.22.650.179 | 22:23 | like you read a storm from indoors |  |
+| 830-4.1.22.650.180 | 22:27 | like a rail he expected |  |
+| 830-4.1.22.650.181 | 22:31 | like one slow animal |  |
+| 830-4.1.22.650.182 | 22:35 | did what her father’s face did |  |
+| 830-4.1.22.650.183 | 22:59 | a man at a demonstration |  |
+| 830-4.1.22.650.184 | 22:87 | she read it like a wall |  |
+| 830-4.1.22.650.185 | 22:133 | like a man carrying something breakable |  |
+| 830-4.1.22.650.186 | 22:171 | a man checking the weather before a drive |  |
+| 830-4.1.23.650.187 | 23:1 | holding his ribs like Firas |  |
+| 830-4.1.23.650.188 | 23:87 | Like the enhanced officers |  |
+| 830-4.1.23.650.189 | 23:117 | tasted like a coin |  |
+| 830-4.1.23.650.190 | 23:127 | Like a ghost |  |
+| 830-4.1.23.650.191 | 23:201 | like a coal in a paper bag |  |
+| 830-4.1.24.650.192 | 24:5 | like knocking at a house |  |
+| 830-4.1.24.650.193 | 24:9 | a tape rewound |  |
+| 830-4.1.24.650.194 | 24:15 | like photographs in a box |  |
+| 830-4.1.24.650.195 | 24:15 | patient as pins |  |
+| 830-4.1.24.650.196 | 24:33 | like she had looked at the photographs |  |
+| 830-4.1.24.650.197 | 24:65 | pulsing like a second sun |  |
+| 830-4.1.24.650.198 | 24:69 | a diagnosis with a name |  |
+| 830-4.1.24.650.199 | 24:103 | a man laying down cards he hated |  |
+| 830-4.1.24.650.200 | 24:107 | like rounds in a magazine |  |
+| 830-4.1.24.650.201 | 24:117 | like weather |  |
+| 830-4.1.24.650.202 | 24:123 | as if from underwater |  |
+| 830-4.1.24.650.203 | 24:129 | a man knocking from farther |  |
+| 830-4.1.25.650.204 | 25:39 | out of the air like a stone |  |
+| 830-4.1.25.650.205 | 25:69 | Like the universe screwed up |  |
+| 830-4.1.25.650.206 | 25:93 | like a photograph of a man |  |
+| 830-4.1.26.650.207 | 26:5 | a coal in a paper lantern |  |
+| 830-4.1.26.650.208 | 26:5 | the sound a house makes settling |  |
+| 830-4.1.26.650.209 | 26:9 | like thunder that had to travel |  |
+| 830-4.1.26.650.210 | 26:29 | like a tongue finds a chipped tooth |  |
+| 830-4.1.26.650.211 | 26:41 | like a breeze |  |
+| 830-4.1.26.650.212 | 26:45 | a thing the size of a church |  |
+| 830-4.1.26.650.213 | 26:59 | like a dropped set of keys |  |
+| 830-4.1.26.650.214 | 26:67 | like a filing cabinet coming off a truck |  |
+| 830-4.1.26.650.215 | 26:77 | rang like a struck pipe |  |
+| 830-4.1.26.650.216 | 26:85 | like a wasp in amber |  |
+| 830-4.1.26.650.217 | 26:85 | fixing a kid’s hold on a bat |  |
+| 830-4.1.26.650.218 | 26:111 | like a stove you have already put your hand on |  |
+| 830-4.1.26.650.219 | 26:113 | photograph of the loudest moment |  |
+| 830-4.1.26.650.220 | 26:113 | nothing but a photograph |  |
+| 830-4.1.26.650.221 | 26:141 | like rounds through drywall |  |
+| 830-4.1.26.650.222 | 26:171 | like the beginning of a question |  |
+| 830-4.1.27.650.223 | 27:11 | like a car coming through an intersection |  |
+| 830-4.1.27.650.224 | 27:11 | a door somebody had left unlatched |  |
+| 830-4.1.27.650.225 | 27:25 | like marrow leaves a bone |  |
+| 830-4.1.27.650.226 | 27:25 | like iron filings |  |
+| 830-4.1.28.650.227 | 28:5 | cracked like gunshots |  |
+| 830-4.1.28.650.228 | 28:5 | like a dying star |  |
+| 830-4.1.28.650.229 | 28:13 | like a building falling |  |
+| 830-4.1.28.650.230 | 28:81 | like a falling building |  |
+| 830-4.1.28.650.231 | 28:99 | a man reading a report |  |
+| 830-4.1.28.650.232 | 28:129 | like a heartbeat |  |
+| 830-4.1.29.650.233 | 29:3 | like sails |  |
+| 830-4.1.29.650.234 | 29:13 | like men who had practiced |  |
+| 830-4.1.29.650.235 | 29:23 | on the deck of a boat |  |
+| 830-4.1.29.650.236 | 29:65 | like a palm coming down over a struck match |  |
+| 830-4.1.29.650.237 | 29:115 | like frames of film |  |
+| 830-4.1.29.650.238 | 29:181 | like a wall going past |  |
+| 830-4.1.30.650.239 | 30:47 | like a form with a box |  |
+| 830-4.1.30.650.240 | 30:117 | the one she used on cashiers |  |
+| 830-4.1.30.650.241 | 30:125 | scream like chicken little |  |
+| 830-4.1.30.650.242 | 30:193 | like something that intended to stay |  |
+| 830-4.1.30.650.243 | 30:269 | like a meteor strike |  |
+| 830-4.1.30.650.244 | 30:347 | like a floor rising to meet them |  |
+| 830-4.1.30.650.245 | 30:379 | like a switch |  |
+| 830-4.1.30.650.246 | 30:433 | as though something were still in there |  |
