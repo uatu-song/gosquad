@@ -1382,3 +1382,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-VICTOR, ARCS:CHR-RUTH; amends B-0463
+
+## 2026-12-30: Move 19: Jericho needs a plausible way of knowing about Eidolon (B-0468)
+
+**Joe, verbatim:** "What Jericho says Eidolon can do: here needs to be a plausible explanation for how he knows"
+
+**Ruled:** When Jericho tells Ruth what Eidolon can do, there needs to be a plausible explanation for how he knows.
+
+**Filed:** ARCS:CHR-JERICHO, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-19
