@@ -43,3 +43,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Filed:** ARCS:CHR-KAIN, REL:CHR-BELLATRIX+CHR-KAIN
 
 - IDEA 2026-12-29 (no row; Joe musing, not ruled): "I guess the unnamed woman can presumably and logically be Geneva." (the unnamed woman in the Book 1 epilogue / Kain's handler). Touches the 2026-09-02 ruling (she is "Not Bellatrix") and the 2026-09-07 ruling (she recurs in Book 2 as Kain's handler).
+
+## 2026-12-29: the unnamed woman (epilogue, Kain's handler) (B-0251)
+
+**Joe, verbatim:** "Well, I'm just saying for internal knowledge. She can remain unnamed."
+
+**Ruled:** For internal knowledge only: the unnamed woman can presumably and logically be Geneva. On the page she remains unnamed.
+
+**Filed:** ARCS:CHR-GENEVA, ARCS:CHR-KAIN
