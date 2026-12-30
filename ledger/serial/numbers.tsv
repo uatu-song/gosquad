@@ -152,6 +152,9 @@
 100	P17	detective		The detective who questions Ben
 100	P18	lawyer		The legal-aid lawyer
 100	P19	sorecop		The cop who complains about his overtime
+100	P20	armyfriend		Ben's old army friend who dispatches guards
+100	P21	clerk		The depot clerk behind the glass
+100	P22	spitwoman		The woman who spits at Ben's feet
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -435,6 +438,7 @@
 330	P7	visitorbadge		Ruth's CADENS visitor's badge
 330	P8	floorplan		The CADENS floor plan Tess reads from
 330	P9	receipts		Leah's week of till receipts
+330	P10	paycheque		Ben's cheque from Kain's foundation
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -488,6 +492,7 @@
 340	P2	genevashoes		Geneva's shoes
 340	P3	bourncollar		Bourn's collar and jacket
 340	P4	ahdiarobe		Ahdia's bathrobe and slippers
+340	P5	secjacket		The security outfit's jacket
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
@@ -636,6 +641,7 @@
 350	P12	kainpodium		Kain's podium at the rally
 350	P13	windrowshrine		The Windrow shrine
 350	P14	coffeetray		Leah's cardboard trays of coffee
+350	P15	jobboard		The depot's job board
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -723,6 +729,9 @@
 410	P11	runroofs		The rooftops of the squad's training runs
 410	P12	rallysquare		The square where Kain holds his rally
 410	P13	cornershop		The coffee shop near the convention center
+410	P14	boxgym		The boxing gym
+410	P15	kainevent		Kain's event, the outer ring
+410	P16	secdepot		The security outfit's depot
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -830,6 +839,7 @@
 530	2	triomf	ORG-TRIOMF	TRIOMF
 530	3	kainpac	ORG-KAIN-PAC THR-KAIN-PAC-DONATION	Kain's foundation
 530	P1	conclave	ORG-CONCLAVE	The Conclave
+530	P2	secoutfit		The private security outfit Kain's foundation hires
 540	1	tuckershow	ORG-CARL-TUCKER-TONIGHT THR-CARL-TUCKER-TONIGHT-MEDIA-NARRATIVE	Carl Tucker Tonight
 540	2	kainads		Harding Kain's TV ads
 550	1	mit		MIT
@@ -1064,6 +1074,7 @@
 710	P57	maskpowers		Kain asks for emergency powers against masks
 710	P58	earlywin		The squad is confident too early
 710	P59	leahprobe		Leah's investigation of the assassination
+710	P60	benmoney		Ben follows the money
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1779,3 +1790,9 @@
 920	P84	b_receipts		Event: Leah sorts a week of receipts and finds two cops who should have been on the hall
 920	P85	b_fourcoffee		Event: Two convention-detail cops buy coffee at Leah's instead of guarding the hall
 920	P86	b_leahplan		Event: Leah and Tess make a plan; Leah transfers to a shop near the convention center
+920	P87	b_boxgym		Event: Ben's army friend tells him his outfit covered the hall
+920	P88	b_hallbooked		Event: Kain's foundation books private security for the convention hall
+920	P89	b_outerring		Event: Ben works the outer ring at a Kain event
+920	P90	b_payday		Event: Ben reads the job board and gets the cheque from Kain's foundation
+920	P91	b_jacketwalk		Event: Ben walks home in the jacket and is spat at
+920	P92	b_cheque		Event: Ben shows the squad the jacket and the cheque; they are sure

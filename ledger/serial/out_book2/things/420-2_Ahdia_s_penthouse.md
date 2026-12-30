@@ -36,7 +36,7 @@ Beats and rulings, not finished pages.
 | 420-2.2.v00.610.003 | PROVISIONAL move 9 5 | Used | the edge of its roof |  |
 | 420-2.2.v00.610.004 | PROVISIONAL move 9 6 | Used | the face of the building |  |
 
-## PROPOSED beats, not ratified, not in any total (5)
+## PROPOSED beats, not ratified, not in any total (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -45,3 +45,5 @@ Beats and rulings, not finished pages.
 | 420-2.2.p00.610.003 | PROPOSED move 13 3 | Used | the roof |  |
 | 420-2.2.p00.610.004 | PROPOSED move 13 4 | Used | the roof |  |
 | 420-2.2.p00.610.005 | PROPOSED move 13 5 | Used | the roof |  |
+| 420-2.2.p00.610.006 | PROPOSED move 14 5 | Used | the roof |  |
+| 420-2.2.p00.610.007 | PROPOSED move 14 6 | Used | the roof |  |

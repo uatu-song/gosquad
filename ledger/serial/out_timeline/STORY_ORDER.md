@@ -9,7 +9,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 26 | 8 |  | 34 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  | 7 | 3 |  | 10 |
+| PROPOSED |  | 12 | 4 |  | 16 |
 | ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1306,6 +1306,13 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Part of it, off the page: Ben Bukowski, Director Harriet Bourn
 - Told: Book 2 convention 3 (Ben Bukowski, Director Harriet Bourn)
 
+## T5.1999
+
+**T5.1999.900~2000.010** Kain's foundation books private security for the convention hall (920-P88; somewhere between; PROPOSED)
+- Placed by: M14 3: two days before the speech, so the day before the march
+- Part of it, off the page: The private security outfit Kain's foundation hires
+- Told: Book 2 move 14 1 PROPOSED (Ben Bukowski, Ben's old army friend who dispatches guards); Book 2 move 14 3 PROPOSED (Ben Bukowski); Book 2 move 14 5 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+
 ## T5.2000 The day of the march and the night after it
 
 **T5.2000.005~2000.065** Geneva visits Isaiah Bennett's mother (920-P41; somewhere between)
@@ -1581,6 +1588,28 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2060.030** Leta marches with half the crowd; people cross the road (920-P83; before/after only; PROPOSED)
 - Placed by: M13 6 "the same hour"
 - Shown: Book 2 move 13 6 PROPOSED (Leta Owolowo, The people of Caledonia, The city's dogs)
+
+## T5.2070 Ben follows the money
+
+**T5.2070.010** Ben's army friend tells him his outfit covered the hall (920-P87; before/after only; PROPOSED)
+- Placed by: M14 1
+- Shown: Book 2 move 14 1 PROPOSED (Ben Bukowski, Ben's old army friend who dispatches guards)
+
+**T5.2070.020** Ben works the outer ring at a Kain event (920-P89; before/after only; PROPOSED)
+- Placed by: M14 2; he takes the job first
+- Shown: Book 2 move 14 2 PROPOSED (Ben Bukowski, Kain's private security at the rally)
+
+**T5.2070.030** Ben reads the job board and gets the cheque from Kain's foundation (920-P90; before/after only; PROPOSED)
+- Placed by: M14 3 "payday"
+- Shown: Book 2 move 14 3 PROPOSED (Ben Bukowski, The depot clerk behind the glass)
+
+**T5.2070.040** Ben walks home in the jacket and is spat at (920-P91; before/after only; PROPOSED)
+- Placed by: M14 4
+- Shown: Book 2 move 14 4 PROPOSED (Ben Bukowski, The woman who spits at Ben's feet)
+
+**T5.2070.050** Ben shows the squad the jacket and the cheque; they are sure (920-P92; before/after only; PROPOSED)
+- Placed by: M14 5 and 6
+- Shown: Book 2 move 14 5-6 PROPOSED (Ben Bukowski, Leah Turner, Tess Whitford, Ruth Carter, Victor Hernandez)
 
 ## T5.2900
 

@@ -60,11 +60,11 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.005 | B-0121 | Ruled | Tess's Book 2 storyline sets up the emotional loss of Leta's murder (Book 3), so her arc and Leta's are tied. It also fleshes out Police Chief Whitford. | Leta Owolowo, Chief John Whitford, THE POLICE, everything |
 | 100-19.2.r00.900.006 | B-0122 | Ruled | Tess's storyline and Korede's are tied through the policeman's ball; information about government corruption is uncovered through that undercover operation. | Korede Owolowo, The policeman's ball |
 | 100-19.2.r01.900.007 | B-0148 | Ruled | Tess is the one who pulls Korede out of the pile (and it does not much matter who). | Korede Owolowo, The kettle and the pile |
-| 100-19.2.r00.900.008 | B-0151, changed in part by B-0163 | Ruled | Placeholders accepted: move 6 Geneva shot; 9-10 Bourn comes to Ruth; 11 suspicion on Tess (and Jericho's seeming help); 3, 14, 16 Ben follows the money; 13-16 the investigations merge; 12, 15, 17 Ahdia appears to go quiet; 23 and 30 Tess gets what she came for, then pays. | Ruth Carter, Ahdia Bacchus, Ben Bukowski, Dr. Jericho, Director Harriet Bourn, Geneva Windrow, Suspicion falls on Tess |
+| 100-19.2.r00.900.008 | B-0151, changed in part by B-0163 | Ruled | Placeholders accepted: move 6 Geneva shot; 9-10 Bourn comes to Ruth; 11 suspicion on Tess (and Jericho's seeming help); 3, 14, 16 Ben follows the money; 13-16 the investigations merge; 12, 15, 17 Ahdia appears to go quiet; 23 and 30 Tess gets what she came for, then pays. | Ruth Carter, Ahdia Bacchus, Ben Bukowski, Dr. Jericho, Director Harriet Bourn, Geneva Windrow, Suspicion falls on Tess, Ben follows the money |
 | 100-19.2.r00.900.009 | B-0161 | Ruled | At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots. | Chief John Whitford, The Secretary of Defense, The policeman's ball |
 | 100-19.2.r00.900.010 | B-0166 | Ruled | At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone. | Ben Bukowski, Leah Turner, Isaiah Bennett, The policeman's ball, The mini sun |
 | 100-19.2.r00.900.011 | B-0194 | Ruled | Korede's last scene in Book 2 comes after he serves as Tess's date to the policeman's ball. | Korede Owolowo, The policeman's ball |
-| 100-19.2.r00.900.012 | B-0199 | Ruled | Ben's arc: follows the money; at move 16 his evidence lands and Kain turns it into 'conspiracy theory', discrediting him; at the merge (27 to 29) Tess's overheard line clicks for him. That is all that is needed from him, plus any fight scenes where it makes sense to include him. | Ben Bukowski, Harding Kain |
+| 100-19.2.r00.900.012 | B-0199 | Ruled | Ben's arc: follows the money; at move 16 his evidence lands and Kain turns it into 'conspiracy theory', discrediting him; at the merge (27 to 29) Tess's overheard line clicks for him. That is all that is needed from him, plus any fight scenes where it makes sense to include him. | Ben Bukowski, Harding Kain, Ben follows the money |
 | 100-19.2.r00.900.013 | B-0203 | Ruled | Move 19: Chief Whitford misses his daughter; she wants nothing to do with him. He calls or visits to invite her to the policeman's ball and she dismisses or ignores him, thinking that affects him. It doesn't. Refines B-0202. | Chief John Whitford, The policeman's ball |
 | 100-19.2.r00.900.014 | B-0204 | Ruled | Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious. | Korede Owolowo, Leta Owolowo, The policeman's ball |
 | 100-19.2.r00.900.015 | B-0215 | Ruled | Impulsiveness is not Tess's defining characteristic. Some of the impulsive, costly moves in Book 2 belong to Ruth. | Ruth Carter |
@@ -119,7 +119,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.v00.620.001 | PROVISIONAL move 11 4 | Knows | has heard all of it |  |
 | 100-19.2.v00.500.004 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | The Go Squad |
 
-## PROPOSED beats, not ratified, not in any total (9)
+## PROPOSED beats, not ratified, not in any total (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -132,3 +132,6 @@ Beats and rulings, not finished pages.
 | 100-19.2.p00.320.001 | PROPOSED move 13 5 | Parkour move | runs the line again, harder than anyone | Sprint or running line |
 | 100-19.2.p00.500.002 | PROPOSED move 13 5 | Relationship | it is her father they are happy about | Chief John Whitford |
 | 100-19.2.p00.600.002 | PROPOSED move 13 5 | Acts | does not celebrate, finishes the coffee, crushes the cup, runs the line again |  |
+| 100-19.2.p00.500.003 | PROPOSED move 14 6 | Relationship | her father pulled the police off | Chief John Whitford |
+| 100-19.2.p00.600.003 | PROPOSED move 14 6 | Acts | picks the jacket up, reads the back, folds it and puts it down neatly |  |
+| 100-19.2.p00.800.001 | PROPOSED move 14 6 | Theme | says nothing about it | Secrets and their cost |

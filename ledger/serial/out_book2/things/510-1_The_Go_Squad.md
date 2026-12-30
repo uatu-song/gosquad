@@ -38,7 +38,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b03.620.001 | debate 12 | Knows | nobody sees her go |  |
 | 510-1.2.b00.610.003 | convention 4 | Used |  |  |
 
-## Rulings (68)
+## Rulings (69)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -103,13 +103,14 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.059 | B-0365, changed in part by B-0366 | Ruled | Bourn approaches Ruth before move 10, herself and in person, at the Parkour Academy after the squad is done training. She makes the ask there; by move 10 Ruth is inside CADENS already knowing why. This replaces Ryu carrying the message, and Bourn's office conversation in move 10 moves to the Academy. | Director Harriet Bourn, Ruth Carter, The parkour school (the Academy), Parkour and freerunning, CADENS, Dr. Ryu Matsuda |
 | 510-1.2.r00.900.060 | B-0366 | Ruled | At the Academy Bourn does not reveal herself to the rest of the squad. She waits until they leave. Ruth lingers behind and goes into the office, and Bourn is waiting for her there. | Director Harriet Bourn, Ruth Carter, Firas Bacchus, The parkour school (the Academy) |
 | 510-1.2.r00.900.061 | B-0369, changed in part by B-0370, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | Ruth Carter, The parkour school (the Academy), Director Harriet Bourn, Geneva Windrow, Geneva's assassination, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
-| 510-1.2.r00.900.062 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.063 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.064 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.065 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.066 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.067 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.068 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r00.900.062 | B-0381 | Ruled | The night roof run at the end of move 11 does not need an ending. Leaving it open feels like the squad is continuing on. (Said in the reader thread; relayed by the coordinator.) |  |
+| 510-1.2.r00.900.063 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.064 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.065 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.066 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.067 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.068 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.069 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (22)
 
@@ -138,7 +139,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.v00.600.006 | PROVISIONAL move 11 6 | Acts | treat Tess no differently, the same gaps beside her, the same ribbing |  |
 | 510-1.2.v00.800.006 | PROVISIONAL move 11 6 | Theme | they do not treat Tess any differently | Team and chosen family |
 
-## PROPOSED beats, not ratified, not in any total (13)
+## PROPOSED beats, not ratified, not in any total (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -155,3 +156,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.p00.600.005 | PROPOSED move 13 3 | Acts | mid-drill, land one by one |  |
 | 510-1.2.p00.400.001 | PROPOSED move 13 4 | Speaks | put it together out loud, still moving |  |
 | 510-1.2.p00.620.001 | PROPOSED move 13 4 | Knows | the chief cleared the hall, took it back the morning after, is on first names with Kain |  |
+| 510-1.2.p00.610.001 | PROPOSED move 14 2 | Used | talked about as masks |  |
+| 510-1.2.p00.240.001 | PROPOSED move 14 5 | Mind | sure |  |
+| 510-1.2.p00.600.006 | PROPOSED move 14 5 | Acts | mid-drill |  |
+| 510-1.2.p00.620.002 | PROPOSED move 14 5 | Knows | Kain paid for the hall's security |  |

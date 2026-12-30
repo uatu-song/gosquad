@@ -76,7 +76,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
 
-## PROPOSED beats, not ratified, not in any total (25)
+## PROPOSED beats, not ratified, not in any total (27)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -105,3 +105,5 @@ Beats and rulings, not finished pages.
 | 100-21.2.p00.500.002 | PROPOSED move 13 3 | Relationship |  | Victor Hernandez |
 | 100-21.2.p00.600.007 | PROPOSED move 13 3 | Acts | hands the coffees round |  |
 | 100-21.2.p00.860.001 | PROPOSED move 13 3 | Makes a joke | He tipped. Liars don't tip | Deadpan and dry wit |
+| 100-21.2.p00.500.003 | PROPOSED move 14 5 | Relationship | she lets it go | Ben Bukowski |
+| 100-21.2.p00.600.008 | PROPOSED move 14 5 | Acts | hands him a coffee, does not say I told you so |  |

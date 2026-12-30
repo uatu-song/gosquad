@@ -9440,6 +9440,57 @@
 ]
 },
 {
+"code": "920-P88",
+"at": "T5.1999.900~2000.010",
+"how": "span",
+"title": "Kain's foundation books private security for the convention hall",
+"why": "M14 3: two days before the speech, so the day before the march",
+"by": [],
+"part": [
+"530-P2"
+],
+"seen": [
+{
+"k": "t",
+"b": 2,
+"c": "M14",
+"a": 1,
+"z": 1,
+"who": [
+"100-16",
+"100-P20"
+],
+"prop": "PROPOSED"
+},
+{
+"k": "t",
+"b": 2,
+"c": "M14",
+"a": 3,
+"z": 3,
+"who": [
+"100-16"
+],
+"prop": "PROPOSED"
+},
+{
+"k": "t",
+"b": 2,
+"c": "M14",
+"a": 5,
+"z": 5,
+"who": [
+"100-2",
+"100-16",
+"100-19",
+"100-21",
+"100-20"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
 "code": "920-P41",
 "at": "T5.2000.005~2000.065",
 "how": "span",
@@ -11265,6 +11316,124 @@
 ]
 },
 {
+"code": "920-P87",
+"at": "T5.2070.010",
+"how": "order",
+"title": "Ben's army friend tells him his outfit covered the hall",
+"why": "M14 1",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M14",
+"a": 1,
+"z": 1,
+"who": [
+"100-16",
+"100-P20"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P89",
+"at": "T5.2070.020",
+"how": "order",
+"title": "Ben works the outer ring at a Kain event",
+"why": "M14 2; he takes the job first",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M14",
+"a": 2,
+"z": 2,
+"who": [
+"100-16",
+"190-P11"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P90",
+"at": "T5.2070.030",
+"how": "order",
+"title": "Ben reads the job board and gets the cheque from Kain's foundation",
+"why": "M14 3 \"payday\"",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M14",
+"a": 3,
+"z": 3,
+"who": [
+"100-16",
+"100-P21"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P91",
+"at": "T5.2070.040",
+"how": "order",
+"title": "Ben walks home in the jacket and is spat at",
+"why": "M14 4",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M14",
+"a": 4,
+"z": 4,
+"who": [
+"100-16",
+"100-P22"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P92",
+"at": "T5.2070.050",
+"how": "order",
+"title": "Ben shows the squad the jacket and the cheque; they are sure",
+"why": "M14 5 and 6",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M14",
+"a": 5,
+"z": 6,
+"who": [
+"100-16",
+"100-21",
+"100-19",
+"100-2",
+"100-20"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
 "code": "920-P27",
 "at": "T5.2900.010",
 "how": "ruled",
@@ -11690,6 +11859,14 @@
 "The people Victor meets in holding",
 ""
 ],
+"100-P20": [
+"Ben's old army friend who dispatches guards",
+""
+],
+"530-P2": [
+"The private security outfit Kain's foundation hires",
+""
+],
 "100-P19": [
 "The cop who complains about his overtime",
 ""
@@ -11772,6 +11949,14 @@
 ],
 "190-9": [
 "The people of Caledonia",
+""
+],
+"100-P21": [
+"The depot clerk behind the glass",
+""
+],
+"100-P22": [
+"The woman who spits at Ben's feet",
 ""
 ]
 }

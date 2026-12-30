@@ -25,10 +25,12 @@ Beats and rulings, not finished pages.
 | 810-4.2.v00.800.003 | PROVISIONAL move 9 9 | Theme | cannot ask her own floor | Director Harriet Bourn |
 | 810-4.2.v00.800.004 | PROVISIONAL move 10 3a | Theme | they think they are being sneaky | Ruth Carter, Tess Whitford |
 
-## PROPOSED beats, not ratified, not in any total (3)
+## PROPOSED beats, not ratified, not in any total (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-4.2.p00.800.001 | PROPOSED move 12 1 | Theme | nobody remarks on the wet slipper | Ahdia Bacchus |
 | 810-4.2.p00.800.002 | PROPOSED move 12 6 | Theme | alone with it | Ahdia Bacchus |
 | 810-4.2.p00.800.003 | PROPOSED move 13 1a | Theme | says the same soft thing to each of them | Leah Turner |
+| 810-4.2.p00.800.004 | PROPOSED move 14 2 | Theme | walks a post with the men who chased him | Ben Bukowski |
+| 810-4.2.p00.800.005 | PROPOSED move 14 6 | Theme | says nothing about it | Tess Whitford |

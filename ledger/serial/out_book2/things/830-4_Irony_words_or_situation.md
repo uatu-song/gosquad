@@ -41,7 +41,7 @@ Beats and rulings, not finished pages.
 | 830-4.2.v00.650.008 | PROVISIONAL move 10 4 | Occurs | Kain, praising the chief by first name |  |
 | 830-4.2.v00.650.009 | PROVISIONAL move 11 2 | Occurs | He treats it as a lovely problem |  |
 
-## PROPOSED beats, not ratified, not in any total (7)
+## PROPOSED beats, not ratified, not in any total (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -52,3 +52,7 @@ Beats and rulings, not finished pages.
 | 830-4.2.p00.650.005 | PROPOSED move 13 4 | Occurs | nobody asks for one |  |
 | 830-4.2.p00.650.006 | PROPOSED move 13 5 | Occurs | It is her father they are happy about |  |
 | 830-4.2.p00.650.007 | PROPOSED move 13 6 | Occurs | half the crowd she had last week |  |
+| 830-4.2.p00.650.008 | PROPOSED move 14 2 | Occurs | the same men who chased the squad across the roofs |  |
+| 830-4.2.p00.650.009 | PROPOSED move 14 4 | Occurs | A woman sees the name on his back and spits at his feet |  |
+| 830-4.2.p00.650.010 | PROPOSED move 14 5 | Occurs | they are sure |  |
+| 830-4.2.p00.650.011 | PROPOSED move 14 6 | Occurs | which is worse than throwing it |  |

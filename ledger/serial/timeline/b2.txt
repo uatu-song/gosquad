@@ -60,6 +60,11 @@ e b_bail 2000.080~2010.040 span | Leah bails Victor out; they walk a block holdi
 day 2010 order | The convention day | C 1 "The next day"
 e b_morninglift 2010.010 order | Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift | R 7: night goes to morning
  s R:7-9 =ahdia,ryu
+e b_hallbooked 1999.900~2000.010 span | Kain's foundation books private security for the convention hall | M14 3: two days before the speech, so the day before the march
+ w secoutfit
+ t M14:1-1 =ben,armyfriend
+ t M14:3-3 =ben
+ t M14:5-5 =ruth,ben,tess,leah,victor
 e b_shiftswap 2010.020~2010.050 span | The chief's office swaps a police shift off the convention hall | M13 1b "that afternoon", the day of the speech
  w sorecop
  t M13:1b-1b =leah
@@ -177,6 +182,17 @@ e b_earlywin 2060.030 order | The squad puts it together and thinks it has the c
  s M13:3-5 +ruth,tess,leah,ben,victor
 e b_halfcrowd 2060.030 order | Leta marches with half the crowd; people cross the road | M13 6 "the same hour"
  s M13:6-6
+day 2070 order | Ben follows the money | after M13; the days are not stated
+e b_boxgym 2070.010 order | Ben's army friend tells him his outfit covered the hall | M14 1
+ s M14:1-1
+e b_outerring 2070.020 order | Ben works the outer ring at a Kain event | M14 2; he takes the job first
+ s M14:2-2
+e b_payday 2070.030 order | Ben reads the job board and gets the cheque from Kain's foundation | M14 3 "payday"
+ s M14:3-3
+e b_jacketwalk 2070.040 order | Ben walks home in the jacket and is spat at | M14 4
+ s M14:4-4
+e b_cheque 2070.050 order | Ben shows the squad the jacket and the cheque; they are sure | M14 5 and 6
+ s M14:5-6 +ruth,tess,leah,ben,victor
 
 + v_firasdies
  m R:1-1

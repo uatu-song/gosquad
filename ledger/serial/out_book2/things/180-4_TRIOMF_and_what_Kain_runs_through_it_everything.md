@@ -30,3 +30,9 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 180-4.2.v00.120.001 | PROVISIONAL move 10 4 | In this class |  | Whitford is on Kain's payroll |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 180-4.2.p00.120.001 | PROPOSED move 14 3 | In this class |  | Kain's foundation |

@@ -72,7 +72,7 @@ Beats and rulings, not finished pages.
 | 180-1.2.v00.120.002 | PROVISIONAL move 10 5 | In this class |  | Chief John Whitford |
 | 180-1.2.v00.120.003 | PROVISIONAL move 11 7 | In this class |  | Chief John Whitford |
 
-## PROPOSED beats, not ratified, not in any total (4)
+## PROPOSED beats, not ratified, not in any total (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -80,3 +80,4 @@ Beats and rulings, not finished pages.
 | 180-1.2.p00.120.002 | PROPOSED move 13 1b | In this class |  | Chief John Whitford |
 | 180-1.2.p00.120.003 | PROPOSED move 13 4 | In this class |  | Chief John Whitford |
 | 180-1.2.p00.120.004 | PROPOSED move 13 5 | In this class |  | Chief John Whitford |
+| 180-1.2.p00.120.005 | PROPOSED move 14 6 | In this class |  | Chief John Whitford |

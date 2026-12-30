@@ -25,7 +25,7 @@ Beats and rulings, not finished pages.
 | 100-23.2.r00.900.009 | B-0183 | Ruled | The Kains seen in public are avatar clones. The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain: Kain-prime, the source. | Kain has copies of himself, Ruth Carter |
 | 100-23.2.r00.900.010 | B-0184 | Ruled | Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon. | Ruth Carter, The Go Squad, Kain has copies of himself, Eidolon |
 | 100-23.2.r00.900.011 | B-0185, changed in part by B-0221 | Ruled | Placeholder for 31 to 35: the squad sets a trap to eliminate Eidolon on a plan Jericho helps with (31); the mob, turned on the Go Squad, wrecks it (33); a line opens to the real Kain (34); Ruth takes it (35). To the reader the failure is not Jericho's intention or fault. | Dr. Jericho, Ruth Carter, The Go Squad, Eidolon |
-| 100-23.2.r00.900.012 | B-0199 | Ruled | Ben's arc: follows the money; at move 16 his evidence lands and Kain turns it into 'conspiracy theory', discrediting him; at the merge (27 to 29) Tess's overheard line clicks for him. That is all that is needed from him, plus any fight scenes where it makes sense to include him. | Ben Bukowski, Tess Whitford |
+| 100-23.2.r00.900.012 | B-0199 | Ruled | Ben's arc: follows the money; at move 16 his evidence lands and Kain turns it into 'conspiracy theory', discrediting him; at the merge (27 to 29) Tess's overheard line clicks for him. That is all that is needed from him, plus any fight scenes where it makes sense to include him. | Ben Bukowski, Tess Whitford, Ben follows the money |
 | 100-23.2.r00.900.013 | B-0211 | Ruled | The conspiracy (Jericho, the Kains, SecDef, Whitford and the rest) is named for planning only. The narrative does not reveal the machinations; it shows the blindness of the characters being put through them. | Dr. Jericho, Chief John Whitford, The Secretary of Defense |
 | 100-23.2.r00.900.014 | B-0217 | Ruled | Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating. | Ahdia Bacchus, Kain has copies of himself, Ahdia tries to take Kain and gets a decoy, Kain suddenly escalates, Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island |
 | 100-23.2.r00.900.015 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Ruth Carter, Dr. Jericho, Leta Owolowo, Eidolon |
@@ -59,7 +59,7 @@ Beats and rulings, not finished pages.
 | 100-23.2.v00.400.002 | PROVISIONAL move 10 4 | Speaks | praises the chief by first name |  |
 | 100-23.2.v00.500.001 | PROVISIONAL move 10 4 | Relationship | first name | Chief John Whitford |
 
-## PROPOSED beats, not ratified, not in any total (11)
+## PROPOSED beats, not ratified, not in any total (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -74,3 +74,6 @@ Beats and rulings, not finished pages.
 | 100-23.2.p00.610.001 | PROPOSED move 12 6 | Used | on the screen |  |
 | 100-23.2.p00.500.002 | PROPOSED move 13 4 | Relationship | first names | Chief John Whitford |
 | 100-23.2.p00.610.002 | PROPOSED move 13 4 | Used |  |  |
+| 100-23.2.p00.610.003 | PROPOSED move 14 3 | Used | his foundation |  |
+| 100-23.2.p00.610.004 | PROPOSED move 14 5 | Used |  |  |
+| 100-23.2.p00.610.005 | PROPOSED move 14 6 | Used | paid for what replaced them |  |

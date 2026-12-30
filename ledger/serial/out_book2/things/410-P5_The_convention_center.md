@@ -25,7 +25,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 410-P5.2.v00.610.001 | PROVISIONAL move 10 4 | Used |  |  |
 
-## PROPOSED beats, not ratified, not in any total (4)
+## PROPOSED beats, not ratified, not in any total (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -33,3 +33,4 @@ Beats and rulings, not finished pages.
 | 410-P5.2.p00.610.002 | PROPOSED move 13 1 | Used | the hall, taped off |  |
 | 410-P5.2.p00.610.003 | PROPOSED move 13 1a | Used |  |  |
 | 410-P5.2.p00.610.004 | PROPOSED move 13 1b | Used | the loading dock |  |
+| 410-P5.2.p00.610.005 | PROPOSED move 14 3 | Used | on the board, booked two days before the speech |  |

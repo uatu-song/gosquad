@@ -63,11 +63,11 @@ Beats and rulings, not finished pages.
 | 100-16.2.r00.900.002 | B-0061 | Ruled | Ben can have binoculars or a scope on its own (no gun attached). Otherwise he carries nothing in the field as Night Knight. |  |
 | 100-16.2.r00.900.003 | B-0083, changed in part by B-0209 | Ruled | Move 3 (Nc3, the b1 knight) is someone taking up a position behind the marchers and watching over them: Ben up high with binoculars (Leah possibly the same idea at street level). | Leah Turner, The marchers |
 | 100-16.2.r00.900.004 | B-0115 | Ruled | Ben's Book 2 storyline is the investigation of Geneva's assassination, through his own connections and methods. It leads him into situations where his political convictions are challenged. | Geneva Windrow, Geneva's assassination |
-| 100-16.2.r00.900.005 | B-0116 | Ruled | Ben's part of the assassination investigation is following the money; the draft's direction for him tracks. | Geneva's assassination |
-| 100-16.2.r00.900.006 | B-0151, changed in part by B-0163 | Ruled | Placeholders accepted: move 6 Geneva shot; 9-10 Bourn comes to Ruth; 11 suspicion on Tess (and Jericho's seeming help); 3, 14, 16 Ben follows the money; 13-16 the investigations merge; 12, 15, 17 Ahdia appears to go quiet; 23 and 30 Tess gets what she came for, then pays. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Dr. Jericho, Director Harriet Bourn, Geneva Windrow, Suspicion falls on Tess |
+| 100-16.2.r00.900.005 | B-0116 | Ruled | Ben's part of the assassination investigation is following the money; the draft's direction for him tracks. | Geneva's assassination, Ben follows the money |
+| 100-16.2.r00.900.006 | B-0151, changed in part by B-0163 | Ruled | Placeholders accepted: move 6 Geneva shot; 9-10 Bourn comes to Ruth; 11 suspicion on Tess (and Jericho's seeming help); 3, 14, 16 Ben follows the money; 13-16 the investigations merge; 12, 15, 17 Ahdia appears to go quiet; 23 and 30 Tess gets what she came for, then pays. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Dr. Jericho, Director Harriet Bourn, Geneva Windrow, Suspicion falls on Tess, Ben follows the money |
 | 100-16.2.r00.900.007 | B-0166 | Ruled | At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone. | Tess Whitford, Leah Turner, Isaiah Bennett, The policeman's ball, The mini sun |
-| 100-16.2.r00.900.008 | B-0198 | Ruled | No one 'finds' Eidolon as a discovery scene, least of all Ben, who is just following the money. It is Jericho who shares the entity's name and what is known about it. | Dr. Jericho, Eidolon |
-| 100-16.2.r00.900.009 | B-0199 | Ruled | Ben's arc: follows the money; at move 16 his evidence lands and Kain turns it into 'conspiracy theory', discrediting him; at the merge (27 to 29) Tess's overheard line clicks for him. That is all that is needed from him, plus any fight scenes where it makes sense to include him. | Tess Whitford, Harding Kain |
+| 100-16.2.r00.900.008 | B-0198 | Ruled | No one 'finds' Eidolon as a discovery scene, least of all Ben, who is just following the money. It is Jericho who shares the entity's name and what is known about it. | Dr. Jericho, Eidolon, Ben follows the money |
+| 100-16.2.r00.900.009 | B-0199 | Ruled | Ben's arc: follows the money; at move 16 his evidence lands and Kain turns it into 'conspiracy theory', discrediting him; at the merge (27 to 29) Tess's overheard line clicks for him. That is all that is needed from him, plus any fight scenes where it makes sense to include him. | Tess Whitford, Harding Kain, Ben follows the money |
 | 100-16.2.r03.900.010 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding |
 | 100-16.2.r03.900.011 | B-0297, changed in part by B-0303 | Ruled | In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?' | Tess Whitford, Harding Kain, Ahdia Bacchus, The black hole and what escapes it, THE POLICE, everything, The squad's debate after the march, The Book 1 recap joke |
 | 100-16.2.r03.900.012 | B-0298, changed in part by B-0300 | Ruled | Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk. | THE POLICE, everything, Officer Webb, Isaiah Bennett, The squad's debate after the march, Webb's killing of Isaiah Bennett |
@@ -106,7 +106,7 @@ Beats and rulings, not finished pages.
 | 100-16.2.v00.800.002 | PROVISIONAL move 9 6b | Theme | the two who disagree loudest move as one thing | Victor Hernandez, Team and chosen family |
 | 100-16.2.v00.860.001 | PROVISIONAL move 9 6b | Makes a joke | a good way to break an ankle before anybody needs them | Deadpan and dry wit |
 
-## PROPOSED beats, not ratified, not in any total (5)
+## PROPOSED beats, not ratified, not in any total (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -115,3 +115,21 @@ Beats and rulings, not finished pages.
 | 100-16.2.p00.230.001 | PROPOSED move 13 3 | Body | catching his breath |  |
 | 100-16.2.p00.400.002 | PROPOSED move 13 3 | Speaks | "That's a man complaining about overtime." |  |
 | 100-16.2.p00.860.002 | PROPOSED move 13 3 | Makes a joke | That's a man complaining about overtime | Deadpan and dry wit |
+| 100-16.2.p00.400.003 | PROPOSED move 14 1 | Speaks | asks who covered the hall when the police shift got pulled |  |
+| 100-16.2.p00.400.004 | PROPOSED move 14 1 | Speaks | "Who pays double?" |  |
+| 100-16.2.p00.500.001 | PROPOSED move 14 1 | Relationship | old army friends | Ben's old army friend who dispatches guards |
+| 100-16.2.p00.600.001 | PROPOSED move 14 1 | Acts | holds pads for an old army friend |  |
+| 100-16.2.p00.620.001 | PROPOSED move 14 1 | Knows | the outfit covered the hall |  |
+| 100-16.2.p00.220.001 | PROPOSED move 14 2 | Wears | the outfit's jacket |  |
+| 100-16.2.p00.400.005 | PROPOSED move 14 2 | Speaks | "Catch any?" |  |
+| 100-16.2.p00.600.002 | PROPOSED move 14 2 | Acts | takes the job, walks a perimeter |  |
+| 100-16.2.p00.800.001 | PROPOSED move 14 2 | Theme | walks a post with the men who chased him | Secrets and their cost |
+| 100-16.2.p00.860.003 | PROPOSED move 14 2 | Makes a joke | Catch any | Deadpan and dry wit |
+| 100-16.2.p00.600.003 | PROPOSED move 14 3 | Acts | reads the job board while the line shuffles forward |  |
+| 100-16.2.p00.620.002 | PROPOSED move 14 3 | Knows | Kain's foundation booked and paid for the hall |  |
+| 100-16.2.p00.220.002 | PROPOSED move 14 4 | Wears | the jacket |  |
+| 100-16.2.p00.600.004 | PROPOSED move 14 4 | Acts | walks home in the jacket and does not take it off |  |
+| 100-16.2.p00.800.002 | PROPOSED move 14 4 | Theme | past the shrine in the wrong jacket | Grief and how to carry it |
+| 100-16.2.p00.400.006 | PROPOSED move 14 5 | Speaks | "Booked two days before. Paid by Kain." |  |
+| 100-16.2.p00.500.002 | PROPOSED move 14 5 | Relationship | she lets it go | Leah Turner |
+| 100-16.2.p00.600.005 | PROPOSED move 14 5 | Acts | lands, drops the jacket on the deck with the cheque on top |  |

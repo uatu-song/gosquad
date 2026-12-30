@@ -263,3 +263,99 @@ code	thing	concept	source	what	with	story time	tells of
 810-P1.2.p00.800.001	Fear response: fight, flight or freeze as fuel	Theme	PROPOSED move 13 6	avoid the march	The people of Caledonia	T5.2060.030	
 100-P2.2.p00.800.001	Leta Owolowo	Theme	PROPOSED move 13 6	still marching with half the crowd	Ordinary people choosing to act	T5.2060.030	
 810-1.2.p00.800.001	Ordinary people choosing to act	Theme	PROPOSED move 13 6	still marching with half the crowd	Leta Owolowo	T5.2060.030	
+100-P20.2.p00.200.001	Ben's old army friend who dispatches guards	Fact	PROPOSED move 14 1	dispatches for a private security outfit, an old army friend of Ben's		T5.2070.010	T5.1999.900~2000.010 (920-P88)
+100-16.2.p00.400.003	Ben Bukowski	Speaks	PROPOSED move 14 1	asks who covered the hall when the police shift got pulled		T5.2070.010	T5.1999.900~2000.010 (920-P88)
+100-P20.2.p00.400.001	Ben's old army friend who dispatches guards	Speaks	PROPOSED move 14 1	"We did. Two days' notice. Double time.", then offers him a job		T5.2070.010	T5.1999.900~2000.010 (920-P88)
+100-16.2.p00.400.004	Ben Bukowski	Speaks	PROPOSED move 14 1	"Who pays double?"		T5.2070.010	T5.1999.900~2000.010 (920-P88)
+100-16.2.p00.500.001	Ben Bukowski	Relationship	PROPOSED move 14 1	old army friends	Ben's old army friend who dispatches guards	T5.2070.010	T5.1999.900~2000.010 (920-P88)
+100-P20.2.p00.500.001	Ben's old army friend who dispatches guards	Relationship	PROPOSED move 14 1	old army friends	Ben Bukowski	T5.2070.010	T5.1999.900~2000.010 (920-P88)
+100-16.2.p00.600.001	Ben Bukowski	Acts	PROPOSED move 14 1	holds pads for an old army friend		T5.2070.010	T5.1999.900~2000.010 (920-P88)
+100-P20.2.p00.600.001	Ben's old army friend who dispatches guards	Acts	PROPOSED move 14 1	hits the pads		T5.2070.010	T5.1999.900~2000.010 (920-P88)
+410-P14.2.p00.610.001	The boxing gym	Used	PROPOSED move 14 1			T5.2070.010	T5.1999.900~2000.010 (920-P88)
+530-P2.2.p00.610.001	The private security outfit Kain's foundation hires	Used	PROPOSED move 14 1			T5.2070.010	T5.1999.900~2000.010 (920-P88)
+720-P16.2.p00.610.003	The chief's office swapped the police shift off the hall	Used	PROPOSED move 14 1			T5.2070.010	T5.1999.900~2000.010 (920-P88)
+710-P8.2.p00.610.001	The convention and Geneva's speech	Used	PROPOSED move 14 1			T5.2070.010	T5.1999.900~2000.010 (920-P88)
+100-16.2.p00.620.001	Ben Bukowski	Knows	PROPOSED move 14 1	the outfit covered the hall		T5.2070.010	T5.1999.900~2000.010 (920-P88)
+710-P60.2.p00.630.001	Ben follows the money	Setup planted	PROPOSED move 14 1			T5.2070.010	T5.1999.900~2000.010 (920-P88)
+920-P87.2.p00.650.001	Event: Ben's army friend tells him his outfit covered the hall	Occurs	PROPOSED move 14 1		Ben Bukowski, Ben's old army friend who dispatches guards	T5.2070.010	T5.1999.900~2000.010 (920-P88)
+920-P88.2.p00.660.001	Event: Kain's foundation books private security for the convention hall	Told of	PROPOSED move 14 1		Ben Bukowski, Ben's old army friend who dispatches guards	T5.2070.010	T5.1999.900~2000.010 (920-P88)
+910-1.2.p00.700.007	The story clock	Time	PROPOSED move 14 1	two days' notice		T5.2070.010	T5.1999.900~2000.010 (920-P88)
+100-16.2.p00.220.001	Ben Bukowski	Wears	PROPOSED move 14 2	the outfit's jacket		T5.2070.020	
+340-P5.2.p00.220.001	The security outfit's jacket	Wears	PROPOSED move 14 2			T5.2070.020	
+190-P11.2.p00.240.001	Kain's private security at the rally	Mind	PROPOSED move 14 2	annoyed		T5.2070.020	
+190-P11.2.p00.400.001	Kain's private security at the rally	Speaks	PROPOSED move 14 2	still annoyed about the masks on the cornices, "Not yet."		T5.2070.020	
+100-16.2.p00.400.005	Ben Bukowski	Speaks	PROPOSED move 14 2	"Catch any?"		T5.2070.020	
+100-16.2.p00.600.002	Ben Bukowski	Acts	PROPOSED move 14 2	takes the job, walks a perimeter		T5.2070.020	
+190-P11.2.p00.600.003	Kain's private security at the rally	Acts	PROPOSED move 14 2	walk the same post, the men who chased the squad		T5.2070.020	
+410-P15.2.p00.610.001	Kain's event, the outer ring	Used	PROPOSED move 14 2	the outer ring		T5.2070.020	
+530-P2.2.p00.610.002	The private security outfit Kain's foundation hires	Used	PROPOSED move 14 2			T5.2070.020	
+510-1.2.p00.610.001	The Go Squad	Used	PROPOSED move 14 2	talked about as masks		T5.2070.020	
+710-P60.2.p00.610.001	Ben follows the money	Used	PROPOSED move 14 2			T5.2070.020	
+830-4.2.p00.650.008	Irony (words or situation)	Occurs	PROPOSED move 14 2	the same men who chased the squad across the roofs		T5.2070.020	
+820-12.2.p00.650.005	Deadpan and dry wit	Occurs	PROPOSED move 14 2	Catch any	Ben Bukowski	T5.2070.020	
+820-1.2.p00.650.005	All jokes	Occurs	PROPOSED move 14 2	Catch any (Deadpan and dry wit)	Ben Bukowski	T5.2070.020	
+920-P89.2.p00.650.001	Event: Ben works the outer ring at a Kain event	Occurs	PROPOSED move 14 2		Ben Bukowski, Kain's private security at the rally	T5.2070.020	
+100-16.2.p00.800.001	Ben Bukowski	Theme	PROPOSED move 14 2	walks a post with the men who chased him	Secrets and their cost	T5.2070.020	
+810-4.2.p00.800.004	Secrets and their cost	Theme	PROPOSED move 14 2	walks a post with the men who chased him	Ben Bukowski	T5.2070.020	
+100-16.2.p00.860.003	Ben Bukowski	Makes a joke	PROPOSED move 14 2	Catch any	Deadpan and dry wit	T5.2070.020	
+180-4.2.p00.120.001	TRIOMF and what Kain runs through it, everything	In this class	PROPOSED move 14 3		Kain's foundation	T5.2070.030	T5.1999.900~2000.010 (920-P88)
+100-16.2.p00.600.003	Ben Bukowski	Acts	PROPOSED move 14 3	reads the job board while the line shuffles forward		T5.2070.030	T5.1999.900~2000.010 (920-P88)
+100-P21.2.p00.600.001	The depot clerk behind the glass	Acts	PROPOSED move 14 3	slides him the cheque		T5.2070.030	T5.1999.900~2000.010 (920-P88)
+410-P16.2.p00.610.001	The security outfit's depot	Used	PROPOSED move 14 3			T5.2070.030	T5.1999.900~2000.010 (920-P88)
+350-P15.2.p00.610.001	The depot's job board	Used	PROPOSED move 14 3	dates down one side, clients down the other		T5.2070.030	T5.1999.900~2000.010 (920-P88)
+410-P5.2.p00.610.005	The convention center	Used	PROPOSED move 14 3	on the board, booked two days before the speech		T5.2070.030	T5.1999.900~2000.010 (920-P88)
+530-3.2.p00.610.001	Kain's foundation	Used	PROPOSED move 14 3	the client, and the name on the cheque		T5.2070.030	T5.1999.900~2000.010 (920-P88)
+330-P10.2.p00.610.001	Ben's cheque from Kain's foundation	Used	PROPOSED move 14 3			T5.2070.030	T5.1999.900~2000.010 (920-P88)
+530-P2.2.p00.610.003	The private security outfit Kain's foundation hires	Used	PROPOSED move 14 3			T5.2070.030	T5.1999.900~2000.010 (920-P88)
+710-P60.2.p00.610.002	Ben follows the money	Used	PROPOSED move 14 3			T5.2070.030	T5.1999.900~2000.010 (920-P88)
+100-23.2.p00.610.003	Harding Kain	Used	PROPOSED move 14 3	his foundation		T5.2070.030	T5.1999.900~2000.010 (920-P88)
+100-16.2.p00.620.002	Ben Bukowski	Knows	PROPOSED move 14 3	Kain's foundation booked and paid for the hall		T5.2070.030	T5.1999.900~2000.010 (920-P88)
+920-P90.2.p00.650.001	Event: Ben reads the job board and gets the cheque from Kain's foundation	Occurs	PROPOSED move 14 3		Ben Bukowski, The depot clerk behind the glass	T5.2070.030	T5.1999.900~2000.010 (920-P88)
+920-P88.2.p00.660.002	Event: Kain's foundation books private security for the convention hall	Told of	PROPOSED move 14 3		Ben Bukowski	T5.2070.030	T5.1999.900~2000.010 (920-P88)
+910-1.2.p00.700.008	The story clock	Time	PROPOSED move 14 3	payday		T5.2070.030	T5.1999.900~2000.010 (920-P88)
+910-1.2.p00.700.009	The story clock	Time	PROPOSED move 14 3	two days before the speech		T5.2070.030	T5.1999.900~2000.010 (920-P88)
+340-P5.2.p00.220.002	The security outfit's jacket	Wears	PROPOSED move 14 4			T5.2070.040	
+100-16.2.p00.220.002	Ben Bukowski	Wears	PROPOSED move 14 4	the jacket		T5.2070.040	
+100-16.2.p00.600.004	Ben Bukowski	Acts	PROPOSED move 14 4	walks home in the jacket and does not take it off		T5.2070.040	
+100-P22.2.p00.600.001	The woman who spits at Ben's feet	Acts	PROPOSED move 14 4	sees the name on his back and spits at his feet		T5.2070.040	
+350-P13.2.p00.610.002	The Windrow shrine	Used	PROPOSED move 14 4			T5.2070.040	
+190-P10.2.p00.610.002	The people of Caledonia crying over Geneva's death	Used	PROPOSED move 14 4	the people at the shrine		T5.2070.040	
+410-1.2.p00.610.002	Caledonia	Used	PROPOSED move 14 4			T5.2070.040	
+710-P60.2.p00.610.003	Ben follows the money	Used	PROPOSED move 14 4			T5.2070.040	
+830-4.2.p00.650.009	Irony (words or situation)	Occurs	PROPOSED move 14 4	A woman sees the name on his back and spits at his feet		T5.2070.040	
+920-P91.2.p00.650.001	Event: Ben walks home in the jacket and is spat at	Occurs	PROPOSED move 14 4		Ben Bukowski, The woman who spits at Ben's feet	T5.2070.040	
+100-16.2.p00.800.002	Ben Bukowski	Theme	PROPOSED move 14 4	past the shrine in the wrong jacket	Grief and how to carry it	T5.2070.040	
+810-11.2.p00.800.002	Grief and how to carry it	Theme	PROPOSED move 14 4	past the shrine in the wrong jacket	Ben Bukowski	T5.2070.040	
+510-1.2.p00.240.001	The Go Squad	Mind	PROPOSED move 14 5	sure		T5.2070.050	T5.1999.900~2000.010 (920-P88)
+100-16.2.p00.400.006	Ben Bukowski	Speaks	PROPOSED move 14 5	"Booked two days before. Paid by Kain."		T5.2070.050	T5.1999.900~2000.010 (920-P88)
+100-16.2.p00.500.002	Ben Bukowski	Relationship	PROPOSED move 14 5	she lets it go	Leah Turner	T5.2070.050	T5.1999.900~2000.010 (920-P88)
+100-21.2.p00.500.003	Leah Turner	Relationship	PROPOSED move 14 5	she lets it go	Ben Bukowski	T5.2070.050	T5.1999.900~2000.010 (920-P88)
+510-1.2.p00.600.006	The Go Squad	Acts	PROPOSED move 14 5	mid-drill		T5.2070.050	T5.1999.900~2000.010 (920-P88)
+100-16.2.p00.600.005	Ben Bukowski	Acts	PROPOSED move 14 5	lands, drops the jacket on the deck with the cheque on top		T5.2070.050	T5.1999.900~2000.010 (920-P88)
+100-21.2.p00.600.008	Leah Turner	Acts	PROPOSED move 14 5	hands him a coffee, does not say I told you so		T5.2070.050	T5.1999.900~2000.010 (920-P88)
+420-2.2.p00.610.006	Ahdia's penthouse	Used	PROPOSED move 14 5	the roof		T5.2070.050	T5.1999.900~2000.010 (920-P88)
+710-P50.2.p00.610.004	The squad trains without the battle suits	Used	PROPOSED move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
+340-P5.2.p00.610.001	The security outfit's jacket	Used	PROPOSED move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
+330-P10.2.p00.610.002	Ben's cheque from Kain's foundation	Used	PROPOSED move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
+710-P60.2.p00.610.004	Ben follows the money	Used	PROPOSED move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
+710-P58.2.p00.610.002	The squad is confident too early	Used	PROPOSED move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
+100-23.2.p00.610.004	Harding Kain	Used	PROPOSED move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
+710-P59.2.p00.610.005	Leah's investigation of the assassination	Used	PROPOSED move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
+510-1.2.p00.620.002	The Go Squad	Knows	PROPOSED move 14 5	Kain paid for the hall's security		T5.2070.050	T5.1999.900~2000.010 (920-P88)
+830-13.2.p00.650.001	Callback to an earlier page	Occurs	PROPOSED move 14 5	Leah does not say I told you so		T5.2070.050	T5.1999.900~2000.010 (920-P88)
+830-4.2.p00.650.010	Irony (words or situation)	Occurs	PROPOSED move 14 5	they are sure		T5.2070.050	T5.1999.900~2000.010 (920-P88)
+920-P92.2.p00.650.001	Event: Ben shows the squad the jacket and the cheque; they are sure	Occurs	PROPOSED move 14 5	5 to 6	Ben Bukowski, Leah Turner, Tess Whitford, Ruth Carter, Victor Hernandez	T5.2070.050	T5.1999.900~2000.010 (920-P88)
+920-P88.2.p00.660.003	Event: Kain's foundation books private security for the convention hall	Told of	PROPOSED move 14 5		Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez	T5.2070.050	T5.1999.900~2000.010 (920-P88)
+180-1.2.p00.120.005	THE POLICE, everything	In this class	PROPOSED move 14 6		Chief John Whitford	T5.2070.050	
+100-19.2.p00.500.003	Tess Whitford	Relationship	PROPOSED move 14 6	her father pulled the police off	Chief John Whitford	T5.2070.050	
+100-32.2.p00.500.004	Chief John Whitford	Relationship	PROPOSED move 14 6	her father pulled the police off	Tess Whitford	T5.2070.050	
+100-19.2.p00.600.003	Tess Whitford	Acts	PROPOSED move 14 6	picks the jacket up, reads the back, folds it and puts it down neatly		T5.2070.050	
+340-P5.2.p00.610.002	The security outfit's jacket	Used	PROPOSED move 14 6			T5.2070.050	
+720-9.2.p00.610.002	Tess is the Police Chief's daughter	Used	PROPOSED move 14 6			T5.2070.050	
+720-P16.2.p00.610.004	The chief's office swapped the police shift off the hall	Used	PROPOSED move 14 6			T5.2070.050	
+100-23.2.p00.610.005	Harding Kain	Used	PROPOSED move 14 6	paid for what replaced them		T5.2070.050	
+420-2.2.p00.610.007	Ahdia's penthouse	Used	PROPOSED move 14 6	the roof		T5.2070.050	
+830-20.2.p00.650.002	Symbol	Occurs	PROPOSED move 14 6	folds it		T5.2070.050	
+830-4.2.p00.650.011	Irony (words or situation)	Occurs	PROPOSED move 14 6	which is worse than throwing it		T5.2070.050	
+100-19.2.p00.800.001	Tess Whitford	Theme	PROPOSED move 14 6	says nothing about it	Secrets and their cost	T5.2070.050	
+810-4.2.p00.800.005	Secrets and their cost	Theme	PROPOSED move 14 6	says nothing about it	Tess Whitford	T5.2070.050	
