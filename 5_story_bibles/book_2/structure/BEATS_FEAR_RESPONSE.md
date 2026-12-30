@@ -106,9 +106,9 @@ Rulings B-0236 to B-0241. What is fixed:
 - Kain is not a presidential candidate yet. His run begins only after Geneva is assassinated (B-0245).
 
 
-### The treatment — beats PROPOSED by Claude 2026-12-30, NOT ratified
+### The treatment — beats PROPOSED by Claude 2026-12-30, revised with Joe's notes the same night; NOT ratified
 
-Same outline style as the debate. Joe's: the scene, Ryu's traits, the crush, the "ingenue" line, the lift exchange and its wording, her staying for the speech. Book 1 pages: CR-7 comes in autoinjectors (24:107); Ryu drums his fingers while he reads and stops at bad news (15:111, 16:103); he does equipment inventory (30:241). The rest is Claude's proposal.
+Same outline style as the debate. Joe's: the scene, Ryu's traits, the crush, the "ingenue" line, CR-7 taking a few hours, the official extraction call, the flirting, the lift exchange and its wording, why she refuses HQ, her staying. Book 1 pages: CR-7 comes in autoinjectors (24:107); Ryu drums his fingers while he reads and stops at bad news (15:111, 16:103); he does equipment inventory (30:241); the MCC was taken from a hangar without paperwork (30:359). The rest is Claude's proposal.
 
 1. AHDIA'S ROOM. The door shuts on the noise and the jokes go off her face like a light. She sits on the floor with her back against the bed. The gas-station drink goes down beside her, full. She holds one hand in the other to keep it still.
 2. LATER. The penthouse has emptied: Leah has gone to the station, the others have gone home. A knock at the front door, three, evenly spaced. Ryu, with a lunch bag.
@@ -116,9 +116,10 @@ Same outline style as the debate. Joe's: the scene, Ryu's traits, the crush, the
 4. He reads her numbers off a tablet, fingers drumming on the counter. The drumming stops. He tells her what today cost, as a number, flat. He does not soften it and does not know he should.
 5. She makes a joke of it. He answers the joke as if it were a question. This is where the "ingenue of an illusionist troupe" line goes. She is funny at him and he is accurate at her, and it is the easiest either of them has been all day.
 6. The injection. Ruth asked and got "fine." He does not ask; he has the number. He has brought the drink she likes, the right flavor, and does not mention it. She sees it. She reaches to straighten his badge, which is always crooked, and takes her hand back before it gets there.
-7. The CR-7 takes a few hours to do its job (Joe). He stays for it. He packs up one injector short and counts the empties twice. He has to be back before inventory, because he is the one who does inventory. Nobody says "stolen."
-8. A few hours on. Ryu makes it official first (Joe, "maybe"): he calls Howitzer or Greyhound for extraction. They give a reason they can't extract him anytime soon, but he can head to the convention for extraction with Overseer. So the ask to Ahdia is more than "can I get a ride?", and the exchange that follows is the two of them flirting (Joe). His dialogue, as typed: "Um Ahdia, can you give me a lift back to HQ?" / "No." / "Why not? That Faeris drone is CADENS property technically." / "So are you, Ryu." / "Okay, so what, too far? What about the convention center. Overseer can take me home." Why she says no to HQ (Joe): she stole CADENS gear at the end of Book 1 to use, and she thinks they'll nab her or something, even though Bourn knows about it and let it happen.
-9. CONVENTION CENTER, a service corridor. They are simply there. Ryu thanks her and goes to find Overseer, checking door numbers. She should go home. Through the wall, a woman's voice on a PA and a crowd answering it. Ahdia stays to listen.
+7. The CR-7 takes a few hours to do its job. He stays for it. The light in the windows changes. He packs up one injector short and counts the empties twice. He has to be back before inventory, because he is the one who does inventory. Nobody says "stolen."
+8. He makes it official. He calls in for extraction: Howitzer, or Greyhound. They cannot get to him anytime soon, and they give a reason. He can go out with Overseer instead; Director Bourn is at the convention center tonight. (This is where a new reader learns Overseer and Bourn are one person.)
+9. The lift. He has his answer and asks her anyway, and it is the two of them flirting (Joe's dialogue, as typed): "Um Ahdia, can you give me a lift back to HQ?" / "No." / "Why not? That Faeris drone is CADENS property technically." / "So are you, Ryu." / "Okay, so what, too far? What about the convention center. Overseer can take me home." Under her "No": she took CADENS gear at the end of Book 1 and thinks they will nab her if she sets foot in HQ. Bourn knows about it and let it happen. Ahdia does not know that.
+10. CONVENTION CENTER, a service corridor. They are simply there. Ryu thanks her and goes to find Overseer, checking door numbers. She should go home. She does not go yet.
 
 ### Leah bails Victor out — beats PROPOSED by Claude 2026-12-30, NOT ratified; where it sits (before or after the treatment) not set
 
@@ -131,19 +132,18 @@ Joe's: Leah goes to the station and bails him out, not Ben; their romance shown 
 5. She wants to talk about the fight. He spent the evening locked in with the people they saved, and he heard what they said about it. He does not tell her all of it.
 6. THE STEPS OUTSIDE. Two people with no masks on. He takes her hand in the open. She lets him, for one block. Then she needs it for her keys.
 
-### Move 3 and move 4: Ben at the convention, Bourn's step — beats PROPOSED by Claude 2026-12-30, NOT ratified
+### Move 3 and move 4: Ben at the convention, Bourn's step — beats PROPOSED by Claude 2026-12-30, revised with Joe's notes; NOT ratified
 
-Joe's (holding): Ben moonlights as security, there as a bodyguard and not as Go Squad; Bourn got him the gig; this hands off to Geneva and Bourn. Board: move 3 Ben's piece comes out; move 4 the Bourn and CADENS piece steps up, and the shooter takes position unseen; move 5 Geneva. Whether this is the same night as the march is Joe's call. The rest is Claude's proposal.
+Joe's (holding): Ben moonlights as security, there as a bodyguard and not as Go Squad; Bourn got him the gig; this hands off to Geneva and Bourn; that interaction comes before Geneva takes the stage and has to move the needle; Geneva is a public figure. Board: move 3 Ben's piece comes out; move 4 the Bourn and CADENS piece steps up, and the shooter takes position unseen; move 5 Geneva. The rest is Claude's proposal.
 
-1. CONVENTION CENTER, SERVICE ENTRANCE. Ben in a suit that does not fit across the shoulders, earpiece, lanyard. A few hours after the argument, he is on a shift. He is easier here than he was in the penthouse: there is a post, and somebody has told him where to stand.
-2. The security lead treats him as a temp. Ben says yes sir, and then walks the room anyway and counts the ways in. He finds more than the plan has.
-3. Bourn is beside him before he notices her come up. She got him this job. She does not make small talk; she asks what he sees. He tells her where the room is weak. She has her own people in the building and she is asking him.
+1. CONVENTION CENTER, SERVICE ENTRANCE. A few hours after the argument, Ben is on a shift, in a suit that does not fit across the shoulders, earpiece, lanyard. He is easier here than he was in the penthouse: there is a post, and somebody has told him where to stand.
+2. The security lead treats him as a temp. Ben says yes sir, and then walks the room anyway and counts the ways in. He finds more than the plan has. Everywhere he looks, the same face on the banners: Geneva. Everyone in the city knows it.
+3. Director Bourn is beside him before he notices her come up. She got him this job. She does not make small talk; she asks what he sees. He tells her where the room is weak. She has her own people in the building and she is asking him.
 4. He asks whether this is a Go Squad thing. She says it is a paycheck. He likes that answer more than he expected to.
-5. Ryu comes through the wrong door looking for Overseer, badge crooked. Ben has never met him and reads him as lost staff. Bourn looks at Ryu for one beat too long: he was not supposed to be here. He says he got a ride.
-6. Bourn checks the time and leaves them both. We go with her, backstage, to a door with a name on it. Hand-off to Geneva.
-7. THE HALL. At the very back, standing, hood up, Ahdia. Ben's eyes pass over that part of the room and keep going.
+5. Ryu comes through the wrong door looking for her, badge crooked. Ben has never met him and reads him as lost staff. Bourn is not surprised to see him. She asks how he got here; he says he got a ride. She knows exactly whose.
+6. Bourn checks the time and leaves them both. We go with her, backstage, to a door with Geneva's name on it. Hand-off.
 
-Next (Joe 2026-12-30), not laid out: Geneva is a public figure, so the reader can know of her before this. The Geneva and Bourn interaction comes here, before she takes the stage to give her speech, and it has to move the needle on caring about her (move 5).
+Next (Joe 2026-12-30), not laid out: MOVE 5. The Geneva and Bourn interaction, before she takes the stage. It has to move the needle on caring about her. After it: Geneva walks out to give her speech, and at the very back of the hall, standing, hood up, is Ahdia. Ben's eyes pass over that part of the room and keep going.
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
