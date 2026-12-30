@@ -1470,3 +1470,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Under Eidolon, Ruth panics (not cold certainty). The way she eventually gets out of Eidolon's hold is another Firas flashback.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-20
+
+## 2026-12-30: Ruth's Firas flashback: tender and sweet; her fear is how much she loves him (B-0485)
+
+**Joe, verbatim:** "The flashback should be very tender and sweet, her fear not being heights or fights, but how much she loves him."
+
+**Ruled:** The Firas flashback that frees Ruth from Eidolon should be very tender and sweet. Her fear in it is not heights or fights, but how much she loves him.
+
+**Filed:** ARCS:CHR-RUTH, REL:CHR-RUTH+CHR-FIRAS; amends B-0484
