@@ -1660,3 +1660,11 @@ A question, no row yet. Refers to Firas's line, B-0191.
 **Joe, verbatim:** "Leta is also black. Nigerian descent."
 
 **Coded:** BOOKS B-0218.
+
+## 2026-12-29 (evening): Moves 33-34: Leta stands between Ruth and the crowd (accepted)
+
+Claude's reading: at the second march, after the unmasking and Eidolon's pivot, people in the crowd turn on Ruth; Leta, unmasked and without powers, steps in front of them (33) and they back off (34). After Joe's fact that Leta is Black (B-0218): the same fear is aimed at her, so she steps into it herself.
+
+**Joe, verbatim:** "Makes her death that much more tragic in the next book. Ok"
+
+**Coded:** BOOKS B-0219. How she stops them is not decided.
