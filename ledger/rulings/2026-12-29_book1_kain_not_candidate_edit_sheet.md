@@ -257,3 +257,22 @@ Content from Joe (B-0269); wording Claude's, approved by number. Item 23 (cuttin
 
 > “Montana wasn’t an accident,” Bourn told her. “We detected a possible cataclysm and asked them to look. By the time our team arrived, your parents were gone. We never learned what they found.”
 
+
+## Added 2026-12-30: Joe, "Scratch the lines in ch 14. And the Ryu liner in ch 15"
+
+### 24. Chapter 14b, old lines 187 and 189, removed
+
+> “Until Kain had it,” Ahdia finished.
+>
+> “Until Kain had it,” Bourn agreed.
+
+### 25. Chapter 15, line 131, one clause removed
+
+**Before**
+
+> “I don’t know. Maybe? CADENS has been studying Temporalists for decades, but most of them died before we could collect meaningful data. You’re the first one we’ve had access to this early in the bonding process.”
+
+**After**
+
+> “I don’t know. Maybe? CADENS has been studying Temporalists for decades. You’re the first one we’ve had access to this early in the bonding process.”
+

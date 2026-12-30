@@ -179,3 +179,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Chapter 14b lines 179, 181, 183 and 185 were replaced with the contractor version (items 19 to 22, wording Claude's, approved by Joe). Item 23, cutting the two 'Until Kain had it' lines, was rejected; those lines and line 191 are unchanged.
 
 **Filed:** ARCS:CHR-FARAZ, ARCS:CHR-NAIMA, MECHANICS:MEC-HYPER-SEED; amends B-0262
+
+## 2026-12-30: ch14b and ch15 lines scratched (B-0274)
+
+**Joe, verbatim:** "Scratch the lines in ch 14. And the Ryu liner in ch 15"
+
+**Ruled:** Removed from chapter 14b: the two 'Until Kain had it' lines. Removed from chapter 15 line 131: Ryu's clause 'but most of them died before we could collect meaningful data'. Applied.
+
+**Filed:** MECHANICS:MEC-HYPER-SEED, ARCS:CHR-RYU; amends B-0270
