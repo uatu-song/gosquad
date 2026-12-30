@@ -233,7 +233,7 @@ cadens|520|CADENS|ORG-CADENS SEC-CADENS|CADENS
 nonprofit|510|Victor's non-profit||
 derby|510|Caledonia Roller Derby team|ORG-ROLLER-DERBY|Roller Derby
 beanpost|410|The Bean Post|LOC-BEAN-POST|Bean Post
-faeris|210|FAERIS|FAERIS SEC-FAERIS|FAERIS
+faeris|210|FAERIS|FAERIS SEC-FAERIS MEC-FAERIS|FAERIS
 drone|210|FAERIS drone (the unit that tracks Ahdia)|ITM-FAERIS-DRONE|
 drones3|210|The three drones around the warehouse||three drones
 playback|210|FAERIS holographic playback||

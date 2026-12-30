@@ -2,10 +2,10 @@
 
 - Ratified shots coded: 41: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the tearing (chapter not set) = 10.
 - PROPOSED beats coded: 99: the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 8 (chapter not set) = 8, move 9 (chapter not set) = 7, move 10 (chapter not set) = 7, move 11 (chapter not set) = 7. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 457 in force (287 for Book 2, 170 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
-- Not here: 97 rulings filed under another book.
+- Rulings coded: 465 in force (292 for Book 2, 173 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Not here: 99 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
-- P numbers are provisional. Real numbers follow the order things appear on the finished pages.
+- Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
 - Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.
 
 
@@ -17,16 +17,16 @@
 | 100-2 | Ruth Carter |  | 39 | 19 |
 | 100-10 | Faraz Bacchus |  | 21 |  |
 | 100-11 | Naima Bacchus |  | 16 |  |
-| 100-12 | Ahdia Bacchus | 4 | 108 | 30 |
+| 100-12 | Ahdia Bacchus | 4 | 111 | 30 |
 | 100-16 | Ben Bukowski |  | 18 | 24 |
-| 100-19 | Tess Whitford | 10 | 25 | 11 |
+| 100-19 | Tess Whitford | 10 | 27 | 11 |
 | 100-20 | Victor Hernandez | 1 | 21 | 11 |
 | 100-21 | Leah Turner |  | 19 | 11 |
 | 100-22 | Dr. Jericho |  | 29 | 4 |
 | 100-23 | Harding Kain |  | 33 | 3 |
 | 100-32 | Chief John Whitford |  | 8 | 4 |
 | 100-55 | Director Harriet Bourn |  | 17 | 24 |
-| 100-66 | Dr. Ryu Matsuda |  | 24 | 19 |
+| 100-66 | Dr. Ryu Matsuda |  | 25 | 19 |
 | 100-76 | The Secretary of Defense |  | 8 | 1 |
 | 100-P1 | Korede Owolowo | 11 | 33 | 2 |
 | 100-P2 | Leta Owolowo | 4 | 18 |  |
@@ -89,13 +89,14 @@
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
 | 210-1 | FAERIS drone (the unit that tracks Ahdia) |  |  | 1 |
-| 210-2 | FAERIS |  | 16 | 1 |
+| 210-2 | FAERIS |  | 20 | 1 |
 | 210-5 | AR-Ryu |  | 2 |  |
 
 ## 220 Tech: suits and powered gear
 
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
+| 220-7 | HUD visor |  | 1 |  |
 | 220-11 | Tess's armor |  |  | 1 |
 | 220-P1 | The battlesuit palm button |  | 2 | 3 |
 | 220-P2 | The squad's battle suits |  | 1 | 1 |
@@ -232,7 +233,7 @@
 |---|---|---|---|---|
 | 440-2 | The CADENS facility as a whole |  |  | 3 |
 | 440-22 | Bourn's office |  |  | 1 |
-| 440-P1 | The MCC |  | 10 | 2 |
+| 440-P1 | The MCC |  | 11 | 2 |
 | 440-P2 | The glass-sided lab where Jericho works |  |  | 3 |
 
 ## 460 Places: outside Caledonia
@@ -253,7 +254,7 @@
 
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 8 | 60 | 8 |
+| 510-1 | The Go Squad | 8 | 61 | 8 |
 
 ## 520 Organizations: police, military, government
 
@@ -286,7 +287,7 @@
 
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
-| 620-1 | Parkour and freerunning | 2 | 2 |  |
+| 620-1 | Parkour and freerunning | 2 | 3 |  |
 | 620-4 | Hand to hand fighting | 2 |  |  |
 | 620-6 | Medicine |  |  | 1 |
 | 620-7 | Tactics and planning |  |  | 3 |
@@ -331,9 +332,9 @@
 | 710-P6 | The tearing: Eidolon's origin | 10 | 6 |  |
 | 710-P7 | Geneva's assassination |  | 30 | 18 |
 | 710-P8 | The convention and Geneva's speech |  | 8 | 12 |
-| 710-P9 | Suspicion falls on Tess |  | 2 | 5 |
+| 710-P9 | Suspicion falls on Tess |  | 3 | 5 |
 | 710-P10 | The policeman's ball |  | 9 |  |
-| 710-P11 | The squad goes back to basics without powers |  | 1 | 2 |
+| 710-P11 | The squad goes back to basics without powers |  | 2 | 2 |
 | 710-P12 | Firas haunts Ruth |  | 1 | 1 |
 | 710-P13 | The second march and riot |  | 3 |  |
 | 710-P14 | Jericho's helpful act |  | 1 | 2 |
@@ -343,7 +344,7 @@
 | 710-P18 | Ruth investigates inside CADENS |  | 1 | 7 |
 | 710-P19 | Ahdia and Ryu's crush |  | 2 | 6 |
 | 710-P20 | Kain's run for president |  | 2 | 1 |
-| 710-P21 | The squad's debate after the march |  | 12 | 13 |
+| 710-P21 | The squad's debate after the march |  | 13 | 13 |
 | 710-P22 | Leah bails Victor out of holding |  | 2 | 4 |
 | 710-P23 | The Book 1 recap joke |  | 3 | 1 |
 | 710-P24 | The squad's days on protest watch |  | 1 | 1 |
@@ -527,6 +528,8 @@ About method, tone or the book as a whole.
 - B-0223: The regenerated scaffold (working piece set B-0216, with rulings through B-0222) is the map to build from. Next stage is beat structures, chapter by chapter; the soft spots are answered as that work reaches them. The replay page is no longer updated.
 - B-0233: Codex design principle: each code has one document in which every occurrence is coded serially, in order. Any 'how many times' question is answered by counting entries in that one document, with almost no computation. If something happens 300 times, the code's document holds 300 entries.
 - B-0236: Chapter 4 comes back to the present day.
+- B-0340: Joe is pretty sure Book 4 (originally Book 3, before Book 2 was split) will need to be split in two, as Book 2 was. (Reading: this makes Books 4 and 5 and moves every later book up one.)
+- B-0341: Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
 - TM-0002: Book 1 happens here too. It diverges only at Windrow's survival.
 - TM-0007: The third try. The third utopia rises and falls.
 - TM-0010: Each utopia fails for its own reasons (paperwork: book_2/planning/Time_Loop_Utopia_Iterations.md).

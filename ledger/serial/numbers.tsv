@@ -1,0 +1,1416 @@
+# shelf	number	key	named codes	name. Written by the build. Never edit or delete a line: a number once given is never changed or reused.
+100	1	firas	CHR-FIRAS	Firas Bacchus
+100	2	ruth	CHR-RUTH	Ruth Carter
+100	3	carl	CHR-CARL-TUCKER	Carl Tucker
+100	4	influencer		The influencer who named the Go Squad
+100	5	mugwoman		The mugged woman
+100	6	mug1		Lead mugger
+100	7	mug2		Left mugger
+100	8	mug3		Right mugger
+100	9	catlady		The old lady with the cat
+100	10	faraz	CHR-FARAZ	Faraz Bacchus
+100	11	naima	CHR-NAIMA	Naima Bacchus
+100	12	ahdia	CHR-AHDIA	Ahdia Bacchus
+100	13	nanny		The Bacchus children's nanny
+100	14	chosen		The chosen one of the legend
+100	15	sender		The person who sent the Bacchuses to Montana
+100	16	ben	CHR-BEN	Ben Bukowski
+100	17	parkvictim		The person beaten in the park
+100	18	overlookboss		Leader of the Overlook gang
+100	19	tess	CHR-TESS	Tess Whitford
+100	20	victor	CHR-VICTOR	Victor Hernandez
+100	21	leah	CHR-LEAH	Leah Turner
+100	22	jericho	CHR-JERICHO	Dr. Jericho
+100	23	kain	CHR-KAIN	Harding Kain
+100	24	shotgunman		The man with the shotgun at the trapdoor
+100	25	whguard		The warehouse guard with the handgun
+100	26	pistolwhip		Kain's man who knocks Ruth out
+100	27	coatrack		Kain's man who hands him the pipe
+100	28	breakerthug		The thug who reaches the breakers
+100	29	flippedguard		The guard Gloom Girl flips
+100	30	smashed1		First guard Battlea knocks out
+100	31	smashed2		Second guard Battlea knocks out
+100	32	whitford	CHR-WHITFORD	Chief John Whitford
+100	33	cop_driver		Driver-side officer at the minivan stop
+100	34	cop_pass		Passenger-side officer at the minivan stop
+100	35	vanmom		The minivan driver
+100	36	vankid		The minivan driver's daughter
+100	37	helovoice		Police helicopter megaphone voice
+100	38	bridgevoice		Megaphone voice on the bridge
+100	39	pole_cop		Officer Battlea swings around
+100	40	kicked_cop		Officer Battlea double-kicks and uses as a shield
+100	41	foundcop		Officer who shouts "Found her!"
+100	42	ceasecop		Officer who calls cease fire
+100	43	flashcop		Officer who rolls the flashbang
+100	44	shootercop		Unseen shooter who hits Battlea's armor
+100	45	neckcop		Officer Battlea hits in the neck
+100	46	buttcop		Officer with the rifle butt
+100	47	swatlead		Lead SWAT officer on the roof
+100	48	swatfar		SWAT officer kicked to the next roof
+100	49	swatyell		SWAT officer who yells "Open fire!"
+100	50	swatcrater		SWAT officer kicked into a crater
+100	51	swatpair1		SWAT officer Battlea charges through the ledge
+100	52	swatpair2		SWAT officer knocked through the ledge with him
+100	53	swatup		SWAT officer Crimson uppercuts
+100	54	anchor		TV news anchor
+100	55	bourn	CHR-BOURN	Director Harriet Bourn
+100	56	mack	CHR-MACK	Colonel Bentley Mack
+100	57	janitor1		CADENS janitor
+100	58	watchman		Man checking an expensive watch
+100	59	argwoman		Woman in the arguing couple
+100	60	argman		Man in the arguing couple
+100	61	taxidriver		Taxi driver slumped at the wheel
+100	62	doorman		Ahdia's doorman
+100	63	lobbyguard		Ruth's lobby guard
+100	64	janitor2		Community center janitor
+100	65	scratchedwoman		The woman scratched out of Victor's wedding photo
+100	66	ryu	CHR-RYU	Dr. Ryu Matsuda
+100	67	roommate		Ryu's last roommate
+100	68	raidcopkids		The officer who aims at the kids
+100	69	raidcoprifle		The officer whose rifle Victor folds
+100	70	raidorganizer		The organizer who sprints for the exit
+100	71	raidlead		Lead officer at the raid
+100	72	commenter1		The stranger in Tess's comments
+100	73	reed	CHR-REED	Reed, Kain's aide
+100	74	kgrand		Kain's grandfather
+100	75	kfather		Kain's father
+100	76	secdef		The Secretary of Defense
+100	77	surgchief		The chief of surgery Ruth crossed
+100	78	vguard1		First vault guard
+100	79	vguard2		Second vault guard
+100	80	caller	CHR-INTERMEDIARY	The Intermediary (the woman on Kain's phone; the woman in the white coat)
+100	81	bencontact		Ben's precinct contact
+100	82	trapvoice		Megaphone voice at the docks trap
+100	83	throwncop		The officer the Tank throws
+100	84	philips	CHR-TANKS	Philips, enhanced officer (the Tank at the docks)
+100	85	tessmom		Tess's mother
+100	86	bodcomm1		Commenter: "real police"
+100	87	bodcomm2		Commenter: "saved my cousin"
+100	88	bodcomm3		Commenter: "funding these people"
+100	89	batman		The man with the bat at the bodega
+100	90	compiler		Maker of the "47 Confirmed Interventions" compilation
+100	91	rodriguez		Mr. Rodriguez
+100	92	nightcomm		@CaledoniaNights
+100	93	westside		@WestSideWatch
+100	94	clement	SEC-LEAH-COVER	Sophie Clement (Leah's cover)
+100	95	clipboard		The man with the clipboard at the service door
+100	96	souschef		The sous chef
+100	97	balcguard		The guard at the balcony window
+100	98	orderguard		The guard who orders "Open fire!"
+100	99	doorguard		The guard hit by Leah's heel
+100	100	farguard		The guard at the far end (heel to the sternum)
+100	101	throwguard		The guard Ben throws to Victor
+100	102	drapeguard		The guard under the drape
+100	103	armguard		The guard Victor lays out with an armrest
+100	104	headguard		The guard who headbutts Victor
+100	105	hostage		Leah's hostage
+100	106	knifeguard		The guard with the knife on Ben
+100	107	tieguard		The guard who cuts Kain's ties
+100	108	doorway1		First man under the doorway
+100	109	doorway2		Second man under the doorway
+100	110	handsguard		The guard who orders "Hands up!"
+100	111	robewoman		The woman in the bathrobe
+100	112	robedaughter		Her daughter
+100	113	robenephew		Her nephew
+100	114	hazard		HAZARD, the voice on comms
+100	115	tech1		The technician who reports to Bourn
+100	116	tech2		The technician who warns about the suits
+100	117	dreamman		The man with the coffee in the dream
+100	118	dreamgirl		Eight-year-old Ahdia in the dream
+100	119	edgar		Edgar, enhanced officer
+100	120	ogden		Ogden, enhanced officer
+100	121	orlansky		Orlansky, enhanced officer
+100	122	teen1		First teenager in Kain's hand
+100	123	teen2		Second teenager in Kain's hand
+100	124	blackcarrier		The person in black who carries the two teenagers off
+100	125	medicop		The CADENS medic on Main Street
+100	126	singop		The operative who shouts "Singularity!"
+100	127	intercomvoice		The voice on Bourn's intercom
+100	128	storerobber		The man with the bag in the corner store
+100	129	elevguard		The man in the gray uniform at the elevator
+100	130	clearaide		The aide who says "Clear"
+100	131	kain47		Forty-seven, the Kain copy that took the Heart
+100	P1	korede	CHR-KOREDE	Korede Owolowo
+100	P2	leta	CHR-LETA	Leta Owolowo
+100	P3	isaiah	CHR-ISAIAH	Isaiah Bennett
+100	P4	puller		The riot cop kicked half a block
+100	P5	windowperson		The person awake at the window
+100	P6	geneva	CHR-GENEVA	Geneva Windrow
+100	P7	shooter		The shooter, no face shown
+100	P8	webb	CHR-WEBB	Officer Webb
+100	P9	diana	CHR-DIANA CHR-AHDIA-PRIME	Diana (Ahdia Prime)
+100	P10	desksergeant		The desk sergeant
+100	P11	seclead		The convention security lead
+100	P12	staffer		Geneva's staffer
+100	P13	isaiahmother		Isaiah Bennett's mother
+100	P14	rigguard		The guard put on the lighting rig
+100	P15	backpackkid		The kid with the backpack
+100	P16	missinghead		The head of state who has missed three events
+100	P17	detective		The detective who questions Ben
+100	P18	lawyer		The legal-aid lawyer
+180	1	c_police		THE POLICE, everything
+180	2	c_street		Street criminals and gangs
+180	3	c_hired		Kain's hired muscle at the docks
+180	4	c_triomf		TRIOMF and what Kain runs through it, everything
+180	5	c_patrol		Regular police officers
+180	6	c_helo		Police helicopter
+180	7	c_dogs		Police dogs
+180	8	c_swat		SWAT
+180	9	c_guards		Kain's armed guards (tower and mansion)
+180	10	c_tank		Tanks (the four enhanced officers)
+180	11	c_giant		The giant (Kain changed by the Heart)
+180	12	c_cosmic		Cosmic beings
+180	13	c_clones		Kain's copies
+190	1	gangs		Caledonia's gangs
+190	2	usarmy_staff		Army personnel at the airport
+190	3	prophets		The King's prophets
+190	4	parkattackers		The attackers in the park
+190	5	overlookgang		The Overlook gang
+190	6	patients		Ruth's trauma patients
+190	7	kainsmen		Kain's men at the docks
+190	8	muscleheads		The muscle heads who wheel in the box
+190	9	public		The people of Caledonia
+190	10	bridgecops		Police on the bridge
+190	11	sitecops		Police at the construction site
+190	12	swatteam		SWAT team on the rooftop
+190	13	temporalists		The previous Temporalists
+190	14	therapists		Ahdia's therapists
+190	15	rangers		Searchers and rangers in Montana
+190	16	cadensstaff		CADENS staff
+190	17	frozenpublic		Bystanders on Ahdia's run home
+190	18	operatives		CADENS operatives by codename
+190	19	raidcops		The five officers at the community center raid
+190	20	raidkids		Kids and organizers at the community center
+190	21	followers		Go Squad's online followers
+190	22	titlepeople		People with titles who study the videos
+190	23	strikers		Diamond miners and strikers
+190	24	unionmen		The grandfather's union men
+190	25	collectors		Private collectors who funded the Maghreb dig
+190	26	kainengineers		Kain's engineers
+190	27	trapforce		Police and SWAT at the docks trap
+190	28	donors		Donors and politicians at the gala
+190	29	cooks		The four cooks
+190	30	caterers		Caterers at the mansion
+190	31	mansionguards		Kain's mansion guards
+190	32	cockpit		Transport cockpit crew
+190	33	fourtanks	THR-FOUR-OFFICERS-DEATHS	The four enhanced officers
+190	34	gallery		CADENS gallery console staff
+190	35	main3		The three people lost on Main Street
+190	36	mainpublic		Civilians on Main Street
+190	37	mackteam		Mack's twenty operatives
+190	38	casemen		The two men who sign for the armor cases
+190	39	muggers		The three muggers
+190	40	aides		Kain's aides
+190	41	kaincopies		The other Kain copies in the tanks
+190	P1	marchers		The marchers
+190	P2	riotpolice		The riot police at the march
+190	P3	families		The marchers' families at the station
+190	P4	cellmates		The people Victor meets in holding
+190	P5	genevastaff		Geneva's staff
+190	P6	hallcrowd		The convention crowd
+190	P7	hallmedics		The medics in the hall
+190	P8	regulars		The regulars at Leah's counter
+190	P9	regcops		The two cops who order from Leah every morning
+195	1	cat		The old lady's cat
+195	2	policedogs		Police dogs
+195	3	dog1		The dog frozen mid-bark
+195	4	gull		The gull at the edge of the freeze
+195	5	pigeon		The pigeon in the dream
+195	6	hallthing		The old, curious thing in the dream hallway
+195	7	coldvoice	SEC-UNKNOWN-VOICE-WOKE-AHDIA	The cold voice that says "Wake up"
+195	8	bellatrix	CHR-BELLATRIX	Bellatrix
+195	P1	wholebeing		The whole being Eidolon is torn from
+195	P2	otherthreads		The other colours, scattered when fear is torn out
+195	P3	citydogs		The city's dogs
+195	P4	eidolon	CHR-EIDOLON	Eidolon
+195	P5	helminth	CHR-HELMINTH	The Helminth
+210	1	drone	ITM-FAERIS-DRONE	FAERIS drone (the unit that tracks Ahdia)
+210	2	faeris	FAERIS SEC-FAERIS MEC-FAERIS	FAERIS
+210	3	playback		FAERIS holographic playback
+210	4	drones3		The three drones around the warehouse
+210	5	arryu	CHR-AR-RYU	AR-Ryu
+210	6	drone2		The FAERIS drone at the docks extraction
+210	7	dronetest		The FAERIS unit in the test chamber
+220	1	armor1	ITM-FIRAS-ARMOR	Firas's black tactical body armor
+220	2	ruthgear		Ruth's body armor
+220	3	irgoggles	ITM-INFRARED-GOGGLES	The squad's infrared goggles
+220	4	leaharmor		Battlea's body armor
+220	5	victorgear		Victor's black tactical gear
+220	6	suit	ITM-AHDIA-CADENS-SUIT	The Temporalist suit
+220	7	hud	ITM-AHDIA-HUD-VISOR	HUD visor
+220	8	panicwatch	ITM-AHDIA-PANIC-BUTTON-WATCH	Panic-button watch
+220	9	tankarmor	ITM-TANK-HELMET	Tank armor
+220	10	thermgog		Thermal goggles
+220	11	wetarmor		Tess's armor
+220	12	ruthtac	ITM-RUTH-CADENS-TACTICAL-GEAR	Ruth's CADENS tactical gear
+220	13	cases4	ITM-CADENS-ARMOR-CASES	CADENS armor cases for the squad
+220	14	wingsuits		The squad's wings
+220	P1	palmbutton		The battlesuit palm button
+220	P2	battlesuits		The squad's battle suits
+230	1	medgloves		Ruth's medical gloves
+230	2	scissors		Ruth's scissors
+230	3	tweezers		Ruth's tweezers and bowl
+230	4	cr7	MEC-CR7 ITM-CR-7 SEC-CR7 THR-RUTH-CR-7-RESEARCH	CR-7
+230	5	syringe		The CR-7 syringe
+230	6	ivline		Ruth's IV line
+230	7	transfusion		Transfusion rig
+230	8	ahdiabandage		The bandage on Ahdia's arm
+230	9	stitches		Firas's stitches
+230	10	biometrics		Ahdia's biometrics on Ryu's screen
+230	11	medarms		Articulated medical arms
+230	12	scannerbay	ITM-CADENS-MEDICAL-SCANNER	CADENS medical scanner
+230	13	bayscreens		Medical bay screens
+230	14	violetpen		The violet surgical marking pen
+230	15	fieldkit		Ruth's field kit
+230	16	stretcher		Self-carrying stretcher
+230	17	isotopes		The isotope libraries
+230	18	benches		Synthesis benches
+230	19	cr7tv		CR-7 Temporal Variant
+230	20	quietmachines		Ahdia's hospital-room machines
+230	21	firasbandage		Firas's bandages
+230	22	autoinj		The eight autoinjectors
+230	23	sling		Victor's sling
+240	1	truck1	ITM-U-S-ARMY-TRUCK	The Army truck
+240	2	truck2	ITM-KIDNAPPERS-TRUCK	The truck at the museum
+240	3	squadcar		The squad car
+240	4	minivan	ITM-MINIVAN	The minivan
+240	5	helo	ITM-POLICE-HELICOPTER	Police helicopter
+240	6	taxi		The taxi in the freeze
+240	7	train		The train Crimson rides
+240	8	bridgecars		Police cars on the bridge
+240	9	armoredcars		Kain's father's armored cars
+240	10	swatvans		SWAT vans and cruisers at the docks
+240	11	hiredcar		The hired car
+240	12	transport	ITM-CADENS-TRANSPORT	CADENS transport
+240	13	bus		The overturned bus
+240	14	sedan		The sedan Kain throws
+240	15	firascar	ITM-FIRAS-SEDAN SEC-FIRAS-IS-THE-DRIVER-OF-THE-SEDAN	Firas's gray sedan with the dent
+240	16	bourncraft	SEC-ENHANCEMENT-RESUMED-FROM-THE-CRAFT-AHDIA	The craft Ahdia took from the CADENS hangar
+250	1	phoneclips		Phone footage and posts about the Go Squad
+250	2	scanner	ITM-FIRAS-POLICE-SCANNER	Police scanner
+250	3	radio	ITM-HAM-RADIOS ITM-RUTH-RADIO	The squad's ham radios
+250	4	binocs		Firas's binoculars
+250	5	guardradio	ITM-GUARD-HAND-RADIO	The warehouse guard's hand radio
+250	6	gloombinocs		Gloom Girl's binoculars
+250	7	gopro	ITM-GLOOM-GIRL-GOPRO	GoPro headband camera
+250	8	amp	ITM-GLOOM-GIRL-AUDIO-AMPLIFIER	Sound amplifier
+250	9	ruthbinocs		Ruth's binoculars
+250	10	megaphone		Police megaphones
+250	11	holodisplays		CADENS holographic displays
+250	12	livefeeds		CADENS live feeds
+250	13	ryutablet		Ryu's tablet
+250	14	quartertablet		Tablet in Temporary Quarters 7
+250	15	academyfeeds	ITM-CADENS-FEEDS-ON-THE-ACADEMY	FAERIS feeds of the Academy
+250	16	bunkerscreens		The bunker screens and consoles
+250	17	earpieces		The squad's earpieces
+250	18	intercom		Kain's intercom
+250	19	leahbinocs		Leah's thermal binoculars
+250	20	gps		GPS unit
+250	21	molmodel		The turning molecular model
+250	22	tesstripod		Tess's phone tripod
+250	23	commscase		Ben's comms case
+250	24	aproncams		Apron cams
+250	25	housecams		The mansion house camera system
+250	26	laptops3	ITM-TESS-LAPTOPS-AND-FEEDS	The three laptops on the milk crate
+250	27	clutchcam	ITM-LEAH-CLUTCH-CAMERA	Pinhole camera in Leah's clutch
+250	28	cloner	ITM-RFID-CLONER	RFID cloner
+250	29	holdpanel		The transport's screen and comms panel
+250	30	jerichotablet		The tablet Jericho reads from
+250	31	metaboard		The meta-human tracking board
+250	32	forearmdev		The operative's forearm display
+250	33	bournintercom		Bourn's intercom
+250	34	bournmonitor		Bourn's monitor
+250	35	presscams		The press cameras
+250	P1	shoptv		The TV over Leah's counter
+250	P2	lobbytv		The station lobby TV
+250	P3	screenwall		The wall of screens at CADENS
+250	P4	penttv		The penthouse TV
+260	1	testcircle		The testing circle
+260	2	pendulum		The pendulum rig
+260	3	testball		The suspended ball in the training room
+260	4	walltimer		The training room timer
+260	5	emp	ITM-EMP	The EMP
+260	P1	miniSun	LOC-FUSION-REACTOR	The mini sun
+311	1	shotgun		The trapdoor man's shotgun
+311	2	dockguns		The guns of Kain's men at the docks
+311	3	gun1	ITM-GUARD-HANDGUN	The warehouse guard's handgun
+311	4	pistolbutt		The pistol that knocks Ruth out
+311	5	rocket	ITM-RPG-LAUNCHER	Kain's rocket launcher
+311	6	coppistols	ITM-OFFICERS-HANDGUNS	The two officers' pistols
+311	7	copguns		Police guns at the construction site
+311	8	swatguns	ITM-SWAT-TEAM-WEAPONS	SWAT semi-automatic weapons
+311	9	ryugun		Ryu's handgun
+311	10	raidguns		Police weapons at the raid
+311	11	foldedrifle	ITM-POLICE-RIFLE	The folded rifle
+311	12	mansionguns		The mansion guards' weapons
+311	13	philipsgun	ITM-PHILIPS-SIDEARM	Philips's sidearm
+311	14	missile	ITM-CADENS-STRIKE-MUNITION	The strike that drops Kain
+311	15	opsguns		The operatives' long guns
+311	P1	regcopgun		The cop's holstered gun at the counter
+312	1	knife1	ITM-NIGHT-KNIGHT-COMBAT-KNIFE	Night Knight's combat knife
+312	2	dagger	ITM-DAGGER	The dagger on Firas's filing cabinet
+312	3	knife2		The mansion guard's knife
+313	1	brokenbottle		The bottle broken over Firas in the park
+313	2	winebottle		The wine bottle
+313	3	plank	ITM-SHIPPING-CRATE-PLANK	The broken crate plank
+313	4	pipe	ITM-LEAD-PIPE	The lead pipe
+313	5	batons		The squad's batons
+313	6	wrench	ITM-CONSTRUCTION-SITE-WRENCH	The wrench
+313	7	rebar	ITM-VICTOR-REBAR-STAFF	Crimson Sable's rebar staff
+313	8	victorstaff		Victor's staff at the docks
+313	9	bat1		The bat at the bodega
+313	10	armrests	ITM-CHAIR-ARMRESTS	The chair armrests
+313	11	newstaff		Victor's collapsible staff
+313	P1	riotbatons		Riot batons
+314	1	smoke1	ITM-SMOKE-GRENADES	Smoke grenades
+314	2	flashbang	ITM-POLICE-FLASHBANGS	Flashbang
+314	3	smoke2		Smoke canisters at the docks
+314	4	smoke3		Champagne-bucket smoke grenades
+314	5	smokebelt		Tess's CADENS belt of smoke and flash
+320	1	antiques		The antiques and artifacts the Bacchus parents collect
+320	2	axe	ITM-CAMBODIAN-BATTLE-AXE	The battle axe from Cambodia
+320	3	teasets		The royal weapons and tea sets
+320	4	scrolls	ITM-CHOSEN-ONE-ARTIFACTS	The scrolls of the chosen one
+320	5	seed	MEC-HYPER-SEED ITM-HYPER-SEED SEC-HYPER-SEED	The Hyper Seed
+320	6	artifacts23	ITM-JERICHO-ARTIFACT-COLLECTION	The twenty-three cased artifacts
+320	7	heart	MEC-TAMOIS-HEART ITM-TAMOIS-HEART SEC-TAMOIS-HEART	The Heart of Tamois
+320	8	fragments4	SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA	The Heart fragments in the four officers
+320	9	hearts3	ITM-TAMOIS-HEARTS-IN-STORAGE SEC-OTHER-SEEDS-HEARTS-EXIST	The three Hearts in storage
+330	1	firasphone		Firas's phone
+330	2	farazphone		Faraz's phone
+330	3	ahdiaphone	ITM-AHDIA-PHONE	Ahdia's phone
+330	4	keycard		Penthouse keycard
+330	5	ruthphone	ITM-RUTH-PHONE	Ruth's phone
+330	6	tablet	ITM-RUTH-TABLET	Ruth's tablet
+330	7	housekey		Ahdia's front door key
+330	8	flyers		The community center flyers
+330	9	slides		Ryu's presentation
+330	10	raidpaper	ITM-CCPD-RAID-PAPERWORK SEC-CCPD-PLANS-TO-RAID-THE-OLD-CALEDONIA-COM	The raid paperwork
+330	11	missionlog		Ryu's mission log
+330	12	assessfile	ITM-RYU-ASSESSMENT-FILE-ON-AHDIA	Ryu's assessment file on Ahdia
+330	13	laptoptess		Tess's laptop
+330	14	kainfootage	ITM-PARKING-STRUCTURE-FOOTAGE	Kain's parking-structure footage
+330	15	classfolder	ITM-WHITFORD-CLASSIFIED-FOLDER-ON-CADENS	The CLASSIFIED folder
+330	16	vulndoc	ITM-CADENS-VULNERABILITIES-DOCUMENT SEC-CADENS-TECH-VULNERABILITY	The VULNERABILITIES document
+330	17	ruthfile	ITM-KAIN-FILE-ON-RUTH	The Ruth Carter file
+330	18	credphone	ITM-KAIN-CREDENZA-PHONE	Kain's credenza phone
+330	19	schematics	ITM-WAREHOUSE-SCHEMATICS	The warehouse schematics
+330	20	tessphone	ITM-TESS-PHONE	Tess's phone
+330	21	leahphone		Leah's phone
+330	22	tessphoto	ITM-PHOTO-IN-TESS-FATHER-PICTURE-FRAME	The photo in Whitford's frame
+330	23	planlaptop		The planning laptop
+330	24	drives	ITM-COPIED-DRIVES	Data drives
+330	25	jerichofiles		Jericho's research files
+330	26	robephone		The bathrobe woman's phone
+330	27	jerichofile		Jericho's file
+330	28	personnelwall	ITM-CADENS-PERSONNEL-FILES-ON-THE-TEAM	The CADENS personnel files
+330	29	bournfolder		The folder on Bourn's desk
+330	30	badge	ITM-CADENS-BADGE	The badge Bourn offers Ahdia
+330	31	lateauth	ITM-EXECUTIVE-AUTHORIZATION-SHEET	The authorization that came late
+330	32	girlfile		Kain's file on Ahdia
+330	P1	koredephone		Korede's phone and stream
+330	P2	tessoldphone		Tess's phone, years ago
+330	P3	leahkeys		Leah's keys
+330	P4	speechpages		Geneva's printed speech
+330	P5	crossedpage		The crossed-out page Bourn keeps
+330	P6	hallphone		The phone left recording on the hall floor
+330	P7	visitorbadge		Ruth's CADENS visitor's badge
+330	P8	floorplan		The CADENS floor plan Tess reads from
+340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
+340	2	belt		The utility belts
+340	3	gloves1		Firas's gloves
+340	4	ruthwatch		Ruth's watch
+340	5	squadmasks		The squad's masks
+340	6	windbreaker	ITM-RUTH-NORTH-FACE-WINDBREAKER	Ruth's windbreaker
+340	7	dinnerwear		Ahdia's dinner clothes
+340	8	guardclothes		The warehouse guard's blazer and turtleneck
+340	9	momapron		Naima's apron
+340	10	rings	ITM-KAIN-RINGS-AND-SUIT	Kain's rings
+340	11	kainsuit		Kain's gray suit and blazer
+340	12	hydration	ITM-HYDRATION-PACKS	The hydration pack
+340	13	stash	ITM-QUICK-CHANGE-STASH-BAGS	The squad's stash duffels
+340	14	helmets		Police helmets and face masks
+340	15	vest		The bulletproof vest
+340	16	hoodie		Tess's hood
+340	17	heelstess		Tess's stripper heels
+340	18	sneakers		Ahdia's sneakers
+340	19	pajamas	ITM-AHDIA-PLANK-AND-PAJAMAS	Ahdia's pajamas
+340	20	sleeves		Ahdia's worn cuffs
+340	21	nametag	ITM-LEAH-BEAN-POST-NAME-TAG	Leah's name tag
+340	22	jammerhelmet	ITM-LEAH-DERBY-HELMET	Leah's jammer helmet
+340	23	ryuglasses		Ryu's glasses
+340	24	scrubs		Gray scrubs
+340	25	domino	ITM-AHDIA-DOMINO-MASK	The domino mask
+340	26	crest	ITM-AUERBACH-CREST	The Auerbach crest
+340	27	ryubadge		Ryu's badge
+340	28	jerichoglasses		Jericho's glasses
+340	29	squadboots		The squad's boots
+340	30	ryuwind		Ryu's windbreaker and lanyard
+340	31	reddress	ITM-LEAH-RED-DRESS-AND-HEELS	Leah's red dress
+340	32	leahheels		Leah's heels
+340	33	aprons		Catering aprons
+340	34	cardigan		Jericho's cardigan
+340	35	kainshoe		Kain's shoe
+340	36	bathrobe		The woman's bathrobe and slippers
+340	37	docjacket		The jacket Firas puts on Jericho
+340	38	grapple		The grapple spool
+340	39	derbyboots		Leah's boots with derby laces
+340	40	tankuniforms		The enhanced officers' torn uniforms
+340	41	dreamhoodie		Ahdia's hoodie
+340	42	gown	ITM-AHDIA-HOSPITAL-GOWN	The hospital gown
+340	43	firasjacket		Firas's jacket and shirts
+340	44	ahdiacoat		Ahdia's coat and socks
+340	45	ryutie		Ryu's tie
+340	46	benvest		Ben's old vest
+340	47	leahpads		Leah's skating pads
+340	48	ruthharness		Ruth's rebuilt harness
+340	49	whitecoat		The Intermediary's white coat
+340	P1	bensuit		Ben's security suit, earpiece and lanyard
+340	P2	genevashoes		Geneva's shoes
+340	P3	bourncollar		Bourn's collar and jacket
+350	1	pierogi		The pierogies of Little Poland
+350	2	dumpster1		The dumpsters in the bakery alley
+350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
+350	4	campfire		The campfire and kindling
+350	5	pancakes		Chocolate chip pancakes
+350	6	parentsgear	ITM-PARENTS-EXCAVATION-EQUIPMENT	The parents' excavation equipment
+350	7	alarmclock		Ahdia's alarm
+350	8	nightstand		Ahdia's nightstand
+350	9	ahdiatv		Ahdia's TV
+350	10	cigs		Ahdia's cigarettes
+350	11	bardrinks		The drinks at the restaurant bar
+350	12	elevbutton		The bloody elevator button
+350	13	towel		The towel on Firas's wound
+350	14	medbag	ITM-RUTH-MEDICAL-KIT	Ruth's medical bag
+350	15	couch		Ahdia's couch
+350	16	fragments	ITM-SHOTGUN-FRAGMENTS	Fragments from Firas's wound
+350	17	cr7case		Ruth's metal case
+350	18	sheets		The guest bed's sheets and pillows
+350	19	picnic		The Overlook picnic
+350	20	singles		Tess's singles
+350	21	diamonds		The Kain family's diamonds
+350	22	crate	ITM-TRIOMF-CRATE	The box that holds the Hyper Seed
+350	23	whcrates		Other crates at the dockside warehouse
+350	24	snacks		Ahdia's snacks and drinks
+350	25	dyepack		The dye pack Ahdia imagines
+350	26	containers	ITM-SHIPPING-CONTAINER-STACKS	The stacked shipping containers at the docks
+350	27	garbagebin		The garbage bin Ahdia climbs
+350	28	couscous		Naima's couscous and bagita
+350	29	flashlights		Flashlights at the warehouse
+350	30	meds		Gloom Girl's medication
+350	31	copflashlight		The minivan officers' flashlights
+350	32	carseat		The child's car seat
+350	33	siteflash		Police flashlights at the construction site and rooftop
+350	34	workbench		The workbench at the construction site
+350	35	mats		The Academy mats
+350	36	plyobox		The plyo box
+350	37	walltv		The gym's wall TV
+350	38	remote		The gym TV remote
+350	39	filecab		Firas's filing cabinet
+350	40	vault		The blue foam vault
+350	41	acunit		The Academy's air-conditioning unit
+350	42	coffeecups		Mack's coffee cups
+350	43	foldchair		The folding chair on the roof
+350	44	mug	ITM-COFFEE-MUG	Ahdia's coffee mug
+350	45	punchbag	ITM-LEAH-PUNCHING-BAG	Leah's punching bag
+350	46	droppedbook		The book Ahdia dropped in frozen time
+350	47	mopcart		The janitor's mop cart
+350	48	conftable		The CADENS conference table
+350	49	waterbottle		The water bottle
+350	50	expwatch		The expensive watch
+350	51	wallclock	ITM-PENTHOUSE-WALL-CLOCK	The wall clock that runs fast
+350	52	microwave		Ahdia's microwave
+350	53	stoveclock		Ahdia's stove clock
+350	54	fridge		Ahdia's refrigerator
+350	55	pillow		The test pillows
+350	56	photoframe	ITM-FRAMED-PHOTO	The framed photo Ahdia breaks
+350	57	cushions		Ahdia's practice furniture (cushions, cereal boxes, ottoman)
+350	58	ruthbooks		Ruth's medical journal and textbook
+350	59	fridgephotos	ITM-RUTH-FRIDGE-PHOTOS	Photos of Ruth and Firas
+350	60	sertraline	ITM-TESS-SERTRALINE-BOTTLE SEC-TESS-IS-ON-ANTIDEPRESSANTS	Tess's Sertraline bottle
+350	61	futon		Tess's futon
+350	62	donjar	ITM-COMMUNITY-CENTER-DONATION-JAR	The donation jar
+350	63	weddingphoto	ITM-VICTOR-WEDDING-PHOTO	Victor's scratched wedding photo
+350	64	doorstop		The community center doorstop
+350	65	workbooks		Leah's anger workbooks
+350	66	ibuprofen		Ahdia's ibuprofen
+350	67	ryuchair		Ryu's wheeled chair and stool
+350	68	ryumonitors		Ryu's lab monitors, consoles and cables
+350	69	mannequin		The armory mannequin
+350	70	armmirror		The armory mirror
+350	71	tq7bed		The bed and nightstand in Temporary Quarters 7
+350	72	bunkerchairs		The bunker chairs
+350	73	foamblock		The foam block
+350	74	dummy	ITM-ACADEMY-TRAINING-DUMMY	The training dummy
+350	75	weightmachine	ITM-ACADEMY-WEIGHT-MACHINE	The weight machine
+350	76	bench1		The community center bench
+350	77	tissues		Ryu's box of tissues
+350	78	dinnertray		Kain's dinner tray
+350	79	kaindesk		Kain's desk in the tower office
+350	80	scotch		Whitford's scotch
+350	81	jtable		The steel table in the vault
+350	82	trapflash		Police flashlights at the docks trap
+350	83	pallet		The stacked pallet Leah goes through
+350	84	obschair		The chair in the CADENS medical bay
+350	85	readydesk		The desk kept ready for Ruth
+350	86	testdummy		The dummy in the test chamber
+350	87	hardcase		The hard case of vials
+350	88	traytable		The tray table by Ahdia's bed
+350	89	patientbed		Ahdia's bed in medical
+350	90	energycans		Tess's energy-drink cans
+350	91	mattress		The mattress and duffel upstairs
+350	92	gearbag		The gear bag
+350	93	acadcouch		The Academy couch
+350	94	firaschair		The chair Firas sits in for the gala plan
+350	95	gymmirrors		The Academy mirrors
+350	96	milkcrate		Tess's milk crate
+350	97	chiprack		The bodega chip rack
+350	98	rodcup		Mr. Rodriguez's paper cup of coffee
+350	99	planmarker		Ben's marker
+350	100	warmtrays		The caterers' warming trays
+350	101	champbucket		The champagne bucket
+350	102	breadbasket		The bread basket and napkin dispenser
+350	103	tablecloth		The caterers' tablecloth
+350	104	statue	ITM-KAIN-BRONZE-STATUE	The bronze Kain statue
+350	105	gardentables		The gala tables on the west lawn
+350	106	painting	ITM-PAINTING-IN-KAIN-OFFICE	The painting of the torn sky
+350	107	workstation		Jericho's workstation
+350	108	jcoffee		The coffee at Jericho's workstation
+350	109	plinth		The plinth and case
+350	110	officecarpet		The mansion office carpet
+350	111	bookcases		The mansion office bookcases
+350	112	chandelier		The chandelier
+350	113	kainchair		Kain's office chair
+350	114	desk		The oak desk
+350	115	drape		The drape
+350	116	acadboard		The Academy whiteboard
+350	117	alleycrate		The milk crate in the row house alley
+350	118	holdbench		The transport benches
+350	119	selfchair		The chair that adjusts itself
+350	120	casecart		The cart with the armor cases
+350	121	dreamcup		The coffee cup in the dream
+350	122	dosecabinet		The medical cabinet
+350	123	medclock		The wall clock in Ahdia's medical room
+350	124	padthai		Ahdia's pad thai
+350	125	smokealarm		Ahdia's smoke alarm
+350	126	gobag		Firas's go-bag
+350	127	bourndesk		Bourn's desk and chair
+350	128	fireplace		The fireplace in the team's room
+350	129	geartable		The coffee table covered in gear
+350	130	coilline		The coil of line
+350	131	duffel1	ITM-AHDIA-DUFFEL-BAG	Ahdia's packed duffel
+350	132	podium		The podium and flags at Kain's press conference
+350	133	emptytank		The empty tank, number forty-seven
+350	P1	cageshape		The shape with too many sides
+350	P2	lunchbag		Ryu's lunch bag and ice pack
+350	P3	bailmoney		Leah's bail money in singles
+350	P4	banners		The Geneva banners
+350	P5	venddinner		Geneva's vending-machine dinner
+350	P6	genpodium		The convention podium
+350	P7	pastries		Victor's box of pastries
+350	P8	drawing		Jericho's drawing on the glass
+360	1	aircon1		The industrial air conditioner on Firas's route
+360	2	scaffold0		The scaffolding on Firas's route
+360	3	lumber1		The stack of lumber on Firas's route
+360	4	telepole		The telephone pole
+360	5	whlight		The light over the crate
+360	6	ropes	ITM-RESTRAINTS-ON-KAIN-AND-HIS-MEN	The ropes, zip ties and chains
+360	7	breakers		The warehouse breakers
+360	8	zipties		Zip ties
+360	9	cuffs	ITM-OFFICERS-HANDCUFFS	Police handcuffs
+360	10	platform		The window cleaners' platform
+360	11	scaffold1		The scaffolding Gloom Girl hides under
+360	12	floodlights		Floodlights at the docks trap
+360	13	yardlights		The container yard lights
+360	14	bollard		The bollard
+360	15	labsink		The research lab sink
+360	16	plate	ITM-KAIN-PANIC-PLATE	The floor plate alarm
+360	17	mbreakers		The mansion breaker box
+360	18	molding		The mansion office crown molding
+360	19	mailbox		The mailbox on Main Street
+360	20	hydrant		The hydrant on Main Street
+360	21	parksign		The parking sign on Main Street
+360	22	meter		The parking meter on Main Street
+360	23	lightpole		The light pole on Main Street
+360	P1	riotshields		Riot shields
+410	1	caledonia	LOC-CALEDONIA	Caledonia
+410	2	rooftop1		State and Telegraph rooftop
+410	3	lpoland	LOC-LITTLE-POLAND	Little Poland
+410	4	roofroute		The rooftop route to Little Poland
+410	5	fireescape		Fire escapes
+410	6	renata		Alley of Renata's Bakery
+410	7	grandave		Grand Avenue
+410	8	restaurant		The dinner restaurant
+410	9	airport		The airport
+410	10	hospital	LOC-HOSPITAL	The hospital where Ruth works
+410	11	subway		The Caledonia subway
+410	12	park		The park
+410	13	overlook	LOC-OVERLOOK	The Overlook
+410	14	museum	LOC-MUSEUM	Natural History Museum
+410	15	cafe1		The cafe across from the museum
+410	16	docks	LOC-DOCKS	The docks, Caledonia Harbor
+410	17	seveneleven		7-Eleven
+410	18	rivers		The twin rivers
+410	19	junctions		The Junctions
+410	20	patrolroof		The patrol rooftops above the minivan stop
+410	21	minivanalley		The alley by the minivan stop
+410	22	minivanstreet		The street of the minivan stop
+410	23	site		The construction site
+410	24	bridge	LOC-DOUGLASS-BRIDGE	Frederick Douglass Bridge
+410	25	vestibule		The rooftop with the brick vestibule
+410	26	beanpost	LOC-BEAN-POST	The Bean Post
+410	27	commcenter	LOC-OLD-CALEDONIA	The community center, Old Caledonia
+410	28	firestair		The fire stair where Ahdia carries Gloom Girl
+410	29	waterfront		The waterfront ambush site
+410	30	cryalley		The alley where Ahdia collapses
+410	31	parkstruct		The parking structure
+410	32	montclair	LOC-MONTCLAIR	Montclair Country Club
+410	33	stagingroof		The staging roof
+410	34	bodega	LOC-RODRIGUEZ-BODEGA	Rodriguez's Bodega, Morrison Street
+410	35	derbytrack		The roller derby track
+410	36	loadingdock		The loading dock where Tess leaves Jericho
+410	37	rowalley		The row house alley
+410	38	rowhouse		The row house on the alley
+410	39	aptbuilding		The apartment building Kain walks through
+410	40	mainstreet	LOC-MAIN-STREET	Main Street
+410	41	downtown		Downtown Caledonia
+410	42	bank		The bank
+410	43	pharmacy		The pharmacy on Main Street
+410	44	mainalley		The alley mouth on Main Street
+410	45	sandwichplace		The sandwich place doorway
+410	46	flightroof		The highest roof in the city
+410	47	flightroof2		The residential roof under Ahdia's craft
+410	48	drillschool		The school with the drill stairwell
+410	49	cornerstore		The corner store
+410	P1	marchroute		The march route, worst-off blocks to gentrified
+410	P2	marchstreet		The street where the police line closes
+410	P3	oldroof		The rooftop gap in the flashback
+410	P4	precinct		The police station (desk, lobby, interview room, steps)
+410	P5	convcenter		The convention center
+410	P6	genevadoor		The door with Geneva's name, backstage
+410	P7	dressingroom		Geneva's dressing room
+410	P8	hallstage		The convention hall: stage, aisle and wings
+410	P9	rig		The lighting rig and catwalk
+420	1	bacchushome		The Bacchus family home
+420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
+420	3	firasapt		Firas's apartment
+420	4	elevator1		The penthouse elevator
+420	5	pentbath		Ahdia's bathroom
+420	6	guestroom		Ahdia's guest bedroom
+420	7	stairwell		The stairwell of Ahdia's building
+420	8	kitchen		Ahdia's kitchen
+420	9	ruthapt		Ruth's apartment
+420	10	tessapt		Tess's studio
+420	11	leahapt		Leah's apartment
+420	P1	bathroom		The bathroom mirror
+420	P2	ahdiaroom		Ahdia's room
+430	1	academy	LOC-ACADEMY ITM-ACADEMY	The parkour school (the Academy)
+430	2	academyoffice		Firas's office at the Academy
+430	3	climbwall		The Academy climbing wall
+430	4	acadroof		The Academy roof
+430	5	upstairsroom		The room over the Academy office
+440	1	opscenter	LOC-CADENS-HQ	CADENS operations center
+440	2	cadenshq		The CADENS facility as a whole
+440	3	confroom		CADENS conference room
+440	4	wellwindow		The window over the CADENS facility
+440	5	cadenshalls		CADENS corridors
+440	6	research		CADENS Research Division
+440	7	medbay	ITM-CADENS-MEDICAL-BAY	CADENS medical bay
+440	8	changeroom		The CADENS changing room
+440	9	armory		CADENS armory
+440	10	firerange		The armory firing range
+440	11	trainroom		CADENS training room
+440	12	tq7		Temporary Quarters 7
+440	13	bunker		The surveillance bunker
+440	14	bunkerlift		The elevator at CADENS
+440	15	obswindow		The observation window over Ahdia
+440	16	mainlab	ITM-CADENS-RESEARCH-LAB	The main research lab
+440	17	dronechamber		The drone test chamber
+440	18	chamberwindow		The test chamber window
+440	19	patientroom		Ahdia's room in medical
+440	20	landingpad		The landing pad
+440	21	briefing		The briefing room
+440	22	bournoffice		Bourn's office
+440	23	hangar		The CADENS hangar
+440	P1	mcc	LOC-MCC ITM-MCC	The MCC
+440	P2	glasslab		The glass-sided lab where Jericho works
+450	1	warehouse	ITM-KAIN-WAREHOUSE	Kain's dockside warehouse
+450	2	skylight		The dockside warehouse's roof windows
+450	3	catwalk		The dockside warehouse catwalk
+450	4	trapdoor		The dockside warehouse trapdoor
+450	5	whstairs		The dockside warehouse stairs
+450	6	kainoffice	LOC-KAIN-TOWER	Kain's office over the city
+450	7	kainwindow		The window of Kain's tower office
+450	8	artvault	ITM-KAIN-VAULT	The vault under the tower
+450	9	towerlift		The tower elevator
+450	10	district7		The District 7 warehouse
+450	11	loadingdock1		The loading dock at District 7
+450	12	containeryard		The container yard
+450	13	mansion	LOC-KAIN-MANSION	Kain's mansion
+450	14	mvault		The mansion basement vault
+450	15	mkitchen		The mansion kitchen
+450	16	winecellar		The wine cellar
+450	17	moffice		The mansion office
+450	18	mstairs		The mansion stairs
+450	19	westlawn		The west lawn
+450	20	linencloset		The linen closet
+450	21	mbalcony		The mansion office balcony
+450	22	fountain		The fountain
+450	23	moffglass		The mansion office's west window
+450	24	elecroom		The electrical room
+450	25	hedge		The mansion hedge
+450	26	kainlift		The elevators down to the tank room
+450	27	tankroom	ITM-KAIN-CLONE-TANKS	The tank room under the building
+450	28	tanks		The tanks with the Kain copies
+460	1	usa		The United States
+460	2	glacier	LOC-MONTANA	Glacier National Park, Montana
+460	3	childcare		The Army base childcare
+460	4	cambodia		Cambodia
+460	5	montanalog		The Montana campground
+460	6	bali		Bali
+460	7	africa		The African plains
+460	8	canada		Canada
+460	9	mexico		Mexico
+460	10	maghreb		The Maghreb dig site
+460	11	marseille		Marseille
+460	12	paris		Paris
+460	P1	exile	LOC-EXILE-ISLAND MEC-EXILE-ISLAND	Exile Island
+470	1	kitchen_dream		Ahdia's dream of her mother's kitchen
+470	2	dreamstreet		The rewinding street
+470	3	hall		The hallway of doors
+470	P1	skyplace		The place with no ground and no sky
+470	P2	between	LOC-THE-BETWEEN MEC-THE-BETWEEN	The Between
+510	1	squad	ORG-GO-SQUAD	The Go Squad
+510	2	nonprofit		Victor's non-profit
+510	3	derby	ORG-ROLLER-DERBY	Caledonia Roller Derby team
+510	4	advocacy		Victor's consumer advocacy group
+520	1	ccpd	ORG-CCPD	Caledonia Police (CCPD)
+520	2	usarmy		U.S. Army
+520	3	marines		The Marines
+520	4	swat		SWAT
+520	5	cadens	ORG-CADENS SEC-CADENS	CADENS
+520	6	fbi		FBI
+520	7	cia		CIA
+520	8	sap		Special Access Programs
+520	9	pentagon		The Pentagon
+520	10	nationalguard		The National Guard
+530	1	insurer		The insurance company
+530	2	triomf	ORG-TRIOMF	TRIOMF
+530	3	kainpac	ORG-KAIN-PAC THR-KAIN-PAC-DONATION	Kain's foundation
+530	P1	conclave	ORG-CONCLAVE	The Conclave
+540	1	tuckershow	ORG-CARL-TUCKER-TONIGHT THR-CARL-TUCKER-TONIGHT-MEDIA-NARRATIVE	Carl Tucker Tonight
+540	2	kainads		Harding Kain's TV ads
+550	1	mit		MIT
+550	2	hopkins		Johns Hopkins
+610	1	timepower	MEC-TIME-POWER THR-AHDIA-LEARNING-HER-POWER SEC-AHDIA-FREEZE	Time power
+610	2	strength		Enhanced strength
+610	3	teleport		Tess's teleportation (by FAERIS)
+610	4	squadpowers		The Go Squad's powers, spoken of as a set
+610	5	translocation	MEC-FAERIS-TELEPORT	Translocation (FAERIS)
+610	6	forceamp	SEC-AHDIA-S-FORCE-AMPLIFICATION-ON-RELEASE	Force amplification
+610	7	slowself		Selective time control of her own body
+610	8	smallfield		Shrinking the time field
+610	9	dilation		Time bubbles around others, amplified by FAERIS
+610	10	leap		Ben's super-jump (by Ahdia and FAERIS)
+610	11	charge		Leah's speed charge (by Ahdia and FAERIS)
+610	12	grip		Victor's strength (by Ahdia and FAERIS)
+610	13	callouts	THR-DOES-RUTH-HAVE-A-POWER SEC-WHETHER-RUTH-HAS-A-POWER-OF-HER-OWN	Ruth's callouts
+610	14	tankstrength	THR-TANK SEC-SOURCE-OF-THE-TANK-S-ENHANCEMENT	Tank strength
+610	15	heartnear		The Heart's effect on time and things near it
+610	16	heartbond		The Heart's power: bonding with a body and remaking it
+610	17	kainsize		Kain's growth and strength
+610	18	bluefield	SEC-SEED-CAN-RUN-BOTH-DIRECTIONS-AT-ONCE	Pushing and pulling at once
+610	19	pushpower	SEC-AHDIA-CAN-ALSO-ACCELERATE-TIME	Pushing time forward (speeding up)
+610	20	heartdraw		The Heart's light leaving people and going back into Kain
+610	21	transcend		Ahdia outside her body, in the hallway of doors
+610	22	ruthlifted		Ruth's lift off the gravel (nothing on the page explains it)
+610	P1	rewind		Rewinding time
+620	1	parkour		Parkour and freerunning
+620	2	jargon		Radio jargon
+620	3	stealth		Stealth and disappearing
+620	4	fighting		Hand to hand fighting
+620	5	archaeology		Archaeology and antiquities
+620	6	medicine		Medicine
+620	7	tactics		Tactics and planning
+620	8	kravmaga		Krav Maga
+620	9	judo		Judo
+620	10	bending		Flexibility and close grappling
+620	11	infiltration		Infiltration and reconnaissance
+620	12	handling		Ryu's FAERIS handling and science
+620	13	formation		Squad formations
+620	14	filming		Tess's filming and reading people
+620	15	disguise		Undercover disguise
+620	16	gadgets		Building gadgets
+620	17	interrogate		Interrogation and negotiation
+630	1	p_all		All parkour and freerunning moves
+630	2	p_run		Sprint or running line
+630	3	p_wallrun		Wall run
+630	4	p_kong		Kong vault
+630	5	p_roll		Roll (safety roll, dive roll)
+630	6	p_drop		Drop
+630	7	p_leap		Leap or jump
+630	8	p_lache		Lache
+630	9	p_land		Safety landing
+630	10	p_climb		Climb
+630	11	p_dive		Dive
+630	12	p_kash		Kash vault
+630	13	p_pop		Pop vault
+630	14	p_catpass		Catpass
+630	15	p_hang		Hang
+630	16	p_balance		Balance
+630	17	p_swing		Swing
+630	18	p_kipup		Kip-up
+630	19	p_crawl		Crawl
+630	20	p_dodge		Change of direction
+630	21	p_glide		Glide on the wings
+640	1	h_all		All hand-to-hand moves
+640	2	h_elbow		Elbow
+640	3	h_punch		Punch
+640	4	h_dodge		Duck or dodge
+640	5	h_block		Block or parry
+640	6	h_grab		Grab
+640	7	h_shove		Shove
+640	8	h_throw		Throw or takedown
+640	9	h_weapon		Strike with something in the hand
+640	10	h_krav		Reads as Krav Maga: close defense against a gun (Claude's reading)
+640	11	h_closein		Closing the distance
+640	12	h_armbreak		Arm break
+640	13	h_scissor		Leg lock on the head or neck
+640	14	h_slap		Slap
+640	15	h_kick		Kick
+640	16	h_headknock		Head strike
+640	17	h_pin		Pin or restraint
+640	18	h_disarm		Disarm
+640	19	h_armlock		Arm lock
+640	20	h_charge		Charge, tackle or shoulder
+640	21	h_pressure		Touch placed in frozen time
+640	22	h_choke		Choke or crush
+640	23	h_knockout		Knockout, method not shown
+640	24	h_escape		Working out of a hold
+710	1	rulesecret	THR-GO-SQUAD-RULES	Squad rule: stay secret, stay hidden, never take credit
+710	2	galasetup		The charity gala for the rich
+710	3	motto		"No better place, no better time"
+710	4	parentsgone	THR-BACCHUS-PARENTS SEC-WHAT-HAPPENED-TO-THE-BACCHUS-PARENTS	The parents' disappearance in Montana
+710	5	secrethelp		Ahdia fixes things for people without being seen
+710	6	doors		The hallway of doors, and the other lives
+710	7	powercost		Freezing time costs Ahdia something
+710	8	firasshot	THR-FIRAS-WOUND-AND-FATE	Who shot Firas
+710	9	cr7thread		CR-7 tested on Firas
+710	10	firasrecovery	SEC-FIRAS-CONDITION	Firas's recovery
+710	11	codenamesout	SEC-TESS-USED-THE-CODENAMES-IN-HER-POSTS	The codenames are public
+710	12	ruleguns		Squad rule: no guns
+710	13	kainhunt	THR-KAIN-RISE-AND-PLANS SEC-KAIN-PLANS	Kain collects artifacts
+710	14	jericho_rescue	THR-JERICHO-KIDNAPPING-AND-RESCUE SEC-JERICHO-KIDNAP	Rescue Dr. Jericho
+710	15	firasleft		Firas is left behind
+710	16	firasgone	SEC-FIRAS-S-FATE	Firas goes into the singularity
+710	17	deadinside		"Already dead inside"
+710	18	ahdiashot	SEC-AHDIA-WAS-SHOT-AT-THE-WAREHOUSE	Ahdia is shot in the chest
+710	19	ahdiadead	THR-AHDIA-BELIEVED-DEAD	Ahdia is believed dead
+710	20	rocketmystery	SEC-WHO-SAVED-THE-TEAM-AT-THE-WAREHOUSE-AND	How the squad survived the rocket
+710	21	mercykain	SEC-AHDIA-SAVED-KAIN-FROM-THE-WAREHOUSE-BLAS	Ahdia saved Kain
+710	22	minivanstop	THR-MINIVAN-TRAFFIC-STOP	The minivan stop
+710	23	leak	THR-WHO-LEAKED-THE-TEAM-LOCATIONS SEC-WHO-FED-THE-POLICE-THE-TEAM-S-LOCATIONS	How the police found the squad
+710	24	elvis		"Elvis has left the building"
+710	25	gloomjump	SEC-GLOOM-GIRL-S-FATE-AFTER-THE-BRIDGE-JUMP	Gloom Girl jumps off the bridge
+710	26	victorleah		Victor and Leah
+710	27	gunsfail	SEC-WHY-THE-SWAT-GUNS-WOULD-NOT-FIRE	The SWAT guns do not fire
+710	28	superkick		Sudden strength on the rooftop
+710	29	superjump		Night Knight's quarter-mile jump
+710	30	tessteleport	THR-WHY-TESS-POWER-STILL-WORKS SEC-TESS-S-TELEPORTATION-STILL-WORKS	Tess can't repeat the teleport
+710	31	disband		Disbanding the squad
+710	32	bigmission	THR-CADENS-AND-THE-COMING-THREAT SEC-COSMIC-THREAT-IS-COMING	The bigger mission coming
+710	33	joincadens	THR-AHDIA-AND-CADENS	Ahdia joins CADENS
+710	34	faerislearn	THR-FAERIS-DRONES-LEARNING-AHDIA-POWER SEC-FAERIS-DRONES-ARE-LEARNING-TO-REPLICATE	FAERIS learns to enhance without Ahdia
+710	35	heartzero		Ahdia walked with no heartbeat
+710	36	seedvision	SEC-WHAT-AHDIA-EXPERIENCED-DURING-THE-BONDIN	What Ahdia saw when she bonded
+710	37	watcher		The huge thing that watches Ahdia
+710	38	unmovingseed		Temporalists stuck in "The Unmoving"
+710	39	lipsmoving		What Ahdia said on the dock
+710	40	angertrigger		Anger starts the freeze, calm ends it
+710	41	ambushreplay		The police ambush, shown
+710	42	teachworth		Ruth will teach Ahdia her worth
+710	43	freetime		"Free practice space"
+710	44	clotheswear	ITM-AHDIA-CLOTHES	Ahdia's clothes wear out from freezing
+710	45	showup		"They kept showing up"
+710	46	faerisaware	SEC-FAERIS-DRONES-ARE-BECOMING-AWARE	FAERIS becomes aware
+710	47	biodecline		Ahdia's body is breaking down
+710	48	eighteen	THR-AHDIA-DECLINE-AND-TREATMENT SEC-AHDIA-DYING	Eighteen months to live
+710	49	seedspread		The Seed is replacing Ahdia
+710	50	whitfordhunt	THR-POLICE-VS-THE-GO-SQUAD SEC-POLICE-KNOW-ABOUT-AND-ARE-HUNTING-THE-GO	Chief Whitford hunts the squad
+710	51	ryuheart		Ryu's heart rate around Ahdia
+710	52	auerbach	THR-CODENAME-AUERBACH SEC-AHDIA-IS-AUERBACH	Codename Auerbach
+710	53	trap	THR-KAIN-TRAP-FOR-THE-GO-SQUAD SEC-DOCK-WAREHOUSE-TIP-IS-A-KAIN-WHITFORD-TR	The trap at District 7
+710	54	kainwantsresearch		Kain wants Ruth's research
+710	55	kainkill		Kain wants the squad eliminated
+710	56	warrant	THR-AUTHORIZATION-THAT-NEVER-CAME SEC-CADENS-AUTHORIZATION-WAS-STALLED-FROM-AB	CADENS will not go without clearance
+710	57	heartuse		The Heart will be used on people
+710	58	callerstrain		The caller wants the squad kept under strain
+710	59	unpowered	SEC-TEAM-WENT-AFTER-KAIN-WITHOUT-POWERS	The squad fights without powers
+710	60	rutherisback	THR-RUTH-MISSING-SINCE-THE-DOCKS SEC-RUTH-WHEREABOUTS	Ruth returns with CADENS
+710	61	liaison	THR-RUTH-AND-CADENS	Ruth becomes CADENS liaison
+710	62	liebroken	THR-TEAM-TRUST-IN-RUTH SEC-TEAM-S-BREAK-WITH-RUTH SEC-RUTH-IS-WORKING-WITH-CADENS-KNEW-ABOUT-A	The team finds out Ruth lied
+710	63	stopusing		CR-7 only works if Ahdia stops using the power
+710	64	photothread		The photo folded in Whitford's frame
+710	65	kainheart	SEC-KAIN-FUSED-WITH-THE-TAMOIS-HEART	Kain takes the Heart
+710	66	kaingod		Kain wants to supply god-like power
+710	67	policeproof		The proof against the police
+710	68	gloomname	THR-TESS-WANTS-A-NEW-NAME	Tess wants a new name
+710	69	kainclock	SEC-HEART-IS-CONSUMING-KAIN	Kain will complete or die
+710	70	jerichocustody		Jericho goes into protective custody
+710	71	needtemporalist		Only a Temporalist can stop Kain
+710	72	squadoffer		CADENS offers the squad a place
+710	73	reddoor		The red door: pushing instead of pulling
+710	74	hiddendose	SEC-AHDIA-SKIPPED-THE-EIGHTH-DOSE	Ahdia keeps the eighth dose
+710	75	weneedtotalk		"Later": Ahdia and Firas will talk
+710	76	wekilledthem		"We killed them"
+710	77	chain		The squad pulls Ahdia back
+710	78	fissures		Her skin opens and shows light
+710	79	seeddormant	THR-IS-THE-SEED-DORMANT SEC-AHDIA-S-SEED-IS-DORMANT	The Seed has gone dormant
+710	80	quitfight	THR-DOES-THE-GO-SQUAD-CONTINUE	Whether the Go Squad goes on
+710	81	ruthlift		Ruth's heels lift off the gravel
+710	82	moreshearts		Three more Hearts in storage
+710	83	girlplan	THR-TRIOMF-PLAN-TO-ELIMINATE-AHDIA	Ahdia matters more than Kain thought
+710	84	notdone		Someone is not done with Kain
+710	P1	march		The march
+710	P2	isaiahkilling		Webb's killing of Isaiah Bennett
+710	P3	kettle		The kettle and the pile
+710	P4	million		The million views
+710	P5	firasline		Firas's line on fear
+710	P6	tearing		The tearing: Eidolon's origin
+710	P7	genevashot	THR-GENEVA-ASSASSINATION	Geneva's assassination
+710	P8	convention		The convention and Geneva's speech
+710	P9	tesssuspect		Suspicion falls on Tess
+710	P10	ball		The policeman's ball
+710	P11	basics		The squad goes back to basics without powers
+710	P12	firashaunts		Firas haunts Ruth
+710	P13	secondmarch		The second march and riot
+710	P14	jerichohelp		Jericho's helpful act
+710	P15	elect		The election
+710	P16	bournfriend		Geneva and Bourn's friendship
+710	P17	sidelined		Ahdia's sidelining
+710	P18	ruthinside		Ruth investigates inside CADENS
+710	P19	ahdiaryu		Ahdia and Ryu's crush
+710	P20	kainrun		Kain's run for president
+710	P21	debate		The squad's debate after the march
+710	P22	bailout		Leah bails Victor out of holding
+710	P23	recapjoke		The Book 1 recap joke
+710	P24	protestwatch		The squad's days on protest watch
+710	P25	treatment		Ahdia's CR-7 treatment with Ryu
+710	P26	bengig		Ben's security job at the convention
+710	P27	genevabourn		Geneva and Bourn's scene before the speech
+710	P28	ryulift		Ryu asks Ahdia for a lift
+710	P29	stolengear		Ahdia took CADENS gear at the end of Book 1
+710	P30	uuptext		The "u up?" text
+710	P31	THR-AHDIA-SECRET-CAMPAIGN	THR-AHDIA-SECRET-CAMPAIGN	Ahdia secret campaign
+710	P32	THR-WORLD-NEWS-SEEDS	THR-WORLD-NEWS-SEEDS	World news seeds
+710	P33	THR-KAIN-HANDLER	THR-KAIN-HANDLER	Kain handler
+710	P34	THR-AHDIA-RUNS-SUPPORT-FROM-THE-MCC	THR-AHDIA-RUNS-SUPPORT-FROM-THE-MCC	Ahdia runs support from the MCC
+710	P35	THR-AHDIA-ITERATIONS	THR-AHDIA-ITERATIONS	Ahdia iterations
+710	P36	THR-WHAT-AHDIA-IS	THR-WHAT-AHDIA-IS	What Ahdia is
+710	P37	THR-CONCLAVE-INTEREST-IN-EARTH	THR-CONCLAVE-INTEREST-IN-EARTH	Conclave interest in Earth
+710	P38	THR-BELLATRIX-RETURNS-AS-GENEVA	THR-BELLATRIX-RETURNS-AS-GENEVA	Bellatrix returns as Geneva
+710	P39	THR-UTOPIA-ITERATIONS	THR-UTOPIA-ITERATIONS	Utopia iterations
+710	P40	THR-JERICHO-AMBITION	THR-JERICHO-AMBITION	Jericho ambition
+710	P41	THR-THE-HELMINTH	THR-THE-HELMINTH	The Helminth
+710	P42	cadensfuture		Bourn's agency hangs on the election
+710	P43	benheld		Ben is held as a witness
+710	P44	ruthleads		Ruth takes the chair
+710	P45	caseseized		Caledonia PD takes over the convention hall case
+710	P46	THR-AHDIA-AND-TIME-TRAVEL	THR-AHDIA-AND-TIME-TRAVEL	Ahdia and time travel
+710	P47	THR-AHDIA-AND-FIRAS	THR-AHDIA-AND-FIRAS	Ahdia and Firas
+720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
+720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
+720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
+720	4	firasvig	THR-FIRAS-SECRET-LIFE-REVEALED-TO-AHDIA SEC-FIRAS-LEADS	Firas is a vigilante
+720	5	ruthheld	SEC-WHY-RUTH-S-CAREER-WAS-SIDELINED	Why Ruth's career was buried
+720	6	kainseed	THR-WHAT-KAIN-HAS SEC-HOW-KAIN-ACQUIRED-THE-HYPER-SEED	Kain has the Hyper Seed
+720	7	kainknows	SEC-WHAT-KAIN-KNOWS	Kain knows vigilantes are on to him
+720	8	ahdiahelped	MEC-TEAM-TRIGGERS THR-TRUTH-ABOUT-THE-TEAM-POWERS SEC-POWERS-SOURCE	Ahdia caused the squad's "powers"
+720	9	tessdad	THR-TESS-AND-HER-FATHER	Tess is the Police Chief's daughter
+720	10	ruthreadies		Ruth learns the truth about the powers
+720	11	ahdiaalive	SEC-AHDIA-ALIVE	Ahdia is alive
+720	12	cadenswatch	SEC-CADENS-WATCHING-TEAM	CADENS is watching Ahdia
+720	13	cadenskain		CADENS was watching Kain first
+720	14	testpowers		CADENS was testing Ahdia
+720	15	victorwife	THR-VICTOR-SCRATCHED-OUT-WEDDING-PHOTO SEC-VICTOR-S-WEDDING-PHOTO-WITH-THE-WOMAN-S	The woman scratched out of Victor's photo
+720	16	deal		CADENS helps Ahdia fake the squad's powers
+720	17	payroll	SEC-POLICE-CHIEF-IS-ON-KAIN-S-PAYROLL	Whitford is on Kain's payroll
+720	18	jerichoahead		Jericho is ahead of CADENS
+720	19	cadensexposed	THR-KAIN-AND-WHITFORD-LEARN-OF-CADENS	Kain and Whitford learn of CADENS
+720	20	overseer	THR-OVERSEER-IDENTITY SEC-BOURN-IS-OVERSEER	The Overseer is Bourn
+720	21	callersecret	THR-BELLATRIX-RUNS-KAIN SEC-IDENTITY-OF-KAIN-S-UNNAMED-WOMAN-CALLER	The caller works with Kain
+720	22	donttell	SEC-AHDIA-OVERHEARD-FIRAS	Firas doesn't know Ahdia is alive
+720	23	tesswhy		Why Tess's teleport still works
+720	24	whosgiving	SEC-ENHANCER-IS-AHDIA	Ahdia is the source of the powers (team doesn't know)
+720	25	seedbearers		More Seeds and Seed-bearers
+720	26	eighthlie		Ahdia lied about the eighth dose
+720	27	kainclones	MEC-CLONE-AVATARS SEC-KAIN-IS-ONE-OF-MANY-CLONED-VESSELS	Kain has copies of himself
+720	28	hallwaysaw	THR-UNKNOWN-WOMAN-ENTITY SEC-ENTITY-IN-THE-HALLWAY	What Ahdia saw in the hallway
+720	29	kainlie	THR-PUBLIC-COVER-STORY SEC-DOWNTOWN-COVER-STORY	Kain blames an impersonator
+720	30	strings		Who held back the authorization
+720	31	vessels		Kain's bodies are vessels
+720	32	cadensreadings		The woman in the white coat has CADENS's readings
+720	33	bellarranges		"Bellatrix doesn't act. She arranges."
+720	P1	dronehint		The hint that FAERIS drones were used
+720	P2	shooterwho		Who shot Geneva: the reader isn't told
+720	P3	imfine		Ahdia hides how bad she is
+720	P4	honey		Bourn has Ahdia looked after with CR-7, a badly kept secret
+720	P5	SEC-AHDIA-SECRET-CAMPAIGN	SEC-AHDIA-SECRET-CAMPAIGN	Ahdia secret campaign
+720	P6	SEC-AHDIA-POWER-IS-LIVE	SEC-AHDIA-POWER-IS-LIVE	Ahdia power is live
+720	P7	SEC-AHDIA-TELEPORTS-IN-FROM-THE-MCC	SEC-AHDIA-TELEPORTS-IN-FROM-THE-MCC	Ahdia teleports in from the MCC
+720	P8	SEC-EARLIER-AHDIAS-PREVENTED-GENEVA-S-DEATH	SEC-EARLIER-AHDIAS-PREVENTED-GENEVA-S-DEATH	Earlier ahdias prevented Geneva’s death
+720	P9	SEC-WHAT-AHDIA-IS	SEC-WHAT-AHDIA-IS	What Ahdia is
+720	P10	SEC-GENEVA-IS-BELLATRIX	SEC-GENEVA-IS-BELLATRIX	Geneva is Bellatrix
+720	P11	SEC-AHDIA-PRIME-EXISTS	SEC-AHDIA-PRIME-EXISTS	Ahdia prime exists
+720	P12	SEC-BELLATRIX-IS-NAIMA	SEC-BELLATRIX-IS-NAIMA	Bellatrix is Naima
+720	P13	SEC-JERICHO-IS-THE-SHOOTER	SEC-JERICHO-IS-THE-SHOOTER	Jericho is the shooter
+730	1	overpolicing		How Caledonia is policed
+730	2	blackhole		The black hole and what escapes it
+730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
+730	4	temporalistlore	THR-TEMPORALIST-LINEAGE SEC-TEMPORALISTS	The Temporalist lineage
+730	5	unmoving		The Unmoving
+730	6	lifeforce		Life force and what the Seed replaced
+730	7	coldwar		Cataclysm history since the Cold War
+730	8	tiedtoseed		All cataclysm objects are tied to the Seed
+730	9	extempore		"Power Extempore", another name for the Seed
+730	10	kainwealth		How the Kain fortune was made
+730	11	powersingularity	THR-SINGULARITY-DOWNTOWN	The singularity
+730	12	terminus		Terminus-level events
+730	P1	haze		The haze of what the city feels
+730	P2	fearamp	MEC-EIDOLON-FEAR	Eidolon's fear amplification
+730	P3	dictators		The disappearing dictators
+730	P4	MEC-HUMAN-AVATARS	MEC-HUMAN-AVATARS	Human avatars of the superior beings
+730	P5	drain		Ahdia drains whether or not she turns time back
+730	P6	MEC-HELMINTH-FEEDING	MEC-HELMINTH-FEEDING	The Helminth and the Seeds as chum
+730	P7	MEC-SEED-BONDING	MEC-SEED-BONDING	Seed bonding
+730	P8	MEC-CONSTANTS	MEC-CONSTANTS	Constants across timelines
+730	P9	MEC-TIME-TRAVEL	MEC-TIME-TRAVEL	Time travel and timeline erasure
+730	P10	MEC-BASELINE	MEC-BASELINE	Cellular baseline and its decay
+740	1	aref_all		Ahdia's pop culture references, all
+740	2	aref_sj		Ahdia's pop culture references: spoken, a joke
+740	3	aref_sp		Ahdia's pop culture references: spoken, not a joke
+740	4	aref_nj		Ahdia's pop culture references: narrated, a joke
+740	5	aref_np		Ahdia's pop culture references: narrated, not a joke
+740	6	starwars		Star Wars
+740	7	batmanref		Batman
+740	8	daredevil		Daredevil
+740	9	lycra		Lycra
+740	10	tabletopfb		Electronic tabletop football
+740	11	burgerking		Burger King
+740	12	hawking		Hawking radiation
+740	13	schrodinger		Schrödinger's cat
+740	14	redlight		Red light, green light (the game)
+740	15	hideseek		Hide-and-go-seek
+740	16	tarzan		Tarzan
+740	17	greys		Grey's Anatomy
+740	18	moviedeath		Movie death scenes
+740	19	finememe		The "This is fine" meme
+740	20	usanetwork		USA Network
+740	21	breakingbad		Breaking Bad
+740	22	crimemovies		Crime movies
+740	23	medshows		TV medical dramas in general
+740	24	starreview		Online star reviews
+740	25	scifigenre		Science fiction
+740	26	subwaysand		Subway (sandwiches)
+740	27	kevlar		Kevlar
+740	28	biggulp		Big Gulp
+740	29	godfather		The Godfather
+740	30	goodfellas		Goodfellas
+740	31	copsrobbers		Cops and robbers (the game)
+740	32	batgirl		Batgirl
+740	33	slurpee		Slurpee
+740	34	parliaments		Parliament cigarettes
+740	35	powerrangers		Power Rangers (the putty patrol)
+740	36	supergenre		Superheroes as a genre
+740	37	youtube		YouTube
+740	38	superman		Superman
+740	39	northface		The North Face
+740	40	animalplanet		Animal Planet
+740	41	hellmuth		Phil Hellmuth and the World Series of Poker
+740	42	espn		ESPN and ESPN2
+740	43	pba		Professional Bowlers Association
+740	44	pabst		Pabst Blue Ribbon
+740	45	spiderman		Spider-Man
+740	46	disneyplus		Disney+
+740	47	moviehench		Movie villains and their henchmen
+740	48	dior		Fahrenheit by Christian Dior
+740	49	wsonoma		Williams Sonoma ("Wiseguy & Sonoma")
+740	50	amazonprime		Amazon Prime ("Amazon Prime Suspect")
+740	51	bedbath		Bed Bath & Beyond ("Blood, Bath, and Beyond")
+740	52	surlatable		Sur La Table ("Sur la Tombstone")
+740	53	cratebarrel		Crate and Barrel ("Crate and Shallow Burial")
+740	54	targetstore		Target (the store)
+740	55	robin		Robin, the Boy Wonder
+740	56	goldilocks		Goldilocks
+740	57	washington		George Washington
+740	58	jefferson		Thomas Jefferson
+740	59	elvisref		Elvis Presley
+740	60	coke		Coca-Cola
+740	61	plexiglas		Plexiglas
+740	62	rocky		Rocky
+740	63	startrek		Star Trek
+740	64	filmsets		Film and TV sets, crews, casting and voiceover
+740	65	disastermovies		Disaster movies
+740	66	xfiles		The X-Files
+740	67	cmdmovies		Movie command centers
+740	68	flash		The Flash
+740	69	dccomics		DC Comics
+740	70	xmen		The X-Men
+740	71	marvel		Marvel
+740	72	jojo		JoJo's Bizarre Adventure ("Za Warudo!")
+740	73	nejm		The New England Journal of Medicine
+740	74	sharpie		Sharpie
+740	75	derbymovie		"That roller derby movie"
+740	76	thinmints		Thin Mints
+740	77	homecoming		Spider-Man: Homecoming
+740	78	dbz		Dragon Ball Z
+740	79	whitman		Walt Whitman, "Song of Myself"
+740	80	animegenre		Anime
+740	81	cosplay		Cosplay
+740	82	montages		Training montages
+740	83	enhance		TV crime shows that say "enhance"
+740	84	tvnetwork		Television networks
+740	85	wizardoz		The Wizard of Oz
+740	86	jeangrey		Jean Grey
+740	87	comicbooks		Comic books
+740	88	hkmovies		Hong Kong action movies
+740	89	backdead		Back-from-the-dead horror
+740	90	fightclub		Fight Club ("The first rule of...")
+740	91	bond		James Bond
+740	92	callin		Radio call-in shows
+740	93	markymark		Marky Mark and the Funky Bunch
+740	94	godzilla		Godzilla
+740	95	montypython		Monty Python and the Holy Grail
+740	96	actionmovies		Action movies
+740	97	looney		Wile E. Coyote cartoons
+740	98	kaiju		Kaiju films
+740	99	workcomedy		Workplace comedies on TV
+740	100	chickenlittle		Chicken Little
+750	1	tucker		Carl Tucker Tonight
+750	2	gowhen		"They GO when nobody else will"
+750	3	galename		Nightingale is Ruth
+750	4	darkdrill		Drills in the dark
+750	5	firasarmor		Firas's own armor
+750	6	smokebombs		Smoke bombs
+750	7	catpole		The old lady's cat
+750	8	misseddinner		The dinner Firas misses
+750	9	noarmor		"No body armor"
+750	10	bethere		"Just be there"
+750	11	freezeprank		Firas playing frozen
+750	12	ringtone		The annoying ringtone
+750	13	couchlife		Ahdia and the couch
+750	14	engineerlife		The lives they would have had
+750	15	nohospital		"No hospital"
+750	16	leahanger		Leah's anger
+750	17	tessmeds		Tess's depression and medication
+750	18	singlesheels		Tess's singles and heels
+750	19	godownfighting		"Go down fighting"
+750	20	cigback		Ahdia's cigarette
+750	21	pranktheory		Ahdia thinks it is a prank
+750	22	plankback		The wooden plank
+750	23	pajamasback		What Ahdia wore to the warehouse
+750	24	fakestores		The dumb fake store names
+750	25	kainrings		Kain's rings
+750	26	backup		Ruth called for backup
+750	27	whereskain		"Where's Kain?"
+750	28	ownfuneral		Ahdia's own funeral
+750	29	goproback		Tess's camera at the stop
+750	30	standdown		"Stand down"
+750	31	shellgame		"Divide and conquer"
+750	32	dogsback		The dogs
+750	33	middlefinger		Tess's middle finger
+750	34	stashbag		The stash duffel
+750	35	alwaysanout		"There was always an out"
+750	36	goggles11		Battlea's utility belt
+750	37	flashback		The police's flashbang
+750	38	armorshot		Battlea is shot in the armor
+750	39	victorgrip		Victor's rebar and the grip
+750	40	bencrouch		Ben's crouch before a jump
+750	41	leahderby		Leah skates roller derby
+750	42	tongueout		Ahdia sticks their tongue out at Firas
+750	43	extraction		Why CADENS took Ahdia from the Academy
+750	44	trekapology		Star Trek lied
+750	45	jumpsick		Translocation makes people throw up
+750	46	acback		The three-thousand-dollar air conditioner
+750	47	colderhour		"Some colder hour"
+750	48	bettercoffee		"Better coffee"
+750	49	macksmile		Mack's almost-smile
+750	50	august14		The night of August 14th
+750	51	fortyseven		The number 47
+750	52	assetthreat		"An asset or a threat"
+750	53	stairclimb		The thirty-four floors
+750	54	chairs		CADENS chairs
+750	55	mugback		The coffee mug
+750	56	freezemug		Trying to freeze the mug
+750	57	practicepays		The kitchen practice pays off
+750	58	alleycry		Ahdia in the alley
+750	59	shrinkfield		Making the field smaller
+750	60	arryuback		Ryu's copy inside the visor
+750	61	dominomask		The domino mask
+750	62	battlecry		Leah's battle cry
+750	63	ryudocs		Ryu documents it
+750	64	videowatch		People study the squad's videos
+750	65	usefulline		"You knew I'd be useful"
+750	66	deskready		The desk kept ready for Ruth
+750	67	fightforher		"Someone should fight for you"
+750	68	tessvideo		The video Tess might never post
+750	69	tacticalslit		The slit in the red dress
+750	70	breakhishand		"If he touches me"
+750	71	hotbait		"Hot bait"
+750	72	screenshot		The screenshot Tess saves for Leah
+750	73	clementcover		Leah's cover as Sophie Clement
+750	74	kainpacback		The donation to Kain's foundation
+750	75	jinxit		"You'll jinx it"
+750	76	loadout		The gear hidden in the catering
+750	77	clonerfail		The badge cloner
+750	78	kainchairback		Kain tied in the chair
+750	79	alarmplate		The alarm plate under Kain's heel
+750	80	copybar		The copy bar
+750	81	tessexit		Tess's bad exit plan
+750	82	craftback		The invisible craft
+750	83	noweapon		"No conventional weapon"
+750	84	tenminutes		Ruth's ten minutes
+750	85	suitsback		The CADENS suits
+750	86	mackoverride		Mack will not wait
+750	87	stuckhere		"You've been stuck here"
+750	88	teenskids		The teenagers in Kain's hand
+750	89	wrongnumber		Ruth lets the wrong number stand
+750	90	voiceover2		The voiceover in Ahdia's head
+750	91	philipsgunback		Philips's gun
+750	92	fifteensec		"A really bad fifteen seconds"
+750	93	ribback		Ahdia's broken rib
+750	94	hadenough		"You had enough?"
+750	95	firasout		Tess carries Firas out of the fight
+750	96	confirmedkill		"Confirmed kill"
+750	97	changemind		"If you ever change your mind"
+750	98	nomonitor		"No reason to monitor you"
+750	99	whereahdia		Where Ahdia went after downtown
+750	100	loseany		"I can't lose any of you, too"
+750	101	duffelstay		Ahdia's packed bag
+750	102	bagman		The man with the bag
+810	1	ordinary	THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT	Ordinary people choosing to act
+810	2	instfail	THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE	Institutions fail the people they serve
+810	3	hope	THM-HOPE-AND-WHAT-SUSTAINS-IT	Hope and what sustains it
+810	4	secrets	THM-SECRETS-AND-THEIR-COST	Secrets and their cost
+810	5	fearsell	THM-FEAR-SOLD-AS-SAFETY	Fear sold as safety
+810	6	avoid	THM-AVOIDANCE-VS-ACTION	Avoidance vs action
+810	7	nofix	THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH	You don't have to fix things for others
+810	8	depressed		Depression and isolation
+810	9	watched	THM-SURVEILLANCE-AND-BEING-WATCHED	Surveillance and being watched
+810	10	bodycost	THM-POWER-AND-WHAT-IT-COSTS-THE-BODY	Power and what it costs the body
+810	11	grief	THM-GRIEF-AND-HOW-TO-CARRY-IT	Grief and how to carry it
+810	12	worthy	THM-WORTHY-VS-USEFUL	Worthy vs useful
+810	13	teamfirst		Team and chosen family
+810	14	nokill	THM-REFUSING-TO-KILL	Refusing to kill
+810	15	impunity	THM-IMPUNITY-OF-THE-POWERFUL	Impunity of the powerful
+810	16	whatif	THM-WHAT-IF	What if
+810	17	bothand	THM-BOTH-AND	Both/and
+810	18	choice		Choosing what to do with power
+810	19	powerover	THM-POWER-WITHOUT-OVERSIGHT	Power without oversight
+810	P1	fearresponse		Fear response: fight, flight or freeze as fuel
+810	P2	leadership		What makes for good leadership
+820	1	alljokes		All jokes
+820	2	j_sat		Satire (police, media, politics, bureaucracy)
+820	3	j_irn		Comic irony
+820	4	j_undr		Comic understatement
+820	5	j_bant		Banter and teasing
+820	6	j_self		Self-deprecating
+820	7	j_absd		Absurd image or comparison
+820	8	j_pop		Pop-culture jokes
+820	9	j_word		Wordplay and puns
+820	10	j_awk		Awkwardness
+820	11	j_phys		Physical comedy
+820	12	j_dry		Deadpan and dry wit
+820	13	j_exag		Exaggeration
+820	14	j_dark		Gallows humor
+820	15	j_sarc		Sarcasm
+820	16	j_crud		Crude
+820	17	j_ramb		Nervous rambling
+830	1	d_cut		Intercutting (broadcasts, notes or voices cut into the scene)
+830	2	d_rep		Repetition, refrain and parallel structure
+830	3	d_rhq		Rhetorical question
+830	4	d_iro		Irony (words or situation)
+830	5	d_sim		Simile
+830	6	d_met		Metaphor
+830	7	d_hyp		Hyperbole
+830	8	d_per		Personification
+830	9	d_ono		Sound words
+830	10	d_tho		Direct thought
+830	11	d_ant		Contrast (not this, that)
+830	12	d_pdx		Paradox
+830	13	d_cal		Callback to an earlier page
+830	14	d_dir		Dramatic irony (the reader knows more than a character)
+830	15	d_for		Foreshadowing
+830	16	d_und		Understatement
+830	17	d_tale		Story within the story
+830	18	d_cli		Cliffhanger or closing hook
+830	19	d_fla		Flashback or playback
+830	20	d_sym		Symbol
+830	21	n47		Recurring number: forty-seven
+840	1	allpov		All point-of-view stretches
+840	2	narr		Narrator outside any one person, or moving between people
+840	3	narrvoice		The narration, as a joke teller
+840	4	firstperson		First-person telling
+850	1	allacts		All action scenes
+850	2	scene: Scene: Firas crosses the rooftops to Little Poland		Scene: Firas crosses the rooftops to Little Poland
+850	3	a_run		Runs and traversals
+850	4	scene: Scene: The alley fight behind Renata's Bakery		Scene: The alley fight behind Renata's Bakery
+850	5	a_fight		Fights
+850	6	scene: Scene: Firas helps the person beaten in the park (told by Ruth)		Scene: Firas helps the person beaten in the park (told by Ruth)
+850	7	a_rescue		Rescues
+850	8	scene: Scene: Firas against the Overlook gang (told by Ruth)		Scene: Firas against the Overlook gang (told by Ruth)
+850	9	scene: Scene: Firas escapes the warehouse (told by Firas)		Scene: Firas escapes the warehouse (told by Firas)
+850	10	a_escape		Escapes
+850	11	scene: Scene: Ruth and Ahdia get into the warehouse		Scene: Ruth and Ahdia get into the warehouse
+850	12	a_infiltration		Break-ins and infiltration
+850	13	scene: Scene: The guard catches Ruth and Ahdia		Scene: The guard catches Ruth and Ahdia
+850	14	a_standoff		Standoffs
+850	15	scene: Scene: Ruth fights the warehouse guard		Scene: Ruth fights the warehouse guard
+850	16	scene: Scene: Kain and the lead pipe		Scene: Kain and the lead pipe
+850	17	scene: Scene: The Go Squad's warehouse fight in the smoke		Scene: The Go Squad's warehouse fight in the smoke
+850	18	scene: Scene: Kain fires the rocket launcher		Scene: Kain fires the rocket launcher
+850	19	a_explosion		Explosions and collapses
+850	20	scene: Scene: The warehouse blast		Scene: The warehouse blast
+850	21	scene: Scene: The Go Squad cross the rooftops to the Junctions		Scene: The Go Squad cross the rooftops to the Junctions
+850	22	scene: Scene: The minivan traffic stop		Scene: The minivan traffic stop
+850	23	scene: Scene: Leah and Tess take down the two officers		Scene: Leah and Tess take down the two officers
+850	24	scene: Scene: The police helicopter chases Tess		Scene: The police helicopter chases Tess
+850	25	a_chase		Chases
+850	26	scene: Scene: The police corner Leah		Scene: The police corner Leah
+850	27	scene: Scene: Leah and Victor fight the police at the construction site		Scene: Leah and Victor fight the police at the construction site
+850	28	scene: Scene: The rooftop fight with the SWAT team		Scene: The rooftop fight with the SWAT team
+850	29	scene: Scene: The warehouse fight, played back		Scene: The warehouse fight, played back
+850	30	a_replay		Earlier action played back on a screen (not counted as a new scene)
+850	31	scene: Scene: Ahdia ties up Kain and his men, played back		Scene: Ahdia ties up Kain and his men, played back
+850	32	scene: Scene: Ahdia runs home inside the freeze		Scene: Ahdia runs home inside the freeze
+850	33	scene: Scene: The thirty-four flights of stairs		Scene: The thirty-four flights of stairs
+850	34	scene: Scene: Ahdia catches Tess off the bridge		Scene: Ahdia catches Tess off the bridge
+850	35	scene: Scene: Ahdia's three rescues the night of the ambush, played back		Scene: Ahdia's three rescues the night of the ambush, played back
+850	36	scene: Scene: The community center raid		Scene: The community center raid
+850	37	scene: Scene: The docks trap: floodlights, smoke and the EMP		Scene: The docks trap: floodlights, smoke and the EMP
+850	38	a_ambush		Ambushes
+850	39	scene: Scene: The Tank against the squad		Scene: The Tank against the squad
+850	40	scene: Scene: The Tank follows Ruth across the docks		Scene: The Tank follows Ruth across the docks
+850	41	scene: Scene: The Tank catches Ruth		Scene: The Tank catches Ruth
+850	42	scene: Scene: Ahdia freezes the Tank's punch and saves Ruth		Scene: Ahdia freezes the Tank's punch and saves Ruth
+850	43	scene: Scene: Ben and Victor inside the mansion		Scene: Ben and Victor inside the mansion
+850	44	scene: Scene: Leah takes Kain down in his office		Scene: Leah takes Kain down in his office
+850	45	scene: Scene: Twelve guards at the office doors		Scene: Twelve guards at the office doors
+850	46	scene: Scene: The fight in Kain's office		Scene: The fight in Kain's office
+850	47	scene: Scene: Tess's jumps: Jericho, Ben, Leah, Victor and the fall to the fountain		Scene: Tess's jumps: Jericho, Ben, Leah, Victor and the fall to the fountain
+850	48	scene: Scene: Kain walks out through his own wall		Scene: Kain walks out through his own wall
+850	49	scene: Scene: The alarm for Main Street; the squad goes without clearance		Scene: The alarm for Main Street; the squad goes without clearance
+850	50	scene: Scene: Ahdia stops Kain and the four officers on Main Street		Scene: Ahdia stops Kain and the four officers on Main Street
+850	51	scene: Scene: Ahdia stalls Kain on Main Street		Scene: Ahdia stalls Kain on Main Street
+850	52	scene: Scene: Ahdia against Kain and the four officers		Scene: Ahdia against Kain and the four officers
+850	53	scene: Scene: Firas drives into Kain		Scene: Firas drives into Kain
+850	54	scene: Scene: The Go Squad take down the four officers		Scene: The Go Squad take down the four officers
+850	55	scene: Scene: Kain takes the fragments back and grows		Scene: Kain takes the fragments back and grows
+850	56	scene: Scene: Kain at forty feet against the squad		Scene: Kain at forty feet against the squad
+850	57	scene: Scene: CADENS kills Kain from the air		Scene: CADENS kills Kain from the air
+850	58	scene: Scene: The singularity: the pull, Firas and the chain		Scene: The singularity: the pull, Firas and the chain
+850	59	scene: Scene: The squad glide off the highest roof		Scene: The squad glide off the highest roof
+850	P1	scene: Scene: The police kettle the march		Scene: The police kettle the march
+850	P2	scene: Scene: The squad breaks the kettle		Scene: The squad breaks the kettle
+850	P3	scene: Scene: The rooftop gap: Tess's first jump		Scene: The rooftop gap: Tess's first jump
+910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock

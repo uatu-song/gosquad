@@ -1,0 +1,25 @@
+# Books as planned now. number | name | game, as last reported (readings unless Joe ruled it) | note
+1|Book 1||pages coded
+2|Book 2|36-move game|beats and rulings
+3|Book 3|28-move game|rulings only
+4|Book 4|67-move game, moves 1 to 16|rulings only; first half of the book that was planned as Book 4 (B-0338, B-0340)
+5|Book 5|67-move game, from move 17|rulings only; second half of the book that was planned as Book 4
+6|Book 6||beyond the five planned books (B-0341); was filed as Book 5 before the split
+7|Book 7||beyond the five planned books (B-0341); was filed as Book 6 before the split
+# Rows filed before the split, by id: = id | book number in the ledger | book number now | label
+# If the ledger row is ever refiled, its book number stops matching and this line is ignored, with a note from the build.
+= B-0028|4|4|filed before the split: Book 4 or 5
+= B-0029|4|4|filed before the split: Book 4 or 5
+= AR-0809|4|4|filed before the split: Book 4 or 5
+= AR-0810|4|4|filed before the split: Book 4 or 5
+= AR-0814|4|4|filed before the split: Book 4 or 5
+= Y-0078|4|4|filed before the split: Book 4 or 5
+= B-0031|5|6|filed as Book 5 before the split
+= AR-0811|5|6|filed as Book 5 before the split
+= HL-0011|5|6|filed as Book 5 before the split
+= RL-0196|5|6|filed as Book 5 before the split
+= RL-0197|5|6|filed as Book 5 before the split
+= B-0034|6|7|filed as Book 6 before the split
+= AR-0812|6|7|filed as Book 6 before the split
+= AR-0813|6|7|filed as Book 6 before the split
+= RL-0199|6|7|filed as Book 6 before the split

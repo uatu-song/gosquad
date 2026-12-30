@@ -1,0 +1,172 @@
+# Book 3 so far: rulings only
+
+- No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
+- Rulings coded: 35 in force, filed under Book 3. 0 replaced.
+- Filed elsewhere and naming Book 3: 20, listed below and not counted.
+- Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
+- Planning files and chess games are not coded.
+- Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
+- About this book: rulings only. Game: 28-move game, a reading that Joe has not ruled in words.
+
+
+## 100 People, one number each, named or not (thugs, bystanders, voices)
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 100-1 | Firas Bacchus | 1 |  | 1 |
+| 100-2 | Ruth Carter | 3 | 4 | 2 |
+| 100-12 | Ahdia Bacchus | 18 | 8 | 47 |
+| 100-19 | Tess Whitford | 1 | 2 | 2 |
+| 100-20 | Victor Hernandez |  | 2 | 1 |
+| 100-21 | Leah Turner |  | 4 | 2 |
+| 100-23 | Harding Kain | 3 | 2 | 8 |
+| 100-32 | Chief John Whitford |  | 1 |  |
+| 100-66 | Dr. Ryu Matsuda |  | 1 | 5 |
+| 100-P1 | Korede Owolowo |  | 3 | 4 |
+| 100-P2 | Leta Owolowo |  | 7 | 2 |
+| 100-P6 | Geneva Windrow | 1 | 1 | 22 |
+| 100-P8 | Officer Webb | 1 |  |  |
+| 100-P9 | Diana (Ahdia Prime) | 5 |  | 19 |
+
+## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 180-1 | THE POLICE, everything | 1 | 1 | 3 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 2 |
+| 180-5 | Regular police officers | 1 |  |  |
+| 180-13 | Kain's copies | 4 |  |  |
+
+## 195 Beings that are not people
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 195-P4 | Eidolon |  | 3 | 1 |
+
+## 410 Places: city and public
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 410-1 | Caledonia |  | 1 |  |
+
+## 460 Places: outside Caledonia
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 460-P1 | Exile Island | 3 |  | 6 |
+
+## 510 Organizations: squad and community
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 510-1 | The Go Squad |  | 3 | 6 |
+
+## 710 Story: setups and payoffs
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 710-4 | The parents' disappearance in Montana | 1 |  | 6 |
+| 710-13 | Kain collects artifacts | 1 |  |  |
+| 710-26 | Victor and Leah |  | 1 |  |
+| 710-P7 | Geneva's assassination | 1 | 2 | 4 |
+| 710-P13 | The second march and riot |  | 1 |  |
+| 710-P31 | Ahdia secret campaign | 3 |  |  |
+| 710-P35 | Ahdia iterations | 1 |  | 8 |
+| 710-P46 | Ahdia and time travel | 4 |  |  |
+| 710-P47 | Ahdia and Firas | 1 |  |  |
+
+## 720 Story: secrets
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 720-27 | Kain has copies of himself | 4 | 1 | 4 |
+| 720-P5 | Ahdia secret campaign | 1 |  |  |
+| 720-P11 | Ahdia prime exists | 2 |  |  |
+
+## 730 Story: lore and world history
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 730-P2 | Eidolon's fear amplification |  | 1 | 1 |
+| 730-P9 | Time travel and timeline erasure |  | 2 | 7 |
+
+## 810 Themes
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 810-16 | What if | 2 |  |  |
+| 810-P2 | What makes for good leadership |  | 1 |  |
+
+## Every ruling filed under Book 3
+
+- B-0021: Ahdia's retelling of what she did during Book 2, with ties back to Book 2; she learns the physics of time travel; ends with Ahdia Prime revealed
+- B-0022: Ahdia tries to time travel and is knocked down by herself, Ahdia Prime
+- B-0023: the 'What if' mentality and how toxic it can be
+- B-0024: not complete; the middle is open
+- B-0055: Everything Ahdia's steward wrote after Geneva's assassination in the Book 2 campaign is kept for use in Book 3.
+- B-0133: Book 3 is almost like Deadpool.
+- B-0147: Book 3 reveals that Ahdia tried to take Kain, but it was a decoy that melted into a puddle when brought to the island.
+- B-0336: The melting of the Kain decoy does not need a move in Book 3's own game. Book 3 imports a move from Book 2's game for it; by then it is basically a flashback. (Reading, not said by Joe in this message: the move is Book 2's move 12, where B-0217 already places Ahdia's attempt to take Kain, withheld until Book 3.) Context: said in the Book 3 thread after Claude, proposing the 28-move game, said nothing in its opening reads as the decoy melting; Joe has not explicitly ruled that the 28-move game is Book 3's game. Re-filed here from commit f3e694c on claude/project-thread-63d9od, whose ids collided.
+- AR-0804: Opens with her telling of the secret campaign and how she came to the island.
+- AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
+- AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
+- AR-0807: Time travel is hinted and warned against through the book; she cannot stop thinking about it.
+- AR-0808: The middle of her Book 3 is left open on purpose: shape only, to be built from the other threads.
+- AR-0815: Redeems her Book 1 secrecy by telling the team.
+- AR-0820: Brutalizing Webb comes later than first planned.
+- HL-0003: End of Book 3: distraught, desperate; can't stop thinking about time travel.
+- HL-0004: Book 3: fixated on time travel after being warned off it.
+- K-0503: CHR-AHDIA: learns. At the end of Book 3.
+- K-0504: READER: learns. At the end of Book 3.
+- K-0505: TEAM: learns. Ruth tells them, in Book 3.
+- K-0506: CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3.
+- T-0628: Book 3 retells the Book 2 period from Ahdia's side, with tasteful ties back to Book 2.
+- T-0629: How Book 3 opens.
+- T-0630: Ruth tells the team.
+- T-0631: Told in Book 3.
+- T-0632: Runs through Book 3.
+- T-0633: The warning, and that she can't let it go.
+- T-0634: The last scene of Book 3.
+- T-0635: Prime's existence is revealed at the end of Book 3.
+- T-0636: A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it.
+- T-0637: Her childhood obsession with time travel alienates her from Firas. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it.
+- T-0638: How the child Ahdia coped with her parents' disappearance. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it.
+- H-0150: Book 3's theme, named by Joe. Ties to the time-travel thread (THR-AHDIA-AND-TIME-TRAVEL).
+- Y-0076: Book 3 covers the same period as Book 2, from Ahdia's side
+- Y-0077: End of Book 3: Ahdia tries to time travel and Prime knocks her down
+
+## Filed elsewhere and naming Book 3, not counted
+
+- B-0039: not fixed past Book 3; refer to later books by content
+- B-0108: Korede discovers who the Go Squad are, at least who Tess is, when his sister Leta dies in Book 3. That is as far as his move toward the team goes in that book. In Book 2 he does not know.
+- B-0121: Tess's Book 2 storyline sets up the emotional loss of Leta's murder (Book 3), so her arc and Leta's are tied. It also fleshes out Police Chief Whitford.
+- B-0124: Leah is incapacitated in the riot in which Leta is killed, saving Korede. [That riot is in Book 3 by Joe's earlier words; reading.]
+- B-0131: Ahdia's withdrawal after Geneva's death is a red herring. Book 3 shows she was more motivated than ever after it, on a global political cleansing crusade.
+- B-0136: Leta does not die in Book 2; her death is in Book 3. Supersedes the tentative move-22 assignment in B-0125; the riot of B-0124 goes with her death.
+- B-0152: Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death.
+- B-0154: Leta: in Book 2 primarily to set up the emotional toll of her death in Book 3; a trans woman (representation, no tokenism); leads the protests in Caledonia, which makes her a target.
+- B-0168: Eidolon is not removed in Book 2; his presence lingers. He is only neutralized by Ahdia's dictator show airing on all screens during the climax of Book 3.
+- B-0189: Move 21, Eidolon's bait: Victor saves Leah by going through citizens. It is a cost the community director pays to prove to Leah that they won't lose each other. It eats him up afterwards and can follow him into Book 3.
+- B-0193: In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175.
+- B-0212: Ruth in Book 2: doubt, failure, and eventually perseverance. It is fine that she reads as lucky at the end; she fully embodies leadership in Book 3.
+- B-0217: Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating.
+- B-0219: Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided.
+- B-0339: The most important thing to foster up to the Book 4 cliffhanger where Ahdia is lost is a will-they-won't-they dynamic between Ahdia and Ryu. (Reading: 'that plotline' and 'that point' are the losing of Ahdia that ends the first half of Book 4, so this covers Books 2, 3 and the first half of Book 4.)
+- B-0340: Joe is pretty sure Book 4 (originally Book 3, before Book 2 was split) will need to be split in two, as Book 2 was. (Reading: this makes Books 4 and 5 and moves every later book up one.)
+- B-0341: Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
+- MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
+- MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
+- OG-0019: Book 3: Ruth tells the team Ahdia's secret.
+
+## Rulings that name no one thing
+
+About method, tone or the book as a whole.
+
+- B-0024: not complete; the middle is open
+- B-0133: Book 3 is almost like Deadpool.
+
+## Entries that only record beats being proposed, not counted
+
+
+## Replaced rulings, not counted
+

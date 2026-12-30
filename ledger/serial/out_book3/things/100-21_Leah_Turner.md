@@ -1,0 +1,12 @@
+# 100-21 Leah Turner: Book 3 so far
+
+Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
+
+## Filed elsewhere and naming Book 3 (4, not counted here)
+
+- B-0124: Leah is incapacitated in the riot in which Leta is killed, saving Korede. [That riot is in Book 3 by Joe's earlier words; reading.]
+- B-0152: Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death.
+- B-0189: Move 21, Eidolon's bait: Victor saves Leah by going through citizens. It is a cost the community director pays to prove to Leah that they won't lose each other. It eats him up afterwards and can follow him into Book 3.
+- B-0193: In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175.
+
+2 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

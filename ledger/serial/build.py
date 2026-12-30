@@ -4,7 +4,7 @@ Tag lines:  '@5-78 key,key'  on the page;   'say 19 ruth[,x]'  speaker override 
             'not 24 key'  the machine matched a name that is not this thing;
             '37 key[,key] concept text; key concept text'."""
 import re,sys,json,glob,os,collections
-H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);import craft,setups;R=os.path.dirname(os.path.dirname(H))
+H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);import craft,setups,numreg;R=os.path.dirname(os.path.dirname(H))
 CON=dict(on=100,named=110,fact=200,look=210,wear=220,body=230,feel=240,able=300,limit=310,say=400,bond=500,act=600,use=610,know=620,when=700,theme=800)
 CN={100:'On the page',110:'Named',200:'Fact',210:'Looks',220:'Wears',230:'Body',240:'Mind',300:'Uses ability',310:'Ability limit',400:'Speaks',500:'Relationship',600:'Acts',610:'Used',620:'Knows',630:'Setup planted',635:'Setup returns',640:'Pays off',700:'Time',800:'Theme'}
 CN.update(craft.CON2)
@@ -111,8 +111,7 @@ first={}
 for i,r in enumerate(rows):
     if r[2] not in first and r[3]!=0 and (r[3] not in(320,330,850,860,870) or reg[r[2]]['shelf']==840):first[r[2]]=i
 order=sorted(first,key=lambda k:(k not in PIN,PIN.index(k) if k in PIN else 0,first[k]))
-num=collections.Counter()
-for k in order:num[reg[k]['shelf']]+=1;reg[k]['num']=num[reg[k]['shelf']]
+numreg.assign(reg,order,bad)
 code=lambda k:f"{reg[k]['shelf']}-{reg[k]['num']}"
 ser=collections.Counter();out=[]
 for ci,n,k,co,d,w in rows:
@@ -120,7 +119,8 @@ for ci,n,k,co,d,w in rows:
     out.append((f"{code(k)}.1.{lab(CH[ci])}.{co}.{ser[k,co]:03d}",k,co,CH[ci],n,d,w))
 os.makedirs(H+'/out/things',exist_ok=True)
 for f in glob.glob(H+'/out/things/*'):os.remove(f)
-S=sorted(order,key=lambda k:(reg[k]['shelf'],reg[k]['num']))
+NK=lambda k:(reg[k]['shelf'],str(reg[k]['num'])[0]=='P',int(str(reg[k]['num']).strip('P')))
+S=sorted(order,key=NK)
 with open(H+'/out/BOOK_1_OCCURRENCES.tsv','w') as f:
     f.write('code\tthing\tconcept\tchapter:line\twhat\twith\n')
     for o in out:f.write('\t'.join([o[0],reg[o[1]]['name'],CN[o[2]],f'{o[3]}:{o[4]}',o[5],', '.join(f'{code(x)} {reg[x]["name"]}' for x in o[6] if x in reg)])+'\n')

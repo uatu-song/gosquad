@@ -1,0 +1,13 @@
+# 460-P1 Exile Island: Book 3 so far
+
+Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
+
+## Rulings (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 460-P1.3.r00.900.001 | B-0147 | Ruled | Book 3 reveals that Ahdia tried to take Kain, but it was a decoy that melted into a puddle when brought to the island. | Ahdia Bacchus, Kain has copies of himself, Harding Kain |
+| 460-P1.3.r00.900.002 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Ahdia Bacchus |
+| 460-P1.3.r00.900.003 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Ahdia Bacchus, Kain has copies of himself |
+
+6 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

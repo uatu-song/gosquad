@@ -1,0 +1,68 @@
+code	thing	concept	source	what	with
+100-12.3.r00.900.001	Ahdia Bacchus	Ruled	B-0021	Ahdia's retelling of what she did during Book 2, with ties back to Book 2; she learns the physics of time travel; ends with Ahdia Prime revealed	Diana (Ahdia Prime)
+100-P9.3.r00.900.001	Diana (Ahdia Prime)	Ruled	B-0021	Ahdia's retelling of what she did during Book 2, with ties back to Book 2; she learns the physics of time travel; ends with Ahdia Prime revealed	Ahdia Bacchus
+100-12.3.r00.900.002	Ahdia Bacchus	Ruled	B-0022	Ahdia tries to time travel and is knocked down by herself, Ahdia Prime	Diana (Ahdia Prime)
+100-P9.3.r00.900.002	Diana (Ahdia Prime)	Ruled	B-0022	Ahdia tries to time travel and is knocked down by herself, Ahdia Prime	Ahdia Bacchus
+810-16.3.r00.900.001	What if	Ruled	B-0023	the 'What if' mentality and how toxic it can be	
+100-12.3.r00.900.003	Ahdia Bacchus	Ruled	B-0055	Everything Ahdia's steward wrote after Geneva's assassination in the Book 2 campaign is kept for use in Book 3.	Geneva Windrow, Geneva's assassination
+100-P6.3.r00.900.001	Geneva Windrow	Ruled	B-0055	Everything Ahdia's steward wrote after Geneva's assassination in the Book 2 campaign is kept for use in Book 3.	Ahdia Bacchus, Geneva's assassination
+710-P7.3.r00.900.001	Geneva's assassination	Ruled	B-0055	Everything Ahdia's steward wrote after Geneva's assassination in the Book 2 campaign is kept for use in Book 3.	Ahdia Bacchus, Geneva Windrow
+100-12.3.r00.900.004	Ahdia Bacchus	Ruled	B-0147	Book 3 reveals that Ahdia tried to take Kain, but it was a decoy that melted into a puddle when brought to the island.	Kain has copies of himself, Harding Kain, Exile Island
+720-27.3.r00.900.001	Kain has copies of himself	Ruled	B-0147	Book 3 reveals that Ahdia tried to take Kain, but it was a decoy that melted into a puddle when brought to the island.	Ahdia Bacchus, Harding Kain, Exile Island
+100-23.3.r00.900.001	Harding Kain	Ruled	B-0147	Book 3 reveals that Ahdia tried to take Kain, but it was a decoy that melted into a puddle when brought to the island.	Ahdia Bacchus, Kain has copies of himself, Exile Island
+460-P1.3.r00.900.001	Exile Island	Ruled	B-0147	Book 3 reveals that Ahdia tried to take Kain, but it was a decoy that melted into a puddle when brought to the island.	Ahdia Bacchus, Kain has copies of himself, Harding Kain
+180-13.3.r00.900.001	Kain's copies	Ruled	B-0147	Book 3 reveals that Ahdia tried to take Kain, but it was a decoy that melted into a puddle when brought to the island.	Kain has copies of himself
+180-4.3.r00.900.001	TRIOMF and what Kain runs through it, everything	Ruled	B-0147	Book 3 reveals that Ahdia tried to take Kain, but it was a decoy that melted into a puddle when brought to the island.	Kain's copies
+100-12.3.r00.900.005	Ahdia Bacchus	Ruled	B-0336	The melting of the Kain decoy does not need a move in Book 3's own game. Book 3 imports a move from Book 2's game for it; by then it is basically a flashback. (Reading, not said by Joe in this message: the move is Book 2's move 12, where B-0217 already places Ahdia's attempt to take Kain, withheld until Book 3.) Context: said in the Book 3 thread after Claude, proposing the 28-move game, said nothing in its opening reads as the decoy melting; Joe has not explicitly ruled that the 28-move game is Book 3's game. Re-filed here from commit f3e694c on claude/project-thread-63d9od, whose ids collided.	Kain has copies of himself, Harding Kain
+720-27.3.r00.900.002	Kain has copies of himself	Ruled	B-0336	The melting of the Kain decoy does not need a move in Book 3's own game. Book 3 imports a move from Book 2's game for it; by then it is basically a flashback. (Reading, not said by Joe in this message: the move is Book 2's move 12, where B-0217 already places Ahdia's attempt to take Kain, withheld until Book 3.) Context: said in the Book 3 thread after Claude, proposing the 28-move game, said nothing in its opening reads as the decoy melting; Joe has not explicitly ruled that the 28-move game is Book 3's game. Re-filed here from commit f3e694c on claude/project-thread-63d9od, whose ids collided.	Ahdia Bacchus, Harding Kain
+100-23.3.r00.900.002	Harding Kain	Ruled	B-0336	The melting of the Kain decoy does not need a move in Book 3's own game. Book 3 imports a move from Book 2's game for it; by then it is basically a flashback. (Reading, not said by Joe in this message: the move is Book 2's move 12, where B-0217 already places Ahdia's attempt to take Kain, withheld until Book 3.) Context: said in the Book 3 thread after Claude, proposing the 28-move game, said nothing in its opening reads as the decoy melting; Joe has not explicitly ruled that the 28-move game is Book 3's game. Re-filed here from commit f3e694c on claude/project-thread-63d9od, whose ids collided.	Ahdia Bacchus, Kain has copies of himself
+180-13.3.r00.900.002	Kain's copies	Ruled	B-0336	The melting of the Kain decoy does not need a move in Book 3's own game. Book 3 imports a move from Book 2's game for it; by then it is basically a flashback. (Reading, not said by Joe in this message: the move is Book 2's move 12, where B-0217 already places Ahdia's attempt to take Kain, withheld until Book 3.) Context: said in the Book 3 thread after Claude, proposing the 28-move game, said nothing in its opening reads as the decoy melting; Joe has not explicitly ruled that the 28-move game is Book 3's game. Re-filed here from commit f3e694c on claude/project-thread-63d9od, whose ids collided.	Kain has copies of himself
+180-4.3.r00.900.002	TRIOMF and what Kain runs through it, everything	Ruled	B-0336	The melting of the Kain decoy does not need a move in Book 3's own game. Book 3 imports a move from Book 2's game for it; by then it is basically a flashback. (Reading, not said by Joe in this message: the move is Book 2's move 12, where B-0217 already places Ahdia's attempt to take Kain, withheld until Book 3.) Context: said in the Book 3 thread after Claude, proposing the 28-move game, said nothing in its opening reads as the decoy melting; Joe has not explicitly ruled that the 28-move game is Book 3's game. Re-filed here from commit f3e694c on claude/project-thread-63d9od, whose ids collided.	Kain's copies
+100-12.3.r00.900.006	Ahdia Bacchus	Ruled	AR-0804	Opens with her telling of the secret campaign and how she came to the island.	Exile Island
+460-P1.3.r00.900.002	Exile Island	Ruled	AR-0804	Opens with her telling of the secret campaign and how she came to the island.	Ahdia Bacchus
+100-12.3.r00.900.007	Ahdia Bacchus	Ruled	AR-0805	Reveals she tried to take Kain and he melted: a clone, one of countless decoys.	Harding Kain, Kain has copies of himself
+100-23.3.r00.900.003	Harding Kain	Ruled	AR-0805	Reveals she tried to take Kain and he melted: a clone, one of countless decoys.	Ahdia Bacchus, Kain has copies of himself
+720-27.3.r00.900.003	Kain has copies of himself	Ruled	AR-0805	Reveals she tried to take Kain and he melted: a clone, one of countless decoys.	Ahdia Bacchus, Harding Kain
+180-13.3.r00.900.003	Kain's copies	Ruled	AR-0805	Reveals she tried to take Kain and he melted: a clone, one of countless decoys.	Kain has copies of himself
+180-4.3.r00.900.003	TRIOMF and what Kain runs through it, everything	Ruled	AR-0805	Reveals she tried to take Kain and he melted: a clone, one of countless decoys.	Kain's copies
+100-12.3.r00.900.008	Ahdia Bacchus	Ruled	AR-0806	Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.	Diana (Ahdia Prime)
+100-P9.3.r00.900.003	Diana (Ahdia Prime)	Ruled	AR-0806	Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.	Ahdia Bacchus
+100-12.3.r00.900.009	Ahdia Bacchus	Ruled	AR-0807	Time travel is hinted and warned against through the book; she cannot stop thinking about it.	
+100-12.3.r00.900.010	Ahdia Bacchus	Ruled	AR-0808	The middle of her Book 3 is left open on purpose: shape only, to be built from the other threads.	
+100-2.3.r00.900.001	Ruth Carter	Ruled	AR-0815	Redeems her Book 1 secrecy by telling the team.	
+100-19.3.r00.900.001	Tess Whitford	Ruled	AR-0820	Brutalizing Webb comes later than first planned.	Officer Webb
+100-P8.3.r00.900.001	Officer Webb	Ruled	AR-0820	Brutalizing Webb comes later than first planned.	Tess Whitford
+180-5.3.r00.900.001	Regular police officers	Ruled	AR-0820	Brutalizing Webb comes later than first planned.	Officer Webb
+180-1.3.r00.900.001	THE POLICE, everything	Ruled	AR-0820	Brutalizing Webb comes later than first planned.	Officer Webb, Regular police officers
+100-12.3.r00.900.011	Ahdia Bacchus	Ruled	HL-0003	End of Book 3: distraught, desperate; can't stop thinking about time travel.	
+100-12.3.r00.900.012	Ahdia Bacchus	Ruled	HL-0004	Book 3: fixated on time travel after being warned off it.	
+100-12.3.r00.900.013	Ahdia Bacchus	Ruled	K-0503	CHR-AHDIA: learns. At the end of Book 3.	Ahdia prime exists
+720-P11.3.r00.900.001	Ahdia prime exists	Ruled	K-0503	CHR-AHDIA: learns. At the end of Book 3.	Ahdia Bacchus
+720-P11.3.r00.900.002	Ahdia prime exists	Ruled	K-0504	READER: learns. At the end of Book 3.	
+720-P5.3.r00.900.001	Ahdia secret campaign	Ruled	K-0505	TEAM: learns. Ruth tells them, in Book 3.	Ruth Carter
+100-2.3.r00.900.002	Ruth Carter	Ruled	K-0505	TEAM: learns. Ruth tells them, in Book 3.	Ahdia secret campaign
+100-12.3.r00.900.014	Ahdia Bacchus	Ruled	K-0506	CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3.	Kain has copies of himself, Exile Island
+720-27.3.r00.900.004	Kain has copies of himself	Ruled	K-0506	CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3.	Ahdia Bacchus, Exile Island
+460-P1.3.r00.900.003	Exile Island	Ruled	K-0506	CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3.	Ahdia Bacchus, Kain has copies of himself
+180-13.3.r00.900.004	Kain's copies	Ruled	K-0506	CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3.	Kain has copies of himself
+180-4.3.r00.900.004	TRIOMF and what Kain runs through it, everything	Ruled	K-0506	CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3.	Kain's copies
+710-P31.3.r00.900.001	Ahdia secret campaign	Ruled	T-0628	Book 3 retells the Book 2 period from Ahdia's side, with tasteful ties back to Book 2.	Ahdia Bacchus
+100-12.3.r00.900.015	Ahdia Bacchus	Ruled	T-0628	Book 3 retells the Book 2 period from Ahdia's side, with tasteful ties back to Book 2.	Ahdia secret campaign
+710-P31.3.r00.900.002	Ahdia secret campaign	Ruled	T-0629	How Book 3 opens.	
+710-P31.3.r00.900.003	Ahdia secret campaign	Ruled	T-0630	Ruth tells the team.	Ruth Carter
+100-2.3.r00.900.003	Ruth Carter	Ruled	T-0630	Ruth tells the team.	Ahdia secret campaign
+710-13.3.r00.900.001	Kain collects artifacts	Ruled	T-0631	Told in Book 3.	
+710-P46.3.r00.900.001	Ahdia and time travel	Ruled	T-0632	Runs through Book 3.	
+710-P46.3.r00.900.002	Ahdia and time travel	Ruled	T-0633	The warning, and that she can't let it go.	
+710-P46.3.r00.900.003	Ahdia and time travel	Ruled	T-0634	The last scene of Book 3.	
+710-P35.3.r00.900.001	Ahdia iterations	Ruled	T-0635	Prime's existence is revealed at the end of Book 3.	Diana (Ahdia Prime)
+100-P9.3.r00.900.004	Diana (Ahdia Prime)	Ruled	T-0635	Prime's existence is revealed at the end of Book 3.	Ahdia iterations
+710-P46.3.r00.900.004	Ahdia and time travel	Ruled	T-0636	A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it.	
+710-P47.3.r00.900.001	Ahdia and Firas	Ruled	T-0637	Her childhood obsession with time travel alienates her from Firas. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it.	Firas Bacchus
+100-1.3.r00.900.001	Firas Bacchus	Ruled	T-0637	Her childhood obsession with time travel alienates her from Firas. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it.	Ahdia and Firas
+710-4.3.r00.900.001	The parents' disappearance in Montana	Ruled	T-0638	How the child Ahdia coped with her parents' disappearance. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it.	Ahdia Bacchus
+100-12.3.r00.900.016	Ahdia Bacchus	Ruled	T-0638	How the child Ahdia coped with her parents' disappearance. A scene to add; placement TBD (Joe: "Add the childhood flashback as a scene to eventually add somewhere, currently TBD."). Filed under Book 3 because that is where he raised it.	The parents' disappearance in Montana
+810-16.3.r00.900.002	What if	Ruled	H-0150	Book 3's theme, named by Joe. Ties to the time-travel thread (THR-AHDIA-AND-TIME-TRAVEL).	
+100-12.3.r00.900.017	Ahdia Bacchus	Ruled	Y-0076	Book 3 covers the same period as Book 2, from Ahdia's side	
+100-12.3.r00.900.018	Ahdia Bacchus	Ruled	Y-0077	End of Book 3: Ahdia tries to time travel and Prime knocks her down	Diana (Ahdia Prime)
+100-P9.3.r00.900.005	Diana (Ahdia Prime)	Ruled	Y-0077	End of Book 3: Ahdia tries to time travel and Prime knocks her down	Ahdia Bacchus

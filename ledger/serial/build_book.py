@@ -1,0 +1,221 @@
+#!/usr/bin/env python3
+"""A later book so far. Usage: build_book.py [N], N = 2 (default) to 7. Ratified shots, if the book has any, and every ruling in the
+ledgers filed under it, numbered. Rulings are read live from ../*.jsonl, so running this again takes in new ones. Not page counts.
+Item numbers are permanent (numreg.py). books.txt has the book list and the rows that were filed under an older book number.
+Codes: thing.2.b01.600.001 = a ratified shot in chapter 1 (b00 = ratified, chapter not set); thing.2.r00.900.001 = a ruling (r00 = not
+tied to a chapter); thing.2.p03.600.001 = a PROPOSED beat, numbered apart, written to its own file and left out of every total.
+Whether a section is ratified or proposed is read from its heading in the beats file, so ratifying one moves its rows by itself.
+A thing that first came in through a beat or ruling has a P number, for good. Things names from every register_b*.txt."""
+import re,sys,json,glob,os,io,csv,collections,contextlib,subprocess
+H=os.path.dirname(os.path.abspath(__file__));os.chdir(H)
+buf=io.StringIO()
+with contextlib.redirect_stdout(buf):
+    try: exec(open('build.py').read())
+    except SystemExit as e:
+        if e.code: sys.stderr.write(buf.getvalue());raise
+N=int(sys.argv[1]) if len(sys.argv)>1 else 2;CN[900]='Ruled'
+CON.update(setup=630,ret=635,pay=640)   # beats only; Book 1 pages use setups.txt
+bad=[];new=[];extra={}
+for l in (l for f in sorted(glob.glob('register_b*.txt')) for l in open(f)):
+    l=l.rstrip('\n')
+    if not l or l[0]=='#':continue
+    a=(l.split('|')+['']*5)[:5]
+    if a[0][0]=='+':
+        if a[0][1:] not in reg:bad.append('no Book 1 key '+a[0])
+        extra[a[0][1:]]=a[4].split('/');continue
+    if a[0] in reg:bad.append('key already in Book 1: '+a[0]);continue
+    reg[a[0]]=dict(shelf=int(a[1]),name=a[2],old=a[3],al=[x for x in a[4].split('/') if x]);new.append(a[0])
+EX={'c_police':['riotpolice','puller','riotshields','riotbatons','webb','ball'],'c_patrol':['riotpolice','puller','webb'],'c_clones':['kainclones']}
+CLS=[(k,m+EX.get(k,[])) for k,m in CLS]
+NOMATCH={k for k,_ in CLS}-{'c_police','c_triomf','c_brute','c_tank','c_swat'}
+pat={k:re.compile(r"(?<![\w-])(?:"+'|'.join(alt(x) for x in v['al']+extra.get(k,[]))+r")(?!\w)") for k,v in reg.items() if (v['al'] or k in extra) and k not in NOMATCH}
+by={c:k for k,v in reg.items() for c in v['old'].split()}
+PS=dict(CHR=100,LOC=410,ORG=530,ITM=350,MEC=730,SEC=720,THR=710,THM=810,EVT=910,TL=910)
+import yaml
+names={}
+def walk(x):
+    if isinstance(x,dict):
+        for k,v in x.items():
+            if re.match(r'[A-Z]{2,3}-',str(k)):names[k]=(v or {}).get('name') or k
+            else:walk(v)
+walk(yaml.safe_load(open('../codex/INDEX.yaml')))
+def nice(c):
+    w=c.split('-',1)[1].replace('GENEVA-S-','GENEVA’S-').split('-')
+    P={x.upper():x for x in 'Ahdia Geneva Bellatrix Jericho Kain Naima Faraz Ryu Ruth Tess Firas Bacchus Helminth Earth Conclave MCC'.split()}
+    s=' '.join(P.get(x,P.get(x[:-2],'')+'’s' if x.endswith('’S') else x.lower()) for x in w)
+    return s[0].upper()+s[1:]
+def key(c):
+    if c not in by:
+        by[c]=c;new.append(c);reg[c]=dict(shelf=PS[c.split('-')[0]],name=names.get(c) or nice(c),old=c,al=[])
+    return by[c]
+BOOK={};MOVED={}
+for l in open('books.txt'):
+    l=l.strip()
+    if not l or l[0]=='#':continue
+    a=l.lstrip('= ').split('|')
+    if l[0]=='=':MOVED[a[0]]=(a[1],a[2],a[3])
+    else:BOOK[int(a[0])]=a[1:]
+def bookof(id,b):
+    b=str(b)
+    if id in MOVED:
+        if MOVED[id][0]==b:return MOVED[id][1],', '+MOVED[id][2]
+        print(f'note: {id} was refiled in the ledger as {b}; its line in books.txt is not used')
+    return b,''
+rows=[]   # order, slot, ref, key, concept, text, with. order[0]: 0 ratified shot, 1 ruling, 2 proposed beat
+# sections of the beats file: words in the heading, tag letter, name, chapter it is filed under (0 = not set)
+SECT=[('The debate (MOVE 2','D','debate',3),('The treatment','R','treatment',4),('Leah bails Victor out','S','station',0),('Move 3 and move 4','C','convention',0),('Move 5: Geneva','N','backstage scene',0),('Move 6: the speech','H','speech and shot',0),('Move 7: Ahdia','W','rewind',0),('Move 6 and 7, the rest','A','hall afterward',0),('Move 8:','M8','move 8',0),('Move 9:','M9','move 9',0),('Move 10:','M10','move 10',0),('Move 11:','M11','move 11',0),('The tearing','T','tearing',0)]
+ORD=[str(i) for i in range(1,4)]+['D','R','S','C','N','H','W','A','M8','M9','M10','M11']+[str(i) for i in range(4,90)]+['T']
+BEATS={2:'../../5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md'}   # a later book: add its beats file here, its headings to SECT, tags/bN_beats.txt and tags/craft_bN/
+want=[];ST={};INFO={};seen=set();nb=npr=0
+if N in BEATS:
+    sec=None;head=''
+    for l in open(BEATS[N]):
+        if l[0]=='#':
+            head=l.strip();sec=None;m=re.match(r'## Chapter (\d+)',l);prop='PROPOSED' in l or 'NOT ratified' in l
+            if m:sec=m[1];INFO[sec]=(prop,'shot',int(m[1]))
+            for w,k,n,c in SECT:
+                if re.match('#+ '+re.escape(w),l):sec=k;INFO[k]=(prop,n,c)
+        m=re.match(r'(\d+)\. ',l)
+        if m:
+            if not sec:bad.append('numbered beats under a heading with no code: '+head[:80]);continue
+            want.append((sec,int(m[1])));ST[want[-1]]=norm(l)
+        elif l.startswith('   ') and want and want[-1][0]==sec:ST[want[-1]]+=norm(l)
+    def place(c,n):
+        p,nm,ch=INFO[c]
+        return (2 if p else 0,ORD.index(c),n),('p' if p else 'b')+f'{ch:02d}',('PROPOSED ' if p else '')+(f'shot {c}.{n}' if c.isdigit() else f'{nm} {n}')
+    seen=set()
+    for l in open(f'tags/b{N}_beats.txt'):
+        l=l.strip()
+        if not l or l[0]=='#':continue
+        n,r=l.split(' ',1);c,sh=n.split('.');sh=int(sh)
+        if (c,sh) in seen:bad.append('shot twice '+n)
+        seen.add((c,sh))
+        if (c,sh) not in ST:bad.append(f'shot {n} is coded and not in the beats file');continue
+        o,slot,ref=place(c,sh)
+        for p in re.split(r'; (?=[\w,-]+ (?:'+'|'.join(CON)+r')\b)',r):
+            m=re.match(r'([\w,-]+) (\w+)(?: (.*))?$',p)
+            if not m or m[2] not in CON or '; ' in p:bad.append(f'{n} cannot read {p}');continue
+            ks=m[1].split(',')
+            for k in ks:
+                if k not in reg:bad.append(f'{n} key {k}');continue
+                rows.append((o,slot,ref,k,CON[m[2]],m[3] or '',[x for x in ks if x!=k]))
+            if m[3]:
+                for q in re.findall(r'"([^"]+)"',m[3]):
+                    if craft.Z(q) not in craft.Z(ST[c,sh]):bad.append(f'{n} words not in the beat: {q}')
+    for c,n in want:
+        if (c,n) not in seen:bad.append(f'shot {c}.{n} is in the beats file and not coded')
+    # humor, devices, point of view, action in the shots (tags/craft_b2/). Point of view is not asked of proposed beats.
+    for c in dict.fromkeys(c for c,_ in ST):
+        f=f'tags/craft_b{N}/{c}'
+        if not os.path.exists(f):bad.append(f'{c} has no craft file');continue
+        i=ORD.index(c)
+        who=lambda a,b:list(dict.fromkeys(r[3] for r in rows if r[0][0]!=1 and r[0][1]==i and a<=r[0][2]<=b and CN[r[4]] in(CN[CON['act']],CN[CON['able']],CN[CON['say']],CN[CON['body']]) and reg[r[3]]['shelf'] in(100,190,195,510)))
+        cr,_=craft.read(f,reg,lambda n:ST[c,n],[] if INFO[c][0] else [s for d,s in ST if d==c],bad,c,who)
+        rows+=[(*place(c,n),k,co,t,list(w)) for n,k,co,t,w in cr]
+    nb=sum(not INFO[c][0] for c,_ in seen);npr=len(seen)-nb
+# rulings
+J=lambda f:[json.loads(l) for l in open('../'+f+'.jsonl') if l.strip()]
+cat=collections.defaultdict(list);own=[]
+for f in 'CHARACTER_ARCS CHARACTER_FACTS CHAPTERS MECHANICS ORGANIZATIONS LOCATIONS POWERS RELATIONSHIPS HEALTH TIMELINES ITEMS KNOWLEDGE THREADS THEMES CHRONOLOGY'.split():
+    for r in J(f):
+        if r.get('source')!='ruling':continue
+        if r.get('from'):cat[r['from']].append(r)
+        else:own.append(r)
+def codes(r):
+    return [c for f in ('code','a','b','who','secret','mec','holder') for c in re.findall(r'\b(?:CHR|LOC|ORG|ITM|MEC|SEC|THR|THM)-[A-Z0-9-]*[A-Z0-9]',str(r.get(f) or ''))]
+def match(t):
+    t=norm(t);u=re.sub(r'Ahdia[- ]Prime',' ',t)
+    return [k for k,p in pat.items() if p.search(u if k=='ahdia' else t)]
+def gather(N):
+    """rulings of book N. Rulings for the whole series are numbered once, with Book 2, where they were first coded."""
+    gone=[];pend=[];rul=[];other=0;ids=set();mov=0
+    for r in J('BOOKS'):
+        if r.get('source')!='ruling':continue
+        b=re.match(r'BK-(\d+)',r['code']);bk,lb=bookof(r['id'],b[1]) if b else ('','')
+        if bk!=str(N) and (bk or N!=2):other+=1;continue
+        ids.add(r['id'])
+        if r.get('superseded_by'):gone.append(r);continue
+        if 'Nothing in them is canon' in str(r['value']):pend.append(r);continue   # only records that beats were proposed
+        scope=f'Book {N}' if b or f'Book {N}' in str(r['field']) else 'series'
+        m=re.match(r'chapter (\d+)',str(r['field']))
+        ch=int(m[1]) if m else 0
+        if not ch:
+            c=[int(x['chapter']) for x in cat[r['id']] if str(x.get('code','')).startswith(f'CH-{N}-') and str(x.get('chapter')).isdigit()]
+            ch=c[0] if c else 0
+        ks=[key(c) for x in cat[r['id']] for c in codes(x)]+([key(r['code'])] if r['code'].startswith('CHR-') else [])+match(f"{r['value']} {r['field']}")
+        rul.append((r['id'],ch,scope,str(r['value']),ks,r.get('amended_by'),lb))
+    for r in own:
+        b,lb=bookof(r['id'],r.get('book'))
+        if b not in((str(N),'0','series') if N==2 else (str(N),)):other+=1;continue
+        ids.add(r['id'])
+        v=str(r.get('value') or r.get('note') or r.get('how') or r.get('title') or '')
+        if r.get('superseded_by'):gone.append(dict(r,value=v));continue
+        if r.get('secret'):v=f"{r.get('who')}: {r.get('state','')}. {v}"
+        rul.append((r['id'],0,f'Book {N}' if b==str(N) else 'series',v,[key(c) for c in codes(r)]+match(v),r.get('amended_by'),lb))
+    return rul,gone,pend,other,ids
+rul,gone,pend,other,ids=gather(N)
+# rulings filed elsewhere that name this book, or have a category row under it. Listed, never numbered here.
+near=[]
+if N>2:
+    pt=re.compile(rf'Books? (?:\d+, )*(?:\d+,? and )?{N}\b')
+    for r in J('BOOKS')+own:
+        if r.get('source')!='ruling' or r['id'] in ids or r.get('superseded_by'):continue
+        v=str(r.get('value') or r.get('note') or r.get('how') or r.get('title') or '')
+        sib=[x for x in cat.get(r['id'],[]) if str(x.get('book'))==str(N)]
+        lab=MOVED.get(r['id'],('','',''))[2]
+        if pt.search(v+' '+str(r.get('field') or '')) or sib or f'or {N}' in lab:
+            near.append((r['id'],v,list(dict.fromkeys([key(c) for x in cat.get(r['id'],[]) for c in codes(x)]+[key(c) for c in codes(r)]+match(v))),lab))
+sercount=collections.Counter(k for x in gather(2)[0] if x[2]=='series' for k in set(x[4])) if N>2 else {}
+nothing=[];nh=0
+for i,(id,ch,scope,v,ks,am,lb) in enumerate(rul):
+    ks=list(dict.fromkeys(ks))
+    if not ks:nothing.append((id,v))
+    hold=', holding idea' if re.match('Holding idea|Joe thinks|Leaning',v) else ''
+    nh+=bool(hold)
+    for k in ks:rows.append(((1,i),f'r{ch:02d}',id+('' if scope==f'Book {N}' else ', series')+lb+(f', changed in part by {am}' if am else '')+hold,k,900,v,[x for x in ks if x!=k]))
+for k,mem in CLS:
+    mem={m for m in mem if '@' not in m};at={}   # a chapter range is Book 1 only
+    for r in rows:
+        if r[3] in mem:at.setdefault(r[0],(r,[]))[1].append(r[3])
+    have={r[0] for r in rows if r[3]==k and r[4]==900}
+    rows+=[(o,r[1],r[2],k,900 if o[0]==1 else 120,r[5] if o[0]==1 else '',list(dict.fromkeys(m))) for o,(r,m) in at.items() if o not in have]
+rows.sort(key=lambda r:(r[0],r[4]))
+numreg.assign(reg,list(dict.fromkeys([r[3] for r in rows]+[k for x in near for k in x[2]])),bad,P=True)
+O=f'{H}/out_book{N}';os.makedirs(O+'/things',exist_ok=True)
+for f in glob.glob(O+'/things/*'):os.remove(f)
+sr=collections.Counter();per=collections.defaultdict(list)
+HD='code\tthing\tconcept\tsource\twhat\twith\n'
+nr=[0,0]
+with open(O+(f'/BOOK_{N}_BEATS_AND_RULINGS.tsv' if N in BEATS else f'/BOOK_{N}_RULINGS.tsv'),'w') as f,(open(O+f'/BOOK_{N}_PROPOSED.tsv','w') if N in BEATS else io.StringIO()) as g:
+    f.write(HD);g.write(HD)
+    for o,slot,ref,k,co,t,w in rows:
+        p=o[0]==2;sr[k,co,p]+=1;c=f'{code(k)}.{N}.{slot}.{co}.{sr[k,co,p]:03d}';nr[p]+=1
+        t=re.sub(r'\s+',' ',t);ws=', '.join(reg[x]['name'] for x in w)
+        (g if p else f).write('\t'.join([c,reg[k]['name'],CN[co],ref,t,ws])+'\n');per[k].append((c,co,ref,t,ws,p))
+S=sorted(set(per)|{k for x in near for k in x[2]},key=NK)
+for k in S:
+    t=[f"# {code(k)} {reg[k]['name']}: Book {N} so far",'','Beats and rulings, not finished pages.' if N in BEATS else 'Rulings only. No pages and no beats of this book exist, so nothing here is a page count.','']
+    for nm,sel in (('In the ratified shots',lambda o:o[1]!=900 and not o[5]),('Rulings',lambda o:o[1]==900),('PROPOSED beats, not ratified, not in any total',lambda o:o[5])):
+        g=[o for o in per[k] if sel(o)]
+        if g:t+=[f'## {nm} ({len(g)})','','| Code | Source | Concept | What | With |','|---|---|---|---|---|']+[f"| {o[0]} | {o[2]} | {CN[o[1]]} | {o[3].replace('|','/')} | {o[4]} |" for o in g]+['']
+    g=[x for x in near if k in x[2]]
+    if g:t+=[f'## Filed elsewhere and naming Book {N} ({len(g)}, not counted here)','']+[f"- {x[0]}{' ('+x[3]+')' if x[3] else ''}: {x[1]}" for x in g]+['']
+    if N>2 and sercount.get(k):t+=[f'{sercount[k]} rulings for the whole series also name this. They are numbered once, on its page in book2/things.','']
+    open(f"{O}/things/{code(k)}_"+re.sub(r'[^A-Za-z0-9]+','_',reg[k]['name']).strip('_')[:50]+'.md','w').write('\n'.join(t))
+firm=[k for k in S if any(not o[5] for o in per[k])]
+sect=lambda p:', '.join((f'chapter {c}' if c.isdigit() else ('' if INFO[c][1][:4]=='move' else 'the ')+INFO[c][1]+('' if INFO[c][2] else ' (chapter not set)'))+f' = {sum(x==c for x,_ in seen)}' for c in INFO if INFO[c][0]==p and any(x==c for x,_ in seen))
+t=['# Book 2 so far: beats and rulings, NOT finished pages','',f'- Ratified shots coded: {nb}: {sect(False)}.',f'- PROPOSED beats coded: {npr}: {sect(True)}. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.',f'- Rulings coded: {len(rul)} in force ({sum(x[2]=="Book 2" for x in rul)} for Book 2, {sum(x[2]!="Book 2" for x in rul)} for the series). {len(gone)} replaced rulings are left out of the counts and listed at the end. {nh} in force are holding ideas, marked so in the source column. {len(pend)} entry only records that beats were proposed and is not counted.',f'- Not here: {other} rulings filed under another book.','- Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.','- Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.','- Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.','']
+if N not in BEATS:
+    t=[f'# Book {N} so far: rulings only','',f'- No pages and no beats of Book {N} exist, so nothing here is a page count or a shot count.',f'- Rulings coded: {len(rul)} in force, filed under Book {N}. {len(gone)} replaced.',f'- Filed elsewhere and naming Book {N}: {len(near)}, listed below and not counted.',f'- Rulings for the whole series apply here too. They are numbered once, in Book 2\'s files; the last column says how many name each thing.','- Planning files and chess games are not coded.','- Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.',f'- About this book: {BOOK[N][2]}.'+(f' Game: {BOOK[N][1]}, a reading that Joe has not ruled in words.' if BOOK[N][1] else ''),'']
+cur=None
+for k in S:
+    if reg[k]['shelf']!=cur:
+        cur=reg[k]['shelf'];t+=['',f'## {cur} {SH[cur]}','']+(['| Code | Name | In ratified shots | Rulings | Proposed, not counted |','|---|---|---|---|---|'] if N in BEATS else ['| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |','|---|---|---|---|---|'])
+    a=len({o[2] for o in per[k] if o[1]!=900 and not o[5]});q=len({o[2] for o in per[k] if o[5]});b=sum(o[1]==900 for o in per[k])
+    t.append(f"| {code(k)} | {reg[k]['name']} | {a or ''} | {b or ''} | {q or ''} |" if N in BEATS else f"| {code(k)} | {reg[k]['name']} | {b or ''} | {sum(k in x[2] for x in near) or ''} | {sercount.get(k,'') or ''} |")
+if N not in BEATS:t+=['',f'## Every ruling filed under Book {N}','']+[f"- {x[0]}{x[6]}: {x[3]}" for x in rul]+['',f'## Filed elsewhere and naming Book {N}, not counted','']+[f"- {x[0]}{' ('+x[3]+')' if x[3] else ''}: {x[1]}" for x in near]
+t+=['','## Rulings that name no one thing','','About method, tone or the book as a whole.','']+[f'- {i}: {v}' for i,v in nothing]+['','## Entries that only record beats being proposed, not counted','']+[f"- {r['id']}: {r['value']}" for r in pend]+['','## Replaced rulings, not counted','']+[f"- {r['id']}: {r['value']} (replaced by {r['superseded_by']})" for r in gone]
+open(O+f'/BOOK_{N}_COUNTS.md','w').write('\n'.join(t)+'\n')
+print('book',N,'named elsewhere',len(near),'| ratified shots',nb,'proposed beats',npr,'holding',nh,'proposed rows',nr[1],'proposed-only things',sum(1 for k in per if k not in firm),'rulings in force',len(rul),'replaced',len(gone),'proposal notes',len(pend),'other books',other,'rows',nr[0],'things',len(firm),'no thing',len(nothing))
+for b in bad:print('!',b)
+sys.exit(1 if bad else 0)

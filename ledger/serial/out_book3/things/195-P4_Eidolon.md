@@ -1,0 +1,11 @@
+# 195-P4 Eidolon: Book 3 so far
+
+Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
+
+## Filed elsewhere and naming Book 3 (3, not counted here)
+
+- B-0168: Eidolon is not removed in Book 2; his presence lingers. He is only neutralized by Ahdia's dictator show airing on all screens during the climax of Book 3.
+- B-0189: Move 21, Eidolon's bait: Victor saves Leah by going through citizens. It is a cost the community director pays to prove to Leah that they won't lose each other. It eats him up afterwards and can follow him into Book 3.
+- B-0219: Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided.
+
+1 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

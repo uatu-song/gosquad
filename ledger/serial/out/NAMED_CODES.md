@@ -155,6 +155,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | LOC-RODRIGUEZ-BODEGA | 410-34 | Rodriguez's Bodega, Morrison Street |
 | MEC-CLONE-AVATARS | 720-27 | Kain has copies of himself |
 | MEC-CR7 | 230-4 | CR-7 |
+| MEC-FAERIS | 210-2 | FAERIS |
 | MEC-FAERIS-TELEPORT | 610-5 | Translocation (FAERIS) |
 | MEC-HYPER-SEED | 320-5 | The Hyper Seed |
 | MEC-TAMOIS-HEART | 320-7 | The Heart of Tamois |

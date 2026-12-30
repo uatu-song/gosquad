@@ -1,0 +1,20 @@
+# 100-2 Ruth Carter: Book 3 so far
+
+Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
+
+## Rulings (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-2.3.r00.900.001 | AR-0815 | Ruled | Redeems her Book 1 secrecy by telling the team. |  |
+| 100-2.3.r00.900.002 | K-0505 | Ruled | TEAM: learns. Ruth tells them, in Book 3. | Ahdia secret campaign |
+| 100-2.3.r00.900.003 | T-0630 | Ruled | Ruth tells the team. | Ahdia secret campaign |
+
+## Filed elsewhere and naming Book 3 (4, not counted here)
+
+- B-0193: In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175.
+- B-0212: Ruth in Book 2: doubt, failure, and eventually perseverance. It is fine that she reads as lucky at the end; she fully embodies leadership in Book 3.
+- B-0219: Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided.
+- OG-0019: Book 3: Ruth tells the team Ahdia's secret.
+
+2 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

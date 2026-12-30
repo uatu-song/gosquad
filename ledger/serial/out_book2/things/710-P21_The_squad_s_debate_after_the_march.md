@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (12)
+## Rulings (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Beats and rulings, not finished pages.
 | 710-P21.2.r03.900.010 | B-0303, changed in part by B-0305 | Ruled | The Book 1 recap joke in the debate (Kain, the black hole) needs punching up; lean heavily into the meta. Options offered by Claude, none chosen yet. | The black hole and what escapes it, Harding Kain, The Book 1 recap joke |
 | 710-P21.2.r03.900.011 | B-0307 | Ruled | The Book 1 recap in the debate, Joe's sequence after his edit: Ahdia's 'Previously, on Go Squad' line; Tess: 'Who are you explaining this to? We were all there.'; Ahdia answers: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' The line 'Somebody might've missed it.' is dropped. | Ahdia Bacchus, Tess Whitford, The Go Squad, The Book 1 recap joke |
 | 710-P21.2.r03.900.012 | B-0312 | Ruled | Move 2 is the debate (MCC, roof, penthouse) together with the CR-7 treatment with Ryu that follows it. The debate's beats are move 2's shots; it is not a piece outside the move map. | Ahdia Bacchus, Ahdia's penthouse, CR-7, Dr. Ryu Matsuda, The MCC, Ahdia's CR-7 treatment with Ryu |
+| 710-P21.2.r00.900.013 | B-0333 | Ruled | It is established at the teleport to the MCC that opens the debate: a few people arrive with Tess and her FAERIS, the rest with Ahdia and her FAERIS. Shown only; nobody says anything to draw attention to it. | Tess Whitford, Ahdia Bacchus, FAERIS, The MCC |
 
 ## PROPOSED beats, not ratified, not in any total (13)
 

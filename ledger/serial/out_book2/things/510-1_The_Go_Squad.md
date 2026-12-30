@@ -29,7 +29,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b03.600.005 | shot 3.3 | Acts | wait across the gap |  |
 | 510-1.2.b03.800.007 | shot 3.3 | Theme | nobody calls to her | You don't have to fix things for others |
 
-## Rulings (60)
+## Rulings (61)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -86,13 +86,14 @@ Beats and rulings, not finished pages.
 | 510-1.2.r03.900.051 | B-0304 | Ruled | The chapter 1 protest did not get a chance to riot: it was kettled in almost immediately. Ben's point is not about that particular protest. It should suggest the squad has been doing this protest watch for days and he is tired of it. | Ben Bukowski, The squad's days on protest watch |
 | 510-1.2.r03.900.052 | B-0307 | Ruled | The Book 1 recap in the debate, Joe's sequence after his edit: Ahdia's 'Previously, on Go Squad' line; Tess: 'Who are you explaining this to? We were all there.'; Ahdia answers: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' The line 'Somebody might've missed it.' is dropped. | Ahdia Bacchus, Tess Whitford, The squad's debate after the march, The Book 1 recap joke |
 | 510-1.2.r00.900.053 | B-0315, holding idea | Ruled | Holding idea (Joe: 'maybe', 'Let's say'): move 3 is where the reason for the Go Squad to be at the convention goes in. Ben moonlights as security; he is not there as Go Squad, he is there as a bodyguard. Bourn got him the gig, which then transitions to Geneva and Bourn's interaction. | Ben Bukowski, Geneva Windrow, Director Harriet Bourn, The convention and Geneva's speech, Ben's security job at the convention, Geneva and Bourn's scene before the speech |
-| 510-1.2.r00.900.054 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.055 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.056 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.057 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.058 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.059 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.060 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r00.900.054 | B-0337 | Ruled | Back to basics is not the squad doing it badly. They are still sharp, just out of some practice. The battlesuits are too clunky for it, so they switch back to their original suits, keeping the visor HUD and communicators. This is the place to start describing parkour moves not described before: the daredevil kind seen in online videos, scaling extreme heights, jumping from ridiculous heights and catching city infrastructure in unexpected ways to reach the ground safely. Joe may share clips; they are to be described using the writing style guides (fights, montages). | Parkour and freerunning, HUD visor, The squad goes back to basics without powers |
+| 510-1.2.r00.900.055 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.056 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.057 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.058 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.059 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.060 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.061 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
 ## PROPOSED beats, not ratified, not in any total (12)
 
