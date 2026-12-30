@@ -1590,3 +1590,19 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Move 24 is Ruth's lowest point. What happens in it is not laid out.
 
 **Filed:** ARCS:CHR-RUTH; amends B-0499
+
+## 2026-12-30: Ruth steals CR-7 in her panic, has her flashback with the injector in hand, and injects Leah instead (B-0501)
+
+**Joe, verbatim:** "Maybe, in a panic, concocts more CR-7 (or already had some from CADENS before she is taken care of by Ryu. She basically steals it because she's scared), and thinks it might help her, even if it's in her mind. She has the auto injector in her grip--has her flashback (for some reason. Maybe she's actually at the parkour academy and looking at the dagger again reminds her of Firas), and instead of injecting herself, she injects Leah (off page), and Leah makes a surprise last minute appearance, makes her able to take part of the unmasking event."
+
+**Ruled:** Maybe (Joe's idea, holding): in a panic Ruth concocts more CR-7, or already took some from CADENS before Ryu takes care of her; she basically steals it because she is scared and thinks it might help her, even if only in her mind. She has the auto injector in her grip and has her Firas flashback (maybe she is at the parkour academy and looking at the dagger again reminds her of Firas). Instead of injecting herself she injects Leah, off page. PAYOFF: Leah makes a surprise last-minute appearance and is able to take part in the unmasking event.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-LEAH; amends B-0500
+
+## 2026-12-30: Ruth injecting Leah rhymes with Firas injecting Ahdia at the end of Book 1 (B-0502)
+
+**Joe, verbatim:** "It also rhymes with Firas injecting Ahdia instead of himself at the end of book 1"
+
+**Ruled:** SETUP and PAYOFF across books (stated by Joe): Ruth giving the injection to Leah instead of herself rhymes with Firas injecting Ahdia instead of himself at the end of Book 1. Setup: Book 1's ending. Payoff: Ruth's choice in Book 2 (B-0501).
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-FIRAS, REL:CHR-RUTH+CHR-FIRAS; amends B-0501
