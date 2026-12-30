@@ -1602,3 +1602,11 @@ Read as: at least one of the Firas flashbacks can still sit early, near chapter 
 **Joe, verbatim:** "What if number 3 and 4 is actually setting up why Go Squad is at the convention at all?"
 
 Idea ("What if"); no row. If it holds, 3 and 4 are present-day and only move 2 is a Firas flashback on the map, which touches B-0209, B-0213 and B-0214 (three flashbacks, one early). Told Joe; his call.
+
+## 2026-12-29 (evening): Joe asks for a fresh outline from the game
+
+**Joe, verbatim:** "Rewrite the outline of the story, largely ignoring what we worked on. Use vague descriptions where you have no ideas to draw from. First, remap all setups and payoffs."
+
+Earlier the same evening, verbatim: "Don't tell me what the board does. Tell me what it means." and, on Claude's proposals for 17 and 18: "That is not necessary and doesn't, like, if we took those moves out, the story would still function. I don't see how those are necessary. You have to go back to the chess game and tell me what it impacts, what future moves it forces or makes available."
+
+Delivered (Claude's work, nothing in it ratified, no rows): "Book 2 game: a full analysis" https://claude.ai/artifact/ETwJ79ooXNHSirC9jCF2qZ and "Book 2 outline, rebuilt from the game" https://claude.ai/artifact/DcF7LNPg6WitPLMKsN4VA7. The earlier rulings B-0126..B-0214 stand until Joe says otherwise.
