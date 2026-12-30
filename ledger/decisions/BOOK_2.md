@@ -891,3 +891,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** The Leah and Ahdia late-night chat comes before move 17 and holds a promise: Ahdia says she will be there for everyone, Leah included; if they are ever in trouble they can always count on her; something about having more money than she can spend on all the slurpees and twizzlers she wants. So at the station Leah, instead of calling Victor (no money, a non-profit operator), thinks she chooses wisely and calls Ahdia. No dice.
 
 **Filed:** REL:CHR-AHDIA+CHR-LEAH, ARCS:CHR-LEAH, ARCS:CHR-AHDIA
+
+## 2026-12-30: Move 17: Leah is not arrested; harassed, detained, victimized (B-0402)
+
+**Joe, verbatim:** "I think arrested makes no sense. Harassed. Detained. Victimized, though not exactly sexually, maybe sexist. And she can put him through a wall but she's maybe too exposed, public, or just outnumbered."
+
+**Ruled:** Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered.
+
+**Filed:** ARCS:CHR-LEAH
