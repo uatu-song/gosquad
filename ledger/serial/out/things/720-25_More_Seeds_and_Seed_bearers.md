@@ -12,4 +12,4 @@ Story: secrets.
 |---|---|---|---|
 | 720-25.1.23.630.001 | 23:79 | "A seed from something vast" |  |
 | 720-25.1.30.630.002 | 30:281 | "Track the Seed-bearers" |  |
-| 720-25.1.30.630.003 | 30:431 | "That's why they were scattered in the first place" |  |
+| 720-25.1.30.630.003 | 30:431 | "Laid down before the world had cooled" |  |

@@ -9,7 +9,7 @@ Abilities: powers. Named code in the ledgers: SEC-AHDIA-S-FORCE-AMPLIFICATION-ON
 | 300 Uses ability | 14 |
 | 610 Used | 6 |
 | 620 Knows | 1 |
-| 630 Setup planted | 5 |
+| 630 Setup planted | 6 |
 | 640 Pays off | 4 |
 
 ## 110 Named
@@ -67,8 +67,9 @@ Abilities: powers. Named code in the ledgers: SEC-AHDIA-S-FORCE-AMPLIFICATION-ON
 | 610-6.1.13.630.001 | 13:193 | "leaping off its chain into a wall" |  |
 | 610-6.1.13.630.002 | 13:197 | "47 times normal impact force" |  |
 | 610-6.1.13.630.003 | 13:217 | "it shot across the room like I'd thrown it" |  |
-| 610-6.1.19.630.004 | 19:25 | "The girl was marking incision points" |  |
-| 610-6.1.26.630.005 | 26:63 | "She moved Ogden's forearm gently" |  |
+| 610-6.1.14b.630.004 | 14b:45 | "cracked into the wall" |  |
+| 610-6.1.19.630.005 | 19:25 | "The girl was marking incision points" |  |
+| 610-6.1.26.630.006 | 26:63 | "She moved Ogden's forearm gently" |  |
 
 ## 640 Pays off
 

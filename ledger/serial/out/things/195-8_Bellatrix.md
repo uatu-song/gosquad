@@ -26,7 +26,7 @@ Beings that are not people. Named code in the ledgers: CHR-BELLATRIX.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 195-8.1.30.200.001 | 30:435 | observes, doesn't interfere |  |
+| 195-8.1.30.200.001 | 30:435 | doesn't act, arranges |  |
 
 ## 210 Looks
 

@@ -2,7 +2,7 @@
 
 - Shots coded: 31, in chapters 1, 2, 3.
 - Rulings coded: 419 in force (249 for Book 2, 170 for the series). 10 replaced rulings are left out of the counts and listed at the end.
-- Not here: 90 rulings filed under another book.
+- Not here: 96 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - P numbers are provisional. Real numbers follow the order things appear on the finished pages.
 - Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.
@@ -218,8 +218,8 @@
 | 710-13 | Kain collects artifacts |  | 1 |
 | 710-16 | Firas goes into the singularity |  | 1 |
 | 710-30 | Tess can't repeat the teleport |  | 1 |
-| 710-46 | Eighteen months to live |  | 1 |
-| 710-76 | The Seed has gone dormant |  | 2 |
+| 710-48 | Eighteen months to live |  | 1 |
+| 710-79 | The Seed has gone dormant |  | 2 |
 | 710-P1 | The march | 3 | 11 |
 | 710-P2 | The kettle and the pile | 4 | 5 |
 | 710-P3 | The million views | 1 | 3 |

@@ -10,4 +10,4 @@ Groups with no countable members (crowds, squads of police).
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 190-13.1.13.200.001 | 13:127 | seven in three thousand years, none in four hundred | The Temporalist lineage |
+| 190-13.1.13.200.001 | 13:127 | seven in three thousand years, "we think", none in four hundred | The Temporalist lineage |

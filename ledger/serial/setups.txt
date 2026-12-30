@@ -1115,10 +1115,14 @@ S 17:301 He had not asked the question she was answering
 S 17:311 usable, until the terms arrived
 P 30:391 a woman's voice said
 P 30:393 the proportions of her a degree off
-= callerkill|710|The caller wants the squad gone
-S 17:275 The subjects eliminated. Permanently
-S 17:305 I know they must be removed
-S 17:309 The subjects will be eliminated
+= callerstrain|710|The caller wants the squad kept under strain
+S 17:275 The subjects kept under strain. No rest. No relief. No end to it
+S 17:281 I wish to see these individuals kept under strain
+S 17:301 Focus on pressure, Mr. Kain
+S 17:305 I know they must be kept under strain
+S 17:309 The subjects will have no rest
+= kainkill|710|Kain wants the squad eliminated
+S 17:115 Once we've eliminated Go Squad
 R 18:135 You should have stayed in the ER
 R 30:445 The plan was always to eliminate her
 = secdef
@@ -1444,7 +1448,7 @@ S 30:277 whoever's pulling strings above us
 = seedbearers|720|More Seeds and Seed-bearers
 S 23:79 A seed from something vast
 S 30:281 Track the Seed-bearers
-S 30:431 That's why they were scattered in the first place
+S 30:431 Laid down before the world had cooled
 = gowhen
 R 30:303 Because there's no one but us
 = catpole
@@ -1505,3 +1509,16 @@ P 14b:191 you're running on a finite energy source
 S 12:151 space folded inward
 R 13:31 Time resumed normally after we extracted you
 P 14b:205 We extracted you from that academy because if we'd waited any longer
+# Joe's edits, items 32 to 39 and the epilogue lines
+= montanabait
+P 14b:179 they weren't sent for the Seed
+= tiedtoseed|730|All cataclysm objects are tied to the Seed
+S 14b:179 all cataclysm-derived objects are tied to the Seed
+R 23:41 Like the artifacts. Like the things that left them here
+R 23:79 A seed from something vast
+= bigmission
+R 30:431 for something that is still on its way
+= seedvision
+R 30:431 before the world had cooled
+= bellarranges|720|"Bellatrix doesn't act. She arranges."
+S 30:435 Bellatrix doesn't act. She arranges

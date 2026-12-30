@@ -8,7 +8,7 @@ Story: setups and payoffs. Named code in the ledgers: SEC-AHDIA-WAS-SHOT-AT-THE-
 | 610 Used | 7 |
 | 620 Knows | 1 |
 | 630 Setup planted | 2 |
-| 635 Setup returns | 4 |
+| 635 Setup returns | 5 |
 | 640 Pays off | 1 |
 
 ## 600 Acts
@@ -46,10 +46,11 @@ Story: setups and payoffs. Named code in the ledgers: SEC-AHDIA-WAS-SHOT-AT-THE-
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-18.1.08.635.001 | 8:35 | "the bullet wound that should have killed her" |  |
-| 710-18.1.09.635.002 | 9:54 | "I saw her get shot" |  |
-| 710-18.1.13.635.003 | 13:87 | "a dark stain opening across a tiny pajama shirt" |  |
-| 710-18.1.26.635.004 | 26:23 | "The one who took a bullet to the chest" |  |
+| 710-18.1.07.635.001 | 7:38 | "Her eyes fluttered open" |  |
+| 710-18.1.08.635.002 | 8:35 | "the bullet wound that should have killed her" |  |
+| 710-18.1.09.635.003 | 9:54 | "I saw her get shot" |  |
+| 710-18.1.13.635.004 | 13:87 | "a dark stain opening across a tiny pajama shirt" |  |
+| 710-18.1.26.635.005 | 26:23 | "The one who took a bullet to the chest" |  |
 
 ## 640 Pays off
 

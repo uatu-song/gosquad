@@ -4,7 +4,7 @@ Craft: literary devices.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 424 |
+| 650 Occurs | 423 |
 
 ## 650 Occurs
 
@@ -218,7 +218,7 @@ Craft: literary devices.
 | 830-2.1.17.650.206 | 17:245 | Gets to choose between |  |
 | 830-2.1.17.650.207 | 17:245 | Kain watched nothing at all |  |
 | 830-2.1.17.650.208 | 17:249 | He poured nothing and ate nothing |  |
-| 830-2.1.17.650.209 | 17:275 | No capture. No interrogation |  |
+| 830-2.1.17.650.209 | 17:275 | No rest. No relief. No end to it |  |
 | 830-2.1.17.650.210 | 17:309 | The Heart will be functional. Your trap will be ready |  |
 | 830-2.1.17.650.211 | 17:311 | it always smeared |  |
 | 830-2.1.18.650.212 | 18:37 | Strangers had names for them now, and a named thing draws eyes |  |
@@ -431,6 +431,5 @@ Craft: literary devices.
 | 830-2.1.30.650.419 | 30:383 | Past the garage. Past |  |
 | 830-2.1.30.650.420 | 30:387 | All of them asleep |  |
 | 830-2.1.30.650.421 | 30:403 | I know the point |  |
-| 830-2.1.30.650.422 | 30:431 | Who would find them. What they’d do with them |  |
-| 830-2.1.30.650.423 | 30:439 | It means her death might have |  |
-| 830-2.1.30.650.424 | 30:443 | It was thin and it was cheap and it had a line through it |  |
+| 830-2.1.30.650.422 | 30:439 | It means her death might have |  |
+| 830-2.1.30.650.423 | 30:443 | It was thin and it was cheap and it had a line through it |  |

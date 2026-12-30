@@ -62,7 +62,7 @@
 121 ahdia body bullet wound healed; ahdia,timepower know knew she could freeze time; ahdia,watched theme
 123 temporalistlore fact took decades to bond; ahdia fact bonded while dying, in a blink; bourn know
 125 ahdia act asks how many
-127 temporalistlore,temporalists fact seven in three thousand years, none in four hundred; legend use; clock when none in the last four hundred years
+127 temporalistlore,temporalists fact seven in three thousand years, "we think", none in four hundred; legend use; clock when none in the last four hundred years
 129 ahdia,worthy theme the universe cast the wrong woman; ahdia feel unworthy; ahdia fact cried at a yogurt commercial
 131 ahdia,kain,mercykain act she saved him; mack know; ahdia,nokill theme
 133 ahdia act ties up Kain and hauls the thugs out; ropes use; ahdiahelped use; kain body hauled clear; playback use

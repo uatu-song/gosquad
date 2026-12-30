@@ -179,7 +179,7 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 
 ## Third reading, the shelves the second pass left out
 - All 31 files read again on 2026-12-30 for people, props, tech, organizations, themes, setups and payoffs, point of view, action scenes and moves. Per chapter: THIRD_READING_B1.md. Same reader as before, so gaps can remain. Devices and jokes in general were not reread.
-- Book 1 pages coded: branch claude/project-thread-du8nhk at f56bdd0.
+- Book 1 pages coded: branch claude/project-thread-du8nhk at e2142a7.
 
 ## Setups, reminders and payoffs (concepts 630, 635, 640)
 - setups.txt is the only source. One block per setup: `= key|shelf|name` for a new thread (`= key` for a thing already in register.txt), then `S`, `R` or `P`, chapter:line, and the exact words, which the build checks against the line. Text after ` ## ` is a note.

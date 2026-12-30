@@ -5,7 +5,7 @@ Story: setups and payoffs. Named code in the ledgers: THR-CADENS-AND-THE-COMING-
 | Concept | Book 1 count |
 |---|---|
 | 630 Setup planted | 8 |
-| 635 Setup returns | 2 |
+| 635 Setup returns | 3 |
 
 ## 630 Setup planted
 
@@ -26,3 +26,4 @@ Story: setups and payoffs. Named code in the ledgers: THR-CADENS-AND-THE-COMING-
 |---|---|---|---|
 | 710-32.1.15.635.001 | 15:41 | "storms and sinkholes and burning things" |  |
 | 710-32.1.30.635.002 | 30:337 | "cosmic entities and things we don't have names for yet" |  |
+| 710-32.1.30.635.003 | 30:431 | "for something that is still on its way" |  |

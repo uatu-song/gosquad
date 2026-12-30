@@ -53,5 +53,5 @@ Story: secrets. Named code in the ledgers: SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-I
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 720-3.1.14b.640.001 | 14b:179 | "We sent them when our instruments picked up something" (contractors CADENS sent when its instruments picked up something it could not explain) |  |
+| 720-3.1.14b.640.001 | 14b:179 | "We sent them when our instruments picked up something" / "they weren't sent for the Seed" (contractors CADENS sent when its instruments picked up something it could not explain) |  |
 | 720-3.1.14b.640.002 | 14b:183 | "We asked more than once" |  |

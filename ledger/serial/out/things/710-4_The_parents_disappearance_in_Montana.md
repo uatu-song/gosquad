@@ -8,7 +8,7 @@ Story: setups and payoffs. Named code in the ledgers: THR-BACCHUS-PARENTS, SEC-W
 | 600 Acts | 2 |
 | 610 Used | 7 |
 | 630 Setup planted | 2 |
-| 635 Setup returns | 5 |
+| 635 Setup returns | 6 |
 
 ## 200 Fact
 
@@ -49,6 +49,7 @@ Story: setups and payoffs. Named code in the ledgers: THR-BACCHUS-PARENTS, SEC-W
 |---|---|---|---|
 | 710-4.1.03.635.001 | 3:8 | "their parents disappeared after a trip they took to Montana" |  |
 | 710-4.1.05.635.002 | 5:67 | "our parents are gone" |  |
-| 710-4.1.14a.635.003 | 14a:17 | "Nineteen years of no rangers" |  |
-| 710-4.1.14b.635.004 | 14b:185 | "We never learned what they found" (never learned what they found) |  |
-| 710-4.1.24.635.005 | 24:19 | "One blue door stood open on Montana" |  |
+| 710-4.1.07.635.003 | 7:33 | "from birth to when they disappeared" |  |
+| 710-4.1.14a.635.004 | 14a:17 | "Nineteen years of no rangers" |  |
+| 710-4.1.14b.635.005 | 14b:185 | "We never learned what they found" (never learned what they found) |  |
+| 710-4.1.24.635.006 | 24:19 | "One blue door stood open on Montana" |  |

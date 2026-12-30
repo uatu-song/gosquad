@@ -219,7 +219,7 @@ not 61 pharmacy
 91 timepower use
 105 timepower use
 
-179 faraz,naima fact outside contractors for CADENS; faraz,naima,cadens bond worked adjacent to CADENS; sender fact CADENS says it sent them; bourn know; ahdia,montanabait know; coldwar use; cadens,secrets theme
+179 bourn feel "hard to answer definitively"; faraz,naima fact weren't sent for the Seed; seed fact all cataclysm-derived objects are tied to it; faraz,naima fact outside contractors for CADENS; faraz,naima,cadens bond worked adjacent to CADENS; sender fact CADENS says it sent them; bourn know; ahdia,montanabait know; coldwar use; cadens,secrets theme
 181 ahdia feel stricken; parentsgone use; montanabait use; cadens use
 183 faraz,naima fact asked to join more than once, refused every time, then went anyway; faraz,naima,cadens bond never worked for CADENS; mack know; montanabait use; parentsgone use
 185 clock when Montana, years ago; parentsgone fact CADENS detected a possible cataclysm and asked them to look, and they were gone when its team arrived; montanabait use; cadens act asked them to look, arrived too late; bourn know; coldwar use

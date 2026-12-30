@@ -10,7 +10,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 220 Wears | 1 |
 | 400 Speaks | 31 |
 | 500 Relationship | 4 |
-| 600 Acts | 27 |
+| 600 Acts | 28 |
 | 620 Knows | 9 |
 | 800 Theme | 1 |
 
@@ -53,14 +53,14 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-80.1.17.400.004 | 17:263 | He will fail, |  |
 | 100-80.1.17.400.005 | 17:265 | The Heart requires specific activation protocols. Protocols his civili |  |
 | 100-80.1.17.400.006 | 17:271 | I am offering partnership. You require tools to neutralize enhanced in |  |
-| 100-80.1.17.400.007 | 17:275 | The subjects eliminated. Permanently. No capture. No interrogation. Co |  |
+| 100-80.1.17.400.007 | 17:275 | The subjects kept under strain. No rest. No relief. No end to it. |  |
 | 100-80.1.17.400.008 | 17:281 | That is not your concern. You wish to hold the Seed again. I wish to s |  |
 | 100-80.1.17.400.009 | 17:287 | I will provide them when Dr. Jericho has completed his preliminary ana |  |
 | 100-80.1.17.400.010 | 17:293 | Correct. |  |
 | 100-80.1.17.400.011 | 17:295 | The subjects display capabilities beyond conventional enhancement. Thi |  |
 | 100-80.1.17.400.012 | 17:299 | No. CADENS observes. They do not enhance. |  |
 | 100-80.1.17.400.013 | 17:301 | The source of their abilities is irrelevant to your objectives. Focus  |  |
-| 100-80.1.17.400.014 | 17:305 | I know they must be removed. That is sufficient. |  |
+| 100-80.1.17.400.014 | 17:305 | I know they must be kept under strain. That is sufficient. |  |
 | 100-80.1.17.400.015 | 17:309 | Excellent. I will contact you in forty-eight hours. The Heart will be  |  |
 | 100-80.1.30.400.016 | 30:391 | You look tired, |  |
 | 100-80.1.30.400.017 | 30:399 | And yet you're here. |  |
@@ -71,8 +71,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-80.1.30.400.022 | 30:415 | But that's not what you should be worried about. |  |
 | 100-80.1.30.400.023 | 30:419 | Agent Auerbach saw Bellatrix. |  |
 | 100-80.1.30.400.024 | 30:425 | According to the readings CADENS picked up, yes. She transcended. Brie |  |
-| 100-80.1.30.400.025 | 30:431 | Nothing is ever certain with the Seeds. That's why they were scattered |  |
-| 100-80.1.30.400.026 | 30:435 | Bellatrix doesn't interfere. She observes. But she acknowledged Auerba |  |
+| 100-80.1.30.400.025 | 30:431 | Nothing is ever certain with the Seeds. They were pre-destined. Laid d |  |
+| 100-80.1.30.400.026 | 30:435 | Bellatrix doesn't act. She arranges. But she acknowledged Auerbach. Th |  |
 | 100-80.1.30.400.027 | 30:439 | It means the girl is more important than we thought. It means her deat |  |
 | 100-80.1.30.400.028 | 30:441 | It means we proceed carefully. |  |
 | 100-80.1.30.400.029 | 30:447 | Plans change. |  |
@@ -95,30 +95,31 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-80.1.17.600.001 | 17:261 | knows what no one recorded |  |
 | 100-80.1.17.600.002 | 17:263 | says he will fail |  |
 | 100-80.1.17.600.003 | 17:267 | "His civilization" |  |
-| 100-80.1.17.600.004 | 17:275 | wants the subjects eliminated, no capture |  |
-| 100-80.1.17.600.005 | 17:281 | refuses to say |  |
+| 100-80.1.17.600.004 | 17:275 | wants the subjects kept under strain, with no rest, no relief and no end |  |
+| 100-80.1.17.600.005 | 17:281 | refuses to say; wants them kept under strain |  |
 | 100-80.1.17.600.006 | 17:287 | promises them in forty-eight hours |  |
 | 100-80.1.17.600.007 | 17:289 | repeats what was said underground |  |
 | 100-80.1.17.600.008 | 17:293 |  |  |
-| 100-80.1.17.600.009 | 17:301 | answers what he didn't ask |  |
-| 100-80.1.17.600.010 | 17:305 | refuses |  |
-| 100-80.1.17.600.011 | 17:309 | all ready in forty-eight hours |  |
-| 100-80.1.30.600.012 | 30:391 |  |  |
-| 100-80.1.30.600.013 | 30:393 | appears |  |
-| 100-80.1.30.600.014 | 30:399 |  |  |
-| 100-80.1.30.600.015 | 30:403 |  |  |
-| 100-80.1.30.600.016 | 30:407 |  |  |
-| 100-80.1.30.600.017 | 30:409 |  |  |
-| 100-80.1.30.600.018 | 30:413 |  |  |
-| 100-80.1.30.600.019 | 30:415 |  |  |
-| 100-80.1.30.600.020 | 30:431 |  |  |
-| 100-80.1.30.600.021 | 30:433 |  |  |
-| 100-80.1.30.600.022 | 30:439 |  |  |
-| 100-80.1.30.600.023 | 30:441 |  |  |
-| 100-80.1.30.600.024 | 30:447 |  |  |
-| 100-80.1.30.600.025 | 30:449 | tells him he lost the Seed |  |
-| 100-80.1.30.600.026 | 30:451 | warns him from the door |  |
-| 100-80.1.30.600.027 | 30:453 | leaves |  |
+| 100-80.1.17.600.009 | 17:295 | says it complicates the work |  |
+| 100-80.1.17.600.010 | 17:301 | answers what he didn't ask; tells him to focus on pressure |  |
+| 100-80.1.17.600.011 | 17:305 | refuses; repeats that they must be kept under strain |  |
+| 100-80.1.17.600.012 | 17:309 | all ready in forty-eight hours; the subjects will have no rest |  |
+| 100-80.1.30.600.013 | 30:391 |  |  |
+| 100-80.1.30.600.014 | 30:393 | appears |  |
+| 100-80.1.30.600.015 | 30:399 |  |  |
+| 100-80.1.30.600.016 | 30:403 |  |  |
+| 100-80.1.30.600.017 | 30:407 |  |  |
+| 100-80.1.30.600.018 | 30:409 |  |  |
+| 100-80.1.30.600.019 | 30:413 |  |  |
+| 100-80.1.30.600.020 | 30:415 |  |  |
+| 100-80.1.30.600.021 | 30:431 |  |  |
+| 100-80.1.30.600.022 | 30:433 |  |  |
+| 100-80.1.30.600.023 | 30:439 |  |  |
+| 100-80.1.30.600.024 | 30:441 |  |  |
+| 100-80.1.30.600.025 | 30:447 |  |  |
+| 100-80.1.30.600.026 | 30:449 | tells him he lost the Seed |  |
+| 100-80.1.30.600.027 | 30:451 | warns him from the door |  |
+| 100-80.1.30.600.028 | 30:453 | leaves |  |
 
 ## 620 Knows
 

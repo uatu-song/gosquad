@@ -4,7 +4,7 @@ Time: the story clock. Named code in the ledgers: THR-TIMELINE-SINCE-THE-DOCKS.
 
 | Concept | Book 1 count |
 |---|---|
-| 700 Time | 481 |
+| 700 Time | 482 |
 
 ## 700 Time
 
@@ -490,4 +490,5 @@ Time: the story clock. Named code in the ledgers: THR-TIMELINE-SINCE-THE-DOCKS.
 | 910-1.1.30.700.478 | 30:397 | years of work |  |
 | 910-1.1.30.700.479 | 30:411 | how long until the next Heart |  |
 | 910-1.1.30.700.480 | 30:413 | within a week |  |
-| 910-1.1.30.700.481 | 30:443 | as of yesterday afternoon |  |
+| 910-1.1.30.700.481 | 30:431 | before the world had cooled |  |
+| 910-1.1.30.700.482 | 30:443 | as of yesterday afternoon |  |

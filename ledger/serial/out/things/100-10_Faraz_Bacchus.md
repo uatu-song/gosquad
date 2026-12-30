@@ -35,7 +35,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-10.1.02.200.003 | 2:7 | ancient art and antique specialists and collectors | Naima Bacchus |
 | 100-10.1.02.200.004 | 2:65 | not a scientist, "humble art and antiquities collector"; many finds tied to the legend | Naima Bacchus |
 | 100-10.1.03.200.005 | 3:8 | proclaimed dead | Naima Bacchus |
-| 100-10.1.14b.200.006 | 14b:179 | outside contractors for CADENS | Naima Bacchus |
+| 100-10.1.14b.200.006 | 14b:179 | weren't sent for the Seed; outside contractors for CADENS | Naima Bacchus |
 | 100-10.1.14b.200.007 | 14b:183 | asked to join more than once, refused every time, then went anyway | Naima Bacchus |
 
 ## 240 Mind

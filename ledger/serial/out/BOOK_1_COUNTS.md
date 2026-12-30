@@ -1,6 +1,6 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 23628. Things: 1250.
+Chapters coded: 31 of 31 (all). Rows: 23673. Things: 1261.
 
 ## By chapter
 
@@ -20,10 +20,10 @@ Chapters coded: 31 of 31 (all). Rows: 23628. Things: 1250.
 | 12 | 93 | 93 | 0 | 540 | 192 |
 | 13 | 123 | 123 | 0 | 634 | 313 |
 | 14a | 62 | 62 | 0 | 321 | 259 |
-| 14b | 115 | 115 | 0 | 715 | 294 |
+| 14b | 115 | 115 | 0 | 718 | 294 |
 | 15 | 168 | 168 | 0 | 807 | 332 |
 | 16 | 74 | 74 | 0 | 502 | 254 |
-| 17 | 153 | 153 | 0 | 746 | 175 |
+| 17 | 153 | 153 | 0 | 747 | 174 |
 | 18 | 84 | 84 | 0 | 462 | 156 |
 | 19 | 100 | 100 | 0 | 509 | 156 |
 | 20 | 145 | 145 | 0 | 658 | 146 |
@@ -36,7 +36,7 @@ Chapters coded: 31 of 31 (all). Rows: 23628. Things: 1250.
 | 27 | 28 | 28 | 0 | 212 | 128 |
 | 28 | 85 | 85 | 0 | 343 | 103 |
 | 29 | 98 | 98 | 0 | 320 | 95 |
-| 30 | 223 | 223 | 0 | 1057 | 312 |
+| 30 | 223 | 223 | 0 | 1057 | 313 |
 
 ## Whose point of view, by chapter
 
@@ -135,7 +135,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-52 | SWAT officer knocked through the ledge with him | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-53 | SWAT officer Crimson uppercuts | 11:50 |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-54 | TV news anchor | 12:13 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |
-| 100-55 | Director Harriet Bourn | 13:9 | 11 | 120 | 10 | 10 |  |  | 6 |  |  |  |  | 163 | 9 | 127 | 9 | 21 |  |  | 7 |  | 19 |  |
+| 100-55 | Director Harriet Bourn | 13:9 | 11 | 120 | 10 | 10 |  |  | 7 |  |  |  |  | 163 | 9 | 127 | 9 | 21 |  |  | 7 |  | 19 |  |
 | 100-56 | Colonel Bentley Mack | 13:9 | 9 | 37 | 1 | 7 | 1 |  | 7 |  | 1 |  |  | 36 | 5 | 25 | 3 | 7 |  |  | 1 |  | 11 |  |
 | 100-57 | CADENS janitor | 14a:39 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-58 | Man checking an expensive watch | 14a:67 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
@@ -160,7 +160,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-77 | The chief of surgery Ruth crossed | 17:99 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  |
 | 100-78 | First vault guard | 17:173 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
 | 100-79 | Second vault guard | 17:173 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
-| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 17:249 | 2 |  | 4 | 2 | 1 |  |  |  |  |  |  | 31 | 4 | 27 |  | 9 |  |  | 1 |  |  |  |
+| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 17:249 | 2 |  | 4 | 2 | 1 |  |  |  |  |  |  | 31 | 4 | 28 |  | 9 |  |  | 1 |  |  |  |
 | 100-81 | Ben's precinct contact | 18:3 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-82 | Megaphone voice at the docks trap | 18:65 |  |  |  | 1 |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |
 | 100-83 | The officer the Tank throws | 18:93 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -482,7 +482,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 320-2 | The battle axe from Cambodia | 2:11 | 1 |  |  |  |  |  | 1 |  |  |  |  |
 | 320-3 | The royal weapons and tea sets | 2:11 | 3 |  |  |  |  |  | 4 |  |  |  |  |
 | 320-4 | The scrolls of the chosen one | 2:65 | 1 |  |  |  |  |  | 1 |  |  |  |  |
-| 320-5 | The Hyper Seed | 5:32 | 39 | 13 | 7 |  | 2 | 8 | 26 | 1 | 6 |  | 1 |
+| 320-5 | The Hyper Seed | 5:32 | 40 | 14 | 7 |  | 2 | 8 | 26 | 1 | 6 |  | 1 |
 | 320-6 | The twenty-three cased artifacts | 17:175 |  | 4 | 1 |  |  |  | 3 |  |  |  |  |
 | 320-7 | The Heart of Tamois | 17:181 | 29 | 12 | 4 | 1 |  | 1 | 26 | 2 |  |  |  |
 | 320-8 | The Heart fragments in the four officers | 17:233 |  |  | 1 |  |  | 2 | 4 |  | 2 | 1 | 3 |
@@ -966,7 +966,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 610-3 | Tess's teleportation (by FAERIS) | 12:17 |  | 1 | 11 | 3 | 1 | 4 |  |  |  |  |  |
 | 610-4 | The Go Squad's powers, spoken of as a set | 12:19 |  |  |  |  |  | 38 |  |  |  |  |  |
 | 610-5 | Translocation (FAERIS) | 12:151 | 8 | 2 | 6 | 4 | 1 | 1 |  |  |  |  |  |
-| 610-6 | Force amplification | 13:193 | 3 | 3 | 14 |  |  | 6 | 1 | 5 |  | 4 |  |
+| 610-6 | Force amplification | 13:193 | 3 | 3 | 14 |  |  | 6 | 1 | 6 |  | 4 |  |
 | 610-7 | Selective time control of her own body | 14a:91 |  |  | 3 | 2 |  |  | 1 | 2 | 3 | 1 |  |
 | 610-8 | Shrinking the time field | 15:279 |  | 2 | 2 |  |  | 1 |  |  |  |  |  |
 | 610-9 | Time bubbles around others, amplified by FAERIS | 16:29 |  | 2 | 6 |  |  | 3 |  |  |  |  |  |
@@ -1068,10 +1068,10 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-1 | Squad rule: stay secret, stay hidden, never take credit | 1:15 |  |  |  | 1 | 3 |  | 4 | 1 | 2 |  |
 | 710-2 | The charity gala for the rich | 1:31 |  |  |  |  | 1 |  | 2 |  | 1 |  |
 | 710-3 | "No better place, no better time" | 1:77 | 14 |  |  |  | 12 |  | 2 | 9 | 4 |  |
-| 710-4 | The parents' disappearance in Montana | 2:9 |  | 2 |  | 2 | 7 |  | 2 | 5 |  |  |
+| 710-4 | The parents' disappearance in Montana | 2:9 |  | 2 |  | 2 | 7 |  | 2 | 6 |  |  |
 | 710-5 | Ahdia fixes things for people without being seen | 2:32 |  |  |  |  |  |  | 5 | 4 | 2 |  |
 | 710-6 | The hallway of doors, and the other lives | 2:68 |  |  |  |  |  |  | 4 | 2 | 1 |  |
-| 710-7 | Freezing time costs Ahdia something | 2:71 |  | 1 |  |  | 14 | 2 | 5 | 7 | 3 |  |
+| 710-7 | Freezing time costs Ahdia something | 2:71 |  | 1 |  |  | 14 | 2 | 5 | 7 | 4 |  |
 | 710-8 | Who shot Firas | 3:18 |  |  |  | 1 | 3 |  | 8 |  | 3 |  |
 | 710-9 | CR-7 tested on Firas | 3:58 |  |  |  | 4 | 1 |  | 8 | 1 | 5 |  |
 | 710-10 | Firas's recovery | 4:21 |  | 1 |  | 5 | 8 |  | 4 | 6 | 1 |  |
@@ -1082,70 +1082,73 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-15 | Firas is left behind | 5:47 |  |  |  |  | 2 |  | 3 | 1 | 3 |  |
 | 710-16 | Firas goes into the singularity | 5:65 |  |  |  |  | 4 |  | 3 | 3 | 1 |  |
 | 710-17 | "Already dead inside" | 5:67 |  |  |  |  |  |  | 2 | 7 | 2 |  |
-| 710-18 | Ahdia is shot in the chest | 7:24 |  |  |  | 1 | 7 | 1 | 2 | 4 | 1 |  |
+| 710-18 | Ahdia is shot in the chest | 7:24 |  |  |  | 1 | 7 | 1 | 2 | 5 | 1 |  |
 | 710-19 | Ahdia is believed dead | 7:40 |  |  |  | 3 | 9 | 2 | 4 | 6 | 3 |  |
 | 710-20 | How the squad survived the rocket | 7:71 |  |  |  |  | 8 |  | 9 | 7 | 2 | 1 |
 | 710-21 | Ahdia saved Kain | 8:17 |  | 1 |  | 1 |  |  | 1 |  | 3 |  |
 | 710-22 | The minivan stop | 9:59 |  |  |  | 1 |  |  | 2 |  | 2 |  |
 | 710-23 | How the police found the squad | 10:28 |  |  |  | 2 |  | 1 | 4 | 6 |  |  |
 | 710-24 | "Elvis has left the building" | 10:49 | 2 | 1 |  | 1 |  |  | 2 |  |  |  |
-| 710-25 | Gloom Girl jumps off the bridge | 10:58 |  |  |  | 2 | 7 |  | 2 | 4 | 2 |  |
+| 710-25 | Gloom Girl jumps off the bridge | 10:58 |  |  |  | 2 | 7 |  | 2 | 4 | 3 |  |
 | 710-26 | Victor and Leah | 11:35 |  |  |  |  |  |  | 2 | 6 |  |  |
 | 710-27 | The SWAT guns do not fire | 11:45 |  |  |  |  |  |  | 2 | 2 | 2 |  |
 | 710-28 | Sudden strength on the rooftop | 11:46 |  |  |  |  | 1 |  | 3 | 3 | 3 |  |
 | 710-29 | Night Knight's quarter-mile jump | 12:1 |  |  |  |  | 2 |  | 2 | 2 | 1 |  |
 | 710-30 | Tess can't repeat the teleport | 12:19 |  |  |  | 1 | 1 |  | 3 | 1 | 2 |  |
 | 710-31 | Disbanding the squad | 12:27 |  |  |  | 1 | 3 |  | 1 | 1 | 1 |  |
-| 710-32 | The bigger mission coming | 13:53 |  |  |  |  |  |  | 8 | 2 |  |  |
+| 710-32 | The bigger mission coming | 13:53 |  |  |  |  |  |  | 8 | 3 |  |  |
 | 710-33 | Ahdia joins CADENS | 13:61 |  |  |  | 1 | 7 |  | 6 |  | 2 |  |
 | 710-34 | FAERIS learns to enhance without Ahdia | 13:71 |  | 2 |  |  | 2 | 1 | 7 | 2 |  |  |
 | 710-35 | Ahdia walked with no heartbeat | 13:99 |  |  |  |  |  |  | 2 | 1 |  |  |
-| 710-36 | What Ahdia saw when she bonded | 13:113 |  |  |  |  |  |  | 4 |  |  |  |
+| 710-36 | What Ahdia saw when she bonded | 13:113 |  |  |  |  |  |  | 4 | 1 |  |  |
 | 710-37 | The huge thing that watches Ahdia | 13:115 |  |  |  |  |  |  | 3 | 1 | 4 |  |
 | 710-38 | Temporalists stuck in "The Unmoving" | 13:139 |  |  |  |  |  |  | 1 | 1 |  |  |
 | 710-39 | What Ahdia said on the dock | 13:141 |  |  |  |  |  |  | 1 |  |  |  |
 | 710-40 | Anger starts the freeze, calm ends it | 13:171 |  |  |  |  |  |  | 3 | 2 | 3 |  |
 | 710-41 | The police ambush, shown | 13:201 |  |  |  |  | 6 |  | 2 | 2 | 2 |  |
 | 710-42 | Ruth will teach Ahdia her worth | 13:227 |  |  |  |  |  |  | 8 |  | 2 |  |
-| 710-43 | Ahdia's clothes wear out from freezing | 14b:51 |  | 1 |  |  |  |  | 1 |  | 1 |  |
-| 710-44 | FAERIS becomes aware | 14b:123 |  |  |  |  |  |  | 5 | 1 |  |  |
-| 710-45 | Ahdia's body is breaking down | 14b:159 |  | 5 |  |  | 10 |  | 6 | 7 | 2 |  |
-| 710-46 | Eighteen months to live | 14b:195 | 12 |  | 1 |  | 11 | 2 | 2 | 6 | 1 |  |
-| 710-47 | The Seed is replacing Ahdia | 14b:195 |  | 4 |  |  | 4 |  | 3 | 1 | 2 |  |
-| 710-48 | Chief Whitford hunts the squad | 14b:211 |  |  |  |  |  |  | 3 |  | 1 |  |
-| 710-49 | Ryu's heart rate around Ahdia | 15:185 |  |  |  |  |  |  | 3 |  |  |  |
-| 710-50 | Codename Auerbach | 15:313 | 9 | 1 |  | 1 | 7 | 1 | 2 | 2 |  |  |
-| 710-51 | The trap at District 7 | 17:1 |  |  |  |  | 1 |  | 11 | 1 | 2 |  |
-| 710-52 | Kain wants Ruth's research | 17:111 |  |  |  |  |  | 1 | 3 | 2 |  |  |
-| 710-53 | CADENS will not go without clearance | 17:135 |  |  |  | 1 | 3 |  | 2 | 4 | 5 |  |
-| 710-54 | The Heart will be used on people | 17:167 |  |  |  |  | 1 |  | 4 |  | 3 |  |
-| 710-55 | The caller wants the squad gone | 17:275 |  |  |  |  |  |  | 3 | 2 |  |  |
-| 710-56 | The squad fights without powers | 18:81 |  |  |  |  | 13 |  | 3 | 2 | 3 |  |
-| 710-57 | Ruth returns with CADENS | 18:127 |  |  |  |  |  |  | 3 | 2 | 2 |  |
-| 710-58 | Ruth becomes CADENS liaison | 19:193 |  |  |  |  | 1 |  | 1 |  | 2 |  |
-| 710-59 | The team finds out Ruth lied | 19:195 |  |  |  | 1 | 4 |  | 5 | 1 | 4 |  |
-| 710-60 | CR-7 only works if Ahdia stops using the power | 20:95 |  |  |  |  |  |  | 1 | 2 | 1 |  |
-| 710-61 | The photo folded in Whitford's frame | 21:17 |  |  |  |  |  |  | 2 |  |  |  |
-| 710-62 | Kain takes the Heart | 21:175 |  |  |  |  |  |  | 9 | 1 | 2 |  |
-| 710-63 | Kain wants to supply god-like power | 21:237 |  |  |  |  | 2 |  | 3 | 2 | 1 |  |
-| 710-64 | The proof against the police | 21:271 |  |  |  |  |  |  | 1 | 2 |  |  |
-| 710-65 | Tess wants a new name | 22:185 |  |  |  |  |  |  | 1 |  |  |  |
-| 710-66 | Kain will complete or die | 23:41 |  | 1 |  |  | 1 |  | 5 | 1 | 2 |  |
-| 710-67 | Jericho goes into protective custody | 23:69 |  |  |  |  |  |  | 1 | 1 |  |  |
-| 710-68 | Only a Temporalist can stop Kain | 23:107 |  |  |  |  |  |  | 1 | 1 | 2 |  |
-| 710-69 | CADENS offers the squad a place | 23:185 |  |  |  |  |  |  | 2 | 1 |  |  |
-| 710-70 | The red door: pushing instead of pulling | 24:7 |  |  |  | 1 | 2 |  | 7 | 1 | 3 |  |
-| 710-71 | Ahdia keeps the eighth dose | 24:107 |  |  |  |  | 1 |  | 2 | 1 | 2 |  |
-| 710-72 | "Later": Ahdia and Firas will talk | 26:143 |  |  |  |  |  |  | 3 |  | 1 |  |
-| 710-73 | "We killed them" | 27:21 |  |  |  |  |  |  | 2 | 1 |  |  |
-| 710-74 | The squad pulls Ahdia back | 29:43 |  |  |  |  |  |  | 1 | 3 | 2 |  |
-| 710-75 | Her skin opens and shows light | 29:71 |  |  |  |  | 1 |  | 1 | 1 | 1 |  |
-| 710-76 | The Seed has gone dormant | 30:91 |  |  |  |  | 2 |  | 1 | 2 |  |  |
-| 710-77 | Whether the Go Squad goes on | 30:145 |  |  |  |  | 1 |  | 3 | 1 | 4 |  |
-| 710-78 | Ruth's heels lift off the gravel | 30:351 |  |  |  |  |  |  | 1 |  |  |  |
-| 710-79 | Three more Hearts in storage | 30:413 |  |  |  |  |  |  | 1 |  |  |  |
-| 710-80 | The plan to eliminate Ahdia | 30:439 |  |  |  |  | 1 |  | 4 |  |  |  |
-| 710-81 | Someone is not done with Kain | 30:449 |  |  |  |  |  |  | 2 |  |  |  |
+| 710-43 | "Free practice space" | 14b:39 |  |  |  |  |  |  | 1 | 1 | 1 |  |
+| 710-44 | Ahdia's clothes wear out from freezing | 14b:51 |  | 1 |  |  |  |  | 1 |  | 1 |  |
+| 710-45 | "They kept showing up" | 14b:71 |  |  |  |  |  |  | 1 |  | 2 |  |
+| 710-46 | FAERIS becomes aware | 14b:123 |  |  |  |  |  |  | 5 | 1 |  |  |
+| 710-47 | Ahdia's body is breaking down | 14b:159 |  | 5 |  |  | 10 |  | 6 | 7 | 2 |  |
+| 710-48 | Eighteen months to live | 14b:195 | 12 |  | 1 |  | 11 | 2 | 2 | 6 | 1 |  |
+| 710-49 | The Seed is replacing Ahdia | 14b:195 |  | 4 |  |  | 4 |  | 3 | 1 | 2 |  |
+| 710-50 | Chief Whitford hunts the squad | 14b:211 |  |  |  |  |  |  | 3 |  | 1 |  |
+| 710-51 | Ryu's heart rate around Ahdia | 15:185 |  |  |  |  |  |  | 3 |  |  |  |
+| 710-52 | Codename Auerbach | 15:313 | 9 | 1 |  | 1 | 7 | 1 | 2 | 2 |  |  |
+| 710-53 | The trap at District 7 | 17:1 |  |  |  |  | 1 |  | 11 | 1 | 2 |  |
+| 710-54 | Kain wants Ruth's research | 17:111 |  |  |  |  |  | 1 | 3 | 2 |  |  |
+| 710-55 | Kain wants the squad eliminated | 17:115 |  |  |  |  |  |  | 1 | 2 |  |  |
+| 710-56 | CADENS will not go without clearance | 17:135 |  |  |  | 1 | 3 |  | 2 | 4 | 5 |  |
+| 710-57 | The Heart will be used on people | 17:167 |  |  |  |  | 1 |  | 4 |  | 3 |  |
+| 710-58 | The caller wants the squad kept under strain | 17:275 |  |  |  |  |  |  | 5 |  |  |  |
+| 710-59 | The squad fights without powers | 18:81 |  |  |  |  | 13 |  | 3 | 2 | 3 |  |
+| 710-60 | Ruth returns with CADENS | 18:127 |  |  |  |  |  |  | 3 | 2 | 2 |  |
+| 710-61 | Ruth becomes CADENS liaison | 19:193 |  |  |  |  | 1 |  | 1 |  | 2 |  |
+| 710-62 | The team finds out Ruth lied | 19:195 |  |  |  | 1 | 4 |  | 5 | 1 | 4 |  |
+| 710-63 | CR-7 only works if Ahdia stops using the power | 20:95 |  |  |  |  |  |  | 1 | 2 | 1 |  |
+| 710-64 | The photo folded in Whitford's frame | 21:17 |  |  |  |  |  |  | 2 |  |  |  |
+| 710-65 | Kain takes the Heart | 21:175 |  |  |  |  |  |  | 9 | 1 | 2 |  |
+| 710-66 | Kain wants to supply god-like power | 21:237 |  |  |  |  | 2 |  | 3 | 2 | 1 |  |
+| 710-67 | The proof against the police | 21:271 |  |  |  |  |  |  | 1 | 2 |  |  |
+| 710-68 | Tess wants a new name | 22:185 |  |  |  |  |  |  | 1 |  |  |  |
+| 710-69 | Kain will complete or die | 23:41 |  | 1 |  |  | 1 |  | 5 | 1 | 2 |  |
+| 710-70 | Jericho goes into protective custody | 23:69 |  |  |  |  |  |  | 1 | 1 |  |  |
+| 710-71 | Only a Temporalist can stop Kain | 23:107 |  |  |  |  |  |  | 1 | 1 | 2 |  |
+| 710-72 | CADENS offers the squad a place | 23:185 |  |  |  |  |  |  | 2 | 1 |  |  |
+| 710-73 | The red door: pushing instead of pulling | 24:7 |  |  |  | 1 | 2 |  | 7 | 1 | 3 |  |
+| 710-74 | Ahdia keeps the eighth dose | 24:107 |  |  |  |  | 1 |  | 2 | 1 | 2 |  |
+| 710-75 | "Later": Ahdia and Firas will talk | 26:143 |  |  |  |  |  |  | 3 |  | 1 |  |
+| 710-76 | "We killed them" | 27:21 |  |  |  |  |  |  | 2 | 1 |  |  |
+| 710-77 | The squad pulls Ahdia back | 29:43 |  |  |  |  |  |  | 1 | 3 | 2 |  |
+| 710-78 | Her skin opens and shows light | 29:71 |  |  |  |  | 1 |  | 1 | 1 | 1 |  |
+| 710-79 | The Seed has gone dormant | 30:91 |  |  |  |  | 2 |  | 1 | 2 |  |  |
+| 710-80 | Whether the Go Squad goes on | 30:145 |  |  |  |  | 1 |  | 3 | 1 | 4 |  |
+| 710-81 | Ruth's heels lift off the gravel | 30:351 |  |  |  |  |  |  | 1 |  |  |  |
+| 710-82 | Three more Hearts in storage | 30:413 |  |  |  |  |  |  | 1 |  |  |  |
+| 710-83 | The plan to eliminate Ahdia | 30:439 |  |  |  |  | 1 |  | 4 |  |  |  |
+| 710-84 | Someone is not done with Kain | 30:449 |  |  |  |  |  |  | 2 |  |  |  |
 
 ## 720 Story: secrets
 
@@ -1156,7 +1159,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 720-3 | The parents worked beside CADENS in Montana | 2:7 |  |  | 1 | 3 | 2 | 5 | 2 | 2 |
 | 720-4 | Firas is a vigilante | 3:33 |  |  | 1 | 1 | 2 | 5 |  | 2 |
 | 720-5 | Why Ruth's career was buried | 3:62 |  | 2 |  |  |  | 3 | 3 | 1 |
-| 720-6 | Kain has the Hyper Seed | 5:31 |  | 1 |  | 2 |  | 4 | 2 |  |
+| 720-6 | Kain has the Hyper Seed | 5:31 |  | 1 |  | 2 |  | 4 | 3 |  |
 | 720-7 | Kain knows vigilantes are on to him | 7:41 |  |  |  |  | 1 |  |  |  |
 | 720-8 | Ahdia caused the squad's "powers" | 8:32 |  | 1 | 2 | 41 | 3 | 2 | 11 | 5 |
 | 720-9 | Tess is the Police Chief's daughter | 9:11 |  |  |  | 1 | 2 | 1 | 3 | 1 |
@@ -1183,6 +1186,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 720-30 | Who held back the authorization | 30:265 |  |  |  |  |  | 2 |  |  |
 | 720-31 | Kain's bodies are vessels | 30:409 |  |  |  |  |  | 2 |  |  |
 | 720-32 | The woman in the white coat has CADENS's readings | 30:425 |  |  |  |  |  | 1 |  |  |
+| 720-33 | "Bellatrix doesn't act. She arranges." | 30:435 |  |  |  |  |  | 1 |  |  |
 
 ## 730 Story: lore and world history
 
@@ -1195,10 +1199,11 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 730-5 | The Unmoving | 13:139 | 1 | 1 |  |  |  |  |  |  |  |  |
 | 730-6 | Life force and what the Seed replaced | 13:239 | 8 | 3 |  |  |  |  | 2 |  |  |  |
 | 730-7 | Cataclysm history since the Cold War | 14b:179 |  | 2 |  |  |  |  | 6 |  |  |  |
-| 730-8 | "Power Extempore", another name for the Seed | 16:5 | 1 | 1 |  |  |  |  |  |  |  |  |
-| 730-9 | How the Kain fortune was made | 17:11 |  | 1 |  |  |  |  | 2 |  |  |  |
-| 730-10 | The singularity | 28:129 | 6 |  | 1 | 1 |  | 6 | 13 | 2 |  | 2 |
-| 730-11 | Terminus-level events | 30:59 | 2 |  |  |  |  |  | 2 |  |  |  |
+| 730-8 | All cataclysm objects are tied to the Seed | 14b:179 |  |  |  |  |  |  |  | 1 | 2 |  |
+| 730-9 | "Power Extempore", another name for the Seed | 16:5 | 1 | 1 |  |  |  |  |  |  |  |  |
+| 730-10 | How the Kain fortune was made | 17:11 |  | 1 |  |  |  |  | 2 |  |  |  |
+| 730-11 | The singularity | 28:129 | 6 |  | 1 | 1 |  | 6 | 13 | 2 |  | 2 |
+| 730-12 | Terminus-level events | 30:59 | 2 |  |  |  |  |  | 2 |  |  |  |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
@@ -1332,79 +1337,85 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 750-21 | Ahdia thinks it is a prank | 5:78 | 4 |  | 1 |
 | 750-22 | The wooden plank | 6:9 | 1 |  | 2 |
 | 750-23 | What Ahdia wore to the warehouse | 6:12 | 1 |  | 2 |
-| 750-24 | Kain's rings | 7:42 | 1 | 4 | 1 |
-| 750-25 | Ruth called for backup | 7:53 | 1 |  | 2 |
-| 750-26 | Ahdia's own funeral | 8:40 | 2 |  | 1 |
-| 750-27 | Tess's camera at the stop | 9:62 | 2 | 1 |  |
-| 750-28 | "Stand down" | 10:9 | 2 | 1 | 1 |
-| 750-29 | "Divide and conquer" | 10:32 | 2 |  | 1 |
-| 750-30 | The dogs | 10:39 | 1 | 1 | 1 |
-| 750-31 | Tess's middle finger | 10:60 | 1 | 6 | 1 |
-| 750-32 | The stash duffel | 11:7 | 1 | 1 |  |
-| 750-33 | "There was always an out" | 11:8 | 1 |  | 1 |
-| 750-34 | Battlea's utility belt | 11:13 | 1 |  | 1 |
-| 750-35 | The police's flashbang | 11:20 | 1 |  | 1 |
-| 750-36 | Battlea is shot in the armor | 11:23 | 1 | 1 | 2 |
-| 750-37 | Victor's rebar and the grip | 11:24 | 3 | 6 | 2 |
-| 750-38 | Ben's crouch before a jump | 12:1 | 1 | 1 | 1 |
-| 750-39 | Leah skates roller derby | 12:87 | 1 | 3 | 2 |
-| 750-40 | Ahdia sticks their tongue out at Firas | 12:141 | 1 | 2 | 1 |
-| 750-41 | Star Trek lied | 13:1 | 1 |  | 1 |
-| 750-42 | Translocation makes people throw up | 13:3 | 2 | 1 | 4 |
-| 750-43 | The three-thousand-dollar air conditioner | 13:5 | 1 | 1 | 1 |
-| 750-44 | "Some colder hour" | 13:29 | 1 |  | 1 |
-| 750-45 | "Better coffee" | 13:39 | 2 |  | 1 |
-| 750-46 | Mack's almost-smile | 13:51 | 1 |  | 1 |
-| 750-47 | The night of August 14th | 13:77 | 1 | 1 |  |
-| 750-48 | The number 47 | 13:105 | 1 | 10 | 2 |
-| 750-49 | "An asset or a threat" | 13:153 | 1 | 2 | 2 |
-| 750-50 | The thirty-four floors | 13:163 | 1 | 4 | 1 |
-| 750-51 | CADENS chairs | 14a:49 | 1 | 2 |  |
-| 750-52 | The coffee mug | 14a:127 | 1 |  | 1 |
-| 750-53 | Making the field smaller | 15:155 | 2 |  | 2 |
-| 750-54 | Ryu's copy inside the visor | 15:225 | 2 |  |  |
-| 750-55 | The domino mask | 15:265 | 1 |  | 1 |
-| 750-56 | Leah's battle cry | 16:49 | 1 | 1 | 1 |
-| 750-57 | Ryu documents it | 16:89 | 2 |  | 2 |
-| 750-58 | People study the squad's videos | 16:157 | 1 |  | 1 |
-| 750-59 | "You knew I'd be useful" | 19:183 | 1 | 2 |  |
-| 750-60 | The desk kept ready for Ruth | 20:21 | 1 |  |  |
-| 750-61 | "Someone should fight for you" | 20:261 | 1 |  | 1 |
-| 750-62 | The video Tess might never post | 21:3 | 1 |  |  |
-| 750-63 | The slit in the red dress | 21:47 | 2 |  | 1 |
-| 750-64 | "If he touches me" | 21:47 | 1 | 1 | 1 |
-| 750-65 | "Hot bait" | 21:65 | 1 |  | 1 |
-| 750-66 | The screenshot Tess saves for Leah | 21:135 | 1 |  |  |
-| 750-67 | Leah's cover as Sophie Clement | 21:147 | 2 |  | 1 |
-| 750-68 | The donation to Kain's PAC | 21:147 | 1 | 1 | 1 |
-| 750-69 | "You'll jinx it" | 21:155 | 2 |  | 1 |
-| 750-70 | The gear hidden in the catering | 21:159 | 1 |  | 3 |
-| 750-71 | The badge cloner | 21:165 | 2 |  | 1 |
-| 750-72 | Kain tied in the chair | 21:269 | 3 |  | 1 |
-| 750-73 | The alarm plate under Kain's heel | 21:273 | 1 |  | 1 |
-| 750-74 | The copy bar | 22:13 | 1 | 2 | 1 |
-| 750-75 | Tess's bad exit plan | 22:13 | 1 |  | 1 |
-| 750-76 | The invisible craft | 22:191 | 2 | 1 | 1 |
-| 750-77 | "No conventional weapon" | 23:103 | 1 | 1 | 1 |
-| 750-78 | Ruth's ten minutes | 23:175 | 1 |  |  |
-| 750-79 | The CADENS suits | 23:183 | 3 |  | 1 |
-| 750-80 | Mack will not wait | 23:205 | 1 |  | 2 |
-| 750-81 | "You've been stuck here" | 24:21 | 1 | 1 |  |
-| 750-82 | The teenagers in Kain's hand | 24:163 | 1 | 1 | 1 |
-| 750-83 | Ruth lets the wrong number stand | 25:53 | 2 |  |  |
-| 750-84 | The voiceover in Ahdia's head | 26:3 | 1 |  | 1 |
-| 750-85 | Philips's gun | 26:21 | 3 |  | 1 |
-| 750-86 | "A really bad fifteen seconds" | 26:55 | 1 |  | 1 |
-| 750-87 | Ahdia's broken rib | 26:95 | 1 | 3 |  |
-| 750-88 | "You had enough?" | 26:97 | 2 |  | 1 |
-| 750-89 | Tess carries Firas out of the fight | 27:13 | 1 | 3 | 1 |
-| 750-90 | "Confirmed kill" | 28:93 | 3 |  | 1 |
-| 750-91 | "If you ever change your mind" | 30:101 | 1 |  |  |
-| 750-92 | "No reason to monitor you" | 30:105 | 1 |  | 1 |
-| 750-93 | Where Ahdia went after downtown | 30:165 | 2 |  | 1 |
-| 750-94 | "I can't lose any of you, too" | 30:189 | 1 |  | 1 |
-| 750-95 | Ahdia's packed bag | 30:193 | 1 | 1 | 1 |
-| 750-96 | The man with the bag | 30:349 | 1 | 1 | 1 |
+| 750-24 | The dumb fake store names | 7:11 | 1 | 5 | 1 |
+| 750-25 | Kain's rings | 7:42 | 1 | 4 | 1 |
+| 750-26 | Ruth called for backup | 7:53 | 1 |  | 2 |
+| 750-27 | "Where's Kain?" | 7:68 | 1 |  | 1 |
+| 750-28 | Ahdia's own funeral | 8:40 | 2 |  | 1 |
+| 750-29 | Tess's camera at the stop | 9:62 | 2 | 1 |  |
+| 750-30 | "Stand down" | 10:9 | 2 | 1 | 1 |
+| 750-31 | "Divide and conquer" | 10:32 | 2 |  | 1 |
+| 750-32 | The dogs | 10:39 | 1 | 1 | 1 |
+| 750-33 | Tess's middle finger | 10:60 | 1 | 6 | 1 |
+| 750-34 | The stash duffel | 11:7 | 1 | 1 |  |
+| 750-35 | "There was always an out" | 11:8 | 1 |  | 1 |
+| 750-36 | Battlea's utility belt | 11:13 | 1 |  | 1 |
+| 750-37 | The police's flashbang | 11:20 | 1 |  | 1 |
+| 750-38 | Battlea is shot in the armor | 11:23 | 1 | 1 | 2 |
+| 750-39 | Victor's rebar and the grip | 11:24 | 3 | 6 | 2 |
+| 750-40 | Ben's crouch before a jump | 12:1 | 1 | 1 | 1 |
+| 750-41 | Leah skates roller derby | 12:87 | 1 | 3 | 2 |
+| 750-42 | Ahdia sticks their tongue out at Firas | 12:141 | 1 | 2 | 1 |
+| 750-43 | Why CADENS took Ahdia from the Academy | 12:151 | 1 | 1 | 1 |
+| 750-44 | Star Trek lied | 13:1 | 1 |  | 1 |
+| 750-45 | Translocation makes people throw up | 13:3 | 2 | 1 | 4 |
+| 750-46 | The three-thousand-dollar air conditioner | 13:5 | 1 | 1 | 1 |
+| 750-47 | "Some colder hour" | 13:29 | 1 |  | 1 |
+| 750-48 | "Better coffee" | 13:39 | 2 |  | 1 |
+| 750-49 | Mack's almost-smile | 13:51 | 1 |  | 1 |
+| 750-50 | The night of August 14th | 13:77 | 1 | 1 |  |
+| 750-51 | The number 47 | 13:105 | 1 | 10 | 2 |
+| 750-52 | "An asset or a threat" | 13:153 | 1 | 2 | 2 |
+| 750-53 | The thirty-four floors | 13:163 | 1 | 4 | 1 |
+| 750-54 | CADENS chairs | 14a:49 | 1 | 2 |  |
+| 750-55 | The coffee mug | 14a:127 | 1 |  | 1 |
+| 750-56 | Trying to freeze the mug | 14b:3 | 1 | 1 | 1 |
+| 750-57 | The kitchen practice pays off | 14b:41 | 2 |  | 1 |
+| 750-58 | Ahdia in the alley | 14b:137 | 1 | 1 |  |
+| 750-59 | Making the field smaller | 15:155 | 2 |  | 2 |
+| 750-60 | Ryu's copy inside the visor | 15:225 | 2 |  |  |
+| 750-61 | The domino mask | 15:265 | 1 |  | 1 |
+| 750-62 | Leah's battle cry | 16:49 | 1 | 1 | 1 |
+| 750-63 | Ryu documents it | 16:89 | 2 |  | 2 |
+| 750-64 | People study the squad's videos | 16:157 | 1 |  | 1 |
+| 750-65 | "You knew I'd be useful" | 19:183 | 1 | 2 |  |
+| 750-66 | The desk kept ready for Ruth | 20:21 | 1 |  |  |
+| 750-67 | "Someone should fight for you" | 20:261 | 1 |  | 1 |
+| 750-68 | The video Tess might never post | 21:3 | 1 |  |  |
+| 750-69 | The slit in the red dress | 21:47 | 2 |  | 1 |
+| 750-70 | "If he touches me" | 21:47 | 1 | 1 | 1 |
+| 750-71 | "Hot bait" | 21:65 | 1 |  | 1 |
+| 750-72 | The screenshot Tess saves for Leah | 21:135 | 1 |  |  |
+| 750-73 | Leah's cover as Sophie Clement | 21:147 | 2 |  | 1 |
+| 750-74 | The donation to Kain's PAC | 21:147 | 1 | 1 | 1 |
+| 750-75 | "You'll jinx it" | 21:155 | 2 |  | 1 |
+| 750-76 | The gear hidden in the catering | 21:159 | 1 |  | 3 |
+| 750-77 | The badge cloner | 21:165 | 2 |  | 1 |
+| 750-78 | Kain tied in the chair | 21:269 | 3 |  | 1 |
+| 750-79 | The alarm plate under Kain's heel | 21:273 | 1 |  | 1 |
+| 750-80 | The copy bar | 22:13 | 1 | 2 | 1 |
+| 750-81 | Tess's bad exit plan | 22:13 | 1 |  | 1 |
+| 750-82 | The invisible craft | 22:191 | 2 | 1 | 1 |
+| 750-83 | "No conventional weapon" | 23:103 | 1 | 1 | 1 |
+| 750-84 | Ruth's ten minutes | 23:175 | 1 |  |  |
+| 750-85 | The CADENS suits | 23:183 | 3 |  | 1 |
+| 750-86 | Mack will not wait | 23:205 | 1 |  | 2 |
+| 750-87 | "You've been stuck here" | 24:21 | 1 | 1 |  |
+| 750-88 | The teenagers in Kain's hand | 24:163 | 1 | 1 | 1 |
+| 750-89 | Ruth lets the wrong number stand | 25:53 | 2 |  |  |
+| 750-90 | The voiceover in Ahdia's head | 26:3 | 1 |  | 1 |
+| 750-91 | Philips's gun | 26:21 | 3 |  | 1 |
+| 750-92 | "A really bad fifteen seconds" | 26:55 | 1 |  | 1 |
+| 750-93 | Ahdia's broken rib | 26:95 | 1 | 3 |  |
+| 750-94 | "You had enough?" | 26:97 | 2 |  | 1 |
+| 750-95 | Tess carries Firas out of the fight | 27:13 | 1 | 3 | 1 |
+| 750-96 | "Confirmed kill" | 28:93 | 3 |  | 1 |
+| 750-97 | "If you ever change your mind" | 30:101 | 1 |  |  |
+| 750-98 | "No reason to monitor you" | 30:105 | 1 |  | 1 |
+| 750-99 | Where Ahdia went after downtown | 30:165 | 2 |  | 1 |
+| 750-100 | "I can't lose any of you, too" | 30:189 | 1 |  | 1 |
+| 750-101 | Ahdia's packed bag | 30:193 | 1 | 1 | 1 |
+| 750-102 | The man with the bag | 30:349 | 1 | 1 | 1 |
 
 ## 810 Themes
 
@@ -1430,7 +1441,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 810-16 | What if | 5:75 |  | 2 |
 | 810-17 | Both/and | 12:141 |  | 6 |
 | 810-18 | Choosing what to do with power | 13:153 |  | 11 |
-| 810-19 | Power without oversight | 17:35 |  | 9 |
+| 810-19 | Power without oversight | 17:35 |  | 8 |
 
 ## 820 Craft: humor
 
@@ -1463,7 +1474,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | Code | Name | First | 110 Named | 650 Occurs |
 |---|---|---|---|---|
 | 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 1:8 |  | 24 |
-| 830-2 | Repetition, refrain and parallel structure | 1:9 |  | 424 |
+| 830-2 | Repetition, refrain and parallel structure | 1:9 |  | 423 |
 | 830-3 | Rhetorical question | 1:9 |  | 24 |
 | 830-4 | Irony (words or situation) | 1:10 |  | 405 |
 | 830-5 | Simile | 1:13 |  | 256 |
@@ -1476,7 +1487,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 830-12 | Paradox | 1:35 |  | 44 |
 | 830-13 | Callback to an earlier page | 1:36 |  | 117 |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 1:43 |  | 118 |
-| 830-15 | Foreshadowing | 1:46 |  | 209 |
+| 830-15 | Foreshadowing | 1:46 |  | 210 |
 | 830-16 | Understatement | 1:57 |  | 29 |
 | 830-17 | Story within the story | 2:11 |  | 6 |
 | 830-18 | Cliffhanger or closing hook | 2:97 |  | 47 |
@@ -1561,7 +1572,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 700 Time |
 |---|---|---|---|
-| 910-1 | The story clock | 1:5 | 481 |
+| 910-1 | The story clock | 1:5 | 482 |
 
 Concepts 630, 635 and 640 (setups, reminders, payoffs) are one reader's picks too; every setup is on one page in SETUPS_AND_PAYOFFS.md.
 

@@ -19,7 +19,7 @@ Story: lore and world history. Named code in the ledgers: THR-TEMPORALIST-LINEAG
 | Code | Line | What | With |
 |---|---|---|---|
 | 730-4.1.13.200.001 | 13:123 | took decades to bond |  |
-| 730-4.1.13.200.002 | 13:127 | seven in three thousand years, none in four hundred | The previous Temporalists |
+| 730-4.1.13.200.002 | 13:127 | seven in three thousand years, "we think", none in four hundred | The previous Temporalists |
 | 730-4.1.13.200.003 | 13:139 | first freeze trapped and aged them decades | The Unmoving |
 | 730-4.1.14b.200.004 | 14b:103 | 12 to 47 years to learn it |  |
 | 730-4.1.15.200.005 | 15:131 |  |  |

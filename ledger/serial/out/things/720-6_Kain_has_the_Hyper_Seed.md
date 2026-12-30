@@ -7,7 +7,7 @@ Story: secrets. Named code in the ledgers: THR-WHAT-KAIN-HAS, SEC-HOW-KAIN-ACQUI
 | 200 Fact | 1 |
 | 610 Used | 2 |
 | 630 Setup planted | 4 |
-| 635 Setup returns | 2 |
+| 635 Setup returns | 3 |
 
 ## 200 Fact
 
@@ -35,5 +35,6 @@ Story: secrets. Named code in the ledgers: THR-WHAT-KAIN-HAS, SEC-HOW-KAIN-ACQUI
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 720-6.1.17.635.001 | 17:281 | "You wish to hold the Seed again" |  |
-| 720-6.1.30.635.002 | 30:449 | "You lost the Seed" |  |
+| 720-6.1.07.635.001 | 7:43 | "Harding Kain, in the flesh" |  |
+| 720-6.1.17.635.002 | 17:281 | "You wish to hold the Seed again" |  |
+| 720-6.1.30.635.003 | 30:449 | "You lost the Seed" |  |

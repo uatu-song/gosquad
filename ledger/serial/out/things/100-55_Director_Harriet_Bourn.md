@@ -8,7 +8,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 110 Named | 120 |
 | 200 Fact | 10 |
 | 210 Looks | 10 |
-| 240 Mind | 6 |
+| 240 Mind | 7 |
 | 400 Speaks | 163 |
 | 500 Relationship | 9 |
 | 600 Acts | 127 |
@@ -72,11 +72,12 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-55.1.14a.240.001 | 14a:81 | awe in a flat voice |  |
-| 100-55.1.14b.240.002 | 14b:205 | edge, then gone |  |
-| 100-55.1.19.240.003 | 19:203 | unreadable |  |
-| 100-55.1.23.240.004 | 23:237 | alone |  |
-| 100-55.1.24.240.005 | 24:107 | turns |  |
-| 100-55.1.24.240.006 | 24:157 | waiting | Dr. Ryu Matsuda |
+| 100-55.1.14b.240.002 | 14b:179 | "hard to answer definitively" |  |
+| 100-55.1.14b.240.003 | 14b:205 | edge, then gone |  |
+| 100-55.1.19.240.004 | 19:203 | unreadable |  |
+| 100-55.1.23.240.005 | 23:237 | alone |  |
+| 100-55.1.24.240.006 | 24:107 | turns |  |
+| 100-55.1.24.240.007 | 24:157 | waiting | Dr. Ryu Matsuda |
 
 ## 400 Speaks
 
@@ -104,7 +105,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-55.1.13.400.020 | 13:113 | We're not sure, |  |
 | 100-55.1.13.400.021 | 13:119 | Ms. Bacchus, you bonded with an interdimensional artifact while dying. |  |
 | 100-55.1.13.400.022 | 13:123 | That's when we knew, |  |
-| 100-55.1.13.400.023 | 13:127 | Records suggest seven over the past three millennia. None in the last  |  |
+| 100-55.1.13.400.023 | 13:127 | Records suggest seven over the past three millennia, we think. None in |  |
 | 100-55.1.13.400.024 | 13:139 | We thought you'd be trapped, |  |
 | 100-55.1.13.400.025 | 13:145 | FAERIS? |  |
 | 100-55.1.13.400.026 | 13:153 | That's when we made our decision, |  |
@@ -145,7 +146,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-55.1.14b.400.061 | 14b:157 | FAERIS, bio-sign analysis from that session. |  |
 | 100-55.1.14b.400.062 | 14b:169 | That was two days ago, |  |
 | 100-55.1.14b.400.063 | 14b:173 | You were regressing, |  |
-| 100-55.1.14b.400.064 | 14b:179 | Your parents, |  |
+| 100-55.1.14b.400.064 | 14b:179 | It's hard to answer definitively, |  |
 | 100-55.1.14b.400.065 | 14b:185 | Montana wasn't an accident, |  |
 | 100-55.1.14b.400.066 | 14b:191 | Our analysis suggests you're running on a finite energy source, |  |
 | 100-55.1.14b.400.067 | 14b:195 | The Hyper Seed bonding replaced approximately half your life force wit |  |

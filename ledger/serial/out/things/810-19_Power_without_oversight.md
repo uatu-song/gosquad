@@ -4,7 +4,7 @@ Themes. Named code in the ledgers: THM-POWER-WITHOUT-OVERSIGHT.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 9 |
+| 800 Theme | 8 |
 
 ## 800 Theme
 
@@ -17,5 +17,4 @@ Themes. Named code in the ledgers: THM-POWER-WITHOUT-OVERSIGHT.
 | 810-19.1.17.800.005 | 17:275 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
 | 810-19.1.19.800.006 | 19:163 |  | Director Harriet Bourn |
 | 810-19.1.21.800.007 | 21:245 |  | Harding Kain |
-| 810-19.1.30.800.008 | 30:431 |  |  |
-| 810-19.1.30.800.009 | 30:449 |  |  |
+| 810-19.1.30.800.008 | 30:449 |  |  |

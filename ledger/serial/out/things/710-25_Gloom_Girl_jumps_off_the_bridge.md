@@ -8,7 +8,7 @@ Story: setups and payoffs. Named code in the ledgers: SEC-GLOOM-GIRL-S-FATE-AFTE
 | 610 Used | 7 |
 | 630 Setup planted | 2 |
 | 635 Setup returns | 4 |
-| 640 Pays off | 2 |
+| 640 Pays off | 3 |
 
 ## 600 Acts
 
@@ -49,5 +49,6 @@ Story: setups and payoffs. Named code in the ledgers: SEC-GLOOM-GIRL-S-FATE-AFTE
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-25.1.14b.640.001 | 14b:81 | "hauled a frozen, folded woman in out of the dark" (Ahdia catches and carries her) |  |
-| 710-25.1.14b.640.002 | 14b:93 | "a girl dropped out of an empty sky" |  |
+| 710-25.1.14b.640.001 | 14b:79 | "Ahdia froze the night with her still in the air above the river" |  |
+| 710-25.1.14b.640.002 | 14b:81 | "hauled a frozen, folded woman in out of the dark" (Ahdia catches and carries her) |  |
+| 710-25.1.14b.640.003 | 14b:93 | "a girl dropped out of an empty sky" |  |

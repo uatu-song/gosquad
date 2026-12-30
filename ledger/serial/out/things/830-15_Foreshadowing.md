@@ -4,7 +4,7 @@ Craft: literary devices.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 209 |
+| 650 Occurs | 210 |
 
 ## 650 Occurs
 
@@ -133,7 +133,7 @@ Craft: literary devices.
 | 830-15.1.17.650.121 | 17:277 | “subjects.” |  |
 | 830-15.1.17.650.122 | 17:287 | I will provide them when Dr. Jericho |  |
 | 830-15.1.17.650.123 | 17:301 | source of their abilities is irrelevant |  |
-| 830-15.1.17.650.124 | 17:305 | I know they must be removed |  |
+| 830-15.1.17.650.124 | 17:305 | I know they must be kept under strain |  |
 | 830-15.1.18.650.125 | 18:7 | the man had been right about enough of them |  |
 | 830-15.1.18.650.126 | 18:9 | we’re early |  |
 | 830-15.1.18.650.127 | 18:15 | nineteen to spare |  |
@@ -214,8 +214,9 @@ Craft: literary devices.
 | 830-15.1.30.650.202 | 30:409 | special too |  |
 | 830-15.1.30.650.203 | 30:413 | three more in storage |  |
 | 830-15.1.30.650.204 | 30:419 | saw Bellatrix |  |
-| 830-15.1.30.650.205 | 30:435 | That means something |  |
-| 830-15.1.30.650.206 | 30:439 | her death might have consequences |  |
-| 830-15.1.30.650.207 | 30:443 | it had a line through it |  |
-| 830-15.1.30.650.208 | 30:449 | Ask yourself why |  |
-| 830-15.1.30.650.209 | 30:451 | She isn’t done with you, Kain |  |
+| 830-15.1.30.650.205 | 30:431 | something that is still on its way |  |
+| 830-15.1.30.650.206 | 30:435 | That means something |  |
+| 830-15.1.30.650.207 | 30:439 | her death might have consequences |  |
+| 830-15.1.30.650.208 | 30:443 | it had a line through it |  |
+| 830-15.1.30.650.209 | 30:449 | Ask yourself why |  |
+| 830-15.1.30.650.210 | 30:451 | She isn’t done with you, Kain |  |

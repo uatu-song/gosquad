@@ -4,8 +4,8 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 39 |
-| 200 Fact | 13 |
+| 110 Named | 40 |
+| 200 Fact | 14 |
 | 210 Looks | 7 |
 | 310 Ability limit | 2 |
 | 600 Acts | 8 |
@@ -16,7 +16,7 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 
 ## 110 Named
 
-13:1, 13:27, 13:53, 14a:91, 14b:11, 14b:151, 14b:177, 14b:185, 14b:195, 15:91, 15:115, 15:125, 15:127, 15:151, 16:5, 16:163, 17:281, 20:29, 20:63, 20:281, 24:5, 24:37, 24:109, 24:111, 24:155, 24:161, 26:43, 28:15, 28:75, 29:69, 29:83, 29:89, 30:19, 30:75, 30:91, 30:281, 30:429, 30:445, 30:449
+13:1, 13:27, 13:53, 14a:91, 14b:11, 14b:151, 14b:177, 14b:179, 14b:185, 14b:195, 15:91, 15:115, 15:125, 15:127, 15:151, 16:5, 16:163, 17:281, 20:29, 20:63, 20:281, 24:5, 24:37, 24:109, 24:111, 24:155, 24:161, 26:43, 28:15, 28:75, 29:69, 29:83, 29:89, 30:19, 30:75, 30:91, 30:281, 30:429, 30:445, 30:449
 
 ## 200 Fact
 
@@ -29,12 +29,13 @@ Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC
 | 320-5.1.14a.200.005 | 14a:91 | a cold spot in her chest |  |
 | 320-5.1.14b.200.006 | 14b:11 | a cold ember under the wound |  |
 | 320-5.1.14b.200.007 | 14b:151 | cold in use, takes something after |  |
-| 320-5.1.14b.200.008 | 14b:195 | replaced half her life force |  |
-| 320-5.1.15.200.009 | 15:115 | wired into her heart, nerves and skeleton |  |
-| 320-5.1.16.200.010 | 16:5 | cold, never warms |  |
-| 320-5.1.16.200.011 | 16:163 | colder, heavier |  |
-| 320-5.1.30.200.012 | 30:281 | there are Seed-bearers to track |  |
-| 320-5.1.30.200.013 | 30:431 | scattered on purpose to see what happens |  |
+| 320-5.1.14b.200.008 | 14b:179 | all cataclysm-derived objects are tied to it |  |
+| 320-5.1.14b.200.009 | 14b:195 | replaced half her life force |  |
+| 320-5.1.15.200.010 | 15:115 | wired into her heart, nerves and skeleton |  |
+| 320-5.1.16.200.011 | 16:5 | cold, never warms |  |
+| 320-5.1.16.200.012 | 16:163 | colder, heavier |  |
+| 320-5.1.30.200.013 | 30:281 | there are Seed-bearers to track |  |
+| 320-5.1.30.200.014 | 30:431 | pre-destined, laid down before the world had cooled, for something still on its way |  |
 
 ## 210 Looks
 

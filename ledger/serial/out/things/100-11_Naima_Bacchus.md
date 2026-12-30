@@ -41,7 +41,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-11.1.02.200.004 | 2:65 | many finds tied to the legend | Faraz Bacchus |
 | 100-11.1.03.200.005 | 3:8 | proclaimed dead | Faraz Bacchus |
 | 100-11.1.07.200.006 | 7:35 | baked and cooked her own recipes |  |
-| 100-11.1.14b.200.007 | 14b:179 | outside contractors for CADENS | Faraz Bacchus |
+| 100-11.1.14b.200.007 | 14b:179 | weren't sent for the Seed; outside contractors for CADENS | Faraz Bacchus |
 | 100-11.1.14b.200.008 | 14b:183 | asked to join more than once, refused every time, then went anyway | Faraz Bacchus |
 
 ## 210 Looks

@@ -30,7 +30,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-ACADEMY-TRAINING-DUMMY | 350-74 | The training dummy |
 | ITM-ACADEMY-WEIGHT-MACHINE | 350-75 | The weight machine |
 | ITM-AHDIA-CADENS-SUIT | 220-6 | The Temporalist suit |
-| ITM-AHDIA-CLOTHES | 710-43 | Ahdia's clothes wear out from freezing |
+| ITM-AHDIA-CLOTHES | 710-44 | Ahdia's clothes wear out from freezing |
 | ITM-AHDIA-DOMINO-MASK | 340-25 | The domino mask |
 | ITM-AHDIA-DUFFEL-BAG | 350-131 | Ahdia's packed duffel |
 | ITM-AHDIA-HOSPITAL-GOWN | 340-42 | The hospital gown |
@@ -169,31 +169,31 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ORG-TRIOMF | 530-2 | TRIOMF |
 | SEC-AHDIA-ALIVE | 720-11 | Ahdia is alive |
 | SEC-AHDIA-CAN-ALSO-ACCELERATE-TIME | 610-19 | Pushing time forward (speeding up) |
-| SEC-AHDIA-DYING | 710-46 | Eighteen months to live |
+| SEC-AHDIA-DYING | 710-48 | Eighteen months to live |
 | SEC-AHDIA-FREEZE | 610-1 | Time power |
-| SEC-AHDIA-IS-AUERBACH | 710-50 | Codename Auerbach |
+| SEC-AHDIA-IS-AUERBACH | 710-52 | Codename Auerbach |
 | SEC-AHDIA-OVERHEARD-FIRAS | 720-22 | Firas doesn't know Ahdia is alive |
 | SEC-AHDIA-S-FORCE-AMPLIFICATION-ON-RELEASE | 610-6 | Force amplification |
-| SEC-AHDIA-S-SEED-IS-DORMANT | 710-76 | The Seed has gone dormant |
+| SEC-AHDIA-S-SEED-IS-DORMANT | 710-79 | The Seed has gone dormant |
 | SEC-AHDIA-SAVED-KAIN-FROM-THE-WAREHOUSE-BLAS | 710-21 | Ahdia saved Kain |
-| SEC-AHDIA-SKIPPED-THE-EIGHTH-DOSE | 710-71 | Ahdia keeps the eighth dose |
+| SEC-AHDIA-SKIPPED-THE-EIGHTH-DOSE | 710-74 | Ahdia keeps the eighth dose |
 | SEC-AHDIA-WAS-SHOT-AT-THE-WAREHOUSE | 710-18 | Ahdia is shot in the chest |
 | SEC-BOURN-IS-OVERSEER | 720-20 | The Overseer is Bourn |
 | SEC-CADENS | 520-5 | CADENS |
-| SEC-CADENS-AUTHORIZATION-WAS-STALLED-FROM-AB | 710-53 | CADENS will not go without clearance |
+| SEC-CADENS-AUTHORIZATION-WAS-STALLED-FROM-AB | 710-56 | CADENS will not go without clearance |
 | SEC-CADENS-TECH-VULNERABILITY | 330-16 | The VULNERABILITIES document |
 | SEC-CADENS-WATCHING-TEAM | 720-12 | CADENS is watching Ahdia |
 | SEC-CCPD-PLANS-TO-RAID-THE-OLD-CALEDONIA-COM | 330-10 | The raid paperwork |
 | SEC-CHOSEN-ONE-LEGEND | 730-3 | The chosen one legend |
 | SEC-COSMIC-THREAT-IS-COMING | 710-32 | The bigger mission coming |
 | SEC-CR7 | 230-4 | CR-7 |
-| SEC-DOCK-WAREHOUSE-TIP-IS-A-KAIN-WHITFORD-TR | 710-51 | The trap at District 7 |
+| SEC-DOCK-WAREHOUSE-TIP-IS-A-KAIN-WHITFORD-TR | 710-53 | The trap at District 7 |
 | SEC-DOWNTOWN-COVER-STORY | 720-29 | Kain blames an impersonator |
 | SEC-ENHANCEMENT-RESUMED-FROM-THE-CRAFT-AHDIA | 240-16 | The craft Ahdia took from the CADENS hangar |
 | SEC-ENHANCER-IS-AHDIA | 720-24 | Ahdia is the source of the powers (team doesn't know) |
 | SEC-ENTITY-IN-THE-HALLWAY | 720-28 | What Ahdia saw in the hallway |
 | SEC-FAERIS | 210-2 | FAERIS |
-| SEC-FAERIS-DRONES-ARE-BECOMING-AWARE | 710-44 | FAERIS becomes aware |
+| SEC-FAERIS-DRONES-ARE-BECOMING-AWARE | 710-46 | FAERIS becomes aware |
 | SEC-FAERIS-DRONES-ARE-LEARNING-TO-REPLICATE | 710-34 | FAERIS learns to enhance without Ahdia |
 | SEC-FIRAS-CONDITION | 710-10 | Firas's recovery |
 | SEC-FIRAS-IS-THE-DRIVER-OF-THE-SEDAN | 240-15 | Firas's gray sedan with the dent |
@@ -202,26 +202,26 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA | 320-8 | The Heart fragments in the four officers |
 | SEC-GLOOM-GIRL-S-FATE-AFTER-THE-BRIDGE-JUMP | 710-25 | Gloom Girl jumps off the bridge |
 | SEC-GO-SQUAD-IDENTITIES | 720-1 | The Go Squad's identities are secret |
-| SEC-HEART-IS-CONSUMING-KAIN | 710-66 | Kain will complete or die |
+| SEC-HEART-IS-CONSUMING-KAIN | 710-69 | Kain will complete or die |
 | SEC-HOW-KAIN-ACQUIRED-THE-HYPER-SEED | 720-6 | Kain has the Hyper Seed |
 | SEC-HYPER-SEED | 320-5 | The Hyper Seed |
 | SEC-IDENTITY-OF-KAIN-S-UNNAMED-WOMAN-CALLER | 720-21 | The caller works with Kain |
 | SEC-JERICHO-KIDNAP | 710-14 | Rescue Dr. Jericho |
-| SEC-KAIN-FUSED-WITH-THE-TAMOIS-HEART | 710-62 | Kain takes the Heart |
+| SEC-KAIN-FUSED-WITH-THE-TAMOIS-HEART | 710-65 | Kain takes the Heart |
 | SEC-KAIN-IS-ONE-OF-MANY-CLONED-VESSELS | 720-27 | Kain has copies of himself |
 | SEC-KAIN-PLANS | 710-13 | Kain collects artifacts |
 | SEC-LEAH-COVER | 100-94 | Sophie Clement (Leah's cover) |
 | SEC-OTHER-SEEDS-HEARTS-EXIST | 320-9 | The three Hearts in storage |
 | SEC-POLICE-CHIEF-IS-ON-KAIN-S-PAYROLL | 720-17 | Whitford is on Kain's payroll |
-| SEC-POLICE-KNOW-ABOUT-AND-ARE-HUNTING-THE-GO | 710-48 | Chief Whitford hunts the squad |
+| SEC-POLICE-KNOW-ABOUT-AND-ARE-HUNTING-THE-GO | 710-50 | Chief Whitford hunts the squad |
 | SEC-POWERS-SOURCE | 720-8 | Ahdia caused the squad's "powers" |
-| SEC-RUTH-IS-WORKING-WITH-CADENS-KNEW-ABOUT-A | 710-59 | The team finds out Ruth lied |
-| SEC-RUTH-WHEREABOUTS | 710-57 | Ruth returns with CADENS |
+| SEC-RUTH-IS-WORKING-WITH-CADENS-KNEW-ABOUT-A | 710-62 | The team finds out Ruth lied |
+| SEC-RUTH-WHEREABOUTS | 710-60 | Ruth returns with CADENS |
 | SEC-SEED-CAN-RUN-BOTH-DIRECTIONS-AT-ONCE | 610-18 | Pushing and pulling at once |
 | SEC-SOURCE-OF-THE-TANK-S-ENHANCEMENT | 610-14 | Tank strength |
 | SEC-TAMOIS-HEART | 320-7 | The Heart of Tamois |
-| SEC-TEAM-S-BREAK-WITH-RUTH | 710-59 | The team finds out Ruth lied |
-| SEC-TEAM-WENT-AFTER-KAIN-WITHOUT-POWERS | 710-56 | The squad fights without powers |
+| SEC-TEAM-S-BREAK-WITH-RUTH | 710-62 | The team finds out Ruth lied |
+| SEC-TEAM-WENT-AFTER-KAIN-WITHOUT-POWERS | 710-59 | The squad fights without powers |
 | SEC-TEMPORALISTS | 730-4 | The Temporalist lineage |
 | SEC-TESS-IS-ON-ANTIDEPRESSANTS | 350-60 | Tess's Sertraline bottle |
 | SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST | 720-2 | Tess posts about the Go Squad |
@@ -256,45 +256,45 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH | 810-7 | You don't have to fix things for others |
 | THR-AHDIA-AND-CADENS | 710-33 | Ahdia joins CADENS |
 | THR-AHDIA-BELIEVED-DEAD | 710-19 | Ahdia is believed dead |
-| THR-AHDIA-DECLINE-AND-TREATMENT | 710-46 | Eighteen months to live |
+| THR-AHDIA-DECLINE-AND-TREATMENT | 710-48 | Eighteen months to live |
 | THR-AHDIA-LEARNING-HER-POWER | 610-1 | Time power |
-| THR-AUTHORIZATION-THAT-NEVER-CAME | 710-53 | CADENS will not go without clearance |
+| THR-AUTHORIZATION-THAT-NEVER-CAME | 710-56 | CADENS will not go without clearance |
 | THR-BACCHUS-PARENTS | 710-4 | The parents' disappearance in Montana |
 | THR-BELLATRIX-RUNS-KAIN | 720-21 | The caller works with Kain |
 | THR-CADENS-AND-THE-COMING-THREAT | 710-32 | The bigger mission coming |
 | THR-CARL-TUCKER-TONIGHT-MEDIA-NARRATIVE | 540-1 | Carl Tucker Tonight |
 | THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE | 730-3 | The chosen one legend |
-| THR-CODENAME-AUERBACH | 710-50 | Codename Auerbach |
+| THR-CODENAME-AUERBACH | 710-52 | Codename Auerbach |
 | THR-DOES-RUTH-HAVE-A-POWER | 610-13 | Ruth's callouts |
-| THR-DOES-THE-GO-SQUAD-CONTINUE | 710-77 | Whether the Go Squad goes on |
+| THR-DOES-THE-GO-SQUAD-CONTINUE | 710-80 | Whether the Go Squad goes on |
 | THR-FAERIS-DRONES-LEARNING-AHDIA-POWER | 710-34 | FAERIS learns to enhance without Ahdia |
 | THR-FIRAS-SECRET-LIFE-REVEALED-TO-AHDIA | 720-4 | Firas is a vigilante |
 | THR-FIRAS-WOUND-AND-FATE | 710-8 | Who shot Firas |
 | THR-FOUR-OFFICERS-DEATHS | 190-33 | The four enhanced officers |
 | THR-GO-SQUAD-GOES-PUBLIC | 720-2 | Tess posts about the Go Squad |
 | THR-GO-SQUAD-RULES | 710-1 | Squad rule: stay secret, stay hidden, never take credit |
-| THR-IS-THE-SEED-DORMANT | 710-76 | The Seed has gone dormant |
+| THR-IS-THE-SEED-DORMANT | 710-79 | The Seed has gone dormant |
 | THR-JERICHO-KIDNAPPING-AND-RESCUE | 710-14 | Rescue Dr. Jericho |
 | THR-KAIN-AND-WHITFORD-LEARN-OF-CADENS | 720-19 | Kain and Whitford learn of CADENS |
 | THR-KAIN-PAC-DONATION | 530-3 | Kain's PAC |
 | THR-KAIN-RISE-AND-PLANS | 710-13 | Kain collects artifacts |
-| THR-KAIN-TRAP-FOR-THE-GO-SQUAD | 710-51 | The trap at District 7 |
+| THR-KAIN-TRAP-FOR-THE-GO-SQUAD | 710-53 | The trap at District 7 |
 | THR-MINIVAN-TRAFFIC-STOP | 710-22 | The minivan stop |
 | THR-OVERSEER-IDENTITY | 720-20 | The Overseer is Bourn |
-| THR-POLICE-VS-THE-GO-SQUAD | 710-48 | Chief Whitford hunts the squad |
+| THR-POLICE-VS-THE-GO-SQUAD | 710-50 | Chief Whitford hunts the squad |
 | THR-PUBLIC-COVER-STORY | 720-29 | Kain blames an impersonator |
-| THR-RUTH-AND-CADENS | 710-58 | Ruth becomes CADENS liaison |
+| THR-RUTH-AND-CADENS | 710-61 | Ruth becomes CADENS liaison |
 | THR-RUTH-CR-7-RESEARCH | 230-4 | CR-7 |
-| THR-RUTH-MISSING-SINCE-THE-DOCKS | 710-57 | Ruth returns with CADENS |
-| THR-SINGULARITY-DOWNTOWN | 730-10 | The singularity |
+| THR-RUTH-MISSING-SINCE-THE-DOCKS | 710-60 | Ruth returns with CADENS |
+| THR-SINGULARITY-DOWNTOWN | 730-11 | The singularity |
 | THR-TANK | 610-14 | Tank strength |
 | THR-TEAM-SECRET-IDENTITIES | 720-1 | The Go Squad's identities are secret |
-| THR-TEAM-TRUST-IN-RUTH | 710-59 | The team finds out Ruth lied |
+| THR-TEAM-TRUST-IN-RUTH | 710-62 | The team finds out Ruth lied |
 | THR-TEMPORALIST-LINEAGE | 730-4 | The Temporalist lineage |
 | THR-TESS-AND-HER-FATHER | 720-9 | Tess is the Police Chief's daughter |
-| THR-TESS-WANTS-A-NEW-NAME | 710-65 | Tess wants a new name |
+| THR-TESS-WANTS-A-NEW-NAME | 710-68 | Tess wants a new name |
 | THR-TIMELINE-SINCE-THE-DOCKS | 910-1 | The story clock |
-| THR-TRIOMF-PLAN-TO-ELIMINATE-AHDIA | 710-80 | The plan to eliminate Ahdia |
+| THR-TRIOMF-PLAN-TO-ELIMINATE-AHDIA | 710-83 | The plan to eliminate Ahdia |
 | THR-TRUTH-ABOUT-THE-TEAM-POWERS | 720-8 | Ahdia caused the squad's "powers" |
 | THR-UNKNOWN-WOMAN-ENTITY | 720-28 | What Ahdia saw in the hallway |
 | THR-VICTOR-SCRATCHED-OUT-WEDDING-PHOTO | 720-15 | The woman scratched out of Victor's photo |

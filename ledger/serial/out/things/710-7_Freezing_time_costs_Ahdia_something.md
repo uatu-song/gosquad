@@ -9,7 +9,7 @@ Story: setups and payoffs.
 | 620 Knows | 2 |
 | 630 Setup planted | 5 |
 | 635 Setup returns | 7 |
-| 640 Pays off | 3 |
+| 640 Pays off | 4 |
 
 ## 200 Fact
 
@@ -72,3 +72,4 @@ Story: setups and payoffs.
 | 710-7.1.14b.640.001 | 14b:123 | "23% of total reserves" (23% of total reserves) |  |
 | 710-7.1.14b.640.002 | 14b:155 | "That the power wasn't free" |  |
 | 710-7.1.14b.640.003 | 14b:159 | "permanent cellular depletion" |  |
+| 710-7.1.14b.640.004 | 14b:191 | "you're running on a finite energy source" |  |
