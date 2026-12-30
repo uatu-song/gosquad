@@ -1718,3 +1718,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** When the drone brings Tess back to CADENS she returns to an almost horror movie scene: distant screams and moans from people deep in the throes of the infection.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-20; amends B-0517
+
+## 2026-12-30: Move 20: Tess glimpses Jericho doing something he did not expect her to see (B-0519)
+
+**Joe, verbatim:** "She glimpses Jericho doing something that he didn't expect her to see but to her means nothing"
+
+**Ruled:** SETUP: back at CADENS, Tess glimpses Jericho doing something that he did not expect her to see, but which means nothing to her. What he is doing is not given. PAYOFF: not named yet.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-JERICHO, CHAPTERS:CH-2-20; amends B-0518
