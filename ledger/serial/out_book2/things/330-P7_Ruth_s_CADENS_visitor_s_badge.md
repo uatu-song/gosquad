@@ -2,9 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (2)
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 330-P7.2.p00.610.001 | PROPOSED move 9 7 | Used |  |  |
-| 330-P7.2.p00.220.001 | PROPOSED move 10 1 | Wears |  |  |
+| 330-P7.2.v00.610.001 | PROVISIONAL move 9 7 | Used |  |  |
+| 330-P7.2.v00.220.001 | PROVISIONAL move 10 1 | Wears |  |  |

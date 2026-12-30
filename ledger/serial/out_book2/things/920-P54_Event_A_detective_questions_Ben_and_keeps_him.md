@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P54.2.p00.650.001 | PROPOSED move 8 8 | Occurs |  | The detective who questions Ben, Ben Bukowski |
+| 920-P54.2.v00.650.001 | PROVISIONAL move 8 8 | Occurs |  | The detective who questions Ben, Ben Bukowski |

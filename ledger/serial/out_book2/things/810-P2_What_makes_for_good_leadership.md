@@ -12,10 +12,10 @@ Beats and rulings, not finished pages.
 | 810-P2.2.r00.900.004 | B-0208 | Ruled | What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good. | Ruth Carter, Eidolon's fear amplification, The Go Squad, Eidolon |
 | 810-P2.2.r00.900.005 | B-0212 | Ruled | Ruth in Book 2: doubt, failure, and eventually perseverance. It is fine that she reads as lucky at the end; she fully embodies leadership in Book 3. | Ruth Carter |
 
-## PROPOSED beats, not ratified, not in any total (3)
+## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 810-P2.2.p00.800.001 | PROPOSED move 9 5 | Theme | Ruth says it | Ruth Carter |
-| 810-P2.2.p00.800.002 | PROPOSED move 9 6 | Theme | Victor stands with her | Ruth Carter |
-| 810-P2.2.p00.800.003 | PROPOSED move 10 5 | Theme | made it alone | Ruth Carter |
+| 810-P2.2.v00.800.001 | PROVISIONAL move 9 5 | Theme | Ruth says it | Ruth Carter |
+| 810-P2.2.v00.800.002 | PROVISIONAL move 9 6 | Theme | Victor stands with her | Ruth Carter |
+| 810-P2.2.v00.800.003 | PROVISIONAL move 10 5 | Theme | made it alone | Ruth Carter |

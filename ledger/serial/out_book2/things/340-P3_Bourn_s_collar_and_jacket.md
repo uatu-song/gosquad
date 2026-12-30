@@ -2,9 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (2)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 340-P3.2.p00.610.001 | PROPOSED backstage scene 7 | Used |  |  |
-| 340-P3.2.p00.610.002 | PROPOSED hall afterward 6 | Used | the jacket |  |
+| 340-P3.2.b00.610.001 | backstage scene 7 | Used |  |  |
+| 340-P3.2.b00.610.002 | hall afterward 6 | Used | the jacket |  |

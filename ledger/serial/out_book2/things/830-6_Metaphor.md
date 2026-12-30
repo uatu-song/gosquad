@@ -2,14 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-6.2.b03.650.001 | shot 3.5 | Occurs | use it as fuel |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-6.2.p00.650.001 | PROPOSED rewind 4 | Occurs | Her hand closes on nothing |  |
+| 830-6.2.b00.650.002 | rewind 4 | Occurs | Her hand closes on nothing |  |

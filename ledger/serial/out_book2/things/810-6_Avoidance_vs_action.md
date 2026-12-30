@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,12 +12,7 @@ Beats and rulings, not finished pages.
 | 810-6.2.b03.800.004 | shot 3.2 | Theme | standing there a while | Tess Whitford |
 | 810-6.2.b03.800.005 | shot 3.7 | Theme | alone with it | Tess Whitford |
 | 810-6.2.b03.800.006 | shot 3.8 | Theme | the jump | Tess Whitford |
-
-## PROPOSED beats, not ratified, not in any total (4)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 810-6.2.p04.800.001 | PROPOSED treatment 6 | Theme | takes her hand back before it gets there | Ahdia Bacchus |
-| 810-6.2.p00.800.002 | PROPOSED station 3 | Theme | makes it an errand | Leah Turner |
-| 810-6.2.p00.800.003 | PROPOSED station 6 | Theme | then she needs it for her keys | Leah Turner |
-| 810-6.2.p00.800.004 | PROPOSED rewind 5 | Theme | runs anyway | Ahdia Bacchus |
+| 810-6.2.b04.800.007 | treatment 6 | Theme | takes her hand back before it gets there | Ahdia Bacchus |
+| 810-6.2.b00.800.008 | station 3 | Theme | makes it an errand | Leah Turner |
+| 810-6.2.b00.800.009 | station 6 | Theme | then she needs it for her keys | Leah Turner |
+| 810-6.2.b00.800.010 | rewind 5 | Theme | runs anyway | Ahdia Bacchus |

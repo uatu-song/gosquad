@@ -2,10 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (3)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-59.2.p00.610.001 | PROPOSED rewind 5 | Used |  |  |
-| 710-59.2.p00.610.002 | PROPOSED move 8 7 | Used |  |  |
-| 710-59.2.p00.610.003 | PROPOSED move 9 4 | Used |  |  |
+| 710-59.2.b00.610.001 | rewind 5 | Used |  |  |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-59.2.v00.610.001 | PROVISIONAL move 8 7 | Used |  |  |
+| 710-59.2.v00.610.002 | PROVISIONAL move 9 4 | Used |  |  |

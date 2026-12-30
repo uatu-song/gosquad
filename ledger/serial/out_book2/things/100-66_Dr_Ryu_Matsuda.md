@@ -2,6 +2,48 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (37)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-66.2.b04.600.001 | treatment 2 | Acts | knocks three times, evenly |  |
+| 100-66.2.b04.610.001 | treatment 2 | Used |  | Ryu's lunch bag and ice pack |
+| 100-66.2.b04.240.001 | treatment 3 | Mind | early for someone only doing his job |  |
+| 100-66.2.b04.600.002 | treatment 3 | Acts | waits to be asked in |  |
+| 100-66.2.b04.600.003 | treatment 3 | Acts | squares them to the edge |  |
+| 100-66.2.b04.230.001 | treatment 4 | Body | fingers drum, then stop |  |
+| 100-66.2.b04.400.001 | treatment 4 | Speaks | what today cost, as a number |  |
+| 100-66.2.b04.610.002 | treatment 4 | Used | reads her numbers | Ryu's tablet |
+| 100-66.2.b04.400.002 | treatment 5 | Speaks | answers it as a question |  |
+| 100-66.2.b04.500.001 | treatment 5 | Relationship | the easiest either has been all day | Ahdia Bacchus |
+| 100-66.2.b04.860.001 | treatment 5 | Makes a joke | He answers the joke as if it were a question | Awkwardness, Comic irony |
+| 100-66.2.b04.220.001 | treatment 6 | Wears | crooked | Ryu's badge |
+| 100-66.2.b04.500.002 | treatment 6 | Relationship |  | Ahdia Bacchus |
+| 100-66.2.b04.610.003 | treatment 6 | Used | brought the flavor she likes | Ahdia's snacks and drinks |
+| 100-66.2.b04.620.001 | treatment 6 | Knows | has the number and doesn't ask |  |
+| 100-66.2.b04.400.003 | treatment 7 | Speaks | lets slip what one costs |  |
+| 100-66.2.b04.600.004 | treatment 7 | Acts | stays, packs up, logs the dose |  |
+| 100-66.2.b04.600.005 | treatment 8 | Acts | calls in for extraction |  |
+| 100-66.2.b04.400.004 | treatment 9 | Speaks | "Um Ahdia, can you give me a lift back to HQ?" |  |
+| 100-66.2.b04.400.005 | treatment 9 | Speaks | "Why not? That Faeris drone is CADENS property technically." |  |
+| 100-66.2.b04.400.006 | treatment 9 | Speaks | "What about the convention center. Overseer can take me home." |  |
+| 100-66.2.b04.500.003 | treatment 9 | Relationship |  | Ahdia Bacchus |
+| 100-66.2.b04.860.002 | treatment 9 | Makes a joke | Okay, so what, too far? | Banter and teasing, Awkwardness |
+| 100-66.2.b04.600.006 | treatment 10 | Acts | goes to find Overseer |  |
+| 100-66.2.b00.220.002 | convention 5 | Wears | crooked | Ryu's badge |
+| 100-66.2.b00.400.007 | convention 5 | Speaks | says he got a ride |  |
+| 100-66.2.b00.500.004 | convention 5 | Relationship | never met | Ben Bukowski |
+| 100-66.2.b00.500.005 | convention 5 | Relationship |  | Director Harriet Bourn |
+| 100-66.2.b00.600.007 | convention 5 | Acts | comes through the wrong door |  |
+| 100-66.2.b00.600.008 | speech and shot 1 | Acts | tries to stay out of the way |  |
+| 100-66.2.b00.600.009 | rewind 3 | Acts | his head snaps round to her |  |
+| 100-66.2.b00.620.002 | rewind 3 | Knows | that something is wrong with her |  |
+| 100-66.2.b00.230.002 | hall afterward 8 | Body | fingers never start drumming |  |
+| 100-66.2.b00.500.006 | hall afterward 8 | Relationship |  | Ahdia Bacchus |
+| 100-66.2.b00.600.010 | hall afterward 8 | Acts | gets her out the slow way |  |
+| 100-66.2.b00.610.004 | hall afterward 8 | Used | passes as staff | Ryu's badge |
+| 100-66.2.b00.620.003 | hall afterward 8 | Knows | reads her number |  |
+
 ## Rulings (25)
 
 | Code | Source | Concept | What | With |
@@ -32,55 +74,18 @@ Beats and rulings, not finished pages.
 | 100-66.2.r00.900.024 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
 | 100-66.2.r00.900.025 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
 
-## PROPOSED beats, not ratified, not in any total (48)
+## Ratified PROVISIONALLY, expected to change, counted apart (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-66.2.p04.600.001 | PROPOSED treatment 2 | Acts | knocks three times, evenly |  |
-| 100-66.2.p04.610.001 | PROPOSED treatment 2 | Used |  | Ryu's lunch bag and ice pack |
-| 100-66.2.p04.240.001 | PROPOSED treatment 3 | Mind | early for someone only doing his job |  |
-| 100-66.2.p04.600.002 | PROPOSED treatment 3 | Acts | waits to be asked in |  |
-| 100-66.2.p04.600.003 | PROPOSED treatment 3 | Acts | squares them to the edge |  |
-| 100-66.2.p04.230.001 | PROPOSED treatment 4 | Body | fingers drum, then stop |  |
-| 100-66.2.p04.400.001 | PROPOSED treatment 4 | Speaks | what today cost, as a number |  |
-| 100-66.2.p04.610.002 | PROPOSED treatment 4 | Used | reads her numbers | Ryu's tablet |
-| 100-66.2.p04.400.002 | PROPOSED treatment 5 | Speaks | answers it as a question |  |
-| 100-66.2.p04.500.001 | PROPOSED treatment 5 | Relationship | the easiest either has been all day | Ahdia Bacchus |
-| 100-66.2.p04.860.001 | PROPOSED treatment 5 | Makes a joke | He answers the joke as if it were a question | Awkwardness, Comic irony |
-| 100-66.2.p04.220.001 | PROPOSED treatment 6 | Wears | crooked | Ryu's badge |
-| 100-66.2.p04.500.002 | PROPOSED treatment 6 | Relationship |  | Ahdia Bacchus |
-| 100-66.2.p04.610.003 | PROPOSED treatment 6 | Used | brought the flavor she likes | Ahdia's snacks and drinks |
-| 100-66.2.p04.620.001 | PROPOSED treatment 6 | Knows | has the number and doesn't ask |  |
-| 100-66.2.p04.400.003 | PROPOSED treatment 7 | Speaks | lets slip what one costs |  |
-| 100-66.2.p04.600.004 | PROPOSED treatment 7 | Acts | stays, packs up, logs the dose |  |
-| 100-66.2.p04.600.005 | PROPOSED treatment 8 | Acts | calls in for extraction |  |
-| 100-66.2.p04.400.004 | PROPOSED treatment 9 | Speaks | "Um Ahdia, can you give me a lift back to HQ?" |  |
-| 100-66.2.p04.400.005 | PROPOSED treatment 9 | Speaks | "Why not? That Faeris drone is CADENS property technically." |  |
-| 100-66.2.p04.400.006 | PROPOSED treatment 9 | Speaks | "What about the convention center. Overseer can take me home." |  |
-| 100-66.2.p04.500.003 | PROPOSED treatment 9 | Relationship |  | Ahdia Bacchus |
-| 100-66.2.p04.860.002 | PROPOSED treatment 9 | Makes a joke | Okay, so what, too far? | Banter and teasing, Awkwardness |
-| 100-66.2.p04.600.006 | PROPOSED treatment 10 | Acts | goes to find Overseer |  |
-| 100-66.2.p00.220.002 | PROPOSED convention 5 | Wears | crooked | Ryu's badge |
-| 100-66.2.p00.400.007 | PROPOSED convention 5 | Speaks | says he got a ride |  |
-| 100-66.2.p00.500.004 | PROPOSED convention 5 | Relationship | never met | Ben Bukowski |
-| 100-66.2.p00.500.005 | PROPOSED convention 5 | Relationship |  | Director Harriet Bourn |
-| 100-66.2.p00.600.007 | PROPOSED convention 5 | Acts | comes through the wrong door |  |
-| 100-66.2.p00.600.008 | PROPOSED speech and shot 1 | Acts | tries to stay out of the way |  |
-| 100-66.2.p00.600.009 | PROPOSED rewind 3 | Acts | his head snaps round to her |  |
-| 100-66.2.p00.620.002 | PROPOSED rewind 3 | Knows | that something is wrong with her |  |
-| 100-66.2.p00.230.002 | PROPOSED hall afterward 8 | Body | fingers never start drumming |  |
-| 100-66.2.p00.500.006 | PROPOSED hall afterward 8 | Relationship |  | Ahdia Bacchus |
-| 100-66.2.p00.600.010 | PROPOSED hall afterward 8 | Acts | gets her out the slow way |  |
-| 100-66.2.p00.610.004 | PROPOSED hall afterward 8 | Used | passes as staff | Ryu's badge |
-| 100-66.2.p00.620.003 | PROPOSED hall afterward 8 | Knows | reads her number |  |
-| 100-66.2.p00.400.008 | PROPOSED move 8 5 | Speaks | reads Ruth the number |  |
-| 100-66.2.p00.600.011 | PROPOSED move 8 5 | Acts | has not left |  |
-| 100-66.2.p00.400.009 | PROPOSED move 8 6 | Speaks | explains it to Ruth |  |
-| 100-66.2.p00.500.007 | PROPOSED move 8 6 | Relationship | doctor to doctor | Ruth Carter |
-| 100-66.2.p00.860.003 | PROPOSED move 8 6 | Makes a joke | gets it wrong socially by being too interested | Awkwardness |
-| 100-66.2.p00.400.010 | PROPOSED move 8 7 | Speaks | no buttons |  |
-| 100-66.2.p00.400.011 | PROPOSED move 9 7 | Speaks | Overseer wants Ahdia's physician to come in |  |
-| 100-66.2.p00.600.012 | PROPOSED move 9 7 | Acts | holds out a badge |  |
-| 100-66.2.p00.860.004 | PROPOSED move 9 7 | Makes a joke | Ms. Bacchus's physician | Awkwardness |
-| 100-66.2.p00.600.013 | PROPOSED move 10 1 | Acts | walks her through three doors |  |
-| 100-66.2.p00.600.014 | PROPOSED move 11 1 | Acts | introduces them |  |
+| 100-66.2.v00.400.001 | PROVISIONAL move 8 5 | Speaks | reads Ruth the number |  |
+| 100-66.2.v00.600.001 | PROVISIONAL move 8 5 | Acts | has not left |  |
+| 100-66.2.v00.400.002 | PROVISIONAL move 8 6 | Speaks | explains it to Ruth |  |
+| 100-66.2.v00.500.001 | PROVISIONAL move 8 6 | Relationship | doctor to doctor | Ruth Carter |
+| 100-66.2.v00.860.001 | PROVISIONAL move 8 6 | Makes a joke | gets it wrong socially by being too interested | Awkwardness |
+| 100-66.2.v00.400.003 | PROVISIONAL move 8 7 | Speaks | no buttons |  |
+| 100-66.2.v00.400.004 | PROVISIONAL move 9 7 | Speaks | Overseer wants Ahdia's physician to come in |  |
+| 100-66.2.v00.600.002 | PROVISIONAL move 9 7 | Acts | holds out a badge |  |
+| 100-66.2.v00.860.002 | PROVISIONAL move 9 7 | Makes a joke | Ms. Bacchus's physician | Awkwardness |
+| 100-66.2.v00.600.003 | PROVISIONAL move 10 1 | Acts | walks her through three doors |  |
+| 100-66.2.v00.600.004 | PROVISIONAL move 11 1 | Acts | introduces them |  |

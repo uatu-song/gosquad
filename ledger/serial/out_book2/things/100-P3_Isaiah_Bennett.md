@@ -2,11 +2,19 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-P3.2.b01.610.001 | shot 1.4 | Used | his name is the chant |  |
+| 100-P3.2.b03.200.001 | debate 6 | Fact | an engineer |  |
+| 100-P3.2.b03.610.002 | debate 6 | Used | thrown at Ben | Officer Webb |
+| 100-P3.2.b03.800.001 | debate 6 | Theme | killed by a cop | Institutions fail the people they serve |
+| 100-P3.2.b00.610.003 | backstage scene 6 | Used | his name from the stage |  |
+| 100-P3.2.b00.200.002 | speech and shot 3 | Fact | she says what he did for a living |  |
+| 100-P3.2.b00.610.004 | speech and shot 3 | Used |  |  |
+| 100-P3.2.b00.610.005 | speech and shot 4 | Used |  |  |
+| 100-P3.2.b00.610.006 | hall afterward 1 | Used | his name a minute ago |  |
 
 ## Rulings (8)
 
@@ -20,15 +28,3 @@ Beats and rulings, not finished pages.
 | 100-P3.2.r01.900.006 | B-0299 | Ruled | During chapter 1 the marchers do a call and response: 'Say his name!' / 'Isaiah Bennett!' | The marchers, The march |
 | 100-P3.2.r03.900.007 | B-0300, changed in part by B-0301 | Ruled | A dialogue line for the debate, about Isaiah Bennett, Joe's wording: "He wasn't some junkie or ex-con. The man was an engineer." Speaker not set. | The squad's debate after the march |
 | 100-P3.2.r03.900.008 | B-0301 | Ruled | The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum. | Ruth Carter, Tess Whitford, The squad's debate after the march |
-
-## PROPOSED beats, not ratified, not in any total (7)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-P3.2.p03.200.001 | PROPOSED debate 6 | Fact | an engineer |  |
-| 100-P3.2.p03.610.001 | PROPOSED debate 6 | Used | thrown at Ben | Officer Webb |
-| 100-P3.2.p03.800.001 | PROPOSED debate 6 | Theme | killed by a cop | Institutions fail the people they serve |
-| 100-P3.2.p00.610.002 | PROPOSED backstage scene 6 | Used | his name from the stage |  |
-| 100-P3.2.p00.610.003 | PROPOSED speech and shot 3 | Used |  |  |
-| 100-P3.2.p00.610.004 | PROPOSED speech and shot 4 | Used |  |  |
-| 100-P3.2.p00.610.005 | PROPOSED hall afterward 1 | Used | his name a minute ago |  |

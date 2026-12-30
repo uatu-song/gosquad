@@ -2,7 +2,24 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (15)
+## In the ratified shots (12)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P21.2.b03.610.001 | debate 1 | Used | starts before they land |  |
+| 710-P21.2.b03.610.002 | debate 2 | Used |  |  |
+| 710-P21.2.b03.610.003 | debate 3 | Used |  |  |
+| 710-P21.2.b03.610.004 | debate 4 | Used |  |  |
+| 710-P21.2.b03.610.005 | debate 5 | Used |  |  |
+| 710-P21.2.b03.610.006 | debate 6 | Used |  |  |
+| 710-P21.2.b03.610.007 | debate 7 | Used |  |  |
+| 710-P21.2.b03.610.008 | debate 8 | Used |  |  |
+| 710-P21.2.b03.610.009 | debate 9 | Used |  |  |
+| 710-P21.2.b03.610.010 | debate 10 | Used |  |  |
+| 710-P21.2.b03.610.011 | debate 11 | Used | stops |  |
+| 710-P21.2.b03.610.012 | debate 12 | Used |  |  |
+
+## Rulings (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -21,21 +38,10 @@ Beats and rulings, not finished pages.
 | 710-P21.2.r00.900.013 | B-0333 | Ruled | It is established at the teleport to the MCC that opens the debate: a few people arrive with Tess and her FAERIS, the rest with Ahdia and her FAERIS. Shown only; nobody says anything to draw attention to it. | Tess Whitford, Ahdia Bacchus, FAERIS, The MCC |
 | 710-P21.2.r02.900.014 | B-0344 | Ruled | In the opening protest scene Korede sees a blur of black battle suit striped with a colour (blue, red, green, etc.), one per member. When the suits come off on the roof in the debate, each suit's stripe colour matches, so the reader connects each person to the puncher, the jumper or the rusher from the kettle. Which colour belongs to whom, and which member is which, is not set. | Korede Owolowo, The kettle and the pile, The suit stripes, one colour per member |
 | 710-P21.2.r03.900.015 | B-0347 | Ruled | In the MCC, roof and penthouse scene after the rescue (the debate), Ahdia is wearing a bathrobe and slippers while the others come out of their battle suits. | Ahdia Bacchus, Ahdia's penthouse, The MCC, The squad's battle suits, Ahdia's bathrobe and slippers |
+| 710-P21.2.r00.900.016 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
 
-## PROPOSED beats, not ratified, not in any total (13)
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P21.2.p03.610.001 | PROPOSED debate 1 | Used | starts before they land |  |
-| 710-P21.2.p03.610.002 | PROPOSED debate 2 | Used |  |  |
-| 710-P21.2.p03.610.003 | PROPOSED debate 3 | Used |  |  |
-| 710-P21.2.p03.610.004 | PROPOSED debate 4 | Used |  |  |
-| 710-P21.2.p03.610.005 | PROPOSED debate 5 | Used |  |  |
-| 710-P21.2.p03.610.006 | PROPOSED debate 6 | Used |  |  |
-| 710-P21.2.p03.610.007 | PROPOSED debate 7 | Used |  |  |
-| 710-P21.2.p03.610.008 | PROPOSED debate 8 | Used |  |  |
-| 710-P21.2.p03.610.009 | PROPOSED debate 9 | Used |  |  |
-| 710-P21.2.p03.610.010 | PROPOSED debate 10 | Used |  |  |
-| 710-P21.2.p03.610.011 | PROPOSED debate 11 | Used | stops |  |
-| 710-P21.2.p03.610.012 | PROPOSED debate 12 | Used |  |  |
-| 710-P21.2.p00.610.013 | PROPOSED move 9 2 | Used | who disagreed loudest |  |
+| 710-P21.2.v00.610.001 | PROVISIONAL move 9 2 | Used | who disagreed loudest |  |

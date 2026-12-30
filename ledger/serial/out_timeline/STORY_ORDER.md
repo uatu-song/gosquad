@@ -7,8 +7,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
-| ratified shots |  | 8 | 2 |  | 10 |
-| PROPOSED |  | 27 | 6 |  | 33 |
+| ratified shots |  | 26 | 8 |  | 34 |
+| PROVISIONAL |  | 9 |  |  | 9 |
+| PROPOSED |  |  |  |  | 0 |
 | ruling only |  |  | 3 | 16 | 19 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1176,7 +1177,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.1510.360** Kain takes the pieces back; the four men die (920-198; stated)
 - Placed by: 27:25 to 27:55
 - Shown: 1:27:25-55 (Ahdia Bacchus, Ben Bukowski, Edgar, enhanced officer, Harding Kain, Leah Turner, Ogden, enhanced officer, Orlansky, enhanced officer, Philips, enhanced officer (the Tank at the docks), Ruth Carter, Victor Hernandez); 1:28:1-3 (Harding Kain, Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez)
-- Told: 1:28:69 (Harding Kain, Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez); Book 2 debate 9 PROPOSED (Ahdia Bacchus, Tess Whitford, Ruth Carter, Ben Bukowski, Leah Turner)
+- Told: 1:28:69 (Harding Kain, Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez); Book 2 debate 9 (Ahdia Bacchus, Tess Whitford, Ruth Carter, Ben Bukowski, Leah Turner)
 
 **T5.1510.370** They run from him and cannot hurt him (920-199; stated)
 - Placed by: 28:5 to 28:75
@@ -1189,7 +1190,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.1510.390** The body folds into a singularity (920-202; stated)
 - Placed by: 28:127 to 28:169
 - Shown: 1:28:127-169 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez, Colonel Bentley Mack, Mack's twenty operatives)
-- Told: 1:30:59 (Ahdia Bacchus, Director Harriet Bourn); 1:30:269 (Director Harriet Bourn, Dr. Ryu Matsuda); Book 2 debate 9 PROPOSED (Ahdia Bacchus, Tess Whitford, Ruth Carter, Ben Bukowski, Leah Turner)
+- Told: 1:30:59 (Ahdia Bacchus, Director Harriet Bourn); 1:30:269 (Director Harriet Bourn, Dr. Ryu Matsuda); Book 2 debate 9 (Ahdia Bacchus, Tess Whitford, Ruth Carter, Ben Bukowski, Leah Turner)
 
 **T5.1510.400** Ahdia sends Ruth away and pushes and pulls at once (920-203; stated)
 - Placed by: 29:1 to 29:75
@@ -1210,7 +1211,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: 29:135 to 29:177
 - Shown: 1:29:135-177 (Ahdia Bacchus, Ben Bukowski, Leah Turner, Ruth Carter, Victor Hernandez, Tess Whitford, Firas Bacchus)
 - Told: 1:30:41 (Ahdia Bacchus, Director Harriet Bourn); 1:30:77-83 (Ahdia Bacchus, Director Harriet Bourn); 1:30:175-189 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:30:333 (Ben Bukowski, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez)
-- Remembered or narrated: Book 2 treatment 1 PROPOSED
+- Remembered or narrated: Book 2 treatment 1
 
 **T5.1510.440** It closes; the squad holds on to her (920-207; stated)
 - Placed by: 29:179 to 29:195
@@ -1225,7 +1226,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.1510.440~1520.070** Ahdia takes the machine out of a hangar (920-221; somewhere between)
 - Placed by: 30:359
 - Part of it, off the page: Ahdia Bacchus
-- Remembered or narrated: 1:30:359; Book 2 treatment 9 PROPOSED
+- Remembered or narrated: 1:30:359; Book 2 treatment 9
 
 **T5.1510.450~1520.020** Twelve hours of debriefing (920-209; somewhere between)
 - Placed by: 30:13
@@ -1293,24 +1294,24 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.1900.010** Officer Webb kills Isaiah Bennett (920-P3; before/after only)
 - Placed by: before the march that chants his name; the day is not set
 - Part of it, off the page: Officer Webb, Isaiah Bennett
-- Told: Book 2 chapter 1 shot 4 (The marchers, Leta Owolowo, Korede Owolowo, Victor Hernandez); Book 2 debate 6 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Ahdia Bacchus); Book 2 speech and shot 3 PROPOSED (Geneva Windrow, Ahdia Bacchus, Ben Bukowski, Dr. Ryu Matsuda, Director Harriet Bourn, The convention crowd)
+- Told: Book 2 chapter 1 shot 4 (The marchers, Leta Owolowo, Korede Owolowo, Victor Hernandez); Book 2 debate 6 (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Ahdia Bacchus); Book 2 speech and shot 3 (Geneva Windrow, Ahdia Bacchus, Ben Bukowski, Dr. Ryu Matsuda, Director Harriet Bourn, The convention crowd)
 
-**T5.1900.020~2000.000** The squad's days on protest watch (920-P29; somewhere between; PROPOSED)
+**T5.1900.020~2000.000** The squad's days on protest watch (920-P29; somewhere between)
 - Placed by: D 4 "for days"
 - Part of it, off the page: Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, Ahdia Bacchus
-- Remembered or narrated: Book 2 debate 4 PROPOSED
+- Remembered or narrated: Book 2 debate 4
 
-**T5.1900.030~2010.040** Bourn gets Ben the security job (920-P38; somewhere between; PROPOSED)
+**T5.1900.030~2010.040** Bourn gets Ben the security job (920-P38; somewhere between)
 - Placed by: C 3; before his shift
 - Part of it, off the page: Ben Bukowski, Director Harriet Bourn
-- Told: Book 2 convention 3 PROPOSED (Ben Bukowski, Director Harriet Bourn)
+- Told: Book 2 convention 3 (Ben Bukowski, Director Harriet Bourn)
 
 ## T5.2000 The day of the march and the night after it
 
-**T5.2000.005~2000.065** Geneva visits Isaiah Bennett's mother (920-P41; somewhere between; PROPOSED)
+**T5.2000.005~2000.065** Geneva visits Isaiah Bennett's mother (920-P41; somewhere between)
 - Placed by: H 3 "yesterday", the day before the convention
 - Part of it, off the page: Geneva Windrow, Isaiah Bennett's mother
-- Told: Book 2 backstage scene 6 PROPOSED (Geneva Windrow, Director Harriet Bourn); Book 2 speech and shot 3 PROPOSED (Geneva Windrow, Ahdia Bacchus, Ben Bukowski, Dr. Ryu Matsuda, Director Harriet Bourn, The convention crowd)
+- Told: Book 2 backstage scene 6 (Geneva Windrow, Director Harriet Bourn); Book 2 speech and shot 3 (Geneva Windrow, Ahdia Bacchus, Ben Bukowski, Dr. Ryu Matsuda, Director Harriet Bourn, The convention crowd)
 
 **T5.2000.010** Korede at the mirror; Leta waits (920-P1; before/after only)
 - Placed by: 1.1 "midday"
@@ -1327,119 +1328,119 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2000.040** The kettle closes; Korede at the bottom of the pile; Tess pulls him out (920-P5; before/after only)
 - Placed by: 1.9 evening
 - Shown: Book 2 chapter 1 shot 9-11 (The riot police at the march, Korede Owolowo, The marchers, Tess Whitford)
-- Played back: Book 2 debate 5 PROPOSED (Tess Whitford, Ben Bukowski)
-- Told: Book 2 debate 6 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Ahdia Bacchus)
+- Played back: Book 2 debate 5 (Tess Whitford, Ben Bukowski)
+- Told: Book 2 debate 6 (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Ahdia Bacchus)
 
-**T5.2000.040~2000.070** Victor is swept up with the marchers and held (920-P30; somewhere between; PROPOSED)
+**T5.2000.040~2000.070** Victor is swept up with the marchers and held (920-P30; somewhere between)
 - Placed by: D 11
 - Part of it, off the page: Victor Hernandez
-- Told: Book 2 debate 11 PROPOSED (Leah Turner, Ben Bukowski, Tess Whitford, Ruth Carter, Ahdia Bacchus); Book 2 station 5 PROPOSED (Leah Turner, Victor Hernandez)
+- Told: Book 2 debate 11 (Leah Turner, Ben Bukowski, Tess Whitford, Ruth Carter, Ahdia Bacchus); Book 2 station 5 (Leah Turner, Victor Hernandez)
 
 **T5.2000.050** The squad breaks the kettle (920-P6; before/after only)
 - Placed by: straight after
 - Shown: Book 2 chapter 2 shot 1-9 (Korede Owolowo, Tess Whitford, The riot police at the march, The riot cop kicked half a block, The marchers, Ahdia Bacchus, Ruth Carter, Ben Bukowski, Leah Turner)
-- Told: Book 2 debate 2-4 PROPOSED (Ahdia Bacchus, Tess Whitford, Ruth Carter, Ben Bukowski, Leah Turner); Book 2 treatment 4 PROPOSED (Ahdia Bacchus, Dr. Ryu Matsuda); Book 2 station 5 PROPOSED (Leah Turner, Victor Hernandez)
+- Told: Book 2 debate 2-4 (Ahdia Bacchus, Tess Whitford, Ruth Carter, Ben Bukowski, Leah Turner); Book 2 treatment 4 (Ahdia Bacchus, Dr. Ryu Matsuda); Book 2 station 5 (Leah Turner, Victor Hernandez)
 
 **T5.2000.060** Korede shows Leta a million views (920-P7; before/after only)
 - Placed by: 2.10
 - Shown: Book 2 chapter 2 shot 10 (Korede Owolowo, Leta Owolowo)
 
-**T5.2000.070** The squad argues from the landing to the penthouse (920-P28; before/after only; PROPOSED)
+**T5.2000.070** The squad argues from the landing to the penthouse (920-P28; before/after only)
 - Placed by: D 1: seconds after the street
-- Shown: Book 2 debate 1-11 PROPOSED (Tess Whitford, Ahdia Bacchus, Ben Bukowski, Ruth Carter, Leah Turner)
+- Shown: Book 2 debate 1-11 (Tess Whitford, Ahdia Bacchus, Ben Bukowski, Ruth Carter, Leah Turner)
 
-**T5.2000.075** Ahdia closes her door; nobody sees (920-P31; before/after only; PROPOSED)
+**T5.2000.075** Ahdia closes her door; nobody sees (920-P31; before/after only)
 - Placed by: D 12
-- Shown: Book 2 debate 12 PROPOSED (Ahdia Bacchus)
+- Shown: Book 2 debate 12 (Ahdia Bacchus)
 
-**T5.2000.080** Ahdia on her floor texts "u up?" (920-P32; before/after only; PROPOSED)
+**T5.2000.080** Ahdia on her floor texts "u up?" (920-P32; before/after only)
 - Placed by: R 1
-- Shown: Book 2 treatment 1 PROPOSED (Ahdia Bacchus)
-- Told: Book 2 treatment 2 PROPOSED (Dr. Ryu Matsuda)
+- Shown: Book 2 treatment 1 (Ahdia Bacchus)
+- Told: Book 2 treatment 2 (Dr. Ryu Matsuda)
 
-**T5.2000.080~2010.040** Leah bails Victor out; they walk a block holding hands (920-P36; somewhere between; PROPOSED)
+**T5.2000.080~2010.040** Leah bails Victor out; they walk a block holding hands (920-P36; somewhere between)
 - Placed by: before or after the treatment is not set; M9 1 "yesterday" fits the next morning
-- Shown: Book 2 station 1-6 PROPOSED (The marchers' families at the station, Victor Hernandez, Leah Turner, The people Victor meets in holding)
-- Told: Book 2 move 9 2 PROPOSED (Ben Bukowski, Victor Hernandez)
+- Shown: Book 2 station 1-6 (The marchers' families at the station, Victor Hernandez, Leah Turner, The people Victor meets in holding)
+- Told: Book 2 move 9 2 PROVISIONAL (Ben Bukowski, Victor Hernandez)
 
-**T5.2000.090** Ryu gives her the CR-7 (920-P33; before/after only; PROPOSED)
+**T5.2000.090** Ryu gives her the CR-7 (920-P33; before/after only)
 - Placed by: R 2 "Same night"
-- Shown: Book 2 treatment 2-6 PROPOSED (Dr. Ryu Matsuda, Ahdia Bacchus)
-- Told: Book 2 move 8 5-6 PROPOSED (Dr. Ryu Matsuda, Ruth Carter)
+- Shown: Book 2 treatment 2-6 (Dr. Ryu Matsuda, Ahdia Bacchus)
+- Told: Book 2 move 8 5-6 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter)
 
 ## T5.2010 The convention day
 
-**T5.2010.010** Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift (920-P34; before/after only; PROPOSED)
+**T5.2010.010** Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift (920-P34; before/after only)
 - Placed by: R 7: night goes to morning
-- Shown: Book 2 treatment 7-9 PROPOSED (Ahdia Bacchus, Dr. Ryu Matsuda)
+- Shown: Book 2 treatment 7-9 (Ahdia Bacchus, Dr. Ryu Matsuda)
 
-**T5.2010.020** Ben walks the room and tells Bourn where it is weak (920-P37; before/after only; PROPOSED)
+**T5.2010.020** Ben walks the room and tells Bourn where it is weak (920-P37; before/after only)
 - Placed by: C 1 to 4; before Ryu arrives
-- Shown: Book 2 convention 1-4 PROPOSED (Ben Bukowski, The convention security lead, Director Harriet Bourn)
-- Told: Book 2 backstage scene 4 PROPOSED (Geneva Windrow, Director Harriet Bourn)
-- Remembered or narrated: Book 2 hall afterward 4 PROPOSED
+- Shown: Book 2 convention 1-4 (Ben Bukowski, The convention security lead, Director Harriet Bourn)
+- Told: Book 2 backstage scene 4 (Geneva Windrow, Director Harriet Bourn)
+- Remembered or narrated: Book 2 hall afterward 4
 
-**T5.2010.021~2010.060** A guard is put on the lighting rig (920-P43; somewhere between; PROPOSED)
+**T5.2010.021~2010.060** A guard is put on the lighting rig (920-P43; somewhere between)
 - Placed by: H 6: none there an hour ago
 - Part of it, off the page: The guard put on the lighting rig
-- Remembered or narrated: Book 2 speech and shot 6 PROPOSED
+- Remembered or narrated: Book 2 speech and shot 6
 
-**T5.2010.030** Ahdia drops Ryu in a service corridor and does not go home (920-P35; before/after only; PROPOSED)
+**T5.2010.030** Ahdia drops Ryu in a service corridor and does not go home (920-P35; before/after only)
 - Placed by: R 10
-- Shown: Book 2 treatment 10 PROPOSED (Ahdia Bacchus, Dr. Ryu Matsuda)
-- Told: Book 2 convention 5 PROPOSED (Dr. Ryu Matsuda, Director Harriet Bourn)
+- Shown: Book 2 treatment 10 (Ahdia Bacchus, Dr. Ryu Matsuda)
+- Told: Book 2 convention 5 (Dr. Ryu Matsuda, Director Harriet Bourn)
 
-**T5.2010.040** Ryu comes through the wrong door; Bourn goes to Geneva (920-P39; before/after only; PROPOSED)
+**T5.2010.040** Ryu comes through the wrong door; Bourn goes to Geneva (920-P39; before/after only)
 - Placed by: C 5 and 6
-- Shown: Book 2 convention 5-6 PROPOSED (Dr. Ryu Matsuda, Ben Bukowski, Director Harriet Bourn)
+- Shown: Book 2 convention 5-6 (Dr. Ryu Matsuda, Ben Bukowski, Director Harriet Bourn)
 
-**T5.2010.050** Geneva and Bourn in the dressing room (920-P40; before/after only; PROPOSED)
+**T5.2010.050** Geneva and Bourn in the dressing room (920-P40; before/after only)
 - Placed by: N 4 "an hour ago"
-- Shown: Book 2 backstage scene 1-8 PROPOSED (Geneva Windrow, Director Harriet Bourn, Geneva's staffer, Geneva's staff)
+- Shown: Book 2 backstage scene 1-8 (Geneva Windrow, Director Harriet Bourn, Geneva's staffer, Geneva's staff)
 
-**T5.2010.060** Geneva's speech, up to the turn toward the wings (920-P42; before/after only; PROPOSED)
+**T5.2010.060** Geneva's speech, up to the turn toward the wings (920-P42; before/after only)
 - Placed by: H 1 to 7
-- Shown: Book 2 speech and shot 1-7 PROPOSED (Geneva Windrow, The convention crowd, Ben Bukowski, Dr. Ryu Matsuda, Ahdia Bacchus, Director Harriet Bourn)
+- Shown: Book 2 speech and shot 1-7 (Geneva Windrow, The convention crowd, Ben Bukowski, Dr. Ryu Matsuda, Ahdia Bacchus, Director Harriet Bourn)
 
-**T5.2010.070** Geneva is shot, the first time; undone by the rewind (920-P44; before/after only; PROPOSED)
+**T5.2010.070** Geneva is shot, the first time; undone by the rewind (920-P44; before/after only)
 - Placed by: H 8 to 10. Undone: only Ahdia keeps it
-- Shown: Book 2 speech and shot 8-10 PROPOSED (Ahdia Bacchus); Book 2 rewind 1 PROPOSED (Ahdia Bacchus)
-- Told: Book 2 move 8 6 PROPOSED (Dr. Ryu Matsuda, Ruth Carter)
+- Shown: Book 2 speech and shot 8-10 (Ahdia Bacchus); Book 2 rewind 1 (Ahdia Bacchus)
+- Told: Book 2 move 8 6 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter)
 
-**T5.2010.080** Ahdia turns the hall back and has nothing left (920-P45; before/after only; PROPOSED)
+**T5.2010.080** Ahdia turns the hall back and has nothing left (920-P45; before/after only)
 - Placed by: W 2 to 4
-- Shown: Book 2 rewind 2-4 PROPOSED (Ahdia Bacchus, Dr. Ryu Matsuda)
-- Told: Book 2 move 8 6 PROPOSED (Dr. Ryu Matsuda, Ruth Carter); Book 2 move 9 4 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Shown: Book 2 rewind 2-4 (Ahdia Bacchus, Dr. Ryu Matsuda)
+- Told: Book 2 move 8 6 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter); Book 2 move 9 4 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
-**T5.2010.090** She runs for the stage; Ben turns to the noise (920-P46; before/after only; PROPOSED)
+**T5.2010.090** She runs for the stage; Ben turns to the noise (920-P46; before/after only)
 - Placed by: W 5 to 7. The same seconds as the end of the speech, lived again
-- Shown: Book 2 rewind 5-7 PROPOSED (Ahdia Bacchus, Ben Bukowski, Geneva Windrow)
+- Shown: Book 2 rewind 5-7 (Ahdia Bacchus, Ben Bukowski, Geneva Windrow)
 
 **T5.2010.095** Ours: Diana lets Geneva die and stops Ahdia from going back (920-P22; ruled)
 - Rulings: TM-0009
 
-**T5.2010.100** Geneva is shot, and this time it holds (920-P47; before/after only; PROPOSED)
+**T5.2010.100** Geneva is shot, and this time it holds (920-P47; before/after only)
 - Placed by: W 8 and 9
-- Shown: Book 2 rewind 8-9 PROPOSED (Geneva Windrow, Ahdia Bacchus, The convention crowd, Ben Bukowski, Director Harriet Bourn, Dr. Ryu Matsuda)
-- Played back: Book 2 move 8 1 PROPOSED (Leah Turner, The regulars at Leah's counter)
-- Told: Book 2 move 8 8 PROPOSED (Ben Bukowski, The detective who questions Ben); Book 2 move 9 3 PROPOSED (Ben Bukowski, Victor Hernandez, The desk sergeant); Book 2 move 10 3-4 PROPOSED (Director Harriet Bourn, Ruth Carter, Tess Whitford); Book 2 move 11 2-3 PROPOSED (Ruth Carter, Dr. Jericho, Tess Whitford); Book 2 move 11 6-7 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Shown: Book 2 rewind 8-9 (Geneva Windrow, Ahdia Bacchus, The convention crowd, Ben Bukowski, Director Harriet Bourn, Dr. Ryu Matsuda)
+- Played back: Book 2 move 8 1 PROVISIONAL (Leah Turner, The regulars at Leah's counter)
+- Told: Book 2 move 8 8 PROVISIONAL (Ben Bukowski, The detective who questions Ben); Book 2 move 9 3 PROVISIONAL (Ben Bukowski, Victor Hernandez, The desk sergeant); Book 2 move 10 3-4 PROVISIONAL (Director Harriet Bourn, Ruth Carter, Tess Whitford); Book 2 move 11 2-3 PROVISIONAL (Ruth Carter, Dr. Jericho, Tess Whitford); Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
-**T5.2010.100** The shooter's view goes out; nobody climbs down (920-P49; before/after only; PROPOSED)
+**T5.2010.100** The shooter's view goes out; nobody climbs down (920-P49; before/after only)
 - Placed by: A 5 "a moment earlier": the same moment as the shot
-- Shown: Book 2 hall afterward 5 PROPOSED (The shooter, no face shown)
+- Shown: Book 2 hall afterward 5 (The shooter, no face shown)
 
-**T5.2010.110** The stampede; Ben calls a sniper; the rig is empty (920-P48; before/after only; PROPOSED)
+**T5.2010.110** The stampede; Ben calls a sniper; the rig is empty (920-P48; before/after only)
 - Placed by: A 1 to 4
-- Shown: Book 2 hall afterward 1-4 PROPOSED (The convention crowd, Ben Bukowski, The convention security lead, The guard put on the lighting rig)
-- Told: Book 2 move 8 8 PROPOSED (Ben Bukowski, The detective who questions Ben); Book 2 move 11 6 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Shown: Book 2 hall afterward 1-4 (The convention crowd, Ben Bukowski, The convention security lead, The guard put on the lighting rig)
+- Told: Book 2 move 8 8 PROVISIONAL (Ben Bukowski, The detective who questions Ben); Book 2 move 11 6 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
-**T5.2010.120** Bourn on her knees, then she gives Ben the order (920-P50; before/after only; PROPOSED)
+**T5.2010.120** Bourn on her knees, then she gives Ben the order (920-P50; before/after only)
 - Placed by: A 6 and 7
-- Shown: Book 2 hall afterward 6-7 PROPOSED (Director Harriet Bourn, The medics in the hall)
+- Shown: Book 2 hall afterward 6-7 (Director Harriet Bourn, The medics in the hall)
 
-**T5.2010.120** Ryu gets Ahdia out through a service corridor (920-P51; before/after only; PROPOSED)
+**T5.2010.120** Ryu gets Ahdia out through a service corridor (920-P51; before/after only)
 - Placed by: A 8 and 9; meanwhile
-- Shown: Book 2 hall afterward 8-9 PROPOSED (Dr. Ryu Matsuda, Ahdia Bacchus)
+- Shown: Book 2 hall afterward 8-9 (Dr. Ryu Matsuda, Ahdia Bacchus)
 
 **T5.2010.130** Eidolon feeds; the hands at the window check the lock (920-P10; before/after only)
 - Placed by: T 9 and 10; B-0311: after the shooting
@@ -1447,48 +1448,48 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.2020 The morning after
 
-**T5.2020.010** Fear at Leah's counter (920-P52; before/after only; PROPOSED)
+**T5.2020.010** Fear at Leah's counter (920-P52; before/after only; PROVISIONAL)
 - Placed by: M8 1 "early"
-- Shown: Book 2 move 8 1-4 PROPOSED (Leah Turner, The regulars at Leah's counter, The two cops who order from Leah every morning, The kid with the backpack)
+- Shown: Book 2 move 8 1-4 PROVISIONAL (Leah Turner, The regulars at Leah's counter, The two cops who order from Leah every morning, The kid with the backpack)
 
-**T5.2020.020** Ryu explains to Ruth what the rewind cost (920-P53; before/after only; PROPOSED)
+**T5.2020.020** Ryu explains to Ruth what the rewind cost (920-P53; before/after only; PROVISIONAL)
 - Placed by: M8 5; Ryu in the same clothes
-- Shown: Book 2 move 8 5-7 PROPOSED (Dr. Ryu Matsuda, Ruth Carter)
-- Told: Book 2 move 9 4 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Shown: Book 2 move 8 5-7 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter)
+- Told: Book 2 move 9 4 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
-**T5.2020.030** A detective questions Ben and keeps him (920-P54; before/after only; PROPOSED)
+**T5.2020.030** A detective questions Ben and keeps him (920-P54; before/after only; PROVISIONAL)
 - Placed by: M8 8
-- Shown: Book 2 move 8 8 PROPOSED (The detective who questions Ben, Ben Bukowski)
+- Shown: Book 2 move 8 8 PROVISIONAL (The detective who questions Ben, Ben Bukowski)
 
-**T5.2020.040** Victor gets Ben out; Kain announces his run on the lobby TV (920-P55; before/after only; PROPOSED)
+**T5.2020.040** Victor gets Ben out; Kain announces his run on the lobby TV (920-P55; before/after only; PROVISIONAL)
 - Placed by: M9 1 "yesterday"
-- Shown: Book 2 move 9 1-3 PROPOSED (Victor Hernandez, Ben Bukowski, The desk sergeant)
+- Shown: Book 2 move 9 1-3 PROVISIONAL (Victor Hernandez, Ben Bukowski, The desk sergeant)
 
-**T5.2020.050** Ruth says they go back to doing it without a button; Ryu brings a badge (920-P56; before/after only; PROPOSED)
+**T5.2020.050** Ruth says they go back to doing it without a button; Ryu brings a badge (920-P56; before/after only; PROVISIONAL)
 - Placed by: M9 4 to 7; the day is not stated
-- Shown: Book 2 move 9 4-7 PROPOSED (Ruth Carter, Ben Bukowski, Victor Hernandez, Dr. Ryu Matsuda, Tess Whitford, Leah Turner)
+- Shown: Book 2 move 9 4-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Victor Hernandez, Dr. Ryu Matsuda, Tess Whitford, Leah Turner)
 
 ## T5.2030 Ruth's first visit to CADENS
 
-**T5.2030.010** Bourn asks Ruth to look for whoever did it (920-P57; before/after only; PROPOSED)
+**T5.2030.010** Bourn asks Ruth to look for whoever did it (920-P57; before/after only; PROVISIONAL)
 - Placed by: M10 1 to 5
-- Shown: Book 2 move 10 1-5 PROPOSED (Ruth Carter, Dr. Ryu Matsuda, Tess Whitford, Director Harriet Bourn)
+- Shown: Book 2 move 10 1-5 PROVISIONAL (Ruth Carter, Dr. Ryu Matsuda, Tess Whitford, Director Harriet Bourn)
 
-**T5.2030.020** The chief takes the hall; Ruth and Tess see it on the screens (920-P58; before/after only; PROPOSED)
+**T5.2030.020** The chief takes the hall; Ruth and Tess see it on the screens (920-P58; before/after only; PROVISIONAL)
 - Placed by: M10 6 and 7
-- Shown: Book 2 move 10 6-7 PROPOSED (Chief John Whitford, Harding Kain, Tess Whitford, Ruth Carter)
-- Played back: Book 2 move 11 7 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Shown: Book 2 move 10 6-7 PROVISIONAL (Chief John Whitford, Harding Kain, Tess Whitford, Ruth Carter)
+- Played back: Book 2 move 11 7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
 ## T5.2040 Jericho's help
 
-**T5.2040.010** Jericho explains that only the drones could do it (920-P59; before/after only; PROPOSED)
+**T5.2040.010** Jericho explains that only the drones could do it (920-P59; before/after only; PROVISIONAL)
 - Placed by: M11 1 to 5
-- Shown: Book 2 move 11 1-5 PROPOSED (Dr. Ryu Matsuda, Dr. Jericho, Ruth Carter, Tess Whitford)
-- Told: Book 2 move 11 6-7 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Shown: Book 2 move 11 1-5 PROVISIONAL (Dr. Ryu Matsuda, Dr. Jericho, Ruth Carter, Tess Whitford)
+- Told: Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
-**T5.2040.020** That night nobody will say it to Tess (920-P60; before/after only; PROPOSED)
+**T5.2040.020** That night nobody will say it to Tess (920-P60; before/after only; PROVISIONAL)
 - Placed by: M11 6 "night"
-- Shown: Book 2 move 11 6-7 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Shown: Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
 ## T5.2900
 

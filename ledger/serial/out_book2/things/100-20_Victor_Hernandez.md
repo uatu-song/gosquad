@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (24)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,8 +12,26 @@ Beats and rulings, not finished pages.
 | 100-20.2.b01.600.001 | shot 1.6 | Acts | walks beside him |  |
 | 100-20.2.b01.800.001 | shot 1.6 | Theme | acts like he has no idea what the kid means | Secrets and their cost |
 | 100-20.2.b01.860.001 | shot 1.6 | Makes a joke | acts like he has no idea what the kid means | Comic irony |
+| 100-20.2.b03.610.001 | debate 2 | Used | missing |  |
+| 100-20.2.b03.200.002 | debate 11 | Fact | marched as a civilian, swept up |  |
+| 100-20.2.b03.400.002 | debate 11 | Speaks | calls from holding |  |
+| 100-20.2.b03.500.002 | debate 11 | Relationship |  | Leah Turner |
+| 100-20.2.b00.500.003 | station 2 | Relationship |  | Leah Turner |
+| 100-20.2.b00.600.002 | station 2 | Acts | sorts rides home |  |
+| 100-20.2.b00.600.003 | station 2 | Acts | sees her and stops |  |
+| 100-20.2.b00.620.001 | station 2 | Knows | the desk sergeant's name |  |
+| 100-20.2.b00.800.002 | station 2 | Theme | already at work for people he met in the cell | You don't have to fix things for others |
+| 100-20.2.b00.240.001 | station 3 | Mind | takes her coming as meaning something |  |
+| 100-20.2.b00.500.004 | station 3 | Relationship |  | Leah Turner |
+| 100-20.2.b00.200.003 | station 4 | Fact | his name is on a sheet |  |
+| 100-20.2.b00.400.003 | station 5 | Speaks | does not tell her all of it |  |
+| 100-20.2.b00.500.005 | station 5 | Relationship |  | Leah Turner |
+| 100-20.2.b00.620.002 | station 5 | Knows | what the people they saved said |  |
+| 100-20.2.b00.800.003 | station 5 | Theme | does not tell her all of it | Secrets and their cost |
+| 100-20.2.b00.500.006 | station 6 | Relationship |  | Leah Turner |
+| 100-20.2.b00.600.004 | station 6 | Acts | takes her hand in the open |  |
 
-## Rulings (21)
+## Rulings (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -37,36 +55,19 @@ Beats and rulings, not finished pages.
 | 100-20.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding |
 | 100-20.2.r03.900.019 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Ben Bukowski, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps) |
 | 100-20.2.r00.900.020 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Leah Turner, Ben Bukowski, Victor and Leah, The police station (desk, lobby, interview room, steps), Leah bails Victor out of holding |
-| 100-20.2.r00.900.021 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
+| 100-20.2.r00.900.021 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
+| 100-20.2.r00.900.022 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
 
-## PROPOSED beats, not ratified, not in any total (27)
+## Ratified PROVISIONALLY, expected to change, counted apart (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-20.2.p03.610.001 | PROPOSED debate 2 | Used | missing |  |
-| 100-20.2.p03.200.001 | PROPOSED debate 11 | Fact | marched as a civilian, swept up |  |
-| 100-20.2.p03.400.001 | PROPOSED debate 11 | Speaks | calls from holding |  |
-| 100-20.2.p03.500.001 | PROPOSED debate 11 | Relationship |  | Leah Turner |
-| 100-20.2.p00.500.002 | PROPOSED station 2 | Relationship |  | Leah Turner |
-| 100-20.2.p00.600.001 | PROPOSED station 2 | Acts | sorts rides home |  |
-| 100-20.2.p00.600.002 | PROPOSED station 2 | Acts | sees her and stops |  |
-| 100-20.2.p00.620.001 | PROPOSED station 2 | Knows | the desk sergeant's name |  |
-| 100-20.2.p00.800.001 | PROPOSED station 2 | Theme | already at work for people he met in the cell | You don't have to fix things for others |
-| 100-20.2.p00.240.001 | PROPOSED station 3 | Mind | takes her coming as meaning something |  |
-| 100-20.2.p00.500.003 | PROPOSED station 3 | Relationship |  | Leah Turner |
-| 100-20.2.p00.200.002 | PROPOSED station 4 | Fact | his name is on a sheet |  |
-| 100-20.2.p00.400.002 | PROPOSED station 5 | Speaks | does not tell her all of it |  |
-| 100-20.2.p00.500.004 | PROPOSED station 5 | Relationship |  | Leah Turner |
-| 100-20.2.p00.620.002 | PROPOSED station 5 | Knows | what the people they saved said |  |
-| 100-20.2.p00.800.002 | PROPOSED station 5 | Theme | does not tell her all of it | Secrets and their cost |
-| 100-20.2.p00.500.005 | PROPOSED station 6 | Relationship |  | Leah Turner |
-| 100-20.2.p00.600.003 | PROPOSED station 6 | Acts | takes her hand in the open |  |
-| 100-20.2.p00.600.004 | PROPOSED move 9 1 | Acts | comes back with a lawyer and pastries |  |
-| 100-20.2.p00.620.003 | PROPOSED move 9 1 | Knows | the sergeant's kid by name |  |
-| 100-20.2.p00.400.003 | PROPOSED move 9 2 | Speaks | "Leah did it for me." |  |
-| 100-20.2.p00.500.006 | PROPOSED move 9 2 | Relationship | on the same side | Ben Bukowski |
-| 100-20.2.p00.860.001 | PROPOSED move 9 2 | Makes a joke | Leah did it for me | Deadpan and dry wit, Banter and teasing |
-| 100-20.2.p00.600.005 | PROPOSED move 9 3 | Acts | watch | Ben Bukowski |
-| 100-20.2.p00.400.004 | PROPOSED move 9 6 | Speaks | answers him |  |
-| 100-20.2.p00.500.007 | PROPOSED move 9 6 | Relationship | at her side from here on | Ruth Carter |
-| 100-20.2.p00.600.006 | PROPOSED move 9 6 | Acts | stands next to Ruth |  |
+| 100-20.2.v00.600.001 | PROVISIONAL move 9 1 | Acts | comes back with a lawyer and pastries |  |
+| 100-20.2.v00.620.001 | PROVISIONAL move 9 1 | Knows | the sergeant's kid by name |  |
+| 100-20.2.v00.400.001 | PROVISIONAL move 9 2 | Speaks | "Leah did it for me." |  |
+| 100-20.2.v00.500.001 | PROVISIONAL move 9 2 | Relationship | on the same side | Ben Bukowski |
+| 100-20.2.v00.860.001 | PROVISIONAL move 9 2 | Makes a joke | Leah did it for me | Deadpan and dry wit, Banter and teasing |
+| 100-20.2.v00.600.002 | PROVISIONAL move 9 3 | Acts | watch | Ben Bukowski |
+| 100-20.2.v00.400.002 | PROVISIONAL move 9 6 | Speaks | answers him |  |
+| 100-20.2.v00.500.002 | PROVISIONAL move 9 6 | Relationship | at her side from here on | Ruth Carter |
+| 100-20.2.v00.600.003 | PROVISIONAL move 9 6 | Acts | stands next to Ruth |  |

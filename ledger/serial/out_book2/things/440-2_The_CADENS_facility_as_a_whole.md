@@ -2,10 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (3)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 440-2.2.p04.610.001 | PROPOSED treatment 9 | Used |  |  |
-| 440-2.2.p00.610.002 | PROPOSED move 10 1 | Used |  |  |
-| 440-2.2.p00.610.003 | PROPOSED move 10 6 | Used |  |  |
+| 440-2.2.b04.610.001 | treatment 9 | Used |  |  |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 440-2.2.v00.610.001 | PROVISIONAL move 10 1 | Used |  |  |
+| 440-2.2.v00.610.002 | PROVISIONAL move 10 6 | Used |  |  |

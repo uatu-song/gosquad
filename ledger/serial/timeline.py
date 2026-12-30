@@ -105,15 +105,18 @@ def series(path,evs,reg,code,CN,secname):
             seen=[dict(k=k,b=b,c=c,a=a,z=z,who=[code(x) for x in w],prop=p) for k,b,c,a,z,w,p in e['all']]))
     names={code(x):(reg[x]['name'],reg[x]['old']) for e in evs for x in [y for s in e['all'] for y in s[5]]+e['part']}
     json.dump(dict(events=J,names=names),open(path+'/EVENTS.json','w'),ensure_ascii=False,indent=0)
-    pl=lambda s:(f"{s['b']}:{s['c']}:{s['a']}"+(f"-{s['z']}" if s['z']!=s['a'] else '') if s['b']==1 else f"Book 2 {secname(s['c'])} {s['a']}"+(f"-{s['z']}" if s['z']!=s['a'] else '')+(' PROPOSED' if s['prop'] else ''))
+    pl=lambda s:(f"{s['b']}:{s['c']}:{s['a']}"+(f"-{s['z']}" if s['z']!=s['a'] else '') if s['b']==1 else f"Book 2 {secname(s['c'])} {s['a']}"+(f"-{s['z']}" if s['z']!=s['a'] else '')+(' '+s['prop'] if s['prop'] else ''))
     W=lambda s:', '.join(names[x][0] for x in s['who']) or 'nobody on the page'
     H={'fixed':'stated','order':'before/after only','span':'somewhere between','ruled':'ruled'}
-    st=lambda j:'ruling only' if not j['seen'] else 'PROPOSED' if all(s['prop'] for s in j['seen']) else 'Book 1' if j['seen'][0]['b']==1 else 'ratified shots'
+    def st(j):
+        if not j['seen']:return 'ruling only'
+        p={s['prop'] for s in j['seen']}
+        return 'Book 1' if j['seen'][0]['b']==1 else 'ratified shots' if '' in p else 'PROVISIONAL' if 'PROVISIONAL' in p else 'PROPOSED'
     n=collections.Counter((st(j),j['how']) for j in J)
     t=['# Every event in story order','','Read by when.py. How the code works: CONVENTIONS.md, "Story time". Written by build_book.py 2; do not edit by hand.','',
        'The slots give an order, not dates. "Stated" means a page or beat fixes where it falls. "Before/after only" means the page gives only the order. "Somewhere between" means it could fall anywhere between the two codes.','',
        '| From | Stated | Before/after only | Somewhere between | Ruled | All |','|---|---|---|---|---|---|']
-    for x in ('Book 1','ratified shots','PROPOSED','ruling only'):
+    for x in ('Book 1','ratified shots','PROVISIONAL','PROPOSED','ruling only'):
         t.append(f'| {x} | '+' | '.join(str(n[x,h] or '') for h in H)+f' | {sum(n[x,h] for h in H)} |')
     T0='';D=None
     days={(b,s):d for _,b,dd in raw for s,d in dd.items()};dn={s:d for (b,s),d in days.items()}
@@ -123,7 +126,7 @@ def series(path,evs,reg,code,CN,secname):
             T0=tl;D=None;t+=['',{'T0':'# T0: the same in all of Ahdia’s timelines','T5':'# T5: our timeline'}.get(tl,f'# {tl}: Ahdia’s timeline {tl[1]}, erased when she jumped')]
         if sl!=D:
             D=sl;t+=['',f"## {tl}.{sl}"+(f" {dn[sl][1]}" if sl in dn else '')]
-        t+=['',f"**{j['at']}** {j['title']} ({j['code']}; {H[j['how']]}{'; PROPOSED' if st(j)=='PROPOSED' else ''})"]
+        t+=['',f"**{j['at']}** {j['title']} ({j['code']}; {H[j['how']]}{'; '+st(j) if st(j)[:3]=='PRO' else ''})"]
         if j['why']:t.append(('- PAGES DISAGREE: '+re.sub(r'(^|, |; )x ',r'\1',j['why'])) if re.search(r'(^|[ ,;])x \d',j['why']) else '- Placed by: '+j['why'])
         if j['by']:t.append('- Rulings: '+', '.join(j['by']))
         if j['part']:t.append('- Part of it, off the page: '+', '.join(names[x][0] for x in j['part']))

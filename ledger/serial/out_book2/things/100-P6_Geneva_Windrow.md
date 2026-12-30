@@ -2,7 +2,53 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (56)
+## In the ratified shots (41)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P6.2.b00.200.001 | convention 2 | Fact | a public figure |  |
+| 100-P6.2.b00.210.001 | convention 2 | Looks | her face everywhere |  |
+| 100-P6.2.b00.610.001 | convention 6 | Used |  |  |
+| 100-P6.2.b00.220.001 | backstage scene 1 | Wears | shoes off |  |
+| 100-P6.2.b00.610.002 | backstage scene 1 | Used | crosses out a page | Geneva's printed speech |
+| 100-P6.2.b00.620.001 | backstage scene 1 | Knows | knows the knock |  |
+| 100-P6.2.b00.400.001 | backstage scene 2 | Speaks | calls her Harriet, asks about something private |  |
+| 100-P6.2.b00.500.001 | backstage scene 2 | Relationship | friends | Director Harriet Bourn |
+| 100-P6.2.b00.610.003 | backstage scene 2 | Used | hands her half | Geneva's vending-machine dinner |
+| 100-P6.2.b00.860.001 | backstage scene 2 | Makes a joke | hands her half the dinner | Banter and teasing |
+| 100-P6.2.b00.620.002 | backstage scene 3 | Knows | his name, his kid's name, the recital |  |
+| 100-P6.2.b00.800.001 | backstage scene 3 | Theme | he leaves taller | Worthy vs useful |
+| 100-P6.2.b00.400.002 | backstage scene 4 | Speaks | has never once stayed behind a podium |  |
+| 100-P6.2.b00.500.002 | backstage scene 4 | Relationship |  | Director Harriet Bourn |
+| 100-P6.2.b00.400.003 | backstage scene 5 | Speaks | after November nobody touches it |  |
+| 100-P6.2.b00.500.003 | backstage scene 5 | Relationship |  | Director Harriet Bourn |
+| 100-P6.2.b00.860.002 | backstage scene 5 | Makes a joke | a joke about how much Harriet worries | Banter and teasing |
+| 100-P6.2.b00.600.001 | backstage scene 6 | Acts | went to see Isaiah's mother |  |
+| 100-P6.2.b00.800.002 | backstage scene 6 | Theme | will say his name anyway | Ordinary people choosing to act |
+| 100-P6.2.b00.220.002 | backstage scene 7 | Wears | puts them on | Geneva's shoes |
+| 100-P6.2.b00.500.004 | backstage scene 7 | Relationship |  | Director Harriet Bourn |
+| 100-P6.2.b00.600.002 | backstage scene 7 | Acts | fixes her collar |  |
+| 100-P6.2.b00.600.003 | backstage scene 7 | Acts | goes on |  |
+| 100-P6.2.b00.600.004 | speech and shot 1 | Acts | walks out |  |
+| 100-P6.2.b00.600.005 | speech and shot 2 | Acts | steps out from behind the podium |  |
+| 100-P6.2.b00.400.004 | speech and shot 3 | Speaks | tells of the visit and says Isaiah's name |  |
+| 100-P6.2.b00.600.006 | speech and shot 4 | Acts | lets it run |  |
+| 100-P6.2.b00.400.005 | speech and shot 7 | Speaks | doesn't have the answer, says what she will do anyway |  |
+| 100-P6.2.b00.500.005 | speech and shot 7 | Relationship |  | Director Harriet Bourn |
+| 100-P6.2.b00.600.007 | speech and shot 7 | Acts | turns to Harriet, smiling |  |
+| 100-P6.2.b00.800.003 | speech and shot 7 | Theme | what she will do anyway | Ordinary people choosing to act |
+| 100-P6.2.b00.230.001 | speech and shot 8 | Body | shot, drops |  |
+| 100-P6.2.b00.230.002 | speech and shot 9 | Body | blood across the floor |  |
+| 100-P6.2.b00.230.003 | rewind 2 | Body | rises into her turn |  |
+| 100-P6.2.b00.400.006 | rewind 3 | Speaks | a sentence already said |  |
+| 100-P6.2.b00.500.006 | rewind 7 | Relationship |  | Director Harriet Bourn |
+| 100-P6.2.b00.600.008 | rewind 7 | Acts | looks for the voice, finds Harriet |  |
+| 100-P6.2.b00.230.004 | rewind 8 | Body | the same drop |  |
+| 100-P6.2.b00.230.005 | hall afterward 2 | Body | nothing left to shield |  |
+| 100-P6.2.b00.610.004 | hall afterward 5 | Used | seen from above |  |
+| 100-P6.2.b00.500.007 | hall afterward 6 | Relationship |  | Director Harriet Bourn |
+
+## Rulings (57)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -37,76 +83,36 @@ Beats and rulings, not finished pages.
 | 100-P6.2.r04.900.029 | B-0322 | Ruled | The convention does not have to be on the same night as the chapter 1 march. (Claude's assumption, to confirm: the treatment with Ryu moves to the convention day too, since the lift ties them together.) | Dr. Ryu Matsuda, The march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech |
 | 100-P6.2.r00.900.030 | B-0328, changed in part by B-0329 | Ruled | In the assassination chapter, Ahdia's part is just as important as Geneva getting killed. The killing itself is shown, not skipped. (Beats for move 6 revised and move 7 proposed in BEATS_FEAR_RESPONSE.md; how the rewind fails is unruled.) | Ahdia Bacchus, Geneva's assassination, Rewinding time |
 | 100-P6.2.r00.900.031 | B-0329 | Ruled | The assassination is completed with all four parts: the moment itself shown, the aftermath in the hall, something of the shooter's side without a face, and Ahdia's part. Beats proposed in BEATS_FEAR_RESPONSE.md, not ratified. | Ahdia Bacchus, Geneva's assassination, The shooter, no face shown, Who shot Geneva: the reader isn't told |
-| 100-P6.2.r00.900.032 | AR-0817, series | Ruled | Returns as Geneva to remake the world for her children, and fails with each utopia. | Bellatrix |
-| 100-P6.2.r00.900.033 | CF-0737, series | Ruled | A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27 | Ahdia Bacchus |
-| 100-P6.2.r00.900.034 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, THE POLICE, everything |
-| 100-P6.2.r00.900.035 | CF-0759, series | Ruled | Geneva Windrow is Bellatrix's second human avatar. | Bellatrix |
-| 100-P6.2.r00.900.036 | CF-0763, series | Ruled | The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder. | Diana (Ahdia Prime), Ahdia Bacchus |
-| 100-P6.2.r00.900.037 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, THE POLICE, everything |
-| 100-P6.2.r00.900.038 | MC-0014, series | Ruled | Geneva's shooting is not a given. It recurs because Faraz makes it happen each time. | Constants across timelines, Faraz Bacchus |
-| 100-P6.2.r00.900.039 | PW-0008, series | Ruled | Can take a new human avatar (Geneva). | Bellatrix, Human avatars of the superior beings |
-| 100-P6.2.r00.900.040 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Ahdia Bacchus, Geneva's assassination |
-| 100-P6.2.r00.900.041 | HL-0010 | Ruled | Shot early in Book 2 and killed. |  |
-| 100-P6.2.r00.900.042 | TM-0001, series | Ruled | The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel. | Ahdia Bacchus, Event: First timeline: Geneva is killed and the world goes into chaos, Event: First timeline: Ahdia stumbles on time travel |
-| 100-P6.2.r00.900.043 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Bellatrix, Geneva's assassination |
-| 100-P6.2.r00.900.044 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Bellatrix, The Conclave, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
-| 100-P6.2.r00.900.045 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Bellatrix, Diana (Ahdia Prime), Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again |
-| 100-P6.2.r00.900.046 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Ahdia Bacchus, Diana (Ahdia Prime), Event: Ours: Diana lets Geneva die and stops Ahdia from going back |
-| 100-P6.2.r00.900.047 | TM-0012, series | Ruled | In every timeline it is Faraz, as Jericho, who has Geneva shot. | Faraz Bacchus, Dr. Jericho, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
-| 100-P6.2.r00.900.048 | K-0511, series | Ruled | CHR-AHDIA-PRIME: does-not-know. When Bellatrix reveals herself as Geneva in the last utopia, she holds back that she was Naima | Diana (Ahdia Prime), Bellatrix is Naima, Naima Bacchus, Bellatrix |
-| 100-P6.2.r00.900.049 | T-0647, series | Ruled | The utopias are Bellatrix's attempts, as Geneva, at a world for her children. | Utopia iterations, Bellatrix |
-| 100-P6.2.r00.900.050 | T-0659, series | Ruled | Geneva arrives on Earth after the recall. Joe: this 'invites philosophical musings about self and existence that we can keep in mind'. | Bellatrix returns as Geneva |
-| 100-P6.2.r00.900.051 | T-0660, series | Ruled | Her core: confusion, trauma and loss with no guidance. OPEN, asked by Joe: why would she want Diana to allow Geneva to be killed? | Bellatrix returns as Geneva, Diana (Ahdia Prime) |
-| 100-P6.2.r00.900.052 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Geneva's assassination, Bellatrix |
-| 100-P6.2.r00.900.053 | T-0677, series | Ruled | Geneva is a new avatar who arrives as a teenager. Why not Naima's body: TBD. | Bellatrix returns as Geneva, Naima Bacchus |
-| 100-P6.2.r00.900.054 | T-0694, series | Ruled | Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder). | Ahdia iterations, Ahdia Bacchus, The Hyper Seed |
-| 100-P6.2.r00.900.055 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Ahdia Bacchus, Bellatrix, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
-| 100-P6.2.r00.900.056 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva's assassination, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
+| 100-P6.2.r00.900.032 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
+| 100-P6.2.r00.900.033 | AR-0817, series | Ruled | Returns as Geneva to remake the world for her children, and fails with each utopia. | Bellatrix |
+| 100-P6.2.r00.900.034 | CF-0737, series | Ruled | A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27 | Ahdia Bacchus |
+| 100-P6.2.r00.900.035 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, THE POLICE, everything |
+| 100-P6.2.r00.900.036 | CF-0759, series | Ruled | Geneva Windrow is Bellatrix's second human avatar. | Bellatrix |
+| 100-P6.2.r00.900.037 | CF-0763, series | Ruled | The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder. | Diana (Ahdia Prime), Ahdia Bacchus |
+| 100-P6.2.r00.900.038 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, THE POLICE, everything |
+| 100-P6.2.r00.900.039 | MC-0014, series | Ruled | Geneva's shooting is not a given. It recurs because Faraz makes it happen each time. | Constants across timelines, Faraz Bacchus |
+| 100-P6.2.r00.900.040 | PW-0008, series | Ruled | Can take a new human avatar (Geneva). | Bellatrix, Human avatars of the superior beings |
+| 100-P6.2.r00.900.041 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Ahdia Bacchus, Geneva's assassination |
+| 100-P6.2.r00.900.042 | HL-0010 | Ruled | Shot early in Book 2 and killed. |  |
+| 100-P6.2.r00.900.043 | TM-0001, series | Ruled | The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel. | Ahdia Bacchus, Event: First timeline: Geneva is killed and the world goes into chaos, Event: First timeline: Ahdia stumbles on time travel |
+| 100-P6.2.r00.900.044 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Bellatrix, Geneva's assassination |
+| 100-P6.2.r00.900.045 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Bellatrix, The Conclave, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 100-P6.2.r00.900.046 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Bellatrix, Diana (Ahdia Prime), Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again |
+| 100-P6.2.r00.900.047 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Ahdia Bacchus, Diana (Ahdia Prime), Event: Ours: Diana lets Geneva die and stops Ahdia from going back |
+| 100-P6.2.r00.900.048 | TM-0012, series | Ruled | In every timeline it is Faraz, as Jericho, who has Geneva shot. | Faraz Bacchus, Dr. Jericho, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
+| 100-P6.2.r00.900.049 | K-0511, series | Ruled | CHR-AHDIA-PRIME: does-not-know. When Bellatrix reveals herself as Geneva in the last utopia, she holds back that she was Naima | Diana (Ahdia Prime), Bellatrix is Naima, Naima Bacchus, Bellatrix |
+| 100-P6.2.r00.900.050 | T-0647, series | Ruled | The utopias are Bellatrix's attempts, as Geneva, at a world for her children. | Utopia iterations, Bellatrix |
+| 100-P6.2.r00.900.051 | T-0659, series | Ruled | Geneva arrives on Earth after the recall. Joe: this 'invites philosophical musings about self and existence that we can keep in mind'. | Bellatrix returns as Geneva |
+| 100-P6.2.r00.900.052 | T-0660, series | Ruled | Her core: confusion, trauma and loss with no guidance. OPEN, asked by Joe: why would she want Diana to allow Geneva to be killed? | Bellatrix returns as Geneva, Diana (Ahdia Prime) |
+| 100-P6.2.r00.900.053 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Geneva's assassination, Bellatrix |
+| 100-P6.2.r00.900.054 | T-0677, series | Ruled | Geneva is a new avatar who arrives as a teenager. Why not Naima's body: TBD. | Bellatrix returns as Geneva, Naima Bacchus |
+| 100-P6.2.r00.900.055 | T-0694, series | Ruled | Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder). | Ahdia iterations, Ahdia Bacchus, The Hyper Seed |
+| 100-P6.2.r00.900.056 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Ahdia Bacchus, Bellatrix, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 100-P6.2.r00.900.057 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva's assassination, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 
-## PROPOSED beats, not ratified, not in any total (43)
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-P6.2.p00.200.001 | PROPOSED convention 2 | Fact | a public figure |  |
-| 100-P6.2.p00.210.001 | PROPOSED convention 2 | Looks | her face everywhere |  |
-| 100-P6.2.p00.610.001 | PROPOSED convention 6 | Used |  |  |
-| 100-P6.2.p00.220.001 | PROPOSED backstage scene 1 | Wears | shoes off |  |
-| 100-P6.2.p00.610.002 | PROPOSED backstage scene 1 | Used | crosses out a page | Geneva's printed speech |
-| 100-P6.2.p00.620.001 | PROPOSED backstage scene 1 | Knows | knows the knock |  |
-| 100-P6.2.p00.400.001 | PROPOSED backstage scene 2 | Speaks | calls her Harriet, asks about something private |  |
-| 100-P6.2.p00.500.001 | PROPOSED backstage scene 2 | Relationship | friends | Director Harriet Bourn |
-| 100-P6.2.p00.610.003 | PROPOSED backstage scene 2 | Used | hands her half | Geneva's vending-machine dinner |
-| 100-P6.2.p00.860.001 | PROPOSED backstage scene 2 | Makes a joke | hands her half the dinner | Banter and teasing |
-| 100-P6.2.p00.620.002 | PROPOSED backstage scene 3 | Knows | his name, his kid's name, the recital |  |
-| 100-P6.2.p00.800.001 | PROPOSED backstage scene 3 | Theme | he leaves taller | Worthy vs useful |
-| 100-P6.2.p00.400.002 | PROPOSED backstage scene 4 | Speaks | has never once stayed behind a podium |  |
-| 100-P6.2.p00.500.002 | PROPOSED backstage scene 4 | Relationship |  | Director Harriet Bourn |
-| 100-P6.2.p00.400.003 | PROPOSED backstage scene 5 | Speaks | after November nobody touches it |  |
-| 100-P6.2.p00.500.003 | PROPOSED backstage scene 5 | Relationship |  | Director Harriet Bourn |
-| 100-P6.2.p00.860.002 | PROPOSED backstage scene 5 | Makes a joke | a joke about how much Harriet worries | Banter and teasing |
-| 100-P6.2.p00.600.001 | PROPOSED backstage scene 6 | Acts | went to see Isaiah's mother |  |
-| 100-P6.2.p00.800.002 | PROPOSED backstage scene 6 | Theme | will say his name anyway | Ordinary people choosing to act |
-| 100-P6.2.p00.220.002 | PROPOSED backstage scene 7 | Wears | puts them on | Geneva's shoes |
-| 100-P6.2.p00.500.004 | PROPOSED backstage scene 7 | Relationship |  | Director Harriet Bourn |
-| 100-P6.2.p00.600.002 | PROPOSED backstage scene 7 | Acts | fixes her collar |  |
-| 100-P6.2.p00.600.003 | PROPOSED backstage scene 7 | Acts | goes on |  |
-| 100-P6.2.p00.600.004 | PROPOSED speech and shot 1 | Acts | walks out |  |
-| 100-P6.2.p00.600.005 | PROPOSED speech and shot 2 | Acts | steps out from behind the podium |  |
-| 100-P6.2.p00.400.004 | PROPOSED speech and shot 3 | Speaks | tells of the visit and says Isaiah's name |  |
-| 100-P6.2.p00.600.006 | PROPOSED speech and shot 4 | Acts | lets it run |  |
-| 100-P6.2.p00.400.005 | PROPOSED speech and shot 7 | Speaks | doesn't have the answer, says what she will do anyway |  |
-| 100-P6.2.p00.500.005 | PROPOSED speech and shot 7 | Relationship |  | Director Harriet Bourn |
-| 100-P6.2.p00.600.007 | PROPOSED speech and shot 7 | Acts | turns to Harriet, smiling |  |
-| 100-P6.2.p00.800.003 | PROPOSED speech and shot 7 | Theme | what she will do anyway | Ordinary people choosing to act |
-| 100-P6.2.p00.230.001 | PROPOSED speech and shot 8 | Body | shot, drops |  |
-| 100-P6.2.p00.230.002 | PROPOSED speech and shot 9 | Body | blood across the floor |  |
-| 100-P6.2.p00.230.003 | PROPOSED rewind 2 | Body | rises into her turn |  |
-| 100-P6.2.p00.400.006 | PROPOSED rewind 3 | Speaks | a sentence already said |  |
-| 100-P6.2.p00.500.006 | PROPOSED rewind 7 | Relationship |  | Director Harriet Bourn |
-| 100-P6.2.p00.600.008 | PROPOSED rewind 7 | Acts | looks for the voice, finds Harriet |  |
-| 100-P6.2.p00.230.004 | PROPOSED rewind 8 | Body | the same drop |  |
-| 100-P6.2.p00.230.005 | PROPOSED hall afterward 2 | Body | nothing left to shield |  |
-| 100-P6.2.p00.610.004 | PROPOSED hall afterward 5 | Used | seen from above |  |
-| 100-P6.2.p00.500.007 | PROPOSED hall afterward 6 | Relationship |  | Director Harriet Bourn |
-| 100-P6.2.p00.610.005 | PROPOSED move 8 4 | Used | the candidate |  |
-| 100-P6.2.p00.610.006 | PROPOSED move 9 3 | Used |  |  |
+| 100-P6.2.v00.610.001 | PROVISIONAL move 8 4 | Used | the candidate |  |
+| 100-P6.2.v00.610.002 | PROVISIONAL move 9 3 | Used |  |  |

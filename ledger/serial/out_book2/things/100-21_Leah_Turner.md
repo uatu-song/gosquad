@@ -2,7 +2,39 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (20)
+## In the ratified shots (27)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-21.2.b03.220.001 | debate 3 | Wears | red, the one who dropped from too high, a holding place | The suit stripes, one colour per member |
+| 100-21.2.b03.610.001 | debate 3 | Used | unlaces them hopping | Leah's boots with derby laces |
+| 100-21.2.b03.610.002 | debate 3 | Used | under one arm | Leah's skating pads |
+| 100-21.2.b03.860.001 | debate 3 | Makes a joke | Leah is hopping, unlacing boots as she goes | Physical comedy |
+| 100-21.2.b03.230.001 | debate 6 | Body | wrist checked |  |
+| 100-21.2.b03.200.001 | debate 7 | Fact | stays here on Ahdia's invitation |  |
+| 100-21.2.b03.400.001 | debate 7 | Speaks | wants both of them to be right |  |
+| 100-21.2.b03.500.001 | debate 7 | Relationship | in the middle | Ben Bukowski, Tess Whitford |
+| 100-21.2.b03.500.002 | debate 7 | Relationship | living there | Ahdia Bacchus |
+| 100-21.2.b03.600.001 | debate 7 | Acts | feeds everybody |  |
+| 100-21.2.b03.800.001 | debate 7 | Theme | wants both of them to be right | Both/and |
+| 100-21.2.b03.500.003 | debate 11 | Relationship |  | Victor Hernandez |
+| 100-21.2.b03.600.002 | debate 11 | Acts | is the one who goes |  |
+| 100-21.2.b03.610.003 | debate 11 | Used | face down three times, then it rings | Leah's phone |
+| 100-21.2.b00.220.002 | station 1 | Wears | laces still on | Leah's boots with derby laces |
+| 100-21.2.b00.610.004 | station 1 | Used | counts out small bills | Leah's bail money in singles |
+| 100-21.2.b00.500.004 | station 2 | Relationship |  | Victor Hernandez |
+| 100-21.2.b00.200.002 | station 3 | Fact | she was not closest |  |
+| 100-21.2.b00.400.002 | station 3 | Speaks | makes it an errand |  |
+| 100-21.2.b00.500.005 | station 3 | Relationship |  | Victor Hernandez |
+| 100-21.2.b00.800.002 | station 3 | Theme | makes it an errand | Avoidance vs action |
+| 100-21.2.b00.400.003 | station 5 | Speaks | wants to talk about the fight |  |
+| 100-21.2.b00.500.006 | station 5 | Relationship |  | Victor Hernandez |
+| 100-21.2.b00.500.007 | station 6 | Relationship |  | Victor Hernandez |
+| 100-21.2.b00.600.003 | station 6 | Acts | lets him, for one block |  |
+| 100-21.2.b00.610.005 | station 6 | Used |  | Leah's keys |
+| 100-21.2.b00.800.003 | station 6 | Theme | then she needs it for her keys | Avoidance vs action |
+
+## Rulings (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -26,37 +58,11 @@ Beats and rulings, not finished pages.
 | 100-21.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding |
 | 100-21.2.r00.900.019 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Victor Hernandez, Ben Bukowski, Victor and Leah, The police station (desk, lobby, interview room, steps), Leah bails Victor out of holding |
 | 100-21.2.r00.900.020 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ruth Carter, Ben Bukowski, The suit stripes, one colour per member |
+| 100-21.2.r00.900.021 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
 
-## PROPOSED beats, not ratified, not in any total (29)
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-21.2.p03.220.001 | PROPOSED debate 3 | Wears | red, a holding place | The suit stripes, one colour per member |
-| 100-21.2.p03.610.001 | PROPOSED debate 3 | Used | unlaces them hopping | Leah's boots with derby laces |
-| 100-21.2.p03.610.002 | PROPOSED debate 3 | Used | under one arm | Leah's skating pads |
-| 100-21.2.p03.860.001 | PROPOSED debate 3 | Makes a joke | Leah is hopping, unlacing boots as she goes | Physical comedy |
-| 100-21.2.p03.230.001 | PROPOSED debate 6 | Body | wrist checked |  |
-| 100-21.2.p03.200.001 | PROPOSED debate 7 | Fact | stays here on Ahdia's invitation |  |
-| 100-21.2.p03.400.001 | PROPOSED debate 7 | Speaks | wants both of them to be right |  |
-| 100-21.2.p03.500.001 | PROPOSED debate 7 | Relationship | in the middle | Ben Bukowski, Tess Whitford |
-| 100-21.2.p03.500.002 | PROPOSED debate 7 | Relationship | living there | Ahdia Bacchus |
-| 100-21.2.p03.600.001 | PROPOSED debate 7 | Acts | feeds everybody |  |
-| 100-21.2.p03.800.001 | PROPOSED debate 7 | Theme | wants both of them to be right | Both/and |
-| 100-21.2.p03.500.003 | PROPOSED debate 11 | Relationship |  | Victor Hernandez |
-| 100-21.2.p03.600.002 | PROPOSED debate 11 | Acts | is the one who goes |  |
-| 100-21.2.p03.610.003 | PROPOSED debate 11 | Used | face down three times, then it rings | Leah's phone |
-| 100-21.2.p00.220.002 | PROPOSED station 1 | Wears | laces still on | Leah's boots with derby laces |
-| 100-21.2.p00.610.004 | PROPOSED station 1 | Used | counts out small bills | Leah's bail money in singles |
-| 100-21.2.p00.500.004 | PROPOSED station 2 | Relationship |  | Victor Hernandez |
-| 100-21.2.p00.200.002 | PROPOSED station 3 | Fact | she was not closest |  |
-| 100-21.2.p00.400.002 | PROPOSED station 3 | Speaks | makes it an errand |  |
-| 100-21.2.p00.500.005 | PROPOSED station 3 | Relationship |  | Victor Hernandez |
-| 100-21.2.p00.800.002 | PROPOSED station 3 | Theme | makes it an errand | Avoidance vs action |
-| 100-21.2.p00.400.003 | PROPOSED station 5 | Speaks | wants to talk about the fight |  |
-| 100-21.2.p00.500.006 | PROPOSED station 5 | Relationship |  | Victor Hernandez |
-| 100-21.2.p00.500.007 | PROPOSED station 6 | Relationship |  | Victor Hernandez |
-| 100-21.2.p00.600.003 | PROPOSED station 6 | Acts | lets him, for one block |  |
-| 100-21.2.p00.610.005 | PROPOSED station 6 | Used |  | Leah's keys |
-| 100-21.2.p00.800.003 | PROPOSED station 6 | Theme | then she needs it for her keys | Avoidance vs action |
-| 100-21.2.p00.600.004 | PROPOSED move 8 1 | Acts | opens, mutes the TV |  |
-| 100-21.2.p00.600.005 | PROPOSED move 8 4 | Acts | turns it off |  |
+| 100-21.2.v00.600.001 | PROVISIONAL move 8 1 | Acts | opens, mutes the TV |  |
+| 100-21.2.v00.600.002 | PROVISIONAL move 8 4 | Acts | turns it off |  |

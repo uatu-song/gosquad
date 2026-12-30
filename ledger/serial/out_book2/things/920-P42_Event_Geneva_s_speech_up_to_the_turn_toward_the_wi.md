@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P42.2.p00.650.001 | PROPOSED speech and shot 1 | Occurs | 1 to 7 | Geneva Windrow, The convention crowd, Ben Bukowski, Dr. Ryu Matsuda, Ahdia Bacchus, Director Harriet Bourn |
+| 920-P42.2.b00.650.001 | speech and shot 1 | Occurs | 1 to 7 | Geneva Windrow, The convention crowd, Ben Bukowski, Dr. Ryu Matsuda, Ahdia Bacchus, Director Harriet Bourn |

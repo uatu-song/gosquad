@@ -2,9 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (2)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P35.2.p04.650.001 | PROPOSED treatment 10 | Occurs |  | Ahdia Bacchus, Dr. Ryu Matsuda |
-| 920-P35.2.p00.660.001 | PROPOSED convention 5 | Told of |  | Dr. Ryu Matsuda, Director Harriet Bourn |
+| 920-P35.2.b04.650.001 | treatment 10 | Occurs |  | Ahdia Bacchus, Dr. Ryu Matsuda |
+| 920-P35.2.b00.660.001 | convention 5 | Told of |  | Dr. Ryu Matsuda, Director Harriet Bourn |

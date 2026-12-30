@@ -2,9 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (2)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 420-8.2.p03.610.001 | PROPOSED debate 7 | Used |  | Ahdia's penthouse |
-| 420-8.2.p04.610.002 | PROPOSED treatment 3 | Used | the counter |  |
+| 420-8.2.b03.610.001 | debate 7 | Used |  | Ahdia's penthouse |
+| 420-8.2.b04.610.002 | treatment 3 | Used | the counter |  |

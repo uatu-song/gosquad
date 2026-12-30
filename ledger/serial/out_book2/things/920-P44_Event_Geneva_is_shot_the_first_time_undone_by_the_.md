@@ -2,10 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (3)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P44.2.p00.650.001 | PROPOSED speech and shot 8 | Occurs | 8 to 10 | Ahdia Bacchus |
-| 920-P44.2.p00.650.002 | PROPOSED rewind 1 | Occurs |  | Ahdia Bacchus |
-| 920-P44.2.p00.660.001 | PROPOSED move 8 6 | Told of |  | Dr. Ryu Matsuda, Ruth Carter |
+| 920-P44.2.b00.650.001 | speech and shot 8 | Occurs | 8 to 10 | Ahdia Bacchus |
+| 920-P44.2.b00.650.002 | rewind 1 | Occurs |  | Ahdia Bacchus |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 920-P44.2.v00.660.001 | PROVISIONAL move 8 6 | Told of |  | Dr. Ryu Matsuda, Ruth Carter |

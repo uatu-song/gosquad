@@ -2,10 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (3)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P48.2.p00.650.001 | PROPOSED hall afterward 1 | Occurs | 1 to 4 | The convention crowd, Ben Bukowski, The convention security lead, The guard put on the lighting rig |
-| 920-P48.2.p00.660.001 | PROPOSED move 8 8 | Told of |  | Ben Bukowski, The detective who questions Ben |
-| 920-P48.2.p00.660.002 | PROPOSED move 11 6 | Told of |  | Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez |
+| 920-P48.2.b00.650.001 | hall afterward 1 | Occurs | 1 to 4 | The convention crowd, Ben Bukowski, The convention security lead, The guard put on the lighting rig |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 920-P48.2.v00.660.001 | PROVISIONAL move 8 8 | Told of |  | Ben Bukowski, The detective who questions Ben |
+| 920-P48.2.v00.660.002 | PROVISIONAL move 11 6 | Told of |  | Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez |

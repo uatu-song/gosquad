@@ -2,6 +2,15 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (4)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P28.2.b04.610.001 | treatment 8 | Used |  |  |
+| 710-P28.2.b04.610.002 | treatment 9 | Used |  |  |
+| 710-P28.2.b04.610.003 | treatment 10 | Used |  |  |
+| 710-P28.2.b00.610.004 | convention 5 | Used |  |  |
+
 ## Rulings (4)
 
 | Code | Source | Concept | What | With |
@@ -10,12 +19,3 @@ Beats and rulings, not finished pages.
 | 710-P28.2.r04.900.002 | B-0317 | Ruled | It takes a few hours for the CR-7 to do its job. So afterward Ryu wants a ride, and that aligns with the convention time. | CR-7, Dr. Ryu Matsuda, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech |
 | 710-P28.2.r04.900.003 | B-0319 | Ruled | Ahdia stole CADENS gear at the end of Book 1 to use. She thinks they'll nab her or something if she goes to HQ, even though Bourn knows about it and let it happen. This is why she refuses Ryu a lift to HQ. | Ahdia Bacchus, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, Ahdia took CADENS gear at the end of Book 1 |
 | 710-P28.2.r04.900.004 | B-0321 | Ruled | To ease the contrivance of Ryu asking for a ride: (a) the exchange is the two of them flirting; (b) maybe he first calls Howitzer or Greyhound (NPCs), who give a reason they can't extract him anytime soon but say he can head to the convention for extraction with Overseer. It is more official than just 'can I get a ride?' | Dr. Ryu Matsuda, Ahdia Bacchus, Director Harriet Bourn, CADENS operatives by codename, The Overseer is Bourn, Ahdia and Ryu's crush, The convention and Geneva's speech |
-
-## PROPOSED beats, not ratified, not in any total (4)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 710-P28.2.p04.610.001 | PROPOSED treatment 8 | Used |  |  |
-| 710-P28.2.p04.610.002 | PROPOSED treatment 9 | Used |  |  |
-| 710-P28.2.p04.610.003 | PROPOSED treatment 10 | Used |  |  |
-| 710-P28.2.p00.610.004 | PROPOSED convention 5 | Used |  |  |

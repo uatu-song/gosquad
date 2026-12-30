@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 190-P5.2.p00.600.001 | PROPOSED backstage scene 6 | Acts | begged her not to |  |
+| 190-P5.2.b00.600.001 | backstage scene 6 | Acts | begged her not to |  |

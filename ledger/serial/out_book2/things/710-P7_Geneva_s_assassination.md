@@ -2,6 +2,28 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (17)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P7.2.b00.630.001 | convention 2 | Setup planted | more ways in than the plan has |  |
+| 710-P7.2.b00.630.002 | convention 3 | Setup planted | he tells her where the room is weak |  |
+| 710-P7.2.b00.630.003 | backstage scene 4 | Setup planted | more ways in than the plan covers |  |
+| 710-P7.2.b00.630.004 | speech and shot 2 | Setup planted | out from behind the podium |  |
+| 710-P7.2.b00.630.005 | speech and shot 6 | Setup planted | the guard on the weak spot |  |
+| 710-P7.2.b00.610.001 | speech and shot 8 | Used | shown in full |  |
+| 710-P7.2.b00.610.002 | speech and shot 9 | Used |  |  |
+| 710-P7.2.b00.610.003 | speech and shot 10 | Used |  |  |
+| 710-P7.2.b00.610.004 | rewind 1 | Used |  |  |
+| 710-P7.2.b00.610.005 | rewind 2 | Used | undone |  |
+| 710-P7.2.b00.610.006 | rewind 6 | Used |  |  |
+| 710-P7.2.b00.610.007 | rewind 8 | Used | the second time |  |
+| 710-P7.2.b00.610.008 | hall afterward 2 | Used |  |  |
+| 710-P7.2.b00.610.009 | hall afterward 3 | Used |  |  |
+| 710-P7.2.b00.610.010 | hall afterward 4 | Used |  |  |
+| 710-P7.2.b00.610.011 | hall afterward 5 | Used |  |  |
+| 710-P7.2.b00.610.012 | hall afterward 6 | Used |  |  |
+
 ## Rulings (30)
 
 | Code | Source | Concept | What | With |
@@ -37,25 +59,8 @@ Beats and rulings, not finished pages.
 | 710-P7.2.r00.900.029 | T-0695, series | Ruled | Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant. | Ahdia Bacchus, The Hyper Seed |
 | 710-P7.2.r00.900.030 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 
-## PROPOSED beats, not ratified, not in any total (18)
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P7.2.p00.630.001 | PROPOSED convention 2 | Setup planted | more ways in than the plan has |  |
-| 710-P7.2.p00.630.002 | PROPOSED convention 3 | Setup planted | he tells her where the room is weak |  |
-| 710-P7.2.p00.630.003 | PROPOSED backstage scene 4 | Setup planted | more ways in than the plan covers |  |
-| 710-P7.2.p00.630.004 | PROPOSED speech and shot 2 | Setup planted | out from behind the podium |  |
-| 710-P7.2.p00.630.005 | PROPOSED speech and shot 6 | Setup planted | the guard on the weak spot |  |
-| 710-P7.2.p00.610.001 | PROPOSED speech and shot 8 | Used | shown in full |  |
-| 710-P7.2.p00.610.002 | PROPOSED speech and shot 9 | Used |  |  |
-| 710-P7.2.p00.610.003 | PROPOSED speech and shot 10 | Used |  |  |
-| 710-P7.2.p00.610.004 | PROPOSED rewind 1 | Used |  |  |
-| 710-P7.2.p00.610.005 | PROPOSED rewind 2 | Used | undone |  |
-| 710-P7.2.p00.610.006 | PROPOSED rewind 6 | Used |  |  |
-| 710-P7.2.p00.610.007 | PROPOSED rewind 8 | Used | the second time |  |
-| 710-P7.2.p00.610.008 | PROPOSED hall afterward 2 | Used |  |  |
-| 710-P7.2.p00.610.009 | PROPOSED hall afterward 3 | Used |  |  |
-| 710-P7.2.p00.610.010 | PROPOSED hall afterward 4 | Used |  |  |
-| 710-P7.2.p00.610.011 | PROPOSED hall afterward 5 | Used |  |  |
-| 710-P7.2.p00.610.012 | PROPOSED hall afterward 6 | Used |  |  |
-| 710-P7.2.p00.610.013 | PROPOSED move 8 1 | Used | on TV |  |
+| 710-P7.2.v00.610.001 | PROVISIONAL move 8 1 | Used | on TV |  |

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (22)
+## In the ratified shots (31)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,13 +13,16 @@ Beats and rulings, not finished pages.
 | 510-1.2.b02.600.001 | shot 2.3 | Acts | attack the police line |  |
 | 510-1.2.b02.800.001 | shot 2.3 | Theme | the shot holds on it | Institutions fail the people they serve |
 | 510-1.2.b02.800.002 | shot 2.3 | Theme | fight | Fear response: fight, flight or freeze as fuel |
+| 510-1.2.b02.220.001 | shot 2.4 | Wears | a blur of black with one stripe colour, which member is not set (chapter's colours note) | The squad's battle suits, The suit stripes, one colour per member |
 | 510-1.2.b02.300.002 | shot 2.4 | Uses ability | drops from far too high | Ben's super-jump (by Ahdia and FAERIS) |
 | 510-1.2.b02.320.001 | shot 2.4 | Parkour move | drops from far too high | Drop |
 | 510-1.2.b02.800.003 | shot 2.4 | Theme | the drop from far too high | Secrets and their cost |
+| 510-1.2.b02.220.002 | shot 2.5 | Wears | a second stripe colour, which member is not set (chapter's colours note) | The squad's battle suits, The suit stripes, one colour per member |
 | 510-1.2.b02.300.003 | shot 2.5 | Uses ability | arrives at a speed nobody runs | Leah's speed charge (by Ahdia and FAERIS) |
 | 510-1.2.b02.320.002 | shot 2.5 | Parkour move | arrives at a speed nobody runs | Sprint or running line |
 | 510-1.2.b02.600.002 | shot 2.5 | Acts | battle cry |  |
 | 510-1.2.b02.800.004 | shot 2.5 | Theme | the speed nobody runs | Secrets and their cost |
+| 510-1.2.b02.220.003 | shot 2.6 | Wears | a third stripe colour, which member is not set (chapter's colours note) | The squad's battle suits, The suit stripes, one colour per member |
 | 510-1.2.b02.300.004 | shot 2.6 | Uses ability | one kick, perfect form | Hand to hand fighting |
 | 510-1.2.b02.330.002 | shot 2.6 | Hand-to-hand move | One kick, perfect form | Kick |
 | 510-1.2.b02.800.005 | shot 2.6 | Theme | the kick | Secrets and their cost |
@@ -28,6 +31,12 @@ Beats and rulings, not finished pages.
 | 510-1.2.b02.800.006 | shot 2.9 | Theme | no credit taken | Ordinary people choosing to act |
 | 510-1.2.b03.600.005 | shot 3.3 | Acts | wait across the gap |  |
 | 510-1.2.b03.800.007 | shot 3.3 | Theme | nobody calls to her | You don't have to fix things for others |
+| 510-1.2.b03.600.006 | debate 1 | Acts | argue mid-sentence |  |
+| 510-1.2.b03.610.002 | debate 1 | Used | two landings, a beat apart |  |
+| 510-1.2.b03.500.002 | debate 8 | Relationship | talked about like equipment | Ahdia Bacchus |
+| 510-1.2.b03.600.007 | debate 11 | Acts | talk at once about bail |  |
+| 510-1.2.b03.620.001 | debate 12 | Knows | nobody sees her go |  |
+| 510-1.2.b00.610.003 | convention 4 | Used |  |  |
 
 ## Rulings (61)
 
@@ -79,7 +88,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.044 | B-0229 | Ruled | Super strength is not part of the squad's act in Book 2; in particular, no hand closing on and crushing a gun barrel. Victor's power is shown another way (Book 1 21:179 has him call it momentum based). | Ahdia caused the squad's "powers", Victor Hernandez |
 | 510-1.2.r02.900.045 | B-0230 | Ruled | Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103). | Korede Owolowo, The marchers, Korede's phone and stream, The million views |
 | 510-1.2.r02.900.046 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | "No better place, no better time", THE POLICE, everything, The kettle and the pile, The million views |
-| 510-1.2.r04.900.047 | B-0240 | Ruled | The phrase 'ingenue of an illusionist troupe' (Ahdia's new life with the squad) is to be used as a line of dialogue in the chapter 4 scene. | Ahdia Bacchus |
+| 510-1.2.r04.900.047 | B-0240 | Ruled | The phrase 'ingenue of an illusionist troupe' (Ahdia's new life with the squad) is to be used as a line of dialogue in the chapter 4 scene. | Ahdia Bacchus, The "ingenue of an illusionist troupe" line |
 | 510-1.2.r03.900.048 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding |
 | 510-1.2.r03.900.049 | B-0293 | Ruled | In the squad's debate after the ch3 flashback, the dialogue talks about Ahdia's powers: exposition, but under the duress of political disagreement and infighting. Ahdia is involved in the conversation, trying to keep things light while hiding deep pain under the surface (her brother having died in Book 1). | Ahdia Bacchus, Time power, The squad's debate after the march, Ahdia hides how bad she is |
 | 510-1.2.r03.900.050 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, Tess Whitford, Ahdia's penthouse, The MCC, The squad's battle suits, Ahdia's room, The squad's debate after the march |
@@ -95,19 +104,13 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.060 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
 | 510-1.2.r00.900.061 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
-## PROPOSED beats, not ratified, not in any total (12)
+## Ratified PROVISIONALLY, expected to change, counted apart (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 510-1.2.p03.600.001 | PROPOSED debate 1 | Acts | argue mid-sentence |  |
-| 510-1.2.p03.610.001 | PROPOSED debate 1 | Used | two landings, a beat apart |  |
-| 510-1.2.p03.500.001 | PROPOSED debate 8 | Relationship | talked about like equipment | Ahdia Bacchus |
-| 510-1.2.p03.600.002 | PROPOSED debate 11 | Acts | talk at once about bail |  |
-| 510-1.2.p03.620.001 | PROPOSED debate 12 | Knows | nobody sees her go |  |
-| 510-1.2.p00.610.002 | PROPOSED convention 4 | Used |  |  |
-| 510-1.2.p00.310.001 | PROPOSED move 9 4 | Ability limit | nobody has a button |  |
-| 510-1.2.p00.600.003 | PROPOSED move 9 4 | Acts | together but for Ahdia |  |
-| 510-1.2.p00.600.004 | PROPOSED move 11 6 | Acts | don't look at Tess |  |
-| 510-1.2.p00.800.001 | PROPOSED move 11 6 | Theme | everyone works hard at not looking | Team and chosen family |
-| 510-1.2.p00.500.002 | PROPOSED move 11 7 | Relationship |  | Tess Whitford |
-| 510-1.2.p00.600.005 | PROPOSED move 11 7 | Acts | nobody does |  |
+| 510-1.2.v00.310.001 | PROVISIONAL move 9 4 | Ability limit | nobody has a button |  |
+| 510-1.2.v00.600.001 | PROVISIONAL move 9 4 | Acts | together but for Ahdia |  |
+| 510-1.2.v00.600.002 | PROVISIONAL move 11 6 | Acts | don't look at Tess |  |
+| 510-1.2.v00.800.001 | PROVISIONAL move 11 6 | Theme | everyone works hard at not looking | Team and chosen family |
+| 510-1.2.v00.500.001 | PROVISIONAL move 11 7 | Relationship |  | Tess Whitford |
+| 510-1.2.v00.600.003 | PROVISIONAL move 11 7 | Acts | nobody does |  |

@@ -2,11 +2,28 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 840-1.2.b01.650.001 | shot 1.1 | Occurs | Korede Owolowo: lines 1 to 11; "Korede, close" | Korede Owolowo |
 | 840-1.2.b02.650.002 | shot 2.1 | Occurs | Korede Owolowo: lines 1 to 10; "Seen from Korede" | Korede Owolowo |
 | 840-1.2.b03.650.003 | shot 3.1 | Occurs | Tess Whitford: lines 1 to 10; Tess's memory | Tess Whitford |
-| 840-1.2.b00.650.004 | tearing 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 10; outside any one person | Narrator outside any one person, or moving between people |
+| 840-1.2.b03.650.004 | debate 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 12; third person omniscient (B-0326); Ahdia is seen from outside | Narrator outside any one person, or moving between people |
+| 840-1.2.b04.650.005 | treatment 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 10; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.006 | station 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 6; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.007 | convention 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 6; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.008 | backstage scene 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 8; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.009 | speech and shot 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 10; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.010 | rewind 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 9; third person omniscient (B-0326); told from outside her head | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.011 | hall afterward 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 9; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.012 | tearing 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 10; outside any one person | Narrator outside any one person, or moving between people |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (4)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 840-1.2.v00.650.001 | PROVISIONAL move 8 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 8; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.v00.650.002 | PROVISIONAL move 9 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.v00.650.003 | PROVISIONAL move 10 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.v00.650.004 | PROVISIONAL move 11 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |

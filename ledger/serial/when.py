@@ -7,7 +7,7 @@
   when.py event WORDS|920-14          one event: when it happens, who was there, who was told and when
   when.py order [T5.1500 [T5.1520]]   events in story order
 Seen = on the page while it happens. Told = present when someone says it aloud or the footage plays. Neither proves belief or understanding.
-"No page shows it" is not proof of ignorance. People hidden, unconscious or frozen are left out by hand in timeline/*.txt. PROPOSED beats are labelled.
+"No page shows it" is not proof of ignorance. People hidden, unconscious or frozen are left out by hand in timeline/*.txt. PROPOSED and PROVISIONAL beats are labelled.
 Rows from KNOWLEDGE.jsonl (who learns, suspects, believes wrongly) are added, sorted by the same story time."""
 import json,os,re,sys
 H=os.path.dirname(os.path.abspath(__file__));D=json.load(open(H+'/out_timeline/EVENTS.json'));EV=D['events'];NM=D['names']
@@ -45,7 +45,7 @@ def person(w):
     if len(g)!=1:sys.exit(f'{w}: '+(', '.join(c+' '+NM[c][0] for c in g) or 'nobody of that name saw or heard any event'))
     return g[0]
 pl=lambda b,c,a,z:f'{b}:{c}:{a}'+(f'-{z}' if z!=a else '')
-P=lambda s:' PROPOSED' if s['prop'] else ''
+P=lambda s:' '+s['prop'] if s['prop'] else ''
 def who(w,x,about):
     p=person(w);N=Now(x);print(f"{NM[p][0]} as of {x} = {N.t}"+(f" ({N.e['title']})" if N.e else ''))
     if N.e and N.b==1:

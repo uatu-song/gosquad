@@ -2,7 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (33)
+## In the ratified shots (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-23.2.b03.200.001 | debate 9 | Fact | should be dead, on TV |  |
+| 100-23.2.b03.500.001 | debate 9 | Relationship | in bed with him | Chief John Whitford |
+| 100-23.2.b03.800.001 | debate 9 | Theme | now he's doing morning shows | Impunity of the powerful |
+
+## Rulings (34)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -30,25 +38,23 @@ Beats and rulings, not finished pages.
 | 100-23.2.r03.900.022 | B-0297, changed in part by B-0303 | Ruled | In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?' | Ben Bukowski, Tess Whitford, Ahdia Bacchus, The black hole and what escapes it, THE POLICE, everything, The squad's debate after the march, The Book 1 recap joke |
 | 100-23.2.r03.900.023 | B-0303, changed in part by B-0305 | Ruled | The Book 1 recap joke in the debate (Kain, the black hole) needs punching up; lean heavily into the meta. Options offered by Claude, none chosen yet. | The black hole and what escapes it, The squad's debate after the march, The Book 1 recap joke |
 | 100-23.2.r00.900.024 | B-0310 | Ruled | The tearing happens before the book's events (it is the prologue). It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. This replaces the working reading that the tearing itself happens after Geneva's death; the rest of that ruling (Geneva was Bellatrix's avatar; she then backs Kain) stands. | Eidolon, Bellatrix, Geneva Windrow, Geneva's assassination, The tearing: Eidolon's origin |
-| 100-23.2.r00.900.025 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
-| 100-23.2.r00.900.026 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
-| 100-23.2.r00.900.027 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
-| 100-23.2.r00.900.028 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
-| 100-23.2.r00.900.029 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
-| 100-23.2.r00.900.030 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
-| 100-23.2.r00.900.031 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
-| 100-23.2.r00.900.032 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
-| 100-23.2.r00.900.033 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
+| 100-23.2.r00.900.025 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
+| 100-23.2.r00.900.026 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
+| 100-23.2.r00.900.027 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
+| 100-23.2.r00.900.028 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
+| 100-23.2.r00.900.029 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
+| 100-23.2.r00.900.030 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
+| 100-23.2.r00.900.031 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
+| 100-23.2.r00.900.032 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
+| 100-23.2.r00.900.033 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
+| 100-23.2.r00.900.034 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
 
-## PROPOSED beats, not ratified, not in any total (8)
+## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-23.2.p03.200.001 | PROPOSED debate 9 | Fact | should be dead, on TV |  |
-| 100-23.2.p03.500.001 | PROPOSED debate 9 | Relationship | in bed with him | Chief John Whitford |
-| 100-23.2.p03.800.001 | PROPOSED debate 9 | Theme | now he's doing morning shows | Impunity of the powerful |
-| 100-23.2.p00.400.001 | PROPOSED move 9 3 | Speaks | the dead woman's name twice |  |
-| 100-23.2.p00.600.001 | PROPOSED move 9 3 | Acts | announces, no party behind him |  |
-| 100-23.2.p00.800.002 | PROPOSED move 9 3 | Theme | should be dead, asks for their vote | Impunity of the powerful |
-| 100-23.2.p00.400.002 | PROPOSED move 10 6 | Speaks | praises the chief by first name |  |
-| 100-23.2.p00.500.002 | PROPOSED move 10 6 | Relationship | first name | Chief John Whitford |
+| 100-23.2.v00.400.001 | PROVISIONAL move 9 3 | Speaks | the dead woman's name twice |  |
+| 100-23.2.v00.600.001 | PROVISIONAL move 9 3 | Acts | announces, no party behind him |  |
+| 100-23.2.v00.800.001 | PROVISIONAL move 9 3 | Theme | should be dead, asks for their vote | Impunity of the powerful |
+| 100-23.2.v00.400.002 | PROVISIONAL move 10 6 | Speaks | praises the chief by first name |  |
+| 100-23.2.v00.500.001 | PROVISIONAL move 10 6 | Relationship | first name | Chief John Whitford |

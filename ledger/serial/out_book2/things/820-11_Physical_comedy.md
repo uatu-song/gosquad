@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 820-11.2.p03.650.001 | PROPOSED debate 3 | Occurs | Leah is hopping, unlacing boots as she goes | Leah Turner |
+| 820-11.2.b03.650.001 | debate 3 | Occurs | Leah is hopping, unlacing boots as she goes | Leah Turner |

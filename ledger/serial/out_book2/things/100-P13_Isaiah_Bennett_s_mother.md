@@ -2,9 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (2)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-P13.2.p00.610.001 | PROPOSED backstage scene 6 | Used |  |  |
-| 100-P13.2.p00.610.002 | PROPOSED speech and shot 3 | Used |  |  |
+| 100-P13.2.b00.610.001 | backstage scene 6 | Used |  |  |
+| 100-P13.2.b00.610.002 | speech and shot 3 | Used |  |  |

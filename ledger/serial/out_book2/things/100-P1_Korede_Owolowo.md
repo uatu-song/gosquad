@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (31)
+## In the ratified shots (34)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -37,6 +37,9 @@ Beats and rulings, not finished pages.
 | 100-P1.2.b02.610.002 | shot 2.10 | Used | checks his stream | Korede's phone and stream |
 | 100-P1.2.b02.800.009 | shot 2.10 | Theme | a million views | Hope and what sustains it |
 | 100-P1.2.b02.800.010 | shot 2.10 | Theme | the whole thing went out on his stream | Surveillance and being watched |
+| 100-P1.2.b03.610.003 | debate 5 | Used | at the bottom of the pile |  |
+| 100-P1.2.b03.800.011 | debate 5 | Theme | how many people were watching the pile | Surveillance and being watched |
+| 100-P1.2.b03.610.004 | debate 7 | Used | the kid mattered |  |
 
 ## Rulings (34)
 
@@ -76,11 +79,3 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r02.900.032 | B-0344 | Ruled | In the opening protest scene Korede sees a blur of black battle suit striped with a colour (blue, red, green, etc.), one per member. When the suits come off on the roof in the debate, each suit's stripe colour matches, so the reader connects each person to the puncher, the jumper or the rusher from the kettle. Which colour belongs to whom, and which member is which, is not set. | The kettle and the pile, The squad's debate after the march, The suit stripes, one colour per member |
 | 100-P1.2.r00.900.033 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
 | 100-P1.2.r00.900.034 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-P1.2.p03.610.001 | PROPOSED debate 5 | Used | at the bottom of the pile |  |
-| 100-P1.2.p03.800.001 | PROPOSED debate 5 | Theme | how many people were watching the pile | Surveillance and being watched |
-| 100-P1.2.p03.610.002 | PROPOSED debate 7 | Used | the kid mattered |  |

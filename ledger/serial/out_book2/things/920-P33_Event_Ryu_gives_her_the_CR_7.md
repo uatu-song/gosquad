@@ -2,9 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (2)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P33.2.p04.650.001 | PROPOSED treatment 2 | Occurs | 2 to 6 | Dr. Ryu Matsuda, Ahdia Bacchus |
-| 920-P33.2.p00.660.001 | PROPOSED move 8 5 | Told of | 5 to 6 | Dr. Ryu Matsuda, Ruth Carter |
+| 920-P33.2.b04.650.001 | treatment 2 | Occurs | 2 to 6 | Dr. Ryu Matsuda, Ahdia Bacchus |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 920-P33.2.v00.660.001 | PROVISIONAL move 8 5 | Told of | 5 to 6 | Dr. Ryu Matsuda, Ruth Carter |

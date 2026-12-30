@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 350-132.2.p00.610.001 | PROPOSED move 9 3 | Used |  |  |
+| 350-132.2.v00.610.001 | PROVISIONAL move 9 3 | Used |  |  |

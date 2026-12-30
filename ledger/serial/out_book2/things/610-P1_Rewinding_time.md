@@ -2,6 +2,14 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 610-P1.2.b00.610.001 | rewind 2 | Used |  |  |
+| 610-P1.2.b00.610.002 | rewind 3 | Used |  |  |
+| 610-P1.2.b00.610.003 | rewind 8 | Used | undone |  |
+
 ## Rulings (3)
 
 | Code | Source | Concept | What | With |
@@ -10,11 +18,8 @@ Beats and rulings, not finished pages.
 | 610-P1.2.r00.900.002 | B-0180 | Ruled | Her rewinding time is what readers may take as the thing that took its toll on her. The rewind is limited by her life-force drain, which drains regardless of turning time back; a paradox that fascinates Ryu. | Ahdia Bacchus, Time power, Dr. Ryu Matsuda, Ahdia drains whether or not she turns time back |
 | 610-P1.2.r00.900.003 | B-0328, changed in part by B-0329 | Ruled | In the assassination chapter, Ahdia's part is just as important as Geneva getting killed. The killing itself is shown, not skipped. (Beats for move 6 revised and move 7 proposed in BEATS_FEAR_RESPONSE.md; how the rewind fails is unruled.) | Ahdia Bacchus, Geneva Windrow, Geneva's assassination |
 
-## PROPOSED beats, not ratified, not in any total (4)
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 610-P1.2.p00.610.001 | PROPOSED rewind 2 | Used |  |  |
-| 610-P1.2.p00.610.002 | PROPOSED rewind 3 | Used |  |  |
-| 610-P1.2.p00.610.003 | PROPOSED rewind 8 | Used | undone |  |
-| 610-P1.2.p00.610.004 | PROPOSED move 8 6 | Used |  |  |
+| 610-P1.2.v00.610.001 | PROVISIONAL move 8 6 | Used |  |  |

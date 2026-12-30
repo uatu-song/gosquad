@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P39.2.p00.650.001 | PROPOSED convention 5 | Occurs | 5 to 6 | Dr. Ryu Matsuda, Ben Bukowski, Director Harriet Bourn |
+| 920-P39.2.b00.650.001 | convention 5 | Occurs | 5 to 6 | Dr. Ryu Matsuda, Ben Bukowski, Director Harriet Bourn |

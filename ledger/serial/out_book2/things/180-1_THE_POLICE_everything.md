@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,6 +11,14 @@ Beats and rulings, not finished pages.
 | 180-1.2.b02.120.003 | shot 2.3 | In this class |  | The riot police at the march, Regular police officers |
 | 180-1.2.b02.120.004 | shot 2.4 | In this class |  | The riot police at the march, Regular police officers |
 | 180-1.2.b02.120.005 | shot 2.6 | In this class |  | The riot cop kicked half a block, Riot shields, Regular police officers |
+| 180-1.2.b03.120.006 | debate 2 | In this class |  | Riot shields, Riot batons, The riot police at the march, Regular police officers |
+| 180-1.2.b03.120.007 | debate 4 | In this class |  | The riot police at the march, Regular police officers |
+| 180-1.2.b03.120.008 | debate 5 | In this class |  | The riot police at the march, Regular police officers |
+| 180-1.2.b03.120.009 | debate 6 | In this class |  | Officer Webb, Regular police officers |
+| 180-1.2.b03.120.010 | debate 7 | In this class |  | Caledonia Police (CCPD) |
+| 180-1.2.b03.120.011 | debate 8 | In this class |  | The riot police at the march, Regular police officers |
+| 180-1.2.b03.120.012 | debate 9 | In this class |  | Chief John Whitford, Whitford is on Kain's payroll |
+| 180-1.2.b03.120.013 | debate 11 | In this class |  | Caledonia Police (CCPD) |
 
 ## Rulings (37)
 
@@ -54,18 +62,10 @@ Beats and rulings, not finished pages.
 | 180-1.2.r00.900.036 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
 | 180-1.2.r00.900.037 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
 
-## PROPOSED beats, not ratified, not in any total (11)
+## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 180-1.2.p03.120.001 | PROPOSED debate 2 | In this class |  | Riot shields, Riot batons, The riot police at the march, Regular police officers |
-| 180-1.2.p03.120.002 | PROPOSED debate 4 | In this class |  | The riot police at the march, Regular police officers |
-| 180-1.2.p03.120.003 | PROPOSED debate 5 | In this class |  | The riot police at the march, Regular police officers |
-| 180-1.2.p03.120.004 | PROPOSED debate 6 | In this class |  | Officer Webb, Regular police officers |
-| 180-1.2.p03.120.005 | PROPOSED debate 7 | In this class |  | Caledonia Police (CCPD) |
-| 180-1.2.p03.120.006 | PROPOSED debate 8 | In this class |  | The riot police at the march, Regular police officers |
-| 180-1.2.p03.120.007 | PROPOSED debate 9 | In this class |  | Chief John Whitford, Whitford is on Kain's payroll |
-| 180-1.2.p03.120.008 | PROPOSED debate 11 | In this class |  | Caledonia Police (CCPD) |
-| 180-1.2.p00.120.009 | PROPOSED move 10 6 | In this class |  | Chief John Whitford, Caledonia Police (CCPD), Whitford is on Kain's payroll |
-| 180-1.2.p00.120.010 | PROPOSED move 10 7 | In this class |  | Chief John Whitford |
-| 180-1.2.p00.120.011 | PROPOSED move 11 7 | In this class |  | Chief John Whitford |
+| 180-1.2.v00.120.001 | PROVISIONAL move 10 6 | In this class |  | Chief John Whitford, Caledonia Police (CCPD), Whitford is on Kain's payroll |
+| 180-1.2.v00.120.002 | PROVISIONAL move 10 7 | In this class |  | Chief John Whitford |
+| 180-1.2.v00.120.003 | PROVISIONAL move 11 7 | In this class |  | Chief John Whitford |

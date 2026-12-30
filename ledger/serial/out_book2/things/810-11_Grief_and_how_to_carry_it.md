@@ -2,12 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-11.2.b03.800.001 | shot 3.1 | Theme | the whole chapter, Firas alive | Firas Bacchus |
-| 810-11.2.b00.800.002 | tearing 8 | Theme | strains after what it lost | Eidolon |
+| 810-11.2.b04.800.002 | treatment 1 | Theme | his death comes back before she reaches for her phone | Ahdia Bacchus |
+| 810-11.2.b00.800.003 | rewind 9 | Theme | stopped halfway | Ahdia Bacchus |
+| 810-11.2.b00.800.004 | hall afterward 6 | Theme | picks up the page | Director Harriet Bourn |
+| 810-11.2.b00.800.005 | tearing 8 | Theme | strains after what it lost | Eidolon |
 
 ## Rulings (4)
 
@@ -18,12 +21,9 @@ Beats and rulings, not finished pages.
 | 810-11.2.r00.900.003 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Firas Bacchus, Exile Island |
 | 810-11.2.r00.900.004 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Firas Bacchus |
 
-## PROPOSED beats, not ratified, not in any total (5)
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 810-11.2.p04.800.001 | PROPOSED treatment 1 | Theme | his death comes back before she reaches for her phone | Ahdia Bacchus |
-| 810-11.2.p00.800.002 | PROPOSED rewind 9 | Theme | stopped halfway | Ahdia Bacchus |
-| 810-11.2.p00.800.003 | PROPOSED hall afterward 6 | Theme | picks up the page | Director Harriet Bourn |
-| 810-11.2.p00.800.004 | PROPOSED move 9 5 | Theme | what comes out is one of his | Ruth Carter |
-| 810-11.2.p00.800.005 | PROPOSED move 10 2 | Theme | keeps the page in a sleeve | Director Harriet Bourn |
+| 810-11.2.v00.800.001 | PROVISIONAL move 9 5 | Theme | what comes out is one of his | Ruth Carter |
+| 810-11.2.v00.800.002 | PROVISIONAL move 10 2 | Theme | keeps the page in a sleeve | Director Harriet Bourn |

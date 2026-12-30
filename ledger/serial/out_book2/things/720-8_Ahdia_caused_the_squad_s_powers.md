@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,6 +10,9 @@ Beats and rulings, not finished pages.
 | 720-8.2.b02.610.002 | shot 2.4 | Used |  |  |
 | 720-8.2.b02.610.003 | shot 2.5 | Used |  |  |
 | 720-8.2.b02.610.004 | shot 2.6 | Used |  |  |
+| 720-8.2.b03.610.005 | debate 1 | Used |  |  |
+| 720-8.2.b03.610.006 | debate 4 | Used |  |  |
+| 720-8.2.b03.610.007 | debate 8 | Used |  |  |
 
 ## Rulings (6)
 
@@ -22,11 +25,8 @@ Beats and rulings, not finished pages.
 | 720-8.2.r00.900.005 | B-0229 | Ruled | Super strength is not part of the squad's act in Book 2; in particular, no hand closing on and crushing a gun barrel. Victor's power is shown another way (Book 1 21:179 has him call it momentum based). | The Go Squad, Victor Hernandez |
 | 720-8.2.r00.900.006 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Victor Hernandez, Crimson Sable's rebar staff |
 
-## PROPOSED beats, not ratified, not in any total (4)
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-8.2.p03.610.001 | PROPOSED debate 1 | Used |  |  |
-| 720-8.2.p03.610.002 | PROPOSED debate 4 | Used |  |  |
-| 720-8.2.p03.610.003 | PROPOSED debate 8 | Used |  |  |
-| 720-8.2.p00.610.004 | PROPOSED move 8 7 | Used |  |  |
+| 720-8.2.v00.610.001 | PROVISIONAL move 8 7 | Used |  |  |

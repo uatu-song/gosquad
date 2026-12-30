@@ -2,6 +2,13 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 440-P1.2.b03.610.001 | debate 1 | Used | a horseshoe of monitors |  |
+| 440-P1.2.b03.610.002 | debate 8 | Used | the board |  |
+
 ## Rulings (12)
 
 | Code | Source | Concept | What | With |
@@ -18,10 +25,3 @@ Beats and rulings, not finished pages.
 | 440-P1.2.r00.900.010 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia's penthouse, Ahdia Bacchus |
 | 440-P1.2.r00.900.011 | I-0320 | Ruled | Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse. | Ahdia's penthouse |
 | 440-P1.2.r00.900.012 | T-0604 | Ruled | She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 440-P1.2.p03.610.001 | PROPOSED debate 1 | Used | a horseshoe of monitors |  |
-| 440-P1.2.p03.610.002 | PROPOSED debate 8 | Used | the board |  |

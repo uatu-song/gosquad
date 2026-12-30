@@ -2,6 +2,14 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 610-5.2.b03.300.001 | debate 1 | Uses ability | the rest land with her | Ahdia Bacchus, FAERIS drone (the unit that tracks Ahdia) |
+| 610-5.2.b04.300.002 | treatment 10 | Uses ability | they are simply there | Ahdia Bacchus |
+| 610-5.2.b00.310.001 | hall afterward 8 | Ability limit | she can't take them anywhere |  |
+
 ## Rulings (7)
 
 | Code | Source | Concept | What | With |
@@ -13,11 +21,3 @@ Beats and rulings, not finished pages.
 | 610-5.2.r00.900.005 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | CADENS, FAERIS, Dr. Ryu Matsuda |
 | 610-5.2.r00.900.006 | PW-0001, series | Ruled | She does not teleport herself. FAERIS moves her. | Ahdia Bacchus, FAERIS |
 | 610-5.2.r00.900.007 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Tess Whitford, FAERIS |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 610-5.2.p03.300.001 | PROPOSED debate 1 | Uses ability | the rest land with her | Ahdia Bacchus, FAERIS drone (the unit that tracks Ahdia) |
-| 610-5.2.p04.300.002 | PROPOSED treatment 10 | Uses ability | they are simply there | Ahdia Bacchus |
-| 610-5.2.p00.310.001 | PROPOSED hall afterward 8 | Ability limit | she can't take them anywhere |  |

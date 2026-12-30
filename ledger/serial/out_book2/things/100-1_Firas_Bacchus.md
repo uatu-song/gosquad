@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (11)
+## In the ratified shots (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,6 +17,8 @@ Beats and rulings, not finished pages.
 | 100-1.2.b03.600.002 | shot 3.6 | Acts | laughs and jumps back |  |
 | 100-1.2.b03.800.003 | shot 3.6 | Theme | leaves her to it | You don't have to fix things for others |
 | 100-1.2.b03.860.001 | shot 3.6 | Makes a joke | He laughs, agrees | Banter and teasing |
+| 100-1.2.b04.400.003 | treatment 1 | Speaks | "Oh hey, I knew you were in there somewhere." |  |
+| 100-1.2.b04.500.002 | treatment 1 | Relationship |  | Ahdia Bacchus |
 
 ## Rulings (17)
 
@@ -40,10 +42,8 @@ Beats and rulings, not finished pages.
 | 100-1.2.r00.900.016 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
 | 100-1.2.r00.900.017 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
 
-## PROPOSED beats, not ratified, not in any total (3)
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-1.2.p04.400.001 | PROPOSED treatment 1 | Speaks | "Oh hey, I knew you were in there somewhere." |  |
-| 100-1.2.p04.500.001 | PROPOSED treatment 1 | Relationship |  | Ahdia Bacchus |
-| 100-1.2.p00.610.001 | PROPOSED move 9 5 | Used |  |  |
+| 100-1.2.v00.610.001 | PROVISIONAL move 9 5 | Used |  |  |

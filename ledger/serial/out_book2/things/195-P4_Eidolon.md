@@ -2,10 +2,11 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
+| 195-P4.2.b00.630.001 | hall afterward 1 | Setup planted | nothing helping it along yet |  |
 | 195-P4.2.b00.600.001 | tearing 8 | Acts | strains after the others |  |
 | 195-P4.2.b00.800.001 | tearing 8 | Theme | strains after what it lost | Grief and how to carry it |
 | 195-P4.2.b00.500.001 | tearing 9 | Relationship | keeper and kept | Bellatrix |
@@ -41,10 +42,9 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.023 | B-0310 | Ruled | The tearing happens before the book's events (it is the prologue). It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. This replaces the working reading that the tearing itself happens after Geneva's death; the rest of that ruling (Geneva was Bellatrix's avatar; she then backs Kain) stands. | Bellatrix, Harding Kain, Geneva Windrow, Geneva's assassination, The tearing: Eidolon's origin |
 | 195-P4.2.r00.900.024 | B-0311 | Ruled | Both stand: the brief poetic prologue (under a page), and the ten-shot tearing chapter used right after Geneva is shot, as the full telling (shots 1-8 what already happened, 9-10 the deployment). To be massaged into place when the book gets there. This reverses 'replace' from B-0309. | Bellatrix, Geneva Windrow, Geneva's assassination, The tearing: Eidolon's origin |
 
-## PROPOSED beats, not ratified, not in any total (3)
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 195-P4.2.p00.630.001 | PROPOSED hall afterward 1 | Setup planted | nothing helping it along yet |  |
-| 195-P4.2.p00.610.001 | PROPOSED move 8 2 | Used | effect only, not shown |  |
-| 195-P4.2.p00.610.002 | PROPOSED move 8 3 | Used | effect only, not shown |  |
+| 195-P4.2.v00.610.001 | PROVISIONAL move 8 2 | Used | effect only, not shown |  |
+| 195-P4.2.v00.610.002 | PROVISIONAL move 8 3 | Used | effect only, not shown |  |

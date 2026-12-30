@@ -2,7 +2,51 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (17)
+## In the ratified shots (39)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-55.2.b04.600.001 | treatment 7 | Acts | wants her looked after |  |
+| 100-55.2.b04.610.001 | treatment 8 | Used | at the convention center |  |
+| 100-55.2.b04.620.001 | treatment 9 | Knows | knows about the gear and let it happen |  |
+| 100-55.2.b00.400.001 | convention 3 | Speaks | asks what he sees |  |
+| 100-55.2.b00.500.001 | convention 3 | Relationship |  | Ben Bukowski |
+| 100-55.2.b00.600.002 | convention 3 | Acts | beside him before he notices |  |
+| 100-55.2.b00.600.003 | convention 3 | Acts | got him the job |  |
+| 100-55.2.b00.400.002 | convention 4 | Speaks | says it is a paycheck |  |
+| 100-55.2.b00.500.002 | convention 4 | Relationship |  | Ben Bukowski |
+| 100-55.2.b00.860.001 | convention 4 | Makes a joke | She says it is a paycheck | Deadpan and dry wit |
+| 100-55.2.b00.500.003 | convention 5 | Relationship |  | Dr. Ryu Matsuda |
+| 100-55.2.b00.620.002 | convention 5 | Knows | knows exactly whose |  |
+| 100-55.2.b00.600.004 | convention 6 | Acts | checks the time and leaves them |  |
+| 100-55.2.b00.400.003 | backstage scene 2 | Speaks | answers |  |
+| 100-55.2.b00.500.004 | backstage scene 2 | Relationship | friends | Geneva Windrow |
+| 100-55.2.b00.600.005 | backstage scene 2 | Acts | comes in as the Director |  |
+| 100-55.2.b00.600.006 | backstage scene 3 | Acts | watches and says nothing |  |
+| 100-55.2.b00.400.004 | backstage scene 4 | Speaks | asks her to stay behind the podium |  |
+| 100-55.2.b00.500.005 | backstage scene 4 | Relationship | she trusts him | Ben Bukowski |
+| 100-55.2.b00.500.006 | backstage scene 4 | Relationship |  | Geneva Windrow |
+| 100-55.2.b00.500.007 | backstage scene 5 | Relationship |  | Geneva Windrow |
+| 100-55.2.b00.200.001 | backstage scene 7 | Fact | never lets anyone near her |  |
+| 100-55.2.b00.500.008 | backstage scene 7 | Relationship |  | Geneva Windrow |
+| 100-55.2.b00.600.007 | backstage scene 8 | Acts | the Director again, walks fast to the wings |  |
+| 100-55.2.b00.610.002 | backstage scene 8 | Used |  | The crossed-out page Bourn keeps |
+| 100-55.2.b00.610.003 | speech and shot 1 | Used |  | The crossed-out page Bourn keeps |
+| 100-55.2.b00.610.004 | speech and shot 1 | Used | in the wings |  |
+| 100-55.2.b00.240.001 | speech and shot 2 | Mind | closes her eyes |  |
+| 100-55.2.b00.500.009 | speech and shot 7 | Relationship |  | Geneva Windrow |
+| 100-55.2.b00.500.010 | rewind 7 | Relationship |  | Geneva Windrow |
+| 100-55.2.b00.500.011 | hall afterward 6 | Relationship |  | Geneva Windrow |
+| 100-55.2.b00.600.008 | hall afterward 6 | Acts | both hands on her friend |  |
+| 100-55.2.b00.610.005 | hall afterward 6 | Used | inside her jacket | The crossed-out page Bourn keeps |
+| 100-55.2.b00.800.001 | hall afterward 6 | Theme | picks up the page | Grief and how to carry it |
+| 100-55.2.b00.400.005 | hall afterward 7 | Speaks | gives the next order to Ben |  |
+| 100-55.2.b00.500.012 | hall afterward 7 | Relationship | she trusts him | Ben Bukowski |
+| 100-55.2.b00.600.009 | hall afterward 7 | Acts | the Director again |  |
+| 100-55.2.b00.620.003 | hall afterward 7 | Knows | doesn't trust her own people |  |
+| 100-55.2.b00.800.002 | hall afterward 7 | Theme | one face at a time | Secrets and their cost |
+
+## Rulings (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,56 +66,18 @@ Beats and rulings, not finished pages.
 | 100-55.2.r00.900.014 | B-0320 | Ruled | Geneva is a public figure. By the time she takes the stage to give her speech, the book has already had a Geneva-Bourn interaction that moves the needle (makes the reader care). That interaction comes before the speech. | Geneva Windrow, The convention and Geneva's speech, Geneva and Bourn's scene before the speech |
 | 100-55.2.r04.900.015 | B-0321 | Ruled | To ease the contrivance of Ryu asking for a ride: (a) the exchange is the two of them flirting; (b) maybe he first calls Howitzer or Greyhound (NPCs), who give a reason they can't extract him anytime soon but say he can head to the convention for extraction with Overseer. It is more official than just 'can I get a ride?' | Dr. Ryu Matsuda, Ahdia Bacchus, CADENS operatives by codename, The Overseer is Bourn, Ahdia and Ryu's crush, Ryu asks Ahdia for a lift, The convention and Geneva's speech |
 | 100-55.2.r04.900.016 | B-0323 | Ruled | Ryu smuggling the treatment out of CADENS is dropped (maybe overdoing it). Overseer would want Ahdia taken care of, because she tried recruiting her and is trying to attract her with honey. It is like a badly kept secret, and it could set up the SecDef calling Bourn out for it, saying a single injection costs taxpayers hundreds of thousands of dollars. | Dr. Ryu Matsuda, Ahdia Bacchus, CR-7, CADENS, The Overseer is Bourn, The Secretary of Defense, Ahdia's CR-7 treatment with Ryu, Bourn has Ahdia looked after with CR-7, a badly kept secret |
-| 100-55.2.r00.900.017 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
+| 100-55.2.r00.900.017 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
+| 100-55.2.r00.900.018 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
 
-## PROPOSED beats, not ratified, not in any total (47)
+## Ratified PROVISIONALLY, expected to change, counted apart (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-55.2.p04.600.001 | PROPOSED treatment 7 | Acts | wants her looked after |  |
-| 100-55.2.p04.610.001 | PROPOSED treatment 8 | Used | at the convention center |  |
-| 100-55.2.p04.620.001 | PROPOSED treatment 9 | Knows | knows about the gear and let it happen |  |
-| 100-55.2.p00.400.001 | PROPOSED convention 3 | Speaks | asks what he sees |  |
-| 100-55.2.p00.500.001 | PROPOSED convention 3 | Relationship |  | Ben Bukowski |
-| 100-55.2.p00.600.002 | PROPOSED convention 3 | Acts | beside him before he notices |  |
-| 100-55.2.p00.600.003 | PROPOSED convention 3 | Acts | got him the job |  |
-| 100-55.2.p00.400.002 | PROPOSED convention 4 | Speaks | says it is a paycheck |  |
-| 100-55.2.p00.500.002 | PROPOSED convention 4 | Relationship |  | Ben Bukowski |
-| 100-55.2.p00.860.001 | PROPOSED convention 4 | Makes a joke | She says it is a paycheck | Deadpan and dry wit |
-| 100-55.2.p00.500.003 | PROPOSED convention 5 | Relationship |  | Dr. Ryu Matsuda |
-| 100-55.2.p00.620.002 | PROPOSED convention 5 | Knows | knows exactly whose |  |
-| 100-55.2.p00.600.004 | PROPOSED convention 6 | Acts | checks the time and leaves them |  |
-| 100-55.2.p00.400.003 | PROPOSED backstage scene 2 | Speaks | answers |  |
-| 100-55.2.p00.500.004 | PROPOSED backstage scene 2 | Relationship | friends | Geneva Windrow |
-| 100-55.2.p00.600.005 | PROPOSED backstage scene 2 | Acts | comes in as the Director |  |
-| 100-55.2.p00.600.006 | PROPOSED backstage scene 3 | Acts | watches and says nothing |  |
-| 100-55.2.p00.400.004 | PROPOSED backstage scene 4 | Speaks | asks her to stay behind the podium |  |
-| 100-55.2.p00.500.005 | PROPOSED backstage scene 4 | Relationship | she trusts him | Ben Bukowski |
-| 100-55.2.p00.500.006 | PROPOSED backstage scene 4 | Relationship |  | Geneva Windrow |
-| 100-55.2.p00.500.007 | PROPOSED backstage scene 5 | Relationship |  | Geneva Windrow |
-| 100-55.2.p00.200.001 | PROPOSED backstage scene 7 | Fact | never lets anyone near her |  |
-| 100-55.2.p00.500.008 | PROPOSED backstage scene 7 | Relationship |  | Geneva Windrow |
-| 100-55.2.p00.600.007 | PROPOSED backstage scene 8 | Acts | the Director again, walks fast to the wings |  |
-| 100-55.2.p00.610.002 | PROPOSED backstage scene 8 | Used |  | The crossed-out page Bourn keeps |
-| 100-55.2.p00.610.003 | PROPOSED speech and shot 1 | Used |  | The crossed-out page Bourn keeps |
-| 100-55.2.p00.610.004 | PROPOSED speech and shot 1 | Used | in the wings |  |
-| 100-55.2.p00.240.001 | PROPOSED speech and shot 2 | Mind | closes her eyes |  |
-| 100-55.2.p00.500.009 | PROPOSED speech and shot 7 | Relationship |  | Geneva Windrow |
-| 100-55.2.p00.500.010 | PROPOSED rewind 7 | Relationship |  | Geneva Windrow |
-| 100-55.2.p00.500.011 | PROPOSED hall afterward 6 | Relationship |  | Geneva Windrow |
-| 100-55.2.p00.600.008 | PROPOSED hall afterward 6 | Acts | both hands on her friend |  |
-| 100-55.2.p00.610.005 | PROPOSED hall afterward 6 | Used | inside her jacket | The crossed-out page Bourn keeps |
-| 100-55.2.p00.800.001 | PROPOSED hall afterward 6 | Theme | picks up the page | Grief and how to carry it |
-| 100-55.2.p00.400.005 | PROPOSED hall afterward 7 | Speaks | gives the next order to Ben |  |
-| 100-55.2.p00.500.012 | PROPOSED hall afterward 7 | Relationship | she trusts him | Ben Bukowski |
-| 100-55.2.p00.600.009 | PROPOSED hall afterward 7 | Acts | the Director again |  |
-| 100-55.2.p00.620.003 | PROPOSED hall afterward 7 | Knows | doesn't trust her own people |  |
-| 100-55.2.p00.800.002 | PROPOSED hall afterward 7 | Theme | one face at a time | Secrets and their cost |
-| 100-55.2.p00.610.006 | PROPOSED move 9 7 | Used | back channel |  |
-| 100-55.2.p00.600.010 | PROPOSED move 10 2 | Acts | does not sit behind the desk |  |
-| 100-55.2.p00.800.003 | PROPOSED move 10 2 | Theme | keeps the page in a sleeve | Grief and how to carry it |
-| 100-55.2.p00.400.006 | PROPOSED move 10 3 | Speaks | asks Ruth to look for whoever did it |  |
-| 100-55.2.p00.500.013 | PROPOSED move 10 3 | Relationship |  | Ruth Carter |
-| 100-55.2.p00.800.004 | PROPOSED move 10 3 | Theme | cannot ask her own floor | Secrets and their cost |
-| 100-55.2.p00.400.007 | PROPOSED move 10 4 | Speaks | doesn't know |  |
-| 100-55.2.p00.500.014 | PROPOSED move 10 5 | Relationship |  | Ruth Carter |
+| 100-55.2.v00.610.001 | PROVISIONAL move 9 7 | Used | back channel |  |
+| 100-55.2.v00.600.001 | PROVISIONAL move 10 2 | Acts | does not sit behind the desk |  |
+| 100-55.2.v00.800.001 | PROVISIONAL move 10 2 | Theme | keeps the page in a sleeve | Grief and how to carry it |
+| 100-55.2.v00.400.001 | PROVISIONAL move 10 3 | Speaks | asks Ruth to look for whoever did it |  |
+| 100-55.2.v00.500.001 | PROVISIONAL move 10 3 | Relationship |  | Ruth Carter |
+| 100-55.2.v00.800.002 | PROVISIONAL move 10 3 | Theme | cannot ask her own floor | Secrets and their cost |
+| 100-55.2.v00.400.002 | PROVISIONAL move 10 4 | Speaks | doesn't know |  |
+| 100-55.2.v00.500.002 | PROVISIONAL move 10 5 | Relationship |  | Ruth Carter |

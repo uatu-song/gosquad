@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 810-17.2.p03.800.001 | PROPOSED debate 7 | Theme | wants both of them to be right | Leah Turner |
+| 810-17.2.b03.800.001 | debate 7 | Theme | wants both of them to be right | Leah Turner |

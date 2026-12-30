@@ -2,7 +2,24 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (8)
+## In the ratified shots (12)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P8.2.b04.610.001 | treatment 8 | Used |  |  |
+| 710-P8.2.b04.610.002 | treatment 10 | Used |  |  |
+| 710-P8.2.b00.610.003 | convention 1 | Used |  |  |
+| 710-P8.2.b00.610.004 | convention 2 | Used |  |  |
+| 710-P8.2.b00.610.005 | convention 6 | Used |  |  |
+| 710-P8.2.b00.610.006 | backstage scene 6 | Used | the speech |  |
+| 710-P8.2.b00.610.007 | speech and shot 1 | Used |  |  |
+| 710-P8.2.b00.610.008 | speech and shot 2 | Used |  |  |
+| 710-P8.2.b00.610.009 | speech and shot 3 | Used |  |  |
+| 710-P8.2.b00.610.010 | speech and shot 4 | Used |  |  |
+| 710-P8.2.b00.610.011 | speech and shot 5 | Used |  |  |
+| 710-P8.2.b00.610.012 | speech and shot 7 | Used |  |  |
+
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,20 +31,4 @@ Beats and rulings, not finished pages.
 | 710-P8.2.r00.900.006 | B-0320 | Ruled | Geneva is a public figure. By the time she takes the stage to give her speech, the book has already had a Geneva-Bourn interaction that moves the needle (makes the reader care). That interaction comes before the speech. | Geneva Windrow, Director Harriet Bourn, Geneva and Bourn's scene before the speech |
 | 710-P8.2.r04.900.007 | B-0321 | Ruled | To ease the contrivance of Ryu asking for a ride: (a) the exchange is the two of them flirting; (b) maybe he first calls Howitzer or Greyhound (NPCs), who give a reason they can't extract him anytime soon but say he can head to the convention for extraction with Overseer. It is more official than just 'can I get a ride?' | Dr. Ryu Matsuda, Ahdia Bacchus, Director Harriet Bourn, CADENS operatives by codename, The Overseer is Bourn, Ahdia and Ryu's crush, Ryu asks Ahdia for a lift |
 | 710-P8.2.r04.900.008 | B-0322 | Ruled | The convention does not have to be on the same night as the chapter 1 march. (Claude's assumption, to confirm: the treatment with Ryu moves to the convention day too, since the lift ties them together.) | Geneva Windrow, Dr. Ryu Matsuda, The march, Ahdia's CR-7 treatment with Ryu |
-
-## PROPOSED beats, not ratified, not in any total (12)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 710-P8.2.p04.610.001 | PROPOSED treatment 8 | Used |  |  |
-| 710-P8.2.p04.610.002 | PROPOSED treatment 10 | Used |  |  |
-| 710-P8.2.p00.610.003 | PROPOSED convention 1 | Used |  |  |
-| 710-P8.2.p00.610.004 | PROPOSED convention 2 | Used |  |  |
-| 710-P8.2.p00.610.005 | PROPOSED convention 6 | Used |  |  |
-| 710-P8.2.p00.610.006 | PROPOSED backstage scene 6 | Used | the speech |  |
-| 710-P8.2.p00.610.007 | PROPOSED speech and shot 1 | Used |  |  |
-| 710-P8.2.p00.610.008 | PROPOSED speech and shot 2 | Used |  |  |
-| 710-P8.2.p00.610.009 | PROPOSED speech and shot 3 | Used |  |  |
-| 710-P8.2.p00.610.010 | PROPOSED speech and shot 4 | Used |  |  |
-| 710-P8.2.p00.610.011 | PROPOSED speech and shot 5 | Used |  |  |
-| 710-P8.2.p00.610.012 | PROPOSED speech and shot 7 | Used |  |  |
+| 710-P8.2.r00.900.009 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |

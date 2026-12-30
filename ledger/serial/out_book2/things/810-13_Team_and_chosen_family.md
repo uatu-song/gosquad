@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 810-13.2.p00.800.001 | PROPOSED move 11 6 | Theme | everyone works hard at not looking | The Go Squad |
+| 810-13.2.v00.800.001 | PROVISIONAL move 11 6 | Theme | everyone works hard at not looking | The Go Squad |

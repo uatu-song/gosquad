@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (26)
+## In the ratified shots (42)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -32,8 +32,24 @@ Beats and rulings, not finished pages.
 | 100-19.2.b03.800.007 | shot 3.9 | Theme | the first post | Hope and what sustains it |
 | 100-19.2.b03.860.002 | shot 3.9 | Makes a joke | She posts it anyway | Comic irony, Self-deprecating |
 | 100-19.2.b03.800.008 | shot 3.10 | Theme | the first post | Hope and what sustains it |
+| 100-19.2.b03.300.003 | debate 1 | Uses ability | one group lands with her | Tess's own FAERIS drone, Tess's teleportation (by FAERIS) |
+| 100-19.2.b03.610.004 | debate 1 | Used | already on it | Tess's phone |
+| 100-19.2.b03.220.002 | debate 3 | Wears | hood still up | Tess's hood |
+| 100-19.2.b03.220.003 | debate 3 | Wears | purple | The suit stripes, one colour per member |
+| 100-19.2.b03.610.005 | debate 3 | Used | unzips it one-handed | Tess's armor |
+| 100-19.2.b03.610.006 | debate 3 | Used |  | Tess's phone |
+| 100-19.2.b03.400.002 | debate 5 | Speaks | reads him the stream's numbers |  |
+| 100-19.2.b03.500.002 | debate 5 | Relationship | on the same side | Ruth Carter |
+| 100-19.2.b03.500.003 | debate 5 | Relationship | against each other | Ben Bukowski |
+| 100-19.2.b03.610.007 | debate 5 | Used | the stream, on her phone | Korede's phone and stream |
+| 100-19.2.b03.610.008 | debate 5 | Used | turned to show the kid | Tess's phone |
+| 100-19.2.b03.230.002 | debate 6 | Body | follows her finger |  |
+| 100-19.2.b03.500.004 | debate 7 | Relationship | in the middle | Leah Turner, Ben Bukowski |
+| 100-19.2.b03.610.009 | debate 7 | Used | the corner of it | Ahdia's couch |
+| 100-19.2.b03.400.003 | debate 9 | Speaks | "Who are you explaining this to? We were all there." |  |
+| 100-19.2.b03.860.003 | debate 9 | Makes a joke | Who are you explaining this to | Deadpan and dry wit |
 
-## Rulings (28)
+## Rulings (29)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -62,36 +78,21 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.023 | B-0332 | Ruled | Book 2 has to establish early, before the suspicion at move 11, that Tess relies on a personal FAERIS for her powers. Joe can picture where; the place is not yet stated. | FAERIS, Suspicion falls on Tess |
 | 100-19.2.r00.900.024 | B-0333 | Ruled | It is established at the teleport to the MCC that opens the debate: a few people arrive with Tess and her FAERIS, the rest with Ahdia and her FAERIS. Shown only; nobody says anything to draw attention to it. | Ahdia Bacchus, FAERIS, The MCC, The squad's debate after the march |
 | 100-19.2.r00.900.025 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Ruth Carter, Ben Bukowski, Leah Turner, The suit stripes, one colour per member |
-| 100-19.2.r00.900.026 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.027 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.028 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r00.900.026 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
+| 100-19.2.r00.900.027 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.028 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.029 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
-## PROPOSED beats, not ratified, not in any total (25)
+## Ratified PROVISIONALLY, expected to change, counted apart (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-19.2.p03.300.001 | PROPOSED debate 1 | Uses ability | one group lands with her | Tess's own FAERIS drone, Tess's teleportation (by FAERIS) |
-| 100-19.2.p03.610.001 | PROPOSED debate 1 | Used | already on it | Tess's phone |
-| 100-19.2.p03.220.001 | PROPOSED debate 3 | Wears | hood still up | Tess's hood |
-| 100-19.2.p03.220.002 | PROPOSED debate 3 | Wears | purple | The suit stripes, one colour per member |
-| 100-19.2.p03.610.002 | PROPOSED debate 3 | Used | unzips it one-handed | Tess's armor |
-| 100-19.2.p03.610.003 | PROPOSED debate 3 | Used |  | Tess's phone |
-| 100-19.2.p03.400.001 | PROPOSED debate 5 | Speaks | reads him the stream's numbers |  |
-| 100-19.2.p03.500.001 | PROPOSED debate 5 | Relationship | on the same side | Ruth Carter |
-| 100-19.2.p03.500.002 | PROPOSED debate 5 | Relationship | against each other | Ben Bukowski |
-| 100-19.2.p03.610.004 | PROPOSED debate 5 | Used | the stream, on her phone | Korede's phone and stream |
-| 100-19.2.p03.610.005 | PROPOSED debate 5 | Used | turned to show the kid | Tess's phone |
-| 100-19.2.p03.230.001 | PROPOSED debate 6 | Body | follows her finger |  |
-| 100-19.2.p03.500.003 | PROPOSED debate 7 | Relationship | in the middle | Leah Turner, Ben Bukowski |
-| 100-19.2.p03.610.006 | PROPOSED debate 7 | Used | the corner of it | Ahdia's couch |
-| 100-19.2.p03.400.002 | PROPOSED debate 9 | Speaks | "Who are you explaining this to? We were all there." |  |
-| 100-19.2.p03.860.001 | PROPOSED debate 9 | Makes a joke | Who are you explaining this to | Deadpan and dry wit |
-| 100-19.2.p00.400.003 | PROPOSED move 10 1 | Speaks | reads the floor plan |  |
-| 100-19.2.p00.400.004 | PROPOSED move 10 7 | Speaks | "That's my dad." |  |
-| 100-19.2.p00.500.004 | PROPOSED move 10 7 | Relationship | father and daughter | Chief John Whitford |
-| 100-19.2.p00.500.005 | PROPOSED move 11 4 | Relationship | neither speaks | Ruth Carter |
-| 100-19.2.p00.620.001 | PROPOSED move 11 4 | Knows | has heard all of it |  |
-| 100-19.2.p00.800.001 | PROPOSED move 11 4 | Theme | neither speaks | Secrets and their cost |
-| 100-19.2.p00.500.006 | PROPOSED move 11 6 | Relationship | he looks | Ben Bukowski |
-| 100-19.2.p00.400.005 | PROPOSED move 11 7 | Speaks | "Say it." |  |
-| 100-19.2.p00.500.007 | PROPOSED move 11 7 | Relationship |  | The Go Squad |
+| 100-19.2.v00.400.001 | PROVISIONAL move 10 1 | Speaks | reads the floor plan |  |
+| 100-19.2.v00.400.002 | PROVISIONAL move 10 7 | Speaks | "That's my dad." |  |
+| 100-19.2.v00.500.001 | PROVISIONAL move 10 7 | Relationship | father and daughter | Chief John Whitford |
+| 100-19.2.v00.500.002 | PROVISIONAL move 11 4 | Relationship | neither speaks | Ruth Carter |
+| 100-19.2.v00.620.001 | PROVISIONAL move 11 4 | Knows | has heard all of it |  |
+| 100-19.2.v00.800.001 | PROVISIONAL move 11 4 | Theme | neither speaks | Secrets and their cost |
+| 100-19.2.v00.500.003 | PROVISIONAL move 11 6 | Relationship | he looks | Ben Bukowski |
+| 100-19.2.v00.400.003 | PROVISIONAL move 11 7 | Speaks | "Say it." |  |
+| 100-19.2.v00.500.004 | PROVISIONAL move 11 7 | Relationship |  | The Go Squad |

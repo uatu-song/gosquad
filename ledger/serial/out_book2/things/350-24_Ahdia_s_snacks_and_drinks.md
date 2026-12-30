@@ -2,10 +2,10 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (3)
+## In the ratified shots (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 350-24.2.p03.610.001 | PROPOSED debate 10 | Used | a gas-station drink | Ahdia Bacchus |
-| 350-24.2.p04.610.002 | PROPOSED treatment 1 | Used | set down full | Ahdia Bacchus |
-| 350-24.2.p04.610.003 | PROPOSED treatment 6 | Used | brought the flavor she likes | Dr. Ryu Matsuda |
+| 350-24.2.b03.610.001 | debate 10 | Used | a gas-station drink | Ahdia Bacchus |
+| 350-24.2.b04.610.002 | treatment 1 | Used | set down full | Ahdia Bacchus |
+| 350-24.2.b04.610.003 | treatment 6 | Used | brought the flavor she likes | Dr. Ryu Matsuda |

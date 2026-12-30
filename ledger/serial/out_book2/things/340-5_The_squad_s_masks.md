@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 340-5.2.p03.220.001 | PROPOSED debate 2 | Wears | still on | Ben Bukowski |
+| 340-5.2.b03.220.001 | debate 2 | Wears | still on | Ben Bukowski |

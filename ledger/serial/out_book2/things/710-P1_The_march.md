@@ -2,13 +2,16 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P1.2.b01.600.001 | shot 1.3 | Acts | she is organizing it |  |
 | 710-P1.2.b01.610.001 | shot 1.4 | Used | a big crowd |  |
 | 710-P1.2.b01.610.002 | shot 1.7 | Used |  |  |
+| 710-P1.2.b03.610.003 | debate 4 | Used | kettled almost at once |  |
+| 710-P1.2.b03.610.004 | debate 6 | Used | the chant |  |
+| 710-P1.2.b00.610.005 | speech and shot 4 | Used | its chant |  |
 
 ## Rulings (13)
 
@@ -27,11 +30,3 @@ Beats and rulings, not finished pages.
 | 710-P1.2.r00.900.011 | B-0231 | Ruled | The riot police at the march are not issued guns. No firearms in the kettle scenes (chapters 1 and 2); riot gear only: shields, batons, and the like. | Caledonia Police (CCPD), THE POLICE, everything, The riot police at the march, The kettle and the pile, Riot shields |
 | 710-P1.2.r01.900.012 | B-0299 | Ruled | During chapter 1 the marchers do a call and response: 'Say his name!' / 'Isaiah Bennett!' | Isaiah Bennett, The marchers |
 | 710-P1.2.r04.900.013 | B-0322 | Ruled | The convention does not have to be on the same night as the chapter 1 march. (Claude's assumption, to confirm: the treatment with Ryu moves to the convention day too, since the lift ties them together.) | Geneva Windrow, Dr. Ryu Matsuda, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 710-P1.2.p03.610.001 | PROPOSED debate 4 | Used | kettled almost at once |  |
-| 710-P1.2.p03.610.002 | PROPOSED debate 6 | Used | the chant |  |
-| 710-P1.2.p00.610.003 | PROPOSED speech and shot 4 | Used | its chant |  |

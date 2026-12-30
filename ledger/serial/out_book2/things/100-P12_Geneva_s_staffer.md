@@ -2,9 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (2)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-P12.2.p00.240.001 | PROPOSED backstage scene 3 | Mind | leaves taller |  |
-| 100-P12.2.p00.600.001 | PROPOSED backstage scene 3 | Acts | gives a time call |  |
+| 100-P12.2.b00.240.001 | backstage scene 3 | Mind | leaves taller |  |
+| 100-P12.2.b00.600.001 | backstage scene 3 | Acts | gives a time call |  |

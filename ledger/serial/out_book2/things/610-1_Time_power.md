@@ -2,6 +2,16 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (5)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 610-1.2.b03.610.001 | debate 4 | Used |  |  |
+| 610-1.2.b03.610.002 | debate 8 | Used | stop the clock |  |
+| 610-1.2.b00.610.003 | rewind 2 | Used |  |  |
+| 610-1.2.b00.610.004 | rewind 3 | Used |  |  |
+| 610-1.2.b00.310.001 | rewind 4 | Ability limit | nothing left |  |
+
 ## Rulings (6)
 
 | Code | Source | Concept | What | With |
@@ -13,13 +23,8 @@ Beats and rulings, not finished pages.
 | 610-1.2.r00.900.005 | PW-0003, series | Ruled | In Book 2 she keeps using it and hides it better. | Ahdia Bacchus |
 | 610-1.2.r00.900.006 | PW-0004, series | Ruled | Far better control of the same powers than Ahdia-5. | Diana (Ahdia Prime), Ahdia Bacchus |
 
-## PROPOSED beats, not ratified, not in any total (6)
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 610-1.2.p03.610.001 | PROPOSED debate 4 | Used |  |  |
-| 610-1.2.p03.610.002 | PROPOSED debate 8 | Used | stop the clock |  |
-| 610-1.2.p00.610.003 | PROPOSED rewind 2 | Used |  |  |
-| 610-1.2.p00.610.004 | PROPOSED rewind 3 | Used |  |  |
-| 610-1.2.p00.310.001 | PROPOSED rewind 4 | Ability limit | nothing left |  |
-| 610-1.2.p00.310.002 | PROPOSED move 8 6 | Ability limit | cannot use any of it for now |  |
+| 610-1.2.v00.310.001 | PROVISIONAL move 8 6 | Ability limit | cannot use any of it for now |  |

@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P56.2.p00.650.001 | PROPOSED move 9 4 | Occurs | 4 to 7 | Ruth Carter, Ben Bukowski, Victor Hernandez, Dr. Ryu Matsuda, Tess Whitford, Leah Turner |
+| 920-P56.2.v00.650.001 | PROVISIONAL move 9 4 | Occurs | 4 to 7 | Ruth Carter, Ben Bukowski, Victor Hernandez, Dr. Ryu Matsuda, Tess Whitford, Leah Turner |

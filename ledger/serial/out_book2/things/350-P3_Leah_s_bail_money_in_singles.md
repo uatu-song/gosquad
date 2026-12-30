@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 350-P3.2.p00.610.001 | PROPOSED station 1 | Used | counts out small bills | Leah Turner |
+| 350-P3.2.b00.610.001 | station 1 | Used | counts out small bills | Leah Turner |

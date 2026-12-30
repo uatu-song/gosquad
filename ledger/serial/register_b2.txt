@@ -74,6 +74,7 @@ recapjoke|710|The Book 1 recap joke||recap
 bailout|710|Leah bails Victor out of holding||bailed out of holding/bails him out
 treatment|710|Ahdia's CR-7 treatment with Ryu||the treatment/CR-7 treatment/CR-7 to do its job/showing up with the CR-7
 uuptext|710|The "u up?" text||u up
+ingenueline|710|The "ingenue of an illusionist troupe" line||ingenue of an illusionist troupe
 ahdiaryu|710|Ahdia and Ryu's crush||crush/flirting
 ryulift|710|Ryu asks Ahdia for a lift||a lift/a ride
 convention|710|The convention and Geneva's speech||convention/speech before she is killed/her speech/Geneva's speech

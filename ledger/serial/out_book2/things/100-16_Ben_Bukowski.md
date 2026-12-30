@@ -2,7 +2,60 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (19)
+## In the ratified shots (48)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-16.2.b03.220.001 | debate 2 | Wears | still on | The squad's masks |
+| 100-16.2.b03.300.001 | debate 2 | Uses ability |  | Tactics and planning |
+| 100-16.2.b03.400.001 | debate 2 | Speaks | starts a debrief |  |
+| 100-16.2.b03.600.001 | debate 2 | Acts | counts heads and comes up one short |  |
+| 100-16.2.b03.620.001 | debate 2 | Knows | assumes Victor peeled off |  |
+| 100-16.2.b03.860.001 | debate 2 | Makes a joke | He starts a debrief nobody asked for | Comic irony |
+| 100-16.2.b03.220.002 | debate 3 | Wears | blue, the blur that threw the punch, a holding place | The suit stripes, one colour per member |
+| 100-16.2.b03.600.002 | debate 3 | Acts | folds the armor, every strap in order |  |
+| 100-16.2.b03.610.001 | debate 3 | Used | undone first | Ben's old vest |
+| 100-16.2.b03.200.001 | debate 4 | Fact | ex-military, the most conservative on the team |  |
+| 100-16.2.b03.240.001 | debate 4 | Mind | tired of protest watch |  |
+| 100-16.2.b03.400.002 | debate 4 | Speaks | protesting is a right, wrecking the neighborhood is not |  |
+| 100-16.2.b03.400.003 | debate 4 | Speaks | the line between a vigilante team and a street gang blurs |  |
+| 100-16.2.b03.800.001 | debate 4 | Theme | whether they are helping | Ordinary people choosing to act |
+| 100-16.2.b03.500.001 | debate 5 | Relationship | against each other | Tess Whitford |
+| 100-16.2.b03.230.001 | debate 6 | Body | flinches at his ribs and denies it |  |
+| 100-16.2.b03.500.002 | debate 6 | Relationship | against each other | Ruth Carter |
+| 100-16.2.b03.500.003 | debate 7 | Relationship | in the middle | Leah Turner, Tess Whitford |
+| 100-16.2.b03.600.003 | debate 7 | Acts | stays standing |  |
+| 100-16.2.b00.220.003 | convention 1 | Wears | tight across the shoulders | Ben's security suit, earpiece and lanyard |
+| 100-16.2.b00.240.002 | convention 1 | Mind | easier than in the penthouse |  |
+| 100-16.2.b00.600.004 | convention 1 | Acts | works a shift |  |
+| 100-16.2.b00.300.002 | convention 2 | Uses ability | counts the ways in | Tactics and planning |
+| 100-16.2.b00.400.004 | convention 2 | Speaks | yes sir |  |
+| 100-16.2.b00.620.002 | convention 2 | Knows | more ways in than the plan has |  |
+| 100-16.2.b00.400.005 | convention 3 | Speaks | where the room is weak |  |
+| 100-16.2.b00.500.004 | convention 3 | Relationship |  | Director Harriet Bourn |
+| 100-16.2.b00.240.003 | convention 4 | Mind | likes that answer |  |
+| 100-16.2.b00.400.006 | convention 4 | Speaks | asks if it is a Go Squad thing |  |
+| 100-16.2.b00.500.005 | convention 4 | Relationship |  | Director Harriet Bourn |
+| 100-16.2.b00.500.006 | convention 5 | Relationship | never met | Dr. Ryu Matsuda |
+| 100-16.2.b00.620.003 | convention 5 | Knows | reads him as lost staff |  |
+| 100-16.2.b00.500.007 | backstage scene 4 | Relationship | she trusts him | Director Harriet Bourn |
+| 100-16.2.b00.610.002 | backstage scene 4 | Used | the man she trusts |  |
+| 100-16.2.b00.600.005 | speech and shot 1 | Acts | counts at his post |  |
+| 100-16.2.b00.620.004 | speech and shot 1 | Knows | doesn't notice her |  |
+| 100-16.2.b00.240.004 | speech and shot 6 | Mind | lets his shoulders down |  |
+| 100-16.2.b00.600.006 | speech and shot 6 | Acts | looks at the way in that worried him most |  |
+| 100-16.2.b00.600.007 | rewind 6 | Acts | turns to the commotion |  |
+| 100-16.2.b00.620.005 | rewind 6 | Knows | his eyes are off the stage |  |
+| 100-16.2.b00.200.002 | hall afterward 2 | Fact | trained for it |  |
+| 100-16.2.b00.240.005 | hall afterward 2 | Mind | nothing left to do |  |
+| 100-16.2.b00.600.008 | hall afterward 2 | Acts | goes against the crowd to shield her |  |
+| 100-16.2.b00.800.002 | hall afterward 2 | Theme | goes against the crowd | Fear response: fight, flight or freeze as fuel |
+| 100-16.2.b00.300.003 | hall afterward 3 | Uses ability |  | Tactics and planning |
+| 100-16.2.b00.400.007 | hall afterward 3 | Speaks | calls sniper and a direction |  |
+| 100-16.2.b00.610.003 | hall afterward 4 | Used | the gap he flagged |  |
+| 100-16.2.b00.500.008 | hall afterward 7 | Relationship | she trusts him | Director Harriet Bourn |
+
+## Rulings (20)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,68 +77,21 @@ Beats and rulings, not finished pages.
 | 100-16.2.r00.900.016 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Leah Turner, Victor Hernandez, Victor and Leah, The police station (desk, lobby, interview room, steps), Leah bails Victor out of holding |
 | 100-16.2.r00.900.017 | B-0315, holding idea | Ruled | Holding idea (Joe: 'maybe', 'Let's say'): move 3 is where the reason for the Go Squad to be at the convention goes in. Ben moonlights as security; he is not there as Go Squad, he is there as a bodyguard. Bourn got him the gig, which then transitions to Geneva and Bourn's interaction. | Geneva Windrow, Director Harriet Bourn, The Go Squad, The convention and Geneva's speech, Ben's security job at the convention, Geneva and Bourn's scene before the speech |
 | 100-16.2.r00.900.018 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ruth Carter, Leah Turner, The suit stripes, one colour per member |
-| 100-16.2.r00.900.019 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
+| 100-16.2.r00.900.019 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
+| 100-16.2.r00.900.020 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
 
-## PROPOSED beats, not ratified, not in any total (59)
+## Ratified PROVISIONALLY, expected to change, counted apart (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-16.2.p03.220.001 | PROPOSED debate 2 | Wears | still on | The squad's masks |
-| 100-16.2.p03.300.001 | PROPOSED debate 2 | Uses ability |  | Tactics and planning |
-| 100-16.2.p03.400.001 | PROPOSED debate 2 | Speaks | starts a debrief |  |
-| 100-16.2.p03.600.001 | PROPOSED debate 2 | Acts | counts heads and comes up one short |  |
-| 100-16.2.p03.620.001 | PROPOSED debate 2 | Knows | assumes Victor peeled off |  |
-| 100-16.2.p03.860.001 | PROPOSED debate 2 | Makes a joke | He starts a debrief nobody asked for | Comic irony |
-| 100-16.2.p03.220.002 | PROPOSED debate 3 | Wears | blue, a holding place | The suit stripes, one colour per member |
-| 100-16.2.p03.600.002 | PROPOSED debate 3 | Acts | folds the armor, every strap in order |  |
-| 100-16.2.p03.610.001 | PROPOSED debate 3 | Used | undone first | Ben's old vest |
-| 100-16.2.p03.200.001 | PROPOSED debate 4 | Fact | ex-military, the most conservative on the team |  |
-| 100-16.2.p03.240.001 | PROPOSED debate 4 | Mind | tired of protest watch |  |
-| 100-16.2.p03.400.002 | PROPOSED debate 4 | Speaks | protesting is a right, wrecking the neighborhood is not |  |
-| 100-16.2.p03.400.003 | PROPOSED debate 4 | Speaks | the line between a vigilante team and a street gang blurs |  |
-| 100-16.2.p03.800.001 | PROPOSED debate 4 | Theme | whether they are helping | Ordinary people choosing to act |
-| 100-16.2.p03.500.001 | PROPOSED debate 5 | Relationship | against each other | Tess Whitford |
-| 100-16.2.p03.230.001 | PROPOSED debate 6 | Body | flinches at his ribs and denies it |  |
-| 100-16.2.p03.500.002 | PROPOSED debate 6 | Relationship | against each other | Ruth Carter |
-| 100-16.2.p03.500.003 | PROPOSED debate 7 | Relationship | in the middle | Leah Turner, Tess Whitford |
-| 100-16.2.p03.600.003 | PROPOSED debate 7 | Acts | stays standing |  |
-| 100-16.2.p00.220.003 | PROPOSED convention 1 | Wears | tight across the shoulders | Ben's security suit, earpiece and lanyard |
-| 100-16.2.p00.240.002 | PROPOSED convention 1 | Mind | easier than in the penthouse |  |
-| 100-16.2.p00.600.004 | PROPOSED convention 1 | Acts | works a shift |  |
-| 100-16.2.p00.300.002 | PROPOSED convention 2 | Uses ability | counts the ways in | Tactics and planning |
-| 100-16.2.p00.400.004 | PROPOSED convention 2 | Speaks | yes sir |  |
-| 100-16.2.p00.620.002 | PROPOSED convention 2 | Knows | more ways in than the plan has |  |
-| 100-16.2.p00.400.005 | PROPOSED convention 3 | Speaks | where the room is weak |  |
-| 100-16.2.p00.500.004 | PROPOSED convention 3 | Relationship |  | Director Harriet Bourn |
-| 100-16.2.p00.240.003 | PROPOSED convention 4 | Mind | likes that answer |  |
-| 100-16.2.p00.400.006 | PROPOSED convention 4 | Speaks | asks if it is a Go Squad thing |  |
-| 100-16.2.p00.500.005 | PROPOSED convention 4 | Relationship |  | Director Harriet Bourn |
-| 100-16.2.p00.500.006 | PROPOSED convention 5 | Relationship | never met | Dr. Ryu Matsuda |
-| 100-16.2.p00.620.003 | PROPOSED convention 5 | Knows | reads him as lost staff |  |
-| 100-16.2.p00.500.007 | PROPOSED backstage scene 4 | Relationship | she trusts him | Director Harriet Bourn |
-| 100-16.2.p00.610.002 | PROPOSED backstage scene 4 | Used | the man she trusts |  |
-| 100-16.2.p00.600.005 | PROPOSED speech and shot 1 | Acts | counts at his post |  |
-| 100-16.2.p00.620.004 | PROPOSED speech and shot 1 | Knows | doesn't notice her |  |
-| 100-16.2.p00.240.004 | PROPOSED speech and shot 6 | Mind | lets his shoulders down |  |
-| 100-16.2.p00.600.006 | PROPOSED speech and shot 6 | Acts | looks at the way in that worried him most |  |
-| 100-16.2.p00.600.007 | PROPOSED rewind 6 | Acts | turns to the commotion |  |
-| 100-16.2.p00.620.005 | PROPOSED rewind 6 | Knows | his eyes are off the stage |  |
-| 100-16.2.p00.200.002 | PROPOSED hall afterward 2 | Fact | trained for it |  |
-| 100-16.2.p00.240.005 | PROPOSED hall afterward 2 | Mind | nothing left to do |  |
-| 100-16.2.p00.600.008 | PROPOSED hall afterward 2 | Acts | goes against the crowd to shield her |  |
-| 100-16.2.p00.800.002 | PROPOSED hall afterward 2 | Theme | goes against the crowd | Fear response: fight, flight or freeze as fuel |
-| 100-16.2.p00.300.003 | PROPOSED hall afterward 3 | Uses ability |  | Tactics and planning |
-| 100-16.2.p00.400.007 | PROPOSED hall afterward 3 | Speaks | calls sniper and a direction |  |
-| 100-16.2.p00.610.003 | PROPOSED hall afterward 4 | Used | the gap he flagged |  |
-| 100-16.2.p00.500.008 | PROPOSED hall afterward 7 | Relationship | she trusts him | Director Harriet Bourn |
-| 100-16.2.p00.220.004 | PROPOSED move 8 8 | Wears | still in it | Ben's security suit, earpiece and lanyard |
-| 100-16.2.p00.400.008 | PROPOSED move 8 8 | Speaks | says he saw nothing |  |
-| 100-16.2.p00.620.006 | PROPOSED move 8 8 | Knows | knows one group that comes and goes like that |  |
-| 100-16.2.p00.800.003 | PROPOSED move 8 8 | Theme | says he saw nothing | Secrets and their cost |
-| 100-16.2.p00.400.009 | PROPOSED move 9 2 | Speaks | "You didn't have to." |  |
-| 100-16.2.p00.500.009 | PROPOSED move 9 2 | Relationship | on the same side | Victor Hernandez |
-| 100-16.2.p00.600.009 | PROPOSED move 9 3 | Acts | watch | Victor Hernandez |
-| 100-16.2.p00.400.010 | PROPOSED move 9 6 | Speaks | objects, on tactics |  |
-| 100-16.2.p00.500.010 | PROPOSED move 9 6 | Relationship | he objects | Ruth Carter |
-| 100-16.2.p00.500.011 | PROPOSED move 11 6 | Relationship | he looks | Tess Whitford |
-| 100-16.2.p00.600.010 | PROPOSED move 11 6 | Acts | looks |  |
+| 100-16.2.v00.220.001 | PROVISIONAL move 8 8 | Wears | still in it | Ben's security suit, earpiece and lanyard |
+| 100-16.2.v00.400.001 | PROVISIONAL move 8 8 | Speaks | says he saw nothing |  |
+| 100-16.2.v00.620.001 | PROVISIONAL move 8 8 | Knows | knows one group that comes and goes like that |  |
+| 100-16.2.v00.800.001 | PROVISIONAL move 8 8 | Theme | says he saw nothing | Secrets and their cost |
+| 100-16.2.v00.400.002 | PROVISIONAL move 9 2 | Speaks | "You didn't have to." |  |
+| 100-16.2.v00.500.001 | PROVISIONAL move 9 2 | Relationship | on the same side | Victor Hernandez |
+| 100-16.2.v00.600.001 | PROVISIONAL move 9 3 | Acts | watch | Victor Hernandez |
+| 100-16.2.v00.400.003 | PROVISIONAL move 9 6 | Speaks | objects, on tactics |  |
+| 100-16.2.v00.500.002 | PROVISIONAL move 9 6 | Relationship | he objects | Ruth Carter |
+| 100-16.2.v00.500.003 | PROVISIONAL move 11 6 | Relationship | he looks | Tess Whitford |
+| 100-16.2.v00.600.002 | PROVISIONAL move 11 6 | Acts | looks |  |

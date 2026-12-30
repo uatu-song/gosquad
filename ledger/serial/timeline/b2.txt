@@ -1,5 +1,5 @@
-# Book 2 events in story order, from the ratified shots and the PROPOSED beats (BEATS_FEAR_RESPONSE.md). Format as in b1.txt, with the section
-# letters of tags/b2_beats.txt in place of chapters (D:1-12). Whether an event is ratified or proposed is read from the heading, never written here.
+# Book 2 events in story order, from the ratified shots and beats (BEATS_FEAR_RESPONSE.md). Format as in b1.txt, with the section
+# letters of tags/b2_beats.txt in place of chapters (D:1-12). Whether an event is ratified, provisional or proposed is read from the heading, never written here.
 # + KEY adds lines to an event of Book 1. How long after Book 1 this begins is not set anywhere: slot 2000 only says "later".
 
 e b_flashtess 0440.010~1090.000 span | Tess, new to the squad, freezes at a rooftop gap; Firas gives her the line; she jumps | chapter 3: years ago, after the squad was founded; the year is not set

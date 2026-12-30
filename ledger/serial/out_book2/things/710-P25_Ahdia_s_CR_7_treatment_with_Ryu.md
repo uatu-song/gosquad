@@ -2,7 +2,18 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (6)
+## In the ratified shots (6)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P25.2.b04.610.001 | treatment 2 | Used |  |  |
+| 710-P25.2.b04.610.002 | treatment 3 | Used |  |  |
+| 710-P25.2.b04.610.003 | treatment 4 | Used |  |  |
+| 710-P25.2.b04.610.004 | treatment 5 | Used |  |  |
+| 710-P25.2.b04.610.005 | treatment 6 | Used |  |  |
+| 710-P25.2.b04.610.006 | treatment 7 | Used |  |  |
+
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,14 +23,4 @@ Beats and rulings, not finished pages.
 | 710-P25.2.r04.900.004 | B-0322 | Ruled | The convention does not have to be on the same night as the chapter 1 march. (Claude's assumption, to confirm: the treatment with Ryu moves to the convention day too, since the lift ties them together.) | Geneva Windrow, Dr. Ryu Matsuda, The march, The convention and Geneva's speech |
 | 710-P25.2.r04.900.005 | B-0323 | Ruled | Ryu smuggling the treatment out of CADENS is dropped (maybe overdoing it). Overseer would want Ahdia taken care of, because she tried recruiting her and is trying to attract her with honey. It is like a badly kept secret, and it could set up the SecDef calling Bourn out for it, saying a single injection costs taxpayers hundreds of thousands of dollars. | Dr. Ryu Matsuda, Ahdia Bacchus, CR-7, Director Harriet Bourn, CADENS, The Overseer is Bourn, The Secretary of Defense, Bourn has Ahdia looked after with CR-7, a badly kept secret |
 | 710-P25.2.r04.900.006 | B-0324 | Ruled | After Ahdia slips into her room she texts someone 'u up?', and then the book cuts to Ryu showing up with the CR-7. A nice touch (Joe). | Ahdia Bacchus, Dr. Ryu Matsuda, CR-7, Ahdia's room, The "u up?" text |
-
-## PROPOSED beats, not ratified, not in any total (6)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 710-P25.2.p04.610.001 | PROPOSED treatment 2 | Used |  |  |
-| 710-P25.2.p04.610.002 | PROPOSED treatment 3 | Used |  |  |
-| 710-P25.2.p04.610.003 | PROPOSED treatment 4 | Used |  |  |
-| 710-P25.2.p04.610.004 | PROPOSED treatment 5 | Used |  |  |
-| 710-P25.2.p04.610.005 | PROPOSED treatment 6 | Used |  |  |
-| 710-P25.2.p04.610.006 | PROPOSED treatment 7 | Used |  |  |
+| 710-P25.2.r00.900.007 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |

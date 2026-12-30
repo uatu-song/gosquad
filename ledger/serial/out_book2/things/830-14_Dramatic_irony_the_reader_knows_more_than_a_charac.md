@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,20 +11,20 @@ Beats and rulings, not finished pages.
 | 830-14.2.b02.650.003 | shot 2.4 | Occurs | from far too high |  |
 | 830-14.2.b02.650.004 | shot 2.5 | Occurs | at a speed nobody runs |  |
 | 830-14.2.b02.650.005 | shot 2.6 | Occurs | lands half a block away |  |
+| 830-14.2.b03.650.006 | debate 2 | Occurs | assumes Victor peeled off on his own |  |
+| 830-14.2.b03.650.007 | debate 6 | Occurs | It is a lie, and Ruth takes it |  |
+| 830-14.2.b04.650.008 | treatment 9 | Occurs | Ahdia does not know that |  |
+| 830-14.2.b00.650.009 | convention 5 | Occurs | She knows exactly whose |  |
+| 830-14.2.b00.650.010 | speech and shot 1 | Occurs | Ben's eyes pass over that part of the room and keep going |  |
+| 830-14.2.b00.650.011 | rewind 3 | Occurs | Nobody knows |  |
+| 830-14.2.b00.650.012 | rewind 7 | Occurs | She does not find it |  |
 
-## PROPOSED beats, not ratified, not in any total (12)
+## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 830-14.2.p03.650.001 | PROPOSED debate 2 | Occurs | assumes Victor peeled off on his own |  |
-| 830-14.2.p03.650.002 | PROPOSED debate 6 | Occurs | It is a lie, and Ruth takes it |  |
-| 830-14.2.p04.650.003 | PROPOSED treatment 9 | Occurs | Ahdia does not know that |  |
-| 830-14.2.p00.650.004 | PROPOSED convention 5 | Occurs | She knows exactly whose |  |
-| 830-14.2.p00.650.005 | PROPOSED speech and shot 1 | Occurs | Ben's eyes pass over that part of the room and keep going |  |
-| 830-14.2.p00.650.006 | PROPOSED rewind 3 | Occurs | Nobody knows |  |
-| 830-14.2.p00.650.007 | PROPOSED rewind 7 | Occurs | She does not find it |  |
-| 830-14.2.p00.650.008 | PROPOSED move 8 3 | Occurs | Nobody says anything |  |
-| 830-14.2.p00.650.009 | PROPOSED move 8 4 | Occurs | "in other news" a head of state who has missed three public events |  |
-| 830-14.2.p00.650.010 | PROPOSED move 8 8 | Occurs | He says he saw nothing |  |
-| 830-14.2.p00.650.011 | PROPOSED move 11 4 | Occurs | Neither speaks |  |
-| 830-14.2.p00.650.012 | PROPOSED move 11 5 | Occurs | He means it |  |
+| 830-14.2.v00.650.001 | PROVISIONAL move 8 3 | Occurs | Nobody says anything |  |
+| 830-14.2.v00.650.002 | PROVISIONAL move 8 4 | Occurs | "in other news" a head of state who has missed three public events |  |
+| 830-14.2.v00.650.003 | PROVISIONAL move 8 8 | Occurs | He says he saw nothing |  |
+| 830-14.2.v00.650.004 | PROVISIONAL move 11 4 | Occurs | Neither speaks |  |
+| 830-14.2.v00.650.005 | PROVISIONAL move 11 5 | Occurs | He means it |  |

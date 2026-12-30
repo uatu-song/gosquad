@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P50.2.p00.650.001 | PROPOSED hall afterward 6 | Occurs | 6 to 7 | Director Harriet Bourn, The medics in the hall |
+| 920-P50.2.b00.650.001 | hall afterward 6 | Occurs | 6 to 7 | Director Harriet Bourn, The medics in the hall |

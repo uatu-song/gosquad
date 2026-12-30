@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (74)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,8 +10,78 @@ Beats and rulings, not finished pages.
 | 100-12.2.b02.800.002 | shot 2.4 | Theme | paying for it unseen | Power and what it costs the body |
 | 100-12.2.b02.800.003 | shot 2.5 | Theme | paying for it unseen | Power and what it costs the body |
 | 100-12.2.b02.800.004 | shot 2.6 | Theme | paying for it unseen | Power and what it costs the body |
+| 100-12.2.b03.220.001 | debate 1 | Wears | bathrobe and slippers | Ahdia's bathrobe and slippers |
+| 100-12.2.b03.300.001 | debate 1 | Uses ability | the rest land with her | FAERIS drone (the unit that tracks Ahdia), Translocation (FAERIS) |
+| 100-12.2.b03.600.001 | debate 1 | Acts | back in the chair |  |
+| 100-12.2.b03.300.002 | debate 4 | Uses ability | beat them unseen |  |
+| 100-12.2.b03.400.001 | debate 6 | Speaks | says she's fine |  |
+| 100-12.2.b03.500.001 | debate 6 | Relationship | cares about her | Ruth Carter |
+| 100-12.2.b03.800.005 | debate 6 | Theme | it is a lie, and Ruth takes it | Secrets and their cost |
+| 100-12.2.b03.500.002 | debate 7 | Relationship | living there | Leah Turner |
+| 100-12.2.b03.500.003 | debate 8 | Relationship | talked about like equipment | The Go Squad |
+| 100-12.2.b03.610.001 | debate 8 | Used | standing in the room |  |
+| 100-12.2.b03.800.006 | debate 8 | Theme | what each of those costs her | Power and what it costs the body |
+| 100-12.2.b03.800.007 | debate 8 | Theme | talked about the way people talk about equipment | Worthy vs useful |
+| 100-12.2.b03.230.001 | debate 9 | Body | eyes roll up, then a shrug |  |
+| 100-12.2.b03.400.002 | debate 9 | Speaks | "Previously, on Go Squad" |  |
+| 100-12.2.b03.400.003 | debate 9 | Speaks | "I'm saying it out loud to see if it sounds less insane." |  |
+| 100-12.2.b03.860.001 | debate 9 | Makes a joke | Previously, on Go Squad | Pop-culture jokes, Comic irony |
+| 100-12.2.b03.860.002 | debate 9 | Makes a joke | Nope. Still insane | Deadpan and dry wit, Self-deprecating |
+| 100-12.2.b03.600.002 | debate 10 | Acts | jokes the whole way through |  |
+| 100-12.2.b03.610.002 | debate 10 | Used | a gas-station drink | Ahdia's snacks and drinks |
+| 100-12.2.b03.800.008 | debate 10 | Theme | the joking is the brave face | Secrets and their cost |
+| 100-12.2.b03.800.009 | debate 10 | Theme | nobody looks longer than the joke lasts | Depression and isolation |
+| 100-12.2.b03.860.003 | debate 10 | Makes a joke | she makes herself the punchline | Self-deprecating |
+| 100-12.2.b03.600.003 | debate 12 | Acts | closes her door |  |
+| 100-12.2.b03.800.010 | debate 12 | Theme | nobody sees her go | Depression and isolation |
+| 100-12.2.b04.230.002 | treatment 1 | Body | holds one hand to keep it still |  |
+| 100-12.2.b04.400.004 | treatment 1 | Speaks | texts "u up?" |  |
+| 100-12.2.b04.500.004 | treatment 1 | Relationship |  | Firas Bacchus |
+| 100-12.2.b04.600.004 | treatment 1 | Acts | drops the jokes, sits on the floor |  |
+| 100-12.2.b04.610.003 | treatment 1 | Used | set down full | Ahdia's snacks and drinks |
+| 100-12.2.b04.800.011 | treatment 1 | Theme | his death comes back before she reaches for her phone | Grief and how to carry it |
+| 100-12.2.b04.800.012 | treatment 1 | Theme | alone with the door shut | Depression and isolation |
+| 100-12.2.b04.800.013 | treatment 1 | Theme | her hand won't keep still | Power and what it costs the body |
+| 100-12.2.b04.860.004 | treatment 1 | Makes a joke | u up? | Crude |
+| 100-12.2.b04.230.003 | treatment 4 | Body | the day's cost |  |
+| 100-12.2.b04.800.014 | treatment 4 | Theme | what today cost | Power and what it costs the body |
+| 100-12.2.b04.400.005 | treatment 5 | Speaks | makes a joke of it |  |
+| 100-12.2.b04.500.005 | treatment 5 | Relationship | the easiest either has been all day | Dr. Ryu Matsuda |
+| 100-12.2.b04.500.006 | treatment 6 | Relationship |  | Dr. Ryu Matsuda |
+| 100-12.2.b04.600.005 | treatment 6 | Acts | reaches for his badge and takes her hand back |  |
+| 100-12.2.b04.800.015 | treatment 6 | Theme | takes her hand back before it gets there | Avoidance vs action |
+| 100-12.2.b04.400.006 | treatment 9 | Speaks | "No." |  |
+| 100-12.2.b04.400.007 | treatment 9 | Speaks | "So are you, Ryu." |  |
+| 100-12.2.b04.500.007 | treatment 9 | Relationship |  | Dr. Ryu Matsuda |
+| 100-12.2.b04.620.001 | treatment 9 | Knows | thinks CADENS will nab her |  |
+| 100-12.2.b04.860.005 | treatment 9 | Makes a joke | So are you, Ryu | Banter and teasing, Deadpan and dry wit |
+| 100-12.2.b04.300.003 | treatment 10 | Uses ability | they are simply there | Translocation (FAERIS) |
+| 100-12.2.b04.600.006 | treatment 10 | Acts | does not go yet |  |
+| 100-12.2.b00.610.004 | convention 5 | Used |  |  |
+| 100-12.2.b00.220.002 | speech and shot 1 | Wears | hood up | Tess's hood |
+| 100-12.2.b00.600.007 | speech and shot 1 | Acts | stands at the very back |  |
+| 100-12.2.b00.220.003 | speech and shot 5 | Wears | come down | Tess's hood |
+| 100-12.2.b00.240.001 | speech and shot 5 | Mind | hasn't noticed her hood is down |  |
+| 100-12.2.b00.600.008 | speech and shot 5 | Acts | stays |  |
+| 100-12.2.b00.800.016 | speech and shot 5 | Theme | no longer standing like someone about to leave | Hope and what sustains it |
+| 100-12.2.b00.600.009 | rewind 1 | Acts | stands still, hands up |  |
+| 100-12.2.b00.300.004 | rewind 2 | Uses ability | stops the crowd, then turns it back |  |
+| 100-12.2.b00.230.004 | rewind 3 | Body | down on one knee, grey, blood on her lip |  |
+| 100-12.2.b00.800.017 | rewind 3 | Theme | what the rewind took | Power and what it costs the body |
+| 100-12.2.b00.310.001 | rewind 4 | Ability limit | nothing left to stop time with |  |
+| 100-12.2.b00.800.018 | rewind 4 | Theme | nothing left | Power and what it costs the body |
+| 100-12.2.b00.310.002 | rewind 5 | Ability limit | the speed anyone runs |  |
+| 100-12.2.b00.600.010 | rewind 5 | Acts | runs down the aisle shouting |  |
+| 100-12.2.b00.800.019 | rewind 5 | Theme | runs anyway | Avoidance vs action |
+| 100-12.2.b00.610.005 | rewind 6 | Used | the commotion |  |
+| 100-12.2.b00.610.006 | rewind 7 | Used | unseen |  |
+| 100-12.2.b00.230.005 | rewind 9 | Body | goes down halfway along the aisle |  |
+| 100-12.2.b00.800.020 | rewind 9 | Theme | stopped halfway | Grief and how to carry it |
+| 100-12.2.b00.230.006 | hall afterward 8 | Body | can't walk out alone |  |
+| 100-12.2.b00.500.008 | hall afterward 8 | Relationship |  | Dr. Ryu Matsuda |
+| 100-12.2.b00.800.021 | hall afterward 8 | Theme | her number | Power and what it costs the body |
 
-## Rulings (112)
+## Rulings (113)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -46,7 +116,7 @@ Beats and rulings, not finished pages.
 | 100-12.2.r00.900.029 | B-0226 | Ruled | In Book 2 each squad member's battlesuit has a palm button. Pressing it only lights a signal on Ahdia's monitor; she answers by having a FAERIS drone teleport her to that member's location and then back. This replaces the Book 1 gesture triggers as the way a power is called. | The Go Squad, Ahdia caused the squad's "powers", Firas's ski mask, FAERIS, The battlesuit palm button |
 | 100-12.2.r02.900.030 | B-0227 | Ruled | Korede does not see Ahdia during the squad's fight in chapter 2. Her arrivals and departures are not visible to him; he sees only the squad and what they do. | Ahdia caused the squad's "powers", The Go Squad, Korede Owolowo |
 | 100-12.2.r00.900.031 | B-0239 | Ruled | Ryu has a crush on Ahdia. She ignores her own mutual interest because of her anxieties about her new life. | Dr. Ryu Matsuda, Ahdia and Ryu's crush |
-| 100-12.2.r04.900.032 | B-0240 | Ruled | The phrase 'ingenue of an illusionist troupe' (Ahdia's new life with the squad) is to be used as a line of dialogue in the chapter 4 scene. | The Go Squad |
+| 100-12.2.r04.900.032 | B-0240 | Ruled | The phrase 'ingenue of an illusionist troupe' (Ahdia's new life with the squad) is to be used as a line of dialogue in the chapter 4 scene. | The Go Squad, The "ingenue of an illusionist troupe" line |
 | 100-12.2.r04.900.033 | B-0241 | Ruled | What Ahdia puts at risk at move 2 is her life, and nobody takes care of it except Ryu, who has to do it in secret. Proposed by Joe as the reading of the move ('How's that?'); holding. | Dr. Ryu Matsuda |
 | 100-12.2.r00.900.034 | B-0273, series | Ruled | The seven previous Temporalists were all from different worlds. None was on Earth; Ahdia is Earth's first. Joe: cleaner and more expansive. (Detail in 5_story_bibles/artifacts/Hyper_Seed.md is plan, not ruled beyond this.) | The Hyper Seed, Time power, The Temporalist lineage |
 | 100-12.2.r03.900.035 | B-0293 | Ruled | In the squad's debate after the ch3 flashback, the dialogue talks about Ahdia's powers: exposition, but under the duress of political disagreement and infighting. Ahdia is involved in the conversation, trying to keep things light while hiding deep pain under the surface (her brother having died in Book 1). | Time power, The Go Squad, The squad's debate after the march, Ahdia hides how bad she is |
@@ -69,142 +139,73 @@ Beats and rulings, not finished pages.
 | 100-12.2.r00.900.052 | B-0334, changed in part by B-0335 | Ruled | FAERIS drones are the invisible cameras that allow Ahdia to do her job. They are not seen. | FAERIS |
 | 100-12.2.r00.900.053 | B-0339, series | Ruled | The most important thing to foster up to the Book 4 cliffhanger where Ahdia is lost is a will-they-won't-they dynamic between Ahdia and Ryu. (Reading: 'that plotline' and 'that point' are the losing of Ahdia that ends the first half of Book 4, so this covers Books 2, 3 and the first half of Book 4.) | Dr. Ryu Matsuda |
 | 100-12.2.r03.900.054 | B-0347 | Ruled | In the MCC, roof and penthouse scene after the rescue (the debate), Ahdia is wearing a bathrobe and slippers while the others come out of their battle suits. | Ahdia's penthouse, The MCC, The squad's battle suits, The squad's debate after the march, Ahdia's bathrobe and slippers |
-| 100-12.2.r00.900.055 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | CR-7, Dr. Ryu Matsuda |
-| 100-12.2.r00.900.056 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ruth Carter, Exile Island |
-| 100-12.2.r00.900.057 | CF-0737, series | Ruled | A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27 | Geneva Windrow |
-| 100-12.2.r00.900.058 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Firas Bacchus, Bellatrix |
-| 100-12.2.r00.900.059 | CF-0763, series | Ruled | The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder. | Diana (Ahdia Prime), Geneva Windrow |
-| 100-12.2.r00.900.060 | CF-0765, series | Ruled | Extra-human by birth (daughter of two avatars); exists in one timeline only. |  |
-| 100-12.2.r00.900.061 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Dr. Ryu Matsuda |
-| 100-12.2.r00.900.062 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Korede Owolowo, Parkour and freerunning |
-| 100-12.2.r00.900.063 | MC-0001, series | Ruled | Translocation is FAERIS tech, never Ahdia's power. It costs no baseline. | Translocation (FAERIS), FAERIS |
-| 100-12.2.r00.900.064 | MC-0002, series | Ruled | In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power. | Translocation (FAERIS), FAERIS, The MCC |
-| 100-12.2.r00.900.065 | MC-0011, series | Ruled | Soft yes, set aside: each Seed carries its own power (Ahdia's is time; the Tamois Heart may be one). | The Hyper Seed, The Heart of Tamois |
-| 100-12.2.r00.900.066 | MC-0012, series | Ruled | Ahdia getting the Seed is a constant in every timeline. | Seed bonding, The Hyper Seed |
-| 100-12.2.r00.900.067 | MC-0013, series | Ruled | Ahdia's bonding is a constant. The word for it is constant. | Constants across timelines |
-| 100-12.2.r00.900.068 | MC-0016, series | Ruled | Each timeline Ahdia jumps from is erased; she exists in one timeline only, so there is no multiverse of her. | Time travel and timeline erasure |
-| 100-12.2.r00.900.069 | MC-0018, series | Ruled | The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything. | Time travel and timeline erasure |
-| 100-12.2.r00.900.070 | MC-0019, series | Ruled | How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light. | Time travel and timeline erasure |
-| 100-12.2.r00.900.071 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Dr. Ryu Matsuda |
-| 100-12.2.r00.900.072 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun |
-| 100-12.2.r00.900.073 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | The Go Squad, The MCC |
-| 100-12.2.r00.900.074 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ruth Carter |
-| 100-12.2.r00.900.075 | LC-0012, series | Ruled | Book 2: Ahdia works from here and teleports to the team. | The MCC |
-| 100-12.2.r00.900.076 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ruth Carter |
-| 100-12.2.r00.900.077 | LC-0017, series | Ruled | Ahdia is stranded here by the end of Book 4 (Joe, as a question). | The Between |
-| 100-12.2.r00.900.078 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia's penthouse, The MCC |
-| 100-12.2.r00.900.079 | PW-0001, series | Ruled | She does not teleport herself. FAERIS moves her. | Translocation (FAERIS), FAERIS |
-| 100-12.2.r00.900.080 | PW-0002, series | Ruled | Live through Book 2. The team knows; CADENS does not. | Time power, CADENS |
-| 100-12.2.r00.900.081 | PW-0003, series | Ruled | In Book 2 she keeps using it and hides it better. | Time power |
-| 100-12.2.r00.900.082 | PW-0004, series | Ruled | Far better control of the same powers than Ahdia-5. | Diana (Ahdia Prime), Time power |
-| 100-12.2.r00.900.083 | PW-0006, series | Ruled | Ahdia-5 is stopped from going back by Diana. | Time travel and timeline erasure, Diana (Ahdia Prime) |
-| 100-12.2.r00.900.084 | RL-0198 | Ruled | She extorts him for treatments and intel. | Dr. Ryu Matsuda, CR-7 |
-| 100-12.2.r00.900.085 | RL-0205, series | Ruled | Marked by being her parent, in a different way than Bellatrix is. | Faraz Bacchus, Bellatrix |
-| 100-12.2.r00.900.086 | HL-0001 | Ruled | End of Book 2: exhausted from overwork, not in medical peril. She does not collapse. |  |
-| 100-12.2.r00.900.087 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ruth Carter |
-| 100-12.2.r00.900.088 | HL-0005, series | Ruled | Her number falls by a fraction of what remains with each use; only treatment raises it. |  |
-| 100-12.2.r00.900.089 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | CR-7, Dr. Ryu Matsuda |
-| 100-12.2.r00.900.090 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Firas Bacchus, Grief and how to carry it, Exile Island |
-| 100-12.2.r00.900.091 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Geneva Windrow, Geneva's assassination |
-| 100-12.2.r00.900.092 | TM-0001, series | Ruled | The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel. | Geneva Windrow, Event: First timeline: Geneva is killed and the world goes into chaos, Event: First timeline: Ahdia stumbles on time travel |
-| 100-12.2.r00.900.093 | TM-0006, series | Ruled | Prime, older and wiser, prevents the murder again and advises Ahdia-3. The second utopia rises and falls. | Diana (Ahdia Prime), Event: Third timeline: Prime prevents the murder again and advises Ahdia-3, Event: Third timeline: the second utopia rises and falls |
-| 100-12.2.r00.900.094 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Geneva Windrow, Diana (Ahdia Prime), Event: Ours: Diana lets Geneva die and stops Ahdia from going back |
-| 100-12.2.r00.900.095 | TM-0011, series | Ruled | A timeline is erased the moment Ahdia jumps from it. |  |
-| 100-12.2.r00.900.096 | TM-0013, series | Ruled | Ahdia bonds with the Seed in every timeline. | The Hyper Seed, Event: Ahdia bonds with the Seed, in every timeline |
-| 100-12.2.r00.900.097 | K-0488 | Ruled | CHR-AHDIA: knows. It is hers. | Ahdia secret campaign |
-| 100-12.2.r00.900.098 | K-0509 | Ruled | CHR-AHDIA: does-not-know. Prime is acting on our Ahdia's timeline without her knowing | Ahdia prime exists, Diana (Ahdia Prime) |
-| 100-12.2.r00.900.099 | K-0510, series | Ruled | READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled. | Geneva is Bellatrix, Bellatrix, Diana (Ahdia Prime) |
-| 100-12.2.r00.900.100 | T-0589 | Ruled | Ahdia keeps using her power and acting through Book 2, hidden. | Ahdia secret campaign |
-| 100-12.2.r00.900.101 | T-0606 | Ruled | The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Geneva's assassination |
-| 100-12.2.r00.900.102 | T-0610 | Ruled | Series-wide. Everyone else has infinite parallel selves; Ahdia has only one per attempt to change the past. This Ahdia is the fifth. | Ahdia iterations |
-| 100-12.2.r00.900.103 | T-0648, series | Ruled | Prime = the first Ahdia; nobody stopped her. Diana = Ahdia Prime. | Ahdia iterations, Diana (Ahdia Prime) |
-| 100-12.2.r00.900.104 | T-0649, series | Ruled | Ahdia-2 timeline: first utopia. | Ahdia iterations |
-| 100-12.2.r00.900.105 | T-0650, series | Ruled | Ahdia-3 timeline: second utopia. Prime advises the younger Ahdia. | Ahdia iterations, Diana (Ahdia Prime) |
-| 100-12.2.r00.900.106 | T-0651, series | Ruled | Ahdia-4 timeline: third utopia. | Ahdia iterations |
-| 100-12.2.r00.900.107 | T-0652, series | Ruled | The series timeline. Diana lets the shooting happen and stops our Ahdia from going back. | Ahdia iterations, Diana (Ahdia Prime) |
-| 100-12.2.r00.900.108 | T-0655, series | Ruled | The timeline she leaves is erased. Only one timeline with Ahdia exists at a time. | Ahdia iterations |
-| 100-12.2.r00.900.109 | T-0694, series | Ruled | Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder). | Ahdia iterations, The Hyper Seed, Geneva Windrow |
-| 100-12.2.r00.900.110 | T-0695, series | Ruled | Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant. | Geneva's assassination, The Hyper Seed |
-| 100-12.2.r00.900.111 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Bellatrix, Geneva Windrow, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
-| 100-12.2.r00.900.112 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ruth Carter, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-12.2.r00.900.055 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
+| 100-12.2.r00.900.056 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | CR-7, Dr. Ryu Matsuda |
+| 100-12.2.r00.900.057 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ruth Carter, Exile Island |
+| 100-12.2.r00.900.058 | CF-0737, series | Ruled | A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27 | Geneva Windrow |
+| 100-12.2.r00.900.059 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Firas Bacchus, Bellatrix |
+| 100-12.2.r00.900.060 | CF-0763, series | Ruled | The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder. | Diana (Ahdia Prime), Geneva Windrow |
+| 100-12.2.r00.900.061 | CF-0765, series | Ruled | Extra-human by birth (daughter of two avatars); exists in one timeline only. |  |
+| 100-12.2.r00.900.062 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Dr. Ryu Matsuda |
+| 100-12.2.r00.900.063 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Korede Owolowo, Parkour and freerunning |
+| 100-12.2.r00.900.064 | MC-0001, series | Ruled | Translocation is FAERIS tech, never Ahdia's power. It costs no baseline. | Translocation (FAERIS), FAERIS |
+| 100-12.2.r00.900.065 | MC-0002, series | Ruled | In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power. | Translocation (FAERIS), FAERIS, The MCC |
+| 100-12.2.r00.900.066 | MC-0011, series | Ruled | Soft yes, set aside: each Seed carries its own power (Ahdia's is time; the Tamois Heart may be one). | The Hyper Seed, The Heart of Tamois |
+| 100-12.2.r00.900.067 | MC-0012, series | Ruled | Ahdia getting the Seed is a constant in every timeline. | Seed bonding, The Hyper Seed |
+| 100-12.2.r00.900.068 | MC-0013, series | Ruled | Ahdia's bonding is a constant. The word for it is constant. | Constants across timelines |
+| 100-12.2.r00.900.069 | MC-0016, series | Ruled | Each timeline Ahdia jumps from is erased; she exists in one timeline only, so there is no multiverse of her. | Time travel and timeline erasure |
+| 100-12.2.r00.900.070 | MC-0018, series | Ruled | The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything. | Time travel and timeline erasure |
+| 100-12.2.r00.900.071 | MC-0019, series | Ruled | How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light. | Time travel and timeline erasure |
+| 100-12.2.r00.900.072 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Dr. Ryu Matsuda |
+| 100-12.2.r00.900.073 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun |
+| 100-12.2.r00.900.074 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | The Go Squad, The MCC |
+| 100-12.2.r00.900.075 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ruth Carter |
+| 100-12.2.r00.900.076 | LC-0012, series | Ruled | Book 2: Ahdia works from here and teleports to the team. | The MCC |
+| 100-12.2.r00.900.077 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ruth Carter |
+| 100-12.2.r00.900.078 | LC-0017, series | Ruled | Ahdia is stranded here by the end of Book 4 (Joe, as a question). | The Between |
+| 100-12.2.r00.900.079 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia's penthouse, The MCC |
+| 100-12.2.r00.900.080 | PW-0001, series | Ruled | She does not teleport herself. FAERIS moves her. | Translocation (FAERIS), FAERIS |
+| 100-12.2.r00.900.081 | PW-0002, series | Ruled | Live through Book 2. The team knows; CADENS does not. | Time power, CADENS |
+| 100-12.2.r00.900.082 | PW-0003, series | Ruled | In Book 2 she keeps using it and hides it better. | Time power |
+| 100-12.2.r00.900.083 | PW-0004, series | Ruled | Far better control of the same powers than Ahdia-5. | Diana (Ahdia Prime), Time power |
+| 100-12.2.r00.900.084 | PW-0006, series | Ruled | Ahdia-5 is stopped from going back by Diana. | Time travel and timeline erasure, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.085 | RL-0198 | Ruled | She extorts him for treatments and intel. | Dr. Ryu Matsuda, CR-7 |
+| 100-12.2.r00.900.086 | RL-0205, series | Ruled | Marked by being her parent, in a different way than Bellatrix is. | Faraz Bacchus, Bellatrix |
+| 100-12.2.r00.900.087 | HL-0001 | Ruled | End of Book 2: exhausted from overwork, not in medical peril. She does not collapse. |  |
+| 100-12.2.r00.900.088 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ruth Carter |
+| 100-12.2.r00.900.089 | HL-0005, series | Ruled | Her number falls by a fraction of what remains with each use; only treatment raises it. |  |
+| 100-12.2.r00.900.090 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | CR-7, Dr. Ryu Matsuda |
+| 100-12.2.r00.900.091 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Firas Bacchus, Grief and how to carry it, Exile Island |
+| 100-12.2.r00.900.092 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Geneva Windrow, Geneva's assassination |
+| 100-12.2.r00.900.093 | TM-0001, series | Ruled | The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel. | Geneva Windrow, Event: First timeline: Geneva is killed and the world goes into chaos, Event: First timeline: Ahdia stumbles on time travel |
+| 100-12.2.r00.900.094 | TM-0006, series | Ruled | Prime, older and wiser, prevents the murder again and advises Ahdia-3. The second utopia rises and falls. | Diana (Ahdia Prime), Event: Third timeline: Prime prevents the murder again and advises Ahdia-3, Event: Third timeline: the second utopia rises and falls |
+| 100-12.2.r00.900.095 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Geneva Windrow, Diana (Ahdia Prime), Event: Ours: Diana lets Geneva die and stops Ahdia from going back |
+| 100-12.2.r00.900.096 | TM-0011, series | Ruled | A timeline is erased the moment Ahdia jumps from it. |  |
+| 100-12.2.r00.900.097 | TM-0013, series | Ruled | Ahdia bonds with the Seed in every timeline. | The Hyper Seed, Event: Ahdia bonds with the Seed, in every timeline |
+| 100-12.2.r00.900.098 | K-0488 | Ruled | CHR-AHDIA: knows. It is hers. | Ahdia secret campaign |
+| 100-12.2.r00.900.099 | K-0509 | Ruled | CHR-AHDIA: does-not-know. Prime is acting on our Ahdia's timeline without her knowing | Ahdia prime exists, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.100 | K-0510, series | Ruled | READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled. | Geneva is Bellatrix, Bellatrix, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.101 | T-0589 | Ruled | Ahdia keeps using her power and acting through Book 2, hidden. | Ahdia secret campaign |
+| 100-12.2.r00.900.102 | T-0606 | Ruled | The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Geneva's assassination |
+| 100-12.2.r00.900.103 | T-0610 | Ruled | Series-wide. Everyone else has infinite parallel selves; Ahdia has only one per attempt to change the past. This Ahdia is the fifth. | Ahdia iterations |
+| 100-12.2.r00.900.104 | T-0648, series | Ruled | Prime = the first Ahdia; nobody stopped her. Diana = Ahdia Prime. | Ahdia iterations, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.105 | T-0649, series | Ruled | Ahdia-2 timeline: first utopia. | Ahdia iterations |
+| 100-12.2.r00.900.106 | T-0650, series | Ruled | Ahdia-3 timeline: second utopia. Prime advises the younger Ahdia. | Ahdia iterations, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.107 | T-0651, series | Ruled | Ahdia-4 timeline: third utopia. | Ahdia iterations |
+| 100-12.2.r00.900.108 | T-0652, series | Ruled | The series timeline. Diana lets the shooting happen and stops our Ahdia from going back. | Ahdia iterations, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.109 | T-0655, series | Ruled | The timeline she leaves is erased. Only one timeline with Ahdia exists at a time. | Ahdia iterations |
+| 100-12.2.r00.900.110 | T-0694, series | Ruled | Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder). | Ahdia iterations, The Hyper Seed, Geneva Windrow |
+| 100-12.2.r00.900.111 | T-0695, series | Ruled | Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant. | Geneva's assassination, The Hyper Seed |
+| 100-12.2.r00.900.112 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Bellatrix, Geneva Windrow, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 100-12.2.r00.900.113 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ruth Carter, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
-## PROPOSED beats, not ratified, not in any total (76)
+## Ratified PROVISIONALLY, expected to change, counted apart (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-12.2.p03.220.001 | PROPOSED debate 1 | Wears | bathrobe and slippers | Ahdia's bathrobe and slippers |
-| 100-12.2.p03.300.001 | PROPOSED debate 1 | Uses ability | the rest land with her | FAERIS drone (the unit that tracks Ahdia), Translocation (FAERIS) |
-| 100-12.2.p03.600.001 | PROPOSED debate 1 | Acts | back in the chair |  |
-| 100-12.2.p03.300.002 | PROPOSED debate 4 | Uses ability | beat them unseen |  |
-| 100-12.2.p03.400.001 | PROPOSED debate 6 | Speaks | says she's fine |  |
-| 100-12.2.p03.500.001 | PROPOSED debate 6 | Relationship | cares about her | Ruth Carter |
-| 100-12.2.p03.800.001 | PROPOSED debate 6 | Theme | it is a lie, and Ruth takes it | Secrets and their cost |
-| 100-12.2.p03.500.002 | PROPOSED debate 7 | Relationship | living there | Leah Turner |
-| 100-12.2.p03.500.003 | PROPOSED debate 8 | Relationship | talked about like equipment | The Go Squad |
-| 100-12.2.p03.610.001 | PROPOSED debate 8 | Used | standing in the room |  |
-| 100-12.2.p03.800.002 | PROPOSED debate 8 | Theme | what each of those costs her | Power and what it costs the body |
-| 100-12.2.p03.800.003 | PROPOSED debate 8 | Theme | talked about the way people talk about equipment | Worthy vs useful |
-| 100-12.2.p03.230.001 | PROPOSED debate 9 | Body | eyes roll up, then a shrug |  |
-| 100-12.2.p03.400.002 | PROPOSED debate 9 | Speaks | "Previously, on Go Squad" |  |
-| 100-12.2.p03.400.003 | PROPOSED debate 9 | Speaks | "I'm saying it out loud to see if it sounds less insane." |  |
-| 100-12.2.p03.860.001 | PROPOSED debate 9 | Makes a joke | Previously, on Go Squad | Pop-culture jokes, Comic irony |
-| 100-12.2.p03.860.002 | PROPOSED debate 9 | Makes a joke | Nope. Still insane | Deadpan and dry wit, Self-deprecating |
-| 100-12.2.p03.600.002 | PROPOSED debate 10 | Acts | jokes the whole way through |  |
-| 100-12.2.p03.610.002 | PROPOSED debate 10 | Used | a gas-station drink | Ahdia's snacks and drinks |
-| 100-12.2.p03.800.004 | PROPOSED debate 10 | Theme | the joking is the brave face | Secrets and their cost |
-| 100-12.2.p03.800.005 | PROPOSED debate 10 | Theme | nobody looks longer than the joke lasts | Depression and isolation |
-| 100-12.2.p03.860.003 | PROPOSED debate 10 | Makes a joke | she makes herself the punchline | Self-deprecating |
-| 100-12.2.p03.600.003 | PROPOSED debate 12 | Acts | closes her door |  |
-| 100-12.2.p03.800.006 | PROPOSED debate 12 | Theme | nobody sees her go | Depression and isolation |
-| 100-12.2.p04.230.002 | PROPOSED treatment 1 | Body | holds one hand to keep it still |  |
-| 100-12.2.p04.400.004 | PROPOSED treatment 1 | Speaks | texts "u up?" |  |
-| 100-12.2.p04.500.004 | PROPOSED treatment 1 | Relationship |  | Firas Bacchus |
-| 100-12.2.p04.600.004 | PROPOSED treatment 1 | Acts | drops the jokes, sits on the floor |  |
-| 100-12.2.p04.610.003 | PROPOSED treatment 1 | Used | set down full | Ahdia's snacks and drinks |
-| 100-12.2.p04.800.007 | PROPOSED treatment 1 | Theme | his death comes back before she reaches for her phone | Grief and how to carry it |
-| 100-12.2.p04.800.008 | PROPOSED treatment 1 | Theme | alone with the door shut | Depression and isolation |
-| 100-12.2.p04.800.009 | PROPOSED treatment 1 | Theme | her hand won't keep still | Power and what it costs the body |
-| 100-12.2.p04.860.004 | PROPOSED treatment 1 | Makes a joke | u up? | Crude |
-| 100-12.2.p04.230.003 | PROPOSED treatment 4 | Body | the day's cost |  |
-| 100-12.2.p04.800.010 | PROPOSED treatment 4 | Theme | what today cost | Power and what it costs the body |
-| 100-12.2.p04.400.005 | PROPOSED treatment 5 | Speaks | makes a joke of it |  |
-| 100-12.2.p04.500.005 | PROPOSED treatment 5 | Relationship | the easiest either has been all day | Dr. Ryu Matsuda |
-| 100-12.2.p04.500.006 | PROPOSED treatment 6 | Relationship |  | Dr. Ryu Matsuda |
-| 100-12.2.p04.600.005 | PROPOSED treatment 6 | Acts | reaches for his badge and takes her hand back |  |
-| 100-12.2.p04.800.011 | PROPOSED treatment 6 | Theme | takes her hand back before it gets there | Avoidance vs action |
-| 100-12.2.p04.400.006 | PROPOSED treatment 9 | Speaks | "No." |  |
-| 100-12.2.p04.400.007 | PROPOSED treatment 9 | Speaks | "So are you, Ryu." |  |
-| 100-12.2.p04.500.007 | PROPOSED treatment 9 | Relationship |  | Dr. Ryu Matsuda |
-| 100-12.2.p04.620.001 | PROPOSED treatment 9 | Knows | thinks CADENS will nab her |  |
-| 100-12.2.p04.860.005 | PROPOSED treatment 9 | Makes a joke | So are you, Ryu | Banter and teasing, Deadpan and dry wit |
-| 100-12.2.p04.300.003 | PROPOSED treatment 10 | Uses ability | they are simply there | Translocation (FAERIS) |
-| 100-12.2.p04.600.006 | PROPOSED treatment 10 | Acts | does not go yet |  |
-| 100-12.2.p00.610.004 | PROPOSED convention 5 | Used |  |  |
-| 100-12.2.p00.220.002 | PROPOSED speech and shot 1 | Wears | hood up | Tess's hood |
-| 100-12.2.p00.600.007 | PROPOSED speech and shot 1 | Acts | stands at the very back |  |
-| 100-12.2.p00.220.003 | PROPOSED speech and shot 5 | Wears | come down | Tess's hood |
-| 100-12.2.p00.240.001 | PROPOSED speech and shot 5 | Mind | hasn't noticed her hood is down |  |
-| 100-12.2.p00.600.008 | PROPOSED speech and shot 5 | Acts | stays |  |
-| 100-12.2.p00.800.012 | PROPOSED speech and shot 5 | Theme | no longer standing like someone about to leave | Hope and what sustains it |
-| 100-12.2.p00.600.009 | PROPOSED rewind 1 | Acts | stands still, hands up |  |
-| 100-12.2.p00.300.004 | PROPOSED rewind 2 | Uses ability | stops the crowd, then turns it back |  |
-| 100-12.2.p00.230.004 | PROPOSED rewind 3 | Body | down on one knee, grey, blood on her lip |  |
-| 100-12.2.p00.800.013 | PROPOSED rewind 3 | Theme | what the rewind took | Power and what it costs the body |
-| 100-12.2.p00.310.001 | PROPOSED rewind 4 | Ability limit | nothing left to stop time with |  |
-| 100-12.2.p00.800.014 | PROPOSED rewind 4 | Theme | nothing left | Power and what it costs the body |
-| 100-12.2.p00.310.002 | PROPOSED rewind 5 | Ability limit | the speed anyone runs |  |
-| 100-12.2.p00.600.010 | PROPOSED rewind 5 | Acts | runs down the aisle shouting |  |
-| 100-12.2.p00.800.015 | PROPOSED rewind 5 | Theme | runs anyway | Avoidance vs action |
-| 100-12.2.p00.610.005 | PROPOSED rewind 6 | Used | the commotion |  |
-| 100-12.2.p00.610.006 | PROPOSED rewind 7 | Used | unseen |  |
-| 100-12.2.p00.230.005 | PROPOSED rewind 9 | Body | goes down halfway along the aisle |  |
-| 100-12.2.p00.800.016 | PROPOSED rewind 9 | Theme | stopped halfway | Grief and how to carry it |
-| 100-12.2.p00.230.006 | PROPOSED hall afterward 8 | Body | can't walk out alone |  |
-| 100-12.2.p00.500.008 | PROPOSED hall afterward 8 | Relationship |  | Dr. Ryu Matsuda |
-| 100-12.2.p00.800.017 | PROPOSED hall afterward 8 | Theme | her number | Power and what it costs the body |
-| 100-12.2.p00.230.007 | PROPOSED move 8 5 | Body | in bed, out |  |
-| 100-12.2.p00.800.018 | PROPOSED move 8 5 | Theme | lower than last night's | Power and what it costs the body |
-| 100-12.2.p00.310.003 | PROPOSED move 8 6 | Ability limit | can't use her powers for now |  |
-| 100-12.2.p00.800.019 | PROPOSED move 8 6 | Theme | spent what she had left | Power and what it costs the body |
-| 100-12.2.p00.610.007 | PROPOSED move 9 4 | Used | behind her door |  |
-| 100-12.2.p00.610.008 | PROPOSED move 11 5 | Used |  |  |
+| 100-12.2.v00.230.001 | PROVISIONAL move 8 5 | Body | in bed, out |  |
+| 100-12.2.v00.800.001 | PROVISIONAL move 8 5 | Theme | lower than last night's | Power and what it costs the body |
+| 100-12.2.v00.310.001 | PROVISIONAL move 8 6 | Ability limit | can't use her powers for now |  |
+| 100-12.2.v00.800.002 | PROVISIONAL move 8 6 | Theme | spent what she had left | Power and what it costs the body |
+| 100-12.2.v00.610.001 | PROVISIONAL move 9 4 | Used | behind her door |  |
+| 100-12.2.v00.610.002 | PROVISIONAL move 11 5 | Used |  |  |

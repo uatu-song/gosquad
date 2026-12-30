@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P34.2.p04.650.001 | PROPOSED treatment 7 | Occurs | 7 to 9 | Ahdia Bacchus, Dr. Ryu Matsuda |
+| 920-P34.2.b04.650.001 | treatment 7 | Occurs | 7 to 9 | Ahdia Bacchus, Dr. Ryu Matsuda |

@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 830-9.2.p00.650.001 | PROPOSED speech and shot 8 | Occurs | A sound like a whip crack and a wet thud |  |
+| 830-9.2.b00.650.001 | speech and shot 8 | Occurs | A sound like a whip crack and a wet thud |  |

@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 340-P2.2.p00.220.001 | PROPOSED backstage scene 7 | Wears | puts them on | Geneva Windrow |
+| 340-P2.2.b00.220.001 | backstage scene 7 | Wears | puts them on | Geneva Windrow |

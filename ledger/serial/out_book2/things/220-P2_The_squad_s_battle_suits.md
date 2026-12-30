@@ -2,11 +2,18 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 220-P2.2.b02.220.001 | shot 2.2 | Wears | a blur of black with a purple stripe (chapter's colours note) | Tess Whitford, The suit stripes, one colour per member |
+| 220-P2.2.b02.220.002 | shot 2.4 | Wears | a blur of black with one stripe colour, which member is not set (chapter's colours note) | The Go Squad, The suit stripes, one colour per member |
+| 220-P2.2.b02.220.003 | shot 2.5 | Wears | a second stripe colour, which member is not set (chapter's colours note) | The Go Squad, The suit stripes, one colour per member |
+| 220-P2.2.b02.220.004 | shot 2.6 | Wears | a third stripe colour, which member is not set (chapter's colours note) | The Go Squad, The suit stripes, one colour per member |
+| 220-P2.2.b03.610.001 | debate 1 | Used | on everyone around her | The suit stripes, one colour per member |
+| 220-P2.2.b03.210.001 | debate 3 | Looks | black with one stripe colour each |  |
+| 220-P2.2.b03.610.002 | debate 3 | Used | come off in pieces |  |
+| 220-P2.2.b03.610.003 | debate 3 | Used | one stripe colour each, matching what Korede saw | The suit stripes, one colour per member |
 
 ## Rulings (2)
 
@@ -14,11 +21,3 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 220-P2.2.r03.900.001 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, Tess Whitford, The Go Squad, Ahdia's penthouse, The MCC, Ahdia's room, The squad's debate after the march |
 | 220-P2.2.r03.900.002 | B-0347 | Ruled | In the MCC, roof and penthouse scene after the rescue (the debate), Ahdia is wearing a bathrobe and slippers while the others come out of their battle suits. | Ahdia Bacchus, Ahdia's penthouse, The MCC, The squad's debate after the march, Ahdia's bathrobe and slippers |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 220-P2.2.p03.610.001 | PROPOSED debate 1 | Used | on everyone around her | The suit stripes, one colour per member |
-| 220-P2.2.p03.610.002 | PROPOSED debate 3 | Used | come off in pieces |  |
-| 220-P2.2.p03.610.003 | PROPOSED debate 3 | Used | one stripe colour each, matching what Korede saw | The suit stripes, one colour per member |

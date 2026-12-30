@@ -2,9 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (2)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 350-P5.2.p00.610.001 | PROPOSED backstage scene 1 | Used |  |  |
-| 350-P5.2.p00.610.002 | PROPOSED backstage scene 2 | Used | hands her half | Geneva Windrow |
+| 350-P5.2.b00.610.001 | backstage scene 1 | Used |  |  |
+| 350-P5.2.b00.610.002 | backstage scene 2 | Used | hands her half | Geneva Windrow |

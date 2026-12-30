@@ -2,16 +2,11 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 610-3.2.b02.300.001 | shot 2.2 | Uses ability | suddenly elsewhere, twice | Tess Whitford |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 610-3.2.p03.300.001 | PROPOSED debate 1 | Uses ability | one group lands with her | Tess Whitford, Tess's own FAERIS drone |
-| 610-3.2.p03.610.001 | PROPOSED debate 8 | Used |  |  |
-| 610-3.2.p00.610.002 | PROPOSED station 4 | Used | why nobody just came to get him |  |
+| 610-3.2.b03.300.002 | debate 1 | Uses ability | one group lands with her | Tess Whitford, Tess's own FAERIS drone |
+| 610-3.2.b03.610.001 | debate 8 | Used |  |  |
+| 610-3.2.b00.610.002 | station 4 | Used | why nobody just came to get him |  |
