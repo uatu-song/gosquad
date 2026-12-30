@@ -721,3 +721,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The reader does not see Leah asking her employer for the transfer. The plan with Tess and the transfer are handled as a bit of montage, like in Ocean's Eleven.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0378
+
+## 2026-12-30: The team never suspects Tess (B-0380)
+
+**Joe, verbatim:** "One rework--nobody on the team actually thinks Tess is the shooter. That's Bourn suspicion that maybe the readers share, but the team doesn't buy it and they don't treat her differently."
+
+**Ruled:** Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it. The team does not buy it and does not treat Tess differently.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-BOURN
