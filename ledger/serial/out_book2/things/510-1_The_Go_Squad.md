@@ -73,7 +73,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b00.620.005 | move 18 7 | Knows | that Ahdia is home and exhausted, no reason to doubt it |  |
 | 510-1.2.b00.610.010 | move 20 10 | Used | nobody is there |  |
 
-## Rulings (83)
+## Rulings (84)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -153,13 +153,14 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.074 | B-0505 | Ruled | Ruth's lowest point moves to move 22 and her disbanding of the squad moves to move 24. (Was: disbands at 22, B-0205 and B-0472; lowest point at 24, B-0500.) | Ruth Carter, Disbanding the squad, Event: Ruth's lowest point, Event: Ruth disbands the squad |
 | 510-1.2.r00.900.075 | B-0510 | Ruled | There is lots of leeway in what the infected crowd does and sees, because the mob will not remember anything after the squad neutralize Eidolon, at least for the conclusion of this book. (Covers Leta and Korede turning on Tess, and what the crowd sees at the unmasking.) | Eidolon, Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Korede Owolowo, Leta Owolowo, Event: The squad neutralize Eidolon, and the mob remembers nothing |
 | 510-1.2.r19.900.076 | B-0517, changed in part by B-0518 | Ruled | The FAERIS teleports Tess away from the garage before she wants to leave, because it is concerned about Ruth. Back to CADENS HQ, but Ruth is already gone. There FAERIS detects Eidolon and, before Tess can be infected, teleports her home. SETUP: they now have a FAERIS recording and analysis of Eidolon. PAYOFF: this is how the team learns more about Eidolon (where is not placed). Replaces Claude's reading in B-0514 and B-0515 that the drone only moves on her order at the end of move 19. | Tess Whitford, Eidolon, Translocation (FAERIS), Ruth Carter, CADENS, FAERIS, The FAERIS recording and analysis of Eidolon |
-| 510-1.2.r00.900.077 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.078 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.079 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.080 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.081 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.082 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.083 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r00.900.077 | B-0529 | Ruled | Approved by Joe (worded by Claude): at move 24 the enemy does not take the win because they simply cannot see it. No new drone power: they do not know who the squad are or where they live, so Ruth is beaten somewhere they cannot find, as a woman they have never seen unmasked. It stacks with B-0528 (blind to how close they are, the SecDef and Whitford make their own move instead of backing Kain). SETUP: the secret identity is what saves them at 24. PAYOFF: it is exactly what Ruth asks them to give up at the unmasking (B-0491). | Harding Kain, Ruth Carter, Chief John Whitford, The Secretary of Defense, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning |
+| 510-1.2.r00.900.078 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.079 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.080 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.081 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.082 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.083 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.084 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (22)
 

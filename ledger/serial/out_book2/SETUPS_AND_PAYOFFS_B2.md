@@ -1,11 +1,11 @@
 # Setups and payoffs, Book 2 so far
 
-124 setups. Joe's own: 95. Worded by Claude and approved by Joe: 1. A reader's picks: 28. The three kinds are in separate parts of this page.
+125 setups. Joe's own: 95. Worded by Claude and approved by Joe: 2. A reader's picks: 28. The three kinds are in separate parts of this page.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
 | No payoff yet | 9 |  | 7 | 16 |
-| Payoff ruled, no beat yet | 23 |  | 1 | 24 |
+| Payoff ruled, no beat yet | 23 | 1 | 1 | 25 |
 | Pays off in a later book | 24 |  |  | 24 |
 | Pays off in a provisional beat, expected to change | 5 |  | 4 | 9 |
 | Pays off in a ratified beat | 34 | 1 | 16 | 51 |
@@ -139,7 +139,13 @@
 | 710-P116 Leta tells Tess about the coming march | "Leta says hey hon, ready to go to the march? or something like that?" (B-0520, a maybe)<br>"It should just be one march." (B-0521)<br>"This march may need a SETUP, mentioned by Leta to Tess in one of their interactions" (B-0496, a maybe)<br>"Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta" (B-0495, a maybe) | **ruling B-0496** "mentioned by Leta to Tess in one of their interactions" [Joe: maybe]<br>**move 21 1** "hey hon, ready to go to the march?" |  | **move 21 6** "Victor and Ben get attacked by civilians they're trying to help" | The mention and the march are both in move 21, a few shots apart. Joe asked for the line as "something like that", so its wording is a placeholder. |
 | 710-P119 Tess takes her drone off Ruth, then realizes she failed her | "making Tess realize how she failed Ruth" (B-0511)<br>"She'll be fine, we'll be right back" (B-0512) | **move 19 4** "She'll be fine, we'll be right back, we have to" | **ruling B-0511** "prevent, not neutralize, Eidolon from infecting someone it protects"<br>**move 20 8a** "Ruth is already gone" [reader's pick] | **move 21 9** "She understands what it would have been doing over Ruth" | The place of the realization is Claude's pick, ratified with the move. The reason Tess gives the drone is still a blank Joe left to fill. |
 
-## Worded by Claude, approved by Joe (1)
+## Worded by Claude, approved by Joe (2)
+
+### Payoff ruled, no beat yet (1)
+
+| Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
+|---|---|---|---|---|---|
+| 710-P125 The secret identity saves the squad, then Ruth asks them to give it up | Joe's answer: "That's good" (B-0529) | **ruling B-0529** "the secret identity is what saves them at 24" [reader's pick] |  | **ruling B-0529** "it is exactly what Ruth asks them to give up at the unmasking" [reader's pick]<br>**ruling B-0491** "Then she tells them what to do: unmask" [reader's pick] | Joe asked whether the enemy simply can't see the win; the identity as the reason, and the pairing with the unmasking, were worded by Claude. No new drone power. Neither moment has a beat. |
 
 ### Pays off in a ratified beat (1)
 

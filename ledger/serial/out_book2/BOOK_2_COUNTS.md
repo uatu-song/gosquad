@@ -3,7 +3,7 @@
 - Ratified shots coded: 232: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 646 in force (448 for Book 2, 198 for the series). 20 replaced rulings are left out of the counts and listed at the end. 10 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 647 in force (449 for Book 2, 198 for the series). 20 replaced rulings are left out of the counts and listed at the end. 10 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -55,7 +55,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Looks | Wears | Body | Mind | Uses ability | Ability limit | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme | Holds point of view | Makes a joke | Makes a pop culture reference |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 3.1 | 5 | 31 | 5 | 1 |  |  |  |  |  | 1 |  | 1 |  | 3 | 2 | 2 |  |  | 3 |  | 1 |  |
-| 100-2 | Ruth Carter | debate 3 | 37 | 112 | 22 |  | 2 |  | 3 | 3 | 3 | 5 | 1 | 1 |  | 14 | 18 | 22 | 10 | 8 | 4 |  |  |  |
+| 100-2 | Ruth Carter | debate 3 | 37 | 113 | 22 |  | 2 |  | 3 | 3 | 3 | 5 | 1 | 1 |  | 14 | 18 | 22 | 10 | 8 | 4 |  |  |  |
 | 100-3 | Carl Tucker |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-10 | Faraz Bacchus |  |  | 21 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -65,11 +65,11 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 100-20 | Victor Hernandez | 1.6 | 24 | 44 | 5 |  | 3 | 1 | 2 | 2 | 2 | 1 | 1 |  | 2 | 7 | 13 | 16 | 5 | 3 | 6 |  | 3 |  |
 | 100-21 | Leah Turner | debate 3 | 39 | 76 | 4 | 1 | 2 |  | 6 | 8 | 2 | 2 | 2 | 4 |  | 13 | 19 | 21 | 10 | 4 | 11 |  | 5 |  |
 | 100-22 | Dr. Jericho | move 19 6 | 7 | 42 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 3 | 6 | 1 | 1 |  |  |  |  |
-| 100-23 | Harding Kain | debate 9 | 24 | 45 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 9 | 2 | 8 |  | 1 |  |
-| 100-32 | Chief John Whitford | debate 9 | 29 | 10 | 3 |  |  |  |  |  | 2 |  |  |  |  | 7 | 20 | 8 | 15 | 1 | 3 |  |  |  |
+| 100-23 | Harding Kain | debate 9 | 24 | 46 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 9 | 2 | 8 |  | 1 |  |
+| 100-32 | Chief John Whitford | debate 9 | 29 | 11 | 3 |  |  |  |  |  | 2 |  |  |  |  | 7 | 20 | 8 | 15 | 1 | 3 |  |  |  |
 | 100-55 | Director Harriet Bourn | treatment 7 | 21 | 30 | 11 |  | 1 |  |  |  | 1 |  |  |  |  | 5 | 12 | 9 | 7 | 3 | 2 |  | 1 |  |
 | 100-66 | Dr. Ryu Matsuda | treatment 2 | 18 | 40 | 5 |  |  | 1 | 2 | 2 | 1 | 1 |  |  |  | 9 | 9 | 14 | 4 | 4 | 3 |  | 3 |  |
-| 100-76 | The Secretary of Defense | backstage scene 5 | 7 | 8 |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 2 | 4 |  |  |  |  |  |
+| 100-76 | The Secretary of Defense | backstage scene 5 | 7 | 9 |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 2 | 4 |  |  |  |  |  |
 | 100-132 | Howitzer, CADENS operative | treatment 8 | 1 | 4 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-133 | Greyhound, CADENS operative | treatment 8 | 1 | 5 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-134 | Mercury, CADENS operative |  |  | 3 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -108,7 +108,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | In this class |
 |---|---|---|---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 1.9 | 62 | 75 | 6 |  | 62 |
+| 180-1 | THE POLICE, everything | 1.9 | 62 | 76 | 6 |  | 62 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | debate 9 | 22 | 18 | 2 |  | 22 |
 | 180-5 | Regular police officers | 1.9 | 32 | 18 | 3 |  | 32 |
 | 180-12 | Cosmic beings | tearing 4 | 5 | 43 |  |  | 5 |
@@ -438,7 +438,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Wears | Mind | Uses ability | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 1.5 | 32 | 83 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 10 | 5 | 11 |
+| 510-1 | The Go Squad | 1.5 | 32 | 84 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 10 | 5 | 11 |
 | 510-2 | Victor's non-profit | move 19 14 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |
 
 ## 520 Organizations: police, military, government
@@ -627,7 +627,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 710-P98 | The reader is made to like Geneva before the shot | backstage scene 2 | 5 |  |  |  |  |  | 3 | 1 | 1 |
 | 710-P99 | Ahdia looks like they messed up; it was a sacrifice play | rewind 9 | 2 |  |  |  |  |  | 1 | 1 |  |
 | 710-P100 | Everyone's separate investigations come together | hall afterward 7 | 4 |  | 1 |  |  |  | 3 | 1 |  |
-| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | move 12 3 | 3 | 11 |  |  |  |  | 1 | 2 |  |
+| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | move 12 3 | 3 | 12 |  |  |  |  | 1 | 2 |  |
 | 710-P102 | After death Geneva is the "what if" everyone laments | move 12 5 | 2 |  | 1 |  |  |  | 1 | 1 |  |
 | 710-P103 | Tess leaves Ruth unwatched, then gets her head right | move 13 5 | 3 |  |  |  |  | 1 | 2 |  | 1 |
 | 710-P104 | Kain saves himself and breaks Eidolon's hold on the crowd | move 15 4 | 1 |  |  |  |  |  | 1 |  |  |
@@ -650,6 +650,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 710-P122 | Leta is petrified at the march, then steps in front of a mob | move 21 8 | 2 |  |  |  |  |  | 1 | 1 |  |
 | 710-P123 | The one march to TRIOMF headquarters | move 21 1 | 11 | 2 |  |  | 2 | 9 |  |  |  |
 | 710-P124 | The enemy fails to finish because its members want different things |  |  |  |  |  |  |  |  |  |  |
+| 710-P125 | The secret identity saves the squad, then Ruth asks them to give it up |  |  |  |  |  |  |  |  |  |  |
 
 ## 720 Story: secrets
 
@@ -1021,7 +1022,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 920-P173 | Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them | move 21 5 | 1 | 2 |  |  | 1 |  |  |  |
 | 920-P174 | Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth | move 21 8 | 1 | 2 |  |  | 1 |  |  |  |
 | 920-P175 | Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta | move 21 10 | 1 | 1 |  |  | 1 |  |  |  |
-| 920-P176 | Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it |  |  | 1 |  |  |  |  |  |  |
+| 920-P176 | Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning |  |  | 2 |  |  |  |  |  |  |
 
 ## In Book 1 and not in Book 2 so far
 

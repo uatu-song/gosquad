@@ -1853,9 +1853,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: move 24, moved there from 22; no beats yet
 - Rulings: B-0205, B-0505
 
-**T5.2110.121~2899.931** The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it (920-P176; somewhere between)
-- Placed by: move 24; Joe's favorite of three reasons, held; no beats yet
-- Rulings: B-0528
+**T5.2110.121~2899.931** The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning (920-P176; somewhere between)
+- Placed by: move 24; the reason for stepping in is Joe's favorite of three, held; no beats yet
+- Rulings: B-0528, B-0529
 
 **T5.2110.190~2899.970** Ruth takes CR-7 for herself in a panic and injects Leah instead (920-P158; somewhere between)
 - Placed by: before the unmasking; which move is not placed
