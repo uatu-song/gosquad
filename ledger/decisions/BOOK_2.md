@@ -1035,3 +1035,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Move 17 needs a drastic escalation in police tactics. They do a roundup and Leah gets caught up in it. In civilian clothes, she notices a demonstration being dealt with by excessive force. She can't stand by and watch, and sticks her nose in where it doesn't belong. She gets rounded up. This replaces the arrest in her coffee shop. ("Maybe wild cheese" in the message is not understood; asked.)
 
 **Filed:** ARCS:CHR-LEAH; amends B-0410
+
+## 2026-12-30: Move 17: the police use a sound cannon and tear gas (B-0420)
+
+**Joe, verbatim:** "use some of the more known extreme police tactics like Sonnet disruptors or whatever they're called that just blasts noise and tear gas."
+
+**Ruled:** The roundup uses some of the better known extreme police tactics: the sonic device that just blasts noise (a sound cannon; the real device is the long range acoustic device, LRAD) and tear gas.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0419
