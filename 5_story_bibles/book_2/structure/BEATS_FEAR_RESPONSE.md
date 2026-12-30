@@ -62,7 +62,9 @@ Joe: chapter 3's flashback leads back into the present day, right after the Go S
 - Staging (Joe): Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. They get out of the MCC onto the roof and keep walking, undoing their battle suits (an excuse to describe the suits through actions), and enter the penthouse still talking. Some go straight to the kitchen for a snack, others find a cozy spot to be on their phones, and so on, all while the dialogue continues.
 - Ahdia slips into her room.
 
-### The debate — beats PROPOSED by Claude 2026-12-30, revised with Joe's additions the same night; NOT ratified
+### The debate (MOVE 2, with the treatment that follows) — beats PROPOSED by Claude 2026-12-30, revised with Joe's additions the same night; NOT ratified
+
+Joe, 2026-12-30: the debate's three locations are move 2's shots. Move 2 runs from the arrival at the MCC through the debate to the treatment with Ryu.
 
 Outlined like a Curb script (Joe, B-0295): what happens and who takes which side, no dialogue lines except the ones Joe gave. Characteristics come through behaviour. The chapter's trick (Joe, B-0298): a lot of detail carried through conversation while they move from place to place. "The writing in this chapter has to be tight as a drum." Sources: suit details Book 1 30:325; Kain's size and end 27:53, 28:5, 28:141-159; his press conference 30:243-247, 30:365-375. Joe's own points: Ben's gang line, the enemy, the chief and Kain, the recap joke, Isaiah and Webb, the engineer line (probably Ruth's), Victor in holding, Ahdia light over pain, the staging, Ahdia slipping away. The rest is Claude's proposal.
 

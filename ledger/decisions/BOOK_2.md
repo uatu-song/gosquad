@@ -303,3 +303,11 @@ Ahdia answers, "I'm saying it out loud to see if it sounds less insane." A eyes 
 **Ruled:** Both stand: the brief poetic prologue (under a page), and the ten-shot tearing chapter used right after Geneva is shot, as the full telling (shots 1-8 what already happened, 9-10 the deployment). To be massaged into place when the book gets there. This reverses 'replace' from B-0309.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX; replaces B-0309
+
+## 2026-12-30: Move 2 includes the debate (B-0312)
+
+**Joe, verbatim:** "what do you mean no shots for move 2? We went through 3 locations?"
+
+**Ruled:** Move 2 is the debate (MCC, roof, penthouse) together with the CR-7 treatment with Ryu that follows it. The debate's beats are move 2's shots; it is not a piece outside the move map.
+
+**Filed:** CHAPTERS:CH-2-03, CHAPTERS:CH-2-04, ARCS:CHR-AHDIA
