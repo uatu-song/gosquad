@@ -3,7 +3,7 @@
 - Ratified shots coded: 210: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 617 in force (421 for Book 2, 196 for the series). 18 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 618 in force (422 for Book 2, 196 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -16,7 +16,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 5 | 27 | 5 | 1 |
-| 100-2 | Ruth Carter | 25 | 94 | 22 |  |
+| 100-2 | Ruth Carter | 25 | 95 | 22 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 39 | 130 | 4 |  |
@@ -26,10 +26,10 @@
 | 100-21 | Leah Turner | 38 | 70 | 3 | 1 |
 | 100-22 | Dr. Jericho | 5 | 41 | 4 |  |
 | 100-23 | Harding Kain | 23 | 42 | 2 |  |
-| 100-32 | Chief John Whitford | 28 | 10 | 3 |  |
+| 100-32 | Chief John Whitford | 28 | 9 | 3 |  |
 | 100-55 | Director Harriet Bourn | 21 | 30 | 10 |  |
 | 100-66 | Dr. Ryu Matsuda | 16 | 38 | 4 |  |
-| 100-76 | The Secretary of Defense | 7 | 8 |  |  |
+| 100-76 | The Secretary of Defense | 7 | 7 |  |  |
 | 100-132 | Howitzer, CADENS operative | 1 | 4 | 1 |  |
 | 100-133 | Greyhound, CADENS operative | 1 | 5 | 1 |  |
 | 100-134 | Mercury, CADENS operative |  | 3 | 1 |  |
@@ -67,7 +67,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 61 | 72 | 6 |  |
+| 180-1 | THE POLICE, everything | 61 | 71 | 6 |  |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 19 | 15 | 2 |  |
 | 180-5 | Regular police officers | 32 | 15 | 3 |  |
 | 180-12 | Cosmic beings | 5 | 43 |  |  |
@@ -109,7 +109,7 @@
 | 195-P1 | The whole being Eidolon is torn from | 6 | 2 |  |  |
 | 195-P2 | The other colours, scattered when fear is torn out | 2 |  |  |  |
 | 195-P3 | The city's dogs | 2 |  |  |  |
-| 195-P4 | Eidolon | 11 | 41 | 3 |  |
+| 195-P4 | Eidolon | 11 | 43 | 3 |  |
 | 195-P5 | The Helminth |  | 6 |  |  |
 
 ## 210 Tech: FAERIS and its parts
@@ -483,7 +483,7 @@
 | 710-48 | Eighteen months to live |  | 1 |  |  |
 | 710-59 | The squad fights without powers | 4 |  | 8 |  |
 | 710-79 | The Seed has gone dormant |  | 2 |  |  |
-| 710-P1 | The march | 7 | 14 |  |  |
+| 710-P1 | The march | 7 | 15 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 4 | 3 |  |  |
 | 710-P3 | The kettle and the pile | 9 | 8 |  |  |
 | 710-P4 | The million views | 7 | 4 |  |  |
@@ -492,7 +492,7 @@
 | 710-P7 | Geneva's assassination | 21 | 32 | 5 |  |
 | 710-P8 | The convention and Geneva's speech | 13 | 10 |  |  |
 | 710-P9 | Suspicion falls on Tess |  | 6 | 4 |  |
-| 710-P10 | The policeman's ball | 6 | 24 |  |  |
+| 710-P10 | The policeman's ball | 6 | 23 |  |  |
 | 710-P11 | The squad goes back to basics without powers | 2 | 2 | 8 |  |
 | 710-P12 | Firas haunts Ruth |  | 1 | 2 |  |
 | 710-P13 | The second march and riot |  | 3 |  |  |
@@ -938,7 +938,7 @@
 | 920-P152 | Event: Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods | 1 |  |  |  |
 | 920-P153 | Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |  | 2 |  |  |
 | 920-P154 | Event: Ruth disbands the squad |  | 1 |  |  |
-| 920-P155 | Event: Eidolon targets Ruth inside CADENS, and Ruth panics |  | 2 |  |  |
+| 920-P155 | Event: Eidolon targets Ruth inside CADENS, and Ruth panics |  | 4 |  |  |
 | 920-P156 | Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |  | 2 |  |  |
 | 920-P157 | Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask |  | 1 |  |  |
 
@@ -992,6 +992,7 @@ About method, tone or the book as a whole.
 - B-0125: TENTATIVE: moves 18 to 22 carry the riot in which Korede is saved and taken out of the fight (18), Leah is incapacitated saving him, Ruth faces the choice between him and Leta, and Leta is lost (22). Everything on the map is tentative and subject to change. (replaced by B-0136)
 - B-0201: Moves 19 and 20 are Tess scenes: impulsive moves that cost the team. (19: she goes at the visible Kain and misses; 20: she scrambles to cover it.) Tess's pieces: the f1 rook and the f-pawn. (replaced by B-0203)
 - B-0202: Move 19: Tess's impulsive move is against Kain by extension, meaning Chief Whitford. She could be defying her father or attacking him in some non-literal way that does not have the intended effect. (replaced by B-0203)
+- B-0206: Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision. (replaced by B-0499)
 - B-0237: Chapter 4 (move 2) is a scene around Ahdia's CR-7: a treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her. (replaced by B-0323)
 - B-0305: The recap joke is the sanity check, Ahdia's: "I'm saying it out loud to see if it sounds less insane. He got as tall as this building, we folded him into a hole in the universe like a lawn chair, and he's on channel six. Nope. Still insane." Wording by Claude, picked by Joe; his to adjust in prose. (replaced by B-0306)
 - B-0306: The Book 1 recap in the debate is a three-part exchange, in Joe's sequence: Ahdia's 'Previously, on Go Squad' line (magic rock, forty feet, black hole, morning shows); Tess: 'Who are you explaining this to? We were all there.' Ahdia: 'Somebody might've missed it.'; then Ahdia: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' Full text in the said field and the beats file. (replaced by B-0307)

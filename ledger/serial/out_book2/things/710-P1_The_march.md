@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 710-P1.2.b00.610.005 | speech and shot 4 | Used | its chant |  |
 | 710-P1.2.b00.610.006 | dinner at Tess's 4 | Used | what the intel is for |  |
 
-## Rulings (14)
+## Rulings (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -32,3 +32,4 @@ Beats and rulings, not finished pages.
 | 710-P1.2.r01.900.012 | B-0299 | Ruled | During chapter 1 the marchers do a call and response: 'Say his name!' / 'Isaiah Bennett!' | Isaiah Bennett, The marchers |
 | 710-P1.2.r04.900.013 | B-0322 | Ruled | The convention does not have to be on the same night as the chapter 1 march. (Claude's assumption, to confirm: the treatment with Ryu moves to the convention day too, since the lift ties them together.) | Geneva Windrow, Dr. Ryu Matsuda, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech |
 | 710-P1.2.r00.900.014 | B-0496 | Ruled | SETUP (stated by Joe as such): the Isaiah Bennett march of moves 20-21 may need a setup, mentioned by Leta to Tess in one of their interactions. PAYOFF: the march itself, where Victor and Ben are overwatch and civilians turn on them (B-0495, B-0472). Which Leta and Tess interaction carries it is not placed. | Leta Owolowo, Tess Whitford, Ben Bukowski, Victor Hernandez, Isaiah Bennett |
+| 710-P1.2.r00.900.015 | B-0498 | Ruled | What happens after Ruth is infected at move 20 needs rethinking. She should come out of Eidolon's hold after a few moves, closer to the climax. (Whether the march at 20-21 stays a march: 'Maybe'.) When exactly she comes out is not placed. | Ruth Carter, Eidolon, Event: Eidolon targets Ruth inside CADENS, and Ruth panics |

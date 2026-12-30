@@ -12592,7 +12592,9 @@
 "why": "after the drone leaves in move 19; how long after is not set, no beats yet",
 "by": [
 "B-0470",
-"B-0484"
+"B-0484",
+"B-0498",
+"B-0499"
 ],
 "part": [],
 "seen": []

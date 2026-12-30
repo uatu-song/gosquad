@@ -33,9 +33,11 @@ P* B-0188 is what lets them function
 N What Leah's flashback shows is not set. The moment where the training keeps the squad on their feet against Eidolon has no beat.
 = ruthfear|710|Ruth's fear is losing the people she loves, and Firas's answer to it
 J B-0486 "That same reassurance eventually gets applied to her teammates"
+J B-0498 "She should come out of it after a few moves, closer to the climax"
 J B-0484 "she eventually gets out of the hold of Eidolon is another Firas flashback"
 S 1:30:189 I can't lose any of you, too
 S* B-0484 Ruth panics
+R* B-0498 closer to the climax
 R* B-0485 The Firas flashback that frees Ruth from Eidolon should be very tender and sweet
 P* B-0487 the realization that together they are unbeatable
 P* B-0491 her realization (together they are unbeatable)
@@ -63,7 +65,7 @@ S 1:12:27 we may have to discuss . . . disbanding
 S 1:30:167 we're not the Go Squad without Firas
 S* B-0470 Ruth is exposed, and Eidolon targets her
 P* B-0472 Ruth disbands them
-N Shape only, moves 20 to 22; no beats.
+N Shape only, moves 20 to 22; no beats. Joe wants what follows Ruth's infection rethought (B-0498).
 = squadback|710|The squad comes apart and comes back together
 J B-0488 "Tess' final act before the end is coalescing the squad back together"
 J B-0489 "that's all connected. Right before they unmask, she motivates the team to come together"
@@ -183,8 +185,7 @@ N The line itself is Joe's to give. The click has no beat.
 = houseguest
 J B-0206 "something they say alludes to the decision Bourn makes to remove Ruth"
 S* M15:5b Bourn's house guest not being a problem much longer
-P* B-0206 Bourn removes Ruth from CADENS
-N Bourn removing Ruth (move 24) has no beat.
+N Joe has dropped Bourn removing Ruth (move 24, B-0499), which this line pointed at. The line is still in the ball scene and now has no payoff.
 = cahoots
 J B-0161 "She uncovers the secdef and her father are in cahoots during the policeman's ball"
 S M15:2 the Secretary of Defense, an old friend
@@ -319,12 +320,14 @@ P* M9:6b Each of them doing cool parkour stuff
 R M12:4 Sharp, fast, no battle suits
 R M18:3 their trademark move
 = ruthinside
+J B-0499 "She's been infected. That's now the consequence"
 J B-0113 "doesn't know who she can trust on the inside"
 S* A:7 does not give any of them the next order
 S M9:9 She cannot ask her own floor
 P* M9:12 Ruth inside the building, looking
 R M10:2 she looks at who looks at her
 R M19:6 Ruth does not ask who shot Geneva
+P* B-0499 she has been infected by Eidolon
 = bournknows|750|"And tell Ms. Whitford I say hello"
 J B-0377 "They think they're being sneaky"
 S* M10:1 on a line of her own along rooftops and rail tops

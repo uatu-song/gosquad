@@ -1796,7 +1796,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2100.200~2899.900** Eidolon targets Ruth inside CADENS, and Ruth panics (920-P155; somewhere between)
 - Placed by: after the drone leaves in move 19; how long after is not set, no beats yet
-- Rulings: B-0470, B-0484
+- Rulings: B-0470, B-0484, B-0498, B-0499
 
 ## T5.2110 Kain steps into the middle
 

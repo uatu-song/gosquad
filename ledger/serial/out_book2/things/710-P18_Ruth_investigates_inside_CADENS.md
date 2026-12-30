@@ -10,6 +10,12 @@ Beats and rulings, not finished pages.
 | 710-P18.2.b00.610.001 | move 15 5b | Used |  |  |
 | 710-P18.2.b00.635.001 | move 19 6 | Setup returns | "Ruth does not ask who shot Geneva" (reader's pick) |  |
 
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P18.2.r00.640.001 | ruling B-0499 | Pays off | "she has been infected by Eidolon" (named by Joe) |  |
+
 ## Rulings (1)
 
 | Code | Source | Concept | What | With |

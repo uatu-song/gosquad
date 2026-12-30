@@ -43,7 +43,7 @@ e r_decoy T5.2040.020~2050.010 span | Ahdia tries to take Kain and gets a decoy,
 e r_eidoloncadens T5.2010.110~2030.010 span | Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there | before Ruth's first visit, where she sees them; when it began is not ruled, the start here is only the night of the shooting
  b B-0474 B-0476
 e r_eidolontakesruth T5.2100.200~2899.900 span | Eidolon targets Ruth inside CADENS, and Ruth panics | after the drone leaves in move 19; how long after is not set, no beats yet
- b B-0470 B-0484
+ b B-0470 B-0484 B-0498 B-0499
 e r_vbattacked T5.2110.100~2899.910 span | Victor and Ben are attacked by the civilians they are helping, and Tess saves them | moves 20 to 21, shape only
  b B-0472 B-0495
 e r_disbands T5.2110.110~2899.920 span | Ruth disbands the squad | after the attack, shape only
