@@ -171,3 +171,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The benevolent racism at the ball is low-key character defining for Korede. He slowly gets radicalized, rendered complete when his sister (Leta) is killed. The ball is the slow simmer of rage he builds below the surface.
 
 **Filed:** ARCS:CHR-KOREDE
+
+## 2026-12-30: TRIOMF is the diamond mining company and the private security firm (B-0451)
+
+**Joe, verbatim:** "TRIOMF is also the name of the diamond mining company alongside the private security firm"
+
+**Ruled:** TRIOMF is the name of the diamond mining company as well as the private security firm.
+
+**Filed:** book-level
