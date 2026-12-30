@@ -545,3 +545,19 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The beat structures for moves 8, 9, 10 and 11 are ratified provisionally: they hold the place and are expected to change (as laid out they have no action and none of the back-to-basics parkour). The sections through move 7 stay fully ratified.
 
 **Filed:** book-level; amends B-0353
+
+## 2026-12-30: Parkour insertion: they talk while doing parkour (B-0355)
+
+**Joe, verbatim:** "okay so parkour insertion. Whatever the words that are being said are, can we have them doing parkour while they're saying it?"
+
+**Ruled:** Parkour goes into the provisional beats (moves 8 to 11) by having the squad do parkour while they say whatever is being said. The words stay; the bodies move under them.
+
+**Filed:** book-level
+
+## 2026-12-30: Move 9: Ruth announces while shucking the suit, then jumps (B-0356)
+
+**Joe, verbatim:** "They should use Ruth making that announcement while shucking off the battle suit, immediately followed by Ruth jumping off the side of a building. She's performing an advanced parkour move that brings her safely to the landing."
+
+**Ruled:** Ruth makes the back-to-basics announcement to the squad while shucking off her battle suit, immediately followed by jumping off the side of a building. She performs an advanced parkour move that brings her safely to the landing. Which move is not yet picked.
+
+**Filed:** ARCS:CHR-RUTH
