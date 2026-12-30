@@ -1694,3 +1694,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Joe repeated his instruction after Claude applied it only to the end of the move. Read now as covering the whole move: the drone never goes off without Tess. On the rooftop across from CADENS, on her order, it teleports her with it to where she needs to be; at the end it teleports her out again. Which 'her' he means (Tess or Ruth) was asked.
 
 **Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-19; amends B-0514
+
+## 2026-12-30: Move 19: the garage is where Tess learns about the clones (B-0516)
+
+**Joe, verbatim:** "The garage is where she learns about the clones"
+
+**Ruled:** Confirmed by Joe: the TRIOMF Security garage is where Tess learns about the Kain clones (move 19, shots 5 to 8). The teleport change (B-0515) leaves that as it is.
+
+**Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-19; amends B-0515
