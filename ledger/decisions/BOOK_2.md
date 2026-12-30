@@ -1790,3 +1790,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Move 21 (the march sets off and the people beside them turn; eleven shots, with Leta petrified and Korede crying) is ratified as laid out, on Joe's 'Go', read by Claude as ratify and move on. Claude's holding picks inside stay marked.
 
 **Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-21
+
+## 2026-12-30: Move 24: the enemy fails to finish because its members want different things (B-0528)
+
+**Joe, verbatim:** "The real gap is 24. The outline itself hedges, calling it "the moment of mercy, or delay". On the page, readers will ask why SecDef and Whitford step in when Ruth is already beaten. They could want her captured publicly, want the credit, or not trust Kain to have it. That last one is my favorite: the enemy fails to finish because its members want different things. It would make all three misses feel like one flaw, and it would set up 27, where the enemy's own blunder leans on the piece brought up at 24."
+
+**Ruled:** The real gap is move 24: why the Secretary of Defense and Whitford step in when Ruth is already beaten. Options Joe named: they want her captured publicly, want the credit, or do not trust Kain to have it. His favorite is the last: the enemy fails to finish because its members want different things. That makes all three of the enemy's misses (24, the miss after it, and 27) feel like one flaw. SETUP: the SecDef and Whitford piece brought up at 24. PAYOFF: move 27, where the enemy's own blunder leans on that piece. Stated as his favorite, so holding.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-RUTH
