@@ -1214,3 +1214,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.)
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-TESS, REL:CHR-LEAH+CHR-VICTOR; amends B-0440
+
+## 2026-12-30: Move 17: the arrest exchange is cut (B-0442)
+
+**Joe, verbatim:** ""You're under arrest." "For what?" "We'll figure that out." Is this line still in? It shouldn't be, makes no sense anymore"
+
+**Ruled:** The exchange "You're under arrest." "For what?" "We'll figure that out." is out of move 17. It makes no sense now that Leah is swept up in a mass roundup.
+
+**Filed:** ARCS:CHR-LEAH; replaces B-0407
