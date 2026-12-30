@@ -1366,3 +1366,19 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The drone's field adaptive abilities are the only way Ruth and Tess can maintain comms inside the secure CADENS facility. That is shared in move 10.
 
 **Filed:** CHAPTERS:CH-2-10, ARCS:CHR-TESS, ARCS:CHR-RUTH
+
+## 2026-12-30: Move 18: Tess teleports into the arena parking structure (B-0463)
+
+**Joe, verbatim:** "She teleports into the arena parking structure"
+
+**Ruled:** Tess teleports into the arena parking structure (by her FAERIS). Given in answer to whether a reminder of the drone is needed between moves 10 and 19: this is it.
+
+**Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-18; amends B-0438
+
+## 2026-12-30: Move 18: Tess and Victor teleport in together; why the drone is free (B-0464)
+
+**Joe, verbatim:** "Together. Ruth is involved, hence the availability."
+
+**Ruled:** Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-VICTOR, ARCS:CHR-RUTH; amends B-0463
