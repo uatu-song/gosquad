@@ -203,7 +203,7 @@ Joe: "finish all of them to complete the move." This covers the aftermath in the
 
 After this: the ten shots of the tearing (below).
 
-### Move 8: the morning after (Leah's counter, Ahdia benched, Ben held) — laid out by Claude 2026-12-30 with Joe's notes; RATIFIED by Joe 2026-12-30 ("ratify all beat structures up to 11"), B-0353
+### Move 8: the morning after (Leah's counter, Ahdia benched, Ben held) — laid out by Claude 2026-12-30; RATIFIED PROVISIONALLY by Joe 2026-12-30 ("okay ratify 8 to 11 provisionally"), B-0354: holds the place, expected to change (no action or new parkour in it yet)
 
 Rests on: the ten tearing shots sit right after the shot, then this. Eidolon is hidden, the reader sees effects and not the cause. Eidolon amplifies fear that is already there. Ryu diagnoses and explains why Ahdia cannot use her powers for now; the drain runs whether or not she rewinds, and that paradox fascinates him. Dictator news is dropped casually. Claude's, ratified with this section 2026-12-30: Leah's counter as the place the fear first shows; why Ben is held; that Ryu tells Ruth about the rewind.
 
@@ -216,7 +216,7 @@ Rests on: the ten tearing shots sit right after the shot, then this. Eidolon is 
 7. Ruth: so no buttons. Ryu: no buttons. Ruth looks at the palm of her own glove.
 8. A PRECINCT INTERVIEW ROOM. Ben, still in the security blazer, second coffee untouched. A detective wants to know what he saw on the catwalk. He saw an empty rig and no way in or out. He knows exactly one group of people who come and go like that. He says he saw nothing. They do not let him leave.
 
-### Move 9: Victor gets Ben out; Ruth takes the chair — laid out by Claude 2026-12-30 with Joe's notes; RATIFIED by Joe 2026-12-30 ("ratify all beat structures up to 11"), B-0353
+### Move 9: Victor gets Ben out; Ruth takes the chair — laid out by Claude 2026-12-30; RATIFIED PROVISIONALLY by Joe 2026-12-30 ("okay ratify 8 to 11 provisionally"), B-0354: holds the place, expected to change (no action or new parkour in it yet)
 
 Rests on: the squad goes back to basics with Ahdia out; Firas haunts Ruth; Kain is not a candidate until Geneva is dead, then he just announces, as an independent; Bourn comes to Ruth through back channels. Claude's, ratified with this section 2026-12-30: that Victor is the one who frees Ben and how; that the announcement lands here; Ryu as the back channel.
 
@@ -228,7 +228,7 @@ Rests on: the squad goes back to basics with Ahdia out; Firas haunts Ruth; Kain 
 6. Ben objects, on tactics. Victor answers him before Ruth has to, and then stands where he is, next to her. From here on that is where he stands.
 7. Ryu, at the door, on his way out, awkward: Overseer would like Ms. Bacchus's physician to come in. About her care. He holds out a visitor's badge. It is not about her care.
 
-### Move 10: Ruth goes inside CADENS — laid out by Claude 2026-12-30 with Joe's notes; RATIFIED by Joe 2026-12-30 ("ratify all beat structures up to 11"), B-0353
+### Move 10: Ruth goes inside CADENS — laid out by Claude 2026-12-30; RATIFIED PROVISIONALLY by Joe 2026-12-30 ("okay ratify 8 to 11 provisionally"), B-0354: holds the place, expected to change (no action or new parkour in it yet)
 
 Rests on: Bourn knows finding the shooter is a long shot given the clean entry and exit; her hope is Ruth, who gets into headquarters as a liaison and works as a secret investigator, watching for anyone she suspects; Bourn does not trust her own people (Claude's, from the hall beats). Claude's, ratified with this section 2026-12-30: the cover (Ahdia's physician); Tess in Ruth's ear; the police taking the case as the other side's overreach.
 
@@ -240,7 +240,7 @@ Rests on: Bourn knows finding the shooter is a long shot given the clean entry a
 6. A WALL OF SCREENS on the way out. Chief Whitford at a press conference: Caledonia PD has taken the convention hall and everything in it. Federal partners thanked and shown the door. Cut to Kain, praising the chief by first name.
 7. Tess, in her ear, goes quiet for the first time. Then: "That's my dad." Ruth keeps walking.
 
-### Move 11: Jericho helps — laid out by Claude 2026-12-30 with Joe's notes; RATIFIED by Joe 2026-12-30 ("ratify all beat structures up to 11"), B-0353
+### Move 11: Jericho helps — laid out by Claude 2026-12-30; RATIFIED PROVISIONALLY by Joe 2026-12-30 ("okay ratify 8 to 11 provisionally"), B-0354: holds the place, expected to change (no action or new parkour in it yet)
 
 Checked first: what is ruled about Jericho (hired by Bourn after Book 1 as the cataclysm expert; the brief exposition source; may appear through an overt and seemingly helpful act; the reader has no clue; suspicion is drawn at first to Tess because she teleports with the drones). Claude's, ratified with this section 2026-12-30: that his help is the thing that turns the suspicion on Tess; that the chance nobody sees is the chief's grab.
 
