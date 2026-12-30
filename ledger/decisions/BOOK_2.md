@@ -385,3 +385,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** To ease the contrivance of Ryu asking for a ride: (a) the exchange is the two of them flirting; (b) maybe he first calls Howitzer or Greyhound (NPCs), who give a reason they can't extract him anytime soon but say he can head to the convention for extraction with Overseer. It is more official than just 'can I get a ride?'
 
 **Filed:** CHAPTERS:CH-2-04, ARCS:CHR-RYU, REL:CHR-AHDIA+CHR-RYU; amends B-0316
+
+## 2026-12-30: The convention is not the same night as the march (B-0322)
+
+**Joe, verbatim:** "I don't think the convention has to be in the same night."
+
+**Ruled:** The convention does not have to be on the same night as the chapter 1 march. (Claude's assumption, to confirm: the treatment with Ryu moves to the convention day too, since the lift ties them together.)
+
+**Filed:** ARCS:CHR-GENEVA, CHAPTERS:CH-2-04
