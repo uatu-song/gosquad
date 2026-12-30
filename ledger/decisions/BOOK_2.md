@@ -1734,3 +1734,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Holding (asked as a question by Joe): after CADENS the drone teleports Tess home, to Leta. Leta says something like 'hey hon, ready to go to the march?'. This is the Leta-to-Tess mention of the march (SETUP, B-0496), and it leads straight into the march as the next thing. Whether move 21 is therefore the march was asked of Joe.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA, REL:CHR-TESS+CHR-LETA; amends B-0496
+
+## 2026-12-30: From move 21 on there is just one march (B-0521)
+
+**Joe, verbatim:** "It should just be one march. can the rest of the way be part of one day?"
+
+**Ruled:** It should just be one march from here: the march Leta asks Tess about (B-0520) and the climax march are the same march (to TRIOMF headquarters, B-0509). Resolves 'one too many march scenes' (B-0497). Joe also asks whether the rest of the way can be part of one day; asked, not ruled.
+
+**Filed:** book-level; amends B-0497
