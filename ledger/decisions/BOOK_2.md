@@ -1462,3 +1462,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ryu does not walk Ruth home. He teleports her with his own FAERIS. They are a flock, or group of drones. There is a whole backstory between Ryu and the FAERIS drones (not laid out here).
 
 **Filed:** ARCS:CHR-RYU, ARCS:CHR-RUTH, MECHANICS:MEC-FAERIS-TELEPORT, CHAPTERS:CH-2-20; amends B-0472
+
+## 2026-12-30: Move 20: Ruth panics; she gets out of Eidolon's hold later through a Firas flashback (B-0484)
+
+**Joe, verbatim:** "I think she panics. because the way that I envision she eventually gets out of the hold of Eidolon is another Firas flashback."
+
+**Ruled:** Under Eidolon, Ruth panics (not cold certainty). The way she eventually gets out of Eidolon's hold is another Firas flashback.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-20
