@@ -1654,3 +1654,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The march is organized to march on TRIOMF headquarters, to oppose Kain's presidency, which 'represents everything wrong with the country' or something. Which march this is (the one at moves 20-21, or the climax march at 31-34) was asked of Joe and is not yet answered.
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-KAIN; amends B-0495
+
+## 2026-12-30: Leeway: the mob remembers nothing once Eidolon is neutralized (B-0510)
+
+**Joe, verbatim:** "Remember, we have lots of leeway here because the mob won't remember anything after they neutralize Eidolon at least for the conclusion of this book"
+
+**Ruled:** There is lots of leeway in what the infected crowd does and sees, because the mob will not remember anything after the squad neutralize Eidolon, at least for the conclusion of this book. (Covers Leta and Korede turning on Tess, and what the crowd sees at the unmasking.)
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0187
