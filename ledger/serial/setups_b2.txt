@@ -37,6 +37,7 @@ J B-0498 "She should come out of it after a few moves, closer to the climax"
 J B-0484 "she eventually gets out of the hold of Eidolon is another Firas flashback"
 S 1:30:189 I can't lose any of you, too
 S* B-0484 Ruth panics
+S M20:6 A doctor taking her own pulse and losing count
 R* B-0505 Ruth's lowest point moves to move 22
 R* B-0498 closer to the climax
 R* B-0501 has her Firas flashback
@@ -94,6 +95,7 @@ R M19:4 It turns, slowly, back toward the building Ruth just walked into
 P M19:10 She goes on without it
 P* B-0478 With the drone gone at move 19, Ruth is exposed
 P* B-0470 Ruth is exposed, and Eidolon targets her
+P* M20:3 Nothing rides over her shoulder where the drone used to
 N That the drone was hiding Ruth from Eidolon is ruled; when the reader or the squad learns it is not set.
 = insidecomms
 J B-0462 "the only way they can maintain comms in their secure facility. That should be shared in move 10"
@@ -167,6 +169,7 @@ P* B-0168@3 neutralized by Ahdia's dictator show
 J B-0476 "CADENS operatives were already affected, from Ruth's observations. She just is the latest to succumb"
 S* M10:3 who is not sleeping, whose hands shake
 P* B-0476 Ruth is just the latest to succumb
+P* M20:2 the people Ruth noticed at move 10
 N It still reads as mourning in the beats. When anyone realizes what Ruth was looking at is not set.
 = squadconverge|710|Everyone's separate investigations come together
 J B-0162 "It is part of the conspiracy that they coalesce"
@@ -663,6 +666,7 @@ N What Jericho leaves out (that Eidolon is already inside CADENS) is background 
 = ryufaeris
 J B-0479 "There's a whole backstory between Ryu and FAERIS drones"
 S* B-0479 There is a whole backstory between Ryu and the FAERIS drones
+R M20:8 He calls his own
 N The backstory itself is not laid out and has no beat.
 = splainin|710|Ahdia's explanation is a gag that undercuts Eidolon
 J B-0349 "it plays a pivotal role in undercutting Eidolon in a climactic scene"
@@ -717,6 +721,7 @@ J B-0507 "Leah should still be limping but functional enough"
 J B-0501 "Leah makes a surprise last minute appearance, makes her able to take part of the unmasking event"
 S M18:7 Leah is out
 S 1:20:41 designed for trauma patients
+R M20:7 comes out with an auto injector in her coat pocket
 R* B-0503 CR-7 treats physical injury, which is what lets it work on Leah's knee
 P* B-0506 Leah arrives with Ruth in move 29
 P* B-0501 Leah makes a surprise last-minute appearance

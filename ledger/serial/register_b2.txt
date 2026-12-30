@@ -313,3 +313,6 @@ motherfaerissecret|720|Mother FAERIS is CADENS's dark secret, and Bourn is culpa
 +ruthfear||||losing people she loves/how much she loves him/Under Eidolon, Ruth panics/together they are unbeatable/Firas's reassurance
 +squadback||||coalescing the squad/brings everyone together/come together
 nickfury|740|Nick Fury (Bourn as the stand-in)||Nick Fury
+oldlab|440|Ruth's old lab at CADENS||
+cr7inj|230|The CR-7 auto injector Ruth takes||auto injector in
+kneebrace|350|Leah's knee brace||

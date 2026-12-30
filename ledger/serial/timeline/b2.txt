@@ -291,6 +291,12 @@ e b_eidolonnamed 2100.165 order | Jericho names Eidolon to Ruth | M19 6 and 9 to
  s M19:9-11 -tess
 e b_droneback 2100.170 order | The drone goes back to CADENS on its own | M19 12
  s M19:12-12
+e b_eidolontakes 2100.172 order | Eidolon moves through CADENS and closes on Ruth, and she panics | M20 1 to 6; read as the same night, straight after Jericho's door
+ s M20:1-6
+e b_takesinjector 2100.174 order | Ruth takes an auto injector from her old lab | M20 7; whether it belongs here or at move 22 is open
+ s M20:7-7
+e b_ryufindsruth 2100.176 order | Ryu finds Ruth and brings her back to the dark penthouse | M20 8 to 10
+ s M20:8-10
 e b_tessleta 2100.180 order | Leta and Tess at the apartment | M19 13 "later that night"
  s M19:13-13
 e b_kainhalf 2100.190 order | Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods | M19 14; before the podium by order of the garage scene, the beat does not say

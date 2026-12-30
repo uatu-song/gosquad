@@ -311,6 +311,7 @@
 230	21	firasbandage		Firas's bandages
 230	22	autoinj		The eight autoinjectors
 230	23	sling		Victor's sling
+230	P1	cr7inj		The CR-7 auto injector Ruth takes
 240	1	truck1	ITM-U-S-ARMY-TRUCK	The Army truck
 240	2	truck2	ITM-KIDNAPPERS-TRUCK	The truck at the museum
 240	3	squadcar		The squad car
@@ -696,6 +697,7 @@
 350	P20	koredebag		Korede's packed bag
 350	P21	phonebin		The bin of confiscated phones
 350	P22	podium2		Kain's podium the morning after the arena
+350	P23	kneebrace		Leah's knee brace
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -839,6 +841,7 @@
 440	23	hangar		The CADENS hangar
 440	P1	mcc	LOC-MCC ITM-MCC	The MCC
 440	P2	glasslab		The glass-sided lab where Jericho works
+440	P3	oldlab		Ruth's old lab at CADENS
 450	1	warehouse	ITM-KAIN-WAREHOUSE	Kain's dockside warehouse
 450	2	skylight		The dockside warehouse's roof windows
 450	3	catwalk		The dockside warehouse catwalk
@@ -2043,3 +2046,6 @@
 920	P160	r_leahback		Event: Leah arrives with Ruth, still limping
 920	P161	r_infected		Event: Leta and Korede are infected by Eidolon and turn on Tess
 920	P162	r_mobforgets		Event: The squad neutralize Eidolon, and the mob remembers nothing
+920	P163	b_eidolontakes		Event: Eidolon moves through CADENS and closes on Ruth, and she panics
+920	P164	b_takesinjector		Event: Ruth takes an auto injector from her old lab
+920	P165	b_ryufindsruth		Event: Ryu finds Ruth and brings her back to the dark penthouse
