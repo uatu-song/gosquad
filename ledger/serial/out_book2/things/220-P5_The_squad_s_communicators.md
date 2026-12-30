@@ -17,10 +17,9 @@ Beats and rulings, not finished pages.
 | 220-P5.2.v00.610.002 | PROVISIONAL move 11 6 | Used |  |  |
 | 220-P5.2.v00.610.003 | PROVISIONAL move 11 7 | Used | the open channel |  |
 
-## PROPOSED beats, not ratified, not in any total (3)
+## PROPOSED beats, not ratified, not in any total (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 220-P5.2.p00.610.001 | PROPOSED move 12 2 | Used |  |  |
 | 220-P5.2.p00.610.002 | PROPOSED move 12 3 | Used |  |  |
-| 220-P5.2.p00.610.003 | PROPOSED move 12 4 | Used |  |  |

@@ -211,7 +211,7 @@ Beats and rulings, not finished pages.
 | 100-12.2.v00.610.001 | PROVISIONAL move 9 4 | Used | behind her door |  |
 | 100-12.2.v00.610.002 | PROVISIONAL move 11 5 | Used |  |  |
 
-## PROPOSED beats, not ratified, not in any total (12)
+## PROPOSED beats, not ratified, not in any total (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -222,7 +222,6 @@ Beats and rulings, not finished pages.
 | 100-12.2.p00.500.001 | PROPOSED move 12 1 | Relationship |  | Ruth Carter |
 | 100-12.2.p00.800.001 | PROPOSED move 12 1 | Theme | nobody remarks on the wet slipper | Secrets and their cost |
 | 100-12.2.p00.860.001 | PROPOSED move 12 1 | Makes a joke | In these slippers? | Deadpan and dry wit, Self-deprecating |
-| 100-12.2.p00.610.001 | PROPOSED move 12 4 | Used | nobody says her name |  |
 | 100-12.2.p00.220.002 | PROPOSED move 12 6 | Wears | bathrobe |  |
 | 100-12.2.p00.240.001 | PROPOSED move 12 6 | Mind | as if at a word she has misspelled |  |
 | 100-12.2.p00.600.001 | PROPOSED move 12 6 | Acts | alone, watches the same speech with the sound off, turns it off |  |

@@ -45,11 +45,10 @@ Beats and rulings, not finished pages.
 | 910-1.2.v00.700.006 | PROVISIONAL move 11 1 | Time | last year |  |
 | 910-1.2.v00.700.007 | PROVISIONAL move 11 6 | Time | night |  |
 
-## PROPOSED beats, not ratified, not in any total (4)
+## PROPOSED beats, not ratified, not in any total (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 910-1.2.p00.700.001 | PROPOSED move 12 1 | Time | early |  |
 | 910-1.2.p00.700.002 | PROPOSED move 12 2 | Time | yesterday, last night |  |
-| 910-1.2.p00.700.003 | PROPOSED move 12 4 | Time | last night |  |
-| 910-1.2.p00.700.004 | PROPOSED move 12 6 | Time | the same speech |  |
+| 910-1.2.p00.700.003 | PROPOSED move 12 6 | Time | the same speech |  |

@@ -30,9 +30,8 @@ Beats and rulings, not finished pages.
 | 830-14.2.v00.650.005 | PROVISIONAL move 11 4 | Occurs | Neither speaks |  |
 | 830-14.2.v00.650.006 | PROVISIONAL move 11 5 | Occurs | He means it |  |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-14.2.p00.650.001 | PROPOSED move 12 1 | Occurs | Nobody remarks on it |  |
-| 830-14.2.p00.650.002 | PROPOSED move 12 4 | Occurs | Nobody says Ahdia |  |

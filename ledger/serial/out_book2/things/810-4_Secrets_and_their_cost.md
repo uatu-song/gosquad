@@ -26,10 +26,9 @@ Beats and rulings, not finished pages.
 | 810-4.2.v00.800.004 | PROVISIONAL move 10 3a | Theme | they think they are being sneaky | Ruth Carter, Tess Whitford |
 | 810-4.2.v00.800.005 | PROVISIONAL move 11 4 | Theme | neither speaks | Tess Whitford |
 
-## PROPOSED beats, not ratified, not in any total (3)
+## PROPOSED beats, not ratified, not in any total (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-4.2.p00.800.001 | PROPOSED move 12 1 | Theme | nobody remarks on the wet slipper | Ahdia Bacchus |
-| 810-4.2.p00.800.002 | PROPOSED move 12 4 | Theme | nobody says Ahdia | The Go Squad |
-| 810-4.2.p00.800.003 | PROPOSED move 12 6 | Theme | alone with it | Ahdia Bacchus |
+| 810-4.2.p00.800.002 | PROPOSED move 12 6 | Theme | alone with it | Ahdia Bacchus |

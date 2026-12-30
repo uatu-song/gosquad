@@ -18,7 +18,7 @@
 | 100-2 | Ruth Carter | 5 | 57 | 22 | 2 |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
-| 100-12 | Ahdia Bacchus | 30 | 114 | 4 | 3 |
+| 100-12 | Ahdia Bacchus | 30 | 114 | 4 | 2 |
 | 100-16 | Ben Bukowski | 19 | 21 | 5 | 1 |
 | 100-19 | Tess Whitford | 16 | 31 | 7 | 1 |
 | 100-20 | Victor Hernandez | 8 | 23 | 5 | 1 |
@@ -110,7 +110,7 @@
 | 220-P2 | The squad's battle suits | 6 | 4 | 3 | 1 |
 | 220-P3 | The suit stripes, one colour per member | 6 | 2 | 1 |  |
 | 220-P4 | The squad's original suits |  | 1 | 3 | 1 |
-| 220-P5 | The squad's communicators |  | 1 | 4 | 3 |
+| 220-P5 | The squad's communicators |  | 1 | 4 | 2 |
 | 220-P6 | The authorization circuitry in the CADENS battle suit |  | 1 | 1 |  |
 
 ## 230 Tech: medical
@@ -425,7 +425,7 @@
 | 710-P50 | The squad trains without the battle suits |  | 1 | 6 | 1 |
 | 710-P51 | The Academy is shuttered; its reopening is the payoff |  | 4 | 2 |  |
 | 710-P52 | The Academy shows who Firas was |  | 1 | 3 |  |
-| 710-P53 | Ahdia tries to take Kain and gets a decoy |  | 1 |  | 2 |
+| 710-P53 | Ahdia tries to take Kain and gets a decoy |  | 1 |  | 1 |
 | 710-P54 | Kain suddenly escalates |  | 1 |  | 2 |
 | 710-P55 | Kain's rally in the square |  |  |  | 1 |
 | 710-P56 | The Go Squad called terrorists |  |  |  | 1 |
@@ -484,7 +484,7 @@
 | 810-1 | Ordinary people choosing to act | 9 |  | 2 |  |
 | 810-2 | Institutions fail the people they serve | 6 |  | 1 |  |
 | 810-3 | Hope and what sustains it | 7 |  |  |  |
-| 810-4 | Secrets and their cost | 9 |  | 5 | 3 |
+| 810-4 | Secrets and their cost | 9 |  | 5 | 2 |
 | 810-5 | Fear sold as safety |  |  |  | 1 |
 | 810-6 | Avoidance vs action | 10 |  |  |  |
 | 810-7 | You don't have to fix things for others | 3 |  |  |  |
@@ -531,7 +531,7 @@
 | 830-11 | Contrast (not this, that) | 8 |  | 2 |  |
 | 830-12 | Paradox | 1 |  | 1 |  |
 | 830-13 | Callback to an earlier page | 11 |  | 7 |  |
-| 830-14 | Dramatic irony (the reader knows more than a character) | 12 |  | 6 | 2 |
+| 830-14 | Dramatic irony (the reader knows more than a character) | 12 |  | 6 | 1 |
 | 830-15 | Foreshadowing | 12 |  | 7 | 2 |
 | 830-16 | Understatement | 1 |  |  |  |
 | 830-18 | Cliffhanger or closing hook | 11 |  | 3 |  |
@@ -566,7 +566,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 910-1 | The story clock | 26 |  | 7 | 4 |
+| 910-1 | The story clock | 26 |  | 7 | 3 |
 
 ## 920 Time: events, in story order
 
