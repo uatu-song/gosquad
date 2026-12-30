@@ -345,3 +345,19 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Holding idea ('Stupidly, maybe'): after administering the treatment, Ryu asks Ahdia for a lift back to HQ; she says no; he argues the FAERIS drone is technically CADENS property ('So are you, Ryu'); he asks for the convention center instead, since Overseer can take him home. She teleports Ryu there and ends up staying to listen to Geneva's speech. Dialogue in Joe's wording, in the said field.
 
 **Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA, ARCS:CHR-RYU, REL:CHR-AHDIA+CHR-RYU
+
+## 2026-12-30: CR-7 takes hours; timing of the lift (B-0317)
+
+**Joe, verbatim:** "It takes a few hours for the CR-7 to do its job. So afterward, Ryu wants a ride and it aligns with the convention time."
+
+**Ruled:** It takes a few hours for the CR-7 to do its job. So afterward Ryu wants a ride, and that aligns with the convention time.
+
+**Filed:** MECHANICS:MEC-CR7, CHAPTERS:CH-2-04; amends B-0316
+
+## 2026-12-30: Ruth checks on Ahdia; Ahdia lies (B-0318)
+
+**Joe, verbatim:** "Ruth should check on Ahdia, she cares about her. Ahdia puts on a brave face and says she's fine, lies to Ruth. / Hence the joking"
+
+**Ruled:** Ruth should check on Ahdia; she cares about her. Ahdia puts on a brave face, says she's fine, and lies to Ruth. Hence the joking. (Replaces Claude's proposed beat in which nobody checks Ahdia.)
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-RUTH, ARCS:CHR-AHDIA, REL:CHR-AHDIA+CHR-RUTH
