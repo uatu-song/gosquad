@@ -1574,3 +1574,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** What happens after Ruth is infected at move 20 needs rethinking. She should come out of Eidolon's hold after a few moves, closer to the climax. (Whether the march at 20-21 stays a march: 'Maybe'.) When exactly she comes out is not placed.
 
 **Filed:** ARCS:CHR-RUTH; amends B-0491
+
+## 2026-12-30: Move 24: Bourn removing Ruth from CADENS is dropped; the infection is the consequence (B-0499)
+
+**Joe, verbatim:** "24 is weird and slightly redundant. What's the point of this? / She's been infected. That's now the consequence"
+
+**Ruled:** The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-BOURN; replaces B-0206
