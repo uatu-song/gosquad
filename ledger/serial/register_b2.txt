@@ -306,3 +306,5 @@ faerismany|610|A FAERIS drone being many places at once||being many/capability o
 ryufaeris|710|Ryu's backstory with the FAERIS drones||backstory between Ryu
 # added 2026-12-30 (B-0481)
 jerichoscheme|710|Jericho's scheme across the books||scheme that he enacts/develops the scheme
+# added 2026-12-30 (B-0482)
+motherfaerissecret|720|Mother FAERIS is CADENS's dark secret, and Bourn is culpable||dark secret

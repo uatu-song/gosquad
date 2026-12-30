@@ -3,7 +3,7 @@
 - Ratified shots coded: 210: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 602 in force (409 for Book 2, 193 for the series). 17 replaced rulings are left out of the counts and listed at the end. 7 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 603 in force (409 for Book 2, 194 for the series). 17 replaced rulings are left out of the counts and listed at the end. 7 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -26,7 +26,7 @@
 | 100-22 | Dr. Jericho | 5 | 39 | 4 |  |
 | 100-23 | Harding Kain | 23 | 40 | 2 |  |
 | 100-32 | Chief John Whitford | 28 | 10 | 3 |  |
-| 100-55 | Director Harriet Bourn | 21 | 28 | 10 |  |
+| 100-55 | Director Harriet Bourn | 21 | 29 | 10 |  |
 | 100-66 | Dr. Ryu Matsuda | 16 | 38 | 4 |  |
 | 100-76 | The Secretary of Defense | 7 | 8 |  |  |
 | 100-132 | Howitzer, CADENS operative | 1 | 4 | 1 |  |
@@ -116,10 +116,10 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 210-1 | FAERIS drone (the unit that tracks Ahdia) | 2 | 1 |  |  |
-| 210-2 | FAERIS | 1 | 35 | 1 |  |
+| 210-2 | FAERIS | 1 | 36 | 1 |  |
 | 210-5 | AR-Ryu |  | 2 |  |  |
 | 210-P1 | Tess's own FAERIS drone | 7 | 10 | 1 |  |
-| 210-P2 | Mother FAERIS |  | 2 |  |  |
+| 210-P2 | Mother FAERIS |  | 3 |  |  |
 | 210-P3 | Ryu's own FAERIS drone |  | 2 |  |  |
 | 210-P4 | The FAERIS drones as a flock |  | 2 |  |  |
 
@@ -396,7 +396,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | 2 | 1 | 1 |  |
-| 520-5 | CADENS | 7 | 44 | 4 |  |
+| 520-5 | CADENS | 7 | 45 | 4 |  |
 | 520-7 | CIA |  | 1 |  |  |
 
 ## 530 Organizations: business, politics, crime
@@ -609,6 +609,7 @@
 | 720-P24 | How Jericho knows about Eidolon | 1 | 1 |  |  |
 | 720-P25 | Eidolon is already inside CADENS, influenced by Jericho |  | 3 | 1 |  |
 | 720-P26 | Jericho's motive: a fear-infected CADENS he can steer |  | 2 |  |  |
+| 720-P27 | Mother FAERIS is CADENS's dark secret, and Bourn is culpable |  | 1 |  |  |
 
 ## 730 Story: lore and world history
 

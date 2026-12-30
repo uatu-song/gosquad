@@ -4409,6 +4409,11 @@ code	thing	concept	source	what	with	story time	tells of
 210-P2.2.r00.900.002	Mother FAERIS	Ruled	B-0481, series	Jericho learns about Mother FAERIS and develops the scheme that he enacts across the many books.	Dr. Jericho, FAERIS, Jericho's scheme across the books		
 210-2.2.r00.900.023	FAERIS	Ruled	B-0481, series	Jericho learns about Mother FAERIS and develops the scheme that he enacts across the many books.	Dr. Jericho, Mother FAERIS, Jericho's scheme across the books		
 710-P92.2.r00.900.001	Jericho's scheme across the books	Ruled	B-0481, series	Jericho learns about Mother FAERIS and develops the scheme that he enacts across the many books.	Dr. Jericho, Mother FAERIS, FAERIS		
+210-P2.2.r00.900.003	Mother FAERIS	Ruled	B-0482, series	Mother FAERIS is the big dark secret CADENS holds. Bourn is culpable of basically enslaving her.	Director Harriet Bourn, CADENS, FAERIS, Mother FAERIS is CADENS's dark secret, and Bourn is culpable		
+100-55.2.r00.900.028	Director Harriet Bourn	Ruled	B-0482, series	Mother FAERIS is the big dark secret CADENS holds. Bourn is culpable of basically enslaving her.	Mother FAERIS, CADENS, FAERIS, Mother FAERIS is CADENS's dark secret, and Bourn is culpable		
+520-5.2.r00.900.032	CADENS	Ruled	B-0482, series	Mother FAERIS is the big dark secret CADENS holds. Bourn is culpable of basically enslaving her.	Mother FAERIS, Director Harriet Bourn, FAERIS, Mother FAERIS is CADENS's dark secret, and Bourn is culpable		
+210-2.2.r00.900.024	FAERIS	Ruled	B-0482, series	Mother FAERIS is the big dark secret CADENS holds. Bourn is culpable of basically enslaving her.	Mother FAERIS, Director Harriet Bourn, CADENS, Mother FAERIS is CADENS's dark secret, and Bourn is culpable		
+720-P27.2.r00.900.001	Mother FAERIS is CADENS's dark secret, and Bourn is culpable	Ruled	B-0482, series	Mother FAERIS is the big dark secret CADENS holds. Bourn is culpable of basically enslaving her.	Mother FAERIS, Director Harriet Bourn, CADENS, FAERIS		
 100-12.2.r00.900.073	Ahdia Bacchus	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	CR-7, Dr. Ryu Matsuda		
 230-4.2.r00.900.007	CR-7	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, Dr. Ryu Matsuda		
 100-66.2.r00.900.030	Dr. Ryu Matsuda	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, CR-7		
@@ -4429,8 +4434,8 @@ code	thing	concept	source	what	with	story time	tells of
 100-22.2.r00.900.028	Dr. Jericho	Ruled	CF-0753, series	The Dr. Doom of this universe: grand ambition, wants to rule Earth, may usurp the Conclave.	The Conclave		
 530-P1.2.r00.900.002	The Conclave	Ruled	CF-0753, series	The Dr. Doom of this universe: grand ambition, wants to rule Earth, may usurp the Conclave.	Dr. Jericho		
 100-22.2.r00.900.029	Dr. Jericho	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	CADENS, FAERIS, THE POLICE, everything, Geneva Windrow		
-520-5.2.r00.900.032	CADENS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow		
-210-2.2.r00.900.024	FAERIS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow		
+520-5.2.r00.900.033	CADENS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow		
+210-2.2.r00.900.025	FAERIS	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow		
 180-1.2.r00.900.066	THE POLICE, everything	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, FAERIS, Geneva Windrow		
 100-P6.2.r00.900.038	Geneva Windrow	Ruled	CF-0754, series	Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva.	Dr. Jericho, CADENS, FAERIS, THE POLICE, everything		
 195-8.2.r00.900.014	Bellatrix	Ruled	CF-0755, series	A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima).	Naima Bacchus, The Conclave		
@@ -4485,23 +4490,23 @@ code	thing	concept	source	what	with	story time	tells of
 100-10.2.r00.900.006	Faraz Bacchus	Ruled	CF-0774, series	Sees Earth as a carrot to dangle in front of a horse to control it, never giving it the carrot.			
 610-5.2.r00.900.008	Translocation (FAERIS)	Ruled	MC-0001, series	Translocation is FAERIS tech, never Ahdia's power. It costs no baseline.	Ahdia Bacchus, FAERIS		
 100-12.2.r00.900.081	Ahdia Bacchus	Ruled	MC-0001, series	Translocation is FAERIS tech, never Ahdia's power. It costs no baseline.	Translocation (FAERIS), FAERIS		
-210-2.2.r00.900.025	FAERIS	Ruled	MC-0001, series	Translocation is FAERIS tech, never Ahdia's power. It costs no baseline.	Translocation (FAERIS), Ahdia Bacchus		
+210-2.2.r00.900.026	FAERIS	Ruled	MC-0001, series	Translocation is FAERIS tech, never Ahdia's power. It costs no baseline.	Translocation (FAERIS), Ahdia Bacchus		
 610-5.2.r00.900.009	Translocation (FAERIS)	Ruled	MC-0002, series	In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power.	Ahdia Bacchus, FAERIS, The MCC		
 100-12.2.r00.900.082	Ahdia Bacchus	Ruled	MC-0002, series	In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power.	Translocation (FAERIS), FAERIS, The MCC		
-210-2.2.r00.900.026	FAERIS	Ruled	MC-0002, series	In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power.	Translocation (FAERIS), Ahdia Bacchus, The MCC		
+210-2.2.r00.900.027	FAERIS	Ruled	MC-0002, series	In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power.	Translocation (FAERIS), Ahdia Bacchus, The MCC		
 440-P1.2.r00.900.007	The MCC	Ruled	MC-0002, series	In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power.	Translocation (FAERIS), Ahdia Bacchus, FAERIS		
 610-5.2.r00.900.010	Translocation (FAERIS)	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Dr. Jericho, CADENS, FAERIS, THE POLICE, everything, Geneva Windrow		
 100-22.2.r00.900.030	Dr. Jericho	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), CADENS, FAERIS, THE POLICE, everything, Geneva Windrow		
-520-5.2.r00.900.033	CADENS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow		
-210-2.2.r00.900.027	FAERIS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow		
+520-5.2.r00.900.034	CADENS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow		
+210-2.2.r00.900.028	FAERIS	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, THE POLICE, everything, Geneva Windrow		
 180-1.2.r00.900.067	THE POLICE, everything	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow		
 100-P6.2.r00.900.041	Geneva Windrow	Ruled	MC-0003, series	Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva).	Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, THE POLICE, everything		
 610-5.2.r00.900.011	Translocation (FAERIS)	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	CADENS, FAERIS, Dr. Ryu Matsuda		
-520-5.2.r00.900.034	CADENS	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda		
-210-2.2.r00.900.028	FAERIS	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), CADENS, Dr. Ryu Matsuda		
+520-5.2.r00.900.035	CADENS	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda		
+210-2.2.r00.900.029	FAERIS	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), CADENS, Dr. Ryu Matsuda		
 100-66.2.r00.900.033	Dr. Ryu Matsuda	Ruled	MC-0004, series	In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu.	Translocation (FAERIS), CADENS, FAERIS		
 320-5.2.r00.900.003	The Hyper Seed	Ruled	MC-0005, series	The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader.	CADENS		
-520-5.2.r00.900.035	CADENS	Ruled	MC-0005, series	The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader.	The Hyper Seed		
+520-5.2.r00.900.036	CADENS	Ruled	MC-0005, series	The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader.	The Hyper Seed		
 320-5.2.r00.900.004	The Hyper Seed	Ruled	MC-0007, series	Direction: a time crystal, more than a space magic rock.			
 320-5.2.r00.900.005	The Hyper Seed	Ruled	MC-0008, series	A time crystal plus a property the Conclave adds. Which property is open.	The Conclave		
 530-P1.2.r00.900.005	The Conclave	Ruled	MC-0008, series	A time crystal plus a property the Conclave adds. Which property is open.	The Hyper Seed		
@@ -4554,7 +4559,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-12.2.r00.900.089	Ahdia Bacchus	Ruled	MC-0030, series	In Book 2 Ahdia gets CR-7 and intel by extorting Ryu.	CR-7, Dr. Ryu Matsuda		
 100-66.2.r00.900.034	Dr. Ryu Matsuda	Ruled	MC-0030, series	In Book 2 Ahdia gets CR-7 and intel by extorting Ryu.	CR-7, Ahdia Bacchus		
 460-P1.2.r00.900.008	Exile Island	Ruled	MC-0031, series	The island is filmed by FAERIS drones.	FAERIS		
-210-2.2.r00.900.029	FAERIS	Ruled	MC-0031, series	The island is filmed by FAERIS drones.	Exile Island		
+210-2.2.r00.900.030	FAERIS	Ruled	MC-0031, series	The island is filmed by FAERIS drones.	Exile Island		
 460-P1.2.r00.900.009	Exile Island	Ruled	MC-0032, series	Hidden through Book 2; revealed at its end.			
 460-P1.2.r00.900.010	Exile Island	Ruled	MC-0033, series	Missing despots and monarchs gathered into a Real World style reality show on a tropical island.	The disappearing dictators		
 730-P3.2.r00.900.003	The disappearing dictators	Ruled	MC-0033, series	Missing despots and monarchs gathered into a Real World style reality show on a tropical island.	Exile Island		
@@ -4583,10 +4588,10 @@ code	thing	concept	source	what	with	story time	tells of
 530-P1.2.r00.900.010	The Conclave	Ruled	OG-0015, series	Bellatrix wants the conditions for a Conclave to emerge on Earth.	Bellatrix		
 195-8.2.r00.900.025	Bellatrix	Ruled	OG-0015, series	Bellatrix wants the conditions for a Conclave to emerge on Earth.	The Conclave		
 180-12.2.r00.900.025	Cosmic beings	Ruled	OG-0015, series	Bellatrix wants the conditions for a Conclave to emerge on Earth.	Bellatrix		
-520-5.2.r00.900.036	CADENS	Ruled	OG-0016, series	Jericho becomes chief science officer.	Dr. Jericho, THE POLICE, everything		
+520-5.2.r00.900.037	CADENS	Ruled	OG-0016, series	Jericho becomes chief science officer.	Dr. Jericho, THE POLICE, everything		
 100-22.2.r00.900.032	Dr. Jericho	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, THE POLICE, everything		
 180-1.2.r00.900.068	THE POLICE, everything	Ruled	OG-0016, series	Jericho becomes chief science officer.	CADENS, Dr. Jericho		
-520-5.2.r00.900.037	CADENS	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	The Hyper Seed		
+520-5.2.r00.900.038	CADENS	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	The Hyper Seed		
 320-5.2.r00.900.010	The Hyper Seed	Ruled	OG-0017, series	CADENS believes the Seed is dormant through Book 2.	CADENS		
 510-1.2.r00.900.072	The Go Squad	Ruled	OG-0018, series	Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware.	Ahdia Bacchus, The MCC		
 100-12.2.r00.900.091	Ahdia Bacchus	Ruled	OG-0018, series	Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware.	The Go Squad, The MCC		
@@ -4617,10 +4622,10 @@ code	thing	concept	source	what	with	story time	tells of
 410-1.2.r00.900.005	Caledonia	Ruled	LC-0081	Caledonia is described with Detroit as the stand-in: its worst-developed parts beside its gentrified parts.			
 100-12.2.r00.900.097	Ahdia Bacchus	Ruled	PW-0001, series	She does not teleport herself. FAERIS moves her.	Translocation (FAERIS), FAERIS		
 610-5.2.r00.900.012	Translocation (FAERIS)	Ruled	PW-0001, series	She does not teleport herself. FAERIS moves her.	Ahdia Bacchus, FAERIS		
-210-2.2.r00.900.030	FAERIS	Ruled	PW-0001, series	She does not teleport herself. FAERIS moves her.	Ahdia Bacchus, Translocation (FAERIS)		
+210-2.2.r00.900.031	FAERIS	Ruled	PW-0001, series	She does not teleport herself. FAERIS moves her.	Ahdia Bacchus, Translocation (FAERIS)		
 100-12.2.r00.900.098	Ahdia Bacchus	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Time power, CADENS		
 610-1.2.r00.900.004	Time power	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Ahdia Bacchus, CADENS		
-520-5.2.r00.900.038	CADENS	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Ahdia Bacchus, Time power		
+520-5.2.r00.900.039	CADENS	Ruled	PW-0002, series	Live through Book 2. The team knows; CADENS does not.	Ahdia Bacchus, Time power		
 100-12.2.r00.900.099	Ahdia Bacchus	Ruled	PW-0003, series	In Book 2 she keeps using it and hides it better.	Time power		
 610-1.2.r00.900.005	Time power	Ruled	PW-0003, series	In Book 2 she keeps using it and hides it better.	Ahdia Bacchus		
 100-P9.2.r00.900.004	Diana (Ahdia Prime)	Ruled	PW-0004, series	Far better control of the same powers than Ahdia-5.	Time power, Ahdia Bacchus		
@@ -4644,7 +4649,7 @@ code	thing	concept	source	what	with	story time	tells of
 180-4.2.r00.900.013	TRIOMF and what Kain runs through it, everything	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain's copies		
 100-19.2.r00.900.063	Tess Whitford	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Translocation (FAERIS), FAERIS		
 610-5.2.r00.900.013	Translocation (FAERIS)	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, FAERIS		
-210-2.2.r00.900.031	FAERIS	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, Translocation (FAERIS)		
+210-2.2.r00.900.032	FAERIS	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, Translocation (FAERIS)		
 100-20.2.r00.900.042	Victor Hernandez	Ruled	PW-0040, series	Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him.	Ahdia caused the squad's "powers", Crimson Sable's rebar staff		
 720-8.2.r00.900.006	Ahdia caused the squad's "powers"	Ruled	PW-0040, series	Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him.	Victor Hernandez, Crimson Sable's rebar staff		
 313-7.2.r00.900.001	Crimson Sable's rebar staff	Ruled	PW-0040, series	Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him.	Victor Hernandez, Ahdia caused the squad's "powers"		
@@ -4745,7 +4750,7 @@ code	thing	concept	source	what	with	story time	tells of
 720-P6.2.r00.900.001	Ahdia power is live	Ruled	K-0494	TEAM: knows. The team knows her power is live. Punch #12.			
 720-P6.2.r00.900.002	Ahdia power is live	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	The Hyper Seed, CADENS		
 320-5.2.r00.900.014	The Hyper Seed	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	Ahdia power is live, CADENS		
-520-5.2.r00.900.039	CADENS	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	Ahdia power is live, The Hyper Seed		
+520-5.2.r00.900.040	CADENS	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	Ahdia power is live, The Hyper Seed		
 720-27.2.r00.900.008	Kain has copies of himself	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.			
 180-13.2.r00.900.008	Kain's copies	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.	Kain has copies of himself		
 180-4.2.r00.900.014	TRIOMF and what Kain runs through it, everything	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.	Kain's copies		
@@ -4798,26 +4803,26 @@ code	thing	concept	source	what	with	story time	tells of
 710-P32.2.r00.900.001	World news seeds	Ruled	T-0599	Replaces dictators vanishing early in Book 2.	The disappearing dictators		
 730-P3.2.r00.900.006	The disappearing dictators	Ruled	T-0599	Replaces dictators vanishing early in Book 2.	World news seeds		
 710-79.2.r00.900.001	The Seed has gone dormant	Ruled	T-0600	Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12.	Director Harriet Bourn		
-100-55.2.r00.900.028	Director Harriet Bourn	Ruled	T-0600	Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12.	The Seed has gone dormant		
+100-55.2.r00.900.029	Director Harriet Bourn	Ruled	T-0600	Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12.	The Seed has gone dormant		
 710-79.2.r00.900.002	The Seed has gone dormant	Ruled	T-0601	How the reader should meet her power in Book 2. Punch #12.			
 710-13.2.r00.900.001	Kain collects artifacts	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Harding Kain, CADENS		
 100-23.2.r00.900.040	Harding Kain	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Kain collects artifacts, CADENS		
-520-5.2.r00.900.040	CADENS	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Kain collects artifacts, Harding Kain		
+520-5.2.r00.900.041	CADENS	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Kain collects artifacts, Harding Kain		
 710-P33.2.r00.900.001	Kain handler	Ruled	T-0603	Two or three scenes; the team never sees her; her identity is not ruled. Punch #17.			
 710-P34.2.r00.900.001	Ahdia runs support from the MCC	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	FAERIS, The MCC, Geneva's assassination		
-210-2.2.r00.900.032	FAERIS	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, The MCC, Geneva's assassination		
+210-2.2.r00.900.033	FAERIS	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, The MCC, Geneva's assassination		
 440-P1.2.r00.900.012	The MCC	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
 710-P7.2.r00.900.023	Geneva's assassination	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, The MCC		
 710-P34.2.r00.900.002	Ahdia runs support from the MCC	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Tess Whitford, FAERIS, Geneva's assassination		
 100-19.2.r00.900.064	Tess Whitford	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
-210-2.2.r00.900.033	FAERIS	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Tess Whitford, Geneva's assassination		
+210-2.2.r00.900.034	FAERIS	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Tess Whitford, Geneva's assassination		
 710-P7.2.r00.900.024	Geneva's assassination	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Tess Whitford, FAERIS		
 710-P34.2.r00.900.003	Ahdia runs support from the MCC	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia Bacchus, Geneva's assassination		
 100-12.2.r00.900.119	Ahdia Bacchus	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Geneva's assassination		
 710-P7.2.r00.900.025	Geneva's assassination	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Ahdia Bacchus		
 710-30.2.r00.900.001	Tess can't repeat the teleport	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess Whitford, FAERIS		
 100-19.2.r00.900.065	Tess Whitford	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, FAERIS		
-210-2.2.r00.900.034	FAERIS	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, Tess Whitford		
+210-2.2.r00.900.035	FAERIS	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, Tess Whitford		
 710-P7.2.r00.900.026	Geneva's assassination	Ruled	T-0608	Fixed: it happens, early in Book 2.			
 710-P7.2.r00.900.027	Geneva's assassination	Ruled	T-0609	Earlier Ahdias stopped it and got utopias that failed. In this timeline it is not stopped. Where the reader learns this is not ruled.			
 710-P35.2.r00.900.001	Ahdia iterations	Ruled	T-0610	Series-wide. Everyone else has infinite parallel selves; Ahdia has only one per attempt to change the past. This Ahdia is the fifth.	Ahdia Bacchus		
@@ -4895,11 +4900,11 @@ code	thing	concept	source	what	with	story time	tells of
 530-P1.2.r00.900.018	The Conclave	Ruled	T-0680, series	Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded).	Jericho ambition, Faraz Bacchus, Dr. Jericho		
 710-P7.2.r00.900.030	Geneva's assassination	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Dr. Jericho, CADENS, FAERIS, The shooter, no face shown		
 100-22.2.r00.900.036	Dr. Jericho	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, CADENS, FAERIS, The shooter, no face shown		
-520-5.2.r00.900.041	CADENS	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, FAERIS, The shooter, no face shown		
-210-2.2.r00.900.035	FAERIS	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, CADENS, The shooter, no face shown		
+520-5.2.r00.900.042	CADENS	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, FAERIS, The shooter, no face shown		
+210-2.2.r00.900.036	FAERIS	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, CADENS, The shooter, no face shown		
 100-P7.2.r00.900.009	The shooter, no face shown	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, CADENS, FAERIS		
 710-P40.2.r00.900.002	Jericho ambition	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	CADENS, THE POLICE, everything		
-520-5.2.r00.900.042	CADENS	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, THE POLICE, everything		
+520-5.2.r00.900.043	CADENS	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, THE POLICE, everything		
 180-1.2.r00.900.069	THE POLICE, everything	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, CADENS		
 710-P41.2.r00.900.001	The Helminth	Ruled	T-0686, series	A living thing driven by instinct, not a mindless force and not a villain. Adjusts the profile's 'not a creature, a fundamental force' (7_characters/profiles/The_Helminth.md:3-18).			
 710-P41.2.r00.900.002	The Helminth	Ruled	T-0689, series	One creature. Overrules the profile's separate tardigrade agents (plan row T-0687).			
@@ -4920,11 +4925,11 @@ code	thing	concept	source	what	with	story time	tells of
 320-5.2.r00.900.016	The Hyper Seed	Ruled	T-0695, series	Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant.	Geneva's assassination, Ahdia Bacchus		
 710-P40.2.r00.900.005	Jericho ambition	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Dr. Jericho, CADENS, THE POLICE, everything		
 100-22.2.r00.900.037	Dr. Jericho	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, CADENS, THE POLICE, everything		
-520-5.2.r00.900.043	CADENS	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, THE POLICE, everything		
+520-5.2.r00.900.044	CADENS	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, THE POLICE, everything		
 180-1.2.r00.900.070	THE POLICE, everything	Ruled	T-0844	Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed.	Jericho ambition, Dr. Jericho, CADENS		
 710-P40.2.r00.900.006	Jericho ambition	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Dr. Jericho, CADENS, THE POLICE, everything		
 100-22.2.r00.900.038	Dr. Jericho	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, CADENS, THE POLICE, everything		
-520-5.2.r00.900.044	CADENS	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, THE POLICE, everything		
+520-5.2.r00.900.045	CADENS	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, THE POLICE, everything		
 180-1.2.r00.900.071	THE POLICE, everything	Ruled	T-0845	The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement.	Jericho ambition, Dr. Jericho, CADENS		
 920-P24.2.r00.900.001	Event: Two superior beings are sent to Earth in human avatars	Ruled	Y-0068, series	Before the children are born: two superior beings are sent to Earth in human avatars		T0.0150.010	
 100-10.2.r00.900.020	Faraz Bacchus	Ruled	Y-0069, series	The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to	Naima Bacchus, Bellatrix, Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to	T0.0320.020	
