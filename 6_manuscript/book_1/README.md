@@ -1,17 +1,17 @@
 # Book 1 — Go Squad
 
-## THE CURRENT BOOK IS `GoSquad_Book1_v1.4.epub`
+## THE CURRENT BOOK IS `GoSquad_Book1_v1.5.epub`
 
 | File | What it is |
 |---|---|
-| **`GoSquad_Book1_v1.4.epub`** | **The book.** Review copy v1.4, built 2026-12-30. Replaces v1.3 (now in `_archive/epubs/`). |
-| `GoSquad_Book1_v1.4.pdf` | The same text as a PDF. |
-| `GoSquad_Book1_v1.4.md` | The same text as one Markdown file. |
+| **`GoSquad_Book1_v1.5.epub`** | **The book.** Review copy v1.5, built 2026-12-30. Replaces v1.4 and v1.3 (now in `_archive/epubs/`). |
+| `GoSquad_Book1_v1.5.pdf` | The same text as a PDF. |
+| `GoSquad_Book1_v1.5.md` | The same text as one Markdown file. |
 | `v1_2/` | Plain chapter files of the OLD v1.2 text. Superseded; not re-extracted since. |
 
-v1.4 = v1.3 plus the December 29 and 30 edits (Kain not a candidate, the Seed and Montana, the
-chapter 17 call, the epilogue lines). Lines still open against those rulings, awaiting Joe's marks:
-`ledger/rulings/2026-12-30_book1_leftover_lines.md`.
+v1.5 = v1.4 plus items 1 to 7 of `ledger/rulings/2026-12-30_book1_leftover_lines.md` (Kain's PAC is a
+foundation, two chapter 17 lines, the epilogue's plan to kill Ahdia, the chapter 9 TV host).
+Items 8 to 12 there are unchanged and open. v1.4 = v1.3 plus the December 29 and 30 edits.
 
 There is exactly one epub at this level. If you find a second one, something is wrong.
 Everything superseded lives in `_archive/` (see its README). Nothing in `_archive/` ships.

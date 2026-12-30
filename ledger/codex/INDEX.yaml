@@ -453,8 +453,8 @@ organizations:
     aliases: ["TRIOMF"]
     note: On a Book 1 crate. Per the files - replaces "Titan Strategic" as the opposition's corporate arm.
   ORG-KAIN-PAC:
-    name: Kain's campaign and PAC
-    aliases: ["PAC", "campaign"]
+    name: Kain's foundation (Book 1); campaign and PAC (Book 2)
+    aliases: ["PAC", "campaign", "Kain Foundation", "Kain’s foundation"]
     note: Victor's consumer advocacy group sues over money paid to it (Book 1 ch30).
   ORG-CONCLAVE:
     name: The Conclave of the Superiors

@@ -452,3 +452,15 @@ Content from Joe (B-0269); wording Claude's, approved by number. Item 23 (cuttin
 - Chapter 30, line 431. Before: “Nothing is ever certain with the Seeds. That’s why they were scattered in the first place. To see what would happen. Who would find them. What they’d do with them.”
   After: “Nothing is ever certain with the Seeds. They were pre-destined. Laid down before the world had cooled, for something that is still on its way.”
 
+## Added 2026-12-30 (Joe: "go with your recs"), items 1 to 7 of the leftover-lines sheet
+
+Wording is Claude's, accepted by Joe. Full sentences are in `2026-12-30_book1_leftover_lines.md`.
+
+- Chapter 21, line 147: “Kain’s PAC” is now “Kain’s foundation”.
+- Chapter 30, line 153: “the Kain PAC” is now “the Kain Foundation”.
+- Chapter 30, line 163: “connect to the PAC” is now “connect to the foundation”.
+- Chapter 17, line 139: “someone strong enough” is now “something strong enough”.
+- Chapter 17, line 143: “I’m going to win on this.” is now “I’m going to profit on this.”
+- Chapter 30, line 439: “more important than we thought” is now “more important than you thought”.
+- Chapter 30, old lines 445 and 447: “The plan was always to eliminate her once the Seed went dormant.” and “Plans change.” are cut. Later lines move up by 4.
+- Chapter 9, line 14: “He asks the big questions that matter, like questions of whether statues are next?” is now “Are statues next?”

@@ -1,6 +1,6 @@
 # Book 1: lines that still disagree with the December 29 and 30 rulings
 
-Found by reading all 30 chapters and the Epilogue on December 30. Nothing here has been changed in the book, and all of these lines are in the v1.4 EPUB and PDF. Any replacement words are Claude's. Reply with the numbers you want applied, or your own wording.
+Found by reading all 30 chapters and the Epilogue on December 30. **Status: items 1 to 7 were applied on December 30 (Joe: "go with your recs") and are in v1.5. Items 8 to 12 are unchanged and open.** Line numbers and “now” text below are from before the edit, as in v1.4. Any replacement words are Claude's. Reply with the numbers you want applied, or your own wording.
 
 # Clear leftovers
 
