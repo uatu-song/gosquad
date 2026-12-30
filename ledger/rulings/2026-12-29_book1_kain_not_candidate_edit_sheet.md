@@ -212,3 +212,48 @@ Built copies (v1.2, v1.3 epub/pdf/md) are NOT rebuilt.
 Sites came from the codex entry "Kain's campaign" (18 lines) plus a word search (candidate, candidacy, campaign, president, election, voter, voting, polling, nominee), which now returns zero in the Book 1 chapter files. Lines that imply the run without any of those words could still exist; neither method proves there are none.
 
 Ledger rows: 167 re-lined, 42 re-quoted, 13 removed because their quoted text no longer exists (kept in ledger/rulings/2026-12-29_rows_removed_by_kain_edit.jsonl). All checks clean afterwards.
+
+## Added 2026-12-30: chapter 14b, the Montana lines (Joe: "I like all of them")
+
+Content from Joe (B-0269); wording Claude's, approved by number. Item 23 (cutting the two "Until Kain had it" lines) was rejected and not applied.
+
+### 19. Chapter 14b, line 179
+
+**Before**
+
+> “Your parents,” Bourn said, and for the first time she seemed to weigh each word before spending it, “were working with CADENS when they disappeared in Montana. Or rather, working adjacent to us. They were tracking reports of a Hyper Seed manifestation. We were monitoring from a distance.”
+
+**After**
+
+> “Your parents,” Bourn said, and for the first time she seemed to weigh each word before spending it, “were working with CADENS when they disappeared in Montana. Or rather, working adjacent to us. They were contractors. We sent them when our instruments picked up something we couldn’t explain. Montana was one of those. We were monitoring from a distance.”
+
+### 20. Chapter 14b, line 181
+
+**Before**
+
+> “They died looking for this thing? For the thing that’s inside me now?”
+
+**After**
+
+> “They died working for you?”
+
+### 21. Chapter 14b, line 183
+
+**Before**
+
+> “They died protecting it,” Mack answered. “From people who wanted to use it. People like Kain.”
+
+**After**
+
+> “They never worked for us,” Mack answered. “We asked more than once. They said no every time, and then they went anyway.”
+
+### 22. Chapter 14b, line 185
+
+**Before**
+
+> “The Montana excavation wasn’t an accident,” Bourn told her. “Your parents discovered the Seed’s location. Someone else did too. There was a confrontation. An explosion. By the time our team arrived, your parents were gone. The Seed was gone. We thought it was destroyed.”
+
+**After**
+
+> “Montana wasn’t an accident,” Bourn told her. “We detected a possible cataclysm and asked them to look. By the time our team arrived, your parents were gone. We never learned what they found.”
+
