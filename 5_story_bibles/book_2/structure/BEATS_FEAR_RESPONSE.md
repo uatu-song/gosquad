@@ -293,6 +293,17 @@ Rests on (ruled): Leah investigates the assassination and helps uncover Kain's i
 5. Tess does not celebrate. It is her father they are happy about. She finishes the coffee, crushes the cup, and runs the line again, harder than anyone.
 6. STREET LEVEL, the same hour. Leta with a bullhorn and half the crowd she had last week. People cross the road to avoid the march. A woman pulls her child off the kerb as it passes. Every dog on the block is barking.
 
+### Move 14: Ben follows the money — PROPOSED, laid out by Claude 2026-12-30, not ratified
+
+Rests on (ruled): Ben's part of the investigation is following the money, through his own connections and methods; at move 16 his evidence lands and Kain turns it into "conspiracy theory" (B-0199); 13 to 16 the squad is confident too early. Why he does it (Claude's): he is the one who called Leah's lead a man complaining about overtime, and he goes to settle it with paper, either way. Everything below is Claude's.
+
+1. A BOXING GYM. Ben holding pads for an old army friend who now dispatches for a private security outfit. Between combinations Ben asks who covered the hall when the police shift got pulled. The friend, hitting: "We did. Two days' notice. Double time." Ben: "Who pays double?" The friend: "You want to know who signs the cheques, get on the payroll." He means it as a job offer.
+2. Ben takes it. A KAIN EVENT, the outer ring. Ben in the outfit's jacket, walking a perimeter with the same men who chased the squad across the roofs in move 12. One of them is still annoyed about it: masks, on the cornices, quick. Ben: "Catch any?" "Not yet." Ben keeps walking his post.
+3. THE DEPOT, payday. A line of large men at a window. Behind the glass, a job board in marker: dates down one side, clients down the other. Ben reads it while the line shuffles him forward. The convention hall is on it, booked two days before the speech. The client is Kain's foundation. The same name is on the cheque the clerk slides him.
+4. He walks home in the jacket. Past a Windrow shrine, candles, people. A woman sees the name on his back and spits at his feet. He takes it, and keeps walking, and does not take the jacket off.
+5. PENTHOUSE ROOF, the squad mid-drill. He lands, peels the jacket off and drops it on the deck with the cheque on top. "Booked two days before. Paid by Kain." Leah does not say I told you so. She hands him a coffee. Now they have a cop's mouth and a cheque, and they are sure.
+6. Tess picks the jacket up, reads the back, and folds it. Her father pulled the police off; Kain paid for what replaced them. She puts it down neatly, which is worse than throwing it.
+
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
 The prologue is brief and oblique and comes before chapter 1. The ten shots below are used right after Geneva is shot, as the full telling. Reading offered by Claude and accepted with "sure": shots 1 to 8 are what already happened; shots 9 and 10 (it feeds; the window, the lock) are the deployment, in the present. To be massaged into place when the book gets there.
