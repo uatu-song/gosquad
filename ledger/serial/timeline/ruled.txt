@@ -60,3 +60,5 @@ e r_letastepsin T5.2110.205~2899.985 span | Leta steps in front of the people tu
  b B-0219 B-0526
 e r_enemysplit T5.2110.121~2899.931 span | The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning | move 24; the reason for stepping in is Joe's favorite of three, held; no beats yet
  b B-0528 B-0529
+e r_outfits T5.2110.196~2899.978 span | Ahdia brings the squad a change of clothes, and it is pajamas or something like it | part of the climax, by the unmasking; an idea of Joe's, held
+ b B-0530 B-0531

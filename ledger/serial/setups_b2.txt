@@ -779,3 +779,12 @@ S* B-0529 the secret identity is what saves them at 24
 P* B-0529 it is exactly what Ruth asks them to give up at the unmasking
 P B-0491 Then she tells them what to do: unmask
 N Joe asked whether the enemy simply can't see the win; the identity as the reason, and the pairing with the unmasking, were worded by Claude. No new drone power. Neither moment has a beat.
+= outfitjoke|750|Ahdia brings the squad a change of outfits, and it's pajamas
+J B-0531 "because it happened last book, it's like she brought them the battle suits, but actually she brought them like pajamas or something"
+J? B-0530 "bring them different clothes to wear"
+S* B-0531 in Book 1 she brought them the battle suits
+S 1:30:193 There was a duffel bag on the floor at her feet, packed and zipped
+R 1:30:325 the same suits that had come off them after downtown
+S 1:30:181 hopping around rooftops in our pajamas in the middle of the night
+P* B-0531 what she has actually brought is pajamas or something like it
+N Which move carries it, the line itself and what the clothes are, are not set. The page never says what is in the duffel bag; the squad is next seen in the suits.

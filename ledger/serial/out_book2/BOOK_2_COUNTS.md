@@ -3,7 +3,7 @@
 - Ratified shots coded: 232: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 647 in force (449 for Book 2, 198 for the series). 20 replaced rulings are left out of the counts and listed at the end. 10 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 649 in force (451 for Book 2, 198 for the series). 20 replaced rulings are left out of the counts and listed at the end. 11 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -59,7 +59,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 100-3 | Carl Tucker |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-10 | Faraz Bacchus |  |  | 21 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-12 | Ahdia Bacchus | 2.2 | 41 | 133 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
+| 100-12 | Ahdia Bacchus | 2.2 | 41 | 135 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 38 | 31 | 4 |  | 2 |  | 7 | 4 | 5 | 3 | 1 |  |  | 16 | 14 | 23 | 6 | 7 | 11 |  | 6 |  |
 | 100-19 | Tess Whitford | 1.11 | 69 | 82 | 7 |  | 3 |  | 7 | 4 | 8 | 13 | 3 | 8 | 1 | 17 | 40 | 44 | 13 | 11 | 25 | 1 | 6 |  |
 | 100-20 | Victor Hernandez | 1.6 | 24 | 44 | 5 |  | 3 | 1 | 2 | 2 | 2 | 1 | 1 |  | 2 | 7 | 13 | 16 | 5 | 3 | 6 |  | 3 |  |
@@ -173,7 +173,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 220-7 | HUD visor | move 18 3 | 3 | 3 | 1 |  |  |  | 3 |  |  |
 | 220-11 | Tess's armor | debate 3 | 1 |  |  |  |  |  | 1 |  |  |
 | 220-P1 | The battlesuit palm button | debate 8 | 1 | 2 | 2 |  |  |  | 1 |  |  |
-| 220-P2 | The squad's battle suits | 2.2 | 8 | 4 | 3 |  | 1 | 4 | 5 |  |  |
+| 220-P2 | The squad's battle suits | 2.2 | 8 | 5 | 3 |  | 1 | 4 | 5 |  |  |
 | 220-P3 | The suit stripes, one colour per member | 2.2 | 7 | 2 | 1 |  |  | 8 | 3 | 2 | 1 |
 | 220-P4 | The squad's original suits | move 12 2 | 4 | 1 | 3 |  |  | 4 |  |  |  |
 | 220-P5 | The squad's communicators | move 12 2 | 2 | 1 | 3 |  |  |  | 2 |  |  |
@@ -285,6 +285,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 340-1 | Firas's ski mask |  |  | 3 |  |  |  |  |
 | 340-5 | The squad's masks | debate 2 | 4 |  |  |  | 1 | 3 |
 | 340-16 | Tess's hood | debate 3 | 3 |  |  |  | 3 |  |
+| 340-19 | Ahdia's pajamas |  |  | 1 |  |  |  |  |
 | 340-27 | Ryu's badge |  |  | 1 |  |  |  |  |
 | 340-31 | Leah's red dress | Ruth and Tess confrontation 6 | 1 |  |  |  |  | 1 |
 | 340-39 | Leah's boots with derby laces | debate 3 | 2 |  |  |  | 1 | 1 |
@@ -301,6 +302,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 340-P7 | Victor's tux, lent to Korede | dress-up 2 | 4 | 1 |  |  | 2 | 2 |
 | 340-P8 | Tess's heels at the ball | move 15 5a | 3 |  |  |  |  | 3 |
 | 340-P9 | Leta's jacket | move 21 1 | 1 |  |  |  | 1 |  |
+| 340-P10 | The pajamas Ahdia brings the squad |  |  | 2 |  |  |  |  |
 
 ## 350 Props: personal and household
 
@@ -438,7 +440,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Wears | Mind | Uses ability | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 1.5 | 32 | 84 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 10 | 5 | 11 |
+| 510-1 | The Go Squad | 1.5 | 32 | 85 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 10 | 5 | 11 |
 | 510-2 | Victor's non-profit | move 19 14 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |
 
 ## 520 Organizations: police, military, government
@@ -627,7 +629,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 710-P98 | The reader is made to like Geneva before the shot | backstage scene 2 | 5 |  |  |  |  |  | 3 | 1 | 1 |
 | 710-P99 | Ahdia looks like they messed up; it was a sacrifice play | rewind 9 | 2 |  |  |  |  |  | 1 | 1 |  |
 | 710-P100 | Everyone's separate investigations come together | hall afterward 7 | 4 |  | 1 |  |  |  | 3 | 1 |  |
-| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | move 12 3 | 3 | 12 |  |  |  |  | 1 | 2 |  |
+| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | move 12 3 | 3 | 13 |  |  |  |  | 1 | 2 |  |
 | 710-P102 | After death Geneva is the "what if" everyone laments | move 12 5 | 2 |  | 1 |  |  |  | 1 | 1 |  |
 | 710-P103 | Tess leaves Ruth unwatched, then gets her head right | move 13 5 | 3 |  |  |  |  | 1 | 2 |  | 1 |
 | 710-P104 | Kain saves himself and breaks Eidolon's hold on the crowd | move 15 4 | 1 |  |  |  |  |  | 1 |  |  |
@@ -752,6 +754,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 750-P13 | The shaking hands at the window | tearing 3 | 2 |  | 1 |  | 1 |  | 1 |
 | 750-P14 | "And tell Ms. Whitford I say hello" |  |  |  | 2 |  |  |  |  |
 | 750-P15 | The Carl Tucker show opens Book 1 and can come back in Book 2 |  |  |  |  |  |  |  |  |
+| 750-P16 | Ahdia brings the squad a change of outfits, and it's pajamas |  |  |  |  |  |  |  |  |
 
 ## 810 Themes
 
@@ -1023,10 +1026,11 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 920-P174 | Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth | move 21 8 | 1 | 2 |  |  | 1 |  |  |  |
 | 920-P175 | Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta | move 21 10 | 1 | 1 |  |  | 1 |  |  |  |
 | 920-P176 | Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning |  |  | 2 |  |  |  |  |  |  |
+| 920-P177 | Event: Ahdia brings the squad a change of clothes, and it is pajamas or something like it |  |  | 2 |  |  |  |  |  |  |
 
 ## In Book 1 and not in Book 2 so far
 
-1005 of the 1216 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
+1004 of the 1216 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
 
 | Shelf | Things in Book 1 not here yet |
 |---|---|
@@ -1046,7 +1050,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 314 Props, weapons: grenades and smoke | 3 |
 | 320 Props: artifacts | 7 |
 | 330 Props: phones, drives, documents | 28 |
-| 340 Props: clothing and worn items | 39 |
+| 340 Props: clothing and worn items | 38 |
 | 350 Props: personal and household | 121 |
 | 360 Props: restraints and fixtures | 22 |
 | 410 Places: city and public | 46 |

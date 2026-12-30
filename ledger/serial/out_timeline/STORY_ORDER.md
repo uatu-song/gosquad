@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 85 | 15 |  | 100 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 14 | 16 | 30 |
+| ruling only |  |  | 15 | 16 | 31 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1864,6 +1864,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2110.195~2899.975** Leah arrives with Ruth, still limping (920-P160; somewhere between)
 - Placed by: move 29; no beats yet
 - Rulings: B-0506, B-0507
+
+**T5.2110.196~2899.978** Ahdia brings the squad a change of clothes, and it is pajamas or something like it (920-P177; somewhere between)
+- Placed by: part of the climax, by the unmasking; an idea of Joe's, held
+- Rulings: B-0530, B-0531
 
 **T5.2110.200~2899.980** Ruth has the Firas flashback, tells the team what it means, and orders them to unmask (920-P157; somewhere between)
 - Placed by: near the climax, after the disbanding; no beats yet

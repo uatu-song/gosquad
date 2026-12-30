@@ -544,6 +544,7 @@
 340	P7	victortux		Victor's tux, lent to Korede
 340	P8	ballheels		Tess's heels at the ball
 340	P9	letajacket		Leta's jacket
+340	P10	changeclothes		The pajamas Ahdia brings the squad
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
@@ -1534,6 +1535,7 @@
 750	P13	windowhands		The shaking hands at the window
 750	P14	bournknows		"And tell Ms. Whitford I say hello"
 750	P15	tuckerback		The Carl Tucker show opens Book 1 and can come back in Book 2
+750	P16	outfitjoke		Ahdia brings the squad a change of outfits, and it's pajamas
 810	1	ordinary	THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT	Ordinary people choosing to act
 810	2	instfail	THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE	Institutions fail the people they serve
 810	3	hope	THM-HOPE-AND-WHAT-SUSTAINS-IT	Hope and what sustains it
@@ -2076,3 +2078,4 @@
 920	P174	b_infected		Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth
 920	P175	b_tesssaves		Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta
 920	P176	r_enemysplit		Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning
+920	P177	r_outfits		Event: Ahdia brings the squad a change of clothes, and it is pajamas or something like it
