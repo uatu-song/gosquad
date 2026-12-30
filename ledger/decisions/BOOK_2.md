@@ -1134,3 +1134,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Nobody calls Ben. After the first ring to Ahdia the cops confiscate the phone, so there is no voicemail and no second call. The detention is to be made a dire situation.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0428
+
+## 2026-12-30: Move 17: Leah's answer to who she was calling (B-0432)
+
+**Joe, verbatim:** "3. "Your mom. I wanted to tell her what an outstanding job her Hitler youth son is doing, protecting and serving.""
+
+**Ruled:** Asked who she was calling, Leah answers: "Your mom. I wanted to tell her what an outstanding job her Hitler youth son is doing, protecting and serving." (Replaces Claude's "She gives him nothing.")
+
+**Filed:** ARCS:CHR-LEAH; amends B-0431
