@@ -775,7 +775,7 @@ P* B-0528 the enemy's own blunder leans on that piece
 N Joe called this a favorite, so it is held and not settled. Moves 24 and 27 have no beats.
 = identityshield|710|The secret identity saves the squad, then Ruth asks them to give it up
 A B-0529 "That's good"
-S B-0529 the secret identity is what saves them at 24
-P B-0529 it is exactly what Ruth asks them to give up at the unmasking
+S* B-0529 the secret identity is what saves them at 24
+P* B-0529 it is exactly what Ruth asks them to give up at the unmasking
 P B-0491 Then she tells them what to do: unmask
 N Joe asked whether the enemy simply can't see the win; the identity as the reason, and the pairing with the unmasking, were worded by Claude. No new drone power. Neither moment has a beat.

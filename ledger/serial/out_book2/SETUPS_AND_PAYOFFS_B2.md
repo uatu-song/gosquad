@@ -145,7 +145,7 @@
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
-| 710-P125 The secret identity saves the squad, then Ruth asks them to give it up | Joe's answer: "That's good" (B-0529) | **ruling B-0529** "the secret identity is what saves them at 24" [reader's pick] |  | **ruling B-0529** "it is exactly what Ruth asks them to give up at the unmasking" [reader's pick]<br>**ruling B-0491** "Then she tells them what to do: unmask" [reader's pick] | Joe asked whether the enemy simply can't see the win; the identity as the reason, and the pairing with the unmasking, were worded by Claude. No new drone power. Neither moment has a beat. |
+| 710-P125 The secret identity saves the squad, then Ruth asks them to give it up | Joe's answer: "That's good" (B-0529) | **ruling B-0529** "the secret identity is what saves them at 24" |  | **ruling B-0529** "it is exactly what Ruth asks them to give up at the unmasking"<br>**ruling B-0491** "Then she tells them what to do: unmask" [reader's pick] | Joe asked whether the enemy simply can't see the win; the identity as the reason, and the pairing with the unmasking, were worded by Claude. No new drone power. Neither moment has a beat. |
 
 ### Pays off in a ratified beat (1)
 
