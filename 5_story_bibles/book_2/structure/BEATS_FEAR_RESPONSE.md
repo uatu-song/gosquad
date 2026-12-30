@@ -303,7 +303,7 @@ Rests on (ruled): Ben's part of the investigation is following the money, throug
 3. THE DEPOT, payday. A line of large men at a window. Behind the glass, a job board in marker: dates down one side, clients down the other. Ben reads it while the line shuffles him forward. The convention hall is on it, booked two days before the speech. The client is Kain's foundation. The same name is on the cheque the clerk slides him.
 4. He walks home in the jacket. Past a Windrow shrine, candles, people. A woman sees the name on his back and spits at his feet. He takes it, and keeps walking, and does not take the jacket off.
 5. PENTHOUSE ROOF, the squad mid-drill. He lands, peels the jacket off and drops it on the deck with the cheque on top. "Booked two days before. Paid by Kain." Leah does not say I told you so. She hands him a coffee. Now they have a cop's mouth and a cheque, and they are sure.
-5a. (Joe, B-0383 and B-0384: growing suspicions.) Her phone goes again on the deck. She turns it face down before anyone can read it. The reader still does not know who it is. Ruth catches it again and says nothing yet.
+5a. (Joe, B-0383 and B-0384: growing suspicions.) On the roof deck it is a text this time (Joe: "Make it a text on the roof deck"). Her phone lights; she reads it and turns it face down before anyone else can. The reader still does not know who it is. Ruth catches it again and says nothing yet.
 6. Tess picks the jacket up, reads the back, and folds it. Her father pulled the police off; Kain paid for what replaced them. She puts it down neatly, which is worse than throwing it.
 
 ### Ruth confronts Tess — PROPOSED; Joe's idea 2026-12-30 ("maybe"), B-0383, B-0384; placement and beats are Claude's holding picks
@@ -311,7 +311,7 @@ Rests on (ruled): Ben's part of the investigation is following the money, throug
 Joe: "Honestly, maybe we can use this even more. Tess is hiding something, growing suspicions. Ruth confronts her eventually. Tess confesses, her father reached out to her. \"What did he want?\" And then an embarrassing reveal." And: "when her phone rings, she does that fishy behavior, but the reader isn't let in on who was calling. She just hides it from everyone, Ruth catches." So this is where the reader finds out, with Ruth. Holding place (Claude's): after move 14, before the dinner, so the ball is still ahead. Reading (Claude's): what Ruth wonders is what Tess is hiding, not whether she shot anyone (B-0380 stands).
 
 1. THE PENTHOUSE ROOF after the others have gone in. Tess is last off the deck, phone already back in her hand. Ruth drops down off the parapet in front of her and holds out a palm for it.
-2. Tess does not hand it over. Ruth, level: the calls she won't take in front of them, the screen turned away, twice now. Whatever it is, she says it.
+2. Tess does not hand it over. Ruth, level: the call she killed on the run, the text she hid on the deck. Whatever it is, she says it.
 3. Tess, cornered: her father reached out.
 4. Ruth: "What did he want?"
 5. The embarrassing reveal (Joe; what it is, is Claude's holding pick): Tess plays the voicemail. The chief, warm and easy, inviting his daughter to the policeman's ball, Saturday, a seat at his table, and he would love a dance. Ruth works hard at her face. Tess: "Don't."

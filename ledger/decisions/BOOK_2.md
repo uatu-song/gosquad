@@ -761,3 +761,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** When Tess's phone rings she does the fishy behaviour, but the reader is not let in on who was calling. She just hides it from everyone, and Ruth catches it. (So the reader learns it was her father only when Ruth confronts her.)
 
 **Filed:** ARCS:CHR-TESS, REL:CHR-RUTH+CHR-TESS; amends B-0383
+
+## 2026-12-30: Tess's second hidden contact is a text on the roof deck (B-0385)
+
+**Joe, verbatim:** "Make it a text on the roof deck"
+
+**Ruled:** On the roof deck (move 14) the thing Tess hides is a text, not a call.
+
+**Filed:** ARCS:CHR-TESS; amends B-0384
