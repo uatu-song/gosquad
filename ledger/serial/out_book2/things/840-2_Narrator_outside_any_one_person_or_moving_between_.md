@@ -28,6 +28,6 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 840-2.2.v00.850.001 | PROVISIONAL move 8 1 | Holds point of view | lines 1 to 8; third person omniscient (B-0326) |  |
-| 840-2.2.v00.850.002 | PROVISIONAL move 9 1 | Holds point of view | lines 1 to 7; third person omniscient (B-0326) |  |
-| 840-2.2.v00.850.003 | PROVISIONAL move 10 1 | Holds point of view | lines 1 to 7; third person omniscient (B-0326) |  |
+| 840-2.2.v00.850.002 | PROVISIONAL move 9 1 | Holds point of view | lines 1 to 11; third person omniscient (B-0326) |  |
+| 840-2.2.v00.850.003 | PROVISIONAL move 10 1 | Holds point of view | lines 1 to 5; third person omniscient (B-0326) |  |
 | 840-2.2.v00.850.004 | PROVISIONAL move 11 1 | Holds point of view | lines 1 to 7; third person omniscient (B-0326) |  |

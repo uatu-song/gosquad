@@ -27,4 +27,4 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 830-2.2.v00.650.001 | PROVISIONAL move 8 2 | Occurs | the table facing the door instead of the window |  |
 | 830-2.2.v00.650.002 | PROVISIONAL move 8 7 | Occurs | so no buttons. Ryu: no buttons |  |
-| 830-2.2.v00.650.003 | PROVISIONAL move 9 7 | Occurs | About her care |  |
+| 830-2.2.v00.650.003 | PROVISIONAL move 10 2 | Occurs | she looks at who looks at her |  |

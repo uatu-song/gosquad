@@ -46,7 +46,7 @@ Beats and rulings, not finished pages.
 | 100-55.2.b00.620.003 | hall afterward 7 | Knows | doesn't trust her own people |  |
 | 100-55.2.b00.800.002 | hall afterward 7 | Theme | one face at a time | Secrets and their cost |
 
-## Rulings (18)
+## Rulings (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -67,17 +67,27 @@ Beats and rulings, not finished pages.
 | 100-55.2.r04.900.015 | B-0321 | Ruled | To ease the contrivance of Ryu asking for a ride: (a) the exchange is the two of them flirting; (b) maybe he first calls Howitzer or Greyhound (NPCs), who give a reason they can't extract him anytime soon but say he can head to the convention for extraction with Overseer. It is more official than just 'can I get a ride?' | Dr. Ryu Matsuda, Ahdia Bacchus, CADENS operatives by codename, The Overseer is Bourn, Ahdia and Ryu's crush, Ryu asks Ahdia for a lift, The convention and Geneva's speech |
 | 100-55.2.r04.900.016 | B-0323 | Ruled | Ryu smuggling the treatment out of CADENS is dropped (maybe overdoing it). Overseer would want Ahdia taken care of, because she tried recruiting her and is trying to attract her with honey. It is like a badly kept secret, and it could set up the SecDef calling Bourn out for it, saying a single injection costs taxpayers hundreds of thousands of dollars. | Dr. Ryu Matsuda, Ahdia Bacchus, CR-7, CADENS, The Overseer is Bourn, The Secretary of Defense, Ahdia's CR-7 treatment with Ryu, Bourn has Ahdia looked after with CR-7, a badly kept secret |
 | 100-55.2.r00.900.017 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
-| 100-55.2.r00.900.018 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
+| 100-55.2.r00.900.018 | B-0365 | Ruled | Bourn approaches Ruth before move 10, herself and in person, at the Parkour Academy after the squad is done training. She makes the ask there; by move 10 Ruth is inside CADENS already knowing why. This replaces Ryu carrying the message, and Bourn's office conversation in move 10 moves to the Academy. | Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, CADENS, Dr. Ryu Matsuda |
+| 100-55.2.r00.900.019 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (8)
+## Ratified PROVISIONALLY, expected to change, counted apart (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-55.2.v00.610.001 | PROVISIONAL move 9 7 | Used | back channel |  |
-| 100-55.2.v00.600.001 | PROVISIONAL move 10 2 | Acts | does not sit behind the desk |  |
-| 100-55.2.v00.800.001 | PROVISIONAL move 10 2 | Theme | keeps the page in a sleeve | Grief and how to carry it |
-| 100-55.2.v00.400.001 | PROVISIONAL move 10 3 | Speaks | asks Ruth to look for whoever did it |  |
-| 100-55.2.v00.500.001 | PROVISIONAL move 10 3 | Relationship |  | Ruth Carter |
-| 100-55.2.v00.800.002 | PROVISIONAL move 10 3 | Theme | cannot ask her own floor | Secrets and their cost |
-| 100-55.2.v00.400.002 | PROVISIONAL move 10 4 | Speaks | doesn't know |  |
-| 100-55.2.v00.500.002 | PROVISIONAL move 10 5 | Relationship |  | Ruth Carter |
+| 100-55.2.v00.220.001 | PROVISIONAL move 9 7 | Wears | the coat she wore backstage |  |
+| 100-55.2.v00.400.001 | PROVISIONAL move 9 7 | Speaks | asks for Ruth alone |  |
+| 100-55.2.v00.600.001 | PROVISIONAL move 9 7 | Acts | comes herself, alone, to the Academy doorway as they finish |  |
+| 100-55.2.v00.500.001 | PROVISIONAL move 9 8 | Relationship | alone together | Ruth Carter |
+| 100-55.2.v00.600.002 | PROVISIONAL move 9 8 | Acts | does not look at any of it |  |
+| 100-55.2.v00.610.001 | PROVISIONAL move 9 8 | Used | comes out of her coat, in a sleeve | The crossed-out page Bourn keeps |
+| 100-55.2.v00.800.001 | PROVISIONAL move 9 8 | Theme | keeps the page in a sleeve | Grief and how to carry it |
+| 100-55.2.v00.400.002 | PROVISIONAL move 9 9 | Speaks | asks Ruth to look for whoever did it |  |
+| 100-55.2.v00.500.002 | PROVISIONAL move 9 9 | Relationship |  | Ruth Carter |
+| 100-55.2.v00.620.001 | PROVISIONAL move 9 9 | Knows | can't ask her own floor |  |
+| 100-55.2.v00.800.002 | PROVISIONAL move 9 9 | Theme | cannot ask her own floor | Secrets and their cost |
+| 100-55.2.v00.400.003 | PROVISIONAL move 9 10 | Speaks | doesn't know |  |
+| 100-55.2.v00.500.003 | PROVISIONAL move 9 11 | Relationship |  | Ruth Carter |
+| 100-55.2.v00.620.002 | PROVISIONAL move 9 11 | Knows | both notice | Ruth Carter |
+| 100-55.2.v00.500.004 | PROVISIONAL move 10 2 | Relationship | hidden | Ruth Carter |
+| 100-55.2.v00.600.003 | PROVISIONAL move 10 2 | Acts | passes her in a corridor and does not know her |  |
+| 100-55.2.v00.800.003 | PROVISIONAL move 10 2 | Theme | does not know her | Secrets and their cost |

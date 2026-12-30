@@ -56,5 +56,5 @@ Beats and rulings, not finished pages.
 | 100-23.2.v00.400.001 | PROVISIONAL move 9 3 | Speaks | the dead woman's name twice |  |
 | 100-23.2.v00.600.001 | PROVISIONAL move 9 3 | Acts | announces, no party behind him |  |
 | 100-23.2.v00.800.001 | PROVISIONAL move 9 3 | Theme | should be dead, asks for their vote | Impunity of the powerful |
-| 100-23.2.v00.400.002 | PROVISIONAL move 10 6 | Speaks | praises the chief by first name |  |
-| 100-23.2.v00.500.001 | PROVISIONAL move 10 6 | Relationship | first name | Chief John Whitford |
+| 100-23.2.v00.400.002 | PROVISIONAL move 10 4 | Speaks | praises the chief by first name |  |
+| 100-23.2.v00.500.001 | PROVISIONAL move 10 4 | Relationship | first name | Chief John Whitford |

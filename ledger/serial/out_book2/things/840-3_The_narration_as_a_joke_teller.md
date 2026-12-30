@@ -12,4 +12,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 840-3.2.v00.860.001 | PROVISIONAL move 10 6 | Makes a joke | Federal partners thanked and shown the door | Satire (police, media, politics, bureaucracy) |
+| 840-3.2.v00.860.001 | PROVISIONAL move 10 4 | Makes a joke | Federal partners thanked and shown the door | Satire (police, media, politics, bureaucracy) |

@@ -25,12 +25,11 @@ Beats and rulings, not finished pages.
 | 820-1.2.b00.650.017 | backstage scene 2 | Occurs | hands her half the dinner (Banter and teasing) | Geneva Windrow |
 | 820-1.2.b00.650.018 | backstage scene 5 | Occurs | a joke about how much Harriet worries (Banter and teasing) | Geneva Windrow |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (5)
+## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 820-1.2.v00.650.001 | PROVISIONAL move 8 6 | Occurs | gets it wrong socially by being too interested (Awkwardness) | Dr. Ryu Matsuda |
 | 820-1.2.v00.650.002 | PROVISIONAL move 9 2 | Occurs | Leah did it for me (Deadpan and dry wit, Banter and teasing) | Victor Hernandez |
 | 820-1.2.v00.650.003 | PROVISIONAL move 9 6b | Occurs | a good way to break an ankle before anybody needs them (Deadpan and dry wit) | Ben Bukowski |
-| 820-1.2.v00.650.004 | PROVISIONAL move 9 7 | Occurs | Ms. Bacchus's physician (Awkwardness) | Dr. Ryu Matsuda |
-| 820-1.2.v00.650.005 | PROVISIONAL move 10 6 | Occurs | Federal partners thanked and shown the door (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
+| 820-1.2.v00.650.004 | PROVISIONAL move 10 4 | Occurs | Federal partners thanked and shown the door (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |

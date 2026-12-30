@@ -27,4 +27,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P27.2.v00.610.001 | PROVISIONAL move 10 2 | Used |  |  |
+| 710-P27.2.v00.610.001 | PROVISIONAL move 9 8 | Used |  |  |

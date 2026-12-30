@@ -91,7 +91,7 @@ e b_secondshot 2010.100 order | Geneva is shot, and this time it holds | W 8 and
  r M8:1-1 =leah,regulars
  t M8:8-8 =ben,detective
  t M9:3-3 =ben,victor,desksergeant
- t M10:3-4 =bourn,ruth,tess
+ t M9:9-9 =bourn,ruth
  t M11:2-3 =ruth,jericho,tess
  t M11:6-7 =ruth,ben,tess,leah,victor
 e b_shooterside 2010.100 order | The shooter's view goes out; nobody climbs down | A 5 "a moment earlier": the same moment as the shot
@@ -128,13 +128,15 @@ e b_academyinside 2020.0575 order | The squad is inside the Academy among Firas'
  s M9:6d-6d +ruth,tess,leah,ben,victor
 e b_academytrain 2020.058 order | The squad trains inside the shuttered Academy | M9 6e
  s M9:6e-6e +ruth,tess,leah,ben,victor
-e b_badge 2020.060 order | Ryu gives Ruth a time and a door from Overseer | M9 7: "Afterward", at the Academy door as they come out
+e b_bourncomes 2020.059 order | Bourn comes to the Academy herself and asks for Ruth alone | M9 7 "Afterward"
  s M9:7-7 +ruth,tess,leah,ben,victor
+e b_ruthhired 2020.060 order | Alone on the Academy floor, Bourn asks Ruth to look for whoever did it | M9 8 to 11
+ s M9:8-11 =ruth,bourn
 day 2030 order | Ruth's first visit to CADENS | after M9; the day is not stated
-e b_ruthhired 2030.010 order | Bourn asks Ruth to look for whoever did it | M10 1 to 5
- s M10:1-5
-e b_caseseized 2030.020 order | The chief takes the hall; Ruth sees it on the screens, Tess through a window | M10 6 and 7
- s M10:6-7
+e b_firstday 2030.010 order | Ruth's first day inside CADENS, knowing why | M10 1 to 3
+ s M10:1-3
+e b_caseseized 2030.020 order | The chief takes the hall; Ruth sees it on the screens, Tess through a window | M10 4 and 5
+ s M10:4-5
  m M11:7-7
 day 2040 order | Jericho's help | after M10; the day is not stated
 e b_jericho 2040.010 order | Jericho explains that only the drones could do it | M11 1 to 5

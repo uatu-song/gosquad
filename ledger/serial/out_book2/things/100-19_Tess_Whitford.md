@@ -101,12 +101,12 @@ Beats and rulings, not finished pages.
 | 100-19.2.v00.300.002 | PROVISIONAL move 10 1 | Uses ability | a line of her own along rooftops and rail tops | Parkour and freerunning |
 | 100-19.2.v00.320.004 | PROVISIONAL move 10 1 | Parkour move | on a line of her own along rooftops and rail tops | Sprint or running line |
 | 100-19.2.v00.400.001 | PROVISIONAL move 10 1 | Speaks | reads the floor plan in the gaps between landings |  |
-| 100-19.2.v00.230.002 | PROVISIONAL move 10 7 | Body | the breathing cuts out for the first time |  |
-| 100-19.2.v00.300.003 | PROVISIONAL move 10 7 | Uses ability | mid-stride along a parapet | Parkour and freerunning |
-| 100-19.2.v00.320.005 | PROVISIONAL move 10 7 | Parkour move | mid-stride along a parapet | Balance |
-| 100-19.2.v00.400.002 | PROVISIONAL move 10 7 | Speaks | "That's my dad." |  |
-| 100-19.2.v00.500.001 | PROVISIONAL move 10 7 | Relationship | father and daughter | Chief John Whitford |
-| 100-19.2.v00.600.001 | PROVISIONAL move 10 7 | Acts | stops dead on the edge |  |
+| 100-19.2.v00.230.002 | PROVISIONAL move 10 5 | Body | the breathing cuts out for the first time |  |
+| 100-19.2.v00.300.003 | PROVISIONAL move 10 5 | Uses ability | mid-stride along a parapet | Parkour and freerunning |
+| 100-19.2.v00.320.005 | PROVISIONAL move 10 5 | Parkour move | mid-stride along a parapet | Balance |
+| 100-19.2.v00.400.002 | PROVISIONAL move 10 5 | Speaks | "That's my dad." |  |
+| 100-19.2.v00.500.001 | PROVISIONAL move 10 5 | Relationship | father and daughter | Chief John Whitford |
+| 100-19.2.v00.600.001 | PROVISIONAL move 10 5 | Acts | stops dead on the edge |  |
 | 100-19.2.v00.500.002 | PROVISIONAL move 11 4 | Relationship | neither speaks | Ruth Carter |
 | 100-19.2.v00.620.001 | PROVISIONAL move 11 4 | Knows | has heard all of it |  |
 | 100-19.2.v00.800.001 | PROVISIONAL move 11 4 | Theme | neither speaks | Secrets and their cost |

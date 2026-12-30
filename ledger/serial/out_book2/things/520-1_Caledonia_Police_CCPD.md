@@ -19,4 +19,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 520-1.2.v00.600.001 | PROVISIONAL move 10 6 | Acts | takes the hall and everything in it |  |
+| 520-1.2.v00.600.001 | PROVISIONAL move 10 4 | Acts | takes the hall and everything in it |  |

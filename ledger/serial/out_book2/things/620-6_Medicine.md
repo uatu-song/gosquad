@@ -7,3 +7,9 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 620-6.2.b03.300.001 | debate 6 | Uses ability | examines them while she argues | Ruth Carter |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 620-6.2.v00.300.001 | PROVISIONAL move 10 3 | Uses ability | reads the building as a doctor | Ruth Carter |

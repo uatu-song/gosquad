@@ -26,9 +26,9 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-32.2.v00.500.001 | PROVISIONAL move 10 6 | Relationship | first name | Harding Kain |
-| 100-32.2.v00.600.001 | PROVISIONAL move 10 6 | Acts | press conference |  |
-| 100-32.2.v00.800.001 | PROVISIONAL move 10 6 | Theme | takes the hall and everything in it | Impunity of the powerful |
-| 100-32.2.v00.500.002 | PROVISIONAL move 10 7 | Relationship | father and daughter | Tess Whitford |
-| 100-32.2.v00.610.001 | PROVISIONAL move 10 7 | Used | on TV |  |
+| 100-32.2.v00.500.001 | PROVISIONAL move 10 4 | Relationship | first name | Harding Kain |
+| 100-32.2.v00.600.001 | PROVISIONAL move 10 4 | Acts | press conference |  |
+| 100-32.2.v00.800.001 | PROVISIONAL move 10 4 | Theme | takes the hall and everything in it | Impunity of the powerful |
+| 100-32.2.v00.500.002 | PROVISIONAL move 10 5 | Relationship | father and daughter | Tess Whitford |
+| 100-32.2.v00.610.001 | PROVISIONAL move 10 5 | Used | on TV |  |
 | 100-32.2.v00.610.002 | PROVISIONAL move 11 7 | Used | on TV |  |

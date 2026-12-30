@@ -67,6 +67,6 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 180-1.2.v00.120.001 | PROVISIONAL move 10 6 | In this class |  | Chief John Whitford, Caledonia Police (CCPD), Whitford is on Kain's payroll |
-| 180-1.2.v00.120.002 | PROVISIONAL move 10 7 | In this class |  | Chief John Whitford |
+| 180-1.2.v00.120.001 | PROVISIONAL move 10 4 | In this class |  | Chief John Whitford, Caledonia Police (CCPD), Whitford is on Kain's payroll |
+| 180-1.2.v00.120.002 | PROVISIONAL move 10 5 | In this class |  | Chief John Whitford |
 | 180-1.2.v00.120.003 | PROVISIONAL move 11 7 | In this class |  | Chief John Whitford |

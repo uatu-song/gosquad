@@ -17,4 +17,4 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-1.2.v00.650.001 | PROVISIONAL move 10 1 | Occurs | INTERCUT: Tess, across the city |  |
-| 830-1.2.v00.650.002 | PROVISIONAL move 10 7 | Occurs | sees the same press conference through somebody's window |  |
+| 830-1.2.v00.650.002 | PROVISIONAL move 10 5 | Occurs | sees the same press conference through somebody's window |  |

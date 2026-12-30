@@ -199,7 +199,7 @@ Beats and rulings, not finished pages.
 | 100-12.2.r00.900.112 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Bellatrix, Geneva Windrow, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
 | 100-12.2.r00.900.113 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ruth Carter, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (6)
+## Ratified PROVISIONALLY, expected to change, counted apart (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -208,4 +208,5 @@ Beats and rulings, not finished pages.
 | 100-12.2.v00.310.001 | PROVISIONAL move 8 6 | Ability limit | can't use her powers for now |  |
 | 100-12.2.v00.800.002 | PROVISIONAL move 8 6 | Theme | spent what she had left | Power and what it costs the body |
 | 100-12.2.v00.610.001 | PROVISIONAL move 9 4 | Used | behind her door |  |
-| 100-12.2.v00.610.002 | PROVISIONAL move 11 5 | Used |  |  |
+| 100-12.2.v00.610.002 | PROVISIONAL move 9 9 | Used | the cover |  |
+| 100-12.2.v00.610.003 | PROVISIONAL move 11 5 | Used |  |  |

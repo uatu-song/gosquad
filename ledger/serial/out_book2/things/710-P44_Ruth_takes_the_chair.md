@@ -16,4 +16,4 @@ Beats and rulings, not finished pages.
 | 710-P44.2.v00.610.002 | PROVISIONAL move 9 6 | Used |  |  |
 | 710-P44.2.v00.610.003 | PROVISIONAL move 9 6b | Used |  |  |
 | 710-P44.2.v00.610.004 | PROVISIONAL move 9 6c | Used |  |  |
-| 710-P44.2.v00.610.005 | PROVISIONAL move 10 5 | Used |  |  |
+| 710-P44.2.v00.610.005 | PROVISIONAL move 9 11 | Used | her first decision as the one leading |  |

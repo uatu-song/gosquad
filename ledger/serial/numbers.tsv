@@ -1713,7 +1713,7 @@
 920	P54	b_benheld		Event: A detective questions Ben and keeps him
 920	P55	b_benout		Event: Victor gets Ben out; Kain announces his run on the lobby TV
 920	P56	b_basics		Event: On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves
-920	P57	b_ruthhired		Event: Bourn asks Ruth to look for whoever did it
+920	P57	b_ruthhired		Event: Alone on the Academy floor, Bourn asks Ruth to look for whoever did it
 920	P58	b_caseseized		Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window
 920	P59	b_jericho		Event: Jericho explains that only the drones could do it
 920	P60	b_sayit		Event: On a night roof run nobody will say it to Tess
@@ -1725,3 +1725,5 @@
 920	P66	b_academyback		Event: Ruth has led the squad to the Academy, shuttered and dusty
 920	P67	b_academytrain		Event: The squad trains inside the shuttered Academy
 920	P68	b_academyinside		Event: The squad is inside the Academy among Firas's things
+920	P69	b_firstday		Event: Ruth's first day inside CADENS, knowing why
+920	P70	b_bourncomes		Event: Bourn comes to the Academy herself and asks for Ruth alone

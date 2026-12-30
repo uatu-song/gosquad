@@ -24,5 +24,5 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 720-P2.2.v00.610.001 | PROVISIONAL move 8 8 | Used |  |  |
-| 720-P2.2.v00.610.002 | PROVISIONAL move 10 3 | Used | left nothing |  |
+| 720-P2.2.v00.610.002 | PROVISIONAL move 9 9 | Used | left nothing |  |
 | 720-P2.2.v00.610.003 | PROVISIONAL move 11 2 | Used |  |  |

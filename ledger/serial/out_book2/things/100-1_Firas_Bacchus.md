@@ -43,7 +43,7 @@ Beats and rulings, not finished pages.
 | 100-1.2.r00.900.017 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
 | 100-1.2.r00.900.018 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (7)
+## Ratified PROVISIONALLY, expected to change, counted apart (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -54,3 +54,5 @@ Beats and rulings, not finished pages.
 | 100-1.2.v00.610.005 | PROVISIONAL move 9 6d | Used | on top of the filing cabinet, where Firas set it | The dagger on Firas's filing cabinet |
 | 100-1.2.v00.610.006 | PROVISIONAL move 9 6d | Used | just inside the office door | Firas's filing cabinet |
 | 100-1.2.v00.610.007 | PROVISIONAL move 9 6e | Used | all of that looking at them | The Academy shows who Firas was |
+| 100-1.2.v00.610.008 | PROVISIONAL move 9 8 | Used | his things around them | The Academy shows who Firas was |
+| 100-1.2.v00.610.009 | PROVISIONAL move 9 11 | Used | his office |  |

@@ -12,4 +12,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-17.2.v00.610.001 | PROVISIONAL move 10 6 | Used |  |  |
+| 720-17.2.v00.610.001 | PROVISIONAL move 10 4 | Used |  |  |

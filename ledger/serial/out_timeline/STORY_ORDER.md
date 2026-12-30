@@ -8,7 +8,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 26 | 8 |  | 34 |
-| PROVISIONAL |  | 15 |  |  | 15 |
+| PROVISIONAL |  | 16 |  |  | 16 |
 | PROPOSED |  |  |  |  | 0 |
 | ruling only |  |  | 3 | 16 | 19 |
 
@@ -1423,7 +1423,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: W 8 and 9
 - Shown: Book 2 rewind 8-9 (Geneva Windrow, Ahdia Bacchus, The convention crowd, Ben Bukowski, Director Harriet Bourn, Dr. Ryu Matsuda)
 - Played back: Book 2 move 8 1 PROVISIONAL (Leah Turner, The regulars at Leah's counter)
-- Told: Book 2 move 8 8 PROVISIONAL (Ben Bukowski, The detective who questions Ben); Book 2 move 9 3 PROVISIONAL (Ben Bukowski, Victor Hernandez, The desk sergeant); Book 2 move 10 3-4 PROVISIONAL (Director Harriet Bourn, Ruth Carter, Tess Whitford); Book 2 move 11 2-3 PROVISIONAL (Ruth Carter, Dr. Jericho, Tess Whitford); Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Told: Book 2 move 8 8 PROVISIONAL (Ben Bukowski, The detective who questions Ben); Book 2 move 9 3 PROVISIONAL (Ben Bukowski, Victor Hernandez, The desk sergeant); Book 2 move 9 9 PROVISIONAL (Director Harriet Bourn, Ruth Carter); Book 2 move 11 2-3 PROVISIONAL (Ruth Carter, Dr. Jericho, Tess Whitford); Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
 **T5.2010.100** The shooter's view goes out; nobody climbs down (920-P49; before/after only)
 - Placed by: A 5 "a moment earlier": the same moment as the shot
@@ -1489,19 +1489,23 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M9 6e
 - Shown: Book 2 move 9 6e PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.060** Ryu gives Ruth a time and a door from Overseer (920-P64; before/after only; PROVISIONAL)
-- Placed by: M9 7: "Afterward", at the Academy door as they come out
-- Shown: Book 2 move 9 7 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
+**T5.2020.059** Bourn comes to the Academy herself and asks for Ruth alone (920-P70; before/after only; PROVISIONAL)
+- Placed by: M9 7 "Afterward"
+- Shown: Book 2 move 9 7 PROVISIONAL (Director Harriet Bourn, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
+
+**T5.2020.060** Alone on the Academy floor, Bourn asks Ruth to look for whoever did it (920-P57; before/after only; PROVISIONAL)
+- Placed by: M9 8 to 11
+- Shown: Book 2 move 9 8-11 PROVISIONAL (Ruth Carter, Director Harriet Bourn)
 
 ## T5.2030 Ruth's first visit to CADENS
 
-**T5.2030.010** Bourn asks Ruth to look for whoever did it (920-P57; before/after only; PROVISIONAL)
-- Placed by: M10 1 to 5
-- Shown: Book 2 move 10 1-5 PROVISIONAL (Ruth Carter, Dr. Ryu Matsuda, Tess Whitford, Director Harriet Bourn)
+**T5.2030.010** Ruth's first day inside CADENS, knowing why (920-P69; before/after only; PROVISIONAL)
+- Placed by: M10 1 to 3
+- Shown: Book 2 move 10 1-3 PROVISIONAL (Ruth Carter, Dr. Ryu Matsuda, Tess Whitford, Director Harriet Bourn, CADENS staff)
 
 **T5.2030.020** The chief takes the hall; Ruth sees it on the screens, Tess through a window (920-P58; before/after only; PROVISIONAL)
-- Placed by: M10 6 and 7
-- Shown: Book 2 move 10 6-7 PROVISIONAL (Chief John Whitford, Harding Kain, Tess Whitford, Ruth Carter)
+- Placed by: M10 4 and 5
+- Shown: Book 2 move 10 4-5 PROVISIONAL (Chief John Whitford, Harding Kain, Tess Whitford, Ruth Carter)
 - Remembered or narrated: Book 2 move 11 7 PROVISIONAL
 
 ## T5.2040 Jericho's help

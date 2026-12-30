@@ -8,9 +8,11 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 440-2.2.b04.610.001 | treatment 9 | Used |  |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 440-2.2.v00.610.001 | PROVISIONAL move 10 1 | Used |  |  |
-| 440-2.2.v00.610.002 | PROVISIONAL move 10 6 | Used |  |  |
+| 440-2.2.v00.610.002 | PROVISIONAL move 10 2 | Used |  |  |
+| 440-2.2.v00.610.003 | PROVISIONAL move 10 3 | Used |  |  |
+| 440-2.2.v00.610.004 | PROVISIONAL move 10 4 | Used |  |  |

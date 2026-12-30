@@ -6,6 +6,6 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P45.2.v00.610.001 | PROVISIONAL move 10 6 | Used |  |  |
-| 710-P45.2.v00.610.002 | PROVISIONAL move 10 7 | Used |  |  |
+| 710-P45.2.v00.610.001 | PROVISIONAL move 10 4 | Used |  |  |
+| 710-P45.2.v00.610.002 | PROVISIONAL move 10 5 | Used |  |  |
 | 710-P45.2.v00.610.003 | PROVISIONAL move 11 7 | Used |  |  |

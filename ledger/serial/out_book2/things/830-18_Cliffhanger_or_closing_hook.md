@@ -23,6 +23,6 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-18.2.v00.650.001 | PROVISIONAL move 8 8 | Occurs | They do not let him leave |  |
-| 830-18.2.v00.650.002 | PROVISIONAL move 9 7 | Occurs | It is not about her care |  |
-| 830-18.2.v00.650.003 | PROVISIONAL move 10 7 | Occurs | Ruth keeps walking |  |
+| 830-18.2.v00.650.002 | PROVISIONAL move 9 11 | Occurs | she made it alone |  |
+| 830-18.2.v00.650.003 | PROVISIONAL move 10 5 | Occurs | Ruth keeps walking |  |
 | 830-18.2.v00.650.004 | PROVISIONAL move 11 7 | Occurs | having a quiet night for once |  |

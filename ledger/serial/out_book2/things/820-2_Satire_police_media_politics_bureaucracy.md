@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 820-2.2.v00.650.001 | PROVISIONAL move 10 6 | Occurs | Federal partners thanked and shown the door | The narration, as a joke teller |
+| 820-2.2.v00.650.001 | PROVISIONAL move 10 4 | Occurs | Federal partners thanked and shown the door | The narration, as a joke teller |

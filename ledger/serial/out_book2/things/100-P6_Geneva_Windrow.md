@@ -110,9 +110,11 @@ Beats and rulings, not finished pages.
 | 100-P6.2.r00.900.056 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Ahdia Bacchus, Bellatrix, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
 | 100-P6.2.r00.900.057 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva's assassination, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-P6.2.v00.610.001 | PROVISIONAL move 8 4 | Used | the candidate |  |
 | 100-P6.2.v00.610.002 | PROVISIONAL move 9 3 | Used |  |  |
+| 100-P6.2.v00.610.003 | PROVISIONAL move 9 8 | Used | her speech |  |
+| 100-P6.2.v00.610.004 | PROVISIONAL move 10 3 | Used | the candidate they mourn |  |

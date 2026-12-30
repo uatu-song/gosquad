@@ -13,4 +13,4 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-15.2.v00.800.001 | PROVISIONAL move 9 3 | Theme | should be dead, asks for their vote | Harding Kain |
-| 810-15.2.v00.800.002 | PROVISIONAL move 10 6 | Theme | takes the hall and everything in it | Chief John Whitford |
+| 810-15.2.v00.800.002 | PROVISIONAL move 10 4 | Theme | takes the hall and everything in it | Chief John Whitford |

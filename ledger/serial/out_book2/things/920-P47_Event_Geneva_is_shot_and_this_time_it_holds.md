@@ -15,6 +15,6 @@ Beats and rulings, not finished pages.
 | 920-P47.2.v00.680.001 | PROVISIONAL move 8 1 | Played back |  | Leah Turner, The regulars at Leah's counter |
 | 920-P47.2.v00.660.001 | PROVISIONAL move 8 8 | Told of |  | Ben Bukowski, The detective who questions Ben |
 | 920-P47.2.v00.660.002 | PROVISIONAL move 9 3 | Told of |  | Ben Bukowski, Victor Hernandez, The desk sergeant |
-| 920-P47.2.v00.660.003 | PROVISIONAL move 10 3 | Told of | 3 to 4 | Director Harriet Bourn, Ruth Carter, Tess Whitford |
+| 920-P47.2.v00.660.003 | PROVISIONAL move 9 9 | Told of |  | Director Harriet Bourn, Ruth Carter |
 | 920-P47.2.v00.660.004 | PROVISIONAL move 11 2 | Told of | 2 to 3 | Ruth Carter, Dr. Jericho, Tess Whitford |
 | 920-P47.2.v00.660.005 | PROVISIONAL move 11 6 | Told of | 6 to 7 | Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez |

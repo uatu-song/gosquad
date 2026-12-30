@@ -28,6 +28,6 @@ Beats and rulings, not finished pages.
 | 830-15.2.v00.650.002 | PROVISIONAL move 8 4 | Occurs | a head of state who has missed three public events |  |
 | 830-15.2.v00.650.003 | PROVISIONAL move 8 8 | Occurs | one group of people who come and go like that |  |
 | 830-15.2.v00.650.004 | PROVISIONAL move 9 6e | Occurs | the Academy is planted here to pay off later |  |
-| 830-15.2.v00.650.005 | PROVISIONAL move 10 3 | Occurs | work somewhere like here |  |
-| 830-15.2.v00.650.006 | PROVISIONAL move 10 5 | Occurs | says yes too fast |  |
+| 830-15.2.v00.650.005 | PROVISIONAL move 9 9 | Occurs | work somewhere like where she works |  |
+| 830-15.2.v00.650.006 | PROVISIONAL move 9 11 | Occurs | says yes too fast |  |
 | 830-15.2.v00.650.007 | PROVISIONAL move 11 3 | Occurs | not all of them are in the building |  |

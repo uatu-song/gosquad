@@ -24,6 +24,6 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 840-1.2.v00.650.001 | PROVISIONAL move 8 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 8; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
-| 840-1.2.v00.650.002 | PROVISIONAL move 9 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
-| 840-1.2.v00.650.003 | PROVISIONAL move 10 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.v00.650.002 | PROVISIONAL move 9 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 11; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.v00.650.003 | PROVISIONAL move 10 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 5; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
 | 840-1.2.v00.650.004 | PROVISIONAL move 11 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |

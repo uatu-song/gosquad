@@ -29,4 +29,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 180-4.2.v00.120.001 | PROVISIONAL move 10 6 | In this class |  | Whitford is on Kain's payroll |
+| 180-4.2.v00.120.001 | PROVISIONAL move 10 4 | In this class |  | Whitford is on Kain's payroll |

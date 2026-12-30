@@ -6,5 +6,5 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P58.2.v00.650.001 | PROVISIONAL move 10 6 | Occurs | 6 to 7 | Chief John Whitford, Harding Kain, Tess Whitford, Ruth Carter |
+| 920-P58.2.v00.650.001 | PROVISIONAL move 10 4 | Occurs | 4 to 5 | Chief John Whitford, Harding Kain, Tess Whitford, Ruth Carter |
 | 920-P58.2.v00.670.001 | PROVISIONAL move 11 7 | Remembered |  |  |

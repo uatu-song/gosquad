@@ -10287,13 +10287,12 @@
 {
 "k": "t",
 "b": 2,
-"c": "M10",
-"a": 3,
-"z": 4,
+"c": "M9",
+"a": 9,
+"z": 9,
 "who": [
 "100-55",
-"100-2",
-"100-19"
+"100-2"
 ],
 "prop": "PROVISIONAL"
 },
@@ -10738,11 +10737,11 @@
 ]
 },
 {
-"code": "920-P64",
-"at": "T5.2020.060",
+"code": "920-P70",
+"at": "T5.2020.059",
 "how": "order",
-"title": "Ryu gives Ruth a time and a door from Overseer",
-"why": "M9 7: \"Afterward\", at the Academy door as they come out",
+"title": "Bourn comes to the Academy herself and asks for Ruth alone",
+"why": "M9 7 \"Afterward\"",
 "by": [],
 "part": [],
 "seen": [
@@ -10753,7 +10752,7 @@
 "a": 7,
 "z": 7,
 "who": [
-"100-66",
+"100-55",
 "100-2",
 "100-19",
 "100-21",
@@ -10766,10 +10765,33 @@
 },
 {
 "code": "920-P57",
+"at": "T5.2020.060",
+"how": "order",
+"title": "Alone on the Academy floor, Bourn asks Ruth to look for whoever did it",
+"why": "M9 8 to 11",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M9",
+"a": 8,
+"z": 11,
+"who": [
+"100-2",
+"100-55"
+],
+"prop": "PROVISIONAL"
+}
+]
+},
+{
+"code": "920-P69",
 "at": "T5.2030.010",
 "how": "order",
-"title": "Bourn asks Ruth to look for whoever did it",
-"why": "M10 1 to 5",
+"title": "Ruth's first day inside CADENS, knowing why",
+"why": "M10 1 to 3",
 "by": [],
 "part": [],
 "seen": [
@@ -10778,12 +10800,13 @@
 "b": 2,
 "c": "M10",
 "a": 1,
-"z": 5,
+"z": 3,
 "who": [
 "100-2",
 "100-66",
 "100-19",
-"100-55"
+"100-55",
+"190-16"
 ],
 "prop": "PROVISIONAL"
 }
@@ -10794,7 +10817,7 @@
 "at": "T5.2030.020",
 "how": "order",
 "title": "The chief takes the hall; Ruth sees it on the screens, Tess through a window",
-"why": "M10 6 and 7",
+"why": "M10 4 and 5",
 "by": [],
 "part": [],
 "seen": [
@@ -10802,8 +10825,8 @@
 "k": "s",
 "b": 2,
 "c": "M10",
-"a": 6,
-"z": 7,
+"a": 4,
+"z": 5,
 "who": [
 "100-32",
 "100-23",
@@ -11357,6 +11380,10 @@
 ],
 "100-P15": [
 "The kid with the backpack",
+""
+],
+"190-16": [
+"CADENS staff",
 ""
 ]
 }

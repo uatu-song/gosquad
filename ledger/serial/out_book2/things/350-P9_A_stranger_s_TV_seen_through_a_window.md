@@ -6,5 +6,5 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 350-P9.2.v00.610.001 | PROVISIONAL move 10 7 | Used | the same press conference, through somebody's window |  |
+| 350-P9.2.v00.610.001 | PROVISIONAL move 10 5 | Used | the same press conference, through somebody's window |  |
 | 350-P9.2.v00.610.002 | PROVISIONAL move 11 7 | Used | the chief's press conference, to an empty couch |  |

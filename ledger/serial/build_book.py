@@ -127,7 +127,7 @@ if N in BEATS:
         if not os.path.exists(f):bad.append(f'{c} has no craft file');continue
         i=ORD.index(c)
         who=lambda a,b:list(dict.fromkeys(r[3] for r in rows if r[0][0]!=1 and r[0][1]==i and a<=r[0][2]<=b and CN[r[4]] in(CN[CON['act']],CN[CON['able']],CN[CON['say']],CN[CON['body']]) and reg[r[3]]['shelf'] in(100,190,195,510)))
-        cr,_=craft.read(f,reg,lambda n:ST[c,n],[] if INFO[c][0]=='PROPOSED' else [s for d,s in ST if d==c],bad,c,who)
+        cr,_=craft.read(f,reg,lambda n:ST.get((c,n),''),[] if INFO[c][0]=='PROPOSED' else [s for d,s in ST if d==c],bad,c,who)
         rows+=[(*place(c,n),k,co,t,list(w)) for n,k,co,t,w in cr]
     if N==2:timeline.attach_shots(E2+M2,want,rows,reg,place,CN,CON,bad,AT2,TELL2)
     nb,npr,npv=(sum(INFO[c][0]==x for c,_ in seen) for x in ('','PROPOSED','PROVISIONAL'))

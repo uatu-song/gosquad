@@ -2,8 +2,12 @@
 
 Beats and rulings, not finished pages.
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 190-16.2.v00.610.001 | PROVISIONAL move 10 4 | Used | anyone who looks at her too long, or not at all |  |
+| 190-16.2.v00.610.001 | PROVISIONAL move 9 10 | Used | anyone who looks at her too long, or not at all |  |
+| 190-16.2.v00.610.002 | PROVISIONAL move 10 2 | Used | who looks at her |  |
+| 190-16.2.v00.230.001 | PROVISIONAL move 10 3 | Body | not sleeping, hands shaking, not eating |  |
+| 190-16.2.v00.600.001 | PROVISIONAL move 10 3 | Acts | hide it |  |
+| 190-16.2.v00.800.001 | PROVISIONAL move 10 3 | Theme | trained not to show it | Grief and how to carry it |
