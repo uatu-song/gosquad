@@ -481,3 +481,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** It is established at the teleport to the MCC that opens the debate: a few people arrive with Tess and her FAERIS, the rest with Ahdia and her FAERIS. Shown only; nobody says anything to draw attention to it.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: What the FAERIS drones are (B-0334)
+
+**Joe, verbatim:** "FAERIS drones are the invisible cameras that allows Ahdia to do her job"
+
+**Ruled:** FAERIS drones are the invisible cameras that allow Ahdia to do her job. They are not seen.
+
+**Filed:** MECHANICS:MEC-FAERIS
