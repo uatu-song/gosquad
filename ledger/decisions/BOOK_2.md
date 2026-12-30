@@ -939,3 +939,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** The arrest: "You're under arrest." "For what?" "We'll figure that out." (Webb and Leah; no charge is named.)
 
 **Filed:** ARCS:CHR-LEAH; amends B-0406
+
+## 2026-12-30: Move 17: the arresting cop is not Webb (B-0408)
+
+**Joe, verbatim:** "It's weak. It almost works better if it's not Webb. But it can work really well if we set it up somehow. But do we have space to add something that ties Leah to something personal against Webb? I can't think of anything offhand. / Neither works. 1 is too coincidental that the guy that killed Bennett is the one who is antagonized. 2 makes no sense because Leah is in disguise. / It's kinda whatever but it's a small enough story beat that I think it becomes forgivable in the long run."
+
+**Ruled:** Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise).
+
+**Filed:** ARCS:CHR-LEAH; amends B-0407
