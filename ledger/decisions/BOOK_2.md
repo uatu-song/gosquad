@@ -665,3 +665,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Overseer (Bourn) is still the Director of CADENS. She does not have to explain herself to anyone. Ruth is there in the building, end of story; no cover or justification is given to the staff.
 
 **Filed:** ARCS:CHR-BOURN, ARCS:CHR-RUTH
+
+## 2026-12-30: Move 10: Howitzer and Greyhound know Ruth as an ally (B-0373)
+
+**Joe, verbatim:** "Throw in some mentions of Howitzer, Greyhound, who should recognize Ruth as allies"
+
+**Ruled:** Ruth's time inside CADENS carries some mentions of Howitzer and Greyhound, who should recognize Ruth as an ally. Whether they appear or are only named is not set.
+
+**Filed:** ARCS:CHR-RUTH
