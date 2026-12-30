@@ -617,3 +617,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Bourn approaches Ruth before move 10, herself and in person, at the Parkour Academy after the squad is done training. She makes the ask there; by move 10 Ruth is inside CADENS already knowing why. This replaces Ryu carrying the message, and Bourn's office conversation in move 10 moves to the Academy.
 
 **Filed:** ARCS:CHR-BOURN, ARCS:CHR-RUTH
+
+## 2026-12-30: Bourn waits in Firas's office; the squad never sees her (B-0366)
+
+**Joe, verbatim:** "She doesn't reveal herself to the other squad. She waits until they leave. Ruth lingers behind and goes into the office. Bourn is waiting for her there."
+
+**Ruled:** At the Academy Bourn does not reveal herself to the rest of the squad. She waits until they leave. Ruth lingers behind and goes into the office, and Bourn is waiting for her there.
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-RUTH; amends B-0365
