@@ -179,3 +179,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** TRIOMF is the name of the diamond mining company as well as the private security firm.
 
 **Filed:** book-level
+
+## 2026-12-30: Standing rule: no suggested scenes that threaten the squad's identity (B-0456)
+
+**Joe, verbatim:** "Do me a favor and stop suggesting scenes that threaten the identity of the squad. It's a seismic shift that you just reach for casually like it doesn't change the entire landscape."
+
+**Ruled:** Claude is to stop suggesting scenes that threaten the secret identity of the Go Squad. Exposing or endangering who they are is a seismic shift that changes the entire landscape, not something to reach for casually. Only Joe introduces such a turn.
+
+**Filed:** book-level
