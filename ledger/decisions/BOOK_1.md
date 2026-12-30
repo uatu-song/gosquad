@@ -67,3 +67,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The line 'Let me worry about the girl' is dropped from the epilogue's new closing exchange. Page not yet changed.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0252
+
+## 2026-12-29: What Bellatrix wants (B-0256)
+
+**Joe, verbatim:** "She doesn't actually want the seed. She wants Ahdia. She wanted her to transcend and the only way to do that was with being imbued with the hyper seed. This is why Firas "died" instead of transcending because he didn't have the hyper seed."
+
+**Ruled:** Bellatrix does not actually want the Hyper Seed. She wants Ahdia. She wanted Ahdia to transcend, and the only way to do that was for Ahdia to be imbued with the Hyper Seed.
+
+**Filed:** ARCS:CHR-BELLATRIX, REL:CHR-BELLATRIX+CHR-AHDIA, REL:CHR-BELLATRIX+CHR-KAIN; replaces B-0247
+
+## 2026-12-29: Why Firas "died" (B-0257)
+
+**Joe, verbatim:** "She doesn't actually want the seed. She wants Ahdia. She wanted her to transcend and the only way to do that was with being imbued with the hyper seed. This is why Firas "died" instead of transcending because he didn't have the hyper seed."
+
+**Ruled:** Firas "died" instead of transcending because he did not have the Hyper Seed. Transcending requires being imbued with it.
+
+**Filed:** ARCS:CHR-FIRAS
