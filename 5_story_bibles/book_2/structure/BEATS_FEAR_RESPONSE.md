@@ -59,6 +59,8 @@ Joe: chapter 3's flashback leads back into the present day, right after the Go S
 - Victor is not there. He is one of the few protesters who did not avoid getting detained, so he needs to be bailed out of holding.
 - The dialogue talks about Ahdia's powers: exposition, but under the duress of political disagreement and infighting.
 - Ahdia is in the conversation, trying to keep things light while hiding deep pain under the surface (her brother died in Book 1). Seen from outside; her point of view stays withheld.
+- Staging (Joe): Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. They get out of the MCC onto the roof and keep walking, undoing their battle suits (an excuse to describe the suits through actions), and enter the penthouse still talking. Some go straight to the kitchen for a snack, others find a cozy spot to be on their phones, and so on, all while the dialogue continues.
+- Ahdia slips into her room.
 
 ## Chapter 4 (move 2, present day) — scene set by Joe 2026-12-29; shots NOT laid out yet
 

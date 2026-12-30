@@ -155,3 +155,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** In the squad's debate after the ch3 flashback, the dialogue talks about Ahdia's powers: exposition, but under the duress of political disagreement and infighting. Ahdia is involved in the conversation, trying to keep things light while hiding deep pain under the surface (her brother having died in Book 1).
 
 **Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA, POWERS:CHR-AHDIA; amends B-0292
+
+## 2026-12-30: The debate scene: staging (B-0294)
+
+**Joe, verbatim:** "Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. They get out of the MCC, onto the roof, keep walking, undoing their battle suits, all an excuse to describe them through actions, and enter the penthouse, still talking, some going to the kitchen right away for a snack, others finding a cozy spot to be on their phones, etc., all while engaging with each other in dialogue. Ahdia slips into her room."
+
+**Ruled:** Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA, ARCS:CHR-TESS; amends B-0292
