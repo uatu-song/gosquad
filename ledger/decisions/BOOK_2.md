@@ -75,3 +75,35 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** What Ahdia puts at risk at move 2 is her life, and nobody takes care of it except Ryu, who has to do it in secret. Proposed by Joe as the reading of the move ('How's that?'); holding.
 
 **Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA, ARCS:CHR-RYU
+
+## 2026-12-29: Eidolon origin scene (B-0242)
+
+**Joe, verbatim:** "Let's write a scene describing Bellatrix tearing out a fragment of fear out of a single whole being. Which, what the fuck does that even mean? It's obviously not from Earth or the third dimension."
+
+**Ruled:** Book 2 gets a scene showing Bellatrix tearing a fragment of fear out of a single whole being. The being is not from Earth or the third dimension. Placement in the book not set.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX
+
+## 2026-12-29: Bellatrix on the page; register of her scene (B-0243)
+
+**Joe, verbatim:** "lay it out as shots. Bellatrix does appear in book 1, so there's nothing wrong with adding a scene with her. The writing can be very esoteric and poetic, and I think it would be a cool place to inject that kind of prose."
+
+**Ruled:** A scene with Bellatrix is allowed in Book 2, since she appears in Book 1. The writing of the tearing scene can be very esoteric and poetic.
+
+**Filed:** ARCS:CHR-BELLATRIX
+
+## 2026-12-29: Bellatrix after Geneva (B-0244)
+
+**Joe, verbatim:** "I mean, it's the best we have to work with and it's better than the counterproductive actions she seems to take. Yeah, Geneva died, her avatar she was going to use. So, she has to back the remaining horse. But she was aligned with Kain in book 1. He's been a puppet to her. I think a fix can extend into book 1. He's not a presidential candidate at all. That's a book 2 development. For book 1, he's just a diamond magnate who wants the hyper seed after he learns about it and about Dr. Jericho, the leading and only expert on the subject matter. The presidency only becomes a thing after Geneva gets assassinated. In book 1, the reason Bellatrix uses Kain is initially to gain the hyper seed for herself, and... fill in some suggestions to finish this thought."
+
+**Ruled:** Geneva was the avatar Bellatrix was going to use. When Geneva dies, Bellatrix has to back the remaining horse, Kain. The tearing of the fear fragment after Geneva's death is accepted as the best working reading ('the best we have to work with').
+
+**Filed:** ARCS:CHR-BELLATRIX, ARCS:CHR-EIDOLON, REL:CHR-BELLATRIX+CHR-KAIN
+
+## 2026-12-29: Kain's presidency (B-0245)
+
+**Joe, verbatim:** "I mean, it's the best we have to work with and it's better than the counterproductive actions she seems to take. Yeah, Geneva died, her avatar she was going to use. So, she has to back the remaining horse. But she was aligned with Kain in book 1. He's been a puppet to her. I think a fix can extend into book 1. He's not a presidential candidate at all. That's a book 2 development. For book 1, he's just a diamond magnate who wants the hyper seed after he learns about it and about Dr. Jericho, the leading and only expert on the subject matter. The presidency only becomes a thing after Geneva gets assassinated. In book 1, the reason Bellatrix uses Kain is initially to gain the hyper seed for herself, and... fill in some suggestions to finish this thought."
+
+**Ruled:** Kain's presidential run is a Book 2 development. The presidency only becomes a thing after Geneva is assassinated.
+
+**Filed:** ARCS:CHR-KAIN

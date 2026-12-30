@@ -1,0 +1,165 @@
+# Decisions: Book 1
+
+Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; earlier rulings are in `ledger/DECISIONS_LOG.md`.
+
+## 2026-12-29: Kain in Book 1 (B-0246)
+
+**Joe, verbatim:** "I mean, it's the best we have to work with and it's better than the counterproductive actions she seems to take. Yeah, Geneva died, her avatar she was going to use. So, she has to back the remaining horse. But she was aligned with Kain in book 1. He's been a puppet to her. I think a fix can extend into book 1. He's not a presidential candidate at all. That's a book 2 development. For book 1, he's just a diamond magnate who wants the hyper seed after he learns about it and about Dr. Jericho, the leading and only expert on the subject matter. The presidency only becomes a thing after Geneva gets assassinated. In book 1, the reason Bellatrix uses Kain is initially to gain the hyper seed for herself, and... fill in some suggestions to finish this thought."
+
+**Ruled:** In Book 1 Kain is not a presidential candidate at all. He is just a diamond magnate who wants the Hyper Seed after he learns about it and about Dr. Jericho, the leading and only expert on the subject. A fix for this can extend into Book 1 (pages not yet changed).
+
+**Filed:** ARCS:CHR-KAIN
+
+## 2026-12-29: Why Bellatrix uses Kain in Book 1 (B-0247)
+
+**Joe, verbatim:** "I mean, it's the best we have to work with and it's better than the counterproductive actions she seems to take. Yeah, Geneva died, her avatar she was going to use. So, she has to back the remaining horse. But she was aligned with Kain in book 1. He's been a puppet to her. I think a fix can extend into book 1. He's not a presidential candidate at all. That's a book 2 development. For book 1, he's just a diamond magnate who wants the hyper seed after he learns about it and about Dr. Jericho, the leading and only expert on the subject matter. The presidency only becomes a thing after Geneva gets assassinated. In book 1, the reason Bellatrix uses Kain is initially to gain the hyper seed for herself, and... fill in some suggestions to finish this thought."
+
+**Ruled:** In Book 1 Bellatrix uses Kain, her puppet, initially to gain the Hyper Seed for herself. The rest of the thought is open; Joe asked for suggestions.
+
+**Filed:** REL:CHR-BELLATRIX+CHR-KAIN, ARCS:CHR-BELLATRIX
+
+## 2026-12-29: 9:16 'potential sitting President' line (B-0248)
+
+**Joe, verbatim:** "That line probably is best served to be removed but if it stayed, it's not a disaster considering people, especially fox and the like, are always bandying about celebrities as possible presidential nominees. It could just be something that's not taken seriously. But anyway, better to remove it. I presume you agree with the plot point alteration?"
+
+**Ruled:** The TV line at 9:16 calling Kain a potential sitting President is better removed. If it stayed it would not be a disaster, since pundits float celebrities as nominees and it need not be taken seriously. Page not yet changed.
+
+**Filed:** ARCS:CHR-KAIN
+
+## 2026-12-29: ch17 bargain (B-0249)
+
+**Joe, verbatim:** "Go with the seed itself for ch 17. As for the epilogue, propose something foreboding, something like "I'm not done with you yet, Kain," over the image of a clone factory."
+
+**Ruled:** In chapter 17 the voice on the phone bargains with the Hyper Seed itself as what Kain wants, replacing 'You wish to win your campaign.' Page not yet changed.
+
+**Filed:** ARCS:CHR-KAIN, REL:CHR-BELLATRIX+CHR-KAIN
+
+## 2026-12-29: epilogue closing instruction (B-0250)
+
+**Joe, verbatim:** "Go with the seed itself for ch 17. As for the epilogue, propose something foreboding, something like "I'm not done with you yet, Kain," over the image of a clone factory."
+
+**Ruled:** The epilogue's 'Focus on the election. Win the presidency.' is to be replaced by something foreboding, along the lines of "I'm not done with you yet, Kain," over the image of a clone factory. Wording to be proposed; page not yet changed.
+
+**Filed:** ARCS:CHR-KAIN, REL:CHR-BELLATRIX+CHR-KAIN
+
+- IDEA 2026-12-29 (no row; Joe musing, not ruled): "I guess the unnamed woman can presumably and logically be Geneva." (the unnamed woman in the Book 1 epilogue / Kain's handler). Touches the 2026-09-02 ruling (she is "Not Bellatrix") and the 2026-09-07 ruling (she recurs in Book 2 as Kain's handler).
+
+## 2026-12-29: the unnamed woman (epilogue, Kain's handler) (B-0251)
+
+**Joe, verbatim:** "Well, I'm just saying for internal knowledge. She can remain unnamed."
+
+**Ruled:** For internal knowledge only: the unnamed woman can presumably and logically be Geneva. On the page she remains unnamed.
+
+**Filed:** ARCS:CHR-GENEVA, ARCS:CHR-KAIN
+
+## 2026-12-29: epilogue closing instruction (wording) (B-0252)
+
+**Joe, verbatim:** "I think line 1 and 4"
+
+**Ruled:** Joe picked proposals 1 and 4 together to replace 'Focus on the election. Win the presidency. That's your role. Let me worry about the girl.' at 30:449: "You lost the Seed and you're still standing here. Ask yourself why." then, at the door, "She isn't done with you, Kain. Any of you." Wording by Claude, chosen by Joe; exact join his to adjust. Page not yet changed.
+
+**Filed:** ARCS:CHR-KAIN, REL:CHR-BELLATRIX+CHR-KAIN; amends B-0250
+
+## 2026-12-29: epilogue: 'Let me worry about the girl' (B-0253)
+
+**Joe, verbatim:** "drop it."
+
+**Ruled:** The line 'Let me worry about the girl' is dropped from the epilogue's new closing exchange. Page not yet changed.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0252
+
+## 2026-12-29: What Bellatrix wants (B-0256)
+
+**Joe, verbatim:** "She doesn't actually want the seed. She wants Ahdia. She wanted her to transcend and the only way to do that was with being imbued with the hyper seed. This is why Firas "died" instead of transcending because he didn't have the hyper seed."
+
+**Ruled:** Bellatrix does not actually want the Hyper Seed. She wants Ahdia. She wanted Ahdia to transcend, and the only way to do that was for Ahdia to be imbued with the Hyper Seed.
+
+**Filed:** ARCS:CHR-BELLATRIX, REL:CHR-BELLATRIX+CHR-AHDIA, REL:CHR-BELLATRIX+CHR-KAIN; replaces B-0247
+
+## 2026-12-29: Why Firas "died" (B-0257)
+
+**Joe, verbatim:** "She doesn't actually want the seed. She wants Ahdia. She wanted her to transcend and the only way to do that was with being imbued with the hyper seed. This is why Firas "died" instead of transcending because he didn't have the hyper seed."
+
+**Ruled:** Firas "died" instead of transcending because he did not have the Hyper Seed. Transcending requires being imbued with it.
+
+**Filed:** ARCS:CHR-FIRAS
+
+## 2026-12-29: Why Bellatrix puppets Kain (B-0258)
+
+**Joe, verbatim:** "She puppets Kain because he's a billionaire who owns diamond mines that drilled into the earth. She guides him to the hyper seed. Once he obtained it, out of greed, Kain goes off playbook a bit to find out more about it, leading him to Jericho, the only expert on the matters of cataclysm totems (the whole reason CADENS exists)."
+
+**Ruled:** Bellatrix puppets Kain because he is a billionaire who owns diamond mines that drilled into the earth. She guides him to the Hyper Seed.
+
+**Filed:** REL:CHR-BELLATRIX+CHR-KAIN, ARCS:CHR-KAIN, MECHANICS:MEC-HYPER-SEED
+
+## 2026-12-29: How Kain reaches Jericho (B-0259)
+
+**Joe, verbatim:** "She puppets Kain because he's a billionaire who owns diamond mines that drilled into the earth. She guides him to the hyper seed. Once he obtained it, out of greed, Kain goes off playbook a bit to find out more about it, leading him to Jericho, the only expert on the matters of cataclysm totems (the whole reason CADENS exists)."
+
+**Ruled:** Once Kain has the Hyper Seed, out of greed he goes off playbook a bit to find out more about it. That leads him to Jericho, the only expert on cataclysm totems.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-JERICHO, REL:CHR-KAIN+CHR-JERICHO
+
+## 2026-12-29: CADENS's reason to exist (B-0260)
+
+**Joe, verbatim:** "She puppets Kain because he's a billionaire who owns diamond mines that drilled into the earth. She guides him to the hyper seed. Once he obtained it, out of greed, Kain goes off playbook a bit to find out more about it, leading him to Jericho, the only expert on the matters of cataclysm totems (the whole reason CADENS exists)."
+
+**Ruled:** Cataclysm totems are the whole reason CADENS exists.
+
+**Filed:** book-level
+
+## 2026-12-29: The Seed and Montana (B-0261)
+
+**Joe, verbatim:** "It was never in Montana. That's not the reason they went camping there in chapter 2 book 1"
+
+**Ruled:** The Hyper Seed was never in Montana. The Seed is not the reason the family went camping there in chapter 2. (Chapter 14b's page currently has Bourn and Mack saying the parents found the Seed's location in Montana and died protecting it; page not changed.)
+
+**Filed:** MECHANICS:MEC-HYPER-SEED, ARCS:CHR-BELLATRIX
+
+## 2026-12-29: ch14b Montana lines (B-0262)
+
+**Joe, verbatim:** "I think they change. Faraz and Naima have no vested interest in the hyper seed. They're there as surveyors on a planet they know the hyper seed exists in, to prepare it for the Helminth arrival, drawn to its energy"
+
+**Ruled:** The chapter 14b lines tying the parents and Montana to the Hyper Seed (Bourn and Mack to Ahdia) are to change. Page not yet changed.
+
+**Filed:** MECHANICS:MEC-HYPER-SEED; amends B-0261
+
+## 2026-12-29: Faraz and Naima's purpose on Earth (B-0263)
+
+**Joe, verbatim:** "I think they change. Faraz and Naima have no vested interest in the hyper seed. They're there as surveyors on a planet they know the hyper seed exists in, to prepare it for the Helminth arrival, drawn to its energy"
+
+**Ruled:** Faraz and Naima have no vested interest in the Hyper Seed. They are surveyors on a planet they know the Hyper Seed exists in, there to prepare it for the Helminth arrival, drawn to its energy.
+
+**Filed:** ARCS:CHR-BELLATRIX, MECHANICS:MEC-HYPER-SEED
+
+## 2026-12-29: Faraz and Naima's purpose on Earth (filed under the people) (B-0264)
+
+**Joe, verbatim:** "I think they change. Faraz and Naima have no vested interest in the hyper seed. They're there as surveyors on a planet they know the hyper seed exists in, to prepare it for the Helminth arrival, drawn to its energy"
+
+**Ruled:** Faraz and Naima have no vested interest in the Hyper Seed. They are surveyors on a planet they know the Hyper Seed exists in, there to prepare it for the Helminth arrival, drawn to its energy. Same ruling as B-0263, filed under Faraz, Naima and Jericho (Jericho is Faraz, ruled 2026-12-26).
+
+**Filed:** ARCS:CHR-FARAZ, ARCS:CHR-NAIMA, ARCS:CHR-JERICHO
+
+## 2026-12-29: When Bellatrix takes an interest in the Seed (B-0265)
+
+**Joe, verbatim:** "Naima/Bellatrix only develops an interest in it once she comes up with the plan to have Ahdia transcend. But then, why Ahdia and not Firas as well?"
+
+**Ruled:** Naima/Bellatrix only develops an interest in the Hyper Seed once she comes up with the plan to have Ahdia transcend. Open question from Joe: why Ahdia and not Firas as well.
+
+**Filed:** ARCS:CHR-BELLATRIX, ARCS:CHR-NAIMA, MECHANICS:MEC-HYPER-SEED
+
+## 2026-12-29: Why Ahdia and not Firas (holding) (B-0267)
+
+**Joe, verbatim:** "Interesting theories. They can hold for now. So, where did this rabbit hole start?"
+
+**Ruled:** Holding for now, as theory (Claude's wording): Bellatrix reaches for Ahdia because Ahdia is the child who is like her; Firas, at home being human, looks to her as if he needs nothing. Also holding: since Jericho shoots Geneva, each loss Bellatrix reacts to in Book 2 starts with him.
+
+**Filed:** ARCS:CHR-BELLATRIX, REL:CHR-BELLATRIX+CHR-AHDIA
+
+## 2026-12-29: Book 1 edits applied (Kain not a candidate) (B-0268)
+
+**Joe, verbatim:** "Okay then, I think the work is cut out for you. make the edits to both books"
+
+**Ruled:** On Joe's instruction the Book 1 chapter files were edited: 18 changes in chapters 1, 5, 7, 9, 12, 17, 21 and 30 (candidacy removed, ch17 bargain is the Seed, 9:16 line removed, epilogue closing lines). Chapter 14b's Montana lines were NOT changed and wait for Joe's words. Full before/after: ledger/rulings/2026-12-29_book1_kain_not_candidate_edit_sheet.md. Built copies not rebuilt.
+
+**Filed:** ARCS:CHR-KAIN

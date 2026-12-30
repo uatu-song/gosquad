@@ -11,3 +11,27 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Codex design principle: each code has one document in which every occurrence is coded serially, in order. Any 'how many times' question is answered by counting entries in that one document, with almost no computation. If something happens 300 times, the code's document holds 300 entries.
 
 **Filed:** book-level
+
+## 2026-12-29: Bellatrix: reactor, force of nature (B-0254)
+
+**Joe, verbatim:** "Okay, I think I can live with that. It makes more sense that she'd be more of a reactor than a schemer, which is a human trait, like Jericho. We just have to mind Jericho with everything we develop going forward. Bellatrix is more like a force of nature than a criminal."
+
+**Ruled:** Bellatrix is a reactor more than a schemer. She is more like a force of nature than a criminal. Scheming is a human trait.
+
+**Filed:** ARCS:CHR-BELLATRIX
+
+## 2026-12-29: Jericho: the schemer; standing check (B-0255)
+
+**Joe, verbatim:** "Okay, I think I can live with that. It makes more sense that she'd be more of a reactor than a schemer, which is a human trait, like Jericho. We just have to mind Jericho with everything we develop going forward. Bellatrix is more like a force of nature than a criminal."
+
+**Ruled:** Jericho is the schemer, a human trait. Standing instruction: mind Jericho with everything developed going forward.
+
+**Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-29: Jericho is Faraz: withdrawn (B-0266)
+
+**Joe, verbatim:** "Okay, you got me, and I thank you for doing due diligence. I'd prefer that over you being sycophantic. Anyway, I think the fact that I forgot signals that it was never a very strong feeling for me, more like a placeholder. At best, it could be a red herring but I want to avoid a "I am your father" moment for... reasons."
+
+**Ruled:** The 2026-12-26 ruling that Jericho is Faraz was a placeholder, never a strong feeling, and no longer stands as fact. At best it could be a red herring. Joe wants to avoid an 'I am your father' moment. Faraz's present-day identity is unset. Rulings about Jericho himself (the shooter, the hidden hand, the schemer) are untouched.
+
+**Filed:** ARCS:CHR-JERICHO, ARCS:CHR-FARAZ
