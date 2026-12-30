@@ -16,7 +16,7 @@ Beats and rulings, not finished pages.
 | 710-P1.2.b00.610.007 | move 13 6 | Used | people cross the road to avoid it |  |
 | 710-P1.2.b00.610.008 | dinner at Tess's 4 | Used | what the intel is for |  |
 
-## Rulings (20)
+## Rulings (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -40,3 +40,4 @@ Beats and rulings, not finished pages.
 | 710-P1.2.r00.900.018 | B-0521, changed in part by B-0522 | Ruled | It should just be one march from here: the march Leta asks Tess about (B-0520) and the climax march are the same march (to TRIOMF headquarters, B-0509). Resolves 'one too many march scenes' (B-0497). Joe also asks whether the rest of the way can be part of one day; asked, not ruled. | Tess Whitford, TRIOMF, TRIOMF and what Kain runs through it, everything, Leta Owolowo, Event: The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency |
 | 710-P1.2.r00.900.019 | B-0522, changed in part by B-0523 | Ruled | The news that Webb is not indicted breaks during the march. It invites even more mob fear: citizens feeling unsafe and unprotected because of the ruling. Given in answer to laying the rest of the book (moves 21 to 36) across one day with one march, which stands as the holding shape. When in the day the news breaks is not placed. | Eidolon, Officer Webb, Event: The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency, Event: The news breaks that Webb will not be indicted |
 | 710-P1.2.r00.900.020 | B-0523, changed in part by B-0524 | Ruled | SETUP work to do when it is time (not now): seed two running background threads through Book 2's beats. (1) SETUP: dictators going missing. PAYOFF: Ruth finds Ahdia asleep with the island show on (ending). (2) SETUP: the ongoing Webb trial. PAYOFF: the ruling that he is not indicted breaks during the march (B-0522). | Ruth Carter, Ahdia Bacchus, Officer Webb, Exile Island, The disappearing dictators |
+| 710-P1.2.r00.900.021 | B-0525 | Ruled | Changes B-0508: when Eidolon's infection takes them at the march, Leta and Korede do not attack Tess. Leta is petrified and Korede cries hysterically. | Leta Owolowo, Korede Owolowo, Tess Whitford, Eidolon, Event: Leta and Korede are infected by Eidolon at the march: Leta is petrified, Korede cries hysterically |

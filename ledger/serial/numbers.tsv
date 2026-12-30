@@ -2049,7 +2049,7 @@
 920	P158	r_injectsleah		Event: Ruth takes CR-7 for herself in a panic and injects Leah instead
 920	P159	r_lowest		Event: Ruth's lowest point
 920	P160	r_leahback		Event: Leah arrives with Ruth, still limping
-920	P161	r_infected		Event: Leta and Korede are infected by Eidolon and turn on Tess
+920	P161	r_infected		Event: Leta and Korede are infected by Eidolon at the march: Leta is petrified, Korede cries hysterically
 920	P162	r_mobforgets		Event: The squad neutralize Eidolon, and the mob remembers nothing
 920	P163	b_eidolontakes		Event: Eidolon moves through CADENS and closes on Ruth, and she panics
 920	P164	b_takesinjector		Event: Ruth takes an auto injector from her old lab

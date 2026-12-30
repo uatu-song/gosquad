@@ -3,7 +3,7 @@
 - Ratified shots coded: 221: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 643 in force (445 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 9 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 643 in force (445 for Book 2, 198 for the series). 20 replaced rulings are left out of the counts and listed at the end. 9 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -106,7 +106,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | In this class |
 |---|---|---|---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 1.9 | 61 | 75 | 6 |  | 61 |
+| 180-1 | THE POLICE, everything | 1.9 | 61 | 74 | 6 |  | 61 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | debate 9 | 19 | 18 | 2 |  | 19 |
 | 180-5 | Regular police officers | 1.9 | 32 | 18 | 3 |  | 32 |
 | 180-12 | Cosmic beings | tearing 4 | 5 | 43 |  |  | 5 |
@@ -526,7 +526,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 710-48 | Eighteen months to live |  |  | 1 |  |  |  |  |  |  |  |
 | 710-59 | The squad fights without powers | rewind 5 | 4 |  | 8 |  |  | 4 |  |  |  |
 | 710-79 | The Seed has gone dormant |  |  | 2 |  |  |  |  |  |  |  |
-| 710-P1 | The march | 1.3 | 9 | 20 |  |  | 1 | 8 |  |  |  |
+| 710-P1 | The march | 1.3 | 9 | 21 |  |  | 1 | 8 |  |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1.4 | 4 | 3 |  |  |  | 4 | 2 | 1 |  |
 | 710-P3 | The kettle and the pile | 1.9 | 9 | 8 |  |  |  | 9 |  |  |  |
 | 710-P4 | The million views | 1.5 | 7 | 4 |  |  |  | 2 | 1 | 4 | 1 |
@@ -535,7 +535,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 710-P7 | Geneva's assassination | convention 2 | 21 | 32 | 5 |  |  | 16 | 3 | 2 | 1 |
 | 710-P8 | The convention and Geneva's speech | treatment 8 | 15 | 10 | 2 |  |  | 15 |  |  |  |
 | 710-P9 | Suspicion falls on Tess |  |  | 6 | 4 |  |  |  |  |  |  |
-| 710-P10 | The policeman's ball | Ruth and Tess confrontation 5 | 6 | 24 |  |  |  | 6 |  |  |  |
+| 710-P10 | The policeman's ball | Ruth and Tess confrontation 5 | 6 | 23 |  |  |  | 6 |  |  |  |
 | 710-P11 | The squad goes back to basics without powers | move 12 4 | 2 | 2 | 8 |  |  |  |  | 2 |  |
 | 710-P12 | Firas haunts Ruth |  |  | 1 | 2 |  |  |  |  |  |  |
 | 710-P13 | The second march and riot |  |  | 3 |  |  |  |  |  |  |  |
@@ -999,7 +999,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 920-P158 | Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |  |  | 3 |  |  |  |  |  |  |
 | 920-P159 | Event: Ruth's lowest point |  |  | 3 |  |  |  |  |  |  |
 | 920-P160 | Event: Leah arrives with Ruth, still limping |  |  | 2 |  |  |  |  |  |  |
-| 920-P161 | Event: Leta and Korede are infected by Eidolon and turn on Tess |  |  | 1 |  |  |  |  |  |  |
+| 920-P161 | Event: Leta and Korede are infected by Eidolon at the march: Leta is petrified, Korede cries hysterically |  |  | 1 |  |  |  |  |  |  |
 | 920-P162 | Event: The squad neutralize Eidolon, and the mob remembers nothing |  |  | 2 |  |  |  |  |  |  |
 | 920-P163 | Event: Eidolon moves through CADENS and closes on Ruth, and she panics | move 20 1 | 1 |  |  |  | 1 |  |  |  |
 | 920-P164 | Event: Ruth takes an auto injector from her old lab | move 20 7 | 1 |  |  |  | 1 |  |  |  |
@@ -1121,6 +1121,7 @@ About method, tone or the book as a whole.
 - B-0407: The arrest: "You're under arrest." "For what?" "We'll figure that out." (Webb and Leah; no charge is named.) (replaced by B-0442)
 - B-0410: Offered as a maybe: the cop who got reamed out for leaking info goes into the shop to harass Leah and brings a few friends; Webb is one of them. The cop talking to her says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and she can't help but react angrily at the cop who killed Bennett. It triggers Leah; they retaliate (the arrest). So Webb is back in the scene, but as one of the group, with no personal history with Leah. (replaced by B-0443)
 - B-0489: It all connects: right before the squad unmask, she (read as Tess, whose final act this is) motivates the team to come together, maybe while they are surrounded by a vicious mob. She brings everyone together. (replaced by B-0490)
+- B-0508: Leta and Korede also become infected by Eidolon and turn on Tess. Which move is not placed. This brings Korede back into Book 2 after the ball (changes B-0412 to that extent). (replaced by B-0525)
 - AR-0819: He is Faraz; revealed late in the arc. (replaced by B-0266)
 - CF-0751: Dr. Raz Jericho is Faraz, the father. Revealed late in the series. (replaced by B-0266)
 - CF-0752: Faraz returns as Dr. Raz Jericho. (replaced by B-0266)

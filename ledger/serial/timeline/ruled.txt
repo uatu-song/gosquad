@@ -54,8 +54,8 @@ e r_unmasks T5.2110.200~2899.980 span | Ruth has the Firas flashback, tells the 
  b B-0491
 e r_injectsleah T5.2110.190~2899.970 span | Ruth takes CR-7 for herself in a panic and injects Leah instead | before the unmasking; which move is not placed
  b B-0501 B-0502 B-0504
-e r_infected T5.2110.130~2899.940 span | Leta and Korede are infected by Eidolon and turn on Tess | which move is not placed
- b B-0508
+e r_infected T5.2100.183~2899.907 span | Leta and Korede are infected by Eidolon at the march: Leta is petrified, Korede cries hysterically | at the march; the moment in it is not placed
+ b B-0525
 e r_leahback T5.2110.195~2899.975 span | Leah arrives with Ruth, still limping | move 29; no beats yet
  b B-0506 B-0507
 e r_mobforgets T5.2110.210~2899.990 span | The squad neutralize Eidolon, and the mob remembers nothing | after the unmasking, at least through the end of this book; no beats yet

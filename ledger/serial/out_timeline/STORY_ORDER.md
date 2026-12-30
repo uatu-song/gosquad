@@ -1822,6 +1822,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: during the march; when in the day is not placed
 - Rulings: B-0522, B-0137
 
+**T5.2100.183~2899.907** Leta and Korede are infected by Eidolon at the march: Leta is petrified, Korede cries hysterically (920-P161; somewhere between)
+- Placed by: at the march; the moment in it is not placed
+- Rulings: B-0525
+
 **T5.2100.190** Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods (920-P152; before/after only)
 - Placed by: M19 14; before the podium by order of the garage scene, the beat does not say
 - Shown: Book 2 move 19 14 (Harding Kain)
@@ -1843,10 +1847,6 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2110.120~2899.930** Ruth disbands the squad (920-P154; somewhere between)
 - Placed by: move 24, moved there from 22; no beats yet
 - Rulings: B-0205, B-0505
-
-**T5.2110.130~2899.940** Leta and Korede are infected by Eidolon and turn on Tess (920-P161; somewhere between)
-- Placed by: which move is not placed
-- Rulings: B-0508
 
 **T5.2110.190~2899.970** Ruth takes CR-7 for herself in a panic and injects Leah instead (920-P158; somewhere between)
 - Placed by: before the unmasking; which move is not placed

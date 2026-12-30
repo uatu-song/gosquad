@@ -12721,6 +12721,18 @@
 "seen": []
 },
 {
+"code": "920-P161",
+"at": "T5.2100.183~2899.907",
+"how": "span",
+"title": "Leta and Korede are infected by Eidolon at the march: Leta is petrified, Korede cries hysterically",
+"why": "at the march; the moment in it is not placed",
+"by": [
+"B-0525"
+],
+"part": [],
+"seen": []
+},
+{
 "code": "920-P152",
 "at": "T5.2100.190",
 "how": "order",
@@ -12801,18 +12813,6 @@
 "by": [
 "B-0205",
 "B-0505"
-],
-"part": [],
-"seen": []
-},
-{
-"code": "920-P161",
-"at": "T5.2110.130~2899.940",
-"how": "span",
-"title": "Leta and Korede are infected by Eidolon and turn on Tess",
-"why": "which move is not placed",
-"by": [
-"B-0508"
 ],
 "part": [],
 "seen": []
