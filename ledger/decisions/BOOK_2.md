@@ -1342,3 +1342,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Offered as questions and an opportunity: Ruth comes from mending Leah's injury; that may motivate her to step up her investigation inside CADENS, and bring her to Jericho to talk about Eidolon. Jericho has not yet told anyone about Eidolon; this could be the opportunity.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-JERICHO, ARCS:CHR-EIDOLON
+
+## 2026-12-30: Move 19: what Tess gets from spying on Kain and her father (B-0460)
+
+**Joe, verbatim:** "Tess might get something Kain says that's out of context for her, but we can operate under the knowledge that Kain is furious about having one of his clones kidnapped. Tess learns about the Kain clones, that's pretty valuable. and about her father being a goon, not a boss."
+
+**Ruled:** Tess might catch something Kain says that is out of context for her. Working knowledge behind it: Kain is furious about having one of his clones kidnapped. Tess learns about the Kain clones, which is valuable, and learns that her father is a goon, not a boss.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN, CHAPTERS:CH-2-19
