@@ -60,9 +60,13 @@ e b_bail 2000.080~2010.040 span | Leah bails Victor out; they walk a block holdi
 day 2010 order | The convention day | C 1 "The next day"
 e b_morninglift 2010.010 order | Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift | R 7: night goes to morning
  s R:7-9 =ahdia,ryu
-e b_shiftswap 2000.010~2010.050 span | The chief's office swaps a police shift off the convention hall | M13 1 "the afternoon before the speech"; the day before or the same day is not clear
+e b_shiftswap 2010.020~2010.050 span | The chief's office swaps a police shift off the convention hall | M13 1a "that afternoon", the day of the speech
  w detailcops
- t M13:1-1 =leah,detailcops
+ t M13:1a-1a =leah,detailcops
+e b_fourcoffee 2010.020~2010.055 span | Two convention-detail cops buy coffee at Leah's instead of guarding the hall | M13 1: four o'clock on the afternoon of the speech
+ w detailcops,leah
+ t M13:1-1 =leah
+ t M13:1a-1a =leah,detailcops
  t M13:3-4 =ruth,ben,tess,victor,leah
 e b_benshift 2010.020 order | Ben walks the room and tells Bourn where it is weak | C 1 to 4; before Ryu arrives
  s C:1-4
@@ -168,8 +172,10 @@ e b_roofchase 2050.030 order | Kain's men chase the squad off the roofs; they va
 e b_watchesmuted 2050.020~2050.040 span | Ahdia alone watches the same speech with the sound off | M12 6; the speech is still on
  s M12:6-6
 day 2060 order | They think they have it | after M12; the day is not stated
-e b_overtime 2060.010 order | A cop at Leah's counter says his shift was swapped off the hall | M13 1 the morning rush
+e b_receipts 2060.005 order | Leah sorts a week of receipts and finds two cops who should have been on the hall | M13 1 before opening
  s M13:1-1
+e b_overtime 2060.010 order | Leah draws a cop into saying his shift was swapped off the hall | M13 1a the morning rush
+ s M13:1a-1a
 e b_coffeerun 2060.020 order | Leah crosses the roofs with the coffees | M13 2 end of shift
  s M13:2-2
 e b_earlywin 2060.030 order | The squad puts it together and thinks it has the chief | M13 3 to 5

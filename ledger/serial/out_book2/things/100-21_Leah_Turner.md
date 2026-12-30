@@ -74,22 +74,26 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
 
-## PROPOSED beats, not ratified, not in any total (15)
+## PROPOSED beats, not ratified, not in any total (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-21.2.p00.400.001 | PROPOSED move 12 2 | Speaks | "Since when?" |  |
-| 100-21.2.p00.600.001 | PROPOSED move 13 1 | Acts | works the machine, four orders at once |  |
-| 100-21.2.p00.600.002 | PROPOSED move 13 1 | Acts | steams milk and listens, writes his name on the cup and spells it right |  |
-| 100-21.2.p00.620.001 | PROPOSED move 13 1 | Knows | the shift was swapped off the hall |  |
+| 100-21.2.p00.600.001 | PROPOSED move 13 1 | Acts | sorts a week of till receipts into piles by the names she writes on cups |  |
+| 100-21.2.p00.620.001 | PROPOSED move 13 1 | Knows | two convention-detail cops bought coffee here when they should have been on the hall |  |
+| 100-21.2.p00.400.002 | PROPOSED move 13 1a | Speaks | like small talk, she remembers them in here that day and thought they'd be at the big thing |  |
+| 100-21.2.p00.600.002 | PROPOSED move 13 1a | Acts | four orders at once, starts their drinks before they order |  |
+| 100-21.2.p00.600.003 | PROPOSED move 13 1a | Acts | writes his name on the cup and spells it right |  |
+| 100-21.2.p00.620.002 | PROPOSED move 13 1a | Knows | the shift was swapped off the hall |  |
+| 100-21.2.p00.800.001 | PROPOSED move 13 1a | Theme | passes it off as small talk | Secrets and their cost |
 | 100-21.2.p00.300.001 | PROPOSED move 13 2 | Uses ability | over the back fence, up a fire escape, a roof run one-handed with the tray level | Parkour and freerunning |
 | 100-21.2.p00.320.001 | PROPOSED move 13 2 | Parkour move | over the back fence | Vault, kind not named |
 | 100-21.2.p00.320.002 | PROPOSED move 13 2 | Parkour move | up a fire escape | Climb |
 | 100-21.2.p00.320.003 | PROPOSED move 13 2 | Parkour move | A roof run to the penthouse done one-handed | Sprint or running line |
 | 100-21.2.p00.320.004 | PROPOSED move 13 2 | Parkour move | A gap she would normally take running, taken standing | Leap or jump |
-| 100-21.2.p00.600.003 | PROPOSED move 13 2 | Acts | takes the coffees to the penthouse over the roofs |  |
-| 100-21.2.p00.400.002 | PROPOSED move 13 3 | Speaks | tells it in pieces to whoever is in front of her |  |
-| 100-21.2.p00.400.003 | PROPOSED move 13 3 | Speaks | "He tipped. Liars don't tip." |  |
+| 100-21.2.p00.600.004 | PROPOSED move 13 2 | Acts | takes the coffees to the penthouse over the roofs |  |
+| 100-21.2.p00.400.003 | PROPOSED move 13 3 | Speaks | tells it in pieces to whoever is in front of her |  |
+| 100-21.2.p00.400.004 | PROPOSED move 13 3 | Speaks | "He tipped. Liars don't tip." |  |
 | 100-21.2.p00.500.001 | PROPOSED move 13 3 | Relationship |  | Victor Hernandez |
-| 100-21.2.p00.600.004 | PROPOSED move 13 3 | Acts | hands the coffees round |  |
+| 100-21.2.p00.600.005 | PROPOSED move 13 3 | Acts | hands the coffees round |  |
 | 100-21.2.p00.860.001 | PROPOSED move 13 3 | Makes a joke | He tipped. Liars don't tip | Deadpan and dry wit |

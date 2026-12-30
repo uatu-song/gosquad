@@ -9505,46 +9505,6 @@
 ]
 },
 {
-"code": "920-P80",
-"at": "T5.2000.010~2010.050",
-"how": "span",
-"title": "The chief's office swaps a police shift off the convention hall",
-"why": "M13 1 \"the afternoon before the speech\"; the day before or the same day is not clear",
-"by": [],
-"part": [
-"190-P13"
-],
-"seen": [
-{
-"k": "t",
-"b": 2,
-"c": "M13",
-"a": 1,
-"z": 1,
-"who": [
-"100-21",
-"190-P13"
-],
-"prop": "PROPOSED"
-},
-{
-"k": "t",
-"b": 2,
-"c": "M13",
-"a": 3,
-"z": 4,
-"who": [
-"100-2",
-"100-16",
-"100-19",
-"100-20",
-"100-21"
-],
-"prop": "PROPOSED"
-}
-]
-},
-{
 "code": "920-P2",
 "at": "T5.2000.020",
 "how": "order",
@@ -9995,6 +9955,83 @@
 "z": 4,
 "who": [],
 "prop": ""
+}
+]
+},
+{
+"code": "920-P80",
+"at": "T5.2010.020~2010.050",
+"how": "span",
+"title": "The chief's office swaps a police shift off the convention hall",
+"why": "M13 1a \"that afternoon\", the day of the speech",
+"by": [],
+"part": [
+"190-P13"
+],
+"seen": [
+{
+"k": "t",
+"b": 2,
+"c": "M13",
+"a": 1.01,
+"z": 1.01,
+"who": [
+"100-21",
+"190-P13"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P85",
+"at": "T5.2010.020~2010.055",
+"how": "span",
+"title": "Two convention-detail cops buy coffee at Leah's instead of guarding the hall",
+"why": "M13 1: four o'clock on the afternoon of the speech",
+"by": [],
+"part": [
+"190-P13",
+"100-21"
+],
+"seen": [
+{
+"k": "t",
+"b": 2,
+"c": "M13",
+"a": 1,
+"z": 1,
+"who": [
+"100-21"
+],
+"prop": "PROPOSED"
+},
+{
+"k": "t",
+"b": 2,
+"c": "M13",
+"a": 1.01,
+"z": 1.01,
+"who": [
+"100-21",
+"190-P13"
+],
+"prop": "PROPOSED"
+},
+{
+"k": "t",
+"b": 2,
+"c": "M13",
+"a": 3,
+"z": 4,
+"who": [
+"100-2",
+"100-16",
+"100-19",
+"100-20",
+"100-21"
+],
+"prop": "PROPOSED"
 }
 ]
 },
@@ -11164,11 +11201,11 @@
 ]
 },
 {
-"code": "920-P79",
-"at": "T5.2060.010",
+"code": "920-P84",
+"at": "T5.2060.005",
 "how": "order",
-"title": "A cop at Leah's counter says his shift was swapped off the hall",
-"why": "M13 1 the morning rush",
+"title": "Leah sorts a week of receipts and finds two cops who should have been on the hall",
+"why": "M13 1 before opening",
 "by": [],
 "part": [],
 "seen": [
@@ -11179,7 +11216,30 @@
 "a": 1,
 "z": 1,
 "who": [
+"100-21"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P79",
+"at": "T5.2060.010",
+"how": "order",
+"title": "Leah draws a cop into saying his shift was swapped off the hall",
+"why": "M13 1a the morning rush",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M13",
+"a": 1.01,
+"z": 1.01,
+"who": [
 "100-21",
+"190-P13",
 "100-P19"
 ],
 "prop": "PROPOSED"

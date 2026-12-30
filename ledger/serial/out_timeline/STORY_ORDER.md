@@ -9,7 +9,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 26 | 8 |  | 34 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  | 7 | 2 |  | 9 |
+| PROPOSED |  | 8 | 3 |  | 11 |
 | ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1317,11 +1317,6 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: 1.1 "midday"
 - Shown: Book 2 chapter 1 shot 1-3 (Korede Owolowo, Leta Owolowo)
 
-**T5.2000.010~2010.050** The chief's office swaps a police shift off the convention hall (920-P80; somewhere between; PROPOSED)
-- Placed by: M13 1 "the afternoon before the speech"; the day before or the same day is not clear
-- Part of it, off the page: The two convention-detail cops at Leah's counter
-- Told: Book 2 move 13 1 PROPOSED (Leah Turner, The two convention-detail cops at Leah's counter); Book 2 move 13 3-4 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner)
-
 **T5.2000.020** The march crosses the city; Korede streams, Victor beside him (920-P2; before/after only)
 - Placed by: 1.7 midday toward evening
 - Shown: Book 2 chapter 1 shot 4-7 (The marchers, Leta Owolowo, Korede Owolowo, Victor Hernandez)
@@ -1384,6 +1379,16 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Shown: Book 2 convention 1-4 (Ben Bukowski, The convention security lead, Director Harriet Bourn)
 - Told: Book 2 backstage scene 4 (Geneva Windrow, Director Harriet Bourn)
 - Remembered or narrated: Book 2 hall afterward 4
+
+**T5.2010.020~2010.050** The chief's office swaps a police shift off the convention hall (920-P80; somewhere between; PROPOSED)
+- Placed by: M13 1a "that afternoon", the day of the speech
+- Part of it, off the page: The two convention-detail cops at Leah's counter
+- Told: Book 2 move 13 1a PROPOSED (Leah Turner, The two convention-detail cops at Leah's counter)
+
+**T5.2010.020~2010.055** Two convention-detail cops buy coffee at Leah's instead of guarding the hall (920-P85; somewhere between; PROPOSED)
+- Placed by: M13 1: four o'clock on the afternoon of the speech
+- Part of it, off the page: The two convention-detail cops at Leah's counter, Leah Turner
+- Told: Book 2 move 13 1 PROPOSED (Leah Turner); Book 2 move 13 1a PROPOSED (Leah Turner, The two convention-detail cops at Leah's counter); Book 2 move 13 3-4 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner)
 
 **T5.2010.021~2010.060** A guard is put on the lighting rig (920-P43; somewhere between)
 - Placed by: H 6: none there an hour ago
@@ -1562,9 +1567,13 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.2060 They think they have it
 
-**T5.2060.010** A cop at Leah's counter says his shift was swapped off the hall (920-P79; before/after only; PROPOSED)
-- Placed by: M13 1 the morning rush
-- Shown: Book 2 move 13 1 PROPOSED (Leah Turner, The cop who complains about his overtime)
+**T5.2060.005** Leah sorts a week of receipts and finds two cops who should have been on the hall (920-P84; before/after only; PROPOSED)
+- Placed by: M13 1 before opening
+- Shown: Book 2 move 13 1 PROPOSED (Leah Turner)
+
+**T5.2060.010** Leah draws a cop into saying his shift was swapped off the hall (920-P79; before/after only; PROPOSED)
+- Placed by: M13 1a the morning rush
+- Shown: Book 2 move 13 1a PROPOSED (Leah Turner, The two convention-detail cops at Leah's counter, The cop who complains about his overtime)
 
 **T5.2060.020** Leah crosses the roofs with the coffees (920-P81; before/after only; PROPOSED)
 - Placed by: M13 2 end of shift

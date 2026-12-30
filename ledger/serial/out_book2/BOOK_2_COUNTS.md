@@ -2,7 +2,7 @@
 
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
-- PROPOSED beats coded: 12: move 12 (chapter not set) = 6, move 13 (chapter not set) = 6. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
+- PROPOSED beats coded: 13: move 12 (chapter not set) = 6, move 13 (chapter not set) = 7. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
 - Rulings coded: 500 in force (317 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
@@ -22,7 +22,7 @@
 | 100-16 | Ben Bukowski | 19 | 21 | 5 | 2 |
 | 100-19 | Tess Whitford | 16 | 31 | 7 | 3 |
 | 100-20 | Victor Hernandez | 8 | 23 | 5 | 3 |
-| 100-21 | Leah Turner | 9 | 22 | 3 | 4 |
+| 100-21 | Leah Turner | 9 | 22 | 3 | 5 |
 | 100-22 | Dr. Jericho |  | 30 | 4 |  |
 | 100-23 | Harding Kain | 1 | 34 | 2 | 5 |
 | 100-32 | Chief John Whitford | 1 | 9 | 3 | 4 |
@@ -81,7 +81,7 @@
 | 190-P10 | The people of Caledonia crying over Geneva's death |  | 1 | 1 | 1 |
 | 190-P11 | Kain's private security at the rally |  |  |  | 2 |
 | 190-P12 | The crowd at Kain's rally |  |  |  | 1 |
-| 190-P13 | The two convention-detail cops at Leah's counter |  |  |  | 1 |
+| 190-P13 | The two convention-detail cops at Leah's counter |  |  |  | 2 |
 
 ## 195 Beings that are not people
 
@@ -179,6 +179,7 @@
 | 330-P5 | The crossed-out page Bourn keeps | 5 |  | 1 |  |
 | 330-P6 | The phone left recording on the hall floor | 1 |  |  |  |
 | 330-P8 | The CADENS floor plan Tess reads from |  |  | 1 |  |
+| 330-P9 | Leah's week of till receipts |  |  |  | 1 |
 
 ## 340 Props: clothing and worn items
 
@@ -239,7 +240,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 410-1 | Caledonia | 4 | 5 | 3 | 1 |
-| 410-26 | The Bean Post | 1 |  | 4 | 2 |
+| 410-26 | The Bean Post | 1 |  | 4 | 3 |
 | 410-27 | The community center, Old Caledonia |  | 1 | 1 |  |
 | 410-P1 | The march route, worst-off blocks to gentrified | 1 |  |  |  |
 | 410-P2 | The street where the police line closes | 1 |  |  |  |
@@ -387,7 +388,7 @@
 | 710-P5 | Firas's line on fear | 1 | 3 |  |  |
 | 710-P6 | The tearing: Eidolon's origin | 10 | 6 |  |  |
 | 710-P7 | Geneva's assassination | 17 | 32 | 5 |  |
-| 710-P8 | The convention and Geneva's speech | 12 | 9 |  | 1 |
+| 710-P8 | The convention and Geneva's speech | 12 | 9 |  | 2 |
 | 710-P9 | Suspicion falls on Tess |  | 4 | 5 | 1 |
 | 710-P10 | The policeman's ball |  | 9 |  |  |
 | 710-P11 | The squad goes back to basics without powers |  | 2 | 8 |  |
@@ -436,7 +437,7 @@
 | 710-P56 | The Go Squad called terrorists |  |  |  | 1 |
 | 710-P57 | Kain asks for emergency powers against masks |  |  |  | 1 |
 | 710-P58 | The squad is confident too early |  | 1 |  | 1 |
-| 710-P59 | Leah's investigation of the assassination |  |  |  | 2 |
+| 710-P59 | Leah's investigation of the assassination |  |  |  | 3 |
 
 ## 720 Story: secrets
 
@@ -466,7 +467,7 @@
 | 720-P13 | Jericho is the shooter |  | 1 |  |  |
 | 720-P14 | Who has access to CADENS tech and resources |  | 1 | 1 |  |
 | 720-P15 | Ahdia's wet slipper |  |  |  | 2 |
-| 720-P16 | The chief's office swapped the police shift off the hall |  |  |  | 3 |
+| 720-P16 | The chief's office swapped the police shift off the hall |  |  |  | 4 |
 
 ## 730 Story: lore and world history
 
@@ -492,7 +493,7 @@
 | 810-1 | Ordinary people choosing to act | 9 |  | 2 | 1 |
 | 810-2 | Institutions fail the people they serve | 6 |  | 1 | 1 |
 | 810-3 | Hope and what sustains it | 7 |  |  |  |
-| 810-4 | Secrets and their cost | 9 |  | 5 | 2 |
+| 810-4 | Secrets and their cost | 9 |  | 5 | 3 |
 | 810-5 | Fear sold as safety |  |  |  | 1 |
 | 810-6 | Avoidance vs action | 10 |  |  |  |
 | 810-7 | You don't have to fix things for others | 3 |  |  |  |
@@ -531,7 +532,7 @@
 |---|---|---|---|---|---|
 | 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 5 |  | 2 | 1 |
 | 830-2 | Repetition, refrain and parallel structure | 14 |  | 3 |  |
-| 830-4 | Irony (words or situation) | 20 |  | 11 | 5 |
+| 830-4 | Irony (words or situation) | 20 |  | 11 | 6 |
 | 830-5 | Simile | 9 |  | 2 | 2 |
 | 830-6 | Metaphor | 2 |  |  |  |
 | 830-8 | Personification | 2 |  | 2 |  |
@@ -540,11 +541,11 @@
 | 830-12 | Paradox | 1 |  | 1 |  |
 | 830-13 | Callback to an earlier page | 11 |  | 7 |  |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 12 |  | 6 | 1 |
-| 830-15 | Foreshadowing | 12 |  | 7 | 3 |
+| 830-15 | Foreshadowing | 12 |  | 7 | 4 |
 | 830-16 | Understatement | 1 |  |  |  |
 | 830-18 | Cliffhanger or closing hook | 11 |  | 3 | 1 |
 | 830-19 | Flashback or playback | 3 |  |  |  |
-| 830-20 | Symbol | 17 |  | 7 | 1 |
+| 830-20 | Symbol | 17 |  | 7 | 2 |
 
 ## 840 Craft: point of view
 
@@ -576,7 +577,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 910-1 | The story clock | 26 |  | 7 | 6 |
+| 910-1 | The story clock | 26 |  | 7 | 7 |
 
 ## 920 Time: events, in story order
 
@@ -661,11 +662,13 @@
 | 920-P76 | Event: Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine |  |  |  | 1 |
 | 920-P77 | Event: Ahdia alone watches the same speech with the sound off |  |  |  | 1 |
 | 920-P78 | Event: Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening |  |  | 1 |  |
-| 920-P79 | Event: A cop at Leah's counter says his shift was swapped off the hall |  |  |  | 1 |
-| 920-P80 | Event: The chief's office swaps a police shift off the convention hall |  |  |  | 2 |
+| 920-P79 | Event: Leah draws a cop into saying his shift was swapped off the hall |  |  |  | 1 |
+| 920-P80 | Event: The chief's office swaps a police shift off the convention hall |  |  |  | 1 |
 | 920-P81 | Event: Leah crosses the roofs with the coffees |  |  |  | 1 |
 | 920-P82 | Event: The squad puts it together and thinks it has the chief |  |  |  | 1 |
 | 920-P83 | Event: Leta marches with half the crowd; people cross the road |  |  |  | 1 |
+| 920-P84 | Event: Leah sorts a week of receipts and finds two cops who should have been on the hall |  |  |  | 1 |
+| 920-P85 | Event: Two convention-detail cops buy coffee at Leah's instead of guarding the hall |  |  |  | 3 |
 
 ## Rulings that name no one thing
 

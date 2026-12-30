@@ -433,6 +433,7 @@
 330	P6	hallphone		The phone left recording on the hall floor
 330	P7	visitorbadge		Ruth's CADENS visitor's badge
 330	P8	floorplan		The CADENS floor plan Tess reads from
+330	P9	receipts		Leah's week of till receipts
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -1766,8 +1767,10 @@
 920	P76	b_roofchase		Event: Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine
 920	P77	b_watchesmuted		Event: Ahdia alone watches the same speech with the sound off
 920	P78	b_hello		Event: Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening
-920	P79	b_overtime		Event: A cop at Leah's counter says his shift was swapped off the hall
+920	P79	b_overtime		Event: Leah draws a cop into saying his shift was swapped off the hall
 920	P80	b_shiftswap		Event: The chief's office swaps a police shift off the convention hall
 920	P81	b_coffeerun		Event: Leah crosses the roofs with the coffees
 920	P82	b_earlywin		Event: The squad puts it together and thinks it has the chief
 920	P83	b_halfcrowd		Event: Leta marches with half the crowd; people cross the road
+920	P84	b_receipts		Event: Leah sorts a week of receipts and finds two cops who should have been on the hall
+920	P85	b_fourcoffee		Event: Two convention-detail cops buy coffee at Leah's instead of guarding the hall

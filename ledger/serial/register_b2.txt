@@ -182,3 +182,4 @@ shiftswap|720|The chief's office swapped the police shift off the hall||
 earlywin|710|The squad is confident too early||confident too early
 coffeetray|350|Leah's tray of six coffees||
 bullhorn|250|Leta's bullhorn||
+receipts|330|Leah's week of till receipts||

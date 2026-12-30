@@ -2,8 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## PROPOSED beats, not ratified, not in any total (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 190-P13.2.p00.610.001 | PROPOSED move 13 1 | Used | regulars at the counter now |  |
+| 190-P13.2.p00.610.001 | PROPOSED move 13 1 | Used | two names in the wrong pile |  |
+| 190-P13.2.p00.600.001 | PROPOSED move 13 1a | Acts | come in |  |

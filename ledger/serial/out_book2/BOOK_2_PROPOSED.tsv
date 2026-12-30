@@ -118,32 +118,52 @@ code	thing	concept	source	what	with	story time	tells of
 910-1.2.p00.700.003	The story clock	Time	PROPOSED move 12 6	the same speech		T5.2050.020~2050.040	
 100-12.2.p00.800.002	Ahdia Bacchus	Theme	PROPOSED move 12 6	alone with it	Secrets and their cost	T5.2050.020~2050.040	
 810-4.2.p00.800.002	Secrets and their cost	Theme	PROPOSED move 12 6	alone with it	Ahdia Bacchus	T5.2050.020~2050.040	
-180-1.2.p00.120.002	THE POLICE, everything	In this class	PROPOSED move 13 1		Chief John Whitford	T5.2060.010	T5.2000.010~2010.050 (920-P80)
-100-P19.2.p00.240.001	The cop who complains about his overtime	Mind	PROPOSED move 13 1	sore about the overtime		T5.2060.010	T5.2000.010~2010.050 (920-P80)
-100-P19.2.p00.400.001	The cop who complains about his overtime	Speaks	PROPOSED move 13 1	complains that the whole shift was swapped off the hall by the chief's office, no reason given		T5.2060.010	T5.2000.010~2010.050 (920-P80)
-100-21.2.p00.600.001	Leah Turner	Acts	PROPOSED move 13 1	works the machine, four orders at once		T5.2060.010	T5.2000.010~2010.050 (920-P80)
-100-21.2.p00.600.002	Leah Turner	Acts	PROPOSED move 13 1	steams milk and listens, writes his name on the cup and spells it right		T5.2060.010	T5.2000.010~2010.050 (920-P80)
-410-26.2.p00.610.001	The Bean Post	Used	PROPOSED move 13 1			T5.2060.010	T5.2000.010~2010.050 (920-P80)
-190-P13.2.p00.610.001	The two convention-detail cops at Leah's counter	Used	PROPOSED move 13 1	regulars at the counter now		T5.2060.010	T5.2000.010~2010.050 (920-P80)
-100-32.2.p00.610.002	Chief John Whitford	Used	PROPOSED move 13 1	the chief's office gave the order		T5.2060.010	T5.2000.010~2010.050 (920-P80)
-710-P59.2.p00.610.001	Leah's investigation of the assassination	Used	PROPOSED move 13 1			T5.2060.010	T5.2000.010~2010.050 (920-P80)
-710-P8.2.p00.610.001	The convention and Geneva's speech	Used	PROPOSED move 13 1			T5.2060.010	T5.2000.010~2010.050 (920-P80)
-100-21.2.p00.620.001	Leah Turner	Knows	PROPOSED move 13 1	the shift was swapped off the hall		T5.2060.010	T5.2000.010~2010.050 (920-P80)
-720-P16.2.p00.630.001	The chief's office swapped the police shift off the hall	Setup planted	PROPOSED move 13 1			T5.2060.010	T5.2000.010~2010.050 (920-P80)
-920-P79.2.p00.650.001	Event: A cop at Leah's counter says his shift was swapped off the hall	Occurs	PROPOSED move 13 1		Leah Turner, The cop who complains about his overtime	T5.2060.010	T5.2000.010~2010.050 (920-P80)
-920-P80.2.p00.660.001	Event: The chief's office swaps a police shift off the convention hall	Told of	PROPOSED move 13 1		Leah Turner, The two convention-detail cops at Leah's counter	T5.2060.010	T5.2000.010~2010.050 (920-P80)
-910-1.2.p00.700.004	The story clock	Time	PROPOSED move 13 1	morning rush		T5.2060.010	T5.2000.010~2010.050 (920-P80)
-910-1.2.p00.700.005	The story clock	Time	PROPOSED move 13 1	the afternoon before the speech		T5.2060.010	T5.2000.010~2010.050 (920-P80)
+100-21.2.p00.600.001	Leah Turner	Acts	PROPOSED move 13 1	sorts a week of till receipts into piles by the names she writes on cups		T5.2060.005	T5.2010.020~2010.055 (920-P85)
+410-26.2.p00.610.001	The Bean Post	Used	PROPOSED move 13 1			T5.2060.005	T5.2010.020~2010.055 (920-P85)
+330-P9.2.p00.610.001	Leah's week of till receipts	Used	PROPOSED move 13 1			T5.2060.005	T5.2010.020~2010.055 (920-P85)
+190-P13.2.p00.610.001	The two convention-detail cops at Leah's counter	Used	PROPOSED move 13 1	two names in the wrong pile		T5.2060.005	T5.2010.020~2010.055 (920-P85)
+710-P8.2.p00.610.001	The convention and Geneva's speech	Used	PROPOSED move 13 1			T5.2060.005	T5.2010.020~2010.055 (920-P85)
+100-21.2.p00.620.001	Leah Turner	Knows	PROPOSED move 13 1	two convention-detail cops bought coffee here when they should have been on the hall		T5.2060.005	T5.2010.020~2010.055 (920-P85)
+710-P59.2.p00.630.001	Leah's investigation of the assassination	Setup planted	PROPOSED move 13 1	she wants the lead and works for it		T5.2060.005	T5.2010.020~2010.055 (920-P85)
+720-P16.2.p00.630.001	The chief's office swapped the police shift off the hall	Setup planted	PROPOSED move 13 1			T5.2060.005	T5.2010.020~2010.055 (920-P85)
+830-15.2.p00.650.003	Foreshadowing	Occurs	PROPOSED move 13 1	Two names land in the wrong pile		T5.2060.005	T5.2010.020~2010.055 (920-P85)
+920-P84.2.p00.650.001	Event: Leah sorts a week of receipts and finds two cops who should have been on the hall	Occurs	PROPOSED move 13 1		Leah Turner	T5.2060.005	T5.2010.020~2010.055 (920-P85)
+920-P85.2.p00.660.001	Event: Two convention-detail cops buy coffee at Leah's instead of guarding the hall	Told of	PROPOSED move 13 1		Leah Turner	T5.2060.005	T5.2010.020~2010.055 (920-P85)
+910-1.2.p00.700.004	The story clock	Time	PROPOSED move 13 1	before opening		T5.2060.005	T5.2010.020~2010.055 (920-P85)
+910-1.2.p00.700.005	The story clock	Time	PROPOSED move 13 1	a week of receipts		T5.2060.005	T5.2010.020~2010.055 (920-P85)
+910-1.2.p00.700.006	The story clock	Time	PROPOSED move 13 1	four o'clock on the afternoon of the speech		T5.2060.005	T5.2010.020~2010.055 (920-P85)
+180-1.2.p00.120.002	THE POLICE, everything	In this class	PROPOSED move 13 1a		Chief John Whitford	T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+100-P19.2.p00.240.001	The cop who complains about his overtime	Mind	PROPOSED move 13 1a	sore about the overtime		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+100-21.2.p00.400.002	Leah Turner	Speaks	PROPOSED move 13 1a	like small talk, she remembers them in here that day and thought they'd be at the big thing		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+100-P19.2.p00.400.001	The cop who complains about his overtime	Speaks	PROPOSED move 13 1a	complains that the whole shift was swapped off the hall by the chief's office, no reason given		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+100-21.2.p00.600.002	Leah Turner	Acts	PROPOSED move 13 1a	four orders at once, starts their drinks before they order		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+190-P13.2.p00.600.001	The two convention-detail cops at Leah's counter	Acts	PROPOSED move 13 1a	come in		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+100-21.2.p00.600.003	Leah Turner	Acts	PROPOSED move 13 1a	writes his name on the cup and spells it right		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+410-26.2.p00.610.002	The Bean Post	Used	PROPOSED move 13 1a			T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+710-P59.2.p00.610.001	Leah's investigation of the assassination	Used	PROPOSED move 13 1a	the bait		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+720-P16.2.p00.610.001	The chief's office swapped the police shift off the hall	Used	PROPOSED move 13 1a			T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+100-32.2.p00.610.002	Chief John Whitford	Used	PROPOSED move 13 1a	the chief's office gave the order		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+710-P8.2.p00.610.002	The convention and Geneva's speech	Used	PROPOSED move 13 1a			T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+100-21.2.p00.620.002	Leah Turner	Knows	PROPOSED move 13 1a	the shift was swapped off the hall		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+830-4.2.p00.650.003	Irony (words or situation)	Occurs	PROPOSED move 13 1a	He thinks he is complaining		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+830-20.2.p00.650.001	Symbol	Occurs	PROPOSED move 13 1a	She writes his name on the cup and spells it right		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+920-P79.2.p00.650.001	Event: Leah draws a cop into saying his shift was swapped off the hall	Occurs	PROPOSED move 13 1a		Leah Turner, The two convention-detail cops at Leah's counter, The cop who complains about his overtime	T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+920-P80.2.p00.660.001	Event: The chief's office swaps a police shift off the convention hall	Told of	PROPOSED move 13 1a		Leah Turner, The two convention-detail cops at Leah's counter	T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+920-P85.2.p00.660.002	Event: Two convention-detail cops buy coffee at Leah's instead of guarding the hall	Told of	PROPOSED move 13 1a		Leah Turner, The two convention-detail cops at Leah's counter	T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+910-1.2.p00.700.007	The story clock	Time	PROPOSED move 13 1a	morning rush		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+910-1.2.p00.700.008	The story clock	Time	PROPOSED move 13 1a	that afternoon		T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+100-21.2.p00.800.001	Leah Turner	Theme	PROPOSED move 13 1a	passes it off as small talk	Secrets and their cost	T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
+810-4.2.p00.800.003	Secrets and their cost	Theme	PROPOSED move 13 1a	passes it off as small talk	Leah Turner	T5.2060.010	T5.2010.020~2010.050 (920-P80), T5.2010.020~2010.055 (920-P85)
 100-21.2.p00.300.001	Leah Turner	Uses ability	PROPOSED move 13 2	over the back fence, up a fire escape, a roof run one-handed with the tray level	Parkour and freerunning	T5.2060.020	
 620-1.2.p00.300.003	Parkour and freerunning	Uses ability	PROPOSED move 13 2	over the back fence, up a fire escape, a roof run one-handed with the tray level	Leah Turner	T5.2060.020	
 100-21.2.p00.320.001	Leah Turner	Parkour move	PROPOSED move 13 2	over the back fence	Vault, kind not named	T5.2060.020	
 100-21.2.p00.320.002	Leah Turner	Parkour move	PROPOSED move 13 2	up a fire escape	Climb	T5.2060.020	
 100-21.2.p00.320.003	Leah Turner	Parkour move	PROPOSED move 13 2	A roof run to the penthouse done one-handed	Sprint or running line	T5.2060.020	
 100-21.2.p00.320.004	Leah Turner	Parkour move	PROPOSED move 13 2	A gap she would normally take running, taken standing	Leap or jump	T5.2060.020	
-100-21.2.p00.600.003	Leah Turner	Acts	PROPOSED move 13 2	takes the coffees to the penthouse over the roofs		T5.2060.020	
+100-21.2.p00.600.004	Leah Turner	Acts	PROPOSED move 13 2	takes the coffees to the penthouse over the roofs		T5.2060.020	
 350-P14.2.p00.610.001	Leah's tray of six coffees	Used	PROPOSED move 13 2	six coffees, nothing spilled		T5.2060.020	
 410-P11.2.p00.610.003	The rooftops of the squad's training runs	Used	PROPOSED move 13 2			T5.2060.020	
-410-26.2.p00.610.002	The Bean Post	Used	PROPOSED move 13 2	she leaves it		T5.2060.020	
+410-26.2.p00.610.003	The Bean Post	Used	PROPOSED move 13 2	she leaves it		T5.2060.020	
 850-P8.2.p00.650.001	Scene: Leah crosses the roofs with a tray of six coffees	Occurs	PROPOSED move 13 2	line 2	Leah Turner	T5.2060.020	
 850-3.2.p00.650.001	Runs and traversals	Occurs	PROPOSED move 13 2	Leah crosses the roofs with a tray of six coffees, line 2	Leah Turner	T5.2060.020	
 850-1.2.p00.650.002	All action scenes	Occurs	PROPOSED move 13 2	Leah crosses the roofs with a tray of six coffees, line 2	Leah Turner	T5.2060.020	
@@ -156,57 +176,57 @@ code	thing	concept	source	what	with	story time	tells of
 630-7.2.p00.650.001	Leap or jump	Occurs	PROPOSED move 13 2	A gap she would normally take running, taken standing	Leah Turner	T5.2060.020	
 630-1.2.p00.650.006	All parkour and freerunning moves	Occurs	PROPOSED move 13 2	A gap she would normally take running, taken standing	Leap or jump, Leah Turner	T5.2060.020	
 920-P81.2.p00.650.001	Event: Leah crosses the roofs with the coffees	Occurs	PROPOSED move 13 2		Leah Turner	T5.2060.020	
-910-1.2.p00.700.006	The story clock	Time	PROPOSED move 13 2	end of shift		T5.2060.020	
-510-1.2.p00.220.002	The Go Squad	Wears	PROPOSED move 13 3		The squad's original suits	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-220-P4.2.p00.220.002	The squad's original suits	Wears	PROPOSED move 13 3		The Go Squad	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-16.2.p00.230.001	Ben Bukowski	Body	PROPOSED move 13 3	catching his breath		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-20.2.p00.240.001	Victor Hernandez	Mind	PROPOSED move 13 3	looks at her like she hung the moon		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-21.2.p00.400.002	Leah Turner	Speaks	PROPOSED move 13 3	tells it in pieces to whoever is in front of her		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-16.2.p00.400.002	Ben Bukowski	Speaks	PROPOSED move 13 3	"That's a man complaining about overtime."		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-21.2.p00.400.003	Leah Turner	Speaks	PROPOSED move 13 3	"He tipped. Liars don't tip."		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-21.2.p00.500.001	Leah Turner	Relationship	PROPOSED move 13 3		Victor Hernandez	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-20.2.p00.500.001	Victor Hernandez	Relationship	PROPOSED move 13 3		Leah Turner	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-510-1.2.p00.600.005	The Go Squad	Acts	PROPOSED move 13 3	mid-drill, land one by one		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-21.2.p00.600.004	Leah Turner	Acts	PROPOSED move 13 3	hands the coffees round		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-20.2.p00.600.001	Victor Hernandez	Acts	PROPOSED move 13 3	takes his cup last		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-420-2.2.p00.610.003	Ahdia's penthouse	Used	PROPOSED move 13 3	the roof		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-710-P50.2.p00.610.002	The squad trains without the battle suits	Used	PROPOSED move 13 3			T5.2060.030	T5.2000.010~2010.050 (920-P80)
-710-59.2.p00.610.002	The squad fights without powers	Used	PROPOSED move 13 3			T5.2060.030	T5.2000.010~2010.050 (920-P80)
-350-P14.2.p00.610.002	Leah's tray of six coffees	Used	PROPOSED move 13 3			T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-P19.2.p00.610.001	The cop who complains about his overtime	Used	PROPOSED move 13 3	talked about		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-720-P16.2.p00.610.001	The chief's office swapped the police shift off the hall	Used	PROPOSED move 13 3			T5.2060.030	T5.2000.010~2010.050 (920-P80)
-710-P59.2.p00.610.002	Leah's investigation of the assassination	Used	PROPOSED move 13 3			T5.2060.030	T5.2000.010~2010.050 (920-P80)
-820-12.2.p00.650.003	Deadpan and dry wit	Occurs	PROPOSED move 13 3	That's a man complaining about overtime	Ben Bukowski	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-820-1.2.p00.650.003	All jokes	Occurs	PROPOSED move 13 3	That's a man complaining about overtime (Deadpan and dry wit)	Ben Bukowski	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-820-12.2.p00.650.004	Deadpan and dry wit	Occurs	PROPOSED move 13 3	He tipped. Liars don't tip	Leah Turner	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-820-1.2.p00.650.004	All jokes	Occurs	PROPOSED move 13 3	He tipped. Liars don't tip (Deadpan and dry wit)	Leah Turner	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-830-5.2.p00.650.002	Simile	Occurs	PROPOSED move 13 3	like she hung the moon		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-920-P82.2.p00.650.001	Event: The squad puts it together and thinks it has the chief	Occurs	PROPOSED move 13 3	3 to 5	Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, Ruth Carter	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-920-P80.2.p00.660.002	Event: The chief's office swaps a police shift off the convention hall	Told of	PROPOSED move 13 3	3 to 4	Ruth Carter, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-16.2.p00.860.002	Ben Bukowski	Makes a joke	PROPOSED move 13 3	That's a man complaining about overtime	Deadpan and dry wit	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-21.2.p00.860.001	Leah Turner	Makes a joke	PROPOSED move 13 3	He tipped. Liars don't tip	Deadpan and dry wit	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-180-1.2.p00.120.003	THE POLICE, everything	In this class	PROPOSED move 13 4		Chief John Whitford	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-510-1.2.p00.400.001	The Go Squad	Speaks	PROPOSED move 13 4	put it together out loud, still moving		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-20.2.p00.400.002	Victor Hernandez	Speaks	PROPOSED move 13 4	"He didn't need a way into the room. It was his room."		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-23.2.p00.500.002	Harding Kain	Relationship	PROPOSED move 13 4	first names	Chief John Whitford	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-32.2.p00.500.002	Chief John Whitford	Relationship	PROPOSED move 13 4	first names	Harding Kain	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-19.2.p00.500.001	Tess Whitford	Relationship	PROPOSED move 13 4	somebody takes the gap beside her again	The Go Squad	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-510-1.2.p00.500.001	The Go Squad	Relationship	PROPOSED move 13 4	somebody takes the gap beside her again	Tess Whitford	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-720-P16.2.p00.610.002	The chief's office swapped the police shift off the hall	Used	PROPOSED move 13 4			T5.2060.030	T5.2000.010~2010.050 (920-P80)
-710-P45.2.p00.610.001	Caledonia PD takes over the convention hall case	Used	PROPOSED move 13 4			T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-32.2.p00.610.003	Chief John Whitford	Used	PROPOSED move 13 4			T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-23.2.p00.610.002	Harding Kain	Used	PROPOSED move 13 4			T5.2060.030	T5.2000.010~2010.050 (920-P80)
-710-P58.2.p00.610.001	The squad is confident too early	Used	PROPOSED move 13 4			T5.2060.030	T5.2000.010~2010.050 (920-P80)
-710-P9.2.p00.610.001	Suspicion falls on Tess	Used	PROPOSED move 13 4	lifts		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-420-2.2.p00.610.004	Ahdia's penthouse	Used	PROPOSED move 13 4	the roof		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-510-1.2.p00.620.001	The Go Squad	Knows	PROPOSED move 13 4	the chief cleared the hall, took it back the morning after, is on first names with Kain		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-830-18.2.p00.650.001	Cliffhanger or closing hook	Occurs	PROPOSED move 13 4	It was his room		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-830-4.2.p00.650.003	Irony (words or situation)	Occurs	PROPOSED move 13 4	nobody asks for one		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-830-20.2.p00.650.001	Symbol	Occurs	PROPOSED move 13 4	somebody takes the gap beside Tess		T5.2060.030	T5.2000.010~2010.050 (920-P80)
-100-32.2.p00.800.001	Chief John Whitford	Theme	PROPOSED move 13 4	it was his room	Institutions fail the people they serve	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-810-2.2.p00.800.001	Institutions fail the people they serve	Theme	PROPOSED move 13 4	it was his room	Chief John Whitford	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-510-1.2.p00.800.001	The Go Squad	Theme	PROPOSED move 13 4	the gap beside Tess is filled	Team and chosen family	T5.2060.030	T5.2000.010~2010.050 (920-P80)
-810-13.2.p00.800.001	Team and chosen family	Theme	PROPOSED move 13 4	the gap beside Tess is filled	The Go Squad	T5.2060.030	T5.2000.010~2010.050 (920-P80)
+910-1.2.p00.700.009	The story clock	Time	PROPOSED move 13 2	end of shift		T5.2060.020	
+510-1.2.p00.220.002	The Go Squad	Wears	PROPOSED move 13 3		The squad's original suits	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+220-P4.2.p00.220.002	The squad's original suits	Wears	PROPOSED move 13 3		The Go Squad	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-16.2.p00.230.001	Ben Bukowski	Body	PROPOSED move 13 3	catching his breath		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-20.2.p00.240.001	Victor Hernandez	Mind	PROPOSED move 13 3	looks at her like she hung the moon		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-21.2.p00.400.003	Leah Turner	Speaks	PROPOSED move 13 3	tells it in pieces to whoever is in front of her		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-16.2.p00.400.002	Ben Bukowski	Speaks	PROPOSED move 13 3	"That's a man complaining about overtime."		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-21.2.p00.400.004	Leah Turner	Speaks	PROPOSED move 13 3	"He tipped. Liars don't tip."		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-21.2.p00.500.001	Leah Turner	Relationship	PROPOSED move 13 3		Victor Hernandez	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-20.2.p00.500.001	Victor Hernandez	Relationship	PROPOSED move 13 3		Leah Turner	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+510-1.2.p00.600.005	The Go Squad	Acts	PROPOSED move 13 3	mid-drill, land one by one		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-21.2.p00.600.005	Leah Turner	Acts	PROPOSED move 13 3	hands the coffees round		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-20.2.p00.600.001	Victor Hernandez	Acts	PROPOSED move 13 3	takes his cup last		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+420-2.2.p00.610.003	Ahdia's penthouse	Used	PROPOSED move 13 3	the roof		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+710-P50.2.p00.610.002	The squad trains without the battle suits	Used	PROPOSED move 13 3			T5.2060.030	T5.2010.020~2010.055 (920-P85)
+710-59.2.p00.610.002	The squad fights without powers	Used	PROPOSED move 13 3			T5.2060.030	T5.2010.020~2010.055 (920-P85)
+350-P14.2.p00.610.002	Leah's tray of six coffees	Used	PROPOSED move 13 3			T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-P19.2.p00.610.001	The cop who complains about his overtime	Used	PROPOSED move 13 3	talked about		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+720-P16.2.p00.610.002	The chief's office swapped the police shift off the hall	Used	PROPOSED move 13 3			T5.2060.030	T5.2010.020~2010.055 (920-P85)
+710-P59.2.p00.610.002	Leah's investigation of the assassination	Used	PROPOSED move 13 3			T5.2060.030	T5.2010.020~2010.055 (920-P85)
+820-12.2.p00.650.003	Deadpan and dry wit	Occurs	PROPOSED move 13 3	That's a man complaining about overtime	Ben Bukowski	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+820-1.2.p00.650.003	All jokes	Occurs	PROPOSED move 13 3	That's a man complaining about overtime (Deadpan and dry wit)	Ben Bukowski	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+820-12.2.p00.650.004	Deadpan and dry wit	Occurs	PROPOSED move 13 3	He tipped. Liars don't tip	Leah Turner	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+820-1.2.p00.650.004	All jokes	Occurs	PROPOSED move 13 3	He tipped. Liars don't tip (Deadpan and dry wit)	Leah Turner	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+830-5.2.p00.650.002	Simile	Occurs	PROPOSED move 13 3	like she hung the moon		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+920-P82.2.p00.650.001	Event: The squad puts it together and thinks it has the chief	Occurs	PROPOSED move 13 3	3 to 5	Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, Ruth Carter	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+920-P85.2.p00.660.003	Event: Two convention-detail cops buy coffee at Leah's instead of guarding the hall	Told of	PROPOSED move 13 3	3 to 4	Ruth Carter, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-16.2.p00.860.002	Ben Bukowski	Makes a joke	PROPOSED move 13 3	That's a man complaining about overtime	Deadpan and dry wit	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-21.2.p00.860.001	Leah Turner	Makes a joke	PROPOSED move 13 3	He tipped. Liars don't tip	Deadpan and dry wit	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+180-1.2.p00.120.003	THE POLICE, everything	In this class	PROPOSED move 13 4		Chief John Whitford	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+510-1.2.p00.400.001	The Go Squad	Speaks	PROPOSED move 13 4	put it together out loud, still moving		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-20.2.p00.400.002	Victor Hernandez	Speaks	PROPOSED move 13 4	"He didn't need a way into the room. It was his room."		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-23.2.p00.500.002	Harding Kain	Relationship	PROPOSED move 13 4	first names	Chief John Whitford	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-32.2.p00.500.002	Chief John Whitford	Relationship	PROPOSED move 13 4	first names	Harding Kain	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-19.2.p00.500.001	Tess Whitford	Relationship	PROPOSED move 13 4	somebody takes the gap beside her again	The Go Squad	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+510-1.2.p00.500.001	The Go Squad	Relationship	PROPOSED move 13 4	somebody takes the gap beside her again	Tess Whitford	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+720-P16.2.p00.610.003	The chief's office swapped the police shift off the hall	Used	PROPOSED move 13 4			T5.2060.030	T5.2010.020~2010.055 (920-P85)
+710-P45.2.p00.610.001	Caledonia PD takes over the convention hall case	Used	PROPOSED move 13 4			T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-32.2.p00.610.003	Chief John Whitford	Used	PROPOSED move 13 4			T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-23.2.p00.610.002	Harding Kain	Used	PROPOSED move 13 4			T5.2060.030	T5.2010.020~2010.055 (920-P85)
+710-P58.2.p00.610.001	The squad is confident too early	Used	PROPOSED move 13 4			T5.2060.030	T5.2010.020~2010.055 (920-P85)
+710-P9.2.p00.610.001	Suspicion falls on Tess	Used	PROPOSED move 13 4	lifts		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+420-2.2.p00.610.004	Ahdia's penthouse	Used	PROPOSED move 13 4	the roof		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+510-1.2.p00.620.001	The Go Squad	Knows	PROPOSED move 13 4	the chief cleared the hall, took it back the morning after, is on first names with Kain		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+830-18.2.p00.650.001	Cliffhanger or closing hook	Occurs	PROPOSED move 13 4	It was his room		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+830-4.2.p00.650.004	Irony (words or situation)	Occurs	PROPOSED move 13 4	nobody asks for one		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+830-20.2.p00.650.002	Symbol	Occurs	PROPOSED move 13 4	somebody takes the gap beside Tess		T5.2060.030	T5.2010.020~2010.055 (920-P85)
+100-32.2.p00.800.001	Chief John Whitford	Theme	PROPOSED move 13 4	it was his room	Institutions fail the people they serve	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+810-2.2.p00.800.001	Institutions fail the people they serve	Theme	PROPOSED move 13 4	it was his room	Chief John Whitford	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+510-1.2.p00.800.001	The Go Squad	Theme	PROPOSED move 13 4	the gap beside Tess is filled	Team and chosen family	T5.2060.030	T5.2010.020~2010.055 (920-P85)
+810-13.2.p00.800.001	Team and chosen family	Theme	PROPOSED move 13 4	the gap beside Tess is filled	The Go Squad	T5.2060.030	T5.2010.020~2010.055 (920-P85)
 180-1.2.p00.120.004	THE POLICE, everything	In this class	PROPOSED move 13 5		Chief John Whitford	T5.2060.030	
 100-19.2.p00.300.001	Tess Whitford	Uses ability	PROPOSED move 13 5	runs the line harder than anyone	Parkour and freerunning	T5.2060.030	
 620-1.2.p00.300.004	Parkour and freerunning	Uses ability	PROPOSED move 13 5	runs the line harder than anyone	Tess Whitford	T5.2060.030	
@@ -218,7 +238,7 @@ code	thing	concept	source	what	with	story time	tells of
 350-P14.2.p00.610.003	Leah's tray of six coffees	Used	PROPOSED move 13 5	her cup		T5.2060.030	
 420-2.2.p00.610.005	Ahdia's penthouse	Used	PROPOSED move 13 5	the roof		T5.2060.030	
 710-P50.2.p00.610.003	The squad trains without the battle suits	Used	PROPOSED move 13 5			T5.2060.030	
-830-4.2.p00.650.004	Irony (words or situation)	Occurs	PROPOSED move 13 5	It is her father they are happy about		T5.2060.030	
+830-4.2.p00.650.005	Irony (words or situation)	Occurs	PROPOSED move 13 5	It is her father they are happy about		T5.2060.030	
 630-2.2.p00.650.003	Sprint or running line	Occurs	PROPOSED move 13 5	runs the line again, harder than anyone	Tess Whitford	T5.2060.030	
 630-1.2.p00.650.007	All parkour and freerunning moves	Occurs	PROPOSED move 13 5	runs the line again, harder than anyone	Sprint or running line, Tess Whitford	T5.2060.030	
 100-P2.2.p00.600.001	Leta Owolowo	Acts	PROPOSED move 13 6	leads a march		T5.2060.030	
@@ -229,11 +249,11 @@ code	thing	concept	source	what	with	story time	tells of
 410-1.2.p00.610.001	Caledonia	Used	PROPOSED move 13 6	street level		T5.2060.030	
 195-P4.2.p00.610.001	Eidolon	Used	PROPOSED move 13 6	effect only, not shown		T5.2060.030	
 730-P2.2.p00.610.001	Eidolon's fear amplification	Used	PROPOSED move 13 6	effect only, not shown		T5.2060.030	
-830-15.2.p00.650.003	Foreshadowing	Occurs	PROPOSED move 13 6	Every dog on the block is barking		T5.2060.030	
-830-4.2.p00.650.005	Irony (words or situation)	Occurs	PROPOSED move 13 6	half the crowd she had last week		T5.2060.030	
+830-15.2.p00.650.004	Foreshadowing	Occurs	PROPOSED move 13 6	Every dog on the block is barking		T5.2060.030	
+830-4.2.p00.650.006	Irony (words or situation)	Occurs	PROPOSED move 13 6	half the crowd she had last week		T5.2060.030	
 920-P83.2.p00.650.001	Event: Leta marches with half the crowd; people cross the road	Occurs	PROPOSED move 13 6		Leta Owolowo, The people of Caledonia, The city's dogs	T5.2060.030	
-910-1.2.p00.700.007	The story clock	Time	PROPOSED move 13 6	the same hour		T5.2060.030	
-910-1.2.p00.700.008	The story clock	Time	PROPOSED move 13 6	last week		T5.2060.030	
+910-1.2.p00.700.010	The story clock	Time	PROPOSED move 13 6	the same hour		T5.2060.030	
+910-1.2.p00.700.011	The story clock	Time	PROPOSED move 13 6	last week		T5.2060.030	
 190-9.2.p00.800.001	The people of Caledonia	Theme	PROPOSED move 13 6	avoid the march	Fear response: fight, flight or freeze as fuel	T5.2060.030	
 810-P1.2.p00.800.001	Fear response: fight, flight or freeze as fuel	Theme	PROPOSED move 13 6	avoid the march	The people of Caledonia	T5.2060.030	
 100-P2.2.p00.800.001	Leta Owolowo	Theme	PROPOSED move 13 6	still marching with half the crowd	Ordinary people choosing to act	T5.2060.030	
