@@ -1454,3 +1454,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Good enough for now as motive: Ruth is simply the latest to succumb. The CADENS base full of fear-infected operatives becomes like play doh in Jericho's hands, more easily manipulated and steered. Bourn is off-site during this (for spy reasons, unspecified).
 
 **Filed:** ARCS:CHR-JERICHO, ARCS:CHR-BOURN, CHAPTERS:CH-2-20; amends B-0474
+
+## 2026-12-30: Move 20: Ryu teleports Ruth home with his own FAERIS; the drones are a flock (B-0479)
+
+**Joe, verbatim:** "Ryu doesn't walk her home. He teleports her with his own FAERIS. They are a flock, or group of drones. There's a whole backstory between Ryu and FAERIS drones."
+
+**Ruled:** Ryu does not walk Ruth home. He teleports her with his own FAERIS. They are a flock, or group of drones. There is a whole backstory between Ryu and the FAERIS drones (not laid out here).
+
+**Filed:** ARCS:CHR-RYU, ARCS:CHR-RUTH, MECHANICS:MEC-FAERIS-TELEPORT, CHAPTERS:CH-2-20; amends B-0472
