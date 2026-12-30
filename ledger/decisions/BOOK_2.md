@@ -35,3 +35,35 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** Chapter 4 comes back to the present day.
 
 **Filed:** CHAPTERS:CH-2-04
+
+## 2026-12-29: chapter 4 scene (B-0237)
+
+**Joe, verbatim:** "It should be a scene involving her cr7. Treatment with ryu at the penthouse. He arrives and the implication is that ryu has been sneaking the treatment out from CADENS for her. Ryu is on the spectrum, never stated in narrative. He also has a crush on ahdia, who ignores her own mutual interest due to her anxieties about her new life as ingenue of an illusionist troupe. Use that line as dialogue."
+
+**Ruled:** Chapter 4 (move 2) is a scene around Ahdia's CR-7: a treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her.
+
+**Filed:** CHAPTERS:CH-2-04, MECHANICS:MEC-CR7, ARCS:CHR-RYU, ARCS:CHR-AHDIA
+
+## 2026-12-29: Ryu (B-0238)
+
+**Joe, verbatim:** "It should be a scene involving her cr7. Treatment with ryu at the penthouse. He arrives and the implication is that ryu has been sneaking the treatment out from CADENS for her. Ryu is on the spectrum, never stated in narrative. He also has a crush on ahdia, who ignores her own mutual interest due to her anxieties about her new life as ingenue of an illusionist troupe. Use that line as dialogue."
+
+**Ruled:** Ryu is on the spectrum. It is never stated in the narrative.
+
+**Filed:** ARCS:CHR-RYU
+
+## 2026-12-29: Ryu and Ahdia (B-0239)
+
+**Joe, verbatim:** "It should be a scene involving her cr7. Treatment with ryu at the penthouse. He arrives and the implication is that ryu has been sneaking the treatment out from CADENS for her. Ryu is on the spectrum, never stated in narrative. He also has a crush on ahdia, who ignores her own mutual interest due to her anxieties about her new life as ingenue of an illusionist troupe. Use that line as dialogue."
+
+**Ruled:** Ryu has a crush on Ahdia. She ignores her own mutual interest because of her anxieties about her new life.
+
+**Filed:** REL:CHR-RYU+CHR-AHDIA
+
+## 2026-12-29: chapter 4 dialogue (B-0240)
+
+**Joe, verbatim:** "It should be a scene involving her cr7. Treatment with ryu at the penthouse. He arrives and the implication is that ryu has been sneaking the treatment out from CADENS for her. Ryu is on the spectrum, never stated in narrative. He also has a crush on ahdia, who ignores her own mutual interest due to her anxieties about her new life as ingenue of an illusionist troupe. Use that line as dialogue."
+
+**Ruled:** The phrase 'ingenue of an illusionist troupe' (Ahdia's new life with the squad) is to be used as a line of dialogue in the chapter 4 scene.
+
+**Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA
