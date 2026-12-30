@@ -301,3 +301,25 @@ Content from Joe (B-0269); wording Claude's, approved by number. Item 23 (cuttin
 
 > “I don’t know. Maybe? CADENS has been studying Temporalists for decades.”
 
+
+### 28. Chapter 15, line 131, one clause added (Joe: say it plainly; "behind one man by a large margin" is his phrase)
+
+**Before**
+
+> “I don’t know. Maybe? CADENS has been studying Temporalists for decades.”
+
+**After**
+
+> “I don’t know. Maybe? CADENS has been studying Temporalists for decades, and we’re still behind one man by a large margin.”
+
+
+### 29. Chapter 15, line 131, replaces item 28 (Joe's dictated words)
+
+**Before**
+
+> “I don’t know. Maybe? CADENS has been studying Temporalists for decades, and we’re still behind one man by a large margin.”
+
+**After**
+
+> “I don’t know. Maybe? CADENS has been studying Temporalists for decades, and we’re still behind Dr. Raz Jericho, the guy your brother tried rescuing at the warehouse that night. He’s leaps and bounds ahead of us and even we don’t know how.”
+
