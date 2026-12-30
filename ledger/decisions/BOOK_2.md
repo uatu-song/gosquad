@@ -107,3 +107,19 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** Kain's presidential run is a Book 2 development. The presidency only becomes a thing after Geneva is assassinated.
 
 **Filed:** ARCS:CHR-KAIN
+
+## 2026-12-30: The tearing scene (B-0287)
+
+**Joe, verbatim:** "Ratify the tearing. Its own chapter, though, no part of chapter 4. How? He just announces it. Isn't that how it works?"
+
+**Ruled:** The ten tearing shots (Bellatrix tears the fear fragment out of the whole being; Eidolon's origin) are ratified. The tearing is its own chapter, no part of chapter 4. It sits after Geneva is shot; chapter number not set. Shots: BEATS_FEAR_RESPONSE.md.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX
+
+## 2026-12-30: How Kain becomes a candidate (B-0288)
+
+**Joe, verbatim:** "Ratify the tearing. Its own chapter, though, no part of chapter 4. How? He just announces it. Isn't that how it works?"
+
+**Ruled:** After Geneva is assassinated, Kain gets into the presidential race by simply announcing it.
+
+**Filed:** ARCS:CHR-KAIN
