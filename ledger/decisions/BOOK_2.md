@@ -987,3 +987,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.)
 
 **Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR, ARCS:CHR-BEN, ARCS:CHR-TESS; amends B-0406
+
+## 2026-12-30: Move 17: Leah sneaks the call (B-0414)
+
+**Joe, verbatim:** "Maybe she sneaks a phone call, lifts her legs over her restrained wrists from behind her back to get them in front of her. She places them behind her again when the phone call goes to VM to avoid arousing suspicions."
+
+**Ruled:** Offered as a maybe: Leah sneaks the phone call. She lifts her legs over her restrained wrists from behind her back to get them in front of her. When the call goes to voicemail she places them behind her again to avoid arousing suspicion.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0413
