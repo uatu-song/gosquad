@@ -2,22 +2,26 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (18)
+## In the ratified shots (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 510-1.2.b01.500.001 | shot 1.5 | Relationship | a fan | Korede Owolowo |
 | 510-1.2.b01.610.001 | shot 1.5 | Used | talked about |  |
 | 510-1.2.b02.300.001 | shot 2.3 | Uses ability |  | Hand to hand fighting |
+| 510-1.2.b02.330.001 | shot 2.3 | Hand-to-hand move | hits the police line | Charge, tackle or shoulder |
 | 510-1.2.b02.600.001 | shot 2.3 | Acts | attack the police line |  |
 | 510-1.2.b02.800.001 | shot 2.3 | Theme | the shot holds on it | Institutions fail the people they serve |
 | 510-1.2.b02.800.002 | shot 2.3 | Theme | fight | Fear response: fight, flight or freeze as fuel |
 | 510-1.2.b02.300.002 | shot 2.4 | Uses ability | drops from far too high | Ben's super-jump (by Ahdia and FAERIS) |
+| 510-1.2.b02.320.001 | shot 2.4 | Parkour move | drops from far too high | Drop |
 | 510-1.2.b02.800.003 | shot 2.4 | Theme | the drop from far too high | Secrets and their cost |
 | 510-1.2.b02.300.003 | shot 2.5 | Uses ability | arrives at a speed nobody runs | Leah's speed charge (by Ahdia and FAERIS) |
+| 510-1.2.b02.320.002 | shot 2.5 | Parkour move | arrives at a speed nobody runs | Sprint or running line |
 | 510-1.2.b02.600.002 | shot 2.5 | Acts | battle cry |  |
 | 510-1.2.b02.800.004 | shot 2.5 | Theme | the speed nobody runs | Secrets and their cost |
 | 510-1.2.b02.300.004 | shot 2.6 | Uses ability | one kick, perfect form | Hand to hand fighting |
+| 510-1.2.b02.330.002 | shot 2.6 | Hand-to-hand move | One kick, perfect form | Kick |
 | 510-1.2.b02.800.005 | shot 2.6 | Theme | the kick | Secrets and their cost |
 | 510-1.2.b02.600.003 | shot 2.7 | Acts | move before the words finish |  |
 | 510-1.2.b02.600.004 | shot 2.9 | Acts | leave, no speech and no pose |  |
@@ -37,15 +41,15 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.006 | B-0063 | Ruled | Kain doesn't know in Book 2 that the people he goes after are the Go Squad. | Harding Kain |
 | 510-1.2.r00.900.007 | B-0064 | Ruled | The squad meets at Ahdia's penthouse. There is no safe house. | Ahdia Bacchus, Ahdia's penthouse |
 | 510-1.2.r00.900.008 | B-0067 | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r01.900.009 | B-0071 | Ruled | Book 2 opens on the people of Caledonia and the protest march. The Go Squad do not appear until the police start assaulting the protesters; then we see the squad in action and how they operate. | Caledonia, The marchers |
-| 510-1.2.r02.900.010 | B-0073 | Ruled | The Go Squad's first act in Book 2 is beating up the police who are assaulting protesters. The shock is deliberate: they are anti-establishment vigilantes. | The marchers |
+| 510-1.2.r01.900.009 | B-0071 | Ruled | Book 2 opens on the people of Caledonia and the protest march. The Go Squad do not appear until the police start assaulting the protesters; then we see the squad in action and how they operate. | Caledonia, THE POLICE, everything, The marchers |
+| 510-1.2.r02.900.010 | B-0073 | Ruled | The Go Squad's first act in Book 2 is beating up the police who are assaulting protesters. The shock is deliberate: they are anti-establishment vigilantes. | THE POLICE, everything, The marchers |
 | 510-1.2.r00.900.011 | B-0076 | Ruled | Thematic spine: what makes for good leadership, alongside grief and what it makes people do (withdraw, overcompensate, and the other responses the squad members show). | Grief and how to carry it, What makes for good leadership |
 | 510-1.2.r00.900.012 | B-0082, changed in part by B-0209 | Ruled | Move 2 (c4, the c-pawn) is the march, with Victor in it as a civilian. He is not centered and not identified as Go Squad; he is described only as the community center director (or whatever his day role is) taking part in the protest. | Victor Hernandez, The community center, Old Caledonia, The march |
 | 510-1.2.r01.900.013 | B-0089 | Ruled | Chapter 1 is told from Korede's perspective. He is a fan of the Go Squad with no idea who they are (background only). It opens with him psyching himself up in the mirror, trying not to be scared about the march. | Korede Owolowo, The march, The bathroom mirror |
-| 510-1.2.r01.900.014 | B-0091 | Ruled | Chapter 1 ends with the Go Squad appearing at Korede's most dire moment: alone, attacked and nearly killed by police in riot gear. | Korede Owolowo, The riot police at the march |
+| 510-1.2.r01.900.014 | B-0091 | Ruled | Chapter 1 ends with the Go Squad appearing at Korede's most dire moment: alone, attacked and nearly killed by police in riot gear. | THE POLICE, everything, Korede Owolowo, The riot police at the march |
 | 510-1.2.r01.900.015 | B-0096 | Ruled | On the march Korede walks alongside Victor, who talks with him. Korede says things about the Go Squad; Victor acts as if he has no idea what he is talking about. | Victor Hernandez, Korede Owolowo, The march |
 | 510-1.2.r02.900.016 | B-0102 | Ruled | Chapter 2 opens with the answer, "no better time" (the squad's battle cry from Book 1), then goes straight into the team's coordination and powers in use: the myth coming to life in front of Korede's eyes. | "No better place, no better time", Korede Owolowo |
-| 510-1.2.r02.900.017 | B-0103 | Ruled | Chapter 2 ends with the squad's work done and the squad leaving; the protesters are able to escape detainment by the police in riot gear. | The marchers, The riot police at the march |
+| 510-1.2.r02.900.017 | B-0103 | Ruled | Chapter 2 ends with the squad's work done and the squad leaving; the protesters are able to escape detainment by the police in riot gear. | THE POLICE, everything, The marchers, The riot police at the march |
 | 510-1.2.r01.900.018 | B-0104 | Ruled | Chapters 1 and 2 as Joe laid them out (Korede and the march; the squad in action) together count as move 1 of Book 2's game. One move can span more than one chapter. | Korede Owolowo, The march |
 | 510-1.2.r00.900.019 | B-0107, series | Ruled | Korede is a developing character, not the main one. He will eventually join the squad, but not in Book 2 and not in the book after it. | Korede Owolowo |
 | 510-1.2.r00.900.020 | B-0108, series | Ruled | Korede discovers who the Go Squad are, at least who Tess is, when his sister Leta dies in Book 3. That is as far as his move toward the team goes in that book. In Book 2 he does not know. | Korede Owolowo, Tess Whitford, Leta Owolowo |
@@ -74,7 +78,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.043 | B-0228 | Ruled | Nobody watching notices the palm button being pressed. From outside, the squad simply look like they have powers. The button is mechanism, not a visible beat. | Ahdia caused the squad's "powers", The battlesuit palm button |
 | 510-1.2.r00.900.044 | B-0229 | Ruled | Super strength is not part of the squad's act in Book 2; in particular, no hand closing on and crushing a gun barrel. Victor's power is shown another way (Book 1 21:179 has him call it momentum based). | Ahdia caused the squad's "powers", Victor Hernandez |
 | 510-1.2.r02.900.045 | B-0230 | Ruled | Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103). | Korede Owolowo, The marchers, Korede's phone and stream, The million views |
-| 510-1.2.r02.900.046 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | "No better place, no better time", The kettle and the pile, The million views |
+| 510-1.2.r02.900.046 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | "No better place, no better time", THE POLICE, everything, The kettle and the pile, The million views |
 | 510-1.2.r04.900.047 | B-0240 | Ruled | The phrase 'ingenue of an illusionist troupe' (Ahdia's new life with the squad) is to be used as a line of dialogue in the chapter 4 scene. | Ahdia Bacchus |
 | 510-1.2.r00.900.048 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
 | 510-1.2.r00.900.049 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |

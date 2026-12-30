@@ -12,4 +12,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 360-P1.2.r00.900.001 | B-0231 | Ruled | The riot police at the march are not issued guns. No firearms in the kettle scenes (chapters 1 and 2); riot gear only: shields, batons, and the like. | Caledonia Police (CCPD), The riot police at the march, The march, The kettle and the pile |
+| 360-P1.2.r00.900.001 | B-0231 | Ruled | The riot police at the march are not issued guns. No firearms in the kettle scenes (chapters 1 and 2); riot gear only: shields, batons, and the like. | Caledonia Police (CCPD), THE POLICE, everything, The riot police at the march, The march, The kettle and the pile |

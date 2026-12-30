@@ -21,7 +21,10 @@ for l in open('register_b2.txt'):
         extra[a[0][1:]]=a[4].split('/');continue
     if a[0] in reg:bad.append('key already in Book 1: '+a[0]);continue
     reg[a[0]]=dict(shelf=int(a[1]),name=a[2],old=a[3],al=[x for x in a[4].split('/') if x]);new.append(a[0])
-pat={k:re.compile(r"(?<![\w-])(?:"+'|'.join(alt(x) for x in v['al']+extra.get(k,[]))+r")(?!\w)") for k,v in reg.items() if v['al'] or k in extra}
+EX={'c_police':['riotpolice','puller','riotshields','riotbatons','webb','ball'],'c_patrol':['riotpolice','puller','webb'],'c_clones':['kainclones']}
+CLS=[(k,m+EX.get(k,[])) for k,m in CLS]
+NOMATCH={k for k,_ in CLS}-{'c_police','c_triomf','c_brute','c_tank','c_swat'}
+pat={k:re.compile(r"(?<![\w-])(?:"+'|'.join(alt(x) for x in v['al']+extra.get(k,[]))+r")(?!\w)") for k,v in reg.items() if (v['al'] or k in extra) and k not in NOMATCH}
 by={c:k for k,v in reg.items() for c in v['old'].split()}
 PS=dict(CHR=100,LOC=410,ORG=530,ITM=350,MEC=730,SEC=720,THR=710,THM=810,EVT=910,TL=910)
 import yaml
@@ -57,15 +60,22 @@ for l in open('tags/b2_beats.txt'):
         for k in ks:
             if k not in reg:bad.append(f'{n} key {k}');continue
             rows.append(((0,ch,sh),f'b{ch:02d}',f'shot {n}',k,CON[m[2]],m[3] or '',[x for x in ks if x!=k]))
-want=set()
+want=set();ST={}
 sec=None
 for l in open('../../5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md'):
     m=re.match(r'## Chapter (\d+)',l)
     if l.startswith('## '):sec=m and m[1]
     m=re.match(r'(\d+)\. ',l)
-    if sec and m:want.add(f'{sec}.{m[1]}')
+    if sec and m:want.add(f'{sec}.{m[1]}');ST[int(sec),int(m[1])]=norm(l)
 for n in sorted(want-seen):bad.append(f'shot {n} is in the beats file and not coded')
 for n in sorted(seen-want):bad.append(f'shot {n} is coded and not in the beats file')
+# humor, devices, point of view, action in the shots (tags/craft_b2/)
+for ch in sorted({c for c,_ in ST}):
+    f=f'tags/craft_b2/{ch}'
+    if not os.path.exists(f):bad.append(f'chapter {ch} has no craft file');continue
+    who=lambda a,b:list(dict.fromkeys(r[3] for r in rows if r[0][1]==ch and a<=r[0][2]<=b and CN[r[4]] in(CN[CON['act']],CN[CON['able']],CN[CON['say']],CN[CON['body']]) and reg[r[3]]['shelf'] in(100,190,195,510)))
+    cr,_=craft.read(f,reg,lambda n:ST[ch,n],[s for c,s in ST if c==ch],bad,f'b{ch:02d}',who)
+    rows+=[((0,ch,n),f'b{ch:02d}',f'shot {ch}.{n}',k,co,t,list(w)) for n,k,co,t,w in cr]
 # rulings
 J=lambda f:[json.loads(l) for l in open('../'+f+'.jsonl') if l.strip()]
 cat=collections.defaultdict(list);own=[]
@@ -105,6 +115,12 @@ for i,(id,ch,scope,v,ks,am) in enumerate(rul):
     ks=list(dict.fromkeys(ks))
     if not ks:nothing.append((id,v))
     for k in ks:rows.append(((1,i),f'r{ch:02d}',id+('' if scope=='Book 2' else ', series')+(f', changed in part by {am}' if am else ''),k,900,v,[x for x in ks if x!=k]))
+for k,mem in CLS:
+    mem={m for m in mem if '@' not in m};at={}   # a chapter range is Book 1 only
+    for r in rows:
+        if r[3] in mem:at.setdefault(r[0],(r,[]))[1].append(r[3])
+    have={r[0] for r in rows if r[3]==k and r[4]==900}
+    rows+=[(o,r[1],r[2],k,900 if o[0] else 120,r[5] if o[0] else '',list(dict.fromkeys(m))) for o,(r,m) in at.items() if o not in have]
 rows.sort(key=lambda r:(r[0],r[4]))
 pn=collections.Counter()
 for r in rows:
@@ -126,7 +142,7 @@ for k in S:
         g=[o for o in per[k] if sel(o[1])]
         if g:t+=[f'## {nm} ({len(g)})','','| Code | Source | Concept | What | With |','|---|---|---|---|---|']+[f"| {o[0]} | {o[2]} | {CN[o[1]]} | {o[3].replace('|','/')} | {o[4]} |" for o in g]+['']
     open(f"{O}/things/{code(k)}_"+re.sub(r'[^A-Za-z0-9]+','_',reg[k]['name']).strip('_')[:50]+'.md','w').write('\n'.join(t))
-t=['# Book 2 so far: beats and rulings, NOT finished pages','',f'- Shots coded: {nb}, in chapters '+', '.join(sorted({n.split(".")[0] for n in seen}))+'.',f'- Rulings coded: {len(rul)} in force ({sum(x[2]=="Book 2" for x in rul)} for Book 2, {sum(x[2]!="Book 2" for x in rul)} for the series). {len(gone)} replaced rulings are left out of the counts and listed at the end.',f'- Not here: {other} rulings filed under another book.','- Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.','- P numbers are provisional. Real numbers follow the order things appear on the finished pages.','- Theme tags are readings, not rulings.','']
+t=['# Book 2 so far: beats and rulings, NOT finished pages','',f'- Shots coded: {nb}, in chapters '+', '.join(sorted({n.split(".")[0] for n in seen}))+'.',f'- Rulings coded: {len(rul)} in force ({sum(x[2]=="Book 2" for x in rul)} for Book 2, {sum(x[2]!="Book 2" for x in rul)} for the series). {len(gone)} replaced rulings are left out of the counts and listed at the end.',f'- Not here: {other} rulings filed under another book.','- Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.','- P numbers are provisional. Real numbers follow the order things appear on the finished pages.','- Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.','']
 cur=None
 for k in S:
     if reg[k]['shelf']!=cur:

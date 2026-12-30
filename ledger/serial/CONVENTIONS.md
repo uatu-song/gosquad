@@ -93,6 +93,22 @@ occurrence is coded, so a count is a lookup.
 | 850 | Holds the point of view (one row per unbroken stretch) |
 | 860 | Makes a joke |
 
+## Humor, devices, point of view, action (added 2026-12-30, on Joe's list)
+
+- **Humor (820).** Each joke is one row with its exact words, and every joke is in "All jokes" (820-1). A joke can be more than one type, so the types add up to more than the total. The teller gets concept 860. When the narration is the one joking, the teller is "The narration, as a joke teller".
+- **Literary devices (830).** One row each time, with the exact words. "Forty-seven" is found by machine. Sentence rhythm, fragments, sentence length and ordinary description are not counted. Real people, brands and films are on shelf 740 as before.
+- **Point of view (840).** Every paragraph of prose belongs to exactly one stretch, and the build fails if one is missing. The person gets concept 850, one row per unbroken stretch. "Narrator outside any one person" is used where the page is in nobody's head, or passes between people too fast to split. This follows the page paragraph by paragraph, so it shows short switches that `codex/CHAPTER_INDEX.yaml` (one or two names per chapter) does not.
+- **Action scenes (850).** One number per scene, plus a row under its kind. A scene that runs over a break or a chapter end is one scene with two stretches. Action played back on a screen is listed and not counted as new. Who is in it comes from the rows inside its lines.
+- **Parkour and freerunning moves (630) and hand-to-hand moves (640).** One row per move, plus one in the shelf's "All moves". A sentence with three moves gives three rows. A fight told in summary ("disabling anyone he could get to") gives one.
+- **Krav Maga (620).** Only the place that names it. No page says a given move is Krav Maga. Four moves that look like it (close defense against a gun) are under "Reads as Krav Maga", which is Claude's reading.
+- **Enemy classes, police and TRIOMF (180).** The members of each are listed in `classes.txt`. One row for each paragraph where any member is coded, so a paragraph with six guards counts once. "Named" is the paragraphs that use the class's own words. A class can sit inside another: the Tanks are inside the police. "Regular police officers" are individual officers and groups; "THE POLICE, everything" adds Whitford, the department, SWAT, the dogs, the helicopter, their gear and the Tanks. "TRIOMF, everything" is TRIOMF plus the people, places and gear Kain runs, which is Claude's grouping; the TRIOMF entry on shelf 530 is the company itself.
+- "Brute" is never used in Book 1. It has a place in `classes.txt` and shows a zero.
+- Which type a joke is, what counts as a device, and where a scene starts and stops are readings. The words and the line are checked by machine.
+
+Method: one full read of all 31 files for these, a second pass over the lines with nothing tagged, pattern sweeps (similes, questions in narration, about 45 action verbs, police words), then a check of about 55 story threads, organizations and powers in both directions (lines that mention it and were not coded; lines coded that don't support it), then random pages read against their codes.
+
+Files: `tags/craft/` (Book 1), `tags/craft_b2/` (Book 2 shots), `register_craft.txt`, `classes.txt`, `craft.py`. To add a new kind of thing, add a shelf row above, a line in the register and the tags, and rebuild.
+
 ## Book 2 while it is being rebuilt
 
 There are no finished pages, so nothing in Book 2 is a page count. `build_b2.py` numbers two other kinds of source, kept apart from pages in the code itself:

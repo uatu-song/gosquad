@@ -1,0 +1,20 @@
+# 180-4 TRIOMF and what Kain runs through it, everything: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## Rulings (12)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 180-4.2.r00.900.001 | B-0183 | Ruled | The Kains seen in public are avatar clones. The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain: Kain-prime, the source. | Kain's copies |
+| 180-4.2.r00.900.002 | B-0184 | Ruled | Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon. | Kain's copies |
+| 180-4.2.r00.900.003 | B-0217 | Ruled | Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating. | Kain's copies |
+| 180-4.2.r00.900.004 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain's copies |
+| 180-4.2.r00.900.005 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain's copies |
+| 180-4.2.r00.900.006 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain's copies |
+| 180-4.2.r00.900.007 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, Ahdia Bacchus, TRIOMF, Bellatrix, The mini sun |
+| 180-4.2.r00.900.008 | OG-0010, series | Ruled | Funds the mini-sun behind the Book 4 rift. | TRIOMF |
+| 180-4.2.r00.900.009 | LC-0018, series | Ruled | The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun. | The mini sun, TRIOMF, Bellatrix |
+| 180-4.2.r00.900.010 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain's copies |
+| 180-4.2.r00.900.011 | K-0496 | Ruled | TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15. | Kain's copies |
+| 180-4.2.r00.900.012 | K-0497 | Ruled | PUBLIC: does-not-know. Punch #15. | Kain's copies |

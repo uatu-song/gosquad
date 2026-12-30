@@ -22,9 +22,9 @@ Beats and rulings, not finished pages.
 | 195-8.2.r00.900.014 | CF-0773, series | Ruled | Parenthood marked him too, differently from Bellatrix. | Faraz Bacchus |
 | 195-8.2.r00.900.015 | MC-0017, series | Ruled | Bellatrix will not go back earlier than the recall, or the children would not be hers. | Time travel and timeline erasure |
 | 195-8.2.r00.900.016 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Harding Kain |
-| 195-8.2.r00.900.017 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, Ahdia Bacchus, TRIOMF, The mini sun |
+| 195-8.2.r00.900.017 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, Ahdia Bacchus, TRIOMF, TRIOMF and what Kain runs through it, everything, The mini sun |
 | 195-8.2.r00.900.018 | OG-0015, series | Ruled | Bellatrix wants the conditions for a Conclave to emerge on Earth. | The Conclave |
-| 195-8.2.r00.900.019 | LC-0018, series | Ruled | The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun. | The mini sun, TRIOMF |
+| 195-8.2.r00.900.019 | LC-0018, series | Ruled | The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun. | The mini sun, TRIOMF, TRIOMF and what Kain runs through it, everything |
 | 195-8.2.r00.900.020 | PW-0007, series | Ruled | Will not go back earlier than the recall. | Time travel and timeline erasure |
 | 195-8.2.r00.900.021 | PW-0008, series | Ruled | Can take a new human avatar (Geneva). | Human avatars of the superior beings, Geneva Windrow |
 | 195-8.2.r00.900.022 | RL-0203, series | Ruled | Her mother, which Diana does not know. | Diana (Ahdia Prime) |

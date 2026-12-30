@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (27)
+## In the ratified shots (29)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.b01.600.001 | shot 1.1 | Acts | talks himself up | The bathroom mirror |
 | 100-P1.2.b01.800.001 | shot 1.1 | Theme | trying not to be scared | Fear response: fight, flight or freeze as fuel |
 | 100-P1.2.b01.800.002 | shot 1.1 | Theme | talking himself up and it isn't working | Avoidance vs action |
+| 100-P1.2.b01.850.001 | shot 1.1 | Holds point of view | lines 1 to 11; "Korede, close" |  |
 | 100-P1.2.b01.600.002 | shot 1.2 | Acts | bargains about not going |  |
 | 100-P1.2.b01.800.003 | shot 1.2 | Theme | "It isn't his problem" | Avoidance vs action |
 | 100-P1.2.b01.500.001 | shot 1.3 | Relationship | sister and brother | Leta Owolowo |
@@ -29,6 +30,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.b01.800.007 | shot 1.11 | Theme | a hand pulls him out | Hope and what sustains it |
 | 100-P1.2.b02.600.005 | shot 2.1 | Acts | looks up from the ground |  |
 | 100-P1.2.b02.800.008 | shot 2.1 | Theme | he looks up | Hope and what sustains it |
+| 100-P1.2.b02.850.002 | shot 2.1 | Holds point of view | lines 1 to 10; "Seen from Korede" |  |
 | 100-P1.2.b02.600.006 | shot 2.2 | Acts | watches |  |
 | 100-P1.2.b02.610.002 | shot 2.10 | Used | checks his stream | Korede's phone and stream |
 | 100-P1.2.b02.800.009 | shot 2.10 | Theme | a million views | Hope and what sustains it |
@@ -41,10 +43,10 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r00.900.001 | B-0058 | Ruled | Korede is not a member of the Go Squad in Book 2, and appears only where the plot needs him. | The Go Squad |
 | 100-P1.2.r01.900.002 | B-0089 | Ruled | Chapter 1 is told from Korede's perspective. He is a fan of the Go Squad with no idea who they are (background only). It opens with him psyching himself up in the mirror, trying not to be scared about the march. | The Go Squad, The march, The bathroom mirror |
 | 100-P1.2.r01.900.003 | B-0090 | Ruled | Chapter 1 is a vignette: a youth (Korede) forced to act for justice and rights, terrified, who should not even be in that position. |  |
-| 100-P1.2.r01.900.004 | B-0091 | Ruled | Chapter 1 ends with the Go Squad appearing at Korede's most dire moment: alone, attacked and nearly killed by police in riot gear. | The Go Squad, The riot police at the march |
+| 100-P1.2.r01.900.004 | B-0091 | Ruled | Chapter 1 ends with the Go Squad appearing at Korede's most dire moment: alone, attacked and nearly killed by police in riot gear. | The Go Squad, THE POLICE, everything, The riot police at the march |
 | 100-P1.2.r01.900.005 | B-0092 | Ruled | Between the mirror and the attack, chapter 1 takes us through Korede's terror before the march: he negotiates with himself about not going (it is not his problem), then it comes out that his sister is organizing it, which is both exposition and his motivation. | The march, The bathroom mirror |
-| 100-P1.2.r01.900.006 | B-0093 | Ruled | Chapter 1 takes Korede through the actual march, hours long, from midday to evening, when the police confront them. |  |
-| 100-P1.2.r01.900.007 | B-0095 | Ruled | The police kettle the marchers. Korede ends up at the bottom of a pile of police and protesters; he can see the sky but cannot breathe (image: light at the end of a tunnel). He thinks he is about to die, and then someone saves him. | The marchers, The kettle and the pile |
+| 100-P1.2.r01.900.006 | B-0093 | Ruled | Chapter 1 takes Korede through the actual march, hours long, from midday to evening, when the police confront them. | THE POLICE, everything |
+| 100-P1.2.r01.900.007 | B-0095 | Ruled | The police kettle the marchers. Korede ends up at the bottom of a pile of police and protesters; he can see the sky but cannot breathe (image: light at the end of a tunnel). He thinks he is about to die, and then someone saves him. | THE POLICE, everything, The marchers, The kettle and the pile |
 | 100-P1.2.r01.900.008 | B-0096 | Ruled | On the march Korede walks alongside Victor, who talks with him. Korede says things about the Go Squad; Victor acts as if he has no idea what he is talking about. | Victor Hernandez, The Go Squad, The march |
 | 100-P1.2.r01.900.009 | B-0098 | Ruled | Korede talks one way on camera and a different way to Victor. | Victor Hernandez |
 | 100-P1.2.r01.900.010 | B-0099 | Ruled | The mirror is in the bathroom. When Korede comes out, Leta is waiting for him (ready to go, little brother), and the chapter cuts to the march. [reading of a voice-typed message] | Leta Owolowo, The march, The bathroom mirror |

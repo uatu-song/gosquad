@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Beats and rulings, not finished pages.
 | 100-20.2.b01.500.001 | shot 1.6 | Relationship |  | Korede Owolowo |
 | 100-20.2.b01.600.001 | shot 1.6 | Acts | walks beside him |  |
 | 100-20.2.b01.800.001 | shot 1.6 | Theme | acts like he has no idea what the kid means | Secrets and their cost |
+| 100-20.2.b01.860.001 | shot 1.6 | Makes a joke | acts like he has no idea what the kid means | Comic irony |
 
 ## Rulings (18)
 
@@ -31,6 +32,6 @@ Beats and rulings, not finished pages.
 | 100-20.2.r00.900.013 | B-0173 | Ruled | In a nutshell: Leah treats it as casual sex; Victor wants more. | Leah Turner |
 | 100-20.2.r00.900.014 | B-0189 | Ruled | Move 21, Eidolon's bait: Victor saves Leah by going through citizens. It is a cost the community director pays to prove to Leah that they won't lose each other. It eats him up afterwards and can follow him into Book 3. | Leah Turner, Eidolon |
 | 100-20.2.r00.900.015 | B-0205 | Ruled | Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover. | Ruth Carter, The Go Squad, Leah Turner, Leta Owolowo |
-| 100-20.2.r00.900.016 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Leah Turner, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, Leta Owolowo, Officer Webb |
+| 100-20.2.r00.900.016 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Leah Turner, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb |
 | 100-20.2.r00.900.017 | B-0229 | Ruled | Super strength is not part of the squad's act in Book 2; in particular, no hand closing on and crushing a gun barrel. Victor's power is shown another way (Book 1 21:179 has him call it momentum based). | The Go Squad, Ahdia caused the squad's "powers" |
 | 100-20.2.r00.900.018 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |

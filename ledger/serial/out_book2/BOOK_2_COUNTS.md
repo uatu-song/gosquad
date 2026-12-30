@@ -5,7 +5,7 @@
 - Not here: 61 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - P numbers are provisional. Real numbers follow the order things appear on the finished pages.
-- Theme tags are readings, not rulings.
+- Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.
 
 
 ## 100 People, one number each, named or not (thugs, bystanders, voices)
@@ -18,7 +18,7 @@
 | 100-11 | Naima Bacchus |  | 16 |
 | 100-12 | Ahdia Bacchus | 4 | 92 |
 | 100-16 | Ben Bukowski |  | 10 |
-| 100-19 | Tess Whitford | 9 | 20 |
+| 100-19 | Tess Whitford | 10 | 20 |
 | 100-20 | Victor Hernandez | 1 | 18 |
 | 100-21 | Leah Turner |  | 17 |
 | 100-22 | Dr. Jericho |  | 29 |
@@ -34,6 +34,16 @@
 | 100-P5 | Isaiah Bennett |  | 4 |
 | 100-P6 | Officer Webb |  | 4 |
 | 100-P7 | Diana (Ahdia Prime) |  | 20 |
+
+## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
+
+| Code | Name | In shots | Rulings |
+|---|---|---|---|
+| 180-1 | THE POLICE, everything | 5 | 33 |
+| 180-4 | TRIOMF and what Kain runs through it, everything |  | 12 |
+| 180-5 | Regular police officers | 5 | 7 |
+| 180-12 | Cosmic beings |  | 36 |
+| 180-13 | Kain's copies |  | 9 |
 
 ## 190 Groups with no countable members (crowds, squads of police)
 
@@ -99,7 +109,7 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 340-2 | Firas's ski mask |  | 3 |
+| 340-1 | Firas's ski mask |  | 3 |
 
 ## 360 Props: restraints and fixtures
 
@@ -112,7 +122,7 @@
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
 | 410-1 | Caledonia | 1 | 4 |
-| 410-27 | The community center, Old Caledonia |  | 1 |
+| 410-26 | The community center, Old Caledonia |  | 1 |
 | 410-P1 | The march route, worst-off blocks to gentrified | 1 |  |
 | 410-P2 | The street where the police line closes | 1 |  |
 | 410-P3 | The rooftop gap in the flashback | 3 |  |
@@ -168,10 +178,10 @@
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
 | 610-1 | Time power |  | 4 |
-| 610-3 | Translocation (FAERIS) |  | 7 |
-| 610-8 | Ben's super-jump (by Ahdia and FAERIS) | 1 |  |
-| 610-9 | Leah's speed charge (by Ahdia and FAERIS) | 1 |  |
-| 610-11 | Tess's teleportation (by FAERIS) | 1 |  |
+| 610-3 | Tess's teleportation (by FAERIS) | 1 |  |
+| 610-4 | Translocation (FAERIS) |  | 7 |
+| 610-9 | Ben's super-jump (by Ahdia and FAERIS) | 1 |  |
+| 610-10 | Leah's speed charge (by Ahdia and FAERIS) | 1 |  |
 | 610-12 | Ruth's callouts | 1 |  |
 
 ## 620 Abilities: trained skills
@@ -181,6 +191,23 @@
 | 620-1 | Parkour and freerunning | 2 | 2 |
 | 620-4 | Hand to hand fighting | 2 |  |
 
+## 630 Abilities: parkour and freerunning moves
+
+| Code | Name | In shots | Rulings |
+|---|---|---|---|
+| 630-1 | All parkour and freerunning moves | 4 |  |
+| 630-5 | Drop | 1 |  |
+| 630-6 | Leap or jump | 2 |  |
+| 630-8 | Sprint or running line | 1 |  |
+
+## 640 Abilities: hand-to-hand moves
+
+| Code | Name | In shots | Rulings |
+|---|---|---|---|
+| 640-1 | All hand-to-hand moves | 2 |  |
+| 640-15 | Kick | 1 |  |
+| 640-20 | Charge, tackle or shoulder | 1 |  |
+
 ## 710 Story: setups and payoffs
 
 | Code | Name | In shots | Rulings |
@@ -188,9 +215,9 @@
 | 710-2 | "No better place, no better time" | 2 | 3 |
 | 710-3 | The parents' disappearance in Montana |  | 6 |
 | 710-8 | Squad rule: no guns |  | 1 |
-| 710-26 | Eighteen months to live |  | 1 |
-| 710-28 | Kain collects artifacts |  | 1 |
-| 710-32 | Tess can't repeat the teleport |  | 1 |
+| 710-27 | Eighteen months to live |  | 1 |
+| 710-30 | Kain collects artifacts |  | 1 |
+| 710-34 | Tess can't repeat the teleport |  | 1 |
 | 710-58 | Firas goes into the singularity |  | 1 |
 | 710-59 | The Seed has gone dormant |  | 2 |
 | 710-P1 | The march | 3 | 11 |
@@ -263,6 +290,50 @@
 | 810-14 | What if |  | 1 |
 | 810-P1 | Fear response: fight, flight or freeze as fuel | 7 | 4 |
 | 810-P2 | What makes for good leadership |  | 5 |
+
+## 820 Craft: humor
+
+| Code | Name | In shots | Rulings |
+|---|---|---|---|
+| 820-1 | All jokes | 4 |  |
+| 820-3 | Comic irony | 2 |  |
+| 820-4 | Banter and teasing | 2 |  |
+| 820-5 | Self-deprecating | 1 |  |
+| 820-11 | Deadpan and dry wit | 1 |  |
+
+## 830 Craft: literary devices
+
+| Code | Name | In shots | Rulings |
+|---|---|---|---|
+| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 2 |  |
+| 830-2 | Repetition, refrain and parallel structure | 3 |  |
+| 830-3 | Irony (words or situation) | 4 |  |
+| 830-5 | Metaphor | 1 |  |
+| 830-9 | Contrast (not this, that) | 3 |  |
+| 830-10 | Dramatic irony (the reader knows more than a character) | 5 |  |
+| 830-12 | Foreshadowing | 2 |  |
+| 830-15 | Callback to an earlier page | 3 |  |
+| 830-16 | Cliffhanger or closing hook | 3 |  |
+| 830-18 | Flashback or playback | 1 |  |
+| 830-20 | Symbol | 4 |  |
+
+## 840 Craft: point of view
+
+| Code | Name | In shots | Rulings |
+|---|---|---|---|
+| 840-1 | All point-of-view stretches | 3 |  |
+
+## 850 Craft: action scenes
+
+| Code | Name | In shots | Rulings |
+|---|---|---|---|
+| 850-1 | All action scenes | 3 |  |
+| 850-3 | Runs and traversals | 1 |  |
+| 850-7 | Rescues | 1 |  |
+| 850-38 | Ambushes | 1 |  |
+| 850-P1 | Scene: The police kettle the march | 1 |  |
+| 850-P2 | Scene: The squad breaks the kettle | 1 |  |
+| 850-P3 | Scene: The rooftop gap: Tess's first jump | 1 |  |
 
 ## 910 Time: the story clock
 

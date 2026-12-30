@@ -26,10 +26,10 @@ Beats and rulings, not finished pages.
 | 100-P4.2.r00.900.018 | B-0179, changed in part by B-0216 | Ruled | Move 7 = Ahdia rewinds time to try to save Geneva, spending more power than she can spare; her sidelining begins. White's c-pawn joins her pieces (queen, b-pawn, c-pawn). Placeholder. | Ahdia Bacchus |
 | 100-P4.2.r00.900.019 | AR-0817, series | Ruled | Returns as Geneva to remake the world for her children, and fails with each utopia. | Bellatrix |
 | 100-P4.2.r00.900.020 | CF-0737, series | Ruled | A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27 | Ahdia Bacchus |
-| 100-P4.2.r00.900.021 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS |
+| 100-P4.2.r00.900.021 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, THE POLICE, everything |
 | 100-P4.2.r00.900.022 | CF-0759, series | Ruled | Geneva Windrow is Bellatrix's second human avatar. | Bellatrix |
 | 100-P4.2.r00.900.023 | CF-0763, series | Ruled | The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder. | Diana (Ahdia Prime), Ahdia Bacchus |
-| 100-P4.2.r00.900.024 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS |
+| 100-P4.2.r00.900.024 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, THE POLICE, everything |
 | 100-P4.2.r00.900.025 | MC-0014, series | Ruled | Geneva's shooting is not a given. It recurs because Faraz makes it happen each time. | Constants across timelines, Faraz Bacchus |
 | 100-P4.2.r00.900.026 | PW-0008, series | Ruled | Can take a new human avatar (Geneva). | Bellatrix, Human avatars of the superior beings |
 | 100-P4.2.r00.900.027 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Ahdia Bacchus |
