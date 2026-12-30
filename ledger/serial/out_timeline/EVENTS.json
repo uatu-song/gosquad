@@ -12924,14 +12924,14 @@
 "seen": []
 },
 {
-"code": "920-P177",
+"code": "920-P178",
 "at": "T5.2110.196~2899.978",
 "how": "span",
-"title": "Ahdia brings the squad a change of clothes, and it is pajamas or something like it",
-"why": "part of the climax, by the unmasking; an idea of Joe's, held",
+"title": "Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime",
+"why": "an alternate idea of Joe's, not ratified; our Ahdia never got out of bed",
 "by": [
-"B-0530",
-"B-0531"
+"B-0532",
+"B-0533"
 ],
 "part": [],
 "seen": []
@@ -12940,10 +12940,11 @@
 "code": "920-P157",
 "at": "T5.2110.200~2899.980",
 "how": "span",
-"title": "Ruth has the Firas flashback, tells the team what it means, and orders them to unmask",
+"title": "Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath",
 "why": "near the climax, after the disbanding; no beats yet",
 "by": [
-"B-0491"
+"B-0491",
+"B-0534"
 ],
 "part": [],
 "seen": []

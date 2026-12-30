@@ -3,7 +3,7 @@
 - Ratified shots coded: 232: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 649 in force (451 for Book 2, 198 for the series). 20 replaced rulings are left out of the counts and listed at the end. 11 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 651 in force (453 for Book 2, 198 for the series). 21 replaced rulings are left out of the counts and listed at the end. 13 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -55,11 +55,11 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Looks | Wears | Body | Mind | Uses ability | Ability limit | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme | Holds point of view | Makes a joke | Makes a pop culture reference |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 3.1 | 5 | 31 | 5 | 1 |  |  |  |  |  | 1 |  | 1 |  | 3 | 2 | 2 |  |  | 3 |  | 1 |  |
-| 100-2 | Ruth Carter | debate 3 | 37 | 113 | 22 |  | 2 |  | 3 | 3 | 3 | 5 | 1 | 1 |  | 14 | 18 | 22 | 10 | 8 | 4 |  |  |  |
+| 100-2 | Ruth Carter | debate 3 | 37 | 114 | 22 |  | 2 |  | 3 | 3 | 3 | 5 | 1 | 1 |  | 14 | 18 | 22 | 10 | 8 | 4 |  |  |  |
 | 100-3 | Carl Tucker |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-10 | Faraz Bacchus |  |  | 21 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-12 | Ahdia Bacchus | 2.2 | 41 | 135 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
+| 100-12 | Ahdia Bacchus | 2.2 | 41 | 137 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 38 | 31 | 4 |  | 2 |  | 7 | 4 | 5 | 3 | 1 |  |  | 16 | 14 | 23 | 6 | 7 | 11 |  | 6 |  |
 | 100-19 | Tess Whitford | 1.11 | 69 | 82 | 7 |  | 3 |  | 7 | 4 | 8 | 13 | 3 | 8 | 1 | 17 | 40 | 44 | 13 | 11 | 25 | 1 | 6 |  |
 | 100-20 | Victor Hernandez | 1.6 | 24 | 44 | 5 |  | 3 | 1 | 2 | 2 | 2 | 1 | 1 |  | 2 | 7 | 13 | 16 | 5 | 3 | 6 |  | 3 |  |
@@ -81,7 +81,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 100-P6 | Geneva Windrow | convention 2 | 28 | 61 | 7 |  | 1 | 1 | 2 | 5 |  |  |  |  |  | 6 | 7 | 8 | 9 | 2 | 3 |  | 2 |  |
 | 100-P7 | The shooter, no face shown | hall afterward 5 | 1 | 9 |  |  |  |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |
 | 100-P8 | Officer Webb | debate 6 | 1 | 12 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| 100-P9 | Diana (Ahdia Prime) |  |  | 20 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-P9 | Diana (Ahdia Prime) |  |  | 22 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-P10 | The desk sergeant | station 2 | 1 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-P11 | The convention security lead | convention 2 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |
 | 100-P12 | Geneva's staffer | backstage scene 3 | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
@@ -173,11 +173,12 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 220-7 | HUD visor | move 18 3 | 3 | 3 | 1 |  |  |  | 3 |  |  |
 | 220-11 | Tess's armor | debate 3 | 1 |  |  |  |  |  | 1 |  |  |
 | 220-P1 | The battlesuit palm button | debate 8 | 1 | 2 | 2 |  |  |  | 1 |  |  |
-| 220-P2 | The squad's battle suits | 2.2 | 8 | 5 | 3 |  | 1 | 4 | 5 |  |  |
+| 220-P2 | The squad's battle suits | 2.2 | 8 | 4 | 3 |  | 1 | 4 | 5 |  |  |
 | 220-P3 | The suit stripes, one colour per member | 2.2 | 7 | 2 | 1 |  |  | 8 | 3 | 2 | 1 |
 | 220-P4 | The squad's original suits | move 12 2 | 4 | 1 | 3 |  |  | 4 |  |  |  |
 | 220-P5 | The squad's communicators | move 12 2 | 2 | 1 | 3 |  |  |  | 2 |  |  |
 | 220-P6 | The authorization circuitry in the CADENS battle suit | move 19 3 | 1 | 1 | 1 |  |  |  | 1 |  |  |
+| 220-P7 | The squad's tactical gear, taken off at the unmasking |  |  | 1 |  |  |  |  |  |  |  |
 
 ## 230 Tech: medical
 
@@ -285,7 +286,6 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 340-1 | Firas's ski mask |  |  | 3 |  |  |  |  |
 | 340-5 | The squad's masks | debate 2 | 4 |  |  |  | 1 | 3 |
 | 340-16 | Tess's hood | debate 3 | 3 |  |  |  | 3 |  |
-| 340-19 | Ahdia's pajamas |  |  | 1 |  |  |  |  |
 | 340-27 | Ryu's badge |  |  | 1 |  |  |  |  |
 | 340-31 | Leah's red dress | Ruth and Tess confrontation 6 | 1 |  |  |  |  | 1 |
 | 340-39 | Leah's boots with derby laces | debate 3 | 2 |  |  |  | 1 | 1 |
@@ -302,7 +302,8 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 340-P7 | Victor's tux, lent to Korede | dress-up 2 | 4 | 1 |  |  | 2 | 2 |
 | 340-P8 | Tess's heels at the ball | move 15 5a | 3 |  |  |  |  | 3 |
 | 340-P9 | Leta's jacket | move 21 1 | 1 |  |  |  | 1 |  |
-| 340-P10 | The pajamas Ahdia brings the squad |  |  | 2 |  |  |  |  |
+| 340-P10 | The clothes Ahdia would have brought the squad (replaced) |  |  | 2 |  |  |  |  |
+| 340-P11 | The t-shirts under the squad's gear |  |  | 1 |  |  |  |  |
 
 ## 350 Props: personal and household
 
@@ -440,7 +441,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Wears | Mind | Uses ability | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 1.5 | 32 | 85 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 10 | 5 | 11 |
+| 510-1 | The Go Squad | 1.5 | 32 | 87 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 10 | 5 | 11 |
 | 510-2 | Victor's non-profit | move 19 14 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |
 
 ## 520 Organizations: police, military, government
@@ -629,7 +630,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 710-P98 | The reader is made to like Geneva before the shot | backstage scene 2 | 5 |  |  |  |  |  | 3 | 1 | 1 |
 | 710-P99 | Ahdia looks like they messed up; it was a sacrifice play | rewind 9 | 2 |  |  |  |  |  | 1 | 1 |  |
 | 710-P100 | Everyone's separate investigations come together | hall afterward 7 | 4 |  | 1 |  |  |  | 3 | 1 |  |
-| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | move 12 3 | 3 | 13 |  |  |  |  | 1 | 2 |  |
+| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | move 12 3 | 3 | 14 |  |  |  |  | 1 | 2 |  |
 | 710-P102 | After death Geneva is the "what if" everyone laments | move 12 5 | 2 |  | 1 |  |  |  | 1 | 1 |  |
 | 710-P103 | Tess leaves Ruth unwatched, then gets her head right | move 13 5 | 3 |  |  |  |  | 1 | 2 |  | 1 |
 | 710-P104 | Kain saves himself and breaks Eidolon's hold on the crowd | move 15 4 | 1 |  |  |  |  |  | 1 |  |  |
@@ -703,6 +704,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 720-P34 | Earlier Ahdias stopped Geneva's death | speech and 8 | 2 |  |  |  |  |  | 2 |  |  |
 | 720-P35 | Bellatrix was Naima, Ahdia and Firas's mother |  |  |  |  |  |  |  |  |  |  |
 | 720-P36 | A clue to what Ahdia is |  |  |  |  |  |  |  |  |  |  |
+| 720-P37 | Ahdia Prime exists |  |  |  |  |  |  |  |  |  |  |
 | 720-P38 | What Tess glimpses Jericho doing at CADENS | move 20 8a | 1 |  |  |  |  | 1 | 1 |  |  |
 
 ## 730 Story: lore and world history
@@ -754,7 +756,6 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 750-P13 | The shaking hands at the window | tearing 3 | 2 |  | 1 |  | 1 |  | 1 |
 | 750-P14 | "And tell Ms. Whitford I say hello" |  |  |  | 2 |  |  |  |  |
 | 750-P15 | The Carl Tucker show opens Book 1 and can come back in Book 2 |  |  |  |  |  |  |  |  |
-| 750-P16 | Ahdia brings the squad a change of outfits, and it's pajamas |  |  |  |  |  |  |  |  |
 
 ## 810 Themes
 
@@ -1008,7 +1009,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 920-P152 | Event: Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods | move 19 14 | 1 |  |  |  | 1 |  |  |  |
 | 920-P153 | Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |  |  | 2 |  |  |  |  |  |  |
 | 920-P154 | Event: Ruth disbands the squad |  |  | 2 |  |  |  |  |  |  |
-| 920-P157 | Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask |  |  | 1 |  |  |  |  |  |  |
+| 920-P157 | Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath |  |  | 2 |  |  |  |  |  |  |
 | 920-P158 | Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |  |  | 3 |  |  |  |  |  |  |
 | 920-P159 | Event: Ruth's lowest point |  |  | 3 |  |  |  |  |  |  |
 | 920-P160 | Event: Leah arrives with Ruth, still limping |  |  | 2 |  |  |  |  |  |  |
@@ -1026,11 +1027,11 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 920-P174 | Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth | move 21 8 | 1 | 2 |  |  | 1 |  |  |  |
 | 920-P175 | Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta | move 21 10 | 1 | 1 |  |  | 1 |  |  |  |
 | 920-P176 | Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning |  |  | 2 |  |  |  |  |  |  |
-| 920-P177 | Event: Ahdia brings the squad a change of clothes, and it is pajamas or something like it |  |  | 2 |  |  |  |  |  |  |
+| 920-P178 | Event: Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime |  |  | 2 |  |  |  |  |  |  |
 
 ## In Book 1 and not in Book 2 so far
 
-1004 of the 1216 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
+1005 of the 1216 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
 
 | Shelf | Things in Book 1 not here yet |
 |---|---|
@@ -1050,7 +1051,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 314 Props, weapons: grenades and smoke | 3 |
 | 320 Props: artifacts | 7 |
 | 330 Props: phones, drives, documents | 28 |
-| 340 Props: clothing and worn items | 38 |
+| 340 Props: clothing and worn items | 39 |
 | 350 Props: personal and household | 121 |
 | 360 Props: restraints and fixtures | 22 |
 | 410 Places: city and public | 46 |
@@ -1140,6 +1141,7 @@ About method, tone or the book as a whole.
 - B-0410: Offered as a maybe: the cop who got reamed out for leaking info goes into the shop to harass Leah and brings a few friends; Webb is one of them. The cop talking to her says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and she can't help but react angrily at the cop who killed Bennett. It triggers Leah; they retaliate (the arrest). So Webb is back in the scene, but as one of the group, with no personal history with Leah. (replaced by B-0443)
 - B-0489: It all connects: right before the squad unmask, she (read as Tess, whose final act this is) motivates the team to come together, maybe while they are surrounded by a vicious mob. She brings everyone together. (replaced by B-0490)
 - B-0508: Leta and Korede also become infected by Eidolon and turn on Tess. Which move is not placed. This brings Korede back into Book 2 after the ball (changes B-0412 to that extent). (replaced by B-0525)
+- B-0531: The funny part: Ahdia says something like 'I have costumes for you' or 'I have a change of outfits for you'. SETUP: in Book 1 she brought them the battle suits, so they (and the reader) expect suits again. PAYOFF: what she has actually brought is pajamas or something like it. Wording is Joe's 'or something'; not written as a line yet. (replaced by B-0534)
 - AR-0819: He is Faraz; revealed late in the arc. (replaced by B-0266)
 - CF-0751: Dr. Raz Jericho is Faraz, the father. Revealed late in the series. (replaced by B-0266)
 - CF-0752: Faraz returns as Dr. Raz Jericho. (replaced by B-0266)

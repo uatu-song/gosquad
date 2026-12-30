@@ -289,6 +289,7 @@
 220	P4	origsuits		The squad's original suits
 220	P5	squadcomms		The squad's communicators
 220	P6	suitauth		The authorization circuitry in the CADENS battle suit
+220	P7	tacgear		The squad's tactical gear, taken off at the unmasking
 230	1	medgloves		Ruth's medical gloves
 230	2	scissors		Ruth's scissors
 230	3	tweezers		Ruth's tweezers and bowl
@@ -544,7 +545,8 @@
 340	P7	victortux		Victor's tux, lent to Korede
 340	P8	ballheels		Tess's heels at the ball
 340	P9	letajacket		Leta's jacket
-340	P10	changeclothes		The pajamas Ahdia brings the squad
+340	P10	changeclothes		The clothes Ahdia would have brought the squad (replaced)
+340	P11	tshirts		The t-shirts under the squad's gear
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
@@ -2058,7 +2060,7 @@
 920	P154	r_disbands		Event: Ruth disbands the squad
 920	P155	r_eidolontakesruth		Event: Eidolon targets Ruth inside CADENS, and Ruth panics
 920	P156	r_vbattacked		Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them
-920	P157	r_unmasks		Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask
+920	P157	r_unmasks		Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath
 920	P158	r_injectsleah		Event: Ruth takes CR-7 for herself in a panic and injects Leah instead
 920	P159	r_lowest		Event: Ruth's lowest point
 920	P160	r_leahback		Event: Leah arrives with Ruth, still limping
@@ -2079,3 +2081,4 @@
 920	P175	b_tesssaves		Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta
 920	P176	r_enemysplit		Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning
 920	P177	r_outfits		Event: Ahdia brings the squad a change of clothes, and it is pajamas or something like it
+920	P178	r_primehelps		Event: Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime

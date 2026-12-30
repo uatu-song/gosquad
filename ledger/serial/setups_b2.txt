@@ -262,7 +262,7 @@ J B-0207 "which brings her appearance back in the book some weight that's needed
 S* W:9 she goes down among the legs
 R M17:4 nobody there to pick up
 P* B-0207 a hail-Mary diversion from defeat
-N Moves 25 and 26, no beat.
+N Moves 25 and 26, no beat. Joe's alternate idea is that the Ahdia who helps at the climax is Prime, and ours never got out of bed (B-0532); what that does to this is not ruled.
 = kaindecoy
 J B-0217 "we can actually withhold this detail until book 3. For book 2, kain is just suddenly escalating"
 J B-0147 "it turned out to be a decoy that melts into a puddle when taken to the island"
@@ -689,8 +689,11 @@ P* T-0609@later Earlier Ahdias stopped it
 N Where the reader learns it is not set.
 = ahdiaprime|720|Ahdia Prime exists
 J LOG "book 3 ends with Ahdia Prime revealing herself as something/someone that exists"
+J? B-0532 "everyone just assumes naturally that Audia finally got out of bed, which she never did"
+J? B-0533 "They just see the work that she does. And Go squad think they know what they're looking at"
+S*? B-0533 work the squad credit to Ahdia
 P* B-0022@3 knocked down by herself, Ahdia Prime
-N Nothing in the Book 2 beats plants it.
+N Joe offered Prime's unseen help at the climax as an alternate idea, not ratified. If it does not hold, nothing is planted for Prime in Book 2.
 = bellanaima|720|Bellatrix was Naima, Ahdia and Firas's mother
 J LOG "what Bellatrix does not reveal is that she was once Naima, too, Diana's mother"
 A LOG "ok. we'll go with that"
@@ -779,12 +782,3 @@ S* B-0529 the secret identity is what saves them at 24
 P* B-0529 it is exactly what Ruth asks them to give up at the unmasking
 P B-0491 Then she tells them what to do: unmask
 N Joe asked whether the enemy simply can't see the win; the identity as the reason, and the pairing with the unmasking, were worded by Claude. No new drone power. Neither moment has a beat.
-= outfitjoke|750|Ahdia brings the squad a change of outfits, and it's pajamas
-J B-0531 "because it happened last book, it's like she brought them the battle suits, but actually she brought them like pajamas or something"
-J? B-0530 "bring them different clothes to wear"
-S* B-0531 in Book 1 she brought them the battle suits
-S 1:30:193 There was a duffel bag on the floor at her feet, packed and zipped
-R 1:30:325 the same suits that had come off them after downtown
-S 1:30:181 hopping around rooftops in our pajamas in the middle of the night
-P* B-0531 what she has actually brought is pajamas or something like it
-N Which move carries it, the line itself and what the clothes are, are not set. The page never says what is in the duffel bag; the squad is next seen in the suits.

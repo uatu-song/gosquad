@@ -35,7 +35,6 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same number
 | ITM-AHDIA-HUD-VISOR | 220-7 | HUD visor |
 | ITM-AHDIA-PENTHOUSE | 420-2 | Ahdia's penthouse |
 | ITM-AHDIA-PHONE | 330-3 | Ahdia's phone |
-| ITM-AHDIA-PLANK-AND-PAJAMAS | 340-19 | Ahdia's pajamas |
 | ITM-CR-7 | 230-4 | CR-7 |
 | ITM-DAGGER | 350-134 | The dagger on Firas's filing cabinet |
 | ITM-FAERIS-DRONE | 210-1 | FAERIS drone (the unit that tracks Ahdia) |

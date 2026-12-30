@@ -1865,13 +1865,13 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: move 29; no beats yet
 - Rulings: B-0506, B-0507
 
-**T5.2110.196~2899.978** Ahdia brings the squad a change of clothes, and it is pajamas or something like it (920-P177; somewhere between)
-- Placed by: part of the climax, by the unmasking; an idea of Joe's, held
-- Rulings: B-0530, B-0531
+**T5.2110.196~2899.978** Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime (920-P178; somewhere between)
+- Placed by: an alternate idea of Joe's, not ratified; our Ahdia never got out of bed
+- Rulings: B-0532, B-0533
 
-**T5.2110.200~2899.980** Ruth has the Firas flashback, tells the team what it means, and orders them to unmask (920-P157; somewhere between)
+**T5.2110.200~2899.980** Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath (920-P157; somewhere between)
 - Placed by: near the climax, after the disbanding; no beats yet
-- Rulings: B-0491
+- Rulings: B-0491, B-0534
 
 **T5.2110.205~2899.985** Leta steps in front of the people turning on Ruth, and they back off (920-P171; somewhere between)
 - Placed by: moves 33 and 34, after the unmasking and Eidolon's pivot; no beats yet

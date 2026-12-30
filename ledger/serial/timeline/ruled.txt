@@ -46,8 +46,8 @@ e r_lowest T5.2110.110~2899.920 span | Ruth's lowest point | move 22; what happe
  b B-0500 B-0504 B-0505
 e r_disbands T5.2110.120~2899.930 span | Ruth disbands the squad | move 24, moved there from 22; no beats yet
  b B-0205 B-0505
-e r_unmasks T5.2110.200~2899.980 span | Ruth has the Firas flashback, tells the team what it means, and orders them to unmask | near the climax, after the disbanding; no beats yet
- b B-0491
+e r_unmasks T5.2110.200~2899.980 span | Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath | near the climax, after the disbanding; no beats yet
+ b B-0491 B-0534
 e r_injectsleah T5.2110.190~2899.970 span | Ruth takes CR-7 for herself in a panic and injects Leah instead | before the unmasking; which move is not placed
  b B-0501 B-0502 B-0504
 e r_leahback T5.2110.195~2899.975 span | Leah arrives with Ruth, still limping | move 29; no beats yet
@@ -60,5 +60,5 @@ e r_letastepsin T5.2110.205~2899.985 span | Leta steps in front of the people tu
  b B-0219 B-0526
 e r_enemysplit T5.2110.121~2899.931 span | The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning | move 24; the reason for stepping in is Joe's favorite of three, held; no beats yet
  b B-0528 B-0529
-e r_outfits T5.2110.196~2899.978 span | Ahdia brings the squad a change of clothes, and it is pajamas or something like it | part of the climax, by the unmasking; an idea of Joe's, held
- b B-0530 B-0531
+e r_primehelps T5.2110.196~2899.978 span | Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime | an alternate idea of Joe's, not ratified; our Ahdia never got out of bed
+ b B-0532 B-0533

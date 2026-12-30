@@ -323,4 +323,6 @@ marchavenue|410|The avenue the march takes||
 fallenmarcher|100|The marcher who goes down in the crush||
 marchsigns|350|The marchers' signs||
 letajacket|340|Leta's jacket||
-changeclothes|340|The pajamas Ahdia brings the squad||pajamas/different clothes/change of outfits
+changeclothes|340|The clothes Ahdia would have brought the squad (replaced)||different clothes/change of clothes
+tshirts|340|The t-shirts under the squad's gear||t-shirt/shirts
+tacgear|220|The squad's tactical gear, taken off at the unmasking||tactical gear

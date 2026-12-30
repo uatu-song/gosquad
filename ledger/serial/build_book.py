@@ -154,7 +154,7 @@ def codes(r):
     return [c for f in ('code','a','b','who','secret','mec','holder') for c in re.findall(r'\b(?:CHR|LOC|ORG|ITM|MEC|SEC|THR|THM)-[A-Z0-9-]*[A-Z0-9]',str(r.get(f) or ''))]
 def match(t):
     t=norm(t);u=re.sub(r'Ahdia[- ]Prime',' ',t)
-    return [k for k,p in pat.items() if p.search(u if k=='ahdia' else '' if k=='parkstruct' and 'arena' in t.lower() else t)]   # the arena's parking structure is not Book 1's
+    return [k for k,p in pat.items() if p.search(u if k=='ahdia' else '' if k=='parkstruct' and 'arena' in t.lower() or k=='pajamas' and 'joke' in t.lower() else t)]   # the arena's parking structure is not Book 1's
 def evs(id):return [e['key'] for e in BY[id]]
 def gather(N):
     """rulings of book N. Rulings for the whole series are numbered once, with Book 2, where they were first coded."""
@@ -200,7 +200,7 @@ nothing=[];nh=0
 for i,(id,ch,scope,v,ks,am,lb) in enumerate(rul):
     ks=list(dict.fromkeys(ks))
     if not ks:nothing.append((id,v))
-    hold=', holding idea' if re.match('Holding idea|Holding \\(|Maybe \\(|Offered as a maybe|Joe thinks|Leaning',v) or re.search(r'so holding\.?$|\(holding\)',v) else ', part of it a maybe' if re.search(r'(?<![\w\'])Maybe:|Offered as (?:maybes|questions)',v) else ''
+    hold=', holding idea' if re.match('Holding idea|Alternate idea|Under the Ahdia-Prime idea|Holding \\(|Maybe \\(|Offered as a maybe|Joe thinks|Leaning',v) or re.search(r'so holding\.?$|\(holding\)',v) else ', part of it a maybe' if re.search(r'(?<![\w\'])Maybe:|Offered as (?:maybes|questions)',v) else ''
     if id=='B-0501':hold=', locked with the rest of the journey by B-0504, some details still a maybe'
     nh+=hold==', holding idea'
     for k in ks:rows.append(((1,i),f'r{ch:02d}',id+('' if scope==f'Book {N}' else ', series')+lb+(f', changed in part by {am}' if am else '')+hold,k,900,v,[x for x in ks if x!=k]))
