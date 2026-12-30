@@ -85,20 +85,6 @@ Outlined like a Curb script (Joe, B-0295): what happens and who takes which side
 11. Leah has checked her phone three times and put it face down each time. The fourth time it rings. It is Victor, from holding. He marched as a civilian and got swept up with the marchers. The argument about whether the cops were doing their jobs stops, because the cops have one of theirs. Everyone talks at once about bail. Leah is the one who goes (Joe): she goes down to the station and bails him out, not Ben.
 12. In the noise, Ahdia's door closes. Nobody sees her go.
 
-## Leah bails Victor out — scene set by Joe 2026-12-30; shots NOT laid out; place in the order and move not set
-
-- Leah goes down to the station and bails Victor out.
-- It gives the two of them the chance to show their romance in the open for the first time.
-- On file for the pair: a couple only since between the books; she treats it as casual, he wants more; her skepticism comes from how fast they could lose each other.
-
-## Move 3: Ben at the convention — holding idea from Joe 2026-12-30 ("maybe... Let's say"); shots NOT laid out
-
-- This is where the reason for the Go Squad to be at the convention goes in.
-- Ben moonlights as security. He is not there as Go Squad; he is there as a bodyguard.
-- Bourn got him the gig.
-- From there the book can move to Geneva and Bourn's interaction (Geneva's scene, move 5).
-- Board, for reference: move 3 is Ben's knight coming out; move 4 is the Bourn and CADENS pawn stepping up; move 5 is Geneva's piece.
-
 ## Chapter 4 (move 2, present day) — scene set by Joe 2026-12-29; shots NOT laid out yet
 
 Rulings B-0236 to B-0241. What is fixed:
@@ -118,6 +104,44 @@ Rulings B-0236 to B-0241. What is fixed:
 - What the move means (Joe): "She puts her life at risk and nobody takes care of it, except Ryu who has to do it in secret."
 - Eidolon does not "show up" here. Torn already (the prologue), but not yet a weapon; deployed only after Geneva is shot (Joe, 2026-12-30).
 - Kain is not a presidential candidate yet. His run begins only after Geneva is assassinated (B-0245).
+
+
+### The treatment — beats PROPOSED by Claude 2026-12-30, NOT ratified
+
+Same outline style as the debate. Joe's: the scene, Ryu's traits, the crush, the "ingenue" line, the lift exchange and its wording, her staying for the speech. Book 1 pages: CR-7 comes in autoinjectors (24:107); Ryu drums his fingers while he reads and stops at bad news (15:111, 16:103); he does equipment inventory (30:241). The rest is Claude's proposal.
+
+1. AHDIA'S ROOM. The door shuts on the noise and the jokes go off her face like a light. She sits on the floor with her back against the bed. The gas-station drink goes down beside her, full. She holds one hand in the other to keep it still.
+2. LATER. The penthouse has emptied: Leah has gone to the station, the others have gone home. A knock at the front door, three, evenly spaced. Ryu, with a lunch bag.
+3. He does not come in until she says so. In the bag, under an ice pack, a row of autoinjectors. He lays them on the counter and squares them to the edge. He is here a little early for someone who is only doing a favor.
+4. He reads her numbers off a tablet, fingers drumming on the counter. The drumming stops. He tells her what today cost, as a number, flat. He does not soften it and does not know he should.
+5. She makes a joke of it. He answers the joke as if it were a question. This is where the "ingenue of an illusionist troupe" line goes. She is funny at him and he is accurate at her, and it is the easiest either of them has been all day.
+6. The injection. He is careful in a way nobody else has been with her today. He has brought the drink she likes, the right flavor, and does not mention it. She sees it. She reaches to straighten his badge, which is always crooked, and takes her hand back before it gets there.
+7. He packs up one injector short and counts the empties twice. He has to be back before inventory, because he is the one who does inventory. Nobody says "stolen."
+8. The lift (Joe's dialogue, as typed): "Um Ahdia, can you give me a lift back to HQ?" / "No." / "Why not? That Faeris drone is CADENS property technically." / "So are you, Ryu." / "Okay, so what, too far? What about the convention center. Overseer can take me home."
+9. CONVENTION CENTER, a service corridor. They are simply there. Ryu thanks her and goes to find Overseer, checking door numbers. She should go home. Through the wall, a woman's voice on a PA and a crowd answering it. Ahdia stays to listen.
+
+### Leah bails Victor out — beats PROPOSED by Claude 2026-12-30, NOT ratified; where it sits (before or after the treatment) not set
+
+Joe's: Leah goes to the station and bails him out, not Ben; their romance shown in the open for the first time; she treats it as casual, he wants more; her skepticism is about how fast they could lose each other. The rest is Claude's proposal.
+
+1. PRECINCT, FRONT DESK. A room full of marchers' families. Leah in line, still in her derby laces, counting out bail in small bills from a tip jar's worth of singles.
+2. Victor comes out already at work: he knows the desk sergeant's name, he is sorting out rides home for three people he met in the cell. He sees her and all of it stops.
+3. He takes her coming as meaning something. She makes it an errand: she was closest. She was not closest.
+4. The question a reader has gets asked and answered in passing: nobody could just come and get him, because his name is on a sheet and a man who vanishes from holding is a man worth looking for.
+5. She wants to talk about the fight. He spent the evening locked in with the people they saved, and he heard what they said about it. He does not tell her all of it.
+6. THE STEPS OUTSIDE. Two people with no masks on. He takes her hand in the open. She lets him, for one block. Then she needs it for her keys.
+
+### Move 3 and move 4: Ben at the convention, Bourn's step — beats PROPOSED by Claude 2026-12-30, NOT ratified
+
+Joe's (holding): Ben moonlights as security, there as a bodyguard and not as Go Squad; Bourn got him the gig; this hands off to Geneva and Bourn. Board: move 3 Ben's piece comes out; move 4 the Bourn and CADENS piece steps up, and the shooter takes position unseen; move 5 Geneva. Whether this is the same night as the march is Joe's call. The rest is Claude's proposal.
+
+1. CONVENTION CENTER, SERVICE ENTRANCE. Ben in a suit that does not fit across the shoulders, earpiece, lanyard. He left the argument for a shift. He is easier here than he was in the penthouse: there is a post, and somebody has told him where to stand.
+2. The security lead treats him as a temp. Ben says yes sir, and then walks the room anyway and counts the ways in. He finds more than the plan has.
+3. Bourn is beside him before he notices her come up. She got him this job. She does not make small talk; she asks what he sees. He tells her where the room is weak. She has her own people in the building and she is asking him.
+4. He asks whether this is a Go Squad thing. She says it is a paycheck. He likes that answer more than he expected to.
+5. Ryu comes through the wrong door looking for Overseer, badge crooked. Ben has never met him and reads him as lost staff. Bourn looks at Ryu for one beat too long: he was not supposed to be here. He says he got a ride.
+6. Bourn checks the time and leaves them both. We go with her, backstage, to a door with a name on it. Hand-off to Geneva.
+7. THE HALL. At the very back, standing, hood up, Ahdia. Ben's eyes pass over that part of the room and keep going.
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
