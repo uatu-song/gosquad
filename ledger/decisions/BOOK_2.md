@@ -1638,3 +1638,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** When Leah arrives with Ruth at move 29 she should still be limping but functional enough. CR-7 is not an instant cure.
 
 **Filed:** ARCS:CHR-LEAH, MECHANICS:MEC-CR7; amends B-0506
+
+## 2026-12-30: Leta and Korede are infected by Eidolon and turn on Tess (B-0508)
+
+**Joe, verbatim:** "Leta and Korede also become infected by Eidolon and turn on Tess"
+
+**Ruled:** Leta and Korede also become infected by Eidolon and turn on Tess. Which move is not placed. This brings Korede back into Book 2 after the ball (changes B-0412 to that extent).
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-TESS, ARCS:CHR-EIDOLON, REL:CHR-TESS+CHR-LETA; amends B-0412
