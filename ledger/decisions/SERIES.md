@@ -259,3 +259,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Bourn (Overseer, Director of CADENS) is the series' Nick Fury stand-in: the spymaster who runs the secret agency, with secrets of her own. (Read as Bourn, said right after the ruling that she is culpable for Mother FAERIS.)
 
 **Filed:** ARCS:CHR-BOURN
+
+## 2026-12-30: Standing rule: setups and payoffs are tracked in the codex (B-0494)
+
+**Joe, verbatim:** "SETUPS AND PAYOFFS. There. I said it again, it's unambiguous. What move are we on?"
+
+**Ruled:** Every setup and payoff Joe states is tracked in the codex. He states them himself as such and is specific, so his words are the source. Unambiguous.
+
+**Filed:** book-level
