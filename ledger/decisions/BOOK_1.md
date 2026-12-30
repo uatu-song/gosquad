@@ -295,3 +295,13 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Epilogue, the unnamed woman to Kain: 'Bellatrix doesn't act. She arranges.' (was 'doesn't interfere. She observes.') and 'Nothing is ever certain with the Seeds. They were pre-destined. Laid down before the world had cooled, for something that is still on its way.' (was 'scattered... to see what would happen'). Applied.
 
 **Filed:** ARCS:CHR-BELLATRIX, MECHANICS:MEC-HYPER-SEED; amends B-0283
+
+## 2026-12-30: leftover lines from the full read (B-0291)
+
+Answer to a post listing five recommended fixes (items 1 to 7 of ledger/rulings/2026-12-30_book1_leftover_lines.md). Items 8 to 12 were not recommended and stay unchanged.
+
+**Joe, verbatim:** "go with your recs"
+
+**Ruled:** Seven leftover fixes applied. Kain's PAC is a foundation (21:147, 30:153, 30:163). Ch17: 'something strong enough' and 'I'm going to profit on this' (139, 143). Epilogue: 'The plan was always to eliminate her once the Seed went dormant.' and 'Plans change.' cut; 'more important than you thought' (30:439). Ch9 host: 'Are statues next?' (9:14).
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-BELLATRIX, ORGS:ORG-KAIN-PAC

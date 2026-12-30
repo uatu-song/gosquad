@@ -1,21 +1,17 @@
 # Book 1 — Go Squad
 
-## THE CURRENT BOOK IS `GoSquad_Book1_v1.2.epub`
-
-> **SET FOR DEPRECATION (2026-12-19, Director: "just designate the existing current ones as set for
-> deprecation.")** The v1.2 builds below (`GoSquad_Book1_v1.2.epub`, `.pdf`, `.md`, and `v1_2/`) no longer
-> match the source chapters. Since 2026-12-18 the sources have changed and v1.2 has not been rebuilt:
-> 15 negation-restatement sentences rewritten (chapters 2, 10, 11, 14a, 15, 18, 19, 20, 23, 25, 30), and
-> chapters 21 and 23 edited so the team does not know about FAERIS drones early. Chapters 21-22 are
-> under revision. The v1.2 files stay in place until the next version is built; do not send them out as
-> the current text. Every change is listed in `ledger/DECISIONS_LOG.md`.
+## THE CURRENT BOOK IS `GoSquad_Book1_v1.5.epub`
 
 | File | What it is |
 |---|---|
-| **`GoSquad_Book1_v1.2.epub`** | **The book.** Review copy v1.2, copyedited near-final, built 2026-10-11. |
-| `GoSquad_Book1_v1.2.pdf` | The same text as a PDF. |
-| `GoSquad_Book1_v1.2.md` | The same text as one Markdown file. |
-| `v1_2/` | The same text as plain chapter files. Read-only; never edit here. |
+| **`GoSquad_Book1_v1.5.epub`** | **The book.** Review copy v1.5, built 2026-12-30. Replaces v1.4 and v1.3 (now in `_archive/epubs/`). |
+| `GoSquad_Book1_v1.5.pdf` | The same text as a PDF. |
+| `GoSquad_Book1_v1.5.md` | The same text as one Markdown file. |
+| `v1_2/` | Plain chapter files of the OLD v1.2 text. Superseded; not re-extracted since. |
+
+v1.5 = v1.4 plus items 1 to 7 of `ledger/rulings/2026-12-30_book1_leftover_lines.md` (Kain's PAC is a
+foundation, two chapter 17 lines, the epilogue's plan to kill Ahdia, the chapter 9 TV host).
+Items 8 to 12 there are unchanged and open. v1.4 = v1.3 plus the December 29 and 30 edits.
 
 There is exactly one epub at this level. If you find a second one, something is wrong.
 Everything superseded lives in `_archive/` (see its README). Nothing in `_archive/` ships.

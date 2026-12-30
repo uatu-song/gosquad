@@ -61,7 +61,7 @@ Rulings B-0236 to B-0241. What is fixed:
 - Eidolon does not "show up" here. Working reading (accepted as "the best we have to work with"): the whole being is already over Caledonia and harmless until Geneva is shot.
 - Kain is not a presidential candidate yet. His run begins only after Geneva is assassinated (B-0245).
 
-## The tearing (Eidolon's origin) — shots PROPOSED by Claude, NOT ratified; sits after Geneva is shot (after move 6), exact place not set
+## The tearing (Eidolon's origin) — RATIFIED by Joe 2026-12-30; its own chapter, no part of chapter 4; sits after Geneva is shot (after move 6), chapter number not set
 
 Rulings B-0242 to B-0244: the scene exists; Bellatrix may appear on the page; the writing "can be very esoteric and poetic". Matches Book 1 ch29's way of showing her (far end and directly in front at once, never human, no words). Nobody is named and nothing is explained. The window, the dogs and the cage shape are Claude's picks.
 
