@@ -304,3 +304,5 @@ ryudrone|210|Ryu's own FAERIS drone||his own FAERIS/Ryu has his own
 faerisflock|210|The FAERIS drones as a flock||a flock
 faerismany|610|A FAERIS drone being many places at once||being many/capability of being many/everywhere it needs to be
 ryufaeris|710|Ryu's backstory with the FAERIS drones||backstory between Ryu
+# added 2026-12-30 (B-0481)
+jerichoscheme|710|Jericho's scheme across the books||scheme that he enacts/develops the scheme
