@@ -51,3 +51,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** For internal knowledge only: the unnamed woman can presumably and logically be Geneva. On the page she remains unnamed.
 
 **Filed:** ARCS:CHR-GENEVA, ARCS:CHR-KAIN
+
+## 2026-12-29: epilogue closing instruction (wording) (B-0252)
+
+**Joe, verbatim:** "I think line 1 and 4"
+
+**Ruled:** Joe picked proposals 1 and 4 together to replace 'Focus on the election. Win the presidency. That's your role. Let me worry about the girl.' at 30:449: "You lost the Seed and you're still standing here. Ask yourself why." then, at the door, "She isn't done with you, Kain. Any of you." Wording by Claude, chosen by Joe; exact join his to adjust. Page not yet changed.
+
+**Filed:** ARCS:CHR-KAIN, REL:CHR-BELLATRIX+CHR-KAIN; amends B-0250
