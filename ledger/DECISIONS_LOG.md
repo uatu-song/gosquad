@@ -1628,3 +1628,11 @@ Claude proposed a reassignment of pieces after the full game analysis, then (aft
 **Coded:** BOOKS B-0216. Working set, replacing B-0138/B-0141/B-0179 where they differ:
 White: king and h-pawn = Ruth; queen and c-pawn = Ahdia; b-pawn = Ryu acting for Ahdia; a1 rook = what Firas left them, used by Ruth from 29; f1 rook and f-pawn = Tess (the rook's move at 30 is made on Ruth's word); dark bishop = Victor; light bishop = Geneva; b1 knight = Ben; g1 knight = Leah; a-pawn = Jericho; d-pawn = Korede; e-pawn = Bourn and CADENS; g-pawn = Leta.
 Black: king = the source Kain; queen = Kain's side; dark bishop, g8 knight, a-pawn = Eidolon; light bishop = the shooter; pawn on f5 = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret; a8 rook = the crowd; b7 and f7 pawns = Jericho.
+
+## 2026-12-29 (evening): Move 12 needs a different metaphor
+
+Claude had read move 12 as Ahdia's hidden strike at the source Kain and said its cause is invisible on the page.
+
+**Joe, verbatim:** "Ahdia's strike at 12 just needs to be a different metaphor"
+
+No row. The reading of 12 is open again.
