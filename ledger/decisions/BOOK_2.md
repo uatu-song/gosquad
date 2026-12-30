@@ -187,3 +187,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?'
 
 **Filed:** CHAPTERS:CH-2-03, ARCS:CHR-BEN, ARCS:CHR-TESS, ARCS:CHR-KAIN, ARCS:CHR-AHDIA; amends B-0292
+
+## 2026-12-30: The debate scene: Isaiah and Webb answer Ben; the chapter's trick (B-0298)
+
+**Joe, verbatim:** "Ben's points should be met with mentioning Isaiah Bennet(?) and having been murdered by that cop, Webb. Avoid it being stated like exposition. That's the trick here in this chapter. Getting a lot of details across through conversation but I think it helps that they go from location to location while they talk."
+
+**Ruled:** Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-BEN; amends B-0297
