@@ -1662,3 +1662,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** There is lots of leeway in what the infected crowd does and sees, because the mob will not remember anything after the squad neutralize Eidolon, at least for the conclusion of this book. (Covers Leta and Korede turning on Tess, and what the crowd sees at the unmasking.)
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0187
+
+## 2026-12-30: Move 19: Tess's line to her FAERIS as she takes it off Ruth (B-0512)
+
+**Joe, verbatim:** ""She'll be fine, we'll be right back, we have to [whatever reason she feels compelled to peel away]""
+
+**Ruled:** Tess's line to her drone at move 19 is Joe's, replacing Claude's ('She's fine. It's one night.'): "She'll be fine, we'll be right back, we have to [whatever reason she feels compelled to peel away]". The bracket is his placeholder; the reason is not written. SETUP for Tess realizing she failed Ruth (B-0511).
+
+**Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-19; amends B-0469
