@@ -25,7 +25,7 @@ Beats and rulings, not finished pages.
 | 830-14.2.b00.650.017 | dress-up 3 | Occurs | the squad are the proud parents |  |
 | 830-14.2.b00.650.018 | move 15 5b | Occurs | Neither means anything to her |  |
 | 830-14.2.b00.650.019 | move 17 2a | Occurs | The name pulls her head round |  |
-| 830-14.2.b00.650.020 | move 17 3b | Occurs | Ruth looks at the door, and lets her sleep |  |
+| 830-14.2.b00.650.020 | move 17 5b | Occurs | Ruth looks at the door, and lets her sleep |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
@@ -36,3 +36,9 @@ Beats and rulings, not finished pages.
 | 830-14.2.v00.650.003 | PROVISIONAL move 8 8 | Occurs | He says he saw nothing |  |
 | 830-14.2.v00.650.004 | PROVISIONAL move 9 7 | Occurs | Bourn does not reveal herself to them |  |
 | 830-14.2.v00.650.005 | PROVISIONAL move 11 5 | Occurs | He means it |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-14.2.p00.650.001 | PROPOSED move 18 1 | Occurs | they do not know that |  |

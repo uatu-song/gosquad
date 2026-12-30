@@ -12,7 +12,7 @@ Beats and rulings, not finished pages.
 | 710-P19.2.b04.610.004 | treatment 6 | Used |  |  |
 | 710-P19.2.b04.610.005 | treatment 9 | Used | flirting |  |
 | 710-P19.2.b00.610.006 | hall afterward 8 | Used |  |  |
-| 710-P19.2.b00.610.007 | move 17 3b | Used | his discomfort reads two ways |  |
+| 710-P19.2.b00.610.007 | move 17 5b | Used | his discomfort reads two ways |  |
 
 ## Rulings (3)
 

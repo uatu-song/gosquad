@@ -1,9 +1,9 @@
 # Book 2 so far: beats and rulings, NOT finished pages
 
-- Ratified shots coded: 180: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 9, the tearing (chapter not set) = 10.
+- Ratified shots coded: 182: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 11, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 7: move 18 (chapter not set) = 7. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 537 in force (353 for Book 2, 184 for the series). 15 replaced rulings are left out of the counts and listed at the end. 7 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 540 in force (356 for Book 2, 184 for the series). 15 replaced rulings are left out of the counts and listed at the end. 7 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -15,19 +15,19 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 5 | 21 | 5 |  |
-| 100-2 | Ruth Carter | 15 | 65 | 22 |  |
+| 100-2 | Ruth Carter | 15 | 67 | 22 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
-| 100-12 | Ahdia Bacchus | 36 | 121 | 4 | 1 |
+| 100-12 | Ahdia Bacchus | 38 | 124 | 4 | 1 |
 | 100-16 | Ben Bukowski | 34 | 25 | 4 | 3 |
-| 100-19 | Tess Whitford | 48 | 50 | 6 | 2 |
+| 100-19 | Tess Whitford | 48 | 50 | 6 | 1 |
 | 100-20 | Victor Hernandez | 15 | 28 | 5 | 4 |
-| 100-21 | Leah Turner | 31 | 38 | 3 | 3 |
+| 100-21 | Leah Turner | 32 | 39 | 3 | 3 |
 | 100-22 | Dr. Jericho |  | 30 | 4 |  |
 | 100-23 | Harding Kain | 18 | 34 | 2 |  |
 | 100-32 | Chief John Whitford | 22 | 10 | 3 |  |
 | 100-55 | Director Harriet Bourn | 20 | 27 | 10 |  |
-| 100-66 | Dr. Ryu Matsuda | 14 | 31 | 4 |  |
+| 100-66 | Dr. Ryu Matsuda | 16 | 33 | 4 | 1 |
 | 100-76 | The Secretary of Defense | 6 | 8 |  |  |
 | 100-132 | Howitzer, CADENS operative | 1 | 4 | 1 |  |
 | 100-133 | Greyhound, CADENS operative | 1 | 5 | 1 |  |
@@ -94,7 +94,7 @@
 | 190-P16 | The Secretary of Defense's own security | 1 |  |  |  |
 | 190-P17 | The crowd at Kain's town hall | 4 |  |  |  |
 | 190-P18 | The cops who arrest and book Leah | 4 |  |  |  |
-| 190-P19 | The queue in Leah's new shop | 1 |  |  | 1 |
+| 190-P19 | The queue in Leah's new shop | 1 |  |  |  |
 | 190-P21 | The cops at the station who come to look |  |  |  | 2 |
 
 ## 195 Beings that are not people
@@ -192,8 +192,8 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 330-3 | Ahdia's phone | 2 |  |  |  |
-| 330-20 | Tess's phone | 10 |  | 1 | 1 |
+| 330-3 | Ahdia's phone | 3 |  |  |  |
+| 330-20 | Tess's phone | 10 |  | 1 |  |
 | 330-21 | Leah's phone | 4 |  |  |  |
 | 330-P1 | Korede's phone and stream | 6 | 3 |  |  |
 | 330-P2 | Tess's phone, years ago | 5 |  |  |  |
@@ -207,6 +207,7 @@
 | 330-P12 | The prom night pictures | 1 |  |  |  |
 | 330-P13 | The clip of Ben and the cheque | 3 |  |  | 1 |
 | 330-P15 | The desk phone in the room where Leah is held | 1 |  |  |  |
+| 330-P16 | Leah's voicemail to Ahdia | 2 |  |  |  |
 
 ## 340 Props: clothing and worn items
 
@@ -264,7 +265,7 @@
 | 350-P15 | The depot's job board | 1 |  |  |  |
 | 350-P16 | Leah's garment bags | 1 |  |  |  |
 | 350-P17 | The head table at the ball | 3 |  |  |  |
-| 350-P18 | Ryu's treatment case | 1 |  |  |  |
+| 350-P18 | Ryu's treatment case | 2 |  |  |  |
 | 350-P19 | Leah's name tag at the new shop | 1 |  |  |  |
 
 ## 360 Props: restraints and fixtures
@@ -307,11 +308,11 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 29 | 14 | 4 |  |
+| 420-2 | Ahdia's penthouse | 30 | 15 | 4 |  |
 | 420-8 | Ahdia's kitchen | 2 |  |  |  |
 | 420-10 | Tess's studio | 8 |  |  |  |
 | 420-P1 | The bathroom mirror | 2 | 4 |  |  |
-| 420-P2 | Ahdia's room | 5 | 2 | 2 |  |
+| 420-P2 | Ahdia's room | 6 | 2 | 2 |  |
 
 ## 430 Places: the Academy
 
@@ -356,7 +357,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 510-1 | The Go Squad | 23 | 72 | 9 | 2 |
+| 510-1 | The Go Squad | 24 | 73 | 9 | 2 |
 
 ## 520 Organizations: police, military, government
 
@@ -501,13 +502,13 @@
 | 710-P62 | Leah's revenge: Tess has to wear the dress | 2 | 3 |  |  |
 | 710-P63 | Korede goes to the ball as Tess's date | 4 | 2 |  |  |
 | 710-P64 | Prom night: the squad as proud parents | 2 | 1 |  |  |
-| 710-P65 | Ahdia's promise that they can always count on her | 2 | 1 |  | 1 |
+| 710-P65 | Ahdia's promise that they can always count on her | 3 | 1 |  | 1 |
 | 710-P66 | Benevolent racism at the ball | 1 | 2 |  |  |
 | 710-P67 | Korede's slow radicalization | 1 | 1 |  |  |
 | 710-P68 | Kain's town hall | 4 |  |  |  |
 | 710-P69 | Ben's evidence is turned into "Fake news!" | 3 | 2 |  | 1 |
-| 710-P71 | Ryu covers for Ahdia to Ruth | 1 | 1 |  |  |
-| 710-P72 | Leah is arrested on nothing | 7 | 6 |  | 1 |
+| 710-P71 | Ryu covers for Ahdia to Ruth | 2 | 1 |  | 1 |
+| 710-P72 | Leah is arrested on nothing | 9 | 6 |  | 1 |
 | 710-P73 | Korede's part in Book 2 ends after the ball | 1 | 2 |  |  |
 | 710-P75 | The squad gets Leah out without Ahdia | 1 | 1 |  | 6 |
 
@@ -545,7 +546,8 @@
 | 720-P19 | The Secretary of Defense and the chief are in it together | 3 | 2 |  |  |
 | 720-P20 | The line Tess overhears that sounds like nonsense | 3 | 2 |  |  |
 | 720-P21 | The talk of Bourn's house guest | 1 |  |  |  |
-| 720-P22 | Ahdia is not where the squad thinks she is | 3 |  |  | 1 |
+| 720-P22 | Ahdia is not where the squad thinks she is | 5 |  |  | 1 |
+| 720-P23 | The anonymous call to the squad is Ryu | 1 | 2 |  | 1 |
 
 ## 730 Story: lore and world history
 
@@ -580,7 +582,7 @@
 | 810-1 | Ordinary people choosing to act | 12 |  | 2 | 1 |
 | 810-2 | Institutions fail the people they serve | 11 |  | 1 |  |
 | 810-3 | Hope and what sustains it | 8 |  |  |  |
-| 810-4 | Secrets and their cost | 26 |  | 4 |  |
+| 810-4 | Secrets and their cost | 28 |  | 4 | 1 |
 | 810-5 | Fear sold as safety | 2 |  |  |  |
 | 810-6 | Avoidance vs action | 10 |  |  | 1 |
 | 810-7 | You don't have to fix things for others | 3 |  |  |  |
@@ -621,17 +623,16 @@
 |---|---|---|---|---|---|
 | 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 8 |  | 2 |  |
 | 830-2 | Repetition, refrain and parallel structure | 16 |  | 4 |  |
-| 830-4 | Irony (words or situation) | 45 |  | 9 | 3 |
+| 830-4 | Irony (words or situation) | 46 |  | 9 | 3 |
 | 830-5 | Simile | 14 |  | 2 |  |
 | 830-6 | Metaphor | 2 |  |  |  |
-| 830-7 | Hyperbole |  |  |  | 1 |
 | 830-8 | Personification | 3 |  | 2 |  |
 | 830-9 | Sound words | 1 |  |  |  |
 | 830-11 | Contrast (not this, that) | 8 |  | 2 |  |
 | 830-12 | Paradox | 1 |  | 1 |  |
 | 830-13 | Callback to an earlier page | 17 |  | 7 | 2 |
-| 830-14 | Dramatic irony (the reader knows more than a character) | 20 |  | 5 |  |
-| 830-15 | Foreshadowing | 19 |  | 7 |  |
+| 830-14 | Dramatic irony (the reader knows more than a character) | 20 |  | 5 | 1 |
+| 830-15 | Foreshadowing | 18 |  | 7 |  |
 | 830-16 | Understatement | 3 |  |  |  |
 | 830-18 | Cliffhanger or closing hook | 15 |  | 2 | 1 |
 | 830-19 | Flashback or playback | 3 |  |  |  |
@@ -780,15 +781,17 @@
 | 920-P103 | Event: Tess tells the squad what she got; Ben decides to face Kain | 1 |  |  |  |
 | 920-P104 | Event: Ben confronts Kain at the town hall; "Fake news!"; he is walked out | 3 |  |  |  |
 | 920-P105 | Event: On the kerb Leah shows Ben that he is already a clip | 2 |  |  |  |
-| 920-P106 | Event: The cops walk in on Leah, she turns on Webb, and they arrest her with no charge | 1 |  |  | 1 |
-| 920-P107 | Event: Leah is held in an office at the station, not booked | 1 |  |  |  |
+| 920-P106 | Event: The cops walk in on Leah, she turns on Webb, and they arrest her with no charge | 1 |  |  |  |
+| 920-P107 | Event: Leah is held in an office at the station, not booked | 2 |  |  | 1 |
 | 920-P108 | Event: Ryu tells Ruth that Ahdia is asleep | 1 |  |  |  |
 | 920-P109 | Event: Leah sneaks a call to Ahdia and it goes to voicemail on an empty bed | 1 |  |  |  |
-| 920-P111 | Event: Ahdia is not in her room | 1 |  |  |  |
+| 920-P111 | Event: Ahdia is not in her room | 2 |  |  |  |
 | 920-P119 | Event: Leah is still in the room when nobody comes from the penthouse | 1 |  |  |  |
 | 920-P120 | Event: The squad tries Ahdia, gets nothing, and plans without her |  |  |  | 1 |
 | 920-P121 | Event: Ben talks, Tess cuts the feed, and Victor gets Leah out |  |  |  | 1 |
 | 920-P122 | Event: On a rooftop Leah cuts across what Victor has been building to |  |  |  | 1 |
+| 920-P123 | Event: Ryu avoids Ahdia's phone and hears Leah's voicemail alone | 1 |  |  |  |
+| 920-P124 | Event: Ryu tips the squad off without saying who he is | 1 |  |  |  |
 
 ## Rulings that name no one thing
 

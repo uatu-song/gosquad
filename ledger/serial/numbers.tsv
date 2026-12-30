@@ -462,6 +462,7 @@
 330	P13	clip		The clip of Ben and the cheque
 330	P14	koredelaptop		Korede's laptop
 330	P15	deskphone		The desk phone in the room where Leah is held
+330	P16	leahvoicemail		Leah's voicemail to Ahdia
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -1183,6 +1184,7 @@
 720	P20	nonsenseline		The line Tess overhears that sounds like nonsense
 720	P21	houseguest		The talk of Bourn's house guest
 720	P22	ahdiaaway		Ahdia is not where the squad thinks she is
+720	P23	ryutip		The anonymous call to the squad is Ryu
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
@@ -1888,3 +1890,5 @@
 920	P120	b_noahdia		Event: The squad tries Ahdia, gets nothing, and plans without her
 920	P121	b_breakout		Event: Ben talks, Tess cuts the feed, and Victor gets Leah out
 920	P122	b_cutsacross		Event: On a rooftop Leah cuts across what Victor has been building to
+920	P123	b_ryuhears		Event: Ryu avoids Ahdia's phone and hears Leah's voicemail alone
+920	P124	b_ryutips		Event: Ryu tips the squad off without saying who he is

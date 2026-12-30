@@ -41,7 +41,7 @@ Beats and rulings, not finished pages.
 | 820-1.2.b00.650.033 | move 16 1 | Occurs | I'm a veteran holding his cheque (Deadpan and dry wit) | Ben Bukowski |
 | 820-1.2.b00.650.034 | move 16 4 | Occurs | Mr. Bukowski. You work for me (Deadpan and dry wit) | Harding Kain |
 | 820-1.2.b00.650.035 | move 17 3 | Occurs | We'll figure that out (Gallows humor) | The cops who arrest and book Leah |
-| 820-1.2.b00.650.036 | move 17 3b | Occurs | she's real sleepy (Awkwardness) | Dr. Ryu Matsuda |
+| 820-1.2.b00.650.036 | move 17 5b | Occurs | she's real sleepy (Awkwardness) | Dr. Ryu Matsuda |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

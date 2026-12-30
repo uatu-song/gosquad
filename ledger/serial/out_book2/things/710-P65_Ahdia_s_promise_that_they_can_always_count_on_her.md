@@ -2,12 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P65.2.b00.630.001 | late night with Leah and Ahdia 2 | Setup planted |  |  |
 | 710-P65.2.b00.640.001 | move 17 4 | Pays off | broken, nobody answers |  |
+| 710-P65.2.b00.610.001 | move 17 5 | Used | the call goes unanswered |  |
 
 ## Rulings (1)
 

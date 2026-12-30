@@ -7,7 +7,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
-| ratified shots |  | 53 | 16 |  | 69 |
+| ratified shots |  | 56 | 15 |  | 71 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 2 | 1 |  | 3 |
 | ruling only |  |  | 4 | 16 | 20 |
@@ -1678,28 +1678,37 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2100.010** The cops walk in on Leah, she turns on Webb, and they arrest her with no charge (920-P106; before/after only)
 - Placed by: M17 1 to 3
 - Shown: Book 2 move 17 1-3 (The cop waiting on his order who looks at Leah, The cop who complains about his overtime, The cops who arrest and book Leah, Leah Turner, Officer Webb)
-- Played back: Book 2 move 18 1 PROPOSED (Tess Whitford, Ruth Carter, Ben Bukowski, Victor Hernandez)
 
 **T5.2100.010~2100.050** Ahdia is not in her room (920-P111; somewhere between)
 - Placed by: M17 4: an empty bed; where she is and since when is not said
 - Part of it, off the page: Ahdia Bacchus
+- Told: Book 2 move 17 5 (Dr. Ryu Matsuda)
 - Remembered or narrated: Book 2 move 17 4
-
-**T5.2100.015~2100.030** Ryu tells Ruth that Ahdia is asleep (920-P108; somewhere between)
-- Placed by: M17 3b "MEANWHILE"; before the call is a holding place
-- Shown: Book 2 move 17 3b (Dr. Ryu Matsuda, Ruth Carter)
 
 **T5.2100.020** Leah is held in an office at the station, not booked (920-P107; before/after only)
 - Placed by: M17 3a
 - Shown: Book 2 move 17 3a (The cops who arrest and book Leah, Leah Turner)
+- Told: Book 2 move 17 5 (Dr. Ryu Matsuda); Book 2 move 18 1 PROPOSED (Tess Whitford, Ruth Carter, Ben Bukowski, Victor Hernandez)
 
 **T5.2100.030** Leah sneaks a call to Ahdia and it goes to voicemail on an empty bed (920-P109; before/after only)
 - Placed by: M17 4
 - Shown: Book 2 move 17 4-4a (Leah Turner)
 
-**T5.2100.035~2100.050** The squad tries Ahdia, gets nothing, and plans without her (920-P120; somewhere between; PROPOSED)
-- Placed by: M18 1; holding place
+**T5.2100.032** Ryu avoids Ahdia's phone and hears Leah's voicemail alone (920-P123; before/after only)
+- Placed by: M17 5
+- Shown: Book 2 move 17 5 (Dr. Ryu Matsuda)
+
+**T5.2100.034** Ryu tips the squad off without saying who he is (920-P124; before/after only)
+- Placed by: M17 5a
+- Shown: Book 2 move 17 5a (Dr. Ryu Matsuda)
+
+**T5.2100.035~2100.055** The squad tries Ahdia, gets nothing, and plans without her (920-P120; somewhere between; PROPOSED)
+- Placed by: M18 1; after the anonymous call
 - Shown: Book 2 move 18 1 PROPOSED (Tess Whitford, Ruth Carter, Ben Bukowski, Victor Hernandez)
+
+**T5.2100.036** Ryu tells Ruth that Ahdia is asleep (920-P108; before/after only)
+- Placed by: M17 5b, on his way out
+- Shown: Book 2 move 17 5b (Dr. Ryu Matsuda, Ruth Carter)
 
 **T5.2100.040** Leah is still in the room when nobody comes from the penthouse (920-P119; before/after only)
 - Placed by: M17 6

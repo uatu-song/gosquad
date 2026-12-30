@@ -229,9 +229,8 @@ Beats and rulings, not finished pages.
 | 100-19.2.v00.620.001 | PROVISIONAL move 11 4 | Knows | has heard all of it |  |
 | 100-19.2.v00.500.004 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | The Go Squad |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-19.2.p00.600.001 | PROPOSED move 18 1 | Acts | has it on her phone, tries Ahdia with the others |  |
-| 100-19.2.p00.600.002 | PROPOSED move 18 3 | Acts | cuts the feed, off the page |  |
+| 100-19.2.p00.600.001 | PROPOSED move 18 3 | Acts | cuts the feed, off the page |  |

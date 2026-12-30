@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (7)
+## In the ratified shots (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,7 +12,9 @@ Beats and rulings, not finished pages.
 | 710-P72.2.b00.610.004 | move 17 3a | Used | not booked, clearly not protocol |  |
 | 710-P72.2.b00.610.005 | move 17 4 | Used |  |  |
 | 710-P72.2.b00.610.006 | move 17 4a | Used |  |  |
-| 710-P72.2.b00.610.007 | move 17 6 | Used |  |  |
+| 710-P72.2.b00.610.007 | move 17 5 | Used |  |  |
+| 710-P72.2.b00.610.008 | move 17 5a | Used |  |  |
+| 710-P72.2.b00.610.009 | move 17 6 | Used |  |  |
 
 ## Rulings (6)
 
@@ -29,4 +31,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P72.2.p00.610.001 | PROPOSED move 18 1 | Used | filmed from the coffee queue, online already |  |
+| 710-P72.2.p00.610.001 | PROPOSED move 18 1 | Used |  |  |

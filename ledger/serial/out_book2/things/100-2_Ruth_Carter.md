@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (44)
+## In the ratified shots (43)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -44,14 +44,13 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.500.009 | Ruth and Tess confrontation 4 | Relationship |  | Tess Whitford |
 | 100-2.2.b00.600.008 | Ruth and Tess confrontation 5 | Acts | works hard at her face |  |
 | 100-2.2.b00.610.003 | move 15 5b | Used | the house guest, the reader can tell |  |
-| 100-2.2.b00.400.007 | move 17 3b | Speaks | brings up his crush on Ahdia |  |
-| 100-2.2.b00.500.010 | move 17 3b | Relationship | shop talk, cagey | Dr. Ryu Matsuda |
-| 100-2.2.b00.600.009 | move 17 3b | Acts | catches him, asks how their favourite patient is, talks shop |  |
-| 100-2.2.b00.600.010 | move 17 3b | Acts | lets her sleep |  |
-| 100-2.2.b00.620.004 | move 17 3b | Knows | he is being a bit cagey |  |
-| 100-2.2.b00.620.005 | move 17 3b | Knows | has a reason for it that is wrong |  |
+| 100-2.2.b00.400.007 | move 17 5b | Speaks | brings up his crush on Ahdia |  |
+| 100-2.2.b00.500.010 | move 17 5b | Relationship | shop talk, cagey | Dr. Ryu Matsuda |
+| 100-2.2.b00.600.009 | move 17 5b | Acts | catches him, asks how their favourite patient is, talks shop |  |
+| 100-2.2.b00.600.010 | move 17 5b | Acts | lets her sleep |  |
+| 100-2.2.b00.620.004 | move 17 5b | Knows | no emergency, believes Ahdia is asleep because that is what she is told |  |
 
-## Rulings (65)
+## Rulings (67)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -107,19 +106,21 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.050 | B-0384, changed in part by B-0385 | Ruled | When Tess's phone rings she does the fishy behaviour, but the reader is not let in on who was calling. She just hides it from everyone, and Ruth catches it. (So the reader learns it was her father only when Ruth confronts her.) | Tess Whitford, Who is contacting Tess: her father |
 | 100-2.2.r00.900.051 | B-0386, changed in part by B-0393 | Ruled | Tess having to go to the ball in a dress can be a reversal of Book 1, where Leah wore a dress to infiltrate and hated it. Leah gets her "revenge". Attached to the end of the Ruth and Tess confrontation ("Ruth works hard at her face. Tess: Don't."). | Leah Turner, Tess Whitford, The policeman's ball, Leah's revenge: Tess has to wear the dress, The dress Tess wears to the ball |
 | 100-2.2.r00.900.052 | B-0393, changed in part by B-0394 | Ruled | Sequence: Tess's suspicious behaviour; the reveal, to Ruth and Leah; the dinner (with Leta and Korede); then the dress-up scene with Leah; then the ball. So Leah is present at the reveal, and her dress revenge is its own scene after the dinner. | Tess Whitford, Leah Turner, Korede Owolowo, Leta Owolowo, The policeman's ball, Leah's revenge: Tess has to wear the dress |
-| 100-2.2.r00.900.053 | B-0403, changed in part by B-0405, holding idea | Ruled | Offered as a maybe: Ryu is on his way out of the penthouse when Ruth catches him and asks how their favorite patient is doing. Ruth knows about the CR-7 treatments; she is the lead researcher for it in Book 1. They talk a bit of shop, but she notices he is being a bit cagey. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!" | Dr. Ryu Matsuda, Ahdia Bacchus, Ahdia's penthouse, CR-7, Ryu covers for Ahdia to Ruth |
+| 100-2.2.r00.900.053 | B-0403, changed in part by B-0417, holding idea | Ruled | Offered as a maybe: Ryu is on his way out of the penthouse when Ruth catches him and asks how their favorite patient is doing. Ruth knows about the CR-7 treatments; she is the lead researcher for it in Book 1. They talk a bit of shop, but she notices he is being a bit cagey. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!" | Dr. Ryu Matsuda, Ahdia Bacchus, Ahdia's penthouse, CR-7, Ryu covers for Ahdia to Ruth |
 | 100-2.2.r00.900.054 | B-0404 | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | Ahdia Bacchus, Tess Whitford, Leah Turner, The policeman's ball |
 | 100-2.2.r00.900.055 | B-0405 | Ruled | In the penthouse hall scene Ruth also tries to talk to Ryu about his crush on her (Ahdia). He gets uncomfortable, so the discomfort can be read ambiguously: the crush, or what he is hiding. ("her" read as Ahdia, per the ruled crush.) | Dr. Ryu Matsuda, Ahdia Bacchus, Ahdia's penthouse, Ahdia and Ryu's crush |
 | 100-2.2.r00.900.056 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
-| 100-2.2.r00.900.057 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.058 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.059 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.060 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.061 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.062 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.063 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.064 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.065 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r00.900.057 | B-0415, changed in part by B-0416 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Leah Turner, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, The anonymous call to the squad is Ryu |
+| 100-2.2.r00.900.058 | B-0417 | Ruled | At Ahdia's door Ruth does not know there is an emergency. She thinks Ahdia is sleeping, or at least that is what she is being told to believe, and she has no choice. (Said in the reader thread, answering why Ruth would not go in and find the empty bed; relayed by the coordinator.) | Ahdia Bacchus |
+| 100-2.2.r00.900.059 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.060 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.061 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.062 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.063 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.064 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.065 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.066 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.067 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (69)
 

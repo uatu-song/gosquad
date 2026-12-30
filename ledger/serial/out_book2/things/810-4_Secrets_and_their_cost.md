@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (26)
+## In the ratified shots (28)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -29,9 +29,11 @@ Beats and rulings, not finished pages.
 | 810-4.2.b00.800.021 | move 15 2 | Theme | fencing while she reads the table | Tess Whitford |
 | 810-4.2.b00.800.022 | move 15 5 | Theme | alone | Tess Whitford |
 | 810-4.2.b00.800.023 | move 15 6a | Theme | back before the song ends | Tess Whitford |
-| 810-4.2.b00.800.024 | move 17 3b | Theme | covers for her | Dr. Ryu Matsuda |
-| 810-4.2.b00.800.025 | move 17 4 | Theme | she is not where they think | Ahdia Bacchus |
-| 810-4.2.b00.800.026 | move 17 4a | Theme | so they suspect nothing | Leah Turner |
+| 810-4.2.b00.800.024 | move 17 4 | Theme | she is not where they think | Ahdia Bacchus |
+| 810-4.2.b00.800.025 | move 17 4a | Theme | so they suspect nothing | Leah Turner |
+| 810-4.2.b00.800.026 | move 17 5 | Theme | the only person who hears it | Dr. Ryu Matsuda |
+| 810-4.2.b00.800.027 | move 17 5a | Theme | it would say where Ahdia is not | Dr. Ryu Matsuda |
+| 810-4.2.b00.800.028 | move 17 5b | Theme | covers for her | Dr. Ryu Matsuda |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
@@ -41,3 +43,9 @@ Beats and rulings, not finished pages.
 | 810-4.2.v00.800.002 | PROVISIONAL move 9 7 | Theme | does not reveal herself to them | Director Harriet Bourn |
 | 810-4.2.v00.800.003 | PROVISIONAL move 9 9 | Theme | cannot ask her own floor | Director Harriet Bourn |
 | 810-4.2.v00.800.004 | PROVISIONAL move 10 3a | Theme | they think they are being sneaky | Ruth Carter, Tess Whitford |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-4.2.p00.800.001 | PROPOSED move 18 1 | Theme | they do not know that it is him | Dr. Ryu Matsuda |

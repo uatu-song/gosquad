@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (86)
+## In the ratified shots (87)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -91,9 +91,10 @@ Beats and rulings, not finished pages.
 | 100-21.2.b00.620.005 | move 17 4 | Knows | Victor has no money |  |
 | 100-21.2.b00.600.020 | move 17 4a | Acts | steps back through her arms, hands behind her again, sitting exactly as they left her |  |
 | 100-21.2.b00.800.006 | move 17 4a | Theme | so they suspect nothing | Secrets and their cost |
+| 100-21.2.b00.400.013 | move 17 5 | Speaks | on the voicemail, where she is |  |
 | 100-21.2.b00.230.004 | move 17 6 | Body | still in that room when the move ends |  |
 
-## Rulings (38)
+## Rulings (39)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -135,6 +136,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.036 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
 | 100-21.2.r00.900.037 | B-0413, changed in part by B-0414 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
 | 100-21.2.r00.900.038 | B-0414, holding idea | Ruled | Offered as a maybe: Leah sneaks the phone call. She lifts her legs over her restrained wrists from behind her back to get them in front of her. When the call goes to voicemail she places them behind her again to avoid arousing suspicion. | Suspicion falls on Tess |
+| 100-21.2.r00.900.039 | B-0415, changed in part by B-0416 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Ruth Carter, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, The anonymous call to the squad is Ryu |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
 

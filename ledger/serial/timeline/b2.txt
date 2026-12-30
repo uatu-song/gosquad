@@ -236,19 +236,25 @@ e b_kerb 2090.030 order | On the kerb Leah shows Ben that he is already a clip |
 day 2100 order | The turn | M17 1 "morning"; after the clip is on the news
 e b_webbshop 2100.010 order | The cops walk in on Leah, she turns on Webb, and they arrest her with no charge | M17 1 to 3
  s M17:1-3
- r M18:1-1 =tess,ruth,ben,victor
 e b_stationroom 2100.020 order | Leah is held in an office at the station, not booked | M17 3a
  s M17:3a-3a
-e b_ryucovers 2100.015~2100.030 span | Ryu tells Ruth that Ahdia is asleep | M17 3b "MEANWHILE"; before the call is a holding place
- s M17:3b-3b
+ t M17:5-5 =ryu
+ t M18:1-1 =tess,ruth,ben,victor
 e b_ahdiagone 2100.010~2100.050 span | Ahdia is not in her room | M17 4: an empty bed; where she is and since when is not said
  w ahdia
  m M17:4-4
+ t M17:5-5 =ryu
 e b_ringsout 2100.030 order | Leah sneaks a call to Ahdia and it goes to voicemail on an empty bed | M17 4
  s M17:4-4a
+e b_ryuhears 2100.032 order | Ryu avoids Ahdia's phone and hears Leah's voicemail alone | M17 5
+ s M17:5-5 -leah
+e b_ryutips 2100.034 order | Ryu tips the squad off without saying who he is | M17 5a
+ s M17:5a-5a
+e b_ryucovers 2100.036 order | Ryu tells Ruth that Ahdia is asleep | M17 5b, on his way out
+ s M17:5b-5b
 e b_stillheld 2100.040 order | Leah is still in the room when nobody comes from the penthouse | M17 6
  s M17:6-6
-e b_noahdia 2100.035~2100.050 span | The squad tries Ahdia, gets nothing, and plans without her | M18 1; holding place
+e b_noahdia 2100.035~2100.055 span | The squad tries Ahdia, gets nothing, and plans without her | M18 1; after the anonymous call
  s M18:1-1 +tess,ruth,ben,victor
 e b_breakout 2100.060 order | Ben talks, Tess cuts the feed, and Victor gets Leah out | M18 2 to 6
  s M18:2-6

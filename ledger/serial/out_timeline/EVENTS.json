@@ -11916,20 +11916,6 @@
 "100-P8"
 ],
 "prop": ""
-},
-{
-"k": "r",
-"b": 2,
-"c": "M18",
-"a": 1,
-"z": 1,
-"who": [
-"100-19",
-"100-2",
-"100-16",
-"100-20"
-],
-"prop": "PROPOSED"
 }
 ]
 },
@@ -11952,27 +11938,15 @@
 "z": 4,
 "who": [],
 "prop": ""
-}
-]
 },
 {
-"code": "920-P108",
-"at": "T5.2100.015~2100.030",
-"how": "span",
-"title": "Ryu tells Ruth that Ahdia is asleep",
-"why": "M17 3b \"MEANWHILE\"; before the call is a holding place",
-"by": [],
-"part": [],
-"seen": [
-{
-"k": "s",
+"k": "t",
 "b": 2,
 "c": "M17",
-"a": 3.02,
-"z": 3.02,
+"a": 5,
+"z": 5,
 "who": [
-"100-66",
-"100-2"
+"100-66"
 ],
 "prop": ""
 }
@@ -11998,6 +11972,31 @@
 "100-21"
 ],
 "prop": ""
+},
+{
+"k": "t",
+"b": 2,
+"c": "M17",
+"a": 5,
+"z": 5,
+"who": [
+"100-66"
+],
+"prop": ""
+},
+{
+"k": "t",
+"b": 2,
+"c": "M18",
+"a": 1,
+"z": 1,
+"who": [
+"100-19",
+"100-2",
+"100-16",
+"100-20"
+],
+"prop": "PROPOSED"
 }
 ]
 },
@@ -12024,11 +12023,55 @@
 ]
 },
 {
+"code": "920-P123",
+"at": "T5.2100.032",
+"how": "order",
+"title": "Ryu avoids Ahdia's phone and hears Leah's voicemail alone",
+"why": "M17 5",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M17",
+"a": 5,
+"z": 5,
+"who": [
+"100-66"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P124",
+"at": "T5.2100.034",
+"how": "order",
+"title": "Ryu tips the squad off without saying who he is",
+"why": "M17 5a",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M17",
+"a": 5.01,
+"z": 5.01,
+"who": [
+"100-66"
+],
+"prop": ""
+}
+]
+},
+{
 "code": "920-P120",
-"at": "T5.2100.035~2100.050",
+"at": "T5.2100.035~2100.055",
 "how": "span",
 "title": "The squad tries Ahdia, gets nothing, and plans without her",
-"why": "M18 1; holding place",
+"why": "M18 1; after the anonymous call",
 "by": [],
 "part": [],
 "seen": [
@@ -12045,6 +12088,29 @@
 "100-20"
 ],
 "prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P108",
+"at": "T5.2100.036",
+"how": "order",
+"title": "Ryu tells Ruth that Ahdia is asleep",
+"why": "M17 5b, on his way out",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M17",
+"a": 5.02,
+"z": 5.02,
+"who": [
+"100-66",
+"100-2"
+],
+"prop": ""
 }
 ]
 },

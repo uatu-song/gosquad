@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P108.2.b00.650.001 | move 17 3b | Occurs |  | Dr. Ryu Matsuda, Ruth Carter |
+| 920-P108.2.b00.650.001 | move 17 5b | Occurs |  | Dr. Ryu Matsuda, Ruth Carter |

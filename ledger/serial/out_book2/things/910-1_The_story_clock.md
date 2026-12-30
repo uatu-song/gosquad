@@ -49,7 +49,7 @@ Beats and rulings, not finished pages.
 | 910-1.2.b00.700.041 | move 16 3 | Time | two days before |  |
 | 910-1.2.b00.700.042 | move 16 7 | Time | yesterday |  |
 | 910-1.2.b00.700.043 | move 17 1 | Time | morning |  |
-| 910-1.2.b00.700.044 | move 17 3b | Time | 8 hours |  |
+| 910-1.2.b00.700.044 | move 17 5b | Time | 8 hours |  |
 | 910-1.2.b00.700.045 | tearing 1 | Time | night |  |
 | 910-1.2.b00.700.046 | tearing 3 | Time | 3 a.m. |  |
 
