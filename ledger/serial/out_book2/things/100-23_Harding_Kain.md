@@ -62,7 +62,7 @@ Beats and rulings, not finished pages.
 | 100-23.2.b00.800.008 | move 19 14 | Theme | he does not pull back | Power without oversight |
 | 100-23.2.b00.610.009 | move 21 2 | Used | whose presidency they oppose |  |
 
-## Rulings (44)
+## Rulings (45)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -101,15 +101,16 @@ Beats and rulings, not finished pages.
 | 100-23.2.r00.900.033 | B-0493 | Ruled | Conditional: Kain, as a public taunt or dare, is the one who first puts 'unmask' on the table (ironic, since Ruth later takes it). Joe: it works as long as it fits. Where and how it is said is not placed. Jericho's part (telling Ruth why it would work) stands from B-0492. | Ruth Carter, Dr. Jericho, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order |
 | 100-23.2.r00.900.034 | B-0509 | Ruled | The march is organized to march on TRIOMF headquarters, to oppose Kain's presidency, which 'represents everything wrong with the country' or something. Which march this is (the one at moves 20-21, or the climax march at 31-34) was asked of Joe and is not yet answered. | Leta Owolowo, TRIOMF, TRIOMF and what Kain runs through it, everything, The march, TRIOMF headquarters, the tower at the end of the street, Event: The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front |
 | 100-23.2.r19.900.035 | B-0516 | Ruled | Confirmed by Joe: the TRIOMF Security garage is where Tess learns about the Kain clones (move 19, shots 5 to 8). The teleport change (B-0515) leaves that as it is. | Tess Whitford, TRIOMF, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires |
-| 100-23.2.r00.900.036 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
-| 100-23.2.r00.900.037 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
-| 100-23.2.r00.900.038 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
-| 100-23.2.r00.900.039 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
-| 100-23.2.r00.900.040 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
-| 100-23.2.r00.900.041 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
-| 100-23.2.r00.900.042 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
-| 100-23.2.r00.900.043 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
-| 100-23.2.r00.900.044 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
+| 100-23.2.r00.900.036 | B-0528, holding idea | Ruled | The real gap is move 24: why the Secretary of Defense and Whitford step in when Ruth is already beaten. Options Joe named: they want her captured publicly, want the credit, or do not trust Kain to have it. His favorite is the last: the enemy fails to finish because its members want different things. That makes all three of the enemy's misses (24, the miss after it, and 27) feel like one flaw. SETUP: the SecDef and Whitford piece brought up at 24. PAYOFF: move 27, where the enemy's own blunder leans on that piece. Stated as his favorite, so holding. | Ruth Carter, Chief John Whitford, The Secretary of Defense, Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it |
+| 100-23.2.r00.900.037 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
+| 100-23.2.r00.900.038 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
+| 100-23.2.r00.900.039 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
+| 100-23.2.r00.900.040 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
+| 100-23.2.r00.900.041 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
+| 100-23.2.r00.900.042 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
+| 100-23.2.r00.900.043 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
+| 100-23.2.r00.900.044 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
+| 100-23.2.r00.900.045 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

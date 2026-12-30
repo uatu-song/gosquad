@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 85 | 15 |  | 100 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 13 | 16 | 29 |
+| ruling only |  |  | 14 | 16 | 30 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1852,6 +1852,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2110.120~2899.930** Ruth disbands the squad (920-P154; somewhere between)
 - Placed by: move 24, moved there from 22; no beats yet
 - Rulings: B-0205, B-0505
+
+**T5.2110.121~2899.931** The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it (920-P176; somewhere between)
+- Placed by: move 24; Joe's favorite of three reasons, held; no beats yet
+- Rulings: B-0528
 
 **T5.2110.190~2899.970** Ruth takes CR-7 for herself in a panic and injects Leah instead (920-P158; somewhere between)
 - Placed by: before the unmasking; which move is not placed

@@ -1217,6 +1217,7 @@
 710	P121	webbtrial		The ongoing Webb trial, and the ruling that breaks during the march
 710	P122	letapetrified		Leta is petrified at the march, then steps in front of a mob
 710	P123	march2		The one march to TRIOMF headquarters
+710	P124	enemysplit		The enemy fails to finish because its members want different things
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2073,3 +2074,4 @@
 920	P173	b_marchturns		Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them
 920	P174	b_infected		Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and understands how she failed Ruth
 920	P175	b_tesssaves		Event: Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta
+920	P176	r_enemysplit		Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it

@@ -101,7 +101,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.500.018 | move 21 9 | Relationship | she failed her | Tess Whitford |
 | 100-2.2.b00.610.010 | move 21 9 | Used | who was left without it |  |
 
-## Rulings (111)
+## Rulings (112)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -207,15 +207,16 @@ Beats and rulings, not finished pages.
 | 100-2.2.r19.900.100 | B-0517, changed in part by B-0518 | Ruled | The FAERIS teleports Tess away from the garage before she wants to leave, because it is concerned about Ruth. Back to CADENS HQ, but Ruth is already gone. There FAERIS detects Eidolon and, before Tess can be infected, teleports her home. SETUP: they now have a FAERIS recording and analysis of Eidolon. PAYOFF: this is how the team learns more about Eidolon (where is not placed). Replaces Claude's reading in B-0514 and B-0515 that the drone only moves on her order at the end of move 19. | Tess Whitford, Eidolon, Translocation (FAERIS), The Go Squad, CADENS, FAERIS, The FAERIS recording and analysis of Eidolon |
 | 100-2.2.r00.900.101 | B-0523, changed in part by B-0524 | Ruled | SETUP work to do when it is time (not now): seed two running background threads through Book 2's beats. (1) SETUP: dictators going missing. PAYOFF: Ruth finds Ahdia asleep with the island show on (ending). (2) SETUP: the ongoing Webb trial. PAYOFF: the ruling that he is not indicted breaks during the march (B-0522). | Ahdia Bacchus, Officer Webb, The march, Exile Island, The disappearing dictators |
 | 100-2.2.r00.900.102 | B-0526 | Ruled | Kept as it was (B-0219): at the climax, after the unmasking and Eidolon's pivot, Leta steps in front of the people turning on Ruth (33) and they back off (34). SETUP (now also): Leta petrified by the infection at move 21 (B-0525). PAYOFF: the woman who could not move steps in front of a mob. What brings her out of it, and how she stops them, are not decided. | Leta Owolowo, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Eidolon, Event: Leta steps in front of the people turning on Ruth, and they back off |
-| 100-2.2.r00.900.103 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.104 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.105 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.106 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.107 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.108 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.109 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.110 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.111 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r00.900.103 | B-0528, holding idea | Ruled | The real gap is move 24: why the Secretary of Defense and Whitford step in when Ruth is already beaten. Options Joe named: they want her captured publicly, want the credit, or do not trust Kain to have it. His favorite is the last: the enemy fails to finish because its members want different things. That makes all three of the enemy's misses (24, the miss after it, and 27) feel like one flaw. SETUP: the SecDef and Whitford piece brought up at 24. PAYOFF: move 27, where the enemy's own blunder leans on that piece. Stated as his favorite, so holding. | Harding Kain, Chief John Whitford, The Secretary of Defense, Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it |
+| 100-2.2.r00.900.104 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.105 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.106 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.107 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.108 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.109 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.110 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.111 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.112 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (71)
 

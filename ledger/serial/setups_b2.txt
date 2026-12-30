@@ -767,3 +767,9 @@ S M21:8 Leta is petrified
 R M21:11 around Leta, who has not moved
 P B-0526 Leta steps in front of the people turning on Ruth
 N Joe ruled both halves; putting them together is Claude's reading. What brings Leta out of it, and how she stops them, are not decided.
+= enemysplit|710|The enemy fails to finish because its members want different things
+J? B-0528 "the enemy fails to finish because its members want different things"
+J? B-0528 "it would set up 27, where the enemy's own blunder leans on the piece brought up at 24"
+S* B-0528 the SecDef and Whitford piece brought up at 24
+P* B-0528 the enemy's own blunder leans on that piece
+N Joe called this a favorite, so it is held and not settled. Moves 24 and 27 have no beats.

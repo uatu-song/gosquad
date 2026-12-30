@@ -58,3 +58,5 @@ e r_webbruling T5.2110.031~2899.906 span | The news breaks that Webb will not be
  b B-0522 B-0137
 e r_letastepsin T5.2110.205~2899.985 span | Leta steps in front of the people turning on Ruth, and they back off | moves 33 and 34, after the unmasking and Eidolon's pivot; no beats yet
  b B-0219 B-0526
+e r_enemysplit T5.2110.121~2899.931 span | The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it | move 24; Joe's favorite of three reasons, held; no beats yet
+ b B-0528

@@ -69,7 +69,7 @@ Beats and rulings, not finished pages.
 | 180-1.2.b00.120.061 | move 19 13 | In this class |  | Chief John Whitford |
 | 180-1.2.b00.120.062 | move 21 1 | In this class |  | Chief John Whitford |
 
-## Rulings (74)
+## Rulings (75)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -141,12 +141,13 @@ Beats and rulings, not finished pages.
 | 180-1.2.r00.900.066 | B-0522, changed in part by B-0523 | Ruled | The news that Webb is not indicted breaks during the march. It invites even more mob fear: citizens feeling unsafe and unprotected because of the ruling. Given in answer to laying the rest of the book (moves 21 to 36) across one day with one march, which stands as the holding shape. When in the day the news breaks is not placed. | Officer Webb, Regular police officers |
 | 180-1.2.r00.900.067 | B-0523, changed in part by B-0524 | Ruled | SETUP work to do when it is time (not now): seed two running background threads through Book 2's beats. (1) SETUP: dictators going missing. PAYOFF: Ruth finds Ahdia asleep with the island show on (ending). (2) SETUP: the ongoing Webb trial. PAYOFF: the ruling that he is not indicted breaks during the march (B-0522). | Officer Webb, Regular police officers |
 | 180-1.2.r00.900.068 | B-0524 | Ruled | Book 1 starts with the Carl Tucker Show. That show can make a reappearance in Book 2, as the vehicle for seeding the missing dictators and the ongoing Webb trial (B-0523). SETUP: Book 1's opening. PAYOFF: its return in Book 2. Where it appears is not placed. | Officer Webb, Regular police officers |
-| 180-1.2.r00.900.069 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.070 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.071 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
-| 180-1.2.r00.900.072 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
-| 180-1.2.r00.900.073 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
-| 180-1.2.r00.900.074 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.069 | B-0528, holding idea | Ruled | The real gap is move 24: why the Secretary of Defense and Whitford step in when Ruth is already beaten. Options Joe named: they want her captured publicly, want the credit, or do not trust Kain to have it. His favorite is the last: the enemy fails to finish because its members want different things. That makes all three of the enemy's misses (24, the miss after it, and 27) feel like one flaw. SETUP: the SecDef and Whitford piece brought up at 24. PAYOFF: move 27, where the enemy's own blunder leans on that piece. Stated as his favorite, so holding. | Chief John Whitford |
+| 180-1.2.r00.900.070 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.071 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.072 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
+| 180-1.2.r00.900.073 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
+| 180-1.2.r00.900.074 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.075 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (6)
 

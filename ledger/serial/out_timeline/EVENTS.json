@@ -12884,6 +12884,18 @@
 "seen": []
 },
 {
+"code": "920-P176",
+"at": "T5.2110.121~2899.931",
+"how": "span",
+"title": "The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it",
+"why": "move 24; Joe's favorite of three reasons, held; no beats yet",
+"by": [
+"B-0528"
+],
+"part": [],
+"seen": []
+},
+{
 "code": "920-P158",
 "at": "T5.2110.190~2899.970",
 "how": "span",

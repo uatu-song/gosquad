@@ -1,11 +1,11 @@
 # Setups and payoffs, Book 2 so far
 
-123 setups. Joe's own: 94. Worded by Claude and approved by Joe: 1. A reader's picks: 28. The three kinds are in separate parts of this page.
+124 setups. Joe's own: 95. Worded by Claude and approved by Joe: 1. A reader's picks: 28. The three kinds are in separate parts of this page.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
 | No payoff yet | 9 |  | 7 | 16 |
-| Payoff ruled, no beat yet | 22 |  | 1 | 23 |
+| Payoff ruled, no beat yet | 23 |  | 1 | 24 |
 | Pays off in a later book | 24 |  |  | 24 |
 | Pays off in a provisional beat, expected to change | 5 |  | 4 | 9 |
 | Pays off in a ratified beat | 34 | 1 | 16 | 51 |
@@ -17,7 +17,7 @@
 - "Ruling" means Joe ruled it and no beat has it yet. "Provisional" means moves 8 to 11, which hold the place. [Joe: maybe] means Joe offered it as a maybe. [reader's pick] marks a place Joe did not name, inside a setup that is Joe's.
 - The quotes and places are checked by machine. Which of Joe's messages state a setup, and every reader's pick, is one reader's judgment; the list is not guaranteed to be every one there is.
 
-## Joe's own (94)
+## Joe's own (95)
 
 ### No payoff yet (9)
 
@@ -33,7 +33,7 @@
 | 710-P91 Ryu's backstory with the FAERIS drones | "There's a whole backstory between Ryu and FAERIS drones" (B-0479) | **ruling B-0479** "There is a whole backstory between Ryu and the FAERIS drones" | **move 20 8** "He calls his own" [reader's pick] | open | The backstory itself is not laid out and has no beat. |
 | 720-P38 What Tess glimpses Jericho doing at CADENS | "She glimpses Jericho doing something that he didn't expect her to see but to her means nothing" (B-0519) | **move 20 8a** "She glimpses Jericho doing something" |  | open | What Jericho is doing and what it pays off into are not named yet. |
 
-### Payoff ruled, no beat yet (22)
+### Payoff ruled, no beat yet (23)
 
 | Setup | Joe's words | Planted | Returns | Pays off | Not set yet |
 |---|---|---|---|---|---|
@@ -59,6 +59,7 @@
 | 710-P120 The FAERIS recording of Eidolon teaches the team about it | "now they have a FAERIS recording and analysis of Eidolon for more information that the team learns about it" (B-0517) | **move 20 8a** "The drone turns on the spot, reading something Tess cannot see" |  | **ruling B-0517** "this is how the team learns more about Eidolon" | Where the team learns it is not placed. |
 | 710-P121 The ongoing Webb trial, and the ruling that breaks during the march | "we have to seed the dictators going missing alongside the ongoing Webb trial" (B-0523)<br>"Breaks during the march. It invites even more mob fear" (B-0522) | **ruling B-0523** "the ongoing Webb trial" |  | **ruling B-0522** "The news that Webb is not indicted breaks during the march" | No beat mentions the trial yet; Joe said to seed it when it is time. When in the day the news breaks is not placed. |
 | 750-P15 The Carl Tucker show opens Book 1 and can come back in Book 2 | "Book 1 starts with the Carl Tucker Show. That show can make a reappearance." (B-0524, a maybe) | **Book 1 1:6** "welcome to Carl Tucker Tonight" | **Book 1 30:125** "Welcome to Carl Tucker Tonight" [reader's pick] | **ruling B-0524** "its return in Book 2" | Joe said it can come back. Where it appears is not placed. Using it to carry the missing dictators and the Webb trial is Claude's reading. |
+| 710-P124 The enemy fails to finish because its members want different things | "the enemy fails to finish because its members want different things" (B-0528, a maybe)<br>"it would set up 27, where the enemy's own blunder leans on the piece brought up at 24" (B-0528, a maybe) | **ruling B-0528** "the SecDef and Whitford piece brought up at 24" |  | **ruling B-0528** "the enemy's own blunder leans on that piece" | Joe called this a favorite, so it is held and not settled. Moves 24 and 27 have no beats. |
 
 ### Pays off in a later book (24)
 
