@@ -1422,3 +1422,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-VICTOR, ARCS:CHR-BEN, ARCS:CHR-TESS, ARCS:CHR-RYU, CHAPTERS:CH-2-20, CHAPTERS:CH-2-21, CHAPTERS:CH-2-22; amends B-0471
+
+## 2026-12-30: Move 20 opens with Eidolon's presence, as a moving POV camera (B-0473)
+
+**Joe, verbatim:** "What I'd like is for Eidolon to make their presence felt at the start of Move 20. Something like the POV camera from Evil Dead that tracks through the forest into the house."
+
+**Ruled:** Eidolon makes their presence felt at the start of move 20, with something like the POV camera from Evil Dead that tracks through the forest into the house: a bodiless point of view in motion.
+
+**Filed:** ARCS:CHR-EIDOLON, CHAPTERS:CH-2-20
