@@ -50,7 +50,7 @@ Joe: "Codify flashback". Tess's memory, years ago. Plants Firas's line as nonsen
 
 Theme tags (Claude's readings, not rulings): fear response NEW (3.2 freeze, 3.5 the line, 3.8 the jump); THM-AVOIDANCE-VS-ACTION (3.2, 3.7, 3.8); THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH (3.3 nobody calls to her, 3.6 Firas leaves her to it); THM-HOPE-AND-WHAT-SUSTAINS-IT (3.9, 3.10 the first post); THM-GRIEF-AND-HOW-TO-CARRY-IT (the whole chapter: Firas alive, placed right after the present-day win).
 
-## After the flashback: the debate (present day) — scene set by Joe 2026-12-30; shots NOT laid out
+## After the flashback: the debate (present day) — scene set by Joe 2026-12-30; beats below, ratified
 
 Joe: chapter 3's flashback leads back into the present day, right after the Go Squad beat up the cops and saved the protesters. What is fixed:
 
@@ -64,7 +64,7 @@ Joe: chapter 3's flashback leads back into the present day, right after the Go S
 - Staging (Joe): Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. They get out of the MCC onto the roof and keep walking, undoing their battle suits (an excuse to describe the suits through actions), and enter the penthouse still talking. Some go straight to the kitchen for a snack, others find a cozy spot to be on their phones, and so on, all while the dialogue continues.
 - Ahdia slips into her room.
 
-### The debate (MOVE 2, with the treatment that follows) — beats PROPOSED by Claude 2026-12-30, revised with Joe's additions the same night; NOT ratified
+### The debate (MOVE 2, with the treatment that follows) — laid out by Claude 2026-12-30 with Joe's notes; RATIFIED by Joe 2026-12-30 ("ratify all beat structures up to 11"), B-0353
 
 Joe, 2026-12-30: the debate's three locations are move 2's shots. Move 2 runs from the arrival at the MCC through the debate to the treatment with Ryu.
 
@@ -87,7 +87,7 @@ Outlined like a Curb script (Joe, B-0295): what happens and who takes which side
 11. Leah has checked her phone three times and put it face down each time. The fourth time it rings. It is Victor, from holding. He marched as a civilian and got swept up with the marchers. The argument about whether the cops were doing their jobs stops, because the cops have one of theirs. Everyone talks at once about bail. Leah is the one who goes (Joe): she goes down to the station and bails him out, not Ben.
 12. In the noise, Ahdia's door closes. Nobody sees her go.
 
-## Chapter 4 (move 2, present day) — scene set by Joe 2026-12-29; shots NOT laid out yet
+## Chapter 4 (move 2, present day) — scene set by Joe 2026-12-29; beats below, ratified
 
 Rulings B-0236 to B-0241. What is fixed:
 
@@ -108,7 +108,7 @@ Rulings B-0236 to B-0241. What is fixed:
 - Kain is not a presidential candidate yet. His run begins only after Geneva is assassinated (B-0245).
 
 
-### The treatment — beats PROPOSED by Claude 2026-12-30, revised with Joe's notes the same night; NOT ratified
+### The treatment — laid out by Claude 2026-12-30 with Joe's notes; RATIFIED by Joe 2026-12-30 ("ratify all beat structures up to 11"), B-0353
 
 Same outline style as the debate. Joe's: the scene, Ryu's traits, the crush, the "ingenue" line, CR-7 taking a few hours, the official extraction call, the flirting, the lift exchange and its wording, why she refuses HQ, her staying. Book 1 pages: CR-7 comes in autoinjectors (24:107); Ryu drums his fingers while he reads and stops at bad news (15:111, 16:103); he does equipment inventory (30:241); the MCC was taken from a hangar without paperwork (30:359). The rest is Claude's proposal.
 
@@ -123,7 +123,7 @@ Same outline style as the debate. Joe's: the scene, Ryu's traits, the crush, the
 9. The lift. He has his answer and asks her anyway, and it is the two of them flirting (Joe's dialogue, as typed): "Um Ahdia, can you give me a lift back to HQ?" / "No." / "Why not? That Faeris drone is CADENS property technically." / "So are you, Ryu." / "Okay, so what, too far? What about the convention center. Overseer can take me home." Under her "No": she took CADENS gear at the end of Book 1 and thinks they will nab her if she sets foot in HQ. Bourn knows about it and let it happen. Ahdia does not know that.
 10. CONVENTION CENTER, a service corridor. They are simply there. Ryu thanks her and goes to find Overseer, checking door numbers. She should go home. She does not go yet.
 
-### Leah bails Victor out — beats PROPOSED by Claude 2026-12-30, NOT ratified; where it sits (before or after the treatment) not set
+### Leah bails Victor out — laid out by Claude 2026-12-30 with Joe's notes; RATIFIED by Joe 2026-12-30 ("ratify all beat structures up to 11"), B-0353
 
 Joe's: Leah goes to the station and bails him out, not Ben; their romance shown in the open for the first time; she treats it as casual, he wants more; her skepticism is about how fast they could lose each other. The rest is Claude's proposal.
 
@@ -134,7 +134,7 @@ Joe's: Leah goes to the station and bails him out, not Ben; their romance shown 
 5. She wants to talk about the fight. He spent the evening locked in with the people they saved, and he heard what they said about it. He does not tell her all of it.
 6. THE STEPS OUTSIDE. Two people with no masks on. He takes her hand in the open. She lets him, for one block. Then she needs it for her keys.
 
-### Move 3 and move 4: Ben at the convention, Bourn's step — beats PROPOSED by Claude 2026-12-30, revised with Joe's notes; NOT ratified
+### Move 3 and move 4: Ben at the convention, Bourn's step — laid out by Claude 2026-12-30 with Joe's notes; RATIFIED by Joe 2026-12-30 ("ratify all beat structures up to 11"), B-0353
 
 Joe's (holding): Ben moonlights as security, there as a bodyguard and not as Go Squad; Bourn got him the gig; this hands off to Geneva and Bourn; that interaction comes before Geneva takes the stage and has to move the needle; Geneva is a public figure. Board: move 3 Ben's piece comes out; move 4 the Bourn and CADENS piece steps up, and the shooter takes position unseen; move 5 Geneva. The rest is Claude's proposal.
 
@@ -145,7 +145,7 @@ Joe's (holding): Ben moonlights as security, there as a bodyguard and not as Go 
 5. Ryu comes through the wrong door looking for her, badge crooked. Ben has never met him and reads him as lost staff. Bourn is not surprised to see him. She asks how he got here; he says he got a ride. She knows exactly whose.
 6. Bourn checks the time and leaves them both. We go with her, backstage, to a door with Geneva's name on it. Hand-off.
 
-### Move 5: Geneva and Bourn, backstage — beats PROPOSED by Claude 2026-12-30, NOT ratified
+### Move 5: Geneva and Bourn, backstage — laid out by Claude 2026-12-30 with Joe's notes; RATIFIED by Joe 2026-12-30 ("ratify all beat structures up to 11"), B-0353
 
 Joe's: Geneva and Bourn have a personal, direct tie; their interaction comes before she takes the stage and has to make the reader care; Geneva is a public figure; the election is pivotal for Bourn's agency; Geneva's speech from the old draft is in the book. The rest is Claude's proposal. Nothing here shows what Geneva really is; that is not made known in Book 2.
 
@@ -158,7 +158,7 @@ Joe's: Geneva and Bourn have a personal, direct tie; their interaction comes bef
 7. She puts her shoes on. She gives Bourn the crossed-out page to hold, because she will not need it. At the door she fixes Bourn's collar, the way you would for someone who never lets anyone near her. Then she goes.
 8. Bourn alone for one second with the page in her hand, then the Director again, walking fast toward the wings.
 
-### Move 6: the speech and the shot — beats PROPOSED by Claude 2026-12-30, NOT ratified
+### Move 6: the speech and the shot — laid out by Claude 2026-12-30 with Joe's notes; RATIFIED by Joe 2026-12-30 ("ratify all beat structures up to 11"), B-0353
 
 Joe's: Geneva is shot at move 6; the reader does not know who did it; the shooter's entry and exit are clean, with a hint that FAERIS drones were used; Ben is there as security; Ahdia stayed to listen; the speech from the old draft is in the book. Board: Geneva's piece and the shooter's piece go off together, and what is left behind is the shooter's trail. Note on the old draft speech (5_story_bibles/book_2/scenes/Geneva Speech.md): it is written as a debate against Kain and about a man named Daniel Farah; both are out under tonight's rulings, so its shape is kept here and its particulars are not. Minding Jericho: he is not on the page. The rest is Claude's proposal.
 
@@ -173,7 +173,7 @@ Joe's: Geneva is shot at move 6; the reader does not know who did it; the shoote
 9. Silence. The buzz of the lights. The pages coming down. Blood moving across the polished floor, slowly, as though it has not heard that the hurry is over.
 10. Then the first scream, and the hall breaks.
 
-### Move 7: Ahdia's part — beats PROPOSED by Claude 2026-12-30, NOT ratified
+### Move 7: Ahdia's part — laid out by Claude 2026-12-30 with Joe's notes; RATIFIED by Joe 2026-12-30 ("ratify all beat structures up to 11"), B-0353
 
 Joe, 2026-12-30: "Ahdia's part is just as important as Geneva getting killed." Ruled before (placeholder, B-0179/B-0180): she rewinds time to try to save Geneva and spends more than she can spare; her sidelining begins; the rewind is limited by her life-force drain; readers may take the rewind as what took its toll. Told from outside her head. HOW the rewind fails is Claude's proposal and the main thing for Joe to rule on: here, rewinding leaves her with nothing left to stop the clock, so she has the seconds back and has to cross the hall on foot like anyone.
 
@@ -187,7 +187,7 @@ Joe, 2026-12-30: "Ahdia's part is just as important as Geneva getting killed." R
 8. One sound. The same sound. The same drop. The pages.
 9. Ahdia has stopped halfway down the aisle. The hall breaks around her and she goes down among the legs.
 
-### Move 6 and 7, the rest: the hall afterward and the shooter's side — beats PROPOSED by Claude 2026-12-30, NOT ratified
+### Move 6 and 7, the rest: the hall afterward and the shooter's side — laid out by Claude 2026-12-30 with Joe's notes; RATIFIED by Joe 2026-12-30 ("ratify all beat structures up to 11"), B-0353
 
 Joe: "finish all of them to complete the move." This covers the aftermath in the hall and the shooter's side, with no face. Ruled before: the reader does not know who did it; clean entry and exit; a hint that FAERIS drones were used, which is why CADENS cannot investigate it itself; the squad never closes in on the shooter; Bourn does not know who she can trust inside CADENS. The old draft has Ben call "SNIPER!" with a direction and find the perch empty. Jericho is not on the page. The rest is Claude's proposal.
 
@@ -203,9 +203,9 @@ Joe: "finish all of them to complete the move." This covers the aftermath in the
 
 After this: the ten shots of the tearing (below).
 
-### Move 8: the morning after (Leah's counter, Ahdia benched, Ben held) — beats PROPOSED by Claude 2026-12-30 on Joe's "okay, go to 11 and we'll work from there"; NOT ratified
+### Move 8: the morning after (Leah's counter, Ahdia benched, Ben held) — laid out by Claude 2026-12-30; RATIFIED PROVISIONALLY by Joe 2026-12-30 ("okay ratify 8 to 11 provisionally"), B-0354: holds the place, expected to change (no action or new parkour in it yet)
 
-Rests on: the ten tearing shots sit right after the shot, then this. Eidolon is hidden, the reader sees effects and not the cause. Eidolon amplifies fear that is already there. Ryu diagnoses and explains why Ahdia cannot use her powers for now; the drain runs whether or not she rewinds, and that paradox fascinates him. Dictator news is dropped casually. Claude's, unruled: Leah's counter as the place the fear first shows; why Ben is held; that Ryu tells Ruth about the rewind.
+Rests on: the ten tearing shots sit right after the shot, then this. Eidolon is hidden, the reader sees effects and not the cause. Eidolon amplifies fear that is already there. Ryu diagnoses and explains why Ahdia cannot use her powers for now; the drain runs whether or not she rewinds, and that paradox fascinates him. Dictator news is dropped casually. Claude's, ratified with this section 2026-12-30: Leah's counter as the place the fear first shows; why Ben is held; that Ryu tells Ruth about the rewind.
 
 1. THE COFFEE SHOP, EARLY. Leah opens. The TV over the counter is on the hall, the same eleven seconds on a loop. She mutes it and leaves the picture.
 2. The regulars come in wrong. The two cops who order from her every morning (the debate set them up) take the table facing the door instead of the window. A man leaves his change. A woman asks if the back exit is unlocked.
@@ -216,9 +216,9 @@ Rests on: the ten tearing shots sit right after the shot, then this. Eidolon is 
 7. Ruth: so no buttons. Ryu: no buttons. Ruth looks at the palm of her own glove.
 8. A PRECINCT INTERVIEW ROOM. Ben, still in the security blazer, second coffee untouched. A detective wants to know what he saw on the catwalk. He saw an empty rig and no way in or out. He knows exactly one group of people who come and go like that. He says he saw nothing. They do not let him leave.
 
-### Move 9: Victor gets Ben out; Ruth takes the chair — beats PROPOSED by Claude 2026-12-30; NOT ratified
+### Move 9: Victor gets Ben out; Ruth takes the chair — laid out by Claude 2026-12-30; RATIFIED PROVISIONALLY by Joe 2026-12-30 ("okay ratify 8 to 11 provisionally"), B-0354: holds the place, expected to change (no action or new parkour in it yet)
 
-Rests on: the squad goes back to basics with Ahdia out; Firas haunts Ruth; Kain is not a candidate until Geneva is dead, then he just announces, as an independent; Bourn comes to Ruth through back channels. Claude's, unruled: that Victor is the one who frees Ben and how; that the announcement lands here; Ryu as the back channel.
+Rests on: the squad goes back to basics with Ahdia out; Firas haunts Ruth; Kain is not a candidate until Geneva is dead, then he just announces, as an independent; Bourn comes to Ruth through back channels. Claude's, ratified with this section 2026-12-30: that Victor is the one who frees Ben and how; that the announcement lands here; Ryu as the back channel.
 
 1. THE PRECINCT LOBBY. Victor, who walked out of this building yesterday with a summons, walks back in with a legal-aid lawyer from the community center and a box of pastries for the desk. He knows the desk sergeant's kid by name.
 2. Ben comes out. Neither of them makes anything of it. Ben: "You didn't have to." Victor: "Leah did it for me." It is the first time the two men who disagreed loudest are on the same side of something.
@@ -228,9 +228,9 @@ Rests on: the squad goes back to basics with Ahdia out; Firas haunts Ruth; Kain 
 6. Ben objects, on tactics. Victor answers him before Ruth has to, and then stands where he is, next to her. From here on that is where he stands.
 7. Ryu, at the door, on his way out, awkward: Overseer would like Ms. Bacchus's physician to come in. About her care. He holds out a visitor's badge. It is not about her care.
 
-### Move 10: Ruth goes inside CADENS — beats PROPOSED by Claude 2026-12-30; NOT ratified
+### Move 10: Ruth goes inside CADENS — laid out by Claude 2026-12-30; RATIFIED PROVISIONALLY by Joe 2026-12-30 ("okay ratify 8 to 11 provisionally"), B-0354: holds the place, expected to change (no action or new parkour in it yet)
 
-Rests on: Bourn knows finding the shooter is a long shot given the clean entry and exit; her hope is Ruth, who gets into headquarters as a liaison and works as a secret investigator, watching for anyone she suspects; Bourn does not trust her own people (Claude's, from the hall beats). Claude's, unruled: the cover (Ahdia's physician); Tess in Ruth's ear; the police taking the case as the other side's overreach.
+Rests on: Bourn knows finding the shooter is a long shot given the clean entry and exit; her hope is Ruth, who gets into headquarters as a liaison and works as a secret investigator, watching for anyone she suspects; Bourn does not trust her own people (Claude's, from the hall beats). Claude's, ratified with this section 2026-12-30: the cover (Ahdia's physician); Tess in Ruth's ear; the police taking the case as the other side's overreach.
 
 1. CADENS HQ. Ruth in civilian clothes and a visitor's badge, walked through three doors by Ryu. In her ear, Tess, from the couch, reading her the floor plan off something she should not have.
 2. BOURN'S OFFICE. Door shut, blinds. Bourn does not sit behind the desk. The crossed-out page from Geneva's speech is on it, in a sleeve.
@@ -240,9 +240,9 @@ Rests on: Bourn knows finding the shooter is a long shot given the clean entry a
 6. A WALL OF SCREENS on the way out. Chief Whitford at a press conference: Caledonia PD has taken the convention hall and everything in it. Federal partners thanked and shown the door. Cut to Kain, praising the chief by first name.
 7. Tess, in her ear, goes quiet for the first time. Then: "That's my dad." Ruth keeps walking.
 
-### Move 11: Jericho helps — beats PROPOSED by Claude 2026-12-30; NOT ratified
+### Move 11: Jericho helps — laid out by Claude 2026-12-30; RATIFIED PROVISIONALLY by Joe 2026-12-30 ("okay ratify 8 to 11 provisionally"), B-0354: holds the place, expected to change (no action or new parkour in it yet)
 
-Checked first: what is ruled about Jericho (hired by Bourn after Book 1 as the cataclysm expert; the brief exposition source; may appear through an overt and seemingly helpful act; the reader has no clue; suspicion is drawn at first to Tess because she teleports with the drones). Claude's, unruled: that his help is the thing that turns the suspicion on Tess; that the chance nobody sees is the chief's grab.
+Checked first: what is ruled about Jericho (hired by Bourn after Book 1 as the cataclysm expert; the brief exposition source; may appear through an overt and seemingly helpful act; the reader has no clue; suspicion is drawn at first to Tess because she teleports with the drones). Claude's, ratified with this section 2026-12-30: that his help is the thing that turns the suspicion on Tess; that the chance nobody sees is the chief's grab.
 
 1. A CADENS LAB, glass on three sides. Ryu introduces Ruth to the man Bourn hired after last year: Dr. Raz Jericho. Rumpled, kind, delighted to have a visitor. He offers her the good chair.
 2. Ruth asks her question sideways, as Ahdia's doctor: how does a person get into a sealed room and out again. He treats it as a lovely problem. He draws it on the glass.
