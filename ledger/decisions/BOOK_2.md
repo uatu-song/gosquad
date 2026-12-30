@@ -319,3 +319,11 @@ Ahdia answers, "I'm saying it out loud to see if it sounds less insane." A eyes 
 **Ruled:** Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short.
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-BEN, CHAPTERS:CH-2-03; amends B-0292
+
+## 2026-12-30: Leah bails Victor out (B-0314)
+
+**Joe, verbatim:** "no, it's fine. He gets bailed out but not by Ben. Leah goes down to the station and bails him out. It gives them a chance to illustrate their romance for the first time in the open."
+
+**Ruled:** Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open.
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR, REL:CHR-VICTOR+CHR-LEAH; amends B-0313
