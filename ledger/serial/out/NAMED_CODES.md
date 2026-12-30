@@ -164,7 +164,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ORG-CARL-TUCKER-TONIGHT | 540-1 | Carl Tucker Tonight |
 | ORG-CCPD | 520-1 | Caledonia Police (CCPD) |
 | ORG-GO-SQUAD | 510-1 | The Go Squad |
-| ORG-KAIN-PAC | 530-3 | Kain's PAC |
+| ORG-KAIN-PAC | 530-3 | Kain's foundation |
 | ORG-ROLLER-DERBY | 510-3 | Caledonia Roller Derby team |
 | ORG-TRIOMF | 530-2 | TRIOMF |
 | SEC-AHDIA-ALIVE | 720-11 | Ahdia is alive |
@@ -276,7 +276,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | THR-IS-THE-SEED-DORMANT | 710-79 | The Seed has gone dormant |
 | THR-JERICHO-KIDNAPPING-AND-RESCUE | 710-14 | Rescue Dr. Jericho |
 | THR-KAIN-AND-WHITFORD-LEARN-OF-CADENS | 720-19 | Kain and Whitford learn of CADENS |
-| THR-KAIN-PAC-DONATION | 530-3 | Kain's PAC |
+| THR-KAIN-PAC-DONATION | 530-3 | Kain's foundation |
 | THR-KAIN-RISE-AND-PLANS | 710-13 | Kain collects artifacts |
 | THR-KAIN-TRAP-FOR-THE-GO-SQUAD | 710-53 | The trap at District 7 |
 | THR-MINIVAN-TRAFFIC-STOP | 710-22 | The minivan stop |
@@ -294,7 +294,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | THR-TESS-AND-HER-FATHER | 720-9 | Tess is the Police Chief's daughter |
 | THR-TESS-WANTS-A-NEW-NAME | 710-68 | Tess wants a new name |
 | THR-TIMELINE-SINCE-THE-DOCKS | 910-1 | The story clock |
-| THR-TRIOMF-PLAN-TO-ELIMINATE-AHDIA | 710-83 | The plan to eliminate Ahdia |
+| THR-TRIOMF-PLAN-TO-ELIMINATE-AHDIA | 710-83 | Ahdia matters more than Kain thought |
 | THR-TRUTH-ABOUT-THE-TEAM-POWERS | 720-8 | Ahdia caused the squad's "powers" |
 | THR-UNKNOWN-WOMAN-ENTITY | 720-28 | What Ahdia saw in the hallway |
 | THR-VICTOR-SCRATCHED-OUT-WEDDING-PHOTO | 720-15 | The woman scratched out of Victor's photo |

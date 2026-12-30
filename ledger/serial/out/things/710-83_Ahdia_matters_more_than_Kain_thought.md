@@ -1,11 +1,11 @@
-# 710-83 The plan to eliminate Ahdia
+# 710-83 Ahdia matters more than Kain thought
 
 Story: setups and payoffs. Named code in the ledgers: THR-TRIOMF-PLAN-TO-ELIMINATE-AHDIA.
 
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 1 |
-| 630 Setup planted | 4 |
+| 630 Setup planted | 2 |
 
 ## 610 Used
 
@@ -17,7 +17,5 @@ Story: setups and payoffs. Named code in the ledgers: THR-TRIOMF-PLAN-TO-ELIMINA
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-83.1.30.630.001 | 30:439 | "her death might have consequences we can't predict" |  |
+| 710-83.1.30.630.001 | 30:439 | "the girl is more important than you thought" / "her death might have consequences we can't predict" |  |
 | 710-83.1.30.630.002 | 30:443 | "it had a line through it as of yesterday afternoon" |  |
-| 710-83.1.30.630.003 | 30:445 | "The plan was always to eliminate her" |  |
-| 710-83.1.30.630.004 | 30:447 | "Plans change" (changed) |  |

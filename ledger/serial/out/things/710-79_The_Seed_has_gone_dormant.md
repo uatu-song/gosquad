@@ -4,16 +4,15 @@ Story: setups and payoffs. Named code in the ledgers: THR-IS-THE-SEED-DORMANT, S
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 2 |
+| 610 Used | 1 |
 | 630 Setup planted | 1 |
-| 635 Setup returns | 2 |
+| 635 Setup returns | 1 |
 
 ## 610 Used
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 710-79.1.30.610.001 | 30:429 |  |  |
-| 710-79.1.30.610.002 | 30:445 |  |  |
 
 ## 630 Setup planted
 
@@ -26,4 +25,3 @@ Story: setups and payoffs. Named code in the ledgers: THR-IS-THE-SEED-DORMANT, S
 | Code | Line | What | With |
 |---|---|---|---|
 | 710-79.1.30.635.001 | 30:429 | "The Seed was dormant, we made sure" |  |
-| 710-79.1.30.635.002 | 30:445 | "once the Seed went dormant" |  |

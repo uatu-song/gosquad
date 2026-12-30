@@ -1,6 +1,6 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 23673. Things: 1261.
+Chapters coded: 31 of 31 (all). Rows: 23661. Things: 1261.
 
 ## By chapter
 
@@ -14,7 +14,7 @@ Chapters coded: 31 of 31 (all). Rows: 23673. Things: 1261.
 | 6 | 39 | 39 | 0 | 240 | 163 |
 | 7 | 67 | 67 | 0 | 346 | 250 |
 | 8 | 36 | 36 | 0 | 146 | 42 |
-| 9 | 76 | 75 | 0 | 444 | 148 |
+| 9 | 76 | 75 | 0 | 444 | 147 |
 | 10 | 57 | 57 | 0 | 361 | 161 |
 | 11 | 48 | 48 | 0 | 312 | 206 |
 | 12 | 93 | 93 | 0 | 540 | 192 |
@@ -23,7 +23,7 @@ Chapters coded: 31 of 31 (all). Rows: 23673. Things: 1261.
 | 14b | 115 | 115 | 0 | 718 | 294 |
 | 15 | 168 | 168 | 0 | 807 | 332 |
 | 16 | 74 | 74 | 0 | 502 | 254 |
-| 17 | 153 | 153 | 0 | 747 | 174 |
+| 17 | 153 | 153 | 0 | 748 | 174 |
 | 18 | 84 | 84 | 0 | 462 | 156 |
 | 19 | 100 | 100 | 0 | 509 | 156 |
 | 20 | 145 | 145 | 0 | 658 | 146 |
@@ -36,7 +36,7 @@ Chapters coded: 31 of 31 (all). Rows: 23673. Things: 1261.
 | 27 | 28 | 28 | 0 | 212 | 128 |
 | 28 | 85 | 85 | 0 | 343 | 103 |
 | 29 | 98 | 98 | 0 | 320 | 95 |
-| 30 | 223 | 223 | 0 | 1057 | 313 |
+| 30 | 221 | 221 | 0 | 1051 | 313 |
 
 ## Whose point of view, by chapter
 
@@ -74,8 +74,8 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 27 | Harding Kain 28 |
 | 28 | Ahdia Bacchus 85 |
 | 29 | Ahdia Bacchus 98 |
-| 30 | Ahdia Bacchus 63, Ruth Carter 52, Harding Kain 45, Dr. Ryu Matsuda 43, the narrator 20 |
-| **Book 1** | Ahdia Bacchus 1243, Ruth Carter 699, Tess Whitford 250, Harding Kain 226, Firas Bacchus 164, the narrator 138, Dr. Ryu Matsuda 43, Leah Turner 29, Faraz Bacchus 19, Victor Hernandez 15, Naima Bacchus 13, The mugged woman 2 |
+| 30 | Ahdia Bacchus 63, Ruth Carter 52, Dr. Ryu Matsuda 43, Harding Kain 43, the narrator 20 |
+| **Book 1** | Ahdia Bacchus 1243, Ruth Carter 699, Tess Whitford 250, Harding Kain 224, Firas Bacchus 164, the narrator 138, Dr. Ryu Matsuda 43, Leah Turner 29, Faraz Bacchus 19, Victor Hernandez 15, Naima Bacchus 13, The mugged woman 2 |
 
 ## 100 People, one number each, named or not (thugs, bystanders, voices)
 
@@ -103,7 +103,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 | 1 | 23 | 29 | 19 | 1 | 4 | 25 | 81 | 29 | 44 | 23 | 2 |  |  | 6 | 1 | 25 |  |
 | 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 28 | 94 | 53 | 58 | 23 | 6 |  |  | 7 | 3 | 35 |  |
 | 100-22 | Dr. Jericho | 5:14 | 4 | 30 | 9 | 2 | 5 | 7 | 7 |  |  |  |  | 24 | 1 | 12 | 1 | 5 |  |  |  |  | 1 |  |
-| 100-23 | Harding Kain | 5:27 | 14 | 153 | 22 | 16 | 6 | 29 | 35 | 7 |  |  | 7 | 111 | 14 | 104 | 33 | 25 |  |  | 26 | 3 | 15 |  |
+| 100-23 | Harding Kain | 5:27 | 14 | 153 | 22 | 16 | 6 | 29 | 35 | 7 |  |  | 7 | 110 | 14 | 104 | 33 | 25 |  |  | 26 | 3 | 15 |  |
 | 100-24 | The man with the shotgun at the trapdoor | 5:36 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |  |
 | 100-25 | The warehouse guard with the handgun | 6:41 | 2 |  |  | 2 | 1 | 1 |  |  |  |  |  | 5 |  | 4 | 4 |  |  |  |  |  |  |  |
 | 100-26 | Kain's man who knocks Ruth out | 7:30 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |  |
@@ -160,7 +160,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-77 | The chief of surgery Ruth crossed | 17:99 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  |
 | 100-78 | First vault guard | 17:173 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
 | 100-79 | Second vault guard | 17:173 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
-| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 17:249 | 2 |  | 4 | 2 | 1 |  |  |  |  |  |  | 31 | 4 | 28 |  | 9 |  |  | 1 |  |  |  |
+| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 17:249 | 2 |  | 4 | 2 | 1 |  |  |  |  |  |  | 30 | 4 | 27 |  | 9 |  |  | 1 |  |  |  |
 | 100-81 | Ben's precinct contact | 18:3 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-82 | Megaphone voice at the docks trap | 18:65 |  |  |  | 1 |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |
 | 100-83 | The officer the Tank throws | 18:93 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -220,7 +220,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 180-1 | THE POLICE, everything | 1:9 | 101 | 244 |
 | 180-2 | Street criminals and gangs | 1:16 | 14 | 25 |
 | 180-3 | Kain's hired muscle at the docks | 5:14 | 11 | 30 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 5:14 | 5 | 210 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 5:14 | 5 | 208 |
 | 180-5 | Regular police officers | 9:63 |  | 47 |
 | 180-6 | Police helicopter | 10:28 |  | 13 |
 | 180-7 | Police dogs | 10:39 |  | 3 |
@@ -482,7 +482,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 320-2 | The battle axe from Cambodia | 2:11 | 1 |  |  |  |  |  | 1 |  |  |  |  |
 | 320-3 | The royal weapons and tea sets | 2:11 | 3 |  |  |  |  |  | 4 |  |  |  |  |
 | 320-4 | The scrolls of the chosen one | 2:65 | 1 |  |  |  |  |  | 1 |  |  |  |  |
-| 320-5 | The Hyper Seed | 5:32 | 40 | 14 | 7 |  | 2 | 8 | 26 | 1 | 6 |  | 1 |
+| 320-5 | The Hyper Seed | 5:32 | 39 | 14 | 7 |  | 2 | 8 | 26 | 1 | 6 |  | 1 |
 | 320-6 | The twenty-three cased artifacts | 17:175 |  | 4 | 1 |  |  |  | 3 |  |  |  |  |
 | 320-7 | The Heart of Tamois | 17:181 | 29 | 12 | 4 | 1 |  | 1 | 26 | 2 |  |  |  |
 | 320-8 | The Heart fragments in the four officers | 17:233 |  |  | 1 |  |  | 2 | 4 |  | 2 | 1 | 3 |
@@ -941,7 +941,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 |---|---|---|---|---|---|---|
 | 530-1 | The insurance company | 3:8 |  |  | 1 |  |
 | 530-2 | TRIOMF | 5:32 | 5 | 3 |  | 8 |
-| 530-3 | Kain's PAC | 21:147 | 3 |  |  | 4 |
+| 530-3 | Kain's foundation | 21:147 | 3 |  |  | 4 |
 
 ## 540 Organizations: media
 
@@ -1119,7 +1119,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-52 | Codename Auerbach | 15:313 | 9 | 1 |  | 1 | 7 | 1 | 2 | 2 |  |  |
 | 710-53 | The trap at District 7 | 17:1 |  |  |  |  | 1 |  | 11 | 1 | 2 |  |
 | 710-54 | Kain wants Ruth's research | 17:111 |  |  |  |  |  | 1 | 3 | 2 |  |  |
-| 710-55 | Kain wants the squad eliminated | 17:115 |  |  |  |  |  |  | 1 | 2 |  |  |
+| 710-55 | Kain wants the squad eliminated | 17:115 |  |  |  |  |  |  | 1 | 1 |  |  |
 | 710-56 | CADENS will not go without clearance | 17:135 |  |  |  | 1 | 3 |  | 2 | 4 | 5 |  |
 | 710-57 | The Heart will be used on people | 17:167 |  |  |  |  | 1 |  | 4 |  | 3 |  |
 | 710-58 | The caller wants the squad kept under strain | 17:275 |  |  |  |  |  |  | 5 |  |  |  |
@@ -1143,12 +1143,12 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-76 | "We killed them" | 27:21 |  |  |  |  |  |  | 2 | 1 |  |  |
 | 710-77 | The squad pulls Ahdia back | 29:43 |  |  |  |  |  |  | 1 | 3 | 2 |  |
 | 710-78 | Her skin opens and shows light | 29:71 |  |  |  |  | 1 |  | 1 | 1 | 1 |  |
-| 710-79 | The Seed has gone dormant | 30:91 |  |  |  |  | 2 |  | 1 | 2 |  |  |
+| 710-79 | The Seed has gone dormant | 30:91 |  |  |  |  | 1 |  | 1 | 1 |  |  |
 | 710-80 | Whether the Go Squad goes on | 30:145 |  |  |  |  | 1 |  | 3 | 1 | 4 |  |
 | 710-81 | Ruth's heels lift off the gravel | 30:351 |  |  |  |  |  |  | 1 |  |  |  |
 | 710-82 | Three more Hearts in storage | 30:413 |  |  |  |  |  |  | 1 |  |  |  |
-| 710-83 | The plan to eliminate Ahdia | 30:439 |  |  |  |  | 1 |  | 4 |  |  |  |
-| 710-84 | Someone is not done with Kain | 30:449 |  |  |  |  |  |  | 2 |  |  |  |
+| 710-83 | Ahdia matters more than Kain thought | 30:439 |  |  |  |  | 1 |  | 2 |  |  |  |
+| 710-84 | Someone is not done with Kain | 30:445 |  |  |  |  |  |  | 2 |  |  |  |
 
 ## 720 Story: secrets
 
@@ -1387,7 +1387,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 750-71 | "Hot bait" | 21:65 | 1 |  | 1 |
 | 750-72 | The screenshot Tess saves for Leah | 21:135 | 1 |  |  |
 | 750-73 | Leah's cover as Sophie Clement | 21:147 | 2 |  | 1 |
-| 750-74 | The donation to Kain's PAC | 21:147 | 1 | 1 | 1 |
+| 750-74 | The donation to Kain's foundation | 21:147 | 1 | 1 | 1 |
 | 750-75 | "You'll jinx it" | 21:155 | 2 |  | 1 |
 | 750-76 | The gear hidden in the catering | 21:159 | 1 |  | 3 |
 | 750-77 | The badge cloner | 21:165 | 2 |  | 1 |
@@ -1473,7 +1473,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 650 Occurs |
 |---|---|---|---|---|
-| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 1:8 |  | 24 |
+| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 1:8 |  | 23 |
 | 830-2 | Repetition, refrain and parallel structure | 1:9 |  | 423 |
 | 830-3 | Rhetorical question | 1:9 |  | 24 |
 | 830-4 | Irony (words or situation) | 1:10 |  | 405 |

@@ -224,7 +224,7 @@ Craft: humor.
 | 820-1.1.09.650.212 | 9:10 | Don’t believe the liberal press (Satire (police, media, politics, bureaucracy)) | Carl Tucker |
 | 820-1.1.09.650.213 | 9:12 | being a hard working American (Satire (police, media, politics, bureaucracy)) | Carl Tucker |
 | 820-1.1.09.650.214 | 9:13 | From the criminals, of course (Satire (police, media, politics, bureaucracy), Gallows humor) | The narration, as a joke teller |
-| 820-1.1.09.650.215 | 9:14 | whether statues are next (Satire (police, media, politics, bureaucracy)) | Carl Tucker |
+| 820-1.1.09.650.215 | 9:14 | Are statues next? (Satire (police, media, politics, bureaucracy)) | Carl Tucker |
 | 820-1.1.09.650.216 | 9:20 | Are you with us (Banter and teasing) | Leah Turner |
 | 820-1.1.09.650.217 | 9:27 | birds or planes (Pop-culture jokes) | The narration, as a joke teller |
 | 820-1.1.09.650.218 | 9:33 | Do what (Awkwardness) | Ruth Carter |

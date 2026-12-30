@@ -18,4 +18,4 @@ Groups with no countable members (crowds, squads of police).
 | Code | Line | What | With |
 |---|---|---|---|
 | 190-41.1.30.230.001 | 30:387 | asleep |  |
-| 190-41.1.30.230.002 | 30:455 | asleep, waiting to be worn |  |
+| 190-41.1.30.230.002 | 30:451 | asleep, waiting to be worn |  |

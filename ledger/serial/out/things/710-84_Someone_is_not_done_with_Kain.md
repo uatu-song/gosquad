@@ -10,5 +10,5 @@ Story: setups and payoffs.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-84.1.30.630.001 | 30:449 | "Ask yourself why" |  |
-| 710-84.1.30.630.002 | 30:451 | "She isn't done with you" ("She isn’t done with you, Kain. Any of you.") |  |
+| 710-84.1.30.630.001 | 30:445 | "Ask yourself why" |  |
+| 710-84.1.30.630.002 | 30:447 | "She isn't done with you" |  |

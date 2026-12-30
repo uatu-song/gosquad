@@ -11,4 +11,4 @@ Story: secrets.
 | Code | Line | What | With |
 |---|---|---|---|
 | 720-31.1.30.630.001 | 30:409 | "Thought the Heart made him more than a vessel" |  |
-| 720-31.1.30.630.002 | 30:455 | "every one of them asleep and waiting to be worn" |  |
+| 720-31.1.30.630.002 | 30:451 | "every one of them asleep and waiting to be worn" |  |

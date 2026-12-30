@@ -4,7 +4,7 @@ Craft: literary devices.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 24 |
+| 650 Occurs | 23 |
 
 ## 650 Occurs
 
@@ -23,14 +23,13 @@ Craft: literary devices.
 | 830-1.1.09.650.011 | 9:8 | Well, good evening and welcome |  |
 | 830-1.1.09.650.012 | 9:10 | Mr. Kain has been forthright |  |
 | 830-1.1.09.650.013 | 9:12 | The only crime I see Mr. Kain committing |  |
-| 830-1.1.09.650.014 | 9:14 | He asks the big questions that matter |  |
-| 830-1.1.12.650.015 | 12:131 | The tear stopped halfway down |  |
-| 830-1.1.12.650.016 | 12:133 | So did everything else |  |
-| 830-1.1.14a.650.017 | 14a:57 | Before the ambush makes sense |  |
-| 830-1.1.24.650.018 | 24:1 | The rain was going up |  |
-| 830-1.1.24.650.019 | 24:121 | RATIO |  |
-| 830-1.1.24.650.020 | 24:125 | TOO FAST |  |
-| 830-1.1.24.650.021 | 24:133 | TRY 1:1500 |  |
-| 830-1.1.24.650.022 | 24:139 | SLOW DOWN |  |
-| 830-1.1.30.650.023 | 30:125 | Welcome to Carl Tucker Tonight |  |
-| 830-1.1.30.650.024 | 30:367 | I want to assure the good people |  |
+| 830-1.1.12.650.014 | 12:131 | The tear stopped halfway down |  |
+| 830-1.1.12.650.015 | 12:133 | So did everything else |  |
+| 830-1.1.14a.650.016 | 14a:57 | Before the ambush makes sense |  |
+| 830-1.1.24.650.017 | 24:1 | The rain was going up |  |
+| 830-1.1.24.650.018 | 24:121 | RATIO |  |
+| 830-1.1.24.650.019 | 24:125 | TOO FAST |  |
+| 830-1.1.24.650.020 | 24:133 | TRY 1:1500 |  |
+| 830-1.1.24.650.021 | 24:139 | SLOW DOWN |  |
+| 830-1.1.30.650.022 | 30:125 | Welcome to Carl Tucker Tonight |  |
+| 830-1.1.30.650.023 | 30:367 | I want to assure the good people |  |

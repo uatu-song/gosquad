@@ -1,4 +1,4 @@
-@1-27 ahdia,ryu;29-119 ahdia,bourn;125-193 ruth,victor,leah,tess,ben;191-193 ahdia;197-281 ryu,bourn;285-319 ahdia,ruth,victor,leah,tess,ben;323-357 ruth,victor,leah,tess,ben;359-363 ahdia;349-361 storerobber;367-455 kain;379-381 aides;379-379 elevguard;391-453 caller
+@1-27 ahdia,ryu;29-119 ahdia,bourn;125-193 ruth,victor,leah,tess,ben;191-193 ahdia;197-281 ryu,bourn;285-319 ahdia,ruth,victor,leah,tess,ben;323-357 ruth,victor,leah,tess,ben;359-363 ahdia;349-361 storerobber;367-451 kain;379-381 aides;379-379 elevguard;391-449 caller
 say 121 intercomvoice
 say 381 clearaide
 say 339 ben,victor,leah,tess
@@ -217,14 +217,12 @@ say 427 -
 433 emptytank use; caller act
 435 bellatrix fact doesn't act, arranges; bellatrix,ahdia bond acknowledged her; caller know; auerbach use
 437 kain act
-439 ahdia fact more important than they thought; caller act; girlplan use
+439 ahdia fact more important than Kain thought; caller act; girlplan use
 441 caller act
 443 kain know has a thin file on her; clock when as of yesterday afternoon; ahdia use
-445 kain act; seeddormant use
-447 caller act
-449 caller act tells him he lost the Seed; kain,caller bond; seed use lost; kain feel shut out
-453 caller act leaves; tankroom use
-455 kaincopies body asleep, waiting to be worn; kain act stands among them; kainclones use; tankroom use
+445 caller act tells him he lost the Seed; kain,caller bond; seed use lost; kain feel shut out
+449 caller act leaves; tankroom use
+451 kaincopies body asleep, waiting to be worn; kain act stands among them; kainclones use; tankroom use
 # second pass: things on the line that the first pass left out
 23 timepower use
 181 pajamas use
@@ -327,7 +325,7 @@ not 125 c_guards
 301 ordinary theme
 401 worthy theme a copy kept for its use
 409 worthy theme a copy kept for its use
-449 powerover theme
+445 powerover theme
 291 hall use hauled back out of it
 425 hall use the higher-dimensional space
 395 heartbond use
@@ -336,5 +334,5 @@ not 125 c_guards
 411 heartbond use
 413 heartbond use
 411 clock when how long until the next Heart
-451 caller act warns him from the door; kain,caller bond
-451 tankroom use
+447 caller act warns him from the door; kain,caller bond
+447 tankroom use

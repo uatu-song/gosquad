@@ -1,8 +1,8 @@
 # Book 2 so far: beats and rulings, NOT finished pages
 
 - Shots coded: 31, in chapters 1, 2, 3.
-- Rulings coded: 419 in force (249 for Book 2, 170 for the series). 10 replaced rulings are left out of the counts and listed at the end.
-- Not here: 96 rulings filed under another book.
+- Rulings coded: 423 in force (253 for Book 2, 170 for the series). 10 replaced rulings are left out of the counts and listed at the end.
+- Not here: 97 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - P numbers are provisional. Real numbers follow the order things appear on the finished pages.
 - Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.
@@ -22,7 +22,7 @@
 | 100-20 | Victor Hernandez | 1 | 18 |
 | 100-21 | Leah Turner |  | 17 |
 | 100-22 | Dr. Jericho |  | 29 |
-| 100-23 | Harding Kain |  | 27 |
+| 100-23 | Harding Kain |  | 30 |
 | 100-32 | Chief John Whitford |  | 8 |
 | 100-55 | Director Harriet Bourn |  | 11 |
 | 100-66 | Dr. Ryu Matsuda |  | 17 |
@@ -30,7 +30,7 @@
 | 100-P1 | Korede Owolowo | 11 | 32 |
 | 100-P2 | Leta Owolowo | 3 | 17 |
 | 100-P3 | The riot cop kicked half a block | 1 |  |
-| 100-P4 | Geneva Windrow |  | 45 |
+| 100-P4 | Geneva Windrow |  | 48 |
 | 100-P5 | Isaiah Bennett |  | 4 |
 | 100-P6 | Officer Webb |  | 4 |
 | 100-P7 | Diana (Ahdia Prime) |  | 20 |
@@ -42,7 +42,7 @@
 | 180-1 | THE POLICE, everything | 5 | 33 |
 | 180-4 | TRIOMF and what Kain runs through it, everything |  | 12 |
 | 180-5 | Regular police officers | 5 | 7 |
-| 180-12 | Cosmic beings |  | 40 |
+| 180-12 | Cosmic beings |  | 41 |
 | 180-13 | Kain's copies |  | 9 |
 
 ## 190 Groups with no countable members (crowds, squads of police)
@@ -56,8 +56,8 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 195-8 | Bellatrix |  | 40 |
-| 195-P1 | Eidolon |  | 21 |
+| 195-8 | Bellatrix |  | 41 |
+| 195-P1 | Eidolon |  | 22 |
 | 195-P2 | The Helminth |  | 6 |
 
 ## 210 Tech: FAERIS and its parts

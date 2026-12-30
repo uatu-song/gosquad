@@ -208,7 +208,7 @@ Craft: literary devices.
 | 830-2.1.17.650.196 | 17:135 | Save herself or save her team |  |
 | 830-2.1.17.650.197 | 17:139 | Break the team, break the narrative |  |
 | 830-2.1.17.650.198 | 17:141 | You’re going to sell this |  |
-| 830-2.1.17.650.199 | 17:143 | I’m going to win on this |  |
+| 830-2.1.17.650.199 | 17:143 | I’m going to profit on this |  |
 | 830-2.1.17.650.200 | 17:145 | I want them confident |  |
 | 830-2.1.17.650.201 | 17:163 | He preferred markets |  |
 | 830-2.1.17.650.202 | 17:189 | Older than the solar system |  |

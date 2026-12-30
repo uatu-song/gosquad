@@ -336,4 +336,4 @@ Craft: literary devices.
 | 830-8.1.30.650.324 | 30:351 | Then the gravel let go of her |  |
 | 830-8.1.30.650.325 | 30:353 | a machine that belonged to nobody hummed |  |
 | 830-8.1.30.650.326 | 30:373 | because the room wanted one |  |
-| 830-8.1.30.650.327 | 30:453 | The door took her and closed |  |
+| 830-8.1.30.650.327 | 30:449 | The door took her and closed |  |

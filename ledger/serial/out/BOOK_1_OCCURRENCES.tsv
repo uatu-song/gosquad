@@ -4980,18 +4980,17 @@ code	thing	concept	chapter:line	what	with
 810-15.1.09.800.007	Impunity of the powerful	Theme	9:13		520-1 Caledonia Police (CCPD)
 100-1.1.09.850.005	Firas Bacchus	Holds point of view	9:13	line 13	
 840-3.1.09.860.111	The narration, as a joke teller	Makes a joke	9:13	From the criminals, of course	820-2 Satire (police, media, politics, bureaucracy), 820-14 Gallows humor, 100-1 Firas Bacchus
-100-3.1.09.400.007	Carl Tucker	Speaks	9:14	He asks the big questions that matter, like questions of whether statu	
+100-3.1.09.400.007	Carl Tucker	Speaks	9:14	Are statues next? George Washington? Thomas Jefferson? It's not a joke	
 100-3.1.09.600.002	Carl Tucker	Acts	9:14	defends statues	
 740-57.1.09.610.001	George Washington	Used	9:14		
 740-58.1.09.610.001	Thomas Jefferson	Used	9:14		
 840-1.1.09.650.046	All point-of-view stretches	Occurs	9:14	Narrator outside any one person, or moving between people: lines 14 to 15	840-2 Narrator outside any one person, or moving between people
-830-1.1.09.650.014	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	9:14	He asks the big questions that matter	
-820-2.1.09.650.010	Satire (police, media, politics, bureaucracy)	Occurs	9:14	whether statues are next	100-3 Carl Tucker
-820-1.1.09.650.215	All jokes	Occurs	9:14	whether statues are next (Satire (police, media, politics, bureaucracy))	100-3 Carl Tucker
+820-2.1.09.650.010	Satire (police, media, politics, bureaucracy)	Occurs	9:14	Are statues next?	100-3 Carl Tucker
+820-1.1.09.650.215	All jokes	Occurs	9:14	Are statues next? (Satire (police, media, politics, bureaucracy))	100-3 Carl Tucker
 830-4.1.09.650.072	Irony (words or situation)	Occurs	9:14	It’s not a joke	
 910-1.1.09.700.100	The story clock	Time	9:14	a hundred and fifty years ago	
 840-2.1.09.850.012	Narrator outside any one person, or moving between people	Holds point of view	9:14	lines 14 to 15	
-100-3.1.09.860.004	Carl Tucker	Makes a joke	9:14	whether statues are next	820-2 Satire (police, media, politics, bureaucracy)
+100-3.1.09.860.004	Carl Tucker	Makes a joke	9:14	Are statues next?	820-2 Satire (police, media, politics, bureaucracy)
 100-32.1.09.110.002	Chief John Whitford	Named	9:15		
 180-1.1.09.120.012	THE POLICE, everything	In this class	9:15		520-1 Caledonia Police (CCPD), 100-32 Chief John Whitford, 730-1 How Caledonia is policed
 100-32.1.09.200.002	Chief John Whitford	Fact	9:15	has outlasted many mayors	
@@ -7322,7 +7321,7 @@ code	thing	concept	chapter:line	what	with
 610-1.1.12.610.011	Time power	Used	12:131	the tear stops	
 610-1.1.12.640.001	Time power	Pays off	12:131	"The tear stopped halfway down"	
 830-18.1.12.650.016	Cliffhanger or closing hook	Occurs	12:131	The tear stopped halfway down	
-830-1.1.12.650.015	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	12:131	The tear stopped halfway down	
+830-1.1.12.650.014	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	12:131	The tear stopped halfway down	
 100-2.1.12.110.202	Ruth Carter	Named	12:133		
 100-20.1.12.110.035	Victor Hernandez	Named	12:133		
 610-1.1.12.200.001	Time power	Fact	12:133	everything stops, dust included	
@@ -7333,7 +7332,7 @@ code	thing	concept	chapter:line	what	with
 610-1.1.12.640.002	Time power	Pays off	12:133	"So did everything else"	
 840-1.1.12.650.067	All point-of-view stretches	Occurs	12:133	Ahdia Bacchus: lines 133 to 151	100-12 Ahdia Bacchus
 830-5.1.12.650.066	Simile	Occurs	12:133	hung like stars	
-830-1.1.12.650.016	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	12:133	So did everything else	
+830-1.1.12.650.015	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	12:133	So did everything else	
 830-2.1.12.650.093	Repetition, refrain and parallel structure	Occurs	12:133	so nothing did	
 100-12.1.12.850.016	Ahdia Bacchus	Holds point of view	12:133	lines 133 to 151	
 100-12.1.12.100.011	Ahdia Bacchus	On the page	12:135	lines 135 to 151	
@@ -8829,7 +8828,7 @@ code	thing	concept	chapter:line	what	with
 210-1.1.14a.610.005	FAERIS drone (the unit that tracks Ahdia)	Used	14a:57		
 710-41.1.14a.635.001	The police ambush, shown	Setup returns	14a:57	"Before the ambush makes sense"	
 720-14.1.14a.635.001	CADENS was testing Ahdia	Setup returns	14a:57	"what we wanted to know"	
-830-1.1.14a.650.017	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	14a:57	Before the ambush makes sense	
+830-1.1.14a.650.016	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	14a:57	Before the ambush makes sense	
 910-1.1.14a.700.166	The story clock	Time	14a:57	that night	
 440-3.1.14a.110.003	CADENS conference room	Named	14a:61		
 100-12.1.14a.240.119	Ahdia Bacchus	Mind	14a:61	pulled into memory	
@@ -12847,18 +12846,19 @@ code	thing	concept	chapter:line	what	with
 350-79.1.17.610.007	Kain's desk in the tower office	Used	17:139	his chair	
 510-1.1.17.610.017	The Go Squad	Used	17:139	the team	
 830-2.1.17.650.197	Repetition, refrain and parallel structure	Occurs	17:139	Break the team, break the narrative	
-100-23.1.17.800.012	Harding Kain	Theme	17:139	strong enough to protect them from chaos	810-5 Fear sold as safety
-810-5.1.17.800.005	Fear sold as safety	Theme	17:139	strong enough to protect them from chaos	100-23 Harding Kain
+100-23.1.17.800.012	Harding Kain	Theme	17:139	something strong enough to protect them from chaos	810-5 Fear sold as safety
+810-5.1.17.800.005	Fear sold as safety	Theme	17:139	something strong enough to protect them from chaos	100-23 Harding Kain
 180-1.1.17.120.147	THE POLICE, everything	In this class	17:141		100-32 Chief John Whitford
 100-32.1.17.400.023	Chief John Whitford	Speaks	17:141	You're going to sell this.	
 100-32.1.17.600.011	Chief John Whitford	Acts	17:141	sees that Kain will sell it	
 830-2.1.17.650.198	Repetition, refrain and parallel structure	Occurs	17:141	You’re going to sell this	
 810-5.1.17.800.006	Fear sold as safety	Theme	17:141		
 100-23.1.17.240.012	Harding Kain	Mind	17:143	certain	
-100-23.1.17.400.034	Harding Kain	Speaks	17:143	I'm going to win on this.	
-830-2.1.17.650.199	Repetition, refrain and parallel structure	Occurs	17:143	I’m going to win on this	
+100-23.1.17.400.034	Harding Kain	Speaks	17:143	I'm going to profit on this.	
+100-23.1.17.600.021	Harding Kain	Acts	17:143	means to profit on it	
+830-2.1.17.650.199	Repetition, refrain and parallel structure	Occurs	17:143	I’m going to profit on this	
 100-23.1.17.400.035	Harding Kain	Speaks	17:145	Set the trap. I want them confident. I want them thinking they're prot	
-100-23.1.17.600.021	Harding Kain	Acts	17:145	wants them overconfident	
+100-23.1.17.600.022	Harding Kain	Acts	17:145	wants them overconfident	
 330-14.1.17.610.005	Kain's parking-structure footage	Used	17:145		
 710-53.1.17.630.003	The trap at District 7	Setup planted	17:145	"Set the trap" (wants them overconfident)	
 830-5.1.17.650.134	Simile	Occurs	17:145	tone he used for confirming wire transfers	
@@ -12880,7 +12880,7 @@ code	thing	concept	chapter:line	what	with
 330-15.1.17.610.007	The CLASSIFIED folder	Used	17:151	collected	
 330-16.1.17.610.003	The VULNERABILITIES document	Used	17:151	collected	
 100-23.1.17.400.037	Harding Kain	Speaks	17:153	What?	
-100-23.1.17.600.022	Harding Kain	Acts	17:153	asks what	
+100-23.1.17.600.023	Harding Kain	Acts	17:153	asks what	
 100-32.1.17.110.021	Chief John Whitford	Named	17:155		
 520-5.1.17.110.019	CADENS	Named	17:155		
 180-1.1.17.120.150	THE POLICE, everything	In this class	17:155		100-32 Chief John Whitford
@@ -12893,7 +12893,7 @@ code	thing	concept	chapter:line	what	with
 180-1.1.17.120.151	THE POLICE, everything	In this class	17:157		100-32 Chief John Whitford
 100-32.1.17.240.007	Chief John Whitford	Mind	17:157	uneasy for days	
 100-32.1.17.400.027	Chief John Whitford	Speaks	17:157	Maybe they are enhanced,	
-100-23.1.17.600.023	Harding Kain	Acts	17:157	waits	
+100-23.1.17.600.024	Harding Kain	Acts	17:157	waits	
 910-1.1.17.700.266	The story clock	Time	17:157	for days	
 520-5.1.17.110.020	CADENS	Named	17:159		
 180-1.1.17.120.152	THE POLICE, everything	In this class	17:159		100-32 Chief John Whitford
@@ -12901,7 +12901,7 @@ code	thing	concept	chapter:line	what	with
 100-32.1.17.600.014	Chief John Whitford	Acts	17:159	suspects CADENS enhanced them	
 830-5.1.17.650.135	Simile	Occurs	17:159	like a man testing ice	
 100-23.1.17.400.038	Harding Kain	Speaks	17:161	Or maybe someone else did.	
-100-23.1.17.600.024	Harding Kain	Acts	17:161	suggests someone else	
+100-23.1.17.600.025	Harding Kain	Acts	17:161	suggests someone else	
 720-8.1.17.635.006	Ahdia caused the squad's "powers"	Setup returns	17:161	"maybe someone else did"	
 100-23.1.17.110.063	Harding Kain	Named	17:163		
 100-23.1.17.200.010	Harding Kain	Fact	17:163	fortune built on knowing	
@@ -12913,7 +12913,7 @@ code	thing	concept	chapter:line	what	with
 830-14.1.17.650.068	Dramatic irony (the reader knows more than a character)	Occurs	17:163	whatever lived inside that blur	
 100-23.1.17.110.064	Harding Kain	Named	17:165		
 100-23.1.17.400.039	Harding Kain	Speaks	17:165	If they're enhanced, we'll need more than conventional force to stop t	
-100-23.1.17.600.025	Harding Kain	Acts	17:165	wants more than conventional force	
+100-23.1.17.600.026	Harding Kain	Acts	17:165	wants more than conventional force	
 350-79.1.17.610.008	Kain's desk in the tower office	Used	17:165		
 610-14.1.17.610.001	Tank strength	Used	17:165	planned	
 180-1.1.17.120.153	THE POLICE, everything	In this class	17:167		100-32 Chief John Whitford
@@ -12924,7 +12924,7 @@ code	thing	concept	chapter:line	what	with
 100-22.1.17.110.002	Dr. Jericho	Named	17:169		
 100-23.1.17.400.040	Harding Kain	Speaks	17:169	Get Dr. Jericho from holding. It's time we had another conversation ab	
 100-22.1.17.600.003	Dr. Jericho	Acts	17:169	called from holding	
-100-23.1.17.600.026	Harding Kain	Acts	17:169		
+100-23.1.17.600.027	Harding Kain	Acts	17:169		
 100-23.1.17.610.021	Harding Kain	Used	17:169		340-10 Kain's rings
 340-10.1.17.610.010	Kain's rings	Used	17:169		100-23 Harding Kain
 250-18.1.17.610.002	Kain's intercom	Used	17:169		
@@ -12968,7 +12968,7 @@ code	thing	concept	chapter:line	what	with
 180-4.1.17.120.106	TRIOMF and what Kain runs through it, everything	In this class	17:175		450-8 The vault under the tower, 180-9 Kain's armed guards (tower and mansion)
 320-6.1.17.210.001	The twenty-three cased artifacts	Looks	17:175	lit from below, angles that don't resolve	
 100-23.1.17.400.041	Harding Kain	Speaks	17:175	Walk me through them again,	
-100-23.1.17.600.027	Harding Kain	Acts	17:175	has him go through them	
+100-23.1.17.600.028	Harding Kain	Acts	17:175	has him go through them	
 450-8.1.17.610.002	The vault under the tower	Used	17:175		
 710-13.1.17.630.003	Kain collects artifacts	Setup planted	17:175	"twenty-three of them"	
 830-14.1.17.650.069	Dramatic irony (the reader knows more than a character)	Occurs	17:175	angles that did not properly resolve	
@@ -12979,7 +12979,7 @@ code	thing	concept	chapter:line	what	with
 350-81.1.17.610.002	The steel table in the vault	Used	17:177		
 100-22.1.17.620.001	Dr. Jericho	Knows	17:177		
 100-23.1.17.400.042	Harding Kain	Speaks	17:179	And the others?	
-100-23.1.17.600.028	Harding Kain	Acts	17:179	presses	
+100-23.1.17.600.029	Harding Kain	Acts	17:179	presses	
 100-23.1.17.110.068	Harding Kain	Named	17:181		
 100-22.1.17.110.005	Dr. Jericho	Named	17:181		
 320-7.1.17.110.001	The Heart of Tamois	Named	17:181		
@@ -12987,7 +12987,7 @@ code	thing	concept	chapter:line	what	with
 100-22.1.17.400.002	Dr. Jericho	Speaks	17:181	The Heart of Tamois,	
 320-7.1.17.610.001	The Heart of Tamois	Used	17:181	named	
 100-23.1.17.400.043	Harding Kain	Speaks	17:183	Tell me.	
-100-23.1.17.600.029	Harding Kain	Acts	17:183	presses	
+100-23.1.17.600.030	Harding Kain	Acts	17:183	presses	
 100-22.1.17.110.006	Dr. Jericho	Named	17:185		
 460-10.1.17.110.001	The Maghreb dig site	Named	17:185		
 320-7.1.17.200.001	The Heart of Tamois	Fact	17:185	from the Maghreb, carbon dated 4.7 billion years	
@@ -13006,7 +13006,7 @@ code	thing	concept	chapter:line	what	with
 830-5.1.17.650.137	Simile	Occurs	17:191	like a slow heartbeat	
 830-2.1.17.650.203	Repetition, refrain and parallel structure	Occurs	17:191	Red, then amber, then red again	
 100-23.1.17.400.045	Harding Kain	Speaks	17:193	What does it do?	
-100-23.1.17.600.030	Harding Kain	Acts	17:193	asks what it does	
+100-23.1.17.600.031	Harding Kain	Acts	17:193	asks what it does	
 320-7.1.17.200.003	The Heart of Tamois	Fact	17:195	electromagnetic readings, temporal distortions	
 100-22.1.17.230.002	Dr. Jericho	Body	17:195	shaking to the shoulders	
 100-22.1.17.400.005	Dr. Jericho	Speaks	17:195	We don't know. Not exactly. The electromagnetic readings were off the 	
@@ -13026,11 +13026,11 @@ code	thing	concept	chapter:line	what	with
 910-1.1.17.700.269	The story clock	Time	17:199	under two seconds	
 100-23.1.17.110.070	Harding Kain	Named	17:201		
 100-23.1.17.400.047	Harding Kain	Speaks	17:201	Figure it out,	
-100-23.1.17.600.031	Harding Kain	Acts	17:201	orders him to figure it out	
+100-23.1.17.600.032	Harding Kain	Acts	17:201	orders him to figure it out	
 100-22.1.17.240.004	Dr. Jericho	Mind	17:203	stunned	
 100-22.1.17.400.007	Dr. Jericho	Speaks	17:203	What?	
 100-23.1.17.400.048	Harding Kain	Speaks	17:205	What it does. How it works. Whether it's useful.	
-100-23.1.17.600.032	Harding Kain	Acts	17:205	sets the job	
+100-23.1.17.600.033	Harding Kain	Acts	17:205	sets the job	
 180-4.1.17.120.107	TRIOMF and what Kain runs through it, everything	In this class	17:207		450-8 The vault under the tower
 450-8.1.17.200.001	The vault under the tower	Fact	17:207	has equipment and monitoring	
 100-23.1.17.400.049	Harding Kain	Speaks	17:207	You have everything you need here. Equipment. Monitoring systems. Time	
@@ -13045,7 +13045,7 @@ code	thing	concept	chapter:line	what	with
 910-1.1.17.700.270	The story clock	Time	17:209	for years	
 100-22.1.17.200.004	Dr. Jericho	Fact	17:211	an anthropologist	
 100-23.1.17.400.050	Harding Kain	Speaks	17:211	Then find them. You're an anthropologist. You study dead civilizations	
-100-23.1.17.600.033	Harding Kain	Acts	17:211		
+100-23.1.17.600.034	Harding Kain	Acts	17:211		
 100-22.1.17.110.007	Dr. Jericho	Named	17:213		
 100-22.1.17.220.001	Dr. Jericho	Wears	17:213	slid down	340-28 Jericho's glasses
 340-28.1.17.220.001	Jericho's glasses	Wears	17:213	slid down	100-22 Dr. Jericho
@@ -13053,7 +13053,7 @@ code	thing	concept	chapter:line	what	with
 100-22.1.17.600.005	Dr. Jericho	Acts	17:213	asks how long	
 910-1.1.17.700.271	The story clock	Time	17:213	in how long	
 100-23.1.17.400.051	Harding Kain	Speaks	17:215	Forty-eight hours.	
-100-23.1.17.600.034	Harding Kain	Acts	17:215		
+100-23.1.17.600.035	Harding Kain	Acts	17:215		
 830-2.1.17.650.204	Repetition, refrain and parallel structure	Occurs	17:215	Forty-eight hours	
 910-1.1.17.700.272	The story clock	Time	17:215	forty-eight hours	
 100-22.1.17.400.010	Dr. Jericho	Speaks	17:217	That's impossible.	
@@ -13067,7 +13067,7 @@ code	thing	concept	chapter:line	what	with
 100-22.1.17.220.002	Dr. Jericho	Wears	17:221		340-28 Jericho's glasses
 340-28.1.17.220.002	Jericho's glasses	Wears	17:221		100-22 Dr. Jericho
 100-23.1.17.400.053	Harding Kain	Speaks	17:221	Dr. Jericho? You've spent your career studying dead civilizations. Obj	
-100-23.1.17.600.035	Harding Kain	Acts	17:221	parting line	
+100-23.1.17.600.036	Harding Kain	Acts	17:221	parting line	
 450-8.1.17.610.003	The vault under the tower	Used	17:221		
 710-57.1.17.630.002	The Heart will be used on people	Setup planted	17:221	"if their solutions still work"	
 830-4.1.17.650.206	Irony (words or situation)	Occurs	17:221	if their solutions still work	
@@ -13086,7 +13086,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.17.110.071	Harding Kain	Named	17:225		
 180-4.1.17.120.110	TRIOMF and what Kain runs through it, everything	In this class	17:225		450-8 The vault under the tower, 450-9 The tower elevator
 100-23.1.17.400.054	Harding Kain	Speaks	17:225	He'll do it.	
-100-23.1.17.600.036	Harding Kain	Acts	17:225	certain	
+100-23.1.17.600.037	Harding Kain	Acts	17:225	certain	
 450-8.1.17.610.005	The vault under the tower	Used	17:225		
 450-9.1.17.610.001	The tower elevator	Used	17:225		
 180-1.1.17.120.155	THE POLICE, everything	In this class	17:227		100-32 Chief John Whitford
@@ -13095,7 +13095,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.17.110.072	Harding Kain	Named	17:229		
 320-7.1.17.110.002	The Heart of Tamois	Named	17:229		
 100-23.1.17.400.055	Harding Kain	Speaks	17:229	After, we test the Heart. See if the transformation can be controlled.	
-100-23.1.17.600.037	Harding Kain	Acts	17:229	create something to stop the enhanced	
+100-23.1.17.600.038	Harding Kain	Acts	17:229	create something to stop the enhanced	
 610-14.1.17.610.002	Tank strength	Used	17:229		
 610-16.1.17.610.001	The Heart's power: bonding with a body and remaking it	Used	17:229		
 710-57.1.17.630.003	The Heart will be used on people	Setup planted	17:229	"strong enough to stop enhanced individuals" (create something to stop the enhanced)	
@@ -13106,7 +13106,7 @@ code	thing	concept	chapter:line	what	with
 810-19.1.17.800.004	Power without oversight	Theme	17:231		100-23 Harding Kain
 510-1.1.17.110.031	The Go Squad	Named	17:233		
 100-23.1.17.400.056	Harding Kain	Speaks	17:233	I'm talking about leveling the playing field. Go Squad has powers they	
-100-23.1.17.600.038	Harding Kain	Acts	17:233	"leveling the playing field"	
+100-23.1.17.600.039	Harding Kain	Acts	17:233	"leveling the playing field"	
 720-8.1.17.610.014	Ahdia caused the squad's "powers"	Used	17:233		
 610-4.1.17.610.008	The Go Squad's powers, spoken of as a set	Used	17:233		
 320-8.1.17.630.001	The Heart fragments in the four officers	Setup planted	17:233	"We're going to match them"	
@@ -13139,7 +13139,7 @@ code	thing	concept	chapter:line	what	with
 180-1.1.17.120.160	THE POLICE, everything	In this class	17:245		100-32 Chief John Whitford
 180-4.1.17.120.111	TRIOMF and what Kain runs through it, everything	In this class	17:245		450-8 The vault under the tower, 450-9 The tower elevator
 100-23.1.17.400.059	Harding Kain	Speaks	17:245	Carter gets to watch her team fall apart. Gets to choose between savin	
-100-23.1.17.600.039	Harding Kain	Acts	17:245	Ruth must watch her team fall apart	
+100-23.1.17.600.040	Harding Kain	Acts	17:245	Ruth must watch her team fall apart	
 100-32.1.17.600.021	Chief John Whitford	Acts	17:245	watches the floor numbers	
 720-8.1.17.610.015	Ahdia caused the squad's "powers"	Used	17:245		
 450-8.1.17.610.006	The vault under the tower	Used	17:245		
@@ -13153,7 +13153,7 @@ code	thing	concept	chapter:line	what	with
 180-4.1.17.120.112	TRIOMF and what Kain runs through it, everything	In this class	17:249		190-26 Kain's engineers, 450-6 Kain's office over the city, 450-7 The window of Kain's tower office
 330-18.1.17.200.001	Kain's credenza phone	Fact	17:249	no line into the building, no wire found	
 100-80.1.17.200.001	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Fact	17:249	both earlier tips were perfect	
-100-23.1.17.600.040	Harding Kain	Acts	17:249	sits alone	
+100-23.1.17.600.041	Harding Kain	Acts	17:249	sits alone	
 190-26.1.17.610.001	Kain's engineers	Used	17:249		
 450-7.1.17.610.005	The window of Kain's tower office	Used	17:249	the skyline	
 450-6.1.17.610.005	Kain's office over the city	Used	17:249		
@@ -13170,7 +13170,7 @@ code	thing	concept	chapter:line	what	with
 720-21.1.17.630.002	The caller works with Kain	Setup planted	17:251	"like someone who had learned English as a technical specification"	
 830-5.1.17.650.138	Simile	Occurs	17:251	English as a technical specification	
 100-23.1.17.400.060	Harding Kain	Speaks	17:253	I'm listening,	
-100-23.1.17.600.041	Harding Kain	Acts	17:253	listens	
+100-23.1.17.600.042	Harding Kain	Acts	17:253	listens	
 320-7.1.17.110.004	The Heart of Tamois	Named	17:255		
 100-80.1.17.400.002	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	17:255	The Heart of Tamois. You have acquired it.	
 100-80.1.17.620.001	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Knows	17:255	he has it	320-7 The Heart of Tamois
@@ -13207,7 +13207,7 @@ code	thing	concept	chapter:line	what	with
 830-15.1.17.650.120	Foreshadowing	Occurs	17:267	His civilization	
 830-14.1.17.650.074	Dramatic irony (the reader knows more than a character)	Occurs	17:267	His civilization	
 100-23.1.17.400.063	Harding Kain	Speaks	17:269	You're offering to help.	
-100-23.1.17.600.042	Harding Kain	Acts	17:269	names the offer	
+100-23.1.17.600.043	Harding Kain	Acts	17:269	names the offer	
 100-80.1.17.200.002	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Fact	17:271	wants the artifacts gathered and tested	
 100-80.1.17.400.006	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	17:271	I am offering partnership. You require tools to neutralize enhanced in	
 100-80.1.17.500.001	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Relationship	17:271	offers partnership	100-23 Harding Kain
@@ -13215,7 +13215,7 @@ code	thing	concept	chapter:line	what	with
 710-13.1.17.610.001	Kain collects artifacts	Used	17:271		
 720-21.1.17.630.006	The caller works with Kain	Setup planted	17:271	"I am offering partnership"	
 100-23.1.17.400.064	Harding Kain	Speaks	17:273	What do you want in return?	
-100-23.1.17.600.043	Harding Kain	Acts	17:273	asks the price	
+100-23.1.17.600.044	Harding Kain	Acts	17:273	asks the price	
 100-80.1.17.400.007	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	17:275	The subjects kept under strain. No rest. No relief. No end to it.	
 100-80.1.17.600.004	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	17:275	wants the subjects kept under strain, with no rest, no relief and no end	
 710-58.1.17.630.001	The caller wants the squad kept under strain	Setup planted	17:275	"The subjects kept under strain. No rest. No relief. No end to it"	
@@ -13227,7 +13227,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.17.620.012	Harding Kain	Knows	17:277		
 830-15.1.17.650.121	Foreshadowing	Occurs	17:277	“subjects.”	
 100-23.1.17.400.065	Harding Kain	Speaks	17:279	Why?	
-100-23.1.17.600.044	Harding Kain	Acts	17:279	asks why	
+100-23.1.17.600.045	Harding Kain	Acts	17:279	asks why	
 320-5.1.17.110.018	The Hyper Seed	Named	17:281		
 320-7.1.17.110.006	The Heart of Tamois	Named	17:281		
 100-23.1.17.200.013	Harding Kain	Fact	17:281	wants the Seed back	
@@ -13245,7 +13245,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.17.800.015	Harding Kain	Theme	17:283	the cost carried by others	810-15 Impunity of the powerful
 810-15.1.17.800.013	Impunity of the powerful	Theme	17:283	the cost carried by others	100-23 Harding Kain
 100-23.1.17.400.066	Harding Kain	Speaks	17:285	What are the activation protocols?	
-100-23.1.17.600.045	Harding Kain	Acts	17:285	asks for the protocols	
+100-23.1.17.600.046	Harding Kain	Acts	17:285	asks for the protocols	
 100-22.1.17.110.010	Dr. Jericho	Named	17:287		
 100-80.1.17.400.009	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	17:287	I will provide them when Dr. Jericho has completed his preliminary ana	
 100-80.1.17.600.006	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	17:287	promises them in forty-eight hours	
@@ -13263,7 +13263,7 @@ code	thing	concept	chapter:line	what	with
 830-13.1.17.650.060	Callback to an earlier page	Occurs	17:289	As you specified	
 910-1.1.17.700.277	The story clock	Time	17:289	an hour ago	
 100-23.1.17.400.067	Harding Kain	Speaks	17:291	And you'll have what you need.	
-100-23.1.17.600.046	Harding Kain	Acts	17:291		
+100-23.1.17.600.047	Harding Kain	Acts	17:291		
 100-80.1.17.400.010	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	17:293	Correct.	
 100-80.1.17.600.008	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	17:293		
 100-80.1.17.400.011	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	17:295	The subjects display capabilities beyond conventional enhancement. Thi	
@@ -13272,7 +13272,7 @@ code	thing	concept	chapter:line	what	with
 100-80.1.17.620.004	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Knows	17:295	the squad's abilities go beyond enhancement	
 520-5.1.17.110.021	CADENS	Named	17:297		
 100-23.1.17.400.068	Harding Kain	Speaks	17:297	CADENS?	
-100-23.1.17.600.047	Harding Kain	Acts	17:297	guesses CADENS	
+100-23.1.17.600.048	Harding Kain	Acts	17:297	guesses CADENS	
 520-5.1.17.110.022	CADENS	Named	17:299		
 520-5.1.17.200.016	CADENS	Fact	17:299	observes, does not enhance	
 100-80.1.17.400.012	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	17:299	No. CADENS observes. They do not enhance.	
@@ -13300,7 +13300,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.17.400.070	Harding Kain	Speaks	17:307	I'll have Jericho proceed as planned,	
 100-23.1.17.500.011	Harding Kain	Relationship	17:307	deal made	100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)
 100-80.1.17.500.002	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Relationship	17:307	deal made	100-23 Harding Kain
-100-23.1.17.600.048	Harding Kain	Acts	17:307	agrees to proceed	
+100-23.1.17.600.049	Harding Kain	Acts	17:307	agrees to proceed	
 320-7.1.17.110.007	The Heart of Tamois	Named	17:309		
 100-80.1.17.400.015	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	17:309	Excellent. I will contact you in forty-eight hours. The Heart will be 	
 100-80.1.17.600.012	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	17:309	all ready in forty-eight hours; the subjects will have no rest	
@@ -16335,8 +16335,8 @@ code	thing	concept	chapter:line	what	with
 410-14.1.21.110.004	Natural History Museum	Named	21:147		
 410-31.1.21.110.003	The parking structure	Named	21:147		
 100-94.1.21.110.001	Sophie Clement (Leah's cover)	Named	21:147		
-530-3.1.21.110.001	Kain's PAC	Named	21:147		
-180-4.1.21.120.145	TRIOMF and what Kain runs through it, everything	In this class	21:147		530-3 Kain's PAC
+530-3.1.21.110.001	Kain's foundation	Named	21:147		
+180-4.1.21.120.145	TRIOMF and what Kain runs through it, everything	In this class	21:147		530-3 Kain's foundation
 100-94.1.21.200.001	Sophie Clement (Leah's cover)	Fact	21:147	wealthy French donor	
 100-16.1.21.300.010	Ben Bukowski	Uses ability	21:147		620-7 Tactics and planning
 620-7.1.21.300.014	Tactics and planning	Uses ability	21:147		100-16 Ben Bukowski
@@ -16344,13 +16344,13 @@ code	thing	concept	chapter:line	what	with
 100-21.1.21.600.030	Leah Turner	Acts	21:147	cover	100-94 Sophie Clement (Leah's cover)
 100-94.1.21.600.001	Sophie Clement (Leah's cover)	Acts	21:147	cover	100-21 Leah Turner
 100-1.1.21.600.066	Firas Bacchus	Acts	21:147	paid from his sister's estate	
-530-3.1.21.610.001	Kain's PAC	Used	21:147	donation	
+530-3.1.21.610.001	Kain's foundation	Used	21:147	donation	
 710-19.1.21.610.007	Ahdia is believed dead	Used	21:147		
 250-26.1.21.610.002	The three laptops on the milk crate	Used	21:147		
 350-99.1.21.610.001	Ben's marker	Used	21:147		
 710-14.1.21.630.007	Rescue Dr. Jericho	Setup planted	21:147	"We're looking for Dr. Jericho"	
 750-73.1.21.630.001	Leah's cover as Sophie Clement	Setup planted	21:147	"Sophie Clement, wealthy French donor"	
-750-74.1.21.630.001	The donation to Kain's PAC	Setup planted	21:147	"had cost a donation to Kain's PAC"	
+750-74.1.21.630.001	The donation to Kain's foundation	Setup planted	21:147	"had cost a donation to Kain's foundation"	
 710-19.1.21.635.005	Ahdia is believed dead	Setup returns	21:147	"out of his sister's estate"	
 830-19.1.21.650.009	Flashback or playback	Occurs	21:147	That morning Ben had laid it out	
 820-3.1.21.650.054	Comic irony	Occurs	21:147	signed it out of his sister’s estate	840-3 The narration, as a joke teller
@@ -16548,7 +16548,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.21.400.071	Harding Kain	Speaks	21:189	Ms. Clement,	
 100-23.1.21.500.012	Harding Kain	Relationship	21:189	keeps her hand too long	100-21 Leah Turner
 100-21.1.21.500.035	Leah Turner	Relationship	21:189	keeps her hand too long	100-23 Harding Kain
-100-23.1.21.600.049	Harding Kain	Acts	21:189	greets Leah early	100-94 Sophie Clement (Leah's cover)
+100-23.1.21.600.050	Harding Kain	Acts	21:189	greets Leah early	100-94 Sophie Clement (Leah's cover)
 100-94.1.21.600.002	Sophie Clement (Leah's cover)	Acts	21:189	greets Leah early	100-23 Harding Kain
 250-27.1.21.610.003	Pinhole camera in Leah's clutch	Used	21:189		
 450-18.1.21.610.001	The mansion stairs	Used	21:189		
@@ -16643,7 +16643,7 @@ code	thing	concept	chapter:line	what	with
 100-94.1.21.200.002	Sophie Clement (Leah's cover)	Fact	21:211	cover story knows Marseille	
 100-16.1.21.400.038	Ben Bukowski	Speaks	21:211	He's fishing. That's in Sophie Clement's cover story. He might've read	
 100-16.1.21.600.025	Ben Bukowski	Acts	21:211	warns he's testing her	
-100-23.1.21.600.050	Harding Kain	Acts	21:211	may have read up on her	
+100-23.1.21.600.051	Harding Kain	Acts	21:211	may have read up on her	
 450-20.1.21.610.001	The linen closet	Used	21:211		
 750-73.1.21.630.002	Leah's cover as Sophie Clement	Setup planted	21:211	"He's fishing"	
 830-6.1.21.650.309	Metaphor	Occurs	21:211	He’s fishing	
@@ -16656,7 +16656,7 @@ code	thing	concept	chapter:line	what	with
 750-73.1.21.640.001	Leah's cover as Sophie Clement	Pays off	21:213	"I prefer to stay in Paris"	
 100-21.1.21.240.036	Leah Turner	Mind	21:215	tightens	
 100-23.1.21.400.074	Harding Kain	Speaks	21:215	A woman who understands priorities. I like that.	
-100-23.1.21.600.051	Harding Kain	Acts	21:215	touches her back; invites her to his office	
+100-23.1.21.600.052	Harding Kain	Acts	21:215	touches her back; invites her to his office	
 450-17.1.21.610.002	The mansion office	Used	21:215		
 750-70.1.21.635.001	"If he touches me"	Setup returns	21:215	"He put a hand on the small of her back"	
 820-3.1.21.650.055	Comic irony	Occurs	21:215	refined tastes	100-23 Harding Kain
@@ -16703,7 +16703,7 @@ code	thing	concept	chapter:line	what	with
 100-22.1.21.220.003	Dr. Jericho	Wears	21:229	older, thin	340-34 Jericho's cardigan
 340-34.1.21.220.001	Jericho's cardigan	Wears	21:229	older, thin	100-22 Dr. Jericho
 100-23.1.21.400.076	Harding Kain	Speaks	21:229	Dr. Jericho, take a break. We have a guest.	
-100-23.1.21.600.052	Harding Kain	Acts	21:229	dismisses him	
+100-23.1.21.600.053	Harding Kain	Acts	21:229	dismisses him	
 350-107.1.21.610.001	Jericho's workstation	Used	21:229		
 350-108.1.21.610.001	The coffee at Jericho's workstation	Used	21:229		
 450-17.1.21.610.005	The mansion office	Used	21:229	the room	
@@ -16722,7 +16722,7 @@ code	thing	concept	chapter:line	what	with
 100-21.1.21.110.093	Leah Turner	Named	21:237		
 100-23.1.21.110.093	Harding Kain	Named	21:237		
 100-23.1.21.400.078	Harding Kain	Speaks	21:237	Ten minutes,	
-100-23.1.21.600.053	Harding Kain	Acts	21:237		
+100-23.1.21.600.054	Harding Kain	Acts	21:237		
 710-66.1.21.630.001	Kain wants to supply god-like power	Setup planted	21:237	"making me a god" ("making me a god")	
 830-5.1.21.650.183	Simile	Occurs	21:237	like a joke about staff	
 820-3.1.21.650.057	Comic irony	Occurs	21:237	making me a god	100-23 Harding Kain
@@ -16747,7 +16747,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.21.110.094	Harding Kain	Named	21:241		
 350-109.1.21.110.001	The plinth and case	Named	21:241		
 100-23.1.21.400.079	Harding Kain	Speaks	21:241	So,	
-100-23.1.21.600.054	Harding Kain	Acts	21:241	shows the case	
+100-23.1.21.600.055	Harding Kain	Acts	21:241	shows the case	
 350-109.1.21.610.001	The plinth and case	Used	21:241		
 320-7.1.21.610.006	The Heart of Tamois	Used	21:241		
 100-19.1.21.110.115	Tess Whitford	Named	21:243		
@@ -16845,7 +16845,7 @@ code	thing	concept	chapter:line	what	with
 100-16.1.21.600.029	Ben Bukowski	Acts	21:259	warns him off	
 100-23.1.21.110.098	Harding Kain	Named	21:261		
 100-23.1.21.400.082	Harding Kain	Speaks	21:261	Who are you people?	
-100-23.1.21.600.055	Harding Kain	Acts	21:261	demands who	
+100-23.1.21.600.056	Harding Kain	Acts	21:261	demands who	
 350-110.1.21.610.002	The mansion office carpet	Used	21:261		
 100-20.1.21.110.075	Victor Hernandez	Named	21:263		
 100-22.1.21.110.021	Dr. Jericho	Named	21:263		
@@ -16861,7 +16861,7 @@ code	thing	concept	chapter:line	what	with
 830-4.1.21.650.269	Irony (words or situation)	Occurs	21:263	Concerned citizens	
 100-20.1.21.860.018	Victor Hernandez	Makes a joke	21:263	Concerned citizens	820-12 Deadpan and dry wit
 100-23.1.21.400.083	Harding Kain	Speaks	21:265	You have no idea who you're robbing—	
-100-23.1.21.600.056	Harding Kain	Acts	21:265	threatens	
+100-23.1.21.600.057	Harding Kain	Acts	21:265	threatens	
 100-21.1.21.110.096	Leah Turner	Named	21:267		
 530-2.1.21.110.005	TRIOMF	Named	21:267		
 180-4.1.21.110.005	TRIOMF and what Kain runs through it, everything	Named	21:267		
@@ -16925,7 +16925,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.21.110.099	Harding Kain	Named	21:279		
 350-109.1.21.110.003	The plinth and case	Named	21:279		
 100-16.1.21.400.043	Ben Bukowski	Speaks	21:279	Shit,	
-100-23.1.21.600.057	Harding Kain	Acts	21:279	called security	
+100-23.1.21.600.058	Harding Kain	Acts	21:279	called security	
 360-16.1.21.610.001	The floor plate alarm	Used	21:279	Kain's heel on it	
 350-109.1.21.610.003	The plinth and case	Used	21:279		
 250-27.1.21.610.005	Pinhole camera in Leah's clutch	Used	21:279		
@@ -17031,7 +17031,7 @@ code	thing	concept	chapter:line	what	with
 840-3.1.22.860.315	The narration, as a joke teller	Makes a joke	22:7	nine-figure obstruction	820-2 Satire (police, media, politics, bureaucracy), 100-19 Tess Whitford
 250-25.1.22.200.001	The mansion house camera system	Fact	22:9	twelve angles, all inward	
 100-23.1.22.200.017	Harding Kain	Fact	22:9	enjoys being looked at	
-100-23.1.22.600.058	Harding Kain	Acts	22:9	revolves	
+100-23.1.22.600.059	Harding Kain	Acts	22:9	revolves	
 450-17.1.22.610.009	The mansion office	Used	22:9		
 830-4.1.22.650.272	Irony (words or situation)	Occurs	22:9	a man who enjoyed being looked at	
 820-3.1.22.650.059	Comic irony	Occurs	22:9	at whatever speed the casters gave him	840-3 The narration, as a joke teller
@@ -17420,11 +17420,11 @@ code	thing	concept	chapter:line	what	with
 510-1.1.22.800.024	The Go Squad	Theme	22:55		810-1 Ordinary people choosing to act
 810-1.1.22.800.027	Ordinary people choosing to act	Theme	22:55		510-1 The Go Squad
 100-23.1.22.110.101	Harding Kain	Named	22:57		
-100-23.1.22.600.059	Harding Kain	Acts	22:57	stops tracking the fight	
+100-23.1.22.600.060	Harding Kain	Acts	22:57	stops tracking the fight	
 250-25.1.22.610.006	The mansion house camera system	Used	22:57		
 830-15.1.22.650.168	Foreshadowing	Occurs	22:57	stopped moving his head	
 350-109.1.22.110.006	The plinth and case	Named	22:59		
-100-23.1.22.600.060	Harding Kain	Acts	22:59	looks only at the case	320-7 The Heart of Tamois
+100-23.1.22.600.061	Harding Kain	Acts	22:59	looks only at the case	320-7 The Heart of Tamois
 320-7.1.22.600.001	The Heart of Tamois	Acts	22:59	looks only at the case	100-23 Harding Kain
 350-109.1.22.610.006	The plinth and case	Used	22:59		
 350-111.1.22.610.005	The mansion office bookcases	Used	22:59		
@@ -17602,7 +17602,7 @@ code	thing	concept	chapter:line	what	with
 100-19.1.22.800.023	Tess Whitford	Theme	22:87	"going around was the answer"	810-6 Avoidance vs action
 810-6.1.22.800.048	Avoidance vs action	Theme	22:87	"going around was the answer"	100-19 Tess Whitford
 350-109.1.22.110.009	The plinth and case	Named	22:89		
-100-23.1.22.600.061	Harding Kain	Acts	22:89	on hands and knees	
+100-23.1.22.600.062	Harding Kain	Acts	22:89	on hands and knees	
 312-3.1.22.610.003	The mansion guard's knife	Used	22:89		350-114 The oak desk
 350-114.1.22.610.005	The oak desk	Used	22:89		312-3 The mansion guard's knife
 100-19.1.22.620.009	Tess Whitford	Knows	22:89	sees Kain at the plinth	
@@ -17656,7 +17656,7 @@ code	thing	concept	chapter:line	what	with
 830-8.1.22.650.222	Personification	Occurs	22:93	before his hands understood they were empty	
 840-3.1.22.860.331	The narration, as a joke teller	Makes a joke	22:93	did not strictly need, and took anyway	820-12 Deadpan and dry wit, 100-19 Tess Whitford
 350-109.1.22.110.010	The plinth and case	Named	22:95		
-100-23.1.22.600.062	Harding Kain	Acts	22:95	free	
+100-23.1.22.600.063	Harding Kain	Acts	22:95	free	
 350-109.1.22.610.007	The plinth and case	Used	22:95		
 350-113.1.22.610.005	Kain's office chair	Used	22:95		
 320-7.1.22.610.010	The Heart of Tamois	Used	22:95	the light changed color	
@@ -17909,7 +17909,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.22.230.007	Harding Kain	Body	22:171	bonded with the Heart	
 320-7.1.22.300.001	The Heart of Tamois	Uses ability	22:171	folds space through stone	610-5 Translocation (FAERIS)
 610-5.1.22.300.005	Translocation (FAERIS)	Uses ability	22:171	folds space through stone	320-7 The Heart of Tamois
-100-23.1.22.600.063	Harding Kain	Acts	22:171	walks through walls	
+100-23.1.22.600.064	Harding Kain	Acts	22:171	walks through walls	
 450-13.1.22.610.010	Kain's mansion	Used	22:171		
 410-39.1.22.610.001	The apartment building Kain walks through	Used	22:171		
 610-16.1.22.610.004	The Heart's power: bonding with a body and remaking it	Used	22:171		
@@ -18184,7 +18184,7 @@ code	thing	concept	chapter:line	what	with
 180-11.1.23.120.005	The giant (Kain changed by the Heart)	In this class	23:47		100-23 Harding Kain
 100-114.1.23.400.001	HAZARD, the voice on comms	Speaks	23:47	HAZARD to command. Target is mobile. Heading northeast through the cit	
 100-114.1.23.600.001	HAZARD, the voice on comms	Acts	23:47	reports Kain heading northeast	
-100-23.1.23.600.064	Harding Kain	Acts	23:47	smashing through the city	
+100-23.1.23.600.065	Harding Kain	Acts	23:47	smashing through the city	
 410-1.1.23.610.017	Caledonia	Used	23:47		
 250-29.1.23.610.002	The transport's screen and comms panel	Used	23:47		
 610-17.1.23.610.002	Kain's growth and strength	Used	23:47		
@@ -18202,7 +18202,7 @@ code	thing	concept	chapter:line	what	with
 410-1.1.23.110.029	Caledonia	Named	23:51		
 180-11.1.23.120.006	The giant (Kain changed by the Heart)	In this class	23:51		100-23 Harding Kain
 100-2.1.23.400.256	Ruth Carter	Speaks	23:51	Nowhere. Everywhere.	
-100-23.1.23.600.065	Harding Kain	Acts	23:51	razing Caledonia block by block	
+100-23.1.23.600.066	Harding Kain	Acts	23:51	razing Caledonia block by block	
 100-2.1.23.600.153	Ruth Carter	Acts	23:51		
 610-17.1.23.610.003	Kain's growth and strength	Used	23:51		
 830-2.1.23.650.309	Repetition, refrain and parallel structure	Occurs	23:51	Nowhere. Everywhere	
@@ -18549,7 +18549,7 @@ code	thing	concept	chapter:line	what	with
 180-11.1.23.120.017	The giant (Kain changed by the Heart)	In this class	23:153		100-23 Harding Kain
 100-114.1.23.400.002	HAZARD, the voice on comms	Speaks	23:153	Command, target is downtown. Main Street. He's destroying everything.	
 100-114.1.23.600.002	HAZARD, the voice on comms	Acts	23:153	reports Main Street	
-100-23.1.23.600.066	Harding Kain	Acts	23:153	destroying everything	
+100-23.1.23.600.067	Harding Kain	Acts	23:153	destroying everything	
 410-40.1.23.610.001	Main Street	Used	23:153		
 250-29.1.23.610.005	The transport's screen and comms panel	Used	23:153		
 610-17.1.23.610.007	Kain's growth and strength	Used	23:153		
@@ -18725,7 +18725,7 @@ code	thing	concept	chapter:line	what	with
 190-35.1.23.230.001	The three people lost on Main Street	Body	23:201	killed	
 100-16.1.23.240.012	Ben Bukowski	Mind	23:201	horrified	
 100-16.1.23.400.063	Ben Bukowski	Speaks	23:201	Jesus Christ,	
-100-23.1.23.600.067	Harding Kain	Acts	23:201		
+100-23.1.23.600.068	Harding Kain	Acts	23:201		
 240-13.1.23.610.001	The overturned bus	Used	23:201	on its side	
 410-42.1.23.610.001	The bank	Used	23:201	camera	
 410-40.1.23.610.002	Main Street	Used	23:201		
@@ -18879,7 +18879,7 @@ code	thing	concept	chapter:line	what	with
 470-2.1.24.210.001	The rewinding street	Looks	24:1	rain going up	
 840-1.1.24.650.083	All point-of-view stretches	Occurs	24:1	Ahdia Bacchus: lines 1 to 155	100-12 Ahdia Bacchus
 830-12.1.24.650.029	Paradox	Occurs	24:1	The rain was going up	
-830-1.1.24.650.018	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	24:1	The rain was going up	
+830-1.1.24.650.017	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	24:1	The rain was going up	
 100-12.1.24.850.023	Ahdia Bacchus	Holds point of view	24:1	lines 1 to 155	
 100-117.1.24.100.001	The man with the coffee in the dream	On the page	24:3	lines 3 to 13	
 195-5.1.24.100.001	The pigeon in the dream	On the page	24:3	lines 3 to 13	
@@ -19239,7 +19239,7 @@ code	thing	concept	chapter:line	what	with
 250-13.1.24.610.006	Ryu's tablet	Used	24:119	writes to her	100-66 Dr. Ryu Matsuda
 830-6.1.24.650.347	Metaphor	Occurs	24:119	the glass of her speed	
 610-19.1.24.310.001	Pushing time forward (speeding up)	Ability limit	24:121	ratio 1:2000	
-830-1.1.24.650.019	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	24:121	RATIO	
+830-1.1.24.650.018	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	24:121	RATIO	
 100-66.1.24.600.064	Dr. Ryu Matsuda	Acts	24:123	taps a count	
 100-12.1.24.610.028	Ahdia Bacchus	Used	24:123	fourth	230-22 The eight autoinjectors
 230-22.1.24.610.004	The eight autoinjectors	Used	24:123	fourth	100-12 Ahdia Bacchus
@@ -19248,7 +19248,7 @@ code	thing	concept	chapter:line	what	with
 830-6.1.24.650.348	Metaphor	Occurs	24:123	tapped a metronome	
 830-8.1.24.650.255	Personification	Occurs	24:123	his pen tapped a metronome	
 610-19.1.24.310.002	Pushing time forward (speeding up)	Ability limit	24:125	too fast burns cells	
-830-1.1.24.650.020	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	24:125	TOO FAST	
+830-1.1.24.650.019	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	24:125	TOO FAST	
 810-10.1.24.800.027	Power and what it costs the body	Theme	24:125		
 100-66.1.24.110.051	Dr. Ryu Matsuda	Named	24:127		
 610-19.1.24.310.003	Pushing time forward (speeding up)	Ability limit	24:127	net loss	
@@ -19267,7 +19267,7 @@ code	thing	concept	chapter:line	what	with
 100-12.1.24.860.071	Ahdia Bacchus	Makes a joke	24:131	Or a needle gauge to monitor	820-15 Sarcasm
 610-19.1.24.310.005	Pushing time forward (speeding up)	Ability limit	24:133	try 1:1500	
 100-66.1.24.600.065	Dr. Ryu Matsuda	Acts	24:133		
-830-1.1.24.650.021	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	24:133	TRY 1:1500	
+830-1.1.24.650.020	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	24:133	TRY 1:1500	
 100-12.1.24.610.030	Ahdia Bacchus	Used	24:135	sixth and seventh	230-22 The eight autoinjectors
 230-22.1.24.610.007	The eight autoinjectors	Used	24:135	sixth and seventh	100-12 Ahdia Bacchus
 440-19.1.24.610.011	Ahdia's room in medical	Used	24:135		
@@ -19280,7 +19280,7 @@ code	thing	concept	chapter:line	what	with
 100-66.1.24.600.066	Dr. Ryu Matsuda	Acts	24:139	tells her to slow down	
 250-13.1.24.610.008	Ryu's tablet	Used	24:139		
 610-19.1.24.610.004	Pushing time forward (speeding up)	Used	24:139		
-830-1.1.24.650.022	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	24:139	SLOW DOWN	
+830-1.1.24.650.021	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	24:139	SLOW DOWN	
 100-12.1.24.230.115	Ahdia Bacchus	Body	24:141	hands shaking	
 230-22.1.24.610.008	The eight autoinjectors	Used	24:141		
 340-42.1.24.610.002	The hospital gown	Used	24:141		
@@ -19991,7 +19991,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.26.110.121	Harding Kain	Named	26:9		
 180-11.1.26.120.033	The giant (Kain changed by the Heart)	In this class	26:9		100-23 Harding Kain
 100-23.1.26.400.084	Harding Kain	Speaks	26:9	Well,	
-100-23.1.26.600.068	Harding Kain	Acts	26:9	speaks	
+100-23.1.26.600.069	Harding Kain	Acts	26:9	speaks	
 610-17.1.26.610.011	Kain's growth and strength	Used	26:9		
 850-51.1.26.650.001	Scene: Ahdia stalls Kain on Main Street	Occurs	26:9	lines 9 to 57	100-23 Harding Kain, 100-12 Ahdia Bacchus, 100-124 The person in black who carries the two teenagers off, 100-122 First teenager in Kain's hand, 100-123 Second teenager in Kain's hand, 100-84 Philips, enhanced officer (the Tank at the docks), 100-19 Tess Whitford, 100-21 Leah Turner, 100-16 Ben Bukowski, 100-2 Ruth Carter, 190-33 The four enhanced officers
 850-14.1.26.650.007	Standoffs	Occurs	26:9	Ahdia stalls Kain on Main Street, lines 9 to 57	100-23 Harding Kain, 100-12 Ahdia Bacchus, 100-124 The person in black who carries the two teenagers off, 100-122 First teenager in Kain's hand, 100-123 Second teenager in Kain's hand, 100-84 Philips, enhanced officer (the Tank at the docks), 100-19 Tess Whitford, 100-21 Leah Turner, 100-16 Ben Bukowski, 100-2 Ruth Carter, 190-33 The four enhanced officers
@@ -20019,7 +20019,7 @@ code	thing	concept	chapter:line	what	with
 840-3.1.26.860.351	The narration, as a joke teller	Makes a joke	26:13	badly enough to be interesting	820-4 Comic understatement, 100-12 Ahdia Bacchus
 180-11.1.26.120.034	The giant (Kain changed by the Heart)	In this class	26:15		100-23 Harding Kain
 100-23.1.26.400.085	Harding Kain	Speaks	26:15	You look like you escaped from psychiatric.	
-100-23.1.26.600.069	Harding Kain	Acts	26:15	mocks her	
+100-23.1.26.600.070	Harding Kain	Acts	26:15	mocks her	
 340-42.1.26.610.006	The hospital gown	Used	26:15		
 820-15.1.26.650.062	Sarcasm	Occurs	26:15	escaped from psychiatric	100-23 Harding Kain
 820-1.1.26.650.708	All jokes	Occurs	26:15	escaped from psychiatric (Sarcasm)	100-23 Harding Kain
@@ -20077,7 +20077,7 @@ code	thing	concept	chapter:line	what	with
 180-11.1.26.120.036	The giant (Kain changed by the Heart)	In this class	26:27		100-23 Harding Kain
 100-12.1.26.230.134	Ahdia Bacchus	Body	26:27	barely standing	
 100-23.1.26.400.087	Harding Kain	Speaks	26:27	Clearly.	
-100-23.1.26.600.070	Harding Kain	Acts	26:27		
+100-23.1.26.600.071	Harding Kain	Acts	26:27		
 100-19.1.26.100.019	Tess Whitford	On the page	26:29	line 29	
 100-21.1.26.100.018	Leah Turner	On the page	26:29	line 29	
 100-16.1.26.100.016	Ben Bukowski	On the page	26:29	line 29	
@@ -20154,7 +20154,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.26.110.124	Harding Kain	Named	26:37		
 180-11.1.26.120.039	The giant (Kain changed by the Heart)	In this class	26:37		100-23 Harding Kain
 100-23.1.26.400.089	Harding Kain	Speaks	26:37	You're no hero,	
-100-23.1.26.600.071	Harding Kain	Acts	26:37	says she's no hero	
+100-23.1.26.600.072	Harding Kain	Acts	26:37	says she's no hero	
 100-12.1.26.400.286	Ahdia Bacchus	Speaks	26:39	No,	
 830-2.1.26.650.347	Repetition, refrain and parallel structure	Occurs	26:39	really, really not	
 830-4.1.26.650.338	Irony (words or situation)	Occurs	26:39	I’m really, really not	
@@ -20195,7 +20195,7 @@ code	thing	concept	chapter:line	what	with
 340-42.1.26.110.004	The hospital gown	Named	26:49		
 180-11.1.26.120.040	The giant (Kain changed by the Heart)	In this class	26:49		100-23 Harding Kain
 100-23.1.26.400.090	Harding Kain	Speaks	26:49	What are you?	
-100-23.1.26.600.072	Harding Kain	Acts	26:49	asks what she is	
+100-23.1.26.600.073	Harding Kain	Acts	26:49	asks what she is	
 340-42.1.26.610.009	The hospital gown	Used	26:49		
 710-19.1.26.610.009	Ahdia is believed dead	Used	26:49		
 100-12.1.26.230.137	Ahdia Bacchus	Body	26:51	cold feet, concussed	
@@ -20224,7 +20224,7 @@ code	thing	concept	chapter:line	what	with
 180-10.1.26.120.040	Tanks (the four enhanced officers)	In this class	26:57		190-33 The four enhanced officers
 180-11.1.26.120.041	The giant (Kain changed by the Heart)	In this class	26:57		100-23 Harding Kain
 180-1.1.26.120.218	THE POLICE, everything	In this class	26:57		180-10 Tanks (the four enhanced officers)
-100-23.1.26.600.073	Harding Kain	Acts	26:57	sends the four	
+100-23.1.26.600.074	Harding Kain	Acts	26:57	sends the four	
 190-33.1.26.600.001	The four enhanced officers	Acts	26:57	charge	
 190-33.1.26.610.003	The four enhanced officers	Used	26:57		
 850-52.1.26.650.001	Scene: Ahdia against Kain and the four officers	Occurs	26:57	lines 57 to 97	100-23 Harding Kain, 190-33 The four enhanced officers, 100-12 Ahdia Bacchus, 100-120 Ogden, enhanced officer, 100-119 Edgar, enhanced officer, 100-121 Orlansky, enhanced officer, 100-84 Philips, enhanced officer (the Tank at the docks)
@@ -20317,7 +20317,7 @@ code	thing	concept	chapter:line	what	with
 840-3.1.26.860.356	The narration, as a joke teller	Makes a joke	26:69	somewhere less convenient	820-12 Deadpan and dry wit, 100-12 Ahdia Bacchus
 100-23.1.26.110.127	Harding Kain	Named	26:71		
 180-11.1.26.120.042	The giant (Kain changed by the Heart)	In this class	26:71		100-23 Harding Kain
-100-23.1.26.600.074	Harding Kain	Acts	26:71	swings	
+100-23.1.26.600.075	Harding Kain	Acts	26:71	swings	
 610-17.1.26.610.012	Kain's growth and strength	Used	26:71		
 750-88.1.26.635.001	The teenagers in Kain's hand	Setup returns	26:71	"the fist that had been full of teenagers"	
 830-6.1.26.650.367	Metaphor	Occurs	26:71	foreboding weather system	
@@ -20340,7 +20340,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.26.300.003	Harding Kain	Uses ability	26:77	fist through pavement	610-17 Kain's growth and strength
 610-17.1.26.300.004	Kain's growth and strength	Uses ability	26:77	fist through pavement	100-23 Harding Kain
 100-23.1.26.330.003	Harding Kain	Hand-to-hand move	26:77	The fist finished its trip	640-3 Punch
-100-23.1.26.600.075	Harding Kain	Acts	26:77	misses	
+100-23.1.26.600.076	Harding Kain	Acts	26:77	misses	
 410-40.1.26.610.016	Main Street	Used	26:77		
 830-5.1.26.650.226	Simile	Occurs	26:77	rang like a struck pipe	
 830-8.1.26.650.269	Personification	Occurs	26:77	took a bite out of the pavement	
@@ -20357,7 +20357,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.26.110.129	Harding Kain	Named	26:81		
 180-11.1.26.120.044	The giant (Kain changed by the Heart)	In this class	26:81		100-23 Harding Kain
 100-23.1.26.400.091	Harding Kain	Speaks	26:81	Stop—	
-100-23.1.26.600.076	Harding Kain	Acts	26:81	orders him to stop	
+100-23.1.26.600.077	Harding Kain	Acts	26:81	orders him to stop	
 820-3.1.26.650.071	Comic irony	Occurs	26:81	nothing that size wants lead flying around	840-3 The narration, as a joke teller
 820-1.1.26.650.729	All jokes	Occurs	26:81	nothing that size wants lead flying around (Comic irony)	840-3 The narration, as a joke teller
 830-16.1.26.650.024	Understatement	Occurs	26:81	nothing that size wants lead flying around	
@@ -20408,7 +20408,7 @@ code	thing	concept	chapter:line	what	with
 100-12.1.26.310.005	Ahdia Bacchus	Ability limit	26:95	can't reach the cold	610-1 Time power
 610-1.1.26.310.038	Time power	Ability limit	26:95	can't reach the cold	100-12 Ahdia Bacchus
 100-23.1.26.330.004	Harding Kain	Hand-to-hand move	26:95	then he squeezed	640-22 Choke or crush
-100-23.1.26.600.077	Harding Kain	Acts	26:95	grabs and squeezes	
+100-23.1.26.600.078	Harding Kain	Acts	26:95	grabs and squeezes	
 610-17.1.26.610.013	Kain's growth and strength	Used	26:95		
 100-23.1.26.620.017	Harding Kain	Knows	26:95	learned not to swing	
 750-93.1.26.630.001	Ahdia's broken rib	Setup planted	26:95	"something in there let go"	
@@ -20442,7 +20442,7 @@ code	thing	concept	chapter:line	what	with
 100-12.1.26.600.210	Ahdia Bacchus	Acts	26:103		
 100-23.1.26.110.132	Harding Kain	Named	26:105		
 180-11.1.26.120.047	The giant (Kain changed by the Heart)	In this class	26:105		100-23 Harding Kain
-100-23.1.26.600.078	Harding Kain	Acts	26:105	leans down	
+100-23.1.26.600.079	Harding Kain	Acts	26:105	leans down	
 610-17.1.26.610.014	Kain's growth and strength	Used	26:105		
 100-12.1.26.400.290	Ahdia Bacchus	Speaks	26:107	you . . . had . . . enough?	
 100-12.1.26.600.211	Ahdia Bacchus	Acts	26:107		
@@ -20759,7 +20759,7 @@ code	thing	concept	chapter:line	what	with
 830-6.1.26.650.377	Metaphor	Occurs	26:185	let the whole street go	
 100-23.1.26.110.135	Harding Kain	Named	26:187		
 180-11.1.26.120.055	The giant (Kain changed by the Heart)	In this class	26:187		100-23 Harding Kain
-100-23.1.26.600.079	Harding Kain	Acts	26:187		
+100-23.1.26.600.080	Harding Kain	Acts	26:187		
 240-15.1.26.610.006	Firas's gray sedan with the dent	Used	26:187	steam and glass	
 830-8.1.26.650.277	Personification	Occurs	26:187	Kain finished the thought his face had been halfway through	
 100-12.1.26.400.302	Ahdia Bacchus	Speaks	26:189	Let's give them an opening.	
@@ -20944,7 +20944,7 @@ code	thing	concept	chapter:line	what	with
 830-4.1.27.650.354	Irony (words or situation)	Occurs	27:15	the girl had not thrown a punch	
 180-11.1.27.120.060	The giant (Kain changed by the Heart)	In this class	27:17		100-23 Harding Kain
 100-23.1.27.400.093	Harding Kain	Speaks	27:17	What are you?	
-100-23.1.27.600.080	Harding Kain	Acts	27:17	asks what she is	
+100-23.1.27.600.081	Harding Kain	Acts	27:17	asks what she is	
 830-13.1.27.650.103	Callback to an earlier page	Occurs	27:17	What are you?	
 180-11.1.27.120.061	The giant (Kain changed by the Heart)	In this class	27:19		100-23 Harding Kain
 100-12.1.27.230.155	Ahdia Bacchus	Body	27:19	spent	
@@ -21042,7 +21042,7 @@ code	thing	concept	chapter:line	what	with
 180-11.1.27.120.064	The giant (Kain changed by the Heart)	In this class	27:29		100-23 Harding Kain
 180-1.1.27.120.233	THE POLICE, everything	In this class	27:29		180-10 Tanks (the four enhanced officers)
 100-23.1.27.200.021	Harding Kain	Fact	27:29	cut the Heart himself	
-100-23.1.27.600.081	Harding Kain	Acts	27:29	planted them to be broken open	320-8 The Heart fragments in the four officers
+100-23.1.27.600.082	Harding Kain	Acts	27:29	planted them to be broken open	320-8 The Heart fragments in the four officers
 320-8.1.27.600.001	The Heart fragments in the four officers	Acts	27:29	planted them to be broken open	100-23 Harding Kain
 320-7.1.27.610.018	The Heart of Tamois	Used	27:29	whole again	
 510-1.1.27.610.033	The Go Squad	Used	27:29		720-8 Ahdia caused the squad's "powers"
@@ -21116,7 +21116,7 @@ code	thing	concept	chapter:line	what	with
 840-3.1.27.860.371	The narration, as a joke teller	Makes a joke	27:45	It was inefficient of them	820-14 Gallows humor, 100-23 Harding Kain
 180-11.1.27.120.067	The giant (Kain changed by the Heart)	In this class	27:47		100-23 Harding Kain
 100-23.1.27.400.094	Harding Kain	Speaks	27:47	Thank you,	
-100-23.1.27.600.082	Harding Kain	Acts	27:47	thanks them	
+100-23.1.27.600.083	Harding Kain	Acts	27:47	thanks them	
 830-4.1.27.650.361	Irony (words or situation)	Occurs	27:47	Thank you	
 820-3.1.27.650.077	Comic irony	Occurs	27:47	Thank you	100-23 Harding Kain
 820-1.1.27.650.751	All jokes	Occurs	27:47	Thank you (Comic irony)	100-23 Harding Kain
@@ -21246,7 +21246,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.28.110.139	Harding Kain	Named	28:13		
 180-11.1.28.120.073	The giant (Kain changed by the Heart)	In this class	28:13		100-23 Harding Kain
 100-23.1.28.330.005	Harding Kain	Hand-to-hand move	28:13	the fist came down	640-3 Punch
-100-23.1.28.600.083	Harding Kain	Acts	28:13	swings	
+100-23.1.28.600.084	Harding Kain	Acts	28:13	swings	
 410-40.1.28.610.034	Main Street	Used	28:13		
 610-17.1.28.610.018	Kain's growth and strength	Used	28:13		
 830-5.1.28.650.239	Simile	Occurs	28:13	like a building falling	
@@ -21313,7 +21313,7 @@ code	thing	concept	chapter:line	what	with
 180-11.1.28.120.075	The giant (Kain changed by the Heart)	In this class	28:39		100-23 Harding Kain
 100-21.1.28.320.023	Leah Turner	Parkour move	28:39	changed direction a half step	630-20 Change of direction
 100-23.1.28.330.006	Harding Kain	Hand-to-hand move	28:39	The hand came down at Leah	640-6 Grab
-100-23.1.28.600.084	Harding Kain	Acts	28:39	grabs at Leah	
+100-23.1.28.600.085	Harding Kain	Acts	28:39	grabs at Leah	
 100-21.1.28.600.053	Leah Turner	Acts	28:39	changes direction	
 100-21.1.28.610.023	Leah Turner	Used	28:39	derby instinct	510-3 Caledonia Roller Derby team
 510-3.1.28.610.004	Caledonia Roller Derby team	Used	28:39	derby instinct	100-21 Leah Turner
@@ -21350,7 +21350,7 @@ code	thing	concept	chapter:line	what	with
 180-11.1.28.120.077	The giant (Kain changed by the Heart)	In this class	28:49		100-23 Harding Kain
 100-20.1.28.230.015	Victor Hernandez	Body	28:49	thrown thirty feet into the pharmacy	
 100-23.1.28.330.007	Harding Kain	Hand-to-hand move	28:49	The backhand	640-3 Punch
-100-23.1.28.600.085	Harding Kain	Acts	28:49	backhands Victor	
+100-23.1.28.600.086	Harding Kain	Acts	28:49	backhands Victor	
 410-43.1.28.610.005	The pharmacy on Main Street	Used	28:49		
 410-40.1.28.610.037	Main Street	Used	28:49		
 610-17.1.28.610.020	Kain's growth and strength	Used	28:49		
@@ -21391,14 +21391,14 @@ code	thing	concept	chapter:line	what	with
 180-11.1.28.120.078	The giant (Kain changed by the Heart)	In this class	28:63		100-23 Harding Kain
 100-16.1.28.330.010	Ben Bukowski	Hand-to-hand move	28:63	took all three of them out of the radius	640-20 Charge, tackle or shoulder
 100-16.1.28.600.049	Ben Bukowski	Acts	28:63	tackles them all clear	
-100-23.1.28.600.086	Harding Kain	Acts	28:63	misses	
+100-23.1.28.600.087	Harding Kain	Acts	28:63	misses	
 610-17.1.28.610.021	Kain's growth and strength	Used	28:63		
 640-20.1.28.650.013	Charge, tackle or shoulder	Occurs	28:63	took all three of them out of the radius	100-16 Ben Bukowski
 640-1.1.28.650.129	All hand-to-hand moves	Occurs	28:63	took all three of them out of the radius	640-20 Charge, tackle or shoulder, 100-16 Ben Bukowski
 830-11.1.28.650.039	Contrast (not this, that)	Occurs	28:63	He went at them	
 180-11.1.28.120.079	The giant (Kain changed by the Heart)	In this class	28:65		100-23 Harding Kain
 100-23.1.28.400.096	Harding Kain	Speaks	28:65	Futile.	
-100-23.1.28.600.087	Harding Kain	Acts	28:65		
+100-23.1.28.600.088	Harding Kain	Acts	28:65		
 410-43.1.28.110.006	The pharmacy on Main Street	Named	28:67		
 180-11.1.28.120.080	The giant (Kain changed by the Heart)	In this class	28:67		100-23 Harding Kain
 100-23.1.28.200.022	Harding Kain	Fact	28:67	his voice hums the glass	
@@ -21408,7 +21408,7 @@ code	thing	concept	chapter:line	what	with
 830-8.1.28.650.287	Personification	Occurs	28:67	the glass left in the pharmacy front hummed	
 180-11.1.28.120.081	The giant (Kain changed by the Heart)	In this class	28:69		100-23 Harding Kain
 100-23.1.28.400.097	Harding Kain	Speaks	28:69	You've already lost. You fed me. Made me whole. Now watch what that bo	
-100-23.1.28.600.088	Harding Kain	Acts	28:69	gloats	
+100-23.1.28.600.089	Harding Kain	Acts	28:69	gloats	
 320-8.1.28.610.004	The Heart fragments in the four officers	Used	28:69		
 610-16.1.28.610.020	The Heart's power: bonding with a body and remaking it	Used	28:69		
 610-20.1.28.610.008	The Heart's light leaving people and going back into Kain	Used	28:69		
@@ -22484,7 +22484,7 @@ code	thing	concept	chapter:line	what	with
 740-100.1.30.610.001	Chicken Little	Used	30:125		
 750-1.1.30.635.002	Carl Tucker Tonight	Setup returns	30:125	"Welcome to Carl Tucker Tonight"	
 840-1.1.30.650.093	All point-of-view stretches	Occurs	30:125	Ruth Carter: lines 125 to 193	100-2 Ruth Carter
-830-1.1.30.650.023	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	30:125	Welcome to Carl Tucker Tonight	
+830-1.1.30.650.022	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	30:125	Welcome to Carl Tucker Tonight	
 820-2.1.30.650.050	Satire (police, media, politics, bureaucracy)	Occurs	30:125	scream like chicken little	100-3 Carl Tucker
 820-1.1.30.650.770	All jokes	Occurs	30:125	scream like chicken little (Satire (police, media, politics, bureaucracy))	100-3 Carl Tucker
 830-5.1.30.650.251	Simile	Occurs	30:125	scream like chicken little	
@@ -22584,21 +22584,21 @@ code	thing	concept	chapter:line	what	with
 710-67.1.30.635.001	The proof against the police	Setup returns	30:151	"We have the proof to expose the cops"	
 100-20.1.30.110.130	Victor Hernandez	Named	30:153		
 100-23.1.30.110.145	Harding Kain	Named	30:153		
-530-3.1.30.110.002	Kain's PAC	Named	30:153		
-180-4.1.30.120.188	TRIOMF and what Kain runs through it, everything	In this class	30:153		530-3 Kain's PAC
+530-3.1.30.110.002	Kain's foundation	Named	30:153		
+180-4.1.30.120.188	TRIOMF and what Kain runs through it, everything	In this class	30:153		530-3 Kain's foundation
 100-20.1.30.230.022	Victor Hernandez	Body	30:153	sling	
 100-20.1.30.400.077	Victor Hernandez	Speaks	30:153	And my consumer advocacy group has filed a lawsuit against the money w	
 100-20.1.30.600.042	Victor Hernandez	Acts	30:153		
 510-4.1.30.610.001	Victor's consumer advocacy group	Used	30:153	lawsuit	
-530-3.1.30.610.002	Kain's PAC	Used	30:153		
+530-3.1.30.610.002	Kain's foundation	Used	30:153		
 230-23.1.30.610.002	Victor's sling	Used	30:153		
-750-74.1.30.640.001	The donation to Kain's PAC	Pays off	30:153	"has filed a lawsuit against the money we paid to the Kain PAC"	
+750-74.1.30.640.001	The donation to Kain's foundation	Pays off	30:153	"has filed a lawsuit against the money we paid to the Kain Foundation"	
 100-12.1.30.110.296	Ahdia Bacchus	Named	30:155		
 100-23.1.30.110.146	Harding Kain	Named	30:155		
-180-4.1.30.120.189	TRIOMF and what Kain runs through it, everything	In this class	30:155		530-3 Kain's PAC
+180-4.1.30.120.189	TRIOMF and what Kain runs through it, everything	In this class	30:155		530-3 Kain's foundation
 100-16.1.30.400.069	Ben Bukowski	Speaks	30:155	Ahdia may not get her money back but neither will Kain. That money wil	
 100-16.1.30.600.052	Ben Bukowski	Acts	30:155		
-530-3.1.30.610.003	Kain's PAC	Used	30:155	money will be frozen	
+530-3.1.30.610.003	Kain's foundation	Used	30:155	money will be frozen	
 100-12.1.30.610.041	Ahdia Bacchus	Used	30:155		
 100-2.1.30.400.310	Ruth Carter	Speaks	30:157	And?	
 100-2.1.30.600.195	Ruth Carter	Acts	30:157		
@@ -22624,15 +22624,15 @@ code	thing	concept	chapter:line	what	with
 710-67.1.30.635.002	The proof against the police	Setup returns	30:161	"When we expose the Police Chief"	
 100-2.1.30.110.381	Ruth Carter	Named	30:163		
 100-20.1.30.110.131	Victor Hernandez	Named	30:163		
-530-3.1.30.110.003	Kain's PAC	Named	30:163		
+530-3.1.30.110.003	Kain's foundation	Named	30:163		
 180-1.1.30.120.240	THE POLICE, everything	In this class	30:163		100-32 Chief John Whitford
-180-4.1.30.120.192	TRIOMF and what Kain runs through it, everything	In this class	30:163		530-3 Kain's PAC
+180-4.1.30.120.192	TRIOMF and what Kain runs through it, everything	In this class	30:163		530-3 Kain's foundation
 100-20.1.30.240.029	Victor Hernandez	Mind	30:163	resigned	
 100-20.1.30.400.078	Victor Hernandez	Speaks	30:163	Wrong,	
-530-3.1.30.610.004	Kain's PAC	Used	30:163		
+530-3.1.30.610.004	Kain's foundation	Used	30:163		
 100-32.1.30.610.008	Chief John Whitford	Used	30:163		
 350-129.1.30.610.004	The coffee table covered in gear	Used	30:163		
-750-74.1.30.635.001	The donation to Kain's PAC	Setup returns	30:163	"It'll connect to the PAC"	
+750-74.1.30.635.001	The donation to Kain's foundation	Setup returns	30:163	"It'll connect to the foundation"	
 830-6.1.30.650.422	Metaphor	Occurs	30:163	His hands will be clean	
 100-23.1.30.800.021	Harding Kain	Theme	30:163	"His hands will be clean."	810-15 Impunity of the powerful
 810-15.1.30.800.019	Impunity of the powerful	Theme	30:163	"His hands will be clean."	100-23 Harding Kain
@@ -22855,7 +22855,7 @@ code	thing	concept	chapter:line	what	with
 830-14.1.30.650.112	Dramatic irony (the reader knows more than a character)	Occurs	30:243	looking gravely into the middle distance	
 410-41.1.30.110.008	Downtown Caledonia	Named	30:245		
 180-4.1.30.120.193	TRIOMF and what Kain runs through it, everything	In this class	30:245		530-2 TRIOMF
-100-23.1.30.600.089	Harding Kain	Acts	30:245	on the monitor	
+100-23.1.30.600.090	Harding Kain	Acts	30:245	on the monitor	
 530-2.1.30.610.006	TRIOMF	Used	30:245	my company	
 720-29.1.30.630.001	Kain blames an impersonator	Setup planted	30:245	"attempt by criminal elements to impersonate me"	
 720-27.1.30.630.003	Kain has copies of himself	Setup planted	30:245	"I was, thankfully, nowhere near downtown at the time"	
@@ -23348,16 +23348,16 @@ code	thing	concept	chapter:line	what	with
 810-2.1.30.800.043	Institutions fail the people they serve	Theme	30:363	"Nobody down there was going to get to him tonight."	520-5 CADENS
 100-12.1.30.800.166	Ahdia Bacchus	Theme	30:363		810-1 Ordinary people choosing to act
 810-1.1.30.800.045	Ordinary people choosing to act	Theme	30:363		100-12 Ahdia Bacchus
-100-23.1.30.100.014	Harding Kain	On the page	30:367	lines 367 to 455	
+100-23.1.30.100.014	Harding Kain	On the page	30:367	lines 367 to 451	
 410-1.1.30.110.033	Caledonia	Named	30:367		
 410-41.1.30.110.013	Downtown Caledonia	Named	30:367		
 100-23.1.30.400.098	Harding Kain	Speaks	30:367	—and I want to assure the good people of Caledonia that I was nowhere 	
-100-23.1.30.600.090	Harding Kain	Acts	30:367		
+100-23.1.30.600.091	Harding Kain	Acts	30:367		
 720-29.1.30.635.001	Kain blames an impersonator	Setup returns	30:367	"I was nowhere near downtown during this tragic incident"	
-840-1.1.30.650.099	All point-of-view stretches	Occurs	30:367	Harding Kain: lines 367 to 455	100-23 Harding Kain
-830-1.1.30.650.024	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	30:367	I want to assure the good people	
+840-1.1.30.650.099	All point-of-view stretches	Occurs	30:367	Harding Kain: lines 367 to 451	100-23 Harding Kain
+830-1.1.30.650.023	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	30:367	I want to assure the good people	
 830-4.1.30.650.399	Irony (words or situation)	Occurs	30:367	nowhere near downtown	
-100-23.1.30.850.003	Harding Kain	Holds point of view	30:367	lines 367 to 455	
+100-23.1.30.850.003	Harding Kain	Holds point of view	30:367	lines 367 to 451	
 100-23.1.30.240.031	Harding Kain	Mind	30:369	calculating	
 820-14.1.30.650.071	Gallows humor	Occurs	30:369	Grief photographs badly	840-3 The narration, as a joke teller
 820-1.1.30.650.788	All jokes	Occurs	30:369	Grief photographs badly (Gallows humor)	840-3 The narration, as a joke teller
@@ -23367,14 +23367,14 @@ code	thing	concept	chapter:line	what	with
 840-3.1.30.860.386	The narration, as a joke teller	Makes a joke	30:369	Grief photographs badly	820-14 Gallows humor, 100-23 Harding Kain
 180-4.1.30.120.194	TRIOMF and what Kain runs through it, everything	In this class	30:371		530-2 TRIOMF
 100-23.1.30.400.099	Harding Kain	Speaks	30:371	We believe this was an attempt by criminal elements to impersonate me 	
-100-23.1.30.600.091	Harding Kain	Acts	30:371		
+100-23.1.30.600.092	Harding Kain	Acts	30:371		
 530-2.1.30.610.007	TRIOMF	Used	30:371	my company	
 720-29.1.30.635.002	Kain blames an impersonator	Setup returns	30:371	"attempt by criminal elements to impersonate me"	
 830-4.1.30.650.400	Irony (words or situation)	Occurs	30:371	criminal elements to impersonate me	
 830-2.1.30.650.418	Repetition, refrain and parallel structure	Occurs	30:371	an attempt by criminal elements	
 180-1.1.30.120.244	THE POLICE, everything	In this class	30:373		520-1 Caledonia Police (CCPD)
 100-23.1.30.400.100	Harding Kain	Speaks	30:373	The authorities are investigating. I have full confidence in our law e	
-100-23.1.30.600.092	Harding Kain	Acts	30:373		
+100-23.1.30.600.093	Harding Kain	Acts	30:373		
 520-1.1.30.610.013	Caledonia Police (CCPD)	Used	30:373	"our law enforcement"	
 720-29.1.30.635.003	Kain blames an impersonator	Setup returns	30:373	"get to the bottom of this terrorist attack"	
 820-2.1.30.650.055	Satire (police, media, politics, bureaucracy)	Occurs	30:373	because the room wanted one	840-3 The narration, as a joke teller
@@ -23397,7 +23397,7 @@ code	thing	concept	chapter:line	what	with
 910-1.1.30.700.473	The story clock	Time	30:375	in the morning	
 840-3.1.30.860.388	The narration, as a joke teller	Makes a joke	30:375	which was insured	820-12 Deadpan and dry wit, 100-23 Harding Kain
 100-23.1.30.400.101	Harding Kain	Speaks	30:377	That's all for tonight. Thank you.	
-100-23.1.30.600.093	Harding Kain	Acts	30:377		
+100-23.1.30.600.094	Harding Kain	Acts	30:377		
 910-1.1.30.700.474	The story clock	Time	30:377	tonight	
 190-40.1.30.100.001	Kain's aides	On the page	30:379	lines 379 to 381	
 100-129.1.30.100.001	The man in the gray uniform at the elevator	On the page	30:379	line 379	
@@ -23415,7 +23415,7 @@ code	thing	concept	chapter:line	what	with
 830-21.1.30.110.016	Recurring number: forty-seven	Named	30:383		
 180-4.1.30.120.198	TRIOMF and what Kain runs through it, everything	In this class	30:383		450-27 The tank room under the building, 450-26 The elevators down to the tank room
 450-27.1.30.200.001	The tank room under the building	Fact	30:383	four levels on no drawing, forty-seven seconds down	
-100-23.1.30.600.094	Harding Kain	Acts	30:383		
+100-23.1.30.600.095	Harding Kain	Acts	30:383		
 450-26.1.30.610.002	The elevators down to the tank room	Used	30:383		
 410-1.1.30.610.026	Caledonia	Used	30:383		
 750-51.1.30.635.010	The number 47	Setup returns	30:383	"Forty-seven seconds"	
@@ -23457,7 +23457,7 @@ code	thing	concept	chapter:line	what	with
 830-14.1.30.650.116	Dramatic irony (the reader knows more than a character)	Occurs	30:389	a cylinder stood open and dry	
 830-6.1.30.650.434	Metaphor	Occurs	30:389	The accounting on it was clean	
 840-3.1.30.860.390	The narration, as a joke teller	Makes a joke	30:389	An acceptable loss	820-14 Gallows humor, 100-23 Harding Kain
-100-80.1.30.100.002	The Intermediary (the woman on Kain's phone; the woman in the white coat)	On the page	30:391	lines 391 to 453	
+100-80.1.30.100.002	The Intermediary (the woman on Kain's phone; the woman in the white coat)	On the page	30:391	lines 391 to 449	
 100-80.1.30.400.016	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:391	You look tired,	
 100-80.1.30.600.013	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:391		
 720-21.1.30.640.001	The caller works with Kain	Pays off	30:391	"a woman's voice said"	
@@ -23474,14 +23474,14 @@ code	thing	concept	chapter:line	what	with
 180-4.1.30.120.202	TRIOMF and what Kain runs through it, everything	In this class	30:395		180-13 Kain's copies
 100-131.1.30.200.001	Forty-seven, the Kain copy that took the Heart	Fact	30:395	the best integration	
 100-23.1.30.400.102	Harding Kain	Speaks	30:395	Forty-seven was our best integration,	
-100-23.1.30.600.095	Harding Kain	Acts	30:395		
+100-23.1.30.600.096	Harding Kain	Acts	30:395		
 720-27.1.30.610.001	Kain has copies of himself	Used	30:395		
 610-16.1.30.610.024	The Heart's power: bonding with a body and remaking it	Used	30:395		
 750-51.1.30.640.002	The number 47	Pays off	30:395	"Forty-seven was our best integration"	
 320-7.1.30.110.027	The Heart of Tamois	Named	30:397		
 320-7.1.30.200.011	The Heart of Tamois	Fact	30:397	had fully bonded	
 100-23.1.30.400.103	Harding Kain	Speaks	30:397	The Tamois Heart had fully bonded. Years of work. Gone.	
-100-23.1.30.600.096	Harding Kain	Acts	30:397		
+100-23.1.30.600.097	Harding Kain	Acts	30:397		
 320-7.1.30.610.024	The Heart of Tamois	Used	30:397		
 610-16.1.30.610.025	The Heart's power: bonding with a body and remaking it	Used	30:397		
 910-1.1.30.700.478	The story clock	Time	30:397	years of work	
@@ -23490,7 +23490,7 @@ code	thing	concept	chapter:line	what	with
 830-14.1.30.650.118	Dramatic irony (the reader knows more than a character)	Occurs	30:399	And yet you’re here	
 830-4.1.30.650.404	Irony (words or situation)	Occurs	30:399	And yet you’re here	
 100-23.1.30.400.104	Harding Kain	Speaks	30:401	That's the point of redundancy.	
-100-23.1.30.600.097	Harding Kain	Acts	30:401		
+100-23.1.30.600.098	Harding Kain	Acts	30:401		
 100-23.1.30.620.024	Harding Kain	Knows	30:401		720-27 Kain has copies of himself
 720-27.1.30.620.001	Kain has copies of himself	Knows	30:401		100-23 Harding Kain
 720-27.1.30.640.003	Kain has copies of himself	Pays off	30:401	"That's the point of redundancy"	
@@ -23523,7 +23523,7 @@ code	thing	concept	chapter:line	what	with
 810-12.1.30.800.068	Worthy vs useful	Theme	30:409	a copy kept for its use	
 320-7.1.30.110.029	The Heart of Tamois	Named	30:411		
 100-23.1.30.400.106	Harding Kain	Speaks	30:411	How long until we can reintegrate a Heart?	
-100-23.1.30.600.098	Harding Kain	Acts	30:411		
+100-23.1.30.600.099	Harding Kain	Acts	30:411		
 320-7.1.30.610.026	The Heart of Tamois	Used	30:411		
 610-16.1.30.610.027	The Heart's power: bonding with a body and remaking it	Used	30:411		
 910-1.1.30.700.479	The story clock	Time	30:411	how long until the next Heart	
@@ -23538,7 +23538,7 @@ code	thing	concept	chapter:line	what	with
 100-80.1.30.400.022	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:415	But that's not what you should be worried about.	
 100-80.1.30.600.020	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:415		
 100-23.1.30.400.107	Harding Kain	Speaks	30:417	What should I be worried about?	
-100-23.1.30.600.099	Harding Kain	Acts	30:417		
+100-23.1.30.600.100	Harding Kain	Acts	30:417		
 100-12.1.30.110.310	Ahdia Bacchus	Named	30:419		
 710-52.1.30.110.008	Codename Auerbach	Named	30:419		
 195-8.1.30.110.001	Bellatrix	Named	30:419		
@@ -23554,7 +23554,7 @@ code	thing	concept	chapter:line	what	with
 100-23.1.30.240.034	Harding Kain	Mind	30:421	uneasy	
 730-11.1.30.110.006	The singularity	Named	30:423		
 100-23.1.30.400.108	Harding Kain	Speaks	30:423	During the singularity?	
-100-23.1.30.600.100	Harding Kain	Acts	30:423		
+100-23.1.30.600.101	Harding Kain	Acts	30:423		
 730-11.1.30.610.013	The singularity	Used	30:423		
 520-5.1.30.110.036	CADENS	Named	30:425		
 100-80.1.30.400.024	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:425	According to the readings CADENS picked up, yes. She transcended. Brie	
@@ -23572,7 +23572,7 @@ code	thing	concept	chapter:line	what	with
 720-28.1.30.640.002	What Ahdia saw in the hallway	Pays off	30:427	"She saw the hallway"	
 320-5.1.30.110.038	The Hyper Seed	Named	30:429		
 100-23.1.30.400.109	Harding Kain	Speaks	30:429	That's not possible. The Seed was dormant, we made sure—	
-100-23.1.30.600.101	Harding Kain	Acts	30:429	says they made sure	
+100-23.1.30.600.102	Harding Kain	Acts	30:429	says they made sure	
 710-79.1.30.610.001	The Seed has gone dormant	Used	30:429		
 320-5.1.30.610.025	The Hyper Seed	Used	30:429		
 710-79.1.30.635.001	The Seed has gone dormant	Setup returns	30:429	"The Seed was dormant, we made sure"	
@@ -23603,22 +23603,22 @@ code	thing	concept	chapter:line	what	with
 710-37.1.30.640.004	The huge thing that watches Ahdia	Pays off	30:435	"she acknowledged Auerbach"	
 830-15.1.30.650.206	Foreshadowing	Occurs	30:435	That means something	
 100-23.1.30.400.110	Harding Kain	Speaks	30:437	What does it mean?	
-100-23.1.30.600.102	Harding Kain	Acts	30:437		
-180-4.1.30.120.204	TRIOMF and what Kain runs through it, everything	In this class	30:439		710-83 The plan to eliminate Ahdia
-100-12.1.30.200.057	Ahdia Bacchus	Fact	30:439	more important than they thought	
-100-80.1.30.400.027	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:439	It means the girl is more important than we thought. It means her deat	
+100-23.1.30.600.103	Harding Kain	Acts	30:437		
+180-4.1.30.120.204	TRIOMF and what Kain runs through it, everything	In this class	30:439		710-83 Ahdia matters more than Kain thought
+100-12.1.30.200.057	Ahdia Bacchus	Fact	30:439	more important than Kain thought	
+100-80.1.30.400.027	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:439	It means the girl is more important than you thought. It means her dea	
 100-80.1.30.600.023	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:439		
-710-83.1.30.610.001	The plan to eliminate Ahdia	Used	30:439		
-710-83.1.30.630.001	The plan to eliminate Ahdia	Setup planted	30:439	"her death might have consequences we can't predict"	
+710-83.1.30.610.001	Ahdia matters more than Kain thought	Used	30:439		
+710-83.1.30.630.001	Ahdia matters more than Kain thought	Setup planted	30:439	"the girl is more important than you thought" / "her death might have consequences we can't predict"	
 830-15.1.30.650.207	Foreshadowing	Occurs	30:439	her death might have consequences	
 830-2.1.30.650.422	Repetition, refrain and parallel structure	Occurs	30:439	It means her death might have	
 100-80.1.30.400.028	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:441	It means we proceed carefully.	
 100-80.1.30.600.024	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:441		
-180-4.1.30.120.205	TRIOMF and what Kain runs through it, everything	In this class	30:443		710-83 The plan to eliminate Ahdia
+180-4.1.30.120.205	TRIOMF and what Kain runs through it, everything	In this class	30:443		710-83 Ahdia matters more than Kain thought
 100-12.1.30.610.044	Ahdia Bacchus	Used	30:443		
 330-32.1.30.610.001	Kain's file on Ahdia	Used	30:443	thin, cheap, a line through it	
 100-23.1.30.620.025	Harding Kain	Knows	30:443	has a thin file on her	
-710-83.1.30.630.002	The plan to eliminate Ahdia	Setup planted	30:443	"it had a line through it as of yesterday afternoon"	
+710-83.1.30.630.002	Ahdia matters more than Kain thought	Setup planted	30:443	"it had a line through it as of yesterday afternoon"	
 830-15.1.30.650.208	Foreshadowing	Occurs	30:443	it had a line through it	
 820-14.1.30.650.074	Gallows humor	Occurs	30:443	thin and it was cheap	840-3 The narration, as a joke teller
 820-1.1.30.650.794	All jokes	Occurs	30:443	thin and it was cheap (Gallows humor)	840-3 The narration, as a joke teller
@@ -23626,49 +23626,37 @@ code	thing	concept	chapter:line	what	with
 910-1.1.30.700.482	The story clock	Time	30:443	as of yesterday afternoon	
 840-3.1.30.860.391	The narration, as a joke teller	Makes a joke	30:443	thin and it was cheap	820-14 Gallows humor, 100-23 Harding Kain
 320-5.1.30.110.039	The Hyper Seed	Named	30:445		
-180-4.1.30.120.206	TRIOMF and what Kain runs through it, everything	In this class	30:445		710-83 The plan to eliminate Ahdia
-100-23.1.30.400.111	Harding Kain	Speaks	30:445	The plan was always to eliminate her once the Seed went dormant.	
-100-23.1.30.600.103	Harding Kain	Acts	30:445		
-710-79.1.30.610.002	The Seed has gone dormant	Used	30:445		
-710-83.1.30.630.003	The plan to eliminate Ahdia	Setup planted	30:445	"The plan was always to eliminate her"	
-710-55.1.30.635.002	Kain wants the squad eliminated	Setup returns	30:445	"The plan was always to eliminate her"	
-710-79.1.30.635.002	The Seed has gone dormant	Setup returns	30:445	"once the Seed went dormant"	
-180-4.1.30.120.207	TRIOMF and what Kain runs through it, everything	In this class	30:447		710-83 The plan to eliminate Ahdia
-100-80.1.30.400.029	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:447	Plans change.	
-100-80.1.30.600.025	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:447		
-710-83.1.30.630.004	The plan to eliminate Ahdia	Setup planted	30:447	"Plans change" (changed)	
-320-5.1.30.110.040	The Hyper Seed	Named	30:449		
-100-23.1.30.240.035	Harding Kain	Mind	30:449	shut out	
-100-80.1.30.400.030	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:449	You lost the Seed and you're still standing here. Ask yourself why.	
-100-23.1.30.500.013	Harding Kain	Relationship	30:449		100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)
-100-80.1.30.500.003	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Relationship	30:449		100-23 Harding Kain
-100-80.1.30.600.026	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:449	tells him he lost the Seed	
-320-5.1.30.610.026	The Hyper Seed	Used	30:449	lost	
-710-84.1.30.630.001	Someone is not done with Kain	Setup planted	30:449	"Ask yourself why"	
-720-6.1.30.635.003	Kain has the Hyper Seed	Setup returns	30:449	"You lost the Seed"	
-830-15.1.30.650.209	Foreshadowing	Occurs	30:449	Ask yourself why	
-830-6.1.30.650.437	Metaphor	Occurs	30:449	decided in a room he had not been invited into	
-810-19.1.30.800.008	Power without oversight	Theme	30:449		
-100-23.1.30.110.153	Harding Kain	Named	30:451		
-180-4.1.30.120.208	TRIOMF and what Kain runs through it, everything	In this class	30:451		450-27 The tank room under the building
-100-80.1.30.400.031	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:451	She isn't done with you, Kain. Any of you.	
-100-23.1.30.500.014	Harding Kain	Relationship	30:451		100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)
-100-80.1.30.500.004	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Relationship	30:451		100-23 Harding Kain
-100-80.1.30.600.027	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:451	warns him from the door	
-450-27.1.30.610.002	The tank room under the building	Used	30:451		
-710-84.1.30.630.002	Someone is not done with Kain	Setup planted	30:451	"She isn't done with you" ("She isn’t done with you, Kain. Any of you.")	
-830-15.1.30.650.210	Foreshadowing	Occurs	30:451	She isn’t done with you, Kain	
-180-4.1.30.120.209	TRIOMF and what Kain runs through it, everything	In this class	30:453		450-27 The tank room under the building
-100-80.1.30.600.028	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:453	leaves	
-450-27.1.30.610.003	The tank room under the building	Used	30:453		
-830-8.1.30.650.327	Personification	Occurs	30:453	The door took her and closed	
-180-13.1.30.120.005	Kain's copies	In this class	30:455		190-41 The other Kain copies in the tanks
-180-4.1.30.120.210	TRIOMF and what Kain runs through it, everything	In this class	30:455		450-27 The tank room under the building, 180-13 Kain's copies
-190-41.1.30.230.002	The other Kain copies in the tanks	Body	30:455	asleep, waiting to be worn	
-100-23.1.30.600.104	Harding Kain	Acts	30:455	stands among them	
-720-27.1.30.610.002	Kain has copies of himself	Used	30:455		
-450-27.1.30.610.004	The tank room under the building	Used	30:455		
-720-31.1.30.630.002	Kain's bodies are vessels	Setup planted	30:455	"every one of them asleep and waiting to be worn"	
-830-18.1.30.650.047	Cliffhanger or closing hook	Occurs	30:455	waiting to be worn	
-830-6.1.30.650.438	Metaphor	Occurs	30:455	waiting to be worn	
-830-6.1.30.650.439	Metaphor	Occurs	30:455	the rows of himself	
+100-23.1.30.240.035	Harding Kain	Mind	30:445	shut out	
+100-80.1.30.400.029	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:445	You lost the Seed and you're still standing here. Ask yourself why.	
+100-23.1.30.500.013	Harding Kain	Relationship	30:445		100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)
+100-80.1.30.500.003	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Relationship	30:445		100-23 Harding Kain
+100-80.1.30.600.025	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:445	tells him he lost the Seed	
+320-5.1.30.610.026	The Hyper Seed	Used	30:445	lost	
+710-84.1.30.630.001	Someone is not done with Kain	Setup planted	30:445	"Ask yourself why"	
+720-6.1.30.635.003	Kain has the Hyper Seed	Setup returns	30:445	"You lost the Seed"	
+830-15.1.30.650.209	Foreshadowing	Occurs	30:445	Ask yourself why	
+830-6.1.30.650.437	Metaphor	Occurs	30:445	decided in a room he had not been invited into	
+810-19.1.30.800.008	Power without oversight	Theme	30:445		
+100-23.1.30.110.153	Harding Kain	Named	30:447		
+180-4.1.30.120.206	TRIOMF and what Kain runs through it, everything	In this class	30:447		450-27 The tank room under the building
+100-80.1.30.400.030	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Speaks	30:447	She isn't done with you, Kain. Any of you.	
+100-23.1.30.500.014	Harding Kain	Relationship	30:447		100-80 The Intermediary (the woman on Kain's phone; the woman in the white coat)
+100-80.1.30.500.004	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Relationship	30:447		100-23 Harding Kain
+100-80.1.30.600.026	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:447	warns him from the door	
+450-27.1.30.610.002	The tank room under the building	Used	30:447		
+710-84.1.30.630.002	Someone is not done with Kain	Setup planted	30:447	"She isn't done with you"	
+830-15.1.30.650.210	Foreshadowing	Occurs	30:447	She isn’t done with you, Kain	
+180-4.1.30.120.207	TRIOMF and what Kain runs through it, everything	In this class	30:449		450-27 The tank room under the building
+100-80.1.30.600.027	The Intermediary (the woman on Kain's phone; the woman in the white coat)	Acts	30:449	leaves	
+450-27.1.30.610.003	The tank room under the building	Used	30:449		
+830-8.1.30.650.327	Personification	Occurs	30:449	The door took her and closed	
+180-13.1.30.120.005	Kain's copies	In this class	30:451		190-41 The other Kain copies in the tanks
+180-4.1.30.120.208	TRIOMF and what Kain runs through it, everything	In this class	30:451		450-27 The tank room under the building, 180-13 Kain's copies
+190-41.1.30.230.002	The other Kain copies in the tanks	Body	30:451	asleep, waiting to be worn	
+100-23.1.30.600.104	Harding Kain	Acts	30:451	stands among them	
+720-27.1.30.610.002	Kain has copies of himself	Used	30:451		
+450-27.1.30.610.004	The tank room under the building	Used	30:451		
+720-31.1.30.630.002	Kain's bodies are vessels	Setup planted	30:451	"every one of them asleep and waiting to be worn"	
+830-18.1.30.650.047	Cliffhanger or closing hook	Occurs	30:451	waiting to be worn	
+830-6.1.30.650.438	Metaphor	Occurs	30:451	waiting to be worn	
+830-6.1.30.650.439	Metaphor	Occurs	30:451	the rows of himself	

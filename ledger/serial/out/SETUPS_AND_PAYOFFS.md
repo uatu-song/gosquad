@@ -1,6 +1,6 @@
 # Setups and payoffs, Book 1
 
-242 setups: 180 pay off in Book 1, 62 are open at the end of it. 550 plants, 354 reminders, 318 payoffs, each one a coded row.
+242 setups: 180 pay off in Book 1, 62 are open at the end of it. 548 plants, 352 reminders, 318 payoffs, each one a coded row.
 
 - Each place is chapter:line with the exact words on that line. The code is the thing's number; its page in `things/` has every serial code.
 - "Open" only means no payoff was found in Book 1.
@@ -26,7 +26,7 @@
 | 710-51 Ryu's heart rate around Ahdia | **15:185** "a point slightly to the left of her"<br>**15:195** "I can see your heart rate went up" (78 up to 82)<br>**15:251** "Just for dinner" ("Just for dinner") |  | open |
 | 710-52 Codename Auerbach | **15:313** "AUERBACH"<br>**15:317** "The word meant nothing she could trace" (Bourn explains nothing) | **30:87** "the name they had issued her"<br>**30:419** "Agent Auerbach" | open |
 | 710-54 Kain wants Ruth's research | **17:111** "I want her research" ("I want her research")<br>**17:115** "Patent it under TRIOMF subsidiaries" (patent it under TRIOMF)<br>**17:123** "we move on her research" | **18:145** "Says your research will be very valuable"<br>**18:147** "She put it away with everything else she could not use yet" | open |
-| 710-55 Kain wants the squad eliminated | **17:115** "Once we've eliminated Go Squad" | **18:135** "You should have stayed in the ER"<br>**30:445** "The plan was always to eliminate her" | open |
+| 710-55 Kain wants the squad eliminated | **17:115** "Once we've eliminated Go Squad" | **18:135** "You should have stayed in the ER" | open |
 | 710-58 The caller wants the squad kept under strain | **17:275** "The subjects kept under strain. No rest. No relief. No end to it"<br>**17:281** "I wish to see these individuals kept under strain"<br>**17:301** "Focus on pressure, Mr. Kain"<br>**17:305** "I know they must be kept under strain"<br>**17:309** "The subjects will have no rest" |  | open |
 | 710-64 The photo folded in Whitford's frame | **21:17** "there's a photo folded inside that picture frame on his desk"<br>**21:19** "He had never mentioned it" |  | open |
 | 710-67 The proof against the police | **21:271** "the police chief is on your payroll" | **30:151** "We have the proof to expose the cops"<br>**30:161** "When we expose the Police Chief" | open |
@@ -34,17 +34,17 @@
 | 710-70 Jericho goes into protective custody | **23:69** "you're going into protective custody until we clean up this mess" | **23:75** "Protective custody sounds great" | open |
 | 710-72 CADENS offers the squad a place | **23:185** "And you want us to join"<br>**23:193** "Can we think about it" | **23:211** "We're not waiting" | open |
 | 710-76 "We killed them" | **27:21** "They were taking people down rather than killing them"<br>**27:41** "We killed them" | **28:3** "Somebody in the ring had said we killed them" | open |
-| 710-79 The Seed has gone dormant | **30:91** "The Seed's dormant. Maybe permanently" | **30:429** "The Seed was dormant, we made sure"<br>**30:445** "once the Seed went dormant" | open |
+| 710-79 The Seed has gone dormant | **30:91** "The Seed's dormant. Maybe permanently" | **30:429** "The Seed was dormant, we made sure" | open |
 | 710-81 Ruth's heels lift off the gravel | **30:351** "the gravel let go of her" (her heels hang above the gravel) |  | open |
 | 710-82 Three more Hearts in storage | **30:413** "We have three more in storage" |  | open |
-| 710-83 The plan to eliminate Ahdia | **30:439** "her death might have consequences we can't predict"<br>**30:443** "it had a line through it as of yesterday afternoon"<br>**30:445** "The plan was always to eliminate her"<br>**30:447** "Plans change" (changed) |  | open |
-| 710-84 Someone is not done with Kain | **30:449** "Ask yourself why"<br>**30:451** "She isn't done with you" ("She isn’t done with you, Kain. Any of you.") |  | open |
+| 710-83 Ahdia matters more than Kain thought | **30:439** "the girl is more important than you thought" / "her death might have consequences we can't predict"<br>**30:443** "it had a line through it as of yesterday afternoon" |  | open |
+| 710-84 Someone is not done with Kain | **30:445** "Ask yourself why"<br>**30:447** "She isn't done with you" |  | open |
 
 ### Secrets
 
 | Setup | Planted | Returns | Pays off |
 |---|---|---|---|
-| 720-6 Kain has the Hyper Seed | **5:31** "What's Harding Kain doing in the docks"<br>**5:32** "some muscle heads wheel in a box"<br>**6:40** "the word “TRIOMF” emblazoned below it"<br>**14b:185** "We don't know how Kain acquired the Seed" | **7:43** "Harding Kain, in the flesh"<br>**17:281** "You wish to hold the Seed again"<br>**30:449** "You lost the Seed" | open |
+| 720-6 Kain has the Hyper Seed | **5:31** "What's Harding Kain doing in the docks"<br>**5:32** "some muscle heads wheel in a box"<br>**6:40** "the word “TRIOMF” emblazoned below it"<br>**14b:185** "We don't know how Kain acquired the Seed" | **7:43** "Harding Kain, in the flesh"<br>**17:281** "You wish to hold the Seed again"<br>**30:445** "You lost the Seed" | open |
 | 720-13 CADENS was watching Kain first | **13:27** "We were monitoring Kain" | **14b:185** "we'd been tracking him for months before the warehouse"<br>**14b:229** "We track Kain and Whitford without your help"<br>**15:135** "We can monitor the warehouse, Kain" | open |
 | 720-15 The woman scratched out of Victor's photo | **14b:63** "the woman's face in it had been scratched out" (face gouged out) |  | open |
 | 720-18 Jericho is ahead of CADENS | **15:131** "we're still behind Dr. Raz Jericho" / "even we don't know how"<br>**15:135** "we can't decipher the man's math" | **21:235** "The temporal stability is still fluctuating"<br>**23:57** "Jericho knows how the Heart works"<br>**23:107** "Another Temporalist" | open |
@@ -52,7 +52,7 @@
 | 720-25 More Seeds and Seed-bearers | **23:79** "A seed from something vast"<br>**30:281** "Track the Seed-bearers"<br>**30:431** "Laid down before the world had cooled" |  | open |
 | 720-29 Kain blames an impersonator | **30:245** "attempt by criminal elements to impersonate me"<br>**30:247** "Claims the entity at the singularity was a lookalike"<br>**30:253** "he has lawyers" | **30:367** "I was nowhere near downtown during this tragic incident"<br>**30:371** "attempt by criminal elements to impersonate me"<br>**30:373** "get to the bottom of this terrorist attack" | open |
 | 720-30 Who held back the authorization | **30:265** "They wanted us hamstrung"<br>**30:277** "whoever's pulling strings above us" |  | open |
-| 720-31 Kain's bodies are vessels | **30:409** "Thought the Heart made him more than a vessel"<br>**30:455** "every one of them asleep and waiting to be worn" |  | open |
+| 720-31 Kain's bodies are vessels | **30:409** "Thought the Heart made him more than a vessel"<br>**30:451** "every one of them asleep and waiting to be worn" |  | open |
 | 720-32 The woman in the white coat has CADENS's readings | **30:425** "According to the readings CADENS picked up" |  | open |
 | 720-33 "Bellatrix doesn't act. She arranges." | **30:435** "Bellatrix doesn't act. She arranges" |  | open |
 
@@ -258,7 +258,7 @@
 | 750-70 "If he touches me" | **21:47** "if he touches me, I'm breaking his hand" | **21:215** "He put a hand on the small of her back" | **21:253** "She had his wrist behind his shoulder blade" |
 | 750-71 "Hot bait" | **21:65** "You look like hot bait" |  | **21:141** "Hot bait" |
 | 750-73 Leah's cover as Sophie Clement | **21:147** "Sophie Clement, wealthy French donor"<br>**21:211** "He's fishing" |  | **21:213** "I prefer to stay in Paris" |
-| 750-74 The donation to Kain's PAC | **21:147** "had cost a donation to Kain's PAC" | **30:163** "It'll connect to the PAC" | **30:153** "has filed a lawsuit against the money we paid to the Kain PAC" |
+| 750-74 The donation to Kain's foundation | **21:147** "had cost a donation to Kain's foundation" | **30:163** "It'll connect to the foundation" | **30:153** "has filed a lawsuit against the money we paid to the Kain Foundation" |
 | 750-75 "You'll jinx it" | **21:155** "easier than expected"<br>**21:157** "You'll jinx it" |  | **21:287** "Both office doors opened at once" |
 | 750-76 The gear hidden in the catering | **21:159** "Smoke grenades in the champagne ice bucket" |  | **21:255** "Drives came out of the bread basket"<br>**21:263** "kneeling to run the zip ties"<br>**22:17** "Victor tipped the champagne bucket" |
 | 750-77 The badge cloner | **21:165** "Should open most of the electronic locks"<br>**21:169** "If there's biometric locks too" |  | **21:171** "The door did not move" |

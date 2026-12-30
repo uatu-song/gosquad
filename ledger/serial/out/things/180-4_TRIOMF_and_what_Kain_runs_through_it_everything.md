@@ -5,7 +5,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 5 |
-| 120 In this class | 210 |
+| 120 In this class | 208 |
 
 ## 110 Named
 
@@ -159,7 +159,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-4.1.21.120.142 | 21:27 |  | Kain's mansion |
 | 180-4.1.21.120.143 | 21:39 |  | Kain's mansion |
 | 180-4.1.21.120.144 | 21:123 |  | Kain's mansion |
-| 180-4.1.21.120.145 | 21:147 |  | Kain's PAC |
+| 180-4.1.21.120.145 | 21:147 |  | Kain's foundation |
 | 180-4.1.21.120.146 | 21:155 |  | Kain's mansion |
 | 180-4.1.21.120.147 | 21:161 |  | Kain's armed guards (tower and mansion) |
 | 180-4.1.21.120.148 | 21:163 |  | Kain's mansion |
@@ -202,11 +202,11 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-4.1.29.120.185 | 29:119 |  | Kain's dockside warehouse |
 | 180-4.1.29.120.186 | 29:127 |  | Kain's dockside warehouse |
 | 180-4.1.30.120.187 | 30:151 |  | The proof against the police |
-| 180-4.1.30.120.188 | 30:153 |  | Kain's PAC |
-| 180-4.1.30.120.189 | 30:155 |  | Kain's PAC |
+| 180-4.1.30.120.188 | 30:153 |  | Kain's foundation |
+| 180-4.1.30.120.189 | 30:155 |  | Kain's foundation |
 | 180-4.1.30.120.190 | 30:159 |  | TRIOMF, Kain's mansion |
 | 180-4.1.30.120.191 | 30:161 |  | Whitford is on Kain's payroll, The proof against the police |
-| 180-4.1.30.120.192 | 30:163 |  | Kain's PAC |
+| 180-4.1.30.120.192 | 30:163 |  | Kain's foundation |
 | 180-4.1.30.120.193 | 30:245 |  | TRIOMF |
 | 180-4.1.30.120.194 | 30:371 |  | TRIOMF |
 | 180-4.1.30.120.195 | 30:375 |  | TRIOMF, Kain's mansion |
@@ -218,10 +218,8 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-4.1.30.120.201 | 30:389 |  | Kain's copies |
 | 180-4.1.30.120.202 | 30:395 |  | Kain's copies |
 | 180-4.1.30.120.203 | 30:409 |  | Kain's copies |
-| 180-4.1.30.120.204 | 30:439 |  | The plan to eliminate Ahdia |
-| 180-4.1.30.120.205 | 30:443 |  | The plan to eliminate Ahdia |
-| 180-4.1.30.120.206 | 30:445 |  | The plan to eliminate Ahdia |
-| 180-4.1.30.120.207 | 30:447 |  | The plan to eliminate Ahdia |
-| 180-4.1.30.120.208 | 30:451 |  | The tank room under the building |
-| 180-4.1.30.120.209 | 30:453 |  | The tank room under the building |
-| 180-4.1.30.120.210 | 30:455 |  | The tank room under the building, Kain's copies |
+| 180-4.1.30.120.204 | 30:439 |  | Ahdia matters more than Kain thought |
+| 180-4.1.30.120.205 | 30:443 |  | Ahdia matters more than Kain thought |
+| 180-4.1.30.120.206 | 30:447 |  | The tank room under the building |
+| 180-4.1.30.120.207 | 30:449 |  | The tank room under the building |
+| 180-4.1.30.120.208 | 30:451 |  | The tank room under the building, Kain's copies |

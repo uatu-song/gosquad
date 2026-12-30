@@ -14,7 +14,7 @@ Story: secrets. Named code in the ledgers: MEC-CLONE-AVATARS, SEC-KAIN-IS-ONE-OF
 | Code | Line | What | With |
 |---|---|---|---|
 | 720-27.1.30.610.001 | 30:395 |  |  |
-| 720-27.1.30.610.002 | 30:455 |  |  |
+| 720-27.1.30.610.002 | 30:451 |  |  |
 
 ## 620 Knows
 

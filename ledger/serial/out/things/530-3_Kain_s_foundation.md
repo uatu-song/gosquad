@@ -1,4 +1,4 @@
-# 530-3 Kain's PAC
+# 530-3 Kain's foundation
 
 Organizations: business, politics, crime. Named code in the ledgers: ORG-KAIN-PAC, THR-KAIN-PAC-DONATION.
 

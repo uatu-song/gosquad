@@ -8,9 +8,9 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 200 Fact | 4 |
 | 210 Looks | 2 |
 | 220 Wears | 1 |
-| 400 Speaks | 31 |
+| 400 Speaks | 30 |
 | 500 Relationship | 4 |
-| 600 Acts | 28 |
+| 600 Acts | 27 |
 | 620 Knows | 9 |
 | 800 Theme | 1 |
 
@@ -19,7 +19,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-80.1.17.100.001 | 17:251 | lines 251 to 311 |  |
-| 100-80.1.30.100.002 | 30:391 | lines 391 to 453 |  |
+| 100-80.1.30.100.002 | 30:391 | lines 391 to 449 |  |
 
 ## 200 Fact
 
@@ -73,11 +73,10 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-80.1.30.400.024 | 30:425 | According to the readings CADENS picked up, yes. She transcended. Brie |  |
 | 100-80.1.30.400.025 | 30:431 | Nothing is ever certain with the Seeds. They were pre-destined. Laid d |  |
 | 100-80.1.30.400.026 | 30:435 | Bellatrix doesn't act. She arranges. But she acknowledged Auerbach. Th |  |
-| 100-80.1.30.400.027 | 30:439 | It means the girl is more important than we thought. It means her deat |  |
+| 100-80.1.30.400.027 | 30:439 | It means the girl is more important than you thought. It means her dea |  |
 | 100-80.1.30.400.028 | 30:441 | It means we proceed carefully. |  |
-| 100-80.1.30.400.029 | 30:447 | Plans change. |  |
-| 100-80.1.30.400.030 | 30:449 | You lost the Seed and you're still standing here. Ask yourself why. |  |
-| 100-80.1.30.400.031 | 30:451 | She isn't done with you, Kain. Any of you. |  |
+| 100-80.1.30.400.029 | 30:445 | You lost the Seed and you're still standing here. Ask yourself why. |  |
+| 100-80.1.30.400.030 | 30:447 | She isn't done with you, Kain. Any of you. |  |
 
 ## 500 Relationship
 
@@ -85,8 +84,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-80.1.17.500.001 | 17:271 | offers partnership | Harding Kain |
 | 100-80.1.17.500.002 | 17:307 | deal made | Harding Kain |
-| 100-80.1.30.500.003 | 30:449 |  | Harding Kain |
-| 100-80.1.30.500.004 | 30:451 |  | Harding Kain |
+| 100-80.1.30.500.003 | 30:445 |  | Harding Kain |
+| 100-80.1.30.500.004 | 30:447 |  | Harding Kain |
 
 ## 600 Acts
 
@@ -116,10 +115,9 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-80.1.30.600.022 | 30:433 |  |  |
 | 100-80.1.30.600.023 | 30:439 |  |  |
 | 100-80.1.30.600.024 | 30:441 |  |  |
-| 100-80.1.30.600.025 | 30:447 |  |  |
-| 100-80.1.30.600.026 | 30:449 | tells him he lost the Seed |  |
-| 100-80.1.30.600.027 | 30:451 | warns him from the door |  |
-| 100-80.1.30.600.028 | 30:453 | leaves |  |
+| 100-80.1.30.600.025 | 30:445 | tells him he lost the Seed |  |
+| 100-80.1.30.600.026 | 30:447 | warns him from the door |  |
+| 100-80.1.30.600.027 | 30:449 | leaves |  |
 
 ## 620 Knows
 

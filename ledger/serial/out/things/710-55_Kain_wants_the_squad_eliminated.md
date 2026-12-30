@@ -5,7 +5,7 @@ Story: setups and payoffs.
 | Concept | Book 1 count |
 |---|---|
 | 630 Setup planted | 1 |
-| 635 Setup returns | 2 |
+| 635 Setup returns | 1 |
 
 ## 630 Setup planted
 
@@ -18,4 +18,3 @@ Story: setups and payoffs.
 | Code | Line | What | With |
 |---|---|---|---|
 | 710-55.1.18.635.001 | 18:135 | "You should have stayed in the ER" |  |
-| 710-55.1.30.635.002 | 30:445 | "The plan was always to eliminate her" |  |

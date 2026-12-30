@@ -930,10 +930,10 @@ R 22:177 The cops who work for him
 S 21:271 the police chief is on your payroll
 R 30:151 We have the proof to expose the cops
 R 30:161 When we expose the Police Chief
-= kainpacback|750|The donation to Kain's PAC
-S 21:147 had cost a donation to Kain's PAC
-P 30:153 has filed a lawsuit against the money we paid to the Kain PAC
-R 30:163 It'll connect to the PAC
+= kainpacback|750|The donation to Kain's foundation
+S 21:147 had cost a donation to Kain's foundation
+P 30:153 has filed a lawsuit against the money we paid to the Kain Foundation
+R 30:163 It'll connect to the foundation
 = galasetup
 S 1:31 A nearby benefit event is just ending ## a benefit event nearby is ending
 S 1:33 Some charity gala for the rich ## "Some charity gala for the rich"
@@ -1089,7 +1089,6 @@ S 5:32 some muscle heads wheel in a box
 S 6:40 the word “TRIOMF” emblazoned below it
 S 14b:185 We don't know how Kain acquired the Seed
 R 17:281 You wish to hold the Seed again
-R 30:449 You lost the Seed
 = seed
 S 5:32 I can't describe what I saw ## no one could describe it
 S 5:34 I could see all sides of it
@@ -1124,7 +1123,6 @@ S 17:309 The subjects will have no rest
 = kainkill|710|Kain wants the squad eliminated
 S 17:115 Once we've eliminated Go Squad
 R 18:135 You should have stayed in the ER
-R 30:445 The plan was always to eliminate her
 = secdef
 S 17:57 the Secretary had wanted it carried ## delivered it on purpose
 R 28:103 SecDef wanted contingencies
@@ -1147,17 +1145,15 @@ S 30:193 There was a duffel bag on the floor at her feet
 R 30:285 The duffel stayed by the door a long while
 P 30:293 you're the only family I have
 = girlplan
+S 30:439 the girl is more important than you thought
 S 30:439 her death might have consequences we can't predict
 S 30:443 it had a line through it as of yesterday afternoon
-S 30:445 The plan was always to eliminate her
-S 30:447 Plans change ## changed
 = notdone
-S 30:449 Ask yourself why
-S 30:451 She isn't done with you ## "She isn’t done with you, Kain. Any of you."
+S 30:445 Ask yourself why
+S 30:447 She isn't done with you
 = seeddormant
 S 30:91 The Seed's dormant. Maybe permanently
 R 30:429 The Seed was dormant, we made sure
-R 30:445 once the Seed went dormant
 = moreshearts
 S 30:413 We have three more in storage
 = couchlife|750|Ahdia and the couch
@@ -1461,7 +1457,7 @@ R 30:361 backing out of a corner store with a bag in his hand
 S 30:425 According to the readings CADENS picked up
 = vessels|720|Kain's bodies are vessels
 S 30:409 Thought the Heart made him more than a vessel
-S 30:455 every one of them asleep and waiting to be worn
+S 30:451 every one of them asleep and waiting to be worn
 # Added after the blind check of chapters 7 and 14b
 = fakestores|750|The dumb fake store names
 S 7:11 Wiseguy & Sonoma
@@ -1522,3 +1518,5 @@ R 30:431 for something that is still on its way
 R 30:431 before the world had cooled
 = bellarranges|720|"Bellatrix doesn't act. She arranges."
 S 30:435 Bellatrix doesn't act. She arranges
+= kainseed
+R 30:445 You lost the Seed

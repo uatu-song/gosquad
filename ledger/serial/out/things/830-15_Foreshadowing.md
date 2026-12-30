@@ -218,5 +218,5 @@ Craft: literary devices.
 | 830-15.1.30.650.206 | 30:435 | That means something |  |
 | 830-15.1.30.650.207 | 30:439 | her death might have consequences |  |
 | 830-15.1.30.650.208 | 30:443 | it had a line through it |  |
-| 830-15.1.30.650.209 | 30:449 | Ask yourself why |  |
-| 830-15.1.30.650.210 | 30:451 | She isn’t done with you, Kain |  |
+| 830-15.1.30.650.209 | 30:445 | Ask yourself why |  |
+| 830-15.1.30.650.210 | 30:447 | She isn’t done with you, Kain |  |

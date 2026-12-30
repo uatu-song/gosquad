@@ -26,7 +26,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-3.1.09.400.004 | 9:8 | Well, good evening and welcome to Carl Tucker Tonight. Billionaire bus |  |
 | 100-3.1.09.400.005 | 9:10 | Mr. Kain has been forthright about the burglary and subsequent explosi |  |
 | 100-3.1.09.400.006 | 9:12 | The only crime I see Mr. Kain committing is being a hard working Ameri |  |
-| 100-3.1.09.400.007 | 9:14 | He asks the big questions that matter, like questions of whether statu |  |
+| 100-3.1.09.400.007 | 9:14 | Are statues next? George Washington? Thomas Jefferson? It's not a joke |  |
 | 100-3.1.30.400.008 | 30:125 | Welcome to Carl Tucker Tonight, |  |
 
 ## 500 Relationship
@@ -63,5 +63,5 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-3.1.01.860.001 | 1:16 | bust a ca | Satire (police, media, politics, bureaucracy) |
 | 100-3.1.09.860.002 | 9:10 | Don’t believe the liberal press | Satire (police, media, politics, bureaucracy) |
 | 100-3.1.09.860.003 | 9:12 | being a hard working American | Satire (police, media, politics, bureaucracy) |
-| 100-3.1.09.860.004 | 9:14 | whether statues are next | Satire (police, media, politics, bureaucracy) |
+| 100-3.1.09.860.004 | 9:14 | Are statues next? | Satire (police, media, politics, bureaucracy) |
 | 100-3.1.30.860.005 | 30:125 | scream like chicken little | Satire (police, media, politics, bureaucracy) |

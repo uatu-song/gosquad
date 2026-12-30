@@ -514,7 +514,7 @@ elecroom|450|The electrical room||electrical room
 upstairsroom|430|The room over the Academy office||
 marseille|460|Marseille||Marseille
 paris|460|Paris||Paris
-kainpac|530|Kain's PAC|ORG-KAIN-PAC THR-KAIN-PAC-DONATION|PAC
+kainpac|530|Kain's foundation|ORG-KAIN-PAC THR-KAIN-PAC-DONATION|Kain's foundation/Kain Foundation/the foundation
 tesstripod|250|Tess's phone tripod||tripod
 aproncams|250|Apron cams||apron cam
 clutchcam|250|Pinhole camera in Leah's clutch|ITM-LEAH-CLUTCH-CAMERA|
@@ -656,7 +656,7 @@ seeddormant|710|The Seed has gone dormant|THR-IS-THE-SEED-DORMANT SEC-AHDIA-S-SE
 notdone|710|Someone is not done with Kain||
 moreshearts|710|Three more Hearts in storage||
 ruthlift|710|Ruth's heels lift off the gravel||
-girlplan|710|The plan to eliminate Ahdia|THR-TRIOMF-PLAN-TO-ELIMINATE-AHDIA|
+girlplan|710|Ahdia matters more than Kain thought|THR-TRIOMF-PLAN-TO-ELIMINATE-AHDIA|
 quitfight|710|Whether the Go Squad goes on|THR-DOES-THE-GO-SQUAD-CONTINUE|
 policeproof|710|The proof against the police||
 kainlie|720|Kain blames an impersonator|THR-PUBLIC-COVER-STORY SEC-DOWNTOWN-COVER-STORY|

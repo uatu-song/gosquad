@@ -19,7 +19,7 @@ Craft: humor.
 | 820-2.1.09.650.007 | 9:10 | Don’t believe the liberal press | Carl Tucker |
 | 820-2.1.09.650.008 | 9:12 | being a hard working American | Carl Tucker |
 | 820-2.1.09.650.009 | 9:13 | From the criminals, of course | The narration, as a joke teller |
-| 820-2.1.09.650.010 | 9:14 | whether statues are next | Carl Tucker |
+| 820-2.1.09.650.010 | 9:14 | Are statues next? | Carl Tucker |
 | 820-2.1.09.650.011 | 9:78 | it’s obstruction if you don’t do what I say | Driver-side officer at the minivan stop |
 | 820-2.1.10.650.012 | 10:53 | Let YouTube do the rest | The narration, as a joke teller |
 | 820-2.1.11.650.013 | 11:16 | Open fire | Officer who shouts "Found her!" |

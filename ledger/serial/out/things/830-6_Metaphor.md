@@ -446,6 +446,6 @@ Craft: literary devices.
 | 830-6.1.30.650.434 | 30:389 | The accounting on it was clean |  |
 | 830-6.1.30.650.435 | 30:393 | a degree off in a direction |  |
 | 830-6.1.30.650.436 | 30:431 | before the world had cooled |  |
-| 830-6.1.30.650.437 | 30:449 | decided in a room he had not been invited into |  |
-| 830-6.1.30.650.438 | 30:455 | waiting to be worn |  |
-| 830-6.1.30.650.439 | 30:455 | the rows of himself |  |
+| 830-6.1.30.650.437 | 30:445 | decided in a room he had not been invited into |  |
+| 830-6.1.30.650.438 | 30:451 | waiting to be worn |  |
+| 830-6.1.30.650.439 | 30:451 | the rows of himself |  |

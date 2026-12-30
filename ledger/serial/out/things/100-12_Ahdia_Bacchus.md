@@ -127,7 +127,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.25.200.054 | 25:37 | needed a drone to travel |  |
 | 100-12.1.25.200.055 | 25:73 | kept it secret from anger at Firas and shyness |  |
 | 100-12.1.30.200.056 | 30:359 | no clearance |  |
-| 100-12.1.30.200.057 | 30:439 | more important than they thought |  |
+| 100-12.1.30.200.057 | 30:439 | more important than Kain thought |  |
 
 ## 210 Looks
 

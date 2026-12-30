@@ -56,4 +56,4 @@ Craft: literary devices.
 | 830-18.1.29.650.044 | 29:195 | She never got to say goodbye |  |
 | 830-18.1.30.650.045 | 30:191 | “You won’t,” |  |
 | 830-18.1.30.650.046 | 30:387 | Himself at forty, at fifty |  |
-| 830-18.1.30.650.047 | 30:455 | waiting to be worn |  |
+| 830-18.1.30.650.047 | 30:451 | waiting to be worn |  |

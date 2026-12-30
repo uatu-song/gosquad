@@ -108,4 +108,4 @@ Craft: point of view.
 | 840-1.1.30.650.096 | 30:287 | Narrator outside any one person, or moving between people: lines 287 to 319; outside, nearest to Ahdia, then Ruth | Narrator outside any one person, or moving between people |
 | 840-1.1.30.650.097 | 30:323 | Ruth Carter: lines 323 to 355 | Ruth Carter |
 | 840-1.1.30.650.098 | 30:357 | Ahdia Bacchus: lines 357 to 363 | Ahdia Bacchus |
-| 840-1.1.30.650.099 | 30:367 | Harding Kain: lines 367 to 455 | Harding Kain |
+| 840-1.1.30.650.099 | 30:367 | Harding Kain: lines 367 to 451 | Harding Kain |

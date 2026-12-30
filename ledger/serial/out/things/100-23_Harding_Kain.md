@@ -13,7 +13,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 240 Mind | 35 |
 | 300 Uses ability | 7 |
 | 330 Hand-to-hand move | 7 |
-| 400 Speaks | 111 |
+| 400 Speaks | 110 |
 | 500 Relationship | 14 |
 | 600 Acts | 104 |
 | 610 Used | 33 |
@@ -39,11 +39,11 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.27.100.011 | 27:1 | lines 1 to 55 |  |
 | 100-23.1.28.100.012 | 28:1 | lines 1 to 81 |  |
 | 100-23.1.28.100.013 | 28:5 | line 5 |  |
-| 100-23.1.30.100.014 | 30:367 | lines 367 to 455 |  |
+| 100-23.1.30.100.014 | 30:367 | lines 367 to 451 |  |
 
 ## 110 Named
 
-5:27, 5:28, 5:30, 5:31, 5:32, 7:43, 7:47, 7:48, 7:49, 7:68, 8:17, 9:8, 9:10, 9:12, 9:18, 9:46, 12:15, 13:27, 13:85, 13:97, 13:131, 13:133, 14a:15, 14b:185, 14b:211, 14b:219, 14b:223, 14b:229, 15:5, 15:135, 17:3, 17:7, 17:9, 17:11, 17:13, 17:17, 17:27, 17:29, 17:41, 17:43, 17:57, 17:63, 17:67, 17:69, 17:73, 17:81, 17:83, 17:89, 17:93, 17:97, 17:99, 17:101, 17:103, 17:105, 17:109, 17:111, 17:115, 17:119, 17:125, 17:135, 17:139, 17:157, 17:163, 17:165, 17:169, 17:173, 17:175, 17:181, 17:197, 17:201, 17:225, 17:229, 17:245, 17:251, 17:301, 18:3, 18:7, 18:145, 19:163, 21:15, 21:27, 21:29, 21:43, 21:103, 21:147, 21:149, 21:153, 21:189, 21:207, 21:209, 21:225, 21:233, 21:237, 21:241, 21:245, 21:253, 21:255, 21:261, 21:279, 22:7, 22:57, 22:77, 22:171, 23:39, 23:41, 23:57, 23:63, 23:73, 23:79, 23:115, 23:145, 23:163, 23:201, 24:69, 24:95, 24:99, 24:163, 25:29, 25:93, 26:5, 26:9, 26:23, 26:33, 26:37, 26:49, 26:57, 26:71, 26:77, 26:81, 26:95, 26:97, 26:105, 26:113, 26:115, 26:187, 27:5, 27:25, 28:5, 28:13, 28:49, 28:63, 28:79, 28:97, 29:5, 30:153, 30:155, 30:159, 30:235, 30:269, 30:277, 30:293, 30:313, 30:451
+5:27, 5:28, 5:30, 5:31, 5:32, 7:43, 7:47, 7:48, 7:49, 7:68, 8:17, 9:8, 9:10, 9:12, 9:18, 9:46, 12:15, 13:27, 13:85, 13:97, 13:131, 13:133, 14a:15, 14b:185, 14b:211, 14b:219, 14b:223, 14b:229, 15:5, 15:135, 17:3, 17:7, 17:9, 17:11, 17:13, 17:17, 17:27, 17:29, 17:41, 17:43, 17:57, 17:63, 17:67, 17:69, 17:73, 17:81, 17:83, 17:89, 17:93, 17:97, 17:99, 17:101, 17:103, 17:105, 17:109, 17:111, 17:115, 17:119, 17:125, 17:135, 17:139, 17:157, 17:163, 17:165, 17:169, 17:173, 17:175, 17:181, 17:197, 17:201, 17:225, 17:229, 17:245, 17:251, 17:301, 18:3, 18:7, 18:145, 19:163, 21:15, 21:27, 21:29, 21:43, 21:103, 21:147, 21:149, 21:153, 21:189, 21:207, 21:209, 21:225, 21:233, 21:237, 21:241, 21:245, 21:253, 21:255, 21:261, 21:279, 22:7, 22:57, 22:77, 22:171, 23:39, 23:41, 23:57, 23:63, 23:73, 23:79, 23:115, 23:145, 23:163, 23:201, 24:69, 24:95, 24:99, 24:163, 25:29, 25:93, 26:5, 26:9, 26:23, 26:33, 26:37, 26:49, 26:57, 26:71, 26:77, 26:81, 26:95, 26:97, 26:105, 26:113, 26:115, 26:187, 27:5, 27:25, 28:5, 28:13, 28:49, 28:63, 28:79, 28:97, 29:5, 30:153, 30:155, 30:159, 30:235, 30:269, 30:277, 30:293, 30:313, 30:447
 
 ## 200 Fact
 
@@ -176,7 +176,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.30.240.032 | 30:389 | an acceptable loss |  |
 | 100-23.1.30.240.033 | 30:405 |  |  |
 | 100-23.1.30.240.034 | 30:421 | uneasy |  |
-| 100-23.1.30.240.035 | 30:449 | shut out |  |
+| 100-23.1.30.240.035 | 30:445 | shut out |  |
 
 ## 300 Uses ability
 
@@ -239,7 +239,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.17.400.031 | 17:127 | That's the problem with institutional punishment. They suppress talent |  |
 | 100-23.1.17.400.032 | 17:135 | I want her to make a choice. Save herself or save her team. Make it pu |  |
 | 100-23.1.17.400.033 | 17:139 | Break the team, break the narrative. Break the narrative, remind peopl |  |
-| 100-23.1.17.400.034 | 17:143 | I'm going to win on this. |  |
+| 100-23.1.17.400.034 | 17:143 | I'm going to profit on this. |  |
 | 100-23.1.17.400.035 | 17:145 | Set the trap. I want them confident. I want them thinking they're prot |  |
 | 100-23.1.17.400.036 | 17:149 | You'll have what you need. |  |
 | 100-23.1.17.400.037 | 17:153 | What? |  |
@@ -316,7 +316,6 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.30.400.108 | 30:423 | During the singularity? |  |
 | 100-23.1.30.400.109 | 30:429 | That's not possible. The Seed was dormant, we made sure— |  |
 | 100-23.1.30.400.110 | 30:437 | What does it mean? |  |
-| 100-23.1.30.400.111 | 30:445 | The plan was always to eliminate her once the Seed went dormant. |  |
 
 ## 500 Relationship
 
@@ -334,8 +333,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.17.500.010 | 17:271 | offers partnership | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
 | 100-23.1.17.500.011 | 17:307 | deal made | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
 | 100-23.1.21.500.012 | 21:189 | keeps her hand too long | Leah Turner |
-| 100-23.1.30.500.013 | 30:449 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
-| 100-23.1.30.500.014 | 30:451 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
+| 100-23.1.30.500.013 | 30:445 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
+| 100-23.1.30.500.014 | 30:447 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
 
 ## 600 Acts
 
@@ -361,90 +360,90 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.17.600.018 | 17:111 | "I want her research" |  |
 | 100-23.1.17.600.019 | 17:115 |  |  |
 | 100-23.1.17.600.020 | 17:135 | make Ruth choose between herself and her team |  |
-| 100-23.1.17.600.021 | 17:145 | wants them overconfident |  |
-| 100-23.1.17.600.022 | 17:153 | asks what |  |
-| 100-23.1.17.600.023 | 17:157 | waits |  |
-| 100-23.1.17.600.024 | 17:161 | suggests someone else |  |
-| 100-23.1.17.600.025 | 17:165 | wants more than conventional force |  |
-| 100-23.1.17.600.026 | 17:169 |  |  |
-| 100-23.1.17.600.027 | 17:175 | has him go through them |  |
-| 100-23.1.17.600.028 | 17:179 | presses |  |
-| 100-23.1.17.600.029 | 17:183 | presses |  |
-| 100-23.1.17.600.030 | 17:193 | asks what it does |  |
-| 100-23.1.17.600.031 | 17:201 | orders him to figure it out |  |
-| 100-23.1.17.600.032 | 17:205 | sets the job |  |
-| 100-23.1.17.600.033 | 17:211 |  |  |
-| 100-23.1.17.600.034 | 17:215 |  |  |
-| 100-23.1.17.600.035 | 17:221 | parting line |  |
-| 100-23.1.17.600.036 | 17:225 | certain |  |
-| 100-23.1.17.600.037 | 17:229 | create something to stop the enhanced |  |
-| 100-23.1.17.600.038 | 17:233 | "leveling the playing field" |  |
-| 100-23.1.17.600.039 | 17:245 | Ruth must watch her team fall apart |  |
-| 100-23.1.17.600.040 | 17:249 | sits alone |  |
-| 100-23.1.17.600.041 | 17:253 | listens |  |
-| 100-23.1.17.600.042 | 17:269 | names the offer |  |
-| 100-23.1.17.600.043 | 17:273 | asks the price |  |
-| 100-23.1.17.600.044 | 17:279 | asks why |  |
-| 100-23.1.17.600.045 | 17:285 | asks for the protocols |  |
-| 100-23.1.17.600.046 | 17:291 |  |  |
-| 100-23.1.17.600.047 | 17:297 | guesses CADENS |  |
-| 100-23.1.17.600.048 | 17:307 | agrees to proceed |  |
-| 100-23.1.21.600.049 | 21:189 | greets Leah early | Sophie Clement (Leah's cover) |
-| 100-23.1.21.600.050 | 21:211 | may have read up on her |  |
-| 100-23.1.21.600.051 | 21:215 | touches her back; invites her to his office |  |
-| 100-23.1.21.600.052 | 21:229 | dismisses him |  |
-| 100-23.1.21.600.053 | 21:237 |  |  |
-| 100-23.1.21.600.054 | 21:241 | shows the case |  |
-| 100-23.1.21.600.055 | 21:261 | demands who |  |
-| 100-23.1.21.600.056 | 21:265 | threatens |  |
-| 100-23.1.21.600.057 | 21:279 | called security |  |
-| 100-23.1.22.600.058 | 22:9 | revolves |  |
-| 100-23.1.22.600.059 | 22:57 | stops tracking the fight |  |
-| 100-23.1.22.600.060 | 22:59 | looks only at the case | The Heart of Tamois |
-| 100-23.1.22.600.061 | 22:89 | on hands and knees |  |
-| 100-23.1.22.600.062 | 22:95 | free |  |
-| 100-23.1.22.600.063 | 22:171 | walks through walls |  |
-| 100-23.1.23.600.064 | 23:47 | smashing through the city |  |
-| 100-23.1.23.600.065 | 23:51 | razing Caledonia block by block |  |
-| 100-23.1.23.600.066 | 23:153 | destroying everything |  |
-| 100-23.1.23.600.067 | 23:201 |  |  |
-| 100-23.1.26.600.068 | 26:9 | speaks |  |
-| 100-23.1.26.600.069 | 26:15 | mocks her |  |
-| 100-23.1.26.600.070 | 26:27 |  |  |
-| 100-23.1.26.600.071 | 26:37 | says she's no hero |  |
-| 100-23.1.26.600.072 | 26:49 | asks what she is |  |
-| 100-23.1.26.600.073 | 26:57 | sends the four |  |
-| 100-23.1.26.600.074 | 26:71 | swings |  |
-| 100-23.1.26.600.075 | 26:77 | misses |  |
-| 100-23.1.26.600.076 | 26:81 | orders him to stop |  |
-| 100-23.1.26.600.077 | 26:95 | grabs and squeezes |  |
-| 100-23.1.26.600.078 | 26:105 | leans down |  |
-| 100-23.1.26.600.079 | 26:187 |  |  |
-| 100-23.1.27.600.080 | 27:17 | asks what she is |  |
-| 100-23.1.27.600.081 | 27:29 | planted them to be broken open | The Heart fragments in the four officers |
-| 100-23.1.27.600.082 | 27:47 | thanks them |  |
-| 100-23.1.28.600.083 | 28:13 | swings |  |
-| 100-23.1.28.600.084 | 28:39 | grabs at Leah |  |
-| 100-23.1.28.600.085 | 28:49 | backhands Victor |  |
-| 100-23.1.28.600.086 | 28:63 | misses |  |
-| 100-23.1.28.600.087 | 28:65 |  |  |
-| 100-23.1.28.600.088 | 28:69 | gloats |  |
-| 100-23.1.30.600.089 | 30:245 | on the monitor |  |
-| 100-23.1.30.600.090 | 30:367 |  |  |
-| 100-23.1.30.600.091 | 30:371 |  |  |
-| 100-23.1.30.600.092 | 30:373 |  |  |
-| 100-23.1.30.600.093 | 30:377 |  |  |
-| 100-23.1.30.600.094 | 30:383 |  |  |
-| 100-23.1.30.600.095 | 30:395 |  |  |
-| 100-23.1.30.600.096 | 30:397 |  |  |
-| 100-23.1.30.600.097 | 30:401 |  |  |
-| 100-23.1.30.600.098 | 30:411 |  |  |
-| 100-23.1.30.600.099 | 30:417 |  |  |
-| 100-23.1.30.600.100 | 30:423 |  |  |
-| 100-23.1.30.600.101 | 30:429 | says they made sure |  |
-| 100-23.1.30.600.102 | 30:437 |  |  |
-| 100-23.1.30.600.103 | 30:445 |  |  |
-| 100-23.1.30.600.104 | 30:455 | stands among them |  |
+| 100-23.1.17.600.021 | 17:143 | means to profit on it |  |
+| 100-23.1.17.600.022 | 17:145 | wants them overconfident |  |
+| 100-23.1.17.600.023 | 17:153 | asks what |  |
+| 100-23.1.17.600.024 | 17:157 | waits |  |
+| 100-23.1.17.600.025 | 17:161 | suggests someone else |  |
+| 100-23.1.17.600.026 | 17:165 | wants more than conventional force |  |
+| 100-23.1.17.600.027 | 17:169 |  |  |
+| 100-23.1.17.600.028 | 17:175 | has him go through them |  |
+| 100-23.1.17.600.029 | 17:179 | presses |  |
+| 100-23.1.17.600.030 | 17:183 | presses |  |
+| 100-23.1.17.600.031 | 17:193 | asks what it does |  |
+| 100-23.1.17.600.032 | 17:201 | orders him to figure it out |  |
+| 100-23.1.17.600.033 | 17:205 | sets the job |  |
+| 100-23.1.17.600.034 | 17:211 |  |  |
+| 100-23.1.17.600.035 | 17:215 |  |  |
+| 100-23.1.17.600.036 | 17:221 | parting line |  |
+| 100-23.1.17.600.037 | 17:225 | certain |  |
+| 100-23.1.17.600.038 | 17:229 | create something to stop the enhanced |  |
+| 100-23.1.17.600.039 | 17:233 | "leveling the playing field" |  |
+| 100-23.1.17.600.040 | 17:245 | Ruth must watch her team fall apart |  |
+| 100-23.1.17.600.041 | 17:249 | sits alone |  |
+| 100-23.1.17.600.042 | 17:253 | listens |  |
+| 100-23.1.17.600.043 | 17:269 | names the offer |  |
+| 100-23.1.17.600.044 | 17:273 | asks the price |  |
+| 100-23.1.17.600.045 | 17:279 | asks why |  |
+| 100-23.1.17.600.046 | 17:285 | asks for the protocols |  |
+| 100-23.1.17.600.047 | 17:291 |  |  |
+| 100-23.1.17.600.048 | 17:297 | guesses CADENS |  |
+| 100-23.1.17.600.049 | 17:307 | agrees to proceed |  |
+| 100-23.1.21.600.050 | 21:189 | greets Leah early | Sophie Clement (Leah's cover) |
+| 100-23.1.21.600.051 | 21:211 | may have read up on her |  |
+| 100-23.1.21.600.052 | 21:215 | touches her back; invites her to his office |  |
+| 100-23.1.21.600.053 | 21:229 | dismisses him |  |
+| 100-23.1.21.600.054 | 21:237 |  |  |
+| 100-23.1.21.600.055 | 21:241 | shows the case |  |
+| 100-23.1.21.600.056 | 21:261 | demands who |  |
+| 100-23.1.21.600.057 | 21:265 | threatens |  |
+| 100-23.1.21.600.058 | 21:279 | called security |  |
+| 100-23.1.22.600.059 | 22:9 | revolves |  |
+| 100-23.1.22.600.060 | 22:57 | stops tracking the fight |  |
+| 100-23.1.22.600.061 | 22:59 | looks only at the case | The Heart of Tamois |
+| 100-23.1.22.600.062 | 22:89 | on hands and knees |  |
+| 100-23.1.22.600.063 | 22:95 | free |  |
+| 100-23.1.22.600.064 | 22:171 | walks through walls |  |
+| 100-23.1.23.600.065 | 23:47 | smashing through the city |  |
+| 100-23.1.23.600.066 | 23:51 | razing Caledonia block by block |  |
+| 100-23.1.23.600.067 | 23:153 | destroying everything |  |
+| 100-23.1.23.600.068 | 23:201 |  |  |
+| 100-23.1.26.600.069 | 26:9 | speaks |  |
+| 100-23.1.26.600.070 | 26:15 | mocks her |  |
+| 100-23.1.26.600.071 | 26:27 |  |  |
+| 100-23.1.26.600.072 | 26:37 | says she's no hero |  |
+| 100-23.1.26.600.073 | 26:49 | asks what she is |  |
+| 100-23.1.26.600.074 | 26:57 | sends the four |  |
+| 100-23.1.26.600.075 | 26:71 | swings |  |
+| 100-23.1.26.600.076 | 26:77 | misses |  |
+| 100-23.1.26.600.077 | 26:81 | orders him to stop |  |
+| 100-23.1.26.600.078 | 26:95 | grabs and squeezes |  |
+| 100-23.1.26.600.079 | 26:105 | leans down |  |
+| 100-23.1.26.600.080 | 26:187 |  |  |
+| 100-23.1.27.600.081 | 27:17 | asks what she is |  |
+| 100-23.1.27.600.082 | 27:29 | planted them to be broken open | The Heart fragments in the four officers |
+| 100-23.1.27.600.083 | 27:47 | thanks them |  |
+| 100-23.1.28.600.084 | 28:13 | swings |  |
+| 100-23.1.28.600.085 | 28:39 | grabs at Leah |  |
+| 100-23.1.28.600.086 | 28:49 | backhands Victor |  |
+| 100-23.1.28.600.087 | 28:63 | misses |  |
+| 100-23.1.28.600.088 | 28:65 |  |  |
+| 100-23.1.28.600.089 | 28:69 | gloats |  |
+| 100-23.1.30.600.090 | 30:245 | on the monitor |  |
+| 100-23.1.30.600.091 | 30:367 |  |  |
+| 100-23.1.30.600.092 | 30:371 |  |  |
+| 100-23.1.30.600.093 | 30:373 |  |  |
+| 100-23.1.30.600.094 | 30:377 |  |  |
+| 100-23.1.30.600.095 | 30:383 |  |  |
+| 100-23.1.30.600.096 | 30:395 |  |  |
+| 100-23.1.30.600.097 | 30:397 |  |  |
+| 100-23.1.30.600.098 | 30:401 |  |  |
+| 100-23.1.30.600.099 | 30:411 |  |  |
+| 100-23.1.30.600.100 | 30:417 |  |  |
+| 100-23.1.30.600.101 | 30:423 |  |  |
+| 100-23.1.30.600.102 | 30:429 | says they made sure |  |
+| 100-23.1.30.600.103 | 30:437 |  |  |
+| 100-23.1.30.600.104 | 30:451 | stands among them |  |
 
 ## 610 Used
 
@@ -529,7 +528,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.17.800.009 | 17:103 | has rented the same mechanism | Impunity of the powerful, Institutions fail the people they serve |
 | 100-23.1.17.800.010 | 17:115 |  | Impunity of the powerful |
 | 100-23.1.17.800.011 | 17:127 | punishment wastes talent | Institutions fail the people they serve |
-| 100-23.1.17.800.012 | 17:139 | strong enough to protect them from chaos | Fear sold as safety |
+| 100-23.1.17.800.012 | 17:139 | something strong enough to protect them from chaos | Fear sold as safety |
 | 100-23.1.17.800.013 | 17:173 |  | Impunity of the powerful |
 | 100-23.1.17.800.014 | 17:231 |  | Power without oversight |
 | 100-23.1.17.800.015 | 17:283 | the cost carried by others | Impunity of the powerful |
@@ -551,7 +550,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-23.1.17.850.001 | 17:1 | lines 1 to 313 |  |
 | 100-23.1.27.850.002 | 27:1 | lines 1 to 55 |  |
-| 100-23.1.30.850.003 | 30:367 | lines 367 to 455 |  |
+| 100-23.1.30.850.003 | 30:367 | lines 367 to 451 |  |
 
 ## 860 Makes a joke
 
