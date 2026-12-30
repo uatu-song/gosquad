@@ -1610,3 +1610,11 @@ Idea ("What if"); no row. If it holds, 3 and 4 are present-day and only move 2 i
 Earlier the same evening, verbatim: "Don't tell me what the board does. Tell me what it means." and, on Claude's proposals for 17 and 18: "That is not necessary and doesn't, like, if we took those moves out, the story would still function. I don't see how those are necessary. You have to go back to the chess game and tell me what it impacts, what future moves it forces or makes available."
 
 Delivered (Claude's work, nothing in it ratified, no rows): "Book 2 game: a full analysis" https://claude.ai/artifact/ETwJ79ooXNHSirC9jCF2qZ and "Book 2 outline, rebuilt from the game" https://claude.ai/artifact/DcF7LNPg6WitPLMKsN4VA7. The earlier rulings B-0126..B-0214 stand until Joe says otherwise.
+
+## 2026-12-29 (evening): Impulsiveness is not Tess's defining trait; some belongs to Ruth
+
+Claude had written, proposing pieces: "Every impulsive move that costs the team is hers. That is how you described her."
+
+**Joe, verbatim:** "I didn't mean as a defining characteristic. I think some impulsiveness belongs to ruth"
+
+**Coded:** BOOKS B-0215.
