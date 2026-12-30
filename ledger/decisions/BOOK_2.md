@@ -1542,3 +1542,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Conditional: Kain, as a public taunt or dare, is the one who first puts 'unmask' on the table (ironic, since Ruth later takes it). Joe: it works as long as it fits. Where and how it is said is not placed. Jericho's part (telling Ruth why it would work) stands from B-0492.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0492
+
+## 2026-12-30: Moves 20-21: Victor and Ben are overwatch for another Isaiah Bennett march (B-0495)
+
+**Joe, verbatim:** "Let's say that Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta and Tess and Korede are by her side,. Does that track?"
+
+**Ruled:** Holding ('Let's say'): Victor and Ben serve as overwatch for another Isaiah Bennett march organized by Leta. Tess and Korede are by Leta's side. Joe asked whether it tracks; Korede's presence is shown to him against the earlier ruling that his last Book 2 scene comes after the ball, and awaits his word.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-BEN, ARCS:CHR-LETA, ARCS:CHR-TESS, ARCS:CHR-KOREDE; amends B-0472
