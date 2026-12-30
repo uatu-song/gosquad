@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (10)
+## In the ratified shots (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,11 +11,12 @@ Beats and rulings, not finished pages.
 | 830-13.2.b03.650.003 | shot 3.1 | Occurs | The view counter on Korede's phone becomes a view counter on another phone |  |
 | 830-13.2.b03.650.004 | debate 9 | Occurs | we feed him to a black hole |  |
 | 830-13.2.b04.650.005 | treatment 1 | Occurs | I knew you were in there somewhere |  |
-| 830-13.2.b00.650.006 | backstage scene 6 | Occurs | say his name from that stage |  |
-| 830-13.2.b00.650.007 | speech and shot 4 | Occurs | The chant from the march |  |
-| 830-13.2.b00.650.008 | hall afterward 8 | Occurs | his fingers never start drumming |  |
-| 830-13.2.b00.650.009 | hall afterward 9 | Occurs | The counter on it is climbing |  |
-| 830-13.2.b00.650.010 | tearing 10 | Occurs | Back to the same window |  |
+| 830-13.2.b04.650.006 | treatment 6 | Occurs | straighten his tie, which is never straight |  |
+| 830-13.2.b00.650.007 | backstage scene 6 | Occurs | say his name from that stage |  |
+| 830-13.2.b00.650.008 | speech and shot 4 | Occurs | The chant from the march |  |
+| 830-13.2.b00.650.009 | hall afterward 8 | Occurs | his fingers never start drumming |  |
+| 830-13.2.b00.650.010 | hall afterward 9 | Occurs | The counter on it is climbing |  |
+| 830-13.2.b00.650.011 | tearing 10 | Occurs | Back to the same window |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 

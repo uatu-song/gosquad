@@ -59,7 +59,7 @@ battlesuits|220|The squad's battle suits||battle suits
 origsuits|220|The squad's original suits||original suit/original suits
 squadcomms|220|The squad's communicators||communicator/communicators
 roofjump|710|Ruth jumps off the roof||
-reopening|710|The Academy is shuttered; its reopening is the payoff||reopening/shuttered Parkour Academy
+reopening|710|The Academy is shuttered; its reopening is the payoff||reopening/shuttered Parkour Academy/Parkour Academy scene
 training|710|The squad trains without the battle suits||simply training
 runroofs|410|The rooftops of the squad's training runs||
 windowtv|350|A stranger's TV seen through a window||
@@ -152,3 +152,4 @@ fearamp|730|Eidolon's fear amplification|MEC-EIDOLON-FEAR|
 tessdrone|210|Tess's own FAERIS drone||
 stripes|220|The suit stripes, one colour per member||stripe/stripes
 ahdiarobe|340|Ahdia's bathrobe and slippers||bathrobe
++ryubadge||||CADENS badge

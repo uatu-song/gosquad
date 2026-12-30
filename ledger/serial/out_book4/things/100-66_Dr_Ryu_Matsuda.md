@@ -6,4 +6,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 
 - B-0339: The most important thing to foster up to the Book 4 cliffhanger where Ahdia is lost is a will-they-won't-they dynamic between Ahdia and Ryu. (Reading: 'that plotline' and 'that point' are the losing of Ahdia that ends the first half of Book 4, so this covers Books 2, 3 and the first half of Book 4.)
 
-5 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+6 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

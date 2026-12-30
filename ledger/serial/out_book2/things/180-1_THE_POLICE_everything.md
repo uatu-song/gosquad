@@ -20,7 +20,7 @@ Beats and rulings, not finished pages.
 | 180-1.2.b03.120.012 | debate 9 | In this class |  | Chief John Whitford, Whitford is on Kain's payroll |
 | 180-1.2.b03.120.013 | debate 11 | In this class |  | Caledonia Police (CCPD) |
 
-## Rulings (37)
+## Rulings (38)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -55,12 +55,13 @@ Beats and rulings, not finished pages.
 | 180-1.2.r03.900.029 | B-0297, changed in part by B-0303 | Ruled | In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?' | Ben Bukowski, Tess Whitford, Harding Kain, Ahdia Bacchus, The black hole and what escapes it, The squad's debate after the march, The Book 1 recap joke |
 | 180-1.2.r03.900.030 | B-0298, changed in part by B-0300 | Ruled | Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk. | Ben Bukowski, Officer Webb, Isaiah Bennett, The squad's debate after the march, Webb's killing of Isaiah Bennett |
 | 180-1.2.r03.900.031 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, Ben Bukowski, The marchers, The police station (desk, lobby, interview room, steps) |
-| 180-1.2.r00.900.032 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.033 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.034 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
-| 180-1.2.r00.900.035 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
-| 180-1.2.r00.900.036 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
-| 180-1.2.r00.900.037 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.032 | B-0363, series | Ruled | Ryu would not be wearing a CADENS badge. CADENS is like the CIA, not beat cops: its people do not go around with visible badges. | Dr. Ryu Matsuda, CADENS, Ryu's badge, CIA |
+| 180-1.2.r00.900.033 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.034 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.035 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
+| 180-1.2.r00.900.036 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
+| 180-1.2.r00.900.037 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.038 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 

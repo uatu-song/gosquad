@@ -1,4 +1,4 @@
-# 920-P64 Event: Ryu brings Ruth the visitor's badge from Overseer: Book 2 so far
+# 920-P64 Event: Ryu gives Ruth a time and a door from Overseer: Book 2 so far
 
 Beats and rulings, not finished pages.
 

@@ -48,7 +48,7 @@ Beats and rulings, not finished pages.
 | 100-12.2.b04.400.005 | treatment 5 | Speaks | makes a joke of it |  |
 | 100-12.2.b04.500.005 | treatment 5 | Relationship | the easiest either has been all day | Dr. Ryu Matsuda |
 | 100-12.2.b04.500.006 | treatment 6 | Relationship |  | Dr. Ryu Matsuda |
-| 100-12.2.b04.600.005 | treatment 6 | Acts | reaches for his badge and takes her hand back |  |
+| 100-12.2.b04.600.005 | treatment 6 | Acts | reaches to straighten his tie and takes her hand back |  |
 | 100-12.2.b04.800.015 | treatment 6 | Theme | takes her hand back before it gets there | Avoidance vs action |
 | 100-12.2.b04.400.006 | treatment 9 | Speaks | "No." |  |
 | 100-12.2.b04.400.007 | treatment 9 | Speaks | "So are you, Ryu." |  |

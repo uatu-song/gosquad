@@ -1485,7 +1485,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M9 6d
 - Shown: Book 2 move 9 6d PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.060** Ryu brings Ruth the visitor's badge from Overseer (920-P64; before/after only; PROVISIONAL)
+**T5.2020.060** Ryu gives Ruth a time and a door from Overseer (920-P64; before/after only; PROVISIONAL)
 - Placed by: M9 7: "Afterward", at the Academy door as they come out
 - Shown: Book 2 move 9 7 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 

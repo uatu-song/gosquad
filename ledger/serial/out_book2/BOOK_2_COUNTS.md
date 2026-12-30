@@ -3,7 +3,7 @@
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 33: move 8 (chapter not set) = 8, move 9 (chapter not set) = 11, move 10 (chapter not set) = 7, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 485 in force (304 for Book 2, 181 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 486 in force (304 for Book 2, 182 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -27,7 +27,7 @@
 | 100-23 | Harding Kain | 1 | 34 | 2 |  |
 | 100-32 | Chief John Whitford | 1 | 8 | 3 |  |
 | 100-55 | Director Harriet Bourn | 19 | 18 | 5 |  |
-| 100-66 | Dr. Ryu Matsuda | 13 | 26 | 6 |  |
+| 100-66 | Dr. Ryu Matsuda | 13 | 27 | 6 |  |
 | 100-76 | The Secretary of Defense | 1 | 8 |  |  |
 | 100-P1 | Korede Owolowo | 13 | 34 |  |  |
 | 100-P2 | Leta Owolowo | 4 | 18 |  |  |
@@ -52,7 +52,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 13 | 37 | 3 |  |
+| 180-1 | THE POLICE, everything | 13 | 38 | 3 |  |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 1 | 12 | 1 |  |
 | 180-5 | Regular police officers | 10 | 8 |  |  |
 | 180-12 | Cosmic beings | 5 | 43 |  |  |
@@ -163,7 +163,6 @@
 | 330-P4 | Geneva's printed speech | 6 |  |  |  |
 | 330-P5 | The crossed-out page Bourn keeps | 5 |  | 1 |  |
 | 330-P6 | The phone left recording on the hall floor | 1 |  |  |  |
-| 330-P7 | Ruth's CADENS visitor's badge |  |  | 2 |  |
 | 330-P8 | The CADENS floor plan Tess reads from |  |  | 1 |  |
 
 ## 340 Props: clothing and worn items
@@ -173,8 +172,9 @@
 | 340-1 | Firas's ski mask |  | 3 |  |  |
 | 340-5 | The squad's masks | 1 |  |  |  |
 | 340-16 | Tess's hood | 3 |  |  |  |
-| 340-27 | Ryu's badge | 3 |  |  |  |
+| 340-27 | Ryu's badge |  | 1 |  |  |
 | 340-39 | Leah's boots with derby laces | 2 |  |  |  |
+| 340-45 | Ryu's tie | 2 |  |  |  |
 | 340-46 | Ben's old vest | 1 |  |  |  |
 | 340-47 | Leah's skating pads | 1 |  |  |  |
 | 340-48 | Ruth's rebuilt harness | 1 |  |  |  |
@@ -275,7 +275,8 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | 2 | 1 | 1 |  |
-| 520-5 | CADENS | 4 | 25 | 2 |  |
+| 520-5 | CADENS | 4 | 26 | 2 |  |
+| 520-7 | CIA |  | 1 |  |  |
 
 ## 530 Organizations: business, politics, crime
 
@@ -395,7 +396,7 @@
 | 710-P48 | The "ingenue of an illusionist troupe" line | 1 | 1 |  |  |
 | 710-P49 | Ruth jumps off the roof |  |  | 2 |  |
 | 710-P50 | The squad trains without the battle suits |  | 1 | 5 |  |
-| 710-P51 | The Academy is shuttered; its reopening is the payoff |  | 2 | 2 |  |
+| 710-P51 | The Academy is shuttered; its reopening is the payoff |  | 3 | 2 |  |
 
 ## 720 Story: secrets
 
@@ -492,7 +493,7 @@
 | 830-9 | Sound words | 1 |  |  |  |
 | 830-11 | Contrast (not this, that) | 8 |  | 2 |  |
 | 830-12 | Paradox | 1 |  | 1 |  |
-| 830-13 | Callback to an earlier page | 10 |  | 4 |  |
+| 830-13 | Callback to an earlier page | 11 |  | 4 |  |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 12 |  | 5 |  |
 | 830-15 | Foreshadowing | 12 |  | 7 |  |
 | 830-16 | Understatement | 1 |  |  |  |
@@ -598,7 +599,7 @@
 | 920-P59 | Event: Jericho explains that only the drones could do it |  |  | 2 |  |
 | 920-P60 | Event: On a night roof run nobody will say it to Tess |  |  | 1 |  |
 | 920-P63 | Event: Ruth jumps off the roof; the others watch from the edge |  |  | 1 |  |
-| 920-P64 | Event: Ryu brings Ruth the visitor's badge from Overseer |  |  | 1 |  |
+| 920-P64 | Event: Ryu gives Ruth a time and a door from Overseer |  |  | 1 |  |
 | 920-P65 | Event: The squad trains on the move without the battle suits |  |  | 1 |  |
 | 920-P66 | Event: Ruth has led the squad to the Academy, shuttered and dusty |  |  | 1 |  |
 | 920-P67 | Event: The squad trains inside the shuttered Academy |  |  | 1 |  |

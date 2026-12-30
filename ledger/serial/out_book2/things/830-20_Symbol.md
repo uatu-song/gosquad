@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (19)
+## In the ratified shots (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,20 +11,19 @@ Beats and rulings, not finished pages.
 | 830-20.2.b01.650.003 | shot 1.11 | Occurs | A hand pulls him out |  |
 | 830-20.2.b03.650.004 | shot 3.2 | Occurs | at the edge of a gap between buildings |  |
 | 830-20.2.b04.650.005 | treatment 6 | Occurs | takes her hand back before it gets there |  |
-| 830-20.2.b04.650.006 | treatment 6 | Occurs | his badge, which is always crooked |  |
-| 830-20.2.b00.650.007 | station 6 | Occurs | Two people with no masks on |  |
-| 830-20.2.b00.650.008 | backstage scene 7 | Occurs | She gives Bourn the crossed-out page |  |
-| 830-20.2.b00.650.009 | backstage scene 7 | Occurs | fixes Bourn's collar |  |
-| 830-20.2.b00.650.010 | backstage scene 8 | Occurs | the page in her hand |  |
-| 830-20.2.b00.650.011 | speech and shot 1 | Occurs | a folded page in her hand |  |
-| 830-20.2.b00.650.012 | speech and shot 5 | Occurs | Her hood has come down |  |
-| 830-20.2.b00.650.013 | hall afterward 1 | Occurs | A shoe is left behind |  |
-| 830-20.2.b00.650.014 | hall afterward 4 | Occurs | Dust in the beam |  |
-| 830-20.2.b00.650.015 | hall afterward 6 | Occurs | The crossed-out page |  |
-| 830-20.2.b00.650.016 | hall afterward 9 | Occurs | still recording the ceiling |  |
-| 830-20.2.b00.650.017 | tearing 8 | Occurs | the dark one |  |
-| 830-20.2.b00.650.018 | tearing 9 | Occurs | a shape with too many sides |  |
-| 830-20.2.b00.650.019 | tearing 10 | Occurs | checking the lock |  |
+| 830-20.2.b00.650.006 | station 6 | Occurs | Two people with no masks on |  |
+| 830-20.2.b00.650.007 | backstage scene 7 | Occurs | She gives Bourn the crossed-out page |  |
+| 830-20.2.b00.650.008 | backstage scene 7 | Occurs | fixes Bourn's collar |  |
+| 830-20.2.b00.650.009 | backstage scene 8 | Occurs | the page in her hand |  |
+| 830-20.2.b00.650.010 | speech and shot 1 | Occurs | a folded page in her hand |  |
+| 830-20.2.b00.650.011 | speech and shot 5 | Occurs | Her hood has come down |  |
+| 830-20.2.b00.650.012 | hall afterward 1 | Occurs | A shoe is left behind |  |
+| 830-20.2.b00.650.013 | hall afterward 4 | Occurs | Dust in the beam |  |
+| 830-20.2.b00.650.014 | hall afterward 6 | Occurs | The crossed-out page |  |
+| 830-20.2.b00.650.015 | hall afterward 9 | Occurs | still recording the ceiling |  |
+| 830-20.2.b00.650.016 | tearing 8 | Occurs | the dark one |  |
+| 830-20.2.b00.650.017 | tearing 9 | Occurs | a shape with too many sides |  |
+| 830-20.2.b00.650.018 | tearing 10 | Occurs | checking the lock |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 

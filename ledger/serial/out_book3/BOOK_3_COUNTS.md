@@ -21,7 +21,7 @@
 | 100-21 | Leah Turner |  | 4 | 2 |
 | 100-23 | Harding Kain | 3 | 2 | 8 |
 | 100-32 | Chief John Whitford |  | 1 |  |
-| 100-66 | Dr. Ryu Matsuda |  | 1 | 5 |
+| 100-66 | Dr. Ryu Matsuda |  | 1 | 6 |
 | 100-P1 | Korede Owolowo |  | 3 | 4 |
 | 100-P2 | Leta Owolowo |  | 7 | 2 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 22 |
@@ -32,7 +32,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 1 | 1 | 3 |
+| 180-1 | THE POLICE, everything | 1 | 1 | 4 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 2 |
 | 180-5 | Regular police officers | 1 |  |  |
 | 180-13 | Kain's copies | 4 |  |  |

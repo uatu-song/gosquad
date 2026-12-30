@@ -71,7 +71,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.044 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
 | 100-2.2.r00.900.045 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (46)
+## Ratified PROVISIONALLY, expected to change, counted apart (47)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -108,6 +108,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.v00.600.005 | PROVISIONAL move 9 6c | Acts | has led the run here on purpose, back to their roots |  |
 | 100-2.2.v00.620.002 | PROVISIONAL move 9 6c | Knows | where the run was going |  |
 | 100-2.2.v00.800.004 | PROVISIONAL move 9 6c | Theme | leads by doing what she feels is right | What makes for good leadership |
+| 100-2.2.v00.220.005 | PROVISIONAL move 10 1 | Wears | civilian clothes, nothing pinned on her |  |
 | 100-2.2.v00.600.006 | PROVISIONAL move 10 1 | Acts | walks in as a visitor |  |
 | 100-2.2.v00.500.004 | PROVISIONAL move 10 3 | Relationship |  | Director Harriet Bourn |
 | 100-2.2.v00.400.006 | PROVISIONAL move 10 4 | Speaks | asks what to look for |  |
