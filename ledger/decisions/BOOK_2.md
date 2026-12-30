@@ -1814,3 +1814,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Joe's idea, asked as a question (holding): part of Ahdia's part in the climax is to bring the squad different clothes to wear, so they are not in the suits when they unmask. Where it sits and what the clothes are is not set.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-0491
+
+## 2026-12-30: Joke: Ahdia says she has a change of outfits for them; they expect battle suits and get pajamas (B-0531)
+
+**Joe, verbatim:** "The funny part would be that she can say, I have costumes for you or something, like I have a change of outfits for you. And because it happened last book, it's like she brought them the battle suits, but actually she brought them like pajamas or something. That would be pretty funny, actually."
+
+**Ruled:** The funny part: Ahdia says something like 'I have costumes for you' or 'I have a change of outfits for you'. SETUP: in Book 1 she brought them the battle suits, so they (and the reader) expect suits again. PAYOFF: what she has actually brought is pajamas or something like it. Wording is Joe's 'or something'; not written as a line yet.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0530
