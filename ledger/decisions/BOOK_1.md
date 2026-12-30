@@ -235,3 +235,63 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Order set by Joe: Ryu's Jericho line ending 'even we don't know how.'; then Ahdia's 'count the hairs in my nose' line; then Ryu's 'We can monitor the warehouse, Kain, and even you... but we can't decipher the man's math.' Applied at 15:131 to 135.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-0279
+
+## 2026-12-30: What Bellatrix wants from the subjects (B-0281)
+
+**Joe, verbatim:** "1. "The subjects pushed as far as they can go." What she wants is for Ahdia to burn away her life force with the hyper seed, meaning she needs to use her powers.
+2. "Bellatrix doesn't labor. She delegates." Or something more ominous than that.
+3. "the Seeds . . . were pre-destined. For [something vague about being chum for the Helminth]"
+4. Just add "we think"
+5. "It's hard to answer definitively. No, they weren't sent for the seed, but yes, all cataclysm-derived objects are tied to the seed." See if you can parse this out."
+
+**Ruled:** What she wants is for Ahdia to burn away her life force with the Hyper Seed, meaning Ahdia needs to use her powers. So in chapter 17 the voice asks for 'The subjects pushed as far as they can go', not eliminated. Applied at 17:275, with the five later 'eliminate/removed' lines in that call changed to match (pushed, the work, pressure, tested).
+
+**Filed:** ARCS:CHR-BELLATRIX, REL:CHR-BELLATRIX+CHR-AHDIA, MECHANICS:MEC-HYPER-SEED
+
+## 2026-12-30: ch13 'we think'; ch14b Bourn's answer (B-0282)
+
+**Joe, verbatim:** "1. "The subjects pushed as far as they can go." What she wants is for Ahdia to burn away her life force with the hyper seed, meaning she needs to use her powers.
+2. "Bellatrix doesn't labor. She delegates." Or something more ominous than that.
+3. "the Seeds . . . were pre-destined. For [something vague about being chum for the Helminth]"
+4. Just add "we think"
+5. "It's hard to answer definitively. No, they weren't sent for the seed, but yes, all cataclysm-derived objects are tied to the seed." See if you can parse this out."
+
+**Ruled:** 13:127 gains 'we think' after 'three millennia'. 14b:179 Bourn now opens with Joe's words: 'It's hard to answer definitively. No, they weren't sent for the Seed. But yes, all cataclysm-derived objects are tied to the Seed.' Both applied.
+
+**Filed:** MECHANICS:MEC-HYPER-SEED
+
+## 2026-12-30: epilogue lines to reword (not yet applied) (B-0283)
+
+**Joe, verbatim:** "1. "The subjects pushed as far as they can go." What she wants is for Ahdia to burn away her life force with the hyper seed, meaning she needs to use her powers.
+2. "Bellatrix doesn't labor. She delegates." Or something more ominous than that.
+3. "the Seeds . . . were pre-destined. For [something vague about being chum for the Helminth]"
+4. Just add "we think"
+5. "It's hard to answer definitively. No, they weren't sent for the seed, but yes, all cataclysm-derived objects are tied to the seed." See if you can parse this out."
+
+**Ruled:** Epilogue: 'Bellatrix doesn't interfere. She observes.' becomes 'Bellatrix doesn't labor. She delegates.' or something more ominous. 'The Seeds were scattered... to see what would happen' becomes: the Seeds were pre-destined, for something vague about being chum for the Helminth. Wording options given to Joe; awaiting his pick.
+
+**Filed:** ARCS:CHR-BELLATRIX, MECHANICS:MEC-HELMINTH-FEEDING
+
+## 2026-12-30: ch17 the voice's demand, final wording (B-0284)
+
+**Joe, verbatim:** "Pushed over and over isn't it. I want them to suffer, I want them to toil. Something that's tortured or on their toes... any suggestions? / 2"
+
+**Ruled:** 17:275 reads: 'The subjects kept under strain. No rest. No relief. No end to it. No capture. No interrogation.' Later lines in the call matched: 'kept under strain' (281, 305), 'The subjects will have no rest.' (309); 'This complicates the work.' and 'Focus on pressure, Mr. Kain.' stay. Applied.
+
+**Filed:** ARCS:CHR-BELLATRIX; amends B-0281
+
+## 2026-12-30: ch17 the voice's demand, cut (B-0285)
+
+**Joe, verbatim:** "cut"
+
+**Ruled:** 17:275 loses 'No capture. No interrogation.' It reads: 'The subjects kept under strain. No rest. No relief. No end to it.' Applied.
+
+**Filed:** ARCS:CHR-BELLATRIX; amends B-0284
+
+## 2026-12-30: epilogue lines, final wording (B-0286)
+
+**Joe, verbatim:** "First, C. Second, b"
+
+**Ruled:** Epilogue, the unnamed woman to Kain: 'Bellatrix doesn't act. She arranges.' (was 'doesn't interfere. She observes.') and 'Nothing is ever certain with the Seeds. They were pre-destined. Laid down before the world had cooled, for something that is still on its way.' (was 'scattered... to see what would happen'). Applied.
+
+**Filed:** ARCS:CHR-BELLATRIX, MECHANICS:MEC-HYPER-SEED; amends B-0283
