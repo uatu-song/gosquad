@@ -1262,3 +1262,27 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ahdia's phone should ring more than once before the cops confiscate Leah's phone ("right" read as "ring"). Changes the single ring of the earlier ruling.
 
 **Filed:** ARCS:CHR-LEAH, ARCS:CHR-AHDIA; amends B-0431
+
+## 2026-12-30: Moves 17 and 18 ratified again after the ring change (B-0448)
+
+**Joe, verbatim:** "ratify again if needed. move on"
+
+**Ruled:** The ratification of moves 17 and 18 stands with the later change (the phone rings more than once) included.
+
+**Filed:** CHAPTERS:CH-2-17; amends B-0446
+
+## 2026-12-30: Move 19: Tess needs another scene with Leta (B-0449)
+
+**Joe, verbatim:** "Tess needs another scene with Leta so she can be on a video call with her or they're at Leta and Tess' apartment later that night. So, the current description is that she goes on a "rager" to beat up "jackets"? What's that? Cops?"
+
+**Ruled:** Around move 19 Tess needs another scene with Leta: either she is on a video call with her, or they are at Leta and Tess's apartment later that night.
+
+**Filed:** REL:CHR-TESS+CHR-LETA, ARCS:CHR-TESS
+
+## 2026-12-30: The private security outfit is TRIOMF Security (B-0450)
+
+**Joe, verbatim:** "TRIOMF Security"
+
+**Ruled:** The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security.
+
+**Filed:** book-level
