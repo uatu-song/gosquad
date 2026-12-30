@@ -409,3 +409,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** After Ahdia slips into her room she texts someone 'u up?', and then the book cuts to Ryu showing up with the CR-7. A nice touch (Joe).
 
 **Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA, REL:CHR-AHDIA+CHR-RYU
+
+## 2026-12-30: Brief Firas flashback as Ahdia slips away (B-0325)
+
+**Joe, verbatim:** "Ahdia slinking away could also contain a brief Firas flashback before she reaches for her phone. The flashback could be just the scene of him dying "Oh hey, I knew you were in there somewhere.""
+
+**Ruled:** Ahdia slinking away could also contain a brief Firas flashback before she reaches for her phone: just the scene of him dying, with his line 'Oh hey, I knew you were in there somewhere.' (Book 1 29:163: 'I knew you were in there somewhere.') Offered as 'could'.
+
+**Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA, REL:CHR-AHDIA+CHR-FIRAS
