@@ -417,3 +417,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Ahdia slinking away could also contain a brief Firas flashback before she reaches for her phone: just the scene of him dying, with his line 'Oh hey, I knew you were in there somewhere.' (Book 1 29:163: 'I knew you were in there somewhere.') Offered as 'could'.
 
 **Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA, REL:CHR-AHDIA+CHR-FIRAS
+
+## 2026-12-30: Narration: third person omniscient (B-0326)
+
+**Joe, verbatim:** "Well, I think I did rule early on this was third person omniscient"
+
+**Ruled:** Book 2 is told in third person omniscient (Joe recalls ruling it early on; the log only shows a 2026-12-26 sample chapter edited to past tense, third person, omniscient at his direction, never filed as a ruling until now). So the narrator can show the brief Firas flashback when Ahdia slips away.
+
+**Filed:** book-level
