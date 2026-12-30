@@ -17,7 +17,7 @@ Craft: humor.
 | 820-11.1.06.650.005 | 6:22 | amused at her fumbling attempts | The narration, as a joke teller |
 | 820-11.1.06.650.006 | 6:28 | tumbling forward to the ground anyway | The narration, as a joke teller |
 | 820-11.1.07.650.007 | 7:66 | smash their heads together | The narration, as a joke teller |
-| 820-11.1.09.650.008 | 9:41 | squashed an imaginary bug | The narration, as a joke teller |
+| 820-11.1.09.650.008 | 9:40 | squashed an imaginary bug | The narration, as a joke teller |
 | 820-11.1.11.650.009 | 11:46 | left behind his weapon and helmet | The narration, as a joke teller |
 | 820-11.1.11.650.010 | 11:50 | both shrugged while in fighting stances | The narration, as a joke teller |
 | 820-11.1.12.650.011 | 12:141 | stuck her tongue out | Ahdia Bacchus |

@@ -86,7 +86,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-32.1.17.400.020 | 17:85 | That's what I thought. |  |
 | 100-32.1.17.400.021 | 17:133 | You want to pressure her. |  |
 | 100-32.1.17.400.022 | 17:137 | Break the leadership, break the team. |  |
-| 100-32.1.17.400.023 | 17:141 | You're going to run on this. |  |
+| 100-32.1.17.400.023 | 17:141 | You're going to sell this. |  |
 | 100-32.1.17.400.024 | 17:147 | I'll coordinate with tactical. |  |
 | 100-32.1.17.400.025 | 17:151 | There's one more thing. |  |
 | 100-32.1.17.400.026 | 17:155 | The anomalies. The impossible movements. Even with CADENS watching the |  |
@@ -129,7 +129,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-32.1.17.600.008 | 17:85 | agrees |  |
 | 100-32.1.17.600.009 | 17:133 | names the plan |  |
 | 100-32.1.17.600.010 | 17:137 | follows the logic |  |
-| 100-32.1.17.600.011 | 17:141 | sees the campaign angle |  |
+| 100-32.1.17.600.011 | 17:141 | sees that Kain will sell it |  |
 | 100-32.1.17.600.012 | 17:147 | will coordinate tactical |  |
 | 100-32.1.17.600.013 | 17:151 | stops at the door |  |
 | 100-32.1.17.600.014 | 17:159 | suspects CADENS enhanced them |  |

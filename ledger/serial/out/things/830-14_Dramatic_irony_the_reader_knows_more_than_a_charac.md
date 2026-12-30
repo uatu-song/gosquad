@@ -38,9 +38,9 @@ Craft: literary devices.
 | 830-14.1.08.650.026 | 8:35 | now she was gone |  |
 | 830-14.1.08.650.027 | 8:40 | Ahdia’s pyre |  |
 | 830-14.1.09.650.028 | 9:10 | shunning any accusation |  |
-| 830-14.1.09.650.029 | 9:29 | any kind of powers |  |
-| 830-14.1.09.650.030 | 9:53 | the weirdest part is Ahdia |  |
-| 830-14.1.09.650.031 | 9:55 | She was just gone |  |
+| 830-14.1.09.650.029 | 9:28 | any kind of powers |  |
+| 830-14.1.09.650.030 | 9:52 | the weirdest part is Ahdia |  |
+| 830-14.1.09.650.031 | 9:54 | She was just gone |  |
 | 830-14.1.10.650.032 | 10:48 | train he was riding on top of |  |
 | 830-14.1.11.650.033 | 11:24 | what seemed to be a bo staff |  |
 | 830-14.1.11.650.034 | 11:45 | none of their weapons fired |  |

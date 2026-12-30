@@ -21,7 +21,7 @@ Craft: humor.
 | 820-4.1.04.650.009 | 4:40 | things like this might happen | Firas Bacchus |
 | 820-4.1.04.650.010 | 4:59 | more colorful than others | Ruth Carter |
 | 820-4.1.04.650.011 | 4:67 | feel really bad for them | Ruth Carter |
-| 820-4.1.05.650.012 | 5:30 | it was definitely not going to be for this guy | The narration, as a joke teller |
+| 820-4.1.05.650.012 | 5:30 | it was definitely not going to be from this guy | The narration, as a joke teller |
 | 820-4.1.06.650.013 | 6:29 | success in not dying | The narration, as a joke teller |
 | 820-4.1.06.650.014 | 6:34 | another not-so-safe activity | The narration, as a joke teller |
 | 820-4.1.07.650.015 | 7:65 | kicked his lights out for good measure | The narration, as a joke teller |

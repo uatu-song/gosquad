@@ -21,9 +21,9 @@
 25 ruth,firas bond angry about the armor
 26 ruth,firas bond knows he can't help himself; ruth feel resigned
 27 warehouse use; kain act interrogates the man; firas,binocs use; firas know it was Kain; jericho act grilled; kain look suit, haircut; warehouse look glass roof
-28 kain fact presidential candidate; ahdia know Kain was there
+28 kain fact diamond billionaire; ahdia know Kain was there
 29 firas act confirms it
-30 kain look fake hair, fake tan, tailored suit hiding his gut; kaincampaign use ads on every channel; ahdia fact not planning to vote; ahdia,kain bond contempt
+30 kain look fake hair, fake tan, tailored suit hiding his gut; ahdia fact not planning on ever buying a diamond; diamonds use; ahdia,kain bond contempt
 31 ruth act wonders why Kain is there; kainseed setup; docks use
 32 muscleheads act wheel in the box; kain act snaps his fingers for the box; crate use wheeled in; kainsmen act; jericho feel trembling; seed act shown; seed setup no one could describe it; kainseed use; kain,impunity theme gangster tactics
 33 ruth act presses him
@@ -77,8 +77,8 @@
 # second pass: things on the line that the first pass left out
 18 dockguns use
 27 warehouse use
-28 kaincampaign use
-32 kaincampaign use
+28 diamonds use
+32 triomf use an empire to run
 36 warehouse use
 58 ruth,firas use
 25 armor1 use
@@ -97,7 +97,6 @@
 78 youtube use; snacks use cereal; dyepack use
 5 kevlar use
 14 grandave use
-32 kaincampaign use
 47 squad use his team
 not 32 museum
 not 42 isotopes

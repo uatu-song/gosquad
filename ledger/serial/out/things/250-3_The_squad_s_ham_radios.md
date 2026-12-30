@@ -38,12 +38,12 @@ Tech: surveillance and communications. Named code in the ledgers: ITM-HAM-RADIOS
 | 250-3.1.01.610.014 | 1:71 |  |  |
 | 250-3.1.01.610.015 | 1:74 |  |  |
 | 250-3.1.01.610.016 | 1:78 |  | Firas Bacchus |
-| 250-3.1.09.610.017 | 9:23 |  | Ben Bukowski |
-| 250-3.1.09.610.018 | 9:59 | reports police | Tess Whitford |
-| 250-3.1.09.610.019 | 9:62 | orders eyes on | Ruth Carter |
-| 250-3.1.09.610.020 | 9:67 |  | Ruth Carter |
-| 250-3.1.09.610.021 | 9:68 |  | Tess Whitford, The utility belts |
-| 250-3.1.09.610.022 | 9:81 |  | GoPro headband camera |
+| 250-3.1.09.610.017 | 9:22 |  | Ben Bukowski |
+| 250-3.1.09.610.018 | 9:58 | reports police | Tess Whitford |
+| 250-3.1.09.610.019 | 9:61 | orders eyes on | Ruth Carter |
+| 250-3.1.09.610.020 | 9:66 |  | Ruth Carter |
+| 250-3.1.09.610.021 | 9:67 |  | Tess Whitford, The utility belts |
+| 250-3.1.09.610.022 | 9:80 |  | GoPro headband camera |
 | 250-3.1.10.610.023 | 10:8 |  | Tess Whitford |
 | 250-3.1.10.610.024 | 10:22 |  | Ruth Carter |
 | 250-3.1.10.610.025 | 10:29 | calls the retreat | Ruth Carter |

@@ -5,7 +5,7 @@ Themes. Named code in the ledgers: THM-FEAR-SOLD-AS-SAFETY.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 1 |
-| 800 Theme | 8 |
+| 800 Theme | 9 |
 
 ## 610 Used
 
@@ -19,9 +19,10 @@ Themes. Named code in the ledgers: THM-FEAR-SOLD-AS-SAFETY.
 |---|---|---|---|
 | 810-5.1.01.800.001 | 1:16 | crime sold as fear | Carl Tucker |
 | 810-5.1.09.800.002 | 9:11 |  | Caledonia |
-| 810-5.1.09.800.003 | 9:16 | "thugs with Uzis" | Carl Tucker |
+| 810-5.1.12.800.003 | 12:15 |  | Harding Kain |
 | 810-5.1.17.800.004 | 17:11 | "Monetize fear and call it safety." | Harding Kain |
 | 810-5.1.17.800.005 | 17:139 | strong enough to protect them from chaos | Harding Kain |
-| 810-5.1.30.800.006 | 30:125 |  | Carl Tucker |
-| 810-5.1.30.800.007 | 30:369 | steadiness photographs well | Harding Kain |
-| 810-5.1.30.800.008 | 30:373 | terrorist attack | Harding Kain |
+| 810-5.1.17.800.006 | 17:141 |  |  |
+| 810-5.1.30.800.007 | 30:125 |  | Carl Tucker |
+| 810-5.1.30.800.008 | 30:369 | steadiness photographs well | Harding Kain |
+| 810-5.1.30.800.009 | 30:373 | terrorist attack | Harding Kain |

@@ -12,7 +12,7 @@ Craft: literary devices.
 |---|---|---|---|
 | 830-20.1.07.650.001 | 7:28 | the light that was shining on them |  |
 | 830-20.1.07.650.002 | 7:34 | come wash up for dinner |  |
-| 830-20.1.09.650.003 | 9:41 | squashed an imaginary bug |  |
+| 830-20.1.09.650.003 | 9:40 | squashed an imaginary bug |  |
 | 830-20.1.10.650.004 | 10:60 | swan dive |  |
 | 830-20.1.12.650.005 | 12:121 | The dagger sat on the filing cabinet |  |
 | 830-20.1.12.650.006 | 12:141 | The tear hung on his cheek |  |

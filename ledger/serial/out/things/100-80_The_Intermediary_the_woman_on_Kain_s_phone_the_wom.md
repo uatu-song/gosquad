@@ -8,9 +8,9 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 200 Fact | 4 |
 | 210 Looks | 2 |
 | 220 Wears | 1 |
-| 400 Speaks | 30 |
-| 500 Relationship | 3 |
-| 600 Acts | 22 |
+| 400 Speaks | 31 |
+| 500 Relationship | 4 |
+| 600 Acts | 23 |
 | 620 Knows | 9 |
 | 630 Setup | 6 |
 
@@ -19,7 +19,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-80.1.17.100.001 | 17:251 | lines 251 to 311 |  |
-| 100-80.1.30.100.002 | 30:391 | lines 391 to 451 |  |
+| 100-80.1.30.100.002 | 30:391 | lines 391 to 453 |  |
 
 ## 200 Fact
 
@@ -54,7 +54,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-80.1.17.400.005 | 17:265 | The Heart requires specific activation protocols. Protocols his civili |  |
 | 100-80.1.17.400.006 | 17:271 | I am offering partnership. You require tools to neutralize enhanced in |  |
 | 100-80.1.17.400.007 | 17:275 | The subjects eliminated. Permanently. No capture. No interrogation. Co |  |
-| 100-80.1.17.400.008 | 17:281 | That is not your concern. You wish to win your campaign. I wish to see |  |
+| 100-80.1.17.400.008 | 17:281 | That is not your concern. You wish to hold the Seed again. I wish to s |  |
 | 100-80.1.17.400.009 | 17:287 | I will provide them when Dr. Jericho has completed his preliminary ana |  |
 | 100-80.1.17.400.010 | 17:293 | Correct. |  |
 | 100-80.1.17.400.011 | 17:295 | The subjects display capabilities beyond conventional enhancement. Thi |  |
@@ -76,7 +76,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-80.1.30.400.027 | 30:439 | It means the girl is more important than we thought. It means her deat |  |
 | 100-80.1.30.400.028 | 30:441 | It means we proceed carefully. |  |
 | 100-80.1.30.400.029 | 30:447 | Plans change. |  |
-| 100-80.1.30.400.030 | 30:449 | Focus on the election. Win the presidency. That's your role. Let me wo |  |
+| 100-80.1.30.400.030 | 30:449 | You lost the Seed and you're still standing here. Ask yourself why. |  |
+| 100-80.1.30.400.031 | 30:451 | She isn't done with you, Kain. Any of you. |  |
 
 ## 500 Relationship
 
@@ -85,6 +86,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-80.1.17.500.001 | 17:271 | offers partnership | Harding Kain |
 | 100-80.1.17.500.002 | 17:307 | deal made | Harding Kain |
 | 100-80.1.30.500.003 | 30:449 |  | Harding Kain |
+| 100-80.1.30.500.004 | 30:451 |  | Harding Kain |
 
 ## 600 Acts
 
@@ -110,8 +112,9 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-80.1.30.600.018 | 30:439 |  |  |
 | 100-80.1.30.600.019 | 30:441 |  |  |
 | 100-80.1.30.600.020 | 30:447 |  |  |
-| 100-80.1.30.600.021 | 30:449 | gives the orders |  |
-| 100-80.1.30.600.022 | 30:451 | leaves |  |
+| 100-80.1.30.600.021 | 30:449 | tells him he lost the Seed |  |
+| 100-80.1.30.600.022 | 30:451 | warns him from the door |  |
+| 100-80.1.30.600.023 | 30:453 | leaves |  |
 
 ## 620 Knows
 

@@ -1,134 +1,127 @@
-@20-81 ruth,leah,tess;17-17 ruth;64-81 cop_driver,cop_pass,vanmom,vankid
-say 70 cop_driver
-say 71 vanmom
-say 72 cop_driver
-say 73 vanmom
-say 74 cop_driver
-say 75 vanmom
-say 76 cop_driver
-say 78 vanmom
-say 79 cop_driver
-say 80 vanmom
+@19-80 ruth,leah,tess;16-16 ruth;63-80 cop_driver,cop_pass,vanmom,vankid
+say 69 cop_driver
+say 70 vanmom
+say 71 cop_driver
+say 72 vanmom
+say 73 cop_driver
+say 74 vanmom
+say 75 cop_driver
+say 77 vanmom
+say 78 cop_driver
+say 79 vanmom
 5 clock when two nights after the warehouse
 6 caledonia use the city again
 7 caledonia fact between twin rivers, mild in all seasons; rivers fact flank the city
-8 tuckershow use; kain fact presumptive presidential nominee; kain act fires back at the media
+8 tuckershow use; kain fact billionaire businessman; kain act fires back at the media
 9 caledonia fact busy economy by day, decent theater, tourists; clock when by day
 10 kain act denies any crime; warehouse fact Kain's own, reported as a burglary and explosion; docks use; rocketmystery use public story; kain,impunity theme; ccpd fact praised by Kain
 11 whitford fact Police Chief; ccpd,instfail theme gestapo tactics; overpolicing fact a near police state at night; caledonia,fearsell theme; public feel shutter their windows
-12 kain fact election is in November; carl act praises him; clock when before the November election; kain,impunity theme; carl,kain bond
+12 kain fact keeps a close eye on his businesses; carl act praises him; kain,impunity theme; carl,kain bond
 13 ccpd,instfail theme drug flooding, shooting first, protection money; firas know saw it before the rooftops; overpolicing fact; ccpd,impunity theme
 14 carl act defends statues
 15 whitford fact has outlasted many mayors; ccpd,overpolicing fact over-policing the poor, a blind eye for white-collar crime; whitford,impunity theme
-16 carl,fearsell theme "thugs with Uzis"; clock when the last two days
-17 ruth,ruthphone,belt use; ruth feel ruminates on police bigotry; squad,ccpd bond avoid tangling with police; ccpd,instfail theme; squad fact always resisted tangling with police
-18 ruth feel distracted by the warehouse; rocketmystery use; firas,squad fact trained them in the dark to move as one
-19 rocketmystery use nothing prepared her; clock when a couple nights ago; ruth feel
-20 leah act snaps her fingers at Ruth
-21 leah wear black Lycra ski mask folded up; squadmasks use; leah feel annoyed
-22 ruth feel absent
-23 leah act reports police activity; ben,radio use; junctions use; leah feel impatient
-24 tess,gloombinocs use; patrolroof use; tess act keeps watch
-25 ruth,tess bond asks her view; ruth act leads
-26 tess act agrees to go
-27 ruth act decides to go
-28 squad,parkour able look like gliding across the rooftops; squad fact "normal people dressed in light black tactical gear"; squad,ordinary theme
-29 squad,parkour able near perfect recall of the cityscape; parkour limit only works in a city they know; firas fact spent his life honing the training
-30 leah act wins the race; ruth fact the best of them, more graceful than Firas; ruth body struggles in third; squad fact always race; leah,ruth,tess,parkour able
-31 leah,ruth bond checks on her; ruth body out of breath
-32 ruth,hydration use; ruth,belt use
-33 leah,ruth bond offers her an out
-34 ruth act dodges
-35 tess,ruth bond worried for her; firasrecovery use
-36 ruth,firas bond worried
-37 leah,ruth bond presses; squadmasks use
-38 ruth feel defensive
-39 leah act lists her sloppy passes; ruth body sloppy tonight
-40 ruth feel admits she's distracted; rocketmystery use; firasrecovery use; squadmasks use raised
-41 leah,tess feel avoid her eyes; leah,tess,avoid theme; tess act squashes an imaginary bug
-42 leah act names it reluctantly
-43 ruth act makes them talk about it; rocketmystery use
-44 tess,meds use raised her dose; tess body panic attacks; tess,avoid theme "I can't think about it"
-45 ruth feel sorry; ruth,tess bond
-46 leah,tess bond comforts her
-47 ruth,avoid theme "we all just wanted to accept it"; rocketmystery setup; rocket use; smoke1 use suspected; ruth feel searching
-48 squad feel silent
-49 tess act goes street-level alone; tess,squadmasks,belt use; tess,avoid theme; tess act hides her face
-50 leah,tess bond protective; tess fact sensitive; leah,ruth bond scolds her
-51 ruth feel angry with herself; meds use; leah,secretid setup Ruth calls her "Lea"
-52 leah,ruth bond backs her; tess,avoid theme avoids dealing with things head-on; ruth act had called for backup before going in; rocketmystery use; leah fact deals with things head-on
-53 ruth feel can't let it go; ahdiadead use; tess act takes a spot in the alley
-54 leah know Ahdia is Firas's sister
-55 ruth know saw her shot, then gone; ahdiashot use; ahdiadead use; ruth body was knocked out
-56 leah act offers an explanation; crate use; ahdiashot use
-57 rocketmystery setup none of it makes sense; ruth body head knocked hard; ruth feel
-58 leah feel as bewildered as Ruth
-59 tess,radio use reports police
-60 squadcar,minivan use; minivanstop setup; minivanstop act the stop begins
-61 leah feel jokes
-62 ruth,radio use orders eyes on
-63 tess,gopro use puts it on
-64 ruth fact knows stops go wrong at night; overpolicing fact stops twice as likely to go wrong at night; cop_driver,cop_pass act approach; ruth act plans a way down; clock when at night
-65 cop_driver,cop_pass act unclip their holsters
-66 coppistols use hands on them; cop_driver act blinds the driver with a flashlight
-67 ruth,radio use
-68 tess,amp use; tess,radio,belt use; tess fact handy with gear
-69 ruth,leah act listen in; amp use
-70 cop_driver act questions the driver
-71 vanmom act answers
-73 vankid fact it's her birthday; clock when the girl's birthday
-74 cop_driver act orders her out
-75 vanmom act asks why
-76 cop_driver act orders her out again
-77 cop_pass act tries the minivan door
-78 vanmom act claims her right to know
-79 cop_driver,instfail theme obstruction
-80 vanmom act refuses
-81 cop_driver,coppistols use points it at the driver; vankid feel cries; ccpd,instfail theme
+16 ruth,ruthphone,belt use; ruth feel ruminates on police bigotry; squad,ccpd bond avoid tangling with police; ccpd,instfail theme; squad fact always resisted tangling with police
+17 ruth feel distracted by the warehouse; rocketmystery use; firas,squad fact trained them in the dark to move as one
+18 rocketmystery use nothing prepared her; clock when a couple nights ago; ruth feel
+19 leah act snaps her fingers at Ruth
+20 leah wear black Lycra ski mask folded up; squadmasks use; leah feel annoyed
+21 ruth feel absent
+22 leah act reports police activity; ben,radio use; junctions use; leah feel impatient
+23 tess,gloombinocs use; patrolroof use; tess act keeps watch
+24 ruth,tess bond asks her view; ruth act leads
+25 tess act agrees to go
+26 ruth act decides to go
+27 squad,parkour able look like gliding across the rooftops; squad fact "normal people dressed in light black tactical gear"; squad,ordinary theme
+28 squad,parkour able near perfect recall of the cityscape; parkour limit only works in a city they know; firas fact spent his life honing the training
+29 leah act wins the race; ruth fact the best of them, more graceful than Firas; ruth body struggles in third; squad fact always race; leah,ruth,tess,parkour able
+30 leah,ruth bond checks on her; ruth body out of breath
+31 ruth,hydration use; ruth,belt use
+32 leah,ruth bond offers her an out
+33 ruth act dodges
+34 tess,ruth bond worried for her; firasrecovery use
+35 ruth,firas bond worried
+36 leah,ruth bond presses; squadmasks use
+37 ruth feel defensive
+38 leah act lists her sloppy passes; ruth body sloppy tonight
+39 ruth feel admits she's distracted; rocketmystery use; firasrecovery use; squadmasks use raised
+40 leah,tess feel avoid her eyes; leah,tess,avoid theme; tess act squashes an imaginary bug
+41 leah act names it reluctantly
+42 ruth act makes them talk about it; rocketmystery use
+43 tess,meds use raised her dose; tess body panic attacks; tess,avoid theme "I can't think about it"
+44 ruth feel sorry; ruth,tess bond
+45 leah,tess bond comforts her
+46 ruth,avoid theme "we all just wanted to accept it"; rocketmystery setup; rocket use; smoke1 use suspected; ruth feel searching
+47 squad feel silent
+48 tess act goes street-level alone; tess,squadmasks,belt use; tess,avoid theme; tess act hides her face
+49 leah,tess bond protective; tess fact sensitive; leah,ruth bond scolds her
+50 ruth feel angry with herself; meds use; leah,secretid setup Ruth calls her "Lea"
+51 leah,ruth bond backs her; tess,avoid theme avoids dealing with things head-on; ruth act had called for backup before going in; rocketmystery use; leah fact deals with things head-on
+52 ruth feel can't let it go; ahdiadead use; tess act takes a spot in the alley
+53 leah know Ahdia is Firas's sister
+54 ruth know saw her shot, then gone; ahdiashot use; ahdiadead use; ruth body was knocked out
+55 leah act offers an explanation; crate use; ahdiashot use
+56 rocketmystery setup none of it makes sense; ruth body head knocked hard; ruth feel
+57 leah feel as bewildered as Ruth
+58 tess,radio use reports police
+59 squadcar,minivan use; minivanstop setup; minivanstop act the stop begins
+60 leah feel jokes
+61 ruth,radio use orders eyes on
+62 tess,gopro use puts it on
+63 ruth fact knows stops go wrong at night; overpolicing fact stops twice as likely to go wrong at night; cop_driver,cop_pass act approach; ruth act plans a way down; clock when at night
+64 cop_driver,cop_pass act unclip their holsters
+65 coppistols use hands on them; cop_driver act blinds the driver with a flashlight
+66 ruth,radio use
+67 tess,amp use; tess,radio,belt use; tess fact handy with gear
+68 ruth,leah act listen in; amp use
+69 cop_driver act questions the driver
+70 vanmom act answers
+72 vankid fact it's her birthday; clock when the girl's birthday
+73 cop_driver act orders her out
+74 vanmom act asks why
+75 cop_driver act orders her out again
+76 cop_pass act tries the minivan door
+77 vanmom act claims her right to know
+78 cop_driver,instfail theme obstruction
+79 vanmom act refuses
+80 cop_driver,coppistols use points it at the driver; vankid feel cries; ccpd,instfail theme
 # second pass: things on the line that the first pass left out
 5 warehouse use
-8 kaincampaign use
-12 kaincampaign use
-18 warehouse use
-28 patrolroof use
-40 warehouse use
-50 squadmasks use; patrolroof use
-76 minivan use
-81 radio,gopro use; coppistols use
+17 warehouse use
+27 patrolroof use
+39 warehouse use
+49 squadmasks use; patrolroof use
+75 minivan use
+80 radio,gopro use; coppistols use
 # third pass: small props, places and real-world references
 7 goldilocks use; canada use; mexico use
 14 washington use; jefferson use
-16 uzis use
-28 superman use "birds or planes"
-50 fireescape use Gloom Girl drops to it
-53 minivanalley use
-66 copflashlight use
-16 usa use
-21 lycra use the ski mask
-29 fireescape use
-53 patrolroof use
+27 superman use "birds or planes"
+49 fireescape use Gloom Girl drops to it
+52 minivanalley use
+65 copflashlight use
+20 lycra use the ski mask
+28 fireescape use
+52 patrolroof use
 13 overpolicing use police looting pharmacies
-55 dinnerwear use blood on her clothes
-80 minivan use
-16 kaincampaign use "potential sitting President of the United States"
-49 secretid use turns away so they can't see her
-not 21 skimask
-not 62 guardradio
-not 68 guardradio
+54 dinnerwear use blood on her clothes
+79 minivan use
+48 secretid use turns away so they can't see her
+not 20 skimask
+not 61 guardradio
+not 67 guardradio
 10 clock when earlier today
 14 clock when a hundred and fifty years ago
-17 clock when nightly patrols
-18 clock when tonight
-47 warehouse use where Kain had them
+16 clock when nightly patrols
+17 clock when tonight
+46 warehouse use where Kain had them
 11 clock when at night
-39 clock when all night
+38 clock when all night
 8 clock when today, in the broadcast
-28 clock when at night
-29 clock when a few weeks to relearn a city
-52 clock when that night
-16 caledonia use
-49 patrolroof use
-60 minivanstreet use
-66 minivanstreet use
-81 minivanstreet use
-26 clock when quiet a while now
+27 clock when at night
+28 clock when a few weeks to relearn a city
+51 clock when that night
+48 patrolroof use
+59 minivanstreet use
+65 minivanstreet use
+80 minivanstreet use
+25 clock when quiet a while now

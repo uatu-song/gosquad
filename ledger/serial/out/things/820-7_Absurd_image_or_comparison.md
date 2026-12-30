@@ -22,7 +22,7 @@ Craft: humor.
 | 820-7.1.07.650.010 | 7:7 | evil henchman catalog | The narration, as a joke teller |
 | 820-7.1.07.650.011 | 7:51 | unskilled drum major | The narration, as a joke teller |
 | 820-7.1.09.650.012 | 9:7 | Goldilocks would have chosen Caledonia | The narration, as a joke teller |
-| 820-7.1.09.650.013 | 9:47 | hallucinatory side effects | Ruth Carter |
+| 820-7.1.09.650.013 | 9:46 | hallucinatory side effects | Ruth Carter |
 | 820-7.1.11.650.014 | 11:47 | three-headed beast | The narration, as a joke teller |
 | 820-7.1.12.650.015 | 12:3 | Fffffwwww | Ben Bukowski |
 | 820-7.1.12.650.016 | 12:19 | Maybe my powers are panic-based | Tess Whitford |

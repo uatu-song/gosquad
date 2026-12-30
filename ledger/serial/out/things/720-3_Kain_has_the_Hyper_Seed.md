@@ -4,7 +4,7 @@ Story: secrets. Named code in the ledgers: THR-WHAT-KAIN-HAS, SEC-HOW-KAIN-ACQUI
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 1 |
+| 610 Used | 2 |
 | 630 Setup | 1 |
 
 ## 610 Used
@@ -12,6 +12,7 @@ Story: secrets. Named code in the ledgers: THR-WHAT-KAIN-HAS, SEC-HOW-KAIN-ACQUI
 | Code | Line | What | With |
 |---|---|---|---|
 | 720-3.1.05.610.001 | 5:32 |  |  |
+| 720-3.1.17.610.002 | 17:281 |  |  |
 
 ## 630 Setup
 

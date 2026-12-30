@@ -39,9 +39,9 @@ Abilities: trained skills.
 | 620-1.1.06.300.013 | 6:34 | drops to the catwalk | Ruth Carter |
 | 620-1.1.07.300.014 | 7:23 | catpass over the crate | Ruth Carter |
 | 620-1.1.07.300.015 | 7:63 | coordinated in the smoke | The Go Squad, Hand to hand fighting |
-| 620-1.1.09.300.016 | 9:28 | look like gliding across the rooftops | The Go Squad |
-| 620-1.1.09.300.017 | 9:29 | near perfect recall of the cityscape | The Go Squad |
-| 620-1.1.09.300.018 | 9:30 |  | Leah Turner, Ruth Carter, Tess Whitford |
+| 620-1.1.09.300.016 | 9:27 | look like gliding across the rooftops | The Go Squad |
+| 620-1.1.09.300.017 | 9:28 | near perfect recall of the cityscape | The Go Squad |
+| 620-1.1.09.300.018 | 9:29 |  | Leah Turner, Ruth Carter, Tess Whitford |
 | 620-1.1.10.300.019 | 10:23 | drops down the building face | Leah Turner |
 | 620-1.1.10.300.020 | 10:34 | follows by rooftop | Ruth Carter |
 | 620-1.1.10.300.021 | 10:37 | best when not thinking | Ruth Carter |
@@ -60,7 +60,7 @@ Abilities: trained skills.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 620-1.1.09.310.001 | 9:29 | only works in a city they know |  |
+| 620-1.1.09.310.001 | 9:28 | only works in a city they know |  |
 
 ## 610 Used
 

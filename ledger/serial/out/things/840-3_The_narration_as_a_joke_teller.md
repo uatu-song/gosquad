@@ -87,7 +87,7 @@ Craft: point of view.
 | 840-3.1.04.860.075 | 4:38 | Sounded familiar | Self-deprecating, Ahdia Bacchus |
 | 840-3.1.05.860.076 | 5:30 | as polished as a turd could shine | Crude, Ahdia Bacchus |
 | 840-3.1.05.860.077 | 5:30 | obviously tailored suit to hide his gut | Satire (police, media, politics, bureaucracy), Ahdia Bacchus |
-| 840-3.1.05.860.078 | 5:30 | it was definitely not going to be for this guy | Comic understatement, Ahdia Bacchus |
+| 840-3.1.05.860.078 | 5:30 | it was definitely not going to be from this guy | Comic understatement, Ahdia Bacchus |
 | 840-3.1.05.860.079 | 5:75 | wannabe-superhero team | Sarcasm, Ahdia Bacchus |
 | 840-3.1.05.860.080 | 5:76 | What a joke | Sarcasm, Ahdia Bacchus |
 | 840-3.1.05.860.081 | 5:78 | YouTube videos she watched while eating her cereal | Deadpan and dry wit, Ahdia Bacchus |
@@ -120,9 +120,9 @@ Craft: point of view.
 | 840-3.1.07.860.108 | 7:66 | smash their heads together | Physical comedy, Ruth Carter |
 | 840-3.1.09.860.109 | 9:7 | Goldilocks would have chosen Caledonia | Absurd image or comparison, Pop-culture jokes |
 | 840-3.1.09.860.110 | 9:13 | From the criminals, of course | Satire (police, media, politics, bureaucracy), Gallows humor, Firas Bacchus |
-| 840-3.1.09.860.111 | 9:28 | birds or planes | Pop-culture jokes, Ruth Carter |
-| 840-3.1.09.860.112 | 9:41 | squashed an imaginary bug | Physical comedy, Ruth Carter |
-| 840-3.1.09.860.113 | 9:48 | stood around each other silently | Awkwardness |
+| 840-3.1.09.860.111 | 9:27 | birds or planes | Pop-culture jokes, Ruth Carter |
+| 840-3.1.09.860.112 | 9:40 | squashed an imaginary bug | Physical comedy, Ruth Carter |
+| 840-3.1.09.860.113 | 9:47 | stood around each other silently | Awkwardness |
 | 840-3.1.10.860.114 | 10:53 | only appropriate that the helicopter chose her | Comic irony, Gallows humor, Tess Whitford |
 | 840-3.1.10.860.115 | 10:53 | Let YouTube do the rest | Satire (police, media, politics, bureaucracy), Tess Whitford |
 | 840-3.1.10.860.116 | 10:60 | held up a rude gesture | Deadpan and dry wit, Tess Whitford |
@@ -138,7 +138,7 @@ Craft: point of view.
 | 840-3.1.11.860.126 | 11:50 | both shrugged while in fighting stances | Physical comedy |
 | 840-3.1.12.860.127 | 12:1 | handed him back the usual couple of feet | Comic irony, Firas Bacchus |
 | 840-3.1.12.860.128 | 12:5 | sitting on it looked voluntary | Comic irony, Firas Bacchus |
-| 840-3.1.12.860.129 | 12:15 | promising a country | Satire (police, media, politics, bureaucracy), Firas Bacchus |
+| 840-3.1.12.860.129 | 12:15 | promising a city | Satire (police, media, politics, bureaucracy), Firas Bacchus |
 | 840-3.1.12.860.130 | 12:89 | hunted for a dignified way into it | Awkwardness, Firas Bacchus |
 | 840-3.1.12.860.131 | 12:113 | the vote had ended before it opened | Comic irony, Firas Bacchus |
 | 840-3.1.12.860.132 | 12:137 | He had the numbers right | Self-deprecating, Ahdia Bacchus |

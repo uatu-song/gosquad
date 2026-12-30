@@ -21,8 +21,8 @@ Craft: point of view.
 | 840-2.1.05.850.009 | 5:27 | lines 27 to 29 |  |
 | 840-2.1.05.850.010 | 5:56 | lines 56 to 69; moves between the three of them |  |
 | 840-2.1.09.850.011 | 9:5 | lines 5 to 12 |  |
-| 840-2.1.09.850.012 | 9:14 | lines 14 to 16 |  |
-| 840-2.1.09.850.013 | 9:48 | line 48 |  |
+| 840-2.1.09.850.012 | 9:14 | lines 14 to 15 |  |
+| 840-2.1.09.850.013 | 9:47 | line 47 |  |
 | 840-2.1.10.850.014 | 10:25 | lines 25 to 26; moves between the officers, Leah and Tess |  |
 | 840-2.1.11.850.015 | 11:32 | line 32 |  |
 | 840-2.1.11.850.016 | 11:48 | lines 48 to 52; moves between Leah and Victor |  |

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (25)
+## Rulings (27)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,12 +22,14 @@ Beats and rulings, not finished pages.
 | 100-23.2.r00.900.014 | B-0217 | Ruled | Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating. | Ahdia Bacchus, Kain has copies of himself |
 | 100-23.2.r00.900.015 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Ruth Carter, Dr. Jericho, Leta Owolowo, Eidolon |
 | 100-23.2.r00.900.016 | B-0222 | Ruled | The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163. | Tess Whitford, Chief John Whitford, The Secretary of Defense, The policeman's ball |
-| 100-23.2.r00.900.017 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
-| 100-23.2.r00.900.018 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
-| 100-23.2.r00.900.019 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
-| 100-23.2.r00.900.020 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
-| 100-23.2.r00.900.021 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
-| 100-23.2.r00.900.022 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
-| 100-23.2.r00.900.023 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
-| 100-23.2.r00.900.024 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
-| 100-23.2.r00.900.025 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
+| 100-23.2.r00.900.017 | B-0244 | Ruled | Geneva was the avatar Bellatrix was going to use. When Geneva dies, Bellatrix has to back the remaining horse, Kain. The tearing of the fear fragment after Geneva's death is accepted as the best working reading ('the best we have to work with'). | Bellatrix, Eidolon, Geneva Windrow |
+| 100-23.2.r00.900.018 | B-0245 | Ruled | Kain's presidential run is a Book 2 development. The presidency only becomes a thing after Geneva is assassinated. | Geneva Windrow |
+| 100-23.2.r00.900.019 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
+| 100-23.2.r00.900.020 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
+| 100-23.2.r00.900.021 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
+| 100-23.2.r00.900.022 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
+| 100-23.2.r00.900.023 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
+| 100-23.2.r00.900.024 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
+| 100-23.2.r00.900.025 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
+| 100-23.2.r00.900.026 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
+| 100-23.2.r00.900.027 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |

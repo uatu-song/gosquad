@@ -21,7 +21,7 @@ Craft: literary devices.
 | 830-11.1.04.650.009 | 4:23 | stable in a few days instead of dead |  |
 | 830-11.1.05.650.010 | 5:65 | doing something with our lives instead of counting down |  |
 | 830-11.1.05.650.011 | 5:67 | let go and live your life |  |
-| 830-11.1.09.650.012 | 9:28 | they weren’t running; they were gliding |  |
+| 830-11.1.09.650.012 | 9:27 | they weren’t running; they were gliding |  |
 | 830-11.1.11.650.013 | 11:47 | Nope, just a normal looking dude |  |
 | 830-11.1.12.650.014 | 12:177 | Grieving doesn’t make you cruel |  |
 | 830-11.1.13.650.015 | 13:73 | you were never hidden |  |

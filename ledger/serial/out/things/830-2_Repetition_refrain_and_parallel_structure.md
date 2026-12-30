@@ -80,10 +80,10 @@ Craft: literary devices.
 | 830-2.1.08.650.068 | 8:16 | All of them breathing |  |
 | 830-2.1.08.650.069 | 8:17 | Roped, zip-tied, chained |  |
 | 830-2.1.09.650.070 | 9:13 | police looting pharmacies to flood |  |
-| 830-2.1.09.650.071 | 9:19 | grueling, intensive and dangerous |  |
-| 830-2.1.09.650.072 | 9:28 | They jumped, bounced, rolled and dove |  |
-| 830-2.1.09.650.073 | 9:46 | We’re all messed up about it |  |
-| 830-2.1.09.650.074 | 9:55 | She was just gone. In the fire |  |
+| 830-2.1.09.650.071 | 9:18 | grueling, intensive and dangerous |  |
+| 830-2.1.09.650.072 | 9:27 | They jumped, bounced, rolled and dove |  |
+| 830-2.1.09.650.073 | 9:45 | We’re all messed up about it |  |
+| 830-2.1.09.650.074 | 9:54 | She was just gone. In the fire |  |
 | 830-2.1.10.650.075 | 10:13 | please don’t hurt us |  |
 | 830-2.1.10.650.076 | 10:17 | Stand down |  |
 | 830-2.1.10.650.077 | 10:28 | louder and louder |  |
@@ -208,7 +208,7 @@ Craft: literary devices.
 | 830-2.1.17.650.196 | 17:135 | Make it public enough |  |
 | 830-2.1.17.650.197 | 17:135 | Save herself or save her team |  |
 | 830-2.1.17.650.198 | 17:139 | Break the team, break the narrative |  |
-| 830-2.1.17.650.199 | 17:141 | You’re going to run on this |  |
+| 830-2.1.17.650.199 | 17:141 | You’re going to sell this |  |
 | 830-2.1.17.650.200 | 17:143 | I’m going to win on this |  |
 | 830-2.1.17.650.201 | 17:145 | I want them confident |  |
 | 830-2.1.17.650.202 | 17:163 | He preferred markets |  |
@@ -290,7 +290,7 @@ Craft: literary devices.
 | 830-2.1.21.650.278 | 21:183 | No cell. No cot. No Jericho |  |
 | 830-2.1.21.650.279 | 21:193 | Not at all, not at all |  |
 | 830-2.1.21.650.280 | 21:247 | He wanted to be |  |
-| 830-2.1.21.650.281 | 21:267 | TRIOMF executive, presidential candidate, corrupt billionaire |  |
+| 830-2.1.21.650.281 | 21:267 | TRIOMF executive, diamond heir, corrupt billionaire |  |
 | 830-2.1.21.650.282 | 21:285 | They were still there |  |
 | 830-2.1.22.650.283 | 22:5 | doing what it had done all night |  |
 | 830-2.1.22.650.284 | 22:9 | Twelve angles and every one |  |

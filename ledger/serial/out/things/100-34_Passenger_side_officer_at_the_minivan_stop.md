@@ -14,7 +14,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-34.1.09.100.001 | 9:64 | lines 64 to 81 |  |
+| 100-34.1.09.100.001 | 9:63 | lines 63 to 80 |  |
 | 100-34.1.10.100.002 | 10:6 | lines 6 to 27 |  |
 
 ## 230 Body
@@ -34,9 +34,9 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-34.1.09.600.001 | 9:64 | approach | Driver-side officer at the minivan stop |
-| 100-34.1.09.600.002 | 9:65 | unclip their holsters | Driver-side officer at the minivan stop |
-| 100-34.1.09.600.003 | 9:77 | tries the minivan door |  |
+| 100-34.1.09.600.001 | 9:63 | approach | Driver-side officer at the minivan stop |
+| 100-34.1.09.600.002 | 9:64 | unclip their holsters | Driver-side officer at the minivan stop |
+| 100-34.1.09.600.003 | 9:76 | tries the minivan door |  |
 | 100-34.1.10.600.004 | 10:18 | smashes the door, aims at the child, pulls her out | The two officers' pistols |
 
 ## 610 Used

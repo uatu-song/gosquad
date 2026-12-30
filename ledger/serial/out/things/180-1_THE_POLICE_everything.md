@@ -9,7 +9,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 
 ## 110 Named
 
-1:9, 1:17, 5:58, 8:36, 9:10, 9:11, 9:13, 9:17, 9:23, 9:59, 9:64, 9:66, 9:77, 9:81, 10:6, 10:11, 10:13, 10:14, 10:15, 10:18, 10:20, 10:23, 10:24, 10:25, 10:26, 10:27, 10:28, 10:31, 10:50, 10:53, 10:54, 10:55, 10:60, 11:8, 11:10, 11:14, 11:15, 11:16, 11:17, 11:21, 11:22, 11:28, 11:29, 11:31, 11:32, 11:38, 11:39, 11:42, 11:43, 11:44, 11:45, 11:46, 11:47, 11:49, 11:50, 11:52, 12:13, 12:23, 12:43, 12:63, 12:77, 13:201, 13:247, 14a:15, 14a:53, 14b:113, 14b:119, 14b:121, 14b:229, 15:5, 16:9, 16:41, 16:53, 16:67, 16:83, 16:139, 16:141, 17:67, 18:7, 18:63, 18:65, 18:93, 18:111, 19:107, 21:5, 21:75, 21:77, 21:125, 21:271, 22:177, 23:87, 23:201, 24:163, 26:7, 27:45, 30:125, 30:151, 30:161, 30:293, 30:313, 30:337
+1:9, 1:17, 5:58, 8:36, 9:10, 9:11, 9:13, 9:16, 9:22, 9:58, 9:63, 9:65, 9:76, 9:80, 10:6, 10:11, 10:13, 10:14, 10:15, 10:18, 10:20, 10:23, 10:24, 10:25, 10:26, 10:27, 10:28, 10:31, 10:50, 10:53, 10:54, 10:55, 10:60, 11:8, 11:10, 11:14, 11:15, 11:16, 11:17, 11:21, 11:22, 11:28, 11:29, 11:31, 11:32, 11:38, 11:39, 11:42, 11:43, 11:44, 11:45, 11:46, 11:47, 11:49, 11:50, 11:52, 12:13, 12:23, 12:43, 12:63, 12:77, 13:201, 13:247, 14a:15, 14a:53, 14b:113, 14b:119, 14b:121, 14b:229, 15:5, 16:9, 16:41, 16:53, 16:67, 16:83, 16:139, 16:141, 17:67, 18:7, 18:63, 18:65, 18:93, 18:111, 19:107, 21:5, 21:75, 21:77, 21:125, 21:271, 22:177, 23:87, 23:201, 24:163, 26:7, 27:45, 30:125, 30:151, 30:161, 30:293, 30:313, 30:337
 
 ## 120 In this class
 
@@ -27,20 +27,20 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-1.1.09.120.010 | 9:11 |  | Caledonia Police (CCPD), Chief John Whitford, How Caledonia is policed |
 | 180-1.1.09.120.011 | 9:13 |  | Caledonia Police (CCPD), How Caledonia is policed |
 | 180-1.1.09.120.012 | 9:15 |  | Caledonia Police (CCPD), Chief John Whitford, How Caledonia is policed |
-| 180-1.1.09.120.013 | 9:17 |  | Caledonia Police (CCPD) |
-| 180-1.1.09.120.014 | 9:23 |  |  |
-| 180-1.1.09.120.015 | 9:59 |  |  |
-| 180-1.1.09.120.016 | 9:60 |  | The squad car |
-| 180-1.1.09.120.017 | 9:64 |  | How Caledonia is policed, Regular police officers |
-| 180-1.1.09.120.018 | 9:65 |  | Regular police officers |
-| 180-1.1.09.120.019 | 9:66 |  | The two officers' pistols, The minivan officers' flashlights, Regular police officers |
-| 180-1.1.09.120.020 | 9:70 |  | Regular police officers |
-| 180-1.1.09.120.021 | 9:72 |  | Regular police officers |
-| 180-1.1.09.120.022 | 9:74 |  | Regular police officers |
-| 180-1.1.09.120.023 | 9:76 |  | Regular police officers |
-| 180-1.1.09.120.024 | 9:77 |  | Regular police officers |
-| 180-1.1.09.120.025 | 9:79 |  | Regular police officers |
-| 180-1.1.09.120.026 | 9:81 |  | Caledonia Police (CCPD), The two officers' pistols, Regular police officers |
+| 180-1.1.09.120.013 | 9:16 |  | Caledonia Police (CCPD) |
+| 180-1.1.09.120.014 | 9:22 |  |  |
+| 180-1.1.09.120.015 | 9:58 |  |  |
+| 180-1.1.09.120.016 | 9:59 |  | The squad car |
+| 180-1.1.09.120.017 | 9:63 |  | How Caledonia is policed, Regular police officers |
+| 180-1.1.09.120.018 | 9:64 |  | Regular police officers |
+| 180-1.1.09.120.019 | 9:65 |  | The two officers' pistols, The minivan officers' flashlights, Regular police officers |
+| 180-1.1.09.120.020 | 9:69 |  | Regular police officers |
+| 180-1.1.09.120.021 | 9:71 |  | Regular police officers |
+| 180-1.1.09.120.022 | 9:73 |  | Regular police officers |
+| 180-1.1.09.120.023 | 9:75 |  | Regular police officers |
+| 180-1.1.09.120.024 | 9:76 |  | Regular police officers |
+| 180-1.1.09.120.025 | 9:78 |  | Regular police officers |
+| 180-1.1.09.120.026 | 9:80 |  | Caledonia Police (CCPD), The two officers' pistols, Regular police officers |
 | 180-1.1.10.120.027 | 10:6 |  | Regular police officers |
 | 180-1.1.10.120.028 | 10:7 |  | The two officers' pistols, Regular police officers |
 | 180-1.1.10.120.029 | 10:11 |  | Regular police officers |

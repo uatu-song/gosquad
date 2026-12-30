@@ -17,4 +17,4 @@ Props: clothing and worn items.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 340-7.1.09.610.001 | 9:55 | blood on her clothes |  |
+| 340-7.1.09.610.001 | 9:54 | blood on her clothes |  |

@@ -38,7 +38,7 @@ Craft: humor.
 | 820-8.1.07.650.026 | 7:21 | Target | Ahdia Bacchus |
 | 820-8.1.07.650.027 | 7:57 | cut through like light sabers | The narration, as a joke teller |
 | 820-8.1.09.650.028 | 9:7 | Goldilocks would have chosen Caledonia | The narration, as a joke teller |
-| 820-8.1.09.650.029 | 9:28 | birds or planes | The narration, as a joke teller |
+| 820-8.1.09.650.029 | 9:27 | birds or planes | The narration, as a joke teller |
 | 820-8.1.10.650.030 | 10:49 | Elvis has left the building | Ruth Carter |
 | 820-8.1.11.650.031 | 11:52 | I’m a freakin’ superhero | Victor Hernandez |
 | 820-8.1.12.650.032 | 12:7 | not like Superman flying | Ben Bukowski |

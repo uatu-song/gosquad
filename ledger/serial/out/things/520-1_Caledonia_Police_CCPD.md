@@ -34,7 +34,7 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CCPD
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 520-1.1.09.500.001 | 9:17 | avoid tangling with police | The Go Squad |
+| 520-1.1.09.500.001 | 9:16 | avoid tangling with police | The Go Squad |
 
 ## 600 Acts
 
@@ -78,8 +78,8 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CCPD
 | 520-1.1.01.800.003 | 1:11 |  | Institutions fail the people they serve |
 | 520-1.1.09.800.004 | 9:11 | gestapo tactics | Institutions fail the people they serve |
 | 520-1.1.09.800.005 | 9:13 | drug flooding, shooting first, protection money | Institutions fail the people they serve, Impunity of the powerful |
-| 520-1.1.09.800.006 | 9:17 |  | Institutions fail the people they serve |
-| 520-1.1.09.800.007 | 9:81 |  | Institutions fail the people they serve |
+| 520-1.1.09.800.006 | 9:16 |  | Institutions fail the people they serve |
+| 520-1.1.09.800.007 | 9:80 |  | Institutions fail the people they serve |
 | 520-1.1.10.800.008 | 10:15 |  | Institutions fail the people they serve |
 | 520-1.1.10.800.009 | 10:18 |  | Institutions fail the people they serve |
 | 520-1.1.10.800.010 | 10:20 |  | Institutions fail the people they serve |

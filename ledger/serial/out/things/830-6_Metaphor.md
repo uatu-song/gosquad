@@ -111,10 +111,10 @@ Craft: literary devices.
 | 830-6.1.09.650.099 | 9:12 | burning the midnight oil |  |
 | 830-6.1.09.650.100 | 9:13 | flood the neighborhood with drugs |  |
 | 830-6.1.09.650.101 | 9:15 | a blind eye |  |
-| 830-6.1.09.650.102 | 9:23 | catch any fish here |  |
-| 830-6.1.09.650.103 | 9:39 | la-la land |  |
-| 830-6.1.09.650.104 | 9:47 | dead to rights |  |
-| 830-6.1.09.650.105 | 9:52 | clip your wings |  |
+| 830-6.1.09.650.102 | 9:22 | catch any fish here |  |
+| 830-6.1.09.650.103 | 9:38 | la-la land |  |
+| 830-6.1.09.650.104 | 9:46 | dead to rights |  |
+| 830-6.1.09.650.105 | 9:51 | clip your wings |  |
 | 830-6.1.10.650.106 | 10:31 | shattered the dark |  |
 | 830-6.1.10.650.107 | 10:37 | found that extra gear for her motor |  |
 | 830-6.1.10.650.108 | 10:37 | laser-focused |  |
@@ -447,5 +447,5 @@ Craft: literary devices.
 | 830-6.1.30.650.435 | 30:389 | The accounting on it was clean |  |
 | 830-6.1.30.650.436 | 30:393 | a degree off in a direction |  |
 | 830-6.1.30.650.437 | 30:449 | decided in a room he had not been invited into |  |
-| 830-6.1.30.650.438 | 30:453 | waiting to be worn |  |
-| 830-6.1.30.650.439 | 30:453 | the rows of himself |  |
+| 830-6.1.30.650.438 | 30:455 | waiting to be worn |  |
+| 830-6.1.30.650.439 | 30:455 | the rows of himself |  |

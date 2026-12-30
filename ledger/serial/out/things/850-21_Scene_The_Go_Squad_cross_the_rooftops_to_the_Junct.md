@@ -10,4 +10,4 @@ Craft: action scenes.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 850-21.1.09.650.001 | 9:27 | lines 27 to 30 | Ruth Carter, Leah Turner, Tess Whitford |
+| 850-21.1.09.650.001 | 9:26 | lines 26 to 29 | Ruth Carter, Leah Turner, Tess Whitford |

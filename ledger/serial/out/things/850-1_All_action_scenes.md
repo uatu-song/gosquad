@@ -22,8 +22,8 @@ Craft: action scenes.
 | 850-1.1.07.650.010 | 7:53 | The Go Squad's warehouse fight in the smoke, lines 53 to 67 | Harding Kain, Ben Bukowski, Ruth Carter, Tess Whitford, Victor Hernandez, Leah Turner, Kain's men at the docks, The thug who reaches the breakers, The guard Gloom Girl flips, First guard Battlea knocks out, Second guard Battlea knocks out |
 | 850-1.1.07.650.011 | 7:68 | Kain fires the rocket launcher, lines 68 to 71 | Ruth Carter, Harding Kain |
 | 850-1.1.08.650.012 | 8:5 | The warehouse blast, lines 5 to 18 | Ruth Carter, Tess Whitford, Kain's men at the docks, Harding Kain |
-| 850-1.1.09.650.013 | 9:27 | The Go Squad cross the rooftops to the Junctions, lines 27 to 30 | Ruth Carter, Leah Turner, Tess Whitford |
-| 850-1.1.09.650.014 | 9:59 | The minivan traffic stop, lines 59 to 81 | Tess Whitford, Leah Turner, Ruth Carter, Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop, The minivan driver |
+| 850-1.1.09.650.013 | 9:26 | The Go Squad cross the rooftops to the Junctions, lines 26 to 29 | Ruth Carter, Leah Turner, Tess Whitford |
+| 850-1.1.09.650.014 | 9:58 | The minivan traffic stop, lines 58 to 80 | Tess Whitford, Leah Turner, Ruth Carter, Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop, The minivan driver |
 | 850-1.1.10.650.015 | 10:23 | Leah and Tess take down the two officers, lines 23 to 27 | Leah Turner, Tess Whitford, Passenger-side officer at the minivan stop, Driver-side officer at the minivan stop |
 | 850-1.1.10.650.016 | 10:28 | The police helicopter chases Tess, lines 28 to 60 | Ruth Carter, Leah Turner, Tess Whitford, Police helicopter megaphone voice, Police dogs, Ben Bukowski, Victor Hernandez, Police on the bridge, Megaphone voice on the bridge |
 | 850-1.1.11.650.017 | 11:5 | The police corner Leah, lines 5 to 13 | Leah Turner, Police at the construction site |

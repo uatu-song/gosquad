@@ -9,7 +9,7 @@ Props, weapons: grenades and smoke. Named code in the ledgers: ITM-SMOKE-GRENADE
 
 ## 110 Named
 
-1:59, 7:57, 9:47
+1:59, 7:57, 9:46
 
 ## 610 Used
 
@@ -20,7 +20,7 @@ Props, weapons: grenades and smoke. Named code in the ledgers: ITM-SMOKE-GRENADE
 | 314-1.1.07.610.003 | 7:61 |  |  |
 | 314-1.1.07.610.004 | 7:63 |  |  |
 | 314-1.1.07.610.005 | 7:67 | clears |  |
-| 314-1.1.09.610.006 | 9:47 | suspected |  |
+| 314-1.1.09.610.006 | 9:46 | suspected |  |
 | 314-1.1.11.610.007 | 11:24 |  | Crimson Sable's rebar staff |
 | 314-1.1.11.610.008 | 11:26 |  |  |
 | 314-1.1.11.610.009 | 11:28 |  |  |

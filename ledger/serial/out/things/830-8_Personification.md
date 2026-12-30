@@ -36,8 +36,8 @@ Craft: literary devices.
 | 830-8.1.08.650.024 | 8:33 | Flames roared higher |  |
 | 830-8.1.09.650.025 | 9:7 | sweet spot of all the seasons |  |
 | 830-8.1.09.650.026 | 9:9 | severe case of multiple personality syndrome |  |
-| 830-8.1.09.650.027 | 9:18 | the training had no answer |  |
-| 830-8.1.09.650.028 | 9:45 | A pang of sadness over that admission struck |  |
+| 830-8.1.09.650.027 | 9:17 | the training had no answer |  |
+| 830-8.1.09.650.028 | 9:44 | A pang of sadness over that admission struck |  |
 | 830-8.1.10.650.029 | 10:31 | A spotlight from the helicopter shattered |  |
 | 830-8.1.10.650.030 | 10:52 | the mouse to make its move |  |
 | 830-8.1.12.650.031 | 12:1 | Gravity handed him back |  |
@@ -337,4 +337,4 @@ Craft: literary devices.
 | 830-8.1.30.650.325 | 30:351 | Then the gravel let go of her |  |
 | 830-8.1.30.650.326 | 30:353 | a machine that belonged to nobody hummed |  |
 | 830-8.1.30.650.327 | 30:373 | because the room wanted one |  |
-| 830-8.1.30.650.328 | 30:451 | The door took her and closed |  |
+| 830-8.1.30.650.328 | 30:453 | The door took her and closed |  |

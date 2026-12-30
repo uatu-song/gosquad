@@ -36,7 +36,7 @@ say 55 mugwoman
 30 firas feel "Just feeling it tonight"
 31 ruth act tells him to wait; galasetup setup a benefit event nearby is ending
 32 firas act asks about the event
-33 galasetup setup "Some campaign stop for a politician"
+33 galasetup setup "Some charity gala for the rich"
 34 firas act wants to know the crowd
 35 firas,armor1 wear all black, no cape, no markings; firas,skimask wear; firas,belt wear; firas feel wants no name, "I'm just me"; firas,secretid use; firas look all black tactical gear, Lycra ski mask and gloves
 36 firas feel imagines Batman and Daredevil

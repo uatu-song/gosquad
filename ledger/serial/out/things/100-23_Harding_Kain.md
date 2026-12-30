@@ -5,22 +5,22 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Concept | Book 1 count |
 |---|---|
 | 100 On the page | 14 |
-| 110 Named | 153 |
-| 200 Fact | 21 |
+| 110 Named | 154 |
+| 200 Fact | 22 |
 | 210 Looks | 16 |
 | 220 Wears | 6 |
 | 230 Body | 29 |
-| 240 Mind | 34 |
+| 240 Mind | 35 |
 | 300 Uses ability | 7 |
 | 330 Hand-to-hand move | 7 |
 | 400 Speaks | 111 |
-| 500 Relationship | 14 |
+| 500 Relationship | 15 |
 | 600 Acts | 98 |
 | 610 Used | 33 |
 | 620 Knows | 25 |
 | 630 Setup | 8 |
 | 640 Payoff | 1 |
-| 800 Theme | 25 |
+| 800 Theme | 26 |
 | 850 Holds point of view | 3 |
 | 860 Makes a joke | 15 |
 
@@ -41,19 +41,19 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.27.100.011 | 27:1 | lines 1 to 55 |  |
 | 100-23.1.28.100.012 | 28:1 | lines 1 to 81 |  |
 | 100-23.1.28.100.013 | 28:5 | line 5 |  |
-| 100-23.1.30.100.014 | 30:367 | lines 367 to 453 |  |
+| 100-23.1.30.100.014 | 30:367 | lines 367 to 455 |  |
 
 ## 110 Named
 
-5:27, 5:28, 5:30, 5:31, 5:32, 7:43, 7:47, 7:48, 7:49, 7:68, 8:17, 9:8, 9:10, 9:12, 9:19, 9:47, 12:15, 13:27, 13:85, 13:97, 13:131, 13:133, 14a:15, 14b:183, 14b:187, 14b:189, 14b:217, 14b:225, 14b:229, 14b:235, 15:5, 17:3, 17:7, 17:9, 17:11, 17:13, 17:17, 17:27, 17:29, 17:41, 17:43, 17:57, 17:63, 17:67, 17:69, 17:73, 17:81, 17:83, 17:89, 17:93, 17:97, 17:99, 17:101, 17:103, 17:105, 17:109, 17:111, 17:115, 17:119, 17:125, 17:135, 17:139, 17:157, 17:163, 17:165, 17:169, 17:173, 17:175, 17:181, 17:197, 17:201, 17:225, 17:229, 17:245, 17:251, 17:301, 18:3, 18:7, 18:145, 19:163, 21:15, 21:27, 21:29, 21:43, 21:103, 21:147, 21:149, 21:153, 21:189, 21:207, 21:209, 21:225, 21:233, 21:237, 21:241, 21:245, 21:253, 21:255, 21:261, 21:279, 22:7, 22:57, 22:77, 22:171, 23:39, 23:41, 23:57, 23:63, 23:73, 23:79, 23:115, 23:145, 23:163, 23:201, 24:69, 24:95, 24:99, 24:163, 25:29, 25:93, 26:5, 26:9, 26:23, 26:33, 26:37, 26:49, 26:57, 26:71, 26:77, 26:81, 26:95, 26:97, 26:105, 26:113, 26:115, 26:187, 27:5, 27:25, 28:5, 28:13, 28:49, 28:63, 28:79, 28:97, 29:5, 30:153, 30:155, 30:159, 30:235, 30:269, 30:277, 30:293, 30:313
+5:27, 5:28, 5:30, 5:31, 5:32, 7:43, 7:47, 7:48, 7:49, 7:68, 8:17, 9:8, 9:10, 9:12, 9:18, 9:46, 12:15, 13:27, 13:85, 13:97, 13:131, 13:133, 14a:15, 14b:183, 14b:187, 14b:189, 14b:217, 14b:225, 14b:229, 14b:235, 15:5, 17:3, 17:7, 17:9, 17:11, 17:13, 17:17, 17:27, 17:29, 17:41, 17:43, 17:57, 17:63, 17:67, 17:69, 17:73, 17:81, 17:83, 17:89, 17:93, 17:97, 17:99, 17:101, 17:103, 17:105, 17:109, 17:111, 17:115, 17:119, 17:125, 17:135, 17:139, 17:157, 17:163, 17:165, 17:169, 17:173, 17:175, 17:181, 17:197, 17:201, 17:225, 17:229, 17:245, 17:251, 17:301, 18:3, 18:7, 18:145, 19:163, 21:15, 21:27, 21:29, 21:43, 21:103, 21:147, 21:149, 21:153, 21:189, 21:207, 21:209, 21:225, 21:233, 21:237, 21:241, 21:245, 21:253, 21:255, 21:261, 21:279, 22:7, 22:57, 22:77, 22:171, 23:39, 23:41, 23:57, 23:63, 23:73, 23:79, 23:115, 23:145, 23:163, 23:201, 24:69, 24:95, 24:99, 24:163, 25:29, 25:93, 26:5, 26:9, 26:23, 26:33, 26:37, 26:49, 26:57, 26:71, 26:77, 26:81, 26:95, 26:97, 26:105, 26:113, 26:115, 26:187, 27:5, 27:25, 28:5, 28:13, 28:49, 28:63, 28:79, 28:97, 29:5, 30:153, 30:155, 30:159, 30:235, 30:269, 30:277, 30:293, 30:313, 30:451
 
 ## 200 Fact
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-23.1.05.200.001 | 5:28 | presidential candidate |  |
-| 100-23.1.09.200.002 | 9:8 | presumptive presidential nominee |  |
-| 100-23.1.09.200.003 | 9:12 | election is in November |  |
+| 100-23.1.05.200.001 | 5:28 | diamond billionaire |  |
+| 100-23.1.09.200.002 | 9:8 | billionaire businessman |  |
+| 100-23.1.09.200.003 | 9:12 | keeps a close eye on his businesses |  |
 | 100-23.1.14b.200.004 | 14b:217 | still active | Chief John Whitford |
 | 100-23.1.17.200.005 | 17:5 | his companies bill the city |  |
 | 100-23.1.17.200.006 | 17:29 | thirty years mapping federal money |  |
@@ -63,15 +63,16 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.17.200.010 | 17:163 | fortune built on knowing |  |
 | 100-23.1.17.200.011 | 17:173 | isolates people |  |
 | 100-23.1.17.200.012 | 17:237 | results over source |  |
-| 100-23.1.18.200.013 | 18:3 | said to be moving product |  |
-| 100-23.1.21.200.014 | 21:199 | collects ancient artifacts |  |
-| 100-23.1.21.200.015 | 21:209 | has a place near Marseille |  |
-| 100-23.1.22.200.016 | 22:9 | enjoys being looked at |  |
-| 100-23.1.22.200.017 | 22:35 | sees people as equipment |  |
-| 100-23.1.23.200.018 | 23:45 | "A monster with a grudge." |  |
-| 100-23.1.26.200.019 | 26:5 | stopped being human around fifteen feet |  |
-| 100-23.1.27.200.020 | 27:29 | cut the Heart himself |  |
-| 100-23.1.28.200.021 | 28:67 | his voice hums the glass |  |
+| 100-23.1.17.200.013 | 17:281 | wants the Seed back |  |
+| 100-23.1.18.200.014 | 18:3 | said to be moving product |  |
+| 100-23.1.21.200.015 | 21:199 | collects ancient artifacts |  |
+| 100-23.1.21.200.016 | 21:209 | has a place near Marseille |  |
+| 100-23.1.22.200.017 | 22:9 | enjoys being looked at |  |
+| 100-23.1.22.200.018 | 22:35 | sees people as equipment |  |
+| 100-23.1.23.200.019 | 23:45 | "A monster with a grudge." |  |
+| 100-23.1.26.200.020 | 26:5 | stopped being human around fifteen feet |  |
+| 100-23.1.27.200.021 | 27:29 | cut the Heart himself |  |
+| 100-23.1.28.200.022 | 28:67 | his voice hums the glass |  |
 
 ## 210 Looks
 
@@ -177,6 +178,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.30.240.032 | 30:389 | an acceptable loss |  |
 | 100-23.1.30.240.033 | 30:405 |  |  |
 | 100-23.1.30.240.034 | 30:421 | uneasy |  |
+| 100-23.1.30.240.035 | 30:449 | shut out |  |
 
 ## 300 Uses ability
 
@@ -336,6 +338,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.17.500.012 | 17:307 | deal made | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
 | 100-23.1.21.500.013 | 21:189 | keeps her hand too long | Leah Turner |
 | 100-23.1.30.500.014 | 30:449 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
+| 100-23.1.30.500.015 | 30:451 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
 
 ## 600 Acts
 
@@ -438,7 +441,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.30.600.095 | 30:429 | says they made sure |  |
 | 100-23.1.30.600.096 | 30:437 |  |  |
 | 100-23.1.30.600.097 | 30:445 |  |  |
-| 100-23.1.30.600.098 | 30:453 | stands among them |  |
+| 100-23.1.30.600.098 | 30:455 | stands among them |  |
 
 ## 610 Used
 
@@ -537,25 +540,26 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.07.800.004 | 7:69 |  | Impunity of the powerful |
 | 100-23.1.09.800.005 | 9:10 |  | Impunity of the powerful |
 | 100-23.1.09.800.006 | 9:12 |  | Impunity of the powerful |
-| 100-23.1.17.800.007 | 17:11 | "Monetize fear and call it safety." | Fear sold as safety |
-| 100-23.1.17.800.008 | 17:103 | has rented the same mechanism | Impunity of the powerful, Institutions fail the people they serve |
-| 100-23.1.17.800.009 | 17:115 |  | Impunity of the powerful |
-| 100-23.1.17.800.010 | 17:127 | punishment wastes talent | Institutions fail the people they serve |
-| 100-23.1.17.800.011 | 17:139 | strong enough to protect them from chaos | Fear sold as safety |
-| 100-23.1.17.800.012 | 17:173 |  | Impunity of the powerful |
-| 100-23.1.17.800.013 | 17:231 |  | Power without oversight |
-| 100-23.1.17.800.014 | 17:283 | the cost carried by others | Impunity of the powerful |
-| 100-23.1.21.800.015 | 21:245 |  | Power without oversight |
-| 100-23.1.27.800.016 | 27:29 |  | Impunity of the powerful |
-| 100-23.1.27.800.017 | 27:45 |  | Impunity of the powerful |
-| 100-23.1.27.800.018 | 27:53 |  | Power and what it costs the body |
-| 100-23.1.30.800.019 | 30:159 | rebuilding, campaign rolling | Impunity of the powerful |
-| 100-23.1.30.800.020 | 30:163 | "His hands will be clean." | Impunity of the powerful |
-| 100-23.1.30.800.021 | 30:253 | lawyers and a story | Impunity of the powerful |
-| 100-23.1.30.800.022 | 30:255 | "We can't touch him." | Impunity of the powerful |
-| 100-23.1.30.800.023 | 30:269 | walks free | Impunity of the powerful |
-| 100-23.1.30.800.024 | 30:369 | steadiness photographs well | Fear sold as safety |
-| 100-23.1.30.800.025 | 30:373 | terrorist attack | Fear sold as safety |
+| 100-23.1.12.800.007 | 12:15 |  | Fear sold as safety |
+| 100-23.1.17.800.008 | 17:11 | "Monetize fear and call it safety." | Fear sold as safety |
+| 100-23.1.17.800.009 | 17:103 | has rented the same mechanism | Impunity of the powerful, Institutions fail the people they serve |
+| 100-23.1.17.800.010 | 17:115 |  | Impunity of the powerful |
+| 100-23.1.17.800.011 | 17:127 | punishment wastes talent | Institutions fail the people they serve |
+| 100-23.1.17.800.012 | 17:139 | strong enough to protect them from chaos | Fear sold as safety |
+| 100-23.1.17.800.013 | 17:173 |  | Impunity of the powerful |
+| 100-23.1.17.800.014 | 17:231 |  | Power without oversight |
+| 100-23.1.17.800.015 | 17:283 | the cost carried by others | Impunity of the powerful |
+| 100-23.1.21.800.016 | 21:245 |  | Power without oversight |
+| 100-23.1.27.800.017 | 27:29 |  | Impunity of the powerful |
+| 100-23.1.27.800.018 | 27:45 |  | Impunity of the powerful |
+| 100-23.1.27.800.019 | 27:53 |  | Power and what it costs the body |
+| 100-23.1.30.800.020 | 30:159 | rebuilding, empire rolling | Impunity of the powerful |
+| 100-23.1.30.800.021 | 30:163 | "His hands will be clean." | Impunity of the powerful |
+| 100-23.1.30.800.022 | 30:253 | lawyers and a story | Impunity of the powerful |
+| 100-23.1.30.800.023 | 30:255 | "We can't touch him." | Impunity of the powerful |
+| 100-23.1.30.800.024 | 30:269 | walks free | Impunity of the powerful |
+| 100-23.1.30.800.025 | 30:369 | steadiness photographs well | Fear sold as safety |
+| 100-23.1.30.800.026 | 30:373 | terrorist attack | Fear sold as safety |
 
 ## 850 Holds point of view
 
@@ -563,7 +567,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-23.1.17.850.001 | 17:1 | lines 1 to 313 |  |
 | 100-23.1.27.850.002 | 27:1 | lines 1 to 55 |  |
-| 100-23.1.30.850.003 | 30:367 | lines 367 to 453 |  |
+| 100-23.1.30.850.003 | 30:367 | lines 367 to 455 |  |
 
 ## 860 Makes a joke
 

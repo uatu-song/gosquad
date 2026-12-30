@@ -27,8 +27,8 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | CHR-WHITFORD | 100-32 | Chief John Whitford |
 | FAERIS | 210-2 | FAERIS |
 | ITM-ACADEMY | 430-1 | The parkour school (the Academy) |
-| ITM-ACADEMY-TRAINING-DUMMY | 350-73 | The training dummy |
-| ITM-ACADEMY-WEIGHT-MACHINE | 350-74 | The weight machine |
+| ITM-ACADEMY-TRAINING-DUMMY | 350-74 | The training dummy |
+| ITM-ACADEMY-WEIGHT-MACHINE | 350-75 | The weight machine |
 | ITM-AHDIA-CADENS-SUIT | 220-5 | The Temporalist suit |
 | ITM-AHDIA-CLOTHES | 710-24 | Ahdia's clothes wear out from freezing |
 | ITM-AHDIA-DOMINO-MASK | 340-25 | The domino mask |
@@ -47,15 +47,15 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-CADENS-MEDICAL-SCANNER | 230-12 | CADENS medical scanner |
 | ITM-CADENS-PERSONNEL-FILES-ON-THE-TEAM | 330-28 | The CADENS personnel files |
 | ITM-CADENS-RESEARCH-LAB | 440-16 | The main research lab |
-| ITM-CADENS-STRIKE-MUNITION | 311-15 | The strike that drops Kain |
+| ITM-CADENS-STRIKE-MUNITION | 311-14 | The strike that drops Kain |
 | ITM-CADENS-TRANSPORT | 240-12 | CADENS transport |
 | ITM-CADENS-VULNERABILITIES-DOCUMENT | 330-16 | The VULNERABILITIES document |
 | ITM-CAMBODIAN-BATTLE-AXE | 320-2 | The battle axe from Cambodia |
 | ITM-CCPD-RAID-PAPERWORK | 330-10 | The raid paperwork |
 | ITM-CHAIR-ARMRESTS | 313-10 | The chair armrests |
 | ITM-CHOSEN-ONE-ARTIFACTS | 320-4 | The scrolls of the chosen one |
-| ITM-COFFEE-MUG | 350-43 | Ahdia's coffee mug |
-| ITM-COMMUNITY-CENTER-DONATION-JAR | 350-61 | The donation jar |
+| ITM-COFFEE-MUG | 350-44 | Ahdia's coffee mug |
+| ITM-COMMUNITY-CENTER-DONATION-JAR | 350-62 | The donation jar |
 | ITM-CONSTRUCTION-SITE-WRENCH | 313-6 | The wrench |
 | ITM-COPIED-DRIVES | 330-24 | Data drives |
 | ITM-CR-7 | 230-4 | CR-7 |
@@ -67,7 +67,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-FIRAS-ARMOR | 220-1 | Firas's black tactical body armor |
 | ITM-FIRAS-POLICE-SCANNER | 250-2 | Police scanner |
 | ITM-FIRAS-SEDAN | 240-15 | Firas's gray sedan with the dent |
-| ITM-FRAMED-PHOTO | 350-55 | The framed photo Ahdia breaks |
+| ITM-FRAMED-PHOTO | 350-56 | The framed photo Ahdia breaks |
 | ITM-GLOOM-GIRL-AUDIO-AMPLIFIER | 250-8 | Sound amplifier |
 | ITM-GLOOM-GIRL-GOPRO | 250-7 | GoPro headband camera |
 | ITM-GO-SQUAD-MASKS-AND-GEAR | 340-1 | Firas's ski mask |
@@ -91,48 +91,48 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-LEAH-BEAN-POST-NAME-TAG | 340-21 | Leah's name tag |
 | ITM-LEAH-CLUTCH-CAMERA | 250-27 | Pinhole camera in Leah's clutch |
 | ITM-LEAH-DERBY-HELMET | 340-22 | Leah's jammer helmet |
-| ITM-LEAH-PUNCHING-BAG | 350-44 | Leah's punching bag |
+| ITM-LEAH-PUNCHING-BAG | 350-45 | Leah's punching bag |
 | ITM-LEAH-RED-DRESS-AND-HEELS | 340-31 | Leah's red dress |
 | ITM-MINIVAN | 240-4 | The minivan |
 | ITM-NIGHT-KNIGHT-COMBAT-KNIFE | 312-1 | Night Knight's combat knife |
 | ITM-OFFICERS-HANDCUFFS | 360-9 | Police handcuffs |
-| ITM-OFFICERS-HANDGUNS | 311-7 | The two officers' pistols |
+| ITM-OFFICERS-HANDGUNS | 311-6 | The two officers' pistols |
 | ITM-PAINTING-IN-KAIN-OFFICE | 350-106 | The painting of the torn sky |
 | ITM-PARENTS-EXCAVATION-EQUIPMENT | 350-6 | The parents' excavation equipment |
 | ITM-PARKING-STRUCTURE-FOOTAGE | 330-14 | Kain's parking-structure footage |
-| ITM-PENTHOUSE-WALL-CLOCK | 350-50 | The wall clock that runs fast |
-| ITM-PHILIPS-SIDEARM | 311-14 | Philips's sidearm |
+| ITM-PENTHOUSE-WALL-CLOCK | 350-51 | The wall clock that runs fast |
+| ITM-PHILIPS-SIDEARM | 311-13 | Philips's sidearm |
 | ITM-PHOTO-IN-TESS-FATHER-PICTURE-FRAME | 330-22 | The photo in Whitford's frame |
 | ITM-POLICE-FLASHBANGS | 314-2 | Flashbang |
 | ITM-POLICE-HELICOPTER | 240-5 | Police helicopter |
-| ITM-POLICE-RIFLE | 311-12 | The folded rifle |
+| ITM-POLICE-RIFLE | 311-11 | The folded rifle |
 | ITM-QUICK-CHANGE-STASH-BAGS | 340-13 | The squad's stash duffels |
 | ITM-RESTRAINTS-ON-KAIN-AND-HIS-MEN | 360-6 | The ropes, zip ties and chains |
 | ITM-RFID-CLONER | 250-28 | RFID cloner |
 | ITM-RPG-LAUNCHER | 311-5 | Kain's rocket launcher |
 | ITM-RUTH-CADENS-TACTICAL-GEAR | 220-11 | Ruth's CADENS tactical gear |
-| ITM-RUTH-FRIDGE-PHOTOS | 350-58 | Photos of Ruth and Firas |
+| ITM-RUTH-FRIDGE-PHOTOS | 350-59 | Photos of Ruth and Firas |
 | ITM-RUTH-MEDICAL-KIT | 350-14 | Ruth's medical bag |
 | ITM-RUTH-NORTH-FACE-WINDBREAKER | 340-6 | Ruth's windbreaker |
 | ITM-RUTH-PHONE | 330-5 | Ruth's phone |
 | ITM-RUTH-RADIO | 250-3 | The squad's ham radios |
 | ITM-RUTH-TABLET | 330-6 | Ruth's tablet |
 | ITM-RYU-ASSESSMENT-FILE-ON-AHDIA | 330-12 | Ryu's assessment file on Ahdia |
-| ITM-SHIPPING-CONTAINER-STACKS | 350-25 | The stacked shipping containers at the docks |
+| ITM-SHIPPING-CONTAINER-STACKS | 350-26 | The stacked shipping containers at the docks |
 | ITM-SHIPPING-CRATE-PLANK | 313-3 | The broken crate plank |
 | ITM-SHOTGUN-FRAGMENTS | 350-16 | Fragments from Firas's wound |
 | ITM-SMOKE-GRENADES | 314-1 | Smoke grenades |
-| ITM-SWAT-TEAM-WEAPONS | 311-9 | SWAT semi-automatic weapons |
+| ITM-SWAT-TEAM-WEAPONS | 311-8 | SWAT semi-automatic weapons |
 | ITM-TAMOIS-HEART | 320-7 | The Heart of Tamois |
 | ITM-TAMOIS-HEARTS-IN-STORAGE | 320-9 | The three Hearts in storage |
 | ITM-TANK-HELMET | 220-8 | Tank armor |
 | ITM-TESS-LAPTOPS-AND-FEEDS | 250-26 | The three laptops on the milk crate |
 | ITM-TESS-PHONE | 330-20 | Tess's phone |
-| ITM-TESS-SERTRALINE-BOTTLE | 350-59 | Tess's Sertraline bottle |
-| ITM-TRIOMF-CRATE | 350-21 | The box that holds the Hyper Seed |
+| ITM-TESS-SERTRALINE-BOTTLE | 350-60 | Tess's Sertraline bottle |
+| ITM-TRIOMF-CRATE | 350-22 | The box that holds the Hyper Seed |
 | ITM-U-S-ARMY-TRUCK | 240-1 | The Army truck |
 | ITM-VICTOR-REBAR-STAFF | 313-7 | Crimson Sable's rebar staff |
-| ITM-VICTOR-WEDDING-PHOTO | 350-62 | Victor's scratched wedding photo |
+| ITM-VICTOR-WEDDING-PHOTO | 350-63 | Victor's scratched wedding photo |
 | ITM-WAREHOUSE-SCHEMATICS | 330-19 | The warehouse schematics |
 | ITM-WHITFORD-CLASSIFIED-FOLDER-ON-CADENS | 330-15 | The CLASSIFIED folder |
 | LOC-ACADEMY | 430-1 | The parkour school (the Academy) |
@@ -164,9 +164,9 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ORG-CARL-TUCKER-TONIGHT | 540-1 | Carl Tucker Tonight |
 | ORG-CCPD | 520-1 | Caledonia Police (CCPD) |
 | ORG-GO-SQUAD | 510-1 | The Go Squad |
-| ORG-KAIN-PAC | 530-4 | Kain's PAC |
+| ORG-KAIN-PAC | 530-3 | Kain's PAC |
 | ORG-ROLLER-DERBY | 510-3 | Caledonia Roller Derby team |
-| ORG-TRIOMF | 530-3 | TRIOMF |
+| ORG-TRIOMF | 530-2 | TRIOMF |
 | SEC-AHDIA-ALIVE | 720-8 | Ahdia is alive |
 | SEC-AHDIA-CAN-ALSO-ACCELERATE-TIME | 610-18 | Pushing time forward (speeding up) |
 | SEC-AHDIA-DYING | 710-27 | Eighteen months to live |
@@ -223,7 +223,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | SEC-TEAM-S-BREAK-WITH-RUTH | 710-55 | The team finds out Ruth lied |
 | SEC-TEAM-WENT-AFTER-KAIN-WITHOUT-POWERS | 710-40 | The squad fights without powers |
 | SEC-TEMPORALISTS | 730-4 | The Temporalist lineage |
-| SEC-TESS-IS-ON-ANTIDEPRESSANTS | 350-59 | Tess's Sertraline bottle |
+| SEC-TESS-IS-ON-ANTIDEPRESSANTS | 350-60 | Tess's Sertraline bottle |
 | SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST | 720-7 | Tess posts about the Go Squad |
 | SEC-TESS-S-TELEPORTATION-STILL-WORKS | 710-34 | Tess can't repeat the teleport |
 | SEC-TESS-USED-THE-CODENAMES-IN-HER-POSTS | 710-39 | The codenames are public |
@@ -276,7 +276,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | THR-IS-THE-SEED-DORMANT | 710-59 | The Seed has gone dormant |
 | THR-JERICHO-KIDNAPPING-AND-RESCUE | 710-46 | Rescue Dr. Jericho |
 | THR-KAIN-AND-WHITFORD-LEARN-OF-CADENS | 720-13 | Kain and Whitford learn of CADENS |
-| THR-KAIN-PAC-DONATION | 530-4 | Kain's PAC |
+| THR-KAIN-PAC-DONATION | 530-3 | Kain's PAC |
 | THR-KAIN-RISE-AND-PLANS | 710-30 | Kain collects artifacts |
 | THR-KAIN-TRAP-FOR-THE-GO-SQUAD | 710-36 | The trap at District 7 |
 | THR-MINIVAN-TRAFFIC-STOP | 710-12 | The minivan stop |

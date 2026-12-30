@@ -5,7 +5,7 @@ Story: lore and world history.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 1 |
-| 610 Used | 1 |
+| 610 Used | 2 |
 
 ## 200 Fact
 
@@ -18,3 +18,4 @@ Story: lore and world history.
 | Code | Line | What | With |
 |---|---|---|---|
 | 730-9.1.17.610.001 | 17:163 |  |  |
+| 730-9.1.21.610.002 | 21:267 | diamond heir |  |

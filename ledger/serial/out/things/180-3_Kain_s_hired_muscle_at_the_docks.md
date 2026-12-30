@@ -4,12 +4,12 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 12 |
-| 120 In this class | 31 |
+| 110 Named | 11 |
+| 120 In this class | 30 |
 
 ## 110 Named
 
-5:32, 5:36, 6:35, 7:7, 7:24, 7:50, 7:63, 7:64, 8:16, 8:28, 9:16, 13:133
+5:32, 5:36, 6:35, 7:7, 7:24, 7:50, 7:63, 7:64, 8:16, 8:28, 13:133
 
 ## 120 In this class
 
@@ -43,6 +43,5 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-3.1.08.120.026 | 8:16 |  | Kain's men at the docks |
 | 180-3.1.08.120.027 | 8:17 |  | Kain's men at the docks |
 | 180-3.1.08.120.028 | 8:28 |  |  |
-| 180-3.1.09.120.029 | 9:16 |  |  |
-| 180-3.1.13.120.030 | 13:87 |  | The warehouse guard with the handgun |
-| 180-3.1.13.120.031 | 13:133 |  |  |
+| 180-3.1.13.120.029 | 13:87 |  | The warehouse guard with the handgun |
+| 180-3.1.13.120.030 | 13:133 |  |  |

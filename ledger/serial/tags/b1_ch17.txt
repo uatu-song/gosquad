@@ -4,7 +4,7 @@
 5 kain,dinnertray use lamb; kain,rings wear dinner rings; kainoffice look forty floors up, rosemary and old leather; kain fact his companies bill the city; clock when evening, dinner at seven
 7 reed fact young, expensive, useful; reed act reports a military-grade signature; kainfootage fact electromagnetic anomaly; kain,reed bond
 9 kain know military-grade means resources; triomf fact writes the military catalog; kain,rings use
-11 kgrand fact diamonds, broke three strikes; kfather fact armored cars; kain,fearsell theme "Monetize fear and call it safety."; triomf fact taken public by Kain; kainwealth fact three generations; kain know someone funds the squad; strikers use; clock when three generations; kaincampaign use
+11 kgrand fact diamonds, broke three strikes; kfather fact armored cars; kain,fearsell theme "Monetize fear and call it safety."; triomf fact taken public by Kain; kainwealth fact three generations; kain know someone funds the squad; strikers use; clock when three generations
 13 whitford act arrives with a folder; whitford look worn face, uniform; kain,whitford bond appraises him like an asset; clock when half past eight; classfolder use; reed act leaves
 15 whitford,classfolder use; classfolder look CLASSIFIED faded to pink
 17 kain look laced fingers over a waistcoat; kain act won't touch it; kain,kainsuit wear
@@ -66,7 +66,7 @@
 135 kain,trap setup make Ruth choose between herself and her team; cadens use
 137 whitford act follows the logic
 139 kain,fearsell theme strong enough to protect them from chaos
-141 whitford act sees the campaign angle; kaincampaign use
+141 whitford act sees that Kain will sell it; fearsell theme
 143 kain feel certain
 145 kain,trap setup wants them overconfident; kainfootage use
 147 whitford act will coordinate tactical
@@ -171,7 +171,7 @@
 245 ahdiahelped use; artvault use
 251 credphone use
 271 kainhunt use
-281 kaincampaign use
+281 kain fact wants the Seed back; seed use what Kain wants; kainseed use
 # third pass: small props, places and real-world references
 11 diamonds use; armoredcars use
 13 intercom use; kaindesk use
@@ -208,7 +208,6 @@
 151 classfolder use collected; vulndoc use collected
 209 artifacts23 use
 249 kainoffice use
-281 kaincampaign use
 137 squad use the team
 139 squad use the team
 163 kainwealth use

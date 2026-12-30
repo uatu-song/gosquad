@@ -20,7 +20,7 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 
 ## 110 Named
 
-1:12, 1:13, 1:20, 4:59, 4:63, 7:61, 7:64, 7:67, 7:71, 8:5, 8:15, 9:17, 9:18, 9:29, 9:30, 12:101, 14a:53, 15:9, 15:29, 16:153, 16:157, 17:19, 17:59, 17:63, 17:67, 17:71, 17:107, 17:115, 17:123, 17:135, 17:233, 17:277, 19:193, 21:127, 21:129, 21:133, 22:145, 24:165, 26:195, 27:9, 27:29, 27:45, 30:53, 30:145, 30:167, 30:333
+1:12, 1:13, 1:20, 4:59, 4:63, 7:61, 7:64, 7:67, 7:71, 8:5, 8:15, 9:16, 9:17, 9:28, 9:29, 12:101, 14a:53, 15:9, 15:29, 16:153, 16:157, 17:19, 17:59, 17:63, 17:67, 17:71, 17:107, 17:115, 17:123, 17:135, 17:233, 17:277, 19:193, 21:127, 21:129, 21:133, 22:145, 24:165, 26:195, 27:9, 27:29, 27:45, 30:53, 30:145, 30:167, 30:333
 
 ## 200 Fact
 
@@ -32,10 +32,10 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 510-1.1.04.200.004 | 4:59 | organized from reliable traceurs, works in shifts |  |
 | 510-1.1.04.200.005 | 4:65 | mechanics and engineers |  |
 | 510-1.1.05.200.006 | 5:6 | avoids armed enemies |  |
-| 510-1.1.09.200.007 | 9:17 | always resisted tangling with police |  |
-| 510-1.1.09.200.008 | 9:18 | trained them in the dark to move as one | Firas Bacchus |
-| 510-1.1.09.200.009 | 9:28 | "normal people dressed in light black tactical gear" |  |
-| 510-1.1.09.200.010 | 9:30 | always race |  |
+| 510-1.1.09.200.007 | 9:16 | always resisted tangling with police |  |
+| 510-1.1.09.200.008 | 9:17 | trained them in the dark to move as one | Firas Bacchus |
+| 510-1.1.09.200.009 | 9:27 | "normal people dressed in light black tactical gear" |  |
+| 510-1.1.09.200.010 | 9:29 | always race |  |
 | 510-1.1.10.200.011 | 10:53 | rule: record police and stay out |  |
 | 510-1.1.15.200.012 | 15:11 | symbols |  |
 | 510-1.1.16.200.013 | 16:157 | trending locally, then regionally |  |
@@ -65,7 +65,7 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | Code | Line | What | With |
 |---|---|---|---|
 | 510-1.1.08.240.001 | 8:5 | think of loved ones |  |
-| 510-1.1.09.240.002 | 9:48 | silent |  |
+| 510-1.1.09.240.002 | 9:47 | silent |  |
 | 510-1.1.12.240.003 | 12:81 | tense silence |  |
 | 510-1.1.12.240.004 | 12:99 | first laugh of the morning |  |
 | 510-1.1.16.240.005 | 16:167 | laughing |  |
@@ -86,8 +86,8 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 510-1.1.01.300.001 | 1:20 | learned the codes | Radio jargon |
 | 510-1.1.07.300.002 | 7:61 |  | Hand to hand fighting |
 | 510-1.1.07.300.003 | 7:63 | coordinated in the smoke | Hand to hand fighting, Parkour and freerunning |
-| 510-1.1.09.300.004 | 9:28 | look like gliding across the rooftops | Parkour and freerunning |
-| 510-1.1.09.300.005 | 9:29 | near perfect recall of the cityscape | Parkour and freerunning |
+| 510-1.1.09.300.004 | 9:27 | look like gliding across the rooftops | Parkour and freerunning |
+| 510-1.1.09.300.005 | 9:28 | near perfect recall of the cityscape | Parkour and freerunning |
 | 510-1.1.18.300.006 | 18:71 | through the cordon on training | Stealth and disappearing, Squad formations |
 | 510-1.1.22.300.007 | 22:21 |  | Squad formations |
 | 510-1.1.22.300.008 | 22:23 | in the smoke | Hand to hand fighting |
@@ -103,8 +103,8 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 |---|---|---|---|
 | 510-1.1.07.320.001 | 7:63 | an amorphous freerunning track | Sprint or running line |
 | 510-1.1.08.320.002 | 8:5 | dove, each in a direction | Dive |
-| 510-1.1.09.320.003 | 9:28 | jumped, bounced, rolled and dove | Leap or jump |
-| 510-1.1.09.320.004 | 9:28 | rolled and dove | Roll (safety roll, dive roll) |
+| 510-1.1.09.320.003 | 9:27 | jumped, bounced, rolled and dove | Leap or jump |
+| 510-1.1.09.320.004 | 9:27 | rolled and dove | Roll (safety roll, dive roll) |
 | 510-1.1.18.320.005 | 18:71 | crossing gaps the flashlights | Sprint or running line |
 | 510-1.1.22.320.006 | 22:111 | They went through together | Dive |
 
@@ -127,7 +127,7 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 510-1.1.04.500.005 | 4:62 |  | Firas Bacchus |
 | 510-1.1.05.500.006 | 5:45 | worries for them | Firas Bacchus |
 | 510-1.1.05.500.007 | 5:46 | "You built a good team" | Firas Bacchus |
-| 510-1.1.09.500.008 | 9:17 | avoid tangling with police | Caledonia Police (CCPD) |
+| 510-1.1.09.500.008 | 9:16 | avoid tangling with police | Caledonia Police (CCPD) |
 | 510-1.1.12.500.009 | 12:37 | responsible for them | Firas Bacchus |
 | 510-1.1.12.500.010 | 12:49 | every eye finds her | Tess Whitford |
 | 510-1.1.12.500.011 | 12:91 | all knew | Ben Bukowski |
@@ -280,7 +280,7 @@ Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 | 510-1.1.04.800.006 | 4:58 |  | Ordinary people choosing to act |
 | 510-1.1.04.800.007 | 4:60 |  | Secrets and their cost |
 | 510-1.1.04.800.008 | 4:66 | mostly helping people | Ordinary people choosing to act |
-| 510-1.1.09.800.009 | 9:28 |  | Ordinary people choosing to act |
+| 510-1.1.09.800.009 | 9:27 |  | Ordinary people choosing to act |
 | 510-1.1.12.800.010 | 12:33 |  | Ordinary people choosing to act |
 | 510-1.1.12.800.011 | 12:65 | each worked it out alone and kept it | Secrets and their cost |
 | 510-1.1.15.800.012 | 15:9 |  | Ahdia Bacchus, Hope and what sustains it |

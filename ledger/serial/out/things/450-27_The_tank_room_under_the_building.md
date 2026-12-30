@@ -6,7 +6,7 @@ Places: Kain's sites. Named code in the ledgers: ITM-KAIN-CLONE-TANKS.
 |---|---|
 | 200 Fact | 1 |
 | 210 Looks | 2 |
-| 610 Used | 3 |
+| 610 Used | 4 |
 
 ## 200 Fact
 
@@ -28,3 +28,4 @@ Places: Kain's sites. Named code in the ledgers: ITM-KAIN-CLONE-TANKS.
 | 450-27.1.30.610.001 | 30:385 |  |  |
 | 450-27.1.30.610.002 | 30:451 |  |  |
 | 450-27.1.30.610.003 | 30:453 |  |  |
+| 450-27.1.30.610.004 | 30:455 |  |  |

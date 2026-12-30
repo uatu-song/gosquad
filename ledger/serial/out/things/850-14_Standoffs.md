@@ -12,7 +12,7 @@ Craft: action scenes.
 |---|---|---|---|
 | 850-14.1.06.650.001 | 6:41 | The guard catches Ruth and Ahdia, lines 41 to 43 | The warehouse guard with the handgun |
 | 850-14.1.07.650.002 | 7:39 | Kain and the lead pipe, lines 39 to 52 | Ruth Carter, Ahdia Bacchus, Kain's men at the docks, Harding Kain, Kain's man who hands him the pipe |
-| 850-14.1.09.650.003 | 9:59 | The minivan traffic stop, lines 59 to 81 | Tess Whitford, Leah Turner, Ruth Carter, Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop, The minivan driver |
+| 850-14.1.09.650.003 | 9:58 | The minivan traffic stop, lines 58 to 80 | Tess Whitford, Leah Turner, Ruth Carter, Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop, The minivan driver |
 | 850-14.1.21.650.004 | 21:287 | Twelve guards at the office doors, line 287 | Kain's mansion guards, The guard at the balcony window |
 | 850-14.1.22.650.005 | 22:167 | Kain walks out through his own wall, lines 167 to 171 | Tess Whitford, Harding Kain |
 | 850-14.1.23.650.006 | 23:197 | The alarm for Main Street; the squad goes without clearance, lines 197 to 237 | Victor Hernandez, The technician who reports to Bourn, CADENS gallery console staff, The three people lost on Main Street, Harding Kain, Ben Bukowski, Colonel Bentley Mack, Ruth Carter, The technician who warns about the suits, Tess Whitford, Director Harriet Bourn |

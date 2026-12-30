@@ -23,9 +23,9 @@ Themes. Named code in the ledgers: THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE.
 | 810-2.1.05.800.004 | 5:49 | laughed out the door | Ruth Carter |
 | 810-2.1.09.800.005 | 9:11 | gestapo tactics | Caledonia Police (CCPD) |
 | 810-2.1.09.800.006 | 9:13 | drug flooding, shooting first, protection money | Caledonia Police (CCPD) |
-| 810-2.1.09.800.007 | 9:17 |  | Caledonia Police (CCPD) |
-| 810-2.1.09.800.008 | 9:79 | obstruction | Driver-side officer at the minivan stop |
-| 810-2.1.09.800.009 | 9:81 |  | Caledonia Police (CCPD) |
+| 810-2.1.09.800.007 | 9:16 |  | Caledonia Police (CCPD) |
+| 810-2.1.09.800.008 | 9:78 | obstruction | Driver-side officer at the minivan stop |
+| 810-2.1.09.800.009 | 9:80 |  | Caledonia Police (CCPD) |
 | 810-2.1.10.800.010 | 10:15 |  | Caledonia Police (CCPD) |
 | 810-2.1.10.800.011 | 10:18 |  | Caledonia Police (CCPD) |
 | 810-2.1.10.800.012 | 10:20 |  | Caledonia Police (CCPD) |

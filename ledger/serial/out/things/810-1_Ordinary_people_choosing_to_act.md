@@ -27,7 +27,7 @@ Themes. Named code in the ledgers: THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT.
 | 810-1.1.04.800.007 | 4:63 | patrol as an outlet | Ben Bukowski, Tess Whitford, Leah Turner |
 | 810-1.1.04.800.008 | 4:66 | mostly helping people | The Go Squad |
 | 810-1.1.05.800.009 | 5:62 | denies it makes a difference | Ahdia Bacchus |
-| 810-1.1.09.800.010 | 9:28 |  | The Go Squad |
+| 810-1.1.09.800.010 | 9:27 |  | The Go Squad |
 | 810-1.1.10.800.011 | 10:21 | breaks the order | Tess Whitford |
 | 810-1.1.10.800.012 | 10:23 | goes in | Leah Turner |
 | 810-1.1.10.800.013 | 10:53 | "But a child was being arrested." | Tess Whitford |

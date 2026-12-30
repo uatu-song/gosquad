@@ -28,7 +28,7 @@ Craft: humor.
 | 820-6.1.04.650.016 | 4:38 | Sounded familiar | The narration, as a joke teller |
 | 820-6.1.04.650.017 | 4:52 | So corny! But I like corny | Ruth Carter |
 | 820-6.1.04.650.018 | 4:53 | I didn’t hold it against him | Ruth Carter |
-| 820-6.1.09.650.019 | 9:51 | whatever meds she’s on myself | Ruth Carter |
+| 820-6.1.09.650.019 | 9:50 | whatever meds she’s on myself | Ruth Carter |
 | 820-6.1.11.650.020 | 11:13 | some crazy woman | The narration, as a joke teller |
 | 820-6.1.12.650.021 | 12:33 | dressed like urban ninjas | Victor Hernandez |
 | 820-6.1.12.650.022 | 12:93 | That obvious, huh | Ben Bukowski |

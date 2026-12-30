@@ -14,7 +14,7 @@ Abilities: parkour and freerunning moves.
 | 630-7.1.05.650.002 | 5:24 | hopped on the back | Firas Bacchus |
 | 630-7.1.06.650.003 | 6:17 | leaping from the top of a stack | Ruth Carter |
 | 630-7.1.06.650.004 | 6:28 | cleared the gap by a good foot | Ahdia Bacchus |
-| 630-7.1.09.650.005 | 9:28 | jumped, bounced, rolled and dove | The Go Squad |
+| 630-7.1.09.650.005 | 9:27 | jumped, bounced, rolled and dove | The Go Squad |
 | 630-7.1.10.650.006 | 10:34 | flitted from rooftop to rooftop | Ruth Carter |
 | 630-7.1.10.650.007 | 10:48 | prepared to leap off the train | Victor Hernandez |
 | 630-7.1.11.650.008 | 11:9 | pushed herself up and over | Leah Turner |

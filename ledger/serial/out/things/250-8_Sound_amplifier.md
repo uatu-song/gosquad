@@ -10,5 +10,5 @@ Tech: surveillance and communications. Named code in the ledgers: ITM-GLOOM-GIRL
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 250-8.1.09.610.001 | 9:68 |  | Tess Whitford |
-| 250-8.1.09.610.002 | 9:69 |  |  |
+| 250-8.1.09.610.001 | 9:67 |  | Tess Whitford |
+| 250-8.1.09.610.002 | 9:68 |  |  |

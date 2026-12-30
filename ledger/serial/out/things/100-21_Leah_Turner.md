@@ -31,7 +31,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-21.1.07.100.001 | 7:56 | lines 56 to 71 |  |
 | 100-21.1.08.100.002 | 8:5 | lines 5 to 40 |  |
-| 100-21.1.09.100.003 | 9:20 | lines 20 to 81 |  |
+| 100-21.1.09.100.003 | 9:19 | lines 19 to 80 |  |
 | 100-21.1.10.100.004 | 10:8 | lines 8 to 39 |  |
 | 100-21.1.11.100.005 | 11:5 | lines 5 to 52 |  |
 | 100-21.1.12.100.006 | 12:1 | lines 1 to 187 |  |
@@ -57,7 +57,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 ## 110 Named
 
-4:61, 4:63, 7:61, 7:66, 8:19, 8:29, 8:38, 9:21, 9:23, 9:30, 9:31, 9:33, 9:37, 9:39, 9:41, 9:42, 9:46, 9:50, 9:51, 9:52, 9:54, 9:58, 9:61, 9:65, 9:69, 10:23, 10:24, 10:25, 10:27, 10:30, 10:32, 10:33, 10:35, 10:36, 10:39, 10:40, 10:46, 11:6, 11:7, 11:10, 11:11, 11:14, 11:17, 11:24, 11:30, 11:33, 11:41, 11:43, 11:50, 11:51, 12:21, 12:35, 12:61, 12:63, 12:67, 12:85, 12:87, 12:107, 12:173, 14b:111, 16:47, 16:49, 16:53, 18:9, 18:15, 18:23, 18:29, 18:67, 18:81, 18:103, 18:111, 19:61, 20:233, 21:11, 21:25, 21:33, 21:47, 21:57, 21:71, 21:81, 21:97, 21:101, 21:115, 21:123, 21:129, 21:135, 21:139, 21:147, 21:195, 21:207, 21:213, 21:219, 21:237, 21:243, 21:249, 21:267, 21:281, 22:7, 22:19, 22:21, 22:27, 22:47, 22:49, 22:51, 22:63, 22:65, 22:69, 22:73, 22:93, 22:107, 22:131, 22:155, 22:175, 23:1, 23:11, 23:43, 23:85, 23:141, 23:145, 23:181, 23:211, 24:163, 24:165, 25:11, 25:83, 25:95, 26:29, 27:11, 28:5, 28:21, 28:27, 28:39, 28:53, 28:55, 28:57, 28:71, 29:23, 29:43, 29:145, 30:133, 30:169, 30:175, 30:177, 30:295, 30:305, 30:317, 30:325
+4:61, 4:63, 7:61, 7:66, 8:19, 8:29, 8:38, 9:20, 9:22, 9:29, 9:30, 9:32, 9:36, 9:38, 9:40, 9:41, 9:45, 9:49, 9:50, 9:51, 9:53, 9:57, 9:60, 9:64, 9:68, 10:23, 10:24, 10:25, 10:27, 10:30, 10:32, 10:33, 10:35, 10:36, 10:39, 10:40, 10:46, 11:6, 11:7, 11:10, 11:11, 11:14, 11:17, 11:24, 11:30, 11:33, 11:41, 11:43, 11:50, 11:51, 12:21, 12:35, 12:61, 12:63, 12:67, 12:85, 12:87, 12:107, 12:173, 14b:111, 16:47, 16:49, 16:53, 18:9, 18:15, 18:23, 18:29, 18:67, 18:81, 18:103, 18:111, 19:61, 20:233, 21:11, 21:25, 21:33, 21:47, 21:57, 21:71, 21:81, 21:97, 21:101, 21:115, 21:123, 21:129, 21:135, 21:139, 21:147, 21:195, 21:207, 21:213, 21:219, 21:237, 21:243, 21:249, 21:267, 21:281, 22:7, 22:19, 22:21, 22:27, 22:47, 22:49, 22:51, 22:63, 22:65, 22:69, 22:73, 22:93, 22:107, 22:131, 22:155, 22:175, 23:1, 23:11, 23:43, 23:85, 23:141, 23:145, 23:181, 23:211, 24:163, 24:165, 25:11, 25:83, 25:95, 26:29, 27:11, 28:5, 28:21, 28:27, 28:39, 28:53, 28:55, 28:57, 28:71, 29:23, 29:43, 29:145, 30:133, 30:169, 30:175, 30:177, 30:295, 30:305, 30:317, 30:325
 
 ## 200 Fact
 
@@ -65,7 +65,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-21.1.04.200.001 | 4:61 | codenames | Ben Bukowski, Tess Whitford, Victor Hernandez |
 | 100-21.1.04.200.002 | 4:63 | anger issues |  |
-| 100-21.1.09.200.003 | 9:52 | deals with things head-on |  |
+| 100-21.1.09.200.003 | 9:51 | deals with things head-on |  |
 | 100-21.1.11.200.004 | 11:6 | faster than Gloom Girl, team-first |  |
 | 100-21.1.11.200.005 | 11:20 | knows grenade timing |  |
 | 100-21.1.12.200.006 | 12:87 | Leah Turner, barista at the Bean Post, roller derby jammer |  |
@@ -93,7 +93,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-21.1.09.220.001 | 9:21 | black Lycra ski mask folded up |  |
+| 100-21.1.09.220.001 | 9:20 | black Lycra ski mask folded up |  |
 | 100-21.1.10.220.002 | 10:23 |  | The squad's masks |
 | 100-21.1.21.220.003 | 21:57 |  | Leah's red dress |
 | 100-21.1.21.220.004 | 21:71 |  | Leah's red dress |
@@ -127,11 +127,11 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-21.1.08.240.001 | 8:19 | bewildered |  |
-| 100-21.1.09.240.002 | 9:21 | annoyed |  |
-| 100-21.1.09.240.003 | 9:23 | impatient |  |
-| 100-21.1.09.240.004 | 9:41 | avoid her eyes | Tess Whitford |
-| 100-21.1.09.240.005 | 9:58 | as bewildered as Ruth |  |
-| 100-21.1.09.240.006 | 9:61 | jokes |  |
+| 100-21.1.09.240.002 | 9:20 | annoyed |  |
+| 100-21.1.09.240.003 | 9:22 | impatient |  |
+| 100-21.1.09.240.004 | 9:40 | avoid her eyes | Tess Whitford |
+| 100-21.1.09.240.005 | 9:57 | as bewildered as Ruth |  |
+| 100-21.1.09.240.006 | 9:60 | jokes |  |
 | 100-21.1.11.240.007 | 11:6 | partly relieved |  |
 | 100-21.1.11.240.008 | 11:12 | cornered |  |
 | 100-21.1.11.240.009 | 11:13 | imagines arrest |  |
@@ -175,7 +175,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-21.1.07.300.001 | 7:61 | kicks, batons, takedowns | Victor Hernandez, Hand to hand fighting, The squad's batons |
 | 100-21.1.07.300.002 | 7:66 | smashes their heads together | Hand to hand fighting |
-| 100-21.1.09.300.003 | 9:30 |  | Ruth Carter, Tess Whitford, Parkour and freerunning |
+| 100-21.1.09.300.003 | 9:29 |  | Ruth Carter, Tess Whitford, Parkour and freerunning |
 | 100-21.1.10.300.004 | 10:23 | drops down the building face | Parkour and freerunning |
 | 100-21.1.10.300.005 | 10:25 | flying double sidekick | Hand to hand fighting |
 | 100-21.1.10.300.006 | 10:32 | "Divide and conquer?" | Tactics and planning |
@@ -211,7 +211,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-21.1.09.320.001 | 9:30 | the unspoken race | Sprint or running line |
+| 100-21.1.09.320.001 | 9:29 | the unspoken race | Sprint or running line |
 | 100-21.1.10.320.002 | 10:23 | dropped down the face of the building | Drop |
 | 100-21.1.10.320.003 | 10:23 | immediately did a safety roll off the edge | Roll (safety roll, dive roll) |
 | 100-21.1.10.320.004 | 10:23 | grasping the platform to hang down | Hang |
@@ -277,20 +277,20 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-21.1.08.400.002 | 8:19 | Wha . . . |  |
 | 100-21.1.08.400.003 | 8:29 | She was right next to the crate, |  |
 | 100-21.1.08.400.004 | 8:38 | Gale, |  |
-| 100-21.1.09.400.005 | 9:21 | Gale? |  |
-| 100-21.1.09.400.006 | 9:23 | I said, I don't think we're going to catch any fish here. Night Knight |  |
-| 100-21.1.09.400.007 | 9:31 | You alright, Gale? |  |
-| 100-21.1.09.400.008 | 9:33 | You know you don't have to do this right? |  |
-| 100-21.1.09.400.009 | 9:37 | Yeah, obviously, |  |
-| 100-21.1.09.400.010 | 9:39 | You've been in la-la land all night and were sloppy in a lot of the pa |  |
-| 100-21.1.09.400.011 | 9:42 | Right, |  |
-| 100-21.1.09.400.012 | 9:46 | Yeah, kid. We're here for you. We're all messed up about it. |  |
-| 100-21.1.09.400.013 | 9:50 | Gloomy . . . |  |
-| 100-21.1.09.400.014 | 9:52 | Yeah, but what good is that going to do you? You know Glooms just avoi |  |
-| 100-21.1.09.400.015 | 9:54 | Firas's sister? |  |
-| 100-21.1.09.400.016 | 9:56 | You did say the round went through the crate. Maybe it slowed the bull |  |
-| 100-21.1.09.400.017 | 9:61 | You think the soccer moms are at it again? |  |
-| 100-21.1.09.400.018 | 9:65 | They both unclipped their holsters, |  |
+| 100-21.1.09.400.005 | 9:20 | Gale? |  |
+| 100-21.1.09.400.006 | 9:22 | I said, I don't think we're going to catch any fish here. Night Knight |  |
+| 100-21.1.09.400.007 | 9:30 | You alright, Gale? |  |
+| 100-21.1.09.400.008 | 9:32 | You know you don't have to do this right? |  |
+| 100-21.1.09.400.009 | 9:36 | Yeah, obviously, |  |
+| 100-21.1.09.400.010 | 9:38 | You've been in la-la land all night and were sloppy in a lot of the pa |  |
+| 100-21.1.09.400.011 | 9:41 | Right, |  |
+| 100-21.1.09.400.012 | 9:45 | Yeah, kid. We're here for you. We're all messed up about it. |  |
+| 100-21.1.09.400.013 | 9:49 | Gloomy . . . |  |
+| 100-21.1.09.400.014 | 9:51 | Yeah, but what good is that going to do you? You know Glooms just avoi |  |
+| 100-21.1.09.400.015 | 9:53 | Firas's sister? |  |
+| 100-21.1.09.400.016 | 9:55 | You did say the round went through the crate. Maybe it slowed the bull |  |
+| 100-21.1.09.400.017 | 9:60 | You think the soccer moms are at it again? |  |
+| 100-21.1.09.400.018 | 9:64 | They both unclipped their holsters, |  |
 | 100-21.1.10.400.019 | 10:23 | Damn it. I'm going in, |  |
 | 100-21.1.10.400.020 | 10:32 | Divide and conquer? |  |
 | 100-21.1.10.400.021 | 10:35 | Nightingale, Nightingale! The helo turned west and is on Gloom Girl's  |  |
@@ -345,7 +345,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-21.1.21.400.070 | 21:223 | What a view you must have. |  |
 | 100-21.1.21.400.071 | 21:243 | I did, |  |
 | 100-21.1.21.400.072 | 21:249 | Sorry about this. |  |
-| 100-21.1.21.400.073 | 21:267 | TRIOMF executive, presidential candidate, corrupt billionaire experime |  |
+| 100-21.1.21.400.073 | 21:267 | TRIOMF executive, diamond heir, corrupt billionaire experimenting with |  |
 | 100-21.1.21.400.074 | 21:281 | He called security. |  |
 | 100-21.1.22.400.075 | 22:67 | Gale? |  |
 | 100-21.1.22.400.076 | 22:73 | Little help? |  |
@@ -373,12 +373,12 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-21.1.08.500.001 | 8:38 | firm with her | Ruth Carter |
-| 100-21.1.09.500.002 | 9:31 | checks on her | Ruth Carter |
-| 100-21.1.09.500.003 | 9:33 | offers her an out | Ruth Carter |
-| 100-21.1.09.500.004 | 9:37 | presses | Ruth Carter |
-| 100-21.1.09.500.005 | 9:46 | comforts her | Tess Whitford |
-| 100-21.1.09.500.006 | 9:50 | protective; scolds her | Tess Whitford, Ruth Carter |
-| 100-21.1.09.500.007 | 9:52 | backs her | Ruth Carter |
+| 100-21.1.09.500.002 | 9:30 | checks on her | Ruth Carter |
+| 100-21.1.09.500.003 | 9:32 | offers her an out | Ruth Carter |
+| 100-21.1.09.500.004 | 9:36 | presses | Ruth Carter |
+| 100-21.1.09.500.005 | 9:45 | comforts her | Tess Whitford |
+| 100-21.1.09.500.006 | 9:49 | protective; scolds her | Tess Whitford, Ruth Carter |
+| 100-21.1.09.500.007 | 9:51 | backs her | Ruth Carter |
 | 100-21.1.10.500.008 | 10:27 | helps her up | The minivan driver |
 | 100-21.1.10.500.009 | 10:46 |  | Victor Hernandez |
 | 100-21.1.11.500.010 | 11:7 | had thought it paranoid | Firas Bacchus |
@@ -432,13 +432,13 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 |---|---|---|---|
 | 100-21.1.07.600.001 | 7:56 | arrive | Tess Whitford, Victor Hernandez |
 | 100-21.1.08.600.002 | 8:29 | last saw Ahdia by the crate |  |
-| 100-21.1.09.600.003 | 9:20 | snaps her fingers at Ruth |  |
-| 100-21.1.09.600.004 | 9:23 | reports police activity |  |
-| 100-21.1.09.600.005 | 9:30 | wins the race |  |
-| 100-21.1.09.600.006 | 9:39 | lists her sloppy passes |  |
-| 100-21.1.09.600.007 | 9:42 | names it reluctantly |  |
-| 100-21.1.09.600.008 | 9:56 | offers an explanation |  |
-| 100-21.1.09.600.009 | 9:69 | listen in | Ruth Carter |
+| 100-21.1.09.600.003 | 9:19 | snaps her fingers at Ruth |  |
+| 100-21.1.09.600.004 | 9:22 | reports police activity |  |
+| 100-21.1.09.600.005 | 9:29 | wins the race |  |
+| 100-21.1.09.600.006 | 9:38 | lists her sloppy passes |  |
+| 100-21.1.09.600.007 | 9:41 | names it reluctantly |  |
+| 100-21.1.09.600.008 | 9:55 | offers an explanation |  |
+| 100-21.1.09.600.009 | 9:68 | listen in | Ruth Carter |
 | 100-21.1.10.600.010 | 10:30 | run | Tess Whitford |
 | 100-21.1.10.600.011 | 10:33 | split up | Tess Whitford |
 | 100-21.1.10.600.012 | 10:39 | dogs chase her | Police dogs |
@@ -520,7 +520,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-21.1.09.620.001 | 9:54 | Ahdia is Firas's sister |  |
+| 100-21.1.09.620.001 | 9:53 | Ahdia is Firas's sister |  |
 | 100-21.1.11.620.002 | 11:25 | it's Crimson |  |
 | 100-21.1.12.620.003 | 12:63 | from the news |  |
 | 100-21.1.18.620.004 | 18:81 | the powers are gone |  |
@@ -531,7 +531,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-21.1.09.630.001 | 9:51 | Ruth calls her "Lea" | The Go Squad's identities are secret |
+| 100-21.1.09.630.001 | 9:50 | Ruth calls her "Lea" | The Go Squad's identities are secret |
 
 ## 640 Payoff
 
@@ -544,7 +544,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-21.1.04.800.001 | 4:63 | patrol as an outlet | Ben Bukowski, Tess Whitford, Ordinary people choosing to act |
-| 100-21.1.09.800.002 | 9:41 |  | Tess Whitford, Avoidance vs action |
+| 100-21.1.09.800.002 | 9:40 |  | Tess Whitford, Avoidance vs action |
 | 100-21.1.10.800.003 | 10:23 | goes in | Ordinary people choosing to act |
 | 100-21.1.10.800.004 | 10:31 |  | Tess Whitford, Surveillance and being watched |
 | 100-21.1.21.800.005 | 21:73 |  | Worthy vs useful |
@@ -555,7 +555,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-21.1.09.850.001 | 9:58 | line 58 |  |
+| 100-21.1.09.850.001 | 9:57 | line 57 |  |
 | 100-21.1.10.850.002 | 10:23 | line 23 |  |
 | 100-21.1.11.850.003 | 11:5 | lines 5 to 31 |  |
 
@@ -563,11 +563,11 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-21.1.09.860.001 | 9:21 | Are you with us | Banter and teasing |
-| 100-21.1.09.860.002 | 9:39 | in la-la land all night | Banter and teasing |
-| 100-21.1.09.860.003 | 9:52 | clip your wings and keep you grounded | Gallows humor |
-| 100-21.1.09.860.004 | 9:52 | cozy with a straitjacket | Gallows humor |
-| 100-21.1.09.860.005 | 9:61 | soccer moms are at it again | Sarcasm |
+| 100-21.1.09.860.001 | 9:20 | Are you with us | Banter and teasing |
+| 100-21.1.09.860.002 | 9:38 | in la-la land all night | Banter and teasing |
+| 100-21.1.09.860.003 | 9:51 | clip your wings and keep you grounded | Gallows humor |
+| 100-21.1.09.860.004 | 9:51 | cozy with a straitjacket | Gallows humor |
+| 100-21.1.09.860.005 | 9:60 | soccer moms are at it again | Sarcasm |
 | 100-21.1.10.860.006 | 10:32 | Divide and conquer | Comic irony |
 | 100-21.1.11.860.007 | 11:8 | For little old me | Sarcasm |
 | 100-21.1.11.860.008 | 11:35 | I’ll show it to you later | Banter and teasing, Crude |
@@ -592,7 +592,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-21.1.21.860.027 | 21:205 | That’s porn | Crude |
 | 100-21.1.21.860.028 | 21:207 | It’s . . . magnificent | Sarcasm |
 | 100-21.1.21.860.029 | 21:249 | Sorry about this | Comic understatement |
-| 100-21.1.21.860.030 | 21:267 | TRIOMF executive, presidential candidate | Sarcasm |
+| 100-21.1.21.860.030 | 21:267 | TRIOMF executive, diamond heir | Sarcasm |
 | 100-21.1.22.860.031 | 22:73 | Little help | Comic understatement |
 | 100-21.1.23.860.032 | 23:181 | I could get used to this | Banter and teasing |
 | 100-21.1.25.860.033 | 25:11 | We’re dead, right | Gallows humor |

@@ -31,11 +31,11 @@ Themes. Named code in the ledgers: THM-AVOIDANCE-VS-ACTION.
 | 810-6.1.05.800.010 | 5:71 |  | Ahdia Bacchus |
 | 810-6.1.05.800.011 | 5:79 | goes to see for herself | Ahdia Bacchus |
 | 810-6.1.06.800.012 | 6:27 | goes before her nerves stop her | Ahdia Bacchus |
-| 810-6.1.09.800.013 | 9:41 |  | Leah Turner, Tess Whitford |
-| 810-6.1.09.800.014 | 9:44 | "I can't think about it" | Tess Whitford |
-| 810-6.1.09.800.015 | 9:47 | "we all just wanted to accept it" | Ruth Carter |
-| 810-6.1.09.800.016 | 9:49 |  | Tess Whitford |
-| 810-6.1.09.800.017 | 9:52 | avoids dealing with things head-on | Tess Whitford |
+| 810-6.1.09.800.013 | 9:40 |  | Leah Turner, Tess Whitford |
+| 810-6.1.09.800.014 | 9:43 | "I can't think about it" | Tess Whitford |
+| 810-6.1.09.800.015 | 9:46 | "we all just wanted to accept it" | Ruth Carter |
+| 810-6.1.09.800.016 | 9:48 |  | Tess Whitford |
+| 810-6.1.09.800.017 | 9:51 | avoids dealing with things head-on | Tess Whitford |
 | 810-6.1.12.800.018 | 12:27 |  | Firas Bacchus |
 | 810-6.1.12.800.019 | 12:127 | "He outran it." | Firas Bacchus |
 | 810-6.1.12.800.020 | 12:129 |  | Ahdia Bacchus |

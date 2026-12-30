@@ -12,13 +12,13 @@ Story: setups and payoffs. Named code in the ledgers: THR-MINIVAN-TRAFFIC-STOP.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-12.1.09.600.001 | 9:60 | the stop begins |  |
+| 710-12.1.09.600.001 | 9:59 | the stop begins |  |
 
 ## 630 Setup
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-12.1.09.630.001 | 9:60 |  |  |
+| 710-12.1.09.630.001 | 9:59 |  |  |
 
 ## 640 Payoff
 

@@ -29,7 +29,7 @@ Craft: literary devices.
 | 830-13.1.06.650.017 | 6:8 | in single bounds |  |
 | 830-13.1.07.650.018 | 7:54 | No better place than here |  |
 | 830-13.1.07.650.019 | 7:56 | No better time than now |  |
-| 830-13.1.09.650.020 | 9:23 | catch any fish |  |
+| 830-13.1.09.650.020 | 9:22 | catch any fish |  |
 | 830-13.1.11.650.021 | 11:41 | they’d go down fighting |  |
 | 830-13.1.12.650.022 | 12:57 | The singles |  |
 | 830-13.1.12.650.023 | 12:95 | We trust you, Tess |  |

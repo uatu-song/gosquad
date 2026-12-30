@@ -37,7 +37,7 @@ Craft: humor.
 | 820-15.1.07.650.025 | 7:44 | where the party was | Ruth Carter |
 | 820-15.1.07.650.026 | 7:48 | your stance on women’s issues | Ruth Carter |
 | 820-15.1.07.650.027 | 7:48 | that particular demographic | Ruth Carter |
-| 820-15.1.09.650.028 | 9:61 | soccer moms are at it again | Leah Turner |
+| 820-15.1.09.650.028 | 9:60 | soccer moms are at it again | Leah Turner |
 | 820-15.1.11.650.029 | 11:8 | For little old me | Leah Turner |
 | 820-15.1.13.650.030 | 13:13 | Something to look forward to | The narration, as a joke teller |
 | 820-15.1.13.650.031 | 13:45 | you kidnapped me with physics | Ahdia Bacchus |
@@ -62,7 +62,7 @@ Craft: humor.
 | 820-15.1.21.650.050 | 21:43 | tight dress and smile | Leah Turner |
 | 820-15.1.21.650.051 | 21:97 | We done objectifying me | Leah Turner |
 | 820-15.1.21.650.052 | 21:207 | It’s . . . magnificent | Leah Turner |
-| 820-15.1.21.650.053 | 21:267 | TRIOMF executive, presidential candidate | Leah Turner |
+| 820-15.1.21.650.053 | 21:267 | TRIOMF executive, diamond heir | Leah Turner |
 | 820-15.1.22.650.054 | 22:177 | cops who work for him | Tess Whitford |
 | 820-15.1.23.650.055 | 23:69 | Enthusiastically | Ruth Carter |
 | 820-15.1.23.650.056 | 23:197 | Hell of a sales pitch | Victor Hernandez |

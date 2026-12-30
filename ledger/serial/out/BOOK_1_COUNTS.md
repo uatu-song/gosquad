@@ -1,6 +1,6 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 22391. Things: 1100.
+Chapters coded: 31 of 31 (all). Rows: 22373. Things: 1098.
 
 ## By chapter
 
@@ -14,16 +14,16 @@ Chapters coded: 31 of 31 (all). Rows: 22391. Things: 1100.
 | 6 | 39 | 39 | 0 | 239 | 147 |
 | 7 | 67 | 67 | 0 | 346 | 226 |
 | 8 | 36 | 36 | 0 | 159 | 42 |
-| 9 | 77 | 76 | 0 | 459 | 155 |
+| 9 | 76 | 75 | 0 | 447 | 145 |
 | 10 | 57 | 57 | 0 | 360 | 161 |
 | 11 | 48 | 48 | 0 | 310 | 203 |
-| 12 | 93 | 93 | 0 | 557 | 192 |
+| 12 | 93 | 93 | 0 | 559 | 192 |
 | 13 | 123 | 123 | 0 | 636 | 289 |
 | 14a | 62 | 62 | 0 | 319 | 244 |
 | 14b | 118 | 118 | 0 | 743 | 284 |
 | 15 | 166 | 166 | 0 | 793 | 292 |
 | 16 | 74 | 74 | 0 | 510 | 223 |
-| 17 | 153 | 153 | 0 | 760 | 175 |
+| 17 | 153 | 153 | 0 | 762 | 175 |
 | 18 | 84 | 84 | 0 | 475 | 156 |
 | 19 | 100 | 100 | 0 | 519 | 156 |
 | 20 | 145 | 145 | 0 | 664 | 142 |
@@ -36,7 +36,7 @@ Chapters coded: 31 of 31 (all). Rows: 22391. Things: 1100.
 | 27 | 28 | 28 | 0 | 216 | 128 |
 | 28 | 85 | 85 | 0 | 347 | 103 |
 | 29 | 98 | 98 | 0 | 323 | 95 |
-| 30 | 222 | 222 | 0 | 1075 | 308 |
+| 30 | 223 | 223 | 0 | 1083 | 309 |
 
 ## Whose point of view, by chapter
 
@@ -52,7 +52,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 6 | Ahdia Bacchus 36, Ruth Carter 3 |
 | 7 | Ahdia Bacchus 37, Ruth Carter 30 |
 | 8 | Ruth Carter 36 |
-| 9 | Ruth Carter 63, the narrator 12, Firas Bacchus 1, Leah Turner 1 |
+| 9 | Ruth Carter 63, the narrator 11, Firas Bacchus 1, Leah Turner 1 |
 | 10 | Ruth Carter 39, Tess Whitford 15, the narrator 2, Leah Turner 1 |
 | 11 | Leah Turner 27, Victor Hernandez 15, the narrator 6 |
 | 12 | Firas Bacchus 83, Ahdia Bacchus 10 |
@@ -74,8 +74,8 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 27 | Harding Kain 28 |
 | 28 | Ahdia Bacchus 85 |
 | 29 | Ahdia Bacchus 98 |
-| 30 | Ahdia Bacchus 63, Ruth Carter 52, Harding Kain 44, Dr. Ryu Matsuda 43, the narrator 20 |
-| **Book 1** | Ahdia Bacchus 1244, Ruth Carter 699, Tess Whitford 250, Harding Kain 225, Firas Bacchus 164, the narrator 139, Dr. Ryu Matsuda 43, Leah Turner 29, Faraz Bacchus 19, Victor Hernandez 15, Naima Bacchus 13, The mugged woman 2 |
+| 30 | Ahdia Bacchus 63, Ruth Carter 52, Harding Kain 45, Dr. Ryu Matsuda 43, the narrator 20 |
+| **Book 1** | Ahdia Bacchus 1244, Ruth Carter 699, Tess Whitford 250, Harding Kain 226, Firas Bacchus 164, the narrator 138, Dr. Ryu Matsuda 43, Leah Turner 29, Faraz Bacchus 19, Victor Hernandez 15, Naima Bacchus 13, The mugged woman 2 |
 
 ## 100 People, one number each, named or not (thugs, bystanders, voices)
 
@@ -83,7 +83,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1:14 | 17 | 204 | 33 | 10 | 7 | 70 | 53 | 20 | 2 | 24 | 7 | 116 | 131 | 90 | 37 | 4 | 6 | 1 | 26 | 7 | 34 |
 | 100-2 | Ruth Carter | 1:19 | 32 | 392 | 40 | 9 | 11 | 36 | 98 | 65 |  | 16 | 8 | 323 | 137 | 207 | 56 | 55 | 5 | 2 | 65 | 25 | 45 |
-| 100-3 | Carl Tucker | 1:6 |  | 3 |  |  |  |  |  |  |  |  |  | 9 | 1 | 3 | 1 |  |  |  | 3 |  | 7 |
+| 100-3 | Carl Tucker | 1:6 |  | 3 |  |  |  |  |  |  |  |  |  | 8 | 1 | 3 | 1 |  |  |  | 2 |  | 5 |
 | 100-4 | The influencer who named the Go Squad | 1:13 |  |  | 1 |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
 | 100-5 | The mugged woman | 1:37 | 1 |  |  |  |  |  | 7 |  |  |  |  | 3 | 1 | 3 |  |  |  |  |  | 1 | 1 |
 | 100-6 | Lead mugger | 1:39 | 1 |  |  | 1 |  | 1 | 1 |  |  |  |  | 3 |  | 8 |  |  |  |  |  |  |  |
@@ -92,7 +92,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-9 | The old lady with the cat | 1:71 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |
 | 100-10 | Faraz Bacchus | 2:5 | 1 | 26 | 7 |  |  |  | 1 | 3 |  |  |  | 20 | 17 | 11 | 6 |  | 3 |  |  | 2 | 7 |
 | 100-11 | Naima Bacchus | 2:5 | 2 | 21 | 8 | 2 | 1 |  | 3 | 2 |  |  |  | 15 | 14 | 10 | 5 | 1 | 3 |  | 5 | 1 | 5 |
-| 100-12 | Ahdia Bacchus | 2:5 | 33 | 312 | 57 | 22 | 28 | 177 | 236 | 71 | 7 | 10 | 13 | 344 | 197 | 259 | 45 | 54 | 16 | 1 | 165 | 28 | 109 |
+| 100-12 | Ahdia Bacchus | 2:5 | 33 | 312 | 57 | 22 | 28 | 177 | 236 | 71 | 7 | 10 | 13 | 344 | 197 | 259 | 44 | 54 | 16 | 1 | 165 | 28 | 109 |
 | 100-13 | The Bacchus children's nanny | 2:8 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-14 | The chosen one of the legend | 2:11 |  | 6 | 2 |  |  | 1 |  | 2 |  |  |  |  |  |  | 1 |  | 1 |  | 2 |  |  |
 | 100-15 | The person who sent the Bacchuses to Montana | 2:70 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  | 1 |  |  |  |  |
@@ -103,7 +103,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 |  | 23 | 29 | 19 | 1 | 4 | 25 | 81 | 29 | 44 | 23 | 2 | 1 | 1 | 6 | 1 | 25 |
 | 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 27 | 94 | 53 | 57 | 23 | 6 | 1 | 1 | 7 | 3 | 35 |
 | 100-22 | Dr. Jericho | 5:14 | 4 | 29 | 7 | 2 | 5 | 7 | 7 |  |  |  |  | 24 | 1 | 12 |  | 5 |  |  |  |  | 1 |
-| 100-23 | Harding Kain | 5:27 | 14 | 153 | 21 | 16 | 6 | 29 | 34 | 7 |  |  | 7 | 111 | 14 | 98 | 33 | 25 | 8 | 1 | 25 | 3 | 15 |
+| 100-23 | Harding Kain | 5:27 | 14 | 154 | 22 | 16 | 6 | 29 | 35 | 7 |  |  | 7 | 111 | 15 | 98 | 33 | 25 | 8 | 1 | 26 | 3 | 15 |
 | 100-24 | The man with the shotgun at the trapdoor | 5:36 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |
 | 100-25 | The warehouse guard with the handgun | 6:41 | 2 |  |  | 2 | 1 | 1 |  |  |  |  |  | 5 |  | 4 | 4 |  |  |  |  |  |  |
 | 100-26 | Kain's man who knocks Ruth out | 7:30 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |
@@ -113,10 +113,10 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-30 | First guard Battlea knocks out | 7:66 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-31 | Second guard Battlea knocks out | 7:66 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-32 | Chief John Whitford | 9:11 | 3 | 24 | 5 | 2 |  |  | 8 |  |  |  |  | 35 | 10 | 21 | 8 | 6 | 1 |  | 4 |  | 7 |
-| 100-33 | Driver-side officer at the minivan stop | 9:64 | 2 |  |  |  |  | 2 |  |  |  |  | 2 | 8 |  | 11 | 1 |  |  |  | 1 |  | 1 |
-| 100-34 | Passenger-side officer at the minivan stop | 9:64 | 2 |  |  |  |  | 2 |  |  |  |  | 1 |  |  | 4 | 2 |  |  |  |  |  |  |
-| 100-35 | The minivan driver | 9:64 | 2 |  |  |  |  |  | 2 |  |  |  |  | 7 | 2 | 6 |  |  |  |  |  |  |  |
-| 100-36 | The minivan driver's daughter | 9:64 | 2 |  | 2 |  |  | 1 | 4 |  |  |  |  | 1 | 2 |  | 1 |  |  |  |  |  |  |
+| 100-33 | Driver-side officer at the minivan stop | 9:63 | 2 |  |  |  |  | 2 |  |  |  |  | 2 | 8 |  | 11 | 1 |  |  |  | 1 |  | 1 |
+| 100-34 | Passenger-side officer at the minivan stop | 9:63 | 2 |  |  |  |  | 2 |  |  |  |  | 1 |  |  | 4 | 2 |  |  |  |  |  |  |
+| 100-35 | The minivan driver | 9:63 | 2 |  |  |  |  |  | 2 |  |  |  |  | 7 | 2 | 6 |  |  |  |  |  |  |  |
+| 100-36 | The minivan driver's daughter | 9:63 | 2 |  | 2 |  |  | 1 | 4 |  |  |  |  | 1 | 2 |  | 1 |  |  |  |  |  |  |
 | 100-37 | Police helicopter megaphone voice | 10:31 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
 | 100-38 | Megaphone voice on the bridge | 10:54 | 1 |  |  |  |  |  |  |  |  |  |  | 3 |  | 3 |  |  |  |  |  |  |  |
 | 100-39 | Officer Battlea swings around | 11:15 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -160,7 +160,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-77 | The chief of surgery Ruth crossed | 17:99 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |
 | 100-78 | First vault guard | 17:173 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-79 | Second vault guard | 17:173 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
-| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 17:249 | 2 |  | 4 | 2 | 1 |  |  |  |  |  |  | 30 | 3 | 22 |  | 9 | 6 |  |  |  |  |
+| 100-80 | The Intermediary (the woman on Kain's phone; the woman in the white coat) | 17:249 | 2 |  | 4 | 2 | 1 |  |  |  |  |  |  | 31 | 4 | 23 |  | 9 | 6 |  |  |  |  |
 | 100-81 | Ben's precinct contact | 18:3 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
 | 100-82 | Megaphone voice at the docks trap | 18:65 |  |  |  | 1 |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
 | 100-83 | The officer the Tank throws | 18:93 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -219,9 +219,9 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 |---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 1:9 | 101 | 244 |
 | 180-2 | Street criminals and gangs | 1:16 | 14 | 25 |
-| 180-3 | Kain's hired muscle at the docks | 5:14 | 12 | 31 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 5:14 | 5 | 214 |
-| 180-5 | Regular police officers | 9:64 |  | 47 |
+| 180-3 | Kain's hired muscle at the docks | 5:14 | 11 | 30 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 5:14 | 5 | 206 |
+| 180-5 | Regular police officers | 9:63 |  | 47 |
 | 180-6 | Police helicopter | 10:28 |  | 13 |
 | 180-7 | Police dogs | 10:39 |  | 3 |
 | 180-8 | SWAT | 11:37 |  | 14 |
@@ -354,8 +354,8 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 |---|---|---|---|---|---|---|---|---|
 | 240-1 | The Army truck | 2:9 |  |  |  |  | 3 |  |
 | 240-2 | The truck at the museum | 5:14 |  |  |  | 1 | 1 |  |
-| 240-3 | The squad car | 9:60 | 1 |  |  |  | 1 |  |
-| 240-4 | The minivan | 9:60 | 6 |  |  |  | 8 |  |
+| 240-3 | The squad car | 9:59 | 1 |  |  |  | 1 |  |
+| 240-4 | The minivan | 9:59 | 6 |  |  |  | 8 |  |
 | 240-5 | Police helicopter | 10:28 | 13 |  |  |  | 8 |  |
 | 240-6 | The taxi in the freeze | 10:47 | 2 |  |  |  | 1 |  |
 | 240-7 | The train Crimson rides | 10:48 |  |  |  |  | 1 |  |
@@ -378,9 +378,9 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 250-3 | The squad's ham radios | 1:18 | 2 |  | 1 |  | 41 |
 | 250-4 | Firas's binoculars | 5:27 | 2 |  |  |  | 1 |
 | 250-5 | The warehouse guard's hand radio | 7:10 | 1 |  |  |  | 2 |
-| 250-6 | Gloom Girl's binoculars | 9:24 |  |  |  |  | 1 |
-| 250-7 | GoPro headband camera | 9:63 | 2 |  |  |  | 4 |
-| 250-8 | Sound amplifier | 9:68 |  |  |  |  | 2 |
+| 250-6 | Gloom Girl's binoculars | 9:23 |  |  |  |  | 1 |
+| 250-7 | GoPro headband camera | 9:62 | 2 |  |  |  | 4 |
+| 250-8 | Sound amplifier | 9:67 |  |  |  |  | 2 |
 | 250-9 | Ruth's binoculars | 10:27 |  |  |  |  | 4 |
 | 250-10 | Police megaphones | 10:31 |  |  |  |  | 4 |
 | 250-11 | CADENS holographic displays | 14a:41 | 1 |  |  |  | 2 |
@@ -428,17 +428,16 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 311-3 | The warehouse guard's handgun | 6:42 |  |  | 4 |  |
 | 311-4 | The pistol that knocks Ruth out | 7:30 |  |  | 1 |  |
 | 311-5 | Kain's rocket launcher | 7:69 | 4 |  | 6 |  |
-| 311-6 | The Uzis Carl Tucker describes | 9:16 |  |  | 1 |  |
-| 311-7 | The two officers' pistols | 9:66 |  | 1 | 4 |  |
-| 311-8 | Police guns at the construction site | 11:17 |  |  | 2 |  |
-| 311-9 | SWAT semi-automatic weapons | 11:39 |  |  | 6 |  |
-| 311-10 | Ryu's handgun | 15:169 |  |  | 3 |  |
-| 311-11 | Police weapons at the raid | 16:41 |  | 1 | 2 |  |
-| 311-12 | The folded rifle | 16:67 |  |  | 4 |  |
-| 311-13 | The mansion guards' weapons | 21:287 |  | 2 | 8 |  |
-| 311-14 | Philips's sidearm | 26:21 |  |  | 5 |  |
-| 311-15 | The strike that drops Kain | 28:77 |  |  | 2 | 1 |
-| 311-16 | The operatives' long guns | 28:83 |  |  | 2 |  |
+| 311-6 | The two officers' pistols | 9:65 |  | 1 | 4 |  |
+| 311-7 | Police guns at the construction site | 11:17 |  |  | 2 |  |
+| 311-8 | SWAT semi-automatic weapons | 11:39 |  |  | 6 |  |
+| 311-9 | Ryu's handgun | 15:169 |  |  | 3 |  |
+| 311-10 | Police weapons at the raid | 16:41 |  | 1 | 2 |  |
+| 311-11 | The folded rifle | 16:67 |  |  | 4 |  |
+| 311-12 | The mansion guards' weapons | 21:287 |  | 2 | 8 |  |
+| 311-13 | Philips's sidearm | 26:21 |  |  | 5 |  |
+| 311-14 | The strike that drops Kain | 28:77 |  |  | 2 | 1 |
+| 311-15 | The operatives' long guns | 28:83 |  |  | 2 |  |
 
 ## 312 Props, weapons: blades
 
@@ -482,7 +481,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 320-2 | The battle axe from Cambodia | 2:11 | 1 |  |  |  |  |  |  | 1 |  |  |  |
 | 320-3 | The royal weapons and tea sets | 2:11 | 3 |  |  |  |  |  |  | 4 |  |  |  |
 | 320-4 | The scrolls of the chosen one | 2:65 | 1 |  |  |  |  |  |  | 1 |  |  |  |
-| 320-5 | The Hyper Seed | 5:32 | 38 | 14 | 7 |  | 2 | 1 | 8 | 25 | 1 | 2 |  |
+| 320-5 | The Hyper Seed | 5:32 | 40 | 14 | 7 |  | 2 | 1 | 8 | 27 | 1 | 2 |  |
 | 320-6 | The twenty-three cased artifacts | 17:175 |  | 4 | 1 |  |  |  |  | 3 |  |  |  |
 | 320-7 | The Heart of Tamois | 17:181 | 29 | 12 | 4 | 1 |  |  | 1 | 21 | 2 | 6 | 1 |
 | 320-8 | The Heart fragments in the four officers | 27:25 |  |  | 1 |  |  |  | 2 | 4 |  |  | 1 |
@@ -540,7 +539,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 340-9 | Naima's apron | 7:36 |  |  |  | 1 |  |  |  |
 | 340-10 | Kain's rings | 7:42 |  |  |  | 4 |  | 14 |  |
 | 340-11 | Kain's gray suit and blazer | 7:42 |  |  |  | 5 |  | 2 |  |
-| 340-12 | The hydration pack | 9:32 | 2 |  |  |  |  | 2 |  |
+| 340-12 | The hydration pack | 9:31 | 2 |  |  |  |  | 2 |  |
 | 340-13 | The squad's stash duffels | 11:7 |  | 1 |  |  |  | 1 |  |
 | 340-14 | Police helmets and face masks | 11:15 |  |  |  |  |  | 4 |  |
 | 340-15 | The bulletproof vest | 11:17 | 1 |  |  |  | 1 |  |  |
@@ -603,64 +602,64 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 350-18 | The guest bed's sheets and pillows | 3:78 |  |  |  |  | 4 |  |  |
 | 350-19 | The Overlook picnic | 4:53 |  |  |  |  | 1 |  |  |
 | 350-20 | Tess's singles | 4:65 | 2 |  |  |  | 1 |  | 1 |
-| 350-21 | The box that holds the Hyper Seed | 5:32 |  |  | 1 |  | 11 |  |  |
-| 350-22 | Other crates at the dockside warehouse | 5:36 |  |  |  |  | 3 |  |  |
-| 350-23 | Ahdia's snacks and drinks | 5:78 |  |  |  |  | 3 |  |  |
-| 350-24 | The dye pack Ahdia imagines | 5:78 |  |  |  |  | 1 |  |  |
-| 350-25 | The stacked shipping containers at the docks | 6:17 |  |  | 2 |  | 4 |  |  |
-| 350-26 | The garbage bin Ahdia climbs | 6:21 |  |  |  |  | 2 |  |  |
-| 350-27 | Naima's couscous and bagita | 7:35 |  |  |  |  | 1 |  |  |
-| 350-28 | Flashlights at the warehouse | 7:57 |  |  |  |  | 1 |  |  |
-| 350-29 | Gloom Girl's medication | 9:44 |  |  |  |  | 2 |  |  |
-| 350-30 | The minivan officers' flashlights | 9:66 |  |  |  |  | 2 |  |  |
-| 350-31 | The child's car seat | 10:18 |  |  |  |  | 2 |  |  |
-| 350-32 | Police flashlights at the construction site and rooftop | 11:11 |  |  |  |  | 5 |  |  |
-| 350-33 | The workbench at the construction site | 11:13 |  |  |  |  | 4 |  |  |
-| 350-34 | The Academy mats | 12:1 |  |  |  |  | 17 |  |  |
-| 350-35 | The plyo box | 12:5 | 3 |  |  |  | 3 |  |  |
-| 350-36 | The gym's wall TV | 12:11 | 1 |  |  |  | 5 |  |  |
-| 350-37 | The gym TV remote | 12:11 |  |  |  |  | 1 |  |  |
-| 350-38 | Firas's filing cabinet | 12:121 |  |  |  |  | 2 |  |  |
-| 350-39 | The blue foam vault | 12:135 | 5 |  |  |  | 7 |  |  |
-| 350-40 | The Academy's air-conditioning unit | 13:7 |  | 1 |  |  | 1 |  |  |
-| 350-41 | Mack's coffee cups | 13:9 |  |  |  | 1 | 14 |  |  |
-| 350-42 | The folding chair on the roof | 13:37 | 1 |  |  |  | 3 |  |  |
-| 350-43 | Ahdia's coffee mug | 13:177 |  |  |  |  | 9 |  |  |
-| 350-44 | Leah's punching bag | 13:193 | 3 |  |  |  | 3 |  |  |
-| 350-45 | The book Ahdia dropped in frozen time | 13:217 |  |  |  |  | 1 |  |  |
-| 350-46 | The janitor's mop cart | 14a:39 | 1 |  |  |  | 1 |  |  |
-| 350-47 | The CADENS conference table | 14a:49 |  |  |  |  | 6 |  |  |
-| 350-48 | The water bottle | 14a:51 | 2 |  |  |  | 3 |  |  |
-| 350-49 | The expensive watch | 14a:67 | 1 |  |  |  | 1 |  |  |
-| 350-50 | The wall clock that runs fast | 14a:111 | 1 | 1 |  |  | 3 |  |  |
-| 350-51 | Ahdia's microwave | 14b:9 |  |  |  |  | 1 |  |  |
-| 350-52 | Ahdia's stove clock | 14b:19 |  |  |  |  | 3 |  |  |
-| 350-53 | Ahdia's refrigerator | 14b:19 |  |  |  |  | 2 |  |  |
-| 350-54 | The test pillows | 14b:41 |  |  |  |  | 2 |  |  |
-| 350-55 | The framed photo Ahdia breaks | 14b:45 |  |  |  |  | 1 |  |  |
-| 350-56 | Ahdia's practice furniture (cushions, cereal boxes, ottoman) | 14b:49 |  |  |  |  | 1 |  |  |
-| 350-57 | Ruth's medical journal and textbook | 14b:59 |  |  |  |  | 1 |  |  |
-| 350-58 | Photos of Ruth and Firas | 14b:59 |  |  |  |  | 1 |  |  |
-| 350-59 | Tess's Sertraline bottle | 14b:61 | 1 |  |  |  | 1 |  |  |
-| 350-60 | Tess's futon | 14b:61 |  |  |  |  | 1 |  |  |
-| 350-61 | The donation jar | 14b:63 | 1 |  |  |  | 2 |  |  |
-| 350-62 | Victor's scratched wedding photo | 14b:63 | 1 |  |  |  | 1 |  |  |
-| 350-63 | The community center doorstop | 14b:63 |  |  |  |  | 1 |  |  |
-| 350-64 | Leah's anger workbooks | 14b:65 | 2 |  |  |  | 2 |  |  |
-| 350-65 | Ahdia's ibuprofen | 14b:139 |  |  |  |  | 1 |  |  |
-| 350-66 | Ryu's wheeled chair and stool | 15:55 |  |  |  |  | 5 |  |  |
-| 350-67 | Ryu's lab monitors, consoles and cables | 15:55 |  |  |  |  | 1 |  |  |
-| 350-68 | The armory mannequin | 15:163 | 3 |  |  |  | 2 |  |  |
-| 350-69 | The armory mirror | 15:261 |  |  |  |  | 2 |  |  |
-| 350-70 | The bed and nightstand in Temporary Quarters 7 | 15:337 |  |  |  |  | 1 |  |  |
-| 350-71 | The bunker chairs | 16:1 |  |  |  |  | 4 |  |  |
-| 350-72 | The foam block | 16:47 |  |  |  |  | 1 |  |  |
-| 350-73 | The training dummy | 16:49 | 1 |  |  |  | 1 |  |  |
-| 350-74 | The weight machine | 16:59 |  |  |  |  | 2 |  |  |
-| 350-75 | The community center bench | 16:83 |  |  |  |  | 1 |  |  |
-| 350-76 | Ryu's box of tissues | 16:89 | 2 |  |  |  | 3 |  |  |
-| 350-77 | Kain's dinner tray | 17:5 |  |  |  |  | 2 |  |  |
-| 350-78 | The Kain family's diamonds | 17:11 |  |  |  |  | 1 |  |  |
+| 350-21 | The Kain family's diamonds | 5:28 |  |  |  |  | 4 |  |  |
+| 350-22 | The box that holds the Hyper Seed | 5:32 |  |  | 1 |  | 11 |  |  |
+| 350-23 | Other crates at the dockside warehouse | 5:36 |  |  |  |  | 3 |  |  |
+| 350-24 | Ahdia's snacks and drinks | 5:78 |  |  |  |  | 3 |  |  |
+| 350-25 | The dye pack Ahdia imagines | 5:78 |  |  |  |  | 1 |  |  |
+| 350-26 | The stacked shipping containers at the docks | 6:17 |  |  | 2 |  | 4 |  |  |
+| 350-27 | The garbage bin Ahdia climbs | 6:21 |  |  |  |  | 2 |  |  |
+| 350-28 | Naima's couscous and bagita | 7:35 |  |  |  |  | 1 |  |  |
+| 350-29 | Flashlights at the warehouse | 7:57 |  |  |  |  | 1 |  |  |
+| 350-30 | Gloom Girl's medication | 9:43 |  |  |  |  | 2 |  |  |
+| 350-31 | The minivan officers' flashlights | 9:65 |  |  |  |  | 2 |  |  |
+| 350-32 | The child's car seat | 10:18 |  |  |  |  | 2 |  |  |
+| 350-33 | Police flashlights at the construction site and rooftop | 11:11 |  |  |  |  | 5 |  |  |
+| 350-34 | The workbench at the construction site | 11:13 |  |  |  |  | 4 |  |  |
+| 350-35 | The Academy mats | 12:1 |  |  |  |  | 17 |  |  |
+| 350-36 | The plyo box | 12:5 | 3 |  |  |  | 3 |  |  |
+| 350-37 | The gym's wall TV | 12:11 | 1 |  |  |  | 5 |  |  |
+| 350-38 | The gym TV remote | 12:11 |  |  |  |  | 1 |  |  |
+| 350-39 | Firas's filing cabinet | 12:121 |  |  |  |  | 2 |  |  |
+| 350-40 | The blue foam vault | 12:135 | 5 |  |  |  | 7 |  |  |
+| 350-41 | The Academy's air-conditioning unit | 13:7 |  | 1 |  |  | 1 |  |  |
+| 350-42 | Mack's coffee cups | 13:9 |  |  |  | 1 | 14 |  |  |
+| 350-43 | The folding chair on the roof | 13:37 | 1 |  |  |  | 3 |  |  |
+| 350-44 | Ahdia's coffee mug | 13:177 |  |  |  |  | 9 |  |  |
+| 350-45 | Leah's punching bag | 13:193 | 3 |  |  |  | 3 |  |  |
+| 350-46 | The book Ahdia dropped in frozen time | 13:217 |  |  |  |  | 1 |  |  |
+| 350-47 | The janitor's mop cart | 14a:39 | 1 |  |  |  | 1 |  |  |
+| 350-48 | The CADENS conference table | 14a:49 |  |  |  |  | 6 |  |  |
+| 350-49 | The water bottle | 14a:51 | 2 |  |  |  | 3 |  |  |
+| 350-50 | The expensive watch | 14a:67 | 1 |  |  |  | 1 |  |  |
+| 350-51 | The wall clock that runs fast | 14a:111 | 1 | 1 |  |  | 3 |  |  |
+| 350-52 | Ahdia's microwave | 14b:9 |  |  |  |  | 1 |  |  |
+| 350-53 | Ahdia's stove clock | 14b:19 |  |  |  |  | 3 |  |  |
+| 350-54 | Ahdia's refrigerator | 14b:19 |  |  |  |  | 2 |  |  |
+| 350-55 | The test pillows | 14b:41 |  |  |  |  | 2 |  |  |
+| 350-56 | The framed photo Ahdia breaks | 14b:45 |  |  |  |  | 1 |  |  |
+| 350-57 | Ahdia's practice furniture (cushions, cereal boxes, ottoman) | 14b:49 |  |  |  |  | 1 |  |  |
+| 350-58 | Ruth's medical journal and textbook | 14b:59 |  |  |  |  | 1 |  |  |
+| 350-59 | Photos of Ruth and Firas | 14b:59 |  |  |  |  | 1 |  |  |
+| 350-60 | Tess's Sertraline bottle | 14b:61 | 1 |  |  |  | 1 |  |  |
+| 350-61 | Tess's futon | 14b:61 |  |  |  |  | 1 |  |  |
+| 350-62 | The donation jar | 14b:63 | 1 |  |  |  | 2 |  |  |
+| 350-63 | Victor's scratched wedding photo | 14b:63 | 1 |  |  |  | 1 |  |  |
+| 350-64 | The community center doorstop | 14b:63 |  |  |  |  | 1 |  |  |
+| 350-65 | Leah's anger workbooks | 14b:65 | 2 |  |  |  | 2 |  |  |
+| 350-66 | Ahdia's ibuprofen | 14b:139 |  |  |  |  | 1 |  |  |
+| 350-67 | Ryu's wheeled chair and stool | 15:55 |  |  |  |  | 5 |  |  |
+| 350-68 | Ryu's lab monitors, consoles and cables | 15:55 |  |  |  |  | 1 |  |  |
+| 350-69 | The armory mannequin | 15:163 | 3 |  |  |  | 2 |  |  |
+| 350-70 | The armory mirror | 15:261 |  |  |  |  | 2 |  |  |
+| 350-71 | The bed and nightstand in Temporary Quarters 7 | 15:337 |  |  |  |  | 1 |  |  |
+| 350-72 | The bunker chairs | 16:1 |  |  |  |  | 4 |  |  |
+| 350-73 | The foam block | 16:47 |  |  |  |  | 1 |  |  |
+| 350-74 | The training dummy | 16:49 | 1 |  |  |  | 1 |  |  |
+| 350-75 | The weight machine | 16:59 |  |  |  |  | 2 |  |  |
+| 350-76 | The community center bench | 16:83 |  |  |  |  | 1 |  |  |
+| 350-77 | Ryu's box of tissues | 16:89 | 2 |  |  |  | 3 |  |  |
+| 350-78 | Kain's dinner tray | 17:5 |  |  |  |  | 2 |  |  |
 | 350-79 | Kain's desk in the tower office | 17:13 |  |  |  |  | 9 |  |  |
 | 350-80 | Whitford's scotch | 17:131 | 1 |  |  |  | 1 |  |  |
 | 350-81 | The steel table in the vault | 17:173 |  |  |  |  | 3 |  |  |
@@ -749,7 +748,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 200 Fact | 210 Looks | 230 Body | 600 Acts | 610 Used | 630 Setup | 640 Payoff | 800 Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 410-1 | Caledonia | 1:5 | 33 | 6 | 3 |  |  | 27 |  |  | 1 |
+| 410-1 | Caledonia | 1:5 | 33 | 6 | 3 |  |  | 26 |  |  | 1 |
 | 410-2 | State and Telegraph rooftop | 1:21 | 1 |  |  |  |  | 1 |  |  |  |
 | 410-3 | Little Poland | 1:22 | 4 | 3 |  |  |  | 1 |  |  |  |
 | 410-4 | The rooftop route to Little Poland | 1:24 |  | 1 | 1 |  |  | 3 |  |  |  |
@@ -767,10 +766,10 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 410-16 | The docks, Caledonia Harbor | 5:24 | 23 |  |  |  |  | 19 |  |  |  |
 | 410-17 | 7-Eleven | 5:63 | 1 |  |  |  |  | 1 |  |  |  |
 | 410-18 | The twin rivers | 9:7 | 2 | 1 |  |  |  | 6 |  |  |  |
-| 410-19 | The Junctions | 9:23 | 1 |  |  |  |  | 1 |  |  |  |
-| 410-20 | The patrol rooftops above the minivan stop | 9:24 |  |  |  |  |  | 10 |  |  |  |
-| 410-21 | The alley by the minivan stop | 9:53 |  |  |  |  |  | 4 |  |  |  |
-| 410-22 | The street of the minivan stop | 9:60 |  |  |  |  |  | 10 |  |  |  |
+| 410-19 | The Junctions | 9:22 | 1 |  |  |  |  | 1 |  |  |  |
+| 410-20 | The patrol rooftops above the minivan stop | 9:23 |  |  |  |  |  | 10 |  |  |  |
+| 410-21 | The alley by the minivan stop | 9:52 |  |  |  |  |  | 4 |  |  |  |
+| 410-22 | The street of the minivan stop | 9:59 |  |  |  |  |  | 10 |  |  |  |
 | 410-23 | The construction site | 10:51 | 4 | 2 | 1 |  |  | 9 |  |  |  |
 | 410-24 | Frederick Douglass Bridge | 10:51 | 2 |  |  |  |  | 20 |  |  |  |
 | 410-25 | The rooftop with the brick vestibule | 11:33 |  |  |  |  |  | 6 |  |  |  |
@@ -883,14 +882,14 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 450-24 | The electrical room | 22:83 | 1 |  |  | 1 |  |
 | 450-25 | The mansion hedge | 22:83 |  |  |  | 1 |  |
 | 450-26 | The elevators down to the tank room | 30:379 |  |  |  | 2 |  |
-| 450-27 | The tank room under the building | 30:383 |  | 1 | 2 | 3 |  |
+| 450-27 | The tank room under the building | 30:383 |  | 1 | 2 | 4 |  |
 | 450-28 | The tanks with the Kain copies | 30:387 |  |  |  | 2 |  |
 
 ## 460 Places: outside Caledonia
 
 | Code | Name | First | 110 Named | 200 Fact | 210 Looks | 610 Used |
 |---|---|---|---|---|---|---|
-| 460-1 | The United States | 1:8 |  |  |  | 4 |
+| 460-1 | The United States | 1:8 |  |  |  | 3 |
 | 460-2 | Glacier National Park, Montana | 2:6 | 8 | 1 |  | 1 |
 | 460-3 | The Army base childcare | 2:8 |  |  |  | 2 |
 | 460-4 | Cambodia | 2:11 | 1 |  |  | 1 |
@@ -940,16 +939,15 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | Code | Name | First | 110 Named | 200 Fact | 600 Acts | 610 Used | 630 Setup |
 |---|---|---|---|---|---|---|---|
 | 530-1 | The insurance company | 3:8 |  |  | 1 |  |  |
-| 530-2 | Kain's campaign | 5:28 |  |  |  | 18 |  |
-| 530-3 | TRIOMF | 6:40 | 5 | 3 |  | 1 | 1 |
-| 530-4 | Kain's PAC | 21:147 | 3 |  |  | 4 |  |
+| 530-2 | TRIOMF | 5:32 | 5 | 3 |  | 7 | 1 |
+| 530-3 | Kain's PAC | 21:147 | 3 |  |  | 4 |  |
 
 ## 540 Organizations: media
 
 | Code | Name | First | 110 Named | 200 Fact | 610 Used |
 |---|---|---|---|---|---|
 | 540-1 | Carl Tucker Tonight | 1:6 | 3 | 1 | 3 |
-| 540-2 | Kain's campaign ads | 5:30 |  |  | 1 |
+| 540-2 | Harding Kain's TV ads | 5:30 |  |  | 2 |
 
 ## 550 Organizations: schools and research
 
@@ -1066,7 +1064,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 200 Fact | 230 Body | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff | 800 Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 710-1 | The politician's benefit event | 1:31 |  |  |  |  | 1 |  | 2 |  |  |
+| 710-1 | The charity gala for the rich | 1:31 |  |  |  |  | 1 |  | 2 |  |  |
 | 710-2 | "No better place, no better time" | 1:77 | 14 |  |  |  | 12 |  |  | 5 |  |
 | 710-3 | The parents' disappearance in Montana | 2:9 |  | 2 |  | 3 | 6 |  | 2 |  |  |
 | 710-4 | Who shot Firas | 3:33 |  |  |  | 1 | 3 |  | 3 | 1 |  |
@@ -1077,7 +1075,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-9 | Ahdia is shot in the chest | 7:24 |  |  |  | 1 | 7 | 1 | 1 | 2 |  |
 | 710-10 | Ahdia is believed dead | 7:40 |  |  |  | 3 | 9 | 2 | 3 | 2 |  |
 | 710-11 | How the squad survived the rocket | 7:71 |  |  |  |  | 8 |  | 13 | 2 | 1 |
-| 710-12 | The minivan stop | 9:60 |  |  |  | 1 |  |  | 1 | 1 |  |
+| 710-12 | The minivan stop | 9:59 |  |  |  | 1 |  |  | 1 | 1 |  |
 | 710-13 | "Elvis has left the building" | 10:49 | 2 | 1 |  | 1 |  |  | 1 |  |  |
 | 710-14 | Gloom Girl jumps off the bridge | 10:60 |  |  |  | 2 | 6 |  | 1 | 2 |  |
 | 710-15 | The SWAT guns do not fire | 11:45 |  |  |  |  |  |  | 2 | 1 |  |
@@ -1130,7 +1128,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-62 | Ruth's heels lift off the gravel | 30:351 |  |  |  |  |  |  | 1 |  |  |
 | 710-63 | Three more Hearts in storage | 30:413 |  |  |  |  |  |  | 1 |  |  |
 | 710-64 | The plan to eliminate Ahdia | 30:439 |  |  |  |  | 1 |  | 2 |  |  |
-| 710-65 | Kain will win the presidency | 30:449 |  |  |  |  |  |  | 1 |  |  |
+| 710-65 | Someone is not done with Kain | 30:449 |  |  |  |  |  |  | 2 |  |  |
 
 ## 720 Story: secrets
 
@@ -1138,7 +1136,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 |---|---|---|---|---|---|---|---|---|---|
 | 720-1 | The Go Squad's identities are secret | 1:12 |  |  |  | 27 |  | 3 | 7 |
 | 720-2 | Firas is a vigilante | 3:33 |  |  | 1 | 1 | 2 |  |  |
-| 720-3 | Kain has the Hyper Seed | 5:31 |  |  |  | 1 |  | 1 |  |
+| 720-3 | Kain has the Hyper Seed | 5:31 |  |  |  | 2 |  | 1 |  |
 | 720-4 | Kain knows vigilantes are on to him | 7:41 |  |  |  |  | 1 |  |  |
 | 720-5 | Ahdia caused the squad's "powers" | 12:19 |  | 1 | 2 | 40 | 3 | 6 | 4 |
 | 720-6 | Tess is the Police Chief's daughter | 12:53 |  |  |  | 1 | 2 |  |  |
@@ -1173,7 +1171,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 730-6 | Life force and what the Seed replaced | 13:239 | 8 | 3 |  |  |  |  | 2 |  |
 | 730-7 | Cataclysm history since the Cold War | 15:43 |  | 2 |  |  |  |  | 4 |  |
 | 730-8 | "Power Extempore", another name for the Seed | 16:5 | 1 | 1 |  |  |  |  |  |  |
-| 730-9 | How the Kain fortune was made | 17:11 |  | 1 |  |  |  |  | 1 |  |
+| 730-9 | How the Kain fortune was made | 17:11 |  | 1 |  |  |  |  | 2 |  |
 | 730-10 | The singularity | 28:129 | 6 |  | 1 | 1 |  | 6 | 13 | 1 |
 | 730-11 | Terminus-level events | 30:59 | 2 |  |  |  |  |  | 2 |  |
 
@@ -1224,7 +1222,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 740-41 | Goldilocks | 9:7 | 1 |
 | 740-42 | George Washington | 9:14 | 1 |
 | 740-43 | Thomas Jefferson | 9:14 | 1 |
-| 740-44 | Superman | 9:28 | 2 |
+| 740-44 | Superman | 9:27 | 2 |
 | 740-45 | Elvis Presley | 10:49 | 2 |
 | 740-46 | Coca-Cola | 11:9 | 1 |
 | 740-47 | Plexiglas | 11:15 | 1 |
@@ -1262,7 +1260,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 810-2 | Institutions fail the people they serve | 1:9 | 1 | 41 |
 | 810-3 | Hope and what sustains it | 1:13 |  | 20 |
 | 810-4 | Secrets and their cost | 1:14 |  | 53 |
-| 810-5 | Fear sold as safety | 1:16 | 1 | 8 |
+| 810-5 | Fear sold as safety | 1:16 | 1 | 9 |
 | 810-6 | Avoidance vs action | 1:44 | 3 | 62 |
 | 810-7 | You don't have to fix things for others | 2:32 | 8 | 19 |
 | 810-8 | Surveillance and being watched | 2:67 | 3 | 43 |
@@ -1281,8 +1279,8 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 650 Occurs |
 |---|---|---|---|
-| 820-1 | All jokes | 1:9 | 791 |
-| 820-2 | Satire (police, media, politics, bureaucracy) | 1:9 | 57 |
+| 820-1 | All jokes | 1:9 | 789 |
+| 820-2 | Satire (police, media, politics, bureaucracy) | 1:9 | 55 |
 | 820-3 | Comic irony | 1:15 | 83 |
 | 820-4 | Comic understatement | 1:17 | 66 |
 | 820-5 | Banter and teasing | 1:33 | 78 |
@@ -1305,13 +1303,13 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 650 Occurs |
 |---|---|---|---|---|
-| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 1:8 |  | 25 |
+| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 1:8 |  | 24 |
 | 830-2 | Repetition, refrain and parallel structure | 1:9 |  | 425 |
 | 830-3 | Rhetorical question | 1:9 |  | 24 |
-| 830-4 | Irony (words or situation) | 1:10 |  | 407 |
+| 830-4 | Irony (words or situation) | 1:10 |  | 405 |
 | 830-5 | Simile | 1:13 |  | 256 |
 | 830-6 | Metaphor | 1:14 |  | 439 |
-| 830-7 | Hyperbole | 1:16 |  | 31 |
+| 830-7 | Hyperbole | 1:16 |  | 30 |
 | 830-8 | Personification | 1:16 |  | 328 |
 | 830-9 | Sound words | 1:18 |  | 10 |
 | 830-10 | Direct thought | 1:35 |  | 18 |
@@ -1319,7 +1317,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 830-12 | Paradox | 1:35 |  | 44 |
 | 830-13 | Callback to an earlier page | 1:36 |  | 116 |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 1:43 |  | 118 |
-| 830-15 | Foreshadowing | 1:46 |  | 209 |
+| 830-15 | Foreshadowing | 1:46 |  | 210 |
 | 830-16 | Understatement | 1:57 |  | 29 |
 | 830-17 | Story within the story | 2:11 |  | 6 |
 | 830-18 | Cliffhanger or closing hook | 2:97 |  | 47 |
@@ -1360,8 +1358,8 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 850-18 | Scene: Kain fires the rocket launcher | 7:68 | 1 |
 | 850-19 | Explosions and collapses | 7:68 | 3 |
 | 850-20 | Scene: The warehouse blast | 8:5 | 1 |
-| 850-21 | Scene: The Go Squad cross the rooftops to the Junctions | 9:27 | 1 |
-| 850-22 | Scene: The minivan traffic stop | 9:59 | 2 |
+| 850-21 | Scene: The Go Squad cross the rooftops to the Junctions | 9:26 | 1 |
+| 850-22 | Scene: The minivan traffic stop | 9:58 | 2 |
 | 850-23 | Scene: Leah and Tess take down the two officers | 10:23 | 1 |
 | 850-24 | Scene: The police helicopter chases Tess | 10:28 | 1 |
 | 850-25 | Chases | 10:28 | 3 |
@@ -1404,7 +1402,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 700 Time |
 |---|---|---|---|
-| 910-1 | The story clock | 1:5 | 484 |
+| 910-1 | The story clock | 1:5 | 482 |
 
 ## Checked for and not in Book 1
 

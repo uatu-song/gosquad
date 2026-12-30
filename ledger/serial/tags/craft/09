@@ -1,66 +1,65 @@
 pov 5-12 narr
 pov 13-13 firas
-pov 14-16 narr
-pov 17-40 ruth 28 and 29 step back to the narrator
-pov 41-47 ruth
-pov 48-48 narr
-pov 49-57 ruth
-pov 58-58 leah
-pov 59-81 ruth
-act 27-30 run The Go Squad cross the rooftops to the Junctions
-act 59-81 standoff The minivan traffic stop
+pov 14-15 narr
+pov 16-39 ruth 27 and 28 step back to the narrator
+pov 40-46 ruth
+pov 47-47 narr
+pov 48-56 ruth
+pov 57-57 leah
+pov 58-80 ruth
+act 26-29 run The Go Squad cross the rooftops to the Junctions
+act 58-80 standoff The minivan traffic stop
 7 J absd,pop narr Goldilocks would have chosen Caledonia
 8 cut Well, good evening and welcome
 9 per severe case of multiple personality syndrome | met keeps the ants marching
 10 cut Mr. Kain has been forthright | iro personal warehouse business | J sat carl Don’t believe the liberal press | dir shunning any accusation
 11 met gestapo tactics
-12 cut The only crime I see Mr. Kain committing | J sat carl being a hard working American | J sat carl I mean, if he should win
+12 cut The only crime I see Mr. Kain committing | J sat carl being a hard working American
 13 iro From the criminals, of course | J sat,dark narr From the criminals, of course
 14 cut He asks the big questions that matter | J sat carl whether statues are next | iro It’s not a joke
 15 iro promising “law and order,”
-16 cut This does seem like a turning point | iro thugs with Uzis | J sat carl thugs with Uzis | hyp thugs with Uzis
-18 for the training had no answer in it
-19 rep grueling, intensive and dangerous
-21 J bant leah Are you with us
-23 met catch any fish here | cal catch any fish
-28 J pop narr birds or planes | ant they weren’t running; they were gliding | PK leap squad jumped, bounced, rolled and dove | PK roll squad rolled and dove
-29 iro mistaken to have any kind of powers | dir any kind of powers
-30 PK run leah,tess,ruth the unspoken race
-34 J awk ruth Do what
-39 J bant leah in la-la land all night | met la-la land
-41 J phys narr squashed an imaginary bug
-44 J dark tess just upped my medication
-46 iro We’re here for you
-47 J absd ruth hallucinatory side effects
-48 J awk narr stood around each other silently
-50 PK drop tess hopped over the roof edge onto the fire escape
-51 J self,dark ruth whatever meds she’s on myself
-52 J dark leah clip your wings and keep you grounded | met clip your wings | J dark leah cozy with a straitjacket
-53 dir the weirdest part is Ahdia
-55 dir She was just gone
-56 iro slowed the bullet enough that she could move
-57 for how did we all get out
-61 J sarc leah soccer moms are at it again
-74 iro Yeah, right
-79 J sat cop_driver it’s obstruction if you don’t do what I say | iro Right now, it’s obstruction
-81 cli frightened cry of a child
+17 for the training had no answer in it
+18 rep grueling, intensive and dangerous
+20 J bant leah Are you with us
+22 met catch any fish here | cal catch any fish
+27 J pop narr birds or planes | ant they weren’t running; they were gliding | PK leap squad jumped, bounced, rolled and dove | PK roll squad rolled and dove
+28 iro mistaken to have any kind of powers | dir any kind of powers
+29 PK run leah,tess,ruth the unspoken race
+33 J awk ruth Do what
+38 J bant leah in la-la land all night | met la-la land
+40 J phys narr squashed an imaginary bug
+43 J dark tess just upped my medication
+45 iro We’re here for you
+46 J absd ruth hallucinatory side effects
+47 J awk narr stood around each other silently
+49 PK drop tess hopped over the roof edge onto the fire escape
+50 J self,dark ruth whatever meds she’s on myself
+51 J dark leah clip your wings and keep you grounded | met clip your wings | J dark leah cozy with a straitjacket
+52 dir the weirdest part is Ahdia
+54 dir She was just gone
+55 iro slowed the bullet enough that she could move
+56 for how did we all get out
+60 J sarc leah soccer moms are at it again
+73 iro Yeah, right
+78 J sat cop_driver it’s obstruction if you don’t do what I say | iro Right now, it’s obstruction
+80 cli frightened cry of a child
 5 cut Two nights after the warehouse
 7 per sweet spot of all the seasons
 8 iro fired back at the media
 11 hyp harder than any other city in the country
-12 iro if he should win the election | met burning the midnight oil
+12 met burning the midnight oil
 13 rep police looting pharmacies to flood | met flood the neighborhood with drugs
 15 met a blind eye
-18 per the training had no answer
-26 for It’s been real quiet
-28 rep They jumped, bounced, rolled and dove
-41 sym squashed an imaginary bug
-45 per A pang of sadness over that admission struck
-46 rep We’re all messed up about it
-47 met dead to rights
-48 iro stood around each other silently
-51 iro whatever meds she’s on
-52 iro At least you’re not alone
-55 rep She was just gone. In the fire
-64 for twice as likely to go wrong
-17 iro if they weren’t wearing a badge
+17 per the training had no answer
+25 for It’s been real quiet
+27 rep They jumped, bounced, rolled and dove
+40 sym squashed an imaginary bug
+44 per A pang of sadness over that admission struck
+45 rep We’re all messed up about it
+46 met dead to rights
+47 iro stood around each other silently
+50 iro whatever meds she’s on
+51 iro At least you’re not alone
+54 rep She was just gone. In the fire
+63 for twice as likely to go wrong
+16 iro if they weren’t wearing a badge

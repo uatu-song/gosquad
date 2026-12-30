@@ -1,4 +1,4 @@
-@1-27 ahdia,ryu;29-119 ahdia,bourn;125-193 ruth,victor,leah,tess,ben;191-193 ahdia;197-281 ryu,bourn;285-319 ahdia,ruth,victor,leah,tess,ben;323-357 ruth,victor,leah,tess,ben;359-363 ahdia;349-361 storerobber;367-453 kain;379-381 aides;379-379 elevguard;391-451 caller
+@1-27 ahdia,ryu;29-119 ahdia,bourn;125-193 ruth,victor,leah,tess,ben;191-193 ahdia;197-281 ryu,bourn;285-319 ahdia,ruth,victor,leah,tess,ben;323-357 ruth,victor,leah,tess,ben;359-363 ahdia;349-361 storerobber;367-455 kain;379-381 aides;379-379 elevguard;391-453 caller
 say 121 intercomvoice
 say 381 clearaide
 say 339 ben,victor,leah,tess
@@ -81,7 +81,7 @@ say 427 -
 153 advocacy use lawsuit; kainpac use; victor body sling; victor act; sling use
 155 kainpac use money will be frozen; ahdia use; ben act
 157 ruth act
-159 kain,impunity theme rebuilding, campaign rolling; mansion use; kaincampaign use; ruth feel says what they did was insignificant
+159 kain,impunity theme rebuilding, empire rolling; mansion use; triomf use his empire; ruth feel says what they did was insignificant
 161 policeproof setup; whitford use; ben act; payroll use
 163 kain,impunity theme "His hands will be clean."; victor feel resigned; kainpac use; whitford use
 165 tess,ahdia bond
@@ -123,7 +123,7 @@ say 427 -
 239 bourn act
 241 ryu act was doing inventory
 243 kain look heavy rings, grave; rings wear; bourn act shows the podium
-245 kainlie setup; kain act on the monitor; kaincampaign use
+245 kainlie setup; kain act on the monitor; triomf use my company
 247 kainlie use; bourn act; powersingularity use
 249 ryu feel appalled
 251 heart use; ryu know has footage and readings; livefeeds use
@@ -183,9 +183,9 @@ say 427 -
 363 cadens,instfail theme "Nobody down there was going to get to him tonight."; storerobber use; ahdia,ordinary theme
 367 kainlie setup; kain act
 369 kain,fearsell theme steadiness photographs well; kain feel calculating
-371 kainlie setup; kaincampaign use; kain act
+371 kainlie setup; triomf use my company; kain act
 373 kainlie setup; kain act; kain,fearsell theme terrorist attack
-375 kaincampaign use thirty cameras, polling; mansion fact insured; kain know
+375 triomf use the market; mansion fact insured; kain know
 377 kain act
 379 aides act; elevguard act steps aside; elevguard look gray uniform
 381 clearaide act reports by earpiece
@@ -222,9 +222,9 @@ say 427 -
 443 kain know has a thin file on her; clock when as of yesterday afternoon; ahdia use
 445 girlplan setup; kain act; seeddormant use
 447 girlplan setup changed; caller act
-449 electionplan setup; caller act gives the orders; kain,caller bond; kaincampaign use; ahdia use
-451 caller act leaves; tankroom use
-453 kaincopies body asleep, waiting to be worn; kain act stands among them; kainclones use; tankroom use
+449 caller act tells him he lost the Seed; kain,caller bond; seed use lost; kain feel shut out
+453 caller act leaves; tankroom use
+455 kaincopies body asleep, waiting to be worn; kain act stands among them; kainclones use; tankroom use
 # second pass: things on the line that the first pass left out
 23 timepower use
 181 pajamas use
@@ -281,11 +281,8 @@ not 181 pajamas
 349 ruth,squadboots wear
 355 cornerstore use the roof across from it
 385 kainshoe use
-159 kaincampaign use
 163 geartable use
-245 kaincampaign use
 349 cornerstore use the roof across from it
-371 kaincampaign use
 19 biodecline use
 217 liebroken use
 291 powersingularity use
@@ -301,7 +298,7 @@ not 125 c_guards
 349 clock when dusk, the streetlights coming on
 361 clock when nights like this one
 363 clock when tonight
-375 clock when overnight
+375 clock when in the morning
 377 clock when tonight
 387 clock when twenty years
 393 clock when a moment ago; clock when long ago
@@ -340,3 +337,6 @@ not 125 c_guards
 411 heartbond use
 413 heartbond use
 411 clock when how long until the next Heart
+449 notdone setup
+451 notdone setup "She isn’t done with you, Kain. Any of you."; caller act warns him from the door; kain,caller bond
+451 tankroom use

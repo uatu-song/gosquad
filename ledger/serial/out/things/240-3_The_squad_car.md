@@ -9,10 +9,10 @@ Tech: vehicles.
 
 ## 110 Named
 
-9:60
+9:59
 
 ## 610 Used
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 240-3.1.09.610.001 | 9:60 |  | The minivan |
+| 240-3.1.09.610.001 | 9:59 |  | The minivan |

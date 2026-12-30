@@ -55,13 +55,13 @@ Craft: point of view.
 | 840-1.1.08.650.043 | 8:5 | Ruth Carter: lines 5 to 40 | Ruth Carter |
 | 840-1.1.09.650.044 | 9:5 | Narrator outside any one person, or moving between people: lines 5 to 12 | Narrator outside any one person, or moving between people |
 | 840-1.1.09.650.045 | 9:13 | Firas Bacchus: line 13 | Firas Bacchus |
-| 840-1.1.09.650.046 | 9:14 | Narrator outside any one person, or moving between people: lines 14 to 16 | Narrator outside any one person, or moving between people |
-| 840-1.1.09.650.047 | 9:17 | Ruth Carter: lines 17 to 40; 28 and 29 step back to the narrator | Ruth Carter |
-| 840-1.1.09.650.048 | 9:41 | Ruth Carter: lines 41 to 47 | Ruth Carter |
-| 840-1.1.09.650.049 | 9:48 | Narrator outside any one person, or moving between people: line 48 | Narrator outside any one person, or moving between people |
-| 840-1.1.09.650.050 | 9:49 | Ruth Carter: lines 49 to 57 | Ruth Carter |
-| 840-1.1.09.650.051 | 9:58 | Leah Turner: line 58 | Leah Turner |
-| 840-1.1.09.650.052 | 9:59 | Ruth Carter: lines 59 to 81 | Ruth Carter |
+| 840-1.1.09.650.046 | 9:14 | Narrator outside any one person, or moving between people: lines 14 to 15 | Narrator outside any one person, or moving between people |
+| 840-1.1.09.650.047 | 9:16 | Ruth Carter: lines 16 to 39; 27 and 28 step back to the narrator | Ruth Carter |
+| 840-1.1.09.650.048 | 9:40 | Ruth Carter: lines 40 to 46 | Ruth Carter |
+| 840-1.1.09.650.049 | 9:47 | Narrator outside any one person, or moving between people: line 47 | Narrator outside any one person, or moving between people |
+| 840-1.1.09.650.050 | 9:48 | Ruth Carter: lines 48 to 56 | Ruth Carter |
+| 840-1.1.09.650.051 | 9:57 | Leah Turner: line 57 | Leah Turner |
+| 840-1.1.09.650.052 | 9:58 | Ruth Carter: lines 58 to 80 | Ruth Carter |
 | 840-1.1.10.650.053 | 10:5 | Ruth Carter: lines 5 to 22 | Ruth Carter |
 | 840-1.1.10.650.054 | 10:23 | Leah Turner: line 23 | Leah Turner |
 | 840-1.1.10.650.055 | 10:24 | Tess Whitford: line 24 | Tess Whitford |
@@ -108,4 +108,4 @@ Craft: point of view.
 | 840-1.1.30.650.096 | 30:287 | Narrator outside any one person, or moving between people: lines 287 to 319; outside, nearest to Ahdia, then Ruth | Narrator outside any one person, or moving between people |
 | 840-1.1.30.650.097 | 30:323 | Ruth Carter: lines 323 to 355 | Ruth Carter |
 | 840-1.1.30.650.098 | 30:357 | Ahdia Bacchus: lines 357 to 363 | Ahdia Bacchus |
-| 840-1.1.30.650.099 | 30:367 | Harding Kain: lines 367 to 453 | Harding Kain |
+| 840-1.1.30.650.099 | 30:367 | Harding Kain: lines 367 to 455 | Harding Kain |

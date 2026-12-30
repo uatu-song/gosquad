@@ -10,16 +10,16 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 180-5.1.09.120.001 | 9:64 |  | Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop |
-| 180-5.1.09.120.002 | 9:65 |  | Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop |
-| 180-5.1.09.120.003 | 9:66 |  | Driver-side officer at the minivan stop |
-| 180-5.1.09.120.004 | 9:70 |  | Driver-side officer at the minivan stop |
-| 180-5.1.09.120.005 | 9:72 |  | Driver-side officer at the minivan stop |
-| 180-5.1.09.120.006 | 9:74 |  | Driver-side officer at the minivan stop |
-| 180-5.1.09.120.007 | 9:76 |  | Driver-side officer at the minivan stop |
-| 180-5.1.09.120.008 | 9:77 |  | Passenger-side officer at the minivan stop |
-| 180-5.1.09.120.009 | 9:79 |  | Driver-side officer at the minivan stop |
-| 180-5.1.09.120.010 | 9:81 |  | Driver-side officer at the minivan stop |
+| 180-5.1.09.120.001 | 9:63 |  | Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop |
+| 180-5.1.09.120.002 | 9:64 |  | Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop |
+| 180-5.1.09.120.003 | 9:65 |  | Driver-side officer at the minivan stop |
+| 180-5.1.09.120.004 | 9:69 |  | Driver-side officer at the minivan stop |
+| 180-5.1.09.120.005 | 9:71 |  | Driver-side officer at the minivan stop |
+| 180-5.1.09.120.006 | 9:73 |  | Driver-side officer at the minivan stop |
+| 180-5.1.09.120.007 | 9:75 |  | Driver-side officer at the minivan stop |
+| 180-5.1.09.120.008 | 9:76 |  | Passenger-side officer at the minivan stop |
+| 180-5.1.09.120.009 | 9:78 |  | Driver-side officer at the minivan stop |
+| 180-5.1.09.120.010 | 9:80 |  | Driver-side officer at the minivan stop |
 | 180-5.1.10.120.011 | 10:6 |  | Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop |
 | 180-5.1.10.120.012 | 10:7 |  | Passenger-side officer at the minivan stop |
 | 180-5.1.10.120.013 | 10:11 |  | Driver-side officer at the minivan stop |

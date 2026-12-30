@@ -16,14 +16,14 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-36.1.09.100.001 | 9:64 | lines 64 to 81 |  |
+| 100-36.1.09.100.001 | 9:63 | lines 63 to 80 |  |
 | 100-36.1.10.100.002 | 10:6 | lines 6 to 30 |  |
 
 ## 200 Fact
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-36.1.09.200.001 | 9:73 | it's her birthday |  |
+| 100-36.1.09.200.001 | 9:72 | it's her birthday |  |
 | 100-36.1.10.200.002 | 10:13 | six years old |  |
 
 ## 230 Body
@@ -36,7 +36,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-36.1.09.240.001 | 9:81 | cries |  |
+| 100-36.1.09.240.001 | 9:80 | cries |  |
 | 100-36.1.10.240.002 | 10:12 | terrified |  |
 | 100-36.1.10.240.003 | 10:18 | terrified | The minivan driver |
 | 100-36.1.10.240.004 | 10:26 | flinches |  |

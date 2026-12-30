@@ -161,7 +161,7 @@ say 117 leah
 229 workstation use
 243 laptops3 use
 255 workstation use
-267 kaincampaign use
+267 kainwealth use diamond heir; diamonds use
 279 clutchcam use
 285 laptops3 use
 # third pass: small props, places and real-world references
@@ -206,7 +206,6 @@ not 159 smoke1
 273 laptops3 use
 287 moffice use
 15 unpowered use
-27 kaincampaign use donors at the gala
 77 jericho_rescue use
 153 kainhunt use
 183 jericho_rescue use no Jericho

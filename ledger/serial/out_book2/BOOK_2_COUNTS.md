@@ -1,8 +1,8 @@
 # Book 2 so far: beats and rulings, NOT finished pages
 
 - Shots coded: 31, in chapters 1, 2, 3.
-- Rulings coded: 413 in force (245 for Book 2, 168 for the series). 6 replaced rulings are left out of the counts and listed at the end.
-- Not here: 61 rulings filed under another book.
+- Rulings coded: 416 in force (249 for Book 2, 167 for the series). 10 replaced rulings are left out of the counts and listed at the end.
+- Not here: 81 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - P numbers are provisional. Real numbers follow the order things appear on the finished pages.
 - Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.
@@ -14,15 +14,15 @@
 |---|---|---|---|
 | 100-1 | Firas Bacchus | 4 | 14 |
 | 100-2 | Ruth Carter |  | 36 |
-| 100-10 | Faraz Bacchus |  | 23 |
+| 100-10 | Faraz Bacchus |  | 21 |
 | 100-11 | Naima Bacchus |  | 16 |
 | 100-12 | Ahdia Bacchus | 4 | 92 |
 | 100-16 | Ben Bukowski |  | 10 |
 | 100-19 | Tess Whitford | 10 | 20 |
 | 100-20 | Victor Hernandez | 1 | 18 |
 | 100-21 | Leah Turner |  | 17 |
-| 100-22 | Dr. Jericho |  | 29 |
-| 100-23 | Harding Kain |  | 25 |
+| 100-22 | Dr. Jericho |  | 28 |
+| 100-23 | Harding Kain |  | 27 |
 | 100-32 | Chief John Whitford |  | 8 |
 | 100-55 | Director Harriet Bourn |  | 11 |
 | 100-66 | Dr. Ryu Matsuda |  | 17 |
@@ -30,7 +30,7 @@
 | 100-P1 | Korede Owolowo | 11 | 32 |
 | 100-P2 | Leta Owolowo | 3 | 17 |
 | 100-P3 | The riot cop kicked half a block | 1 |  |
-| 100-P4 | Geneva Windrow |  | 43 |
+| 100-P4 | Geneva Windrow |  | 45 |
 | 100-P5 | Isaiah Bennett |  | 4 |
 | 100-P6 | Officer Webb |  | 4 |
 | 100-P7 | Diana (Ahdia Prime) |  | 20 |
@@ -42,7 +42,7 @@
 | 180-1 | THE POLICE, everything | 5 | 33 |
 | 180-4 | TRIOMF and what Kain runs through it, everything |  | 12 |
 | 180-5 | Regular police officers | 5 | 7 |
-| 180-12 | Cosmic beings |  | 36 |
+| 180-12 | Cosmic beings |  | 40 |
 | 180-13 | Kain's copies |  | 9 |
 
 ## 190 Groups with no countable members (crowds, squads of police)
@@ -56,8 +56,8 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 195-8 | Bellatrix |  | 36 |
-| 195-P1 | Eidolon |  | 19 |
+| 195-8 | Bellatrix |  | 40 |
+| 195-P1 | Eidolon |  | 21 |
 | 195-P2 | The Helminth |  | 6 |
 
 ## 210 Tech: FAERIS and its parts
@@ -170,7 +170,7 @@
 
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
-| 530-3 | TRIOMF |  | 3 |
+| 530-2 | TRIOMF |  | 3 |
 | 530-P1 | The Conclave |  | 20 |
 
 ## 610 Abilities: powers
@@ -259,7 +259,6 @@
 | 720-P7 | Ahdia prime exists |  | 1 |
 | 720-P8 | Bellatrix is Naima |  | 1 |
 | 720-P9 | Jericho is the shooter |  | 1 |
-| 720-P10 | Jericho is Faraz |  | 1 |
 
 ## 730 Story: lore and world history
 
@@ -381,5 +380,9 @@ About method, tone or the book as a whole.
 - B-0125: TENTATIVE: moves 18 to 22 carry the riot in which Korede is saved and taken out of the fight (18), Leah is incapacitated saving him, Ruth faces the choice between him and Leta, and Leta is lost (22). Everything on the map is tentative and subject to change. (replaced by B-0136)
 - B-0201: Moves 19 and 20 are Tess scenes: impulsive moves that cost the team. (19: she goes at the visible Kain and misses; 20: she scrambles to cover it.) Tess's pieces: the f1 rook and the f-pawn. (replaced by B-0203)
 - B-0202: Move 19: Tess's impulsive move is against Kain by extension, meaning Chief Whitford. She could be defying her father or attacking him in some non-literal way that does not have the intended effect. (replaced by B-0203)
+- AR-0819: He is Faraz; revealed late in the arc. (replaced by B-0266)
+- CF-0751: Dr. Raz Jericho is Faraz, the father. Revealed late in the series. (replaced by B-0266)
+- CF-0752: Faraz returns as Dr. Raz Jericho. (replaced by B-0266)
 - I-0370: As Night Knight, Ben carries nothing in the field. (replaced by I-0371)
+- K-0514: Late in the series arc; book and chapter not placed (replaced by B-0266)
 - T-0674: The murder is the one constant across timelines. Preventing it leads to ruin each time. The reason is left as 'for some reason'. (replaced by T-0695)

@@ -21,7 +21,7 @@ Craft: literary devices.
 | 830-18.1.07.650.009 | 7:53 | The whole room was suddenly pitch black |  |
 | 830-18.1.07.650.010 | 7:71 | already pulled the trigger |  |
 | 830-18.1.08.650.011 | 8:40 | At Ahdia’s pyre |  |
-| 830-18.1.09.650.012 | 9:81 | frightened cry of a child |  |
+| 830-18.1.09.650.012 | 9:80 | frightened cry of a child |  |
 | 830-18.1.10.650.013 | 10:61 | saw Gloom Girl jump |  |
 | 830-18.1.11.650.014 | 11:10 | She was trapped |  |
 | 830-18.1.11.650.015 | 11:52 | I’m a freakin’ superhero |  |
@@ -56,4 +56,4 @@ Craft: literary devices.
 | 830-18.1.29.650.044 | 29:195 | She never got to say goodbye |  |
 | 830-18.1.30.650.045 | 30:191 | “You won’t,” |  |
 | 830-18.1.30.650.046 | 30:387 | Himself at forty, at fifty |  |
-| 830-18.1.30.650.047 | 30:453 | waiting to be worn |  |
+| 830-18.1.30.650.047 | 30:455 | waiting to be worn |  |

@@ -4,7 +4,7 @@ Craft: literary devices.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 209 |
+| 650 Occurs | 210 |
 
 ## 650 Occurs
 
@@ -65,10 +65,10 @@ Craft: literary devices.
 | 830-15.1.07.650.053 | 7:49 | What makes you think you’ll get the chance |  |
 | 830-15.1.08.650.054 | 8:5 | thought of their loved ones |  |
 | 830-15.1.08.650.055 | 8:26 | her heart dropped |  |
-| 830-15.1.09.650.056 | 9:18 | the training had no answer in it |  |
-| 830-15.1.09.650.057 | 9:26 | It’s been real quiet |  |
-| 830-15.1.09.650.058 | 9:57 | how did we all get out |  |
-| 830-15.1.09.650.059 | 9:64 | twice as likely to go wrong |  |
+| 830-15.1.09.650.056 | 9:17 | the training had no answer in it |  |
+| 830-15.1.09.650.057 | 9:25 | It’s been real quiet |  |
+| 830-15.1.09.650.058 | 9:56 | how did we all get out |  |
+| 830-15.1.09.650.059 | 9:63 | twice as likely to go wrong |  |
 | 830-15.1.10.650.060 | 10:38 | finding cover and maneuvering tight spaces |  |
 | 830-15.1.10.650.061 | 10:40 | a choice to make |  |
 | 830-15.1.10.650.062 | 10:60 | rude gesture |  |
@@ -218,4 +218,5 @@ Craft: literary devices.
 | 830-15.1.30.650.206 | 30:435 | That means something |  |
 | 830-15.1.30.650.207 | 30:439 | her death might have consequences |  |
 | 830-15.1.30.650.208 | 30:443 | it had a line through it |  |
-| 830-15.1.30.650.209 | 30:449 | Let me worry about the girl |  |
+| 830-15.1.30.650.209 | 30:449 | Ask yourself why |  |
+| 830-15.1.30.650.210 | 30:451 | She isn’t done with you, Kain |  |

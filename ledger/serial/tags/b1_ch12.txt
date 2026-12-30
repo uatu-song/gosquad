@@ -8,7 +8,7 @@ say 91 ruth,firas,tess,victor,leah
 9 ruth know saw Gloom Girl vanish off the bridge; gloomjump use reappeared four blocks inland, unhurt; ruth look arms folded; ruth feel struggling to believe it
 11 victor,walltv use
 13 gloomjump use on the news, vanishing; anchor act reports it; helo use footage; tess,watched theme; ccpd act withhold speculation
-15 kain,rings,kainsuit wear; kaincampaign use ad; ruth,walltv use turns it off; ruth,kain bond
+15 kain,rings,kainsuit wear; kainads use promises a city that felt safe again; kain,fearsell theme; ruth,walltv use turns it off; ruth,kain bond
 17 rocketmystery use; victor know guesses they teleported; rocket use; clock when the warehouse night
 19 tess look hood up, cross-legged; tess,hoodie wear; tess feel hopeful it was her; tess fact guesses her powers are panic-based
 21 leah act none can repeat it; leah body sore left shoulder; superkick use

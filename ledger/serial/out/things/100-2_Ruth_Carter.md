@@ -38,8 +38,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.07.100.007 | 7:5 | lines 5 to 29 |  |
 | 100-2.1.07.100.008 | 7:38 | lines 38 to 71 |  |
 | 100-2.1.08.100.009 | 8:5 | lines 5 to 40 |  |
-| 100-2.1.09.100.010 | 9:17 | line 17 |  |
-| 100-2.1.09.100.011 | 9:20 | lines 20 to 81 |  |
+| 100-2.1.09.100.010 | 9:16 | line 16 |  |
+| 100-2.1.09.100.011 | 9:19 | lines 19 to 80 |  |
 | 100-2.1.10.100.012 | 10:6 | lines 6 to 61 |  |
 | 100-2.1.12.100.013 | 12:1 | lines 1 to 187 |  |
 | 100-2.1.14b.100.014 | 14b:81 | lines 81 to 93 |  |
@@ -64,7 +64,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 ## 110 Named
 
-1:72, 1:73, 1:78, 3:7, 3:10, 3:11, 3:13, 3:15, 3:17, 3:19, 3:20, 3:22, 3:23, 3:35, 3:36, 3:37, 3:39, 3:45, 3:46, 3:49, 3:51, 3:53, 3:55, 3:56, 3:58, 3:60, 3:62, 3:64, 3:68, 3:69, 3:71, 3:73, 3:76, 3:81, 3:82, 3:83, 3:84, 3:86, 4:7, 4:13, 4:14, 4:16, 4:20, 4:23, 4:25, 4:32, 4:34, 4:40, 4:42, 4:44, 4:46, 4:47, 4:61, 5:5, 5:6, 5:15, 5:16, 5:18, 5:21, 5:23, 5:25, 5:26, 5:31, 5:32, 5:33, 5:37, 5:38, 5:40, 5:46, 5:48, 5:49, 5:51, 5:53, 5:56, 5:58, 5:60, 5:61, 5:69, 5:70, 5:78, 6:7, 6:10, 6:11, 6:12, 6:14, 6:16, 6:17, 6:18, 6:20, 6:21, 6:22, 6:23, 6:25, 6:27, 6:29, 6:30, 6:31, 6:32, 6:33, 6:34, 6:36, 6:39, 6:40, 7:5, 7:8, 7:12, 7:14, 7:18, 7:20, 7:22, 7:23, 7:24, 7:25, 7:26, 7:27, 7:29, 7:30, 7:39, 7:44, 7:46, 7:47, 7:51, 7:52, 7:57, 7:58, 7:59, 7:60, 7:62, 7:67, 7:70, 8:5, 8:8, 8:12, 8:20, 8:21, 8:22, 8:25, 8:26, 8:27, 8:30, 8:31, 8:32, 8:34, 8:35, 8:37, 8:38, 8:39, 9:17, 9:18, 9:21, 9:22, 9:24, 9:25, 9:27, 9:30, 9:31, 9:32, 9:34, 9:36, 9:38, 9:40, 9:43, 9:45, 9:47, 9:50, 9:51, 9:53, 9:54, 9:55, 9:57, 9:58, 9:59, 9:62, 9:64, 9:67, 9:69, 10:9, 10:17, 10:22, 10:27, 10:28, 10:34, 10:35, 10:36, 10:38, 10:40, 10:41, 10:47, 10:49, 10:53, 10:60, 12:5, 12:9, 12:15, 12:53, 12:57, 12:77, 12:95, 12:111, 12:117, 12:119, 12:133, 12:157, 12:159, 12:161, 12:165, 12:167, 12:185, 13:85, 13:87, 14b:59, 14b:81, 14b:93, 14b:111, 16:9, 16:73, 16:127, 16:131, 16:139, 17:89, 17:243, 17:245, 18:1, 18:5, 18:15, 18:33, 18:37, 18:41, 18:45, 18:57, 18:69, 18:83, 18:87, 18:95, 18:99, 18:107, 18:115, 18:131, 18:137, 18:149, 18:155, 19:1, 19:9, 19:13, 19:17, 19:21, 19:25, 19:33, 19:39, 19:45, 19:49, 19:53, 19:59, 19:61, 19:69, 19:75, 19:79, 19:87, 19:97, 19:103, 19:115, 19:119, 19:121, 19:127, 19:129, 19:141, 19:161, 19:165, 19:175, 19:199, 20:1, 20:15, 20:19, 20:25, 20:27, 20:35, 20:39, 20:51, 20:67, 20:79, 20:81, 20:91, 20:103, 20:111, 20:119, 20:127, 20:131, 20:143, 20:147, 20:167, 20:185, 20:187, 20:189, 20:197, 20:201, 20:211, 20:225, 20:233, 20:243, 20:253, 20:261, 20:271, 20:275, 20:285, 20:289, 20:291, 20:295, 21:5, 21:13, 21:45, 22:33, 22:67, 22:69, 22:183, 22:187, 22:191, 23:61, 23:81, 23:89, 23:113, 23:127, 23:145, 23:151, 23:157, 23:167, 23:171, 23:175, 23:201, 23:211, 23:229, 23:233, 23:237, 24:53, 24:55, 24:59, 24:73, 24:103, 24:165, 24:169, 25:5, 25:9, 25:11, 25:19, 25:21, 25:25, 25:29, 25:49, 25:53, 25:73, 25:81, 25:85, 25:87, 25:91, 26:7, 26:29, 26:131, 26:175, 27:11, 27:21, 27:31, 28:9, 28:29, 28:33, 28:57, 28:71, 28:75, 28:113, 28:119, 28:145, 28:161, 29:15, 29:25, 29:33, 29:43, 29:145, 29:187, 30:127, 30:137, 30:143, 30:145, 30:163, 30:171, 30:179, 30:309, 30:311, 30:313, 30:319, 30:325, 30:329, 30:333, 30:345, 30:355
+1:72, 1:73, 1:78, 3:7, 3:10, 3:11, 3:13, 3:15, 3:17, 3:19, 3:20, 3:22, 3:23, 3:35, 3:36, 3:37, 3:39, 3:45, 3:46, 3:49, 3:51, 3:53, 3:55, 3:56, 3:58, 3:60, 3:62, 3:64, 3:68, 3:69, 3:71, 3:73, 3:76, 3:81, 3:82, 3:83, 3:84, 3:86, 4:7, 4:13, 4:14, 4:16, 4:20, 4:23, 4:25, 4:32, 4:34, 4:40, 4:42, 4:44, 4:46, 4:47, 4:61, 5:5, 5:6, 5:15, 5:16, 5:18, 5:21, 5:23, 5:25, 5:26, 5:31, 5:32, 5:33, 5:37, 5:38, 5:40, 5:46, 5:48, 5:49, 5:51, 5:53, 5:56, 5:58, 5:60, 5:61, 5:69, 5:70, 5:78, 6:7, 6:10, 6:11, 6:12, 6:14, 6:16, 6:17, 6:18, 6:20, 6:21, 6:22, 6:23, 6:25, 6:27, 6:29, 6:30, 6:31, 6:32, 6:33, 6:34, 6:36, 6:39, 6:40, 7:5, 7:8, 7:12, 7:14, 7:18, 7:20, 7:22, 7:23, 7:24, 7:25, 7:26, 7:27, 7:29, 7:30, 7:39, 7:44, 7:46, 7:47, 7:51, 7:52, 7:57, 7:58, 7:59, 7:60, 7:62, 7:67, 7:70, 8:5, 8:8, 8:12, 8:20, 8:21, 8:22, 8:25, 8:26, 8:27, 8:30, 8:31, 8:32, 8:34, 8:35, 8:37, 8:38, 8:39, 9:16, 9:17, 9:20, 9:21, 9:23, 9:24, 9:26, 9:29, 9:30, 9:31, 9:33, 9:35, 9:37, 9:39, 9:42, 9:44, 9:46, 9:49, 9:50, 9:52, 9:53, 9:54, 9:56, 9:57, 9:58, 9:61, 9:63, 9:66, 9:68, 10:9, 10:17, 10:22, 10:27, 10:28, 10:34, 10:35, 10:36, 10:38, 10:40, 10:41, 10:47, 10:49, 10:53, 10:60, 12:5, 12:9, 12:15, 12:53, 12:57, 12:77, 12:95, 12:111, 12:117, 12:119, 12:133, 12:157, 12:159, 12:161, 12:165, 12:167, 12:185, 13:85, 13:87, 14b:59, 14b:81, 14b:93, 14b:111, 16:9, 16:73, 16:127, 16:131, 16:139, 17:89, 17:243, 17:245, 18:1, 18:5, 18:15, 18:33, 18:37, 18:41, 18:45, 18:57, 18:69, 18:83, 18:87, 18:95, 18:99, 18:107, 18:115, 18:131, 18:137, 18:149, 18:155, 19:1, 19:9, 19:13, 19:17, 19:21, 19:25, 19:33, 19:39, 19:45, 19:49, 19:53, 19:59, 19:61, 19:69, 19:75, 19:79, 19:87, 19:97, 19:103, 19:115, 19:119, 19:121, 19:127, 19:129, 19:141, 19:161, 19:165, 19:175, 19:199, 20:1, 20:15, 20:19, 20:25, 20:27, 20:35, 20:39, 20:51, 20:67, 20:79, 20:81, 20:91, 20:103, 20:111, 20:119, 20:127, 20:131, 20:143, 20:147, 20:167, 20:185, 20:187, 20:189, 20:197, 20:201, 20:211, 20:225, 20:233, 20:243, 20:253, 20:261, 20:271, 20:275, 20:285, 20:289, 20:291, 20:295, 21:5, 21:13, 21:45, 22:33, 22:67, 22:69, 22:183, 22:187, 22:191, 23:61, 23:81, 23:89, 23:113, 23:127, 23:145, 23:151, 23:157, 23:167, 23:171, 23:175, 23:201, 23:211, 23:229, 23:233, 23:237, 24:53, 24:55, 24:59, 24:73, 24:103, 24:165, 24:169, 25:5, 25:9, 25:11, 25:19, 25:21, 25:25, 25:29, 25:49, 25:53, 25:73, 25:81, 25:85, 25:87, 25:91, 26:7, 26:29, 26:131, 26:175, 27:11, 27:21, 27:31, 28:9, 28:29, 28:33, 28:57, 28:71, 28:75, 28:113, 28:119, 28:145, 28:161, 29:15, 29:25, 29:33, 29:43, 29:145, 29:187, 30:127, 30:137, 30:143, 30:145, 30:163, 30:171, 30:179, 30:309, 30:311, 30:313, 30:319, 30:325, 30:329, 30:333, 30:345, 30:355
 
 ## 200 Fact
 
@@ -81,8 +81,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.04.200.009 | 4:64 | does it for the gunshot victims she couldn't save |  |
 | 100-2.1.04.200.010 | 4:65 | trained medic |  |
 | 100-2.1.05.200.011 | 5:6 | her idea, to prevent broken ribs | Firas's black tactical body armor |
-| 100-2.1.09.200.012 | 9:30 | the best of them, more graceful than Firas |  |
-| 100-2.1.09.200.013 | 9:64 | knows stops go wrong at night |  |
+| 100-2.1.09.200.012 | 9:29 | the best of them, more graceful than Firas |  |
+| 100-2.1.09.200.013 | 9:63 | knows stops go wrong at night |  |
 | 100-2.1.10.200.014 | 10:37 | finds an extra gear when a teammate needs help |  |
 | 100-2.1.12.200.015 | 12:95 | a doctor, real name Ruth Carter |  |
 | 100-2.1.13.200.016 | 13:85 | "Dr. Carter", known to CADENS |  |
@@ -156,11 +156,11 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.08.230.009 | 8:12 | moves carefully |  |
 | 100-2.1.08.230.010 | 8:14 | no burns, no blood |  |
 | 100-2.1.08.230.011 | 8:39 | numb |  |
-| 100-2.1.09.230.012 | 9:30 | struggles in third |  |
-| 100-2.1.09.230.013 | 9:31 | out of breath |  |
-| 100-2.1.09.230.014 | 9:39 | sloppy tonight |  |
-| 100-2.1.09.230.015 | 9:55 | was knocked out |  |
-| 100-2.1.09.230.016 | 9:57 | head knocked hard |  |
+| 100-2.1.09.230.012 | 9:29 | struggles in third |  |
+| 100-2.1.09.230.013 | 9:30 | out of breath |  |
+| 100-2.1.09.230.014 | 9:38 | sloppy tonight |  |
+| 100-2.1.09.230.015 | 9:54 | was knocked out |  |
+| 100-2.1.09.230.016 | 9:56 | head knocked hard |  |
 | 100-2.1.10.230.017 | 10:37 | back in form |  |
 | 100-2.1.18.230.018 | 18:83 | feels no change |  |
 | 100-2.1.18.230.019 | 18:119 | lungs tight |  |
@@ -224,17 +224,17 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.08.240.036 | 8:32 | voice cracks |  |
 | 100-2.1.08.240.037 | 8:35 |  |  |
 | 100-2.1.08.240.038 | 8:37 | can't look away |  |
-| 100-2.1.09.240.039 | 9:17 | ruminates on police bigotry |  |
-| 100-2.1.09.240.040 | 9:18 | distracted by the warehouse |  |
-| 100-2.1.09.240.041 | 9:19 |  |  |
-| 100-2.1.09.240.042 | 9:22 | absent |  |
-| 100-2.1.09.240.043 | 9:38 | defensive |  |
-| 100-2.1.09.240.044 | 9:40 | admits she's distracted |  |
-| 100-2.1.09.240.045 | 9:45 | sorry |  |
-| 100-2.1.09.240.046 | 9:47 | searching |  |
-| 100-2.1.09.240.047 | 9:51 | angry with herself |  |
-| 100-2.1.09.240.048 | 9:53 | can't let it go |  |
-| 100-2.1.09.240.049 | 9:57 |  |  |
+| 100-2.1.09.240.039 | 9:16 | ruminates on police bigotry |  |
+| 100-2.1.09.240.040 | 9:17 | distracted by the warehouse |  |
+| 100-2.1.09.240.041 | 9:18 |  |  |
+| 100-2.1.09.240.042 | 9:21 | absent |  |
+| 100-2.1.09.240.043 | 9:37 | defensive |  |
+| 100-2.1.09.240.044 | 9:39 | admits she's distracted |  |
+| 100-2.1.09.240.045 | 9:44 | sorry |  |
+| 100-2.1.09.240.046 | 9:46 | searching |  |
+| 100-2.1.09.240.047 | 9:50 | angry with herself |  |
+| 100-2.1.09.240.048 | 9:52 | can't let it go |  |
+| 100-2.1.09.240.049 | 9:56 |  |  |
 | 100-2.1.10.240.050 | 10:17 | forced calm |  |
 | 100-2.1.10.240.051 | 10:27 | relieved |  |
 | 100-2.1.10.240.052 | 10:37 | laser-focused |  |
@@ -315,7 +315,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.07.300.024 | 7:23 | catpass over the crate | Parkour and freerunning |
 | 100-2.1.07.300.025 | 7:55 |  | Stealth and disappearing |
 | 100-2.1.08.300.026 | 8:21 |  | Medicine |
-| 100-2.1.09.300.027 | 9:30 |  | Leah Turner, Tess Whitford, Parkour and freerunning |
+| 100-2.1.09.300.027 | 9:29 |  | Leah Turner, Tess Whitford, Parkour and freerunning |
 | 100-2.1.10.300.028 | 10:34 | follows by rooftop | Parkour and freerunning |
 | 100-2.1.10.300.029 | 10:37 | best when not thinking | Parkour and freerunning |
 | 100-2.1.10.300.030 | 10:38 | must anticipate her | Tactics and planning |
@@ -363,7 +363,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.06.320.002 | 6:34 | jumping gracefully feet first through | Drop |
 | 100-2.1.07.320.003 | 7:23 | did a catpass over the crate | Catpass |
 | 100-2.1.07.320.004 | 7:55 | silent-ran in a direction | Sprint or running line |
-| 100-2.1.09.320.005 | 9:30 | the unspoken race | Sprint or running line |
+| 100-2.1.09.320.005 | 9:29 | the unspoken race | Sprint or running line |
 | 100-2.1.10.320.006 | 10:34 | flitted from rooftop to rooftop | Leap or jump |
 | 100-2.1.10.320.007 | 10:37 | Her best freerunning always came | Sprint or running line |
 | 100-2.1.18.320.008 | 18:107 | dropping through the fire escape | Drop |
@@ -397,7 +397,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.01.400.002 | 1:22 | Affirmative, |  |
 | 100-2.1.01.400.003 | 1:29 | Record time, Rogue leader, |  |
 | 100-2.1.01.400.004 | 1:31 | Hang tight, |  |
-| 100-2.1.01.400.005 | 1:33 | Some campaign stop for a politician. What do you care, Rogue leader? |  |
+| 100-2.1.01.400.005 | 1:33 | Some charity gala for the rich. What do you care, Rogue leader? |  |
 | 100-2.1.01.400.006 | 1:41 | Copy. Be careful, leader, |  |
 | 100-2.1.01.400.007 | 1:60 | Come in, leader, |  |
 | 100-2.1.01.400.008 | 1:62 | Status? |  |
@@ -487,30 +487,30 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.07.400.092 | 7:27 | We gotta get out of here, |  |
 | 100-2.1.07.400.093 | 7:29 | Ahdia?! |  |
 | 100-2.1.07.400.094 | 7:44 | Heard this was where the party was, |  |
-| 100-2.1.07.400.095 | 7:48 | The voters are going to want to know your stance on women's issues, Ha |  |
+| 100-2.1.07.400.095 | 7:48 | Your customers are going to want to know your stance on women's issues |  |
 | 100-2.1.07.400.096 | 7:59 | Night Knight! |  |
 | 100-2.1.07.400.097 | 7:68 | Where's Kain? |  |
 | 100-2.1.07.400.098 | 7:70 | Scatter! |  |
 | 100-2.1.08.400.099 | 8:27 | Where's Ahdia? |  |
 | 100-2.1.08.400.100 | 8:30 | We have to go back in! |  |
 | 100-2.1.08.400.101 | 8:32 | She saved us somehow! We have to— |  |
-| 100-2.1.09.400.102 | 9:22 | Yeah, |  |
-| 100-2.1.09.400.103 | 9:25 | Gloomy? |  |
-| 100-2.1.09.400.104 | 9:27 | Let's do it, then, |  |
-| 100-2.1.09.400.105 | 9:32 | Yeah, |  |
-| 100-2.1.09.400.106 | 9:34 | Do what? |  |
-| 100-2.1.09.400.107 | 9:36 | Of course I am, |  |
-| 100-2.1.09.400.108 | 9:38 | How? |  |
-| 100-2.1.09.400.109 | 9:40 | You're right. I am distracted, |  |
-| 100-2.1.09.400.110 | 9:43 | I mean, |  |
-| 100-2.1.09.400.111 | 9:45 | I'm sorry, Gloomy. |  |
-| 100-2.1.09.400.112 | 9:47 | I feel like we all just wanted to accept it so we don't have to think  |  |
-| 100-2.1.09.400.113 | 9:51 | Lea, |  |
-| 100-2.1.09.400.114 | 9:53 | I wish I can just let it go. But honestly, the weirdest part is Ahdia. |  |
-| 100-2.1.09.400.115 | 9:55 | Yeah. I saw her get shot. There was blood on her clothes. Then I got k |  |
-| 100-2.1.09.400.116 | 9:57 | I thought of that. But the blood . . . and then how did we all get out |  |
-| 100-2.1.09.400.117 | 9:62 | Put eyes on, Gloomy, |  |
-| 100-2.1.09.400.118 | 9:67 | Gloomy, you got audio? |  |
+| 100-2.1.09.400.102 | 9:21 | Yeah, |  |
+| 100-2.1.09.400.103 | 9:24 | Gloomy? |  |
+| 100-2.1.09.400.104 | 9:26 | Let's do it, then, |  |
+| 100-2.1.09.400.105 | 9:31 | Yeah, |  |
+| 100-2.1.09.400.106 | 9:33 | Do what? |  |
+| 100-2.1.09.400.107 | 9:35 | Of course I am, |  |
+| 100-2.1.09.400.108 | 9:37 | How? |  |
+| 100-2.1.09.400.109 | 9:39 | You're right. I am distracted, |  |
+| 100-2.1.09.400.110 | 9:42 | I mean, |  |
+| 100-2.1.09.400.111 | 9:44 | I'm sorry, Gloomy. |  |
+| 100-2.1.09.400.112 | 9:46 | I feel like we all just wanted to accept it so we don't have to think  |  |
+| 100-2.1.09.400.113 | 9:50 | Lea, |  |
+| 100-2.1.09.400.114 | 9:52 | I wish I can just let it go. But honestly, the weirdest part is Ahdia. |  |
+| 100-2.1.09.400.115 | 9:54 | Yeah. I saw her get shot. There was blood on her clothes. Then I got k |  |
+| 100-2.1.09.400.116 | 9:56 | I thought of that. But the blood . . . and then how did we all get out |  |
+| 100-2.1.09.400.117 | 9:61 | Put eyes on, Gloomy, |  |
+| 100-2.1.09.400.118 | 9:66 | Gloomy, you got audio? |  |
 | 100-2.1.10.400.119 | 10:9 | Confirmed, Gloom Girl, |  |
 | 100-2.1.10.400.120 | 10:17 | Stand down, Gloomy, |  |
 | 100-2.1.10.400.121 | 10:22 | Gloom Girl! |  |
@@ -767,15 +767,15 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.08.500.044 | 8:31 | holds her back | Ben Bukowski |
 | 100-2.1.08.500.045 | 8:34 |  | Tess Whitford |
 | 100-2.1.08.500.046 | 8:38 | firm with her | Leah Turner |
-| 100-2.1.09.500.047 | 9:25 | asks her view | Tess Whitford |
-| 100-2.1.09.500.048 | 9:31 | checks on her | Leah Turner |
-| 100-2.1.09.500.049 | 9:33 | offers her an out | Leah Turner |
-| 100-2.1.09.500.050 | 9:35 | worried for her | Tess Whitford |
-| 100-2.1.09.500.051 | 9:36 | worried | Firas Bacchus |
-| 100-2.1.09.500.052 | 9:37 | presses | Leah Turner |
-| 100-2.1.09.500.053 | 9:45 |  | Tess Whitford |
-| 100-2.1.09.500.054 | 9:50 | scolds her | Leah Turner |
-| 100-2.1.09.500.055 | 9:52 | backs her | Leah Turner |
+| 100-2.1.09.500.047 | 9:24 | asks her view | Tess Whitford |
+| 100-2.1.09.500.048 | 9:30 | checks on her | Leah Turner |
+| 100-2.1.09.500.049 | 9:32 | offers her an out | Leah Turner |
+| 100-2.1.09.500.050 | 9:34 | worried for her | Tess Whitford |
+| 100-2.1.09.500.051 | 9:35 | worried | Firas Bacchus |
+| 100-2.1.09.500.052 | 9:36 | presses | Leah Turner |
+| 100-2.1.09.500.053 | 9:44 |  | Tess Whitford |
+| 100-2.1.09.500.054 | 9:49 | scolds her | Leah Turner |
+| 100-2.1.09.500.055 | 9:51 | backs her | Leah Turner |
 | 100-2.1.10.500.056 | 10:43 | asks if he's okay | Ben Bukowski |
 | 100-2.1.10.500.057 | 10:61 |  | Tess Whitford |
 | 100-2.1.12.500.058 | 12:5 | ordered him to bed | Firas Bacchus |
@@ -910,7 +910,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.07.600.045 | 7:14 | motions at the crate |  |
 | 100-2.1.07.600.046 | 7:27 | wants out |  |
 | 100-2.1.07.600.047 | 7:46 | stays quiet |  |
-| 100-2.1.07.600.048 | 7:48 | threatens him with voters |  |
+| 100-2.1.07.600.048 | 7:48 | threatens him with his customers |  |
 | 100-2.1.07.600.049 | 7:55 | runs for a gap |  |
 | 100-2.1.07.600.050 | 7:57 | runs into Night Knight |  |
 | 100-2.1.07.600.051 | 7:62 | goes back in |  |
@@ -922,13 +922,13 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.08.600.057 | 8:27 | calls for Ahdia |  |
 | 100-2.1.08.600.058 | 8:30 | starts for the fire |  |
 | 100-2.1.08.600.059 | 8:39 | is led away |  |
-| 100-2.1.09.600.060 | 9:25 | leads |  |
-| 100-2.1.09.600.061 | 9:27 | decides to go |  |
-| 100-2.1.09.600.062 | 9:34 | dodges |  |
-| 100-2.1.09.600.063 | 9:43 | makes them talk about it |  |
-| 100-2.1.09.600.064 | 9:52 | had called for backup before going in |  |
-| 100-2.1.09.600.065 | 9:64 | plans a way down |  |
-| 100-2.1.09.600.066 | 9:69 | listen in | Leah Turner |
+| 100-2.1.09.600.060 | 9:24 | leads |  |
+| 100-2.1.09.600.061 | 9:26 | decides to go |  |
+| 100-2.1.09.600.062 | 9:33 | dodges |  |
+| 100-2.1.09.600.063 | 9:42 | makes them talk about it |  |
+| 100-2.1.09.600.064 | 9:51 | had called for backup before going in |  |
+| 100-2.1.09.600.065 | 9:63 | plans a way down |  |
+| 100-2.1.09.600.066 | 9:68 | listen in | Leah Turner |
 | 100-2.1.10.600.067 | 10:9 | orders them not to engage |  |
 | 100-2.1.10.600.068 | 10:17 | orders stand down |  |
 | 100-2.1.10.600.069 | 10:22 | orders her back |  |
@@ -1102,10 +1102,10 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.05.610.025 | 5:58 |  | Firas Bacchus |
 | 100-2.1.06.610.026 | 6:40 | hands on the lid | The box that holds the Hyper Seed |
 | 100-2.1.07.610.027 | 7:60 | hands them over | Tess Whitford, The squad's infrared goggles |
-| 100-2.1.09.610.028 | 9:17 |  | Ruth's phone, The utility belts |
-| 100-2.1.09.610.029 | 9:32 |  | The hydration pack, The utility belts |
-| 100-2.1.09.610.030 | 9:62 | orders eyes on | The squad's ham radios |
-| 100-2.1.09.610.031 | 9:67 |  | The squad's ham radios |
+| 100-2.1.09.610.028 | 9:16 |  | Ruth's phone, The utility belts |
+| 100-2.1.09.610.029 | 9:31 |  | The hydration pack, The utility belts |
+| 100-2.1.09.610.030 | 9:61 | orders eyes on | The squad's ham radios |
+| 100-2.1.09.610.031 | 9:66 |  | The squad's ham radios |
 | 100-2.1.10.610.032 | 10:22 |  | The squad's ham radios |
 | 100-2.1.10.610.033 | 10:27 |  | Ruth's binoculars |
 | 100-2.1.10.610.034 | 10:29 | calls the retreat | The squad's ham radios |
@@ -1142,7 +1142,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.07.620.004 | 7:48 | he is Kain |  |
 | 100-2.1.07.620.005 | 7:61 | the squad by motion |  |
 | 100-2.1.08.620.006 | 8:32 | "She saved us somehow!" |  |
-| 100-2.1.09.620.007 | 9:55 | saw her shot, then gone |  |
+| 100-2.1.09.620.007 | 9:54 | saw her shot, then gone |  |
 | 100-2.1.12.620.008 | 12:9 | saw Gloom Girl vanish off the bridge |  |
 | 100-2.1.12.620.009 | 12:53 |  | Tess is the Police Chief's daughter |
 | 100-2.1.12.620.010 | 12:57 | from the singles |  |
@@ -1221,7 +1221,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.05.800.006 | 5:51 | "just not well enough" | Worthy vs useful |
 | 100-2.1.08.800.007 | 8:35 |  | Grief and how to carry it |
 | 100-2.1.08.800.008 | 8:40 |  | Grief and how to carry it |
-| 100-2.1.09.800.009 | 9:47 | "we all just wanted to accept it" | Avoidance vs action |
+| 100-2.1.09.800.009 | 9:46 | "we all just wanted to accept it" | Avoidance vs action |
 | 100-2.1.12.800.010 | 12:111 | exposure that gives hope | Hope and what sustains it |
 | 100-2.1.12.800.011 | 12:165 |  | Ordinary people choosing to act |
 | 100-2.1.12.800.012 | 12:185 | "You process it"; good enough to deserve being alive | Grief and how to carry it, Worthy vs useful |
@@ -1293,10 +1293,10 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.07.850.008 | 7:26 | lines 26 to 27 |  |
 | 100-2.1.07.850.009 | 7:47 | lines 47 to 71 |  |
 | 100-2.1.08.850.010 | 8:5 | lines 5 to 40 |  |
-| 100-2.1.09.850.011 | 9:17 | lines 17 to 40; 28 and 29 step back to the narrator |  |
-| 100-2.1.09.850.012 | 9:41 | lines 41 to 47 |  |
-| 100-2.1.09.850.013 | 9:49 | lines 49 to 57 |  |
-| 100-2.1.09.850.014 | 9:59 | lines 59 to 81 |  |
+| 100-2.1.09.850.011 | 9:16 | lines 16 to 39; 27 and 28 step back to the narrator |  |
+| 100-2.1.09.850.012 | 9:40 | lines 40 to 46 |  |
+| 100-2.1.09.850.013 | 9:48 | lines 48 to 56 |  |
+| 100-2.1.09.850.014 | 9:58 | lines 58 to 80 |  |
 | 100-2.1.10.850.015 | 10:5 | lines 5 to 22 |  |
 | 100-2.1.10.850.016 | 10:27 | lines 27 to 29 |  |
 | 100-2.1.10.850.017 | 10:34 | lines 34 to 50; 48 is on the train with Victor |  |
@@ -1343,9 +1343,9 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-2.1.07.860.028 | 7:48 | your stance on women’s issues | Sarcasm, Satire (police, media, politics, bureaucracy) |
 | 100-2.1.07.860.029 | 7:48 | that particular demographic | Sarcasm, Gallows humor |
 | 100-2.1.07.860.030 | 7:59 | about to get brained | Gallows humor |
-| 100-2.1.09.860.031 | 9:34 | Do what | Awkwardness |
-| 100-2.1.09.860.032 | 9:47 | hallucinatory side effects | Absurd image or comparison |
-| 100-2.1.09.860.033 | 9:51 | whatever meds she’s on myself | Self-deprecating, Gallows humor |
+| 100-2.1.09.860.031 | 9:33 | Do what | Awkwardness |
+| 100-2.1.09.860.032 | 9:46 | hallucinatory side effects | Absurd image or comparison |
+| 100-2.1.09.860.033 | 9:50 | whatever meds she’s on myself | Self-deprecating, Gallows humor |
 | 100-2.1.10.860.034 | 10:47 | taking a taxi | Banter and teasing |
 | 100-2.1.10.860.035 | 10:49 | Elvis has left the building | Pop-culture jokes |
 | 100-2.1.12.860.036 | 12:53 | Gloomy | Awkwardness |

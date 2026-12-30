@@ -21,7 +21,7 @@ Abilities: parkour and freerunning moves.
 | 630-2.1.06.650.009 | 6:27 | she darted forward | Ahdia Bacchus |
 | 630-2.1.07.650.010 | 7:55 | silent-ran in a direction | Ruth Carter |
 | 630-2.1.07.650.011 | 7:63 | an amorphous freerunning track | The Go Squad |
-| 630-2.1.09.650.012 | 9:30 | the unspoken race | Leah Turner, Tess Whitford, Ruth Carter |
+| 630-2.1.09.650.012 | 9:29 | the unspoken race | Leah Turner, Tess Whitford, Ruth Carter |
 | 630-2.1.10.650.013 | 10:24 | sprinted up from behind | Tess Whitford |
 | 630-2.1.10.650.014 | 10:30 | sprinted down the alleyway | Tess Whitford, Leah Turner |
 | 630-2.1.10.650.015 | 10:37 | Her best freerunning always came | Ruth Carter |

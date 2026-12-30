@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (19)
+## Rulings (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,3 +25,5 @@ Beats and rulings, not finished pages.
 | 195-P1.2.r00.900.017 | B-0218 | Ruled | Leta Owolowo is Black, of Nigerian descent (as is her brother Korede). Relevant to the racist fear Eidolon stokes at the climax: she is a target of it too. | Leta Owolowo, Korede Owolowo |
 | 195-P1.2.r00.900.018 | B-0219 | Ruled | Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided. | Leta Owolowo, Ruth Carter, The second march and riot |
 | 195-P1.2.r00.900.019 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Ruth Carter, Harding Kain, Dr. Jericho, Leta Owolowo |
+| 195-P1.2.r00.900.020 | B-0242 | Ruled | Book 2 gets a scene showing Bellatrix tearing a fragment of fear out of a single whole being. The being is not from Earth or the third dimension. Placement in the book not set. | Bellatrix |
+| 195-P1.2.r00.900.021 | B-0244 | Ruled | Geneva was the avatar Bellatrix was going to use. When Geneva dies, Bellatrix has to back the remaining horse, Kain. The tearing of the fear fragment after Geneva's death is accepted as the best working reading ('the best we have to work with'). | Bellatrix, Harding Kain, Geneva Windrow |

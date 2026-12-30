@@ -6,7 +6,7 @@ pov 285-285 narr with Ahdia
 pov 287-319 narr outside, nearest to Ahdia, then Ruth
 pov 323-355 ruth
 pov 357-363 ahdia
-pov 367-453 kain
+pov 367-455 kain
 act 345-353 run The squad glide off the highest roof
 13 met worn the Dr. off his name
 21 met let that sit where it landed
@@ -92,8 +92,8 @@ act 345-353 run The squad glide off the highest roof
 435 for That means something
 439 for her death might have consequences
 443 for it had a line through it | J dark narr thin and it was cheap
-449 for Let me worry about the girl
-453 cli waiting to be worn | met waiting to be worn
+449 for Ask yourself why
+455 cli waiting to be worn | met waiting to be worn
 13 per Twelve hours of debriefing had worn the Dr. off
 29 rep Same desk, same wall of nothing | iro then written it up as a result
 37 iro Fine, just dandy
@@ -151,8 +151,8 @@ act 345-353 run The squad glide off the highest roof
 439 rep It means her death might have
 443 rep It was thin and it was cheap and it had a line through it
 449 met decided in a room he had not been invited into
-451 per The door took her and closed
-453 met the rows of himself
+453 per The door took her and closed
+455 met the rows of himself
 1 sym The fog came up around the print of her skin | per held the cold of four hundred feet of rock
 33 iro she was still not going to mention it
 41 iro squared a folder she did not open
@@ -173,3 +173,4 @@ act 345-353 run The squad glide off the highest roof
 115 met She could put all of that on this desk
 229 met it came out where it had to
 389 met The accounting on it was clean
+451 for She isn’t done with you, Kain

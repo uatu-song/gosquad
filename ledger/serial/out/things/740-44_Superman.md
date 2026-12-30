@@ -10,5 +10,5 @@ Story: real-world references (films, games, brands, songs, people).
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 740-44.1.09.610.001 | 9:28 | "birds or planes" |  |
+| 740-44.1.09.610.001 | 9:27 | "birds or planes" |  |
 | 740-44.1.12.610.002 | 12:7 |  |  |

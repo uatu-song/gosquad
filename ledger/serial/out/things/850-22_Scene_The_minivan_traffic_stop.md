@@ -10,5 +10,5 @@ Craft: action scenes.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 850-22.1.09.650.001 | 9:59 | lines 59 to 81 | Tess Whitford, Leah Turner, Ruth Carter, Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop, The minivan driver |
+| 850-22.1.09.650.001 | 9:58 | lines 58 to 80 | Tess Whitford, Leah Turner, Ruth Carter, Driver-side officer at the minivan stop, Passenger-side officer at the minivan stop, The minivan driver |
 | 850-22.1.10.650.002 | 10:5 | lines 5 to 22; goes on from before | Driver-side officer at the minivan stop, Tess Whitford, Ruth Carter, The minivan driver, The minivan driver's daughter, Passenger-side officer at the minivan stop |

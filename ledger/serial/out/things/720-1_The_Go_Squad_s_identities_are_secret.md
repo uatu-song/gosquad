@@ -25,7 +25,7 @@ Story: secrets. Named code in the ledgers: THR-TEAM-SECRET-IDENTITIES, SEC-GO-SQ
 | 720-1.1.04.610.011 | 4:61 | don't know each other's names | The Go Squad |
 | 720-1.1.04.610.012 | 4:62 |  |  |
 | 720-1.1.08.610.013 | 8:23 |  | Ben Bukowski |
-| 720-1.1.09.610.014 | 9:49 | turns away so they can't see her |  |
+| 720-1.1.09.610.014 | 9:48 | turns away so they can't see her |  |
 | 720-1.1.10.610.015 | 10:24 | masks up first |  |
 | 720-1.1.10.610.016 | 10:50 | didn't know police knew of them | The Go Squad |
 | 720-1.1.11.610.017 | 11:13 |  | Leah Turner |
@@ -46,7 +46,7 @@ Story: secrets. Named code in the ledgers: THR-TEAM-SECRET-IDENTITIES, SEC-GO-SQ
 |---|---|---|---|
 | 720-1.1.04.630.001 | 4:14 | hears "Nightingale" | Ahdia Bacchus |
 | 720-1.1.04.630.002 | 4:63 | hides his reasons | Victor Hernandez |
-| 720-1.1.09.630.003 | 9:51 | Ruth calls her "Lea" | Leah Turner |
+| 720-1.1.09.630.003 | 9:50 | Ruth calls her "Lea" | Leah Turner |
 
 ## 640 Payoff
 

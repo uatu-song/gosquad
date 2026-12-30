@@ -11,4 +11,4 @@ Story: real-world references (films, games, brands, songs, people).
 | Code | Line | What | With |
 |---|---|---|---|
 | 740-4.1.01.610.001 | 1:35 | the ski mask |  |
-| 740-4.1.09.610.002 | 9:21 | the ski mask |  |
+| 740-4.1.09.610.002 | 9:20 | the ski mask |  |

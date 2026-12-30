@@ -71,7 +71,7 @@ archaeology|620|Archaeology and antiquities||
 legend|730|The chosen one legend|THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND|
 blackhole|730|The black hole and what escapes it||black hole
 parentsgone|710|The parents' disappearance in Montana|THR-BACCHUS-PARENTS SEC-WHAT-HAPPENED-TO-THE-BACCHUS-PARENTS|
-galasetup|710|The politician's benefit event||
+galasetup|710|The charity gala for the rich||
 firasshot|710|Who shot Firas|THR-FIRAS-WOUND-AND-FATE|
 cr7thread|710|CR-7 tested on Firas||
 secretid|720|The Go Squad's identities are secret|THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES|
@@ -109,7 +109,6 @@ overlookgang|190|The Overlook gang||
 kainsmen|190|Kain's men at the docks||
 gangs|190|Caledonia's gangs||
 marines|520|The Marines||Marine/Marines
-kaincampaign|530|Kain's campaign||
 park|410|The park||
 overlook|410|The Overlook|LOC-OVERLOOK|Overlook
 museum|410|Natural History Museum|LOC-MUSEUM|Natural History Museum/museum
@@ -654,7 +653,7 @@ hallwaysaw|720|What Ahdia saw in the hallway|THR-UNKNOWN-WOMAN-ENTITY SEC-ENTITY
 kainclones|720|Kain has copies of himself|MEC-CLONE-AVATARS SEC-KAIN-IS-ONE-OF-MANY-CLONED-VESSELS|
 eighthlie|720|Ahdia lied about the eighth dose||
 seeddormant|710|The Seed has gone dormant|THR-IS-THE-SEED-DORMANT SEC-AHDIA-S-SEED-IS-DORMANT|
-electionplan|710|Kain will win the presidency||
+notdone|710|Someone is not done with Kain||
 moreshearts|710|Three more Hearts in storage||
 ruthlift|710|Ruth's heels lift off the gravel||
 girlplan|710|The plan to eliminate Ahdia|THR-TRIOMF-PLAN-TO-ELIMINATE-AHDIA|
@@ -735,7 +734,7 @@ canada|460|Canada||
 mexico|460|Mexico||
 academyoffice|430|Firas's office at the Academy||
 climbwall|430|The Academy climbing wall||
-kainads|540|Kain's campaign ads||
+kainads|540|Harding Kain's TV ads||
 dumpster1|350|The dumpsters in the bakery alley||
 gloves1|340|Firas's gloves||
 telepole|360|The telephone pole||
@@ -766,7 +765,6 @@ couscous|350|Naima's couscous and bagita||
 momapron|340|Naima's apron||
 whlight|360|The light over the crate||
 breakers|360|The warehouse breakers||
-uzis|311|The Uzis Carl Tucker describes||
 copflashlight|350|The minivan officers' flashlights||
 platform|360|The window cleaners' platform||
 carseat|350|The child's car seat||

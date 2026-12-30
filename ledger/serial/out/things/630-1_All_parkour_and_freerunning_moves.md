@@ -45,10 +45,10 @@ Abilities: parkour and freerunning moves.
 | 630-1.1.07.650.033 | 7:55 | silent-ran in a direction | Sprint or running line, Ruth Carter |
 | 630-1.1.07.650.034 | 7:63 | an amorphous freerunning track | Sprint or running line, The Go Squad |
 | 630-1.1.08.650.035 | 8:5 | dove, each in a direction | Dive, The Go Squad |
-| 630-1.1.09.650.036 | 9:28 | jumped, bounced, rolled and dove | Leap or jump, The Go Squad |
-| 630-1.1.09.650.037 | 9:28 | rolled and dove | Roll (safety roll, dive roll), The Go Squad |
-| 630-1.1.09.650.038 | 9:30 | the unspoken race | Sprint or running line, Leah Turner, Tess Whitford, Ruth Carter |
-| 630-1.1.09.650.039 | 9:50 | hopped over the roof edge onto the fire escape | Drop, Tess Whitford |
+| 630-1.1.09.650.036 | 9:27 | jumped, bounced, rolled and dove | Leap or jump, The Go Squad |
+| 630-1.1.09.650.037 | 9:27 | rolled and dove | Roll (safety roll, dive roll), The Go Squad |
+| 630-1.1.09.650.038 | 9:29 | the unspoken race | Sprint or running line, Leah Turner, Tess Whitford, Ruth Carter |
+| 630-1.1.09.650.039 | 9:49 | hopped over the roof edge onto the fire escape | Drop, Tess Whitford |
 | 630-1.1.10.650.040 | 10:23 | dropped down the face of the building | Drop, Leah Turner |
 | 630-1.1.10.650.041 | 10:23 | immediately did a safety roll off the edge | Roll (safety roll, dive roll), Leah Turner |
 | 630-1.1.10.650.042 | 10:23 | grasping the platform to hang down | Hang, Leah Turner |

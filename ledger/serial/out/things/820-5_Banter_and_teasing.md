@@ -44,8 +44,8 @@ Craft: humor.
 | 820-5.1.06.650.032 | 6:25 | Clearly not | Ruth Carter |
 | 820-5.1.07.650.033 | 7:41 | two little birdies | Harding Kain |
 | 820-5.1.07.650.034 | 7:42 | least convincing hair-hat | The narration, as a joke teller |
-| 820-5.1.09.650.035 | 9:21 | Are you with us | Leah Turner |
-| 820-5.1.09.650.036 | 9:39 | in la-la land all night | Leah Turner |
+| 820-5.1.09.650.035 | 9:20 | Are you with us | Leah Turner |
+| 820-5.1.09.650.036 | 9:38 | in la-la land all night | Leah Turner |
 | 820-5.1.10.650.037 | 10:44 | ambushed by the fuzz | Ben Bukowski |
 | 820-5.1.10.650.038 | 10:47 | taking a taxi | Ruth Carter |
 | 820-5.1.11.650.039 | 11:29 | Thanks, chica | Victor Hernandez |

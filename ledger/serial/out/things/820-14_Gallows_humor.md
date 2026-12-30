@@ -37,10 +37,10 @@ Craft: humor.
 | 820-14.1.07.650.025 | 7:52 | I’ll get you to sing | Harding Kain |
 | 820-14.1.07.650.026 | 7:59 | about to get brained | Ruth Carter |
 | 820-14.1.09.650.027 | 9:13 | From the criminals, of course | The narration, as a joke teller |
-| 820-14.1.09.650.028 | 9:44 | just upped my medication | Tess Whitford |
-| 820-14.1.09.650.029 | 9:51 | whatever meds she’s on myself | Ruth Carter |
-| 820-14.1.09.650.030 | 9:52 | clip your wings and keep you grounded | Leah Turner |
-| 820-14.1.09.650.031 | 9:52 | cozy with a straitjacket | Leah Turner |
+| 820-14.1.09.650.028 | 9:43 | just upped my medication | Tess Whitford |
+| 820-14.1.09.650.029 | 9:50 | whatever meds she’s on myself | Ruth Carter |
+| 820-14.1.09.650.030 | 9:51 | clip your wings and keep you grounded | Leah Turner |
+| 820-14.1.09.650.031 | 9:51 | cozy with a straitjacket | Leah Turner |
 | 820-14.1.10.650.032 | 10:53 | only appropriate that the helicopter chose her | The narration, as a joke teller |
 | 820-14.1.13.650.033 | 13:7 | her own funeral was probably still in session | The narration, as a joke teller |
 | 820-14.1.13.650.034 | 13:33 | flying wing behind it | The narration, as a joke teller |

@@ -16,8 +16,8 @@ Craft: humor.
 | 820-10.1.01.650.004 | 1:78 | Thanks, Ruth | Firas Bacchus |
 | 820-10.1.03.650.005 | 3:12 | listless, wet noodle, floppy embraces | The narration, as a joke teller |
 | 820-10.1.04.650.006 | 4:6 | Not creepy at all | The narration, as a joke teller |
-| 820-10.1.09.650.007 | 9:34 | Do what | Ruth Carter |
-| 820-10.1.09.650.008 | 9:48 | stood around each other silently | The narration, as a joke teller |
+| 820-10.1.09.650.007 | 9:33 | Do what | Ruth Carter |
+| 820-10.1.09.650.008 | 9:47 | stood around each other silently | The narration, as a joke teller |
 | 820-10.1.12.650.009 | 12:53 | Gloomy | Ruth Carter |
 | 820-10.1.12.650.010 | 12:55 | Since when | Tess Whitford |
 | 820-10.1.12.650.011 | 12:61 | the nice bod | Victor Hernandez |

@@ -14,4 +14,4 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-13.1.30.120.002 | 30:389 |  | Forty-seven, the Kain copy that took the Heart |
 | 180-13.1.30.120.003 | 30:395 |  | Forty-seven, the Kain copy that took the Heart |
 | 180-13.1.30.120.004 | 30:409 |  | Forty-seven, the Kain copy that took the Heart |
-| 180-13.1.30.120.005 | 30:453 |  | The other Kain copies in the tanks |
+| 180-13.1.30.120.005 | 30:455 |  | The other Kain copies in the tanks |
