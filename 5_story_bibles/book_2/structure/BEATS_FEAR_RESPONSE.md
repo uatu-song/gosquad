@@ -266,7 +266,7 @@ Checked first: what is ruled about Jericho (hired by Bourn after Book 1 as the c
 4. In her ear, Tess has heard all of it. Ruth does not buy it for a second, and it shows (reworked on Joe's word 2026-12-30: nobody on the team thinks Tess is the shooter; that is Bourn's suspicion, which the reader may share).
 5. He walks her to the door himself and hopes Ms. Bacchus is resting. He means it. He holds the door.
 6. ROOFTOPS, NIGHT, the squad out on a training run in the old suits, strung out in a line. Ruth tells them over the communicators what the expert said, between landings. Nobody buys it (Joe 2026-12-30). They do not treat Tess any differently: the same gaps taken beside her, the same ribbing, the line does not change shape. The suspicion is Bourn's, and maybe the reader's. It is not the team's.
-7. (Cut on Joe's word 2026-12-30: Tess's "Say it." and the four roofs. The team never suspects her, so there is nothing for her to dare them to say.) Holding place, not set: how the run ends. Below them, through a lit window, the chief's press conference replays to an empty couch.
+7. (Cut on Joe's word 2026-12-30: Tess's "Say it." and the four roofs. The team never suspects her, so there is nothing for her to dare them to say.) The run has no ending, on purpose (Joe 2026-12-30): left open, it feels like they are continuing on. Below them, through a lit window, the chief's press conference replays to an empty couch.
 
 ### Move 12: Kain escalates and nobody knows why — PROPOSED, laid out by Claude 2026-12-30, not ratified
 

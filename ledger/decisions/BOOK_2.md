@@ -729,3 +729,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it. The team does not buy it and does not treat Tess differently.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-BOURN
+
+## 2026-12-30: Move 11: the roof run is left open (B-0381)
+
+**Joe, verbatim:** "Why does the rooftop run need an ending--leaving it open feels like they're continuing on."
+
+**Ruled:** The night roof run at the end of move 11 does not need an ending. Leaving it open feels like the squad is continuing on. (Said in the reader thread; relayed by the coordinator.)
+
+**Filed:** book-level
