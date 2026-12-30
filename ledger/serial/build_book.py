@@ -238,6 +238,10 @@ for k in S:
 if N not in BEATS:t+=['',f'## Every ruling filed under Book {N}','']+[f"- {x[0]}{x[6]}: {x[3]}" for x in rul]+['',f'## Filed elsewhere and naming Book {N}, not counted','']+[f"- {x[0]}{' ('+x[3]+')' if x[3] else ''}: {x[1]}" for x in near]
 t+=['','## Rulings that name no one thing','','About method, tone or the book as a whole.','']+[f'- {i}: {v}' for i,v in nothing]+['','## Entries that only record beats being proposed, not counted','']+[f"- {r['id']}: {r['value']}" for r in pend]+['','## Replaced rulings, not counted','']+[f"- {r['id']}: {r['value']} (replaced by {r['superseded_by']})" for r in gone]
 open(O+f'/BOOK_{N}_COUNTS.md','w').write('\n'.join(t)+'\n')
+if N in BEATS:
+    q=[l[2:].strip() for l in open(BEATS[N]) if l.startswith('> TO REVISIT')]
+    if q:
+        f=O+f'/BOOK_{N}_COUNTS.md';s=open(f).read().split('\n- ',1);open(f,'w').write(s[0]+''.join('\n- '+x for x in q)+'\n- '+s[1])
 print('book',N,'named elsewhere',len(near),'| ratified shots',nb,'provisional',npv,'proposed beats',npr,'holding',nh,'provisional rows',nr['PROVISIONAL'],'proposed rows',nr['PROPOSED'],'proposed-only things',sum(1 for k in per if k not in firm),'rulings in force',len(rul),'replaced',len(gone),'proposal notes',len(pend),'other books',other,'rows',nr[''],'things',len(firm),'no thing',len(nothing))
 if N==2:
     B1=collections.OrderedDict((e['key'],dict(e,all=[(k,1,c,a,z,w,'') for k,c,a,z,w in e['say']])) for e in EV)

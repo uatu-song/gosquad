@@ -94,7 +94,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.b00.400.013 | move 17 5 | Speaks | on the voicemail, where she is |  |
 | 100-21.2.b00.230.004 | move 17 6 | Body | still in that room when the move ends |  |
 
-## Rulings (39)
+## Rulings (40)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -137,6 +137,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.037 | B-0413, changed in part by B-0414 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
 | 100-21.2.r00.900.038 | B-0414, holding idea | Ruled | Offered as a maybe: Leah sneaks the phone call. She lifts her legs over her restrained wrists from behind her back to get them in front of her. When the call goes to voicemail she places them behind her again to avoid arousing suspicion. | Suspicion falls on Tess |
 | 100-21.2.r00.900.039 | B-0415, changed in part by B-0416 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Ruth Carter, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, The anonymous call to the squad is Ryu |
+| 100-21.2.r00.900.040 | B-0418 | Ruled | Joe finds the Leah arrest and rescue (moves 17 and 18) superfluous and therefore bloat. They probably need revisiting to be more impactful, to have any necessity to exist. Not cut; flagged to revisit. Context: asked what causal impact the scenes have on the rest of the story beyond character moments, most of the answer was hooks nothing yet depends on. | Leah is arrested on nothing |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
 

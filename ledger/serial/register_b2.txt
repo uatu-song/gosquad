@@ -221,7 +221,7 @@ houseguest|720|The talk of Bourn's house guest||
 cahoots|720|The Secretary of Defense and the chief are in it together||in cahoots
 fakenews|710|Ben's evidence is turned into "Fake news!"||Fake news/conspiracy theory
 townhall|710|Kain's town hall||
-leaharrest|710|Leah is arrested on nothing||detained/being arrested/should be arrested/under arrest
+leaharrest|710|Leah is arrested on nothing||detained/being arrested/should be arrested/under arrest/Leah arrest
 ryucover|710|Ryu covers for Ahdia to Ruth||covers for Ahdia/Don't go in there
 ahdiaaway|720|Ahdia is not where the squad thinks she is||
 ballmansion|410|The mansion where the ball is held||the mansion where the ball

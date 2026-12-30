@@ -16,7 +16,7 @@ Beats and rulings, not finished pages.
 | 710-P72.2.b00.610.008 | move 17 5a | Used |  |  |
 | 710-P72.2.b00.610.009 | move 17 6 | Used |  |  |
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@ Beats and rulings, not finished pages.
 | 710-P72.2.r00.900.004 | B-0406, changed in part by B-0413 | Ruled | Leah should be arrested after all, to show an overreach of the cops. (Reverses the 'arrested makes no sense' part of the earlier ruling; the harassment, the sexism and her being unable to fight back in public stand. Context: Joe noted that if she is not arrested she does not need a phone call.) | Leah Turner, THE POLICE, everything |
 | 710-P72.2.r00.900.005 | B-0407, changed in part by B-0408 | Ruled | The arrest: "You're under arrest." "For what?" "We'll figure that out." (Webb and Leah; no charge is named.) | Leah Turner, Officer Webb |
 | 710-P72.2.r00.900.006 | B-0413, changed in part by B-0414 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, The station's camera feed, The squad gets Leah out without Ahdia |
+| 710-P72.2.r00.900.007 | B-0418 | Ruled | Joe finds the Leah arrest and rescue (moves 17 and 18) superfluous and therefore bloat. They probably need revisiting to be more impactful, to have any necessity to exist. Not cut; flagged to revisit. Context: asked what causal impact the scenes have on the rest of the story beyond character moments, most of the answer was hooks nothing yet depends on. | Leah Turner |
 
 ## PROPOSED beats, not ratified, not in any total (1)
 
