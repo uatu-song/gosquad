@@ -211,3 +211,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** FAERIS can teleport anywhere, but its field adaptive abilities have limited range. (So the range limit sits on the field adaptive abilities, such as keeping comms alive inside secure CADENS, not on where it can go.)
 
 **Filed:** MECHANICS:MEC-FAERIS-TELEPORT; amends B-0466
+
+## 2026-12-30: Jericho has no fears, so he is immune to Eidolon (B-0475)
+
+**Joe, verbatim:** "He has no fears, making him immune."
+
+**Ruled:** Jericho has no fears, which makes him immune to Eidolon (who can only amplify fear that is already there). Said as background to how Jericho can be near Eidolon inside CADENS and influence it.
+
+**Filed:** ARCS:CHR-JERICHO, ARCS:CHR-EIDOLON
