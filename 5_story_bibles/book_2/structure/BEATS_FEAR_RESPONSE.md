@@ -510,12 +510,12 @@ Reading (Claude's, say if wrong): this is NOT a march. Joe: "There are one too m
 4. The residents look at the masks. A woman pulls her child behind her. Somebody says the word Kain used at the podium. Victor has his hands up, open, talking.
 5. The first bottle. Then hands. The people they stepped in for close on them (Joe: "Victor and Ben get attacked by civilians they're trying to help").
 6. They will not hit back. Ben covers a kid who has been knocked down in the crush and takes it on his back. Victor goes under. This is how two people who can throw a car nearly die (Joe: "They almost die.").
-7. LETA AND TESS'S APARTMENT. Leta's phone: somebody on that street is streaming it. Leta, watching: those are the ones who got people out of the arena. Tess is already standing (Joe: "Tess finally gets her head right").
+7. LETA AND TESS'S APARTMENT. Leta asleep inside. Tess alone on the fire escape with her phone: somebody on that street is streaming it. She watches Victor go under. She looks through the window at Leta, then up, at the drone waiting above her (Joe: "Tess finally gets her head right"). Leta sees and hears none of it.
 8. THE STREET. Smoke, then the dark the squad works in. Tess and her drone, in the middle of it. The drone goes straight over Victor and Ben and holds there, and the crowd nearest them slows, blinks, steps back (Joe, B-0511: it can prevent Eidolon infecting someone it protects).
 9. Tess watches it do that. She understands what it would have been doing over Ruth (Joe, B-0511: "making Tess realize how she failed Ruth". PAYOFF of the drone leaving Ruth at 19; placed here by Claude).
 10. She gets them out (Joe: "save them, bring them all back to the penthouse"). The street is left with the guards walking back in and a crowd that does not know what it just did.
 
-Open: what Ben and Victor say on the roof, and Leta's line, are Joe's to give.
+Open: what Ben and Victor say on the roof is Joe's to give.
 
 ## Ruth's journey from move 20 to the end — LOCKED by Joe 2026-12-30 (B-0504: "okay so that should lock in Ruth's journey for the rest of the way.")
 
