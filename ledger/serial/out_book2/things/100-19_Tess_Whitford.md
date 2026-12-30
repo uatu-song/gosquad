@@ -150,7 +150,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.300.009 | move 18 6 | Uses ability | teleports the three of them out | Tess's teleportation (by FAERIS) |
 | 100-19.2.b00.600.029 | move 18 6 | Acts | take her out | Victor Hernandez |
 
-## Rulings (53)
+## Rulings (54)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -203,10 +203,11 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.047 | B-0413, changed in part by B-0439 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Ben Bukowski, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is rounded up and held, The cameras where Leah is held, The squad gets Leah out without Ahdia |
 | 100-19.2.r00.900.048 | B-0438 | Ruled | Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in. | Ruth Carter, Victor Hernandez, Leah Turner, The squad gets Leah out without Ahdia |
 | 100-19.2.r00.900.049 | B-0441, changed in part by B-0444 | Ruled | The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.) | Victor Hernandez, Leah Turner, THE POLICE, everything, The people held with Leah, The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her |
-| 100-19.2.r17.900.050 | B-0446 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
-| 100-19.2.r00.900.051 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.052 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.053 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r17.900.050 | B-0446, changed in part by B-0448 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
+| 100-19.2.r00.900.051 | B-0449 | Ruled | Around move 19 Tess needs another scene with Leta: either she is on a video call with her, or they are at Leta and Tess's apartment later that night. | Leta Owolowo |
+| 100-19.2.r00.900.052 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.053 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.054 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (26)
 
@@ -238,3 +239,19 @@ Beats and rulings, not finished pages.
 | 100-19.2.v00.500.003 | PROVISIONAL move 11 4 | Relationship | Ruth trusts her | Ruth Carter |
 | 100-19.2.v00.620.001 | PROVISIONAL move 11 4 | Knows | has heard all of it |  |
 | 100-19.2.v00.500.004 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | The Go Squad |
+
+## PROPOSED beats, not ratified, not in any total (11)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-19.2.p00.500.001 | PROPOSED move 19 1 | Relationship | she looks at what was done to her | Leah Turner |
+| 100-19.2.p00.600.001 | PROPOSED move 19 1 | Acts | looks at her for a long time |  |
+| 100-19.2.p00.300.001 | PROPOSED move 19 2 | Uses ability | alone against a patrol | Hand to hand fighting |
+| 100-19.2.p00.330.001 | PROPOSED move 19 2 | Hand-to-hand move | takes a TRIOMF Security patrol apart | Knockout, method not shown |
+| 100-19.2.p00.400.001 | PROPOSED move 19 2 | Speaks | in her streamer voice |  |
+| 100-19.2.p00.600.002 | PROPOSED move 19 2 | Acts | takes a TRIOMF Security patrol apart, alone, and streams it |  |
+| 100-19.2.p00.800.001 | PROPOSED move 19 2 | Theme | goes straight at them, alone | Choosing what to do with power |
+| 100-19.2.p00.240.001 | PROPOSED move 19 3 | Mind | pleased with herself |  |
+| 100-19.2.p00.800.002 | PROPOSED move 19 3 | Theme | it is everywhere | Surveillance and being watched |
+| 100-19.2.p00.620.001 | PROPOSED move 19 5 | Knows | what she brought home |  |
+| 100-19.2.p00.500.002 | PROPOSED move 19 6 | Relationship | another scene together, by video call or at their apartment, what passes is not set | Leta Owolowo |

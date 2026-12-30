@@ -84,7 +84,7 @@ Beats and rulings, not finished pages.
 | 100-66.2.r00.900.023 | B-0415, changed in part by B-0430 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Leah Turner, Ruth Carter, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, The anonymous call to the squad is Ryu |
 | 100-66.2.r00.900.024 | B-0416 | Ruled | "Curving" means avoiding: Ryu avoids Ahdia's ringing phone (does not answer it). This corrects Claude's reading in the previous entry; the anonymous tip and the changed timing stand. | Ahdia Bacchus, The anonymous call to the squad is Ryu |
 | 100-66.2.r00.900.025 | B-0430 | Ruled | Ryu does not need to hear the voicemail. He is a member of CADENS, which can get surveillance anywhere; assume he uses his resources. It is enough that he knows the phone call came. The anonymous call came from him, which can be revealed later. | CADENS, The anonymous call to the squad is Ryu |
-| 100-66.2.r17.900.026 | B-0446 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
+| 100-66.2.r17.900.026 | B-0446, changed in part by B-0448 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
 | 100-66.2.r00.900.027 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
 | 100-66.2.r00.900.028 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
 | 100-66.2.r00.900.029 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
@@ -106,3 +106,9 @@ Beats and rulings, not finished pages.
 | 100-66.2.v00.860.001 | PROVISIONAL move 8 6 | Makes a joke | gets it wrong socially by being too interested | Awkwardness |
 | 100-66.2.v00.400.003 | PROVISIONAL move 8 7 | Speaks | no buttons |  |
 | 100-66.2.v00.600.002 | PROVISIONAL move 11 1 | Acts | introduces them |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-66.2.p00.610.001 | PROPOSED move 19 4 | Used | one option, men asking after him |  |

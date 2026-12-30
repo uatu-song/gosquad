@@ -98,7 +98,7 @@ Beats and rulings, not finished pages.
 | 100-16.2.b00.800.009 | move 18 2 | Theme | goes as himself | Ordinary people choosing to act |
 | 100-16.2.b00.860.006 | move 18 2 | Makes a joke | wanting his shift back | Comic irony |
 
-## Rulings (27)
+## Rulings (28)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -128,7 +128,8 @@ Beats and rulings, not finished pages.
 | 100-16.2.r00.900.024 | B-0413, changed in part by B-0439 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is rounded up and held, The cameras where Leah is held, The squad gets Leah out without Ahdia |
 | 100-16.2.r00.900.025 | B-0431, changed in part by B-0447 | Ruled | Nobody calls Ben. After the first ring to Ahdia the cops confiscate the phone, so there is no voicemail and no second call. The detention is to be made a dire situation. | Leah Turner, Ahdia Bacchus, THE POLICE, everything |
 | 100-16.2.r00.900.026 | B-0437 | Ruled | Ben's diversion: barefaced, he causes a scene for being taken off detail or something. |  |
-| 100-16.2.r00.900.027 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
+| 100-16.2.r00.900.027 | B-0450 | Ruled | The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security. | Harding Kain, TRIOMF, Kain's foundation, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires |
+| 100-16.2.r00.900.028 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (20)
 

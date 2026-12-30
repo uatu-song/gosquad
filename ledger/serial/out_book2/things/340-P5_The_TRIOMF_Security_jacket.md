@@ -1,8 +1,8 @@
-# 340-P5 The security outfit's jacket: Book 2 so far
+# 340-P5 The TRIOMF Security jacket: Book 2 so far
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (7)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,4 +12,3 @@ Beats and rulings, not finished pages.
 | 340-P5.2.b00.610.002 | move 14 6 | Used |  |  |
 | 340-P5.2.b00.610.003 | move 15 4 | Used | the ring |  |
 | 340-P5.2.b00.610.004 | move 16 6 | Used | handed back |  |
-| 340-P5.2.b00.610.005 | move 18 8 | Used | on every corner |  |

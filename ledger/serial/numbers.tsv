@@ -530,7 +530,7 @@
 340	P2	genevashoes		Geneva's shoes
 340	P3	bourncollar		Bourn's collar and jacket
 340	P4	ahdiarobe		Ahdia's bathrobe and slippers
-340	P5	secjacket		The security outfit's jacket
+340	P5	secjacket		The TRIOMF Security jacket
 340	P6	tessdress		The dress Tess wears to the ball
 340	P7	victortux		Victor's tux, lent to Korede
 340	P8	ballheels		Tess's heels at the ball
@@ -788,6 +788,7 @@
 410	P20	offroom		The room at the station where Leah is held
 410	P21	roundupst		The street of the demonstration that is rounded up
 410	P22	arenapark		The arena parking structure
+410	P23	carparkroof		The rooftop car park where Tess takes the patrol apart
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -896,7 +897,7 @@
 530	2	triomf	ORG-TRIOMF	TRIOMF
 530	3	kainpac	ORG-KAIN-PAC THR-KAIN-PAC-DONATION	Kain's foundation
 530	P1	conclave	ORG-CONCLAVE	The Conclave
-530	P2	secoutfit		The private security outfit Kain's foundation hires
+530	P2	secoutfit		TRIOMF Security, the private security outfit Kain's foundation hires
 540	1	tuckershow	ORG-CARL-TUCKER-TONIGHT THR-CARL-TUCKER-TONIGHT-MEDIA-NARRATIVE	Carl Tucker Tonight
 540	2	kainads		Harding Kain's TV ads
 540	P1	panelshow		The panel show that names Korede
@@ -1156,6 +1157,7 @@
 710	P80	sablename		"That codename sucks"
 710	P81	arenaescape		The held people run for it
 710	P82	kaintakeover		Kain's security takes over from the police
+710	P83	tessvtriomf		Tess goes straight at Kain's side
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1574,6 +1576,7 @@
 850	P13	scene: Scene: The squad gets Leah out of the arena parking structure		Scene: The squad gets Leah out of the arena parking structure
 850	P14	scene: Scene: Victor and Tess drop the guards in the smoke		Scene: Victor and Tess drop the guards in the smoke
 850	P15	scene: Scene: The held people run for it		Scene: The held people run for it
+850	P16	scene: Scene: Tess takes a TRIOMF Security patrol apart alone		Scene: Tess takes a TRIOMF Security patrol apart alone
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
 920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
 920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts
@@ -1937,3 +1940,8 @@
 920	P136	b_teleportout		Event: Tess and Victor teleport Leah out
 920	P137	b_legmonths		Event: Ruth tells Leah months; Ahdia comes out of her room exhausted
 920	P138	b_takeover		Event: Kain says the police have failed the city; his security takes the corners
+920	P139	b_looksatleah		Event: Tess looks at Leah, and at TRIOMF Security on the corner
+920	P140	b_carpark		Event: Tess takes a TRIOMF Security patrol apart and streams it
+920	P141	b_everywhere		Event: The stream is everywhere and Tess is pleased
+920	P142	b_kainanswers		Event: Kain does not pull TRIOMF Security back, and it lands on one of the squad's own
+920	P143	b_tessletanight		Event: Tess and Leta, by video call or at their apartment

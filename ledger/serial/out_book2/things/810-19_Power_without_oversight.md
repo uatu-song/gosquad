@@ -21,3 +21,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 810-19.2.v00.800.001 | PROVISIONAL move 9 11 | Theme | nobody knows who can do what with access | Director Harriet Bourn |
 | 810-19.2.v00.800.002 | PROVISIONAL move 10 2 | Theme | does not have to explain herself to anyone | Director Harriet Bourn |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-19.2.p00.800.001 | PROPOSED move 19 4 | Theme | for your protection | Harding Kain |

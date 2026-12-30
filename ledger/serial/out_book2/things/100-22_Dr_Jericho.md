@@ -50,3 +50,9 @@ Beats and rulings, not finished pages.
 | 100-22.2.v00.620.001 | PROVISIONAL move 11 3 | Knows | how many there are |  |
 | 100-22.2.v00.240.001 | PROVISIONAL move 11 5 | Mind | hopes Ahdia is resting |  |
 | 100-22.2.v00.600.002 | PROVISIONAL move 11 5 | Acts | walks her out and holds the door |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-22.2.p00.610.001 | PROPOSED move 19 4 | Used | one option |  |

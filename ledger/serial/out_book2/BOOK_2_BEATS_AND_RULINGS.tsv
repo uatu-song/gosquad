@@ -1255,6 +1255,7 @@ code	thing	concept	source	what	with	story time	tells of
 810-4.2.b00.800.010	Secrets and their cost	Theme	move 12 1	nobody remarks on the wet slipper	Ahdia Bacchus	T5.2050.010	
 840-2.2.b00.850.009	Narrator outside any one person, or moving between people	Holds point of view	move 12 1	lines 1 to 6; third person omniscient (B-0326)		T5.2050.010	
 100-12.2.b00.860.006	Ahdia Bacchus	Makes a joke	move 12 1	In these slippers?	Deadpan and dry wit, Self-deprecating	T5.2050.010	
+180-4.2.b00.120.002	TRIOMF and what Kain runs through it, everything	In this class	move 12 2		Kain's private security at the rally	T5.2050.020	
 100-23.2.b00.200.002	Harding Kain	Fact	move 12 2	yesterday shook hands on a rope line		T5.2050.020	
 510-1.2.b00.220.004	The Go Squad	Wears	move 12 2		The squad's original suits	T5.2050.020	
 220-P4.2.b00.220.001	The squad's original suits	Wears	move 12 2		The Go Squad	T5.2050.020	
@@ -1303,6 +1304,7 @@ code	thing	concept	source	what	with	story time	tells of
 190-P12.2.b00.800.001	The crowd at Kain's rally	Theme	move 12 3	terrorists, emergency powers	Harding Kain, Fear sold as safety	T5.2050.020	
 100-23.2.b00.800.002	Harding Kain	Theme	move 12 3	terrorists, emergency powers	The crowd at Kain's rally, Fear sold as safety	T5.2050.020	
 810-5.2.b00.800.001	Fear sold as safety	Theme	move 12 3	terrorists, emergency powers	The crowd at Kain's rally, Harding Kain	T5.2050.020	
+180-4.2.b00.120.003	TRIOMF and what Kain runs through it, everything	In this class	move 12 4		Kain's private security at the rally	T5.2050.030	
 510-1.2.b00.300.005	The Go Squad	Uses ability	move 12 4	a roof run, sharp and fast	Parkour and freerunning	T5.2050.030	
 620-1.2.b00.300.003	Parkour and freerunning	Uses ability	move 12 4	a roof run, sharp and fast	The Go Squad	T5.2050.030	
 510-1.2.b00.320.003	The Go Squad	Parkour move	move 12 4	a roof run with people chasing them	Sprint or running line	T5.2050.030	
@@ -1520,7 +1522,8 @@ code	thing	concept	source	what	with	story time	tells of
 810-P1.2.b00.800.010	Fear response: fight, flight or freeze as fuel	Theme	move 13 6	avoid the march	The people of Caledonia	T5.2060.030	
 100-P2.2.b00.800.003	Leta Owolowo	Theme	move 13 6	still marching with half the crowd	Ordinary people choosing to act	T5.2060.030	
 810-1.2.b00.800.010	Ordinary people choosing to act	Theme	move 13 6	still marching with half the crowd	Leta Owolowo	T5.2060.030	
-100-P20.2.b00.200.001	Ben's old army friend who dispatches guards	Fact	move 14 1	dispatches for a private security outfit, an old army friend of Ben's		T5.2070.010	T5.1999.900~2000.010 (920-P88)
+180-4.2.b00.120.004	TRIOMF and what Kain runs through it, everything	In this class	move 14 1		TRIOMF Security, the private security outfit Kain's foundation hires	T5.2070.010	T5.1999.900~2000.010 (920-P88)
+100-P20.2.b00.200.001	Ben's old army friend who dispatches guards	Fact	move 14 1	dispatches for TRIOMF Security, an old army friend of Ben's		T5.2070.010	T5.1999.900~2000.010 (920-P88)
 100-16.2.b00.400.010	Ben Bukowski	Speaks	move 14 1	asks who covered the hall when the police shift got pulled		T5.2070.010	T5.1999.900~2000.010 (920-P88)
 100-P20.2.b00.400.001	Ben's old army friend who dispatches guards	Speaks	move 14 1	"We did. Two days' notice. Double time.", then offers him a job		T5.2070.010	T5.1999.900~2000.010 (920-P88)
 100-16.2.b00.400.011	Ben Bukowski	Speaks	move 14 1	"Who pays double?"		T5.2070.010	T5.1999.900~2000.010 (920-P88)
@@ -1529,7 +1532,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-16.2.b00.600.009	Ben Bukowski	Acts	move 14 1	holds pads for an old army friend		T5.2070.010	T5.1999.900~2000.010 (920-P88)
 100-P20.2.b00.600.001	Ben's old army friend who dispatches guards	Acts	move 14 1	hits the pads		T5.2070.010	T5.1999.900~2000.010 (920-P88)
 410-P14.2.b00.610.001	The boxing gym	Used	move 14 1			T5.2070.010	T5.1999.900~2000.010 (920-P88)
-530-P2.2.b00.610.001	The private security outfit Kain's foundation hires	Used	move 14 1			T5.2070.010	T5.1999.900~2000.010 (920-P88)
+530-P2.2.b00.610.001	TRIOMF Security, the private security outfit Kain's foundation hires	Used	move 14 1			T5.2070.010	T5.1999.900~2000.010 (920-P88)
 720-P16.2.b00.610.003	The chief's office swapped the police shift off the hall	Used	move 14 1			T5.2070.010	T5.1999.900~2000.010 (920-P88)
 710-P8.2.b00.610.013	The convention and Geneva's speech	Used	move 14 1			T5.2070.010	T5.1999.900~2000.010 (920-P88)
 100-16.2.b00.620.006	Ben Bukowski	Knows	move 14 1	the outfit covered the hall		T5.2070.010	T5.1999.900~2000.010 (920-P88)
@@ -1539,15 +1542,16 @@ code	thing	concept	source	what	with	story time	tells of
 920-P88.2.b00.660.001	Event: Kain's foundation books private security for the convention hall	Told of	move 14 1		Ben Bukowski, Ben's old army friend who dispatches guards	T5.2070.010	T5.1999.900~2000.010 (920-P88)
 910-1.2.b00.700.031	The story clock	Time	move 14 1	two days' notice		T5.2070.010	T5.1999.900~2000.010 (920-P88)
 840-2.2.b00.850.011	Narrator outside any one person, or moving between people	Holds point of view	move 14 1	lines 1 to 6; third person omniscient (B-0326)		T5.2070.010	T5.1999.900~2000.010 (920-P88)
+180-4.2.b00.120.005	TRIOMF and what Kain runs through it, everything	In this class	move 14 2		The TRIOMF Security jacket, TRIOMF Security, the private security outfit Kain's foundation hires, Kain's private security at the rally	T5.2070.020	
 100-16.2.b00.220.004	Ben Bukowski	Wears	move 14 2	the outfit's jacket		T5.2070.020	
-340-P5.2.b00.220.001	The security outfit's jacket	Wears	move 14 2			T5.2070.020	
+340-P5.2.b00.220.001	The TRIOMF Security jacket	Wears	move 14 2			T5.2070.020	
 190-P11.2.b00.240.001	Kain's private security at the rally	Mind	move 14 2	annoyed		T5.2070.020	
 190-P11.2.b00.400.001	Kain's private security at the rally	Speaks	move 14 2	still annoyed about the masks on the cornices, "Not yet."		T5.2070.020	
 100-16.2.b00.400.012	Ben Bukowski	Speaks	move 14 2	"Catch any?"		T5.2070.020	
 100-16.2.b00.600.010	Ben Bukowski	Acts	move 14 2	takes the job, walks a perimeter		T5.2070.020	
 190-P11.2.b00.600.003	Kain's private security at the rally	Acts	move 14 2	walk the same post, the men who chased the squad		T5.2070.020	
 410-P15.2.b00.610.001	Kain's event, the outer ring	Used	move 14 2	the outer ring		T5.2070.020	
-530-P2.2.b00.610.002	The private security outfit Kain's foundation hires	Used	move 14 2			T5.2070.020	
+530-P2.2.b00.610.002	TRIOMF Security, the private security outfit Kain's foundation hires	Used	move 14 2			T5.2070.020	
 510-1.2.b00.610.004	The Go Squad	Used	move 14 2	talked about as masks		T5.2070.020	
 710-P60.2.b00.610.001	Ben follows the money	Used	move 14 2			T5.2070.020	
 830-4.2.b00.650.027	Irony (words or situation)	Occurs	move 14 2	the same men who chased the squad across the roofs		T5.2070.020	
@@ -1557,7 +1561,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-16.2.b00.800.003	Ben Bukowski	Theme	move 14 2	walks a post with the men who chased him	Secrets and their cost	T5.2070.020	
 810-4.2.b00.800.014	Secrets and their cost	Theme	move 14 2	walks a post with the men who chased him	Ben Bukowski	T5.2070.020	
 100-16.2.b00.860.004	Ben Bukowski	Makes a joke	move 14 2	Catch any	Deadpan and dry wit	T5.2070.020	
-180-4.2.b00.120.002	TRIOMF and what Kain runs through it, everything	In this class	move 14 3		Kain's foundation	T5.2070.030	T5.1999.900~2000.010 (920-P88)
+180-4.2.b00.120.006	TRIOMF and what Kain runs through it, everything	In this class	move 14 3		Kain's foundation, TRIOMF Security, the private security outfit Kain's foundation hires	T5.2070.030	T5.1999.900~2000.010 (920-P88)
 100-16.2.b00.600.011	Ben Bukowski	Acts	move 14 3	reads the job board while the line shuffles forward		T5.2070.030	T5.1999.900~2000.010 (920-P88)
 100-P21.2.b00.600.001	The depot clerk behind the glass	Acts	move 14 3	slides him the cheque		T5.2070.030	T5.1999.900~2000.010 (920-P88)
 410-P16.2.b00.610.001	The security outfit's depot	Used	move 14 3			T5.2070.030	T5.1999.900~2000.010 (920-P88)
@@ -1565,7 +1569,7 @@ code	thing	concept	source	what	with	story time	tells of
 410-P5.2.b00.610.010	The convention center	Used	move 14 3	on the board, booked two days before the speech		T5.2070.030	T5.1999.900~2000.010 (920-P88)
 530-3.2.b00.610.001	Kain's foundation	Used	move 14 3	the client, and the name on the cheque		T5.2070.030	T5.1999.900~2000.010 (920-P88)
 330-P10.2.b00.610.001	Ben's cheque from Kain's foundation	Used	move 14 3			T5.2070.030	T5.1999.900~2000.010 (920-P88)
-530-P2.2.b00.610.003	The private security outfit Kain's foundation hires	Used	move 14 3			T5.2070.030	T5.1999.900~2000.010 (920-P88)
+530-P2.2.b00.610.003	TRIOMF Security, the private security outfit Kain's foundation hires	Used	move 14 3			T5.2070.030	T5.1999.900~2000.010 (920-P88)
 710-P60.2.b00.610.002	Ben follows the money	Used	move 14 3			T5.2070.030	T5.1999.900~2000.010 (920-P88)
 100-23.2.b00.610.003	Harding Kain	Used	move 14 3	his foundation		T5.2070.030	T5.1999.900~2000.010 (920-P88)
 100-16.2.b00.620.007	Ben Bukowski	Knows	move 14 3	Kain's foundation booked and paid for the hall		T5.2070.030	T5.1999.900~2000.010 (920-P88)
@@ -1573,7 +1577,8 @@ code	thing	concept	source	what	with	story time	tells of
 920-P88.2.b00.660.002	Event: Kain's foundation books private security for the convention hall	Told of	move 14 3		Ben Bukowski	T5.2070.030	T5.1999.900~2000.010 (920-P88)
 910-1.2.b00.700.032	The story clock	Time	move 14 3	payday		T5.2070.030	T5.1999.900~2000.010 (920-P88)
 910-1.2.b00.700.033	The story clock	Time	move 14 3	two days before the speech		T5.2070.030	T5.1999.900~2000.010 (920-P88)
-340-P5.2.b00.220.002	The security outfit's jacket	Wears	move 14 4			T5.2070.040	
+180-4.2.b00.120.007	TRIOMF and what Kain runs through it, everything	In this class	move 14 4		The TRIOMF Security jacket	T5.2070.040	
+340-P5.2.b00.220.002	The TRIOMF Security jacket	Wears	move 14 4			T5.2070.040	
 100-16.2.b00.220.005	Ben Bukowski	Wears	move 14 4	the jacket		T5.2070.040	
 100-16.2.b00.600.012	Ben Bukowski	Acts	move 14 4	walks home in the jacket and does not take it off		T5.2070.040	
 100-P22.2.b00.600.001	The woman who spits at Ben's feet	Acts	move 14 4	sees the name on his back and spits at his feet		T5.2070.040	
@@ -1585,6 +1590,7 @@ code	thing	concept	source	what	with	story time	tells of
 920-P91.2.b00.650.001	Event: Ben walks home in the jacket and is spat at	Occurs	move 14 4		Ben Bukowski, The woman who spits at Ben's feet	T5.2070.040	
 100-16.2.b00.800.004	Ben Bukowski	Theme	move 14 4	past the shrine in the wrong jacket	Grief and how to carry it	T5.2070.040	
 810-11.2.b00.800.006	Grief and how to carry it	Theme	move 14 4	past the shrine in the wrong jacket	Ben Bukowski	T5.2070.040	
+180-4.2.b00.120.008	TRIOMF and what Kain runs through it, everything	In this class	move 14 5		The TRIOMF Security jacket	T5.2070.050	T5.1999.900~2000.010 (920-P88)
 510-1.2.b00.240.001	The Go Squad	Mind	move 14 5	sure		T5.2070.050	T5.1999.900~2000.010 (920-P88)
 100-16.2.b00.400.013	Ben Bukowski	Speaks	move 14 5	"Booked two days before. Paid by Kain."		T5.2070.050	T5.1999.900~2000.010 (920-P88)
 100-16.2.b00.500.010	Ben Bukowski	Relationship	move 14 5	she lets it go	Leah Turner	T5.2070.050	T5.1999.900~2000.010 (920-P88)
@@ -1594,7 +1600,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-21.2.b00.600.011	Leah Turner	Acts	move 14 5	hands him a coffee, does not say I told you so		T5.2070.050	T5.1999.900~2000.010 (920-P88)
 420-2.2.b00.610.012	Ahdia's penthouse	Used	move 14 5	the roof		T5.2070.050	T5.1999.900~2000.010 (920-P88)
 710-P50.2.b00.610.005	The squad trains without the battle suits	Used	move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
-340-P5.2.b00.610.001	The security outfit's jacket	Used	move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
+340-P5.2.b00.610.001	The TRIOMF Security jacket	Used	move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
 330-P10.2.b00.610.002	Ben's cheque from Kain's foundation	Used	move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
 710-P60.2.b00.610.004	Ben follows the money	Used	move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
 710-P58.2.b00.610.002	The squad is confident too early	Used	move 14 5			T5.2070.050	T5.1999.900~2000.010 (920-P88)
@@ -1618,10 +1624,11 @@ code	thing	concept	source	what	with	story time	tells of
 100-19.2.b00.800.010	Tess Whitford	Theme	move 14 5a	turns it face down	Secrets and their cost	T5.2070.050	
 810-4.2.b00.800.015	Secrets and their cost	Theme	move 14 5a	turns it face down	Tess Whitford	T5.2070.050	
 180-1.2.b00.120.021	THE POLICE, everything	In this class	move 14 6		Chief John Whitford	T5.2070.050	
+180-4.2.b00.120.009	TRIOMF and what Kain runs through it, everything	In this class	move 14 6		The TRIOMF Security jacket	T5.2070.050	
 100-19.2.b00.500.009	Tess Whitford	Relationship	move 14 6	her father pulled the police off	Chief John Whitford	T5.2070.050	
 100-32.2.b00.500.005	Chief John Whitford	Relationship	move 14 6	her father pulled the police off	Tess Whitford	T5.2070.050	
 100-19.2.b00.600.008	Tess Whitford	Acts	move 14 6	picks the jacket up, reads the back, folds it and puts it down neatly		T5.2070.050	
-340-P5.2.b00.610.002	The security outfit's jacket	Used	move 14 6			T5.2070.050	
+340-P5.2.b00.610.002	The TRIOMF Security jacket	Used	move 14 6			T5.2070.050	
 720-9.2.b00.610.003	Tess is the Police Chief's daughter	Used	move 14 6			T5.2070.050	
 720-P16.2.b00.610.004	The chief's office swapped the police shift off the hall	Used	move 14 6			T5.2070.050	
 100-23.2.b00.610.005	Harding Kain	Used	move 14 6	paid for what replaced them		T5.2070.050	
@@ -1952,14 +1959,15 @@ code	thing	concept	source	what	with	story time	tells of
 100-P1.2.b00.860.002	Korede Owolowo	Makes a joke	move 15 3	I get that a lot	Deadpan and dry wit	T5.2080.030	
 180-5.2.b00.120.017	Regular police officers	In this class	move 15 4		The cops at the ball	T5.2080.030	
 180-1.2.b00.120.034	THE POLICE, everything	In this class	move 15 4		The cops at the ball, Chief John Whitford, Regular police officers	T5.2080.030	
+180-4.2.b00.120.010	TRIOMF and what Kain runs through it, everything	In this class	move 15 4		Kain's private security at the rally, The TRIOMF Security jacket, TRIOMF Security, the private security outfit Kain's foundation hires	T5.2080.030	
 100-23.2.b00.240.002	Harding Kain	Mind	move 15 4	like a man getting indoors out of weather		T5.2080.030	
 100-23.2.b00.500.004	Harding Kain	Relationship	move 15 4	beside him	Chief John Whitford	T5.2080.030	
 100-32.2.b00.500.012	Chief John Whitford	Relationship	move 15 4	beside him	Harding Kain	T5.2080.030	
 100-23.2.b00.600.002	Harding Kain	Acts	move 15 4	arrives late, crosses the floor to applause, takes the empty chair		T5.2080.030	
 190-P11.2.b00.600.004	Kain's private security at the rally	Acts	move 15 4	ring him		T5.2080.030	
 190-P15.2.b00.600.001	The cops at the ball	Acts	move 15 4	applaud		T5.2080.030	
-340-P5.2.b00.610.003	The security outfit's jacket	Used	move 15 4	the ring		T5.2080.030	
-530-P2.2.b00.610.004	The private security outfit Kain's foundation hires	Used	move 15 4			T5.2080.030	
+340-P5.2.b00.610.003	The TRIOMF Security jacket	Used	move 15 4	the ring		T5.2080.030	
+530-P2.2.b00.610.004	TRIOMF Security, the private security outfit Kain's foundation hires	Used	move 15 4			T5.2080.030	
 350-P17.2.b00.610.002	The head table at the ball	Used	move 15 4	between the chief and the Secretary		T5.2080.030	
 100-32.2.b00.610.011	Chief John Whitford	Used	move 15 4	beside him	The Secretary of Defense	T5.2080.030	
 100-76.2.b00.610.003	The Secretary of Defense	Used	move 15 4	beside him	Chief John Whitford	T5.2080.030	
@@ -2090,20 +2098,21 @@ code	thing	concept	source	what	with	story time	tells of
 810-18.2.b00.800.001	Choosing what to do with power	Theme	move 16 1	the proper way	Ben Bukowski	T5.2090.010	T5.2080.030 (920-P99), T5.2080.050 (920-P101)
 840-2.2.b00.850.017	Narrator outside any one person, or moving between people	Holds point of view	move 16 1	lines 1 to 7; third person omniscient (B-0326)		T5.2090.010	T5.2080.030 (920-P99), T5.2080.050 (920-P101)
 100-16.2.b00.860.005	Ben Bukowski	Makes a joke	move 16 1	I'm a veteran holding his cheque	Deadpan and dry wit	T5.2090.010	T5.2080.030 (920-P99), T5.2080.050 (920-P101)
+180-4.2.b00.120.011	TRIOMF and what Kain runs through it, everything	In this class	move 16 2		Kain's private security at the rally, TRIOMF Security, the private security outfit Kain's foundation hires	T5.2090.020	
 100-16.2.b00.600.015	Ben Bukowski	Acts	move 16 2	shuffles forward in the line for the microphone		T5.2090.020	
 190-P11.2.b00.600.005	Kain's private security at the rally	Acts	move 16 2	nod to him from the doors		T5.2090.020	
 410-P18.2.b00.610.001	The high-school gym of Kain's town hall	Used	move 16 2	bleachers full		T5.2090.020	
 710-P68.2.b00.610.001	Kain's town hall	Used	move 16 2			T5.2090.020	
 250-P9.2.b00.610.001	The town hall microphone	Used	move 16 2			T5.2090.020	
 330-P10.2.b00.610.004	Ben's cheque from Kain's foundation	Used	move 16 2	in his inside pocket		T5.2090.020	
-530-P2.2.b00.610.005	The private security outfit Kain's foundation hires	Used	move 16 2	he works with them		T5.2090.020	
+530-P2.2.b00.610.005	TRIOMF Security, the private security outfit Kain's foundation hires	Used	move 16 2	he works with them		T5.2090.020	
 190-P17.2.b00.610.001	The crowd at Kain's town hall	Used	move 16 2			T5.2090.020	
 830-4.2.b00.650.035	Irony (words or situation)	Occurs	move 16 2	he works with them		T5.2090.020	
 920-P104.2.b00.650.001	Event: Ben confronts Kain at the town hall; "Fake news!"; he is walked out	Occurs	move 16 2	2 to 6	Ben Bukowski, Kain's private security at the rally, The crowd at Kain's town hall, Harding Kain, The person in the bleachers who shouts "Fake news!", The guard who apologizes to Ben	T5.2090.020	
 100-16.2.b00.800.006	Ben Bukowski	Theme	move 16 2	goes as himself	Ordinary people choosing to act	T5.2090.020	
 810-1.2.b00.800.012	Ordinary people choosing to act	Theme	move 16 2	goes as himself	Ben Bukowski	T5.2090.020	
 180-1.2.b00.120.040	THE POLICE, everything	In this class	move 16 3		Chief John Whitford	T5.2090.020	T5.1999.900~2000.010 (920-P88), T5.2010.020~2010.050 (920-P80)
-180-4.2.b00.120.003	TRIOMF and what Kain runs through it, everything	In this class	move 16 3		Kain's foundation	T5.2090.020	T5.1999.900~2000.010 (920-P88), T5.2010.020~2010.050 (920-P80)
+180-4.2.b00.120.012	TRIOMF and what Kain runs through it, everything	In this class	move 16 3		Kain's foundation	T5.2090.020	T5.1999.900~2000.010 (920-P88), T5.2010.020~2010.050 (920-P80)
 100-16.2.b00.400.015	Ben Bukowski	Speaks	move 16 3	the shift pulled by the chief's office, guards booked two days before, paid by Kain's foundation		T5.2090.020	T5.1999.900~2000.010 (920-P88), T5.2010.020~2010.050 (920-P80)
 100-16.2.b00.600.016	Ben Bukowski	Acts	move 16 3	holds the cheque up		T5.2090.020	T5.1999.900~2000.010 (920-P88), T5.2010.020~2010.050 (920-P80)
 190-P17.2.b00.600.001	The crowd at Kain's town hall	Acts	move 16 3	goes quiet		T5.2090.020	T5.1999.900~2000.010 (920-P88), T5.2010.020~2010.050 (920-P80)
@@ -2123,7 +2132,7 @@ code	thing	concept	source	what	with	story time	tells of
 910-1.2.b00.700.041	The story clock	Time	move 16 3	two days before		T5.2090.020	T5.1999.900~2000.010 (920-P88), T5.2010.020~2010.050 (920-P80)
 100-16.2.b00.800.007	Ben Bukowski	Theme	move 16 3	says it plainly	Choosing what to do with power	T5.2090.020	T5.1999.900~2000.010 (920-P88), T5.2010.020~2010.050 (920-P80)
 810-18.2.b00.800.002	Choosing what to do with power	Theme	move 16 3	says it plainly	Ben Bukowski	T5.2090.020	T5.1999.900~2000.010 (920-P88), T5.2010.020~2010.050 (920-P80)
-180-4.2.b00.120.004	TRIOMF and what Kain runs through it, everything	In this class	move 16 4		Kain's foundation	T5.2090.020	T5.1999.900~2000.010 (920-P88)
+180-4.2.b00.120.013	TRIOMF and what Kain runs through it, everything	In this class	move 16 4		Kain's foundation	T5.2090.020	T5.1999.900~2000.010 (920-P88)
 100-23.2.b00.240.003	Harding Kain	Mind	move 16 4	comfortable		T5.2090.020	T5.1999.900~2000.010 (920-P88)
 100-23.2.b00.400.005	Harding Kain	Speaks	move 16 4	"Mr. Bukowski. You work for me.", then that he paid to protect a rival and lives with it		T5.2090.020	T5.1999.900~2000.010 (920-P88)
 100-23.2.b00.500.006	Harding Kain	Relationship	move 16 4	his employer	Ben Bukowski	T5.2090.020	T5.1999.900~2000.010 (920-P88)
@@ -2157,12 +2166,13 @@ code	thing	concept	source	what	with	story time	tells of
 810-5.2.b00.800.002	Fear sold as safety	Theme	move 16 5	the room goes with it	Harding Kain	T5.2090.020	
 190-P17.2.b00.800.001	The crowd at Kain's town hall	Theme	move 16 5	grief goes looking for a villain	Grief and how to carry it	T5.2090.020	
 810-11.2.b00.800.007	Grief and how to carry it	Theme	move 16 5	grief goes looking for a villain	The crowd at Kain's town hall	T5.2090.020	
+180-4.2.b00.120.014	TRIOMF and what Kain runs through it, everything	In this class	move 16 6		Kain's private security at the rally, The TRIOMF Security jacket, TRIOMF Security, the private security outfit Kain's foundation hires	T5.2090.020	
 100-P26.2.b00.400.001	The guard who apologizes to Ben	Speaks	move 16 6	apologizes		T5.2090.020	
 190-P11.2.b00.400.002	Kain's private security at the rally	Speaks	move 16 6	ask for the jacket back		T5.2090.020	
 190-P11.2.b00.600.006	Kain's private security at the rally	Acts	move 16 6	walk him out kindly		T5.2090.020	
 100-16.2.b00.600.017	Ben Bukowski	Acts	move 16 6	is walked out		T5.2090.020	
-340-P5.2.b00.610.004	The security outfit's jacket	Used	move 16 6	handed back		T5.2090.020	
-530-P2.2.b00.610.006	The private security outfit Kain's foundation hires	Used	move 16 6			T5.2090.020	
+340-P5.2.b00.610.004	The TRIOMF Security jacket	Used	move 16 6	handed back		T5.2090.020	
+530-P2.2.b00.610.006	TRIOMF Security, the private security outfit Kain's foundation hires	Used	move 16 6			T5.2090.020	
 410-P18.2.b00.610.005	The high-school gym of Kain's town hall	Used	move 16 6	the door		T5.2090.020	
 830-4.2.b00.650.037	Irony (words or situation)	Occurs	move 16 6	one of them apologizing		T5.2090.020	
 100-21.2.b00.500.015	Leah Turner	Relationship	move 16 7	without a word	Ben Bukowski	T5.2090.030	T5.2090.020 (920-P104)
@@ -2442,13 +2452,14 @@ code	thing	concept	source	what	with	story time	tells of
 840-2.2.b00.850.019	Narrator outside any one person, or moving between people	Holds point of view	move 18 1	lines 1 to 8; third person omniscient (B-0326)		T5.2100.070	T5.2100.059 (920-P131)
 180-5.2.b00.120.028	Regular police officers	In this class	move 18 2		The cops guarding the arena parking structure	T5.2100.090	
 180-1.2.b00.120.051	THE POLICE, everything	In this class	move 18 2		The cops guarding the arena parking structure, Regular police officers	T5.2100.090	
+180-4.2.b00.120.015	TRIOMF and what Kain runs through it, everything	In this class	move 18 2		TRIOMF Security, the private security outfit Kain's foundation hires	T5.2100.090	
 100-16.2.b00.220.006	Ben Bukowski	Wears	move 18 2	bare-faced		T5.2100.090	
 100-16.2.b00.400.016	Ben Bukowski	Speaks	move 18 2	loud, about being taken off detail, wants his shift back		T5.2100.090	
 100-16.2.b00.600.019	Ben Bukowski	Acts	move 18 2	causes a scene, bare-faced		T5.2100.090	
 190-P24.2.b00.600.005	The cops guarding the arena parking structure	Acts	move 18 2	every guard comes to look		T5.2100.090	
 100-19.2.b00.600.027	Tess Whitford	Acts	move 18 2	cuts the cameras, never seen		T5.2100.090	
 410-P22.2.b00.610.006	The arena parking structure	Used	move 18 2	the entry ramp		T5.2100.090	
-530-P2.2.b00.610.007	The private security outfit Kain's foundation hires	Used	move 18 2	he is its man		T5.2100.090	
+530-P2.2.b00.610.007	TRIOMF Security, the private security outfit Kain's foundation hires	Used	move 18 2	he is its man		T5.2100.090	
 250-P12.2.b00.610.001	The cameras where Leah is held	Used	move 18 2	go to snow		T5.2100.090	
 710-P75.2.b00.610.001	The squad gets Leah out without Ahdia	Used	move 18 2	the diversion		T5.2100.090	
 820-3.2.b00.650.007	Comic irony	Occurs	move 18 2	wanting his shift back	Ben Bukowski	T5.2100.090	
@@ -2617,7 +2628,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-21.2.b00.800.011	Leah Turner	Theme	move 18 7	months	Power and what it costs the body	T5.2100.130	
 810-10.2.b00.800.012	Power and what it costs the body	Theme	move 18 7	months	Leah Turner	T5.2100.130	
 180-1.2.b00.120.056	THE POLICE, everything	In this class	move 18 8		Chief John Whitford	T5.2110.010	
-180-4.2.b00.120.005	TRIOMF and what Kain runs through it, everything	In this class	move 18 8		Kain's foundation	T5.2110.010	
+180-4.2.b00.120.016	TRIOMF and what Kain runs through it, everything	In this class	move 18 8		Kain's foundation, TRIOMF Security, the private security outfit Kain's foundation hires	T5.2110.010	
 100-23.2.b00.210.001	Harding Kain	Looks	move 18 8	grave		T5.2110.010	
 100-23.2.b00.400.007	Harding Kain	Speaks	move 18 8	the police have failed this city, his security will assist until order is restored		T5.2110.010	
 100-23.2.b00.500.007	Harding Kain	Relationship	move 18 8	the chief stands next to him	Chief John Whitford	T5.2110.010	
@@ -2626,8 +2637,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-23.2.b00.600.006	Harding Kain	Acts	move 18 8	takes over the city's security		T5.2110.010	
 350-P22.2.b00.610.001	Kain's podium the morning after the arena	Used	move 18 8			T5.2110.010	
 530-3.2.b00.610.004	Kain's foundation	Used	move 18 8	his foundation		T5.2110.010	
-530-P2.2.b00.610.008	The private security outfit Kain's foundation hires	Used	move 18 8	will assist		T5.2110.010	
-340-P5.2.b00.610.005	The security outfit's jacket	Used	move 18 8	on every corner		T5.2110.010	
+530-P2.2.b00.610.008	TRIOMF Security, the private security outfit Kain's foundation hires	Used	move 18 8	will assist, on every corner by evening		T5.2110.010	
 410-P22.2.b00.610.014	The arena parking structure	Used	move 18 8	the chief cannot explain it		T5.2110.010	
 710-P82.2.b00.630.001	Kain's security takes over from the police	Setup planted	move 18 8			T5.2110.010	
 710-P81.2.b00.635.001	The held people run for it	Setup returns	move 18 8			T5.2110.010	
@@ -3965,21 +3975,29 @@ code	thing	concept	source	what	with	story time	tells of
 180-5.2.r00.900.015	Regular police officers	Ruled	B-0444	Before knocking out the cop who punched Leah, Victor says: "And they say chivalry was dead."	The cop who takes Leah's phone and punches her		
 100-21.2.r00.900.062	Leah Turner	Ruled	B-0445	The "this is what I meant" exchange between Leah and Victor is cut. Too on the nose.	Victor Hernandez		
 100-20.2.r00.900.038	Victor Hernandez	Ruled	B-0445	The "this is what I meant" exchange between Leah and Victor is cut. Too on the nose.	Leah Turner		
-100-2.2.r17.900.060	Ruth Carter	Ruled	B-0446	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
-100-12.2.r17.900.070	Ahdia Bacchus	Ruled	B-0446	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
-100-19.2.r17.900.050	Tess Whitford	Ruled	B-0446	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
-100-20.2.r17.900.039	Victor Hernandez	Ruled	B-0446	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
-100-21.2.r17.900.063	Leah Turner	Ruled	B-0446	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
-100-66.2.r17.900.026	Dr. Ryu Matsuda	Ruled	B-0446	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
-410-31.2.r17.900.003	The parking structure	Ruled	B-0446	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
-180-1.2.r17.900.063	THE POLICE, everything	Ruled	B-0446	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
-710-P76.2.r17.900.007	The police roundup	Ruled	B-0446	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The sound cannon (LRAD), Tear gas, The arena parking structure		
-260-P2.2.r17.900.002	The sound cannon (LRAD)	Ruled	B-0446	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, Tear gas, The arena parking structure		
-314-P1.2.r17.900.002	Tear gas	Ruled	B-0446	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), The arena parking structure		
-410-P22.2.r17.900.003	The arena parking structure	Ruled	B-0446	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas		
+100-2.2.r17.900.060	Ruth Carter	Ruled	B-0446, changed in part by B-0448	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
+100-12.2.r17.900.070	Ahdia Bacchus	Ruled	B-0446, changed in part by B-0448	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
+100-19.2.r17.900.050	Tess Whitford	Ruled	B-0446, changed in part by B-0448	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
+100-20.2.r17.900.039	Victor Hernandez	Ruled	B-0446, changed in part by B-0448	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
+100-21.2.r17.900.063	Leah Turner	Ruled	B-0446, changed in part by B-0448	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
+100-66.2.r17.900.026	Dr. Ryu Matsuda	Ruled	B-0446, changed in part by B-0448	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
+410-31.2.r17.900.003	The parking structure	Ruled	B-0446, changed in part by B-0448	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
+180-1.2.r17.900.063	THE POLICE, everything	Ruled	B-0446, changed in part by B-0448	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure		
+710-P76.2.r17.900.007	The police roundup	Ruled	B-0446, changed in part by B-0448	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The sound cannon (LRAD), Tear gas, The arena parking structure		
+260-P2.2.r17.900.002	The sound cannon (LRAD)	Ruled	B-0446, changed in part by B-0448	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, Tear gas, The arena parking structure		
+314-P1.2.r17.900.002	Tear gas	Ruled	B-0446, changed in part by B-0448	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), The arena parking structure		
+410-P22.2.r17.900.003	The arena parking structure	Ruled	B-0446, changed in part by B-0448	Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.	Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas		
 100-21.2.r00.900.064	Leah Turner	Ruled	B-0447	Ahdia's phone should ring more than once before the cops confiscate Leah's phone ("right" read as "ring"). Changes the single ring of the earlier ruling.	Ahdia Bacchus, THE POLICE, everything		
 100-12.2.r00.900.071	Ahdia Bacchus	Ruled	B-0447	Ahdia's phone should ring more than once before the cops confiscate Leah's phone ("right" read as "ring"). Changes the single ring of the earlier ruling.	Leah Turner, THE POLICE, everything		
 180-1.2.r00.900.064	THE POLICE, everything	Ruled	B-0447	Ahdia's phone should ring more than once before the cops confiscate Leah's phone ("right" read as "ring"). Changes the single ring of the earlier ruling.	Leah Turner, Ahdia Bacchus		
+100-19.2.r00.900.051	Tess Whitford	Ruled	B-0449	Around move 19 Tess needs another scene with Leta: either she is on a video call with her, or they are at Leta and Tess's apartment later that night.	Leta Owolowo		
+100-P2.2.r00.900.027	Leta Owolowo	Ruled	B-0449	Around move 19 Tess needs another scene with Leta: either she is on a video call with her, or they are at Leta and Tess's apartment later that night.	Tess Whitford		
+100-16.2.r00.900.027	Ben Bukowski	Ruled	B-0450	The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security.	Harding Kain, TRIOMF, Kain's foundation, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires		
+100-23.2.r00.900.026	Harding Kain	Ruled	B-0450	The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security.	Ben Bukowski, TRIOMF, Kain's foundation, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires		
+530-2.2.r00.900.001	TRIOMF	Ruled	B-0450	The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security.	Ben Bukowski, Harding Kain, Kain's foundation, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires		
+530-3.2.r00.900.001	Kain's foundation	Ruled	B-0450	The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security.	Ben Bukowski, Harding Kain, TRIOMF, TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires		
+180-4.2.r00.900.005	TRIOMF and what Kain runs through it, everything	Ruled	B-0450	The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security.	Ben Bukowski, Harding Kain, TRIOMF, Kain's foundation, TRIOMF Security, the private security outfit Kain's foundation hires		
+530-P2.2.r00.900.001	TRIOMF Security, the private security outfit Kain's foundation hires	Ruled	B-0450	The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security.	Ben Bukowski, Harding Kain, TRIOMF, Kain's foundation, TRIOMF and what Kain runs through it, everything		
 100-12.2.r00.900.072	Ahdia Bacchus	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	CR-7, Dr. Ryu Matsuda		
 230-4.2.r00.900.007	CR-7	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, Dr. Ryu Matsuda		
 100-66.2.r00.900.027	Dr. Ryu Matsuda	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, CR-7		
@@ -4023,9 +4041,9 @@ code	thing	concept	source	what	with	story time	tells of
 195-8.2.r00.900.017	Bellatrix	Ruled	CF-0759, series	Geneva Windrow is Bellatrix's second human avatar.	Geneva Windrow		
 180-12.2.r00.900.017	Cosmic beings	Ruled	CF-0759, series	Geneva Windrow is Bellatrix's second human avatar.	Bellatrix		
 195-8.2.r00.900.018	Bellatrix	Ruled	CF-0760, series	Mastermind behind Book 1; Kain is her puppet.	Harding Kain		
-100-23.2.r00.900.026	Harding Kain	Ruled	CF-0760, series	Mastermind behind Book 1; Kain is her puppet.	Bellatrix		
+100-23.2.r00.900.027	Harding Kain	Ruled	CF-0760, series	Mastermind behind Book 1; Kain is her puppet.	Bellatrix		
 180-12.2.r00.900.018	Cosmic beings	Ruled	CF-0760, series	Mastermind behind Book 1; Kain is her puppet.	Bellatrix		
-100-23.2.r00.900.027	Harding Kain	Ruled	CF-0761, series	Bellatrix's puppet.	Bellatrix		
+100-23.2.r00.900.028	Harding Kain	Ruled	CF-0761, series	Bellatrix's puppet.	Bellatrix		
 195-8.2.r00.900.019	Bellatrix	Ruled	CF-0761, series	Bellatrix's puppet.	Harding Kain		
 180-12.2.r00.900.019	Cosmic beings	Ruled	CF-0761, series	Bellatrix's puppet.	Bellatrix		
 195-8.2.r00.900.020	Bellatrix	Ruled	CF-0762, series	Deeply confused; making sense of trauma and loss with no guidance in human emotion.			
@@ -4106,20 +4124,20 @@ code	thing	concept	source	what	with	story time	tells of
 100-11.2.r00.900.006	Naima Bacchus	Ruled	MC-0021, series	Why she can't return in the Naima avatar is not decided.	Human avatars of the superior beings		
 730-P4.2.r00.900.004	Human avatars of the superior beings	Ruled	MC-0022, series	Out of their avatars they lack the substrate to feel as humans do.			
 720-27.2.r00.900.004	Kain has copies of himself	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Harding Kain, Exile Island		
-100-23.2.r00.900.028	Harding Kain	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Kain has copies of himself, Exile Island		
+100-23.2.r00.900.029	Harding Kain	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Kain has copies of himself, Exile Island		
 460-P1.2.r00.900.007	Exile Island	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Kain has copies of himself, Harding Kain		
 180-13.2.r00.900.004	Kain's copies	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Kain has copies of himself		
-180-4.2.r00.900.005	TRIOMF and what Kain runs through it, everything	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Kain's copies		
+180-4.2.r00.900.006	TRIOMF and what Kain runs through it, everything	Ruled	MC-0023, series	A Kain taken to the island melts. He is one of countless clone decoys.	Kain's copies		
 720-27.2.r00.900.005	Kain has copies of himself	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Harding Kain, Bellatrix		
-100-23.2.r00.900.029	Harding Kain	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Kain has copies of himself, Bellatrix		
+100-23.2.r00.900.030	Harding Kain	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Kain has copies of himself, Bellatrix		
 195-8.2.r00.900.023	Bellatrix	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Kain has copies of himself, Harding Kain		
 180-13.2.r00.900.005	Kain's copies	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Kain has copies of himself		
 180-12.2.r00.900.023	Cosmic beings	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Bellatrix		
-180-4.2.r00.900.006	TRIOMF and what Kain runs through it, everything	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Kain's copies		
+180-4.2.r00.900.007	TRIOMF and what Kain runs through it, everything	Ruled	MC-0024, series	Why Bellatrix gives Kain the clones is open.	Kain's copies		
 720-27.2.r00.900.006	Kain has copies of himself	Ruled	MC-0025, series	Sept 2026: the team learns Kain can't be killed; the public never does.	Harding Kain		
-100-23.2.r00.900.030	Harding Kain	Ruled	MC-0025, series	Sept 2026: the team learns Kain can't be killed; the public never does.	Kain has copies of himself		
+100-23.2.r00.900.031	Harding Kain	Ruled	MC-0025, series	Sept 2026: the team learns Kain can't be killed; the public never does.	Kain has copies of himself		
 180-13.2.r00.900.006	Kain's copies	Ruled	MC-0025, series	Sept 2026: the team learns Kain can't be killed; the public never does.	Kain has copies of himself		
-180-4.2.r00.900.007	TRIOMF and what Kain runs through it, everything	Ruled	MC-0025, series	Sept 2026: the team learns Kain can't be killed; the public never does.	Kain's copies		
+180-4.2.r00.900.008	TRIOMF and what Kain runs through it, everything	Ruled	MC-0025, series	Sept 2026: the team learns Kain can't be killed; the public never does.	Kain's copies		
 730-P10.2.r00.900.001	Cellular baseline and its decay	Ruled	MC-0026, series	Each use converts a fraction of what remains, for good. Treatment adds back a fixed amount per dose.			
 230-4.2.r00.900.008	CR-7	Ruled	MC-0030, series	In Book 2 Ahdia gets CR-7 and intel by extorting Ryu.	Ahdia Bacchus, Dr. Ryu Matsuda		
 100-12.2.r00.900.088	Ahdia Bacchus	Ruled	MC-0030, series	In Book 2 Ahdia gets CR-7 and intel by extorting Ryu.	CR-7, Dr. Ryu Matsuda		
@@ -4135,14 +4153,14 @@ code	thing	concept	source	what	with	story time	tells of
 195-P5.2.r00.900.004	The Helminth	Ruled	MC-0036, series	The Helminth devours worlds by instinct; it is nature at a scale too large to grasp.	The Helminth and the Seeds as chum		
 470-P2.2.r00.900.001	The Between	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	Ahdia Bacchus, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun		
 100-12.2.r00.900.089	Ahdia Bacchus	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	The Between, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun		
-530-2.2.r00.900.001	TRIOMF	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	The Between, Ahdia Bacchus, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun		
+530-2.2.r00.900.002	TRIOMF	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	The Between, Ahdia Bacchus, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun		
 195-8.2.r00.900.024	Bellatrix	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	The Between, Ahdia Bacchus, TRIOMF, TRIOMF and what Kain runs through it, everything, The mini sun		
-180-4.2.r00.900.008	TRIOMF and what Kain runs through it, everything	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	The Between, Ahdia Bacchus, TRIOMF, Bellatrix, The mini sun		
+180-4.2.r00.900.009	TRIOMF and what Kain runs through it, everything	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	The Between, Ahdia Bacchus, TRIOMF, Bellatrix, The mini sun		
 260-P1.2.r00.900.003	The mini sun	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	The Between, Ahdia Bacchus, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything		
 180-12.2.r00.900.024	Cosmic beings	Ruled	MC-0040, series	Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun.	Bellatrix		
-530-2.2.r00.900.002	TRIOMF	Ruled	OG-0010, series	Funds the mini-sun behind the Book 4 rift.	The mini sun		
+530-2.2.r00.900.003	TRIOMF	Ruled	OG-0010, series	Funds the mini-sun behind the Book 4 rift.	The mini sun		
 260-P1.2.r00.900.004	The mini sun	Ruled	OG-0010, series	Funds the mini-sun behind the Book 4 rift.	TRIOMF		
-180-4.2.r00.900.009	TRIOMF and what Kain runs through it, everything	Ruled	OG-0010, series	Funds the mini-sun behind the Book 4 rift.	TRIOMF		
+180-4.2.r00.900.010	TRIOMF and what Kain runs through it, everything	Ruled	OG-0010, series	Funds the mini-sun behind the Book 4 rift.	TRIOMF		
 530-P1.2.r00.900.006	The Conclave	Ruled	OG-0011, series	Fascinated with Earth, the only plane with the three axes of physics. Sent Faraz and Naima as infiltrators.	Faraz Bacchus, Naima Bacchus		
 100-10.2.r00.900.008	Faraz Bacchus	Ruled	OG-0011, series	Fascinated with Earth, the only plane with the three axes of physics. Sent Faraz and Naima as infiltrators.	The Conclave, Naima Bacchus		
 100-11.2.r00.900.007	Naima Bacchus	Ruled	OG-0011, series	Fascinated with Earth, the only plane with the three axes of physics. Sent Faraz and Naima as infiltrators.	The Conclave, Faraz Bacchus		
@@ -4176,9 +4194,9 @@ code	thing	concept	source	what	with	story time	tells of
 470-P2.2.r00.900.002	The Between	Ruled	LC-0017, series	Ahdia is stranded here by the end of Book 4 (Joe, as a question).	Ahdia Bacchus		
 100-12.2.r00.900.094	Ahdia Bacchus	Ruled	LC-0017, series	Ahdia is stranded here by the end of Book 4 (Joe, as a question).	The Between		
 260-P1.2.r00.900.005	The mini sun	Ruled	LC-0018, series	The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun.	TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything		
-530-2.2.r00.900.003	TRIOMF	Ruled	LC-0018, series	The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun.	The mini sun, Bellatrix, TRIOMF and what Kain runs through it, everything		
+530-2.2.r00.900.004	TRIOMF	Ruled	LC-0018, series	The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun.	The mini sun, Bellatrix, TRIOMF and what Kain runs through it, everything		
 195-8.2.r00.900.026	Bellatrix	Ruled	LC-0018, series	The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun.	The mini sun, TRIOMF, TRIOMF and what Kain runs through it, everything		
-180-4.2.r00.900.010	TRIOMF and what Kain runs through it, everything	Ruled	LC-0018, series	The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun.	The mini sun, TRIOMF, Bellatrix		
+180-4.2.r00.900.011	TRIOMF and what Kain runs through it, everything	Ruled	LC-0018, series	The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun.	The mini sun, TRIOMF, Bellatrix		
 180-12.2.r00.900.026	Cosmic beings	Ruled	LC-0018, series	The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun.	Bellatrix		
 420-2.2.r00.900.013	Ahdia's penthouse	Ruled	LC-0079, series	The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such.	The Go Squad		
 510-1.2.r00.900.072	The Go Squad	Ruled	LC-0079, series	The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such.	Ahdia's penthouse		
@@ -4209,11 +4227,11 @@ code	thing	concept	source	what	with	story time	tells of
 730-P4.2.r00.900.005	Human avatars of the superior beings	Ruled	PW-0008, series	Can take a new human avatar (Geneva).	Bellatrix, Geneva Windrow		
 100-P6.2.r00.900.043	Geneva Windrow	Ruled	PW-0008, series	Can take a new human avatar (Geneva).	Bellatrix, Human avatars of the superior beings		
 180-12.2.r00.900.028	Cosmic beings	Ruled	PW-0008, series	Can take a new human avatar (Geneva).	Bellatrix		
-100-23.2.r00.900.031	Harding Kain	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain has copies of himself		
+100-23.2.r00.900.032	Harding Kain	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain has copies of himself		
 720-27.2.r00.900.007	Kain has copies of himself	Ruled	PW-0009, series	Countless clone decoys of himself.	Harding Kain		
 180-13.2.r00.900.007	Kain's copies	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain has copies of himself		
-180-4.2.r00.900.011	TRIOMF and what Kain runs through it, everything	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain's copies		
-100-19.2.r00.900.051	Tess Whitford	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Translocation (FAERIS), FAERIS		
+180-4.2.r00.900.012	TRIOMF and what Kain runs through it, everything	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain's copies		
+100-19.2.r00.900.052	Tess Whitford	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Translocation (FAERIS), FAERIS		
 610-5.2.r00.900.007	Translocation (FAERIS)	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, FAERIS		
 210-2.2.r00.900.016	FAERIS	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, Translocation (FAERIS)		
 100-20.2.r00.900.040	Victor Hernandez	Ruled	PW-0040, series	Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him.	Ahdia caused the squad's "powers", Crimson Sable's rebar staff		
@@ -4290,7 +4308,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-12.2.r00.900.113	Ahdia Bacchus	Ruled	TM-0013, series	Ahdia bonds with the Seed in every timeline.	The Hyper Seed, Event: Ahdia bonds with the Seed, in every timeline	T0.1110.120	
 320-5.2.r00.900.011	The Hyper Seed	Ruled	TM-0013, series	Ahdia bonds with the Seed in every timeline.	Ahdia Bacchus, Event: Ahdia bonds with the Seed, in every timeline	T0.1110.120	
 920-P23.2.r00.900.001	Event: Ahdia bonds with the Seed, in every timeline	Ruled	TM-0013, series	Ahdia bonds with the Seed in every timeline.	Ahdia Bacchus, The Hyper Seed	T0.1110.120	
-100-23.2.r00.900.032	Harding Kain	Ruled	TM-0014, series	Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition.			
+100-23.2.r00.900.033	Harding Kain	Ruled	TM-0014, series	Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition.			
 195-8.2.r00.900.034	Bellatrix	Ruled	TM-0015, series	Bellatrix's aim in each: reshape the world into one her children could enjoy. It fails each time.			
 180-12.2.r00.900.034	Cosmic beings	Ruled	TM-0015, series	Bellatrix's aim in each: reshape the world into one her children could enjoy. It fails each time.	Bellatrix		
 440-P1.2.r00.900.011	The MCC	Ruled	I-0320	Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse.	Ahdia's penthouse		
@@ -4301,7 +4319,7 @@ code	thing	concept	source	what	with	story time	tells of
 313-7.2.r00.900.002	Crimson Sable's rebar staff	Ruled	I-0368	Rebar was what he used in Book 1. It is not his signature and later books need not give it to him.			
 340-1.2.r00.900.002	Firas's ski mask	Ruled	I-0369	The squad doesn't use guns. Ben has no scope.	The Go Squad, Ben Bukowski		
 510-1.2.r00.900.073	The Go Squad	Ruled	I-0369	The squad doesn't use guns. Ben has no scope.	Firas's ski mask, Ben Bukowski		
-100-16.2.r00.900.027	Ben Bukowski	Ruled	I-0369	The squad doesn't use guns. Ben has no scope.	Firas's ski mask, The Go Squad		
+100-16.2.r00.900.028	Ben Bukowski	Ruled	I-0369	The squad doesn't use guns. Ben has no scope.	Firas's ski mask, The Go Squad		
 340-1.2.r00.900.003	Firas's ski mask	Ruled	I-0371	Binoculars, or a scope with no gun, are allowed; nothing else in the field.			
 100-12.2.r00.900.114	Ahdia Bacchus	Ruled	K-0488	CHR-AHDIA: knows. It is hers.	Ahdia secret campaign		
 720-P5.2.r00.900.001	Ahdia secret campaign	Ruled	K-0488	CHR-AHDIA: knows. It is hers.	Ahdia Bacchus		
@@ -4319,10 +4337,10 @@ code	thing	concept	source	what	with	story time	tells of
 520-5.2.r00.900.029	CADENS	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	Ahdia power is live, The Hyper Seed		
 720-27.2.r00.900.008	Kain has copies of himself	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.			
 180-13.2.r00.900.008	Kain's copies	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.	Kain has copies of himself		
-180-4.2.r00.900.012	TRIOMF and what Kain runs through it, everything	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.	Kain's copies		
+180-4.2.r00.900.013	TRIOMF and what Kain runs through it, everything	Ruled	K-0496	TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15.	Kain's copies		
 720-27.2.r00.900.009	Kain has copies of himself	Ruled	K-0497	PUBLIC: does-not-know. Punch #15.			
 180-13.2.r00.900.009	Kain's copies	Ruled	K-0497	PUBLIC: does-not-know. Punch #15.	Kain has copies of himself		
-180-4.2.r00.900.013	TRIOMF and what Kain runs through it, everything	Ruled	K-0497	PUBLIC: does-not-know. Punch #15.	Kain's copies		
+180-4.2.r00.900.014	TRIOMF and what Kain runs through it, everything	Ruled	K-0497	PUBLIC: does-not-know. Punch #15.	Kain's copies		
 720-21.2.r00.900.001	The caller works with Kain	Ruled	K-0498	TEAM: does-not-know. The team never sees her in Book 2. Punch #17.			
 720-P7.2.r00.900.001	Ahdia teleports in from the MCC	Ruled	K-0499	TEAM: knows. The team knows and relies on it.			
 720-P7.2.r00.900.002	Ahdia teleports in from the MCC	Ruled	K-0500	READER: learns. Revealed in the assassination scene.	Geneva's assassination		
@@ -4347,7 +4365,7 @@ code	thing	concept	source	what	with	story time	tells of
 720-P13.2.r00.900.001	Jericho is the shooter	Ruled	K-0512	READER: does-not-know. Shooter is unknown on the page in Book 2; when it is revealed is not placed			
 720-1.2.r00.900.001	The Go Squad's identities are secret	Ruled	K-0597	BYSTANDER: does-not-know. The city never learns who the squad are.	The Go Squad		
 510-1.2.r00.900.074	The Go Squad	Ruled	K-0597	BYSTANDER: does-not-know. The city never learns who the squad are.	The Go Squad's identities are secret		
-100-23.2.r00.900.033	Harding Kain	Ruled	K-0598	CHR-KAIN: does-not-know. He goes after them as ordinary people.	The Go Squad's identities are secret		
+100-23.2.r00.900.034	Harding Kain	Ruled	K-0598	CHR-KAIN: does-not-know. He goes after them as ordinary people.	The Go Squad's identities are secret		
 720-1.2.r00.900.002	The Go Squad's identities are secret	Ruled	K-0598	CHR-KAIN: does-not-know. He goes after them as ordinary people.	Harding Kain		
 710-P31.2.r00.900.001	Ahdia secret campaign	Ruled	T-0589	Ahdia keeps using her power and acting through Book 2, hidden.	Ahdia Bacchus		
 100-12.2.r00.900.117	Ahdia Bacchus	Ruled	T-0589	Ahdia keeps using her power and acting through Book 2, hidden.	Ahdia secret campaign		
@@ -4372,7 +4390,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-55.2.r00.900.027	Director Harriet Bourn	Ruled	T-0600	Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12.	The Seed has gone dormant		
 710-79.2.r00.900.002	The Seed has gone dormant	Ruled	T-0601	How the reader should meet her power in Book 2. Punch #12.			
 710-13.2.r00.900.001	Kain collects artifacts	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Harding Kain, CADENS		
-100-23.2.r00.900.034	Harding Kain	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Kain collects artifacts, CADENS		
+100-23.2.r00.900.035	Harding Kain	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Kain collects artifacts, CADENS		
 520-5.2.r00.900.030	CADENS	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Kain collects artifacts, Harding Kain		
 710-P33.2.r00.900.001	Kain handler	Ruled	T-0603	Two or three scenes; the team never sees her; her identity is not ruled. Punch #17.			
 710-P34.2.r00.900.001	Ahdia runs support from the MCC	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	FAERIS, The MCC, Geneva's assassination		
@@ -4380,14 +4398,14 @@ code	thing	concept	source	what	with	story time	tells of
 440-P1.2.r00.900.012	The MCC	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
 710-P7.2.r00.900.023	Geneva's assassination	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, The MCC		
 710-P34.2.r00.900.002	Ahdia runs support from the MCC	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Tess Whitford, FAERIS, Geneva's assassination		
-100-19.2.r00.900.052	Tess Whitford	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
+100-19.2.r00.900.053	Tess Whitford	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
 210-2.2.r00.900.018	FAERIS	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Tess Whitford, Geneva's assassination		
 710-P7.2.r00.900.024	Geneva's assassination	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Tess Whitford, FAERIS		
 710-P34.2.r00.900.003	Ahdia runs support from the MCC	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia Bacchus, Geneva's assassination		
 100-12.2.r00.900.118	Ahdia Bacchus	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Geneva's assassination		
 710-P7.2.r00.900.025	Geneva's assassination	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Ahdia Bacchus		
 710-30.2.r00.900.001	Tess can't repeat the teleport	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess Whitford, FAERIS		
-100-19.2.r00.900.053	Tess Whitford	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, FAERIS		
+100-19.2.r00.900.054	Tess Whitford	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, FAERIS		
 210-2.2.r00.900.019	FAERIS	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, Tess Whitford		
 710-P7.2.r00.900.026	Geneva's assassination	Ruled	T-0608	Fixed: it happens, early in Book 2.			
 710-P7.2.r00.900.027	Geneva's assassination	Ruled	T-0609	Earlier Ahdias stopped it and got utopias that failed. In this timeline it is not stopped. Where the reader learns this is not ruled.			

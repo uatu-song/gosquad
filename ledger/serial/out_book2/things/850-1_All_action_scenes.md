@@ -24,3 +24,9 @@ Beats and rulings, not finished pages.
 | 850-1.2.v00.650.001 | PROVISIONAL move 9 5 | Occurs | Ruth jumps off the penthouse roof and the squad follows, lines 5 to 6b | Ruth Carter, The Go Squad, Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, The people of Caledonia crying over Geneva's death |
 | 850-1.2.v00.650.002 | PROVISIONAL move 10 1 | Occurs | Tess runs a line of rooftops while she reads Ruth the floor plan, line 1 | Ruth Carter, Tess Whitford |
 | 850-1.2.v00.650.003 | PROVISIONAL move 11 6 | Occurs | A night training run where nobody buys the case against Tess, lines 6 to 7 | The Go Squad, Ruth Carter |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 850-1.2.p00.650.001 | PROPOSED move 19 2 | Occurs | Tess takes a TRIOMF Security patrol apart alone, line 2 | Tess Whitford |

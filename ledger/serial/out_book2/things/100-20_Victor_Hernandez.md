@@ -101,7 +101,7 @@ Beats and rulings, not finished pages.
 | 100-20.2.r00.900.036 | B-0441, changed in part by B-0444 | Ruled | The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.) | Tess Whitford, Leah Turner, THE POLICE, everything, The people held with Leah, The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her |
 | 100-20.2.r00.900.037 | B-0444 | Ruled | Before knocking out the cop who punched Leah, Victor says: "And they say chivalry was dead." | Leah Turner, THE POLICE, everything, The cop who takes Leah's phone and punches her |
 | 100-20.2.r00.900.038 | B-0445 | Ruled | The "this is what I meant" exchange between Leah and Victor is cut. Too on the nose. | Leah Turner |
-| 100-20.2.r17.900.039 | B-0446 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
+| 100-20.2.r17.900.039 | B-0446, changed in part by B-0448 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
 | 100-20.2.r00.900.040 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (19)
@@ -127,3 +127,9 @@ Beats and rulings, not finished pages.
 | 100-20.2.v00.800.001 | PROVISIONAL move 9 6b | Theme | the two who disagree loudest move as one thing | Ben Bukowski, Team and chosen family |
 | 100-20.2.v00.500.003 | PROVISIONAL move 9 6c | Relationship | at her side from here on | Ruth Carter |
 | 100-20.2.v00.600.004 | PROVISIONAL move 9 6c | Acts | lands next to Ruth and stays there |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-20.2.p00.610.001 | PROPOSED move 19 4 | Used | one option |  |

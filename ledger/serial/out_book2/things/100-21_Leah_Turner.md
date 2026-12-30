@@ -179,7 +179,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.060 | B-0443 | Ruled | The line "Hey, Webb, get a load of this broad mouthing off." is cut and Webb is not needed at the roundup. | Officer Webb, The police roundup |
 | 100-21.2.r00.900.061 | B-0444 | Ruled | Before knocking out the cop who punched Leah, Victor says: "And they say chivalry was dead." | Victor Hernandez, THE POLICE, everything, The cop who takes Leah's phone and punches her |
 | 100-21.2.r00.900.062 | B-0445 | Ruled | The "this is what I meant" exchange between Leah and Victor is cut. Too on the nose. | Victor Hernandez |
-| 100-21.2.r17.900.063 | B-0446 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
+| 100-21.2.r17.900.063 | B-0446, changed in part by B-0448 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
 | 100-21.2.r00.900.064 | B-0447 | Ruled | Ahdia's phone should ring more than once before the cops confiscate Leah's phone ("right" read as "ring"). Changes the single ring of the earlier ruling. | Ahdia Bacchus, THE POLICE, everything |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
@@ -194,3 +194,10 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.002 | PROVISIONAL move 9 6b | Parkour move | straight into a roll | Roll (safety roll, dive roll) |
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-21.2.p00.230.001 | PROPOSED move 19 1 | Body | knee braced, face swollen |  |
+| 100-21.2.p00.500.001 | PROPOSED move 19 1 | Relationship | she looks at what was done to her | Tess Whitford |

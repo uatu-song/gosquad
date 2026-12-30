@@ -9,7 +9,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 68 | 15 |  | 83 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  |  |  |  | 0 |
+| PROPOSED |  | 5 |  |  | 5 |
 | ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1310,7 +1310,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.1999.900~2000.010** Kain's foundation books private security for the convention hall (920-P88; somewhere between)
 - Placed by: M14 3: two days before the speech, so the day before the march
-- Part of it, off the page: The private security outfit Kain's foundation hires
+- Part of it, off the page: TRIOMF Security, the private security outfit Kain's foundation hires
 - Told: Book 2 move 14 1 (Ben Bukowski, Ben's old army friend who dispatches guards); Book 2 move 14 3 (Ben Bukowski); Book 2 move 14 5 (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez); Book 2 move 16 3-4 (Ben Bukowski, Harding Kain, The crowd at Kain's town hall)
 
 ## T5.2000 The day of the march and the night after it
@@ -1759,6 +1759,30 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2110.010** Kain says the police have failed the city; his security takes the corners (920-P138; before/after only)
 - Placed by: M18 8, morning to evening
 - Shown: Book 2 move 18 8 (Chief John Whitford, Harding Kain)
+
+## T5.2120 Tess goes at them
+
+**T5.2120.010** Tess looks at Leah, and at TRIOMF Security on the corner (920-P139; before/after only; PROPOSED)
+- Placed by: M19 1
+- Shown: Book 2 move 19 1 PROPOSED (Leah Turner, Tess Whitford)
+
+**T5.2120.020** Tess takes a TRIOMF Security patrol apart and streams it (920-P140; before/after only; PROPOSED)
+- Placed by: M19 2, "NIGHT"
+- Shown: Book 2 move 19 2 PROPOSED (Tess Whitford)
+
+## T5.2130 What it brings home
+
+**T5.2130.010** The stream is everywhere and Tess is pleased (920-P141; before/after only; PROPOSED)
+- Placed by: M19 3
+- Shown: Book 2 move 19 3 PROPOSED (Tess Whitford)
+
+**T5.2130.020** Kain does not pull TRIOMF Security back, and it lands on one of the squad's own (920-P142; before/after only; PROPOSED)
+- Placed by: M19 4 and 5; which one is not picked
+- Shown: Book 2 move 19 4-5 PROPOSED (Harding Kain, Tess Whitford)
+
+**T5.2130.030** Tess and Leta, by video call or at their apartment (920-P143; before/after only; PROPOSED)
+- Placed by: M19 6 "later that night"; which night is not set
+- Shown: Book 2 move 19 6 PROPOSED (nobody on the page)
 
 ## T5.2900
 

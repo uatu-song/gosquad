@@ -12363,6 +12363,116 @@
 ]
 },
 {
+"code": "920-P139",
+"at": "T5.2120.010",
+"how": "order",
+"title": "Tess looks at Leah, and at TRIOMF Security on the corner",
+"why": "M19 1",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 1,
+"z": 1,
+"who": [
+"100-21",
+"100-19"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P140",
+"at": "T5.2120.020",
+"how": "order",
+"title": "Tess takes a TRIOMF Security patrol apart and streams it",
+"why": "M19 2, \"NIGHT\"",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 2,
+"z": 2,
+"who": [
+"100-19"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P141",
+"at": "T5.2130.010",
+"how": "order",
+"title": "The stream is everywhere and Tess is pleased",
+"why": "M19 3",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 3,
+"z": 3,
+"who": [
+"100-19"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P142",
+"at": "T5.2130.020",
+"how": "order",
+"title": "Kain does not pull TRIOMF Security back, and it lands on one of the squad's own",
+"why": "M19 4 and 5; which one is not picked",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 4,
+"z": 5,
+"who": [
+"100-23",
+"100-19"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P143",
+"at": "T5.2130.030",
+"how": "order",
+"title": "Tess and Leta, by video call or at their apartment",
+"why": "M19 6 \"later that night\"; which night is not set",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M19",
+"a": 6,
+"z": 6,
+"who": [],
+"prop": "PROPOSED"
+}
+]
+},
+{
 "code": "920-P27",
 "at": "T5.2900.010",
 "how": "ruled",
@@ -12797,7 +12907,7 @@
 ""
 ],
 "530-P2": [
-"The private security outfit Kain's foundation hires",
+"TRIOMF Security, the private security outfit Kain's foundation hires",
 ""
 ],
 "100-P19": [

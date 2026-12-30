@@ -1,0 +1,30 @@
+# 530-P2 TRIOMF Security, the private security outfit Kain's foundation hires: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (8)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 530-P2.2.b00.610.001 | move 14 1 | Used |  |  |
+| 530-P2.2.b00.610.002 | move 14 2 | Used |  |  |
+| 530-P2.2.b00.610.003 | move 14 3 | Used |  |  |
+| 530-P2.2.b00.610.004 | move 15 4 | Used |  |  |
+| 530-P2.2.b00.610.005 | move 16 2 | Used | he works with them |  |
+| 530-P2.2.b00.610.006 | move 16 6 | Used |  |  |
+| 530-P2.2.b00.610.007 | move 18 2 | Used | he is its man |  |
+| 530-P2.2.b00.610.008 | move 18 8 | Used | will assist, on every corner by evening |  |
+
+## Rulings (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 530-P2.2.r00.900.001 | B-0450 | Ruled | The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security. | Ben Bukowski, Harding Kain, TRIOMF, Kain's foundation, TRIOMF and what Kain runs through it, everything |
+
+## PROPOSED beats, not ratified, not in any total (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 530-P2.2.p00.610.001 | PROPOSED move 19 1 | Used | down on the corner |  |
+| 530-P2.2.p00.610.002 | PROPOSED move 19 2 | Used | the patrol |  |
+| 530-P2.2.p00.610.003 | PROPOSED move 19 4 | Used |  |  |

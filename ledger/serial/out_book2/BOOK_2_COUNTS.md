@@ -2,8 +2,8 @@
 
 - Ratified shots coded: 195: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
-- PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 568 in force (384 for Book 2, 184 for the series). 17 replaced rulings are left out of the counts and listed at the end. 6 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- PROPOSED beats coded: 6: move 19 (chapter not set) = 6. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
+- Rulings coded: 571 in force (387 for Book 2, 184 for the series). 17 replaced rulings are left out of the counts and listed at the end. 6 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -19,21 +19,21 @@
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 39 | 129 | 4 |  |
-| 100-16 | Ben Bukowski | 34 | 27 | 4 |  |
-| 100-19 | Tess Whitford | 51 | 53 | 6 |  |
-| 100-20 | Victor Hernandez | 19 | 40 | 5 |  |
-| 100-21 | Leah Turner | 37 | 64 | 3 |  |
-| 100-22 | Dr. Jericho |  | 30 | 4 |  |
-| 100-23 | Harding Kain | 19 | 34 | 2 |  |
+| 100-16 | Ben Bukowski | 34 | 28 | 4 |  |
+| 100-19 | Tess Whitford | 51 | 54 | 6 | 5 |
+| 100-20 | Victor Hernandez | 19 | 40 | 5 | 1 |
+| 100-21 | Leah Turner | 37 | 64 | 3 | 1 |
+| 100-22 | Dr. Jericho |  | 30 | 4 | 1 |
+| 100-23 | Harding Kain | 19 | 35 | 2 | 1 |
 | 100-32 | Chief John Whitford | 23 | 10 | 3 |  |
 | 100-55 | Director Harriet Bourn | 20 | 27 | 10 |  |
-| 100-66 | Dr. Ryu Matsuda | 16 | 35 | 4 |  |
+| 100-66 | Dr. Ryu Matsuda | 16 | 35 | 4 | 1 |
 | 100-76 | The Secretary of Defense | 6 | 8 |  |  |
 | 100-132 | Howitzer, CADENS operative | 1 | 4 | 1 |  |
 | 100-133 | Greyhound, CADENS operative | 1 | 5 | 1 |  |
 | 100-134 | Mercury, CADENS operative |  | 3 | 1 |  |
 | 100-P1 | Korede Owolowo | 24 | 44 |  |  |
-| 100-P2 | Leta Owolowo | 11 | 26 |  |  |
+| 100-P2 | Leta Owolowo | 11 | 27 |  | 1 |
 | 100-P3 | Isaiah Bennett | 6 | 8 |  |  |
 | 100-P4 | The riot cop kicked half a block | 1 |  |  |  |
 | 100-P5 | The person awake at the window | 2 |  |  |  |
@@ -67,7 +67,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 56 | 70 | 6 |  |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 5 | 13 | 1 |  |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 16 | 14 | 1 | 3 |
 | 180-5 | Regular police officers | 32 | 15 | 3 |  |
 | 180-12 | Cosmic beings | 5 | 43 |  |  |
 | 180-13 | Kain's copies |  | 9 |  |  |
@@ -129,7 +129,7 @@
 | 220-11 | Tess's armor | 1 |  |  |  |
 | 220-P1 | The battlesuit palm button | 1 | 2 | 2 |  |
 | 220-P2 | The squad's battle suits | 7 | 4 | 3 |  |
-| 220-P3 | The suit stripes, one colour per member | 6 | 2 | 1 |  |
+| 220-P3 | The suit stripes, one colour per member | 6 | 2 | 1 | 1 |
 | 220-P4 | The squad's original suits | 3 | 1 | 3 |  |
 | 220-P5 | The squad's communicators | 2 | 1 | 3 |  |
 | 220-P6 | The authorization circuitry in the CADENS battle suit |  | 1 | 1 |  |
@@ -247,7 +247,7 @@
 | 340-P2 | Geneva's shoes | 1 |  |  |  |
 | 340-P3 | Bourn's collar and jacket | 2 |  |  |  |
 | 340-P4 | Ahdia's bathrobe and slippers | 4 | 1 |  |  |
-| 340-P5 | The security outfit's jacket | 7 |  |  |  |
+| 340-P5 | The TRIOMF Security jacket | 6 |  |  |  |
 | 340-P6 | The dress Tess wears to the ball | 4 | 2 |  |  |
 | 340-P7 | Victor's tux, lent to Korede | 4 | 1 |  |  |
 | 340-P8 | Tess's heels at the ball | 3 |  |  |  |
@@ -257,7 +257,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 350-14 | Ruth's medical bag | 1 |  |  |  |
-| 350-15 | Ahdia's couch | 1 |  |  |  |
+| 350-15 | Ahdia's couch | 1 |  |  | 1 |
 | 350-24 | Ahdia's snacks and drinks | 3 |  |  |  |
 | 350-35 | The Academy mats |  |  | 1 |  |
 | 350-36 | The plyo box |  |  | 1 |  |
@@ -329,12 +329,13 @@
 | 410-P18 | The high-school gym of Kain's town hall | 6 |  |  |  |
 | 410-P21 | The street of the demonstration that is rounded up | 5 |  |  |  |
 | 410-P22 | The arena parking structure | 14 | 3 |  |  |
+| 410-P23 | The rooftop car park where Tess takes the patrol apart |  |  |  | 1 |
 
 ## 420 Places: homes
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 31 | 15 | 4 |  |
+| 420-2 | Ahdia's penthouse | 31 | 15 | 4 | 1 |
 | 420-8 | Ahdia's kitchen | 2 |  |  |  |
 | 420-10 | Tess's studio | 8 |  |  |  |
 | 420-P1 | The bathroom mirror | 2 | 4 |  |  |
@@ -344,7 +345,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 430-1 | The parkour school (the Academy) |  | 10 | 4 |  |
+| 430-1 | The parkour school (the Academy) |  | 10 | 4 | 1 |
 | 430-2 | Firas's office at the Academy |  |  | 7 |  |
 | 430-3 | The Academy climbing wall |  |  | 1 |  |
 | 430-5 | The room over the Academy office |  |  | 1 |  |
@@ -384,23 +385,24 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 510-1 | The Go Squad | 27 | 74 | 9 |  |
+| 510-2 | Victor's non-profit |  |  |  | 1 |
 
 ## 520 Organizations: police, military, government
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | 2 | 1 | 1 |  |
-| 520-5 | CADENS | 5 | 34 | 4 |  |
+| 520-5 | CADENS | 5 | 34 | 4 | 1 |
 | 520-7 | CIA |  | 1 |  |  |
 
 ## 530 Organizations: business, politics, crime
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 530-2 | TRIOMF |  | 3 |  |  |
-| 530-3 | Kain's foundation | 4 |  |  |  |
+| 530-2 | TRIOMF |  | 4 |  |  |
+| 530-3 | Kain's foundation | 4 | 1 |  | 1 |
 | 530-P1 | The Conclave |  | 20 |  |  |
-| 530-P2 | The private security outfit Kain's foundation hires | 8 |  |  |  |
+| 530-P2 | TRIOMF Security, the private security outfit Kain's foundation hires | 8 | 1 |  | 3 |
 
 ## 610 Abilities: powers
 
@@ -420,7 +422,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 620-1 | Parkour and freerunning | 10 | 16 | 5 |  |
-| 620-4 | Hand to hand fighting | 3 |  |  |  |
+| 620-4 | Hand to hand fighting | 3 |  |  | 1 |
 | 620-6 | Medicine | 2 |  | 1 |  |
 | 620-7 | Tactics and planning | 3 |  |  |  |
 | 620-14 | Tess's filming and reading people | 1 |  |  |  |
@@ -448,12 +450,12 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 640-1 | All hand-to-hand moves | 6 |  |  |  |
+| 640-1 | All hand-to-hand moves | 6 |  |  | 1 |
 | 640-3 | Punch | 1 |  |  |  |
 | 640-9 | Strike with something in the hand | 1 |  |  |  |
 | 640-15 | Kick | 1 |  |  |  |
 | 640-20 | Charge, tackle or shoulder | 1 |  |  |  |
-| 640-23 | Knockout, method not shown | 2 |  |  |  |
+| 640-23 | Knockout, method not shown | 2 |  |  | 1 |
 
 ## 710 Story: setups and payoffs
 
@@ -518,7 +520,7 @@
 | 710-P48 | The "ingenue of an illusionist troupe" line | 1 | 1 |  |  |
 | 710-P49 | Ruth jumps off the roof |  |  | 2 |  |
 | 710-P50 | The squad trains without the battle suits | 6 | 1 | 7 |  |
-| 710-P51 | The Academy is shuttered; its reopening is the payoff |  | 4 | 2 |  |
+| 710-P51 | The Academy is shuttered; its reopening is the payoff |  | 4 | 2 | 1 |
 | 710-P52 | The Academy shows who Firas was |  | 1 | 3 |  |
 | 710-P53 | Ahdia tries to take Kain and gets a decoy | 1 | 1 |  |  |
 | 710-P54 | Kain suddenly escalates | 2 | 1 |  |  |
@@ -543,11 +545,12 @@
 | 710-P75 | The squad gets Leah out without Ahdia | 9 | 4 |  |  |
 | 710-P76 | The police roundup | 8 | 7 |  |  |
 | 710-P77 | Leah goes from moderate to involved | 5 | 2 |  |  |
-| 710-P78 | Leah's knee puts her out | 5 | 1 |  |  |
+| 710-P78 | Leah's knee puts her out | 5 | 1 |  | 1 |
 | 710-P79 | The punch Victor answers | 2 | 1 |  |  |
 | 710-P80 | "That codename sucks" | 1 | 3 |  |  |
 | 710-P81 | The held people run for it | 3 | 1 |  |  |
-| 710-P82 | Kain's security takes over from the police | 1 |  |  |  |
+| 710-P82 | Kain's security takes over from the police | 1 |  |  | 1 |
+| 710-P83 | Tess goes straight at Kain's side |  |  |  | 5 |
 
 ## 720 Story: secrets
 
@@ -579,7 +582,7 @@
 | 720-P15 | Ahdia's wet slipper | 2 |  |  |  |
 | 720-P16 | The chief's office swapped the police shift off the hall | 6 |  |  |  |
 | 720-P17 | Who is contacting Tess: her father | 6 | 3 |  |  |
-| 720-P18 | Tess and Leta are together, and her father doesn't know | 3 | 3 |  |  |
+| 720-P18 | Tess and Leta are together, and her father doesn't know | 3 | 3 |  | 1 |
 | 720-P19 | The Secretary of Defense and the chief are in it together | 3 | 2 |  |  |
 | 720-P20 | The line Tess overhears that sounds like nonsense | 3 | 2 |  |  |
 | 720-P21 | The talk of Bourn's house guest | 1 |  |  |  |
@@ -624,7 +627,7 @@
 | 810-6 | Avoidance vs action | 11 |  |  |  |
 | 810-7 | You don't have to fix things for others | 3 |  |  |  |
 | 810-8 | Depression and isolation | 3 |  |  |  |
-| 810-9 | Surveillance and being watched | 4 |  |  |  |
+| 810-9 | Surveillance and being watched | 4 |  |  | 1 |
 | 810-10 | Power and what it costs the body | 12 |  | 3 |  |
 | 810-11 | Grief and how to carry it | 8 | 4 | 5 |  |
 | 810-12 | Worthy vs useful | 2 |  |  |  |
@@ -632,8 +635,8 @@
 | 810-15 | Impunity of the powerful | 6 |  | 2 |  |
 | 810-16 | What if |  | 1 |  |  |
 | 810-17 | Both/and | 1 |  |  |  |
-| 810-18 | Choosing what to do with power | 7 |  | 1 |  |
-| 810-19 | Power without oversight | 8 |  | 2 |  |
+| 810-18 | Choosing what to do with power | 7 |  | 1 | 1 |
+| 810-19 | Power without oversight | 8 |  | 2 | 1 |
 | 810-P1 | Fear response: fight, flight or freeze as fuel | 12 | 4 | 3 |  |
 | 810-P2 | What makes for good leadership | 1 | 6 | 2 |  |
 
@@ -661,7 +664,7 @@
 |---|---|---|---|---|---|
 | 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 8 |  | 2 |  |
 | 830-2 | Repetition, refrain and parallel structure | 18 |  | 4 |  |
-| 830-4 | Irony (words or situation) | 49 |  | 9 |  |
+| 830-4 | Irony (words or situation) | 49 |  | 9 | 1 |
 | 830-5 | Simile | 14 |  | 2 |  |
 | 830-6 | Metaphor | 2 |  |  |  |
 | 830-8 | Personification | 3 |  | 2 |  |
@@ -688,9 +691,9 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 850-1 | All action scenes | 10 |  | 3 |  |
+| 850-1 | All action scenes | 10 |  | 3 | 1 |
 | 850-3 | Runs and traversals | 2 |  | 3 |  |
-| 850-5 | Fights | 1 |  |  |  |
+| 850-5 | Fights | 1 |  |  | 1 |
 | 850-7 | Rescues | 2 |  |  |  |
 | 850-10 | Escapes | 1 |  |  |  |
 | 850-12 | Break-ins and infiltration | 1 |  |  |  |
@@ -710,12 +713,13 @@
 | 850-P13 | Scene: The squad gets Leah out of the arena parking structure | 1 |  |  |  |
 | 850-P14 | Scene: Victor and Tess drop the guards in the smoke | 1 |  |  |  |
 | 850-P15 | Scene: The held people run for it | 1 |  |  |  |
+| 850-P16 | Scene: Tess takes a TRIOMF Security patrol apart alone |  |  |  | 1 |
 
 ## 910 Time: the story clock
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 910-1 | The story clock | 45 |  | 7 |  |
+| 910-1 | The story clock | 45 |  | 7 | 4 |
 
 ## 920 Time: events, in story order
 
@@ -845,6 +849,11 @@
 | 920-P136 | Event: Tess and Victor teleport Leah out | 1 |  |  |  |
 | 920-P137 | Event: Ruth tells Leah months; Ahdia comes out of her room exhausted | 1 |  |  |  |
 | 920-P138 | Event: Kain says the police have failed the city; his security takes the corners | 1 |  |  |  |
+| 920-P139 | Event: Tess looks at Leah, and at TRIOMF Security on the corner |  |  |  | 1 |
+| 920-P140 | Event: Tess takes a TRIOMF Security patrol apart and streams it |  |  |  | 1 |
+| 920-P141 | Event: The stream is everywhere and Tess is pleased |  |  |  | 1 |
+| 920-P142 | Event: Kain does not pull TRIOMF Security back, and it lands on one of the squad's own |  |  |  | 1 |
+| 920-P143 | Event: Tess and Leta, by video call or at their apartment |  |  |  | 1 |
 
 ## Rulings that name no one thing
 
@@ -882,6 +891,7 @@ About method, tone or the book as a whole.
 - B-0350: The character stewards do not get to dictate the plot anymore; they are as bad at that as Claude is. They can be consulted for what their character would say. It is a limited, shackled prompt: method acting.
 - B-0351: The beat structure (built by Joe's rulings on the game) decides where the characters go in the story. The dice-roll aspect does not decide where they go; it decides in what condition they arrive at each point. Joe states this as his earlier ruling.
 - B-0352: Every beat structure that gets ratified requires a codex update automatically. Routine (the coordinator's, from Joe's rule): when Joe ratifies a section, take PROPOSED off its heading in the beats file, push, and message the codex thread at once with the commit and the sections; the same when he changes a beat already ratified. Praise or silence is not ratifying. The story thread still does no codex work itself.
+- B-0448: The ratification of moves 17 and 18 stands with the later change (the phone rings more than once) included.
 - TM-0010: Each utopia fails for its own reasons (paperwork: book_2/planning/Time_Loop_Utopia_Iterations.md).
 
 ## Entries that only record beats being proposed, not counted

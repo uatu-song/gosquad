@@ -279,6 +279,19 @@ day 2110 order | Kain steps into the middle | M18 8 "MORNING"
 e b_takeover 2110.010 order | Kain says the police have failed the city; his security takes the corners | M18 8, morning to evening
  s M18:8-8
 
+day 2120 order | Tess goes at them | M19 1 "the morning after"; PROPOSED; after the evening of M18 8, because TRIOMF Security is already on the corner
+e b_looksatleah 2120.010 order | Tess looks at Leah, and at TRIOMF Security on the corner | M19 1
+ s M19:1-1
+e b_carpark 2120.020 order | Tess takes a TRIOMF Security patrol apart and streams it | M19 2, "NIGHT"
+ s M19:2-2
+day 2130 order | What it brings home | M19 3 "by breakfast"; PROPOSED
+e b_everywhere 2130.010 order | The stream is everywhere and Tess is pleased | M19 3
+ s M19:3-3
+e b_kainanswers 2130.020 order | Kain does not pull TRIOMF Security back, and it lands on one of the squad's own | M19 4 and 5; which one is not picked
+ s M19:4-5 -victor,ryu,jericho
+e b_tessletanight 2130.030 order | Tess and Leta, by video call or at their apartment | M19 6 "later that night"; which night is not set
+ s M19:6-6
+
 + v_firasdies
  m R:1-1
 + v_husks

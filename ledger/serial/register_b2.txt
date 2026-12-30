@@ -188,13 +188,13 @@ policetape|360|The police tape around the convention hall||
 armyfriend|100|Ben's old army friend who dispatches guards||
 clerk|100|The depot clerk behind the glass||
 spitwoman|100|The woman who spits at Ben's feet||
-secoutfit|530|The private security outfit Kain's foundation hires||
+secoutfit|530|TRIOMF Security, the private security outfit Kain's foundation hires||TRIOMF Security/private security outfit
 benmoney|710|Ben follows the money||follows the money/following the money/follow the money
 boxgym|410|The boxing gym||
 kainevent|410|Kain's event, the outer ring||
 secdepot|410|The security outfit's depot||
 jobboard|350|The depot's job board||
-secjacket|340|The security outfit's jacket||
+secjacket|340|The TRIOMF Security jacket||
 paycheque|330|Ben's cheque from Kain's foundation||
 # added 2026-12-30 (ratified B-0404: Ruth and Tess, the dinner, the dress-up, Leah and Ahdia, moves 15 to 17)
 squintcop|100|The cop at the ball who squints at Korede||
@@ -270,3 +270,6 @@ smokesight|620|Smoke and infrared, the trademark move||smoke bombs and infrared
 sablename|710|"That codename sucks"||codename sucks/codename line
 arenaescape|710|The held people run for it||make a run for it/protesters' run
 kaintakeover|710|Kain's security takes over from the police||
+# added 2026-12-30 (move 19 PROPOSED; B-0449, B-0450)
+carparkroof|410|The rooftop car park where Tess takes the patrol apart||
+tessvtriomf|710|Tess goes straight at Kain's side||

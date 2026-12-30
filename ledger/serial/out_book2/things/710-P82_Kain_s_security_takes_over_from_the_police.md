@@ -7,3 +7,9 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P82.2.b00.630.001 | move 18 8 | Setup planted |  |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P82.2.p00.635.001 | PROPOSED move 19 1 | Setup returns |  |  |

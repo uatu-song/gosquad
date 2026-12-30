@@ -59,3 +59,9 @@ Beats and rulings, not finished pages.
 | 520-5.2.v00.610.002 | PROVISIONAL move 9 10 | Used | owed nothing |  |
 | 520-5.2.v00.610.003 | PROVISIONAL move 9 11 | Used | its tech and resources |  |
 | 520-5.2.v00.610.004 | PROVISIONAL move 10 4 | Used | federal partners shown the door |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 520-5.2.p00.610.001 | PROPOSED move 19 4 | Used | its gate, one option |  |

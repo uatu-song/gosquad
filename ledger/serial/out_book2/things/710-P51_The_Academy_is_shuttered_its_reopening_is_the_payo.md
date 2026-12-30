@@ -17,3 +17,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P51.2.v00.610.001 | PROVISIONAL move 9 6c | Used | the Academy as it is now |  |
 | 710-P51.2.v00.630.001 | PROVISIONAL move 9 6e | Setup planted | its reopening, later in this book or a following one, where and when not set | The parkour school (the Academy) |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P51.2.p00.610.001 | PROPOSED move 19 4 | Used | one option, the foundation's name on the Academy |  |
