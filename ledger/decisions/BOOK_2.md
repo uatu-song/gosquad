@@ -449,3 +449,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The assassination is completed with all four parts: the moment itself shown, the aftermath in the hall, something of the shooter's side without a face, and Ahdia's part. Beats proposed in BEATS_FEAR_RESPONSE.md, not ratified.
 
 **Filed:** ARCS:CHR-GENEVA, ARCS:CHR-AHDIA; amends B-0328
+
+## 2026-12-30: The quiet stretch before the shot is by design (B-0330)
+
+**Joe, verbatim:** "A judge not getting danger for a "long time" is by design so the assassination is like a jolt."
+
+**Ruled:** The long stretch without danger between the kettle and the assassination (five scenes of people talking in rooms) is by design, so that the assassination lands like a jolt. Not a flaw to fix. Said by Joe in the Book 1 beta thread about Book 2's opening beats.
+
+**Filed:** book-level
