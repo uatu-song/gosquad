@@ -1630,3 +1630,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Leah arrives with Ruth in move 29, the move where Ruth steps up. This places Leah's surprise return (B-0501) at 29, arriving together with Ruth.
 
 **Filed:** ARCS:CHR-LEAH, ARCS:CHR-RUTH, REL:CHR-RUTH+CHR-LEAH; amends B-0501
+
+## 2026-12-30: After the CR-7, Leah is still limping but functional; not an instant cure (B-0507)
+
+**Joe, verbatim:** "Leah should still be limping but functional enough, it's not an instant cure."
+
+**Ruled:** When Leah arrives with Ruth at move 29 she should still be limping but functional enough. CR-7 is not an instant cure.
+
+**Filed:** ARCS:CHR-LEAH, MECHANICS:MEC-CR7; amends B-0506
