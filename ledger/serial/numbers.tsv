@@ -1222,6 +1222,7 @@
 710	P123	march2		The one march to TRIOMF headquarters
 710	P124	enemysplit		The enemy fails to finish because its members want different things
 710	P125	identityshield		The secret identity saves the squad, then Ruth asks them to give it up
+710	P126	primepresent		Ahdia Prime was there when Geneva was shot, so her help at the climax is earned
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2082,3 +2083,4 @@
 920	P176	r_enemysplit		Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning
 920	P177	r_outfits		Event: Ahdia brings the squad a change of clothes, and it is pajamas or something like it
 920	P178	r_primehelps		Event: Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime
+920	P179	r_primeatshooting		Event: Ahdia Prime is present where Geneva is shot

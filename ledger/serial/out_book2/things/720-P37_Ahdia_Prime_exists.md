@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-P37.2.r00.630.001 | ruling B-0533 | Setup planted | "work the squad credit to Ahdia" (Joe: maybe) (named by Joe) |  |
+| 720-P37.2.r00.630.001 | ruling B-0535 | Setup planted | "unseen help the squad take for Ahdia" (named by Joe) |  |

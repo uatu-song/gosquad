@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 85 | 15 |  | 100 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 15 | 16 | 31 |
+| ruling only |  |  | 16 | 16 | 32 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1414,6 +1414,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: H 1 to 7
 - Shown: Book 2 speech and shot 1-7 (Geneva Windrow, The convention crowd, Ben Bukowski, Dr. Ryu Matsuda, Ahdia Bacchus, Director Harriet Bourn)
 
+**T5.2010.061~2010.099** Ahdia Prime is present where Geneva is shot (920-P179; somewhere between)
+- Placed by: no ratified beat shows her there
+- Rulings: B-0536
+
 **T5.2010.070** Geneva is shot, the first time; undone by the rewind (920-P44; before/after only)
 - Placed by: H 8 to 10. Undone: only Ahdia keeps it
 - Shown: Book 2 speech and shot 8-10 (Ahdia Bacchus); Book 2 rewind 1 (Ahdia Bacchus)
@@ -1866,8 +1870,8 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Rulings: B-0506, B-0507
 
 **T5.2110.196~2899.978** Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime (920-P178; somewhere between)
-- Placed by: an alternate idea of Joe's, not ratified; our Ahdia never got out of bed
-- Rulings: B-0532, B-0533
+- Placed by: chosen by Joe; our Ahdia never got out of bed; no beats yet
+- Rulings: B-0532, B-0533, B-0535, B-0536
 
 **T5.2110.200~2899.980** Ruth has the Firas flashback, tells the team what it means, and orders them to unmask; they take off masks and tactical gear, down to the t-shirts underneath (920-P157; somewhere between)
 - Placed by: near the climax, after the disbanding; no beats yet

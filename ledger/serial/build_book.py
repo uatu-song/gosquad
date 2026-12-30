@@ -201,6 +201,8 @@ for i,(id,ch,scope,v,ks,am,lb) in enumerate(rul):
     ks=list(dict.fromkeys(ks))
     if not ks:nothing.append((id,v))
     hold=', holding idea' if re.match('Holding idea|Alternate idea|Under the Ahdia-Prime idea|Holding \\(|Maybe \\(|Offered as a maybe|Joe thinks|Leaning',v) or re.search(r'so holding\.?$|\(holding\)',v) else ', part of it a maybe' if re.search(r'(?<![\w\'])Maybe:|Offered as (?:maybes|questions)',v) else ''
+    if id in('B-0532','B-0533'):hold=', chosen by Joe in B-0535'
+    if id in('B-0530',):hold=', set aside by B-0535'
     if id=='B-0501':hold=', locked with the rest of the journey by B-0504, some details still a maybe'
     nh+=hold==', holding idea'
     for k in ks:rows.append(((1,i),f'r{ch:02d}',id+('' if scope==f'Book {N}' else ', series')+lb+(f', changed in part by {am}' if am else '')+hold,k,900,v,[x for x in ks if x!=k]))

@@ -10193,6 +10193,18 @@
 ]
 },
 {
+"code": "920-P179",
+"at": "T5.2010.061~2010.099",
+"how": "span",
+"title": "Ahdia Prime is present where Geneva is shot",
+"why": "no ratified beat shows her there",
+"by": [
+"B-0536"
+],
+"part": [],
+"seen": []
+},
+{
 "code": "920-P44",
 "at": "T5.2010.070",
 "how": "order",
@@ -12928,10 +12940,12 @@
 "at": "T5.2110.196~2899.978",
 "how": "span",
 "title": "Someone the squad never see helps at the climax, and they take the work for Ahdia's; it is Ahdia Prime",
-"why": "an alternate idea of Joe's, not ratified; our Ahdia never got out of bed",
+"why": "chosen by Joe; our Ahdia never got out of bed; no beats yet",
 "by": [
 "B-0532",
-"B-0533"
+"B-0533",
+"B-0535",
+"B-0536"
 ],
 "part": [],
 "seen": []
