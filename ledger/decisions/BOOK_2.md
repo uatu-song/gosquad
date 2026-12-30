@@ -649,3 +649,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The news broadcast about Windrow's death that Ruth hears from the Academy office is Bourn's doing, to get her attention.
 
 **Filed:** ARCS:CHR-BOURN; amends B-0369
+
+## 2026-12-30: Move 10: the battle suit is Ruth's authorization (B-0371)
+
+**Joe, verbatim:** "No need to explain much about her authorization other than wearing the CADENS battle suit again. Signifies enough and the circuitry embedded in the suit gives her authorization"
+
+**Ruled:** Ruth's authorization inside CADENS needs little explaining: she is wearing the CADENS battle suit again. That signifies enough, and the circuitry embedded in the suit gives her authorization. This replaces Claude's cover of her coming in as Ahdia's physician.
+
+**Filed:** ARCS:CHR-RUTH
