@@ -1774,3 +1774,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Changes B-0508: when Eidolon's infection takes them at the march, Leta and Korede do not attack Tess. Leta is petrified and Korede cries hysterically.
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-TESS, ARCS:CHR-EIDOLON; replaces B-0508
+
+## 2026-12-30: Kept: Leta steps in front of the crowd for Ruth at moves 33-34 (B-0526)
+
+**Joe, verbatim:** "Keep as it was"
+
+**Ruled:** Kept as it was (B-0219): at the climax, after the unmasking and Eidolon's pivot, Leta steps in front of the people turning on Ruth (33) and they back off (34). SETUP (now also): Leta petrified by the infection at move 21 (B-0525). PAYOFF: the woman who could not move steps in front of a mob. What brings her out of it, and how she stops them, are not decided.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-RUTH; amends B-0219
