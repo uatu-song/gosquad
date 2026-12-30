@@ -1222,3 +1222,19 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The exchange "You're under arrest." "For what?" "We'll figure that out." is out of move 17. It makes no sense now that Leah is swept up in a mass roundup.
 
 **Filed:** ARCS:CHR-LEAH; replaces B-0407
+
+## 2026-12-30: Move 17: Webb is not at the roundup; his line is cut (B-0443)
+
+**Joe, verbatim:** "It goes. No need for Webb there. Anyway, have victor say "And they say chivalry was dead.""
+
+**Ruled:** The line "Hey, Webb, get a load of this broad mouthing off." is cut and Webb is not needed at the roundup.
+
+**Filed:** ARCS:CHR-LEAH; replaces B-0410
+
+## 2026-12-30: Move 18: Victor's line to the cop who punched Leah (B-0444)
+
+**Joe, verbatim:** "It goes. No need for Webb there. Anyway, have victor say "And they say chivalry was dead.""
+
+**Ruled:** Before knocking out the cop who punched Leah, Victor says: "And they say chivalry was dead."
+
+**Filed:** ARCS:CHR-VICTOR, REL:CHR-LEAH+CHR-VICTOR; amends B-0441
