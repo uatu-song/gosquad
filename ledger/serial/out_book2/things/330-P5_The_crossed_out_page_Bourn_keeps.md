@@ -16,4 +16,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 330-P5.2.v00.610.001 | PROVISIONAL move 9 8 | Used | comes out of her coat, in a sleeve | Director Harriet Bourn |
+| 330-P5.2.v00.610.001 | PROVISIONAL move 9 8 | Used | comes out of the coat, in a sleeve | Director Harriet Bourn |

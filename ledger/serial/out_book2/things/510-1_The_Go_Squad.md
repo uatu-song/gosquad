@@ -38,7 +38,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b03.620.001 | debate 12 | Knows | nobody sees her go |  |
 | 510-1.2.b00.610.003 | convention 4 | Used |  |  |
 
-## Rulings (66)
+## Rulings (67)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -100,16 +100,17 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.056 | B-0356 | Ruled | Ruth makes the back-to-basics announcement to the squad while shucking off her battle suit, immediately followed by jumping off the side of a building. She performs an advanced parkour move that brings her safely to the landing. Which move is not yet picked. | Ruth Carter, Parkour and freerunning |
 | 510-1.2.r00.900.057 | B-0357 | Ruled | After Ruth's announcement and jump, what the squad is doing is simply training: they need to sharpen their skills without the battle suits. The team smirk and are excited about the fun. Then a description of each of them doing cool parkour stuff. They end up back at the Parkour Academy, which is shuttered and dusty. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, The squad's battle suits, The squad trains without the battle suits |
 | 510-1.2.r00.900.058 | B-0362 | Ruled | Ruth leads the squad to the shuttered Parkour Academy to bring them back to their roots, and also to face their demons. It is her showing her leadership when all she is doing is what she feels is the right thing to do. They train there. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, What makes for good leadership, The Academy is shuttered; its reopening is the payoff |
-| 510-1.2.r00.900.059 | B-0365 | Ruled | Bourn approaches Ruth before move 10, herself and in person, at the Parkour Academy after the squad is done training. She makes the ask there; by move 10 Ruth is inside CADENS already knowing why. This replaces Ryu carrying the message, and Bourn's office conversation in move 10 moves to the Academy. | Director Harriet Bourn, Ruth Carter, The parkour school (the Academy), Parkour and freerunning, CADENS, Dr. Ryu Matsuda |
-| 510-1.2.r00.900.060 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.061 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.062 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.063 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.064 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.065 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.066 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r00.900.059 | B-0365, changed in part by B-0366 | Ruled | Bourn approaches Ruth before move 10, herself and in person, at the Parkour Academy after the squad is done training. She makes the ask there; by move 10 Ruth is inside CADENS already knowing why. This replaces Ryu carrying the message, and Bourn's office conversation in move 10 moves to the Academy. | Director Harriet Bourn, Ruth Carter, The parkour school (the Academy), Parkour and freerunning, CADENS, Dr. Ryu Matsuda |
+| 510-1.2.r00.900.060 | B-0366 | Ruled | At the Academy Bourn does not reveal herself to the rest of the squad. She waits until they leave. Ruth lingers behind and goes into the office, and Bourn is waiting for her there. | Director Harriet Bourn, Ruth Carter, Firas Bacchus, The parkour school (the Academy) |
+| 510-1.2.r00.900.061 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.062 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.063 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.064 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.065 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.066 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.067 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (24)
+## Ratified PROVISIONALLY, expected to change, counted apart (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -127,10 +128,8 @@ Beats and rulings, not finished pages.
 | 510-1.2.v00.800.004 | PROVISIONAL move 9 6c | Theme | here to face their demons | Fear response: fight, flight or freeze as fuel |
 | 510-1.2.v00.800.005 | PROVISIONAL move 9 6d | Theme | the room is full of Firas | Grief and how to carry it |
 | 510-1.2.v00.600.004 | PROVISIONAL move 9 6e | Acts | train |  |
-| 510-1.2.v00.220.001 | PROVISIONAL move 9 7 | Wears |  | The squad's original suits |
-| 510-1.2.v00.230.002 | PROVISIONAL move 9 7 | Body | sweating |  |
-| 510-1.2.v00.600.005 | PROVISIONAL move 9 7 | Acts | go up to the roof |  |
-| 510-1.2.v00.220.002 | PROVISIONAL move 11 6 | Wears |  | The squad's original suits |
+| 510-1.2.v00.600.005 | PROVISIONAL move 9 7 | Acts | leaves, not knowing Bourn is there |  |
+| 510-1.2.v00.220.001 | PROVISIONAL move 11 6 | Wears |  | The squad's original suits |
 | 510-1.2.v00.300.002 | PROVISIONAL move 11 6 | Uses ability | strung out in a line | Parkour and freerunning |
 | 510-1.2.v00.320.001 | PROVISIONAL move 11 6 | Parkour move | strung out in a line | Sprint or running line |
 | 510-1.2.v00.600.006 | PROVISIONAL move 11 6 | Acts | don't look at Tess, don't take the gap beside her |  |

@@ -128,9 +128,12 @@ e b_academyinside 2020.0575 order | The squad is inside the Academy among Firas'
  s M9:6d-6d +ruth,tess,leah,ben,victor
 e b_academytrain 2020.058 order | The squad trains inside the shuttered Academy | M9 6e
  s M9:6e-6e +ruth,tess,leah,ben,victor
-e b_bourncomes 2020.059 order | Bourn comes to the Academy herself and asks for Ruth alone | M9 7 "Afterward"
- s M9:7-7 +ruth,tess,leah,ben,victor
-e b_ruthhired 2020.060 order | Alone on the Academy floor, Bourn asks Ruth to look for whoever did it | M9 8 to 11
+e b_lingers 2020.059 order | The squad leaves the Academy; Ruth stays behind and goes into the office | M9 7 "Afterward"
+ s M9:7-7 =ruth,tess,leah,ben,victor
+e b_bourncomes 2020.056~2020.060 span | Bourn comes to the Academy herself and waits, unseen by the squad | M9 7: there before they leave; when she came is not set
+ w bourn
+ t M9:8-8 =ruth
+e b_ruthhired 2020.060 order | In Firas's office Bourn asks Ruth to look for whoever did it | M9 8 to 11
  s M9:8-11 =ruth,bourn
 day 2030 order | Ruth's first visit to CADENS | after M9; the day is not stated
 e b_firstday 2030.010 order | Ruth's first day inside CADENS, knowing why | M10 1 to 3

@@ -10659,6 +10659,30 @@
 ]
 },
 {
+"code": "920-P70",
+"at": "T5.2020.056~2020.060",
+"how": "span",
+"title": "Bourn comes to the Academy herself and waits, unseen by the squad",
+"why": "M9 7: there before they leave; when she came is not set",
+"by": [],
+"part": [
+"100-55"
+],
+"seen": [
+{
+"k": "t",
+"b": 2,
+"c": "M9",
+"a": 8,
+"z": 8,
+"who": [
+"100-2"
+],
+"prop": "PROVISIONAL"
+}
+]
+},
+{
 "code": "920-P66",
 "at": "T5.2020.057",
 "how": "order",
@@ -10737,10 +10761,10 @@
 ]
 },
 {
-"code": "920-P70",
+"code": "920-P71",
 "at": "T5.2020.059",
 "how": "order",
-"title": "Bourn comes to the Academy herself and asks for Ruth alone",
+"title": "The squad leaves the Academy; Ruth stays behind and goes into the office",
 "why": "M9 7 \"Afterward\"",
 "by": [],
 "part": [],
@@ -10752,7 +10776,6 @@
 "a": 7,
 "z": 7,
 "who": [
-"100-55",
 "100-2",
 "100-19",
 "100-21",
@@ -10767,7 +10790,7 @@
 "code": "920-P57",
 "at": "T5.2020.060",
 "how": "order",
-"title": "Alone on the Academy floor, Bourn asks Ruth to look for whoever did it",
+"title": "In Firas's office Bourn asks Ruth to look for whoever did it",
 "why": "M9 8 to 11",
 "by": [],
 "part": [],

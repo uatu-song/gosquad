@@ -1,4 +1,4 @@
-# 920-P57 Event: Alone on the Academy floor, Bourn asks Ruth to look for whoever did it: Book 2 so far
+# 920-P57 Event: In Firas's office Bourn asks Ruth to look for whoever did it: Book 2 so far
 
 Beats and rulings, not finished pages.
 

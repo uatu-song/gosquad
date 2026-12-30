@@ -3,7 +3,7 @@
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 36: move 8 (chapter not set) = 8, move 9 (chapter not set) = 16, move 10 (chapter not set) = 5, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 488 in force (306 for Book 2, 182 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 489 in force (307 for Book 2, 182 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -14,8 +14,8 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 100-1 | Firas Bacchus | 5 | 18 | 6 |  |
-| 100-2 | Ruth Carter | 5 | 46 | 19 |  |
+| 100-1 | Firas Bacchus | 5 | 19 | 6 |  |
+| 100-2 | Ruth Carter | 5 | 47 | 20 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 30 | 113 | 5 |  |
@@ -26,7 +26,7 @@
 | 100-22 | Dr. Jericho |  | 30 | 4 |  |
 | 100-23 | Harding Kain | 1 | 34 | 2 |  |
 | 100-32 | Chief John Whitford | 1 | 8 | 3 |  |
-| 100-55 | Director Harriet Bourn | 19 | 19 | 6 |  |
+| 100-55 | Director Harriet Bourn | 19 | 20 | 6 |  |
 | 100-66 | Dr. Ryu Matsuda | 13 | 28 | 5 |  |
 | 100-76 | The Secretary of Defense | 1 | 8 |  |  |
 | 100-P1 | Korede Owolowo | 13 | 34 |  |  |
@@ -103,7 +103,7 @@
 | 220-P1 | The battlesuit palm button | 1 | 2 | 2 |  |
 | 220-P2 | The squad's battle suits | 6 | 3 | 2 |  |
 | 220-P3 | The suit stripes, one colour per member | 6 | 2 | 1 |  |
-| 220-P4 | The squad's original suits |  | 1 | 4 |  |
+| 220-P4 | The squad's original suits |  | 1 | 3 |  |
 | 220-P5 | The squad's communicators |  | 1 | 4 |  |
 
 ## 230 Tech: medical
@@ -140,7 +140,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 312-2 | The dagger on Firas's filing cabinet |  | 1 | 1 |  |
+| 312-2 | The dagger on Firas's filing cabinet |  | 1 | 3 |  |
 
 ## 313 Props, weapons: blunt and improvised
 
@@ -197,7 +197,7 @@
 | 350-24 | Ahdia's snacks and drinks | 3 |  |  |  |
 | 350-35 | The Academy mats |  |  | 1 |  |
 | 350-36 | The plyo box |  |  | 1 |  |
-| 350-39 | Firas's filing cabinet |  |  | 1 |  |
+| 350-39 | Firas's filing cabinet |  |  | 2 |  |
 | 350-41 | The Academy's air-conditioning unit |  |  | 1 |  |
 | 350-93 | The Academy couch |  |  | 1 |  |
 | 350-95 | The Academy mirrors |  |  | 1 |  |
@@ -252,10 +252,9 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 430-1 | The parkour school (the Academy) |  | 7 | 5 |  |
-| 430-2 | Firas's office at the Academy |  |  | 2 |  |
+| 430-1 | The parkour school (the Academy) |  | 8 | 4 |  |
+| 430-2 | Firas's office at the Academy |  |  | 4 |  |
 | 430-3 | The Academy climbing wall |  |  | 1 |  |
-| 430-4 | The Academy roof |  |  | 1 |  |
 | 430-5 | The room over the Academy office |  |  | 1 |  |
 
 ## 440 Places: CADENS sites
@@ -286,7 +285,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 510-1 | The Go Squad | 13 | 66 | 10 |  |
+| 510-1 | The Go Squad | 13 | 67 | 10 |  |
 
 ## 520 Organizations: police, military, government
 
@@ -383,7 +382,7 @@
 | 710-P15 | The election | 1 | 2 | 1 |  |
 | 710-P16 | Geneva and Bourn's friendship | 5 | 1 |  |  |
 | 710-P17 | Ahdia's sidelining | 2 | 1 | 3 |  |
-| 710-P18 | Ruth investigates inside CADENS |  | 1 | 9 |  |
+| 710-P18 | Ruth investigates inside CADENS |  | 1 | 10 |  |
 | 710-P19 | Ahdia and Ryu's crush | 6 | 2 |  |  |
 | 710-P20 | Kain's run for president |  | 2 | 1 |  |
 | 710-P21 | The squad's debate after the march | 12 | 16 | 1 |  |
@@ -468,7 +467,7 @@
 | 810-1 | Ordinary people choosing to act | 9 |  | 2 |  |
 | 810-2 | Institutions fail the people they serve | 6 |  | 1 |  |
 | 810-3 | Hope and what sustains it | 7 |  |  |  |
-| 810-4 | Secrets and their cost | 9 |  | 4 |  |
+| 810-4 | Secrets and their cost | 9 |  | 5 |  |
 | 810-6 | Avoidance vs action | 10 |  |  |  |
 | 810-7 | You don't have to fix things for others | 3 |  |  |  |
 | 810-8 | Depression and isolation | 3 |  |  |  |
@@ -510,10 +509,10 @@
 | 830-6 | Metaphor | 2 |  |  |  |
 | 830-8 | Personification | 2 |  | 2 |  |
 | 830-9 | Sound words | 1 |  |  |  |
-| 830-11 | Contrast (not this, that) | 8 |  | 3 |  |
+| 830-11 | Contrast (not this, that) | 8 |  | 2 |  |
 | 830-12 | Paradox | 1 |  | 1 |  |
 | 830-13 | Callback to an earlier page | 11 |  | 5 |  |
-| 830-14 | Dramatic irony (the reader knows more than a character) | 12 |  | 5 |  |
+| 830-14 | Dramatic irony (the reader knows more than a character) | 12 |  | 6 |  |
 | 830-15 | Foreshadowing | 12 |  | 7 |  |
 | 830-16 | Understatement | 1 |  |  |  |
 | 830-18 | Cliffhanger or closing hook | 11 |  | 4 |  |
@@ -613,7 +612,7 @@
 | 920-P54 | Event: A detective questions Ben and keeps him |  |  | 1 |  |
 | 920-P55 | Event: Victor gets Ben out; Kain announces his run on the lobby TV |  |  | 1 |  |
 | 920-P56 | Event: On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves |  |  | 1 |  |
-| 920-P57 | Event: Alone on the Academy floor, Bourn asks Ruth to look for whoever did it |  |  | 1 |  |
+| 920-P57 | Event: In Firas's office Bourn asks Ruth to look for whoever did it |  |  | 1 |  |
 | 920-P58 | Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window |  |  | 2 |  |
 | 920-P59 | Event: Jericho explains that only the drones could do it |  |  | 2 |  |
 | 920-P60 | Event: On a night roof run nobody will say it to Tess |  |  | 1 |  |
@@ -623,7 +622,8 @@
 | 920-P67 | Event: The squad trains inside the shuttered Academy |  |  | 1 |  |
 | 920-P68 | Event: The squad is inside the Academy among Firas's things |  |  | 1 |  |
 | 920-P69 | Event: Ruth's first day inside CADENS, knowing why |  |  | 1 |  |
-| 920-P70 | Event: Bourn comes to the Academy herself and asks for Ruth alone |  |  | 1 |  |
+| 920-P70 | Event: Bourn comes to the Academy herself and waits, unseen by the squad |  |  | 1 |  |
+| 920-P71 | Event: The squad leaves the Academy; Ruth stays behind and goes into the office |  |  | 1 |  |
 
 ## Rulings that name no one thing
 

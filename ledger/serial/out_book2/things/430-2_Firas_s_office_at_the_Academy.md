@@ -2,9 +2,11 @@
 
 Beats and rulings, not finished pages.
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 430-2.2.v00.610.001 | PROVISIONAL move 9 6d | Used | its door |  |
-| 430-2.2.v00.610.002 | PROVISIONAL move 9 11 | Used | ten feet from its door |  |
+| 430-2.2.v00.610.002 | PROVISIONAL move 9 7 | Used | Ruth goes in |  |
+| 430-2.2.v00.610.003 | PROVISIONAL move 9 8 | Used | where Bourn is waiting |  |
+| 430-2.2.v00.610.004 | PROVISIONAL move 9 11 | Used | Firas's office |  |

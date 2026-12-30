@@ -19,12 +19,13 @@ Beats and rulings, not finished pages.
 | 830-14.2.b00.650.011 | rewind 3 | Occurs | Nobody knows |  |
 | 830-14.2.b00.650.012 | rewind 7 | Occurs | She does not find it |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (5)
+## Ratified PROVISIONALLY, expected to change, counted apart (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-14.2.v00.650.001 | PROVISIONAL move 8 3 | Occurs | Nobody says anything |  |
 | 830-14.2.v00.650.002 | PROVISIONAL move 8 4 | Occurs | "in other news" a head of state who has missed three public events |  |
 | 830-14.2.v00.650.003 | PROVISIONAL move 8 8 | Occurs | He says he saw nothing |  |
-| 830-14.2.v00.650.004 | PROVISIONAL move 11 4 | Occurs | Neither speaks |  |
-| 830-14.2.v00.650.005 | PROVISIONAL move 11 5 | Occurs | He means it |  |
+| 830-14.2.v00.650.004 | PROVISIONAL move 9 7 | Occurs | Bourn does not reveal herself to them |  |
+| 830-14.2.v00.650.005 | PROVISIONAL move 11 4 | Occurs | Neither speaks |  |
+| 830-14.2.v00.650.006 | PROVISIONAL move 11 5 | Occurs | He means it |  |

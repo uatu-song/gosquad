@@ -20,7 +20,7 @@ Beats and rulings, not finished pages.
 | 100-1.2.b04.400.003 | treatment 1 | Speaks | "Oh hey, I knew you were in there somewhere." |  |
 | 100-1.2.b04.500.002 | treatment 1 | Relationship |  | Ahdia Bacchus |
 
-## Rulings (18)
+## Rulings (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -39,11 +39,12 @@ Beats and rulings, not finished pages.
 | 100-1.2.r00.900.013 | B-0326, changed in part by B-0327 | Ruled | Book 2 is told in third person omniscient (Joe recalls ruling it early on; the log only shows a 2026-12-26 sample chapter edited to past tense, third person, omniscient at his direction, never filed as a ruling until now). So the narrator can show the brief Firas flashback when Ahdia slips away. | Ahdia Bacchus, Narrator outside any one person, or moving between people |
 | 100-1.2.r00.900.014 | B-0327 | Ruled | Ahdia's jokes come out of her mouth, not in the narration. The book stays out of her head for the most part, with slight bends such as the Firas flashback. | Ahdia Bacchus, Narrator outside any one person, or moving between people |
 | 100-1.2.r00.900.015 | B-0364 | Ruled | The Parkour Academy scene needs to show, not tell, as much about Firas as it can: pictures, and the dagger mentioned in Book 1 (which is still on the Book 1 pages: on the filing cabinet inside his office door, 12:121 and 12:179). | The parkour school (the Academy), Parkour and freerunning, The dagger on Firas's filing cabinet, The Academy shows who Firas was, The Academy is shuttered; its reopening is the payoff |
-| 100-1.2.r00.900.016 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Ahdia Bacchus, Bellatrix |
-| 100-1.2.r00.900.017 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
-| 100-1.2.r00.900.018 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
+| 100-1.2.r00.900.016 | B-0366 | Ruled | At the Academy Bourn does not reveal herself to the rest of the squad. She waits until they leave. Ruth lingers behind and goes into the office, and Bourn is waiting for her there. | Director Harriet Bourn, Ruth Carter, The Go Squad, The parkour school (the Academy) |
+| 100-1.2.r00.900.017 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Ahdia Bacchus, Bellatrix |
+| 100-1.2.r00.900.018 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
+| 100-1.2.r00.900.019 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (9)
+## Ratified PROVISIONALLY, expected to change, counted apart (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -54,5 +55,7 @@ Beats and rulings, not finished pages.
 | 100-1.2.v00.610.005 | PROVISIONAL move 9 6d | Used | on top of the filing cabinet, where Firas set it | The dagger on Firas's filing cabinet |
 | 100-1.2.v00.610.006 | PROVISIONAL move 9 6d | Used | just inside the office door | Firas's filing cabinet |
 | 100-1.2.v00.610.007 | PROVISIONAL move 9 6e | Used | all of that looking at them | The Academy shows who Firas was |
-| 100-1.2.v00.610.008 | PROVISIONAL move 9 8 | Used | his things around them | The Academy shows who Firas was |
-| 100-1.2.v00.610.009 | PROVISIONAL move 9 11 | Used | his office |  |
+| 100-1.2.v00.610.008 | PROVISIONAL move 9 8 | Used | Bourn stands beside it | Firas's filing cabinet |
+| 100-1.2.v00.610.009 | PROVISIONAL move 9 8 | Used | on the filing cabinet | The dagger on Firas's filing cabinet |
+| 100-1.2.v00.610.010 | PROVISIONAL move 9 8 | Used |  | The Academy shows who Firas was |
+| 100-1.2.v00.610.011 | PROVISIONAL move 9 11 | Used | in the corner of her eye | The dagger on Firas's filing cabinet |

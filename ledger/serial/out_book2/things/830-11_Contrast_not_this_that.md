@@ -15,10 +15,9 @@ Beats and rulings, not finished pages.
 | 830-11.2.b00.650.007 | rewind 5 | Occurs | At the speed anyone runs |  |
 | 830-11.2.b00.650.008 | tearing 6 | Occurs | She isn't angry and it isn't a fight |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-11.2.v00.650.001 | PROVISIONAL move 9 6 | Occurs | The others at the edge, looking down at her looking up |  |
-| 830-11.2.v00.650.002 | PROVISIONAL move 9 8 | Occurs | Bourn does not look at any of it and Ruth notices that she doesn't |  |
-| 830-11.2.v00.650.003 | PROVISIONAL move 9 10 | Occurs | Anyone who looks at her too long, or not at all |  |
+| 830-11.2.v00.650.002 | PROVISIONAL move 9 10 | Occurs | Anyone who looks at her too long, or not at all |  |

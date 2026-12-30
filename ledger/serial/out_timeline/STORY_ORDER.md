@@ -8,7 +8,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 26 | 8 |  | 34 |
-| PROVISIONAL |  | 16 |  |  | 16 |
+| PROVISIONAL |  | 16 | 1 |  | 17 |
 | PROPOSED |  |  |  |  | 0 |
 | ruling only |  |  | 3 | 16 | 19 |
 
@@ -1477,6 +1477,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M9 6a and 6b; straight after the jump
 - Shown: Book 2 move 9 6a-6b PROVISIONAL (Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, Ruth Carter)
 
+**T5.2020.056~2020.060** Bourn comes to the Academy herself and waits, unseen by the squad (920-P70; somewhere between; PROVISIONAL)
+- Placed by: M9 7: there before they leave; when she came is not set
+- Part of it, off the page: Director Harriet Bourn
+- Told: Book 2 move 9 8 PROVISIONAL (Ruth Carter)
+
 **T5.2020.057** Ruth has led the squad to the Academy, shuttered and dusty (920-P66; before/after only; PROVISIONAL)
 - Placed by: M9 6c
 - Shown: Book 2 move 9 6c PROVISIONAL (Victor Hernandez, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski)
@@ -1489,11 +1494,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M9 6e
 - Shown: Book 2 move 9 6e PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.059** Bourn comes to the Academy herself and asks for Ruth alone (920-P70; before/after only; PROVISIONAL)
+**T5.2020.059** The squad leaves the Academy; Ruth stays behind and goes into the office (920-P71; before/after only; PROVISIONAL)
 - Placed by: M9 7 "Afterward"
-- Shown: Book 2 move 9 7 PROVISIONAL (Director Harriet Bourn, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
+- Shown: Book 2 move 9 7 PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.060** Alone on the Academy floor, Bourn asks Ruth to look for whoever did it (920-P57; before/after only; PROVISIONAL)
+**T5.2020.060** In Firas's office Bourn asks Ruth to look for whoever did it (920-P57; before/after only; PROVISIONAL)
 - Placed by: M9 8 to 11
 - Shown: Book 2 move 9 8-11 PROVISIONAL (Ruth Carter, Director Harriet Bourn)
 

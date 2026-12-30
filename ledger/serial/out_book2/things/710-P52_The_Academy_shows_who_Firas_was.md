@@ -14,4 +14,4 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P52.2.v00.610.001 | PROVISIONAL move 9 6d | Used | shown by the room, nobody explains Firas | Firas Bacchus |
 | 710-P52.2.v00.610.002 | PROVISIONAL move 9 6e | Used | all of that looking at them | Firas Bacchus |
-| 710-P52.2.v00.610.003 | PROVISIONAL move 9 8 | Used | his things around them | Firas Bacchus |
+| 710-P52.2.v00.610.003 | PROVISIONAL move 9 8 | Used |  | Firas Bacchus |

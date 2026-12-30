@@ -25,7 +25,7 @@ Beats and rulings, not finished pages.
 | 830-20.2.b00.650.017 | tearing 9 | Occurs | a shape with too many sides |  |
 | 830-20.2.b00.650.018 | tearing 10 | Occurs | checking the lock |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (9)
+## Ratified PROVISIONALLY, expected to change, counted apart (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -34,7 +34,8 @@ Beats and rulings, not finished pages.
 | 830-20.2.v00.650.003 | PROVISIONAL move 9 6c | Occurs | It is shuttered and dusty |  |
 | 830-20.2.v00.650.004 | PROVISIONAL move 9 6d | Occurs | the dagger on top where he set it |  |
 | 830-20.2.v00.650.005 | PROVISIONAL move 9 8 | Occurs | The crossed-out page |  |
-| 830-20.2.v00.650.006 | PROVISIONAL move 9 11 | Occurs | ten feet from his office door |  |
-| 830-20.2.v00.650.007 | PROVISIONAL move 11 5 | Occurs | He holds the door |  |
-| 830-20.2.v00.650.008 | PROVISIONAL move 11 7 | Occurs | Four people standing on four different roofs |  |
-| 830-20.2.v00.650.009 | PROVISIONAL move 11 7 | Occurs | replays to an empty couch |  |
+| 830-20.2.v00.650.006 | PROVISIONAL move 9 8 | Occurs | the dagger on it |  |
+| 830-20.2.v00.650.007 | PROVISIONAL move 9 11 | Occurs | his dagger in the corner of her eye |  |
+| 830-20.2.v00.650.008 | PROVISIONAL move 11 5 | Occurs | He holds the door |  |
+| 830-20.2.v00.650.009 | PROVISIONAL move 11 7 | Occurs | Four people standing on four different roofs |  |
+| 830-20.2.v00.650.010 | PROVISIONAL move 11 7 | Occurs | replays to an empty couch |  |
