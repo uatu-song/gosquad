@@ -529,3 +529,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** In the MCC, roof and penthouse scene after the rescue (the debate), Ahdia is wearing a bathrobe and slippers while the others come out of their battle suits.
 
 **Filed:** ARCS:CHR-AHDIA, CHAPTERS:CH-2-03
+
+## 2026-12-30: Beat structures ratified through move 11 (B-0353)
+
+**Joe, verbatim:** "ratify all beat structures up to 11"
+
+**Ruled:** Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour.
+
+**Filed:** book-level
