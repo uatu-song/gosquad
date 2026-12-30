@@ -187,3 +187,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Claude is to stop suggesting scenes that threaten the secret identity of the Go Squad. Exposing or endangering who they are is a seismic shift that changes the entire landscape, not something to reach for casually. Only Joe introduces such a turn.
 
 **Filed:** book-level
+
+## 2026-12-30: FAERIS is one drone, everywhere at once; sentient and unrecognized (B-0465)
+
+**Joe, verbatim:** "Earlier, individual drones are said to  tail each character, but I think a cooler explanation is that the faeris drones are actually just the one drone, using quantum mechanics displacement to be everywhere it needs to be simultaneously. It's sentient AI that no one considers sentient."
+
+**Ruled:** Earlier, individual drones are said to tail each character. The cooler explanation, preferred by Joe: the FAERIS drones are actually just the one drone, using quantum mechanics displacement to be everywhere it needs to be simultaneously. It is a sentient AI that no one considers sentient.
+
+**Filed:** MECHANICS:MEC-FAERIS-TELEPORT, ARCS:CHR-MOTHER-FAERIS
