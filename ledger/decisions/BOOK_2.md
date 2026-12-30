@@ -1550,3 +1550,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Holding ('Let's say'): Victor and Ben serve as overwatch for another Isaiah Bennett march organized by Leta. Tess and Korede are by Leta's side. Joe asked whether it tracks; Korede's presence is shown to him against the earlier ruling that his last Book 2 scene comes after the ball, and awaits his word.
 
 **Filed:** ARCS:CHR-VICTOR, ARCS:CHR-BEN, ARCS:CHR-LETA, ARCS:CHR-TESS, ARCS:CHR-KOREDE; amends B-0472
+
+## 2026-12-30: SETUP: Leta mentions the coming march to Tess beforehand (B-0496)
+
+**Joe, verbatim:** "This march may need a SETUP, mentioned by Leta to Tess in one of their interactions."
+
+**Ruled:** SETUP (stated by Joe as such): the Isaiah Bennett march of moves 20-21 may need a setup, mentioned by Leta to Tess in one of their interactions. PAYOFF: the march itself, where Victor and Ben are overwatch and civilians turn on them (B-0495, B-0472). Which Leta and Tess interaction carries it is not placed.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS, REL:CHR-TESS+CHR-LETA; amends B-0495
