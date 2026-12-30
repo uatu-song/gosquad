@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (52)
+## In the ratified shots (53)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -39,27 +39,28 @@ Beats and rulings, not finished pages.
 | 100-20.2.b00.600.006 | dress-up 2 | Acts | fits Korede into his own tux, a lesson in the tie |  |
 | 100-20.2.b00.610.002 | move 15 1 | Used | the tux is his |  |
 | 100-20.2.b00.220.001 | move 18 3 | Wears | the old suit, visor on infrared |  |
-| 100-20.2.b00.600.007 | move 18 3 | Acts | comes down through the smoke and finds Leah |  |
+| 100-20.2.b00.600.007 | move 18 3 | Acts | teleport into the arena together | Tess Whitford |
+| 100-20.2.b00.600.008 | move 18 3 | Acts | moves through the smoke and finds Leah |  |
 | 100-20.2.b00.210.001 | move 18 3a | Looks | a grin, the first thing she sees through it |  |
 | 100-20.2.b00.400.006 | move 18 3a | Speaks | "Sable.", "Crimson Sable.", "Oh, okay Battle-Leah. Maybe I should change it to Victory Man or something." |  |
 | 100-20.2.b00.500.009 | move 18 3a | Relationship | a long kiss | Leah Turner |
-| 100-20.2.b00.600.008 | move 18 3a | Acts | kisses her, puts her visor on her head |  |
+| 100-20.2.b00.600.009 | move 18 3a | Acts | kisses her, puts her visor on her head |  |
 | 100-20.2.b00.860.002 | move 18 3a | Makes a joke | Maybe I should change it to Victory Man or something. | Self-deprecating |
 | 100-20.2.b00.300.001 | move 18 3b | Uses ability | on infrared, in the smoke | Tess Whitford, Hand to hand fighting |
 | 100-20.2.b00.330.001 | move 18 3b | Hand-to-hand move | drop the handful one at a time | Knockout, method not shown |
 | 100-20.2.b00.500.010 | move 18 3b | Relationship | the two of them, nobody else | Tess Whitford |
-| 100-20.2.b00.600.009 | move 18 3b | Acts | drop the cops one at a time | Tess Whitford |
+| 100-20.2.b00.600.010 | move 18 3b | Acts | drop the cops one at a time | Tess Whitford |
 | 100-20.2.b00.330.002 | move 18 3c | Hand-to-hand move | knocks him out | Knockout, method not shown |
 | 100-20.2.b00.400.007 | move 18 3c | Speaks | "And they say chivalry was dead." |  |
 | 100-20.2.b00.500.011 | move 18 3c | Relationship | he answers for the punch | Leah Turner |
-| 100-20.2.b00.600.010 | move 18 3c | Acts | isolates the cop who punched Leah and knocks him out |  |
+| 100-20.2.b00.600.011 | move 18 3c | Acts | isolates the cop who punched Leah and knocks him out |  |
 | 100-20.2.b00.620.003 | move 18 3c | Knows | which one, he has seen her face |  |
 | 100-20.2.b00.860.003 | move 18 3c | Makes a joke | And they say chivalry was dead. | Gallows humor |
-| 100-20.2.b00.600.011 | move 18 4 | Acts | cuts her ties, then the next person's, and hands over the knife |  |
+| 100-20.2.b00.600.012 | move 18 4 | Acts | cuts her ties, then the next person's, and hands over the knife |  |
 | 100-20.2.b00.800.004 | move 18 4 | Theme | cannot carry one out past the rest | Team and chosen family |
-| 100-20.2.b00.600.012 | move 18 6 | Acts | take her out | Tess Whitford |
+| 100-20.2.b00.600.013 | move 18 6 | Acts | take her out | Tess Whitford |
 
-## Rulings (40)
+## Rulings (41)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -97,12 +98,13 @@ Beats and rulings, not finished pages.
 | 100-20.2.r00.900.032 | B-0426, changed in part by B-0427 | Ruled | After her codename line, visor on her head, Victor says with a grin: "Oh, okay Battle-Leah. Maybe I should change it to Victory Man or something." (Joe quotes her line here as "The codename sucks."; B-0424 has "That codename sucks."; not settled which.) | Leah Turner, HUD visor, "That codename sucks" |
 | 100-20.2.r00.900.033 | B-0427 | Ruled | Leah's line is "That codename sucks.", not "The". | Leah Turner, "That codename sucks" |
 | 100-20.2.r00.900.034 | B-0428, changed in part by B-0431 | Ruled | Leah calls Ahdia because Ahdia's name is "A" in her contacts and her hands are tied. The phone is in her own shoe and she has to rely on her fellow detainees to help her get it out. Replaces the money reason for not calling Victor. | Leah Turner, Ahdia Bacchus, The people held with Leah, The two marchers who get Leah's phone out |
-| 100-20.2.r00.900.035 | B-0438 | Ruled | Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in. | Ruth Carter, Tess Whitford, Leah Turner, The squad gets Leah out without Ahdia |
+| 100-20.2.r00.900.035 | B-0438, changed in part by B-0463 | Ruled | Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in. | Ruth Carter, Tess Whitford, Leah Turner, The squad gets Leah out without Ahdia |
 | 100-20.2.r00.900.036 | B-0441, changed in part by B-0444 | Ruled | The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.) | Tess Whitford, Leah Turner, THE POLICE, everything, The people held with Leah, The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her |
 | 100-20.2.r00.900.037 | B-0444 | Ruled | Before knocking out the cop who punched Leah, Victor says: "And they say chivalry was dead." | Leah Turner, THE POLICE, everything, The cop who takes Leah's phone and punches her |
 | 100-20.2.r00.900.038 | B-0445 | Ruled | The "this is what I meant" exchange between Leah and Victor is cut. Too on the nose. | Leah Turner |
 | 100-20.2.r17.900.039 | B-0446, changed in part by B-0448 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
-| 100-20.2.r00.900.040 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
+| 100-20.2.r00.900.040 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Tess Whitford, Ruth Carter, Ahdia's penthouse, CADENS, FAERIS, The parking structure, Tess's own FAERIS drone, The squad gets Leah out without Ahdia, The arena parking structure |
+| 100-20.2.r00.900.041 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (19)
 

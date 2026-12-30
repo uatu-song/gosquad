@@ -269,7 +269,7 @@ e b_noahdia 2100.070 order | The squad tries Ahdia, gets nothing, and goes witho
  s M18:1-1 +tess,ruth,ben,victor
 e b_diversion 2100.090 order | Ben makes a scene at the arena ramp and the cameras go to snow | M18 2
  s M18:2-2
-e b_smoke 2100.100 order | Victor finds Leah in the smoke | M18 3 and 3a
+e b_smoke 2100.100 order | Tess and Victor teleport into the arena, and Victor finds Leah in the smoke | M18 3 and 3a
  s M18:3-3a
 e b_guardsdrop 2100.105 order | Victor and Tess drop the guards; Victor knocks out the one who punched Leah | M18 3b and 3c
  s M18:3b-3c

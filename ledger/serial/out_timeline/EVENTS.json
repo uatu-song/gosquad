@@ -12264,7 +12264,7 @@
 "code": "920-P133",
 "at": "T5.2100.100",
 "how": "order",
-"title": "Victor finds Leah in the smoke",
+"title": "Tess and Victor teleport into the arena, and Victor finds Leah in the smoke",
 "why": "M18 3 and 3a",
 "by": [],
 "part": [],
@@ -12276,6 +12276,7 @@
 "a": 3,
 "z": 3.01,
 "who": [
+"100-19",
 "100-20",
 "190-P24",
 "100-21"

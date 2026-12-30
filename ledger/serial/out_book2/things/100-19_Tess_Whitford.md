@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (143)
+## In the ratified shots (145)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -143,14 +143,16 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.400.013 | move 16 1 | Speaks | three men behind a door and a line that sounded like nonsense |  |
 | 100-19.2.b00.400.014 | move 16 1 | Speaks | "He'll eat you." |  |
 | 100-19.2.b00.600.027 | move 18 2 | Acts | cuts the cameras, never seen |  |
-| 100-19.2.b00.300.008 | move 18 3b | Uses ability | on infrared, in the smoke | Victor Hernandez, Hand to hand fighting |
+| 100-19.2.b00.300.008 | move 18 3 | Uses ability | teleports herself and Victor in | Tess's teleportation (by FAERIS) |
+| 100-19.2.b00.600.028 | move 18 3 | Acts | teleport into the arena together | Victor Hernandez |
+| 100-19.2.b00.300.009 | move 18 3b | Uses ability | on infrared, in the smoke | Victor Hernandez, Hand to hand fighting |
 | 100-19.2.b00.330.001 | move 18 3b | Hand-to-hand move | drop the handful one at a time | Knockout, method not shown |
 | 100-19.2.b00.500.029 | move 18 3b | Relationship | the two of them, nobody else | Victor Hernandez |
-| 100-19.2.b00.600.028 | move 18 3b | Acts | drop the cops one at a time | Victor Hernandez |
-| 100-19.2.b00.300.009 | move 18 6 | Uses ability | teleports the three of them out | Tess's teleportation (by FAERIS) |
-| 100-19.2.b00.600.029 | move 18 6 | Acts | take her out | Victor Hernandez |
+| 100-19.2.b00.600.029 | move 18 3b | Acts | drop the cops one at a time | Victor Hernandez |
+| 100-19.2.b00.300.010 | move 18 6 | Uses ability | teleports the three of them out | Tess's teleportation (by FAERIS) |
+| 100-19.2.b00.600.030 | move 18 6 | Acts | take her out | Victor Hernandez |
 
-## Rulings (60)
+## Rulings (62)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -201,7 +203,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.045 | B-0397 | Ruled | Tess should still go up a drainpipe in the dress, but at the mansion where the ball is being held, so that she can get into position to eavesdrop. (So the ball is at a mansion, not a hotel; whose is not said. Said in the reader thread, quoting that reader on the cut drainpipe; relayed by the coordinator.) | Kain's mansion, The policeman's ball, The mansion where the ball is held, The drainpipe at the mansion, The dress Tess wears to the ball |
 | 100-19.2.r00.900.046 | B-0404 | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | Ruth Carter, Ahdia Bacchus, Leah Turner, The policeman's ball |
 | 100-19.2.r00.900.047 | B-0413, changed in part by B-0439 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Ben Bukowski, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is rounded up and held, The cameras where Leah is held, The squad gets Leah out without Ahdia |
-| 100-19.2.r00.900.048 | B-0438 | Ruled | Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in. | Ruth Carter, Victor Hernandez, Leah Turner, The squad gets Leah out without Ahdia |
+| 100-19.2.r00.900.048 | B-0438, changed in part by B-0463 | Ruled | Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in. | Ruth Carter, Victor Hernandez, Leah Turner, The squad gets Leah out without Ahdia |
 | 100-19.2.r00.900.049 | B-0441, changed in part by B-0444 | Ruled | The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.) | Victor Hernandez, Leah Turner, THE POLICE, everything, The people held with Leah, The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her |
 | 100-19.2.r17.900.050 | B-0446, changed in part by B-0448 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
 | 100-19.2.r00.900.051 | B-0449 | Ruled | Around move 19 Tess needs another scene with Leta: either she is on a video call with her, or they are at Leta and Tess's apartment later that night. | Leta Owolowo |
@@ -211,9 +213,11 @@ Beats and rulings, not finished pages.
 | 100-19.2.r19.900.055 | B-0460 | Ruled | Tess might catch something Kain says that is out of context for her. Working knowledge behind it: Kain is furious about having one of his clones kidnapped. Tess learns about the Kain clones, which is valuable, and learns that her father is a goon, not a boss. | Harding Kain |
 | 100-19.2.r19.900.056 | B-0461 | Ruled | Joe's go-ahead to lay move 19 out on the footing agreed in the thread: Ruth leaves from mending Leah and goes to Jericho alone, who names Eidolon; Tess takes her FAERIS off Ruth to spy on Kain and her father, learns of the clones and that her father is a goon. The shots are Claude's proposal, not ratified. | Ruth Carter, Leah Turner, Harding Kain, Dr. Jericho, FAERIS, Eidolon, Tess's own FAERIS drone, Tess's FAERIS keeps watch over Ruth |
 | 100-19.2.r10.900.057 | B-0462 | Ruled | The drone's field adaptive abilities are the only way Ruth and Tess can maintain comms inside the secure CADENS facility. That is shared in move 10. | Ruth Carter, CADENS, FAERIS, Tess's own FAERIS drone, Ruth and Tess's comms inside CADENS, through the drone |
-| 100-19.2.r00.900.058 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.059 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.060 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r18.900.058 | B-0463, changed in part by B-0464 | Ruled | Tess teleports into the arena parking structure (by her FAERIS). Given in answer to whether a reminder of the drone is needed between moves 10 and 19: this is it. | FAERIS, The parking structure, Tess's own FAERIS drone, The arena parking structure |
+| 100-19.2.r00.900.059 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Victor Hernandez, Ruth Carter, Ahdia's penthouse, CADENS, FAERIS, The parking structure, Tess's own FAERIS drone, The squad gets Leah out without Ahdia, The arena parking structure |
+| 100-19.2.r00.900.060 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.061 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.062 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (27)
 

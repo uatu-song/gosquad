@@ -3,7 +3,7 @@
 - Ratified shots coded: 195: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 15: move 17 (chapter not set) = 1, move 19 (chapter not set) = 14. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 583 in force (397 for Book 2, 186 for the series). 17 replaced rulings are left out of the counts and listed at the end. 7 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 585 in force (399 for Book 2, 186 for the series). 17 replaced rulings are left out of the counts and listed at the end. 7 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -15,13 +15,13 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 5 | 22 | 5 | 1 |
-| 100-2 | Ruth Carter | 16 | 74 | 22 | 7 |
+| 100-2 | Ruth Carter | 17 | 75 | 22 | 7 |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 39 | 129 | 4 |  |
 | 100-16 | Ben Bukowski | 34 | 28 | 4 |  |
-| 100-19 | Tess Whitford | 51 | 60 | 6 | 10 |
-| 100-20 | Victor Hernandez | 19 | 40 | 5 |  |
+| 100-19 | Tess Whitford | 52 | 62 | 6 | 10 |
+| 100-20 | Victor Hernandez | 19 | 41 | 5 |  |
 | 100-21 | Leah Turner | 37 | 68 | 3 | 2 |
 | 100-22 | Dr. Jericho |  | 32 | 4 | 4 |
 | 100-23 | Harding Kain | 19 | 38 | 2 | 4 |
@@ -116,9 +116,9 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 210-1 | FAERIS drone (the unit that tracks Ahdia) | 2 |  |  |  |
-| 210-2 | FAERIS | 1 | 24 | 1 | 1 |
+| 210-2 | FAERIS | 1 | 26 | 1 | 1 |
 | 210-5 | AR-Ryu |  | 2 |  |  |
-| 210-P1 | Tess's own FAERIS drone | 2 | 5 | 1 | 4 |
+| 210-P1 | Tess's own FAERIS drone | 3 | 7 | 1 | 4 |
 
 ## 220 Tech: suits and powered gear
 
@@ -309,7 +309,7 @@
 | 410-1 | Caledonia | 6 | 5 | 2 |  |
 | 410-26 | The Bean Post | 1 |  | 4 |  |
 | 410-27 | The community center, Old Caledonia |  | 1 | 1 |  |
-| 410-31 | The parking structure |  | 3 |  |  |
+| 410-31 | The parking structure |  | 5 |  |  |
 | 410-P1 | The march route, worst-off blocks to gentrified | 1 |  |  |  |
 | 410-P2 | The street where the police line closes | 1 |  |  |  |
 | 410-P3 | The rooftop gap in the flashback | 3 |  |  |  |
@@ -329,13 +329,13 @@
 | 410-P17 | The mansion where the ball is held | 10 | 1 |  |  |
 | 410-P18 | The high-school gym of Kain's town hall | 6 |  |  |  |
 | 410-P21 | The street of the demonstration that is rounded up | 5 |  |  |  |
-| 410-P22 | The arena parking structure | 14 | 3 |  | 2 |
+| 410-P22 | The arena parking structure | 14 | 5 |  | 2 |
 
 ## 420 Places: homes
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 31 | 15 | 4 | 2 |
+| 420-2 | Ahdia's penthouse | 32 | 16 | 4 | 2 |
 | 420-8 | Ahdia's kitchen | 2 |  |  |  |
 | 420-10 | Tess's studio | 8 |  |  | 1 |
 | 420-P1 | The bathroom mirror | 2 | 4 |  |  |
@@ -393,7 +393,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | 2 | 1 | 1 |  |
-| 520-5 | CADENS | 5 | 36 | 4 | 1 |
+| 520-5 | CADENS | 5 | 37 | 4 | 1 |
 | 520-7 | CIA |  | 1 |  |  |
 
 ## 530 Organizations: business, politics, crime
@@ -410,7 +410,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 610-1 | Time power | 5 | 6 | 1 |  |
-| 610-3 | Tess's teleportation (by FAERIS) | 6 |  |  |  |
+| 610-3 | Tess's teleportation (by FAERIS) | 7 |  |  |  |
 | 610-5 | Translocation (FAERIS) | 3 | 7 |  |  |
 | 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 1 |  |  |  |
 | 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 1 |  |  |  |
@@ -545,7 +545,7 @@
 | 710-P71 | Ryu covers for Ahdia to Ruth | 3 | 1 |  |  |
 | 710-P72 | Leah is rounded up and held | 8 | 9 |  | 1 |
 | 710-P73 | Korede's part in Book 2 ends after the ball | 1 | 2 |  |  |
-| 710-P75 | The squad gets Leah out without Ahdia | 9 | 4 |  |  |
+| 710-P75 | The squad gets Leah out without Ahdia | 9 | 5 |  |  |
 | 710-P76 | The police roundup | 8 | 7 |  |  |
 | 710-P77 | Leah goes from moderate to involved | 5 | 2 |  |  |
 | 710-P78 | Leah's knee puts her out | 5 | 1 |  | 1 |
@@ -556,7 +556,7 @@
 | 710-P84 | Tess is ashamed of her father, the chief |  | 1 |  | 4 |
 | 710-P85 | The fear training, in flashback | 1 | 3 |  | 1 |
 | 710-P86 | The squad's identity is not to be threatened |  | 1 |  |  |
-| 710-P87 | Tess's FAERIS keeps watch over Ruth |  | 2 | 1 | 5 |
+| 710-P87 | Tess's FAERIS keeps watch over Ruth | 1 | 2 | 1 | 5 |
 | 710-P88 | Tess and her FAERIS, a relationship |  | 2 |  | 2 |
 
 ## 720 Story: secrets
@@ -850,7 +850,7 @@
 | 920-P130 | Event: Ryu finds out where the call came from, through CADENS; not shown | 1 |  |  |  |
 | 920-P131 | Event: The squad gets a tip from nobody | 2 |  |  |  |
 | 920-P132 | Event: Ben makes a scene at the arena ramp and the cameras go to snow | 1 |  |  |  |
-| 920-P133 | Event: Victor finds Leah in the smoke | 1 |  |  |  |
+| 920-P133 | Event: Tess and Victor teleport into the arena, and Victor finds Leah in the smoke | 1 |  |  |  |
 | 920-P134 | Event: Victor and Tess drop the guards; Victor knocks out the one who punched Leah | 1 |  |  |  |
 | 920-P135 | Event: Victor cuts the ties and the held people run for it, filming | 1 |  |  |  |
 | 920-P136 | Event: Tess and Victor teleport Leah out | 1 |  |  |  |

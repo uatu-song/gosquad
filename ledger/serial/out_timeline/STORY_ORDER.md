@@ -1742,9 +1742,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M18 2
 - Shown: Book 2 move 18 2 (Ben Bukowski, The cops guarding the arena parking structure, Tess Whitford)
 
-**T5.2100.100** Victor finds Leah in the smoke (920-P133; before/after only)
+**T5.2100.100** Tess and Victor teleport into the arena, and Victor finds Leah in the smoke (920-P133; before/after only)
 - Placed by: M18 3 and 3a
-- Shown: Book 2 move 18 3-3a (Victor Hernandez, The cops guarding the arena parking structure, Leah Turner)
+- Shown: Book 2 move 18 3-3a (Tess Whitford, Victor Hernandez, The cops guarding the arena parking structure, Leah Turner)
 
 **T5.2100.105** Victor and Tess drop the guards; Victor knocks out the one who punched Leah (920-P134; before/after only)
 - Placed by: M18 3b and 3c

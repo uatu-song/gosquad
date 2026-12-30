@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P87.2.b00.635.001 | move 18 3 | Setup returns | it is free because Ruth is on the rescue, not inside CADENS |  |
+
 ## Rulings (2)
 
 | Code | Source | Concept | What | With |
