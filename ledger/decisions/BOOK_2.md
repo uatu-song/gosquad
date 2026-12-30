@@ -1566,3 +1566,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Joe's judgment on the map as it stands (opening march, move 17 roundup at a demonstration, the proposed march at moves 20-21, the climax march and riot at 31-34): one too many march scenes. Which one goes or changes is not ruled.
 
 **Filed:** book-level
+
+## 2026-12-30: Rethink what follows Ruth's infection; she comes out of it after a few moves (B-0498)
+
+**Joe, verbatim:** "Maybe but I feel like we need to rethink what happens after Ruth is infected. She should come out of it after a few moves, closer to the climax"
+
+**Ruled:** What happens after Ruth is infected at move 20 needs rethinking. She should come out of Eidolon's hold after a few moves, closer to the climax. (Whether the march at 20-21 stays a march: 'Maybe'.) When exactly she comes out is not placed.
+
+**Filed:** ARCS:CHR-RUTH; amends B-0491
