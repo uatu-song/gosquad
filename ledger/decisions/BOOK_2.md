@@ -1742,3 +1742,27 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** It should just be one march from here: the march Leta asks Tess about (B-0520) and the climax march are the same march (to TRIOMF headquarters, B-0509). Resolves 'one too many march scenes' (B-0497). Joe also asks whether the rest of the way can be part of one day; asked, not ruled.
 
 **Filed:** book-level; amends B-0497
+
+## 2026-12-30: The Webb ruling breaks during the one march and feeds the mob's fear (B-0522)
+
+**Joe, verbatim:** "Breaks during the march. It invites even more mob fear, citizens feeling unsafe and unprotected due to the ruling."
+
+**Ruled:** The news that Webb is not indicted breaks during the march. It invites even more mob fear: citizens feeling unsafe and unprotected because of the ruling. Given in answer to laying the rest of the book (moves 21 to 36) across one day with one march, which stands as the holding shape. When in the day the news breaks is not placed.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0521
+
+## 2026-12-30: To do when it is time: seed the missing dictators and the ongoing Webb trial through the book (B-0523)
+
+**Joe, verbatim:** "So when it's time we have to seed the dictators going missing alongside the ongoing Webb trial"
+
+**Ruled:** SETUP work to do when it is time (not now): seed two running background threads through Book 2's beats. (1) SETUP: dictators going missing. PAYOFF: Ruth finds Ahdia asleep with the island show on (ending). (2) SETUP: the ongoing Webb trial. PAYOFF: the ruling that he is not indicted breaks during the march (B-0522).
+
+**Filed:** book-level; amends B-0522
+
+## 2026-12-30: The Carl Tucker Show can reappear in Book 2 (B-0524)
+
+**Joe, verbatim:** "Book 1 starts with the Carl Tucker Show. That show can make a reappearance."
+
+**Ruled:** Book 1 starts with the Carl Tucker Show. That show can make a reappearance in Book 2, as the vehicle for seeding the missing dictators and the ongoing Webb trial (B-0523). SETUP: Book 1's opening. PAYOFF: its return in Book 2. Where it appears is not placed.
+
+**Filed:** book-level; amends B-0523
