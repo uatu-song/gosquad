@@ -1310,3 +1310,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Offered as a maybe: the extra fear-training flashback is Leah's, while she is detained and the detainees are being assaulted by the cops in a sketchy location. She is scared; she has time to think about Firas and about fear. Her Your mom joke is coping.
 
 **Filed:** ARCS:CHR-LEAH, CHAPTERS:CH-2-17; amends B-0453
+
+## 2026-12-30: Move 17: the flashback comes before the Your mom joke (B-0455)
+
+**Joe, verbatim:** "That flashback before the your momjoke"
+
+**Ruled:** Leah's fear flashback sits before her Your mom joke.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0454
