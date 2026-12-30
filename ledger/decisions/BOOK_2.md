@@ -1190,3 +1190,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-TESS, ARCS:CHR-VICTOR; amends B-0413
+
+## 2026-12-30: Move 17: detainees held at the arena parking structure (B-0439)
+
+**Joe, verbatim:** "The cops take all the detainees to a city sports arena parking structure because there are busloads of people, too many to detain at the station."
+
+**Ruled:** The cops take all the detainees to a city sports arena parking structure, because there are busloads of people, too many to detain at the station. (Replaces Claude's bus depot.)
+
+**Filed:** ARCS:CHR-LEAH; amends B-0413
