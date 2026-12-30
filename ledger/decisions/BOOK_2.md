@@ -907,3 +907,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Offered as a maybe: Ryu is on his way out of the penthouse when Ruth catches him and asks how their favorite patient is doing. Ruth knows about the CR-7 treatments; she is the lead researcher for it in Book 1. They talk a bit of shop, but she notices he is being a bit cagey. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!"
 
 **Filed:** ARCS:CHR-RYU, REL:CHR-RUTH+CHR-RYU, ARCS:CHR-RUTH
+
+## 2026-12-30: Beat structures ratified through move 17 (B-0404)
+
+**Joe, verbatim:** "great ratify anything that hasn't been ratified yet."
+
+**Ruled:** Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark.
+
+**Filed:** book-level
