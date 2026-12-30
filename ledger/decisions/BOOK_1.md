@@ -155,3 +155,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Holding for now, as theory (Claude's wording): Bellatrix reaches for Ahdia because Ahdia is the child who is like her; Firas, at home being human, looks to her as if he needs nothing. Also holding: since Jericho shoots Geneva, each loss Bellatrix reacts to in Book 2 starts with him.
 
 **Filed:** ARCS:CHR-BELLATRIX, REL:CHR-BELLATRIX+CHR-AHDIA
+
+## 2026-12-29: Book 1 edits applied (Kain not a candidate) (B-0268)
+
+**Joe, verbatim:** "Okay then, I think the work is cut out for you. make the edits to both books"
+
+**Ruled:** On Joe's instruction the Book 1 chapter files were edited: 18 changes in chapters 1, 5, 7, 9, 12, 17, 21 and 30 (candidacy removed, ch17 bargain is the Seed, 9:16 line removed, epilogue closing lines). Chapter 14b's Montana lines were NOT changed and wait for Joe's words. Full before/after: ledger/rulings/2026-12-29_book1_kain_not_candidate_edit_sheet.md. Built copies not rebuilt.
+
+**Filed:** ARCS:CHR-KAIN
