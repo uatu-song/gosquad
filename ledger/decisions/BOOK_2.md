@@ -1126,3 +1126,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ryu does not need to hear the voicemail. He is a member of CADENS, which can get surveillance anywhere; assume he uses his resources. It is enough that he knows the phone call came. The anonymous call came from him, which can be revealed later.
 
 **Filed:** ARCS:CHR-RYU; amends B-0415
+
+## 2026-12-30: Move 17: one ring, phone confiscated, dire situation (B-0431)
+
+**Joe, verbatim:** "Nobody calls Ben. After the first ring, cops confiscate the phone. Create a dire situation"
+
+**Ruled:** Nobody calls Ben. After the first ring to Ahdia the cops confiscate the phone, so there is no voicemail and no second call. The detention is to be made a dire situation.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0428
