@@ -91,3 +91,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The series relies on show, don't tell more than most books. Context: said after Claude laid out moves 8 to 11 of Book 2 as 29 beats of people talking in rooms with no physical action, and Joe had to force parkour into them ('you still came up with beat of people talking in rooms. I've had to force you to add parkour'). Beats and scenes are to be checked for showing through movement and action before Joe sees them.
 
 **Filed:** book-level
+
+## 2026-12-30: Craft: dialogue heavy as well (B-0343)
+
+**Joe, verbatim:** "At the same time, I prefer it being dialogue heavy, too."
+
+**Ruled:** Alongside show, don't tell, Joe prefers the series to be dialogue heavy too. The two hold together; one does not cancel the other.
+
+**Filed:** book-level; amends B-0342
