@@ -3,7 +3,7 @@
 - Ratified shots coded: 210: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 619 in force (423 for Book 2, 196 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 621 in force (425 for Book 2, 196 for the series). 19 replaced rulings are left out of the counts and listed at the end. 9 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -15,20 +15,20 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 100-1 | Firas Bacchus | 5 | 27 | 5 | 1 |
-| 100-2 | Ruth Carter | 25 | 96 | 22 |  |
+| 100-1 | Firas Bacchus | 5 | 29 | 5 | 1 |
+| 100-2 | Ruth Carter | 25 | 98 | 22 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
-| 100-12 | Ahdia Bacchus | 39 | 130 | 4 |  |
+| 100-12 | Ahdia Bacchus | 39 | 131 | 4 |  |
 | 100-16 | Ben Bukowski | 34 | 31 | 4 |  |
 | 100-19 | Tess Whitford | 61 | 69 | 6 |  |
 | 100-20 | Victor Hernandez | 19 | 44 | 5 |  |
-| 100-21 | Leah Turner | 38 | 70 | 3 | 1 |
+| 100-21 | Leah Turner | 38 | 72 | 3 | 1 |
 | 100-22 | Dr. Jericho | 5 | 41 | 4 |  |
 | 100-23 | Harding Kain | 23 | 42 | 2 |  |
 | 100-32 | Chief John Whitford | 28 | 9 | 3 |  |
 | 100-55 | Director Harriet Bourn | 21 | 30 | 10 |  |
-| 100-66 | Dr. Ryu Matsuda | 16 | 38 | 4 |  |
+| 100-66 | Dr. Ryu Matsuda | 16 | 39 | 4 |  |
 | 100-76 | The Secretary of Defense | 7 | 7 |  |  |
 | 100-132 | Howitzer, CADENS operative | 1 | 4 | 1 |  |
 | 100-133 | Greyhound, CADENS operative | 1 | 5 | 1 |  |
@@ -142,7 +142,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 230-4 | CR-7 | 5 | 11 |  |  |
+| 230-4 | CR-7 | 5 | 12 |  |  |
 | 230-10 | Ahdia's biometrics on Ryu's screen | 2 |  | 1 |  |
 | 230-22 | The eight autoinjectors | 1 |  |  |  |
 
@@ -274,7 +274,7 @@
 | 350-95 | The Academy mirrors |  |  | 1 |  |
 | 350-116 | The Academy whiteboard |  |  | 1 |  |
 | 350-132 | The podium and flags at Kain's press conference |  |  | 1 |  |
-| 350-134 | The dagger on Firas's filing cabinet |  | 2 | 2 |  |
+| 350-134 | The dagger on Firas's filing cabinet |  | 3 | 2 |  |
 | 350-P1 | The shape with too many sides | 1 |  |  |  |
 | 350-P2 | Ryu's lunch bag and ice pack | 2 |  | 1 |  |
 | 350-P3 | Leah's bail money in singles | 1 |  |  |  |
@@ -397,7 +397,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | 2 | 1 | 1 |  |
-| 520-5 | CADENS | 7 | 46 | 4 |  |
+| 520-5 | CADENS | 7 | 47 | 4 |  |
 | 520-7 | CIA |  | 1 |  |  |
 
 ## 530 Organizations: business, politics, crime
@@ -429,7 +429,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 620-1 | Parkour and freerunning | 11 | 16 | 5 |  |
+| 620-1 | Parkour and freerunning | 11 | 17 | 5 |  |
 | 620-3 | Stealth and disappearing | 1 |  | 1 |  |
 | 620-4 | Hand to hand fighting | 3 |  |  |  |
 | 620-6 | Medicine | 4 |  | 1 |  |
@@ -578,7 +578,7 @@
 | 710-P98 | The reader is made to like Geneva before the shot | 5 |  |  |  |
 | 710-P99 | Ahdia looks like they messed up; it was a sacrifice play | 2 |  |  |  |
 | 710-P100 | Everyone's separate investigations come together | 4 |  | 1 |  |
-| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 | 7 |  |  |
+| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 | 8 |  |  |
 | 710-P102 | After death Geneva is the "what if" everyone laments | 2 |  | 1 |  |
 | 710-P103 | Tess leaves Ruth unwatched, then gets her head right | 2 |  |  |  |
 | 710-P104 | Kain saves himself and breaks Eidolon's hold on the crowd | 1 |  |  |  |
@@ -593,6 +593,8 @@
 | 710-P114 | Ahdia keeps the squad at arm's length | 2 |  |  |  |
 | 710-P115 | Ruth doesn't keep Ahdia's secret this time |  |  |  |  |
 | 710-P116 | Leta tells Tess about the coming march |  |  |  |  |
+| 710-P117 | Leah is out for months, and comes back at the last minute for the unmasking | 1 |  |  |  |
+| 710-P118 | Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself |  |  |  |  |
 
 ## 720 Story: secrets
 
@@ -941,6 +943,7 @@
 | 920-P155 | Event: Eidolon targets Ruth inside CADENS, and Ruth panics |  | 4 |  |  |
 | 920-P156 | Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |  | 2 |  |  |
 | 920-P157 | Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask |  | 1 |  |  |
+| 920-P158 | Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |  | 2 |  |  |
 
 ## Rulings that name no one thing
 

@@ -1201,6 +1201,8 @@
 710	P114	armslength		Ahdia keeps the squad at arm's length
 710	P115	ruthredeem		Ruth doesn't keep Ahdia's secret this time
 710	P116	marchtold		Leta tells Tess about the coming march
+710	P117	leahback		Leah is out for months, and comes back at the last minute for the unmasking
+710	P118	firasrhyme		Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2035,3 +2037,4 @@
 920	P155	r_eidolontakesruth		Event: Eidolon targets Ruth inside CADENS, and Ruth panics
 920	P156	r_vbattacked		Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them
 920	P157	r_unmasks		Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask
+920	P158	r_injectsleah		Event: Ruth takes CR-7 for herself in a panic and injects Leah instead

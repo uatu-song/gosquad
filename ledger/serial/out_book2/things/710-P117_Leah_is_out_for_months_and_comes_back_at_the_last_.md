@@ -1,0 +1,15 @@
+# 710-P117 Leah is out for months, and comes back at the last minute for the unmasking: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P117.2.b00.630.001 | move 18 7 | Setup planted | "Leah is out" (reader's pick) |  |
+
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P117.2.r00.640.001 | ruling B-0501 | Pays off | "Leah makes a surprise last-minute appearance" (named by Joe) |  |

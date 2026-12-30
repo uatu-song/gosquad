@@ -50,3 +50,5 @@ e r_disbands T5.2110.110~2899.920 span | Ruth disbands the squad | after the att
  b B-0205
 e r_unmasks T5.2110.200~2899.980 span | Ruth has the Firas flashback, tells the team what it means, and orders them to unmask | near the climax, after the disbanding; no beats yet
  b B-0491
+e r_injectsleah T5.2110.190~2899.970 span | Ruth takes CR-7 for herself in a panic and injects Leah instead | a maybe of Joe's; with the Firas flashback, before the unmasking
+ b B-0501 B-0502

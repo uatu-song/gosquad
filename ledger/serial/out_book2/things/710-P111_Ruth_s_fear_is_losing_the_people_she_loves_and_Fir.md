@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Setups and payoffs that are ruled and have no beat yet (6)
+## Setups and payoffs that are ruled and have no beat yet (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Beats and rulings, not finished pages.
 | 710-P111.2.r00.640.002 | ruling B-0491 | Pays off | "her realization (together they are unbeatable)" (named by Joe) |  |
 | 710-P111.2.r00.635.002 | ruling B-0498 | Setup returns | "closer to the climax" (named by Joe) |  |
 | 710-P111.2.r00.635.003 | ruling B-0500 | Setup returns | "Move 24 is Ruth's lowest point" (reader's pick) |  |
+| 710-P111.2.r00.635.004 | ruling B-0501 | Setup returns | "has her Firas flashback" (Joe: maybe) (named by Joe) |  |
 
 ## Rulings (5)
 

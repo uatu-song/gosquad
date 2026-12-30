@@ -76,7 +76,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.500.014 | move 19 11 | Relationship | he sees her out | Dr. Jericho |
 | 100-2.2.b00.610.005 | move 19 11 | Used | walked out |  |
 
-## Rulings (96)
+## Rulings (98)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -166,16 +166,18 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.084 | B-0493 | Ruled | Conditional: Kain, as a public taunt or dare, is the one who first puts 'unmask' on the table (ironic, since Ruth later takes it). Joe: it works as long as it fits. Where and how it is said is not placed. Jericho's part (telling Ruth why it would work) stands from B-0492. | Harding Kain, Dr. Jericho, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order |
 | 100-2.2.r00.900.085 | B-0498 | Ruled | What happens after Ruth is infected at move 20 needs rethinking. She should come out of Eidolon's hold after a few moves, closer to the climax. (Whether the march at 20-21 stays a march: 'Maybe'.) When exactly she comes out is not placed. | Eidolon, The march, Event: Eidolon targets Ruth inside CADENS, and Ruth panics |
 | 100-2.2.r00.900.086 | B-0499, changed in part by B-0500 | Ruled | The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open. | Director Harriet Bourn, CADENS, Eidolon, Event: Eidolon targets Ruth inside CADENS, and Ruth panics |
-| 100-2.2.r00.900.087 | B-0500 | Ruled | Move 24 is Ruth's lowest point. What happens in it is not laid out. |  |
-| 100-2.2.r00.900.088 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.089 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.090 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.091 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.092 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.093 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.094 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.095 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.096 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r00.900.087 | B-0500, changed in part by B-0501 | Ruled | Move 24 is Ruth's lowest point. What happens in it is not laid out. |  |
+| 100-2.2.r00.900.088 | B-0501, changed in part by B-0502, holding idea | Ruled | Maybe (Joe's idea, holding): in a panic Ruth concocts more CR-7, or already took some from CADENS before Ryu takes care of her; she basically steals it because she is scared and thinks it might help her, even if only in her mind. She has the auto injector in her grip and has her Firas flashback (maybe she is at the parkour academy and looking at the dagger again reminds her of Firas). Instead of injecting herself she injects Leah, off page. PAYOFF: Leah makes a surprise last-minute appearance and is able to take part in the unmasking event. | Leah Turner, Firas Bacchus, CR-7, Parkour and freerunning, CADENS, The dagger on Firas's filing cabinet, Dr. Ryu Matsuda, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |
+| 100-2.2.r00.900.089 | B-0502 | Ruled | SETUP and PAYOFF across books (stated by Joe): Ruth giving the injection to Leah instead of herself rhymes with Firas injecting Ahdia instead of himself at the end of Book 1. Setup: Book 1's ending. Payoff: Ruth's choice in Book 2 (B-0501). | Firas Bacchus, Ahdia Bacchus, Leah Turner, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |
+| 100-2.2.r00.900.090 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.091 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.092 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.093 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.094 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.095 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.096 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.097 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.098 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (71)
 
