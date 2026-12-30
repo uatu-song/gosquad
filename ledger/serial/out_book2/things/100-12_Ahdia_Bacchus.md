@@ -208,5 +208,5 @@ Beats and rulings, not finished pages.
 | 100-12.2.v00.310.001 | PROVISIONAL move 8 6 | Ability limit | can't use her powers for now |  |
 | 100-12.2.v00.800.002 | PROVISIONAL move 8 6 | Theme | spent what she had left | Power and what it costs the body |
 | 100-12.2.v00.610.001 | PROVISIONAL move 9 4 | Used | behind her door |  |
-| 100-12.2.v00.610.002 | PROVISIONAL move 9 9 | Used | the cover |  |
+| 100-12.2.v00.610.002 | PROVISIONAL move 9 12 | Used | the cover, Ruth is her physician |  |
 | 100-12.2.v00.610.003 | PROVISIONAL move 11 5 | Used |  |  |

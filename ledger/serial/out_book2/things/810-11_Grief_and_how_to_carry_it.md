@@ -21,11 +21,12 @@ Beats and rulings, not finished pages.
 | 810-11.2.r00.900.003 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Firas Bacchus, Exile Island |
 | 810-11.2.r00.900.004 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Firas Bacchus |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-11.2.v00.800.001 | PROVISIONAL move 9 5 | Theme | what comes out is one of his | Ruth Carter |
-| 810-11.2.v00.800.002 | PROVISIONAL move 9 6d | Theme | the room is full of Firas | The Go Squad |
-| 810-11.2.v00.800.003 | PROVISIONAL move 9 8 | Theme | keeps the page in a sleeve | Director Harriet Bourn |
-| 810-11.2.v00.800.004 | PROVISIONAL move 10 3 | Theme | trained not to show it | CADENS staff |
+| 810-11.2.v00.800.002 | PROVISIONAL move 9 6b | Theme | seen in passing, nobody on the run remarks on it | The people of Caledonia crying over Geneva's death |
+| 810-11.2.v00.800.003 | PROVISIONAL move 9 6d | Theme | the room is full of Firas | The Go Squad |
+| 810-11.2.v00.800.004 | PROVISIONAL move 9 8 | Theme | keeps the page in a sleeve | Director Harriet Bourn |
+| 810-11.2.v00.800.005 | PROVISIONAL move 10 3 | Theme | trained not to show it | CADENS staff |

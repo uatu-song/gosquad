@@ -1,7 +1,7 @@
 # Things Book 2's rulings and beats bring in. Same columns as register.txt. A line starting + adds names to a Book 1 thing, for rulings only.
 korede|100|Korede Owolowo|CHR-KOREDE|Korede
 leta|100|Leta Owolowo|CHR-LETA|Leta
-geneva|100|Geneva Windrow|CHR-GENEVA|Geneva
+geneva|100|Geneva Windrow|CHR-GENEVA|Geneva/Windrow
 diana|100|Diana (Ahdia Prime)|CHR-DIANA CHR-AHDIA-PRIME|Diana/Ahdia Prime/Ahdia-Prime/Prime
 webb|100|Officer Webb|CHR-WEBB|Webb
 isaiah|100|Isaiah Bennett|CHR-ISAIAH|Isaiah
@@ -90,7 +90,7 @@ ryulift|710|Ryu asks Ahdia for a lift||a lift/a ride
 convention|710|The convention and Geneva's speech||convention/speech before she is killed/her speech/Geneva's speech
 bengig|710|Ben's security job at the convention||moonlights
 genevabourn|710|Geneva and Bourn's scene before the speech||Geneva-Bourn/Geneva and Bourn's
-genevashot|710|Geneva's assassination|THR-GENEVA-ASSASSINATION|Geneva is shot/Geneva is assassinated/the assassination/Geneva's assassination/Geneva getting killed/Geneva's death
+genevashot|710|Geneva's assassination|THR-GENEVA-ASSASSINATION|Geneva is shot/Geneva is assassinated/the assassination/Geneva's assassination/Geneva getting killed/Geneva's death/Windrow's death
 stolengear|710|Ahdia took CADENS gear at the end of Book 1||CADENS gear
 tearing|710|The tearing: Eidolon's origin||tearing/torn/prologue
 honey|720|Bourn has Ahdia looked after with CR-7, a badly kept secret||badly kept secret
@@ -155,3 +155,6 @@ tessdrone|210|Tess's own FAERIS drone||
 stripes|220|The suit stripes, one colour per member||stripe/stripes
 ahdiarobe|340|Ahdia's bathrobe and slippers||bathrobe
 +ryubadge||||CADENS badge
+mourners|190|The people of Caledonia crying over Geneva's death||people sobbing
+officenews|250|The news broadcast playing in Firas's office||hears a news broadcast
+cadensaccess|720|Who has access to CADENS tech and resources||access to CADENS tech

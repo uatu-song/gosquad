@@ -41,7 +41,7 @@ Beats and rulings, not finished pages.
 | 910-1.2.v00.700.002 | PROVISIONAL move 8 5 | Time | last night |  |
 | 910-1.2.v00.700.003 | PROVISIONAL move 9 1 | Time | yesterday |  |
 | 910-1.2.v00.700.004 | PROVISIONAL move 9 7 | Time | afterward |  |
-| 910-1.2.v00.700.005 | PROVISIONAL move 9 9 | Time | once a week |  |
+| 910-1.2.v00.700.005 | PROVISIONAL move 9 12 | Time | once a week |  |
 | 910-1.2.v00.700.006 | PROVISIONAL move 10 2 | Time | her first day inside |  |
 | 910-1.2.v00.700.007 | PROVISIONAL move 11 1 | Time | last year |  |
 | 910-1.2.v00.700.008 | PROVISIONAL move 11 6 | Time | night |  |

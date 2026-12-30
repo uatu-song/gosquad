@@ -1,4 +1,4 @@
-# 920-P71 Event: The squad leaves the Academy; Ruth stays behind and goes into the office: Book 2 so far
+# 920-P71 Event: The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office: Book 2 so far
 
 Beats and rulings, not finished pages.
 

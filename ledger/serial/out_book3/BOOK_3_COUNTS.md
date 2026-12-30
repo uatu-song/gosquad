@@ -24,7 +24,7 @@
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 6 |
 | 100-P1 | Korede Owolowo |  | 3 | 4 |
 | 100-P2 | Leta Owolowo |  | 7 | 2 |
-| 100-P6 | Geneva Windrow | 1 | 1 | 22 |
+| 100-P6 | Geneva Windrow | 1 | 1 | 23 |
 | 100-P8 | Officer Webb | 1 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 5 |  | 19 |
 

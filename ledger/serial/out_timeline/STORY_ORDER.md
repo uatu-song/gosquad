@@ -1423,7 +1423,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: W 8 and 9
 - Shown: Book 2 rewind 8-9 (Geneva Windrow, Ahdia Bacchus, The convention crowd, Ben Bukowski, Director Harriet Bourn, Dr. Ryu Matsuda)
 - Played back: Book 2 move 8 1 PROVISIONAL (Leah Turner, The regulars at Leah's counter)
-- Told: Book 2 move 8 8 PROVISIONAL (Ben Bukowski, The detective who questions Ben); Book 2 move 9 3 PROVISIONAL (Ben Bukowski, Victor Hernandez, The desk sergeant); Book 2 move 9 9 PROVISIONAL (Director Harriet Bourn, Ruth Carter); Book 2 move 11 2-3 PROVISIONAL (Ruth Carter, Dr. Jericho, Tess Whitford); Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Told: Book 2 move 8 8 PROVISIONAL (Ben Bukowski, The detective who questions Ben); Book 2 move 9 3 PROVISIONAL (Ben Bukowski, Victor Hernandez, The desk sergeant); Book 2 move 9 7 PROVISIONAL (Ruth Carter); Book 2 move 9 8-9 PROVISIONAL (Director Harriet Bourn, Ruth Carter); Book 2 move 9 11 PROVISIONAL (Director Harriet Bourn, Ruth Carter); Book 2 move 11 2-3 PROVISIONAL (Ruth Carter, Dr. Jericho, Tess Whitford); Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
 **T5.2010.100** The shooter's view goes out; nobody climbs down (920-P49; before/after only)
 - Placed by: A 5 "a moment earlier": the same moment as the shot
@@ -1473,9 +1473,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M9 5 "immediately"
 - Shown: Book 2 move 9 6 PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.056** The squad trains on the move without the battle suits (920-P65; before/after only; PROVISIONAL)
+**T5.2020.056** The squad trains on the move without the battle suits, over a city crying for Geneva (920-P65; before/after only; PROVISIONAL)
 - Placed by: M9 6a and 6b; straight after the jump
-- Shown: Book 2 move 9 6a-6b PROVISIONAL (Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, Ruth Carter)
+- Shown: Book 2 move 9 6a-6b PROVISIONAL (Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, The people of Caledonia crying over Geneva's death, Ruth Carter)
 
 **T5.2020.056~2020.060** Bourn comes to the Academy herself and waits, unseen by the squad (920-P70; somewhere between; PROVISIONAL)
 - Placed by: M9 7: there before they leave; when she came is not set
@@ -1494,13 +1494,13 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M9 6e
 - Shown: Book 2 move 9 6e PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.059** The squad leaves the Academy; Ruth stays behind and goes into the office (920-P71; before/after only; PROVISIONAL)
-- Placed by: M9 7 "Afterward"
+**T5.2020.059** The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office (920-P71; before/after only; PROVISIONAL)
+- Placed by: M9 7 "Afterward"; the broadcast is a maybe (B-0369)
 - Shown: Book 2 move 9 7 PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.060** In Firas's office Bourn asks Ruth to look for whoever did it (920-P57; before/after only; PROVISIONAL)
-- Placed by: M9 8 to 11
-- Shown: Book 2 move 9 8-11 PROVISIONAL (Ruth Carter, Director Harriet Bourn)
+**T5.2020.060** In Firas's office Bourn asks Ruth for help and makes her case (920-P57; before/after only; PROVISIONAL)
+- Placed by: M9 8 to 12; Ruth's answer is not set
+- Shown: Book 2 move 9 8-12 PROVISIONAL (Ruth Carter, Director Harriet Bourn)
 
 ## T5.2030 Ruth's first visit to CADENS
 

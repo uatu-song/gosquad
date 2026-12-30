@@ -20,7 +20,7 @@ Beats and rulings, not finished pages.
 | 100-1.2.b04.400.003 | treatment 1 | Speaks | "Oh hey, I knew you were in there somewhere." |  |
 | 100-1.2.b04.500.002 | treatment 1 | Relationship |  | Ahdia Bacchus |
 
-## Rulings (20)
+## Rulings (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -41,11 +41,12 @@ Beats and rulings, not finished pages.
 | 100-1.2.r00.900.015 | B-0364 | Ruled | The Parkour Academy scene needs to show, not tell, as much about Firas as it can: pictures, and the dagger mentioned in Book 1 (which is still on the Book 1 pages: on the filing cabinet inside his office door, 12:121 and 12:179). | The parkour school (the Academy), Parkour and freerunning, The dagger on Firas's filing cabinet, The Academy shows who Firas was, The Academy is shuttered; its reopening is the payoff |
 | 100-1.2.r00.900.016 | B-0366 | Ruled | At the Academy Bourn does not reveal herself to the rest of the squad. She waits until they leave. Ruth lingers behind and goes into the office, and Bourn is waiting for her there. | Director Harriet Bourn, Ruth Carter, The Go Squad, The parkour school (the Academy) |
 | 100-1.2.r00.900.017 | B-0367, series | Ruled | The dagger on Firas's filing cabinet (Book 1 12:121, 12:179) is an ornament, not a weapon. | The dagger on Firas's filing cabinet |
-| 100-1.2.r00.900.018 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Ahdia Bacchus, Bellatrix |
-| 100-1.2.r00.900.019 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
-| 100-1.2.r00.900.020 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
+| 100-1.2.r00.900.018 | B-0368 | Ruled | In Firas's office Bourn is asking for help. Ruth wonders why she should. Bourn makes a case: it doesn't stop with Geneva; nobody has any idea who can do what with possible access to CADENS tech and resources; everyone is in danger. This replaces Claude's line that Ruth says yes too fast. | Director Harriet Bourn, Ruth Carter, CADENS, Geneva Windrow, Who has access to CADENS tech and resources |
+| 100-1.2.r00.900.019 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Ahdia Bacchus, Bellatrix |
+| 100-1.2.r00.900.020 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
+| 100-1.2.r00.900.021 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (11)
+## Ratified PROVISIONALLY, expected to change, counted apart (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -59,4 +60,3 @@ Beats and rulings, not finished pages.
 | 100-1.2.v00.610.008 | PROVISIONAL move 9 8 | Used | Bourn stands beside it | Firas's filing cabinet |
 | 100-1.2.v00.610.009 | PROVISIONAL move 9 8 | Used | on the filing cabinet | The dagger on Firas's filing cabinet |
 | 100-1.2.v00.610.010 | PROVISIONAL move 9 8 | Used |  | The Academy shows who Firas was |
-| 100-1.2.v00.610.011 | PROVISIONAL move 9 11 | Used | in the corner of her eye | The dagger on Firas's filing cabinet |

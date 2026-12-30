@@ -46,7 +46,7 @@ Beats and rulings, not finished pages.
 | 100-55.2.b00.620.003 | hall afterward 7 | Knows | doesn't trust her own people |  |
 | 100-55.2.b00.800.002 | hall afterward 7 | Theme | one face at a time | Secrets and their cost |
 
-## Rulings (20)
+## Rulings (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -69,9 +69,11 @@ Beats and rulings, not finished pages.
 | 100-55.2.r00.900.017 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
 | 100-55.2.r00.900.018 | B-0365, changed in part by B-0366 | Ruled | Bourn approaches Ruth before move 10, herself and in person, at the Parkour Academy after the squad is done training. She makes the ask there; by move 10 Ruth is inside CADENS already knowing why. This replaces Ryu carrying the message, and Bourn's office conversation in move 10 moves to the Academy. | Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, CADENS, Dr. Ryu Matsuda |
 | 100-55.2.r00.900.019 | B-0366 | Ruled | At the Academy Bourn does not reveal herself to the rest of the squad. She waits until they leave. Ruth lingers behind and goes into the office, and Bourn is waiting for her there. | Ruth Carter, Firas Bacchus, The Go Squad, The parkour school (the Academy) |
-| 100-55.2.r00.900.020 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
+| 100-55.2.r00.900.020 | B-0368 | Ruled | In Firas's office Bourn is asking for help. Ruth wonders why she should. Bourn makes a case: it doesn't stop with Geneva; nobody has any idea who can do what with possible access to CADENS tech and resources; everyone is in danger. This replaces Claude's line that Ruth says yes too fast. | Ruth Carter, Firas Bacchus, CADENS, Geneva Windrow, Who has access to CADENS tech and resources |
+| 100-55.2.r00.900.021 | B-0369, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | Ruth Carter, The Go Squad, The parkour school (the Academy), Geneva Windrow, Geneva's assassination, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
+| 100-55.2.r00.900.022 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (17)
+## Ratified PROVISIONALLY, expected to change, counted apart (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -82,13 +84,18 @@ Beats and rulings, not finished pages.
 | 100-55.2.v00.600.002 | PROVISIONAL move 9 8 | Acts | waits there for Ruth |  |
 | 100-55.2.v00.610.001 | PROVISIONAL move 9 8 | Used | comes out of the coat, in a sleeve | The crossed-out page Bourn keeps |
 | 100-55.2.v00.800.002 | PROVISIONAL move 9 8 | Theme | keeps the page in a sleeve | Grief and how to carry it |
-| 100-55.2.v00.400.001 | PROVISIONAL move 9 9 | Speaks | asks Ruth to look for whoever did it |  |
-| 100-55.2.v00.500.002 | PROVISIONAL move 9 9 | Relationship |  | Ruth Carter |
+| 100-55.2.v00.400.001 | PROVISIONAL move 9 9 | Speaks | asks for help |  |
+| 100-55.2.v00.500.002 | PROVISIONAL move 9 9 | Relationship | Bourn needs her | Ruth Carter |
+| 100-55.2.v00.600.003 | PROVISIONAL move 9 9 | Acts | asks for help |  |
 | 100-55.2.v00.620.001 | PROVISIONAL move 9 9 | Knows | can't ask her own floor |  |
 | 100-55.2.v00.800.003 | PROVISIONAL move 9 9 | Theme | cannot ask her own floor | Secrets and their cost |
-| 100-55.2.v00.400.002 | PROVISIONAL move 9 10 | Speaks | doesn't know |  |
-| 100-55.2.v00.500.003 | PROVISIONAL move 9 11 | Relationship |  | Ruth Carter |
-| 100-55.2.v00.620.002 | PROVISIONAL move 9 11 | Knows | both notice | Ruth Carter |
-| 100-55.2.v00.500.004 | PROVISIONAL move 10 2 | Relationship | hidden | Ruth Carter |
-| 100-55.2.v00.600.003 | PROVISIONAL move 10 2 | Acts | passes her in a corridor and does not know her |  |
-| 100-55.2.v00.800.004 | PROVISIONAL move 10 2 | Theme | does not know her | Secrets and their cost |
+| 100-55.2.v00.500.003 | PROVISIONAL move 9 10 | Relationship | Ruth pushes back | Ruth Carter |
+| 100-55.2.v00.400.002 | PROVISIONAL move 9 11 | Speaks | makes her case, it doesn't stop with Geneva, everyone is in danger |  |
+| 100-55.2.v00.500.004 | PROVISIONAL move 9 11 | Relationship | Bourn has to make her case | Ruth Carter |
+| 100-55.2.v00.800.004 | PROVISIONAL move 9 11 | Theme | nobody knows who can do what with access | Power without oversight |
+| 100-55.2.v00.400.003 | PROVISIONAL move 9 12 | Speaks | what she wants, a doctor with a reason to be in the building |  |
+| 100-55.2.v00.500.005 | PROVISIONAL move 9 12 | Relationship | her answer is not set here | Ruth Carter |
+| 100-55.2.v00.620.002 | PROVISIONAL move 9 12 | Knows | doesn't know what Ruth would be looking for |  |
+| 100-55.2.v00.500.006 | PROVISIONAL move 10 2 | Relationship | hidden | Ruth Carter |
+| 100-55.2.v00.600.004 | PROVISIONAL move 10 2 | Acts | passes her in a corridor and does not know her |  |
+| 100-55.2.v00.800.005 | PROVISIONAL move 10 2 | Theme | does not know her | Secrets and their cost |

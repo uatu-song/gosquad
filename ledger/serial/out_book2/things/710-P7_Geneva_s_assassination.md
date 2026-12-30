@@ -24,7 +24,7 @@ Beats and rulings, not finished pages.
 | 710-P7.2.b00.610.011 | hall afterward 5 | Used |  |  |
 | 710-P7.2.b00.610.012 | hall afterward 6 | Used |  |  |
 
-## Rulings (30)
+## Rulings (31)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -45,22 +45,27 @@ Beats and rulings, not finished pages.
 | 710-P7.2.r00.900.015 | B-0328, changed in part by B-0329 | Ruled | In the assassination chapter, Ahdia's part is just as important as Geneva getting killed. The killing itself is shown, not skipped. (Beats for move 6 revised and move 7 proposed in BEATS_FEAR_RESPONSE.md; how the rewind fails is unruled.) | Ahdia Bacchus, Geneva Windrow, Rewinding time |
 | 710-P7.2.r00.900.016 | B-0329 | Ruled | The assassination is completed with all four parts: the moment itself shown, the aftermath in the hall, something of the shooter's side without a face, and Ahdia's part. Beats proposed in BEATS_FEAR_RESPONSE.md, not ratified. | Geneva Windrow, Ahdia Bacchus, The shooter, no face shown, Who shot Geneva: the reader isn't told |
 | 710-P7.2.r00.900.017 | B-0330 | Ruled | The long stretch without danger between the kettle and the assassination (five scenes of people talking in rooms) is by design, so that the assassination lands like a jolt. Not a flaw to fix. Said by Joe in the Book 1 beta thread about Book 2's opening beats. | The kettle and the pile |
-| 710-P7.2.r00.900.018 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Ahdia Bacchus, Geneva Windrow |
-| 710-P7.2.r00.900.019 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Bellatrix, Geneva Windrow |
-| 710-P7.2.r00.900.020 | K-0500 | Ruled | READER: learns. Revealed in the assassination scene. | Ahdia teleports in from the MCC |
-| 710-P7.2.r00.900.021 | T-0604 | Ruled | She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, The MCC |
-| 710-P7.2.r00.900.022 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Tess Whitford, FAERIS |
-| 710-P7.2.r00.900.023 | T-0606 | Ruled | The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Ahdia Bacchus |
-| 710-P7.2.r00.900.024 | T-0608 | Ruled | Fixed: it happens, early in Book 2. |  |
-| 710-P7.2.r00.900.025 | T-0609 | Ruled | Earlier Ahdias stopped it and got utopias that failed. In this timeline it is not stopped. Where the reader learns this is not ruled. |  |
-| 710-P7.2.r00.900.026 | T-0654, series | Ruled | In our timeline the death stands because Diana chooses to let it. | Diana (Ahdia Prime) |
-| 710-P7.2.r00.900.027 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Bellatrix, Geneva Windrow |
-| 710-P7.2.r00.900.028 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Dr. Jericho, CADENS, FAERIS, The shooter, no face shown |
-| 710-P7.2.r00.900.029 | T-0695, series | Ruled | Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant. | Ahdia Bacchus, The Hyper Seed |
-| 710-P7.2.r00.900.030 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
+| 710-P7.2.r00.900.018 | B-0369, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | Ruth Carter, The Go Squad, The parkour school (the Academy), Director Harriet Bourn, Geneva Windrow, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
+| 710-P7.2.r00.900.019 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Ahdia Bacchus, Geneva Windrow |
+| 710-P7.2.r00.900.020 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Bellatrix, Geneva Windrow |
+| 710-P7.2.r00.900.021 | K-0500 | Ruled | READER: learns. Revealed in the assassination scene. | Ahdia teleports in from the MCC |
+| 710-P7.2.r00.900.022 | T-0604 | Ruled | She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, The MCC |
+| 710-P7.2.r00.900.023 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Tess Whitford, FAERIS |
+| 710-P7.2.r00.900.024 | T-0606 | Ruled | The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Ahdia Bacchus |
+| 710-P7.2.r00.900.025 | T-0608 | Ruled | Fixed: it happens, early in Book 2. |  |
+| 710-P7.2.r00.900.026 | T-0609 | Ruled | Earlier Ahdias stopped it and got utopias that failed. In this timeline it is not stopped. Where the reader learns this is not ruled. |  |
+| 710-P7.2.r00.900.027 | T-0654, series | Ruled | In our timeline the death stands because Diana chooses to let it. | Diana (Ahdia Prime) |
+| 710-P7.2.r00.900.028 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Bellatrix, Geneva Windrow |
+| 710-P7.2.r00.900.029 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Dr. Jericho, CADENS, FAERIS, The shooter, no face shown |
+| 710-P7.2.r00.900.030 | T-0695, series | Ruled | Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant. | Ahdia Bacchus, The Hyper Seed |
+| 710-P7.2.r00.900.031 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P7.2.v00.610.001 | PROVISIONAL move 8 1 | Used | on TV |  |
+| 710-P7.2.v00.610.002 | PROVISIONAL move 9 6b | Used | what they cry over |  |
+| 710-P7.2.v00.610.003 | PROVISIONAL move 9 7 | Used | on the news |  |
+| 710-P7.2.v00.610.004 | PROVISIONAL move 9 8 | Used | on the news |  |
+| 710-P7.2.v00.610.005 | PROVISIONAL move 9 11 | Used | not the end of it |  |

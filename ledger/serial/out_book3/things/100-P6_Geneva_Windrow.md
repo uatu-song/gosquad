@@ -12,4 +12,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 
 - B-0131: Ahdia's withdrawal after Geneva's death is a red herring. Book 3 shows she was more motivated than ever after it, on a global political cleansing crusade.
 
-22 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+23 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

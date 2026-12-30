@@ -211,6 +211,7 @@
 190	P7	hallmedics		The medics in the hall
 190	P8	regulars		The regulars at Leah's counter
 190	P9	regcops		The two cops who order from Leah every morning
+190	P10	mourners		The people of Caledonia crying over Geneva's death
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -329,6 +330,7 @@
 250	P2	lobbytv		The station lobby TV
 250	P3	screenwall		The wall of screens at CADENS
 250	P4	penttv		The penthouse TV
+250	P5	officenews		The news broadcast playing in Firas's office
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -1081,6 +1083,7 @@
 720	P11	SEC-AHDIA-PRIME-EXISTS	SEC-AHDIA-PRIME-EXISTS	Ahdia prime exists
 720	P12	SEC-BELLATRIX-IS-NAIMA	SEC-BELLATRIX-IS-NAIMA	Bellatrix is Naima
 720	P13	SEC-JERICHO-IS-THE-SHOOTER	SEC-JERICHO-IS-THE-SHOOTER	Jericho is the shooter
+720	P14	cadensaccess		Who has access to CADENS tech and resources
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
@@ -1714,7 +1717,7 @@
 920	P54	b_benheld		Event: A detective questions Ben and keeps him
 920	P55	b_benout		Event: Victor gets Ben out; Kain announces his run on the lobby TV
 920	P56	b_basics		Event: On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves
-920	P57	b_ruthhired		Event: In Firas's office Bourn asks Ruth to look for whoever did it
+920	P57	b_ruthhired		Event: In Firas's office Bourn asks Ruth for help and makes her case
 920	P58	b_caseseized		Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window
 920	P59	b_jericho		Event: Jericho explains that only the drones could do it
 920	P60	b_sayit		Event: On a night roof run nobody will say it to Tess
@@ -1722,10 +1725,10 @@
 920	P62	r_primestands		Event: Book 4 opens on Prime standing over Ahdia
 920	P63	b_roofjump		Event: Ruth jumps off the roof; the others watch from the edge
 920	P64	b_badge		Event: Ryu gives Ruth a time and a door from Overseer
-920	P65	b_trainrun		Event: The squad trains on the move without the battle suits
+920	P65	b_trainrun		Event: The squad trains on the move without the battle suits, over a city crying for Geneva
 920	P66	b_academyback		Event: Ruth has led the squad to the Academy, shuttered and dusty
 920	P67	b_academytrain		Event: The squad trains inside the shuttered Academy
 920	P68	b_academyinside		Event: The squad is inside the Academy among Firas's things
 920	P69	b_firstday		Event: Ruth's first day inside CADENS, knowing why
 920	P70	b_bourncomes		Event: Bourn comes to the Academy herself and waits, unseen by the squad
-920	P71	b_lingers		Event: The squad leaves the Academy; Ruth stays behind and goes into the office
+920	P71	b_lingers		Event: The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office

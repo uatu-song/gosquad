@@ -13,10 +13,9 @@ Beats and rulings, not finished pages.
 | 810-P2.2.r00.900.005 | B-0212 | Ruled | Ruth in Book 2: doubt, failure, and eventually perseverance. It is fine that she reads as lucky at the end; she fully embodies leadership in Book 3. | Ruth Carter |
 | 810-P2.2.r00.900.006 | B-0362 | Ruled | Ruth leads the squad to the shuttered Parkour Academy to bring them back to their roots, and also to face their demons. It is her showing her leadership when all she is doing is what she feels is the right thing to do. They train there. | Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, The Academy is shuttered; its reopening is the payoff |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-P2.2.v00.800.001 | PROVISIONAL move 9 5 | Theme | Ruth says it, then goes first | Ruth Carter |
 | 810-P2.2.v00.800.002 | PROVISIONAL move 9 6c | Theme | leads by doing what she feels is right | Ruth Carter |
-| 810-P2.2.v00.800.003 | PROVISIONAL move 9 11 | Theme | made it alone | Ruth Carter |

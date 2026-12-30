@@ -20,4 +20,4 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-11.2.v00.650.001 | PROVISIONAL move 9 6 | Occurs | The others at the edge, looking down at her looking up |  |
-| 830-11.2.v00.650.002 | PROVISIONAL move 9 10 | Occurs | Anyone who looks at her too long, or not at all |  |
+| 830-11.2.v00.650.002 | PROVISIONAL move 9 12 | Occurs | Anyone who looks at her too long, or not at all |  |

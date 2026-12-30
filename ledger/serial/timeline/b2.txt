@@ -91,7 +91,9 @@ e b_secondshot 2010.100 order | Geneva is shot, and this time it holds | W 8 and
  r M8:1-1 =leah,regulars
  t M8:8-8 =ben,detective
  t M9:3-3 =ben,victor,desksergeant
- t M9:9-9 =bourn,ruth
+ t M9:7-7 =ruth
+ t M9:8-9 =bourn,ruth
+ t M9:11-11 =bourn,ruth
  t M11:2-3 =ruth,jericho,tess
  t M11:6-7 =ruth,ben,tess,leah,victor
 e b_shooterside 2010.100 order | The shooter's view goes out; nobody climbs down | A 5 "a moment earlier": the same moment as the shot
@@ -120,7 +122,7 @@ e b_basics 2020.050 order | On the penthouse roof Ruth tells the squad nobody ha
  s M9:4-5 +tess,leah,ben,victor
 e b_roofjump 2020.055 order | Ruth jumps off the roof; the others watch from the edge | M9 5 "immediately"
  s M9:6-6 +ruth,tess,leah,ben,victor
-e b_trainrun 2020.056 order | The squad trains on the move without the battle suits | M9 6a and 6b; straight after the jump
+e b_trainrun 2020.056 order | The squad trains on the move without the battle suits, over a city crying for Geneva | M9 6a and 6b; straight after the jump
  s M9:6a-6b +ruth,tess,leah,ben,victor
 e b_academyback 2020.057 order | Ruth has led the squad to the Academy, shuttered and dusty | M9 6c
  s M9:6c-6c +ruth,tess,leah,ben,victor
@@ -128,13 +130,13 @@ e b_academyinside 2020.0575 order | The squad is inside the Academy among Firas'
  s M9:6d-6d +ruth,tess,leah,ben,victor
 e b_academytrain 2020.058 order | The squad trains inside the shuttered Academy | M9 6e
  s M9:6e-6e +ruth,tess,leah,ben,victor
-e b_lingers 2020.059 order | The squad leaves the Academy; Ruth stays behind and goes into the office | M9 7 "Afterward"
+e b_lingers 2020.059 order | The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office | M9 7 "Afterward"; the broadcast is a maybe (B-0369)
  s M9:7-7 =ruth,tess,leah,ben,victor
 e b_bourncomes 2020.056~2020.060 span | Bourn comes to the Academy herself and waits, unseen by the squad | M9 7: there before they leave; when she came is not set
  w bourn
  t M9:8-8 =ruth
-e b_ruthhired 2020.060 order | In Firas's office Bourn asks Ruth to look for whoever did it | M9 8 to 11
- s M9:8-11 =ruth,bourn
+e b_ruthhired 2020.060 order | In Firas's office Bourn asks Ruth for help and makes her case | M9 8 to 12; Ruth's answer is not set
+ s M9:8-12 =ruth,bourn
 day 2030 order | Ruth's first visit to CADENS | after M9; the day is not stated
 e b_firstday 2030.010 order | Ruth's first day inside CADENS, knowing why | M10 1 to 3
  s M10:1-3

@@ -189,8 +189,8 @@ nothing=[];nh=0
 for i,(id,ch,scope,v,ks,am,lb) in enumerate(rul):
     ks=list(dict.fromkeys(ks))
     if not ks:nothing.append((id,v))
-    hold=', holding idea' if re.match('Holding idea|Joe thinks|Leaning',v) else ''
-    nh+=bool(hold)
+    hold=', holding idea' if re.match('Holding idea|Joe thinks|Leaning',v) else ', part of it a maybe' if re.search(r'(?<![\w\'])Maybe:',v) else ''
+    nh+=hold==', holding idea'
     for k in ks:rows.append(((1,i),f'r{ch:02d}',id+('' if scope==f'Book {N}' else ', series')+lb+(f', changed in part by {am}' if am else '')+hold,k,900,v,[x for x in ks if x!=k]))
 for k,mem in CLS:
     mem={m for m in mem if '@' not in m};at={}   # a chapter range is Book 1 only

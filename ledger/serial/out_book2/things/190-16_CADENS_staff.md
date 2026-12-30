@@ -6,7 +6,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 190-16.2.v00.610.001 | PROVISIONAL move 9 10 | Used | anyone who looks at her too long, or not at all |  |
+| 190-16.2.v00.610.001 | PROVISIONAL move 9 12 | Used | anyone who looks at her too long, or not at all |  |
 | 190-16.2.v00.610.002 | PROVISIONAL move 10 2 | Used | who looks at her |  |
 | 190-16.2.v00.230.001 | PROVISIONAL move 10 3 | Body | not sleeping, hands shaking, not eating |  |
 | 190-16.2.v00.600.001 | PROVISIONAL move 10 3 | Acts | hide it |  |

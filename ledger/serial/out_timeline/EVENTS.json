@@ -10288,8 +10288,31 @@
 "k": "t",
 "b": 2,
 "c": "M9",
-"a": 9,
+"a": 7,
+"z": 7,
+"who": [
+"100-2"
+],
+"prop": "PROVISIONAL"
+},
+{
+"k": "t",
+"b": 2,
+"c": "M9",
+"a": 8,
 "z": 9,
+"who": [
+"100-55",
+"100-2"
+],
+"prop": "PROVISIONAL"
+},
+{
+"k": "t",
+"b": 2,
+"c": "M9",
+"a": 11,
+"z": 11,
 "who": [
 "100-55",
 "100-2"
@@ -10636,7 +10659,7 @@
 "code": "920-P65",
 "at": "T5.2020.056",
 "how": "order",
-"title": "The squad trains on the move without the battle suits",
+"title": "The squad trains on the move without the battle suits, over a city crying for Geneva",
 "why": "M9 6a and 6b; straight after the jump",
 "by": [],
 "part": [],
@@ -10652,6 +10675,7 @@
 "100-16",
 "100-20",
 "100-19",
+"190-P10",
 "100-2"
 ],
 "prop": "PROVISIONAL"
@@ -10764,8 +10788,8 @@
 "code": "920-P71",
 "at": "T5.2020.059",
 "how": "order",
-"title": "The squad leaves the Academy; Ruth stays behind and goes into the office",
-"why": "M9 7 \"Afterward\"",
+"title": "The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office",
+"why": "M9 7 \"Afterward\"; the broadcast is a maybe (B-0369)",
 "by": [],
 "part": [],
 "seen": [
@@ -10790,8 +10814,8 @@
 "code": "920-P57",
 "at": "T5.2020.060",
 "how": "order",
-"title": "In Firas's office Bourn asks Ruth to look for whoever did it",
-"why": "M9 8 to 11",
+"title": "In Firas's office Bourn asks Ruth for help and makes her case",
+"why": "M9 8 to 12; Ruth's answer is not set",
 "by": [],
 "part": [],
 "seen": [
@@ -10800,7 +10824,7 @@
 "b": 2,
 "c": "M9",
 "a": 8,
-"z": 11,
+"z": 12,
 "who": [
 "100-2",
 "100-55"
@@ -11403,6 +11427,10 @@
 ],
 "100-P15": [
 "The kid with the backpack",
+""
+],
+"190-P10": [
+"The people of Caledonia crying over Geneva's death",
 ""
 ],
 "190-16": [

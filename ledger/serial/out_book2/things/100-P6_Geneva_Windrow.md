@@ -48,7 +48,7 @@ Beats and rulings, not finished pages.
 | 100-P6.2.b00.610.004 | hall afterward 5 | Used | seen from above |  |
 | 100-P6.2.b00.500.007 | hall afterward 6 | Relationship |  | Director Harriet Bourn |
 
-## Rulings (57)
+## Rulings (60)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -84,37 +84,43 @@ Beats and rulings, not finished pages.
 | 100-P6.2.r00.900.030 | B-0328, changed in part by B-0329 | Ruled | In the assassination chapter, Ahdia's part is just as important as Geneva getting killed. The killing itself is shown, not skipped. (Beats for move 6 revised and move 7 proposed in BEATS_FEAR_RESPONSE.md; how the rewind fails is unruled.) | Ahdia Bacchus, Geneva's assassination, Rewinding time |
 | 100-P6.2.r00.900.031 | B-0329 | Ruled | The assassination is completed with all four parts: the moment itself shown, the aftermath in the hall, something of the shooter's side without a face, and Ahdia's part. Beats proposed in BEATS_FEAR_RESPONSE.md, not ratified. | Ahdia Bacchus, Geneva's assassination, The shooter, no face shown, Who shot Geneva: the reader isn't told |
 | 100-P6.2.r00.900.032 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
-| 100-P6.2.r00.900.033 | AR-0817, series | Ruled | Returns as Geneva to remake the world for her children, and fails with each utopia. | Bellatrix |
-| 100-P6.2.r00.900.034 | CF-0737, series | Ruled | A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27 | Ahdia Bacchus |
-| 100-P6.2.r00.900.035 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, THE POLICE, everything |
-| 100-P6.2.r00.900.036 | CF-0759, series | Ruled | Geneva Windrow is Bellatrix's second human avatar. | Bellatrix |
-| 100-P6.2.r00.900.037 | CF-0763, series | Ruled | The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder. | Diana (Ahdia Prime), Ahdia Bacchus |
-| 100-P6.2.r00.900.038 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, THE POLICE, everything |
-| 100-P6.2.r00.900.039 | MC-0014, series | Ruled | Geneva's shooting is not a given. It recurs because Faraz makes it happen each time. | Constants across timelines, Faraz Bacchus |
-| 100-P6.2.r00.900.040 | PW-0008, series | Ruled | Can take a new human avatar (Geneva). | Bellatrix, Human avatars of the superior beings |
-| 100-P6.2.r00.900.041 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Ahdia Bacchus, Geneva's assassination |
-| 100-P6.2.r00.900.042 | HL-0010 | Ruled | Shot early in Book 2 and killed. |  |
-| 100-P6.2.r00.900.043 | TM-0001, series | Ruled | The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel. | Ahdia Bacchus, Event: First timeline: Geneva is killed and the world goes into chaos, Event: First timeline: Ahdia stumbles on time travel |
-| 100-P6.2.r00.900.044 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Bellatrix, Geneva's assassination |
-| 100-P6.2.r00.900.045 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Bellatrix, The Conclave, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
-| 100-P6.2.r00.900.046 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Bellatrix, Diana (Ahdia Prime), Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again |
-| 100-P6.2.r00.900.047 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Ahdia Bacchus, Diana (Ahdia Prime), Event: Ours: Diana lets Geneva die and stops Ahdia from going back |
-| 100-P6.2.r00.900.048 | TM-0012, series | Ruled | In every timeline it is Faraz, as Jericho, who has Geneva shot. | Faraz Bacchus, Dr. Jericho, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
-| 100-P6.2.r00.900.049 | K-0511, series | Ruled | CHR-AHDIA-PRIME: does-not-know. When Bellatrix reveals herself as Geneva in the last utopia, she holds back that she was Naima | Diana (Ahdia Prime), Bellatrix is Naima, Naima Bacchus, Bellatrix |
-| 100-P6.2.r00.900.050 | T-0647, series | Ruled | The utopias are Bellatrix's attempts, as Geneva, at a world for her children. | Utopia iterations, Bellatrix |
-| 100-P6.2.r00.900.051 | T-0659, series | Ruled | Geneva arrives on Earth after the recall. Joe: this 'invites philosophical musings about self and existence that we can keep in mind'. | Bellatrix returns as Geneva |
-| 100-P6.2.r00.900.052 | T-0660, series | Ruled | Her core: confusion, trauma and loss with no guidance. OPEN, asked by Joe: why would she want Diana to allow Geneva to be killed? | Bellatrix returns as Geneva, Diana (Ahdia Prime) |
-| 100-P6.2.r00.900.053 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Geneva's assassination, Bellatrix |
-| 100-P6.2.r00.900.054 | T-0677, series | Ruled | Geneva is a new avatar who arrives as a teenager. Why not Naima's body: TBD. | Bellatrix returns as Geneva, Naima Bacchus |
-| 100-P6.2.r00.900.055 | T-0694, series | Ruled | Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder). | Ahdia iterations, Ahdia Bacchus, The Hyper Seed |
-| 100-P6.2.r00.900.056 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Ahdia Bacchus, Bellatrix, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
-| 100-P6.2.r00.900.057 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva's assassination, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
+| 100-P6.2.r00.900.033 | B-0368 | Ruled | In Firas's office Bourn is asking for help. Ruth wonders why she should. Bourn makes a case: it doesn't stop with Geneva; nobody has any idea who can do what with possible access to CADENS tech and resources; everyone is in danger. This replaces Claude's line that Ruth says yes too fast. | Director Harriet Bourn, Ruth Carter, Firas Bacchus, CADENS, Who has access to CADENS tech and resources |
+| 100-P6.2.r00.900.034 | B-0369, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | Ruth Carter, The Go Squad, The parkour school (the Academy), Director Harriet Bourn, Geneva's assassination, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
+| 100-P6.2.r00.900.035 | AR-0817, series | Ruled | Returns as Geneva to remake the world for her children, and fails with each utopia. | Bellatrix |
+| 100-P6.2.r00.900.036 | CF-0737, series | Ruled | A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27 | Ahdia Bacchus |
+| 100-P6.2.r00.900.037 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, THE POLICE, everything |
+| 100-P6.2.r00.900.038 | CF-0759, series | Ruled | Geneva Windrow is Bellatrix's second human avatar. | Bellatrix |
+| 100-P6.2.r00.900.039 | CF-0763, series | Ruled | The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder. | Diana (Ahdia Prime), Ahdia Bacchus |
+| 100-P6.2.r00.900.040 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, THE POLICE, everything |
+| 100-P6.2.r00.900.041 | MC-0014, series | Ruled | Geneva's shooting is not a given. It recurs because Faraz makes it happen each time. | Constants across timelines, Faraz Bacchus |
+| 100-P6.2.r00.900.042 | PW-0008, series | Ruled | Can take a new human avatar (Geneva). | Bellatrix, Human avatars of the superior beings |
+| 100-P6.2.r00.900.043 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Ahdia Bacchus, Geneva's assassination |
+| 100-P6.2.r00.900.044 | HL-0010 | Ruled | Shot early in Book 2 and killed. |  |
+| 100-P6.2.r00.900.045 | TM-0001, series | Ruled | The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel. | Ahdia Bacchus, Event: First timeline: Geneva is killed and the world goes into chaos, Event: First timeline: Ahdia stumbles on time travel |
+| 100-P6.2.r00.900.046 | TM-0002, series | Ruled | Book 1 happens here too. It diverges only at Windrow's survival. | Event: Book 1 happens in the first timeline too |
+| 100-P6.2.r00.900.047 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Bellatrix, Geneva's assassination |
+| 100-P6.2.r00.900.048 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Bellatrix, The Conclave, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 100-P6.2.r00.900.049 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Bellatrix, Diana (Ahdia Prime), Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again |
+| 100-P6.2.r00.900.050 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Ahdia Bacchus, Diana (Ahdia Prime), Event: Ours: Diana lets Geneva die and stops Ahdia from going back |
+| 100-P6.2.r00.900.051 | TM-0012, series | Ruled | In every timeline it is Faraz, as Jericho, who has Geneva shot. | Faraz Bacchus, Dr. Jericho, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
+| 100-P6.2.r00.900.052 | K-0511, series | Ruled | CHR-AHDIA-PRIME: does-not-know. When Bellatrix reveals herself as Geneva in the last utopia, she holds back that she was Naima | Diana (Ahdia Prime), Bellatrix is Naima, Naima Bacchus, Bellatrix |
+| 100-P6.2.r00.900.053 | T-0647, series | Ruled | The utopias are Bellatrix's attempts, as Geneva, at a world for her children. | Utopia iterations, Bellatrix |
+| 100-P6.2.r00.900.054 | T-0659, series | Ruled | Geneva arrives on Earth after the recall. Joe: this 'invites philosophical musings about self and existence that we can keep in mind'. | Bellatrix returns as Geneva |
+| 100-P6.2.r00.900.055 | T-0660, series | Ruled | Her core: confusion, trauma and loss with no guidance. OPEN, asked by Joe: why would she want Diana to allow Geneva to be killed? | Bellatrix returns as Geneva, Diana (Ahdia Prime) |
+| 100-P6.2.r00.900.056 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Geneva's assassination, Bellatrix |
+| 100-P6.2.r00.900.057 | T-0677, series | Ruled | Geneva is a new avatar who arrives as a teenager. Why not Naima's body: TBD. | Bellatrix returns as Geneva, Naima Bacchus |
+| 100-P6.2.r00.900.058 | T-0694, series | Ruled | Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder). | Ahdia iterations, Ahdia Bacchus, The Hyper Seed |
+| 100-P6.2.r00.900.059 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Ahdia Bacchus, Bellatrix, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 100-P6.2.r00.900.060 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva's assassination, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## Ratified PROVISIONALLY, expected to change, counted apart (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-P6.2.v00.610.001 | PROVISIONAL move 8 4 | Used | the candidate |  |
 | 100-P6.2.v00.610.002 | PROVISIONAL move 9 3 | Used |  |  |
-| 100-P6.2.v00.610.003 | PROVISIONAL move 9 8 | Used | her speech |  |
-| 100-P6.2.v00.610.004 | PROVISIONAL move 10 3 | Used | the candidate they mourn |  |
+| 100-P6.2.v00.610.003 | PROVISIONAL move 9 6b | Used | her death |  |
+| 100-P6.2.v00.610.004 | PROVISIONAL move 9 7 | Used | her death on the news |  |
+| 100-P6.2.v00.610.005 | PROVISIONAL move 9 8 | Used | her speech |  |
+| 100-P6.2.v00.610.006 | PROVISIONAL move 9 11 | Used | it doesn't stop with her |  |
+| 100-P6.2.v00.610.007 | PROVISIONAL move 10 3 | Used | the candidate they mourn |  |

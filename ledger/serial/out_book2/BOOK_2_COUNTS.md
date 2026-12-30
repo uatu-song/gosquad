@@ -1,9 +1,9 @@
 # Book 2 so far: beats and rulings, NOT finished pages
 
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
-- Beats ratified PROVISIONALLY: 36: move 8 (chapter not set) = 8, move 9 (chapter not set) = 16, move 10 (chapter not set) = 5, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
+- Beats ratified PROVISIONALLY: 37: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 5, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 490 in force (307 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 492 in force (309 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -14,8 +14,8 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 100-1 | Firas Bacchus | 5 | 20 | 6 |  |
-| 100-2 | Ruth Carter | 5 | 47 | 20 |  |
+| 100-1 | Firas Bacchus | 5 | 21 | 5 |  |
+| 100-2 | Ruth Carter | 5 | 49 | 21 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 30 | 113 | 5 |  |
@@ -26,7 +26,7 @@
 | 100-22 | Dr. Jericho |  | 30 | 4 |  |
 | 100-23 | Harding Kain | 1 | 34 | 2 |  |
 | 100-32 | Chief John Whitford | 1 | 8 | 3 |  |
-| 100-55 | Director Harriet Bourn | 19 | 20 | 6 |  |
+| 100-55 | Director Harriet Bourn | 19 | 22 | 7 |  |
 | 100-66 | Dr. Ryu Matsuda | 13 | 28 | 5 |  |
 | 100-76 | The Secretary of Defense | 1 | 8 |  |  |
 | 100-P1 | Korede Owolowo | 13 | 34 |  |  |
@@ -34,7 +34,7 @@
 | 100-P3 | Isaiah Bennett | 6 | 8 |  |  |
 | 100-P4 | The riot cop kicked half a block | 1 |  |  |  |
 | 100-P5 | The person awake at the window | 2 |  |  |  |
-| 100-P6 | Geneva Windrow | 23 | 57 | 4 |  |
+| 100-P6 | Geneva Windrow | 23 | 60 | 7 |  |
 | 100-P7 | The shooter, no face shown | 1 | 8 |  |  |
 | 100-P8 | Officer Webb | 1 | 5 |  |  |
 | 100-P9 | Diana (Ahdia Prime) |  | 20 |  |  |
@@ -73,6 +73,7 @@
 | 190-P7 | The medics in the hall | 1 |  |  |  |
 | 190-P8 | The regulars at Leah's counter |  |  | 2 |  |
 | 190-P9 | The two cops who order from Leah every morning |  |  | 2 |  |
+| 190-P10 | The people of Caledonia crying over Geneva's death |  | 1 | 1 |  |
 
 ## 195 Beings that are not people
 
@@ -123,6 +124,7 @@
 | 250-P1 | The TV over Leah's counter |  |  | 2 |  |
 | 250-P2 | The station lobby TV |  |  | 1 |  |
 | 250-P3 | The wall of screens at CADENS |  |  | 1 |  |
+| 250-P5 | The news broadcast playing in Firas's office |  | 1 | 2 |  |
 
 ## 260 Tech: other devices
 
@@ -197,7 +199,7 @@
 | 350-95 | The Academy mirrors |  |  | 1 |  |
 | 350-116 | The Academy whiteboard |  |  | 1 |  |
 | 350-132 | The podium and flags at Kain's press conference |  |  | 1 |  |
-| 350-134 | The dagger on Firas's filing cabinet |  | 2 | 3 |  |
+| 350-134 | The dagger on Firas's filing cabinet |  | 2 | 2 |  |
 | 350-P1 | The shape with too many sides | 1 |  |  |  |
 | 350-P2 | Ryu's lunch bag and ice pack | 2 |  | 1 |  |
 | 350-P3 | Leah's bail money in singles | 1 |  |  |  |
@@ -219,7 +221,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 410-1 | Caledonia | 4 | 5 | 2 |  |
+| 410-1 | Caledonia | 4 | 5 | 3 |  |
 | 410-26 | The Bean Post | 1 |  | 4 |  |
 | 410-27 | The community center, Old Caledonia |  | 1 | 1 |  |
 | 410-P1 | The march route, worst-off blocks to gentrified | 1 |  |  |  |
@@ -247,8 +249,8 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 430-1 | The parkour school (the Academy) |  | 8 | 4 |  |
-| 430-2 | Firas's office at the Academy |  |  | 4 |  |
+| 430-1 | The parkour school (the Academy) |  | 9 | 4 |  |
+| 430-2 | Firas's office at the Academy |  |  | 7 |  |
 | 430-3 | The Academy climbing wall |  |  | 1 |  |
 | 430-5 | The room over the Academy office |  |  | 1 |  |
 
@@ -256,7 +258,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 440-2 | The CADENS facility as a whole | 1 |  | 4 |  |
+| 440-2 | The CADENS facility as a whole | 1 |  | 5 |  |
 | 440-5 | CADENS corridors |  |  | 1 |  |
 | 440-22 | Bourn's office |  |  | 1 |  |
 | 440-P1 | The MCC | 2 | 12 |  |  |
@@ -280,14 +282,14 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 510-1 | The Go Squad | 13 | 67 | 10 |  |
+| 510-1 | The Go Squad | 13 | 68 | 10 |  |
 
 ## 520 Organizations: police, military, government
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | 2 | 1 | 1 |  |
-| 520-5 | CADENS | 4 | 27 | 2 |  |
+| 520-5 | CADENS | 4 | 28 | 4 |  |
 | 520-7 | CIA |  | 1 |  |  |
 
 ## 530 Organizations: business, politics, crime
@@ -366,7 +368,7 @@
 | 710-P4 | The million views | 1 | 4 |  |  |
 | 710-P5 | Firas's line on fear | 1 | 3 |  |  |
 | 710-P6 | The tearing: Eidolon's origin | 10 | 6 |  |  |
-| 710-P7 | Geneva's assassination | 17 | 30 | 1 |  |
+| 710-P7 | Geneva's assassination | 17 | 31 | 5 |  |
 | 710-P8 | The convention and Geneva's speech | 12 | 9 |  |  |
 | 710-P9 | Suspicion falls on Tess |  | 4 | 5 |  |
 | 710-P10 | The policeman's ball |  | 9 |  |  |
@@ -377,7 +379,7 @@
 | 710-P15 | The election | 1 | 2 | 1 |  |
 | 710-P16 | Geneva and Bourn's friendship | 5 | 1 |  |  |
 | 710-P17 | Ahdia's sidelining | 2 | 1 | 3 |  |
-| 710-P18 | Ruth investigates inside CADENS |  | 1 | 10 |  |
+| 710-P18 | Ruth investigates inside CADENS |  | 1 | 11 |  |
 | 710-P19 | Ahdia and Ryu's crush | 6 | 2 |  |  |
 | 710-P20 | Kain's run for president |  | 2 | 1 |  |
 | 710-P21 | The squad's debate after the march | 12 | 16 | 1 |  |
@@ -403,7 +405,7 @@
 | 710-P41 | The Helminth |  | 2 |  |  |
 | 710-P42 | Bourn's agency hangs on the election | 1 |  |  |  |
 | 710-P43 | Ben is held as a witness |  |  | 3 |  |
-| 710-P44 | Ruth takes the chair |  | 1 | 5 |  |
+| 710-P44 | Ruth takes the chair |  | 1 | 4 |  |
 | 710-P45 | Caledonia PD takes over the convention hall case |  |  | 3 |  |
 | 710-P48 | The "ingenue of an illusionist troupe" line | 1 | 1 |  |  |
 | 710-P49 | Ruth jumps off the roof |  |  | 2 |  |
@@ -425,7 +427,7 @@
 | 720-27 | Kain has copies of himself |  | 9 |  |  |
 | 720-29 | Kain blames an impersonator | 1 |  |  |  |
 | 720-P1 | The hint that FAERIS drones were used | 2 | 1 | 2 |  |
-| 720-P2 | Who shot Geneva: the reader isn't told | 4 | 3 | 3 |  |
+| 720-P2 | Who shot Geneva: the reader isn't told | 4 | 3 | 4 |  |
 | 720-P3 | Ahdia hides how bad she is | 4 | 2 |  |  |
 | 720-P4 | Bourn has Ahdia looked after with CR-7, a badly kept secret | 1 | 1 |  |  |
 | 720-P5 | Ahdia secret campaign |  | 6 |  |  |
@@ -437,6 +439,7 @@
 | 720-P11 | Ahdia prime exists |  | 1 |  |  |
 | 720-P12 | Bellatrix is Naima |  | 1 |  |  |
 | 720-P13 | Jericho is the shooter |  | 1 |  |  |
+| 720-P14 | Who has access to CADENS tech and resources |  | 1 | 1 |  |
 
 ## 730 Story: lore and world history
 
@@ -468,15 +471,16 @@
 | 810-8 | Depression and isolation | 3 |  |  |  |
 | 810-9 | Surveillance and being watched | 3 |  |  |  |
 | 810-10 | Power and what it costs the body | 10 |  | 3 |  |
-| 810-11 | Grief and how to carry it | 5 | 4 | 4 |  |
+| 810-11 | Grief and how to carry it | 5 | 4 | 5 |  |
 | 810-12 | Worthy vs useful | 2 |  |  |  |
 | 810-13 | Team and chosen family |  |  | 3 |  |
 | 810-15 | Impunity of the powerful | 1 |  | 2 |  |
 | 810-16 | What if |  | 1 |  |  |
 | 810-17 | Both/and | 1 |  |  |  |
-| 810-19 | Power without oversight | 2 |  |  |  |
+| 810-18 | Choosing what to do with power |  |  | 1 |  |
+| 810-19 | Power without oversight | 2 |  | 1 |  |
 | 810-P1 | Fear response: fight, flight or freeze as fuel | 11 | 4 | 3 |  |
-| 810-P2 | What makes for good leadership |  | 6 | 3 |  |
+| 810-P2 | What makes for good leadership |  | 6 | 2 |  |
 
 ## 820 Craft: humor
 
@@ -510,9 +514,9 @@
 | 830-14 | Dramatic irony (the reader knows more than a character) | 12 |  | 6 |  |
 | 830-15 | Foreshadowing | 12 |  | 7 |  |
 | 830-16 | Understatement | 1 |  |  |  |
-| 830-18 | Cliffhanger or closing hook | 11 |  | 4 |  |
+| 830-18 | Cliffhanger or closing hook | 11 |  | 3 |  |
 | 830-19 | Flashback or playback | 3 |  |  |  |
-| 830-20 | Symbol | 17 |  | 7 |  |
+| 830-20 | Symbol | 17 |  | 6 |  |
 
 ## 840 Craft: point of view
 
@@ -597,7 +601,7 @@
 | 920-P44 | Event: Geneva is shot, the first time; undone by the rewind | 2 |  | 1 |  |
 | 920-P45 | Event: Ahdia turns the hall back and has nothing left | 1 |  | 2 |  |
 | 920-P46 | Event: She runs for the stage; Ben turns to the noise | 1 |  |  |  |
-| 920-P47 | Event: Geneva is shot, and this time it holds | 1 |  | 6 |  |
+| 920-P47 | Event: Geneva is shot, and this time it holds | 1 |  | 8 |  |
 | 920-P48 | Event: The stampede; Ben calls a sniper; the rig is empty | 1 |  | 2 |  |
 | 920-P49 | Event: The shooter's view goes out; nobody climbs down | 1 |  |  |  |
 | 920-P50 | Event: Bourn on her knees, then she gives Ben the order | 1 |  |  |  |
@@ -607,18 +611,18 @@
 | 920-P54 | Event: A detective questions Ben and keeps him |  |  | 1 |  |
 | 920-P55 | Event: Victor gets Ben out; Kain announces his run on the lobby TV |  |  | 1 |  |
 | 920-P56 | Event: On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves |  |  | 1 |  |
-| 920-P57 | Event: In Firas's office Bourn asks Ruth to look for whoever did it |  |  | 1 |  |
+| 920-P57 | Event: In Firas's office Bourn asks Ruth for help and makes her case |  |  | 1 |  |
 | 920-P58 | Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window |  |  | 2 |  |
 | 920-P59 | Event: Jericho explains that only the drones could do it |  |  | 2 |  |
 | 920-P60 | Event: On a night roof run nobody will say it to Tess |  |  | 1 |  |
 | 920-P63 | Event: Ruth jumps off the roof; the others watch from the edge |  |  | 1 |  |
-| 920-P65 | Event: The squad trains on the move without the battle suits |  |  | 1 |  |
+| 920-P65 | Event: The squad trains on the move without the battle suits, over a city crying for Geneva |  |  | 1 |  |
 | 920-P66 | Event: Ruth has led the squad to the Academy, shuttered and dusty |  |  | 1 |  |
 | 920-P67 | Event: The squad trains inside the shuttered Academy |  |  | 1 |  |
 | 920-P68 | Event: The squad is inside the Academy among Firas's things |  |  | 1 |  |
 | 920-P69 | Event: Ruth's first day inside CADENS, knowing why |  |  | 1 |  |
 | 920-P70 | Event: Bourn comes to the Academy herself and waits, unseen by the squad |  |  | 1 |  |
-| 920-P71 | Event: The squad leaves the Academy; Ruth stays behind and goes into the office |  |  | 1 |  |
+| 920-P71 | Event: The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office |  |  | 1 |  |
 
 ## Rulings that name no one thing
 
