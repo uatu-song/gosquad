@@ -947,3 +947,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise).
 
 **Filed:** ARCS:CHR-LEAH; amends B-0407
+
+## 2026-12-30: Move 17: what the arrest is for (B-0409)
+
+**Joe, verbatim:** "Even cuttable, tbh, but it does show value of Ahdia failing her team"
+
+**Ruled:** Leah's arrest is even cuttable, but it earns its place by showing Ahdia failing her team (the promise, then the call that rings out).
+
+**Filed:** ARCS:CHR-AHDIA, ARCS:CHR-LEAH; amends B-0408
