@@ -163,3 +163,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room.
 
 **Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA, ARCS:CHR-TESS; amends B-0292
+
+## 2026-12-30: The debate scene: how it is written and outlined (B-0295)
+
+**Joe, verbatim:** "okay, written with care to drop characteristics of each member through their behaviors, not just their words. Write the beats, the dialogue can be written during prose writing, just keep it outlined like a Larry David Curb script"
+
+**Ruled:** The debate scene is written with care to drop characteristics of each member through their behaviors, not just their words. Beats are outlined like a Larry David Curb script (what happens and who takes which side, no dialogue lines); the dialogue itself is written during prose writing. Beats proposed in BEATS_FEAR_RESPONSE.md, not yet ratified.
+
+**Filed:** CHAPTERS:CH-2-03; amends B-0292
