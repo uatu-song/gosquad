@@ -108,6 +108,13 @@ Rulings B-0236 to B-0241. What is fixed:
 - Ryu is on the spectrum. The narrative never states it.
 - Ryu has a crush on Ahdia. She ignores her own mutual interest because of her anxieties about her new life.
 - "ingenue of an illusionist troupe" is used as a line of dialogue. Speaker to be settled in prose.
+- How Ahdia gets to the convention (Joe 2026-12-30, "Stupidly, maybe"; holding idea, his dialogue as typed). After the treatment:
+  - Ryu: "Um Ahdia, can you give me a lift back to HQ?"
+  - Ahdia: "No."
+  - Ryu: "Why not? That Faeris drone is CADENS property technically."
+  - Ahdia: "So are you, Ryu."
+  - Ryu: "Okay, so what, too far? What about the convention center. Overseer can take me home."
+  - So she teleports Ryu there and ends up staying to listen to Geneva's speech.
 - What the move means (Joe): "She puts her life at risk and nobody takes care of it, except Ryu who has to do it in secret."
 - Eidolon does not "show up" here. Torn already (the prologue), but not yet a weapon; deployed only after Geneva is shot (Joe, 2026-12-30).
 - Kain is not a presidential candidate yet. His run begins only after Geneva is assassinated (B-0245).

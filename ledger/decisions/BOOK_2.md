@@ -335,3 +335,13 @@ Ahdia answers, "I'm saying it out loud to see if it sounds less insane." A eyes 
 **Ruled:** Holding idea (Joe: 'maybe', 'Let's say'): move 3 is where the reason for the Go Squad to be at the convention goes in. Ben moonlights as security; he is not there as Go Squad, he is there as a bodyguard. Bourn got him the gig, which then transitions to Geneva and Bourn's interaction.
 
 **Filed:** ARCS:CHR-BEN, ARCS:CHR-GENEVA, REL:CHR-BEN+CHR-BOURN
+
+## 2026-12-30: How Ahdia gets to the convention (B-0316)
+
+**Joe, verbatim:** "Yeah, but now, how do we get Ahdia there. Stupidly, maybe, after administering the treatment, "Um Ahdia, can you give me a lift back to HQ?" "No." "Why not? That Faeris drone is CADENS property technically." "So are you, Ryu." "Okay, so what, too far? What about the convention center. Overseer can take me home."
+
+So she teleports Ryu there and ends up staying to listen to Geneva's speech."
+
+**Ruled:** Holding idea ('Stupidly, maybe'): after administering the treatment, Ryu asks Ahdia for a lift back to HQ; she says no; he argues the FAERIS drone is technically CADENS property ('So are you, Ryu'); he asks for the convention center instead, since Overseer can take him home. She teleports Ryu there and ends up staying to listen to Geneva's speech. Dialogue in Joe's wording, in the said field.
+
+**Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA, ARCS:CHR-RYU, REL:CHR-AHDIA+CHR-RYU
