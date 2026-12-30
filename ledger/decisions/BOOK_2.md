@@ -1486,3 +1486,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ruth's fear is losing people she loves; that is what Eidolon heightens. Firas's words to her in the flashback: to love him means to trust him, not just that he won't hurt her, but that he's the strongest person she'll ever know. That same reassurance eventually gets applied to her teammates.
 
 **Filed:** ARCS:CHR-RUTH, REL:CHR-RUTH+CHR-FIRAS, ARCS:CHR-EIDOLON; amends B-0485
+
+## 2026-12-30: Ruth's turn: together they are unbeatable (B-0487)
+
+**Joe, verbatim:** "Not that they're individually the strongest, but the realization that together, they're unbeatable."
+
+**Ruled:** When Firas's reassurance is applied to her teammates, it is not that they are individually the strongest, but the realization that together they are unbeatable.
+
+**Filed:** ARCS:CHR-RUTH; amends B-0486
