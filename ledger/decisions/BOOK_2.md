@@ -1318,3 +1318,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Leah's fear flashback sits before her Your mom joke.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0454
+
+## 2026-12-30: Move 19: something involving Tess's FAERIS drone (B-0457)
+
+**Joe, verbatim:** "I think what needs to happen is something involving her FAERIS drone. That's actually relationship, not just a tool she has constantly trailing her. This is to set up and hint at the AI sentience plotline in later books. Maybe she uses her FAERIS to infiltrate and spy on Kain who is a meeting with her father or she taps into a server that has CCTV footage of them talking. The scene needs her to abandon Ruth or leave Ruth unprotected, right? Well, first, how is she even doing that to begin with? That needs light setup."
+
+**Ruled:** Move 19 should involve Tess's FAERIS drone, which is a relationship and not just a tool constantly trailing her; this sets up and hints at the AI sentience plotline of later books. Offered as maybes: she uses her FAERIS to infiltrate and spy on Kain in a meeting with her father, or she taps a server holding CCTV footage of them talking. The scene needs her to abandon Ruth or leave Ruth unprotected, and how she is protecting Ruth in the first place needs light setup.
+
+**Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-19
