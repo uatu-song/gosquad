@@ -235,3 +235,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** The Book 1 recap joke in the debate (Kain, the black hole) needs punching up; lean heavily into the meta. Options offered by Claude, none chosen yet.
 
 **Filed:** CHAPTERS:CH-2-03; amends B-0297
+
+## 2026-12-30: Ben's point is not about this march; days of protest watch (B-0304)
+
+**Joe, verbatim:** "That particular protest didn't get a chance to riot--they were kettled in almost immediately. Ben's point isn't about that particular protest. It should just suggest they've been doing this protest watch for days and he's tired of it."
+
+**Ruled:** The chapter 1 protest did not get a chance to riot: it was kettled in almost immediately. Ben's point is not about that particular protest. It should suggest the squad has been doing this protest watch for days and he is tired of it.
+
+**Filed:** CHAPTERS:CH-2-03, CHAPTERS:CH-2-01, ARCS:CHR-BEN; amends B-0302
