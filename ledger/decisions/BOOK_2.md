@@ -295,3 +295,11 @@ Ahdia answers, "I'm saying it out loud to see if it sounds less insane." A eyes 
 **Ruled:** The tearing happens before the book's events (it is the prologue). It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. This replaces the working reading that the tearing itself happens after Geneva's death; the rest of that ruling (Geneva was Bellatrix's avatar; she then backs Kain) stands.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX; amends B-0244
+
+## 2026-12-30: The tearing: prologue and the ten shots after the shooting (B-0311)
+
+**Joe, verbatim:** "I think we can use the 10 shot eidolon thing right after she gets shot, right? / sure. I'm sure we can massage it into place properly when we get there. So, how many moves have we covered"
+
+**Ruled:** Both stand: the brief poetic prologue (under a page), and the ten-shot tearing chapter used right after Geneva is shot, as the full telling (shots 1-8 what already happened, 9-10 the deployment). To be massaged into place when the book gets there. This reverses 'replace' from B-0309.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX; replaces B-0309

@@ -96,9 +96,9 @@ Rulings B-0236 to B-0241. What is fixed:
 - Eidolon does not "show up" here. Torn already (the prologue), but not yet a weapon; deployed only after Geneva is shot (Joe, 2026-12-30).
 - Kain is not a presidential candidate yet. His run begins only after Geneva is assassinated (B-0245).
 
-## Prologue: the tearing (Eidolon's origin) — Joe 2026-12-30: a brief prologue, less than a page, poetic more than descriptive; it REPLACES the full chapter after the shooting ("I think replace. I think it could also streamline things.")
+## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
-The ten shots below were ratified as a full chapter earlier the same night; as a prologue under a page they are the material to draw from, not a shot list to cover. Listed here in the file where they were written; in the book the prologue comes before chapter 1.
+The prologue is brief and oblique and comes before chapter 1. The ten shots below are used right after Geneva is shot, as the full telling. Reading offered by Claude and accepted with "sure": shots 1 to 8 are what already happened; shots 9 and 10 (it feeds; the window, the lock) are the deployment, in the present. To be massaged into place when the book gets there.
 
 Timing (Joe, 2026-12-30): the tearing has already happened when the book opens. It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. (This replaces the earlier working reading that the tearing itself comes after the shooting.)
 
