@@ -1734,3 +1734,11 @@ Claude had written the palm closing as something Korede and the reader watch.
 **Joe, verbatim:** "No one can see that they close their palm. That's not something that anyone is going to clock. They just look like they have powers."
 
 **Coded:** BOOKS B-0228.
+
+## 2026-12-29 (evening): Super strength is not part of the squad's act
+
+Claude's chapter 2 shot 6 had a hand closing on a rifle barrel and folding it, taken from Book 1 ch16 line 67 (rewrite pilot text).
+
+**Joe, verbatim:** "Super strength isn't part of their act. At least not a hand closing on a barrel"
+
+**Coded:** BOOKS B-0229. Told to Joe: the Book 1 ch16 page as it stands has that barrel fold and a six-hundred-pound machine torn off its bolts (16:65-67); not changed, his call.
