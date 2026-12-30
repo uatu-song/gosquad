@@ -266,7 +266,7 @@ Checked first: what is ruled about Jericho (hired by Bourn after Book 1 as the c
 4. In her ear, Tess has heard all of it. Ruth does not buy it for a second, and it shows (reworked on Joe's word 2026-12-30: nobody on the team thinks Tess is the shooter; that is Bourn's suspicion, which the reader may share).
 5. He walks her to the door himself and hopes Ms. Bacchus is resting. He means it. He holds the door.
 6. ROOFTOPS, NIGHT, the squad out on a training run in the old suits, strung out in a line. Ruth tells them over the communicators what the expert said, between landings. Nobody buys it (Joe 2026-12-30). They do not treat Tess any differently: the same gaps taken beside her, the same ribbing, the line does not change shape. The suspicion is Bourn's, and maybe the reader's. It is not the team's.
-7. (Cut on Joe's word 2026-12-30: Tess's "Say it." and the four roofs. The team never suspects her, so there is nothing for her to dare them to say.) Holding place, not set: how the run ends. Below them, through a lit window, the chief's press conference replays to an empty couch.
+7. (Cut on Joe's word 2026-12-30: Tess's "Say it." and the four roofs. The team never suspects her, so there is nothing for her to dare them to say.) The run has no ending, on purpose (Joe 2026-12-30): left open, it feels like they are continuing on. Below them, through a lit window, the chief's press conference replays to an empty couch.
 
 ### Move 12: Kain escalates and nobody knows why — PROPOSED, laid out by Claude 2026-12-30, not ratified
 
@@ -292,6 +292,17 @@ Rests on (ruled): Leah investigates the assassination and helps uncover Kain's i
 4. They put it together fast, out loud, still moving: the chief cleared his own people off the hall, the chief took the hall back the morning after, the chief is on first names with Kain. Victor: "He didn't need a way into the room. It was his room." Nobody has an answer to the sealed room and nobody asks for one.
 5. Tess does not celebrate. It is her father they are happy about. She finishes the coffee, crushes the cup, and runs the line again, harder than anyone.
 6. STREET LEVEL, the same hour. Leta with a bullhorn and half the crowd she had last week. People cross the road to avoid the march. A woman pulls her child off the kerb as it passes. Every dog on the block is barking.
+
+### Move 14: Ben follows the money — PROPOSED, laid out by Claude 2026-12-30, not ratified
+
+Rests on (ruled): Ben's part of the investigation is following the money, through his own connections and methods; at move 16 his evidence lands and Kain turns it into "conspiracy theory" (B-0199); 13 to 16 the squad is confident too early. Why he does it (Claude's): he is the one who called Leah's lead a man complaining about overtime, and he goes to settle it with paper, either way. Everything below is Claude's.
+
+1. A BOXING GYM. Ben holding pads for an old army friend who now dispatches for a private security outfit. Between combinations Ben asks who covered the hall when the police shift got pulled. The friend, hitting: "We did. Two days' notice. Double time." Ben: "Who pays double?" The friend: "You want to know who signs the cheques, get on the payroll." He means it as a job offer.
+2. Ben takes it. A KAIN EVENT, the outer ring. Ben in the outfit's jacket, walking a perimeter with the same men who chased the squad across the roofs in move 12. One of them is still annoyed about it: masks, on the cornices, quick. Ben: "Catch any?" "Not yet." Ben keeps walking his post.
+3. THE DEPOT, payday. A line of large men at a window. Behind the glass, a job board in marker: dates down one side, clients down the other. Ben reads it while the line shuffles him forward. The convention hall is on it, booked two days before the speech. The client is Kain's foundation. The same name is on the cheque the clerk slides him.
+4. He walks home in the jacket. Past a Windrow shrine, candles, people. A woman sees the name on his back and spits at his feet. He takes it, and keeps walking, and does not take the jacket off.
+5. PENTHOUSE ROOF, the squad mid-drill. He lands, peels the jacket off and drops it on the deck with the cheque on top. "Booked two days before. Paid by Kain." Leah does not say I told you so. She hands him a coffee. Now they have a cop's mouth and a cheque, and they are sure.
+6. Tess picks the jacket up, reads the back, and folds it. Her father pulled the police off; Kain paid for what replaced them. She puts it down neatly, which is worse than throwing it.
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
