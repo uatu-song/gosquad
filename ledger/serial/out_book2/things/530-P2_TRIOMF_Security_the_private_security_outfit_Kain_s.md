@@ -15,11 +15,12 @@ Beats and rulings, not finished pages.
 | 530-P2.2.b00.610.007 | move 18 2 | Used | he is its man |  |
 | 530-P2.2.b00.610.008 | move 18 8 | Used | will assist, on every corner by evening |  |
 
-## Rulings (1)
+## Rulings (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 530-P2.2.r00.900.001 | B-0450 | Ruled | The private security outfit in Book 2 (paid by Kain's foundation; Ben takes a job with it at move 14; Claude's 'jackets') is named TRIOMF Security. | Ben Bukowski, Harding Kain, TRIOMF, Kain's foundation, TRIOMF and what Kain runs through it, everything |
+| 530-P2.2.r00.900.002 | B-0451, series | Ruled | TRIOMF is the name of the diamond mining company as well as the private security firm. | TRIOMF, TRIOMF and what Kain runs through it, everything |
 
 ## PROPOSED beats, not ratified, not in any total (3)
 

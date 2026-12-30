@@ -33,7 +33,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 1 | 1 | 4 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 2 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 4 |  | 3 |
 | 180-5 | Regular police officers | 1 |  |  |
 | 180-13 | Kain's copies | 4 |  |  |
 

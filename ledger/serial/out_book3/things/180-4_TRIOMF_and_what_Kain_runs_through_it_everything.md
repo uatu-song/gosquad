@@ -11,4 +11,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 180-4.3.r00.900.003 | AR-0805 | Ruled | Reveals she tried to take Kain and he melted: a clone, one of countless decoys. | Kain's copies |
 | 180-4.3.r00.900.004 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Kain's copies |
 
-2 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+3 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

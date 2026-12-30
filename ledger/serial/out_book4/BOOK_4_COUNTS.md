@@ -21,7 +21,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-4 | TRIOMF and what Kain runs through it, everything |  | 1 | 2 |
+| 180-4 | TRIOMF and what Kain runs through it, everything |  | 1 | 3 |
 | 180-12 | Cosmic beings | 1 |  |  |
 
 ## 195 Beings that are not people
@@ -52,7 +52,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 530-2 | TRIOMF |  | 2 | 3 |
+| 530-2 | TRIOMF |  | 2 | 4 |
 
 ## 920 Time: events, in story order
 

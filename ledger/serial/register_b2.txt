@@ -188,7 +188,7 @@ policetape|360|The police tape around the convention hall||
 armyfriend|100|Ben's old army friend who dispatches guards||
 clerk|100|The depot clerk behind the glass||
 spitwoman|100|The woman who spits at Ben's feet||
-secoutfit|530|TRIOMF Security, the private security outfit Kain's foundation hires||TRIOMF Security/private security outfit
+secoutfit|530|TRIOMF Security, the private security outfit Kain's foundation hires||TRIOMF Security/private security outfit/private security firm
 benmoney|710|Ben follows the money||follows the money/following the money/follow the money
 boxgym|410|The boxing gym||
 kainevent|410|Kain's event, the outer ring||
