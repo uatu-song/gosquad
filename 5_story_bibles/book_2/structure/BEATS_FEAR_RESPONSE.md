@@ -304,6 +304,10 @@ Rests on (ruled): Ben's part of the investigation is following the money, throug
 5. PENTHOUSE ROOF, the squad mid-drill. He lands, peels the jacket off and drops it on the deck with the cheque on top. "Booked two days before. Paid by Kain." Leah does not say I told you so. She hands him a coffee. Now they have a cop's mouth and a cheque, and they are sure.
 6. Tess picks the jacket up, reads the back, and folds it. Her father pulled the police off; Kain paid for what replaced them. She puts it down neatly, which is worse than throwing it.
 
+### Before the ball: dinner at Tess's — NOT LAID OUT; Joe's scene, 2026-12-30 (B-0382)
+
+Joe: "Tess goes home--Leta joins her eventually. That scene can be conflated with Korede coming over for dinner--they discuss". This is the scene ruled on 2026-12-29 at move 20 ("after she, Leta, Korede discuss it, they view it as a chance to do some reconnaissance so she scrambles to accept the invite without seeming suspicious"), now needed before the ball at move 15. Holding place (Claude's): it sits here, after move 14 and before the ball. Not set: where the chief's invitation and her brush-off (ruled at move 19) now go. No beats yet.
+
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
 The prologue is brief and oblique and comes before chapter 1. The ten shots below are used right after Geneva is shot, as the full telling. Reading offered by Claude and accepted with "sure": shots 1 to 8 are what already happened; shots 9 and 10 (it feeds; the window, the lock) are the deployment, in the present. To be massaged into place when the book gets there.

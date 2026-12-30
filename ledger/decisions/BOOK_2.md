@@ -737,3 +737,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The night roof run at the end of move 11 does not need an ending. Leaving it open feels like the squad is continuing on. (Said in the reader thread; relayed by the coordinator.)
 
 **Filed:** book-level
+
+## 2026-12-30: Before the ball: Tess goes home, Leta joins, Korede comes to dinner (B-0382)
+
+**Joe, verbatim:** "Tess goes home--Leta joins her eventually. That scene can be conflated with Korede coming over for dinner--they discuss"
+
+**Ruled:** The scene where Tess is convinced to go to the ball: Tess goes home, Leta joins her eventually, and it can be conflated with Korede coming over for dinner; the three of them discuss it there. (Context: the ball is at move 15, while this discussion was recorded at move 20 and the invitation at 19; where the invitation now goes is not set.)
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA, ARCS:CHR-KOREDE; amends B-0204
