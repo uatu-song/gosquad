@@ -1704,3 +1704,11 @@ Claude laid out chapter 1 as eleven shots from Joe's rulings (B-0089 to B-0101, 
 **Joe, verbatim:** "Ratify. Move on to Ch 2."
 
 **Coded:** BOOKS B-0224.
+
+## 2026-12-29 (evening): Chapter 2: use the Book 1 powers; the repertoire has grown
+
+Claude's chapter 2 shots left each power unnamed.
+
+**Joe, verbatim:** "You need to read up on their powers established in book 1. They would have added moves to their repertoire since then now that they openly collaborate with ahdia"
+
+**Coded:** BOOKS B-0225. Read for it: Book 1 ch16 page (triggers, mechanism); other chapters from THREADS rows.
