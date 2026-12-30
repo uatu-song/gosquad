@@ -5,7 +5,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | Concept | Book 1 count |
 |---|---|
 | 100 On the page | 14 |
-| 110 Named | 153 |
+| 110 Named | 151 |
 | 200 Fact | 22 |
 | 210 Looks | 16 |
 | 220 Wears | 6 |
@@ -14,7 +14,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 300 Uses ability | 7 |
 | 330 Hand-to-hand move | 7 |
 | 400 Speaks | 111 |
-| 500 Relationship | 15 |
+| 500 Relationship | 14 |
 | 600 Acts | 98 |
 | 610 Used | 32 |
 | 620 Knows | 25 |
@@ -45,7 +45,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 
 ## 110 Named
 
-5:27, 5:28, 5:30, 5:31, 5:32, 7:43, 7:47, 7:48, 7:49, 7:68, 8:17, 9:8, 9:10, 9:12, 9:18, 9:46, 12:15, 13:27, 13:85, 13:97, 13:131, 13:133, 14a:15, 14b:187, 14b:189, 14b:217, 14b:225, 14b:229, 14b:235, 15:5, 17:3, 17:7, 17:9, 17:11, 17:13, 17:17, 17:27, 17:29, 17:41, 17:43, 17:57, 17:63, 17:67, 17:69, 17:73, 17:81, 17:83, 17:89, 17:93, 17:97, 17:99, 17:101, 17:103, 17:105, 17:109, 17:111, 17:115, 17:119, 17:125, 17:135, 17:139, 17:157, 17:163, 17:165, 17:169, 17:173, 17:175, 17:181, 17:197, 17:201, 17:225, 17:229, 17:245, 17:251, 17:301, 18:3, 18:7, 18:145, 19:163, 21:15, 21:27, 21:29, 21:43, 21:103, 21:147, 21:149, 21:153, 21:189, 21:207, 21:209, 21:225, 21:233, 21:237, 21:241, 21:245, 21:253, 21:255, 21:261, 21:279, 22:7, 22:57, 22:77, 22:171, 23:39, 23:41, 23:57, 23:63, 23:73, 23:79, 23:115, 23:145, 23:163, 23:201, 24:69, 24:95, 24:99, 24:163, 25:29, 25:93, 26:5, 26:9, 26:23, 26:33, 26:37, 26:49, 26:57, 26:71, 26:77, 26:81, 26:95, 26:97, 26:105, 26:113, 26:115, 26:187, 27:5, 27:25, 28:5, 28:13, 28:49, 28:63, 28:79, 28:97, 29:5, 30:153, 30:155, 30:159, 30:235, 30:269, 30:277, 30:293, 30:313, 30:451
+5:27, 5:28, 5:30, 5:31, 5:32, 7:43, 7:47, 7:48, 7:49, 7:68, 8:17, 9:8, 9:10, 9:12, 9:18, 9:46, 12:15, 13:27, 13:85, 13:97, 13:131, 13:133, 14a:15, 14b:213, 14b:221, 14b:225, 14b:231, 15:5, 17:3, 17:7, 17:9, 17:11, 17:13, 17:17, 17:27, 17:29, 17:41, 17:43, 17:57, 17:63, 17:67, 17:69, 17:73, 17:81, 17:83, 17:89, 17:93, 17:97, 17:99, 17:101, 17:103, 17:105, 17:109, 17:111, 17:115, 17:119, 17:125, 17:135, 17:139, 17:157, 17:163, 17:165, 17:169, 17:173, 17:175, 17:181, 17:197, 17:201, 17:225, 17:229, 17:245, 17:251, 17:301, 18:3, 18:7, 18:145, 19:163, 21:15, 21:27, 21:29, 21:43, 21:103, 21:147, 21:149, 21:153, 21:189, 21:207, 21:209, 21:225, 21:233, 21:237, 21:241, 21:245, 21:253, 21:255, 21:261, 21:279, 22:7, 22:57, 22:77, 22:171, 23:39, 23:41, 23:57, 23:63, 23:73, 23:79, 23:115, 23:145, 23:163, 23:201, 24:69, 24:95, 24:99, 24:163, 25:29, 25:93, 26:5, 26:9, 26:23, 26:33, 26:37, 26:49, 26:57, 26:71, 26:77, 26:81, 26:95, 26:97, 26:105, 26:113, 26:115, 26:187, 27:5, 27:25, 28:5, 28:13, 28:49, 28:63, 28:79, 28:97, 29:5, 30:153, 30:155, 30:159, 30:235, 30:269, 30:277, 30:293, 30:313, 30:451
 
 ## 200 Fact
 
@@ -54,7 +54,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.05.200.001 | 5:28 | diamond billionaire |  |
 | 100-23.1.09.200.002 | 9:8 | billionaire businessman |  |
 | 100-23.1.09.200.003 | 9:12 | keeps a close eye on his businesses |  |
-| 100-23.1.14b.200.004 | 14b:217 | still active | Chief John Whitford |
+| 100-23.1.14b.200.004 | 14b:213 | still active | Chief John Whitford |
 | 100-23.1.17.200.005 | 17:5 | his companies bill the city |  |
 | 100-23.1.17.200.006 | 17:29 | thirty years mapping federal money |  |
 | 100-23.1.17.200.007 | 17:103 | has buried careers |  |
@@ -327,18 +327,17 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.05.500.001 | 5:30 | contempt | Ahdia Bacchus |
 | 100-23.1.09.500.002 | 9:12 |  | Carl Tucker |
 | 100-23.1.12.500.003 | 12:15 |  | Ruth Carter |
-| 100-23.1.14b.500.004 | 14b:187 | had it | The Hyper Seed |
-| 100-23.1.15.500.005 | 15:5 | in it together | Chief John Whitford |
-| 100-23.1.17.500.006 | 17:7 |  | Reed, Kain's aide |
-| 100-23.1.17.500.007 | 17:13 | appraises him like an asset | Chief John Whitford |
-| 100-23.1.17.500.008 | 17:69 | "Your ego is showing" | Chief John Whitford |
-| 100-23.1.17.500.009 | 17:73 |  | Chief John Whitford |
-| 100-23.1.17.500.010 | 17:99 | kept for having answers | Reed, Kain's aide |
-| 100-23.1.17.500.011 | 17:271 | offers partnership | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
-| 100-23.1.17.500.012 | 17:307 | deal made | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
-| 100-23.1.21.500.013 | 21:189 | keeps her hand too long | Leah Turner |
-| 100-23.1.30.500.014 | 30:449 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
-| 100-23.1.30.500.015 | 30:451 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
+| 100-23.1.15.500.004 | 15:5 | in it together | Chief John Whitford |
+| 100-23.1.17.500.005 | 17:7 |  | Reed, Kain's aide |
+| 100-23.1.17.500.006 | 17:13 | appraises him like an asset | Chief John Whitford |
+| 100-23.1.17.500.007 | 17:69 | "Your ego is showing" | Chief John Whitford |
+| 100-23.1.17.500.008 | 17:73 |  | Chief John Whitford |
+| 100-23.1.17.500.009 | 17:99 | kept for having answers | Reed, Kain's aide |
+| 100-23.1.17.500.010 | 17:271 | offers partnership | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
+| 100-23.1.17.500.011 | 17:307 | deal made | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
+| 100-23.1.21.500.012 | 21:189 | keeps her hand too long | Leah Turner |
+| 100-23.1.30.500.013 | 30:449 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
+| 100-23.1.30.500.014 | 30:451 |  | The Intermediary (the woman on Kain's phone; the woman in the white coat) |
 
 ## 600 Acts
 
@@ -455,8 +454,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.07.610.006 | 7:71 | fires | Kain's rocket launcher |
 | 100-23.1.13.610.007 | 13:27 |  | Surveillance and being watched |
 | 100-23.1.13.610.008 | 13:97 |  | Kain's rocket launcher |
-| 100-23.1.14b.610.009 | 14b:191 |  | Surveillance and being watched |
-| 100-23.1.14b.610.010 | 14b:225 | escalating | Chief John Whitford |
+| 100-23.1.14b.610.009 | 14b:187 |  | Surveillance and being watched |
+| 100-23.1.14b.610.010 | 14b:221 | escalating | Chief John Whitford |
 | 100-23.1.17.610.011 | 17:3 | fourteenth viewing | Kain's parking-structure footage |
 | 100-23.1.17.610.012 | 17:5 | lamb | Kain's dinner tray |
 | 100-23.1.17.610.013 | 17:9 |  | Kain's rings |

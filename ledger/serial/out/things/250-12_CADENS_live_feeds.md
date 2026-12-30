@@ -15,7 +15,7 @@ Tech: surveillance and communications.
 | 250-12.1.14b.610.003 | 14b:113 |  | The police ambush, shown |
 | 250-12.1.14b.610.004 | 14b:119 |  |  |
 | 250-12.1.14b.610.005 | 14b:167 |  |  |
-| 250-12.1.14b.610.006 | 14b:195 |  |  |
+| 250-12.1.14b.610.006 | 14b:191 |  |  |
 | 250-12.1.15.610.007 | 15:41 |  |  |
 | 250-12.1.15.610.008 | 15:179 | the footage her size was taken from |  |
 | 250-12.1.15.610.009 | 15:333 | the surveillance footage |  |

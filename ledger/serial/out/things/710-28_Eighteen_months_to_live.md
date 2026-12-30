@@ -13,7 +13,7 @@ Story: setups and payoffs. Named code in the ledgers: THR-AHDIA-DECLINE-AND-TREA
 
 ## 110 Named
 
-14b:201, 14b:203, 14b:225, 14b:235, 15:33, 15:127, 15:139, 15:267, 16:105, 19:141, 20:85, 20:253
+14b:197, 14b:199, 14b:221, 14b:231, 15:33, 15:127, 15:139, 15:267, 16:105, 19:141, 20:85, 20:253
 
 ## 230 Body
 
@@ -25,8 +25,8 @@ Story: setups and payoffs. Named code in the ledgers: THR-AHDIA-DECLINE-AND-TREA
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-28.1.14b.610.001 | 14b:225 |  |  |
-| 710-28.1.14b.610.002 | 14b:235 |  |  |
+| 710-28.1.14b.610.001 | 14b:221 |  |  |
+| 710-28.1.14b.610.002 | 14b:231 |  |  |
 | 710-28.1.15.610.003 | 15:33 |  |  |
 | 710-28.1.15.610.004 | 15:127 |  |  |
 | 710-28.1.15.610.005 | 15:139 |  |  |
@@ -41,15 +41,15 @@ Story: setups and payoffs. Named code in the ledgers: THR-AHDIA-DECLINE-AND-TREA
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-28.1.14b.620.001 | 14b:203 |  | Ahdia Bacchus |
+| 710-28.1.14b.620.001 | 14b:199 |  | Ahdia Bacchus |
 | 710-28.1.19.620.002 | 19:141 |  | Ruth Carter |
 
 ## 630 Setup
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-28.1.14b.630.001 | 14b:201 |  |  |
-| 710-28.1.14b.630.002 | 14b:205 | maybe a way to restore it |  |
+| 710-28.1.14b.630.001 | 14b:197 |  |  |
+| 710-28.1.14b.630.002 | 14b:201 | maybe a way to restore it |  |
 
 ## 640 Payoff
 

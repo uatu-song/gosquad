@@ -10,7 +10,7 @@ Story: lore and world history. Named code in the ledgers: THR-TEMPORALIST-LINEAG
 
 ## 110 Named
 
-13:123, 13:125, 13:139, 13:239, 14b:101, 14b:205, 14b:235, 15:59, 15:131, 15:165, 15:287, 20:113, 23:107
+13:123, 13:125, 13:139, 13:239, 14b:101, 14b:201, 14b:231, 15:59, 15:131, 15:165, 15:287, 20:113, 23:107
 
 ## 200 Fact
 
@@ -27,5 +27,5 @@ Story: lore and world history. Named code in the ledgers: THR-TEMPORALIST-LINEAG
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 730-4.1.14b.610.001 | 14b:205 |  |  |
+| 730-4.1.14b.610.001 | 14b:201 |  |  |
 | 730-4.1.23.610.002 | 23:107 |  |  |

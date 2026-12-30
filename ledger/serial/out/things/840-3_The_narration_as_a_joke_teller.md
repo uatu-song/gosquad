@@ -238,7 +238,7 @@ Craft: point of view.
 | 840-3.1.14b.860.226 | 14b:89 | effort still had to go somewhere | Deadpan and dry wit, Ahdia Bacchus |
 | 840-3.1.14b.860.227 | 14b:107 | to have feelings about later | Self-deprecating, Ahdia Bacchus |
 | 840-3.1.14b.860.228 | 14b:123 | for effect or for math | Comic irony, Ahdia Bacchus |
-| 840-3.1.14b.860.229 | 14b:241 | some future footage session | Self-deprecating, Ahdia Bacchus |
+| 840-3.1.14b.860.229 | 14b:237 | some future footage session | Self-deprecating, Ahdia Bacchus |
 | 840-3.1.15.860.230 | 15:7 | tone of a form letter | Satire (police, media, politics, bureaucracy), Ahdia Bacchus |
 | 840-3.1.15.860.231 | 15:41 | every label an acronym | Satire (police, media, politics, bureaucracy), Ahdia Bacchus |
 | 840-3.1.15.860.232 | 15:49 | interchangeable and in a drawer | Deadpan and dry wit, Ahdia Bacchus |

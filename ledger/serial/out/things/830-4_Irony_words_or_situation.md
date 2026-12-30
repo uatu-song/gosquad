@@ -157,11 +157,11 @@ Craft: literary devices.
 | 830-4.1.14b.650.145 | 14b:107 | a compliment shaped like a lab result |  |
 | 830-4.1.14b.650.146 | 14b:131 | I wanted them to think they could do this without me |  |
 | 830-4.1.14b.650.147 | 14b:169 | hid behind a foam obstacle to stick your tongue out |  |
-| 830-4.1.14b.650.148 | 14b:193 | Lucky me |  |
-| 830-4.1.14b.650.149 | 14b:209 | Trust the shadow government |  |
-| 830-4.1.14b.650.150 | 14b:211 | killed yourself helping people |  |
-| 830-4.1.14b.650.151 | 14b:219 | No pressure |  |
-| 830-4.1.14b.650.152 | 14b:241 | presumably for some future footage session |  |
+| 830-4.1.14b.650.148 | 14b:189 | Lucky me |  |
+| 830-4.1.14b.650.149 | 14b:205 | Trust the shadow government |  |
+| 830-4.1.14b.650.150 | 14b:207 | killed yourself helping people |  |
+| 830-4.1.14b.650.151 | 14b:215 | No pressure |  |
+| 830-4.1.14b.650.152 | 14b:237 | presumably for some future footage session |  |
 | 830-4.1.15.650.153 | 15:7 | sociopolitical climate |  |
 | 830-4.1.15.650.154 | 15:15 | continue street-level operations against corrupt municipal authorities |  |
 | 830-4.1.15.650.155 | 15:27 | had agreed because hope was a stabilizing asset |  |

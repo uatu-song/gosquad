@@ -76,7 +76,7 @@ Craft: humor.
 | 820-12.1.14b.650.064 | 14b:89 | effort still had to go somewhere | The narration, as a joke teller |
 | 820-12.1.14b.650.065 | 14b:141 | do it again | Director Harriet Bourn |
 | 820-12.1.14b.650.066 | 14b:169 | stick your tongue out at your brother | Director Harriet Bourn |
-| 820-12.1.14b.650.067 | 14b:221 | Exactly the right amount of pressure | Director Harriet Bourn |
+| 820-12.1.14b.650.067 | 14b:217 | Exactly the right amount of pressure | Director Harriet Bourn |
 | 820-12.1.15.650.068 | 15:15 | a handful of parkour vigilantes | Director Harriet Bourn |
 | 820-12.1.15.650.069 | 15:49 | interchangeable and in a drawer | The narration, as a joke teller |
 | 820-12.1.15.650.070 | 15:55 | loudly arguing both sides | The narration, as a joke teller |

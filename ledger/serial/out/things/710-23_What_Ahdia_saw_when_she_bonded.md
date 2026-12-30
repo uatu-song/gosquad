@@ -11,7 +11,7 @@ Story: setups and payoffs. Named code in the ledgers: SEC-WHAT-AHDIA-EXPERIENCED
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-23.1.14b.610.001 | 14b:191 |  |  |
+| 710-23.1.14b.610.001 | 14b:187 |  |  |
 
 ## 630 Setup
 

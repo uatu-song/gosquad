@@ -48,10 +48,10 @@ Craft: humor.
 | 820-15.1.14a.650.036 | 14a:45 | You said better coffee | Ahdia Bacchus |
 | 820-15.1.14a.650.037 | 14a:97 | Silver linings | The narration, as a joke teller |
 | 820-15.1.14a.650.038 | 14a:123 | What could possibly go wrong | The narration, as a joke teller |
-| 820-15.1.14b.650.039 | 14b:193 | Lucky me | Ahdia Bacchus |
-| 820-15.1.14b.650.040 | 14b:209 | Trust the shadow government | Ahdia Bacchus |
-| 820-15.1.14b.650.041 | 14b:219 | No pressure | Ahdia Bacchus |
-| 820-15.1.14b.650.042 | 14b:229 | whatever family drama | Director Harriet Bourn |
+| 820-15.1.14b.650.039 | 14b:189 | Lucky me | Ahdia Bacchus |
+| 820-15.1.14b.650.040 | 14b:205 | Trust the shadow government | Ahdia Bacchus |
+| 820-15.1.14b.650.041 | 14b:215 | No pressure | Ahdia Bacchus |
+| 820-15.1.14b.650.042 | 14b:225 | whatever family drama | Director Harriet Bourn |
 | 820-15.1.15.650.043 | 15:163 | superhero aesthetic, huh | Ahdia Bacchus |
 | 820-15.1.18.650.044 | 18:33 | Firas is going to love this | Ruth Carter |
 | 820-15.1.20.650.045 | 20:97 | Good luck with that | Dr. Ryu Matsuda |

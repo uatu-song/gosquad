@@ -205,11 +205,11 @@ Craft: literary devices.
 | 830-6.1.14b.650.193 | 14b:155 | the power wasn’t free |  |
 | 830-6.1.14b.650.194 | 14b:177 | The words needed a running start |  |
 | 830-6.1.14b.650.195 | 14b:179 | seemed to weigh each word before spending it |  |
-| 830-6.1.14b.650.196 | 14b:191 | collected it before it could cool |  |
-| 830-6.1.14b.650.197 | 14b:195 | every other way a planet can go wrong |  |
-| 830-6.1.14b.650.198 | 14b:195 | the well of the facility |  |
-| 830-6.1.14b.650.199 | 14b:199 | enough mass that the room felt it |  |
-| 830-6.1.14b.650.200 | 14b:237 | Alone was not a threat you could aim at her |  |
+| 830-6.1.14b.650.196 | 14b:187 | collected it before it could cool |  |
+| 830-6.1.14b.650.197 | 14b:191 | every other way a planet can go wrong |  |
+| 830-6.1.14b.650.198 | 14b:191 | the well of the facility |  |
+| 830-6.1.14b.650.199 | 14b:195 | enough mass that the room felt it |  |
+| 830-6.1.14b.650.200 | 14b:233 | Alone was not a threat you could aim at her |  |
 | 830-6.1.15.650.201 | 15:3 | That bought her two seconds |  |
 | 830-6.1.15.650.202 | 15:5 | in bed with all of it |  |
 | 830-6.1.15.650.203 | 15:27 | hope was a stabilizing asset |  |

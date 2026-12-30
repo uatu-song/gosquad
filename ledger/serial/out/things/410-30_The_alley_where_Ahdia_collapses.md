@@ -11,4 +11,4 @@ Places: city and public.
 | Code | Line | What | With |
 |---|---|---|---|
 | 410-30.1.14b.610.001 | 14b:137 |  |  |
-| 410-30.1.14b.610.002 | 14b:237 | remembered |  |
+| 410-30.1.14b.610.002 | 14b:233 | remembered |  |

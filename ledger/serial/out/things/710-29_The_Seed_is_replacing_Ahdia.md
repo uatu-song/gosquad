@@ -13,7 +13,7 @@ Story: setups and payoffs.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-29.1.14b.200.001 | 14b:201 | half her life force replaced |  |
+| 710-29.1.14b.200.001 | 14b:197 | half her life force replaced |  |
 | 710-29.1.15.200.002 | 15:123 | spreads with each use |  |
 | 710-29.1.15.200.003 | 15:127 | the tissue still functions, "It's still you." |  |
 | 710-29.1.20.200.004 | 20:31 | spreads each use |  |

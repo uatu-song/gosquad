@@ -34,7 +34,7 @@ Craft: literary devices.
 | 830-18.1.14a.650.022 | 14a:101 | He wasn’t breathing |  |
 | 830-18.1.14a.650.023 | 14a:127 | staring at the mug |  |
 | 830-18.1.14b.650.024 | 14b:75 | what the practice had been for |  |
-| 830-18.1.14b.650.025 | 14b:243 | But I have conditions |  |
+| 830-18.1.14b.650.025 | 14b:239 | But I have conditions |  |
 | 830-18.1.16.650.026 | 16:167 | The dread kept its seat |  |
 | 830-18.1.17.650.027 | 17:313 | that was an understatement |  |
 | 830-18.1.18.650.028 | 18:167 | The fist came back |  |

@@ -219,13 +219,13 @@ Time: the story clock. Named code in the ledgers: THR-TIMELINE-SINCE-THE-DOCKS.
 | 910-1.1.14b.700.207 | 14b:169 | two days ago |  |
 | 910-1.1.14b.700.208 | 14b:173 | decades of others' work |  |
 | 910-1.1.14b.700.209 | 14b:185 | Montana, years ago |  |
-| 910-1.1.14b.700.210 | 14b:191 | tracked Kain for months |  |
-| 910-1.1.14b.700.211 | 14b:201 | maybe eighteen months left |  |
-| 910-1.1.14b.700.212 | 14b:203 | eighteen months |  |
-| 910-1.1.14b.700.213 | 14b:205 | decades of study |  |
-| 910-1.1.14b.700.214 | 14b:225 | eighteen months |  |
-| 910-1.1.14b.700.215 | 14b:235 | eighteen months, give or take |  |
-| 910-1.1.14b.700.216 | 14b:237 | for years in the apartment |  |
+| 910-1.1.14b.700.210 | 14b:187 | tracked Kain for months |  |
+| 910-1.1.14b.700.211 | 14b:197 | maybe eighteen months left |  |
+| 910-1.1.14b.700.212 | 14b:199 | eighteen months |  |
+| 910-1.1.14b.700.213 | 14b:201 | decades of study |  |
+| 910-1.1.14b.700.214 | 14b:221 | eighteen months |  |
+| 910-1.1.14b.700.215 | 14b:231 | eighteen months, give or take |  |
+| 910-1.1.14b.700.216 | 14b:233 | for years in the apartment |  |
 | 910-1.1.15.700.217 | 15:3 | two seconds |  |
 | 910-1.1.15.700.218 | 15:33 | eighteen months |  |
 | 910-1.1.15.700.219 | 15:43 | less cataclysm activity since the 1960s |  |

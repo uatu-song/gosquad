@@ -21,4 +21,4 @@ Story: setups and payoffs. Named code in the ledgers: THR-KAIN-RISE-AND-PLANS, S
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-31.1.14b.630.001 | 14b:229 |  |  |
+| 710-31.1.14b.630.001 | 14b:225 |  |  |

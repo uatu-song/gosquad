@@ -56,7 +56,7 @@ Craft: humor.
 | 820-6.1.14b.650.044 | 14b:65 | a box of Thin Mints, no witnesses | The narration, as a joke teller |
 | 820-6.1.14b.650.045 | 14b:91 | it sure is a sweaty one | Ahdia Bacchus |
 | 820-6.1.14b.650.046 | 14b:107 | to have feelings about later | The narration, as a joke teller |
-| 820-6.1.14b.650.047 | 14b:241 | some future footage session | The narration, as a joke teller |
+| 820-6.1.14b.650.047 | 14b:237 | some future footage session | The narration, as a joke teller |
 | 820-6.1.15.650.048 | 15:63 | Also in general | Dr. Ryu Matsuda |
 | 820-6.1.15.650.049 | 15:65 | my baseline for most conversations | Ahdia Bacchus |
 | 820-6.1.15.650.050 | 15:67 | used to throw pillows at me | Dr. Ryu Matsuda |

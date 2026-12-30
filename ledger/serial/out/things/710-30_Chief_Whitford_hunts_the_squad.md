@@ -10,5 +10,5 @@ Story: setups and payoffs. Named code in the ledgers: THR-POLICE-VS-THE-GO-SQUAD
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-30.1.14b.630.001 | 14b:217 |  |  |
-| 710-30.1.14b.630.002 | 14b:229 | police against the enhanced |  |
+| 710-30.1.14b.630.001 | 14b:213 |  |  |
+| 710-30.1.14b.630.002 | 14b:225 | police against the enhanced |  |

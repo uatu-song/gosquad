@@ -21,7 +21,7 @@ Places: CADENS sites. Named code in the ledgers: LOC-CADENS-HQ.
 |---|---|---|---|
 | 440-1.1.14a.210.001 | 14a:35 | concrete polished to a mirror |  |
 | 440-1.1.14a.210.002 | 14a:41 | holographic displays, tactical gear beside lab coats |  |
-| 440-1.1.14b.210.003 | 14b:195 | levels descending, screens of disasters |  |
+| 440-1.1.14b.210.003 | 14b:191 | levels descending, screens of disasters |  |
 | 440-1.1.15.210.004 | 15:41 | railed walkway, acronym corridors |  |
 | 440-1.1.20.210.005 | 20:1 | a hundred-yard windowless corridor |  |
 | 440-1.1.30.210.006 | 30:1 | glass floor to ceiling, four hundred feet down |  |

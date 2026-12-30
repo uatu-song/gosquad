@@ -125,11 +125,11 @@ Craft: literary devices.
 | 830-8.1.14b.650.113 | 14b:167 | the quiet had intentions |  |
 | 830-8.1.14b.650.114 | 14b:175 | the one question that outranked the rest |  |
 | 830-8.1.14b.650.115 | 14b:177 | The words needed a running start |  |
-| 830-8.1.14b.650.116 | 14b:191 | The echo sat on the table |  |
-| 830-8.1.14b.650.117 | 14b:199 | building keeping itself alive |  |
-| 830-8.1.14b.650.118 | 14b:199 | the room felt it before she spoke |  |
-| 830-8.1.14b.650.119 | 14b:211 | the edge went out of her |  |
-| 830-8.1.14b.650.120 | 14b:217 | let the third one stand in line |  |
+| 830-8.1.14b.650.116 | 14b:187 | The echo sat on the table |  |
+| 830-8.1.14b.650.117 | 14b:195 | building keeping itself alive |  |
+| 830-8.1.14b.650.118 | 14b:195 | the room felt it before she spoke |  |
+| 830-8.1.14b.650.119 | 14b:207 | the edge went out of her |  |
+| 830-8.1.14b.650.120 | 14b:213 | let the third one stand in line |  |
 | 830-8.1.15.650.121 | 15:41 | in patient rotation |  |
 | 830-8.1.15.650.122 | 15:55 | equipment she couldn’t name crowded against |  |
 | 830-8.1.15.650.123 | 15:89 | pooled their ambitions |  |

@@ -34,7 +34,7 @@ Story: setups and payoffs. Named code in the ledgers: THR-BACCHUS-PARENTS, SEC-W
 | 710-4.1.14b.610.005 | 14b:177 |  |  |
 | 710-4.1.14b.610.006 | 14b:181 |  |  |
 | 710-4.1.14b.610.007 | 14b:183 |  |  |
-| 710-4.1.14b.610.008 | 14b:191 |  |  |
+| 710-4.1.14b.610.008 | 14b:187 |  |  |
 
 ## 630 Setup
 

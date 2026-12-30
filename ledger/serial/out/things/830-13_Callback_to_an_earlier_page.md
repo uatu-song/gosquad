@@ -53,7 +53,7 @@ Craft: literary devices.
 | 830-13.1.14b.650.041 | 14b:49 | neither one canceled the other |  |
 | 830-13.1.14b.650.042 | 14b:77 | one middle finger raised |  |
 | 830-13.1.14b.650.043 | 14b:143 | stuck her tongue out |  |
-| 830-13.1.14b.650.044 | 14b:237 | the alley and the sleeve |  |
+| 830-13.1.14b.650.044 | 14b:233 | the alley and the sleeve |  |
 | 830-13.1.15.650.045 | 15:71 | I’m your guy in the chair |  |
 | 830-13.1.15.650.046 | 15:85 | warning about the slides |  |
 | 830-13.1.15.650.047 | 15:157 | the trick with her own burning legs |  |
