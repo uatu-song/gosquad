@@ -1254,3 +1254,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag.
 
 **Filed:** CHAPTERS:CH-2-17, CHAPTERS:CH-2-18; amends B-0418
+
+## 2026-12-30: Move 17: the phone rings more than once (B-0447)
+
+**Joe, verbatim:** "the phone should get more than one right."
+
+**Ruled:** Ahdia's phone should ring more than once before the cops confiscate Leah's phone ("right" read as "ring"). Changes the single ring of the earlier ruling.
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-AHDIA; amends B-0431
