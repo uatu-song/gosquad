@@ -2055,3 +2055,4 @@
 920	P166	b_teleportshome		Event: Tess's FAERIS teleports her out of the garage before she wants to leave, worried about Ruth
 920	P167	b_dronedetects		Event: Tess and her FAERIS reach CADENS after Ruth is gone; it detects Eidolon, records it and takes Tess home
 920	P168	b_ruthalone		Event: Ryu leaves Ruth alone in the dark penthouse
+920	P169	r_onemarch		Event: The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency

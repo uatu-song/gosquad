@@ -706,11 +706,14 @@ S D:12 Nobody sees her go
 P* B-0176@later Part of Ahdia's growth is becoming personally involved
 N The late-night scene with Leah has two beats so far, and neither shows this.
 = marchtold|710|Leta tells Tess about the coming march
+J? B-0520 "Leta says hey hon, ready to go to the march? or something like that?"
+J B-0521 "It should just be one march."
 J? B-0496 "This march may need a SETUP, mentioned by Leta to Tess in one of their interactions"
 J? B-0495 "Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta"
 S*? B-0496 mentioned by Leta to Tess in one of their interactions
+S*? B-0520 hey hon, ready to go to the march?
 P* B-0496 the march itself, where Victor and Ben are overwatch and civilians turn on them
-N Which scene between Leta and Tess carries it is not placed, and the march has no beat. Joe has since said there is one too many march scenes; which one goes is not ruled. It goes to TRIOMF headquarters, against Kain's presidency (B-0509); which of the marches that is has not been answered.
+N Joe's holding idea is that Leta says it when the drone brings Tess home (B-0520); no beat yet. There is one march from here (B-0521), to TRIOMF headquarters (B-0509). Whether move 21 is that march has not been answered.
 = firasrhyme|710|Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself
 J B-0502 "It also rhymes with Firas injecting Ahdia instead of himself at the end of book 1"
 J B-0501 "instead of injecting herself, she injects Leah (off page)"
