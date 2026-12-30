@@ -1,0 +1,77 @@
+# 420-2 Ahdia's penthouse: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (37)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 420-2.2.b03.610.001 | debate 1 | Used | its roof |  |
+| 420-2.2.b03.610.002 | debate 3 | Used | out on the roof |  |
+| 420-2.2.b03.610.003 | debate 7 | Used |  | Ahdia's kitchen |
+| 420-2.2.b04.610.004 | treatment 2 | Used | gone quiet |  |
+| 420-2.2.b00.610.005 | convention 1 | Used |  |  |
+| 420-2.2.b00.610.006 | move 12 1 | Used |  |  |
+| 420-2.2.b00.610.007 | move 12 6 | Used |  |  |
+| 420-2.2.b00.610.008 | move 13 2 | Used | where the coffees go |  |
+| 420-2.2.b00.610.009 | move 13 3 | Used | the roof |  |
+| 420-2.2.b00.610.010 | move 13 4 | Used | the roof |  |
+| 420-2.2.b00.610.011 | move 13 5 | Used | the roof |  |
+| 420-2.2.b00.610.012 | move 13 5a | Used | the roof |  |
+| 420-2.2.b00.610.013 | move 14 5 | Used | the roof |  |
+| 420-2.2.b00.610.014 | move 14 5a | Used | the roof deck |  |
+| 420-2.2.b00.610.015 | move 14 6 | Used | the roof |  |
+| 420-2.2.b00.610.016 | Ruth and Tess confrontation 1 | Used | the roof after the others have gone in |  |
+| 420-2.2.b00.610.017 | Ruth and Tess confrontation 2 | Used | the roof |  |
+| 420-2.2.b00.610.018 | Ruth and Tess confrontation 3 | Used | the roof |  |
+| 420-2.2.b00.610.019 | Ruth and Tess confrontation 4 | Used | the roof |  |
+| 420-2.2.b00.610.020 | Ruth and Tess confrontation 5 | Used | the roof |  |
+| 420-2.2.b00.610.021 | Ruth and Tess confrontation 6 | Used | the roof doorway |  |
+| 420-2.2.b00.610.022 | dress-up 1 | Used |  |  |
+| 420-2.2.b00.610.023 | dress-up 2 | Used |  |  |
+| 420-2.2.b00.610.024 | dress-up 3 | Used |  |  |
+| 420-2.2.b00.610.025 | dress-up 4 | Used | the door |  |
+| 420-2.2.b00.610.026 | late night with Leah and Ahdia 1 | Used |  |  |
+| 420-2.2.b00.610.027 | late night with Leah and Ahdia 2 | Used |  |  |
+| 420-2.2.b00.610.028 | move 16 1 | Used | the roof |  |
+| 420-2.2.b00.610.029 | move 17 4 | Used | the intercut |  |
+| 420-2.2.b00.610.030 | move 17 5 | Used |  |  |
+| 420-2.2.b00.610.031 | move 17 5b | Used | the hall |  |
+| 420-2.2.b00.610.032 | move 18 3 | Used | Ruth is there |  |
+| 420-2.2.b00.610.033 | move 18 7 | Used |  |  |
+| 420-2.2.b00.610.034 | move 19 1 | Used |  |  |
+| 420-2.2.b00.610.035 | move 19 2 | Used |  |  |
+| 420-2.2.b00.610.036 | move 20 9 | Used | dark |  |
+| 420-2.2.b00.610.037 | move 20 10 | Used |  |  |
+
+## Rulings (18)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 420-2.2.r00.900.001 | B-0064 | Ruled | The squad meets at Ahdia's penthouse. There is no safe house. | Ahdia Bacchus, The Go Squad |
+| 420-2.2.r00.900.002 | B-0067 | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | The Go Squad |
+| 420-2.2.r00.900.003 | B-0172 | Ruled | Leah derives her self-value from being Battlea. She has a day job as a barista, is on a roller derby team, and squats in Ahdia's penthouse at Ahdia's invitation, which gives her self-esteem issues. | Leah Turner, Ahdia Bacchus |
+| 420-2.2.r03.900.004 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, Tess Whitford, The Go Squad, The MCC, The squad's battle suits, Ahdia's room, The squad's debate after the march |
+| 420-2.2.r03.900.005 | B-0312 | Ruled | Move 2 is the debate (MCC, roof, penthouse) together with the CR-7 treatment with Ryu that follows it. The debate's beats are move 2's shots; it is not a piece outside the move map. | Ahdia Bacchus, CR-7, Dr. Ryu Matsuda, The MCC, The squad's debate after the march, Ahdia's CR-7 treatment with Ryu |
+| 420-2.2.r03.900.006 | B-0347 | Ruled | In the MCC, roof and penthouse scene after the rescue (the debate), Ahdia is wearing a bathrobe and slippers while the others come out of their battle suits. | Ahdia Bacchus, The MCC, The squad's battle suits, The squad's debate after the march, Ahdia's bathrobe and slippers |
+| 420-2.2.r00.900.007 | B-0394, changed in part by B-0395 | Ruled | Leah does say her line (I'm picking the dress) at the reveal; it does not commit Tess. Cut to Tess going home: collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home and they have a touching intimate moment. Tess: "I have something to tell you." Cut to dinner, Korede is there, and they talk about the ball: Tess's reluctance, Korede's offer. Cut to the dress-up scene at the penthouse, Tess and Korede both dressed, Korede in a tux that Victor lends him. | Tess Whitford, Korede Owolowo, Victor Hernandez, Leah Turner, Leta Owolowo, The policeman's ball, Leah's revenge: Tess has to wear the dress, Victor's tux, lent to Korede |
+| 420-2.2.r00.900.008 | B-0395 | Ruled | The dress-up scene at the penthouse is treated like a prom scene with proud parents (the squad seeing Tess and Korede off). | Tess Whitford, Korede Owolowo, The Go Squad, Prom night: the squad as proud parents |
+| 420-2.2.r00.900.009 | B-0403, changed in part by B-0417, holding idea | Ruled | Offered as a maybe: Ryu is on his way out of the penthouse when Ruth catches him and asks how their favorite patient is doing. Ruth knows about the CR-7 treatments; she is the lead researcher for it in Book 1. They talk a bit of shop, but she notices he is being a bit cagey. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!" | Dr. Ryu Matsuda, Ruth Carter, Ahdia Bacchus, CR-7, Ryu covers for Ahdia to Ruth |
+| 420-2.2.r00.900.010 | B-0405 | Ruled | In the penthouse hall scene Ruth also tries to talk to Ryu about his crush on her (Ahdia). He gets uncomfortable, so the discomfort can be read ambiguously: the crush, or what he is hiding. ("her" read as Ahdia, per the ruled crush.) | Dr. Ryu Matsuda, Ruth Carter, Ahdia Bacchus, Ahdia and Ryu's crush |
+| 420-2.2.r00.900.011 | B-0415, changed in part by B-0430 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Leah Turner, Ruth Carter, Ahdia Bacchus, The Go Squad, The anonymous call to the squad is Ryu |
+| 420-2.2.r00.900.012 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Tess Whitford, Victor Hernandez, Ruth Carter, CADENS, FAERIS, Tess's own FAERIS drone, The squad gets Leah out without Ahdia, The arena parking structure |
+| 420-2.2.r20.900.013 | B-0471, changed in part by B-0472 | Ruled | After her conversation with Jericho, Ruth arrives back at the penthouse and inexplicably tries to tell the team they need to disband. (Eidolon targeting her, B-0470.) | Ruth Carter, Dr. Jericho, Disbanding the squad, Eidolon |
+| 420-2.2.r20.900.014 | B-0472, changed in part by B-0495 | Ruled | Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben. | Ruth Carter, Victor Hernandez, Ben Bukowski, Tess Whitford, Dr. Ryu Matsuda, Ahdia Bacchus, The Go Squad, Leah Turner, CADENS, FAERIS, Disbanding the squad, Leta Owolowo, Eidolon targets Ruth, Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |
+| 420-2.2.r00.900.015 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ruth Carter, Ahdia Bacchus |
+| 420-2.2.r00.900.016 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | The Go Squad |
+| 420-2.2.r00.900.017 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia Bacchus, The MCC |
+| 420-2.2.r00.900.018 | I-0320 | Ruled | Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse. | The MCC |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (4)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 420-2.2.v00.610.001 | PROVISIONAL move 8 5 | Used |  |  |
+| 420-2.2.v00.610.002 | PROVISIONAL move 9 4 | Used | its roof |  |
+| 420-2.2.v00.610.003 | PROVISIONAL move 9 5 | Used | the edge of its roof |  |
+| 420-2.2.v00.610.004 | PROVISIONAL move 9 6 | Used | the face of the building |  |

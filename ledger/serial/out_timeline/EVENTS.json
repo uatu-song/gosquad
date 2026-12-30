@@ -12539,6 +12539,91 @@
 ]
 },
 {
+"code": "920-P155",
+"at": "T5.2100.171~2899.900",
+"how": "span",
+"title": "Eidolon targets Ruth inside CADENS, and Ruth panics",
+"why": "after the drone leaves in move 19; how long after is not set; move 20 puts it the same night",
+"by": [
+"B-0470",
+"B-0484",
+"B-0498",
+"B-0499"
+],
+"part": [],
+"seen": []
+},
+{
+"code": "920-P163",
+"at": "T5.2100.172",
+"how": "order",
+"title": "Eidolon moves through CADENS and closes on Ruth, and she panics",
+"why": "M20 1 to 6; read as the same night, straight after Jericho's door",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M20",
+"a": 1,
+"z": 6,
+"who": [
+"195-P4",
+"190-16",
+"100-2"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P164",
+"at": "T5.2100.174",
+"how": "order",
+"title": "Ruth takes an auto injector from her old lab",
+"why": "M20 7; whether it belongs here or at move 22 is open",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M20",
+"a": 7,
+"z": 7,
+"who": [
+"100-2"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P165",
+"at": "T5.2100.176",
+"how": "order",
+"title": "Ryu finds Ruth and brings her back to the dark penthouse",
+"why": "M20 8 to 10",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M20",
+"a": 8,
+"z": 10,
+"who": [
+"100-66",
+"100-2",
+"100-21"
+],
+"prop": ""
+}
+]
+},
+{
 "code": "920-P151",
 "at": "T5.2100.180",
 "how": "order",
@@ -12583,21 +12668,6 @@
 "prop": ""
 }
 ]
-},
-{
-"code": "920-P155",
-"at": "T5.2100.200~2899.900",
-"how": "span",
-"title": "Eidolon targets Ruth inside CADENS, and Ruth panics",
-"why": "after the drone leaves in move 19; how long after is not set, no beats yet",
-"by": [
-"B-0470",
-"B-0484",
-"B-0498",
-"B-0499"
-],
-"part": [],
-"seen": []
 },
 {
 "code": "920-P138",

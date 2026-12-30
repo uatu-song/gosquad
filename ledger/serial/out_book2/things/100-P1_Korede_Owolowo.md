@@ -1,0 +1,117 @@
+# 100-P1 Korede Owolowo: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (57)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P1.2.b01.240.001 | shot 1.1 | Mind | trying not to be scared |  |
+| 100-P1.2.b01.600.001 | shot 1.1 | Acts | talks himself up | The bathroom mirror |
+| 100-P1.2.b01.800.001 | shot 1.1 | Theme | trying not to be scared | Fear response: fight, flight or freeze as fuel |
+| 100-P1.2.b01.800.002 | shot 1.1 | Theme | talking himself up and it isn't working | Avoidance vs action |
+| 100-P1.2.b01.850.001 | shot 1.1 | Holds point of view | lines 1 to 11; "Korede, close" |  |
+| 100-P1.2.b01.600.002 | shot 1.2 | Acts | bargains about not going |  |
+| 100-P1.2.b01.800.003 | shot 1.2 | Theme | "It isn't his problem" | Avoidance vs action |
+| 100-P1.2.b01.500.001 | shot 1.3 | Relationship | sister and brother | Leta Owolowo |
+| 100-P1.2.b01.600.003 | shot 1.3 | Acts | goes because of her |  |
+| 100-P1.2.b01.400.001 | shot 1.5 | Speaks | talks about the Go Squad, on-camera voice |  |
+| 100-P1.2.b01.500.002 | shot 1.5 | Relationship | a fan | The Go Squad |
+| 100-P1.2.b01.610.001 | shot 1.5 | Used | streams himself | Korede's phone and stream |
+| 100-P1.2.b01.800.004 | shot 1.5 | Theme | a fan on his stream | Hope and what sustains it |
+| 100-P1.2.b01.400.002 | shot 1.6 | Speaks | brings up the Go Squad, off-camera voice |  |
+| 100-P1.2.b01.500.003 | shot 1.6 | Relationship |  | Victor Hernandez |
+| 100-P1.2.b01.600.004 | shot 1.8 | Acts | stays |  |
+| 100-P1.2.b01.800.005 | shot 1.8 | Theme | stays while the crowd thins | Avoidance vs action |
+| 100-P1.2.b01.230.001 | shot 1.10 | Body | crushed, can't breathe |  |
+| 100-P1.2.b01.240.002 | shot 1.10 | Mind | thinks this is it |  |
+| 100-P1.2.b01.800.006 | shot 1.10 | Theme | under the pile | Fear response: fight, flight or freeze as fuel |
+| 100-P1.2.b01.230.002 | shot 1.11 | Body | disoriented |  |
+| 100-P1.2.b01.800.007 | shot 1.11 | Theme | a hand pulls him out | Hope and what sustains it |
+| 100-P1.2.b02.600.005 | shot 2.1 | Acts | looks up from the ground |  |
+| 100-P1.2.b02.800.008 | shot 2.1 | Theme | he looks up | Hope and what sustains it |
+| 100-P1.2.b02.850.002 | shot 2.1 | Holds point of view | lines 1 to 10; "Seen from Korede" |  |
+| 100-P1.2.b02.600.006 | shot 2.2 | Acts | watches |  |
+| 100-P1.2.b02.500.004 | shot 2.10 | Relationship | sister and brother | Leta Owolowo |
+| 100-P1.2.b02.600.007 | shot 2.10 | Acts | shows her the counter | Leta Owolowo |
+| 100-P1.2.b02.610.002 | shot 2.10 | Used | checks his stream | Korede's phone and stream |
+| 100-P1.2.b02.800.009 | shot 2.10 | Theme | a million views | Hope and what sustains it |
+| 100-P1.2.b02.800.010 | shot 2.10 | Theme | the whole thing went out on his stream | Surveillance and being watched |
+| 100-P1.2.b03.610.003 | debate 5 | Used | at the bottom of the pile |  |
+| 100-P1.2.b03.800.011 | debate 5 | Theme | how many people were watching the pile | Surveillance and being watched |
+| 100-P1.2.b03.610.004 | debate 7 | Used | the kid mattered |  |
+| 100-P1.2.b00.600.008 | dinner at Tess's 4 | Acts | talk about the ball at dinner | Tess Whitford |
+| 100-P1.2.b00.400.003 | dinner at Tess's 7 | Speaks | "I'll go." |  |
+| 100-P1.2.b00.500.005 | dinner at Tess's 7 | Relationship | he will be her date | Tess Whitford |
+| 100-P1.2.b00.600.009 | dinner at Tess's 7 | Acts | blurts it |  |
+| 100-P1.2.b00.860.001 | dinner at Tess's 7 | Makes a joke | I'll go | Awkwardness |
+| 100-P1.2.b00.600.010 | dinner at Tess's 8 | Acts | veto each one from the table | Leta Owolowo |
+| 100-P1.2.b00.220.001 | dress-up 2 | Wears | Victor's tux |  |
+| 100-P1.2.b00.500.006 | dress-up 2 | Relationship | like a father | Victor Hernandez |
+| 100-P1.2.b00.220.002 | dress-up 3 | Wears | the tux |  |
+| 100-P1.2.b00.600.011 | dress-up 3 | Acts | stands for pictures |  |
+| 100-P1.2.b00.600.012 | dress-up 4 | Acts | go | Tess Whitford |
+| 100-P1.2.b00.220.003 | move 15 1 | Wears | Victor's tux |  |
+| 100-P1.2.b00.600.013 | move 15 1 | Acts | arrive together | Tess Whitford |
+| 100-P1.2.b00.200.001 | move 15 3 | Fact | seventeen |  |
+| 100-P1.2.b00.240.003 | move 15 3 | Mind | rage under a polite face |  |
+| 100-P1.2.b00.400.004 | move 15 3 | Speaks | "I get that a lot." |  |
+| 100-P1.2.b00.600.014 | move 15 3 | Acts | works the room with a plate, takes each one politely |  |
+| 100-P1.2.b00.860.002 | move 15 3 | Makes a joke | I get that a lot | Deadpan and dry wit |
+| 100-P1.2.b00.600.015 | move 15 5 | Acts | is sent for drinks |  |
+| 100-P1.2.b00.600.016 | move 15 6a | Acts | on the floor |  |
+| 100-P1.2.b00.400.005 | move 15 7 | Speaks | "Did we get anything?" |  |
+| 100-P1.2.b00.500.007 | move 15 7 | Relationship |  | Tess Whitford |
+| 100-P1.2.b00.600.017 | move 15 7 | Acts | ride home together | Tess Whitford |
+
+## Rulings (47)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P1.2.r00.900.001 | B-0058 | Ruled | Korede is not a member of the Go Squad in Book 2, and appears only where the plot needs him. | The Go Squad |
+| 100-P1.2.r01.900.002 | B-0089 | Ruled | Chapter 1 is told from Korede's perspective. He is a fan of the Go Squad with no idea who they are (background only). It opens with him psyching himself up in the mirror, trying not to be scared about the march. | The Go Squad, The march, The bathroom mirror |
+| 100-P1.2.r01.900.003 | B-0090 | Ruled | Chapter 1 is a vignette: a youth (Korede) forced to act for justice and rights, terrified, who should not even be in that position. |  |
+| 100-P1.2.r01.900.004 | B-0091 | Ruled | Chapter 1 ends with the Go Squad appearing at Korede's most dire moment: alone, attacked and nearly killed by police in riot gear. | The Go Squad, THE POLICE, everything, The riot police at the march |
+| 100-P1.2.r01.900.005 | B-0092 | Ruled | Between the mirror and the attack, chapter 1 takes us through Korede's terror before the march: he negotiates with himself about not going (it is not his problem), then it comes out that his sister is organizing it, which is both exposition and his motivation. | The march, The bathroom mirror |
+| 100-P1.2.r01.900.006 | B-0093 | Ruled | Chapter 1 takes Korede through the actual march, hours long, from midday to evening, when the police confront them. | THE POLICE, everything |
+| 100-P1.2.r01.900.007 | B-0095 | Ruled | The police kettle the marchers. Korede ends up at the bottom of a pile of police and protesters; he can see the sky but cannot breathe (image: light at the end of a tunnel). He thinks he is about to die, and then someone saves him. | THE POLICE, everything, The marchers, The kettle and the pile |
+| 100-P1.2.r01.900.008 | B-0096 | Ruled | On the march Korede walks alongside Victor, who talks with him. Korede says things about the Go Squad; Victor acts as if he has no idea what he is talking about. | Victor Hernandez, The Go Squad, The march |
+| 100-P1.2.r01.900.009 | B-0098 | Ruled | Korede talks one way on camera and a different way to Victor. | Victor Hernandez |
+| 100-P1.2.r01.900.010 | B-0099 | Ruled | The mirror is in the bathroom. When Korede comes out, Leta is waiting for him (ready to go, little brother), and the chapter cuts to the march. [reading of a voice-typed message] | Leta Owolowo, The march, The bathroom mirror |
+| 100-P1.2.r01.900.011 | B-0101 | Ruled | Chapter 1 ends with Korede pulled out of the pile, disoriented, hearing someone yell "No better place!" | "No better place, no better time", The kettle and the pile |
+| 100-P1.2.r02.900.012 | B-0102 | Ruled | Chapter 2 opens with the answer, "no better time" (the squad's battle cry from Book 1), then goes straight into the team's coordination and powers in use: the myth coming to life in front of Korede's eyes. | The Go Squad, "No better place, no better time" |
+| 100-P1.2.r01.900.013 | B-0104 | Ruled | Chapters 1 and 2 as Joe laid them out (Korede and the march; the squad in action) together count as move 1 of Book 2's game. One move can span more than one chapter. | The Go Squad, The march |
+| 100-P1.2.r00.900.014 | B-0106 | Ruled | Korede's arc in Book 2 can ride the White d-pawn (d4 on move 1; captured on move 18). His part in the book can end when the pawn leaves the board; his other triplet pieces could extend it but need not. | Korede's part in Book 2 ends after the ball |
+| 100-P1.2.r00.900.015 | B-0107, series | Ruled | Korede is a developing character, not the main one. He will eventually join the squad, but not in Book 2 and not in the book after it. | The Go Squad |
+| 100-P1.2.r00.900.016 | B-0108, series | Ruled | Korede discovers who the Go Squad are, at least who Tess is, when his sister Leta dies in Book 3. That is as far as his move toward the team goes in that book. In Book 2 he does not know. | The Go Squad, Tess Whitford, Leta Owolowo |
+| 100-P1.2.r00.900.017 | B-0110 | Ruled | Book 2 is built like its chapter 1: start, end, then the bridge. The ending is the same struggle Korede shows at the beginning (forced to act for justice), carried by Ahdia to the fullest and beyond: she becomes the benevolent dictator, using her powers for good in a way that is morally, ethically and philosophically dubious. | Ahdia Bacchus |
+| 100-P1.2.r00.900.018 | B-0122 | Ruled | Tess's storyline and Korede's are tied through the policeman's ball; information about government corruption is uncovered through that undercover operation. | Tess Whitford, The policeman's ball |
+| 100-P1.2.r00.900.019 | B-0124, series | Ruled | Leah is incapacitated in the riot in which Leta is killed, saving Korede. [That riot is in Book 3 by Joe's earlier words; reading.] | Leah Turner, Leta Owolowo |
+| 100-P1.2.r01.900.020 | B-0148 | Ruled | Tess is the one who pulls Korede out of the pile (and it does not much matter who). | Tess Whitford, The kettle and the pile |
+| 100-P1.2.r01.900.021 | B-0149 | Ruled | Korede's phone and stream are in. | Korede's phone and stream |
+| 100-P1.2.r00.900.022 | B-0152 | Ruled | Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death. | Leah Turner, Victor Hernandez, Harding Kain, Victor and Leah, Leta Owolowo, Geneva's assassination |
+| 100-P1.2.r00.900.023 | B-0194 | Ruled | Korede's last scene in Book 2 comes after he serves as Tess's date to the policeman's ball. | Tess Whitford, The policeman's ball |
+| 100-P1.2.r00.900.024 | B-0204, changed in part by B-0382 | Ruled | Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious. | Tess Whitford, Leta Owolowo, The policeman's ball, The chief invites Tess to the ball |
+| 100-P1.2.r00.900.025 | B-0218 | Ruled | Leta Owolowo is Black, of Nigerian descent (as is her brother Korede). Relevant to the racist fear Eidolon stokes at the climax: she is a target of it too. | Leta Owolowo, Eidolon |
+| 100-P1.2.r01.900.026 | B-0224 | Ruled | Chapter 1's eleven-shot beat structure is ratified, including the Go Squad talk on Korede's stream and the camera staying on Korede as the crowd thins. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, Korede's phone and stream |
+| 100-P1.2.r02.900.027 | B-0227 | Ruled | Korede does not see Ahdia during the squad's fight in chapter 2. Her arrivals and departures are not visible to him; he sees only the squad and what they do. | Ahdia Bacchus, Ahdia caused the squad's "powers", The Go Squad |
+| 100-P1.2.r02.900.028 | B-0230 | Ruled | Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103). | The Go Squad, The marchers, Korede's phone and stream, The million views |
+| 100-P1.2.r03.900.029 | B-0234 | Ruled | Chapter 3 is a flashback that segues from the end of chapter 2 (Korede's million views). It is the one Firas flashback kept early (B-0214). | Firas Bacchus, The million views |
+| 100-P1.2.r03.900.030 | B-0235 | Ruled | Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | Tess Whitford, Firas Bacchus, Firas's line on fear |
+| 100-P1.2.r02.900.031 | B-0296 | Ruled | At the end of chapter 2 Korede can be showing Leta the views counter (a million views). | Leta Owolowo, The million views |
+| 100-P1.2.r02.900.032 | B-0344 | Ruled | In the opening protest scene Korede sees a blur of black battle suit striped with a colour (blue, red, green, etc.), one per member. When the suits come off on the roof in the debate, each suit's stripe colour matches, so the reader connects each person to the puncher, the jumper or the rusher from the kettle. Which colour belongs to whom, and which member is which, is not set. | The kettle and the pile, The squad's debate after the march, The suit stripes, one colour per member |
+| 100-P1.2.r00.900.033 | B-0382 | Ruled | The scene where Tess is convinced to go to the ball: Tess goes home, Leta joins her eventually, and it can be conflated with Korede coming over for dinner; the three of them discuss it there. (Context: the ball is at move 15, while this discussion was recorded at move 20 and the invitation at 19; where the invitation now goes is not set.) | Tess Whitford, Leta Owolowo, The policeman's ball, The chief invites Tess to the ball |
+| 100-P1.2.r00.900.034 | B-0390 | Ruled | How Korede ends up as her date: Tess balks, "No... I don't want... my dad doesn't know about..." and points to herself and Leta. Korede blurts "I'll go." (So Tess and Leta are together, and Chief Whitford does not know.) | Tess Whitford, Leta Owolowo, Chief John Whitford, Tess and Leta are together, and her father doesn't know, Korede goes to the ball as Tess's date |
+| 100-P1.2.r00.900.035 | B-0392 | Ruled | Order: Tess's line (her dad doesn't know about her and Leta), then Leta's laugh and line about the chief, then Korede blurts I'll go. (Joe's answer to being told to say so if he wanted Leta's line between the other two.) | Leta Owolowo, Tess Whitford, Tess and Leta are together, and her father doesn't know, Korede goes to the ball as Tess's date |
+| 100-P1.2.r00.900.036 | B-0393, changed in part by B-0394 | Ruled | Sequence: Tess's suspicious behaviour; the reveal, to Ruth and Leah; the dinner (with Leta and Korede); then the dress-up scene with Leah; then the ball. So Leah is present at the reveal, and her dress revenge is its own scene after the dinner. | Tess Whitford, Leah Turner, Ruth Carter, Leta Owolowo, The policeman's ball, Leah's revenge: Tess has to wear the dress |
+| 100-P1.2.r00.900.037 | B-0394, changed in part by B-0395 | Ruled | Leah does say her line (I'm picking the dress) at the reveal; it does not commit Tess. Cut to Tess going home: collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home and they have a touching intimate moment. Tess: "I have something to tell you." Cut to dinner, Korede is there, and they talk about the ball: Tess's reluctance, Korede's offer. Cut to the dress-up scene at the penthouse, Tess and Korede both dressed, Korede in a tux that Victor lends him. | Tess Whitford, Victor Hernandez, Leah Turner, Leta Owolowo, Ahdia's penthouse, The policeman's ball, Leah's revenge: Tess has to wear the dress, Victor's tux, lent to Korede |
+| 100-P1.2.r00.900.038 | B-0395 | Ruled | The dress-up scene at the penthouse is treated like a prom scene with proud parents (the squad seeing Tess and Korede off). | Tess Whitford, The Go Squad, Ahdia's penthouse, Prom night: the squad as proud parents |
+| 100-P1.2.r00.900.039 | B-0396 | Ruled | Maintained: Leta and Korede do not know the Go Squad identities (Tess's included). Leta's motivation for the ball is to get intel that could be useful for the protest organizing. | Leta Owolowo, Tess Whitford, The Go Squad, The policeman's ball |
+| 100-P1.2.r00.900.040 | B-0398 | Ruled | At the ball Korede is challenged for being Black by the racist cops, in the form of benevolent racism: "So well-spoken." | THE POLICE, everything, The policeman's ball, The cops at the ball, Benevolent racism at the ball |
+| 100-P1.2.r00.900.041 | B-0399, series | Ruled | The benevolent racism at the ball is low-key character defining for Korede. He slowly gets radicalized, rendered complete when his sister (Leta) is killed. The ball is the slow simmer of rage he builds below the surface. | Leta Owolowo, The policeman's ball, Benevolent racism at the ball, Korede's slow radicalization |
+| 100-P1.2.r00.900.042 | B-0412, changed in part by B-0508 | Ruled | Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18. | The policeman's ball, Korede's part in Book 2 ends after the ball |
+| 100-P1.2.r00.900.043 | B-0495, changed in part by B-0509, holding idea | Ruled | Holding ('Let's say'): Victor and Ben serve as overwatch for another Isaiah Bennett march organized by Leta. Tess and Korede are by Leta's side. Joe asked whether it tracks; Korede's presence is shown to him against the earlier ruling that his last Book 2 scene comes after the ball, and awaits his word. | Victor Hernandez, Ben Bukowski, Leta Owolowo, Tess Whitford, Isaiah Bennett, The policeman's ball, Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |
+| 100-P1.2.r00.900.044 | B-0508 | Ruled | Leta and Korede also become infected by Eidolon and turn on Tess. Which move is not placed. This brings Korede back into Book 2 after the ball (changes B-0412 to that extent). | Leta Owolowo, Tess Whitford, Eidolon, The policeman's ball, Event: Leta and Korede are infected by Eidolon and turn on Tess |
+| 100-P1.2.r00.900.045 | B-0510 | Ruled | There is lots of leeway in what the infected crowd does and sees, because the mob will not remember anything after the squad neutralize Eidolon, at least for the conclusion of this book. (Covers Leta and Korede turning on Tess, and what the crowd sees at the unmasking.) | Eidolon, The Go Squad, Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Leta Owolowo, Event: The squad neutralize Eidolon, and the mob remembers nothing |
+| 100-P1.2.r00.900.046 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
+| 100-P1.2.r00.900.047 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |

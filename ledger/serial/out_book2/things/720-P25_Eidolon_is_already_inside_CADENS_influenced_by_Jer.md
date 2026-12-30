@@ -1,0 +1,31 @@
+# 720-P25 Eidolon is already inside CADENS, influenced by Jericho: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 720-P25.2.b00.610.001 | move 20 1 | Used | already inside the building |  |
+| 720-P25.2.b00.610.002 | move 20 2 | Used | the operatives Ruth noticed on her first day |  |
+| 720-P25.2.b00.640.001 | move 20 2 | Pays off | "the people Ruth noticed at move 10" (named by Joe) |  |
+
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 720-P25.2.r10.640.002 | ruling B-0476 | Pays off | "Ruth is just the latest to succumb" (named by Joe) |  |
+
+## Rulings (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 720-P25.2.r00.900.001 | B-0474, changed in part by B-0477 | Ruled | Background knowledge, not written into the story beat: Eidolon is already in CADENS, somehow secretly being influenced by Jericho. The how depends on the way Eidolon works. Jericho planned on affecting Ruth the next time he saw her. His motive is an open question. | Dr. Jericho, Eidolon, Ruth Carter, CADENS, Eidolon targets Ruth, Jericho's motive: a fear-infected CADENS he can steer, Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |
+| 720-P25.2.r10.900.002 | B-0476 | Ruled | CADENS operatives were already affected by Eidolon, as seen in Ruth's observations inside the building (move 10). Ruth is just the latest to succumb. | Ruth Carter, Eidolon, CADENS, Eidolon targets Ruth, Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |
+| 720-P25.2.r20.900.003 | B-0477 | Ruled | Good enough for now as motive: Ruth is simply the latest to succumb. The CADENS base full of fear-infected operatives becomes like play doh in Jericho's hands, more easily manipulated and steered. Bourn is off-site during this (for spy reasons, unspecified). | Dr. Jericho, Director Harriet Bourn, Ruth Carter, CADENS, Eidolon targets Ruth, Jericho's motive: a fear-infected CADENS he can steer |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 720-P25.2.v00.630.001 | PROVISIONAL move 10 3 | Setup planted | "who is not sleeping, whose hands shake" (named by Joe) |  |

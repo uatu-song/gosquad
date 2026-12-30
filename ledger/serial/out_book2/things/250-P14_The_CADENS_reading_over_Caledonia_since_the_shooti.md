@@ -1,0 +1,15 @@
+# 250-P14 The CADENS reading over Caledonia since the shooting: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 250-P14.2.b00.610.001 | move 19 9a | Used | over Caledonia, since the night of the shooting |  |
+
+## Rulings (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 250-P14.2.r19.900.001 | B-0469, changed in part by B-0512 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The ancient histories in the signals Jericho studies |

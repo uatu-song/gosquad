@@ -7,7 +7,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
-| ratified shots |  | 76 | 15 |  | 91 |
+| ratified shots |  | 79 | 15 |  | 94 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
 | ruling only |  |  | 14 | 16 | 30 |
@@ -1786,6 +1786,22 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M19 12
 - Shown: Book 2 move 19 12 (Tess Whitford)
 
+**T5.2100.171~2899.900** Eidolon targets Ruth inside CADENS, and Ruth panics (920-P155; somewhere between)
+- Placed by: after the drone leaves in move 19; how long after is not set; move 20 puts it the same night
+- Rulings: B-0470, B-0484, B-0498, B-0499
+
+**T5.2100.172** Eidolon moves through CADENS and closes on Ruth, and she panics (920-P163; before/after only)
+- Placed by: M20 1 to 6; read as the same night, straight after Jericho's door
+- Shown: Book 2 move 20 1-6 (Eidolon, CADENS staff, Ruth Carter)
+
+**T5.2100.174** Ruth takes an auto injector from her old lab (920-P164; before/after only)
+- Placed by: M20 7; whether it belongs here or at move 22 is open
+- Shown: Book 2 move 20 7 (Ruth Carter)
+
+**T5.2100.176** Ryu finds Ruth and brings her back to the dark penthouse (920-P165; before/after only)
+- Placed by: M20 8 to 10
+- Shown: Book 2 move 20 8-10 (Dr. Ryu Matsuda, Ruth Carter, Leah Turner)
+
 **T5.2100.180** Leta and Tess at the apartment (920-P151; before/after only)
 - Placed by: M19 13 "later that night"
 - Shown: Book 2 move 19 13 (Leta Owolowo, The marchers, Tess Whitford)
@@ -1793,10 +1809,6 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2100.190** Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods (920-P152; before/after only)
 - Placed by: M19 14; before the podium by order of the garage scene, the beat does not say
 - Shown: Book 2 move 19 14 (Harding Kain)
-
-**T5.2100.200~2899.900** Eidolon targets Ruth inside CADENS, and Ruth panics (920-P155; somewhere between)
-- Placed by: after the drone leaves in move 19; how long after is not set, no beats yet
-- Rulings: B-0470, B-0484, B-0498, B-0499
 
 ## T5.2110 Kain steps into the middle
 

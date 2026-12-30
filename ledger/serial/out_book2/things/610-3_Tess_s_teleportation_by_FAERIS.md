@@ -1,0 +1,16 @@
+# 610-3 Tess's teleportation (by FAERIS): Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (8)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 610-3.2.b02.300.001 | shot 2.2 | Uses ability | suddenly elsewhere, twice | Tess Whitford |
+| 610-3.2.b03.300.002 | debate 1 | Uses ability | one group lands with her | Tess Whitford, Tess's own FAERIS drone |
+| 610-3.2.b03.610.001 | debate 8 | Used |  |  |
+| 610-3.2.b00.610.002 | station 4 | Used | why nobody just came to get him |  |
+| 610-3.2.b00.300.003 | move 18 3 | Uses ability | teleports herself and Victor in | Tess Whitford |
+| 610-3.2.b00.300.004 | move 18 6 | Uses ability | teleports the three of them out | Tess Whitford |
+| 610-3.2.b00.610.003 | move 18 6 | Used | out of the smoke |  |
+| 610-3.2.b00.610.004 | move 18 7 | Used | they arrive by it |  |

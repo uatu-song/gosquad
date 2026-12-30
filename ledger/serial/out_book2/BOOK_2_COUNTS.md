@@ -1,9 +1,9 @@
 # Book 2 so far: beats and rulings, NOT finished pages
 
-- Ratified shots coded: 210: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10.
+- Ratified shots coded: 220: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 631 in force (433 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 632 in force (434 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -11,944 +11,1046 @@
 - Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.
 
 
+## By section, in story-file order
+
+Every shot in a coded section has rows; the build stops if one has none. "Rows" are coded facts, "craft rows" are humor, device, point-of-view and action rows.
+
+| Section | Status | Shots | Rows | Craft rows | Point of view |
+|---|---|---|---|---|---|
+| chapter 1 | ratified | 11 | 106 | 20 | Korede Owolowo |
+| chapter 2 | ratified | 10 | 91 | 26 | Korede Owolowo |
+| chapter 3 | ratified | 10 | 60 | 32 | Tess Whitford |
+| debate | ratified | 12 | 249 | 35 | the narrator |
+| treatment | ratified | 10 | 142 | 31 | the narrator |
+| station | ratified | 6 | 60 | 7 | the narrator |
+| convention | ratified | 6 | 59 | 10 | the narrator |
+| backstage scene | ratified | 8 | 82 | 18 | the narrator |
+| speech and shot | ratified | 10 | 88 | 17 | the narrator |
+| rewind | ratified | 9 | 64 | 15 | the narrator |
+| hall afterward | ratified | 9 | 94 | 17 | the narrator |
+| move 8 | provisional | 8 | 96 | 18 | the narrator |
+| move 9 | provisional | 17 | 298 | 108 | the narrator |
+| move 10 | provisional | 6 | 135 | 27 | the narrator |
+| move 11 | provisional | 7 | 79 | 14 | the narrator |
+| move 12 | ratified | 6 | 112 | 25 | the narrator |
+| move 13 | ratified | 10 | 139 | 41 | the narrator |
+| move 14 | ratified | 7 | 115 | 13 | the narrator |
+| Ruth and Tess confrontation | ratified | 6 | 67 | 13 | the narrator |
+| dinner at Tess's | ratified | 8 | 83 | 18 | the narrator |
+| dress-up | ratified | 4 | 46 | 8 | the narrator |
+| late night with Leah and Ahdia | ratified | 2 | 23 | 8 | the narrator |
+| move 15 | ratified | 10 | 153 | 30 | the narrator |
+| move 16 | ratified | 7 | 111 | 16 | the narrator |
+| move 17 | ratified | 14 | 232 | 31 | the narrator |
+| move 18 | ratified | 11 | 191 | 38 | the narrator |
+| move 19 | ratified | 15 | 223 | 24 | the narrator |
+| tearing | ratified | 10 | 70 | 16 | the narrator |
+| move 20 | ratified | 10 | 86 | 8 | the narrator |
+
+Laid out and not coded yet, because the shots are still changing and none is ratified: move 21.
+
 ## 100 People, one number each, named or not (thugs, bystanders, voices)
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 100-1 | Firas Bacchus | 5 | 31 | 5 | 1 |
-| 100-2 | Ruth Carter | 25 | 105 | 22 |  |
-| 100-10 | Faraz Bacchus |  | 21 |  |  |
-| 100-11 | Naima Bacchus |  | 16 |  |  |
-| 100-12 | Ahdia Bacchus | 39 | 132 | 4 |  |
-| 100-16 | Ben Bukowski | 34 | 31 | 4 |  |
-| 100-19 | Tess Whitford | 61 | 73 | 6 |  |
-| 100-20 | Victor Hernandez | 19 | 44 | 5 |  |
-| 100-21 | Leah Turner | 38 | 76 | 3 | 1 |
-| 100-22 | Dr. Jericho | 5 | 41 | 4 |  |
-| 100-23 | Harding Kain | 23 | 43 | 2 |  |
-| 100-32 | Chief John Whitford | 28 | 9 | 3 |  |
-| 100-55 | Director Harriet Bourn | 21 | 30 | 10 |  |
-| 100-66 | Dr. Ryu Matsuda | 16 | 39 | 4 |  |
-| 100-76 | The Secretary of Defense | 7 | 7 |  |  |
-| 100-132 | Howitzer, CADENS operative | 1 | 4 | 1 |  |
-| 100-133 | Greyhound, CADENS operative | 1 | 5 | 1 |  |
-| 100-134 | Mercury, CADENS operative |  | 3 | 1 |  |
-| 100-P1 | Korede Owolowo | 24 | 47 |  |  |
-| 100-P2 | Leta Owolowo | 12 | 34 |  |  |
-| 100-P3 | Isaiah Bennett | 6 | 10 |  |  |
-| 100-P4 | The riot cop kicked half a block | 1 |  |  |  |
-| 100-P5 | The person awake at the window | 2 |  |  |  |
-| 100-P6 | Geneva Windrow | 26 | 61 | 7 |  |
-| 100-P7 | The shooter, no face shown | 1 | 9 |  |  |
-| 100-P8 | Officer Webb | 1 | 9 |  |  |
-| 100-P9 | Diana (Ahdia Prime) |  | 20 |  |  |
-| 100-P10 | The desk sergeant | 1 |  | 2 |  |
-| 100-P11 | The convention security lead | 2 |  |  |  |
-| 100-P12 | Geneva's staffer | 1 |  |  |  |
-| 100-P13 | Isaiah Bennett's mother | 2 |  |  |  |
-| 100-P14 | The guard put on the lighting rig | 2 |  |  |  |
-| 100-P15 | The kid with the backpack |  |  | 1 |  |
-| 100-P16 | The head of state who has missed three events |  |  | 1 |  |
-| 100-P17 | The detective who questions Ben |  |  | 1 |  |
-| 100-P18 | The legal-aid lawyer |  |  | 1 |  |
-| 100-P19 | The cop who complains about his overtime | 2 |  |  |  |
-| 100-P20 | Ben's old army friend who dispatches guards | 1 |  |  |  |
-| 100-P21 | The depot clerk behind the glass | 1 |  |  |  |
-| 100-P22 | The woman who spits at Ben's feet | 1 |  |  |  |
-| 100-P23 | Leah's new manager | 1 |  |  |  |
-| 100-P24 | The cop at the ball who squints at Korede | 1 |  |  |  |
-| 100-P25 | The person in the bleachers who shouts "Fake news!" | 1 |  |  |  |
-| 100-P26 | The guard who apologizes to Ben | 1 |  |  |  |
-| 100-P29 | The person on the ground Leah steps in for | 1 |  |  |  |
-| 100-P30 | The cop Leah tells to stop | 2 |  |  |  |
-| 100-P31 | The cop who takes Leah's phone and punches her | 5 | 2 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Looks | Wears | Body | Mind | Uses ability | Ability limit | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme | Holds point of view | Makes a joke | Makes a pop culture reference |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 100-1 | Firas Bacchus | 3.1 | 5 | 31 | 5 | 1 |  |  |  |  |  | 1 |  | 1 |  | 3 | 2 | 2 |  |  | 3 |  | 1 |  |
+| 100-2 | Ruth Carter | debate 3 | 34 | 106 | 22 |  | 2 |  | 3 | 3 | 3 | 5 | 1 | 1 |  | 14 | 17 | 22 | 7 | 8 | 4 |  |  |  |
+| 100-10 | Faraz Bacchus |  |  | 21 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-12 | Ahdia Bacchus | 2.2 | 41 | 132 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
+| 100-16 | Ben Bukowski | debate 2 | 34 | 31 | 4 |  | 2 |  | 6 | 2 | 5 | 3 |  |  |  | 16 | 12 | 19 | 4 | 7 | 9 |  | 6 |  |
+| 100-19 | Tess Whitford | 1.11 | 62 | 73 | 7 |  | 3 |  | 7 | 2 | 7 | 11 |  | 8 | 1 | 17 | 33 | 36 | 11 | 7 | 21 | 1 | 6 |  |
+| 100-20 | Victor Hernandez | 1.6 | 20 | 44 | 5 |  | 3 | 1 | 1 |  | 2 | 1 |  |  | 2 | 7 | 11 | 13 | 3 | 3 | 4 |  | 3 |  |
+| 100-21 | Leah Turner | debate 3 | 39 | 76 | 4 | 1 | 2 |  | 6 | 8 | 2 | 2 | 2 | 4 |  | 13 | 19 | 21 | 10 | 4 | 11 |  | 5 |  |
+| 100-22 | Dr. Jericho | move 19 6 | 6 | 41 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 2 | 5 | 1 | 1 |  |  |  |  |
+| 100-23 | Harding Kain | debate 9 | 23 | 43 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 8 | 2 | 8 |  | 1 |  |
+| 100-32 | Chief John Whitford | debate 9 | 28 | 9 | 3 |  |  |  |  |  | 2 |  |  |  |  | 7 | 20 | 8 | 14 | 1 | 3 |  |  |  |
+| 100-55 | Director Harriet Bourn | treatment 7 | 21 | 30 | 11 |  | 1 |  |  |  | 1 |  |  |  |  | 5 | 12 | 9 | 7 | 3 | 2 |  | 1 |  |
+| 100-66 | Dr. Ryu Matsuda | treatment 2 | 18 | 40 | 5 |  |  | 1 | 2 | 2 | 1 | 1 |  |  |  | 9 | 9 | 14 | 4 | 4 | 3 |  | 3 |  |
+| 100-76 | The Secretary of Defense | backstage scene 5 | 7 | 7 |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 2 | 4 |  |  |  |  |  |
+| 100-132 | Howitzer, CADENS operative | treatment 8 | 1 | 4 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| 100-133 | Greyhound, CADENS operative | treatment 8 | 1 | 5 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| 100-134 | Mercury, CADENS operative |  |  | 3 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-P1 | Korede Owolowo | 1.1 | 24 | 47 |  |  | 1 |  | 3 | 2 | 3 |  |  |  |  | 5 | 7 | 17 | 4 |  | 11 | 2 | 2 |  |
+| 100-P2 | Leta Owolowo | 1.3 | 12 | 34 |  |  |  |  |  |  |  |  |  |  |  | 5 | 7 | 9 |  |  | 4 |  | 1 |  |
+| 100-P3 | Isaiah Bennett | 1.4 | 6 | 10 |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  | 6 |  | 1 |  |  |  |
+| 100-P4 | The riot cop kicked half a block | 2.6 | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-P5 | The person awake at the window | tearing 3 | 2 |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  | 2 |  |  | 2 |  |  |  |
+| 100-P6 | Geneva Windrow | convention 2 | 28 | 61 | 7 |  | 1 | 1 | 2 | 5 |  |  |  |  |  | 6 | 7 | 8 | 9 | 2 | 3 |  | 2 |  |
+| 100-P7 | The shooter, no face shown | hall afterward 5 | 1 | 9 |  |  |  |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-P8 | Officer Webb | debate 6 | 1 | 9 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| 100-P9 | Diana (Ahdia Prime) |  |  | 20 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-P10 | The desk sergeant | station 2 | 1 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| 100-P11 | The convention security lead | convention 2 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |
+| 100-P12 | Geneva's staffer | backstage scene 3 | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-P13 | Isaiah Bennett's mother | backstage scene 6 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |
+| 100-P14 | The guard put on the lighting rig | speech and 6 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 1 |  |  |  |  |
+| 100-P15 | The kid with the backpack |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-P16 | The head of state who has missed three events |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-P17 | The detective who questions Ben |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-P18 | The legal-aid lawyer |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-P19 | The cop who complains about his overtime | move 13 1b | 2 |  |  |  |  |  |  |  | 1 |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  |
+| 100-P20 | Ben's old army friend who dispatches guards | move 14 1 | 1 |  |  |  | 1 |  |  |  |  |  |  |  |  | 1 | 1 | 1 |  |  |  |  |  |  |
+| 100-P21 | The depot clerk behind the glass | move 14 3 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-P22 | The woman who spits at Ben's feet | move 14 4 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-P23 | Leah's new manager | move 13 0 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| 100-P24 | The cop at the ball who squints at Korede | move 15 3 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
+| 100-P25 | The person in the bleachers who shouts "Fake news!" | move 16 5 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
+| 100-P26 | The guard who apologizes to Ben | move 16 6 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
+| 100-P29 | The person on the ground Leah steps in for | move 17 2a | 1 |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 100-P30 | The cop Leah tells to stop | move 17 2a | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |
+| 100-P31 | The cop who takes Leah's phone and punches her | move 17 4 | 5 | 2 |  |  |  |  |  | 1 |  |  |  |  | 1 | 1 |  | 3 | 1 |  | 1 |  |  |  |
 
 ## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 61 | 72 | 6 |  |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 19 | 16 | 2 |  |
-| 180-5 | Regular police officers | 32 | 15 | 3 |  |
-| 180-12 | Cosmic beings | 5 | 43 |  |  |
-| 180-13 | Kain's copies | 3 | 9 | 1 |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | In this class |
+|---|---|---|---|---|---|---|---|
+| 180-1 | THE POLICE, everything | 1.9 | 61 | 72 | 6 |  | 61 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | debate 9 | 19 | 16 | 2 |  | 19 |
+| 180-5 | Regular police officers | 1.9 | 32 | 15 | 3 |  | 32 |
+| 180-12 | Cosmic beings | tearing 4 | 5 | 43 |  |  | 5 |
+| 180-13 | Kain's copies | debate 9 | 3 | 9 | 1 |  | 3 |
 
 ## 190 Groups with no countable members (crowds, squads of police)
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 190-9 | The people of Caledonia | 1 |  |  |  |
-| 190-16 | CADENS staff |  |  | 3 |  |
-| 190-18 | CADENS operatives by codename | 1 |  | 1 |  |
-| 190-P1 | The marchers | 10 | 10 |  |  |
-| 190-P2 | The riot police at the march | 8 | 3 |  |  |
-| 190-P3 | The marchers' families at the station | 1 |  |  |  |
-| 190-P4 | The people Victor meets in holding | 2 |  |  |  |
-| 190-P5 | Geneva's staff | 1 |  |  |  |
-| 190-P6 | The convention crowd | 8 |  |  |  |
-| 190-P7 | The medics in the hall | 1 |  |  |  |
-| 190-P8 | The regulars at Leah's counter | 2 |  | 2 |  |
-| 190-P9 | The two cops who order from Leah every morning |  |  | 2 |  |
-| 190-P10 | The people of Caledonia crying over Geneva's death | 2 | 1 | 1 |  |
-| 190-P11 | Kain's private security at the rally | 6 |  |  |  |
-| 190-P12 | The crowd at Kain's rally | 1 |  |  |  |
-| 190-P14 | The cops on the convention hall cordon | 2 |  |  |  |
-| 190-P15 | The cops at the ball | 3 | 1 |  |  |
-| 190-P16 | The Secretary of Defense's own security | 1 |  |  |  |
-| 190-P17 | The crowd at Kain's town hall | 4 |  |  |  |
-| 190-P22 | The police at the roundup | 4 |  |  |  |
-| 190-P23 | The people held with Leah | 9 | 5 |  |  |
-| 190-P24 | The cops guarding the arena parking structure | 8 | 1 |  |  |
-| 190-P25 | The two marchers who get Leah's phone out | 2 | 1 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Looks | Body | Mind | Hand-to-hand move | Speaks | Acts | Used | Knows | Setup planted | Setup returns | Theme |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 190-9 | The people of Caledonia | move 13 6 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  | 1 |
+| 190-16 | CADENS staff | move 20 2 | 2 |  | 3 |  |  |  | 1 |  |  |  |  | 1 | 1 |  |  |  |
+| 190-18 | CADENS operatives by codename | treatment 8 | 1 |  | 1 |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |
+| 190-P1 | The marchers | 1.4 | 14 | 10 |  |  |  |  | 2 |  |  | 1 | 5 | 7 | 1 |  |  | 3 |
+| 190-P2 | The riot police at the march | 1.9 | 9 | 3 |  |  |  | 1 |  |  |  |  | 4 | 4 |  |  |  | 3 |
+| 190-P3 | The marchers' families at the station | station 1 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| 190-P4 | The people Victor meets in holding | station 2 | 2 |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |
+| 190-P5 | Geneva's staff | backstage scene 6 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| 190-P6 | The convention crowd | speech and 1 | 8 |  |  |  |  |  |  |  |  | 1 | 5 | 1 | 1 |  |  | 2 |
+| 190-P7 | The medics in the hall | hall afterward 6 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| 190-P8 | The regulars at Leah's counter | debate 7 | 2 |  | 2 |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |
+| 190-P9 | The two cops who order from Leah every morning |  |  |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 190-P10 | The people of Caledonia crying over Geneva's death | move 12 5 | 2 | 1 | 1 |  |  |  |  |  |  |  |  | 2 |  |  |  | 1 |
+| 190-P11 | Kain's private security at the rally | move 12 2 | 6 |  |  |  |  |  |  | 1 |  | 2 | 6 | 1 |  |  |  |  |
+| 190-P12 | The crowd at Kain's rally | move 12 3 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  | 1 |
+| 190-P14 | The cops on the convention hall cordon | move 13 1 | 2 |  |  |  |  |  |  |  |  | 1 |  | 2 |  |  |  |  |
+| 190-P15 | The cops at the ball | move 15 1 | 3 | 1 |  |  |  |  |  |  |  | 1 | 1 | 1 |  |  |  | 1 |
+| 190-P16 | The Secretary of Defense's own security | move 15 2 | 1 |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |
+| 190-P17 | The crowd at Kain's town hall | move 16 2 | 4 |  |  |  |  |  |  |  |  |  | 3 | 1 |  |  |  | 1 |
+| 190-P22 | The police at the roundup | move 17 1 | 4 |  |  |  |  |  |  |  | 1 |  | 3 | 1 |  |  |  | 4 |
+| 190-P23 | The people held with Leah | move 17 3 | 9 | 5 |  |  | 2 |  | 2 |  |  |  | 2 | 5 | 2 |  |  | 3 |
+| 190-P24 | The cops guarding the arena parking structure | move 17 3b | 8 | 1 |  |  |  |  | 2 |  |  |  | 5 |  | 1 |  |  | 5 |
+| 190-P25 | The two marchers who get Leah's phone out | move 17 4 | 2 | 1 |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  | 1 |
 
 ## 195 Beings that are not people
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 195-8 | Bellatrix | 5 | 43 |  |  |
-| 195-P1 | The whole being Eidolon is torn from | 6 | 2 |  |  |
-| 195-P2 | The other colours, scattered when fear is torn out | 2 |  |  |  |
-| 195-P3 | The city's dogs | 2 |  |  |  |
-| 195-P4 | Eidolon | 11 | 47 | 3 |  |
-| 195-P5 | The Helminth |  | 6 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Looks | Body | Mind | Uses ability | Ability limit | Relationship | Acts | Used | Setup planted | Setup returns | Pays off | Theme |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 195-8 | Bellatrix | tearing 4 | 5 | 43 |  |  | 1 |  |  | 1 | 1 |  | 2 | 4 |  |  |  |  | 2 |
+| 195-P1 | The whole being Eidolon is torn from | move 19 9 | 6 | 2 |  |  | 1 | 1 | 1 |  | 1 |  | 1 | 2 | 1 |  |  |  | 1 |
+| 195-P2 | The other colours, scattered when fear is torn out | tearing 6 | 2 |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |
+| 195-P3 | The city's dogs | move 13 6 | 2 |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |
+| 195-P4 | Eidolon | hall afterward 1 | 15 | 48 | 3 |  | 2 |  |  |  |  | 1 | 2 | 6 | 3 | 5 | 2 | 1 | 3 |
+| 195-P5 | The Helminth |  |  | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ## 210 Tech: FAERIS and its parts
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 210-1 | FAERIS drone (the unit that tracks Ahdia) | 2 | 1 |  |  |
-| 210-2 | FAERIS | 1 | 39 | 1 |  |
-| 210-5 | AR-Ryu |  | 2 |  |  |
-| 210-P1 | Tess's own FAERIS drone | 7 | 11 | 1 |  |
-| 210-P2 | Mother FAERIS |  | 4 |  |  |
-| 210-P3 | Ryu's own FAERIS drone |  | 2 |  |  |
-| 210-P4 | The FAERIS drones as a flock |  | 2 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Uses ability | Ability limit | Relationship | Acts | Used |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 210-1 | FAERIS drone (the unit that tracks Ahdia) | debate 1 | 2 | 1 |  |  |  | 1 |  |  |  | 2 |
+| 210-2 | FAERIS | debate 1 | 1 | 39 | 1 |  | 1 |  |  |  |  |  |
+| 210-5 | AR-Ryu |  |  | 2 |  |  |  |  |  |  |  |  |
+| 210-P1 | Tess's own FAERIS drone | debate 1 | 10 | 11 | 1 |  |  | 2 | 1 | 1 | 3 | 7 |
+| 210-P2 | Mother FAERIS |  |  | 4 |  |  |  |  |  |  |  |  |
+| 210-P3 | Ryu's own FAERIS drone | move 20 8 | 2 | 2 |  |  |  |  |  |  |  | 2 |
+| 210-P4 | The FAERIS drones as a flock |  |  | 2 |  |  |  |  |  |  |  |  |
 
 ## 220 Tech: suits and powered gear
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 220-3 | The squad's infrared goggles | 2 | 1 |  |  |
-| 220-7 | HUD visor | 3 | 3 | 1 |  |
-| 220-11 | Tess's armor | 1 |  |  |  |
-| 220-P1 | The battlesuit palm button | 1 | 2 | 2 |  |
-| 220-P2 | The squad's battle suits | 8 | 4 | 3 |  |
-| 220-P3 | The suit stripes, one colour per member | 7 | 2 | 1 |  |
-| 220-P4 | The squad's original suits | 4 | 1 | 3 |  |
-| 220-P5 | The squad's communicators | 2 | 1 | 3 |  |
-| 220-P6 | The authorization circuitry in the CADENS battle suit | 1 | 1 | 1 |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Looks | Wears | Used | Setup planted | Pays off |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 220-3 | The squad's infrared goggles | move 18 3 | 2 | 1 |  |  |  |  | 2 |  |  |
+| 220-7 | HUD visor | move 18 3 | 3 | 3 | 1 |  |  |  | 3 |  |  |
+| 220-11 | Tess's armor | debate 3 | 1 |  |  |  |  |  | 1 |  |  |
+| 220-P1 | The battlesuit palm button | debate 8 | 1 | 2 | 2 |  |  |  | 1 |  |  |
+| 220-P2 | The squad's battle suits | 2.2 | 8 | 4 | 3 |  | 1 | 4 | 5 |  |  |
+| 220-P3 | The suit stripes, one colour per member | 2.2 | 7 | 2 | 1 |  |  | 8 | 3 | 2 | 1 |
+| 220-P4 | The squad's original suits | move 12 2 | 4 | 1 | 3 |  |  | 4 |  |  |  |
+| 220-P5 | The squad's communicators | move 12 2 | 2 | 1 | 3 |  |  |  | 2 |  |  |
+| 220-P6 | The authorization circuitry in the CADENS battle suit | move 19 3 | 1 | 1 | 1 |  |  |  | 1 |  |  |
 
 ## 230 Tech: medical
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 230-4 | CR-7 | 5 | 15 |  |  |
-| 230-10 | Ahdia's biometrics on Ryu's screen | 2 |  | 1 |  |
-| 230-22 | The eight autoinjectors | 1 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Ability limit | Used |
+|---|---|---|---|---|---|---|---|---|---|
+| 230-4 | CR-7 | treatment 2 | 6 | 15 |  |  | 1 | 1 | 5 |
+| 230-10 | Ahdia's biometrics on Ryu's screen | treatment 4 | 2 |  | 1 |  |  |  | 2 |
+| 230-22 | The eight autoinjectors | treatment 3 | 1 |  |  |  |  |  | 1 |
+| 230-P1 | The CR-7 auto injector Ruth takes | move 20 7 | 2 | 2 |  |  |  |  | 2 |
 
 ## 240 Tech: vehicles
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 240-P1 | The bus home from the ball | 1 |  |  |  |
-| 240-P3 | The police vans at the roundup | 2 |  |  |  |
-| 240-P4 | The buses the detainees are moved in | 3 | 1 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+|---|---|---|---|---|---|---|---|
+| 240-P1 | The bus home from the ball | move 15 7 | 1 |  |  |  | 1 |
+| 240-P3 | The police vans at the roundup | move 17 1 | 2 |  |  |  | 2 |
+| 240-P4 | The buses the detainees are moved in | move 17 3 | 3 | 1 |  |  | 3 |
 
 ## 250 Tech: surveillance and communications
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 250-13 | Ryu's tablet | 1 |  |  |  |
-| 250-17 | The squad's earpieces | 1 |  | 4 |  |
-| 250-P1 | The TV over Leah's counter |  |  | 2 |  |
-| 250-P2 | The station lobby TV |  |  | 1 |  |
-| 250-P3 | The wall of screens at CADENS |  |  | 1 |  |
-| 250-P4 | The penthouse TV | 1 |  |  |  |
-| 250-P5 | The news broadcast playing in Firas's office |  | 1 | 2 |  |
-| 250-P6 | The spotlights at the rally | 1 |  |  |  |
-| 250-P7 | The screen over the square | 1 |  |  |  |
-| 250-P8 | Leta's bullhorn | 1 |  |  |  |
-| 250-P9 | The town hall microphone | 2 |  |  |  |
-| 250-P12 | The cameras where Leah is held | 1 | 1 |  |  |
-| 250-P13 | Ruth and Tess's comms inside CADENS, through the drone | 1 | 1 | 1 |  |
-| 250-P14 | The CADENS reading over Caledonia since the shooting | 1 | 1 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Pays off |
+|---|---|---|---|---|---|---|---|---|
+| 250-13 | Ryu's tablet | treatment 4 | 1 |  |  |  | 1 |  |
+| 250-17 | The squad's earpieces | move 19 10 | 2 |  | 4 |  | 2 |  |
+| 250-P1 | The TV over Leah's counter |  |  |  | 2 |  |  |  |
+| 250-P2 | The station lobby TV |  |  |  | 1 |  |  |  |
+| 250-P3 | The wall of screens at CADENS |  |  |  | 1 |  |  |  |
+| 250-P4 | The penthouse TV | move 12 6 | 1 |  |  |  | 1 |  |
+| 250-P5 | The news broadcast playing in Firas's office |  |  | 1 | 2 |  |  |  |
+| 250-P6 | The spotlights at the rally | move 12 4 | 1 |  |  |  | 1 |  |
+| 250-P7 | The screen over the square | move 12 5 | 1 |  |  |  | 1 |  |
+| 250-P8 | Leta's bullhorn | move 13 6 | 1 |  |  |  | 1 |  |
+| 250-P9 | The town hall microphone | move 16 2 | 2 |  |  |  | 2 |  |
+| 250-P12 | The cameras where Leah is held | move 18 2 | 1 | 1 |  |  | 1 |  |
+| 250-P13 | Ruth and Tess's comms inside CADENS, through the drone | move 19 10 | 1 | 1 | 1 |  |  | 1 |
+| 250-P14 | The CADENS reading over Caledonia since the shooting | move 19 9a | 1 | 1 |  |  | 1 |  |
 
 ## 260 Tech: other devices
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 260-P1 | The mini sun |  | 5 |  |  |
-| 260-P2 | The sound cannon (LRAD) | 1 | 2 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+|---|---|---|---|---|---|---|---|
+| 260-P1 | The mini sun |  |  | 5 |  |  |  |
+| 260-P2 | The sound cannon (LRAD) | move 17 1 | 1 | 2 |  |  | 1 |
 
 ## 311 Props, weapons: firearms and launchers
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 311-P1 | The cop's holstered gun at the counter |  |  | 1 |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |  |
+|---|---|---|---|---|---|---|
+| 311-P1 | The cop's holstered gun at the counter |  |  |  | 1 |  |  |
 
 ## 312 Props, weapons: blades
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 312-P1 | The knife that cuts the ties | 1 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+|---|---|---|---|---|---|---|---|
+| 312-P1 | The knife that cuts the ties | move 18 4 | 1 |  |  |  | 1 |
 
 ## 313 Props, weapons: blunt and improvised
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 313-7 | Crimson Sable's rebar staff |  | 2 |  |  |
-| 313-P1 | Riot batons | 2 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+|---|---|---|---|---|---|---|---|
+| 313-7 | Crimson Sable's rebar staff |  |  | 2 |  |  |  |
+| 313-P1 | Riot batons | debate 2 | 2 |  |  |  | 2 |
 
 ## 314 Props, weapons: grenades and smoke
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 314-1 | Smoke grenades | 4 | 1 |  |  |
-| 314-2 | Flashbang | 1 |  |  |  |
-| 314-P1 | Tear gas | 1 | 2 |  |  |
-| 314-P2 | Pepper balls | 1 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+|---|---|---|---|---|---|---|---|
+| 314-1 | Smoke grenades | move 18 3 | 4 | 1 |  |  | 4 |
+| 314-2 | Flashbang | move 17 1 | 1 |  |  |  | 1 |
+| 314-P1 | Tear gas | move 17 1 | 1 | 2 |  |  | 1 |
+| 314-P2 | Pepper balls | move 17 1 | 1 |  |  |  | 1 |
 
 ## 320 Props: artifacts
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 320-5 | The Hyper Seed |  | 16 |  |  |
-| 320-7 | The Heart of Tamois | 1 | 1 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+|---|---|---|---|---|---|---|---|
+| 320-5 | The Hyper Seed |  |  | 16 |  |  |  |
+| 320-7 | The Heart of Tamois | debate 9 | 1 | 1 |  |  | 1 |
 
 ## 330 Props: phones, drives, documents
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 330-3 | Ahdia's phone | 3 |  |  |  |
-| 330-9 | Ryu's presentation |  | 1 |  |  |
-| 330-20 | Tess's phone | 10 |  | 1 |  |
-| 330-21 | Leah's phone | 7 |  |  |  |
-| 330-P1 | Korede's phone and stream | 6 | 3 |  |  |
-| 330-P2 | Tess's phone, years ago | 5 |  |  |  |
-| 330-P3 | Leah's keys | 1 |  |  |  |
-| 330-P4 | Geneva's printed speech | 6 |  |  |  |
-| 330-P5 | The crossed-out page Bourn keeps | 5 |  | 1 |  |
-| 330-P6 | The phone left recording on the hall floor | 1 |  |  |  |
-| 330-P8 | The CADENS floor plan Tess reads from |  |  | 1 |  |
-| 330-P10 | Ben's cheque from Kain's foundation | 6 |  |  |  |
-| 330-P11 | The chief's voicemail to Tess | 2 |  |  |  |
-| 330-P12 | The prom night pictures | 1 |  |  |  |
-| 330-P13 | The clip of Ben and the cheque | 1 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Looks | Used | Setup planted | Setup returns | Theme |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 330-3 | Ahdia's phone | treatment 1 | 3 |  |  |  |  | 3 |  |  |  |
+| 330-9 | Ryu's presentation |  |  | 1 |  |  |  |  |  |  |  |
+| 330-20 | Tess's phone | debate 1 | 10 |  | 1 |  |  | 10 |  |  |  |
+| 330-21 | Leah's phone | debate 11 | 7 |  |  |  |  | 7 |  |  |  |
+| 330-P1 | Korede's phone and stream | 1.5 | 6 | 3 |  |  |  | 6 | 1 |  |  |
+| 330-P2 | Tess's phone, years ago | 3.1 | 5 |  |  |  | 1 | 5 |  |  |  |
+| 330-P3 | Leah's keys | station 6 | 1 |  |  |  |  | 1 |  |  |  |
+| 330-P4 | Geneva's printed speech | backstage scene 1 | 6 |  |  |  |  | 6 |  |  |  |
+| 330-P5 | The crossed-out page Bourn keeps | backstage scene 1 | 5 |  | 1 |  |  | 5 | 2 | 2 |  |
+| 330-P6 | The phone left recording on the hall floor | hall afterward 9 | 1 |  |  |  |  | 1 |  |  | 1 |
+| 330-P8 | The CADENS floor plan Tess reads from |  |  |  | 1 |  |  |  |  |  |  |
+| 330-P10 | Ben's cheque from Kain's foundation | move 14 3 | 6 |  |  |  |  | 6 |  |  |  |
+| 330-P11 | The chief's voicemail to Tess | Ruth and Tess confrontation 5 | 2 |  |  |  |  | 2 |  |  |  |
+| 330-P12 | The prom night pictures | dress-up 3 | 1 |  |  |  |  | 1 |  |  |  |
+| 330-P13 | The clip of Ben and the cheque | move 16 7 | 1 |  |  |  |  | 1 |  |  |  |
 
 ## 340 Props: clothing and worn items
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 340-1 | Firas's ski mask |  | 3 |  |  |
-| 340-5 | The squad's masks | 3 |  |  |  |
-| 340-16 | Tess's hood | 3 |  |  |  |
-| 340-27 | Ryu's badge |  | 1 |  |  |
-| 340-31 | Leah's red dress | 1 |  |  |  |
-| 340-39 | Leah's boots with derby laces | 2 |  |  |  |
-| 340-45 | Ryu's tie | 2 |  |  |  |
-| 340-46 | Ben's old vest | 1 |  |  |  |
-| 340-47 | Leah's skating pads | 1 |  |  |  |
-| 340-48 | Ruth's rebuilt harness | 1 |  |  |  |
-| 340-P1 | Ben's security suit, earpiece and lanyard | 1 |  | 1 |  |
-| 340-P2 | Geneva's shoes | 1 |  |  |  |
-| 340-P3 | Bourn's collar and jacket | 2 |  |  |  |
-| 340-P4 | Ahdia's bathrobe and slippers | 4 | 1 |  |  |
-| 340-P5 | The TRIOMF Security jacket | 6 |  |  |  |
-| 340-P6 | The dress Tess wears to the ball | 4 | 2 |  |  |
-| 340-P7 | Victor's tux, lent to Korede | 4 | 1 |  |  |
-| 340-P8 | Tess's heels at the ball | 3 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Wears | Used |
+|---|---|---|---|---|---|---|---|---|
+| 340-1 | Firas's ski mask |  |  | 3 |  |  |  |  |
+| 340-5 | The squad's masks | debate 2 | 3 |  |  |  | 1 | 2 |
+| 340-16 | Tess's hood | debate 3 | 3 |  |  |  | 3 |  |
+| 340-27 | Ryu's badge |  |  | 1 |  |  |  |  |
+| 340-31 | Leah's red dress | Ruth and Tess confrontation 6 | 1 |  |  |  |  | 1 |
+| 340-39 | Leah's boots with derby laces | debate 3 | 2 |  |  |  | 1 | 1 |
+| 340-45 | Ryu's tie | treatment 6 | 2 |  |  |  | 2 |  |
+| 340-46 | Ben's old vest | debate 3 | 1 |  |  |  |  | 1 |
+| 340-47 | Leah's skating pads | debate 3 | 1 |  |  |  |  | 1 |
+| 340-48 | Ruth's rebuilt harness | debate 3 | 1 |  |  |  |  | 1 |
+| 340-P1 | Ben's security suit, earpiece and lanyard | convention 1 | 1 |  | 1 |  | 1 |  |
+| 340-P2 | Geneva's shoes | backstage scene 7 | 1 |  |  |  | 1 |  |
+| 340-P3 | Bourn's collar and jacket | backstage scene 7 | 2 |  |  |  |  | 2 |
+| 340-P4 | Ahdia's bathrobe and slippers | debate 1 | 4 | 1 |  |  | 4 |  |
+| 340-P5 | The TRIOMF Security jacket | move 14 2 | 6 |  |  |  | 2 | 4 |
+| 340-P6 | The dress Tess wears to the ball | dress-up 1 | 4 | 2 |  |  | 3 | 1 |
+| 340-P7 | Victor's tux, lent to Korede | dress-up 2 | 4 | 1 |  |  | 2 | 2 |
+| 340-P8 | Tess's heels at the ball | move 15 5a | 3 |  |  |  |  | 3 |
 
 ## 350 Props: personal and household
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 350-14 | Ruth's medical bag | 2 |  |  |  |
-| 350-15 | Ahdia's couch | 1 |  |  |  |
-| 350-24 | Ahdia's snacks and drinks | 3 |  |  |  |
-| 350-35 | The Academy mats |  |  | 1 |  |
-| 350-36 | The plyo box |  |  | 1 |  |
-| 350-39 | Firas's filing cabinet |  |  | 2 |  |
-| 350-41 | The Academy's air-conditioning unit |  |  | 1 |  |
-| 350-61 | Tess's futon | 1 |  |  |  |
-| 350-93 | The Academy couch |  |  | 1 |  |
-| 350-95 | The Academy mirrors |  |  | 1 |  |
-| 350-116 | The Academy whiteboard |  |  | 1 |  |
-| 350-132 | The podium and flags at Kain's press conference |  |  | 1 |  |
-| 350-134 | The dagger on Firas's filing cabinet |  | 4 | 2 |  |
-| 350-P1 | The shape with too many sides | 1 |  |  |  |
-| 350-P2 | Ryu's lunch bag and ice pack | 2 |  | 1 |  |
-| 350-P3 | Leah's bail money in singles | 1 |  |  |  |
-| 350-P4 | The Geneva banners | 1 |  |  |  |
-| 350-P5 | Geneva's vending-machine dinner | 2 |  |  |  |
-| 350-P6 | The convention podium | 3 |  |  |  |
-| 350-P7 | Victor's box of pastries |  |  | 1 |  |
-| 350-P8 | Jericho's drawing on the glass | 2 |  | 1 |  |
-| 350-P9 | A stranger's TV seen through a window |  |  | 2 |  |
-| 350-P10 | The pictures in the Academy |  |  | 1 |  |
-| 350-P11 | The glass in front of Kain's podium | 1 |  |  |  |
-| 350-P12 | Kain's podium at the rally | 2 |  |  |  |
-| 350-P13 | The Windrow shrine | 2 |  |  |  |
-| 350-P14 | Leah's cardboard trays of coffee | 6 |  |  |  |
-| 350-P15 | The depot's job board | 1 |  |  |  |
-| 350-P16 | Leah's garment bags | 1 |  |  |  |
-| 350-P17 | The head table at the ball | 3 |  |  |  |
-| 350-P18 | Ryu's treatment case | 1 |  |  |  |
-| 350-P19 | Leah's name tag at the new shop | 1 |  |  |  |
-| 350-P21 | The bin of confiscated phones | 2 |  |  |  |
-| 350-P22 | Kain's podium the morning after the arena | 1 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Setup planted | Pays off |
+|---|---|---|---|---|---|---|---|---|---|
+| 350-14 | Ruth's medical bag | move 18 7 | 2 |  |  |  | 2 |  |  |
+| 350-15 | Ahdia's couch | debate 7 | 1 |  |  |  | 1 |  |  |
+| 350-24 | Ahdia's snacks and drinks | debate 10 | 3 |  |  |  | 3 |  |  |
+| 350-35 | The Academy mats |  |  |  | 1 |  |  |  |  |
+| 350-36 | The plyo box |  |  |  | 1 |  |  |  |  |
+| 350-39 | Firas's filing cabinet |  |  |  | 2 |  |  |  |  |
+| 350-41 | The Academy's air-conditioning unit |  |  |  | 1 |  |  |  |  |
+| 350-61 | Tess's futon | dinner at Tess's 1 | 1 |  |  |  | 1 |  |  |
+| 350-93 | The Academy couch |  |  |  | 1 |  |  |  |  |
+| 350-95 | The Academy mirrors |  |  |  | 1 |  |  |  |  |
+| 350-116 | The Academy whiteboard |  |  |  | 1 |  |  |  |  |
+| 350-132 | The podium and flags at Kain's press conference |  |  |  | 1 |  |  |  |  |
+| 350-134 | The dagger on Firas's filing cabinet |  |  | 4 | 2 |  |  |  |  |
+| 350-P1 | The shape with too many sides | tearing 9 | 1 |  |  |  | 1 |  |  |
+| 350-P2 | Ryu's lunch bag and ice pack | treatment 2 | 2 |  | 1 |  | 2 |  |  |
+| 350-P3 | Leah's bail money in singles | station 1 | 1 |  |  |  | 1 |  |  |
+| 350-P4 | The Geneva banners | convention 2 | 1 |  |  |  | 1 |  |  |
+| 350-P5 | Geneva's vending-machine dinner | backstage scene 1 | 2 |  |  |  | 2 |  |  |
+| 350-P6 | The convention podium | backstage scene 4 | 3 |  |  |  | 3 |  |  |
+| 350-P7 | Victor's box of pastries |  |  |  | 1 |  |  |  |  |
+| 350-P8 | Jericho's drawing on the glass | move 19 9 | 2 |  | 1 |  | 2 |  |  |
+| 350-P9 | A stranger's TV seen through a window |  |  |  | 2 |  |  |  |  |
+| 350-P10 | The pictures in the Academy |  |  |  | 1 |  |  |  |  |
+| 350-P11 | The glass in front of Kain's podium | move 12 2 | 1 |  |  |  | 1 |  |  |
+| 350-P12 | Kain's podium at the rally | move 12 2 | 2 |  |  |  | 2 |  |  |
+| 350-P13 | The Windrow shrine | move 12 5 | 2 |  |  |  | 2 |  |  |
+| 350-P14 | Leah's cardboard trays of coffee | move 13 1 | 6 |  |  |  | 6 |  |  |
+| 350-P15 | The depot's job board | move 14 3 | 1 |  |  |  | 1 |  |  |
+| 350-P16 | Leah's garment bags | dress-up 1 | 1 |  |  |  | 1 |  |  |
+| 350-P17 | The head table at the ball | move 15 2 | 3 |  |  |  | 3 |  |  |
+| 350-P18 | Ryu's treatment case | move 17 5 | 1 |  |  |  | 1 |  |  |
+| 350-P19 | Leah's name tag at the new shop | move 13 0 | 1 |  |  |  | 1 |  |  |
+| 350-P21 | The bin of confiscated phones | move 17 4a | 2 |  |  |  | 1 | 1 | 1 |
+| 350-P22 | Kain's podium the morning after the arena | move 18 8 | 1 |  |  |  | 1 |  |  |
+| 350-P23 | Leah's knee brace | move 20 10 | 1 |  |  |  | 1 |  |  |
 
 ## 360 Props: restraints and fixtures
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 360-8 | Zip ties | 7 |  |  | 1 |
-| 360-P1 | Riot shields | 2 | 1 |  |  |
-| 360-P2 | The police tape around the convention hall | 2 |  |  |  |
-| 360-P3 | The drainpipe at the mansion | 1 | 1 |  |  |
-| 360-P4 | The arena's barrier arms | 1 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+|---|---|---|---|---|---|---|---|
+| 360-8 | Zip ties | move 17 1 | 7 |  |  | 1 | 7 |
+| 360-P1 | Riot shields | 2.6 | 2 | 1 |  |  | 2 |
+| 360-P2 | The police tape around the convention hall | move 13 1 | 2 |  |  |  | 2 |
+| 360-P3 | The drainpipe at the mansion | move 15 5a | 1 | 1 |  |  | 1 |
+| 360-P4 | The arena's barrier arms | move 18 4 | 1 |  |  |  | 1 |
 
 ## 410 Places: city and public
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 410-1 | Caledonia | 7 | 5 | 2 |  |
-| 410-26 | The Bean Post | 1 |  | 4 |  |
-| 410-27 | The community center, Old Caledonia |  | 1 | 1 |  |
-| 410-P1 | The march route, worst-off blocks to gentrified | 1 |  |  |  |
-| 410-P2 | The street where the police line closes | 1 |  |  |  |
-| 410-P3 | The rooftop gap in the flashback | 3 |  |  |  |
-| 410-P4 | The police station (desk, lobby, interview room, steps) | 4 | 8 | 3 |  |
-| 410-P5 | The convention center | 10 | 2 | 1 |  |
-| 410-P6 | The door with Geneva's name, backstage | 1 |  |  |  |
-| 410-P7 | Geneva's dressing room | 3 |  |  |  |
-| 410-P8 | The convention hall: stage, aisle and wings | 17 |  |  |  |
-| 410-P9 | The lighting rig and catwalk | 5 |  | 1 |  |
-| 410-P10 | The street light Ruth swings from |  |  | 1 |  |
-| 410-P11 | The rooftops of the squad's training runs | 4 |  | 5 |  |
-| 410-P12 | The square where Kain holds his rally | 3 |  |  |  |
-| 410-P13 | The coffee shop near the convention center | 2 |  |  |  |
-| 410-P14 | The boxing gym | 1 |  |  |  |
-| 410-P15 | Kain's event, the outer ring | 1 |  |  |  |
-| 410-P16 | The security outfit's depot | 1 |  |  |  |
-| 410-P17 | The mansion where the ball is held | 10 | 1 |  |  |
-| 410-P18 | The high-school gym of Kain's town hall | 6 |  |  |  |
-| 410-P21 | The street of the demonstration that is rounded up | 5 |  |  |  |
-| 410-P22 | The arena parking structure | 15 | 5 |  | 1 |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Looks | Used | Theme |
+|---|---|---|---|---|---|---|---|---|---|
+| 410-1 | Caledonia | 1.7 | 7 | 5 | 3 |  | 2 | 5 | 1 |
+| 410-26 | The Bean Post | debate 7 | 1 |  | 4 |  |  | 1 |  |
+| 410-27 | The community center, Old Caledonia | 1.6 | 1 | 1 | 1 |  |  | 1 |  |
+| 410-P1 | The march route, worst-off blocks to gentrified | 1.7 | 1 |  |  |  | 1 |  |  |
+| 410-P2 | The street where the police line closes | 1.9 | 1 |  |  |  |  | 1 |  |
+| 410-P3 | The rooftop gap in the flashback | 3.2 | 3 |  |  |  |  | 3 |  |
+| 410-P4 | The police station (desk, lobby, interview room, steps) | debate 11 | 5 | 8 | 3 |  |  | 5 |  |
+| 410-P5 | The convention center | treatment 8 | 10 | 2 | 1 |  |  | 10 |  |
+| 410-P6 | The door with Geneva's name, backstage | convention 6 | 1 |  |  |  |  | 1 |  |
+| 410-P7 | Geneva's dressing room | backstage scene 1 | 3 |  |  |  |  | 3 |  |
+| 410-P8 | The convention hall: stage, aisle and wings | speech and 1 | 17 |  |  |  |  | 17 |  |
+| 410-P9 | The lighting rig and catwalk | speech and 6 | 5 |  | 1 |  |  | 5 |  |
+| 410-P10 | The street light Ruth swings from |  |  |  | 1 |  |  |  |  |
+| 410-P11 | The rooftops of the squad's training runs | move 12 2 | 4 |  | 5 |  |  | 4 |  |
+| 410-P12 | The square where Kain holds his rally | move 12 2 | 3 |  |  |  |  | 3 |  |
+| 410-P13 | The coffee shop near the convention center | move 13 0 | 2 |  |  |  |  | 2 |  |
+| 410-P14 | The boxing gym | move 14 1 | 1 |  |  |  |  | 1 |  |
+| 410-P15 | Kain's event, the outer ring | move 14 2 | 1 |  |  |  |  | 1 |  |
+| 410-P16 | The security outfit's depot | move 14 3 | 1 |  |  |  |  | 1 |  |
+| 410-P17 | The mansion where the ball is held | move 15 1 | 10 | 1 |  |  |  | 10 |  |
+| 410-P18 | The high-school gym of Kain's town hall | move 16 2 | 6 |  |  |  |  | 6 |  |
+| 410-P21 | The street of the demonstration that is rounded up | move 17 1 | 5 |  |  |  |  | 5 |  |
+| 410-P22 | The arena parking structure | move 17 3b | 15 | 5 |  | 1 |  | 15 |  |
 
 ## 420 Places: homes
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 34 | 18 | 4 |  |
-| 420-8 | Ahdia's kitchen | 2 |  |  |  |
-| 420-10 | Tess's studio | 9 |  |  |  |
-| 420-P1 | The bathroom mirror | 2 | 4 |  |  |
-| 420-P2 | Ahdia's room | 7 | 2 | 2 |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Acts | Used |
+|---|---|---|---|---|---|---|---|---|
+| 420-2 | Ahdia's penthouse | debate 1 | 37 | 18 | 4 |  |  | 37 |
+| 420-8 | Ahdia's kitchen | debate 7 | 2 |  |  |  |  | 2 |
+| 420-10 | Tess's studio | dinner at Tess's 1 | 9 |  |  |  |  | 9 |
+| 420-P1 | The bathroom mirror | 1.1 | 2 | 4 |  |  | 1 | 2 |
+| 420-P2 | Ahdia's room | debate 12 | 9 | 2 | 2 |  |  | 9 |
 
 ## 430 Places: the Academy
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 430-1 | The parkour school (the Academy) | 1 | 10 | 4 |  |
-| 430-2 | Firas's office at the Academy |  |  | 7 |  |
-| 430-3 | The Academy climbing wall |  |  | 1 |  |
-| 430-5 | The room over the Academy office |  |  | 1 |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+|---|---|---|---|---|---|---|---|
+| 430-1 | The parkour school (the Academy) | move 19 14 | 1 | 10 | 5 |  | 1 |
+| 430-2 | Firas's office at the Academy |  |  |  | 7 |  |  |
+| 430-3 | The Academy climbing wall |  |  |  | 1 |  |  |
+| 430-5 | The room over the Academy office |  |  |  | 1 |  |  |
 
 ## 440 Places: CADENS sites
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 440-2 | The CADENS facility as a whole | 2 |  | 6 |  |
-| 440-5 | CADENS corridors |  |  | 1 |  |
-| 440-22 | Bourn's office |  |  | 1 |  |
-| 440-P1 | The MCC | 2 | 12 |  |  |
-| 440-P2 | The glass-sided lab where Jericho works | 5 |  | 3 |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+|---|---|---|---|---|---|---|---|
+| 440-2 | The CADENS facility as a whole | treatment 9 | 3 |  | 6 |  | 3 |
+| 440-5 | CADENS corridors | move 20 1 | 4 |  | 1 |  | 4 |
+| 440-22 | Bourn's office |  |  |  | 1 |  |  |
+| 440-P1 | The MCC | debate 1 | 2 | 12 |  |  | 2 |
+| 440-P2 | The glass-sided lab where Jericho works | move 19 6 | 6 |  | 3 |  | 6 |
+| 440-P3 | Ruth's old lab at CADENS | move 20 7 | 1 |  |  |  | 1 |
 
 ## 450 Places: Kain's sites
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 450-13 | Kain's mansion |  | 1 |  |  |
-| 450-P1 | The TRIOMF Security garage | 5 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+|---|---|---|---|---|---|---|---|
+| 450-13 | Kain's mansion |  |  | 1 |  |  |  |
+| 450-P1 | The TRIOMF Security garage | move 19 5 | 5 |  |  |  | 5 |
 
 ## 460 Places: outside Caledonia
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 460-2 | Glacier National Park, Montana |  | 1 |  |  |
-| 460-P1 | Exile Island |  | 14 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |  |
+|---|---|---|---|---|---|---|
+| 460-2 | Glacier National Park, Montana |  |  | 1 |  |  |  |
+| 460-P1 | Exile Island |  |  | 14 |  |  |  |
 
 ## 470 Places: not physical
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 470-P1 | The place with no ground and no sky | 2 |  |  |  |
-| 470-P2 | The Between |  | 2 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+|---|---|---|---|---|---|---|---|
+| 470-P1 | The place with no ground and no sky | tearing 1 | 2 |  |  |  | 2 |
+| 470-P2 | The Between |  |  | 2 |  |  |  |
 
 ## 510 Organizations: squad and community
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 27 | 82 | 9 |  |
-| 510-2 | Victor's non-profit | 1 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Wears | Mind | Uses ability | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 510-1 | The Go Squad | 1.5 | 32 | 82 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 10 | 5 | 11 |
+| 510-2 | Victor's non-profit | move 19 14 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |
 
 ## 520 Organizations: police, military, government
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 520-1 | Caledonia Police (CCPD) | 2 | 1 | 1 |  |
-| 520-5 | CADENS | 7 | 47 | 4 |  |
-| 520-7 | CIA |  | 1 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Knows |
+|---|---|---|---|---|---|---|---|---|
+| 520-1 | Caledonia Police (CCPD) | debate 7 | 2 | 1 | 1 |  | 2 |  |
+| 520-5 | CADENS | treatment 7 | 12 | 48 | 6 |  | 11 | 1 |
+| 520-7 | CIA |  |  | 1 |  |  |  |  |
 
 ## 530 Organizations: business, politics, crime
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 530-2 | TRIOMF |  | 6 |  |  |
-| 530-3 | Kain's foundation | 4 | 1 |  |  |
-| 530-P1 | The Conclave |  | 20 |  |  |
-| 530-P2 | TRIOMF Security, the private security outfit Kain's foundation hires | 10 | 2 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Acts | Used | Knows |
+|---|---|---|---|---|---|---|---|---|---|
+| 530-2 | TRIOMF | move 19 14 | 1 | 6 |  |  |  | 1 |  |
+| 530-3 | Kain's foundation | move 14 3 | 4 | 1 |  |  |  | 4 |  |
+| 530-P1 | The Conclave |  |  | 20 |  |  |  |  |  |
+| 530-P2 | TRIOMF Security, the private security outfit Kain's foundation hires | move 14 1 | 10 | 2 |  |  | 1 | 9 | 1 |
 
 ## 610 Abilities: powers
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 610-1 | Time power | 5 | 6 | 1 |  |
-| 610-3 | Tess's teleportation (by FAERIS) | 7 |  |  |  |
-| 610-5 | Translocation (FAERIS) | 3 | 14 |  |  |
-| 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 1 |  |  |  |
-| 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 1 |  |  |  |
-| 610-13 | Ruth's callouts | 1 |  |  |  |
-| 610-17 | Kain's growth and strength | 1 |  |  |  |
-| 610-P1 | Rewinding time | 3 | 3 | 1 |  |
-| 610-P2 | FAERIS's field adaptive abilities (limited range) | 2 | 4 | 1 |  |
-| 610-P3 | FAERIS can detect Eidolon | 1 | 1 |  |  |
-| 610-P4 | A FAERIS drone being many places at once |  | 2 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Uses ability | Ability limit | Used |
+|---|---|---|---|---|---|---|---|---|---|
+| 610-1 | Time power | debate 4 | 5 | 6 | 1 |  |  | 1 | 4 |
+| 610-3 | Tess's teleportation (by FAERIS) | 2.2 | 7 |  |  |  | 4 |  | 4 |
+| 610-5 | Translocation (FAERIS) | debate 1 | 3 | 14 |  |  | 2 | 1 |  |
+| 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 2.4 | 1 |  |  |  | 1 |  |  |
+| 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 2.5 | 1 |  |  |  | 1 |  |  |
+| 610-13 | Ruth's callouts | 2.7 | 1 |  |  |  | 1 |  |  |
+| 610-17 | Kain's growth and strength | debate 9 | 1 |  |  |  |  |  | 1 |
+| 610-P1 | Rewinding time | rewind 2 | 3 | 3 | 1 |  |  |  | 3 |
+| 610-P2 | FAERIS's field adaptive abilities (limited range) | move 19 4 | 3 | 4 | 1 |  |  | 3 |  |
+| 610-P3 | FAERIS can detect Eidolon | move 19 4 | 1 | 1 |  |  |  |  | 1 |
+| 610-P4 | A FAERIS drone being many places at once |  |  | 2 |  |  |  |  |  |
 
 ## 620 Abilities: trained skills
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 620-1 | Parkour and freerunning | 11 | 18 | 5 |  |
-| 620-3 | Stealth and disappearing | 1 |  | 1 |  |
-| 620-4 | Hand to hand fighting | 3 |  |  |  |
-| 620-6 | Medicine | 4 |  | 1 |  |
-| 620-7 | Tactics and planning | 3 |  |  |  |
-| 620-14 | Tess's filming and reading people | 1 |  |  |  |
-| 620-P1 | Smoke and infrared, the trademark move | 2 | 1 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Uses ability | Ability limit | Used | Pays off |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 620-1 | Parkour and freerunning | 3.6 | 11 | 18 | 6 |  | 11 |  |  |  |
+| 620-3 | Stealth and disappearing | move 19 5 | 1 |  | 1 |  | 1 |  |  |  |
+| 620-4 | Hand to hand fighting | 2.3 | 3 |  |  |  | 3 |  |  |  |
+| 620-6 | Medicine | debate 6 | 5 |  | 1 |  | 4 | 1 |  |  |
+| 620-7 | Tactics and planning | debate 2 | 3 |  |  |  | 3 |  |  |  |
+| 620-14 | Tess's filming and reading people | dinner at Tess's 1 | 1 |  |  |  |  |  | 1 |  |
+| 620-P1 | Smoke and infrared, the trademark move | move 18 3 | 2 | 1 |  |  |  |  | 1 | 1 |
 
 ## 630 Abilities: parkour and freerunning moves
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 630-1 | All parkour and freerunning moves | 13 |  | 6 |  |
-| 630-2 | Sprint or running line | 5 |  | 3 |  |
-| 630-3 | Wall run |  |  | 1 |  |
-| 630-5 | Roll (safety roll, dive roll) |  |  | 2 |  |
-| 630-6 | Drop | 3 |  | 2 |  |
-| 630-7 | Leap or jump | 4 |  | 2 |  |
-| 630-8 | Lache |  |  | 1 |  |
-| 630-10 | Climb | 3 |  | 1 |  |
-| 630-15 | Hang | 1 |  | 2 |  |
-| 630-16 | Balance | 1 |  | 2 |  |
-| 630-17 | Swing |  |  | 1 |  |
-| 630-P1 | Flip |  |  | 1 |  |
-| 630-P2 | Vault, kind not named | 1 |  | 1 |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs |
+|---|---|---|---|---|---|---|---|
+| 630-1 | All parkour and freerunning moves | 2.4 | 13 |  | 6 |  | 18 |
+| 630-2 | Sprint or running line | 2.5 | 5 |  | 3 |  | 5 |
+| 630-3 | Wall run |  |  |  | 1 |  |  |
+| 630-5 | Roll (safety roll, dive roll) |  |  |  | 2 |  |  |
+| 630-6 | Drop | 2.4 | 3 |  | 2 |  | 3 |
+| 630-7 | Leap or jump | 3.6 | 4 |  | 2 |  | 4 |
+| 630-8 | Lache |  |  |  | 1 |  |  |
+| 630-10 | Climb | move 13 2 | 3 |  | 1 |  | 3 |
+| 630-15 | Hang | move 15 5a | 1 |  | 2 |  | 1 |
+| 630-16 | Balance | move 15 5a | 1 |  | 2 |  | 1 |
+| 630-17 | Swing |  |  |  | 1 |  |  |
+| 630-P1 | Flip |  |  |  | 1 |  |  |
+| 630-P2 | Vault, kind not named | move 13 2 | 1 |  | 1 |  | 1 |
 
 ## 640 Abilities: hand-to-hand moves
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 640-1 | All hand-to-hand moves | 6 |  |  |  |
-| 640-3 | Punch | 1 |  |  |  |
-| 640-9 | Strike with something in the hand | 1 |  |  |  |
-| 640-15 | Kick | 1 |  |  |  |
-| 640-20 | Charge, tackle or shoulder | 1 |  |  |  |
-| 640-23 | Knockout, method not shown | 2 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs |
+|---|---|---|---|---|---|---|---|
+| 640-1 | All hand-to-hand moves | 2.3 | 6 |  |  |  | 6 |
+| 640-3 | Punch | move 17 4b | 1 |  |  |  | 1 |
+| 640-9 | Strike with something in the hand | move 17 3a | 1 |  |  |  | 1 |
+| 640-15 | Kick | 2.6 | 1 |  |  |  | 1 |
+| 640-20 | Charge, tackle or shoulder | 2.3 | 1 |  |  |  | 1 |
+| 640-23 | Knockout, method not shown | move 18 3b | 2 |  |  |  | 2 |
 
 ## 710 Story: setups and payoffs
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 710-3 | "No better place, no better time" | 2 | 3 |  |  |
-| 710-4 | The parents' disappearance in Montana |  | 6 |  |  |
-| 710-7 | Freezing time costs Ahdia something | 5 |  | 1 |  |
-| 710-12 | Squad rule: no guns |  | 1 |  |  |
-| 710-13 | Kain collects artifacts |  | 1 |  |  |
-| 710-16 | Firas goes into the singularity | 1 | 2 | 1 |  |
-| 710-26 | Victor and Leah | 5 | 6 |  |  |
-| 710-30 | Tess can't repeat the teleport |  | 1 |  |  |
-| 710-31 | Disbanding the squad |  | 6 |  |  |
-| 710-46 | FAERIS becomes aware |  | 2 |  |  |
-| 710-48 | Eighteen months to live |  | 1 |  |  |
-| 710-59 | The squad fights without powers | 4 |  | 8 |  |
-| 710-79 | The Seed has gone dormant |  | 2 |  |  |
-| 710-P1 | The march | 7 | 16 |  |  |
-| 710-P2 | Webb's killing of Isaiah Bennett | 4 | 3 |  |  |
-| 710-P3 | The kettle and the pile | 9 | 8 |  |  |
-| 710-P4 | The million views | 7 | 4 |  |  |
-| 710-P5 | Firas's line on fear | 1 | 3 | 1 | 1 |
-| 710-P6 | The tearing: Eidolon's origin | 10 | 6 |  |  |
-| 710-P7 | Geneva's assassination | 21 | 32 | 5 |  |
-| 710-P8 | The convention and Geneva's speech | 13 | 10 |  |  |
-| 710-P9 | Suspicion falls on Tess |  | 6 | 4 |  |
-| 710-P10 | The policeman's ball | 6 | 24 |  |  |
-| 710-P11 | The squad goes back to basics without powers | 2 | 2 | 8 |  |
-| 710-P12 | Firas haunts Ruth |  | 1 | 2 |  |
-| 710-P13 | The second march and riot |  | 3 |  |  |
-| 710-P14 | Jericho's helpful act | 2 | 1 | 2 |  |
-| 710-P15 | The election | 1 | 2 | 1 |  |
-| 710-P16 | Geneva and Bourn's friendship | 5 | 1 |  |  |
-| 710-P17 | Ahdia's sidelining | 5 | 1 | 3 |  |
-| 710-P18 | Ruth investigates inside CADENS | 3 | 1 | 12 |  |
-| 710-P19 | Ahdia and Ryu's crush | 7 | 3 |  |  |
-| 710-P20 | Kain's run for president |  | 2 | 1 |  |
-| 710-P21 | The squad's debate after the march | 12 | 16 | 1 |  |
-| 710-P22 | Leah bails Victor out of holding | 3 | 2 | 1 |  |
-| 710-P23 | The Book 1 recap joke | 1 | 3 |  |  |
-| 710-P24 | The squad's days on protest watch | 1 | 1 |  |  |
-| 710-P25 | Ahdia's CR-7 treatment with Ryu | 6 | 7 |  |  |
-| 710-P26 | Ben's security job at the convention | 8 | 1 | 1 |  |
-| 710-P27 | Geneva and Bourn's scene before the speech | 9 | 2 | 1 |  |
-| 710-P28 | Ryu asks Ahdia for a lift | 5 | 4 |  |  |
-| 710-P29 | Ahdia took CADENS gear at the end of Book 1 | 1 | 1 | 1 |  |
-| 710-P30 | The "u up?" text | 2 | 1 |  |  |
-| 710-P31 | Ahdia secret campaign |  | 9 |  |  |
-| 710-P32 | World news seeds |  | 1 |  |  |
-| 710-P33 | Kain handler |  | 1 |  |  |
-| 710-P34 | Ahdia runs support from the MCC |  | 3 |  |  |
-| 710-P35 | Ahdia iterations |  | 10 |  |  |
-| 710-P36 | What Ahdia is |  | 1 |  |  |
-| 710-P37 | Conclave interest in Earth |  | 2 |  |  |
-| 710-P38 | Bellatrix returns as Geneva |  | 9 |  |  |
-| 710-P39 | Utopia iterations |  | 2 |  |  |
-| 710-P40 | Jericho ambition |  | 6 |  |  |
-| 710-P41 | The Helminth |  | 2 |  |  |
-| 710-P42 | Bourn's agency hangs on the election | 2 |  | 1 |  |
-| 710-P43 | Ben is held as a witness |  |  | 3 |  |
-| 710-P44 | Ruth takes the chair |  | 1 | 4 |  |
-| 710-P45 | Caledonia PD takes over the convention hall case | 2 |  | 3 |  |
-| 710-P48 | The "ingenue of an illusionist troupe" line | 1 | 1 |  |  |
-| 710-P49 | Ruth jumps off the roof |  |  | 2 |  |
-| 710-P50 | The squad trains without the battle suits | 6 | 1 | 7 |  |
-| 710-P51 | The Academy is shuttered; its reopening is the payoff | 1 | 4 | 2 |  |
-| 710-P52 | The Academy shows who Firas was |  | 1 | 3 |  |
-| 710-P53 | Ahdia tries to take Kain and gets a decoy | 4 | 1 |  |  |
-| 710-P54 | Kain suddenly escalates | 2 | 1 |  |  |
-| 710-P55 | Kain's rally in the square | 1 |  |  |  |
-| 710-P56 | The Go Squad called terrorists | 1 | 1 |  |  |
-| 710-P57 | Kain asks for emergency powers against masks | 1 |  |  |  |
-| 710-P58 | The squad is confident too early | 4 | 1 |  |  |
-| 710-P59 | Leah's investigation of the assassination | 5 | 1 |  |  |
-| 710-P60 | Ben follows the money | 8 | 4 |  |  |
-| 710-P61 | The chief invites Tess to the ball | 7 | 2 |  |  |
-| 710-P62 | Leah's revenge: Tess has to wear the dress | 2 | 3 |  |  |
-| 710-P63 | Korede goes to the ball as Tess's date | 4 | 2 |  |  |
-| 710-P64 | Prom night: the squad as proud parents | 2 | 1 |  |  |
-| 710-P65 | Ahdia's promise that they can always count on her | 4 | 1 |  |  |
-| 710-P66 | Benevolent racism at the ball | 1 | 2 |  |  |
-| 710-P67 | Korede's slow radicalization | 2 | 1 |  |  |
-| 710-P68 | Kain's town hall | 4 |  |  |  |
-| 710-P69 | Ben's evidence is turned into "Fake news!" | 2 | 2 |  |  |
-| 710-P71 | Ryu covers for Ahdia to Ruth | 3 | 1 |  |  |
-| 710-P72 | Leah is rounded up and held | 8 | 9 |  | 1 |
-| 710-P73 | Korede's part in Book 2 ends after the ball | 1 | 2 |  |  |
-| 710-P75 | The squad gets Leah out without Ahdia | 8 | 5 |  |  |
-| 710-P76 | The police roundup | 6 | 8 |  |  |
-| 710-P77 | Leah goes from moderate to involved | 4 | 2 |  |  |
-| 710-P78 | Leah's knee puts her out | 4 | 1 |  |  |
-| 710-P79 | The punch Victor answers | 3 | 1 |  |  |
-| 710-P80 | "That codename sucks" | 1 | 3 |  |  |
-| 710-P81 | The held people run for it | 2 | 1 |  |  |
-| 710-P82 | Kain's security takes over from the police | 3 |  | 1 |  |
-| 710-P84 | Tess is ashamed of her father, the chief | 5 | 1 | 1 |  |
-| 710-P85 | The fear training, in flashback | 2 | 3 |  | 1 |
-| 710-P86 | The squad's identity is not to be threatened |  | 1 |  |  |
-| 710-P87 | Tess's FAERIS keeps watch over Ruth | 4 | 3 | 1 |  |
-| 710-P88 | Tess and her FAERIS, a relationship | 2 | 2 |  |  |
-| 710-P89 | Eidolon targets Ruth |  | 5 |  |  |
-| 710-P90 | Eidolon's moving point of view |  | 1 |  |  |
-| 710-P91 | Ryu's backstory with the FAERIS drones |  | 1 |  |  |
-| 710-P92 | Jericho's scheme across the books |  | 1 |  |  |
-| 710-P93 | The boy at the mirror and the ending are the same struggle | 3 |  |  |  |
-| 710-P94 | Leta's death in Book 3 | 4 |  |  |  |
-| 710-P95 | Tess relies on her own FAERIS | 3 |  | 2 |  |
-| 710-P96 | The long quiet before the shot | 4 |  |  |  |
-| 710-P97 | Leah says they could lose each other | 2 |  |  |  |
-| 710-P98 | The reader is made to like Geneva before the shot | 5 |  |  |  |
-| 710-P99 | Ahdia looks like they messed up; it was a sacrifice play | 2 |  |  |  |
-| 710-P100 | Everyone's separate investigations come together | 4 |  | 1 |  |
-| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 | 10 |  |  |
-| 710-P102 | After death Geneva is the "what if" everyone laments | 2 |  | 1 |  |
-| 710-P103 | Tess leaves Ruth unwatched, then gets her head right | 2 |  |  |  |
-| 710-P104 | Kain saves himself and breaks Eidolon's hold on the crowd | 1 |  |  |  |
-| 710-P105 | Leah's injury sends Ruth to Jericho | 4 |  |  |  |
-| 710-P106 | Jericho is the one who can explain Eidolon | 2 |  | 1 |  |
-| 710-P107 | Everyone credits Ruth, and Ruth doesn't believe it |  |  | 1 |  |
-| 710-P108 | The city can't remember who the squad are |  |  |  |  |
-| 710-P109 | What Victor does to save someone, and what it costs |  |  |  |  |
-| 710-P110 | The squad comes apart and comes back together |  | 2 |  |  |
-| 710-P111 | Ruth's fear is losing the people she loves, and Firas's answer to it |  | 6 |  |  |
-| 710-P112 | Jericho named as CADENS chief science officer |  |  | 1 |  |
-| 710-P114 | Ahdia keeps the squad at arm's length | 2 |  |  |  |
-| 710-P115 | Ruth doesn't keep Ahdia's secret this time |  |  |  |  |
-| 710-P116 | Leta tells Tess about the coming march |  |  |  |  |
-| 710-P117 | Leah is out for months, and comes back at the last minute for the unmasking | 1 |  |  |  |
-| 710-P118 | Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself |  |  |  |  |
-| 710-P119 | Tess takes her drone off Ruth, then realizes she failed her | 1 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Acts | Used | Setup planted | Setup returns | Pays off |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 710-3 | "No better place, no better time" | 1.11 | 2 | 3 |  |  |  | 2 | 1 |  | 1 |
+| 710-4 | The parents' disappearance in Montana |  |  | 6 |  |  |  |  |  |  |  |
+| 710-7 | Freezing time costs Ahdia something | debate 8 | 5 |  | 1 |  |  | 5 |  |  |  |
+| 710-12 | Squad rule: no guns |  |  | 1 |  |  |  |  |  |  |  |
+| 710-13 | Kain collects artifacts |  |  | 1 |  |  |  |  |  |  |  |
+| 710-16 | Firas goes into the singularity | treatment 1 | 1 | 2 | 1 |  |  | 1 |  |  |  |
+| 710-26 | Victor and Leah | debate 11 | 5 | 6 |  |  |  | 4 |  | 1 | 1 |
+| 710-30 | Tess can't repeat the teleport |  |  | 1 |  |  |  |  |  |  |  |
+| 710-31 | Disbanding the squad |  |  | 6 |  |  |  |  |  |  |  |
+| 710-46 | FAERIS becomes aware |  |  | 2 |  |  |  |  |  |  |  |
+| 710-48 | Eighteen months to live |  |  | 1 |  |  |  |  |  |  |  |
+| 710-59 | The squad fights without powers | rewind 5 | 4 |  | 8 |  |  | 4 |  |  |  |
+| 710-79 | The Seed has gone dormant |  |  | 2 |  |  |  |  |  |  |  |
+| 710-P1 | The march | 1.3 | 9 | 16 |  |  | 1 | 8 |  |  |  |
+| 710-P2 | Webb's killing of Isaiah Bennett | 1.4 | 4 | 3 |  |  |  | 4 | 2 | 1 |  |
+| 710-P3 | The kettle and the pile | 1.9 | 9 | 8 |  |  |  | 9 |  |  |  |
+| 710-P4 | The million views | 1.5 | 7 | 4 |  |  |  | 2 | 1 | 4 | 1 |
+| 710-P5 | Firas's line on fear | 3.5 | 1 | 3 | 1 | 1 |  |  | 1 |  |  |
+| 710-P6 | The tearing: Eidolon's origin | move 19 9 | 11 | 6 |  |  |  | 11 |  |  |  |
+| 710-P7 | Geneva's assassination | convention 2 | 21 | 32 | 5 |  |  | 16 | 3 | 2 | 1 |
+| 710-P8 | The convention and Geneva's speech | treatment 8 | 15 | 10 | 2 |  |  | 15 |  |  |  |
+| 710-P9 | Suspicion falls on Tess |  |  | 6 | 4 |  |  |  |  |  |  |
+| 710-P10 | The policeman's ball | Ruth and Tess confrontation 5 | 6 | 24 |  |  |  | 6 |  |  |  |
+| 710-P11 | The squad goes back to basics without powers | move 12 4 | 2 | 2 | 8 |  |  |  |  | 2 |  |
+| 710-P12 | Firas haunts Ruth |  |  | 1 | 2 |  |  |  |  |  |  |
+| 710-P13 | The second march and riot |  |  | 3 |  |  |  |  |  |  |  |
+| 710-P14 | Jericho's helpful act | move 19 9 | 2 | 1 | 2 |  |  |  |  | 2 |  |
+| 710-P15 | The election | backstage scene 5 | 1 | 2 | 1 |  |  | 1 |  |  |  |
+| 710-P16 | Geneva and Bourn's friendship | backstage scene 2 | 5 | 1 |  |  |  | 5 |  |  |  |
+| 710-P17 | Ahdia's sidelining | rewind 4 | 5 | 1 | 3 |  |  | 2 | 2 | 2 |  |
+| 710-P18 | Ruth investigates inside CADENS | hall afterward 7 | 4 | 1 | 12 |  |  | 2 | 1 | 1 |  |
+| 710-P19 | Ahdia and Ryu's crush | treatment 2 | 7 | 3 |  |  |  | 7 | 2 | 2 |  |
+| 710-P20 | Kain's run for president |  |  | 2 | 1 |  |  |  |  |  |  |
+| 710-P21 | The squad's debate after the march | debate 1 | 12 | 16 | 2 |  |  | 12 |  |  |  |
+| 710-P22 | Leah bails Victor out of holding | debate 11 | 3 | 2 | 1 |  |  | 3 |  |  |  |
+| 710-P23 | The Book 1 recap joke | debate 9 | 1 | 3 |  |  |  | 1 |  |  |  |
+| 710-P24 | The squad's days on protest watch | debate 4 | 1 | 1 |  |  |  | 1 |  |  |  |
+| 710-P25 | Ahdia's CR-7 treatment with Ryu | treatment 2 | 7 | 7 |  |  |  | 7 |  |  |  |
+| 710-P26 | Ben's security job at the convention | convention 1 | 8 | 1 | 1 |  |  | 8 | 1 |  | 2 |
+| 710-P27 | Geneva and Bourn's scene before the speech | convention 6 | 9 | 2 | 1 |  |  | 9 |  |  |  |
+| 710-P28 | Ryu asks Ahdia for a lift | treatment 8 | 5 | 4 |  |  |  | 4 | 2 |  | 2 |
+| 710-P29 | Ahdia took CADENS gear at the end of Book 1 | treatment 9 | 1 | 1 | 1 |  |  | 1 |  |  | 1 |
+| 710-P30 | The "u up?" text | treatment 1 | 2 | 1 |  |  |  | 1 | 1 |  | 1 |
+| 710-P31 | Ahdia secret campaign |  |  | 9 |  |  |  |  |  |  |  |
+| 710-P32 | World news seeds |  |  | 1 |  |  |  |  |  |  |  |
+| 710-P33 | Kain handler |  |  | 1 |  |  |  |  |  |  |  |
+| 710-P34 | Ahdia runs support from the MCC |  |  | 3 |  |  |  |  |  |  |  |
+| 710-P35 | Ahdia iterations |  |  | 10 |  |  |  |  |  |  |  |
+| 710-P36 | What Ahdia is |  |  | 1 |  |  |  |  |  |  |  |
+| 710-P37 | Conclave interest in Earth |  |  | 2 |  |  |  |  |  |  |  |
+| 710-P38 | Bellatrix returns as Geneva |  |  | 9 |  |  |  |  |  |  |  |
+| 710-P39 | Utopia iterations |  |  | 2 |  |  |  |  |  |  |  |
+| 710-P40 | Jericho ambition |  |  | 6 |  |  |  |  |  |  |  |
+| 710-P41 | The Helminth |  |  | 2 |  |  |  |  |  |  |  |
+| 710-P42 | Bourn's agency hangs on the election | backstage scene 5 | 2 |  | 1 |  |  | 1 | 1 | 1 |  |
+| 710-P43 | Ben is held as a witness |  |  |  | 3 |  |  |  |  |  |  |
+| 710-P44 | Ruth takes the chair |  |  | 1 | 4 |  |  |  |  |  |  |
+| 710-P45 | Caledonia PD takes over the convention hall case | move 13 1 | 2 |  | 3 |  |  | 2 |  |  |  |
+| 710-P48 | The "ingenue of an illusionist troupe" line | treatment 5 | 1 | 1 |  |  |  | 1 |  |  |  |
+| 710-P49 | Ruth jumps off the roof |  |  |  | 2 |  |  |  |  |  |  |
+| 710-P50 | The squad trains without the battle suits | move 12 3 | 6 | 1 | 7 |  |  | 6 |  |  |  |
+| 710-P51 | The Academy is shuttered; its reopening is the payoff | move 19 14 | 1 | 4 | 2 |  |  |  |  | 1 |  |
+| 710-P52 | The Academy shows who Firas was |  |  | 1 | 3 |  |  |  |  |  |  |
+| 710-P53 | Ahdia tries to take Kain and gets a decoy | move 12 2 | 4 | 1 |  |  |  | 1 | 2 | 2 |  |
+| 710-P54 | Kain suddenly escalates | move 12 2 | 2 | 1 |  |  |  | 2 |  |  |  |
+| 710-P55 | Kain's rally in the square | move 12 2 | 1 |  |  |  |  | 1 |  |  |  |
+| 710-P56 | The Go Squad called terrorists | move 12 3 | 1 | 1 |  |  |  | 1 |  |  |  |
+| 710-P57 | Kain asks for emergency powers against masks | move 12 3 | 1 |  |  |  |  | 1 | 1 |  |  |
+| 710-P58 | The squad is confident too early | move 13 4 | 4 | 1 |  |  |  | 3 | 2 |  | 1 |
+| 710-P59 | Leah's investigation of the assassination | move 13 1 | 5 | 1 |  |  |  | 5 |  |  |  |
+| 710-P60 | Ben follows the money | move 14 1 | 8 | 4 |  |  |  | 6 | 2 | 1 | 2 |
+| 710-P61 | The chief invites Tess to the ball | Ruth and Tess confrontation 5 | 7 | 2 |  |  |  | 3 | 1 | 1 | 2 |
+| 710-P62 | Leah's revenge: Tess has to wear the dress | Ruth and Tess confrontation 6 | 2 | 3 |  |  |  |  | 1 |  | 1 |
+| 710-P63 | Korede goes to the ball as Tess's date | dinner at Tess's 7 | 4 | 2 |  |  |  | 4 |  |  |  |
+| 710-P64 | Prom night: the squad as proud parents | dress-up 3 | 2 | 1 |  |  |  | 2 |  |  |  |
+| 710-P65 | Ahdia's promise that they can always count on her | late night with Leah and Ahdia 2 | 4 | 1 |  |  |  | 2 | 1 |  | 1 |
+| 710-P66 | Benevolent racism at the ball | move 15 3 | 1 | 2 |  |  |  | 1 |  |  |  |
+| 710-P67 | Korede's slow radicalization | 1.10 | 2 | 1 |  |  |  | 1 | 2 |  |  |
+| 710-P68 | Kain's town hall | move 16 2 | 4 |  |  |  |  | 4 |  |  |  |
+| 710-P69 | Ben's evidence is turned into "Fake news!" | move 16 5 | 2 | 2 |  |  |  | 2 |  |  |  |
+| 710-P71 | Ryu covers for Ahdia to Ruth | move 17 5 | 3 | 1 |  |  |  |  | 2 |  | 1 |
+| 710-P72 | Leah is rounded up and held | move 17 3 | 8 | 9 |  | 1 |  | 8 |  |  |  |
+| 710-P73 | Korede's part in Book 2 ends after the ball | move 15 7 | 1 | 2 |  |  |  | 1 |  |  |  |
+| 710-P75 | The squad gets Leah out without Ahdia | move 17 4c | 8 | 5 |  |  |  | 5 | 1 | 1 | 1 |
+| 710-P76 | The police roundup | move 17 1 | 7 | 8 |  |  |  | 7 |  |  |  |
+| 710-P77 | Leah goes from moderate to involved | debate 7 | 4 | 2 |  |  |  |  | 1 | 1 | 2 |
+| 710-P78 | Leah's knee puts her out | move 17 3a | 6 | 1 |  |  |  | 2 | 1 | 2 | 1 |
+| 710-P79 | The punch Victor answers | move 17 4b | 3 | 1 |  |  |  | 1 | 1 |  | 1 |
+| 710-P80 | "That codename sucks" | move 18 3a | 1 | 3 |  |  |  |  |  |  | 1 |
+| 710-P81 | The held people run for it | move 18 4 | 2 | 1 |  |  |  |  | 1 |  | 2 |
+| 710-P82 | Kain's security takes over from the police | move 12 2 | 3 |  | 1 |  |  | 1 | 2 | 1 |  |
+| 710-P84 | Tess is ashamed of her father, the chief | move 14 6 | 5 | 1 | 1 |  |  | 1 |  | 3 | 1 |
+| 710-P85 | The fear training, in flashback | 3.5 | 2 | 3 |  | 1 |  |  | 2 |  |  |
+| 710-P86 | The squad's identity is not to be threatened |  |  | 1 |  |  |  |  |  |  |  |
+| 710-P87 | Tess's FAERIS keeps watch over Ruth | move 18 3 | 5 | 3 | 1 |  |  | 1 |  | 3 | 2 |
+| 710-P88 | Tess and her FAERIS, a relationship | move 19 4 | 2 | 2 |  |  |  |  | 2 |  |  |
+| 710-P89 | Eidolon targets Ruth |  |  | 5 |  |  |  |  |  |  |  |
+| 710-P90 | Eidolon's moving point of view | move 20 1 | 1 | 1 |  |  |  | 1 |  |  |  |
+| 710-P91 | Ryu's backstory with the FAERIS drones | move 20 8 | 1 | 1 |  |  |  | 1 |  | 1 |  |
+| 710-P92 | Jericho's scheme across the books |  |  | 1 |  |  |  |  |  |  |  |
+| 710-P93 | The boy at the mirror and the ending are the same struggle | 1.1 | 3 |  |  |  |  |  | 2 | 1 |  |
+| 710-P94 | Leta's death in Book 3 | 1.3 | 4 |  |  |  |  |  | 4 |  |  |
+| 710-P95 | Tess relies on her own FAERIS | debate 1 | 3 |  | 2 |  |  |  | 1 | 1 | 1 |
+| 710-P96 | The long quiet before the shot | treatment 2 | 4 |  |  |  |  |  | 3 |  | 1 |
+| 710-P97 | Leah says they could lose each other | station 3 | 2 |  |  |  |  |  | 2 |  |  |
+| 710-P98 | The reader is made to like Geneva before the shot | backstage scene 2 | 5 |  |  |  |  |  | 3 | 1 | 1 |
+| 710-P99 | Ahdia looks like they messed up; it was a sacrifice play | rewind 9 | 2 |  |  |  |  |  | 1 | 1 |  |
+| 710-P100 | Everyone's separate investigations come together | hall afterward 7 | 4 |  | 1 |  |  |  | 3 | 1 |  |
+| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | move 12 3 | 3 | 10 |  |  |  |  | 1 | 2 |  |
+| 710-P102 | After death Geneva is the "what if" everyone laments | move 12 5 | 2 |  | 1 |  |  |  | 1 | 1 |  |
+| 710-P103 | Tess leaves Ruth unwatched, then gets her head right | move 13 5 | 2 |  |  |  |  |  | 2 |  |  |
+| 710-P104 | Kain saves himself and breaks Eidolon's hold on the crowd | move 15 4 | 1 |  |  |  |  |  | 1 |  |  |
+| 710-P105 | Leah's injury sends Ruth to Jericho | move 18 7 | 4 |  |  |  |  |  | 2 |  | 2 |
+| 710-P106 | Jericho is the one who can explain Eidolon | move 19 9 | 2 |  | 1 |  |  |  |  |  | 2 |
+| 710-P107 | Everyone credits Ruth, and Ruth doesn't believe it |  |  |  | 1 |  |  |  |  |  |  |
+| 710-P108 | The city can't remember who the squad are |  |  |  |  |  |  |  |  |  |  |
+| 710-P109 | What Victor does to save someone, and what it costs |  |  |  |  |  |  |  |  |  |  |
+| 710-P110 | The squad comes apart and comes back together |  |  | 2 |  |  |  |  |  |  |  |
+| 710-P111 | Ruth's fear is losing the people she loves, and Firas's answer to it | move 20 6 | 1 | 6 |  |  |  | 1 | 1 |  |  |
+| 710-P112 | Jericho named as CADENS chief science officer |  |  |  | 1 |  |  |  |  |  |  |
+| 710-P114 | Ahdia keeps the squad at arm's length | debate 10 | 2 |  |  |  |  |  | 2 |  |  |
+| 710-P115 | Ruth doesn't keep Ahdia's secret this time |  |  |  |  |  |  |  |  |  |  |
+| 710-P116 | Leta tells Tess about the coming march |  |  |  |  |  |  |  |  |  |  |
+| 710-P117 | Leah is out for months, and comes back at the last minute for the unmasking | move 18 7 | 2 |  |  |  |  |  | 1 | 1 |  |
+| 710-P118 | Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself |  |  |  |  |  |  |  |  |  |  |
+| 710-P119 | Tess takes her drone off Ruth, then realizes she failed her | move 19 4 | 1 |  |  |  |  |  | 1 |  |  |
 
 ## 720 Story: secrets
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 720-1 | The Go Squad's identities are secret | 10 | 2 |  |  |
-| 720-2 | Tess posts about the Go Squad | 1 |  |  |  |
-| 720-8 | Ahdia caused the squad's "powers" | 7 | 6 | 1 |  |
-| 720-9 | Tess is the Police Chief's daughter | 4 |  | 1 |  |
-| 720-17 | Whitford is on Kain's payroll | 1 |  | 1 |  |
-| 720-20 | The Overseer is Bourn | 4 | 7 | 1 |  |
-| 720-21 | The caller works with Kain |  | 1 |  |  |
-| 720-27 | Kain has copies of himself | 3 | 9 | 1 |  |
-| 720-29 | Kain blames an impersonator | 1 |  |  |  |
-| 720-P1 | The hint that FAERIS drones were used | 3 | 1 | 2 |  |
-| 720-P2 | Who shot Geneva: the reader isn't told | 5 | 3 | 4 |  |
-| 720-P3 | Ahdia hides how bad she is | 4 | 2 |  |  |
-| 720-P4 | Bourn has Ahdia looked after with CR-7, a badly kept secret | 1 | 1 |  |  |
-| 720-P5 | Ahdia secret campaign |  | 6 |  |  |
-| 720-P6 | Ahdia power is live |  | 2 |  |  |
-| 720-P7 | Ahdia teleports in from the MCC |  | 2 |  |  |
-| 720-P8 | Earlier ahdias prevented Geneva’s death |  | 1 |  |  |
-| 720-P9 | What Ahdia is |  | 1 |  |  |
-| 720-P10 | Geneva is Bellatrix |  | 2 |  |  |
-| 720-P11 | Ahdia prime exists |  | 1 |  |  |
-| 720-P12 | Bellatrix is Naima |  | 1 |  |  |
-| 720-P13 | Jericho is the shooter |  | 1 |  |  |
-| 720-P14 | Who has access to CADENS tech and resources |  | 1 | 1 |  |
-| 720-P15 | Ahdia's wet slipper | 2 |  |  |  |
-| 720-P16 | The chief's office swapped the police shift off the hall | 6 |  |  |  |
-| 720-P17 | Who is contacting Tess: her father | 7 | 3 |  |  |
-| 720-P18 | Tess and Leta are together, and her father doesn't know | 4 | 3 |  |  |
-| 720-P19 | The Secretary of Defense and the chief are in it together | 4 | 2 |  |  |
-| 720-P20 | The line Tess overhears that sounds like nonsense | 3 | 2 |  |  |
-| 720-P21 | The talk of Bourn's house guest | 1 |  |  |  |
-| 720-P22 | Ahdia is not where the squad thinks she is | 5 |  |  |  |
-| 720-P23 | The anonymous call to the squad is Ryu | 3 | 3 |  |  |
-| 720-P24 | How Jericho knows about Eidolon | 1 | 1 |  |  |
-| 720-P25 | Eidolon is already inside CADENS, influenced by Jericho |  | 3 | 1 |  |
-| 720-P26 | Jericho's motive: a fear-infected CADENS he can steer |  | 2 |  |  |
-| 720-P27 | Mother FAERIS is CADENS's dark secret, and Bourn is culpable |  | 1 |  |  |
-| 720-P28 | Korede and Leta don't know who the squad are | 4 |  |  |  |
-| 720-P29 | Isaiah was the engineer behind the mini sun | 2 |  |  |  |
-| 720-P30 | What one dose of CR-7 costs, and who will call Bourn on it | 1 |  |  |  |
-| 720-P31 | The chief takes the hall back | 1 |  | 2 |  |
-| 720-P32 | What set off the roundup | 1 |  |  |  |
-| 720-P33 | Geneva is Bellatrix |  |  |  |  |
-| 720-P34 | Earlier Ahdias stopped Geneva's death | 2 |  |  |  |
-| 720-P35 | Bellatrix was Naima, Ahdia and Firas's mother |  |  |  |  |
-| 720-P36 | A clue to what Ahdia is |  |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Acts | Used | Setup planted | Setup returns | Pays off |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 720-1 | The Go Squad's identities are secret | 1.6 | 10 | 2 |  |  |  | 10 |  |  |  |
+| 720-2 | Tess posts about the Go Squad | 3.9 | 1 |  |  |  | 1 |  |  |  |  |
+| 720-8 | Ahdia caused the squad's "powers" | 2.2 | 7 | 6 | 1 |  |  | 7 |  |  |  |
+| 720-9 | Tess is the Police Chief's daughter | debate 9 | 4 |  | 1 |  |  | 4 |  |  |  |
+| 720-17 | Whitford is on Kain's payroll | debate 9 | 1 |  | 1 |  |  | 1 |  |  |  |
+| 720-20 | The Overseer is Bourn | treatment 7 | 4 | 7 | 1 |  |  | 4 |  |  |  |
+| 720-21 | The caller works with Kain |  |  | 1 |  |  |  |  |  |  |  |
+| 720-27 | Kain has copies of himself | debate 9 | 3 | 9 | 1 |  |  | 1 |  | 1 | 1 |
+| 720-29 | Kain blames an impersonator | debate 9 | 1 |  |  |  |  | 1 |  |  |  |
+| 720-P1 | The hint that FAERIS drones were used | hall afterward 4 | 3 | 1 | 2 |  |  | 2 | 2 |  |  |
+| 720-P2 | Who shot Geneva: the reader isn't told | speech and 8 | 5 | 3 | 4 |  |  | 5 | 2 |  |  |
+| 720-P3 | Ahdia hides how bad she is | debate 6 | 4 | 2 |  |  |  | 4 |  |  |  |
+| 720-P4 | Bourn has Ahdia looked after with CR-7, a badly kept secret | treatment 7 | 1 | 1 |  |  |  | 1 |  |  |  |
+| 720-P5 | Ahdia secret campaign |  |  | 6 |  |  |  |  |  |  |  |
+| 720-P6 | Ahdia power is live |  |  | 2 |  |  |  |  |  |  |  |
+| 720-P7 | Ahdia teleports in from the MCC |  |  | 2 |  |  |  |  |  |  |  |
+| 720-P8 | Earlier ahdias prevented Geneva’s death |  |  | 1 |  |  |  |  |  |  |  |
+| 720-P9 | What Ahdia is |  |  | 1 |  |  |  |  |  |  |  |
+| 720-P10 | Geneva is Bellatrix |  |  | 2 |  |  |  |  |  |  |  |
+| 720-P11 | Ahdia prime exists |  |  | 1 |  |  |  |  |  |  |  |
+| 720-P12 | Bellatrix is Naima |  |  | 1 |  |  |  |  |  |  |  |
+| 720-P13 | Jericho is the shooter |  |  | 1 |  |  |  |  |  |  |  |
+| 720-P14 | Who has access to CADENS tech and resources |  |  | 1 | 1 |  |  |  |  |  |  |
+| 720-P15 | Ahdia's wet slipper | move 12 1 | 2 |  |  |  |  |  | 1 | 1 |  |
+| 720-P16 | The chief's office swapped the police shift off the hall | move 13 1b | 6 |  |  |  |  | 5 | 1 |  | 2 |
+| 720-P17 | Who is contacting Tess: her father | move 13 5a | 7 | 3 |  |  |  | 4 | 1 | 1 | 2 |
+| 720-P18 | Tess and Leta are together, and her father doesn't know | dinner at Tess's 2 | 4 | 3 |  |  |  | 4 |  |  |  |
+| 720-P19 | The Secretary of Defense and the chief are in it together | move 15 2 | 4 | 2 |  |  |  | 2 | 1 | 1 | 1 |
+| 720-P20 | The line Tess overhears that sounds like nonsense | move 15 5b | 3 | 2 |  |  |  | 2 | 1 | 2 |  |
+| 720-P21 | The talk of Bourn's house guest | move 15 5b | 1 |  |  |  |  |  | 1 |  |  |
+| 720-P22 | Ahdia is not where the squad thinks she is | move 12 1 | 5 |  |  |  |  | 3 | 2 | 2 |  |
+| 720-P23 | The anonymous call to the squad is Ryu | move 17 5 | 3 | 3 |  |  |  |  | 2 | 1 |  |
+| 720-P24 | How Jericho knows about Eidolon | move 19 9a | 1 | 1 |  |  |  |  | 1 |  | 1 |
+| 720-P25 | Eidolon is already inside CADENS, influenced by Jericho | move 20 1 | 2 | 3 | 1 |  |  | 2 |  |  | 1 |
+| 720-P26 | Jericho's motive: a fear-infected CADENS he can steer |  |  | 2 |  |  |  |  |  |  |  |
+| 720-P27 | Mother FAERIS is CADENS's dark secret, and Bourn is culpable |  |  | 1 |  |  |  |  |  |  |  |
+| 720-P28 | Korede and Leta don't know who the squad are | 1.6 | 4 |  |  |  |  |  | 1 | 3 |  |
+| 720-P29 | Isaiah was the engineer behind the mini sun | debate 6 | 2 |  |  |  |  |  | 2 |  |  |
+| 720-P30 | What one dose of CR-7 costs, and who will call Bourn on it | treatment 7 | 1 |  |  |  |  |  | 1 |  |  |
+| 720-P31 | The chief takes the hall back | move 13 4 | 1 |  | 2 |  |  |  |  |  | 1 |
+| 720-P32 | What set off the roundup | move 17 1 | 1 |  |  |  |  |  | 1 |  |  |
+| 720-P33 | Geneva is Bellatrix |  |  |  |  |  |  |  |  |  |  |
+| 720-P34 | Earlier Ahdias stopped Geneva's death | speech and 8 | 2 |  |  |  |  |  | 2 |  |  |
+| 720-P35 | Bellatrix was Naima, Ahdia and Firas's mother |  |  |  |  |  |  |  |  |  |  |
+| 720-P36 | A clue to what Ahdia is |  |  |  |  |  |  |  |  |  |  |
 
 ## 730 Story: lore and world history
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 730-2 | The black hole and what escapes it | 1 | 2 |  |  |
-| 730-4 | The Temporalist lineage |  | 1 |  |  |
-| 730-P1 | The haze of what the city feels | 3 |  |  |  |
-| 730-P2 | Eidolon's fear amplification | 3 | 9 | 3 |  |
-| 730-P3 | The disappearing dictators |  | 6 | 1 |  |
-| 730-P4 | Human avatars of the superior beings |  | 5 |  |  |
-| 730-P5 | Ahdia drains whether or not she turns time back |  | 1 | 1 |  |
-| 730-P6 | The Helminth and the Seeds as chum |  | 2 |  |  |
-| 730-P7 | Seed bonding |  | 1 |  |  |
-| 730-P8 | Constants across timelines |  | 3 |  |  |
-| 730-P9 | Time travel and timeline erasure |  | 7 |  |  |
-| 730-P10 | Cellular baseline and its decay |  | 1 |  |  |
-| 730-P11 | The ancient histories in the signals Jericho studies | 1 | 2 |  |  |
-| 730-P12 | Jericho has no fears and is immune to Eidolon |  | 1 |  |  |
-| 730-P13 | A seed that time travel could be possible | 1 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Setup planted |
+|---|---|---|---|---|---|---|---|---|
+| 730-2 | The black hole and what escapes it | debate 9 | 1 | 2 |  |  | 1 |  |
+| 730-4 | The Temporalist lineage |  |  | 1 |  |  |  |  |
+| 730-P1 | The haze of what the city feels | tearing 1 | 3 |  |  |  | 3 |  |
+| 730-P2 | Eidolon's fear amplification | move 13 6 | 5 | 9 | 3 |  | 5 |  |
+| 730-P3 | The disappearing dictators |  |  | 6 | 1 |  |  |  |
+| 730-P4 | Human avatars of the superior beings |  |  | 5 |  |  |  |  |
+| 730-P5 | Ahdia drains whether or not she turns time back |  |  | 1 | 1 |  |  |  |
+| 730-P6 | The Helminth and the Seeds as chum |  |  | 2 |  |  |  |  |
+| 730-P7 | Seed bonding |  |  | 1 |  |  |  |  |
+| 730-P8 | Constants across timelines |  |  | 3 |  |  |  |  |
+| 730-P9 | Time travel and timeline erasure |  |  | 7 |  |  |  |  |
+| 730-P10 | Cellular baseline and its decay |  |  | 1 |  |  |  |  |
+| 730-P11 | The ancient histories in the signals Jericho studies | move 19 9a | 1 | 2 |  |  | 1 |  |
+| 730-P12 | Jericho has no fears and is immune to Eidolon |  |  | 1 |  |  |  |  |
+| 730-P13 | A seed that time travel could be possible | rewind 2 | 1 |  |  |  |  | 1 |
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 740-1 | Ahdia's pop culture references, all | 1 |  |  |  |
-| 740-2 | Ahdia's pop culture references: spoken, a joke | 1 |  |  |  |
-| 740-33 | Slurpee | 1 |  |  |  |
-| 740-P1 | Twizzlers | 1 | 1 |  |  |
-| 740-P2 | Nick Fury (Bourn as the stand-in) |  | 1 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Occurs |
+|---|---|---|---|---|---|---|---|---|
+| 740-1 | Ahdia's pop culture references, all | late night with Leah and Ahdia 2 | 1 |  |  |  |  | 2 |
+| 740-2 | Ahdia's pop culture references: spoken, a joke | late night with Leah and Ahdia 2 | 1 |  |  |  |  | 2 |
+| 740-33 | Slurpee | late night with Leah and Ahdia 2 | 1 |  |  |  | 1 |  |
+| 740-P1 | Twizzlers | late night with Leah and Ahdia 2 | 1 | 1 |  |  | 1 |  |
+| 740-P2 | Nick Fury (Bourn as the stand-in) |  |  | 1 |  |  |  |  |
 
 ## 750 Story: small callbacks and returning lines
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 750-P1 | "That kid from the video" | 3 |  |  |  |
-| 750-P2 | Ben counts heads and comes up one short | 2 |  |  |  |
-| 750-P3 | "I knew you were in there" | 1 |  |  |  |
-| 750-P4 | Howitzer and Greyhound, named first and met later | 1 |  | 1 |  |
-| 750-P5 | "Leah did it for me" | 2 |  | 1 |  |
-| 750-P6 | What Geneva was about to say to Bourn | 2 |  |  |  |
-| 750-P7 | The men who chased the squad | 2 |  |  |  |
-| 750-P8 | Every dog barking | 2 |  |  |  |
-| 750-P9 | Ben's security jacket | 4 |  |  |  |
-| 750-P10 | "Come to dinner" | 1 |  |  |  |
-| 750-P11 | The chief nods | 2 |  |  |  |
-| 750-P12 | Jericho's good chair and the drawing on the glass | 2 |  | 2 |  |
-| 750-P13 | The shaking hands at the window | 2 |  | 1 |  |
-| 750-P14 | "And tell Ms. Whitford I say hello" |  |  | 2 |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Setup planted | Setup returns | Pays off |
+|---|---|---|---|---|---|---|---|---|---|
+| 750-P1 | "That kid from the video" | 1.10 | 3 |  |  |  | 2 |  | 1 |
+| 750-P2 | Ben counts heads and comes up one short | debate 2 | 2 |  |  |  | 1 |  | 1 |
+| 750-P3 | "I knew you were in there" | treatment 1 | 1 |  |  |  |  |  | 1 |
+| 750-P4 | Howitzer and Greyhound, named first and met later | treatment 8 | 1 |  | 1 |  | 1 |  |  |
+| 750-P5 | "Leah did it for me" | station 1 | 2 |  | 1 |  | 1 | 1 |  |
+| 750-P6 | What Geneva was about to say to Bourn | speech and 7 | 2 |  |  |  | 1 | 1 |  |
+| 750-P7 | The men who chased the squad | move 12 4 | 2 |  |  |  | 1 |  | 1 |
+| 750-P8 | Every dog barking | move 13 6 | 2 |  |  |  | 1 |  | 1 |
+| 750-P9 | Ben's security jacket | move 14 2 | 4 |  |  |  | 1 | 2 | 1 |
+| 750-P10 | "Come to dinner" | move 15 7 | 1 |  |  |  | 1 |  |  |
+| 750-P11 | The chief nods | move 18 8 | 2 |  |  |  | 1 |  | 1 |
+| 750-P12 | Jericho's good chair and the drawing on the glass | move 19 6 | 2 |  | 2 |  |  |  | 2 |
+| 750-P13 | The shaking hands at the window | tearing 3 | 2 |  | 1 |  | 1 |  | 1 |
+| 750-P14 | "And tell Ms. Whitford I say hello" |  |  |  | 2 |  |  |  |  |
 
 ## 810 Themes
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 810-1 | Ordinary people choosing to act | 14 |  | 2 |  |
-| 810-2 | Institutions fail the people they serve | 11 |  | 1 |  |
-| 810-3 | Hope and what sustains it | 8 |  |  |  |
-| 810-4 | Secrets and their cost | 28 |  | 4 |  |
-| 810-5 | Fear sold as safety | 3 |  |  |  |
-| 810-6 | Avoidance vs action | 11 |  |  |  |
-| 810-7 | You don't have to fix things for others | 3 |  |  |  |
-| 810-8 | Depression and isolation | 3 |  |  |  |
-| 810-9 | Surveillance and being watched | 5 |  |  |  |
-| 810-10 | Power and what it costs the body | 12 |  | 3 |  |
-| 810-11 | Grief and how to carry it | 8 | 4 | 5 |  |
-| 810-12 | Worthy vs useful | 2 |  |  |  |
-| 810-13 | Team and chosen family | 8 |  | 3 |  |
-| 810-15 | Impunity of the powerful | 6 |  | 2 |  |
-| 810-16 | What if |  | 1 |  |  |
-| 810-17 | Both/and | 1 |  |  |  |
-| 810-18 | Choosing what to do with power | 8 |  | 1 |  |
-| 810-19 | Power without oversight | 10 |  | 2 |  |
-| 810-P1 | Fear response: fight, flight or freeze as fuel | 13 | 4 | 3 | 1 |
-| 810-P2 | What makes for good leadership | 1 | 6 | 2 |  |
+**These totals are one reader's picks, not exact counts.** Which shots carry a theme is a judgment.
+
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Theme |
+|---|---|---|---|---|---|---|---|---|
+| 810-1 | Ordinary people choosing to act | 1.3 | 14 |  | 2 |  |  | 14 |
+| 810-2 | Institutions fail the people they serve | 1.7 | 11 |  | 1 |  |  | 11 |
+| 810-3 | Hope and what sustains it | 1.5 | 8 |  |  |  |  | 8 |
+| 810-4 | Secrets and their cost | 1.6 | 28 |  | 4 |  |  | 28 |
+| 810-5 | Fear sold as safety | move 12 3 | 3 |  |  |  |  | 3 |
+| 810-6 | Avoidance vs action | 1.1 | 11 |  |  |  |  | 11 |
+| 810-7 | You don't have to fix things for others | 3.3 | 3 |  |  |  |  | 3 |
+| 810-8 | Depression and isolation | debate 10 | 4 |  |  |  |  | 4 |
+| 810-9 | Surveillance and being watched | 2.10 | 5 |  |  |  |  | 5 |
+| 810-10 | Power and what it costs the body | 2.2 | 12 |  | 3 |  |  | 12 |
+| 810-11 | Grief and how to carry it | 3.1 | 8 | 4 | 5 |  | 1 | 8 |
+| 810-12 | Worthy vs useful | debate 8 | 2 |  |  |  |  | 2 |
+| 810-13 | Team and chosen family | dress-up 3 | 8 |  | 3 |  |  | 8 |
+| 810-15 | Impunity of the powerful | debate 9 | 6 |  | 2 |  |  | 6 |
+| 810-16 | What if |  |  | 1 |  |  |  |  |
+| 810-17 | Both/and | debate 7 | 1 |  |  |  |  | 1 |
+| 810-18 | Choosing what to do with power | move 16 1 | 8 |  | 1 |  |  | 8 |
+| 810-19 | Power without oversight | move 17 1 | 10 |  | 2 |  |  | 10 |
+| 810-P1 | Fear response: fight, flight or freeze as fuel | 1.1 | 15 | 4 | 3 | 1 |  | 15 |
+| 810-P2 | What makes for good leadership | Ruth and Tess confrontation 1 | 1 | 6 | 2 |  |  | 1 |
 
 ## 820 Craft: humor
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 820-1 | All jokes | 35 |  | 5 |  |
-| 820-2 | Satire (police, media, politics, bureaucracy) |  |  | 1 |  |
-| 820-3 | Comic irony | 7 |  |  |  |
-| 820-5 | Banter and teasing | 5 |  | 1 |  |
-| 820-6 | Self-deprecating | 6 |  |  |  |
-| 820-7 | Absurd image or comparison | 1 |  |  |  |
-| 820-8 | Pop-culture jokes | 1 |  |  |  |
-| 820-10 | Awkwardness | 6 |  | 1 |  |
-| 820-11 | Physical comedy | 1 |  |  |  |
-| 820-12 | Deadpan and dry wit | 15 |  | 3 |  |
-| 820-14 | Gallows humor | 1 |  |  |  |
-| 820-15 | Sarcasm | 1 |  |  |  |
-| 820-16 | Crude | 1 |  |  |  |
+**These totals are one reader's picks, not exact counts.** Which shots carry a joke is a judgment.
+
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs |
+|---|---|---|---|---|---|---|---|
+| 820-1 | All jokes | 1.6 | 35 |  | 5 |  | 40 |
+| 820-2 | Satire (police, media, politics, bureaucracy) |  |  |  | 1 |  |  |
+| 820-3 | Comic irony | 1.6 | 7 |  |  |  | 7 |
+| 820-5 | Banter and teasing | 3.5 | 5 |  | 1 |  | 6 |
+| 820-6 | Self-deprecating | 3.9 | 6 |  |  |  | 6 |
+| 820-7 | Absurd image or comparison | dinner at Tess's 8 | 1 |  |  |  | 1 |
+| 820-8 | Pop-culture jokes | debate 9 | 1 |  |  |  | 1 |
+| 820-10 | Awkwardness | treatment 5 | 6 |  | 1 |  | 6 |
+| 820-11 | Physical comedy | debate 3 | 1 |  |  |  | 1 |
+| 820-12 | Deadpan and dry wit | 3.5 | 15 |  | 3 |  | 17 |
+| 820-14 | Gallows humor | move 18 3c | 1 |  |  |  | 1 |
+| 820-15 | Sarcasm | move 17 4b | 1 |  |  |  | 1 |
+| 820-16 | Crude | treatment 1 | 1 |  |  |  | 1 |
 
 ## 830 Craft: literary devices
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 10 |  | 2 |  |
-| 830-2 | Repetition, refrain and parallel structure | 21 |  | 4 |  |
-| 830-4 | Irony (words or situation) | 51 |  | 9 |  |
-| 830-5 | Simile | 14 |  | 2 |  |
-| 830-6 | Metaphor | 2 |  |  |  |
-| 830-8 | Personification | 5 |  | 2 |  |
-| 830-9 | Sound words | 1 |  |  |  |
-| 830-11 | Contrast (not this, that) | 8 |  | 2 |  |
-| 830-12 | Paradox | 1 |  | 1 |  |
-| 830-13 | Callback to an earlier page | 18 |  | 7 |  |
-| 830-14 | Dramatic irony (the reader knows more than a character) | 24 |  | 5 |  |
-| 830-15 | Foreshadowing | 18 |  | 7 |  |
-| 830-16 | Understatement | 3 |  |  |  |
-| 830-18 | Cliffhanger or closing hook | 15 |  | 2 |  |
-| 830-19 | Flashback or playback | 3 |  |  | 1 |
-| 830-20 | Symbol | 27 |  | 7 |  |
+**These totals are one reader's picks, not exact counts.** Which shots carry a device is a judgment.
+
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs |
+|---|---|---|---|---|---|---|---|
+| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 1.4 | 10 |  | 2 |  | 10 |
+| 830-2 | Repetition, refrain and parallel structure | 2.1 | 22 |  | 4 |  | 22 |
+| 830-4 | Irony (words or situation) | 1.1 | 52 |  | 9 |  | 52 |
+| 830-5 | Simile | debate 3 | 14 |  | 2 |  | 15 |
+| 830-6 | Metaphor | 3.5 | 2 |  |  |  | 2 |
+| 830-8 | Personification | speech and 9 | 5 |  | 2 |  | 5 |
+| 830-9 | Sound words | speech and 8 | 1 |  |  |  | 1 |
+| 830-11 | Contrast (not this, that) | 1.7 | 8 |  | 2 |  | 8 |
+| 830-12 | Paradox | tearing 4 | 1 |  | 1 |  | 1 |
+| 830-13 | Callback to an earlier page | 1.11 | 19 |  | 7 |  | 19 |
+| 830-14 | Dramatic irony (the reader knows more than a character) | 1.6 | 26 |  | 5 |  | 26 |
+| 830-15 | Foreshadowing | 1.8 | 18 |  | 7 |  | 19 |
+| 830-16 | Understatement | treatment 4 | 3 |  |  |  | 3 |
+| 830-18 | Cliffhanger or closing hook | 1.11 | 16 |  | 2 |  | 16 |
+| 830-19 | Flashback or playback | 3.1 | 3 |  |  | 1 | 3 |
+| 830-20 | Symbol | 1.7 | 27 |  | 7 |  | 28 |
 
 ## 840 Craft: point of view
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 840-1 | All point-of-view stretches | 24 |  | 4 |  |
-| 840-2 | Narrator outside any one person, or moving between people | 21 | 2 | 4 |  |
-| 840-3 | The narration, as a joke teller | 2 |  | 1 |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs | Holds point of view | Makes a joke |
+|---|---|---|---|---|---|---|---|---|---|
+| 840-1 | All point-of-view stretches | 1.1 | 25 |  | 4 |  | 25 |  |  |
+| 840-2 | Narrator outside any one person, or moving between people | debate 1 | 22 | 2 | 4 |  |  | 22 |  |
+| 840-3 | The narration, as a joke teller | treatment 2 | 2 |  | 1 |  |  |  | 2 |
 
 ## 850 Craft: action scenes
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 850-1 | All action scenes | 11 |  | 3 |  |
-| 850-3 | Runs and traversals | 2 |  | 3 |  |
-| 850-5 | Fights | 1 |  |  |  |
-| 850-7 | Rescues | 2 |  |  |  |
-| 850-10 | Escapes | 1 |  |  |  |
-| 850-12 | Break-ins and infiltration | 2 |  |  |  |
-| 850-14 | Standoffs | 1 |  |  |  |
-| 850-25 | Chases | 1 |  |  |  |
-| 850-38 | Ambushes | 1 |  |  |  |
-| 850-P1 | Scene: The police kettle the march | 1 |  |  |  |
-| 850-P2 | Scene: The squad breaks the kettle | 1 |  |  |  |
-| 850-P3 | Scene: The rooftop gap: Tess's first jump | 1 |  |  |  |
-| 850-P4 | Scene: Ruth jumps off the penthouse roof and the squad follows |  |  | 1 |  |
-| 850-P5 | Scene: Tess runs a line of rooftops while she reads Ruth the floor plan |  |  | 1 |  |
-| 850-P7 | Scene: The squad watches Kain's rally from the roofs and is chased off them | 1 |  |  |  |
-| 850-P8 | Scene: Leah crosses the roofs with a tray of six coffees | 1 |  |  |  |
-| 850-P9 | Scene: A night training run where nobody buys the case against Tess |  |  | 1 |  |
-| 850-P10 | Scene: Tess climbs the mansion in a ball dress to eavesdrop | 1 |  |  |  |
-| 850-P12 | Scene: The roundup: sound cannon, gas, and Leah taken with the rest | 1 |  |  |  |
-| 850-P13 | Scene: The squad gets Leah out of the arena parking structure | 1 |  |  |  |
-| 850-P14 | Scene: Victor and Tess drop the guards in the smoke | 1 |  |  |  |
-| 850-P15 | Scene: The held people run for it | 1 |  |  |  |
-| 850-P17 | Scene: Tess and her FAERIS follow Kain and her father through the garage | 1 |  |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs |
+|---|---|---|---|---|---|---|---|
+| 850-1 | All action scenes | 1.9 | 11 |  | 3 |  | 11 |
+| 850-3 | Runs and traversals | 3.2 | 2 |  | 3 |  | 2 |
+| 850-5 | Fights | move 18 3b | 1 |  |  |  | 1 |
+| 850-7 | Rescues | 2.1 | 2 |  |  |  | 2 |
+| 850-10 | Escapes | move 18 4 | 1 |  |  |  | 1 |
+| 850-12 | Break-ins and infiltration | move 15 5 | 2 |  |  |  | 2 |
+| 850-14 | Standoffs | move 17 1 | 1 |  |  |  | 1 |
+| 850-25 | Chases | move 12 2 | 1 |  |  |  | 1 |
+| 850-38 | Ambushes | 1.9 | 1 |  |  |  | 1 |
+| 850-P1 | Scene: The police kettle the march | 1.9 | 1 |  |  |  | 1 |
+| 850-P2 | Scene: The squad breaks the kettle | 2.1 | 1 |  |  |  | 1 |
+| 850-P3 | Scene: The rooftop gap: Tess's first jump | 3.2 | 1 |  |  |  | 1 |
+| 850-P4 | Scene: Ruth jumps off the penthouse roof and the squad follows |  |  |  | 1 |  |  |
+| 850-P5 | Scene: Tess runs a line of rooftops while she reads Ruth the floor plan |  |  |  | 1 |  |  |
+| 850-P7 | Scene: The squad watches Kain's rally from the roofs and is chased off them | move 12 2 | 1 |  |  |  | 1 |
+| 850-P8 | Scene: Leah crosses the roofs with a tray of six coffees | move 13 2 | 1 |  |  |  | 1 |
+| 850-P9 | Scene: A night training run where nobody buys the case against Tess |  |  |  | 1 |  |  |
+| 850-P10 | Scene: Tess climbs the mansion in a ball dress to eavesdrop | move 15 5 | 1 |  |  |  | 1 |
+| 850-P12 | Scene: The roundup: sound cannon, gas, and Leah taken with the rest | move 17 1 | 1 |  |  |  | 1 |
+| 850-P13 | Scene: The squad gets Leah out of the arena parking structure | move 18 1 | 1 |  |  |  | 1 |
+| 850-P14 | Scene: Victor and Tess drop the guards in the smoke | move 18 3b | 1 |  |  |  | 1 |
+| 850-P15 | Scene: The held people run for it | move 18 4 | 1 |  |  |  | 1 |
+| 850-P17 | Scene: Tess and her FAERIS follow Kain and her father through the garage | move 19 3 | 1 |  |  |  | 1 |
 
 ## 910 Time: the story clock
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 910-1 | The story clock | 47 |  | 7 |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Time |
+|---|---|---|---|---|---|---|---|
+| 910-1 | The story clock | 1.1 | 47 |  | 7 |  | 49 |
 
 ## 920 Time: events, in story order
 
-| Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
-|---|---|---|---|---|---|
-| 920-198 | Event: Kain takes the pieces back; the four men die | 1 |  |  |  |
-| 920-202 | Event: The body folds into a singularity | 1 |  |  |  |
-| 920-206 | Event: Firas gives her the dose and goes into the point | 1 |  |  |  |
-| 920-221 | Event: Ahdia takes the machine out of a hangar | 1 |  |  |  |
-| 920-P1 | Event: Korede at the mirror; Leta waits | 1 |  |  |  |
-| 920-P2 | Event: The march crosses the city; Korede streams, Victor beside him | 1 |  |  |  |
-| 920-P3 | Event: Officer Webb kills Isaiah Bennett | 3 |  |  |  |
-| 920-P4 | Event: Leta stops the march a mile out; most go | 1 |  |  |  |
-| 920-P5 | Event: The kettle closes; Korede at the bottom of the pile; Tess pulls him out | 3 |  |  |  |
-| 920-P6 | Event: The squad breaks the kettle | 4 |  |  |  |
-| 920-P7 | Event: Korede shows Leta a million views | 1 |  |  |  |
-| 920-P8 | Event: Tess, new to the squad, freezes at a rooftop gap; Firas gives her the line; she jumps | 1 |  |  |  |
-| 920-P9 | Event: The tearing: Bellatrix pulls the fear thread out of the whole being | 1 |  |  |  |
-| 920-P10 | Event: Eidolon feeds; the hands at the window check the lock | 1 |  |  |  |
-| 920-P11 | Event: Faraz, as Jericho, has Geneva shot, in every timeline |  | 4 |  |  |
-| 920-P12 | Event: First timeline: Geneva is killed and the world goes into chaos |  | 1 |  |  |
-| 920-P13 | Event: First timeline: Ahdia stumbles on time travel |  | 1 |  |  |
-| 920-P14 | Event: Book 1 happens in the first timeline too |  | 1 |  |  |
-| 920-P15 | Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |  | 2 |  |  |
-| 920-P16 | Event: Second timeline: Prime prevents the murder |  | 1 |  |  |
-| 920-P17 | Event: Second timeline: the first utopia rises and fails |  | 1 |  |  |
-| 920-P18 | Event: Third timeline: Prime prevents the murder again and advises Ahdia-3 |  | 1 |  |  |
-| 920-P19 | Event: Third timeline: the second utopia rises and falls |  | 1 |  |  |
-| 920-P20 | Event: Fourth timeline: the third utopia rises and falls |  | 1 |  |  |
-| 920-P21 | Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again |  | 1 |  |  |
-| 920-P22 | Event: Ours: Diana lets Geneva die and stops Ahdia from going back |  | 1 |  |  |
-| 920-P23 | Event: Ahdia bonds with the Seed, in every timeline |  | 1 |  |  |
-| 920-P24 | Event: Two superior beings are sent to Earth in human avatars |  | 1 |  |  |
-| 920-P25 | Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to |  | 1 |  |  |
-| 920-P26 | Event: The years Bellatrix can change from one timeline to the next |  | 1 |  |  |
-| 920-P27 | Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |  | 1 |  |  |
-| 920-P28 | Event: The squad argues from the landing to the penthouse | 1 |  |  |  |
-| 920-P29 | Event: The squad's days on protest watch | 1 |  |  |  |
-| 920-P30 | Event: Victor is swept up with the marchers and held | 2 |  |  |  |
-| 920-P31 | Event: Ahdia closes her door; nobody sees | 1 |  |  |  |
-| 920-P32 | Event: Ahdia on her floor texts "u up?" | 2 |  |  |  |
-| 920-P33 | Event: Ryu gives her the CR-7 | 1 |  | 1 |  |
-| 920-P34 | Event: Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift | 1 |  |  |  |
-| 920-P35 | Event: Ahdia drops Ryu in a service corridor and does not go home | 2 |  |  |  |
-| 920-P36 | Event: Leah bails Victor out; they walk a block holding hands | 1 |  | 1 |  |
-| 920-P37 | Event: Ben walks the room and tells Bourn where it is weak | 3 |  |  |  |
-| 920-P38 | Event: Bourn gets Ben the security job | 1 |  |  |  |
-| 920-P39 | Event: Ryu comes through the wrong door; Bourn goes to Geneva | 1 |  |  |  |
-| 920-P40 | Event: Geneva and Bourn in the dressing room | 1 |  |  |  |
-| 920-P41 | Event: Geneva visits Isaiah Bennett's mother | 2 |  |  |  |
-| 920-P42 | Event: Geneva's speech, up to the turn toward the wings | 1 |  |  |  |
-| 920-P43 | Event: A guard is put on the lighting rig | 1 |  |  |  |
-| 920-P44 | Event: Geneva is shot, the first time; undone by the rewind | 2 |  | 1 |  |
-| 920-P45 | Event: Ahdia turns the hall back and has nothing left | 1 |  | 2 |  |
-| 920-P46 | Event: She runs for the stage; Ben turns to the noise | 1 |  |  |  |
-| 920-P47 | Event: Geneva is shot, and this time it holds | 1 |  | 8 |  |
-| 920-P48 | Event: The stampede; Ben calls a sniper; the rig is empty | 1 |  | 2 |  |
-| 920-P49 | Event: The shooter's view goes out; nobody climbs down | 1 |  |  |  |
-| 920-P50 | Event: Bourn on her knees, then she gives Ben the order | 1 |  |  |  |
-| 920-P51 | Event: Ryu gets Ahdia out through a service corridor | 1 |  |  |  |
-| 920-P52 | Event: Fear at Leah's counter |  |  | 1 |  |
-| 920-P53 | Event: Ryu explains to Ruth what the rewind cost |  |  | 2 |  |
-| 920-P54 | Event: A detective questions Ben and keeps him |  |  | 1 |  |
-| 920-P55 | Event: Victor gets Ben out; Kain announces his run on the lobby TV |  |  | 1 |  |
-| 920-P56 | Event: On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves |  |  | 1 |  |
-| 920-P57 | Event: In Firas's office Bourn asks Ruth for help and makes her case |  |  | 1 |  |
-| 920-P58 | Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window |  |  | 2 |  |
-| 920-P59 | Event: Jericho explains that only the drones could do it |  |  | 2 |  |
-| 920-P60 | Event: On a night roof run Ruth tells the squad what Jericho said and nobody buys it against Tess |  |  | 1 |  |
-| 920-P63 | Event: Ruth jumps off the roof; the others watch from the edge |  |  | 1 |  |
-| 920-P65 | Event: The squad trains on the move without the battle suits, over a city crying for Geneva |  |  | 1 |  |
-| 920-P66 | Event: Ruth has led the squad to the Academy, shuttered and dusty |  |  | 1 |  |
-| 920-P67 | Event: The squad trains inside the shuttered Academy |  |  | 1 |  |
-| 920-P68 | Event: The squad is inside the Academy among Firas's things |  |  | 1 |  |
-| 920-P69 | Event: Ruth's first day inside CADENS, knowing why |  |  | 1 |  |
-| 920-P70 | Event: Bourn comes to the Academy herself and waits, unseen by the squad |  |  | 1 |  |
-| 920-P71 | Event: The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office |  |  | 1 |  |
-| 920-P72 | Event: Bourn puts the news of Geneva's death on in Firas's office to get Ruth's attention |  |  | 1 |  |
-| 920-P73 | Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island |  | 1 |  |  |
-| 920-P74 | Event: Ruth checks on Ahdia and finds her worse | 1 |  |  |  |
-| 920-P75 | Event: Kain names the Go Squad terrorists at a rally; the squad watches from the roofs | 1 |  |  |  |
-| 920-P76 | Event: Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine | 1 |  |  |  |
-| 920-P77 | Event: Ahdia alone watches the same speech with the sound off | 1 |  |  |  |
-| 920-P78 | Event: Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening |  |  | 1 |  |
-| 920-P79 | Event: Leah walks the cordon with coffee until a cop says his shift was swapped off the hall | 1 |  |  |  |
-| 920-P80 | Event: The chief's office swaps a police shift off the convention hall | 2 |  |  |  |
-| 920-P81 | Event: Leah crosses the roofs with the coffees | 1 |  |  |  |
-| 920-P82 | Event: The squad puts it together and thinks it has the chief | 1 |  |  |  |
-| 920-P83 | Event: Leta marches with half the crowd; people cross the road | 1 |  |  |  |
-| 920-P86 | Event: Leah and Tess make a plan; Leah transfers to a shop near the convention center | 1 |  |  |  |
-| 920-P87 | Event: Ben's army friend tells him his outfit covered the hall | 1 |  |  |  |
-| 920-P88 | Event: Kain's foundation books private security for the convention hall | 4 |  |  |  |
-| 920-P89 | Event: Ben works the outer ring at a Kain event | 1 |  |  |  |
-| 920-P90 | Event: Ben reads the job board and gets the cheque from Kain's foundation | 1 |  |  |  |
-| 920-P91 | Event: Ben walks home in the jacket and is spat at | 1 |  |  |  |
-| 920-P92 | Event: Ben shows the squad the jacket and the cheque; they are sure | 1 |  |  |  |
-| 920-P93 | Event: Ruth confronts Tess; the reader learns the caller was her father | 1 |  |  |  |
-| 920-P94 | Event: Chief Whitford keeps contacting Tess about the ball, and she hides it | 3 |  |  |  |
-| 920-P95 | Event: Tess goes home; Leta comes in | 1 |  |  |  |
-| 920-P96 | Event: Tess, Leta and Korede talk about the ball at dinner; Korede offers to go; Tess says yes to her father | 1 |  |  |  |
-| 920-P97 | Event: Tess and Korede are dressed at the penthouse and sent off | 1 |  |  |  |
-| 920-P98 | Event: Ahdia promises Leah she can always be counted on | 2 |  |  |  |
-| 920-P99 | Event: The policeman's ball: the dance, Korede among the cops, Kain takes the empty chair | 2 |  |  |  |
-| 920-P100 | Event: Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony | 1 |  |  |  |
-| 920-P101 | Event: Tess listens at the window and does not understand what she hears | 3 |  |  |  |
-| 920-P102 | Event: Tess is back before the song ends; she and Korede ride the bus home | 1 |  |  |  |
-| 920-P103 | Event: Tess tells the squad what she got; Ben decides to face Kain | 1 |  |  |  |
-| 920-P104 | Event: Ben confronts Kain at the town hall; "Fake news!"; he is walked out | 2 |  |  |  |
-| 920-P105 | Event: On the kerb Leah shows Ben that he is already a clip | 1 |  |  |  |
-| 920-P108 | Event: Ryu tells Ruth that Ahdia is asleep | 1 |  |  |  |
-| 920-P109 | Event: Leah gets a call out to Ahdia's phone; it rings on an empty bed until the cops take hers | 1 |  |  |  |
-| 920-P111 | Event: Ahdia is not in her room | 2 |  |  |  |
-| 920-P120 | Event: The squad tries Ahdia, gets nothing, and goes without her | 1 |  |  |  |
-| 920-P123 | Event: Ryu lets Ahdia's phone ring beside her empty bed | 1 |  |  |  |
-| 920-P124 | Event: Ryu makes the anonymous call; who made it is not shown | 1 |  |  |  |
-| 920-P125 | Event: The police round up a demonstration with a sound cannon and tear gas | 1 |  |  |  |
-| 920-P126 | Event: Leah steps in between a cop and someone on the ground, and is stomped and taken with the rest | 1 |  |  |  |
-| 920-P127 | Event: Leah and hundreds of others are held at the arena parking structure, unbooked | 1 |  |  |  |
-| 920-P128 | Event: Leah is punched for her answer | 1 |  |  |  |
-| 920-P129 | Event: The buses start again; Leah is put in line for the first | 1 |  |  |  |
-| 920-P130 | Event: Ryu finds out where the call came from, through CADENS; not shown | 1 |  |  |  |
-| 920-P131 | Event: The squad gets a tip from nobody | 2 |  |  |  |
-| 920-P132 | Event: Ben makes a scene at the arena ramp and the cameras go to snow | 1 |  |  |  |
-| 920-P133 | Event: Tess and Victor teleport into the arena, and Victor finds Leah in the smoke | 1 |  |  |  |
-| 920-P134 | Event: Victor and Tess drop the guards; Victor knocks out the one who punched Leah | 1 |  |  |  |
-| 920-P135 | Event: Victor cuts the ties and the held people run for it, filming | 1 |  |  |  |
-| 920-P136 | Event: Tess and Victor teleport Leah out | 1 |  |  |  |
-| 920-P137 | Event: Ruth tells Leah months; Ahdia comes out of her room exhausted | 1 |  |  |  |
-| 920-P138 | Event: Kain says the police have failed the city; his security takes the corners | 1 |  |  |  |
-| 920-P144 | Event: The phones and shoes are taken and the two who helped are hauled off | 1 |  |  |  |
-| 920-P145 | Event: Leah, held and scared, thinks about Firas and fear |  |  |  | 1 |
-| 920-P146 | Event: Ruth finishes mending Leah and goes to CADENS alone | 1 |  |  |  |
-| 920-P147 | Event: Tess sends her FAERIS off Ruth to follow Kain | 1 |  |  |  |
-| 920-P148 | Event: Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones | 2 |  |  |  |
-| 920-P149 | Event: Jericho names Eidolon to Ruth | 2 |  |  |  |
-| 920-P150 | Event: The drone goes back to CADENS on its own | 1 |  |  |  |
-| 920-P151 | Event: Leta and Tess at the apartment | 1 |  |  |  |
-| 920-P152 | Event: Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods | 1 |  |  |  |
-| 920-P153 | Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |  | 2 |  |  |
-| 920-P154 | Event: Ruth disbands the squad |  | 2 |  |  |
-| 920-P155 | Event: Eidolon targets Ruth inside CADENS, and Ruth panics |  | 4 |  |  |
-| 920-P156 | Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |  | 2 |  |  |
-| 920-P157 | Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask |  | 1 |  |  |
-| 920-P158 | Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |  | 3 |  |  |
-| 920-P159 | Event: Ruth's lowest point |  | 3 |  |  |
-| 920-P160 | Event: Leah arrives with Ruth, still limping |  | 2 |  |  |
-| 920-P161 | Event: Leta and Korede are infected by Eidolon and turn on Tess |  | 1 |  |  |
-| 920-P162 | Event: The squad neutralize Eidolon, and the mob remembers nothing |  | 2 |  |  |
+| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs | Told of | Remembered | Played back |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 920-198 | Event: Kain takes the pieces back; the four men die | debate 9 | 1 |  |  |  |  | 1 |  |  |
+| 920-202 | Event: The body folds into a singularity | debate 9 | 1 |  |  |  |  | 1 |  |  |
+| 920-206 | Event: Firas gives her the dose and goes into the point | treatment 1 | 1 |  |  |  |  |  | 1 |  |
+| 920-221 | Event: Ahdia takes the machine out of a hangar | treatment 9 | 1 |  |  |  |  |  | 1 |  |
+| 920-P1 | Event: Korede at the mirror; Leta waits | 1.1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P2 | Event: The march crosses the city; Korede streams, Victor beside him | 1.4 | 1 |  |  |  | 1 |  |  |  |
+| 920-P3 | Event: Officer Webb kills Isaiah Bennett | 1.4 | 3 |  |  |  |  | 3 |  |  |
+| 920-P4 | Event: Leta stops the march a mile out; most go | 1.8 | 1 |  |  |  | 1 |  |  |  |
+| 920-P5 | Event: The kettle closes; Korede at the bottom of the pile; Tess pulls him out | 1.9 | 3 |  |  |  | 1 | 1 |  | 1 |
+| 920-P6 | Event: The squad breaks the kettle | 2.1 | 4 |  |  |  | 1 | 3 |  |  |
+| 920-P7 | Event: Korede shows Leta a million views | 2.10 | 1 |  |  |  | 1 |  |  |  |
+| 920-P8 | Event: Tess, new to the squad, freezes at a rooftop gap; Firas gives her the line; she jumps | 3.1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P9 | Event: The tearing: Bellatrix pulls the fear thread out of the whole being | tearing 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P10 | Event: Eidolon feeds; the hands at the window check the lock | tearing 9 | 1 |  |  |  | 1 |  |  |  |
+| 920-P11 | Event: Faraz, as Jericho, has Geneva shot, in every timeline |  |  | 4 |  |  |  |  |  |  |
+| 920-P12 | Event: First timeline: Geneva is killed and the world goes into chaos |  |  | 1 |  |  |  |  |  |  |
+| 920-P13 | Event: First timeline: Ahdia stumbles on time travel |  |  | 1 |  |  |  |  |  |  |
+| 920-P14 | Event: Book 1 happens in the first timeline too |  |  | 1 |  |  |  |  |  |  |
+| 920-P15 | Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |  |  | 2 |  |  |  |  |  |  |
+| 920-P16 | Event: Second timeline: Prime prevents the murder |  |  | 1 |  |  |  |  |  |  |
+| 920-P17 | Event: Second timeline: the first utopia rises and fails |  |  | 1 |  |  |  |  |  |  |
+| 920-P18 | Event: Third timeline: Prime prevents the murder again and advises Ahdia-3 |  |  | 1 |  |  |  |  |  |  |
+| 920-P19 | Event: Third timeline: the second utopia rises and falls |  |  | 1 |  |  |  |  |  |  |
+| 920-P20 | Event: Fourth timeline: the third utopia rises and falls |  |  | 1 |  |  |  |  |  |  |
+| 920-P21 | Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again |  |  | 1 |  |  |  |  |  |  |
+| 920-P22 | Event: Ours: Diana lets Geneva die and stops Ahdia from going back |  |  | 1 |  |  |  |  |  |  |
+| 920-P23 | Event: Ahdia bonds with the Seed, in every timeline |  |  | 1 |  |  |  |  |  |  |
+| 920-P24 | Event: Two superior beings are sent to Earth in human avatars |  |  | 1 |  |  |  |  |  |  |
+| 920-P25 | Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to |  |  | 1 |  |  |  |  |  |  |
+| 920-P26 | Event: The years Bellatrix can change from one timeline to the next |  |  | 1 |  |  |  |  |  |  |
+| 920-P27 | Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |  |  | 1 |  |  |  |  |  |  |
+| 920-P28 | Event: The squad argues from the landing to the penthouse | debate 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P29 | Event: The squad's days on protest watch | debate 4 | 1 |  |  |  |  |  | 1 |  |
+| 920-P30 | Event: Victor is swept up with the marchers and held | debate 11 | 2 |  |  |  |  | 2 |  |  |
+| 920-P31 | Event: Ahdia closes her door; nobody sees | debate 12 | 1 |  |  |  | 1 |  |  |  |
+| 920-P32 | Event: Ahdia on her floor texts "u up?" | treatment 1 | 2 |  |  |  | 1 | 1 |  |  |
+| 920-P33 | Event: Ryu gives her the CR-7 | treatment 2 | 1 |  | 1 |  | 1 |  |  |  |
+| 920-P34 | Event: Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift | treatment 7 | 1 |  |  |  | 1 |  |  |  |
+| 920-P35 | Event: Ahdia drops Ryu in a service corridor and does not go home | treatment 10 | 2 |  |  |  | 1 | 1 |  |  |
+| 920-P36 | Event: Leah bails Victor out; they walk a block holding hands | station 1 | 1 |  | 1 |  | 1 |  |  |  |
+| 920-P37 | Event: Ben walks the room and tells Bourn where it is weak | convention 1 | 3 |  |  |  | 1 | 1 | 1 |  |
+| 920-P38 | Event: Bourn gets Ben the security job | convention 3 | 1 |  |  |  |  | 1 |  |  |
+| 920-P39 | Event: Ryu comes through the wrong door; Bourn goes to Geneva | convention 5 | 1 |  |  |  | 1 |  |  |  |
+| 920-P40 | Event: Geneva and Bourn in the dressing room | backstage scene 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P41 | Event: Geneva visits Isaiah Bennett's mother | backstage scene 6 | 2 |  |  |  |  | 2 |  |  |
+| 920-P42 | Event: Geneva's speech, up to the turn toward the wings | speech and 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P43 | Event: A guard is put on the lighting rig | speech and 6 | 1 |  |  |  |  |  | 1 |  |
+| 920-P44 | Event: Geneva is shot, the first time; undone by the rewind | speech and 8 | 2 |  | 1 |  | 2 |  |  |  |
+| 920-P45 | Event: Ahdia turns the hall back and has nothing left | rewind 2 | 1 |  | 2 |  | 1 |  |  |  |
+| 920-P46 | Event: She runs for the stage; Ben turns to the noise | rewind 5 | 1 |  |  |  | 1 |  |  |  |
+| 920-P47 | Event: Geneva is shot, and this time it holds | rewind 8 | 1 |  | 8 |  | 1 |  |  |  |
+| 920-P48 | Event: The stampede; Ben calls a sniper; the rig is empty | hall afterward 1 | 1 |  | 2 |  | 1 |  |  |  |
+| 920-P49 | Event: The shooter's view goes out; nobody climbs down | hall afterward 5 | 1 |  |  |  | 1 |  |  |  |
+| 920-P50 | Event: Bourn on her knees, then she gives Ben the order | hall afterward 6 | 1 |  |  |  | 1 |  |  |  |
+| 920-P51 | Event: Ryu gets Ahdia out through a service corridor | hall afterward 8 | 1 |  |  |  | 1 |  |  |  |
+| 920-P52 | Event: Fear at Leah's counter |  |  |  | 1 |  |  |  |  |  |
+| 920-P53 | Event: Ryu explains to Ruth what the rewind cost |  |  |  | 2 |  |  |  |  |  |
+| 920-P54 | Event: A detective questions Ben and keeps him |  |  |  | 1 |  |  |  |  |  |
+| 920-P55 | Event: Victor gets Ben out; Kain announces his run on the lobby TV |  |  |  | 1 |  |  |  |  |  |
+| 920-P56 | Event: On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves |  |  |  | 1 |  |  |  |  |  |
+| 920-P57 | Event: In Firas's office Bourn asks Ruth for help and makes her case |  |  |  | 1 |  |  |  |  |  |
+| 920-P58 | Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window |  |  |  | 2 |  |  |  |  |  |
+| 920-P59 | Event: Jericho explains that only the drones could do it |  |  |  | 2 |  |  |  |  |  |
+| 920-P60 | Event: On a night roof run Ruth tells the squad what Jericho said and nobody buys it against Tess |  |  |  | 1 |  |  |  |  |  |
+| 920-P63 | Event: Ruth jumps off the roof; the others watch from the edge |  |  |  | 1 |  |  |  |  |  |
+| 920-P65 | Event: The squad trains on the move without the battle suits, over a city crying for Geneva |  |  |  | 1 |  |  |  |  |  |
+| 920-P66 | Event: Ruth has led the squad to the Academy, shuttered and dusty |  |  |  | 1 |  |  |  |  |  |
+| 920-P67 | Event: The squad trains inside the shuttered Academy |  |  |  | 1 |  |  |  |  |  |
+| 920-P68 | Event: The squad is inside the Academy among Firas's things |  |  |  | 1 |  |  |  |  |  |
+| 920-P69 | Event: Ruth's first day inside CADENS, knowing why |  |  |  | 1 |  |  |  |  |  |
+| 920-P70 | Event: Bourn comes to the Academy herself and waits, unseen by the squad |  |  |  | 1 |  |  |  |  |  |
+| 920-P71 | Event: The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office |  |  |  | 1 |  |  |  |  |  |
+| 920-P72 | Event: Bourn puts the news of Geneva's death on in Firas's office to get Ruth's attention |  |  |  | 1 |  |  |  |  |  |
+| 920-P73 | Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island |  |  | 1 |  |  |  |  |  |  |
+| 920-P74 | Event: Ruth checks on Ahdia and finds her worse | move 12 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P75 | Event: Kain names the Go Squad terrorists at a rally; the squad watches from the roofs | move 12 2 | 1 |  |  |  | 1 |  |  |  |
+| 920-P76 | Event: Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine | move 12 4 | 1 |  |  |  | 1 |  |  |  |
+| 920-P77 | Event: Ahdia alone watches the same speech with the sound off | move 12 6 | 1 |  |  |  | 1 |  |  |  |
+| 920-P78 | Event: Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening |  |  |  | 1 |  |  |  |  |  |
+| 920-P79 | Event: Leah walks the cordon with coffee until a cop says his shift was swapped off the hall | move 13 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P80 | Event: The chief's office swaps a police shift off the convention hall | move 13 1b | 2 |  |  |  |  | 2 |  |  |
+| 920-P81 | Event: Leah crosses the roofs with the coffees | move 13 2 | 1 |  |  |  | 1 |  |  |  |
+| 920-P82 | Event: The squad puts it together and thinks it has the chief | move 13 3 | 1 |  |  |  | 1 |  |  |  |
+| 920-P83 | Event: Leta marches with half the crowd; people cross the road | move 13 6 | 1 |  |  |  | 1 |  |  |  |
+| 920-P86 | Event: Leah and Tess make a plan; Leah transfers to a shop near the convention center | move 13 0 | 1 |  |  |  | 1 |  |  |  |
+| 920-P87 | Event: Ben's army friend tells him his outfit covered the hall | move 14 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P88 | Event: Kain's foundation books private security for the convention hall | move 14 1 | 4 |  |  |  |  | 4 |  |  |
+| 920-P89 | Event: Ben works the outer ring at a Kain event | move 14 2 | 1 |  |  |  | 1 |  |  |  |
+| 920-P90 | Event: Ben reads the job board and gets the cheque from Kain's foundation | move 14 3 | 1 |  |  |  | 1 |  |  |  |
+| 920-P91 | Event: Ben walks home in the jacket and is spat at | move 14 4 | 1 |  |  |  | 1 |  |  |  |
+| 920-P92 | Event: Ben shows the squad the jacket and the cheque; they are sure | move 14 5 | 1 |  |  |  | 1 |  |  |  |
+| 920-P93 | Event: Ruth confronts Tess; the reader learns the caller was her father | Ruth and Tess confrontation 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P94 | Event: Chief Whitford keeps contacting Tess about the ball, and she hides it | Ruth and Tess confrontation 3 | 3 |  |  |  |  | 3 |  |  |
+| 920-P95 | Event: Tess goes home; Leta comes in | dinner at Tess's 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P96 | Event: Tess, Leta and Korede talk about the ball at dinner; Korede offers to go; Tess says yes to her father | dinner at Tess's 4 | 1 |  |  |  | 1 |  |  |  |
+| 920-P97 | Event: Tess and Korede are dressed at the penthouse and sent off | dress-up 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P98 | Event: Ahdia promises Leah she can always be counted on | late night with Leah and Ahdia 1 | 2 |  |  |  | 1 |  | 1 |  |
+| 920-P99 | Event: The policeman's ball: the dance, Korede among the cops, Kain takes the empty chair | move 15 1 | 2 |  |  |  | 1 | 1 |  |  |
+| 920-P100 | Event: Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony | move 15 5 | 1 |  |  |  | 1 |  |  |  |
+| 920-P101 | Event: Tess listens at the window and does not understand what she hears | move 15 5b | 3 |  |  |  | 1 | 2 |  |  |
+| 920-P102 | Event: Tess is back before the song ends; she and Korede ride the bus home | move 15 6a | 1 |  |  |  | 1 |  |  |  |
+| 920-P103 | Event: Tess tells the squad what she got; Ben decides to face Kain | move 16 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P104 | Event: Ben confronts Kain at the town hall; "Fake news!"; he is walked out | move 16 2 | 2 |  |  |  | 1 |  |  | 1 |
+| 920-P105 | Event: On the kerb Leah shows Ben that he is already a clip | move 16 7 | 1 |  |  |  | 1 |  |  |  |
+| 920-P108 | Event: Ryu tells Ruth that Ahdia is asleep | move 17 5b | 1 |  |  |  | 1 |  |  |  |
+| 920-P109 | Event: Leah gets a call out to Ahdia's phone; it rings on an empty bed until the cops take hers | move 17 4 | 1 |  |  |  | 1 |  |  |  |
+| 920-P111 | Event: Ahdia is not in her room | move 17 4 | 2 |  |  |  |  |  | 2 |  |
+| 920-P120 | Event: The squad tries Ahdia, gets nothing, and goes without her | move 18 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P123 | Event: Ryu lets Ahdia's phone ring beside her empty bed | move 17 5 | 1 |  |  |  | 1 |  |  |  |
+| 920-P124 | Event: Ryu makes the anonymous call; who made it is not shown | move 17 5a | 1 |  |  |  |  |  | 1 |  |
+| 920-P125 | Event: The police round up a demonstration with a sound cannon and tear gas | move 17 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P126 | Event: Leah steps in between a cop and someone on the ground, and is stomped and taken with the rest | move 17 2 | 1 |  |  |  | 1 |  |  |  |
+| 920-P127 | Event: Leah and hundreds of others are held at the arena parking structure, unbooked | move 17 3b | 1 |  |  |  | 1 |  |  |  |
+| 920-P128 | Event: Leah is punched for her answer | move 17 4b | 1 |  |  |  | 1 |  |  |  |
+| 920-P129 | Event: The buses start again; Leah is put in line for the first | move 17 4c | 1 |  |  |  | 1 |  |  |  |
+| 920-P130 | Event: Ryu finds out where the call came from, through CADENS; not shown | move 17 5 | 1 |  |  |  |  |  | 1 |  |
+| 920-P131 | Event: The squad gets a tip from nobody | move 17 5a | 2 |  |  |  | 1 | 1 |  |  |
+| 920-P132 | Event: Ben makes a scene at the arena ramp and the cameras go to snow | move 18 2 | 1 |  |  |  | 1 |  |  |  |
+| 920-P133 | Event: Tess and Victor teleport into the arena, and Victor finds Leah in the smoke | move 18 3 | 1 |  |  |  | 1 |  |  |  |
+| 920-P134 | Event: Victor and Tess drop the guards; Victor knocks out the one who punched Leah | move 18 3b | 1 |  |  |  | 1 |  |  |  |
+| 920-P135 | Event: Victor cuts the ties and the held people run for it, filming | move 18 4 | 1 |  |  |  | 1 |  |  |  |
+| 920-P136 | Event: Tess and Victor teleport Leah out | move 18 6 | 1 |  |  |  | 1 |  |  |  |
+| 920-P137 | Event: Ruth tells Leah months; Ahdia comes out of her room exhausted | move 18 7 | 1 |  |  |  | 1 |  |  |  |
+| 920-P138 | Event: Kain says the police have failed the city; his security takes the corners | move 18 8 | 1 |  |  |  | 1 |  |  |  |
+| 920-P144 | Event: The phones and shoes are taken and the two who helped are hauled off | move 17 4a | 1 |  |  |  | 1 |  |  |  |
+| 920-P145 | Event: Leah, held and scared, thinks about Firas and fear |  |  |  |  | 1 |  |  |  |  |
+| 920-P146 | Event: Ruth finishes mending Leah and goes to CADENS alone | move 19 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P147 | Event: Tess sends her FAERIS off Ruth to follow Kain | move 19 3 | 1 |  |  |  | 1 |  |  |  |
+| 920-P148 | Event: Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones | move 19 5 | 2 |  |  |  | 2 |  |  |  |
+| 920-P149 | Event: Jericho names Eidolon to Ruth | move 19 6 | 2 |  |  |  | 2 |  |  |  |
+| 920-P150 | Event: The drone goes back to CADENS on its own | move 19 12 | 1 |  |  |  | 1 |  |  |  |
+| 920-P151 | Event: Leta and Tess at the apartment | move 19 13 | 1 |  |  |  | 1 |  |  |  |
+| 920-P152 | Event: Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods | move 19 14 | 1 |  |  |  | 1 |  |  |  |
+| 920-P153 | Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |  |  | 2 |  |  |  |  |  |  |
+| 920-P154 | Event: Ruth disbands the squad |  |  | 2 |  |  |  |  |  |  |
+| 920-P155 | Event: Eidolon targets Ruth inside CADENS, and Ruth panics |  |  | 4 |  |  |  |  |  |  |
+| 920-P156 | Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |  |  | 2 |  |  |  |  |  |  |
+| 920-P157 | Event: Ruth has the Firas flashback, tells the team what it means, and orders them to unmask |  |  | 1 |  |  |  |  |  |  |
+| 920-P158 | Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |  |  | 3 |  |  |  |  |  |  |
+| 920-P159 | Event: Ruth's lowest point |  |  | 3 |  |  |  |  |  |  |
+| 920-P160 | Event: Leah arrives with Ruth, still limping |  |  | 2 |  |  |  |  |  |  |
+| 920-P161 | Event: Leta and Korede are infected by Eidolon and turn on Tess |  |  | 1 |  |  |  |  |  |  |
+| 920-P162 | Event: The squad neutralize Eidolon, and the mob remembers nothing |  |  | 2 |  |  |  |  |  |  |
+| 920-P163 | Event: Eidolon moves through CADENS and closes on Ruth, and she panics | move 20 1 | 1 |  |  |  | 1 |  |  |  |
+| 920-P164 | Event: Ruth takes an auto injector from her old lab | move 20 7 | 1 |  |  |  | 1 |  |  |  |
+| 920-P165 | Event: Ryu finds Ruth and brings her back to the dark penthouse | move 20 8 | 1 |  |  |  | 1 |  |  |  |
+
+## In Book 1 and not in Book 2 so far
+
+1006 of the 1216 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
+
+| Shelf | Things in Book 1 not here yet |
+|---|---|
+| 100 People, one number each, named or not (thugs, bystanders, voices) | 116 |
+| 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together | 8 |
+| 190 Groups with no countable members (crowds, squads of police) | 38 |
+| 195 Beings that are not people | 7 |
+| 210 Tech: FAERIS and its parts | 4 |
+| 220 Tech: suits and powered gear | 11 |
+| 230 Tech: medical | 20 |
+| 240 Tech: vehicles | 16 |
+| 250 Tech: surveillance and communications | 33 |
+| 260 Tech: other devices | 5 |
+| 311 Props, weapons: firearms and launchers | 15 |
+| 312 Props, weapons: blades | 2 |
+| 313 Props, weapons: blunt and improvised | 10 |
+| 314 Props, weapons: grenades and smoke | 3 |
+| 320 Props: artifacts | 7 |
+| 330 Props: phones, drives, documents | 28 |
+| 340 Props: clothing and worn items | 39 |
+| 350 Props: personal and household | 121 |
+| 360 Props: restraints and fixtures | 22 |
+| 410 Places: city and public | 46 |
+| 420 Places: homes | 8 |
+| 430 Places: the Academy | 1 |
+| 440 Places: CADENS sites | 20 |
+| 450 Places: Kain's sites | 27 |
+| 460 Places: outside Caledonia | 11 |
+| 470 Places: not physical | 3 |
+| 510 Organizations: squad and community | 2 |
+| 520 Organizations: police, military, government | 7 |
+| 530 Organizations: business, politics, crime | 1 |
+| 540 Organizations: media | 2 |
+| 550 Organizations: schools and research | 2 |
+| 610 Abilities: powers | 15 |
+| 620 Abilities: trained skills | 11 |
+| 630 Abilities: parkour and freerunning moves | 10 |
+| 640 Abilities: hand-to-hand moves | 18 |
+| 710 Story: setups and payoffs | 71 |
+| 720 Story: secrets | 24 |
+| 730 Story: lore and world history | 10 |
+| 740 Story: real-world references (films, games, brands, songs, people) | 97 |
+| 750 Story: small callbacks and returning lines | 102 |
+| 810 Themes | 1 |
+| 820 Craft: humor | 4 |
+| 830 Craft: literary devices | 5 |
+| 840 Craft: point of view | 1 |
+| 850 Craft: action scenes | 2 |
 
 ## Rulings that name no one thing
 

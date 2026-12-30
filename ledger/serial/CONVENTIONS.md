@@ -191,6 +191,11 @@ Joe's standing rule (2026-12-30): "Every beat structure that gets ratified requi
 5. Setups and payoffs: for every new or reworded beat and every new ruling, update `setups_b2.txt`. Read Joe's message in `ledger/decisions/` first: a setup, payoff, reveal or hint Joe names goes in as `J` with the words. When a beat arrives for something only ruled, point its line at the beat. The build stops on any ruling not yet read for this; `--setups-read` records that it was, and `--reread` covers the beats.
 6. New rulings are taken in by the same build. Rebuild Books 3 to 7, commit, push, publish the copies, and report what was covered and what was not.
 
+Every book keeps the same lists as Book 1, without being asked: counts by thing with a column for each concept, a table by section, setups and payoffs, named codes, and what Book 1 has that this book does not yet. A batch of rulings alone is enough reason to run all of this; it does not wait for a ratification.
+
+- `python3 build_book.py 2 --nouns` lists every name in a beat that has no row there, and every quoted line with no speaks row. Run it after coding a move. What is left should only be staging notes, cut lines and Joe's remarks.
+- A proposed move whose shots are still changing goes in tags/b2_wait.txt. It is named on the counts page as not coded yet. Once ratified it is never skipped.
+
 ## Calls made while coding Book 1 (change any of them and rebuild)
 
 - The Kain of chapters 23 to 28 is counted under Harding Kain, because the page calls him that. Forty-seven has his own number for the places chapter 30 speaks of him.
