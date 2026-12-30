@@ -49,7 +49,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.b03.400.003 | debate 9 | Speaks | "Who are you explaining this to? We were all there." |  |
 | 100-19.2.b03.860.003 | debate 9 | Makes a joke | Who are you explaining this to | Deadpan and dry wit |
 
-## Rulings (33)
+## Rulings (34)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -83,11 +83,12 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.028 | B-0377 | Ruled | At some point inside CADENS, Bourn surprises Ruth as she leaves her behind in a room: "And tell Ms. Whitford I say hello." Ruth and Tess think they are being sneaky. Ruth is surprised at first, then says "I . . . will." Where in the move it sits is not set. | Director Harriet Bourn, Ruth Carter, Chief John Whitford, CADENS |
 | 100-19.2.r00.900.029 | B-0378, changed in part by B-0379, holding idea | Ruled | Offered as a maybe: Leah and Tess come up with a plan, after which Leah asks her employer to transfer her to a coffee shop near the convention center (or something like it). This is the impetus for her investigating. Context: Joe asked what the impetus was for Leah doing this at all; the proposed beats had given her none. | Leah Turner, The convention center, The convention and Geneva's speech, Leah's investigation of the assassination |
 | 100-19.2.r00.900.030 | B-0379 | Ruled | The reader does not see Leah asking her employer for the transfer. The plan with Tess and the transfer are handled as a bit of montage, like in Ocean's Eleven. | Leah Turner |
-| 100-19.2.r00.900.031 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.032 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.033 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r00.900.031 | B-0380 | Ruled | Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it. The team does not buy it and does not treat Tess differently. | Director Harriet Bourn, The shooter, no face shown, Suspicion falls on Tess |
+| 100-19.2.r00.900.032 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.033 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.034 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (30)
+## Ratified PROVISIONALLY, expected to change, counted apart (26)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -114,15 +115,11 @@ Beats and rulings, not finished pages.
 | 100-19.2.v00.400.002 | PROVISIONAL move 10 5 | Speaks | "That's my dad." |  |
 | 100-19.2.v00.500.002 | PROVISIONAL move 10 5 | Relationship | father and daughter | Chief John Whitford |
 | 100-19.2.v00.600.001 | PROVISIONAL move 10 5 | Acts | stops dead on the edge |  |
-| 100-19.2.v00.500.003 | PROVISIONAL move 11 4 | Relationship | neither speaks | Ruth Carter |
+| 100-19.2.v00.500.003 | PROVISIONAL move 11 4 | Relationship | Ruth trusts her | Ruth Carter |
 | 100-19.2.v00.620.001 | PROVISIONAL move 11 4 | Knows | has heard all of it |  |
-| 100-19.2.v00.800.002 | PROVISIONAL move 11 4 | Theme | neither speaks | Secrets and their cost |
-| 100-19.2.v00.500.004 | PROVISIONAL move 11 6 | Relationship | he looks | Ben Bukowski |
-| 100-19.2.v00.400.003 | PROVISIONAL move 11 7 | Speaks | "Say it." |  |
-| 100-19.2.v00.500.005 | PROVISIONAL move 11 7 | Relationship | apart from them | The Go Squad |
-| 100-19.2.v00.600.002 | PROVISIONAL move 11 7 | Acts | stops on a parapet and lets them run on |  |
+| 100-19.2.v00.500.004 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | The Go Squad |
 
-## PROPOSED beats, not ratified, not in any total (10)
+## PROPOSED beats, not ratified, not in any total (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -131,8 +128,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.p00.400.002 | PROPOSED move 13 0 | Speaks | the plan, heard while it is being carried out | Leah Turner |
 | 100-19.2.p00.500.001 | PROPOSED move 13 0 | Relationship | they plan it together | Leah Turner |
 | 100-19.2.p00.600.001 | PROPOSED move 13 0 | Acts | come up with a plan (Joe: maybe) | Leah Turner |
-| 100-19.2.p00.500.002 | PROPOSED move 13 4 | Relationship | somebody takes the gap beside her again | The Go Squad |
 | 100-19.2.p00.300.001 | PROPOSED move 13 5 | Uses ability | runs the line harder than anyone | Parkour and freerunning |
 | 100-19.2.p00.320.001 | PROPOSED move 13 5 | Parkour move | runs the line again, harder than anyone | Sprint or running line |
-| 100-19.2.p00.500.003 | PROPOSED move 13 5 | Relationship | it is her father they are happy about | Chief John Whitford |
+| 100-19.2.p00.500.002 | PROPOSED move 13 5 | Relationship | it is her father they are happy about | Chief John Whitford |
 | 100-19.2.p00.600.002 | PROPOSED move 13 5 | Acts | does not celebrate, finishes the coffee, crushes the cup, runs the line again |  |

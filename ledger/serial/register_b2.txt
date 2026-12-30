@@ -147,7 +147,7 @@ firashaunts|710|Firas haunts Ruth||haunts Ruth/haunting Ruth
 ruthinside|710|Ruth investigates inside CADENS||secret investigator
 caseseized|710|Caledonia PD takes over the convention hall case||
 jerichohelp|710|Jericho's helpful act||seemingly helpful
-tesssuspect|710|Suspicion falls on Tess||suspicion
+tesssuspect|710|Suspicion falls on Tess||suspicion/suspects Tess
 drain|730|Ahdia drains whether or not she turns time back||drains regardless
 fearamp|730|Eidolon's fear amplification|MEC-EIDOLON-FEAR|
 # added 2026-12-30 (B-0344 to B-0347, debate beats 1 and 3 reworded)

@@ -2254,6 +2254,10 @@ code	thing	concept	source	what	with	story time	tells of
 710-P59.2.r00.900.001	Leah's investigation of the assassination	Ruled	B-0378, changed in part by B-0379, holding idea	Offered as a maybe: Leah and Tess come up with a plan, after which Leah asks her employer to transfer her to a coffee shop near the convention center (or something like it). This is the impetus for her investigating. Context: Joe asked what the impetus was for Leah doing this at all; the proposed beats had given her none.	Leah Turner, Tess Whitford, The convention center, The convention and Geneva's speech		
 100-21.2.r00.900.024	Leah Turner	Ruled	B-0379	The reader does not see Leah asking her employer for the transfer. The plan with Tess and the transfer are handled as a bit of montage, like in Ocean's Eleven.	Tess Whitford		
 100-19.2.r00.900.030	Tess Whitford	Ruled	B-0379	The reader does not see Leah asking her employer for the transfer. The plan with Tess and the transfer are handled as a bit of montage, like in Ocean's Eleven.	Leah Turner		
+100-19.2.r00.900.031	Tess Whitford	Ruled	B-0380	Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it. The team does not buy it and does not treat Tess differently.	Director Harriet Bourn, The shooter, no face shown, Suspicion falls on Tess		
+100-55.2.r00.900.026	Director Harriet Bourn	Ruled	B-0380	Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it. The team does not buy it and does not treat Tess differently.	Tess Whitford, The shooter, no face shown, Suspicion falls on Tess		
+100-P7.2.r00.900.008	The shooter, no face shown	Ruled	B-0380	Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it. The team does not buy it and does not treat Tess differently.	Tess Whitford, Director Harriet Bourn, Suspicion falls on Tess		
+710-P9.2.r00.900.005	Suspicion falls on Tess	Ruled	B-0380	Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it. The team does not buy it and does not treat Tess differently.	Tess Whitford, Director Harriet Bourn, The shooter, no face shown		
 100-12.2.r00.900.057	Ahdia Bacchus	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	CR-7, Dr. Ryu Matsuda		
 230-4.2.r00.900.006	CR-7	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, Dr. Ryu Matsuda		
 100-66.2.r00.900.020	Dr. Ryu Matsuda	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, CR-7		
@@ -2487,7 +2491,7 @@ code	thing	concept	source	what	with	story time	tells of
 720-27.2.r00.900.007	Kain has copies of himself	Ruled	PW-0009, series	Countless clone decoys of himself.	Harding Kain		
 180-13.2.r00.900.007	Kain's copies	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain has copies of himself		
 180-4.2.r00.900.010	TRIOMF and what Kain runs through it, everything	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain's copies		
-100-19.2.r00.900.031	Tess Whitford	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Translocation (FAERIS), FAERIS		
+100-19.2.r00.900.032	Tess Whitford	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Translocation (FAERIS), FAERIS		
 610-5.2.r00.900.007	Translocation (FAERIS)	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, FAERIS		
 210-2.2.r00.900.016	FAERIS	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, Translocation (FAERIS)		
 100-20.2.r00.900.023	Victor Hernandez	Ruled	PW-0040, series	Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him.	Ahdia caused the squad's "powers", Crimson Sable's rebar staff		
@@ -2643,7 +2647,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P32.2.r00.900.001	World news seeds	Ruled	T-0599	Replaces dictators vanishing early in Book 2.	The disappearing dictators		
 730-P3.2.r00.900.006	The disappearing dictators	Ruled	T-0599	Replaces dictators vanishing early in Book 2.	World news seeds		
 710-79.2.r00.900.001	The Seed has gone dormant	Ruled	T-0600	Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12.	Director Harriet Bourn		
-100-55.2.r00.900.026	Director Harriet Bourn	Ruled	T-0600	Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12.	The Seed has gone dormant		
+100-55.2.r00.900.027	Director Harriet Bourn	Ruled	T-0600	Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12.	The Seed has gone dormant		
 710-79.2.r00.900.002	The Seed has gone dormant	Ruled	T-0601	How the reader should meet her power in Book 2. Punch #12.			
 710-13.2.r00.900.001	Kain collects artifacts	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Harding Kain, CADENS		
 100-23.2.r00.900.034	Harding Kain	Ruled	T-0602	Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15.	Kain collects artifacts, CADENS		
@@ -2654,14 +2658,14 @@ code	thing	concept	source	what	with	story time	tells of
 440-P1.2.r00.900.012	The MCC	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
 710-P7.2.r00.900.023	Geneva's assassination	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, The MCC		
 710-P34.2.r00.900.002	Ahdia runs support from the MCC	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Tess Whitford, FAERIS, Geneva's assassination		
-100-19.2.r00.900.032	Tess Whitford	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
+100-19.2.r00.900.033	Tess Whitford	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
 210-2.2.r00.900.018	FAERIS	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Tess Whitford, Geneva's assassination		
 710-P7.2.r00.900.024	Geneva's assassination	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Tess Whitford, FAERIS		
 710-P34.2.r00.900.003	Ahdia runs support from the MCC	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia Bacchus, Geneva's assassination		
 100-12.2.r00.900.103	Ahdia Bacchus	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Geneva's assassination		
 710-P7.2.r00.900.025	Geneva's assassination	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Ahdia Bacchus		
 710-30.2.r00.900.001	Tess can't repeat the teleport	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess Whitford, FAERIS		
-100-19.2.r00.900.033	Tess Whitford	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, FAERIS		
+100-19.2.r00.900.034	Tess Whitford	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, FAERIS		
 210-2.2.r00.900.019	FAERIS	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, Tess Whitford		
 710-P7.2.r00.900.026	Geneva's assassination	Ruled	T-0608	Fixed: it happens, early in Book 2.			
 710-P7.2.r00.900.027	Geneva's assassination	Ruled	T-0609	Earlier Ahdias stopped it and got utopias that failed. In this timeline it is not stopped. Where the reader learns this is not ruled.			
@@ -2742,7 +2746,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-22.2.r00.900.027	Dr. Jericho	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, CADENS, FAERIS, The shooter, no face shown		
 520-5.2.r00.900.030	CADENS	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, FAERIS, The shooter, no face shown		
 210-2.2.r00.900.020	FAERIS	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, CADENS, The shooter, no face shown		
-100-P7.2.r00.900.008	The shooter, no face shown	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, CADENS, FAERIS		
+100-P7.2.r00.900.009	The shooter, no face shown	Ruled	T-0684	The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech).	Geneva's assassination, Dr. Jericho, CADENS, FAERIS		
 710-P40.2.r00.900.002	Jericho ambition	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	CADENS, THE POLICE, everything		
 520-5.2.r00.900.031	CADENS	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, THE POLICE, everything		
 180-1.2.r00.900.037	THE POLICE, everything	Ruled	T-0685	After Book 1 he becomes CADENS chief science officer.	Jericho ambition, CADENS		

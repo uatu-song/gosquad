@@ -25,7 +25,7 @@ Beats and rulings, not finished pages.
 | 830-20.2.b00.650.017 | tearing 9 | Occurs | a shape with too many sides |  |
 | 830-20.2.b00.650.018 | tearing 10 | Occurs | checking the lock |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (10)
+## Ratified PROVISIONALLY, expected to change, counted apart (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -37,12 +37,10 @@ Beats and rulings, not finished pages.
 | 830-20.2.v00.650.006 | PROVISIONAL move 9 8 | Occurs | the dagger on it |  |
 | 830-20.2.v00.650.007 | PROVISIONAL move 10 1 | Occurs | the suit signifies enough |  |
 | 830-20.2.v00.650.008 | PROVISIONAL move 11 5 | Occurs | He holds the door |  |
-| 830-20.2.v00.650.009 | PROVISIONAL move 11 7 | Occurs | Four people standing on four different roofs |  |
-| 830-20.2.v00.650.010 | PROVISIONAL move 11 7 | Occurs | replays to an empty couch |  |
+| 830-20.2.v00.650.009 | PROVISIONAL move 11 7 | Occurs | replays to an empty couch |  |
 
-## PROPOSED beats, not ratified, not in any total (2)
+## PROPOSED beats, not ratified, not in any total (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-20.2.p00.650.001 | PROPOSED move 13 1b | Occurs | She writes his name on the cup and spells it right |  |
-| 830-20.2.p00.650.002 | PROPOSED move 13 4 | Occurs | somebody takes the gap beside Tess |  |

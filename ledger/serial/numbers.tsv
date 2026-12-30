@@ -1467,6 +1467,7 @@
 850	P6	scene: Scene: A night roof run where nobody will say it to Tess		Scene: A night roof run where nobody will say it to Tess
 850	P7	scene: Scene: The squad watches Kain's rally from the roofs and is chased off them		Scene: The squad watches Kain's rally from the roofs and is chased off them
 850	P8	scene: Scene: Leah crosses the roofs with a tray of six coffees		Scene: Leah crosses the roofs with a tray of six coffees
+850	P9	scene: Scene: A night training run where nobody buys the case against Tess		Scene: A night training run where nobody buys the case against Tess
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
 920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
 920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts
@@ -1751,7 +1752,7 @@
 920	P57	b_ruthhired		Event: In Firas's office Bourn asks Ruth for help and makes her case
 920	P58	b_caseseized		Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window
 920	P59	b_jericho		Event: Jericho explains that only the drones could do it
-920	P60	b_sayit		Event: On a night roof run nobody will say it to Tess
+920	P60	b_sayit		Event: On a night roof run Ruth tells the squad what Jericho said and nobody buys it against Tess
 920	P61	r_primeknocks		Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down
 920	P62	r_primestands		Event: Book 4 opens on Prime standing over Ahdia
 920	P63	b_roofjump		Event: Ruth jumps off the roof; the others watch from the edge

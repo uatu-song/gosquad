@@ -46,7 +46,7 @@ Beats and rulings, not finished pages.
 | 100-55.2.b00.620.003 | hall afterward 7 | Knows | doesn't trust her own people |  |
 | 100-55.2.b00.800.002 | hall afterward 7 | Theme | one face at a time | Secrets and their cost |
 
-## Rulings (26)
+## Rulings (27)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -75,9 +75,10 @@ Beats and rulings, not finished pages.
 | 100-55.2.r00.900.023 | B-0372 | Ruled | Overseer (Bourn) is still the Director of CADENS. She does not have to explain herself to anyone. Ruth is there in the building, end of story; no cover or justification is given to the staff. | Ruth Carter, CADENS, The Overseer is Bourn |
 | 100-55.2.r00.900.024 | B-0375, changed in part by B-0376 | Ruled | The three are not met all at once. Howitzer is Overseer's second. Greyhound and Mercury are operatives Ruth runs into separately while moving through the base. | Ruth Carter, Howitzer, CADENS operative, Greyhound, CADENS operative, Mercury, CADENS operative, The Overseer is Bourn |
 | 100-55.2.r00.900.025 | B-0377 | Ruled | At some point inside CADENS, Bourn surprises Ruth as she leaves her behind in a room: "And tell Ms. Whitford I say hello." Ruth and Tess think they are being sneaky. Ruth is surprised at first, then says "I . . . will." Where in the move it sits is not set. | Ruth Carter, Tess Whitford, Chief John Whitford, CADENS |
-| 100-55.2.r00.900.026 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
+| 100-55.2.r00.900.026 | B-0380 | Ruled | Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it. The team does not buy it and does not treat Tess differently. | Tess Whitford, The shooter, no face shown, Suspicion falls on Tess |
+| 100-55.2.r00.900.027 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (28)
+## Ratified PROVISIONALLY, expected to change, counted apart (30)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -109,3 +110,5 @@ Beats and rulings, not finished pages.
 | 100-55.2.v00.600.005 | PROVISIONAL move 10 3a | Acts | leaves Ruth behind in a room |  |
 | 100-55.2.v00.620.003 | PROVISIONAL move 10 3a | Knows | Tess is listening |  |
 | 100-55.2.v00.860.001 | PROVISIONAL move 10 3a | Makes a joke | And tell Ms. Whitford I say hello | Deadpan and dry wit |
+| 100-55.2.v00.610.003 | PROVISIONAL move 11 4 | Used | hers is the suspicion |  |
+| 100-55.2.v00.610.004 | PROVISIONAL move 11 6 | Used | hers is the suspicion |  |

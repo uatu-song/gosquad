@@ -98,7 +98,7 @@ e b_secondshot 2010.100 order | Geneva is shot, and this time it holds | W 8 and
  t M9:8-9 =bourn,ruth
  t M9:11-11 =bourn,ruth
  t M11:2-3 =ruth,jericho,tess
- t M11:6-7 =ruth,ben,tess,leah,victor
+ t M11:6-6 =ruth,ben,tess,leah,victor
 e b_shooterside 2010.100 order | The shooter's view goes out; nobody climbs down | A 5 "a moment earlier": the same moment as the shot
  s A:5-5 =shooter
 e b_stampede 2010.110 order | The stampede; Ben calls a sniper; the rig is empty | A 1 to 4
@@ -154,8 +154,8 @@ e b_caseseized 2030.020 order | The chief takes the hall; Ruth sees it on the sc
 day 2040 order | Jericho's help | after M10; the day is not stated
 e b_jericho 2040.010 order | Jericho explains that only the drones could do it | M11 1 to 5
  s M11:1-5
- t M11:6-7 =ruth,ben,tess,leah,victor
-e b_sayit 2040.020 order | On a night roof run nobody will say it to Tess | M11 6 "night"
+ t M11:6-6 =ruth,ben,tess,leah,victor
+e b_sayit 2040.020 order | On a night roof run Ruth tells the squad what Jericho said and nobody buys it against Tess | M11 6 "night"
  s M11:6-7 +leah,victor
 day 2050 order | Kain's rally | M12 1 "early"; after the night run, which M12 3 calls last night
 e b_checkup 2050.010 order | Ruth checks on Ahdia and finds her worse | M12 1; Ruth's day at CADENS is behind her

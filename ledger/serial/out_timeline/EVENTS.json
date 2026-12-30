@@ -10361,7 +10361,7 @@
 "b": 2,
 "c": "M11",
 "a": 6,
-"z": 7,
+"z": 6,
 "who": [
 "100-2",
 "100-16",
@@ -11017,7 +11017,7 @@
 "b": 2,
 "c": "M11",
 "a": 6,
-"z": 7,
+"z": 6,
 "who": [
 "100-2",
 "100-16",
@@ -11033,7 +11033,7 @@
 "code": "920-P60",
 "at": "T5.2040.020",
 "how": "order",
-"title": "On a night roof run nobody will say it to Tess",
+"title": "On a night roof run Ruth tells the squad what Jericho said and nobody buys it against Tess",
 "why": "M11 6 \"night\"",
 "by": [],
 "part": [],
@@ -11046,8 +11046,6 @@
 "z": 7,
 "who": [
 "100-2",
-"100-16",
-"100-19",
 "100-21",
 "100-20"
 ],

@@ -131,14 +131,14 @@ Beats and rulings, not finished pages.
 | 510-1.2.v00.600.004 | PROVISIONAL move 9 6e | Acts | train |  |
 | 510-1.2.v00.600.005 | PROVISIONAL move 9 7 | Acts | leaves, not knowing Bourn is there |  |
 | 510-1.2.v00.220.001 | PROVISIONAL move 11 6 | Wears |  | The squad's original suits |
+| 510-1.2.v00.240.002 | PROVISIONAL move 11 6 | Mind | nobody buys it |  |
 | 510-1.2.v00.300.002 | PROVISIONAL move 11 6 | Uses ability | strung out in a line | Parkour and freerunning |
 | 510-1.2.v00.320.001 | PROVISIONAL move 11 6 | Parkour move | strung out in a line | Sprint or running line |
-| 510-1.2.v00.600.006 | PROVISIONAL move 11 6 | Acts | don't look at Tess, don't take the gap beside her |  |
-| 510-1.2.v00.800.006 | PROVISIONAL move 11 6 | Theme | everyone works hard at not looking | Team and chosen family |
-| 510-1.2.v00.500.001 | PROVISIONAL move 11 7 | Relationship | apart from them | Tess Whitford |
-| 510-1.2.v00.600.007 | PROVISIONAL move 11 7 | Acts | nobody says it, four people on four different roofs |  |
+| 510-1.2.v00.500.001 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | Tess Whitford |
+| 510-1.2.v00.600.006 | PROVISIONAL move 11 6 | Acts | treat Tess no differently, the same gaps beside her, the same ribbing |  |
+| 510-1.2.v00.800.006 | PROVISIONAL move 11 6 | Theme | they do not treat Tess any differently | Team and chosen family |
 
-## PROPOSED beats, not ratified, not in any total (15)
+## PROPOSED beats, not ratified, not in any total (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -154,6 +154,4 @@ Beats and rulings, not finished pages.
 | 510-1.2.p00.220.002 | PROPOSED move 13 3 | Wears |  | The squad's original suits |
 | 510-1.2.p00.600.005 | PROPOSED move 13 3 | Acts | mid-drill, land one by one |  |
 | 510-1.2.p00.400.001 | PROPOSED move 13 4 | Speaks | put it together out loud, still moving |  |
-| 510-1.2.p00.500.001 | PROPOSED move 13 4 | Relationship | somebody takes the gap beside her again | Tess Whitford |
 | 510-1.2.p00.620.001 | PROPOSED move 13 4 | Knows | the chief cleared the hall, took it back the morning after, is on first names with Kain |  |
-| 510-1.2.p00.800.001 | PROPOSED move 13 4 | Theme | the gap beside Tess is filled | Team and chosen family |

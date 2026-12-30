@@ -21,13 +21,14 @@ Beats and rulings, not finished pages.
 | 830-2.2.b00.650.013 | tearing 1 | Occurs | No ground and no sky |  |
 | 830-2.2.b00.650.014 | tearing 9 | Occurs | It refuses. She waits. It feeds |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-2.2.v00.650.001 | PROVISIONAL move 8 2 | Occurs | the table facing the door instead of the window |  |
 | 830-2.2.v00.650.002 | PROVISIONAL move 8 7 | Occurs | so no buttons. Ryu: no buttons |  |
 | 830-2.2.v00.650.003 | PROVISIONAL move 10 2 | Occurs | she looks at who looks at her |  |
+| 830-2.2.v00.650.004 | PROVISIONAL move 11 6 | Occurs | the same gaps taken beside her, the same ribbing |  |
 
 ## PROPOSED beats, not ratified, not in any total (1)
 

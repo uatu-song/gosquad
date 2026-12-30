@@ -19,4 +19,4 @@ Beats and rulings, not finished pages.
 | 920-P47.2.v00.660.004 | PROVISIONAL move 9 8 | Told of | 8 to 9 | Director Harriet Bourn, Ruth Carter |
 | 920-P47.2.v00.660.005 | PROVISIONAL move 9 11 | Told of |  | Director Harriet Bourn, Ruth Carter |
 | 920-P47.2.v00.660.006 | PROVISIONAL move 11 2 | Told of | 2 to 3 | Ruth Carter, Dr. Jericho, Tess Whitford |
-| 920-P47.2.v00.660.007 | PROVISIONAL move 11 6 | Told of | 6 to 7 | Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez |
+| 920-P47.2.v00.660.007 | PROVISIONAL move 11 6 | Told of |  | Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez |

@@ -649,67 +649,55 @@ code	thing	concept	source	what	with	story time	tells of
 710-P9.2.v00.610.001	Suspicion falls on Tess	Used	PROVISIONAL move 11 3			T5.2040.010	T5.2010.100 (920-P47)
 100-22.2.v00.620.001	Dr. Jericho	Knows	PROVISIONAL move 11 3	how many there are		T5.2040.010	T5.2010.100 (920-P47)
 830-15.2.v00.650.007	Foreshadowing	Occurs	PROVISIONAL move 11 3	not all of them are in the building		T5.2040.010	T5.2010.100 (920-P47)
-100-2.2.v00.500.015	Ruth Carter	Relationship	PROVISIONAL move 11 4	neither speaks	Tess Whitford	T5.2040.010	
-100-19.2.v00.500.003	Tess Whitford	Relationship	PROVISIONAL move 11 4	neither speaks	Ruth Carter	T5.2040.010	
-710-P9.2.v00.610.002	Suspicion falls on Tess	Used	PROVISIONAL move 11 4			T5.2040.010	
+100-2.2.v00.240.005	Ruth Carter	Mind	PROVISIONAL move 11 4	does not buy it for a second, and it shows		T5.2040.010	
+100-2.2.v00.500.015	Ruth Carter	Relationship	PROVISIONAL move 11 4	Ruth trusts her	Tess Whitford	T5.2040.010	
+100-19.2.v00.500.003	Tess Whitford	Relationship	PROVISIONAL move 11 4	Ruth trusts her	Ruth Carter	T5.2040.010	
+710-P9.2.v00.610.002	Suspicion falls on Tess	Used	PROVISIONAL move 11 4	the team does not share it, it is Bourn's and maybe the reader's		T5.2040.010	
+100-55.2.v00.610.003	Director Harriet Bourn	Used	PROVISIONAL move 11 4	hers is the suspicion		T5.2040.010	
 250-17.2.v00.610.004	The squad's earpieces	Used	PROVISIONAL move 11 4			T5.2040.010	
-100-2.2.v00.620.005	Ruth Carter	Knows	PROVISIONAL move 11 4	does the arithmetic		T5.2040.010	
 100-19.2.v00.620.001	Tess Whitford	Knows	PROVISIONAL move 11 4	has heard all of it		T5.2040.010	
-830-14.2.v00.650.005	Dramatic irony (the reader knows more than a character)	Occurs	PROVISIONAL move 11 4	Neither speaks		T5.2040.010	
-100-19.2.v00.800.002	Tess Whitford	Theme	PROVISIONAL move 11 4	neither speaks	Secrets and their cost	T5.2040.010	
-810-4.2.v00.800.005	Secrets and their cost	Theme	PROVISIONAL move 11 4	neither speaks	Tess Whitford	T5.2040.010	
 100-22.2.v00.240.001	Dr. Jericho	Mind	PROVISIONAL move 11 5	hopes Ahdia is resting		T5.2040.010	
 100-22.2.v00.600.002	Dr. Jericho	Acts	PROVISIONAL move 11 5	walks her out and holds the door		T5.2040.010	
 100-12.2.v00.610.002	Ahdia Bacchus	Used	PROVISIONAL move 11 5			T5.2040.010	
 710-P14.2.v00.610.002	Jericho's helpful act	Used	PROVISIONAL move 11 5			T5.2040.010	
 440-P2.2.v00.610.003	The glass-sided lab where Jericho works	Used	PROVISIONAL move 11 5			T5.2040.010	
-830-14.2.v00.650.006	Dramatic irony (the reader knows more than a character)	Occurs	PROVISIONAL move 11 5	He means it		T5.2040.010	
+830-14.2.v00.650.005	Dramatic irony (the reader knows more than a character)	Occurs	PROVISIONAL move 11 5	He means it		T5.2040.010	
 830-20.2.v00.650.008	Symbol	Occurs	PROVISIONAL move 11 5	He holds the door		T5.2040.010	
 510-1.2.v00.220.001	The Go Squad	Wears	PROVISIONAL move 11 6		The squad's original suits	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 220-P4.2.v00.220.003	The squad's original suits	Wears	PROVISIONAL move 11 6		The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+510-1.2.v00.240.002	The Go Squad	Mind	PROVISIONAL move 11 6	nobody buys it		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 510-1.2.v00.300.002	The Go Squad	Uses ability	PROVISIONAL move 11 6	strung out in a line	Parkour and freerunning	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 620-1.2.v00.300.009	Parkour and freerunning	Uses ability	PROVISIONAL move 11 6	strung out in a line	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 510-1.2.v00.320.001	The Go Squad	Parkour move	PROVISIONAL move 11 6	strung out in a line	Sprint or running line	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 100-2.2.v00.400.010	Ruth Carter	Speaks	PROVISIONAL move 11 6	tells them what the expert said, between landings		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-100-19.2.v00.500.004	Tess Whitford	Relationship	PROVISIONAL move 11 6	he looks	Ben Bukowski	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-100-16.2.v00.500.004	Ben Bukowski	Relationship	PROVISIONAL move 11 6	he looks	Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-510-1.2.v00.600.006	The Go Squad	Acts	PROVISIONAL move 11 6	don't look at Tess, don't take the gap beside her		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-100-16.2.v00.600.003	Ben Bukowski	Acts	PROVISIONAL move 11 6	looks		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+100-19.2.v00.500.004	Tess Whitford	Relationship	PROVISIONAL move 11 6	the line does not change shape	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+510-1.2.v00.500.001	The Go Squad	Relationship	PROVISIONAL move 11 6	the line does not change shape	Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+510-1.2.v00.600.006	The Go Squad	Acts	PROVISIONAL move 11 6	treat Tess no differently, the same gaps beside her, the same ribbing		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 410-P11.2.v00.610.004	The rooftops of the squad's training runs	Used	PROVISIONAL move 11 6			T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 710-P50.2.v00.610.006	The squad trains without the battle suits	Used	PROVISIONAL move 11 6			T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 220-P5.2.v00.610.002	The squad's communicators	Used	PROVISIONAL move 11 6			T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-710-P9.2.v00.610.003	Suspicion falls on Tess	Used	PROVISIONAL move 11 6			T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-410-P9.2.v00.610.002	The lighting rig and catwalk	Used	PROVISIONAL move 11 6	he was on that catwalk		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+710-P9.2.v00.610.003	Suspicion falls on Tess	Used	PROVISIONAL move 11 6	Bourn's and maybe the reader's, not the team's		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+100-55.2.v00.610.004	Director Harriet Bourn	Used	PROVISIONAL move 11 6	hers is the suspicion		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 710-P11.2.v00.610.007	The squad goes back to basics without powers	Used	PROVISIONAL move 11 6			T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 710-59.2.v00.610.008	The squad fights without powers	Used	PROVISIONAL move 11 6			T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-850-P6.2.v00.650.001	Scene: A night roof run where nobody will say it to Tess	Occurs	PROVISIONAL move 11 6	lines 6 to 7	The Go Squad, Ruth Carter, Ben Bukowski, Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-850-3.2.v00.650.003	Runs and traversals	Occurs	PROVISIONAL move 11 6	A night roof run where nobody will say it to Tess, lines 6 to 7	The Go Squad, Ruth Carter, Ben Bukowski, Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-850-1.2.v00.650.003	All action scenes	Occurs	PROVISIONAL move 11 6	A night roof run where nobody will say it to Tess, lines 6 to 7	The Go Squad, Ruth Carter, Ben Bukowski, Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-830-4.2.v00.650.010	Irony (words or situation)	Occurs	PROVISIONAL move 11 6	Everyone works hard at not looking at Tess		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+850-P9.2.v00.650.001	Scene: A night training run where nobody buys the case against Tess	Occurs	PROVISIONAL move 11 6	lines 6 to 7	The Go Squad, Ruth Carter	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+850-3.2.v00.650.003	Runs and traversals	Occurs	PROVISIONAL move 11 6	A night training run where nobody buys the case against Tess, lines 6 to 7	The Go Squad, Ruth Carter	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+850-1.2.v00.650.003	All action scenes	Occurs	PROVISIONAL move 11 6	A night training run where nobody buys the case against Tess, lines 6 to 7	The Go Squad, Ruth Carter	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+830-2.2.v00.650.004	Repetition, refrain and parallel structure	Occurs	PROVISIONAL move 11 6	the same gaps taken beside her, the same ribbing		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 630-2.2.v00.650.003	Sprint or running line	Occurs	PROVISIONAL move 11 6	strung out in a line	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 630-1.2.v00.650.027	All parkour and freerunning moves	Occurs	PROVISIONAL move 11 6	strung out in a line	Sprint or running line, The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-920-P60.2.v00.650.001	Event: On a night roof run nobody will say it to Tess	Occurs	PROVISIONAL move 11 6	6 to 7	Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-920-P47.2.v00.660.007	Event: Geneva is shot, and this time it holds	Told of	PROVISIONAL move 11 6	6 to 7	Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+920-P60.2.v00.650.001	Event: On a night roof run Ruth tells the squad what Jericho said and nobody buys it against Tess	Occurs	PROVISIONAL move 11 6	6 to 7	Ruth Carter, Leah Turner, Victor Hernandez	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+920-P47.2.v00.660.007	Event: Geneva is shot, and this time it holds	Told of	PROVISIONAL move 11 6		Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 920-P48.2.v00.660.002	Event: The stampede; Ben calls a sniper; the rig is empty	Told of	PROVISIONAL move 11 6		Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-920-P59.2.v00.660.001	Event: Jericho explains that only the drones could do it	Told of	PROVISIONAL move 11 6	6 to 7	Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+920-P59.2.v00.660.001	Event: Jericho explains that only the drones could do it	Told of	PROVISIONAL move 11 6		Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 910-1.2.v00.700.007	The story clock	Time	PROVISIONAL move 11 6	night		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-510-1.2.v00.800.006	The Go Squad	Theme	PROVISIONAL move 11 6	everyone works hard at not looking	Team and chosen family	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-810-13.2.v00.800.003	Team and chosen family	Theme	PROVISIONAL move 11 6	everyone works hard at not looking	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-180-1.2.v00.120.003	THE POLICE, everything	In this class	PROVISIONAL move 11 7		Chief John Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-100-19.2.v00.400.003	Tess Whitford	Speaks	PROVISIONAL move 11 7	"Say it."		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-100-19.2.v00.500.005	Tess Whitford	Relationship	PROVISIONAL move 11 7	apart from them	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-510-1.2.v00.500.001	The Go Squad	Relationship	PROVISIONAL move 11 7	apart from them	Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-100-19.2.v00.600.002	Tess Whitford	Acts	PROVISIONAL move 11 7	stops on a parapet and lets them run on		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-510-1.2.v00.600.007	The Go Squad	Acts	PROVISIONAL move 11 7	nobody says it, four people on four different roofs		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-220-P5.2.v00.610.003	The squad's communicators	Used	PROVISIONAL move 11 7	the open channel		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-410-P11.2.v00.610.005	The rooftops of the squad's training runs	Used	PROVISIONAL move 11 7			T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-350-P9.2.v00.610.002	A stranger's TV seen through a window	Used	PROVISIONAL move 11 7	the chief's press conference, to an empty couch		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-100-32.2.v00.610.002	Chief John Whitford	Used	PROVISIONAL move 11 7	on TV		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-410-1.2.v00.610.003	Caledonia	Used	PROVISIONAL move 11 7	a quiet night for once		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-710-P9.2.v00.610.004	Suspicion falls on Tess	Used	PROVISIONAL move 11 7			T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-710-P45.2.v00.610.003	Caledonia PD takes over the convention hall case	Used	PROVISIONAL move 11 7			T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-830-20.2.v00.650.009	Symbol	Occurs	PROVISIONAL move 11 7	Four people standing on four different roofs		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-830-4.2.v00.650.011	Irony (words or situation)	Occurs	PROVISIONAL move 11 7	having a quiet night for once		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-830-20.2.v00.650.010	Symbol	Occurs	PROVISIONAL move 11 7	replays to an empty couch		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-830-18.2.v00.650.003	Cliffhanger or closing hook	Occurs	PROVISIONAL move 11 7	having a quiet night for once		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-920-P58.2.v00.670.001	Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window	Remembered	PROVISIONAL move 11 7			T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
+510-1.2.v00.800.006	The Go Squad	Theme	PROVISIONAL move 11 6	they do not treat Tess any differently	Team and chosen family	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+810-13.2.v00.800.003	Team and chosen family	Theme	PROVISIONAL move 11 6	they do not treat Tess any differently	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+180-1.2.v00.120.003	THE POLICE, everything	In this class	PROVISIONAL move 11 7		Chief John Whitford	T5.2040.020	T5.2030.020 (920-P58)
+410-P11.2.v00.610.005	The rooftops of the squad's training runs	Used	PROVISIONAL move 11 7			T5.2040.020	T5.2030.020 (920-P58)
+710-P50.2.v00.610.007	The squad trains without the battle suits	Used	PROVISIONAL move 11 7	how the run ends is not set		T5.2040.020	T5.2030.020 (920-P58)
+350-P9.2.v00.610.002	A stranger's TV seen through a window	Used	PROVISIONAL move 11 7	the chief's press conference, to an empty couch		T5.2040.020	T5.2030.020 (920-P58)
+100-32.2.v00.610.002	Chief John Whitford	Used	PROVISIONAL move 11 7	on TV		T5.2040.020	T5.2030.020 (920-P58)
+710-P45.2.v00.610.003	Caledonia PD takes over the convention hall case	Used	PROVISIONAL move 11 7			T5.2040.020	T5.2030.020 (920-P58)
+830-20.2.v00.650.009	Symbol	Occurs	PROVISIONAL move 11 7	replays to an empty couch		T5.2040.020	T5.2030.020 (920-P58)
+920-P58.2.v00.670.001	Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window	Remembered	PROVISIONAL move 11 7			T5.2040.020	T5.2030.020 (920-P58)

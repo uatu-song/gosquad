@@ -12,9 +12,8 @@ Beats and rulings, not finished pages.
 | 410-P9.2.b00.610.004 | hall afterward 5 | Used |  |  |
 | 410-P9.2.b00.610.005 | hall afterward 7 | Used |  |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 410-P9.2.v00.610.001 | PROVISIONAL move 8 8 | Used |  |  |
-| 410-P9.2.v00.610.002 | PROVISIONAL move 11 6 | Used | he was on that catwalk |  |

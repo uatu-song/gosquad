@@ -2,8 +2,7 @@
 pov 1-7 narr third person omniscient (B-0326)
 2 iro He treats it as a lovely problem
 3 for not all of them are in the building
-4 dir Neither speaks
 5 dir He means it | sym He holds the door
-act 6-7 run A night roof run where nobody will say it to Tess
-6 iro Everyone works hard at not looking at Tess | PK run squad strung out in a line
-7 sym Four people standing on four different roofs | iro having a quiet night for once | sym replays to an empty couch | cli having a quiet night for once
+act 6-7 run A night training run where nobody buys the case against Tess
+6 rep the same gaps taken beside her, the same ribbing | PK run squad strung out in a line
+7 sym replays to an empty couch

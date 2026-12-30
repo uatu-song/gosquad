@@ -1428,7 +1428,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: W 8 and 9
 - Shown: Book 2 rewind 8-9 (Geneva Windrow, Ahdia Bacchus, The convention crowd, Ben Bukowski, Director Harriet Bourn, Dr. Ryu Matsuda)
 - Played back: Book 2 move 8 1 PROVISIONAL (Leah Turner, The regulars at Leah's counter)
-- Told: Book 2 move 8 8 PROVISIONAL (Ben Bukowski, The detective who questions Ben); Book 2 move 9 3 PROVISIONAL (Ben Bukowski, Victor Hernandez, The desk sergeant); Book 2 move 9 7 PROVISIONAL (Ruth Carter); Book 2 move 9 8-9 PROVISIONAL (Director Harriet Bourn, Ruth Carter); Book 2 move 9 11 PROVISIONAL (Director Harriet Bourn, Ruth Carter); Book 2 move 11 2-3 PROVISIONAL (Ruth Carter, Dr. Jericho, Tess Whitford); Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Told: Book 2 move 8 8 PROVISIONAL (Ben Bukowski, The detective who questions Ben); Book 2 move 9 3 PROVISIONAL (Ben Bukowski, Victor Hernandez, The desk sergeant); Book 2 move 9 7 PROVISIONAL (Ruth Carter); Book 2 move 9 8-9 PROVISIONAL (Director Harriet Bourn, Ruth Carter); Book 2 move 9 11 PROVISIONAL (Director Harriet Bourn, Ruth Carter); Book 2 move 11 2-3 PROVISIONAL (Ruth Carter, Dr. Jericho, Tess Whitford); Book 2 move 11 6 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
 **T5.2010.100** The shooter's view goes out; nobody climbs down (920-P49; before/after only)
 - Placed by: A 5 "a moment earlier": the same moment as the shot
@@ -1536,11 +1536,11 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2040.010** Jericho explains that only the drones could do it (920-P59; before/after only; PROVISIONAL)
 - Placed by: M11 1 to 5
 - Shown: Book 2 move 11 1-5 PROVISIONAL (Dr. Ryu Matsuda, Dr. Jericho, Ruth Carter, Tess Whitford)
-- Told: Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Told: Book 2 move 11 6 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
-**T5.2040.020** On a night roof run nobody will say it to Tess (920-P60; before/after only; PROVISIONAL)
+**T5.2040.020** On a night roof run Ruth tells the squad what Jericho said and nobody buys it against Tess (920-P60; before/after only; PROVISIONAL)
 - Placed by: M11 6 "night"
-- Shown: Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Shown: Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Leah Turner, Victor Hernandez)
 
 **T5.2040.020~2050.010** Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island (920-P73; somewhere between)
 - Placed by: the night of move 12, kept from the reader until Book 3

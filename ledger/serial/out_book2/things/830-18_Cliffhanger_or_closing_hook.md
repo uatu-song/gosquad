@@ -18,13 +18,12 @@ Beats and rulings, not finished pages.
 | 830-18.2.b00.650.010 | hall afterward 9 | Occurs | The counter on it is climbing |  |
 | 830-18.2.b00.650.011 | tearing 10 | Occurs | the haze isn't clearing any more |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-18.2.v00.650.001 | PROVISIONAL move 8 8 | Occurs | They do not let him leave |  |
 | 830-18.2.v00.650.002 | PROVISIONAL move 10 5 | Occurs | Ruth keeps walking |  |
-| 830-18.2.v00.650.003 | PROVISIONAL move 11 7 | Occurs | having a quiet night for once |  |
 
 ## PROPOSED beats, not ratified, not in any total (1)
 

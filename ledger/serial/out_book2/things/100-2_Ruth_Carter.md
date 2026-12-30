@@ -153,8 +153,8 @@ Beats and rulings, not finished pages.
 | 100-2.2.v00.600.011 | PROVISIONAL move 10 5 | Acts | keeps walking |  |
 | 100-2.2.v00.500.014 | PROVISIONAL move 11 1 | Relationship |  | Dr. Jericho |
 | 100-2.2.v00.400.009 | PROVISIONAL move 11 2 | Speaks | asks sideways, with no cover story, how a person gets into a sealed room and out |  |
-| 100-2.2.v00.500.015 | PROVISIONAL move 11 4 | Relationship | neither speaks | Tess Whitford |
-| 100-2.2.v00.620.005 | PROVISIONAL move 11 4 | Knows | does the arithmetic |  |
+| 100-2.2.v00.240.005 | PROVISIONAL move 11 4 | Mind | does not buy it for a second, and it shows |  |
+| 100-2.2.v00.500.015 | PROVISIONAL move 11 4 | Relationship | Ruth trusts her | Tess Whitford |
 | 100-2.2.v00.400.010 | PROVISIONAL move 11 6 | Speaks | tells them what the expert said, between landings |  |
 
 ## PROPOSED beats, not ratified, not in any total (6)

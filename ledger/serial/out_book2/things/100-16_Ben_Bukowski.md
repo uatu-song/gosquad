@@ -81,7 +81,7 @@ Beats and rulings, not finished pages.
 | 100-16.2.r00.900.020 | B-0359 | Ruled | On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda |
 | 100-16.2.r00.900.021 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (22)
+## Ratified PROVISIONALLY, expected to change, counted apart (20)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -105,8 +105,6 @@ Beats and rulings, not finished pages.
 | 100-16.2.v00.600.002 | PROVISIONAL move 9 6b | Acts | go over the same rail together, neither remarks on it | Victor Hernandez |
 | 100-16.2.v00.800.002 | PROVISIONAL move 9 6b | Theme | the two who disagree loudest move as one thing | Victor Hernandez, Team and chosen family |
 | 100-16.2.v00.860.001 | PROVISIONAL move 9 6b | Makes a joke | a good way to break an ankle before anybody needs them | Deadpan and dry wit |
-| 100-16.2.v00.500.004 | PROVISIONAL move 11 6 | Relationship | he looks | Tess Whitford |
-| 100-16.2.v00.600.003 | PROVISIONAL move 11 6 | Acts | looks |  |
 
 ## PROPOSED beats, not ratified, not in any total (5)
 
