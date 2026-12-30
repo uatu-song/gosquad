@@ -37,13 +37,13 @@ J B-0498 "She should come out of it after a few moves, closer to the climax"
 J B-0484 "she eventually gets out of the hold of Eidolon is another Firas flashback"
 S 1:30:189 I can't lose any of you, too
 S* B-0484 Ruth panics
-R B-0500 Move 24 is Ruth's lowest point
+R* B-0505 Ruth's lowest point moves to move 22
 R* B-0498 closer to the climax
-R*? B-0501 has her Firas flashback
+R* B-0501 has her Firas flashback
 R* B-0485 The Firas flashback that frees Ruth from Eidolon should be very tender and sweet
 P* B-0487 the realization that together they are unbeatable
 P* B-0491 her realization (together they are unbeatable)
-N No beat yet for the panic, the flashback or the realization. An early beat that shows this fear on Ruth before Eidolon turns it up is not placed.
+N Joe has locked this journey (B-0504). No beat yet for the panic, the flashback or the realization. An early beat that shows this fear on Ruth before Eidolon turns it up is not placed.
 = unmask|710|"Unmask": Kain's taunt, Jericho's reasoning, Ruth's order
 J B-0491 "Then she tells them what to do: unmask. They trust her"
 J? B-0493 "Who says that? Kain? That would be ironic"
@@ -67,7 +67,7 @@ S 1:12:27 we may have to discuss . . . disbanding
 S 1:30:167 we're not the Go Squad without Firas
 S* B-0470 Ruth is exposed, and Eidolon targets her
 P* B-0472 Ruth disbands them
-N Shape only, moves 20 to 22; no beats. Joe wants what follows Ruth's infection rethought (B-0498).
+N No beats. Joe moved the disbanding from move 22 to move 24 (B-0505).
 = squadback|710|The squad comes apart and comes back together
 J B-0488 "Tess' final act before the end is coalescing the squad back together"
 J B-0489 "that's all connected. Right before they unmask, she motivates the team to come together"
@@ -705,12 +705,14 @@ P* B-0496 the march itself, where Victor and Ben are overwatch and civilians tur
 N Which scene between Leta and Tess carries it is not placed, and the march has no beat. Joe has since said there is one too many march scenes; which one goes is not ruled.
 = firasrhyme|710|Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself
 J B-0502 "It also rhymes with Firas injecting Ahdia instead of himself at the end of book 1"
-J? B-0501 "instead of injecting herself, she injects Leah (off page)"
+J B-0501 "instead of injecting herself, she injects Leah (off page)"
 S* 1:29:141 The autoinjector stood against her with his thumb still on the plunger
 P* B-0502 Ruth giving the injection to Leah instead of herself
-N Joe offered the scene this rests on as a maybe (B-0501). No beat yet.
+N Joe first offered the scene as a maybe (B-0501), then locked Ruth's journey with it in (B-0504). No beat yet, and which move carries it is not placed.
 = leahback|710|Leah is out for months, and comes back at the last minute for the unmasking
-J? B-0501 "Leah makes a surprise last minute appearance, makes her able to take part of the unmasking event"
+J B-0501 "Leah makes a surprise last minute appearance, makes her able to take part of the unmasking event"
 S M18:7 Leah is out
-P* B-0501 Leah makes a surprise last-minute appearance ## the whole idea is a maybe
-N Joe offered this as a maybe. How Ruth gets the CR-7, and where she is when she has the flashback, are both open.
+S 1:20:41 designed for trauma patients
+R* B-0503 CR-7 treats physical injury, which is what lets it work on Leah's knee
+P* B-0501 Leah makes a surprise last-minute appearance
+N Joe first offered this as a maybe, then locked Ruth's journey with it in (B-0504). No beat yet. How Ruth gets the CR-7, and where she is when she has the flashback, are both open.

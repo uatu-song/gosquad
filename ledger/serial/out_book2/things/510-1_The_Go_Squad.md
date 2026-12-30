@@ -68,7 +68,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b00.800.011 | move 18 6 | Theme | they do it without Ahdia | Team and chosen family |
 | 510-1.2.b00.620.005 | move 18 7 | Knows | that Ahdia is home and exhausted, no reason to doubt it |  |
 
-## Rulings (79)
+## Rulings (81)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -144,13 +144,15 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.070 | B-0488, changed in part by B-0489 | Ruled | Tess's final act before the end of Book 2 is coalescing the squad back together. | Tess Whitford, The squad comes apart and comes back together |
 | 510-1.2.r00.900.071 | B-0490, changed in part by B-0491 | Ruled | Correction of who 'she' is: right before the squad unmask, it is Ruth who motivates the team to come together, maybe while they are surrounded by a vicious mob. Ruth brings everyone together. (Tess's final act, coalescing the squad back together, stands separately as B-0488.) | Ruth Carter, Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The squad comes apart and comes back together |
 | 510-1.2.r00.900.072 | B-0492, changed in part by B-0493 | Ruled | Both stand (Joe: 'Can it be both?' then 'word' to Claude's wording): earlier, the idea of unmasking is put on the table as a plan, with Jericho's help, reasoned from the rule that Eidolon can only turn up fear that is already there (the city fears masked strangers Kain called terrorists). The squad does not act on it then. At the climax, after her flashback, Ruth makes the call and they trust her. The idea has merit and works until Eidolon pivots; Jericho looks helpful and is not to blame as far as anyone can tell. The reasoning as worded is Claude's, approved by Joe. | Ruth Carter, Dr. Jericho, Harding Kain, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Eidolon, The Go Squad called terrorists |
-| 510-1.2.r00.900.073 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.074 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.075 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.076 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.077 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.078 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.079 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r00.900.073 | B-0504, changed in part by B-0505 | Ruled | Locked by Joe: Ruth is infected by Eidolon at move 20 and panics; she disbands the squad (22); move 24 is her lowest point; in her panic she steals CR-7 for herself; with the auto injector in her grip she has her Firas flashback (maybe at the parkour academy, the dagger); she injects Leah instead of herself, off page, as Firas injected Ahdia; she comes out of it after a few moves, closer to the climax; at the climax she tells the team what she has realized (together they are unbeatable) just before the fear-driven civilians swarm, tells them to unmask, and they trust her; Leah makes a surprise last-minute appearance for the unmasking. Which exact moves carry the theft, the flashback and the injection is not placed by Joe (24 and 25 are Claude's reading). | Ruth Carter, Firas Bacchus, Ahdia Bacchus, CR-7, Parkour and freerunning, Leah Turner, The dagger on Firas's filing cabinet, Disbanding the squad, Ruth's fear is losing the people she loves, and Firas's answer to it, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Eidolon, Event: Ruth's lowest point, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |
+| 510-1.2.r00.900.074 | B-0505 | Ruled | Ruth's lowest point moves to move 22 and her disbanding of the squad moves to move 24. (Was: disbands at 22, B-0205 and B-0472; lowest point at 24, B-0500.) | Ruth Carter, Disbanding the squad, Event: Ruth's lowest point, Event: Ruth disbands the squad |
+| 510-1.2.r00.900.075 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.076 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.077 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.078 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.079 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.080 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.081 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (22)
 

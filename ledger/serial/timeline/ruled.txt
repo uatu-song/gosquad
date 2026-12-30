@@ -46,9 +46,11 @@ e r_eidolontakesruth T5.2100.200~2899.900 span | Eidolon targets Ruth inside CAD
  b B-0470 B-0484 B-0498 B-0499
 e r_vbattacked T5.2110.100~2899.910 span | Victor and Ben are attacked by the civilians they are helping, and Tess saves them | moves 20 to 21, shape only
  b B-0472 B-0495
-e r_disbands T5.2110.110~2899.920 span | Ruth disbands the squad | after the attack, shape only
- b B-0205
+e r_lowest T5.2110.110~2899.920 span | Ruth's lowest point | move 22; what happens in it is not laid out
+ b B-0500 B-0504 B-0505
+e r_disbands T5.2110.120~2899.930 span | Ruth disbands the squad | move 24, moved there from 22; no beats yet
+ b B-0205 B-0505
 e r_unmasks T5.2110.200~2899.980 span | Ruth has the Firas flashback, tells the team what it means, and orders them to unmask | near the climax, after the disbanding; no beats yet
  b B-0491
-e r_injectsleah T5.2110.190~2899.970 span | Ruth takes CR-7 for herself in a panic and injects Leah instead | a maybe of Joe's; with the Firas flashback, before the unmasking
- b B-0501 B-0502
+e r_injectsleah T5.2110.190~2899.970 span | Ruth takes CR-7 for herself in a panic and injects Leah instead | before the unmasking; which move is not placed
+ b B-0501 B-0502 B-0504

@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 76 | 15 |  | 91 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 10 | 16 | 26 |
+| ruling only |  |  | 11 | 16 | 27 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1808,13 +1808,17 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: moves 20 to 21, shape only
 - Rulings: B-0472, B-0495
 
-**T5.2110.110~2899.920** Ruth disbands the squad (920-P154; somewhere between)
-- Placed by: after the attack, shape only
-- Rulings: B-0205
+**T5.2110.110~2899.920** Ruth's lowest point (920-P159; somewhere between)
+- Placed by: move 22; what happens in it is not laid out
+- Rulings: B-0500, B-0504, B-0505
+
+**T5.2110.120~2899.930** Ruth disbands the squad (920-P154; somewhere between)
+- Placed by: move 24, moved there from 22; no beats yet
+- Rulings: B-0205, B-0505
 
 **T5.2110.190~2899.970** Ruth takes CR-7 for herself in a panic and injects Leah instead (920-P158; somewhere between)
-- Placed by: a maybe of Joe's; with the Firas flashback, before the unmasking
-- Rulings: B-0501, B-0502
+- Placed by: before the unmasking; which move is not placed
+- Rulings: B-0501, B-0502, B-0504
 
 **T5.2110.200~2899.980** Ruth has the Firas flashback, tells the team what it means, and orders them to unmask (920-P157; somewhere between)
 - Placed by: near the climax, after the disbanding; no beats yet
