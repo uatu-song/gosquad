@@ -147,3 +147,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Naima/Bellatrix only develops an interest in the Hyper Seed once she comes up with the plan to have Ahdia transcend. Open question from Joe: why Ahdia and not Firas as well.
 
 **Filed:** ARCS:CHR-BELLATRIX, ARCS:CHR-NAIMA, MECHANICS:MEC-HYPER-SEED
+
+## 2026-12-29: Why Ahdia and not Firas (holding) (B-0267)
+
+**Joe, verbatim:** "Interesting theories. They can hold for now. So, where did this rabbit hole start?"
+
+**Ruled:** Holding for now, as theory (Claude's wording): Bellatrix reaches for Ahdia because Ahdia is the child who is like her; Firas, at home being human, looks to her as if he needs nothing. Also holding: since Jericho shoots Geneva, each loss Bellatrix reacts to in Book 2 starts with him.
+
+**Filed:** ARCS:CHR-BELLATRIX, REL:CHR-BELLATRIX+CHR-AHDIA
