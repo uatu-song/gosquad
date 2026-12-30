@@ -710,9 +710,12 @@ S* 1:29:141 The autoinjector stood against her with his thumb still on the plung
 P* B-0502 Ruth giving the injection to Leah instead of herself
 N Joe first offered the scene as a maybe (B-0501), then locked Ruth's journey with it in (B-0504). No beat yet, and which move carries it is not placed.
 = leahback|710|Leah is out for months, and comes back at the last minute for the unmasking
+J B-0506 "Leah arrives with Ruth in move 29"
+J B-0507 "Leah should still be limping but functional enough"
 J B-0501 "Leah makes a surprise last minute appearance, makes her able to take part of the unmasking event"
 S M18:7 Leah is out
 S 1:20:41 designed for trauma patients
 R* B-0503 CR-7 treats physical injury, which is what lets it work on Leah's knee
+P* B-0506 Leah arrives with Ruth in move 29
 P* B-0501 Leah makes a surprise last-minute appearance
 N Joe first offered this as a maybe, then locked Ruth's journey with it in (B-0504). No beat yet. How Ruth gets the CR-7, and where she is when she has the flashback, are both open.

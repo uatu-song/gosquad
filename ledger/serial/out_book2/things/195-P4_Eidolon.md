@@ -32,7 +32,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
 
-## Rulings (44)
+## Rulings (45)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -80,6 +80,7 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.042 | B-0498 | Ruled | What happens after Ruth is infected at move 20 needs rethinking. She should come out of Eidolon's hold after a few moves, closer to the climax. (Whether the march at 20-21 stays a march: 'Maybe'.) When exactly she comes out is not placed. | Ruth Carter, The march, Event: Eidolon targets Ruth inside CADENS, and Ruth panics |
 | 195-P4.2.r00.900.043 | B-0499, changed in part by B-0500 | Ruled | The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open. | Ruth Carter, Director Harriet Bourn, CADENS, Event: Eidolon targets Ruth inside CADENS, and Ruth panics |
 | 195-P4.2.r00.900.044 | B-0504, changed in part by B-0505 | Ruled | Locked by Joe: Ruth is infected by Eidolon at move 20 and panics; she disbands the squad (22); move 24 is her lowest point; in her panic she steals CR-7 for herself; with the auto injector in her grip she has her Firas flashback (maybe at the parkour academy, the dagger); she injects Leah instead of herself, off page, as Firas injected Ahdia; she comes out of it after a few moves, closer to the climax; at the climax she tells the team what she has realized (together they are unbeatable) just before the fear-driven civilians swarm, tells them to unmask, and they trust her; Leah makes a surprise last-minute appearance for the unmasking. Which exact moves carry the theft, the flashback and the injection is not placed by Joe (24 and 25 are Claude's reading). | Ruth Carter, Firas Bacchus, Ahdia Bacchus, The Go Squad, CR-7, Parkour and freerunning, Leah Turner, The dagger on Firas's filing cabinet, Disbanding the squad, Ruth's fear is losing the people she loves, and Firas's answer to it, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Event: Ruth's lowest point, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |
+| 195-P4.2.r00.900.045 | B-0508 | Ruled | Leta and Korede also become infected by Eidolon and turn on Tess. Which move is not placed. This brings Korede back into Book 2 after the ball (changes B-0412 to that extent). | Leta Owolowo, Korede Owolowo, Tess Whitford, The policeman's ball, Event: Leta and Korede are infected by Eidolon and turn on Tess |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

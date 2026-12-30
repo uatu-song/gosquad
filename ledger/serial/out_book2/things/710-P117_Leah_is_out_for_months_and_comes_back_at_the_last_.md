@@ -8,9 +8,10 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P117.2.b00.630.001 | move 18 7 | Setup planted | "Leah is out" (reader's pick) |  |
 
-## Setups and payoffs that are ruled and have no beat yet (2)
+## Setups and payoffs that are ruled and have no beat yet (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P117.2.r00.640.001 | ruling B-0501 | Pays off | "Leah makes a surprise last-minute appearance" (named by Joe) |  |
 | 710-P117.2.r00.635.001 | ruling B-0503 | Setup returns | "CR-7 treats physical injury, which is what lets it work on Leah's knee" (named by Joe) |  |
+| 710-P117.2.r00.640.002 | ruling B-0506 | Pays off | "Leah arrives with Ruth in move 29" (named by Joe) |  |

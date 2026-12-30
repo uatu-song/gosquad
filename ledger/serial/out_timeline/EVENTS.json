@@ -12663,6 +12663,18 @@
 "seen": []
 },
 {
+"code": "920-P161",
+"at": "T5.2110.130~2899.940",
+"how": "span",
+"title": "Leta and Korede are infected by Eidolon and turn on Tess",
+"why": "which move is not placed",
+"by": [
+"B-0508"
+],
+"part": [],
+"seen": []
+},
+{
 "code": "920-P158",
 "at": "T5.2110.190~2899.970",
 "how": "span",
@@ -12672,6 +12684,19 @@
 "B-0501",
 "B-0502",
 "B-0504"
+],
+"part": [],
+"seen": []
+},
+{
+"code": "920-P160",
+"at": "T5.2110.195~2899.975",
+"how": "span",
+"title": "Leah arrives with Ruth, still limping",
+"why": "move 29; no beats yet",
+"by": [
+"B-0506",
+"B-0507"
 ],
 "part": [],
 "seen": []

@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 76 | 15 |  | 91 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 11 | 16 | 27 |
+| ruling only |  |  | 13 | 16 | 29 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1816,9 +1816,17 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: move 24, moved there from 22; no beats yet
 - Rulings: B-0205, B-0505
 
+**T5.2110.130~2899.940** Leta and Korede are infected by Eidolon and turn on Tess (920-P161; somewhere between)
+- Placed by: which move is not placed
+- Rulings: B-0508
+
 **T5.2110.190~2899.970** Ruth takes CR-7 for herself in a panic and injects Leah instead (920-P158; somewhere between)
 - Placed by: before the unmasking; which move is not placed
 - Rulings: B-0501, B-0502, B-0504
+
+**T5.2110.195~2899.975** Leah arrives with Ruth, still limping (920-P160; somewhere between)
+- Placed by: move 29; no beats yet
+- Rulings: B-0506, B-0507
 
 **T5.2110.200~2899.980** Ruth has the Firas flashback, tells the team what it means, and orders them to unmask (920-P157; somewhere between)
 - Placed by: near the climax, after the disbanding; no beats yet

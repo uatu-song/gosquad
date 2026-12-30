@@ -176,7 +176,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.620.007 | move 19 13 | Knows | two things she cannot say how she knows |  |
 | 100-19.2.b00.800.021 | move 19 13 | Theme | she cannot say how she knows | Secrets and their cost |
 
-## Rulings (69)
+## Rulings (70)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -246,9 +246,10 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.064 | B-0490, changed in part by B-0491 | Ruled | Correction of who 'she' is: right before the squad unmask, it is Ruth who motivates the team to come together, maybe while they are surrounded by a vicious mob. Ruth brings everyone together. (Tess's final act, coalescing the squad back together, stands separately as B-0488.) | Ruth Carter, The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The squad comes apart and comes back together |
 | 100-19.2.r00.900.065 | B-0495, changed in part by B-0496, holding idea | Ruled | Holding ('Let's say'): Victor and Ben serve as overwatch for another Isaiah Bennett march organized by Leta. Tess and Korede are by Leta's side. Joe asked whether it tracks; Korede's presence is shown to him against the earlier ruling that his last Book 2 scene comes after the ball, and awaits his word. | Victor Hernandez, Ben Bukowski, Leta Owolowo, Korede Owolowo, Isaiah Bennett, The policeman's ball, Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |
 | 100-19.2.r00.900.066 | B-0496 | Ruled | SETUP (stated by Joe as such): the Isaiah Bennett march of moves 20-21 may need a setup, mentioned by Leta to Tess in one of their interactions. PAYOFF: the march itself, where Victor and Ben are overwatch and civilians turn on them (B-0495, B-0472). Which Leta and Tess interaction carries it is not placed. | Leta Owolowo, Ben Bukowski, Victor Hernandez, Isaiah Bennett, The march |
-| 100-19.2.r00.900.067 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.068 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.069 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r00.900.067 | B-0508 | Ruled | Leta and Korede also become infected by Eidolon and turn on Tess. Which move is not placed. This brings Korede back into Book 2 after the ball (changes B-0412 to that extent). | Leta Owolowo, Korede Owolowo, Eidolon, The policeman's ball, Event: Leta and Korede are infected by Eidolon and turn on Tess |
+| 100-19.2.r00.900.068 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.069 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.070 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (27)
 
