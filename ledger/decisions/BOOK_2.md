@@ -786,3 +786,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** As in Book 1, where the perspective is Tess's the telling can take a different tone, like a livestreamer. Said about the ball thread (the confrontation, the dinner, the ball); which scenes exactly is not set.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: Move 15: Ben is not working the detail at the ball (B-0388)
+
+**Joe, verbatim:** "Ben is working detail? No."
+
+**Ruled:** Ben is not on the security detail at the policeman's ball (this removes Claude's holding pick). Whether the No also covers Ben taking the security job in move 14 is not clear from the words; asked. Said in the reader thread; relayed by the coordinator.
+
+**Filed:** ARCS:CHR-BEN
