@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (12)
+## In the ratified shots (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,7 +17,17 @@ Beats and rulings, not finished pages.
 | 840-1.2.b00.650.009 | speech and shot 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 10; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
 | 840-1.2.b00.650.010 | rewind 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 9; third person omniscient (B-0326); told from outside her head | Narrator outside any one person, or moving between people |
 | 840-1.2.b00.650.011 | hall afterward 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 9; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
-| 840-1.2.b00.650.012 | tearing 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 10; outside any one person | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.012 | move 12 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 6; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.013 | move 13 0 | Occurs | Narrator outside any one person, or moving between people: lines 0 to 6; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.014 | move 14 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 6; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.015 | Ruth confronts Tess 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 6; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.016 | Tess goes home and the dinner 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 8; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.017 | the dress-up 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 4; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.018 | late night, Leah and Ahdia 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 2; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.019 | move 15 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.020 | move 16 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.021 | move 17 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 6; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.022 | tearing 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 10; outside any one person | Narrator outside any one person, or moving between people |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 

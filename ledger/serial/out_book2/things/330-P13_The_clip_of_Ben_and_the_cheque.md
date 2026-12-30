@@ -1,0 +1,10 @@
+# 330-P13 The clip of Ben and the cheque: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 330-P13.2.b00.610.001 | move 16 7 | Used | his face, the cheque, a caption |  |
+| 330-P13.2.b00.610.002 | move 17 1 | Used | FAKE NEWS under it |  |

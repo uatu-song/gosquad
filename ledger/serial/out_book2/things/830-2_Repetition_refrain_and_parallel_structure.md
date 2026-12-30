@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (14)
+## In the ratified shots (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,8 +18,11 @@ Beats and rulings, not finished pages.
 | 830-2.2.b00.650.010 | rewind 8 | Occurs | One sound. The same sound. The same drop |  |
 | 830-2.2.b00.650.011 | hall afterward 2 | Occurs | there is nothing left to shield |  |
 | 830-2.2.b00.650.012 | hall afterward 5 | Occurs | Nobody climbs down. Nobody walks away |  |
-| 830-2.2.b00.650.013 | tearing 1 | Occurs | No ground and no sky |  |
-| 830-2.2.b00.650.014 | tearing 9 | Occurs | It refuses. She waits. It feeds |  |
+| 830-2.2.b00.650.013 | move 13 1a | Occurs | the same soft thing |  |
+| 830-2.2.b00.650.014 | move 14 5a | Occurs | Ruth catches it again |  |
+| 830-2.2.b00.650.015 | move 17 6 | Occurs | He does not make the joke. He does not make the joke |  |
+| 830-2.2.b00.650.016 | tearing 1 | Occurs | No ground and no sky |  |
+| 830-2.2.b00.650.017 | tearing 9 | Occurs | It refuses. She waits. It feeds |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
@@ -29,9 +32,3 @@ Beats and rulings, not finished pages.
 | 830-2.2.v00.650.002 | PROVISIONAL move 8 7 | Occurs | so no buttons. Ryu: no buttons |  |
 | 830-2.2.v00.650.003 | PROVISIONAL move 10 2 | Occurs | she looks at who looks at her |  |
 | 830-2.2.v00.650.004 | PROVISIONAL move 11 6 | Occurs | the same gaps taken beside her, the same ribbing |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-2.2.p00.650.001 | PROPOSED move 13 1a | Occurs | the same soft thing |  |

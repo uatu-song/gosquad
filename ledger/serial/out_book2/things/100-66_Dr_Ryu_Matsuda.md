@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (37)
+## In the ratified shots (42)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -43,15 +43,20 @@ Beats and rulings, not finished pages.
 | 100-66.2.b00.500.006 | hall afterward 8 | Relationship |  | Ahdia Bacchus |
 | 100-66.2.b00.600.010 | hall afterward 8 | Acts | gets her out the slow way |  |
 | 100-66.2.b00.620.003 | hall afterward 8 | Knows | reads her number |  |
+| 100-66.2.b00.400.008 | move 17 3b | Speaks | "Don't go in there!", "Needs her 8 hours after CR-7", "Anyway, bye!" |  |
+| 100-66.2.b00.500.007 | move 17 3b | Relationship | shop talk, cagey | Ruth Carter |
+| 100-66.2.b00.600.011 | move 17 3b | Acts | on his way out with the treatment case |  |
+| 100-66.2.b00.800.001 | move 17 3b | Theme | covers for her | Secrets and their cost |
+| 100-66.2.b00.860.003 | move 17 3b | Makes a joke | she's real sleepy | Awkwardness |
 
-## Rulings (28)
+## Rulings (29)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-66.2.r00.900.001 | B-0155 | Ruled | Ryu: Ahdia's support, for the CR-7 treatments and intel on dictators. | Ahdia Bacchus, CR-7, The disappearing dictators |
 | 100-66.2.r00.900.002 | B-0180 | Ruled | Her rewinding time is what readers may take as the thing that took its toll on her. The rewind is limited by her life-force drain, which drains regardless of turning time back; a paradox that fascinates Ryu. | Ahdia Bacchus, Time power, Rewinding time, Ahdia drains whether or not she turns time back |
 | 100-66.2.r00.900.003 | B-0181 | Ruled | Ryu diagnoses and explains the biological impact and the medical reasons Ahdia cannot use her powers for the time being. | Ahdia Bacchus |
-| 100-66.2.r00.900.004 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Chief John Whitford, Director Harriet Bourn, CADENS, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
+| 100-66.2.r00.900.004 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Chief John Whitford, Director Harriet Bourn, CADENS, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown, Webb's men |
 | 100-66.2.r00.900.005 | B-0238 | Ruled | Ryu is on the spectrum. It is never stated in the narrative. |  |
 | 100-66.2.r00.900.006 | B-0239 | Ruled | Ryu has a crush on Ahdia. She ignores her own mutual interest because of her anxieties about her new life. | Ahdia Bacchus, Ahdia and Ryu's crush |
 | 100-66.2.r04.900.007 | B-0241 | Ruled | What Ahdia puts at risk at move 2 is her life, and nobody takes care of it except Ryu, who has to do it in secret. Proposed by Joe as the reading of the move ('How's that?'); holding. | Ahdia Bacchus |
@@ -67,15 +72,16 @@ Beats and rulings, not finished pages.
 | 100-66.2.r00.900.017 | B-0359 | Ruled | On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner |
 | 100-66.2.r00.900.018 | B-0363, series | Ruled | Ryu would not be wearing a CADENS badge. CADENS is like the CIA, not beat cops: its people do not go around with visible badges. | CADENS, Ryu's badge, CIA, THE POLICE, everything |
 | 100-66.2.r00.900.019 | B-0365, changed in part by B-0366 | Ruled | Bourn approaches Ruth before move 10, herself and in person, at the Parkour Academy after the squad is done training. She makes the ask there; by move 10 Ruth is inside CADENS already knowing why. This replaces Ryu carrying the message, and Bourn's office conversation in move 10 moves to the Academy. | Director Harriet Bourn, Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, CADENS |
-| 100-66.2.r00.900.020 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.021 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
-| 100-66.2.r00.900.022 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
-| 100-66.2.r00.900.023 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, FAERIS |
-| 100-66.2.r00.900.024 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Ahdia Bacchus |
-| 100-66.2.r00.900.025 | RL-0198 | Ruled | She extorts him for treatments and intel. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.026 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.027 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
-| 100-66.2.r00.900.028 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
+| 100-66.2.r00.900.020 | B-0403, holding idea | Ruled | Offered as a maybe: Ryu is on his way out of the penthouse when Ruth catches him and asks how their favorite patient is doing. Ruth knows about the CR-7 treatments; she is the lead researcher for it in Book 1. They talk a bit of shop, but she notices he is being a bit cagey. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!" | Ruth Carter, Ahdia Bacchus, Ahdia's penthouse, CR-7, Ryu covers for Ahdia to Ruth |
+| 100-66.2.r00.900.021 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.022 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
+| 100-66.2.r00.900.023 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
+| 100-66.2.r00.900.024 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, FAERIS |
+| 100-66.2.r00.900.025 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Ahdia Bacchus |
+| 100-66.2.r00.900.026 | RL-0198 | Ruled | She extorts him for treatments and intel. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.027 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.028 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
+| 100-66.2.r00.900.029 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 

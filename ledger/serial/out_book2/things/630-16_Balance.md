@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 630-16.2.b00.650.001 | move 15 5a | Occurs | along a ledge | Tess Whitford |
+
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
 | Code | Source | Concept | What | With |

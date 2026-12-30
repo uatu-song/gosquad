@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (7)
+## In the ratified shots (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,3 +13,4 @@ Beats and rulings, not finished pages.
 | 810-3.2.b03.800.005 | shot 3.9 | Theme | the first post | Tess Whitford |
 | 810-3.2.b03.800.006 | shot 3.10 | Theme | the first post | Tess Whitford |
 | 810-3.2.b00.800.007 | speech and shot 5 | Theme | no longer standing like someone about to leave | Ahdia Bacchus |
+| 810-3.2.b00.800.008 | move 16 7 | Theme | he walks | Ben Bukowski |

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (18)
+## In the ratified shots (26)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -21,9 +21,17 @@ Beats and rulings, not finished pages.
 | 830-20.2.b00.650.013 | hall afterward 4 | Occurs | Dust in the beam |  |
 | 830-20.2.b00.650.014 | hall afterward 6 | Occurs | The crossed-out page |  |
 | 830-20.2.b00.650.015 | hall afterward 9 | Occurs | still recording the ceiling |  |
-| 830-20.2.b00.650.016 | tearing 8 | Occurs | the dark one |  |
-| 830-20.2.b00.650.017 | tearing 9 | Occurs | a shape with too many sides |  |
-| 830-20.2.b00.650.018 | tearing 10 | Occurs | checking the lock |  |
+| 830-20.2.b00.650.016 | move 13 1b | Occurs | She writes his name on the cup and spells it right |  |
+| 830-20.2.b00.650.017 | move 14 6 | Occurs | folds it |  |
+| 830-20.2.b00.650.018 | Tess goes home and the dinner 1 | Occurs | a take started and abandoned |  |
+| 830-20.2.b00.650.019 | move 15 2 | Occurs | an empty chair |  |
+| 830-20.2.b00.650.020 | move 15 6 | Occurs | raising a glass |  |
+| 830-20.2.b00.650.021 | move 16 7 | Occurs | He walks |  |
+| 830-20.2.b00.650.022 | move 17 3a | Occurs | face up |  |
+| 830-20.2.b00.650.023 | move 17 4 | Occurs | on an empty bed |  |
+| 830-20.2.b00.650.024 | tearing 8 | Occurs | the dark one |  |
+| 830-20.2.b00.650.025 | tearing 9 | Occurs | a shape with too many sides |  |
+| 830-20.2.b00.650.026 | tearing 10 | Occurs | checking the lock |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (9)
 
@@ -38,10 +46,3 @@ Beats and rulings, not finished pages.
 | 830-20.2.v00.650.007 | PROVISIONAL move 10 1 | Occurs | the suit signifies enough |  |
 | 830-20.2.v00.650.008 | PROVISIONAL move 11 5 | Occurs | He holds the door |  |
 | 830-20.2.v00.650.009 | PROVISIONAL move 11 7 | Occurs | replays to an empty couch |  |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-20.2.p00.650.001 | PROPOSED move 13 1b | Occurs | She writes his name on the cup and spells it right |  |
-| 830-20.2.p00.650.002 | PROPOSED move 14 6 | Occurs | folds it |  |

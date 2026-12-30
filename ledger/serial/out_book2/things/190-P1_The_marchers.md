@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (8)
+## In the ratified shots (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Beats and rulings, not finished pages.
 | 190-P1.2.b01.600.003 | shot 1.10 | Acts | on top of him | The riot police at the march |
 | 190-P1.2.b02.600.004 | shot 2.8 | Acts | pour out |  |
 | 190-P1.2.b02.800.003 | shot 2.8 | Theme | the kettle breaks | Ordinary people choosing to act |
+| 190-P1.2.b00.610.001 | move 13 6 | Used | half the crowd of last week |  |
 
 ## Rulings (9)
 
@@ -25,12 +26,6 @@ Beats and rulings, not finished pages.
 | 190-P1.2.r01.900.004 | B-0095 | Ruled | The police kettle the marchers. Korede ends up at the bottom of a pile of police and protesters; he can see the sky but cannot breathe (image: light at the end of a tunnel). He thinks he is about to die, and then someone saves him. | THE POLICE, everything, Korede Owolowo, The kettle and the pile |
 | 190-P1.2.r02.900.005 | B-0103 | Ruled | Chapter 2 ends with the squad's work done and the squad leaving; the protesters are able to escape detainment by the police in riot gear. | The Go Squad, THE POLICE, everything, The riot police at the march |
 | 190-P1.2.r02.900.006 | B-0230 | Ruled | Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103). | Korede Owolowo, The Go Squad, Korede's phone and stream, The million views |
-| 190-P1.2.r03.900.007 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding |
+| 190-P1.2.r03.900.007 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Webb and his men detain Leah |
 | 190-P1.2.r01.900.008 | B-0299 | Ruled | During chapter 1 the marchers do a call and response: 'Say his name!' / 'Isaiah Bennett!' | Isaiah Bennett, The march |
-| 190-P1.2.r03.900.009 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, Ben Bukowski, THE POLICE, everything, The police station (desk, lobby, interview room, steps) |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 190-P1.2.p00.610.001 | PROPOSED move 13 6 | Used | half the crowd of last week |  |
+| 190-P1.2.r03.900.009 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, Ben Bukowski, THE POLICE, everything, The police station (desk, lobby, interview room, steps), Webb and his men detain Leah |

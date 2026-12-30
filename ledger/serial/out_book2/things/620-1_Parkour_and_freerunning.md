@@ -2,12 +2,20 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 620-1.2.b03.300.001 | shot 3.6 | Uses ability |  | Firas Bacchus |
 | 620-1.2.b03.300.002 | shot 3.8 | Uses ability | jumps, heard not seen | Tess Whitford |
+| 620-1.2.b00.300.003 | move 12 4 | Uses ability | a roof run, sharp and fast | The Go Squad |
+| 620-1.2.b00.300.004 | move 12 5 | Uses ability | a descent, each a different way | The Go Squad |
+| 620-1.2.b00.300.005 | move 13 2 | Uses ability | over a fence, up a fire escape, a roof run one-handed with the tray level | Leah Turner |
+| 620-1.2.b00.300.006 | move 13 5 | Uses ability | runs the line harder than anyone | Tess Whitford |
+| 620-1.2.b00.300.007 | move 13 5a | Uses ability | takes the next gap | Tess Whitford |
+| 620-1.2.b00.300.008 | Ruth confronts Tess 1 | Uses ability | drops down off the parapet | Ruth Carter |
+| 620-1.2.b00.300.009 | move 15 5a | Uses ability | up the drainpipe in the gown, along a ledge, to a balcony rail | Tess Whitford |
+| 620-1.2.b00.300.010 | move 15 6a | Uses ability | down again | Tess Whitford |
 
 ## Rulings (16)
 
@@ -43,12 +51,3 @@ Beats and rulings, not finished pages.
 | 620-1.2.v00.300.007 | PROVISIONAL move 10 1 | Uses ability | a line of her own along rooftops and rail tops | Tess Whitford |
 | 620-1.2.v00.300.008 | PROVISIONAL move 10 5 | Uses ability | mid-stride along a parapet | Tess Whitford |
 | 620-1.2.v00.300.009 | PROVISIONAL move 11 6 | Uses ability | strung out in a line | The Go Squad |
-
-## PROPOSED beats, not ratified, not in any total (4)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 620-1.2.p00.300.001 | PROPOSED move 12 4 | Uses ability | a roof run, sharp and fast | The Go Squad |
-| 620-1.2.p00.300.002 | PROPOSED move 12 5 | Uses ability | a descent, each a different way | The Go Squad |
-| 620-1.2.p00.300.003 | PROPOSED move 13 2 | Uses ability | over a fence, up a fire escape, a roof run one-handed with the tray level | Leah Turner |
-| 620-1.2.p00.300.004 | PROPOSED move 13 5 | Uses ability | runs the line harder than anyone | Tess Whitford |

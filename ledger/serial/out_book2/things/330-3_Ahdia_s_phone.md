@@ -2,8 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 330-3.2.b04.610.001 | treatment 1 | Used |  |  |
+| 330-3.2.b00.610.002 | move 17 4 | Used | rings out on an empty bed |  |

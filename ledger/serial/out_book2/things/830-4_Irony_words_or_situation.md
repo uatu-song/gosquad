@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (20)
+## In the ratified shots (42)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,7 +25,29 @@ Beats and rulings, not finished pages.
 | 830-4.2.b00.650.017 | hall afterward 1 | Occurs | chanting a man's name a minute ago |  |
 | 830-4.2.b00.650.018 | hall afterward 4 | Occurs | The guard who was put on it is standing at the wrong door |  |
 | 830-4.2.b00.650.019 | hall afterward 8 | Occurs | a guest who fainted |  |
-| 830-4.2.b00.650.020 | tearing 5 | Occurs | there is nothing there |  |
+| 830-4.2.b00.650.020 | move 12 3 | Occurs | not smooth today |  |
+| 830-4.2.b00.650.021 | move 12 5 | Occurs | going down, not across |  |
+| 830-4.2.b00.650.022 | move 13 1a | Occurs | None of them were |  |
+| 830-4.2.b00.650.023 | move 13 1b | Occurs | He thinks he is complaining to a barista |  |
+| 830-4.2.b00.650.024 | move 13 4 | Occurs | nobody asks for one |  |
+| 830-4.2.b00.650.025 | move 13 5 | Occurs | It is her father they are happy about |  |
+| 830-4.2.b00.650.026 | move 13 6 | Occurs | half the crowd she had last week |  |
+| 830-4.2.b00.650.027 | move 14 2 | Occurs | the same men who chased the squad across the roofs |  |
+| 830-4.2.b00.650.028 | move 14 4 | Occurs | A woman sees the name on his back and spits at his feet |  |
+| 830-4.2.b00.650.029 | move 14 5 | Occurs | they are sure |  |
+| 830-4.2.b00.650.030 | move 14 6 | Occurs | which is worse than throwing it |  |
+| 830-4.2.b00.650.031 | Tess goes home and the dinner 8 | Occurs | three words about whether there is food |  |
+| 830-4.2.b00.650.032 | move 15 3 | Occurs | So well-spoken |  |
+| 830-4.2.b00.650.033 | move 15 5a | Occurs | She hangs there in a ball dress and listens |  |
+| 830-4.2.b00.650.034 | move 15 7 | Occurs | says come to dinner |  |
+| 830-4.2.b00.650.035 | move 16 2 | Occurs | he works with them |  |
+| 830-4.2.b00.650.036 | move 16 5 | Occurs | paid to protect her in order to hurt her |  |
+| 830-4.2.b00.650.037 | move 16 6 | Occurs | one of them apologizing |  |
+| 830-4.2.b00.650.038 | move 16 7 | Occurs | Nobody says they were sure yesterday |  |
+| 830-4.2.b00.650.039 | move 17 3 | Occurs | a barista could not |  |
+| 830-4.2.b00.650.040 | move 17 3a | Occurs | Nothing is done to her that she could name on a form |  |
+| 830-4.2.b00.650.041 | move 17 4 | Occurs | She thinks she is choosing wisely |  |
+| 830-4.2.b00.650.042 | tearing 5 | Occurs | there is nothing there |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (9)
 
@@ -40,19 +62,3 @@ Beats and rulings, not finished pages.
 | 830-4.2.v00.650.007 | PROVISIONAL move 10 3a | Occurs | Ruth and Tess think they are being sneaky |  |
 | 830-4.2.v00.650.008 | PROVISIONAL move 10 4 | Occurs | Kain, praising the chief by first name |  |
 | 830-4.2.v00.650.009 | PROVISIONAL move 11 2 | Occurs | He treats it as a lovely problem |  |
-
-## PROPOSED beats, not ratified, not in any total (11)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-4.2.p00.650.001 | PROPOSED move 12 3 | Occurs | not smooth today |  |
-| 830-4.2.p00.650.002 | PROPOSED move 12 5 | Occurs | going down, not across |  |
-| 830-4.2.p00.650.003 | PROPOSED move 13 1a | Occurs | None of them were |  |
-| 830-4.2.p00.650.004 | PROPOSED move 13 1b | Occurs | He thinks he is complaining to a barista |  |
-| 830-4.2.p00.650.005 | PROPOSED move 13 4 | Occurs | nobody asks for one |  |
-| 830-4.2.p00.650.006 | PROPOSED move 13 5 | Occurs | It is her father they are happy about |  |
-| 830-4.2.p00.650.007 | PROPOSED move 13 6 | Occurs | half the crowd she had last week |  |
-| 830-4.2.p00.650.008 | PROPOSED move 14 2 | Occurs | the same men who chased the squad across the roofs |  |
-| 830-4.2.p00.650.009 | PROPOSED move 14 4 | Occurs | A woman sees the name on his back and spits at his feet |  |
-| 830-4.2.p00.650.010 | PROPOSED move 14 5 | Occurs | they are sure |  |
-| 830-4.2.p00.650.011 | PROPOSED move 14 6 | Occurs | which is worse than throwing it |  |

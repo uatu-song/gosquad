@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (27)
+## In the ratified shots (81)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -33,8 +33,62 @@ Beats and rulings, not finished pages.
 | 100-21.2.b00.600.003 | station 6 | Acts | lets him, for one block |  |
 | 100-21.2.b00.610.005 | station 6 | Used |  | Leah's keys |
 | 100-21.2.b00.800.003 | station 6 | Theme | then she needs it for her keys | Avoidance vs action |
+| 100-21.2.b00.400.004 | move 12 2 | Speaks | "Since when?" |  |
+| 100-21.2.b00.220.003 | move 13 0 | Wears | a different apron, a new name tag |  |
+| 100-21.2.b00.400.005 | move 13 0 | Speaks | the plan, heard while it is being carried out | Tess Whitford |
+| 100-21.2.b00.500.008 | move 13 0 | Relationship | they plan it together | Tess Whitford |
+| 100-21.2.b00.600.004 | move 13 0 | Acts | come up with a plan (Joe: maybe) | Tess Whitford |
+| 100-21.2.b00.600.005 | move 13 0 | Acts | starts at the new shop, her asking for the transfer is not shown |  |
+| 100-21.2.b00.220.004 | move 13 1 | Wears | her apron, a marker behind her ear |  |
+| 100-21.2.b00.600.006 | move 13 1 | Acts | walks the whole line with free coffee |  |
+| 100-21.2.b00.400.006 | move 13 1a | Speaks | it must have been awful, being here that night |  |
+| 100-21.2.b00.600.007 | move 13 1a | Acts | writes a name on every cup and down her forearm |  |
+| 100-21.2.b00.620.001 | move 13 1a | Knows | none of them were there that night |  |
+| 100-21.2.b00.800.004 | move 13 1a | Theme | says the same soft thing to each of them | Secrets and their cost |
+| 100-21.2.b00.600.008 | move 13 1b | Acts | writes his name on the cup and spells it right |  |
+| 100-21.2.b00.620.002 | move 13 1b | Knows | the shift was swapped off the hall |  |
+| 100-21.2.b00.300.001 | move 13 2 | Uses ability | over a fence, up a fire escape, a roof run one-handed with the tray level | Parkour and freerunning |
+| 100-21.2.b00.320.001 | move 13 2 | Parkour move | over a fence | Vault, kind not named |
+| 100-21.2.b00.320.002 | move 13 2 | Parkour move | up a fire escape | Climb |
+| 100-21.2.b00.320.003 | move 13 2 | Parkour move | A roof run to the penthouse done one-handed | Sprint or running line |
+| 100-21.2.b00.320.004 | move 13 2 | Parkour move | A gap she would normally take running, taken standing | Leap or jump |
+| 100-21.2.b00.600.009 | move 13 2 | Acts | takes the last six coffees to the penthouse over the roofs, apron off |  |
+| 100-21.2.b00.400.007 | move 13 3 | Speaks | tells it in pieces to whoever is in front of her |  |
+| 100-21.2.b00.400.008 | move 13 3 | Speaks | "He tipped. Liars don't tip." |  |
+| 100-21.2.b00.500.009 | move 13 3 | Relationship |  | Victor Hernandez |
+| 100-21.2.b00.600.010 | move 13 3 | Acts | hands the coffees round |  |
+| 100-21.2.b00.860.002 | move 13 3 | Makes a joke | He tipped. Liars don't tip | Deadpan and dry wit |
+| 100-21.2.b00.500.010 | move 14 5 | Relationship | she lets it go | Ben Bukowski |
+| 100-21.2.b00.600.011 | move 14 5 | Acts | hands him a coffee, does not say I told you so |  |
+| 100-21.2.b00.400.009 | Ruth confronts Tess 6 | Speaks | "I'm picking the dress." |  |
+| 100-21.2.b00.500.011 | Ruth confronts Tess 6 | Relationship | turned back on her | Tess Whitford |
+| 100-21.2.b00.600.012 | Ruth confronts Tess 6 | Acts | hears the voicemail from the roof doorway |  |
+| 100-21.2.b00.860.003 | Ruth confronts Tess 6 | Makes a joke | I'm picking the dress | Deadpan and dry wit |
+| 100-21.2.b00.400.010 | the dress-up 1 | Speaks | narrates for the camera |  |
+| 100-21.2.b00.500.012 | the dress-up 1 | Relationship | revenge | Tess Whitford |
+| 100-21.2.b00.600.013 | the dress-up 1 | Acts | films Tess, dress after dress, and narrates |  |
+| 100-21.2.b00.600.014 | the dress-up 3 | Acts | keeps filming |  |
+| 100-21.2.b00.500.013 | late night, Leah and Ahdia 1 | Relationship | roommates | Ahdia Bacchus |
+| 100-21.2.b00.600.015 | late night, Leah and Ahdia 1 | Acts | up at the same hour | Ahdia Bacchus |
+| 100-21.2.b00.500.014 | late night, Leah and Ahdia 2 | Relationship | a promise | Ahdia Bacchus |
+| 100-21.2.b00.500.015 | move 16 7 | Relationship | without a word | Ben Bukowski |
+| 100-21.2.b00.600.016 | move 16 7 | Acts | holds her phone out without a word |  |
+| 100-21.2.b00.610.006 | move 17 1 | Used | the woman holding a phone out in the clip |  |
+| 100-21.2.b00.600.017 | move 17 2 | Acts | writes his name on the cup |  |
+| 100-21.2.b00.600.018 | move 17 3 | Acts | goes with them |  |
+| 100-21.2.b00.620.003 | move 17 3 | Knows | she could put him through a wall and cannot |  |
+| 100-21.2.b00.800.005 | move 17 3 | Theme | she does not use what she has | Choosing what to do with power |
+| 100-21.2.b00.230.002 | move 17 3a | Body | kept there for hours |  |
+| 100-21.2.b00.800.006 | move 17 3a | Theme | they read her messages aloud | Surveillance and being watched |
+| 100-21.2.b00.500.016 | move 17 4 | Relationship | the promise fails | Ahdia Bacchus |
+| 100-21.2.b00.600.019 | move 17 4 | Acts | calls Ahdia, not Victor |  |
+| 100-21.2.b00.620.004 | move 17 4 | Knows | Victor has no money |  |
+| 100-21.2.b00.400.011 | move 17 6 | Speaks | this is what she meant |  |
+| 100-21.2.b00.500.017 | move 17 6 | Relationship | she cuts across it | Victor Hernandez |
+| 100-21.2.b00.600.020 | move 17 6 | Acts | cuts across it and keeps walking |  |
+| 100-21.2.b00.800.007 | move 17 6 | Theme | keeps walking | Avoidance vs action |
 
-## Rulings (24)
+## Rulings (30)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -44,7 +98,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.004 | B-0126 | Ruled | What is causing people to change and become fear-driven is part of the investigation. The answer is not given at once as an alien entity; it has to be discovered. How and by whom is open (idea: Victor and Leah). | Eidolon's fear amplification, Victor Hernandez |
 | 100-21.2.r00.900.005 | B-0152 | Ruled | Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death. | Victor Hernandez, Harding Kain, Victor and Leah, Korede Owolowo, Leta Owolowo, Geneva's assassination |
 | 100-21.2.r00.900.006 | B-0153 | Ruled | Victor: the romance with Leah, not tacked on; aim for crowd-pleasing. | Victor Hernandez, Victor and Leah |
-| 100-21.2.r00.900.007 | B-0166 | Ruled | At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone. | Tess Whitford, Ben Bukowski, Isaiah Bennett, The policeman's ball, The mini sun |
+| 100-21.2.r00.900.007 | B-0166 | Ruled | At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone. | Tess Whitford, Ben Bukowski, Isaiah Bennett, The policeman's ball, The mini sun, The line Tess overhears that sounds like nonsense |
 | 100-21.2.r00.900.008 | B-0169 | Ruled | Victor and Leah became a couple only between Books 1 and 2. Book 1 shows their flirtation; the reader has not seen them together as a couple before Book 2. | Victor Hernandez, Victor and Leah |
 | 100-21.2.r00.900.009 | B-0170 | Ruled | The romance turns on a fear of commitment that comes from their line of work: they could lose each other in an instant. Leah is the skeptic about closer ties; she wants it but is too practical to indulge fully. Victor pushes for deeper commitment, romantic, caring and vulnerable. Her later incapacitation proves her right and devastates him. | Victor Hernandez, Victor and Leah |
 | 100-21.2.r00.900.010 | B-0172 | Ruled | Leah derives her self-value from being Battlea. She has a day job as a barista, is on a roller derby team, and squats in Ahdia's penthouse at Ahdia's invitation, which gives her self-esteem issues. | Ahdia Bacchus, Ahdia's penthouse |
@@ -54,14 +108,20 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.014 | B-0189 | Ruled | Move 21, Eidolon's bait: Victor saves Leah by going through citizens. It is a cost the community director pays to prove to Leah that they won't lose each other. It eats him up afterwards and can follow him into Book 3. | Victor Hernandez, Eidolon |
 | 100-21.2.r00.900.015 | B-0193 | Ruled | In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175. | Ahdia Bacchus, Ruth Carter, The Go Squad |
 | 100-21.2.r00.900.016 | B-0205 | Ruled | Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover. | Ruth Carter, The Go Squad, Victor Hernandez, Leta Owolowo |
-| 100-21.2.r00.900.017 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
-| 100-21.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding |
+| 100-21.2.r00.900.017 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown, Webb's men |
+| 100-21.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Webb and his men detain Leah |
 | 100-21.2.r00.900.019 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Victor Hernandez, Ben Bukowski, Victor and Leah, The police station (desk, lobby, interview room, steps), Leah bails Victor out of holding |
 | 100-21.2.r00.900.020 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ruth Carter, Ben Bukowski, The suit stripes, one colour per member |
 | 100-21.2.r00.900.021 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
 | 100-21.2.r00.900.022 | B-0359 | Ruled | On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Dr. Ryu Matsuda |
 | 100-21.2.r00.900.023 | B-0378, changed in part by B-0379, holding idea | Ruled | Offered as a maybe: Leah and Tess come up with a plan, after which Leah asks her employer to transfer her to a coffee shop near the convention center (or something like it). This is the impetus for her investigating. Context: Joe asked what the impetus was for Leah doing this at all; the proposed beats had given her none. | Tess Whitford, The convention center, The convention and Geneva's speech, Leah's investigation of the assassination |
 | 100-21.2.r00.900.024 | B-0379 | Ruled | The reader does not see Leah asking her employer for the transfer. The plan with Tess and the transfer are handled as a bit of montage, like in Ocean's Eleven. | Tess Whitford |
+| 100-21.2.r00.900.025 | B-0386, changed in part by B-0393 | Ruled | Tess having to go to the ball in a dress can be a reversal of Book 1, where Leah wore a dress to infiltrate and hated it. Leah gets her "revenge". Attached to the end of the Ruth and Tess confrontation ("Ruth works hard at her face. Tess: Don't."). | Tess Whitford, Ruth Carter, The policeman's ball, Leah's revenge: Tess has to wear the dress, The dress Tess wears to the ball |
+| 100-21.2.r00.900.026 | B-0393, changed in part by B-0394 | Ruled | Sequence: Tess's suspicious behaviour; the reveal, to Ruth and Leah; the dinner (with Leta and Korede); then the dress-up scene with Leah; then the ball. So Leah is present at the reveal, and her dress revenge is its own scene after the dinner. | Tess Whitford, Ruth Carter, Korede Owolowo, Leta Owolowo, The policeman's ball, Leah's revenge: Tess has to wear the dress |
+| 100-21.2.r00.900.027 | B-0394, changed in part by B-0395 | Ruled | Leah does say her line (I'm picking the dress) at the reveal; it does not commit Tess. Cut to Tess going home: collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home and they have a touching intimate moment. Tess: "I have something to tell you." Cut to dinner, Korede is there, and they talk about the ball: Tess's reluctance, Korede's offer. Cut to the dress-up scene at the penthouse, Tess and Korede both dressed, Korede in a tux that Victor lends him. | Tess Whitford, Korede Owolowo, Victor Hernandez, Leta Owolowo, Ahdia's penthouse, The policeman's ball, Leah's revenge: Tess has to wear the dress, Victor's tux, lent to Korede |
+| 100-21.2.r00.900.028 | B-0401 | Ruled | The Leah and Ahdia late-night chat comes before move 17 and holds a promise: Ahdia says she will be there for everyone, Leah included; if they are ever in trouble they can always count on her; something about having more money than she can spend on all the slurpees and twizzlers she wants. So at the station Leah, instead of calling Victor (no money, a non-profit operator), thinks she chooses wisely and calls Ahdia. No dice. | Ahdia Bacchus, Victor Hernandez, The police station (desk, lobby, interview room, steps), Ahdia's promise that they can always count on her, Twizzlers |
+| 100-21.2.r00.900.029 | B-0402 | Ruled | Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered. | Officer Webb, Webb and his men detain Leah |
+| 100-21.2.r00.900.030 | B-0404 | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | Ruth Carter, Ahdia Bacchus, Tess Whitford, The policeman's ball |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
 
@@ -75,35 +135,3 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.002 | PROVISIONAL move 9 6b | Parkour move | straight into a roll | Roll (safety roll, dive roll) |
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
-
-## PROPOSED beats, not ratified, not in any total (27)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-21.2.p00.400.001 | PROPOSED move 12 2 | Speaks | "Since when?" |  |
-| 100-21.2.p00.220.001 | PROPOSED move 13 0 | Wears | a different apron, a new name tag |  |
-| 100-21.2.p00.400.002 | PROPOSED move 13 0 | Speaks | the plan, heard while it is being carried out | Tess Whitford |
-| 100-21.2.p00.500.001 | PROPOSED move 13 0 | Relationship | they plan it together | Tess Whitford |
-| 100-21.2.p00.600.001 | PROPOSED move 13 0 | Acts | come up with a plan (Joe: maybe) | Tess Whitford |
-| 100-21.2.p00.600.002 | PROPOSED move 13 0 | Acts | starts at the new shop, her asking for the transfer is not shown |  |
-| 100-21.2.p00.220.002 | PROPOSED move 13 1 | Wears | her apron, a marker behind her ear |  |
-| 100-21.2.p00.600.003 | PROPOSED move 13 1 | Acts | walks the whole line with free coffee |  |
-| 100-21.2.p00.400.003 | PROPOSED move 13 1a | Speaks | it must have been awful, being here that night |  |
-| 100-21.2.p00.600.004 | PROPOSED move 13 1a | Acts | writes a name on every cup and down her forearm |  |
-| 100-21.2.p00.620.001 | PROPOSED move 13 1a | Knows | none of them were there that night |  |
-| 100-21.2.p00.800.001 | PROPOSED move 13 1a | Theme | says the same soft thing to each of them | Secrets and their cost |
-| 100-21.2.p00.600.005 | PROPOSED move 13 1b | Acts | writes his name on the cup and spells it right |  |
-| 100-21.2.p00.620.002 | PROPOSED move 13 1b | Knows | the shift was swapped off the hall |  |
-| 100-21.2.p00.300.001 | PROPOSED move 13 2 | Uses ability | over a fence, up a fire escape, a roof run one-handed with the tray level | Parkour and freerunning |
-| 100-21.2.p00.320.001 | PROPOSED move 13 2 | Parkour move | over a fence | Vault, kind not named |
-| 100-21.2.p00.320.002 | PROPOSED move 13 2 | Parkour move | up a fire escape | Climb |
-| 100-21.2.p00.320.003 | PROPOSED move 13 2 | Parkour move | A roof run to the penthouse done one-handed | Sprint or running line |
-| 100-21.2.p00.320.004 | PROPOSED move 13 2 | Parkour move | A gap she would normally take running, taken standing | Leap or jump |
-| 100-21.2.p00.600.006 | PROPOSED move 13 2 | Acts | takes the last six coffees to the penthouse over the roofs, apron off |  |
-| 100-21.2.p00.400.004 | PROPOSED move 13 3 | Speaks | tells it in pieces to whoever is in front of her |  |
-| 100-21.2.p00.400.005 | PROPOSED move 13 3 | Speaks | "He tipped. Liars don't tip." |  |
-| 100-21.2.p00.500.002 | PROPOSED move 13 3 | Relationship |  | Victor Hernandez |
-| 100-21.2.p00.600.007 | PROPOSED move 13 3 | Acts | hands the coffees round |  |
-| 100-21.2.p00.860.001 | PROPOSED move 13 3 | Makes a joke | He tipped. Liars don't tip | Deadpan and dry wit |
-| 100-21.2.p00.500.003 | PROPOSED move 14 5 | Relationship | she lets it go | Ben Bukowski |
-| 100-21.2.p00.600.008 | PROPOSED move 14 5 | Acts | hands him a coffee, does not say I told you so |  |

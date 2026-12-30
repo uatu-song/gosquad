@@ -2,6 +2,13 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 220-P5.2.b00.610.001 | move 12 2 | Used |  |  |
+| 220-P5.2.b00.610.002 | move 12 3 | Used |  |  |
+
 ## Rulings (1)
 
 | Code | Source | Concept | What | With |
@@ -15,10 +22,3 @@ Beats and rulings, not finished pages.
 | 220-P5.2.v00.220.001 | PROVISIONAL move 9 4 | Wears | stays on | Ruth Carter |
 | 220-P5.2.v00.610.001 | PROVISIONAL move 9 6b | Used | still talking |  |
 | 220-P5.2.v00.610.002 | PROVISIONAL move 11 6 | Used |  |  |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 220-P5.2.p00.610.001 | PROPOSED move 12 2 | Used |  |  |
-| 220-P5.2.p00.610.002 | PROPOSED move 12 3 | Used |  |  |

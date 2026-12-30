@@ -2,13 +2,20 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 330-20.2.b03.610.001 | debate 1 | Used | already on it | Tess Whitford |
 | 330-20.2.b03.610.002 | debate 3 | Used |  | Tess Whitford |
 | 330-20.2.b03.610.003 | debate 5 | Used | turned to show the kid | Tess Whitford |
+| 330-20.2.b00.610.004 | move 13 5a | Used | rings |  |
+| 330-20.2.b00.610.005 | move 14 5a | Used | lights with a text |  |
+| 330-20.2.b00.610.006 | Ruth confronts Tess 1 | Used |  |  |
+| 330-20.2.b00.610.007 | Ruth confronts Tess 2 | Used |  |  |
+| 330-20.2.b00.610.008 | Ruth confronts Tess 5 | Used |  |  |
+| 330-20.2.b00.610.009 | Tess goes home and the dinner 1 | Used | held up over her face |  |
+| 330-20.2.b00.610.010 | Tess goes home and the dinner 8 | Used |  |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (1)
 

@@ -2,12 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 420-P2.2.b03.610.001 | debate 12 | Used |  |  |
 | 420-P2.2.b04.610.002 | treatment 1 | Used |  |  |
+| 420-P2.2.b00.610.003 | move 12 1 | Used |  |  |
+| 420-P2.2.b00.610.004 | move 17 3b | Used | the door |  |
+| 420-P2.2.b00.610.005 | move 17 4 | Used | an empty bed |  |
 
 ## Rulings (2)
 
@@ -22,9 +25,3 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 420-P2.2.v00.610.001 | PROVISIONAL move 8 5 | Used |  |  |
 | 420-P2.2.v00.610.002 | PROVISIONAL move 9 4 | Used | her door |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 420-P2.2.p00.610.001 | PROPOSED move 12 1 | Used |  |  |

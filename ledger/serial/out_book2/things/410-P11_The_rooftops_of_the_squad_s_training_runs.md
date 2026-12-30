@@ -2,6 +2,14 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 410-P11.2.b00.610.001 | move 12 2 | Used | around the square |  |
+| 410-P11.2.b00.610.002 | move 12 4 | Used |  |  |
+| 410-P11.2.b00.610.003 | move 13 2 | Used |  |  |
+
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
 | Code | Source | Concept | What | With |
@@ -11,11 +19,3 @@ Beats and rulings, not finished pages.
 | 410-P11.2.v00.610.003 | PROVISIONAL move 10 5 | Used | a parapet |  |
 | 410-P11.2.v00.610.004 | PROVISIONAL move 11 6 | Used |  |  |
 | 410-P11.2.v00.610.005 | PROVISIONAL move 11 7 | Used |  |  |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 410-P11.2.p00.610.001 | PROPOSED move 12 2 | Used | around the square |  |
-| 410-P11.2.p00.610.002 | PROPOSED move 12 4 | Used |  |  |
-| 410-P11.2.p00.610.003 | PROPOSED move 13 2 | Used |  |  |

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (31)
+## In the ratified shots (55)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -37,8 +37,32 @@ Beats and rulings, not finished pages.
 | 510-1.2.b03.600.007 | debate 11 | Acts | talk at once about bail |  |
 | 510-1.2.b03.620.001 | debate 12 | Knows | nobody sees her go |  |
 | 510-1.2.b00.610.003 | convention 4 | Used |  |  |
+| 510-1.2.b00.220.004 | move 12 2 | Wears |  | The squad's original suits |
+| 510-1.2.b00.600.008 | move 12 2 | Acts | watch from the cornices |  |
+| 510-1.2.b00.300.005 | move 12 4 | Uses ability | a roof run, sharp and fast | Parkour and freerunning |
+| 510-1.2.b00.320.003 | move 12 4 | Parkour move | a roof run with people chasing them | Sprint or running line |
+| 510-1.2.b00.600.009 | move 12 4 | Acts | run |  |
+| 510-1.2.b00.300.006 | move 12 5 | Uses ability | a descent, each a different way | Parkour and freerunning |
+| 510-1.2.b00.320.004 | move 12 5 | Parkour move | a descent, each a different way | Drop |
+| 510-1.2.b00.600.010 | move 12 5 | Acts | lose them by going down, not across |  |
+| 510-1.2.b00.600.011 | move 12 5 | Acts | masks off, heads down among the candles |  |
+| 510-1.2.b00.220.005 | move 13 3 | Wears |  | The squad's original suits |
+| 510-1.2.b00.600.012 | move 13 3 | Acts | mid-drill, land one by one |  |
+| 510-1.2.b00.400.001 | move 13 4 | Speaks | put it together out loud, still moving |  |
+| 510-1.2.b00.620.002 | move 13 4 | Knows | the chief cleared the hall, took it back the morning after, is on first names with Kain |  |
+| 510-1.2.b00.610.004 | move 14 2 | Used | talked about as masks |  |
+| 510-1.2.b00.240.001 | move 14 5 | Mind | sure |  |
+| 510-1.2.b00.600.013 | move 14 5 | Acts | mid-drill |  |
+| 510-1.2.b00.620.003 | move 14 5 | Knows | Kain paid for the hall's security |  |
+| 510-1.2.b00.240.002 | the dress-up 3 | Mind | somebody is a bit misty |  |
+| 510-1.2.b00.600.014 | the dress-up 3 | Acts | stand them side by side for pictures, fuss like proud parents |  |
+| 510-1.2.b00.800.008 | the dress-up 3 | Theme | proud parents | Team and chosen family |
+| 510-1.2.b00.400.002 | the dress-up 4 | Speaks | be home by midnight, be careful |  |
+| 510-1.2.b00.600.015 | the dress-up 4 | Acts | see them off at the door |  |
+| 510-1.2.b00.800.009 | the dress-up 4 | Theme | sent off like a couple going to prom | Team and chosen family |
+| 510-1.2.b00.600.016 | move 16 1 | Acts | mid-drill |  |
 
-## Rulings (69)
+## Rulings (71)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -65,7 +89,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.021 | B-0113 | Ruled | Director Harriet Bourn (Overseer) approaches Ruth through back channels and asks for the squad's help. She does not know who she can trust inside CADENS. | Director Harriet Bourn, Ruth Carter, CADENS, The Overseer is Bourn |
 | 510-1.2.r00.900.022 | B-0114 | Ruled | Red herring in the Geneva mystery: suspicion is drawn at first to Tess, the squad member most likely to be suspected because she uses the drones to teleport. | Tess Whitford, Geneva Windrow, Suspicion falls on Tess |
 | 510-1.2.r00.900.023 | B-0130 | Ruled | Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Grief and how to carry it, Firas goes into the singularity, The squad goes back to basics without powers, Firas haunts Ruth |
-| 510-1.2.r00.900.024 | B-0162 | Ruled | The Secretary of Defense and Chief Whitford being in cahoots is part of the conspiracy the squad's separate investigations coalesce into. | Chief John Whitford, The Secretary of Defense |
+| 510-1.2.r00.900.024 | B-0162 | Ruled | The Secretary of Defense and Chief Whitford being in cahoots is part of the conspiracy the squad's separate investigations coalesce into. | Chief John Whitford, The Secretary of Defense, The Secretary of Defense and the chief are in it together |
 | 510-1.2.r00.900.025 | B-0163, changed in part by B-0222 | Ruled | Placeholders: policeman's ball at move 23; the merge of the investigations at moves 27 to 29; moves 13 to 16 are a first, partial coming-together where the squad is confident too early. Supersedes the 13-16 merge placeholder in B-0151. | The policeman's ball, The squad is confident too early |
 | 510-1.2.r00.900.026 | B-0175 | Ruled | Ahdia needs a cross-teammate interaction with each member of the squad. She is clearly tied to Ruth; her ties to the others are sparse (idea: that sparseness is why she goes solo on her secret missions). | Ahdia Bacchus, Ruth Carter |
 | 510-1.2.r00.900.027 | B-0184 | Ruled | Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon. | Ruth Carter, Harding Kain, Kain has copies of himself, Eidolon |
@@ -89,7 +113,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.r02.900.045 | B-0230 | Ruled | Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103). | Korede Owolowo, The marchers, Korede's phone and stream, The million views |
 | 510-1.2.r02.900.046 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | "No better place, no better time", THE POLICE, everything, The kettle and the pile, The million views |
 | 510-1.2.r04.900.047 | B-0240 | Ruled | The phrase 'ingenue of an illusionist troupe' (Ahdia's new life with the squad) is to be used as a line of dialogue in the chapter 4 scene. | Ahdia Bacchus, The "ingenue of an illusionist troupe" line |
-| 510-1.2.r03.900.048 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding |
+| 510-1.2.r03.900.048 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Webb and his men detain Leah |
 | 510-1.2.r03.900.049 | B-0293 | Ruled | In the squad's debate after the ch3 flashback, the dialogue talks about Ahdia's powers: exposition, but under the duress of political disagreement and infighting. Ahdia is involved in the conversation, trying to keep things light while hiding deep pain under the surface (her brother having died in Book 1). | Ahdia Bacchus, Time power, The squad's debate after the march, Ahdia hides how bad she is |
 | 510-1.2.r03.900.050 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, Tess Whitford, Ahdia's penthouse, The MCC, The squad's battle suits, Ahdia's room, The squad's debate after the march |
 | 510-1.2.r03.900.051 | B-0304 | Ruled | The chapter 1 protest did not get a chance to riot: it was kettled in almost immediately. Ben's point is not about that particular protest. It should suggest the squad has been doing this protest watch for days and he is tired of it. | Ben Bukowski, The squad's days on protest watch |
@@ -104,13 +128,15 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.060 | B-0366 | Ruled | At the Academy Bourn does not reveal herself to the rest of the squad. She waits until they leave. Ruth lingers behind and goes into the office, and Bourn is waiting for her there. | Director Harriet Bourn, Ruth Carter, Firas Bacchus, The parkour school (the Academy) |
 | 510-1.2.r00.900.061 | B-0369, changed in part by B-0370, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | Ruth Carter, The parkour school (the Academy), Director Harriet Bourn, Geneva Windrow, Geneva's assassination, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
 | 510-1.2.r00.900.062 | B-0381 | Ruled | The night roof run at the end of move 11 does not need an ending. Leaving it open feels like the squad is continuing on. (Said in the reader thread; relayed by the coordinator.) |  |
-| 510-1.2.r00.900.063 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.064 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.065 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.066 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.067 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.068 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.069 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r00.900.063 | B-0395 | Ruled | The dress-up scene at the penthouse is treated like a prom scene with proud parents (the squad seeing Tess and Korede off). | Tess Whitford, Korede Owolowo, Ahdia's penthouse, Prom night: the squad as proud parents |
+| 510-1.2.r00.900.064 | B-0396 | Ruled | Maintained: Leta and Korede do not know the Go Squad identities (Tess's included). Leta's motivation for the ball is to get intel that could be useful for the protest organizing. | Leta Owolowo, Korede Owolowo, Tess Whitford, The policeman's ball |
+| 510-1.2.r00.900.065 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.066 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.067 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.068 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.069 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.070 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.071 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (22)
 
@@ -138,25 +164,3 @@ Beats and rulings, not finished pages.
 | 510-1.2.v00.500.001 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | Tess Whitford |
 | 510-1.2.v00.600.006 | PROVISIONAL move 11 6 | Acts | treat Tess no differently, the same gaps beside her, the same ribbing |  |
 | 510-1.2.v00.800.006 | PROVISIONAL move 11 6 | Theme | they do not treat Tess any differently | Team and chosen family |
-
-## PROPOSED beats, not ratified, not in any total (17)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 510-1.2.p00.220.001 | PROPOSED move 12 2 | Wears |  | The squad's original suits |
-| 510-1.2.p00.600.001 | PROPOSED move 12 2 | Acts | watch from the cornices |  |
-| 510-1.2.p00.300.001 | PROPOSED move 12 4 | Uses ability | a roof run, sharp and fast | Parkour and freerunning |
-| 510-1.2.p00.320.001 | PROPOSED move 12 4 | Parkour move | a roof run with people chasing them | Sprint or running line |
-| 510-1.2.p00.600.002 | PROPOSED move 12 4 | Acts | run |  |
-| 510-1.2.p00.300.002 | PROPOSED move 12 5 | Uses ability | a descent, each a different way | Parkour and freerunning |
-| 510-1.2.p00.320.002 | PROPOSED move 12 5 | Parkour move | a descent, each a different way | Drop |
-| 510-1.2.p00.600.003 | PROPOSED move 12 5 | Acts | lose them by going down, not across |  |
-| 510-1.2.p00.600.004 | PROPOSED move 12 5 | Acts | masks off, heads down among the candles |  |
-| 510-1.2.p00.220.002 | PROPOSED move 13 3 | Wears |  | The squad's original suits |
-| 510-1.2.p00.600.005 | PROPOSED move 13 3 | Acts | mid-drill, land one by one |  |
-| 510-1.2.p00.400.001 | PROPOSED move 13 4 | Speaks | put it together out loud, still moving |  |
-| 510-1.2.p00.620.001 | PROPOSED move 13 4 | Knows | the chief cleared the hall, took it back the morning after, is on first names with Kain |  |
-| 510-1.2.p00.610.001 | PROPOSED move 14 2 | Used | talked about as masks |  |
-| 510-1.2.p00.240.001 | PROPOSED move 14 5 | Mind | sure |  |
-| 510-1.2.p00.600.006 | PROPOSED move 14 5 | Acts | mid-drill |  |
-| 510-1.2.p00.620.002 | PROPOSED move 14 5 | Knows | Kain paid for the hall's security |  |

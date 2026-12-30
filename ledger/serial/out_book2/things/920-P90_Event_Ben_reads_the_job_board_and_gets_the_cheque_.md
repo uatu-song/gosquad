@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P90.2.p00.650.001 | PROPOSED move 14 3 | Occurs |  | Ben Bukowski, The depot clerk behind the glass |
+| 920-P90.2.b00.650.001 | move 14 3 | Occurs |  | Ben Bukowski, The depot clerk behind the glass |

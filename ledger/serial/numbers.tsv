@@ -155,6 +155,11 @@
 100	P20	armyfriend		Ben's old army friend who dispatches guards
 100	P21	clerk		The depot clerk behind the glass
 100	P22	spitwoman		The woman who spits at Ben's feet
+100	P23	newmanager		Leah's new manager
+100	P24	squintcop		The cop at the ball who squints at Korede
+100	P25	heckler		The person in the bleachers who shouts "Fake news!"
+100	P26	sorryguard		The guard who apologizes to Ben
+100	P27	waitingcop		The cop waiting on his order who looks at Leah
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -223,6 +228,11 @@
 190	P12	rallycrowd		The crowd at Kain's rally
 190	P13	detailcops		The two convention-detail cops at Leah's counter
 190	P14	cordoncops		The cops on the convention hall cordon
+190	P15	ballcops		The cops at the ball
+190	P16	secdefguards		The Secretary of Defense's own security
+190	P17	townhallcrowd		The crowd at Kain's town hall
+190	P18	webbmen		Webb's men
+190	P19	shopqueue		The queue in Leah's new shop
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -303,6 +313,7 @@
 240	14	sedan		The sedan Kain throws
 240	15	firascar	ITM-FIRAS-SEDAN SEC-FIRAS-IS-THE-DRIVER-OF-THE-SEDAN	Firas's gray sedan with the dent
 240	16	bourncraft	SEC-ENHANCEMENT-RESUMED-FROM-THE-CRAFT-AHDIA	The craft Ahdia took from the CADENS hangar
+240	P1	bushome		The bus home from the ball
 250	1	phoneclips		Phone footage and posts about the Go Squad
 250	2	scanner	ITM-FIRAS-POLICE-SCANNER	Police scanner
 250	3	radio	ITM-HAM-RADIOS ITM-RUTH-RADIO	The squad's ham radios
@@ -346,6 +357,8 @@
 250	P6	rallyspots		The spotlights at the rally
 250	P7	rallyscreen		The screen over the square
 250	P8	bullhorn		Leta's bullhorn
+250	P9	townmic		The town hall microphone
+250	P10	shopnewtv		The TV in Leah's new shop
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
@@ -439,6 +452,9 @@
 330	P8	floorplan		The CADENS floor plan Tess reads from
 330	P9	receipts		Leah's week of till receipts
 330	P10	paycheque		Ben's cheque from Kain's foundation
+330	P11	voicemail		The chief's voicemail to Tess
+330	P12	prompics		The prom night pictures
+330	P13	clip		The clip of Ben and the cheque
 340	1	skimask	ITM-GO-SQUAD-MASKS-AND-GEAR	Firas's ski mask
 340	2	belt		The utility belts
 340	3	gloves1		Firas's gloves
@@ -493,6 +509,9 @@
 340	P3	bourncollar		Bourn's collar and jacket
 340	P4	ahdiarobe		Ahdia's bathrobe and slippers
 340	P5	secjacket		The security outfit's jacket
+340	P6	tessdress		The dress Tess wears to the ball
+340	P7	victortux		Victor's tux, lent to Korede
+340	P8	ballheels		Tess's heels at the ball
 350	1	pierogi		The pierogies of Little Poland
 350	2	dumpster1		The dumpsters in the bakery alley
 350	3	tent	ITM-FAMILY-TENT	The tent and sleeping bags
@@ -642,6 +661,9 @@
 350	P13	windrowshrine		The Windrow shrine
 350	P14	coffeetray		Leah's cardboard trays of coffee
 350	P15	jobboard		The depot's job board
+350	P16	garmentbags		Leah's garment bags
+350	P17	headtable		The head table at the ball
+350	P18	ryucase		Ryu's treatment case
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -667,6 +689,7 @@
 360	23	lightpole		The light pole on Main Street
 360	P1	riotshields		Riot shields
 360	P2	policetape		The police tape around the convention hall
+360	P3	drainpipe		The drainpipe at the mansion
 410	1	caledonia	LOC-CALEDONIA	Caledonia
 410	2	rooftop1		State and Telegraph rooftop
 410	3	lpoland	LOC-LITTLE-POLAND	Little Poland
@@ -732,6 +755,8 @@
 410	P14	boxgym		The boxing gym
 410	P15	kainevent		Kain's event, the outer ring
 410	P16	secdepot		The security outfit's depot
+410	P17	ballmansion		The mansion where the ball is held
+410	P18	hsgym		The high-school gym of Kain's town hall
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -1075,6 +1100,17 @@
 710	P58	earlywin		The squad is confident too early
 710	P59	leahprobe		Leah's investigation of the assassination
 710	P60	benmoney		Ben follows the money
+710	P61	ballinvite		The chief invites Tess to the ball
+710	P62	dressreversal		Leah's revenge: Tess has to wear the dress
+710	P63	korededate		Korede goes to the ball as Tess's date
+710	P64	promnight		Prom night: the squad as proud parents
+710	P65	ahdiapromise		Ahdia's promise that they can always count on her
+710	P66	benevolent		Benevolent racism at the ball
+710	P67	korederad		Korede's slow radicalization
+710	P68	townhall		Kain's town hall
+710	P69	fakenews		Ben's evidence is turned into "Fake news!"
+710	P70	leahdetained		Webb and his men detain Leah
+710	P71	ryucover		Ryu covers for Ahdia to Ruth
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1124,6 +1160,12 @@
 720	P14	cadensaccess		Who has access to CADENS tech and resources
 720	P15	wetslipper		Ahdia's wet slipper
 720	P16	shiftswap		The chief's office swapped the police shift off the hall
+720	P17	tessfather		Who is contacting Tess: her father
+720	P18	tessleta		Tess and Leta are together, and her father doesn't know
+720	P19	cahoots		The Secretary of Defense and the chief are in it together
+720	P20	nonsenseline		The line Tess overhears that sounds like nonsense
+720	P21	houseguest		The talk of Bourn's house guest
+720	P22	ahdiaaway		Ahdia is not where the squad thinks she is
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
@@ -1246,6 +1288,7 @@
 740	98	kaiju		Kaiju films
 740	99	workcomedy		Workplace comedies on TV
 740	100	chickenlittle		Chicken Little
+740	P1	twizzlers		Twizzlers
 750	1	tucker		Carl Tucker Tonight
 750	2	gowhen		"They GO when nobody else will"
 750	3	galename		Nightingale is Ruth
@@ -1479,6 +1522,7 @@
 850	P7	scene: Scene: The squad watches Kain's rally from the roofs and is chased off them		Scene: The squad watches Kain's rally from the roofs and is chased off them
 850	P8	scene: Scene: Leah crosses the roofs with a tray of six coffees		Scene: Leah crosses the roofs with a tray of six coffees
 850	P9	scene: Scene: A night training run where nobody buys the case against Tess		Scene: A night training run where nobody buys the case against Tess
+850	P10	scene: Scene: Tess climbs the mansion in a ball dress to eavesdrop		Scene: Tess climbs the mansion in a ball dress to eavesdrop
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
 920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
 920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts
@@ -1796,3 +1840,21 @@
 920	P90	b_payday		Event: Ben reads the job board and gets the cheque from Kain's foundation
 920	P91	b_jacketwalk		Event: Ben walks home in the jacket and is spat at
 920	P92	b_cheque		Event: Ben shows the squad the jacket and the cheque; they are sure
+920	P93	b_confront		Event: Ruth confronts Tess; the reader learns the caller was her father
+920	P94	b_fathercalls		Event: Chief Whitford keeps contacting Tess, and she hides it from the squad
+920	P95	b_tesshome		Event: Tess goes home; Leta comes in
+920	P96	b_dinner		Event: Tess, Leta and Korede talk about the ball at dinner; Korede offers to go; Tess says yes to her father
+920	P97	b_promnight		Event: Tess and Korede are dressed at the penthouse and sent off
+920	P98	b_lateahdia		Event: Ahdia promises Leah she can always be counted on
+920	P99	b_ball		Event: The policeman's ball: the dance, Korede among the cops, Kain takes the empty chair
+920	P100	b_slipout		Event: Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony
+920	P101	b_eavesdrop		Event: Tess listens at the window and does not understand what she hears
+920	P102	b_ballhome		Event: Tess is back before the song ends; she and Korede ride the bus home
+920	P103	b_decides		Event: Tess tells the squad what she got; Ben decides to face Kain
+920	P104	b_townhall		Event: Ben confronts Kain at the town hall; "Fake news!"; he is walked out
+920	P105	b_kerb		Event: On the kerb Leah shows Ben that he is already a clip
+920	P106	b_webbshop		Event: Webb and his men take Leah from her shop
+920	P107	b_stationroom		Event: Webb's men keep Leah for hours and read her messages aloud
+920	P108	b_ryucovers		Event: Ryu tells Ruth that Ahdia is asleep
+920	P109	b_ringsout		Event: Leah calls Ahdia and the phone rings out on an empty bed
+920	P110	b_release		Event: They let Leah go; Victor is on the steps

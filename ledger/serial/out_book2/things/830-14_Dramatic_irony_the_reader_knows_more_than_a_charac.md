@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (12)
+## In the ratified shots (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,6 +18,13 @@ Beats and rulings, not finished pages.
 | 830-14.2.b00.650.010 | speech and shot 1 | Occurs | Ben's eyes pass over that part of the room and keep going |  |
 | 830-14.2.b00.650.011 | rewind 3 | Occurs | Nobody knows |  |
 | 830-14.2.b00.650.012 | rewind 7 | Occurs | She does not find it |  |
+| 830-14.2.b00.650.013 | move 12 1 | Occurs | Nobody remarks on it |  |
+| 830-14.2.b00.650.014 | move 13 5a | Occurs | The reader is not let in on who was calling |  |
+| 830-14.2.b00.650.015 | move 14 5a | Occurs | The reader still does not know who it is |  |
+| 830-14.2.b00.650.016 | Tess goes home and the dinner 4 | Occurs | Leta and Korede do not know Tess is Go Squad |  |
+| 830-14.2.b00.650.017 | the dress-up 3 | Occurs | the squad are the proud parents |  |
+| 830-14.2.b00.650.018 | move 15 5b | Occurs | Neither means anything to her |  |
+| 830-14.2.b00.650.019 | move 17 3b | Occurs | Ruth looks at the door, and lets her sleep |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
@@ -28,9 +35,3 @@ Beats and rulings, not finished pages.
 | 830-14.2.v00.650.003 | PROVISIONAL move 8 8 | Occurs | He says he saw nothing |  |
 | 830-14.2.v00.650.004 | PROVISIONAL move 9 7 | Occurs | Bourn does not reveal herself to them |  |
 | 830-14.2.v00.650.005 | PROVISIONAL move 11 5 | Occurs | He means it |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-14.2.p00.650.001 | PROPOSED move 12 1 | Occurs | Nobody remarks on it |  |

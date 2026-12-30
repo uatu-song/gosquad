@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,6 +10,19 @@ Beats and rulings, not finished pages.
 | 630-1.2.b02.650.002 | shot 2.5 | Occurs | arrives at a speed nobody runs | Sprint or running line, The Go Squad |
 | 630-1.2.b03.650.003 | shot 3.6 | Occurs | jumps back across | Leap or jump, Firas Bacchus |
 | 630-1.2.b03.650.004 | shot 3.8 | Occurs | She jumps | Leap or jump, Tess Whitford |
+| 630-1.2.b00.650.005 | move 12 4 | Occurs | a roof run with people chasing them | Sprint or running line, The Go Squad |
+| 630-1.2.b00.650.006 | move 12 5 | Occurs | a descent, each a different way | Drop, The Go Squad |
+| 630-1.2.b00.650.007 | move 13 2 | Occurs | over a fence | Vault, kind not named, Leah Turner |
+| 630-1.2.b00.650.008 | move 13 2 | Occurs | up a fire escape | Climb, Leah Turner |
+| 630-1.2.b00.650.009 | move 13 2 | Occurs | A roof run to the penthouse done one-handed | Sprint or running line, Leah Turner |
+| 630-1.2.b00.650.010 | move 13 2 | Occurs | A gap she would normally take running, taken standing | Leap or jump, Leah Turner |
+| 630-1.2.b00.650.011 | move 13 5 | Occurs | runs the line again, harder than anyone | Sprint or running line, Tess Whitford |
+| 630-1.2.b00.650.012 | move 13 5a | Occurs | takes the next gap | Leap or jump, Tess Whitford |
+| 630-1.2.b00.650.013 | Ruth confronts Tess 1 | Occurs | drops down off the parapet | Drop, Ruth Carter |
+| 630-1.2.b00.650.014 | move 15 5a | Occurs | Up the drainpipe in the gown | Climb, Tess Whitford |
+| 630-1.2.b00.650.015 | move 15 5a | Occurs | along a ledge | Balance, Tess Whitford |
+| 630-1.2.b00.650.016 | move 15 5a | Occurs | She hangs there | Hang, Tess Whitford |
+| 630-1.2.b00.650.017 | move 15 6a | Occurs | Down again | Climb, Tess Whitford |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (27)
 
@@ -42,15 +55,3 @@ Beats and rulings, not finished pages.
 | 630-1.2.v00.650.025 | PROVISIONAL move 10 1 | Occurs | on a line of her own along rooftops and rail tops | Sprint or running line, Tess Whitford |
 | 630-1.2.v00.650.026 | PROVISIONAL move 10 5 | Occurs | mid-stride along a parapet | Balance, Tess Whitford |
 | 630-1.2.v00.650.027 | PROVISIONAL move 11 6 | Occurs | strung out in a line | Sprint or running line, The Go Squad |
-
-## PROPOSED beats, not ratified, not in any total (7)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 630-1.2.p00.650.001 | PROPOSED move 12 4 | Occurs | a roof run with people chasing them | Sprint or running line, The Go Squad |
-| 630-1.2.p00.650.002 | PROPOSED move 12 5 | Occurs | a descent, each a different way | Drop, The Go Squad |
-| 630-1.2.p00.650.003 | PROPOSED move 13 2 | Occurs | over a fence | Vault, kind not named, Leah Turner |
-| 630-1.2.p00.650.004 | PROPOSED move 13 2 | Occurs | up a fire escape | Climb, Leah Turner |
-| 630-1.2.p00.650.005 | PROPOSED move 13 2 | Occurs | A roof run to the penthouse done one-handed | Sprint or running line, Leah Turner |
-| 630-1.2.p00.650.006 | PROPOSED move 13 2 | Occurs | A gap she would normally take running, taken standing | Leap or jump, Leah Turner |
-| 630-1.2.p00.650.007 | PROPOSED move 13 5 | Occurs | runs the line again, harder than anyone | Sprint or running line, Tess Whitford |

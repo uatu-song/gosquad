@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (11)
+## In the ratified shots (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,7 +16,11 @@ Beats and rulings, not finished pages.
 | 830-18.2.b00.650.008 | speech and shot 10 | Occurs | the hall breaks |  |
 | 830-18.2.b00.650.009 | rewind 9 | Occurs | she goes down among the legs |  |
 | 830-18.2.b00.650.010 | hall afterward 9 | Occurs | The counter on it is climbing |  |
-| 830-18.2.b00.650.011 | tearing 10 | Occurs | the haze isn't clearing any more |  |
+| 830-18.2.b00.650.011 | move 13 4 | Occurs | It was his room |  |
+| 830-18.2.b00.650.012 | Tess goes home and the dinner 3 | Occurs | I have something to tell you |  |
+| 830-18.2.b00.650.013 | move 15 7 | Occurs | Something that sounded like nonsense |  |
+| 830-18.2.b00.650.014 | move 17 6 | Occurs | He keeps up |  |
+| 830-18.2.b00.650.015 | tearing 10 | Occurs | the haze isn't clearing any more |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
@@ -24,9 +28,3 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 830-18.2.v00.650.001 | PROVISIONAL move 8 8 | Occurs | They do not let him leave |  |
 | 830-18.2.v00.650.002 | PROVISIONAL move 10 5 | Occurs | Ruth keeps walking |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-18.2.p00.650.001 | PROPOSED move 13 4 | Occurs | It was his room |  |

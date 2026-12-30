@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P87.2.p00.650.001 | PROPOSED move 14 1 | Occurs |  | Ben Bukowski, Ben's old army friend who dispatches guards |
+| 920-P87.2.b00.650.001 | move 14 1 | Occurs |  | Ben Bukowski, Ben's old army friend who dispatches guards |

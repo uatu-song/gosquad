@@ -2,8 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P80.2.p00.660.001 | PROPOSED move 13 1b | Told of |  | Leah Turner |
+| 920-P80.2.b00.660.001 | move 13 1b | Told of |  | Leah Turner |
+| 920-P80.2.b00.660.002 | move 16 3 | Told of |  | Ben Bukowski, Harding Kain, The crowd at Kain's town hall |

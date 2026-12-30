@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (9)
+## In the ratified shots (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,7 +14,17 @@ Beats and rulings, not finished pages.
 | 840-2.2.b00.850.006 | speech and shot 1 | Holds point of view | lines 1 to 10; third person omniscient (B-0326) |  |
 | 840-2.2.b00.850.007 | rewind 1 | Holds point of view | lines 1 to 9; third person omniscient (B-0326); told from outside her head |  |
 | 840-2.2.b00.850.008 | hall afterward 1 | Holds point of view | lines 1 to 9; third person omniscient (B-0326) |  |
-| 840-2.2.b00.850.009 | tearing 1 | Holds point of view | lines 1 to 10; outside any one person |  |
+| 840-2.2.b00.850.009 | move 12 1 | Holds point of view | lines 1 to 6; third person omniscient (B-0326) |  |
+| 840-2.2.b00.850.010 | move 13 0 | Holds point of view | lines 0 to 6; third person omniscient (B-0326) |  |
+| 840-2.2.b00.850.011 | move 14 1 | Holds point of view | lines 1 to 6; third person omniscient (B-0326) |  |
+| 840-2.2.b00.850.012 | Ruth confronts Tess 1 | Holds point of view | lines 1 to 6; third person omniscient (B-0326) |  |
+| 840-2.2.b00.850.013 | Tess goes home and the dinner 1 | Holds point of view | lines 1 to 8; third person omniscient (B-0326) |  |
+| 840-2.2.b00.850.014 | the dress-up 1 | Holds point of view | lines 1 to 4; third person omniscient (B-0326) |  |
+| 840-2.2.b00.850.015 | late night, Leah and Ahdia 1 | Holds point of view | lines 1 to 2; third person omniscient (B-0326) |  |
+| 840-2.2.b00.850.016 | move 15 1 | Holds point of view | lines 1 to 7; third person omniscient (B-0326) |  |
+| 840-2.2.b00.850.017 | move 16 1 | Holds point of view | lines 1 to 7; third person omniscient (B-0326) |  |
+| 840-2.2.b00.850.018 | move 17 1 | Holds point of view | lines 1 to 6; third person omniscient (B-0326) |  |
+| 840-2.2.b00.850.019 | tearing 1 | Holds point of view | lines 1 to 10; outside any one person |  |
 
 ## Rulings (2)
 

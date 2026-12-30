@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (9)
+## In the ratified shots (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,6 +15,9 @@ Beats and rulings, not finished pages.
 | 810-1.2.b00.800.007 | backstage scene 6 | Theme | will say his name anyway | Geneva Windrow |
 | 810-1.2.b00.800.008 | speech and shot 4 | Theme | somebody answers it, then more | The convention crowd |
 | 810-1.2.b00.800.009 | speech and shot 7 | Theme | what she will do anyway | Geneva Windrow |
+| 810-1.2.b00.800.010 | move 13 6 | Theme | still marching with half the crowd | Leta Owolowo |
+| 810-1.2.b00.800.011 | Tess goes home and the dinner 4 | Theme | organizing | Leta Owolowo |
+| 810-1.2.b00.800.012 | move 16 2 | Theme | goes as himself | Ben Bukowski |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
@@ -22,9 +25,3 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 810-1.2.v00.800.001 | PROVISIONAL move 9 5 | Theme | jumps with no button | Ruth Carter |
 | 810-1.2.v00.800.002 | PROVISIONAL move 9 6b | Theme | nobody has powers and nobody misses | The Go Squad |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 810-1.2.p00.800.001 | PROPOSED move 13 6 | Theme | still marching with half the crowd | Leta Owolowo |

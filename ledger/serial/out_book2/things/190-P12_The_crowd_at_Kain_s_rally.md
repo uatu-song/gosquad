@@ -2,9 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (2)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 190-P12.2.p00.600.001 | PROPOSED move 12 3 | Acts | go with him faster than they should |  |
-| 190-P12.2.p00.800.001 | PROPOSED move 12 3 | Theme | terrorists, emergency powers | Harding Kain, Fear sold as safety |
+| 190-P12.2.b00.600.001 | move 12 3 | Acts | go with him faster than they should |  |
+| 190-P12.2.b00.800.001 | move 12 3 | Theme | terrorists, emergency powers | Harding Kain, Fear sold as safety |

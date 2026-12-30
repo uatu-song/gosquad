@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (11)
+## In the ratified shots (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,7 +16,13 @@ Beats and rulings, not finished pages.
 | 830-13.2.b00.650.008 | speech and shot 4 | Occurs | The chant from the march |  |
 | 830-13.2.b00.650.009 | hall afterward 8 | Occurs | his fingers never start drumming |  |
 | 830-13.2.b00.650.010 | hall afterward 9 | Occurs | The counter on it is climbing |  |
-| 830-13.2.b00.650.011 | tearing 10 | Occurs | Back to the same window |  |
+| 830-13.2.b00.650.011 | move 14 5 | Occurs | Leah does not say I told you so |  |
+| 830-13.2.b00.650.012 | Ruth confronts Tess 6 | Occurs | the reversal of Book 1 |  |
+| 830-13.2.b00.650.013 | the dress-up 1 | Occurs | the way Tess once narrated her |  |
+| 830-13.2.b00.650.014 | move 17 1 | Occurs | a woman holds a phone out to him |  |
+| 830-13.2.b00.650.015 | move 17 2 | Occurs | all those names she took |  |
+| 830-13.2.b00.650.016 | move 17 4 | Occurs | who promised |  |
+| 830-13.2.b00.650.017 | tearing 10 | Occurs | Back to the same window |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 
@@ -29,9 +35,3 @@ Beats and rulings, not finished pages.
 | 830-13.2.v00.650.005 | PROVISIONAL move 9 6d | Occurs | the whiteboard nobody could read |  |
 | 830-13.2.v00.650.006 | PROVISIONAL move 10 1 | Occurs | the one she shucked off on the roof |  |
 | 830-13.2.v00.650.007 | PROVISIONAL move 10 2 | Occurs | All three are named at Book 1 15:315 |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-13.2.p00.650.001 | PROPOSED move 14 5 | Occurs | Leah does not say I told you so |  |

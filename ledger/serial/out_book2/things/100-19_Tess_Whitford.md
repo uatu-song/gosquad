@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (42)
+## In the ratified shots (136)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -48,8 +48,102 @@ Beats and rulings, not finished pages.
 | 100-19.2.b03.610.009 | debate 7 | Used | the corner of it | Ahdia's couch |
 | 100-19.2.b03.400.003 | debate 9 | Speaks | "Who are you explaining this to? We were all there." |  |
 | 100-19.2.b03.860.003 | debate 9 | Makes a joke | Who are you explaining this to | Deadpan and dry wit |
+| 100-19.2.b00.240.002 | move 12 3 | Mind | flat |  |
+| 100-19.2.b00.400.004 | move 12 3 | Speaks | "What did we do last night?" |  |
+| 100-19.2.b00.400.005 | move 13 0 | Speaks | the plan, heard while it is being carried out | Leah Turner |
+| 100-19.2.b00.500.005 | move 13 0 | Relationship | they plan it together | Leah Turner |
+| 100-19.2.b00.600.004 | move 13 0 | Acts | come up with a plan (Joe: maybe) | Leah Turner |
+| 100-19.2.b00.300.004 | move 13 5 | Uses ability | runs the line harder than anyone | Parkour and freerunning |
+| 100-19.2.b00.320.002 | move 13 5 | Parkour move | runs the line again, harder than anyone | Sprint or running line |
+| 100-19.2.b00.500.006 | move 13 5 | Relationship | it is her father they are happy about | Chief John Whitford |
+| 100-19.2.b00.600.005 | move 13 5 | Acts | does not celebrate, finishes the coffee, crushes the cup, runs the line again |  |
+| 100-19.2.b00.300.005 | move 13 5a | Uses ability | takes the next gap | Parkour and freerunning |
+| 100-19.2.b00.320.003 | move 13 5a | Parkour move | takes the next gap | Leap or jump |
+| 100-19.2.b00.500.007 | move 13 5a | Relationship | Ruth catches it | Ruth Carter |
+| 100-19.2.b00.600.006 | move 13 5a | Acts | kills the call and hides the screen from everyone, then takes the next gap |  |
+| 100-19.2.b00.800.009 | move 13 5a | Theme | hides the screen from everyone | Secrets and their cost |
+| 100-19.2.b00.500.008 | move 14 5a | Relationship | Ruth says nothing yet | Ruth Carter |
+| 100-19.2.b00.600.007 | move 14 5a | Acts | reads a text and turns the phone face down before anyone else can see |  |
+| 100-19.2.b00.800.010 | move 14 5a | Theme | turns it face down | Secrets and their cost |
+| 100-19.2.b00.500.009 | move 14 6 | Relationship | her father pulled the police off | Chief John Whitford |
+| 100-19.2.b00.600.008 | move 14 6 | Acts | picks the jacket up, reads the back, folds it and puts it down neatly |  |
+| 100-19.2.b00.800.011 | move 14 6 | Theme | says nothing about it | Secrets and their cost |
+| 100-19.2.b00.500.010 | Ruth confronts Tess 1 | Relationship | the confrontation | Ruth Carter |
+| 100-19.2.b00.600.009 | Ruth confronts Tess 1 | Acts | last off the deck, phone back in her hand |  |
+| 100-19.2.b00.500.011 | Ruth confronts Tess 2 | Relationship |  | Ruth Carter |
+| 100-19.2.b00.600.010 | Ruth confronts Tess 2 | Acts | does not hand the phone over |  |
+| 100-19.2.b00.240.003 | Ruth confronts Tess 3 | Mind | cornered |  |
+| 100-19.2.b00.400.006 | Ruth confronts Tess 3 | Speaks | her father reached out |  |
+| 100-19.2.b00.500.012 | Ruth confronts Tess 3 | Relationship | he reached out | Chief John Whitford |
+| 100-19.2.b00.800.012 | Ruth confronts Tess 3 | Theme | she says it | Secrets and their cost |
+| 100-19.2.b00.500.013 | Ruth confronts Tess 4 | Relationship |  | Ruth Carter |
+| 100-19.2.b00.240.004 | Ruth confronts Tess 5 | Mind | embarrassed |  |
+| 100-19.2.b00.400.007 | Ruth confronts Tess 5 | Speaks | "Don't." |  |
+| 100-19.2.b00.500.014 | Ruth confronts Tess 5 | Relationship | he would love a dance | Chief John Whitford |
+| 100-19.2.b00.600.011 | Ruth confronts Tess 5 | Acts | plays the voicemail |  |
+| 100-19.2.b00.860.004 | Ruth confronts Tess 5 | Makes a joke | Don't | Awkwardness |
+| 100-19.2.b00.200.002 | Ruth confronts Tess 6 | Fact | has agreed to nothing |  |
+| 100-19.2.b00.500.015 | Ruth confronts Tess 6 | Relationship | turned back on her | Leah Turner |
+| 100-19.2.b00.240.005 | Tess goes home and the dinner 1 | Mind | lost in her thoughts |  |
+| 100-19.2.b00.600.012 | Tess goes home and the dinner 1 | Acts | comes in and collapses on the couch, maybe starts and abandons a post |  |
+| 100-19.2.b00.500.016 | Tess goes home and the dinner 2 | Relationship | intimate | Leta Owolowo |
+| 100-19.2.b00.600.013 | Tess goes home and the dinner 2 | Acts | shares an intimate moment with her, what it is is not set |  |
+| 100-19.2.b00.400.008 | Tess goes home and the dinner 3 | Speaks | "I have something to tell you." |  |
+| 100-19.2.b00.500.017 | Tess goes home and the dinner 3 | Relationship | she tells her | Leta Owolowo |
+| 100-19.2.b00.600.014 | Tess goes home and the dinner 4 | Acts | talk about the ball at dinner | Korede Owolowo |
+| 100-19.2.b00.800.013 | Tess goes home and the dinner 4 | Theme | they think it is the chief's daughter doing the movement a favour | Secrets and their cost |
+| 100-19.2.b00.240.006 | Tess goes home and the dinner 5 | Mind | reluctant |  |
+| 100-19.2.b00.400.009 | Tess goes home and the dinner 5 | Speaks | "No... I don't want... my dad doesn't know about..." |  |
+| 100-19.2.b00.500.018 | Tess goes home and the dinner 5 | Relationship | a couple | Leta Owolowo |
+| 100-19.2.b00.500.019 | Tess goes home and the dinner 5 | Relationship | hidden from him | Chief John Whitford |
+| 100-19.2.b00.600.015 | Tess goes home and the dinner 5 | Acts | points to herself and Leta |  |
+| 100-19.2.b00.800.014 | Tess goes home and the dinner 5 | Theme | her father doesn't know | Secrets and their cost |
+| 100-19.2.b00.860.005 | Tess goes home and the dinner 5 | Makes a joke | my dad doesn't know about | Awkwardness |
+| 100-19.2.b00.200.003 | Tess goes home and the dinner 6 | Fact | moonlights as a stripper |  |
+| 100-19.2.b00.500.020 | Tess goes home and the dinner 6 | Relationship |  | Leta Owolowo |
+| 100-19.2.b00.500.021 | Tess goes home and the dinner 7 | Relationship | he will be her date | Korede Owolowo |
+| 100-19.2.b00.400.010 | Tess goes home and the dinner 8 | Speaks | drafts out loud |  |
+| 100-19.2.b00.500.022 | Tess goes home and the dinner 8 | Relationship | ignored for days, now a yes | Chief John Whitford |
+| 100-19.2.b00.600.016 | Tess goes home and the dinner 8 | Acts | drafts the text out loud, pacing, and sends three words about whether there is food |  |
+| 100-19.2.b00.800.015 | Tess goes home and the dinner 8 | Theme | a yes that must not look like anything | Secrets and their cost |
+| 100-19.2.b00.500.023 | the dress-up 1 | Relationship | revenge | Leah Turner |
+| 100-19.2.b00.600.017 | the dress-up 1 | Acts | comes out in dress after dress |  |
+| 100-19.2.b00.220.004 | the dress-up 3 | Wears | the dress Leah picked |  |
+| 100-19.2.b00.400.011 | the dress-up 3 | Speaks | "If you post that." |  |
+| 100-19.2.b00.860.006 | the dress-up 3 | Makes a joke | If you post that | Deadpan and dry wit |
+| 100-19.2.b00.600.018 | the dress-up 4 | Acts | go | Korede Owolowo |
+| 100-19.2.b00.220.005 | move 15 1 | Wears | a dress |  |
+| 100-19.2.b00.500.024 | move 15 1 | Relationship | delighted to see her | Chief John Whitford |
+| 100-19.2.b00.600.019 | move 15 1 | Acts | arrive together | Korede Owolowo |
+| 100-19.2.b00.500.025 | move 15 2 | Relationship | father and daughter | Chief John Whitford |
+| 100-19.2.b00.600.020 | move 15 2 | Acts | dance | Chief John Whitford |
+| 100-19.2.b00.600.021 | move 15 2 | Acts | fences, reads the head table each time they come round |  |
+| 100-19.2.b00.620.001 | move 15 2 | Knows | the Secretary of Defense is an old friend of her father's |  |
+| 100-19.2.b00.800.016 | move 15 2 | Theme | fencing while she reads the table | Secrets and their cost |
+| 100-19.2.b00.600.022 | move 15 5 | Acts | sends Korede for drinks and slips out alone |  |
+| 100-19.2.b00.800.017 | move 15 5 | Theme | alone | Secrets and their cost |
+| 100-19.2.b00.220.006 | move 15 5a | Wears | the gown, hem in her teeth |  |
+| 100-19.2.b00.300.006 | move 15 5a | Uses ability | up the drainpipe in the gown, along a ledge, to a balcony rail | Parkour and freerunning |
+| 100-19.2.b00.320.004 | move 15 5a | Parkour move | Up the drainpipe in the gown | Climb |
+| 100-19.2.b00.320.005 | move 15 5a | Parkour move | along a ledge | Balance |
+| 100-19.2.b00.320.006 | move 15 5a | Parkour move | She hangs there | Hang |
+| 100-19.2.b00.600.023 | move 15 5a | Acts | hangs there and listens |  |
+| 100-19.2.b00.240.007 | move 15 5b | Mind | neither means anything to her |  |
+| 100-19.2.b00.600.024 | move 15 5b | Acts | listens |  |
+| 100-19.2.b00.500.026 | move 15 6 | Relationship | she sees it | Chief John Whitford |
+| 100-19.2.b00.620.002 | move 15 6 | Knows | her father and the Secretary are in something together |  |
+| 100-19.2.b00.300.007 | move 15 6a | Uses ability | down again | Parkour and freerunning |
+| 100-19.2.b00.320.007 | move 15 6a | Parkour move | Down again | Climb |
+| 100-19.2.b00.600.025 | move 15 6a | Acts | climbs down, shoes on, a leaf out of her hair, back beside Korede before the song ends |  |
+| 100-19.2.b00.800.018 | move 15 6a | Theme | back before the song ends | Secrets and their cost |
+| 100-19.2.b00.400.012 | move 15 7 | Speaks | "I don't know. Something that sounded like nonsense." |  |
+| 100-19.2.b00.500.027 | move 15 7 | Relationship |  | Korede Owolowo |
+| 100-19.2.b00.500.028 | move 15 7 | Relationship | a kiss on the forehead | Chief John Whitford |
+| 100-19.2.b00.600.026 | move 15 7 | Acts | ride home together | Korede Owolowo |
+| 100-19.2.b00.400.013 | move 16 1 | Speaks | three men behind a door and a line that sounded like nonsense |  |
+| 100-19.2.b00.400.014 | move 16 1 | Speaks | "He'll eat you." |  |
 
-## Rulings (35)
+## Rulings (49)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -61,16 +155,16 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.006 | B-0122 | Ruled | Tess's storyline and Korede's are tied through the policeman's ball; information about government corruption is uncovered through that undercover operation. | Korede Owolowo, The policeman's ball |
 | 100-19.2.r01.900.007 | B-0148 | Ruled | Tess is the one who pulls Korede out of the pile (and it does not much matter who). | Korede Owolowo, The kettle and the pile |
 | 100-19.2.r00.900.008 | B-0151, changed in part by B-0163 | Ruled | Placeholders accepted: move 6 Geneva shot; 9-10 Bourn comes to Ruth; 11 suspicion on Tess (and Jericho's seeming help); 3, 14, 16 Ben follows the money; 13-16 the investigations merge; 12, 15, 17 Ahdia appears to go quiet; 23 and 30 Tess gets what she came for, then pays. | Ruth Carter, Ahdia Bacchus, Ben Bukowski, Dr. Jericho, Director Harriet Bourn, Geneva Windrow, Suspicion falls on Tess, Ben follows the money |
-| 100-19.2.r00.900.009 | B-0161 | Ruled | At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots. | Chief John Whitford, The Secretary of Defense, The policeman's ball |
-| 100-19.2.r00.900.010 | B-0166 | Ruled | At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone. | Ben Bukowski, Leah Turner, Isaiah Bennett, The policeman's ball, The mini sun |
+| 100-19.2.r00.900.009 | B-0161 | Ruled | At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots. | Chief John Whitford, The Secretary of Defense, The policeman's ball, The Secretary of Defense and the chief are in it together |
+| 100-19.2.r00.900.010 | B-0166 | Ruled | At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone. | Ben Bukowski, Leah Turner, Isaiah Bennett, The policeman's ball, The mini sun, The line Tess overhears that sounds like nonsense |
 | 100-19.2.r00.900.011 | B-0194 | Ruled | Korede's last scene in Book 2 comes after he serves as Tess's date to the policeman's ball. | Korede Owolowo, The policeman's ball |
-| 100-19.2.r00.900.012 | B-0199 | Ruled | Ben's arc: follows the money; at move 16 his evidence lands and Kain turns it into 'conspiracy theory', discrediting him; at the merge (27 to 29) Tess's overheard line clicks for him. That is all that is needed from him, plus any fight scenes where it makes sense to include him. | Ben Bukowski, Harding Kain, Ben follows the money |
+| 100-19.2.r00.900.012 | B-0199, changed in part by B-0400 | Ruled | Ben's arc: follows the money; at move 16 his evidence lands and Kain turns it into 'conspiracy theory', discrediting him; at the merge (27 to 29) Tess's overheard line clicks for him. That is all that is needed from him, plus any fight scenes where it makes sense to include him. | Ben Bukowski, Harding Kain, Ben follows the money, The line Tess overhears that sounds like nonsense, Ben's evidence is turned into "Fake news!" |
 | 100-19.2.r00.900.013 | B-0203 | Ruled | Move 19: Chief Whitford misses his daughter; she wants nothing to do with him. He calls or visits to invite her to the policeman's ball and she dismisses or ignores him, thinking that affects him. It doesn't. Refines B-0202. | Chief John Whitford, The policeman's ball |
-| 100-19.2.r00.900.014 | B-0204, changed in part by B-0382 | Ruled | Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious. | Korede Owolowo, Leta Owolowo, The policeman's ball |
+| 100-19.2.r00.900.014 | B-0204, changed in part by B-0382 | Ruled | Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious. | Korede Owolowo, Leta Owolowo, The policeman's ball, The chief invites Tess to the ball |
 | 100-19.2.r00.900.015 | B-0215 | Ruled | Impulsiveness is not Tess's defining characteristic. Some of the impulsive, costly moves in Book 2 belong to Ruth. | Ruth Carter |
 | 100-19.2.r00.900.016 | B-0222 | Ruled | The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163. | Harding Kain, Chief John Whitford, The Secretary of Defense, The policeman's ball |
 | 100-19.2.r03.900.017 | B-0235 | Ruled | Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | Firas Bacchus, Korede Owolowo, Firas's line on fear |
-| 100-19.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding |
+| 100-19.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Webb and his men detain Leah |
 | 100-19.2.r03.900.019 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, The Go Squad, Ahdia's penthouse, The MCC, The squad's battle suits, Ahdia's room, The squad's debate after the march |
 | 100-19.2.r03.900.020 | B-0297, changed in part by B-0303 | Ruled | In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?' | Ben Bukowski, Harding Kain, Ahdia Bacchus, The black hole and what escapes it, THE POLICE, everything, The squad's debate after the march, The Book 1 recap joke |
 | 100-19.2.r03.900.021 | B-0301 | Ruled | The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum. | Ruth Carter, Isaiah Bennett, The squad's debate after the march |
@@ -84,10 +178,24 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.029 | B-0378, changed in part by B-0379, holding idea | Ruled | Offered as a maybe: Leah and Tess come up with a plan, after which Leah asks her employer to transfer her to a coffee shop near the convention center (or something like it). This is the impetus for her investigating. Context: Joe asked what the impetus was for Leah doing this at all; the proposed beats had given her none. | Leah Turner, The convention center, The convention and Geneva's speech, Leah's investigation of the assassination |
 | 100-19.2.r00.900.030 | B-0379 | Ruled | The reader does not see Leah asking her employer for the transfer. The plan with Tess and the transfer are handled as a bit of montage, like in Ocean's Eleven. | Leah Turner |
 | 100-19.2.r00.900.031 | B-0380 | Ruled | Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it. The team does not buy it and does not treat Tess differently. | Director Harriet Bourn, The shooter, no face shown, Suspicion falls on Tess |
-| 100-19.2.r00.900.032 | B-0382 | Ruled | The scene where Tess is convinced to go to the ball: Tess goes home, Leta joins her eventually, and it can be conflated with Korede coming over for dinner; the three of them discuss it there. (Context: the ball is at move 15, while this discussion was recorded at move 20 and the invitation at 19; where the invitation now goes is not set.) | Leta Owolowo, Korede Owolowo, The policeman's ball |
-| 100-19.2.r00.900.033 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.034 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.035 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r00.900.032 | B-0382 | Ruled | The scene where Tess is convinced to go to the ball: Tess goes home, Leta joins her eventually, and it can be conflated with Korede coming over for dinner; the three of them discuss it there. (Context: the ball is at move 15, while this discussion was recorded at move 20 and the invitation at 19; where the invitation now goes is not set.) | Leta Owolowo, Korede Owolowo, The policeman's ball, The chief invites Tess to the ball |
+| 100-19.2.r00.900.033 | B-0383, changed in part by B-0384, holding idea | Ruled | Offered as a maybe, to use the ball thread more: Tess is hiding something and suspicions grow. Ruth eventually confronts her. Tess confesses that her father reached out to her. Ruth asks "What did he want?" and then comes an embarrassing reveal. (What the reveal is and where the confrontation sits are not said.) | Ruth Carter, The policeman's ball, Who is contacting Tess: her father |
+| 100-19.2.r00.900.034 | B-0384, changed in part by B-0385 | Ruled | When Tess's phone rings she does the fishy behaviour, but the reader is not let in on who was calling. She just hides it from everyone, and Ruth catches it. (So the reader learns it was her father only when Ruth confronts her.) | Ruth Carter, Who is contacting Tess: her father |
+| 100-19.2.r00.900.035 | B-0385 | Ruled | On the roof deck (move 14) the thing Tess hides is a text, not a call. | Who is contacting Tess: her father |
+| 100-19.2.r00.900.036 | B-0386, changed in part by B-0393 | Ruled | Tess having to go to the ball in a dress can be a reversal of Book 1, where Leah wore a dress to infiltrate and hated it. Leah gets her "revenge". Attached to the end of the Ruth and Tess confrontation ("Ruth works hard at her face. Tess: Don't."). | Leah Turner, Ruth Carter, The policeman's ball, Leah's revenge: Tess has to wear the dress, The dress Tess wears to the ball |
+| 100-19.2.r00.900.037 | B-0387 | Ruled | As in Book 1, where the perspective is Tess's the telling can take a different tone, like a livestreamer. Said about the ball thread (the confrontation, the dinner, the ball); which scenes exactly is not set. | The policeman's ball |
+| 100-19.2.r00.900.038 | B-0390 | Ruled | How Korede ends up as her date: Tess balks, "No... I don't want... my dad doesn't know about..." and points to herself and Leta. Korede blurts "I'll go." (So Tess and Leta are together, and Chief Whitford does not know.) | Korede Owolowo, Leta Owolowo, Chief John Whitford, Tess and Leta are together, and her father doesn't know, Korede goes to the ball as Tess's date |
+| 100-19.2.r00.900.039 | B-0391, changed in part by B-0392 | Ruled | At the dinner Leta laughs and says: "The man has more of a problem with me than his daughter moonlighting as a stripper. Men." (Follows Tess's line that her father doesn't know about her and Leta.) | Leta Owolowo, Tess and Leta are together, and her father doesn't know |
+| 100-19.2.r00.900.040 | B-0392 | Ruled | Order: Tess's line (her dad doesn't know about her and Leta), then Leta's laugh and line about the chief, then Korede blurts I'll go. (Joe's answer to being told to say so if he wanted Leta's line between the other two.) | Leta Owolowo, Korede Owolowo, Tess and Leta are together, and her father doesn't know, Korede goes to the ball as Tess's date |
+| 100-19.2.r00.900.041 | B-0393, changed in part by B-0394 | Ruled | Sequence: Tess's suspicious behaviour; the reveal, to Ruth and Leah; the dinner (with Leta and Korede); then the dress-up scene with Leah; then the ball. So Leah is present at the reveal, and her dress revenge is its own scene after the dinner. | Leah Turner, Ruth Carter, Korede Owolowo, Leta Owolowo, The policeman's ball, Leah's revenge: Tess has to wear the dress |
+| 100-19.2.r00.900.042 | B-0394, changed in part by B-0395 | Ruled | Leah does say her line (I'm picking the dress) at the reveal; it does not commit Tess. Cut to Tess going home: collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home and they have a touching intimate moment. Tess: "I have something to tell you." Cut to dinner, Korede is there, and they talk about the ball: Tess's reluctance, Korede's offer. Cut to the dress-up scene at the penthouse, Tess and Korede both dressed, Korede in a tux that Victor lends him. | Korede Owolowo, Victor Hernandez, Leah Turner, Leta Owolowo, Ahdia's penthouse, The policeman's ball, Leah's revenge: Tess has to wear the dress, Victor's tux, lent to Korede |
+| 100-19.2.r00.900.043 | B-0395 | Ruled | The dress-up scene at the penthouse is treated like a prom scene with proud parents (the squad seeing Tess and Korede off). | Korede Owolowo, The Go Squad, Ahdia's penthouse, Prom night: the squad as proud parents |
+| 100-19.2.r00.900.044 | B-0396 | Ruled | Maintained: Leta and Korede do not know the Go Squad identities (Tess's included). Leta's motivation for the ball is to get intel that could be useful for the protest organizing. | Leta Owolowo, Korede Owolowo, The Go Squad, The policeman's ball |
+| 100-19.2.r00.900.045 | B-0397 | Ruled | Tess should still go up a drainpipe in the dress, but at the mansion where the ball is being held, so that she can get into position to eavesdrop. (So the ball is at a mansion, not a hotel; whose is not said. Said in the reader thread, quoting that reader on the cut drainpipe; relayed by the coordinator.) | Kain's mansion, The policeman's ball, The mansion where the ball is held, The drainpipe at the mansion, The dress Tess wears to the ball |
+| 100-19.2.r00.900.046 | B-0404 | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | Ruth Carter, Ahdia Bacchus, Leah Turner, The policeman's ball |
+| 100-19.2.r00.900.047 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.048 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.049 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (26)
 
@@ -119,20 +227,3 @@ Beats and rulings, not finished pages.
 | 100-19.2.v00.500.003 | PROVISIONAL move 11 4 | Relationship | Ruth trusts her | Ruth Carter |
 | 100-19.2.v00.620.001 | PROVISIONAL move 11 4 | Knows | has heard all of it |  |
 | 100-19.2.v00.500.004 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | The Go Squad |
-
-## PROPOSED beats, not ratified, not in any total (12)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-19.2.p00.240.001 | PROPOSED move 12 3 | Mind | flat |  |
-| 100-19.2.p00.400.001 | PROPOSED move 12 3 | Speaks | "What did we do last night?" |  |
-| 100-19.2.p00.400.002 | PROPOSED move 13 0 | Speaks | the plan, heard while it is being carried out | Leah Turner |
-| 100-19.2.p00.500.001 | PROPOSED move 13 0 | Relationship | they plan it together | Leah Turner |
-| 100-19.2.p00.600.001 | PROPOSED move 13 0 | Acts | come up with a plan (Joe: maybe) | Leah Turner |
-| 100-19.2.p00.300.001 | PROPOSED move 13 5 | Uses ability | runs the line harder than anyone | Parkour and freerunning |
-| 100-19.2.p00.320.001 | PROPOSED move 13 5 | Parkour move | runs the line again, harder than anyone | Sprint or running line |
-| 100-19.2.p00.500.002 | PROPOSED move 13 5 | Relationship | it is her father they are happy about | Chief John Whitford |
-| 100-19.2.p00.600.002 | PROPOSED move 13 5 | Acts | does not celebrate, finishes the coffee, crushes the cup, runs the line again |  |
-| 100-19.2.p00.500.003 | PROPOSED move 14 6 | Relationship | her father pulled the police off | Chief John Whitford |
-| 100-19.2.p00.600.003 | PROPOSED move 14 6 | Acts | picks the jacket up, reads the back, folds it and puts it down neatly |  |
-| 100-19.2.p00.800.001 | PROPOSED move 14 6 | Theme | says nothing about it | Secrets and their cost |

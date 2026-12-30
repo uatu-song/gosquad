@@ -2,26 +2,66 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (41)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-32.2.b03.500.001 | debate 9 | Relationship | in bed with him | Harding Kain |
 | 100-32.2.b03.610.001 | debate 9 | Used | the police chief |  |
+| 100-32.2.b00.500.002 | move 12 3 | Relationship | first name | Harding Kain |
+| 100-32.2.b00.610.002 | move 12 3 | Used | the chief he asks |  |
+| 100-32.2.b00.610.003 | move 13 1b | Used | the chief's office gave the order |  |
+| 100-32.2.b00.500.003 | move 13 4 | Relationship | first names | Harding Kain |
+| 100-32.2.b00.610.004 | move 13 4 | Used |  |  |
+| 100-32.2.b00.800.001 | move 13 4 | Theme | it was his room | Institutions fail the people they serve |
+| 100-32.2.b00.500.004 | move 13 5 | Relationship | it is her father they are happy about | Tess Whitford |
+| 100-32.2.b00.500.005 | move 14 6 | Relationship | her father pulled the police off | Tess Whitford |
+| 100-32.2.b00.500.006 | Ruth confronts Tess 3 | Relationship | he reached out | Tess Whitford |
+| 100-32.2.b00.610.005 | Ruth confronts Tess 3 | Used | the caller |  |
+| 100-32.2.b00.610.006 | Ruth confronts Tess 4 | Used |  |  |
+| 100-32.2.b00.240.001 | Ruth confronts Tess 5 | Mind | warm and easy |  |
+| 100-32.2.b00.400.001 | Ruth confronts Tess 5 | Speaks | on the voicemail, invites his daughter to the ball, a seat at his table, a dance |  |
+| 100-32.2.b00.500.007 | Ruth confronts Tess 5 | Relationship | he would love a dance | Tess Whitford |
+| 100-32.2.b00.610.007 | Tess goes home and the dinner 4 | Used | the chief |  |
+| 100-32.2.b00.500.008 | Tess goes home and the dinner 5 | Relationship | hidden from him | Tess Whitford |
+| 100-32.2.b00.610.008 | Tess goes home and the dinner 5 | Used | does not know |  |
+| 100-32.2.b00.610.009 | Tess goes home and the dinner 6 | Used | the man |  |
+| 100-32.2.b00.500.009 | Tess goes home and the dinner 8 | Relationship | ignored for days, now a yes | Tess Whitford |
+| 100-32.2.b00.240.002 | move 15 1 | Mind | delighted |  |
+| 100-32.2.b00.500.010 | move 15 1 | Relationship | delighted to see her | Tess Whitford |
+| 100-32.2.b00.600.001 | move 15 1 | Acts | comes straight over, arms out |  |
+| 100-32.2.b00.400.002 | move 15 2 | Speaks | asks about her life like a man who has missed her |  |
+| 100-32.2.b00.400.003 | move 15 2 | Speaks | names the Secretary of Defense, an old friend |  |
+| 100-32.2.b00.500.011 | move 15 2 | Relationship | father and daughter | Tess Whitford |
+| 100-32.2.b00.600.002 | move 15 2 | Acts | dance | Tess Whitford |
+| 100-32.2.b00.500.012 | move 15 4 | Relationship | beside him | Harding Kain |
+| 100-32.2.b00.610.010 | move 15 4 | Used | beside him | The Secretary of Defense |
+| 100-32.2.b00.600.003 | move 15 5 | Acts | leave the head table and go upstairs, a door closes | Harding Kain, The Secretary of Defense |
+| 100-32.2.b00.400.004 | move 15 5b | Speaks | pieces of talk | Harding Kain, The Secretary of Defense |
+| 100-32.2.b00.500.013 | move 15 6 | Relationship | known each other a long time | The Secretary of Defense |
+| 100-32.2.b00.500.014 | move 15 6 | Relationship |  | Harding Kain |
+| 100-32.2.b00.500.015 | move 15 6 | Relationship | she sees it | Tess Whitford |
+| 100-32.2.b00.600.004 | move 15 6 | Acts | finish each other's sentences, a hand on a shoulder | The Secretary of Defense |
+| 100-32.2.b00.800.002 | move 15 6 | Theme | in it together | Impunity of the powerful |
+| 100-32.2.b00.400.005 | move 15 7 | Speaks | come to dinner |  |
+| 100-32.2.b00.500.016 | move 15 7 | Relationship | a kiss on the forehead | Tess Whitford |
+| 100-32.2.b00.600.005 | move 15 7 | Acts | walks her to the door, kisses her forehead |  |
+| 100-32.2.b00.610.011 | move 16 3 | Used | the chief's office |  |
 
-## Rulings (9)
+## Rulings (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-32.2.r00.900.001 | B-0121 | Ruled | Tess's Book 2 storyline sets up the emotional loss of Leta's murder (Book 3), so her arc and Leta's are tied. It also fleshes out Police Chief Whitford. | Tess Whitford, Leta Owolowo, THE POLICE, everything |
-| 100-32.2.r00.900.002 | B-0161 | Ruled | At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots. | Tess Whitford, The Secretary of Defense, The policeman's ball |
-| 100-32.2.r00.900.003 | B-0162 | Ruled | The Secretary of Defense and Chief Whitford being in cahoots is part of the conspiracy the squad's separate investigations coalesce into. | The Go Squad, The Secretary of Defense |
+| 100-32.2.r00.900.002 | B-0161 | Ruled | At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots. | Tess Whitford, The Secretary of Defense, The policeman's ball, The Secretary of Defense and the chief are in it together |
+| 100-32.2.r00.900.003 | B-0162 | Ruled | The Secretary of Defense and Chief Whitford being in cahoots is part of the conspiracy the squad's separate investigations coalesce into. | The Go Squad, The Secretary of Defense, The Secretary of Defense and the chief are in it together |
 | 100-32.2.r00.900.004 | B-0203 | Ruled | Move 19: Chief Whitford misses his daughter; she wants nothing to do with him. He calls or visits to invite her to the policeman's ball and she dismisses or ignores him, thinking that affects him. It doesn't. Refines B-0202. | Tess Whitford, The policeman's ball |
 | 100-32.2.r00.900.005 | B-0206 | Ruled | Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision. | Director Harriet Bourn, Ruth Carter, CADENS, The Secretary of Defense, The policeman's ball |
 | 100-32.2.r00.900.006 | B-0211 | Ruled | The conspiracy (Jericho, the Kains, SecDef, Whitford and the rest) is named for planning only. The narrative does not reveal the machinations; it shows the blindness of the characters being put through them. | Harding Kain, Dr. Jericho, The Secretary of Defense |
-| 100-32.2.r00.900.007 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
+| 100-32.2.r00.900.007 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown, Webb's men |
 | 100-32.2.r00.900.008 | B-0222 | Ruled | The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163. | Tess Whitford, Harding Kain, The Secretary of Defense, The policeman's ball |
 | 100-32.2.r00.900.009 | B-0377 | Ruled | At some point inside CADENS, Bourn surprises Ruth as she leaves her behind in a room: "And tell Ms. Whitford I say hello." Ruth and Tess think they are being sneaky. Ruth is surprised at first, then says "I . . . will." Where in the move it sits is not set. | Director Harriet Bourn, Ruth Carter, Tess Whitford, CADENS |
+| 100-32.2.r00.900.010 | B-0390 | Ruled | How Korede ends up as her date: Tess balks, "No... I don't want... my dad doesn't know about..." and points to herself and Leta. Korede blurts "I'll go." (So Tess and Leta are together, and Chief Whitford does not know.) | Korede Owolowo, Tess Whitford, Leta Owolowo, Tess and Leta are together, and her father doesn't know, Korede goes to the ball as Tess's date |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (6)
 
@@ -33,16 +73,3 @@ Beats and rulings, not finished pages.
 | 100-32.2.v00.500.002 | PROVISIONAL move 10 5 | Relationship | father and daughter | Tess Whitford |
 | 100-32.2.v00.610.001 | PROVISIONAL move 10 5 | Used | on TV |  |
 | 100-32.2.v00.610.002 | PROVISIONAL move 11 7 | Used | on TV |  |
-
-## PROPOSED beats, not ratified, not in any total (8)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-32.2.p00.500.001 | PROPOSED move 12 3 | Relationship | first name | Harding Kain |
-| 100-32.2.p00.610.001 | PROPOSED move 12 3 | Used | the chief he asks |  |
-| 100-32.2.p00.610.002 | PROPOSED move 13 1b | Used | the chief's office gave the order |  |
-| 100-32.2.p00.500.002 | PROPOSED move 13 4 | Relationship | first names | Harding Kain |
-| 100-32.2.p00.610.003 | PROPOSED move 13 4 | Used |  |  |
-| 100-32.2.p00.800.001 | PROPOSED move 13 4 | Theme | it was his room | Institutions fail the people they serve |
-| 100-32.2.p00.500.003 | PROPOSED move 13 5 | Relationship | it is her father they are happy about | Tess Whitford |
-| 100-32.2.p00.500.004 | PROPOSED move 14 6 | Relationship | her father pulled the police off | Tess Whitford |

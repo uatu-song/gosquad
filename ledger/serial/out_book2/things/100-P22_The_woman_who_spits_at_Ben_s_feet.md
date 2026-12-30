@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-P22.2.p00.600.001 | PROPOSED move 14 4 | Acts | sees the name on his back and spits at his feet |  |
+| 100-P22.2.b00.600.001 | move 14 4 | Acts | sees the name on his back and spits at his feet |  |

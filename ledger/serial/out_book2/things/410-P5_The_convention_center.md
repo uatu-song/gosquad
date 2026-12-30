@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,6 +11,11 @@ Beats and rulings, not finished pages.
 | 410-P5.2.b04.610.003 | treatment 10 | Used | a service corridor |  |
 | 410-P5.2.b00.610.004 | convention 1 | Used | service entrance |  |
 | 410-P5.2.b00.610.005 | hall afterward 8 | Used | a service corridor |  |
+| 410-P5.2.b00.610.006 | move 13 0 | Used | seen through the shop window |  |
+| 410-P5.2.b00.610.007 | move 13 1 | Used | the hall, taped off |  |
+| 410-P5.2.b00.610.008 | move 13 1a | Used |  |  |
+| 410-P5.2.b00.610.009 | move 13 1b | Used | the loading dock |  |
+| 410-P5.2.b00.610.010 | move 14 3 | Used | on the board, booked two days before the speech |  |
 
 ## Rulings (2)
 
@@ -24,13 +29,3 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 410-P5.2.v00.610.001 | PROVISIONAL move 10 4 | Used |  |  |
-
-## PROPOSED beats, not ratified, not in any total (5)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 410-P5.2.p00.610.001 | PROPOSED move 13 0 | Used | seen through the shop window |  |
-| 410-P5.2.p00.610.002 | PROPOSED move 13 1 | Used | the hall, taped off |  |
-| 410-P5.2.p00.610.003 | PROPOSED move 13 1a | Used |  |  |
-| 410-P5.2.p00.610.004 | PROPOSED move 13 1b | Used | the loading dock |  |
-| 410-P5.2.p00.610.005 | PROPOSED move 14 3 | Used | on the board, booked two days before the speech |  |

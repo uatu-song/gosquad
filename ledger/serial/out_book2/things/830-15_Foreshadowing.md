@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (13)
+## In the ratified shots (20)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,7 +18,14 @@ Beats and rulings, not finished pages.
 | 830-15.2.b00.650.010 | speech and shot 7 | Occurs | smiling, about to say something only for her |  |
 | 830-15.2.b00.650.011 | hall afterward 1 | Occurs | with nothing helping it along yet |  |
 | 830-15.2.b00.650.012 | hall afterward 7 | Occurs | does not give any of them the next order |  |
-| 830-15.2.b00.650.013 | tearing 7 | Occurs | every dog starts barking at once |  |
+| 830-15.2.b00.650.013 | move 12 1 | Occurs | One slipper is wet |  |
+| 830-15.2.b00.650.014 | move 12 6 | Occurs | The wet slipper is drying on the radiator |  |
+| 830-15.2.b00.650.015 | move 13 6 | Occurs | Every dog on the block is barking |  |
+| 830-15.2.b00.650.016 | late night, Leah and Ahdia 2 | Occurs | they can always count on her |  |
+| 830-15.2.b00.650.017 | move 15 5b | Occurs | One piece sounds like nonsense |  |
+| 830-15.2.b00.650.018 | move 16 1 | Occurs | He'll eat you |  |
+| 830-15.2.b00.650.019 | move 17 3b | Occurs | being a bit cagey |  |
+| 830-15.2.b00.650.020 | tearing 7 | Occurs | every dog starts barking at once |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 
@@ -31,11 +38,3 @@ Beats and rulings, not finished pages.
 | 830-15.2.v00.650.005 | PROVISIONAL move 9 9 | Occurs | work somewhere like where she works |  |
 | 830-15.2.v00.650.006 | PROVISIONAL move 9 11 | Occurs | it doesn't stop with Geneva |  |
 | 830-15.2.v00.650.007 | PROVISIONAL move 11 3 | Occurs | not all of them are in the building |  |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-15.2.p00.650.001 | PROPOSED move 12 1 | Occurs | One slipper is wet |  |
-| 830-15.2.p00.650.002 | PROPOSED move 12 6 | Occurs | The wet slipper is drying on the radiator |  |
-| 830-15.2.p00.650.003 | PROPOSED move 13 6 | Occurs | Every dog on the block is barking |  |

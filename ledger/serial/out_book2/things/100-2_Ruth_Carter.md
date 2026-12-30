@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (14)
+## In the ratified shots (42)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,8 +20,36 @@ Beats and rulings, not finished pages.
 | 100-2.2.b03.620.001 | debate 6 | Knows | takes the lie |  |
 | 100-2.2.b03.600.003 | debate 7 | Acts | won't sit until she has looked everyone over |  |
 | 100-2.2.b04.610.002 | treatment 6 | Used | asked and got "fine." |  |
+| 100-2.2.b00.220.002 | move 12 1 | Wears | the CADENS battle suit, from her day there |  |
+| 100-2.2.b00.300.002 | move 12 1 | Uses ability | takes her pulse | Medicine |
+| 100-2.2.b00.400.003 | move 12 1 | Speaks | "You look like you ran a marathon." |  |
+| 100-2.2.b00.500.004 | move 12 1 | Relationship |  | Ahdia Bacchus |
+| 100-2.2.b00.600.004 | move 12 1 | Acts | knocks and checks on Ahdia |  |
+| 100-2.2.b00.400.004 | move 12 3 | Speaks | "Nothing. We trained." |  |
+| 100-2.2.b00.500.005 | move 13 5a | Relationship | Ruth catches it | Tess Whitford |
+| 100-2.2.b00.600.005 | move 13 5a | Acts | catches it |  |
+| 100-2.2.b00.620.002 | move 13 5a | Knows | Tess is hiding something |  |
+| 100-2.2.b00.500.006 | move 14 5a | Relationship | Ruth says nothing yet | Tess Whitford |
+| 100-2.2.b00.600.006 | move 14 5a | Acts | catches it again and says nothing yet |  |
+| 100-2.2.b00.620.003 | move 14 5a | Knows | Tess is hiding something |  |
+| 100-2.2.b00.300.003 | Ruth confronts Tess 1 | Uses ability | drops down off the parapet | Parkour and freerunning |
+| 100-2.2.b00.320.001 | Ruth confronts Tess 1 | Parkour move | drops down off the parapet | Drop |
+| 100-2.2.b00.500.007 | Ruth confronts Tess 1 | Relationship | the confrontation | Tess Whitford |
+| 100-2.2.b00.600.007 | Ruth confronts Tess 1 | Acts | drops off the parapet in front of her and holds out a palm |  |
+| 100-2.2.b00.800.001 | Ruth confronts Tess 1 | Theme | she asks for it straight | What makes for good leadership |
+| 100-2.2.b00.240.001 | Ruth confronts Tess 2 | Mind | level |  |
+| 100-2.2.b00.400.005 | Ruth confronts Tess 2 | Speaks | names the call and the text, tells her to say it |  |
+| 100-2.2.b00.500.008 | Ruth confronts Tess 2 | Relationship |  | Tess Whitford |
+| 100-2.2.b00.400.006 | Ruth confronts Tess 4 | Speaks | "What did he want?" |  |
+| 100-2.2.b00.500.009 | Ruth confronts Tess 4 | Relationship |  | Tess Whitford |
+| 100-2.2.b00.600.008 | Ruth confronts Tess 5 | Acts | works hard at her face |  |
+| 100-2.2.b00.610.003 | move 15 5b | Used | the house guest, the reader can tell |  |
+| 100-2.2.b00.500.010 | move 17 3b | Relationship | shop talk, cagey | Dr. Ryu Matsuda |
+| 100-2.2.b00.600.009 | move 17 3b | Acts | catches him, asks how their favourite patient is, talks shop |  |
+| 100-2.2.b00.600.010 | move 17 3b | Acts | lets her sleep |  |
+| 100-2.2.b00.620.004 | move 17 3b | Knows | he is being a bit cagey |  |
 
-## Rulings (57)
+## Rulings (63)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -48,11 +76,11 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.021 | B-0208 | Ruled | What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good. | Eidolon's fear amplification, The Go Squad, Eidolon, What makes for good leadership |
 | 100-2.2.r00.900.022 | B-0212 | Ruled | Ruth in Book 2: doubt, failure, and eventually perseverance. It is fine that she reads as lucky at the end; she fully embodies leadership in Book 3. | What makes for good leadership |
 | 100-2.2.r00.900.023 | B-0215 | Ruled | Impulsiveness is not Tess's defining characteristic. Some of the impulsive, costly moves in Book 2 belong to Ruth. | Tess Whitford |
-| 100-2.2.r00.900.024 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ahdia Bacchus, Victor Hernandez, Leah Turner, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
+| 100-2.2.r00.900.024 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ahdia Bacchus, Victor Hernandez, Leah Turner, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown, Webb's men |
 | 100-2.2.r00.900.025 | B-0219 | Ruled | Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided. | Leta Owolowo, Eidolon, The second march and riot |
 | 100-2.2.r00.900.026 | B-0220 | Ruled | What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening. | Eidolon's fear amplification, Firas Bacchus, The Go Squad, Firas's line on fear |
 | 100-2.2.r00.900.027 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Harding Kain, Dr. Jericho, Leta Owolowo, Eidolon |
-| 100-2.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding |
+| 100-2.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Webb and his men detain Leah |
 | 100-2.2.r03.900.029 | B-0301 | Ruled | The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum. | Tess Whitford, Isaiah Bennett, The squad's debate after the march |
 | 100-2.2.r03.900.030 | B-0318 | Ruled | Ruth should check on Ahdia; she cares about her. Ahdia puts on a brave face, says she's fine, and lies to Ruth. Hence the joking. (Replaces Claude's proposed beat in which nobody checks Ahdia.) | Ahdia Bacchus, Ahdia hides how bad she is |
 | 100-2.2.r00.900.031 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ben Bukowski, Leah Turner, The suit stripes, one colour per member |
@@ -73,15 +101,21 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.046 | B-0375, changed in part by B-0376 | Ruled | The three are not met all at once. Howitzer is Overseer's second. Greyhound and Mercury are operatives Ruth runs into separately while moving through the base. | Director Harriet Bourn, Howitzer, CADENS operative, Greyhound, CADENS operative, Mercury, CADENS operative, The Overseer is Bourn |
 | 100-2.2.r00.900.047 | B-0376 | Ruled | Ruth runs into Greyhound and Mercury at whatever work they do on the base, for example quartermaster or surveillance. The jobs are loose examples; which is whose is not set. | Greyhound, CADENS operative, Mercury, CADENS operative |
 | 100-2.2.r00.900.048 | B-0377 | Ruled | At some point inside CADENS, Bourn surprises Ruth as she leaves her behind in a room: "And tell Ms. Whitford I say hello." Ruth and Tess think they are being sneaky. Ruth is surprised at first, then says "I . . . will." Where in the move it sits is not set. | Director Harriet Bourn, Tess Whitford, Chief John Whitford, CADENS |
-| 100-2.2.r00.900.049 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.050 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.051 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.052 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.053 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.054 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.055 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.056 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.057 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r00.900.049 | B-0383, changed in part by B-0384, holding idea | Ruled | Offered as a maybe, to use the ball thread more: Tess is hiding something and suspicions grow. Ruth eventually confronts her. Tess confesses that her father reached out to her. Ruth asks "What did he want?" and then comes an embarrassing reveal. (What the reveal is and where the confrontation sits are not said.) | Tess Whitford, The policeman's ball, Who is contacting Tess: her father |
+| 100-2.2.r00.900.050 | B-0384, changed in part by B-0385 | Ruled | When Tess's phone rings she does the fishy behaviour, but the reader is not let in on who was calling. She just hides it from everyone, and Ruth catches it. (So the reader learns it was her father only when Ruth confronts her.) | Tess Whitford, Who is contacting Tess: her father |
+| 100-2.2.r00.900.051 | B-0386, changed in part by B-0393 | Ruled | Tess having to go to the ball in a dress can be a reversal of Book 1, where Leah wore a dress to infiltrate and hated it. Leah gets her "revenge". Attached to the end of the Ruth and Tess confrontation ("Ruth works hard at her face. Tess: Don't."). | Leah Turner, Tess Whitford, The policeman's ball, Leah's revenge: Tess has to wear the dress, The dress Tess wears to the ball |
+| 100-2.2.r00.900.052 | B-0393, changed in part by B-0394 | Ruled | Sequence: Tess's suspicious behaviour; the reveal, to Ruth and Leah; the dinner (with Leta and Korede); then the dress-up scene with Leah; then the ball. So Leah is present at the reveal, and her dress revenge is its own scene after the dinner. | Tess Whitford, Leah Turner, Korede Owolowo, Leta Owolowo, The policeman's ball, Leah's revenge: Tess has to wear the dress |
+| 100-2.2.r00.900.053 | B-0403, holding idea | Ruled | Offered as a maybe: Ryu is on his way out of the penthouse when Ruth catches him and asks how their favorite patient is doing. Ruth knows about the CR-7 treatments; she is the lead researcher for it in Book 1. They talk a bit of shop, but she notices he is being a bit cagey. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!" | Dr. Ryu Matsuda, Ahdia Bacchus, Ahdia's penthouse, CR-7, Ryu covers for Ahdia to Ruth |
+| 100-2.2.r00.900.054 | B-0404 | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | Ahdia Bacchus, Tess Whitford, Leah Turner, The policeman's ball |
+| 100-2.2.r00.900.055 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.056 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.057 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.058 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.059 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.060 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.061 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.062 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.063 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (69)
 
@@ -156,14 +190,3 @@ Beats and rulings, not finished pages.
 | 100-2.2.v00.240.005 | PROVISIONAL move 11 4 | Mind | does not buy it for a second, and it shows |  |
 | 100-2.2.v00.500.015 | PROVISIONAL move 11 4 | Relationship | Ruth trusts her | Tess Whitford |
 | 100-2.2.v00.400.010 | PROVISIONAL move 11 6 | Speaks | tells them what the expert said, between landings |  |
-
-## PROPOSED beats, not ratified, not in any total (6)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-2.2.p00.220.001 | PROPOSED move 12 1 | Wears | the CADENS battle suit, from her day there |  |
-| 100-2.2.p00.300.001 | PROPOSED move 12 1 | Uses ability | takes her pulse | Medicine |
-| 100-2.2.p00.400.001 | PROPOSED move 12 1 | Speaks | "You look like you ran a marathon." |  |
-| 100-2.2.p00.500.001 | PROPOSED move 12 1 | Relationship |  | Ahdia Bacchus |
-| 100-2.2.p00.600.001 | PROPOSED move 12 1 | Acts | knocks and checks on Ahdia |  |
-| 100-2.2.p00.400.002 | PROPOSED move 12 3 | Speaks | "Nothing. We trained." |  |

@@ -2,8 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P55.2.p00.610.001 | PROPOSED move 12 2 | Used | outdoors, seen from above |  |
+| 710-P55.2.b00.610.001 | move 12 2 | Used | outdoors, seen from above |  |

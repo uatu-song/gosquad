@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P18.2.b00.610.001 | move 15 5b | Used |  |  |
+
 ## Rulings (1)
 
 | Code | Source | Concept | What | With |

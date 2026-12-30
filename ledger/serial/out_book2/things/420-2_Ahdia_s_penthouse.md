@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (28)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,8 +11,31 @@ Beats and rulings, not finished pages.
 | 420-2.2.b03.610.003 | debate 7 | Used |  | Ahdia's kitchen |
 | 420-2.2.b04.610.004 | treatment 2 | Used | gone quiet |  |
 | 420-2.2.b00.610.005 | convention 1 | Used |  |  |
+| 420-2.2.b00.610.006 | move 12 1 | Used |  |  |
+| 420-2.2.b00.610.007 | move 12 6 | Used |  |  |
+| 420-2.2.b00.610.008 | move 13 3 | Used | the roof |  |
+| 420-2.2.b00.610.009 | move 13 4 | Used | the roof |  |
+| 420-2.2.b00.610.010 | move 13 5 | Used | the roof |  |
+| 420-2.2.b00.610.011 | move 13 5a | Used | the roof |  |
+| 420-2.2.b00.610.012 | move 14 5 | Used | the roof |  |
+| 420-2.2.b00.610.013 | move 14 5a | Used | the roof deck |  |
+| 420-2.2.b00.610.014 | move 14 6 | Used | the roof |  |
+| 420-2.2.b00.610.015 | Ruth confronts Tess 1 | Used | the roof after the others have gone in |  |
+| 420-2.2.b00.610.016 | Ruth confronts Tess 2 | Used | the roof |  |
+| 420-2.2.b00.610.017 | Ruth confronts Tess 3 | Used | the roof |  |
+| 420-2.2.b00.610.018 | Ruth confronts Tess 4 | Used | the roof |  |
+| 420-2.2.b00.610.019 | Ruth confronts Tess 5 | Used | the roof |  |
+| 420-2.2.b00.610.020 | Ruth confronts Tess 6 | Used | the roof doorway |  |
+| 420-2.2.b00.610.021 | the dress-up 1 | Used |  |  |
+| 420-2.2.b00.610.022 | the dress-up 2 | Used |  |  |
+| 420-2.2.b00.610.023 | the dress-up 3 | Used |  |  |
+| 420-2.2.b00.610.024 | the dress-up 4 | Used | the door |  |
+| 420-2.2.b00.610.025 | late night, Leah and Ahdia 1 | Used |  |  |
+| 420-2.2.b00.610.026 | late night, Leah and Ahdia 2 | Used |  |  |
+| 420-2.2.b00.610.027 | move 16 1 | Used | the roof |  |
+| 420-2.2.b00.610.028 | move 17 3b | Used | the hall |  |
 
-## Rulings (10)
+## Rulings (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,10 +45,13 @@ Beats and rulings, not finished pages.
 | 420-2.2.r03.900.004 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, Tess Whitford, The Go Squad, The MCC, The squad's battle suits, Ahdia's room, The squad's debate after the march |
 | 420-2.2.r03.900.005 | B-0312 | Ruled | Move 2 is the debate (MCC, roof, penthouse) together with the CR-7 treatment with Ryu that follows it. The debate's beats are move 2's shots; it is not a piece outside the move map. | Ahdia Bacchus, CR-7, Dr. Ryu Matsuda, The MCC, The squad's debate after the march, Ahdia's CR-7 treatment with Ryu |
 | 420-2.2.r03.900.006 | B-0347 | Ruled | In the MCC, roof and penthouse scene after the rescue (the debate), Ahdia is wearing a bathrobe and slippers while the others come out of their battle suits. | Ahdia Bacchus, The MCC, The squad's battle suits, The squad's debate after the march, Ahdia's bathrobe and slippers |
-| 420-2.2.r00.900.007 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ruth Carter, Ahdia Bacchus |
-| 420-2.2.r00.900.008 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | The Go Squad |
-| 420-2.2.r00.900.009 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia Bacchus, The MCC |
-| 420-2.2.r00.900.010 | I-0320 | Ruled | Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse. | The MCC |
+| 420-2.2.r00.900.007 | B-0394, changed in part by B-0395 | Ruled | Leah does say her line (I'm picking the dress) at the reveal; it does not commit Tess. Cut to Tess going home: collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home and they have a touching intimate moment. Tess: "I have something to tell you." Cut to dinner, Korede is there, and they talk about the ball: Tess's reluctance, Korede's offer. Cut to the dress-up scene at the penthouse, Tess and Korede both dressed, Korede in a tux that Victor lends him. | Tess Whitford, Korede Owolowo, Victor Hernandez, Leah Turner, Leta Owolowo, The policeman's ball, Leah's revenge: Tess has to wear the dress, Victor's tux, lent to Korede |
+| 420-2.2.r00.900.008 | B-0395 | Ruled | The dress-up scene at the penthouse is treated like a prom scene with proud parents (the squad seeing Tess and Korede off). | Tess Whitford, Korede Owolowo, The Go Squad, Prom night: the squad as proud parents |
+| 420-2.2.r00.900.009 | B-0403, holding idea | Ruled | Offered as a maybe: Ryu is on his way out of the penthouse when Ruth catches him and asks how their favorite patient is doing. Ruth knows about the CR-7 treatments; she is the lead researcher for it in Book 1. They talk a bit of shop, but she notices he is being a bit cagey. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!" | Dr. Ryu Matsuda, Ruth Carter, Ahdia Bacchus, CR-7, Ryu covers for Ahdia to Ruth |
+| 420-2.2.r00.900.010 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ruth Carter, Ahdia Bacchus |
+| 420-2.2.r00.900.011 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | The Go Squad |
+| 420-2.2.r00.900.012 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia Bacchus, The MCC |
+| 420-2.2.r00.900.013 | I-0320 | Ruled | Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse. | The MCC |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
@@ -35,15 +61,3 @@ Beats and rulings, not finished pages.
 | 420-2.2.v00.610.002 | PROVISIONAL move 9 4 | Used | its roof |  |
 | 420-2.2.v00.610.003 | PROVISIONAL move 9 5 | Used | the edge of its roof |  |
 | 420-2.2.v00.610.004 | PROVISIONAL move 9 6 | Used | the face of the building |  |
-
-## PROPOSED beats, not ratified, not in any total (7)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 420-2.2.p00.610.001 | PROPOSED move 12 1 | Used |  |  |
-| 420-2.2.p00.610.002 | PROPOSED move 12 6 | Used |  |  |
-| 420-2.2.p00.610.003 | PROPOSED move 13 3 | Used | the roof |  |
-| 420-2.2.p00.610.004 | PROPOSED move 13 4 | Used | the roof |  |
-| 420-2.2.p00.610.005 | PROPOSED move 13 5 | Used | the roof |  |
-| 420-2.2.p00.610.006 | PROPOSED move 14 5 | Used | the roof |  |
-| 420-2.2.p00.610.007 | PROPOSED move 14 6 | Used | the roof |  |

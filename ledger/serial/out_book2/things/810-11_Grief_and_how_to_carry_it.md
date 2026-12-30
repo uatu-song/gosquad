@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,7 +10,11 @@ Beats and rulings, not finished pages.
 | 810-11.2.b04.800.002 | treatment 1 | Theme | his death comes back before she reaches for her phone | Ahdia Bacchus |
 | 810-11.2.b00.800.003 | rewind 9 | Theme | stopped halfway | Ahdia Bacchus |
 | 810-11.2.b00.800.004 | hall afterward 6 | Theme | picks up the page | Director Harriet Bourn |
-| 810-11.2.b00.800.005 | tearing 8 | Theme | strains after what it lost | Eidolon |
+| 810-11.2.b00.800.005 | move 12 5 | Theme | the crowd around the shrine | The people of Caledonia crying over Geneva's death |
+| 810-11.2.b00.800.006 | move 14 4 | Theme | past the shrine in the wrong jacket | Ben Bukowski |
+| 810-11.2.b00.610.001 | move 16 5 | Used | grief goes looking for a villain |  |
+| 810-11.2.b00.800.007 | move 16 5 | Theme | grief goes looking for a villain | The crowd at Kain's town hall |
+| 810-11.2.b00.800.008 | tearing 8 | Theme | strains after what it lost | Eidolon |
 
 ## Rulings (4)
 
@@ -30,10 +34,3 @@ Beats and rulings, not finished pages.
 | 810-11.2.v00.800.003 | PROVISIONAL move 9 6d | Theme | the room is full of Firas | The Go Squad |
 | 810-11.2.v00.800.004 | PROVISIONAL move 9 8 | Theme | keeps the page in a sleeve | Director Harriet Bourn |
 | 810-11.2.v00.800.005 | PROVISIONAL move 10 3 | Theme | trained not to show it | CADENS staff |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 810-11.2.p00.800.001 | PROPOSED move 12 5 | Theme | the crowd around the shrine | The people of Caledonia crying over Geneva's death |
-| 810-11.2.p00.800.002 | PROPOSED move 14 4 | Theme | past the shrine in the wrong jacket | Ben Bukowski |

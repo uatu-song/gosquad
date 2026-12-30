@@ -2,6 +2,17 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (6)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P50.2.b00.610.001 | move 12 3 | Used | last night |  |
+| 710-P50.2.b00.610.002 | move 13 3 | Used |  |  |
+| 710-P50.2.b00.610.003 | move 13 5 | Used |  |  |
+| 710-P50.2.b00.610.004 | move 13 5a | Used |  |  |
+| 710-P50.2.b00.610.005 | move 14 5 | Used |  |  |
+| 710-P50.2.b00.610.006 | move 16 1 | Used |  |  |
+
 ## Rulings (1)
 
 | Code | Source | Concept | What | With |
@@ -19,12 +30,3 @@ Beats and rulings, not finished pages.
 | 710-P50.2.v00.610.005 | PROVISIONAL move 9 7 | Used | just over |  |
 | 710-P50.2.v00.610.006 | PROVISIONAL move 11 6 | Used |  |  |
 | 710-P50.2.v00.610.007 | PROVISIONAL move 11 7 | Used | the run is left open on purpose, they are continuing on |  |
-
-## PROPOSED beats, not ratified, not in any total (4)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 710-P50.2.p00.610.001 | PROPOSED move 12 3 | Used | last night |  |
-| 710-P50.2.p00.610.002 | PROPOSED move 13 3 | Used |  |  |
-| 710-P50.2.p00.610.003 | PROPOSED move 13 5 | Used |  |  |
-| 710-P50.2.p00.610.004 | PROPOSED move 14 5 | Used |  |  |

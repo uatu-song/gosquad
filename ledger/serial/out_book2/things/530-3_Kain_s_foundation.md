@@ -2,8 +2,10 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (1)
+## In the ratified shots (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 530-3.2.p00.610.001 | PROPOSED move 14 3 | Used | the client, and the name on the cheque |  |
+| 530-3.2.b00.610.001 | move 14 3 | Used | the client, and the name on the cheque |  |
+| 530-3.2.b00.610.002 | move 16 3 | Used |  |  |
+| 530-3.2.b00.610.003 | move 16 4 | Used | the foundation paid |  |

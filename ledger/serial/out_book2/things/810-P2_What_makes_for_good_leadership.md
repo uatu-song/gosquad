@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-P2.2.b00.800.001 | Ruth confronts Tess 1 | Theme | she asks for it straight | Ruth Carter |
+
 ## Rulings (6)
 
 | Code | Source | Concept | What | With |

@@ -196,3 +196,48 @@ secdepot|410|The security outfit's depot||
 jobboard|350|The depot's job board||
 secjacket|340|The security outfit's jacket||
 paycheque|330|Ben's cheque from Kain's foundation||
+# added 2026-12-30 (ratified B-0404: Ruth and Tess, the dinner, the dress-up, Leah and Ahdia, moves 15 to 17)
+squintcop|100|The cop at the ball who squints at Korede||
+heckler|100|The person in the bleachers who shouts "Fake news!"||
+sorryguard|100|The guard who apologizes to Ben||
+waitingcop|100|The cop waiting on his order who looks at Leah||
+newmanager|100|Leah's new manager||
+ballcops|190|The cops at the ball||racist cops
+secdefguards|190|The Secretary of Defense's own security||
+townhallcrowd|190|The crowd at Kain's town hall||
+webbmen|190|Webb's men||his men/Webb and the police
+shopqueue|190|The queue in Leah's new shop||
+tessfather|720|Who is contacting Tess: her father||Tess is hiding something/Tess's phone rings/thing Tess hides
+ballinvite|710|The chief invites Tess to the ball||accept the invitation/the invitation
+dressreversal|710|Leah's revenge: Tess has to wear the dress||picking the dress/dress revenge/gets her "revenge"
+tessleta|720|Tess and Leta are together, and her father doesn't know||her and Leta/herself and Leta
+korededate|710|Korede goes to the ball as Tess's date||I'll go/her date
+promnight|710|Prom night: the squad as proud parents||prom scene
+ahdiapromise|710|Ahdia's promise that they can always count on her||holds a promise/count on her
+benevolent|710|Benevolent racism at the ball||benevolent racism
+korederad|710|Korede's slow radicalization||radicalized
+nonsenseline|720|The line Tess overhears that sounds like nonsense||sounds like nonsense/overheard line
+houseguest|720|The talk of Bourn's house guest||
+cahoots|720|The Secretary of Defense and the chief are in it together||in cahoots
+fakenews|710|Ben's evidence is turned into "Fake news!"||Fake news/conspiracy theory
+townhall|710|Kain's town hall||
+leahdetained|710|Webb and his men detain Leah||detained
+ryucover|710|Ryu covers for Ahdia to Ruth||covers for Ahdia/Don't go in there
+ahdiaaway|720|Ahdia is not where the squad thinks she is||
+ballmansion|410|The mansion where the ball is held||the mansion where the ball
+hsgym|410|The high-school gym of Kain's town hall||
+headtable|350|The head table at the ball||
+drainpipe|360|The drainpipe at the mansion||drainpipe
+garmentbags|350|Leah's garment bags||
+nametag|350|Leah's name tag at the new shop||
+townmic|250|The town hall microphone||
+shopnewtv|250|The TV in Leah's new shop||
+clip|330|The clip of Ben and the cheque||
+voicemail|330|The chief's voicemail to Tess||
+prompics|330|The prom night pictures||
+tessdress|340|The dress Tess wears to the ball||in a dress/in the dress
+victortux|340|Victor's tux, lent to Korede||a tux
+ballheels|340|Tess's heels at the ball||
+ryucase|350|Ryu's treatment case||
+bushome|240|The bus home from the ball||
+twizzlers|740|Twizzlers||twizzlers

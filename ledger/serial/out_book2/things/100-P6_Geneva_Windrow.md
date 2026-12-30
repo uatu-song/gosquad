@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (41)
+## In the ratified shots (44)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -47,6 +47,9 @@ Beats and rulings, not finished pages.
 | 100-P6.2.b00.230.005 | hall afterward 2 | Body | nothing left to shield |  |
 | 100-P6.2.b00.610.004 | hall afterward 5 | Used | seen from above |  |
 | 100-P6.2.b00.500.007 | hall afterward 6 | Relationship |  | Director Harriet Bourn |
+| 100-P6.2.b00.610.005 | move 12 5 | Used | her shrine |  |
+| 100-P6.2.b00.610.006 | move 16 4 | Used | a rival he paid to protect |  |
+| 100-P6.2.b00.610.007 | move 16 5 | Used |  |  |
 
 ## Rulings (61)
 
@@ -125,9 +128,3 @@ Beats and rulings, not finished pages.
 | 100-P6.2.v00.610.005 | PROVISIONAL move 9 8 | Used | her speech |  |
 | 100-P6.2.v00.610.006 | PROVISIONAL move 9 11 | Used | it doesn't stop with her |  |
 | 100-P6.2.v00.610.007 | PROVISIONAL move 10 3 | Used | the candidate they mourn |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-P6.2.p00.610.001 | PROPOSED move 12 5 | Used | her shrine |  |

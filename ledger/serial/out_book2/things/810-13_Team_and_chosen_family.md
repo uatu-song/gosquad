@@ -2,6 +2,14 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-13.2.b00.800.001 | the dress-up 3 | Theme | proud parents | The Go Squad |
+| 810-13.2.b00.800.002 | the dress-up 4 | Theme | sent off like a couple going to prom | The Go Squad |
+| 810-13.2.b00.800.003 | late night, Leah and Ahdia 2 | Theme | she will be there for everyone | Ahdia Bacchus |
+
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
 | Code | Source | Concept | What | With |

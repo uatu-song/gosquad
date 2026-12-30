@@ -2,16 +2,18 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 195-P4.2.b00.630.001 | hall afterward 1 | Setup planted | nothing helping it along yet |  |
+| 195-P4.2.b00.610.001 | move 13 6 | Used | effect only, not shown |  |
+| 195-P4.2.b00.610.002 | move 16 5 | Used | effect only, not shown |  |
 | 195-P4.2.b00.600.001 | tearing 8 | Acts | strains after the others |  |
 | 195-P4.2.b00.800.001 | tearing 8 | Theme | strains after what it lost | Grief and how to carry it |
 | 195-P4.2.b00.500.001 | tearing 9 | Relationship | keeper and kept | Bellatrix |
 | 195-P4.2.b00.600.002 | tearing 9 | Acts | refuses, then feeds |  |
-| 195-P4.2.b00.610.001 | tearing 10 | Used | at work |  |
+| 195-P4.2.b00.610.003 | tearing 10 | Used | at work |  |
 
 ## Rulings (24)
 
@@ -48,9 +50,3 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 195-P4.2.v00.610.001 | PROVISIONAL move 8 2 | Used | effect only, not shown |  |
 | 195-P4.2.v00.610.002 | PROVISIONAL move 8 3 | Used | effect only, not shown |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 195-P4.2.p00.610.001 | PROPOSED move 13 6 | Used | effect only, not shown |  |

@@ -7,9 +7,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
-| ratified shots |  | 26 | 8 |  | 34 |
+| ratified shots |  | 38 | 12 |  | 50 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  | 12 | 4 |  | 16 |
+| PROPOSED |  |  |  |  | 0 |
 | ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1308,10 +1308,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.1999
 
-**T5.1999.900~2000.010** Kain's foundation books private security for the convention hall (920-P88; somewhere between; PROPOSED)
+**T5.1999.900~2000.010** Kain's foundation books private security for the convention hall (920-P88; somewhere between)
 - Placed by: M14 3: two days before the speech, so the day before the march
 - Part of it, off the page: The private security outfit Kain's foundation hires
-- Told: Book 2 move 14 1 PROPOSED (Ben Bukowski, Ben's old army friend who dispatches guards); Book 2 move 14 3 PROPOSED (Ben Bukowski); Book 2 move 14 5 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Told: Book 2 move 14 1 (Ben Bukowski, Ben's old army friend who dispatches guards); Book 2 move 14 3 (Ben Bukowski); Book 2 move 14 5 (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
 ## T5.2000 The day of the march and the night after it
 
@@ -1387,10 +1387,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Told: Book 2 backstage scene 4 (Geneva Windrow, Director Harriet Bourn)
 - Remembered or narrated: Book 2 hall afterward 4
 
-**T5.2010.020~2010.050** The chief's office swaps a police shift off the convention hall (920-P80; somewhere between; PROPOSED)
+**T5.2010.020~2010.050** The chief's office swaps a police shift off the convention hall (920-P80; somewhere between)
 - Placed by: M13 1b "that afternoon", the day of the speech
 - Part of it, off the page: The cop who complains about his overtime
-- Told: Book 2 move 13 1b PROPOSED (Leah Turner)
+- Told: Book 2 move 13 1b (Leah Turner)
 
 **T5.2010.021~2010.060** A guard is put on the lighting rig (920-P43; somewhere between)
 - Placed by: H 6: none there an hour ago
@@ -1458,9 +1458,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: T 9 and 10; B-0311: after the shooting
 - Shown: Book 2 tearing 9-10 (Bellatrix, Eidolon, The person awake at the window)
 
-**T5.2010.130~2060.005** Leah and Tess make a plan; Leah transfers to a shop near the convention center (920-P86; somewhere between; PROPOSED)
+**T5.2010.130~2060.005** Leah and Tess make a plan; Leah transfers to a shop near the convention center (920-P86; somewhere between)
 - Placed by: M13 0; before she works the cordon, the day is not set (B-0378, a maybe; B-0379)
-- Shown: Book 2 move 13 0 PROPOSED (Leah Turner, Tess Whitford)
+- Shown: Book 2 move 13 0 (Leah Turner, Tess Whitford)
 
 ## T5.2020 The morning after
 
@@ -1555,61 +1555,61 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.2050 Kain's rally
 
-**T5.2050.010** Ruth checks on Ahdia and finds her worse (920-P74; before/after only; PROPOSED)
+**T5.2050.010** Ruth checks on Ahdia and finds her worse (920-P74; before/after only)
 - Placed by: M12 1; Ruth's day at CADENS is behind her
-- Shown: Book 2 move 12 1 PROPOSED (Ruth Carter, Ahdia Bacchus)
+- Shown: Book 2 move 12 1 (Ruth Carter, Ahdia Bacchus)
 
-**T5.2050.020** Kain names the Go Squad terrorists at a rally; the squad watches from the roofs (920-P75; before/after only; PROPOSED)
+**T5.2050.020** Kain names the Go Squad terrorists at a rally; the squad watches from the roofs (920-P75; before/after only)
 - Placed by: M12 2 and 3
-- Shown: Book 2 move 12 2-3 PROPOSED (Kain's private security at the rally, Victor Hernandez, Leah Turner, Ben Bukowski, Harding Kain, The crowd at Kain's rally, Tess Whitford, Ruth Carter)
+- Shown: Book 2 move 12 2-3 (Kain's private security at the rally, Victor Hernandez, Leah Turner, Ben Bukowski, Harding Kain, The crowd at Kain's rally, Tess Whitford, Ruth Carter)
 
-**T5.2050.020~2050.040** Ahdia alone watches the same speech with the sound off (920-P77; somewhere between; PROPOSED)
+**T5.2050.020~2050.040** Ahdia alone watches the same speech with the sound off (920-P77; somewhere between)
 - Placed by: M12 6; the speech is still on
-- Shown: Book 2 move 12 6 PROPOSED (Ahdia Bacchus)
+- Shown: Book 2 move 12 6 (Ahdia Bacchus)
 
-**T5.2050.030** Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine (920-P76; before/after only; PROPOSED)
+**T5.2050.030** Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine (920-P76; before/after only)
 - Placed by: M12 4 and 5
-- Shown: Book 2 move 12 4-5 PROPOSED (Kain's private security at the rally, Harding Kain, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
+- Shown: Book 2 move 12 4-5 (Kain's private security at the rally, Harding Kain, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
 ## T5.2060 They think they have it
 
-**T5.2060.010** Leah walks the cordon with coffee until a cop says his shift was swapped off the hall (920-P79; before/after only; PROPOSED)
+**T5.2060.010** Leah walks the cordon with coffee until a cop says his shift was swapped off the hall (920-P79; before/after only)
 - Placed by: M13 1 to 1b
-- Shown: Book 2 move 13 1-1b PROPOSED (Leah Turner, The cops on the convention hall cordon, The cop who complains about his overtime)
+- Shown: Book 2 move 13 1-1b (Leah Turner, The cops on the convention hall cordon, The cop who complains about his overtime)
 
-**T5.2060.020** Leah crosses the roofs with the coffees (920-P81; before/after only; PROPOSED)
+**T5.2060.020** Leah crosses the roofs with the coffees (920-P81; before/after only)
 - Placed by: M13 2, straight after
-- Shown: Book 2 move 13 2 PROPOSED (Leah Turner)
+- Shown: Book 2 move 13 2 (Leah Turner)
 
-**T5.2060.030** The squad puts it together and thinks it has the chief (920-P82; before/after only; PROPOSED)
+**T5.2060.030** The squad puts it together and thinks it has the chief (920-P82; before/after only)
 - Placed by: M13 3 to 5
-- Shown: Book 2 move 13 3-5 PROPOSED (Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, Ruth Carter)
+- Shown: Book 2 move 13 3-5 (Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, Ruth Carter)
 
-**T5.2060.030** Leta marches with half the crowd; people cross the road (920-P83; before/after only; PROPOSED)
+**T5.2060.030** Leta marches with half the crowd; people cross the road (920-P83; before/after only)
 - Placed by: M13 6 "the same hour"
-- Shown: Book 2 move 13 6 PROPOSED (Leta Owolowo, The people of Caledonia, The city's dogs)
+- Shown: Book 2 move 13 6 (Leta Owolowo, The people of Caledonia, The city's dogs)
 
 ## T5.2070 Ben follows the money
 
-**T5.2070.010** Ben's army friend tells him his outfit covered the hall (920-P87; before/after only; PROPOSED)
+**T5.2070.010** Ben's army friend tells him his outfit covered the hall (920-P87; before/after only)
 - Placed by: M14 1
-- Shown: Book 2 move 14 1 PROPOSED (Ben Bukowski, Ben's old army friend who dispatches guards)
+- Shown: Book 2 move 14 1 (Ben Bukowski, Ben's old army friend who dispatches guards)
 
-**T5.2070.020** Ben works the outer ring at a Kain event (920-P89; before/after only; PROPOSED)
+**T5.2070.020** Ben works the outer ring at a Kain event (920-P89; before/after only)
 - Placed by: M14 2; he takes the job first
-- Shown: Book 2 move 14 2 PROPOSED (Ben Bukowski, Kain's private security at the rally)
+- Shown: Book 2 move 14 2 (Ben Bukowski, Kain's private security at the rally)
 
-**T5.2070.030** Ben reads the job board and gets the cheque from Kain's foundation (920-P90; before/after only; PROPOSED)
+**T5.2070.030** Ben reads the job board and gets the cheque from Kain's foundation (920-P90; before/after only)
 - Placed by: M14 3 "payday"
-- Shown: Book 2 move 14 3 PROPOSED (Ben Bukowski, The depot clerk behind the glass)
+- Shown: Book 2 move 14 3 (Ben Bukowski, The depot clerk behind the glass)
 
-**T5.2070.040** Ben walks home in the jacket and is spat at (920-P91; before/after only; PROPOSED)
+**T5.2070.040** Ben walks home in the jacket and is spat at (920-P91; before/after only)
 - Placed by: M14 4
-- Shown: Book 2 move 14 4 PROPOSED (Ben Bukowski, The woman who spits at Ben's feet)
+- Shown: Book 2 move 14 4 (Ben Bukowski, The woman who spits at Ben's feet)
 
-**T5.2070.050** Ben shows the squad the jacket and the cheque; they are sure (920-P92; before/after only; PROPOSED)
+**T5.2070.050** Ben shows the squad the jacket and the cheque; they are sure (920-P92; before/after only)
 - Placed by: M14 5 and 6
-- Shown: Book 2 move 14 5-6 PROPOSED (Ben Bukowski, Leah Turner, Tess Whitford, Ruth Carter, Victor Hernandez)
+- Shown: Book 2 move 14 5-6 (Ben Bukowski, Leah Turner, Tess Whitford, Ruth Carter, Victor Hernandez)
 
 ## T5.2900
 

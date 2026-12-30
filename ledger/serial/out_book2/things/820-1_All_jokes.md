@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (18)
+## In the ratified shots (35)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,6 +24,23 @@ Beats and rulings, not finished pages.
 | 820-1.2.b00.650.016 | convention 4 | Occurs | She says it is a paycheck (Deadpan and dry wit) | Director Harriet Bourn |
 | 820-1.2.b00.650.017 | backstage scene 2 | Occurs | hands her half the dinner (Banter and teasing) | Geneva Windrow |
 | 820-1.2.b00.650.018 | backstage scene 5 | Occurs | a joke about how much Harriet worries (Banter and teasing) | Geneva Windrow |
+| 820-1.2.b00.650.019 | move 12 1 | Occurs | In these slippers? (Deadpan and dry wit, Self-deprecating) | Ahdia Bacchus |
+| 820-1.2.b00.650.020 | move 12 2 | Occurs | Since last night (Deadpan and dry wit) | Ben Bukowski |
+| 820-1.2.b00.650.021 | move 13 3 | Occurs | That's a man complaining about overtime (Deadpan and dry wit) | Ben Bukowski |
+| 820-1.2.b00.650.022 | move 13 3 | Occurs | He tipped. Liars don't tip (Deadpan and dry wit) | Leah Turner |
+| 820-1.2.b00.650.023 | move 14 2 | Occurs | Catch any (Deadpan and dry wit) | Ben Bukowski |
+| 820-1.2.b00.650.024 | Ruth confronts Tess 5 | Occurs | Don't (Awkwardness) | Tess Whitford |
+| 820-1.2.b00.650.025 | Ruth confronts Tess 6 | Occurs | I'm picking the dress (Deadpan and dry wit) | Leah Turner |
+| 820-1.2.b00.650.026 | Tess goes home and the dinner 5 | Occurs | my dad doesn't know about (Awkwardness) | Tess Whitford |
+| 820-1.2.b00.650.027 | Tess goes home and the dinner 6 | Occurs | The man has more of a problem with me than his daughter moonlighting as a stripper. Men (Deadpan and dry wit) | Leta Owolowo |
+| 820-1.2.b00.650.028 | Tess goes home and the dinner 7 | Occurs | I'll go (Awkwardness) | Korede Owolowo |
+| 820-1.2.b00.650.029 | Tess goes home and the dinner 8 | Occurs | What she sends in the end is three words about whether there is food (Absurd image or comparison) | The narration, as a joke teller |
+| 820-1.2.b00.650.030 | the dress-up 3 | Occurs | If you post that (Deadpan and dry wit) | Tess Whitford |
+| 820-1.2.b00.650.031 | late night, Leah and Ahdia 2 | Occurs | more money than she can spend on all the slurpees and twizzlers she wants (Self-deprecating) | Ahdia Bacchus |
+| 820-1.2.b00.650.032 | move 15 3 | Occurs | I get that a lot (Deadpan and dry wit) | Korede Owolowo |
+| 820-1.2.b00.650.033 | move 16 1 | Occurs | I'm a veteran holding his cheque (Deadpan and dry wit) | Ben Bukowski |
+| 820-1.2.b00.650.034 | move 16 4 | Occurs | Mr. Bukowski. You work for me (Deadpan and dry wit) | Harding Kain |
+| 820-1.2.b00.650.035 | move 17 3b | Occurs | she's real sleepy (Awkwardness) | Dr. Ryu Matsuda |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
@@ -34,13 +51,3 @@ Beats and rulings, not finished pages.
 | 820-1.2.v00.650.003 | PROVISIONAL move 9 6b | Occurs | a good way to break an ankle before anybody needs them (Deadpan and dry wit) | Ben Bukowski |
 | 820-1.2.v00.650.004 | PROVISIONAL move 10 3a | Occurs | And tell Ms. Whitford I say hello (Deadpan and dry wit) | Director Harriet Bourn |
 | 820-1.2.v00.650.005 | PROVISIONAL move 10 4 | Occurs | Federal partners thanked and shown the door (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-
-## PROPOSED beats, not ratified, not in any total (5)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 820-1.2.p00.650.001 | PROPOSED move 12 1 | Occurs | In these slippers? (Deadpan and dry wit, Self-deprecating) | Ahdia Bacchus |
-| 820-1.2.p00.650.002 | PROPOSED move 12 2 | Occurs | Since last night (Deadpan and dry wit) | Ben Bukowski |
-| 820-1.2.p00.650.003 | PROPOSED move 13 3 | Occurs | That's a man complaining about overtime (Deadpan and dry wit) | Ben Bukowski |
-| 820-1.2.p00.650.004 | PROPOSED move 13 3 | Occurs | He tipped. Liars don't tip (Deadpan and dry wit) | Leah Turner |
-| 820-1.2.p00.650.005 | PROPOSED move 14 2 | Occurs | Catch any (Deadpan and dry wit) | Ben Bukowski |

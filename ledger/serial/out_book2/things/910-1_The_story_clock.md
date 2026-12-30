@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (26)
+## In the ratified shots (47)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -30,8 +30,29 @@ Beats and rulings, not finished pages.
 | 910-1.2.b00.700.022 | hall afterward 1 | Time | a minute ago |  |
 | 910-1.2.b00.700.023 | hall afterward 4 | Time | an hour ago |  |
 | 910-1.2.b00.700.024 | hall afterward 5 | Time | a moment earlier |  |
-| 910-1.2.b00.700.025 | tearing 1 | Time | night |  |
-| 910-1.2.b00.700.026 | tearing 3 | Time | 3 a.m. |  |
+| 910-1.2.b00.700.025 | move 12 1 | Time | early |  |
+| 910-1.2.b00.700.026 | move 12 2 | Time | yesterday, last night |  |
+| 910-1.2.b00.700.027 | move 12 6 | Time | the same speech |  |
+| 910-1.2.b00.700.028 | move 13 1b | Time | that afternoon |  |
+| 910-1.2.b00.700.029 | move 13 6 | Time | the same hour |  |
+| 910-1.2.b00.700.030 | move 13 6 | Time | last week |  |
+| 910-1.2.b00.700.031 | move 14 1 | Time | two days' notice |  |
+| 910-1.2.b00.700.032 | move 14 3 | Time | payday |  |
+| 910-1.2.b00.700.033 | move 14 3 | Time | two days before the speech |  |
+| 910-1.2.b00.700.034 | Ruth confronts Tess 5 | Time | Saturday |  |
+| 910-1.2.b00.700.035 | Tess goes home and the dinner 4 | Time | dinner |  |
+| 910-1.2.b00.700.036 | Tess goes home and the dinner 8 | Time | days |  |
+| 910-1.2.b00.700.037 | the dress-up 4 | Time | midnight |  |
+| 910-1.2.b00.700.038 | late night, Leah and Ahdia 1 | Time | late |  |
+| 910-1.2.b00.700.039 | move 15 3 | Time | seventeen |  |
+| 910-1.2.b00.700.040 | move 16 1 | Time | the morning after the ball |  |
+| 910-1.2.b00.700.041 | move 16 3 | Time | two days before |  |
+| 910-1.2.b00.700.042 | move 16 7 | Time | yesterday |  |
+| 910-1.2.b00.700.043 | move 17 1 | Time | morning |  |
+| 910-1.2.b00.700.044 | move 17 3a | Time | hours |  |
+| 910-1.2.b00.700.045 | move 17 3b | Time | 8 hours |  |
+| 910-1.2.b00.700.046 | tearing 1 | Time | night |  |
+| 910-1.2.b00.700.047 | tearing 3 | Time | 3 a.m. |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 
@@ -44,17 +65,3 @@ Beats and rulings, not finished pages.
 | 910-1.2.v00.700.005 | PROVISIONAL move 10 2 | Time | her first day inside |  |
 | 910-1.2.v00.700.006 | PROVISIONAL move 11 1 | Time | last year |  |
 | 910-1.2.v00.700.007 | PROVISIONAL move 11 6 | Time | night |  |
-
-## PROPOSED beats, not ratified, not in any total (9)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 910-1.2.p00.700.001 | PROPOSED move 12 1 | Time | early |  |
-| 910-1.2.p00.700.002 | PROPOSED move 12 2 | Time | yesterday, last night |  |
-| 910-1.2.p00.700.003 | PROPOSED move 12 6 | Time | the same speech |  |
-| 910-1.2.p00.700.004 | PROPOSED move 13 1b | Time | that afternoon |  |
-| 910-1.2.p00.700.005 | PROPOSED move 13 6 | Time | the same hour |  |
-| 910-1.2.p00.700.006 | PROPOSED move 13 6 | Time | last week |  |
-| 910-1.2.p00.700.007 | PROPOSED move 14 1 | Time | two days' notice |  |
-| 910-1.2.p00.700.008 | PROPOSED move 14 3 | Time | payday |  |
-| 910-1.2.p00.700.009 | PROPOSED move 14 3 | Time | two days before the speech |  |

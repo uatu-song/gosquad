@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Beats and rulings, not finished pages.
 | 710-26.2.b00.610.002 | station 2 | Used |  |  |
 | 710-26.2.b00.610.003 | station 3 | Used |  |  |
 | 710-26.2.b00.610.004 | station 6 | Used |  |  |
+| 710-26.2.b00.610.005 | move 17 6 | Used |  |  |
 
 ## Rulings (6)
 

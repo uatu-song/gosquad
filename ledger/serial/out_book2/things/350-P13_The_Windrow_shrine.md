@@ -2,9 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## PROPOSED beats, not ratified, not in any total (2)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 350-P13.2.p00.610.001 | PROPOSED move 12 5 | Used |  |  |
-| 350-P13.2.p00.610.002 | PROPOSED move 14 4 | Used |  |  |
+| 350-P13.2.b00.610.001 | move 12 5 | Used |  |  |
+| 350-P13.2.b00.610.002 | move 14 4 | Used |  |  |

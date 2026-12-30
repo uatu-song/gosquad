@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (8)
+## In the ratified shots (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Beats and rulings, not finished pages.
 | 220-P2.2.b03.210.001 | debate 3 | Looks | black with one stripe colour each |  |
 | 220-P2.2.b03.610.002 | debate 3 | Used | come off in pieces |  |
 | 220-P2.2.b03.610.003 | debate 3 | Used | one stripe colour each, matching what Korede saw | The suit stripes, one colour per member |
+| 220-P2.2.b00.610.004 | move 12 1 | Used | Ruth's |  |
 
 ## Rulings (4)
 
@@ -31,9 +32,3 @@ Beats and rulings, not finished pages.
 | 220-P2.2.v00.610.001 | PROVISIONAL move 9 4 | Used | coming off | Ruth Carter |
 | 220-P2.2.v00.610.002 | PROVISIONAL move 9 6a | Used | without them |  |
 | 220-P2.2.v00.610.003 | PROVISIONAL move 10 1 | Used | Ruth's, back on |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 220-P2.2.p00.610.001 | PROPOSED move 12 1 | Used | Ruth's |  |
