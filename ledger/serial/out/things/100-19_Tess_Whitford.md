@@ -4,22 +4,23 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 13 |
-| 110 Named | 90 |
-| 200 Fact | 19 |
+| 100 On the page | 18 |
+| 110 Named | 154 |
+| 200 Fact | 23 |
 | 210 Looks | 6 |
 | 220 Wears | 3 |
-| 230 Body | 10 |
-| 240 Mind | 18 |
-| 300 Uses ability | 9 |
-| 400 Speaks | 39 |
-| 500 Relationship | 22 |
-| 600 Acts | 23 |
-| 610 Used | 19 |
-| 620 Knows | 1 |
+| 230 Body | 18 |
+| 240 Mind | 41 |
+| 300 Uses ability | 20 |
+| 310 Ability limit | 3 |
+| 400 Speaks | 86 |
+| 500 Relationship | 41 |
+| 600 Acts | 49 |
+| 610 Used | 25 |
+| 620 Knows | 13 |
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
-| 800 Theme | 18 |
+| 800 Theme | 26 |
 
 ## 100 On the page
 
@@ -38,10 +39,15 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.16.100.011 | 16:139 | lines 139 to 141 |  |
 | 100-19.1.16.100.012 | 16:153 | lines 153 to 155 |  |
 | 100-19.1.18.100.013 | 18:1 | lines 1 to 113 |  |
+| 100-19.1.21.100.014 | 21:1 | lines 1 to 287 |  |
+| 100-19.1.22.100.015 | 22:1 | lines 1 to 193 |  |
+| 100-19.1.23.100.016 | 23:1 | lines 1 to 237 |  |
+| 100-19.1.24.100.017 | 24:161 | lines 161 to 171 |  |
+| 100-19.1.25.100.018 | 25:1 | lines 1 to 97 |  |
 
 ## 110 Named
 
-4:61, 4:63, 4:65, 5:46, 5:76, 7:60, 7:65, 8:15, 8:25, 8:34, 9:24, 9:25, 9:26, 9:30, 9:35, 9:41, 9:43, 9:44, 9:45, 9:46, 9:47, 9:49, 9:50, 9:53, 9:59, 9:60, 9:62, 9:63, 9:67, 10:8, 10:9, 10:16, 10:17, 10:21, 10:22, 10:24, 10:26, 10:27, 10:30, 10:33, 10:35, 10:36, 10:38, 10:40, 10:49, 10:51, 10:58, 10:61, 11:6, 12:9, 12:19, 12:25, 12:37, 12:39, 12:49, 12:53, 12:55, 12:69, 12:79, 12:95, 12:99, 12:103, 12:115, 12:169, 14b:77, 14b:93, 14b:111, 14b:113, 16:13, 16:73, 16:75, 16:77, 16:79, 16:83, 16:139, 16:153, 16:155, 18:13, 18:15, 18:17, 18:29, 18:31, 18:35, 18:55, 18:75, 18:101, 18:115, 18:141, 19:61, 20:233
+4:61, 4:63, 4:65, 5:46, 5:76, 7:60, 7:65, 8:15, 8:25, 8:34, 9:24, 9:25, 9:26, 9:30, 9:35, 9:41, 9:43, 9:44, 9:45, 9:46, 9:47, 9:49, 9:50, 9:53, 9:59, 9:60, 9:62, 9:63, 9:67, 10:8, 10:9, 10:16, 10:17, 10:21, 10:22, 10:24, 10:26, 10:27, 10:30, 10:33, 10:35, 10:36, 10:38, 10:40, 10:49, 10:51, 10:58, 10:61, 11:6, 12:9, 12:19, 12:25, 12:37, 12:39, 12:49, 12:53, 12:55, 12:69, 12:79, 12:95, 12:99, 12:103, 12:115, 12:169, 14b:77, 14b:93, 14b:111, 14b:113, 16:13, 16:73, 16:75, 16:77, 16:79, 16:83, 16:139, 16:153, 16:155, 18:13, 18:15, 18:17, 18:29, 18:31, 18:35, 18:55, 18:75, 18:101, 18:115, 18:141, 19:61, 20:233, 21:3, 21:25, 21:29, 21:37, 21:57, 21:61, 21:73, 21:97, 21:103, 21:119, 21:123, 21:125, 21:137, 21:147, 21:151, 21:159, 21:175, 21:189, 21:203, 21:221, 21:223, 21:239, 21:243, 21:247, 21:253, 21:273, 21:285, 21:287, 22:1, 22:11, 22:19, 22:21, 22:23, 22:27, 22:45, 22:49, 22:55, 22:61, 22:99, 22:125, 22:129, 22:141, 22:163, 22:167, 22:171, 22:177, 22:185, 23:1, 23:23, 23:31, 23:45, 23:127, 23:155, 23:179, 23:211, 23:215, 23:227, 24:15, 24:165, 25:3, 25:31, 25:33, 25:39, 25:95
 
 ## 200 Fact
 
@@ -66,6 +72,10 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.14b.200.017 | 14b:61 | depressed, making rent |  |
 | 100-19.1.16.200.018 | 16:15 |  |  |
 | 100-19.1.16.200.019 | 16:73 | unsolved |  |
+| 100-19.1.21.200.020 | 21:11 | watching people predates the mask |  |
+| 100-19.1.21.200.021 | 21:125 | reads comments like vitamins |  |
+| 100-19.1.22.200.022 | 22:87 | four years of going around things |  |
+| 100-19.1.22.200.023 | 22:185 | picked the name at nineteen |  |
 
 ## 210 Looks
 
@@ -100,6 +110,14 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.10.230.008 | 10:58 | heart slows |  |
 | 100-19.1.14b.230.009 | 14b:61 | asleep in work clothes |  |
 | 100-19.1.14b.230.010 | 14b:93 | unhurt |  |
+| 100-19.1.21.230.011 | 21:7 | dizzy, stomach late |  |
+| 100-19.1.22.230.012 | 22:83 | lands badly, stomach late |  |
+| 100-19.1.22.230.013 | 22:85 | tastes pennies |  |
+| 100-19.1.22.230.014 | 22:117 | ears ringing, mouth full of pennies |  |
+| 100-19.1.22.230.015 | 22:167 | feels it in her teeth and shins |  |
+| 100-19.1.22.230.016 | 22:185 | hands shaking |  |
+| 100-19.1.23.230.017 | 23:1 | tastes pennies, hides it |  |
+| 100-19.1.24.230.018 | 24:165 | on her knees |  |
 
 ## 240 Mind
 
@@ -123,6 +141,29 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.18.240.016 | 18:27 | denies it |  |
 | 100-19.1.18.240.017 | 18:35 | dread |  |
 | 100-19.1.18.240.018 | 18:75 | puzzled |  |
+| 100-19.1.21.240.019 | 21:3 | terrified, joking |  |
+| 100-19.1.21.240.020 | 21:5 | lonely |  |
+| 100-19.1.21.240.021 | 21:9 |  |  |
+| 100-19.1.21.240.022 | 21:17 | laugh fails |  |
+| 100-19.1.21.240.023 | 21:19 | wipes her face |  |
+| 100-19.1.21.240.024 | 21:217 | surprised |  |
+| 100-19.1.21.240.025 | 21:239 | relieved |  |
+| 100-19.1.21.240.026 | 21:285 | disbelief |  |
+| 100-19.1.21.240.027 | 21:287 | helpless |  |
+| 100-19.1.22.240.028 | 22:33 | cold under the pride |  |
+| 100-19.1.22.240.029 | 22:45 | can't explain it |  |
+| 100-19.1.22.240.030 | 22:55 | proud |  |
+| 100-19.1.22.240.031 | 22:129 | thrilled |  |
+| 100-19.1.22.240.032 | 22:163 | touched |  |
+| 100-19.1.22.240.033 | 22:169 | alarmed |  |
+| 100-19.1.22.240.034 | 22:185 | moved |  |
+| 100-19.1.23.240.035 | 23:31 | startled by "drones" |  |
+| 100-19.1.23.240.036 | 23:45 | laughs badly |  |
+| 100-19.1.23.240.037 | 23:127 | hurt |  |
+| 100-19.1.23.240.038 | 23:179 | amazed |  |
+| 100-19.1.25.240.039 | 25:3 | rigid |  |
+| 100-19.1.25.240.040 | 25:43 | betrayed |  |
+| 100-19.1.25.240.041 | 25:95 | carries her fury |  |
 
 ## 300 Uses ability
 
@@ -137,6 +178,25 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.16.300.007 | 16:79 |  | Tess's teleportation (by FAERIS) |
 | 100-19.1.16.300.008 | 16:83 | torments him | Tess's teleportation (by FAERIS) |
 | 100-19.1.16.300.009 | 16:139 |  | Tess's teleportation (by FAERIS) |
+| 100-19.1.21.300.010 | 21:3 |  | Tess's filming and reading people |
+| 100-19.1.21.300.011 | 21:7 | slow, hurts | Tess's teleportation (by FAERIS) |
+| 100-19.1.21.300.012 | 21:11 | reads her team | Tess's filming and reading people |
+| 100-19.1.21.300.013 | 21:23 | documentary mode | Tess's filming and reading people |
+| 100-19.1.21.300.014 | 21:25 |  | Tess's filming and reading people |
+| 100-19.1.21.300.015 | 21:119 |  | Tess's filming and reading people |
+| 100-19.1.22.300.016 | 22:83 | five jumps in | Tess's teleportation (by FAERIS) |
+| 100-19.1.22.300.017 | 22:85 | carries Jericho out | Tess's teleportation (by FAERIS) |
+| 100-19.1.22.300.018 | 22:93 | eleven jumps | Tess's teleportation (by FAERIS), Hand to hand fighting |
+| 100-19.1.22.300.019 | 22:111 | goes back for Victor | Tess's teleportation (by FAERIS) |
+| 100-19.1.22.300.020 | 22:115 | bends the fall | Tess's teleportation (by FAERIS), Parkour and freerunning |
+
+## 310 Ability limit
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-19.1.21.310.001 | 21:7 | slower since the docks | Tess's teleportation (by FAERIS) |
+| 100-19.1.22.310.002 | 22:13 | four trips, slower each time | Tess's teleportation (by FAERIS) |
+| 100-19.1.22.310.003 | 22:83 | slow, off by a foot | Tess's teleportation (by FAERIS) |
 
 ## 400 Speaks
 
@@ -181,6 +241,53 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.18.400.037 | 18:75 | Anyone else losing equipment? |  |
 | 100-19.1.18.400.038 | 18:101 | Victor! |  |
 | 100-19.1.18.400.039 | 18:115 | Ruth, no— |  |
+| 100-19.1.21.400.040 | 21:3 | Hey guys, it's your girl, Gloomy. If you're watching this, I'm either  |  |
+| 100-19.1.21.400.041 | 21:5 | It's been one day since the docks. Since the tank cop almost killed us |  |
+| 100-19.1.21.400.042 | 21:7 | See? Mine still works. Nobody can tell me why. Knight says if powers c |  |
+| 100-19.1.21.400.043 | 21:9 | That's what's breaking everyone. Not that we lost our powers. That we  |  |
+| 100-19.1.21.400.044 | 21:11 | Sable's strength? Gone. He's dealing with it by being pissed at litera |  |
+| 100-19.1.21.400.045 | 21:13 | And Gale . . . nothing since the docks. She won't answer and we don't  |  |
+| 100-19.1.21.400.046 | 21:15 | Firas suggested we rescue Dr. Jericho. The artifact expert who got kid |  |
+| 100-19.1.21.400.047 | 21:17 | Great plan, right? Super tactical. I'm sure nothing will go wrong. |  |
+| 100-19.1.21.400.048 | 21:19 | Team's meeting downstairs in five. Time to find out if we're brave or  |  |
+| 100-19.1.21.400.049 | 21:61 | You look hot, |  |
+| 100-19.1.21.400.050 | 21:65 | You look like hot bait. |  |
+| 100-19.1.21.400.051 | 21:69 | That's what face blurring is for, duh. |  |
+| 100-19.1.21.400.052 | 21:73 | Hey. |  |
+| 100-19.1.21.400.053 | 21:77 | We can punch cops after we rescue Jericho. |  |
+| 100-19.1.21.400.054 | 21:113 | see line |  |
+| 100-19.1.21.400.055 | 21:137 | You're on, |  |
+| 100-19.1.21.400.056 | 21:141 | Hot bait. |  |
+| 100-19.1.21.400.057 | 21:151 | What if he's not there? |  |
+| 100-19.1.21.400.058 | 21:203 | You know it when you see it, right? |  |
+| 100-19.1.21.400.059 | 21:217 | Wait, that worked? He's taking you to the office? |  |
+| 100-19.1.21.400.060 | 21:221 | Second floor office, |  |
+| 100-19.1.21.400.061 | 21:277 | Wait—I'm seeing security mobilizing. Multiple guards heading to the se |  |
+| 100-19.1.21.400.062 | 21:285 | All of them, |  |
+| 100-19.1.22.400.063 | 22:15 | Copy's not done, |  |
+| 100-19.1.22.400.064 | 22:99 | Got him, |  |
+| 100-19.1.22.400.065 | 22:103 | Then we're leaving. |  |
+| 100-19.1.22.400.066 | 22:109 | Now! |  |
+| 100-19.1.22.400.067 | 22:113 | Trust me, |  |
+| 100-19.1.22.400.068 | 22:129 | That was fun, |  |
+| 100-19.1.22.400.069 | 22:141 | At the extraction point, |  |
+| 100-19.1.22.400.070 | 22:163 | That was nice, |  |
+| 100-19.1.22.400.071 | 22:169 | What— |  |
+| 100-19.1.22.400.072 | 22:177 | The cops? The cops who work for him? |  |
+| 100-19.1.22.400.073 | 22:181 | Hello? |  |
+| 100-19.1.23.400.074 | 23:23 | By who? |  |
+| 100-19.1.23.400.075 | 23:31 | Drones, |  |
+| 100-19.1.23.400.076 | 23:127 | This is insane. This whole time, someone's been watching us. Helping u |  |
+| 100-19.1.23.400.077 | 23:155 | Then what do we do? |  |
+| 100-19.1.23.400.078 | 23:179 | This is insane, |  |
+| 100-19.1.23.400.079 | 23:215 | Don't care. |  |
+| 100-19.1.23.400.080 | 23:227 | Probably, |  |
+| 100-19.1.25.400.081 | 25:31 | You're speeding us up? |  |
+| 100-19.1.25.400.082 | 25:35 | So why haven't you? |  |
+| 100-19.1.25.400.083 | 25:41 | You knew about her? |  |
+| 100-19.1.25.400.084 | 25:43 | This whole time? |  |
+| 100-19.1.25.400.085 | 25:45 | You've been working with CADENS. |  |
+| 100-19.1.25.400.086 | 25:47 | You knew. You've been lying. |  |
 
 ## 500 Relationship
 
@@ -208,6 +315,25 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.18.500.020 | 18:25 | accuses her | Victor Hernandez |
 | 100-19.1.18.500.021 | 18:101 | screams for him | Victor Hernandez |
 | 100-19.1.18.500.022 | 18:115 | "Ruth, no" | Ruth Carter |
+| 100-19.1.21.500.023 | 21:13 | afraid for her | Ruth Carter |
+| 100-19.1.21.500.024 | 21:17 | "tell my dad I tried" | Chief John Whitford |
+| 100-19.1.21.500.025 | 21:19 | never says his name | Chief John Whitford |
+| 100-19.1.21.500.026 | 21:29 | watches | Firas Bacchus |
+| 100-19.1.21.500.027 | 21:61 |  | Leah Turner |
+| 100-19.1.21.500.028 | 21:65 | jokes | Leah Turner |
+| 100-19.1.21.500.029 | 21:73 | "That's not nothing." | Leah Turner |
+| 100-19.1.21.500.030 | 21:135 | saves it for her | Leah Turner |
+| 100-19.1.21.500.031 | 21:141 |  | Leah Turner |
+| 100-19.1.22.500.032 | 22:19 | owes her | Leah Turner |
+| 100-19.1.22.500.033 | 22:35 | compares him to her father | Chief John Whitford |
+| 100-19.1.22.500.034 | 22:91 | picks Ben over the plinth | Ben Bukowski |
+| 100-19.1.22.500.035 | 22:113 | "Trust me" | Victor Hernandez |
+| 100-19.1.22.500.036 | 22:117 | gets her out | Victor Hernandez |
+| 100-19.1.22.500.037 | 22:125 | credits her | Ben Bukowski |
+| 100-19.1.25.500.038 | 25:3 | settles on her shoulder | FAERIS drone (the unit that tracks Ahdia) |
+| 100-19.1.25.500.039 | 25:33 |  | Ahdia Bacchus |
+| 100-19.1.25.500.040 | 25:41 |  | Ruth Carter |
+| 100-19.1.25.500.041 | 25:47 | "You've been lying." | Ruth Carter |
 
 ## 600 Acts
 
@@ -236,6 +362,32 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.16.600.021 | 16:75 | raises her middle finger |  |
 | 100-19.1.16.600.022 | 16:153 |  |  |
 | 100-19.1.18.600.023 | 18:31 | used the codenames in posts | Tess posts about the Go Squad |
+| 100-19.1.21.600.024 | 21:19 |  |  |
+| 100-19.1.21.600.025 | 21:37 | films it |  |
+| 100-19.1.21.600.026 | 21:69 | promises to blur it |  |
+| 100-19.1.21.600.027 | 21:73 | lowers the phone |  |
+| 100-19.1.21.600.028 | 21:77 |  |  |
+| 100-19.1.21.600.029 | 21:137 | cues her |  |
+| 100-19.1.21.600.030 | 21:151 | asks what if he isn't |  |
+| 100-19.1.21.600.031 | 21:159 | filmed it |  |
+| 100-19.1.21.600.032 | 21:203 | tries to help |  |
+| 100-19.1.21.600.033 | 21:221 | relays |  |
+| 100-19.1.21.600.034 | 21:277 | warns |  |
+| 100-19.1.22.600.035 | 22:15 | tells them to hold |  |
+| 100-19.1.22.600.036 | 22:79 | the lights die |  |
+| 100-19.1.22.600.037 | 22:87 | on the crown molding |  |
+| 100-19.1.22.600.038 | 22:99 | has him |  |
+| 100-19.1.22.600.039 | 22:103 | leaves |  |
+| 100-19.1.22.600.040 | 22:107 | takes two collars |  |
+| 100-19.1.22.600.041 | 22:109 |  |  |
+| 100-19.1.22.600.042 | 22:141 | reports |  |
+| 100-19.1.22.600.043 | 22:181 | answers |  |
+| 100-19.1.23.600.044 | 23:23 | asks who |  |
+| 100-19.1.23.600.045 | 23:155 |  |  |
+| 100-19.1.23.600.046 | 23:215 |  |  |
+| 100-19.1.25.600.047 | 25:35 | asks why not before |  |
+| 100-19.1.25.600.048 | 25:39 | stands |  |
+| 100-19.1.25.600.049 | 25:41 | accuses Ruth | The team finds out Ruth lied |
 
 ## 610 Used
 
@@ -260,12 +412,30 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.16.610.017 | 16:153 |  | Tess's laptop |
 | 100-19.1.18.610.018 | 18:17 |  | Tess's phone |
 | 100-19.1.19.610.019 | 19:61 |  | Victor Hernandez, Ben Bukowski, Leah Turner |
+| 100-19.1.21.610.020 | 21:3 | records herself | Tess's phone, Tess's phone tripod |
+| 100-19.1.21.610.021 | 21:23 |  | Tess's phone |
+| 100-19.1.21.610.022 | 21:57 |  | Tess's phone |
+| 100-19.1.21.610.023 | 21:103 |  | Tess's teleportation (by FAERIS) |
+| 100-19.1.22.610.024 | 22:177 |  | Tess's phone |
+| 100-19.1.23.610.025 | 23:215 |  | Tess's CADENS belt of smoke and flash |
 
 ## 620 Knows
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-19.1.18.620.001 | 18:55 | the warehouse is empty |  |
+| 100-19.1.21.620.002 | 21:15 | thinks the Heart made the docks Tank |  |
+| 100-19.1.21.620.003 | 21:247 | he wants to be the supplier |  |
+| 100-19.1.21.620.004 | 21:273 |  |  |
+| 100-19.1.22.620.005 | 22:1 | hears the order |  |
+| 100-19.1.22.620.006 | 22:13 | her only exit is bad |  |
+| 100-19.1.22.620.007 | 22:49 | clocks it and loses it |  |
+| 100-19.1.22.620.008 | 22:61 | misreads it as inventory |  |
+| 100-19.1.22.620.009 | 22:89 | sees Kain at the plinth |  |
+| 100-19.1.22.620.010 | 22:167 | space folding, like hers |  |
+| 100-19.1.25.620.011 | 25:31 | works it out |  |
+| 100-19.1.25.620.012 | 25:39 | catches "CADENS" |  |
+| 100-19.1.25.620.013 | 25:45 | Ruth works with CADENS |  |
 
 ## 630 Setup
 
@@ -301,3 +471,11 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.16.800.016 | 16:153 | posts the footage | Hope and what sustains it |
 | 100-19.1.16.800.017 | 16:155 |  | Hope and what sustains it |
 | 100-19.1.18.800.018 | 18:31 |  | Secrets and their cost |
+| 100-19.1.21.800.019 | 21:9 | "maybe never had them" | Worthy vs useful |
+| 100-19.1.21.800.020 | 21:13 | "Can't think about that." | Avoidance vs action |
+| 100-19.1.21.800.021 | 21:17 |  | Worthy vs useful |
+| 100-19.1.21.800.022 | 21:131 | she'd have to write that post | Secrets and their cost |
+| 100-19.1.22.800.023 | 22:87 | "going around was the answer" | Avoidance vs action |
+| 100-19.1.22.800.024 | 22:177 | "The cops who work for him?" | Institutions fail the people they serve |
+| 100-19.1.23.800.025 | 23:127 | "someone's been watching us" | Surveillance and being watched |
+| 100-19.1.23.800.026 | 23:227 | "at least we'll die doing something" | Avoidance vs action, Ordinary people choosing to act |

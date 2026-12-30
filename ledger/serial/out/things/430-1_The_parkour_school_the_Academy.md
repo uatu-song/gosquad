@@ -4,13 +4,13 @@ Places: the Academy. Older codex code: LOC-ACADEMY.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 7 |
+| 110 Named | 9 |
 | 200 Fact | 4 |
-| 610 Used | 8 |
+| 610 Used | 10 |
 
 ## 110 Named
 
-1:27, 4:57, 4:58, 13:7, 14b:143, 14b:163, 16:3
+1:27, 4:57, 4:58, 13:7, 14b:143, 14b:163, 16:3, 21:3, 21:133
 
 ## 200 Fact
 
@@ -33,3 +33,5 @@ Places: the Academy. Older codex code: LOC-ACADEMY.
 | 430-1.1.14b.610.006 | 14b:163 |  |  |
 | 430-1.1.16.610.007 | 16:3 |  |  |
 | 430-1.1.16.610.008 | 16:49 |  |  |
+| 430-1.1.21.610.009 | 21:133 |  |  |
+| 430-1.1.22.610.010 | 22:31 | drilled there |  |

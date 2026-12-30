@@ -1,0 +1,20 @@
+# 100-125 Second teenager in Kain's hand
+
+People, one number each, named or not (thugs, bystanders, voices).
+
+| Concept | Book 1 count |
+|---|---|
+| 100 On the page | 1 |
+| 230 Body | 1 |
+
+## 100 On the page
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-125.1.24.100.001 | 24:161 | lines 161 to 171 |  |
+
+## 230 Body
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-125.1.24.230.001 | 24:163 | alive in his fist | First teenager in Kain's hand |

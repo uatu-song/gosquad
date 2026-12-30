@@ -1,0 +1,13 @@
+# 330-25 The CADENS personnel files
+
+Props: phones, drives, documents.
+
+| Concept | Book 1 count |
+|---|---|
+| 610 Used | 1 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 330-25.1.23.610.001 | 23:181 | Victor's face and legal name |  |

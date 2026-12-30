@@ -4,7 +4,7 @@ Abilities: trained skills.
 
 | Concept | Book 1 count |
 |---|---|
-| 300 Uses ability | 17 |
+| 300 Uses ability | 18 |
 | 310 Ability limit | 1 |
 
 ## 300 Uses ability
@@ -28,6 +28,7 @@ Abilities: trained skills.
 | 620-3.1.13.300.015 | 13:201 |  | Ahdia Bacchus |
 | 620-3.1.18.300.016 | 18:49 | enter the loading dock | Victor Hernandez, Ben Bukowski |
 | 620-3.1.18.300.017 | 18:71 | through the cordon on training | The Go Squad, Squad formations |
+| 620-3.1.22.300.018 | 22:25 | silent | The Go Squad |
 
 ## 310 Ability limit
 

@@ -4,23 +4,23 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 20 |
-| 110 Named | 249 |
-| 200 Fact | 52 |
-| 210 Looks | 12 |
-| 220 Wears | 11 |
-| 230 Body | 101 |
-| 240 Mind | 205 |
-| 300 Uses ability | 56 |
-| 310 Ability limit | 2 |
-| 400 Speaks | 253 |
-| 500 Relationship | 122 |
-| 600 Acts | 170 |
-| 610 Used | 22 |
-| 620 Knows | 40 |
-| 630 Setup | 15 |
+| 100 On the page | 24 |
+| 110 Named | 265 |
+| 200 Fact | 55 |
+| 210 Looks | 14 |
+| 220 Wears | 14 |
+| 230 Body | 128 |
+| 240 Mind | 215 |
+| 300 Uses ability | 61 |
+| 310 Ability limit | 4 |
+| 400 Speaks | 280 |
+| 500 Relationship | 135 |
+| 600 Acts | 193 |
+| 610 Used | 32 |
+| 620 Knows | 46 |
+| 630 Setup | 16 |
 | 640 Payoff | 1 |
-| 800 Theme | 118 |
+| 800 Theme | 135 |
 
 ## 100 On the page
 
@@ -46,10 +46,14 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.19.100.018 | 19:7 | lines 7 to 119 |  |
 | 100-12.1.19.100.019 | 19:121 | lines 121 to 161 |  |
 | 100-12.1.20.100.020 | 20:181 | lines 181 to 295 |  |
+| 100-12.1.24.100.021 | 24:1 | lines 1 to 39 |  |
+| 100-12.1.24.100.022 | 24:43 | lines 43 to 157 |  |
+| 100-12.1.24.100.023 | 24:161 | lines 161 to 171 |  |
+| 100-12.1.25.100.024 | 25:1 | lines 1 to 97 |  |
 
 ## 110 Named
 
-2:8, 2:10, 2:14, 2:19, 2:23, 2:26, 2:30, 2:32, 2:34, 2:37, 2:38, 2:40, 2:41, 2:42, 2:43, 2:46, 2:52, 2:53, 2:57, 2:60, 2:63, 2:66, 2:68, 2:73, 2:74, 2:76, 2:79, 2:80, 2:88, 2:89, 2:96, 2:97, 3:7, 3:8, 3:9, 3:11, 3:12, 3:13, 3:14, 3:16, 3:18, 3:21, 3:23, 3:30, 3:38, 3:40, 3:43, 3:46, 3:47, 3:49, 3:50, 3:52, 3:53, 3:54, 3:55, 3:57, 3:58, 3:61, 3:69, 3:74, 3:77, 3:81, 3:82, 3:83, 4:5, 4:7, 4:9, 4:12, 4:13, 4:15, 4:17, 4:22, 4:28, 4:30, 4:33, 4:37, 4:39, 4:41, 4:42, 4:44, 4:45, 5:5, 5:7, 5:9, 5:10, 5:11, 5:12, 5:13, 5:15, 5:19, 5:28, 5:30, 5:35, 5:47, 5:50, 5:54, 5:57, 5:58, 5:60, 5:62, 5:64, 5:66, 5:70, 5:71, 5:73, 5:79, 6:5, 6:10, 6:11, 6:13, 6:15, 6:16, 6:17, 6:19, 6:21, 6:22, 6:23, 6:24, 6:25, 6:26, 6:27, 6:28, 6:29, 6:30, 6:31, 6:32, 6:35, 6:37, 6:40, 7:5, 7:7, 7:12, 7:14, 7:16, 7:20, 7:23, 7:24, 7:25, 7:27, 7:28, 7:29, 7:30, 7:32, 7:36, 7:37, 8:27, 8:35, 8:40, 9:53, 12:119, 12:135, 13:5, 13:9, 13:37, 13:63, 13:81, 13:87, 13:101, 13:109, 13:115, 13:125, 13:135, 13:167, 13:171, 13:177, 13:203, 13:217, 13:221, 13:227, 13:241, 14a:17, 14a:19, 14a:25, 14a:57, 14a:83, 14b:1, 14b:59, 14b:61, 14b:63, 14b:65, 14b:79, 14b:99, 14b:107, 14b:113, 14b:143, 14b:145, 14b:155, 14b:161, 14b:163, 14b:171, 14b:187, 14b:203, 14b:213, 14b:219, 15:3, 15:9, 15:23, 15:27, 15:41, 15:49, 15:59, 15:73, 15:85, 15:157, 15:163, 15:195, 15:235, 15:265, 16:17, 16:49, 16:55, 16:77, 16:85, 16:131, 16:139, 16:153, 19:11, 19:13, 19:21, 19:25, 19:29, 19:41, 19:43, 19:51, 19:55, 19:77, 19:89, 19:91, 19:121, 20:27, 20:63, 20:113, 20:133, 20:137, 20:143, 20:145, 20:153, 20:159, 20:161, 20:177, 20:183, 20:203, 20:221, 20:235, 20:249, 20:267, 20:287, 20:293, 20:295
+2:8, 2:10, 2:14, 2:19, 2:23, 2:26, 2:30, 2:32, 2:34, 2:37, 2:38, 2:40, 2:41, 2:42, 2:43, 2:46, 2:52, 2:53, 2:57, 2:60, 2:63, 2:66, 2:68, 2:73, 2:74, 2:76, 2:79, 2:80, 2:88, 2:89, 2:96, 2:97, 3:7, 3:8, 3:9, 3:11, 3:12, 3:13, 3:14, 3:16, 3:18, 3:21, 3:23, 3:30, 3:38, 3:40, 3:43, 3:46, 3:47, 3:49, 3:50, 3:52, 3:53, 3:54, 3:55, 3:57, 3:58, 3:61, 3:69, 3:74, 3:77, 3:81, 3:82, 3:83, 4:5, 4:7, 4:9, 4:12, 4:13, 4:15, 4:17, 4:22, 4:28, 4:30, 4:33, 4:37, 4:39, 4:41, 4:42, 4:44, 4:45, 5:5, 5:7, 5:9, 5:10, 5:11, 5:12, 5:13, 5:15, 5:19, 5:28, 5:30, 5:35, 5:47, 5:50, 5:54, 5:57, 5:58, 5:60, 5:62, 5:64, 5:66, 5:70, 5:71, 5:73, 5:79, 6:5, 6:10, 6:11, 6:13, 6:15, 6:16, 6:17, 6:19, 6:21, 6:22, 6:23, 6:24, 6:25, 6:26, 6:27, 6:28, 6:29, 6:30, 6:31, 6:32, 6:35, 6:37, 6:40, 7:5, 7:7, 7:12, 7:14, 7:16, 7:20, 7:23, 7:24, 7:25, 7:27, 7:28, 7:29, 7:30, 7:32, 7:36, 7:37, 8:27, 8:35, 8:40, 9:53, 12:119, 12:135, 13:5, 13:9, 13:37, 13:63, 13:81, 13:87, 13:101, 13:109, 13:115, 13:125, 13:135, 13:167, 13:171, 13:177, 13:203, 13:217, 13:221, 13:227, 13:241, 14a:17, 14a:19, 14a:25, 14a:57, 14a:83, 14b:1, 14b:59, 14b:61, 14b:63, 14b:65, 14b:79, 14b:99, 14b:107, 14b:113, 14b:143, 14b:145, 14b:155, 14b:161, 14b:163, 14b:171, 14b:187, 14b:203, 14b:213, 14b:219, 15:3, 15:9, 15:23, 15:27, 15:41, 15:49, 15:59, 15:73, 15:85, 15:157, 15:163, 15:195, 15:235, 15:265, 16:17, 16:49, 16:55, 16:77, 16:85, 16:131, 16:139, 16:153, 19:11, 19:13, 19:21, 19:25, 19:29, 19:41, 19:43, 19:51, 19:55, 19:77, 19:89, 19:91, 19:121, 20:27, 20:63, 20:113, 20:133, 20:137, 20:143, 20:145, 20:153, 20:159, 20:161, 20:177, 20:183, 20:203, 20:221, 20:235, 20:249, 20:267, 20:287, 20:293, 20:295, 23:233, 24:27, 24:85, 24:101, 24:107, 24:143, 24:151, 24:161, 24:169, 25:7, 25:33, 25:53, 25:61, 25:85, 25:87, 25:95
 
 ## 200 Fact
 
@@ -107,6 +111,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.20.200.050 | 20:113 | maybe the only Temporalist who can stop them |  |
 | 100-12.1.20.200.051 | 20:227 | no job, twelve hours of TV, gas station food |  |
 | 100-12.1.20.200.052 | 20:233 | has saved every one of them |  |
+| 100-12.1.25.200.053 | 25:7 | Firas's big sister |  |
+| 100-12.1.25.200.054 | 25:37 | needed a drone to travel |  |
+| 100-12.1.25.200.055 | 25:73 | kept it secret from anger at Firas and shyness |  |
 
 ## 210 Looks
 
@@ -124,6 +131,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.19.210.010 | 19:7 | a small figure, one hand out |  |
 | 100-12.1.19.210.011 | 19:9 | shoulders squared, chin up, arm out as if holding a door |  |
 | 100-12.1.19.210.012 | 19:21 | matte black torn gear |  |
+| 100-12.1.24.210.013 | 24:161 | hospital gown, bare feet, hair loose, hands spread |  |
+| 100-12.1.25.210.014 | 25:5 | shoulders up, a wave |  |
 
 ## 220 Wears
 
@@ -140,6 +149,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.15.220.009 | 15:249 |  | Panic-button watch |
 | 100-12.1.15.220.010 | 15:261 |  | The domino mask |
 | 100-12.1.19.220.011 | 19:21 | torn at the shoulder; hanging off one corner | The Temporalist suit, The domino mask |
+| 100-12.1.24.220.012 | 24:9 |  | Ahdia's hoodie |
+| 100-12.1.24.220.013 | 24:161 |  | The hospital gown |
+| 100-12.1.25.220.014 | 25:19 |  | The hospital gown |
 
 ## 230 Body
 
@@ -246,6 +258,33 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.20.230.099 | 20:281 | cold, then warm, the Seed's cold "just less wrong" |  |
 | 100-12.1.20.230.100 | 20:283 | breathes deeper than in weeks |  |
 | 100-12.1.20.230.101 | 20:295 | outcome unknown |  |
+| 100-12.1.23.230.102 | 23:29 | in treatment, nearly died |  |
+| 100-12.1.23.230.103 | 23:147 |  |  |
+| 100-12.1.23.230.104 | 23:167 | surfaced and went under again |  |
+| 100-12.1.24.230.105 | 24:9 | heart and light together |  |
+| 100-12.1.24.230.106 | 24:35 | spread across every moment |  |
+| 100-12.1.24.230.107 | 24:43 | gasping, IV torn out |  |
+| 100-12.1.24.230.108 | 24:49 | out for twenty-six hours |  |
+| 100-12.1.24.230.109 | 24:53 |  |  |
+| 100-12.1.24.230.110 | 24:83 | bare feet, swaying |  |
+| 100-12.1.24.230.111 | 24:103 | severe cellular damage |  |
+| 100-12.1.24.230.112 | 24:111 | cold through her |  |
+| 100-12.1.24.230.113 | 24:117 | cells take the payment |  |
+| 100-12.1.24.230.114 | 24:141 | hands shaking |  |
+| 100-12.1.24.230.115 | 24:145 | thirty percent regeneration |  |
+| 100-12.1.24.230.116 | 24:151 | legs barely hold |  |
+| 100-12.1.24.230.117 | 24:161 | bare feet on broken glass |  |
+| 100-12.1.24.230.118 | 24:171 | arms shaking, nosebleed |  |
+| 100-12.1.25.230.119 | 25:19 | bare feet on glass, sweat, nosebleed, shaking |  |
+| 100-12.1.25.230.120 | 25:25 | bleeding |  |
+| 100-12.1.25.230.121 | 25:37 | rocks on her heels |  |
+| 100-12.1.25.230.122 | 25:53 | shaking hands |  |
+| 100-12.1.25.230.123 | 25:61 | blood at her lip |  |
+| 100-12.1.25.230.124 | 25:67 | swaying |  |
+| 100-12.1.25.230.125 | 25:71 | blood on her chin |  |
+| 100-12.1.25.230.126 | 25:87 | knees going, red teeth, light skips |  |
+| 100-12.1.25.230.127 | 25:89 |  |  |
+| 100-12.1.25.230.128 | 25:95 | the nod nearly drops her |  |
 
 ## 240 Mind
 
@@ -456,6 +495,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.20.240.203 | 20:267 | no answer |  |
 | 100-12.1.20.240.204 | 20:277 | resigned |  |
 | 100-12.1.20.240.205 | 20:295 | waiting |  |
+| 100-12.1.24.240.206 | 24:5 |  |  |
+| 100-12.1.24.240.207 | 24:27 | scared |  |
+| 100-12.1.24.240.208 | 24:67 | horrified |  |
+| 100-12.1.24.240.209 | 24:79 | afraid |  |
+| 100-12.1.24.240.210 | 24:131 | frustrated |  |
+| 100-12.1.25.240.211 | 25:5 | breaks first |  |
+| 100-12.1.25.240.212 | 25:7 | nervous jokes |  |
+| 100-12.1.25.240.213 | 25:23 | jokes |  |
+| 100-12.1.25.240.214 | 25:75 | loses the thread |  |
+| 100-12.1.25.240.215 | 25:87 | smiles |  |
 
 ## 300 Uses ability
 
@@ -517,6 +566,11 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.19.300.054 | 19:43 | palm to his sternum | Force amplification |
 | 100-12.1.19.300.055 | 19:45 | moves Ruth ten feet | Time power |
 | 100-12.1.19.300.056 | 19:49 |  | Hand to hand fighting |
+| 100-12.1.24.300.057 | 24:9 | the street rewinds with her pulse | Time power |
+| 100-12.1.24.300.058 | 24:109 | first push | Pushing time forward (speeding up) |
+| 100-12.1.24.300.059 | 24:111 | speeds herself | Pushing time forward (speeding up) |
+| 100-12.1.24.300.060 | 24:155 | gone | Pushing time forward (speeding up) |
+| 100-12.1.24.300.061 | 24:163 |  | Pushing time forward (speeding up) |
 
 ## 310 Ability limit
 
@@ -524,6 +578,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|---|---|
 | 100-12.1.13.310.001 | 13:1 | feels like being taken apart, "Every atom she owned screamed" | Translocation (FAERIS) |
 | 100-12.1.14a.310.002 | 14a:117 | pleading, not commanding, releases it | Time power |
+| 100-12.1.24.310.003 | 24:13 | "You can't freeze moments. Only delay them." | Time power |
+| 100-12.1.25.310.004 | 25:89 | can't hold forever | Pushing time forward (speeding up) |
 
 ## 400 Speaks
 
@@ -782,6 +838,33 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.20.400.251 | 20:283 | Thank you, |  |
 | 100-12.1.20.400.252 | 20:289 | Ruth? |  |
 | 100-12.1.20.400.253 | 20:293 | Don't tell him, |  |
+| 100-12.1.24.400.254 | 24:27 | I'm scared, |  |
+| 100-12.1.24.400.255 | 24:51 | What happened? |  |
+| 100-12.1.24.400.256 | 24:55 | Where's Ruth? |  |
+| 100-12.1.24.400.257 | 24:59 | Where's Ruth? |  |
+| 100-12.1.24.400.258 | 24:63 | Left where? |  |
+| 100-12.1.24.400.259 | 24:67 | What the hell is that? |  |
+| 100-12.1.24.400.260 | 24:75 | They don't have powers, |  |
+| 100-12.1.24.400.261 | 24:79 | They're going to die. |  |
+| 100-12.1.24.400.262 | 24:87 | I need the treatment. |  |
+| 100-12.1.24.400.263 | 24:93 | Give me the treatment. |  |
+| 100-12.1.24.400.264 | 24:101 | I don't have six months, |  |
+| 100-12.1.24.400.265 | 24:131 | It's not like there's a dial I can turn! |  |
+| 100-12.1.24.400.266 | 24:143 | Did it work? |  |
+| 100-12.1.25.400.267 | 25:1 | Go, |  |
+| 100-12.1.25.400.268 | 25:7 | Uh . . . hi, guys, first-time caller, long-time fan, I'm Ahdia, Firas' |  |
+| 100-12.1.25.400.269 | 25:23 | Yeah, what gave it away? |  |
+| 100-12.1.25.400.270 | 25:27 | Oh, about that, yeah, turns out I could do it all along. |  |
+| 100-12.1.25.400.271 | 25:33 | Oh, yeah, look at you, Gloom Girl, penny for the pretty lady, |  |
+| 100-12.1.25.400.272 | 25:37 | To be fair, I just figured out that I could about fifteen minutes ago. |  |
+| 100-12.1.25.400.273 | 25:53 | Okay, whoa, hold on. |  |
+| 100-12.1.25.400.274 | 25:57 | And she's been trying to help me not die, so maybe we could table the  |  |
+| 100-12.1.25.400.275 | 25:61 | It's not her fault, |  |
+| 100-12.1.25.400.276 | 25:65 | Look, I know what you're thinking. Why didn't she tell you? Why all th |  |
+| 100-12.1.25.400.277 | 25:69 | And I didn't want you to know that someone like me had powers when you |  |
+| 100-12.1.25.400.278 | 25:73 | But you guys? You've been doing this with no powers at all. Just . . . |  |
+| 100-12.1.25.400.279 | 25:77 | I started wanting you guys to look all enhanced and amazing because .  |  |
+| 100-12.1.25.400.280 | 25:89 | I can hold this, |  |
 
 ## 500 Relationship
 
@@ -909,6 +992,19 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.20.500.120 | 20:271 |  | Ruth Carter |
 | 100-12.1.20.500.121 | 20:283 | thanks her | Ruth Carter |
 | 100-12.1.20.500.122 | 20:293 |  | Firas Bacchus |
+| 100-12.1.23.500.123 | 23:121 | thinks they're worth dying for | The Go Squad |
+| 100-12.1.23.500.124 | 23:233 |  | Ruth Carter |
+| 100-12.1.24.500.125 | 24:45 |  | Dr. Ryu Matsuda |
+| 100-12.1.24.500.126 | 24:79 | "They're going to die." | The Go Squad |
+| 100-12.1.24.500.127 | 24:169 | names her | Ruth Carter |
+| 100-12.1.25.500.128 | 25:1 | sends it off, "your mama" | FAERIS drone (the unit that tracks Ahdia) |
+| 100-12.1.25.500.129 | 25:21 |  | Ruth Carter |
+| 100-12.1.25.500.130 | 25:33 |  | Tess Whitford |
+| 100-12.1.25.500.131 | 25:53 | defends her | Ruth Carter |
+| 100-12.1.25.500.132 | 25:57 |  | Ruth Carter |
+| 100-12.1.25.500.133 | 25:61 | "It's not her fault" | Ruth Carter |
+| 100-12.1.25.500.134 | 25:73 |  | Firas Bacchus |
+| 100-12.1.25.500.135 | 25:77 | "even without me" | The Go Squad |
 
 ## 600 Acts
 
@@ -1084,6 +1180,29 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.20.600.168 | 20:273 | asks how long |  |
 | 100-12.1.20.600.169 | 20:287 | stops her |  |
 | 100-12.1.20.600.170 | 20:289 |  |  |
+| 100-12.1.23.600.171 | 23:161 | has woken and asked |  |
+| 100-12.1.24.600.172 | 24:3 | stands in it |  |
+| 100-12.1.24.600.173 | 24:13 | tries to stop it |  |
+| 100-12.1.24.600.174 | 24:15 | falls |  |
+| 100-12.1.24.600.175 | 24:35 | reaches for it | The red door: pushing instead of pulling |
+| 100-12.1.24.600.176 | 24:47 | gets up |  |
+| 100-12.1.24.600.177 | 24:51 | asks what happened |  |
+| 100-12.1.24.600.178 | 24:55 | asks for Ruth |  |
+| 100-12.1.24.600.179 | 24:59 | asks again |  |
+| 100-12.1.24.600.180 | 24:63 | asks where |  |
+| 100-12.1.24.600.181 | 24:87 | demands the treatment |  |
+| 100-12.1.24.600.182 | 24:93 | demands it again |  |
+| 100-12.1.24.600.183 | 24:101 | "I don't have six months" |  |
+| 100-12.1.24.600.184 | 24:107 | lines them up |  |
+| 100-12.1.24.600.185 | 24:143 | asks if it worked |  |
+| 100-12.1.24.600.186 | 24:157 | vanished |  |
+| 100-12.1.25.600.187 | 25:7 | introduces herself |  |
+| 100-12.1.25.600.188 | 25:27 | explains she's speeding them up | Pushing time forward (speeding up) |
+| 100-12.1.25.600.189 | 25:37 |  |  |
+| 100-12.1.25.600.190 | 25:57 |  |  |
+| 100-12.1.25.600.191 | 25:63 | starts again |  |
+| 100-12.1.25.600.192 | 25:65 |  |  |
+| 100-12.1.25.600.193 | 25:89 | asks for a plan |  |
 
 ## 610 Used
 
@@ -1111,6 +1230,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.15.610.020 | 15:77 |  | Surveillance and being watched |
 | 100-12.1.15.610.021 | 15:253 | anonymity | The Go Squad's identities are secret |
 | 100-12.1.16.610.022 | 16:117 |  | Worthy vs useful |
+| 100-12.1.23.610.023 | 23:69 | in a bed under the building |  |
+| 100-12.1.23.610.024 | 23:151 |  | You don't have to fix things for others |
+| 100-12.1.24.610.025 | 24:5 | nothing answers, then it leans | The Hyper Seed |
+| 100-12.1.24.610.026 | 24:111 | first dose | The eight autoinjectors |
+| 100-12.1.24.610.027 | 24:117 | second and third | The eight autoinjectors |
+| 100-12.1.24.610.028 | 24:123 | fourth | The eight autoinjectors |
+| 100-12.1.24.610.029 | 24:129 | fifth | The eight autoinjectors |
+| 100-12.1.24.610.030 | 24:135 | sixth and seventh | The eight autoinjectors |
+| 100-12.1.24.610.031 | 24:171 |  | Worthy vs useful |
+| 100-12.1.25.610.032 | 25:65 |  | Avoidance vs action |
 
 ## 620 Knows
 
@@ -1156,6 +1285,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.19.620.038 | 19:83 |  |  |
 | 100-12.1.20.620.039 | 20:161 | Bourn told her | FAERIS learns to enhance without Ahdia |
 | 100-12.1.20.620.040 | 20:185 | remembers the docks |  |
+| 100-12.1.23.620.041 | 23:165 | about Kain |  |
+| 100-12.1.24.620.042 | 24:17 |  |  |
+| 100-12.1.24.620.043 | 24:65 | sees Kain |  |
+| 100-12.1.24.620.044 | 24:69 |  |  |
+| 100-12.1.24.620.045 | 24:75 | they have no powers |  |
+| 100-12.1.24.620.046 | 24:109 | only the direction is new |  |
 
 ## 630 Setup
 
@@ -1176,6 +1311,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.14b.630.013 | 14b:11 | "this costs you" | Freezing time costs Ahdia something |
 | 100-12.1.14b.630.014 | 14b:35 |  | Freezing time costs Ahdia something |
 | 100-12.1.14b.630.015 | 14b:81 | only the burn | Selective time control of her own body |
+| 100-12.1.24.630.016 | 24:141 | hides the eighth in her fist | Ahdia keeps the eighth dose |
 
 ## 640 Payoff
 
@@ -1305,3 +1441,20 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.20.800.116 | 20:249 | looks at the vial instead | Avoidance vs action |
 | 100-12.1.20.800.117 | 20:269 |  | Worthy vs useful |
 | 100-12.1.20.800.118 | 20:293 | "Don't tell him" | Secrets and their cost |
+| 100-12.1.23.800.119 | 23:25 | thought it was worth her life | Power and what it costs the body, Worthy vs useful |
+| 100-12.1.23.800.120 | 23:117 |  | Power and what it costs the body |
+| 100-12.1.23.800.121 | 23:165 | already asking to deploy | You don't have to fix things for others |
+| 100-12.1.23.800.122 | 23:169 |  | Power and what it costs the body |
+| 100-12.1.24.800.123 | 24:13 |  | Avoidance vs action |
+| 100-12.1.24.800.124 | 24:15 | moments that never stopped waiting | Avoidance vs action |
+| 100-12.1.24.800.125 | 24:19 |  | Grief and how to carry it |
+| 100-12.1.24.800.126 | 24:31 | everything she had avoided | Avoidance vs action |
+| 100-12.1.24.800.127 | 24:87 |  | You don't have to fix things for others |
+| 100-12.1.24.800.128 | 24:141 |  | Secrets and their cost |
+| 100-12.1.24.800.129 | 24:151 | hides the cost | Secrets and their cost |
+| 100-12.1.24.800.130 | 24:171 | pays standing | Power and what it costs the body |
+| 100-12.1.25.800.131 | 25:57 | table it | Avoidance vs action |
+| 100-12.1.25.800.132 | 25:65 | "I asked her not to."; "actual heroes" | Secrets and their cost, Worthy vs useful, Ordinary people choosing to act |
+| 100-12.1.25.800.133 | 25:69 | "Like I didn't deserve it." | Worthy vs useful, Secrets and their cost |
+| 100-12.1.25.800.134 | 25:73 | "guts and gear and giving a damn" | Ordinary people choosing to act |
+| 100-12.1.25.800.135 | 25:77 |  | Ordinary people choosing to act |

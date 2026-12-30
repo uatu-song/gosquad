@@ -1,0 +1,13 @@
+# 330-19 The photo in Whitford's frame
+
+Props: phones, drives, documents.
+
+| Concept | Book 1 count |
+|---|---|
+| 200 Fact | 1 |
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 330-19.1.21.200.001 | 21:19 | both parents and a cake, behind her school photo |  |

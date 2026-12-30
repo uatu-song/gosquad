@@ -4,17 +4,17 @@ Organizations: police, military, government. Older codex code: ORG-CCPD.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 6 |
+| 110 Named | 8 |
 | 200 Fact | 9 |
 | 500 Relationship | 1 |
 | 600 Acts | 4 |
-| 610 Used | 2 |
+| 610 Used | 3 |
 | 620 Knows | 1 |
-| 800 Theme | 17 |
+| 800 Theme | 18 |
 
 ## 110 Named
 
-1:9, 12:77, 16:9, 17:67, 18:65, 19:107
+1:9, 12:77, 16:9, 17:67, 18:65, 19:107, 23:201, 24:163
 
 ## 200 Fact
 
@@ -51,6 +51,7 @@ Organizations: police, military, government. Older codex code: ORG-CCPD.
 |---|---|---|---|
 | 520-1.1.08.610.001 | 8:36 | expected |  |
 | 520-1.1.19.610.002 | 19:107 |  |  |
+| 520-1.1.23.610.003 | 23:201 |  |  |
 
 ## 620 Knows
 
@@ -79,3 +80,4 @@ Organizations: police, military, government. Older codex code: ORG-CCPD.
 | 520-1.1.16.800.015 | 16:53 |  | Institutions fail the people they serve |
 | 520-1.1.16.800.016 | 16:139 |  | Institutions fail the people they serve |
 | 520-1.1.17.800.017 | 17:71 | institutional credibility | Chief John Whitford, Institutions fail the people they serve |
+| 520-1.1.21.800.018 | 21:125 |  | Institutions fail the people they serve |

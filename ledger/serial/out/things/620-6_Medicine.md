@@ -4,7 +4,7 @@ Abilities: trained skills.
 
 | Concept | Book 1 count |
 |---|---|
-| 300 Uses ability | 29 |
+| 300 Uses ability | 31 |
 | 610 Used | 1 |
 
 ## 300 Uses ability
@@ -40,6 +40,8 @@ Abilities: trained skills.
 | 620-6.1.20.300.027 | 20:79 |  | Ruth Carter |
 | 620-6.1.20.300.028 | 20:107 | the art of dosing | Ruth Carter |
 | 620-6.1.20.300.029 | 20:257 | "Same art." | Ruth Carter |
+| 620-6.1.23.300.030 | 23:19 | reads his face | Ruth Carter |
+| 620-6.1.25.300.031 | 25:19 |  | Ruth Carter |
 
 ## 610 Used
 

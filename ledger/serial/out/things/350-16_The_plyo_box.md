@@ -4,12 +4,12 @@ Props: personal and household.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 2 |
-| 610 Used | 2 |
+| 110 Named | 3 |
+| 610 Used | 3 |
 
 ## 110 Named
 
-12:5, 12:183
+12:5, 12:183, 21:25
 
 ## 610 Used
 
@@ -17,3 +17,4 @@ Props: personal and household.
 |---|---|---|---|
 | 350-16.1.12.610.001 | 12:5 |  | Firas Bacchus |
 | 350-16.1.12.610.002 | 12:183 |  |  |
+| 350-16.1.21.610.003 | 21:25 |  |  |

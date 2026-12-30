@@ -6383,6 +6383,7 @@ code	thing	concept	chapter:line	what	with
 311-10.1.16.610.001	Police weapons at the raid	Used	16:41		
 910-1.1.16.700.129	The story clock	Time	16:41	nights later, the raid	
 440-8.1.16.110.003	The surveillance bunker	Named	16:43		
+313-7.1.16.110.001	The chair armrests	Named	16:43		
 100-12.1.16.230.064	Ahdia Bacchus	Body	16:43	a pull in her chest, grips the armrest	
 100-12.1.16.800.087	Ahdia Bacchus	Theme	16:43		810-9 Power and what it costs the body
 810-9.1.16.800.013	Power and what it costs the body	Theme	16:43		100-12 Ahdia Bacchus
@@ -7641,8 +7642,8 @@ code	thing	concept	chapter:line	what	with
 100-20.1.18.200.007	Victor Hernandez	Fact	18:97	never stays clear	
 100-20.1.18.400.025	Victor Hernandez	Speaks	18:97	It's a goddamn tank!	
 100-20.1.18.600.014	Victor Hernandez	Acts	18:97		
-100-20.1.18.610.007	Victor Hernandez	Used	18:97	charges	313-7 Victor's staff at the docks
-313-7.1.18.610.001	Victor's staff at the docks	Used	18:97	charges	100-20 Victor Hernandez
+100-20.1.18.610.007	Victor Hernandez	Used	18:97	charges	313-8 Victor's staff at the docks
+313-8.1.18.610.001	Victor's staff at the docks	Used	18:97	charges	100-20 Victor Hernandez
 100-2.1.18.110.233	Ruth Carter	Named	18:99		
 100-20.1.18.110.050	Victor Hernandez	Named	18:99		
 100-20.1.18.230.004	Victor Hernandez	Body	18:99	elbow broken, shoulder out	
@@ -7650,7 +7651,7 @@ code	thing	concept	chapter:line	what	with
 610-13.1.18.300.002	Tank strength	Uses ability	18:99	breaks Victor's arm	100-85 The Tank at the docks
 100-2.1.18.300.039	Ruth Carter	Uses ability	18:99		620-6 Medicine
 620-6.1.18.300.015	Medicine	Uses ability	18:99		100-2 Ruth Carter
-313-7.1.18.610.002	Victor's staff at the docks	Used	18:99		
+313-8.1.18.610.002	Victor's staff at the docks	Used	18:99		
 100-19.1.18.110.086	Tess Whitford	Named	18:101		
 100-20.1.18.110.051	Victor Hernandez	Named	18:101		
 100-19.1.18.400.038	Tess Whitford	Speaks	18:101	Victor!	
@@ -8809,3 +8810,2519 @@ code	thing	concept	chapter:line	what	with
 100-2.1.20.620.043	Ruth Carter	Knows	20:295	keeps it, doesn't ask who	720-17 Firas doesn't know Ahdia is alive
 720-17.1.20.620.001	Firas doesn't know Ahdia is alive	Knows	20:295	keeps it, doesn't ask who	100-2 Ruth Carter
 910-1.1.20.700.194	The story clock	Time	20:295	a few hours to know	
+100-19.1.21.100.014	Tess Whitford	On the page	21:1	lines 1 to 287	
+260-3.1.21.610.002	The EMP	Used	21:1		
+510-1.1.21.800.017	The Go Squad	Theme	21:1	nobody talks about losing the powers	810-6 Avoidance vs action
+810-6.1.21.800.044	Avoidance vs action	Theme	21:1	nobody talks about losing the powers	510-1 The Go Squad
+430-1.1.21.110.008	The parkour school (the Academy)	Named	21:3		
+100-19.1.21.110.091	Tess Whitford	Named	21:3		
+410-12.1.21.110.014	The docks, Caledonia Harbor	Named	21:3		
+250-17.1.21.110.001	Tess's phone tripod	Named	21:3		
+100-19.1.21.240.019	Tess Whitford	Mind	21:3	terrified, joking	
+100-19.1.21.300.010	Tess Whitford	Uses ability	21:3		620-13 Tess's filming and reading people
+620-13.1.21.300.001	Tess's filming and reading people	Uses ability	21:3		100-19 Tess Whitford
+100-19.1.21.400.040	Tess Whitford	Speaks	21:3	Hey guys, it's your girl, Gloomy. If you're watching this, I'm either 	
+430-3.1.21.610.001	The room over the Academy office	Used	21:3		350-45 Tess's energy-drink cans, 350-46 The mattress and duffel upstairs
+350-45.1.21.610.001	Tess's energy-drink cans	Used	21:3		430-3 The room over the Academy office, 350-46 The mattress and duffel upstairs
+350-46.1.21.610.001	The mattress and duffel upstairs	Used	21:3		430-3 The room over the Academy office, 350-45 Tess's energy-drink cans
+100-19.1.21.610.020	Tess Whitford	Used	21:3	records herself	330-17 Tess's phone, 250-17 Tess's phone tripod
+330-17.1.21.610.003	Tess's phone	Used	21:3	records herself	100-19 Tess Whitford, 250-17 Tess's phone tripod
+250-17.1.21.610.001	Tess's phone tripod	Used	21:3	records herself	100-19 Tess Whitford, 330-17 Tess's phone
+910-1.1.21.700.195	The story clock	Time	21:3	since the docks	
+100-2.1.21.110.306	Ruth Carter	Named	21:5		
+410-12.1.21.110.015	The docks, Caledonia Harbor	Named	21:5		
+100-19.1.21.240.020	Tess Whitford	Mind	21:5	lonely	
+100-19.1.21.400.041	Tess Whitford	Speaks	21:5	It's been one day since the docks. Since the tank cop almost killed us	
+100-2.1.21.600.135	Ruth Carter	Acts	21:5	missing	
+100-85.1.21.610.001	The Tank at the docks	Used	21:5		
+710-44.1.21.630.001	Ruth returns with CADENS	Setup	21:5	Gale has disappeared	
+910-1.1.21.700.196	The story clock	Time	21:5	one day since the docks	
+100-16.1.21.110.047	Ben Bukowski	Named	21:7		
+250-17.1.21.110.002	Tess's phone tripod	Named	21:7		
+100-19.1.21.230.011	Tess Whitford	Body	21:7	dizzy, stomach late	
+100-19.1.21.300.011	Tess Whitford	Uses ability	21:7	slow, hurts	610-11 Tess's teleportation (by FAERIS)
+610-11.1.21.300.004	Tess's teleportation (by FAERIS)	Uses ability	21:7	slow, hurts	100-19 Tess Whitford
+100-19.1.21.310.001	Tess Whitford	Ability limit	21:7	slower since the docks	610-11 Tess's teleportation (by FAERIS)
+610-11.1.21.310.001	Tess's teleportation (by FAERIS)	Ability limit	21:7	slower since the docks	100-19 Tess Whitford
+100-19.1.21.400.042	Tess Whitford	Speaks	21:7	See? Mine still works. Nobody can tell me why. Knight says if powers c	
+100-16.1.21.600.015	Ben Bukowski	Acts	21:7	guesses somebody had the switch	
+720-9.1.21.630.005	Ahdia caused the squad's "powers"	Setup	21:7	"really expensive invisible support"	
+100-19.1.21.240.021	Tess Whitford	Mind	21:9		
+100-19.1.21.400.043	Tess Whitford	Speaks	21:9	That's what's breaking everyone. Not that we lost our powers. That we 	
+720-9.1.21.630.006	Ahdia caused the squad's "powers"	Setup	21:9		
+100-19.1.21.800.019	Tess Whitford	Theme	21:9	"maybe never had them"	810-11 Worthy vs useful
+810-11.1.21.800.048	Worthy vs useful	Theme	21:9	"maybe never had them"	100-19 Tess Whitford
+100-16.1.21.110.048	Ben Bukowski	Named	21:11		
+100-20.1.21.110.056	Victor Hernandez	Named	21:11		
+100-21.1.21.110.074	Leah Turner	Named	21:11		
+100-20.1.21.200.008	Victor Hernandez	Fact	21:11	powers gone	100-16 Ben Bukowski, 100-21 Leah Turner
+100-16.1.21.200.008	Ben Bukowski	Fact	21:11	powers gone	100-20 Victor Hernandez, 100-21 Leah Turner
+100-21.1.21.200.009	Leah Turner	Fact	21:11	powers gone	100-20 Victor Hernandez, 100-16 Ben Bukowski
+100-19.1.21.200.020	Tess Whitford	Fact	21:11	watching people predates the mask	
+100-20.1.21.240.010	Victor Hernandez	Mind	21:11	angry	
+100-21.1.21.240.018	Leah Turner	Mind	21:11	quiet	
+100-19.1.21.300.012	Tess Whitford	Uses ability	21:11	reads her team	620-13 Tess's filming and reading people
+620-13.1.21.300.002	Tess's filming and reading people	Uses ability	21:11	reads her team	100-19 Tess Whitford
+100-19.1.21.400.044	Tess Whitford	Speaks	21:11	Sable's strength? Gone. He's dealing with it by being pissed at litera	
+100-16.1.21.800.004	Ben Bukowski	Theme	21:11	over-planning so he won't feel	810-6 Avoidance vs action
+810-6.1.21.800.045	Avoidance vs action	Theme	21:11	over-planning so he won't feel	100-16 Ben Bukowski
+100-2.1.21.110.307	Ruth Carter	Named	21:13		
+410-12.1.21.110.016	The docks, Caledonia Harbor	Named	21:13		
+100-19.1.21.400.045	Tess Whitford	Speaks	21:13	And Gale . . . nothing since the docks. She won't answer and we don't 	
+100-19.1.21.500.023	Tess Whitford	Relationship	21:13	afraid for her	100-2 Ruth Carter
+100-2.1.21.500.090	Ruth Carter	Relationship	21:13	afraid for her	100-19 Tess Whitford
+100-2.1.21.600.136	Ruth Carter	Acts	21:13	no contact since the docks	
+100-19.1.21.800.020	Tess Whitford	Theme	21:13	"Can't think about that."	810-6 Avoidance vs action
+810-6.1.21.800.046	Avoidance vs action	Theme	21:13	"Can't think about that."	100-19 Tess Whitford
+100-1.1.21.110.170	Firas Bacchus	Named	21:15		
+100-23.1.21.110.081	Harding Kain	Named	21:15		
+100-22.1.21.110.011	Dr. Jericho	Named	21:15		
+410-10.1.21.110.004	Natural History Museum	Named	21:15		
+410-12.1.21.110.017	The docks, Caledonia Harbor	Named	21:15		
+100-22.1.21.200.003	Dr. Jericho	Fact	21:15	the artifact expert	
+510-1.1.21.200.016	The Go Squad	Fact	21:15	four people, three without powers	
+100-1.1.21.230.050	Firas Bacchus	Body	21:15	bleeding through his bandages	
+100-19.1.21.400.046	Tess Whitford	Speaks	21:15	Firas suggested we rescue Dr. Jericho. The artifact expert who got kid	
+710-38.1.21.610.001	The Heart will be used on people	Used	21:15		
+320-6.1.21.610.004	The Heart of Tamois	Used	21:15	"The Tamois Heart"	
+710-6.1.21.610.003	Firas's recovery	Used	21:15	not healed	
+100-19.1.21.620.002	Tess Whitford	Knows	21:15	thinks the Heart made the docks Tank	
+710-45.1.21.630.001	Rescue Dr. Jericho	Setup	21:15	Firas's plan	
+100-1.1.21.800.023	Firas Bacchus	Theme	21:15	won't admit he isn't healed	810-6 Avoidance vs action
+810-6.1.21.800.047	Avoidance vs action	Theme	21:15	won't admit he isn't healed	100-1 Firas Bacchus
+100-19.1.21.240.022	Tess Whitford	Mind	21:17	laugh fails	
+100-19.1.21.400.047	Tess Whitford	Speaks	21:17	Great plan, right? Super tactical. I'm sure nothing will go wrong.	
+100-19.1.21.500.024	Tess Whitford	Relationship	21:17	"tell my dad I tried"	100-32 Chief John Whitford
+100-32.1.21.500.008	Chief John Whitford	Relationship	21:17	"tell my dad I tried"	100-19 Tess Whitford
+710-46.1.21.630.001	The photo folded in Whitford's frame	Setup	21:17		
+100-19.1.21.800.021	Tess Whitford	Theme	21:17		810-11 Worthy vs useful
+810-11.1.21.800.049	Worthy vs useful	Theme	21:17		100-19 Tess Whitford
+330-19.1.21.200.001	The photo in Whitford's frame	Fact	21:19	both parents and a cake, behind her school photo	
+100-19.1.21.240.023	Tess Whitford	Mind	21:19	wipes her face	
+100-19.1.21.400.048	Tess Whitford	Speaks	21:19	Team's meeting downstairs in five. Time to find out if we're brave or 	
+100-19.1.21.500.025	Tess Whitford	Relationship	21:19	never says his name	100-32 Chief John Whitford
+100-32.1.21.500.009	Chief John Whitford	Relationship	21:19	never says his name	100-19 Tess Whitford
+100-19.1.21.600.024	Tess Whitford	Acts	21:19		
+100-86.1.21.610.001	Tess's mother	Used	21:19		
+710-46.1.21.630.002	The photo folded in Whitford's frame	Setup	21:19		
+910-1.1.21.700.197	The story clock	Time	21:19	years ago	
+100-19.1.21.300.013	Tess Whitford	Uses ability	21:23	documentary mode	620-13 Tess's filming and reading people
+620-13.1.21.300.003	Tess's filming and reading people	Uses ability	21:23	documentary mode	100-19 Tess Whitford
+100-19.1.21.610.021	Tess Whitford	Used	21:23		330-17 Tess's phone
+330-17.1.21.610.004	Tess's phone	Used	21:23		100-19 Tess Whitford
+100-16.1.21.100.009	Ben Bukowski	On the page	21:25	lines 25 to 117	
+100-1.1.21.100.010	Firas Bacchus	On the page	21:25	lines 25 to 117	
+100-20.1.21.100.010	Victor Hernandez	On the page	21:25	lines 25 to 117	
+100-21.1.21.100.011	Leah Turner	On the page	21:25	lines 25 to 117	
+100-1.1.21.110.171	Firas Bacchus	Named	21:25		
+100-19.1.21.110.092	Tess Whitford	Named	21:25		
+100-20.1.21.110.057	Victor Hernandez	Named	21:25		
+100-21.1.21.110.075	Leah Turner	Named	21:25		
+350-16.1.21.110.003	The plyo box	Named	21:25		
+100-21.1.21.210.004	Leah Turner	Looks	21:25	arms crossed	
+100-1.1.21.230.051	Firas Bacchus	Body	21:25	pretending not to need the chair	
+100-21.1.21.240.019	Leah Turner	Mind	21:25	terror with nowhere to go	
+100-19.1.21.300.014	Tess Whitford	Uses ability	21:25		620-13 Tess's filming and reading people
+620-13.1.21.300.004	Tess's filming and reading people	Uses ability	21:25		100-19 Tess Whitford
+100-20.1.21.610.009	Victor Hernandez	Used	21:25		350-47 The gear bag
+350-47.1.21.610.001	The gear bag	Used	21:25		100-20 Victor Hernandez
+350-16.1.21.610.003	The plyo box	Used	21:25		
+330-20.1.21.610.001	The planning laptop	Used	21:25		
+910-1.1.21.700.198	The story clock	Time	21:25	since breakfast	
+100-16.1.21.110.049	Ben Bukowski	Named	21:27		
+100-23.1.21.110.082	Harding Kain	Named	21:27		
+450-6.1.21.110.001	Kain's mansion	Named	21:27		
+450-6.1.21.200.001	Kain's mansion	Fact	21:27	three entry points	
+100-16.1.21.300.009	Ben Bukowski	Uses ability	21:27		620-7 Tactics and planning
+620-7.1.21.300.011	Tactics and planning	Uses ability	21:27		100-16 Ben Bukowski
+100-16.1.21.400.025	Ben Bukowski	Speaks	21:27	Okay,	
+100-16.1.21.610.008	Ben Bukowski	Used	21:27		330-20 The planning laptop
+330-20.1.21.610.002	The planning laptop	Used	21:27		100-16 Ben Bukowski
+190-26.1.21.610.001	Donors and politicians at the gala	Used	21:27		
+710-45.1.21.630.002	Rescue Dr. Jericho	Setup	21:27		
+910-1.1.21.700.199	The story clock	Time	21:27	gala tomorrow night	
+100-1.1.21.110.172	Firas Bacchus	Named	21:29		
+100-19.1.21.110.093	Tess Whitford	Named	21:29		
+100-23.1.21.110.083	Harding Kain	Named	21:29		
+100-22.1.21.110.012	Dr. Jericho	Named	21:29		
+100-1.1.21.230.052	Firas Bacchus	Body	21:29	pain across the ribs	
+100-1.1.21.300.018	Firas Bacchus	Uses ability	21:29		620-7 Tactics and planning
+620-7.1.21.300.012	Tactics and planning	Uses ability	21:29		100-1 Firas Bacchus
+100-1.1.21.400.088	Firas Bacchus	Speaks	21:29	We need someone inside distracting Kain,	
+100-19.1.21.500.026	Tess Whitford	Relationship	21:29	watches	100-1 Firas Bacchus
+100-1.1.21.500.095	Firas Bacchus	Relationship	21:29	watches	100-19 Tess Whitford
+100-1.1.21.600.061	Firas Bacchus	Acts	21:29	looks at Leah for the bait	
+100-21.1.21.240.020	Leah Turner	Mind	21:31	refuses	
+100-21.1.21.400.041	Leah Turner	Speaks	21:31	No.	
+100-16.1.21.110.050	Ben Bukowski	Named	21:33		
+100-21.1.21.110.076	Leah Turner	Named	21:33		
+100-16.1.21.400.026	Ben Bukowski	Speaks	21:33	Leah—	
+100-16.1.21.600.016	Ben Bukowski	Acts	21:33	tries	
+100-21.1.21.240.021	Leah Turner	Mind	21:35	refuses	
+100-21.1.21.400.042	Leah Turner	Speaks	21:35	I said no.	
+100-19.1.21.110.094	Tess Whitford	Named	21:37		
+100-20.1.21.110.058	Victor Hernandez	Named	21:37		
+350-47.1.21.110.001	The gear bag	Named	21:37		
+100-20.1.21.400.026	Victor Hernandez	Speaks	21:37	You're the only one who can pull it off.	
+100-20.1.21.600.015	Victor Hernandez	Acts	21:37	won't look at her	
+100-19.1.21.600.025	Tess Whitford	Acts	21:37	films it	
+450-6.1.21.110.002	Kain's mansion	Named	21:39		
+100-21.1.21.240.022	Leah Turner	Mind	21:39	disgusted	
+100-21.1.21.400.043	Leah Turner	Speaks	21:39	Pull off what, exactly? Playing dress-up for a billionaire creep while	
+100-21.1.21.600.022	Leah Turner	Acts	21:39		
+100-1.1.21.110.173	Firas Bacchus	Named	21:41		
+100-1.1.21.400.089	Firas Bacchus	Speaks	21:41	We need you,	
+100-1.1.21.600.062	Firas Bacchus	Acts	21:41		
+100-23.1.21.110.084	Harding Kain	Named	21:43		
+100-21.1.21.400.044	Leah Turner	Speaks	21:43	You need me to put on a tight dress and smile while Kain ogles me for 	
+100-21.1.21.600.023	Leah Turner	Acts	21:43	names what they want	
+100-1.1.21.110.174	Firas Bacchus	Named	21:45		
+100-2.1.21.110.308	Ruth Carter	Named	21:45		
+100-22.1.21.110.013	Dr. Jericho	Named	21:45		
+100-1.1.21.240.051	Firas Bacchus	Mind	21:45	owns the ask	
+100-1.1.21.400.090	Firas Bacchus	Speaks	21:45	Yeah. That's what we need. And I hate asking. But Jericho might be our	
+100-1.1.21.500.096	Firas Bacchus	Relationship	21:45	honest with her	100-21 Leah Turner
+100-21.1.21.500.023	Leah Turner	Relationship	21:45	honest with her	100-1 Firas Bacchus
+100-2.1.21.610.051	Ruth Carter	Used	21:45		
+710-45.1.21.630.003	Rescue Dr. Jericho	Setup	21:45		
+100-21.1.21.110.077	Leah Turner	Named	21:47		
+100-21.1.21.200.010	Leah Turner	Fact	21:47	will break his hand	
+100-21.1.21.400.045	Leah Turner	Speaks	21:47	Fine,	
+100-21.1.21.600.024	Leah Turner	Acts	21:47	agrees on her terms	
+340-24.1.21.610.001	Leah's red dress	Used	21:47		
+100-1.1.21.110.175	Firas Bacchus	Named	21:49		
+100-1.1.21.400.091	Firas Bacchus	Speaks	21:49	Deal,	
+100-1.1.21.500.097	Firas Bacchus	Relationship	21:49	"Deal"	100-21 Leah Turner
+100-21.1.21.500.024	Leah Turner	Relationship	21:49	"Deal"	100-1 Firas Bacchus
+100-21.1.21.610.012	Leah Turner	Used	21:53	picks red	340-24 Leah's red dress
+340-24.1.21.610.002	Leah's red dress	Used	21:53	picks red	100-21 Leah Turner
+100-21.1.21.240.023	Leah Turner	Mind	21:55	appalled	
+100-21.1.21.400.046	Leah Turner	Speaks	21:55	Are you kidding me?	
+100-19.1.21.110.095	Tess Whitford	Named	21:57		
+100-21.1.21.110.078	Leah Turner	Named	21:57		
+340-24.1.21.210.001	Leah's red dress	Looks	21:57	floor-length, a tactical slit	
+100-21.1.21.210.005	Leah Turner	Looks	21:57	walks like a fighter	
+100-21.1.21.220.003	Leah Turner	Wears	21:57		340-24 Leah's red dress
+340-24.1.21.220.001	Leah's red dress	Wears	21:57		100-21 Leah Turner
+100-19.1.21.610.022	Tess Whitford	Used	21:57		330-17 Tess's phone
+330-17.1.21.610.005	Tess's phone	Used	21:57		100-19 Tess Whitford
+100-21.1.21.240.024	Leah Turner	Mind	21:59	wry	
+100-21.1.21.400.047	Leah Turner	Speaks	21:59	I look like I'm auditioning for a spy movie.	
+100-19.1.21.110.096	Tess Whitford	Named	21:61		
+100-19.1.21.400.049	Tess Whitford	Speaks	21:61	You look hot,	
+100-19.1.21.500.027	Tess Whitford	Relationship	21:61		100-21 Leah Turner
+100-21.1.21.500.025	Leah Turner	Relationship	21:61		100-19 Tess Whitford
+100-21.1.21.240.025	Leah Turner	Mind	21:63	bait	
+100-21.1.21.400.048	Leah Turner	Speaks	21:63	I look like bait.	
+100-19.1.21.400.050	Tess Whitford	Speaks	21:65	You look like hot bait.	
+100-19.1.21.500.028	Tess Whitford	Relationship	21:65	jokes	100-21 Leah Turner
+100-21.1.21.500.026	Leah Turner	Relationship	21:65	jokes	100-19 Tess Whitford
+100-21.1.21.400.049	Leah Turner	Speaks	21:67	You know you can't post this if you shoot my face.	
+100-21.1.21.610.013	Leah Turner	Used	21:67	don't show her face	720-1 The Go Squad's identities are secret
+720-1.1.21.610.017	The Go Squad's identities are secret	Used	21:67	don't show her face	100-21 Leah Turner
+100-19.1.21.400.051	Tess Whitford	Speaks	21:69	That's what face blurring is for, duh.	
+100-19.1.21.600.026	Tess Whitford	Acts	21:69	promises to blur it	
+100-21.1.21.110.079	Leah Turner	Named	21:71		
+100-21.1.21.220.004	Leah Turner	Wears	21:71		340-24 Leah's red dress
+340-24.1.21.220.002	Leah's red dress	Wears	21:71		100-21 Leah Turner
+100-21.1.21.240.026	Leah Turner	Mind	21:71	hates the plan	
+100-21.1.21.400.050	Leah Turner	Speaks	21:71	I hate this. I hate that this is the plan. Distract the creepy billion	
+100-19.1.21.110.097	Tess Whitford	Named	21:73		
+100-19.1.21.400.052	Tess Whitford	Speaks	21:73	Hey.	
+100-19.1.21.500.029	Tess Whitford	Relationship	21:73	"That's not nothing."	100-21 Leah Turner
+100-21.1.21.500.027	Leah Turner	Relationship	21:73	"That's not nothing."	100-19 Tess Whitford
+100-19.1.21.600.027	Tess Whitford	Acts	21:73	lowers the phone	
+100-21.1.21.800.005	Leah Turner	Theme	21:73		810-11 Worthy vs useful
+810-11.1.21.800.050	Worthy vs useful	Theme	21:73		100-21 Leah Turner
+100-21.1.21.240.027	Leah Turner	Mind	21:75	would rather fight	
+100-21.1.21.400.051	Leah Turner	Speaks	21:75	It's also not punching cops in the face, which is what I'd rather be d	
+100-22.1.21.110.014	Dr. Jericho	Named	21:77		
+100-19.1.21.400.053	Tess Whitford	Speaks	21:77	We can punch cops after we rescue Jericho.	
+100-19.1.21.600.028	Tess Whitford	Acts	21:77		
+100-20.1.21.110.059	Victor Hernandez	Named	21:79		
+100-20.1.21.240.011	Victor Hernandez	Mind	21:79	stunned	
+100-20.1.21.400.027	Victor Hernandez	Speaks	21:79	Wow.	
+100-20.1.21.500.014	Victor Hernandez	Relationship	21:79		100-21 Leah Turner
+100-21.1.21.500.028	Leah Turner	Relationship	21:79		100-20 Victor Hernandez
+100-20.1.21.610.010	Victor Hernandez	Used	21:79		360-2 Zip ties
+360-2.1.21.610.002	Zip ties	Used	21:79		100-20 Victor Hernandez
+100-21.1.21.110.080	Leah Turner	Named	21:81		
+100-21.1.21.400.052	Leah Turner	Speaks	21:81	Don't,	
+100-21.1.21.600.025	Leah Turner	Acts	21:81	cuts him off	
+100-20.1.21.400.028	Victor Hernandez	Speaks	21:83	I'm just saying—	
+100-20.1.21.600.016	Victor Hernandez	Acts	21:83		
+100-21.1.21.400.053	Leah Turner	Speaks	21:85	I know what you're saying. Don't.	
+100-21.1.21.600.026	Leah Turner	Acts	21:85		
+100-20.1.21.400.029	Victor Hernandez	Speaks	21:87	You look good. That's all I'm saying.	
+100-20.1.21.500.015	Victor Hernandez	Relationship	21:87		100-21 Leah Turner
+100-21.1.21.500.029	Leah Turner	Relationship	21:87		100-20 Victor Hernandez
+100-21.1.21.240.028	Leah Turner	Mind	21:89	wry	
+100-21.1.21.400.054	Leah Turner	Speaks	21:89	I look like I'm about to seduce a Bond villain.	
+100-20.1.21.110.060	Victor Hernandez	Named	21:91		
+100-20.1.21.240.012	Victor Hernandez	Mind	21:91	honest	
+100-20.1.21.400.030	Victor Hernandez	Speaks	21:91	Well,	
+100-16.1.21.110.051	Ben Bukowski	Named	21:93		
+100-16.1.21.240.008	Ben Bukowski	Mind	21:93	startled	
+100-16.1.21.400.027	Ben Bukowski	Speaks	21:93	We need to go over the comms plan—	
+100-16.1.21.600.017	Ben Bukowski	Acts	21:93	stops at the sight	
+100-20.1.21.110.061	Victor Hernandez	Named	21:95		
+100-20.1.21.400.031	Victor Hernandez	Speaks	21:95	Yeah,	
+100-20.1.21.600.017	Victor Hernandez	Acts	21:95		
+100-19.1.21.110.098	Tess Whitford	Named	21:97		
+100-21.1.21.110.081	Leah Turner	Named	21:97		
+100-21.1.21.210.006	Leah Turner	Looks	21:97	weight on one hip, eyebrow	
+100-21.1.21.400.055	Leah Turner	Speaks	21:97	Oh. Everyone get a good look? We done objectifying me?	
+100-21.1.21.600.027	Leah Turner	Acts	21:97	calls it out	
+100-1.1.21.110.176	Firas Bacchus	Named	21:99		
+100-1.1.21.230.053	Firas Bacchus	Body	21:99	one shoulder on the frame	
+100-1.1.21.400.092	Firas Bacchus	Speaks	21:99	You're not being objectified,	
+100-1.1.21.500.098	Firas Bacchus	Relationship	21:99	"You're being weaponized."	100-21 Leah Turner
+100-21.1.21.500.030	Leah Turner	Relationship	21:99	"You're being weaponized."	100-1 Firas Bacchus
+100-21.1.21.110.082	Leah Turner	Named	21:101		
+100-21.1.21.240.029	Leah Turner	Mind	21:101	hates that it helps	
+100-21.1.21.400.056	Leah Turner	Speaks	21:101	I hate that that makes me feel better.	
+100-1.1.21.110.177	Firas Bacchus	Named	21:103		
+100-16.1.21.110.052	Ben Bukowski	Named	21:103		
+100-19.1.21.110.099	Tess Whitford	Named	21:103		
+100-20.1.21.110.062	Victor Hernandez	Named	21:103		
+100-23.1.21.110.085	Harding Kain	Named	21:103		
+100-20.1.21.200.009	Victor Hernandez	Fact	21:103	roles	100-21 Leah Turner, 100-16 Ben Bukowski
+100-21.1.21.200.011	Leah Turner	Fact	21:103	roles	100-20 Victor Hernandez, 100-16 Ben Bukowski
+100-16.1.21.200.009	Ben Bukowski	Fact	21:103	roles	100-20 Victor Hernandez, 100-21 Leah Turner
+100-1.1.21.300.019	Firas Bacchus	Uses ability	21:103	lists what they have	620-7 Tactics and planning
+620-7.1.21.300.013	Tactics and planning	Uses ability	21:103	lists what they have	100-1 Firas Bacchus
+100-1.1.21.400.093	Firas Bacchus	Speaks	21:103	We work with what we have,	
+100-1.1.21.600.063	Firas Bacchus	Acts	21:103		
+100-19.1.21.610.023	Tess Whitford	Used	21:103		610-11 Tess's teleportation (by FAERIS)
+610-11.1.21.610.001	Tess's teleportation (by FAERIS)	Used	21:103		100-19 Tess Whitford
+100-21.1.21.240.030	Leah Turner	Mind	21:105	dark joke	
+100-21.1.21.400.057	Leah Turner	Speaks	21:105	If this goes wrong and I die in this dress, I'm haunting all of you.	
+100-16.1.21.110.053	Ben Bukowski	Named	21:107		
+100-16.1.21.400.028	Ben Bukowski	Speaks	21:107	Noted,	
+100-16.1.21.600.018	Ben Bukowski	Acts	21:107		
+100-20.1.21.110.063	Victor Hernandez	Named	21:109		
+100-20.1.21.400.032	Victor Hernandez	Speaks	21:109	I may be fine with that,	
+100-20.1.21.500.016	Victor Hernandez	Relationship	21:109	takes a shoe for it	100-21 Leah Turner
+100-21.1.21.500.031	Leah Turner	Relationship	21:109	takes a shoe for it	100-20 Victor Hernandez
+100-1.1.21.110.178	Firas Bacchus	Named	21:111		
+710-2.1.21.110.007	"No better place, no better time"	Named	21:111		
+100-1.1.21.230.054	Firas Bacchus	Body	21:111	stands unsupported	
+100-1.1.21.400.094	Firas Bacchus	Speaks	21:111	Okay,	
+100-1.1.21.600.064	Firas Bacchus	Acts	21:111		
+100-1.1.21.610.028	Firas Bacchus	Used	21:111		710-2 "No better place, no better time"
+710-2.1.21.610.007	"No better place, no better time"	Used	21:111		100-1 Firas Bacchus
+910-1.1.21.700.200	The story clock	Time	21:111	four years of the call	
+710-2.1.21.110.008	"No better place, no better time"	Named	21:113		
+100-16.1.21.400.029	Ben Bukowski	Speaks	21:113	see line	
+100-19.1.21.400.054	Tess Whitford	Speaks	21:113	see line	
+100-20.1.21.400.033	Victor Hernandez	Speaks	21:113	see line	
+100-21.1.21.400.058	Leah Turner	Speaks	21:113	see line	
+510-1.1.21.610.010	The Go Squad	Used	21:113		710-2 "No better place, no better time"
+710-2.1.21.610.008	"No better place, no better time"	Used	21:113		510-1 The Go Squad
+100-21.1.21.110.083	Leah Turner	Named	21:115		
+100-21.1.21.600.028	Leah Turner	Acts	21:115		
+100-21.1.21.610.014	Leah Turner	Used	21:115	says both halves to herself	710-2 "No better place, no better time"
+710-2.1.21.610.009	"No better place, no better time"	Used	21:115	says both halves to herself	100-21 Leah Turner
+710-2.1.21.110.009	"No better place, no better time"	Named	21:117		
+100-21.1.21.240.031	Leah Turner	Mind	21:117	steels herself	
+100-21.1.21.400.059	Leah Turner	Speaks	21:117	No better place than here. No better time than now.	
+710-2.1.21.610.010	"No better place, no better time"	Used	21:117		
+100-19.1.21.110.100	Tess Whitford	Named	21:119		
+100-19.1.21.300.015	Tess Whitford	Uses ability	21:119		620-13 Tess's filming and reading people
+620-13.1.21.300.005	Tess's filming and reading people	Uses ability	21:119		100-19 Tess Whitford
+100-16.1.21.100.010	Ben Bukowski	On the page	21:123	lines 123 to 285	
+100-20.1.21.100.011	Victor Hernandez	On the page	21:123	lines 123 to 285	
+100-21.1.21.100.012	Leah Turner	On the page	21:123	lines 123 to 285	
+100-16.1.21.110.054	Ben Bukowski	Named	21:123		
+100-19.1.21.110.101	Tess Whitford	Named	21:123		
+100-20.1.21.110.064	Victor Hernandez	Named	21:123		
+100-21.1.21.110.084	Leah Turner	Named	21:123		
+410-23.1.21.110.002	The parking structure	Named	21:123		
+450-6.1.21.110.003	Kain's mansion	Named	21:123		
+250-18.1.21.110.001	Apron cams	Named	21:123		
+250-19.1.21.110.001	The mansion house camera system	Named	21:123		
+100-16.1.21.200.010	Ben Bukowski	Fact	21:123	a favor got the house system	
+410-23.1.21.610.002	The parking structure	Used	21:123		
+250-20.1.21.610.001	The three laptops on the milk crate	Used	21:123		250-18 Apron cams, 250-19 The mansion house camera system, 250-21 Pinhole camera in Leah's clutch
+250-18.1.21.610.001	Apron cams	Used	21:123		250-20 The three laptops on the milk crate, 250-19 The mansion house camera system, 250-21 Pinhole camera in Leah's clutch
+250-19.1.21.610.001	The mansion house camera system	Used	21:123		250-20 The three laptops on the milk crate, 250-18 Apron cams, 250-21 Pinhole camera in Leah's clutch
+250-21.1.21.610.001	Pinhole camera in Leah's clutch	Used	21:123		250-20 The three laptops on the milk crate, 250-18 Apron cams, 250-19 The mansion house camera system
+910-1.1.21.700.201	The story clock	Time	21:123	after nine, gala night	
+100-19.1.21.110.102	Tess Whitford	Named	21:125		
+410-26.1.21.110.001	Rodriguez's Bodega, Morrison Street	Named	21:125		
+100-19.1.21.200.021	Tess Whitford	Fact	21:125	reads comments like vitamins	
+100-87.1.21.600.001	Commenter: "real police"	Acts	21:125	praise the squad	100-88 Commenter: "saved my cousin", 100-89 Commenter: "funding these people"
+100-88.1.21.600.001	Commenter: "saved my cousin"	Acts	21:125	praise the squad	100-87 Commenter: "real police", 100-89 Commenter: "funding these people"
+100-89.1.21.600.001	Commenter: "funding these people"	Acts	21:125	praise the squad	100-87 Commenter: "real police", 100-88 Commenter: "saved my cousin"
+410-26.1.21.610.001	Rodriguez's Bodega, Morrison Street	Used	21:125		100-90 The man with the bat at the bodega, 313-9 The bat at the bodega
+100-90.1.21.610.001	The man with the bat at the bodega	Used	21:125		410-26 Rodriguez's Bodega, Morrison Street, 313-9 The bat at the bodega
+313-9.1.21.610.001	The bat at the bodega	Used	21:125		410-26 Rodriguez's Bodega, Morrison Street, 100-90 The man with the bat at the bodega
+910-1.1.21.700.202	The story clock	Time	21:125	twenty minutes to showtime	
+510-1.1.21.800.018	The Go Squad	Theme	21:125		810-3 Hope and what sustains it
+810-3.1.21.800.014	Hope and what sustains it	Theme	21:125		510-1 The Go Squad
+520-1.1.21.800.018	Caledonia Police (CCPD)	Theme	21:125		810-2 Institutions fail the people they serve
+810-2.1.21.800.029	Institutions fail the people they serve	Theme	21:125		520-1 Caledonia Police (CCPD)
+510-1.1.21.110.034	The Go Squad	Named	21:127		
+410-1.1.21.110.027	Caledonia	Named	21:127		
+510-1.1.21.200.017	The Go Squad	Fact	21:127	47 confirmed interventions in a month	
+100-91.1.21.600.001	Maker of the "47 Confirmed Interventions" compilation	Acts	21:127	47 interventions	
+910-1.1.21.700.203	The story clock	Time	21:127	this month	
+510-1.1.21.110.035	The Go Squad	Named	21:129		
+100-21.1.21.110.085	Leah Turner	Named	21:129		
+100-92.1.21.110.001	Mr. Rodriguez	Named	21:129		
+100-93.1.21.110.001	@CaledoniaNights	Named	21:129		
+100-92.1.21.500.001	Mr. Rodriguez	Relationship	21:129	gives her coffee	100-21 Leah Turner
+100-21.1.21.500.032	Leah Turner	Relationship	21:129	gives her coffee	100-92 Mr. Rodriguez
+100-93.1.21.600.001	@CaledoniaNights	Acts	21:129		
+410-26.1.21.610.002	Rodriguez's Bodega, Morrison Street	Used	21:129		
+100-21.1.21.610.015	Leah Turner	Used	21:129	wouldn't take payment	810-7 You don't have to fix things for others
+810-7.1.21.610.006	You don't have to fix things for others	Used	21:129	wouldn't take payment	100-21 Leah Turner
+510-1.1.21.800.019	The Go Squad	Theme	21:129		810-3 Hope and what sustains it
+810-3.1.21.800.015	Hope and what sustains it	Theme	21:129		510-1 The Go Squad
+710-47.1.21.610.001	The squad fights without powers	Used	21:131		
+100-19.1.21.800.022	Tess Whitford	Theme	21:131	she'd have to write that post	810-4 Secrets and their cost
+810-4.1.21.800.028	Secrets and their cost	Theme	21:131	she'd have to write that post	100-19 Tess Whitford
+510-1.1.21.800.020	The Go Squad	Theme	21:131	loved for a power they lost	810-3 Hope and what sustains it
+810-3.1.21.800.016	Hope and what sustains it	Theme	21:131	loved for a power they lost	510-1 The Go Squad
+510-1.1.21.110.036	The Go Squad	Named	21:133		
+430-1.1.21.110.009	The parkour school (the Academy)	Named	21:133		
+100-94.1.21.110.001	@WestSideWatch	Named	21:133		
+100-94.1.21.600.001	@WestSideWatch	Acts	21:133	wishes them safe	
+430-1.1.21.610.009	The parkour school (the Academy)	Used	21:133		
+510-1.1.21.800.021	The Go Squad	Theme	21:133		810-8 Surveillance and being watched, 810-3 Hope and what sustains it
+810-8.1.21.800.038	Surveillance and being watched	Theme	21:133		510-1 The Go Squad
+810-3.1.21.800.017	Hope and what sustains it	Theme	21:133		510-1 The Go Squad
+100-21.1.21.110.086	Leah Turner	Named	21:135		
+100-19.1.21.500.030	Tess Whitford	Relationship	21:135	saves it for her	100-21 Leah Turner
+100-21.1.21.500.033	Leah Turner	Relationship	21:135	saves it for her	100-19 Tess Whitford
+240-10.1.21.610.001	The hired car	Used	21:135		
+250-21.1.21.610.002	Pinhole camera in Leah's clutch	Used	21:135		
+100-19.1.21.110.103	Tess Whitford	Named	21:137		
+100-19.1.21.400.055	Tess Whitford	Speaks	21:137	You're on,	
+100-19.1.21.600.029	Tess Whitford	Acts	21:137	cues her	
+100-21.1.21.110.087	Leah Turner	Named	21:139		
+100-21.1.21.240.032	Leah Turner	Mind	21:139	bait	
+100-21.1.21.400.060	Leah Turner	Speaks	21:139	Feeling like bait,	
+100-19.1.21.400.056	Tess Whitford	Speaks	21:141	Hot bait.	
+100-19.1.21.500.031	Tess Whitford	Relationship	21:141		100-21 Leah Turner
+100-21.1.21.500.034	Leah Turner	Relationship	21:141		100-19 Tess Whitford
+100-21.1.21.240.033	Leah Turner	Mind	21:143	unamused	
+100-21.1.21.400.061	Leah Turner	Speaks	21:143	Not helping.	
+100-1.1.21.110.179	Firas Bacchus	Named	21:147		
+100-16.1.21.110.055	Ben Bukowski	Named	21:147		
+100-19.1.21.110.104	Tess Whitford	Named	21:147		
+100-20.1.21.110.065	Victor Hernandez	Named	21:147		
+100-21.1.21.110.088	Leah Turner	Named	21:147		
+100-23.1.21.110.086	Harding Kain	Named	21:147		
+100-22.1.21.110.015	Dr. Jericho	Named	21:147		
+410-10.1.21.110.005	Natural History Museum	Named	21:147		
+410-23.1.21.110.003	The parking structure	Named	21:147		
+100-95.1.21.110.001	Sophie Clement (Leah's cover)	Named	21:147		
+530-4.1.21.110.001	Kain's PAC	Named	21:147		
+100-95.1.21.200.001	Sophie Clement (Leah's cover)	Fact	21:147	wealthy French donor	
+100-16.1.21.300.010	Ben Bukowski	Uses ability	21:147		620-7 Tactics and planning
+620-7.1.21.300.014	Tactics and planning	Uses ability	21:147		100-16 Ben Bukowski
+100-16.1.21.400.030	Ben Bukowski	Speaks	21:147	Battlea enters through the front as Sophie Clement, wealthy French don	
+100-21.1.21.600.029	Leah Turner	Acts	21:147	cover	100-95 Sophie Clement (Leah's cover)
+100-95.1.21.600.001	Sophie Clement (Leah's cover)	Acts	21:147	cover	100-21 Leah Turner
+100-1.1.21.600.065	Firas Bacchus	Acts	21:147	paid from his sister's estate	
+530-4.1.21.610.001	Kain's PAC	Used	21:147	donation	
+710-10.1.21.610.007	Ahdia is believed dead	Used	21:147		
+710-45.1.21.630.004	Rescue Dr. Jericho	Setup	21:147		
+910-1.1.21.700.204	The story clock	Time	21:147	that morning	
+100-1.1.21.100.011	Firas Bacchus	On the page	21:149	lines 149 to 169	
+100-1.1.21.110.180	Firas Bacchus	Named	21:149		
+100-23.1.21.110.087	Harding Kain	Named	21:149		
+100-1.1.21.400.095	Firas Bacchus	Speaks	21:149	If he's anywhere, he's in the basement research level. That's where Ka	
+100-1.1.21.600.066	Firas Bacchus	Acts	21:149	guesses the basement	
+450-7.1.21.610.001	The mansion basement vault	Used	21:149		
+100-19.1.21.110.105	Tess Whitford	Named	21:151		
+100-19.1.21.400.057	Tess Whitford	Speaks	21:151	What if he's not there?	
+100-19.1.21.600.030	Tess Whitford	Acts	21:151	asks what if he isn't	
+100-23.1.21.110.088	Harding Kain	Named	21:153		
+100-1.1.21.400.096	Firas Bacchus	Speaks	21:153	Then we get whatever intel we can and extract. Hard drives, documents,	
+100-1.1.21.600.067	Firas Bacchus	Acts	21:153	fall back on the intel	
+330-21.1.21.610.001	Data drives	Used	21:153		
+100-96.1.21.100.001	The man with the clipboard at the service door	On the page	21:155	line 155	
+100-20.1.21.110.066	Victor Hernandez	Named	21:155		
+250-18.1.21.110.002	Apron cams	Named	21:155		
+340-25.1.21.110.001	Catering aprons	Named	21:155		
+100-20.1.21.300.015	Victor Hernandez	Uses ability	21:155	catering staff	100-16 Ben Bukowski, 620-14 Undercover disguise
+100-16.1.21.300.011	Ben Bukowski	Uses ability	21:155	catering staff	100-20 Victor Hernandez, 620-14 Undercover disguise
+620-14.1.21.300.001	Undercover disguise	Uses ability	21:155	catering staff	100-20 Victor Hernandez, 100-16 Ben Bukowski
+100-20.1.21.400.034	Victor Hernandez	Speaks	21:155	We're in. That was . . . easier than expected.	
+100-96.1.21.600.001	The man with the clipboard at the service door	Acts	21:155	never looks up	
+340-25.1.21.610.001	Catering aprons	Used	21:155		
+250-18.1.21.610.002	Apron cams	Used	21:155		
+450-6.1.21.610.001	Kain's mansion	Used	21:155		
+100-16.1.21.110.056	Ben Bukowski	Named	21:157		
+100-16.1.21.240.009	Ben Bukowski	Mind	21:157	superstitious	
+100-16.1.21.400.031	Ben Bukowski	Speaks	21:157	Don't say that,	
+100-16.1.21.110.057	Ben Bukowski	Named	21:159		
+100-19.1.21.110.106	Tess Whitford	Named	21:159		
+220-8.1.21.110.001	Thermal goggles	Named	21:159		
+330-21.1.21.110.001	Data drives	Named	21:159		
+350-48.1.21.110.001	The champagne bucket	Named	21:159		
+350-49.1.21.110.001	The bread basket and napkin dispenser	Named	21:159		
+100-16.1.21.300.012	Ben Bukowski	Uses ability	21:159		620-7 Tactics and planning
+620-7.1.21.300.015	Tactics and planning	Uses ability	21:159		100-16 Ben Bukowski
+100-16.1.21.400.032	Ben Bukowski	Speaks	21:159	Thermal goggles under the tablecloth. Smoke grenades in the champagne 	
+100-19.1.21.600.031	Tess Whitford	Acts	21:159	filmed it	
+220-8.1.21.610.001	Thermal goggles	Used	21:159	hidden in the trays	314-4 Champagne-bucket smoke grenades, 330-21 Data drives, 360-2 Zip ties
+314-4.1.21.610.001	Champagne-bucket smoke grenades	Used	21:159	hidden in the trays	220-8 Thermal goggles, 330-21 Data drives, 360-2 Zip ties
+330-21.1.21.610.002	Data drives	Used	21:159	hidden in the trays	220-8 Thermal goggles, 314-4 Champagne-bucket smoke grenades, 360-2 Zip ties
+360-2.1.21.610.003	Zip ties	Used	21:159	hidden in the trays	220-8 Thermal goggles, 314-4 Champagne-bucket smoke grenades, 330-21 Data drives
+350-48.1.21.610.001	The champagne bucket	Used	21:159		350-49 The bread basket and napkin dispenser
+350-49.1.21.610.001	The bread basket and napkin dispenser	Used	21:159		350-48 The champagne bucket
+100-20.1.21.110.067	Victor Hernandez	Named	21:161		
+100-20.1.21.210.004	Victor Hernandez	Looks	21:161	cracks his knuckles	
+100-20.1.21.300.016	Victor Hernandez	Uses ability	21:161	done before	100-16 Ben Bukowski, 620-14 Undercover disguise
+100-16.1.21.300.013	Ben Bukowski	Uses ability	21:161	done before	100-20 Victor Hernandez, 620-14 Undercover disguise
+620-14.1.21.300.002	Undercover disguise	Uses ability	21:161	done before	100-20 Victor Hernandez, 100-16 Ben Bukowski
+100-20.1.21.400.035	Victor Hernandez	Speaks	21:161	We've done the catering staff thing before. Guards never look twice at	
+190-27.1.21.100.001	The four cooks	On the page	21:163	line 163	
+100-97.1.21.100.001	The sous chef	On the page	21:163	line 163	
+100-16.1.21.110.058	Ben Bukowski	Named	21:163		
+450-7.1.21.210.001	The mansion basement vault	Looks	21:163	a door like the front of a bank	
+100-16.1.21.400.033	Ben Bukowski	Speaks	21:163	Vault should be at the end of this corridor,	
+100-97.1.21.600.001	The sous chef	Acts	21:163	screams at a salamander	
+100-16.1.21.600.019	Ben Bukowski	Acts	21:163		
+450-8.1.21.610.001	The mansion kitchen	Used	21:163		
+450-9.1.21.610.001	The wine cellar	Used	21:163		
+100-1.1.21.110.181	Firas Bacchus	Named	21:165		
+340-7.1.21.110.007	Ryu's badge	Named	21:165		
+250-22.1.21.110.001	RFID cloner	Named	21:165		
+100-1.1.21.300.020	Firas Bacchus	Uses ability	21:165		250-22 RFID cloner, 620-15 Building gadgets
+250-22.1.21.300.001	RFID cloner	Uses ability	21:165		100-1 Firas Bacchus, 620-15 Building gadgets
+620-15.1.21.300.001	Building gadgets	Uses ability	21:165		100-1 Firas Bacchus, 250-22 RFID cloner
+100-1.1.21.400.097	Firas Bacchus	Speaks	21:165	RFID cloner. Get close enough to any guard's security badge, this'll c	
+100-1.1.21.600.068	Firas Bacchus	Acts	21:165		
+910-1.1.21.700.205	The story clock	Time	21:165	the night before	
+100-20.1.21.110.068	Victor Hernandez	Named	21:167		
+100-20.1.21.240.013	Victor Hernandez	Mind	21:167	doubtful	
+100-20.1.21.400.036	Victor Hernandez	Speaks	21:167	Should?	
+250-22.1.21.200.001	RFID cloner	Fact	21:169	ninety percent chance	
+100-1.1.21.400.098	Firas Bacchus	Speaks	21:169	Ninety percent chance. If there's biometric locks too, you'll need to 	
+100-20.1.21.110.069	Victor Hernandez	Named	21:171		
+250-22.1.21.110.002	RFID cloner	Named	21:171		
+100-20.1.21.240.014	Victor Hernandez	Mind	21:171	frustrated	
+100-20.1.21.400.037	Victor Hernandez	Speaks	21:171	Shit,	
+250-22.1.21.610.001	RFID cloner	Used	21:171	green light, no door	
+450-7.1.21.610.002	The mansion basement vault	Used	21:171		
+100-16.1.21.110.059	Ben Bukowski	Named	21:173		
+100-16.1.21.400.034	Ben Bukowski	Speaks	21:173	Biometric?	
+100-16.1.21.600.020	Ben Bukowski	Acts	21:173	checks for biometrics	
+100-19.1.21.110.107	Tess Whitford	Named	21:175		
+100-20.1.21.110.070	Victor Hernandez	Named	21:175		
+220-8.1.21.110.002	Thermal goggles	Named	21:175		
+450-7.1.21.210.002	The mansion basement vault	Looks	21:175	a long cold room	
+100-20.1.21.400.038	Victor Hernandez	Speaks	21:175	Something's in there,	
+100-20.1.21.610.011	Victor Hernandez	Used	21:175	a warm pulsing shape	220-8 Thermal goggles
+220-8.1.21.610.002	Thermal goggles	Used	21:175	a warm pulsing shape	100-20 Victor Hernandez
+320-6.1.21.630.001	The Heart of Tamois	Setup	21:175	warmth on a slow pulse	
+100-16.1.21.110.060	Ben Bukowski	Named	21:177		
+100-16.1.21.400.035	Ben Bukowski	Speaks	21:177	So we improvise,	
+100-16.1.21.600.021	Ben Bukowski	Acts	21:177	improvise	
+100-20.1.21.110.071	Victor Hernandez	Named	21:179		
+100-20.1.21.240.015	Victor Hernandez	Mind	21:179	misses his strength	
+100-20.1.21.310.001	Victor Hernandez	Ability limit	21:179	gone	610-10 Victor's strength (by Ahdia and FAERIS)
+610-10.1.21.310.001	Victor's strength (by Ahdia and FAERIS)	Ability limit	21:179	gone	100-20 Victor Hernandez
+100-20.1.21.400.039	Victor Hernandez	Speaks	21:179	My powers are more, like, momentum based . . . ?	
+710-47.1.21.610.002	The squad fights without powers	Used	21:179		
+100-16.1.21.110.061	Ben Bukowski	Named	21:181		
+450-7.1.21.200.001	The mansion basement vault	Fact	21:181	holds a collection, not a lab	
+100-16.1.21.400.036	Ben Bukowski	Speaks	21:181	Yeah, this isn't happening. We need to find another way. Let's search 	
+100-16.1.21.600.022	Ben Bukowski	Acts	21:181	reads the door by hand	
+320-5.1.21.610.001	The twenty-three cased artifacts	Used	21:181	on shelves	
+100-20.1.21.110.072	Victor Hernandez	Named	21:183		
+100-22.1.21.110.016	Dr. Jericho	Named	21:183		
+450-9.1.21.110.001	The wine cellar	Named	21:183		
+450-6.1.21.200.002	Kain's mansion	Fact	21:183	no cell, no Jericho in the basement	
+100-20.1.21.400.040	Victor Hernandez	Speaks	21:183	He's not down here,	
+100-20.1.21.600.018	Victor Hernandez	Acts	21:183		
+450-9.1.21.610.002	The wine cellar	Used	21:183		
+910-1.1.21.700.206	The story clock	Time	21:183	eleven minutes	
+100-16.1.21.400.037	Ben Bukowski	Speaks	21:185	Then we go upstairs. Get what intel we can from his office.	
+100-16.1.21.600.023	Ben Bukowski	Acts	21:185	heads upstairs	
+100-23.1.21.100.004	Harding Kain	On the page	21:189	lines 189 to 287	
+100-19.1.21.110.108	Tess Whitford	Named	21:189		
+100-23.1.21.110.089	Harding Kain	Named	21:189		
+100-95.1.21.110.002	Sophie Clement (Leah's cover)	Named	21:189		
+100-23.1.21.210.006	Harding Kain	Looks	21:189	shirtsleeves	
+100-23.1.21.400.071	Harding Kain	Speaks	21:189	Ms. Clement,	
+100-23.1.21.500.013	Harding Kain	Relationship	21:189	keeps her hand too long	100-21 Leah Turner
+100-21.1.21.500.035	Leah Turner	Relationship	21:189	keeps her hand too long	100-23 Harding Kain
+100-23.1.21.600.044	Harding Kain	Acts	21:189	greets Leah early	100-95 Sophie Clement (Leah's cover)
+100-95.1.21.600.002	Sophie Clement (Leah's cover)	Acts	21:189	greets Leah early	100-23 Harding Kain
+250-21.1.21.610.003	Pinhole camera in Leah's clutch	Used	21:189		
+100-21.1.21.300.023	Leah Turner	Uses ability	21:191		620-14 Undercover disguise
+620-14.1.21.300.003	Undercover disguise	Uses ability	21:191		100-21 Leah Turner
+100-21.1.21.400.062	Leah Turner	Speaks	21:191	I should have called ahead. But I was in the area and thought, why not	
+100-23.1.21.240.020	Harding Kain	Mind	21:193	interested	
+100-23.1.21.400.072	Harding Kain	Speaks	21:193	Not at all, not at all.	
+100-21.1.21.110.089	Leah Turner	Named	21:195		
+100-21.1.21.240.034	Leah Turner	Mind	21:195	disgusted	
+100-21.1.21.400.063	Leah Turner	Speaks	21:195	He's so gross.	
+100-21.1.21.400.064	Leah Turner	Speaks	21:197	So I just . . . keep him occupied? Talk about rich people stuff?	
+100-21.1.21.600.030	Leah Turner	Acts	21:197	asked how	
+910-1.1.21.700.207	The story clock	Time	21:197	the night before	
+100-1.1.21.110.182	Firas Bacchus	Named	21:199		
+100-23.1.21.200.014	Harding Kain	Fact	21:199	collects ancient artifacts	
+100-1.1.21.400.099	Firas Bacchus	Speaks	21:199	Art,	
+100-1.1.21.620.004	Firas Bacchus	Knows	21:199		
+100-21.1.21.200.012	Leah Turner	Fact	21:201	knows nothing about art	
+100-21.1.21.400.065	Leah Turner	Speaks	21:201	Great. I know nothing about art.	
+100-19.1.21.110.109	Tess Whitford	Named	21:203		
+100-19.1.21.400.058	Tess Whitford	Speaks	21:203	You know it when you see it, right?	
+100-19.1.21.600.032	Tess Whitford	Acts	21:203	tries to help	
+100-21.1.21.240.035	Leah Turner	Mind	21:205	jokes	
+100-21.1.21.400.066	Leah Turner	Speaks	21:205	That's porn.	
+190-28.1.21.100.001	Caterers at the mansion	On the page	21:207	line 207	
+100-21.1.21.110.090	Leah Turner	Named	21:207		
+100-23.1.21.110.090	Harding Kain	Named	21:207		
+450-10.1.21.110.001	The west lawn	Named	21:207		
+350-50.1.21.210.001	The bronze Kain statue	Looks	21:207	nine feet of bronze	
+100-21.1.21.300.024	Leah Turner	Uses ability	21:207	accent	620-14 Undercover disguise
+620-14.1.21.300.004	Undercover disguise	Uses ability	21:207	accent	100-21 Leah Turner
+100-21.1.21.400.067	Leah Turner	Speaks	21:207	It's . . . magnificent,	
+450-10.1.21.610.001	The west lawn	Used	21:207	set for a hundred and forty	
+190-28.1.21.610.001	Caterers at the mansion	Used	21:207		
+100-23.1.21.610.027	Harding Kain	Used	21:207		810-13 Impunity of the powerful
+810-13.1.21.610.001	Impunity of the powerful	Used	21:207		100-23 Harding Kain
+100-23.1.21.110.091	Harding Kain	Named	21:209		
+460-5.1.21.110.001	Marseille	Named	21:209		
+100-23.1.21.200.015	Harding Kain	Fact	21:209	has a place near Marseille	
+100-23.1.21.240.021	Harding Kain	Mind	21:209	vain	
+100-23.1.21.400.073	Harding Kain	Speaks	21:209	I know,	
+460-5.1.21.610.001	Marseille	Used	21:209		
+100-16.1.21.110.062	Ben Bukowski	Named	21:211		
+100-95.1.21.110.003	Sophie Clement (Leah's cover)	Named	21:211		
+450-11.1.21.110.001	The linen closet	Named	21:211		
+100-95.1.21.200.002	Sophie Clement (Leah's cover)	Fact	21:211	cover story knows Marseille	
+100-16.1.21.400.038	Ben Bukowski	Speaks	21:211	He's fishing. That's in Sophie Clement's cover story. He might've read	
+100-16.1.21.600.024	Ben Bukowski	Acts	21:211	warns he's testing her	
+450-11.1.21.610.001	The linen closet	Used	21:211		
+100-23.1.21.630.006	Harding Kain	Setup	21:211	may have read up on her	
+100-21.1.21.110.091	Leah Turner	Named	21:213		
+460-6.1.21.110.001	Paris	Named	21:213		
+100-21.1.21.300.025	Leah Turner	Uses ability	21:213		620-14 Undercover disguise
+620-14.1.21.300.005	Undercover disguise	Uses ability	21:213		100-21 Leah Turner
+100-21.1.21.400.068	Leah Turner	Speaks	21:213	Often,	
+460-6.1.21.610.001	Paris	Used	21:213		
+100-21.1.21.240.036	Leah Turner	Mind	21:215	tightens	
+100-23.1.21.400.074	Harding Kain	Speaks	21:215	A woman who understands priorities. I like that.	
+100-23.1.21.600.045	Harding Kain	Acts	21:215	touches her back; invites her to his office	
+100-19.1.21.240.024	Tess Whitford	Mind	21:217	surprised	
+100-19.1.21.400.059	Tess Whitford	Speaks	21:217	Wait, that worked? He's taking you to the office?	
+100-21.1.21.110.092	Leah Turner	Named	21:219		
+100-21.1.21.400.069	Leah Turner	Speaks	21:219	Lead the way,	
+100-21.1.21.600.031	Leah Turner	Acts	21:219		
+100-19.1.21.110.110	Tess Whitford	Named	21:221		
+100-19.1.21.400.060	Tess Whitford	Speaks	21:221	Second floor office,	
+100-19.1.21.600.033	Tess Whitford	Acts	21:221	relays	
+450-12.1.21.610.001	The mansion office	Used	21:221		
+100-19.1.21.110.111	Tess Whitford	Named	21:223		
+450-12.1.21.210.001	The mansion office	Looks	21:223	whole west end, one window	
+350-51.1.21.210.001	The painting of the torn sky	Looks	21:223	a monument under a torn bright sky	
+100-21.1.21.300.026	Leah Turner	Uses ability	21:223		620-14 Undercover disguise
+620-14.1.21.300.006	Undercover disguise	Uses ability	21:223		100-21 Leah Turner
+100-21.1.21.400.070	Leah Turner	Speaks	21:223	What a view you must have.	
+350-51.1.21.630.001	The painting of the torn sky	Setup	21:223		
+100-23.1.21.110.092	Harding Kain	Named	21:225		
+100-23.1.21.240.022	Harding Kain	Mind	21:225	proud	
+100-23.1.21.400.075	Harding Kain	Speaks	21:225	To see the sunset,	
+100-16.1.21.110.063	Ben Bukowski	Named	21:227		
+100-16.1.21.400.039	Ben Bukowski	Speaks	21:227	We're coming up. Stall him.	
+100-16.1.21.600.025	Ben Bukowski	Acts	21:227	coming up	
+100-22.1.21.100.002	Dr. Jericho	On the page	21:229	lines 229 to 239	
+100-22.1.21.110.017	Dr. Jericho	Named	21:229		
+340-26.1.21.110.001	Jericho's cardigan	Named	21:229		
+350-52.1.21.110.001	Jericho's workstation	Named	21:229		
+100-22.1.21.210.002	Dr. Jericho	Looks	21:229	older, thin	
+100-22.1.21.220.003	Dr. Jericho	Wears	21:229	older, thin	340-26 Jericho's cardigan
+340-26.1.21.220.001	Jericho's cardigan	Wears	21:229	older, thin	100-22 Dr. Jericho
+100-23.1.21.400.076	Harding Kain	Speaks	21:229	Dr. Jericho, take a break. We have a guest.	
+100-23.1.21.600.046	Harding Kain	Acts	21:229	dismisses him	
+350-52.1.21.610.001	Jericho's workstation	Used	21:229		
+100-22.1.21.400.011	Dr. Jericho	Speaks	21:231	But the resonance calibration—	
+100-22.1.21.600.007	Dr. Jericho	Acts	21:231	protests	
+100-23.1.21.110.093	Harding Kain	Named	21:233		
+100-23.1.21.240.023	Harding Kain	Mind	21:233	cold	
+100-23.1.21.400.077	Harding Kain	Speaks	21:233	Can wait,	
+320-6.1.21.200.006	The Heart of Tamois	Fact	21:235	temporal stability fluctuating	
+100-22.1.21.400.012	Dr. Jericho	Speaks	21:235	The temporal stability is still fluctuating. If I leave now—	
+100-22.1.21.620.002	Dr. Jericho	Knows	21:235	the Heart is still unstable	
+100-21.1.21.110.093	Leah Turner	Named	21:237		
+100-23.1.21.110.094	Harding Kain	Named	21:237		
+100-23.1.21.400.078	Harding Kain	Speaks	21:237	Ten minutes,	
+100-23.1.21.600.047	Harding Kain	Acts	21:237		
+100-23.1.21.630.007	Harding Kain	Setup	21:237	"making me a god"	710-48 Kain wants to supply god-like power
+710-48.1.21.630.001	Kain wants to supply god-like power	Setup	21:237	"making me a god"	100-23 Harding Kain
+100-16.1.21.110.064	Ben Bukowski	Named	21:239		
+100-19.1.21.110.112	Tess Whitford	Named	21:239		
+100-22.1.21.110.018	Dr. Jericho	Named	21:239		
+100-22.1.21.230.003	Dr. Jericho	Body	21:239	knocked out	
+100-19.1.21.240.025	Tess Whitford	Mind	21:239	relieved	
+100-16.1.21.600.026	Ben Bukowski	Acts	21:239	takes him down	
+910-1.1.21.700.208	The story clock	Time	21:239	nine seconds	
+100-23.1.21.110.095	Harding Kain	Named	21:241		
+350-53.1.21.110.001	The plinth and case	Named	21:241		
+100-23.1.21.400.079	Harding Kain	Speaks	21:241	So,	
+100-23.1.21.600.048	Harding Kain	Acts	21:241	shows the case	
+350-53.1.21.610.001	The plinth and case	Used	21:241		
+100-19.1.21.110.113	Tess Whitford	Named	21:243		
+100-21.1.21.110.094	Leah Turner	Named	21:243		
+320-6.1.21.210.003	The Heart of Tamois	Looks	21:243	red, gold, red, slower than a heartbeat	
+100-21.1.21.400.071	Leah Turner	Speaks	21:243	I did,	
+100-21.1.21.600.032	Leah Turner	Acts	21:243	draws him on	
+350-53.1.21.610.002	The plinth and case	Used	21:243		
+100-23.1.21.110.096	Harding Kain	Named	21:245		
+100-22.1.21.110.019	Dr. Jericho	Named	21:245		
+320-6.1.21.200.007	The Heart of Tamois	Fact	21:245	worshipped by the Amazigh, but technology	
+100-22.1.21.200.004	Dr. Jericho	Fact	21:245	learning to copy it	
+100-23.1.21.400.080	Harding Kain	Speaks	21:245	The Tamois Heart,	
+100-23.1.21.610.028	Harding Kain	Used	21:245		340-4 Kain's rings
+340-4.1.21.610.014	Kain's rings	Used	21:245		100-23 Harding Kain
+100-23.1.21.630.008	Harding Kain	Setup	21:245	mass-produced power	710-48 Kain wants to supply god-like power
+710-48.1.21.630.002	Kain wants to supply god-like power	Setup	21:245	mass-produced power	100-23 Harding Kain
+100-23.1.21.800.015	Harding Kain	Theme	21:245		810-16 Power without oversight
+810-16.1.21.800.005	Power without oversight	Theme	21:245		100-23 Harding Kain
+100-19.1.21.110.114	Tess Whitford	Named	21:247		
+100-19.1.21.620.003	Tess Whitford	Knows	21:247	he wants to be the supplier	
+710-48.1.21.630.003	Kain wants to supply god-like power	Setup	21:247		
+910-1.1.21.700.209	The story clock	Time	21:247	eleven minutes	
+100-21.1.21.110.095	Leah Turner	Named	21:249		
+100-21.1.21.400.072	Leah Turner	Speaks	21:249	Sorry about this.	
+100-21.1.21.600.033	Leah Turner	Acts	21:249	strikes	
+100-23.1.21.240.024	Harding Kain	Mind	21:251	surprised	
+100-23.1.21.400.081	Harding Kain	Speaks	21:251	What—	
+100-19.1.21.110.115	Tess Whitford	Named	21:253		
+100-23.1.21.110.097	Harding Kain	Named	21:253		
+100-23.1.21.230.003	Harding Kain	Body	21:253	wrist behind his shoulder blade	
+100-21.1.21.300.027	Leah Turner	Uses ability	21:253	pins him	620-4 Hand to hand fighting
+620-4.1.21.300.025	Hand to hand fighting	Uses ability	21:253	pins him	100-21 Leah Turner
+250-21.1.21.610.004	Pinhole camera in Leah's clutch	Used	21:253		
+100-21.1.21.800.006	Leah Turner	Theme	21:253	breaks nothing	810-12 Refusing to kill
+810-12.1.21.800.009	Refusing to kill	Theme	21:253	breaks nothing	100-21 Leah Turner
+100-16.1.21.110.065	Ben Bukowski	Named	21:255		
+100-20.1.21.110.073	Victor Hernandez	Named	21:255		
+100-23.1.21.110.098	Harding Kain	Named	21:255		
+410-10.1.21.110.006	Natural History Museum	Named	21:255		
+350-52.1.21.110.002	Jericho's workstation	Named	21:255		
+350-49.1.21.110.002	The bread basket and napkin dispenser	Named	21:255		
+100-16.1.21.400.040	Ben Bukowski	Speaks	21:255	Holy shit. This is it. The artifact from the museum. And all his resea	
+100-16.1.21.600.027	Ben Bukowski	Acts	21:255		
+100-16.1.21.610.009	Ben Bukowski	Used	21:255		330-21 Data drives, 330-22 Jericho's research files
+330-21.1.21.610.003	Data drives	Used	21:255		100-16 Ben Bukowski, 330-22 Jericho's research files
+330-22.1.21.610.001	Jericho's research files	Used	21:255		100-16 Ben Bukowski, 330-21 Data drives
+350-52.1.21.610.002	Jericho's workstation	Used	21:255		
+710-45.1.21.610.001	Rescue Dr. Jericho	Used	21:255		
+340-25.1.21.610.002	Catering aprons	Used	21:255		
+100-20.1.21.110.074	Victor Hernandez	Named	21:257		
+350-53.1.21.110.002	The plinth and case	Named	21:257		
+100-20.1.21.240.016	Victor Hernandez	Mind	21:257	senses the Heart	
+100-20.1.21.400.041	Victor Hernandez	Speaks	21:257	That thing's . . . it's doing something. I can feel it.	
+320-6.1.21.630.002	The Heart of Tamois	Setup	21:257		
+100-16.1.21.110.066	Ben Bukowski	Named	21:259		
+100-16.1.21.400.041	Ben Bukowski	Speaks	21:259	Don't touch it,	
+100-16.1.21.600.028	Ben Bukowski	Acts	21:259	warns him off	
+100-23.1.21.110.099	Harding Kain	Named	21:261		
+100-23.1.21.400.082	Harding Kain	Speaks	21:261	Who are you people?	
+100-23.1.21.600.049	Harding Kain	Acts	21:261	demands who	
+100-20.1.21.110.075	Victor Hernandez	Named	21:263		
+100-22.1.21.110.020	Dr. Jericho	Named	21:263		
+100-23.1.21.230.004	Harding Kain	Body	21:263	bound	
+100-20.1.21.400.042	Victor Hernandez	Speaks	21:263	Concerned citizens,	
+100-20.1.21.600.019	Victor Hernandez	Acts	21:263		
+100-20.1.21.610.012	Victor Hernandez	Used	21:263		360-2 Zip ties
+360-2.1.21.610.004	Zip ties	Used	21:263		100-20 Victor Hernandez
+100-23.1.21.400.083	Harding Kain	Speaks	21:265	You have no idea who you're robbing—	
+100-23.1.21.600.050	Harding Kain	Acts	21:265	threatens	
+100-21.1.21.110.096	Leah Turner	Named	21:267		
+530-3.1.21.110.005	TRIOMF	Named	21:267		
+530-3.1.21.200.003	TRIOMF	Fact	21:267	Kain is its executive	
+100-21.1.21.400.073	Leah Turner	Speaks	21:267	TRIOMF executive, presidential candidate, corrupt billionaire experime	
+100-21.1.21.620.005	Leah Turner	Knows	21:267	what he is	
+100-21.1.21.800.007	Leah Turner	Theme	21:267		810-13 Impunity of the powerful
+810-13.1.21.800.013	Impunity of the powerful	Theme	21:267		100-21 Leah Turner
+100-20.1.21.110.076	Victor Hernandez	Named	21:269		
+100-20.1.21.400.043	Victor Hernandez	Speaks	21:269	Yeah, we know.	
+100-20.1.21.600.020	Victor Hernandez	Acts	21:269		
+100-16.1.21.110.067	Ben Bukowski	Named	21:271		
+100-16.1.21.400.042	Ben Bukowski	Speaks	21:271	Got it. Research files, ledgers, everything. Including proof the polic	
+330-22.1.21.610.002	Jericho's research files	Used	21:271		
+330-21.1.21.610.004	Data drives	Used	21:271		
+100-16.1.21.620.003	Ben Bukowski	Knows	21:271		
+720-18.1.21.640.001	Whitford is on Kain's payroll	Payoff	21:271	proof the police chief is on Kain's payroll	
+100-32.1.21.800.004	Chief John Whitford	Theme	21:271		810-13 Impunity of the powerful
+810-13.1.21.800.014	Impunity of the powerful	Theme	21:271		100-32 Chief John Whitford
+190-29.1.21.100.001	Kain's mansion guards	On the page	21:273	lines 273 to 287	
+100-19.1.21.110.116	Tess Whitford	Named	21:273		
+250-19.1.21.110.002	The mansion house camera system	Named	21:273		
+190-29.1.21.600.001	Kain's mansion guards	Acts	21:273	mobilize	
+250-19.1.21.610.002	The mansion house camera system	Used	21:273	twelve cameras	
+350-50.1.21.610.001	The bronze Kain statue	Used	21:273		
+100-19.1.21.620.004	Tess Whitford	Knows	21:273		
+100-20.1.21.110.077	Victor Hernandez	Named	21:275		
+100-22.1.21.110.021	Dr. Jericho	Named	21:275		
+100-20.1.21.400.044	Victor Hernandez	Speaks	21:275	We need to get Jericho and go,	
+100-20.1.21.600.021	Victor Hernandez	Acts	21:275		
+100-19.1.21.400.061	Tess Whitford	Speaks	21:277	Wait—I'm seeing security mobilizing. Multiple guards heading to the se	
+100-19.1.21.600.034	Tess Whitford	Acts	21:277	warns	
+100-16.1.21.110.068	Ben Bukowski	Named	21:279		
+100-23.1.21.110.100	Harding Kain	Named	21:279		
+350-53.1.21.110.003	The plinth and case	Named	21:279		
+100-16.1.21.400.043	Ben Bukowski	Speaks	21:279	Shit,	
+100-23.1.21.600.051	Harding Kain	Acts	21:279	called security	
+360-4.1.21.610.001	The floor plate alarm	Used	21:279	Kain's heel on it	
+350-53.1.21.610.003	The plinth and case	Used	21:279		
+100-21.1.21.110.097	Leah Turner	Named	21:281		
+100-21.1.21.400.074	Leah Turner	Speaks	21:281	He called security.	
+100-21.1.21.620.006	Leah Turner	Knows	21:281		
+100-20.1.21.110.078	Victor Hernandez	Named	21:283		
+100-20.1.21.400.045	Victor Hernandez	Speaks	21:283	How many?	
+100-20.1.21.600.022	Victor Hernandez	Acts	21:283		
+100-19.1.21.110.117	Tess Whitford	Named	21:285		
+100-19.1.21.240.026	Tess Whitford	Mind	21:285	disbelief	
+100-19.1.21.400.062	Tess Whitford	Speaks	21:285	All of them,	
+100-16.1.21.110.069	Ben Bukowski	Named	21:287		
+100-19.1.21.110.118	Tess Whitford	Named	21:287		
+410-23.1.21.110.004	The parking structure	Named	21:287		
+100-19.1.21.240.027	Tess Whitford	Mind	21:287	helpless	
+190-29.1.21.600.002	Kain's mansion guards	Acts	21:287	twelve or more	311-12 The mansion guards' weapons
+311-12.1.21.600.001	The mansion guards' weapons	Acts	21:287	twelve or more	190-29 Kain's mansion guards
+100-98.1.21.600.001	The guard at the balcony window	Acts	21:287	at the window	
+710-47.1.21.610.003	The squad fights without powers	Used	21:287	nobody in the room had powers	
+250-20.1.21.610.002	The three laptops on the milk crate	Used	21:287		
+100-19.1.22.100.015	Tess Whitford	On the page	22:1	lines 1 to 193	
+100-16.1.22.110.070	Ben Bukowski	Named	22:1		
+100-19.1.22.110.119	Tess Whitford	Named	22:1		
+250-18.1.22.110.003	Apron cams	Named	22:1		
+250-19.1.22.110.003	The mansion house camera system	Named	22:1		
+410-23.1.22.610.003	The parking structure	Used	22:1		
+250-19.1.22.610.003	The mansion house camera system	Used	22:1		250-18 Apron cams
+250-18.1.22.610.003	Apron cams	Used	22:1		250-19 The mansion house camera system
+100-19.1.22.620.005	Tess Whitford	Knows	22:1	hears the order	
+100-16.1.22.100.011	Ben Bukowski	On the page	22:3	lines 3 to 115	
+100-20.1.22.100.012	Victor Hernandez	On the page	22:3	lines 3 to 115	
+100-21.1.22.100.013	Leah Turner	On the page	22:3	lines 3 to 115	
+190-29.1.22.100.002	Kain's mansion guards	On the page	22:3	lines 3 to 115	
+100-99.1.22.400.001	The guard who orders "Open fire!"	Speaks	22:3	Open fire!	
+100-99.1.22.600.001	The guard who orders "Open fire!"	Acts	22:3	orders fire	
+450-13.1.22.110.001	The fountain	Named	22:5		
+350-53.1.22.110.004	The plinth and case	Named	22:5		
+450-12.1.22.210.002	The mansion office	Looks	22:5	glass west wall, thirty feet to gravel	
+320-6.1.22.610.005	The Heart of Tamois	Used	22:5	lit in its case	350-53 The plinth and case
+350-53.1.22.610.004	The plinth and case	Used	22:5	lit in its case	320-6 The Heart of Tamois
+450-13.1.22.610.001	The fountain	Used	22:5		
+311-12.1.22.610.001	The mansion guards' weapons	Used	22:5		
+100-98.1.22.610.001	The guard at the balcony window	Used	22:5		
+100-23.1.22.100.005	Harding Kain	On the page	22:7	lines 7 to 95	
+100-21.1.22.110.098	Leah Turner	Named	22:7		
+100-23.1.22.110.101	Harding Kain	Named	22:7		
+360-2.1.22.110.004	Zip ties	Named	22:7		
+350-54.1.22.110.001	The chandelier	Named	22:7		
+100-23.1.22.230.005	Harding Kain	Body	22:7	zip-tied, spinning	
+100-21.1.22.300.028	Leah Turner	Uses ability	22:7		620-7 Tactics and planning
+620-7.1.22.300.016	Tactics and planning	Uses ability	22:7		100-21 Leah Turner
+100-21.1.22.610.016	Leah Turner	Used	22:7	wheels Kain out as cover	350-55 Kain's office chair
+350-55.1.22.610.001	Kain's office chair	Used	22:7	wheels Kain out as cover	100-21 Leah Turner
+350-54.1.22.610.001	The chandelier	Used	22:7		
+311-12.1.22.610.002	The mansion guards' weapons	Used	22:7	fire high	
+360-2.1.22.610.005	Zip ties	Used	22:7		
+250-19.1.22.200.001	The mansion house camera system	Fact	22:9	twelve angles, all inward	
+100-23.1.22.200.016	Harding Kain	Fact	22:9	enjoys being looked at	
+100-23.1.22.600.052	Harding Kain	Acts	22:9	revolves	
+100-16.1.22.110.071	Ben Bukowski	Named	22:11		
+100-19.1.22.110.120	Tess Whitford	Named	22:11		
+100-16.1.22.400.044	Ben Bukowski	Speaks	22:11	Gloom Girl,	
+100-16.1.22.610.010	Ben Bukowski	Used	22:11	pinned	350-56 The oak desk
+350-56.1.22.610.001	The oak desk	Used	22:11	pinned	100-16 Ben Bukowski
+100-22.1.22.100.003	Dr. Jericho	On the page	22:13	line 13	
+100-22.1.22.110.022	Dr. Jericho	Named	22:13		
+100-22.1.22.230.004	Dr. Jericho	Body	22:13	out cold on a linen shelf	
+100-19.1.22.310.002	Tess Whitford	Ability limit	22:13	four trips, slower each time	610-11 Tess's teleportation (by FAERIS)
+610-11.1.22.310.002	Tess's teleportation (by FAERIS)	Ability limit	22:13	four trips, slower each time	100-19 Tess Whitford
+250-20.1.22.610.003	The three laptops on the milk crate	Used	22:13	copy bar	
+450-11.1.22.610.002	The linen closet	Used	22:13		
+100-19.1.22.620.006	Tess Whitford	Knows	22:13	her only exit is bad	
+910-1.1.22.700.210	The story clock	Time	22:13	thirty seconds on the bar	
+100-19.1.22.400.063	Tess Whitford	Speaks	22:15	Copy's not done,	
+100-19.1.22.600.035	Tess Whitford	Acts	22:15	tells them to hold	
+330-22.1.22.610.003	Jericho's research files	Used	22:15	copying	
+100-20.1.22.110.079	Victor Hernandez	Named	22:17		
+350-48.1.22.110.002	The champagne bucket	Named	22:17		
+190-29.1.22.600.003	Kain's mansion guards	Acts	22:17	blinded	
+100-20.1.22.610.013	Victor Hernandez	Used	22:17		350-48 The champagne bucket, 314-4 Champagne-bucket smoke grenades
+350-48.1.22.610.002	The champagne bucket	Used	22:17		100-20 Victor Hernandez, 314-4 Champagne-bucket smoke grenades
+314-4.1.22.610.002	Champagne-bucket smoke grenades	Used	22:17		100-20 Victor Hernandez, 350-48 The champagne bucket
+220-8.1.22.610.003	Thermal goggles	Used	22:17		
+100-19.1.22.110.121	Tess Whitford	Named	22:19		
+100-21.1.22.110.099	Leah Turner	Named	22:19		
+100-21.1.22.220.005	Leah Turner	Wears	22:19	barefoot	340-24 Leah's red dress
+340-24.1.22.220.003	Leah's red dress	Wears	22:19	barefoot	100-21 Leah Turner
+100-100.1.22.230.001	The guard hit by Leah's heel	Body	22:19	heel through the eyebrow	
+100-21.1.22.300.029	Leah Turner	Uses ability	22:19		620-4 Hand to hand fighting
+620-4.1.22.300.026	Hand to hand fighting	Uses ability	22:19		100-21 Leah Turner
+100-19.1.22.500.032	Tess Whitford	Relationship	22:19	owes her	100-21 Leah Turner
+100-21.1.22.500.036	Leah Turner	Relationship	22:19	owes her	100-19 Tess Whitford
+100-21.1.22.610.017	Leah Turner	Used	22:19	thrown	340-27 Leah's heels
+340-27.1.22.610.001	Leah's heels	Used	22:19	thrown	100-21 Leah Turner
+100-19.1.22.110.122	Tess Whitford	Named	22:21		
+100-21.1.22.110.100	Leah Turner	Named	22:21		
+313-7.1.22.110.002	The chair armrests	Named	22:21		
+510-1.1.22.300.007	The Go Squad	Uses ability	22:21		620-12 Squad formations
+620-12.1.22.300.003	Squad formations	Uses ability	22:21		510-1 The Go Squad
+100-21.1.22.500.037	Leah Turner	Relationship	22:21	the hand was already open	100-16 Ben Bukowski
+100-16.1.22.500.010	Ben Bukowski	Relationship	22:21	the hand was already open	100-21 Leah Turner
+100-21.1.22.610.018	Leah Turner	Used	22:21		313-7 The chair armrests
+313-7.1.22.610.001	The chair armrests	Used	22:21		100-21 Leah Turner
+100-19.1.22.110.123	Tess Whitford	Named	22:23		
+510-1.1.22.300.008	The Go Squad	Uses ability	22:23	in the smoke	620-4 Hand to hand fighting
+620-4.1.22.300.027	Hand to hand fighting	Uses ability	22:23	in the smoke	510-1 The Go Squad
+190-29.1.22.600.004	Kain's mansion guards	Acts	22:23	stumble	
+314-4.1.22.610.003	Champagne-bucket smoke grenades	Used	22:23		
+100-16.1.22.110.072	Ben Bukowski	Named	22:25		
+100-20.1.22.110.080	Victor Hernandez	Named	22:25		
+100-1.1.22.200.029	Firas Bacchus	Fact	22:25	four years of "do it again, softer"	
+510-1.1.22.300.009	The Go Squad	Uses ability	22:25	silent	620-3 Stealth and disappearing
+620-3.1.22.300.018	Stealth and disappearing	Uses ability	22:25	silent	510-1 The Go Squad
+190-29.1.22.600.005	Kain's mansion guards	Acts	22:25	give themselves away by noise	
+250-19.1.22.610.004	The mansion house camera system	Used	22:25		
+910-1.1.22.700.211	The story clock	Time	22:25	four years	
+100-16.1.22.110.073	Ben Bukowski	Named	22:27		
+100-19.1.22.110.124	Tess Whitford	Named	22:27		
+100-21.1.22.110.101	Leah Turner	Named	22:27		
+100-21.1.22.210.007	Leah Turner	Looks	22:27	crosses in one piece of movement	
+100-16.1.22.300.014	Ben Bukowski	Uses ability	22:27	slings her across the room	100-21 Leah Turner, 620-12 Squad formations
+100-21.1.22.300.030	Leah Turner	Uses ability	22:27	slings her across the room	100-16 Ben Bukowski, 620-12 Squad formations, 620-2 Parkour and freerunning
+620-12.1.22.300.004	Squad formations	Uses ability	22:27	slings her across the room	100-16 Ben Bukowski, 100-21 Leah Turner
+620-2.1.22.300.028	Parkour and freerunning	Uses ability	22:27		100-21 Leah Turner
+510-3.1.22.610.002	Caledonia Roller Derby team	Used	22:27		
+100-101.1.22.230.001	The guard at the far end (heel to the sternum)	Body	22:29	hits the wall	
+100-21.1.22.300.031	Leah Turner	Uses ability	22:29	heel to the sternum	620-4 Hand to hand fighting
+620-4.1.22.300.028	Hand to hand fighting	Uses ability	22:29	heel to the sternum	100-21 Leah Turner
+100-16.1.22.110.074	Ben Bukowski	Named	22:31		
+100-20.1.22.110.081	Victor Hernandez	Named	22:31		
+100-16.1.22.300.015	Ben Bukowski	Uses ability	22:31	back to back	100-20 Victor Hernandez, 620-12 Squad formations
+100-20.1.22.300.017	Victor Hernandez	Uses ability	22:31	back to back	100-16 Ben Bukowski, 620-12 Squad formations
+620-12.1.22.300.005	Squad formations	Uses ability	22:31	back to back	100-16 Ben Bukowski, 100-20 Victor Hernandez
+430-1.1.22.610.010	The parkour school (the Academy)	Used	22:31	drilled there	
+100-2.1.22.110.309	Ruth Carter	Named	22:33		
+410-12.1.22.110.018	The docks, Caledonia Harbor	Named	22:33		
+100-19.1.22.240.028	Tess Whitford	Mind	22:33	cold under the pride	
+250-20.1.22.610.004	The three laptops on the milk crate	Used	22:33		
+100-2.1.22.610.052	Ruth Carter	Used	22:33		
+710-47.1.22.630.001	The squad fights without powers	Setup	22:33	they hold without powers	
+100-23.1.22.200.017	Harding Kain	Fact	22:35	sees people as equipment	
+100-23.1.22.210.007	Harding Kain	Looks	22:35	chin up	
+100-23.1.22.240.025	Harding Kain	Mind	22:35	not frightened, wants to buy it	
+100-19.1.22.500.033	Tess Whitford	Relationship	22:35	compares him to her father	100-32 Chief John Whitford
+100-32.1.22.500.010	Chief John Whitford	Relationship	22:35	compares him to her father	100-19 Tess Whitford
+250-19.1.22.610.005	The mansion house camera system	Used	22:35		
+314-4.1.22.310.001	Champagne-bucket smoke grenades	Ability limit	22:37	buys a minute	
+910-1.1.22.700.212	The story clock	Time	22:37	a minute	
+100-16.1.22.110.075	Ben Bukowski	Named	22:39		
+100-98.1.22.230.001	The guard at the balcony window	Body	22:39	through the west glass	
+100-16.1.22.300.016	Ben Bukowski	Uses ability	22:39	runs the paneling	620-2 Parkour and freerunning
+620-2.1.22.300.029	Parkour and freerunning	Uses ability	22:39	runs the paneling	100-16 Ben Bukowski
+100-98.1.22.600.002	The guard at the balcony window	Acts	22:39	finds a firing position	
+450-12.1.22.210.003	The mansion office	Looks	22:41	a four-foot hole in the glass	
+190-29.1.22.600.006	Kain's mansion guards	Acts	22:41	get their eyes back	
+314-4.1.22.610.004	Champagne-bucket smoke grenades	Used	22:41	drains out	
+710-47.1.22.630.002	The squad fights without powers	Setup	22:43	"And they kept winning."	
+100-19.1.22.110.125	Tess Whitford	Named	22:45		
+100-19.1.22.240.029	Tess Whitford	Mind	22:45	can't explain it	
+510-1.1.22.300.010	The Go Squad	Uses ability	22:45	in the clear against rifles	620-4 Hand to hand fighting
+620-4.1.22.300.029	Hand to hand fighting	Uses ability	22:45	in the clear against rifles	510-1 The Go Squad
+313-7.1.22.610.002	The chair armrests	Used	22:45		
+710-47.1.22.630.003	The squad fights without powers	Setup	22:45		
+100-16.1.22.110.076	Ben Bukowski	Named	22:47		
+100-20.1.22.110.082	Victor Hernandez	Named	22:47		
+100-21.1.22.110.102	Leah Turner	Named	22:47		
+313-7.1.22.110.003	The chair armrests	Named	22:47		
+100-102.1.22.230.001	The guard Ben throws to Victor	Body	22:47	thrown and set down	
+100-20.1.22.300.018	Victor Hernandez	Uses ability	22:47		100-21 Leah Turner, 100-16 Ben Bukowski, 620-12 Squad formations
+100-21.1.22.300.032	Leah Turner	Uses ability	22:47	off the bookcase	100-20 Victor Hernandez, 100-16 Ben Bukowski, 620-12 Squad formations, 620-2 Parkour and freerunning
+100-16.1.22.300.017	Ben Bukowski	Uses ability	22:47		100-20 Victor Hernandez, 100-21 Leah Turner, 620-12 Squad formations
+620-12.1.22.300.006	Squad formations	Uses ability	22:47		100-20 Victor Hernandez, 100-21 Leah Turner, 100-16 Ben Bukowski
+620-2.1.22.300.030	Parkour and freerunning	Uses ability	22:47	off the bookcase	100-21 Leah Turner
+100-21.1.22.610.019	Leah Turner	Used	22:47		313-7 The chair armrests
+313-7.1.22.610.003	The chair armrests	Used	22:47		100-21 Leah Turner
+100-16.1.22.110.077	Ben Bukowski	Named	22:49		
+100-19.1.22.110.126	Tess Whitford	Named	22:49		
+100-20.1.22.110.083	Victor Hernandez	Named	22:49		
+100-21.1.22.110.103	Leah Turner	Named	22:49		
+313-7.1.22.110.004	The chair armrests	Named	22:49		
+350-53.1.22.110.005	The plinth and case	Named	22:49		
+100-103.1.22.230.001	The guard under the drape	Body	22:49	blinded	
+100-104.1.22.230.001	The guard Victor lays out with an armrest	Body	22:49	laid out with courtesy	
+100-16.1.22.300.018	Ben Bukowski	Uses ability	22:49	bookcase	620-4 Hand to hand fighting
+620-4.1.22.300.030	Hand to hand fighting	Uses ability	22:49	bookcase	100-16 Ben Bukowski
+100-21.1.22.610.020	Leah Turner	Used	22:49		350-57 The drape
+350-57.1.22.610.001	The drape	Used	22:49		100-21 Leah Turner
+100-20.1.22.610.014	Victor Hernandez	Used	22:49		313-7 The chair armrests
+313-7.1.22.610.004	The chair armrests	Used	22:49		100-20 Victor Hernandez
+350-53.1.22.610.005	The plinth and case	Used	22:49	the case cracks	
+100-19.1.22.620.007	Tess Whitford	Knows	22:49	clocks it and loses it	
+320-6.1.22.630.003	The Heart of Tamois	Setup	22:49		
+100-20.1.22.800.002	Victor Hernandez	Theme	22:49		810-12 Refusing to kill
+810-12.1.22.800.010	Refusing to kill	Theme	22:49		100-20 Victor Hernandez
+100-16.1.22.110.078	Ben Bukowski	Named	22:51		
+100-20.1.22.110.084	Victor Hernandez	Named	22:51		
+100-21.1.22.110.104	Leah Turner	Named	22:51		
+510-1.1.22.300.011	The Go Squad	Uses ability	22:51		620-12 Squad formations
+620-12.1.22.300.007	Squad formations	Uses ability	22:51		510-1 The Go Squad
+311-12.1.22.610.003	The mansion guards' weapons	Used	22:51		
+510-1.1.22.800.022	The Go Squad	Theme	22:51	every gun thrown out the window	810-12 Refusing to kill
+810-12.1.22.800.011	Refusing to kill	Theme	22:51	every gun thrown out the window	510-1 The Go Squad
+190-29.1.22.240.001	Kain's mansion guards	Mind	22:53	stop closing	
+100-1.1.22.110.183	Firas Bacchus	Named	22:55		
+100-19.1.22.110.127	Tess Whitford	Named	22:55		
+100-1.1.22.230.055	Firas Bacchus	Body	22:55	can't get up the stairs	
+100-19.1.22.240.030	Tess Whitford	Mind	22:55	proud	
+100-1.1.22.610.029	Firas Bacchus	Used	22:55	he built it	620-12 Squad formations, 810-11 Worthy vs useful
+620-12.1.22.610.001	Squad formations	Used	22:55	he built it	100-1 Firas Bacchus
+810-11.1.22.610.003	Worthy vs useful	Used	22:55		100-1 Firas Bacchus
+510-1.1.22.800.023	The Go Squad	Theme	22:55		810-1 Ordinary people choosing to act
+810-1.1.22.800.021	Ordinary people choosing to act	Theme	22:55		510-1 The Go Squad
+100-23.1.22.110.102	Harding Kain	Named	22:57		
+100-23.1.22.600.053	Harding Kain	Acts	22:57	stops tracking the fight	
+350-53.1.22.110.006	The plinth and case	Named	22:59		
+100-23.1.22.600.054	Harding Kain	Acts	22:59	looks only at the case	320-6 The Heart of Tamois
+320-6.1.22.600.001	The Heart of Tamois	Acts	22:59	looks only at the case	100-23 Harding Kain
+350-53.1.22.610.006	The plinth and case	Used	22:59		
+710-49.1.22.630.001	Kain takes the Heart	Setup	22:59		
+100-19.1.22.110.128	Tess Whitford	Named	22:61		
+100-19.1.22.620.008	Tess Whitford	Knows	22:61	misreads it as inventory	
+710-49.1.22.630.002	Kain takes the Heart	Setup	22:61		
+910-1.1.22.700.213	The story clock	Time	22:61	eleven seconds on the bar	
+100-20.1.22.110.085	Victor Hernandez	Named	22:63		
+100-21.1.22.110.105	Leah Turner	Named	22:63		
+100-20.1.22.400.046	Victor Hernandez	Speaks	22:63	Battlea! Incoming!	
+100-20.1.22.600.023	Victor Hernandez	Acts	22:63	warns	
+190-29.1.22.600.007	Kain's mansion guards	Acts	22:63	fresh men arrive	
+100-20.1.22.110.086	Victor Hernandez	Named	22:65		
+100-21.1.22.110.106	Leah Turner	Named	22:65		
+100-20.1.22.230.007	Victor Hernandez	Body	22:65	down on one knee	
+100-105.1.22.600.001	The guard who headbutts Victor	Acts	22:65	headbutts Victor	
+100-21.1.22.600.034	Leah Turner	Acts	22:65	takes a hostage	100-106 Leah's hostage
+100-106.1.22.600.001	Leah's hostage	Acts	22:65	takes a hostage	100-21 Leah Turner
+100-21.1.22.610.021	Leah Turner	Used	22:65	a rifle as leverage	311-12 The mansion guards' weapons
+311-12.1.22.610.004	The mansion guards' weapons	Used	22:65	a rifle as leverage	100-21 Leah Turner
+910-1.1.22.700.214	The story clock	Time	22:65	ten seconds	
+100-2.1.22.110.310	Ruth Carter	Named	22:67		
+100-21.1.22.400.075	Leah Turner	Speaks	22:67	Gale?	
+100-21.1.22.500.038	Leah Turner	Relationship	22:67	calls for Gale	100-2 Ruth Carter
+100-2.1.22.500.091	Ruth Carter	Relationship	22:67	calls for Gale	100-21 Leah Turner
+100-2.1.22.110.311	Ruth Carter	Named	22:69		
+100-21.1.22.110.107	Leah Turner	Named	22:69		
+410-12.1.22.110.019	The docks, Caledonia Harbor	Named	22:69		
+100-21.1.22.500.039	Leah Turner	Relationship	22:69	habit of four years	100-2 Ruth Carter
+100-2.1.22.500.092	Ruth Carter	Relationship	22:69	habit of four years	100-21 Leah Turner
+100-2.1.22.600.137	Ruth Carter	Acts	22:69	dark since the docks	
+910-1.1.22.700.215	The story clock	Time	22:69	four years	
+100-16.1.22.110.079	Ben Bukowski	Named	22:71		
+100-16.1.22.600.029	Ben Bukowski	Acts	22:71	looks for Ruth on the roofline	
+100-16.1.22.620.004	Ben Bukowski	Knows	22:71	nobody knew where she was	
+100-21.1.22.110.108	Leah Turner	Named	22:73		
+100-21.1.22.400.076	Leah Turner	Speaks	22:73	Little help?	
+100-21.1.22.600.035	Leah Turner	Acts	22:73	asks for help	
+100-106.1.22.600.002	Leah's hostage	Acts	22:73	fights her grip	
+100-16.1.22.110.080	Ben Bukowski	Named	22:75		
+100-20.1.22.110.087	Victor Hernandez	Named	22:75		
+350-53.1.22.110.007	The plinth and case	Named	22:75		
+100-16.1.22.230.008	Ben Bukowski	Body	22:75	under the knife	
+100-20.1.22.230.008	Victor Hernandez	Body	22:75	cornered	
+100-107.1.22.600.001	The guard with the knife on Ben	Acts	22:75	on Ben	312-3 The mansion guard's knife
+312-3.1.22.600.001	The mansion guard's knife	Acts	22:75	on Ben	100-107 The guard with the knife on Ben
+100-20.1.22.600.024	Victor Hernandez	Acts	22:75	surrenders himself	
+311-12.1.22.610.005	The mansion guards' weapons	Used	22:75		
+100-23.1.22.110.103	Harding Kain	Named	22:77		
+350-53.1.22.110.008	The plinth and case	Named	22:77		
+100-23.1.22.230.006	Harding Kain	Body	22:77	freed	
+100-108.1.22.600.001	The guard who cuts Kain's ties	Acts	22:77	cuts Kain loose	
+312-3.1.22.610.001	The mansion guard's knife	Used	22:77		
+360-2.1.22.610.006	Zip ties	Used	22:77		
+350-55.1.22.610.002	Kain's office chair	Used	22:77		
+710-49.1.22.630.003	Kain takes the Heart	Setup	22:77	keeps looking at the plinth	
+100-19.1.22.600.036	Tess Whitford	Acts	22:79	the lights die	
+450-13.1.22.110.002	The fountain	Named	22:81		
+450-6.1.22.610.002	Kain's mansion	Used	22:81		
+910-1.1.22.700.216	The story clock	Time	22:81	one second of dark	
+410-12.1.22.110.020	The docks, Caledonia Harbor	Named	22:83		
+450-10.1.22.110.002	The west lawn	Named	22:83		
+450-14.1.22.110.001	The electrical room	Named	22:83		
+100-19.1.22.230.012	Tess Whitford	Body	22:83	lands badly, stomach late	
+100-19.1.22.300.016	Tess Whitford	Uses ability	22:83	five jumps in	610-11 Tess's teleportation (by FAERIS)
+610-11.1.22.300.005	Tess's teleportation (by FAERIS)	Uses ability	22:83	five jumps in	100-19 Tess Whitford
+100-19.1.22.310.003	Tess Whitford	Ability limit	22:83	slow, off by a foot	610-11 Tess's teleportation (by FAERIS)
+610-11.1.22.310.003	Tess's teleportation (by FAERIS)	Ability limit	22:83	slow, off by a foot	100-19 Tess Whitford
+450-14.1.22.610.001	The electrical room	Used	22:83	pulls the breakers	
+450-10.1.22.610.002	The west lawn	Used	22:83		
+100-22.1.22.110.023	Dr. Jericho	Named	22:85		
+340-18.1.22.110.009	Ryu's glasses	Named	22:85		
+100-22.1.22.230.005	Dr. Jericho	Body	22:85	on his side, unconscious	
+100-19.1.22.230.013	Tess Whitford	Body	22:85	tastes pennies	
+100-19.1.22.300.017	Tess Whitford	Uses ability	22:85	carries Jericho out	610-11 Tess's teleportation (by FAERIS)
+610-11.1.22.300.006	Tess's teleportation (by FAERIS)	Uses ability	22:85	carries Jericho out	100-19 Tess Whitford
+410-27.1.22.610.001	The loading dock where Tess leaves Jericho	Used	22:85		
+340-22.1.22.610.001	Jericho's glasses	Used	22:85		
+450-11.1.22.610.003	The linen closet	Used	22:85		
+710-45.1.22.640.001	Rescue Dr. Jericho	Payoff	22:85		
+350-54.1.22.110.002	The chandelier	Named	22:87		
+100-19.1.22.200.022	Tess Whitford	Fact	22:87	four years of going around things	
+100-19.1.22.600.037	Tess Whitford	Acts	22:87	on the crown molding	
+220-8.1.22.610.004	Thermal goggles	Used	22:87		
+350-54.1.22.610.002	The chandelier	Used	22:87		350-56 The oak desk
+350-56.1.22.610.002	The oak desk	Used	22:87		350-54 The chandelier
+100-19.1.22.800.023	Tess Whitford	Theme	22:87	"going around was the answer"	810-6 Avoidance vs action
+810-6.1.22.800.048	Avoidance vs action	Theme	22:87	"going around was the answer"	100-19 Tess Whitford
+350-53.1.22.110.009	The plinth and case	Named	22:89		
+100-23.1.22.600.055	Harding Kain	Acts	22:89	on hands and knees	
+100-19.1.22.620.009	Tess Whitford	Knows	22:89	sees Kain at the plinth	
+710-49.1.22.630.004	Kain takes the Heart	Setup	22:89		
+910-1.1.22.700.217	The story clock	Time	22:89	one second	
+100-16.1.22.110.081	Ben Bukowski	Named	22:91		
+100-19.1.22.500.034	Tess Whitford	Relationship	22:91	picks Ben over the plinth	100-16 Ben Bukowski
+100-16.1.22.500.011	Ben Bukowski	Relationship	22:91	picks Ben over the plinth	100-19 Tess Whitford
+100-16.1.22.110.082	Ben Bukowski	Named	22:93		
+100-21.1.22.110.109	Leah Turner	Named	22:93		
+350-54.1.22.110.003	The chandelier	Named	22:93		
+100-107.1.22.230.001	The guard with the knife on Ben	Body	22:93	driven into the carpet	
+100-109.1.22.230.001	First man under the doorway	Body	22:93	knocked down	100-110 Second man under the doorway
+100-110.1.22.230.001	Second man under the doorway	Body	22:93	knocked down	100-109 First man under the doorway
+100-19.1.22.300.018	Tess Whitford	Uses ability	22:93	eleven jumps	610-11 Tess's teleportation (by FAERIS), 620-4 Hand to hand fighting
+610-11.1.22.300.007	Tess's teleportation (by FAERIS)	Uses ability	22:93	eleven jumps	100-19 Tess Whitford, 620-4 Hand to hand fighting
+620-4.1.22.300.031	Hand to hand fighting	Uses ability	22:93	eleven jumps	100-19 Tess Whitford, 610-11 Tess's teleportation (by FAERIS)
+100-16.1.22.600.030	Ben Bukowski	Acts	22:93	pulled clear	100-21 Leah Turner
+100-21.1.22.600.036	Leah Turner	Acts	22:93	pulled clear	100-16 Ben Bukowski
+100-106.1.22.600.003	Leah's hostage	Acts	22:93	left blinking	
+350-54.1.22.610.003	The chandelier	Used	22:93		
+350-53.1.22.110.010	The plinth and case	Named	22:95		
+100-23.1.22.600.056	Harding Kain	Acts	22:95	free	
+350-53.1.22.610.007	The plinth and case	Used	22:95		
+710-49.1.22.630.005	Kain takes the Heart	Setup	22:95	empty chair, the light changed color	
+100-16.1.22.110.083	Ben Bukowski	Named	22:97		
+100-22.1.22.110.024	Dr. Jericho	Named	22:97		
+100-16.1.22.400.045	Ben Bukowski	Speaks	22:97	Jericho?	
+100-16.1.22.600.031	Ben Bukowski	Acts	22:97	asks for Jericho	
+100-19.1.22.110.129	Tess Whitford	Named	22:99		
+330-21.1.22.110.002	Data drives	Named	22:99		
+100-19.1.22.400.064	Tess Whitford	Speaks	22:99	Got him,	
+100-19.1.22.600.038	Tess Whitford	Acts	22:99	has him	
+330-21.1.22.610.005	Data drives	Used	22:99		
+100-16.1.22.400.046	Ben Bukowski	Speaks	22:101	Downloaded.	
+100-16.1.22.610.011	Ben Bukowski	Used	22:101	downloaded	330-21 Data drives
+330-21.1.22.610.006	Data drives	Used	22:101	downloaded	100-16 Ben Bukowski
+100-19.1.22.400.065	Tess Whitford	Speaks	22:103	Then we're leaving.	
+100-19.1.22.600.039	Tess Whitford	Acts	22:103	leaves	
+100-111.1.22.400.001	The guard who orders "Hands up!"	Speaks	22:105	Hands up!	
+100-111.1.22.600.001	The guard who orders "Hands up!"	Acts	22:105		
+190-29.1.22.600.008	Kain's mansion guards	Acts	22:105		311-12 The mansion guards' weapons
+311-12.1.22.600.002	The mansion guards' weapons	Acts	22:105		190-29 Kain's mansion guards
+100-16.1.22.110.084	Ben Bukowski	Named	22:107		
+100-21.1.22.110.110	Leah Turner	Named	22:107		
+450-13.1.22.110.003	The fountain	Named	22:107		
+100-19.1.22.600.040	Tess Whitford	Acts	22:107	takes two collars	
+450-12.1.22.610.002	The mansion office	Used	22:107		
+450-13.1.22.610.002	The fountain	Used	22:107	still running	
+100-19.1.22.400.066	Tess Whitford	Speaks	22:109	Now!	
+100-19.1.22.600.041	Tess Whitford	Acts	22:109		
+100-20.1.22.110.088	Victor Hernandez	Named	22:111		
+100-20.1.22.240.017	Victor Hernandez	Mind	22:111	with nothing left	
+100-19.1.22.300.019	Tess Whitford	Uses ability	22:111	goes back for Victor	610-11 Tess's teleportation (by FAERIS)
+610-11.1.22.300.008	Tess's teleportation (by FAERIS)	Uses ability	22:111	goes back for Victor	100-19 Tess Whitford
+100-16.1.22.600.032	Ben Bukowski	Acts	22:111	falling	100-21 Leah Turner
+100-21.1.22.600.037	Leah Turner	Acts	22:111	falling	100-16 Ben Bukowski
+100-19.1.22.400.067	Tess Whitford	Speaks	22:113	Trust me,	
+100-19.1.22.500.035	Tess Whitford	Relationship	22:113	"Trust me"	100-20 Victor Hernandez
+100-20.1.22.500.017	Victor Hernandez	Relationship	22:113	"Trust me"	100-19 Tess Whitford
+620-2.1.22.110.012	Parkour and freerunning	Named	22:115		
+450-13.1.22.110.004	The fountain	Named	22:115		
+510-1.1.22.230.004	The Go Squad	Body	22:115	hit the water at a slant	
+100-19.1.22.300.020	Tess Whitford	Uses ability	22:115	bends the fall	610-11 Tess's teleportation (by FAERIS), 620-2 Parkour and freerunning
+610-11.1.22.300.009	Tess's teleportation (by FAERIS)	Uses ability	22:115	bends the fall	100-19 Tess Whitford
+620-2.1.22.300.031	Parkour and freerunning	Uses ability	22:115		100-19 Tess Whitford
+450-13.1.22.610.003	The fountain	Used	22:115		
+100-20.1.22.110.089	Victor Hernandez	Named	22:117		
+100-19.1.22.230.014	Tess Whitford	Body	22:117	ears ringing, mouth full of pennies	
+100-20.1.22.500.018	Victor Hernandez	Relationship	22:117	gets her out	100-19 Tess Whitford
+100-19.1.22.500.036	Tess Whitford	Relationship	22:117	gets her out	100-20 Victor Hernandez
+450-13.1.22.610.004	The fountain	Used	22:117		
+100-16.1.22.100.012	Ben Bukowski	On the page	22:121	lines 121 to 193	
+100-20.1.22.100.013	Victor Hernandez	On the page	22:121	lines 121 to 193	
+100-21.1.22.100.014	Leah Turner	On the page	22:121	lines 121 to 193	
+100-1.1.22.100.012	Firas Bacchus	On the page	22:121	lines 121 to 193	
+510-1.1.22.230.005	The Go Squad	Body	22:121	soaked, limping	
+410-28.1.22.610.001	The row house alley	Used	22:121		
+910-1.1.22.700.218	The story clock	Time	22:121	the first cold snap of the year	
+100-20.1.22.110.090	Victor Hernandez	Named	22:123		
+100-20.1.22.240.018	Victor Hernandez	Mind	22:123	stunned	
+100-20.1.22.400.047	Victor Hernandez	Speaks	22:123	What the hell just happened?	
+100-16.1.22.110.085	Ben Bukowski	Named	22:125		
+100-19.1.22.110.130	Tess Whitford	Named	22:125		
+100-16.1.22.400.047	Ben Bukowski	Speaks	22:125	Gloom Girl happened,	
+100-16.1.22.500.012	Ben Bukowski	Relationship	22:125	credits her	100-19 Tess Whitford
+100-19.1.22.500.037	Tess Whitford	Relationship	22:125	credits her	100-16 Ben Bukowski
+100-20.1.22.110.091	Victor Hernandez	Named	22:127		
+100-20.1.22.230.009	Victor Hernandez	Body	22:127	sits down hard	
+100-20.1.22.400.048	Victor Hernandez	Speaks	22:127	That was insane,	
+100-19.1.22.110.131	Tess Whitford	Named	22:129		
+100-19.1.22.240.031	Tess Whitford	Mind	22:129	thrilled	
+100-19.1.22.400.068	Tess Whitford	Speaks	22:129	That was fun,	
+100-21.1.22.110.111	Leah Turner	Named	22:131		
+450-13.1.22.110.005	The fountain	Named	22:131		
+340-24.1.22.110.001	Leah's red dress	Named	22:131		
+100-21.1.22.240.037	Leah Turner	Mind	22:131	laughs	
+340-24.1.22.610.003	Leah's red dress	Used	22:131	ruined	
+100-1.1.22.110.184	Firas Bacchus	Named	22:133		
+100-1.1.22.230.056	Firas Bacchus	Body	22:133	hand pressed to his ribs	
+100-1.1.22.600.069	Firas Bacchus	Acts	22:133	walked there	
+710-6.1.22.610.004	Firas's recovery	Used	22:133		
+100-1.1.22.400.100	Firas Bacchus	Speaks	22:135	Everyone alive?	
+100-1.1.22.500.099	Firas Bacchus	Relationship	22:135	checks on them	510-1 The Go Squad
+510-1.1.22.500.024	The Go Squad	Relationship	22:135	checks on them	100-1 Firas Bacchus
+100-16.1.22.110.086	Ben Bukowski	Named	22:137		
+100-16.1.22.400.048	Ben Bukowski	Speaks	22:137	Mostly,	
+100-16.1.22.600.033	Ben Bukowski	Acts	22:137		
+100-22.1.22.110.025	Dr. Jericho	Named	22:139		
+100-1.1.22.400.101	Firas Bacchus	Speaks	22:139	Jericho?	
+100-1.1.22.600.070	Firas Bacchus	Acts	22:139	asks for Jericho	
+100-19.1.22.110.132	Tess Whitford	Named	22:141		
+100-22.1.22.230.006	Dr. Jericho	Body	22:141	unconscious but breathing	
+100-19.1.22.400.069	Tess Whitford	Speaks	22:141	At the extraction point,	
+100-19.1.22.600.042	Tess Whitford	Acts	22:141	reports	
+330-22.1.22.610.004	Jericho's research files	Used	22:141		
+410-27.1.22.610.002	The loading dock where Tess leaves Jericho	Used	22:141		
+710-45.1.22.640.002	Rescue Dr. Jericho	Payoff	22:141		
+100-112.1.22.100.001	The woman in the bathrobe	On the page	22:143	lines 143 to 159	
+100-112.1.22.200.001	The woman in the bathrobe	Fact	22:143	in her sixties	
+100-112.1.22.210.001	The woman in the bathrobe	Looks	22:143	in her sixties, bathrobe and slippers	
+100-112.1.22.600.001	The woman in the bathrobe	Acts	22:143	comes out	
+510-1.1.22.110.037	The Go Squad	Named	22:145		
+100-112.1.22.400.001	The woman in the bathrobe	Speaks	22:145	Go Squad?	
+100-112.1.22.600.002	The woman in the bathrobe	Acts	22:145	recognizes them	
+510-1.1.22.240.007	The Go Squad	Mind	22:147	speechless	
+910-1.1.22.700.219	The story clock	Time	22:147	never in four years	
+100-112.1.22.400.002	The woman in the bathrobe	Speaks	22:149	I knew it. I told my daughter you operated in this neighborhood.	
+100-113.1.22.610.001	Her daughter	Used	22:149		
+100-112.1.22.610.001	The woman in the bathrobe	Used	22:149	asks for a picture	330-23 The bathrobe woman's phone
+330-23.1.22.610.001	The bathrobe woman's phone	Used	22:149	asks for a picture	100-112 The woman in the bathrobe
+510-1.1.22.600.019	The Go Squad	Acts	22:151	an untagged voice tries to go	
+100-112.1.22.400.003	The woman in the bathrobe	Speaks	22:153	Please? Just one? You saved my nephew last month. The thing with the g	
+100-112.1.22.600.003	The woman in the bathrobe	Acts	22:153		
+100-114.1.22.610.001	Her nephew	Used	22:153	saved last month	
+910-1.1.22.700.220	The story clock	Time	22:153	last month	
+100-21.1.22.110.112	Leah Turner	Named	22:155		
+340-24.1.22.220.004	Leah's red dress	Wears	22:155		
+100-21.1.22.500.040	Leah Turner	Relationship	22:155	poses with her	100-112 The woman in the bathrobe
+100-112.1.22.500.001	The woman in the bathrobe	Relationship	22:155	poses with her	100-21 Leah Turner
+330-23.1.22.610.002	The bathrobe woman's phone	Used	22:155		
+100-112.1.22.400.004	The woman in the bathrobe	Speaks	22:157	Thank you,	
+100-112.1.22.500.002	The woman in the bathrobe	Relationship	22:157		510-1 The Go Squad
+510-1.1.22.500.025	The Go Squad	Relationship	22:157		100-112 The woman in the bathrobe
+100-112.1.22.800.001	The woman in the bathrobe	Theme	22:157	"We see you."	810-3 Hope and what sustains it
+810-3.1.22.800.018	Hope and what sustains it	Theme	22:157	"We see you."	100-112 The woman in the bathrobe
+100-112.1.22.600.004	The woman in the bathrobe	Acts	22:159	goes in	
+100-20.1.22.110.092	Victor Hernandez	Named	22:161		
+100-20.1.22.240.019	Victor Hernandez	Mind	22:161	uneasy	
+100-20.1.22.400.049	Victor Hernandez	Speaks	22:161	That was weird,	
+100-19.1.22.110.133	Tess Whitford	Named	22:163		
+100-19.1.22.240.032	Tess Whitford	Mind	22:163	touched	
+100-19.1.22.400.070	Tess Whitford	Speaks	22:163	That was nice,	
+100-20.1.22.400.050	Victor Hernandez	Speaks	22:165	Then let's get out of here before—	
+100-20.1.22.600.025	Victor Hernandez	Acts	22:165	wants out	
+100-19.1.22.110.134	Tess Whitford	Named	22:167		
+100-19.1.22.230.015	Tess Whitford	Body	22:167	feels it in her teeth and shins	
+100-19.1.22.620.010	Tess Whitford	Knows	22:167	space folding, like hers	
+320-6.1.22.630.004	The Heart of Tamois	Setup	22:167	red and gold light	
+100-19.1.22.240.033	Tess Whitford	Mind	22:169	alarmed	
+100-19.1.22.400.071	Tess Whitford	Speaks	22:169	What—	
+100-23.1.22.100.006	Harding Kain	On the page	22:171	line 171	
+100-19.1.22.110.135	Tess Whitford	Named	22:171		
+100-23.1.22.110.104	Harding Kain	Named	22:171		
+320-6.1.22.200.008	The Heart of Tamois	Fact	22:171	sold to Tess as a clock	
+100-23.1.22.210.008	Harding Kain	Looks	22:171	red-gold chest, flickering eyes, smiling	
+100-23.1.22.230.007	Harding Kain	Body	22:171	bonded with the Heart	
+320-6.1.22.300.001	The Heart of Tamois	Uses ability	22:171	folds space through stone	610-3 Translocation (FAERIS)
+610-3.1.22.300.005	Translocation (FAERIS)	Uses ability	22:171	folds space through stone	320-6 The Heart of Tamois
+100-23.1.22.600.057	Harding Kain	Acts	22:171	walks through walls	
+450-6.1.22.610.003	Kain's mansion	Used	22:171		
+100-23.1.22.640.001	Harding Kain	Payoff	22:171	the Heart sunk in his chest	710-49 Kain takes the Heart
+710-49.1.22.640.001	Kain takes the Heart	Payoff	22:171	the Heart sunk in his chest	100-23 Harding Kain
+100-16.1.22.110.087	Ben Bukowski	Named	22:173		
+100-16.1.22.400.049	Ben Bukowski	Speaks	22:173	We need to call someone,	
+100-16.1.22.600.034	Ben Bukowski	Acts	22:173	wants to call someone	
+100-21.1.22.110.113	Leah Turner	Named	22:175		
+100-21.1.22.400.077	Leah Turner	Speaks	22:175	Who?	
+100-21.1.22.600.038	Leah Turner	Acts	22:175	asks who	
+100-19.1.22.110.136	Tess Whitford	Named	22:177		
+100-19.1.22.400.072	Tess Whitford	Speaks	22:177	The cops? The cops who work for him?	
+100-19.1.22.610.024	Tess Whitford	Used	22:177		330-17 Tess's phone
+330-17.1.22.610.006	Tess's phone	Used	22:177		100-19 Tess Whitford
+720-18.1.22.610.001	Whitford is on Kain's payroll	Used	22:177		
+100-19.1.22.800.024	Tess Whitford	Theme	22:177	"The cops who work for him?"	810-2 Institutions fail the people they serve
+810-2.1.22.800.030	Institutions fail the people they serve	Theme	22:177	"The cops who work for him?"	100-19 Tess Whitford
+330-17.1.22.610.007	Tess's phone	Used	22:179	unknown number	
+100-19.1.22.400.073	Tess Whitford	Speaks	22:181	Hello?	
+100-19.1.22.600.043	Tess Whitford	Acts	22:181	answers	
+100-2.1.22.100.022	Ruth Carter	On the page	22:183	lines 183 to 193	
+100-2.1.22.110.312	Ruth Carter	Named	22:183		
+710-2.1.22.110.010	"No better place, no better time"	Named	22:183		
+100-2.1.22.400.241	Ruth Carter	Speaks	22:183	No better place than here,	
+100-2.1.22.610.053	Ruth Carter	Used	22:183		710-2 "No better place, no better time"
+710-2.1.22.610.011	"No better place, no better time"	Used	22:183		100-2 Ruth Carter
+710-44.1.22.640.001	Ruth returns with CADENS	Payoff	22:183		
+100-19.1.22.110.137	Tess Whitford	Named	22:185		
+100-19.1.22.200.023	Tess Whitford	Fact	22:185	picked the name at nineteen	
+100-19.1.22.230.016	Tess Whitford	Body	22:185	hands shaking	
+100-19.1.22.240.034	Tess Whitford	Mind	22:185	moved	
+710-50.1.22.630.001	Tess wants a new name	Setup	22:185		
+910-1.1.22.700.221	The story clock	Time	22:185	four years, picked at nineteen	
+100-2.1.22.110.313	Ruth Carter	Named	22:187		
+100-2.1.22.600.138	Ruth Carter	Acts	22:187	goes on	
+100-2.1.22.400.242	Ruth Carter	Speaks	22:189	I saw what just happened. Get somewhere safe. I'm sending help.	
+100-2.1.22.600.139	Ruth Carter	Acts	22:189	sends help	
+100-2.1.22.620.044	Ruth Carter	Knows	22:189	saw Kain	
+100-2.1.22.110.314	Ruth Carter	Named	22:191		
+240-11.1.22.210.001	CADENS transport	Looks	22:191	the size of a bus, invisible, a ramp	
+100-2.1.22.210.008	Ruth Carter	Looks	22:191	full tactical gear	
+100-2.1.22.220.005	Ruth Carter	Wears	22:191	matte black, armored	220-9 Ruth's CADENS tactical gear
+220-9.1.22.220.001	Ruth's CADENS tactical gear	Wears	22:191	matte black, armored	100-2 Ruth Carter
+710-44.1.22.640.002	Ruth returns with CADENS	Payoff	22:191		
+100-2.1.22.400.243	Ruth Carter	Speaks	22:193	Need a ride?	
+100-2.1.22.600.140	Ruth Carter	Acts	22:193	offers a ride	
+100-2.1.23.100.023	Ruth Carter	On the page	23:1	lines 1 to 237	
+100-16.1.23.100.013	Ben Bukowski	On the page	23:1	lines 1 to 237	
+100-20.1.23.100.014	Victor Hernandez	On the page	23:1	lines 1 to 237	
+100-21.1.23.100.015	Leah Turner	On the page	23:1	lines 1 to 237	
+100-19.1.23.100.016	Tess Whitford	On the page	23:1	lines 1 to 237	
+100-1.1.23.100.013	Firas Bacchus	On the page	23:1	line 1	
+100-1.1.23.110.185	Firas Bacchus	Named	23:1		
+100-16.1.23.110.088	Ben Bukowski	Named	23:1		
+100-19.1.23.110.138	Tess Whitford	Named	23:1		
+100-20.1.23.110.093	Victor Hernandez	Named	23:1		
+100-21.1.23.110.114	Leah Turner	Named	23:1		
+340-24.1.23.110.002	Leah's red dress	Named	23:1		
+100-2.1.23.200.039	Ruth Carter	Fact	23:1		
+240-11.1.23.210.002	CADENS transport	Looks	23:1	ozone and webbing	
+100-21.1.23.220.006	Leah Turner	Wears	23:1	wrecked, barefoot	340-24 Leah's red dress
+340-24.1.23.220.005	Leah's red dress	Wears	23:1	wrecked, barefoot	100-21 Leah Turner
+100-1.1.23.230.057	Firas Bacchus	Body	23:1	shotgunned torso, walked three blocks	
+100-20.1.23.230.010	Victor Hernandez	Body	23:1	holding his ribs	
+100-19.1.23.230.017	Tess Whitford	Body	23:1	tastes pennies, hides it	
+100-2.1.23.400.244	Ruth Carter	Speaks	23:1	Sit,	
+100-2.1.23.500.093	Ruth Carter	Relationship	23:1	holds his look	100-1 Firas Bacchus
+100-1.1.23.500.100	Firas Bacchus	Relationship	23:1	holds his look	100-2 Ruth Carter
+100-2.1.23.600.141	Ruth Carter	Acts	23:1		
+100-1.1.23.610.030	Firas Bacchus	Used	23:1	takes them	330-21 Data drives
+330-21.1.23.610.007	Data drives	Used	23:1	takes them	100-1 Firas Bacchus
+720-17.1.23.610.001	Firas doesn't know Ahdia is alive	Used	23:1		
+410-28.1.23.610.002	The row house alley	Used	23:1		
+910-1.1.23.700.222	The story clock	Time	23:1	four years on her callouts	
+100-2.1.23.800.048	Ruth Carter	Theme	23:1		810-4 Secrets and their cost
+810-4.1.23.800.029	Secrets and their cost	Theme	23:1		100-2 Ruth Carter
+100-20.1.23.110.094	Victor Hernandez	Named	23:3		
+100-20.1.23.240.020	Victor Hernandez	Mind	23:3	wary	
+100-20.1.23.400.051	Victor Hernandez	Speaks	23:3	Okay,	
+100-20.1.23.600.026	Victor Hernandez	Acts	23:3	takes the seat by the door	
+100-2.1.23.400.245	Ruth Carter	Speaks	23:5	Long version or short version?	
+100-2.1.23.600.142	Ruth Carter	Acts	23:5	offers versions	
+100-16.1.23.110.089	Ben Bukowski	Named	23:7		
+100-16.1.23.400.050	Ben Bukowski	Speaks	23:7	Medium version,	
+100-16.1.23.600.035	Ben Bukowski	Acts	23:7	wants explanations	
+410-12.1.23.110.021	The docks, Caledonia Harbor	Named	23:9		
+100-2.1.23.400.246	Ruth Carter	Speaks	23:9	You know how your powers stopped working after the docks?	
+100-2.1.23.600.143	Ruth Carter	Acts	23:9	begins	
+260-3.1.23.610.003	The EMP	Used	23:9		
+100-21.1.23.110.115	Leah Turner	Named	23:11		
+100-21.1.23.400.078	Leah Turner	Speaks	23:11	Yeah,	
+100-21.1.23.600.039	Leah Turner	Acts	23:11		
+510-1.1.23.240.008	The Go Squad	Mind	23:13	stunned	
+100-2.1.23.400.247	Ruth Carter	Speaks	23:13	They were never yours to begin with.	
+100-2.1.23.600.144	Ruth Carter	Acts	23:13	tells them the powers were never theirs	
+720-9.1.23.640.003	Ahdia caused the squad's "powers"	Payoff	23:13		
+910-1.1.23.700.223	The story clock	Time	23:13	a second and a half	
+100-20.1.23.110.095	Victor Hernandez	Named	23:15		
+100-20.1.23.400.052	Victor Hernandez	Speaks	23:15	Explain,	
+100-20.1.23.600.027	Victor Hernandez	Acts	23:15		
+610-7.1.23.200.002	Time bubbles around others, amplified by FAERIS	Fact	23:17	temporal manipulation through drone networks	
+100-2.1.23.400.248	Ruth Carter	Speaks	23:17	You've been enhanced. Temporal manipulation distributed through drone 	
+100-2.1.23.600.145	Ruth Carter	Acts	23:17	explains drones and a real source	720-9 Ahdia caused the squad's "powers"
+720-9.1.23.600.002	Ahdia caused the squad's "powers"	Acts	23:17	explains drones and a real source	100-2 Ruth Carter
+510-1.1.23.620.001	The Go Squad	Knows	23:17		720-9 Ahdia caused the squad's "powers"
+720-9.1.23.620.003	Ahdia caused the squad's "powers"	Knows	23:17		510-1 The Go Squad
+100-16.1.23.110.090	Ben Bukowski	Named	23:19		
+100-16.1.23.230.009	Ben Bukowski	Body	23:19	color drains	
+100-16.1.23.240.010	Ben Bukowski	Mind	23:19	shaken	
+100-16.1.23.300.019	Ben Bukowski	Uses ability	23:19	four years of plans built on a lie	620-7 Tactics and planning
+620-7.1.23.300.017	Tactics and planning	Uses ability	23:19	four years of plans built on a lie	100-16 Ben Bukowski
+100-2.1.23.300.054	Ruth Carter	Uses ability	23:19	reads his face	620-6 Medicine
+620-6.1.23.300.030	Medicine	Uses ability	23:19	reads his face	100-2 Ruth Carter
+100-16.1.23.400.051	Ben Bukowski	Speaks	23:19	The whole time?	
+100-2.1.23.400.249	Ruth Carter	Speaks	23:21	Every fight. Every mission. You were being helped.	
+100-2.1.23.600.146	Ruth Carter	Acts	23:21		
+100-19.1.23.110.139	Tess Whitford	Named	23:23		
+100-19.1.23.400.074	Tess Whitford	Speaks	23:23	By who?	
+100-19.1.23.600.044	Tess Whitford	Acts	23:23	asks who	
+100-2.1.23.400.250	Ruth Carter	Speaks	23:25	By someone dying to keep you safe,	
+100-2.1.23.600.147	Ruth Carter	Acts	23:25	rehearsed it twice	
+100-2.1.23.800.049	Ruth Carter	Theme	23:25	a sentence with no pronoun	810-4 Secrets and their cost
+810-4.1.23.800.030	Secrets and their cost	Theme	23:25	a sentence with no pronoun	100-2 Ruth Carter
+100-12.1.23.800.119	Ahdia Bacchus	Theme	23:25	thought it was worth her life	810-9 Power and what it costs the body, 810-11 Worthy vs useful
+810-9.1.23.800.020	Power and what it costs the body	Theme	23:25		100-12 Ahdia Bacchus
+810-11.1.23.800.051	Worthy vs useful	Theme	23:25	thought it was worth her life	100-12 Ahdia Bacchus
+100-20.1.23.110.096	Victor Hernandez	Named	23:27		
+100-20.1.23.240.021	Victor Hernandez	Mind	23:27	frustrated	
+100-20.1.23.400.053	Victor Hernandez	Speaks	23:27	That's not an answer,	
+100-12.1.23.230.102	Ahdia Bacchus	Body	23:29	in treatment, nearly died	
+100-2.1.23.400.251	Ruth Carter	Speaks	23:29	It's the answer you're getting.	
+100-2.1.23.600.148	Ruth Carter	Acts	23:29	withholds the name	
+710-40.1.23.610.002	FAERIS learns to enhance without Ahdia	Used	23:29		
+720-19.1.23.630.001	Ahdia is the source of the powers (team doesn't know)	Setup	23:29		
+100-19.1.23.110.140	Tess Whitford	Named	23:31		
+100-19.1.23.240.035	Tess Whitford	Mind	23:31	startled by "drones"	
+100-19.1.23.400.075	Tess Whitford	Speaks	23:31	Drones,	
+100-2.1.23.400.252	Ruth Carter	Speaks	23:33	You never saw them. You weren't meant to.	
+100-2.1.23.600.149	Ruth Carter	Acts	23:33		
+100-16.1.23.110.091	Ben Bukowski	Named	23:35		
+100-16.1.23.400.052	Ben Bukowski	Speaks	23:35	Who are you people?	
+100-16.1.23.600.036	Ben Bukowski	Acts	23:35	asks who CADENS is	
+520-5.1.23.110.029	CADENS	Named	23:37		
+520-5.1.23.200.018	CADENS	Fact	23:37	full name, black budget, international	
+100-2.1.23.400.253	Ruth Carter	Speaks	23:37	CADENS. Cataclysm Activity Detection and Engagement Network Sentry. Sh	
+100-2.1.23.600.150	Ruth Carter	Acts	23:37		
+510-1.1.23.620.002	The Go Squad	Knows	23:37		520-5 CADENS
+520-5.1.23.620.004	CADENS	Knows	23:37		510-1 The Go Squad
+100-20.1.23.110.097	Victor Hernandez	Named	23:39		
+100-23.1.23.110.105	Harding Kain	Named	23:39		
+100-20.1.23.400.054	Victor Hernandez	Speaks	23:39	Like Kain,	
+100-20.1.23.600.028	Victor Hernandez	Acts	23:39	names Kain	
+100-23.1.23.110.106	Harding Kain	Named	23:41		
+450-6.1.23.110.004	Kain's mansion	Named	23:41		
+100-23.1.23.230.008	Harding Kain	Body	23:41	transforming	
+100-2.1.23.400.254	Ruth Carter	Speaks	23:41	Like Kain. Like the artifacts. Like the things that left them here.	
+100-2.1.23.600.151	Ruth Carter	Acts	23:41	shows the feed	
+100-23.1.23.610.029	Harding Kain	Used	23:41	integrated	320-6 The Heart of Tamois
+320-6.1.23.610.006	The Heart of Tamois	Used	23:41	integrated	100-23 Harding Kain
+710-51.1.23.630.001	Kain will complete or die	Setup	23:41		
+320-6.1.23.630.005	The Heart of Tamois	Setup	23:41	"the things that left them here"	
+910-1.1.23.700.224	The story clock	Time	23:41	the next few hours	
+100-21.1.23.110.116	Leah Turner	Named	23:43		
+100-21.1.23.400.079	Leah Turner	Speaks	23:43	What's worse?	
+100-21.1.23.600.040	Leah Turner	Acts	23:43	asks what's worse	
+100-19.1.23.110.141	Tess Whitford	Named	23:45		
+100-23.1.23.200.018	Harding Kain	Fact	23:45	"A monster with a grudge."	
+100-19.1.23.240.036	Tess Whitford	Mind	23:45	laughs badly	
+100-2.1.23.400.255	Ruth Carter	Speaks	23:45	Fully transformed. Unstoppable. The kind of thing that takes armies to	
+710-51.1.23.630.002	Kain will complete or die	Setup	23:45	unstoppable once complete	
+100-115.1.23.110.001	HAZARD, the voice on comms	Named	23:47		
+100-115.1.23.400.001	HAZARD, the voice on comms	Speaks	23:47	HAZARD to command. Target is mobile. Heading northeast through the cit	
+100-115.1.23.600.001	HAZARD, the voice on comms	Acts	23:47	reports Kain heading northeast	
+100-23.1.23.600.058	Harding Kain	Acts	23:47	smashing through the city	
+410-1.1.23.610.003	Caledonia	Used	23:47		
+410-1.1.23.110.028	Caledonia	Named	23:49		
+100-16.1.23.110.092	Ben Bukowski	Named	23:49		
+410-14.1.23.110.002	The twin rivers	Named	23:49		
+410-1.1.23.210.001	Caledonia	Looks	23:49	the map, a red thread through gray	
+100-16.1.23.400.053	Ben Bukowski	Speaks	23:49	Where's he going?	
+100-16.1.23.600.037	Ben Bukowski	Acts	23:49	asks where he's going	
+410-14.1.23.610.004	The twin rivers	Used	23:49		
+410-1.1.23.110.029	Caledonia	Named	23:51		
+100-2.1.23.400.256	Ruth Carter	Speaks	23:51	Nowhere. Everywhere.	
+100-23.1.23.600.059	Harding Kain	Acts	23:51	razing Caledonia block by block	
+100-2.1.23.600.152	Ruth Carter	Acts	23:51		
+100-20.1.23.110.098	Victor Hernandez	Named	23:53		
+100-20.1.23.400.055	Victor Hernandez	Speaks	23:53	So we slow him down,	
+100-20.1.23.600.029	Victor Hernandez	Acts	23:53	wants to slow him	
+100-16.1.23.110.093	Ben Bukowski	Named	23:55		
+100-16.1.23.400.054	Ben Bukowski	Speaks	23:55	If we can.	
+100-16.1.23.600.038	Ben Bukowski	Acts	23:55	asks who	
+100-23.1.23.110.107	Harding Kain	Named	23:57		
+100-22.1.23.110.026	Dr. Jericho	Named	23:57		
+320-6.1.23.110.005	The Heart of Tamois	Named	23:57		
+100-2.1.23.400.257	Ruth Carter	Speaks	23:57	First, we need intel. Jericho knows how the Heart works. How Kain's ab	
+100-2.1.23.600.153	Ruth Carter	Acts	23:57	turns to Jericho for intel	
+190-30.1.23.610.001	Transport cockpit crew	Used	23:57		
+410-27.1.23.610.003	The loading dock where Tess leaves Jericho	Used	23:57		
+320-6.1.23.610.007	The Heart of Tamois	Used	23:57		
+720-19.1.23.630.002	Ahdia is the source of the powers (team doesn't know)	Setup	23:57		
+100-2.1.23.800.050	Ruth Carter	Theme	23:57	withholds the name	810-4 Secrets and their cost
+810-4.1.23.800.031	Secrets and their cost	Theme	23:57	withholds the name	100-2 Ruth Carter
+100-22.1.23.100.004	Dr. Jericho	On the page	23:61	lines 61 to 109	
+100-1.1.23.100.014	Firas Bacchus	On the page	23:61	line 61	
+100-1.1.23.110.186	Firas Bacchus	Named	23:61		
+100-2.1.23.110.315	Ruth Carter	Named	23:61		
+100-22.1.23.110.027	Dr. Jericho	Named	23:61		
+340-18.1.23.110.010	Ryu's glasses	Named	23:61		
+360-2.1.23.110.005	Zip ties	Named	23:61		
+100-1.1.23.200.030	Firas Bacchus	Fact	23:61	can't leave anyone on cold concrete	
+100-2.1.23.220.006	Ruth Carter	Wears	23:61		220-9 Ruth's CADENS tactical gear
+220-9.1.23.220.002	Ruth's CADENS tactical gear	Wears	23:61		100-2 Ruth Carter
+100-22.1.23.220.004	Dr. Jericho	Wears	23:61		340-22 Jericho's glasses
+340-22.1.23.220.003	Jericho's glasses	Wears	23:61		100-22 Dr. Jericho
+100-22.1.23.230.007	Dr. Jericho	Body	23:61	zip-tied, awake	
+100-22.1.23.240.006	Dr. Jericho	Mind	23:61	terrified	
+100-2.1.23.300.055	Ruth Carter	Uses ability	23:61		620-16 Interrogation and negotiation
+620-16.1.23.300.001	Interrogation and negotiation	Uses ability	23:61		100-2 Ruth Carter
+100-2.1.23.400.258	Ruth Carter	Speaks	23:61	Dr. Jericho,	
+100-1.1.23.500.101	Firas Bacchus	Relationship	23:61	puts a jacket on him; doesn't look long	100-22 Dr. Jericho, 100-2 Ruth Carter
+100-22.1.23.500.001	Dr. Jericho	Relationship	23:61	puts a jacket on him	100-1 Firas Bacchus
+100-2.1.23.500.094	Ruth Carter	Relationship	23:61	doesn't look long	100-1 Firas Bacchus
+360-2.1.23.610.007	Zip ties	Used	23:61		
+720-17.1.23.610.002	Firas doesn't know Ahdia is alive	Used	23:61		
+100-2.1.23.800.051	Ruth Carter	Theme	23:61		810-4 Secrets and their cost
+810-4.1.23.800.032	Secrets and their cost	Theme	23:61		100-2 Ruth Carter
+100-23.1.23.110.108	Harding Kain	Named	23:63		
+100-22.1.23.240.007	Dr. Jericho	Mind	23:63	pleading	
+100-22.1.23.400.013	Dr. Jericho	Speaks	23:63	I don't know who you are,	
+320-6.1.23.110.006	The Heart of Tamois	Named	23:65		
+100-22.1.23.200.005	Dr. Jericho	Fact	23:65	helped weaponize the Heart for six weeks	
+100-2.1.23.300.056	Ruth Carter	Uses ability	23:65		620-16 Interrogation and negotiation
+620-16.1.23.300.002	Interrogation and negotiation	Uses ability	23:65		100-2 Ruth Carter
+100-2.1.23.400.259	Ruth Carter	Speaks	23:65	Save it.	
+100-2.1.23.610.054	Ruth Carter	Used	23:65		330-24 Jericho's file
+330-24.1.23.610.001	Jericho's file	Used	23:65		100-2 Ruth Carter
+910-1.1.23.700.225	The story clock	Time	23:65	six weeks; four minutes at eleven thousand feet	
+410-10.1.23.110.007	Natural History Museum	Named	23:67		
+100-22.1.23.400.014	Dr. Jericho	Speaks	23:67	He kidnapped me from the museum!	
+100-22.1.23.600.008	Dr. Jericho	Acts	23:67	protests he was kidnapped	
+410-10.1.23.610.003	Natural History Museum	Used	23:67		
+320-6.1.23.110.007	The Heart of Tamois	Named	23:69		
+100-22.1.23.200.006	Dr. Jericho	Fact	23:69	wanted the breakthrough	
+100-2.1.23.230.029	Ruth Carter	Body	23:69	awake past thirty hours	
+100-2.1.23.240.087	Ruth Carter	Mind	23:69	out of patience	
+100-2.1.23.300.057	Ruth Carter	Uses ability	23:69		620-16 Interrogation and negotiation
+620-16.1.23.300.003	Interrogation and negotiation	Uses ability	23:69		100-2 Ruth Carter
+100-2.1.23.400.260	Ruth Carter	Speaks	23:69	And then you kept working. Enthusiastically.	
+100-12.1.23.610.023	Ahdia Bacchus	Used	23:69	in a bed under the building	
+100-2.1.23.610.055	Ruth Carter	Used	23:69		810-6 Avoidance vs action
+810-6.1.23.610.002	Avoidance vs action	Used	23:69		100-2 Ruth Carter
+910-1.1.23.700.226	The story clock	Time	23:69	past thirty hours awake	
+100-22.1.23.400.015	Dr. Jericho	Speaks	23:71	And if I don't?	
+100-22.1.23.600.009	Dr. Jericho	Acts	23:71		
+100-23.1.23.110.109	Harding Kain	Named	23:73		
+100-2.1.23.300.058	Ruth Carter	Uses ability	23:73	threatens him with Kain	620-16 Interrogation and negotiation
+620-16.1.23.300.004	Interrogation and negotiation	Uses ability	23:73	threatens him with Kain	100-2 Ruth Carter
+100-2.1.23.400.261	Ruth Carter	Speaks	23:73	Then Kain wakes up. And the first person he's going to blame for his t	
+710-48.1.23.610.001	Kain wants to supply god-like power	Used	23:73		
+100-2.1.23.230.030	Ruth Carter	Body	23:75	knees ache	
+100-2.1.23.240.088	Ruth Carter	Mind	23:75	not proud, puts it away	
+100-22.1.23.400.016	Dr. Jericho	Speaks	23:75	Protective custody sounds great,	
+100-22.1.23.600.010	Dr. Jericho	Acts	23:75	agrees	
+100-2.1.23.800.052	Ruth Carter	Theme	23:75		810-6 Avoidance vs action
+810-6.1.23.800.049	Avoidance vs action	Theme	23:75		100-2 Ruth Carter
+100-23.1.23.110.110	Harding Kain	Named	23:79		
+320-6.1.23.200.009	The Heart of Tamois	Fact	23:79	organic, a seed from something vast	
+100-23.1.23.230.009	Harding Kain	Body	23:79	being consumed	
+100-22.1.23.400.017	Dr. Jericho	Speaks	23:79	The Heart isn't technology,	
+240-11.1.23.610.001	CADENS transport	Used	23:79		
+320-4.1.23.610.012	The Hyper Seed	Used	23:79		
+100-22.1.23.620.003	Dr. Jericho	Knows	23:79		
+320-6.1.23.630.006	The Heart of Tamois	Setup	23:79		
+100-2.1.23.110.316	Ruth Carter	Named	23:81		
+100-2.1.23.400.262	Ruth Carter	Speaks	23:81	Can it be reversed?	
+100-2.1.23.600.154	Ruth Carter	Acts	23:81	asks if it's reversible	
+320-6.1.23.200.010	The Heart of Tamois	Fact	23:83	irreversible, rewrites biology	
+100-23.1.23.230.010	Harding Kain	Body	23:83	muscle and bone growth	
+100-22.1.23.400.018	Dr. Jericho	Speaks	23:83	No. Once integration begins, it's irreversible. The Heart is rewriting	
+100-22.1.23.600.011	Dr. Jericho	Acts	23:83		
+100-21.1.23.110.117	Leah Turner	Named	23:85		
+100-21.1.23.400.080	Leah Turner	Speaks	23:85	So he's just . . . big and strong?	
+100-21.1.23.600.041	Leah Turner	Acts	23:85		
+610-14.1.23.200.001	Kain's growth and strength	Fact	23:87	fifteen feet or more, conventional weapons barely scratch	
+100-23.1.23.230.011	Harding Kain	Body	23:87	rejecting the change, dying	
+100-22.1.23.400.019	Dr. Jericho	Speaks	23:87	Exactly. Like the enhanced officers you've fought before, but scaled u	
+190-31.1.23.610.001	The four enhanced officers	Used	23:87	enhanced officers	
+710-51.1.23.630.003	Kain will complete or die	Setup	23:87		
+100-2.1.23.110.317	Ruth Carter	Named	23:89		
+100-2.1.23.400.263	Ruth Carter	Speaks	23:89	How fast?	
+100-2.1.23.600.155	Ruth Carter	Acts	23:89	asks how fast	
+320-6.1.23.110.008	The Heart of Tamois	Named	23:91		
+100-23.1.23.230.012	Harding Kain	Body	23:91	catastrophic cellular stress	
+100-22.1.23.400.020	Dr. Jericho	Speaks	23:91	Hours. Maybe twelve at most. The cellular stress is catastrophic. Even	
+230-12.1.23.610.005	CR-7 Temporal Variant	Used	23:91		
+100-2.1.23.620.045	Ruth Carter	Knows	23:91	the same disease as Ahdia's	
+710-51.1.23.630.004	Kain will complete or die	Setup	23:91		
+910-1.1.23.700.227	The story clock	Time	23:91	hours, twelve at most	
+100-2.1.23.800.053	Ruth Carter	Theme	23:91		810-4 Secrets and their cost
+810-4.1.23.800.033	Secrets and their cost	Theme	23:91		100-2 Ruth Carter
+100-20.1.23.110.099	Victor Hernandez	Named	23:93		
+100-20.1.23.400.056	Victor Hernandez	Speaks	23:93	So he dies anyway,	
+100-20.1.23.600.030	Victor Hernandez	Acts	23:93		
+100-22.1.23.110.028	Dr. Jericho	Named	23:95		
+340-18.1.23.110.011	Ryu's glasses	Named	23:95		
+100-22.1.23.220.005	Dr. Jericho	Wears	23:95		340-22 Jericho's glasses
+340-22.1.23.220.004	Jericho's glasses	Wears	23:95		100-22 Dr. Jericho
+100-22.1.23.400.021	Dr. Jericho	Speaks	23:95	Or completes the transformation first.	
+360-2.1.23.610.008	Zip ties	Used	23:95		
+710-51.1.23.630.005	Kain will complete or die	Setup	23:95	full integration, a twenty-foot monster	
+100-16.1.23.110.094	Ben Bukowski	Named	23:97		
+100-16.1.23.400.055	Ben Bukowski	Speaks	23:97	What are the odds he completes before he dies?	
+100-16.1.23.600.039	Ben Bukowski	Acts	23:97	asks the odds	
+710-51.1.23.200.001	Kain will complete or die	Fact	23:99	sixty percent he completes	
+100-22.1.23.400.022	Dr. Jericho	Speaks	23:99	Based on his current acceleration? Sixty percent. Maybe higher if he c	
+100-22.1.23.620.004	Dr. Jericho	Knows	23:99		
+100-16.1.23.110.095	Ben Bukowski	Named	23:101		
+100-16.1.23.400.056	Ben Bukowski	Speaks	23:101	So we have to stop him before he completes,	
+100-16.1.23.600.040	Ben Bukowski	Acts	23:101		
+100-22.1.23.110.029	Dr. Jericho	Named	23:103		
+610-14.1.23.200.002	Kain's growth and strength	Fact	23:103	no conventional weapon works	
+100-22.1.23.400.023	Dr. Jericho	Speaks	23:103	You can't,	
+100-22.1.23.600.012	Dr. Jericho	Acts	23:103		
+100-20.1.23.110.100	Victor Hernandez	Named	23:105		
+100-20.1.23.400.057	Victor Hernandez	Speaks	23:105	Then what do we use?	
+100-20.1.23.600.031	Victor Hernandez	Acts	23:105		
+730-4.1.23.110.013	The Temporalist lineage	Named	23:107		
+100-22.1.23.200.007	Dr. Jericho	Fact	23:107	says only a Temporalist can stop him	
+100-22.1.23.400.024	Dr. Jericho	Speaks	23:107	Another Temporalist. Someone who can manipulate time. Slow him down. F	
+730-4.1.23.610.002	The Temporalist lineage	Used	23:107		
+610-1.1.23.610.008	Time power	Used	23:107		
+100-22.1.23.620.005	Dr. Jericho	Knows	23:107		
+100-16.1.23.110.096	Ben Bukowski	Named	23:109		
+100-16.1.23.620.005	Ben Bukowski	Knows	23:109	works out who it is	
+100-16.1.23.400.057	Ben Bukowski	Speaks	23:111	The person who's been enhancing us.	
+100-16.1.23.620.006	Ben Bukowski	Knows	23:111		
+720-19.1.23.630.003	Ahdia is the source of the powers (team doesn't know)	Setup	23:111		
+100-2.1.23.110.318	Ruth Carter	Named	23:113		
+100-2.1.23.400.264	Ruth Carter	Speaks	23:113	They're recovering,	
+100-2.1.23.600.156	Ruth Carter	Acts	23:113	not cleared	
+100-16.1.23.110.097	Ben Bukowski	Named	23:115		
+100-23.1.23.110.111	Harding Kain	Named	23:115		
+100-16.1.23.400.058	Ben Bukowski	Speaks	23:115	But they could do it?	
+100-16.1.23.600.041	Ben Bukowski	Acts	23:115	presses	
+100-2.1.23.240.089	Ruth Carter	Mind	23:117	sick at the word	
+100-2.1.23.400.265	Ruth Carter	Speaks	23:117	Theoretically.	
+100-12.1.23.800.120	Ahdia Bacchus	Theme	23:117		810-9 Power and what it costs the body
+810-9.1.23.800.021	Power and what it costs the body	Theme	23:117		100-12 Ahdia Bacchus
+100-20.1.23.110.101	Victor Hernandez	Named	23:119		
+100-20.1.23.400.058	Victor Hernandez	Speaks	23:119	The person enhancing you,	
+100-2.1.23.500.095	Ruth Carter	Relationship	23:119		100-20 Victor Hernandez
+100-20.1.23.500.019	Victor Hernandez	Relationship	23:119		100-2 Ruth Carter
+100-20.1.23.600.032	Victor Hernandez	Acts	23:119	stands and accuses	
+720-19.1.23.630.004	Ahdia is the source of the powers (team doesn't know)	Setup	23:119		
+100-2.1.23.400.266	Ruth Carter	Speaks	23:121	Someone who's been protecting you since the beginning. Someone who thi	
+100-12.1.23.500.123	Ahdia Bacchus	Relationship	23:121	thinks they're worth dying for	510-1 The Go Squad
+510-1.1.23.500.026	The Go Squad	Relationship	23:121	thinks they're worth dying for	100-12 Ahdia Bacchus
+100-2.1.23.800.054	Ruth Carter	Theme	23:121		810-4 Secrets and their cost
+810-4.1.23.800.034	Secrets and their cost	Theme	23:121		100-2 Ruth Carter
+100-20.1.23.110.102	Victor Hernandez	Named	23:123		
+100-20.1.23.240.022	Victor Hernandez	Mind	23:123	angry	
+100-20.1.23.400.059	Victor Hernandez	Speaks	23:123	That's not enough,	
+100-2.1.23.400.267	Ruth Carter	Speaks	23:125	It's going to have to be.	
+100-2.1.23.600.157	Ruth Carter	Acts	23:125	holds the line	
+100-2.1.23.110.319	Ruth Carter	Named	23:127		
+100-19.1.23.110.142	Tess Whitford	Named	23:127		
+100-19.1.23.240.037	Tess Whitford	Mind	23:127	hurt	
+100-19.1.23.400.076	Tess Whitford	Speaks	23:127	This is insane. This whole time, someone's been watching us. Helping u	
+100-2.1.23.600.158	Ruth Carter	Acts	23:127	lets the engine answer	
+100-19.1.23.800.025	Tess Whitford	Theme	23:127	"someone's been watching us"	810-8 Surveillance and being watched
+810-8.1.23.800.039	Surveillance and being watched	Theme	23:127	"someone's been watching us"	100-19 Tess Whitford
+100-20.1.23.110.103	Victor Hernandez	Named	23:129		
+100-20.1.23.400.060	Victor Hernandez	Speaks	23:129	That doesn't help,	
+100-20.1.23.500.020	Victor Hernandez	Relationship	23:129		100-2 Ruth Carter
+100-2.1.23.500.096	Ruth Carter	Relationship	23:129		100-20 Victor Hernandez
+100-20.1.23.600.033	Victor Hernandez	Acts	23:129	steps close	
+100-2.1.23.620.046	Ruth Carter	Knows	23:129	them	
+100-2.1.23.400.268	Ruth Carter	Speaks	23:131	Yes.	
+100-2.1.23.600.159	Ruth Carter	Acts	23:131	admits it	
+100-20.1.23.400.061	Victor Hernandez	Speaks	23:133	And you're not telling us because they asked you not to.	
+100-20.1.23.620.002	Victor Hernandez	Knows	23:133	she was asked not to tell	
+100-2.1.23.400.269	Ruth Carter	Speaks	23:135	Yes.	
+100-2.1.23.600.160	Ruth Carter	Acts	23:135	admits it	
+100-2.1.23.800.055	Ruth Carter	Theme	23:135		810-4 Secrets and their cost
+810-4.1.23.800.035	Secrets and their cost	Theme	23:135		100-2 Ruth Carter
+100-20.1.23.240.023	Victor Hernandez	Mind	23:137	wronged	
+100-20.1.23.400.062	Victor Hernandez	Speaks	23:137	Even though we have a right to know.	
+100-20.1.23.800.003	Victor Hernandez	Theme	23:137	"we have a right to know"	810-4 Secrets and their cost
+810-4.1.23.800.036	Secrets and their cost	Theme	23:137	"we have a right to know"	100-20 Victor Hernandez
+440-8.1.23.110.005	The surveillance bunker	Named	23:139		
+100-2.1.23.240.090	Ruth Carter	Mind	23:139	guilty	
+100-2.1.23.600.161	Ruth Carter	Acts	23:139	silent	
+440-8.1.23.610.002	The surveillance bunker	Used	23:139		
+910-1.1.23.700.228	The story clock	Time	23:139	four years	
+100-2.1.23.800.056	Ruth Carter	Theme	23:139	watched from a bunker while they fought	810-4 Secrets and their cost
+810-4.1.23.800.037	Secrets and their cost	Theme	23:139	watched from a bunker while they fought	100-2 Ruth Carter
+100-21.1.23.110.118	Leah Turner	Named	23:141		
+100-21.1.23.230.013	Leah Turner	Body	23:141	still barefoot	
+100-21.1.23.400.081	Leah Turner	Speaks	23:141	How long?	
+100-21.1.23.600.042	Leah Turner	Acts	23:141	asks how long	
+100-2.1.23.400.270	Ruth Carter	Speaks	23:143	How long what?	
+100-2.1.23.600.162	Ruth Carter	Acts	23:143	stalls	
+100-2.1.23.110.320	Ruth Carter	Named	23:145		
+100-21.1.23.110.119	Leah Turner	Named	23:145		
+100-23.1.23.110.112	Harding Kain	Named	23:145		
+100-21.1.23.400.082	Leah Turner	Speaks	23:145	How long do they have? If they fight Kain.	
+100-21.1.23.500.041	Leah Turner	Relationship	23:145		100-2 Ruth Carter
+100-2.1.23.500.097	Ruth Carter	Relationship	23:145		100-21 Leah Turner
+100-21.1.23.600.043	Leah Turner	Acts	23:145	won't let her look away	
+100-12.1.23.230.103	Ahdia Bacchus	Body	23:147		
+510-1.1.23.240.009	The Go Squad	Mind	23:147	stunned silent	
+100-2.1.23.400.271	Ruth Carter	Speaks	23:147	Weeks. Maybe less.	
+100-2.1.23.600.163	Ruth Carter	Acts	23:147	answers	
+910-1.1.23.700.229	The story clock	Time	23:147	weeks, maybe less	
+100-16.1.23.110.098	Ben Bukowski	Named	23:149		
+100-16.1.23.400.059	Ben Bukowski	Speaks	23:149	Then we need another option,	
+100-16.1.23.600.042	Ben Bukowski	Acts	23:149		
+100-16.1.23.610.012	Ben Bukowski	Used	23:149	won't ask someone to die for them	810-7 You don't have to fix things for others
+810-7.1.23.610.007	You don't have to fix things for others	Used	23:149	won't ask someone to die for them	100-16 Ben Bukowski
+100-2.1.23.110.321	Ruth Carter	Named	23:151		
+100-2.1.23.400.272	Ruth Carter	Speaks	23:151	It's not your choice,	
+100-2.1.23.600.164	Ruth Carter	Acts	23:151	"It's theirs."	
+100-12.1.23.610.024	Ahdia Bacchus	Used	23:151		810-7 You don't have to fix things for others
+810-7.1.23.610.008	You don't have to fix things for others	Used	23:151		100-12 Ahdia Bacchus
+410-29.1.23.110.001	Main Street	Named	23:153		
+100-115.1.23.400.002	HAZARD, the voice on comms	Speaks	23:153	Command, target is downtown. Main Street. He's destroying everything.	
+100-115.1.23.600.002	HAZARD, the voice on comms	Acts	23:153	reports Main Street	
+100-23.1.23.600.060	Harding Kain	Acts	23:153	destroying everything	
+410-29.1.23.610.001	Main Street	Used	23:153		
+100-19.1.23.110.143	Tess Whitford	Named	23:155		
+100-19.1.23.400.077	Tess Whitford	Speaks	23:155	Then what do we do?	
+100-19.1.23.600.045	Tess Whitford	Acts	23:155		
+100-2.1.23.110.322	Ruth Carter	Named	23:157		
+100-2.1.23.400.273	Ruth Carter	Speaks	23:157	Wait here.	
+100-2.1.23.600.165	Ruth Carter	Acts	23:157	leaves them on board	
+240-11.1.23.610.002	CADENS transport	Used	23:157	landing	
+100-55.1.23.100.008	Director Harriet Bourn	On the page	23:161	lines 161 to 237	
+100-55.1.23.110.086	Director Harriet Bourn	Named	23:161		
+100-66.1.23.110.042	Dr. Ryu Matsuda	Named	23:161		
+450-6.1.23.110.005	Kain's mansion	Named	23:161		
+100-55.1.23.210.008	Director Harriet Bourn	Looks	23:161	unwrinkled suit, hands behind her back	
+100-55.1.23.400.110	Director Harriet Bourn	Speaks	23:161	Ryu says she's awake,	
+100-12.1.23.600.171	Ahdia Bacchus	Acts	23:161	has woken and asked	
+100-55.1.23.600.069	Director Harriet Bourn	Acts	23:161		
+440-12.1.23.610.001	The landing pad	Used	23:161		
+910-1.1.23.700.230	The story clock	Time	23:161	a late hour	
+100-23.1.23.110.113	Harding Kain	Named	23:163		
+100-2.1.23.400.274	Ruth Carter	Speaks	23:163	Does she know about Kain?	
+100-2.1.23.600.166	Ruth Carter	Acts	23:163	asks if she knows	
+100-55.1.23.110.087	Director Harriet Bourn	Named	23:165		
+100-55.1.23.400.111	Director Harriet Bourn	Speaks	23:165	She knows.	
+100-55.1.23.600.070	Director Harriet Bourn	Acts	23:165		
+100-12.1.23.620.041	Ahdia Bacchus	Knows	23:165	about Kain	
+100-12.1.23.800.121	Ahdia Bacchus	Theme	23:165	already asking to deploy	810-7 You don't have to fix things for others
+810-7.1.23.800.016	You don't have to fix things for others	Theme	23:165	already asking to deploy	100-12 Ahdia Bacchus
+100-2.1.23.110.323	Ruth Carter	Named	23:167		
+100-12.1.23.230.104	Ahdia Bacchus	Body	23:167	surfaced and went under again	
+100-2.1.23.400.275	Ruth Carter	Speaks	23:167	How long does she have if she fights?	
+100-2.1.23.620.047	Ruth Carter	Knows	23:167	the report is hours old	
+910-1.1.23.700.231	The story clock	Time	23:167	hours old	
+100-55.1.23.110.088	Director Harriet Bourn	Named	23:169		
+100-66.1.23.110.043	Dr. Ryu Matsuda	Named	23:169		
+100-55.1.23.400.112	Director Harriet Bourn	Speaks	23:169	Ryu estimates days. Maybe a week if we're lucky. The temporal strain o	
+100-66.1.23.600.053	Dr. Ryu Matsuda	Acts	23:169	estimated it	
+100-55.1.23.600.071	Director Harriet Bourn	Acts	23:169		
+910-1.1.23.700.232	The story clock	Time	23:169	days, a week if lucky, if she fights	
+100-12.1.23.800.122	Ahdia Bacchus	Theme	23:169		810-9 Power and what it costs the body
+810-9.1.23.800.022	Power and what it costs the body	Theme	23:169		100-12 Ahdia Bacchus
+100-2.1.23.110.324	Ruth Carter	Named	23:171		
+440-13.1.23.110.001	The briefing room	Named	23:171		
+100-2.1.23.400.276	Ruth Carter	Speaks	23:171	Bring them to the briefing room,	
+100-2.1.23.500.098	Ruth Carter	Relationship	23:171	wants them brought in	510-1 The Go Squad
+510-1.1.23.500.027	The Go Squad	Relationship	23:171	wants them brought in	100-2 Ruth Carter
+440-13.1.23.610.001	The briefing room	Used	23:171		
+100-55.1.23.400.113	Director Harriet Bourn	Speaks	23:173	And you?	
+100-55.1.23.600.072	Director Harriet Bourn	Acts	23:173		
+100-2.1.23.110.325	Ruth Carter	Named	23:175		
+100-55.1.23.110.089	Director Harriet Bourn	Named	23:175		
+100-2.1.23.400.277	Ruth Carter	Speaks	23:175	Give me ten minutes,	
+100-2.1.23.600.167	Ruth Carter	Acts	23:175	takes ten minutes alone	
+100-2.1.23.630.005	Ruth Carter	Setup	23:175	where the ten minutes went	
+910-1.1.23.700.233	The story clock	Time	23:175	ten minutes	
+190-32.1.23.100.001	CADENS gallery console staff	On the page	23:179	lines 179 to 227	
+100-16.1.23.110.099	Ben Bukowski	Named	23:179		
+100-19.1.23.110.144	Tess Whitford	Named	23:179		
+440-13.1.23.110.002	The briefing room	Named	23:179		
+250-23.1.23.110.001	The meta-human tracking board	Named	23:179		
+440-13.1.23.210.001	The briefing room	Looks	23:179	two floors, thirty-one crises, a gallery	
+100-19.1.23.240.038	Tess Whitford	Mind	23:179	amazed	
+100-19.1.23.400.078	Tess Whitford	Speaks	23:179	This is insane,	
+190-32.1.23.600.001	CADENS gallery console staff	Acts	23:179		
+250-23.1.23.610.001	The meta-human tracking board	Used	23:179	hundreds of meta-humans	
+250-10.1.23.610.003	CADENS wall of live feeds	Used	23:179		
+730-7.1.23.610.001	Cataclysm history since the Cold War	Used	23:179		
+520-5.1.23.800.004	CADENS	Theme	23:179		810-8 Surveillance and being watched
+810-8.1.23.800.040	Surveillance and being watched	Theme	23:179		520-5 CADENS
+100-20.1.23.110.104	Victor Hernandez	Named	23:181		
+100-21.1.23.110.120	Leah Turner	Named	23:181		
+100-21.1.23.240.038	Leah Turner	Mind	23:181	likes the chair	
+100-20.1.23.400.063	Victor Hernandez	Speaks	23:181	They know everything about us.	
+100-21.1.23.600.044	Leah Turner	Acts	23:181		
+330-25.1.23.610.001	The CADENS personnel files	Used	23:181	Victor's face and legal name	
+100-20.1.23.610.015	Victor Hernandez	Used	23:181		720-11 The woman scratched out of Victor's photo
+720-11.1.23.610.001	The woman scratched out of Victor's photo	Used	23:181		100-20 Victor Hernandez
+100-20.1.23.800.004	Victor Hernandez	Theme	23:181		810-8 Surveillance and being watched
+810-8.1.23.800.041	Surveillance and being watched	Theme	23:181		100-20 Victor Hernandez
+100-55.1.23.110.090	Director Harriet Bourn	Named	23:183		
+340-28.1.23.110.001	The grapple spool	Named	23:183		
+220-10.1.23.210.001	CADENS armor cases for the squad	Looks	23:183	matte black, cut to measurements never given	
+100-55.1.23.400.114	Director Harriet Bourn	Speaks	23:183	You've seen what we do. You know what's at stake.	
+100-55.1.23.600.073	Director Harriet Bourn	Acts	23:183	shows them	
+220-10.1.23.610.001	CADENS armor cases for the squad	Used	23:183	offered	313-10 Victor's collapsible staff, 340-28 The grapple spool, 314-5 Tess's CADENS belt of smoke and flash, 340-29 Leah's boots with derby laces
+313-10.1.23.610.001	Victor's collapsible staff	Used	23:183	offered	220-10 CADENS armor cases for the squad, 340-28 The grapple spool, 314-5 Tess's CADENS belt of smoke and flash, 340-29 Leah's boots with derby laces
+340-28.1.23.610.001	The grapple spool	Used	23:183	offered	220-10 CADENS armor cases for the squad, 313-10 Victor's collapsible staff, 314-5 Tess's CADENS belt of smoke and flash, 340-29 Leah's boots with derby laces
+314-5.1.23.610.001	Tess's CADENS belt of smoke and flash	Used	23:183	offered	220-10 CADENS armor cases for the squad, 313-10 Victor's collapsible staff, 340-28 The grapple spool, 340-29 Leah's boots with derby laces
+340-29.1.23.610.001	Leah's boots with derby laces	Used	23:183	offered	220-10 CADENS armor cases for the squad, 313-10 Victor's collapsible staff, 340-28 The grapple spool, 314-5 Tess's CADENS belt of smoke and flash
+510-3.1.23.610.003	Caledonia Roller Derby team	Used	23:183		
+510-1.1.23.800.024	The Go Squad	Theme	23:183		810-8 Surveillance and being watched
+810-8.1.23.800.042	Surveillance and being watched	Theme	23:183		510-1 The Go Squad
+100-16.1.23.110.100	Ben Bukowski	Named	23:185		
+100-16.1.23.400.060	Ben Bukowski	Speaks	23:185	And you want us to join,	
+100-16.1.23.600.043	Ben Bukowski	Acts	23:185	names the offer	
+100-55.1.23.400.115	Director Harriet Bourn	Speaks	23:187	I'm offering.	
+100-55.1.23.600.074	Director Harriet Bourn	Acts	23:187	offers	
+100-16.1.23.240.011	Ben Bukowski	Mind	23:189	doubtful	
+100-16.1.23.400.061	Ben Bukowski	Speaks	23:189	Just like that?	
+100-55.1.23.400.116	Director Harriet Bourn	Speaks	23:191	Just like that. What you've seen here stays here.	
+100-55.1.23.600.075	Director Harriet Bourn	Acts	23:191		
+100-16.1.23.110.101	Ben Bukowski	Named	23:193		
+100-16.1.23.400.062	Ben Bukowski	Speaks	23:193	Can we think about it?	
+100-16.1.23.600.044	Ben Bukowski	Acts	23:193	wants to think	
+100-55.1.23.400.117	Director Harriet Bourn	Speaks	23:195	Of course.	
+100-55.1.23.600.076	Director Harriet Bourn	Acts	23:195		
+100-20.1.23.110.105	Victor Hernandez	Named	23:197		
+100-20.1.23.240.024	Victor Hernandez	Mind	23:197	unimpressed	
+100-20.1.23.400.064	Victor Hernandez	Speaks	23:197	Hell of a sales pitch,	
+100-20.1.23.600.034	Victor Hernandez	Acts	23:197	closes the case	
+220-10.1.23.610.002	CADENS armor cases for the squad	Used	23:197		
+100-116.1.23.100.001	The technician who reports to Bourn	On the page	23:199	lines 199 to 215	
+410-1.1.23.110.030	Caledonia	Named	23:199		
+100-55.1.23.110.091	Director Harriet Bourn	Named	23:199		
+440-13.1.23.210.002	The briefing room	Looks	23:199	amber light	
+100-116.1.23.400.001	The technician who reports to Bourn	Speaks	23:199	Director Bourn, we have a situation. Downtown Caledonia. Multiple cosm	
+100-116.1.23.600.001	The technician who reports to Bourn	Acts	23:199	reports cosmic-level signatures	
+190-32.1.23.600.002	CADENS gallery console staff	Acts	23:199		
+100-23.1.23.100.007	Harding Kain	On the page	23:201	lines 201 to 237	
+190-31.1.23.100.001	The four enhanced officers	On the page	23:201	lines 201 to 237	
+100-2.1.23.110.326	Ruth Carter	Named	23:201		
+520-1.1.23.110.007	Caledonia Police (CCPD)	Named	23:201		
+100-16.1.23.110.102	Ben Bukowski	Named	23:201		
+100-23.1.23.110.114	Harding Kain	Named	23:201		
+320-6.1.23.110.009	The Heart of Tamois	Named	23:201		
+410-29.1.23.110.002	Main Street	Named	23:201		
+100-23.1.23.210.009	Harding Kain	Looks	23:201	twenty feet, translucent skin, the Heart like a coal	
+190-31.1.23.210.001	The four enhanced officers	Looks	23:201	torn CCPD uniforms, seven feet each	
+190-33.1.23.230.001	The three people lost on Main Street	Body	23:201	killed	
+100-16.1.23.240.012	Ben Bukowski	Mind	23:201	horrified	
+100-16.1.23.400.063	Ben Bukowski	Speaks	23:201	Jesus Christ,	
+100-23.1.23.600.061	Harding Kain	Acts	23:201		
+240-12.1.23.610.001	The overturned bus	Used	23:201	on its side	
+410-30.1.23.610.001	The bank	Used	23:201	camera	
+410-29.1.23.610.002	Main Street	Used	23:201		
+520-1.1.23.610.003	Caledonia Police (CCPD)	Used	23:201		
+100-2.1.23.620.048	Ruth Carter	Knows	23:201		
+100-116.1.23.400.002	The technician who reports to Bourn	Speaks	23:203	Response authorization required,	
+100-116.1.23.600.002	The technician who reports to Bourn	Acts	23:203	waits on clearance	710-52 CADENS will not go without clearance
+710-52.1.23.600.001	CADENS will not go without clearance	Acts	23:203	waits on clearance	100-116 The technician who reports to Bourn
+710-52.1.23.630.001	CADENS will not go without clearance	Setup	23:203		
+100-56.1.23.100.007	Colonel Bentley Mack	On the page	23:205	lines 205 to 211	
+100-56.1.23.110.032	Colonel Bentley Mack	Named	23:205		
+100-56.1.23.400.025	Colonel Bentley Mack	Speaks	23:205	Override that,	
+100-56.1.23.600.012	Colonel Bentley Mack	Acts	23:205	overrides	
+100-116.1.23.400.003	The technician who reports to Bourn	Speaks	23:207	Sir, protocol requires—	
+100-116.1.23.600.003	The technician who reports to Bourn	Acts	23:207	protocol	
+520-5.1.23.800.005	CADENS	Theme	23:207		810-2 Institutions fail the people they serve
+810-2.1.23.800.031	Institutions fail the people they serve	Theme	23:207		520-5 CADENS
+100-56.1.23.240.005	Colonel Bentley Mack	Mind	23:209	furious	
+100-56.1.23.400.026	Colonel Bentley Mack	Speaks	23:209	I said NOW!	
+100-2.1.23.110.327	Ruth Carter	Named	23:211		
+100-16.1.23.110.103	Ben Bukowski	Named	23:211		
+100-19.1.23.110.145	Tess Whitford	Named	23:211		
+100-20.1.23.110.106	Victor Hernandez	Named	23:211		
+100-21.1.23.110.121	Leah Turner	Named	23:211		
+100-2.1.23.400.278	Ruth Carter	Speaks	23:211	We're not waiting.	
+510-1.1.23.500.028	The Go Squad	Relationship	23:211	a look passes between them	
+100-16.1.23.600.045	Ben Bukowski	Acts	23:211		
+510-1.1.23.610.011	The Go Squad	Used	23:211		220-10 CADENS armor cases for the squad
+220-10.1.23.610.003	CADENS armor cases for the squad	Used	23:211		510-1 The Go Squad
+910-1.1.23.700.234	The story clock	Time	23:211	seven minutes to muster, eleven to the site	
+510-1.1.23.800.025	The Go Squad	Theme	23:211	"We're not waiting."	810-1 Ordinary people choosing to act
+810-1.1.23.800.022	Ordinary people choosing to act	Theme	23:211	"We're not waiting."	510-1 The Go Squad
+520-5.1.23.800.006	CADENS	Theme	23:211		810-2 Institutions fail the people they serve
+810-2.1.23.800.032	Institutions fail the people they serve	Theme	23:211		520-5 CADENS
+100-117.1.23.400.001	The technician who warns about the suits	Speaks	23:213	The suits aren't calibrated—	
+100-117.1.23.600.001	The technician who warns about the suits	Acts	23:213	warns	
+100-19.1.23.110.146	Tess Whitford	Named	23:215		
+100-19.1.23.400.079	Tess Whitford	Speaks	23:215	Don't care.	
+100-19.1.23.600.046	Tess Whitford	Acts	23:215		
+100-19.1.23.610.025	Tess Whitford	Used	23:215		314-5 Tess's CADENS belt of smoke and flash
+314-5.1.23.610.002	Tess's CADENS belt of smoke and flash	Used	23:215		100-19 Tess Whitford
+100-55.1.23.110.092	Director Harriet Bourn	Named	23:217		
+100-55.1.23.400.118	Director Harriet Bourn	Speaks	23:217	You can't,	
+100-55.1.23.600.077	Director Harriet Bourn	Acts	23:217	tries to stop them	
+100-16.1.23.110.104	Ben Bukowski	Named	23:219		
+100-16.1.23.400.064	Ben Bukowski	Speaks	23:219	We've been without powers before,	
+100-16.1.23.610.013	Ben Bukowski	Used	23:219		220-10 CADENS armor cases for the squad
+220-10.1.23.610.004	CADENS armor cases for the squad	Used	23:219		100-16 Ben Bukowski
+710-47.1.23.610.004	The squad fights without powers	Used	23:219		
+100-16.1.23.800.005	Ben Bukowski	Theme	23:219	"We've been without powers before"	810-1 Ordinary people choosing to act
+810-1.1.23.800.023	Ordinary people choosing to act	Theme	23:219	"We've been without powers before"	100-16 Ben Bukowski
+100-55.1.23.110.093	Director Harriet Bourn	Named	23:221		
+100-55.1.23.400.119	Director Harriet Bourn	Speaks	23:221	This isn't street gangs,	
+100-55.1.23.600.078	Director Harriet Bourn	Acts	23:221		
+100-20.1.23.110.107	Victor Hernandez	Named	23:223		
+100-20.1.23.400.065	Victor Hernandez	Speaks	23:223	Our city,	
+100-20.1.23.600.035	Victor Hernandez	Acts	23:223		
+100-20.1.23.800.005	Victor Hernandez	Theme	23:223	"Our city"	810-1 Ordinary people choosing to act
+810-1.1.23.800.024	Ordinary people choosing to act	Theme	23:223	"Our city"	100-20 Victor Hernandez
+100-55.1.23.400.120	Director Harriet Bourn	Speaks	23:225	You're making a mistake. You'll die out there.	
+100-55.1.23.600.079	Director Harriet Bourn	Acts	23:225	warns they'll die	
+100-19.1.23.110.147	Tess Whitford	Named	23:227		
+100-19.1.23.400.080	Tess Whitford	Speaks	23:227	Probably,	
+510-1.1.23.600.020	The Go Squad	Acts	23:227	go	
+220-10.1.23.610.005	CADENS armor cases for the squad	Used	23:227		
+100-19.1.23.800.026	Tess Whitford	Theme	23:227	"at least we'll die doing something"	810-6 Avoidance vs action, 810-1 Ordinary people choosing to act
+810-6.1.23.800.050	Avoidance vs action	Theme	23:227	"at least we'll die doing something"	100-19 Tess Whitford
+810-1.1.23.800.025	Ordinary people choosing to act	Theme	23:227		100-19 Tess Whitford
+100-2.1.23.110.328	Ruth Carter	Named	23:229		
+100-55.1.23.400.121	Director Harriet Bourn	Speaks	23:229	Dr. Carter—	
+100-55.1.23.600.080	Director Harriet Bourn	Acts	23:229	calls her back	
+100-2.1.23.400.279	Ruth Carter	Speaks	23:231	I'm going with them.	
+100-2.1.23.500.099	Ruth Carter	Relationship	23:231	goes with them	510-1 The Go Squad
+510-1.1.23.500.029	The Go Squad	Relationship	23:231	goes with them	100-2 Ruth Carter
+100-2.1.23.110.329	Ruth Carter	Named	23:233		
+100-12.1.23.110.250	Ahdia Bacchus	Named	23:233		
+100-55.1.23.110.094	Director Harriet Bourn	Named	23:233		
+100-55.1.23.400.122	Director Harriet Bourn	Speaks	23:233	Ahdia—	
+100-2.1.23.500.100	Ruth Carter	Relationship	23:233		100-12 Ahdia Bacchus
+100-12.1.23.500.124	Ahdia Bacchus	Relationship	23:233		100-2 Ruth Carter
+100-55.1.23.600.081	Director Harriet Bourn	Acts	23:233	uses Ahdia's name	
+100-66.1.23.110.044	Dr. Ryu Matsuda	Named	23:235		
+100-2.1.23.400.280	Ruth Carter	Speaks	23:235	Ryu can handle it.	
+100-2.1.23.600.168	Ruth Carter	Acts	23:235	leaves her to Ryu	
+100-2.1.23.110.330	Ruth Carter	Named	23:237		
+100-55.1.23.110.095	Director Harriet Bourn	Named	23:237		
+440-13.1.23.110.003	The briefing room	Named	23:237		
+100-55.1.23.210.009	Director Harriet Bourn	Looks	23:237	alone in the briefing room	
+100-55.1.23.240.004	Director Harriet Bourn	Mind	23:237	alone	
+910-1.1.23.700.235	The story clock	Time	23:237	thirty-one crises on the wall	
+510-1.1.23.800.026	The Go Squad	Theme	23:237	"nobody else would go without a signature"	810-1 Ordinary people choosing to act
+810-1.1.23.800.026	Ordinary people choosing to act	Theme	23:237	"nobody else would go without a signature"	510-1 The Go Squad
+520-5.1.23.800.007	CADENS	Theme	23:237		810-2 Institutions fail the people they serve
+810-2.1.23.800.033	Institutions fail the people they serve	Theme	23:237		520-5 CADENS
+100-12.1.24.100.021	Ahdia Bacchus	On the page	24:1	lines 1 to 39	
+470-2.1.24.210.001	The rewinding street	Looks	24:1	rain going up	
+100-118.1.24.100.001	The man with the coffee in the dream	On the page	24:3	lines 3 to 13	
+195-4.1.24.100.001	The pigeon in the dream	On the page	24:3	lines 3 to 13	
+195-4.1.24.110.001	The pigeon in the dream	Named	24:3		
+470-2.1.24.210.002	The rewinding street	Looks	24:3	time runs backward	
+100-118.1.24.600.001	The man with the coffee in the dream	Acts	24:3	pours coffee back	
+195-4.1.24.600.001	The pigeon in the dream	Acts	24:3	flies tail-first	
+100-12.1.24.600.172	Ahdia Bacchus	Acts	24:3	stands in it	
+100-12.1.24.240.206	Ahdia Bacchus	Mind	24:5		
+320-4.1.24.600.005	The Hyper Seed	Acts	24:5	leans in a direction	
+100-12.1.24.610.025	Ahdia Bacchus	Used	24:5	nothing answers, then it leans	320-4 The Hyper Seed
+320-4.1.24.610.013	The Hyper Seed	Used	24:5	nothing answers, then it leans	100-12 Ahdia Bacchus
+320-4.1.24.600.006	The Hyper Seed	Acts	24:7	"Wrong direction."	
+710-53.1.24.630.001	The red door: pushing instead of pulling	Setup	24:7		
+320-4.1.24.210.005	The Hyper Seed	Looks	24:9	blue light	
+100-12.1.24.220.012	Ahdia Bacchus	Wears	24:9		340-30 Ahdia's hoodie
+340-30.1.24.220.001	Ahdia's hoodie	Wears	24:9		100-12 Ahdia Bacchus
+100-12.1.24.230.105	Ahdia Bacchus	Body	24:9	heart and light together	
+100-12.1.24.300.057	Ahdia Bacchus	Uses ability	24:9	the street rewinds with her pulse	610-1 Time power
+610-1.1.24.300.031	Time power	Uses ability	24:9	the street rewinds with her pulse	100-12 Ahdia Bacchus
+610-1.1.24.310.035	Time power	Ability limit	24:11	she has only ever pulled	
+320-4.1.24.600.007	The Hyper Seed	Acts	24:11		
+710-53.1.24.630.002	The red door: pushing instead of pulling	Setup	24:11	"What if you pushed?"	
+195-4.1.24.110.002	The pigeon in the dream	Named	24:13		
+100-12.1.24.310.003	Ahdia Bacchus	Ability limit	24:13	"You can't freeze moments. Only delay them."	610-1 Time power
+610-1.1.24.310.036	Time power	Ability limit	24:13	"You can't freeze moments. Only delay them."	100-12 Ahdia Bacchus
+320-4.1.24.600.008	The Hyper Seed	Acts	24:13		
+100-12.1.24.600.173	Ahdia Bacchus	Acts	24:13	tries to stop it	
+100-12.1.24.800.123	Ahdia Bacchus	Theme	24:13		810-6 Avoidance vs action
+810-6.1.24.800.051	Avoidance vs action	Theme	24:13		100-12 Ahdia Bacchus
+100-19.1.24.110.148	Tess Whitford	Named	24:15		
+100-12.1.24.600.174	Ahdia Bacchus	Acts	24:15	falls	
+450-1.1.24.610.010	Kain's dockside warehouse	Used	24:15		710-14 Gloom Girl jumps off the bridge, 710-23 The police ambush, shown
+710-14.1.24.610.006	Gloom Girl jumps off the bridge	Used	24:15		450-1 Kain's dockside warehouse, 710-23 The police ambush, shown
+710-23.1.24.610.003	The police ambush, shown	Used	24:15		450-1 Kain's dockside warehouse, 710-14 Gloom Girl jumps off the bridge
+100-12.1.24.800.124	Ahdia Bacchus	Theme	24:15	moments that never stopped waiting	810-6 Avoidance vs action
+810-6.1.24.800.052	Avoidance vs action	Theme	24:15	moments that never stopped waiting	100-12 Ahdia Bacchus
+470-3.1.24.210.001	The hallway of doors	Looks	24:17	blue doors left, red doors right	
+100-12.1.24.620.042	Ahdia Bacchus	Knows	24:17		
+710-53.1.24.630.003	The red door: pushing instead of pulling	Setup	24:17	she has only opened blue	
+100-119.1.24.100.001	Eight-year-old Ahdia in the dream	On the page	24:19	lines 19 to 29	
+460-1.1.24.110.008	Glacier National Park, Montana	Named	24:19		
+100-119.1.24.210.001	Eight-year-old Ahdia in the dream	Looks	24:19	eight, on a log with a stick	
+460-7.1.24.610.001	The Montana campground	Used	24:19		
+910-1.1.24.700.236	The story clock	Time	24:19	Ahdia at eight	
+100-12.1.24.800.125	Ahdia Bacchus	Theme	24:19		810-10 Grief and how to carry it
+810-10.1.24.800.023	Grief and how to carry it	Theme	24:19		100-12 Ahdia Bacchus
+100-119.1.24.400.001	Eight-year-old Ahdia in the dream	Speaks	24:21	You've been stuck here. We all have.	
+100-119.1.24.800.001	Eight-year-old Ahdia in the dream	Theme	24:21	"You've been stuck here."	810-6 Avoidance vs action
+810-6.1.24.800.053	Avoidance vs action	Theme	24:21	"You've been stuck here."	100-119 Eight-year-old Ahdia in the dream
+460-7.1.24.210.001	The Montana campground	Looks	24:23	sparks stay up	
+100-119.1.24.400.002	Eight-year-old Ahdia in the dream	Speaks	24:25	You keep looking back. What if you looked forward instead?	
+100-119.1.24.600.001	Eight-year-old Ahdia in the dream	Acts	24:25	tells her to look forward	
+710-53.1.24.630.004	The red door: pushing instead of pulling	Setup	24:25		
+100-12.1.24.110.251	Ahdia Bacchus	Named	24:27		
+100-12.1.24.240.207	Ahdia Bacchus	Mind	24:27	scared	
+100-12.1.24.400.254	Ahdia Bacchus	Speaks	24:27	I'm scared,	
+100-119.1.24.400.003	Eight-year-old Ahdia in the dream	Speaks	24:29	Good. That means you're moving.	
+100-119.1.24.800.002	Eight-year-old Ahdia in the dream	Theme	24:29	"That means you're moving."	810-6 Avoidance vs action
+810-6.1.24.800.054	Avoidance vs action	Theme	24:29	"That means you're moving."	100-119 Eight-year-old Ahdia in the dream
+470-3.1.24.610.001	The hallway of doors	Used	24:31		
+710-53.1.24.630.005	The red door: pushing instead of pulling	Setup	24:31	warm, alive, unsafe	
+100-12.1.24.800.126	Ahdia Bacchus	Theme	24:31	everything she had avoided	810-6 Avoidance vs action
+810-6.1.24.800.055	Avoidance vs action	Theme	24:31	everything she had avoided	100-12 Ahdia Bacchus
+195-5.1.24.100.001	The old, curious thing in the hallway	On the page	24:33	line 33	
+195-5.1.24.210.001	The old, curious thing in the hallway	Looks	24:33	too big for the hallway, old, curious	
+195-5.1.24.600.001	The old, curious thing in the hallway	Acts	24:33	passes, looks at her	
+195-5.1.24.630.001	The old, curious thing in the hallway	Setup	24:33		
+100-12.1.24.230.106	Ahdia Bacchus	Body	24:35	spread across every moment	
+100-12.1.24.600.175	Ahdia Bacchus	Acts	24:35	reaches for it	710-53 The red door: pushing instead of pulling
+710-53.1.24.600.001	The red door: pushing instead of pulling	Acts	24:35	reaches for it	100-12 Ahdia Bacchus
+610-15.1.24.630.001	Pushing time forward (speeding up)	Setup	24:35	red light, forward	
+195-6.1.24.210.001	The cold voice that says "Wake up"	Looks	24:37	cold and final	
+195-6.1.24.630.001	The cold voice that says "Wake up"	Setup	24:37	not the Seed	
+195-6.1.24.100.001	The cold voice that says "Wake up"	On the page	24:39	line 39	
+195-6.1.24.400.001	The cold voice that says "Wake up"	Speaks	24:39	Wake up.	
+195-6.1.24.600.001	The cold voice that says "Wake up"	Acts	24:39	wakes her	
+100-12.1.24.100.022	Ahdia Bacchus	On the page	24:43	lines 43 to 157	
+100-66.1.24.100.006	Dr. Ryu Matsuda	On the page	24:43	lines 43 to 157	
+100-12.1.24.230.107	Ahdia Bacchus	Body	24:43	gasping, IV torn out	
+440-11.1.24.610.001	Ahdia's room in medical	Used	24:43		
+230-2.1.24.610.006	Ruth's IV line	Used	24:43		
+100-66.1.24.110.045	Dr. Ryu Matsuda	Named	24:45		
+340-18.1.24.110.012	Ryu's glasses	Named	24:45		
+100-66.1.24.210.011	Dr. Ryu Matsuda	Looks	24:45	crooked glasses, a week without sleep	
+100-66.1.24.220.005	Dr. Ryu Matsuda	Wears	24:45		340-18 Ryu's glasses
+340-18.1.24.220.003	Ryu's glasses	Wears	24:45		100-66 Dr. Ryu Matsuda
+100-66.1.24.400.122	Dr. Ryu Matsuda	Speaks	24:45	Hey, hey—	
+100-66.1.24.500.030	Dr. Ryu Matsuda	Relationship	24:45		100-12 Ahdia Bacchus
+100-12.1.24.500.125	Ahdia Bacchus	Relationship	24:45		100-66 Dr. Ryu Matsuda
+100-12.1.24.600.176	Ahdia Bacchus	Acts	24:47	gets up	
+100-12.1.24.230.108	Ahdia Bacchus	Body	24:49	out for twenty-six hours	
+100-66.1.24.240.028	Dr. Ryu Matsuda	Mind	24:49	helpless	
+100-66.1.24.400.123	Dr. Ryu Matsuda	Speaks	24:49	Whoa, easy.	
+910-1.1.24.700.237	The story clock	Time	24:49	twenty-six hours	
+100-12.1.24.400.255	Ahdia Bacchus	Speaks	24:51	What happened?	
+100-12.1.24.600.177	Ahdia Bacchus	Acts	24:51	asks what happened	
+100-2.1.24.110.331	Ruth Carter	Named	24:53		
+100-12.1.24.230.109	Ahdia Bacchus	Body	24:53		
+100-66.1.24.400.124	Dr. Ryu Matsuda	Speaks	24:53	You passed out. Ruth said—	
+100-66.1.24.600.054	Dr. Ryu Matsuda	Acts	24:53	catches himself on Ruth's name	
+100-2.1.24.110.332	Ruth Carter	Named	24:55		
+100-12.1.24.400.256	Ahdia Bacchus	Speaks	24:55	Where's Ruth?	
+100-12.1.24.600.178	Ahdia Bacchus	Acts	24:55	asks for Ruth	
+100-66.1.24.240.029	Dr. Ryu Matsuda	Mind	24:57	can't hide it	
+100-2.1.24.110.333	Ruth Carter	Named	24:59		
+100-12.1.24.400.257	Ahdia Bacchus	Speaks	24:59	Where's Ruth?	
+100-12.1.24.600.179	Ahdia Bacchus	Acts	24:59	asks again	
+100-66.1.24.400.125	Dr. Ryu Matsuda	Speaks	24:61	She left. With the others.	
+100-66.1.24.600.055	Dr. Ryu Matsuda	Acts	24:61	tells her	
+100-12.1.24.400.258	Ahdia Bacchus	Speaks	24:63	Left where?	
+100-12.1.24.600.180	Ahdia Bacchus	Acts	24:63	asks where	
+320-6.1.24.110.010	The Heart of Tamois	Named	24:65		
+410-29.1.24.110.003	Main Street	Named	24:65		
+100-23.1.24.210.010	Harding Kain	Looks	24:65	twenty feet and more, translucent, the Heart like a second sun	
+100-23.1.24.230.013	Harding Kain	Body	24:65	too many joints	
+100-66.1.24.600.056	Dr. Ryu Matsuda	Acts	24:65	silent	
+410-29.1.24.610.003	Main Street	Used	24:65		
+250-10.1.24.610.004	CADENS wall of live feeds	Used	24:65		
+100-12.1.24.620.043	Ahdia Bacchus	Knows	24:65	sees Kain	
+100-12.1.24.240.208	Ahdia Bacchus	Mind	24:67	horrified	
+100-12.1.24.400.259	Ahdia Bacchus	Speaks	24:67	What the hell is that?	
+100-23.1.24.110.115	Harding Kain	Named	24:69		
+100-66.1.24.110.046	Dr. Ryu Matsuda	Named	24:69		
+320-6.1.24.110.011	The Heart of Tamois	Named	24:69		
+100-66.1.24.400.126	Dr. Ryu Matsuda	Speaks	24:69	Kain.	
+100-66.1.24.600.057	Dr. Ryu Matsuda	Acts	24:69		
+100-23.1.24.610.030	Harding Kain	Used	24:69		320-6 The Heart of Tamois
+320-6.1.24.610.008	The Heart of Tamois	Used	24:69		100-23 Harding Kain
+100-12.1.24.620.044	Ahdia Bacchus	Knows	24:69		
+910-1.1.24.700.238	The story clock	Time	24:69	growing for the past hour	
+100-23.1.24.300.001	Harding Kain	Uses ability	24:71	fist through a building	610-14 Kain's growth and strength
+610-14.1.24.300.001	Kain's growth and strength	Uses ability	24:71	fist through a building	100-23 Harding Kain
+100-2.1.24.110.334	Ruth Carter	Named	24:73		
+100-66.1.24.110.047	Dr. Ryu Matsuda	Named	24:73		
+100-66.1.24.400.127	Dr. Ryu Matsuda	Speaks	24:73	Ruth and the team went after him,	
+510-1.1.24.600.021	The Go Squad	Acts	24:73	went after Kain	
+100-66.1.24.600.058	Dr. Ryu Matsuda	Acts	24:73		
+910-1.1.24.700.239	The story clock	Time	24:73	about thirty minutes ago	
+100-12.1.24.400.260	Ahdia Bacchus	Speaks	24:75	They don't have powers,	
+100-12.1.24.620.045	Ahdia Bacchus	Knows	24:75	they have no powers	
+100-66.1.24.400.128	Dr. Ryu Matsuda	Speaks	24:77	I know.	
+100-66.1.24.620.014	Dr. Ryu Matsuda	Knows	24:77		
+100-12.1.24.240.209	Ahdia Bacchus	Mind	24:79	afraid	
+100-12.1.24.400.261	Ahdia Bacchus	Speaks	24:79	They're going to die.	
+100-12.1.24.500.126	Ahdia Bacchus	Relationship	24:79	"They're going to die."	510-1 The Go Squad
+510-1.1.24.500.030	The Go Squad	Relationship	24:79	"They're going to die."	100-12 Ahdia Bacchus
+100-66.1.24.240.030	Dr. Ryu Matsuda	Mind	24:81	no argument	
+100-12.1.24.230.110	Ahdia Bacchus	Body	24:83	bare feet, swaying	
+100-12.1.24.110.252	Ahdia Bacchus	Named	24:85		
+100-66.1.24.400.129	Dr. Ryu Matsuda	Speaks	24:85	Ahdia—	
+100-66.1.24.600.059	Dr. Ryu Matsuda	Acts	24:85		
+100-12.1.24.400.262	Ahdia Bacchus	Speaks	24:87	I need the treatment.	
+100-12.1.24.600.181	Ahdia Bacchus	Acts	24:87	demands the treatment	
+230-12.1.24.610.006	CR-7 Temporal Variant	Used	24:87		
+100-12.1.24.800.127	Ahdia Bacchus	Theme	24:87		810-7 You don't have to fix things for others
+810-7.1.24.800.017	You don't have to fix things for others	Theme	24:87		100-12 Ahdia Bacchus
+100-66.1.24.110.048	Dr. Ryu Matsuda	Named	24:89		
+230-12.1.24.310.006	CR-7 Temporal Variant	Ability limit	24:89	not stable yet	
+100-66.1.24.400.130	Dr. Ryu Matsuda	Speaks	24:89	You can't. The treatment isn't stable yet.	
+100-66.1.24.600.060	Dr. Ryu Matsuda	Acts	24:89	blocks the door	
+100-66.1.24.400.131	Dr. Ryu Matsuda	Speaks	24:91	Using your powers will—	
+100-66.1.24.600.061	Dr. Ryu Matsuda	Acts	24:91	warns	
+100-12.1.24.400.263	Ahdia Bacchus	Speaks	24:93	Give me the treatment.	
+100-12.1.24.600.182	Ahdia Bacchus	Acts	24:93	demands it again	
+100-55.1.24.100.009	Director Harriet Bourn	On the page	24:95	lines 95 to 157	
+100-23.1.24.110.116	Harding Kain	Named	24:95		
+100-55.1.24.110.096	Director Harriet Bourn	Named	24:95		
+100-55.1.24.210.010	Director Harriet Bourn	Looks	24:95	the same suit	
+100-55.1.24.600.082	Director Harriet Bourn	Acts	24:95	enters	
+100-55.1.24.110.097	Director Harriet Bourn	Named	24:97		
+230-12.1.24.310.007	CR-7 Temporal Variant	Ability limit	24:97	eight more doses, three weeks apart	
+100-55.1.24.400.123	Director Harriet Bourn	Speaks	24:97	You don't understand,	
+100-55.1.24.600.083	Director Harriet Bourn	Acts	24:97		
+910-1.1.24.700.240	The story clock	Time	24:97	six months	
+100-23.1.24.110.117	Harding Kain	Named	24:99		
+100-23.1.24.300.002	Harding Kain	Uses ability	24:99	throws a car into a bank	610-14 Kain's growth and strength
+610-14.1.24.300.002	Kain's growth and strength	Uses ability	24:99	throws a car into a bank	100-23 Harding Kain
+240-13.1.24.610.001	The sedan Kain throws	Used	24:99		410-30 The bank
+410-30.1.24.610.002	The bank	Used	24:99		240-13 The sedan Kain throws
+100-12.1.24.110.253	Ahdia Bacchus	Named	24:101		
+100-12.1.24.400.264	Ahdia Bacchus	Speaks	24:101	I don't have six months,	
+100-12.1.24.600.183	Ahdia Bacchus	Acts	24:101	"I don't have six months"	
+100-2.1.24.110.335	Ruth Carter	Named	24:103		
+410-12.1.24.110.022	The docks, Caledonia Harbor	Named	24:103		
+100-66.1.24.110.049	Dr. Ryu Matsuda	Named	24:103		
+100-2.1.24.200.040	Ruth Carter	Fact	24:103	developed the treatment	
+100-12.1.24.230.111	Ahdia Bacchus	Body	24:103	severe cellular damage	
+230-12.1.24.310.008	CR-7 Temporal Variant	Ability limit	24:103	doses too close together	
+100-66.1.24.400.132	Dr. Ryu Matsuda	Speaks	24:103	You collapsed at the docks. Cellular degradation. You've been unconsci	
+100-66.1.24.600.062	Dr. Ryu Matsuda	Acts	24:103		
+910-1.1.24.700.241	The story clock	Time	24:103	unconscious twenty-six hours	
+100-55.1.24.110.098	Director Harriet Bourn	Named	24:105		
+100-55.1.24.400.124	Director Harriet Bourn	Speaks	24:105	We're out of time,	
+100-55.1.24.600.084	Director Harriet Bourn	Acts	24:105	changes sides	
+100-12.1.24.110.254	Ahdia Bacchus	Named	24:107		
+230-14.1.24.110.001	The eight autoinjectors	Named	24:107		
+100-55.1.24.240.005	Director Harriet Bourn	Mind	24:107	turns	
+100-12.1.24.600.184	Ahdia Bacchus	Acts	24:107	lines them up	
+230-14.1.24.610.001	The eight autoinjectors	Used	24:107	eight in foam	
+340-31.1.24.110.001	The hospital gown	Named	24:109		
+320-4.1.24.210.006	The Hyper Seed	Looks	24:109	red for the first time	
+100-12.1.24.300.058	Ahdia Bacchus	Uses ability	24:109	first push	610-15 Pushing time forward (speeding up)
+610-15.1.24.300.001	Pushing time forward (speeding up)	Uses ability	24:109	first push	100-12 Ahdia Bacchus
+340-31.1.24.610.001	The hospital gown	Used	24:109		
+100-12.1.24.620.046	Ahdia Bacchus	Knows	24:109	only the direction is new	
+710-53.1.24.640.001	The red door: pushing instead of pulling	Payoff	24:109		
+100-12.1.24.230.112	Ahdia Bacchus	Body	24:111	cold through her	
+100-12.1.24.300.059	Ahdia Bacchus	Uses ability	24:111	speeds herself	610-15 Pushing time forward (speeding up)
+610-15.1.24.300.002	Pushing time forward (speeding up)	Uses ability	24:111	speeds herself	100-12 Ahdia Bacchus
+100-12.1.24.610.026	Ahdia Bacchus	Used	24:111	first dose	230-14 The eight autoinjectors
+230-14.1.24.610.002	The eight autoinjectors	Used	24:111	first dose	100-12 Ahdia Bacchus
+610-15.1.24.610.001	Pushing time forward (speeding up)	Used	24:113	an untagged shout, she's accelerating	
+610-15.1.24.610.002	Pushing time forward (speeding up)	Used	24:115	an untagged shout, giving herself the three weeks	
+230-12.1.24.610.007	CR-7 Temporal Variant	Used	24:115		
+100-12.1.24.230.113	Ahdia Bacchus	Body	24:117	cells take the payment	
+100-12.1.24.610.027	Ahdia Bacchus	Used	24:117	second and third	230-14 The eight autoinjectors
+230-14.1.24.610.003	The eight autoinjectors	Used	24:117	second and third	100-12 Ahdia Bacchus
+100-66.1.24.110.050	Dr. Ryu Matsuda	Named	24:119		
+100-66.1.24.610.022	Dr. Ryu Matsuda	Used	24:119	writes to her	250-11 Ryu's tablet
+250-11.1.24.610.006	Ryu's tablet	Used	24:119	writes to her	100-66 Dr. Ryu Matsuda
+610-15.1.24.310.001	Pushing time forward (speeding up)	Ability limit	24:121	ratio 1:2000	
+100-66.1.24.600.063	Dr. Ryu Matsuda	Acts	24:123	taps a count	
+100-12.1.24.610.028	Ahdia Bacchus	Used	24:123	fourth	230-14 The eight autoinjectors
+230-14.1.24.610.004	The eight autoinjectors	Used	24:123	fourth	100-12 Ahdia Bacchus
+610-15.1.24.310.002	Pushing time forward (speeding up)	Ability limit	24:125	too fast burns cells	
+810-9.1.24.800.023	Power and what it costs the body	Theme	24:125		
+100-66.1.24.110.051	Dr. Ryu Matsuda	Named	24:127		
+610-15.1.24.310.003	Pushing time forward (speeding up)	Ability limit	24:127	net loss	
+100-66.1.24.400.133	Dr. Ryu Matsuda	Speaks	24:127	Energy expenditure is exceeding regeneration. It's a net loss.	
+100-66.1.24.620.015	Dr. Ryu Matsuda	Knows	24:127		
+100-12.1.24.610.029	Ahdia Bacchus	Used	24:129	fifth	230-14 The eight autoinjectors
+230-14.1.24.610.005	The eight autoinjectors	Used	24:129	fifth	100-12 Ahdia Bacchus
+100-12.1.24.240.210	Ahdia Bacchus	Mind	24:131	frustrated	
+610-15.1.24.310.004	Pushing time forward (speeding up)	Ability limit	24:131	no dial	
+100-12.1.24.400.265	Ahdia Bacchus	Speaks	24:131	It's not like there's a dial I can turn!	
+610-15.1.24.310.005	Pushing time forward (speeding up)	Ability limit	24:133	try 1:1500	
+100-66.1.24.600.064	Dr. Ryu Matsuda	Acts	24:133		
+100-12.1.24.610.030	Ahdia Bacchus	Used	24:135	sixth and seventh	230-14 The eight autoinjectors
+230-14.1.24.610.006	The eight autoinjectors	Used	24:135	sixth and seventh	100-12 Ahdia Bacchus
+100-55.1.24.110.099	Director Harriet Bourn	Named	24:137		
+100-66.1.24.110.052	Dr. Ryu Matsuda	Named	24:137		
+610-15.1.24.310.006	Pushing time forward (speeding up)	Ability limit	24:137	fifty percent at best	
+100-66.1.24.400.134	Dr. Ryu Matsuda	Speaks	24:137	Even at perfect ratio, she's only getting fifty percent max,	
+100-66.1.24.620.016	Dr. Ryu Matsuda	Knows	24:137		
+100-66.1.24.600.065	Dr. Ryu Matsuda	Acts	24:139	tells her to slow down	
+350-27.1.24.110.002	The wall clock that runs fast	Named	24:141		
+100-12.1.24.230.114	Ahdia Bacchus	Body	24:141	hands shaking	
+230-14.1.24.610.007	The eight autoinjectors	Used	24:141		
+340-31.1.24.610.002	The hospital gown	Used	24:141		
+100-12.1.24.630.016	Ahdia Bacchus	Setup	24:141	hides the eighth in her fist	710-54 Ahdia keeps the eighth dose
+710-54.1.24.630.001	Ahdia keeps the eighth dose	Setup	24:141	hides the eighth in her fist	100-12 Ahdia Bacchus
+910-1.1.24.700.242	The story clock	Time	24:141	fifteen seconds passed	
+100-12.1.24.800.128	Ahdia Bacchus	Theme	24:141		810-4 Secrets and their cost
+810-4.1.24.800.038	Secrets and their cost	Theme	24:141		100-12 Ahdia Bacchus
+100-12.1.24.110.255	Ahdia Bacchus	Named	24:143		
+100-12.1.24.400.266	Ahdia Bacchus	Speaks	24:143	Did it work?	
+100-12.1.24.600.185	Ahdia Bacchus	Acts	24:143	asks if it worked	
+100-66.1.24.110.053	Dr. Ryu Matsuda	Named	24:145		
+230-12.1.24.200.005	CR-7 Temporal Variant	Fact	24:145	last doses barely worked	
+100-12.1.24.230.115	Ahdia Bacchus	Body	24:145	thirty percent regeneration	
+100-66.1.24.400.135	Dr. Ryu Matsuda	Speaks	24:145	First few integrated. Last ones barely worked. Maybe thirty percent to	
+100-66.1.24.620.017	Dr. Ryu Matsuda	Knows	24:145		
+100-55.1.24.110.100	Director Harriet Bourn	Named	24:147		
+100-55.1.24.400.125	Director Harriet Bourn	Speaks	24:147	Is that enough?	
+100-55.1.24.600.085	Director Harriet Bourn	Acts	24:147	asks if it's enough	
+100-66.1.24.240.031	Dr. Ryu Matsuda	Mind	24:149	unsure	
+100-66.1.24.400.136	Dr. Ryu Matsuda	Speaks	24:149	I don't know.	
+100-12.1.24.110.256	Ahdia Bacchus	Named	24:151		
+340-31.1.24.110.002	The hospital gown	Named	24:151		
+340-31.1.24.220.001	The hospital gown	Wears	24:151		
+100-12.1.24.230.116	Ahdia Bacchus	Body	24:151	legs barely hold	
+100-12.1.24.800.129	Ahdia Bacchus	Theme	24:151	hides the cost	810-4 Secrets and their cost
+810-4.1.24.800.039	Secrets and their cost	Theme	24:151	hides the cost	100-12 Ahdia Bacchus
+100-55.1.24.400.126	Director Harriet Bourn	Speaks	24:153	It has to be.	
+100-55.1.24.600.086	Director Harriet Bourn	Acts	24:153	"It has to be."	
+100-12.1.24.300.060	Ahdia Bacchus	Uses ability	24:155	gone	610-15 Pushing time forward (speeding up)
+610-15.1.24.300.003	Pushing time forward (speeding up)	Uses ability	24:155	gone	100-12 Ahdia Bacchus
+100-55.1.24.110.101	Director Harriet Bourn	Named	24:157		
+100-66.1.24.110.054	Dr. Ryu Matsuda	Named	24:157		
+100-66.1.24.240.032	Dr. Ryu Matsuda	Mind	24:157	waiting	100-55 Director Harriet Bourn
+100-55.1.24.240.006	Director Harriet Bourn	Mind	24:157	waiting	100-66 Dr. Ryu Matsuda
+100-12.1.24.600.186	Ahdia Bacchus	Acts	24:157	vanished	
+230-14.1.24.610.008	The eight autoinjectors	Used	24:157	foam bare	
+250-10.1.24.610.005	CADENS wall of live feeds	Used	24:157		
+100-12.1.24.100.023	Ahdia Bacchus	On the page	24:161	lines 161 to 171	
+100-23.1.24.100.008	Harding Kain	On the page	24:161	lines 161 to 171	
+100-120.1.24.100.001	Edgar, enhanced officer	On the page	24:161	lines 161 to 171	
+100-121.1.24.100.001	Ogden, enhanced officer	On the page	24:161	lines 161 to 171	
+100-122.1.24.100.001	Philips, enhanced officer	On the page	24:161	lines 161 to 171	
+100-123.1.24.100.001	Orlansky, enhanced officer	On the page	24:161	lines 161 to 171	
+100-124.1.24.100.001	First teenager in Kain's hand	On the page	24:161	lines 161 to 171	
+100-125.1.24.100.001	Second teenager in Kain's hand	On the page	24:161	lines 161 to 171	
+100-16.1.24.100.014	Ben Bukowski	On the page	24:161	lines 161 to 171	
+100-20.1.24.100.015	Victor Hernandez	On the page	24:161	lines 161 to 171	
+100-21.1.24.100.016	Leah Turner	On the page	24:161	lines 161 to 171	
+100-19.1.24.100.017	Tess Whitford	On the page	24:161	lines 161 to 171	
+100-2.1.24.100.024	Ruth Carter	On the page	24:161	lines 161 to 171	
+190-34.1.24.100.001	Civilians on Main Street	On the page	24:161	lines 161 to 171	
+210-1.1.24.100.006	FAERIS drone (the unit that tracks Ahdia)	On the page	24:161	lines 161 to 171	
+100-12.1.24.110.257	Ahdia Bacchus	Named	24:161		
+210-2.1.24.110.032	FAERIS	Named	24:161		
+410-29.1.24.110.004	Main Street	Named	24:161		
+100-12.1.24.210.013	Ahdia Bacchus	Looks	24:161	hospital gown, bare feet, hair loose, hands spread	
+320-4.1.24.210.007	The Hyper Seed	Looks	24:161	blue again	
+100-12.1.24.220.013	Ahdia Bacchus	Wears	24:161		340-31 The hospital gown
+340-31.1.24.220.002	The hospital gown	Wears	24:161		100-12 Ahdia Bacchus
+100-12.1.24.230.117	Ahdia Bacchus	Body	24:161	bare feet on broken glass	
+210-1.1.24.300.003	FAERIS drone (the unit that tracks Ahdia)	Uses ability	24:161	folds her in	610-3 Translocation (FAERIS)
+610-3.1.24.300.006	Translocation (FAERIS)	Uses ability	24:161	folds her in	210-1 FAERIS drone (the unit that tracks Ahdia)
+410-29.1.24.610.004	Main Street	Used	24:161		
+520-1.1.24.110.008	Caledonia Police (CCPD)	Named	24:163		
+100-20.1.24.110.108	Victor Hernandez	Named	24:163		
+100-21.1.24.110.122	Leah Turner	Named	24:163		
+100-23.1.24.110.118	Harding Kain	Named	24:163		
+100-120.1.24.110.001	Edgar, enhanced officer	Named	24:163		
+100-121.1.24.110.001	Ogden, enhanced officer	Named	24:163		
+100-122.1.24.110.001	Philips, enhanced officer	Named	24:163		
+100-123.1.24.110.001	Orlansky, enhanced officer	Named	24:163		
+190-31.1.24.210.002	The four enhanced officers	Looks	24:163	torn uniforms	
+100-23.1.24.230.014	Harding Kain	Body	24:163	stopped at twenty-three feet	
+100-124.1.24.230.001	First teenager in Kain's hand	Body	24:163	alive in his fist	100-125 Second teenager in Kain's hand
+100-125.1.24.230.001	Second teenager in Kain's hand	Body	24:163	alive in his fist	100-124 First teenager in Kain's hand
+100-20.1.24.230.011	Victor Hernandez	Body	24:163	in Edgar's grip	
+100-12.1.24.300.061	Ahdia Bacchus	Uses ability	24:163		610-15 Pushing time forward (speeding up)
+610-15.1.24.300.004	Pushing time forward (speeding up)	Uses ability	24:163		100-12 Ahdia Bacchus
+100-120.1.24.600.001	Edgar, enhanced officer	Acts	24:163	holding Victor	
+100-121.1.24.600.001	Ogden, enhanced officer	Acts	24:163	fist an inch from Leah	
+100-122.1.24.600.001	Philips, enhanced officer	Acts	24:163	mid-charge	100-123 Orlansky, enhanced officer
+100-123.1.24.600.001	Orlansky, enhanced officer	Acts	24:163	mid-charge	100-122 Philips, enhanced officer
+100-2.1.24.110.336	Ruth Carter	Named	24:165		
+510-1.1.24.110.038	The Go Squad	Named	24:165		
+100-16.1.24.110.105	Ben Bukowski	Named	24:165		
+100-19.1.24.110.149	Tess Whitford	Named	24:165		
+100-20.1.24.110.109	Victor Hernandez	Named	24:165		
+100-21.1.24.110.123	Leah Turner	Named	24:165		
+100-121.1.24.110.002	Ogden, enhanced officer	Named	24:165		
+100-2.1.24.230.031	Ruth Carter	Body	24:165	bruise across her throat	
+100-20.1.24.230.012	Victor Hernandez	Body	24:165	arm across his ribs	
+100-21.1.24.230.014	Leah Turner	Body	24:165	pulled off the asphalt	
+100-19.1.24.230.018	Tess Whitford	Body	24:165	on her knees	
+100-16.1.24.500.013	Ben Bukowski	Relationship	24:165		100-21 Leah Turner
+100-21.1.24.500.042	Leah Turner	Relationship	24:165		100-16 Ben Bukowski
+190-34.1.24.600.001	Civilians on Main Street	Acts	24:165	run	
+510-1.1.24.600.022	The Go Squad	Acts	24:165	stay	
+100-16.1.24.110.106	Ben Bukowski	Named	24:167		
+100-16.1.24.240.013	Ben Bukowski	Mind	24:167	disbelief	
+100-16.1.24.400.065	Ben Bukowski	Speaks	24:167	Is that—	
+100-2.1.24.110.337	Ruth Carter	Named	24:169		
+100-12.1.24.110.258	Ahdia Bacchus	Named	24:169		
+100-2.1.24.400.281	Ruth Carter	Speaks	24:169	Ahdia,	
+100-2.1.24.500.101	Ruth Carter	Relationship	24:169	names her	100-12 Ahdia Bacchus
+100-12.1.24.500.127	Ahdia Bacchus	Relationship	24:169	names her	100-2 Ruth Carter
+720-7.1.24.640.003	Ahdia is alive	Payoff	24:169		
+100-12.1.24.230.118	Ahdia Bacchus	Body	24:171	arms shaking, nosebleed	
+100-2.1.24.230.032	Ruth Carter	Body	24:171	ruined throat	
+510-1.1.24.240.010	The Go Squad	Mind	24:171	stunned	
+100-12.1.24.610.031	Ahdia Bacchus	Used	24:171		810-11 Worthy vs useful
+810-11.1.24.610.004	Worthy vs useful	Used	24:171		100-12 Ahdia Bacchus
+340-31.1.24.610.003	The hospital gown	Used	24:171		320-4 The Hyper Seed
+320-4.1.24.610.014	The Hyper Seed	Used	24:171		340-31 The hospital gown
+720-7.1.24.640.004	Ahdia is alive	Payoff	24:171	the team sees her	
+710-10.1.24.640.001	Ahdia is believed dead	Payoff	24:171		
+100-12.1.24.800.130	Ahdia Bacchus	Theme	24:171	pays standing	810-9 Power and what it costs the body
+810-9.1.24.800.024	Power and what it costs the body	Theme	24:171	pays standing	100-12 Ahdia Bacchus
+100-12.1.25.100.024	Ahdia Bacchus	On the page	25:1	lines 1 to 97	
+100-2.1.25.100.025	Ruth Carter	On the page	25:1	lines 1 to 97	
+100-16.1.25.100.015	Ben Bukowski	On the page	25:1	lines 1 to 97	
+100-20.1.25.100.016	Victor Hernandez	On the page	25:1	lines 1 to 97	
+100-21.1.25.100.017	Leah Turner	On the page	25:1	lines 1 to 97	
+100-19.1.25.100.018	Tess Whitford	On the page	25:1	lines 1 to 97	
+210-1.1.25.100.007	FAERIS drone (the unit that tracks Ahdia)	On the page	25:1	lines 1 to 5	
+100-23.1.25.100.009	Harding Kain	On the page	25:1	lines 1 to 97	
+100-120.1.25.100.002	Edgar, enhanced officer	On the page	25:1	lines 1 to 97	
+100-121.1.25.100.002	Ogden, enhanced officer	On the page	25:1	lines 1 to 97	
+100-122.1.25.100.002	Philips, enhanced officer	On the page	25:1	lines 1 to 97	
+100-123.1.25.100.002	Orlansky, enhanced officer	On the page	25:1	lines 1 to 97	
+100-12.1.25.400.267	Ahdia Bacchus	Speaks	25:1	Go,	
+100-12.1.25.500.128	Ahdia Bacchus	Relationship	25:1	sends it off, "your mama"	210-1 FAERIS drone (the unit that tracks Ahdia)
+210-1.1.25.500.001	FAERIS drone (the unit that tracks Ahdia)	Relationship	25:1	sends it off, "your mama"	100-12 Ahdia Bacchus
+100-19.1.25.110.150	Tess Whitford	Named	25:3		
+100-19.1.25.240.039	Tess Whitford	Mind	25:3	rigid	
+210-1.1.25.500.002	FAERIS drone (the unit that tracks Ahdia)	Relationship	25:3	settles on her shoulder	100-19 Tess Whitford
+100-19.1.25.500.038	Tess Whitford	Relationship	25:3	settles on her shoulder	210-1 FAERIS drone (the unit that tracks Ahdia)
+210-1.1.25.630.001	FAERIS drone (the unit that tracks Ahdia)	Setup	25:3		
+100-2.1.25.110.338	Ruth Carter	Named	25:5		
+410-29.1.25.110.005	Main Street	Named	25:5		
+100-12.1.25.210.014	Ahdia Bacchus	Looks	25:5	shoulders up, a wave	
+510-1.1.25.240.011	The Go Squad	Mind	25:5	stare	
+100-12.1.25.240.211	Ahdia Bacchus	Mind	25:5	breaks first	
+710-10.1.25.610.008	Ahdia is believed dead	Used	25:5		
+100-1.1.25.110.187	Firas Bacchus	Named	25:7		
+100-12.1.25.110.259	Ahdia Bacchus	Named	25:7		
+100-12.1.25.200.053	Ahdia Bacchus	Fact	25:7	Firas's big sister	
+100-12.1.25.240.212	Ahdia Bacchus	Mind	25:7	nervous jokes	
+100-12.1.25.400.268	Ahdia Bacchus	Speaks	25:7	Uh . . . hi, guys, first-time caller, long-time fan, I'm Ahdia, Firas'	
+100-12.1.25.600.187	Ahdia Bacchus	Acts	25:7	introduces herself	
+720-7.1.25.640.005	Ahdia is alive	Payoff	25:7		
+100-1.1.25.110.188	Firas Bacchus	Named	25:9		
+100-2.1.25.110.339	Ruth Carter	Named	25:9		
+100-1.1.25.230.058	Firas Bacchus	Body	25:9	bandaged	
+100-1.1.25.610.031	Firas Bacchus	Used	25:9	still doesn't know	720-17 Firas doesn't know Ahdia is alive
+720-17.1.25.610.003	Firas doesn't know Ahdia is alive	Used	25:9	still doesn't know	100-1 Firas Bacchus
+100-2.1.25.800.057	Ruth Carter	Theme	25:9		810-4 Secrets and their cost
+810-4.1.25.800.040	Secrets and their cost	Theme	25:9		100-2 Ruth Carter
+100-2.1.25.110.340	Ruth Carter	Named	25:11		
+100-16.1.25.110.107	Ben Bukowski	Named	25:11		
+100-21.1.25.110.124	Leah Turner	Named	25:11		
+100-21.1.25.240.039	Leah Turner	Mind	25:11	panicked	
+100-21.1.25.400.083	Leah Turner	Speaks	25:11	What the hell is going on? Are we dead? We're dead, right?	
+100-21.1.25.500.043	Leah Turner	Relationship	25:11	grips his sleeve	100-16 Ben Bukowski
+100-16.1.25.500.014	Ben Bukowski	Relationship	25:11	grips his sleeve	100-21 Leah Turner
+100-20.1.25.110.110	Victor Hernandez	Named	25:13		
+100-20.1.25.400.066	Victor Hernandez	Speaks	25:13	Definitely not,	
+100-20.1.25.600.036	Victor Hernandez	Acts	25:13		
+100-21.1.25.400.084	Leah Turner	Speaks	25:15	Oh yeah? How do you know?	
+100-21.1.25.600.045	Leah Turner	Acts	25:15		
+100-20.1.25.400.067	Victor Hernandez	Speaks	25:17	Because if we were dead, this would be a tropical beach and you'd be w	
+100-20.1.25.500.021	Victor Hernandez	Relationship	25:17	flirts at the end of the world	100-21 Leah Turner
+100-21.1.25.500.044	Leah Turner	Relationship	25:17	flirts at the end of the world	100-20 Victor Hernandez
+100-2.1.25.110.341	Ruth Carter	Named	25:19		
+100-12.1.25.220.014	Ahdia Bacchus	Wears	25:19		340-31 The hospital gown
+340-31.1.25.220.003	The hospital gown	Wears	25:19		100-12 Ahdia Bacchus
+100-12.1.25.230.119	Ahdia Bacchus	Body	25:19	bare feet on glass, sweat, nosebleed, shaking	
+100-2.1.25.300.059	Ruth Carter	Uses ability	25:19		620-6 Medicine
+620-6.1.25.300.031	Medicine	Uses ability	25:19		100-2 Ruth Carter
+100-2.1.25.620.049	Ruth Carter	Knows	25:19	she shouldn't be standing	
+100-2.1.25.110.342	Ruth Carter	Named	25:21		
+100-2.1.25.230.033	Ruth Carter	Body	25:21	bruised throat	
+100-2.1.25.400.282	Ruth Carter	Speaks	25:21	We're not dead,	
+100-2.1.25.500.102	Ruth Carter	Relationship	25:21		100-12 Ahdia Bacchus
+100-12.1.25.500.129	Ahdia Bacchus	Relationship	25:21		100-2 Ruth Carter
+230-14.1.25.610.009	The eight autoinjectors	Used	25:21		
+100-2.1.25.620.050	Ruth Carter	Knows	25:21	she took the doses	
+100-12.1.25.240.213	Ahdia Bacchus	Mind	25:23	jokes	
+100-12.1.25.400.269	Ahdia Bacchus	Speaks	25:23	Yeah, what gave it away?	
+100-2.1.25.110.343	Ruth Carter	Named	25:25		
+100-12.1.25.230.120	Ahdia Bacchus	Body	25:25	bleeding	
+100-2.1.25.400.283	Ruth Carter	Speaks	25:25	Well, you're here at all for one.	
+100-2.1.25.600.169	Ruth Carter	Acts	25:25	reads the blood	
+100-12.1.25.400.270	Ahdia Bacchus	Speaks	25:27	Oh, about that, yeah, turns out I could do it all along.	
+100-12.1.25.600.188	Ahdia Bacchus	Acts	25:27	explains she's speeding them up	610-15 Pushing time forward (speeding up)
+610-15.1.25.600.001	Pushing time forward (speeding up)	Acts	25:27	explains she's speeding them up	100-12 Ahdia Bacchus
+190-31.1.25.610.002	The four enhanced officers	Used	25:27		
+710-53.1.25.640.002	The red door: pushing instead of pulling	Payoff	25:27		
+100-2.1.25.110.344	Ruth Carter	Named	25:29		
+100-23.1.25.110.119	Harding Kain	Named	25:29		
+100-120.1.25.110.002	Edgar, enhanced officer	Named	25:29		
+100-121.1.25.110.003	Ogden, enhanced officer	Named	25:29		
+100-122.1.25.110.002	Philips, enhanced officer	Named	25:29		
+100-123.1.25.110.002	Orlansky, enhanced officer	Named	25:29		
+610-15.1.25.200.001	Pushing time forward (speeding up)	Fact	25:29	the giants are untouched	
+100-2.1.25.620.051	Ruth Carter	Knows	25:29	they are the ones moving fast	
+100-19.1.25.110.151	Tess Whitford	Named	25:31		
+100-19.1.25.400.081	Tess Whitford	Speaks	25:31	You're speeding us up?	
+100-19.1.25.620.011	Tess Whitford	Knows	25:31	works it out	
+100-12.1.25.110.260	Ahdia Bacchus	Named	25:33		
+100-19.1.25.110.152	Tess Whitford	Named	25:33		
+100-12.1.25.400.271	Ahdia Bacchus	Speaks	25:33	Oh, yeah, look at you, Gloom Girl, penny for the pretty lady,	
+100-12.1.25.500.130	Ahdia Bacchus	Relationship	25:33		100-19 Tess Whitford
+100-19.1.25.500.039	Tess Whitford	Relationship	25:33		100-12 Ahdia Bacchus
+100-19.1.25.400.082	Tess Whitford	Speaks	25:35	So why haven't you?	
+100-19.1.25.600.047	Tess Whitford	Acts	25:35	asks why not before	
+520-5.1.25.110.030	CADENS	Named	25:37		
+100-12.1.25.200.054	Ahdia Bacchus	Fact	25:37	needed a drone to travel	
+100-12.1.25.230.121	Ahdia Bacchus	Body	25:37	rocks on her heels	
+100-12.1.25.400.272	Ahdia Bacchus	Speaks	25:37	To be fair, I just figured out that I could about fifteen minutes ago.	
+100-12.1.25.600.189	Ahdia Bacchus	Acts	25:37		
+440-2.1.25.610.003	CADENS operations center	Used	25:37		
+210-1.1.25.610.007	FAERIS drone (the unit that tracks Ahdia)	Used	25:37		
+910-1.1.25.700.243	The story clock	Time	25:37	figured it out about fifteen minutes ago	
+100-19.1.25.110.153	Tess Whitford	Named	25:39		
+100-19.1.25.600.048	Tess Whitford	Acts	25:39	stands	
+100-19.1.25.620.012	Tess Whitford	Knows	25:39	catches "CADENS"	
+100-19.1.25.400.083	Tess Whitford	Speaks	25:41	You knew about her?	
+100-19.1.25.500.040	Tess Whitford	Relationship	25:41		100-2 Ruth Carter
+100-2.1.25.500.103	Ruth Carter	Relationship	25:41		100-19 Tess Whitford
+100-19.1.25.600.049	Tess Whitford	Acts	25:41	accuses Ruth	710-55 The team finds out Ruth lied
+710-55.1.25.600.001	The team finds out Ruth lied	Acts	25:41	accuses Ruth	100-19 Tess Whitford
+100-19.1.25.240.040	Tess Whitford	Mind	25:43	betrayed	
+100-19.1.25.400.084	Tess Whitford	Speaks	25:43	This whole time?	
+520-5.1.25.110.031	CADENS	Named	25:45		
+100-19.1.25.400.085	Tess Whitford	Speaks	25:45	You've been working with CADENS.	
+710-41.1.25.610.001	Ruth becomes CADENS liaison	Used	25:45		
+100-19.1.25.620.013	Tess Whitford	Knows	25:45	Ruth works with CADENS	
+710-55.1.25.640.001	The team finds out Ruth lied	Payoff	25:45		
+100-19.1.25.400.086	Tess Whitford	Speaks	25:47	You knew. You've been lying.	
+100-19.1.25.500.041	Tess Whitford	Relationship	25:47	"You've been lying."	100-2 Ruth Carter
+100-2.1.25.500.104	Ruth Carter	Relationship	25:47	"You've been lying."	100-19 Tess Whitford
+810-4.1.25.800.041	Secrets and their cost	Theme	25:47		
+100-2.1.25.110.345	Ruth Carter	Named	25:49		
+100-2.1.25.240.091	Ruth Carter	Mind	25:49	caught	
+100-2.1.25.400.284	Ruth Carter	Speaks	25:49	I—	
+100-20.1.25.110.111	Victor Hernandez	Named	25:51		
+313-6.1.25.110.004	Crimson Sable's rebar staff	Named	25:51		
+100-20.1.25.240.025	Victor Hernandez	Mind	25:51	knuckles pale	
+100-20.1.25.400.068	Victor Hernandez	Speaks	25:51	How long?	
+100-20.1.25.500.022	Victor Hernandez	Relationship	25:51	accuses	100-2 Ruth Carter
+100-2.1.25.500.105	Ruth Carter	Relationship	25:51	accuses	100-20 Victor Hernandez
+100-20.1.25.610.016	Victor Hernandez	Used	25:51	leans on it	313-6 Crimson Sable's rebar staff
+313-6.1.25.610.004	Crimson Sable's rebar staff	Used	25:51	leans on it	100-20 Victor Hernandez
+100-20.1.25.800.006	Victor Hernandez	Theme	25:51		810-4 Secrets and their cost
+810-4.1.25.800.042	Secrets and their cost	Theme	25:51		100-20 Victor Hernandez
+100-2.1.25.110.346	Ruth Carter	Named	25:53		
+100-12.1.25.110.261	Ahdia Bacchus	Named	25:53		
+100-12.1.25.230.122	Ahdia Bacchus	Body	25:53	shaking hands	
+100-12.1.25.400.273	Ahdia Bacchus	Speaks	25:53	Okay, whoa, hold on.	
+100-12.1.25.500.131	Ahdia Bacchus	Relationship	25:53	defends her	100-2 Ruth Carter
+100-2.1.25.500.106	Ruth Carter	Relationship	25:53	defends her	100-12 Ahdia Bacchus
+910-1.1.25.700.244	The story clock	Time	25:53	she says two or three weeks	
+410-12.1.25.110.023	The docks, Caledonia Harbor	Named	25:55		
+100-2.1.25.240.092	Ruth Carter	Mind	25:55	guilty	
+910-1.1.25.700.245	The story clock	Time	25:55	really one day, the docks last night	
+100-2.1.25.800.058	Ruth Carter	Theme	25:55	lets the wrong number stand	810-4 Secrets and their cost
+810-4.1.25.800.043	Secrets and their cost	Theme	25:55	lets the wrong number stand	100-2 Ruth Carter
+100-12.1.25.400.274	Ahdia Bacchus	Speaks	25:57	And she's been trying to help me not die, so maybe we could table the 	
+100-12.1.25.500.132	Ahdia Bacchus	Relationship	25:57		100-2 Ruth Carter
+100-2.1.25.500.107	Ruth Carter	Relationship	25:57		100-12 Ahdia Bacchus
+100-12.1.25.600.190	Ahdia Bacchus	Acts	25:57		
+100-23.1.25.610.031	Harding Kain	Used	25:57		
+100-12.1.25.800.131	Ahdia Bacchus	Theme	25:57	table it	810-6 Avoidance vs action
+810-6.1.25.800.056	Avoidance vs action	Theme	25:57	table it	100-12 Ahdia Bacchus
+100-2.1.25.400.285	Ruth Carter	Speaks	25:59	This isn't—	
+100-2.1.25.600.170	Ruth Carter	Acts	25:59	tries	
+100-12.1.25.110.262	Ahdia Bacchus	Named	25:61		
+520-5.1.25.110.032	CADENS	Named	25:61		
+100-12.1.25.230.123	Ahdia Bacchus	Body	25:61	blood at her lip	
+100-12.1.25.400.275	Ahdia Bacchus	Speaks	25:61	It's not her fault,	
+100-12.1.25.500.133	Ahdia Bacchus	Relationship	25:61	"It's not her fault"	100-2 Ruth Carter
+100-2.1.25.500.108	Ruth Carter	Relationship	25:61	"It's not her fault"	100-12 Ahdia Bacchus
+520-5.1.25.600.002	CADENS	Acts	25:61	approached Ruth	
+100-12.1.25.600.191	Ahdia Bacchus	Acts	25:63	starts again	
+100-1.1.25.110.189	Firas Bacchus	Named	25:65		
+100-12.1.25.400.276	Ahdia Bacchus	Speaks	25:65	Look, I know what you're thinking. Why didn't she tell you? Why all th	
+100-12.1.25.600.192	Ahdia Bacchus	Acts	25:65		
+720-17.1.25.610.004	Firas doesn't know Ahdia is alive	Used	25:65		
+100-12.1.25.610.032	Ahdia Bacchus	Used	25:65		810-6 Avoidance vs action
+810-6.1.25.610.003	Avoidance vs action	Used	25:65		100-12 Ahdia Bacchus
+100-12.1.25.800.132	Ahdia Bacchus	Theme	25:65	"I asked her not to."; "actual heroes"	810-4 Secrets and their cost, 810-11 Worthy vs useful, 810-1 Ordinary people choosing to act
+810-4.1.25.800.044	Secrets and their cost	Theme	25:65	"I asked her not to."	100-12 Ahdia Bacchus
+810-11.1.25.800.052	Worthy vs useful	Theme	25:65		100-12 Ahdia Bacchus
+810-1.1.25.800.027	Ordinary people choosing to act	Theme	25:65	"actual heroes"	100-12 Ahdia Bacchus
+100-12.1.25.230.124	Ahdia Bacchus	Body	25:67	swaying	
+100-12.1.25.400.277	Ahdia Bacchus	Speaks	25:69	And I didn't want you to know that someone like me had powers when you	
+100-12.1.25.800.133	Ahdia Bacchus	Theme	25:69	"Like I didn't deserve it."	810-11 Worthy vs useful, 810-4 Secrets and their cost
+810-11.1.25.800.053	Worthy vs useful	Theme	25:69	"Like I didn't deserve it."	100-12 Ahdia Bacchus
+810-4.1.25.800.045	Secrets and their cost	Theme	25:69		100-12 Ahdia Bacchus
+100-12.1.25.230.125	Ahdia Bacchus	Body	25:71	blood on her chin	
+100-1.1.25.110.190	Firas Bacchus	Named	25:73		
+100-2.1.25.110.347	Ruth Carter	Named	25:73		
+100-12.1.25.200.055	Ahdia Bacchus	Fact	25:73	kept it secret from anger at Firas and shyness	
+100-12.1.25.400.278	Ahdia Bacchus	Speaks	25:73	But you guys? You've been doing this with no powers at all. Just . . .	
+100-12.1.25.500.134	Ahdia Bacchus	Relationship	25:73		100-1 Firas Bacchus
+100-1.1.25.500.102	Firas Bacchus	Relationship	25:73		100-12 Ahdia Bacchus
+100-12.1.25.800.134	Ahdia Bacchus	Theme	25:73	"guts and gear and giving a damn"	810-1 Ordinary people choosing to act
+810-1.1.25.800.028	Ordinary people choosing to act	Theme	25:73	"guts and gear and giving a damn"	100-12 Ahdia Bacchus
+100-12.1.25.240.214	Ahdia Bacchus	Mind	25:75	loses the thread	
+100-12.1.25.400.279	Ahdia Bacchus	Speaks	25:77	I started wanting you guys to look all enhanced and amazing because . 	
+100-12.1.25.500.135	Ahdia Bacchus	Relationship	25:77	"even without me"	510-1 The Go Squad
+510-1.1.25.500.031	The Go Squad	Relationship	25:77	"even without me"	100-12 Ahdia Bacchus
+100-12.1.25.800.135	Ahdia Bacchus	Theme	25:77		810-1 Ordinary people choosing to act
+810-1.1.25.800.029	Ordinary people choosing to act	Theme	25:77		100-12 Ahdia Bacchus
+100-16.1.25.110.108	Ben Bukowski	Named	25:79		
+100-16.1.25.400.066	Ben Bukowski	Speaks	25:79	We trusted you.	
+100-16.1.25.500.015	Ben Bukowski	Relationship	25:79	"We trusted you."	100-2 Ruth Carter
+100-2.1.25.500.109	Ruth Carter	Relationship	25:79	"We trusted you."	100-16 Ben Bukowski
+710-55.1.25.640.002	The team finds out Ruth lied	Payoff	25:79		
+100-2.1.25.110.348	Ruth Carter	Named	25:81		
+100-2.1.25.240.093	Ruth Carter	Mind	25:81	the floor tilt	
+100-2.1.25.400.286	Ruth Carter	Speaks	25:81	You still can—	
+100-2.1.25.500.110	Ruth Carter	Relationship	25:81		510-1 The Go Squad
+510-1.1.25.500.032	The Go Squad	Relationship	25:81		100-2 Ruth Carter
+910-1.1.25.700.246	The story clock	Time	25:81	four years	
+100-21.1.25.110.125	Leah Turner	Named	25:83		
+100-21.1.25.230.015	Leah Turner	Body	25:83	holding her ribs	
+100-21.1.25.400.085	Leah Turner	Speaks	25:83	Can we?	
+100-21.1.25.500.045	Leah Turner	Relationship	25:83	doubts her	100-2 Ruth Carter
+100-2.1.25.500.111	Ruth Carter	Relationship	25:83	doubts her	100-21 Leah Turner
+100-2.1.25.110.349	Ruth Carter	Named	25:85		
+100-12.1.25.110.263	Ahdia Bacchus	Named	25:85		
+100-2.1.25.240.094	Ruth Carter	Mind	25:85	loses her voice with them	
+100-2.1.25.500.112	Ruth Carter	Relationship	25:85		510-1 The Go Squad
+510-1.1.25.500.033	The Go Squad	Relationship	25:85		100-2 Ruth Carter
+100-2.1.25.800.059	Ruth Carter	Theme	25:85		810-4 Secrets and their cost
+810-4.1.25.800.046	Secrets and their cost	Theme	25:85		100-2 Ruth Carter
+100-2.1.25.110.350	Ruth Carter	Named	25:87		
+100-12.1.25.110.264	Ahdia Bacchus	Named	25:87		
+100-20.1.25.110.112	Victor Hernandez	Named	25:87		
+100-12.1.25.230.126	Ahdia Bacchus	Body	25:87	knees going, red teeth, light skips	
+100-12.1.25.240.215	Ahdia Bacchus	Mind	25:87	smiles	
+100-20.1.25.400.069	Victor Hernandez	Speaks	25:87	We don't have time for this!	
+100-20.1.25.600.037	Victor Hernandez	Acts	25:87	points at Ahdia	
+100-12.1.25.230.127	Ahdia Bacchus	Body	25:89		
+100-12.1.25.310.004	Ahdia Bacchus	Ability limit	25:89	can't hold forever	610-15 Pushing time forward (speeding up)
+610-15.1.25.310.007	Pushing time forward (speeding up)	Ability limit	25:89	can't hold forever	100-12 Ahdia Bacchus
+100-12.1.25.400.280	Ahdia Bacchus	Speaks	25:89	I can hold this,	
+100-12.1.25.600.193	Ahdia Bacchus	Acts	25:89	asks for a plan	
+100-2.1.25.110.351	Ruth Carter	Named	25:91		
+100-2.1.25.300.060	Ruth Carter	Uses ability	25:91		620-7 Tactics and planning
+620-7.1.25.300.018	Tactics and planning	Uses ability	25:91		100-2 Ruth Carter
+510-1.1.25.500.034	The Go Squad	Relationship	25:91	turn to her anyway	100-2 Ruth Carter
+100-2.1.25.500.113	Ruth Carter	Relationship	25:91	turn to her anyway	510-1 The Go Squad
+100-2.1.25.800.060	Ruth Carter	Theme	25:91	"a liar with a plan beat four honest people without one"	810-15 Both/and
+810-15.1.25.800.005	Both/and	Theme	25:91	"a liar with a plan beat four honest people without one"	100-2 Ruth Carter
+100-23.1.25.110.120	Harding Kain	Named	25:93		
+610-15.1.25.200.002	Pushing time forward (speeding up)	Fact	25:93	they move while the rest stands in normal time	
+100-23.1.25.210.011	Harding Kain	Looks	25:93	fist up, like a photograph	
+510-1.1.25.620.003	The Go Squad	Knows	25:93	works it out, untagged speaker	
+100-12.1.25.110.265	Ahdia Bacchus	Named	25:95		
+100-16.1.25.110.109	Ben Bukowski	Named	25:95		
+100-19.1.25.110.154	Tess Whitford	Named	25:95		
+100-20.1.25.110.113	Victor Hernandez	Named	25:95		
+100-21.1.25.110.126	Leah Turner	Named	25:95		
+100-12.1.25.230.128	Ahdia Bacchus	Body	25:95	the nod nearly drops her	
+100-20.1.25.230.013	Victor Hernandez	Body	25:95		
+100-19.1.25.240.041	Tess Whitford	Mind	25:95	carries her fury	
+100-16.1.25.300.020	Ben Bukowski	Uses ability	25:95	reads the gaps	620-7 Tactics and planning
+620-7.1.25.300.019	Tactics and planning	Uses ability	25:95	reads the gaps	100-16 Ben Bukowski
+100-21.1.25.600.046	Leah Turner	Acts	25:95		
+510-1.1.25.600.023	The Go Squad	Acts	25:95	get ready	
+100-20.1.25.610.017	Victor Hernandez	Used	25:95		313-6 Crimson Sable's rebar staff
+313-6.1.25.610.005	Crimson Sable's rebar staff	Used	25:95		100-20 Victor Hernandez
+100-2.1.25.400.287	Ruth Carter	Speaks	25:97	Then let's run.	
+100-2.1.25.600.171	Ruth Carter	Acts	25:97	"Then let's run."	

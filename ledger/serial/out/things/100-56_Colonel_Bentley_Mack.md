@@ -4,16 +4,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 6 |
-| 110 Named | 31 |
+| 100 On the page | 7 |
+| 110 Named | 32 |
 | 200 Fact | 1 |
 | 210 Looks | 6 |
 | 220 Wears | 1 |
-| 240 Mind | 4 |
+| 240 Mind | 5 |
 | 310 Ability limit | 1 |
-| 400 Speaks | 24 |
+| 400 Speaks | 26 |
 | 500 Relationship | 4 |
-| 600 Acts | 11 |
+| 600 Acts | 12 |
 | 610 Used | 3 |
 | 620 Knows | 7 |
 | 630 Setup | 1 |
@@ -28,10 +28,11 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-56.1.14b.100.004 | 14b:95 | lines 95 to 243 |  |
 | 100-56.1.15.100.005 | 15:1 | lines 1 to 37 |  |
 | 100-56.1.15.100.006 | 15:41 | lines 41 to 85 |  |
+| 100-56.1.23.100.007 | 23:205 | lines 205 to 211 |  |
 
 ## 110 Named
 
-13:15, 13:39, 13:51, 13:71, 13:83, 13:93, 13:131, 13:137, 13:151, 13:165, 13:179, 13:181, 13:215, 13:225, 14a:11, 14a:21, 14a:37, 14a:51, 14b:95, 14b:115, 14b:121, 14b:133, 14b:139, 14b:153, 14b:183, 14b:199, 14b:205, 14b:231, 15:31, 15:35, 15:85
+13:15, 13:39, 13:51, 13:71, 13:83, 13:93, 13:131, 13:137, 13:151, 13:165, 13:179, 13:181, 13:215, 13:225, 14a:11, 14a:21, 14a:37, 14a:51, 14b:95, 14b:115, 14b:121, 14b:133, 14b:139, 14b:153, 14b:183, 14b:199, 14b:205, 14b:231, 15:31, 15:35, 15:85, 23:205
 
 ## 200 Fact
 
@@ -64,6 +65,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-56.1.14b.240.002 | 14b:95 | impressed |  |
 | 100-56.1.14b.240.003 | 14b:199 | still |  |
 | 100-56.1.15.240.004 | 15:35 | looks away |  |
+| 100-56.1.23.240.005 | 23:209 | furious |  |
 
 ## 310 Ability limit
 
@@ -99,6 +101,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-56.1.14b.400.022 | 14b:205 | Unless we can find another way, |  |
 | 100-56.1.14b.400.023 | 14b:231 | But we do need an answer. Are you in or not? |  |
 | 100-56.1.15.400.024 | 15:31 | Everyone wins, |  |
+| 100-56.1.23.400.025 | 23:205 | Override that, |  |
+| 100-56.1.23.400.026 | 23:209 | I said NOW! |  |
 
 ## 500 Relationship
 
@@ -124,6 +128,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-56.1.14b.600.009 | 14b:231 | asks for an answer |  |
 | 100-56.1.15.600.010 | 15:31 | "Everyone wins" |  |
 | 100-56.1.15.600.011 | 15:85 | leave | Director Harriet Bourn |
+| 100-56.1.23.600.012 | 23:205 | overrides |  |
 
 ## 610 Used
 

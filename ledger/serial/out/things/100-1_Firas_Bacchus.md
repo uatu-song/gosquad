@@ -4,23 +4,23 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 9 |
-| 110 Named | 169 |
-| 200 Fact | 28 |
+| 100 On the page | 14 |
+| 110 Named | 190 |
+| 200 Fact | 30 |
 | 210 Looks | 6 |
 | 220 Wears | 5 |
-| 230 Body | 49 |
-| 240 Mind | 50 |
-| 300 Uses ability | 17 |
+| 230 Body | 58 |
+| 240 Mind | 51 |
+| 300 Uses ability | 20 |
 | 310 Ability limit | 1 |
-| 400 Speaks | 87 |
-| 500 Relationship | 94 |
-| 600 Acts | 60 |
-| 610 Used | 27 |
-| 620 Knows | 3 |
+| 400 Speaks | 101 |
+| 500 Relationship | 102 |
+| 600 Acts | 70 |
+| 610 Used | 31 |
+| 620 Knows | 4 |
 | 630 Setup | 6 |
 | 640 Payoff | 1 |
-| 800 Theme | 22 |
+| 800 Theme | 23 |
 
 ## 100 On the page
 
@@ -35,10 +35,15 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.12.100.007 | 12:1 | lines 1 to 187 |  |
 | 100-1.1.14a.100.008 | 14a:99 | lines 99 to 127 |  |
 | 100-1.1.16.100.009 | 16:133 | line 133 |  |
+| 100-1.1.21.100.010 | 21:25 | lines 25 to 117 |  |
+| 100-1.1.21.100.011 | 21:149 | lines 149 to 169 |  |
+| 100-1.1.22.100.012 | 22:121 | lines 121 to 193 |  |
+| 100-1.1.23.100.013 | 23:1 | line 1 |  |
+| 100-1.1.23.100.014 | 23:61 | line 61 |  |
 
 ## 110 Named
 
-1:14, 1:17, 1:18, 1:19, 1:20, 1:23, 1:27, 1:28, 1:29, 1:33, 1:35, 1:39, 1:40, 1:42, 1:47, 1:49, 1:51, 1:52, 1:54, 1:56, 1:58, 1:61, 1:65, 1:72, 1:73, 1:74, 1:76, 1:78, 2:8, 2:10, 2:19, 2:23, 2:25, 2:30, 2:31, 2:32, 2:33, 2:35, 2:36, 2:41, 2:47, 2:49, 2:52, 2:55, 2:70, 2:72, 2:74, 2:80, 2:81, 2:82, 2:84, 2:85, 2:86, 2:87, 2:89, 2:90, 2:92, 2:93, 2:94, 2:95, 2:97, 3:8, 3:9, 3:10, 3:13, 3:14, 3:20, 3:24, 3:27, 3:29, 3:30, 3:32, 3:33, 3:35, 3:39, 3:41, 3:42, 3:44, 3:46, 3:47, 3:51, 3:67, 3:69, 3:74, 3:81, 4:8, 4:10, 4:13, 4:14, 4:16, 4:17, 4:24, 4:28, 4:30, 4:40, 4:43, 4:46, 4:48, 4:54, 4:55, 4:56, 4:60, 4:62, 4:64, 4:65, 5:7, 5:8, 5:10, 5:12, 5:14, 5:17, 5:20, 5:34, 5:38, 5:39, 5:43, 5:45, 5:46, 5:52, 5:58, 5:59, 5:63, 5:69, 5:70, 5:72, 5:78, 6:7, 6:8, 6:33, 6:35, 6:40, 9:13, 9:18, 9:29, 9:30, 9:35, 9:40, 9:54, 11:7, 11:8, 12:5, 12:9, 12:23, 12:31, 12:37, 12:45, 12:73, 12:97, 12:101, 12:103, 12:113, 12:119, 12:123, 12:127, 12:159, 13:7, 14a:99, 14a:103, 14a:107, 14a:109, 14a:121, 14a:125, 14b:59, 14b:143, 16:133, 18:33, 18:45, 19:87, 20:233
+1:14, 1:17, 1:18, 1:19, 1:20, 1:23, 1:27, 1:28, 1:29, 1:33, 1:35, 1:39, 1:40, 1:42, 1:47, 1:49, 1:51, 1:52, 1:54, 1:56, 1:58, 1:61, 1:65, 1:72, 1:73, 1:74, 1:76, 1:78, 2:8, 2:10, 2:19, 2:23, 2:25, 2:30, 2:31, 2:32, 2:33, 2:35, 2:36, 2:41, 2:47, 2:49, 2:52, 2:55, 2:70, 2:72, 2:74, 2:80, 2:81, 2:82, 2:84, 2:85, 2:86, 2:87, 2:89, 2:90, 2:92, 2:93, 2:94, 2:95, 2:97, 3:8, 3:9, 3:10, 3:13, 3:14, 3:20, 3:24, 3:27, 3:29, 3:30, 3:32, 3:33, 3:35, 3:39, 3:41, 3:42, 3:44, 3:46, 3:47, 3:51, 3:67, 3:69, 3:74, 3:81, 4:8, 4:10, 4:13, 4:14, 4:16, 4:17, 4:24, 4:28, 4:30, 4:40, 4:43, 4:46, 4:48, 4:54, 4:55, 4:56, 4:60, 4:62, 4:64, 4:65, 5:7, 5:8, 5:10, 5:12, 5:14, 5:17, 5:20, 5:34, 5:38, 5:39, 5:43, 5:45, 5:46, 5:52, 5:58, 5:59, 5:63, 5:69, 5:70, 5:72, 5:78, 6:7, 6:8, 6:33, 6:35, 6:40, 9:13, 9:18, 9:29, 9:30, 9:35, 9:40, 9:54, 11:7, 11:8, 12:5, 12:9, 12:23, 12:31, 12:37, 12:45, 12:73, 12:97, 12:101, 12:103, 12:113, 12:119, 12:123, 12:127, 12:159, 13:7, 14a:99, 14a:103, 14a:107, 14a:109, 14a:121, 14a:125, 14b:59, 14b:143, 16:133, 18:33, 18:45, 19:87, 20:233, 21:15, 21:25, 21:29, 21:41, 21:45, 21:49, 21:99, 21:103, 21:111, 21:147, 21:149, 21:165, 21:199, 22:55, 22:133, 23:1, 23:61, 25:7, 25:9, 25:65, 25:73
 
 ## 200 Fact
 
@@ -72,6 +77,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.12.200.026 | 12:37 | founder and trainer |  |
 | 100-1.1.12.200.027 | 12:73 | recruited them individually |  |
 | 100-1.1.18.200.028 | 18:45 | built the call |  |
+| 100-1.1.22.200.029 | 22:25 | four years of "do it again, softer" |  |
+| 100-1.1.23.200.030 | 23:61 | can't leave anyone on cold concrete |  |
 
 ## 210 Looks
 
@@ -147,6 +154,15 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.14a.230.047 | 14a:121 | breathes, asleep |  |
 | 100-1.1.14a.230.048 | 14a:125 | rolls over asleep |  |
 | 100-1.1.14b.230.049 | 14b:143 | frozen | Victor Hernandez |
+| 100-1.1.21.230.050 | 21:15 | bleeding through his bandages |  |
+| 100-1.1.21.230.051 | 21:25 | pretending not to need the chair |  |
+| 100-1.1.21.230.052 | 21:29 | pain across the ribs |  |
+| 100-1.1.21.230.053 | 21:99 | one shoulder on the frame |  |
+| 100-1.1.21.230.054 | 21:111 | stands unsupported |  |
+| 100-1.1.22.230.055 | 22:55 | can't get up the stairs |  |
+| 100-1.1.22.230.056 | 22:133 | hand pressed to his ribs |  |
+| 100-1.1.23.230.057 | 23:1 | shotgunned torso, walked three blocks |  |
+| 100-1.1.25.230.058 | 25:9 | bandaged |  |
 
 ## 240 Mind
 
@@ -202,6 +218,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.12.240.048 | 12:181 | breaks |  |
 | 100-1.1.12.240.049 | 12:183 | face in hands |  |
 | 100-1.1.16.240.050 | 16:133 | left behind |  |
+| 100-1.1.21.240.051 | 21:45 | owns the ask |  |
 
 ## 300 Uses ability
 
@@ -224,6 +241,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.05.300.015 | 5:14 |  | Stealth and disappearing |
 | 100-1.1.05.300.016 | 5:24 |  | Stealth and disappearing |
 | 100-1.1.05.300.017 | 5:36 | catwalk run, kash vault, wall run, pop vault | Parkour and freerunning |
+| 100-1.1.21.300.018 | 21:29 |  | Tactics and planning |
+| 100-1.1.21.300.019 | 21:103 | lists what they have | Tactics and planning |
+| 100-1.1.21.300.020 | 21:165 |  | RFID cloner, Building gadgets |
 
 ## 310 Ability limit
 
@@ -322,6 +342,20 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.12.400.085 | 12:171 | No, I didn't mean— |  |
 | 100-1.1.12.400.086 | 12:175 | I was grieving, I didn't— |  |
 | 100-1.1.12.400.087 | 12:181 | I don't— |  |
+| 100-1.1.21.400.088 | 21:29 | We need someone inside distracting Kain, |  |
+| 100-1.1.21.400.089 | 21:41 | We need you, |  |
+| 100-1.1.21.400.090 | 21:45 | Yeah. That's what we need. And I hate asking. But Jericho might be our |  |
+| 100-1.1.21.400.091 | 21:49 | Deal, |  |
+| 100-1.1.21.400.092 | 21:99 | You're not being objectified, |  |
+| 100-1.1.21.400.093 | 21:103 | We work with what we have, |  |
+| 100-1.1.21.400.094 | 21:111 | Okay, |  |
+| 100-1.1.21.400.095 | 21:149 | If he's anywhere, he's in the basement research level. That's where Ka |  |
+| 100-1.1.21.400.096 | 21:153 | Then we get whatever intel we can and extract. Hard drives, documents, |  |
+| 100-1.1.21.400.097 | 21:165 | RFID cloner. Get close enough to any guard's security badge, this'll c |  |
+| 100-1.1.21.400.098 | 21:169 | Ninety percent chance. If there's biometric locks too, you'll need to  |  |
+| 100-1.1.21.400.099 | 21:199 | Art, |  |
+| 100-1.1.22.400.100 | 22:135 | Everyone alive? |  |
+| 100-1.1.22.400.101 | 22:139 | Jericho? |  |
 
 ## 500 Relationship
 
@@ -421,6 +455,14 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.16.500.092 | 16:133 | knows the look | Ahdia Bacchus |
 | 100-1.1.19.500.093 | 19:85 | "already dead inside" | Ahdia Bacchus |
 | 100-1.1.20.500.094 | 20:293 |  | Ahdia Bacchus |
+| 100-1.1.21.500.095 | 21:29 | watches | Tess Whitford |
+| 100-1.1.21.500.096 | 21:45 | honest with her | Leah Turner |
+| 100-1.1.21.500.097 | 21:49 | "Deal" | Leah Turner |
+| 100-1.1.21.500.098 | 21:99 | "You're being weaponized." | Leah Turner |
+| 100-1.1.22.500.099 | 22:135 | checks on them | The Go Squad |
+| 100-1.1.23.500.100 | 23:1 | holds his look | Ruth Carter |
+| 100-1.1.23.500.101 | 23:61 | puts a jacket on him; doesn't look long | Dr. Jericho, Ruth Carter |
+| 100-1.1.25.500.102 | 25:73 |  | Ahdia Bacchus |
 
 ## 600 Acts
 
@@ -486,6 +528,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.12.600.058 | 12:167 | tries again |  |
 | 100-1.1.13.600.059 | 13:7 | mourned the cost at dinner |  |
 | 100-1.1.14a.600.060 | 14a:99 | asleep on her couch |  |
+| 100-1.1.21.600.061 | 21:29 | looks at Leah for the bait |  |
+| 100-1.1.21.600.062 | 21:41 |  |  |
+| 100-1.1.21.600.063 | 21:103 |  |  |
+| 100-1.1.21.600.064 | 21:111 |  |  |
+| 100-1.1.21.600.065 | 21:147 | paid from his sister's estate |  |
+| 100-1.1.21.600.066 | 21:149 | guesses the basement |  |
+| 100-1.1.21.600.067 | 21:153 | fall back on the intel |  |
+| 100-1.1.21.600.068 | 21:165 |  |  |
+| 100-1.1.22.600.069 | 22:133 | walked there |  |
+| 100-1.1.22.600.070 | 22:139 | asks for Jericho |  |
 
 ## 610 Used
 
@@ -518,6 +570,10 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.12.610.025 | 12:121 |  | The dagger on Firas's filing cabinet |
 | 100-1.1.13.610.026 | 13:31 | downstairs |  |
 | 100-1.1.18.610.027 | 18:33 |  |  |
+| 100-1.1.21.610.028 | 21:111 |  | "No better place, no better time" |
+| 100-1.1.22.610.029 | 22:55 | he built it | Squad formations, Worthy vs useful |
+| 100-1.1.23.610.030 | 23:1 | takes them | Data drives |
+| 100-1.1.25.610.031 | 25:9 | still doesn't know | Firas doesn't know Ahdia is alive |
 
 ## 620 Knows
 
@@ -526,6 +582,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.05.620.001 | 5:27 | it was Kain |  |
 | 100-1.1.09.620.002 | 9:13 | saw it before the rooftops |  |
 | 100-1.1.12.620.003 | 12:123 | believes she died | Ahdia is believed dead |
+| 100-1.1.21.620.004 | 21:199 |  |  |
 
 ## 630 Setup
 
@@ -570,3 +627,4 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.12.800.020 | 12:179 | meant it and didn't | Both/and |
 | 100-1.1.12.800.021 | 12:181 | "I don't know how to do this." | Grief and how to carry it |
 | 100-1.1.16.800.022 | 16:161 |  | Worthy vs useful |
+| 100-1.1.21.800.023 | 21:15 | won't admit he isn't healed | Avoidance vs action |

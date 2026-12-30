@@ -5,7 +5,7 @@ Themes. Older codex code: THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 1 |
-| 800 Theme | 28 |
+| 800 Theme | 33 |
 
 ## 610 Used
 
@@ -45,3 +45,8 @@ Themes. Older codex code: THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE.
 | 810-2.1.20.800.026 | 20:45 |  | Ruth Carter |
 | 810-2.1.20.800.027 | 20:59 | committees that met quarterly | Ruth Carter |
 | 810-2.1.20.800.028 | 20:243 |  | Ruth Carter |
+| 810-2.1.21.800.029 | 21:125 |  | Caledonia Police (CCPD) |
+| 810-2.1.22.800.030 | 22:177 | "The cops who work for him?" | Tess Whitford |
+| 810-2.1.23.800.031 | 23:207 |  | CADENS |
+| 810-2.1.23.800.032 | 23:211 |  | CADENS |
+| 810-2.1.23.800.033 | 23:237 |  | CADENS |

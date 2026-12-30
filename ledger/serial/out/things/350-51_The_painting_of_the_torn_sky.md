@@ -1,0 +1,20 @@
+# 350-51 The painting of the torn sky
+
+Props: personal and household.
+
+| Concept | Book 1 count |
+|---|---|
+| 210 Looks | 1 |
+| 630 Setup | 1 |
+
+## 210 Looks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 350-51.1.21.210.001 | 21:223 | a monument under a torn bright sky |  |
+
+## 630 Setup
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 350-51.1.21.630.001 | 21:223 |  |  |

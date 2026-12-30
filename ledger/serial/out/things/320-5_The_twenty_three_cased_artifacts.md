@@ -6,6 +6,7 @@ Props: artifacts.
 |---|---|
 | 200 Fact | 4 |
 | 210 Looks | 1 |
+| 610 Used | 1 |
 
 ## 200 Fact
 
@@ -21,3 +22,9 @@ Props: artifacts.
 | Code | Line | What | With |
 |---|---|---|---|
 | 320-5.1.17.210.001 | 17:175 | lit from below, angles that don't resolve |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 320-5.1.21.610.001 | 21:181 | on shelves |  |

@@ -4,21 +4,22 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 9 |
-| 110 Named | 55 |
-| 200 Fact | 7 |
-| 210 Looks | 3 |
-| 230 Body | 6 |
-| 240 Mind | 9 |
-| 300 Uses ability | 14 |
-| 400 Speaks | 25 |
-| 500 Relationship | 13 |
-| 600 Acts | 14 |
-| 610 Used | 8 |
-| 620 Knows | 1 |
+| 100 On the page | 16 |
+| 110 Named | 113 |
+| 200 Fact | 9 |
+| 210 Looks | 4 |
+| 230 Body | 13 |
+| 240 Mind | 25 |
+| 300 Uses ability | 18 |
+| 310 Ability limit | 1 |
+| 400 Speaks | 69 |
+| 500 Relationship | 22 |
+| 600 Acts | 37 |
+| 610 Used | 17 |
+| 620 Knows | 2 |
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
-| 800 Theme | 1 |
+| 800 Theme | 6 |
 
 ## 100 On the page
 
@@ -33,10 +34,17 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.16.100.007 | 16:67 | line 67 |  |
 | 100-20.1.16.100.008 | 16:139 | lines 139 to 141 |  |
 | 100-20.1.18.100.009 | 18:1 | lines 1 to 113 |  |
+| 100-20.1.21.100.010 | 21:25 | lines 25 to 117 |  |
+| 100-20.1.21.100.011 | 21:123 | lines 123 to 285 |  |
+| 100-20.1.22.100.012 | 22:3 | lines 3 to 115 |  |
+| 100-20.1.22.100.013 | 22:121 | lines 121 to 193 |  |
+| 100-20.1.23.100.014 | 23:1 | lines 1 to 237 |  |
+| 100-20.1.24.100.015 | 24:161 | lines 161 to 171 |  |
+| 100-20.1.25.100.016 | 25:1 | lines 1 to 97 |  |
 
 ## 110 Named
 
-4:61, 4:63, 5:76, 7:61, 8:15, 8:22, 8:23, 8:24, 10:45, 10:46, 10:48, 11:25, 11:27, 11:28, 11:29, 11:31, 11:33, 11:38, 11:39, 11:41, 11:42, 11:43, 11:44, 11:46, 11:47, 11:49, 11:50, 11:51, 11:52, 12:11, 12:33, 12:61, 12:81, 12:83, 12:133, 14b:111, 14b:143, 14b:163, 16:59, 16:65, 18:11, 18:15, 18:19, 18:25, 18:49, 18:51, 18:77, 18:79, 18:97, 18:99, 18:101, 18:111, 19:61, 19:113, 20:233
+4:61, 4:63, 5:76, 7:61, 8:15, 8:22, 8:23, 8:24, 10:45, 10:46, 10:48, 11:25, 11:27, 11:28, 11:29, 11:31, 11:33, 11:38, 11:39, 11:41, 11:42, 11:43, 11:44, 11:46, 11:47, 11:49, 11:50, 11:51, 11:52, 12:11, 12:33, 12:61, 12:81, 12:83, 12:133, 14b:111, 14b:143, 14b:163, 16:59, 16:65, 18:11, 18:15, 18:19, 18:25, 18:49, 18:51, 18:77, 18:79, 18:97, 18:99, 18:101, 18:111, 19:61, 19:113, 20:233, 21:11, 21:25, 21:37, 21:79, 21:91, 21:95, 21:103, 21:109, 21:123, 21:147, 21:155, 21:161, 21:167, 21:171, 21:175, 21:179, 21:183, 21:255, 21:257, 21:263, 21:269, 21:275, 21:283, 22:17, 22:25, 22:31, 22:47, 22:49, 22:51, 22:63, 22:65, 22:75, 22:111, 22:117, 22:123, 22:127, 22:161, 23:1, 23:3, 23:15, 23:27, 23:39, 23:53, 23:93, 23:105, 23:119, 23:123, 23:129, 23:181, 23:197, 23:211, 23:223, 24:163, 24:165, 25:13, 25:51, 25:87, 25:95
 
 ## 200 Fact
 
@@ -49,6 +57,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.12.200.005 | 12:33 | uses Spanish |  |
 | 100-20.1.12.200.006 | 12:83 | director at a non-profit, food drives and consumer advocacy; real name Victor Hernandez |  |
 | 100-20.1.18.200.007 | 18:97 | never stays clear |  |
+| 100-20.1.21.200.008 | 21:11 | powers gone | Ben Bukowski, Leah Turner |
+| 100-20.1.21.200.009 | 21:103 | roles | Leah Turner, Ben Bukowski |
 
 ## 210 Looks
 
@@ -57,6 +67,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.11.210.001 | 11:47 | "a normal looking dude in black tactical gear" |  |
 | 100-20.1.16.210.002 | 16:59 | fingers curled for rebar |  |
 | 100-20.1.18.210.003 | 18:11 | cracks his knuckles |  |
+| 100-20.1.21.210.004 | 21:161 | cracks his knuckles |  |
 
 ## 230 Body
 
@@ -68,6 +79,13 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.18.230.004 | 18:99 | elbow broken, shoulder out |  |
 | 100-20.1.18.230.005 | 18:111 | arm gone, status unknown, airway bruised | Leah Turner, Ben Bukowski |
 | 100-20.1.19.230.006 | 19:113 | shoulder to set, bruised airway | Ben Bukowski |
+| 100-20.1.22.230.007 | 22:65 | down on one knee |  |
+| 100-20.1.22.230.008 | 22:75 | cornered |  |
+| 100-20.1.22.230.009 | 22:127 | sits down hard |  |
+| 100-20.1.23.230.010 | 23:1 | holding his ribs |  |
+| 100-20.1.24.230.011 | 24:163 | in Edgar's grip |  |
+| 100-20.1.24.230.012 | 24:165 | arm across his ribs |  |
+| 100-20.1.25.230.013 | 25:95 |  |  |
 
 ## 240 Mind
 
@@ -82,6 +100,22 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.11.240.007 | 11:52 | jubilant |  |
 | 100-20.1.16.240.008 | 16:65 | awed |  |
 | 100-20.1.18.240.009 | 18:11 | eager |  |
+| 100-20.1.21.240.010 | 21:11 | angry |  |
+| 100-20.1.21.240.011 | 21:79 | stunned |  |
+| 100-20.1.21.240.012 | 21:91 | honest |  |
+| 100-20.1.21.240.013 | 21:167 | doubtful |  |
+| 100-20.1.21.240.014 | 21:171 | frustrated |  |
+| 100-20.1.21.240.015 | 21:179 | misses his strength |  |
+| 100-20.1.21.240.016 | 21:257 | senses the Heart |  |
+| 100-20.1.22.240.017 | 22:111 | with nothing left |  |
+| 100-20.1.22.240.018 | 22:123 | stunned |  |
+| 100-20.1.22.240.019 | 22:161 | uneasy |  |
+| 100-20.1.23.240.020 | 23:3 | wary |  |
+| 100-20.1.23.240.021 | 23:27 | frustrated |  |
+| 100-20.1.23.240.022 | 23:123 | angry |  |
+| 100-20.1.23.240.023 | 23:137 | wronged |  |
+| 100-20.1.23.240.024 | 23:197 | unimpressed |  |
+| 100-20.1.25.240.025 | 25:51 | knuckles pale |  |
 
 ## 300 Uses ability
 
@@ -101,6 +135,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.16.300.012 | 16:67 | folds a rifle barrel | Victor's strength (by Ahdia and FAERIS) |
 | 100-20.1.16.300.013 | 16:139 |  | Victor's strength (by Ahdia and FAERIS) |
 | 100-20.1.18.300.014 | 18:49 | enter the loading dock | Ben Bukowski, Stealth and disappearing |
+| 100-20.1.21.300.015 | 21:155 | catering staff | Ben Bukowski, Undercover disguise |
+| 100-20.1.21.300.016 | 21:161 | done before | Ben Bukowski, Undercover disguise |
+| 100-20.1.22.300.017 | 22:31 | back to back | Ben Bukowski, Squad formations |
+| 100-20.1.22.300.018 | 22:47 |  | Leah Turner, Ben Bukowski, Squad formations |
+
+## 310 Ability limit
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-20.1.21.310.001 | 21:179 | gone | Victor's strength (by Ahdia and FAERIS) |
 
 ## 400 Speaks
 
@@ -131,6 +175,50 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.18.400.023 | 18:77 | IR's down, |  |
 | 100-20.1.18.400.024 | 18:79 | What the hell— |  |
 | 100-20.1.18.400.025 | 18:97 | It's a goddamn tank! |  |
+| 100-20.1.21.400.026 | 21:37 | You're the only one who can pull it off. |  |
+| 100-20.1.21.400.027 | 21:79 | Wow. |  |
+| 100-20.1.21.400.028 | 21:83 | I'm just saying— |  |
+| 100-20.1.21.400.029 | 21:87 | You look good. That's all I'm saying. |  |
+| 100-20.1.21.400.030 | 21:91 | Well, |  |
+| 100-20.1.21.400.031 | 21:95 | Yeah, |  |
+| 100-20.1.21.400.032 | 21:109 | I may be fine with that, |  |
+| 100-20.1.21.400.033 | 21:113 | see line |  |
+| 100-20.1.21.400.034 | 21:155 | We're in. That was . . . easier than expected. |  |
+| 100-20.1.21.400.035 | 21:161 | We've done the catering staff thing before. Guards never look twice at |  |
+| 100-20.1.21.400.036 | 21:167 | Should? |  |
+| 100-20.1.21.400.037 | 21:171 | Shit, |  |
+| 100-20.1.21.400.038 | 21:175 | Something's in there, |  |
+| 100-20.1.21.400.039 | 21:179 | My powers are more, like, momentum based . . . ? |  |
+| 100-20.1.21.400.040 | 21:183 | He's not down here, |  |
+| 100-20.1.21.400.041 | 21:257 | That thing's . . . it's doing something. I can feel it. |  |
+| 100-20.1.21.400.042 | 21:263 | Concerned citizens, |  |
+| 100-20.1.21.400.043 | 21:269 | Yeah, we know. |  |
+| 100-20.1.21.400.044 | 21:275 | We need to get Jericho and go, |  |
+| 100-20.1.21.400.045 | 21:283 | How many? |  |
+| 100-20.1.22.400.046 | 22:63 | Battlea! Incoming! |  |
+| 100-20.1.22.400.047 | 22:123 | What the hell just happened? |  |
+| 100-20.1.22.400.048 | 22:127 | That was insane, |  |
+| 100-20.1.22.400.049 | 22:161 | That was weird, |  |
+| 100-20.1.22.400.050 | 22:165 | Then let's get out of here before— |  |
+| 100-20.1.23.400.051 | 23:3 | Okay, |  |
+| 100-20.1.23.400.052 | 23:15 | Explain, |  |
+| 100-20.1.23.400.053 | 23:27 | That's not an answer, |  |
+| 100-20.1.23.400.054 | 23:39 | Like Kain, |  |
+| 100-20.1.23.400.055 | 23:53 | So we slow him down, |  |
+| 100-20.1.23.400.056 | 23:93 | So he dies anyway, |  |
+| 100-20.1.23.400.057 | 23:105 | Then what do we use? |  |
+| 100-20.1.23.400.058 | 23:119 | The person enhancing you, |  |
+| 100-20.1.23.400.059 | 23:123 | That's not enough, |  |
+| 100-20.1.23.400.060 | 23:129 | That doesn't help, |  |
+| 100-20.1.23.400.061 | 23:133 | And you're not telling us because they asked you not to. |  |
+| 100-20.1.23.400.062 | 23:137 | Even though we have a right to know. |  |
+| 100-20.1.23.400.063 | 23:181 | They know everything about us. |  |
+| 100-20.1.23.400.064 | 23:197 | Hell of a sales pitch, |  |
+| 100-20.1.23.400.065 | 23:223 | Our city, |  |
+| 100-20.1.25.400.066 | 25:13 | Definitely not, |  |
+| 100-20.1.25.400.067 | 25:17 | Because if we were dead, this would be a tropical beach and you'd be w |  |
+| 100-20.1.25.400.068 | 25:51 | How long? |  |
+| 100-20.1.25.400.069 | 25:87 | We don't have time for this! |  |
 
 ## 500 Relationship
 
@@ -149,6 +237,15 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.12.500.011 | 12:61 | a joke; elbows him | Tess Whitford, Leah Turner |
 | 100-20.1.18.500.012 | 18:25 | accuses her | Tess Whitford |
 | 100-20.1.18.500.013 | 18:101 | screams for him | Tess Whitford |
+| 100-20.1.21.500.014 | 21:79 |  | Leah Turner |
+| 100-20.1.21.500.015 | 21:87 |  | Leah Turner |
+| 100-20.1.21.500.016 | 21:109 | takes a shoe for it | Leah Turner |
+| 100-20.1.22.500.017 | 22:113 | "Trust me" | Tess Whitford |
+| 100-20.1.22.500.018 | 22:117 | gets her out | Tess Whitford |
+| 100-20.1.23.500.019 | 23:119 |  | Ruth Carter |
+| 100-20.1.23.500.020 | 23:129 |  | Ruth Carter |
+| 100-20.1.25.500.021 | 25:17 | flirts at the end of the world | Leah Turner |
+| 100-20.1.25.500.022 | 25:51 | accuses | Ruth Carter |
 
 ## 600 Acts
 
@@ -168,6 +265,29 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.18.600.012 | 18:77 | reports IR and GPS down |  |
 | 100-20.1.18.600.013 | 18:79 | cut off |  |
 | 100-20.1.18.600.014 | 18:97 |  |  |
+| 100-20.1.21.600.015 | 21:37 | won't look at her |  |
+| 100-20.1.21.600.016 | 21:83 |  |  |
+| 100-20.1.21.600.017 | 21:95 |  |  |
+| 100-20.1.21.600.018 | 21:183 |  |  |
+| 100-20.1.21.600.019 | 21:263 |  |  |
+| 100-20.1.21.600.020 | 21:269 |  |  |
+| 100-20.1.21.600.021 | 21:275 |  |  |
+| 100-20.1.21.600.022 | 21:283 |  |  |
+| 100-20.1.22.600.023 | 22:63 | warns |  |
+| 100-20.1.22.600.024 | 22:75 | surrenders himself |  |
+| 100-20.1.22.600.025 | 22:165 | wants out |  |
+| 100-20.1.23.600.026 | 23:3 | takes the seat by the door |  |
+| 100-20.1.23.600.027 | 23:15 |  |  |
+| 100-20.1.23.600.028 | 23:39 | names Kain |  |
+| 100-20.1.23.600.029 | 23:53 | wants to slow him |  |
+| 100-20.1.23.600.030 | 23:93 |  |  |
+| 100-20.1.23.600.031 | 23:105 |  |  |
+| 100-20.1.23.600.032 | 23:119 | stands and accuses |  |
+| 100-20.1.23.600.033 | 23:129 | steps close |  |
+| 100-20.1.23.600.034 | 23:197 | closes the case |  |
+| 100-20.1.23.600.035 | 23:223 |  |  |
+| 100-20.1.25.600.036 | 25:13 |  |  |
+| 100-20.1.25.600.037 | 25:87 | points at Ahdia |  |
 
 ## 610 Used
 
@@ -181,12 +301,22 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-20.1.17.610.006 | 17:3 |  |  |
 | 100-20.1.18.610.007 | 18:97 | charges | Victor's staff at the docks |
 | 100-20.1.19.610.008 | 19:61 |  | Tess Whitford, Ben Bukowski, Leah Turner |
+| 100-20.1.21.610.009 | 21:25 |  | The gear bag |
+| 100-20.1.21.610.010 | 21:79 |  | Zip ties |
+| 100-20.1.21.610.011 | 21:175 | a warm pulsing shape | Thermal goggles |
+| 100-20.1.21.610.012 | 21:263 |  | Zip ties |
+| 100-20.1.22.610.013 | 22:17 |  | The champagne bucket, Champagne-bucket smoke grenades |
+| 100-20.1.22.610.014 | 22:49 |  | The chair armrests |
+| 100-20.1.23.610.015 | 23:181 |  | The woman scratched out of Victor's photo |
+| 100-20.1.25.610.016 | 25:51 | leans on it | Crimson Sable's rebar staff |
+| 100-20.1.25.610.017 | 25:95 |  | Crimson Sable's rebar staff |
 
 ## 620 Knows
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-20.1.12.620.001 | 12:17 | guesses they teleported |  |
+| 100-20.1.23.620.002 | 23:133 | she was asked not to tell |  |
 
 ## 630 Setup
 
@@ -205,3 +335,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-20.1.16.800.001 | 16:67 |  | Refusing to kill |
+| 100-20.1.22.800.002 | 22:49 |  | Refusing to kill |
+| 100-20.1.23.800.003 | 23:137 | "we have a right to know" | Secrets and their cost |
+| 100-20.1.23.800.004 | 23:181 |  | Surveillance and being watched |
+| 100-20.1.23.800.005 | 23:223 | "Our city" | Ordinary people choosing to act |
+| 100-20.1.25.800.006 | 25:51 |  | Secrets and their cost |

@@ -4,19 +4,19 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 5 |
-| 110 Named | 41 |
+| 100 On the page | 6 |
+| 110 Named | 54 |
 | 200 Fact | 14 |
-| 210 Looks | 10 |
-| 220 Wears | 4 |
+| 210 Looks | 11 |
+| 220 Wears | 5 |
 | 230 Body | 4 |
-| 240 Mind | 27 |
+| 240 Mind | 32 |
 | 300 Uses ability | 6 |
-| 400 Speaks | 121 |
-| 500 Relationship | 29 |
-| 600 Acts | 52 |
-| 610 Used | 21 |
-| 620 Knows | 13 |
+| 400 Speaks | 136 |
+| 500 Relationship | 30 |
+| 600 Acts | 65 |
+| 610 Used | 22 |
+| 620 Knows | 17 |
 | 630 Setup | 3 |
 | 800 Theme | 2 |
 
@@ -29,10 +29,11 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-66.1.19.100.003 | 19:111 | lines 111 to 119 |  |
 | 100-66.1.19.100.004 | 19:119 | lines 119 to 161 |  |
 | 100-66.1.20.100.005 | 20:1 | lines 1 to 177 |  |
+| 100-66.1.24.100.006 | 24:43 | lines 43 to 157 |  |
 
 ## 110 Named
 
-15:59, 15:69, 15:71, 15:77, 15:79, 15:85, 15:89, 15:91, 15:111, 15:173, 15:213, 15:215, 15:227, 15:233, 15:243, 15:263, 15:267, 15:271, 15:315, 16:7, 16:23, 16:33, 16:51, 16:61, 16:77, 16:81, 16:89, 16:103, 16:129, 16:143, 16:163, 19:101, 19:201, 20:3, 20:23, 20:37, 20:113, 20:125, 20:127, 20:133, 20:169
+15:59, 15:69, 15:71, 15:77, 15:79, 15:85, 15:89, 15:91, 15:111, 15:173, 15:213, 15:215, 15:227, 15:233, 15:243, 15:263, 15:267, 15:271, 15:315, 16:7, 16:23, 16:33, 16:51, 16:61, 16:77, 16:81, 16:89, 16:103, 16:129, 16:143, 16:163, 19:101, 19:201, 20:3, 20:23, 20:37, 20:113, 20:125, 20:127, 20:133, 20:169, 23:161, 23:169, 23:235, 24:45, 24:69, 24:73, 24:89, 24:103, 24:119, 24:127, 24:137, 24:145, 24:157
 
 ## 200 Fact
 
@@ -67,6 +68,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-66.1.20.210.008 | 20:11 | tidies whatever is near |  |
 | 100-66.1.20.210.009 | 20:49 | waiting |  |
 | 100-66.1.20.210.010 | 20:101 | sits wrong, one leg up |  |
+| 100-66.1.24.210.011 | 24:45 | crooked glasses, a week without sleep |  |
 
 ## 220 Wears
 
@@ -76,6 +78,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-66.1.16.220.002 | 16:7 | reads FAERIS Operations | Ryu's badge |
 | 100-66.1.19.220.003 | 19:111 |  | Ryu's windbreaker and lanyard, Ryu's badge |
 | 100-66.1.20.220.004 | 20:11 |  | Ryu's glasses, Ryu's badge |
+| 100-66.1.24.220.005 | 24:45 |  | Ryu's glasses |
 
 ## 230 Body
 
@@ -117,6 +120,11 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-66.1.20.240.025 | 20:101 | frustrated |  |
 | 100-66.1.20.240.026 | 20:153 | unsure |  |
 | 100-66.1.20.240.027 | 20:175 | uneasy |  |
+| 100-66.1.24.240.028 | 24:49 | helpless |  |
+| 100-66.1.24.240.029 | 24:57 | can't hide it |  |
+| 100-66.1.24.240.030 | 24:81 | no argument |  |
+| 100-66.1.24.240.031 | 24:149 | unsure |  |
+| 100-66.1.24.240.032 | 24:157 | waiting | Director Harriet Bourn |
 
 ## 300 Uses ability
 
@@ -254,6 +262,21 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-66.1.20.400.119 | 20:169 | That's new, |  |
 | 100-66.1.20.400.120 | 20:173 | That level of environmental awareness. The drones weren't doing that y |  |
 | 100-66.1.20.400.121 | 20:177 | Come on, |  |
+| 100-66.1.24.400.122 | 24:45 | Hey, hey— |  |
+| 100-66.1.24.400.123 | 24:49 | Whoa, easy. |  |
+| 100-66.1.24.400.124 | 24:53 | You passed out. Ruth said— |  |
+| 100-66.1.24.400.125 | 24:61 | She left. With the others. |  |
+| 100-66.1.24.400.126 | 24:69 | Kain. |  |
+| 100-66.1.24.400.127 | 24:73 | Ruth and the team went after him, |  |
+| 100-66.1.24.400.128 | 24:77 | I know. |  |
+| 100-66.1.24.400.129 | 24:85 | Ahdia— |  |
+| 100-66.1.24.400.130 | 24:89 | You can't. The treatment isn't stable yet. |  |
+| 100-66.1.24.400.131 | 24:91 | Using your powers will— |  |
+| 100-66.1.24.400.132 | 24:103 | You collapsed at the docks. Cellular degradation. You've been unconsci |  |
+| 100-66.1.24.400.133 | 24:127 | Energy expenditure is exceeding regeneration. It's a net loss. |  |
+| 100-66.1.24.400.134 | 24:137 | Even at perfect ratio, she's only getting fifty percent max, |  |
+| 100-66.1.24.400.135 | 24:145 | First few integrated. Last ones barely worked. Maybe thirty percent to |  |
+| 100-66.1.24.400.136 | 24:149 | I don't know. |  |
 
 ## 500 Relationship
 
@@ -288,6 +311,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-66.1.20.500.027 | 20:73 |  | Ruth Carter |
 | 100-66.1.20.500.028 | 20:109 | "That's why we needed you." | Ruth Carter |
 | 100-66.1.20.500.029 | 20:121 | believes in her | Ruth Carter |
+| 100-66.1.24.500.030 | 24:45 |  | Ahdia Bacchus |
 
 ## 600 Acts
 
@@ -345,6 +369,19 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-66.1.20.600.050 | 20:161 |  | Director Harriet Bourn |
 | 100-66.1.20.600.051 | 20:165 | turns it on her |  |
 | 100-66.1.20.600.052 | 20:177 | takes her to medical |  |
+| 100-66.1.23.600.053 | 23:169 | estimated it |  |
+| 100-66.1.24.600.054 | 24:53 | catches himself on Ruth's name |  |
+| 100-66.1.24.600.055 | 24:61 | tells her |  |
+| 100-66.1.24.600.056 | 24:65 | silent |  |
+| 100-66.1.24.600.057 | 24:69 |  |  |
+| 100-66.1.24.600.058 | 24:73 |  |  |
+| 100-66.1.24.600.059 | 24:85 |  |  |
+| 100-66.1.24.600.060 | 24:89 | blocks the door |  |
+| 100-66.1.24.600.061 | 24:91 | warns |  |
+| 100-66.1.24.600.062 | 24:103 |  |  |
+| 100-66.1.24.600.063 | 24:123 | taps a count |  |
+| 100-66.1.24.600.064 | 24:133 |  |  |
+| 100-66.1.24.600.065 | 24:139 | tells her to slow down |  |
 
 ## 610 Used
 
@@ -371,6 +408,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-66.1.19.610.019 | 19:97 |  | The squad's ham radios |
 | 100-66.1.19.610.020 | 19:201 | will give the tour |  |
 | 100-66.1.20.610.021 | 20:129 |  | The FAERIS unit in the test chamber |
+| 100-66.1.24.610.022 | 24:119 | writes to her | Ryu's tablet |
 
 ## 620 Knows
 
@@ -389,6 +427,10 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-66.1.20.620.011 | 20:31 |  |  |
 | 100-66.1.20.620.012 | 20:69 |  |  |
 | 100-66.1.20.620.013 | 20:133 |  |  |
+| 100-66.1.24.620.014 | 24:77 |  |  |
+| 100-66.1.24.620.015 | 24:127 |  |  |
+| 100-66.1.24.620.016 | 24:137 |  |  |
+| 100-66.1.24.620.017 | 24:145 |  |  |
 
 ## 630 Setup
 

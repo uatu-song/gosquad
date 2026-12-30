@@ -1,0 +1,142 @@
+@1-287 tess;25-117 ben,firas,victor,leah;123-285 ben,victor,leah;149-169 firas;155-155 clipboard;163-163 cooks,souschef;189-287 kain;207-207 caterers;229-239 jericho;273-287 mansionguards
+say 113 ben,tess,victor,leah
+say 117 leah
+1 emp use; squad,avoid theme nobody talks about losing the powers
+3 upstairsroom,energycans,mattress use; tess,tessphone,tesstripod use records herself; tess feel terrified, joking; clock when since the docks; tess,filming able
+5 clock when one day since the docks; rutherisback setup Gale has disappeared; docktank use; ruth act missing; tess feel lonely
+7 tess,teleport able slow, hurts; ben act guesses somebody had the switch; tess body dizzy, stomach late; ahdiahelped setup "really expensive invisible support"; tess,teleport limit slower since the docks
+9 tess,worthy theme "maybe never had them"; ahdiahelped setup; tess feel
+11 tess,filming able reads her team; victor feel angry; leah feel quiet; ben,avoid theme over-planning so he won't feel; victor,ben,leah fact powers gone; tess fact watching people predates the mask
+13 tess,ruth bond afraid for her; ruth act no contact since the docks; tess,avoid theme "Can't think about that."
+15 jericho_rescue setup Firas's plan; firas body bleeding through his bandages; heartuse use; heart use "The Tamois Heart"; jericho fact the artifact expert; tess know thinks the Heart made the docks Tank; firasrecovery use not healed; squad fact four people, three without powers; firas,avoid theme won't admit he isn't healed
+17 tess,whitford bond "tell my dad I tried"; photothread setup; tess feel laugh fails; tess,worthy theme
+19 tessphoto fact both parents and a cake, behind her school photo; tess,whitford bond never says his name; tess feel wipes her face; tessmom use; photothread setup; clock when years ago; tess act
+23 tess,filming able documentary mode; tess,tessphone use
+25 firas body pretending not to need the chair; victor,gearbag use; plyobox use; leah feel terror with nowhere to go; clock when since breakfast; tess,filming able; leah look arms crossed; planlaptop use
+27 ben,planlaptop use; ben,tactics able; mansion fact three entry points; clock when gala tomorrow night; donors use; jericho_rescue setup
+29 firas body pain across the ribs; firas,tactics able; firas act looks at Leah for the bait; tess,firas bond watches
+31 leah feel refuses
+33 ben act tries
+35 leah feel refuses
+37 victor act won't look at her; tess act films it
+39 leah feel disgusted; leah act
+41 firas act
+43 leah act names what they want
+45 firas feel owns the ask; jericho_rescue setup; firas,leah bond honest with her; ruth use
+47 leah act agrees on her terms; reddress use; leah fact will break his hand
+49 firas,leah bond "Deal"
+53 leah,reddress use picks red
+55 leah feel appalled
+57 reddress look floor-length, a tactical slit; leah look walks like a fighter; leah,reddress wear; tess,tessphone use
+59 leah feel wry
+61 tess,leah bond
+63 leah feel bait
+65 tess,leah bond jokes
+67 leah,secretid use don't show her face
+69 tess act promises to blur it
+71 leah feel hates the plan; leah,reddress wear
+73 tess,leah bond "That's not nothing."; leah,worthy theme; tess act lowers the phone
+75 leah feel would rather fight
+77 tess act
+79 victor feel stunned; victor,zipties use; victor,leah bond
+81 leah act cuts him off
+83 victor act
+85 leah act
+87 victor,leah bond
+89 leah feel wry
+91 victor feel honest
+93 ben act stops at the sight; ben feel startled
+95 victor act
+97 leah act calls it out; leah look weight on one hip, eyebrow
+99 firas,leah bond "You're being weaponized."; firas body one shoulder on the frame
+101 leah feel hates that it helps
+103 firas,tactics able lists what they have; tess,teleport use; victor,leah,ben fact roles; firas act
+105 leah feel dark joke
+107 ben act
+109 victor,leah bond takes a shoe for it
+111 firas,motto use; firas body stands unsupported; clock when four years of the call; firas act
+113 squad,motto use
+115 leah,motto use says both halves to herself; leah act
+117 motto use; leah feel steels herself
+119 tess,filming able
+123 parkstruct use; laptops3,aproncams,housecams,clutchcam use; clock when after nine, gala night; ben fact a favor got the house system
+125 bodega,batman,bat1 use; tess fact reads comments like vitamins; bodcomm1,bodcomm2,bodcomm3 act praise the squad; squad,hope theme; ccpd,instfail theme; clock when twenty minutes to showtime
+127 compiler act 47 interventions; squad fact 47 confirmed interventions in a month; clock when this month
+129 rodriguez,leah bond gives her coffee; nightcomm act; bodega use; squad,hope theme; leah,nofix use wouldn't take payment
+131 tess,secrets theme she'd have to write that post; squad,hope theme loved for a power they lost; unpowered use
+133 westside act wishes them safe; squad,watched theme; squad,hope theme; academy use
+135 tess,leah bond saves it for her; hiredcar use; clutchcam use
+137 tess act cues her
+139 leah feel bait
+141 tess,leah bond
+143 leah feel unamused
+147 ben,tactics able; clement fact wealthy French donor; leah,clement act cover; kainpac use donation; firas act paid from his sister's estate; ahdiadead use; clock when that morning; jericho_rescue setup
+149 firas act guesses the basement; mvault use
+151 tess act asks what if he isn't
+153 firas act fall back on the intel; drives use
+155 victor,ben,disguise able catering staff; clipboard act never looks up; aprons use; aproncams use; mansion use
+157 ben feel superstitious
+159 thermgog,smoke3,drives,zipties use hidden in the trays; champbucket,breadbasket use; ben,tactics able; tess act filmed it
+161 victor,ben,disguise able done before; victor look cracks his knuckles
+163 mkitchen use; souschef act screams at a salamander; winecellar use; mvault look a door like the front of a bank; ben act
+165 firas,cloner,gadgets able; clock when the night before; firas act
+167 victor feel doubtful
+169 cloner fact ninety percent chance
+171 cloner use green light, no door; victor feel frustrated; mvault use
+173 ben act checks for biometrics
+175 victor,thermgog use a warm pulsing shape; mvault look a long cold room; heart setup warmth on a slow pulse
+177 ben act improvise
+179 victor feel misses his strength; victor,grip limit gone; unpowered use
+181 mvault fact holds a collection, not a lab; ben act reads the door by hand; artifacts23 use on shelves
+183 mansion fact no cell, no Jericho in the basement; clock when eleven minutes; winecellar use; victor act
+185 ben act heads upstairs
+189 kain,clement act greets Leah early; kain look shirtsleeves; kain,leah bond keeps her hand too long; clutchcam use
+191 leah,disguise able
+193 kain feel interested
+195 leah feel disgusted
+197 leah act asked how; clock when the night before
+199 kain fact collects ancient artifacts; firas know
+201 leah fact knows nothing about art
+203 tess act tries to help
+205 leah feel jokes
+207 westlawn use set for a hundred and forty; statue look nine feet of bronze; caterers use; leah,disguise able accent; kain,impunity use
+209 kain fact has a place near Marseille; marseille use; kain feel vain
+211 ben act warns he's testing her; linencloset use; clement fact cover story knows Marseille; kain setup may have read up on her
+213 leah,disguise able; paris use
+215 kain act touches her back; leah feel tightens; kain act invites her to his office
+217 tess feel surprised
+219 leah act
+221 tess act relays; moffice use
+223 moffice look whole west end, one window; painting look a monument under a torn bright sky; painting setup; leah,disguise able
+225 kain feel proud
+227 ben act coming up
+229 jericho,cardigan wear older, thin; workstation use; jericho look older, thin; kain act dismisses him
+231 jericho act protests
+233 kain feel cold
+235 jericho know the Heart is still unstable; heart fact temporal stability fluctuating
+237 kain,kaingod setup "making me a god"; kain act
+239 jericho body knocked out; ben act takes him down; tess feel relieved; clock when nine seconds
+241 kain act shows the case; plinth use
+243 heart look red, gold, red, slower than a heartbeat; leah act draws him on; plinth use
+245 heart fact worshipped by the Amazigh, but technology; kain,kaingod setup mass-produced power; kain,powerover theme; kain,rings use; jericho fact learning to copy it
+247 tess know he wants to be the supplier; kaingod setup; clock when eleven minutes
+249 leah act strikes
+251 kain feel surprised
+253 leah,fighting able pins him; leah,nokill theme breaks nothing; kain body wrist behind his shoulder blade; clutchcam use
+255 ben,drives,jerichofiles use; workstation use; ben act; jericho_rescue use; aprons use
+257 victor feel senses the Heart; heart setup
+259 ben act warns him off
+261 kain act demands who
+263 victor,zipties use; kain body bound; victor act
+265 kain act threatens
+267 leah know what he is; triomf fact Kain is its executive; leah,impunity theme
+269 victor act
+271 payroll pay proof the police chief is on Kain's payroll; ben know; whitford,impunity theme; jerichofiles use; drives use
+273 mansionguards act mobilize; housecams use twelve cameras; statue use; tess know
+275 victor act
+277 tess act warns
+279 plate use Kain's heel on it; kain act called security; plinth use
+281 leah know
+283 victor act
+285 tess feel disbelief
+287 mansionguards,mansionguns act twelve or more; unpowered use nobody in the room had powers; tess feel helpless; balcguard act at the window; laptops3 use

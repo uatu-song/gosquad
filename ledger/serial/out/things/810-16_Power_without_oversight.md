@@ -4,7 +4,7 @@ Themes. Older codex code: THM-POWER-WITHOUT-OVERSIGHT.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 4 |
+| 800 Theme | 5 |
 
 ## 800 Theme
 
@@ -14,3 +14,4 @@ Themes. Older codex code: THM-POWER-WITHOUT-OVERSIGHT.
 | 810-16.1.17.800.002 | 17:59 |  | CADENS |
 | 810-16.1.17.800.003 | 17:231 |  | Harding Kain |
 | 810-16.1.19.800.004 | 19:163 |  | Director Harriet Bourn |
+| 810-16.1.21.800.005 | 21:245 |  | Harding Kain |

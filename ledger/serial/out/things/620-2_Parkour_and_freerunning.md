@@ -4,14 +4,14 @@ Abilities: trained skills.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 11 |
-| 300 Uses ability | 27 |
+| 110 Named | 12 |
+| 300 Uses ability | 31 |
 | 310 Ability limit | 1 |
 | 610 Used | 2 |
 
 ## 110 Named
 
-1:26, 1:27, 3:9, 3:43, 4:48, 4:57, 5:75, 7:63, 10:37, 15:15, 17:71
+1:26, 1:27, 3:9, 3:43, 4:48, 4:57, 5:75, 7:63, 10:37, 15:15, 17:71, 22:115
 
 ## 300 Uses ability
 
@@ -44,6 +44,10 @@ Abilities: trained skills.
 | 620-2.1.11.300.025 | 11:10 | rolls down the hill | Leah Turner |
 | 620-2.1.11.300.026 | 11:20 | kicks it back | Leah Turner |
 | 620-2.1.11.300.027 | 11:22 | kip-up | Leah Turner |
+| 620-2.1.22.300.028 | 22:27 |  | Leah Turner |
+| 620-2.1.22.300.029 | 22:39 | runs the paneling | Ben Bukowski |
+| 620-2.1.22.300.030 | 22:47 | off the bookcase | Leah Turner |
+| 620-2.1.22.300.031 | 22:115 |  | Tess Whitford |
 
 ## 310 Ability limit
 

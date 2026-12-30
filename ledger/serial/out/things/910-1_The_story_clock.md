@@ -4,7 +4,7 @@ Time: the story clock.
 
 | Concept | Book 1 count |
 |---|---|
-| 700 Time | 194 |
+| 700 Time | 246 |
 
 ## 700 Time
 
@@ -204,3 +204,55 @@ Time: the story clock.
 | 910-1.1.20.700.192 | 20:275 | a few hours, then every three weeks |  |
 | 910-1.1.20.700.193 | 20:285 | an hour |  |
 | 910-1.1.20.700.194 | 20:295 | a few hours to know |  |
+| 910-1.1.21.700.195 | 21:3 | since the docks |  |
+| 910-1.1.21.700.196 | 21:5 | one day since the docks |  |
+| 910-1.1.21.700.197 | 21:19 | years ago |  |
+| 910-1.1.21.700.198 | 21:25 | since breakfast |  |
+| 910-1.1.21.700.199 | 21:27 | gala tomorrow night |  |
+| 910-1.1.21.700.200 | 21:111 | four years of the call |  |
+| 910-1.1.21.700.201 | 21:123 | after nine, gala night |  |
+| 910-1.1.21.700.202 | 21:125 | twenty minutes to showtime |  |
+| 910-1.1.21.700.203 | 21:127 | this month |  |
+| 910-1.1.21.700.204 | 21:147 | that morning |  |
+| 910-1.1.21.700.205 | 21:165 | the night before |  |
+| 910-1.1.21.700.206 | 21:183 | eleven minutes |  |
+| 910-1.1.21.700.207 | 21:197 | the night before |  |
+| 910-1.1.21.700.208 | 21:239 | nine seconds |  |
+| 910-1.1.21.700.209 | 21:247 | eleven minutes |  |
+| 910-1.1.22.700.210 | 22:13 | thirty seconds on the bar |  |
+| 910-1.1.22.700.211 | 22:25 | four years |  |
+| 910-1.1.22.700.212 | 22:37 | a minute |  |
+| 910-1.1.22.700.213 | 22:61 | eleven seconds on the bar |  |
+| 910-1.1.22.700.214 | 22:65 | ten seconds |  |
+| 910-1.1.22.700.215 | 22:69 | four years |  |
+| 910-1.1.22.700.216 | 22:81 | one second of dark |  |
+| 910-1.1.22.700.217 | 22:89 | one second |  |
+| 910-1.1.22.700.218 | 22:121 | the first cold snap of the year |  |
+| 910-1.1.22.700.219 | 22:147 | never in four years |  |
+| 910-1.1.22.700.220 | 22:153 | last month |  |
+| 910-1.1.22.700.221 | 22:185 | four years, picked at nineteen |  |
+| 910-1.1.23.700.222 | 23:1 | four years on her callouts |  |
+| 910-1.1.23.700.223 | 23:13 | a second and a half |  |
+| 910-1.1.23.700.224 | 23:41 | the next few hours |  |
+| 910-1.1.23.700.225 | 23:65 | six weeks; four minutes at eleven thousand feet |  |
+| 910-1.1.23.700.226 | 23:69 | past thirty hours awake |  |
+| 910-1.1.23.700.227 | 23:91 | hours, twelve at most |  |
+| 910-1.1.23.700.228 | 23:139 | four years |  |
+| 910-1.1.23.700.229 | 23:147 | weeks, maybe less |  |
+| 910-1.1.23.700.230 | 23:161 | a late hour |  |
+| 910-1.1.23.700.231 | 23:167 | hours old |  |
+| 910-1.1.23.700.232 | 23:169 | days, a week if lucky, if she fights |  |
+| 910-1.1.23.700.233 | 23:175 | ten minutes |  |
+| 910-1.1.23.700.234 | 23:211 | seven minutes to muster, eleven to the site |  |
+| 910-1.1.23.700.235 | 23:237 | thirty-one crises on the wall |  |
+| 910-1.1.24.700.236 | 24:19 | Ahdia at eight |  |
+| 910-1.1.24.700.237 | 24:49 | twenty-six hours |  |
+| 910-1.1.24.700.238 | 24:69 | growing for the past hour |  |
+| 910-1.1.24.700.239 | 24:73 | about thirty minutes ago |  |
+| 910-1.1.24.700.240 | 24:97 | six months |  |
+| 910-1.1.24.700.241 | 24:103 | unconscious twenty-six hours |  |
+| 910-1.1.24.700.242 | 24:141 | fifteen seconds passed |  |
+| 910-1.1.25.700.243 | 25:37 | figured it out about fifteen minutes ago |  |
+| 910-1.1.25.700.244 | 25:53 | she says two or three weeks |  |
+| 910-1.1.25.700.245 | 25:55 | really one day, the docks last night |  |
+| 910-1.1.25.700.246 | 25:81 | four years |  |

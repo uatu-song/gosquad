@@ -5,7 +5,7 @@ Themes. Older codex code: THM-REFUSING-TO-KILL.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 1 |
-| 800 Theme | 8 |
+| 800 Theme | 11 |
 
 ## 610 Used
 
@@ -25,3 +25,6 @@ Themes. Older codex code: THM-REFUSING-TO-KILL.
 | 810-12.1.14b.800.006 | 14b:119 | no one died, police included | Ahdia Bacchus |
 | 810-12.1.16.800.007 | 16:67 |  | Victor Hernandez |
 | 810-12.1.16.800.008 | 16:141 | nobody died | The Go Squad |
+| 810-12.1.21.800.009 | 21:253 | breaks nothing | Leah Turner |
+| 810-12.1.22.800.010 | 22:49 |  | Victor Hernandez |
+| 810-12.1.22.800.011 | 22:51 | every gun thrown out the window | The Go Squad |

@@ -6,7 +6,7 @@ Places: CADENS sites. Older codex code: LOC-CADENS-HQ.
 |---|---|
 | 200 Fact | 2 |
 | 210 Looks | 5 |
-| 610 Used | 2 |
+| 610 Used | 3 |
 
 ## 200 Fact
 
@@ -31,3 +31,4 @@ Places: CADENS sites. Older codex code: LOC-CADENS-HQ.
 |---|---|---|---|
 | 440-2.1.14a.610.001 | 14a:5 |  |  |
 | 440-2.1.15.610.002 | 15:303 |  |  |
+| 440-2.1.25.610.003 | 25:37 |  |  |

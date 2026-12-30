@@ -4,13 +4,13 @@ Props: personal and household.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 1 |
+| 110 Named | 2 |
 | 200 Fact | 1 |
 | 610 Used | 2 |
 
 ## 110 Named
 
-14a:111
+14a:111, 24:141
 
 ## 200 Fact
 

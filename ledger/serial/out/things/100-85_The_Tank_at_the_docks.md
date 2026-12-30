@@ -12,6 +12,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 300 Uses ability | 4 |
 | 400 Speaks | 8 |
 | 600 Acts | 13 |
+| 610 Used | 1 |
 | 620 Knows | 2 |
 
 ## 100 On the page
@@ -91,6 +92,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-85.1.19.600.011 | 19:1 | throws the punch |  |
 | 100-85.1.19.600.012 | 19:29 | fist moves an inch |  |
 | 100-85.1.19.600.013 | 19:49 |  |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-85.1.21.610.001 | 21:5 |  |  |
 
 ## 620 Knows
 

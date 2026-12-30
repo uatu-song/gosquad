@@ -470,3 +470,149 @@ liaison|710|Ruth becomes CADENS liaison||
 donttell|720|Firas doesn't know Ahdia is alive||
 teachworth|710|Ruth will teach Ahdia her worth||
 ruthreadies|720|Ruth learns the truth about the powers||
+clement|100|Sophie Clement (Leah's cover)||Sophie Clement/Clement
+rodriguez|100|Mr. Rodriguez||Mr. Rodriguez
+batman|100|The man with the bat at the bodega||
+nightcomm|100|@CaledoniaNights||@CaledoniaNights
+westside|100|@WestSideWatch||@WestSideWatch
+bodcomm1|100|Commenter: "real police"||
+bodcomm2|100|Commenter: "saved my cousin"||
+bodcomm3|100|Commenter: "funding these people"||
+compiler|100|Maker of the "47 Confirmed Interventions" compilation||
+tessmom|100|Tess's mother||
+clipboard|100|The man with the clipboard at the service door||
+cooks|190|The four cooks||
+souschef|100|The sous chef||
+caterers|190|Caterers at the mansion||
+mansionguards|190|Kain's mansion guards||
+orderguard|100|The guard who orders "Open fire!"||
+doorguard|100|The guard hit by Leah's heel||
+farguard|100|The guard at the far end (heel to the sternum)||
+balcguard|100|The guard at the balcony window||
+drapeguard|100|The guard under the drape||
+armguard|100|The guard Victor lays out with an armrest||
+throwguard|100|The guard Ben throws to Victor||
+headguard|100|The guard who headbutts Victor||
+hostage|100|Leah's hostage||
+knifeguard|100|The guard with the knife on Ben||
+tieguard|100|The guard who cuts Kain's ties||
+doorway1|100|First man under the doorway||
+doorway2|100|Second man under the doorway||
+handsguard|100|The guard who orders "Hands up!"||
+robewoman|100|The woman in the bathrobe||
+robedaughter|100|Her daughter||
+robenephew|100|Her nephew||
+donors|190|Donors and politicians at the gala||
+bodega|410|Rodriguez's Bodega, Morrison Street|LOC-RODRIGUEZ-BODEGA|Rodriguez's Bodega/bodega
+rowalley|410|The row house alley||
+loadingdock|410|The loading dock where Tess leaves Jericho||
+mansion|450|Kain's mansion|LOC-KAIN-MANSION|mansion
+mkitchen|450|The mansion kitchen||
+mvault|450|The mansion basement vault||
+winecellar|450|The wine cellar||wine cellar
+westlawn|450|The west lawn||west lawn
+linencloset|450|The linen closet||linen closet
+moffice|450|The mansion office||
+fountain|450|The fountain||fountain
+elecroom|450|The electrical room||electrical room
+upstairsroom|430|The room over the Academy office||
+marseille|460|Marseille||Marseille
+paris|460|Paris||Paris
+kainpac|530|Kain's PAC||PAC
+tesstripod|250|Tess's phone tripod||tripod
+aproncams|250|Apron cams||apron cam
+clutchcam|250|Pinhole camera in Leah's clutch||
+housecams|250|The mansion house camera system||house system
+laptops3|250|The three laptops on the milk crate||
+cloner|250|RFID cloner||cloner/RFID cloner
+thermgog|220|Thermal goggles||Thermal goggles/thermal goggles
+transport|240|CADENS transport||
+hiredcar|240|The hired car||
+planlaptop|330|The planning laptop||
+drives|330|Data drives||Data drives/Data drive
+jerichofiles|330|Jericho's research files||
+tessphoto|330|The photo in Whitford's frame||
+robephone|330|The bathrobe woman's phone||
+mansionguns|311|The mansion guards' weapons||
+knife2|312|The mansion guard's knife||
+smoke3|314|Champagne-bucket smoke grenades||
+armrests|313|The chair armrests||armrest/armrests
+bat1|313|The bat at the bodega||
+reddress|340|Leah's red dress||red dress
+leahheels|340|Leah's heels||
+aprons|340|Catering aprons||rented aprons
+cardigan|340|Jericho's cardigan||cardigan
+ruthtac|220|Ruth's CADENS tactical gear||
+energycans|350|Tess's energy-drink cans||
+mattress|350|The mattress and duffel upstairs||
+gearbag|350|The gear bag||gear bag
+statue|350|The bronze Kain statue||
+painting|350|The painting of the torn sky||
+plinth|350|The plinth and case||plinth
+workstation|350|Jericho's workstation||workstation
+kainchair|350|Kain's office chair||
+desk|350|The oak desk||
+drape|350|The drape||
+chandelier|350|The chandelier||chandelier
+champbucket|350|The champagne bucket||champagne bucket/champagne ice bucket
+breadbasket|350|The bread basket and napkin dispenser||bread basket
+plate|360|The floor plate alarm||
+disguise|620|Undercover disguise||
+gadgets|620|Building gadgets||
+filming|620|Tess's filming and reading people||
+jericho_rescue|710|Rescue Dr. Jericho||
+payroll|720|Whitford is on Kain's payroll||
+photothread|710|The photo folded in Whitford's frame||
+kaingod|710|Kain wants to supply god-like power||
+kainheart|710|Kain takes the Heart||
+rutherisback|710|Ruth returns with CADENS||
+gloomname|710|Tess wants a new name||
+unpowered|710|The squad fights without powers||
+hazard|100|HAZARD, the voice on comms||HAZARD
+tech1|100|The technician who reports to Bourn||
+tech2|100|The technician who warns about the suits||
+main3|190|The three people lost on Main Street||
+cockpit|190|Transport cockpit crew||
+gallery|190|CADENS gallery console staff||
+edgar|100|Edgar, enhanced officer||Edgar
+ogden|100|Ogden, enhanced officer||Ogden
+philips|100|Philips, enhanced officer||Philips
+orlansky|100|Orlansky, enhanced officer||Orlansky
+teen1|100|First teenager in Kain's hand||
+teen2|100|Second teenager in Kain's hand||
+mainpublic|190|Civilians on Main Street||
+dreamman|100|The man with the coffee in the dream||
+dreamgirl|100|Eight-year-old Ahdia in the dream||
+pigeon|195|The pigeon in the dream||pigeon
+hallthing|195|The old, curious thing in the hallway||
+coldvoice|195|The cold voice that says "Wake up"||
+fourtanks|190|The four enhanced officers||
+hall|470|The hallway of doors||
+dreamstreet|470|The rewinding street||
+mainstreet|410|Main Street|LOC-MAIN-STREET|Main Street
+bank|410|The bank||
+landingpad|440|The landing pad||
+briefing|440|The briefing room||briefing room
+bus|240|The overturned bus||
+sedan|240|The sedan Kain throws||
+metaboard|250|The meta-human tracking board||meta-human tracking board
+personnelwall|330|The CADENS personnel files||
+jerichofile|330|Jericho's file||
+cases4|220|CADENS armor cases for the squad||
+newstaff|313|Victor's collapsible staff||
+grapple|340|The grapple spool||grapple spool
+smokebelt|314|Tess's CADENS belt of smoke and flash||
+derbyboots|340|Leah's boots with derby laces||
+autoinj|230|The eight autoinjectors||autoinjectors/autoinjector
+gown|340|The hospital gown||hospital gown
+dreamhoodie|340|Ahdia's hoodie||
+montanalog|460|The Montana campground||
+pushpower|610|Pushing time forward (speeding up)||
+kainsize|610|Kain's growth and strength||
+interrogate|620|Interrogation and negotiation||
+kainclock|710|Kain will complete or die||
+liebroken|710|The team finds out Ruth lied||
+hiddendose|710|Ahdia keeps the eighth dose||
+reddoor|710|The red door: pushing instead of pulling||
+warrant|710|CADENS will not go without clearance||
+whosgiving|720|Ahdia is the source of the powers (team doesn't know)||

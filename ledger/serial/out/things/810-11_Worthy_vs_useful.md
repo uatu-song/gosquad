@@ -4,8 +4,8 @@ Themes. Older codex code: THM-WORTHY-VS-USEFUL.
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 2 |
-| 800 Theme | 47 |
+| 610 Used | 4 |
+| 800 Theme | 53 |
 
 ## 610 Used
 
@@ -13,6 +13,8 @@ Themes. Older codex code: THM-WORTHY-VS-USEFUL.
 |---|---|---|---|
 | 810-11.1.15.610.001 | 15:21 |  |  |
 | 810-11.1.16.610.002 | 16:117 |  | Ahdia Bacchus |
+| 810-11.1.22.610.003 | 22:55 |  | Firas Bacchus |
+| 810-11.1.24.610.004 | 24:171 |  | Ahdia Bacchus |
 
 ## 800 Theme
 
@@ -65,3 +67,9 @@ Themes. Older codex code: THM-WORTHY-VS-USEFUL.
 | 810-11.1.20.800.045 | 20:265 | "Because you're worth saving." | Ruth Carter |
 | 810-11.1.20.800.046 | 20:269 |  | Ahdia Bacchus |
 | 810-11.1.20.800.047 | 20:271 |  | Ruth Carter |
+| 810-11.1.21.800.048 | 21:9 | "maybe never had them" | Tess Whitford |
+| 810-11.1.21.800.049 | 21:17 |  | Tess Whitford |
+| 810-11.1.21.800.050 | 21:73 |  | Leah Turner |
+| 810-11.1.23.800.051 | 23:25 | thought it was worth her life | Ahdia Bacchus |
+| 810-11.1.25.800.052 | 25:65 |  | Ahdia Bacchus |
+| 810-11.1.25.800.053 | 25:69 | "Like I didn't deserve it." | Ahdia Bacchus |

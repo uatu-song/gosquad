@@ -10,12 +10,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 210 Looks | 2 |
 | 240 Mind | 8 |
 | 400 Speaks | 35 |
-| 500 Relationship | 7 |
+| 500 Relationship | 10 |
 | 600 Acts | 21 |
 | 610 Used | 4 |
 | 620 Knows | 6 |
 | 630 Setup | 1 |
-| 800 Theme | 3 |
+| 800 Theme | 4 |
 
 ## 100 On the page
 
@@ -110,6 +110,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-32.1.17.500.005 | 17:49 | golf every third Thursday | The Secretary of Defense |
 | 100-32.1.17.500.006 | 17:69 | "Your ego is showing" | Harding Kain |
 | 100-32.1.17.500.007 | 17:73 |  | Harding Kain |
+| 100-32.1.21.500.008 | 21:17 | "tell my dad I tried" | Tess Whitford |
+| 100-32.1.21.500.009 | 21:19 | never says his name | Tess Whitford |
+| 100-32.1.22.500.010 | 22:35 | compares him to her father | Tess Whitford |
 
 ## 600 Acts
 
@@ -170,3 +173,4 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-32.1.09.800.001 | 9:15 |  | Impunity of the powerful |
 | 100-32.1.15.800.002 | 15:5 | beating people for existing while Black | Caledonia Police (CCPD), Institutions fail the people they serve |
 | 100-32.1.17.800.003 | 17:71 | institutional credibility | Caledonia Police (CCPD), Institutions fail the people they serve |
+| 100-32.1.21.800.004 | 21:271 |  | Impunity of the powerful |

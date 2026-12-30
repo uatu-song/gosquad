@@ -4,22 +4,22 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 21 |
-| 110 Named | 305 |
-| 200 Fact | 38 |
-| 210 Looks | 7 |
-| 220 Wears | 4 |
-| 230 Body | 28 |
-| 240 Mind | 86 |
-| 300 Uses ability | 53 |
-| 400 Speaks | 240 |
-| 500 Relationship | 89 |
-| 600 Acts | 134 |
-| 610 Used | 50 |
-| 620 Knows | 43 |
-| 630 Setup | 4 |
+| 100 On the page | 25 |
+| 110 Named | 351 |
+| 200 Fact | 40 |
+| 210 Looks | 8 |
+| 220 Wears | 6 |
+| 230 Body | 33 |
+| 240 Mind | 94 |
+| 300 Uses ability | 60 |
+| 400 Speaks | 287 |
+| 500 Relationship | 113 |
+| 600 Acts | 171 |
+| 610 Used | 55 |
+| 620 Knows | 51 |
+| 630 Setup | 5 |
 | 640 Payoff | 2 |
-| 800 Theme | 47 |
+| 800 Theme | 60 |
 
 ## 100 On the page
 
@@ -46,10 +46,14 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.19.100.019 | 19:1 | lines 1 to 203 |  |
 | 100-2.1.20.100.020 | 20:1 | lines 1 to 177 |  |
 | 100-2.1.20.100.021 | 20:187 | lines 187 to 295 |  |
+| 100-2.1.22.100.022 | 22:183 | lines 183 to 193 |  |
+| 100-2.1.23.100.023 | 23:1 | lines 1 to 237 |  |
+| 100-2.1.24.100.024 | 24:161 | lines 161 to 171 |  |
+| 100-2.1.25.100.025 | 25:1 | lines 1 to 97 |  |
 
 ## 110 Named
 
-1:72, 1:73, 1:78, 3:7, 3:10, 3:11, 3:13, 3:15, 3:17, 3:19, 3:20, 3:22, 3:23, 3:35, 3:36, 3:37, 3:39, 3:45, 3:46, 3:49, 3:51, 3:53, 3:55, 3:56, 3:58, 3:60, 3:62, 3:64, 3:68, 3:69, 3:71, 3:73, 3:76, 3:81, 3:82, 3:83, 3:84, 3:86, 4:7, 4:13, 4:14, 4:16, 4:20, 4:23, 4:25, 4:32, 4:34, 4:40, 4:42, 4:44, 4:46, 4:47, 4:61, 5:5, 5:6, 5:15, 5:16, 5:18, 5:21, 5:23, 5:25, 5:26, 5:31, 5:32, 5:33, 5:37, 5:38, 5:40, 5:46, 5:48, 5:49, 5:51, 5:53, 5:56, 5:58, 5:60, 5:61, 5:69, 5:70, 5:78, 6:7, 6:10, 6:11, 6:12, 6:14, 6:16, 6:17, 6:18, 6:20, 6:21, 6:22, 6:23, 6:25, 6:27, 6:29, 6:30, 6:31, 6:32, 6:33, 6:34, 6:36, 6:39, 6:40, 7:5, 7:8, 7:12, 7:14, 7:18, 7:20, 7:22, 7:23, 7:24, 7:25, 7:26, 7:27, 7:29, 7:30, 7:39, 7:44, 7:46, 7:47, 7:51, 7:52, 7:57, 7:58, 7:59, 7:60, 7:62, 7:67, 7:70, 8:5, 8:8, 8:12, 8:20, 8:21, 8:22, 8:25, 8:26, 8:27, 8:30, 8:31, 8:32, 8:34, 8:35, 8:37, 8:38, 8:39, 9:17, 9:18, 9:21, 9:22, 9:24, 9:25, 9:27, 9:30, 9:31, 9:32, 9:34, 9:36, 9:38, 9:40, 9:43, 9:45, 9:47, 9:50, 9:51, 9:53, 9:54, 9:55, 9:57, 9:58, 9:59, 9:62, 9:64, 9:67, 9:69, 10:9, 10:17, 10:22, 10:27, 10:28, 10:34, 10:35, 10:36, 10:38, 10:40, 10:41, 10:47, 10:49, 10:53, 10:60, 12:5, 12:9, 12:15, 12:53, 12:57, 12:77, 12:95, 12:111, 12:117, 12:119, 12:133, 12:157, 12:159, 12:161, 12:165, 12:167, 12:185, 13:85, 13:87, 14b:59, 14b:81, 14b:93, 14b:111, 16:9, 16:73, 16:127, 16:131, 16:139, 17:89, 18:1, 18:5, 18:15, 18:33, 18:37, 18:41, 18:45, 18:57, 18:69, 18:83, 18:87, 18:95, 18:99, 18:107, 18:115, 18:131, 18:137, 18:149, 18:155, 19:1, 19:9, 19:13, 19:17, 19:21, 19:25, 19:33, 19:39, 19:45, 19:49, 19:53, 19:59, 19:61, 19:69, 19:75, 19:79, 19:87, 19:97, 19:103, 19:115, 19:119, 19:121, 19:127, 19:129, 19:141, 19:161, 19:165, 19:175, 19:199, 20:1, 20:15, 20:19, 20:25, 20:27, 20:35, 20:39, 20:51, 20:67, 20:79, 20:81, 20:91, 20:103, 20:111, 20:119, 20:127, 20:131, 20:143, 20:147, 20:167, 20:185, 20:187, 20:189, 20:197, 20:201, 20:211, 20:225, 20:233, 20:243, 20:253, 20:261, 20:271, 20:275, 20:285, 20:289, 20:291, 20:295
+1:72, 1:73, 1:78, 3:7, 3:10, 3:11, 3:13, 3:15, 3:17, 3:19, 3:20, 3:22, 3:23, 3:35, 3:36, 3:37, 3:39, 3:45, 3:46, 3:49, 3:51, 3:53, 3:55, 3:56, 3:58, 3:60, 3:62, 3:64, 3:68, 3:69, 3:71, 3:73, 3:76, 3:81, 3:82, 3:83, 3:84, 3:86, 4:7, 4:13, 4:14, 4:16, 4:20, 4:23, 4:25, 4:32, 4:34, 4:40, 4:42, 4:44, 4:46, 4:47, 4:61, 5:5, 5:6, 5:15, 5:16, 5:18, 5:21, 5:23, 5:25, 5:26, 5:31, 5:32, 5:33, 5:37, 5:38, 5:40, 5:46, 5:48, 5:49, 5:51, 5:53, 5:56, 5:58, 5:60, 5:61, 5:69, 5:70, 5:78, 6:7, 6:10, 6:11, 6:12, 6:14, 6:16, 6:17, 6:18, 6:20, 6:21, 6:22, 6:23, 6:25, 6:27, 6:29, 6:30, 6:31, 6:32, 6:33, 6:34, 6:36, 6:39, 6:40, 7:5, 7:8, 7:12, 7:14, 7:18, 7:20, 7:22, 7:23, 7:24, 7:25, 7:26, 7:27, 7:29, 7:30, 7:39, 7:44, 7:46, 7:47, 7:51, 7:52, 7:57, 7:58, 7:59, 7:60, 7:62, 7:67, 7:70, 8:5, 8:8, 8:12, 8:20, 8:21, 8:22, 8:25, 8:26, 8:27, 8:30, 8:31, 8:32, 8:34, 8:35, 8:37, 8:38, 8:39, 9:17, 9:18, 9:21, 9:22, 9:24, 9:25, 9:27, 9:30, 9:31, 9:32, 9:34, 9:36, 9:38, 9:40, 9:43, 9:45, 9:47, 9:50, 9:51, 9:53, 9:54, 9:55, 9:57, 9:58, 9:59, 9:62, 9:64, 9:67, 9:69, 10:9, 10:17, 10:22, 10:27, 10:28, 10:34, 10:35, 10:36, 10:38, 10:40, 10:41, 10:47, 10:49, 10:53, 10:60, 12:5, 12:9, 12:15, 12:53, 12:57, 12:77, 12:95, 12:111, 12:117, 12:119, 12:133, 12:157, 12:159, 12:161, 12:165, 12:167, 12:185, 13:85, 13:87, 14b:59, 14b:81, 14b:93, 14b:111, 16:9, 16:73, 16:127, 16:131, 16:139, 17:89, 18:1, 18:5, 18:15, 18:33, 18:37, 18:41, 18:45, 18:57, 18:69, 18:83, 18:87, 18:95, 18:99, 18:107, 18:115, 18:131, 18:137, 18:149, 18:155, 19:1, 19:9, 19:13, 19:17, 19:21, 19:25, 19:33, 19:39, 19:45, 19:49, 19:53, 19:59, 19:61, 19:69, 19:75, 19:79, 19:87, 19:97, 19:103, 19:115, 19:119, 19:121, 19:127, 19:129, 19:141, 19:161, 19:165, 19:175, 19:199, 20:1, 20:15, 20:19, 20:25, 20:27, 20:35, 20:39, 20:51, 20:67, 20:79, 20:81, 20:91, 20:103, 20:111, 20:119, 20:127, 20:131, 20:143, 20:147, 20:167, 20:185, 20:187, 20:189, 20:197, 20:201, 20:211, 20:225, 20:233, 20:243, 20:253, 20:261, 20:271, 20:275, 20:285, 20:289, 20:291, 20:295, 21:5, 21:13, 21:45, 22:33, 22:67, 22:69, 22:183, 22:187, 22:191, 23:61, 23:81, 23:89, 23:113, 23:127, 23:145, 23:151, 23:157, 23:167, 23:171, 23:175, 23:201, 23:211, 23:229, 23:233, 23:237, 24:53, 24:55, 24:59, 24:73, 24:103, 24:165, 24:169, 25:5, 25:9, 25:11, 25:19, 25:21, 25:25, 25:29, 25:49, 25:53, 25:73, 25:81, 25:85, 25:87, 25:91
 
 ## 200 Fact
 
@@ -93,6 +97,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.20.200.036 | 20:167 | stays past her shifts |  |
 | 100-2.1.20.200.037 | 20:243 | wanted her for research | Johns Hopkins |
 | 100-2.1.20.200.038 | 20:247 | found meaning in the ER |  |
+| 100-2.1.23.200.039 | 23:1 |  |  |
+| 100-2.1.24.200.040 | 24:103 | developed the treatment |  |
 
 ## 210 Looks
 
@@ -105,6 +111,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.12.210.005 | 12:9 | arms folded |  |
 | 100-2.1.12.210.006 | 12:133 | fixed mid-breath |  |
 | 100-2.1.17.210.007 | 17:125 |  |  |
+| 100-2.1.22.210.008 | 22:191 | full tactical gear |  |
 
 ## 220 Wears
 
@@ -114,6 +121,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.06.220.002 | 6:18 |  | Ruth's windbreaker |
 | 100-2.1.08.220.003 | 8:14 | not singed | Firas's black tactical body armor |
 | 100-2.1.18.220.004 | 18:1 |  | Firas's black tactical body armor |
+| 100-2.1.22.220.005 | 22:191 | matte black, armored | Ruth's CADENS tactical gear |
+| 100-2.1.23.220.006 | 23:61 |  | Ruth's CADENS tactical gear |
 
 ## 230 Body
 
@@ -147,6 +156,11 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.19.230.026 | 19:71 | hand stills on her wrist |  |
 | 100-2.1.19.230.027 | 19:119 | vomits twice |  |
 | 100-2.1.19.230.028 | 19:121 | steadies her hands |  |
+| 100-2.1.23.230.029 | 23:69 | awake past thirty hours |  |
+| 100-2.1.23.230.030 | 23:75 | knees ache |  |
+| 100-2.1.24.230.031 | 24:165 | bruise across her throat |  |
+| 100-2.1.24.230.032 | 24:171 | ruined throat |  |
+| 100-2.1.25.230.033 | 25:21 | bruised throat |  |
 
 ## 240 Mind
 
@@ -238,6 +252,14 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.20.240.084 | 20:207 | shocked |  |
 | 100-2.1.20.240.085 | 20:243 |  |  |
 | 100-2.1.20.240.086 | 20:279 | honest |  |
+| 100-2.1.23.240.087 | 23:69 | out of patience |  |
+| 100-2.1.23.240.088 | 23:75 | not proud, puts it away |  |
+| 100-2.1.23.240.089 | 23:117 | sick at the word |  |
+| 100-2.1.23.240.090 | 23:139 | guilty |  |
+| 100-2.1.25.240.091 | 25:49 | caught |  |
+| 100-2.1.25.240.092 | 25:55 | guilty |  |
+| 100-2.1.25.240.093 | 25:81 | the floor tilt |  |
+| 100-2.1.25.240.094 | 25:85 | loses her voice with them |  |
 
 ## 300 Uses ability
 
@@ -296,6 +318,13 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.20.300.051 | 20:79 |  | Medicine |
 | 100-2.1.20.300.052 | 20:107 | the art of dosing | Medicine |
 | 100-2.1.20.300.053 | 20:257 | "Same art." | Medicine |
+| 100-2.1.23.300.054 | 23:19 | reads his face | Medicine |
+| 100-2.1.23.300.055 | 23:61 |  | Interrogation and negotiation |
+| 100-2.1.23.300.056 | 23:65 |  | Interrogation and negotiation |
+| 100-2.1.23.300.057 | 23:69 |  | Interrogation and negotiation |
+| 100-2.1.23.300.058 | 23:73 | threatens him with Kain | Interrogation and negotiation |
+| 100-2.1.25.300.059 | 25:19 |  | Medicine |
+| 100-2.1.25.300.060 | 25:91 |  | Tactics and planning |
 
 ## 400 Speaks
 
@@ -541,6 +570,53 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.20.400.238 | 20:275 | Until it works or doesn't. |  |
 | 100-2.1.20.400.239 | 20:279 | Yeah. |  |
 | 100-2.1.20.400.240 | 20:285 | Get some rest. I'll be back to check on you in an hour. |  |
+| 100-2.1.22.400.241 | 22:183 | No better place than here, |  |
+| 100-2.1.22.400.242 | 22:189 | I saw what just happened. Get somewhere safe. I'm sending help. |  |
+| 100-2.1.22.400.243 | 22:193 | Need a ride? |  |
+| 100-2.1.23.400.244 | 23:1 | Sit, |  |
+| 100-2.1.23.400.245 | 23:5 | Long version or short version? |  |
+| 100-2.1.23.400.246 | 23:9 | You know how your powers stopped working after the docks? |  |
+| 100-2.1.23.400.247 | 23:13 | They were never yours to begin with. |  |
+| 100-2.1.23.400.248 | 23:17 | You've been enhanced. Temporal manipulation distributed through drone  |  |
+| 100-2.1.23.400.249 | 23:21 | Every fight. Every mission. You were being helped. |  |
+| 100-2.1.23.400.250 | 23:25 | By someone dying to keep you safe, |  |
+| 100-2.1.23.400.251 | 23:29 | It's the answer you're getting. |  |
+| 100-2.1.23.400.252 | 23:33 | You never saw them. You weren't meant to. |  |
+| 100-2.1.23.400.253 | 23:37 | CADENS. Cataclysm Activity Detection and Engagement Network Sentry. Sh |  |
+| 100-2.1.23.400.254 | 23:41 | Like Kain. Like the artifacts. Like the things that left them here. |  |
+| 100-2.1.23.400.255 | 23:45 | Fully transformed. Unstoppable. The kind of thing that takes armies to |  |
+| 100-2.1.23.400.256 | 23:51 | Nowhere. Everywhere. |  |
+| 100-2.1.23.400.257 | 23:57 | First, we need intel. Jericho knows how the Heart works. How Kain's ab |  |
+| 100-2.1.23.400.258 | 23:61 | Dr. Jericho, |  |
+| 100-2.1.23.400.259 | 23:65 | Save it. |  |
+| 100-2.1.23.400.260 | 23:69 | And then you kept working. Enthusiastically. |  |
+| 100-2.1.23.400.261 | 23:73 | Then Kain wakes up. And the first person he's going to blame for his t |  |
+| 100-2.1.23.400.262 | 23:81 | Can it be reversed? |  |
+| 100-2.1.23.400.263 | 23:89 | How fast? |  |
+| 100-2.1.23.400.264 | 23:113 | They're recovering, |  |
+| 100-2.1.23.400.265 | 23:117 | Theoretically. |  |
+| 100-2.1.23.400.266 | 23:121 | Someone who's been protecting you since the beginning. Someone who thi |  |
+| 100-2.1.23.400.267 | 23:125 | It's going to have to be. |  |
+| 100-2.1.23.400.268 | 23:131 | Yes. |  |
+| 100-2.1.23.400.269 | 23:135 | Yes. |  |
+| 100-2.1.23.400.270 | 23:143 | How long what? |  |
+| 100-2.1.23.400.271 | 23:147 | Weeks. Maybe less. |  |
+| 100-2.1.23.400.272 | 23:151 | It's not your choice, |  |
+| 100-2.1.23.400.273 | 23:157 | Wait here. |  |
+| 100-2.1.23.400.274 | 23:163 | Does she know about Kain? |  |
+| 100-2.1.23.400.275 | 23:167 | How long does she have if she fights? |  |
+| 100-2.1.23.400.276 | 23:171 | Bring them to the briefing room, |  |
+| 100-2.1.23.400.277 | 23:175 | Give me ten minutes, |  |
+| 100-2.1.23.400.278 | 23:211 | We're not waiting. |  |
+| 100-2.1.23.400.279 | 23:231 | I'm going with them. |  |
+| 100-2.1.23.400.280 | 23:235 | Ryu can handle it. |  |
+| 100-2.1.24.400.281 | 24:169 | Ahdia, |  |
+| 100-2.1.25.400.282 | 25:21 | We're not dead, |  |
+| 100-2.1.25.400.283 | 25:25 | Well, you're here at all for one. |  |
+| 100-2.1.25.400.284 | 25:49 | I— |  |
+| 100-2.1.25.400.285 | 25:59 | This isn't— |  |
+| 100-2.1.25.400.286 | 25:81 | You still can— |  |
+| 100-2.1.25.400.287 | 25:97 | Then let's run. |  |
 
 ## 500 Relationship
 
@@ -635,6 +711,30 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.20.500.087 | 20:265 |  | Ahdia Bacchus |
 | 100-2.1.20.500.088 | 20:271 |  | Ahdia Bacchus |
 | 100-2.1.20.500.089 | 20:283 | thanks her | Ahdia Bacchus |
+| 100-2.1.21.500.090 | 21:13 | afraid for her | Tess Whitford |
+| 100-2.1.22.500.091 | 22:67 | calls for Gale | Leah Turner |
+| 100-2.1.22.500.092 | 22:69 | habit of four years | Leah Turner |
+| 100-2.1.23.500.093 | 23:1 | holds his look | Firas Bacchus |
+| 100-2.1.23.500.094 | 23:61 | doesn't look long | Firas Bacchus |
+| 100-2.1.23.500.095 | 23:119 |  | Victor Hernandez |
+| 100-2.1.23.500.096 | 23:129 |  | Victor Hernandez |
+| 100-2.1.23.500.097 | 23:145 |  | Leah Turner |
+| 100-2.1.23.500.098 | 23:171 | wants them brought in | The Go Squad |
+| 100-2.1.23.500.099 | 23:231 | goes with them | The Go Squad |
+| 100-2.1.23.500.100 | 23:233 |  | Ahdia Bacchus |
+| 100-2.1.24.500.101 | 24:169 | names her | Ahdia Bacchus |
+| 100-2.1.25.500.102 | 25:21 |  | Ahdia Bacchus |
+| 100-2.1.25.500.103 | 25:41 |  | Tess Whitford |
+| 100-2.1.25.500.104 | 25:47 | "You've been lying." | Tess Whitford |
+| 100-2.1.25.500.105 | 25:51 | accuses | Victor Hernandez |
+| 100-2.1.25.500.106 | 25:53 | defends her | Ahdia Bacchus |
+| 100-2.1.25.500.107 | 25:57 |  | Ahdia Bacchus |
+| 100-2.1.25.500.108 | 25:61 | "It's not her fault" | Ahdia Bacchus |
+| 100-2.1.25.500.109 | 25:79 | "We trusted you." | Ben Bukowski |
+| 100-2.1.25.500.110 | 25:81 |  | The Go Squad |
+| 100-2.1.25.500.111 | 25:83 | doubts her | Leah Turner |
+| 100-2.1.25.500.112 | 25:85 |  | The Go Squad |
+| 100-2.1.25.500.113 | 25:91 | turn to her anyway | The Go Squad |
 
 ## 600 Acts
 
@@ -774,6 +874,43 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.20.600.132 | 20:257 |  |  |
 | 100-2.1.20.600.133 | 20:285 | leaves her to rest |  |
 | 100-2.1.20.600.134 | 20:291 | waits |  |
+| 100-2.1.21.600.135 | 21:5 | missing |  |
+| 100-2.1.21.600.136 | 21:13 | no contact since the docks |  |
+| 100-2.1.22.600.137 | 22:69 | dark since the docks |  |
+| 100-2.1.22.600.138 | 22:187 | goes on |  |
+| 100-2.1.22.600.139 | 22:189 | sends help |  |
+| 100-2.1.22.600.140 | 22:193 | offers a ride |  |
+| 100-2.1.23.600.141 | 23:1 |  |  |
+| 100-2.1.23.600.142 | 23:5 | offers versions |  |
+| 100-2.1.23.600.143 | 23:9 | begins |  |
+| 100-2.1.23.600.144 | 23:13 | tells them the powers were never theirs |  |
+| 100-2.1.23.600.145 | 23:17 | explains drones and a real source | Ahdia caused the squad's "powers" |
+| 100-2.1.23.600.146 | 23:21 |  |  |
+| 100-2.1.23.600.147 | 23:25 | rehearsed it twice |  |
+| 100-2.1.23.600.148 | 23:29 | withholds the name |  |
+| 100-2.1.23.600.149 | 23:33 |  |  |
+| 100-2.1.23.600.150 | 23:37 |  |  |
+| 100-2.1.23.600.151 | 23:41 | shows the feed |  |
+| 100-2.1.23.600.152 | 23:51 |  |  |
+| 100-2.1.23.600.153 | 23:57 | turns to Jericho for intel |  |
+| 100-2.1.23.600.154 | 23:81 | asks if it's reversible |  |
+| 100-2.1.23.600.155 | 23:89 | asks how fast |  |
+| 100-2.1.23.600.156 | 23:113 | not cleared |  |
+| 100-2.1.23.600.157 | 23:125 | holds the line |  |
+| 100-2.1.23.600.158 | 23:127 | lets the engine answer |  |
+| 100-2.1.23.600.159 | 23:131 | admits it |  |
+| 100-2.1.23.600.160 | 23:135 | admits it |  |
+| 100-2.1.23.600.161 | 23:139 | silent |  |
+| 100-2.1.23.600.162 | 23:143 | stalls |  |
+| 100-2.1.23.600.163 | 23:147 | answers |  |
+| 100-2.1.23.600.164 | 23:151 | "It's theirs." |  |
+| 100-2.1.23.600.165 | 23:157 | leaves them on board |  |
+| 100-2.1.23.600.166 | 23:163 | asks if she knows |  |
+| 100-2.1.23.600.167 | 23:175 | takes ten minutes alone |  |
+| 100-2.1.23.600.168 | 23:235 | leaves her to Ryu |  |
+| 100-2.1.25.600.169 | 25:25 | reads the blood |  |
+| 100-2.1.25.600.170 | 25:59 | tries |  |
+| 100-2.1.25.600.171 | 25:97 | "Then let's run." |  |
 
 ## 610 Used
 
@@ -829,6 +966,11 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.19.610.048 | 19:95 | nothing helps | Ruth's field kit |
 | 100-2.1.20.610.049 | 20:187 |  | The hard case of vials |
 | 100-2.1.20.610.050 | 20:275 | first dose given | CR-7 Temporal Variant |
+| 100-2.1.21.610.051 | 21:45 |  |  |
+| 100-2.1.22.610.052 | 22:33 |  |  |
+| 100-2.1.22.610.053 | 22:183 |  | "No better place, no better time" |
+| 100-2.1.23.610.054 | 23:65 |  | Jericho's file |
+| 100-2.1.23.610.055 | 23:69 |  | Avoidance vs action |
 
 ## 620 Knows
 
@@ -877,6 +1019,14 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.20.620.041 | 20:163 | she won't stop |  |
 | 100-2.1.20.620.042 | 20:215 |  |  |
 | 100-2.1.20.620.043 | 20:295 | keeps it, doesn't ask who | Firas doesn't know Ahdia is alive |
+| 100-2.1.22.620.044 | 22:189 | saw Kain |  |
+| 100-2.1.23.620.045 | 23:91 | the same disease as Ahdia's |  |
+| 100-2.1.23.620.046 | 23:129 | them |  |
+| 100-2.1.23.620.047 | 23:167 | the report is hours old |  |
+| 100-2.1.23.620.048 | 23:201 |  |  |
+| 100-2.1.25.620.049 | 25:19 | she shouldn't be standing |  |
+| 100-2.1.25.620.050 | 25:21 | she took the doses |  |
+| 100-2.1.25.620.051 | 25:29 | they are the ones moving fast |  |
 
 ## 630 Setup
 
@@ -886,6 +1036,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.04.630.002 | 4:36 | needs better equipment | CR-7 tested on Firas |
 | 100-2.1.05.630.003 | 5:42 |  | CR-7 tested on Firas |
 | 100-2.1.05.630.004 | 5:49 | needs a research facility | CR-7 tested on Firas |
+| 100-2.1.23.630.005 | 23:175 | where the ten minutes went |  |
 
 ## 640 Payoff
 
@@ -945,3 +1096,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.20.800.045 | 20:253 | "Hope." | Hope and what sustains it |
 | 100-2.1.20.800.046 | 20:265 | "Because you're worth saving." | Worthy vs useful |
 | 100-2.1.20.800.047 | 20:271 |  | Worthy vs useful |
+| 100-2.1.23.800.048 | 23:1 |  | Secrets and their cost |
+| 100-2.1.23.800.049 | 23:25 | a sentence with no pronoun | Secrets and their cost |
+| 100-2.1.23.800.050 | 23:57 | withholds the name | Secrets and their cost |
+| 100-2.1.23.800.051 | 23:61 |  | Secrets and their cost |
+| 100-2.1.23.800.052 | 23:75 |  | Avoidance vs action |
+| 100-2.1.23.800.053 | 23:91 |  | Secrets and their cost |
+| 100-2.1.23.800.054 | 23:121 |  | Secrets and their cost |
+| 100-2.1.23.800.055 | 23:135 |  | Secrets and their cost |
+| 100-2.1.23.800.056 | 23:139 | watched from a bunker while they fought | Secrets and their cost |
+| 100-2.1.25.800.057 | 25:9 |  | Secrets and their cost |
+| 100-2.1.25.800.058 | 25:55 | lets the wrong number stand | Secrets and their cost |
+| 100-2.1.25.800.059 | 25:85 |  | Secrets and their cost |
+| 100-2.1.25.800.060 | 25:91 | "a liar with a plan beat four honest people without one" | Both/and |

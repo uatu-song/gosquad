@@ -5,7 +5,7 @@ Story: setups and payoffs.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 2 |
-| 610 Used | 1 |
+| 610 Used | 2 |
 | 620 Knows | 1 |
 | 630 Setup | 5 |
 
@@ -21,6 +21,7 @@ Story: setups and payoffs.
 | Code | Line | What | With |
 |---|---|---|---|
 | 710-40.1.19.610.001 | 19:193 |  |  |
+| 710-40.1.23.610.002 | 23:29 |  |  |
 
 ## 620 Knows
 

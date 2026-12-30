@@ -6,10 +6,10 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 |---|---|
 | 110 Named | 10 |
 | 200 Fact | 12 |
-| 210 Looks | 4 |
+| 210 Looks | 7 |
 | 500 Relationship | 1 |
-| 600 Acts | 4 |
-| 610 Used | 11 |
+| 600 Acts | 8 |
+| 610 Used | 14 |
 | 620 Knows | 1 |
 | 630 Setup | 2 |
 
@@ -42,6 +42,9 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 | 320-4.1.05.210.002 | 5:36 | egg, lemon or football shape, going in and out of itself |  |
 | 320-4.1.05.210.003 | 5:78 | an object in four dimensions |  |
 | 320-4.1.15.210.004 | 15:115 | a point of light with threads |  |
+| 320-4.1.24.210.005 | 24:9 | blue light |  |
+| 320-4.1.24.210.006 | 24:109 | red for the first time |  |
+| 320-4.1.24.210.007 | 24:161 | blue again |  |
 
 ## 500 Relationship
 
@@ -57,6 +60,10 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 | 320-4.1.13.600.002 | 13:1 | reads the correction calmly |  |
 | 320-4.1.13.600.003 | 13:109 | becomes light |  |
 | 320-4.1.14a.600.004 | 14a:93 | answers |  |
+| 320-4.1.24.600.005 | 24:5 | leans in a direction |  |
+| 320-4.1.24.600.006 | 24:7 | "Wrong direction." |  |
+| 320-4.1.24.600.007 | 24:11 |  |  |
+| 320-4.1.24.600.008 | 24:13 |  |  |
 
 ## 610 Used
 
@@ -73,6 +80,9 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 | 320-4.1.15.610.009 | 15:235 | in her chest |  |
 | 320-4.1.19.610.010 | 19:161 |  |  |
 | 320-4.1.20.610.011 | 20:281 |  |  |
+| 320-4.1.23.610.012 | 23:79 |  |  |
+| 320-4.1.24.610.013 | 24:5 | nothing answers, then it leans | Ahdia Bacchus |
+| 320-4.1.24.610.014 | 24:171 |  | The hospital gown |
 
 ## 620 Knows
 

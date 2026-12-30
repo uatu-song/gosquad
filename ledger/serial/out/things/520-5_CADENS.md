@@ -4,18 +4,18 @@ Organizations: police, military, government. Older codex code: ORG-CADENS.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 28 |
-| 200 Fact | 17 |
+| 110 Named | 32 |
+| 200 Fact | 18 |
 | 500 Relationship | 3 |
-| 600 Acts | 1 |
+| 600 Acts | 2 |
 | 610 Used | 3 |
-| 620 Knows | 3 |
+| 620 Knows | 4 |
 | 630 Setup | 4 |
-| 800 Theme | 3 |
+| 800 Theme | 7 |
 
 ## 110 Named
 
-13:15, 13:43, 13:53, 14a:9, 14a:17, 14a:43, 14b:179, 14b:205, 15:131, 15:163, 15:179, 15:189, 15:309, 17:29, 17:51, 17:63, 17:79, 17:135, 17:155, 17:159, 17:297, 17:299, 19:107, 19:109, 19:127, 20:57, 20:111, 20:119
+13:15, 13:43, 13:53, 14a:9, 14a:17, 14a:43, 14b:179, 14b:205, 15:131, 15:163, 15:179, 15:189, 15:309, 17:29, 17:51, 17:63, 17:79, 17:135, 17:155, 17:159, 17:297, 17:299, 19:107, 19:109, 19:127, 20:57, 20:111, 20:119, 23:37, 25:37, 25:45, 25:61
 
 ## 200 Fact
 
@@ -38,6 +38,7 @@ Organizations: police, military, government. Older codex code: ORG-CADENS.
 | 520-5.1.17.200.015 | 17:299 | observes, does not enhance |  |
 | 520-5.1.20.200.016 | 20:39 | treated it as a temporal problem |  |
 | 520-5.1.20.200.017 | 20:57 | doesn't wait for grant approval |  |
+| 520-5.1.23.200.018 | 23:37 | full name, black budget, international |  |
 
 ## 500 Relationship
 
@@ -52,6 +53,7 @@ Organizations: police, military, government. Older codex code: ORG-CADENS.
 | Code | Line | What | With |
 |---|---|---|---|
 | 520-5.1.14b.600.001 | 14b:185 | arrived too late |  |
+| 520-5.1.25.600.002 | 25:61 | approached Ruth |  |
 
 ## 610 Used
 
@@ -68,6 +70,7 @@ Organizations: police, military, government. Older codex code: ORG-CADENS.
 | 520-5.1.17.620.001 | 17:29 |  | Harding Kain |
 | 520-5.1.17.620.002 | 17:299 |  | The woman on Kain's credenza phone |
 | 520-5.1.19.620.003 | 19:127 |  | Ruth Carter |
+| 520-5.1.23.620.004 | 23:37 |  | The Go Squad |
 
 ## 630 Setup
 
@@ -85,3 +88,7 @@ Organizations: police, military, government. Older codex code: ORG-CADENS.
 | 520-5.1.17.800.001 | 17:35 |  | Power without oversight |
 | 520-5.1.17.800.002 | 17:59 |  | Power without oversight |
 | 520-5.1.17.800.003 | 17:63 |  | The Go Squad, Surveillance and being watched |
+| 520-5.1.23.800.004 | 23:179 |  | Surveillance and being watched |
+| 520-5.1.23.800.005 | 23:207 |  | Institutions fail the people they serve |
+| 520-5.1.23.800.006 | 23:211 |  | Institutions fail the people they serve |
+| 520-5.1.23.800.007 | 23:237 |  | Institutions fail the people they serve |

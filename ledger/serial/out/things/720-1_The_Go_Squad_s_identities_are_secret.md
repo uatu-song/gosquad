@@ -4,7 +4,7 @@ Story: secrets.
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 16 |
+| 610 Used | 17 |
 | 630 Setup | 3 |
 | 640 Payoff | 7 |
 
@@ -28,6 +28,7 @@ Story: secrets.
 | 720-1.1.12.610.014 | 12:73 |  |  |
 | 720-1.1.14b.610.015 | 14b:217 |  |  |
 | 720-1.1.15.610.016 | 15:253 | anonymity | Ahdia Bacchus |
+| 720-1.1.21.610.017 | 21:67 | don't show her face | Leah Turner |
 
 ## 630 Setup
 

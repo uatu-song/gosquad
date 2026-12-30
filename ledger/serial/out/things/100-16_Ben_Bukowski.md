@@ -4,21 +4,21 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 8 |
-| 110 Named | 46 |
-| 200 Fact | 7 |
+| 100 On the page | 15 |
+| 110 Named | 109 |
+| 200 Fact | 10 |
 | 210 Looks | 1 |
-| 230 Body | 7 |
-| 240 Mind | 7 |
-| 300 Uses ability | 8 |
-| 400 Speaks | 24 |
-| 500 Relationship | 9 |
-| 600 Acts | 14 |
-| 610 Used | 7 |
-| 620 Knows | 2 |
+| 230 Body | 9 |
+| 240 Mind | 13 |
+| 300 Uses ability | 20 |
+| 400 Speaks | 66 |
+| 500 Relationship | 15 |
+| 600 Acts | 45 |
+| 610 Used | 13 |
+| 620 Knows | 6 |
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
-| 800 Theme | 3 |
+| 800 Theme | 5 |
 
 ## 100 On the page
 
@@ -32,10 +32,17 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.16.100.006 | 16:41 | line 41 |  |
 | 100-16.1.16.100.007 | 16:139 | lines 139 to 141 |  |
 | 100-16.1.18.100.008 | 18:1 | lines 1 to 113 |  |
+| 100-16.1.21.100.009 | 21:25 | lines 25 to 117 |  |
+| 100-16.1.21.100.010 | 21:123 | lines 123 to 285 |  |
+| 100-16.1.22.100.011 | 22:3 | lines 3 to 115 |  |
+| 100-16.1.22.100.012 | 22:121 | lines 121 to 193 |  |
+| 100-16.1.23.100.013 | 23:1 | lines 1 to 237 |  |
+| 100-16.1.24.100.014 | 24:161 | lines 161 to 171 |  |
+| 100-16.1.25.100.015 | 25:1 | lines 1 to 97 |  |
 
 ## 110 Named
 
-4:27, 4:61, 4:63, 4:64, 5:46, 7:59, 7:60, 8:15, 8:23, 8:31, 8:36, 9:23, 10:41, 10:42, 12:1, 12:7, 12:29, 12:43, 12:45, 12:59, 12:89, 12:95, 12:109, 12:125, 12:177, 13:7, 14b:111, 14b:113, 16:21, 16:29, 16:41, 16:139, 16:167, 18:1, 18:7, 18:15, 18:21, 18:23, 18:61, 18:91, 18:105, 18:109, 18:111, 19:61, 19:113, 20:233
+4:27, 4:61, 4:63, 4:64, 5:46, 7:59, 7:60, 8:15, 8:23, 8:31, 8:36, 9:23, 10:41, 10:42, 12:1, 12:7, 12:29, 12:43, 12:45, 12:59, 12:89, 12:95, 12:109, 12:125, 12:177, 13:7, 14b:111, 14b:113, 16:21, 16:29, 16:41, 16:139, 16:167, 18:1, 18:7, 18:15, 18:21, 18:23, 18:61, 18:91, 18:105, 18:109, 18:111, 19:61, 19:113, 20:233, 21:7, 21:11, 21:27, 21:33, 21:93, 21:103, 21:107, 21:123, 21:147, 21:157, 21:159, 21:163, 21:173, 21:177, 21:181, 21:211, 21:227, 21:239, 21:255, 21:259, 21:271, 21:279, 21:287, 22:1, 22:11, 22:25, 22:27, 22:31, 22:39, 22:47, 22:49, 22:51, 22:71, 22:75, 22:91, 22:93, 22:97, 22:107, 22:125, 22:137, 22:173, 23:1, 23:7, 23:19, 23:35, 23:49, 23:55, 23:97, 23:101, 23:109, 23:115, 23:149, 23:179, 23:185, 23:193, 23:201, 23:211, 23:219, 24:165, 24:167, 25:11, 25:79, 25:95
 
 ## 200 Fact
 
@@ -48,6 +55,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.12.200.005 | 12:89 | Ben Bukowski |  |
 | 100-16.1.12.200.006 | 12:91 | personal trainer |  |
 | 100-16.1.16.200.007 | 16:21 | already has a habit |  |
+| 100-16.1.21.200.008 | 21:11 | powers gone | Victor Hernandez, Leah Turner |
+| 100-16.1.21.200.009 | 21:103 | roles | Victor Hernandez, Leah Turner |
+| 100-16.1.21.200.010 | 21:123 | a favor got the house system |  |
 
 ## 210 Looks
 
@@ -66,6 +76,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.18.230.005 | 18:109 | breathing |  |
 | 100-16.1.18.230.006 | 18:111 | arm gone, status unknown, airway bruised | Victor Hernandez, Leah Turner |
 | 100-16.1.19.230.007 | 19:113 | shoulder to set, bruised airway | Victor Hernandez |
+| 100-16.1.22.230.008 | 22:75 | under the knife |  |
+| 100-16.1.23.230.009 | 23:19 | color drains |  |
 
 ## 240 Mind
 
@@ -78,6 +90,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.12.240.005 | 12:109 | uncomfortable with exposure |  |
 | 100-16.1.16.240.006 | 16:29 | whooping |  |
 | 100-16.1.18.240.007 | 18:21 | alarmed |  |
+| 100-16.1.21.240.008 | 21:93 | startled |  |
+| 100-16.1.21.240.009 | 21:157 | superstitious |  |
+| 100-16.1.23.240.010 | 23:19 | shaken |  |
+| 100-16.1.23.240.011 | 23:189 | doubtful |  |
+| 100-16.1.23.240.012 | 23:201 | horrified |  |
+| 100-16.1.24.240.013 | 24:167 | disbelief |  |
 
 ## 300 Uses ability
 
@@ -91,6 +109,18 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.16.300.006 | 16:139 |  | Ben's super-jump (by Ahdia and FAERIS) |
 | 100-16.1.18.300.007 | 18:49 | enter the loading dock | Victor Hernandez, Stealth and disappearing |
 | 100-16.1.18.300.008 | 18:105 | goes low | Hand to hand fighting |
+| 100-16.1.21.300.009 | 21:27 |  | Tactics and planning |
+| 100-16.1.21.300.010 | 21:147 |  | Tactics and planning |
+| 100-16.1.21.300.011 | 21:155 | catering staff | Victor Hernandez, Undercover disguise |
+| 100-16.1.21.300.012 | 21:159 |  | Tactics and planning |
+| 100-16.1.21.300.013 | 21:161 | done before | Victor Hernandez, Undercover disguise |
+| 100-16.1.22.300.014 | 22:27 | slings her across the room | Leah Turner, Squad formations |
+| 100-16.1.22.300.015 | 22:31 | back to back | Victor Hernandez, Squad formations |
+| 100-16.1.22.300.016 | 22:39 | runs the paneling | Parkour and freerunning |
+| 100-16.1.22.300.017 | 22:47 |  | Victor Hernandez, Leah Turner, Squad formations |
+| 100-16.1.22.300.018 | 22:49 | bookcase | Hand to hand fighting |
+| 100-16.1.23.300.019 | 23:19 | four years of plans built on a lie | Tactics and planning |
+| 100-16.1.25.300.020 | 25:95 | reads the gaps | Tactics and planning |
 
 ## 400 Speaks
 
@@ -120,6 +150,48 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.18.400.022 | 18:47 | see line |  |
 | 100-16.1.18.400.023 | 18:61 | Too late, |  |
 | 100-16.1.18.400.024 | 18:91 | Contact. North side. What the hell is that? |  |
+| 100-16.1.21.400.025 | 21:27 | Okay, |  |
+| 100-16.1.21.400.026 | 21:33 | Leah— |  |
+| 100-16.1.21.400.027 | 21:93 | We need to go over the comms plan— |  |
+| 100-16.1.21.400.028 | 21:107 | Noted, |  |
+| 100-16.1.21.400.029 | 21:113 | see line |  |
+| 100-16.1.21.400.030 | 21:147 | Battlea enters through the front as Sophie Clement, wealthy French don |  |
+| 100-16.1.21.400.031 | 21:157 | Don't say that, |  |
+| 100-16.1.21.400.032 | 21:159 | Thermal goggles under the tablecloth. Smoke grenades in the champagne  |  |
+| 100-16.1.21.400.033 | 21:163 | Vault should be at the end of this corridor, |  |
+| 100-16.1.21.400.034 | 21:173 | Biometric? |  |
+| 100-16.1.21.400.035 | 21:177 | So we improvise, |  |
+| 100-16.1.21.400.036 | 21:181 | Yeah, this isn't happening. We need to find another way. Let's search  |  |
+| 100-16.1.21.400.037 | 21:185 | Then we go upstairs. Get what intel we can from his office. |  |
+| 100-16.1.21.400.038 | 21:211 | He's fishing. That's in Sophie Clement's cover story. He might've read |  |
+| 100-16.1.21.400.039 | 21:227 | We're coming up. Stall him. |  |
+| 100-16.1.21.400.040 | 21:255 | Holy shit. This is it. The artifact from the museum. And all his resea |  |
+| 100-16.1.21.400.041 | 21:259 | Don't touch it, |  |
+| 100-16.1.21.400.042 | 21:271 | Got it. Research files, ledgers, everything. Including proof the polic |  |
+| 100-16.1.21.400.043 | 21:279 | Shit, |  |
+| 100-16.1.22.400.044 | 22:11 | Gloom Girl, |  |
+| 100-16.1.22.400.045 | 22:97 | Jericho? |  |
+| 100-16.1.22.400.046 | 22:101 | Downloaded. |  |
+| 100-16.1.22.400.047 | 22:125 | Gloom Girl happened, |  |
+| 100-16.1.22.400.048 | 22:137 | Mostly, |  |
+| 100-16.1.22.400.049 | 22:173 | We need to call someone, |  |
+| 100-16.1.23.400.050 | 23:7 | Medium version, |  |
+| 100-16.1.23.400.051 | 23:19 | The whole time? |  |
+| 100-16.1.23.400.052 | 23:35 | Who are you people? |  |
+| 100-16.1.23.400.053 | 23:49 | Where's he going? |  |
+| 100-16.1.23.400.054 | 23:55 | If we can. |  |
+| 100-16.1.23.400.055 | 23:97 | What are the odds he completes before he dies? |  |
+| 100-16.1.23.400.056 | 23:101 | So we have to stop him before he completes, |  |
+| 100-16.1.23.400.057 | 23:111 | The person who's been enhancing us. |  |
+| 100-16.1.23.400.058 | 23:115 | But they could do it? |  |
+| 100-16.1.23.400.059 | 23:149 | Then we need another option, |  |
+| 100-16.1.23.400.060 | 23:185 | And you want us to join, |  |
+| 100-16.1.23.400.061 | 23:189 | Just like that? |  |
+| 100-16.1.23.400.062 | 23:193 | Can we think about it? |  |
+| 100-16.1.23.400.063 | 23:201 | Jesus Christ, |  |
+| 100-16.1.23.400.064 | 23:219 | We've been without powers before, |  |
+| 100-16.1.24.400.065 | 24:167 | Is that— |  |
+| 100-16.1.25.400.066 | 25:79 | We trusted you. |  |
 
 ## 500 Relationship
 
@@ -134,6 +206,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.12.500.007 | 12:125 | sorry | Firas Bacchus |
 | 100-16.1.12.500.008 | 12:177 | "That was cruel, man." | Firas Bacchus |
 | 100-16.1.18.500.009 | 18:107 |  | Ruth Carter |
+| 100-16.1.22.500.010 | 22:21 | the hand was already open | Leah Turner |
+| 100-16.1.22.500.011 | 22:91 | picks Ben over the plinth | Tess Whitford |
+| 100-16.1.22.500.012 | 22:125 | credits her | Tess Whitford |
+| 100-16.1.24.500.013 | 24:165 |  | Leah Turner |
+| 100-16.1.25.500.014 | 25:11 | grips his sleeve | Leah Turner |
+| 100-16.1.25.500.015 | 25:79 | "We trusted you." | Ruth Carter |
 
 ## 600 Acts
 
@@ -153,6 +231,37 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.18.600.012 | 18:21 |  |  |
 | 100-16.1.18.600.013 | 18:61 | too late |  |
 | 100-16.1.18.600.014 | 18:91 | sights something |  |
+| 100-16.1.21.600.015 | 21:7 | guesses somebody had the switch |  |
+| 100-16.1.21.600.016 | 21:33 | tries |  |
+| 100-16.1.21.600.017 | 21:93 | stops at the sight |  |
+| 100-16.1.21.600.018 | 21:107 |  |  |
+| 100-16.1.21.600.019 | 21:163 |  |  |
+| 100-16.1.21.600.020 | 21:173 | checks for biometrics |  |
+| 100-16.1.21.600.021 | 21:177 | improvise |  |
+| 100-16.1.21.600.022 | 21:181 | reads the door by hand |  |
+| 100-16.1.21.600.023 | 21:185 | heads upstairs |  |
+| 100-16.1.21.600.024 | 21:211 | warns he's testing her |  |
+| 100-16.1.21.600.025 | 21:227 | coming up |  |
+| 100-16.1.21.600.026 | 21:239 | takes him down |  |
+| 100-16.1.21.600.027 | 21:255 |  |  |
+| 100-16.1.21.600.028 | 21:259 | warns him off |  |
+| 100-16.1.22.600.029 | 22:71 | looks for Ruth on the roofline |  |
+| 100-16.1.22.600.030 | 22:93 | pulled clear | Leah Turner |
+| 100-16.1.22.600.031 | 22:97 | asks for Jericho |  |
+| 100-16.1.22.600.032 | 22:111 | falling | Leah Turner |
+| 100-16.1.22.600.033 | 22:137 |  |  |
+| 100-16.1.22.600.034 | 22:173 | wants to call someone |  |
+| 100-16.1.23.600.035 | 23:7 | wants explanations |  |
+| 100-16.1.23.600.036 | 23:35 | asks who CADENS is |  |
+| 100-16.1.23.600.037 | 23:49 | asks where he's going |  |
+| 100-16.1.23.600.038 | 23:55 | asks who |  |
+| 100-16.1.23.600.039 | 23:97 | asks the odds |  |
+| 100-16.1.23.600.040 | 23:101 |  |  |
+| 100-16.1.23.600.041 | 23:115 | presses |  |
+| 100-16.1.23.600.042 | 23:149 |  |  |
+| 100-16.1.23.600.043 | 23:185 | names the offer |  |
+| 100-16.1.23.600.044 | 23:193 | wants to think |  |
+| 100-16.1.23.600.045 | 23:211 |  |  |
 
 ## 610 Used
 
@@ -165,6 +274,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.10.610.005 | 10:42 |  | The squad's ham radios |
 | 100-16.1.12.610.006 | 12:1 |  | Night Knight's quarter-mile jump |
 | 100-16.1.19.610.007 | 19:61 |  | Tess Whitford, Victor Hernandez, Leah Turner |
+| 100-16.1.21.610.008 | 21:27 |  | The planning laptop |
+| 100-16.1.21.610.009 | 21:255 |  | Data drives, Jericho's research files |
+| 100-16.1.22.610.010 | 22:11 | pinned | The oak desk |
+| 100-16.1.22.610.011 | 22:101 | downloaded | Data drives |
+| 100-16.1.23.610.012 | 23:149 | won't ask someone to die for them | You don't have to fix things for others |
+| 100-16.1.23.610.013 | 23:219 |  | CADENS armor cases for the squad |
 
 ## 620 Knows
 
@@ -172,6 +287,10 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|---|---|
 | 100-16.1.12.620.001 | 12:59 | from the heels |  |
 | 100-16.1.18.620.002 | 18:7 | trusts the tip |  |
+| 100-16.1.21.620.003 | 21:271 |  |  |
+| 100-16.1.22.620.004 | 22:71 | nobody knew where she was |  |
+| 100-16.1.23.620.005 | 23:109 | works out who it is |  |
+| 100-16.1.23.620.006 | 23:111 |  |  |
 
 ## 630 Setup
 
@@ -192,3 +311,5 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.04.800.001 | 4:63 | patrol as an outlet | Tess Whitford, Leah Turner, Ordinary people choosing to act |
 | 100-16.1.12.800.002 | 12:109 |  | Surveillance and being watched |
 | 100-16.1.12.800.003 | 12:177 |  | Grief and how to carry it |
+| 100-16.1.21.800.004 | 21:11 | over-planning so he won't feel | Avoidance vs action |
+| 100-16.1.23.800.005 | 23:219 | "We've been without powers before" | Ordinary people choosing to act |

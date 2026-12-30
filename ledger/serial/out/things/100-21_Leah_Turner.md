@@ -4,22 +4,22 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 10 |
-| 110 Named | 73 |
-| 200 Fact | 8 |
-| 210 Looks | 3 |
-| 220 Wears | 2 |
-| 230 Body | 12 |
-| 240 Mind | 17 |
-| 300 Uses ability | 22 |
-| 400 Speaks | 40 |
-| 500 Relationship | 22 |
-| 600 Acts | 21 |
-| 610 Used | 11 |
-| 620 Knows | 4 |
+| 100 On the page | 17 |
+| 110 Named | 126 |
+| 200 Fact | 12 |
+| 210 Looks | 7 |
+| 220 Wears | 6 |
+| 230 Body | 15 |
+| 240 Mind | 39 |
+| 300 Uses ability | 32 |
+| 400 Speaks | 85 |
+| 500 Relationship | 45 |
+| 600 Acts | 46 |
+| 610 Used | 21 |
+| 620 Knows | 6 |
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
-| 800 Theme | 4 |
+| 800 Theme | 7 |
 
 ## 100 On the page
 
@@ -35,10 +35,17 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.16.100.008 | 16:53 | line 53 |  |
 | 100-21.1.16.100.009 | 16:139 | lines 139 to 141 |  |
 | 100-21.1.18.100.010 | 18:1 | lines 1 to 113 |  |
+| 100-21.1.21.100.011 | 21:25 | lines 25 to 117 |  |
+| 100-21.1.21.100.012 | 21:123 | lines 123 to 285 |  |
+| 100-21.1.22.100.013 | 22:3 | lines 3 to 115 |  |
+| 100-21.1.22.100.014 | 22:121 | lines 121 to 193 |  |
+| 100-21.1.23.100.015 | 23:1 | lines 1 to 237 |  |
+| 100-21.1.24.100.016 | 24:161 | lines 161 to 171 |  |
+| 100-21.1.25.100.017 | 25:1 | lines 1 to 97 |  |
 
 ## 110 Named
 
-4:61, 4:63, 7:61, 7:66, 8:19, 8:29, 8:38, 9:21, 9:23, 9:30, 9:31, 9:33, 9:37, 9:39, 9:41, 9:42, 9:46, 9:50, 9:51, 9:52, 9:54, 9:58, 9:61, 9:65, 9:69, 10:23, 10:24, 10:25, 10:27, 10:30, 10:32, 10:33, 10:35, 10:36, 10:39, 10:40, 10:46, 11:6, 11:7, 11:10, 11:11, 11:14, 11:17, 11:24, 11:30, 11:33, 11:41, 11:43, 11:50, 11:51, 12:21, 12:35, 12:61, 12:63, 12:67, 12:85, 12:87, 12:107, 12:173, 14b:111, 16:47, 16:49, 16:53, 18:9, 18:15, 18:23, 18:29, 18:67, 18:81, 18:103, 18:111, 19:61, 20:233
+4:61, 4:63, 7:61, 7:66, 8:19, 8:29, 8:38, 9:21, 9:23, 9:30, 9:31, 9:33, 9:37, 9:39, 9:41, 9:42, 9:46, 9:50, 9:51, 9:52, 9:54, 9:58, 9:61, 9:65, 9:69, 10:23, 10:24, 10:25, 10:27, 10:30, 10:32, 10:33, 10:35, 10:36, 10:39, 10:40, 10:46, 11:6, 11:7, 11:10, 11:11, 11:14, 11:17, 11:24, 11:30, 11:33, 11:41, 11:43, 11:50, 11:51, 12:21, 12:35, 12:61, 12:63, 12:67, 12:85, 12:87, 12:107, 12:173, 14b:111, 16:47, 16:49, 16:53, 18:9, 18:15, 18:23, 18:29, 18:67, 18:81, 18:103, 18:111, 19:61, 20:233, 21:11, 21:25, 21:33, 21:47, 21:57, 21:71, 21:81, 21:97, 21:101, 21:115, 21:123, 21:129, 21:135, 21:139, 21:147, 21:195, 21:207, 21:213, 21:219, 21:237, 21:243, 21:249, 21:267, 21:281, 22:7, 22:19, 22:21, 22:27, 22:47, 22:49, 22:51, 22:63, 22:65, 22:69, 22:73, 22:93, 22:107, 22:131, 22:155, 22:175, 23:1, 23:11, 23:43, 23:85, 23:141, 23:145, 23:181, 23:211, 24:163, 24:165, 25:11, 25:83, 25:95
 
 ## 200 Fact
 
@@ -52,6 +59,10 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.12.200.006 | 12:87 | Leah Turner, barista at the Bean Post, roller derby jammer |  |
 | 100-21.1.14b.200.007 | 14b:65 | works at her anger |  |
 | 100-21.1.19.200.008 | 19:61 | once treated for a hamstring |  |
+| 100-21.1.21.200.009 | 21:11 | powers gone | Victor Hernandez, Ben Bukowski |
+| 100-21.1.21.200.010 | 21:47 | will break his hand |  |
+| 100-21.1.21.200.011 | 21:103 | roles | Victor Hernandez, Ben Bukowski |
+| 100-21.1.21.200.012 | 21:201 | knows nothing about art |  |
 
 ## 210 Looks
 
@@ -60,6 +71,10 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.12.210.001 | 12:85 | straightens up |  |
 | 100-21.1.12.210.002 | 12:173 | arms crossed |  |
 | 100-21.1.16.210.003 | 16:49 | battle cry |  |
+| 100-21.1.21.210.004 | 21:25 | arms crossed |  |
+| 100-21.1.21.210.005 | 21:57 | walks like a fighter |  |
+| 100-21.1.21.210.006 | 21:97 | weight on one hip, eyebrow |  |
+| 100-21.1.22.210.007 | 22:27 | crosses in one piece of movement |  |
 
 ## 220 Wears
 
@@ -67,6 +82,10 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|---|---|
 | 100-21.1.09.220.001 | 9:21 | black Lycra ski mask folded up |  |
 | 100-21.1.10.220.002 | 10:23 |  | The squad's masks |
+| 100-21.1.21.220.003 | 21:57 |  | Leah's red dress |
+| 100-21.1.21.220.004 | 21:71 |  | Leah's red dress |
+| 100-21.1.22.220.005 | 22:19 | barefoot | Leah's red dress |
+| 100-21.1.23.220.006 | 23:1 | wrecked, barefoot | Leah's red dress |
 
 ## 230 Body
 
@@ -84,6 +103,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.16.230.010 | 16:49 | elbow to the ear |  |
 | 100-21.1.18.230.011 | 18:103 | thrown through a pallet |  |
 | 100-21.1.18.230.012 | 18:111 | arm gone, status unknown, airway bruised | Victor Hernandez, Ben Bukowski |
+| 100-21.1.23.230.013 | 23:141 | still barefoot |  |
+| 100-21.1.24.230.014 | 24:165 | pulled off the asphalt |  |
+| 100-21.1.25.230.015 | 25:83 | holding her ribs |  |
 
 ## 240 Mind
 
@@ -106,6 +128,28 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.16.240.015 | 16:47 | hopeful |  |
 | 100-21.1.18.240.016 | 18:67 | shaken |  |
 | 100-21.1.18.240.017 | 18:81 | frightened |  |
+| 100-21.1.21.240.018 | 21:11 | quiet |  |
+| 100-21.1.21.240.019 | 21:25 | terror with nowhere to go |  |
+| 100-21.1.21.240.020 | 21:31 | refuses |  |
+| 100-21.1.21.240.021 | 21:35 | refuses |  |
+| 100-21.1.21.240.022 | 21:39 | disgusted |  |
+| 100-21.1.21.240.023 | 21:55 | appalled |  |
+| 100-21.1.21.240.024 | 21:59 | wry |  |
+| 100-21.1.21.240.025 | 21:63 | bait |  |
+| 100-21.1.21.240.026 | 21:71 | hates the plan |  |
+| 100-21.1.21.240.027 | 21:75 | would rather fight |  |
+| 100-21.1.21.240.028 | 21:89 | wry |  |
+| 100-21.1.21.240.029 | 21:101 | hates that it helps |  |
+| 100-21.1.21.240.030 | 21:105 | dark joke |  |
+| 100-21.1.21.240.031 | 21:117 | steels herself |  |
+| 100-21.1.21.240.032 | 21:139 | bait |  |
+| 100-21.1.21.240.033 | 21:143 | unamused |  |
+| 100-21.1.21.240.034 | 21:195 | disgusted |  |
+| 100-21.1.21.240.035 | 21:205 | jokes |  |
+| 100-21.1.21.240.036 | 21:215 | tightens |  |
+| 100-21.1.22.240.037 | 22:131 | laughs |  |
+| 100-21.1.23.240.038 | 23:181 | likes the chair |  |
+| 100-21.1.25.240.039 | 25:11 | panicked |  |
 
 ## 300 Uses ability
 
@@ -133,6 +177,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.16.300.020 | 16:53 | shoulder first at freeway speed | Leah's speed charge (by Ahdia and FAERIS) |
 | 100-21.1.16.300.021 | 16:139 |  | Leah's speed charge (by Ahdia and FAERIS) |
 | 100-21.1.18.300.022 | 18:103 | two strikes | Hand to hand fighting |
+| 100-21.1.21.300.023 | 21:191 |  | Undercover disguise |
+| 100-21.1.21.300.024 | 21:207 | accent | Undercover disguise |
+| 100-21.1.21.300.025 | 21:213 |  | Undercover disguise |
+| 100-21.1.21.300.026 | 21:223 |  | Undercover disguise |
+| 100-21.1.21.300.027 | 21:253 | pins him | Hand to hand fighting |
+| 100-21.1.22.300.028 | 22:7 |  | Tactics and planning |
+| 100-21.1.22.300.029 | 22:19 |  | Hand to hand fighting |
+| 100-21.1.22.300.030 | 22:27 | slings her across the room | Ben Bukowski, Squad formations, Parkour and freerunning |
+| 100-21.1.22.300.031 | 22:29 | heel to the sternum | Hand to hand fighting |
+| 100-21.1.22.300.032 | 22:47 | off the bookcase | Victor Hernandez, Ben Bukowski, Squad formations, Parkour and freerunning |
 
 ## 400 Speaks
 
@@ -178,6 +232,51 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.18.400.038 | 18:47 | see line |  |
 | 100-21.1.18.400.039 | 18:67 | Shit, |  |
 | 100-21.1.18.400.040 | 18:81 | Powers are down, |  |
+| 100-21.1.21.400.041 | 21:31 | No. |  |
+| 100-21.1.21.400.042 | 21:35 | I said no. |  |
+| 100-21.1.21.400.043 | 21:39 | Pull off what, exactly? Playing dress-up for a billionaire creep while |  |
+| 100-21.1.21.400.044 | 21:43 | You need me to put on a tight dress and smile while Kain ogles me for  |  |
+| 100-21.1.21.400.045 | 21:47 | Fine, |  |
+| 100-21.1.21.400.046 | 21:55 | Are you kidding me? |  |
+| 100-21.1.21.400.047 | 21:59 | I look like I'm auditioning for a spy movie. |  |
+| 100-21.1.21.400.048 | 21:63 | I look like bait. |  |
+| 100-21.1.21.400.049 | 21:67 | You know you can't post this if you shoot my face. |  |
+| 100-21.1.21.400.050 | 21:71 | I hate this. I hate that this is the plan. Distract the creepy billion |  |
+| 100-21.1.21.400.051 | 21:75 | It's also not punching cops in the face, which is what I'd rather be d |  |
+| 100-21.1.21.400.052 | 21:81 | Don't, |  |
+| 100-21.1.21.400.053 | 21:85 | I know what you're saying. Don't. |  |
+| 100-21.1.21.400.054 | 21:89 | I look like I'm about to seduce a Bond villain. |  |
+| 100-21.1.21.400.055 | 21:97 | Oh. Everyone get a good look? We done objectifying me? |  |
+| 100-21.1.21.400.056 | 21:101 | I hate that that makes me feel better. |  |
+| 100-21.1.21.400.057 | 21:105 | If this goes wrong and I die in this dress, I'm haunting all of you. |  |
+| 100-21.1.21.400.058 | 21:113 | see line |  |
+| 100-21.1.21.400.059 | 21:117 | No better place than here. No better time than now. |  |
+| 100-21.1.21.400.060 | 21:139 | Feeling like bait, |  |
+| 100-21.1.21.400.061 | 21:143 | Not helping. |  |
+| 100-21.1.21.400.062 | 21:191 | I should have called ahead. But I was in the area and thought, why not |  |
+| 100-21.1.21.400.063 | 21:195 | He's so gross. |  |
+| 100-21.1.21.400.064 | 21:197 | So I just . . . keep him occupied? Talk about rich people stuff? |  |
+| 100-21.1.21.400.065 | 21:201 | Great. I know nothing about art. |  |
+| 100-21.1.21.400.066 | 21:205 | That's porn. |  |
+| 100-21.1.21.400.067 | 21:207 | It's . . . magnificent, |  |
+| 100-21.1.21.400.068 | 21:213 | Often, |  |
+| 100-21.1.21.400.069 | 21:219 | Lead the way, |  |
+| 100-21.1.21.400.070 | 21:223 | What a view you must have. |  |
+| 100-21.1.21.400.071 | 21:243 | I did, |  |
+| 100-21.1.21.400.072 | 21:249 | Sorry about this. |  |
+| 100-21.1.21.400.073 | 21:267 | TRIOMF executive, presidential candidate, corrupt billionaire experime |  |
+| 100-21.1.21.400.074 | 21:281 | He called security. |  |
+| 100-21.1.22.400.075 | 22:67 | Gale? |  |
+| 100-21.1.22.400.076 | 22:73 | Little help? |  |
+| 100-21.1.22.400.077 | 22:175 | Who? |  |
+| 100-21.1.23.400.078 | 23:11 | Yeah, |  |
+| 100-21.1.23.400.079 | 23:43 | What's worse? |  |
+| 100-21.1.23.400.080 | 23:85 | So he's just . . . big and strong? |  |
+| 100-21.1.23.400.081 | 23:141 | How long? |  |
+| 100-21.1.23.400.082 | 23:145 | How long do they have? If they fight Kain. |  |
+| 100-21.1.25.400.083 | 25:11 | What the hell is going on? Are we dead? We're dead, right? |  |
+| 100-21.1.25.400.084 | 25:15 | Oh yeah? How do you know? |  |
+| 100-21.1.25.400.085 | 25:83 | Can we? |  |
 
 ## 500 Relationship
 
@@ -205,6 +304,29 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.12.500.020 | 12:67 | no judgment | Tess Whitford |
 | 100-21.1.12.500.021 | 12:107 | backs her | Tess Whitford |
 | 100-21.1.12.500.022 | 12:173 | presses him | Firas Bacchus |
+| 100-21.1.21.500.023 | 21:45 | honest with her | Firas Bacchus |
+| 100-21.1.21.500.024 | 21:49 | "Deal" | Firas Bacchus |
+| 100-21.1.21.500.025 | 21:61 |  | Tess Whitford |
+| 100-21.1.21.500.026 | 21:65 | jokes | Tess Whitford |
+| 100-21.1.21.500.027 | 21:73 | "That's not nothing." | Tess Whitford |
+| 100-21.1.21.500.028 | 21:79 |  | Victor Hernandez |
+| 100-21.1.21.500.029 | 21:87 |  | Victor Hernandez |
+| 100-21.1.21.500.030 | 21:99 | "You're being weaponized." | Firas Bacchus |
+| 100-21.1.21.500.031 | 21:109 | takes a shoe for it | Victor Hernandez |
+| 100-21.1.21.500.032 | 21:129 | gives her coffee | Mr. Rodriguez |
+| 100-21.1.21.500.033 | 21:135 | saves it for her | Tess Whitford |
+| 100-21.1.21.500.034 | 21:141 |  | Tess Whitford |
+| 100-21.1.21.500.035 | 21:189 | keeps her hand too long | Harding Kain |
+| 100-21.1.22.500.036 | 22:19 | owes her | Tess Whitford |
+| 100-21.1.22.500.037 | 22:21 | the hand was already open | Ben Bukowski |
+| 100-21.1.22.500.038 | 22:67 | calls for Gale | Ruth Carter |
+| 100-21.1.22.500.039 | 22:69 | habit of four years | Ruth Carter |
+| 100-21.1.22.500.040 | 22:155 | poses with her | The woman in the bathrobe |
+| 100-21.1.23.500.041 | 23:145 |  | Ruth Carter |
+| 100-21.1.24.500.042 | 24:165 |  | Ben Bukowski |
+| 100-21.1.25.500.043 | 25:11 | grips his sleeve | Ben Bukowski |
+| 100-21.1.25.500.044 | 25:17 | flirts at the end of the world | Victor Hernandez |
+| 100-21.1.25.500.045 | 25:83 | doubts her | Ruth Carter |
 
 ## 600 Acts
 
@@ -231,6 +353,31 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.12.600.019 | 12:35 | refuses to quit |  |
 | 100-21.1.16.600.020 | 16:47 | tries comics logic |  |
 | 100-21.1.18.600.021 | 18:29 | shows the proof |  |
+| 100-21.1.21.600.022 | 21:39 |  |  |
+| 100-21.1.21.600.023 | 21:43 | names what they want |  |
+| 100-21.1.21.600.024 | 21:47 | agrees on her terms |  |
+| 100-21.1.21.600.025 | 21:81 | cuts him off |  |
+| 100-21.1.21.600.026 | 21:85 |  |  |
+| 100-21.1.21.600.027 | 21:97 | calls it out |  |
+| 100-21.1.21.600.028 | 21:115 |  |  |
+| 100-21.1.21.600.029 | 21:147 | cover | Sophie Clement (Leah's cover) |
+| 100-21.1.21.600.030 | 21:197 | asked how |  |
+| 100-21.1.21.600.031 | 21:219 |  |  |
+| 100-21.1.21.600.032 | 21:243 | draws him on |  |
+| 100-21.1.21.600.033 | 21:249 | strikes |  |
+| 100-21.1.22.600.034 | 22:65 | takes a hostage | Leah's hostage |
+| 100-21.1.22.600.035 | 22:73 | asks for help |  |
+| 100-21.1.22.600.036 | 22:93 | pulled clear | Ben Bukowski |
+| 100-21.1.22.600.037 | 22:111 | falling | Ben Bukowski |
+| 100-21.1.22.600.038 | 22:175 | asks who |  |
+| 100-21.1.23.600.039 | 23:11 |  |  |
+| 100-21.1.23.600.040 | 23:43 | asks what's worse |  |
+| 100-21.1.23.600.041 | 23:85 |  |  |
+| 100-21.1.23.600.042 | 23:141 | asks how long |  |
+| 100-21.1.23.600.043 | 23:145 | won't let her look away |  |
+| 100-21.1.23.600.044 | 23:181 |  |  |
+| 100-21.1.25.600.045 | 25:15 |  |  |
+| 100-21.1.25.600.046 | 25:95 |  |  |
 
 ## 610 Used
 
@@ -247,6 +394,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.18.610.009 | 18:9 | three heat signatures | Leah's thermal binoculars |
 | 100-21.1.18.610.010 | 18:23 |  | Leah's phone |
 | 100-21.1.19.610.011 | 19:61 |  | Tess Whitford, Victor Hernandez, Ben Bukowski |
+| 100-21.1.21.610.012 | 21:53 | picks red | Leah's red dress |
+| 100-21.1.21.610.013 | 21:67 | don't show her face | The Go Squad's identities are secret |
+| 100-21.1.21.610.014 | 21:115 | says both halves to herself | "No better place, no better time" |
+| 100-21.1.21.610.015 | 21:129 | wouldn't take payment | You don't have to fix things for others |
+| 100-21.1.22.610.016 | 22:7 | wheels Kain out as cover | Kain's office chair |
+| 100-21.1.22.610.017 | 22:19 | thrown | Leah's heels |
+| 100-21.1.22.610.018 | 22:21 |  | The chair armrests |
+| 100-21.1.22.610.019 | 22:47 |  | The chair armrests |
+| 100-21.1.22.610.020 | 22:49 |  | The drape |
+| 100-21.1.22.610.021 | 22:65 | a rifle as leverage | The mansion guards' weapons |
 
 ## 620 Knows
 
@@ -256,6 +413,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.11.620.002 | 11:25 | it's Crimson |  |
 | 100-21.1.12.620.003 | 12:63 | from the news |  |
 | 100-21.1.18.620.004 | 18:81 | the powers are gone |  |
+| 100-21.1.21.620.005 | 21:267 | what he is |  |
+| 100-21.1.21.620.006 | 21:281 |  |  |
 
 ## 630 Setup
 
@@ -277,3 +436,6 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.09.800.002 | 9:41 |  | Tess Whitford, Avoidance vs action |
 | 100-21.1.10.800.003 | 10:23 | goes in | Ordinary people choosing to act |
 | 100-21.1.10.800.004 | 10:31 |  | Tess Whitford, Surveillance and being watched |
+| 100-21.1.21.800.005 | 21:73 |  | Worthy vs useful |
+| 100-21.1.21.800.006 | 21:253 | breaks nothing | Refusing to kill |
+| 100-21.1.21.800.007 | 21:267 |  | Impunity of the powerful |

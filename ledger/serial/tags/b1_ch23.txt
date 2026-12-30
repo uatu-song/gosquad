@@ -1,0 +1,124 @@
+@1-237 ruth,ben,victor,leah,tess;1-1 firas;61-109 jericho;61-61 firas;161-237 bourn;179-227 gallery;199-215 tech1;201-237 kain,fourtanks;205-211 mack
+say 47 hazard
+say 111 ben
+say 127 tess
+say 153 hazard
+say 199 tech1
+say 203 tech1
+say 207 tech1
+say 213 tech2
+1 firas body shotgunned torso, walked three blocks; firas,drives use takes them; ruth,firas bond holds his look; ruth,secrets theme; leah,reddress wear wrecked, barefoot; victor body holding his ribs; tess body tastes pennies, hides it; transport look ozone and webbing; donttell use; clock when four years on her callouts; ruth fact; rowalley use; ruth act
+3 victor act takes the seat by the door; victor feel wary
+5 ruth act offers versions
+7 ben act wants explanations
+9 ruth act begins; emp use
+11 leah act
+13 ruth act tells them the powers were never theirs; ahdiahelped pay; squad feel stunned; clock when a second and a half
+15 victor act
+17 ruth,ahdiahelped act explains drones and a real source; dilation fact temporal manipulation through drone networks; squad,ahdiahelped know
+19 ben feel shaken; ben body color drains; ben,tactics able four years of plans built on a lie; ruth,medicine able reads his face
+21 ruth act
+23 tess act asks who
+25 ruth,secrets theme a sentence with no pronoun; ruth act rehearsed it twice; ahdia,bodycost theme; ahdia,worthy theme thought it was worth her life
+27 victor feel frustrated
+29 ruth act withholds the name; whosgiving setup; ahdia body in treatment, nearly died; faerislearn use
+31 tess feel startled by "drones"
+33 ruth act
+35 ben act asks who CADENS is
+37 cadens fact full name, black budget, international; ruth act; squad,cadens know
+39 victor act names Kain
+41 ruth act shows the feed; kain body transforming; kain,heart use integrated; clock when the next few hours; kainclock setup; heart setup "the things that left them here"
+43 leah act asks what's worse
+45 kainclock setup unstoppable once complete; tess feel laughs badly; kain fact "A monster with a grudge."
+47 hazard act reports Kain heading northeast; kain act smashing through the city; caledonia use
+49 caledonia look the map, a red thread through gray; rivers use; ben act asks where he's going
+51 kain act razing Caledonia block by block; ruth act
+53 victor act wants to slow him
+55 ben act asks who
+57 ruth,secrets theme withholds the name; whosgiving setup; ruth act turns to Jericho for intel; cockpit use; loadingdock use; heart use
+61 firas,jericho bond puts a jacket on him; firas fact can't leave anyone on cold concrete; ruth,ruthtac wear; ruth,firas bond doesn't look long; ruth,secrets theme; jericho body zip-tied, awake; jericho feel terrified; jericho,jerichoglasses wear; ruth,interrogate able; zipties use; donttell use
+63 jericho feel pleading
+65 ruth,jerichofile use; ruth,interrogate able; jericho fact helped weaponize the Heart for six weeks; clock when six weeks; clock when four minutes at eleven thousand feet
+67 jericho act protests he was kidnapped; museum use
+69 ruth,interrogate able; jericho fact wanted the breakthrough; ruth body awake past thirty hours; ruth feel out of patience; ahdia use in a bed under the building; clock when past thirty hours awake; ruth,avoid use
+71 jericho act
+73 ruth,interrogate able threatens him with Kain; kaingod use
+75 jericho act agrees; ruth feel not proud, puts it away; ruth,avoid theme; ruth body knees ache
+79 heart fact organic, a seed from something vast; jericho know; kain body being consumed; transport use; seed use; heart setup
+81 ruth act asks if it's reversible
+83 heart fact irreversible, rewrites biology; kain body muscle and bone growth; jericho act
+85 leah act
+87 kainsize fact fifteen feet or more, conventional weapons barely scratch; kain body rejecting the change, dying; kainclock setup; fourtanks use enhanced officers
+89 ruth act asks how fast
+91 clock when hours, twelve at most; kain body catastrophic cellular stress; ruth know the same disease as Ahdia's; ruth,secrets theme; cr7tv use; kainclock setup
+93 victor act
+95 kainclock setup full integration, a twenty-foot monster; jericho,jerichoglasses wear; zipties use
+97 ben act asks the odds
+99 kainclock fact sixty percent he completes; jericho know
+101 ben act
+103 kainsize fact no conventional weapon works; jericho act
+105 victor act
+107 jericho fact says only a Temporalist can stop him; temporalistlore use; jericho know; timepower use
+109 ben know works out who it is
+111 whosgiving setup; ben know
+113 ruth act not cleared
+115 ben act presses
+117 ruth feel sick at the word; ahdia,bodycost theme
+119 victor act stands and accuses; ruth,victor bond; whosgiving setup
+121 ruth,secrets theme; ahdia,squad bond thinks they're worth dying for
+123 victor feel angry
+125 ruth act holds the line
+127 tess,watched theme "someone's been watching us"; tess feel hurt; ruth act lets the engine answer
+129 victor act steps close; ruth know them; victor,ruth bond
+131 ruth act admits it
+133 victor know she was asked not to tell
+135 ruth act admits it; ruth,secrets theme
+137 victor feel wronged; victor,secrets theme "we have a right to know"
+139 ruth feel guilty; ruth,secrets theme watched from a bunker while they fought; ruth act silent; clock when four years; bunker use
+141 leah act asks how long; leah body still barefoot
+143 ruth act stalls
+145 leah act won't let her look away; leah,ruth bond
+147 ruth act answers; clock when weeks, maybe less; ahdia body; squad feel stunned silent
+149 ben,nofix use won't ask someone to die for them; ben act
+151 ruth act "It's theirs."; ahdia,nofix use
+153 hazard act reports Main Street; mainstreet use; kain act destroying everything
+155 tess act
+157 ruth act leaves them on board; transport use landing
+161 bourn look unwrinkled suit, hands behind her back; landingpad use; ahdia act has woken and asked; bourn act; clock when a late hour
+163 ruth act asks if she knows
+165 ahdia know about Kain; bourn act; ahdia,nofix theme already asking to deploy
+167 ruth know the report is hours old; ahdia body surfaced and went under again; clock when hours old
+169 clock when days, a week if lucky, if she fights; ahdia,bodycost theme; ryu act estimated it; bourn act
+171 ruth,squad bond wants them brought in; briefing use
+173 bourn act
+175 ruth act takes ten minutes alone; clock when ten minutes; ruth setup where the ten minutes went
+179 briefing look two floors, thirty-one crises, a gallery; metaboard use hundreds of meta-humans; tess feel amazed; cadens,watched theme; livefeeds use; coldwar use; gallery act
+181 personnelwall use Victor's face and legal name; victor,watched theme; victor,victorwife use; leah feel likes the chair; leah act
+183 cases4,newstaff,grapple,smokebelt,derbyboots use offered; cases4 look matte black, cut to measurements never given; bourn act shows them; squad,watched theme; derby use
+185 ben act names the offer
+187 bourn act offers
+189 ben feel doubtful
+191 bourn act
+193 ben act wants to think
+195 bourn act
+197 victor feel unimpressed; cases4 use; victor act closes the case
+199 tech1 act reports cosmic-level signatures; briefing look amber light; gallery act
+201 kain look twenty feet, translucent skin, the Heart like a coal; fourtanks look torn CCPD uniforms, seven feet each; bus use on its side; bank use camera; main3 body killed; mainstreet use; ben feel horrified; ruth know; kain act; ccpd use
+203 tech1,warrant act waits on clearance; warrant setup
+205 mack act overrides
+207 tech1 act protocol; cadens,instfail theme
+209 mack feel furious
+211 clock when seven minutes to muster, eleven to the site; squad,ordinary theme "We're not waiting."; cadens,instfail theme; squad,cases4 use; ben act; squad bond a look passes between them
+213 tech2 act warns
+215 tess,smokebelt use; tess act
+217 bourn act tries to stop them
+219 ben,cases4 use; ben,ordinary theme "We've been without powers before"; unpowered use
+221 bourn act
+223 victor,ordinary theme "Our city"; victor act
+225 bourn act warns they'll die
+227 tess,avoid theme "at least we'll die doing something"; tess,ordinary theme; squad act go; cases4 use
+229 bourn act calls her back
+231 ruth,squad bond goes with them
+233 bourn act uses Ahdia's name; ruth,ahdia bond
+235 ruth act leaves her to Ryu
+237 bourn feel alone; squad,ordinary theme "nobody else would go without a signature"; cadens,instfail theme; bourn look alone in the briefing room; clock when thirty-one crises on the wall

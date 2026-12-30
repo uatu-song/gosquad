@@ -1,0 +1,13 @@
+# 340-29 Leah's boots with derby laces
+
+Props: clothing and worn items.
+
+| Concept | Book 1 count |
+|---|---|
+| 610 Used | 1 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 340-29.1.23.610.001 | 23:183 | offered | CADENS armor cases for the squad, Victor's collapsible staff, The grapple spool, Tess's CADENS belt of smoke and flash |

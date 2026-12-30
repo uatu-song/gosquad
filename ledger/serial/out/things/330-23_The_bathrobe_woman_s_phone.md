@@ -1,0 +1,14 @@
+# 330-23 The bathrobe woman's phone
+
+Props: phones, drives, documents.
+
+| Concept | Book 1 count |
+|---|---|
+| 610 Used | 2 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 330-23.1.22.610.001 | 22:149 | asks for a picture | The woman in the bathrobe |
+| 330-23.1.22.610.002 | 22:155 |  |  |

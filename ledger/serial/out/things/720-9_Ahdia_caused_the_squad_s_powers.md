@@ -5,11 +5,11 @@ Story: secrets.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 1 |
-| 600 Acts | 1 |
+| 600 Acts | 2 |
 | 610 Used | 10 |
-| 620 Knows | 2 |
-| 630 Setup | 4 |
-| 640 Payoff | 2 |
+| 620 Knows | 3 |
+| 630 Setup | 6 |
+| 640 Payoff | 3 |
 
 ## 200 Fact
 
@@ -22,6 +22,7 @@ Story: secrets.
 | Code | Line | What | With |
 |---|---|---|---|
 | 720-9.1.19.600.001 | 19:57 | says it aloud | Ahdia Bacchus |
+| 720-9.1.23.600.002 | 23:17 | explains drones and a real source | Ruth Carter |
 
 ## 610 Used
 
@@ -44,6 +45,7 @@ Story: secrets.
 |---|---|---|---|
 | 720-9.1.19.620.001 | 19:61 | works out each power | Ruth Carter |
 | 720-9.1.19.620.002 | 19:71 |  | Ruth Carter |
+| 720-9.1.23.620.003 | 23:17 |  | The Go Squad |
 
 ## 630 Setup
 
@@ -53,6 +55,8 @@ Story: secrets.
 | 720-9.1.17.630.002 | 17:155 |  |  |
 | 720-9.1.18.630.003 | 18:81 |  |  |
 | 720-9.1.18.630.004 | 18:151 | "Your tricks stopped working" |  |
+| 720-9.1.21.630.005 | 21:7 | "really expensive invisible support" |  |
+| 720-9.1.21.630.006 | 21:9 |  |  |
 
 ## 640 Payoff
 
@@ -60,3 +64,4 @@ Story: secrets.
 |---|---|---|---|
 | 720-9.1.13.640.001 | 13:73 | CADENS says it aloud |  |
 | 720-9.1.14b.640.002 | 14b:113 |  |  |
+| 720-9.1.23.640.003 | 23:13 |  |  |

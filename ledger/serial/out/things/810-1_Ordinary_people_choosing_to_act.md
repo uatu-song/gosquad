@@ -5,7 +5,7 @@ Themes. Older codex code: THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 2 |
-| 800 Theme | 20 |
+| 800 Theme | 29 |
 
 ## 610 Used
 
@@ -38,3 +38,12 @@ Themes. Older codex code: THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT.
 | 810-1.1.15.800.018 | 15:9 | "Real people standing up to corruption" | Ahdia Bacchus |
 | 810-1.1.18.800.019 | 18:85 | "You don't need them. You're trained." | Ruth Carter |
 | 810-1.1.20.800.020 | 20:247 |  | Ruth Carter |
+| 810-1.1.22.800.021 | 22:55 |  | The Go Squad |
+| 810-1.1.23.800.022 | 23:211 | "We're not waiting." | The Go Squad |
+| 810-1.1.23.800.023 | 23:219 | "We've been without powers before" | Ben Bukowski |
+| 810-1.1.23.800.024 | 23:223 | "Our city" | Victor Hernandez |
+| 810-1.1.23.800.025 | 23:227 |  | Tess Whitford |
+| 810-1.1.23.800.026 | 23:237 | "nobody else would go without a signature" | The Go Squad |
+| 810-1.1.25.800.027 | 25:65 | "actual heroes" | Ahdia Bacchus |
+| 810-1.1.25.800.028 | 25:73 | "guts and gear and giving a damn" | Ahdia Bacchus |
+| 810-1.1.25.800.029 | 25:77 |  | Ahdia Bacchus |

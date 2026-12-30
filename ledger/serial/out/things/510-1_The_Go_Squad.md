@@ -4,19 +4,20 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 33 |
-| 200 Fact | 15 |
-| 230 Body | 3 |
-| 240 Mind | 6 |
-| 300 Uses ability | 6 |
-| 500 Relationship | 23 |
-| 600 Acts | 18 |
-| 610 Used | 9 |
-| 800 Theme | 16 |
+| 110 Named | 38 |
+| 200 Fact | 17 |
+| 230 Body | 5 |
+| 240 Mind | 11 |
+| 300 Uses ability | 11 |
+| 500 Relationship | 34 |
+| 600 Acts | 23 |
+| 610 Used | 11 |
+| 620 Knows | 3 |
+| 800 Theme | 26 |
 
 ## 110 Named
 
-1:12, 1:13, 1:20, 4:59, 4:63, 7:61, 7:64, 7:67, 7:71, 8:5, 8:15, 9:17, 9:18, 9:29, 9:30, 12:101, 14a:53, 15:9, 15:29, 16:153, 16:157, 17:19, 17:59, 17:63, 17:67, 17:71, 17:107, 17:115, 17:123, 17:135, 17:233, 17:277, 19:193
+1:12, 1:13, 1:20, 4:59, 4:63, 7:61, 7:64, 7:67, 7:71, 8:5, 8:15, 9:17, 9:18, 9:29, 9:30, 12:101, 14a:53, 15:9, 15:29, 16:153, 16:157, 17:19, 17:59, 17:63, 17:67, 17:71, 17:107, 17:115, 17:123, 17:135, 17:233, 17:277, 19:193, 21:127, 21:129, 21:133, 22:145, 24:165
 
 ## 200 Fact
 
@@ -37,6 +38,8 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.16.200.013 | 16:157 | trending locally, then regionally |  |
 | 510-1.1.17.200.014 | 17:67 | seen as more effective than CCPD |  |
 | 510-1.1.17.200.015 | 17:313 | "Problematic" |  |
+| 510-1.1.21.200.016 | 21:15 | four people, three without powers |  |
+| 510-1.1.21.200.017 | 21:127 | 47 confirmed interventions in a month |  |
 
 ## 230 Body
 
@@ -45,6 +48,8 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.08.230.001 | 8:15 | on their feet like sleepwalkers |  |
 | 510-1.1.08.230.002 | 8:21 | uninjured, in shock |  |
 | 510-1.1.18.230.003 | 18:83 | heavier, slower |  |
+| 510-1.1.22.230.004 | 22:115 | hit the water at a slant |  |
+| 510-1.1.22.230.005 | 22:121 | soaked, limping |  |
 
 ## 240 Mind
 
@@ -56,6 +61,11 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.12.240.004 | 12:99 | first laugh of the morning |  |
 | 510-1.1.16.240.005 | 16:167 | laughing |  |
 | 510-1.1.18.240.006 | 18:89 | steadied |  |
+| 510-1.1.22.240.007 | 22:147 | speechless |  |
+| 510-1.1.23.240.008 | 23:13 | stunned |  |
+| 510-1.1.23.240.009 | 23:147 | stunned silent |  |
+| 510-1.1.24.240.010 | 24:171 | stunned |  |
+| 510-1.1.25.240.011 | 25:5 | stare |  |
 
 ## 300 Uses ability
 
@@ -67,6 +77,11 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.09.300.004 | 9:28 | look like gliding across the rooftops | Parkour and freerunning |
 | 510-1.1.09.300.005 | 9:29 | near perfect recall of the cityscape | Parkour and freerunning |
 | 510-1.1.18.300.006 | 18:71 | through the cordon on training | Stealth and disappearing, Squad formations |
+| 510-1.1.22.300.007 | 22:21 |  | Squad formations |
+| 510-1.1.22.300.008 | 22:23 | in the smoke | Hand to hand fighting |
+| 510-1.1.22.300.009 | 22:25 | silent | Stealth and disappearing |
+| 510-1.1.22.300.010 | 22:45 | in the clear against rifles | Hand to hand fighting |
+| 510-1.1.22.300.011 | 22:51 |  | Squad formations |
 
 ## 500 Relationship
 
@@ -95,6 +110,17 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.18.500.021 | 18:113 |  | Ruth Carter |
 | 510-1.1.19.500.022 | 19:57 |  | Ahdia Bacchus |
 | 510-1.1.19.500.023 | 19:113 |  | Ruth Carter |
+| 510-1.1.22.500.024 | 22:135 | checks on them | Firas Bacchus |
+| 510-1.1.22.500.025 | 22:157 |  | The woman in the bathrobe |
+| 510-1.1.23.500.026 | 23:121 | thinks they're worth dying for | Ahdia Bacchus |
+| 510-1.1.23.500.027 | 23:171 | wants them brought in | Ruth Carter |
+| 510-1.1.23.500.028 | 23:211 | a look passes between them |  |
+| 510-1.1.23.500.029 | 23:231 | goes with them | Ruth Carter |
+| 510-1.1.24.500.030 | 24:79 | "They're going to die." | Ahdia Bacchus |
+| 510-1.1.25.500.031 | 25:77 | "even without me" | Ahdia Bacchus |
+| 510-1.1.25.500.032 | 25:81 |  | Ruth Carter |
+| 510-1.1.25.500.033 | 25:85 |  | Ruth Carter |
+| 510-1.1.25.500.034 | 25:91 | turn to her anyway | Ruth Carter |
 
 ## 600 Acts
 
@@ -118,6 +144,11 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.18.600.016 | 18:43 |  |  |
 | 510-1.1.19.600.017 | 19:113 | all four clear |  |
 | 510-1.1.20.600.018 | 20:167 | searching the docks for her body |  |
+| 510-1.1.22.600.019 | 22:151 | an untagged voice tries to go |  |
+| 510-1.1.23.600.020 | 23:227 | go |  |
+| 510-1.1.24.600.021 | 24:73 | went after Kain |  |
+| 510-1.1.24.600.022 | 24:165 | stay |  |
+| 510-1.1.25.600.023 | 25:95 | get ready |  |
 
 ## 610 Used
 
@@ -132,6 +163,16 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.13.610.007 | 13:97 | in the footage |  |
 | 510-1.1.14b.610.008 | 14b:133 |  |  |
 | 510-1.1.18.610.009 | 18:47 |  | "No better place, no better time" |
+| 510-1.1.21.610.010 | 21:113 |  | "No better place, no better time" |
+| 510-1.1.23.610.011 | 23:211 |  | CADENS armor cases for the squad |
+
+## 620 Knows
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 510-1.1.23.620.001 | 23:17 |  | Ahdia caused the squad's "powers" |
+| 510-1.1.23.620.002 | 23:37 |  | CADENS |
+| 510-1.1.25.620.003 | 25:93 | works it out, untagged speaker |  |
 
 ## 800 Theme
 
@@ -153,3 +194,13 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.17.800.014 | 17:3 |  | Surveillance and being watched |
 | 510-1.1.17.800.015 | 17:63 |  | CADENS, Surveillance and being watched |
 | 510-1.1.18.800.016 | 18:37 |  | Surveillance and being watched |
+| 510-1.1.21.800.017 | 21:1 | nobody talks about losing the powers | Avoidance vs action |
+| 510-1.1.21.800.018 | 21:125 |  | Hope and what sustains it |
+| 510-1.1.21.800.019 | 21:129 |  | Hope and what sustains it |
+| 510-1.1.21.800.020 | 21:131 | loved for a power they lost | Hope and what sustains it |
+| 510-1.1.21.800.021 | 21:133 |  | Surveillance and being watched, Hope and what sustains it |
+| 510-1.1.22.800.022 | 22:51 | every gun thrown out the window | Refusing to kill |
+| 510-1.1.22.800.023 | 22:55 |  | Ordinary people choosing to act |
+| 510-1.1.23.800.024 | 23:183 |  | Surveillance and being watched |
+| 510-1.1.23.800.025 | 23:211 | "We're not waiting." | Ordinary people choosing to act |
+| 510-1.1.23.800.026 | 23:237 | "nobody else would go without a signature" | Ordinary people choosing to act |

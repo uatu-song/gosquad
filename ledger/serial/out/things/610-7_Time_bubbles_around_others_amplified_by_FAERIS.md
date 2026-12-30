@@ -4,7 +4,7 @@ Abilities: powers.
 
 | Concept | Book 1 count |
 |---|---|
-| 200 Fact | 1 |
+| 200 Fact | 2 |
 | 300 Uses ability | 6 |
 
 ## 200 Fact
@@ -12,6 +12,7 @@ Abilities: powers.
 | Code | Line | What | With |
 |---|---|---|---|
 | 610-7.1.16.200.001 | 16:33 | Ahdia makes the bubble, FAERIS amplifies |  |
+| 610-7.1.23.200.002 | 23:17 | temporal manipulation through drone networks |  |
 
 ## 300 Uses ability
 

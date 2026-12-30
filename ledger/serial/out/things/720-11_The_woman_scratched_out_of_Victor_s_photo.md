@@ -4,7 +4,14 @@ Story: secrets.
 
 | Concept | Book 1 count |
 |---|---|
+| 610 Used | 1 |
 | 630 Setup | 1 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 720-11.1.23.610.001 | 23:181 |  | Victor Hernandez |
 
 ## 630 Setup
 

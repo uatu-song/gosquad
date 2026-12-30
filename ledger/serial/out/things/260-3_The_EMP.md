@@ -7,7 +7,7 @@ Tech: other devices.
 | 110 Named | 3 |
 | 200 Fact | 1 |
 | 600 Acts | 2 |
-| 610 Used | 1 |
+| 610 Used | 3 |
 | 620 Knows | 2 |
 
 ## 110 Named
@@ -32,6 +32,8 @@ Tech: other devices.
 | Code | Line | What | With |
 |---|---|---|---|
 | 260-3.1.18.610.001 | 18:75 |  |  |
+| 260-3.1.21.610.002 | 21:1 |  |  |
+| 260-3.1.23.610.003 | 23:9 |  |  |
 
 ## 620 Knows
 

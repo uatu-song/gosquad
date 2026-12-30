@@ -4,7 +4,14 @@ Themes. Older codex code: THM-IMPUNITY-OF-THE-POWERFUL.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 12 |
+| 610 Used | 1 |
+| 800 Theme | 14 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 810-13.1.21.610.001 | 21:207 |  | Harding Kain |
 
 ## 800 Theme
 
@@ -22,3 +29,5 @@ Themes. Older codex code: THM-IMPUNITY-OF-THE-POWERFUL.
 | 810-13.1.17.800.010 | 17:115 |  | Harding Kain |
 | 810-13.1.17.800.011 | 17:173 |  | Harding Kain |
 | 810-13.1.17.800.012 | 17:283 | the cost carried by others | Harding Kain |
+| 810-13.1.21.800.013 | 21:267 |  | Leah Turner |
+| 810-13.1.21.800.014 | 21:271 |  | Chief John Whitford |

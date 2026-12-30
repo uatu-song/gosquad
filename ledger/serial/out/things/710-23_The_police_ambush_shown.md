@@ -4,7 +4,7 @@ Story: setups and payoffs.
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 2 |
+| 610 Used | 3 |
 | 630 Setup | 2 |
 
 ## 610 Used
@@ -13,6 +13,7 @@ Story: setups and payoffs.
 |---|---|---|---|
 | 710-23.1.14a.610.001 | 14a:53 |  |  |
 | 710-23.1.14b.610.002 | 14b:111 |  |  |
+| 710-23.1.24.610.003 | 24:15 |  | Kain's dockside warehouse, Gloom Girl jumps off the bridge |
 
 ## 630 Setup
 

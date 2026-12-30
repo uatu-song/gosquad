@@ -1,0 +1,13 @@
+# 360-4 The floor plate alarm
+
+Props: restraints and fixtures.
+
+| Concept | Book 1 count |
+|---|---|
+| 610 Used | 1 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 360-4.1.21.610.001 | 21:279 | Kain's heel on it |  |

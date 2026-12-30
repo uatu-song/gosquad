@@ -5,6 +5,7 @@ Places: CADENS sites.
 | Concept | Book 1 count |
 |---|---|
 | 210 Looks | 2 |
+| 610 Used | 1 |
 
 ## 210 Looks
 
@@ -12,3 +13,9 @@ Places: CADENS sites.
 |---|---|---|---|
 | 440-11.1.20.210.001 | 20:181 | white ceiling, no water stain |  |
 | 440-11.1.20.210.002 | 20:183 | strip light, no window |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 440-11.1.24.610.001 | 24:43 |  |  |

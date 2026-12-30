@@ -1,4 +1,4 @@
-# 313-7 Victor's staff at the docks
+# 313-8 Victor's staff at the docks
 
 Props, weapons: blunt and improvised.
 
@@ -10,5 +10,5 @@ Props, weapons: blunt and improvised.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 313-7.1.18.610.001 | 18:97 | charges | Victor Hernandez |
-| 313-7.1.18.610.002 | 18:99 |  |  |
+| 313-8.1.18.610.001 | 18:97 | charges | Victor Hernandez |
+| 313-8.1.18.610.002 | 18:99 |  |  |

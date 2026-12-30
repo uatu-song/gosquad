@@ -4,14 +4,16 @@ Themes. Older codex code: THM-AVOIDANCE-VS-ACTION.
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 1 |
-| 800 Theme | 43 |
+| 610 Used | 3 |
+| 800 Theme | 56 |
 
 ## 610 Used
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 810-6.1.04.610.001 | 4:29 | would die to prove it | Firas Bacchus |
+| 810-6.1.23.610.002 | 23:69 |  | Ruth Carter |
+| 810-6.1.25.610.003 | 25:65 |  | Ahdia Bacchus |
 
 ## 800 Theme
 
@@ -60,3 +62,16 @@ Themes. Older codex code: THM-AVOIDANCE-VS-ACTION.
 | 810-6.1.20.800.041 | 20:75 | leaves the compliment lying | Ruth Carter |
 | 810-6.1.20.800.042 | 20:227 | hides from being a person | Ahdia Bacchus |
 | 810-6.1.20.800.043 | 20:249 | looks at the vial instead | Ahdia Bacchus |
+| 810-6.1.21.800.044 | 21:1 | nobody talks about losing the powers | The Go Squad |
+| 810-6.1.21.800.045 | 21:11 | over-planning so he won't feel | Ben Bukowski |
+| 810-6.1.21.800.046 | 21:13 | "Can't think about that." | Tess Whitford |
+| 810-6.1.21.800.047 | 21:15 | won't admit he isn't healed | Firas Bacchus |
+| 810-6.1.22.800.048 | 22:87 | "going around was the answer" | Tess Whitford |
+| 810-6.1.23.800.049 | 23:75 |  | Ruth Carter |
+| 810-6.1.23.800.050 | 23:227 | "at least we'll die doing something" | Tess Whitford |
+| 810-6.1.24.800.051 | 24:13 |  | Ahdia Bacchus |
+| 810-6.1.24.800.052 | 24:15 | moments that never stopped waiting | Ahdia Bacchus |
+| 810-6.1.24.800.053 | 24:21 | "You've been stuck here." | Eight-year-old Ahdia in the dream |
+| 810-6.1.24.800.054 | 24:29 | "That means you're moving." | Eight-year-old Ahdia in the dream |
+| 810-6.1.24.800.055 | 24:31 | everything she had avoided | Ahdia Bacchus |
+| 810-6.1.25.800.056 | 25:57 | table it | Ahdia Bacchus |

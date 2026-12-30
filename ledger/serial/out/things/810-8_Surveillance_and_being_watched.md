@@ -5,7 +5,7 @@ Themes. Older codex code: THM-SURVEILLANCE-AND-BEING-WATCHED.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 3 |
-| 800 Theme | 37 |
+| 800 Theme | 42 |
 
 ## 610 Used
 
@@ -56,3 +56,8 @@ Themes. Older codex code: THM-SURVEILLANCE-AND-BEING-WATCHED.
 | 810-8.1.20.800.035 | 20:21 |  | Ruth Carter |
 | 810-8.1.20.800.036 | 20:65 |  | Ahdia Bacchus |
 | 810-8.1.20.800.037 | 20:67 | monitored two years | Ruth Carter |
+| 810-8.1.21.800.038 | 21:133 |  | The Go Squad |
+| 810-8.1.23.800.039 | 23:127 | "someone's been watching us" | Tess Whitford |
+| 810-8.1.23.800.040 | 23:179 |  | CADENS |
+| 810-8.1.23.800.041 | 23:181 |  | Victor Hernandez |
+| 810-8.1.23.800.042 | 23:183 |  | The Go Squad |

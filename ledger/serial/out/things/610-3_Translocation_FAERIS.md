@@ -6,7 +6,7 @@ Abilities: powers. Older codex code: MEC-FAERIS-TELEPORT.
 |---|---|
 | 110 Named | 8 |
 | 200 Fact | 2 |
-| 300 Uses ability | 4 |
+| 300 Uses ability | 6 |
 | 310 Ability limit | 4 |
 
 ## 110 Named
@@ -28,6 +28,8 @@ Abilities: powers. Older codex code: MEC-FAERIS-TELEPORT.
 | 610-3.1.13.300.002 | 13:67 |  | FAERIS |
 | 610-3.1.14a.300.003 | 14a:29 | moves them | FAERIS drone (the unit that tracks Ahdia) |
 | 610-3.1.19.300.004 | 19:119 |  | The FAERIS drone at the docks extraction |
+| 610-3.1.22.300.005 | 22:171 | folds space through stone | The Heart of Tamois |
+| 610-3.1.24.300.006 | 24:161 | folds her in | FAERIS drone (the unit that tracks Ahdia) |
 
 ## 310 Ability limit
 

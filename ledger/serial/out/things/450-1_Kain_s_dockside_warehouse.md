@@ -6,7 +6,7 @@ Places: Kain's sites. Older codex code: LOC-WAREHOUSE.
 |---|---|
 | 200 Fact | 1 |
 | 210 Looks | 9 |
-| 610 Used | 9 |
+| 610 Used | 10 |
 | 630 Setup | 1 |
 
 ## 200 Fact
@@ -42,6 +42,7 @@ Places: Kain's sites. Older codex code: LOC-WAREHOUSE.
 | 450-1.1.08.610.007 | 8:33 | roof collapses |  |
 | 450-1.1.13.610.008 | 13:77 |  |  |
 | 450-1.1.13.610.009 | 13:79 |  |  |
+| 450-1.1.24.610.010 | 24:15 |  | Gloom Girl jumps off the bridge, The police ambush, shown |
 
 ## 630 Setup
 

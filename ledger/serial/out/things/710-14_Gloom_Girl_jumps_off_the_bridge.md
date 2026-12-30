@@ -5,7 +5,7 @@ Story: setups and payoffs.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 2 |
-| 610 Used | 5 |
+| 610 Used | 6 |
 | 630 Setup | 1 |
 | 640 Payoff | 2 |
 
@@ -25,6 +25,7 @@ Story: setups and payoffs.
 | 710-14.1.16.610.003 | 16:15 | squad canon |  |
 | 710-14.1.16.610.004 | 16:75 |  |  |
 | 710-14.1.19.610.005 | 19:61 |  | Night Knight's quarter-mile jump, The folded rifle |
+| 710-14.1.24.610.006 | 24:15 |  | Kain's dockside warehouse, The police ambush, shown |
 
 ## 630 Setup
 

@@ -5,9 +5,9 @@ Abilities: powers. Older codex code: MEC-TIME-POWER.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 11 |
-| 300 Uses ability | 30 |
-| 310 Ability limit | 34 |
-| 610 Used | 7 |
+| 300 Uses ability | 31 |
+| 310 Ability limit | 36 |
+| 610 Used | 8 |
 | 620 Knows | 2 |
 | 630 Setup | 2 |
 | 800 Theme | 1 |
@@ -62,6 +62,7 @@ Abilities: powers. Older codex code: MEC-TIME-POWER.
 | 610-1.1.19.300.028 | 19:7 |  | Ahdia Bacchus |
 | 610-1.1.19.300.029 | 19:21 | the field moves with her | Ahdia Bacchus |
 | 610-1.1.19.300.030 | 19:45 | moves Ruth ten feet | Ahdia Bacchus |
+| 610-1.1.24.300.031 | 24:9 | the street rewinds with her pulse | Ahdia Bacchus |
 
 ## 310 Ability limit
 
@@ -101,6 +102,8 @@ Abilities: powers. Older codex code: MEC-TIME-POWER.
 | 610-1.1.19.310.032 | 19:31 | weakening control |  |
 | 610-1.1.19.310.033 | 19:143 | every use speeds breakdown |  |
 | 610-1.1.20.310.034 | 20:31 |  |  |
+| 610-1.1.24.310.035 | 24:11 | she has only ever pulled |  |
+| 610-1.1.24.310.036 | 24:13 | "You can't freeze moments. Only delay them." | Ahdia Bacchus |
 
 ## 610 Used
 
@@ -113,6 +116,7 @@ Abilities: powers. Older codex code: MEC-TIME-POWER.
 | 610-1.1.14b.610.005 | 14b:31 | releases |  |
 | 610-1.1.19.610.006 | 19:3 | the whistle stops mid-sound |  |
 | 610-1.1.19.610.007 | 19:47 | released |  |
+| 610-1.1.23.610.008 | 23:107 |  |  |
 
 ## 620 Knows
 

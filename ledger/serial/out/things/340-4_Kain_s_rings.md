@@ -5,7 +5,7 @@ Props: clothing and worn items.
 | Concept | Book 1 count |
 |---|---|
 | 220 Wears | 3 |
-| 610 Used | 13 |
+| 610 Used | 14 |
 
 ## 220 Wears
 
@@ -32,3 +32,4 @@ Props: clothing and worn items.
 | 340-4.1.17.610.011 | 17:207 | on the glass | Harding Kain |
 | 340-4.1.17.610.012 | 17:263 |  | Harding Kain |
 | 340-4.1.17.610.013 | 17:305 |  | Harding Kain |
+| 340-4.1.21.610.014 | 21:245 |  | Harding Kain |

@@ -4,20 +4,22 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 3 |
-| 110 Named | 80 |
-| 200 Fact | 13 |
-| 210 Looks | 5 |
+| 100 On the page | 9 |
+| 110 Named | 120 |
+| 200 Fact | 18 |
+| 210 Looks | 11 |
 | 220 Wears | 6 |
-| 230 Body | 2 |
-| 240 Mind | 19 |
-| 400 Speaks | 70 |
-| 500 Relationship | 12 |
-| 600 Acts | 43 |
-| 610 Used | 26 |
+| 230 Body | 14 |
+| 240 Mind | 25 |
+| 300 Uses ability | 2 |
+| 400 Speaks | 83 |
+| 500 Relationship | 13 |
+| 600 Acts | 61 |
+| 610 Used | 31 |
 | 620 Knows | 14 |
-| 630 Setup | 5 |
-| 800 Theme | 14 |
+| 630 Setup | 8 |
+| 640 Payoff | 1 |
+| 800 Theme | 15 |
 
 ## 100 On the page
 
@@ -26,10 +28,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-23.1.07.100.001 | 7:41 | lines 41 to 71 |  |
 | 100-23.1.08.100.002 | 8:16 | lines 16 to 40 |  |
 | 100-23.1.17.100.003 | 17:1 | lines 1 to 311 |  |
+| 100-23.1.21.100.004 | 21:189 | lines 189 to 287 |  |
+| 100-23.1.22.100.005 | 22:7 | lines 7 to 95 |  |
+| 100-23.1.22.100.006 | 22:171 | line 171 |  |
+| 100-23.1.23.100.007 | 23:201 | lines 201 to 237 |  |
+| 100-23.1.24.100.008 | 24:161 | lines 161 to 171 |  |
+| 100-23.1.25.100.009 | 25:1 | lines 1 to 97 |  |
 
 ## 110 Named
 
-5:27, 5:28, 5:30, 5:31, 5:32, 7:43, 7:47, 7:48, 7:49, 7:68, 8:17, 9:8, 9:10, 9:12, 9:19, 9:47, 12:15, 13:27, 13:85, 13:97, 13:131, 13:133, 14a:15, 14b:183, 14b:187, 14b:189, 14b:217, 14b:225, 14b:229, 14b:235, 15:5, 17:3, 17:7, 17:9, 17:11, 17:13, 17:17, 17:27, 17:29, 17:41, 17:43, 17:57, 17:63, 17:67, 17:69, 17:73, 17:81, 17:83, 17:89, 17:93, 17:97, 17:99, 17:101, 17:103, 17:105, 17:109, 17:111, 17:115, 17:119, 17:125, 17:135, 17:139, 17:157, 17:163, 17:165, 17:169, 17:173, 17:175, 17:181, 17:197, 17:201, 17:225, 17:229, 17:245, 17:251, 17:301, 18:3, 18:7, 18:145, 19:163
+5:27, 5:28, 5:30, 5:31, 5:32, 7:43, 7:47, 7:48, 7:49, 7:68, 8:17, 9:8, 9:10, 9:12, 9:19, 9:47, 12:15, 13:27, 13:85, 13:97, 13:131, 13:133, 14a:15, 14b:183, 14b:187, 14b:189, 14b:217, 14b:225, 14b:229, 14b:235, 15:5, 17:3, 17:7, 17:9, 17:11, 17:13, 17:17, 17:27, 17:29, 17:41, 17:43, 17:57, 17:63, 17:67, 17:69, 17:73, 17:81, 17:83, 17:89, 17:93, 17:97, 17:99, 17:101, 17:103, 17:105, 17:109, 17:111, 17:115, 17:119, 17:125, 17:135, 17:139, 17:157, 17:163, 17:165, 17:169, 17:173, 17:175, 17:181, 17:197, 17:201, 17:225, 17:229, 17:245, 17:251, 17:301, 18:3, 18:7, 18:145, 19:163, 21:15, 21:27, 21:29, 21:43, 21:103, 21:147, 21:149, 21:153, 21:189, 21:207, 21:209, 21:225, 21:233, 21:237, 21:241, 21:245, 21:253, 21:255, 21:261, 21:279, 22:7, 22:57, 22:77, 22:171, 23:39, 23:41, 23:57, 23:63, 23:73, 23:79, 23:115, 23:145, 23:163, 23:201, 24:69, 24:95, 24:99, 24:163, 25:29, 25:93
 
 ## 200 Fact
 
@@ -48,6 +56,11 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-23.1.17.200.011 | 17:173 | isolates people |  |
 | 100-23.1.17.200.012 | 17:237 | results over source |  |
 | 100-23.1.18.200.013 | 18:3 | said to be moving product |  |
+| 100-23.1.21.200.014 | 21:199 | collects ancient artifacts |  |
+| 100-23.1.21.200.015 | 21:209 | has a place near Marseille |  |
+| 100-23.1.22.200.016 | 22:9 | enjoys being looked at |  |
+| 100-23.1.22.200.017 | 22:35 | sees people as equipment |  |
+| 100-23.1.23.200.018 | 23:45 | "A monster with a grudge." |  |
 
 ## 210 Looks
 
@@ -58,6 +71,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-23.1.07.210.003 | 7:42 | rotund, stubby ringed fists, three-piece gray suit, black shirt, "hair-hat" |  |
 | 100-23.1.07.210.004 | 7:51 | jaunty |  |
 | 100-23.1.17.210.005 | 17:17 | laced fingers over a waistcoat |  |
+| 100-23.1.21.210.006 | 21:189 | shirtsleeves |  |
+| 100-23.1.22.210.007 | 22:35 | chin up |  |
+| 100-23.1.22.210.008 | 22:171 | red-gold chest, flickering eyes, smiling |  |
+| 100-23.1.23.210.009 | 23:201 | twenty feet, translucent skin, the Heart like a coal |  |
+| 100-23.1.24.210.010 | 24:65 | twenty feet and more, translucent, the Heart like a second sun |  |
+| 100-23.1.25.210.011 | 25:93 | fist up, like a photograph |  |
 
 ## 220 Wears
 
@@ -76,6 +95,18 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|---|---|
 | 100-23.1.08.230.001 | 8:17 | tied up | Kain's men at the docks |
 | 100-23.1.13.230.002 | 13:133 | hauled clear |  |
+| 100-23.1.21.230.003 | 21:253 | wrist behind his shoulder blade |  |
+| 100-23.1.21.230.004 | 21:263 | bound |  |
+| 100-23.1.22.230.005 | 22:7 | zip-tied, spinning |  |
+| 100-23.1.22.230.006 | 22:77 | freed |  |
+| 100-23.1.22.230.007 | 22:171 | bonded with the Heart |  |
+| 100-23.1.23.230.008 | 23:41 | transforming |  |
+| 100-23.1.23.230.009 | 23:79 | being consumed |  |
+| 100-23.1.23.230.010 | 23:83 | muscle and bone growth |  |
+| 100-23.1.23.230.011 | 23:87 | rejecting the change, dying |  |
+| 100-23.1.23.230.012 | 23:91 | catastrophic cellular stress |  |
+| 100-23.1.24.230.013 | 24:65 | too many joints |  |
+| 100-23.1.24.230.014 | 24:163 | stopped at twenty-three feet |  |
 
 ## 240 Mind
 
@@ -100,6 +131,19 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-23.1.17.240.017 | 17:261 | unsettled |  |
 | 100-23.1.17.240.018 | 17:283 | weighs it |  |
 | 100-23.1.17.240.019 | 17:311 | wary, uses her anyway |  |
+| 100-23.1.21.240.020 | 21:193 | interested |  |
+| 100-23.1.21.240.021 | 21:209 | vain |  |
+| 100-23.1.21.240.022 | 21:225 | proud |  |
+| 100-23.1.21.240.023 | 21:233 | cold |  |
+| 100-23.1.21.240.024 | 21:251 | surprised |  |
+| 100-23.1.22.240.025 | 22:35 | not frightened, wants to buy it |  |
+
+## 300 Uses ability
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-23.1.24.300.001 | 24:71 | fist through a building | Kain's growth and strength |
+| 100-23.1.24.300.002 | 24:99 | throws a car into a bank | Kain's growth and strength |
 
 ## 400 Speaks
 
@@ -175,6 +219,19 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-23.1.17.400.068 | 17:297 | CADENS? |  |
 | 100-23.1.17.400.069 | 17:303 | You know something about them. |  |
 | 100-23.1.17.400.070 | 17:307 | I'll have Jericho proceed as planned, |  |
+| 100-23.1.21.400.071 | 21:189 | Ms. Clement, |  |
+| 100-23.1.21.400.072 | 21:193 | Not at all, not at all. |  |
+| 100-23.1.21.400.073 | 21:209 | I know, |  |
+| 100-23.1.21.400.074 | 21:215 | A woman who understands priorities. I like that. |  |
+| 100-23.1.21.400.075 | 21:225 | To see the sunset, |  |
+| 100-23.1.21.400.076 | 21:229 | Dr. Jericho, take a break. We have a guest. |  |
+| 100-23.1.21.400.077 | 21:233 | Can wait, |  |
+| 100-23.1.21.400.078 | 21:237 | Ten minutes, |  |
+| 100-23.1.21.400.079 | 21:241 | So, |  |
+| 100-23.1.21.400.080 | 21:245 | The Tamois Heart, |  |
+| 100-23.1.21.400.081 | 21:251 | What— |  |
+| 100-23.1.21.400.082 | 21:261 | Who are you people? |  |
+| 100-23.1.21.400.083 | 21:265 | You have no idea who you're robbing— |  |
 
 ## 500 Relationship
 
@@ -192,6 +249,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-23.1.17.500.010 | 17:99 | kept for having answers | Reed, Kain's aide |
 | 100-23.1.17.500.011 | 17:271 | offers partnership | The woman on Kain's credenza phone |
 | 100-23.1.17.500.012 | 17:307 | deal made | The woman on Kain's credenza phone |
+| 100-23.1.21.500.013 | 21:189 | keeps her hand too long | Leah Turner |
 
 ## 600 Acts
 
@@ -240,6 +298,24 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-23.1.17.600.041 | 17:291 |  |  |
 | 100-23.1.17.600.042 | 17:297 | guesses CADENS |  |
 | 100-23.1.17.600.043 | 17:307 | agrees to proceed |  |
+| 100-23.1.21.600.044 | 21:189 | greets Leah early | Sophie Clement (Leah's cover) |
+| 100-23.1.21.600.045 | 21:215 | touches her back; invites her to his office |  |
+| 100-23.1.21.600.046 | 21:229 | dismisses him |  |
+| 100-23.1.21.600.047 | 21:237 |  |  |
+| 100-23.1.21.600.048 | 21:241 | shows the case |  |
+| 100-23.1.21.600.049 | 21:261 | demands who |  |
+| 100-23.1.21.600.050 | 21:265 | threatens |  |
+| 100-23.1.21.600.051 | 21:279 | called security |  |
+| 100-23.1.22.600.052 | 22:9 | revolves |  |
+| 100-23.1.22.600.053 | 22:57 | stops tracking the fight |  |
+| 100-23.1.22.600.054 | 22:59 | looks only at the case | The Heart of Tamois |
+| 100-23.1.22.600.055 | 22:89 | on hands and knees |  |
+| 100-23.1.22.600.056 | 22:95 | free |  |
+| 100-23.1.22.600.057 | 22:171 | walks through walls |  |
+| 100-23.1.23.600.058 | 23:47 | smashing through the city |  |
+| 100-23.1.23.600.059 | 23:51 | razing Caledonia block by block |  |
+| 100-23.1.23.600.060 | 23:153 | destroying everything |  |
+| 100-23.1.23.600.061 | 23:201 |  |  |
 
 ## 610 Used
 
@@ -271,6 +347,11 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-23.1.17.610.024 | 17:305 |  | Kain's rings |
 | 100-23.1.17.610.025 | 17:311 | fifteenth viewing | Kain's parking-structure footage |
 | 100-23.1.18.610.026 | 18:145 |  |  |
+| 100-23.1.21.610.027 | 21:207 |  | Impunity of the powerful |
+| 100-23.1.21.610.028 | 21:245 |  | Kain's rings |
+| 100-23.1.23.610.029 | 23:41 | integrated | The Heart of Tamois |
+| 100-23.1.24.610.030 | 24:69 |  | The Heart of Tamois |
+| 100-23.1.25.610.031 | 25:57 |  |  |
 
 ## 620 Knows
 
@@ -300,6 +381,15 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-23.1.17.630.003 | 17:145 | wants them overconfident | The trap at District 7 |
 | 100-23.1.17.630.004 | 17:229 | create something to stop the enhanced | The Heart will be used on people |
 | 100-23.1.17.630.005 | 17:245 | Ruth must watch her team fall apart | The trap at District 7 |
+| 100-23.1.21.630.006 | 21:211 | may have read up on her |  |
+| 100-23.1.21.630.007 | 21:237 | "making me a god" | Kain wants to supply god-like power |
+| 100-23.1.21.630.008 | 21:245 | mass-produced power | Kain wants to supply god-like power |
+
+## 640 Payoff
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-23.1.22.640.001 | 22:171 | the Heart sunk in his chest | Kain takes the Heart |
 
 ## 800 Theme
 
@@ -319,3 +409,4 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-23.1.17.800.012 | 17:173 |  | Impunity of the powerful |
 | 100-23.1.17.800.013 | 17:231 |  | Power without oversight |
 | 100-23.1.17.800.014 | 17:283 | the cost carried by others | Impunity of the powerful |
+| 100-23.1.21.800.015 | 21:245 |  | Power without oversight |

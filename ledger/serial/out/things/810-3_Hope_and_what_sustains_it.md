@@ -4,7 +4,7 @@ Themes. Older codex code: THM-HOPE-AND-WHAT-SUSTAINS-IT.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 13 |
+| 800 Theme | 18 |
 
 ## 800 Theme
 
@@ -23,3 +23,8 @@ Themes. Older codex code: THM-HOPE-AND-WHAT-SUSTAINS-IT.
 | 810-3.1.19.800.011 | 19:73 | "to believe" | Ahdia Bacchus |
 | 810-3.1.20.800.012 | 20:233 | dying to give them hope | Ruth Carter |
 | 810-3.1.20.800.013 | 20:253 | "Hope." | Ruth Carter |
+| 810-3.1.21.800.014 | 21:125 |  | The Go Squad |
+| 810-3.1.21.800.015 | 21:129 |  | The Go Squad |
+| 810-3.1.21.800.016 | 21:131 | loved for a power they lost | The Go Squad |
+| 810-3.1.21.800.017 | 21:133 |  | The Go Squad |
+| 810-3.1.22.800.018 | 22:157 | "We see you." | The woman in the bathrobe |

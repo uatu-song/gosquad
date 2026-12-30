@@ -4,14 +4,14 @@ Organizations: business, politics, crime. Older codex code: ORG-TRIOMF.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 4 |
-| 200 Fact | 2 |
+| 110 Named | 5 |
+| 200 Fact | 3 |
 | 610 Used | 1 |
 | 630 Setup | 1 |
 
 ## 110 Named
 
-6:40, 17:9, 17:11, 17:115
+6:40, 17:9, 17:11, 17:115, 21:267
 
 ## 200 Fact
 
@@ -19,6 +19,7 @@ Organizations: business, politics, crime. Older codex code: ORG-TRIOMF.
 |---|---|---|---|
 | 530-3.1.17.200.001 | 17:9 | writes the military catalog |  |
 | 530-3.1.17.200.002 | 17:11 | taken public by Kain |  |
+| 530-3.1.21.200.003 | 21:267 | Kain is its executive |  |
 
 ## 610 Used
 

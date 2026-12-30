@@ -4,7 +4,7 @@ Abilities: trained skills.
 
 | Concept | Book 1 count |
 |---|---|
-| 300 Uses ability | 24 |
+| 300 Uses ability | 31 |
 
 ## 300 Uses ability
 
@@ -34,3 +34,10 @@ Abilities: trained skills.
 | 620-4.1.18.300.022 | 18:105 | goes low | Ben Bukowski |
 | 620-4.1.19.300.023 | 19:25 |  | Ahdia Bacchus |
 | 620-4.1.19.300.024 | 19:49 |  | Ahdia Bacchus |
+| 620-4.1.21.300.025 | 21:253 | pins him | Leah Turner |
+| 620-4.1.22.300.026 | 22:19 |  | Leah Turner |
+| 620-4.1.22.300.027 | 22:23 | in the smoke | The Go Squad |
+| 620-4.1.22.300.028 | 22:29 | heel to the sternum | Leah Turner |
+| 620-4.1.22.300.029 | 22:45 | in the clear against rifles | The Go Squad |
+| 620-4.1.22.300.030 | 22:49 | bookcase | Ben Bukowski |
+| 620-4.1.22.300.031 | 22:93 | eleven jumps | Tess Whitford, Tess's teleportation (by FAERIS) |

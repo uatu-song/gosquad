@@ -4,8 +4,8 @@ Themes. Older codex code: THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH.
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 5 |
-| 800 Theme | 15 |
+| 610 Used | 8 |
+| 800 Theme | 17 |
 
 ## 610 Used
 
@@ -16,6 +16,9 @@ Themes. Older codex code: THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH.
 | 810-7.1.12.610.003 | 12:69 |  | Tess Whitford |
 | 810-7.1.14b.610.004 | 14b:235 |  | Ahdia Bacchus |
 | 810-7.1.18.610.005 | 18:113 |  | Ruth Carter |
+| 810-7.1.21.610.006 | 21:129 | wouldn't take payment | Leah Turner |
+| 810-7.1.23.610.007 | 23:149 | won't ask someone to die for them | Ben Bukowski |
+| 810-7.1.23.610.008 | 23:151 |  | Ahdia Bacchus |
 
 ## 800 Theme
 
@@ -36,3 +39,5 @@ Themes. Older codex code: THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH.
 | 810-7.1.20.800.013 | 20:167 | "I wouldn't." | Ruth Carter |
 | 810-7.1.20.800.014 | 20:215 | can't stand watching people get hurt | Ahdia Bacchus |
 | 810-7.1.20.800.015 | 20:235 | "Fixing everything" | Ahdia Bacchus |
+| 810-7.1.23.800.016 | 23:165 | already asking to deploy | Ahdia Bacchus |
+| 810-7.1.24.800.017 | 24:87 |  | Ahdia Bacchus |

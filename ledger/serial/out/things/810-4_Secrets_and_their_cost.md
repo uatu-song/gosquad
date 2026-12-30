@@ -4,7 +4,7 @@ Themes. Older codex code: THM-SECRETS-AND-THEIR-COST.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 27 |
+| 800 Theme | 46 |
 
 ## 800 Theme
 
@@ -37,3 +37,22 @@ Themes. Older codex code: THM-SECRETS-AND-THEIR-COST.
 | 810-4.1.20.800.025 | 20:107 | didn't tell the administrators | Ruth Carter |
 | 810-4.1.20.800.026 | 20:235 | they don't know it's her | Ahdia Bacchus |
 | 810-4.1.20.800.027 | 20:293 | "Don't tell him" | Ahdia Bacchus |
+| 810-4.1.21.800.028 | 21:131 | she'd have to write that post | Tess Whitford |
+| 810-4.1.23.800.029 | 23:1 |  | Ruth Carter |
+| 810-4.1.23.800.030 | 23:25 | a sentence with no pronoun | Ruth Carter |
+| 810-4.1.23.800.031 | 23:57 | withholds the name | Ruth Carter |
+| 810-4.1.23.800.032 | 23:61 |  | Ruth Carter |
+| 810-4.1.23.800.033 | 23:91 |  | Ruth Carter |
+| 810-4.1.23.800.034 | 23:121 |  | Ruth Carter |
+| 810-4.1.23.800.035 | 23:135 |  | Ruth Carter |
+| 810-4.1.23.800.036 | 23:137 | "we have a right to know" | Victor Hernandez |
+| 810-4.1.23.800.037 | 23:139 | watched from a bunker while they fought | Ruth Carter |
+| 810-4.1.24.800.038 | 24:141 |  | Ahdia Bacchus |
+| 810-4.1.24.800.039 | 24:151 | hides the cost | Ahdia Bacchus |
+| 810-4.1.25.800.040 | 25:9 |  | Ruth Carter |
+| 810-4.1.25.800.041 | 25:47 |  |  |
+| 810-4.1.25.800.042 | 25:51 |  | Victor Hernandez |
+| 810-4.1.25.800.043 | 25:55 | lets the wrong number stand | Ruth Carter |
+| 810-4.1.25.800.044 | 25:65 | "I asked her not to." | Ahdia Bacchus |
+| 810-4.1.25.800.045 | 25:69 |  | Ahdia Bacchus |
+| 810-4.1.25.800.046 | 25:85 |  | Ruth Carter |
