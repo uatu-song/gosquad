@@ -1027,3 +1027,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Joe finds the Leah arrest and rescue (moves 17 and 18) superfluous and therefore bloat. They probably need revisiting to be more impactful, to have any necessity to exist. Not cut; flagged to revisit. Context: asked what causal impact the scenes have on the rest of the story beyond character moments, most of the answer was hooks nothing yet depends on.
 
 **Filed:** book-level
+
+## 2026-12-30: Move 17 rework: a police roundup, and Leah is caught up in it (B-0419)
+
+**Joe, verbatim:** "Okay then sounds Like we need a drastic escalation in police tactics. They do a roundup and Leah gets caught up in it. Maybe wild cheese. In civilian clothes, she notices a demonstration being dealt with excessive force. She can't stand by and watch, and sticks her nose in where it doesn't belong. She gets rounded up."
+
+**Ruled:** Move 17 needs a drastic escalation in police tactics. They do a roundup and Leah gets caught up in it. In civilian clothes, she notices a demonstration being dealt with by excessive force. She can't stand by and watch, and sticks her nose in where it doesn't belong. She gets rounded up. This replaces the arrest in her coffee shop. ("Maybe wild cheese" in the message is not understood; asked.)
+
+**Filed:** ARCS:CHR-LEAH; amends B-0410
