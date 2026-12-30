@@ -95,7 +95,7 @@ Beats and rulings, not finished pages.
 | 100-55.2.v00.400.002 | PROVISIONAL move 9 11 | Speaks | makes her case, it doesn't stop with Geneva, everyone is in danger |  |
 | 100-55.2.v00.500.004 | PROVISIONAL move 9 11 | Relationship | Bourn has to make her case | Ruth Carter |
 | 100-55.2.v00.800.004 | PROVISIONAL move 9 11 | Theme | nobody knows who can do what with access | Power without oversight |
-| 100-55.2.v00.400.003 | PROVISIONAL move 9 12 | Speaks | what she wants, a doctor with a reason to be in the building |  |
+| 100-55.2.v00.400.003 | PROVISIONAL move 9 12 | Speaks | what she wants, Ruth inside the building, looking |  |
 | 100-55.2.v00.500.005 | PROVISIONAL move 9 12 | Relationship | her answer is not set here | Ruth Carter |
 | 100-55.2.v00.620.002 | PROVISIONAL move 9 12 | Knows | doesn't know what Ruth would be looking for |  |
 | 100-55.2.v00.500.006 | PROVISIONAL move 10 2 | Relationship | hidden | Ruth Carter |

@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 850-P5.2.v00.650.001 | PROVISIONAL move 10 1 | Occurs | line 1 | Ruth Carter, Dr. Ryu Matsuda, Tess Whitford |
+| 850-P5.2.v00.650.001 | PROVISIONAL move 10 1 | Occurs | line 1 | Ruth Carter, Tess Whitford |

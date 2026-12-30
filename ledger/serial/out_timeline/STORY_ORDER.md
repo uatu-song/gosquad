@@ -1511,7 +1511,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2030.010** Ruth's first day inside CADENS, knowing why (920-P69; before/after only; PROVISIONAL)
 - Placed by: M10 1 to 3
-- Shown: Book 2 move 10 1-3 PROVISIONAL (Ruth Carter, Dr. Ryu Matsuda, Tess Whitford, Director Harriet Bourn, CADENS staff)
+- Shown: Book 2 move 10 1-3 PROVISIONAL (Ruth Carter, Tess Whitford, Director Harriet Bourn, CADENS staff)
 
 **T5.2030.020** The chief takes the hall; Ruth sees it on the screens, Tess through a window (920-P58; before/after only; PROVISIONAL)
 - Placed by: M10 4 and 5

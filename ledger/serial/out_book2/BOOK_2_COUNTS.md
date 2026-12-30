@@ -3,7 +3,7 @@
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 37: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 5, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 493 in force (310 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 494 in force (311 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -15,10 +15,10 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 5 | 21 | 5 |  |
-| 100-2 | Ruth Carter | 5 | 50 | 21 |  |
+| 100-2 | Ruth Carter | 5 | 51 | 21 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
-| 100-12 | Ahdia Bacchus | 30 | 113 | 5 |  |
+| 100-12 | Ahdia Bacchus | 30 | 114 | 4 |  |
 | 100-16 | Ben Bukowski | 19 | 21 | 5 |  |
 | 100-19 | Tess Whitford | 16 | 30 | 6 |  |
 | 100-20 | Victor Hernandez | 8 | 23 | 5 |  |
@@ -27,7 +27,7 @@
 | 100-23 | Harding Kain | 1 | 34 | 2 |  |
 | 100-32 | Chief John Whitford | 1 | 8 | 3 |  |
 | 100-55 | Director Harriet Bourn | 19 | 23 | 7 |  |
-| 100-66 | Dr. Ryu Matsuda | 13 | 28 | 5 |  |
+| 100-66 | Dr. Ryu Matsuda | 13 | 28 | 4 |  |
 | 100-76 | The Secretary of Defense | 1 | 8 |  |  |
 | 100-P1 | Korede Owolowo | 13 | 34 |  |  |
 | 100-P2 | Leta Owolowo | 4 | 18 |  |  |
@@ -102,10 +102,11 @@
 | 220-7 | HUD visor |  | 1 | 1 |  |
 | 220-11 | Tess's armor | 1 |  |  |  |
 | 220-P1 | The battlesuit palm button | 1 | 2 | 2 |  |
-| 220-P2 | The squad's battle suits | 6 | 3 | 2 |  |
+| 220-P2 | The squad's battle suits | 6 | 4 | 3 |  |
 | 220-P3 | The suit stripes, one colour per member | 6 | 2 | 1 |  |
 | 220-P4 | The squad's original suits |  | 1 | 3 |  |
 | 220-P5 | The squad's communicators |  | 1 | 4 |  |
+| 220-P6 | The authorization circuitry in the CADENS battle suit |  | 1 | 1 |  |
 
 ## 230 Tech: medical
 
@@ -289,7 +290,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | 2 | 1 | 1 |  |
-| 520-5 | CADENS | 4 | 28 | 4 |  |
+| 520-5 | CADENS | 4 | 29 | 4 |  |
 | 520-7 | CIA |  | 1 |  |  |
 
 ## 530 Organizations: business, politics, crime
@@ -510,13 +511,13 @@
 | 830-9 | Sound words | 1 |  |  |  |
 | 830-11 | Contrast (not this, that) | 8 |  | 2 |  |
 | 830-12 | Paradox | 1 |  | 1 |  |
-| 830-13 | Callback to an earlier page | 11 |  | 5 |  |
+| 830-13 | Callback to an earlier page | 11 |  | 6 |  |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 12 |  | 6 |  |
 | 830-15 | Foreshadowing | 12 |  | 7 |  |
 | 830-16 | Understatement | 1 |  |  |  |
 | 830-18 | Cliffhanger or closing hook | 11 |  | 3 |  |
 | 830-19 | Flashback or playback | 3 |  |  |  |
-| 830-20 | Symbol | 17 |  | 6 |  |
+| 830-20 | Symbol | 17 |  | 7 |  |
 
 ## 840 Craft: point of view
 
@@ -545,7 +546,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 910-1 | The story clock | 26 |  | 8 |  |
+| 910-1 | The story clock | 26 |  | 7 |  |
 
 ## 920 Time: events, in story order
 

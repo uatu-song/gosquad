@@ -77,7 +77,7 @@ Beats and rulings, not finished pages.
 | 100-66.2.r00.900.027 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
 | 100-66.2.r00.900.028 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (8)
+## Ratified PROVISIONALLY, expected to change, counted apart (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -87,5 +87,4 @@ Beats and rulings, not finished pages.
 | 100-66.2.v00.500.001 | PROVISIONAL move 8 6 | Relationship | doctor to doctor | Ruth Carter |
 | 100-66.2.v00.860.001 | PROVISIONAL move 8 6 | Makes a joke | gets it wrong socially by being too interested | Awkwardness |
 | 100-66.2.v00.400.003 | PROVISIONAL move 8 7 | Speaks | no buttons |  |
-| 100-66.2.v00.600.002 | PROVISIONAL move 10 1 | Acts | walks her through three doors, the only credential she has |  |
-| 100-66.2.v00.600.003 | PROVISIONAL move 11 1 | Acts | introduces them |  |
+| 100-66.2.v00.600.002 | PROVISIONAL move 11 1 | Acts | introduces them |  |

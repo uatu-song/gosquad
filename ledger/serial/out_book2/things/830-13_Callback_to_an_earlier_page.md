@@ -18,7 +18,7 @@ Beats and rulings, not finished pages.
 | 830-13.2.b00.650.010 | hall afterward 9 | Occurs | The counter on it is climbing |  |
 | 830-13.2.b00.650.011 | tearing 10 | Occurs | Back to the same window |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (5)
+## Ratified PROVISIONALLY, expected to change, counted apart (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -27,3 +27,4 @@ Beats and rulings, not finished pages.
 | 830-13.2.v00.650.003 | PROVISIONAL move 9 5 | Occurs | what comes out is one of his |  |
 | 830-13.2.v00.650.004 | PROVISIONAL move 9 6c | Occurs | to bring them back to their roots |  |
 | 830-13.2.v00.650.005 | PROVISIONAL move 9 6d | Occurs | the whiteboard nobody could read |  |
+| 830-13.2.v00.650.006 | PROVISIONAL move 10 1 | Occurs | the one she shucked off on the roof |  |

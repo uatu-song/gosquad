@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P69.2.v00.650.001 | PROVISIONAL move 10 1 | Occurs | 1 to 3 | Ruth Carter, Dr. Ryu Matsuda, Tess Whitford, Director Harriet Bourn, CADENS staff |
+| 920-P69.2.v00.650.001 | PROVISIONAL move 10 1 | Occurs | 1 to 3 | Ruth Carter, Tess Whitford, Director Harriet Bourn, CADENS staff |
