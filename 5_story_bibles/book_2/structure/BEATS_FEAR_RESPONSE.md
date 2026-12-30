@@ -201,6 +201,55 @@ Joe: "finish all of them to complete the move." This covers the aftermath in the
 
 After this: the ten shots of the tearing (below).
 
+### Move 8: the morning after (Leah's counter, Ahdia benched, Ben held) — beats PROPOSED by Claude 2026-12-30 on Joe's "okay, go to 11 and we'll work from there"; NOT ratified
+
+Rests on: the ten tearing shots sit right after the shot, then this. Eidolon is hidden, the reader sees effects and not the cause. Eidolon amplifies fear that is already there. Ryu diagnoses and explains why Ahdia cannot use her powers for now; the drain runs whether or not she rewinds, and that paradox fascinates him. Dictator news is dropped casually. Claude's, unruled: Leah's counter as the place the fear first shows; why Ben is held; that Ryu tells Ruth about the rewind.
+
+1. THE COFFEE SHOP, EARLY. Leah opens. The TV over the counter is on the hall, the same eleven seconds on a loop. She mutes it and leaves the picture.
+2. The regulars come in wrong. The two cops who order from her every morning (the debate set them up) take the table facing the door instead of the window. A man leaves his change. A woman asks if the back exit is unlocked.
+3. A kid reaches into his backpack for his wallet. One of the cops has his hand on his holster before he knows he moved it. Everybody sees. Nobody says anything. The cop looks at his own hand.
+4. The TV, still muted, crawl only: the candidate, then "in other news" a head of state who has missed three public events. Leah turns it off.
+5. THE PENTHOUSE. Ahdia in bed, out. Ryu has not left; same clothes, lunch bag empty. He reads Ruth a number and it is lower than last night's.
+6. Ryu explains it to Ruth, doctor to doctor, and gets it wrong socially by being too interested. She tried to take it back. The clock would not stop for her and she spent what she had left trying. She cannot use any of it for the time being. And the part that he cannot leave alone: she drains at the same rate whether she rewinds or not.
+7. Ruth: so no buttons. Ryu: no buttons. Ruth looks at the palm of her own glove.
+8. A PRECINCT INTERVIEW ROOM. Ben, still in the security blazer, second coffee untouched. A detective wants to know what he saw on the catwalk. He saw an empty rig and no way in or out. He knows exactly one group of people who come and go like that. He says he saw nothing. They do not let him leave.
+
+### Move 9: Victor gets Ben out; Ruth takes the chair — beats PROPOSED by Claude 2026-12-30; NOT ratified
+
+Rests on: the squad goes back to basics with Ahdia out; Firas haunts Ruth; Kain is not a candidate until Geneva is dead, then he just announces, as an independent; Bourn comes to Ruth through back channels. Claude's, unruled: that Victor is the one who frees Ben and how; that the announcement lands here; Ryu as the back channel.
+
+1. THE PRECINCT LOBBY. Victor, who walked out of this building yesterday with a summons, walks back in with a legal-aid lawyer from the community center and a box of pastries for the desk. He knows the desk sergeant's kid by name.
+2. Ben comes out. Neither of them makes anything of it. Ben: "You didn't have to." Victor: "Leah did it for me." It is the first time the two men who disagreed loudest are on the same side of something.
+3. The lobby TV: Harding Kain at a podium, no party behind him, announcing. He says the dead woman's name twice. The desk sergeant turns it up. Ben and Victor watch a man who should be dead ask for their vote.
+4. THE PENTHOUSE, the whole squad for the first time in the book, minus Ahdia behind her door. Ruth tells them what Ryu told her. Nobody has a button anymore.
+5. Nobody wants the next sentence. Ruth says it: they do it the way they did before. She starts to say how and what comes out is one of his. She hears it and stops.
+6. Ben objects, on tactics. Victor answers him before Ruth has to, and then stands where he is, next to her. From here on that is where he stands.
+7. Ryu, at the door, on his way out, awkward: Overseer would like Ms. Bacchus's physician to come in. About her care. He holds out a visitor's badge. It is not about her care.
+
+### Move 10: Ruth goes inside CADENS — beats PROPOSED by Claude 2026-12-30; NOT ratified
+
+Rests on: Bourn knows finding the shooter is a long shot given the clean entry and exit; her hope is Ruth, who gets into headquarters as a liaison and works as a secret investigator, watching for anyone she suspects; Bourn does not trust her own people (Claude's, from the hall beats). Claude's, unruled: the cover (Ahdia's physician); Tess in Ruth's ear; the police taking the case as the other side's overreach.
+
+1. CADENS HQ. Ruth in civilian clothes and a visitor's badge, walked through three doors by Ryu. In her ear, Tess, from the couch, reading her the floor plan off something she should not have.
+2. BOURN'S OFFICE. Door shut, blinds. Bourn does not sit behind the desk. The crossed-out page from Geneva's speech is on it, in a sleeve.
+3. Bourn says it plain: whoever did it left nothing, and people who leave nothing work somewhere like here. She cannot ask her own floor. She is asking a doctor with a reason to be in the building once a week.
+4. Ruth asks what she is looking for. Bourn does not know. Anyone who looks at her too long, or not at all.
+5. Ruth says yes too fast, and both of them notice. It is the first decision she has made as the one in the chair and she made it alone.
+6. A WALL OF SCREENS on the way out. Chief Whitford at a press conference: Caledonia PD has taken the convention hall and everything in it. Federal partners thanked and shown the door. Cut to Kain, praising the chief by first name.
+7. Tess, in her ear, goes quiet for the first time. Then: "That's my dad." Ruth keeps walking.
+
+### Move 11: Jericho helps — beats PROPOSED by Claude 2026-12-30; NOT ratified
+
+Checked first: what is ruled about Jericho (hired by Bourn after Book 1 as the cataclysm expert; the brief exposition source; may appear through an overt and seemingly helpful act; the reader has no clue; suspicion is drawn at first to Tess because she teleports with the drones). Claude's, unruled: that his help is the thing that turns the suspicion on Tess; that the chance nobody sees is the chief's grab.
+
+1. A CADENS LAB, glass on three sides. Ryu introduces Ruth to the man Bourn hired after last year: Dr. Raz Jericho. Rumpled, kind, delighted to have a visitor. He offers her the good chair.
+2. Ruth asks her question sideways, as Ahdia's doctor: how does a person get into a sealed room and out again. He treats it as a lovely problem. He draws it on the glass.
+3. His answer, courteous and complete: nobody can, except by the drones. He names how many exist. He is sorry to say that not all of them are in the building.
+4. Ruth does the arithmetic on her own face. In her ear, Tess has heard all of it. Neither speaks.
+5. He walks her to the door himself and hopes Ms. Bacchus is resting. He means it. He holds the door.
+6. THE PENTHOUSE, NIGHT. Ruth tells the room what the expert said. Everyone works hard at not looking at Tess. Ben looks. He was on that catwalk.
+7. Tess, flat: "Say it." Nobody does. On the muted TV behind them, the chief's press conference replays to an empty couch. Outside, the city is having a quiet night for once.
+
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
 The prologue is brief and oblique and comes before chapter 1. The ten shots below are used right after Geneva is shot, as the full telling. Reading offered by Claude and accepted with "sure": shots 1 to 8 are what already happened; shots 9 and 10 (it feeds; the window, the lock) are the deployment, in the present. To be massaged into place when the book gets there.
