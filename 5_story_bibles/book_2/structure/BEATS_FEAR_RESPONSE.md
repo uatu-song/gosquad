@@ -319,6 +319,8 @@ Joe: "Honestly, maybe we can use this even more. Tess is hiding something, growi
 
 ### Before the ball: dinner at Tess's — PROPOSED, laid out by Claude 2026-12-30, not ratified
 
+TONE (Joe 2026-12-30, B-0387): "like in book 1, the perspective being from Tess's can be a different tone, like a livestreamer" (Book 1 ch21 is told through Tess's video). Reading (Claude's, not set): this covers the Tess stretch, the dinner and the ball; which scenes exactly is Joe's call.
+
 Joe (B-0382): "Tess goes home--Leta joins her eventually. That scene can be conflated with Korede coming over for dinner--they discuss". Ruled 2026-12-29: "after she, Leta, Korede discuss it, they view it as a chance to do some reconnaissance so she scrambles to accept the invite without seeming suspicious." Korede is her date (B-0194). Everything else below is Claude's.
 
 1. TESS'S KITCHEN, evening. She is cooking angrily, knife going. Her phone is face up on the counter for once, and it lights with another missed call from him. She deletes the voicemail unheard with a wet thumb and keeps chopping.

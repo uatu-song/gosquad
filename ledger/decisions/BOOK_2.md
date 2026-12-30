@@ -778,3 +778,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Tess having to go to the ball in a dress can be a reversal of Book 1, where Leah wore a dress to infiltrate and hated it. Leah gets her "revenge". Attached to the end of the Ruth and Tess confrontation ("Ruth works hard at her face. Tess: Don't.").
 
 **Filed:** REL:CHR-LEAH+CHR-TESS, ARCS:CHR-LEAH
+
+## 2026-12-30: Tess's perspective can carry a livestreamer tone (B-0387)
+
+**Joe, verbatim:** "And like in book 1, the perspective being from Tess's can be a different tone, like a livestreamer"
+
+**Ruled:** As in Book 1, where the perspective is Tess's the telling can take a different tone, like a livestreamer. Said about the ball thread (the confrontation, the dinner, the ball); which scenes exactly is not set.
+
+**Filed:** ARCS:CHR-TESS
