@@ -425,3 +425,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Book 2 is told in third person omniscient (Joe recalls ruling it early on; the log only shows a 2026-12-26 sample chapter edited to past tense, third person, omniscient at his direction, never filed as a ruling until now). So the narrator can show the brief Firas flashback when Ahdia slips away.
 
 **Filed:** book-level
+
+## 2026-12-30: How close the narration gets to Ahdia (B-0327)
+
+**Joe, verbatim:** "No, I think the jokes can come out of her mouth and not in the narration. We stay out of her head for the most part, with slight bends with the flashback"
+
+**Ruled:** Ahdia's jokes come out of her mouth, not in the narration. The book stays out of her head for the most part, with slight bends such as the Firas flashback.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0326
