@@ -17,3 +17,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In Book 1 Bellatrix uses Kain, her puppet, initially to gain the Hyper Seed for herself. The rest of the thought is open; Joe asked for suggestions.
 
 **Filed:** REL:CHR-BELLATRIX+CHR-KAIN, ARCS:CHR-BELLATRIX
+
+## 2026-12-29: 9:16 'potential sitting President' line (B-0248)
+
+**Joe, verbatim:** "That line probably is best served to be removed but if it stayed, it's not a disaster considering people, especially fox and the like, are always bandying about celebrities as possible presidential nominees. It could just be something that's not taken seriously. But anyway, better to remove it. I presume you agree with the plot point alteration?"
+
+**Ruled:** The TV line at 9:16 calling Kain a potential sitting President is better removed. If it stayed it would not be a disaster, since pundits float celebrities as nominees and it need not be taken seriously. Page not yet changed.
+
+**Filed:** ARCS:CHR-KAIN
