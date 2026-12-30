@@ -979,3 +979,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Claude's move 18 episode (Korede posts the ball footage, is doxxed and sent away) is definitely unnecessary and is cut. If we don't hear from Korede again in this book in any meaningful way, it's fine: his story ends after the ball. He needs no scene at move 18.
 
 **Filed:** ARCS:CHR-KOREDE
+
+## 2026-12-30: Move 18: Leah is held off-protocol; the squad gets her out without Ahdia (B-0413)
+
+**Joe, verbatim:** "Since she's being detained without charges, she's not being held in the prison. In one of the offices or somewhere clearly not protocol. Victor infiltrates with Ben creating a diversion. Tess cut the camera feed "off screen". The team compensates for Ahdia missing."
+
+**Ruled:** Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.)
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR, ARCS:CHR-BEN, ARCS:CHR-TESS; amends B-0406
