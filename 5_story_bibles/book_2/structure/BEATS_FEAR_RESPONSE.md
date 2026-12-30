@@ -341,6 +341,13 @@ Joe (B-0395): "Treat it like a prom scene with proud parents". Korede does not k
 3. PROM NIGHT. The two of them come out dressed and the squad are the proud parents (Joe). They are stood side by side for pictures. Somebody fixes Korede's collar, somebody tells Tess to stand up straight, somebody is a bit misty. Tess, to Leah's phone: "If you post that." Leah keeps filming.
 4. They are sent off from the door like a couple going to prom: be home by midnight, be careful, a wave.
 
+### Late night: Leah and Ahdia — NOT FULLY LAID OUT; Joe's scene (B-0174, B-0193, and 2026-12-30 B-0401); placement is Claude's holding pick
+
+Joe (B-0401): "It should be a conversation where Ahdia promises she'll be there for everyone, including her. If they're ever in trouble, they can always count on her. Something about having more money than she can buy all the slurpees and twizzlers she wants." This is the set-up for Leah's one phone call at move 17. Ruled earlier: Leah and Ahdia are basically roommates and get a late-night, slice-of-life scene (B-0174); it could highlight Ahdia keeping the squad at arm's length (B-0193). Holding place (Claude's): the night of the prom send-off, after Tess and Korede have left and the penthouse has emptied. Not set: where it sits, and the rest of what they say.
+
+1. THE PENTHOUSE, late. Leah and Ahdia, roommates, up at the same hour. Ahdia in the bathrobe and slippers.
+2. Ahdia makes the promise (Joe), out loud and as a joke first: more money than she can spend on all the slurpees and twizzlers she wants. Then straight: she will be there for everyone, Leah included. If any of them is ever in trouble, they can always count on her.
+
 ### Move 15: the policeman's ball — PROPOSED, laid out by Claude 2026-12-30, not ratified
 
 Rests on (ruled): the ball sits at move 15, where Kain moves to safety beside the Secretary of Defense and Chief Whitford; Tess is a guest and overhears a line that almost sounds like nonsense, which clicks later (B-0222, B-0166); she uncovers that the SecDef and her father are in cahoots (B-0161); something they say alludes to Bourn removing Ruth (B-0206); Korede is her date (B-0194); the narrative does not reveal the machinations, only the blindness of the people going through them (B-0211). Everything else below is Claude's.
@@ -375,9 +382,9 @@ Rests on (ruled): Ahdia appears quiet at 12, 15 and 17 (B-0151); Ryu is her supp
 1. LEAH'S NEW SHOP by the cordon, morning. Ben's clip is on the shop television with FAKE NEWS under it. At the end of the clip, on the kerb, a woman holds a phone out to him. A cop waiting on his order looks at the screen, then at her.
 2. OFFICER WEBB comes in. He is polite. He orders, reads her name tag, and asks her to put his name on the cup. She has to write it. He asks, pleasantly, about the free coffee on the cordon the other day, and all those names she took.
 3. He walks her out with a hand on her elbow, past her new manager, past the lids. She could put him through the pastry case and does not, because a barista could not. The cuffs go on outside.
-4. THE STATION, the same desk where she bailed Victor out. Her one call goes to the penthouse, to her roommate. INTERCUT: Ahdia's phone ringing on an empty bed. No bathrobe. No slippers. It rings out.
+4. THE STATION, the same desk where she bailed Victor out. One call. (Joe 2026-12-30, B-0401.) She does not call Victor: he runs a non-profit and has no money. She thinks she is choosing wisely, and calls Ahdia, who promised. INTERCUT: Ahdia's phone ringing on an empty bed. No bathrobe. No slippers. It rings out. No dice.
 5. At the penthouse door, Ryu lets himself in with the treatment case, hears the phone, sees the bed, and is not surprised. He sits down to wait. He does not answer it.
-6. Victor comes for her. The same bench, the other way round. He does not make the joke. Outside, walking, he says the thing he has been building to, about the two of them, and she cuts across it: this is what she meant. This, right here. She keeps walking. He keeps up.
+6. Victor comes for her anyway (how he hears, and what it costs a man with no money, are not set). The same bench, the other way round. He does not make the joke. Outside, walking, he says the thing he has been building to, about the two of them, and she cuts across it: this is what she meant. This, right here. She keeps walking. He keeps up.
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 

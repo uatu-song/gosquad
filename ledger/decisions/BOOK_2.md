@@ -883,3 +883,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Where Ben's evidence is turned on him, the words are "Fake news!", not "conspiracy theory".
 
 **Filed:** ARCS:CHR-BEN; amends B-0199
+
+## 2026-12-30: Ahdia's promise to Leah sets up the unanswered call at move 17 (B-0401)
+
+**Joe, verbatim:** ""Her one call goes to her roommate at the penthouse. Cut to Ahdia's phone ringing on an empty bed." This can be set up better. Did they have their late night chat yet? It should be a conversation where Ahdia promises she'll be there for everyone, including her. If they're ever in trouble, they can always count on her. Something about having more money than she can buy all the slurpees and twizzlers she wants. So when Leah comes to the phone in this scene, instead of calling Victor, who has no money as a non-profit operator, she thinks she chooses wisely to call Ahdia. No dice."
+
+**Ruled:** The Leah and Ahdia late-night chat comes before move 17 and holds a promise: Ahdia says she will be there for everyone, Leah included; if they are ever in trouble they can always count on her; something about having more money than she can spend on all the slurpees and twizzlers she wants. So at the station Leah, instead of calling Victor (no money, a non-profit operator), thinks she chooses wisely and calls Ahdia. No dice.
+
+**Filed:** REL:CHR-AHDIA+CHR-LEAH, ARCS:CHR-LEAH, ARCS:CHR-AHDIA
