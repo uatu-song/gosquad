@@ -1406,3 +1406,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** At move 20 Ruth is exposed, and Eidolon targets her.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-20
+
+## 2026-12-30: Move 20: Ruth comes back from Jericho and inexplicably tries to disband the team (B-0471)
+
+**Joe, verbatim:** "After her conversation with Jericho, she arrives back at the penthouse. She inexplicably tries to tell the team they need to disband."
+
+**Ruled:** After her conversation with Jericho, Ruth arrives back at the penthouse and inexplicably tries to tell the team they need to disband. (Eidolon targeting her, B-0470.)
+
+**Filed:** ARCS:CHR-RUTH, CHAPTERS:CH-2-20; amends B-0470
