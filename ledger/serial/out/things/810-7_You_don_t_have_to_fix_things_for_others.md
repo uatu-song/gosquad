@@ -4,8 +4,8 @@ Themes. Older codex code: THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH.
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 2 |
-| 800 Theme | 7 |
+| 610 Used | 5 |
+| 800 Theme | 15 |
 
 ## 610 Used
 
@@ -13,6 +13,9 @@ Themes. Older codex code: THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH.
 |---|---|---|---|
 | 810-7.1.04.610.001 | 4:64 |  | Ruth Carter |
 | 810-7.1.10.610.002 | 10:40 |  | Ruth Carter |
+| 810-7.1.12.610.003 | 12:69 |  | Tess Whitford |
+| 810-7.1.14b.610.004 | 14b:235 |  | Ahdia Bacchus |
+| 810-7.1.18.610.005 | 18:113 |  | Ruth Carter |
 
 ## 800 Theme
 
@@ -25,3 +28,11 @@ Themes. Older codex code: THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH.
 | 810-7.1.02.800.005 | 2:43 | "You don't always have to fix things for other people" | Naima Bacchus |
 | 810-7.1.02.800.006 | 2:44 |  | Ahdia Bacchus |
 | 810-7.1.02.800.007 | 2:45 | "trust others to find their own strength" | Naima Bacchus |
+| 810-7.1.12.800.008 | 12:37 |  | Firas Bacchus |
+| 810-7.1.13.800.009 | 13:189 | wanted to help and didn't know how | Ahdia Bacchus |
+| 810-7.1.14b.800.010 | 14b:131 | wanted them to think they did it without her | Ahdia Bacchus |
+| 810-7.1.19.800.011 | 19:157 | burning out for people who don't know | Ahdia Bacchus |
+| 810-7.1.20.800.012 | 20:161 | can't step back | Ahdia Bacchus |
+| 810-7.1.20.800.013 | 20:167 | "I wouldn't." | Ruth Carter |
+| 810-7.1.20.800.014 | 20:215 | can't stand watching people get hurt | Ahdia Bacchus |
+| 810-7.1.20.800.015 | 20:235 | "Fixing everything" | Ahdia Bacchus |

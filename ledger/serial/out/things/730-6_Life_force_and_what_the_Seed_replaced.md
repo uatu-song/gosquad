@@ -1,0 +1,27 @@
+# 730-6 Life force and what the Seed replaced
+
+Story: lore and world history.
+
+| Concept | Book 1 count |
+|---|---|
+| 110 Named | 7 |
+| 200 Fact | 3 |
+| 610 Used | 1 |
+
+## 110 Named
+
+13:239, 14b:123, 14b:201, 14b:221, 16:147, 20:161, 20:215
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 730-6.1.14b.200.001 | 14b:123 | 23% spent in one night |  |
+| 730-6.1.14b.200.002 | 14b:197 | finite |  |
+| 730-6.1.14b.200.003 | 14b:201 |  |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 730-6.1.20.610.001 | 20:161 |  |  |

@@ -5,7 +5,7 @@ Themes. Older codex code: THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 1 |
-| 800 Theme | 15 |
+| 800 Theme | 28 |
 
 ## 610 Used
 
@@ -32,3 +32,16 @@ Themes. Older codex code: THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE.
 | 810-2.1.10.800.013 | 10:53 |  | Caledonia Police (CCPD) |
 | 810-2.1.11.800.014 | 11:16 |  | Caledonia Police (CCPD) |
 | 810-2.1.11.800.015 | 11:22 | lethal force | Police at the construction site |
+| 810-2.1.15.800.016 | 15:5 | beating people for existing while Black | Caledonia Police (CCPD), Chief John Whitford |
+| 810-2.1.16.800.017 | 16:9 | a raid on people who gather | Caledonia Police (CCPD) |
+| 810-2.1.16.800.018 | 16:53 |  | Caledonia Police (CCPD) |
+| 810-2.1.16.800.019 | 16:139 |  | Caledonia Police (CCPD) |
+| 810-2.1.17.800.020 | 17:71 | institutional credibility | Chief John Whitford, Caledonia Police (CCPD) |
+| 810-2.1.17.800.021 | 17:99 |  | Ruth Carter |
+| 810-2.1.17.800.022 | 17:103 |  | Harding Kain |
+| 810-2.1.17.800.023 | 17:127 | punishment wastes talent | Harding Kain |
+| 810-2.1.19.800.024 | 19:129 | three years of being laughed at | Ruth Carter |
+| 810-2.1.19.800.025 | 19:187 | a room of men judged her work | Ruth Carter |
+| 810-2.1.20.800.026 | 20:45 |  | Ruth Carter |
+| 810-2.1.20.800.027 | 20:59 | committees that met quarterly | Ruth Carter |
+| 810-2.1.20.800.028 | 20:243 |  | Ruth Carter |

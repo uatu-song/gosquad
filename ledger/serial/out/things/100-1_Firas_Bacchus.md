@@ -4,22 +4,23 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 6 |
-| 110 Named | 140 |
-| 200 Fact | 25 |
-| 210 Looks | 5 |
-| 220 Wears | 4 |
-| 230 Body | 40 |
-| 240 Mind | 37 |
+| 100 On the page | 9 |
+| 110 Named | 169 |
+| 200 Fact | 28 |
+| 210 Looks | 6 |
+| 220 Wears | 5 |
+| 230 Body | 49 |
+| 240 Mind | 50 |
 | 300 Uses ability | 17 |
 | 310 Ability limit | 1 |
-| 400 Speaks | 70 |
-| 500 Relationship | 72 |
-| 600 Acts | 50 |
-| 610 Used | 22 |
-| 620 Knows | 2 |
-| 630 Setup | 4 |
-| 800 Theme | 12 |
+| 400 Speaks | 87 |
+| 500 Relationship | 94 |
+| 600 Acts | 60 |
+| 610 Used | 27 |
+| 620 Knows | 3 |
+| 630 Setup | 6 |
+| 640 Payoff | 1 |
+| 800 Theme | 22 |
 
 ## 100 On the page
 
@@ -31,10 +32,13 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.03.100.004 | 3:30 | lines 30 to 86 |  |
 | 100-1.1.04.100.005 | 4:5 | lines 5 to 67 |  |
 | 100-1.1.05.100.006 | 5:5 | lines 5 to 73 |  |
+| 100-1.1.12.100.007 | 12:1 | lines 1 to 187 |  |
+| 100-1.1.14a.100.008 | 14a:99 | lines 99 to 127 |  |
+| 100-1.1.16.100.009 | 16:133 | line 133 |  |
 
 ## 110 Named
 
-1:14, 1:17, 1:18, 1:19, 1:20, 1:23, 1:27, 1:28, 1:29, 1:33, 1:35, 1:39, 1:40, 1:42, 1:47, 1:49, 1:51, 1:52, 1:54, 1:56, 1:58, 1:61, 1:65, 1:72, 1:73, 1:74, 1:76, 1:78, 2:8, 2:10, 2:19, 2:23, 2:25, 2:30, 2:31, 2:32, 2:33, 2:35, 2:36, 2:41, 2:47, 2:49, 2:52, 2:55, 2:70, 2:72, 2:74, 2:80, 2:81, 2:82, 2:84, 2:85, 2:86, 2:87, 2:89, 2:90, 2:92, 2:93, 2:94, 2:95, 2:97, 3:8, 3:9, 3:10, 3:13, 3:14, 3:20, 3:24, 3:27, 3:29, 3:30, 3:32, 3:33, 3:35, 3:39, 3:41, 3:42, 3:44, 3:46, 3:47, 3:51, 3:67, 3:69, 3:74, 3:81, 4:8, 4:10, 4:13, 4:14, 4:16, 4:17, 4:24, 4:28, 4:30, 4:40, 4:43, 4:46, 4:48, 4:54, 4:55, 4:56, 4:60, 4:62, 4:64, 4:65, 5:7, 5:8, 5:10, 5:12, 5:14, 5:17, 5:20, 5:34, 5:38, 5:39, 5:43, 5:45, 5:46, 5:52, 5:58, 5:59, 5:63, 5:69, 5:70, 5:72, 5:78, 6:7, 6:8, 6:33, 6:35, 6:40, 9:13, 9:18, 9:29, 9:30, 9:35, 9:40, 9:54, 11:7, 11:8
+1:14, 1:17, 1:18, 1:19, 1:20, 1:23, 1:27, 1:28, 1:29, 1:33, 1:35, 1:39, 1:40, 1:42, 1:47, 1:49, 1:51, 1:52, 1:54, 1:56, 1:58, 1:61, 1:65, 1:72, 1:73, 1:74, 1:76, 1:78, 2:8, 2:10, 2:19, 2:23, 2:25, 2:30, 2:31, 2:32, 2:33, 2:35, 2:36, 2:41, 2:47, 2:49, 2:52, 2:55, 2:70, 2:72, 2:74, 2:80, 2:81, 2:82, 2:84, 2:85, 2:86, 2:87, 2:89, 2:90, 2:92, 2:93, 2:94, 2:95, 2:97, 3:8, 3:9, 3:10, 3:13, 3:14, 3:20, 3:24, 3:27, 3:29, 3:30, 3:32, 3:33, 3:35, 3:39, 3:41, 3:42, 3:44, 3:46, 3:47, 3:51, 3:67, 3:69, 3:74, 3:81, 4:8, 4:10, 4:13, 4:14, 4:16, 4:17, 4:24, 4:28, 4:30, 4:40, 4:43, 4:46, 4:48, 4:54, 4:55, 4:56, 4:60, 4:62, 4:64, 4:65, 5:7, 5:8, 5:10, 5:12, 5:14, 5:17, 5:20, 5:34, 5:38, 5:39, 5:43, 5:45, 5:46, 5:52, 5:58, 5:59, 5:63, 5:69, 5:70, 5:72, 5:78, 6:7, 6:8, 6:33, 6:35, 6:40, 9:13, 9:18, 9:29, 9:30, 9:35, 9:40, 9:54, 11:7, 11:8, 12:5, 12:9, 12:23, 12:31, 12:37, 12:45, 12:73, 12:97, 12:101, 12:103, 12:113, 12:119, 12:123, 12:127, 12:159, 13:7, 14a:99, 14a:103, 14a:107, 14a:109, 14a:121, 14a:125, 14b:59, 14b:143, 16:133, 18:33, 18:45, 19:87, 20:233
 
 ## 200 Fact
 
@@ -65,6 +69,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.09.200.023 | 9:18 | trained them in the dark to move as one | The Go Squad |
 | 100-1.1.09.200.024 | 9:29 | spent his life honing the training |  |
 | 100-1.1.11.200.025 | 11:7 | his idea |  |
+| 100-1.1.12.200.026 | 12:37 | founder and trainer |  |
+| 100-1.1.12.200.027 | 12:73 | recruited them individually |  |
+| 100-1.1.18.200.028 | 18:45 | built the call |  |
 
 ## 210 Looks
 
@@ -75,6 +82,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.03.210.003 | 3:33 | black tactical gear |  |
 | 100-1.1.04.210.004 | 4:28 | jaw tightens |  |
 | 100-1.1.04.210.005 | 4:55 | moves "like watching water move between rocks" |  |
+| 100-1.1.16.210.006 | 16:133 |  |  |
 
 ## 220 Wears
 
@@ -84,6 +92,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.01.220.002 | 1:35 | all black, no cape, no markings | Firas's black tactical body armor, Firas's ski mask, The utility belts |
 | 100-1.1.03.220.003 | 3:33 |  | Firas's black tactical body armor |
 | 100-1.1.05.220.004 | 5:24 | changes into it | Firas's black tactical body armor |
+| 100-1.1.14a.220.005 | 14a:99 | yesterday's clothes |  |
 
 ## 230 Body
 
@@ -129,6 +138,15 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.05.230.038 | 5:56 | color back |  |
 | 100-1.1.05.230.039 | 5:67 | pain |  |
 | 100-1.1.05.230.040 | 5:70 | in pain, stitches |  |
+| 100-1.1.12.230.041 | 12:5 | can't stand a whole meeting |  |
+| 100-1.1.12.230.042 | 12:37 | pushes himself upright |  |
+| 100-1.1.12.230.043 | 12:41 | sits back down |  |
+| 100-1.1.12.230.044 | 12:155 | the tear falls |  |
+| 100-1.1.12.230.045 | 12:183 | legs give out, feels the wound |  |
+| 100-1.1.14a.230.046 | 14a:101 | not breathing |  |
+| 100-1.1.14a.230.047 | 14a:121 | breathes, asleep |  |
+| 100-1.1.14a.230.048 | 14a:125 | rolls over asleep |  |
+| 100-1.1.14b.230.049 | 14b:143 | frozen | Victor Hernandez |
 
 ## 240 Mind
 
@@ -171,6 +189,19 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.05.240.035 | 5:34 | blank |  |
 | 100-1.1.05.240.036 | 5:36 | dumbfounded by it |  |
 | 100-1.1.05.240.037 | 5:47 | can't sit still |  |
+| 100-1.1.12.240.038 | 12:27 | heavy |  |
+| 100-1.1.12.240.039 | 12:31 | unconvinced by himself |  |
+| 100-1.1.12.240.040 | 12:41 | has no counter |  |
+| 100-1.1.12.240.041 | 12:97 | relieved it's out |  |
+| 100-1.1.12.240.042 | 12:113 | outvoted |  |
+| 100-1.1.12.240.043 | 12:127 | grief rising |  |
+| 100-1.1.12.240.044 | 12:129 | one tear |  |
+| 100-1.1.12.240.045 | 12:159 | senses someone was there |  |
+| 100-1.1.12.240.046 | 12:171 | panicking |  |
+| 100-1.1.12.240.047 | 12:175 | no handholds |  |
+| 100-1.1.12.240.048 | 12:181 | breaks |  |
+| 100-1.1.12.240.049 | 12:183 | face in hands |  |
+| 100-1.1.16.240.050 | 16:133 | left behind |  |
 
 ## 300 Uses ability
 
@@ -274,6 +305,23 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.05.400.068 | 5:65 | At least we're out there doing something with our lives instead of cou |  |
 | 100-1.1.05.400.069 | 5:67 | All you do is waste time feeling bad for yourself that our parents are |  |
 | 100-1.1.05.400.070 | 5:72 | Where are you going? |  |
+| 100-1.1.12.400.071 | 12:23 | Let's . . . table that for now. What was with the police presence last |  |
+| 100-1.1.12.400.072 | 12:27 | If what you all are telling me is true . . . |  |
+| 100-1.1.12.400.073 | 12:31 | It's for everyone's safety, |  |
+| 100-1.1.12.400.074 | 12:37 | Look, |  |
+| 100-1.1.12.400.075 | 12:45 | What are you saying, Night Knight? |  |
+| 100-1.1.12.400.076 | 12:73 | No one should, |  |
+| 100-1.1.12.400.077 | 12:91 | see line |  |
+| 100-1.1.12.400.078 | 12:97 | It's about time you all did this, |  |
+| 100-1.1.12.400.079 | 12:103 | Tess— |  |
+| 100-1.1.12.400.080 | 12:113 | Just . . . be careful what you post, |  |
+| 100-1.1.12.400.081 | 12:123 | She didn't make it out, |  |
+| 100-1.1.12.400.082 | 12:129 | Honestly? Maybe it's for the best. |  |
+| 100-1.1.12.400.083 | 12:163 | I didn't— |  |
+| 100-1.1.12.400.084 | 12:167 | Ruth— |  |
+| 100-1.1.12.400.085 | 12:171 | No, I didn't mean— |  |
+| 100-1.1.12.400.086 | 12:175 | I was grieving, I didn't— |  |
+| 100-1.1.12.400.087 | 12:181 | I don't— |  |
 
 ## 500 Relationship
 
@@ -351,6 +399,28 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.06.500.070 | 6:8 |  | Ahdia Bacchus |
 | 100-1.1.09.500.071 | 9:36 | worried | Ruth Carter |
 | 100-1.1.11.500.072 | 11:7 | had thought it paranoid | Leah Turner |
+| 100-1.1.12.500.073 | 12:5 | ordered him to bed | Ruth Carter |
+| 100-1.1.12.500.074 | 12:33 | "jefe" | Victor Hernandez |
+| 100-1.1.12.500.075 | 12:37 | responsible for them | The Go Squad |
+| 100-1.1.12.500.076 | 12:105 |  | Tess Whitford |
+| 100-1.1.12.500.077 | 12:125 | sorry | Ben Bukowski |
+| 100-1.1.12.500.078 | 12:129 | calls her dead inside | Ahdia Bacchus |
+| 100-1.1.12.500.079 | 12:141 | sticks out her tongue | Ahdia Bacchus |
+| 100-1.1.12.500.080 | 12:161 | angry | Ruth Carter |
+| 100-1.1.12.500.081 | 12:169 | hurt | Tess Whitford |
+| 100-1.1.12.500.082 | 12:173 | presses him | Leah Turner |
+| 100-1.1.12.500.083 | 12:177 | "That was cruel, man." | Ben Bukowski |
+| 100-1.1.12.500.084 | 12:185 | sits with him | Ruth Carter |
+| 100-1.1.13.500.085 | 13:29 | asks for him | Ahdia Bacchus |
+| 100-1.1.13.500.086 | 13:33 | his words circle | Ahdia Bacchus |
+| 100-1.1.14a.500.087 | 14a:109 |  | Ahdia Bacchus |
+| 100-1.1.14a.500.088 | 14a:127 |  | Ahdia Bacchus |
+| 100-1.1.14b.500.089 | 14b:143 | tongue out | Ahdia Bacchus |
+| 100-1.1.14b.500.090 | 14b:163 | looks at him a long moment and leaves | Ahdia Bacchus |
+| 100-1.1.14b.500.091 | 14b:173 | heard what he thought | Ahdia Bacchus |
+| 100-1.1.16.500.092 | 16:133 | knows the look | Ahdia Bacchus |
+| 100-1.1.19.500.093 | 19:85 | "already dead inside" | Ahdia Bacchus |
+| 100-1.1.20.500.094 | 20:293 |  | Ahdia Bacchus |
 
 ## 600 Acts
 
@@ -406,6 +476,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.05.600.048 | 5:48 | asks if there's nothing more |  |
 | 100-1.1.05.600.049 | 5:59 | tries to calm her |  |
 | 100-1.1.05.600.050 | 5:72 | calls after her |  |
+| 100-1.1.12.600.051 | 12:23 | asks about the police |  |
+| 100-1.1.12.600.052 | 12:27 | raises it | Disbanding the squad |
+| 100-1.1.12.600.053 | 12:45 | asks his meaning |  |
+| 100-1.1.12.600.054 | 12:103 | tries to stop her |  |
+| 100-1.1.12.600.055 | 12:113 | gives in |  |
+| 100-1.1.12.600.056 | 12:121 | avoids Ruth's eyes |  |
+| 100-1.1.12.600.057 | 12:163 | tries to answer |  |
+| 100-1.1.12.600.058 | 12:167 | tries again |  |
+| 100-1.1.13.600.059 | 13:7 | mourned the cost at dinner |  |
+| 100-1.1.14a.600.060 | 14a:99 | asleep on her couch |  |
 
 ## 610 Used
 
@@ -433,6 +513,11 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.05.610.020 | 5:24 | rides the back to the docks | The truck at the museum |
 | 100-1.1.05.610.021 | 5:27 |  | Firas's binoculars |
 | 100-1.1.06.610.022 | 6:8 |  | Parkour and freerunning |
+| 100-1.1.12.610.023 | 12:5 |  | The plyo box |
+| 100-1.1.12.610.024 | 12:31 |  | Fear sold as safety |
+| 100-1.1.12.610.025 | 12:121 |  | The dagger on Firas's filing cabinet |
+| 100-1.1.13.610.026 | 13:31 | downstairs |  |
+| 100-1.1.18.610.027 | 18:33 |  |  |
 
 ## 620 Knows
 
@@ -440,6 +525,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|---|---|
 | 100-1.1.05.620.001 | 5:27 | it was Kain |  |
 | 100-1.1.09.620.002 | 9:13 | saw it before the rooftops |  |
+| 100-1.1.12.620.003 | 12:123 | believes she died | Ahdia is believed dead |
 
 ## 630 Setup
 
@@ -449,6 +535,14 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.02.630.002 | 2:81 | standing frozen | Time power |
 | 100-1.1.02.630.003 | 2:85 | looks frozen in time | Time power |
 | 100-1.1.03.630.004 | 3:82 | shared blood | Ahdia Bacchus |
+| 100-1.1.16.630.005 | 16:133 | at the edge of the mats | Firas is left behind |
+| 100-1.1.16.630.006 | 16:161 | believes he isn't good enough | Firas is left behind |
+
+## 640 Payoff
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-1.1.12.640.001 | 12:97 |  | The Go Squad's identities are secret |
 
 ## 800 Theme
 
@@ -466,3 +560,13 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.05.800.010 | 5:22 | didn't tell her | Secrets and their cost |
 | 100-1.1.05.800.011 | 5:65 | "At least we're out there doing something" | Avoidance vs action |
 | 100-1.1.05.800.012 | 5:67 | "When are you going to let go" | Ahdia Bacchus, Grief and how to carry it |
+| 100-1.1.12.800.013 | 12:27 |  | Avoidance vs action |
+| 100-1.1.12.800.014 | 12:37 |  | You don't have to fix things for others |
+| 100-1.1.12.800.015 | 12:113 |  | Secrets and their cost |
+| 100-1.1.12.800.016 | 12:127 | "He outran it." | Avoidance vs action, Grief and how to carry it |
+| 100-1.1.12.800.017 | 12:129 | "maybe it's for the best" | Grief and how to carry it, Worthy vs useful |
+| 100-1.1.12.800.018 | 12:159 | "inventing company for him" | Grief and how to carry it |
+| 100-1.1.12.800.019 | 12:175 |  | Grief and how to carry it |
+| 100-1.1.12.800.020 | 12:179 | meant it and didn't | Both/and |
+| 100-1.1.12.800.021 | 12:181 | "I don't know how to do this." | Grief and how to carry it |
+| 100-1.1.16.800.022 | 16:161 |  | Worthy vs useful |

@@ -4,7 +4,7 @@ Abilities: trained skills.
 
 | Concept | Book 1 count |
 |---|---|
-| 300 Uses ability | 19 |
+| 300 Uses ability | 24 |
 
 ## 300 Uses ability
 
@@ -29,3 +29,8 @@ Abilities: trained skills.
 | 620-4.1.11.300.017 | 11:29 |  | Victor Hernandez, Crimson Sable's rebar staff |
 | 620-4.1.11.300.018 | 11:43 | deflects the muzzle, jabs the throat; kicks his knee | Victor Hernandez, Leah Turner |
 | 620-4.1.11.300.019 | 11:45 | sidekick | Victor Hernandez |
+| 620-4.1.16.300.020 | 16:41 |  | Ben Bukowski |
+| 620-4.1.18.300.021 | 18:103 | two strikes | Leah Turner |
+| 620-4.1.18.300.022 | 18:105 | goes low | Ben Bukowski |
+| 620-4.1.19.300.023 | 19:25 |  | Ahdia Bacchus |
+| 620-4.1.19.300.024 | 19:49 |  | Ahdia Bacchus |

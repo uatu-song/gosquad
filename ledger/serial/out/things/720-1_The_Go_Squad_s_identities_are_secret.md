@@ -4,8 +4,9 @@ Story: secrets.
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 13 |
+| 610 Used | 16 |
 | 630 Setup | 3 |
+| 640 Payoff | 7 |
 
 ## 610 Used
 
@@ -24,6 +25,9 @@ Story: secrets.
 | 720-1.1.08.610.011 | 8:23 |  | Ben Bukowski |
 | 720-1.1.10.610.012 | 10:50 | didn't know police knew of them | The Go Squad |
 | 720-1.1.11.610.013 | 11:13 |  | Leah Turner |
+| 720-1.1.12.610.014 | 12:73 |  |  |
+| 720-1.1.14b.610.015 | 14b:217 |  |  |
+| 720-1.1.15.610.016 | 15:253 | anonymity | Ahdia Bacchus |
 
 ## 630 Setup
 
@@ -32,3 +36,15 @@ Story: secrets.
 | 720-1.1.04.630.001 | 4:14 | hears "Nightingale" | Ahdia Bacchus |
 | 720-1.1.04.630.002 | 4:63 | hides his reasons | Victor Hernandez |
 | 720-1.1.09.630.003 | 9:51 | Ruth calls her "Lea" | Leah Turner |
+
+## 640 Payoff
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 720-1.1.12.640.001 | 12:83 | gives his name | Victor Hernandez |
+| 720-1.1.12.640.002 | 12:85 |  |  |
+| 720-1.1.12.640.003 | 12:87 |  | Leah Turner |
+| 720-1.1.12.640.004 | 12:89 |  | Ben Bukowski |
+| 720-1.1.12.640.005 | 12:95 |  | Ruth Carter |
+| 720-1.1.12.640.006 | 12:97 |  | Firas Bacchus |
+| 720-1.1.18.640.007 | 18:133 | her name is known | Ruth Carter |

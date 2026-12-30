@@ -4,7 +4,7 @@ Abilities: trained skills.
 
 | Concept | Book 1 count |
 |---|---|
-| 300 Uses ability | 7 |
+| 300 Uses ability | 10 |
 
 ## 300 Uses ability
 
@@ -17,3 +17,6 @@ Abilities: trained skills.
 | 620-7.1.10.300.005 | 10:32 | "Divide and conquer?" | Leah Turner |
 | 620-7.1.10.300.006 | 10:38 | must anticipate her | Ruth Carter |
 | 620-7.1.11.300.007 | 11:14 |  | Leah Turner |
+| 620-7.1.16.300.008 | 16:9 | patrol where the police hunt | Ruth Carter |
+| 620-7.1.18.300.009 | 18:15 | assigns positions | Ruth Carter |
+| 620-7.1.18.300.010 | 18:69 | "Smoke and scatter" | Ruth Carter |

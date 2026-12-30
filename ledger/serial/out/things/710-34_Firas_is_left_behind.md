@@ -1,0 +1,14 @@
+# 710-34 Firas is left behind
+
+Story: setups and payoffs.
+
+| Concept | Book 1 count |
+|---|---|
+| 630 Setup | 2 |
+
+## 630 Setup
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-34.1.16.630.001 | 16:133 | at the edge of the mats | Firas Bacchus |
+| 710-34.1.16.630.002 | 16:161 | believes he isn't good enough | Firas Bacchus |

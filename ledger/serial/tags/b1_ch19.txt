@@ -1,0 +1,101 @@
+@1-203 ruth;7-119 ahdia;1-51 docktank;111-119 ryu,drone2;119-161 ryu;121-203 bourn;121-161 ahdia;17-23 gull
+1 ruth body braced for the blow; docktank act throws the punch; ruth feel prefers the dark
+3 timepower use the whistle stops mid-sound
+5 ruth body no pain comes; clock when three seconds; timepower fact water and light freeze; ruth act opens her eyes; docks use
+7 docktank look snarl locked, eyes dry; docktank body frozen, fist four inches from her jaw; ahdia look a small figure, one hand out; ahdia,timepower able; ahdiaalive setup; containeryard use
+9 ruth know recognizes the posture; ahdia look shoulders squared, chin up, arm out as if holding a door
+11 ruth,ahdiaalive know
+13 ahdia body weight on the right leg, left arm swinging dead; ruth,medicine able reads her walk; ahdia feel flat, certain
+17 timepower fact six-meter field with a visible seam; ruth body shoulders inside, heels outside; gull use tilts until it crosses the line; docks use
+19 timepower limit those inside unfreeze if they step out; ahdia act warns her
+21 ahdia body nosebleed, tremor in the hand; ahdia,suit wear torn at the shoulder; ahdia,domino wear hanging off one corner; ahdia,timepower able the field moves with her; ahdia look matte black torn gear
+23 timepower fact slowed, not stopped, a punch would take a week; ruth know
+25 ahdia,forceamp able marks four points with two fingertips; ruth know reads it as incision marks; ahdia,fighting able; docktank body touched at both knees, shoulder blade, solar plexus
+27 timepower limit the freeze slips
+29 timepower limit slips for half a second; ahdia body head down, hand on a container; docktank act fist moves an inch
+31 ahdia body can't hold it steady; timepower limit weakening control
+33 ruth act holds still; ruth feel no reply
+35 ahdia act warns it'll be weird
+37 ahdia act says she'll move her
+39 ruth,ahdia bond trusts her
+41 ahdia act counts
+43 ahdia,forceamp able palm to his sternum; ahdia act
+45 ahdia,timepower able moves Ruth ten feet; ruth body no memory of moving; ruth feel frightened by the gap
+47 timepower use released
+49 docktank body knee folds, back gives, thrown through a container; forceamp pay four touches land at once; ahdia,fighting able; docktank act
+51 ahdia body collapses
+53 ahdia body thready pulse, burning skin, blown pupils, shallow breath; ruth,medicine able; ruth,ahdia bond; suit use torn
+55 ruth act keeps her talking
+57 ahdia,ahdiahelped act says it aloud; ahdia,squad bond
+59 ruth,medicine able looks for the one disease; ruth know
+61 ruth,ahdiahelped know works out each power; tess,victor,ben,leah use; gloomjump,superjump,foldedrifle use; leah fact once treated for a hamstring; ruthreadies pay
+63 ruth,callouts know can't explain her own; callouts setup left unsolved
+65 emp fact took four powers and left Ruth unchanged; ruth know the powers were outside their bodies; ruthreadies pay
+67 ahdia fact twenty-seven, presumed dead since August; clock when since August; ahdia body nosebleed; ahdiadead use
+69 ruth act names it
+71 ruth,ahdiahelped know; ruth body hand stills on her wrist; ruthreadies pay
+73 ahdia,hope theme "to believe"; ahdia,secrets theme
+75 ruth,bodycost theme "dying to give us powers we never had"
+77 ahdia,worthy theme "Worth it."
+79 ruth,ahdia bond hand to her forehead; ahdia body burning up
+81 ruth act asks how long
+83 clock when since the warehouse; ahdia know
+85 ahdia,worthy theme "might as well be useful"; ahdia,firas bond "already dead inside"; ahdia body low blood pressure
+87 ruth know Ahdia heard Firas; ahdiaalive pay; vault use
+89 ahdia body stops breathing
+91 ruth feel alarmed
+93 ruth act calls her back
+95 ruth,fieldkit use nothing helps; ruth feel out of ideas; ahdia body systemic collapse; ruth,medicine able
+97 ryu,radio use
+99 ruth act demands who
+101 ryu act calls her "the asset"; ahdia,worthy theme
+103 ruth,worthy theme "The 'asset' is a person"; ahdia body no pulse found
+105 ryu act
+107 ryu act offers CADENS; clock when police three minutes out; ccpd use
+109 ruth act asks what CADENS is
+111 ryu act gives her a choice; drone2 act tows a stretcher in the open; stretcher use; ryu,ryuwind,ryubadge wear; ryu look "a scientist doing fieldwork badly"; ruth know first hears of CADENS
+113 ruth act checks on her team first; victor,ben body shoulder to set, bruised airway; drone2 use shows the feeds; squad act all four clear; ruth,squad bond; ruth,medicine able
+115 ruth,ahdia bond "I'm not leaving her side"
+117 ryu act agrees
+119 drone2,translocation able; ruth body vomits twice; ruth act holds on; mack setup a man calm about protocols; translocation limit
+121 medbay look no budget ceiling; medarms use lift Ahdia; ruth body steadies her hands; bayscreens use
+123 bourn look silver-gray, past fifty-five, dressed for a boardroom; bourn know; ahdia body dying
+125 ruth act asks who she is
+127 bourn fact Director Overseer; overseer pay Bourn is the Overseer; bourn know Ruth's record; ruth,hopkins fact; ruth,cadens know
+129 ruth,instfail theme three years of being laughed at; ruth feel nearly doesn't flinch; clock when three years
+131 bourn act; bayscreens use
+133 ahdia body degradation accelerating; bayscreens use
+135 ahdia body temporal phase variance 47 percent; bayscreens use
+137 ahdia body telomere integrity 18 percent, critical; bayscreens use
+139 ahdia,eighteen body 18 months, give or take 6; bayscreens use; clock when 18 months, plus or minus 6
+141 ruth feel awed by the machine; bayscreens fact telomere work in under a minute; ruth,eighteen know
+143 ahdia body tonight cost another 4 percent; timepower limit every use speeds breakdown; bourn know
+145 ruth feel holds the number; powercost use
+147 clock when weeks, maybe less, at this rate; ahdia body
+149 ruth act asks if it can be stopped
+151 bourn act answers with a question
+153 ruth act
+155 bourn fact can only slow it; eighteen use; bourn act
+157 bourn act offers Ruth a choice; ahdia,nofix theme burning out for people who don't know; bourn look two fingers at a chair
+161 clock when an hour later; clock when six weeks of monitoring; ruth know seed, drones and monitoring; medbay use observation window; ahdia,watched theme; rocketmystery use; seed use
+163 bourn act imagines her scaled up; cadens setup cosmic-level incidents; bourn,powerover theme
+165 ruth,cadens bond suspects them
+167 faerislearn setup drones will give real enhancements; faeris fact learning, evolving; bourn act wants to move the team to the truth
+169 ruth act asks how long
+171 clock when months, maybe a year
+173 bourn act asks for CR-7; cr7 use; bourn look doesn't look through the glass
+175 ruth,cr7 know could adapt it; ruth,medicine able; cr7thread setup
+177 isotopes use offered; bourn act offers a full lab
+179 ruth know they've watched her; ruth,watched theme; clock when two in the morning, three years of applications
+181 bourn know her work; clock when two years, since her first paper; ruth,watched theme
+183 ruth,worthy theme "You knew I'd be useful."
+185 bourn,ruth bond calls her brilliant; ruth,worthy theme
+187 ruth feel the word lands; ruth,instfail theme a room of men judged her work
+189 bourn act
+191 ruth act asks the offer
+193 liaison setup; bourn act states the offer; faerislearn use
+195 ruth,secrets theme "You want me to manage the lie."
+197 bourn act reframes it
+199 ruth act negotiates as an equal; ruth,secrets theme "No secrets."; ruth feel sees the small difference
+201 bourn act agrees; ryu use will give the tour
+203 bourn setup looks at Ahdia and gets nothing from her own reflection; ahdiadead use; bourn feel unreadable

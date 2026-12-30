@@ -5,7 +5,7 @@ Tech: suits and powered gear.
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 3 |
-| 610 Used | 5 |
+| 610 Used | 8 |
 
 ## 110 Named
 
@@ -20,3 +20,6 @@ Tech: suits and powered gear.
 | 220-2.1.07.610.003 | 7:64 | removed |  |
 | 220-2.1.11.610.004 | 11:25 |  | Leah Turner |
 | 220-2.1.11.610.005 | 11:33 |  |  |
+| 220-2.1.18.610.006 | 18:69 |  |  |
+| 220-2.1.18.610.007 | 18:73 | dead | GPS unit, The squad's ham radios |
+| 220-2.1.18.610.008 | 18:77 |  | GPS unit |

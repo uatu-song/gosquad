@@ -7,6 +7,7 @@ Story: lore and world history.
 | 110 Named | 5 |
 | 200 Fact | 6 |
 | 240 Mind | 1 |
+| 610 Used | 1 |
 | 630 Setup | 4 |
 
 ## 110 Named
@@ -29,6 +30,12 @@ Story: lore and world history.
 | Code | Line | What | With |
 |---|---|---|---|
 | 730-1.1.02.240.001 | 2:73 | wants to know more | Ahdia Bacchus |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 730-1.1.13.610.001 | 13:115 |  |  |
 
 ## 630 Setup
 

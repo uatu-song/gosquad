@@ -1,0 +1,63 @@
+@1-127 ahdia;1-29 bourn,mack,drone;33-81 bourn,mack,drone;39-39 janitor1;67-67 dog1,watchman,argwoman,argman,taxidriver;85-85 doorman;99-127 firas
+1 ahdia act asks what they knew
+3 bourn look rises like an executive ending a meeting; foldchair use
+5 bourn act wants to move to the facility; opscenter use; playback fact the rooftop projection has limits; clock when before the team finishes downstairs
+7 ahdia feel wary
+9 opscenter fact secure, climate controlled
+11 mack look brief dissent on the coffee
+13 ahdia act asks if she has a choice
+15 bourn,montanabait setup "what your parents were actually doing in Montana"; bourn,secrets theme uses it as bait; bourn,ahdia bond
+17 clock when nineteen years since Montana; parentsgone fact no wreckage, no theory; rangers use; ahdia,montanabait know CADENS knows something; ahdia feel hates that it works; ahdia,grief theme; bourn know
+19 ahdia act agrees to go
+21 mack feel dry
+23 drone act scans all three
+25 ahdia feel dread
+27 bourn act advises a deep breath
+29 drone,translocation able moves them; ahdia body
+33 translocation limit worse the second time; ahdia feel dread; ahdia fact TV references
+35 ahdia body vomits again; ahdia act on hands and knees; opscenter look concrete polished to a mirror
+37 mack act calls Protocol Sigma; opscenter fact command center, level three; cadens fact has a protocol for vomit
+39 janitor1,mopcart use cleans up; ahdia body shaking; clock when inside a minute
+41 opscenter look holographic displays, tactical gear beside lab coats; livefeeds use storm, sinkhole, fire; holodisplays use; cadensstaff act; ahdia look on the floor; ahdia fact TV references
+43 bourn act welcomes her
+45 ahdia feel wry
+47 confroom use; bourn act leads on; playback use queued
+49 confroom look long table, wall-sized display; drone act settles like a housecat
+51 mack,waterbottle use; mack,ahdia bond gives her water; ahdia body legs give, drains it
+53 squad act kettled in three engagements; cadens fact monitored police communications; ccpd,leak know knew exactly where they'd be; clock when the ambush night; ambushreplay use
+55 ahdia act asks how
+57 bourn act has the drone show her; drone use
+61 playback use; ahdia feel pulled into memory
+63 clock when the warehouse night, hours after the bonding; ahdia act runs home ten blocks uphill; seed fact "ice" in her chest; ahdia,avoid theme the couch for her breakdown; penthouse use; docks use
+65 ahdia feel strange night
+67 dog1 body frozen mid-bark; watchman,expwatch use; argwoman,argman body frozen mid-argument; taxi,taxidriver use; ahdia,avoid theme files it away; ahdia,timepower able
+69 ahdia,timepower able carries a bubble the size of a living room; timepower fact those near it lose about thirty seconds; frozenpublic act lose half a minute
+71 ahdia feel thinks she's hallucinating or the Flash; ahdia fact comics and TV
+73 ahdia know was freezing time without knowing
+75 bourn act asks FAERIS
+77 bourn,faeris use
+79 ahdia,timepower able 23 minutes continuous, 6.1 meter radius; clock when 23 minutes; faeris act reports
+81 bourn feel awe in a flat voice; timepower fact held at full speed, unconscious
+83 playback use
+85 doorman body frozen mid-wave; timepower limit no electricity inside the freeze; penthouse fact thirty-fourth floor; ahdia know time is her doing
+87 ahdia feel dismayed
+89 ahdia act climbs in the dark; ahdia body near heart attack, heart like a hummingbird; ahdia fact twenty-seven, never used the gym; clock when she is twenty-seven; penthouse fact building has a residents' gym
+91 timepower know has an edge, so it can shrink; seed fact a cold spot in her chest; ahdia,slowself setup asks her heart to slow
+93 ahdia,slowself able slows her own heart; seed act answers; ahdia body pulse calm
+95 ahdia body dizzy
+97 slowself limit postponed beats come back at once; ahdia body legs suffocating; ahdia,avoid theme redistributed the crisis; ahdia act reaches the top
+99 firas act asleep on her couch; penthouse use TV off; firas wear yesterday's clothes; ahdia act gets in on the third try
+101 firas body not breathing
+103 ahdia feel terrified
+105 ahdia feel terrified; ahdia act crosses the room
+107 ahdia feel terrified
+109 ahdia feel thinks she killed him; ahdia,firas bond; timepower limit could kill whoever it catches
+111 wallclock use second hand still; wallclock fact six minutes fast on purpose
+113 ahdia feel realizes
+115 timepower limit panic triggers it; ahdia,timepower able can't let go; seed use patient, waiting; ahdia act tries every undo
+117 ahdia,grief theme "I can't do this again"; ahdia feel pleading; ahdia,timepower limit pleading, not commanding, releases it
+119 wallclock use time restarts
+121 firas body breathes, asleep; ahdia feel relief
+123 timepower limit emotion triggers, calm releases
+125 firas body rolls over asleep
+127 mug use; ahdia act decides to learn control; ahdia feel afraid of freezing him to death; ahdia,firas bond; ahdia look; clock when that night

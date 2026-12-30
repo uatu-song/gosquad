@@ -4,7 +4,7 @@ Themes. Older codex code: THM-IMPUNITY-OF-THE-POWERFUL.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 8 |
+| 800 Theme | 12 |
 
 ## 800 Theme
 
@@ -18,3 +18,7 @@ Themes. Older codex code: THM-IMPUNITY-OF-THE-POWERFUL.
 | 810-13.1.09.800.006 | 9:12 |  | Harding Kain |
 | 810-13.1.09.800.007 | 9:13 |  | Caledonia Police (CCPD) |
 | 810-13.1.09.800.008 | 9:15 |  | Chief John Whitford |
+| 810-13.1.17.800.009 | 17:103 | has rented the same mechanism | Harding Kain |
+| 810-13.1.17.800.010 | 17:115 |  | Harding Kain |
+| 810-13.1.17.800.011 | 17:173 |  | Harding Kain |
+| 810-13.1.17.800.012 | 17:283 | the cost carried by others | Harding Kain |

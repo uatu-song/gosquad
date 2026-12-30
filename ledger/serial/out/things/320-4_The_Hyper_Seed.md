@@ -4,10 +4,35 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 
 | Concept | Book 1 count |
 |---|---|
-| 210 Looks | 3 |
-| 600 Acts | 1 |
-| 610 Used | 3 |
+| 110 Named | 10 |
+| 200 Fact | 12 |
+| 210 Looks | 4 |
+| 500 Relationship | 1 |
+| 600 Acts | 4 |
+| 610 Used | 11 |
+| 620 Knows | 1 |
 | 630 Setup | 2 |
+
+## 110 Named
+
+13:1, 13:27, 13:53, 14b:177, 14b:179, 14b:201, 15:91, 15:125, 16:5, 20:29
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 320-4.1.13.200.001 | 13:1 | sits where her heart should be | Ahdia Bacchus |
+| 320-4.1.13.200.002 | 13:53 | the kind of artifact they watch |  |
+| 320-4.1.13.200.003 | 13:153 | the most dangerous artifact on the planet |  |
+| 320-4.1.14a.200.004 | 14a:63 | "ice" in her chest |  |
+| 320-4.1.14a.200.005 | 14a:91 | a cold spot in her chest |  |
+| 320-4.1.14b.200.006 | 14b:11 | a cold ember under the wound |  |
+| 320-4.1.14b.200.007 | 14b:151 | cold in use, takes something after |  |
+| 320-4.1.14b.200.008 | 14b:185 | found in Montana, then lost |  |
+| 320-4.1.14b.200.009 | 14b:201 | replaced half her life force |  |
+| 320-4.1.15.200.010 | 15:115 | wired into her heart, nerves and skeleton |  |
+| 320-4.1.16.200.011 | 16:5 | cold, never warms |  |
+| 320-4.1.16.200.012 | 16:163 | colder, heavier |  |
 
 ## 210 Looks
 
@@ -16,12 +41,22 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 | 320-4.1.05.210.001 | 5:34 | seen from all sides at once |  |
 | 320-4.1.05.210.002 | 5:36 | egg, lemon or football shape, going in and out of itself |  |
 | 320-4.1.05.210.003 | 5:78 | an object in four dimensions |  |
+| 320-4.1.15.210.004 | 15:115 | a point of light with threads |  |
+
+## 500 Relationship
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 320-4.1.14b.500.001 | 14b:187 | had it | Harding Kain |
 
 ## 600 Acts
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 320-4.1.05.600.001 | 5:32 | shown |  |
+| 320-4.1.13.600.002 | 13:1 | reads the correction calmly |  |
+| 320-4.1.13.600.003 | 13:109 | becomes light |  |
+| 320-4.1.14a.600.004 | 14a:93 | answers |  |
 
 ## 610 Used
 
@@ -30,6 +65,20 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 | 320-4.1.06.610.001 | 6:7 |  |  |
 | 320-4.1.06.610.002 | 6:35 |  |  |
 | 320-4.1.07.610.003 | 7:5 |  |  |
+| 320-4.1.13.610.004 | 13:27 | bonded with Ahdia |  |
+| 320-4.1.13.610.005 | 13:109 | reaches in and it folds into her chest | Ahdia Bacchus |
+| 320-4.1.14a.610.006 | 14a:115 | patient, waiting |  |
+| 320-4.1.14b.610.007 | 14b:181 |  |  |
+| 320-4.1.14b.610.008 | 14b:191 |  |  |
+| 320-4.1.15.610.009 | 15:235 | in her chest |  |
+| 320-4.1.19.610.010 | 19:161 |  |  |
+| 320-4.1.20.610.011 | 20:281 |  |  |
+
+## 620 Knows
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 320-4.1.13.620.001 | 13:27 | bond | Ahdia Bacchus |
 
 ## 630 Setup
 

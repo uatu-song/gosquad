@@ -4,14 +4,14 @@ Abilities: trained skills.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 9 |
+| 110 Named | 11 |
 | 300 Uses ability | 27 |
 | 310 Ability limit | 1 |
 | 610 Used | 2 |
 
 ## 110 Named
 
-1:26, 1:27, 3:9, 3:43, 4:48, 4:57, 5:75, 7:63, 10:37
+1:26, 1:27, 3:9, 3:43, 4:48, 4:57, 5:75, 7:63, 10:37, 15:15, 17:71
 
 ## 300 Uses ability
 

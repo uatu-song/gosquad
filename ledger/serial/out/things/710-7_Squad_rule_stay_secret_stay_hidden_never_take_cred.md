@@ -4,7 +4,14 @@ Story: setups and payoffs.
 
 | Concept | Book 1 count |
 |---|---|
+| 600 Acts | 1 |
 | 630 Setup | 2 |
+
+## 600 Acts
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-7.1.12.600.001 | 12:101 | broke the rule | Tess Whitford |
 
 ## 630 Setup
 

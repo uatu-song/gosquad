@@ -1,0 +1,16 @@
+# 810-16 Power without oversight
+
+Themes. Older codex code: THM-POWER-WITHOUT-OVERSIGHT.
+
+| Concept | Book 1 count |
+|---|---|
+| 800 Theme | 4 |
+
+## 800 Theme
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 810-16.1.17.800.001 | 17:35 |  | CADENS |
+| 810-16.1.17.800.002 | 17:59 |  | CADENS |
+| 810-16.1.17.800.003 | 17:231 |  | Harding Kain |
+| 810-16.1.19.800.004 | 19:163 |  | Director Harriet Bourn |

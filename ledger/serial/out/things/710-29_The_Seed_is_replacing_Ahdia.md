@@ -1,0 +1,32 @@
+# 710-29 The Seed is replacing Ahdia
+
+Story: setups and payoffs.
+
+| Concept | Book 1 count |
+|---|---|
+| 200 Fact | 4 |
+| 610 Used | 2 |
+| 630 Setup | 2 |
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-29.1.15.200.001 | 15:123 | spreads with each use |  |
+| 710-29.1.15.200.002 | 15:127 | the tissue still functions, "It's still you." |  |
+| 710-29.1.20.200.003 | 20:31 | spreads each use |  |
+| 710-29.1.20.200.004 | 20:35 |  |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-29.1.15.610.001 | 15:339 |  |  |
+| 710-29.1.20.610.002 | 20:27 |  |  |
+
+## 630 Setup
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-29.1.15.630.001 | 15:115 |  |  |
+| 710-29.1.15.630.002 | 15:117 | "It's replacing parts of you." |  |

@@ -1,0 +1,154 @@
+@1-311 kain;7-11 reed;13-85 whitford;91-125 reed;131-159 whitford;173-221 jericho,vguard1,vguard2;223-245 whitford;251-311 caller
+1 trap setup section title
+3 kain,kainfootage use fourteenth viewing; parkstruct use; victor use; kainfootage look a figure climbs thirty feet in under two seconds, the image smears; kain feel hunting the anomaly; squad,watched theme; ahdiahelped setup
+5 kain,dinnertray use lamb; kain,rings wear dinner rings; kainoffice look forty floors up, rosemary and old leather; kain fact his companies bill the city; clock when evening, dinner at seven
+7 reed fact young, expensive, useful; reed act reports a military-grade signature; kainfootage fact electromagnetic anomaly; kain,reed bond
+9 kain know military-grade means resources; triomf fact writes the military catalog; kain,rings use
+11 kgrand fact diamonds, broke three strikes; kfather fact armored cars; kain,fearsell theme "Monetize fear and call it safety."; triomf fact taken public by Kain; kainwealth fact three generations; kain know someone funds the squad; strikers use; clock when three generations; kaincampaign use
+13 whitford act arrives with a folder; whitford look worn face, uniform; kain,whitford bond appraises him like an asset; clock when half past eight; classfolder use; reed act leaves
+15 whitford,classfolder use; classfolder look CLASSIFIED faded to pink
+17 kain look laced fingers over a waistcoat; kain act won't touch it; kain,kainsuit wear
+19 whitford know drones at seventeen squad operations; drone use detected; whitford look jaw tightens; clock when past six weeks; cadenswatch use
+21 whitford know someone federal is watching the squad; classfolder use
+23 fbi,cia use guessed
+25 whitford act rules them out
+27 kain feel startled into attention
+29 cadensexposed act Whitford names CADENS; kain,cadens know; kain fact thirty years mapping federal money; kain feel hides his face; clock when thirty years
+31 cadens fact full name
+33 kain,rings use
+35 cadens fact black budget, autonomous, only the Secretary of Defense has contact; sap,secdef use; cadens,powerover theme; whitford know
+37 kain act insists someone gives orders
+39 overseer fact Director's codename; whitford know
+41 kain feel dislikes what he can't price; overseer setup no name and no budget line
+43 kain act asks how he got it; kain,rings use still
+45 whitford act golf
+49 whitford,secdef bond golf every third Thursday; montclair use; clock when every third Thursday
+51 secdef feel displeased; whitford act
+53 kain act checks it; rings use
+55 secdef act implied it after a third whiskey
+57 kain know the Secretary wanted it carried; secdef setup delivered it on purpose
+59 pentagon use bypassed; cadens fact monitors enhanced people in cities; overseer fact clears nothing with the Pentagon; whitford know; cadens,powerover theme
+61 whitford feel dislikes being a test case; kainfootage use
+63 kain act "We're the rats in the maze"; squad,cadens,watched theme
+65 whitford feel stung
+67 whitford feel humiliated; ccpd fact mocked on the news; squad fact seen as more effective than CCPD
+69 kain,whitford bond "Your ego is showing"
+71 whitford,ccpd,instfail theme institutional credibility; whitford feel angry; ccpd fact military equipment, qualified immunity
+73 kain know Whitford fears obsolescence; kain feel shares that fear; whitford feel afraid; kain,whitford bond
+75 kain act reads the Secretary's motive; secdef use
+77 whitford act shrugs it off
+79 overseer fact complete control of CADENS; whitford act has more
+81 whitford,vulndoc use; vulndoc look thin, unstamped, one last page; kain feel nothing shows; vulndoc setup
+83 kain act "This changes things."
+85 whitford act agrees
+89 kain,ruthfile use three hundred pages; reed act delivered it at seven; clock when that morning; kain know Ruth's identity; ruth fact seen as the leader
+91 ruth fact the tactical center; reed know
+93 ruth,hopkins fact medical degree from Johns Hopkins; ruthfile use; kain,rings use
+95 ruth fact top of her class, published on cellular regeneration; clock when three years ago; cr7 fact published research
+97 kain act asks why she's in an ER
+99 ruthheld fact she challenged the chief of surgery and was sidelined; surgchief use; ruth,instfail theme; reed,kain bond kept for having answers
+101 ruthheld setup Ruth believes it was the science; ruth fact doesn't know the real reason; kain know
+103 kain,impunity theme has rented the same mechanism; kain,instfail theme; kain fact has buried careers
+105 kain feel offended by waste, not sympathetic; ruth,worthy theme priced as an asset
+107 reed act calls her the weak point; ruthfile use
+109 cr7 fact worth eight figures to Kain; kain know
+111 kain,kainwantsresearch setup "I want her research"
+113 reed feel startled
+115 kainwantsresearch setup patent it under TRIOMF; triomf use; kain,impunity theme; kain act; kain,rings use
+117 reed feel uneasy; ruth fact Black
+119 kain fact acquires where his forebears refused or stole; kgrand,kfather fact racist refusal, legal theft; kain feel "I want to win."
+121 kain fact calls prejudice an expensive luxury; ruth use; rings use
+123 reed act writes the plan: acquisition papers, medical board complaints; kainwantsresearch setup; trap use
+125 ruthfile look badge photograph, a woman who looks into lenses; ruth look
+127 kain,instfail theme punishment wastes talent; kain,kainsuit wear
+131 clock when nine that evening; whitford,scotch use barely touched; whitford feel subtracting things; kainoffice use
+133 whitford act names the plan
+135 kain,trap setup make Ruth choose between herself and her team; cadens use
+137 whitford act follows the logic
+139 kain,fearsell theme strong enough to protect them from chaos
+141 whitford act sees the campaign angle; kaincampaign use
+143 kain feel certain
+145 kain,trap setup wants them overconfident; kainfootage use
+147 whitford act will coordinate tactical
+149 kain,rings use
+151 whitford act stops at the door
+155 whitford know something else is helping them; ahdiahelped setup
+157 whitford feel uneasy for days; kain act waits
+159 whitford act suspects CADENS enhanced them
+161 kain act suggests someone else
+163 kain feel dislikes not knowing; kain fact fortune built on knowing
+165 kain act wants more than conventional force
+167 whitford act asks what
+169 jericho act called from holding; kain,rings use; kain act
+173 artvault look four levels down, CLIMATE ARCHIVE, 62 degrees, 40 percent humidity; jericho body weight loss, shaking hands; jericho fact curated the museum's sub-basement; clock when six weeks since he was taken; kain fact isolates people; kgrand,unionmen fact broke strikes; vguard1,vguard2 act bring him in; museum use; kain,impunity theme; jericho look collar loose at his neck
+175 artifacts23 look lit from below, angles that don't resolve; kain act has him go through them
+177 artifacts23 fact mostly inert, electromagnetic anomalies; jericho know; jericho feel afraid
+179 kain act presses
+181 heart use named; jericho feel looks away from it
+183 kain act presses
+185 heart fact from the Maghreb, carbon dated 4.7 billion years; maghreb,collectors use; clock when the Heart is 4.7 billion years old; jericho act
+187 kain know older than Earth
+189 heart fact older than the solar system
+191 heart look fist-sized crystal, pulses red to amber
+193 kain act asks what it does
+195 heart fact electromagnetic readings, temporal distortions; jericho body shaking to the shoulders
+197 kain feel struck by "Temporal"
+199 heart fact time moves differently near it; kain know links it to the footage; kainfootage use
+201 kain act orders him to figure it out
+203 jericho feel stunned
+205 kain act sets the job
+207 kain,rings use on the glass; artvault fact has equipment and monitoring
+209 jericho feel desperate; artifacts23 fact documented for years without understanding
+211 jericho fact an anthropologist; kain act
+213 jericho,jerichoglasses wear slid down; jericho act asks how long
+215 clock when forty-eight hours; kain act
+217 jericho act protests
+219 kain feel unmoved
+221 kain act parting line; heart look red light crossing his glasses; jericho,jerichoglasses wear; artifacts23 fact from species that no longer exist; heartuse setup
+223 whitford act waits outside; artvault use
+225 kain act certain
+227 whitford act asks after
+229 kain,heartuse setup create something to stop the enhanced
+231 whitford act calls it human experimentation; kain,powerover theme
+233 kain act "leveling the playing field"
+235 artifacts23 fact from civilizations billions of years dead; whitford feel doubtful
+237 kain fact results over source
+239 whitford act asks when
+241 trap setup once the Heart works; heart use
+243 whitford act asks about Carter
+245 kain,trap setup Ruth must watch her team fall apart; whitford act watches the floor numbers
+249 credphone fact no line into the building, no wire found; clock when eleven at night, third call in six months; caller fact both earlier tips were perfect; kainengineers use; kain act sits alone; callersecret setup
+251 caller look precise, clinical voice, learned English "as a technical specification"
+253 kain act listens
+255 caller,heart know he has it; caller setup
+257 kain feel startled she knows; artvault use
+259 caller know Jericho is working on it
+261 kain feel unsettled; clock when the decision was an hour old; caller setup knows what no one recorded
+263 caller act says he will fail; kain,rings use
+265 heart fact needs specific activation protocols; caller,heart know
+267 caller setup "His civilization"
+269 kain act names the offer
+271 caller,kain bond offers partnership; callersecret setup; caller fact wants the artifacts gathered and tested
+273 kain act asks the price
+275 caller act wants the subjects eliminated, no capture; caller setup
+277 caller fact calls the squad "subjects"; kain know
+279 kain act asks why
+281 caller act refuses to say; heart use
+283 kain feel weighs it; kain,impunity theme the cost carried by others
+285 kain act asks for the protocols
+287 caller act promises them in forty-eight hours; clock when forty-eight hours; heartuse setup
+289 caller setup repeats what was said underground; kain know she shouldn't know
+291 kain act
+293 caller act
+295 caller know the squad's abilities go beyond enhancement
+297 kain act guesses CADENS
+299 cadens fact observes, does not enhance; caller,cadens know; clock when he has known the name three hours
+301 caller act answers what he didn't ask
+303 kain know she knows something
+305 caller act refuses; kain,rings use
+307 kain act agrees to proceed; kain,caller bond deal made
+309 caller,trap setup all ready in forty-eight hours
+311 credphone use ends without a click; kain,kainfootage use fifteenth viewing; kain feel wary, uses her anyway
+313 caller fact first call was months ago; squad fact "Problematic"
+47 kain feel disbelieving
+153 kain act asks what

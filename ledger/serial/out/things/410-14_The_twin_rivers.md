@@ -6,7 +6,7 @@ Places: city and public.
 |---|---|
 | 110 Named | 1 |
 | 200 Fact | 1 |
-| 610 Used | 2 |
+| 610 Used | 3 |
 
 ## 110 Named
 
@@ -24,3 +24,4 @@ Places: city and public.
 |---|---|---|---|
 | 410-14.1.10.610.001 | 10:51 |  | The construction site, Frederick Douglass Bridge |
 | 410-14.1.10.610.002 | 10:58 | water below | Frederick Douglass Bridge |
+| 410-14.1.14b.610.003 | 14b:119 |  | Frederick Douglass Bridge |

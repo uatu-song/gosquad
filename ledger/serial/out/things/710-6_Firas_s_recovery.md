@@ -4,7 +4,7 @@ Story: setups and payoffs.
 
 | Concept | Book 1 count |
 |---|---|
-| 600 Acts | 4 |
+| 600 Acts | 5 |
 | 610 Used | 2 |
 
 ## 600 Acts
@@ -15,6 +15,7 @@ Story: setups and payoffs.
 | 710-6.1.04.600.002 | 4:23 | stable in days, recovery in weeks |  |
 | 710-6.1.05.600.003 | 5:40 | slowing to 1.5 times |  |
 | 710-6.1.05.600.004 | 5:44 | a month at least |  |
+| 710-6.1.12.600.005 | 12:5 | out of bed one morning only |  |
 
 ## 610 Used
 

@@ -4,10 +4,28 @@ Themes. Older codex code: THM-POWER-AND-WHAT-IT-COSTS-THE-BODY.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 1 |
+| 800 Theme | 19 |
 
 ## 800 Theme
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 810-9.1.02.800.001 | 2:71 |  | The chosen one of the legend |
+| 810-9.1.13.800.002 | 13:139 |  |  |
+| 810-9.1.13.800.003 | 13:167 |  | Ahdia Bacchus |
+| 810-9.1.13.800.004 | 13:239 | life force spent | Time power |
+| 810-9.1.14b.800.005 | 14b:123 |  | Ahdia Bacchus |
+| 810-9.1.14b.800.006 | 14b:135 |  | Director Harriet Bourn |
+| 810-9.1.14b.800.007 | 14b:151 |  | Ahdia Bacchus |
+| 810-9.1.14b.800.008 | 14b:155 |  | Ahdia Bacchus |
+| 810-9.1.14b.800.009 | 14b:201 |  | Ahdia Bacchus |
+| 810-9.1.14b.800.010 | 14b:211 |  | Ahdia Bacchus |
+| 810-9.1.15.800.011 | 15:123 |  | Ahdia Bacchus |
+| 810-9.1.16.800.012 | 16:17 | pays for every ticket | Ahdia Bacchus |
+| 810-9.1.16.800.013 | 16:43 |  | Ahdia Bacchus |
+| 810-9.1.16.800.014 | 16:55 |  | Ahdia Bacchus |
+| 810-9.1.16.800.015 | 16:85 |  | Ahdia Bacchus |
+| 810-9.1.16.800.016 | 16:109 | quality of life goes first | Ahdia Bacchus |
+| 810-9.1.16.800.017 | 16:117 | "That's not an option." | Ahdia Bacchus |
+| 810-9.1.19.800.018 | 19:75 | "dying to give us powers we never had" | Ruth Carter |
+| 810-9.1.20.800.019 | 20:161 |  | Ahdia Bacchus |

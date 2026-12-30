@@ -1,0 +1,152 @@
+# 100-56 Colonel Bentley Mack
+
+People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-MACK.
+
+| Concept | Book 1 count |
+|---|---|
+| 100 On the page | 6 |
+| 110 Named | 31 |
+| 200 Fact | 1 |
+| 210 Looks | 6 |
+| 220 Wears | 1 |
+| 240 Mind | 4 |
+| 310 Ability limit | 1 |
+| 400 Speaks | 24 |
+| 500 Relationship | 4 |
+| 600 Acts | 11 |
+| 610 Used | 3 |
+| 620 Knows | 7 |
+| 630 Setup | 1 |
+
+## 100 On the page
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.13.100.001 | 13:9 | lines 9 to 247 |  |
+| 100-56.1.14a.100.002 | 14a:1 | lines 1 to 29 |  |
+| 100-56.1.14a.100.003 | 14a:33 | lines 33 to 81 |  |
+| 100-56.1.14b.100.004 | 14b:95 | lines 95 to 243 |  |
+| 100-56.1.15.100.005 | 15:1 | lines 1 to 37 |  |
+| 100-56.1.15.100.006 | 15:41 | lines 41 to 85 |  |
+
+## 110 Named
+
+13:15, 13:39, 13:51, 13:71, 13:83, 13:93, 13:131, 13:137, 13:151, 13:165, 13:179, 13:181, 13:215, 13:225, 14a:11, 14a:21, 14a:37, 14a:51, 14b:95, 14b:115, 14b:121, 14b:133, 14b:139, 14b:153, 14b:183, 14b:199, 14b:205, 14b:231, 15:31, 15:35, 15:85
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.13.200.001 | 13:15 | Colonel |  |
+
+## 210 Looks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.13.210.001 | 13:9 | military posture, civilian clothes |  |
+| 100-56.1.13.210.002 | 13:51 | mouth moves a quarter inch |  |
+| 100-56.1.13.210.003 | 13:93 | flat courtesy |  |
+| 100-56.1.13.210.004 | 13:137 | almost-smile |  |
+| 100-56.1.14a.210.005 | 14a:11 | brief dissent on the coffee |  |
+| 100-56.1.15.210.006 | 15:85 | sympathy or warning |  |
+
+## 220 Wears
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.13.220.001 | 13:9 | two cups | Mack's coffee cups |
+
+## 240 Mind
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.14a.240.001 | 14a:21 | dry |  |
+| 100-56.1.14b.240.002 | 14b:95 | impressed |  |
+| 100-56.1.14b.240.003 | 14b:199 | still |  |
+| 100-56.1.15.240.004 | 15:35 | looks away |  |
+
+## 310 Ability limit
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.13.310.001 | 13:179 | time gets weird for the one freezing it | Time power |
+
+## 400 Speaks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.13.400.001 | 13:39 | It's terrible, |  |
+| 100-56.1.13.400.002 | 13:71 | Among other things. |  |
+| 100-56.1.13.400.003 | 13:83 | Business casual pajamas, |  |
+| 100-56.1.13.400.004 | 13:93 | You should have died, |  |
+| 100-56.1.13.400.005 | 13:131 | You saved him, |  |
+| 100-56.1.13.400.006 | 13:151 | FAERIS tracks temporal variance to the millisecond, |  |
+| 100-56.1.13.400.007 | 13:165 | You could've frozen time and walked up without effort, |  |
+| 100-56.1.13.400.008 | 13:179 | Time gets weird when you're the one freezing it, |  |
+| 100-56.1.13.400.009 | 13:181 | Then you got ambitious, |  |
+| 100-56.1.13.400.010 | 13:215 | The force amplification, |  |
+| 100-56.1.13.400.011 | 13:225 | You wanted to help, |  |
+| 100-56.1.14a.400.012 | 14a:21 | We have protocols, |  |
+| 100-56.1.14a.400.013 | 14a:37 | Protocol Sigma, |  |
+| 100-56.1.14a.400.014 | 14a:51 | Water? |  |
+| 100-56.1.14b.400.015 | 14b:97 | She figured out selective time dilation. Her own muscles. Mid-climb. |  |
+| 100-56.1.14b.400.016 | 14b:115 | Coordinated perfectly, |  |
+| 100-56.1.14b.400.017 | 14b:121 | FAERIS, |  |
+| 100-56.1.14b.400.018 | 14b:133 | You gave them confidence, |  |
+| 100-56.1.14b.400.019 | 14b:139 | Ten minutes before you could stand, |  |
+| 100-56.1.14b.400.020 | 14b:153 | That's when you realized, |  |
+| 100-56.1.14b.400.021 | 14b:183 | They died protecting it, |  |
+| 100-56.1.14b.400.022 | 14b:205 | Unless we can find another way, |  |
+| 100-56.1.14b.400.023 | 14b:231 | But we do need an answer. Are you in or not? |  |
+| 100-56.1.15.400.024 | 15:31 | Everyone wins, |  |
+
+## 500 Relationship
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.13.500.001 | 13:39 | hands her coffee | Ahdia Bacchus |
+| 100-56.1.13.500.002 | 13:225 | kind | Ahdia Bacchus |
+| 100-56.1.14a.500.003 | 14a:51 | gives her water | Ahdia Bacchus |
+| 100-56.1.14b.500.004 | 14b:133 | credits her | Ahdia Bacchus |
+
+## 600 Acts
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.13.600.001 | 13:71 | hints at more |  |
+| 100-56.1.13.600.002 | 13:83 | teases |  |
+| 100-56.1.13.600.003 | 13:165 | asks why she walked |  |
+| 100-56.1.13.600.004 | 13:181 | goes on |  |
+| 100-56.1.13.600.005 | 13:215 | asks about the amplification |  |
+| 100-56.1.14a.600.006 | 14a:37 | calls Protocol Sigma |  |
+| 100-56.1.14b.600.007 | 14b:153 | prompts |  |
+| 100-56.1.14b.600.008 | 14b:205 | offers research |  |
+| 100-56.1.14b.600.009 | 14b:231 | asks for an answer |  |
+| 100-56.1.15.600.010 | 15:31 | "Everyone wins" |  |
+| 100-56.1.15.600.011 | 15:85 | leave | Director Harriet Bourn |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.14a.610.001 | 14a:51 |  | The water bottle |
+| 100-56.1.14b.610.002 | 14b:121 |  | FAERIS |
+| 100-56.1.15.610.003 | 15:35 |  | Mack's coffee cups |
+
+## 620 Knows
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.13.620.001 | 13:93 | thought she had died |  |
+| 100-56.1.13.620.002 | 13:131 |  |  |
+| 100-56.1.13.620.003 | 13:151 |  |  |
+| 100-56.1.14b.620.004 | 14b:97 |  |  |
+| 100-56.1.14b.620.005 | 14b:115 |  |  |
+| 100-56.1.14b.620.006 | 14b:139 |  |  |
+| 100-56.1.14b.620.007 | 14b:183 |  |  |
+
+## 630 Setup
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-56.1.19.630.001 | 19:119 | a man calm about protocols |  |

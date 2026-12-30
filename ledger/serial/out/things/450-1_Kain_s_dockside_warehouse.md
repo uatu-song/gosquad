@@ -6,7 +6,7 @@ Places: Kain's sites. Older codex code: LOC-WAREHOUSE.
 |---|---|
 | 200 Fact | 1 |
 | 210 Looks | 9 |
-| 610 Used | 7 |
+| 610 Used | 9 |
 | 630 Setup | 1 |
 
 ## 200 Fact
@@ -40,6 +40,8 @@ Places: Kain's sites. Older codex code: LOC-WAREHOUSE.
 | 450-1.1.08.610.005 | 8:12 | on fire, fifty feet away |  |
 | 450-1.1.08.610.006 | 8:19 | burning |  |
 | 450-1.1.08.610.007 | 8:33 | roof collapses |  |
+| 450-1.1.13.610.008 | 13:77 |  |  |
+| 450-1.1.13.610.009 | 13:79 |  |  |
 
 ## 630 Setup
 

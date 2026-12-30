@@ -6,7 +6,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|
 | 100 On the page | 2 |
 | 110 Named | 21 |
-| 200 Fact | 6 |
+| 200 Fact | 8 |
 | 210 Looks | 2 |
 | 240 Mind | 3 |
 | 300 Uses ability | 2 |
@@ -39,6 +39,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-11.1.02.200.004 | 2:65 | many finds tied to the legend | Faraz Bacchus |
 | 100-11.1.03.200.005 | 3:8 | proclaimed dead | Faraz Bacchus |
 | 100-11.1.07.200.006 | 7:35 | baked and cooked her own recipes |  |
+| 100-11.1.14b.200.007 | 14b:179 | tracked a Hyper Seed manifestation | Faraz Bacchus |
+| 100-11.1.14b.200.008 | 14b:183 | said to have died protecting the Seed | Faraz Bacchus |
 
 ## 210 Looks
 

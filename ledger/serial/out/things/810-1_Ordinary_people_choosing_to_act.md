@@ -4,7 +4,15 @@ Themes. Older codex code: THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 12 |
+| 610 Used | 2 |
+| 800 Theme | 20 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 810-1.1.12.610.001 | 12:105 |  | Tess Whitford |
+| 810-1.1.16.610.002 | 16:53 |  | Leah Turner |
 
 ## 800 Theme
 
@@ -22,3 +30,11 @@ Themes. Older codex code: THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT.
 | 810-1.1.10.800.010 | 10:21 | breaks the order | Tess Whitford |
 | 810-1.1.10.800.011 | 10:23 | goes in | Leah Turner |
 | 810-1.1.10.800.012 | 10:53 | "But a child was being arrested." | Tess Whitford |
+| 810-1.1.12.800.013 | 12:33 |  | The Go Squad |
+| 810-1.1.12.800.014 | 12:69 |  | Tess Whitford |
+| 810-1.1.12.800.015 | 12:165 |  | Ruth Carter |
+| 810-1.1.13.800.016 | 13:239 |  | Ahdia Bacchus |
+| 810-1.1.14b.800.017 | 14b:71 | "They were special because they kept showing up." | Ahdia Bacchus |
+| 810-1.1.15.800.018 | 15:9 | "Real people standing up to corruption" | Ahdia Bacchus |
+| 810-1.1.18.800.019 | 18:85 | "You don't need them. You're trained." | Ruth Carter |
+| 810-1.1.20.800.020 | 20:247 |  | Ruth Carter |

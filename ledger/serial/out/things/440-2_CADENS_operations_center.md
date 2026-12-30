@@ -1,0 +1,33 @@
+# 440-2 CADENS operations center
+
+Places: CADENS sites. Older codex code: LOC-CADENS-HQ.
+
+| Concept | Book 1 count |
+|---|---|
+| 200 Fact | 2 |
+| 210 Looks | 5 |
+| 610 Used | 2 |
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 440-2.1.14a.200.001 | 14a:9 | secure, climate controlled |  |
+| 440-2.1.14a.200.002 | 14a:37 | command center, level three |  |
+
+## 210 Looks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 440-2.1.14a.210.001 | 14a:35 | concrete polished to a mirror |  |
+| 440-2.1.14a.210.002 | 14a:41 | holographic displays, tactical gear beside lab coats |  |
+| 440-2.1.14b.210.003 | 14b:195 | levels descending, screens of disasters |  |
+| 440-2.1.15.210.004 | 15:41 | railed walkway, acronym corridors |  |
+| 440-2.1.20.210.005 | 20:1 | a hundred-yard windowless corridor |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 440-2.1.14a.610.001 | 14a:5 |  |  |
+| 440-2.1.15.610.002 | 15:303 |  |  |

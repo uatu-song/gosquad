@@ -4,7 +4,14 @@ Themes. Older codex code: THM-REFUSING-TO-KILL.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 2 |
+| 610 Used | 1 |
+| 800 Theme | 8 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 810-12.1.13.610.001 | 13:153 | chose lives over advantage | Ahdia Bacchus |
 
 ## 800 Theme
 
@@ -12,3 +19,9 @@ Themes. Older codex code: THM-REFUSING-TO-KILL.
 |---|---|---|---|
 | 810-12.1.04.800.001 | 4:64 |  | Squad rule: no guns |
 | 810-12.1.08.800.002 | 8:16 | everyone saved, enemies too | How the squad survived the rocket |
+| 810-12.1.13.800.003 | 13:131 |  | Ahdia Bacchus |
+| 810-12.1.13.800.004 | 13:135 | "that would make me a murderer" | Ahdia Bacchus |
+| 810-12.1.13.800.005 | 13:221 |  | Ahdia Bacchus |
+| 810-12.1.14b.800.006 | 14b:119 | no one died, police included | Ahdia Bacchus |
+| 810-12.1.16.800.007 | 16:67 |  | Victor Hernandez |
+| 810-12.1.16.800.008 | 16:141 | nobody died | The Go Squad |

@@ -4,7 +4,7 @@ Themes. Older codex code: THM-GRIEF-AND-HOW-TO-CARRY-IT.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 12 |
+| 800 Theme | 22 |
 
 ## 800 Theme
 
@@ -22,3 +22,13 @@ Themes. Older codex code: THM-GRIEF-AND-HOW-TO-CARRY-IT.
 | 810-10.1.07.800.010 | 7:36 | alive as in memory | Ahdia Bacchus |
 | 810-10.1.08.800.011 | 8:35 |  | Ruth Carter |
 | 810-10.1.08.800.012 | 8:40 |  | Ruth Carter |
+| 810-10.1.12.800.013 | 12:127 |  | Firas Bacchus |
+| 810-10.1.12.800.014 | 12:129 | "maybe it's for the best" | Firas Bacchus, Worthy vs useful |
+| 810-10.1.12.800.015 | 12:159 | "inventing company for him" | Firas Bacchus |
+| 810-10.1.12.800.016 | 12:175 |  | Firas Bacchus |
+| 810-10.1.12.800.017 | 12:177 |  | Ben Bukowski |
+| 810-10.1.12.800.018 | 12:181 | "I don't know how to do this." | Firas Bacchus |
+| 810-10.1.12.800.019 | 12:185 | "You process it" | Ruth Carter |
+| 810-10.1.14a.800.020 | 14a:17 |  | Ahdia Bacchus |
+| 810-10.1.14a.800.021 | 14a:117 | "I can't do this again" | Ahdia Bacchus |
+| 810-10.1.14b.800.022 | 14b:177 |  | Ahdia Bacchus |

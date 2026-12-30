@@ -5,7 +5,7 @@ Themes. Older codex code: THM-AVOIDANCE-VS-ACTION.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 1 |
-| 800 Theme | 17 |
+| 800 Theme | 43 |
 
 ## 610 Used
 
@@ -34,3 +34,29 @@ Themes. Older codex code: THM-AVOIDANCE-VS-ACTION.
 | 810-6.1.09.800.015 | 9:47 | "we all just wanted to accept it" | Ruth Carter |
 | 810-6.1.09.800.016 | 9:49 |  | Tess Whitford |
 | 810-6.1.09.800.017 | 9:52 | avoids dealing with things head-on | Tess Whitford |
+| 810-6.1.12.800.018 | 12:27 |  | Firas Bacchus |
+| 810-6.1.12.800.019 | 12:127 | "He outran it." | Firas Bacchus |
+| 810-6.1.12.800.020 | 12:129 |  | Ahdia Bacchus |
+| 810-6.1.12.800.021 | 12:137 |  | Ahdia Bacchus |
+| 810-6.1.13.800.022 | 13:33 | calls it translocation | Ahdia Bacchus |
+| 810-6.1.13.800.023 | 13:107 |  | Ahdia Bacchus |
+| 810-6.1.14a.800.024 | 14a:63 | the couch for her breakdown | Ahdia Bacchus |
+| 810-6.1.14a.800.025 | 14a:67 | files it away | Ahdia Bacchus |
+| 810-6.1.14a.800.026 | 14a:97 | redistributed the crisis | Ahdia Bacchus |
+| 810-6.1.14b.800.027 | 14b:51 | files it under later | Ahdia Bacchus |
+| 810-6.1.14b.800.028 | 14b:107 | files the feeling away | Ahdia Bacchus |
+| 810-6.1.14b.800.029 | 14b:163 | walks away before he can turn | Ahdia Bacchus |
+| 810-6.1.14b.800.030 | 14b:169 | hid behind a foam obstacle | Ahdia Bacchus |
+| 810-6.1.14b.800.031 | 14b:211 | hiding in the shadows | Ahdia Bacchus |
+| 810-6.1.14b.800.032 | 14b:221 |  | Ahdia Bacchus |
+| 810-6.1.15.800.033 | 15:295 |  | Ahdia Bacchus |
+| 810-6.1.15.800.034 | 15:339 | "doing was new" | Ahdia Bacchus |
+| 810-6.1.16.800.035 | 16:93 | "I'm fine." | Ahdia Bacchus |
+| 810-6.1.16.800.036 | 16:99 | looks at the line | Ahdia Bacchus |
+| 810-6.1.16.800.037 | 16:149 | files it under kindness | Ahdia Bacchus |
+| 810-6.1.16.800.038 | 16:165 | "They were going to be fine" | Ahdia Bacchus |
+| 810-6.1.18.800.039 | 18:43 | has stopped asking why | Ruth Carter |
+| 810-6.1.18.800.040 | 18:147 | puts it away for later | Ruth Carter |
+| 810-6.1.20.800.041 | 20:75 | leaves the compliment lying | Ruth Carter |
+| 810-6.1.20.800.042 | 20:227 | hides from being a person | Ahdia Bacchus |
+| 810-6.1.20.800.043 | 20:249 | looks at the vial instead | Ahdia Bacchus |

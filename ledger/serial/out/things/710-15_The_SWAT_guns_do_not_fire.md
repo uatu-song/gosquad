@@ -5,6 +5,7 @@ Story: setups and payoffs.
 | Concept | Book 1 count |
 |---|---|
 | 630 Setup | 2 |
+| 640 Payoff | 1 |
 
 ## 630 Setup
 
@@ -12,3 +13,9 @@ Story: setups and payoffs.
 |---|---|---|---|
 | 710-15.1.11.630.001 | 11:45 | none of the weapons fire |  |
 | 710-15.1.11.630.002 | 11:49 |  |  |
+
+## 640 Payoff
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-15.1.14b.640.001 | 14b:113 | Ahdia was behind it | Sudden strength on the rooftop |

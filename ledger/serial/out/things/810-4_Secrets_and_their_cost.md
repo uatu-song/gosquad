@@ -4,7 +4,7 @@ Themes. Older codex code: THM-SECRETS-AND-THEIR-COST.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 9 |
+| 800 Theme | 27 |
 
 ## 800 Theme
 
@@ -19,3 +19,21 @@ Themes. Older codex code: THM-SECRETS-AND-THEIR-COST.
 | 810-4.1.04.800.007 | 4:62 |  | Firas Bacchus |
 | 810-4.1.05.800.008 | 5:22 | didn't tell her | Firas Bacchus |
 | 810-4.1.05.800.009 | 5:49 | unauthorized human trial | Ruth Carter |
+| 810-4.1.12.800.010 | 12:65 | each worked it out alone and kept it | The Go Squad |
+| 810-4.1.12.800.011 | 12:69 |  | Tess Whitford |
+| 810-4.1.12.800.012 | 12:113 |  | Firas Bacchus |
+| 810-4.1.14a.800.013 | 14a:15 | uses it as bait | Director Harriet Bourn |
+| 810-4.1.14b.800.014 | 14b:93 |  | Ahdia Bacchus |
+| 810-4.1.15.800.015 | 15:13 |  | Ahdia Bacchus |
+| 810-4.1.15.800.016 | 15:157 | keeps the leg trick to herself | Ahdia Bacchus |
+| 810-4.1.16.800.017 | 16:17 |  | Ahdia Bacchus |
+| 810-4.1.16.800.018 | 16:89 |  | Dr. Ryu Matsuda |
+| 810-4.1.16.800.019 | 16:161 | three manufactured beliefs | Ahdia Bacchus |
+| 810-4.1.18.800.020 | 18:31 |  | Tess Whitford |
+| 810-4.1.18.800.021 | 18:37 | keeps her worry to herself | Ruth Carter |
+| 810-4.1.19.800.022 | 19:73 |  | Ahdia Bacchus |
+| 810-4.1.19.800.023 | 19:195 | "You want me to manage the lie." | Ruth Carter |
+| 810-4.1.19.800.024 | 19:199 | "No secrets." | Ruth Carter |
+| 810-4.1.20.800.025 | 20:107 | didn't tell the administrators | Ruth Carter |
+| 810-4.1.20.800.026 | 20:235 | they don't know it's her | Ahdia Bacchus |
+| 810-4.1.20.800.027 | 20:293 | "Don't tell him" | Ahdia Bacchus |

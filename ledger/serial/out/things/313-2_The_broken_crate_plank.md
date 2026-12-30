@@ -4,12 +4,12 @@ Props, weapons: blunt and improvised.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 3 |
-| 610 Used | 4 |
+| 110 Named | 5 |
+| 610 Used | 6 |
 
 ## 110 Named
 
-6:13, 6:16, 6:17
+6:13, 6:16, 6:17, 13:79, 13:83
 
 ## 610 Used
 
@@ -19,3 +19,5 @@ Props, weapons: blunt and improvised.
 | 313-2.1.06.610.002 | 6:13 | raises it | Ahdia Bacchus |
 | 313-2.1.06.610.003 | 6:16 |  | Ahdia Bacchus |
 | 313-2.1.06.610.004 | 6:17 | dropped |  |
+| 313-2.1.13.610.005 | 13:79 |  |  |
+| 313-2.1.13.610.006 | 13:83 |  | Ahdia's pajamas |

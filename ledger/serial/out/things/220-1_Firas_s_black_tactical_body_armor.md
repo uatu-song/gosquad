@@ -6,7 +6,7 @@ Tech: suits and powered gear.
 |---|---|
 | 110 Named | 8 |
 | 200 Fact | 1 |
-| 220 Wears | 4 |
+| 220 Wears | 5 |
 | 610 Used | 7 |
 
 ## 110 Named
@@ -27,6 +27,7 @@ Tech: suits and powered gear.
 | 220-1.1.03.220.002 | 3:33 |  | Firas Bacchus |
 | 220-1.1.05.220.003 | 5:24 | changes into it | Firas Bacchus |
 | 220-1.1.08.220.004 | 8:14 | not singed | Ruth Carter |
+| 220-1.1.18.220.005 | 18:1 |  | Ruth Carter |
 
 ## 610 Used
 

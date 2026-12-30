@@ -1,0 +1,41 @@
+# 260-3 The EMP
+
+Tech: other devices.
+
+| Concept | Book 1 count |
+|---|---|
+| 110 Named | 3 |
+| 200 Fact | 1 |
+| 600 Acts | 2 |
+| 610 Used | 1 |
+| 620 Knows | 2 |
+
+## 110 Named
+
+18:151, 18:153, 19:65
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 260-3.1.19.200.001 | 19:65 | took four powers and left Ruth unchanged |  |
+
+## 600 Acts
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 260-3.1.18.600.001 | 18:73 | goggles, GPS and radio fail |  |
+| 260-3.1.18.600.002 | 18:81 |  |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 260-3.1.18.610.001 | 18:75 |  |  |
+
+## 620 Knows
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 260-3.1.18.620.001 | 18:151 | it was an EMP |  |
+| 260-3.1.18.620.002 | 18:153 |  | Ruth Carter |

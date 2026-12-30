@@ -4,12 +4,12 @@ Props, weapons: firearms and launchers.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 1 |
+| 110 Named | 2 |
 | 610 Used | 2 |
 
 ## 110 Named
 
-5:36
+5:36, 14a:109
 
 ## 610 Used
 

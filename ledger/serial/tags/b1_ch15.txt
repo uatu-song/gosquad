@@ -1,0 +1,166 @@
+@1-37 ahdia,bourn,mack;41-85 bourn;41-341 ahdia;41-85 mack;55-335 ryu;215-231 arryu
+1 bourn act asks the conditions; joincadens use
+3 ahdia,waterbottle use stalls for two seconds; ahdia feel unrehearsed; ahdia act
+5 ccpd,whitford,instfail theme beating people for existing while Black; kain,whitford bond in it together; ahdia know Caledonia's state; public feel terrified; overpolicing fact
+7 bourn look tone of a form letter; bourn,cadens fact aware and unmoved
+9 ahdia,squad,hope theme; ahdia,ordinary theme "Real people standing up to corruption"; ahdia,squad bond
+11 squad fact symbols
+13 ahdia,hope theme hope dies if the truth is known; ahdiahelped use; ahdia,secrets theme
+15 bourn act sums up the deception; deal setup
+17 ahdia act confirms
+19 bourn act asks if it matters
+21 ahdia,squad bond "It matters to them. That's enough."; worthy use
+23 ahdia feel braces for no
+25 bourn act frames it as strategy; bourn fact thinks in strategic assets
+27 ahdia feel chilled by the reason; bourn,hope theme hope as a stabilizing asset; ahdia,bourn bond
+29 bourn,deal act terms: surveillance, translocation, extraction, data; faeris use; deal setup; ahdia,watched theme; joincadens pay
+31 mack act "Everyone wins"
+33 eighteen use; ahdia feel bitter; clock when eighteen months
+35 mack feel looks away; mack,coffeecups use
+37 bourn act leads to research
+41 opscenter look railed walkway, acronym corridors; livefeeds use; ahdia act asks how many sites; ahdia wear sneakers
+43 cadens fact 247 active sites, down from 890 in the Cold War; coldwar fact; clock when less cataclysm activity since the 1960s; bourn know
+45 ahdia act asks why
+47 coldwar fact three theories about dimensional barriers; bourn act
+49 bourn fact holds beliefs like spare batteries; ahdia,bourn bond
+51 research use heavy door
+53 research look yellow stencil, authorized personnel only
+55 research look whiteboards, cables taped down; ryu look wrinkled button-down, wheeling his chair; ryu act argues with himself; ryu,handling able
+57 ryu act rides into a filing cabinet; ryu feel flustered; ryu,bourn bond
+59 bourn act introduces them; ahdia fact "Our Temporalist"
+61 ryu look Japanese, late twenties, her height, crooked glasses; ryu,ryuglasses wear; ryu body thirty hours without sleep; ryu fact late twenties; clock when thirty hours since he slept
+63 ryu feel nervous, excited; ryu fact talks too much; ryu,ahdia bond meets her; ryu,ryuglasses use
+65 ahdia,ryu bond puts him at ease
+67 roommate use threw pillows at him; ryu feel flustered; ryu fact most people stop him at ten percent
+69 ryu fact her handler, runs FAERIS operations; bourn act assigns him; ryu,ahdia bond handler
+71 ryu fact "guy in the chair", Spider-Man reference
+73 ahdia fact has seen Homecoming six times; ahdia,ryu bond shared references
+75 ryu fact has seen it seven or eight times; ryu,ahdia bond
+77 ryu know has watched her power use since the warehouse; ahdia,watched use; bourn act; clock when since the warehouse
+79 ryu,slides use forty-seven slides, cut from ninety
+81 bourn act skips the slides; biometrics use
+83 ryu feel eager to please
+85 bourn,mack act leave; ryu look bouncing on his heels; mack look sympathy or warning
+89 medbay look white, quiet; scannerbay look a dentist's chair crossed with a tanning bed
+91 ryu,scannerbay use; ryu act wants to stop the degradation; ryu,handling able
+93 ahdia act asks what he's looking for
+95 biometrics use measures everything; ryu act
+97 ahdia feel wary
+99 scannerbay fact passive, works lying flat
+101 ahdia,scrubs wear; ahdia act lies down; ahdia,watched theme her size guessed; scannerbay use
+103 ryu act settles her
+105 ahdia feel uncomfortable
+107 ryu feel fumbles
+109 ahdia feel wants it over
+111 ryu,scannerbay use; ahdia body elevated heart rate, cellular degradation markers; ryu,handling able; ryu feel alarmed
+113 ahdia act presses
+115 seed fact wired into her heart, nerves and skeleton; ahdia body bright threads through her ribs and arms; seedspread setup; seed look a point of light with threads
+117 seedspread setup "It's replacing parts of you."; ahdia body
+119 ahdia act looks at the threads
+121 ahdia act asks with what
+123 seedspread fact spreads with each use; timepower limit each use converts tissue; ahdia,bodycost theme; ryu know
+125 ahdia know she is turning into a Seed; ahdia feel stark
+127 seedspread fact the tissue still functions, "It's still you."; clock when eighteen months at this rate; ryu feel careful; eighteen use
+129 ahdia act asks if he can stop it
+131 cadens fact most Temporalists died before good data; temporalistlore fact; ryu feel unsure; clock when decades of study
+133 ryu,ahdia bond he watches her
+135 ryu,ahdia bond promises to try
+137 ahdia act asks what if he can't
+139 ryu,ahdia bond "Then we make the eighteen months count."; eighteen use
+141 ahdia act lies still for the scan; scannerbay use
+145 clock when another hour; ahdia wear her own clothes
+147 ahdia body adapting, no rejection; ryu feel rambling
+149 ahdia act asks the bad news
+151 timepower limit inefficient, wrecks the engine; ryu know; medbay use
+153 ahdia act asks if he can fix it
+155 timepower limit instinct is not efficient; ryu act proposes training; ahdia fact works by instinct
+157 ahdia,slowself know; ahdia,secrets theme keeps the leg trick to herself
+159 ryu act takes her to be equipped; ryu fact loves interface design and games; armory use
+163 armory look racks, firing range; suit look matte black, collar to boot, overlapping plates; ahdia feel wry; mannequin use; ahdia act
+165 suit fact made for Temporalists; ryu act tells her to cover her ears
+167 ahdia feel confused
+169 ryu,ryugun use
+171 ryu,ryugun use shoots the mannequin; suit use takes the round; mannequin use; ahdia body ears ring
+173 suit fact bulletproof plates, survives temporal shear; clotheswear fact normal fibers can't take the stress; timepower limit wears out clothes; ryugun use set down gingerly; ryu act
+175 ahdia act asks for the changing room
+179 ahdia,suit wear fits exactly; ahdia,watched theme measured from footage; ahdia feel finds it creepy
+181 ryu feel can't look straight at her; hud use handed over; ryuheart setup
+183 ahdia,hud wear; hud fact markers, temperature, compass
+185 hud fact tracking, threat assessment, 20x zoom, field-hardened; ryu fact designed the interface; ryu know watched her climb thirty-four floors; timepower limit ordinary electronics stop in her bubble; ryu,handling able
+187 hud use tags him; ahdia,ryu bond looks at him
+189 ryu fact full name Ryu Matsuda, clearance level 7; ryu body 82 BPM; hud use
+191 ryu,ryuheart setup 78 up to 82; ahdia know; ryu body heart rate up
+193 ryu feel deflects
+195 ahdia,ryu bond jokes
+197 ryu feel delighted
+199 ahdia feel playful
+201 ryu look like his birthday came early; ryu,ahdia bond
+203 ahdia fact watched anime at 4 AM, insomnia
+205 ryu,ahdia bond joke
+207 ahdia look raised eyebrow
+209 ryu fact can't raise clearance; ryu act tests the gear; testcircle use; hud use
+211 testcircle look a ring of yellow paint; ahdia act steps in
+213 ryu act tells her to freeze; ryuglasses use
+215 ahdia,timepower able; arryu act appears; arryu look faintly luminous, grinning; ryu body frozen mid-fidget
+219 ahdia act waves
+217 arryu act asks for a wave
+221 arryu fact a map of Ryu's brain in the HUD, uploads back to him; timepower fact it runs in frozen time; hud fact picosecond framerates
+223 ahdia feel unnerved
+225 arryu act invites a test
+227 ahdia act quizzes him
+229 arryu fact has Ryu's memories up to the freeze
+231 arryu feel pleased with itself; ahdia act watches it
+233 ahdia,timepower able releases; ryu know remembers the talk; ryu feel thrilled
+235 ahdia feel amazed; seed use in her chest
+237 arryu fact she'll never be alone in the field; ryu,ahdia bond "I'll always be there. Sort of."; suit,hud use hold up
+239 ryu,ahdia bond asks how it feels
+241 ahdia feel wry; suit use
+243 ryu act corrects her
+245 ahdia act asks about the black
+247 ryu,ryuheart setup "Just for dinner"; ahdia act decides not to ask
+249 panicwatch setup calls the nearest FAERIS unit; ahdia,panicwatch wear; ryu act straps it on; translocation fact emergency extraction
+251 ahdia act asks what else
+253 domino use offered; ryu feel hesitant; ahdia,secretid use anonymity
+255 ahdia act opens it; domino use
+257 ryu act explains
+259 ahdia act takes it
+261 ahdia,domino wear; domino look black, light as paper, top half of a face; ahdia feel feels ridiculous
+263 ryu,ahdia bond "You look dangerous"
+265 ahdia look armored, masked, capable; ahdia,worthy theme someone who wasn't Ahdia; ahdia feel pleased
+267 ryu act moves on to control; eighteen use buy more time
+271 trainroom look high ceiling, padded floor; pendulum use; ryu act teaches her to feel the energy
+273 ahdia,timepower able halts the pendulum and timer at 00:03.87; timepower fact cold flows from her center; ahdia know her field is wastefully wide; pendulum use
+275 ryu,ryutablet use; ryu act tells her to shrink it
+277 ahdia,smallfield able first shrink
+279 smallfield fact cuts energy use by thirty percent; ryu feel thrilled; ryutablet use
+281 ahdia,smallfield able snug to the room; ahdia know feels the field as part of her
+283 smallfield fact cuts energy use in half; eighteen use bought a year or more; clock when another year, maybe more
+285 ahdia body legs shaking; ahdia feel hopeful, suspicious
+287 ahdia fact fast learner; temporalistlore fact years to reach this control; clock when one hour; ryu,ryutablet use
+289 ahdia feel jokes
+291 ryu act sends her to rest; clock when training starts tomorrow
+293 ahdia act asks where she'll sleep
+295 clock when evening; ryu know she has been hiding for months; penthouse use; ahdia,avoid theme; tq7 use
+297 ahdia feel mock offended; penthouse use
+299 tq7 fact TV, running water, a real bed
+301 ahdia feel sold
+303 opscenter use; ahdia,ryu act walk
+305 ryu,crest use
+307 ahdia act asks
+309 crest look silver shield with a crack, CADENS above, AUERBACH below; auerbach setup
+311 auerbach fact Bourn picked it; operatives use codenames; bourn act chose the name
+313 ahdia,auerbach know doesn't know what it means; auerbach setup Bourn explains nothing; ahdia feel likes a name with no history
+315 ryu act offers others
+317 ahdia,auerbach act accepts it; crest use
+319 ryu act checks
+321 ahdia act agrees
+323 tq7 look stenciled door
+325 tq7 fact locks from inside; quartertablet use; ryu,ryubadge use
+327 ahdia body exhausted
+329 ryu,ahdia bond praises her; eighteen use
+331 ahdia feel guarded
+333 ryu know watched her footage; ahdia,watched theme; ryu,ahdia bond
+335 ryu act leaves; ahdia feel no answer ready
+337 tq7 look small, clean, bed, desk, chair; crest use on the nightstand; ahdia feel approves the bed
+339 ahdia,avoid theme "doing was new"; clock when one day; seedspread use; ahdia feel accomplished
+341 ahdia body asleep

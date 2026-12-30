@@ -1,0 +1,70 @@
+# 210-1 FAERIS drone (the unit that tracks Ahdia)
+
+Tech: FAERIS and its parts.
+
+| Concept | Book 1 count |
+|---|---|
+| 100 On the page | 5 |
+| 200 Fact | 1 |
+| 210 Looks | 2 |
+| 300 Uses ability | 2 |
+| 600 Acts | 5 |
+| 610 Used | 6 |
+| 800 Theme | 1 |
+
+## 100 On the page
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 210-1.1.12.100.001 | 12:143 | lines 143 to 151 |  |
+| 210-1.1.13.100.002 | 13:63 | lines 63 to 247 |  |
+| 210-1.1.14a.100.003 | 14a:1 | lines 1 to 29 |  |
+| 210-1.1.14a.100.004 | 14a:33 | lines 33 to 81 |  |
+| 210-1.1.14b.100.005 | 14b:95 | lines 95 to 243 |  |
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 210-1.1.13.200.001 | 13:67 | tracking her since the warehouse |  |
+
+## 210 Looks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 210-1.1.12.210.001 | 12:147 | small, sleek, metallic, edges too clean |  |
+| 210-1.1.13.210.002 | 13:63 | surface like oil on water |  |
+
+## 300 Uses ability
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 210-1.1.12.300.001 | 12:151 | folds space and takes her | Ahdia Bacchus, Translocation (FAERIS) |
+| 210-1.1.14a.300.002 | 14a:29 | moves them | Translocation (FAERIS) |
+
+## 600 Acts
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 210-1.1.12.600.001 | 12:143 | speaks to her | FAERIS |
+| 210-1.1.12.600.002 | 12:147 | scans her |  |
+| 210-1.1.13.600.003 | 13:63 | appears |  |
+| 210-1.1.14a.600.004 | 14a:23 | scans all three |  |
+| 210-1.1.14a.600.005 | 14a:49 | settles like a housecat |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 210-1.1.13.610.001 | 13:45 |  |  |
+| 210-1.1.13.610.002 | 13:245 |  |  |
+| 210-1.1.14a.610.003 | 14a:57 |  |  |
+| 210-1.1.14b.610.004 | 14b:213 |  |  |
+| 210-1.1.14b.610.005 | 14b:241 | recording |  |
+| 210-1.1.17.610.006 | 17:19 | detected |  |
+
+## 800 Theme
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 210-1.1.12.800.001 | 12:147 |  | Surveillance and being watched |

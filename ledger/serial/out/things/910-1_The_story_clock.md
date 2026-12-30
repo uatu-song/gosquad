@@ -4,7 +4,7 @@ Time: the story clock.
 
 | Concept | Book 1 count |
 |---|---|
-| 700 Time | 62 |
+| 700 Time | 194 |
 
 ## 700 Time
 
@@ -72,3 +72,135 @@ Time: the story clock.
 | 910-1.1.10.700.060 | 10:5 | the same night |  |
 | 910-1.1.10.700.061 | 10:50 | first time ever used |  |
 | 910-1.1.11.700.062 | 11:5 | the same night |  |
+| 910-1.1.12.700.063 | 12:5 | one morning |  |
+| 910-1.1.12.700.064 | 12:7 | last night |  |
+| 910-1.1.12.700.065 | 12:17 | the warehouse night |  |
+| 910-1.1.12.700.066 | 12:23 | last night |  |
+| 910-1.1.12.700.067 | 12:63 | a month on the feeds |  |
+| 910-1.1.12.700.068 | 12:85 | four years of masks |  |
+| 910-1.1.12.700.069 | 12:147 | 3 a.m. at the penthouse window |  |
+| 910-1.1.12.700.070 | 12:155 | no time passed |  |
+| 910-1.1.13.700.071 | 13:7 | moments after the tear |  |
+| 910-1.1.13.700.072 | 13:27 | before the warehouse |  |
+| 910-1.1.13.700.073 | 13:31 | time resumed after extraction |  |
+| 910-1.1.13.700.074 | 13:77 | the warehouse incident was the night of August 14th |  |
+| 910-1.1.13.700.075 | 13:113 | 2.3 seconds |  |
+| 910-1.1.13.700.076 | 13:127 | none in the last four hundred years |  |
+| 910-1.1.13.700.077 | 13:147 | 47 minutes 18 seconds inside the freeze, zero outside |  |
+| 910-1.1.13.700.078 | 13:169 | about six hours |  |
+| 910-1.1.13.700.079 | 13:175 | a 48-hour period |  |
+| 910-1.1.13.700.080 | 13:201 | two days, then the ambush |  |
+| 910-1.1.13.700.081 | 13:231 | over the past decade |  |
+| 910-1.1.14a.700.082 | 14a:5 | before the team finishes downstairs |  |
+| 910-1.1.14a.700.083 | 14a:17 | nineteen years since Montana |  |
+| 910-1.1.14a.700.084 | 14a:39 | inside a minute |  |
+| 910-1.1.14a.700.085 | 14a:53 | the ambush night |  |
+| 910-1.1.14a.700.086 | 14a:63 | the warehouse night, hours after the bonding |  |
+| 910-1.1.14a.700.087 | 14a:79 | 23 minutes |  |
+| 910-1.1.14a.700.088 | 14a:89 | she is twenty-seven |  |
+| 910-1.1.14a.700.089 | 14a:127 | that night |  |
+| 910-1.1.14b.700.090 | 14b:1 | the next afternoon |  |
+| 910-1.1.14b.700.091 | 14b:19 | 2:47 PM |  |
+| 910-1.1.14b.700.092 | 14b:27 | the first freeze ended on its own timetable |  |
+| 910-1.1.14b.700.093 | 14b:31 | still 2:47 PM |  |
+| 910-1.1.14b.700.094 | 14b:35 | practice until midnight |  |
+| 910-1.1.14b.700.095 | 14b:39 | the next morning |  |
+| 910-1.1.14b.700.096 | 14b:41 | midmorning |  |
+| 910-1.1.14b.700.097 | 14b:51 | an hour inside is three minutes outside |  |
+| 910-1.1.14b.700.098 | 14b:71 | end of the second day |  |
+| 910-1.1.14b.700.099 | 14b:75 | two nights after the warehouse |  |
+| 910-1.1.14b.700.100 | 14b:105 | under an hour |  |
+| 910-1.1.14b.700.101 | 14b:111 | the ambush night |  |
+| 910-1.1.14b.700.102 | 14b:119 | three interventions within twenty minutes |  |
+| 910-1.1.14b.700.103 | 14b:137 | after the ambush |  |
+| 910-1.1.14b.700.104 | 14b:139 | ten minutes |  |
+| 910-1.1.14b.700.105 | 14b:141 | the next day |  |
+| 910-1.1.14b.700.106 | 14b:143 | the day after, midmorning |  |
+| 910-1.1.14b.700.107 | 14b:169 | two days ago |  |
+| 910-1.1.14b.700.108 | 14b:185 | Montana, years ago |  |
+| 910-1.1.14b.700.109 | 14b:191 | tracked Kain for months |  |
+| 910-1.1.14b.700.110 | 14b:201 | maybe eighteen months left |  |
+| 910-1.1.14b.700.111 | 14b:235 | eighteen months, give or take |  |
+| 910-1.1.15.700.112 | 15:33 | eighteen months |  |
+| 910-1.1.15.700.113 | 15:43 | less cataclysm activity since the 1960s |  |
+| 910-1.1.15.700.114 | 15:61 | thirty hours since he slept |  |
+| 910-1.1.15.700.115 | 15:77 | since the warehouse |  |
+| 910-1.1.15.700.116 | 15:127 | eighteen months at this rate |  |
+| 910-1.1.15.700.117 | 15:131 | decades of study |  |
+| 910-1.1.15.700.118 | 15:145 | another hour |  |
+| 910-1.1.15.700.119 | 15:283 | another year, maybe more |  |
+| 910-1.1.15.700.120 | 15:287 | one hour |  |
+| 910-1.1.15.700.121 | 15:291 | training starts tomorrow |  |
+| 910-1.1.15.700.122 | 15:295 | evening |  |
+| 910-1.1.15.700.123 | 15:339 | one day |  |
+| 910-1.1.16.700.124 | 16:1 | twelve-hour shifts |  |
+| 910-1.1.16.700.125 | 16:3 | days blur |  |
+| 910-1.1.16.700.126 | 16:9 | a week, with a deadline |  |
+| 910-1.1.16.700.127 | 16:15 | two nights |  |
+| 910-1.1.16.700.128 | 16:23 | days |  |
+| 910-1.1.16.700.129 | 16:41 | nights later, the raid |  |
+| 910-1.1.16.700.130 | 16:59 | a full evening |  |
+| 910-1.1.16.700.131 | 16:103 | a year gained, spent in a week |  |
+| 910-1.1.16.700.132 | 16:105 | eighteen months to two years |  |
+| 910-1.1.16.700.133 | 16:129 | four sessions |  |
+| 910-1.1.16.700.134 | 16:137 | the raid ran thirty seconds |  |
+| 910-1.1.16.700.135 | 16:139 | 2 AM |  |
+| 910-1.1.16.700.136 | 16:153 | that night |  |
+| 910-1.1.16.700.137 | 16:155 | inside the hour |  |
+| 910-1.1.16.700.138 | 16:157 | by morning, by the next night |  |
+| 910-1.1.16.700.139 | 16:161 | end of the week |  |
+| 910-1.1.17.700.140 | 17:5 | evening, dinner at seven |  |
+| 910-1.1.17.700.141 | 17:11 | three generations |  |
+| 910-1.1.17.700.142 | 17:13 | half past eight |  |
+| 910-1.1.17.700.143 | 17:19 | past six weeks |  |
+| 910-1.1.17.700.144 | 17:29 | thirty years |  |
+| 910-1.1.17.700.145 | 17:49 | every third Thursday |  |
+| 910-1.1.17.700.146 | 17:89 | that morning |  |
+| 910-1.1.17.700.147 | 17:95 | three years ago |  |
+| 910-1.1.17.700.148 | 17:131 | nine that evening |  |
+| 910-1.1.17.700.149 | 17:173 | six weeks since he was taken |  |
+| 910-1.1.17.700.150 | 17:185 | the Heart is 4.7 billion years old |  |
+| 910-1.1.17.700.151 | 17:215 | forty-eight hours |  |
+| 910-1.1.17.700.152 | 17:249 | eleven at night, third call in six months |  |
+| 910-1.1.17.700.153 | 17:261 | the decision was an hour old |  |
+| 910-1.1.17.700.154 | 17:287 | forty-eight hours |  |
+| 910-1.1.17.700.155 | 17:299 | he has known the name three hours |  |
+| 910-1.1.18.700.156 | 18:1 | winter, night |  |
+| 910-1.1.18.700.157 | 18:3 | 2100 hours |  |
+| 910-1.1.18.700.158 | 18:7 | since the warehouse raid |  |
+| 910-1.1.18.700.159 | 18:15 | twenty minutes of planning |  |
+| 910-1.1.18.700.160 | 18:31 | months ago |  |
+| 910-1.1.18.700.161 | 18:39 | forty minutes to the hour |  |
+| 910-1.1.18.700.162 | 18:45 | built four years ago by Firas |  |
+| 910-1.1.18.700.163 | 18:53 | eight minutes to the window |  |
+| 910-1.1.18.700.164 | 18:71 | a thousand hours of training |  |
+| 910-1.1.18.700.165 | 18:119 | water at forty degrees, ten minutes to hypothermia |  |
+| 910-1.1.18.700.166 | 18:147 | three years on a shelf |  |
+| 910-1.1.19.700.167 | 19:5 | three seconds |  |
+| 910-1.1.19.700.168 | 19:67 | since August |  |
+| 910-1.1.19.700.169 | 19:83 | since the warehouse |  |
+| 910-1.1.19.700.170 | 19:107 | police three minutes out |  |
+| 910-1.1.19.700.171 | 19:129 | three years |  |
+| 910-1.1.19.700.172 | 19:139 | 18 months, plus or minus 6 |  |
+| 910-1.1.19.700.173 | 19:147 | weeks, maybe less, at this rate |  |
+| 910-1.1.19.700.174 | 19:161 | an hour later; six weeks of monitoring |  |
+| 910-1.1.19.700.175 | 19:171 | months, maybe a year |  |
+| 910-1.1.19.700.176 | 19:179 | two in the morning, three years of applications |  |
+| 910-1.1.19.700.177 | 19:181 | two years, since her first paper |  |
+| 910-1.1.20.700.178 | 20:1 | an hour ago |  |
+| 910-1.1.20.700.179 | 20:5 | published three years ago |  |
+| 910-1.1.20.700.180 | 20:53 | a test batch in hours |  |
+| 910-1.1.20.700.181 | 20:59 | weeks to months, maybe a year or two |  |
+| 910-1.1.20.700.182 | 20:65 | since the warehouse |  |
+| 910-1.1.20.700.183 | 20:67 | two years |  |
+| 910-1.1.20.700.184 | 20:79 | four hours later |  |
+| 910-1.1.20.700.185 | 20:85 | weeks to eighteen months, two years at best |  |
+| 910-1.1.20.700.186 | 20:95 | every three weeks, then monthly |  |
+| 910-1.1.20.700.187 | 20:141 | three days so far |  |
+| 910-1.1.20.700.188 | 20:173 | not yesterday |  |
+| 910-1.1.20.700.189 | 20:233 | months |  |
+| 910-1.1.20.700.190 | 20:253 | eighteen months, maybe two years |  |
+| 910-1.1.20.700.191 | 20:257 | three years of learning it |  |
+| 910-1.1.20.700.192 | 20:275 | a few hours, then every three weeks |  |
+| 910-1.1.20.700.193 | 20:285 | an hour |  |
+| 910-1.1.20.700.194 | 20:295 | a few hours to know |  |

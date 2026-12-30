@@ -4,12 +4,12 @@ Places: city and public. Older codex code: LOC-LITTLE-POLAND.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 3 |
+| 110 Named | 4 |
 | 200 Fact | 3 |
 
 ## 110 Named
 
-1:22, 1:24, 1:27
+1:22, 1:24, 1:27, 14b:111
 
 ## 200 Fact
 

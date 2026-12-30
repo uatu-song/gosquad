@@ -4,12 +4,12 @@ Props, weapons: firearms and launchers.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 3 |
-| 610 Used | 4 |
+| 110 Named | 4 |
+| 610 Used | 6 |
 
 ## 110 Named
 
-7:69, 8:20, 9:47
+7:69, 8:20, 9:47, 12:17
 
 ## 610 Used
 
@@ -19,3 +19,5 @@ Props, weapons: firearms and launchers.
 | 311-5.1.07.610.002 | 7:71 | fires | Harding Kain |
 | 311-5.1.08.610.003 | 8:6 | explosion |  |
 | 311-5.1.09.610.004 | 9:47 |  |  |
+| 311-5.1.12.610.005 | 12:17 |  |  |
+| 311-5.1.13.610.006 | 13:97 |  | Harding Kain |

@@ -4,7 +4,15 @@ Themes. Older codex code: THM-WORTHY-VS-USEFUL.
 
 | Concept | Book 1 count |
 |---|---|
-| 800 Theme | 8 |
+| 610 Used | 2 |
+| 800 Theme | 47 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 810-11.1.15.610.001 | 15:21 |  |  |
+| 810-11.1.16.610.002 | 16:117 |  | Ahdia Bacchus |
 
 ## 800 Theme
 
@@ -18,3 +26,42 @@ Themes. Older codex code: THM-WORTHY-VS-USEFUL.
 | 810-11.1.05.800.006 | 5:51 | "just not well enough" | Ruth Carter |
 | 810-11.1.05.800.007 | 5:52 | "That's enough." |  |
 | 810-11.1.05.800.008 | 5:54 |  | Ahdia Bacchus |
+| 810-11.1.12.800.009 | 12:129 | "maybe it's for the best" | Firas Bacchus, Grief and how to carry it |
+| 810-11.1.12.800.010 | 12:169 | "Already dead inside" | Tess Whitford |
+| 810-11.1.12.800.011 | 12:185 | good enough to deserve being alive | Ruth Carter |
+| 810-11.1.13.800.012 | 13:29 |  | Ahdia Bacchus |
+| 810-11.1.13.800.013 | 13:129 | the universe cast the wrong woman | Ahdia Bacchus |
+| 810-11.1.13.800.014 | 13:223 | maybe they'd be proud | Ahdia Bacchus |
+| 810-11.1.13.800.015 | 13:227 | "I wanted to not be useless" | Ahdia Bacchus |
+| 810-11.1.13.800.016 | 13:239 |  | Ahdia Bacchus |
+| 810-11.1.13.800.017 | 13:241 | kind words have nowhere to land | Ahdia Bacchus |
+| 810-11.1.14b.800.018 | 14b:237 | never spent on herself | Ahdia Bacchus |
+| 810-11.1.15.800.019 | 15:265 | someone who wasn't Ahdia | Ahdia Bacchus |
+| 810-11.1.16.800.020 | 16:147 | vindication over self-preservation | Ahdia Bacchus |
+| 810-11.1.16.800.021 | 16:161 |  | Firas Bacchus |
+| 810-11.1.17.800.022 | 17:105 | priced as an asset | Ruth Carter |
+| 810-11.1.19.800.023 | 19:77 | "Worth it." | Ahdia Bacchus |
+| 810-11.1.19.800.024 | 19:85 | "might as well be useful" | Ahdia Bacchus |
+| 810-11.1.19.800.025 | 19:101 |  | Ahdia Bacchus |
+| 810-11.1.19.800.026 | 19:103 | "The 'asset' is a person" | Ruth Carter |
+| 810-11.1.19.800.027 | 19:183 | "You knew I'd be useful." | Ruth Carter |
+| 810-11.1.19.800.028 | 19:185 |  | Ruth Carter |
+| 810-11.1.20.800.029 | 20:71 | "You knew I'd be useful." | Ruth Carter |
+| 810-11.1.20.800.030 | 20:73 | "We knew you were brilliant." | Dr. Ryu Matsuda, Ruth Carter |
+| 810-11.1.20.800.031 | 20:119 |  | Ruth Carter |
+| 810-11.1.20.800.032 | 20:205 |  | Ahdia Bacchus |
+| 810-11.1.20.800.033 | 20:209 | "That's all I needed to do." | Ahdia Bacchus |
+| 810-11.1.20.800.034 | 20:215 | "useful instead of worthy" | Ruth Carter |
+| 810-11.1.20.800.035 | 20:217 | "It's the same thing." | Ahdia Bacchus |
+| 810-11.1.20.800.036 | 20:219 | "It's not." | Ruth Carter |
+| 810-11.1.20.800.037 | 20:223 | "If I'm not useful, what am I?" | Ahdia Bacchus |
+| 810-11.1.20.800.038 | 20:227 |  | Ahdia Bacchus |
+| 810-11.1.20.800.039 | 20:231 | "Nothing." | Ahdia Bacchus |
+| 810-11.1.20.800.040 | 20:233 |  | Ruth Carter |
+| 810-11.1.20.800.041 | 20:237 | "You're a person too." | Ruth Carter |
+| 810-11.1.20.800.042 | 20:239 | "a tool that wears skin" | Ahdia Bacchus |
+| 810-11.1.20.800.043 | 20:243 | used to think it too | Ruth Carter |
+| 810-11.1.20.800.044 | 20:247 | "That's not nothing. That's everything." | Ruth Carter |
+| 810-11.1.20.800.045 | 20:265 | "Because you're worth saving." | Ruth Carter |
+| 810-11.1.20.800.046 | 20:269 |  | Ahdia Bacchus |
+| 810-11.1.20.800.047 | 20:271 |  | Ruth Carter |

@@ -4,8 +4,15 @@ People, one number each, named or not (thugs, bystanders, voices).
 
 | Concept | Book 1 count |
 |---|---|
+| 200 Fact | 1 |
 | 400 Speaks | 1 |
 | 600 Acts | 1 |
+
+## 200 Fact
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-4.1.12.200.001 | 12:101 | it was Tess |  |
 
 ## 400 Speaks
 

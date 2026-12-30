@@ -1,0 +1,25 @@
+# 440-8 The surveillance bunker
+
+Places: CADENS sites.
+
+| Concept | Book 1 count |
+|---|---|
+| 110 Named | 4 |
+| 210 Looks | 1 |
+| 610 Used | 1 |
+
+## 110 Named
+
+16:9, 16:17, 16:43, 16:143
+
+## 210 Looks
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 440-8.1.16.210.001 | 16:1 | long elevator, bad chairs, no soundtrack |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 440-8.1.16.610.001 | 16:17 |  |  |

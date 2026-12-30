@@ -4,19 +4,22 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 4 |
-| 110 Named | 49 |
-| 200 Fact | 9 |
-| 210 Looks | 2 |
-| 230 Body | 8 |
-| 240 Mind | 5 |
-| 300 Uses ability | 6 |
-| 400 Speaks | 14 |
-| 500 Relationship | 8 |
-| 600 Acts | 12 |
-| 610 Used | 14 |
+| 100 On the page | 13 |
+| 110 Named | 90 |
+| 200 Fact | 19 |
+| 210 Looks | 6 |
+| 220 Wears | 3 |
+| 230 Body | 10 |
+| 240 Mind | 18 |
+| 300 Uses ability | 9 |
+| 400 Speaks | 39 |
+| 500 Relationship | 22 |
+| 600 Acts | 23 |
+| 610 Used | 19 |
+| 620 Knows | 1 |
 | 630 Setup | 1 |
-| 800 Theme | 9 |
+| 640 Payoff | 1 |
+| 800 Theme | 18 |
 
 ## 100 On the page
 
@@ -26,10 +29,19 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.08.100.002 | 8:5 | lines 5 to 40 |  |
 | 100-19.1.09.100.003 | 9:20 | lines 20 to 81 |  |
 | 100-19.1.10.100.004 | 10:6 | lines 6 to 61 |  |
+| 100-19.1.12.100.005 | 12:1 | lines 1 to 187 |  |
+| 100-19.1.14b.100.006 | 14b:61 | line 61 |  |
+| 100-19.1.14b.100.007 | 14b:77 | lines 77 to 93 |  |
+| 100-19.1.16.100.008 | 16:13 | lines 13 to 17 |  |
+| 100-19.1.16.100.009 | 16:73 | lines 73 to 81 |  |
+| 100-19.1.16.100.010 | 16:83 | line 83 |  |
+| 100-19.1.16.100.011 | 16:139 | lines 139 to 141 |  |
+| 100-19.1.16.100.012 | 16:153 | lines 153 to 155 |  |
+| 100-19.1.18.100.013 | 18:1 | lines 1 to 113 |  |
 
 ## 110 Named
 
-4:61, 4:63, 4:65, 5:46, 5:76, 7:60, 7:65, 8:15, 8:25, 8:34, 9:24, 9:25, 9:26, 9:30, 9:35, 9:41, 9:43, 9:44, 9:45, 9:46, 9:47, 9:49, 9:50, 9:53, 9:59, 9:60, 9:62, 9:63, 9:67, 10:8, 10:9, 10:16, 10:17, 10:21, 10:22, 10:24, 10:26, 10:27, 10:30, 10:33, 10:35, 10:36, 10:38, 10:40, 10:49, 10:51, 10:58, 10:61, 11:6
+4:61, 4:63, 4:65, 5:46, 5:76, 7:60, 7:65, 8:15, 8:25, 8:34, 9:24, 9:25, 9:26, 9:30, 9:35, 9:41, 9:43, 9:44, 9:45, 9:46, 9:47, 9:49, 9:50, 9:53, 9:59, 9:60, 9:62, 9:63, 9:67, 10:8, 10:9, 10:16, 10:17, 10:21, 10:22, 10:24, 10:26, 10:27, 10:30, 10:33, 10:35, 10:36, 10:38, 10:40, 10:49, 10:51, 10:58, 10:61, 11:6, 12:9, 12:19, 12:25, 12:37, 12:39, 12:49, 12:53, 12:55, 12:69, 12:79, 12:95, 12:99, 12:103, 12:115, 12:169, 14b:77, 14b:93, 14b:111, 14b:113, 16:13, 16:73, 16:75, 16:77, 16:79, 16:83, 16:139, 16:153, 16:155, 18:13, 18:15, 18:17, 18:29, 18:31, 18:35, 18:55, 18:75, 18:101, 18:115, 18:141, 19:61, 20:233
 
 ## 200 Fact
 
@@ -44,6 +56,16 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.10.200.007 | 10:38 | balletic, not fast |  |
 | 100-19.1.10.200.008 | 10:60 | defiant |  |
 | 100-19.1.11.200.009 | 11:6 | agile, "downright bendy" |  |
+| 100-19.1.12.200.010 | 12:19 | guesses her powers are panic-based |  |
+| 100-19.1.12.200.011 | 12:57 | carries singles |  |
+| 100-19.1.12.200.012 | 12:63 | worked a pole, all over the feeds for a month |  |
+| 100-19.1.12.200.013 | 12:69 | danced only to make the news and get back at her father; patrols to fix his harm |  |
+| 100-19.1.12.200.014 | 12:71 | knows nothing of the others |  |
+| 100-19.1.12.200.015 | 12:73 | the most public figure in the room |  |
+| 100-19.1.12.200.016 | 12:169 | depressed |  |
+| 100-19.1.14b.200.017 | 14b:61 | depressed, making rent |  |
+| 100-19.1.16.200.018 | 16:15 |  |  |
+| 100-19.1.16.200.019 | 16:73 | unsolved |  |
 
 ## 210 Looks
 
@@ -51,6 +73,18 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|---|---|
 | 100-19.1.07.210.001 | 7:65 | low center of gravity |  |
 | 100-19.1.07.210.002 | 7:66 | a clearly smaller girl |  |
+| 100-19.1.12.210.003 | 12:19 | hood up, cross-legged |  |
+| 100-19.1.12.210.004 | 12:79 | crossed arms, turned away |  |
+| 100-19.1.12.210.005 | 12:169 | gone small, hood forward |  |
+| 100-19.1.16.210.006 | 16:153 | hood up, lit by the laptop |  |
+
+## 220 Wears
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-19.1.12.220.001 | 12:19 |  | Tess's hood |
+| 100-19.1.12.220.002 | 12:25 |  | Tess's hood |
+| 100-19.1.18.220.003 | 18:13 | hood up | Tess's hood |
 
 ## 230 Body
 
@@ -64,6 +98,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.10.230.006 | 10:54 | controls her breathing |  |
 | 100-19.1.10.230.007 | 10:56 | heart pounding, lungs burning |  |
 | 100-19.1.10.230.008 | 10:58 | heart slows |  |
+| 100-19.1.14b.230.009 | 14b:61 | asleep in work clothes |  |
+| 100-19.1.14b.230.010 | 14b:93 | unhurt |  |
 
 ## 240 Mind
 
@@ -74,6 +110,19 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.10.240.003 | 10:8 | alarmed |  |
 | 100-19.1.10.240.004 | 10:16 | outraged |  |
 | 100-19.1.10.240.005 | 10:53 | stands by disobeying |  |
+| 100-19.1.12.240.006 | 12:19 | hopeful it was her |  |
+| 100-19.1.12.240.007 | 12:25 |  |  |
+| 100-19.1.12.240.008 | 12:51 | startled |  |
+| 100-19.1.12.240.009 | 12:71 | wronged |  |
+| 100-19.1.12.240.010 | 12:79 | unsure |  |
+| 100-19.1.12.240.011 | 12:105 | proud |  |
+| 100-19.1.16.240.012 | 16:17 | done with the universe |  |
+| 100-19.1.16.240.013 | 16:79 | screaming happily |  |
+| 100-19.1.18.240.014 | 18:13 | joking |  |
+| 100-19.1.18.240.015 | 18:17 | alarmed |  |
+| 100-19.1.18.240.016 | 18:27 | denies it |  |
+| 100-19.1.18.240.017 | 18:35 | dread |  |
+| 100-19.1.18.240.018 | 18:75 | puzzled |  |
 
 ## 300 Uses ability
 
@@ -85,6 +134,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.10.300.004 | 10:26 | elbow, leg lock, arm bar | Flexibility and close grappling, Hand to hand fighting |
 | 100-19.1.10.300.005 | 10:38 | tight spaces | Parkour and freerunning |
 | 100-19.1.10.300.006 | 10:52 | hides under an awning | Stealth and disappearing |
+| 100-19.1.16.300.007 | 16:79 |  | Tess's teleportation (by FAERIS) |
+| 100-19.1.16.300.008 | 16:83 | torments him | Tess's teleportation (by FAERIS) |
+| 100-19.1.16.300.009 | 16:139 |  | Tess's teleportation (by FAERIS) |
 
 ## 400 Speaks
 
@@ -104,6 +156,31 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.10.400.012 | 10:16 | What the hell?! |  |
 | 100-19.1.10.400.013 | 10:21 | That's it, |  |
 | 100-19.1.10.400.014 | 10:33 | Yeah! |  |
+| 100-19.1.12.400.015 | 12:19 | Maybe I did it! |  |
+| 100-19.1.12.400.016 | 12:25 | Yeah, that was extra as hell, |  |
+| 100-19.1.12.400.017 | 12:39 | Even if we disband, |  |
+| 100-19.1.12.400.018 | 12:51 | What? |  |
+| 100-19.1.12.400.019 | 12:55 | Since when? |  |
+| 100-19.1.12.400.020 | 12:69 | I just did it long enough to make the news, |  |
+| 100-19.1.12.400.021 | 12:71 | That's not fair, |  |
+| 100-19.1.12.400.022 | 12:75 | I don't even talk to my dad anymore. Do you guys know that? |  |
+| 100-19.1.12.400.023 | 12:79 | I . . . I don't know, |  |
+| 100-19.1.12.400.024 | 12:91 | see line |  |
+| 100-19.1.12.400.025 | 12:101 | There's something else I need to say. |  |
+| 100-19.1.12.400.026 | 12:105 | I'm sorry I didn't tell you earlier. But it's working. People believe  |  |
+| 100-19.1.12.400.027 | 12:115 | I know, |  |
+| 100-19.1.12.400.028 | 12:169 | 'Already dead inside'? |  |
+| 100-19.1.16.400.029 | 16:155 | People need to see this. They need to know someone's fighting for them |  |
+| 100-19.1.18.400.030 | 18:13 | I like it when they're not organized. |  |
+| 100-19.1.18.400.031 | 18:17 | Oh. Oh no. |  |
+| 100-19.1.18.400.032 | 18:27 | What? No! |  |
+| 100-19.1.18.400.033 | 18:31 | I didn't leak anything, |  |
+| 100-19.1.18.400.034 | 18:35 | Or kill me, |  |
+| 100-19.1.18.400.035 | 18:47 | see line |  |
+| 100-19.1.18.400.036 | 18:55 | Something's wrong, |  |
+| 100-19.1.18.400.037 | 18:75 | Anyone else losing equipment? |  |
+| 100-19.1.18.400.038 | 18:101 | Victor! |  |
+| 100-19.1.18.400.039 | 18:115 | Ruth, no— |  |
 
 ## 500 Relationship
 
@@ -117,6 +194,20 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.09.500.006 | 9:50 | protective | Leah Turner |
 | 100-19.1.10.500.007 | 10:30 | smiles and waves, back in the car seat | The minivan driver's daughter |
 | 100-19.1.10.500.008 | 10:61 |  | Ruth Carter |
+| 100-19.1.12.500.009 | 12:49 | every eye finds her | The Go Squad |
+| 100-19.1.12.500.010 | 12:61 | a joke | Victor Hernandez |
+| 100-19.1.12.500.011 | 12:67 | no judgment | Leah Turner |
+| 100-19.1.12.500.012 | 12:69 |  | Chief John Whitford |
+| 100-19.1.12.500.013 | 12:75 | doesn't speak to her father | Chief John Whitford |
+| 100-19.1.12.500.014 | 12:95 | "We trust you, Tess." | Ruth Carter |
+| 100-19.1.12.500.015 | 12:105 |  | Firas Bacchus |
+| 100-19.1.12.500.016 | 12:107 | backs her | Leah Turner |
+| 100-19.1.12.500.017 | 12:169 | hurt | Firas Bacchus |
+| 100-19.1.14b.500.018 | 14b:61 | "Recognition, not pity." | Ahdia Bacchus |
+| 100-19.1.16.500.019 | 16:77 |  | Ahdia Bacchus |
+| 100-19.1.18.500.020 | 18:25 | accuses her | Victor Hernandez |
+| 100-19.1.18.500.021 | 18:101 | screams for him | Victor Hernandez |
+| 100-19.1.18.500.022 | 18:115 | "Ruth, no" | Ruth Carter |
 
 ## 600 Acts
 
@@ -134,6 +225,17 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.10.600.010 | 10:51 | heads for the bridge |  |
 | 100-19.1.10.600.011 | 10:58 | climbs the railing |  |
 | 100-19.1.10.600.012 | 10:60 | rude gesture, swan dive | Gloom Girl jumps off the bridge |
+| 100-19.1.12.600.013 | 12:39 | "We're safer together." |  |
+| 100-19.1.12.600.014 | 12:55 | asks since when |  |
+| 100-19.1.12.600.015 | 12:99 | stands |  |
+| 100-19.1.12.600.016 | 12:101 | confesses she started the videos and hashtags; broke the rule | Tess posts about the Go Squad, Squad rule: stay secret, stay hidden, never take credit |
+| 100-19.1.12.600.017 | 12:115 | promises care |  |
+| 100-19.1.14b.600.018 | 14b:77 |  | Gloom Girl jumps off the bridge |
+| 100-19.1.16.600.019 | 16:13 | fails first |  |
+| 100-19.1.16.600.020 | 16:15 | two nights of failing | Tess can't repeat the teleport |
+| 100-19.1.16.600.021 | 16:75 | raises her middle finger |  |
+| 100-19.1.16.600.022 | 16:153 |  |  |
+| 100-19.1.18.600.023 | 18:31 | used the codenames in posts | Tess posts about the Go Squad |
 
 ## 610 Used
 
@@ -153,12 +255,29 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.10.610.012 | 10:52 |  | The hydration pack |
 | 100-19.1.10.610.013 | 10:53 |  | GoPro headband camera |
 | 100-19.1.10.610.014 | 10:54 | runs for it | Frederick Douglass Bridge |
+| 100-19.1.12.610.015 | 12:69 |  | You don't have to fix things for others |
+| 100-19.1.12.610.016 | 12:105 |  | Ordinary people choosing to act |
+| 100-19.1.16.610.017 | 16:153 |  | Tess's laptop |
+| 100-19.1.18.610.018 | 18:17 |  | Tess's phone |
+| 100-19.1.19.610.019 | 19:61 |  | Victor Hernandez, Ben Bukowski, Leah Turner |
+
+## 620 Knows
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-19.1.18.620.001 | 18:55 | the warehouse is empty |  |
 
 ## 630 Setup
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-19.1.04.630.001 | 4:65 | singles and footwear |  |
+
+## 640 Payoff
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-19.1.14b.640.001 | 14b:81 | Ahdia catches and carries her | Gloom Girl jumps off the bridge |
 
 ## 800 Theme
 
@@ -173,3 +292,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-19.1.10.800.007 | 10:31 |  | Leah Turner, Surveillance and being watched |
 | 100-19.1.10.800.008 | 10:51 |  | Surveillance and being watched |
 | 100-19.1.10.800.009 | 10:53 | "But a child was being arrested." | Ordinary people choosing to act |
+| 100-19.1.12.800.010 | 12:13 |  | Surveillance and being watched |
+| 100-19.1.12.800.011 | 12:69 |  | Secrets and their cost, Ordinary people choosing to act |
+| 100-19.1.12.800.012 | 12:77 |  | Surveillance and being watched |
+| 100-19.1.12.800.013 | 12:101 |  | Hope and what sustains it |
+| 100-19.1.12.800.014 | 12:105 | "It's working. People believe in us." | Hope and what sustains it |
+| 100-19.1.12.800.015 | 12:169 | "Already dead inside" | Worthy vs useful |
+| 100-19.1.16.800.016 | 16:153 | posts the footage | Hope and what sustains it |
+| 100-19.1.16.800.017 | 16:155 |  | Hope and what sustains it |
+| 100-19.1.18.800.018 | 18:31 |  | Secrets and their cost |

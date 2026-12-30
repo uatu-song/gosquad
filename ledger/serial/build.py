@@ -34,7 +34,7 @@ for ci,c in enumerate(CH):
     f=f'{H}/tags/b1_ch{lab(c)}.txt'
     if not os.path.exists(f):continue
     L=[norm(x.rstrip('\n')) for x in open(path(c))]
-    body=[i+1 for i,x in enumerate(L) if x.strip() and not x.startswith('<!--') and not re.match(r'#( |$)',x)]
+    body=[i+1 for i,x in enumerate(L) if x.strip() and not x.startswith('<!--') and not re.match(r'(#( |$)|---+$)',x.strip())]
     seen=set();over={};mine=[]
     for t in open(f):
         t=norm(t.strip())

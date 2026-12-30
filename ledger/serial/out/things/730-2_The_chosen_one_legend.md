@@ -5,6 +5,7 @@ Story: lore and world history.
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 7 |
+| 610 Used | 1 |
 | 630 Setup | 4 |
 
 ## 200 Fact
@@ -18,6 +19,12 @@ Story: lore and world history.
 | 730-2.1.02.200.005 | 2:51 | it affects one of Earth's inhabitants |  |
 | 730-2.1.02.200.006 | 2:67 | other nations came to seize the chosen one |  |
 | 730-2.1.02.200.007 | 2:71 | a royal guard always protects them |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 730-2.1.13.610.001 | 13:127 |  |  |
 
 ## 630 Setup
 

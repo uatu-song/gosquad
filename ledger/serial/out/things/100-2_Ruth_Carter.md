@@ -4,21 +4,22 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Concept | Book 1 count |
 |---|---|
-| 100 On the page | 12 |
-| 110 Named | 191 |
-| 200 Fact | 14 |
-| 210 Looks | 4 |
-| 220 Wears | 3 |
-| 230 Body | 17 |
-| 240 Mind | 54 |
-| 300 Uses ability | 30 |
-| 400 Speaks | 129 |
-| 500 Relationship | 56 |
-| 600 Acts | 74 |
-| 610 Used | 37 |
-| 620 Knows | 7 |
+| 100 On the page | 21 |
+| 110 Named | 305 |
+| 200 Fact | 38 |
+| 210 Looks | 7 |
+| 220 Wears | 4 |
+| 230 Body | 28 |
+| 240 Mind | 86 |
+| 300 Uses ability | 53 |
+| 400 Speaks | 240 |
+| 500 Relationship | 89 |
+| 600 Acts | 134 |
+| 610 Used | 50 |
+| 620 Knows | 43 |
 | 630 Setup | 4 |
-| 800 Theme | 9 |
+| 640 Payoff | 2 |
+| 800 Theme | 47 |
 
 ## 100 On the page
 
@@ -36,10 +37,19 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.09.100.010 | 9:17 | line 17 |  |
 | 100-2.1.09.100.011 | 9:20 | lines 20 to 81 |  |
 | 100-2.1.10.100.012 | 10:6 | lines 6 to 61 |  |
+| 100-2.1.12.100.013 | 12:1 | lines 1 to 187 |  |
+| 100-2.1.14b.100.014 | 14b:81 | lines 81 to 93 |  |
+| 100-2.1.16.100.015 | 16:73 | lines 73 to 81 |  |
+| 100-2.1.16.100.016 | 16:127 | lines 127 to 133 |  |
+| 100-2.1.16.100.017 | 16:139 | lines 139 to 141 |  |
+| 100-2.1.18.100.018 | 18:1 | lines 1 to 167 |  |
+| 100-2.1.19.100.019 | 19:1 | lines 1 to 203 |  |
+| 100-2.1.20.100.020 | 20:1 | lines 1 to 177 |  |
+| 100-2.1.20.100.021 | 20:187 | lines 187 to 295 |  |
 
 ## 110 Named
 
-1:72, 1:73, 1:78, 3:7, 3:10, 3:11, 3:13, 3:15, 3:17, 3:19, 3:20, 3:22, 3:23, 3:35, 3:36, 3:37, 3:39, 3:45, 3:46, 3:49, 3:51, 3:53, 3:55, 3:56, 3:58, 3:60, 3:62, 3:64, 3:68, 3:69, 3:71, 3:73, 3:76, 3:81, 3:82, 3:83, 3:84, 3:86, 4:7, 4:13, 4:14, 4:16, 4:20, 4:23, 4:25, 4:32, 4:34, 4:40, 4:42, 4:44, 4:46, 4:47, 4:61, 5:5, 5:6, 5:15, 5:16, 5:18, 5:21, 5:23, 5:25, 5:26, 5:31, 5:32, 5:33, 5:37, 5:38, 5:40, 5:46, 5:48, 5:49, 5:51, 5:53, 5:56, 5:58, 5:60, 5:61, 5:69, 5:70, 5:78, 6:7, 6:10, 6:11, 6:12, 6:14, 6:16, 6:17, 6:18, 6:20, 6:21, 6:22, 6:23, 6:25, 6:27, 6:29, 6:30, 6:31, 6:32, 6:33, 6:34, 6:36, 6:39, 6:40, 7:5, 7:8, 7:12, 7:14, 7:18, 7:20, 7:22, 7:23, 7:24, 7:25, 7:26, 7:27, 7:29, 7:30, 7:39, 7:44, 7:46, 7:47, 7:51, 7:52, 7:57, 7:58, 7:59, 7:60, 7:62, 7:67, 7:70, 8:5, 8:8, 8:12, 8:20, 8:21, 8:22, 8:25, 8:26, 8:27, 8:30, 8:31, 8:32, 8:34, 8:35, 8:37, 8:38, 8:39, 9:17, 9:18, 9:21, 9:22, 9:24, 9:25, 9:27, 9:30, 9:31, 9:32, 9:34, 9:36, 9:38, 9:40, 9:43, 9:45, 9:47, 9:50, 9:51, 9:53, 9:54, 9:55, 9:57, 9:58, 9:59, 9:62, 9:64, 9:67, 9:69, 10:9, 10:17, 10:22, 10:27, 10:28, 10:34, 10:35, 10:36, 10:38, 10:40, 10:41, 10:47, 10:49, 10:53, 10:60
+1:72, 1:73, 1:78, 3:7, 3:10, 3:11, 3:13, 3:15, 3:17, 3:19, 3:20, 3:22, 3:23, 3:35, 3:36, 3:37, 3:39, 3:45, 3:46, 3:49, 3:51, 3:53, 3:55, 3:56, 3:58, 3:60, 3:62, 3:64, 3:68, 3:69, 3:71, 3:73, 3:76, 3:81, 3:82, 3:83, 3:84, 3:86, 4:7, 4:13, 4:14, 4:16, 4:20, 4:23, 4:25, 4:32, 4:34, 4:40, 4:42, 4:44, 4:46, 4:47, 4:61, 5:5, 5:6, 5:15, 5:16, 5:18, 5:21, 5:23, 5:25, 5:26, 5:31, 5:32, 5:33, 5:37, 5:38, 5:40, 5:46, 5:48, 5:49, 5:51, 5:53, 5:56, 5:58, 5:60, 5:61, 5:69, 5:70, 5:78, 6:7, 6:10, 6:11, 6:12, 6:14, 6:16, 6:17, 6:18, 6:20, 6:21, 6:22, 6:23, 6:25, 6:27, 6:29, 6:30, 6:31, 6:32, 6:33, 6:34, 6:36, 6:39, 6:40, 7:5, 7:8, 7:12, 7:14, 7:18, 7:20, 7:22, 7:23, 7:24, 7:25, 7:26, 7:27, 7:29, 7:30, 7:39, 7:44, 7:46, 7:47, 7:51, 7:52, 7:57, 7:58, 7:59, 7:60, 7:62, 7:67, 7:70, 8:5, 8:8, 8:12, 8:20, 8:21, 8:22, 8:25, 8:26, 8:27, 8:30, 8:31, 8:32, 8:34, 8:35, 8:37, 8:38, 8:39, 9:17, 9:18, 9:21, 9:22, 9:24, 9:25, 9:27, 9:30, 9:31, 9:32, 9:34, 9:36, 9:38, 9:40, 9:43, 9:45, 9:47, 9:50, 9:51, 9:53, 9:54, 9:55, 9:57, 9:58, 9:59, 9:62, 9:64, 9:67, 9:69, 10:9, 10:17, 10:22, 10:27, 10:28, 10:34, 10:35, 10:36, 10:38, 10:40, 10:41, 10:47, 10:49, 10:53, 10:60, 12:5, 12:9, 12:15, 12:53, 12:57, 12:77, 12:95, 12:111, 12:117, 12:119, 12:133, 12:157, 12:159, 12:161, 12:165, 12:167, 12:185, 13:85, 13:87, 14b:59, 14b:81, 14b:93, 14b:111, 16:9, 16:73, 16:127, 16:131, 16:139, 17:89, 18:1, 18:5, 18:15, 18:33, 18:37, 18:41, 18:45, 18:57, 18:69, 18:83, 18:87, 18:95, 18:99, 18:107, 18:115, 18:131, 18:137, 18:149, 18:155, 19:1, 19:9, 19:13, 19:17, 19:21, 19:25, 19:33, 19:39, 19:45, 19:49, 19:53, 19:59, 19:61, 19:69, 19:75, 19:79, 19:87, 19:97, 19:103, 19:115, 19:119, 19:121, 19:127, 19:129, 19:141, 19:161, 19:165, 19:175, 19:199, 20:1, 20:15, 20:19, 20:25, 20:27, 20:35, 20:39, 20:51, 20:67, 20:79, 20:81, 20:91, 20:103, 20:111, 20:119, 20:127, 20:131, 20:143, 20:147, 20:167, 20:185, 20:187, 20:189, 20:197, 20:201, 20:211, 20:225, 20:233, 20:243, 20:253, 20:261, 20:271, 20:275, 20:285, 20:289, 20:291, 20:295
 
 ## 200 Fact
 
@@ -59,6 +69,30 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.09.200.012 | 9:30 | the best of them, more graceful than Firas |  |
 | 100-2.1.09.200.013 | 9:64 | knows stops go wrong at night |  |
 | 100-2.1.10.200.014 | 10:37 | finds an extra gear when a teammate needs help |  |
+| 100-2.1.12.200.015 | 12:95 | a doctor, real name Ruth Carter |  |
+| 100-2.1.13.200.016 | 13:85 | "Dr. Carter", known to CADENS |  |
+| 100-2.1.14b.200.017 | 14b:59 | doesn't lock her door, neat |  |
+| 100-2.1.16.200.018 | 16:127 | believes she has no power |  |
+| 100-2.1.17.200.019 | 17:89 | seen as the leader |  |
+| 100-2.1.17.200.020 | 17:91 | the tactical center |  |
+| 100-2.1.17.200.021 | 17:93 | medical degree from Johns Hopkins | Johns Hopkins |
+| 100-2.1.17.200.022 | 17:95 | top of her class, published on cellular regeneration |  |
+| 100-2.1.17.200.023 | 17:101 | doesn't know the real reason |  |
+| 100-2.1.17.200.024 | 17:117 | Black |  |
+| 100-2.1.18.200.025 | 18:1 | worked winter shifts |  |
+| 100-2.1.18.200.026 | 18:15 | "somebody had to see the whole patient" |  |
+| 100-2.1.18.200.027 | 18:37 | believes in a laugh before an op |  |
+| 100-2.1.18.200.028 | 18:45 | values the tradition |  |
+| 100-2.1.18.200.029 | 18:89 | panic kills fastest |  |
+| 100-2.1.19.200.030 | 19:127 |  | Johns Hopkins |
+| 100-2.1.20.200.031 | 20:19 | three years of grant applications, never got one |  |
+| 100-2.1.20.200.032 | 20:45 | built it in stolen hours |  |
+| 100-2.1.20.200.033 | 20:67 | the one who can read it |  |
+| 100-2.1.20.200.034 | 20:103 | three years in the ER while building it |  |
+| 100-2.1.20.200.035 | 20:107 |  |  |
+| 100-2.1.20.200.036 | 20:167 | stays past her shifts |  |
+| 100-2.1.20.200.037 | 20:243 | wanted her for research | Johns Hopkins |
+| 100-2.1.20.200.038 | 20:247 | found meaning in the ER |  |
 
 ## 210 Looks
 
@@ -68,6 +102,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.06.210.002 | 6:16 | raised eyebrows, pout |  |
 | 100-2.1.06.210.003 | 6:17 | a stride like a gazelle |  |
 | 100-2.1.06.210.004 | 6:18 | hands in pockets, smug smile |  |
+| 100-2.1.12.210.005 | 12:9 | arms folded |  |
+| 100-2.1.12.210.006 | 12:133 | fixed mid-breath |  |
+| 100-2.1.17.210.007 | 17:125 |  |  |
 
 ## 220 Wears
 
@@ -76,6 +113,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.06.220.001 | 6:10 | North Face, hood up | Ruth's windbreaker |
 | 100-2.1.06.220.002 | 6:18 |  | Ruth's windbreaker |
 | 100-2.1.08.220.003 | 8:14 | not singed | Firas's black tactical body armor |
+| 100-2.1.18.220.004 | 18:1 |  | Firas's black tactical body armor |
 
 ## 230 Body
 
@@ -98,6 +136,17 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.09.230.015 | 9:55 | was knocked out |  |
 | 100-2.1.09.230.016 | 9:57 | head knocked hard |  |
 | 100-2.1.10.230.017 | 10:37 | back in form |  |
+| 100-2.1.18.230.018 | 18:83 | feels no change |  |
+| 100-2.1.18.230.019 | 18:119 | lungs tight |  |
+| 100-2.1.18.230.020 | 18:163 | held at the dock edge |  |
+| 100-2.1.18.230.021 | 18:167 | about to be hit |  |
+| 100-2.1.19.230.022 | 19:1 | braced for the blow |  |
+| 100-2.1.19.230.023 | 19:5 | no pain comes |  |
+| 100-2.1.19.230.024 | 19:17 | shoulders inside, heels outside |  |
+| 100-2.1.19.230.025 | 19:45 | no memory of moving |  |
+| 100-2.1.19.230.026 | 19:71 | hand stills on her wrist |  |
+| 100-2.1.19.230.027 | 19:119 | vomits twice |  |
+| 100-2.1.19.230.028 | 19:121 | steadies her hands |  |
 
 ## 240 Mind
 
@@ -157,6 +206,38 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.10.240.052 | 10:37 | laser-focused |  |
 | 100-2.1.10.240.053 | 10:40 | torn between two teammates |  |
 | 100-2.1.10.240.054 | 10:61 | horrified |  |
+| 100-2.1.12.240.055 | 12:9 | struggling to believe it |  |
+| 100-2.1.12.240.056 | 12:117 | doesn't loosen |  |
+| 100-2.1.12.240.057 | 12:157 | appalled |  |
+| 100-2.1.18.240.058 | 18:33 | dry |  |
+| 100-2.1.18.240.059 | 18:53 | uneasy |  |
+| 100-2.1.18.240.060 | 18:71 | proud |  |
+| 100-2.1.18.240.061 | 18:125 | hoping for an answer |  |
+| 100-2.1.18.240.062 | 18:127 | alone |  |
+| 100-2.1.18.240.063 | 18:133 | hides the shock |  |
+| 100-2.1.18.240.064 | 18:161 | weighs water against the man |  |
+| 100-2.1.19.240.065 | 19:1 | prefers the dark |  |
+| 100-2.1.19.240.066 | 19:33 | no reply |  |
+| 100-2.1.19.240.067 | 19:45 | frightened by the gap |  |
+| 100-2.1.19.240.068 | 19:91 | alarmed |  |
+| 100-2.1.19.240.069 | 19:95 | out of ideas |  |
+| 100-2.1.19.240.070 | 19:129 | nearly doesn't flinch |  |
+| 100-2.1.19.240.071 | 19:141 | awed by the machine |  |
+| 100-2.1.19.240.072 | 19:145 | holds the number |  |
+| 100-2.1.19.240.073 | 19:187 | the word lands |  |
+| 100-2.1.19.240.074 | 19:199 | sees the small difference |  |
+| 100-2.1.20.240.075 | 20:1 | wary |  |
+| 100-2.1.20.240.076 | 20:15 | mostly fine |  |
+| 100-2.1.20.240.077 | 20:19 |  |  |
+| 100-2.1.20.240.078 | 20:49 | takes in the benches |  |
+| 100-2.1.20.240.079 | 20:55 | surprised |  |
+| 100-2.1.20.240.080 | 20:85 | not sure |  |
+| 100-2.1.20.240.081 | 20:99 | agrees |  |
+| 100-2.1.20.240.082 | 20:135 | startled |  |
+| 100-2.1.20.240.083 | 20:155 | skeptical |  |
+| 100-2.1.20.240.084 | 20:207 | shocked |  |
+| 100-2.1.20.240.085 | 20:243 |  |  |
+| 100-2.1.20.240.086 | 20:279 | honest |  |
 
 ## 300 Uses ability
 
@@ -192,6 +273,29 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.10.300.028 | 10:34 | follows by rooftop | Parkour and freerunning |
 | 100-2.1.10.300.029 | 10:37 | best when not thinking | Parkour and freerunning |
 | 100-2.1.10.300.030 | 10:38 | must anticipate her | Tactics and planning |
+| 100-2.1.16.300.031 | 16:9 | patrol where the police hunt | Tactics and planning |
+| 100-2.1.16.300.032 | 16:127 | team moves half a beat early | Ruth's callouts |
+| 100-2.1.16.300.033 | 16:139 | calls it from two blocks out | Ruth's callouts |
+| 100-2.1.18.300.034 | 18:15 | assigns positions | Tactics and planning |
+| 100-2.1.18.300.035 | 18:43 | the team half a step early | Ruth's callouts |
+| 100-2.1.18.300.036 | 18:69 | "Smoke and scatter" | Tactics and planning, Squad formations |
+| 100-2.1.18.300.037 | 18:71 |  | Ruth's callouts |
+| 100-2.1.18.300.038 | 18:93 |  | Medicine |
+| 100-2.1.18.300.039 | 18:99 |  | Medicine |
+| 100-2.1.18.300.040 | 18:111 | triages | Medicine |
+| 100-2.1.19.300.041 | 19:13 | reads her walk | Medicine |
+| 100-2.1.19.300.042 | 19:53 |  | Medicine |
+| 100-2.1.19.300.043 | 19:59 | looks for the one disease | Medicine |
+| 100-2.1.19.300.044 | 19:95 |  | Medicine |
+| 100-2.1.19.300.045 | 19:113 |  | Medicine |
+| 100-2.1.19.300.046 | 19:175 |  | Medicine |
+| 100-2.1.20.300.047 | 20:33 | has read these columns in burn patients | Medicine |
+| 100-2.1.20.300.048 | 20:35 | sees cellular stress, like burns | Medicine |
+| 100-2.1.20.300.049 | 20:39 | sees a burn | Medicine |
+| 100-2.1.20.300.050 | 20:51 |  | Medicine |
+| 100-2.1.20.300.051 | 20:79 |  | Medicine |
+| 100-2.1.20.300.052 | 20:107 | the art of dosing | Medicine |
+| 100-2.1.20.300.053 | 20:257 | "Same art." | Medicine |
 
 ## 400 Speaks
 
@@ -326,6 +430,117 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.10.400.127 | 10:47 | What, are you taking a taxi? You don't sound like you're in a rush, |  |
 | 100-2.1.10.400.128 | 10:49 | Everyone on comms, |  |
 | 100-2.1.10.400.129 | 10:61 | No! |  |
+| 100-2.1.12.400.130 | 12:9 | Firas, I know it sounds crazy. I was there and I'm still struggling to |  |
+| 100-2.1.12.400.131 | 12:53 | Gloomy, |  |
+| 100-2.1.12.400.132 | 12:57 | The singles, |  |
+| 100-2.1.12.400.133 | 12:77 | We do, |  |
+| 100-2.1.12.400.134 | 12:91 | see line |  |
+| 100-2.1.12.400.135 | 12:95 | I'm Ruth Carter. I'm a doctor, |  |
+| 100-2.1.12.400.136 | 12:111 | Exposure that's giving people hope, |  |
+| 100-2.1.12.400.137 | 12:119 | Firas, |  |
+| 100-2.1.12.400.138 | 12:157 | Wait, what? |  |
+| 100-2.1.12.400.139 | 12:161 | Did you seriously just say 'maybe it's for the best' about your sister |  |
+| 100-2.1.12.400.140 | 12:165 | She was shot protecting people she didn't even know! |  |
+| 100-2.1.12.400.141 | 12:185 | You process it, |  |
+| 100-2.1.18.400.142 | 18:5 | Thoughts? |  |
+| 100-2.1.18.400.143 | 18:33 | Firas is going to love this, |  |
+| 100-2.1.18.400.144 | 18:41 | Everyone check in, |  |
+| 100-2.1.18.400.145 | 18:45 | No better place than here, |  |
+| 100-2.1.18.400.146 | 18:59 | Abort. Everyone out. Now. |  |
+| 100-2.1.18.400.147 | 18:69 | Smoke and scatter, |  |
+| 100-2.1.18.400.148 | 18:85 | You don't need them. You're trained. Stay focused. |  |
+| 100-2.1.18.400.149 | 18:87 | Fall back to secondary positions, |  |
+| 100-2.1.18.400.150 | 18:95 | New player, |  |
+| 100-2.1.18.400.151 | 18:107 | Put him down! |  |
+| 100-2.1.18.400.152 | 18:113 | Everyone fall back. Get clear. I'll draw him off. |  |
+| 100-2.1.18.400.153 | 18:117 | That's an order. |  |
+| 100-2.1.18.400.154 | 18:121 | Team, sound off. Everyone clear? |  |
+| 100-2.1.18.400.155 | 18:125 | Anyone copy? |  |
+| 100-2.1.18.400.156 | 18:137 | How do you know my name? |  |
+| 100-2.1.18.400.157 | 18:149 | You're enhanced, |  |
+| 100-2.1.18.400.158 | 18:155 | What did they give you? |  |
+| 100-2.1.19.400.159 | 19:11 | Ahdia? |  |
+| 100-2.1.19.400.160 | 19:39 | Okay, |  |
+| 100-2.1.19.400.161 | 19:55 | Ahdia. Look at me. Focus. |  |
+| 100-2.1.19.400.162 | 19:69 | The powers, |  |
+| 100-2.1.19.400.163 | 19:71 | Their powers. That was you. |  |
+| 100-2.1.19.400.164 | 19:75 | You've been dying to give us powers we never had, |  |
+| 100-2.1.19.400.165 | 19:79 | You're burning up. |  |
+| 100-2.1.19.400.166 | 19:81 | How long have you been doing this? |  |
+| 100-2.1.19.400.167 | 19:91 | Ahdia! |  |
+| 100-2.1.19.400.168 | 19:93 | Stay with me. Come on. |  |
+| 100-2.1.19.400.169 | 19:99 | Who is this? |  |
+| 100-2.1.19.400.170 | 19:103 | The 'asset' is a person, |  |
+| 100-2.1.19.400.171 | 19:109 | What the hell is CADENS? |  |
+| 100-2.1.19.400.172 | 19:115 | I'm not leaving her side, |  |
+| 100-2.1.19.400.173 | 19:121 | Tell me what's wrong with her. |  |
+| 100-2.1.19.400.174 | 19:125 | Who are you? |  |
+| 100-2.1.19.400.175 | 19:141 | Eighteen months, |  |
+| 100-2.1.19.400.176 | 19:145 | At her current rate . . . |  |
+| 100-2.1.19.400.177 | 19:149 | Can you stop it? |  |
+| 100-2.1.19.400.178 | 19:153 | No. |  |
+| 100-2.1.19.400.179 | 19:165 | You want to use her, |  |
+| 100-2.1.19.400.180 | 19:169 | How much time? |  |
+| 100-2.1.19.400.181 | 19:175 | Possibly, |  |
+| 100-2.1.19.400.182 | 19:179 | You've been watching my research. |  |
+| 100-2.1.19.400.183 | 19:183 | You knew I'd be useful. |  |
+| 100-2.1.19.400.184 | 19:191 | What's the offer? |  |
+| 100-2.1.19.400.185 | 19:195 | You want me to manage the lie. |  |
+| 100-2.1.19.400.186 | 19:199 | I need to see your lab first, |  |
+| 100-2.1.20.400.187 | 20:15 | It's fine, |  |
+| 100-2.1.20.400.188 | 20:25 | The temporal degradation data, |  |
+| 100-2.1.20.400.189 | 20:29 | The Hyper Seed integration, |  |
+| 100-2.1.20.400.190 | 20:35 | The mechanism, |  |
+| 100-2.1.20.400.191 | 20:41 | My CR-7 protocol, |  |
+| 100-2.1.20.400.192 | 20:45 | It never got institutional approval. Too experimental. Too risky. |  |
+| 100-2.1.20.400.193 | 20:51 | The principle is the same, |  |
+| 100-2.1.20.400.194 | 20:55 | Hours? |  |
+| 100-2.1.20.400.195 | 20:59 | It won't be a cure, |  |
+| 100-2.1.20.400.196 | 20:63 | I'll need Ahdia's full cellular workup. Blood samples. Tissue samples  |  |
+| 100-2.1.20.400.197 | 20:67 | You said you've been monitoring my research for two years, |  |
+| 100-2.1.20.400.198 | 20:71 | You knew I'd be useful. |  |
+| 100-2.1.20.400.199 | 20:75 | Okay, |  |
+| 100-2.1.20.400.200 | 20:81 | This is it, |  |
+| 100-2.1.20.400.201 | 20:85 | No. |  |
+| 100-2.1.20.400.202 | 20:89 | Then she dies faster. |  |
+| 100-2.1.20.400.203 | 20:91 | I'll need to be present for every dose. Real-time adjustments. Clinica |  |
+| 100-2.1.20.400.204 | 20:95 | Every three weeks to start. Monthly once she stabilizes. |  |
+| 100-2.1.20.400.205 | 20:99 | Yeah. |  |
+| 100-2.1.20.400.206 | 20:103 | You tried what's in the literature, |  |
+| 100-2.1.20.400.207 | 20:107 | Hospital administrators don't approve experiments. So I didn't tell th |  |
+| 100-2.1.20.400.208 | 20:111 | Before we do this, |  |
+| 100-2.1.20.400.209 | 20:115 | And if she dies? |  |
+| 100-2.1.20.400.210 | 20:119 | I'm not doing this for CADENS, |  |
+| 100-2.1.20.400.211 | 20:135 | It's replicating her powers? |  |
+| 100-2.1.20.400.212 | 20:139 | How long have they been doing this? |  |
+| 100-2.1.20.400.213 | 20:143 | When Ahdia dies, the team won't lose their powers. |  |
+| 100-2.1.20.400.214 | 20:147 | They're becoming sentient, |  |
+| 100-2.1.20.400.215 | 20:151 | What happens when they don't need her anymore? |  |
+| 100-2.1.20.400.216 | 20:155 | In theory. |  |
+| 100-2.1.20.400.217 | 20:159 | Does Ahdia know? |  |
+| 100-2.1.20.400.218 | 20:163 | And she won't. |  |
+| 100-2.1.20.400.219 | 20:167 | No, |  |
+| 100-2.1.20.400.220 | 20:171 | What? |  |
+| 100-2.1.20.400.221 | 20:189 | Hey, |  |
+| 100-2.1.20.400.222 | 20:197 | For now. |  |
+| 100-2.1.20.400.223 | 20:201 | Close. |  |
+| 100-2.1.20.400.224 | 20:207 | What? |  |
+| 100-2.1.20.400.225 | 20:211 | Because you're my friend. |  |
+| 100-2.1.20.400.226 | 20:215 | I know enough. |  |
+| 100-2.1.20.400.227 | 20:219 | It's not. |  |
+| 100-2.1.20.400.228 | 20:229 | Just what? |  |
+| 100-2.1.20.400.229 | 20:233 | You saved my life tonight. You've saved Victor. Ben. Tess. Leah. Firas |  |
+| 100-2.1.20.400.230 | 20:237 | You're a person too. |  |
+| 100-2.1.20.400.231 | 20:243 | I used to think that too, |  |
+| 100-2.1.20.400.232 | 20:247 | I realized the ER was where I could actually help people. Not publish  |  |
+| 100-2.1.20.400.233 | 20:253 | Hope. |  |
+| 100-2.1.20.400.234 | 20:257 | I've never treated temporal stress before. But I've spent three years  |  |
+| 100-2.1.20.400.235 | 20:261 | Then you die faster. |  |
+| 100-2.1.20.400.236 | 20:265 | Because you're worth saving. |  |
+| 100-2.1.20.400.237 | 20:271 | Then I'll teach you. |  |
+| 100-2.1.20.400.238 | 20:275 | Until it works or doesn't. |  |
+| 100-2.1.20.400.239 | 20:279 | Yeah. |  |
+| 100-2.1.20.400.240 | 20:285 | Get some rest. I'll be back to check on you in an hour. |  |
 
 ## 500 Relationship
 
@@ -387,6 +602,39 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.09.500.054 | 9:52 | backs her | Leah Turner |
 | 100-2.1.10.500.055 | 10:43 | asks if he's okay | Ben Bukowski |
 | 100-2.1.10.500.056 | 10:61 |  | Tess Whitford |
+| 100-2.1.12.500.057 | 12:5 | ordered him to bed | Firas Bacchus |
+| 100-2.1.12.500.058 | 12:15 |  | Harding Kain |
+| 100-2.1.12.500.059 | 12:95 | "We trust you, Tess." | Tess Whitford |
+| 100-2.1.12.500.060 | 12:161 | angry | Firas Bacchus |
+| 100-2.1.12.500.061 | 12:185 | sits with him | Firas Bacchus |
+| 100-2.1.14b.500.062 | 14b:59 |  | Ahdia Bacchus |
+| 100-2.1.18.500.063 | 18:89 |  | The Go Squad |
+| 100-2.1.18.500.064 | 18:107 |  | Ben Bukowski |
+| 100-2.1.18.500.065 | 18:113 |  | The Go Squad |
+| 100-2.1.18.500.066 | 18:115 | "Ruth, no" | Tess Whitford |
+| 100-2.1.19.500.067 | 19:39 | trusts her | Ahdia Bacchus |
+| 100-2.1.19.500.068 | 19:53 |  | Ahdia Bacchus |
+| 100-2.1.19.500.069 | 19:79 | hand to her forehead | Ahdia Bacchus |
+| 100-2.1.19.500.070 | 19:113 |  | The Go Squad |
+| 100-2.1.19.500.071 | 19:115 | "I'm not leaving her side" | Ahdia Bacchus |
+| 100-2.1.19.500.072 | 19:165 | suspects them | CADENS |
+| 100-2.1.19.500.073 | 19:185 | calls her brilliant | Director Harriet Bourn |
+| 100-2.1.20.500.074 | 20:5 | admires her | Dr. Ryu Matsuda |
+| 100-2.1.20.500.075 | 20:43 | "It's revolutionary." | Dr. Ryu Matsuda |
+| 100-2.1.20.500.076 | 20:73 |  | Dr. Ryu Matsuda |
+| 100-2.1.20.500.077 | 20:109 | "That's why we needed you." | Dr. Ryu Matsuda |
+| 100-2.1.20.500.078 | 20:119 | "she's my friend" | Ahdia Bacchus |
+| 100-2.1.20.500.079 | 20:121 | believes in her | Dr. Ryu Matsuda |
+| 100-2.1.20.500.080 | 20:189 |  | Ahdia Bacchus |
+| 100-2.1.20.500.081 | 20:211 | "Because you're my friend." | Ahdia Bacchus |
+| 100-2.1.20.500.082 | 20:213 | "You barely know me." | Ahdia Bacchus |
+| 100-2.1.20.500.083 | 20:215 |  | Ahdia Bacchus |
+| 100-2.1.20.500.084 | 20:233 |  | Ahdia Bacchus |
+| 100-2.1.20.500.085 | 20:247 |  | Ahdia Bacchus |
+| 100-2.1.20.500.086 | 20:261 | will fight for her | Ahdia Bacchus |
+| 100-2.1.20.500.087 | 20:265 |  | Ahdia Bacchus |
+| 100-2.1.20.500.088 | 20:271 |  | Ahdia Bacchus |
+| 100-2.1.20.500.089 | 20:283 | thanks her | Ahdia Bacchus |
 
 ## 600 Acts
 
@@ -466,6 +714,66 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.10.600.072 | 10:45 | asks for Crimson |  |
 | 100-2.1.10.600.073 | 10:47 | teases |  |
 | 100-2.1.10.600.074 | 10:49 | calls it | "Elvis has left the building" |
+| 100-2.1.12.600.075 | 12:77 | worries he can track her |  |
+| 100-2.1.12.600.076 | 12:119 | asks about Ahdia |  |
+| 100-2.1.12.600.077 | 12:165 | defends Ahdia |  |
+| 100-2.1.16.600.078 | 16:73 | asks the right question |  |
+| 100-2.1.18.600.079 | 18:5 | asks for views |  |
+| 100-2.1.18.600.080 | 18:39 |  |  |
+| 100-2.1.18.600.081 | 18:59 | aborts |  |
+| 100-2.1.18.600.082 | 18:73 | toggles the power |  |
+| 100-2.1.18.600.083 | 18:87 | falls them back |  |
+| 100-2.1.18.600.084 | 18:107 | comes down off her perch |  |
+| 100-2.1.18.600.085 | 18:109 | takes the trade |  |
+| 100-2.1.18.600.086 | 18:113 | draws him off |  |
+| 100-2.1.18.600.087 | 18:117 | gives the order |  |
+| 100-2.1.18.600.088 | 18:119 | runs a quarter mile east |  |
+| 100-2.1.18.600.089 | 18:137 | asks how |  |
+| 100-2.1.18.600.090 | 18:149 | names him enhanced |  |
+| 100-2.1.18.600.091 | 18:155 | stalls |  |
+| 100-2.1.18.600.092 | 18:161 | runs for the gap |  |
+| 100-2.1.19.600.093 | 19:5 | opens her eyes |  |
+| 100-2.1.19.600.094 | 19:33 | holds still |  |
+| 100-2.1.19.600.095 | 19:55 | keeps her talking |  |
+| 100-2.1.19.600.096 | 19:69 | names it |  |
+| 100-2.1.19.600.097 | 19:81 | asks how long |  |
+| 100-2.1.19.600.098 | 19:93 | calls her back |  |
+| 100-2.1.19.600.099 | 19:99 | demands who |  |
+| 100-2.1.19.600.100 | 19:109 | asks what CADENS is |  |
+| 100-2.1.19.600.101 | 19:113 | checks on her team first |  |
+| 100-2.1.19.600.102 | 19:119 | holds on |  |
+| 100-2.1.19.600.103 | 19:125 | asks who she is |  |
+| 100-2.1.19.600.104 | 19:149 | asks if it can be stopped |  |
+| 100-2.1.19.600.105 | 19:153 |  |  |
+| 100-2.1.19.600.106 | 19:169 | asks how long |  |
+| 100-2.1.19.600.107 | 19:191 | asks the offer |  |
+| 100-2.1.19.600.108 | 19:199 | negotiates as an equal |  |
+| 100-2.1.20.600.109 | 20:15 | running three words behind |  |
+| 100-2.1.20.600.110 | 20:25 | asks for the data |  |
+| 100-2.1.20.600.111 | 20:27 | walks around the model |  |
+| 100-2.1.20.600.112 | 20:41 |  |  |
+| 100-2.1.20.600.113 | 20:63 | asks for the workup |  |
+| 100-2.1.20.600.114 | 20:75 | asks for the synthesis lab |  |
+| 100-2.1.20.600.115 | 20:81 | presents it |  |
+| 100-2.1.20.600.116 | 20:91 | must be at every dose |  |
+| 100-2.1.20.600.117 | 20:95 |  |  |
+| 100-2.1.20.600.118 | 20:103 | held back from her papers |  |
+| 100-2.1.20.600.119 | 20:111 | asks why CADENS needs Ahdia |  |
+| 100-2.1.20.600.120 | 20:115 | asks if she dies |  |
+| 100-2.1.20.600.121 | 20:131 | reads the numbers twice |  |
+| 100-2.1.20.600.122 | 20:139 | asks how long |  |
+| 100-2.1.20.600.123 | 20:151 | asks what happens then |  |
+| 100-2.1.20.600.124 | 20:159 | asks if Ahdia knows |  |
+| 100-2.1.20.600.125 | 20:171 | asks |  |
+| 100-2.1.20.600.126 | 20:187 | arrives |  |
+| 100-2.1.20.600.127 | 20:197 | asks how she feels |  |
+| 100-2.1.20.600.128 | 20:201 |  |  |
+| 100-2.1.20.600.129 | 20:225 | lets her answer it herself |  |
+| 100-2.1.20.600.130 | 20:229 | asks "Just what?" |  |
+| 100-2.1.20.600.131 | 20:243 | tells her own story |  |
+| 100-2.1.20.600.132 | 20:257 |  |  |
+| 100-2.1.20.600.133 | 20:285 | leaves her to rest |  |
+| 100-2.1.20.600.134 | 20:291 | waits |  |
 
 ## 610 Used
 
@@ -508,6 +816,19 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.10.610.035 | 10:41 | calls Night Knight | The squad's ham radios |
 | 100-2.1.10.610.036 | 10:49 |  | The squad's ham radios |
 | 100-2.1.10.610.037 | 10:60 |  | Ruth's binoculars |
+| 100-2.1.12.610.038 | 12:15 | turns it off | The gym's wall TV |
+| 100-2.1.13.610.039 | 13:87 | in the footage |  |
+| 100-2.1.14b.610.040 | 14b:81 |  | Ruth's binoculars |
+| 100-2.1.17.610.041 | 17:121 |  |  |
+| 100-2.1.18.610.042 | 18:1 |  | The warehouse schematics |
+| 100-2.1.18.610.043 | 18:41 | checks comms | The squad's ham radios |
+| 100-2.1.18.610.044 | 18:45 |  | "No better place, no better time" |
+| 100-2.1.18.610.045 | 18:57 | trusts the patient over the chart | Medicine |
+| 100-2.1.18.610.046 | 18:113 |  | You don't have to fix things for others |
+| 100-2.1.18.610.047 | 18:121 |  | The squad's ham radios |
+| 100-2.1.19.610.048 | 19:95 | nothing helps | Ruth's field kit |
+| 100-2.1.20.610.049 | 20:187 |  | The hard case of vials |
+| 100-2.1.20.610.050 | 20:275 | first dose given | CR-7 Temporal Variant |
 
 ## 620 Knows
 
@@ -520,6 +841,42 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.07.620.005 | 7:61 | the squad by motion |  |
 | 100-2.1.08.620.006 | 8:32 | "She saved us somehow!" |  |
 | 100-2.1.09.620.007 | 9:55 | saw her shot, then gone |  |
+| 100-2.1.12.620.008 | 12:9 | saw Gloom Girl vanish off the bridge |  |
+| 100-2.1.12.620.009 | 12:53 |  | Tess is the Police Chief's daughter |
+| 100-2.1.12.620.010 | 12:57 | from the singles |  |
+| 100-2.1.12.620.011 | 12:165 | believes she died | Ahdia is believed dead |
+| 100-2.1.18.620.012 | 18:57 | heat signatures and nobody home |  |
+| 100-2.1.18.620.013 | 18:63 | the tip was an invitation |  |
+| 100-2.1.18.620.014 | 18:83 | hears it in their footfalls |  |
+| 100-2.1.18.620.015 | 18:95 | he is truly enhanced |  |
+| 100-2.1.18.620.016 | 18:111 | only one answer |  |
+| 100-2.1.18.620.017 | 18:141 | someone built a file on her |  |
+| 100-2.1.18.620.018 | 18:145 |  | Kain wants Ruth's research |
+| 100-2.1.18.620.019 | 18:147 | her research surfaced |  |
+| 100-2.1.18.620.020 | 18:153 |  | The EMP |
+| 100-2.1.19.620.021 | 19:9 | recognizes the posture |  |
+| 100-2.1.19.620.022 | 19:11 |  | Ahdia is alive |
+| 100-2.1.19.620.023 | 19:23 |  |  |
+| 100-2.1.19.620.024 | 19:25 | reads it as incision marks |  |
+| 100-2.1.19.620.025 | 19:59 |  |  |
+| 100-2.1.19.620.026 | 19:61 | works out each power | Ahdia caused the squad's "powers" |
+| 100-2.1.19.620.027 | 19:63 | can't explain her own | Ruth's callouts |
+| 100-2.1.19.620.028 | 19:65 | the powers were outside their bodies |  |
+| 100-2.1.19.620.029 | 19:71 |  | Ahdia caused the squad's "powers" |
+| 100-2.1.19.620.030 | 19:87 | Ahdia heard Firas |  |
+| 100-2.1.19.620.031 | 19:111 | first hears of CADENS |  |
+| 100-2.1.19.620.032 | 19:127 |  | CADENS |
+| 100-2.1.19.620.033 | 19:141 |  | Eighteen months to live |
+| 100-2.1.19.620.034 | 19:161 | seed, drones and monitoring |  |
+| 100-2.1.19.620.035 | 19:175 | could adapt it | CR-7 |
+| 100-2.1.19.620.036 | 19:179 | they've watched her |  |
+| 100-2.1.20.620.037 | 20:29 | names the Seed integration |  |
+| 100-2.1.20.620.038 | 20:35 |  |  |
+| 100-2.1.20.620.039 | 20:143 | the team would keep its powers after Ahdia dies |  |
+| 100-2.1.20.620.040 | 20:147 |  |  |
+| 100-2.1.20.620.041 | 20:163 | she won't stop |  |
+| 100-2.1.20.620.042 | 20:215 |  |  |
+| 100-2.1.20.620.043 | 20:295 | keeps it, doesn't ask who | Firas doesn't know Ahdia is alive |
 
 ## 630 Setup
 
@@ -529,6 +886,13 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.04.630.002 | 4:36 | needs better equipment | CR-7 tested on Firas |
 | 100-2.1.05.630.003 | 5:42 |  | CR-7 tested on Firas |
 | 100-2.1.05.630.004 | 5:49 | needs a research facility | CR-7 tested on Firas |
+
+## 640 Payoff
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-2.1.12.640.001 | 12:95 |  | The Go Squad's identities are secret |
+| 100-2.1.18.640.002 | 18:133 | her name is known | The Go Squad's identities are secret |
 
 ## 800 Theme
 
@@ -543,3 +907,41 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.08.800.007 | 8:35 |  | Grief and how to carry it |
 | 100-2.1.08.800.008 | 8:40 |  | Grief and how to carry it |
 | 100-2.1.09.800.009 | 9:47 | "we all just wanted to accept it" | Avoidance vs action |
+| 100-2.1.12.800.010 | 12:111 | exposure that gives hope | Hope and what sustains it |
+| 100-2.1.12.800.011 | 12:165 |  | Ordinary people choosing to act |
+| 100-2.1.12.800.012 | 12:185 | "You process it"; good enough to deserve being alive | Grief and how to carry it, Worthy vs useful |
+| 100-2.1.17.800.013 | 17:99 |  | Institutions fail the people they serve |
+| 100-2.1.17.800.014 | 17:105 | priced as an asset | Worthy vs useful |
+| 100-2.1.18.800.015 | 18:37 | keeps her worry to herself | Secrets and their cost |
+| 100-2.1.18.800.016 | 18:43 | has stopped asking why | Avoidance vs action |
+| 100-2.1.18.800.017 | 18:85 | "You don't need them. You're trained." | Ordinary people choosing to act |
+| 100-2.1.18.800.018 | 18:147 | puts it away for later | Avoidance vs action |
+| 100-2.1.19.800.019 | 19:75 | "dying to give us powers we never had" | Power and what it costs the body |
+| 100-2.1.19.800.020 | 19:103 | "The 'asset' is a person" | Worthy vs useful |
+| 100-2.1.19.800.021 | 19:129 | three years of being laughed at | Institutions fail the people they serve |
+| 100-2.1.19.800.022 | 19:179 |  | Surveillance and being watched |
+| 100-2.1.19.800.023 | 19:181 |  | Surveillance and being watched |
+| 100-2.1.19.800.024 | 19:183 | "You knew I'd be useful." | Worthy vs useful |
+| 100-2.1.19.800.025 | 19:185 |  | Worthy vs useful |
+| 100-2.1.19.800.026 | 19:187 | a room of men judged her work | Institutions fail the people they serve |
+| 100-2.1.19.800.027 | 19:195 | "You want me to manage the lie." | Secrets and their cost |
+| 100-2.1.19.800.028 | 19:199 | "No secrets." | Secrets and their cost |
+| 100-2.1.20.800.029 | 20:21 |  | Surveillance and being watched |
+| 100-2.1.20.800.030 | 20:45 |  | Institutions fail the people they serve |
+| 100-2.1.20.800.031 | 20:59 | committees that met quarterly | Institutions fail the people they serve |
+| 100-2.1.20.800.032 | 20:67 | monitored two years | Surveillance and being watched |
+| 100-2.1.20.800.033 | 20:71 | "You knew I'd be useful." | Worthy vs useful |
+| 100-2.1.20.800.034 | 20:73 | "We knew you were brilliant." | Dr. Ryu Matsuda, Worthy vs useful |
+| 100-2.1.20.800.035 | 20:75 | leaves the compliment lying | Avoidance vs action |
+| 100-2.1.20.800.036 | 20:107 | didn't tell the administrators | Secrets and their cost |
+| 100-2.1.20.800.037 | 20:119 |  | Worthy vs useful |
+| 100-2.1.20.800.038 | 20:167 | "I wouldn't." | You don't have to fix things for others |
+| 100-2.1.20.800.039 | 20:215 | "useful instead of worthy" | Worthy vs useful |
+| 100-2.1.20.800.040 | 20:219 | "It's not." | Worthy vs useful |
+| 100-2.1.20.800.041 | 20:233 | dying to give them hope | Worthy vs useful, Hope and what sustains it |
+| 100-2.1.20.800.042 | 20:237 | "You're a person too." | Worthy vs useful |
+| 100-2.1.20.800.043 | 20:243 | used to think it too | Worthy vs useful, Institutions fail the people they serve |
+| 100-2.1.20.800.044 | 20:247 | "That's not nothing. That's everything." | Worthy vs useful, Ordinary people choosing to act |
+| 100-2.1.20.800.045 | 20:253 | "Hope." | Hope and what sustains it |
+| 100-2.1.20.800.046 | 20:265 | "Because you're worth saving." | Worthy vs useful |
+| 100-2.1.20.800.047 | 20:271 |  | Worthy vs useful |

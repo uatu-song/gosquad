@@ -9,7 +9,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 230 Body | 1 |
 | 400 Speaks | 5 |
 | 600 Acts | 4 |
-| 610 Used | 3 |
+| 610 Used | 4 |
 
 ## 100 On the page
 
@@ -57,3 +57,4 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 100-25.1.06.610.001 | 6:42 | trains it on both | The warehouse guard's handgun |
 | 100-25.1.07.610.002 | 7:10 | calls it in | The warehouse guard's hand radio |
 | 100-25.1.07.610.003 | 7:22 | fires | The warehouse guard's handgun |
+| 100-25.1.13.610.004 | 13:87 |  | The warehouse guard's handgun |

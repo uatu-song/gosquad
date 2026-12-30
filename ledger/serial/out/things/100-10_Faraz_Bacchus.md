@@ -6,7 +6,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|
 | 100 On the page | 1 |
 | 110 Named | 26 |
-| 200 Fact | 5 |
+| 200 Fact | 7 |
 | 240 Mind | 1 |
 | 300 Uses ability | 3 |
 | 400 Speaks | 20 |
@@ -34,6 +34,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-10.1.02.200.003 | 2:7 | ancient art and antique specialists and collectors | Naima Bacchus |
 | 100-10.1.02.200.004 | 2:65 | not a scientist, "humble art and antiquities collector"; many finds tied to the legend | Naima Bacchus |
 | 100-10.1.03.200.005 | 3:8 | proclaimed dead | Naima Bacchus |
+| 100-10.1.14b.200.006 | 14b:179 | tracked a Hyper Seed manifestation | Naima Bacchus |
+| 100-10.1.14b.200.007 | 14b:183 | said to have died protecting the Seed | Naima Bacchus |
 
 ## 240 Mind
 

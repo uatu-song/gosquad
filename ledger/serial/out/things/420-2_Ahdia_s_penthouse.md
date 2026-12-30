@@ -4,14 +4,14 @@ Places: homes. Older codex code: LOC-PENTHOUSE.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 2 |
-| 200 Fact | 2 |
+| 110 Named | 8 |
+| 200 Fact | 5 |
 | 210 Looks | 2 |
-| 610 Used | 7 |
+| 610 Used | 15 |
 
 ## 110 Named
 
-3:6, 5:63
+3:6, 5:63, 12:129, 12:147, 13:213, 14a:99, 15:295, 15:297
 
 ## 200 Fact
 
@@ -19,6 +19,9 @@ Places: homes. Older codex code: LOC-PENTHOUSE.
 |---|---|---|---|
 | 420-2.1.03.200.001 | 3:6 | bought with the inheritance and insurance payout; midtown Caledonia | Ahdia Bacchus |
 | 420-2.1.06.200.002 | 6:30 | highest rise in Caledonia |  |
+| 420-2.1.13.200.003 | 13:163 | thirty-four floors |  |
+| 420-2.1.14a.200.004 | 14a:85 | thirty-fourth floor |  |
+| 420-2.1.14a.200.005 | 14a:89 | building has a residents' gym |  |
 
 ## 210 Looks
 
@@ -38,3 +41,11 @@ Places: homes. Older codex code: LOC-PENTHOUSE.
 | 420-2.1.04.610.005 | 4:5 | guest bedroom |  |
 | 420-2.1.05.610.006 | 5:58 | window over the city |  |
 | 420-2.1.05.610.007 | 5:63 |  | 7-Eleven, Ahdia's cigarettes |
+| 420-2.1.12.610.008 | 12:129 |  |  |
+| 420-2.1.13.610.009 | 13:213 |  |  |
+| 420-2.1.13.610.010 | 13:239 | thirty-four flights |  |
+| 420-2.1.14a.610.011 | 14a:63 |  |  |
+| 420-2.1.14a.610.012 | 14a:99 | TV off |  |
+| 420-2.1.14b.610.013 | 14b:237 | thirty-four flights |  |
+| 420-2.1.15.610.014 | 15:295 |  |  |
+| 420-2.1.15.610.015 | 15:297 |  |  |

@@ -1,0 +1,14 @@
+# 710-27 Chief Whitford hunts the squad
+
+Story: setups and payoffs.
+
+| Concept | Book 1 count |
+|---|---|
+| 630 Setup | 2 |
+
+## 630 Setup
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 710-27.1.14b.630.001 | 14b:217 |  |  |
+| 710-27.1.14b.630.002 | 14b:229 | police against the enhanced |  |

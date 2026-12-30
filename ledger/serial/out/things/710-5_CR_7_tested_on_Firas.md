@@ -5,7 +5,7 @@ Story: setups and payoffs.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 4 |
-| 630 Setup | 5 |
+| 630 Setup | 6 |
 
 ## 600 Acts
 
@@ -25,3 +25,4 @@ Story: setups and payoffs.
 | 710-5.1.04.630.003 | 4:36 | needs better equipment | Ruth Carter |
 | 710-5.1.05.630.004 | 5:42 |  | Ruth Carter |
 | 710-5.1.05.630.005 | 5:49 | needs a research facility | Ruth Carter |
+| 710-5.1.19.630.006 | 19:175 |  |  |

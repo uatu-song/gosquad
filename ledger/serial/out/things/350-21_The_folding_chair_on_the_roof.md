@@ -1,0 +1,19 @@
+# 350-21 The folding chair on the roof
+
+Props: personal and household.
+
+| Concept | Book 1 count |
+|---|---|
+| 110 Named | 1 |
+| 610 Used | 2 |
+
+## 110 Named
+
+13:37
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 350-21.1.13.610.001 | 13:37 | appears from nowhere |  |
+| 350-21.1.14a.610.002 | 14a:3 |  |  |

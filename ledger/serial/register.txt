@@ -226,3 +226,247 @@ superkick|710|Sudden strength on the rooftop||
 strength|610|Enhanced strength||
 bending|620|Flexibility and close grappling||
 driving|620|Driving||
+anchor|100|TV news anchor||
+bourn|100|Director Harriet Bourn|CHR-BOURN|Bourn
+mack|100|Colonel Bentley Mack|CHR-MACK|Mack
+therapists|190|Ahdia's therapists||
+exmayors|190|Past mayors of Caledonia||
+temporalists|190|The previous Temporalists||
+cadens|520|CADENS|ORG-CADENS|CADENS
+nonprofit|510|Victor's non-profit||
+derby|510|Caledonia Roller Derby team||Roller Derby
+beanpost|410|The Bean Post|LOC-BEAN-POST|Bean Post
+faeris|210|FAERIS|FAERIS|FAERIS
+drone|210|FAERIS drone (the unit that tracks Ahdia)||
+drones3|210|The three drones around the warehouse||three drones
+playback|210|FAERIS holographic playback||
+plyobox|350|The plyo box||plyo box
+walltv|350|The gym's wall TV||wall TV
+vault|350|The blue foam vault||foam vault/blue vault
+dagger|312|The dagger on Firas's filing cabinet||dagger
+singles|350|Tess's singles||singles
+heelstess|340|Tess's stripper heels||
+hoodie|340|Tess's hood||
+coffeecups|350|Mack's coffee cups||
+foldchair|350|The folding chair on the roof||folding chair
+acunit|350|The Academy's air-conditioning unit||
+mug|350|Ahdia's coffee mug||
+punchbag|350|Leah's punching bag||punching bag
+pajamas|340|Ahdia's pajamas||pajamas/pajama
+acadroof|430|The Academy roof||Academy roof
+translocation|610|Translocation (FAERIS)|MEC-FAERIS-TELEPORT|Translocation/translocation
+forceamp|610|Force amplification||force amplification/Force amplification
+superjump|710|Night Knight's quarter-mile jump||
+leak|710|How the police found the squad||
+cadenswatch|720|CADENS is watching Ahdia||
+ahdiaalive|720|Ahdia is alive||
+tessdad|720|Tess is the Police Chief's daughter||
+tesspost|720|Tess posts about the Go Squad||
+ahdiahelped|720|Ahdia caused the squad's "powers"||
+powercost|710|Freezing time costs Ahdia something||
+unmoving|730|The Unmoving||The Unmoving
+temporalistlore|730|The Temporalist lineage||Temporalist/Temporalists
+seedvision|710|What Ahdia saw when she bonded||
+ambushreplay|710|The police ambush, shown||
+mercykain|710|Ahdia saved Kain||
+disband|710|Disbanding the squad||
+janitor1|100|CADENS janitor||
+watchman|100|Man checking an expensive watch||
+argwoman|100|Woman in the arguing couple||
+argman|100|Man in the arguing couple||
+taxidriver|100|Taxi driver slumped at the wheel||
+doorman|100|Ahdia's doorman||
+lobbyguard|100|Ruth's lobby guard||
+janitor2|100|Community center janitor||
+scratchedwoman|100|The woman scratched out of Victor's wedding photo||
+rangers|190|Searchers and rangers in Montana||
+cadensstaff|190|CADENS staff||
+frozenpublic|190|Bystanders on Ahdia's run home||
+dog1|195|The dog frozen mid-bark||
+opscenter|440|CADENS operations center|LOC-CADENS-HQ|
+confroom|440|CADENS conference room||conference room/Conference room
+taxi|240|The taxi in the freeze||taxi
+livefeeds|250|CADENS wall of live feeds||
+holodisplays|250|CADENS holographic displays||Holographic displays
+mopcart|350|The janitor's mop cart||mop cart
+waterbottle|350|The water bottle||water bottle
+expwatch|350|The expensive watch||expensive watch
+wallclock|350|The wall clock that runs fast||wall clock
+pillow|350|The test pillows||pillow
+photoframe|350|The framed photo Ahdia breaks||
+fridgephotos|350|Photos of Ruth and Firas||
+ruthbooks|350|Ruth's medical journal and textbook||
+sertraline|350|Tess's Sertraline bottle||Sertraline
+donjar|350|The donation jar||donation jar
+weddingphoto|350|Victor's scratched wedding photo||wedding photo
+workbooks|350|Leah's anger workbooks||workbooks/workbook/anger-management books
+jammerhelmet|340|Leah's jammer helmet||
+nametag|340|Leah's name tag||
+sleeves|340|Ahdia's worn cuffs||
+ruthapt|420|Ruth's apartment||
+tessapt|420|Tess's studio||
+leahapt|420|Leah's apartment||
+commcenter|410|The community center, Old Caledonia|LOC-COMMUNITY-CENTER|community center
+waterfront|410|The waterfront ambush site||waterfront
+slowself|610|Selective time control of her own body||
+infiltration|620|Infiltration and reconnaissance||
+eighteen|710|Eighteen months to live||eighteen months/Eighteen months
+montanabait|720|The parents worked beside CADENS in Montana||
+whitfordhunt|710|Chief Whitford hunts the squad||
+kainhunt|710|Kain collects artifacts||
+joincadens|710|Ahdia joins CADENS||
+clotheswear|710|Ahdia's clothes wear out from freezing||
+victorwife|720|The woman scratched out of Victor's photo||
+lifeforce|730|Life force and what the Seed replaced||life force/Life force
+ryu|100|Dr. Ryu Matsuda|CHR-RYU|Ryu/Ryu Matsuda
+roommate|100|Ryu's last roommate||
+raidcopkids|100|The officer who aims at the kids||
+raidcoprifle|100|The officer whose rifle Victor folds||
+raidorganizer|100|The organizer who sprints for the exit||
+raidlead|100|Lead officer at the raid||
+commenter1|100|The stranger in Tess's comments||
+raidcops|190|The five officers at the community center raid||
+raidkids|190|Kids and organizers at the community center||
+operatives|190|CADENS operatives by codename||Howitzer/Greyhound/Mercury
+titlepeople|190|People with titles who study the videos||
+followers|190|Go Squad's online followers||
+arryu|210|AR-Ryu|CHR-AR-RYU|AR-Ryu
+suit|220|The Temporalist suit||
+hud|220|HUD visor||HUD/visor
+panicwatch|220|Panic-button watch||panic button
+scannerbay|230|CADENS medical scanner||
+biometrics|230|Ahdia's biometrics on Ryu's screen||biometrics
+ryutablet|250|Ryu's tablet||
+quartertablet|250|Tablet in Temporary Quarters 7||
+academyfeeds|250|FAERIS feeds of the Academy||
+earpieces|250|The squad's earpieces||earpiece/earpieces
+testcircle|260|The testing circle||testing circle
+pendulum|260|The pendulum rig||pendulum
+ryugun|311|Ryu's handgun||
+raidguns|311|Police weapons at the raid||
+foldedrifle|311|The folded rifle||
+slides|330|Ryu's presentation||slides
+raidpaper|330|The raid paperwork||
+missionlog|330|Ryu's mission log||mission log
+assessfile|330|Ryu's assessment file on Ahdia||assessment file
+laptoptess|330|Tess's laptop||
+ryubadge|340|Ryu's badge||badge
+ryuglasses|340|Ryu's glasses||glasses
+scrubs|340|Gray scrubs||scrubs
+domino|340|The domino mask||domino
+crest|340|The Auerbach crest||
+zipties|360|Zip ties||zip-tied
+mannequin|350|The armory mannequin||mannequin
+tissues|350|Ryu's box of tissues||tissues
+foamblock|350|The foam block||
+dummy|350|The training dummy||training dummy
+weightmachine|350|The weight machine||
+research|440|CADENS Research Division||
+medbay|440|CADENS medical bay||Medical bay/medical bay
+armory|440|CADENS armory||armory
+trainroom|440|CADENS training room||training room
+tq7|440|Temporary Quarters 7||TEMPORARY QUARTERS 7
+bunker|440|The surveillance bunker||bunker
+smallfield|610|Shrinking the time field||
+dilation|610|Time bubbles around others, amplified by FAERIS||
+teleport|610|Tess's teleportation (by FAERIS)||
+leap|610|Ben's super-jump (by Ahdia and FAERIS)||
+charge|610|Leah's speed charge (by Ahdia and FAERIS)||
+grip|610|Victor's strength (by Ahdia and FAERIS)||
+callouts|610|Ruth's callouts||
+handling|620|Ryu's FAERIS handling and science||
+auerbach|710|Codename Auerbach||Auerbach/AUERBACH
+deal|720|CADENS helps Ahdia fake the squad's powers||
+seedspread|710|The Seed is replacing Ahdia||
+biodecline|710|Ahdia's body is breaking down||
+bigmission|710|The bigger mission coming||
+firasleft|710|Firas is left behind||
+ryuheart|710|Ryu's heart rate around Ahdia||
+tessteleport|710|Tess can't repeat the teleport||
+coldwar|730|Cataclysm history since the Cold War||
+extempore|730|"Power Extempore", another name for the Seed||Power Extempore
+reed|100|Reed, Kain's aide|CHR-REED|Reed
+kgrand|100|Kain's grandfather||
+kfather|100|Kain's father||
+overseer|100|The Overseer (codename)||Overseer
+secdef|100|The Secretary of Defense||Secretary of Defense
+surgchief|100|The chief of surgery Ruth crossed||chief of surgery
+vguard1|100|First vault guard||
+vguard2|100|Second vault guard||
+caller|100|The woman on Kain's credenza phone|CHR-INTERMEDIARY|
+bencontact|100|Ben's precinct contact||
+trapvoice|100|Megaphone voice at the docks trap||
+docktank|100|The Tank at the docks|CHR-TANKS|
+throwncop|100|The officer the Tank throws||
+strikers|190|Diamond miners and strikers||
+unionmen|190|The grandfather's union men||
+collectors|190|Private collectors who funded the Maghreb dig||
+kainengineers|190|Kain's engineers||
+trapforce|190|Police and SWAT at the docks trap||
+fbi|520|FBI||FBI
+cia|520|CIA||CIA
+pentagon|520|The Pentagon||Pentagon
+sap|520|Special Access Programs||Special Access Programs
+hopkins|550|Johns Hopkins||Johns Hopkins
+kainoffice|450|Kain's office over the city||
+artvault|450|The vault under the tower||
+district7|450|The District 7 warehouse||District 7
+containeryard|450|The container yard||container yard
+montclair|410|Montclair Country Club||Montclair
+stagingroof|410|The staging roof||staging roof
+parkstruct|410|The parking structure||parking structure
+maghreb|460|The Maghreb dig site||Maghreb
+kainfootage|330|Kain's parking-structure footage||
+classfolder|330|The CLASSIFIED folder||
+vulndoc|330|The VULNERABILITIES document||VULNERABILITIES
+ruthfile|330|The Ruth Carter file||
+credphone|330|Kain's credenza phone||
+schematics|330|The warehouse schematics||schematics
+tessphone|330|Tess's phone||
+leahphone|330|Leah's phone||
+artifacts23|320|The twenty-three cased artifacts||
+heart|320|The Heart of Tamois||Heart of Tamois/the Heart
+dinnertray|350|Kain's dinner tray||
+scotch|350|Whitford's scotch||scotch
+jerichoglasses|340|Jericho's glasses||
+swatvans|240|SWAT vans and cruisers at the docks||SWAT vans
+gps|250|GPS unit||GPS
+leahbinocs|250|Leah's thermal binoculars||
+emp|260|The EMP||EMP
+tankarmor|220|Tank armor||
+smoke2|314|Smoke canisters at the docks||
+victorstaff|313|Victor's staff at the docks||
+tankstrength|610|Tank strength||
+trap|710|The trap at District 7||
+kainwantsresearch|710|Kain wants Ruth's research||
+callersecret|720|The caller works with Kain||
+heartuse|710|The Heart will be used on people||
+codenamesout|710|The codenames are public||
+kainwealth|730|How the Kain fortune was made||
+ruthheld|720|Why Ruth's career was buried||
+cadensexposed|720|Kain and Whitford learn of CADENS||
+formation|620|Squad formations||Formation Delta
+gull|195|The gull at the edge of the freeze||gull
+stretcher|230|Self-carrying stretcher||stretcher
+medarms|230|Articulated medical arms||Articulated arms/articulated arms
+bayscreens|230|Medical bay screens||
+benches|230|Synthesis benches||synthesis benches
+isotopes|230|The isotope libraries||isotope/isotopes
+cr7tv|230|CR-7 Temporal Variant||CR-7 Temporal Variant
+quietmachines|230|Ahdia's hospital-room machines||
+fieldkit|230|Ruth's field kit||epinephrine
+drone2|210|The FAERIS drone at the docks extraction||
+dronetest|210|The FAERIS unit in the test chamber||
+ryuwind|340|Ryu's windbreaker and lanyard||
+mainlab|440|The main research lab||main research lab
+dronechamber|440|The drone test chamber||test chamber
+patientroom|440|Ahdia's room in medical||
+testdummy|350|The dummy in the test chamber||
+readydesk|350|The desk kept ready for Ruth||
+hardcase|350|The hard case of vials||hard case
+faerislearn|710|FAERIS learns to enhance without Ahdia||
+faerisaware|710|FAERIS becomes aware||
+liaison|710|Ruth becomes CADENS liaison||
+donttell|720|Firas doesn't know Ahdia is alive||
+teachworth|710|Ruth will teach Ahdia her worth||
+ruthreadies|720|Ruth learns the truth about the powers||

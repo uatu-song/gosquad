@@ -5,7 +5,7 @@ Beings that are not people.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 1 |
-| 610 Used | 1 |
+| 610 Used | 2 |
 
 ## 600 Acts
 
@@ -18,3 +18,4 @@ Beings that are not people.
 | Code | Line | What | With |
 |---|---|---|---|
 | 195-1.1.11.610.001 | 11:36 |  |  |
+| 195-1.1.14b.610.002 | 14b:113 | moved |  |

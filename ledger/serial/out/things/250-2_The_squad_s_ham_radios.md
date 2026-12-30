@@ -5,7 +5,7 @@ Tech: surveillance and communications.
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 2 |
-| 610 Used | 23 |
+| 610 Used | 29 |
 
 ## 110 Named
 
@@ -38,3 +38,9 @@ Tech: surveillance and communications.
 | 250-2.1.10.610.021 | 10:41 | calls Night Knight | Ruth Carter |
 | 250-2.1.10.610.022 | 10:42 |  | Ben Bukowski |
 | 250-2.1.10.610.023 | 10:49 |  | Ruth Carter |
+| 250-2.1.18.610.024 | 18:41 | checks comms | Ruth Carter |
+| 250-2.1.18.610.025 | 18:73 | dead | The squad's infrared goggles, GPS unit |
+| 250-2.1.18.610.026 | 18:79 | static |  |
+| 250-2.1.18.610.027 | 18:121 |  | Ruth Carter |
+| 250-2.1.18.610.028 | 18:123 | static |  |
+| 250-2.1.19.610.029 | 19:97 |  | Dr. Ryu Matsuda |

@@ -1,0 +1,119 @@
+@1-243 ahdia;59-59 lobbyguard;61-61 tess;63-63 janitor2;77-93 tess;81-93 ruth;95-243 bourn,mack,drone
+1 mug use; clock when the next afternoon; ahdia body rested
+3 ahdia act tries a command
+5 timepower limit words don't work
+7 ahdia act tries every command
+9 ahdia act tries gestures; ahdia feel stupid; ahdia fact anime and film references
+11 seed fact a cold ember under the wound; ahdia,powercost setup "this costs you"; ahdiashot use scar
+13 ahdia act an hour of commands and gestures; ahdia feel losing patience; mug use
+15 ahdia feel furious; ahdia act slaps the counter
+17 ahdia,timepower able stops the world
+19 timepower fact steam, dust, sound all stop; clock when 2:47 PM
+21 ahdia feel stunned
+23 timepower fact nothing on Earth moves but her
+25 ahdia feel alarmed
+27 ahdia feel panics it may never end; timepower limit ignores commands; clock when the first freeze ended on its own timetable
+29 ahdia feel panic gives out to tiredness
+31 timepower use releases; clock when still 2:47 PM
+33 timepower limit "Mad pulled the trigger. Calm released it"; ahdia know
+35 ahdia,timepower able seventeen freezes of five to ten seconds; clock when practice until midnight; ahdia body scraped hollow, the cold spot aches; ahdia,powercost setup
+39 clock when the next morning; ahdia feel has a theory: free practice space
+41 ahdia,timepower able holds past a minute; pillow use; clock when midmorning; timepower fact objects moved in the freeze show no travel
+43 ahdia,forceamp able releases mid-flight
+45 ahdia,forceamp able pillow fired into the wall; photoframe,pillow use broken
+47 ahdia feel thrilled and alarmed
+49 forceamp fact "whatever went in gentle came out enormous"; ahdia,bothand theme "neither one canceled the other"; ahdia,forceamp able learns to dose it; ahdia act sweeps the glass
+51 clock when an hour inside is three minutes outside; ahdia,timepower able holds minutes at will, six hours total; ahdia body cold turning to pain; sleeves,clotheswear setup cuffs gone soft and pale; powercost setup "The meter she couldn't see ran on."; ahdia,avoid theme files it under later
+55 ahdia act starts visiting the team's homes
+57 ahdia,infiltration able; ahdia feel lonely, wants to stand in other lives; ahdia,watched theme
+59 ruthapt use unlocked door; lobbyguard body frozen mid-yawn; ruthbooks use; fridgephotos use lifts one and puts it back; ruth fact doesn't lock her door, neat; ahdia,infiltration able; ahdia,ruth bond; ahdia feel offended for her, then steadying her hands
+61 tessapt use; sertraline use 100mg; ahdia,tessdad know the name WHITFORD, TESS; tess body asleep in work clothes; ahdia,tess bond "Recognition, not pity."; ahdia fact once on Sertraline; tess fact depressed, making rent; ahdia,infiltration able
+63 commcenter,nonprofit use; janitor2 body frozen mid-mop; donjar use six dollars in coins; weddingphoto use; victorwife,scratchedwoman setup face gouged out; ahdia,infiltration able
+65 leahapt use; nametag,jammerhelmet use; punchbag use; workbooks use handwriting in the margins; ahdia know Leah's name and job; leah fact works at her anger; beanpost use; ahdia,infiltration able
+67 ahdia,forceamp able two fingers on the bag; punchbag use ceiling bolt bent; ahdia,timepower able
+69 ahdia feel sheepish
+71 clock when end of the second day; ahdia,timepower able thirty-minute holds; ahdia,forceamp able; ahdia,infiltration able; ahdia,ordinary theme "They were special because they kept showing up."; ahdia,squad bond; workbooks,donjar use
+75 clock when two nights after the warehouse
+77 bridge,helo use; tess,gloomjump act; ccpd act closes in
+79 ahdia,timepower able freezes her mid-fall
+81 ahdia,timepower able; gloomjump,tess pay Ahdia catches and carries her; ahdia body lungs burning; ruth,ruthbinocs use; ahdia,slowself setup only the burn; ahdia act sprints the bridge, carries her four blocks; ahdiahelped use
+83 ahdia feel surprised
+85 ahdia,slowself able her legs stop burning
+87 ahdia feel relieved
+89 ahdia body sweating; slowself limit effort still has to go somewhere
+91 ahdia feel wry; ahdia body sweating
+93 ahdia act leaves her above the roof; gloomjump pay; ahdiahelped use lets them think it's teleportation; ahdia,secrets theme; tess body unhurt; ahdia,timepower able releases
+95 mack feel impressed; confroom use
+97 ahdia,slowself able named selective time dilation; mack know
+99 waterbottle use; ahdia act asks if it's hard
+101 bourn,faeris use
+103 temporalistlore fact 12 to 47 years to learn it; faeris act reports
+105 bourn act says worth recruiting; clock when under an hour; ahdia fact solves problems with power like everyday tools; joincadens setup
+107 ahdia,avoid theme files the feeling away
+109 playback use three feeds
+111 bridge,site,waterfront use; site fact in Little Poland; bourn know; cadens fact eyes on all three sites; ambushreplay use; clock when the ambush night
+113 ahdia,timepower,forceamp able; superkick,gunsfail pay Ahdia was behind it; policedogs use moved; ben body moved two degrees in his leap; superjump pay; ahdiahelped pay
+115 whitford,leak act someone fed him their locations; mack know; leak setup
+117 bourn act goes on
+119 ahdia,nokill theme no one died, police included; clock when three interventions within twenty minutes; bridge,rivers use; ahdia act
+121 mack,faeris use
+123 ahdia,timepower able six hours across the sites; ahdia,forceamp able 47 times; ahdia,powercost pay 23% of total reserves; ahdia,bodycost theme; lifeforce fact 23% spent in one night; faeris act reports; ahdia body 23% of reserves gone
+125 ahdia body blood leaves her face
+127 ahdia feel shocked
+129 ahdia feel shaken; ahdia act sits back
+131 ahdia,nofix theme wanted them to think they did it without her; ahdia,squad bond; ahdiahelped use
+133 mack,ahdia bond credits her; squad use
+135 bourn,bodycost theme
+137 ahdia body cries in an alley; playback use; ahdia feel alone; clock when after the ambush
+139 ahdia body ten minutes to stand, limped home, eight ibuprofen; clock when ten minutes; mack know
+141 bourn act adds she did it again; clock when the next day
+143 clock when the day after, midmorning; ahdia,timepower able; firas,victor body frozen; ahdia body stumbles, goes pale; ahdia,firas bond tongue out; academy use; playback use
+145 ahdia feel drawn in
+147 ahdia,powercost know "it got colder"; ahdia body burning through her
+149 bourn act presses
+151 seed fact cold in use, takes something after; ahdia body emptying out; ahdia,bodycost theme
+153 mack act prompts
+155 ahdia,powercost know "like running on a battery that doesn't recharge"; ahdia,bodycost theme; timepower limit costs her each time
+157 bourn,faeris use
+159 ahdia body permanent cellular depletion; powercost pay; timepower limit permanent depletion; faeris act reports
+161 ahdia feel hit by it
+163 ahdia,firas bond looks at him a long moment and leaves; ahdia,avoid theme walks away before he can turn; ahdia,timepower able; academy use
+167 playback use goes dark; ahdia feel uneasy
+169 clock when two days ago; bourn act presses her; vault use; ahdia,avoid theme hid behind a foam obstacle
+171 ahdia feel defensive
+173 bourn act "You were regressing"; ahdia,firas bond heard what he thought; ahdia fact saved the team twice
+175 ahdia body hands shaking
+177 ahdia,montanabait act asks about her parents; ahdia,grief theme
+179 montanabait pay worked adjacent to CADENS; faraz,naima fact tracked a Hyper Seed manifestation; bourn know; sender use; ahdia,montanabait know
+181 ahdia feel stricken; seed use
+183 faraz,naima fact said to have died protecting the Seed; mack know; kain use; parentsgone act
+185 clock when Montana, years ago; parentsgone fact a confrontation, an explosion; seed fact found in Montana, then lost; bourn know; cadens act arrived too late
+187 kain,seed bond had it
+189 bourn act agrees
+191 bourn fact doesn't know how Kain got it; ahdia fact inherited her parents' legacy; clock when tracked Kain for months; seedvision use; kain,watched use; seed use
+193 ahdia feel bitter
+195 opscenter look levels descending, screens of disasters; bourn act at the window
+197 lifeforce fact finite; timepower limit finite source
+199 ahdia feel braces; mack feel still
+201 eighteen setup; ahdia body half her life force replaced, a quarter of the rest spent; lifeforce fact; timepower limit four more such nights would kill her; clock when maybe eighteen months left; ahdia,bodycost theme; seed fact replaced half her life force; bourn know
+203 ahdia,eighteen know; ahdia feel flat, far away
+205 mack act offers research; cadens fact has studied Temporalists for decades; temporalistlore use; eighteen setup maybe a way to restore it
+207 bourn act asks for trust; ahdia,cadens bond
+209 ahdia,watched theme; ahdia feel distrust
+211 bourn feel edge, then gone; bourn,ahdia bond; ahdia,avoid theme hiding in the shadows; ahdia,bodycost theme
+213 ahdia feel quiet; drone use
+215 ahdia act asks what they want
+217 bourn act sets terms; kain,whitford fact still active; whitfordhunt setup; secretid use
+219 ahdia feel wry
+221 bourn act puts the question; ahdia,avoid theme
+223 ahdia act asks how
+225 joincadens setup training, research, missions; kain,whitford use escalating; bourn act; eighteen use
+227 ahdia act names it spying
+229 kainhunt setup; whitfordhunt setup police against the enhanced; bourn fact cares only about the next cataclysm; cadens setup "what's coming"; ahdia use
+231 mack act asks for an answer
+233 ahdia act asks what if no
+235 bourn act states the cost; eighteen use; ahdia,nofix use; bourn setup a cosmic threat is coming; clock when eighteen months, give or take
+237 ahdia,worthy theme never spent on herself; ahdia feel alone; ahdia fact lonely for years; penthouse use thirty-four flights; ahdia,squad bond
+239 ahdia,joincadens act "I'm in"
+241 drone use recording; ahdia,watched theme
+243 ahdia act sets conditions; joincadens setup conditions
