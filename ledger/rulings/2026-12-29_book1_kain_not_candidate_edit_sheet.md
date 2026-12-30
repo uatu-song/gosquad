@@ -430,3 +430,14 @@ Content from Joe (B-0269); wording Claude's, approved by number. Item 23 (cuttin
 
 > “It’s hard to answer definitively,” Bourn said, and for the first time she seemed to weigh each word before spending it. “No, they weren’t sent for the Seed. But yes, all cataclysm-derived objects are tied to the Seed. Your parents were working with CADENS when they disappeared in Montana. Or rather, working adjacent to us. They were contractors. We sent them when our instruments picked up something we couldn’t explain. Montana was one of those. We were monitoring from a distance.”
 
+
+## Added 2026-12-30 00:32 (Joe picked option 2, "kept under strain"; replaces items 32, 33, 36, 37)
+
+- Chapter 17, line 275 now: “The subjects kept under strain. No rest. No relief. No end to it. No capture. No interrogation.”
+
+- Chapter 17, line 281 now: “That is not your concern. You wish to hold the Seed again. I wish to see these individuals kept under strain. The Heart provides both outcomes.”
+
+- Chapter 17, line 305 now: “I know they must be kept under strain. That is sufficient.” The rings lay still against the blotter.
+
+- Chapter 17, line 309 now: “Excellent. I will contact you in forty-eight hours. The Heart will be functional. Your trap will be ready. The subjects will have no rest.”
+

@@ -271,3 +271,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Epilogue: 'Bellatrix doesn't interfere. She observes.' becomes 'Bellatrix doesn't labor. She delegates.' or something more ominous. 'The Seeds were scattered... to see what would happen' becomes: the Seeds were pre-destined, for something vague about being chum for the Helminth. Wording options given to Joe; awaiting his pick.
 
 **Filed:** ARCS:CHR-BELLATRIX, MECHANICS:MEC-HELMINTH-FEEDING
+
+## 2026-12-30: ch17 the voice's demand, final wording (B-0284)
+
+**Joe, verbatim:** "Pushed over and over isn't it. I want them to suffer, I want them to toil. Something that's tortured or on their toes... any suggestions? / 2"
+
+**Ruled:** 17:275 reads: 'The subjects kept under strain. No rest. No relief. No end to it. No capture. No interrogation.' Later lines in the call matched: 'kept under strain' (281, 305), 'The subjects will have no rest.' (309); 'This complicates the work.' and 'Focus on pressure, Mr. Kain.' stay. Applied.
+
+**Filed:** ARCS:CHR-BELLATRIX; amends B-0281
