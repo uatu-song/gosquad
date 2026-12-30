@@ -1784,3 +1784,9 @@ Restates the standing rule of 2026-12-26 (codify as we go, one code system). No 
 **Joe, verbatim:** "This needs to be future proof. Think about how large this is going to get after 8 or 10 books"
 
 Claude answered with where the present layout strains at that size and what would hold; nothing built, awaiting his word.
+
+## 2026-12-29 (evening): Build the future-proofing now
+
+**Joe, verbatim:** "Built now"
+
+**Done:** `ledger/tools/rule.py` (add, now, history, supersede, check, categories); per-book decisions logs in `ledger/decisions/`; book-level rulings marked `scope: book`; replaced and amended rulings marked; book labels on ruling rows normalised; SUITE_PROTOCOL.md and CODIFY_AS_WE_GO.md updated. This is the last entry added to this file by hand; new rulings go through rule.py.

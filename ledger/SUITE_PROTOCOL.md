@@ -11,6 +11,7 @@
 2. Read **[`ledger/kit/COLLABORATOR_RULES.md`](kit/COLLABORATOR_RULES.md)**: how Joe wants changes handled. Short.
 3. Run `python3 ledger/tools/suite_check.py` (is the suite pointed at the book?) then
    `python3 ledger/tools/audit.py` (does the book obey its ruled rules?).
+   Then `python3 ledger/tools/rule.py check` (is every ruling filed under its category?). It must say CLEAN.
 4. Read the newest entries of `ledger/DECISIONS_LOG.md`: the don't-relitigate list.
 
 **Never write prose on top of a failing audit.**
@@ -56,6 +57,13 @@ End every working session with a one-paragraph harvest report: what was logged, 
 what needs Joe's ruling.
 
 ## Rules
+
+- **A ruling enters the codex one way: `python3 ledger/tools/rule.py add`.** It writes Joe's words to the
+  book's decisions log, the BOOKS row, and a row in each category ledger under an EXISTING code, and it
+  marks what the ruling replaces. Never append a ruling by hand to one ledger only: on 2026-12-29 a whole
+  day of rulings (151) sat in BOOKS alone and no character or mechanic lookup could see them.
+  Before answering what is ruled about anything: `python3 ledger/tools/rule.py now CODE --book N`.
+  When telling Joe what was coded, group it by category in plain names; never list ids at him.
 
 - **Every change runs through Joe.** No prose change lands without his mark on that line. Censuses
   show; they never execute. See `kit/COLLABORATOR_RULES.md`.
