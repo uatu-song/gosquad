@@ -473,3 +473,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Book 2 has to establish early, before the suspicion at move 11, that Tess relies on a personal FAERIS for her powers. Joe can picture where; the place is not yet stated.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: Where Tess's personal FAERIS is established (B-0333)
+
+**Joe, verbatim:** "When they teleport to the MCC. No need to draw attention to it with anyone saying anything. A few people arrive with her and the rest with Ahdia and her FAERIS"
+
+**Ruled:** It is established at the teleport to the MCC that opens the debate: a few people arrive with Tess and her FAERIS, the rest with Ahdia and her FAERIS. Shown only; nobody says anything to draw attention to it.
+
+**Filed:** ARCS:CHR-TESS
