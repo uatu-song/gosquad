@@ -443,3 +443,12 @@ Content from Joe (B-0269); wording Claude's, approved by number. Item 23 (cuttin
 
 
 - Chapter 17, line 275, Joe: "cut". Now: “The subjects kept under strain. No rest. No relief. No end to it.”
+
+## Added 2026-12-30 00:34 (Joe: "First, C. Second, b"), epilogue
+
+- Chapter 30, line 435. Before: “Bellatrix doesn’t interfere. She observes. But she acknowledged Auerbach. That means something.”
+  After: “Bellatrix doesn’t act. She arranges. But she acknowledged Auerbach. That means something.”
+
+- Chapter 30, line 431. Before: “Nothing is ever certain with the Seeds. That’s why they were scattered in the first place. To see what would happen. Who would find them. What they’d do with them.”
+  After: “Nothing is ever certain with the Seeds. They were pre-destined. Laid down before the world had cooled, for something that is still on its way.”
+

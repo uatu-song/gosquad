@@ -287,3 +287,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** 17:275 loses 'No capture. No interrogation.' It reads: 'The subjects kept under strain. No rest. No relief. No end to it.' Applied.
 
 **Filed:** ARCS:CHR-BELLATRIX; amends B-0284
+
+## 2026-12-30: epilogue lines, final wording (B-0286)
+
+**Joe, verbatim:** "First, C. Second, b"
+
+**Ruled:** Epilogue, the unnamed woman to Kain: 'Bellatrix doesn't act. She arranges.' (was 'doesn't interfere. She observes.') and 'Nothing is ever certain with the Seeds. They were pre-destined. Laid down before the world had cooled, for something that is still on its way.' (was 'scattered... to see what would happen'). Applied.
+
+**Filed:** ARCS:CHR-BELLATRIX, MECHANICS:MEC-HYPER-SEED; amends B-0283
