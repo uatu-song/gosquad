@@ -1,6 +1,6 @@
 # 240-2 The truck at the museum
 
-Tech: vehicles.
+Tech: vehicles. Named code in the ledgers: ITM-KIDNAPPERS-TRUCK.
 
 | Concept | Book 1 count |
 |---|---|

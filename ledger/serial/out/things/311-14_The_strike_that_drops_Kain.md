@@ -1,6 +1,6 @@
 # 311-14 The strike that drops Kain
 
-Props, weapons: firearms and launchers.
+Props, weapons: firearms and launchers. Named code in the ledgers: ITM-CADENS-STRIKE-MUNITION.
 
 | Concept | Book 1 count |
 |---|---|

@@ -1,6 +1,6 @@
 # 314-2 Flashbang
 
-Props, weapons: grenades and smoke.
+Props, weapons: grenades and smoke. Named code in the ledgers: ITM-POLICE-FLASHBANGS.
 
 | Concept | Book 1 count |
 |---|---|

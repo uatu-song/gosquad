@@ -1,15 +1,15 @@
 # 240-5 Police helicopter
 
-Tech: vehicles.
+Tech: vehicles. Named code in the ledgers: ITM-POLICE-HELICOPTER.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 12 |
+| 110 Named | 13 |
 | 610 Used | 8 |
 
 ## 110 Named
 
-10:28, 10:31, 10:34, 10:35, 10:38, 10:51, 10:52, 10:53, 10:54, 11:6, 12:13, 14b:77
+10:28, 10:29, 10:31, 10:34, 10:35, 10:38, 10:51, 10:52, 10:53, 10:54, 11:6, 12:13, 14b:77
 
 ## 610 Used
 

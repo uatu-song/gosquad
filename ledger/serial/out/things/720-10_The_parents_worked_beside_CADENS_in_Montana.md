@@ -1,6 +1,6 @@
 # 720-10 The parents worked beside CADENS in Montana
 
-Story: secrets.
+Story: secrets. Named code in the ledgers: SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA.
 
 | Concept | Book 1 count |
 |---|---|

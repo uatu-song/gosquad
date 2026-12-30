@@ -1,6 +1,6 @@
 # 100-22 Dr. Jericho
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-JERICHO.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-JERICHO.
 
 | Concept | Book 1 count |
 |---|---|

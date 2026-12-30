@@ -1,6 +1,6 @@
 # 720-4 Kain knows vigilantes are on to him
 
-Story: secrets.
+Story: secrets. Named code in the ledgers: SEC-WHAT-KAIN-KNOWS.
 
 | Concept | Book 1 count |
 |---|---|

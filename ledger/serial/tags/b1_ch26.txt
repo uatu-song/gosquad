@@ -5,7 +5,7 @@
 7 fourtanks look ruined CCPD uniforms; ogden look scar through the left eyebrow; philips look thick through the neck; philips fact his hands closed on Ruth's throat; edgar look bald, wet knuckles; orlansky look young, eyes too wide; ryutablet use their faces; opscenter use; ruth,philips bond; ahdia know all four by name; ccpd use
 9 kain act speaks
 11 ahdia feel dry
-13 teen1,teen2 act carried off by someone in black; ahdia body hands shaking
+13 blackcarrier act carries the teenagers off; teen1,teen2 act carried off by someone in black; ahdia body hands shaking
 15 kain act mocks her; gown use
 17 ahdia act models the gown; gown use
 19 ahdia body nearly falls; gown use; ahdia act jokes
@@ -97,3 +97,10 @@
 191 ahdia body breath hurts
 193 motto pay Ahdia calls it; ahdia act
 195 motto pay the squad answers; squad act drops off the roofs; bus,bank use; ahdia,squad bond
+# second pass: things on the line that the first pass left out
+57 fourtanks use
+89 philipsgun use
+117 firascar use
+123 firascar use
+141 firascar use
+167 armor1 use; academy use

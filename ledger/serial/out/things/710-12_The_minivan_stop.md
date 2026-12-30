@@ -1,6 +1,6 @@
 # 710-12 The minivan stop
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-MINIVAN-TRAFFIC-STOP.
 
 | Concept | Book 1 count |
 |---|---|

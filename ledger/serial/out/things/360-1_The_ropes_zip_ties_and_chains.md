@@ -1,6 +1,6 @@
 # 360-1 The ropes, zip ties and chains
 
-Props: restraints and fixtures.
+Props: restraints and fixtures. Named code in the ledgers: ITM-RESTRAINTS-ON-KAIN-AND-HIS-MEN.
 
 | Concept | Book 1 count |
 |---|---|

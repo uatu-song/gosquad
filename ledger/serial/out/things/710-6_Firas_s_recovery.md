@@ -1,6 +1,6 @@
 # 710-6 Firas's recovery
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: SEC-FIRAS-CONDITION.
 
 | Concept | Book 1 count |
 |---|---|

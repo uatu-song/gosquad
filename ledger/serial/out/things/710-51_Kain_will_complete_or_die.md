@@ -1,6 +1,6 @@
 # 710-51 Kain will complete or die
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: SEC-HEART-IS-CONSUMING-KAIN.
 
 | Concept | Book 1 count |
 |---|---|

@@ -8,7 +8,7 @@
 11 rocketmystery setup she is outside
 12 warehouse use on fire, fifty feet away; ruth body moves carefully
 13 rocketmystery setup they'd been inside
-14 ruth body no burns, no blood; ruth,armor1 wear not singed; rocketmystery setup
+14 ruth body no burns, no blood; ruth,ruthgear wear not singed; rocketmystery setup
 15 victor feel checks his own face; ben feel frozen; tess body hyperventilating; squad body on their feet like sleepwalkers
 16 kainsmen body unconscious, all outside, all breathing; rocketmystery setup; rocketmystery,nokill theme everyone saved, enemies too
 17 kain,kainsmen body tied up; ropes use roped, zip-tied, chained; rocketmystery setup "The kind that takes time."
@@ -35,3 +35,9 @@
 38 leah,ruth bond firm with her
 39 ruth body numb; ruth act is led away
 40 ahdiadead,warehouse setup "Ahdia's pyre"; ruth,grief theme
+# second pass: things on the line that the first pass left out
+16 kainsmen body unconscious on the dock; docks use
+30 warehouse use
+33 warehouse use
+35 ahdia body bullet wound
+39 warehouse use

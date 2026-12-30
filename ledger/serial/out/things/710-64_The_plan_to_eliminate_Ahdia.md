@@ -1,6 +1,6 @@
 # 710-64 The plan to eliminate Ahdia
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-TRIOMF-PLAN-TO-ELIMINATE-AHDIA.
 
 | Concept | Book 1 count |
 |---|---|

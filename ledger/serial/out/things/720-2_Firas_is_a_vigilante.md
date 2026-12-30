@@ -1,6 +1,6 @@
 # 720-2 Firas is a vigilante
 
-Story: secrets.
+Story: secrets. Named code in the ledgers: THR-FIRAS-SECRET-LIFE-REVEALED-TO-AHDIA, SEC-FIRAS-LEADS.
 
 | Concept | Book 1 count |
 |---|---|

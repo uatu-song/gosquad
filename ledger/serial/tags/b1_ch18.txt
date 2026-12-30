@@ -2,7 +2,7 @@
 say 3 ben
 say 47 ben,tess,victor,leah
 say 65 trapvoice
-1 stagingroof use four stories, cold; ruth,schematics use; ruth fact worked winter shifts; clock when winter, night; ruth,armor1 wear; ben act delivers the tip; docks use
+1 stagingroof use four stories, cold; ruth,schematics use; ruth fact worked winter shifts; clock when winter, night; ruth,ruthgear wear; ben act delivers the tip; docks use
 3 trap setup the tip; district7 use; clock when 2100 hours; bencontact use; kain fact said to be moving product; ben act
 5 ruth act asks for views
 7 bencontact fact usually right; ben know trusts the tip; clock when since the warehouse raid; trap setup
@@ -86,3 +86,19 @@ say 65 trapvoice
 163 philips,tankstrength able closes on her throat; ruth body held at the dock edge
 165 philips feel dismissive
 167 philips act draws back his fist; ruth body about to be hit; docks use
+# second pass: things on the line that the first pass left out
+1 district7 use
+5 district7 use
+7 warehouse use
+15 stagingroof use
+17 tessphone use
+29 leahphone use; codenamesout use
+49 loadingdock1 use
+55 district7,stagingroof use
+87 smoke2 use
+91 smoke2 use
+93 smoke2 use
+119 ruthgear wear
+133 ruthgear wear
+135 hospital use
+153 radio,irgoggles use

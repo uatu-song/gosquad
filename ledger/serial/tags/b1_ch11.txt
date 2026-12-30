@@ -54,3 +54,9 @@ say 48 swatyell
 50 leah,strength able charges two through the ledge; swatpair1,swatpair2 body thrown ten yards; victor,strength able; swatup body ten feet into the air; swatteam act retreat; superkick setup; leah,victor feel dumbfounded
 51 leah feel stunned
 52 victor feel jubilant; superkick setup "I'm a freakin' superhero!"; victor act; swatteam act retreat down the fire escape
+# second pass: things on the line that the first pass left out
+28 smoke1 use
+32 smoke1 use
+39 vestibule use
+46 vestibule use
+23 leaharmor use

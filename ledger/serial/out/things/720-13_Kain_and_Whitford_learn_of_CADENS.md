@@ -1,6 +1,6 @@
 # 720-13 Kain and Whitford learn of CADENS
 
-Story: secrets.
+Story: secrets. Named code in the ledgers: THR-KAIN-AND-WHITFORD-LEARN-OF-CADENS.
 
 | Concept | Book 1 count |
 |---|---|

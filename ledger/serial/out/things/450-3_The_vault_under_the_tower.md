@@ -1,12 +1,12 @@
 # 450-3 The vault under the tower
 
-Places: Kain's sites.
+Places: Kain's sites. Named code in the ledgers: ITM-KAIN-VAULT.
 
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 1 |
 | 210 Looks | 1 |
-| 610 Used | 2 |
+| 610 Used | 5 |
 
 ## 200 Fact
 
@@ -24,5 +24,8 @@ Places: Kain's sites.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 450-3.1.17.610.001 | 17:223 |  |  |
-| 450-3.1.17.610.002 | 17:257 |  |  |
+| 450-3.1.17.610.001 | 17:173 |  |  |
+| 450-3.1.17.610.002 | 17:223 |  |  |
+| 450-3.1.17.610.003 | 17:225 |  |  |
+| 450-3.1.17.610.004 | 17:245 |  |  |
+| 450-3.1.17.610.005 | 17:257 |  |  |

@@ -1,6 +1,6 @@
 # 250-4 The warehouse guard's hand radio
 
-Tech: surveillance and communications.
+Tech: surveillance and communications. Named code in the ledgers: ITM-GUARD-HAND-RADIO.
 
 | Concept | Book 1 count |
 |---|---|

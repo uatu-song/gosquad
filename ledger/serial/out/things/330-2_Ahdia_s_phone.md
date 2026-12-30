@@ -1,6 +1,6 @@
 # 330-2 Ahdia's phone
 
-Props: phones, drives, documents.
+Props: phones, drives, documents. Named code in the ledgers: ITM-AHDIA-PHONE.
 
 | Concept | Book 1 count |
 |---|---|

@@ -90,3 +90,14 @@ say 115 -
 167 ben feel disbelief
 169 ruth,ahdia bond names her; ahdiaalive pay
 171 ahdiaalive pay the team sees her; ahdia body arms shaking, nosebleed; ahdia,bodycost theme pays standing; squad feel stunned; ruth body ruined throat; ahdia,worthy use; gown,seed use; ahdiadead pay
+# second pass: things on the line that the first pass left out
+15 bridge use
+43 quietmachines use
+65 livefeeds use
+71 livefeeds use
+75 unpowered use
+91 timepower use
+99 livefeeds use
+109 warehouse use; bridge use
+131 autoinj use
+165 mainstreet use

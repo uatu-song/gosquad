@@ -1,6 +1,6 @@
 # 240-1 The Army truck
 
-Tech: vehicles.
+Tech: vehicles. Named code in the ledgers: ITM-U-S-ARMY-TRUCK.
 
 | Concept | Book 1 count |
 |---|---|

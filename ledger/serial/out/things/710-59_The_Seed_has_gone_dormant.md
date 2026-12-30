@@ -1,6 +1,6 @@
 # 710-59 The Seed has gone dormant
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-IS-THE-SEED-DORMANT, SEC-AHDIA-S-SEED-IS-DORMANT.
 
 | Concept | Book 1 count |
 |---|---|

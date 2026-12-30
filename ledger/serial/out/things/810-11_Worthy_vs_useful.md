@@ -1,6 +1,6 @@
 # 810-11 Worthy vs useful
 
-Themes. Older codex code: THM-WORTHY-VS-USEFUL.
+Themes. Named code in the ledgers: THM-WORTHY-VS-USEFUL.
 
 | Concept | Book 1 count |
 |---|---|

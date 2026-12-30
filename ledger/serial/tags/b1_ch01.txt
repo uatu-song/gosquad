@@ -81,3 +81,13 @@ say 55 mugwoman
 55 mugwoman feel confused
 60 ruth,radio use
 62 ruth,radio use
+# second pass: things on the line that the first pass left out
+28 radio use
+29 radio use
+31 radio use; kaincampaign use
+41 radio use
+64 radio use
+71 radio use
+14 squadmasks use; firas,parkour fact calls no "power" his
+13 secretid use
+57 squad,ordinary theme

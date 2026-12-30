@@ -1,6 +1,6 @@
 # 710-40 FAERIS learns to enhance without Ahdia
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-FAERIS-DRONES-LEARNING-AHDIA-POWER, SEC-FAERIS-DRONES-ARE-LEARNING-TO-REPLICATE.
 
 | Concept | Book 1 count |
 |---|---|

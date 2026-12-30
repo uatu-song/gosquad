@@ -1,6 +1,6 @@
 # 810-16 Power without oversight
 
-Themes. Older codex code: THM-POWER-WITHOUT-OVERSIGHT.
+Themes. Named code in the ledgers: THM-POWER-WITHOUT-OVERSIGHT.
 
 | Concept | Book 1 count |
 |---|---|

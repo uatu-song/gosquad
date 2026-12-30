@@ -1,6 +1,6 @@
 # 410-3 Little Poland
 
-Places: city and public. Older codex code: LOC-LITTLE-POLAND.
+Places: city and public. Named code in the ledgers: LOC-LITTLE-POLAND.
 
 | Concept | Book 1 count |
 |---|---|

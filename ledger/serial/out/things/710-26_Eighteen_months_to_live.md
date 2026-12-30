@@ -1,6 +1,6 @@
 # 710-26 Eighteen months to live
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-AHDIA-DECLINE-AND-TREATMENT, SEC-AHDIA-DYING.
 
 | Concept | Book 1 count |
 |---|---|

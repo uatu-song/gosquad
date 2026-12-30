@@ -1,6 +1,6 @@
 # 210-2 FAERIS
 
-Tech: FAERIS and its parts. Older codex code: FAERIS.
+Tech: FAERIS and its parts. Named code in the ledgers: FAERIS, SEC-FAERIS.
 
 | Concept | Book 1 count |
 |---|---|

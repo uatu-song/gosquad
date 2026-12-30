@@ -1,6 +1,6 @@
 # 100-12 Ahdia Bacchus
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-AHDIA.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-AHDIA.
 
 | Concept | Book 1 count |
 |---|---|
@@ -9,12 +9,12 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 200 Fact | 57 |
 | 210 Looks | 22 |
 | 220 Wears | 23 |
-| 230 Body | 176 |
+| 230 Body | 177 |
 | 240 Mind | 236 |
 | 300 Uses ability | 71 |
 | 310 Ability limit | 7 |
 | 400 Speaks | 344 |
-| 500 Relationship | 196 |
+| 500 Relationship | 197 |
 | 600 Acts | 259 |
 | 610 Used | 45 |
 | 620 Knows | 54 |
@@ -205,162 +205,163 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.07.230.018 | 7:30 | passes out |  |
 | 100-12.1.07.230.019 | 7:37 | ears ringing |  |
 | 100-12.1.07.230.020 | 7:38 | wakes |  |
-| 100-12.1.13.230.021 | 13:3 | vomits twice, on hands and knees |  |
-| 100-12.1.13.230.022 | 13:5 | weak |  |
-| 100-12.1.13.230.023 | 13:33 | stomach rolls |  |
-| 100-12.1.13.230.024 | 13:37 | legs weak |  |
-| 100-12.1.13.230.025 | 13:87 | unscarred now |  |
-| 100-12.1.13.230.026 | 13:91 | 60 over 40, survival 3.7% |  |
-| 100-12.1.13.230.027 | 13:105 | heart rate zero, respiration zero, temperature dropping, walking |  |
-| 100-12.1.13.230.028 | 13:107 | clinically dead |  |
-| 100-12.1.13.230.029 | 13:109 | convulses |  |
-| 100-12.1.13.230.030 | 13:113 | unconscious 2.3 seconds |  |
-| 100-12.1.13.230.031 | 13:121 | bullet wound healed |  |
-| 100-12.1.14a.230.032 | 14a:29 |  |  |
-| 100-12.1.14a.230.033 | 14a:35 | vomits again |  |
-| 100-12.1.14a.230.034 | 14a:39 | shaking |  |
-| 100-12.1.14a.230.035 | 14a:51 | legs give, drains it |  |
-| 100-12.1.14a.230.036 | 14a:89 | near heart attack, heart like a hummingbird |  |
-| 100-12.1.14a.230.037 | 14a:93 | pulse calm |  |
-| 100-12.1.14a.230.038 | 14a:95 | dizzy |  |
-| 100-12.1.14a.230.039 | 14a:97 | legs suffocating |  |
-| 100-12.1.14b.230.040 | 14b:1 | rested |  |
-| 100-12.1.14b.230.041 | 14b:35 | scraped hollow, the cold spot aches |  |
-| 100-12.1.14b.230.042 | 14b:51 | cold turning to pain |  |
-| 100-12.1.14b.230.043 | 14b:81 | lungs burning |  |
-| 100-12.1.14b.230.044 | 14b:89 | sweating |  |
-| 100-12.1.14b.230.045 | 14b:91 | sweating |  |
-| 100-12.1.14b.230.046 | 14b:123 | 23% of reserves gone |  |
-| 100-12.1.14b.230.047 | 14b:125 | blood leaves her face |  |
-| 100-12.1.14b.230.048 | 14b:137 | cries in an alley |  |
-| 100-12.1.14b.230.049 | 14b:139 | ten minutes to stand, limped home, eight ibuprofen |  |
-| 100-12.1.14b.230.050 | 14b:143 | stumbles, goes pale |  |
-| 100-12.1.14b.230.051 | 14b:147 | burning through her |  |
-| 100-12.1.14b.230.052 | 14b:151 | emptying out |  |
-| 100-12.1.14b.230.053 | 14b:159 | permanent cellular depletion |  |
-| 100-12.1.14b.230.054 | 14b:175 | hands shaking |  |
-| 100-12.1.14b.230.055 | 14b:201 | half her life force replaced, a quarter of the rest spent |  |
-| 100-12.1.15.230.056 | 15:111 | elevated heart rate, cellular degradation markers |  |
-| 100-12.1.15.230.057 | 15:115 | bright threads through her ribs and arms |  |
-| 100-12.1.15.230.058 | 15:117 |  |  |
-| 100-12.1.15.230.059 | 15:147 | adapting, no rejection |  |
-| 100-12.1.15.230.060 | 15:171 | ears ring |  |
-| 100-12.1.15.230.061 | 15:285 | legs shaking |  |
-| 100-12.1.15.230.062 | 15:327 | exhausted |  |
-| 100-12.1.15.230.063 | 15:341 | asleep |  |
-| 100-12.1.16.230.064 | 16:43 | a pull in her chest, grips the armrest |  |
-| 100-12.1.16.230.065 | 16:55 | a vein at her temple |  |
-| 100-12.1.16.230.066 | 16:69 | sweat everywhere |  |
-| 100-12.1.16.230.067 | 16:85 | nosebleed |  |
-| 100-12.1.16.230.068 | 16:91 | hemoglobin dropping, microbleeds |  |
-| 100-12.1.16.230.069 | 16:97 |  |  |
-| 100-12.1.16.230.070 | 16:143 | nosebleed won't close, hands shake |  |
-| 100-12.1.16.230.071 | 16:147 | deteriorating |  |
-| 100-12.1.16.230.072 | 16:163 | still bleeding |  |
-| 100-12.1.19.230.073 | 19:13 | weight on the right leg, left arm swinging dead |  |
-| 100-12.1.19.230.074 | 19:21 | nosebleed, tremor in the hand |  |
-| 100-12.1.19.230.075 | 19:29 | head down, hand on a container |  |
-| 100-12.1.19.230.076 | 19:31 | can't hold it steady |  |
-| 100-12.1.19.230.077 | 19:51 | collapses |  |
-| 100-12.1.19.230.078 | 19:53 | thready pulse, burning skin, blown pupils, shallow breath |  |
-| 100-12.1.19.230.079 | 19:67 | nosebleed |  |
-| 100-12.1.19.230.080 | 19:79 | burning up |  |
-| 100-12.1.19.230.081 | 19:85 | low blood pressure |  |
-| 100-12.1.19.230.082 | 19:89 | stops breathing |  |
-| 100-12.1.19.230.083 | 19:95 | systemic collapse |  |
-| 100-12.1.19.230.084 | 19:103 | no pulse found |  |
-| 100-12.1.19.230.085 | 19:123 | dying |  |
-| 100-12.1.19.230.086 | 19:133 | degradation accelerating |  |
-| 100-12.1.19.230.087 | 19:135 | temporal phase variance 47 percent |  |
-| 100-12.1.19.230.088 | 19:137 | telomere integrity 18 percent, critical |  |
-| 100-12.1.19.230.089 | 19:139 | 18 months, give or take 6 | Eighteen months to live |
-| 100-12.1.19.230.090 | 19:143 | tonight cost another 4 percent |  |
-| 100-12.1.19.230.091 | 19:147 |  |  |
-| 100-12.1.20.230.092 | 20:27 | threads through her, thin at the fingertips |  |
-| 100-12.1.20.230.093 | 20:33 | apoptosis, telomeres, mitochondria failing |  |
-| 100-12.1.20.230.094 | 20:183 | an IV in the back of her hand |  |
-| 100-12.1.20.230.095 | 20:187 | metal taste |  |
-| 100-12.1.20.230.096 | 20:193 | voice thin |  |
-| 100-12.1.20.230.097 | 20:199 | "Like I died and came back wrong." |  |
-| 100-12.1.20.230.098 | 20:201 | nearly died on the docks, in transit and twice in medical |  |
-| 100-12.1.20.230.099 | 20:281 | cold, then warm, the Seed's cold "just less wrong" |  |
-| 100-12.1.20.230.100 | 20:283 | breathes deeper than in weeks |  |
-| 100-12.1.20.230.101 | 20:295 | outcome unknown |  |
-| 100-12.1.23.230.102 | 23:29 | in treatment, nearly died |  |
-| 100-12.1.23.230.103 | 23:147 |  |  |
-| 100-12.1.23.230.104 | 23:167 | surfaced and went under again |  |
-| 100-12.1.24.230.105 | 24:9 | heart and light together |  |
-| 100-12.1.24.230.106 | 24:35 | spread across every moment |  |
-| 100-12.1.24.230.107 | 24:43 | gasping, IV torn out |  |
-| 100-12.1.24.230.108 | 24:49 | out for twenty-six hours |  |
-| 100-12.1.24.230.109 | 24:53 |  |  |
-| 100-12.1.24.230.110 | 24:83 | bare feet, swaying |  |
-| 100-12.1.24.230.111 | 24:103 | severe cellular damage |  |
-| 100-12.1.24.230.112 | 24:111 | cold through her |  |
-| 100-12.1.24.230.113 | 24:117 | cells take the payment |  |
-| 100-12.1.24.230.114 | 24:141 | hands shaking |  |
-| 100-12.1.24.230.115 | 24:145 | thirty percent regeneration |  |
-| 100-12.1.24.230.116 | 24:151 | legs barely hold |  |
-| 100-12.1.24.230.117 | 24:161 | bare feet on broken glass |  |
-| 100-12.1.24.230.118 | 24:171 | arms shaking, nosebleed |  |
-| 100-12.1.25.230.119 | 25:19 | bare feet on glass, sweat, nosebleed, shaking |  |
-| 100-12.1.25.230.120 | 25:25 | bleeding |  |
-| 100-12.1.25.230.121 | 25:37 | rocks on her heels |  |
-| 100-12.1.25.230.122 | 25:53 | shaking hands |  |
-| 100-12.1.25.230.123 | 25:61 | blood at her lip |  |
-| 100-12.1.25.230.124 | 25:67 | swaying |  |
-| 100-12.1.25.230.125 | 25:71 | blood on her chin |  |
-| 100-12.1.25.230.126 | 25:87 | knees going, red teeth, light skips |  |
-| 100-12.1.25.230.127 | 25:89 |  |  |
-| 100-12.1.25.230.128 | 25:95 | the nod nearly drops her |  |
-| 100-12.1.26.230.129 | 26:1 | barefoot, bleeding down her arm |  |
-| 100-12.1.26.230.130 | 26:13 | hands shaking |  |
-| 100-12.1.26.230.131 | 26:19 | nearly falls |  |
-| 100-12.1.26.230.132 | 26:21 | losing blood |  |
-| 100-12.1.26.230.133 | 26:27 | barely standing |  |
-| 100-12.1.26.230.134 | 26:35 | exhausted |  |
-| 100-12.1.26.230.135 | 26:43 | warm pain |  |
-| 100-12.1.26.230.136 | 26:51 | cold feet, concussed |  |
-| 100-12.1.26.230.137 | 26:61 |  |  |
-| 100-12.1.26.230.138 | 26:69 | nose running, cold in the elbows |  |
-| 100-12.1.26.230.139 | 26:75 | heavy, shaking |  |
-| 100-12.1.26.230.140 | 26:91 | gives out |  |
-| 100-12.1.26.230.141 | 26:93 | gray vision, on her knees, no air |  |
-| 100-12.1.26.230.142 | 26:95 | rib breaks |  |
-| 100-12.1.26.230.143 | 26:111 | ribs |  |
-| 100-12.1.26.230.144 | 26:115 | rib, cut-free fall |  |
-| 100-12.1.26.230.145 | 26:123 | bleeding heavily |  |
-| 100-12.1.26.230.146 | 26:131 | ribs, arm, bare feet |  |
-| 100-12.1.26.230.147 | 26:167 | left side |  |
-| 100-12.1.26.230.148 | 26:171 | plate over the broken rib, bare feet |  |
-| 100-12.1.26.230.149 | 26:183 | small breaths |  |
-| 100-12.1.26.230.150 | 26:185 | left side |  |
-| 100-12.1.26.230.151 | 26:191 | breath hurts |  |
-| 100-12.1.27.230.152 | 27:7 | bare feet, blood in the collar |  |
-| 100-12.1.27.230.153 | 27:9 | swaying, hands shaking |  |
-| 100-12.1.27.230.154 | 27:19 | spent |  |
-| 100-12.1.27.230.155 | 27:55 | bare feet on glass, swaying |  |
-| 100-12.1.28.230.156 | 28:1 | legs give out, gray vision |  |
-| 100-12.1.28.230.157 | 28:17 | spent |  |
-| 100-12.1.28.230.158 | 28:81 | thrown on her side |  |
-| 100-12.1.28.230.159 | 28:109 | sits down, breath too fast |  |
-| 100-12.1.28.230.160 | 28:161 | dragged |  |
-| 100-12.1.29.230.161 | 29:7 | weight sliding forward |  |
-| 100-12.1.29.230.162 | 29:49 | bare feet on glass |  |
-| 100-12.1.29.230.163 | 29:71 | skin opens |  |
-| 100-12.1.29.230.164 | 29:73 | screaming |  |
-| 100-12.1.29.230.165 | 29:105 | can't turn her hand |  |
-| 100-12.1.29.230.166 | 29:107 | fingers in many places at once |  |
-| 100-12.1.29.230.167 | 29:115 | light in the shape of her, older selves overlapping |  |
-| 100-12.1.29.230.168 | 29:117 | no mouth, no lungs |  |
-| 100-12.1.29.230.169 | 29:133 | torn open and remade |  |
-| 100-12.1.29.230.170 | 29:135 | flesh again |  |
-| 100-12.1.29.230.171 | 29:137 | lungs, knees |  |
-| 100-12.1.29.230.172 | 29:141 | sharp pain in the abdomen |  |
-| 100-12.1.29.230.173 | 29:193 | alive |  |
-| 100-12.1.30.230.174 | 30:7 | standing |  |
-| 100-12.1.30.230.175 | 30:225 | one-third recovery |  |
-| 100-12.1.30.230.176 | 30:227 | critically compromised |  |
+| 100-12.1.08.230.021 | 8:35 | bullet wound |  |
+| 100-12.1.13.230.022 | 13:3 | vomits twice, on hands and knees |  |
+| 100-12.1.13.230.023 | 13:5 | weak |  |
+| 100-12.1.13.230.024 | 13:33 | stomach rolls |  |
+| 100-12.1.13.230.025 | 13:37 | legs weak |  |
+| 100-12.1.13.230.026 | 13:87 | unscarred now |  |
+| 100-12.1.13.230.027 | 13:91 | 60 over 40, survival 3.7% |  |
+| 100-12.1.13.230.028 | 13:105 | heart rate zero, respiration zero, temperature dropping, walking |  |
+| 100-12.1.13.230.029 | 13:107 | clinically dead |  |
+| 100-12.1.13.230.030 | 13:109 | convulses |  |
+| 100-12.1.13.230.031 | 13:113 | unconscious 2.3 seconds |  |
+| 100-12.1.13.230.032 | 13:121 | bullet wound healed |  |
+| 100-12.1.14a.230.033 | 14a:29 |  |  |
+| 100-12.1.14a.230.034 | 14a:35 | vomits again |  |
+| 100-12.1.14a.230.035 | 14a:39 | shaking |  |
+| 100-12.1.14a.230.036 | 14a:51 | legs give, drains it |  |
+| 100-12.1.14a.230.037 | 14a:89 | near heart attack, heart like a hummingbird |  |
+| 100-12.1.14a.230.038 | 14a:93 | pulse calm |  |
+| 100-12.1.14a.230.039 | 14a:95 | dizzy |  |
+| 100-12.1.14a.230.040 | 14a:97 | legs suffocating |  |
+| 100-12.1.14b.230.041 | 14b:1 | rested |  |
+| 100-12.1.14b.230.042 | 14b:35 | scraped hollow, the cold spot aches |  |
+| 100-12.1.14b.230.043 | 14b:51 | cold turning to pain |  |
+| 100-12.1.14b.230.044 | 14b:81 | lungs burning |  |
+| 100-12.1.14b.230.045 | 14b:89 | sweating |  |
+| 100-12.1.14b.230.046 | 14b:91 | sweating |  |
+| 100-12.1.14b.230.047 | 14b:123 | 23% of reserves gone |  |
+| 100-12.1.14b.230.048 | 14b:125 | blood leaves her face |  |
+| 100-12.1.14b.230.049 | 14b:137 | cries in an alley |  |
+| 100-12.1.14b.230.050 | 14b:139 | ten minutes to stand, limped home, eight ibuprofen |  |
+| 100-12.1.14b.230.051 | 14b:143 | stumbles, goes pale |  |
+| 100-12.1.14b.230.052 | 14b:147 | burning through her |  |
+| 100-12.1.14b.230.053 | 14b:151 | emptying out |  |
+| 100-12.1.14b.230.054 | 14b:159 | permanent cellular depletion |  |
+| 100-12.1.14b.230.055 | 14b:175 | hands shaking |  |
+| 100-12.1.14b.230.056 | 14b:201 | half her life force replaced, a quarter of the rest spent |  |
+| 100-12.1.15.230.057 | 15:111 | elevated heart rate, cellular degradation markers |  |
+| 100-12.1.15.230.058 | 15:115 | bright threads through her ribs and arms |  |
+| 100-12.1.15.230.059 | 15:117 |  |  |
+| 100-12.1.15.230.060 | 15:147 | adapting, no rejection |  |
+| 100-12.1.15.230.061 | 15:171 | ears ring |  |
+| 100-12.1.15.230.062 | 15:285 | legs shaking |  |
+| 100-12.1.15.230.063 | 15:327 | exhausted |  |
+| 100-12.1.15.230.064 | 15:341 | asleep |  |
+| 100-12.1.16.230.065 | 16:43 | a pull in her chest, grips the armrest |  |
+| 100-12.1.16.230.066 | 16:55 | a vein at her temple |  |
+| 100-12.1.16.230.067 | 16:69 | sweat everywhere |  |
+| 100-12.1.16.230.068 | 16:85 | nosebleed |  |
+| 100-12.1.16.230.069 | 16:91 | hemoglobin dropping, microbleeds |  |
+| 100-12.1.16.230.070 | 16:97 |  |  |
+| 100-12.1.16.230.071 | 16:143 | nosebleed won't close, hands shake |  |
+| 100-12.1.16.230.072 | 16:147 | deteriorating |  |
+| 100-12.1.16.230.073 | 16:163 | still bleeding |  |
+| 100-12.1.19.230.074 | 19:13 | weight on the right leg, left arm swinging dead |  |
+| 100-12.1.19.230.075 | 19:21 | nosebleed, tremor in the hand |  |
+| 100-12.1.19.230.076 | 19:29 | head down, hand on a container |  |
+| 100-12.1.19.230.077 | 19:31 | can't hold it steady |  |
+| 100-12.1.19.230.078 | 19:51 | collapses |  |
+| 100-12.1.19.230.079 | 19:53 | thready pulse, burning skin, blown pupils, shallow breath |  |
+| 100-12.1.19.230.080 | 19:67 | nosebleed |  |
+| 100-12.1.19.230.081 | 19:79 | burning up |  |
+| 100-12.1.19.230.082 | 19:85 | low blood pressure |  |
+| 100-12.1.19.230.083 | 19:89 | stops breathing |  |
+| 100-12.1.19.230.084 | 19:95 | systemic collapse |  |
+| 100-12.1.19.230.085 | 19:103 | no pulse found |  |
+| 100-12.1.19.230.086 | 19:123 | dying |  |
+| 100-12.1.19.230.087 | 19:133 | degradation accelerating |  |
+| 100-12.1.19.230.088 | 19:135 | temporal phase variance 47 percent |  |
+| 100-12.1.19.230.089 | 19:137 | telomere integrity 18 percent, critical |  |
+| 100-12.1.19.230.090 | 19:139 | 18 months, give or take 6 | Eighteen months to live |
+| 100-12.1.19.230.091 | 19:143 | tonight cost another 4 percent |  |
+| 100-12.1.19.230.092 | 19:147 |  |  |
+| 100-12.1.20.230.093 | 20:27 | threads through her, thin at the fingertips |  |
+| 100-12.1.20.230.094 | 20:33 | apoptosis, telomeres, mitochondria failing |  |
+| 100-12.1.20.230.095 | 20:183 | an IV in the back of her hand |  |
+| 100-12.1.20.230.096 | 20:187 | metal taste |  |
+| 100-12.1.20.230.097 | 20:193 | voice thin |  |
+| 100-12.1.20.230.098 | 20:199 | "Like I died and came back wrong." |  |
+| 100-12.1.20.230.099 | 20:201 | nearly died on the docks, in transit and twice in medical |  |
+| 100-12.1.20.230.100 | 20:281 | cold, then warm, the Seed's cold "just less wrong" |  |
+| 100-12.1.20.230.101 | 20:283 | breathes deeper than in weeks |  |
+| 100-12.1.20.230.102 | 20:295 | outcome unknown |  |
+| 100-12.1.23.230.103 | 23:29 | in treatment, nearly died |  |
+| 100-12.1.23.230.104 | 23:147 |  |  |
+| 100-12.1.23.230.105 | 23:167 | surfaced and went under again |  |
+| 100-12.1.24.230.106 | 24:9 | heart and light together |  |
+| 100-12.1.24.230.107 | 24:35 | spread across every moment |  |
+| 100-12.1.24.230.108 | 24:43 | gasping, IV torn out |  |
+| 100-12.1.24.230.109 | 24:49 | out for twenty-six hours |  |
+| 100-12.1.24.230.110 | 24:53 |  |  |
+| 100-12.1.24.230.111 | 24:83 | bare feet, swaying |  |
+| 100-12.1.24.230.112 | 24:103 | severe cellular damage |  |
+| 100-12.1.24.230.113 | 24:111 | cold through her |  |
+| 100-12.1.24.230.114 | 24:117 | cells take the payment |  |
+| 100-12.1.24.230.115 | 24:141 | hands shaking |  |
+| 100-12.1.24.230.116 | 24:145 | thirty percent regeneration |  |
+| 100-12.1.24.230.117 | 24:151 | legs barely hold |  |
+| 100-12.1.24.230.118 | 24:161 | bare feet on broken glass |  |
+| 100-12.1.24.230.119 | 24:171 | arms shaking, nosebleed |  |
+| 100-12.1.25.230.120 | 25:19 | bare feet on glass, sweat, nosebleed, shaking |  |
+| 100-12.1.25.230.121 | 25:25 | bleeding |  |
+| 100-12.1.25.230.122 | 25:37 | rocks on her heels |  |
+| 100-12.1.25.230.123 | 25:53 | shaking hands |  |
+| 100-12.1.25.230.124 | 25:61 | blood at her lip |  |
+| 100-12.1.25.230.125 | 25:67 | swaying |  |
+| 100-12.1.25.230.126 | 25:71 | blood on her chin |  |
+| 100-12.1.25.230.127 | 25:87 | knees going, red teeth, light skips |  |
+| 100-12.1.25.230.128 | 25:89 |  |  |
+| 100-12.1.25.230.129 | 25:95 | the nod nearly drops her |  |
+| 100-12.1.26.230.130 | 26:1 | barefoot, bleeding down her arm |  |
+| 100-12.1.26.230.131 | 26:13 | hands shaking |  |
+| 100-12.1.26.230.132 | 26:19 | nearly falls |  |
+| 100-12.1.26.230.133 | 26:21 | losing blood |  |
+| 100-12.1.26.230.134 | 26:27 | barely standing |  |
+| 100-12.1.26.230.135 | 26:35 | exhausted |  |
+| 100-12.1.26.230.136 | 26:43 | warm pain |  |
+| 100-12.1.26.230.137 | 26:51 | cold feet, concussed |  |
+| 100-12.1.26.230.138 | 26:61 |  |  |
+| 100-12.1.26.230.139 | 26:69 | nose running, cold in the elbows |  |
+| 100-12.1.26.230.140 | 26:75 | heavy, shaking |  |
+| 100-12.1.26.230.141 | 26:91 | gives out |  |
+| 100-12.1.26.230.142 | 26:93 | gray vision, on her knees, no air |  |
+| 100-12.1.26.230.143 | 26:95 | rib breaks |  |
+| 100-12.1.26.230.144 | 26:111 | ribs |  |
+| 100-12.1.26.230.145 | 26:115 | rib, cut-free fall |  |
+| 100-12.1.26.230.146 | 26:123 | bleeding heavily |  |
+| 100-12.1.26.230.147 | 26:131 | ribs, arm, bare feet |  |
+| 100-12.1.26.230.148 | 26:167 | left side |  |
+| 100-12.1.26.230.149 | 26:171 | plate over the broken rib, bare feet |  |
+| 100-12.1.26.230.150 | 26:183 | small breaths |  |
+| 100-12.1.26.230.151 | 26:185 | left side |  |
+| 100-12.1.26.230.152 | 26:191 | breath hurts |  |
+| 100-12.1.27.230.153 | 27:7 | bare feet, blood in the collar |  |
+| 100-12.1.27.230.154 | 27:9 | swaying, hands shaking |  |
+| 100-12.1.27.230.155 | 27:19 | spent |  |
+| 100-12.1.27.230.156 | 27:55 | bare feet on glass, swaying |  |
+| 100-12.1.28.230.157 | 28:1 | legs give out, gray vision |  |
+| 100-12.1.28.230.158 | 28:17 | spent |  |
+| 100-12.1.28.230.159 | 28:81 | thrown on her side |  |
+| 100-12.1.28.230.160 | 28:109 | sits down, breath too fast |  |
+| 100-12.1.28.230.161 | 28:161 | dragged |  |
+| 100-12.1.29.230.162 | 29:7 | weight sliding forward |  |
+| 100-12.1.29.230.163 | 29:49 | bare feet on glass |  |
+| 100-12.1.29.230.164 | 29:71 | skin opens |  |
+| 100-12.1.29.230.165 | 29:73 | screaming |  |
+| 100-12.1.29.230.166 | 29:105 | can't turn her hand |  |
+| 100-12.1.29.230.167 | 29:107 | fingers in many places at once |  |
+| 100-12.1.29.230.168 | 29:115 | light in the shape of her, older selves overlapping |  |
+| 100-12.1.29.230.169 | 29:117 | no mouth, no lungs |  |
+| 100-12.1.29.230.170 | 29:133 | torn open and remade |  |
+| 100-12.1.29.230.171 | 29:135 | flesh again |  |
+| 100-12.1.29.230.172 | 29:137 | lungs, knees |  |
+| 100-12.1.29.230.173 | 29:141 | sharp pain in the abdomen |  |
+| 100-12.1.29.230.174 | 29:193 | alive |  |
+| 100-12.1.30.230.175 | 30:7 | standing |  |
+| 100-12.1.30.230.176 | 30:225 | one-third recovery |  |
+| 100-12.1.30.230.177 | 30:227 | critically compromised |  |
 
 ## 240 Mind
 
@@ -1047,199 +1048,200 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-12.1.02.500.001 | 2:15 | "my queen" | Faraz Bacchus |
 | 100-12.1.02.500.002 | 2:17 | "my king and queen" | Faraz Bacchus, Firas Bacchus |
 | 100-12.1.02.500.003 | 2:22 |  | Faraz Bacchus, Firas Bacchus |
-| 100-12.1.02.500.004 | 2:32 |  | Firas Bacchus |
-| 100-12.1.02.500.005 | 2:33 | doesn't notice her help | Firas Bacchus |
-| 100-12.1.02.500.006 | 2:39 | tucks her hair back | Naima Bacchus |
-| 100-12.1.02.500.007 | 2:40 | didn't want him to feel bad | Firas Bacchus |
-| 100-12.1.02.500.008 | 2:41 | pulls her close | Naima Bacchus |
-| 100-12.1.02.500.009 | 2:43 | kiss | Naima Bacchus |
-| 100-12.1.02.500.010 | 2:45 |  | Naima Bacchus |
-| 100-12.1.02.500.011 | 2:46 | leans into the embrace | Naima Bacchus |
-| 100-12.1.02.500.012 | 2:61 | proud of her | Faraz Bacchus |
-| 100-12.1.02.500.013 | 2:75 | carries her | Faraz Bacchus |
-| 100-12.1.02.500.014 | 2:77 | tucks her in | Faraz Bacchus |
-| 100-12.1.02.500.015 | 2:79 | "you are already trapped in one event horizon" | Faraz Bacchus |
-| 100-12.1.02.500.016 | 2:89 | pranks her | Firas Bacchus |
-| 100-12.1.03.500.017 | 3:9 | envies and respects him | Firas Bacchus |
-| 100-12.1.03.500.018 | 3:11 | hug | Ruth Carter |
-| 100-12.1.03.500.019 | 3:12 | half meets her warmth | Ruth Carter |
-| 100-12.1.03.500.020 | 3:13 | has known her as long as she has dated Firas | Ruth Carter |
-| 100-12.1.03.500.021 | 3:21 | reassures her | Ruth Carter |
-| 100-12.1.03.500.022 | 3:31 | "Long time." | Firas Bacchus |
-| 100-12.1.03.500.023 | 3:36 | "baby bro" | Firas Bacchus |
-| 100-12.1.03.500.024 | 3:43 |  | Firas Bacchus |
-| 100-12.1.03.500.025 | 3:44 | dodged his invites | Firas Bacchus |
-| 100-12.1.03.500.026 | 3:82 | gives him blood | Firas Bacchus |
-| 100-12.1.04.500.027 | 4:5 | watches him breathe | Firas Bacchus |
-| 100-12.1.04.500.028 | 4:8 |  | Firas Bacchus |
-| 100-12.1.04.500.029 | 4:17 | thanks her for the blood | Firas Bacchus |
-| 100-12.1.04.500.030 | 4:19 | she "were always the emergency plan" | Firas Bacchus |
-| 100-12.1.04.500.031 | 4:28 | knows that look | Firas Bacchus |
-| 100-12.1.04.500.032 | 4:30 | asks him to listen | Firas Bacchus |
-| 100-12.1.04.500.033 | 4:37 | hears "I did my best with what I had" | Ruth Carter |
-| 100-12.1.04.500.034 | 4:43 |  | Firas Bacchus |
-| 100-12.1.05.500.035 | 5:11 |  | Firas Bacchus |
-| 100-12.1.05.500.036 | 5:12 | had looked forward to seeing her | Firas Bacchus |
-| 100-12.1.05.500.037 | 5:30 | contempt | Harding Kain |
-| 100-12.1.05.500.038 | 5:47 | watches him struggle | Firas Bacchus |
-| 100-12.1.05.500.039 | 5:60 | blames the doctor | Ruth Carter |
-| 100-12.1.05.500.040 | 5:62 | rebukes them | Ruth Carter, Firas Bacchus |
-| 100-12.1.05.500.041 | 5:63 | throws her isolation back | Firas Bacchus |
-| 100-12.1.05.500.042 | 5:65 |  | Firas Bacchus |
-| 100-12.1.05.500.043 | 5:67 |  | Firas Bacchus |
-| 100-12.1.05.500.044 | 5:68 | fight | Firas Bacchus |
-| 100-12.1.06.500.045 | 6:8 |  | Firas Bacchus |
-| 100-12.1.06.500.046 | 6:10 | teases her | Ruth Carter |
-| 100-12.1.06.500.047 | 6:29 | proud of her | Ruth Carter |
-| 100-12.1.07.500.048 | 7:31 |  | Naima Bacchus |
-| 100-12.1.07.500.049 | 7:36 |  | Naima Bacchus |
-| 100-12.1.12.500.050 | 12:129 | calls her dead inside | Firas Bacchus |
-| 100-12.1.12.500.051 | 12:141 | sticks out her tongue | Firas Bacchus |
-| 100-12.1.13.500.052 | 13:29 | asks for him | Firas Bacchus |
-| 100-12.1.13.500.053 | 13:33 | his words circle | Firas Bacchus |
-| 100-12.1.13.500.054 | 13:39 | hands her coffee | Colonel Bentley Mack |
-| 100-12.1.13.500.055 | 13:189 |  | The Go Squad |
-| 100-12.1.13.500.056 | 13:205 |  | CADENS |
-| 100-12.1.13.500.057 | 13:225 | kind | Colonel Bentley Mack |
-| 100-12.1.13.500.058 | 13:239 | credits her | Director Harriet Bourn |
-| 100-12.1.14a.500.059 | 14a:15 |  | Director Harriet Bourn |
-| 100-12.1.14a.500.060 | 14a:51 | gives her water | Colonel Bentley Mack |
-| 100-12.1.14a.500.061 | 14a:109 |  | Firas Bacchus |
-| 100-12.1.14a.500.062 | 14a:127 |  | Firas Bacchus |
-| 100-12.1.14b.500.063 | 14b:59 |  | Ruth Carter |
-| 100-12.1.14b.500.064 | 14b:61 | "Recognition, not pity." | Tess Whitford |
-| 100-12.1.14b.500.065 | 14b:71 |  | The Go Squad |
-| 100-12.1.14b.500.066 | 14b:131 |  | The Go Squad |
-| 100-12.1.14b.500.067 | 14b:133 | credits her | Colonel Bentley Mack |
-| 100-12.1.14b.500.068 | 14b:143 | tongue out | Firas Bacchus |
-| 100-12.1.14b.500.069 | 14b:163 | looks at him a long moment and leaves | Firas Bacchus |
-| 100-12.1.14b.500.070 | 14b:173 | heard what he thought | Firas Bacchus |
-| 100-12.1.14b.500.071 | 14b:207 |  | CADENS |
-| 100-12.1.14b.500.072 | 14b:211 |  | Director Harriet Bourn |
-| 100-12.1.14b.500.073 | 14b:237 |  | The Go Squad |
-| 100-12.1.15.500.074 | 15:9 |  | The Go Squad |
-| 100-12.1.15.500.075 | 15:21 | "It matters to them. That's enough." | The Go Squad |
-| 100-12.1.15.500.076 | 15:27 |  | Director Harriet Bourn |
-| 100-12.1.15.500.077 | 15:49 |  | Director Harriet Bourn |
-| 100-12.1.15.500.078 | 15:63 | meets her | Dr. Ryu Matsuda |
-| 100-12.1.15.500.079 | 15:65 | puts him at ease | Dr. Ryu Matsuda |
-| 100-12.1.15.500.080 | 15:69 | handler | Dr. Ryu Matsuda |
-| 100-12.1.15.500.081 | 15:73 | shared references | Dr. Ryu Matsuda |
-| 100-12.1.15.500.082 | 15:75 |  | Dr. Ryu Matsuda |
-| 100-12.1.15.500.083 | 15:133 | he watches her | Dr. Ryu Matsuda |
-| 100-12.1.15.500.084 | 15:135 | promises to try | Dr. Ryu Matsuda |
-| 100-12.1.15.500.085 | 15:139 | "Then we make the eighteen months count." | Dr. Ryu Matsuda |
-| 100-12.1.15.500.086 | 15:187 | looks at him | Dr. Ryu Matsuda |
-| 100-12.1.15.500.087 | 15:195 | jokes | Dr. Ryu Matsuda |
-| 100-12.1.15.500.088 | 15:201 |  | Dr. Ryu Matsuda |
-| 100-12.1.15.500.089 | 15:205 | joke | Dr. Ryu Matsuda |
-| 100-12.1.15.500.090 | 15:237 | "I'll always be there. Sort of." | Dr. Ryu Matsuda |
-| 100-12.1.15.500.091 | 15:239 | asks how it feels | Dr. Ryu Matsuda |
-| 100-12.1.15.500.092 | 15:263 | "You look dangerous" | Dr. Ryu Matsuda |
-| 100-12.1.15.500.093 | 15:329 | praises her | Dr. Ryu Matsuda |
-| 100-12.1.15.500.094 | 15:333 |  | Dr. Ryu Matsuda |
-| 100-12.1.16.500.095 | 16:7 | her brain differs too | Dr. Ryu Matsuda |
-| 100-12.1.16.500.096 | 16:77 |  | Tess Whitford |
-| 100-12.1.16.500.097 | 16:89 | had held it back for days | Dr. Ryu Matsuda |
-| 100-12.1.16.500.098 | 16:95 | contradicts her | Dr. Ryu Matsuda |
-| 100-12.1.16.500.099 | 16:103 | spent it on them | The Go Squad |
-| 100-12.1.16.500.100 | 16:119 | promises to tell her when to stop | Dr. Ryu Matsuda |
-| 100-12.1.16.500.101 | 16:133 | knows the look | Firas Bacchus |
-| 100-12.1.16.500.102 | 16:143 | hands her tissues | Dr. Ryu Matsuda |
-| 100-12.1.16.500.103 | 16:149 | only documents | Dr. Ryu Matsuda |
-| 100-12.1.16.500.104 | 16:167 | easier together than before her | The Go Squad |
-| 100-12.1.19.500.105 | 19:39 | trusts her | Ruth Carter |
-| 100-12.1.19.500.106 | 19:53 |  | Ruth Carter |
-| 100-12.1.19.500.107 | 19:57 |  | The Go Squad |
-| 100-12.1.19.500.108 | 19:79 | hand to her forehead | Ruth Carter |
-| 100-12.1.19.500.109 | 19:85 | "already dead inside" | Firas Bacchus |
-| 100-12.1.19.500.110 | 19:115 | "I'm not leaving her side" | Ruth Carter |
-| 100-12.1.20.500.111 | 20:119 | "she's my friend" | Ruth Carter |
-| 100-12.1.20.500.112 | 20:189 |  | Ruth Carter |
-| 100-12.1.20.500.113 | 20:211 | "Because you're my friend." | Ruth Carter |
-| 100-12.1.20.500.114 | 20:213 | "You barely know me." | Ruth Carter |
-| 100-12.1.20.500.115 | 20:215 |  | Ruth Carter |
-| 100-12.1.20.500.116 | 20:233 |  | Ruth Carter |
-| 100-12.1.20.500.117 | 20:247 |  | Ruth Carter |
-| 100-12.1.20.500.118 | 20:261 | will fight for her | Ruth Carter |
-| 100-12.1.20.500.119 | 20:265 |  | Ruth Carter |
-| 100-12.1.20.500.120 | 20:271 |  | Ruth Carter |
-| 100-12.1.20.500.121 | 20:283 | thanks her | Ruth Carter |
-| 100-12.1.20.500.122 | 20:293 |  | Firas Bacchus |
-| 100-12.1.23.500.123 | 23:121 | thinks they're worth dying for | The Go Squad |
-| 100-12.1.23.500.124 | 23:233 |  | Ruth Carter |
-| 100-12.1.24.500.125 | 24:45 |  | Dr. Ryu Matsuda |
-| 100-12.1.24.500.126 | 24:79 | "They're going to die." | The Go Squad |
-| 100-12.1.24.500.127 | 24:169 | names her | Ruth Carter |
-| 100-12.1.25.500.128 | 25:1 | sends it off, "your mama" | FAERIS drone (the unit that tracks Ahdia) |
-| 100-12.1.25.500.129 | 25:21 |  | Ruth Carter |
-| 100-12.1.25.500.130 | 25:33 |  | Tess Whitford |
-| 100-12.1.25.500.131 | 25:53 | defends her | Ruth Carter |
-| 100-12.1.25.500.132 | 25:57 |  | Ruth Carter |
-| 100-12.1.25.500.133 | 25:61 | "It's not her fault" | Ruth Carter |
-| 100-12.1.25.500.134 | 25:73 |  | Firas Bacchus |
-| 100-12.1.25.500.135 | 25:77 | "even without me" | The Go Squad |
-| 100-12.1.26.500.136 | 26:45 | he said she was dead inside | Firas Bacchus |
-| 100-12.1.26.500.137 | 26:119 |  | Firas Bacchus |
-| 100-12.1.26.500.138 | 26:125 |  | Firas Bacchus |
-| 100-12.1.26.500.139 | 26:127 |  | Firas Bacchus |
-| 100-12.1.26.500.140 | 26:129 |  | Firas Bacchus |
-| 100-12.1.26.500.141 | 26:137 | apologizes | Firas Bacchus |
-| 100-12.1.26.500.142 | 26:141 | not okay | Firas Bacchus |
-| 100-12.1.26.500.143 | 26:165 |  | Firas Bacchus |
-| 100-12.1.26.500.144 | 26:183 | his opinion of her | Firas Bacchus |
-| 100-12.1.26.500.145 | 26:195 |  | The Go Squad |
-| 100-12.1.27.500.146 | 27:55 | saved all of them | The Go Squad |
-| 100-12.1.28.500.147 | 28:9 |  | Ruth Carter |
-| 100-12.1.28.500.148 | 28:71 |  | The Go Squad |
-| 100-12.1.28.500.149 | 28:85 | met underground | Colonel Bentley Mack |
-| 100-12.1.28.500.150 | 28:119 |  | Ruth Carter |
-| 100-12.1.28.500.151 | 28:145 |  | Ruth Carter |
-| 100-12.1.29.500.152 | 29:15 | holds her arm | Ruth Carter |
-| 100-12.1.29.500.153 | 29:35 | get them out | The Go Squad |
-| 100-12.1.29.500.154 | 29:37 |  | Ruth Carter |
-| 100-12.1.29.500.155 | 29:45 |  | Ruth Carter |
-| 100-12.1.29.500.156 | 29:47 |  | Ruth Carter |
-| 100-12.1.29.500.157 | 29:79 |  | Firas Bacchus |
-| 100-12.1.29.500.158 | 29:81 | "I'm not losing you again!" | Firas Bacchus |
-| 100-12.1.29.500.159 | 29:83 |  | Firas Bacchus |
-| 100-12.1.29.500.160 | 29:95 |  | Firas Bacchus |
-| 100-12.1.29.500.161 | 29:99 | "We do this together." | Firas Bacchus |
-| 100-12.1.29.500.162 | 29:103 |  | Firas Bacchus |
-| 100-12.1.29.500.163 | 29:119 | a door where he lives and she doesn't | Firas Bacchus |
-| 100-12.1.29.500.164 | 29:125 | recognition both ways | Bellatrix |
-| 100-12.1.29.500.165 | 29:145 |  | Ruth Carter |
-| 100-12.1.29.500.166 | 29:147 | hauling | The Go Squad |
-| 100-12.1.29.500.167 | 29:149 | came without being asked | The Go Squad |
-| 100-12.1.29.500.168 | 29:161 |  | Firas Bacchus |
-| 100-12.1.29.500.169 | 29:163 | "I knew you were in there somewhere." | Firas Bacchus |
-| 100-12.1.29.500.170 | 29:165 |  | Firas Bacchus |
-| 100-12.1.29.500.171 | 29:171 | keeps his eyes on her | Firas Bacchus |
-| 100-12.1.29.500.172 | 29:175 |  | Firas Bacchus |
-| 100-12.1.29.500.173 | 29:187 | never let go | Ruth Carter, The Go Squad |
-| 100-12.1.29.500.174 | 29:189 | lets them hold on | The Go Squad |
-| 100-12.1.29.500.175 | 29:193 | "because he decided she would be" | Firas Bacchus |
-| 100-12.1.29.500.176 | 29:195 |  | Firas Bacchus |
-| 100-12.1.30.500.177 | 30:3 |  | Dr. Ryu Matsuda |
-| 100-12.1.30.500.178 | 30:13 | she drops the Dr. | Dr. Ryu Matsuda |
-| 100-12.1.30.500.179 | 30:17 |  | The Go Squad |
-| 100-12.1.30.500.180 | 30:29 |  | Director Harriet Bourn |
-| 100-12.1.30.500.181 | 30:53 |  | The Go Squad |
-| 100-12.1.30.500.182 | 30:61 | heads Bourn off | The Go Squad |
-| 100-12.1.30.500.183 | 30:63 | "Next time, they die." | The Go Squad |
-| 100-12.1.30.500.184 | 30:107 | a correct handshake | Director Harriet Bourn |
-| 100-12.1.30.500.185 | 30:165 |  | Tess Whitford |
-| 100-12.1.30.500.186 | 30:191 |  | The Go Squad |
-| 100-12.1.30.500.187 | 30:229 |  | Dr. Ryu Matsuda |
-| 100-12.1.30.500.188 | 30:285 | all talk at once | The Go Squad |
-| 100-12.1.30.500.189 | 30:287 | thanks them | The Go Squad |
-| 100-12.1.30.500.190 | 30:293 | "the only family I have" | The Go Squad, Firas Bacchus |
-| 100-12.1.30.500.191 | 30:307 | "This doesn't work without you, boss" | Ruth Carter |
-| 100-12.1.30.500.192 | 30:315 |  | Victor Hernandez |
-| 100-12.1.30.500.193 | 30:341 |  | Ruth Carter |
-| 100-12.1.30.500.194 | 30:355 | thanks her | Ruth Carter |
-| 100-12.1.30.500.195 | 30:357 | "I got your back." | The Go Squad |
-| 100-12.1.30.500.196 | 30:435 | acknowledged her | Bellatrix |
+| 100-12.1.02.500.004 | 2:23 |  | Faraz Bacchus |
+| 100-12.1.02.500.005 | 2:32 |  | Firas Bacchus |
+| 100-12.1.02.500.006 | 2:33 | doesn't notice her help | Firas Bacchus |
+| 100-12.1.02.500.007 | 2:39 | tucks her hair back | Naima Bacchus |
+| 100-12.1.02.500.008 | 2:40 | didn't want him to feel bad | Firas Bacchus |
+| 100-12.1.02.500.009 | 2:41 | pulls her close | Naima Bacchus |
+| 100-12.1.02.500.010 | 2:43 | kiss | Naima Bacchus |
+| 100-12.1.02.500.011 | 2:45 |  | Naima Bacchus |
+| 100-12.1.02.500.012 | 2:46 | leans into the embrace | Naima Bacchus |
+| 100-12.1.02.500.013 | 2:61 | proud of her | Faraz Bacchus |
+| 100-12.1.02.500.014 | 2:75 | carries her | Faraz Bacchus |
+| 100-12.1.02.500.015 | 2:77 | tucks her in | Faraz Bacchus |
+| 100-12.1.02.500.016 | 2:79 | "you are already trapped in one event horizon" | Faraz Bacchus |
+| 100-12.1.02.500.017 | 2:89 | pranks her | Firas Bacchus |
+| 100-12.1.03.500.018 | 3:9 | envies and respects him | Firas Bacchus |
+| 100-12.1.03.500.019 | 3:11 | hug | Ruth Carter |
+| 100-12.1.03.500.020 | 3:12 | half meets her warmth | Ruth Carter |
+| 100-12.1.03.500.021 | 3:13 | has known her as long as she has dated Firas | Ruth Carter |
+| 100-12.1.03.500.022 | 3:21 | reassures her | Ruth Carter |
+| 100-12.1.03.500.023 | 3:31 | "Long time." | Firas Bacchus |
+| 100-12.1.03.500.024 | 3:36 | "baby bro" | Firas Bacchus |
+| 100-12.1.03.500.025 | 3:43 |  | Firas Bacchus |
+| 100-12.1.03.500.026 | 3:44 | dodged his invites | Firas Bacchus |
+| 100-12.1.03.500.027 | 3:82 | gives him blood | Firas Bacchus, Ruth Carter |
+| 100-12.1.04.500.028 | 4:5 | watches him breathe | Firas Bacchus |
+| 100-12.1.04.500.029 | 4:8 |  | Firas Bacchus |
+| 100-12.1.04.500.030 | 4:17 | thanks her for the blood | Firas Bacchus |
+| 100-12.1.04.500.031 | 4:19 | she "were always the emergency plan" | Firas Bacchus |
+| 100-12.1.04.500.032 | 4:28 | knows that look | Firas Bacchus |
+| 100-12.1.04.500.033 | 4:30 | asks him to listen | Firas Bacchus |
+| 100-12.1.04.500.034 | 4:37 | hears "I did my best with what I had" | Ruth Carter |
+| 100-12.1.04.500.035 | 4:43 |  | Firas Bacchus |
+| 100-12.1.05.500.036 | 5:11 |  | Firas Bacchus |
+| 100-12.1.05.500.037 | 5:12 | had looked forward to seeing her | Firas Bacchus |
+| 100-12.1.05.500.038 | 5:30 | contempt | Harding Kain |
+| 100-12.1.05.500.039 | 5:47 | watches him struggle | Firas Bacchus |
+| 100-12.1.05.500.040 | 5:60 | blames the doctor | Ruth Carter |
+| 100-12.1.05.500.041 | 5:62 | rebukes them | Ruth Carter, Firas Bacchus |
+| 100-12.1.05.500.042 | 5:63 | throws her isolation back | Firas Bacchus |
+| 100-12.1.05.500.043 | 5:65 |  | Firas Bacchus |
+| 100-12.1.05.500.044 | 5:67 |  | Firas Bacchus |
+| 100-12.1.05.500.045 | 5:68 | fight | Firas Bacchus |
+| 100-12.1.06.500.046 | 6:8 |  | Firas Bacchus |
+| 100-12.1.06.500.047 | 6:10 | teases her | Ruth Carter |
+| 100-12.1.06.500.048 | 6:29 | proud of her | Ruth Carter |
+| 100-12.1.07.500.049 | 7:31 |  | Naima Bacchus |
+| 100-12.1.07.500.050 | 7:36 |  | Naima Bacchus |
+| 100-12.1.12.500.051 | 12:129 | calls her dead inside | Firas Bacchus |
+| 100-12.1.12.500.052 | 12:141 | sticks out her tongue | Firas Bacchus |
+| 100-12.1.13.500.053 | 13:29 | asks for him | Firas Bacchus |
+| 100-12.1.13.500.054 | 13:33 | his words circle | Firas Bacchus |
+| 100-12.1.13.500.055 | 13:39 | hands her coffee | Colonel Bentley Mack |
+| 100-12.1.13.500.056 | 13:189 |  | The Go Squad |
+| 100-12.1.13.500.057 | 13:205 |  | CADENS |
+| 100-12.1.13.500.058 | 13:225 | kind | Colonel Bentley Mack |
+| 100-12.1.13.500.059 | 13:239 | credits her | Director Harriet Bourn |
+| 100-12.1.14a.500.060 | 14a:15 |  | Director Harriet Bourn |
+| 100-12.1.14a.500.061 | 14a:51 | gives her water | Colonel Bentley Mack |
+| 100-12.1.14a.500.062 | 14a:109 |  | Firas Bacchus |
+| 100-12.1.14a.500.063 | 14a:127 |  | Firas Bacchus |
+| 100-12.1.14b.500.064 | 14b:59 |  | Ruth Carter |
+| 100-12.1.14b.500.065 | 14b:61 | "Recognition, not pity." | Tess Whitford |
+| 100-12.1.14b.500.066 | 14b:71 |  | The Go Squad |
+| 100-12.1.14b.500.067 | 14b:131 |  | The Go Squad |
+| 100-12.1.14b.500.068 | 14b:133 | credits her | Colonel Bentley Mack |
+| 100-12.1.14b.500.069 | 14b:143 | tongue out | Firas Bacchus |
+| 100-12.1.14b.500.070 | 14b:163 | looks at him a long moment and leaves | Firas Bacchus |
+| 100-12.1.14b.500.071 | 14b:173 | heard what he thought | Firas Bacchus |
+| 100-12.1.14b.500.072 | 14b:207 |  | CADENS |
+| 100-12.1.14b.500.073 | 14b:211 |  | Director Harriet Bourn |
+| 100-12.1.14b.500.074 | 14b:237 |  | The Go Squad |
+| 100-12.1.15.500.075 | 15:9 |  | The Go Squad |
+| 100-12.1.15.500.076 | 15:21 | "It matters to them. That's enough." | The Go Squad |
+| 100-12.1.15.500.077 | 15:27 |  | Director Harriet Bourn |
+| 100-12.1.15.500.078 | 15:49 |  | Director Harriet Bourn |
+| 100-12.1.15.500.079 | 15:63 | meets her | Dr. Ryu Matsuda |
+| 100-12.1.15.500.080 | 15:65 | puts him at ease | Dr. Ryu Matsuda |
+| 100-12.1.15.500.081 | 15:69 | handler | Dr. Ryu Matsuda |
+| 100-12.1.15.500.082 | 15:73 | shared references | Dr. Ryu Matsuda |
+| 100-12.1.15.500.083 | 15:75 |  | Dr. Ryu Matsuda |
+| 100-12.1.15.500.084 | 15:133 | he watches her | Dr. Ryu Matsuda |
+| 100-12.1.15.500.085 | 15:135 | promises to try | Dr. Ryu Matsuda |
+| 100-12.1.15.500.086 | 15:139 | "Then we make the eighteen months count." | Dr. Ryu Matsuda |
+| 100-12.1.15.500.087 | 15:187 | looks at him | Dr. Ryu Matsuda |
+| 100-12.1.15.500.088 | 15:195 | jokes | Dr. Ryu Matsuda |
+| 100-12.1.15.500.089 | 15:201 |  | Dr. Ryu Matsuda |
+| 100-12.1.15.500.090 | 15:205 | joke | Dr. Ryu Matsuda |
+| 100-12.1.15.500.091 | 15:237 | "I'll always be there. Sort of." | Dr. Ryu Matsuda |
+| 100-12.1.15.500.092 | 15:239 | asks how it feels | Dr. Ryu Matsuda |
+| 100-12.1.15.500.093 | 15:263 | "You look dangerous" | Dr. Ryu Matsuda |
+| 100-12.1.15.500.094 | 15:329 | praises her | Dr. Ryu Matsuda |
+| 100-12.1.15.500.095 | 15:333 |  | Dr. Ryu Matsuda |
+| 100-12.1.16.500.096 | 16:7 | her brain differs too | Dr. Ryu Matsuda |
+| 100-12.1.16.500.097 | 16:77 |  | Tess Whitford |
+| 100-12.1.16.500.098 | 16:89 | had held it back for days | Dr. Ryu Matsuda |
+| 100-12.1.16.500.099 | 16:95 | contradicts her | Dr. Ryu Matsuda |
+| 100-12.1.16.500.100 | 16:103 | spent it on them | The Go Squad |
+| 100-12.1.16.500.101 | 16:119 | promises to tell her when to stop | Dr. Ryu Matsuda |
+| 100-12.1.16.500.102 | 16:133 | knows the look | Firas Bacchus |
+| 100-12.1.16.500.103 | 16:143 | hands her tissues | Dr. Ryu Matsuda |
+| 100-12.1.16.500.104 | 16:149 | only documents | Dr. Ryu Matsuda |
+| 100-12.1.16.500.105 | 16:167 | easier together than before her | The Go Squad |
+| 100-12.1.19.500.106 | 19:39 | trusts her | Ruth Carter |
+| 100-12.1.19.500.107 | 19:53 |  | Ruth Carter |
+| 100-12.1.19.500.108 | 19:57 |  | The Go Squad |
+| 100-12.1.19.500.109 | 19:79 | hand to her forehead | Ruth Carter |
+| 100-12.1.19.500.110 | 19:85 | "already dead inside" | Firas Bacchus |
+| 100-12.1.19.500.111 | 19:115 | "I'm not leaving her side" | Ruth Carter |
+| 100-12.1.20.500.112 | 20:119 | "she's my friend" | Ruth Carter |
+| 100-12.1.20.500.113 | 20:189 |  | Ruth Carter |
+| 100-12.1.20.500.114 | 20:211 | "Because you're my friend." | Ruth Carter |
+| 100-12.1.20.500.115 | 20:213 | "You barely know me." | Ruth Carter |
+| 100-12.1.20.500.116 | 20:215 |  | Ruth Carter |
+| 100-12.1.20.500.117 | 20:233 |  | Ruth Carter |
+| 100-12.1.20.500.118 | 20:247 |  | Ruth Carter |
+| 100-12.1.20.500.119 | 20:261 | will fight for her | Ruth Carter |
+| 100-12.1.20.500.120 | 20:265 |  | Ruth Carter |
+| 100-12.1.20.500.121 | 20:271 |  | Ruth Carter |
+| 100-12.1.20.500.122 | 20:283 | thanks her | Ruth Carter |
+| 100-12.1.20.500.123 | 20:293 |  | Firas Bacchus |
+| 100-12.1.23.500.124 | 23:121 | thinks they're worth dying for | The Go Squad |
+| 100-12.1.23.500.125 | 23:233 |  | Ruth Carter |
+| 100-12.1.24.500.126 | 24:45 |  | Dr. Ryu Matsuda |
+| 100-12.1.24.500.127 | 24:79 | "They're going to die." | The Go Squad |
+| 100-12.1.24.500.128 | 24:169 | names her | Ruth Carter |
+| 100-12.1.25.500.129 | 25:1 | sends it off, "your mama" | FAERIS drone (the unit that tracks Ahdia) |
+| 100-12.1.25.500.130 | 25:21 |  | Ruth Carter |
+| 100-12.1.25.500.131 | 25:33 |  | Tess Whitford |
+| 100-12.1.25.500.132 | 25:53 | defends her | Ruth Carter |
+| 100-12.1.25.500.133 | 25:57 |  | Ruth Carter |
+| 100-12.1.25.500.134 | 25:61 | "It's not her fault" | Ruth Carter |
+| 100-12.1.25.500.135 | 25:73 |  | Firas Bacchus |
+| 100-12.1.25.500.136 | 25:77 | "even without me" | The Go Squad |
+| 100-12.1.26.500.137 | 26:45 | he said she was dead inside | Firas Bacchus |
+| 100-12.1.26.500.138 | 26:119 |  | Firas Bacchus |
+| 100-12.1.26.500.139 | 26:125 |  | Firas Bacchus |
+| 100-12.1.26.500.140 | 26:127 |  | Firas Bacchus |
+| 100-12.1.26.500.141 | 26:129 |  | Firas Bacchus |
+| 100-12.1.26.500.142 | 26:137 | apologizes | Firas Bacchus |
+| 100-12.1.26.500.143 | 26:141 | not okay | Firas Bacchus |
+| 100-12.1.26.500.144 | 26:165 |  | Firas Bacchus |
+| 100-12.1.26.500.145 | 26:183 | his opinion of her | Firas Bacchus |
+| 100-12.1.26.500.146 | 26:195 |  | The Go Squad |
+| 100-12.1.27.500.147 | 27:55 | saved all of them | The Go Squad |
+| 100-12.1.28.500.148 | 28:9 |  | Ruth Carter |
+| 100-12.1.28.500.149 | 28:71 |  | The Go Squad |
+| 100-12.1.28.500.150 | 28:85 | met underground | Colonel Bentley Mack |
+| 100-12.1.28.500.151 | 28:119 |  | Ruth Carter |
+| 100-12.1.28.500.152 | 28:145 |  | Ruth Carter |
+| 100-12.1.29.500.153 | 29:15 | holds her arm | Ruth Carter |
+| 100-12.1.29.500.154 | 29:35 | get them out | The Go Squad |
+| 100-12.1.29.500.155 | 29:37 |  | Ruth Carter |
+| 100-12.1.29.500.156 | 29:45 |  | Ruth Carter |
+| 100-12.1.29.500.157 | 29:47 |  | Ruth Carter |
+| 100-12.1.29.500.158 | 29:79 |  | Firas Bacchus |
+| 100-12.1.29.500.159 | 29:81 | "I'm not losing you again!" | Firas Bacchus |
+| 100-12.1.29.500.160 | 29:83 |  | Firas Bacchus |
+| 100-12.1.29.500.161 | 29:95 |  | Firas Bacchus |
+| 100-12.1.29.500.162 | 29:99 | "We do this together." | Firas Bacchus |
+| 100-12.1.29.500.163 | 29:103 |  | Firas Bacchus |
+| 100-12.1.29.500.164 | 29:119 | a door where he lives and she doesn't | Firas Bacchus |
+| 100-12.1.29.500.165 | 29:125 | recognition both ways | Bellatrix |
+| 100-12.1.29.500.166 | 29:145 |  | Ruth Carter |
+| 100-12.1.29.500.167 | 29:147 | hauling | The Go Squad |
+| 100-12.1.29.500.168 | 29:149 | came without being asked | The Go Squad |
+| 100-12.1.29.500.169 | 29:161 |  | Firas Bacchus |
+| 100-12.1.29.500.170 | 29:163 | "I knew you were in there somewhere." | Firas Bacchus |
+| 100-12.1.29.500.171 | 29:165 |  | Firas Bacchus |
+| 100-12.1.29.500.172 | 29:171 | keeps his eyes on her | Firas Bacchus |
+| 100-12.1.29.500.173 | 29:175 |  | Firas Bacchus |
+| 100-12.1.29.500.174 | 29:187 | never let go | Ruth Carter, The Go Squad |
+| 100-12.1.29.500.175 | 29:189 | lets them hold on | The Go Squad |
+| 100-12.1.29.500.176 | 29:193 | "because he decided she would be" | Firas Bacchus |
+| 100-12.1.29.500.177 | 29:195 |  | Firas Bacchus |
+| 100-12.1.30.500.178 | 30:3 |  | Dr. Ryu Matsuda |
+| 100-12.1.30.500.179 | 30:13 | she drops the Dr. | Dr. Ryu Matsuda |
+| 100-12.1.30.500.180 | 30:17 |  | The Go Squad |
+| 100-12.1.30.500.181 | 30:29 |  | Director Harriet Bourn |
+| 100-12.1.30.500.182 | 30:53 |  | The Go Squad |
+| 100-12.1.30.500.183 | 30:61 | heads Bourn off | The Go Squad |
+| 100-12.1.30.500.184 | 30:63 | "Next time, they die." | The Go Squad |
+| 100-12.1.30.500.185 | 30:107 | a correct handshake | Director Harriet Bourn |
+| 100-12.1.30.500.186 | 30:165 |  | Tess Whitford |
+| 100-12.1.30.500.187 | 30:191 |  | The Go Squad |
+| 100-12.1.30.500.188 | 30:229 |  | Dr. Ryu Matsuda |
+| 100-12.1.30.500.189 | 30:285 | all talk at once | The Go Squad |
+| 100-12.1.30.500.190 | 30:287 | thanks them | The Go Squad |
+| 100-12.1.30.500.191 | 30:293 | "the only family I have" | The Go Squad, Firas Bacchus |
+| 100-12.1.30.500.192 | 30:307 | "This doesn't work without you, boss" | Ruth Carter |
+| 100-12.1.30.500.193 | 30:315 |  | Victor Hernandez |
+| 100-12.1.30.500.194 | 30:341 |  | Ruth Carter |
+| 100-12.1.30.500.195 | 30:355 | thanks her | Ruth Carter |
+| 100-12.1.30.500.196 | 30:357 | "I got your back." | The Go Squad |
+| 100-12.1.30.500.197 | 30:435 | acknowledged her | Bellatrix |
 
 ## 600 Acts
 

@@ -152,3 +152,24 @@
 313 caller fact first call was months ago; squad fact "Problematic"
 47 kain feel disbelieving
 153 kain act asks what
+# second pass: things on the line that the first pass left out
+5 dinnertray use
+9 rings use
+27 kainfootage use
+29 classfolder use
+43 rings use
+51 squad use
+63 kainfootage use
+81 vulndoc,kainsuit use
+97 hospital use
+125 hospital use; ruthfile use
+149 rings use
+173 artvault use
+195 seed fact temporal distortions; artifacts23 use
+197 dilation use
+225 artvault use
+233 ahdiahelped use
+245 ahdiahelped use; artvault use
+251 credphone use
+271 kainhunt use
+281 kaincampaign use

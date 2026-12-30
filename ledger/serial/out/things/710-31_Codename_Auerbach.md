@@ -1,6 +1,6 @@
 # 710-31 Codename Auerbach
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-CODENAME-AUERBACH, SEC-AHDIA-IS-AUERBACH.
 
 | Concept | Book 1 count |
 |---|---|

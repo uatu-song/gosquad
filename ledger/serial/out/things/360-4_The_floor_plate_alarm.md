@@ -1,6 +1,6 @@
 # 360-4 The floor plate alarm
 
-Props: restraints and fixtures.
+Props: restraints and fixtures. Named code in the ledgers: ITM-KAIN-PANIC-PLATE.
 
 | Concept | Book 1 count |
 |---|---|

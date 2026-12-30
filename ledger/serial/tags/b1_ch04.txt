@@ -80,3 +80,10 @@ say 64 ruth
 say 65 ruth
 say 66 ruth
 say 67 ruth
+# second pass: things on the line that the first pass left out
+18 firas body needed a transfusion; hospital use
+19 firas body lost a lot of blood
+64 hospital use
+66 belt,squadmasks use
+66 ruthgear use
+57 armor1 use

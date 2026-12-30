@@ -1,6 +1,6 @@
 # 810-14 What if
 
-Themes. Older codex code: THM-WHAT-IF.
+Themes. Named code in the ledgers: THM-WHAT-IF.
 
 | Concept | Book 1 count |
 |---|---|

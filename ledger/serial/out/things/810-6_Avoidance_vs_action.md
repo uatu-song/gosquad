@@ -1,6 +1,6 @@
 # 810-6 Avoidance vs action
 
-Themes. Older codex code: THM-AVOIDANCE-VS-ACTION.
+Themes. Named code in the ledgers: THM-AVOIDANCE-VS-ACTION.
 
 | Concept | Book 1 count |
 |---|---|

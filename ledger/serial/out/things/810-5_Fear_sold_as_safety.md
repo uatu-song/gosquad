@@ -1,6 +1,6 @@
 # 810-5 Fear sold as safety
 
-Themes. Older codex code: THM-FEAR-SOLD-AS-SAFETY.
+Themes. Named code in the ledgers: THM-FEAR-SOLD-AS-SAFETY.
 
 | Concept | Book 1 count |
 |---|---|

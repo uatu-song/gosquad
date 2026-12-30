@@ -1,6 +1,6 @@
 # 250-22 RFID cloner
 
-Tech: surveillance and communications.
+Tech: surveillance and communications. Named code in the ledgers: ITM-RFID-CLONER.
 
 | Concept | Book 1 count |
 |---|---|

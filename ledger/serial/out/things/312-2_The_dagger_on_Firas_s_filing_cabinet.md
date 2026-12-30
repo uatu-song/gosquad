@@ -1,6 +1,6 @@
 # 312-2 The dagger on Firas's filing cabinet
 
-Props, weapons: blades.
+Props, weapons: blades. Named code in the ledgers: ITM-DAGGER.
 
 | Concept | Book 1 count |
 |---|---|

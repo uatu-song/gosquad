@@ -1,6 +1,6 @@
 # 810-12 Refusing to kill
 
-Themes. Older codex code: THM-REFUSING-TO-KILL.
+Themes. Named code in the ledgers: THM-REFUSING-TO-KILL.
 
 | Concept | Book 1 count |
 |---|---|

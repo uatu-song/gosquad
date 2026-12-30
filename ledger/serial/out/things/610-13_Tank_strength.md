@@ -1,6 +1,6 @@
 # 610-13 Tank strength
 
-Abilities: powers.
+Abilities: powers. Named code in the ledgers: THR-TANK, SEC-SOURCE-OF-THE-TANK-S-ENHANCEMENT.
 
 | Concept | Book 1 count |
 |---|---|

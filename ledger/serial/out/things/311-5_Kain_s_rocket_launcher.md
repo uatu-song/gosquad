@@ -1,6 +1,6 @@
 # 311-5 Kain's rocket launcher
 
-Props, weapons: firearms and launchers.
+Props, weapons: firearms and launchers. Named code in the ledgers: ITM-RPG-LAUNCHER.
 
 | Concept | Book 1 count |
 |---|---|

@@ -1,6 +1,6 @@
 # 410-25 Montclair Country Club
 
-Places: city and public.
+Places: city and public. Named code in the ledgers: LOC-MONTCLAIR.
 
 | Concept | Book 1 count |
 |---|---|

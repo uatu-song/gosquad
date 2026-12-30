@@ -1,6 +1,6 @@
 # 313-6 Crimson Sable's rebar staff
 
-Props, weapons: blunt and improvised.
+Props, weapons: blunt and improvised. Named code in the ledgers: ITM-VICTOR-REBAR-STAFF.
 
 | Concept | Book 1 count |
 |---|---|

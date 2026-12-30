@@ -1,6 +1,6 @@
 # 710-32 Tess can't repeat the teleport
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-WHY-TESS-POWER-STILL-WORKS, SEC-TESS-S-TELEPORTATION-STILL-WORKS.
 
 | Concept | Book 1 count |
 |---|---|

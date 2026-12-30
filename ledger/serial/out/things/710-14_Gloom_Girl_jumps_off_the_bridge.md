@@ -1,6 +1,6 @@
 # 710-14 Gloom Girl jumps off the bridge
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: SEC-GLOOM-GIRL-S-FATE-AFTER-THE-BRIDGE-JUMP.
 
 | Concept | Book 1 count |
 |---|---|

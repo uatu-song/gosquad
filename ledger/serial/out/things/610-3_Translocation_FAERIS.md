@@ -1,6 +1,6 @@
 # 610-3 Translocation (FAERIS)
 
-Abilities: powers. Older codex code: MEC-FAERIS-TELEPORT.
+Abilities: powers. Named code in the ledgers: MEC-FAERIS-TELEPORT.
 
 | Concept | Book 1 count |
 |---|---|

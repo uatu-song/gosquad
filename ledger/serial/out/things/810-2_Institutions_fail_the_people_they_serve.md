@@ -1,6 +1,6 @@
 # 810-2 Institutions fail the people they serve
 
-Themes. Older codex code: THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE.
+Themes. Named code in the ledgers: THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE.
 
 | Concept | Book 1 count |
 |---|---|

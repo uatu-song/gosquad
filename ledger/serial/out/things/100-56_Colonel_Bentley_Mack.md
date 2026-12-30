@@ -1,6 +1,6 @@
 # 100-56 Colonel Bentley Mack
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-MACK.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-MACK.
 
 | Concept | Book 1 count |
 |---|---|

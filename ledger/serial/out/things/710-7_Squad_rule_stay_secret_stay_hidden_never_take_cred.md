@@ -1,6 +1,6 @@
 # 710-7 Squad rule: stay secret, stay hidden, never take credit
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-GO-SQUAD-RULES.
 
 | Concept | Book 1 count |
 |---|---|

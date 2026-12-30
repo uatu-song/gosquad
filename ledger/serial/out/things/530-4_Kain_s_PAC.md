@@ -1,6 +1,6 @@
 # 530-4 Kain's PAC
 
-Organizations: business, politics, crime.
+Organizations: business, politics, crime. Named code in the ledgers: ORG-KAIN-PAC, THR-KAIN-PAC-DONATION.
 
 | Concept | Book 1 count |
 |---|---|

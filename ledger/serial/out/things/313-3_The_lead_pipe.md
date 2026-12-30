@@ -1,6 +1,6 @@
 # 313-3 The lead pipe
 
-Props, weapons: blunt and improvised.
+Props, weapons: blunt and improvised. Named code in the ledgers: ITM-LEAD-PIPE.
 
 | Concept | Book 1 count |
 |---|---|

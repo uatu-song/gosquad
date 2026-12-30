@@ -1,6 +1,6 @@
 # 250-7 Sound amplifier
 
-Tech: surveillance and communications.
+Tech: surveillance and communications. Named code in the ledgers: ITM-GLOOM-GIRL-AUDIO-AMPLIFIER.
 
 | Concept | Book 1 count |
 |---|---|

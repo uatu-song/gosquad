@@ -1,6 +1,6 @@
 # 510-1 The Go Squad
 
-Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
+Organizations: squad and community. Named code in the ledgers: ORG-GO-SQUAD.
 
 | Concept | Book 1 count |
 |---|---|
@@ -11,9 +11,9 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 300 Uses ability | 13 |
 | 500 Relationship | 54 |
 | 600 Acts | 36 |
-| 610 Used | 21 |
+| 610 Used | 23 |
 | 620 Knows | 3 |
-| 800 Theme | 33 |
+| 800 Theme | 34 |
 
 ## 110 Named
 
@@ -206,19 +206,21 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.10.610.006 | 10:50 | didn't know police knew of them | The Go Squad's identities are secret |
 | 510-1.1.13.610.007 | 13:97 | in the footage |  |
 | 510-1.1.14b.610.008 | 14b:133 |  |  |
-| 510-1.1.18.610.009 | 18:47 |  | "No better place, no better time" |
-| 510-1.1.21.610.010 | 21:113 |  | "No better place, no better time" |
-| 510-1.1.23.610.011 | 23:211 |  | CADENS armor cases for the squad |
-| 510-1.1.26.610.012 | 26:29 | won't look at Ruth | Squad formations, The team finds out Ruth lied |
-| 510-1.1.26.610.013 | 26:175 |  | Squad formations |
-| 510-1.1.27.610.014 | 27:9 |  | Ahdia caused the squad's "powers" |
-| 510-1.1.27.610.015 | 27:21 |  | Squad formations |
-| 510-1.1.27.610.016 | 27:29 |  | Ahdia caused the squad's "powers" |
-| 510-1.1.28.610.017 | 28:3 |  | Refusing to kill |
-| 510-1.1.28.610.018 | 28:27 |  | Squad formations |
-| 510-1.1.30.610.019 | 30:125 |  | The Go Squad's identities are secret |
-| 510-1.1.30.610.020 | 30:323 | five shadows |  |
-| 510-1.1.30.610.021 | 30:347 |  | The squad's wings |
+| 510-1.1.17.610.009 | 17:51 |  |  |
+| 510-1.1.18.610.010 | 18:47 |  | "No better place, no better time" |
+| 510-1.1.21.610.011 | 21:113 |  | "No better place, no better time" |
+| 510-1.1.23.610.012 | 23:211 |  | CADENS armor cases for the squad |
+| 510-1.1.26.610.013 | 26:29 | won't look at Ruth | Squad formations, The team finds out Ruth lied |
+| 510-1.1.26.610.014 | 26:175 |  | Squad formations |
+| 510-1.1.27.610.015 | 27:9 |  | Ahdia caused the squad's "powers" |
+| 510-1.1.27.610.016 | 27:21 |  | Squad formations |
+| 510-1.1.27.610.017 | 27:29 |  | Ahdia caused the squad's "powers" |
+| 510-1.1.27.610.018 | 27:55 |  |  |
+| 510-1.1.28.610.019 | 28:3 |  | Refusing to kill |
+| 510-1.1.28.610.020 | 28:27 |  | Squad formations |
+| 510-1.1.30.610.021 | 30:125 |  | The Go Squad's identities are secret |
+| 510-1.1.30.610.022 | 30:323 | five shadows |  |
+| 510-1.1.30.610.023 | 30:347 |  | The squad's wings |
 
 ## 620 Knows
 
@@ -236,32 +238,33 @@ Organizations: squad and community. Older codex code: ORG-GO-SQUAD.
 | 510-1.1.01.800.002 | 1:11 |  | Ordinary people choosing to act |
 | 510-1.1.01.800.003 | 1:13 | called heroes | Hope and what sustains it |
 | 510-1.1.01.800.004 | 1:15 | "Hope mattered" | Hope and what sustains it |
-| 510-1.1.04.800.005 | 4:58 |  | Ordinary people choosing to act |
-| 510-1.1.04.800.006 | 4:60 |  | Secrets and their cost |
-| 510-1.1.04.800.007 | 4:66 | mostly helping people | Ordinary people choosing to act |
-| 510-1.1.09.800.008 | 9:28 |  | Ordinary people choosing to act |
-| 510-1.1.12.800.009 | 12:33 |  | Ordinary people choosing to act |
-| 510-1.1.12.800.010 | 12:65 | each worked it out alone and kept it | Secrets and their cost |
-| 510-1.1.15.800.011 | 15:9 |  | Ahdia Bacchus, Hope and what sustains it |
-| 510-1.1.16.800.012 | 16:141 | nobody died | Refusing to kill |
-| 510-1.1.16.800.013 | 16:157 |  | Surveillance and being watched |
-| 510-1.1.17.800.014 | 17:3 |  | Surveillance and being watched |
-| 510-1.1.17.800.015 | 17:63 |  | CADENS, Surveillance and being watched |
-| 510-1.1.18.800.016 | 18:37 |  | Surveillance and being watched |
-| 510-1.1.21.800.017 | 21:1 | nobody talks about losing the powers | Avoidance vs action |
-| 510-1.1.21.800.018 | 21:125 |  | Hope and what sustains it |
-| 510-1.1.21.800.019 | 21:129 |  | Hope and what sustains it |
-| 510-1.1.21.800.020 | 21:131 | loved for a power they lost | Hope and what sustains it |
-| 510-1.1.21.800.021 | 21:133 |  | Surveillance and being watched, Hope and what sustains it |
-| 510-1.1.22.800.022 | 22:51 | every gun thrown out the window | Refusing to kill |
-| 510-1.1.22.800.023 | 22:55 |  | Ordinary people choosing to act |
-| 510-1.1.23.800.024 | 23:183 |  | Surveillance and being watched |
-| 510-1.1.23.800.025 | 23:211 | "We're not waiting." | Ordinary people choosing to act |
-| 510-1.1.23.800.026 | 23:237 | "nobody else would go without a signature" | Ordinary people choosing to act |
-| 510-1.1.27.800.027 | 27:21 | taking down rather than killing | Refusing to kill |
-| 510-1.1.27.800.028 | 27:45 |  | Refusing to kill |
-| 510-1.1.29.800.029 | 29:149 |  | Ordinary people choosing to act |
-| 510-1.1.30.800.030 | 30:59 |  | Ordinary people choosing to act |
-| 510-1.1.30.800.031 | 30:293 | "real, genuine heroes" | Ordinary people choosing to act |
-| 510-1.1.30.800.032 | 30:303 | "Because there's no one but us" | Ordinary people choosing to act |
-| 510-1.1.30.800.033 | 30:333 | "we go when nobody else will" | Ordinary people choosing to act |
+| 510-1.1.01.800.005 | 1:57 |  | Ordinary people choosing to act |
+| 510-1.1.04.800.006 | 4:58 |  | Ordinary people choosing to act |
+| 510-1.1.04.800.007 | 4:60 |  | Secrets and their cost |
+| 510-1.1.04.800.008 | 4:66 | mostly helping people | Ordinary people choosing to act |
+| 510-1.1.09.800.009 | 9:28 |  | Ordinary people choosing to act |
+| 510-1.1.12.800.010 | 12:33 |  | Ordinary people choosing to act |
+| 510-1.1.12.800.011 | 12:65 | each worked it out alone and kept it | Secrets and their cost |
+| 510-1.1.15.800.012 | 15:9 |  | Ahdia Bacchus, Hope and what sustains it |
+| 510-1.1.16.800.013 | 16:141 | nobody died | Refusing to kill |
+| 510-1.1.16.800.014 | 16:157 |  | Surveillance and being watched |
+| 510-1.1.17.800.015 | 17:3 |  | Surveillance and being watched |
+| 510-1.1.17.800.016 | 17:63 |  | CADENS, Surveillance and being watched |
+| 510-1.1.18.800.017 | 18:37 |  | Surveillance and being watched |
+| 510-1.1.21.800.018 | 21:1 | nobody talks about losing the powers | Avoidance vs action |
+| 510-1.1.21.800.019 | 21:125 |  | Hope and what sustains it |
+| 510-1.1.21.800.020 | 21:129 |  | Hope and what sustains it |
+| 510-1.1.21.800.021 | 21:131 | loved for a power they lost | Hope and what sustains it |
+| 510-1.1.21.800.022 | 21:133 |  | Surveillance and being watched, Hope and what sustains it |
+| 510-1.1.22.800.023 | 22:51 | every gun thrown out the window | Refusing to kill |
+| 510-1.1.22.800.024 | 22:55 |  | Ordinary people choosing to act |
+| 510-1.1.23.800.025 | 23:183 |  | Surveillance and being watched |
+| 510-1.1.23.800.026 | 23:211 | "We're not waiting." | Ordinary people choosing to act |
+| 510-1.1.23.800.027 | 23:237 | "nobody else would go without a signature" | Ordinary people choosing to act |
+| 510-1.1.27.800.028 | 27:21 | taking down rather than killing | Refusing to kill |
+| 510-1.1.27.800.029 | 27:45 |  | Refusing to kill |
+| 510-1.1.29.800.030 | 29:149 |  | Ordinary people choosing to act |
+| 510-1.1.30.800.031 | 30:59 |  | Ordinary people choosing to act |
+| 510-1.1.30.800.032 | 30:293 | "real, genuine heroes" | Ordinary people choosing to act |
+| 510-1.1.30.800.033 | 30:303 | "Because there's no one but us" | Ordinary people choosing to act |
+| 510-1.1.30.800.034 | 30:333 | "we go when nobody else will" | Ordinary people choosing to act |

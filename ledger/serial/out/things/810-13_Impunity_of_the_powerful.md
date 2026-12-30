@@ -1,6 +1,6 @@
 # 810-13 Impunity of the powerful
 
-Themes. Older codex code: THM-IMPUNITY-OF-THE-POWERFUL.
+Themes. Named code in the ledgers: THM-IMPUNITY-OF-THE-POWERFUL.
 
 | Concept | Book 1 count |
 |---|---|

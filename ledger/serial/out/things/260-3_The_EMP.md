@@ -1,13 +1,13 @@
 # 260-3 The EMP
 
-Tech: other devices.
+Tech: other devices. Named code in the ledgers: ITM-EMP.
 
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 3 |
 | 200 Fact | 1 |
 | 600 Acts | 2 |
-| 610 Used | 3 |
+| 610 Used | 4 |
 | 620 Knows | 2 |
 
 ## 110 Named
@@ -32,8 +32,9 @@ Tech: other devices.
 | Code | Line | What | With |
 |---|---|---|---|
 | 260-3.1.18.610.001 | 18:75 |  |  |
-| 260-3.1.21.610.002 | 21:1 |  |  |
-| 260-3.1.23.610.003 | 23:9 |  |  |
+| 260-3.1.19.610.002 | 19:65 |  |  |
+| 260-3.1.21.610.003 | 21:1 |  |  |
+| 260-3.1.23.610.004 | 23:9 |  |  |
 
 ## 620 Knows
 

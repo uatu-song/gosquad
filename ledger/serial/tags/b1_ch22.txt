@@ -104,3 +104,23 @@ say 157 robewoman
 189 ruth know saw Kain; ruth act sends help
 191 transport look the size of a bus, invisible, a ramp; ruth,ruthtac wear matte black, armored; rutherisback pay; ruth look full tactical gear
 193 ruth act offers a ride
+# second pass: things on the line that the first pass left out
+7 clutchcam use; kainchair use
+19 smoke3 use
+21 kainchair,armrests use
+25 smoke3,housecams use
+27 desk use
+31 smoke3 use
+35 kainchair,smoke3 use
+41 laptops3 use; smoke3 use
+45 mansionguns,armrests use
+47 desk use
+51 laptops3,mansionguns use
+55 academy use
+87 knife2,chandelier use
+89 knife2,desk use
+93 desk use
+95 kainchair use
+107 mansionguns use
+177 ccpd use
+185 wetarmor wear; academy use

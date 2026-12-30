@@ -1,6 +1,6 @@
 # 312-1 Night Knight's combat knife
 
-Props, weapons: blades.
+Props, weapons: blades. Named code in the ledgers: ITM-NIGHT-KNIGHT-COMBAT-KNIFE.
 
 | Concept | Book 1 count |
 |---|---|

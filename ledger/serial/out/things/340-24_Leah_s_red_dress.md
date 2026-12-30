@@ -1,13 +1,13 @@
 # 340-24 Leah's red dress
 
-Props: clothing and worn items.
+Props: clothing and worn items. Named code in the ledgers: ITM-LEAH-RED-DRESS-AND-HEELS.
 
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 2 |
 | 210 Looks | 1 |
 | 220 Wears | 5 |
-| 610 Used | 3 |
+| 610 Used | 6 |
 
 ## 110 Named
 
@@ -33,6 +33,9 @@ Props: clothing and worn items.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 340-24.1.21.610.001 | 21:47 |  |  |
-| 340-24.1.21.610.002 | 21:53 | picks red | Leah Turner |
-| 340-24.1.22.610.003 | 22:131 | ruined |  |
+| 340-24.1.21.610.001 | 21:39 |  |  |
+| 340-24.1.21.610.002 | 21:43 |  |  |
+| 340-24.1.21.610.003 | 21:47 |  |  |
+| 340-24.1.21.610.004 | 21:53 | picks red | Leah Turner |
+| 340-24.1.21.610.005 | 21:105 |  |  |
+| 340-24.1.22.610.006 | 22:131 | ruined |  |

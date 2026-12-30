@@ -1,6 +1,6 @@
 # 710-9 Ahdia is shot in the chest
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: SEC-AHDIA-WAS-SHOT-AT-THE-WAREHOUSE.
 
 | Concept | Book 1 count |
 |---|---|

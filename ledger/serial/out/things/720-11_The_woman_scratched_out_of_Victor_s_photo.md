@@ -1,6 +1,6 @@
 # 720-11 The woman scratched out of Victor's photo
 
-Story: secrets.
+Story: secrets. Named code in the ledgers: THR-VICTOR-SCRATCHED-OUT-WEDDING-PHOTO, SEC-VICTOR-S-WEDDING-PHOTO-WITH-THE-WOMAN-S.
 
 | Concept | Book 1 count |
 |---|---|

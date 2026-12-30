@@ -1,6 +1,6 @@
 # 440-2 CADENS operations center
 
-Places: CADENS sites. Older codex code: LOC-CADENS-HQ.
+Places: CADENS sites. Named code in the ledgers: LOC-CADENS-HQ.
 
 | Concept | Book 1 count |
 |---|---|

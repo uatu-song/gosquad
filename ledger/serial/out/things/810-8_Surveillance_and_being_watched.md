@@ -1,6 +1,6 @@
 # 810-8 Surveillance and being watched
 
-Themes. Older codex code: THM-SURVEILLANCE-AND-BEING-WATCHED.
+Themes. Named code in the ledgers: THM-SURVEILLANCE-AND-BEING-WATCHED.
 
 | Concept | Book 1 count |
 |---|---|

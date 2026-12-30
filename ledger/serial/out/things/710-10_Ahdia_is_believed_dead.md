@@ -1,6 +1,6 @@
 # 710-10 Ahdia is believed dead
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-AHDIA-BELIEVED-DEAD.
 
 | Concept | Book 1 count |
 |---|---|

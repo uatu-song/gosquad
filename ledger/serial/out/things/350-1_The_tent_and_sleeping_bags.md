@@ -1,6 +1,6 @@
 # 350-1 The tent and sleeping bags
 
-Props: personal and household.
+Props: personal and household. Named code in the ledgers: ITM-FAMILY-TENT.
 
 | Concept | Book 1 count |
 |---|---|

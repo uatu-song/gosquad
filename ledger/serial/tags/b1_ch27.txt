@@ -29,3 +29,6 @@ say 41 tess
 51 fragments4 pay reclaimed
 53 kain,kainsize able grows to forty feet; kain body bones, clear skin; heart use takes its fee; bank,pharmacy use; kainclock use
 55 ahdia,armor1 wear; ahdia body bare feet on glass, swaying; ahdia,squad bond saved all of them; ahdiahelped use; ahdia,bodycost theme
+# second pass: things on the line that the first pass left out
+29 fourtanks use
+55 squad use

@@ -1,6 +1,6 @@
 # 810-3 Hope and what sustains it
 
-Themes. Older codex code: THM-HOPE-AND-WHAT-SUSTAINS-IT.
+Themes. Named code in the ledgers: THM-HOPE-AND-WHAT-SUSTAINS-IT.
 
 | Concept | Book 1 count |
 |---|---|

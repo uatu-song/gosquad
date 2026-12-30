@@ -66,3 +66,10 @@ say 59 bridgevoice
 59 bridgevoice act
 60 tess,gloomjump act rude gesture, swan dive; gloomjump setup; ruth,ruthbinocs use; bridge use; tess fact defiant
 61 ruth feel horrified; ruth,tess bond
+# second pass: things on the line that the first pass left out
+28 helo use
+31 helo use
+47 ruth act teases
+52 bridge use
+56 bridge use
+60 ccpd use

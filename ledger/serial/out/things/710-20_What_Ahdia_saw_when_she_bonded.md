@@ -1,6 +1,6 @@
 # 710-20 What Ahdia saw when she bonded
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: SEC-WHAT-AHDIA-EXPERIENCED-DURING-THE-BONDIN.
 
 | Concept | Book 1 count |
 |---|---|

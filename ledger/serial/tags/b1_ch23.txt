@@ -122,3 +122,18 @@ say 213 tech2
 233 bourn act uses Ahdia's name; ruth,ahdia bond
 235 ruth act leaves her to Ryu
 237 bourn feel alone; squad,ordinary theme "nobody else would go without a signature"; cadens,instfail theme; bourn look alone in the briefing room; clock when thirty-one crises on the wall
+# second pass: things on the line that the first pass left out
+9 ahdiahelped use
+17 drone,ahdiahelped use
+25 ahdiahelped use
+31 drone use
+29 drone use
+69 ivline use
+83 jerichotablet use
+91 cr7tv use
+119 ahdiahelped use; kaingod use
+161 livefeeds use
+169 timepower use
+201 livefeeds use
+217 unpowered use
+237 unpowered use

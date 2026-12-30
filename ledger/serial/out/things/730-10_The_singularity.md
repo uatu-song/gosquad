@@ -1,10 +1,10 @@
 # 730-10 The singularity
 
-Story: lore and world history.
+Story: lore and world history. Named code in the ledgers: THR-SINGULARITY-DOWNTOWN.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 5 |
+| 110 Named | 6 |
 | 210 Looks | 1 |
 | 230 Body | 1 |
 | 600 Acts | 6 |
@@ -13,7 +13,7 @@ Story: lore and world history.
 
 ## 110 Named
 
-28:159, 30:237, 30:247, 30:289, 30:423
+28:157, 28:159, 30:237, 30:247, 30:289, 30:423
 
 ## 210 Looks
 

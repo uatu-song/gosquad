@@ -1,6 +1,6 @@
 # 100-3 Carl Tucker
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-CARL-TUCKER.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-CARL-TUCKER.
 
 | Concept | Book 1 count |
 |---|---|

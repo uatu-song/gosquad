@@ -1,6 +1,6 @@
 # 710-54 Ahdia keeps the eighth dose
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: SEC-AHDIA-SKIPPED-THE-EIGHTH-DOSE.
 
 | Concept | Book 1 count |
 |---|---|

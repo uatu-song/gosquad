@@ -1,13 +1,13 @@
 # 240-14 Firas's gray sedan with the dent
 
-Tech: vehicles.
+Tech: vehicles. Named code in the ledgers: ITM-FIRAS-SEDAN, SEC-FIRAS-IS-THE-DRIVER-OF-THE-SEDAN.
 
 | Concept | Book 1 count |
 |---|---|
 | 210 Looks | 1 |
 | 230 Body | 1 |
 | 600 Acts | 3 |
-| 610 Used | 4 |
+| 610 Used | 6 |
 | 630 Setup | 1 |
 
 ## 210 Looks
@@ -37,7 +37,9 @@ Tech: vehicles.
 | 240-14.1.26.610.001 | 26:47 |  |  |
 | 240-14.1.26.610.002 | 26:111 |  |  |
 | 240-14.1.26.610.003 | 26:117 |  |  |
-| 240-14.1.26.610.004 | 26:187 | steam and glass |  |
+| 240-14.1.26.610.004 | 26:123 |  |  |
+| 240-14.1.26.610.005 | 26:141 |  |  |
+| 240-14.1.26.610.006 | 26:187 | steam and glass |  |
 
 ## 630 Setup
 

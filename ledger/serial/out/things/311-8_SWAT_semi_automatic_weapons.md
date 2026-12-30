@@ -1,6 +1,6 @@
 # 311-8 SWAT semi-automatic weapons
 
-Props, weapons: firearms and launchers.
+Props, weapons: firearms and launchers. Named code in the ledgers: ITM-SWAT-TEAM-WEAPONS.
 
 | Concept | Book 1 count |
 |---|---|

@@ -1,6 +1,6 @@
 # 710-36 The trap at District 7
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-KAIN-TRAP-FOR-THE-GO-SQUAD, SEC-DOCK-WAREHOUSE-TIP-IS-A-KAIN-WHITFORD-TR.
 
 | Concept | Book 1 count |
 |---|---|

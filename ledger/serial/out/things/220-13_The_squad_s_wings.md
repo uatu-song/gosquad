@@ -1,0 +1,20 @@
+# 220-13 The squad's wings
+
+Tech: suits and powered gear.
+
+| Concept | Book 1 count |
+|---|---|
+| 300 Uses ability | 1 |
+| 610 Used | 1 |
+
+## 300 Uses ability
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 220-13.1.30.300.001 | 30:349 | lands | Ruth Carter |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 220-13.1.30.610.001 | 30:347 |  | The Go Squad |

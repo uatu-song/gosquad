@@ -94,3 +94,17 @@ say 91 ruth,firas,tess,victor,leah
 183 firas body legs give out, feels the wound; plyobox use; firas feel face in hands
 185 ruth,firas bond sits with him; ruth,grief theme "You process it"; ruth,worthy theme good enough to deserve being alive
 187 ahdiaalive setup empty air by the vault; vault use; squad act still
+# second pass: things on the line that the first pass left out
+7 patrolroof use
+9 bridge use
+13 bridge use
+17 warehouse use
+19 ahdiahelped use
+27 ahdiahelped use
+85 squadmasks use; secretid use
+105 ahdiahelped use
+113 ahdiahelped use
+121 firasphone use
+123 warehouse use
+147 warehouse use
+165 warehouse use

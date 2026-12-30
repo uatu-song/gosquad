@@ -1,21 +1,21 @@
 # 100-2 Ruth Carter
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-RUTH.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-RUTH.
 
 | Concept | Book 1 count |
 |---|---|
 | 100 On the page | 32 |
 | 110 Named | 390 |
 | 200 Fact | 40 |
-| 210 Looks | 8 |
+| 210 Looks | 9 |
 | 220 Wears | 7 |
-| 230 Body | 35 |
+| 230 Body | 36 |
 | 240 Mind | 98 |
 | 300 Uses ability | 65 |
 | 400 Speaks | 323 |
-| 500 Relationship | 136 |
+| 500 Relationship | 137 |
 | 600 Acts | 207 |
-| 610 Used | 56 |
+| 610 Used | 57 |
 | 620 Knows | 55 |
 | 630 Setup | 5 |
 | 640 Payoff | 2 |
@@ -112,13 +112,14 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-2.1.03.210.001 | 3:19 | smiles |  |
-| 100-2.1.06.210.002 | 6:16 | raised eyebrows, pout |  |
-| 100-2.1.06.210.003 | 6:17 | a stride like a gazelle |  |
-| 100-2.1.06.210.004 | 6:18 | hands in pockets, smug smile |  |
-| 100-2.1.12.210.005 | 12:9 | arms folded |  |
-| 100-2.1.12.210.006 | 12:133 | fixed mid-breath |  |
-| 100-2.1.17.210.007 | 17:125 |  |  |
-| 100-2.1.22.210.008 | 22:191 | full tactical gear |  |
+| 100-2.1.06.210.002 | 6:10 | hood up |  |
+| 100-2.1.06.210.003 | 6:16 | raised eyebrows, pout |  |
+| 100-2.1.06.210.004 | 6:17 | a stride like a gazelle |  |
+| 100-2.1.06.210.005 | 6:18 | hands in pockets, smug smile |  |
+| 100-2.1.12.210.006 | 12:9 | arms folded |  |
+| 100-2.1.12.210.007 | 12:133 | fixed mid-breath |  |
+| 100-2.1.17.210.008 | 17:125 |  |  |
+| 100-2.1.22.210.009 | 22:191 | full tactical gear |  |
 
 ## 220 Wears
 
@@ -126,8 +127,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|---|---|
 | 100-2.1.06.220.001 | 6:10 | North Face, hood up | Ruth's windbreaker |
 | 100-2.1.06.220.002 | 6:18 |  | Ruth's windbreaker |
-| 100-2.1.08.220.003 | 8:14 | not singed | Firas's black tactical body armor |
-| 100-2.1.18.220.004 | 18:1 |  | Firas's black tactical body armor |
+| 100-2.1.08.220.003 | 8:14 | not singed | Ruth's body armor |
+| 100-2.1.18.220.004 | 18:1 |  | Ruth's body armor |
 | 100-2.1.22.220.005 | 22:191 | matte black, armored | Ruth's CADENS tactical gear |
 | 100-2.1.23.220.006 | 23:61 |  | Ruth's CADENS tactical gear |
 | 100-2.1.26.220.007 | 26:29 |  | Ruth's CADENS tactical gear |
@@ -169,8 +170,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.24.230.031 | 24:165 | bruise across her throat |  |
 | 100-2.1.24.230.032 | 24:171 | ruined throat |  |
 | 100-2.1.25.230.033 | 25:21 | bruised throat |  |
-| 100-2.1.29.230.034 | 29:33 | sits down hard in glass |  |
-| 100-2.1.30.230.035 | 30:143 | no fuel |  |
+| 100-2.1.28.230.034 | 28:161 | skidding on glass |  |
+| 100-2.1.29.230.035 | 29:33 | sits down hard in glass |  |
+| 100-2.1.30.230.036 | 30:143 | no fuel |  |
 
 ## 240 Mind
 
@@ -691,128 +693,129 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.03.500.012 | 3:19 | defends him | Firas Bacchus |
 | 100-2.1.03.500.013 | 3:21 | reassures her | Ahdia Bacchus |
 | 100-2.1.03.500.014 | 3:73 | "experimented on my boyfriend without his consent" | Firas Bacchus |
-| 100-2.1.04.500.015 | 4:13 | takes his hand, tears | Firas Bacchus |
-| 100-2.1.04.500.016 | 4:14 | smiles, uses her callsign | Firas Bacchus |
-| 100-2.1.04.500.017 | 4:15 |  | Firas Bacchus |
-| 100-2.1.04.500.018 | 4:25 | orders him to bed | Firas Bacchus |
-| 100-2.1.04.500.019 | 4:37 | hears "I did my best with what I had" | Ahdia Bacchus |
-| 100-2.1.04.500.020 | 4:47 | "sweetheart" | Firas Bacchus |
-| 100-2.1.04.500.021 | 4:48 | first meeting | Firas Bacchus |
-| 100-2.1.04.500.022 | 4:49 |  | Firas Bacchus |
-| 100-2.1.04.500.023 | 4:50 |  | Firas Bacchus |
-| 100-2.1.04.500.024 | 4:51 | says he comes back to see her | Firas Bacchus |
-| 100-2.1.04.500.025 | 4:52 | asks her out | Firas Bacchus |
-| 100-2.1.04.500.026 | 4:53 | picnic at sunset | Firas Bacchus |
-| 100-2.1.04.500.027 | 4:56 | they fall in love | Firas Bacchus |
-| 100-2.1.04.500.028 | 4:57 | inseparable since | Firas Bacchus |
-| 100-2.1.04.500.029 | 4:64 | does it for him | Firas Bacchus |
-| 100-2.1.05.500.030 | 5:16 | disappointed | Firas Bacchus |
-| 100-2.1.05.500.031 | 5:21 | "You should have called!" | Firas Bacchus |
-| 100-2.1.05.500.032 | 5:25 | angry about the armor | Firas Bacchus |
-| 100-2.1.05.500.033 | 5:26 | knows he can't help himself | Firas Bacchus |
-| 100-2.1.05.500.034 | 5:51 |  | Firas Bacchus |
-| 100-2.1.05.500.035 | 5:52 | "That's enough." | Firas Bacchus |
-| 100-2.1.05.500.036 | 5:55 | squeezes her hand | Firas Bacchus |
-| 100-2.1.05.500.037 | 5:60 | blames the doctor | Ahdia Bacchus |
-| 100-2.1.05.500.038 | 5:62 | rebukes them | Ahdia Bacchus, Firas Bacchus |
-| 100-2.1.06.500.039 | 6:10 | teases her | Ahdia Bacchus |
-| 100-2.1.06.500.040 | 6:29 | proud of her | Ahdia Bacchus |
-| 100-2.1.07.500.041 | 7:58 | holds her by the shoulders | Ben Bukowski |
-| 100-2.1.07.500.042 | 7:59 |  | Ben Bukowski |
-| 100-2.1.08.500.043 | 8:31 | holds her back | Ben Bukowski |
-| 100-2.1.08.500.044 | 8:34 |  | Tess Whitford |
-| 100-2.1.08.500.045 | 8:38 | firm with her | Leah Turner |
-| 100-2.1.09.500.046 | 9:25 | asks her view | Tess Whitford |
-| 100-2.1.09.500.047 | 9:31 | checks on her | Leah Turner |
-| 100-2.1.09.500.048 | 9:33 | offers her an out | Leah Turner |
-| 100-2.1.09.500.049 | 9:35 | worried for her | Tess Whitford |
-| 100-2.1.09.500.050 | 9:36 | worried | Firas Bacchus |
-| 100-2.1.09.500.051 | 9:37 | presses | Leah Turner |
-| 100-2.1.09.500.052 | 9:45 |  | Tess Whitford |
-| 100-2.1.09.500.053 | 9:50 | scolds her | Leah Turner |
-| 100-2.1.09.500.054 | 9:52 | backs her | Leah Turner |
-| 100-2.1.10.500.055 | 10:43 | asks if he's okay | Ben Bukowski |
-| 100-2.1.10.500.056 | 10:61 |  | Tess Whitford |
-| 100-2.1.12.500.057 | 12:5 | ordered him to bed | Firas Bacchus |
-| 100-2.1.12.500.058 | 12:15 |  | Harding Kain |
-| 100-2.1.12.500.059 | 12:95 | "We trust you, Tess." | Tess Whitford |
-| 100-2.1.12.500.060 | 12:161 | angry | Firas Bacchus |
-| 100-2.1.12.500.061 | 12:185 | sits with him | Firas Bacchus |
-| 100-2.1.14b.500.062 | 14b:59 |  | Ahdia Bacchus |
-| 100-2.1.18.500.063 | 18:89 |  | The Go Squad |
-| 100-2.1.18.500.064 | 18:107 |  | Ben Bukowski |
-| 100-2.1.18.500.065 | 18:113 |  | The Go Squad |
-| 100-2.1.18.500.066 | 18:115 | "Ruth, no" | Tess Whitford |
-| 100-2.1.19.500.067 | 19:39 | trusts her | Ahdia Bacchus |
-| 100-2.1.19.500.068 | 19:53 |  | Ahdia Bacchus |
-| 100-2.1.19.500.069 | 19:79 | hand to her forehead | Ahdia Bacchus |
-| 100-2.1.19.500.070 | 19:113 |  | The Go Squad |
-| 100-2.1.19.500.071 | 19:115 | "I'm not leaving her side" | Ahdia Bacchus |
-| 100-2.1.19.500.072 | 19:165 | suspects them | CADENS |
-| 100-2.1.19.500.073 | 19:185 | calls her brilliant | Director Harriet Bourn |
-| 100-2.1.20.500.074 | 20:5 | admires her | Dr. Ryu Matsuda |
-| 100-2.1.20.500.075 | 20:43 | "It's revolutionary." | Dr. Ryu Matsuda |
-| 100-2.1.20.500.076 | 20:73 |  | Dr. Ryu Matsuda |
-| 100-2.1.20.500.077 | 20:109 | "That's why we needed you." | Dr. Ryu Matsuda |
-| 100-2.1.20.500.078 | 20:119 | "she's my friend" | Ahdia Bacchus |
-| 100-2.1.20.500.079 | 20:121 | believes in her | Dr. Ryu Matsuda |
-| 100-2.1.20.500.080 | 20:189 |  | Ahdia Bacchus |
-| 100-2.1.20.500.081 | 20:211 | "Because you're my friend." | Ahdia Bacchus |
-| 100-2.1.20.500.082 | 20:213 | "You barely know me." | Ahdia Bacchus |
-| 100-2.1.20.500.083 | 20:215 |  | Ahdia Bacchus |
-| 100-2.1.20.500.084 | 20:233 |  | Ahdia Bacchus |
-| 100-2.1.20.500.085 | 20:247 |  | Ahdia Bacchus |
-| 100-2.1.20.500.086 | 20:261 | will fight for her | Ahdia Bacchus |
-| 100-2.1.20.500.087 | 20:265 |  | Ahdia Bacchus |
-| 100-2.1.20.500.088 | 20:271 |  | Ahdia Bacchus |
-| 100-2.1.20.500.089 | 20:283 | thanks her | Ahdia Bacchus |
-| 100-2.1.21.500.090 | 21:13 | afraid for her | Tess Whitford |
-| 100-2.1.22.500.091 | 22:67 | calls for Gale | Leah Turner |
-| 100-2.1.22.500.092 | 22:69 | habit of four years | Leah Turner |
-| 100-2.1.23.500.093 | 23:1 | holds his look | Firas Bacchus |
-| 100-2.1.23.500.094 | 23:61 | doesn't look long | Firas Bacchus |
-| 100-2.1.23.500.095 | 23:119 |  | Victor Hernandez |
-| 100-2.1.23.500.096 | 23:129 |  | Victor Hernandez |
-| 100-2.1.23.500.097 | 23:145 |  | Leah Turner |
-| 100-2.1.23.500.098 | 23:171 | wants them brought in | The Go Squad |
-| 100-2.1.23.500.099 | 23:231 | goes with them | The Go Squad |
-| 100-2.1.23.500.100 | 23:233 |  | Ahdia Bacchus |
-| 100-2.1.24.500.101 | 24:169 | names her | Ahdia Bacchus |
-| 100-2.1.25.500.102 | 25:21 |  | Ahdia Bacchus |
-| 100-2.1.25.500.103 | 25:41 |  | Tess Whitford |
-| 100-2.1.25.500.104 | 25:47 | "You've been lying." | Tess Whitford |
-| 100-2.1.25.500.105 | 25:51 | accuses | Victor Hernandez |
-| 100-2.1.25.500.106 | 25:53 | defends her | Ahdia Bacchus |
-| 100-2.1.25.500.107 | 25:57 |  | Ahdia Bacchus |
-| 100-2.1.25.500.108 | 25:61 | "It's not her fault" | Ahdia Bacchus |
-| 100-2.1.25.500.109 | 25:79 | "We trusted you." | Ben Bukowski |
-| 100-2.1.25.500.110 | 25:81 |  | The Go Squad |
-| 100-2.1.25.500.111 | 25:83 | doubts her | Leah Turner |
-| 100-2.1.25.500.112 | 25:85 |  | The Go Squad |
-| 100-2.1.25.500.113 | 25:91 | turn to her anyway | The Go Squad |
-| 100-2.1.26.500.114 | 26:7 |  | Philips, enhanced officer (the Tank at the docks) |
-| 100-2.1.26.500.115 | 26:131 | does what Ruth does | Firas Bacchus |
-| 100-2.1.28.500.116 | 28:9 |  | Ahdia Bacchus |
-| 100-2.1.28.500.117 | 28:119 |  | Ahdia Bacchus |
-| 100-2.1.28.500.118 | 28:121 | asks where he is | Firas Bacchus |
-| 100-2.1.28.500.119 | 28:145 |  | Ahdia Bacchus |
-| 100-2.1.29.500.120 | 29:15 | holds her arm | Ahdia Bacchus |
-| 100-2.1.29.500.121 | 29:37 |  | Ahdia Bacchus |
-| 100-2.1.29.500.122 | 29:45 |  | Ahdia Bacchus |
-| 100-2.1.29.500.123 | 29:47 |  | Ahdia Bacchus |
-| 100-2.1.29.500.124 | 29:145 |  | Ahdia Bacchus, Victor Hernandez |
-| 100-2.1.29.500.125 | 29:187 | never let go | Ahdia Bacchus |
-| 100-2.1.30.500.126 | 30:171 |  | Leah Turner |
-| 100-2.1.30.500.127 | 30:175 | holding them together | Leah Turner |
-| 100-2.1.30.500.128 | 30:177 | thanks her | Leah Turner |
-| 100-2.1.30.500.129 | 30:185 |  | Firas Bacchus |
-| 100-2.1.30.500.130 | 30:189 | "I can't lose any of you, too." | The Go Squad |
-| 100-2.1.30.500.131 | 30:305 | wait on her | The Go Squad |
-| 100-2.1.30.500.132 | 30:307 | "This doesn't work without you, boss" | Ahdia Bacchus |
-| 100-2.1.30.500.133 | 30:319 |  | The Go Squad |
-| 100-2.1.30.500.134 | 30:333 |  | Firas Bacchus |
-| 100-2.1.30.500.135 | 30:341 |  | Ahdia Bacchus |
-| 100-2.1.30.500.136 | 30:355 | thanks her | Ahdia Bacchus |
+| 100-2.1.03.500.015 | 3:82 |  | Ahdia Bacchus |
+| 100-2.1.04.500.016 | 4:13 | takes his hand, tears | Firas Bacchus |
+| 100-2.1.04.500.017 | 4:14 | smiles, uses her callsign | Firas Bacchus |
+| 100-2.1.04.500.018 | 4:15 |  | Firas Bacchus |
+| 100-2.1.04.500.019 | 4:25 | orders him to bed | Firas Bacchus |
+| 100-2.1.04.500.020 | 4:37 | hears "I did my best with what I had" | Ahdia Bacchus |
+| 100-2.1.04.500.021 | 4:47 | "sweetheart" | Firas Bacchus |
+| 100-2.1.04.500.022 | 4:48 | first meeting | Firas Bacchus |
+| 100-2.1.04.500.023 | 4:49 |  | Firas Bacchus |
+| 100-2.1.04.500.024 | 4:50 |  | Firas Bacchus |
+| 100-2.1.04.500.025 | 4:51 | says he comes back to see her | Firas Bacchus |
+| 100-2.1.04.500.026 | 4:52 | asks her out | Firas Bacchus |
+| 100-2.1.04.500.027 | 4:53 | picnic at sunset | Firas Bacchus |
+| 100-2.1.04.500.028 | 4:56 | they fall in love | Firas Bacchus |
+| 100-2.1.04.500.029 | 4:57 | inseparable since | Firas Bacchus |
+| 100-2.1.04.500.030 | 4:64 | does it for him | Firas Bacchus |
+| 100-2.1.05.500.031 | 5:16 | disappointed | Firas Bacchus |
+| 100-2.1.05.500.032 | 5:21 | "You should have called!" | Firas Bacchus |
+| 100-2.1.05.500.033 | 5:25 | angry about the armor | Firas Bacchus |
+| 100-2.1.05.500.034 | 5:26 | knows he can't help himself | Firas Bacchus |
+| 100-2.1.05.500.035 | 5:51 |  | Firas Bacchus |
+| 100-2.1.05.500.036 | 5:52 | "That's enough." | Firas Bacchus |
+| 100-2.1.05.500.037 | 5:55 | squeezes her hand | Firas Bacchus |
+| 100-2.1.05.500.038 | 5:60 | blames the doctor | Ahdia Bacchus |
+| 100-2.1.05.500.039 | 5:62 | rebukes them | Ahdia Bacchus, Firas Bacchus |
+| 100-2.1.06.500.040 | 6:10 | teases her | Ahdia Bacchus |
+| 100-2.1.06.500.041 | 6:29 | proud of her | Ahdia Bacchus |
+| 100-2.1.07.500.042 | 7:58 | holds her by the shoulders | Ben Bukowski |
+| 100-2.1.07.500.043 | 7:59 |  | Ben Bukowski |
+| 100-2.1.08.500.044 | 8:31 | holds her back | Ben Bukowski |
+| 100-2.1.08.500.045 | 8:34 |  | Tess Whitford |
+| 100-2.1.08.500.046 | 8:38 | firm with her | Leah Turner |
+| 100-2.1.09.500.047 | 9:25 | asks her view | Tess Whitford |
+| 100-2.1.09.500.048 | 9:31 | checks on her | Leah Turner |
+| 100-2.1.09.500.049 | 9:33 | offers her an out | Leah Turner |
+| 100-2.1.09.500.050 | 9:35 | worried for her | Tess Whitford |
+| 100-2.1.09.500.051 | 9:36 | worried | Firas Bacchus |
+| 100-2.1.09.500.052 | 9:37 | presses | Leah Turner |
+| 100-2.1.09.500.053 | 9:45 |  | Tess Whitford |
+| 100-2.1.09.500.054 | 9:50 | scolds her | Leah Turner |
+| 100-2.1.09.500.055 | 9:52 | backs her | Leah Turner |
+| 100-2.1.10.500.056 | 10:43 | asks if he's okay | Ben Bukowski |
+| 100-2.1.10.500.057 | 10:61 |  | Tess Whitford |
+| 100-2.1.12.500.058 | 12:5 | ordered him to bed | Firas Bacchus |
+| 100-2.1.12.500.059 | 12:15 |  | Harding Kain |
+| 100-2.1.12.500.060 | 12:95 | "We trust you, Tess." | Tess Whitford |
+| 100-2.1.12.500.061 | 12:161 | angry | Firas Bacchus |
+| 100-2.1.12.500.062 | 12:185 | sits with him | Firas Bacchus |
+| 100-2.1.14b.500.063 | 14b:59 |  | Ahdia Bacchus |
+| 100-2.1.18.500.064 | 18:89 |  | The Go Squad |
+| 100-2.1.18.500.065 | 18:107 |  | Ben Bukowski |
+| 100-2.1.18.500.066 | 18:113 |  | The Go Squad |
+| 100-2.1.18.500.067 | 18:115 | "Ruth, no" | Tess Whitford |
+| 100-2.1.19.500.068 | 19:39 | trusts her | Ahdia Bacchus |
+| 100-2.1.19.500.069 | 19:53 |  | Ahdia Bacchus |
+| 100-2.1.19.500.070 | 19:79 | hand to her forehead | Ahdia Bacchus |
+| 100-2.1.19.500.071 | 19:113 |  | The Go Squad |
+| 100-2.1.19.500.072 | 19:115 | "I'm not leaving her side" | Ahdia Bacchus |
+| 100-2.1.19.500.073 | 19:165 | suspects them | CADENS |
+| 100-2.1.19.500.074 | 19:185 | calls her brilliant | Director Harriet Bourn |
+| 100-2.1.20.500.075 | 20:5 | admires her | Dr. Ryu Matsuda |
+| 100-2.1.20.500.076 | 20:43 | "It's revolutionary." | Dr. Ryu Matsuda |
+| 100-2.1.20.500.077 | 20:73 |  | Dr. Ryu Matsuda |
+| 100-2.1.20.500.078 | 20:109 | "That's why we needed you." | Dr. Ryu Matsuda |
+| 100-2.1.20.500.079 | 20:119 | "she's my friend" | Ahdia Bacchus |
+| 100-2.1.20.500.080 | 20:121 | believes in her | Dr. Ryu Matsuda |
+| 100-2.1.20.500.081 | 20:189 |  | Ahdia Bacchus |
+| 100-2.1.20.500.082 | 20:211 | "Because you're my friend." | Ahdia Bacchus |
+| 100-2.1.20.500.083 | 20:213 | "You barely know me." | Ahdia Bacchus |
+| 100-2.1.20.500.084 | 20:215 |  | Ahdia Bacchus |
+| 100-2.1.20.500.085 | 20:233 |  | Ahdia Bacchus |
+| 100-2.1.20.500.086 | 20:247 |  | Ahdia Bacchus |
+| 100-2.1.20.500.087 | 20:261 | will fight for her | Ahdia Bacchus |
+| 100-2.1.20.500.088 | 20:265 |  | Ahdia Bacchus |
+| 100-2.1.20.500.089 | 20:271 |  | Ahdia Bacchus |
+| 100-2.1.20.500.090 | 20:283 | thanks her | Ahdia Bacchus |
+| 100-2.1.21.500.091 | 21:13 | afraid for her | Tess Whitford |
+| 100-2.1.22.500.092 | 22:67 | calls for Gale | Leah Turner |
+| 100-2.1.22.500.093 | 22:69 | habit of four years | Leah Turner |
+| 100-2.1.23.500.094 | 23:1 | holds his look | Firas Bacchus |
+| 100-2.1.23.500.095 | 23:61 | doesn't look long | Firas Bacchus |
+| 100-2.1.23.500.096 | 23:119 |  | Victor Hernandez |
+| 100-2.1.23.500.097 | 23:129 |  | Victor Hernandez |
+| 100-2.1.23.500.098 | 23:145 |  | Leah Turner |
+| 100-2.1.23.500.099 | 23:171 | wants them brought in | The Go Squad |
+| 100-2.1.23.500.100 | 23:231 | goes with them | The Go Squad |
+| 100-2.1.23.500.101 | 23:233 |  | Ahdia Bacchus |
+| 100-2.1.24.500.102 | 24:169 | names her | Ahdia Bacchus |
+| 100-2.1.25.500.103 | 25:21 |  | Ahdia Bacchus |
+| 100-2.1.25.500.104 | 25:41 |  | Tess Whitford |
+| 100-2.1.25.500.105 | 25:47 | "You've been lying." | Tess Whitford |
+| 100-2.1.25.500.106 | 25:51 | accuses | Victor Hernandez |
+| 100-2.1.25.500.107 | 25:53 | defends her | Ahdia Bacchus |
+| 100-2.1.25.500.108 | 25:57 |  | Ahdia Bacchus |
+| 100-2.1.25.500.109 | 25:61 | "It's not her fault" | Ahdia Bacchus |
+| 100-2.1.25.500.110 | 25:79 | "We trusted you." | Ben Bukowski |
+| 100-2.1.25.500.111 | 25:81 |  | The Go Squad |
+| 100-2.1.25.500.112 | 25:83 | doubts her | Leah Turner |
+| 100-2.1.25.500.113 | 25:85 |  | The Go Squad |
+| 100-2.1.25.500.114 | 25:91 | turn to her anyway | The Go Squad |
+| 100-2.1.26.500.115 | 26:7 |  | Philips, enhanced officer (the Tank at the docks) |
+| 100-2.1.26.500.116 | 26:131 | does what Ruth does | Firas Bacchus |
+| 100-2.1.28.500.117 | 28:9 |  | Ahdia Bacchus |
+| 100-2.1.28.500.118 | 28:119 |  | Ahdia Bacchus |
+| 100-2.1.28.500.119 | 28:121 | asks where he is | Firas Bacchus |
+| 100-2.1.28.500.120 | 28:145 |  | Ahdia Bacchus |
+| 100-2.1.29.500.121 | 29:15 | holds her arm | Ahdia Bacchus |
+| 100-2.1.29.500.122 | 29:37 |  | Ahdia Bacchus |
+| 100-2.1.29.500.123 | 29:45 |  | Ahdia Bacchus |
+| 100-2.1.29.500.124 | 29:47 |  | Ahdia Bacchus |
+| 100-2.1.29.500.125 | 29:145 |  | Ahdia Bacchus, Victor Hernandez |
+| 100-2.1.29.500.126 | 29:187 | never let go | Ahdia Bacchus |
+| 100-2.1.30.500.127 | 30:171 |  | Leah Turner |
+| 100-2.1.30.500.128 | 30:175 | holding them together | Leah Turner |
+| 100-2.1.30.500.129 | 30:177 | thanks her | Leah Turner |
+| 100-2.1.30.500.130 | 30:185 |  | Firas Bacchus |
+| 100-2.1.30.500.131 | 30:189 | "I can't lose any of you, too." | The Go Squad |
+| 100-2.1.30.500.132 | 30:305 | wait on her | The Go Squad |
+| 100-2.1.30.500.133 | 30:307 | "This doesn't work without you, boss" | Ahdia Bacchus |
+| 100-2.1.30.500.134 | 30:319 |  | The Go Squad |
+| 100-2.1.30.500.135 | 30:333 |  | Firas Bacchus |
+| 100-2.1.30.500.136 | 30:341 |  | Ahdia Bacchus |
+| 100-2.1.30.500.137 | 30:355 | thanks her | Ahdia Bacchus |
 
 ## 600 Acts
 
@@ -1054,38 +1057,39 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-2.1.05.610.022 | 5:38 |  | Ruth's tablet |
 | 100-2.1.05.610.023 | 5:42 |  | Ruth's tablet |
 | 100-2.1.05.610.024 | 5:51 |  | Ruth's tablet |
-| 100-2.1.06.610.025 | 6:40 | hands on the lid | The box that holds the Hyper Seed |
-| 100-2.1.07.610.026 | 7:60 | hands them over | Tess Whitford, The squad's infrared goggles |
-| 100-2.1.09.610.027 | 9:17 |  | Ruth's phone, The utility belts |
-| 100-2.1.09.610.028 | 9:32 |  | The hydration pack, The utility belts |
-| 100-2.1.09.610.029 | 9:62 | orders eyes on | The squad's ham radios |
-| 100-2.1.09.610.030 | 9:67 |  | The squad's ham radios |
-| 100-2.1.10.610.031 | 10:22 |  | The squad's ham radios |
-| 100-2.1.10.610.032 | 10:27 |  | Ruth's binoculars |
-| 100-2.1.10.610.033 | 10:29 | calls the retreat | The squad's ham radios |
-| 100-2.1.10.610.034 | 10:40 |  | You don't have to fix things for others |
-| 100-2.1.10.610.035 | 10:41 | calls Night Knight | The squad's ham radios |
-| 100-2.1.10.610.036 | 10:49 |  | The squad's ham radios |
-| 100-2.1.10.610.037 | 10:60 |  | Ruth's binoculars |
-| 100-2.1.12.610.038 | 12:15 | turns it off | The gym's wall TV |
-| 100-2.1.13.610.039 | 13:87 | in the footage |  |
-| 100-2.1.14b.610.040 | 14b:81 |  | Ruth's binoculars |
-| 100-2.1.17.610.041 | 17:121 |  |  |
-| 100-2.1.18.610.042 | 18:1 |  | The warehouse schematics |
-| 100-2.1.18.610.043 | 18:41 | checks comms | The squad's ham radios |
-| 100-2.1.18.610.044 | 18:45 |  | "No better place, no better time" |
-| 100-2.1.18.610.045 | 18:57 | trusts the patient over the chart | Medicine |
-| 100-2.1.18.610.046 | 18:113 |  | You don't have to fix things for others |
-| 100-2.1.18.610.047 | 18:121 |  | The squad's ham radios |
-| 100-2.1.19.610.048 | 19:95 | nothing helps | Ruth's field kit |
-| 100-2.1.20.610.049 | 20:187 |  | The hard case of vials |
-| 100-2.1.20.610.050 | 20:275 | first dose given | CR-7 Temporal Variant |
-| 100-2.1.21.610.051 | 21:45 |  |  |
-| 100-2.1.22.610.052 | 22:33 |  |  |
-| 100-2.1.22.610.053 | 22:183 |  | "No better place, no better time" |
-| 100-2.1.23.610.054 | 23:65 |  | Jericho's file |
-| 100-2.1.23.610.055 | 23:69 |  | Avoidance vs action |
-| 100-2.1.30.610.056 | 30:325 | a harness she rebuilt | The ropes, zip ties and chains |
+| 100-2.1.05.610.025 | 5:58 |  | Firas Bacchus |
+| 100-2.1.06.610.026 | 6:40 | hands on the lid | The box that holds the Hyper Seed |
+| 100-2.1.07.610.027 | 7:60 | hands them over | Tess Whitford, The squad's infrared goggles |
+| 100-2.1.09.610.028 | 9:17 |  | Ruth's phone, The utility belts |
+| 100-2.1.09.610.029 | 9:32 |  | The hydration pack, The utility belts |
+| 100-2.1.09.610.030 | 9:62 | orders eyes on | The squad's ham radios |
+| 100-2.1.09.610.031 | 9:67 |  | The squad's ham radios |
+| 100-2.1.10.610.032 | 10:22 |  | The squad's ham radios |
+| 100-2.1.10.610.033 | 10:27 |  | Ruth's binoculars |
+| 100-2.1.10.610.034 | 10:29 | calls the retreat | The squad's ham radios |
+| 100-2.1.10.610.035 | 10:40 |  | You don't have to fix things for others |
+| 100-2.1.10.610.036 | 10:41 | calls Night Knight | The squad's ham radios |
+| 100-2.1.10.610.037 | 10:49 |  | The squad's ham radios |
+| 100-2.1.10.610.038 | 10:60 |  | Ruth's binoculars |
+| 100-2.1.12.610.039 | 12:15 | turns it off | The gym's wall TV |
+| 100-2.1.13.610.040 | 13:87 | in the footage |  |
+| 100-2.1.14b.610.041 | 14b:81 |  | Ruth's binoculars |
+| 100-2.1.17.610.042 | 17:121 |  |  |
+| 100-2.1.18.610.043 | 18:1 |  | The warehouse schematics |
+| 100-2.1.18.610.044 | 18:41 | checks comms | The squad's ham radios |
+| 100-2.1.18.610.045 | 18:45 |  | "No better place, no better time" |
+| 100-2.1.18.610.046 | 18:57 | trusts the patient over the chart | Medicine |
+| 100-2.1.18.610.047 | 18:113 |  | You don't have to fix things for others |
+| 100-2.1.18.610.048 | 18:121 |  | The squad's ham radios |
+| 100-2.1.19.610.049 | 19:95 | nothing helps | Ruth's field kit |
+| 100-2.1.20.610.050 | 20:187 |  | The hard case of vials |
+| 100-2.1.20.610.051 | 20:275 | first dose given | CR-7 Temporal Variant |
+| 100-2.1.21.610.052 | 21:45 |  |  |
+| 100-2.1.22.610.053 | 22:33 |  |  |
+| 100-2.1.22.610.054 | 22:183 |  | "No better place, no better time" |
+| 100-2.1.23.610.055 | 23:65 |  | Jericho's file |
+| 100-2.1.23.610.056 | 23:69 |  | Avoidance vs action |
+| 100-2.1.30.610.057 | 30:325 | a harness she rebuilt | The ropes, zip ties and chains |
 
 ## 620 Knows
 

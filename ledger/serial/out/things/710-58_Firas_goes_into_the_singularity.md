@@ -1,6 +1,6 @@
 # 710-58 Firas goes into the singularity
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: SEC-FIRAS-S-FATE.
 
 | Concept | Book 1 count |
 |---|---|

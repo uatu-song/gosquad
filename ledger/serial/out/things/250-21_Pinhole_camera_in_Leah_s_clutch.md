@@ -1,10 +1,10 @@
 # 250-21 Pinhole camera in Leah's clutch
 
-Tech: surveillance and communications.
+Tech: surveillance and communications. Named code in the ledgers: ITM-LEAH-CLUTCH-CAMERA.
 
 | Concept | Book 1 count |
 |---|---|
-| 610 Used | 4 |
+| 610 Used | 6 |
 
 ## 610 Used
 
@@ -14,3 +14,5 @@ Tech: surveillance and communications.
 | 250-21.1.21.610.002 | 21:135 |  |  |
 | 250-21.1.21.610.003 | 21:189 |  |  |
 | 250-21.1.21.610.004 | 21:253 |  |  |
+| 250-21.1.21.610.005 | 21:279 |  |  |
+| 250-21.1.22.610.006 | 22:7 |  |  |

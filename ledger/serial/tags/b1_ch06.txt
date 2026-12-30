@@ -40,3 +40,12 @@ say 43 whguard
 41 whguard act catches them
 42 whguard,gun1 use trains it on both
 43 whguard act orders hands up
+# second pass: things on the line that the first pass left out
+7 warehouse use
+8 warehouse use
+10 ruth look hood up
+12 warehouse use
+17 warehouse use
+23 warehouse use
+31 warehouse use
+41 warehouse use

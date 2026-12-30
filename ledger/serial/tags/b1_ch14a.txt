@@ -61,3 +61,16 @@
 123 timepower limit emotion triggers, calm releases
 125 firas body rolls over asleep
 127 mug use; ahdia act decides to learn control; ahdia feel afraid of freezing him to death; ahdia,firas bond; ahdia look; clock when that night
+# second pass: things on the line that the first pass left out
+15 parentsgone use
+23 acadroof use
+33 acadroof use
+63 warehouse use
+73 timepower use
+75 drone use
+77 timepower use
+61 drone use
+5 drone use
+45 coffeecups use
+47 coffeecups use
+97 lifeforce use

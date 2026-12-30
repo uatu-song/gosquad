@@ -1,6 +1,6 @@
 # 330-7 The raid paperwork
 
-Props: phones, drives, documents.
+Props: phones, drives, documents. Named code in the ledgers: ITM-CCPD-RAID-PAPERWORK, SEC-CCPD-PLANS-TO-RAID-THE-OLD-CALEDONIA-COM.
 
 | Concept | Book 1 count |
 |---|---|

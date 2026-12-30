@@ -6,6 +6,7 @@ Abilities: powers.
 |---|---|
 | 200 Fact | 2 |
 | 300 Uses ability | 6 |
+| 610 Used | 3 |
 
 ## 200 Fact
 
@@ -24,3 +25,11 @@ Abilities: powers.
 | 610-7.1.16.300.004 | 16:77 |  | Ahdia Bacchus |
 | 610-7.1.16.300.005 | 16:139 | layered across the whole team | Ahdia Bacchus |
 | 610-7.1.20.300.006 | 20:131 | two-meter sleeve, arm travels four times its hinge | The FAERIS unit in the test chamber |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 610-7.1.17.610.001 | 17:197 |  |  |
+| 610-7.1.20.610.002 | 20:131 |  |  |
+| 610-7.1.20.610.003 | 20:133 |  |  |

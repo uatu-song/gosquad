@@ -1,12 +1,12 @@
 # 410-22 The community center, Old Caledonia
 
-Places: city and public. Older codex code: LOC-COMMUNITY-CENTER.
+Places: city and public. Named code in the ledgers: LOC-OLD-CALEDONIA.
 
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 5 |
 | 200 Fact | 1 |
-| 610 Used | 4 |
+| 610 Used | 5 |
 | 640 Payoff | 1 |
 
 ## 110 Named
@@ -27,6 +27,7 @@ Places: city and public. Older codex code: LOC-COMMUNITY-CENTER.
 | 410-22.1.16.610.002 | 16:41 |  |  |
 | 410-22.1.16.610.003 | 16:83 |  |  |
 | 410-22.1.16.610.004 | 16:139 |  |  |
+| 410-22.1.16.610.005 | 16:141 |  |  |
 
 ## 640 Payoff
 

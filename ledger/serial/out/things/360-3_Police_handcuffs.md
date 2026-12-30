@@ -1,6 +1,6 @@
 # 360-3 Police handcuffs
 
-Props: restraints and fixtures.
+Props: restraints and fixtures. Named code in the ledgers: ITM-OFFICERS-HANDCUFFS.
 
 | Concept | Book 1 count |
 |---|---|

@@ -7,7 +7,7 @@ Places: CADENS sites.
 | 110 Named | 1 |
 | 200 Fact | 2 |
 | 210 Looks | 2 |
-| 610 Used | 1 |
+| 610 Used | 2 |
 
 ## 110 Named
 
@@ -32,3 +32,4 @@ Places: CADENS sites.
 | Code | Line | What | With |
 |---|---|---|---|
 | 440-7.1.15.610.001 | 15:295 |  |  |
+| 440-7.1.16.610.002 | 16:147 |  |  |

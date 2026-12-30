@@ -1,6 +1,6 @@
 # 710-49 Kain takes the Heart
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: SEC-KAIN-FUSED-WITH-THE-TAMOIS-HEART.
 
 | Concept | Book 1 count |
 |---|---|

@@ -1,6 +1,6 @@
 # 450-2 Kain's office over the city
 
-Places: Kain's sites.
+Places: Kain's sites. Named code in the ledgers: LOC-KAIN-TOWER.
 
 | Concept | Book 1 count |
 |---|---|

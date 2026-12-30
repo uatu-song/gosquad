@@ -1,6 +1,6 @@
 # 210-5 AR-Ryu
 
-Tech: FAERIS and its parts. Older codex code: CHR-AR-RYU.
+Tech: FAERIS and its parts. Named code in the ledgers: CHR-AR-RYU.
 
 | Concept | Book 1 count |
 |---|---|

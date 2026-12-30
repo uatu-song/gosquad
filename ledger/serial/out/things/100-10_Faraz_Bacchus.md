@@ -1,6 +1,6 @@
 # 100-10 Faraz Bacchus
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-FARAZ.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-FARAZ.
 
 | Concept | Book 1 count |
 |---|---|
@@ -10,9 +10,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 240 Mind | 1 |
 | 300 Uses ability | 3 |
 | 400 Speaks | 20 |
-| 500 Relationship | 16 |
+| 500 Relationship | 17 |
 | 600 Acts | 11 |
-| 610 Used | 2 |
+| 610 Used | 6 |
 | 630 Setup | 3 |
 
 ## 100 On the page
@@ -85,17 +85,18 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-10.1.02.500.003 | 2:17 | "my king and queen" | Ahdia Bacchus, Firas Bacchus |
 | 100-10.1.02.500.004 | 2:18 | gentle doubt | Naima Bacchus |
 | 100-10.1.02.500.005 | 2:22 |  | Ahdia Bacchus, Firas Bacchus |
-| 100-10.1.02.500.006 | 2:34 | a look between them | Naima Bacchus |
-| 100-10.1.02.500.007 | 2:47 | examines each stick | Firas Bacchus |
-| 100-10.1.02.500.008 | 2:48 | praise | Firas Bacchus |
-| 100-10.1.02.500.009 | 2:61 | proud of her | Ahdia Bacchus |
-| 100-10.1.02.500.010 | 2:64 | teases him | Naima Bacchus |
-| 100-10.1.02.500.011 | 2:70 | works for him or her | The person who sent the Bacchuses to Montana |
-| 100-10.1.02.500.012 | 2:72 |  | Naima Bacchus |
-| 100-10.1.02.500.013 | 2:75 | carries her | Ahdia Bacchus |
-| 100-10.1.02.500.014 | 2:77 | tucks her in | Ahdia Bacchus |
-| 100-10.1.02.500.015 | 2:79 | "you are already trapped in one event horizon" | Ahdia Bacchus |
-| 100-10.1.03.500.016 | 3:9 | thought it trivial | Naima Bacchus |
+| 100-10.1.02.500.006 | 2:23 |  | Ahdia Bacchus |
+| 100-10.1.02.500.007 | 2:34 | a look between them | Naima Bacchus |
+| 100-10.1.02.500.008 | 2:47 | examines each stick | Firas Bacchus |
+| 100-10.1.02.500.009 | 2:48 | praise | Firas Bacchus |
+| 100-10.1.02.500.010 | 2:61 | proud of her | Ahdia Bacchus |
+| 100-10.1.02.500.011 | 2:64 | teases him | Naima Bacchus |
+| 100-10.1.02.500.012 | 2:70 | works for him or her | The person who sent the Bacchuses to Montana |
+| 100-10.1.02.500.013 | 2:72 |  | Naima Bacchus |
+| 100-10.1.02.500.014 | 2:75 | carries her | Ahdia Bacchus |
+| 100-10.1.02.500.015 | 2:77 | tucks her in | Ahdia Bacchus |
+| 100-10.1.02.500.016 | 2:79 | "you are already trapped in one event horizon" | Ahdia Bacchus |
+| 100-10.1.03.500.017 | 3:9 | thought it trivial | Naima Bacchus |
 
 ## 600 Acts
 
@@ -119,6 +120,10 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|---|---|
 | 100-10.1.02.610.001 | 2:11 | drives; found the axe | The Army truck, Cambodia, The battle axe from Cambodia |
 | 100-10.1.02.610.002 | 2:80 | setting up | Naima Bacchus, The parents' excavation equipment |
+| 100-10.1.02.610.003 | 2:93 |  |  |
+| 100-10.1.03.610.004 | 3:6 |  | Naima Bacchus |
+| 100-10.1.03.610.005 | 3:10 |  |  |
+| 100-10.1.03.610.006 | 3:23 |  | Naima Bacchus |
 
 ## 630 Setup
 

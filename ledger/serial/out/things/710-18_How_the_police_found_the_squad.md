@@ -1,6 +1,6 @@
 # 710-18 How the police found the squad
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-WHO-LEAKED-THE-TEAM-LOCATIONS, SEC-WHO-FED-THE-POLICE-THE-TEAM-S-LOCATIONS.
 
 | Concept | Book 1 count |
 |---|---|

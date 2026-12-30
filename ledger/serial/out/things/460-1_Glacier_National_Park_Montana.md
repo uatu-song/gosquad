@@ -1,6 +1,6 @@
 # 460-1 Glacier National Park, Montana
 
-Places: outside Caledonia.
+Places: outside Caledonia. Named code in the ledgers: LOC-MONTANA.
 
 | Concept | Book 1 count |
 |---|---|

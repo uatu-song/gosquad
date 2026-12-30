@@ -1,11 +1,12 @@
 # 610-12 Ruth's callouts
 
-Abilities: powers.
+Abilities: powers. Named code in the ledgers: THR-DOES-RUTH-HAVE-A-POWER, SEC-WHETHER-RUTH-HAS-A-POWER-OF-HER-OWN.
 
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 1 |
 | 300 Uses ability | 6 |
+| 610 Used | 1 |
 | 620 Knows | 1 |
 | 630 Setup | 2 |
 | 800 Theme | 1 |
@@ -26,6 +27,12 @@ Abilities: powers.
 | 610-12.1.18.300.004 | 18:71 |  | Ruth Carter |
 | 610-12.1.26.300.005 | 26:29 |  | Ruth Carter |
 | 610-12.1.26.300.006 | 26:175 | coordinating | Ruth Carter |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 610-12.1.16.610.001 | 16:139 |  |  |
 
 ## 620 Knows
 

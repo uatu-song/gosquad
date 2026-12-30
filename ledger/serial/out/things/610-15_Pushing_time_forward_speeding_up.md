@@ -1,6 +1,6 @@
 # 610-15 Pushing time forward (speeding up)
 
-Abilities: powers.
+Abilities: powers. Named code in the ledgers: SEC-AHDIA-CAN-ALSO-ACCELERATE-TIME.
 
 | Concept | Book 1 count |
 |---|---|

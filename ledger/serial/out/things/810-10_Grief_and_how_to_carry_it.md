@@ -1,6 +1,6 @@
 # 810-10 Grief and how to carry it
 
-Themes. Older codex code: THM-GRIEF-AND-HOW-TO-CARRY-IT.
+Themes. Named code in the ledgers: THM-GRIEF-AND-HOW-TO-CARRY-IT.
 
 | Concept | Book 1 count |
 |---|---|

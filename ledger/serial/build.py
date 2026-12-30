@@ -14,6 +14,9 @@ def path(c):
 CH=[str(i) for i in range(1,14)]+['14a','14b']+[str(i) for i in range(15,31)]
 lab=lambda c: c.zfill(2) if c.isdigit() else c
 norm=lambda s:s.replace('’',"'").replace('‘',"'").replace('\u00a0',' ')
+# a name that starts lower-case also matches at the start of a sentence
+def alt(a):
+    a=re.escape(norm(a));return f'[{a[0]}{a[0].upper()}]{a[1:]}' if a[0].islower() else a
 bad=[]
 reg={}
 for l in open(H+'/register.txt'):
@@ -22,9 +25,9 @@ for l in open(H+'/register.txt'):
     if k in reg:bad.append('DUP KEY '+k)
     if int(s) not in SH:bad.append('SHELF? '+l)
     reg[k]=dict(shelf=int(s),name=n,old=old,al=[a for a in al.split('/') if a])
-by_old={v['old']:k for k,v in reg.items() if v['old']}
+by_old={c:k for k,v in reg.items() for c in v['old'].split()}
 for k,v in reg.items():
-    v['re']=re.compile(r"(?<![\w-])(?:"+'|'.join(re.escape(norm(a)) for a in v['al'])+r")(?![\w])") if v['al'] else None
+    v['re']=re.compile(r"(?<![\w-])(?:"+'|'.join(alt(a) for a in v['al'])+r")(?![\w])") if v['al'] else None
 bank=collections.defaultdict(list)
 for l in open(R+'/ledger/DIALOGUE_BANK.jsonl'):
     r=json.loads(l)
@@ -109,7 +112,7 @@ for k in S:
     v=reg[k];g=collections.defaultdict(list)
     for o in per[k]:g[o[2]].append(o)
     fn=re.sub(r'[^A-Za-z0-9]+','_',v['name']).strip('_')[:50]
-    t=[f"# {code(k)} {v['name']}",'',f"{SH[v['shelf']]}."+(f" Older codex code: {v['old']}." if v['old'] else ''),'','| Concept | Book 1 count |','|---|---|']+[f'| {co} {CN[co]} | {len(g[co])} |' for co in sorted(g)]
+    t=[f"# {code(k)} {v['name']}",'',f"{SH[v['shelf']]}."+(f" Named code in the ledgers: {v['old'].replace(' ',', ')}." if v['old'] else ''),'','| Concept | Book 1 count |','|---|---|']+[f'| {co} {CN[co]} | {len(g[co])} |' for co in sorted(g)]
     for co in sorted(g):
         t+=['',f'## {co} {CN[co]}','']
         if co==110:t.append(', '.join(f'{o[3]}:{o[4]}' for o in g[co]))
@@ -126,6 +129,8 @@ for k in S:
     c=collections.Counter(o[2] for o in per[k]);o=per[k][0]
     t.append(f"| {code(k)} | {v['name']} | {o[3]}:{o[4]} | "+' | '.join(str(c[u] or '') for u in us)+' |')
 open(H+'/out/BOOK_1_COUNTS.md','w').write('\n'.join(t)+'\n')
+x=[(c,k) for k in S for c in reg[k]['old'].split()]
+open(H+'/out/NAMED_CODES.md','w').write('# Named code to number\n\nThe other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row here.\n\n| Named code | Number | Thing |\n|---|---|---|\n'+''.join(f"| {c} | {code(k)} | {reg[k]['name']} |\n" for c,k in sorted(x)))
 un=[k for k in reg if k not in first]
 print('chapters',len(cov),'rows',len(out),'things',len(S),'| last chapters',cov[-4:])
 if un:print('never appear yet:',un)

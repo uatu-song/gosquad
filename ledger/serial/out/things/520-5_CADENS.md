@@ -1,6 +1,6 @@
 # 520-5 CADENS
 
-Organizations: police, military, government. Older codex code: ORG-CADENS.
+Organizations: police, military, government. Named code in the ledgers: ORG-CADENS, SEC-CADENS.
 
 | Concept | Book 1 count |
 |---|---|
@@ -8,7 +8,7 @@ Organizations: police, military, government. Older codex code: ORG-CADENS.
 | 200 Fact | 18 |
 | 500 Relationship | 3 |
 | 600 Acts | 2 |
-| 610 Used | 7 |
+| 610 Used | 8 |
 | 620 Knows | 4 |
 | 630 Setup | 4 |
 | 800 Theme | 13 |
@@ -62,10 +62,11 @@ Organizations: police, military, government. Older codex code: ORG-CADENS.
 | 520-5.1.13.610.001 | 13:15 | named |  |
 | 520-5.1.13.610.002 | 13:153 |  |  |
 | 520-5.1.17.610.003 | 17:135 |  |  |
-| 520-5.1.30.610.004 | 30:87 |  |  |
-| 520-5.1.30.610.005 | 30:93 |  |  |
-| 520-5.1.30.610.006 | 30:361 |  |  |
-| 520-5.1.30.610.007 | 30:425 |  |  |
+| 520-5.1.19.610.004 | 19:127 |  |  |
+| 520-5.1.30.610.005 | 30:87 |  |  |
+| 520-5.1.30.610.006 | 30:93 |  |  |
+| 520-5.1.30.610.007 | 30:361 |  |  |
+| 520-5.1.30.610.008 | 30:425 |  |  |
 
 ## 620 Knows
 

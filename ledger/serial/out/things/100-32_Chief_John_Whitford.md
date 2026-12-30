@@ -1,11 +1,11 @@
 # 100-32 Chief John Whitford
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-WHITFORD.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-WHITFORD.
 
 | Concept | Book 1 count |
 |---|---|
 | 100 On the page | 3 |
-| 110 Named | 23 |
+| 110 Named | 24 |
 | 200 Fact | 5 |
 | 210 Looks | 2 |
 | 240 Mind | 8 |
@@ -27,7 +27,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 ## 110 Named
 
-9:11, 9:15, 14b:115, 14b:217, 14b:225, 14b:229, 14b:235, 15:5, 17:13, 17:19, 17:33, 17:49, 17:51, 17:59, 17:61, 17:71, 17:77, 17:131, 17:151, 17:155, 17:157, 17:223, 17:245
+9:11, 9:15, 14b:115, 14b:217, 14b:225, 14b:229, 14b:235, 15:5, 17:13, 17:19, 17:33, 17:49, 17:51, 17:59, 17:61, 17:69, 17:71, 17:77, 17:131, 17:151, 17:155, 17:157, 17:223, 17:245
 
 ## 200 Fact
 

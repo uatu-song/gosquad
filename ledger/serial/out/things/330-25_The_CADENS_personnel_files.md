@@ -1,6 +1,6 @@
 # 330-25 The CADENS personnel files
 
-Props: phones, drives, documents.
+Props: phones, drives, documents. Named code in the ledgers: ITM-CADENS-PERSONNEL-FILES-ON-THE-TEAM.
 
 | Concept | Book 1 count |
 |---|---|

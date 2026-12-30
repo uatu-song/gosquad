@@ -1,6 +1,6 @@
 # 410-1 Caledonia
 
-Places: city and public. Older codex code: LOC-CALEDONIA.
+Places: city and public. Named code in the ledgers: LOC-CALEDONIA.
 
 | Concept | Book 1 count |
 |---|---|

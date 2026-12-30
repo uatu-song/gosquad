@@ -144,3 +144,25 @@
 291 ruth act waits
 293 donttell setup; ahdia,secrets theme "Don't tell him"; ahdia,firas bond
 295 ruth,donttell know keeps it, doesn't ask who; ahdia feel waiting; ahdia body outcome unknown; clock when a few hours to know; quietmachines use
+# second pass: things on the line that the first pass left out
+25 seedspread use
+37 seedspread use
+39 seedspread use
+65 warehouse use
+91 cr7tv use
+95 timepower use
+131 dilation use
+133 dilation use
+135 ahdiahelped use
+143 ahdiahelped use
+183 quietmachines use
+215 ahdiahelped use
+227 penthouse use
+233 patientroom use
+235 ahdiahelped use
+243 hospital use
+247 hospital use
+249 cr7tv use
+251 cr7tv use
+271 cr7tv use
+295 quietmachines use

@@ -1,6 +1,6 @@
 @1-27 ahdia,ryu;29-119 ahdia,bourn;125-193 ruth,victor,leah,tess,ben;191-193 ahdia;197-281 ryu,bourn;285-319 ahdia,ruth,victor,leah,tess,ben;323-357 ruth,victor,leah,tess,ben;359-363 ahdia;349-361 storerobber;367-453 kain;379-381 aides;379-379 elevguard;391-451 caller
 say 121 intercomvoice
-say 381 aides
+say 381 clearaide
 say 339 ben,victor,leah,tess
 say 427 -
 1 ahdia act forehead on the glass; opscenter look glass floor to ceiling, four hundred feet down; ahdia feel low
@@ -23,7 +23,7 @@ say 427 -
 35 bourn act
 37 ahdia feel sarcastic
 39 bourn act
-41 bourn act gives condolences; firasgone use
+41 bournfolder use; bourn act gives condolences; firasgone use
 43 ahdia feel flat
 45 ahdia act
 47 ahdia feel flat; cadens,instfail theme sympathy like a form
@@ -129,7 +129,7 @@ say 427 -
 251 heart use; ryu know has footage and readings; livefeeds use
 253 kain,impunity theme lawyers and a story; bourn act
 255 kain,impunity theme "We can't touch him."; ryu act
-257 lateauth look one sheet with a rare seal; clock when twice in three years; ryu,lateauth know
+257 bournfolder use; lateauth look one sheet with a rare seal; clock when twice in three years; ryu,lateauth know
 259 lateauth use; warrant pay; ryu act
 261 lateauth use; warrant pay; clock when requested six hours before; auerbach use; bourn act
 263 lateauth fact came fourteen hours after the event; clock when forty-seven minutes ago; cadens,instfail theme; warrant pay; bourn act
@@ -188,11 +188,11 @@ say 427 -
 375 kaincampaign use thirty cameras, polling; mansion fact insured; kain know
 377 kain act
 379 aides act; elevguard act steps aside; elevguard look gray uniform
-381 aides act
+381 clearaide act reports by earpiece
 383 tankroom fact four levels on no drawing, forty-seven seconds down; kain act; clock when forty-seven seconds
 385 tankroom look a seamless white corridor; kain know priced it
 387 kainclones pay; kaincopies look nine, young, forty, fifty, heavier; tankroom look rows of glass, green light; kaincopies body asleep
-389 emptytank look dry, number stenciled; kain47 body lost; kainclones pay; kain feel an acceptable loss
+389 kain47 use; emptytank look dry, number stenciled; kain47 body lost; kainclones pay; kain feel an acceptable loss
 391 caller act
 393 caller look white coat, no badge, ageless, proportions a degree off; caller act appears
 395 kain47 fact the best integration; kainclones use; kain act
@@ -204,7 +204,7 @@ say 427 -
 407 caller act
 409 kain47 feel thought he was special; caller act; heart use
 411 heart use; kain act
-413 moreshearts setup; heart fact three more in storage; clock when within a week; caller act
+413 hearts3 use; moreshearts setup; heart fact three more in storage; clock when within a week; caller act
 415 caller act
 417 kain act
 419 caller know Ahdia saw Bellatrix; hallwaysaw use; auerbach use; bellatrix use
@@ -225,3 +225,17 @@ say 427 -
 449 electionplan setup; caller act gives the orders; kain,caller bond; kaincampaign use; ahdia use
 451 caller act leaves; tankroom use
 453 kaincopies body asleep, waiting to be worn; kain act stands among them; kainclones use; tankroom use
+# second pass: things on the line that the first pass left out
+23 timepower use
+181 pajamas use
+229 autoinj use
+253 temporalistlore use
+281 timepower use
+293 ccpd use
+313 ccpd use; coldwar use
+337 ccpd use
+353 flightroof2 use
+325 flightroof2 use
+359 bourncraft use
+361 livefeeds use
+385 tankroom use

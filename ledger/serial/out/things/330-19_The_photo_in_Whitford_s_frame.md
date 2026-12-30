@@ -1,6 +1,6 @@
 # 330-19 The photo in Whitford's frame
 
-Props: phones, drives, documents.
+Props: phones, drives, documents. Named code in the ledgers: ITM-PHOTO-IN-TESS-FATHER-PICTURE-FRAME.
 
 | Concept | Book 1 count |
 |---|---|

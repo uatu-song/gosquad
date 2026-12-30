@@ -1,6 +1,6 @@
 # 710-11 How the squad survived the rocket
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: SEC-WHO-SAVED-THE-TEAM-AT-THE-WAREHOUSE-AND.
 
 | Concept | Book 1 count |
 |---|---|

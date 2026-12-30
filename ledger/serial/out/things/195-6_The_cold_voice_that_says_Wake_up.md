@@ -1,6 +1,6 @@
 # 195-6 The cold voice that says "Wake up"
 
-Beings that are not people.
+Beings that are not people. Named code in the ledgers: SEC-UNKNOWN-VOICE-WOKE-AHDIA.
 
 | Concept | Book 1 count |
 |---|---|

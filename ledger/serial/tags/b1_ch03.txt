@@ -79,3 +79,17 @@
 84 firas body stable; ruth act checks his pulse; cr7 fact working, less than hoped; clock when pulse every twenty minutes for hours
 85 ahdia act asks if he's okay
 86 firas body alive; ruth act counts his pulse; clock when before morning
+# second pass: things on the line that the first pass left out
+10 faraz use
+33 towel use; firasshot use
+36 hospital use
+37 hospital use
+39 hospital use
+42 hospital use
+43 hospital use; parkour use
+45 firas body gunshot wound
+6 faraz,naima use
+23 faraz,naima use
+42 archaeology use
+25 elevbutton use
+82 ahdia,ruth bond

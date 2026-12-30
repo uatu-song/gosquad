@@ -1,6 +1,6 @@
 # 330-5 Ruth's tablet
 
-Props: phones, drives, documents.
+Props: phones, drives, documents. Named code in the ledgers: ITM-RUTH-TABLET.
 
 | Concept | Book 1 count |
 |---|---|

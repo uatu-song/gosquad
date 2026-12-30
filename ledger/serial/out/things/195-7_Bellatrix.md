@@ -1,6 +1,6 @@
 # 195-7 Bellatrix
 
-Beings that are not people.
+Beings that are not people. Named code in the ledgers: CHR-BELLATRIX.
 
 | Concept | Book 1 count |
 |---|---|

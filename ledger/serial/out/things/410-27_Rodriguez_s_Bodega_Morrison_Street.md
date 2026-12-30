@@ -1,6 +1,6 @@
 # 410-27 Rodriguez's Bodega, Morrison Street
 
-Places: city and public. Older codex code: LOC-RODRIGUEZ-BODEGA.
+Places: city and public. Named code in the ledgers: LOC-RODRIGUEZ-BODEGA.
 
 | Concept | Book 1 count |
 |---|---|

@@ -1,6 +1,6 @@
 # 100-20 Victor Hernandez
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-VICTOR.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-VICTOR.
 
 | Concept | Book 1 count |
 |---|---|

@@ -1,6 +1,6 @@
 # 320-1 The battle axe from Cambodia
 
-Props: artifacts.
+Props: artifacts. Named code in the ledgers: ITM-CAMBODIAN-BATTLE-AXE.
 
 | Concept | Book 1 count |
 |---|---|

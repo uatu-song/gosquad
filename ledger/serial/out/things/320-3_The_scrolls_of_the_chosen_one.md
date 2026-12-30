@@ -1,6 +1,6 @@
 # 320-3 The scrolls of the chosen one
 
-Props: artifacts.
+Props: artifacts. Named code in the ledgers: ITM-CHOSEN-ONE-ARTIFACTS.
 
 | Concept | Book 1 count |
 |---|---|

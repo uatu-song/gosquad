@@ -85,3 +85,13 @@ say 80 vanmom
 79 cop_driver,instfail theme obstruction
 80 vanmom act refuses
 81 cop_driver,coppistols use points it at the driver; vankid feel cries; ccpd,instfail theme
+# second pass: things on the line that the first pass left out
+5 warehouse use
+8 kaincampaign use
+12 kaincampaign use
+18 warehouse use
+28 patrolroof use
+40 warehouse use
+50 squadmasks use; patrolroof use
+76 minivan use
+81 radio,gopro use; coppistols use

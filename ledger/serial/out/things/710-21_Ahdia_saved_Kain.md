@@ -1,6 +1,6 @@
 # 710-21 Ahdia saved Kain
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: SEC-AHDIA-SAVED-KAIN-FROM-THE-WAREHOUSE-BLAS.
 
 | Concept | Book 1 count |
 |---|---|

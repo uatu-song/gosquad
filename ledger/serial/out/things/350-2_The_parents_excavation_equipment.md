@@ -1,6 +1,6 @@
 # 350-2 The parents' excavation equipment
 
-Props: personal and household.
+Props: personal and household. Named code in the ledgers: ITM-PARENTS-EXCAVATION-EQUIPMENT.
 
 | Concept | Book 1 count |
 |---|---|

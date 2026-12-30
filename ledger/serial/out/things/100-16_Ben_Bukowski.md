@@ -1,6 +1,6 @@
 # 100-16 Ben Bukowski
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-BEN.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-BEN.
 
 | Concept | Book 1 count |
 |---|---|
@@ -15,7 +15,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 400 Speaks | 72 |
 | 500 Relationship | 16 |
 | 600 Acts | 53 |
-| 610 Used | 13 |
+| 610 Used | 14 |
 | 620 Knows | 6 |
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
@@ -314,6 +314,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-16.1.22.610.011 | 22:101 | downloaded | Data drives |
 | 100-16.1.23.610.012 | 23:149 | won't ask someone to die for them | You don't have to fix things for others |
 | 100-16.1.23.610.013 | 23:219 |  | CADENS armor cases for the squad |
+| 100-16.1.25.610.014 | 25:11 |  | Leah Turner |
 
 ## 620 Knows
 

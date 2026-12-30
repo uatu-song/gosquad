@@ -1,6 +1,6 @@
 # 100-21 Leah Turner
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-LEAH.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-LEAH.
 
 | Concept | Book 1 count |
 |---|---|
@@ -15,7 +15,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 400 Speaks | 94 |
 | 500 Relationship | 53 |
 | 600 Acts | 57 |
-| 610 Used | 22 |
+| 610 Used | 23 |
 | 620 Knows | 6 |
 | 630 Setup | 1 |
 | 640 Payoff | 1 |
@@ -446,7 +446,8 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-21.1.22.610.019 | 22:47 |  | The chair armrests |
 | 100-21.1.22.610.020 | 22:49 |  | The drape |
 | 100-21.1.22.610.021 | 22:65 | a rifle as leverage | The mansion guards' weapons |
-| 100-21.1.28.610.022 | 28:39 | derby instinct | Caledonia Roller Derby team |
+| 100-21.1.25.610.022 | 25:11 |  | Ben Bukowski |
+| 100-21.1.28.610.023 | 28:39 | derby instinct | Caledonia Roller Derby team |
 
 ## 620 Knows
 

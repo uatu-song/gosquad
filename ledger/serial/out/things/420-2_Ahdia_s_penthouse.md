@@ -1,13 +1,13 @@
 # 420-2 Ahdia's penthouse
 
-Places: homes. Older codex code: LOC-PENTHOUSE.
+Places: homes. Named code in the ledgers: LOC-PENTHOUSE, ITM-AHDIA-PENTHOUSE.
 
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 9 |
 | 200 Fact | 5 |
 | 210 Looks | 2 |
-| 610 Used | 16 |
+| 610 Used | 19 |
 
 ## 110 Named
 
@@ -49,4 +49,7 @@ Places: homes. Older codex code: LOC-PENTHOUSE.
 | 420-2.1.14b.610.013 | 14b:237 | thirty-four flights |  |
 | 420-2.1.15.610.014 | 15:295 |  |  |
 | 420-2.1.15.610.015 | 15:297 |  |  |
-| 420-2.1.30.610.016 | 30:167 |  |  |
+| 420-2.1.20.610.016 | 20:227 |  |  |
+| 420-2.1.25.610.017 | 25:65 |  |  |
+| 420-2.1.29.610.018 | 29:119 |  |  |
+| 420-2.1.30.610.019 | 30:167 |  |  |

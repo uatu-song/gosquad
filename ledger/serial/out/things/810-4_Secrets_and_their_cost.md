@@ -1,6 +1,6 @@
 # 810-4 Secrets and their cost
 
-Themes. Older codex code: THM-SECRETS-AND-THEIR-COST.
+Themes. Named code in the ledgers: THM-SECRETS-AND-THEIR-COST.
 
 | Concept | Book 1 count |
 |---|---|

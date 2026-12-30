@@ -1,6 +1,6 @@
 # 530-3 TRIOMF
 
-Organizations: business, politics, crime. Older codex code: ORG-TRIOMF.
+Organizations: business, politics, crime. Named code in the ledgers: ORG-TRIOMF.
 
 | Concept | Book 1 count |
 |---|---|

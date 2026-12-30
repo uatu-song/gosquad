@@ -1,6 +1,6 @@
 # 330-13 The VULNERABILITIES document
 
-Props: phones, drives, documents.
+Props: phones, drives, documents. Named code in the ledgers: ITM-CADENS-VULNERABILITIES-DOCUMENT, SEC-CADENS-TECH-VULNERABILITY.
 
 | Concept | Book 1 count |
 |---|---|
@@ -23,7 +23,7 @@ Props: phones, drives, documents.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 330-13.1.17.610.001 | 17:81 |  | Chief John Whitford |
+| 330-13.1.17.610.001 | 17:81 |  | Chief John Whitford, Kain's gray suit and blazer |
 
 ## 630 Setup
 

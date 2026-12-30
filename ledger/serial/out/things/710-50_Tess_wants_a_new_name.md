@@ -1,6 +1,6 @@
 # 710-50 Tess wants a new name
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-TESS-WANTS-A-NEW-NAME.
 
 | Concept | Book 1 count |
 |---|---|

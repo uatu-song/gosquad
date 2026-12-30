@@ -99,3 +99,14 @@
 199 ruth act negotiates as an equal; ruth,secrets theme "No secrets."; ruth feel sees the small difference
 201 bourn act agrees; ryu use will give the tour
 203 bourn setup looks at Ahdia and gets nothing from her own reflection; ahdiadead use; bourn feel unreadable
+# second pass: things on the line that the first pass left out
+61 bridge use
+65 ahdiahelped use; emp use
+69 ahdiahelped use
+75 ahdiahelped use
+83 warehouse use
+113 drone2,livefeeds use
+121 medarms use
+127 cadens use
+161 warehouse use; drone use
+167 ahdiahelped use

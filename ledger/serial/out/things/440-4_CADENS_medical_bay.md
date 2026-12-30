@@ -1,6 +1,6 @@
 # 440-4 CADENS medical bay
 
-Places: CADENS sites.
+Places: CADENS sites. Named code in the ledgers: ITM-CADENS-MEDICAL-BAY.
 
 | Concept | Book 1 count |
 |---|---|

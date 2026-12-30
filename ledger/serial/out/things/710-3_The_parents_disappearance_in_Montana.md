@@ -1,12 +1,12 @@
 # 710-3 The parents' disappearance in Montana
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-BACCHUS-PARENTS, SEC-WHAT-HAPPENED-TO-THE-BACCHUS-PARENTS.
 
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 2 |
 | 600 Acts | 3 |
-| 610 Used | 3 |
+| 610 Used | 6 |
 | 630 Setup | 2 |
 
 ## 200 Fact
@@ -31,6 +31,9 @@ Story: setups and payoffs.
 | 710-3.1.05.610.001 | 5:10 |  |  |
 | 710-3.1.05.610.002 | 5:67 |  |  |
 | 710-3.1.05.610.003 | 5:75 |  |  |
+| 710-3.1.14a.610.004 | 14a:15 |  |  |
+| 710-3.1.14b.610.005 | 14b:177 |  |  |
+| 710-3.1.14b.610.006 | 14b:191 |  |  |
 
 ## 630 Setup
 

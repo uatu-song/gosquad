@@ -1,6 +1,6 @@
 # 610-16 Pushing and pulling at once
 
-Abilities: powers.
+Abilities: powers. Named code in the ledgers: SEC-SEED-CAN-RUN-BOTH-DIRECTIONS-AT-ONCE.
 
 | Concept | Book 1 count |
 |---|---|

@@ -1,6 +1,6 @@
 # 520-1 Caledonia Police (CCPD)
 
-Organizations: police, military, government. Older codex code: ORG-CCPD.
+Organizations: police, military, government. Named code in the ledgers: ORG-CCPD.
 
 | Concept | Book 1 count |
 |---|---|
@@ -8,7 +8,7 @@ Organizations: police, military, government. Older codex code: ORG-CCPD.
 | 200 Fact | 9 |
 | 500 Relationship | 1 |
 | 600 Acts | 4 |
-| 610 Used | 5 |
+| 610 Used | 10 |
 | 620 Knows | 1 |
 | 800 Theme | 18 |
 
@@ -50,10 +50,15 @@ Organizations: police, military, government. Older codex code: ORG-CCPD.
 | Code | Line | What | With |
 |---|---|---|---|
 | 520-1.1.08.610.001 | 8:36 | expected |  |
-| 520-1.1.19.610.002 | 19:107 |  |  |
-| 520-1.1.23.610.003 | 23:201 |  |  |
-| 520-1.1.26.610.004 | 26:7 |  |  |
-| 520-1.1.30.610.005 | 30:125 |  |  |
+| 520-1.1.10.610.002 | 10:60 |  |  |
+| 520-1.1.19.610.003 | 19:107 |  |  |
+| 520-1.1.22.610.004 | 22:177 |  |  |
+| 520-1.1.23.610.005 | 23:201 |  |  |
+| 520-1.1.26.610.006 | 26:7 |  |  |
+| 520-1.1.30.610.007 | 30:125 |  |  |
+| 520-1.1.30.610.008 | 30:293 |  |  |
+| 520-1.1.30.610.009 | 30:313 |  |  |
+| 520-1.1.30.610.010 | 30:337 |  |  |
 
 ## 620 Knows
 

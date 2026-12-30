@@ -1,6 +1,6 @@
 # 350-7 Fragments from Firas's wound
 
-Props: personal and household.
+Props: personal and household. Named code in the ledgers: ITM-SHOTGUN-FRAGMENTS.
 
 | Concept | Book 1 count |
 |---|---|

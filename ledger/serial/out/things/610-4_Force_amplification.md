@@ -1,6 +1,6 @@
 # 610-4 Force amplification
 
-Abilities: powers.
+Abilities: powers. Named code in the ledgers: SEC-AHDIA-S-FORCE-AMPLIFICATION-ON-RELEASE.
 
 | Concept | Book 1 count |
 |---|---|

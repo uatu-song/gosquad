@@ -1,6 +1,6 @@
 # 100-11 Naima Bacchus
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-NAIMA.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-NAIMA.
 
 | Concept | Book 1 count |
 |---|---|
@@ -13,7 +13,7 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 400 Speaks | 15 |
 | 500 Relationship | 14 |
 | 600 Acts | 10 |
-| 610 Used | 2 |
+| 610 Used | 5 |
 | 620 Knows | 1 |
 | 630 Setup | 3 |
 | 800 Theme | 5 |
@@ -124,6 +124,9 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 |---|---|---|---|
 | 100-11.1.02.610.001 | 2:12 |  | The royal weapons and tea sets |
 | 100-11.1.02.610.002 | 2:80 | setting up | Faraz Bacchus, The parents' excavation equipment |
+| 100-11.1.03.610.003 | 3:6 |  | Faraz Bacchus |
+| 100-11.1.03.610.004 | 3:23 |  | Faraz Bacchus |
+| 100-11.1.07.610.005 | 7:32 |  |  |
 
 ## 620 Knows
 

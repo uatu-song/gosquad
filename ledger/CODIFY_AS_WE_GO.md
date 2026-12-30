@@ -72,3 +72,7 @@ python3 ledger/tools/rule.py categories
 - `ruling.py` (threads, knowledge, items, themes) still works for those four ledgers; use it in
   addition when a ruling moves a thread, a secret or an item, and pass the same quote.
 - `check` enforces from B-0067 on. Earlier rulings were filed by hand under T-/K-/PW- ids.
+
+## Counts: the numbered layer
+
+Every occurrence of every person, thing, place, power, setup, secret and theme in Book 1 is numbered in `ledger/serial/`. For "how many times" or "every place X appears", open `ledger/serial/out/BOOK_1_COUNTS.md`, then the thing's own page in `ledger/serial/out/things/`. The named codes above are unchanged; `ledger/serial/out/NAMED_CODES.md` gives the number for each. Conventions: `ledger/serial/CONVENTIONS.md`. Book 2 is not coded there yet.

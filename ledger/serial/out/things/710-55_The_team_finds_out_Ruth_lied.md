@@ -1,6 +1,6 @@
 # 710-55 The team finds out Ruth lied
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-TEAM-TRUST-IN-RUTH, SEC-TEAM-S-BREAK-WITH-RUTH, SEC-RUTH-IS-WORKING-WITH-CADENS-KNEW-ABOUT-A.
 
 | Concept | Book 1 count |
 |---|---|

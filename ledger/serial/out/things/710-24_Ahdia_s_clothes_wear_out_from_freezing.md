@@ -1,6 +1,6 @@
 # 710-24 Ahdia's clothes wear out from freezing
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: ITM-AHDIA-CLOTHES.
 
 | Concept | Book 1 count |
 |---|---|

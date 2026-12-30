@@ -1,22 +1,22 @@
 # 320-4 The Hyper Seed
 
-Props: artifacts. Older codex code: ITM-HYPER-SEED.
+Props: artifacts. Named code in the ledgers: MEC-HYPER-SEED, ITM-HYPER-SEED, SEC-HYPER-SEED.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 10 |
-| 200 Fact | 14 |
+| 110 Named | 38 |
+| 200 Fact | 15 |
 | 210 Looks | 7 |
 | 310 Ability limit | 2 |
 | 500 Relationship | 1 |
 | 600 Acts | 8 |
-| 610 Used | 22 |
+| 610 Used | 25 |
 | 620 Knows | 1 |
 | 630 Setup | 2 |
 
 ## 110 Named
 
-13:1, 13:27, 13:53, 14b:177, 14b:179, 14b:201, 15:91, 15:125, 16:5, 20:29
+13:1, 13:27, 13:53, 14a:91, 14b:11, 14b:151, 14b:177, 14b:179, 14b:185, 14b:201, 15:91, 15:115, 15:125, 15:127, 15:147, 16:5, 16:163, 20:29, 20:63, 20:281, 24:5, 24:37, 24:109, 24:111, 24:155, 24:161, 26:43, 28:15, 28:75, 29:69, 29:83, 29:89, 30:19, 30:75, 30:91, 30:281, 30:429, 30:445
 
 ## 200 Fact
 
@@ -34,8 +34,9 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 | 320-4.1.15.200.010 | 15:115 | wired into her heart, nerves and skeleton |  |
 | 320-4.1.16.200.011 | 16:5 | cold, never warms |  |
 | 320-4.1.16.200.012 | 16:163 | colder, heavier |  |
-| 320-4.1.30.200.013 | 30:281 | there are Seed-bearers to track |  |
-| 320-4.1.30.200.014 | 30:431 | scattered on purpose to see what happens |  |
+| 320-4.1.17.200.013 | 17:195 | temporal distortions |  |
+| 320-4.1.30.200.014 | 30:281 | there are Seed-bearers to track |  |
+| 320-4.1.30.200.015 | 30:431 | scattered on purpose to see what happens |  |
 
 ## 210 Looks
 
@@ -84,23 +85,26 @@ Props: artifacts. Older codex code: ITM-HYPER-SEED.
 | 320-4.1.07.610.003 | 7:5 |  |  |
 | 320-4.1.13.610.004 | 13:27 | bonded with Ahdia |  |
 | 320-4.1.13.610.005 | 13:109 | reaches in and it folds into her chest | Ahdia Bacchus |
-| 320-4.1.14a.610.006 | 14a:115 | patient, waiting |  |
-| 320-4.1.14b.610.007 | 14b:181 |  |  |
-| 320-4.1.14b.610.008 | 14b:191 |  |  |
-| 320-4.1.15.610.009 | 15:235 | in her chest |  |
-| 320-4.1.19.610.010 | 19:161 |  |  |
-| 320-4.1.20.610.011 | 20:281 |  |  |
-| 320-4.1.23.610.012 | 23:79 |  |  |
-| 320-4.1.24.610.013 | 24:5 | nothing answers, then it leans | Ahdia Bacchus |
-| 320-4.1.24.610.014 | 24:171 |  | The hospital gown |
-| 320-4.1.26.610.015 | 26:43 | cold |  |
-| 320-4.1.26.610.016 | 26:111 | red |  |
-| 320-4.1.28.610.017 | 28:15 | reaches | Ahdia Bacchus |
-| 320-4.1.28.610.018 | 28:75 |  |  |
-| 320-4.1.29.610.019 | 29:55 | asks for the red | Ahdia Bacchus |
-| 320-4.1.30.610.020 | 30:75 | channels through her only |  |
-| 320-4.1.30.610.021 | 30:91 |  |  |
-| 320-4.1.30.610.022 | 30:429 |  |  |
+| 320-4.1.13.610.006 | 13:119 |  |  |
+| 320-4.1.13.610.007 | 13:123 |  |  |
+| 320-4.1.14a.610.008 | 14a:115 | patient, waiting |  |
+| 320-4.1.14b.610.009 | 14b:103 |  |  |
+| 320-4.1.14b.610.010 | 14b:181 |  |  |
+| 320-4.1.14b.610.011 | 14b:191 |  |  |
+| 320-4.1.15.610.012 | 15:235 | in her chest |  |
+| 320-4.1.19.610.013 | 19:161 |  |  |
+| 320-4.1.20.610.014 | 20:281 |  |  |
+| 320-4.1.23.610.015 | 23:79 |  |  |
+| 320-4.1.24.610.016 | 24:5 | nothing answers, then it leans | Ahdia Bacchus |
+| 320-4.1.24.610.017 | 24:171 |  | The hospital gown |
+| 320-4.1.26.610.018 | 26:43 | cold |  |
+| 320-4.1.26.610.019 | 26:111 | red |  |
+| 320-4.1.28.610.020 | 28:15 | reaches | Ahdia Bacchus |
+| 320-4.1.28.610.021 | 28:75 |  |  |
+| 320-4.1.29.610.022 | 29:55 | asks for the red | Ahdia Bacchus |
+| 320-4.1.30.610.023 | 30:75 | channels through her only |  |
+| 320-4.1.30.610.024 | 30:91 |  |  |
+| 320-4.1.30.610.025 | 30:429 |  |  |
 
 ## 620 Knows
 

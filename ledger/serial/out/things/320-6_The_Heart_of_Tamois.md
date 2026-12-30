@@ -1,10 +1,10 @@
 # 320-6 The Heart of Tamois
 
-Props: artifacts.
+Props: artifacts. Named code in the ledgers: MEC-TAMOIS-HEART, ITM-TAMOIS-HEART, SEC-TAMOIS-HEART.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 16 |
+| 110 Named | 29 |
 | 200 Fact | 12 |
 | 210 Looks | 4 |
 | 300 Uses ability | 1 |
@@ -16,7 +16,7 @@ Props: artifacts.
 
 ## 110 Named
 
-17:181, 17:229, 17:241, 17:255, 23:57, 23:65, 23:69, 23:91, 23:201, 24:65, 24:69, 27:29, 27:53, 28:5, 28:129, 30:409
+17:181, 17:229, 17:241, 17:255, 17:265, 17:281, 17:309, 21:15, 21:245, 22:171, 23:41, 23:57, 23:65, 23:69, 23:79, 23:83, 23:91, 23:201, 24:65, 24:69, 27:29, 27:53, 28:5, 28:129, 30:51, 30:251, 30:397, 30:409, 30:411
 
 ## 200 Fact
 

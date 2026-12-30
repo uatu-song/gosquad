@@ -1,6 +1,6 @@
 # 410-20 The Bean Post
 
-Places: city and public. Older codex code: LOC-BEAN-POST.
+Places: city and public. Named code in the ledgers: LOC-BEAN-POST.
 
 | Concept | Book 1 count |
 |---|---|

@@ -79,14 +79,27 @@ occurrence is coded, so a count is a lookup.
 | 700 | Time placement |
 | 800 | Theme |
 
+## Calls made while coding Book 1 (change any of them and rebuild)
+
+- The Kain of chapters 23 to 28 is counted under Harding Kain, because the page calls him that. Forty-seven has his own number for the places chapter 30 speaks of him.
+- The woman on Kain's phone and the woman in the white coat share one number, the Intermediary, as the ledgers already had it.
+- The thing in the hallway in chapter 24 has its own number. Bellatrix is used where chapters 29 and 30 make it her.
+- The tank at the docks is Philips (26:7).
+- "We killed them" (27:41) is given to Tess, because 28:3 names her. Other untagged shouts have no speaker.
+
 ## What is judgment
 
 Names, quotes, line numbers and serials are checked by machine. Which theme a line carries, what
 counts as a setup or payoff, and who speaks an untagged line are Claude's reading until Joe rules.
+
+## How far it goes
+
+Every paragraph of prose carries at least one code. Names are matched by machine, so those counts are complete for the names listed in the register; pronouns are not counted as names. Everything else was read and coded by hand, then checked once against lists of common nouns (phones, feeds, weapons, vehicles, places, clothes). A small prop in passing, set dressing, or a pop-culture reference may not have a number.
 
 ## How it is kept
 
 - `register.txt`: every thing, with a short key, its shelf, its name, the older codex code it matches, and the names it goes by.
 - `tags/b1_chNN.txt`: the reading, line by line, using keys instead of numbers.
 - `build.py`: turns keys into numbers and writes `out/`. A renamed shelf or a new order means a rebuild, not a reread.
+- `out/NAMED_CODES.md`: each named code in the other ledgers (CHR-, ITM-, SEC-...) and its number here.
 - `out/BOOK_1_COUNTS.md`: every count. `out/BOOK_1_OCCURRENCES.tsv`: every row. `out/things/`: one document per thing.

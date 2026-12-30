@@ -140,3 +140,27 @@ say 117 leah
 283 victor act
 285 tess feel disbelief
 287 mansionguards,mansionguns act twelve or more; unpowered use nobody in the room had powers; tess feel helpless; balcguard act at the window; laptops3 use
+# second pass: things on the line that the first pass left out
+5 ahdiahelped use
+15 heart use; ahdiahelped use
+19 tessphone use
+45 ahdiahelped use
+27 planlaptop use; mansion use
+39 reddress use
+43 reddress use
+67 tessphone use
+73 tessphone use
+105 reddress use
+123 clutchcam use
+147 laptops3 use
+153 artifacts23 use
+163 aproncams use
+171 cloner use; aproncams use
+175 aproncams use
+199 kainhunt use
+229 workstation use
+243 laptops3 use
+255 workstation use
+267 kaincampaign use
+279 clutchcam use
+285 laptops3 use

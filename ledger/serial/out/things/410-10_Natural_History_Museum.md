@@ -1,6 +1,6 @@
 # 410-10 Natural History Museum
 
-Places: city and public. Older codex code: LOC-MUSEUM.
+Places: city and public. Named code in the ledgers: LOC-MUSEUM.
 
 | Concept | Book 1 count |
 |---|---|

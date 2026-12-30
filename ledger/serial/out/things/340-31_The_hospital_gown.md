@@ -1,16 +1,16 @@
 # 340-31 The hospital gown
 
-Props: clothing and worn items.
+Props: clothing and worn items. Named code in the ledgers: ITM-AHDIA-HOSPITAL-GOWN.
 
 | Concept | Book 1 count |
 |---|---|
-| 110 Named | 4 |
+| 110 Named | 5 |
 | 220 Wears | 5 |
 | 610 Used | 9 |
 
 ## 110 Named
 
-24:109, 24:151, 26:49, 26:161
+24:109, 24:151, 24:161, 26:49, 26:161
 
 ## 220 Wears
 

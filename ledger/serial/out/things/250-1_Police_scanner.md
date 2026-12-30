@@ -1,6 +1,6 @@
 # 250-1 Police scanner
 
-Tech: surveillance and communications.
+Tech: surveillance and communications. Named code in the ledgers: ITM-FIRAS-POLICE-SCANNER.
 
 | Concept | Book 1 count |
 |---|---|

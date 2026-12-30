@@ -1,6 +1,6 @@
 # 350-6 Ruth's medical bag
 
-Props: personal and household.
+Props: personal and household. Named code in the ledgers: ITM-RUTH-MEDICAL-KIT.
 
 | Concept | Book 1 count |
 |---|---|

@@ -1,6 +1,6 @@
 # 330-9 Ryu's assessment file on Ahdia
 
-Props: phones, drives, documents.
+Props: phones, drives, documents. Named code in the ledgers: ITM-RYU-ASSESSMENT-FILE-ON-AHDIA.
 
 | Concept | Book 1 count |
 |---|---|

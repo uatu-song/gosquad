@@ -1,6 +1,6 @@
 # 710-60 Whether the Go Squad goes on
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-DOES-THE-GO-SQUAD-CONTINUE.
 
 | Concept | Book 1 count |
 |---|---|

@@ -5,7 +5,7 @@ Props, weapons: firearms and launchers.
 | Concept | Book 1 count |
 |---|---|
 | 600 Acts | 2 |
-| 610 Used | 5 |
+| 610 Used | 7 |
 
 ## 600 Acts
 
@@ -20,6 +20,8 @@ Props, weapons: firearms and launchers.
 |---|---|---|---|
 | 311-12.1.22.610.001 | 22:5 |  |  |
 | 311-12.1.22.610.002 | 22:7 | fire high |  |
-| 311-12.1.22.610.003 | 22:51 |  |  |
-| 311-12.1.22.610.004 | 22:65 | a rifle as leverage | Leah Turner |
-| 311-12.1.22.610.005 | 22:75 |  |  |
+| 311-12.1.22.610.003 | 22:45 |  | The chair armrests |
+| 311-12.1.22.610.004 | 22:51 |  | The three laptops on the milk crate |
+| 311-12.1.22.610.005 | 22:65 | a rifle as leverage | Leah Turner |
+| 311-12.1.22.610.006 | 22:75 |  |  |
+| 311-12.1.22.610.007 | 22:107 |  |  |

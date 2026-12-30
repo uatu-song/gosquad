@@ -1,22 +1,22 @@
 # 100-1 Firas Bacchus
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-FIRAS.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-FIRAS.
 
 | Concept | Book 1 count |
 |---|---|
 | 100 On the page | 17 |
 | 110 Named | 204 |
-| 200 Fact | 32 |
+| 200 Fact | 33 |
 | 210 Looks | 10 |
 | 220 Wears | 7 |
-| 230 Body | 67 |
+| 230 Body | 70 |
 | 240 Mind | 53 |
 | 300 Uses ability | 20 |
 | 310 Ability limit | 2 |
 | 400 Speaks | 116 |
 | 500 Relationship | 131 |
 | 600 Acts | 90 |
-| 610 Used | 36 |
+| 610 Used | 37 |
 | 620 Knows | 4 |
 | 630 Setup | 6 |
 | 640 Payoff | 1 |
@@ -52,38 +52,39 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 100-1.1.01.200.001 | 1:17 | no enhanced senses |  |
-| 100-1.1.01.200.002 | 1:26 | freerunning since he was a young boy |  |
-| 100-1.1.01.200.003 | 1:27 | owns the Parkour Instructional School |  |
-| 100-1.1.01.200.004 | 1:44 | 64th engagement |  |
-| 100-1.1.02.200.005 | 2:8 | six years old |  |
-| 100-1.1.02.200.006 | 2:30 | always faster |  |
-| 100-1.1.02.200.007 | 2:41 | needs to learn to solve problems himself |  |
-| 100-1.1.02.200.008 | 2:91 | faster than her |  |
-| 100-1.1.02.200.009 | 2:92 | runs at top speed to escape consequences |  |
-| 100-1.1.03.200.010 | 3:9 | started the freerunning school with his inheritance |  |
-| 100-1.1.03.200.011 | 3:10 | responsible, serious, disciplined |  |
-| 100-1.1.03.200.012 | 3:18 | punctual and considerate |  |
-| 100-1.1.03.200.013 | 3:27 | reluctant to come to her place |  |
-| 100-1.1.03.200.014 | 3:43 | gym rat, professional parkour athlete, gentle soul |  |
-| 100-1.1.03.200.015 | 3:45 | money almost impossible to exhaust | Ahdia Bacchus |
-| 100-1.1.03.200.016 | 3:81 | share a blood type | Ahdia Bacchus |
-| 100-1.1.04.200.017 | 4:19 | planned for being wounded |  |
-| 100-1.1.04.200.018 | 4:28 | can't stand being told he can't |  |
-| 100-1.1.04.200.019 | 4:62 | never took a codename |  |
-| 100-1.1.05.200.020 | 5:10 | started the business to cope |  |
-| 100-1.1.05.200.021 | 5:47 | the leader |  |
-| 100-1.1.05.200.022 | 5:75 | the lives they'd have had: engineer, parkour competitor | Ahdia Bacchus |
-| 100-1.1.09.200.023 | 9:18 | trained them in the dark to move as one | The Go Squad |
-| 100-1.1.09.200.024 | 9:29 | spent his life honing the training |  |
-| 100-1.1.11.200.025 | 11:7 | his idea |  |
-| 100-1.1.12.200.026 | 12:37 | founder and trainer |  |
-| 100-1.1.12.200.027 | 12:73 | recruited them individually |  |
-| 100-1.1.18.200.028 | 18:45 | built the call |  |
-| 100-1.1.22.200.029 | 22:25 | four years of "do it again, softer" |  |
-| 100-1.1.23.200.030 | 23:61 | can't leave anyone on cold concrete |  |
-| 100-1.1.26.200.031 | 26:155 | packs a go-bag |  |
-| 100-1.1.29.200.032 | 29:101 | never reopens a decision |  |
+| 100-1.1.01.200.001 | 1:14 | calls no "power" his | Parkour and freerunning |
+| 100-1.1.01.200.002 | 1:17 | no enhanced senses |  |
+| 100-1.1.01.200.003 | 1:26 | freerunning since he was a young boy |  |
+| 100-1.1.01.200.004 | 1:27 | owns the Parkour Instructional School |  |
+| 100-1.1.01.200.005 | 1:44 | 64th engagement |  |
+| 100-1.1.02.200.006 | 2:8 | six years old |  |
+| 100-1.1.02.200.007 | 2:30 | always faster |  |
+| 100-1.1.02.200.008 | 2:41 | needs to learn to solve problems himself |  |
+| 100-1.1.02.200.009 | 2:91 | faster than her |  |
+| 100-1.1.02.200.010 | 2:92 | runs at top speed to escape consequences |  |
+| 100-1.1.03.200.011 | 3:9 | started the freerunning school with his inheritance |  |
+| 100-1.1.03.200.012 | 3:10 | responsible, serious, disciplined |  |
+| 100-1.1.03.200.013 | 3:18 | punctual and considerate |  |
+| 100-1.1.03.200.014 | 3:27 | reluctant to come to her place |  |
+| 100-1.1.03.200.015 | 3:43 | gym rat, professional parkour athlete, gentle soul |  |
+| 100-1.1.03.200.016 | 3:45 | money almost impossible to exhaust | Ahdia Bacchus |
+| 100-1.1.03.200.017 | 3:81 | share a blood type | Ahdia Bacchus |
+| 100-1.1.04.200.018 | 4:19 | planned for being wounded |  |
+| 100-1.1.04.200.019 | 4:28 | can't stand being told he can't |  |
+| 100-1.1.04.200.020 | 4:62 | never took a codename |  |
+| 100-1.1.05.200.021 | 5:10 | started the business to cope |  |
+| 100-1.1.05.200.022 | 5:47 | the leader |  |
+| 100-1.1.05.200.023 | 5:75 | the lives they'd have had: engineer, parkour competitor | Ahdia Bacchus |
+| 100-1.1.09.200.024 | 9:18 | trained them in the dark to move as one | The Go Squad |
+| 100-1.1.09.200.025 | 9:29 | spent his life honing the training |  |
+| 100-1.1.11.200.026 | 11:7 | his idea |  |
+| 100-1.1.12.200.027 | 12:37 | founder and trainer |  |
+| 100-1.1.12.200.028 | 12:73 | recruited them individually |  |
+| 100-1.1.18.200.029 | 18:45 | built the call |  |
+| 100-1.1.22.200.030 | 22:25 | four years of "do it again, softer" |  |
+| 100-1.1.23.200.031 | 23:61 | can't leave anyone on cold concrete |  |
+| 100-1.1.26.200.032 | 26:155 | packs a go-bag |  |
+| 100-1.1.29.200.033 | 29:101 | never reopens a decision |  |
 
 ## 210 Looks
 
@@ -129,60 +130,63 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.03.230.011 | 3:39 | loses consciousness |  |
 | 100-1.1.03.230.012 | 3:40 | slumps |  |
 | 100-1.1.03.230.013 | 3:41 | unresponsive |  |
-| 100-1.1.03.230.014 | 3:47 | bleeding badly |  |
-| 100-1.1.03.230.015 | 3:54 | bleeding |  |
-| 100-1.1.03.230.016 | 3:56 | damage extensive |  |
-| 100-1.1.03.230.017 | 3:67 | pale, barely breathing |  |
-| 100-1.1.03.230.018 | 3:68 | blood loss severe, shutting down |  |
-| 100-1.1.03.230.019 | 3:74 | breathing shallow but steady |  |
-| 100-1.1.03.230.020 | 3:76 | vitals uncertain |  |
-| 100-1.1.03.230.021 | 3:81 | needs blood |  |
-| 100-1.1.03.230.022 | 3:84 | stable |  |
-| 100-1.1.03.230.023 | 3:86 | alive |  |
-| 100-1.1.04.230.024 | 4:8 | wakes, eyes blurry |  |
-| 100-1.1.04.230.025 | 4:9 | groggy |  |
-| 100-1.1.04.230.026 | 4:11 | in a great deal of pain |  |
-| 100-1.1.04.230.027 | 4:16 | lost a lot of blood |  |
-| 100-1.1.04.230.028 | 4:24 | winces |  |
-| 100-1.1.04.230.029 | 4:46 | exhausted |  |
-| 100-1.1.04.230.030 | 4:48 | hurt hand |  |
-| 100-1.1.04.230.031 | 4:49 | head gashed, then cracked ribs |  |
-| 100-1.1.05.230.032 | 5:7 | gunshot to the stomach |  |
-| 100-1.1.05.230.033 | 5:8 |  |  |
-| 100-1.1.05.230.034 | 5:10 | couldn't eat or sleep |  |
-| 100-1.1.05.230.035 | 5:14 | hurts to laugh |  |
-| 100-1.1.05.230.036 | 5:36 | falls through the glass; shotgun blast to the armor |  |
-| 100-1.1.05.230.037 | 5:37 | internal damage, organs uncertain |  |
-| 100-1.1.05.230.038 | 5:56 | color back |  |
-| 100-1.1.05.230.039 | 5:67 | pain |  |
-| 100-1.1.05.230.040 | 5:70 | in pain, stitches |  |
-| 100-1.1.12.230.041 | 12:5 | can't stand a whole meeting |  |
-| 100-1.1.12.230.042 | 12:37 | pushes himself upright |  |
-| 100-1.1.12.230.043 | 12:41 | sits back down |  |
-| 100-1.1.12.230.044 | 12:155 | the tear falls |  |
-| 100-1.1.12.230.045 | 12:183 | legs give out, feels the wound |  |
-| 100-1.1.14a.230.046 | 14a:101 | not breathing |  |
-| 100-1.1.14a.230.047 | 14a:121 | breathes, asleep |  |
-| 100-1.1.14a.230.048 | 14a:125 | rolls over asleep |  |
-| 100-1.1.14b.230.049 | 14b:143 | frozen | Victor Hernandez |
-| 100-1.1.21.230.050 | 21:15 | bleeding through his bandages |  |
-| 100-1.1.21.230.051 | 21:25 | pretending not to need the chair |  |
-| 100-1.1.21.230.052 | 21:29 | pain across the ribs |  |
-| 100-1.1.21.230.053 | 21:99 | one shoulder on the frame |  |
-| 100-1.1.21.230.054 | 21:111 | stands unsupported |  |
-| 100-1.1.22.230.055 | 22:55 | can't get up the stairs |  |
-| 100-1.1.22.230.056 | 22:133 | hand pressed to his ribs |  |
-| 100-1.1.23.230.057 | 23:1 | shotgunned torso, walked three blocks |  |
-| 100-1.1.25.230.058 | 25:9 | bandaged |  |
-| 100-1.1.26.230.059 | 26:121 | dying in a hospital bed, she says |  |
-| 100-1.1.26.230.060 | 26:123 | lands hard |  |
-| 100-1.1.26.230.061 | 26:131 | bandaged, breathing wrong |  |
-| 100-1.1.26.230.062 | 26:175 | unarmored in a t-shirt |  |
-| 100-1.1.28.230.063 | 28:123 | safe | Tess Whitford |
-| 100-1.1.29.230.064 | 29:85 | the same splits |  |
-| 100-1.1.29.230.065 | 29:167 | light through the cracks |  |
-| 100-1.1.29.230.066 | 29:175 | absorbed |  |
-| 100-1.1.29.230.067 | 29:177 | gone |  |
+| 100-1.1.03.230.014 | 3:45 | gunshot wound |  |
+| 100-1.1.03.230.015 | 3:47 | bleeding badly |  |
+| 100-1.1.03.230.016 | 3:54 | bleeding |  |
+| 100-1.1.03.230.017 | 3:56 | damage extensive |  |
+| 100-1.1.03.230.018 | 3:67 | pale, barely breathing |  |
+| 100-1.1.03.230.019 | 3:68 | blood loss severe, shutting down |  |
+| 100-1.1.03.230.020 | 3:74 | breathing shallow but steady |  |
+| 100-1.1.03.230.021 | 3:76 | vitals uncertain |  |
+| 100-1.1.03.230.022 | 3:81 | needs blood |  |
+| 100-1.1.03.230.023 | 3:84 | stable |  |
+| 100-1.1.03.230.024 | 3:86 | alive |  |
+| 100-1.1.04.230.025 | 4:8 | wakes, eyes blurry |  |
+| 100-1.1.04.230.026 | 4:9 | groggy |  |
+| 100-1.1.04.230.027 | 4:11 | in a great deal of pain |  |
+| 100-1.1.04.230.028 | 4:16 | lost a lot of blood |  |
+| 100-1.1.04.230.029 | 4:18 | needed a transfusion |  |
+| 100-1.1.04.230.030 | 4:19 | lost a lot of blood |  |
+| 100-1.1.04.230.031 | 4:24 | winces |  |
+| 100-1.1.04.230.032 | 4:46 | exhausted |  |
+| 100-1.1.04.230.033 | 4:48 | hurt hand |  |
+| 100-1.1.04.230.034 | 4:49 | head gashed, then cracked ribs |  |
+| 100-1.1.05.230.035 | 5:7 | gunshot to the stomach |  |
+| 100-1.1.05.230.036 | 5:8 |  |  |
+| 100-1.1.05.230.037 | 5:10 | couldn't eat or sleep |  |
+| 100-1.1.05.230.038 | 5:14 | hurts to laugh |  |
+| 100-1.1.05.230.039 | 5:36 | falls through the glass; shotgun blast to the armor |  |
+| 100-1.1.05.230.040 | 5:37 | internal damage, organs uncertain |  |
+| 100-1.1.05.230.041 | 5:56 | color back |  |
+| 100-1.1.05.230.042 | 5:67 | pain |  |
+| 100-1.1.05.230.043 | 5:70 | in pain, stitches |  |
+| 100-1.1.12.230.044 | 12:5 | can't stand a whole meeting |  |
+| 100-1.1.12.230.045 | 12:37 | pushes himself upright |  |
+| 100-1.1.12.230.046 | 12:41 | sits back down |  |
+| 100-1.1.12.230.047 | 12:155 | the tear falls |  |
+| 100-1.1.12.230.048 | 12:183 | legs give out, feels the wound |  |
+| 100-1.1.14a.230.049 | 14a:101 | not breathing |  |
+| 100-1.1.14a.230.050 | 14a:121 | breathes, asleep |  |
+| 100-1.1.14a.230.051 | 14a:125 | rolls over asleep |  |
+| 100-1.1.14b.230.052 | 14b:143 | frozen | Victor Hernandez |
+| 100-1.1.21.230.053 | 21:15 | bleeding through his bandages |  |
+| 100-1.1.21.230.054 | 21:25 | pretending not to need the chair |  |
+| 100-1.1.21.230.055 | 21:29 | pain across the ribs |  |
+| 100-1.1.21.230.056 | 21:99 | one shoulder on the frame |  |
+| 100-1.1.21.230.057 | 21:111 | stands unsupported |  |
+| 100-1.1.22.230.058 | 22:55 | can't get up the stairs |  |
+| 100-1.1.22.230.059 | 22:133 | hand pressed to his ribs |  |
+| 100-1.1.23.230.060 | 23:1 | shotgunned torso, walked three blocks |  |
+| 100-1.1.25.230.061 | 25:9 | bandaged; bandage under his shirt |  |
+| 100-1.1.26.230.062 | 26:121 | dying in a hospital bed, she says |  |
+| 100-1.1.26.230.063 | 26:123 | lands hard |  |
+| 100-1.1.26.230.064 | 26:131 | bandaged, breathing wrong |  |
+| 100-1.1.26.230.065 | 26:175 | unarmored in a t-shirt |  |
+| 100-1.1.28.230.066 | 28:123 | safe | Tess Whitford |
+| 100-1.1.29.230.067 | 29:85 | the same splits |  |
+| 100-1.1.29.230.068 | 29:167 | light through the cracks |  |
+| 100-1.1.29.230.069 | 29:175 | absorbed |  |
+| 100-1.1.29.230.070 | 29:177 | gone |  |
 
 ## 240 Mind
 
@@ -651,21 +655,22 @@ People, one number each, named or not (thugs, bystanders, voices). Older codex c
 | 100-1.1.04.610.019 | 4:29 | would die to prove it | Avoidance vs action |
 | 100-1.1.05.610.020 | 5:24 | rides the back to the docks | The truck at the museum |
 | 100-1.1.05.610.021 | 5:27 |  | Firas's binoculars |
-| 100-1.1.06.610.022 | 6:8 |  | Parkour and freerunning |
-| 100-1.1.12.610.023 | 12:5 |  | The plyo box |
-| 100-1.1.12.610.024 | 12:31 |  | Fear sold as safety |
-| 100-1.1.12.610.025 | 12:121 |  | The dagger on Firas's filing cabinet |
-| 100-1.1.13.610.026 | 13:31 | downstairs |  |
-| 100-1.1.18.610.027 | 18:33 |  |  |
-| 100-1.1.21.610.028 | 21:111 |  | "No better place, no better time" |
-| 100-1.1.22.610.029 | 22:55 | he built it | Squad formations, Worthy vs useful |
-| 100-1.1.23.610.030 | 23:1 | takes them | Data drives |
-| 100-1.1.25.610.031 | 25:9 | still doesn't know | Firas doesn't know Ahdia is alive |
-| 100-1.1.26.610.032 | 26:45 |  | Firas doesn't know Ahdia is alive |
-| 100-1.1.26.610.033 | 26:159 | offers it | Firas's black tactical body armor |
-| 100-1.1.27.610.034 | 27:13 |  | Firas doesn't know Ahdia is alive |
-| 100-1.1.28.610.035 | 28:125 | translocated out | Tess Whitford |
-| 100-1.1.29.610.036 | 29:141 | puts the eighth dose in her | The eight autoinjectors |
+| 100-1.1.05.610.022 | 5:58 |  | Ruth Carter |
+| 100-1.1.06.610.023 | 6:8 |  | Parkour and freerunning |
+| 100-1.1.12.610.024 | 12:5 |  | The plyo box |
+| 100-1.1.12.610.025 | 12:31 |  | Fear sold as safety |
+| 100-1.1.12.610.026 | 12:121 |  | The dagger on Firas's filing cabinet |
+| 100-1.1.13.610.027 | 13:31 | downstairs |  |
+| 100-1.1.18.610.028 | 18:33 |  |  |
+| 100-1.1.21.610.029 | 21:111 |  | "No better place, no better time" |
+| 100-1.1.22.610.030 | 22:55 | he built it | Squad formations, Worthy vs useful |
+| 100-1.1.23.610.031 | 23:1 | takes them | Data drives |
+| 100-1.1.25.610.032 | 25:9 | still doesn't know | Firas doesn't know Ahdia is alive |
+| 100-1.1.26.610.033 | 26:45 |  | Firas doesn't know Ahdia is alive |
+| 100-1.1.26.610.034 | 26:159 | offers it | Firas's black tactical body armor |
+| 100-1.1.27.610.035 | 27:13 |  | Firas doesn't know Ahdia is alive |
+| 100-1.1.28.610.036 | 28:125 | translocated out | Tess Whitford |
+| 100-1.1.29.610.037 | 29:141 | puts the eighth dose in her | The eight autoinjectors |
 
 ## 620 Knows
 

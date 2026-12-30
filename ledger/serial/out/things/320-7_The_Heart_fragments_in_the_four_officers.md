@@ -1,6 +1,6 @@
 # 320-7 The Heart fragments in the four officers
 
-Props: artifacts.
+Props: artifacts. Named code in the ledgers: SEC-FOUR-ENHANCED-OFFICERS-CARRIED-HEART-FRA.
 
 | Concept | Book 1 count |
 |---|---|

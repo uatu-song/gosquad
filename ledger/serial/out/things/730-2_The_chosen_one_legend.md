@@ -1,11 +1,11 @@
 # 730-2 The chosen one legend
 
-Story: lore and world history.
+Story: lore and world history. Named code in the ledgers: THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE, SEC-CHOSEN-ONE-LEGEND.
 
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 7 |
-| 610 Used | 1 |
+| 610 Used | 2 |
 | 630 Setup | 4 |
 
 ## 200 Fact
@@ -24,7 +24,8 @@ Story: lore and world history.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 730-2.1.13.610.001 | 13:127 |  |  |
+| 730-2.1.02.610.001 | 2:52 |  |  |
+| 730-2.1.13.610.002 | 13:127 |  |  |
 
 ## 630 Setup
 

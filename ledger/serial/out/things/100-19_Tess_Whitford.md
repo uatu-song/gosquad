@@ -1,6 +1,6 @@
 # 100-19 Tess Whitford
 
-People, one number each, named or not (thugs, bystanders, voices). Older codex code: CHR-TESS.
+People, one number each, named or not (thugs, bystanders, voices). Named code in the ledgers: CHR-TESS.
 
 | Concept | Book 1 count |
 |---|---|

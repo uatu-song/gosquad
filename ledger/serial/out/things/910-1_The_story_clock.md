@@ -1,6 +1,6 @@
 # 910-1 The story clock
 
-Time: the story clock.
+Time: the story clock. Named code in the ledgers: THR-TIMELINE-SINCE-THE-DOCKS.
 
 | Concept | Book 1 count |
 |---|---|

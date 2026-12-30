@@ -1,6 +1,6 @@
 # 710-45 Rescue Dr. Jericho
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-JERICHO-KIDNAPPING-AND-RESCUE, SEC-JERICHO-KIDNAP.
 
 | Concept | Book 1 count |
 |---|---|

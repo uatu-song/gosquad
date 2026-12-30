@@ -1,6 +1,6 @@
 # 311-11 The folded rifle
 
-Props, weapons: firearms and launchers.
+Props, weapons: firearms and launchers. Named code in the ledgers: ITM-POLICE-RIFLE.
 
 | Concept | Book 1 count |
 |---|---|

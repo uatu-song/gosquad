@@ -70,3 +70,14 @@ say 56 tess,victor,leah
 69 kain,rocket use from the catwalk; kain,impunity theme
 70 ruth act "Scatter!"
 71 kain,rocket use fires; rocketmystery setup
+# second pass: things on the line that the first pass left out
+5 warehouse use
+10 warehouse use
+18 gun1 use
+26 warehouse use
+32 naima use
+33 bacchushome use
+41 warehouse use
+50 kainsuit use
+60 smoke1 use
+61 smoke1 use

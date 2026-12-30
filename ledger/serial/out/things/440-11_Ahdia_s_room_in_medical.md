@@ -5,7 +5,7 @@ Places: CADENS sites.
 | Concept | Book 1 count |
 |---|---|
 | 210 Looks | 2 |
-| 610 Used | 1 |
+| 610 Used | 2 |
 
 ## 210 Looks
 
@@ -18,4 +18,5 @@ Places: CADENS sites.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 440-11.1.24.610.001 | 24:43 |  |  |
+| 440-11.1.20.610.001 | 20:233 |  |  |
+| 440-11.1.24.610.002 | 24:43 |  |  |

@@ -1,6 +1,6 @@
 # 720-3 Kain has the Hyper Seed
 
-Story: secrets.
+Story: secrets. Named code in the ledgers: THR-WHAT-KAIN-HAS, SEC-HOW-KAIN-ACQUIRED-THE-HYPER-SEED.
 
 | Concept | Book 1 count |
 |---|---|

@@ -1,6 +1,6 @@
 # 330-21 Data drives
 
-Props: phones, drives, documents.
+Props: phones, drives, documents. Named code in the ledgers: ITM-COPIED-DRIVES.
 
 | Concept | Book 1 count |
 |---|---|

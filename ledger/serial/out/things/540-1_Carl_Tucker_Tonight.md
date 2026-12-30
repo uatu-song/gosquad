@@ -1,6 +1,6 @@
 # 540-1 Carl Tucker Tonight
 
-Organizations: media. Older codex code: ORG-CARL-TUCKER-TONIGHT.
+Organizations: media. Named code in the ledgers: ORG-CARL-TUCKER-TONIGHT, THR-CARL-TUCKER-TONIGHT-MEDIA-NARRATIVE.
 
 | Concept | Book 1 count |
 |---|---|

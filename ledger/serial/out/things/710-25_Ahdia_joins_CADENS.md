@@ -1,6 +1,6 @@
 # 710-25 Ahdia joins CADENS
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-AHDIA-AND-CADENS.
 
 | Concept | Book 1 count |
 |---|---|

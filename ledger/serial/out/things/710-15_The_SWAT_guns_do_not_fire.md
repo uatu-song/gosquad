@@ -1,6 +1,6 @@
 # 710-15 The SWAT guns do not fire
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: SEC-WHY-THE-SWAT-GUNS-WOULD-NOT-FIRE.
 
 | Concept | Book 1 count |
 |---|---|

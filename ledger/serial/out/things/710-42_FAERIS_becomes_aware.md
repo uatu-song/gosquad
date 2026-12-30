@@ -1,6 +1,6 @@
 # 710-42 FAERIS becomes aware
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: SEC-FAERIS-DRONES-ARE-BECOMING-AWARE.
 
 | Concept | Book 1 count |
 |---|---|

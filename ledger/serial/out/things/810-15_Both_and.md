@@ -1,6 +1,6 @@
 # 810-15 Both/and
 
-Themes. Older codex code: THM-BOTH-AND.
+Themes. Named code in the ledgers: THM-BOTH-AND.
 
 | Concept | Book 1 count |
 |---|---|

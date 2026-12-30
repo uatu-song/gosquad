@@ -1,6 +1,6 @@
 # 330-4 Ruth's phone
 
-Props: phones, drives, documents.
+Props: phones, drives, documents. Named code in the ledgers: ITM-RUTH-PHONE.
 
 | Concept | Book 1 count |
 |---|---|

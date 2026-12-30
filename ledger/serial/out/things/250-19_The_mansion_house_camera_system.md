@@ -25,5 +25,5 @@ Tech: surveillance and communications.
 | 250-19.1.21.610.001 | 21:123 |  | The three laptops on the milk crate, Apron cams, Pinhole camera in Leah's clutch |
 | 250-19.1.21.610.002 | 21:273 | twelve cameras |  |
 | 250-19.1.22.610.003 | 22:1 |  | Apron cams |
-| 250-19.1.22.610.004 | 22:25 |  |  |
+| 250-19.1.22.610.004 | 22:25 |  | Champagne-bucket smoke grenades |
 | 250-19.1.22.610.005 | 22:35 |  |  |

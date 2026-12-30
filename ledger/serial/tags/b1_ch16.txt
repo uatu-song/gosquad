@@ -75,3 +75,15 @@ say 31 ryu
 163 bigmission setup bigger than anything trained for; ryu act pulls the file; seed fact colder, heavier; ahdia body still bleeding
 165 ahdia,avoid theme "They were going to be fine"
 167 ahdia,squad bond easier together than before her; ahdia feel dread; academyfeeds use; squad feel laughing; bigmission setup
+# second pass: things on the line that the first pass left out
+15 academyfeeds use; bridge use
+47 academyfeeds,foamblock use
+49 dummy use
+67 academy use
+75 academyfeeds use; bridge use
+115 timepower use
+127 academyfeeds use; ahdiahelped use
+139 callouts use
+141 commcenter use
+147 assessfile use; tq7 use
+153 laptoptess,hoodie use

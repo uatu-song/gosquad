@@ -122,3 +122,27 @@
 243 bourn act leaves it to her
 245 playback use; drone use
 247 ambushreplay setup; bourn act starts the replay
+# second pass: things on the line that the first pass left out
+9 acadroof use
+25 warehouse use
+39 acadroof use
+67 warehouse use
+71 coffeecups use
+85 warehouse use
+95 coffeecups use
+97 playback,smoke1 use
+99 warehouse use
+109 acadroof use
+115 coffeecups use
+119 seed use
+121 coffeecups use
+123 seed use
+133 timepower use
+141 playback use; warehouse use
+165 timepower use
+187 timepower use
+193 playback use
+201 ambushreplay use
+217 timepower use
+229 acadroof use
+247 ambushreplay use

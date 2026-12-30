@@ -1,12 +1,12 @@
 # 320-5 The twenty-three cased artifacts
 
-Props: artifacts.
+Props: artifacts. Named code in the ledgers: ITM-JERICHO-ARTIFACT-COLLECTION.
 
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 4 |
 | 210 Looks | 1 |
-| 610 Used | 1 |
+| 610 Used | 3 |
 
 ## 200 Fact
 
@@ -27,4 +27,6 @@ Props: artifacts.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 320-5.1.21.610.001 | 21:181 | on shelves |  |
+| 320-5.1.17.610.001 | 17:195 |  |  |
+| 320-5.1.21.610.002 | 21:153 |  |  |
+| 320-5.1.21.610.003 | 21:181 | on shelves |  |

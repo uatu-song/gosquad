@@ -94,3 +94,9 @@ say 71 naima,faraz
 95 firas act shoves her off
 96 ahdia feel startled
 97 firas,parentsgone act finds the parents gone; faraz,naima act vanish; parentsgone setup "Mom and dad. They aren't here."; clock when the day after arrival, near lunch
+# second pass: things on the line that the first pass left out
+10 archaeology use
+11 teasets use
+23 faraz,ahdia bond
+52 legend use
+93 faraz use

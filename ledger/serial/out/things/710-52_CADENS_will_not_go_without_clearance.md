@@ -1,6 +1,6 @@
 # 710-52 CADENS will not go without clearance
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-AUTHORIZATION-THAT-NEVER-CAME, SEC-CADENS-AUTHORIZATION-WAS-STALLED-FROM-AB.
 
 | Concept | Book 1 count |
 |---|---|

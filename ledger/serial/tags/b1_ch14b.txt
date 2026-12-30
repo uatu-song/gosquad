@@ -117,3 +117,27 @@
 239 ahdia,joincadens act "I'm in"
 241 drone use recording; ahdia,watched theme
 243 ahdia act sets conditions; joincadens setup conditions
+# second pass: things on the line that the first pass left out
+5 mug use
+9 mug use
+27 mug use; timepower limit
+39 timepower use
+43 timepower use
+49 timepower use
+59 timepower use
+63 timepower use
+67 punchbag use
+75 warehouse use
+81 bridge use
+93 timepower use
+103 seed use
+111 ambushreplay,livefeeds use; bridge use
+113 livefeeds,ambushreplay use
+119 livefeeds use
+151 timepower use
+167 livefeeds use
+177 parentsgone use
+191 warehouse use; parentsgone use
+195 livefeeds use
+199 drone use
+241 drone use

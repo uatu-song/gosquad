@@ -1,6 +1,6 @@
 # 810-7 You don't have to fix things for others
 
-Themes. Older codex code: THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH.
+Themes. Named code in the ledgers: THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH.
 
 | Concept | Book 1 count |
 |---|---|

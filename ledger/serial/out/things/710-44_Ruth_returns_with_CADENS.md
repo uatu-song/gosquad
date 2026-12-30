@@ -1,6 +1,6 @@
 # 710-44 Ruth returns with CADENS
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-RUTH-MISSING-SINCE-THE-DOCKS, SEC-RUTH-WHEREABOUTS.
 
 | Concept | Book 1 count |
 |---|---|

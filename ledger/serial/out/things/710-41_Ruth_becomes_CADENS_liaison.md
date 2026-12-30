@@ -1,6 +1,6 @@
 # 710-41 Ruth becomes CADENS liaison
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-RUTH-AND-CADENS.
 
 | Concept | Book 1 count |
 |---|---|

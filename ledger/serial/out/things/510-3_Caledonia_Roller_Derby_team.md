@@ -1,6 +1,6 @@
 # 510-3 Caledonia Roller Derby team
 
-Organizations: squad and community.
+Organizations: squad and community. Named code in the ledgers: ORG-ROLLER-DERBY.
 
 | Concept | Book 1 count |
 |---|---|

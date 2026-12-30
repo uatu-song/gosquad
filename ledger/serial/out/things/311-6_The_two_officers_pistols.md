@@ -1,6 +1,6 @@
 # 311-6 The two officers' pistols
 
-Props, weapons: firearms and launchers.
+Props, weapons: firearms and launchers. Named code in the ledgers: ITM-OFFICERS-HANDGUNS.
 
 | Concept | Book 1 count |
 |---|---|

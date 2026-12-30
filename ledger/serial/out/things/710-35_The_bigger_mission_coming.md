@@ -1,6 +1,6 @@
 # 710-35 The bigger mission coming
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-CADENS-AND-THE-COMING-THREAT, SEC-COSMIC-THREAT-IS-COMING.
 
 | Concept | Book 1 count |
 |---|---|

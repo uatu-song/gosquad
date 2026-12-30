@@ -1,6 +1,6 @@
 # 810-9 Power and what it costs the body
 
-Themes. Older codex code: THM-POWER-AND-WHAT-IT-COSTS-THE-BODY.
+Themes. Named code in the ledgers: THM-POWER-AND-WHAT-IT-COSTS-THE-BODY.
 
 | Concept | Book 1 count |
 |---|---|

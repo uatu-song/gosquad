@@ -1,6 +1,6 @@
 # 313-5 The wrench
 
-Props, weapons: blunt and improvised.
+Props, weapons: blunt and improvised. Named code in the ledgers: ITM-CONSTRUCTION-SITE-WRENCH.
 
 | Concept | Book 1 count |
 |---|---|

@@ -1,6 +1,6 @@
 # 313-7 The chair armrests
 
-Props, weapons: blunt and improvised.
+Props, weapons: blunt and improvised. Named code in the ledgers: ITM-CHAIR-ARMRESTS.
 
 | Concept | Book 1 count |
 |---|---|
@@ -15,7 +15,7 @@ Props, weapons: blunt and improvised.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 313-7.1.22.610.001 | 22:21 |  | Leah Turner |
-| 313-7.1.22.610.002 | 22:45 |  |  |
+| 313-7.1.22.610.001 | 22:21 |  | Leah Turner, Kain's office chair |
+| 313-7.1.22.610.002 | 22:45 |  | The mansion guards' weapons |
 | 313-7.1.22.610.003 | 22:47 |  | Leah Turner |
 | 313-7.1.22.610.004 | 22:49 |  | Victor Hernandez |

@@ -1,6 +1,6 @@
 # 240-11 CADENS transport
 
-Tech: vehicles.
+Tech: vehicles. Named code in the ledgers: ITM-CADENS-TRANSPORT.
 
 | Concept | Book 1 count |
 |---|---|

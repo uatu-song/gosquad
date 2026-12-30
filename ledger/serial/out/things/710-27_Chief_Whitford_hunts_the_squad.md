@@ -1,6 +1,6 @@
 # 710-27 Chief Whitford hunts the squad
 
-Story: setups and payoffs.
+Story: setups and payoffs. Named code in the ledgers: THR-POLICE-VS-THE-GO-SQUAD, SEC-POLICE-KNOW-ABOUT-AND-ARE-HUNTING-THE-GO.
 
 | Concept | Book 1 count |
 |---|---|

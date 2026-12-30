@@ -1,11 +1,11 @@
 # 330-15 Kain's credenza phone
 
-Props: phones, drives, documents.
+Props: phones, drives, documents. Named code in the ledgers: ITM-KAIN-CREDENZA-PHONE.
 
 | Concept | Book 1 count |
 |---|---|
 | 200 Fact | 1 |
-| 610 Used | 1 |
+| 610 Used | 2 |
 
 ## 200 Fact
 
@@ -17,4 +17,5 @@ Props: phones, drives, documents.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 330-15.1.17.610.001 | 17:311 | ends without a click |  |
+| 330-15.1.17.610.001 | 17:251 |  |  |
+| 330-15.1.17.610.002 | 17:311 | ends without a click |  |

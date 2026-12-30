@@ -1,6 +1,6 @@
 # 313-2 The broken crate plank
 
-Props, weapons: blunt and improvised.
+Props, weapons: blunt and improvised. Named code in the ledgers: ITM-SHIPPING-CRATE-PLANK.
 
 | Concept | Book 1 count |
 |---|---|
