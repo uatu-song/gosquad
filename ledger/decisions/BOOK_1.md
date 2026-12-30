@@ -83,3 +83,27 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Firas "died" instead of transcending because he did not have the Hyper Seed. Transcending requires being imbued with it.
 
 **Filed:** ARCS:CHR-FIRAS
+
+## 2026-12-29: Why Bellatrix puppets Kain (B-0258)
+
+**Joe, verbatim:** "She puppets Kain because he's a billionaire who owns diamond mines that drilled into the earth. She guides him to the hyper seed. Once he obtained it, out of greed, Kain goes off playbook a bit to find out more about it, leading him to Jericho, the only expert on the matters of cataclysm totems (the whole reason CADENS exists)."
+
+**Ruled:** Bellatrix puppets Kain because he is a billionaire who owns diamond mines that drilled into the earth. She guides him to the Hyper Seed.
+
+**Filed:** REL:CHR-BELLATRIX+CHR-KAIN, ARCS:CHR-KAIN, MECHANICS:MEC-HYPER-SEED
+
+## 2026-12-29: How Kain reaches Jericho (B-0259)
+
+**Joe, verbatim:** "She puppets Kain because he's a billionaire who owns diamond mines that drilled into the earth. She guides him to the hyper seed. Once he obtained it, out of greed, Kain goes off playbook a bit to find out more about it, leading him to Jericho, the only expert on the matters of cataclysm totems (the whole reason CADENS exists)."
+
+**Ruled:** Once Kain has the Hyper Seed, out of greed he goes off playbook a bit to find out more about it. That leads him to Jericho, the only expert on cataclysm totems.
+
+**Filed:** ARCS:CHR-KAIN, ARCS:CHR-JERICHO, REL:CHR-KAIN+CHR-JERICHO
+
+## 2026-12-29: CADENS's reason to exist (B-0260)
+
+**Joe, verbatim:** "She puppets Kain because he's a billionaire who owns diamond mines that drilled into the earth. She guides him to the hyper seed. Once he obtained it, out of greed, Kain goes off playbook a bit to find out more about it, leading him to Jericho, the only expert on the matters of cataclysm totems (the whole reason CADENS exists)."
+
+**Ruled:** Cataclysm totems are the whole reason CADENS exists.
+
+**Filed:** book-level
