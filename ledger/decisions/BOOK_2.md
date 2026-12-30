@@ -1158,3 +1158,27 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The pain her line invites: she is punched in the face (not the knee, which was Claude's pick).
 
 **Filed:** ARCS:CHR-LEAH; amends B-0433
+
+## 2026-12-30: Move 17: Leah's confiscated phone is not a concern (B-0435)
+
+**Joe, verbatim:** "It doesn't matter. It's locked. And like most people, she has tons of people on her phone. It's not a concern. Ahdia can come out of her room, looking exhausted. Plays, because she teleports. 3. Barefaced, he causes a scene for being taken off detail or something. 4. Ruth... what was she doing during this time? What does she have coming up next?"
+
+**Ruled:** The phone the cops take is locked, and like most people she has tons of people on it. It is not a concern.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0431
+
+## 2026-12-30: Move 18: Ahdia comes out of her room, exhausted (B-0436)
+
+**Joe, verbatim:** "It doesn't matter. It's locked. And like most people, she has tons of people on her phone. It's not a concern. Ahdia can come out of her room, looking exhausted. Plays, because she teleports. 3. Barefaced, he causes a scene for being taken off detail or something. 4. Ruth... what was she doing during this time? What does she have coming up next?"
+
+**Ruled:** When Leah is brought home, Ahdia can come out of her room looking exhausted. It plays because she teleports (she can be back in the room).
+
+**Filed:** ARCS:CHR-AHDIA
+
+## 2026-12-30: Move 18: Ben's diversion is barefaced, about his detail (B-0437)
+
+**Joe, verbatim:** "It doesn't matter. It's locked. And like most people, she has tons of people on her phone. It's not a concern. Ahdia can come out of her room, looking exhausted. Plays, because she teleports. 3. Barefaced, he causes a scene for being taken off detail or something. 4. Ruth... what was she doing during this time? What does she have coming up next?"
+
+**Ruled:** Ben's diversion: barefaced, he causes a scene for being taken off detail or something.
+
+**Filed:** ARCS:CHR-BEN; amends B-0413
