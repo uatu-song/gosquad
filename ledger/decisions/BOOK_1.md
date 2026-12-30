@@ -279,3 +279,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** 17:275 reads: 'The subjects kept under strain. No rest. No relief. No end to it. No capture. No interrogation.' Later lines in the call matched: 'kept under strain' (281, 305), 'The subjects will have no rest.' (309); 'This complicates the work.' and 'Focus on pressure, Mr. Kain.' stay. Applied.
 
 **Filed:** ARCS:CHR-BELLATRIX; amends B-0281
+
+## 2026-12-30: ch17 the voice's demand, cut (B-0285)
+
+**Joe, verbatim:** "cut"
+
+**Ruled:** 17:275 loses 'No capture. No interrogation.' It reads: 'The subjects kept under strain. No rest. No relief. No end to it.' Applied.
+
+**Filed:** ARCS:CHR-BELLATRIX; amends B-0284

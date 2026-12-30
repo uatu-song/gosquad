@@ -441,3 +441,5 @@ Content from Joe (B-0269); wording Claude's, approved by number. Item 23 (cuttin
 
 - Chapter 17, line 309 now: “Excellent. I will contact you in forty-eight hours. The Heart will be functional. Your trap will be ready. The subjects will have no rest.”
 
+
+- Chapter 17, line 275, Joe: "cut". Now: “The subjects kept under strain. No rest. No relief. No end to it.”
