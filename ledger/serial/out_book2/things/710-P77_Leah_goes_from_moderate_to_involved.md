@@ -2,15 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P77.2.b00.630.001 | move 17 2 | Setup planted | she cannot stand by |  |
-| 710-P77.2.b00.635.001 | move 17 2a | Setup returns | she sticks her nose in |  |
-| 710-P77.2.b00.635.002 | move 17 3 | Setup returns | she gets what everyone else gets |  |
-| 710-P77.2.b00.635.003 | move 17 3a | Setup returns | stomped with the rest of them |  |
-| 710-P77.2.b00.635.004 | move 17 3b | Setup returns | among the marchers she used to be reasonable about |  |
+| 710-P77.2.b03.630.001 | debate 7 | Setup planted | "She wants both of them to be right" (named by Joe) |  |
+| 710-P77.2.b00.635.001 | move 17 2 | Setup returns | "She cannot stand by and watch" (named by Joe) |  |
+| 710-P77.2.b00.640.001 | move 17 2a | Pays off | "tells him to stop" (named by Joe) |  |
+| 710-P77.2.b00.640.002 | move 17 3a | Pays off | "she is stomped with the rest of them" (named by Joe) |  |
 
 ## Rulings (2)
 

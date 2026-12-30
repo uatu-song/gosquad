@@ -1,0 +1,693 @@
+# Every setup, reminder and payoff in Book 2. This file is the only source of concepts 630, 635 and 640 for Book 2's beats and rulings.
+# = key   or   = key|shelf|name
+# J ID "exact words"   Joe stated this setup or payoff, in these words (checked against the decisions logs). J? = Joe offered it as a maybe.
+# A ID "exact words"   the pairing was worded by Claude and Joe said yes to it; the words are Joe's answer.
+#                      no J and no A = the whole pairing is one reader's pick.
+# S / R / P PLACE exact words ## note      planted, returns, pays off. PLACE = beat (M17:4), ruling (B-0491), Book 1 page (1:21:47).
+#                      * after the letter = Joe named this place or link; without it the place is a reader's pick.
+#                      @3 after a place = it happens in Book 3 (@4, @later the same). ? after the letter = Joe offered it as a maybe.
+# N what is not set or not placed yet
+= fearmirror|710|The boy at the mirror and the ending are the same struggle
+J B-0110 "the ending is essentially the same struggle"
+J B-0187 "mirrors the first scene about dealing with fear of taking action"
+S* 1:1 trying not to be scared
+S* 1:2 It isn't his problem
+R 1:8 while he stays
+P* B-0187 mirroring the first scene about the fear of taking action
+P* B-0110 The ending is the same struggle Korede shows at the beginning
+= firasline
+J B-0191 "in the beginning, sounds like fortune cookie nonsense but when it becomes useful in that moment, it's also emotionally resonant"
+S* 3:5 She tells him that's a fortune cookie
+R M9:5 what comes out is one of his
+R M17:4a-ii she goes back to Firas and the fear training
+P* B-0191 pays off when it becomes useful in the moment
+P B-0220 given back to Ruth at 25
+N Joe agreed Ruth is given the line back at move 25 and it is acted on from 29. The later ruling frees Ruth with a different Firas flashback; whether the line is in that one is not set.
+= feartraining
+J B-0188 "it would need to be set up earlier, but Firas's training and fear management"
+J B-0453 "at least one more flashback scene somewhere that subtley furthers the fear resistent training/messaging"
+S* 3:5 it's all three and you can use it as fuel
+S 3:8 She jumps
+R? M17:4a-ii this is the one-more-flashback of B-0453
+P* B-0188 is what lets them function
+N What Leah's flashback shows is not set. The moment where the training keeps the squad on their feet against Eidolon has no beat.
+= ruthfear|710|Ruth's fear is losing the people she loves, and Firas's answer to it
+J B-0486 "That same reassurance eventually gets applied to her teammates"
+J B-0484 "she eventually gets out of the hold of Eidolon is another Firas flashback"
+S 1:30:189 I can't lose any of you, too
+S* B-0484 Ruth panics
+R* B-0485 The Firas flashback that frees Ruth from Eidolon should be very tender and sweet
+P* B-0487 the realization that together they are unbeatable
+P* B-0491 her realization (together they are unbeatable)
+N No beat yet for the panic, the flashback or the realization. An early beat that shows this fear on Ruth before Eidolon turns it up is not placed.
+= unmask|710|"Unmask": Kain's taunt, Jericho's reasoning, Ruth's order
+J B-0491 "Then she tells them what to do: unmask. They trust her"
+J? B-0493 "Who says that? Kain? That would be ironic"
+A B-0492 "word"
+S M12:3 as terrorists, and asks the chief, by first name, for emergency powers against masks
+S? B-0493 the one who first puts 'unmask' on the table
+R M12:5 masks off
+R M16:1 He goes as himself
+R* B-0492 the idea of unmasking is put on the table as a plan, with Jericho's help
+P* B-0491 Then she tells them what to do: unmask. They trust her
+P* B-0187 seems to work until Eidolon pivots in an unexpected way
+N Kain's dare depends on it fitting (Joe) and is not placed. Jericho telling Ruth why it works has no beat. Ruth's order has no beat.
+= forgettwist|710|The city can't remember who the squad are
+J B-0186 "they're not able to remember who the Go Squad are after this event. Twist"
+P* B-0186 they cannot remember who the Go Squad are after the event
+N A twist with nothing planted for it yet: no beat shows fear taking someone's memory.
+= disband
+J B-0472 "Ruth disbands them"
+J B-0208 "making her fear leadership, to the point of disbanding Go Squad for good"
+S 1:12:27 we may have to discuss . . . disbanding
+S 1:30:167 we're not the Go Squad without Firas
+S* B-0470 Ruth is exposed, and Eidolon targets her
+P* B-0472 Ruth disbands them
+N Shape only, moves 20 to 22; no beats.
+= squadback|710|The squad comes apart and comes back together
+J B-0488 "Tess' final act before the end is coalescing the squad back together"
+J B-0489 "that's all connected. Right before they unmask, she motivates the team to come together"
+S B-0472 This puts the disbanding after the attack
+P* B-0488 Tess's final act before the end of Book 2 is coalescing the squad back together
+P* B-0490 it is Ruth who motivates the team to come together
+N Two payoffs, kept apart: Tess brings the squad back, Ruth rallies them right before the unmasking. Neither has a beat.
+= tesshead|710|Tess leaves Ruth unwatched, then gets her head right
+J B-0457 "The scene needs her to abandon Ruth or leave Ruth unprotected, right?"
+J B-0472 "Tess finally gets her head right to appear and save them"
+S M13:5 Tess does not celebrate
+S* M19:4 does not look at the building again
+P* B-0472 Tess finally gets her head right, appears, saves them
+N The save has no beat.
+= faeriswatch
+J B-0457 "how is she even doing that to begin with? That needs light setup"
+J B-0478 "the reason she was protected from previous infection"
+S* M10:1 Tess's own FAERIS is riding in there with Ruth
+R* M18:3 Ruth is involved in the rescue
+R M19:3 where it has hung for weeks whenever Ruth is inside
+R M19:4 It turns, slowly, back toward the building Ruth just walked into
+P M19:10 She goes on without it
+P* B-0478 With the drone gone at move 19, Ruth is exposed
+P* B-0470 Ruth is exposed, and Eidolon targets her
+N That the drone was hiding Ruth from Eidolon is ruled; when the reader or the squad learns it is not set.
+= insidecomms
+J B-0462 "the only way they can maintain comms in their secure facility. That should be shared in move 10"
+S* M10:1 the only way the two of them can stay in contact
+P M19:10 She touches the earpiece. Nothing
+= owndrone|710|Tess relies on her own FAERIS
+J B-0332 "we need to establish earlier, and I can easily picture where, that Tess relies on a personal FAERIS for her powers"
+S 1:21:7 Mine still works. Nobody can tell me why
+S* D:1 a few people arrive with Tess and her own FAERIS
+R M10:1 Tess's own FAERIS
+R* M18:3 the drone is hers and at work
+P M11:3 not all of them are in the building
+P M19:4 she needs it somewhere else tonight
+= tessfaeris
+J B-0457 "This is to set up and hint at the AI sentience plotline in later books"
+S 1:20:147 They're becoming sentient
+S 1:25:3 It crossed the intersection and did not leave
+S* M19:4 It does not go
+S* M19:12 The drone is already heading back toward CADENS before Tess tells it to
+P* B-0457@later this sets up and hints at the AI sentience plotline of later books
+N The payoff is in later books; which one is not set.
+= motherfaerissecret
+J B-0482 "Mother FAERIS is the big dark secret CADENS holds"
+S B-0482 Mother FAERIS is the big dark secret CADENS holds
+N Ruled as background for the series. Nothing in a beat hints at Mother FAERIS yet, and where the secret comes out is not set.
+= jerichohelp
+J B-0141 "That will hopefully make his heel turn in future books less retrofit and improvised"
+J B-0142 "overt and seemingly helpful act in the story at some point"
+J B-0139 "the true hidden hand isn't eidolon, it's Raz Jericho. The reader will have no clue"
+J B-0185 "to the reader, it's not Jericho's intention or fault"
+S 1:15:131 we're still behind Dr. Raz Jericho
+S* M11:3 nobody can, except by the drones
+S M11:5 He means it. He holds the door
+R M19:9 Jericho gives it a name
+R M19:11 He walks her to the door himself
+R B-0185 on a plan Jericho helps with
+R B-0492 Jericho looks helpful and is not to blame
+P* B-0141@later seed his later heel turn
+N The turn itself is in a later book, not placed.
+= jerichoscheme
+J B-0481 "Jericho learns about Mother FAERIS and develops the scheme across the many books he enacts"
+S B-0481 Jericho learns about Mother FAERIS
+P* B-0481@later the scheme that he enacts across the many books
+N When Jericho learns of Mother FAERIS is not placed; no beat.
+= jerichocso|710|Jericho named as CADENS chief science officer
+J LOG "include a scene where dr. Jericho is at least name dropped as the CADENS chief science officer"
+S* T-0844 at least named as CADENS chief science officer
+R M11:1 the man Bourn hired after last year
+N Ruled that something in the plot has to depend on it. The beats bring Jericho on without the title, and what depends on it is not set.
+= jerichoexpo|710|Jericho is the one who can explain Eidolon
+J B-0144 "It makes total sense--he knows stuff about the hyper seed and the temporalists from his field expertise"
+J LOG "It's just set up, waiting for it's seam to fit into"
+S M11:1 Dr. Raz Jericho
+P* M19:9 EIDOLON
+P* M19:9a from the signals he studies
+= eidolon
+J B-0126 "The answer shouldn't immediately be, oh, an alien entity. That's something that needs to get discovered"
+J B-0168 "He only gets neutralized as a result of Ahdia's dictator show airing on all screens"
+S T:10 The hands are shaking again
+S A:1 with nothing helping it along yet
+S M8:3 has his hand on his holster before he knows he moved it
+S M10:3 whose hands shake
+S M12:3 The crowd goes with him faster than it should
+S M13:6 People cross the road to avoid the march
+S M16:5 faster than a crowd should
+R M19:2 What does that to people?
+R M19:6 What is the cause
+P* M19:9 It finds what is there and turns it up
+P* B-0168@3 neutralized by Ahdia's dictator show
+= eidoloncadens
+J B-0476 "CADENS operatives were already affected, from Ruth's observations. She just is the latest to succumb"
+S* M10:3 who is not sleeping, whose hands shake
+P* B-0476 Ruth is just the latest to succumb
+N It still reads as mourning in the beats. When anyone realizes what Ruth was looking at is not set.
+= squadconverge|710|Everyone's separate investigations come together
+J B-0162 "It is part of the conspiracy that they coalesce"
+A B-0163 "I think that works"
+S A:7 She gives it to Ben
+S M9:12 Ruth inside the building, looking
+S M14:5 Booked two days before
+S M15:6 they are in something together
+R M16:1 Tess gives them what she got
+P B-0163 the merge of the investigations at moves 27 to 29
+N No beat.
+= nonsenseline
+J B-0166 "when they're comparing notes as a team, Tess mentions it and it clicks with Ben or Leah or someone"
+S* M15:5b One piece sounds like nonsense
+R M15:7 Something that sounded like nonsense
+R M16:1 a line that sounded like nonsense
+P* B-0166 it clicks with Ben or Leah or someone
+P B-0199 Tess's overheard line clicks for him
+N The line itself is Joe's to give. The click has no beat.
+= houseguest
+J B-0206 "something they say alludes to the decision Bourn makes to remove Ruth"
+S* M15:5b Bourn's house guest not being a problem much longer
+P* B-0206 Bourn removes Ruth from CADENS
+N Bourn removing Ruth (move 24) has no beat.
+= cahoots
+J B-0161 "She uncovers the secdef and her father are in cahoots during the policeman's ball"
+S M15:2 the Secretary of Defense, an old friend
+P* M15:6 they are in something together
+R M19:14 A call to the Secretary of Defense
+= cadensfuture
+J B-0129 "the danger of Kain winning the presidency is dismantling Cadens, which ends up happening in future books"
+S* N:5 The Secretary of Defense wants Bourn's shop gone
+R M10:4 Federal partners thanked and shown the door
+R M19:14 about Bourn's agency
+P* B-0129@later the dismantling of CADENS, which happens in later books
+= cr7cost|720|What one dose of CR-7 costs, and who will call Bourn on it
+J? B-0323 "it could be something that sets up SecDef calling her out for it"
+S* R:7 He lets slip what one of these costs
+N The Secretary of Defense calling Bourn out for it has no beat and is a "could".
+= shooterwho
+J B-0111 "we don't know who assassinated Geneva, and so that has to happen fairly early"
+S* H:8 Something goes through the podium
+S A:5 the view is simply not there any more
+R M9:9 whoever did it left nothing
+P T-0684@later The shooter is Jericho
+N Ruled that the squad never closes in on the shooter in Book 2. When the reader learns who it is has not been placed.
+= dronehint
+J B-0112 "the hint that fairies' drones were used to teleport the shooter in and out of the scene"
+S* A:5 A low hum that was under everything stops
+S A:4 no way down that was not being watched
+R M8:8 exactly one group of people who come and go like that
+P M11:3 nobody can, except by the drones
+= tesssuspect
+J B-0114 "if we can manage to initially draw some suspicion to her, that would be just fun to do"
+S M8:8 exactly one group of people who come and go like that
+S* M11:3 not all of them are in the building
+R M11:6 The suspicion is Bourn's, and maybe the reader's
+N Joe calls it a red herring. What clears Tess in the reader's or Bourn's eyes is not set.
+= sidelined
+J B-0131 "Withdrawing after Geneva's death is only a red herring because we find out in book 3"
+J B-0180 "it may be something that readers will take as the thing that took its toll on her"
+S* W:4 There is nothing left to stop it with
+S W:9 she goes down among the legs
+R M8:6 She cannot use any of it for the time being
+R M12:1 worse than a day of rest should leave her
+R M18:7 looking exhausted
+P* B-0131@3 she was more motivated than ever after it
+= ahdiaaway
+J LOG "Ruth stumbles upon her secret when she unexpectedly pays Ahdia a visit one night"
+S M12:1 You look like you ran a marathon
+S M17:4 Ahdia's phone on an empty bed
+R M17:5 the empty bed
+R M17:5b she's real sleepy
+R B-0472 Ahdia's door is closed
+P* T-0594 Ruth's unplanned visit is the discovery
+N The last scene of the book has no beat.
+= dictators
+J B-0146 "The more casual the drops of these information the better"
+J LOG "exile island reveal is how book 2 ends"
+J LOG "they're the missing despots and monarchs of corrupt regimes"
+S* M8:4 a head of state who has missed three public events
+S* B-0146 The more casual the better
+P* B-0014 Exile Island reveal
+P* B-0168@3 dictator show airing on all screens
+N Only one drop is in the beats so far (move 8, provisional). Joe wants several, then a line later in the book that lists them. The reveal has no beat.
+= ahdiareturn|710|Ahdia looks like they messed up; it was a sacrifice play
+J B-0207 "which brings her appearance back in the book some weight that's needed given her long absence"
+S* W:9 she goes down among the legs
+R M17:4 nobody there to pick up
+P* B-0207 a hail-Mary diversion from defeat
+N Moves 25 and 26, no beat.
+= kaindecoy
+J B-0217 "we can actually withhold this detail until book 3. For book 2, kain is just suddenly escalating"
+J B-0147 "it turned out to be a decoy that melts into a puddle when taken to the island"
+J B-0460 "Kain is furious about having one of his clones kidnapped"
+S* M12:2 Yesterday he shook hands on a rope line
+S M12:6 She watches him the way you look at a word you have misspelled
+R* M19:7 One of his was taken, and it did not last the trip
+R M19:14 a way in and out that only one outfit owns
+P* B-0147@3 a decoy that melted
+= wetslipper
+S M12:1 One slipper is wet
+R M12:6 The wet slipper is drying on the radiator
+N No payoff placed. It points at where Ahdia was that night, which Joe holds for Book 3.
+= kainclones
+J B-0460 "Tess learns about the Kain clones, that's pretty valuable"
+J? LOG "Maybe the Go Squad discover the clone factory that's the epilogue of book 1"
+S 1:30:387 Himself at forty, at fifty
+S 1:30:451 every one of them asleep and waiting to be worn
+R D:9 Kain should be dead, but he is on TV
+R M9:3 a man who should be dead ask for their vote
+P* M19:7 what they cost to grow
+P* B-0183 The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain
+P B-0184 Ruth goes at the source Kain and his clone factory
+N Ruth going at the real Kain and the factory is ruled as a working ending, no beat.
+= kainhostages|710|Kain saves himself and breaks Eidolon's hold on the crowd
+J B-0182 "is a mistake from the hand that controls them: either Eidolon, Kain or both"
+J B-0167 "she gets bailed out by dumb luck or an unforced error by the enemy"
+S M15:4 like a man getting indoors out of weather
+P* B-0184 Kain, instead of simply moving, takes the people as hostages
+N No beat.
+= ruthdoubt|710|Everyone credits Ruth, and Ruth doesn't believe it
+J B-0119 "That can be how she enters Ahdia's room at the end of the book"
+J B-0212 "she fully embodies leadership in book 3. In book 2, it's doubt, failure, and eventually perseverance"
+S M9:6c she does not announce it as a decision
+S* B-0118 The team still credits her for their success, and she doubts her leadership
+P* B-0119 credited by everyone, doubting herself
+P* B-0212@3 she fully embodies leadership in Book 3
+N No beat for the doubt after the climax or for the visit.
+= firashaunts
+J B-0130 "Firas, who haunts Ruth specifically"
+S* M9:5 She hears it and stops
+R M9:6d the room does
+P* B-0485 The Firas flashback that frees Ruth from Eidolon
+N No beat for the payoff.
+= firasdying|750|"I knew you were in there"
+J B-0325 "The flashback could be just the scene of him dying"
+S* 1:29:163 I knew you were in there somewhere
+P* R:1 I knew you were in there somewhere
+= dagger
+J B-0364 "show, not tell as much about Firas as we can; pictures, the dagger mentioned in book 1"
+S* 1:12:121 The dagger sat on the filing cabinet
+P* M9:6d the dagger on top where he set it
+R M9:8 The filing cabinet, the dagger on it
+= reopening
+J B-0360 "let's set up the parkour academy here to payoff later at some point in this book or a following book"
+J B-0361 "reopening"
+S* M9:6e the Academy is planted here to pay off later
+R M19:14 the block with the shuttered Academy on it
+N The payoff is the Academy reopening (Joe). Which book, and where, is not set.
+= basics
+J B-0130 "it's a chance to relearn what made them who they were before the powers"
+S M8:7 no buttons
+P* M9:4 nobody has a button anymore
+P* M9:6b Each of them doing cool parkour stuff
+R M12:4 Sharp, fast, no battle suits
+R M18:3 their trademark move
+= ruthinside
+J B-0113 "doesn't know who she can trust on the inside"
+S* A:7 does not give any of them the next order
+S M9:9 She cannot ask her own floor
+P* M9:12 Ruth inside the building, looking
+R M10:2 she looks at who looks at her
+R M19:6 Ruth does not ask who shot Geneva
+= bournknows|750|"And tell Ms. Whitford I say hello"
+J B-0377 "They think they're being sneaky"
+S* M10:1 on a line of her own along rooftops and rail tops
+P* M10:3a And tell Ms. Whitford I say hello
+= ruthmend|710|Leah's injury sends Ruth to Jericho
+J B-0459 "Ruth is coming from mending Leah's injury; does that motivate her somehow to stepping up her investigations"
+S* M18:7 Hands on the knee, then the face
+S* M19:1 Her hands are steady and her jaw is not
+P* M19:2 It is the first thing in the book she decides alone
+P* M19:6 She puts it as a doctor
+= genevacare|710|The reader is made to like Geneva before the shot
+J B-0127 "to make her likable to the reader before she's killed"
+J B-0320 "a Geneva-Bourn interaction that moves the needle before she takes the stage"
+S* N:2 calls her Harriet
+S N:3 his kid's name
+S N:7 she fixes Bourn's collar
+P* H:8 The shot, shown in full
+R A:6 both hands on her friend
+= quietjolt|710|The long quiet before the shot
+J B-0330 "is by design so the assassination is like a jolt"
+S* R:2 the penthouse gone quiet
+S* C:1 He is easier here than he was in the penthouse
+S* N:1 Geneva with her shoes off
+P* H:8 The shot, shown in full
+= genevasaint|710|After death Geneva is the "what if" everyone laments
+J B-0160 "things that posthumously make her seem like a saint"
+S* M9:6b people sobbing over Windrow's death
+S M12:5 a Windrow shrine
+R M14:4 Past a Windrow shrine
+P B-0160@later Part of Bellatrix's motivation to create utopias always doomed to fail
+N None of Geneva's policies are mentioned in a beat after the death yet.
+= genevabella|720|Geneva is Bellatrix
+J LOG "right in front of their faces the whole time and missing it until the reveal"
+J B-0159 "This isn't made known in book 2"
+P* TM-0008@later This is where the reader learns Geneva was Bellatrix
+N Joe wants it in plain sight and missed. The clues themselves have not been chosen, so nothing in the beats is marked as one.
+= timetravel|730|A seed that time travel could be possible
+J? LOG "hints that time travel could be possible. Only a seed, nothing overt"
+S W:2 It goes the other way
+P B-0022@3 tries to time travel
+N Joe called the message brainstorming. The rewind itself is ruled and in the beats.
+= bengig
+J B-0315 "this can be where we inject a reason for go squad to be at the convention"
+S* C:1 Ben is on a shift
+P H:6 Ben looks at the one way in that worried him most
+P A:2 Ben goes against the crowd and gets to the stage
+= ryulift
+J B-0316 "how do we get Ahdia there"
+S* R:8 He makes it official
+S* R:9 can you give me a lift back to HQ?
+P* R:10 She should go home. She does not go yet
+P H:5 The back of the hall
+= stolengear
+J B-0319 "She stole CADENS gear at the end of book 1 to use. She thinks they'll nab her or something"
+S* 1:30:359 hangar
+P* R:9 thinks they will nab her if she sets foot in HQ
+N Ahdia does not know Bourn let it happen; whether that comes out is not set.
+= uuptext
+J B-0324 "texting someone "u up?" and then cut to Ryu showing up with the CR-7"
+S* R:1 u up?
+P* R:2 the answer is a man with a lunch bag
+= ahdiaryu
+J B-0339 "the most important thing to foster up to that point is a will they won't they dynamic between Ahdia and Ryu"
+S 1:15:195 I can see your heart rate went up
+S* R:5 She is funny at him and he is accurate at her
+S* R:6 takes her hand back before it gets there
+R* R:9 the two of them flirting
+R* M17:5b the crush
+P* B-0338@4 cliffhanger
+N Built up through Books 2 and 3; it lands where Ahdia is lost in Book 4.
+= ahdiapromise
+J B-0401 "This can be set up better. Did they have their late night chat yet?"
+S* LA:2 they can always count on her
+P* M17:4 nobody there to pick up
+= ryutip
+J B-0430 "the anonymous call came from him (which we can reveal later)"
+S* M17:5 He does not need to hear the voicemail
+S* M17:5a the squad gets a tip from nobody
+R M18:1 The tip from nobody
+N When it comes out that the caller was Ryu is not set.
+= ryucover
+J B-0415 "Anonymous call tipping them off--it's Ryu covering for Ahdia"
+J B-0405 "he gets uncomfortable so the discomfort can be read ambiguously"
+S* M17:5 the empty bed
+S* M17:5b Don't go in there!
+P M18:7 nobody has a reason to doubt it
+N Ruth finding out Ryu lied is not set.
+= stripes
+J B-0344 "match the stripping suits to colors that connect to the punchers, jumpers, and rushers from the opening protest scene"
+S* 2:4 A figure drops from far too high
+S* 2:5 she arrives at a speed nobody runs
+P* D:3 the colour matches what Korede saw in the kettle
+= motto
+J B-0102 "start with the answer to that "no better time.""
+S* 1:11 No better place!
+P* 2:1 No better time!
+= million
+J B-0230 "End on korede checking to see a million views on his stream"
+S 1:5 Korede films himself, streaming
+P* 2:10 A million views
+R 3:1 The view counter on Korede's phone
+R D:5 reads him numbers off the stream
+R A:9 The counter on it is climbing
+R M18:5 The counter from chapter 2 runs again
+= tessfather
+J B-0384 "the reader isn't let in on who was calling. She just hides it from everyone, Ruth catches"
+S* M13:5a The reader is not let in on who was calling
+R* M14:5a The reader still does not know who it is
+P* RT:3 her father reached out
+P* RT:5 inviting his daughter to the policeman's ball
+= dressreversal
+J B-0386 "This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and hates it. Leah gets her "revenge""
+S* 1:21:47 I'm picking the dress
+S* RT:6 I'm picking the dress
+P* DR:1 her revenge
+= ballinvite
+J B-0394 "Leah does say her line then. That doesn't commit Tess"
+S* RT:5 inviting his daughter to the policeman's ball
+R* DN:5 Tess's reluctance
+P* DN:8 three words about whether there is food
+P M15:1 Tess in a dress
+= tessshame
+J B-0452 "her father being someone she's ashamed of. I think that's the pressure point we need to squeeze somehow"
+J B-0460 "about her father being a goon, not a boss"
+S 1:12:69 the actual way I was getting back at Dad
+S M10:5 That's my dad.
+R M14:6 which is worse than throwing it
+R M19:5 carrying Kain's coat
+P* M19:8 Yes, sir.
+R M19:13 He's not even
+N What the shame drives Tess to do after move 19 is not set.
+= letadeath|710|Leta's death in Book 3
+J B-0154 "Primarily to set up the emotional toil of her death in book 3"
+J B-0121 "the setup of the emotional loss for when Lita is murdered"
+J B-0219 "Makes her death that much more tragic in the next book"
+S 1:3 She is organizing it
+S* DN:2 A touching, intimate moment between the two of them
+S DN:6 The man has more of a problem with me
+S M19:13 Leta at the kitchen table
+R* B-0219 Leta steps in front of them and they back off
+P* B-0136@3 her death is in Book 3
+N What passes between Tess and Leta in their two scenes is Joe's to give. Leta turning the crowd back (moves 33 and 34) has no beat.
+= korederad
+J B-0399 "He slowly gets radicalized, rendered complete when his sister is killed"
+S 1:10 he can't breathe
+S* M15:3 So well-spoken.
+P* B-0399@3 rendered complete when his sister (Leta) is killed
+= koredelearns|720|Korede and Leta don't know who the squad are
+J B-0108 "He discovers who the go Squad are, at least who Tess is, when his sister dies in book 3"
+J B-0396 "maintain that Leta and Korede do not know about their Go Squad identities"
+J B-0107 "He will eventually join the squad, not even in the next book"
+S* 1:6 Victor acts like he has no idea what the kid means
+R DN:4 Leta and Korede do not know Tess is Go Squad
+R DR:3 the squad are the proud parents
+R M19:13 She knows two things she cannot say how she knows
+P* B-0108@3 at least who Tess is, when his sister Leta dies in Book 3
+P* B-0107@later He will eventually join the squad
+= isaiahkilling
+J B-0135 "Officer Webb is the killer and he's the one who kills Leta"
+J B-0137 "a second march/demonstration in the book, the day it's ruled that webb won't be indicted"
+S 1:4 Say his name!
+S D:6 the cop who killed him, Webb
+R H:3 She says his name
+P* B-0137 the day it is ruled that Webb will not be indicted
+P* B-0135@3 he is the one who kills Leta
+N The second march has no beat, and nothing in the beats says the case against Webb is still being decided.
+= isaiahengineer|720|Isaiah was the engineer behind the mini sun
+J B-0164 "Isaiah is the engineer that did designed and built the mini sun tech pivotal in future books"
+S* D:6 The man was an engineer.
+S H:3 She says what he did for a living
+P* B-0164@later pivotal in future books
+P LC-0018@4 caused by a TRIOMF-funded mini-sun
+= victorleah
+J B-0169 "Book 1 is where their flirtation is depicted"
+J B-0314 "It gives them a chance to illustrate their romance for the first time in the open"
+S* 1:11:35 I'll show it to you later
+S 1:28:57 She had a fist in his collar
+R* S:6 He takes her hand
+P M18:3a kissing her long and deep
+= leahskeptic|710|Leah says they could lose each other
+J B-0170 "she's the one who gets incapacitated later, proving her right, which would devastate Victor"
+S* S:3 She was not closest
+S S:6 She lets him, for one block
+P* B-0170@3 Her later incapacitation proves her right and devastates him
+= victorcost|710|What Victor does to save someone, and what it costs
+J B-0189 "It eats him up afterward, which can follow him into book 3"
+S* B-0189 Victor saves Leah by going through citizens
+P* B-0189@3 can follow him into Book 3
+N Ruled for move 21 when Leah was the one in danger. Joe's newer shape puts Victor and Ben there, with Leah laid up. Whether Victor still pays this cost is not set.
+= leahsteps
+J B-0421 "symbolically she moves from the moderate white to the person getting actively involved, but also getting stomped up with the rest of them"
+S* D:7 She wants both of them to be right
+R* M17:2 She cannot stand by and watch
+P* M17:2a tells him to stop
+P* M17:3a she is stomped with the rest of them
+= leahpunch
+J B-0441 "Victor isolates the one that punched Leah, says something cool and threatening before knocking him out"
+S* M17:4b She is punched in the face
+P* M18:3c And they say chivalry was dead.
+= smokesight
+J B-0423 "They use smoke bombs and infrared, their trademark move"
+S* 1:18:69 Smoke and scatter
+P* M18:3 their trademark move
+= benmoney
+J B-0116 "he is following the money"
+A B-0199 "done, that's actually all that's needed from him"
+S* M14:1 Who pays double?
+S M14:3 The client is Kain's foundation
+R M14:5 Paid by Kain.
+P* M16:3 He holds the cheque up
+P M16:5 Fake news!
+= earlywin
+A B-0163 "I think that works"
+S M13:4 They put it together fast
+S M14:5 they are sure
+P M16:7 Nobody says they were sure yesterday
+= genevashot
+S C:2 He finds more than the plan has
+S C:3 He tells her where the room is weak
+S N:4 The room has more ways in than the plan covers
+R H:2 steps out from behind it
+R H:6 There is a guard on it now
+P A:4 It is the gap Ben flagged an hour ago
+= crossedpage
+S N:1 She is crossing out a page of it
+S N:7 She gives Bourn the crossed-out page to hold
+R H:1 Bourn with a folded page in her hand
+R A:6 The crossed-out page is on the floor
+P M9:8 The crossed-out page from Geneva's speech comes out of the coat
+N What the page says is not set.
+= onlyforher|750|What Geneva was about to say to Bourn
+S H:7 about to say something only for her
+R W:7 about to say something only for her
+N What it was is not set.
+= regulars
+S D:7 some of those cops order from her every morning
+P M8:2 take the table facing the door instead of the window
+P M8:3 has his hand on his holster
+R M19:6 a hand on a holster
+= victorshort|750|Ben counts heads and comes up one short
+S D:2 comes up one short
+P D:11 It is Victor, from holding
+= leahdidit|750|"Leah did it for me"
+S S:1 counting out bail in small bills
+R S:2 he knows the desk sergeant's name
+P M9:2 Leah did it for me.
+= extraction2|750|Howitzer and Greyhound, named first and met later
+S R:8 Howitzer, or Greyhound
+P M10:2 Howitzer is Overseer's second
+= hallseized|720|The chief takes the hall back
+S M10:4 has taken the convention hall and everything in it
+R M11:7 the chief's press conference replays to an empty couch
+P M13:4 the chief took the hall back the morning after
+= shiftswap
+S M13:1b swapped off the hall that afternoon
+P M13:4 the chief cleared his own people off the hall
+P M14:1 We did. Two days' notice.
+= samemen|750|The men who chased the squad
+S M12:4 people chasing them who are not police
+P M14:2 the same men who chased the squad
+= jacketback|750|Ben's security jacket
+S M14:2 Ben in the outfit's jacket
+R M14:5 peels the jacket off
+P M16:6 they ask for the jacket back
+R M18:2 wanting his shift back
+= thatkid|750|"That kid from the video"
+S 1:10 Korede at the bottom
+S D:5 the kid at the bottom of it
+P M15:3 he looks like that kid from the video
+= koredephone
+S M15:3 phone in his breast pocket with the lens out
+N What it caught is not used. Joe cut the scene that posted it.
+= kindlychair|750|Jericho's good chair and the drawing on the glass
+S M11:1 He offers her the good chair
+S M11:2 He draws it on the glass
+P M19:6 The good chair again
+P M19:9 over the last drawing
+= windowhands|750|The shaking hands at the window
+S T:3 their hands shaking
+P T:10 this time they're checking the lock
+R M8:2 asks if the back exit is unlocked
+= dogsbark|750|Every dog barking
+S T:7 every dog starts barking at once
+P M13:6 Every dog on the block is barking
+= roundupcause|720|What set off the roundup
+S M17:1 Nobody on the street knows what set it off
+N Not set. Claude's reading of the board (something Ahdia did in secret) was told to Joe and is not ruled.
+= leahknee
+S M17:3a A baton across the knee
+R M17:4b presses on it
+R M18:3 She cannot stand
+P M18:7 Leah is out
+= phonebin
+S M17:4a every phone into a bin
+P M18:5 pulled back out of the bin
+= leahrescue
+S M17:4c They are moving everyone tonight
+R M18:1 They go without her
+P M18:6 they are gone
+= arenaescape
+S M18:4 puts the knife in that person's hand
+P M18:4 the protesters make a run for it
+P M18:5 They come out of the smoke
+= sablename
+S 1:4:63 Sable
+P M18:3a That codename sucks.
+= kaintakeover
+S M9:3 announcing
+S M12:2 a second ring of private security
+S M18:8 TRIOMF Security is on every corner
+R M19:14 rolls out of the garage into the neighbourhoods
+N Where Kain's hold on the streets breaks is not set.
+= whitfordnod|750|The chief nods
+S M18:8 the chief is standing next to him, nodding
+P M19:8 when he will nod
+= maskpowers
+S M12:3 for emergency powers against masks
+N Whether Kain gets them is not set.
+= cometodinner|750|"Come to dinner"
+S M15:7 says come to dinner
+N No answer in the beats.
+= jerichoknows
+J B-0468 "here needs to be a plausible explanation for how he knows"
+S M19:9a how do you know
+P* M19:9a The two match
+P B-0474 secretly being influenced by Jericho
+N What Jericho leaves out (that Eidolon is already inside CADENS) is background only, not written into a beat (Joe).
+= ryufaeris
+J B-0479 "There's a whole backstory between Ryu and FAERIS drones"
+S* B-0479 There is a whole backstory between Ryu and the FAERIS drones
+N The backstory itself is not laid out and has no beat.
+= splainin|710|Ahdia's explanation is a gag that undercuts Eidolon
+J B-0349 "it plays a pivotal role in undercutting Eidolon in a climactic scene"
+S* B-0349@3 gag
+P* B-0349@3 undercut
+N Both halves are in Book 3.
+= whatahdiais|720|A clue to what Ahdia is
+J LOG "This is meant to be a clue about who/what she is"
+P* T-0612@later avatars of extradimensional beings
+N The clue is that Ahdia has only one version per trip back in time. Nothing in the Book 2 beats plants it, and where the reader learns it is not set.
+= genevaprevented|720|Earlier Ahdias stopped Geneva's death
+J LOG "the reader finds out later is an event that previous Ahdia timeline iterations prevented"
+S* H:8 The shot, shown in full
+S W:8 One sound. The same sound
+P* T-0609@later Earlier Ahdias stopped it
+N Where the reader learns it is not set.
+= ahdiaprime|720|Ahdia Prime exists
+J LOG "book 3 ends with Ahdia Prime revealing herself as something/someone that exists"
+P* B-0022@3 knocked down by herself, Ahdia Prime
+N Nothing in the Book 2 beats plants it.
+= bellanaima|720|Bellatrix was Naima, Ahdia and Firas's mother
+J LOG "what Bellatrix does not reveal is that she was once Naima, too, Diana's mother"
+A LOG "ok. we'll go with that"
+P CF-0758@later Bellatrix was Naima
+N Joe agreed it comes after the reveal that Geneva is Bellatrix. Nothing in the Book 2 beats plants it.
+= ruthredeem|710|Ruth doesn't keep Ahdia's secret this time
+J LOG "Ruth redeems herself from book 1 by not keeping Ahdia's secret from the rest of the team"
+S B-0013 ends when Ruth finds her asleep with the Exile Island show on TV
+P* OG-0019@3 Ruth tells the team Ahdia's secret
+= armslength|710|Ahdia keeps the squad at arm's length
+J B-0193 "the Ahdia and Leah conversation could highlight Ahdia keeping the squad at arm's length"
+J B-0176 "Part of Ahdia's growth is becoming personally involved and invested in them"
+S D:10 Nobody looks at her for longer than the joke lasts
+S D:12 Nobody sees her go
+P* B-0176@later Part of Ahdia's growth is becoming personally involved
+N The late-night scene with Leah has two beats so far, and neither shows this.

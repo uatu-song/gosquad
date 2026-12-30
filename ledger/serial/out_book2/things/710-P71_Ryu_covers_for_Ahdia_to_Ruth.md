@@ -6,9 +6,9 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P71.2.b00.630.001 | move 17 5a | Setup planted |  |  |
-| 710-P71.2.b00.635.001 | move 17 5b | Setup returns |  |  |
-| 710-P71.2.b00.640.001 | move 18 7 | Pays off | nobody has a reason to doubt it |  |
+| 710-P71.2.b00.630.001 | move 17 5 | Setup planted | "the empty bed" (named by Joe) |  |
+| 710-P71.2.b00.630.002 | move 17 5b | Setup planted | "Don't go in there!" (named by Joe) |  |
+| 710-P71.2.b00.640.001 | move 18 7 | Pays off | "nobody has a reason to doubt it" (reader's pick) |  |
 
 ## Rulings (1)
 

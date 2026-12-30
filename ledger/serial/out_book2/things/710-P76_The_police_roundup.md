@@ -2,17 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (8)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P76.2.b00.630.001 | move 17 1 | Setup planted | a demonstration is rounded up, not kettled |  |
 | 710-P76.2.b00.610.001 | move 17 2 | Used |  |  |
 | 710-P76.2.b00.610.002 | move 17 2a | Used |  |  |
 | 710-P76.2.b00.610.003 | move 17 3 | Used |  |  |
 | 710-P76.2.b00.610.004 | move 17 3a | Used |  |  |
 | 710-P76.2.b00.610.005 | move 17 3b | Used |  |  |
-| 710-P76.2.b00.640.001 | move 18 4 | Pays off | they get out |  |
 | 710-P76.2.b00.610.006 | move 18 5 | Used | on hundreds of screens |  |
 
 ## Rulings (7)

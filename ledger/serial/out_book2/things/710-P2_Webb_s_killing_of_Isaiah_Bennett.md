@@ -2,14 +2,24 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P2.2.b01.610.001 | shot 1.4 | Used |  |  |
+| 710-P2.2.b01.630.001 | shot 1.4 | Setup planted | "Say his name!" (reader's pick) |  |
 | 710-P2.2.b03.610.002 | debate 6 | Used |  |  |
+| 710-P2.2.b03.630.002 | debate 6 | Setup planted | "the cop who killed him, Webb" (reader's pick) |  |
 | 710-P2.2.b00.610.003 | backstage scene 6 | Used |  |  |
 | 710-P2.2.b00.610.004 | speech and shot 3 | Used |  |  |
+| 710-P2.2.b00.635.001 | speech and shot 3 | Setup returns | "She says his name" (reader's pick) |  |
+
+## Setups and payoffs that are ruled and have no beat yet (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P2.2.r00.640.001 | ruling B-0135 | Pays off | "he is the one who kills Leta" (named by Joe) (happens in Book 3) |  |
+| 710-P2.2.r00.640.002 | ruling B-0137 | Pays off | "the day it is ruled that Webb will not be indicted" (named by Joe) |  |
 
 ## Rulings (3)
 

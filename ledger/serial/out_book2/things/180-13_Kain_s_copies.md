@@ -2,12 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 180-13.2.b00.120.001 | move 19 7 | In this class |  | Kain has copies of himself |
-| 180-13.2.b00.120.002 | move 19 14 | In this class |  | Kain has copies of himself |
+| 180-13.2.b03.120.001 | debate 9 | In this class |  | Kain has copies of himself |
+| 180-13.2.b00.120.002 | move 19 7 | In this class |  | Kain has copies of himself |
+| 180-13.2.b00.120.003 | move 19 14 | In this class |  | Kain has copies of himself |
 
 ## Rulings (9)
 
@@ -22,3 +23,9 @@ Beats and rulings, not finished pages.
 | 180-13.2.r00.900.007 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
 | 180-13.2.r00.900.008 | K-0496 | Ruled | TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15. | Kain has copies of himself |
 | 180-13.2.r00.900.009 | K-0497 | Ruled | PUBLIC: does-not-know. Punch #15. | Kain has copies of himself |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 180-13.2.v00.120.001 | PROVISIONAL move 9 3 | In this class |  | Kain has copies of himself |

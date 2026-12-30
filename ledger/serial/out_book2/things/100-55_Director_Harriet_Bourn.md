@@ -48,7 +48,7 @@ Beats and rulings, not finished pages.
 | 100-55.2.b00.610.006 | move 15 5b | Used | her house guest |  |
 | 100-55.2.b00.610.007 | move 19 14 | Used | her agency |  |
 
-## Rulings (29)
+## Rulings (30)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -80,7 +80,8 @@ Beats and rulings, not finished pages.
 | 100-55.2.r00.900.026 | B-0380 | Ruled | Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it. The team does not buy it and does not treat Tess differently. | Tess Whitford, The shooter, no face shown, Suspicion falls on Tess |
 | 100-55.2.r20.900.027 | B-0477 | Ruled | Good enough for now as motive: Ruth is simply the latest to succumb. The CADENS base full of fear-infected operatives becomes like play doh in Jericho's hands, more easily manipulated and steered. Bourn is off-site during this (for spy reasons, unspecified). | Dr. Jericho, Ruth Carter, CADENS, Eidolon is already inside CADENS, influenced by Jericho, Eidolon targets Ruth, Jericho's motive: a fear-infected CADENS he can steer |
 | 100-55.2.r00.900.028 | B-0482, series | Ruled | Mother FAERIS is the big dark secret CADENS holds. Bourn is culpable of basically enslaving her. | Mother FAERIS, CADENS, FAERIS, Mother FAERIS is CADENS's dark secret, and Bourn is culpable |
-| 100-55.2.r00.900.029 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
+| 100-55.2.r00.900.029 | B-0483, series | Ruled | Bourn (Overseer, Director of CADENS) is the series' Nick Fury stand-in: the spymaster who runs the secret agency, with secrets of her own. (Read as Bourn, said right after the ruling that she is culpable for Mother FAERIS.) | CADENS, FAERIS, The Overseer is Bourn, Mother FAERIS, Nick Fury (Bourn as the stand-in) |
+| 100-55.2.r00.900.030 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (30)
 

@@ -2,13 +2,6 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 710-46.2.b00.635.001 | move 19 4 | Setup returns | it turns back on its own |  |
-| 710-46.2.b00.635.002 | move 19 12 | Setup returns |  |  |
-
 ## Rulings (2)
 
 | Code | Source | Concept | What | With |

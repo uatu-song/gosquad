@@ -2,8 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P57.2.b00.610.001 | move 12 3 | Used |  |  |
+| 710-P57.2.b00.630.001 | move 12 3 | Setup planted | "for emergency powers against masks" |  |

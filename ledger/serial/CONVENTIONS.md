@@ -172,7 +172,7 @@ There are no finished pages, so nothing in Book 2 is a page count. `build_book.p
 - `100-2.2.v00.600.003`: a beat Joe ratified PROVISIONALLY (B-0354: moves 8 to 11 hold the place and are expected to change). Kept apart the same way, in `BOOK_2_PROVISIONAL.tsv` and its own column, so rewriting those moves shifts no ratified number. It does carry a point of view.
 - A beat added between two others keeps the letter it has in the beats file (`6a`), sorts after 6, and is cited the same way everywhere.
 - A ruling Joe gave as a maybe says "holding idea" in its source column. If only part of it was a maybe, it says "part of it a maybe".
-- Beats take the Setup planted, Setup returns and Pays off concepts straight from their tags; for Book 1 pages these come only from `setups.txt`.
+- Setup planted, Setup returns and Pays off (630, 635, 640) come only from `setups_b2.txt`, for beats and for rulings that have no beat yet; `tags/b2_beats.txt` no longer carries them. For Book 1 pages they come only from `setups.txt`. The page is `out_book2/SETUPS_AND_PAYOFFS_B2.md`. Joe's own setups carry Joe's words (`J`, checked against the decisions logs), a pairing Claude worded and Joe approved is `A`, and one with neither is a reader's pick; the page keeps the three apart. A `*` marks a place Joe named.
 - `100-2.2.r00.900.014`: a ruling (concept 900; r00 = not tied to one chapter). Read live from the ledgers, so running it again takes in every new ruling. The counts file says how many are in force. Replaced rulings are listed but not counted.
 - `out_book2/BOOK_2_COUNTS.md` is the lookup; `out_book2/things/` has one document per thing.
 
@@ -188,7 +188,8 @@ Joe's standing rule (2026-12-30): "Every beat structure that gets ratified requi
 2. Run `build_book.py 2`. It stops on any beat, or any note under a section's heading (`2.note`), that is new or reworded since its tags were last read, and on any beat with no story time.
 3. Reread the tags (`tags/b2_beats.txt`, `tags/craft_b2/`) of every beat in the ratified section against its current wording, not only the ones the build names. Ratified beats also need a point of view. Then `build_book.py 2 --reread D.1 D.3` (or `all`) records that they were read.
 4. Check their events in `timeline/b2.txt`, and place any ruling that says when something happens in `timeline/ruled.txt`.
-5. New rulings are taken in by the same build. Rebuild Books 3 to 7, commit, push, publish the copies, and report what was covered and what was not.
+5. Setups and payoffs: for every new or reworded beat and every new ruling, update `setups_b2.txt`. Read Joe's message in `ledger/decisions/` first: a setup, payoff, reveal or hint Joe names goes in as `J` with the words. When a beat arrives for something only ruled, point its line at the beat. The build stops on any ruling not yet read for this; `--setups-read` records that it was, and `--reread` covers the beats.
+6. New rulings are taken in by the same build. Rebuild Books 3 to 7, commit, push, publish the copies, and report what was covered and what was not.
 
 ## Calls made while coding Book 1 (change any of them and rebuild)
 

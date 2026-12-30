@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 720-20.2.b04.610.003 | treatment 9 | Used |  |  |
 | 720-20.2.b04.610.004 | treatment 10 | Used |  |  |
 
-## Rulings (6)
+## Rulings (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Beats and rulings, not finished pages.
 | 720-20.2.r04.900.004 | B-0323 | Ruled | Ryu smuggling the treatment out of CADENS is dropped (maybe overdoing it). Overseer would want Ahdia taken care of, because she tried recruiting her and is trying to attract her with honey. It is like a badly kept secret, and it could set up the SecDef calling Bourn out for it, saying a single injection costs taxpayers hundreds of thousands of dollars. | Dr. Ryu Matsuda, Ahdia Bacchus, CR-7, Director Harriet Bourn, CADENS, The Secretary of Defense, Ahdia's CR-7 treatment with Ryu, Bourn has Ahdia looked after with CR-7, a badly kept secret |
 | 720-20.2.r00.900.005 | B-0372 | Ruled | Overseer (Bourn) is still the Director of CADENS. She does not have to explain herself to anyone. Ruth is there in the building, end of story; no cover or justification is given to the staff. | Director Harriet Bourn, Ruth Carter, CADENS |
 | 720-20.2.r00.900.006 | B-0375, changed in part by B-0376 | Ruled | The three are not met all at once. Howitzer is Overseer's second. Greyhound and Mercury are operatives Ruth runs into separately while moving through the base. | Ruth Carter, Director Harriet Bourn, Howitzer, CADENS operative, Greyhound, CADENS operative, Mercury, CADENS operative |
+| 720-20.2.r00.900.007 | B-0483, series | Ruled | Bourn (Overseer, Director of CADENS) is the series' Nick Fury stand-in: the spymaster who runs the secret agency, with secrets of her own. (Read as Bourn, said right after the ruling that she is culpable for Mother FAERIS.) | Director Harriet Bourn, CADENS, FAERIS, Mother FAERIS, Nick Fury (Bourn as the stand-in) |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (1)
 

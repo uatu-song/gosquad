@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P51.2.b00.635.001 | move 19 14 | Setup returns | "the block with the shuttered Academy on it" (reader's pick) |  |
+
 ## Rulings (4)
 
 | Code | Source | Concept | What | With |
@@ -16,4 +22,4 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P51.2.v00.610.001 | PROVISIONAL move 9 6c | Used | the Academy as it is now |  |
-| 710-P51.2.v00.630.001 | PROVISIONAL move 9 6e | Setup planted | its reopening, later in this book or a following one, where and when not set | The parkour school (the Academy) |
+| 710-P51.2.v00.630.001 | PROVISIONAL move 9 6e | Setup planted | "the Academy is planted here to pay off later" (named by Joe) |  |

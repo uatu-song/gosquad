@@ -2,11 +2,19 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
+| 710-P67.2.b01.630.001 | shot 1.10 | Setup planted | "he can't breathe" (reader's pick) |  |
 | 710-P67.2.b00.610.001 | move 15 3 | Used | the simmer below the surface |  |
+| 710-P67.2.b00.630.002 | move 15 3 | Setup planted | "So well-spoken." (named by Joe) |  |
+
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P67.2.r00.640.001 | ruling B-0399 | Pays off | "rendered complete when his sister (Leta) is killed" (named by Joe) (happens in Book 3) |  |
 
 ## Rulings (1)
 

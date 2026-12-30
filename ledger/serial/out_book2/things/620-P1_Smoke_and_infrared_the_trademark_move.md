@@ -6,7 +6,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 620-P1.2.b00.635.001 | move 18 3 | Setup returns | the trademark move |  |
+| 620-P1.2.b00.640.001 | move 18 3 | Pays off | "their trademark move" (named by Joe) |  |
 | 620-P1.2.b00.610.001 | move 18 3b | Used |  |  |
 
 ## Rulings (1)

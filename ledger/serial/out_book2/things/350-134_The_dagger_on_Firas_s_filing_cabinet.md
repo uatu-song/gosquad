@@ -14,6 +14,6 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 350-134.2.v00.610.001 | PROVISIONAL move 9 6d | Used | on top of the filing cabinet, where Firas set it | Firas Bacchus |
-| 350-134.2.v00.635.001 | PROVISIONAL move 9 6d | Setup returns | from Book 1 |  |
+| 350-134.2.v00.640.001 | PROVISIONAL move 9 6d | Pays off | "the dagger on top where he set it" (named by Joe) |  |
 | 350-134.2.v00.610.002 | PROVISIONAL move 9 8 | Used | on the filing cabinet | Firas Bacchus |
-| 350-134.2.v00.635.002 | PROVISIONAL move 9 8 | Setup returns | from Book 1 |  |
+| 350-134.2.v00.635.001 | PROVISIONAL move 9 8 | Setup returns | "The filing cabinet, the dagger on it" (reader's pick) |  |

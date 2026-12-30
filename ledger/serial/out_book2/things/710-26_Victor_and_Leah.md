@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,7 +10,8 @@ Beats and rulings, not finished pages.
 | 710-26.2.b00.610.002 | station 2 | Used |  |  |
 | 710-26.2.b00.610.003 | station 3 | Used |  |  |
 | 710-26.2.b00.610.004 | station 6 | Used |  |  |
-| 710-26.2.b00.640.001 | move 18 3a | Pays off | the kiss |  |
+| 710-26.2.b00.635.001 | station 6 | Setup returns | "He takes her hand" (named by Joe) |  |
+| 710-26.2.b00.640.001 | move 18 3a | Pays off | "kissing her long and deep" (reader's pick) |  |
 
 ## Rulings (6)
 

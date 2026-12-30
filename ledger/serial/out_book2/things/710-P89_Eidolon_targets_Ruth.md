@@ -2,12 +2,6 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 710-P89.2.b00.630.001 | move 19 4 | Setup planted | nobody in the scene knows |  |
-
 ## Rulings (5)
 
 | Code | Source | Concept | What | With |

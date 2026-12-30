@@ -2,6 +2,14 @@
 
 Beats and rulings, not finished pages.
 
+## Setups and payoffs that are ruled and have no beat yet (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 730-P3.2.r00.640.001 | ruling B-0014 | Pays off | "Exile Island reveal" (named by Joe) |  |
+| 730-P3.2.r00.630.001 | ruling B-0146 | Setup planted | "The more casual the better" (named by Joe) |  |
+| 730-P3.2.r00.640.002 | ruling B-0168 | Pays off | "dictator show airing on all screens" (named by Joe) (happens in Book 3) |  |
+
 ## Rulings (6)
 
 | Code | Source | Concept | What | With |
@@ -13,8 +21,9 @@ Beats and rulings, not finished pages.
 | 730-P3.2.r00.900.005 | LC-0015, series | Ruled | A tropical island; the despots live there on camera. | Exile Island |
 | 730-P3.2.r00.900.006 | T-0599 | Ruled | Replaces dictators vanishing early in Book 2. | World news seeds |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 730-P3.2.v00.610.001 | PROVISIONAL move 8 4 | Used |  |  |
+| 730-P3.2.v00.630.001 | PROVISIONAL move 8 4 | Setup planted | "a head of state who has missed three public events" (named by Joe) |  |

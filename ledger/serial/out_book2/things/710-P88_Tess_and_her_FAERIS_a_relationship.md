@@ -6,8 +6,14 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P88.2.b00.630.001 | move 19 4 | Setup planted | it does not want to leave her |  |
-| 710-P88.2.b00.635.001 | move 19 12 | Setup returns | it goes by itself |  |
+| 710-P88.2.b00.630.001 | move 19 4 | Setup planted | "It does not go" (named by Joe) |  |
+| 710-P88.2.b00.630.002 | move 19 12 | Setup planted | "The drone is already heading back toward CADENS before Tess tells it to" (named by Joe) |  |
+
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P88.2.r19.640.001 | ruling B-0457 | Pays off | "this sets up and hints at the AI sentience plotline of later books" (named by Joe) (happens in a later book) |  |
 
 ## Rulings (2)
 

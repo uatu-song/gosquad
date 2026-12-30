@@ -2,12 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P30.2.b04.610.001 | treatment 1 | Used |  |  |
-| 710-P30.2.b04.640.001 | treatment 2 | Pays off | the answer is a man with a lunch bag |  |
+| 710-P30.2.b04.630.001 | treatment 1 | Setup planted | "u up?" (named by Joe) |  |
+| 710-P30.2.b04.640.001 | treatment 2 | Pays off | "the answer is a man with a lunch bag" (named by Joe) |  |
 
 ## Rulings (1)
 

@@ -6,7 +6,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 180-4.2.b03.120.001 | debate 9 | In this class |  | Whitford is on Kain's payroll |
+| 180-4.2.b03.120.001 | debate 9 | In this class |  | Whitford is on Kain's payroll, Kain's copies |
 | 180-4.2.b00.120.002 | move 12 2 | In this class |  | Kain's private security at the rally |
 | 180-4.2.b00.120.003 | move 12 4 | In this class |  | Kain's private security at the rally |
 | 180-4.2.b00.120.004 | move 14 1 | In this class |  | TRIOMF Security, the private security outfit Kain's foundation hires |
@@ -46,8 +46,9 @@ Beats and rulings, not finished pages.
 | 180-4.2.r00.900.014 | K-0496 | Ruled | TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15. | Kain's copies |
 | 180-4.2.r00.900.015 | K-0497 | Ruled | PUBLIC: does-not-know. Punch #15. | Kain's copies |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 180-4.2.v00.120.001 | PROVISIONAL move 10 4 | In this class |  | Whitford is on Kain's payroll |
+| 180-4.2.v00.120.001 | PROVISIONAL move 9 3 | In this class |  | Kain's copies |
+| 180-4.2.v00.120.002 | PROVISIONAL move 10 4 | In this class |  | Whitford is on Kain's payroll |

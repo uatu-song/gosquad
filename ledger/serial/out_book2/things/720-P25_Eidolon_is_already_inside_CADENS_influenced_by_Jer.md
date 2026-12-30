@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 720-P25.2.r10.640.001 | ruling B-0476 | Pays off | "Ruth is just the latest to succumb" (named by Joe) |  |
+
 ## Rulings (3)
 
 | Code | Source | Concept | What | With |
@@ -14,4 +20,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-P25.2.v00.630.001 | PROVISIONAL move 10 3 | Setup planted | what she sees is Eidolon's work, it reads as mourning |  |
+| 720-P25.2.v00.630.001 | PROVISIONAL move 10 3 | Setup planted | "who is not sleeping, whose hands shake" (named by Joe) |  |

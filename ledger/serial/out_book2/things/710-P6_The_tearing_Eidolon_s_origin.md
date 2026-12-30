@@ -2,11 +2,10 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (11)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P6.2.b00.635.001 | move 19 9 | Setup returns |  |  |
 | 710-P6.2.b00.610.001 | tearing 1 | Used |  |  |
 | 710-P6.2.b00.610.002 | tearing 2 | Used |  |  |
 | 710-P6.2.b00.610.003 | tearing 3 | Used |  |  |

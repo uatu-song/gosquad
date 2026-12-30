@@ -2,18 +2,21 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (8)
+## In the ratified shots (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P60.2.b00.630.001 | move 14 1 | Setup planted |  |  |
+| 710-P60.2.b00.630.001 | move 14 1 | Setup planted | "Who pays double?" (named by Joe) |  |
 | 710-P60.2.b00.610.001 | move 14 2 | Used |  |  |
 | 710-P60.2.b00.610.002 | move 14 3 | Used |  |  |
+| 710-P60.2.b00.630.002 | move 14 3 | Setup planted | "The client is Kain's foundation" (reader's pick) |  |
 | 710-P60.2.b00.610.003 | move 14 4 | Used |  |  |
 | 710-P60.2.b00.610.004 | move 14 5 | Used |  |  |
+| 710-P60.2.b00.635.001 | move 14 5 | Setup returns | "Paid by Kain." (reader's pick) |  |
 | 710-P60.2.b00.610.005 | move 16 1 | Used |  |  |
-| 710-P60.2.b00.640.001 | move 16 3 | Pays off | his evidence lands |  |
+| 710-P60.2.b00.640.001 | move 16 3 | Pays off | "He holds the cheque up" (named by Joe) |  |
 | 710-P60.2.b00.610.006 | move 16 5 | Used | turned on him |  |
+| 710-P60.2.b00.640.002 | move 16 5 | Pays off | "Fake news!" (reader's pick) |  |
 
 ## Rulings (4)
 

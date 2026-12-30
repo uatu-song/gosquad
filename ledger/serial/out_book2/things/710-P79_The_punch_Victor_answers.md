@@ -6,8 +6,8 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P79.2.b00.630.001 | move 17 4b | Setup planted | she is punched in the face |  |
-| 710-P79.2.b00.640.001 | move 18 3c | Pays off | he is the one |  |
+| 710-P79.2.b00.630.001 | move 17 4b | Setup planted | "She is punched in the face" (named by Joe) |  |
+| 710-P79.2.b00.640.001 | move 18 3c | Pays off | "And they say chivalry was dead." (named by Joe) |  |
 | 710-P79.2.b00.610.001 | move 19 6 | Used | one of the cases |  |
 
 ## Rulings (1)

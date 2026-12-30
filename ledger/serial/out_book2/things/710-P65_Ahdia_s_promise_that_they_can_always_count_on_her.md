@@ -6,8 +6,8 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P65.2.b00.630.001 | late night with Leah and Ahdia 2 | Setup planted |  |  |
-| 710-P65.2.b00.640.001 | move 17 4 | Pays off | broken, nobody picks up |  |
+| 710-P65.2.b00.630.001 | late night with Leah and Ahdia 2 | Setup planted | "they can always count on her" (named by Joe) |  |
+| 710-P65.2.b00.640.001 | move 17 4 | Pays off | "nobody there to pick up" (named by Joe) |  |
 | 710-P65.2.b00.610.001 | move 17 5 | Used | the call goes unanswered |  |
 | 710-P65.2.b00.610.002 | move 18 1 | Used |  |  |
 

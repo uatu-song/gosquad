@@ -2,15 +2,21 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P87.2.b00.635.001 | move 18 3 | Setup returns | it is free because Ruth is on the rescue, not inside CADENS |  |
-| 710-P87.2.b00.635.002 | move 19 3 | Setup returns |  |  |
-| 710-P87.2.b00.635.003 | move 19 4 | Setup returns | she takes it off Ruth |  |
-| 710-P87.2.b00.640.001 | move 19 10 | Pays off | she is alone |  |
-| 710-P87.2.b00.635.004 | move 19 12 | Setup returns |  |  |
+| 710-P87.2.b00.635.001 | move 18 3 | Setup returns | "Ruth is involved in the rescue" (named by Joe) |  |
+| 710-P87.2.b00.635.002 | move 19 3 | Setup returns | "where it has hung for weeks whenever Ruth is inside" (reader's pick) |  |
+| 710-P87.2.b00.635.003 | move 19 4 | Setup returns | "It turns, slowly, back toward the building Ruth just walked into" (reader's pick) |  |
+| 710-P87.2.b00.640.001 | move 19 10 | Pays off | "She goes on without it" (reader's pick) |  |
+
+## Setups and payoffs that are ruled and have no beat yet (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P87.2.r20.640.002 | ruling B-0470 | Pays off | "Ruth is exposed, and Eidolon targets her" (named by Joe) |  |
+| 710-P87.2.r00.640.003 | ruling B-0478 | Pays off | "With the drone gone at move 19, Ruth is exposed" (named by Joe) |  |
 
 ## Rulings (3)
 
@@ -24,4 +30,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P87.2.v00.630.001 | PROVISIONAL move 10 1 | Setup planted | the drone is in there with Ruth |  |
+| 710-P87.2.v00.630.001 | PROVISIONAL move 10 1 | Setup planted | "Tess's own FAERIS is riding in there with Ruth" (named by Joe) |  |

@@ -6,5 +6,5 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-P15.2.b00.630.001 | move 12 1 | Setup planted | one slipper is wet, nobody remarks on it |  |
-| 720-P15.2.b00.635.001 | move 12 6 | Setup returns | drying on the radiator |  |
+| 720-P15.2.b00.630.001 | move 12 1 | Setup planted | "One slipper is wet" |  |
+| 720-P15.2.b00.635.001 | move 12 6 | Setup returns | "The wet slipper is drying on the radiator" |  |

@@ -2,13 +2,18 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
+| 710-P4.2.b01.630.001 | shot 1.5 | Setup planted | "Korede films himself, streaming" (reader's pick) |  |
 | 710-P4.2.b02.610.001 | shot 2.10 | Used |  |  |
+| 710-P4.2.b02.640.001 | shot 2.10 | Pays off | "A million views" (named by Joe) |  |
+| 710-P4.2.b03.635.001 | shot 3.1 | Setup returns | "The view counter on Korede's phone" (reader's pick) |  |
+| 710-P4.2.b03.635.002 | debate 5 | Setup returns | "reads him numbers off the stream" (reader's pick) |  |
+| 710-P4.2.b00.635.003 | hall afterward 9 | Setup returns | "The counter on it is climbing" (reader's pick) |  |
 | 710-P4.2.b00.610.002 | move 15 3 | Used | the kid from the video |  |
-| 710-P4.2.b00.635.001 | move 18 5 | Setup returns | the counter runs again, on hundreds of screens |  |
+| 710-P4.2.b00.635.004 | move 18 5 | Setup returns | "The counter from chapter 2 runs again" (reader's pick) |  |
 
 ## Rulings (4)
 

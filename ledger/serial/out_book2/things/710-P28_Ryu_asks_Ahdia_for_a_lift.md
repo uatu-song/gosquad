@@ -2,14 +2,18 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P28.2.b04.610.001 | treatment 8 | Used |  |  |
+| 710-P28.2.b04.630.001 | treatment 8 | Setup planted | "He makes it official" (named by Joe) |  |
 | 710-P28.2.b04.610.002 | treatment 9 | Used |  |  |
+| 710-P28.2.b04.630.002 | treatment 9 | Setup planted | "can you give me a lift back to HQ?" (named by Joe) |  |
 | 710-P28.2.b04.610.003 | treatment 10 | Used |  |  |
+| 710-P28.2.b04.640.001 | treatment 10 | Pays off | "She should go home. She does not go yet" (named by Joe) |  |
 | 710-P28.2.b00.610.004 | convention 5 | Used |  |  |
+| 710-P28.2.b00.640.002 | speech and shot 5 | Pays off | "The back of the hall" (reader's pick) |  |
 
 ## Rulings (4)
 

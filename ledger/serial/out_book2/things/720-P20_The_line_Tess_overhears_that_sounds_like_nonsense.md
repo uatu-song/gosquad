@@ -2,13 +2,22 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-P20.2.b00.630.001 | move 15 5b | Setup planted | the line itself is not set |  |
+| 720-P20.2.b00.630.001 | move 15 5b | Setup planted | "One piece sounds like nonsense" (named by Joe) |  |
 | 720-P20.2.b00.610.001 | move 15 7 | Used |  |  |
+| 720-P20.2.b00.635.001 | move 15 7 | Setup returns | "Something that sounded like nonsense" (reader's pick) |  |
 | 720-P20.2.b00.610.002 | move 16 1 | Used |  |  |
+| 720-P20.2.b00.635.002 | move 16 1 | Setup returns | "a line that sounded like nonsense" (reader's pick) |  |
+
+## Setups and payoffs that are ruled and have no beat yet (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 720-P20.2.r00.640.001 | ruling B-0166 | Pays off | "it clicks with Ben or Leah or someone" (named by Joe) |  |
+| 720-P20.2.r00.640.002 | ruling B-0199 | Pays off | "Tess's overheard line clicks for him" (reader's pick) |  |
 
 ## Rulings (2)
 

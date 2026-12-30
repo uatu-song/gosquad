@@ -2,13 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
+| 710-P53.2.b00.630.001 | move 12 2 | Setup planted | "Yesterday he shook hands on a rope line" (named by Joe) |  |
 | 710-P53.2.b00.610.001 | move 12 6 | Used | hidden |  |
-| 710-P53.2.b00.635.001 | move 19 7 | Setup returns | the one that was taken |  |
-| 710-P53.2.b00.635.002 | move 19 14 | Setup returns |  |  |
+| 710-P53.2.b00.630.002 | move 12 6 | Setup planted | "She watches him the way you look at a word you have misspelled" (reader's pick) |  |
+| 710-P53.2.b00.635.001 | move 19 7 | Setup returns | "One of his was taken, and it did not last the trip" (named by Joe) |  |
+| 710-P53.2.b00.635.002 | move 19 14 | Setup returns | "a way in and out that only one outfit owns" (reader's pick) |  |
 
 ## Rulings (1)
 

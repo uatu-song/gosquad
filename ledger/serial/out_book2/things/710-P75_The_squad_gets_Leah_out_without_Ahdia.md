@@ -2,19 +2,18 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (9)
+## In the ratified shots (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P75.2.b00.630.001 | move 17 4c | Setup planted | time is running out |  |
-| 710-P75.2.b00.635.001 | move 18 1 | Setup returns | they go |  |
+| 710-P75.2.b00.630.001 | move 17 4c | Setup planted | "They are moving everyone tonight" |  |
+| 710-P75.2.b00.635.001 | move 18 1 | Setup returns | "They go without her" |  |
 | 710-P75.2.b00.610.001 | move 18 2 | Used | the diversion |  |
 | 710-P75.2.b00.610.002 | move 18 3 | Used |  |  |
 | 710-P75.2.b00.610.003 | move 18 3a | Used |  |  |
 | 710-P75.2.b00.610.004 | move 18 3b | Used |  |  |
 | 710-P75.2.b00.610.005 | move 18 3c | Used |  |  |
-| 710-P75.2.b00.640.001 | move 18 6 | Pays off | they have her |  |
-| 710-P75.2.b00.635.002 | move 18 7 | Setup returns |  |  |
+| 710-P75.2.b00.640.001 | move 18 6 | Pays off | "they are gone" |  |
 
 ## Rulings (5)
 

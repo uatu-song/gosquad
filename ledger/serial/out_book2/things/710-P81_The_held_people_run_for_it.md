@@ -6,9 +6,9 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P81.2.b00.630.001 | move 18 4 | Setup planted | the opening |  |
-| 710-P81.2.b00.640.001 | move 18 5 | Pays off | into the street |  |
-| 710-P81.2.b00.635.001 | move 18 8 | Setup returns |  |  |
+| 710-P81.2.b00.630.001 | move 18 4 | Setup planted | "puts the knife in that person's hand" |  |
+| 710-P81.2.b00.640.001 | move 18 4 | Pays off | "the protesters make a run for it" |  |
+| 710-P81.2.b00.640.002 | move 18 5 | Pays off | "They come out of the smoke" |  |
 
 ## Rulings (1)
 

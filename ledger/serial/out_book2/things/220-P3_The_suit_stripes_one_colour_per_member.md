@@ -2,14 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (13)
+## In the ratified shots (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 220-P3.2.b02.220.001 | shot 2.2 | Wears | a blur of black with a purple stripe (chapter's colours note) | Tess Whitford, The squad's battle suits |
 | 220-P3.2.b02.220.002 | shot 2.4 | Wears | a blur of black with one stripe colour, which member is not set (chapter's colours note) | The Go Squad, The squad's battle suits |
-| 220-P3.2.b02.630.001 | shot 2.4 | Setup planted | the colours come back when the suits come off on the roof |  |
+| 220-P3.2.b02.630.001 | shot 2.4 | Setup planted | "A figure drops from far too high" (named by Joe) |  |
 | 220-P3.2.b02.220.003 | shot 2.5 | Wears | a second stripe colour, which member is not set (chapter's colours note) | The Go Squad, The squad's battle suits |
+| 220-P3.2.b02.630.002 | shot 2.5 | Setup planted | "she arrives at a speed nobody runs" (named by Joe) |  |
 | 220-P3.2.b02.220.004 | shot 2.6 | Wears | a third stripe colour, which member is not set (chapter's colours note) | The Go Squad, The squad's battle suits |
 | 220-P3.2.b03.610.001 | debate 1 | Used | on everyone around her | The squad's battle suits |
 | 220-P3.2.b03.220.005 | debate 3 | Wears | purple | Tess Whitford |
@@ -17,7 +18,7 @@ Beats and rulings, not finished pages.
 | 220-P3.2.b03.220.007 | debate 3 | Wears | red, the one who dropped from too high, a holding place | Leah Turner |
 | 220-P3.2.b03.220.008 | debate 3 | Wears | green, the one who came in at a run, a holding place | Ruth Carter |
 | 220-P3.2.b03.610.002 | debate 3 | Used | one stripe colour each, matching what Korede saw | The squad's battle suits |
-| 220-P3.2.b03.635.001 | debate 3 | Setup returns | the blurs in the kettle |  |
+| 220-P3.2.b03.640.001 | debate 3 | Pays off | "the colour matches what Korede saw in the kettle" (named by Joe) |  |
 | 220-P3.2.b00.610.003 | move 19 3 | Used | purple |  |
 
 ## Rulings (2)

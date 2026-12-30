@@ -1177,6 +1177,29 @@
 710	P90	eidolonpov		Eidolon's moving point of view
 710	P91	ryufaeris		Ryu's backstory with the FAERIS drones
 710	P92	jerichoscheme		Jericho's scheme across the books
+710	P93	fearmirror		The boy at the mirror and the ending are the same struggle
+710	P94	letadeath		Leta's death in Book 3
+710	P95	owndrone		Tess relies on her own FAERIS
+710	P96	quietjolt		The long quiet before the shot
+710	P97	leahskeptic		Leah says they could lose each other
+710	P98	genevacare		The reader is made to like Geneva before the shot
+710	P99	ahdiareturn		Ahdia looks like they messed up; it was a sacrifice play
+710	P100	squadconverge		Everyone's separate investigations come together
+710	P101	unmask		"Unmask": Kain's taunt, Jericho's reasoning, Ruth's order
+710	P102	genevasaint		After death Geneva is the "what if" everyone laments
+710	P103	tesshead		Tess leaves Ruth unwatched, then gets her head right
+710	P104	kainhostages		Kain saves himself and breaks Eidolon's hold on the crowd
+710	P105	ruthmend		Leah's injury sends Ruth to Jericho
+710	P106	jerichoexpo		Jericho is the one who can explain Eidolon
+710	P107	ruthdoubt		Everyone credits Ruth, and Ruth doesn't believe it
+710	P108	forgettwist		The city can't remember who the squad are
+710	P109	victorcost		What Victor does to save someone, and what it costs
+710	P110	squadback		The squad comes apart and comes back together
+710	P111	ruthfear		Ruth's fear is losing the people she loves, and Firas's answer to it
+710	P112	jerichocso		Jericho named as CADENS chief science officer
+710	P113	splainin		Ahdia's explanation is a gag that undercuts Eidolon
+710	P114	armslength		Ahdia keeps the squad at arm's length
+710	P115	ruthredeem		Ruth doesn't keep Ahdia's secret this time
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1237,6 +1260,16 @@
 720	P25	eidoloncadens		Eidolon is already inside CADENS, influenced by Jericho
 720	P26	jerichomotive		Jericho's motive: a fear-infected CADENS he can steer
 720	P27	motherfaerissecret		Mother FAERIS is CADENS's dark secret, and Bourn is culpable
+720	P28	koredelearns		Korede and Leta don't know who the squad are
+720	P29	isaiahengineer		Isaiah was the engineer behind the mini sun
+720	P30	cr7cost		What one dose of CR-7 costs, and who will call Bourn on it
+720	P31	hallseized		The chief takes the hall back
+720	P32	roundupcause		What set off the roundup
+720	P33	genevabella		Geneva is Bellatrix
+720	P34	genevaprevented		Earlier Ahdias stopped Geneva's death
+720	P35	bellanaima		Bellatrix was Naima, Ahdia and Firas's mother
+720	P36	whatahdiais		A clue to what Ahdia is
+720	P37	ahdiaprime		Ahdia Prime exists
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend
@@ -1261,6 +1294,7 @@
 730	P10	MEC-BASELINE	MEC-BASELINE	Cellular baseline and its decay
 730	P11	ancientsignals		The ancient histories in the signals Jericho studies
 730	P12	jerichoimmune		Jericho has no fears and is immune to Eidolon
+730	P13	timetravel		A seed that time travel could be possible
 740	1	aref_all		Ahdia's pop culture references, all
 740	2	aref_sj		Ahdia's pop culture references: spoken, a joke
 740	3	aref_sp		Ahdia's pop culture references: spoken, not a joke
@@ -1362,6 +1396,7 @@
 740	99	workcomedy		Workplace comedies on TV
 740	100	chickenlittle		Chicken Little
 740	P1	twizzlers		Twizzlers
+740	P2	nickfury		Nick Fury (Bourn as the stand-in)
 750	1	tucker		Carl Tucker Tonight
 750	2	gowhen		"They GO when nobody else will"
 750	3	galename		Nightingale is Ruth
@@ -1464,6 +1499,20 @@
 750	100	loseany		"I can't lose any of you, too"
 750	101	duffelstay		Ahdia's packed bag
 750	102	bagman		The man with the bag
+750	P1	thatkid		"That kid from the video"
+750	P2	victorshort		Ben counts heads and comes up one short
+750	P3	firasdying		"I knew you were in there"
+750	P4	extraction2		Howitzer and Greyhound, named first and met later
+750	P5	leahdidit		"Leah did it for me"
+750	P6	onlyforher		What Geneva was about to say to Bourn
+750	P7	samemen		The men who chased the squad
+750	P8	dogsbark		Every dog barking
+750	P9	jacketback		Ben's security jacket
+750	P10	cometodinner		"Come to dinner"
+750	P11	whitfordnod		The chief nods
+750	P12	kindlychair		Jericho's good chair and the drawing on the glass
+750	P13	windowhands		The shaking hands at the window
+750	P14	bournknows		"And tell Ms. Whitford I say hello"
 810	1	ordinary	THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT	Ordinary people choosing to act
 810	2	instfail	THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE	Institutions fail the people they serve
 810	3	hope	THM-HOPE-AND-WHAT-SUSTAINS-IT	Hope and what sustains it

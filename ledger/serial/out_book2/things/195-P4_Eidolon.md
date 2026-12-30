@@ -2,15 +2,21 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (12)
+## In the ratified shots (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 195-P4.2.b00.630.001 | hall afterward 1 | Setup planted | nothing helping it along yet |  |
+| 195-P4.2.b00.630.001 | hall afterward 1 | Setup planted | "with nothing helping it along yet" (reader's pick) |  |
+| 195-P4.2.b00.630.002 | move 12 3 | Setup planted | "The crowd goes with him faster than it should" (reader's pick) |  |
 | 195-P4.2.b00.610.001 | move 13 6 | Used | effect only, not shown |  |
+| 195-P4.2.b00.630.003 | move 13 6 | Setup planted | "People cross the road to avoid the march" (reader's pick) |  |
 | 195-P4.2.b00.610.002 | move 16 5 | Used | effect only, not shown |  |
+| 195-P4.2.b00.630.004 | move 16 5 | Setup planted | "faster than a crowd should" (reader's pick) |  |
+| 195-P4.2.b00.635.001 | move 19 2 | Setup returns | "What does that to people?" (reader's pick) |  |
+| 195-P4.2.b00.635.002 | move 19 6 | Setup returns | "What is the cause" (reader's pick) |  |
 | 195-P4.2.b00.200.001 | move 19 9 | Fact | part of a larger thing, torn off |  |
 | 195-P4.2.b00.310.001 | move 19 9 | Ability limit | cannot make anyone afraid of something they are not afraid of already |  |
+| 195-P4.2.b00.640.001 | move 19 9 | Pays off | "It finds what is there and turns it up" (named by Joe) |  |
 | 195-P4.2.b00.800.001 | move 19 9 | Theme | it finds what is there and turns it up | Fear response: fight, flight or freeze as fuel |
 | 195-P4.2.b00.200.002 | move 19 9a | Fact | the old accounts have a word for what was there |  |
 | 195-P4.2.b00.600.001 | tearing 8 | Acts | strains after the others |  |
@@ -18,8 +24,15 @@ Beats and rulings, not finished pages.
 | 195-P4.2.b00.500.001 | tearing 9 | Relationship | keeper and kept | Bellatrix |
 | 195-P4.2.b00.600.002 | tearing 9 | Acts | refuses, then feeds |  |
 | 195-P4.2.b00.610.003 | tearing 10 | Used | at work |  |
+| 195-P4.2.b00.630.005 | tearing 10 | Setup planted | "The hands are shaking again" (reader's pick) |  |
 
-## Rulings (36)
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
+
+## Rulings (41)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -33,15 +46,15 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.008 | B-0182 | Ruled | The unforced error at Ruth's climax is made by the hand that controls the crowd: Eidolon, Kain, or both. | Ruth Carter, Harding Kain |
 | 195-P4.2.r00.900.009 | B-0184 | Ruled | Working conclusion (placeholder): the people are in a danger the squad cannot save them all from; Ruth goes at the source Kain and his clone factory with a detonator; Kain, instead of simply moving, takes the people as hostages; that pulls them out of the danger and undermines Eidolon; Ruth cannot finish him. Open: what Eidolon was doing with the people; whether the climax comes from a failed trap for Eidolon. | Ruth Carter, Harding Kain, The Go Squad, Kain has copies of himself |
 | 195-P4.2.r00.900.010 | B-0185, changed in part by B-0221 | Ruled | Placeholder for 31 to 35: the squad sets a trap to eliminate Eidolon on a plan Jericho helps with (31); the mob, turned on the Go Squad, wrecks it (33); a line opens to the real Kain (34); Ruth takes it (35). To the reader the failure is not Jericho's intention or fault. | Dr. Jericho, Ruth Carter, The Go Squad, Harding Kain |
-| 195-P4.2.r00.900.011 | B-0186 | Ruled | Exception to B-0062: the squad can unmask to the city under these circumstances (to counter the fear). Eidolon's induced fear floods people with so much cortisol that they cannot remember who the Go Squad are after the event. A twist. | Eidolon's fear amplification, The Go Squad |
-| 195-P4.2.r00.900.012 | B-0187 | Ruled | The unmasking is an idea with real merit that seems to work until Eidolon pivots in an unexpected way. Racist fear is part of the pivot (Ruth is Black). It is an emotionally resonant pivotal scene near the climax, mirroring the first scene about the fear of taking action. | Eidolon's fear amplification, The Go Squad, Ruth Carter |
+| 195-P4.2.r00.900.011 | B-0186 | Ruled | Exception to B-0062: the squad can unmask to the city under these circumstances (to counter the fear). Eidolon's induced fear floods people with so much cortisol that they cannot remember who the Go Squad are after the event. A twist. | Eidolon's fear amplification, The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order |
+| 195-P4.2.r00.900.012 | B-0187 | Ruled | The unmasking is an idea with real merit that seems to work until Eidolon pivots in an unexpected way. Racist fear is part of the pivot (Ruth is Black). It is an emotionally resonant pivotal scene near the climax, mirroring the first scene about the fear of taking action. | Eidolon's fear amplification, The Go Squad, Ruth Carter, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order |
 | 195-P4.2.r00.900.013 | B-0188 | Ruled | The Go Squad are not immune or resistant to Eidolon; they should be terrified. Spitball, needing earlier setup: Firas's training in fear management (the fear a parkour master has to overcome, nearly a superpower), learned by each of them, is what lets them function. | Firas Bacchus, Eidolon's fear amplification, The Go Squad, Parkour and freerunning, Fear response: fight, flight or freeze as fuel |
 | 195-P4.2.r00.900.014 | B-0189 | Ruled | Move 21, Eidolon's bait: Victor saves Leah by going through citizens. It is a cost the community director pays to prove to Leah that they won't lose each other. It eats him up afterwards and can follow him into Book 3. | Victor Hernandez, Leah Turner |
 | 195-P4.2.r00.900.015 | B-0198 | Ruled | No one 'finds' Eidolon as a discovery scene, least of all Ben, who is just following the money. It is Jericho who shares the entity's name and what is known about it. | Dr. Jericho, Ben Bukowski, Ben follows the money |
 | 195-P4.2.r00.900.016 | B-0208 | Ruled | What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good. | Ruth Carter, Eidolon's fear amplification, The Go Squad, Disbanding the squad, What makes for good leadership |
 | 195-P4.2.r00.900.017 | B-0218 | Ruled | Leta Owolowo is Black, of Nigerian descent (as is her brother Korede). Relevant to the racist fear Eidolon stokes at the climax: she is a target of it too. | Leta Owolowo, Korede Owolowo |
 | 195-P4.2.r00.900.018 | B-0219 | Ruled | Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided. | Leta Owolowo, Ruth Carter, The second march and riot |
-| 195-P4.2.r00.900.019 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Ruth Carter, Harding Kain, Dr. Jericho, Leta Owolowo |
+| 195-P4.2.r00.900.019 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Ruth Carter, Harding Kain, Dr. Jericho, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Leta Owolowo |
 | 195-P4.2.r00.900.020 | B-0242 | Ruled | Book 2 gets a scene showing Bellatrix tearing a fragment of fear out of a single whole being. The being is not from Earth or the third dimension. Placement in the book not set. | Bellatrix, The whole being Eidolon is torn from, The tearing: Eidolon's origin |
 | 195-P4.2.r00.900.021 | B-0244, changed in part by B-0310 | Ruled | Geneva was the avatar Bellatrix was going to use. When Geneva dies, Bellatrix has to back the remaining horse, Kain. The tearing of the fear fragment after Geneva's death is accepted as the best working reading ('the best we have to work with'). | Bellatrix, Harding Kain, Geneva Windrow, Geneva's assassination, The tearing: Eidolon's origin |
 | 195-P4.2.r00.900.022 | B-0287, changed in part by B-0309 | Ruled | The ten tearing shots (Bellatrix tears the fear fragment out of the whole being; Eidolon's origin) are ratified. The tearing is its own chapter, no part of chapter 4. It sits after Geneva is shot; chapter number not set. Shots: BEATS_FEAR_RESPONSE.md. | Bellatrix, Geneva Windrow, The whole being Eidolon is torn from, Geneva's assassination, The tearing: Eidolon's origin |
@@ -59,11 +72,18 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.034 | B-0475, series | Ruled | Jericho has no fears, which makes him immune to Eidolon (who can only amplify fear that is already there). Said as background to how Jericho can be near Eidolon inside CADENS and influence it. | Dr. Jericho, CADENS, Jericho has no fears and is immune to Eidolon |
 | 195-P4.2.r10.900.035 | B-0476 | Ruled | CADENS operatives were already affected by Eidolon, as seen in Ruth's observations inside the building (move 10). Ruth is just the latest to succumb. | Ruth Carter, CADENS, Eidolon is already inside CADENS, influenced by Jericho, Eidolon targets Ruth, Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |
 | 195-P4.2.r00.900.036 | B-0478, series | Ruled | FAERIS can detect Eidolon, and would have if it had still been with Ruth. That is the reason she was protected from infection before: Eidolon did not want to be detected, so they steered clear of FAERIS's field of view. With the drone gone at move 19, Ruth is exposed. | Ruth Carter, Translocation (FAERIS), FAERIS, Tess's FAERIS keeps watch over Ruth, FAERIS can detect Eidolon |
+| 195-P4.2.r20.900.037 | B-0484, changed in part by B-0485 | Ruled | Under Eidolon, Ruth panics (not cold certainty). The way she eventually gets out of Eidolon's hold is another Firas flashback. | Ruth Carter, Firas Bacchus, Ruth's fear is losing the people she loves, and Firas's answer to it |
+| 195-P4.2.r00.900.038 | B-0485, changed in part by B-0486 | Ruled | The Firas flashback that frees Ruth from Eidolon should be very tender and sweet. Her fear in it is not heights or fights, but how much she loves him. | Ruth Carter, Firas Bacchus, Ruth's fear is losing the people she loves, and Firas's answer to it |
+| 195-P4.2.r00.900.039 | B-0486, changed in part by B-0487 | Ruled | Ruth's fear is losing people she loves; that is what Eidolon heightens. Firas's words to her in the flashback: to love him means to trust him, not just that he won't hurt her, but that he's the strongest person she'll ever know. That same reassurance eventually gets applied to her teammates. | Ruth Carter, Firas Bacchus, Ruth's fear is losing the people she loves, and Firas's answer to it |
+| 195-P4.2.r00.900.040 | B-0491, changed in part by B-0492 | Ruled | Sequence near the climax: Ruth has her Firas flashback and her realization (together they are unbeatable), and tells her team that right before they are about to be swarmed by fear-induced civilians. Then she tells them what to do: unmask. They trust her. | Ruth Carter, Firas Bacchus, Ruth's fear is losing the people she loves, and Firas's answer to it, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order |
+| 195-P4.2.r00.900.041 | B-0492, changed in part by B-0493 | Ruled | Both stand (Joe: 'Can it be both?' then 'word' to Claude's wording): earlier, the idea of unmasking is put on the table as a plan, with Jericho's help, reasoned from the rule that Eidolon can only turn up fear that is already there (the city fears masked strangers Kain called terrorists). The squad does not act on it then. At the climax, after her flashback, Ruth makes the call and they trust her. The idea has merit and works until Eidolon pivots; Jericho looks helpful and is not to blame as far as anyone can tell. The reasoning as worded is Claude's, approved by Joe. | Ruth Carter, Dr. Jericho, The Go Squad, Harding Kain, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The Go Squad called terrorists |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 195-P4.2.v00.610.001 | PROVISIONAL move 8 2 | Used | effect only, not shown |  |
 | 195-P4.2.v00.610.002 | PROVISIONAL move 8 3 | Used | effect only, not shown |  |
+| 195-P4.2.v00.630.001 | PROVISIONAL move 8 3 | Setup planted | "has his hand on his holster before he knows he moved it" (reader's pick) |  |
 | 195-P4.2.v00.610.003 | PROVISIONAL move 10 3 | Used | they are already affected, not said here (B-0476) |  |
+| 195-P4.2.v00.630.002 | PROVISIONAL move 10 3 | Setup planted | "whose hands shake" (reader's pick) |  |

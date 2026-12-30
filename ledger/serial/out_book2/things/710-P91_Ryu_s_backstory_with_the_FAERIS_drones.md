@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P91.2.r20.630.001 | ruling B-0479 | Setup planted | "There is a whole backstory between Ryu and the FAERIS drones" (named by Joe) |  |
+
 ## Rulings (1)
 
 | Code | Source | Concept | What | With |

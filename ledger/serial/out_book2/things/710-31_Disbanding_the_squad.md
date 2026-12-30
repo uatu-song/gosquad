@@ -2,6 +2,13 @@
 
 Beats and rulings, not finished pages.
 
+## Setups and payoffs that are ruled and have no beat yet (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-31.2.r20.630.001 | ruling B-0470 | Setup planted | "Ruth is exposed, and Eidolon targets her" (named by Joe) |  |
+| 710-31.2.r20.640.001 | ruling B-0472 | Pays off | "Ruth disbands them" (named by Joe) |  |
+
 ## Rulings (4)
 
 | Code | Source | Concept | What | With |

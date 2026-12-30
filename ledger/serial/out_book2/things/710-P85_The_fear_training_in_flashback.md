@@ -2,11 +2,18 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P85.2.b03.630.001 | shot 3.5 | Setup planted | the line at the gap |  |
+| 710-P85.2.b03.630.001 | shot 3.5 | Setup planted | "it's all three and you can use it as fuel" (named by Joe) |  |
+| 710-P85.2.b03.630.002 | shot 3.8 | Setup planted | "She jumps" (reader's pick) |  |
+
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P85.2.r00.640.001 | ruling B-0188 | Pays off | "is what lets them function" (named by Joe) |  |
 
 ## Rulings (3)
 
@@ -20,4 +27,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P85.2.p00.635.001 | PROPOSED move 17 4a-ii | Setup returns | what it shows is not set |  |
+| 710-P85.2.p00.635.001 | PROPOSED move 17 4a-ii | Setup returns | "this is the one-more-flashback of B-0453" (Joe: maybe) (reader's pick) |  |

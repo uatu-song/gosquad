@@ -2,18 +2,21 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (8)
+## In the ratified shots (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P26.2.b00.610.001 | convention 1 | Used |  |  |
+| 710-P26.2.b00.630.001 | convention 1 | Setup planted | "Ben is on a shift" (named by Joe) |  |
 | 710-P26.2.b00.610.002 | convention 2 | Used |  |  |
 | 710-P26.2.b00.610.003 | convention 3 | Used |  |  |
 | 710-P26.2.b00.610.004 | convention 4 | Used |  |  |
 | 710-P26.2.b00.610.005 | speech and shot 1 | Used |  |  |
 | 710-P26.2.b00.610.006 | speech and shot 6 | Used |  |  |
+| 710-P26.2.b00.640.001 | speech and shot 6 | Pays off | "Ben looks at the one way in that worried him most" (reader's pick) |  |
 | 710-P26.2.b00.610.007 | rewind 6 | Used |  |  |
 | 710-P26.2.b00.610.008 | hall afterward 2 | Used |  |  |
+| 710-P26.2.b00.640.002 | hall afterward 2 | Pays off | "Ben goes against the crowd and gets to the stage" (reader's pick) |  |
 
 ## Rulings (1)
 

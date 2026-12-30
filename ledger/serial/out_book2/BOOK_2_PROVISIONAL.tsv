@@ -15,6 +15,8 @@ code	thing	concept	source	what	with	story time	tells of
 410-26.2.v00.610.002	The Bean Post	Used	PROVISIONAL move 8 2			T5.2020.010	
 195-P4.2.v00.610.001	Eidolon	Used	PROVISIONAL move 8 2	effect only, not shown		T5.2020.010	
 730-P2.2.v00.610.001	Eidolon's fear amplification	Used	PROVISIONAL move 8 2	effect only, not shown		T5.2020.010	
+750-P13.2.v00.635.001	The shaking hands at the window	Setup returns	PROVISIONAL move 8 2	"asks if the back exit is unlocked"		T5.2020.010	
+190-P8.2.v00.640.001	The regulars at Leah's counter	Pays off	PROVISIONAL move 8 2	"take the table facing the door instead of the window"		T5.2020.010	
 830-2.2.v00.650.001	Repetition, refrain and parallel structure	Occurs	PROVISIONAL move 8 2	the table facing the door instead of the window		T5.2020.010	
 830-15.2.v00.650.001	Foreshadowing	Occurs	PROVISIONAL move 8 2	asks if the back exit is unlocked		T5.2020.010	
 830-13.2.v00.650.001	Callback to an earlier page	Occurs	PROVISIONAL move 8 2	The two cops who order from her every morning		T5.2020.010	
@@ -29,6 +31,8 @@ code	thing	concept	source	what	with	story time	tells of
 730-P2.2.v00.610.002	Eidolon's fear amplification	Used	PROVISIONAL move 8 3	effect only, not shown		T5.2020.010	
 410-26.2.v00.610.003	The Bean Post	Used	PROVISIONAL move 8 3			T5.2020.010	
 190-P8.2.v00.620.001	The regulars at Leah's counter	Knows	PROVISIONAL move 8 3	everybody sees		T5.2020.010	
+195-P4.2.v00.630.001	Eidolon	Setup planted	PROVISIONAL move 8 3	"has his hand on his holster before he knows he moved it" (reader's pick)		T5.2020.010	
+190-P8.2.v00.640.002	The regulars at Leah's counter	Pays off	PROVISIONAL move 8 3	"has his hand on his holster"		T5.2020.010	
 830-4.2.v00.650.001	Irony (words or situation)	Occurs	PROVISIONAL move 8 3	has his hand on his holster before he knows he moved it		T5.2020.010	
 830-14.2.v00.650.001	Dramatic irony (the reader knows more than a character)	Occurs	PROVISIONAL move 8 3	Nobody says anything		T5.2020.010	
 190-P9.2.v00.800.001	The two cops who order from Leah every morning	Theme	PROVISIONAL move 8 3	before he knows he moved it	Fear response: fight, flight or freeze as fuel	T5.2020.010	
@@ -41,6 +45,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-P16.2.v00.610.001	The head of state who has missed three events	Used	PROVISIONAL move 8 4			T5.2020.010	
 100-P6.2.v00.610.001	Geneva Windrow	Used	PROVISIONAL move 8 4	the candidate		T5.2020.010	
 410-26.2.v00.610.004	The Bean Post	Used	PROVISIONAL move 8 4			T5.2020.010	
+730-P3.2.v00.630.001	The disappearing dictators	Setup planted	PROVISIONAL move 8 4	"a head of state who has missed three public events" (named by Joe)		T5.2020.010	
 830-14.2.v00.650.002	Dramatic irony (the reader knows more than a character)	Occurs	PROVISIONAL move 8 4	"in other news" a head of state who has missed three public events		T5.2020.010	
 830-15.2.v00.650.002	Foreshadowing	Occurs	PROVISIONAL move 8 4	a head of state who has missed three public events		T5.2020.010	
 100-12.2.v00.230.001	Ahdia Bacchus	Body	PROVISIONAL move 8 5	in bed, out		T5.2020.020	T5.2000.090 (920-P33)
@@ -66,6 +71,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-7.2.v00.610.001	Freezing time costs Ahdia something	Used	PROVISIONAL move 8 6			T5.2020.020	T5.2000.090 (920-P33), T5.2010.070 (920-P44), T5.2010.080 (920-P45)
 710-P17.2.v00.610.002	Ahdia's sidelining	Used	PROVISIONAL move 8 6			T5.2020.020	T5.2000.090 (920-P33), T5.2010.070 (920-P44), T5.2010.080 (920-P45)
 100-2.2.v00.620.001	Ruth Carter	Knows	PROVISIONAL move 8 6	Ahdia tried to take it back		T5.2020.020	T5.2000.090 (920-P33), T5.2010.070 (920-P44), T5.2010.080 (920-P45)
+710-P17.2.v00.635.001	Ahdia's sidelining	Setup returns	PROVISIONAL move 8 6	"She cannot use any of it for the time being" (reader's pick)		T5.2020.020	T5.2000.090 (920-P33), T5.2010.070 (920-P44), T5.2010.080 (920-P45)
 820-10.2.v00.650.001	Awkwardness	Occurs	PROVISIONAL move 8 6	gets it wrong socially by being too interested	Dr. Ryu Matsuda	T5.2020.020	T5.2000.090 (920-P33), T5.2010.070 (920-P44), T5.2010.080 (920-P45)
 820-1.2.v00.650.001	All jokes	Occurs	PROVISIONAL move 8 6	gets it wrong socially by being too interested (Awkwardness)	Dr. Ryu Matsuda	T5.2020.020	T5.2000.090 (920-P33), T5.2010.070 (920-P44), T5.2010.080 (920-P45)
 830-12.2.v00.650.001	Paradox	Occurs	PROVISIONAL move 8 6	she drains at the same rate whether she rewinds or not		T5.2020.020	T5.2000.090 (920-P33), T5.2010.070 (920-P44), T5.2010.080 (920-P45)
@@ -80,7 +86,7 @@ code	thing	concept	source	what	with	story time	tells of
 220-P1.2.v00.610.001	The battlesuit palm button	Used	PROVISIONAL move 8 7	looked at, no use now		T5.2020.020	
 720-8.2.v00.610.001	Ahdia caused the squad's "powers"	Used	PROVISIONAL move 8 7			T5.2020.020	
 710-59.2.v00.610.001	The squad fights without powers	Used	PROVISIONAL move 8 7			T5.2020.020	
-710-P11.2.v00.630.001	The squad goes back to basics without powers	Setup planted	PROVISIONAL move 8 7			T5.2020.020	
+710-P11.2.v00.630.001	The squad goes back to basics without powers	Setup planted	PROVISIONAL move 8 7	"no buttons" (reader's pick)		T5.2020.020	
 830-2.2.v00.650.002	Repetition, refrain and parallel structure	Occurs	PROVISIONAL move 8 7	so no buttons. Ryu: no buttons		T5.2020.020	
 830-20.2.v00.650.001	Symbol	Occurs	PROVISIONAL move 8 7	the palm of her own glove		T5.2020.020	
 180-5.2.v00.120.003	Regular police officers	In this class	PROVISIONAL move 8 8		The detective who questions Ben	T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
@@ -96,7 +102,8 @@ code	thing	concept	source	what	with	story time	tells of
 720-P2.2.v00.610.001	Who shot Geneva: the reader isn't told	Used	PROVISIONAL move 8 8			T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
 710-P26.2.v00.610.001	Ben's security job at the convention	Used	PROVISIONAL move 8 8			T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
 100-16.2.v00.620.001	Ben Bukowski	Knows	PROVISIONAL move 8 8	knows one group that comes and goes like that		T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
-710-P9.2.v00.630.001	Suspicion falls on Tess	Setup planted	PROVISIONAL move 8 8	knows exactly one group		T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
+710-P9.2.v00.630.001	Suspicion falls on Tess	Setup planted	PROVISIONAL move 8 8	"exactly one group of people who come and go like that" (reader's pick)		T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
+720-P1.2.v00.635.001	The hint that FAERIS drones were used	Setup returns	PROVISIONAL move 8 8	"exactly one group of people who come and go like that" (reader's pick)		T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
 830-14.2.v00.650.003	Dramatic irony (the reader knows more than a character)	Occurs	PROVISIONAL move 8 8	He says he saw nothing		T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
 830-18.2.v00.650.001	Cliffhanger or closing hook	Occurs	PROVISIONAL move 8 8	They do not let him leave		T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
 830-15.2.v00.650.003	Foreshadowing	Occurs	PROVISIONAL move 8 8	one group of people who come and go like that		T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
@@ -125,6 +132,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P22.2.v00.610.001	Leah bails Victor out of holding	Used	PROVISIONAL move 9 2			T5.2020.040	T5.2000.080~2010.040 (920-P36)
 710-P43.2.v00.610.003	Ben is held as a witness	Used	PROVISIONAL move 9 2	he comes out		T5.2020.040	T5.2000.080~2010.040 (920-P36)
 710-P21.2.v00.610.001	The squad's debate after the march	Used	PROVISIONAL move 9 2	who disagreed loudest		T5.2020.040	T5.2000.080~2010.040 (920-P36)
+750-P5.2.v00.640.001	"Leah did it for me"	Pays off	PROVISIONAL move 9 2	"Leah did it for me."		T5.2020.040	T5.2000.080~2010.040 (920-P36)
 830-13.2.v00.650.002	Callback to an earlier page	Occurs	PROVISIONAL move 9 2	Leah did it for me		T5.2020.040	T5.2000.080~2010.040 (920-P36)
 820-12.2.v00.650.001	Deadpan and dry wit	Occurs	PROVISIONAL move 9 2	Leah did it for me	Victor Hernandez	T5.2020.040	T5.2000.080~2010.040 (920-P36)
 820-5.2.v00.650.001	Banter and teasing	Occurs	PROVISIONAL move 9 2	Leah did it for me	Victor Hernandez	T5.2020.040	T5.2000.080~2010.040 (920-P36)
@@ -132,6 +140,8 @@ code	thing	concept	source	what	with	story time	tells of
 830-4.2.v00.650.003	Irony (words or situation)	Occurs	PROVISIONAL move 9 2	disagreed loudest are on the same side		T5.2020.040	T5.2000.080~2010.040 (920-P36)
 920-P36.2.v00.660.001	Event: Leah bails Victor out; they walk a block holding hands	Told of	PROVISIONAL move 9 2		Ben Bukowski, Victor Hernandez	T5.2020.040	T5.2000.080~2010.040 (920-P36)
 100-20.2.v00.860.001	Victor Hernandez	Makes a joke	PROVISIONAL move 9 2	Leah did it for me	Deadpan and dry wit, Banter and teasing	T5.2020.040	T5.2000.080~2010.040 (920-P36)
+180-13.2.v00.120.001	Kain's copies	In this class	PROVISIONAL move 9 3		Kain has copies of himself	T5.2020.040	T5.2010.100 (920-P47)
+180-4.2.v00.120.001	TRIOMF and what Kain runs through it, everything	In this class	PROVISIONAL move 9 3		Kain's copies	T5.2020.040	T5.2010.100 (920-P47)
 100-23.2.v00.400.001	Harding Kain	Speaks	PROVISIONAL move 9 3	the dead woman's name twice		T5.2020.040	T5.2010.100 (920-P47)
 100-23.2.v00.600.001	Harding Kain	Acts	PROVISIONAL move 9 3	announces, no party behind him		T5.2020.040	T5.2010.100 (920-P47)
 100-P10.2.v00.600.001	The desk sergeant	Acts	PROVISIONAL move 9 3	turns it up		T5.2020.040	T5.2010.100 (920-P47)
@@ -143,6 +153,8 @@ code	thing	concept	source	what	with	story time	tells of
 100-P6.2.v00.610.002	Geneva Windrow	Used	PROVISIONAL move 9 3			T5.2020.040	T5.2010.100 (920-P47)
 350-132.2.v00.610.001	The podium and flags at Kain's press conference	Used	PROVISIONAL move 9 3			T5.2020.040	T5.2010.100 (920-P47)
 410-P4.2.v00.610.003	The police station (desk, lobby, interview room, steps)	Used	PROVISIONAL move 9 3			T5.2020.040	T5.2010.100 (920-P47)
+710-P82.2.v00.630.001	Kain's security takes over from the police	Setup planted	PROVISIONAL move 9 3	"announcing"		T5.2020.040	T5.2010.100 (920-P47)
+720-27.2.v00.635.001	Kain has copies of himself	Setup returns	PROVISIONAL move 9 3	"a man who should be dead ask for their vote" (reader's pick)		T5.2020.040	T5.2010.100 (920-P47)
 830-4.2.v00.650.004	Irony (words or situation)	Occurs	PROVISIONAL move 9 3	a man who should be dead ask for their vote		T5.2020.040	T5.2010.100 (920-P47)
 920-P47.2.v00.660.002	Event: Geneva is shot, and this time it holds	Told of	PROVISIONAL move 9 3		Ben Bukowski, Victor Hernandez, The desk sergeant	T5.2020.040	T5.2010.100 (920-P47)
 100-23.2.v00.800.001	Harding Kain	Theme	PROVISIONAL move 9 3	should be dead, asks for their vote	Impunity of the powerful	T5.2020.040	T5.2010.100 (920-P47)
@@ -168,6 +180,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P17.2.v00.610.003	Ahdia's sidelining	Used	PROVISIONAL move 9 4			T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 220-P1.2.v00.610.002	The battlesuit palm button	Used	PROVISIONAL move 9 4	gone		T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 420-P2.2.v00.610.002	Ahdia's room	Used	PROVISIONAL move 9 4	her door		T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+710-P11.2.v00.640.001	The squad goes back to basics without powers	Pays off	PROVISIONAL move 9 4	"nobody has a button anymore" (named by Joe)		T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 920-P56.2.v00.650.001	Event: On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves	Occurs	PROVISIONAL move 9 4	4 to 5	Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 920-P45.2.v00.660.002	Event: Ahdia turns the hall back and has nothing left	Told of	PROVISIONAL move 9 4		Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 920-P53.2.v00.660.001	Event: Ryu explains to Ruth what the rewind cost	Told of	PROVISIONAL move 9 4		Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
@@ -181,6 +194,8 @@ code	thing	concept	source	what	with	story time	tells of
 100-1.2.v00.610.001	Firas Bacchus	Used	PROVISIONAL move 9 5			T5.2020.050	
 710-P49.2.v00.610.001	Ruth jumps off the roof	Used	PROVISIONAL move 9 5			T5.2020.050	
 420-2.2.v00.610.003	Ahdia's penthouse	Used	PROVISIONAL move 9 5	the edge of its roof		T5.2020.050	
+710-P12.2.v00.630.001	Firas haunts Ruth	Setup planted	PROVISIONAL move 9 5	"She hears it and stops" (named by Joe)		T5.2020.050	
+710-P5.2.v00.635.001	Firas's line on fear	Setup returns	PROVISIONAL move 9 5	"what comes out is one of his" (reader's pick)		T5.2020.050	
 830-13.2.v00.650.003	Callback to an earlier page	Occurs	PROVISIONAL move 9 5	what comes out is one of his		T5.2020.050	
 850-P4.2.v00.650.001	Scene: Ruth jumps off the penthouse roof and the squad follows	Occurs	PROVISIONAL move 9 5	lines 5 to 6b	Ruth Carter, The Go Squad, Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, The people of Caledonia crying over Geneva's death	T5.2020.050	
 850-3.2.v00.650.001	Runs and traversals	Occurs	PROVISIONAL move 9 5	Ruth jumps off the penthouse roof and the squad follows, lines 5 to 6b	Ruth Carter, The Go Squad, Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, The people of Caledonia crying over Geneva's death	T5.2020.050	
@@ -289,6 +304,8 @@ code	thing	concept	source	what	with	story time	tells of
 710-P7.2.v00.610.002	Geneva's assassination	Used	PROVISIONAL move 9 6b	what they cry over		T5.2020.056	
 100-P6.2.v00.610.003	Geneva Windrow	Used	PROVISIONAL move 9 6b	her death		T5.2020.056	
 410-1.2.v00.610.001	Caledonia	Used	PROVISIONAL move 9 6b	the city under them		T5.2020.056	
+710-P102.2.v00.630.001	After death Geneva is the "what if" everyone laments	Setup planted	PROVISIONAL move 9 6b	"people sobbing over Windrow's death" (named by Joe)		T5.2020.056	
+710-P11.2.v00.640.002	The squad goes back to basics without powers	Pays off	PROVISIONAL move 9 6b	"Each of them doing cool parkour stuff" (named by Joe)		T5.2020.056	
 630-P1.2.v00.650.001	Flip	Occurs	PROVISIONAL move 9 6b	over backwards, a storey down, feet first	Leah Turner	T5.2020.056	
 630-1.2.v00.650.008	All parkour and freerunning moves	Occurs	PROVISIONAL move 9 6b	over backwards, a storey down, feet first	Flip, Leah Turner	T5.2020.056	
 630-5.2.v00.650.002	Roll (safety roll, dive roll)	Occurs	PROVISIONAL move 9 6b	straight into a roll	Leah Turner	T5.2020.056	
@@ -351,7 +368,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-1.2.v00.610.002	Firas Bacchus	Used	PROVISIONAL move 9 6c	his school	The parkour school (the Academy)	T5.2020.057	
 430-1.2.v00.610.002	The parkour school (the Academy)	Used	PROVISIONAL move 9 6c	his school	Firas Bacchus	T5.2020.057	
 100-2.2.v00.620.002	Ruth Carter	Knows	PROVISIONAL move 9 6c	where the run was going		T5.2020.057	
-430-1.2.v00.635.001	The parkour school (the Academy)	Setup returns	PROVISIONAL move 9 6c	back at the school from Book 1		T5.2020.057	
+710-P107.2.v00.630.001	Everyone credits Ruth, and Ruth doesn't believe it	Setup planted	PROVISIONAL move 9 6c	"she does not announce it as a decision" (reader's pick)		T5.2020.057	
 830-20.2.v00.650.002	Symbol	Occurs	PROVISIONAL move 9 6c	From here on that is where he stands		T5.2020.057	
 830-20.2.v00.650.003	Symbol	Occurs	PROVISIONAL move 9 6c	It is shuttered and dusty		T5.2020.057	
 830-13.2.v00.650.004	Callback to an earlier page	Occurs	PROVISIONAL move 9 6c	to bring them back to their roots		T5.2020.057	
@@ -380,7 +397,8 @@ code	thing	concept	source	what	with	story time	tells of
 430-5.2.v00.610.001	The room over the Academy office	Used	PROVISIONAL move 9 6d	where Tess slept		T5.2020.0575	
 350-41.2.v00.610.001	The Academy's air-conditioning unit	Used	PROVISIONAL move 9 6d	on the roof		T5.2020.0575	
 710-16.2.v00.610.001	Firas goes into the singularity	Used	PROVISIONAL move 9 6d			T5.2020.0575	
-350-134.2.v00.635.001	The dagger on Firas's filing cabinet	Setup returns	PROVISIONAL move 9 6d	from Book 1		T5.2020.0575	
+710-P12.2.v00.635.001	Firas haunts Ruth	Setup returns	PROVISIONAL move 9 6d	"the room does" (reader's pick)		T5.2020.0575	
+350-134.2.v00.640.001	The dagger on Firas's filing cabinet	Pays off	PROVISIONAL move 9 6d	"the dagger on top where he set it" (named by Joe)		T5.2020.0575	
 830-8.2.v00.650.001	Personification	Occurs	PROVISIONAL move 9 6d	Nobody explains him; the room does		T5.2020.0575	
 830-20.2.v00.650.004	Symbol	Occurs	PROVISIONAL move 9 6d	the dagger on top where he set it		T5.2020.0575	
 830-13.2.v00.650.005	Callback to an earlier page	Occurs	PROVISIONAL move 9 6d	the whiteboard nobody could read		T5.2020.0575	
@@ -394,8 +412,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P52.2.v00.610.002	The Academy shows who Firas was	Used	PROVISIONAL move 9 6e	all of that looking at them	Firas Bacchus	T5.2020.058	
 710-P11.2.v00.610.006	The squad goes back to basics without powers	Used	PROVISIONAL move 9 6e			T5.2020.058	
 710-59.2.v00.610.006	The squad fights without powers	Used	PROVISIONAL move 9 6e			T5.2020.058	
-430-1.2.v00.630.001	The parkour school (the Academy)	Setup planted	PROVISIONAL move 9 6e	its reopening, later in this book or a following one, where and when not set	The Academy is shuttered; its reopening is the payoff	T5.2020.058	
-710-P51.2.v00.630.001	The Academy is shuttered; its reopening is the payoff	Setup planted	PROVISIONAL move 9 6e	its reopening, later in this book or a following one, where and when not set	The parkour school (the Academy)	T5.2020.058	
+710-P51.2.v00.630.001	The Academy is shuttered; its reopening is the payoff	Setup planted	PROVISIONAL move 9 6e	"the Academy is planted here to pay off later" (named by Joe)		T5.2020.058	
 830-15.2.v00.650.004	Foreshadowing	Occurs	PROVISIONAL move 9 6e	the Academy is planted here to pay off later		T5.2020.058	
 830-8.2.v00.650.002	Personification	Occurs	PROVISIONAL move 9 6e	with all of that looking at them		T5.2020.058	
 920-P67.2.v00.650.001	Event: The squad trains inside the shuttered Academy	Occurs	PROVISIONAL move 9 6e		Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez	T5.2020.058	
@@ -435,7 +452,8 @@ code	thing	concept	source	what	with	story time	tells of
 710-P18.2.v00.610.002	Ruth investigates inside CADENS	Used	PROVISIONAL move 9 8			T5.2020.060	T5.2010.100 (920-P47), T5.2020.056~2020.060 (920-P70), T5.2020.0585~2020.059 (920-P72)
 250-P5.2.v00.610.002	The news broadcast playing in Firas's office	Used	PROVISIONAL move 9 8	playing because Bourn put it on		T5.2020.060	T5.2010.100 (920-P47), T5.2020.056~2020.060 (920-P70), T5.2020.0585~2020.059 (920-P72)
 710-P7.2.v00.610.004	Geneva's assassination	Used	PROVISIONAL move 9 8	on the news		T5.2020.060	T5.2010.100 (920-P47), T5.2020.056~2020.060 (920-P70), T5.2020.0585~2020.059 (920-P72)
-350-134.2.v00.635.002	The dagger on Firas's filing cabinet	Setup returns	PROVISIONAL move 9 8	from Book 1		T5.2020.060	T5.2010.100 (920-P47), T5.2020.056~2020.060 (920-P70), T5.2020.0585~2020.059 (920-P72)
+350-134.2.v00.635.001	The dagger on Firas's filing cabinet	Setup returns	PROVISIONAL move 9 8	"The filing cabinet, the dagger on it" (reader's pick)		T5.2020.060	T5.2010.100 (920-P47), T5.2020.056~2020.060 (920-P70), T5.2020.0585~2020.059 (920-P72)
+330-P5.2.v00.640.001	The crossed-out page Bourn keeps	Pays off	PROVISIONAL move 9 8	"The crossed-out page from Geneva's speech comes out of the coat"		T5.2020.060	T5.2010.100 (920-P47), T5.2020.056~2020.060 (920-P70), T5.2020.0585~2020.059 (920-P72)
 830-20.2.v00.650.005	Symbol	Occurs	PROVISIONAL move 9 8	The crossed-out page		T5.2020.060	T5.2010.100 (920-P47), T5.2020.056~2020.060 (920-P70), T5.2020.0585~2020.059 (920-P72)
 830-20.2.v00.650.006	Symbol	Occurs	PROVISIONAL move 9 8	the dagger on it		T5.2020.060	T5.2010.100 (920-P47), T5.2020.056~2020.060 (920-P70), T5.2020.0585~2020.059 (920-P72)
 920-P57.2.v00.650.001	Event: In Firas's office Bourn asks Ruth for help and makes her case	Occurs	PROVISIONAL move 9 8	8 to 12	Ruth Carter, Director Harriet Bourn	T5.2020.060	T5.2010.100 (920-P47), T5.2020.056~2020.060 (920-P70), T5.2020.0585~2020.059 (920-P72)
@@ -454,7 +472,8 @@ code	thing	concept	source	what	with	story time	tells of
 430-2.2.v00.610.004	Firas's office at the Academy	Used	PROVISIONAL move 9 9	Firas's office		T5.2020.060	T5.2010.100 (920-P47)
 100-2.2.v00.610.002	Ruth Carter	Used	PROVISIONAL move 9 9	the one she asks		T5.2020.060	T5.2010.100 (920-P47)
 100-55.2.v00.620.001	Director Harriet Bourn	Knows	PROVISIONAL move 9 9	can't ask her own floor		T5.2020.060	T5.2010.100 (920-P47)
-710-P18.2.v00.630.001	Ruth investigates inside CADENS	Setup planted	PROVISIONAL move 9 9			T5.2020.060	T5.2010.100 (920-P47)
+710-P18.2.v00.630.001	Ruth investigates inside CADENS	Setup planted	PROVISIONAL move 9 9	"She cannot ask her own floor" (reader's pick)		T5.2020.060	T5.2010.100 (920-P47)
+720-P2.2.v00.635.001	Who shot Geneva: the reader isn't told	Setup returns	PROVISIONAL move 9 9	"whoever did it left nothing" (reader's pick)		T5.2020.060	T5.2010.100 (920-P47)
 830-15.2.v00.650.005	Foreshadowing	Occurs	PROVISIONAL move 9 9	work somewhere like where she works		T5.2020.060	T5.2010.100 (920-P47)
 100-55.2.v00.800.003	Director Harriet Bourn	Theme	PROVISIONAL move 9 9	cannot ask her own floor	Secrets and their cost	T5.2020.060	T5.2010.100 (920-P47)
 810-4.2.v00.800.003	Secrets and their cost	Theme	PROVISIONAL move 9 9	cannot ask her own floor	Director Harriet Bourn	T5.2020.060	T5.2010.100 (920-P47)
@@ -491,6 +510,8 @@ code	thing	concept	source	what	with	story time	tells of
 430-2.2.v00.610.007	Firas's office at the Academy	Used	PROVISIONAL move 9 12	Firas's office		T5.2020.060	
 710-P18.2.v00.610.005	Ruth investigates inside CADENS	Used	PROVISIONAL move 9 12			T5.2020.060	
 100-55.2.v00.620.002	Director Harriet Bourn	Knows	PROVISIONAL move 9 12	doesn't know what Ruth would be looking for		T5.2020.060	
+710-P100.2.v00.630.001	Everyone's separate investigations come together	Setup planted	PROVISIONAL move 9 12	"Ruth inside the building, looking" (reader's pick)		T5.2020.060	
+710-P18.2.v00.640.001	Ruth investigates inside CADENS	Pays off	PROVISIONAL move 9 12	"Ruth inside the building, looking" (named by Joe)		T5.2020.060	
 830-11.2.v00.650.002	Contrast (not this, that)	Occurs	PROVISIONAL move 9 12	Anyone who looks at her too long, or not at all		T5.2020.060	
 220-P6.2.v00.200.001	The authorization circuitry in the CADENS battle suit	Fact	PROVISIONAL move 10 1	embedded in the battle suit, gives the wearer authorization inside CADENS		T5.2030.010	
 210-P1.2.v00.200.001	Tess's own FAERIS drone	Fact	PROVISIONAL move 10 1	its field adaptive abilities are the only way they keep comms		T5.2030.010	
@@ -519,8 +540,10 @@ code	thing	concept	source	what	with	story time	tells of
 710-59.2.v00.610.007	The squad fights without powers	Used	PROVISIONAL move 10 1			T5.2030.010	
 710-P18.2.v00.610.006	Ruth investigates inside CADENS	Used	PROVISIONAL move 10 1			T5.2030.010	
 210-P1.2.v00.610.001	Tess's own FAERIS drone	Used	PROVISIONAL move 10 1	rides with Ruth in stealth		T5.2030.010	
-250-P13.2.v00.630.001	Ruth and Tess's comms inside CADENS, through the drone	Setup planted	PROVISIONAL move 10 1	shared in talk between them, the line is not written		T5.2030.010	
-710-P87.2.v00.630.001	Tess's FAERIS keeps watch over Ruth	Setup planted	PROVISIONAL move 10 1	the drone is in there with Ruth		T5.2030.010	
+710-P87.2.v00.630.001	Tess's FAERIS keeps watch over Ruth	Setup planted	PROVISIONAL move 10 1	"Tess's own FAERIS is riding in there with Ruth" (named by Joe)		T5.2030.010	
+250-P13.2.v00.630.001	Ruth and Tess's comms inside CADENS, through the drone	Setup planted	PROVISIONAL move 10 1	"the only way the two of them can stay in contact" (named by Joe)		T5.2030.010	
+750-P14.2.v00.630.001	"And tell Ms. Whitford I say hello"	Setup planted	PROVISIONAL move 10 1	"on a line of her own along rooftops and rail tops" (named by Joe)		T5.2030.010	
+710-P95.2.v00.635.001	Tess relies on her own FAERIS	Setup returns	PROVISIONAL move 10 1	"Tess's own FAERIS" (reader's pick)		T5.2030.010	
 840-1.2.v00.650.003	All point-of-view stretches	Occurs	PROVISIONAL move 10 1	Narrator outside any one person, or moving between people: lines 1 to 5; third person omniscient (B-0326)	Narrator outside any one person, or moving between people	T5.2030.010	
 850-P5.2.v00.650.001	Scene: Tess runs a line of rooftops while she reads Ruth the floor plan	Occurs	PROVISIONAL move 10 1	line 1	Ruth Carter, Tess Whitford	T5.2030.010	
 850-3.2.v00.650.002	Runs and traversals	Occurs	PROVISIONAL move 10 1	Tess runs a line of rooftops while she reads Ruth the floor plan, line 1	Ruth Carter, Tess Whitford	T5.2030.010	
@@ -558,6 +581,8 @@ code	thing	concept	source	what	with	story time	tells of
 190-16.2.v00.610.002	CADENS staff	Used	PROVISIONAL move 10 2	who looks at her		T5.2030.010	
 710-P18.2.v00.610.007	Ruth investigates inside CADENS	Used	PROVISIONAL move 10 2			T5.2030.010	
 100-2.2.v00.620.003	Ruth Carter	Knows	PROVISIONAL move 10 2	why she is there		T5.2030.010	
+710-P18.2.v00.635.001	Ruth investigates inside CADENS	Setup returns	PROVISIONAL move 10 2	"she looks at who looks at her" (reader's pick)		T5.2030.010	
+750-P4.2.v00.640.001	Howitzer and Greyhound, named first and met later	Pays off	PROVISIONAL move 10 2	"Howitzer is Overseer's second"		T5.2030.010	
 830-13.2.v00.650.007	Callback to an earlier page	Occurs	PROVISIONAL move 10 2	All three are named at Book 1 15:315		T5.2030.010	
 830-2.2.v00.650.003	Repetition, refrain and parallel structure	Occurs	PROVISIONAL move 10 2	she looks at who looks at her		T5.2030.010	
 910-1.2.v00.700.005	The story clock	Time	PROVISIONAL move 10 2	her first day inside		T5.2030.010	
@@ -574,7 +599,8 @@ code	thing	concept	source	what	with	story time	tells of
 710-P18.2.v00.610.008	Ruth investigates inside CADENS	Used	PROVISIONAL move 10 3			T5.2030.010	
 100-2.2.v00.620.004	Ruth Carter	Knows	PROVISIONAL move 10 3	who isn't sleeping, whose hands shake, who has stopped eating		T5.2030.010	
 100-2.2.v00.620.005	Ruth Carter	Knows	PROVISIONAL move 10 3	not that it is Eidolon, she reads mourning		T5.2030.010	
-720-P25.2.v00.630.001	Eidolon is already inside CADENS, influenced by Jericho	Setup planted	PROVISIONAL move 10 3	what she sees is Eidolon's work, it reads as mourning		T5.2030.010	
+195-P4.2.v00.630.002	Eidolon	Setup planted	PROVISIONAL move 10 3	"whose hands shake" (reader's pick)		T5.2030.010	
+720-P25.2.v00.630.001	Eidolon is already inside CADENS, influenced by Jericho	Setup planted	PROVISIONAL move 10 3	"who is not sleeping, whose hands shake" (named by Joe)		T5.2030.010	
 830-4.2.v00.650.006	Irony (words or situation)	Occurs	PROVISIONAL move 10 3	everybody in it trained not to show it		T5.2030.010	
 190-16.2.v00.800.001	CADENS staff	Theme	PROVISIONAL move 10 3	trained not to show it	Grief and how to carry it	T5.2030.010	
 810-11.2.v00.800.005	Grief and how to carry it	Theme	PROVISIONAL move 10 3	trained not to show it	CADENS staff	T5.2030.010	
@@ -593,6 +619,7 @@ code	thing	concept	source	what	with	story time	tells of
 250-17.2.v00.610.002	The squad's earpieces	Used	PROVISIONAL move 10 3a			T5.2030.005~2030.020	
 710-P18.2.v00.610.009	Ruth investigates inside CADENS	Used	PROVISIONAL move 10 3a			T5.2030.005~2030.020	
 100-55.2.v00.620.003	Director Harriet Bourn	Knows	PROVISIONAL move 10 3a	Tess is listening		T5.2030.005~2030.020	
+750-P14.2.v00.640.001	"And tell Ms. Whitford I say hello"	Pays off	PROVISIONAL move 10 3a	"And tell Ms. Whitford I say hello" (named by Joe)		T5.2030.005~2030.020	
 830-4.2.v00.650.007	Irony (words or situation)	Occurs	PROVISIONAL move 10 3a	Ruth and Tess think they are being sneaky		T5.2030.005~2030.020	
 820-12.2.v00.650.003	Deadpan and dry wit	Occurs	PROVISIONAL move 10 3a	And tell Ms. Whitford I say hello	Director Harriet Bourn	T5.2030.005~2030.020	
 820-1.2.v00.650.004	All jokes	Occurs	PROVISIONAL move 10 3a	And tell Ms. Whitford I say hello (Deadpan and dry wit)	Director Harriet Bourn	T5.2030.005~2030.020	
@@ -602,7 +629,7 @@ code	thing	concept	source	what	with	story time	tells of
 810-4.2.v00.800.004	Secrets and their cost	Theme	PROVISIONAL move 10 3a	they think they are being sneaky	Ruth Carter, Tess Whitford	T5.2030.005~2030.020	
 100-55.2.v00.860.001	Director Harriet Bourn	Makes a joke	PROVISIONAL move 10 3a	And tell Ms. Whitford I say hello	Deadpan and dry wit	T5.2030.005~2030.020	
 180-1.2.v00.120.004	THE POLICE, everything	In this class	PROVISIONAL move 10 4		Chief John Whitford, Caledonia Police (CCPD), Whitford is on Kain's payroll	T5.2030.020	
-180-4.2.v00.120.001	TRIOMF and what Kain runs through it, everything	In this class	PROVISIONAL move 10 4		Whitford is on Kain's payroll	T5.2030.020	
+180-4.2.v00.120.002	TRIOMF and what Kain runs through it, everything	In this class	PROVISIONAL move 10 4		Whitford is on Kain's payroll	T5.2030.020	
 100-23.2.v00.400.002	Harding Kain	Speaks	PROVISIONAL move 10 4	praises the chief by first name		T5.2030.020	
 100-23.2.v00.500.001	Harding Kain	Relationship	PROVISIONAL move 10 4	first name	Chief John Whitford	T5.2030.020	
 100-32.2.v00.500.001	Chief John Whitford	Relationship	PROVISIONAL move 10 4	first name	Harding Kain	T5.2030.020	
@@ -614,6 +641,8 @@ code	thing	concept	source	what	with	story time	tells of
 720-17.2.v00.610.001	Whitford is on Kain's payroll	Used	PROVISIONAL move 10 4			T5.2030.020	
 410-P5.2.v00.610.001	The convention center	Used	PROVISIONAL move 10 4			T5.2030.020	
 440-2.2.v00.610.006	The CADENS facility as a whole	Used	PROVISIONAL move 10 4			T5.2030.020	
+720-P31.2.v00.630.001	The chief takes the hall back	Setup planted	PROVISIONAL move 10 4	"has taken the convention hall and everything in it"		T5.2030.020	
+710-P42.2.v00.635.001	Bourn's agency hangs on the election	Setup returns	PROVISIONAL move 10 4	"Federal partners thanked and shown the door" (reader's pick)		T5.2030.020	
 820-2.2.v00.650.001	Satire (police, media, politics, bureaucracy)	Occurs	PROVISIONAL move 10 4	Federal partners thanked and shown the door	The narration, as a joke teller	T5.2030.020	
 820-1.2.v00.650.005	All jokes	Occurs	PROVISIONAL move 10 4	Federal partners thanked and shown the door (Satire (police, media, politics, bureaucracy))	The narration, as a joke teller	T5.2030.020	
 830-4.2.v00.650.008	Irony (words or situation)	Occurs	PROVISIONAL move 10 4	Kain, praising the chief by first name		T5.2030.020	
@@ -637,6 +666,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-32.2.v00.610.001	Chief John Whitford	Used	PROVISIONAL move 10 5	on TV		T5.2030.020	
 720-9.2.v00.610.001	Tess is the Police Chief's daughter	Used	PROVISIONAL move 10 5			T5.2030.020	
 250-17.2.v00.610.003	The squad's earpieces	Used	PROVISIONAL move 10 5			T5.2030.020	
+710-P84.2.v00.630.001	Tess is ashamed of her father, the chief	Setup planted	PROVISIONAL move 10 5	"That's my dad." (reader's pick)		T5.2030.020	
 830-18.2.v00.650.002	Cliffhanger or closing hook	Occurs	PROVISIONAL move 10 5	Ruth keeps walking		T5.2030.020	
 630-16.2.v00.650.003	Balance	Occurs	PROVISIONAL move 10 5	mid-stride along a parapet	Tess Whitford	T5.2030.020	
 630-1.2.v00.650.026	All parkour and freerunning moves	Occurs	PROVISIONAL move 10 5	mid-stride along a parapet	Balance, Tess Whitford	T5.2030.020	
@@ -649,6 +679,9 @@ code	thing	concept	source	what	with	story time	tells of
 100-22.2.v00.600.001	Dr. Jericho	Acts	PROVISIONAL move 11 1	offers the good chair		T5.2040.010	
 440-P2.2.v00.610.001	The glass-sided lab where Jericho works	Used	PROVISIONAL move 11 1			T5.2040.010	
 710-P18.2.v00.610.010	Ruth investigates inside CADENS	Used	PROVISIONAL move 11 1			T5.2040.010	
+710-P106.2.v00.630.001	Jericho is the one who can explain Eidolon	Setup planted	PROVISIONAL move 11 1	"Dr. Raz Jericho" (reader's pick)		T5.2040.010	
+750-P12.2.v00.630.001	Jericho's good chair and the drawing on the glass	Setup planted	PROVISIONAL move 11 1	"He offers her the good chair"		T5.2040.010	
+710-P112.2.v00.635.001	Jericho named as CADENS chief science officer	Setup returns	PROVISIONAL move 11 1	"the man Bourn hired after last year" (reader's pick)		T5.2040.010	
 840-1.2.v00.650.004	All point-of-view stretches	Occurs	PROVISIONAL move 11 1	Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326)	Narrator outside any one person, or moving between people	T5.2040.010	
 920-P59.2.v00.650.001	Event: Jericho explains that only the drones could do it	Occurs	PROVISIONAL move 11 1	1 to 5	Dr. Ryu Matsuda, Dr. Jericho, Ruth Carter, Tess Whitford	T5.2040.010	
 910-1.2.v00.700.006	The story clock	Time	PROVISIONAL move 11 1	last year		T5.2040.010	
@@ -659,6 +692,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P18.2.v00.610.011	Ruth investigates inside CADENS	Used	PROVISIONAL move 11 2			T5.2040.010	T5.2010.100 (920-P47)
 720-P2.2.v00.610.004	Who shot Geneva: the reader isn't told	Used	PROVISIONAL move 11 2			T5.2040.010	T5.2010.100 (920-P47)
 440-P2.2.v00.610.002	The glass-sided lab where Jericho works	Used	PROVISIONAL move 11 2			T5.2040.010	T5.2010.100 (920-P47)
+750-P12.2.v00.630.002	Jericho's good chair and the drawing on the glass	Setup planted	PROVISIONAL move 11 2	"He draws it on the glass"		T5.2040.010	T5.2010.100 (920-P47)
 830-4.2.v00.650.009	Irony (words or situation)	Occurs	PROVISIONAL move 11 2	He treats it as a lovely problem		T5.2040.010	T5.2010.100 (920-P47)
 920-P47.2.v00.660.006	Event: Geneva is shot, and this time it holds	Told of	PROVISIONAL move 11 2	2 to 3	Ruth Carter, Dr. Jericho, Tess Whitford	T5.2040.010	T5.2010.100 (920-P47)
 100-22.2.v00.400.002	Dr. Jericho	Speaks	PROVISIONAL move 11 3	nobody can, except by the drones		T5.2040.010	T5.2010.100 (920-P47)
@@ -668,6 +702,10 @@ code	thing	concept	source	what	with	story time	tells of
 710-P29.2.v00.610.001	Ahdia took CADENS gear at the end of Book 1	Used	PROVISIONAL move 11 3	not all in the building		T5.2040.010	T5.2010.100 (920-P47)
 710-P9.2.v00.610.001	Suspicion falls on Tess	Used	PROVISIONAL move 11 3			T5.2040.010	T5.2010.100 (920-P47)
 100-22.2.v00.620.001	Dr. Jericho	Knows	PROVISIONAL move 11 3	how many there are		T5.2040.010	T5.2010.100 (920-P47)
+710-P14.2.v00.630.001	Jericho's helpful act	Setup planted	PROVISIONAL move 11 3	"nobody can, except by the drones" (named by Joe)		T5.2040.010	T5.2010.100 (920-P47)
+710-P9.2.v00.630.002	Suspicion falls on Tess	Setup planted	PROVISIONAL move 11 3	"not all of them are in the building" (named by Joe)		T5.2040.010	T5.2010.100 (920-P47)
+710-P95.2.v00.640.001	Tess relies on her own FAERIS	Pays off	PROVISIONAL move 11 3	"not all of them are in the building" (reader's pick)		T5.2040.010	T5.2010.100 (920-P47)
+720-P1.2.v00.640.001	The hint that FAERIS drones were used	Pays off	PROVISIONAL move 11 3	"nobody can, except by the drones" (reader's pick)		T5.2040.010	T5.2010.100 (920-P47)
 830-15.2.v00.650.007	Foreshadowing	Occurs	PROVISIONAL move 11 3	not all of them are in the building		T5.2040.010	T5.2010.100 (920-P47)
 100-2.2.v00.240.005	Ruth Carter	Mind	PROVISIONAL move 11 4	does not buy it for a second, and it shows		T5.2040.010	
 100-2.2.v00.500.016	Ruth Carter	Relationship	PROVISIONAL move 11 4	Ruth trusts her	Tess Whitford	T5.2040.010	
@@ -681,6 +719,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-12.2.v00.610.002	Ahdia Bacchus	Used	PROVISIONAL move 11 5			T5.2040.010	
 710-P14.2.v00.610.002	Jericho's helpful act	Used	PROVISIONAL move 11 5			T5.2040.010	
 440-P2.2.v00.610.003	The glass-sided lab where Jericho works	Used	PROVISIONAL move 11 5			T5.2040.010	
+710-P14.2.v00.630.002	Jericho's helpful act	Setup planted	PROVISIONAL move 11 5	"He means it. He holds the door" (reader's pick)		T5.2040.010	
 830-14.2.v00.650.005	Dramatic irony (the reader knows more than a character)	Occurs	PROVISIONAL move 11 5	He means it		T5.2040.010	
 830-20.2.v00.650.008	Symbol	Occurs	PROVISIONAL move 11 5	He holds the door		T5.2040.010	
 510-1.2.v00.220.001	The Go Squad	Wears	PROVISIONAL move 11 6		The squad's original suits	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
@@ -700,6 +739,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-55.2.v00.610.004	Director Harriet Bourn	Used	PROVISIONAL move 11 6	hers is the suspicion		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 710-P11.2.v00.610.007	The squad goes back to basics without powers	Used	PROVISIONAL move 11 6			T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 710-59.2.v00.610.008	The squad fights without powers	Used	PROVISIONAL move 11 6			T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+710-P9.2.v00.635.001	Suspicion falls on Tess	Setup returns	PROVISIONAL move 11 6	"The suspicion is Bourn's, and maybe the reader's" (reader's pick)		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 850-P9.2.v00.650.001	Scene: A night training run where nobody buys the case against Tess	Occurs	PROVISIONAL move 11 6	lines 6 to 7	The Go Squad, Ruth Carter	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 850-3.2.v00.650.003	Runs and traversals	Occurs	PROVISIONAL move 11 6	A night training run where nobody buys the case against Tess, lines 6 to 7	The Go Squad, Ruth Carter	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 850-1.2.v00.650.003	All action scenes	Occurs	PROVISIONAL move 11 6	A night training run where nobody buys the case against Tess, lines 6 to 7	The Go Squad, Ruth Carter	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
@@ -719,5 +759,6 @@ code	thing	concept	source	what	with	story time	tells of
 350-P9.2.v00.610.002	A stranger's TV seen through a window	Used	PROVISIONAL move 11 7	the chief's press conference, to an empty couch		T5.2040.020	T5.2030.020 (920-P58)
 100-32.2.v00.610.002	Chief John Whitford	Used	PROVISIONAL move 11 7	on TV		T5.2040.020	T5.2030.020 (920-P58)
 710-P45.2.v00.610.003	Caledonia PD takes over the convention hall case	Used	PROVISIONAL move 11 7			T5.2040.020	T5.2030.020 (920-P58)
+720-P31.2.v00.635.001	The chief takes the hall back	Setup returns	PROVISIONAL move 11 7	"the chief's press conference replays to an empty couch"		T5.2040.020	T5.2030.020 (920-P58)
 830-20.2.v00.650.009	Symbol	Occurs	PROVISIONAL move 11 7	replays to an empty couch		T5.2040.020	T5.2030.020 (920-P58)
 920-P58.2.v00.670.001	Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window	Remembered	PROVISIONAL move 11 7			T5.2040.020	T5.2030.020 (920-P58)

@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 720-P27.2.r00.630.001 | ruling B-0482 | Setup planted | "Mother FAERIS is the big dark secret CADENS holds" (reader's pick) |  |
+
 ## Rulings (1)
 
 | Code | Source | Concept | What | With |

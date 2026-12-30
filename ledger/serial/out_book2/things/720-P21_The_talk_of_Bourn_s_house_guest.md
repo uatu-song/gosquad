@@ -6,4 +6,10 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-P21.2.b00.630.001 | move 15 5b | Setup planted | Bourn's house guest won't be a problem much longer |  |
+| 720-P21.2.b00.630.001 | move 15 5b | Setup planted | "Bourn's house guest not being a problem much longer" (named by Joe) |  |
+
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 720-P21.2.r00.640.001 | ruling B-0206 | Pays off | "Bourn removes Ruth from CADENS" (named by Joe) |  |

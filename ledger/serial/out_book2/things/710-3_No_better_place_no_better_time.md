@@ -2,12 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-3.2.b01.610.001 | shot 1.11 | Used | "No better place!" |  |
+| 710-3.2.b01.630.001 | shot 1.11 | Setup planted | "No better place!" (named by Joe) |  |
 | 710-3.2.b02.610.002 | shot 2.1 | Used | "No better time!" |  |
+| 710-3.2.b02.640.001 | shot 2.1 | Pays off | "No better time!" (named by Joe) |  |
 
 ## Rulings (3)
 

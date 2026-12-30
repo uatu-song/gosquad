@@ -2,14 +2,16 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P58.2.b00.610.001 | move 13 4 | Used |  |  |
+| 710-P58.2.b00.630.001 | move 13 4 | Setup planted | "They put it together fast" (reader's pick) |  |
 | 710-P58.2.b00.610.002 | move 14 5 | Used |  |  |
+| 710-P58.2.b00.630.002 | move 14 5 | Setup planted | "they are sure" (reader's pick) |  |
 | 710-P58.2.b00.610.003 | move 16 1 | Used |  |  |
-| 710-P58.2.b00.640.001 | move 16 7 | Pays off | nobody says they were sure yesterday |  |
+| 710-P58.2.b00.640.001 | move 16 7 | Pays off | "Nobody says they were sure yesterday" (reader's pick) |  |
 
 ## Rulings (1)
 

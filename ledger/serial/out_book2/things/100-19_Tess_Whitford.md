@@ -176,7 +176,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.620.007 | move 19 13 | Knows | two things she cannot say how she knows |  |
 | 100-19.2.b00.800.021 | move 19 13 | Theme | she cannot say how she knows | Secrets and their cost |
 
-## Rulings (65)
+## Rulings (67)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -242,9 +242,11 @@ Beats and rulings, not finished pages.
 | 100-19.2.r19.900.060 | B-0469 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Leah Turner, Harding Kain, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
 | 100-19.2.r20.900.061 | B-0472, changed in part by B-0479 | Ruled | Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben. | Ruth Carter, Victor Hernandez, Ben Bukowski, Dr. Ryu Matsuda, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, Leah Turner, CADENS, FAERIS, Disbanding the squad, Leta Owolowo, Eidolon targets Ruth |
 | 100-19.2.r00.900.062 | B-0480, series | Ruled | Clarifies the one-drone ruling: the FAERIS drones are a flock (Ryu has his own, Tess hers), and they have the capability of being many. They teleport through mechanized quantum entanglement and can be wherever they need to be at any time (everything everywhere all at once) within their field range. Being many is one of their field adaptive capabilities, and no one knows the upper limits of those. | Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda, Tess's own FAERIS drone, FAERIS's field adaptive abilities (limited range), Ryu's own FAERIS drone, The FAERIS drones as a flock, A FAERIS drone being many places at once |
-| 100-19.2.r00.900.063 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.064 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.065 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r00.900.063 | B-0488, changed in part by B-0489 | Ruled | Tess's final act before the end of Book 2 is coalescing the squad back together. | The Go Squad, The squad comes apart and comes back together |
+| 100-19.2.r00.900.064 | B-0490, changed in part by B-0491 | Ruled | Correction of who 'she' is: right before the squad unmask, it is Ruth who motivates the team to come together, maybe while they are surrounded by a vicious mob. Ruth brings everyone together. (Tess's final act, coalescing the squad back together, stands separately as B-0488.) | Ruth Carter, The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The squad comes apart and comes back together |
+| 100-19.2.r00.900.065 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.066 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.067 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (27)
 

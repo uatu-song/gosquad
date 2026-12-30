@@ -2,9 +2,22 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P42.2.b00.610.001 | backstage scene 5 | Used |  |  |
-| 710-P42.2.b00.635.001 | move 19 14 | Setup returns |  |  |
+| 710-P42.2.b00.630.001 | backstage scene 5 | Setup planted | "The Secretary of Defense wants Bourn's shop gone" (named by Joe) |  |
+| 710-P42.2.b00.635.001 | move 19 14 | Setup returns | "about Bourn's agency" (reader's pick) |  |
+
+## Setups and payoffs that are ruled and have no beat yet (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P42.2.r00.640.001 | ruling B-0129 | Pays off | "the dismantling of CADENS, which happens in later books" (named by Joe) (happens in a later book) |  |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P42.2.v00.635.001 | PROVISIONAL move 10 4 | Setup returns | "Federal partners thanked and shown the door" (reader's pick) |  |

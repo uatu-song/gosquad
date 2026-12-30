@@ -23,16 +23,14 @@ Beats and rulings, not finished pages.
 | 430-1.2.r00.900.009 | B-0369, changed in part by B-0370, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | Ruth Carter, The Go Squad, Director Harriet Bourn, Geneva Windrow, Geneva's assassination, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
 | 430-1.2.r00.900.010 | B-0370 | Ruled | The news broadcast about Windrow's death that Ruth hears from the Academy office is Bourn's doing, to get her attention. | Director Harriet Bourn, Ruth Carter, Geneva Windrow, Geneva's assassination |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (9)
+## Ratified PROVISIONALLY, expected to change, counted apart (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 430-1.2.v00.210.001 | PROVISIONAL move 9 6c | Looks | shuttered and dusty |  |
 | 430-1.2.v00.610.001 | PROVISIONAL move 9 6c | Used | the run was going here |  |
 | 430-1.2.v00.610.002 | PROVISIONAL move 9 6c | Used | his school | Firas Bacchus |
-| 430-1.2.v00.635.001 | PROVISIONAL move 9 6c | Setup returns | back at the school from Book 1 |  |
 | 430-1.2.v00.210.002 | PROVISIONAL move 9 6d | Looks | under the dust |  |
 | 430-1.2.v00.610.003 | PROVISIONAL move 9 6d | Used | the inside |  |
 | 430-1.2.v00.610.004 | PROVISIONAL move 9 6e | Used | on the old floor |  |
-| 430-1.2.v00.630.001 | PROVISIONAL move 9 6e | Setup planted | its reopening, later in this book or a following one, where and when not set | The Academy is shuttered; its reopening is the payoff |
 | 430-1.2.v00.610.005 | PROVISIONAL move 9 7 | Used | the old floor, shut for months |  |

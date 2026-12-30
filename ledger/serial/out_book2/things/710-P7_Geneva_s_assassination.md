@@ -2,15 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (21)
+## In the ratified shots (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P7.2.b00.630.001 | convention 2 | Setup planted | more ways in than the plan has |  |
-| 710-P7.2.b00.630.002 | convention 3 | Setup planted | he tells her where the room is weak |  |
-| 710-P7.2.b00.630.003 | backstage scene 4 | Setup planted | more ways in than the plan covers |  |
-| 710-P7.2.b00.630.004 | speech and shot 2 | Setup planted | out from behind the podium |  |
-| 710-P7.2.b00.630.005 | speech and shot 6 | Setup planted | the guard on the weak spot |  |
+| 710-P7.2.b00.630.001 | convention 2 | Setup planted | "He finds more than the plan has" |  |
+| 710-P7.2.b00.630.002 | convention 3 | Setup planted | "He tells her where the room is weak" |  |
+| 710-P7.2.b00.630.003 | backstage scene 4 | Setup planted | "The room has more ways in than the plan covers" |  |
+| 710-P7.2.b00.635.001 | speech and shot 2 | Setup returns | "steps out from behind it" |  |
+| 710-P7.2.b00.635.002 | speech and shot 6 | Setup returns | "There is a guard on it now" |  |
 | 710-P7.2.b00.610.001 | speech and shot 8 | Used | shown in full |  |
 | 710-P7.2.b00.610.002 | speech and shot 9 | Used |  |  |
 | 710-P7.2.b00.610.003 | speech and shot 10 | Used |  |  |
@@ -21,6 +21,7 @@ Beats and rulings, not finished pages.
 | 710-P7.2.b00.610.008 | hall afterward 2 | Used |  |  |
 | 710-P7.2.b00.610.009 | hall afterward 3 | Used |  |  |
 | 710-P7.2.b00.610.010 | hall afterward 4 | Used |  |  |
+| 710-P7.2.b00.640.001 | hall afterward 4 | Pays off | "It is the gap Ben flagged an hour ago" |  |
 | 710-P7.2.b00.610.011 | hall afterward 5 | Used |  |  |
 | 710-P7.2.b00.610.012 | hall afterward 6 | Used |  |  |
 | 710-P7.2.b00.610.013 | move 13 1a | Used | being here that night |  |

@@ -2,16 +2,18 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-P17.2.b00.630.001 | move 13 5a | Setup planted | the reader is not let in on who was calling |  |
+| 720-P17.2.b00.630.001 | move 13 5a | Setup planted | "The reader is not let in on who was calling" (named by Joe) |  |
 | 720-P17.2.b00.610.001 | move 14 5a | Used | the reader still does not know who it is |  |
+| 720-P17.2.b00.635.001 | move 14 5a | Setup returns | "The reader still does not know who it is" (named by Joe) |  |
 | 720-P17.2.b00.610.002 | Ruth and Tess confrontation 1 | Used |  |  |
 | 720-P17.2.b00.610.003 | Ruth and Tess confrontation 2 | Used |  |  |
-| 720-P17.2.b00.640.001 | Ruth and Tess confrontation 3 | Pays off | it was her father |  |
+| 720-P17.2.b00.640.001 | Ruth and Tess confrontation 3 | Pays off | "her father reached out" (named by Joe) |  |
 | 720-P17.2.b00.610.004 | Ruth and Tess confrontation 4 | Used |  |  |
+| 720-P17.2.b00.640.002 | Ruth and Tess confrontation 5 | Pays off | "inviting his daughter to the policeman's ball" (named by Joe) |  |
 
 ## Rulings (3)
 

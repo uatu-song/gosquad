@@ -2,11 +2,10 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P59.2.b00.630.001 | move 13 0 | Setup planted | why she does it |  |
 | 710-P59.2.b00.610.001 | move 13 1 | Used |  |  |
 | 710-P59.2.b00.610.002 | move 13 1a | Used |  |  |
 | 710-P59.2.b00.610.003 | move 13 1b | Used |  |  |

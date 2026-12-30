@@ -6,7 +6,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 250-P13.2.b00.635.001 | move 19 10 | Setup returns | the drone is out of range, so the line is dead |  |
+| 250-P13.2.b00.640.001 | move 19 10 | Pays off | "She touches the earpiece. Nothing" (reader's pick) |  |
 
 ## Rulings (1)
 
@@ -18,4 +18,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 250-P13.2.v00.630.001 | PROVISIONAL move 10 1 | Setup planted | shared in talk between them, the line is not written |  |
+| 250-P13.2.v00.630.001 | PROVISIONAL move 10 1 | Setup planted | "the only way the two of them can stay in contact" (named by Joe) |  |

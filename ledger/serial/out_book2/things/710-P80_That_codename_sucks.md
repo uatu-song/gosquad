@@ -6,7 +6,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P80.2.b00.630.001 | move 18 3a | Setup planted | she says it sucks |  |
+| 710-P80.2.b00.640.001 | move 18 3a | Pays off | "That codename sucks." |  |
 
 ## Rulings (3)
 

@@ -308,3 +308,8 @@ ryufaeris|710|Ryu's backstory with the FAERIS drones||backstory between Ryu
 jerichoscheme|710|Jericho's scheme across the books||scheme that he enacts/develops the scheme
 # added 2026-12-30 (B-0482)
 motherfaerissecret|720|Mother FAERIS is CADENS's dark secret, and Bourn is culpable||dark secret
+# added 2026-12-30 (B-0483 to B-0493); the names of unmask, ruthfear and squadback are in setups_b2.txt
++unmask||||unmask/unmasking/unmasked
++ruthfear||||losing people she loves/how much she loves him/Under Eidolon, Ruth panics/together they are unbeatable/Firas's reassurance
++squadback||||coalescing the squad/brings everyone together/come together
+nickfury|740|Nick Fury (Bourn as the stand-in)||Nick Fury

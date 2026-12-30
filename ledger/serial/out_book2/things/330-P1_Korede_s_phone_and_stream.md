@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Beats and rulings, not finished pages.
 | 330-P1.2.b03.610.004 | shot 3.1 | Used | match cut, one counter to another | Tess's phone, years ago |
 | 330-P1.2.b03.610.005 | debate 5 | Used | the stream, on her phone | Tess Whitford |
 | 330-P1.2.b00.610.006 | move 15 3 | Used | in the breast pocket with the lens out |  |
+| 330-P1.2.b00.630.001 | move 15 3 | Setup planted | "phone in his breast pocket with the lens out" |  |
 
 ## Rulings (3)
 

@@ -13,11 +13,13 @@ Beats and rulings, not finished pages.
 | 710-P9.2.r00.900.005 | B-0380 | Ruled | Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it. The team does not buy it and does not treat Tess differently. | Tess Whitford, Director Harriet Bourn, The shooter, no face shown |
 | 710-P9.2.r00.900.006 | B-0414, changed in part by B-0429, holding idea | Ruled | Offered as a maybe: Leah sneaks the phone call. She lifts her legs over her restrained wrists from behind her back to get them in front of her. When the call goes to voicemail she places them behind her again to avoid arousing suspicion. | Leah Turner |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## Ratified PROVISIONALLY, expected to change, counted apart (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P9.2.v00.630.001 | PROVISIONAL move 8 8 | Setup planted | knows exactly one group |  |
+| 710-P9.2.v00.630.001 | PROVISIONAL move 8 8 | Setup planted | "exactly one group of people who come and go like that" (reader's pick) |  |
 | 710-P9.2.v00.610.001 | PROVISIONAL move 11 3 | Used |  |  |
+| 710-P9.2.v00.630.002 | PROVISIONAL move 11 3 | Setup planted | "not all of them are in the building" (named by Joe) |  |
 | 710-P9.2.v00.610.002 | PROVISIONAL move 11 4 | Used | the team does not share it, it is Bourn's and maybe the reader's |  |
 | 710-P9.2.v00.610.003 | PROVISIONAL move 11 6 | Used | Bourn's and maybe the reader's, not the team's |  |
+| 710-P9.2.v00.635.001 | PROVISIONAL move 11 6 | Setup returns | "The suspicion is Bourn's, and maybe the reader's" (reader's pick) |  |

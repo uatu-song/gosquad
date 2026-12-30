@@ -2,11 +2,12 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P29.2.b04.610.001 | treatment 9 | Used |  |  |
+| 710-P29.2.b04.640.001 | treatment 9 | Pays off | "thinks they will nab her if she sets foot in HQ" (named by Joe) |  |
 
 ## Rulings (1)
 

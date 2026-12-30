@@ -2,15 +2,17 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P61.2.b00.630.001 | Ruth and Tess confrontation 5 | Setup planted |  |  |
+| 710-P61.2.b00.630.001 | Ruth and Tess confrontation 5 | Setup planted | "inviting his daughter to the policeman's ball" (named by Joe) |  |
 | 710-P61.2.b00.610.001 | Ruth and Tess confrontation 6 | Used |  |  |
 | 710-P61.2.b00.610.002 | dinner at Tess's 3 | Used |  |  |
 | 710-P61.2.b00.610.003 | dinner at Tess's 4 | Used | a way in |  |
-| 710-P61.2.b00.640.001 | dinner at Tess's 8 | Pays off | she says yes |  |
+| 710-P61.2.b00.635.001 | dinner at Tess's 5 | Setup returns | "Tess's reluctance" (named by Joe) |  |
+| 710-P61.2.b00.640.001 | dinner at Tess's 8 | Pays off | "three words about whether there is food" (named by Joe) |  |
+| 710-P61.2.b00.640.002 | move 15 1 | Pays off | "Tess in a dress" (reader's pick) |  |
 
 ## Rulings (2)
 

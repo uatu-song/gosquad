@@ -6,9 +6,9 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-P23.2.b00.630.001 | move 17 5 | Setup planted | we do not watch him do it |  |
-| 720-P23.2.b00.630.002 | move 17 5a | Setup planted | the reader is not shown who makes the call |  |
-| 720-P23.2.b00.635.001 | move 18 1 | Setup returns | the tip from nobody |  |
+| 720-P23.2.b00.630.001 | move 17 5 | Setup planted | "He does not need to hear the voicemail" (named by Joe) |  |
+| 720-P23.2.b00.630.002 | move 17 5a | Setup planted | "the squad gets a tip from nobody" (named by Joe) |  |
+| 720-P23.2.b00.635.001 | move 18 1 | Setup returns | "The tip from nobody" (reader's pick) |  |
 
 ## Rulings (3)
 

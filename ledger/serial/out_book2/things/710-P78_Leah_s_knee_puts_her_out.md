@@ -2,16 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P78.2.b00.630.001 | move 17 3a | Setup planted | her knee is jacked up |  |
-| 710-P78.2.b00.635.001 | move 17 4 | Setup returns |  |  |
-| 710-P78.2.b00.635.002 | move 17 4b | Setup returns |  |  |
-| 710-P78.2.b00.635.003 | move 18 3 | Setup returns | she cannot stand |  |
-| 710-P78.2.b00.640.001 | move 18 7 | Pays off | Leah is out |  |
-| 710-P78.2.b00.635.004 | move 19 1 | Setup returns |  |  |
+| 710-P78.2.b00.630.001 | move 17 3a | Setup planted | "A baton across the knee" |  |
+| 710-P78.2.b00.635.001 | move 17 4b | Setup returns | "presses on it" |  |
+| 710-P78.2.b00.635.002 | move 18 3 | Setup returns | "She cannot stand" |  |
+| 710-P78.2.b00.640.001 | move 18 7 | Pays off | "Leah is out" |  |
 
 ## Rulings (1)
 
