@@ -48,6 +48,16 @@ Joe: "Codify flashback". Tess's memory, years ago. Plants Firas's line as nonsen
 
 Theme tags (Claude's readings, not rulings): fear response NEW (3.2 freeze, 3.5 the line, 3.8 the jump); THM-AVOIDANCE-VS-ACTION (3.2, 3.7, 3.8); THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH (3.3 nobody calls to her, 3.6 Firas leaves her to it); THM-HOPE-AND-WHAT-SUSTAINS-IT (3.9, 3.10 the first post); THM-GRIEF-AND-HOW-TO-CARRY-IT (the whole chapter: Firas alive, placed right after the present-day win).
 
+## After the flashback: the debate (present day) — scene set by Joe 2026-12-30; shots NOT laid out
+
+Joe: chapter 3's flashback leads back into the present day, right after the Go Squad beat up the cops and saved the protesters. What is fixed:
+
+- A heated debate between everyone on the squad.
+- Some feel great about beating up Caledonia cops. One (probably Ben) thinks that, for once, the cops were just doing their jobs: stopping people from destroying the neighborhood.
+- Tess and Ruth side with each other against Ben.
+- Leah is the resident white moderate voice.
+- Victor is not there. He is one of the few protesters who did not avoid getting detained, so he needs to be bailed out of holding.
+
 ## Chapter 4 (move 2, present day) — scene set by Joe 2026-12-29; shots NOT laid out yet
 
 Rulings B-0236 to B-0241. What is fixed:

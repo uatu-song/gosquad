@@ -139,3 +139,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** Ballot mechanics are not needed on the page: Kain announces, and that is all that matters. He runs opposed, but it does not matter who the other candidate is; they don't stand a chance.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0289
+
+## 2026-12-30: After the ch3 flashback: the squad's debate (B-0292)
+
+**Joe, verbatim:** "okay, so what this tells me is that chapter 3 with the flashback should lead back into present day right after the go squad beat up the cops and saved the protesters, a heated debate between everyone; some on the squad feel great about beating up caledonia cops, but think for once, they're just doing their jobs; stopping people from destroying the neighborhood (probably Ben). Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there because he's one of the few protesters who didn't avoid getting detained so he needs to get bailed out of holding."
+
+**Ruled:** Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-BEN, ARCS:CHR-TESS, ARCS:CHR-RUTH, ARCS:CHR-LEAH, ARCS:CHR-VICTOR, REL:CHR-TESS+CHR-RUTH
