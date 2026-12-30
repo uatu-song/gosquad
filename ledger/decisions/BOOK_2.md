@@ -811,3 +811,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** How Korede ends up as her date: Tess balks, "No... I don't want... my dad doesn't know about..." and points to herself and Leta. Korede blurts "I'll go." (So Tess and Leta are together, and Chief Whitford does not know.)
 
 **Filed:** REL:CHR-TESS+CHR-LETA, ARCS:CHR-KOREDE, ARCS:CHR-TESS
+
+## 2026-12-30: Dinner: Leta's line about the chief (B-0391)
+
+**Joe, verbatim:** "Leta laughs. "The man has more of a problem with me than his daughter moonlighting as a stripper. Men.""
+
+**Ruled:** At the dinner Leta laughs and says: "The man has more of a problem with me than his daughter moonlighting as a stripper. Men." (Follows Tess's line that her father doesn't know about her and Leta.)
+
+**Filed:** ARCS:CHR-LETA, REL:CHR-TESS+CHR-LETA

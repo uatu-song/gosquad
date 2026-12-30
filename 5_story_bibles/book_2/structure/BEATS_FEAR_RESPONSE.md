@@ -329,6 +329,7 @@ Joe (B-0382): "Tess goes home--Leta joins her eventually. That scene can be conf
 4. Leta comes round to it slower, eating standing up. She does not like Tess on that man's arm. She likes not knowing less. "Go. Don't talk. Listen."
 5. THE SCRAMBLE. Tess has ignored him for days and just deleted the voicemail; now she has to say yes without it looking like anything. She drafts the text out loud, pacing with the phone, and the other two veto each one from the table: too nice, too sudden, since when do you say "lovely". What she sends in the end is three words about whether there is food.
 6. (Joe's lines, 2026-12-30, B-0390.) The sticking point is the plus-one. Tess: "No... I don't want... my dad doesn't know about..." and she points to herself and Leta. Korede blurts: "I'll go."
+7. (Joe's line, 2026-12-30, B-0391; given after the two above, whether it comes before or after Korede's blurt is not set.) Leta laughs. "The man has more of a problem with me than his daughter moonlighting as a stripper. Men."
 
 ### Move 15: the policeman's ball — PROPOSED, laid out by Claude 2026-12-30, not ratified
 
