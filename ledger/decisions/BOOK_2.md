@@ -505,3 +505,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Back to basics is not the squad doing it badly. They are still sharp, just out of some practice. The battlesuits are too clunky for it, so they switch back to their original suits, keeping the visor HUD and communicators. This is the place to start describing parkour moves not described before: the daredevil kind seen in online videos, scaling extreme heights, jumping from ridiculous heights and catching city infrastructure in unexpected ways to reach the ground safely. Joe may share clips; they are to be described using the writing style guides (fights, montages).
 
 **Filed:** book-level
+
+## 2026-12-30: Battle suit stripe colours tie the roof to the kettle (B-0344)
+
+**Joe, verbatim:** "match the stripping suits to colors that connect to the punchers, jumpers, and rushers from the opening protest scene--korede saw a blur of black battle suit striped with blue, red, green, etc."
+
+**Ruled:** In the opening protest scene Korede sees a blur of black battle suit striped with a colour (blue, red, green, etc.), one per member. When the suits come off on the roof in the debate, each suit's stripe colour matches, so the reader connects each person to the puncher, the jumper or the rusher from the kettle. Which colour belongs to whom, and which member is which, is not set.
+
+**Filed:** CHAPTERS:CH-2-02, CHAPTERS:CH-2-03
