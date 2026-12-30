@@ -70,8 +70,8 @@ def bookof(id,b):
 rows=[]   # order, slot, ref, key, concept, text, with. order[0]: 0 ratified shot, 1 ruling, 2 proposed beat, 3 provisionally ratified beat
 PO={'':0,'PROPOSED':2,'PROVISIONAL':3};PS2={0:'',1:'',2:'PROPOSED',3:'PROVISIONAL'}
 # sections of the beats file: words in the heading, tag letter, name, chapter it is filed under (0 = not set)
-SECT=[('The debate (MOVE 2','D','debate',3),('The treatment','R','treatment',4),('Leah bails Victor out','S','station',0),('Move 3 and move 4','C','convention',0),('Move 5: Geneva','N','backstage scene',0),('Move 6: the speech','H','speech and shot',0),('Move 7: Ahdia','W','rewind',0),('Move 6 and 7, the rest','A','hall afterward',0),('Move 8:','M8','move 8',0),('Move 9:','M9','move 9',0),('Move 10:','M10','move 10',0),('Move 11:','M11','move 11',0),('The tearing','T','tearing',0)]
-ORD=[str(i) for i in range(1,4)]+['D','R','S','C','N','H','W','A','M8','M9','M10','M11']+[str(i) for i in range(4,90)]+['T']
+SECT=[('The debate (MOVE 2','D','debate',3),('The treatment','R','treatment',4),('Leah bails Victor out','S','station',0),('Move 3 and move 4','C','convention',0),('Move 5: Geneva','N','backstage scene',0),('Move 6: the speech','H','speech and shot',0),('Move 7: Ahdia','W','rewind',0),('Move 6 and 7, the rest','A','hall afterward',0),('Move 8:','M8','move 8',0),('Move 9:','M9','move 9',0),('Move 10:','M10','move 10',0),('Move 11:','M11','move 11',0),('Move 12:','M12','move 12',0),('The tearing','T','tearing',0)]
+ORD=[str(i) for i in range(1,4)]+['D','R','S','C','N','H','W','A','M8','M9','M10','M11','M12']+[str(i) for i in range(4,90)]+['T']
 BEATS={2:'../../5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md'}   # a later book: add its beats file here, its headings to SECT, tags/bN_beats.txt and tags/craft_bN/
 want=[];ST={};INFO={};seen=set();nb=npr=npv=0
 if N in BEATS:

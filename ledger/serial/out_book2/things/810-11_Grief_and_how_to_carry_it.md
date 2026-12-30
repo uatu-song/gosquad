@@ -30,3 +30,9 @@ Beats and rulings, not finished pages.
 | 810-11.2.v00.800.003 | PROVISIONAL move 9 6d | Theme | the room is full of Firas | The Go Squad |
 | 810-11.2.v00.800.004 | PROVISIONAL move 9 8 | Theme | keeps the page in a sleeve | Director Harriet Bourn |
 | 810-11.2.v00.800.005 | PROVISIONAL move 10 3 | Theme | trained not to show it | CADENS staff |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-11.2.p00.800.001 | PROPOSED move 12 5 | Theme | the crowd around the shrine | The people of Caledonia crying over Geneva's death |

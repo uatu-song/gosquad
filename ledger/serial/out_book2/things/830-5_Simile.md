@@ -23,3 +23,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 830-5.2.v00.650.001 | PROVISIONAL move 9 6 | Occurs | so fast it reads as one fall |  |
 | 830-5.2.v00.650.002 | PROVISIONAL move 9 6b | Occurs | flat as a plank |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-5.2.p00.650.001 | PROPOSED move 12 6 | Occurs | the way you look at a word you have misspelled |  |

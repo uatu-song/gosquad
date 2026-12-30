@@ -143,6 +143,8 @@ e b_ruthhired 2020.060 order | In Firas's office Bourn asks Ruth for help and ma
 day 2030 order | Ruth's first visit to CADENS | after M9; the day is not stated
 e b_firstday 2030.010 order | Ruth's first day inside CADENS, knowing why | M10 1 to 3
  s M10:1-3
+e b_hello 2030.005~2030.020 span | Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening | M10 3a; where in the move is not set (B-0377)
+ s M10:3a-3a =ruth,bourn,tess
 e b_caseseized 2030.020 order | The chief takes the hall; Ruth sees it on the screens, Tess through a window | M10 4 and 5
  s M10:4-5
  m M11:7-7
@@ -152,6 +154,15 @@ e b_jericho 2040.010 order | Jericho explains that only the drones could do it |
  t M11:6-7 =ruth,ben,tess,leah,victor
 e b_sayit 2040.020 order | On a night roof run nobody will say it to Tess | M11 6 "night"
  s M11:6-7 +leah,victor
+day 2050 order | Kain's rally | M12 1 "early"; after the night run, which M12 3 calls last night
+e b_checkup 2050.010 order | Ruth checks on Ahdia and finds her worse | M12 1; Ruth's day at CADENS is behind her
+ s M12:1-1
+e b_rally 2050.020 order | Kain names the Go Squad terrorists at a rally; the squad watches from the roofs | M12 2 and 3
+ s M12:2-3 +tess,leah,ben,victor,ruth
+e b_roofchase 2050.030 order | Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine | M12 4 and 5
+ s M12:4-5 +ruth,tess,leah,ben,victor
+e b_watchesmuted 2050.020~2050.040 span | Ahdia alone watches the same speech with the sound off | M12 6; the speech is still on
+ s M12:6-6
 
 + v_firasdies
  m R:1-1

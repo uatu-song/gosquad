@@ -27,7 +27,7 @@ Beats and rulings, not finished pages.
 | 830-4.2.b00.650.019 | hall afterward 8 | Occurs | a guest who fainted |  |
 | 830-4.2.b00.650.020 | tearing 5 | Occurs | there is nothing there |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (10)
+## Ratified PROVISIONALLY, expected to change, counted apart (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -37,7 +37,15 @@ Beats and rulings, not finished pages.
 | 830-4.2.v00.650.004 | PROVISIONAL move 9 3 | Occurs | a man who should be dead ask for their vote |  |
 | 830-4.2.v00.650.005 | PROVISIONAL move 9 6b | Occurs | The two who disagree loudest still move as one thing |  |
 | 830-4.2.v00.650.006 | PROVISIONAL move 10 3 | Occurs | everybody in it trained not to show it |  |
-| 830-4.2.v00.650.007 | PROVISIONAL move 10 4 | Occurs | Kain, praising the chief by first name |  |
-| 830-4.2.v00.650.008 | PROVISIONAL move 11 2 | Occurs | He treats it as a lovely problem |  |
-| 830-4.2.v00.650.009 | PROVISIONAL move 11 6 | Occurs | Everyone works hard at not looking at Tess |  |
-| 830-4.2.v00.650.010 | PROVISIONAL move 11 7 | Occurs | having a quiet night for once |  |
+| 830-4.2.v00.650.007 | PROVISIONAL move 10 3a | Occurs | Ruth and Tess think they are being sneaky |  |
+| 830-4.2.v00.650.008 | PROVISIONAL move 10 4 | Occurs | Kain, praising the chief by first name |  |
+| 830-4.2.v00.650.009 | PROVISIONAL move 11 2 | Occurs | He treats it as a lovely problem |  |
+| 830-4.2.v00.650.010 | PROVISIONAL move 11 6 | Occurs | Everyone works hard at not looking at Tess |  |
+| 830-4.2.v00.650.011 | PROVISIONAL move 11 7 | Occurs | having a quiet night for once |  |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-4.2.p00.650.001 | PROPOSED move 12 3 | Occurs | not smooth today |  |
+| 830-4.2.p00.650.002 | PROPOSED move 12 5 | Occurs | going down, not across |  |

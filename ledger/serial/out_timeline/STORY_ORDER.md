@@ -8,9 +8,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 26 | 8 |  | 34 |
-| PROVISIONAL |  | 16 | 2 |  | 18 |
-| PROPOSED |  |  |  |  | 0 |
-| ruling only |  |  | 3 | 16 | 19 |
+| PROVISIONAL |  | 16 | 3 |  | 19 |
+| PROPOSED |  | 3 | 1 |  | 4 |
+| ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1509,6 +1509,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.2030 Ruth's first visit to CADENS
 
+**T5.2030.005~2030.020** Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening (920-P78; somewhere between; PROVISIONAL)
+- Placed by: M10 3a; where in the move is not set (B-0377)
+- Shown: Book 2 move 10 3a PROVISIONAL (Ruth Carter, Director Harriet Bourn, Tess Whitford)
+
 **T5.2030.010** Ruth's first day inside CADENS, knowing why (920-P69; before/after only; PROVISIONAL)
 - Placed by: M10 1 to 3
 - Shown: Book 2 move 10 1-3 PROVISIONAL (Ruth Carter, Tess Whitford, CADENS staff, Howitzer, CADENS operative, Greyhound, CADENS operative, Mercury, CADENS operative)
@@ -1528,6 +1532,28 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2040.020** On a night roof run nobody will say it to Tess (920-P60; before/after only; PROVISIONAL)
 - Placed by: M11 6 "night"
 - Shown: Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+
+**T5.2040.020~2050.010** Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island (920-P73; somewhere between)
+- Placed by: the night of move 12, kept from the reader until Book 3
+- Rulings: B-0147, B-0217
+
+## T5.2050 Kain's rally
+
+**T5.2050.010** Ruth checks on Ahdia and finds her worse (920-P74; before/after only; PROPOSED)
+- Placed by: M12 1; Ruth's day at CADENS is behind her
+- Shown: Book 2 move 12 1 PROPOSED (Ruth Carter, Ahdia Bacchus)
+
+**T5.2050.020** Kain names the Go Squad terrorists at a rally; the squad watches from the roofs (920-P75; before/after only; PROPOSED)
+- Placed by: M12 2 and 3
+- Shown: Book 2 move 12 2-3 PROPOSED (Kain's private security at the rally, Victor Hernandez, Leah Turner, Ben Bukowski, Harding Kain, The crowd at Kain's rally, Tess Whitford, Ruth Carter)
+
+**T5.2050.020~2050.040** Ahdia alone watches the same speech with the sound off (920-P77; somewhere between; PROPOSED)
+- Placed by: M12 6; the speech is still on
+- Shown: Book 2 move 12 6 PROPOSED (Ahdia Bacchus)
+
+**T5.2050.030** Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine (920-P76; before/after only; PROPOSED)
+- Placed by: M12 4 and 5
+- Shown: Book 2 move 12 4-5 PROPOSED (Kain's private security at the rally, Harding Kain, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
 ## T5.2900
 

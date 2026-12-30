@@ -42,3 +42,10 @@ Beats and rulings, not finished pages.
 | 630-1.2.v00.650.025 | PROVISIONAL move 10 1 | Occurs | on a line of her own along rooftops and rail tops | Sprint or running line, Tess Whitford |
 | 630-1.2.v00.650.026 | PROVISIONAL move 10 5 | Occurs | mid-stride along a parapet | Balance, Tess Whitford |
 | 630-1.2.v00.650.027 | PROVISIONAL move 11 6 | Occurs | strung out in a line | Sprint or running line, The Go Squad |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 630-1.2.p00.650.001 | PROPOSED move 12 4 | Occurs | a roof run with people chasing them | Sprint or running line, The Go Squad |
+| 630-1.2.p00.650.002 | PROPOSED move 12 5 | Occurs | a descent, each a different way | Drop, The Go Squad |

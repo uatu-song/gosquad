@@ -6,7 +6,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 460-P1.3.r00.900.001 | B-0147 | Ruled | Book 3 reveals that Ahdia tried to take Kain, but it was a decoy that melted into a puddle when brought to the island. | Ahdia Bacchus, Kain has copies of himself, Harding Kain |
+| 460-P1.3.r00.900.001 | B-0147 | Ruled | Book 3 reveals that Ahdia tried to take Kain, but it was a decoy that melted into a puddle when brought to the island. | Ahdia Bacchus, Kain has copies of himself, Harding Kain, Ahdia tries to take Kain and gets a decoy, Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island |
 | 460-P1.3.r00.900.002 | B-0349 | Ruled | In Book 3 Ahdia has explaining to do (the island and her secret campaign). Her explanation is both expected of her and unexpected of stories in general. It is not just a gag: it plays a pivotal role in undercutting Eidolon in a climactic scene. How it undercuts Eidolon is not stated here. (Connects to B-0168: Eidolon is neutralized by Ahdia's dictator show airing on all screens at the Book 3 climax, and to Joe's Dec 20 note that the island broadcast is a late arriving unexpected save.) | Ahdia Bacchus, Eidolon |
 | 460-P1.3.r00.900.003 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Ahdia Bacchus |
 | 460-P1.3.r00.900.004 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Ahdia Bacchus, Kain has copies of himself |

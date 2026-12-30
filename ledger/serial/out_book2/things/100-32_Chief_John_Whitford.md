@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 100-32.2.b03.500.001 | debate 9 | Relationship | in bed with him | Harding Kain |
 | 100-32.2.b03.610.001 | debate 9 | Used | the police chief |  |
 
-## Rulings (8)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Beats and rulings, not finished pages.
 | 100-32.2.r00.900.006 | B-0211 | Ruled | The conspiracy (Jericho, the Kains, SecDef, Whitford and the rest) is named for planning only. The narrative does not reveal the machinations; it shows the blindness of the characters being put through them. | Harding Kain, Dr. Jericho, The Secretary of Defense |
 | 100-32.2.r00.900.007 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
 | 100-32.2.r00.900.008 | B-0222 | Ruled | The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163. | Tess Whitford, Harding Kain, The Secretary of Defense, The policeman's ball |
+| 100-32.2.r00.900.009 | B-0377 | Ruled | At some point inside CADENS, Bourn surprises Ruth as she leaves her behind in a room: "And tell Ms. Whitford I say hello." Ruth and Tess think they are being sneaky. Ruth is surprised at first, then says "I . . . will." Where in the move it sits is not set. | Director Harriet Bourn, Ruth Carter, Tess Whitford, CADENS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (6)
 
@@ -32,3 +33,10 @@ Beats and rulings, not finished pages.
 | 100-32.2.v00.500.002 | PROVISIONAL move 10 5 | Relationship | father and daughter | Tess Whitford |
 | 100-32.2.v00.610.001 | PROVISIONAL move 10 5 | Used | on TV |  |
 | 100-32.2.v00.610.002 | PROVISIONAL move 11 7 | Used | on TV |  |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-32.2.p00.500.001 | PROPOSED move 12 3 | Relationship | first name | Harding Kain |
+| 100-32.2.p00.610.001 | PROPOSED move 12 3 | Used | the chief he asks |  |

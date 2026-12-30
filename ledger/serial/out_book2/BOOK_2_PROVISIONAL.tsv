@@ -558,6 +558,29 @@ code	thing	concept	source	what	with	story time	tells of
 830-4.2.v00.650.006	Irony (words or situation)	Occurs	PROVISIONAL move 10 3	everybody in it trained not to show it		T5.2030.010	
 190-16.2.v00.800.001	CADENS staff	Theme	PROVISIONAL move 10 3	trained not to show it	Grief and how to carry it	T5.2030.010	
 810-11.2.v00.800.005	Grief and how to carry it	Theme	PROVISIONAL move 10 3	trained not to show it	CADENS staff	T5.2030.010	
+100-2.2.v00.240.003	Ruth Carter	Mind	PROVISIONAL move 10 3a	think they are being sneaky	Tess Whitford	T5.2030.005~2030.020	
+100-19.2.v00.240.002	Tess Whitford	Mind	PROVISIONAL move 10 3a	think they are being sneaky	Ruth Carter	T5.2030.005~2030.020	
+100-2.2.v00.240.004	Ruth Carter	Mind	PROVISIONAL move 10 3a	surprised		T5.2030.005~2030.020	
+100-55.2.v00.400.004	Director Harriet Bourn	Speaks	PROVISIONAL move 10 3a	"And tell Ms. Whitford I say hello."		T5.2030.005~2030.020	
+100-2.2.v00.400.008	Ruth Carter	Speaks	PROVISIONAL move 10 3a	"I . . . will."		T5.2030.005~2030.020	
+100-2.2.v00.500.012	Ruth Carter	Relationship	PROVISIONAL move 10 3a	Bourn lets her know she knows	Director Harriet Bourn	T5.2030.005~2030.020	
+100-55.2.v00.500.007	Director Harriet Bourn	Relationship	PROVISIONAL move 10 3a	Bourn lets her know she knows	Ruth Carter	T5.2030.005~2030.020	
+100-2.2.v00.500.013	Ruth Carter	Relationship	PROVISIONAL move 10 3a	in it together	Tess Whitford	T5.2030.005~2030.020	
+100-19.2.v00.500.001	Tess Whitford	Relationship	PROVISIONAL move 10 3a	in it together	Ruth Carter	T5.2030.005~2030.020	
+100-55.2.v00.600.005	Director Harriet Bourn	Acts	PROVISIONAL move 10 3a	leaves Ruth behind in a room		T5.2030.005~2030.020	
+440-2.2.v00.610.005	The CADENS facility as a whole	Used	PROVISIONAL move 10 3a	a room there, where in the move is not set		T5.2030.005~2030.020	
+100-19.2.v00.610.002	Tess Whitford	Used	PROVISIONAL move 10 3a	named to Ruth's face		T5.2030.005~2030.020	
+250-17.2.v00.610.002	The squad's earpieces	Used	PROVISIONAL move 10 3a			T5.2030.005~2030.020	
+710-P18.2.v00.610.009	Ruth investigates inside CADENS	Used	PROVISIONAL move 10 3a			T5.2030.005~2030.020	
+100-55.2.v00.620.003	Director Harriet Bourn	Knows	PROVISIONAL move 10 3a	Tess is listening		T5.2030.005~2030.020	
+830-4.2.v00.650.007	Irony (words or situation)	Occurs	PROVISIONAL move 10 3a	Ruth and Tess think they are being sneaky		T5.2030.005~2030.020	
+820-12.2.v00.650.003	Deadpan and dry wit	Occurs	PROVISIONAL move 10 3a	And tell Ms. Whitford I say hello	Director Harriet Bourn	T5.2030.005~2030.020	
+820-1.2.v00.650.004	All jokes	Occurs	PROVISIONAL move 10 3a	And tell Ms. Whitford I say hello (Deadpan and dry wit)	Director Harriet Bourn	T5.2030.005~2030.020	
+920-P78.2.v00.650.001	Event: Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening	Occurs	PROVISIONAL move 10 3a		Ruth Carter, Director Harriet Bourn, Tess Whitford	T5.2030.005~2030.020	
+100-2.2.v00.800.006	Ruth Carter	Theme	PROVISIONAL move 10 3a	they think they are being sneaky	Tess Whitford, Secrets and their cost	T5.2030.005~2030.020	
+100-19.2.v00.800.001	Tess Whitford	Theme	PROVISIONAL move 10 3a	they think they are being sneaky	Ruth Carter, Secrets and their cost	T5.2030.005~2030.020	
+810-4.2.v00.800.004	Secrets and their cost	Theme	PROVISIONAL move 10 3a	they think they are being sneaky	Ruth Carter, Tess Whitford	T5.2030.005~2030.020	
+100-55.2.v00.860.001	Director Harriet Bourn	Makes a joke	PROVISIONAL move 10 3a	And tell Ms. Whitford I say hello	Deadpan and dry wit	T5.2030.005~2030.020	
 180-1.2.v00.120.001	THE POLICE, everything	In this class	PROVISIONAL move 10 4		Chief John Whitford, Caledonia Police (CCPD), Whitford is on Kain's payroll	T5.2030.020	
 180-4.2.v00.120.001	TRIOMF and what Kain runs through it, everything	In this class	PROVISIONAL move 10 4		Whitford is on Kain's payroll	T5.2030.020	
 100-23.2.v00.400.002	Harding Kain	Speaks	PROVISIONAL move 10 4	praises the chief by first name		T5.2030.020	
@@ -570,10 +593,10 @@ code	thing	concept	source	what	with	story time	tells of
 520-5.2.v00.610.004	CADENS	Used	PROVISIONAL move 10 4	federal partners shown the door		T5.2030.020	
 720-17.2.v00.610.001	Whitford is on Kain's payroll	Used	PROVISIONAL move 10 4			T5.2030.020	
 410-P5.2.v00.610.001	The convention center	Used	PROVISIONAL move 10 4			T5.2030.020	
-440-2.2.v00.610.005	The CADENS facility as a whole	Used	PROVISIONAL move 10 4			T5.2030.020	
+440-2.2.v00.610.006	The CADENS facility as a whole	Used	PROVISIONAL move 10 4			T5.2030.020	
 820-2.2.v00.650.001	Satire (police, media, politics, bureaucracy)	Occurs	PROVISIONAL move 10 4	Federal partners thanked and shown the door	The narration, as a joke teller	T5.2030.020	
-820-1.2.v00.650.004	All jokes	Occurs	PROVISIONAL move 10 4	Federal partners thanked and shown the door (Satire (police, media, politics, bureaucracy))	The narration, as a joke teller	T5.2030.020	
-830-4.2.v00.650.007	Irony (words or situation)	Occurs	PROVISIONAL move 10 4	Kain, praising the chief by first name		T5.2030.020	
+820-1.2.v00.650.005	All jokes	Occurs	PROVISIONAL move 10 4	Federal partners thanked and shown the door (Satire (police, media, politics, bureaucracy))	The narration, as a joke teller	T5.2030.020	
+830-4.2.v00.650.008	Irony (words or situation)	Occurs	PROVISIONAL move 10 4	Kain, praising the chief by first name		T5.2030.020	
 920-P58.2.v00.650.001	Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window	Occurs	PROVISIONAL move 10 4	4 to 5	Chief John Whitford, Harding Kain, Tess Whitford, Ruth Carter	T5.2030.020	
 100-32.2.v00.800.001	Chief John Whitford	Theme	PROVISIONAL move 10 4	takes the hall and everything in it	Impunity of the powerful	T5.2030.020	
 810-15.2.v00.800.002	Impunity of the powerful	Theme	PROVISIONAL move 10 4	takes the hall and everything in it	Chief John Whitford	T5.2030.020	
@@ -584,7 +607,7 @@ code	thing	concept	source	what	with	story time	tells of
 620-1.2.v00.300.008	Parkour and freerunning	Uses ability	PROVISIONAL move 10 5	mid-stride along a parapet	Tess Whitford	T5.2030.020	
 100-19.2.v00.320.005	Tess Whitford	Parkour move	PROVISIONAL move 10 5	mid-stride along a parapet	Balance	T5.2030.020	
 100-19.2.v00.400.002	Tess Whitford	Speaks	PROVISIONAL move 10 5	"That's my dad."		T5.2030.020	
-100-19.2.v00.500.001	Tess Whitford	Relationship	PROVISIONAL move 10 5	father and daughter	Chief John Whitford	T5.2030.020	
+100-19.2.v00.500.002	Tess Whitford	Relationship	PROVISIONAL move 10 5	father and daughter	Chief John Whitford	T5.2030.020	
 100-32.2.v00.500.002	Chief John Whitford	Relationship	PROVISIONAL move 10 5	father and daughter	Tess Whitford	T5.2030.020	
 100-19.2.v00.600.001	Tess Whitford	Acts	PROVISIONAL move 10 5	stops dead on the edge		T5.2030.020	
 100-2.2.v00.600.011	Ruth Carter	Acts	PROVISIONAL move 10 5	keeps walking		T5.2030.020	
@@ -593,30 +616,30 @@ code	thing	concept	source	what	with	story time	tells of
 710-P45.2.v00.610.002	Caledonia PD takes over the convention hall case	Used	PROVISIONAL move 10 5			T5.2030.020	
 100-32.2.v00.610.001	Chief John Whitford	Used	PROVISIONAL move 10 5	on TV		T5.2030.020	
 720-9.2.v00.610.001	Tess is the Police Chief's daughter	Used	PROVISIONAL move 10 5			T5.2030.020	
-250-17.2.v00.610.002	The squad's earpieces	Used	PROVISIONAL move 10 5			T5.2030.020	
+250-17.2.v00.610.003	The squad's earpieces	Used	PROVISIONAL move 10 5			T5.2030.020	
 830-18.2.v00.650.002	Cliffhanger or closing hook	Occurs	PROVISIONAL move 10 5	Ruth keeps walking		T5.2030.020	
 630-16.2.v00.650.003	Balance	Occurs	PROVISIONAL move 10 5	mid-stride along a parapet	Tess Whitford	T5.2030.020	
 630-1.2.v00.650.026	All parkour and freerunning moves	Occurs	PROVISIONAL move 10 5	mid-stride along a parapet	Balance, Tess Whitford	T5.2030.020	
 830-1.2.v00.650.002	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	PROVISIONAL move 10 5	sees the same press conference through somebody's window		T5.2030.020	
 100-22.2.v00.200.001	Dr. Jericho	Fact	PROVISIONAL move 11 1	hired by Bourn after last year		T5.2040.010	
 100-22.2.v00.210.001	Dr. Jericho	Looks	PROVISIONAL move 11 1	rumpled, kind		T5.2040.010	
-100-2.2.v00.500.012	Ruth Carter	Relationship	PROVISIONAL move 11 1		Dr. Jericho	T5.2040.010	
+100-2.2.v00.500.014	Ruth Carter	Relationship	PROVISIONAL move 11 1		Dr. Jericho	T5.2040.010	
 100-22.2.v00.500.001	Dr. Jericho	Relationship	PROVISIONAL move 11 1		Ruth Carter	T5.2040.010	
 100-66.2.v00.600.002	Dr. Ryu Matsuda	Acts	PROVISIONAL move 11 1	introduces them		T5.2040.010	
 100-22.2.v00.600.001	Dr. Jericho	Acts	PROVISIONAL move 11 1	offers the good chair		T5.2040.010	
 440-P2.2.v00.610.001	The glass-sided lab where Jericho works	Used	PROVISIONAL move 11 1			T5.2040.010	
-710-P18.2.v00.610.009	Ruth investigates inside CADENS	Used	PROVISIONAL move 11 1			T5.2040.010	
+710-P18.2.v00.610.010	Ruth investigates inside CADENS	Used	PROVISIONAL move 11 1			T5.2040.010	
 840-1.2.v00.650.004	All point-of-view stretches	Occurs	PROVISIONAL move 11 1	Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326)	Narrator outside any one person, or moving between people	T5.2040.010	
 920-P59.2.v00.650.001	Event: Jericho explains that only the drones could do it	Occurs	PROVISIONAL move 11 1	1 to 5	Dr. Ryu Matsuda, Dr. Jericho, Ruth Carter, Tess Whitford	T5.2040.010	
 910-1.2.v00.700.006	The story clock	Time	PROVISIONAL move 11 1	last year		T5.2040.010	
 840-2.2.v00.850.004	Narrator outside any one person, or moving between people	Holds point of view	PROVISIONAL move 11 1	lines 1 to 7; third person omniscient (B-0326)		T5.2040.010	
-100-2.2.v00.400.008	Ruth Carter	Speaks	PROVISIONAL move 11 2	asks sideways, with no cover story, how a person gets into a sealed room and out		T5.2040.010	T5.2010.100 (920-P47)
+100-2.2.v00.400.009	Ruth Carter	Speaks	PROVISIONAL move 11 2	asks sideways, with no cover story, how a person gets into a sealed room and out		T5.2040.010	T5.2010.100 (920-P47)
 100-22.2.v00.400.001	Dr. Jericho	Speaks	PROVISIONAL move 11 2	treats it as a lovely problem		T5.2040.010	T5.2010.100 (920-P47)
 350-P8.2.v00.610.001	Jericho's drawing on the glass	Used	PROVISIONAL move 11 2			T5.2040.010	T5.2010.100 (920-P47)
-710-P18.2.v00.610.010	Ruth investigates inside CADENS	Used	PROVISIONAL move 11 2			T5.2040.010	T5.2010.100 (920-P47)
+710-P18.2.v00.610.011	Ruth investigates inside CADENS	Used	PROVISIONAL move 11 2			T5.2040.010	T5.2010.100 (920-P47)
 720-P2.2.v00.610.004	Who shot Geneva: the reader isn't told	Used	PROVISIONAL move 11 2			T5.2040.010	T5.2010.100 (920-P47)
 440-P2.2.v00.610.002	The glass-sided lab where Jericho works	Used	PROVISIONAL move 11 2			T5.2040.010	T5.2010.100 (920-P47)
-830-4.2.v00.650.008	Irony (words or situation)	Occurs	PROVISIONAL move 11 2	He treats it as a lovely problem		T5.2040.010	T5.2010.100 (920-P47)
+830-4.2.v00.650.009	Irony (words or situation)	Occurs	PROVISIONAL move 11 2	He treats it as a lovely problem		T5.2040.010	T5.2010.100 (920-P47)
 920-P47.2.v00.660.006	Event: Geneva is shot, and this time it holds	Told of	PROVISIONAL move 11 2	2 to 3	Ruth Carter, Dr. Jericho, Tess Whitford	T5.2040.010	T5.2010.100 (920-P47)
 100-22.2.v00.400.002	Dr. Jericho	Speaks	PROVISIONAL move 11 3	nobody can, except by the drones		T5.2040.010	T5.2010.100 (920-P47)
 720-P1.2.v00.610.002	The hint that FAERIS drones were used	Used	PROVISIONAL move 11 3			T5.2040.010	T5.2010.100 (920-P47)
@@ -626,15 +649,15 @@ code	thing	concept	source	what	with	story time	tells of
 710-P9.2.v00.610.001	Suspicion falls on Tess	Used	PROVISIONAL move 11 3			T5.2040.010	T5.2010.100 (920-P47)
 100-22.2.v00.620.001	Dr. Jericho	Knows	PROVISIONAL move 11 3	how many there are		T5.2040.010	T5.2010.100 (920-P47)
 830-15.2.v00.650.007	Foreshadowing	Occurs	PROVISIONAL move 11 3	not all of them are in the building		T5.2040.010	T5.2010.100 (920-P47)
-100-2.2.v00.500.013	Ruth Carter	Relationship	PROVISIONAL move 11 4	neither speaks	Tess Whitford	T5.2040.010	
-100-19.2.v00.500.002	Tess Whitford	Relationship	PROVISIONAL move 11 4	neither speaks	Ruth Carter	T5.2040.010	
+100-2.2.v00.500.015	Ruth Carter	Relationship	PROVISIONAL move 11 4	neither speaks	Tess Whitford	T5.2040.010	
+100-19.2.v00.500.003	Tess Whitford	Relationship	PROVISIONAL move 11 4	neither speaks	Ruth Carter	T5.2040.010	
 710-P9.2.v00.610.002	Suspicion falls on Tess	Used	PROVISIONAL move 11 4			T5.2040.010	
-250-17.2.v00.610.003	The squad's earpieces	Used	PROVISIONAL move 11 4			T5.2040.010	
+250-17.2.v00.610.004	The squad's earpieces	Used	PROVISIONAL move 11 4			T5.2040.010	
 100-2.2.v00.620.005	Ruth Carter	Knows	PROVISIONAL move 11 4	does the arithmetic		T5.2040.010	
 100-19.2.v00.620.001	Tess Whitford	Knows	PROVISIONAL move 11 4	has heard all of it		T5.2040.010	
 830-14.2.v00.650.005	Dramatic irony (the reader knows more than a character)	Occurs	PROVISIONAL move 11 4	Neither speaks		T5.2040.010	
-100-19.2.v00.800.001	Tess Whitford	Theme	PROVISIONAL move 11 4	neither speaks	Secrets and their cost	T5.2040.010	
-810-4.2.v00.800.004	Secrets and their cost	Theme	PROVISIONAL move 11 4	neither speaks	Tess Whitford	T5.2040.010	
+100-19.2.v00.800.002	Tess Whitford	Theme	PROVISIONAL move 11 4	neither speaks	Secrets and their cost	T5.2040.010	
+810-4.2.v00.800.005	Secrets and their cost	Theme	PROVISIONAL move 11 4	neither speaks	Tess Whitford	T5.2040.010	
 100-22.2.v00.240.001	Dr. Jericho	Mind	PROVISIONAL move 11 5	hopes Ahdia is resting		T5.2040.010	
 100-22.2.v00.600.002	Dr. Jericho	Acts	PROVISIONAL move 11 5	walks her out and holds the door		T5.2040.010	
 100-12.2.v00.610.002	Ahdia Bacchus	Used	PROVISIONAL move 11 5			T5.2040.010	
@@ -647,8 +670,8 @@ code	thing	concept	source	what	with	story time	tells of
 510-1.2.v00.300.002	The Go Squad	Uses ability	PROVISIONAL move 11 6	strung out in a line	Parkour and freerunning	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 620-1.2.v00.300.009	Parkour and freerunning	Uses ability	PROVISIONAL move 11 6	strung out in a line	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 510-1.2.v00.320.001	The Go Squad	Parkour move	PROVISIONAL move 11 6	strung out in a line	Sprint or running line	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-100-2.2.v00.400.009	Ruth Carter	Speaks	PROVISIONAL move 11 6	tells them what the expert said, between landings		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-100-19.2.v00.500.003	Tess Whitford	Relationship	PROVISIONAL move 11 6	he looks	Ben Bukowski	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+100-2.2.v00.400.010	Ruth Carter	Speaks	PROVISIONAL move 11 6	tells them what the expert said, between landings		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+100-19.2.v00.500.004	Tess Whitford	Relationship	PROVISIONAL move 11 6	he looks	Ben Bukowski	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 100-16.2.v00.500.004	Ben Bukowski	Relationship	PROVISIONAL move 11 6	he looks	Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 510-1.2.v00.600.006	The Go Squad	Acts	PROVISIONAL move 11 6	don't look at Tess, don't take the gap beside her		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 100-16.2.v00.600.003	Ben Bukowski	Acts	PROVISIONAL move 11 6	looks		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
@@ -662,7 +685,7 @@ code	thing	concept	source	what	with	story time	tells of
 850-P6.2.v00.650.001	Scene: A night roof run where nobody will say it to Tess	Occurs	PROVISIONAL move 11 6	lines 6 to 7	The Go Squad, Ruth Carter, Ben Bukowski, Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 850-3.2.v00.650.003	Runs and traversals	Occurs	PROVISIONAL move 11 6	A night roof run where nobody will say it to Tess, lines 6 to 7	The Go Squad, Ruth Carter, Ben Bukowski, Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 850-1.2.v00.650.003	All action scenes	Occurs	PROVISIONAL move 11 6	A night roof run where nobody will say it to Tess, lines 6 to 7	The Go Squad, Ruth Carter, Ben Bukowski, Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-830-4.2.v00.650.009	Irony (words or situation)	Occurs	PROVISIONAL move 11 6	Everyone works hard at not looking at Tess		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+830-4.2.v00.650.010	Irony (words or situation)	Occurs	PROVISIONAL move 11 6	Everyone works hard at not looking at Tess		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 630-2.2.v00.650.003	Sprint or running line	Occurs	PROVISIONAL move 11 6	strung out in a line	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 630-1.2.v00.650.027	All parkour and freerunning moves	Occurs	PROVISIONAL move 11 6	strung out in a line	Sprint or running line, The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 920-P60.2.v00.650.001	Event: On a night roof run nobody will say it to Tess	Occurs	PROVISIONAL move 11 6	6 to 7	Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
@@ -674,7 +697,7 @@ code	thing	concept	source	what	with	story time	tells of
 810-13.2.v00.800.003	Team and chosen family	Theme	PROVISIONAL move 11 6	everyone works hard at not looking	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 180-1.2.v00.120.003	THE POLICE, everything	In this class	PROVISIONAL move 11 7		Chief John Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 100-19.2.v00.400.003	Tess Whitford	Speaks	PROVISIONAL move 11 7	"Say it."		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-100-19.2.v00.500.004	Tess Whitford	Relationship	PROVISIONAL move 11 7	apart from them	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
+100-19.2.v00.500.005	Tess Whitford	Relationship	PROVISIONAL move 11 7	apart from them	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 510-1.2.v00.500.001	The Go Squad	Relationship	PROVISIONAL move 11 7	apart from them	Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 100-19.2.v00.600.002	Tess Whitford	Acts	PROVISIONAL move 11 7	stops on a parapet and lets them run on		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 510-1.2.v00.600.007	The Go Squad	Acts	PROVISIONAL move 11 7	nobody says it, four people on four different roofs		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
@@ -686,7 +709,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P9.2.v00.610.004	Suspicion falls on Tess	Used	PROVISIONAL move 11 7			T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 710-P45.2.v00.610.003	Caledonia PD takes over the convention hall case	Used	PROVISIONAL move 11 7			T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 830-20.2.v00.650.009	Symbol	Occurs	PROVISIONAL move 11 7	Four people standing on four different roofs		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-830-4.2.v00.650.010	Irony (words or situation)	Occurs	PROVISIONAL move 11 7	having a quiet night for once		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
+830-4.2.v00.650.011	Irony (words or situation)	Occurs	PROVISIONAL move 11 7	having a quiet night for once		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 830-20.2.v00.650.010	Symbol	Occurs	PROVISIONAL move 11 7	replays to an empty couch		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 830-18.2.v00.650.003	Cliffhanger or closing hook	Occurs	PROVISIONAL move 11 7	having a quiet night for once		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 920-P58.2.v00.670.001	Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window	Remembered	PROVISIONAL move 11 7			T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)

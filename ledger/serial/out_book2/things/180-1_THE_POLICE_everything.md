@@ -20,7 +20,7 @@ Beats and rulings, not finished pages.
 | 180-1.2.b03.120.012 | debate 9 | In this class |  | Chief John Whitford, Whitford is on Kain's payroll |
 | 180-1.2.b03.120.013 | debate 11 | In this class |  | Caledonia Police (CCPD) |
 
-## Rulings (38)
+## Rulings (39)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -56,12 +56,13 @@ Beats and rulings, not finished pages.
 | 180-1.2.r03.900.030 | B-0298, changed in part by B-0300 | Ruled | Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk. | Ben Bukowski, Officer Webb, Isaiah Bennett, The squad's debate after the march, Webb's killing of Isaiah Bennett |
 | 180-1.2.r03.900.031 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, Ben Bukowski, The marchers, The police station (desk, lobby, interview room, steps) |
 | 180-1.2.r00.900.032 | B-0363, series | Ruled | Ryu would not be wearing a CADENS badge. CADENS is like the CIA, not beat cops: its people do not go around with visible badges. | Dr. Ryu Matsuda, CADENS, Ryu's badge, CIA |
-| 180-1.2.r00.900.033 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.034 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.035 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
-| 180-1.2.r00.900.036 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
-| 180-1.2.r00.900.037 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
-| 180-1.2.r00.900.038 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.033 | B-0377 | Ruled | At some point inside CADENS, Bourn surprises Ruth as she leaves her behind in a room: "And tell Ms. Whitford I say hello." Ruth and Tess think they are being sneaky. Ruth is surprised at first, then says "I . . . will." Where in the move it sits is not set. | Chief John Whitford |
+| 180-1.2.r00.900.034 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.035 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.036 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
+| 180-1.2.r00.900.037 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
+| 180-1.2.r00.900.038 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.039 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
@@ -70,3 +71,9 @@ Beats and rulings, not finished pages.
 | 180-1.2.v00.120.001 | PROVISIONAL move 10 4 | In this class |  | Chief John Whitford, Caledonia Police (CCPD), Whitford is on Kain's payroll |
 | 180-1.2.v00.120.002 | PROVISIONAL move 10 5 | In this class |  | Chief John Whitford |
 | 180-1.2.v00.120.003 | PROVISIONAL move 11 7 | In this class |  | Chief John Whitford |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 180-1.2.p00.120.001 | PROPOSED move 12 3 | In this class |  | Chief John Whitford |

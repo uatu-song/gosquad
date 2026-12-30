@@ -107,3 +107,10 @@ Beats and rulings, not finished pages.
 | 100-16.2.v00.860.001 | PROVISIONAL move 9 6b | Makes a joke | a good way to break an ankle before anybody needs them | Deadpan and dry wit |
 | 100-16.2.v00.500.004 | PROVISIONAL move 11 6 | Relationship | he looks | Tess Whitford |
 | 100-16.2.v00.600.003 | PROVISIONAL move 11 6 | Acts | looks |  |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-16.2.p00.400.001 | PROPOSED move 12 2 | Speaks | "Since last night." |  |
+| 100-16.2.p00.860.001 | PROPOSED move 12 2 | Makes a joke | Since last night | Deadpan and dry wit |

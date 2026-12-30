@@ -10858,6 +10858,30 @@
 ]
 },
 {
+"code": "920-P78",
+"at": "T5.2030.005~2030.020",
+"how": "span",
+"title": "Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening",
+"why": "M10 3a; where in the move is not set (B-0377)",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M10",
+"a": 3.01,
+"z": 3.01,
+"who": [
+"100-2",
+"100-55",
+"100-19"
+],
+"prop": "PROVISIONAL"
+}
+]
+},
+{
 "code": "920-P69",
 "at": "T5.2030.010",
 "how": "order",
@@ -10981,6 +11005,121 @@
 "100-20"
 ],
 "prop": "PROVISIONAL"
+}
+]
+},
+{
+"code": "920-P73",
+"at": "T5.2040.020~2050.010",
+"how": "span",
+"title": "Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island",
+"why": "the night of move 12, kept from the reader until Book 3",
+"by": [
+"B-0147",
+"B-0217"
+],
+"part": [],
+"seen": []
+},
+{
+"code": "920-P74",
+"at": "T5.2050.010",
+"how": "order",
+"title": "Ruth checks on Ahdia and finds her worse",
+"why": "M12 1; Ruth's day at CADENS is behind her",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M12",
+"a": 1,
+"z": 1,
+"who": [
+"100-2",
+"100-12"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P75",
+"at": "T5.2050.020",
+"how": "order",
+"title": "Kain names the Go Squad terrorists at a rally; the squad watches from the roofs",
+"why": "M12 2 and 3",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M12",
+"a": 2,
+"z": 3,
+"who": [
+"190-P11",
+"100-20",
+"100-21",
+"100-16",
+"100-23",
+"190-P12",
+"100-19",
+"100-2"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P77",
+"at": "T5.2050.020~2050.040",
+"how": "span",
+"title": "Ahdia alone watches the same speech with the sound off",
+"why": "M12 6; the speech is still on",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M12",
+"a": 6,
+"z": 6,
+"who": [
+"100-12"
+],
+"prop": "PROPOSED"
+}
+]
+},
+{
+"code": "920-P76",
+"at": "T5.2050.030",
+"how": "order",
+"title": "Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine",
+"why": "M12 4 and 5",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M12",
+"a": 4,
+"z": 5,
+"who": [
+"190-P11",
+"100-23",
+"100-2",
+"100-19",
+"100-21",
+"100-16",
+"100-20"
+],
+"prop": "PROPOSED"
 }
 ]
 },
@@ -11472,6 +11611,14 @@
 ],
 "100-134": [
 "Mercury, CADENS operative",
+""
+],
+"190-P11": [
+"Kain's private security at the rally",
+""
+],
+"190-P12": [
+"The crowd at Kain's rally",
 ""
 ]
 }

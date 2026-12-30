@@ -125,3 +125,9 @@ Beats and rulings, not finished pages.
 | 100-P6.2.v00.610.005 | PROVISIONAL move 9 8 | Used | her speech |  |
 | 100-P6.2.v00.610.006 | PROVISIONAL move 9 11 | Used | it doesn't stop with her |  |
 | 100-P6.2.v00.610.007 | PROVISIONAL move 10 3 | Used | the candidate they mourn |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P6.2.p00.610.001 | PROPOSED move 12 5 | Used | her shrine |  |

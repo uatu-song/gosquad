@@ -74,6 +74,8 @@
 | 710-P35 | Ahdia iterations | 1 |  | 8 |
 | 710-P46 | Ahdia and time travel | 4 |  |  |
 | 710-P47 | Ahdia and Firas | 1 |  |  |
+| 710-P53 | Ahdia tries to take Kain and gets a decoy | 3 | 1 |  |
+| 710-P54 | Kain suddenly escalates |  | 1 |  |
 
 ## 720 Story: secrets
 
@@ -102,6 +104,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 920-P61 | Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down | 1 |  |  |
+| 920-P73 | Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island | 1 |  |  |
 
 ## Every ruling filed under Book 3
 

@@ -137,3 +137,19 @@ Beats and rulings, not finished pages.
 | 510-1.2.v00.800.006 | PROVISIONAL move 11 6 | Theme | everyone works hard at not looking | Team and chosen family |
 | 510-1.2.v00.500.001 | PROVISIONAL move 11 7 | Relationship | apart from them | Tess Whitford |
 | 510-1.2.v00.600.007 | PROVISIONAL move 11 7 | Acts | nobody says it, four people on four different roofs |  |
+
+## PROPOSED beats, not ratified, not in any total (11)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 510-1.2.p00.220.001 | PROPOSED move 12 2 | Wears |  | The squad's original suits |
+| 510-1.2.p00.600.001 | PROPOSED move 12 2 | Acts | watch from the cornices |  |
+| 510-1.2.p00.300.001 | PROPOSED move 12 4 | Uses ability | a roof run, sharp and fast | Parkour and freerunning |
+| 510-1.2.p00.320.001 | PROPOSED move 12 4 | Parkour move | a roof run with people chasing them | Sprint or running line |
+| 510-1.2.p00.400.001 | PROPOSED move 12 4 | Speaks | who was out last night, where was everybody, who would he be afraid of |  |
+| 510-1.2.p00.600.002 | PROPOSED move 12 4 | Acts | run |  |
+| 510-1.2.p00.800.001 | PROPOSED move 12 4 | Theme | nobody says Ahdia | Secrets and their cost |
+| 510-1.2.p00.300.002 | PROPOSED move 12 5 | Uses ability | a descent, each a different way | Parkour and freerunning |
+| 510-1.2.p00.320.002 | PROPOSED move 12 5 | Parkour move | a descent, each a different way | Drop |
+| 510-1.2.p00.600.003 | PROPOSED move 12 5 | Acts | lose them by going down, not across |  |
+| 510-1.2.p00.600.004 | PROPOSED move 12 5 | Acts | masks off, heads down among the candles |  |

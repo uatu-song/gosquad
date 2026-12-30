@@ -20,3 +20,9 @@ Beats and rulings, not finished pages.
 | 710-59.2.v00.610.006 | PROVISIONAL move 9 6e | Used |  |  |
 | 710-59.2.v00.610.007 | PROVISIONAL move 10 1 | Used |  |  |
 | 710-59.2.v00.610.008 | PROVISIONAL move 11 6 | Used |  |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-59.2.p00.610.001 | PROPOSED move 12 4 | Used | no battle suits |  |

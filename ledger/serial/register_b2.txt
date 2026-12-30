@@ -159,3 +159,18 @@ mourners|190|The people of Caledonia crying over Geneva's death||people sobbing
 officenews|250|The news broadcast playing in Firas's office||hears a news broadcast
 cadensaccess|720|Who has access to CADENS tech and resources||access to CADENS tech
 suitauth|220|The authorization circuitry in the CADENS battle suit||circuitry embedded in the suit
+# added 2026-12-30 (proposed beats for move 12)
+kaindecoy|710|Ahdia tries to take Kain and gets a decoy||tried to take Kain/kidnap Kain/attempt to take Kain/Kain decoy
+kainescalates|710|Kain suddenly escalates||suddenly escalating
+kainrally|710|Kain's rally in the square||
+terrorlabel|710|The Go Squad called terrorists||called terrorists/as terrorists/labeled terrorists
+maskpowers|710|Kain asks for emergency powers against masks||
+wetslipper|720|Ahdia's wet slipper||
+rallysquare|410|The square where Kain holds his rally||
+rallyguards|190|Kain's private security at the rally||
+rallycrowd|190|The crowd at Kain's rally||
+kainpodium|350|Kain's podium at the rally||
+rallyglass|350|The glass in front of Kain's podium||
+rallyspots|250|The spotlights at the rally||
+rallyscreen|250|The screen over the square||
+windrowshrine|350|The Windrow shrine||

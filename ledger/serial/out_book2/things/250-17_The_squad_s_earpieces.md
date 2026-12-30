@@ -2,10 +2,11 @@
 
 Beats and rulings, not finished pages.
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 250-17.2.v00.610.001 | PROVISIONAL move 10 1 | Used |  |  |
-| 250-17.2.v00.610.002 | PROVISIONAL move 10 5 | Used |  |  |
-| 250-17.2.v00.610.003 | PROVISIONAL move 11 4 | Used |  |  |
+| 250-17.2.v00.610.002 | PROVISIONAL move 10 3a | Used |  |  |
+| 250-17.2.v00.610.003 | PROVISIONAL move 10 5 | Used |  |  |
+| 250-17.2.v00.610.004 | PROVISIONAL move 11 4 | Used |  |  |

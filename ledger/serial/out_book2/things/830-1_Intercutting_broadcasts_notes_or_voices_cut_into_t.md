@@ -18,3 +18,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 830-1.2.v00.650.001 | PROVISIONAL move 10 1 | Occurs | INTERCUT: Tess, across the city |  |
 | 830-1.2.v00.650.002 | PROVISIONAL move 10 5 | Occurs | sees the same press conference through somebody's window |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-1.2.p00.650.001 | PROPOSED move 12 5 | Occurs | Kain's voice is still going on a screen |  |

@@ -46,7 +46,7 @@ Beats and rulings, not finished pages.
 | 100-55.2.b00.620.003 | hall afterward 7 | Knows | doesn't trust her own people |  |
 | 100-55.2.b00.800.002 | hall afterward 7 | Theme | one face at a time | Secrets and their cost |
 
-## Rulings (25)
+## Rulings (26)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -74,9 +74,10 @@ Beats and rulings, not finished pages.
 | 100-55.2.r00.900.022 | B-0370 | Ruled | The news broadcast about Windrow's death that Ruth hears from the Academy office is Bourn's doing, to get her attention. | Ruth Carter, The parkour school (the Academy), Geneva Windrow, Geneva's assassination |
 | 100-55.2.r00.900.023 | B-0372 | Ruled | Overseer (Bourn) is still the Director of CADENS. She does not have to explain herself to anyone. Ruth is there in the building, end of story; no cover or justification is given to the staff. | Ruth Carter, CADENS, The Overseer is Bourn |
 | 100-55.2.r00.900.024 | B-0375, changed in part by B-0376 | Ruled | The three are not met all at once. Howitzer is Overseer's second. Greyhound and Mercury are operatives Ruth runs into separately while moving through the base. | Ruth Carter, Howitzer, CADENS operative, Greyhound, CADENS operative, Mercury, CADENS operative, The Overseer is Bourn |
-| 100-55.2.r00.900.025 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
+| 100-55.2.r00.900.025 | B-0377 | Ruled | At some point inside CADENS, Bourn surprises Ruth as she leaves her behind in a room: "And tell Ms. Whitford I say hello." Ruth and Tess think they are being sneaky. Ruth is surprised at first, then says "I . . . will." Where in the move it sits is not set. | Ruth Carter, Tess Whitford, Chief John Whitford, CADENS |
+| 100-55.2.r00.900.026 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (23)
+## Ratified PROVISIONALLY, expected to change, counted apart (28)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -103,3 +104,8 @@ Beats and rulings, not finished pages.
 | 100-55.2.v00.500.006 | PROVISIONAL move 10 2 | Relationship | second to the Director | Howitzer, CADENS operative |
 | 100-55.2.v00.610.002 | PROVISIONAL move 10 2 | Used | still the Director, explains Ruth to no one |  |
 | 100-55.2.v00.800.005 | PROVISIONAL move 10 2 | Theme | does not have to explain herself to anyone | Power without oversight |
+| 100-55.2.v00.400.004 | PROVISIONAL move 10 3a | Speaks | "And tell Ms. Whitford I say hello." |  |
+| 100-55.2.v00.500.007 | PROVISIONAL move 10 3a | Relationship | Bourn lets her know she knows | Ruth Carter |
+| 100-55.2.v00.600.005 | PROVISIONAL move 10 3a | Acts | leaves Ruth behind in a room |  |
+| 100-55.2.v00.620.003 | PROVISIONAL move 10 3a | Knows | Tess is listening |  |
+| 100-55.2.v00.860.001 | PROVISIONAL move 10 3a | Makes a joke | And tell Ms. Whitford I say hello | Deadpan and dry wit |

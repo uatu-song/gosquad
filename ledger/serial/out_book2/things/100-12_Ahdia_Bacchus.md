@@ -111,7 +111,7 @@ Beats and rulings, not finished pages.
 | 100-12.2.r00.900.024 | B-0193 | Ruled | In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175. | Ruth Carter, The Go Squad, Leah Turner |
 | 100-12.2.r00.900.025 | B-0207 | Ruled | Moves 25-26 (Joe's reading): Ahdia looks like she messed up, but her move is a sacrifice play, a hail-Mary diversion from defeat that the enemy can't resist. It gives her return weight after her long absence. |  |
 | 100-12.2.r00.900.026 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Victor Hernandez, Leah Turner, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
-| 100-12.2.r00.900.027 | B-0217 | Ruled | Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating. | Harding Kain, Kain has copies of himself |
+| 100-12.2.r00.900.027 | B-0217 | Ruled | Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating. | Harding Kain, Kain has copies of himself, Ahdia tries to take Kain and gets a decoy, Kain suddenly escalates, Event: Ahdia tries to take Kain and gets a decoy, which melts into a puddle on the island |
 | 100-12.2.r00.900.028 | B-0225 | Ruled | By Book 2 the squad has added moves to the powers and triggers established in Book 1 (ch16), because they now collaborate openly with Ahdia. Any Book 2 action beat starts from the Book 1 pages, then extends. | The Go Squad, Ahdia caused the squad's "powers" |
 | 100-12.2.r00.900.029 | B-0226 | Ruled | In Book 2 each squad member's battlesuit has a palm button. Pressing it only lights a signal on Ahdia's monitor; she answers by having a FAERIS drone teleport her to that member's location and then back. This replaces the Book 1 gesture triggers as the way a power is called. | The Go Squad, Ahdia caused the squad's "powers", Firas's ski mask, FAERIS, The battlesuit palm button |
 | 100-12.2.r02.900.030 | B-0227 | Ruled | Korede does not see Ahdia during the squad's fight in chapter 2. Her arrivals and departures are not visible to him; he sees only the squad and what they do. | Ahdia caused the squad's "powers", The Go Squad, Korede Owolowo |
@@ -210,3 +210,20 @@ Beats and rulings, not finished pages.
 | 100-12.2.v00.800.002 | PROVISIONAL move 8 6 | Theme | spent what she had left | Power and what it costs the body |
 | 100-12.2.v00.610.001 | PROVISIONAL move 9 4 | Used | behind her door |  |
 | 100-12.2.v00.610.002 | PROVISIONAL move 11 5 | Used |  |  |
+
+## PROPOSED beats, not ratified, not in any total (12)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-12.2.p00.210.001 | PROPOSED move 12 1 | Looks | flat on the bed |  |
+| 100-12.2.p00.220.001 | PROPOSED move 12 1 | Wears | bathrobe and slippers |  |
+| 100-12.2.p00.230.001 | PROPOSED move 12 1 | Body | worse than a day of rest should leave her |  |
+| 100-12.2.p00.400.001 | PROPOSED move 12 1 | Speaks | "In these slippers?", then jokes at the ceiling |  |
+| 100-12.2.p00.500.001 | PROPOSED move 12 1 | Relationship |  | Ruth Carter |
+| 100-12.2.p00.800.001 | PROPOSED move 12 1 | Theme | nobody remarks on the wet slipper | Secrets and their cost |
+| 100-12.2.p00.860.001 | PROPOSED move 12 1 | Makes a joke | In these slippers? | Deadpan and dry wit, Self-deprecating |
+| 100-12.2.p00.610.001 | PROPOSED move 12 4 | Used | nobody says her name |  |
+| 100-12.2.p00.220.002 | PROPOSED move 12 6 | Wears | bathrobe |  |
+| 100-12.2.p00.240.001 | PROPOSED move 12 6 | Mind | as if at a word she has misspelled |  |
+| 100-12.2.p00.600.001 | PROPOSED move 12 6 | Acts | alone, watches the same speech with the sound off, turns it off |  |
+| 100-12.2.p00.800.002 | PROPOSED move 12 6 | Theme | alone with it | Secrets and their cost |
