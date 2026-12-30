@@ -421,6 +421,8 @@ Joe's pieces kept (B-0413, B-0415): Victor infiltrates, Ben creates a diversion,
 7. THE PENTHOUSE. Ruth is in on the job only as medical support, after the teleport (Joe, B-0438): she is waiting with the kit laid out when they arrive. Hands on the knee, then the face. She gives it to her straight: months. Leah is out. Ahdia comes out of her room, looking exhausted (Joe, B-0435). It plays, because she teleports: she is really there, and really spent, and nobody has a reason to doubt it.
 8. MORNING. The chief cannot explain the arena, and does not try for long. Kain at a podium, grave: the police have failed this city. His foundation's security will assist until order is restored. By evening TRIOMF Security is on every corner, and the chief is standing next to him, nodding.
 
+> TO PLACE (Joe 2026-12-30, B-0453): "We need to add at least one more flashback scene somewhere that subtley furthers the fear resistent training/messaging". Prompted by the chapter 3 flashback (Tess, new, frozen at a rooftop gap). Where it goes and whose it is are not set.
+
 ### Move 19: Tess goes straight at Kain's side, and instead of backing off it walks into the squad's home — PROPOSED by Claude 2026-12-30, not ratified
 
 From the board: Tess's own pawn lunges at Kain's side (the game notes call it a mistake). Kain's side does not retreat. It goes deep into the squad's own ground and sits where it touches four things at once: what Firas left them, Victor, Ryu, and Jericho's piece. The place Tess stepped away from is the way in to Ruth two moves later (21), and CADENS's pawn falls right after (22). The earlier ruling for this move (the chief's invitation) was moved before the ball, so 19 is open. Everything below is Claude's.

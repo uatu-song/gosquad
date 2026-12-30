@@ -1294,3 +1294,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Tess's arc carries the theme of her father being someone she is ashamed of. That is the pressure point to squeeze (said while reworking move 19).
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: At least one more flashback on fear-resistant training (B-0453)
+
+**Joe, verbatim:** "The chapter 3 flashback reminds me. We need to add at least one more flashback scene somewhere that subtley furthers the fear resistent training/messaging"
+
+**Ruled:** Book 2 needs at least one more flashback scene, somewhere, that subtly furthers the fear-resistant training and messaging (as the chapter 3 flashback does). Placement and character not set.
+
+**Filed:** book-level
