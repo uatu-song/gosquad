@@ -59,3 +59,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Joe picked proposals 1 and 4 together to replace 'Focus on the election. Win the presidency. That's your role. Let me worry about the girl.' at 30:449: "You lost the Seed and you're still standing here. Ask yourself why." then, at the door, "She isn't done with you, Kain. Any of you." Wording by Claude, chosen by Joe; exact join his to adjust. Page not yet changed.
 
 **Filed:** ARCS:CHR-KAIN, REL:CHR-BELLATRIX+CHR-KAIN; amends B-0250
+
+## 2026-12-29: epilogue: 'Let me worry about the girl' (B-0253)
+
+**Joe, verbatim:** "drop it."
+
+**Ruled:** The line 'Let me worry about the girl' is dropped from the epilogue's new closing exchange. Page not yet changed.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0252
