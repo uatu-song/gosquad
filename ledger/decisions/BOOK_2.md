@@ -1430,3 +1430,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Eidolon makes their presence felt at the start of move 20, with something like the POV camera from Evil Dead that tracks through the forest into the house: a bodiless point of view in motion.
 
 **Filed:** ARCS:CHR-EIDOLON, CHAPTERS:CH-2-20
+
+## 2026-12-30: Background: Eidolon is already in CADENS, influenced by Jericho, who planned to affect Ruth (B-0474)
+
+**Joe, verbatim:** "No, Eidolon is already in CADENS, somehow secretly being influenced by Jericho. Not written into the story beat, just background knowledge. The how will depend on the way Eidolon works, but he planned on affecting Ruth the next time he saw her. Motive?"
+
+**Ruled:** Background knowledge, not written into the story beat: Eidolon is already in CADENS, somehow secretly being influenced by Jericho. The how depends on the way Eidolon works. Jericho planned on affecting Ruth the next time he saw her. His motive is an open question.
+
+**Filed:** ARCS:CHR-JERICHO, ARCS:CHR-EIDOLON, ARCS:CHR-RUTH; amends B-0473
