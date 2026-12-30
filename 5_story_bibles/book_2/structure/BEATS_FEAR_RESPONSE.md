@@ -505,7 +505,7 @@ Joe: "It should just be one march. can the rest of the way be part of one day?" 
 
 TO SEED WHEN IT IS TIME (Joe, B-0523): "we have to seed the dictators going missing alongside the ongoing Webb trial". Two background threads to plant through the earlier beats: the missing dictators (pays off at the ending, the island show) and the Webb trial (pays off when the ruling breaks during the march). Not placed yet.
 
-### Move 21: the march sets off, and the people beside them turn — shots laid out by Claude 2026-12-30 from Joe's pieces; PROPOSED, not ratified
+### Move 21: the march sets off, and the people beside them turn — shots laid out by Claude 2026-12-30 from Joe's pieces; RATIFIED by Joe 2026-12-30 ("Go", read as ratify and move on), B-0527
 
 What it means: the squad's whole job is helping people, and this morning the people they help, and the two people Tess loves outside the squad, turn on them. Shots, no prose. Joe's pieces are marked; the rest are Claude's holding picks. (Claude's earlier street version of this move is withdrawn: Joe made it the march.)
 
@@ -522,6 +522,23 @@ What it means: the squad's whole job is helping people, and this morning the peo
 11. The march keeps walking toward the tower, around Leta, who has not moved, and Korede beside her.
 
 Open: when the Webb news breaks.
+
+### Move 22: Ruth's lowest point — shots laid out by Claude 2026-12-30; PROPOSED, not ratified
+
+What it means: the thing she is most afraid of, losing the people she loves, comes through the door bleeding, and the doctor cannot move. Shots, no prose. Joe's pieces are marked; the rest are Claude's holding picks.
+
+1. THE PENTHOUSE, morning light. Ruth has not slept and has not changed. The auto injector is on the table in front of her (Joe, B-0501). She has picked it up and put it down more than once.
+2. Leah asleep. Ruth stands at Ahdia's closed door with her hand raised, and does not knock.
+3. The television, low: Carl Tucker Tonight's morning hour (Joe, B-0524), live on the march. The Webb trial runs along the bottom of the screen. (Seeding, B-0523; exact items are Joe's to place.)
+4. On the screen the crowd closes over two masked figures. Ruth is watching it happen to Victor and Ben, live, from a couch. She does not move.
+5. Smoke on the feed. Then the room: Tess lands with Victor and Ben, both bloody, Victor not standing (the end of move 21). Tess: "Ruth!"
+6. The doctor does not come. Her hands are shaking the way the operatives' hands shook at CADENS (PAYOFF of what she noticed at move 10, B-0476; placed here by Claude). Tess has a towel on Victor and is shouting questions at her. Ruth cannot answer one.
+7. Leah, woken, drags herself across the floor on the bad knee to get to Victor.
+8. Ruth backs away from them until she is in the corner of the room. The injector is in her fist (Joe: "She has the auto injector in her grip"). Sleeve pushed up. She thinks it might help her (Joe). She does not do it yet.
+9. Tess looks from Ruth to the drone at her own shoulder. She knows what she is looking at, and whose fault it is.
+10. KAIN'S HALF, on the same television nobody is watching: the Secretary of Defense suspends Bourn's agency (Claude's holding pick, following Kain's call at move 19). The squad's last official cover is gone.
+
+Open: whether Kain's half is right. What Tess says, if anything.
 
 ## Ruth's journey from move 20 to the end — LOCKED by Joe 2026-12-30 (B-0504: "okay so that should lock in Ruth's journey for the rest of the way.")
 
