@@ -7,8 +7,8 @@ Story: setups and payoffs.
 | 200 Fact | 5 |
 | 610 Used | 10 |
 | 630 Setup planted | 6 |
-| 635 Setup returns | 4 |
-| 640 Pays off | 1 |
+| 635 Setup returns | 7 |
+| 640 Pays off | 2 |
 
 ## 200 Fact
 
@@ -52,11 +52,15 @@ Story: setups and payoffs.
 |---|---|---|---|
 | 710-45.1.19.635.001 | 19:21 | "Blood from the left nostril" |  |
 | 710-45.1.19.635.002 | 19:31 | "Can't hold it as steady as I used to" |  |
-| 710-45.1.24.635.003 | 24:103 | "You collapsed at the docks" |  |
-| 710-45.1.25.635.004 | 25:71 | "The nosebleed had found her chin" |  |
+| 710-45.1.23.635.003 | 23:147 | "Weeks. Maybe less" |  |
+| 710-45.1.23.635.004 | 23:169 | "Maybe a week if we're lucky" |  |
+| 710-45.1.24.635.005 | 24:103 | "You collapsed at the docks" |  |
+| 710-45.1.25.635.006 | 25:71 | "The nosebleed had found her chin" |  |
+| 710-45.1.25.635.007 | 25:89 | "But not forever" |  |
 
 ## 640 Pays off
 
 | Code | Line | What | With |
 |---|---|---|---|
 | 710-45.1.19.640.001 | 19:95 | "This was collapse, a whole system shutting down" |  |
+| 710-45.1.26.640.002 | 26:91 | "Then her body quit arguing" |  |

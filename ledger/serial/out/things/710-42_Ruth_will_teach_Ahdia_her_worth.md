@@ -4,7 +4,7 @@ Story: setups and payoffs.
 
 | Concept | Book 1 count |
 |---|---|
-| 630 Setup planted | 5 |
+| 630 Setup planted | 8 |
 | 640 Pays off | 2 |
 
 ## 630 Setup planted
@@ -14,8 +14,11 @@ Story: setups and payoffs.
 | 710-42.1.13.630.001 | 13:227 | "I wanted to not be useless" |  |
 | 710-42.1.19.630.002 | 19:85 | "might as well be useful while" |  |
 | 710-42.1.20.630.003 | 20:215 | "useful instead of worthy" |  |
-| 710-42.1.20.630.004 | 20:265 | "Not because you're useful" |  |
-| 710-42.1.20.630.005 | 20:271 | "Then I'll teach you" |  |
+| 710-42.1.20.630.004 | 20:223 | "If I'm not useful, what am I" |  |
+| 710-42.1.20.630.005 | 20:239 | "Something that gets used until it breaks" |  |
+| 710-42.1.20.630.006 | 20:265 | "Not because you're useful" |  |
+| 710-42.1.20.630.007 | 20:269 | "I don't know how to be worth anything except this" |  |
+| 710-42.1.20.630.008 | 20:271 | "Then I'll teach you" |  |
 
 ## 640 Pays off
 

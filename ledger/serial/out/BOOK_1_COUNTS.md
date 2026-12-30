@@ -1,6 +1,6 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 23539. Things: 1225.
+Chapters coded: 31 of 31 (all). Rows: 23628. Things: 1250.
 
 ## By chapter
 
@@ -855,36 +855,36 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 ## 450 Places: Kain's sites
 
-| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 610 Used |
-|---|---|---|---|---|---|---|
-| 450-1 | Kain's dockside warehouse | 5:20 |  | 1 | 9 | 55 |
-| 450-2 | The dockside warehouse's roof windows | 5:36 |  |  | 1 | 4 |
-| 450-3 | The dockside warehouse catwalk | 5:36 |  |  |  | 4 |
-| 450-4 | The dockside warehouse trapdoor | 5:36 |  |  |  | 1 |
-| 450-5 | The dockside warehouse stairs | 6:36 |  |  |  | 2 |
-| 450-6 | Kain's office over the city | 17:5 |  |  | 1 | 5 |
-| 450-7 | The window of Kain's tower office | 17:67 |  |  |  | 5 |
-| 450-8 | The vault under the tower | 17:173 |  | 1 | 1 | 9 |
-| 450-9 | The tower elevator | 17:225 |  |  |  | 2 |
-| 450-10 | The District 7 warehouse | 18:1 | 1 |  |  | 8 |
-| 450-11 | The loading dock at District 7 | 18:15 |  |  |  | 2 |
-| 450-12 | The container yard | 18:119 | 1 |  |  | 14 |
-| 450-13 | Kain's mansion | 21:27 | 7 | 3 |  | 11 |
-| 450-14 | The mansion basement vault | 21:149 |  | 1 | 2 | 3 |
-| 450-15 | The mansion kitchen | 21:163 |  |  |  | 2 |
-| 450-16 | The wine cellar | 21:163 | 1 |  |  | 2 |
-| 450-17 | The mansion office | 21:185 |  |  | 3 | 23 |
-| 450-18 | The mansion stairs | 21:189 |  |  |  | 2 |
-| 450-19 | The west lawn | 21:207 | 2 |  |  | 2 |
-| 450-20 | The linen closet | 21:211 | 1 |  |  | 3 |
-| 450-21 | The mansion office balcony | 21:287 |  |  |  | 3 |
-| 450-22 | The fountain | 22:5 | 5 |  |  | 4 |
-| 450-23 | The mansion office's west window | 22:5 |  |  |  | 7 |
-| 450-24 | The electrical room | 22:83 | 1 |  |  | 1 |
-| 450-25 | The mansion hedge | 22:83 |  |  |  | 1 |
-| 450-26 | The elevators down to the tank room | 30:379 |  |  |  | 2 |
-| 450-27 | The tank room under the building | 30:383 |  | 1 | 2 | 4 |
-| 450-28 | The tanks with the Kain copies | 30:387 |  |  |  | 2 |
+| Code | Name | First | 110 Named | 200 Fact | 210 Looks | 610 Used | 630 Setup planted | 635 Setup returns | 640 Pays off |
+|---|---|---|---|---|---|---|---|---|---|
+| 450-1 | Kain's dockside warehouse | 5:20 |  | 1 | 9 | 55 |  |  |  |
+| 450-2 | The dockside warehouse's roof windows | 5:36 |  |  | 1 | 4 |  |  |  |
+| 450-3 | The dockside warehouse catwalk | 5:36 |  |  |  | 4 |  |  |  |
+| 450-4 | The dockside warehouse trapdoor | 5:36 |  |  |  | 1 |  |  |  |
+| 450-5 | The dockside warehouse stairs | 6:36 |  |  |  | 2 |  |  |  |
+| 450-6 | Kain's office over the city | 17:5 |  |  | 1 | 5 |  |  |  |
+| 450-7 | The window of Kain's tower office | 17:67 |  |  |  | 5 |  |  |  |
+| 450-8 | The vault under the tower | 17:173 |  | 1 | 1 | 9 |  |  |  |
+| 450-9 | The tower elevator | 17:225 |  |  |  | 2 |  |  |  |
+| 450-10 | The District 7 warehouse | 18:1 | 1 |  |  | 8 |  |  |  |
+| 450-11 | The loading dock at District 7 | 18:15 |  |  |  | 2 |  |  |  |
+| 450-12 | The container yard | 18:119 | 1 |  |  | 14 |  |  |  |
+| 450-13 | Kain's mansion | 21:27 | 7 | 3 |  | 11 |  |  |  |
+| 450-14 | The mansion basement vault | 21:149 |  | 1 | 2 | 3 |  |  |  |
+| 450-15 | The mansion kitchen | 21:163 |  |  |  | 2 |  |  |  |
+| 450-16 | The wine cellar | 21:163 | 1 |  |  | 2 |  |  |  |
+| 450-17 | The mansion office | 21:185 |  |  | 3 | 23 |  |  |  |
+| 450-18 | The mansion stairs | 21:189 |  |  |  | 2 |  |  |  |
+| 450-19 | The west lawn | 21:207 | 2 |  |  | 2 |  |  |  |
+| 450-20 | The linen closet | 21:211 | 1 |  |  | 3 |  |  |  |
+| 450-21 | The mansion office balcony | 21:287 |  |  |  | 3 |  |  |  |
+| 450-22 | The fountain | 22:5 | 5 |  |  | 4 | 1 | 2 | 1 |
+| 450-23 | The mansion office's west window | 22:5 |  |  |  | 7 |  |  |  |
+| 450-24 | The electrical room | 22:83 | 1 |  |  | 1 |  |  |  |
+| 450-25 | The mansion hedge | 22:83 |  |  |  | 1 |  |  |  |
+| 450-26 | The elevators down to the tank room | 30:379 |  |  |  | 2 |  |  |  |
+| 450-27 | The tank room under the building | 30:383 |  | 1 | 2 | 4 |  |  |  |
+| 450-28 | The tanks with the Kain copies | 30:387 |  |  |  | 2 |  |  |  |
 
 ## 460 Places: outside Caledonia
 
@@ -1106,10 +1106,10 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-39 | What Ahdia said on the dock | 13:141 |  |  |  |  |  |  | 1 |  |  |  |
 | 710-40 | Anger starts the freeze, calm ends it | 13:171 |  |  |  |  |  |  | 3 | 2 | 3 |  |
 | 710-41 | The police ambush, shown | 13:201 |  |  |  |  | 6 |  | 2 | 2 | 2 |  |
-| 710-42 | Ruth will teach Ahdia her worth | 13:227 |  |  |  |  |  |  | 5 |  | 2 |  |
+| 710-42 | Ruth will teach Ahdia her worth | 13:227 |  |  |  |  |  |  | 8 |  | 2 |  |
 | 710-43 | Ahdia's clothes wear out from freezing | 14b:51 |  | 1 |  |  |  |  | 1 |  | 1 |  |
 | 710-44 | FAERIS becomes aware | 14b:123 |  |  |  |  |  |  | 5 | 1 |  |  |
-| 710-45 | Ahdia's body is breaking down | 14b:159 |  | 5 |  |  | 10 |  | 6 | 4 | 1 |  |
+| 710-45 | Ahdia's body is breaking down | 14b:159 |  | 5 |  |  | 10 |  | 6 | 7 | 2 |  |
 | 710-46 | Eighteen months to live | 14b:195 | 12 |  | 1 |  | 11 | 2 | 2 | 6 | 1 |  |
 | 710-47 | The Seed is replacing Ahdia | 14b:195 |  | 4 |  |  | 4 |  | 3 | 1 | 2 |  |
 | 710-48 | Chief Whitford hunts the squad | 14b:211 |  |  |  |  |  |  | 3 |  | 1 |  |
@@ -1124,24 +1124,28 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-57 | Ruth returns with CADENS | 18:127 |  |  |  |  |  |  | 3 | 2 | 2 |  |
 | 710-58 | Ruth becomes CADENS liaison | 19:193 |  |  |  |  | 1 |  | 1 |  | 2 |  |
 | 710-59 | The team finds out Ruth lied | 19:195 |  |  |  | 1 | 4 |  | 5 | 1 | 4 |  |
-| 710-60 | The photo folded in Whitford's frame | 21:17 |  |  |  |  |  |  | 2 |  |  |  |
-| 710-61 | Kain takes the Heart | 21:175 |  |  |  |  |  |  | 8 | 1 | 2 |  |
-| 710-62 | Kain wants to supply god-like power | 21:237 |  |  |  |  | 2 |  | 3 | 2 | 1 |  |
-| 710-63 | The proof against the police | 21:271 |  |  |  |  |  |  | 1 | 2 |  |  |
-| 710-64 | Tess wants a new name | 22:185 |  |  |  |  |  |  | 1 |  |  |  |
-| 710-65 | Kain will complete or die | 23:41 |  | 1 |  |  | 1 |  | 5 | 1 | 2 |  |
-| 710-66 | The red door: pushing instead of pulling | 24:7 |  |  |  | 1 | 2 |  | 6 | 1 | 3 |  |
-| 710-67 | Ahdia keeps the eighth dose | 24:107 |  |  |  |  | 1 |  | 2 | 1 | 2 |  |
-| 710-68 | "Later": Ahdia and Firas will talk | 26:143 |  |  |  |  |  |  | 3 |  | 1 |  |
-| 710-69 | "We killed them" | 27:21 |  |  |  |  |  |  | 2 | 1 |  |  |
-| 710-70 | The squad pulls Ahdia back | 29:43 |  |  |  |  |  |  | 1 | 3 | 2 |  |
-| 710-71 | Her skin opens and shows light | 29:71 |  |  |  |  | 1 |  | 1 | 1 | 1 |  |
-| 710-72 | The Seed has gone dormant | 30:91 |  |  |  |  | 2 |  | 1 | 2 |  |  |
-| 710-73 | Whether the Go Squad goes on | 30:145 |  |  |  |  | 1 |  | 3 | 1 | 4 |  |
-| 710-74 | Ruth's heels lift off the gravel | 30:351 |  |  |  |  |  |  | 1 |  |  |  |
-| 710-75 | Three more Hearts in storage | 30:413 |  |  |  |  |  |  | 1 |  |  |  |
-| 710-76 | The plan to eliminate Ahdia | 30:439 |  |  |  |  | 1 |  | 4 |  |  |  |
-| 710-77 | Someone is not done with Kain | 30:449 |  |  |  |  |  |  | 2 |  |  |  |
+| 710-60 | CR-7 only works if Ahdia stops using the power | 20:95 |  |  |  |  |  |  | 1 | 2 | 1 |  |
+| 710-61 | The photo folded in Whitford's frame | 21:17 |  |  |  |  |  |  | 2 |  |  |  |
+| 710-62 | Kain takes the Heart | 21:175 |  |  |  |  |  |  | 9 | 1 | 2 |  |
+| 710-63 | Kain wants to supply god-like power | 21:237 |  |  |  |  | 2 |  | 3 | 2 | 1 |  |
+| 710-64 | The proof against the police | 21:271 |  |  |  |  |  |  | 1 | 2 |  |  |
+| 710-65 | Tess wants a new name | 22:185 |  |  |  |  |  |  | 1 |  |  |  |
+| 710-66 | Kain will complete or die | 23:41 |  | 1 |  |  | 1 |  | 5 | 1 | 2 |  |
+| 710-67 | Jericho goes into protective custody | 23:71 |  |  |  |  |  |  | 1 | 1 |  |  |
+| 710-68 | Only a Temporalist can stop Kain | 23:107 |  |  |  |  |  |  | 1 | 1 | 2 |  |
+| 710-69 | CADENS offers the squad a place | 23:185 |  |  |  |  |  |  | 2 | 1 |  |  |
+| 710-70 | The red door: pushing instead of pulling | 24:7 |  |  |  | 1 | 2 |  | 7 | 1 | 3 |  |
+| 710-71 | Ahdia keeps the eighth dose | 24:107 |  |  |  |  | 1 |  | 2 | 1 | 2 |  |
+| 710-72 | "Later": Ahdia and Firas will talk | 26:143 |  |  |  |  |  |  | 3 |  | 1 |  |
+| 710-73 | "We killed them" | 27:21 |  |  |  |  |  |  | 2 | 1 |  |  |
+| 710-74 | The squad pulls Ahdia back | 29:43 |  |  |  |  |  |  | 1 | 3 | 2 |  |
+| 710-75 | Her skin opens and shows light | 29:71 |  |  |  |  | 1 |  | 1 | 1 | 1 |  |
+| 710-76 | The Seed has gone dormant | 30:91 |  |  |  |  | 2 |  | 1 | 2 |  |  |
+| 710-77 | Whether the Go Squad goes on | 30:145 |  |  |  |  | 1 |  | 3 | 1 | 4 |  |
+| 710-78 | Ruth's heels lift off the gravel | 30:351 |  |  |  |  |  |  | 1 |  |  |  |
+| 710-79 | Three more Hearts in storage | 30:413 |  |  |  |  |  |  | 1 |  |  |  |
+| 710-80 | The plan to eliminate Ahdia | 30:439 |  |  |  |  | 1 |  | 4 |  |  |  |
+| 710-81 | Someone is not done with Kain | 30:449 |  |  |  |  |  |  | 2 |  |  |  |
 
 ## 720 Story: secrets
 
@@ -1169,11 +1173,16 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 720-20 | The Overseer is Bourn | 17:39 | 7 | 3 |  | 2 |  | 2 |  | 1 |
 | 720-21 | The caller works with Kain | 17:249 |  |  |  | 1 |  | 9 |  | 2 |
 | 720-22 | Firas doesn't know Ahdia is alive | 20:293 |  |  |  | 6 | 1 | 1 | 3 | 2 |
-| 720-23 | Ahdia is the source of the powers (team doesn't know) | 23:23 |  |  |  |  |  | 3 | 4 | 3 |
-| 720-24 | Ahdia lied about the eighth dose | 24:141 |  | 1 |  |  |  | 2 |  | 3 |
-| 720-25 | Kain has copies of himself | 28:97 |  |  |  | 2 | 1 | 3 |  | 3 |
-| 720-26 | What Ahdia saw in the hallway | 29:75 |  |  |  | 4 |  | 3 | 2 | 2 |
-| 720-27 | Kain blames an impersonator | 30:245 |  |  |  | 1 |  | 3 | 3 |  |
+| 720-23 | Why Tess's teleport still works | 21:7 |  |  |  |  |  | 1 | 5 |  |
+| 720-24 | Ahdia is the source of the powers (team doesn't know) | 23:23 |  |  |  |  |  | 3 | 4 | 3 |
+| 720-25 | More Seeds and Seed-bearers | 23:79 |  |  |  |  |  | 3 |  |  |
+| 720-26 | Ahdia lied about the eighth dose | 24:141 |  | 1 |  |  |  | 2 |  | 3 |
+| 720-27 | Kain has copies of himself | 28:97 |  |  |  | 2 | 1 | 3 |  | 3 |
+| 720-28 | What Ahdia saw in the hallway | 29:75 |  |  |  | 4 |  | 3 | 2 | 2 |
+| 720-29 | Kain blames an impersonator | 30:245 |  |  |  | 1 |  | 3 | 3 |  |
+| 720-30 | Who held back the authorization | 30:265 |  |  |  |  |  | 2 |  |  |
+| 720-31 | Kain's bodies are vessels | 30:409 |  |  |  |  |  | 2 |  |  |
+| 720-32 | The woman in the white coat has CADENS's readings | 30:425 |  |  |  |  |  | 1 |  |  |
 
 ## 730 Story: lore and world history
 
@@ -1301,85 +1310,101 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | Code | Name | First | 630 Setup planted | 635 Setup returns | 640 Pays off |
 |---|---|---|---|---|---|
 | 750-1 | Carl Tucker Tonight | 1:6 | 1 | 2 | 1 |
-| 750-2 | "They GO when nobody else will" | 1:13 | 1 | 2 | 1 |
+| 750-2 | "They GO when nobody else will" | 1:13 | 1 | 3 | 1 |
 | 750-3 | Nightingale is Ruth | 1:19 | 2 | 1 | 2 |
 | 750-4 | Drills in the dark | 1:26 | 2 | 1 | 4 |
-| 750-5 | Firas's own armor | 1:35 | 2 | 3 | 1 |
+| 750-5 | Firas's own armor | 1:35 | 3 | 4 | 1 |
 | 750-6 | Smoke bombs | 1:59 | 1 | 4 | 2 |
-| 750-7 | The old lady's cat | 1:71 | 1 |  | 1 |
+| 750-7 | The old lady's cat | 1:71 | 1 | 1 | 1 |
 | 750-8 | The dinner Firas misses | 1:75 | 2 | 3 | 1 |
 | 750-9 | "No body armor" | 1:75 | 1 | 2 | 1 |
-| 750-10 | Firas playing frozen | 2:85 | 1 | 1 | 2 |
-| 750-11 | The annoying ringtone | 3:5 | 1 |  | 1 |
-| 750-12 | Ahdia and the couch | 3:8 | 1 | 6 | 1 |
-| 750-13 | The lives they would have had | 3:8 | 1 |  | 1 |
-| 750-14 | "No hospital" | 3:37 | 2 |  | 1 |
-| 750-15 | Leah's anger | 4:63 | 1 |  | 1 |
-| 750-16 | Tess's depression and medication | 4:63 | 2 | 1 | 1 |
-| 750-17 | Tess's singles and heels | 4:65 | 1 |  | 2 |
-| 750-18 | Ahdia thinks it is a prank | 5:78 | 4 |  | 1 |
-| 750-19 | The wooden plank | 6:9 | 1 |  | 2 |
-| 750-20 | What Ahdia wore to the warehouse | 6:12 | 1 |  | 2 |
-| 750-21 | Kain's rings | 7:42 | 1 | 4 | 1 |
-| 750-22 | Ruth called for backup | 7:53 | 1 |  | 2 |
-| 750-23 | Ahdia's own funeral | 8:40 | 2 |  | 1 |
-| 750-24 | Tess's camera at the stop | 9:62 | 2 | 1 |  |
-| 750-25 | "Stand down" | 10:9 | 2 | 1 | 1 |
-| 750-26 | "Divide and conquer" | 10:32 | 2 |  | 1 |
-| 750-27 | The dogs | 10:39 | 1 | 1 | 1 |
-| 750-28 | Tess's middle finger | 10:60 | 1 | 6 | 1 |
-| 750-29 | The stash duffel | 11:7 | 1 |  |  |
-| 750-30 | "There was always an out" | 11:8 | 1 |  | 1 |
-| 750-31 | Battlea's utility belt | 11:13 | 1 |  | 1 |
-| 750-32 | The police's flashbang | 11:20 | 1 |  | 1 |
-| 750-33 | "Go down fighting" | 11:22 | 1 |  | 1 |
-| 750-34 | Battlea is shot in the armor | 11:23 | 1 | 1 | 2 |
-| 750-35 | Victor's rebar and the grip | 11:24 | 3 | 6 | 2 |
-| 750-36 | Ben's crouch before a jump | 12:1 | 1 | 1 | 1 |
-| 750-37 | Leah skates roller derby | 12:87 | 1 | 3 | 2 |
-| 750-38 | Ahdia sticks their tongue out at Firas | 12:141 | 1 | 2 | 1 |
-| 750-39 | Star Trek lied | 13:1 | 1 |  | 1 |
-| 750-40 | Translocation makes people throw up | 13:3 | 2 | 1 | 4 |
-| 750-41 | The three-thousand-dollar air conditioner | 13:5 | 1 | 1 | 1 |
-| 750-42 | "Some colder hour" | 13:29 | 1 |  | 1 |
-| 750-43 | "Better coffee" | 13:39 | 2 |  | 1 |
-| 750-44 | Mack's almost-smile | 13:51 | 1 |  | 1 |
-| 750-45 | The night of August 14th | 13:77 | 1 | 1 |  |
-| 750-46 | The number 47 | 13:105 | 1 | 10 | 2 |
-| 750-47 | "An asset or a threat" | 13:153 | 1 | 2 | 2 |
-| 750-48 | The thirty-four floors | 13:163 | 1 | 4 | 1 |
-| 750-49 | The coffee mug | 14a:127 | 1 |  | 1 |
-| 750-50 | Making the field smaller | 15:155 | 2 |  | 2 |
-| 750-51 | Ryu's copy inside the visor | 15:225 | 2 |  |  |
-| 750-52 | The domino mask | 15:265 | 1 |  | 1 |
-| 750-53 | Leah's battle cry | 16:49 | 1 | 1 | 1 |
-| 750-54 | Ryu documents it | 16:89 | 2 |  | 2 |
-| 750-55 | People study the squad's videos | 16:157 | 1 |  | 1 |
-| 750-56 | "You knew I'd be useful" | 19:183 | 1 | 1 |  |
-| 750-57 | The desk kept ready for Ruth | 20:21 | 1 |  |  |
-| 750-58 | The slit in the red dress | 21:47 | 2 |  | 1 |
-| 750-59 | "If he touches me" | 21:47 | 1 | 1 | 1 |
-| 750-60 | "Hot bait" | 21:65 | 1 |  | 1 |
-| 750-61 | Leah's cover as Sophie Clement | 21:147 | 2 |  | 1 |
-| 750-62 | The donation to Kain's PAC | 21:147 | 1 | 1 | 1 |
-| 750-63 | "You'll jinx it" | 21:155 | 2 |  | 1 |
-| 750-64 | The gear hidden in the catering | 21:159 | 1 |  | 3 |
-| 750-65 | The badge cloner | 21:165 | 2 |  | 1 |
-| 750-66 | Kain tied in the chair | 21:269 | 3 |  | 1 |
-| 750-67 | The alarm plate under Kain's heel | 21:273 | 1 |  | 1 |
-| 750-68 | The copy bar | 22:13 | 1 | 2 | 1 |
-| 750-69 | Tess's bad exit plan | 22:13 | 1 |  | 1 |
-| 750-70 | The invisible craft | 22:191 | 2 | 1 | 1 |
-| 750-71 | Ruth's ten minutes | 23:175 | 1 |  |  |
-| 750-72 | The CADENS suits | 23:183 | 3 |  | 1 |
-| 750-73 | Mack will not wait | 23:205 | 1 |  | 2 |
-| 750-74 | The teenagers in Kain's hand | 24:163 | 1 | 1 | 1 |
-| 750-75 | Ruth lets the wrong number stand | 25:53 | 2 |  |  |
-| 750-76 | The voiceover in Ahdia's head | 26:3 | 1 |  | 1 |
-| 750-77 | Philips's gun | 26:21 | 3 |  | 1 |
-| 750-78 | "A really bad fifteen seconds" | 26:55 | 1 |  | 1 |
-| 750-79 | "You had enough?" | 26:97 | 2 |  | 1 |
-| 750-80 | Ahdia's packed bag | 30:193 | 1 | 1 | 1 |
+| 750-10 | "Just be there" | 2:43 | 1 | 1 | 1 |
+| 750-11 | Firas playing frozen | 2:85 | 1 | 1 | 2 |
+| 750-12 | The annoying ringtone | 3:5 | 1 |  | 1 |
+| 750-13 | Ahdia and the couch | 3:8 | 1 | 6 | 1 |
+| 750-14 | The lives they would have had | 3:8 | 1 |  | 1 |
+| 750-15 | "No hospital" | 3:37 | 2 |  | 1 |
+| 750-16 | Leah's anger | 4:63 | 1 |  | 1 |
+| 750-17 | Tess's depression and medication | 4:63 | 2 | 1 | 1 |
+| 750-18 | Tess's singles and heels | 4:65 | 1 |  | 2 |
+| 750-19 | "Go down fighting" | 5:65 | 2 | 1 | 1 |
+| 750-20 | Ahdia's cigarette | 5:74 | 1 | 1 |  |
+| 750-21 | Ahdia thinks it is a prank | 5:78 | 4 |  | 1 |
+| 750-22 | The wooden plank | 6:9 | 1 |  | 2 |
+| 750-23 | What Ahdia wore to the warehouse | 6:12 | 1 |  | 2 |
+| 750-24 | Kain's rings | 7:42 | 1 | 4 | 1 |
+| 750-25 | Ruth called for backup | 7:53 | 1 |  | 2 |
+| 750-26 | Ahdia's own funeral | 8:40 | 2 |  | 1 |
+| 750-27 | Tess's camera at the stop | 9:62 | 2 | 1 |  |
+| 750-28 | "Stand down" | 10:9 | 2 | 1 | 1 |
+| 750-29 | "Divide and conquer" | 10:32 | 2 |  | 1 |
+| 750-30 | The dogs | 10:39 | 1 | 1 | 1 |
+| 750-31 | Tess's middle finger | 10:60 | 1 | 6 | 1 |
+| 750-32 | The stash duffel | 11:7 | 1 | 1 |  |
+| 750-33 | "There was always an out" | 11:8 | 1 |  | 1 |
+| 750-34 | Battlea's utility belt | 11:13 | 1 |  | 1 |
+| 750-35 | The police's flashbang | 11:20 | 1 |  | 1 |
+| 750-36 | Battlea is shot in the armor | 11:23 | 1 | 1 | 2 |
+| 750-37 | Victor's rebar and the grip | 11:24 | 3 | 6 | 2 |
+| 750-38 | Ben's crouch before a jump | 12:1 | 1 | 1 | 1 |
+| 750-39 | Leah skates roller derby | 12:87 | 1 | 3 | 2 |
+| 750-40 | Ahdia sticks their tongue out at Firas | 12:141 | 1 | 2 | 1 |
+| 750-41 | Star Trek lied | 13:1 | 1 |  | 1 |
+| 750-42 | Translocation makes people throw up | 13:3 | 2 | 1 | 4 |
+| 750-43 | The three-thousand-dollar air conditioner | 13:5 | 1 | 1 | 1 |
+| 750-44 | "Some colder hour" | 13:29 | 1 |  | 1 |
+| 750-45 | "Better coffee" | 13:39 | 2 |  | 1 |
+| 750-46 | Mack's almost-smile | 13:51 | 1 |  | 1 |
+| 750-47 | The night of August 14th | 13:77 | 1 | 1 |  |
+| 750-48 | The number 47 | 13:105 | 1 | 10 | 2 |
+| 750-49 | "An asset or a threat" | 13:153 | 1 | 2 | 2 |
+| 750-50 | The thirty-four floors | 13:163 | 1 | 4 | 1 |
+| 750-51 | CADENS chairs | 14a:49 | 1 | 2 |  |
+| 750-52 | The coffee mug | 14a:127 | 1 |  | 1 |
+| 750-53 | Making the field smaller | 15:155 | 2 |  | 2 |
+| 750-54 | Ryu's copy inside the visor | 15:225 | 2 |  |  |
+| 750-55 | The domino mask | 15:265 | 1 |  | 1 |
+| 750-56 | Leah's battle cry | 16:49 | 1 | 1 | 1 |
+| 750-57 | Ryu documents it | 16:89 | 2 |  | 2 |
+| 750-58 | People study the squad's videos | 16:157 | 1 |  | 1 |
+| 750-59 | "You knew I'd be useful" | 19:183 | 1 | 2 |  |
+| 750-60 | The desk kept ready for Ruth | 20:21 | 1 |  |  |
+| 750-61 | "Someone should fight for you" | 20:261 | 1 |  | 1 |
+| 750-62 | The video Tess might never post | 21:3 | 1 |  |  |
+| 750-63 | The slit in the red dress | 21:47 | 2 |  | 1 |
+| 750-64 | "If he touches me" | 21:47 | 1 | 1 | 1 |
+| 750-65 | "Hot bait" | 21:65 | 1 |  | 1 |
+| 750-66 | The screenshot Tess saves for Leah | 21:135 | 1 |  |  |
+| 750-67 | Leah's cover as Sophie Clement | 21:147 | 2 |  | 1 |
+| 750-68 | The donation to Kain's PAC | 21:147 | 1 | 1 | 1 |
+| 750-69 | "You'll jinx it" | 21:155 | 2 |  | 1 |
+| 750-70 | The gear hidden in the catering | 21:159 | 1 |  | 3 |
+| 750-71 | The badge cloner | 21:165 | 2 |  | 1 |
+| 750-72 | Kain tied in the chair | 21:269 | 3 |  | 1 |
+| 750-73 | The alarm plate under Kain's heel | 21:273 | 1 |  | 1 |
+| 750-74 | The copy bar | 22:13 | 1 | 2 | 1 |
+| 750-75 | Tess's bad exit plan | 22:13 | 1 |  | 1 |
+| 750-76 | The invisible craft | 22:191 | 2 | 1 | 1 |
+| 750-77 | "No conventional weapon" | 23:103 | 1 | 1 | 1 |
+| 750-78 | Ruth's ten minutes | 23:175 | 1 |  |  |
+| 750-79 | The CADENS suits | 23:183 | 3 |  | 1 |
+| 750-80 | Mack will not wait | 23:205 | 1 |  | 2 |
+| 750-81 | "You've been stuck here" | 24:21 | 1 | 1 |  |
+| 750-82 | The teenagers in Kain's hand | 24:163 | 1 | 1 | 1 |
+| 750-83 | Ruth lets the wrong number stand | 25:53 | 2 |  |  |
+| 750-84 | The voiceover in Ahdia's head | 26:3 | 1 |  | 1 |
+| 750-85 | Philips's gun | 26:21 | 3 |  | 1 |
+| 750-86 | "A really bad fifteen seconds" | 26:55 | 1 |  | 1 |
+| 750-87 | Ahdia's broken rib | 26:95 | 1 | 3 |  |
+| 750-88 | "You had enough?" | 26:97 | 2 |  | 1 |
+| 750-89 | Tess carries Firas out of the fight | 27:13 | 1 | 3 | 1 |
+| 750-90 | "Confirmed kill" | 28:93 | 3 |  | 1 |
+| 750-91 | "If you ever change your mind" | 30:101 | 1 |  |  |
+| 750-92 | "No reason to monitor you" | 30:105 | 1 |  | 1 |
+| 750-93 | Where Ahdia went after downtown | 30:165 | 2 |  | 1 |
+| 750-94 | "I can't lose any of you, too" | 30:189 | 1 |  | 1 |
+| 750-95 | Ahdia's packed bag | 30:193 | 1 | 1 | 1 |
+| 750-96 | The man with the bag | 30:349 | 1 | 1 | 1 |
 
 ## 810 Themes
 

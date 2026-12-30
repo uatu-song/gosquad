@@ -1332,3 +1332,129 @@ R 15:135 even you when you're using your powers
 R 15:135 We can monitor the warehouse, Kain
 = cadenswatch
 R 13:25 Since the warehouse
+# Added in the dedicated read of chapters 20 to 30
+= usefulline
+R 20:69 We knew it would be relevant eventually
+= stopusing|710|CR-7 only works if Ahdia stops using the power
+S 20:95 This only works if she stops using her powers every night
+R 20:97 Good luck with that
+R 20:161 only if she stops trying to save everyone every night
+P 24:155 She reached for the Seed and was gone
+= teachworth
+S 20:223 If I'm not useful, what am I
+S 20:239 Something that gets used until it breaks
+S 20:269 I don't know how to be worth anything except this
+= fightforher|750|"Someone should fight for you"
+S 20:261 Someone should fight for you as hard as you fight for everyone else
+P 29:147 All of them hauling
+= tesswhy|720|Why Tess's teleport still works
+S 21:7 Mine still works. Nobody can tell me why
+R 21:103 Gloom Girl's teleportation
+R 22:83 as everything had gone since the docks
+R 22:167 she knew it, because it was hers
+R 22:171 the same trick her own body did
+R 25:3 It settled over Tess's shoulder
+= tessvideo|750|The video Tess might never post
+S 21:3 I'm either dead or I finally got the guts to post it
+= screenshot|750|The screenshot Tess saves for Leah
+S 21:135 She screenshotted it to show Leah after
+= fountain
+S 22:5 the fountain at the bottom of the drive
+R 22:107 a fountain still running this late in the year
+P 22:115 dropped them into three feet of green water
+R 22:131 Leah wrung a pint of fountain
+= kainheart
+S 22:91 She picked Ben
+= jerichocustody|710|Jericho goes into protective custody
+S 23:69 you're going into protective custody until we clean up this mess
+R 23:75 Protective custody sounds great
+= noweapon|750|"No conventional weapon"
+S 23:103 There's no conventional weapon that works on something that size
+R 28:41 It bounced
+P 28:79 It went into Kain's chest
+= needtemporalist|710|Only a Temporalist can stop Kain
+S 23:107 Another Temporalist. Someone who can manipulate time
+R 23:115 But they could do it
+P 24:161 Ahdia stood in the intersection
+P 24:163 Kain froze mid-step
+= biodecline
+R 23:147 Weeks. Maybe less
+R 23:169 Maybe a week if we're lucky
+R 25:89 But not forever
+P 26:91 Then her body quit arguing
+= squadoffer|710|CADENS offers the squad a place
+S 23:185 And you want us to join
+S 23:193 Can we think about it
+R 23:211 We're not waiting
+= godownfighting
+S 5:65 At least if we die, it'll be fighting
+R 23:227 at least we'll die doing something
+= reddoor
+S 24:13 You can't freeze moments. Only delay them
+= stuckhere|750|"You've been stuck here"
+S 24:21 You've been stuck here. We all have
+R 29:119 an apartment she never left
+= ribback|750|Ahdia's broken rib
+S 26:95 something in there let go
+R 26:115 the rib that had let go earlier
+R 26:171 a hard plate lying over the thing in her side
+R 26:185 breathing shallowly around the left side of herself
+= stashbag
+R 26:155 you're the guy who packs a go-bag
+= firasarmor
+S 26:165 It'll be loose. You're smaller
+R 26:171 It sat too big in the shoulders
+= firasout|750|Tess carries Firas out of the fight
+S 27:13 took them both out of it
+R 28:3 Gloom Girl had translocated out with Firas
+R 28:121 Where's Firas
+R 28:125 Translocated out before engagement
+P 29:79 there was one person on this street who would cross the last ten feet
+= confirmedkill|750|"Confirmed kill"
+S 28:93 Confirmed kill
+S 28:97 Kain is dead
+S 28:111 Dead. They'd won
+P 28:129 the body had gone into motion with nothing alive in it
+= bethere|750|"Just be there"
+S 2:43 Sometimes the best thing you can do is just . . . be there
+R 29:99 We do this together
+P 30:357 I got your back
+= chairs|750|CADENS chairs
+S 14a:49 chairs with opinions about posture
+R 23:181 a chair that adjusted itself under her
+R 30:33 The chair was still too low for the desk
+= cigback|750|Ahdia's cigarette
+S 5:74 lit a cigarette
+R 30:359 a cigarette she had not lit
+= changemind|750|"If you ever change your mind"
+S 30:101 Let me know if you ever change your mind
+= nomonitor|750|"No reason to monitor you"
+S 30:105 We have no reason to monitor you anymore
+P 30:359 a machine she had taken out of a hangar
+= whereahdia|750|Where Ahdia went after downtown
+S 30:165 And what about Ahdia
+S 30:167 Where is she
+P 30:191 You won't
+= loseany|750|"I can't lose any of you, too"
+S 30:189 I can't lose any of you, too
+P 30:191 You won't
+= strings|720|Who held back the authorization
+S 30:265 They wanted us hamstrung
+S 30:277 whoever's pulling strings above us
+= seedbearers|720|More Seeds and Seed-bearers
+S 23:79 A seed from something vast
+S 30:281 Track the Seed-bearers
+S 30:431 That's why they were scattered in the first place
+= gowhen
+R 30:303 Because there's no one but us
+= catpole
+R 30:311 getting old ladies safely across the street
+= bagman|750|The man with the bag
+S 30:349 a man inside it holding a bag
+P 30:355 went over the parapet
+R 30:361 backing out of a corner store with a bag in his hand
+= cadensreadings|720|The woman in the white coat has CADENS's readings
+S 30:425 According to the readings CADENS picked up
+= vessels|720|Kain's bodies are vessels
+S 30:409 Thought the Heart made him more than a vessel
+S 30:455 every one of them asleep and waiting to be worn
