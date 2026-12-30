@@ -1534,3 +1534,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Both stand (Joe: 'Can it be both?' then 'word' to Claude's wording): earlier, the idea of unmasking is put on the table as a plan, with Jericho's help, reasoned from the rule that Eidolon can only turn up fear that is already there (the city fears masked strangers Kain called terrorists). The squad does not act on it then. At the climax, after her flashback, Ruth makes the call and they trust her. The idea has merit and works until Eidolon pivots; Jericho looks helpful and is not to blame as far as anyone can tell. The reasoning as worded is Claude's, approved by Joe.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-JERICHO; amends B-0491
+
+## 2026-12-30: Kain may be the one who first says 'unmask' in public, if it fits (B-0493)
+
+**Joe, verbatim:** "Who says that? Kain? That would be ironic. / It works as long as it fits"
+
+**Ruled:** Conditional: Kain, as a public taunt or dare, is the one who first puts 'unmask' on the table (ironic, since Ruth later takes it). Joe: it works as long as it fits. Where and how it is said is not placed. Jericho's part (telling Ruth why it would work) stands from B-0492.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0492
