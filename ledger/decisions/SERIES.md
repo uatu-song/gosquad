@@ -83,3 +83,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
 
 **Filed:** book-level
+
+## 2026-12-30: Craft: the series relies on show, don't tell (B-0342)
+
+**Joe, verbatim:** "this book series couldn't rely more on show don't tell than most books, I would argue"
+
+**Ruled:** The series relies on show, don't tell more than most books. Context: said after Claude laid out moves 8 to 11 of Book 2 as 29 beats of people talking in rooms with no physical action, and Joe had to force parkour into them ('you still came up with beat of people talking in rooms. I've had to force you to add parkour'). Beats and scenes are to be checked for showing through movement and action before Joe sees them.
+
+**Filed:** book-level
