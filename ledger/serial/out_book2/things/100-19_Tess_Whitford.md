@@ -150,7 +150,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.300.009 | move 18 6 | Uses ability | teleports the three of them out | Tess's teleportation (by FAERIS) |
 | 100-19.2.b00.600.029 | move 18 6 | Acts | take her out | Victor Hernandez |
 
-## Rulings (54)
+## Rulings (55)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -205,9 +205,10 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.049 | B-0441, changed in part by B-0444 | Ruled | The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.) | Victor Hernandez, Leah Turner, THE POLICE, everything, The people held with Leah, The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her |
 | 100-19.2.r17.900.050 | B-0446, changed in part by B-0448 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
 | 100-19.2.r00.900.051 | B-0449 | Ruled | Around move 19 Tess needs another scene with Leta: either she is on a video call with her, or they are at Leta and Tess's apartment later that night. | Leta Owolowo |
-| 100-19.2.r00.900.052 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.053 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.054 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r00.900.052 | B-0452 | Ruled | Tess's arc carries the theme of her father being someone she is ashamed of. That is the pressure point to squeeze (said while reworking move 19). | Tess is ashamed of her father, the chief |
+| 100-19.2.r00.900.053 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.054 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.055 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (26)
 

@@ -4001,6 +4001,8 @@ code	thing	concept	source	what	with	story time	tells of
 530-2.2.r00.900.002	TRIOMF	Ruled	B-0451, series	TRIOMF is the name of the diamond mining company as well as the private security firm.	TRIOMF and what Kain runs through it, everything, TRIOMF Security, the private security outfit Kain's foundation hires		
 180-4.2.r00.900.006	TRIOMF and what Kain runs through it, everything	Ruled	B-0451, series	TRIOMF is the name of the diamond mining company as well as the private security firm.	TRIOMF, TRIOMF Security, the private security outfit Kain's foundation hires		
 530-P2.2.r00.900.002	TRIOMF Security, the private security outfit Kain's foundation hires	Ruled	B-0451, series	TRIOMF is the name of the diamond mining company as well as the private security firm.	TRIOMF, TRIOMF and what Kain runs through it, everything		
+100-19.2.r00.900.052	Tess Whitford	Ruled	B-0452	Tess's arc carries the theme of her father being someone she is ashamed of. That is the pressure point to squeeze (said while reworking move 19).	Tess is ashamed of her father, the chief		
+710-P84.2.r00.900.001	Tess is ashamed of her father, the chief	Ruled	B-0452	Tess's arc carries the theme of her father being someone she is ashamed of. That is the pressure point to squeeze (said while reworking move 19).	Tess Whitford		
 100-12.2.r00.900.072	Ahdia Bacchus	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	CR-7, Dr. Ryu Matsuda		
 230-4.2.r00.900.007	CR-7	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, Dr. Ryu Matsuda		
 100-66.2.r00.900.027	Dr. Ryu Matsuda	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, CR-7		
@@ -4234,7 +4236,7 @@ code	thing	concept	source	what	with	story time	tells of
 720-27.2.r00.900.007	Kain has copies of himself	Ruled	PW-0009, series	Countless clone decoys of himself.	Harding Kain		
 180-13.2.r00.900.007	Kain's copies	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain has copies of himself		
 180-4.2.r00.900.013	TRIOMF and what Kain runs through it, everything	Ruled	PW-0009, series	Countless clone decoys of himself.	Kain's copies		
-100-19.2.r00.900.052	Tess Whitford	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Translocation (FAERIS), FAERIS		
+100-19.2.r00.900.053	Tess Whitford	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Translocation (FAERIS), FAERIS		
 610-5.2.r00.900.007	Translocation (FAERIS)	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, FAERIS		
 210-2.2.r00.900.016	FAERIS	Ruled	PW-0014, series	In Book 2 she works alone with her own FAERIS.	Tess Whitford, Translocation (FAERIS)		
 100-20.2.r00.900.040	Victor Hernandez	Ruled	PW-0040, series	Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him.	Ahdia caused the squad's "powers", Crimson Sable's rebar staff		
@@ -4401,14 +4403,14 @@ code	thing	concept	source	what	with	story time	tells of
 440-P1.2.r00.900.012	The MCC	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
 710-P7.2.r00.900.023	Geneva's assassination	Ruled	T-0604	She watches from the MCC and has FAERIS drop her beside whoever needs her time power. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, The MCC		
 710-P34.2.r00.900.002	Ahdia runs support from the MCC	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Tess Whitford, FAERIS, Geneva's assassination		
-100-19.2.r00.900.053	Tess Whitford	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
+100-19.2.r00.900.054	Tess Whitford	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, FAERIS, Geneva's assassination		
 210-2.2.r00.900.018	FAERIS	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Tess Whitford, Geneva's assassination		
 710-P7.2.r00.900.024	Geneva's assassination	Ruled	T-0605	Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Tess Whitford, FAERIS		
 710-P34.2.r00.900.003	Ahdia runs support from the MCC	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia Bacchus, Geneva's assassination		
 100-12.2.r00.900.118	Ahdia Bacchus	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Geneva's assassination		
 710-P7.2.r00.900.025	Geneva's assassination	Ruled	T-0606	The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2.	Ahdia runs support from the MCC, Ahdia Bacchus		
 710-30.2.r00.900.001	Tess can't repeat the teleport	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess Whitford, FAERIS		
-100-19.2.r00.900.054	Tess Whitford	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, FAERIS		
+100-19.2.r00.900.055	Tess Whitford	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, FAERIS		
 210-2.2.r00.900.019	FAERIS	Ruled	T-0607	In Book 2 Tess has her own personal FAERIS.	Tess can't repeat the teleport, Tess Whitford		
 710-P7.2.r00.900.026	Geneva's assassination	Ruled	T-0608	Fixed: it happens, early in Book 2.			
 710-P7.2.r00.900.027	Geneva's assassination	Ruled	T-0609	Earlier Ahdias stopped it and got utopias that failed. In this timeline it is not stopped. Where the reader learns this is not ruled.			

@@ -273,3 +273,5 @@ kaintakeover|710|Kain's security takes over from the police||
 # added 2026-12-30 (move 19 PROPOSED; B-0449, B-0450)
 carparkroof|410|The rooftop car park where Tess takes the patrol apart||
 tessvtriomf|710|Tess goes straight at Kain's side||
+# added 2026-12-30 (B-0452)
+tessshame|710|Tess is ashamed of her father, the chief||she is ashamed of/she's ashamed of
