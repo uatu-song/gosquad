@@ -2,7 +2,7 @@
 
 - Ratified shots coded: 41: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the tearing (chapter not set) = 10.
 - PROPOSED beats coded: 34: the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 453 in force (283 for Book 2, 170 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column.
+- Rulings coded: 454 in force (284 for Book 2, 170 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column.
 - Not here: 97 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - P numbers are provisional. Real numbers follow the order things appear on the finished pages.
@@ -13,11 +13,11 @@
 
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
-| 100-1 | Firas Bacchus | 4 | 16 | 1 |
+| 100-1 | Firas Bacchus | 4 | 17 | 1 |
 | 100-2 | Ruth Carter |  | 39 | 5 |
 | 100-10 | Faraz Bacchus |  | 21 |  |
 | 100-11 | Naima Bacchus |  | 16 |  |
-| 100-12 | Ahdia Bacchus | 4 | 105 | 15 |
+| 100-12 | Ahdia Bacchus | 4 | 106 | 15 |
 | 100-16 | Ben Bukowski |  | 18 | 11 |
 | 100-19 | Tess Whitford | 10 | 25 | 6 |
 | 100-20 | Victor Hernandez | 1 | 21 | 7 |
@@ -282,7 +282,7 @@
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 | 3 | 1 |
 | 710-P3 | The kettle and the pile | 4 | 5 | 4 |
 | 710-P4 | The million views | 1 | 4 |  |
-| 710-P5 | Firas's line on fear | 1 | 4 |  |
+| 710-P5 | Firas's line on fear | 1 | 3 |  |
 | 710-P6 | The tearing: Eidolon's origin | 10 | 6 |  |
 | 710-P7 | The convention and Geneva's speech |  | 8 | 5 |
 | 710-P8 | The policeman's ball |  | 9 |  |
@@ -413,7 +413,7 @@
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
 | 840-1 | All point-of-view stretches | 4 |  |  |
-| 840-2 | Narrator outside any one person, or moving between people | 1 | 1 |  |
+| 840-2 | Narrator outside any one person, or moving between people | 1 | 2 |  |
 | 840-3 | The narration, as a joke teller |  |  | 1 |
 
 ## 850 Craft: action scenes
