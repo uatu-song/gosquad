@@ -315,7 +315,7 @@ Joe: "Honestly, maybe we can use this even more. Tess is hiding something, growi
 3. Tess, cornered: her father reached out.
 4. Ruth: "What did he want?"
 5. The embarrassing reveal (Joe; what it is, is Claude's holding pick): Tess plays the voicemail. The chief, warm and easy, inviting his daughter to the policeman's ball, Saturday, a seat at his table, and he would love a dance. Ruth works hard at her face. Tess: "Don't."
-6. Leah's "revenge" (Joe 2026-12-30, B-0386): a reversal of Book 1, where Leah had to wear a dress to infiltrate and hated it (B1 21:39 to 21:47: "Playing dress-up for a billionaire creep", "But I'm picking the dress"; Tess filmed her being talked into it, 21:37). Holding beat (Claude's): Leah has been in the roof doorway with a coffee for all of it. Phone already up, filming. "I'm picking the dress."
+6. Leah is there for it too (Joe 2026-12-30, B-0393: "Reveal to Ruth and Leah"): in the roof doorway with a coffee, hearing the voicemail. She says nothing yet. Her turn comes after the dinner.
 
 ### Before the ball: dinner at Tess's — PROPOSED, laid out by Claude 2026-12-30, not ratified
 
@@ -331,6 +331,14 @@ Joe (B-0382): "Tess goes home--Leta joins her eventually. That scene can be conf
 6. (Joe's lines and order, 2026-12-30, B-0390 to B-0392.) The sticking point is the plus-one. Tess: "No... I don't want... my dad doesn't know about..." and she points to herself and Leta.
 7. Leta laughs. "The man has more of a problem with me than his daughter moonlighting as a stripper. Men."
 8. Korede blurts: "I'll go."
+
+### The dress-up, with Leah — PROPOSED; Joe's scene and order 2026-12-30 (B-0386, B-0393); beats are Claude's holding picks
+
+Order (Joe): "Tess suspicion. Reveal to Ruth and Leah. Dinner. Then the dress up scene with Leah? I think that's the order". Leah's "revenge" is a reversal of Book 1, where Leah had to wear a dress to infiltrate and hated it (B1 21:39 to 21:47: "Playing dress-up for a billionaire creep", "But I'm picking the dress"; Tess filmed her being talked into it, 21:37).
+
+1. Tess has said yes to the ball and has nothing to wear to it. Leah arrives with garment bags over one arm and her phone already up in the other hand, filming. "I'm picking the dress."
+2. Dress after dress, Tess in and out from behind a door, worse each time, Leah narrating for the camera the way Tess narrated her. Tess, in the one that fits: "If you post that." Leah keeps filming.
+3. Korede's borrowed suit gets pinned up in the same room. (Whose suit it is, is not set.)
 
 ### Move 15: the policeman's ball — PROPOSED, laid out by Claude 2026-12-30, not ratified
 

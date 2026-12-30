@@ -827,3 +827,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Order: Tess's line (her dad doesn't know about her and Leta), then Leta's laugh and line about the chief, then Korede blurts I'll go. (Joe's answer to being told to say so if he wanted Leta's line between the other two.)
 
 **Filed:** ARCS:CHR-LETA; amends B-0391
+
+## 2026-12-30: Order of the ball thread (B-0393)
+
+**Joe, verbatim:** "What's the sequence? Tess suspicion. Reveal to Ruth and Leah. Dinner. Then the dress up scene with Leah? I think that's the order"
+
+**Ruled:** Sequence: Tess's suspicious behaviour; the reveal, to Ruth and Leah; the dinner (with Leta and Korede); then the dress-up scene with Leah; then the ball. So Leah is present at the reveal, and her dress revenge is its own scene after the dinner.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-LEAH; amends B-0386
