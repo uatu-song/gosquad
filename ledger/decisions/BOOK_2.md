@@ -963,3 +963,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Offered as a maybe: the cop who got reamed out for leaking info goes into the shop to harass Leah and brings a few friends; Webb is one of them. The cop talking to her says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and she can't help but react angrily at the cop who killed Bennett. It triggers Leah; they retaliate (the arrest). So Webb is back in the scene, but as one of the group, with no personal history with Leah.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0408
+
+## 2026-12-30: Move 17 ratified as reworked (B-0411)
+
+**Joe, verbatim:** "ratify, move forward"
+
+**Ruled:** Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her.
+
+**Filed:** book-level

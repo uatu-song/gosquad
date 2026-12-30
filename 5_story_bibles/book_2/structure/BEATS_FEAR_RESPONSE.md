@@ -388,6 +388,18 @@ Rests on (ruled): Ahdia appears quiet at 12, 15 and 17 (B-0151); Ryu is her supp
 4. Her one phone call. Bail costs money. (Joe 2026-12-30, B-0401.) She does not call Victor: he runs a non-profit and has no money. She thinks she is choosing wisely, and calls Ahdia, who promised. INTERCUT: Ahdia's phone ringing on an empty bed. No bathrobe. No slippers. It rings out. No dice.
 6. Victor comes for her anyway (how he hears, and how a man with no money gets her out, are not set). The same bench, the other way round. He does not make the joke. He does not make the joke. Outside, walking, he says the thing he has been building to, about the two of them, and she cuts across it: this is what she meant. This, right here. She keeps walking. He keeps up.
 
+### Move 18: Korede hits back, and is taken out of it — PROPOSED, laid out by Claude 2026-12-30, not ratified
+
+Rests on (ruled): Korede's part in Book 2 can end where his piece leaves the board, at move 18 (B-0106); his last scene comes after he serves as Tess's date to the ball (B-0194); he had his phone out at the ball and met "So well-spoken." there, the slow simmer (B-0398, B-0399); he and Leta do not know who the squad are (B-0396); a taken piece is not a death. Reading (Claude's): he lands a real blow on the police, and Kain's side removes him for it. Everything below is Claude's.
+
+1. LETA AND KOREDE'S PLACE, night. The arrest is already online, shot from the coffee queue: "For what?" "We'll figure that out." Korede knows her; she is one of Tess's friends who fussed over his collar. He is at his laptop cutting it together with what his breast pocket took at the ball: the same uniforms, dress blues, a hand on his shoulder, "So well-spoken." He works fast and says nothing. Leta, behind him: once it is up it cannot come down. He posts it.
+2. THE COUNTER. The same counter that ran in chapter 2, running again, faster. Phones across the city. The desk at the station ringing and ringing. The cop from the loading dock watching himself say it.
+3. It works. By morning officers are on leave pending review, a spokesman is reading a statement, and Leta's march has its crowd back and then some. For one day the kid with the phone has done what the squad could not.
+4. Chief Whitford watches the video once, at his desk, with no expression. He knows that ballroom. He knows the boy. He knows who brought him.
+5. Kain's side answers by evening. The account is gone. A panel show has the boy's name and his face and the words FAKE NEWS, and a street that looks a lot like his. People gather outside the building who are not marchers.
+6. Leta packs his bag for him while he argues. She is sending him out of the city, to family, tonight. He does not want to go. She is not asking.
+7. THE BUS STATION. Tess comes to see him off, as the chief's daughter and nothing else. She says she is sorry she took him there. Korede: "I'm not." He gets on. Through the window, his phone in his hand with nothing on it, and his face holding. The bus pulls out. (His last scene in the book.)
+
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
 The prologue is brief and oblique and comes before chapter 1. The ten shots below are used right after Geneva is shot, as the full telling. Reading offered by Claude and accepted with "sure": shots 1 to 8 are what already happened; shots 9 and 10 (it feeds; the window, the lock) are the deployment, in the present. To be massaged into place when the book gets there.
