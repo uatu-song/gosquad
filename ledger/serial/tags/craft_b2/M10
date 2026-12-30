@@ -1,8 +1,10 @@
 # Move 10. Point of view: Book 2 is told in third person omniscient (B-0326).
 pov 1-7 narr third person omniscient (B-0326)
+act 1-1 run Tess runs a line of rooftops while she reads Ruth the floor plan
+1 cut INTERCUT: Tess, across the city | PK run tess on a line of her own along rooftops and rail tops
 2 sym The crossed-out page
 3 for work somewhere like here
 4 ant Anyone who looks at her too long, or not at all
 5 for says yes too fast
 6 J sat narr Federal partners thanked and shown the door | iro Kain, praising the chief by first name
-7 cli Ruth keeps walking
+7 cli Ruth keeps walking | PK balance tess mid-stride along a parapet | cut sees the same press conference through somebody's window

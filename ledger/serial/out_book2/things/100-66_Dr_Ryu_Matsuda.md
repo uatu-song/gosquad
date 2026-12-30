@@ -44,7 +44,7 @@ Beats and rulings, not finished pages.
 | 100-66.2.b00.610.004 | hall afterward 8 | Used | passes as staff | Ryu's badge |
 | 100-66.2.b00.620.003 | hall afterward 8 | Knows | reads her number |  |
 
-## Rulings (25)
+## Rulings (26)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -64,17 +64,18 @@ Beats and rulings, not finished pages.
 | 100-66.2.r04.900.014 | B-0323 | Ruled | Ryu smuggling the treatment out of CADENS is dropped (maybe overdoing it). Overseer would want Ahdia taken care of, because she tried recruiting her and is trying to attract her with honey. It is like a badly kept secret, and it could set up the SecDef calling Bourn out for it, saying a single injection costs taxpayers hundreds of thousands of dollars. | Ahdia Bacchus, CR-7, Director Harriet Bourn, CADENS, The Overseer is Bourn, The Secretary of Defense, Ahdia's CR-7 treatment with Ryu, Bourn has Ahdia looked after with CR-7, a badly kept secret |
 | 100-66.2.r04.900.015 | B-0324 | Ruled | After Ahdia slips into her room she texts someone 'u up?', and then the book cuts to Ryu showing up with the CR-7. A nice touch (Joe). | Ahdia Bacchus, CR-7, Ahdia's room, Ahdia's CR-7 treatment with Ryu, The "u up?" text |
 | 100-66.2.r00.900.016 | B-0339, series | Ruled | The most important thing to foster up to the Book 4 cliffhanger where Ahdia is lost is a will-they-won't-they dynamic between Ahdia and Ryu. (Reading: 'that plotline' and 'that point' are the losing of Ahdia that ends the first half of Book 4, so this covers Books 2, 3 and the first half of Book 4.) | Ahdia Bacchus |
-| 100-66.2.r00.900.017 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.018 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
-| 100-66.2.r00.900.019 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
-| 100-66.2.r00.900.020 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, FAERIS |
-| 100-66.2.r00.900.021 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Ahdia Bacchus |
-| 100-66.2.r00.900.022 | RL-0198 | Ruled | She extorts him for treatments and intel. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.023 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.024 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
-| 100-66.2.r00.900.025 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
+| 100-66.2.r00.900.017 | B-0359 | Ruled | On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner |
+| 100-66.2.r00.900.018 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.019 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
+| 100-66.2.r00.900.020 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
+| 100-66.2.r00.900.021 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, FAERIS |
+| 100-66.2.r00.900.022 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Ahdia Bacchus |
+| 100-66.2.r00.900.023 | RL-0198 | Ruled | She extorts him for treatments and intel. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.024 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.025 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
+| 100-66.2.r00.900.026 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (11)
+## Ratified PROVISIONALLY, expected to change, counted apart (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -84,8 +85,10 @@ Beats and rulings, not finished pages.
 | 100-66.2.v00.500.001 | PROVISIONAL move 8 6 | Relationship | doctor to doctor | Ruth Carter |
 | 100-66.2.v00.860.001 | PROVISIONAL move 8 6 | Makes a joke | gets it wrong socially by being too interested | Awkwardness |
 | 100-66.2.v00.400.003 | PROVISIONAL move 8 7 | Speaks | no buttons |  |
+| 100-66.2.v00.210.001 | PROVISIONAL move 9 7 | Looks | awkward, out of place in the dust |  |
 | 100-66.2.v00.400.004 | PROVISIONAL move 9 7 | Speaks | Overseer wants Ahdia's physician to come in |  |
-| 100-66.2.v00.600.002 | PROVISIONAL move 9 7 | Acts | holds out a badge |  |
+| 100-66.2.v00.600.002 | PROVISIONAL move 9 7 | Acts | waits for them there |  |
+| 100-66.2.v00.600.003 | PROVISIONAL move 9 7 | Acts | holds out a badge |  |
 | 100-66.2.v00.860.002 | PROVISIONAL move 9 7 | Makes a joke | Ms. Bacchus's physician | Awkwardness |
-| 100-66.2.v00.600.003 | PROVISIONAL move 10 1 | Acts | walks her through three doors |  |
-| 100-66.2.v00.600.004 | PROVISIONAL move 11 1 | Acts | introduces them |  |
+| 100-66.2.v00.600.004 | PROVISIONAL move 10 1 | Acts | walks her through three doors |  |
+| 100-66.2.v00.600.005 | PROVISIONAL move 11 1 | Acts | introduces them |  |

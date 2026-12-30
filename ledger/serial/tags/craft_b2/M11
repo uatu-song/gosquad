@@ -4,5 +4,6 @@ pov 1-7 narr third person omniscient (B-0326)
 3 for not all of them are in the building
 4 dir Neither speaks
 5 dir He means it | sym He holds the door
-6 iro Everyone works hard at not looking at Tess
-7 iro having a quiet night for once | sym replays to an empty couch | cli having a quiet night for once
+act 6-7 run A night roof run where nobody will say it to Tess
+6 iro Everyone works hard at not looking at Tess | PK run squad strung out in a line
+7 sym Four people standing on four different roofs | iro having a quiet night for once | sym replays to an empty couch | cli having a quiet night for once

@@ -1807,4 +1807,6 @@ Concepts 630, 635 and 640 (setups, reminders, payoffs) are one reader's picks to
 
 ## Checked for and not in Book 1
 
+- Flip: 0
+- Vault, kind not named: 0
 - Brutes: 0

@@ -10649,11 +10649,11 @@
 "a": 6.01,
 "z": 6.02,
 "who": [
+"100-21",
 "100-16",
 "100-20",
-"100-2",
 "100-19",
-"100-21"
+"100-2"
 ],
 "prop": "PROVISIONAL"
 }
@@ -10675,11 +10675,11 @@
 "a": 6.03,
 "z": 6.03,
 "who": [
+"100-20",
 "100-2",
 "100-19",
 "100-21",
-"100-16",
-"100-20"
+"100-16"
 ],
 "prop": "PROVISIONAL"
 }
@@ -10690,7 +10690,7 @@
 "at": "T5.2020.060",
 "how": "order",
 "title": "Ryu brings Ruth the visitor's badge from Overseer",
-"why": "M9 7; after the others, the day is not stated",
+"why": "M9 7: waiting at the Academy when they get there",
 "by": [],
 "part": [],
 "seen": [
@@ -10702,7 +10702,11 @@
 "z": 7,
 "who": [
 "100-66",
-"100-2"
+"100-2",
+"100-19",
+"100-21",
+"100-16",
+"100-20"
 ],
 "prop": "PROVISIONAL"
 }
@@ -10737,7 +10741,7 @@
 "code": "920-P58",
 "at": "T5.2030.020",
 "how": "order",
-"title": "The chief takes the hall; Ruth and Tess see it on the screens",
+"title": "The chief takes the hall; Ruth sees it on the screens, Tess through a window",
 "why": "M10 6 and 7",
 "by": [],
 "part": [],
@@ -10757,18 +10761,12 @@
 "prop": "PROVISIONAL"
 },
 {
-"k": "r",
+"k": "m",
 "b": 2,
 "c": "M11",
 "a": 7,
 "z": 7,
-"who": [
-"100-2",
-"100-16",
-"100-19",
-"100-21",
-"100-20"
-],
+"who": [],
 "prop": "PROVISIONAL"
 }
 ]
@@ -10817,7 +10815,7 @@
 "code": "920-P60",
 "at": "T5.2040.020",
 "how": "order",
-"title": "That night nobody will say it to Tess",
+"title": "On a night roof run nobody will say it to Tess",
 "why": "M11 6 \"night\"",
 "by": [],
 "part": [],

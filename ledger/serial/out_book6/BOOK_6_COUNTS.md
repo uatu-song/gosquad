@@ -33,7 +33,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 620-1 | Parkour and freerunning |  | 1 | 2 |
+| 620-1 | Parkour and freerunning |  | 1 | 3 |
 
 ## Every ruling filed under Book 6
 

@@ -2,9 +2,10 @@
 
 Beats and rulings, not finished pages.
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P45.2.v00.610.001 | PROVISIONAL move 10 6 | Used |  |  |
-| 710-P45.2.v00.610.002 | PROVISIONAL move 11 7 | Used |  |  |
+| 710-P45.2.v00.610.002 | PROVISIONAL move 10 7 | Used |  |  |
+| 710-P45.2.v00.610.003 | PROVISIONAL move 11 7 | Used |  |  |

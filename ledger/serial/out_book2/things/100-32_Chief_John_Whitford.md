@@ -22,7 +22,7 @@ Beats and rulings, not finished pages.
 | 100-32.2.r00.900.007 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
 | 100-32.2.r00.900.008 | B-0222 | Ruled | The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163. | Tess Whitford, Harding Kain, The Secretary of Defense, The policeman's ball |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (5)
+## Ratified PROVISIONALLY, expected to change, counted apart (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -30,4 +30,5 @@ Beats and rulings, not finished pages.
 | 100-32.2.v00.600.001 | PROVISIONAL move 10 6 | Acts | press conference |  |
 | 100-32.2.v00.800.001 | PROVISIONAL move 10 6 | Theme | takes the hall and everything in it | Impunity of the powerful |
 | 100-32.2.v00.500.002 | PROVISIONAL move 10 7 | Relationship | father and daughter | Tess Whitford |
-| 100-32.2.v00.610.001 | PROVISIONAL move 11 7 | Used |  |  |
+| 100-32.2.v00.610.001 | PROVISIONAL move 10 7 | Used | on TV |  |
+| 100-32.2.v00.610.002 | PROVISIONAL move 11 7 | Used | on TV |  |

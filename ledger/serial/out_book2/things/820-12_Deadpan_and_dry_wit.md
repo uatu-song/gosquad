@@ -12,8 +12,9 @@ Beats and rulings, not finished pages.
 | 820-12.2.b04.650.004 | treatment 9 | Occurs | So are you, Ryu | Ahdia Bacchus |
 | 820-12.2.b00.650.005 | convention 4 | Occurs | She says it is a paycheck | Director Harriet Bourn |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 820-12.2.v00.650.001 | PROVISIONAL move 9 2 | Occurs | Leah did it for me | Victor Hernandez |
+| 820-12.2.v00.650.002 | PROVISIONAL move 9 6b | Occurs | a good way to break an ankle before anybody needs them | Ben Bukowski |

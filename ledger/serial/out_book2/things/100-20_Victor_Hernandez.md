@@ -31,7 +31,7 @@ Beats and rulings, not finished pages.
 | 100-20.2.b00.500.006 | station 6 | Relationship |  | Leah Turner |
 | 100-20.2.b00.600.004 | station 6 | Acts | takes her hand in the open |  |
 
-## Rulings (22)
+## Rulings (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -56,9 +56,10 @@ Beats and rulings, not finished pages.
 | 100-20.2.r03.900.019 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Ben Bukowski, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps) |
 | 100-20.2.r00.900.020 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Leah Turner, Ben Bukowski, Victor and Leah, The police station (desk, lobby, interview room, steps), Leah bails Victor out of holding |
 | 100-20.2.r00.900.021 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
-| 100-20.2.r00.900.022 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
+| 100-20.2.r00.900.022 | B-0359 | Ruled | On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, Ben Bukowski, Tess Whitford, Leah Turner, Dr. Ryu Matsuda |
+| 100-20.2.r00.900.023 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (9)
+## Ratified PROVISIONALLY, expected to change, counted apart (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -68,6 +69,16 @@ Beats and rulings, not finished pages.
 | 100-20.2.v00.500.001 | PROVISIONAL move 9 2 | Relationship | on the same side | Ben Bukowski |
 | 100-20.2.v00.860.001 | PROVISIONAL move 9 2 | Makes a joke | Leah did it for me | Deadpan and dry wit, Banter and teasing |
 | 100-20.2.v00.600.002 | PROVISIONAL move 9 3 | Acts | watch | Ben Bukowski |
-| 100-20.2.v00.300.001 | PROVISIONAL move 9 6b | Uses ability | lands next to Ruth | Parkour and freerunning |
+| 100-20.2.v00.300.001 | PROVISIONAL move 9 6b | Uses ability | one long line, rail to cornice to handrail | Parkour and freerunning |
+| 100-20.2.v00.320.001 | PROVISIONAL move 9 6b | Parkour move | onto the top of an iron railing with both feet | Leap or jump |
+| 100-20.2.v00.320.002 | PROVISIONAL move 9 6b | Parkour move | a stride along it rail to rail | Balance |
+| 100-20.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | a jump to a building's cornice caught at the chest | Leap or jump |
+| 100-20.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a sidestep along the ledge | Balance |
+| 100-20.2.v00.320.005 | PROVISIONAL move 9 6b | Parkour move | down onto a stair handrail | Drop |
+| 100-20.2.v00.320.006 | PROVISIONAL move 9 6b | Parkour move | go over it together, hands down onto a row of bin lids | Vault, kind not named |
 | 100-20.2.v00.400.002 | PROVISIONAL move 9 6b | Speaks | answers him before Ruth has to |  |
-| 100-20.2.v00.500.002 | PROVISIONAL move 9 6b | Relationship | at her side from here on | Ruth Carter |
+| 100-20.2.v00.500.002 | PROVISIONAL move 9 6b | Relationship | still arguing, over the rail in step | Ben Bukowski |
+| 100-20.2.v00.600.003 | PROVISIONAL move 9 6b | Acts | go over the same rail together, neither remarks on it | Ben Bukowski |
+| 100-20.2.v00.800.001 | PROVISIONAL move 9 6b | Theme | the two who disagree loudest move as one thing | Ben Bukowski, Team and chosen family |
+| 100-20.2.v00.500.003 | PROVISIONAL move 9 6c | Relationship | at her side from here on | Ruth Carter |
+| 100-20.2.v00.600.004 | PROVISIONAL move 9 6c | Acts | lands next to Ruth and stays there |  |

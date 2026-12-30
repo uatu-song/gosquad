@@ -107,7 +107,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.063 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
 | 510-1.2.r00.900.064 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (13)
+## Ratified PROVISIONALLY, expected to change, counted apart (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -118,9 +118,15 @@ Beats and rulings, not finished pages.
 | 510-1.2.v00.600.003 | PROVISIONAL move 9 6a | Acts | smirk |  |
 | 510-1.2.v00.620.001 | PROVISIONAL move 9 6a | Knows | they need to sharpen their skills |  |
 | 510-1.2.v00.800.001 | PROVISIONAL move 9 6a | Theme | excited together | Team and chosen family |
-| 510-1.2.v00.300.001 | PROVISIONAL move 9 6b | Uses ability | each of them in turn, one after another, which moves are not picked yet | Parkour and freerunning |
+| 510-1.2.v00.230.001 | PROVISIONAL move 9 6b | Body | pay for it a little: forearms, palms, breath |  |
+| 510-1.2.v00.300.001 | PROVISIONAL move 9 6b | Uses ability | each of them in turn, who gets which move is a holding place | Parkour and freerunning |
+| 510-1.2.v00.800.002 | PROVISIONAL move 9 6b | Theme | they pay for it a little, all of them | Power and what it costs the body |
+| 510-1.2.v00.800.003 | PROVISIONAL move 9 6b | Theme | nobody has powers and nobody misses | Ordinary people choosing to act |
 | 510-1.2.v00.600.004 | PROVISIONAL move 9 6c | Acts | end up at the Academy |  |
-| 510-1.2.v00.600.005 | PROVISIONAL move 11 6 | Acts | don't look at Tess |  |
-| 510-1.2.v00.800.002 | PROVISIONAL move 11 6 | Theme | everyone works hard at not looking | Team and chosen family |
-| 510-1.2.v00.500.001 | PROVISIONAL move 11 7 | Relationship |  | Tess Whitford |
-| 510-1.2.v00.600.006 | PROVISIONAL move 11 7 | Acts | nobody does |  |
+| 510-1.2.v00.220.001 | PROVISIONAL move 11 6 | Wears |  | The squad's original suits |
+| 510-1.2.v00.300.002 | PROVISIONAL move 11 6 | Uses ability | strung out in a line | Parkour and freerunning |
+| 510-1.2.v00.320.001 | PROVISIONAL move 11 6 | Parkour move | strung out in a line | Sprint or running line |
+| 510-1.2.v00.600.005 | PROVISIONAL move 11 6 | Acts | don't look at Tess, don't take the gap beside her |  |
+| 510-1.2.v00.800.004 | PROVISIONAL move 11 6 | Theme | everyone works hard at not looking | Team and chosen family |
+| 510-1.2.v00.500.001 | PROVISIONAL move 11 7 | Relationship | apart from them | Tess Whitford |
+| 510-1.2.v00.600.006 | PROVISIONAL move 11 7 | Acts | nobody says it, four people on four different roofs |  |

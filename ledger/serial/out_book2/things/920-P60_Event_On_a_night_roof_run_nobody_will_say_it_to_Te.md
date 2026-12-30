@@ -1,4 +1,4 @@
-# 920-P60 Event: That night nobody will say it to Tess: Book 2 so far
+# 920-P60 Event: On a night roof run nobody will say it to Tess: Book 2 so far
 
 Beats and rulings, not finished pages.
 

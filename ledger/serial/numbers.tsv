@@ -614,6 +614,7 @@
 350	P6	genpodium		The convention podium
 350	P7	pastries		Victor's box of pastries
 350	P8	drawing		Jericho's drawing on the glass
+350	P9	windowtv		A stranger's TV seen through a window
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -696,6 +697,8 @@
 410	P7	dressingroom		Geneva's dressing room
 410	P8	hallstage		The convention hall: stage, aisle and wings
 410	P9	rig		The lighting rig and catwalk
+410	P10	streetlight		The street light Ruth swings from
+410	P11	runroofs		The rooftops of the squad's training runs
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -868,6 +871,8 @@
 630	19	p_crawl		Crawl
 630	20	p_dodge		Change of direction
 630	21	p_glide		Glide on the wings
+630	P1	p_flip		Flip
+630	P2	p_vault		Vault, kind not named
 640	1	h_all		All hand-to-hand moves
 640	2	h_elbow		Elbow
 640	3	h_punch		Punch
@@ -1422,6 +1427,8 @@
 850	P2	scene: Scene: The squad breaks the kettle		Scene: The squad breaks the kettle
 850	P3	scene: Scene: The rooftop gap: Tess's first jump		Scene: The rooftop gap: Tess's first jump
 850	P4	scene: Scene: Ruth jumps off the penthouse roof and the squad follows		Scene: Ruth jumps off the penthouse roof and the squad follows
+850	P5	scene: Scene: Tess runs a line of rooftops while she reads Ruth the floor plan		Scene: Tess runs a line of rooftops while she reads Ruth the floor plan
+850	P6	scene: Scene: A night roof run where nobody will say it to Tess		Scene: A night roof run where nobody will say it to Tess
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
 920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
 920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts
@@ -1704,9 +1711,9 @@
 920	P55	b_benout		Event: Victor gets Ben out; Kain announces his run on the lobby TV
 920	P56	b_basics		Event: On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves
 920	P57	b_ruthhired		Event: Bourn asks Ruth to look for whoever did it
-920	P58	b_caseseized		Event: The chief takes the hall; Ruth and Tess see it on the screens
+920	P58	b_caseseized		Event: The chief takes the hall; Ruth sees it on the screens, Tess through a window
 920	P59	b_jericho		Event: Jericho explains that only the drones could do it
-920	P60	b_sayit		Event: That night nobody will say it to Tess
+920	P60	b_sayit		Event: On a night roof run nobody will say it to Tess
 920	P61	r_primeknocks		Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down
 920	P62	r_primestands		Event: Book 4 opens on Prime standing over Ahdia
 920	P63	b_roofjump		Event: Ruth jumps off the roof; the others watch from the edge

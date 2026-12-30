@@ -16,3 +16,10 @@ Beats and rulings, not finished pages.
 | 830-5.2.b00.650.008 | tearing 1 | Occurs | like heat off a road |  |
 | 830-5.2.b00.650.009 | tearing 2 | Occurs | the way an animal grazes |  |
 | 830-5.2.b00.650.010 | tearing 6 | Occurs | the way you'd pull threads out of cloth by colour |  |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-5.2.v00.650.001 | PROVISIONAL move 9 6 | Occurs | so fast it reads as one fall |  |
+| 830-5.2.v00.650.002 | PROVISIONAL move 9 6b | Occurs | flat as a plank |  |

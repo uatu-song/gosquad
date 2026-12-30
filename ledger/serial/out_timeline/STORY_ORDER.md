@@ -1475,15 +1475,15 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2020.056** The squad trains on the move without the battle suits (920-P65; before/after only; PROVISIONAL)
 - Placed by: M9 6a and 6b; straight after the jump
-- Shown: Book 2 move 9 6a-6b PROVISIONAL (Ben Bukowski, Victor Hernandez, Ruth Carter, Tess Whitford, Leah Turner)
+- Shown: Book 2 move 9 6a-6b PROVISIONAL (Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, Ruth Carter)
 
 **T5.2020.057** The squad ends up at the Academy, shuttered and dusty (920-P66; before/after only; PROVISIONAL)
 - Placed by: M9 6c
-- Shown: Book 2 move 9 6c PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
+- Shown: Book 2 move 9 6c PROVISIONAL (Victor Hernandez, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski)
 
 **T5.2020.060** Ryu brings Ruth the visitor's badge from Overseer (920-P64; before/after only; PROVISIONAL)
-- Placed by: M9 7; after the others, the day is not stated
-- Shown: Book 2 move 9 7 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter)
+- Placed by: M9 7: waiting at the Academy when they get there
+- Shown: Book 2 move 9 7 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
 ## T5.2030 Ruth's first visit to CADENS
 
@@ -1491,10 +1491,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M10 1 to 5
 - Shown: Book 2 move 10 1-5 PROVISIONAL (Ruth Carter, Dr. Ryu Matsuda, Tess Whitford, Director Harriet Bourn)
 
-**T5.2030.020** The chief takes the hall; Ruth and Tess see it on the screens (920-P58; before/after only; PROVISIONAL)
+**T5.2030.020** The chief takes the hall; Ruth sees it on the screens, Tess through a window (920-P58; before/after only; PROVISIONAL)
 - Placed by: M10 6 and 7
 - Shown: Book 2 move 10 6-7 PROVISIONAL (Chief John Whitford, Harding Kain, Tess Whitford, Ruth Carter)
-- Played back: Book 2 move 11 7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
+- Remembered or narrated: Book 2 move 11 7 PROVISIONAL
 
 ## T5.2040 Jericho's help
 
@@ -1503,7 +1503,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Shown: Book 2 move 11 1-5 PROVISIONAL (Dr. Ryu Matsuda, Dr. Jericho, Ruth Carter, Tess Whitford)
 - Told: Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
-**T5.2040.020** That night nobody will say it to Tess (920-P60; before/after only; PROVISIONAL)
+**T5.2040.020** On a night roof run nobody will say it to Tess (920-P60; before/after only; PROVISIONAL)
 - Placed by: M11 6 "night"
 - Shown: Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 

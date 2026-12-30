@@ -73,6 +73,8 @@ p_balance|630|Balance||
 p_crawl|630|Crawl||
 p_dodge|630|Change of direction||
 p_glide|630|Glide on the wings||
+p_flip|630|Flip||
+p_vault|630|Vault, kind not named||
 h_all|640|All hand-to-hand moves||
 h_punch|640|Punch||
 h_kick|640|Kick||

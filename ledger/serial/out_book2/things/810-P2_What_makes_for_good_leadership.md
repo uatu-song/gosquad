@@ -17,5 +17,5 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-P2.2.v00.800.001 | PROVISIONAL move 9 5 | Theme | Ruth says it, then goes first | Ruth Carter |
-| 810-P2.2.v00.800.002 | PROVISIONAL move 9 6b | Theme | Victor stands with her | Ruth Carter |
+| 810-P2.2.v00.800.002 | PROVISIONAL move 9 6c | Theme | Victor stands with her | Ruth Carter |
 | 810-P2.2.v00.800.003 | PROVISIONAL move 10 5 | Theme | made it alone | Ruth Carter |

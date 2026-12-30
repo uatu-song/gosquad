@@ -55,7 +55,7 @@ Beats and rulings, not finished pages.
 | 100-16.2.b00.610.003 | hall afterward 4 | Used | the gap he flagged |  |
 | 100-16.2.b00.500.008 | hall afterward 7 | Relationship | she trusts him | Director Harriet Bourn |
 
-## Rulings (20)
+## Rulings (21)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -78,9 +78,10 @@ Beats and rulings, not finished pages.
 | 100-16.2.r00.900.017 | B-0315, holding idea | Ruled | Holding idea (Joe: 'maybe', 'Let's say'): move 3 is where the reason for the Go Squad to be at the convention goes in. Ben moonlights as security; he is not there as Go Squad, he is there as a bodyguard. Bourn got him the gig, which then transitions to Geneva and Bourn's interaction. | Geneva Windrow, Director Harriet Bourn, The Go Squad, The convention and Geneva's speech, Ben's security job at the convention, Geneva and Bourn's scene before the speech |
 | 100-16.2.r00.900.018 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ruth Carter, Leah Turner, The suit stripes, one colour per member |
 | 100-16.2.r00.900.019 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
-| 100-16.2.r00.900.020 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
+| 100-16.2.r00.900.020 | B-0359 | Ruled | On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda |
+| 100-16.2.r00.900.021 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (12)
+## Ratified PROVISIONALLY, expected to change, counted apart (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -91,8 +92,18 @@ Beats and rulings, not finished pages.
 | 100-16.2.v00.400.002 | PROVISIONAL move 9 2 | Speaks | "You didn't have to." |  |
 | 100-16.2.v00.500.001 | PROVISIONAL move 9 2 | Relationship | on the same side | Victor Hernandez |
 | 100-16.2.v00.600.001 | PROVISIONAL move 9 3 | Acts | watch | Victor Hernandez |
-| 100-16.2.v00.300.001 | PROVISIONAL move 9 6b | Uses ability | while he objects | Parkour and freerunning |
-| 100-16.2.v00.400.003 | PROVISIONAL move 9 6b | Speaks | objects, on tactics, while he is doing it |  |
-| 100-16.2.v00.500.002 | PROVISIONAL move 9 6b | Relationship | he objects | Ruth Carter |
-| 100-16.2.v00.500.003 | PROVISIONAL move 11 6 | Relationship | he looks | Tess Whitford |
-| 100-16.2.v00.600.002 | PROVISIONAL move 11 6 | Acts | looks |  |
+| 100-16.2.v00.230.001 | PROVISIONAL move 9 6b | Body | the heaviest, rolls where Leah sticks |  |
+| 100-16.2.v00.300.001 | PROVISIONAL move 9 6b | Uses ability | the efficient way, no flourish | Parkour and freerunning |
+| 100-16.2.v00.320.001 | PROVISIONAL move 9 6b | Parkour move | A gap from one roof to a flat roof a storey lower | Leap or jump |
+| 100-16.2.v00.320.002 | PROVISIONAL move 9 6b | Parkour move | rolls once | Roll (safety roll, dive roll) |
+| 100-16.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | runs the length of it | Sprint or running line |
+| 100-16.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | goes off the far edge without slowing | Drop |
+| 100-16.2.v00.320.005 | PROVISIONAL move 9 6b | Parkour move | go over it together, hands down onto a row of bin lids | Vault, kind not named |
+| 100-16.2.v00.400.003 | PROVISIONAL move 9 6b | Speaks | objects, on tactics, the whole way |  |
+| 100-16.2.v00.500.002 | PROVISIONAL move 9 6b | Relationship | still arguing, over the rail in step | Victor Hernandez |
+| 100-16.2.v00.500.003 | PROVISIONAL move 9 6b | Relationship | he objects | Ruth Carter |
+| 100-16.2.v00.600.002 | PROVISIONAL move 9 6b | Acts | go over the same rail together, neither remarks on it | Victor Hernandez |
+| 100-16.2.v00.800.002 | PROVISIONAL move 9 6b | Theme | the two who disagree loudest move as one thing | Victor Hernandez, Team and chosen family |
+| 100-16.2.v00.860.001 | PROVISIONAL move 9 6b | Makes a joke | a good way to break an ankle before anybody needs them | Deadpan and dry wit |
+| 100-16.2.v00.500.004 | PROVISIONAL move 11 6 | Relationship | he looks | Tess Whitford |
+| 100-16.2.v00.600.003 | PROVISIONAL move 11 6 | Acts | looks |  |

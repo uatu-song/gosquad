@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P66.2.v00.650.001 | PROVISIONAL move 9 6c | Occurs |  | Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez |
+| 920-P66.2.v00.650.001 | PROVISIONAL move 9 6c | Occurs |  | Victor Hernandez, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski |

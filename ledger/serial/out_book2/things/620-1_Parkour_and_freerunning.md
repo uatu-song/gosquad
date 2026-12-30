@@ -9,7 +9,7 @@ Beats and rulings, not finished pages.
 | 620-1.2.b03.300.001 | shot 3.6 | Uses ability |  | Firas Bacchus |
 | 620-1.2.b03.300.002 | shot 3.8 | Uses ability | jumps, heard not seen | Tess Whitford |
 
-## Rulings (9)
+## Rulings (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -21,13 +21,20 @@ Beats and rulings, not finished pages.
 | 620-1.2.r00.900.006 | B-0355 | Ruled | Parkour goes into the provisional beats (moves 8 to 11) by having the squad do parkour while they say whatever is being said. The words stay; the bodies move under them. | The Go Squad |
 | 620-1.2.r00.900.007 | B-0356 | Ruled | Ruth makes the back-to-basics announcement to the squad while shucking off her battle suit, immediately followed by jumping off the side of a building. She performs an advanced parkour move that brings her safely to the landing. Which move is not yet picked. | Ruth Carter, The Go Squad |
 | 620-1.2.r00.900.008 | B-0357 | Ruled | After Ruth's announcement and jump, what the squad is doing is simply training: they need to sharpen their skills without the battle suits. The team smirk and are excited about the fun. Then a description of each of them doing cool parkour stuff. They end up back at the Parkour Academy, which is shuttered and dusty. | Ruth Carter, The Go Squad, The parkour school (the Academy), The squad's battle suits, The squad trains without the battle suits |
-| 620-1.2.r00.900.009 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Korede Owolowo, Ahdia Bacchus |
+| 620-1.2.r00.900.009 | B-0358, series | Ruled | The baseline language for describing parkour is set and written into 1_writing_guides/Parkour_Guide.md section 6a: verbs sorted by phase of a move, verbs to retire (performed, executed, did, proceeded to), four ways to chain clauses (trailing verbs, preposition chain, hand-off, the stop), and a worked passage from the first clip. Joe may spice it up with something clever later. Flips are allowed, as in the clip. |  |
+| 620-1.2.r00.900.010 | B-0359 | Ruled | On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional. | Ruth Carter, The parkour school (the Academy), Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda |
+| 620-1.2.r00.900.011 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Korede Owolowo, Ahdia Bacchus |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## Ratified PROVISIONALLY, expected to change, counted apart (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 620-1.2.v00.300.001 | PROVISIONAL move 9 6 | Uses ability | an advanced move brings her down safely, which move is not picked yet | Ruth Carter |
-| 620-1.2.v00.300.002 | PROVISIONAL move 9 6b | Uses ability | each of them in turn, one after another, which moves are not picked yet | The Go Squad |
-| 620-1.2.v00.300.003 | PROVISIONAL move 9 6b | Uses ability | while he objects | Ben Bukowski |
-| 620-1.2.v00.300.004 | PROVISIONAL move 9 6b | Uses ability | lands next to Ruth | Victor Hernandez |
+| 620-1.2.v00.300.001 | PROVISIONAL move 9 6 | Uses ability | comes down the building face balcony to balcony, a holding place for the move | Ruth Carter |
+| 620-1.2.v00.300.002 | PROVISIONAL move 9 6b | Uses ability | each of them in turn, who gets which move is a holding place | The Go Squad |
+| 620-1.2.v00.300.003 | PROVISIONAL move 9 6b | Uses ability | goes first and shows off | Leah Turner |
+| 620-1.2.v00.300.004 | PROVISIONAL move 9 6b | Uses ability | the efficient way, no flourish | Ben Bukowski |
+| 620-1.2.v00.300.005 | PROVISIONAL move 9 6b | Uses ability | one long line, rail to cornice to handrail | Victor Hernandez |
+| 620-1.2.v00.300.006 | PROVISIONAL move 9 6b | Uses ability | up a corner and over, with no drone | Tess Whitford |
+| 620-1.2.v00.300.007 | PROVISIONAL move 10 1 | Uses ability | a line of her own along rooftops and rail tops | Tess Whitford |
+| 620-1.2.v00.300.008 | PROVISIONAL move 10 7 | Uses ability | mid-stride along a parapet | Tess Whitford |
+| 620-1.2.v00.300.009 | PROVISIONAL move 11 6 | Uses ability | strung out in a line | The Go Squad |

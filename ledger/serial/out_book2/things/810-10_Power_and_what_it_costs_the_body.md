@@ -17,9 +17,10 @@ Beats and rulings, not finished pages.
 | 810-10.2.b00.800.009 | rewind 4 | Theme | nothing left | Ahdia Bacchus |
 | 810-10.2.b00.800.010 | hall afterward 8 | Theme | her number | Ahdia Bacchus |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-10.2.v00.800.001 | PROVISIONAL move 8 5 | Theme | lower than last night's | Ahdia Bacchus |
 | 810-10.2.v00.800.002 | PROVISIONAL move 8 6 | Theme | spent what she had left | Ahdia Bacchus |
+| 810-10.2.v00.800.003 | PROVISIONAL move 9 6b | Theme | they pay for it a little, all of them | The Go Squad |

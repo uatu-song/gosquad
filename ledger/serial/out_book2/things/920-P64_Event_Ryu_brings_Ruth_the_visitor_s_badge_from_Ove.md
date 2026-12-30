@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P64.2.v00.650.001 | PROVISIONAL move 9 7 | Occurs |  | Dr. Ryu Matsuda, Ruth Carter |
+| 920-P64.2.v00.650.001 | PROVISIONAL move 9 7 | Occurs |  | Dr. Ryu Matsuda, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez |

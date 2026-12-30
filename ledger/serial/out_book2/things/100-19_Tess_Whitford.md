@@ -49,7 +49,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.b03.400.003 | debate 9 | Speaks | "Who are you explaining this to? We were all there." |  |
 | 100-19.2.b03.860.003 | debate 9 | Makes a joke | Who are you explaining this to | Deadpan and dry wit |
 
-## Rulings (29)
+## Rulings (30)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -79,20 +79,38 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.024 | B-0333 | Ruled | It is established at the teleport to the MCC that opens the debate: a few people arrive with Tess and her FAERIS, the rest with Ahdia and her FAERIS. Shown only; nobody says anything to draw attention to it. | Ahdia Bacchus, FAERIS, The MCC, The squad's debate after the march |
 | 100-19.2.r00.900.025 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Ruth Carter, Ben Bukowski, Leah Turner, The suit stripes, one colour per member |
 | 100-19.2.r00.900.026 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
-| 100-19.2.r00.900.027 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.028 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.029 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r00.900.027 | B-0359 | Ruled | On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, Ben Bukowski, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda |
+| 100-19.2.r00.900.028 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.029 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.030 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (9)
+## Ratified PROVISIONALLY, expected to change, counted apart (26)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-19.2.v00.400.001 | PROVISIONAL move 10 1 | Speaks | reads the floor plan |  |
+| 100-19.2.v00.220.001 | PROVISIONAL move 9 6b | Wears | hood up |  |
+| 100-19.2.v00.240.001 | PROVISIONAL move 9 6b | Mind | out of breath and pleased, hides both |  |
+| 100-19.2.v00.300.001 | PROVISIONAL move 9 6b | Uses ability | up a corner and over, with no drone | Parkour and freerunning |
+| 100-19.2.v00.310.001 | PROVISIONAL move 9 6b | Ability limit | no drone to lean on |  |
+| 100-19.2.v00.320.001 | PROVISIONAL move 9 6b | Parkour move | a kick off one brick wall | Wall run |
+| 100-19.2.v00.320.002 | PROVISIONAL move 9 6b | Parkour move | hang | Hang |
+| 100-19.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | feet walk up, over | Climb |
+| 100-19.2.v00.610.001 | PROVISIONAL move 9 6b | Used | zipped away for once | Tess's phone |
+| 100-19.2.v00.220.002 | PROVISIONAL move 10 1 | Wears |  | The squad's original suits |
+| 100-19.2.v00.230.001 | PROVISIONAL move 10 1 | Body | her breathing is in Ruth's ear the whole time |  |
+| 100-19.2.v00.300.002 | PROVISIONAL move 10 1 | Uses ability | a line of her own along rooftops and rail tops | Parkour and freerunning |
+| 100-19.2.v00.320.004 | PROVISIONAL move 10 1 | Parkour move | on a line of her own along rooftops and rail tops | Sprint or running line |
+| 100-19.2.v00.400.001 | PROVISIONAL move 10 1 | Speaks | reads the floor plan in the gaps between landings |  |
+| 100-19.2.v00.230.002 | PROVISIONAL move 10 7 | Body | the breathing cuts out for the first time |  |
+| 100-19.2.v00.300.003 | PROVISIONAL move 10 7 | Uses ability | mid-stride along a parapet | Parkour and freerunning |
+| 100-19.2.v00.320.005 | PROVISIONAL move 10 7 | Parkour move | mid-stride along a parapet | Balance |
 | 100-19.2.v00.400.002 | PROVISIONAL move 10 7 | Speaks | "That's my dad." |  |
 | 100-19.2.v00.500.001 | PROVISIONAL move 10 7 | Relationship | father and daughter | Chief John Whitford |
+| 100-19.2.v00.600.001 | PROVISIONAL move 10 7 | Acts | stops dead on the edge |  |
 | 100-19.2.v00.500.002 | PROVISIONAL move 11 4 | Relationship | neither speaks | Ruth Carter |
 | 100-19.2.v00.620.001 | PROVISIONAL move 11 4 | Knows | has heard all of it |  |
 | 100-19.2.v00.800.001 | PROVISIONAL move 11 4 | Theme | neither speaks | Secrets and their cost |
 | 100-19.2.v00.500.003 | PROVISIONAL move 11 6 | Relationship | he looks | Ben Bukowski |
 | 100-19.2.v00.400.003 | PROVISIONAL move 11 7 | Speaks | "Say it." |  |
-| 100-19.2.v00.500.004 | PROVISIONAL move 11 7 | Relationship |  | The Go Squad |
+| 100-19.2.v00.500.004 | PROVISIONAL move 11 7 | Relationship | apart from them | The Go Squad |
+| 100-19.2.v00.600.002 | PROVISIONAL move 11 7 | Acts | stops on a parapet and lets them run on |  |

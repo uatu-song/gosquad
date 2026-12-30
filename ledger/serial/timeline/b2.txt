@@ -124,19 +124,19 @@ e b_trainrun 2020.056 order | The squad trains on the move without the battle su
  s M9:6a-6b +ruth,tess,leah,ben,victor
 e b_academyback 2020.057 order | The squad ends up at the Academy, shuttered and dusty | M9 6c
  s M9:6c-6c +ruth,tess,leah,ben,victor
-e b_badge 2020.060 order | Ryu brings Ruth the visitor's badge from Overseer | M9 7; after the others, the day is not stated
- s M9:7-7 +ruth
+e b_badge 2020.060 order | Ryu brings Ruth the visitor's badge from Overseer | M9 7: waiting at the Academy when they get there
+ s M9:7-7 +ruth,tess,leah,ben,victor
 day 2030 order | Ruth's first visit to CADENS | after M9; the day is not stated
 e b_ruthhired 2030.010 order | Bourn asks Ruth to look for whoever did it | M10 1 to 5
  s M10:1-5
-e b_caseseized 2030.020 order | The chief takes the hall; Ruth and Tess see it on the screens | M10 6 and 7
+e b_caseseized 2030.020 order | The chief takes the hall; Ruth sees it on the screens, Tess through a window | M10 6 and 7
  s M10:6-7
- r M11:7-7 =ruth,ben,tess,leah,victor
+ m M11:7-7
 day 2040 order | Jericho's help | after M10; the day is not stated
 e b_jericho 2040.010 order | Jericho explains that only the drones could do it | M11 1 to 5
  s M11:1-5
  t M11:6-7 =ruth,ben,tess,leah,victor
-e b_sayit 2040.020 order | That night nobody will say it to Tess | M11 6 "night"
+e b_sayit 2040.020 order | On a night roof run nobody will say it to Tess | M11 6 "night"
  s M11:6-7 +leah,victor
 
 + v_firasdies
