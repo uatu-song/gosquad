@@ -1094,3 +1094,19 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** After her codename line, visor on her head, Victor says with a grin: "Oh, okay Battle-Leah. Maybe I should change it to Victory Man or something." (Joe quotes her line here as "The codename sucks."; B-0424 has "That codename sucks."; not settled which.)
 
 **Filed:** REL:CHR-LEAH+CHR-VICTOR; amends B-0425
+
+## 2026-12-30: Move 18: her line is That codename sucks. (confirmed) (B-0427)
+
+**Joe, verbatim:** ""That". Leah calls Ahdia because her name is "A" in her contacts and her hands are tied. She has to rely on her fellow detainees to help her get the phone out of her shoe."
+
+**Ruled:** Leah's line is "That codename sucks.", not "The".
+
+**Filed:** REL:CHR-LEAH+CHR-VICTOR; amends B-0426
+
+## 2026-12-30: Move 17: why Leah calls Ahdia; the phone in her shoe (B-0428)
+
+**Joe, verbatim:** ""That". Leah calls Ahdia because her name is "A" in her contacts and her hands are tied. She has to rely on her fellow detainees to help her get the phone out of her shoe."
+
+**Ruled:** Leah calls Ahdia because Ahdia's name is "A" in her contacts and her hands are tied. The phone is in her own shoe and she has to rely on her fellow detainees to help her get it out. Replaces the money reason for not calling Victor.
+
+**Filed:** ARCS:CHR-LEAH, REL:CHR-LEAH+CHR-AHDIA; amends B-0414
