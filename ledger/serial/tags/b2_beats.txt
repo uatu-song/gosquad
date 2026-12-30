@@ -13,11 +13,11 @@
 1.10 korede body crushed, can't breathe; korede feel thinks this is it; kettle use; riotpolice,marchers act on top of him; korede,fearresponse theme under the pile; riotpolice,instfail theme a marcher crushed under police
 1.11 tess act pulls him out; korede body disoriented; motto use "No better place!"; korede,hope theme a hand pulls him out
 2.1 motto use "No better time!"; korede act looks up from the ground; korede,hope theme he looks up
-2.2 tess,teleport able suddenly elsewhere, twice; korede act watches; kettle use; tess,secrets theme the source of the powers is hidden; ahdia,bodycost theme paying for it unseen; ahdiahelped use
+2.2 tess,teleport able suddenly elsewhere, twice; korede act watches; kettle use; tess,secrets theme the source of the powers is hidden; ahdia,bodycost theme paying for it unseen; ahdiahelped use; tess,battlesuits,stripes wear a blur of black with a purple stripe (chapter's colours note)
 2.3 squad act attack the police line; riotpolice act hold a line; squad,fighting able; squad,instfail theme the shot holds on it; squad,fearresponse theme fight
-2.4 squad,leap able drops from far too high; riotpolice act scattered; squad,secrets theme the drop from far too high; ahdia,bodycost theme paying for it unseen; ahdiahelped use
-2.5 squad,charge able arrives at a speed nobody runs; squad act battle cry; squad,secrets theme the speed nobody runs; ahdia,bodycost theme paying for it unseen; ahdiahelped use
-2.6 squad,fighting able one kick, perfect form; puller body lands half a block away; riotshields use; squad,secrets theme the kick; ahdia,bodycost theme paying for it unseen; ahdiahelped use
+2.4 squad,leap able drops from far too high; riotpolice act scattered; squad,secrets theme the drop from far too high; ahdia,bodycost theme paying for it unseen; ahdiahelped use; squad,battlesuits,stripes wear a blur of black with one stripe colour; which member is not set (chapter's colours note); stripes setup the colours come back when the suits come off on the roof
+2.5 squad,charge able arrives at a speed nobody runs; squad act battle cry; squad,secrets theme the speed nobody runs; ahdia,bodycost theme paying for it unseen; ahdiahelped use; squad,battlesuits,stripes wear a second stripe colour; which member is not set (chapter's colours note)
+2.6 squad,fighting able one kick, perfect form; puller body lands half a block away; riotshields use; squad,secrets theme the kick; ahdia,bodycost theme paying for it unseen; ahdiahelped use; squad,battlesuits,stripes wear a third stripe colour; which member is not set (chapter's colours note)
 2.7 callouts able calls it from above; squad act move before the words finish
 2.8 kettle use breaks; marchers act pour out; marchers,ordinary theme the kettle breaks
 2.9 squad act leave, no speech and no pose; squad,ordinary theme no credit taken

@@ -73,7 +73,7 @@ ORD=[str(i) for i in range(1,4)]+['D','R','S','C','N','H','W','A','M8','M9','M10
 BEATS={2:'../../5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md'}   # a later book: add its beats file here, its headings to SECT, tags/bN_beats.txt and tags/craft_bN/
 want=[];ST={};INFO={};seen=set();nb=npr=0
 if N in BEATS:
-    sec=None;head=''
+    sec=None;head='';NOTE=collections.defaultdict(str)   # NOTE = text of a section outside its numbered beats
     for l in open(BEATS[N]):
         if l[0]=='#':
             head=l.strip();sec=None;m=re.match(r'## Chapter (\d+)',l);prop='PROPOSED' in l or 'NOT ratified' in l
@@ -85,17 +85,18 @@ if N in BEATS:
             if not sec:bad.append('numbered beats under a heading with no code: '+head[:80]);continue
             want.append((sec,int(m[1])));ST[want[-1]]=norm(l)
         elif l.startswith('   ') and want and want[-1][0]==sec:ST[want[-1]]+=norm(l)
+        elif sec and l[0]!='#' and l.strip():NOTE[sec]+=norm(l)
     def place(c,n):
         p,nm,ch=INFO[c]
         return (2 if p else 0,ORD.index(c),n),('p' if p else 'b')+f'{ch:02d}',('PROPOSED ' if p else '')+(f'shot {c}.{n}' if c.isdigit() else f'{nm} {n}')
     # the wording each beat had when its tags were last read; a beat reworded since then stops the build until it is reread (--reread SECTION.N ... or all)
     import hashlib
     F=f'tags/b{N}_wording.tsv';was=dict(l.split() for l in open(F)) if os.path.exists(F) else {};rr=sys.argv[sys.argv.index('--reread')+1:] if '--reread' in sys.argv else []
-    for k,v in ST.items():
+    for k,v in [*ST.items(),*(((c,'note'),x) for c,x in NOTE.items())]:
         i=f'{k[0]}.{k[1]}';h=hashlib.sha1(re.sub(r'\s+',' ',v).strip().encode()).hexdigest()[:12]
         if i in rr or 'all' in rr:was[i]=h
         elif was.get(i)!=h:bad.append(f'beat {i} is '+('reworded' if i in was else 'new')+f': reread its tags, craft tags and story time, then run with --reread {i}')
-    was={i:h for i,h in was.items() if (i.rsplit('.',1)[0],int(i.rsplit('.',1)[1])) in ST}
+    was={i:h for i,h in was.items() if i.endswith('.note') and i[:-5] in NOTE or i[-1].isdigit() and (i.rsplit('.',1)[0],int(i.rsplit('.',1)[1])) in ST}
     open(F,'w').write(''.join(f'{i} {h}\n' for i,h in was.items()))
     seen=set()
     for l in open(f'tags/b{N}_beats.txt'):

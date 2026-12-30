@@ -2,11 +2,12 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (25)
+## In the ratified shots (26)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-19.2.b01.600.001 | shot 1.11 | Acts | pulls him out |  |
+| 100-19.2.b02.220.001 | shot 2.2 | Wears | a blur of black with a purple stripe (chapter's colours note) | The squad's battle suits, The suit stripes, one colour per member |
 | 100-19.2.b02.300.001 | shot 2.2 | Uses ability | suddenly elsewhere, twice | Tess's teleportation (by FAERIS) |
 | 100-19.2.b02.800.001 | shot 2.2 | Theme | the source of the powers is hidden | Secrets and their cost |
 | 100-19.2.b03.850.001 | shot 3.1 | Holds point of view | lines 1 to 10; Tess's memory |  |

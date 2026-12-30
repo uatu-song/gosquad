@@ -179,7 +179,7 @@ There are no finished pages, so nothing in Book 2 is a page count. `build_book.p
 Joe's standing rule (2026-12-30): "Every beat structure that gets ratified requires a codex update automatically". Nobody has to ask for it. Each time:
 
 1. Merge the commit that ratifies the beats. The heading in the beats file decides: once it no longer says PROPOSED or NOT ratified, the rows move into the ratified totals on the next build.
-2. Run `build_book.py 2`. It stops on any beat that is new or reworded since its tags were last read, and on any beat with no story time.
+2. Run `build_book.py 2`. It stops on any beat, or any note under a section's heading (`2.note`), that is new or reworded since its tags were last read, and on any beat with no story time.
 3. Reread the tags (`tags/b2_beats.txt`, `tags/craft_b2/`) of every beat in the ratified section against its current wording, not only the ones the build names. Ratified beats also need a point of view. Then `build_book.py 2 --reread D.1 D.3` (or `all`) records that they were read.
 4. Check their events in `timeline/b2.txt`, and place any ruling that says when something happens in `timeline/ruled.txt`.
 5. New rulings are taken in by the same build. Rebuild Books 3 to 7, commit, push, publish the copies, and report what was covered and what was not.

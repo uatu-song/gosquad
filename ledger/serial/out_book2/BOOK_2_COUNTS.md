@@ -2,7 +2,7 @@
 
 - Ratified shots coded: 41: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the tearing (chapter not set) = 10.
 - PROPOSED beats coded: 99: the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 8 (chapter not set) = 8, move 9 (chapter not set) = 7, move 10 (chapter not set) = 7, move 11 (chapter not set) = 7. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 472 in force (295 for Book 2, 177 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 475 in force (295 for Book 2, 180 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -100,8 +100,8 @@
 | 220-7 | HUD visor |  | 1 |  |
 | 220-11 | Tess's armor |  |  | 1 |
 | 220-P1 | The battlesuit palm button |  | 2 | 3 |
-| 220-P2 | The squad's battle suits |  | 2 | 2 |
-| 220-P3 | The suit stripes, one colour per member |  | 2 | 2 |
+| 220-P2 | The squad's battle suits | 1 | 2 | 2 |
+| 220-P3 | The suit stripes, one colour per member | 2 | 2 | 2 |
 
 ## 230 Tech: medical
 
@@ -604,6 +604,9 @@ About method, tone or the book as a whole.
 - B-0341: Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
 - B-0343: Alongside show, don't tell, Joe prefers the series to be dialogue heavy too. The two hold together; one does not cancel the other.
 - B-0345: In any scene, either the characters' bodies are moving, or the camera is, or both. Joe does not fully know how to define 'camera' in prose, but can feel it when reading and writing it. This is the working form of show, don't tell together with dialogue heavy.
+- B-0350: The character stewards do not get to dictate the plot anymore; they are as bad at that as Claude is. They can be consulted for what their character would say. It is a limited, shackled prompt: method acting.
+- B-0351: The beat structure (built by Joe's rulings on the game) decides where the characters go in the story. The dice-roll aspect does not decide where they go; it decides in what condition they arrive at each point. Joe states this as his earlier ruling.
+- B-0352: Every beat structure that gets ratified requires a codex update automatically. Routine (the coordinator's, from Joe's rule): when Joe ratifies a section, take PROPOSED off its heading in the beats file, push, and message the codex thread at once with the commit and the sections; the same when he changes a beat already ratified. Praise or silence is not ratifying. The story thread still does no codex work itself.
 - TM-0010: Each utopia fails for its own reasons (paperwork: book_2/planning/Time_Loop_Utopia_Iterations.md).
 
 ## Entries that only record beats being proposed, not counted

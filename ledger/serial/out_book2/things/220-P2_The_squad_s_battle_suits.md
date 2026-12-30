@@ -2,6 +2,12 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 220-P2.2.b02.220.001 | shot 2.2 | Wears | a blur of black with a purple stripe (chapter's colours note) | Tess Whitford, The suit stripes, one colour per member |
+
 ## Rulings (2)
 
 | Code | Source | Concept | What | With |

@@ -2,6 +2,13 @@
 
 Beats and rulings, not finished pages.
 
+## In the ratified shots (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 220-P3.2.b02.220.001 | shot 2.2 | Wears | a blur of black with a purple stripe (chapter's colours note) | Tess Whitford, The squad's battle suits |
+| 220-P3.2.b02.630.001 | shot 2.4 | Setup planted | the colours come back when the suits come off on the roof |  |
+
 ## Rulings (2)
 
 | Code | Source | Concept | What | With |
