@@ -32,17 +32,17 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.500.006 | move 14 5a | Relationship | Ruth says nothing yet | Tess Whitford |
 | 100-2.2.b00.600.006 | move 14 5a | Acts | catches it again and says nothing yet |  |
 | 100-2.2.b00.620.003 | move 14 5a | Knows | Tess is hiding something |  |
-| 100-2.2.b00.300.003 | Ruth confronts Tess 1 | Uses ability | drops down off the parapet | Parkour and freerunning |
-| 100-2.2.b00.320.001 | Ruth confronts Tess 1 | Parkour move | drops down off the parapet | Drop |
-| 100-2.2.b00.500.007 | Ruth confronts Tess 1 | Relationship | the confrontation | Tess Whitford |
-| 100-2.2.b00.600.007 | Ruth confronts Tess 1 | Acts | drops off the parapet in front of her and holds out a palm |  |
-| 100-2.2.b00.800.001 | Ruth confronts Tess 1 | Theme | she asks for it straight | What makes for good leadership |
-| 100-2.2.b00.240.001 | Ruth confronts Tess 2 | Mind | level |  |
-| 100-2.2.b00.400.005 | Ruth confronts Tess 2 | Speaks | names the call and the text, tells her to say it |  |
-| 100-2.2.b00.500.008 | Ruth confronts Tess 2 | Relationship |  | Tess Whitford |
-| 100-2.2.b00.400.006 | Ruth confronts Tess 4 | Speaks | "What did he want?" |  |
-| 100-2.2.b00.500.009 | Ruth confronts Tess 4 | Relationship |  | Tess Whitford |
-| 100-2.2.b00.600.008 | Ruth confronts Tess 5 | Acts | works hard at her face |  |
+| 100-2.2.b00.300.003 | Ruth and Tess confrontation 1 | Uses ability | drops down off the parapet | Parkour and freerunning |
+| 100-2.2.b00.320.001 | Ruth and Tess confrontation 1 | Parkour move | drops down off the parapet | Drop |
+| 100-2.2.b00.500.007 | Ruth and Tess confrontation 1 | Relationship | the confrontation | Tess Whitford |
+| 100-2.2.b00.600.007 | Ruth and Tess confrontation 1 | Acts | drops off the parapet in front of her and holds out a palm |  |
+| 100-2.2.b00.800.001 | Ruth and Tess confrontation 1 | Theme | she asks for it straight | What makes for good leadership |
+| 100-2.2.b00.240.001 | Ruth and Tess confrontation 2 | Mind | level |  |
+| 100-2.2.b00.400.005 | Ruth and Tess confrontation 2 | Speaks | names the call and the text, tells her to say it |  |
+| 100-2.2.b00.500.008 | Ruth and Tess confrontation 2 | Relationship |  | Tess Whitford |
+| 100-2.2.b00.400.006 | Ruth and Tess confrontation 4 | Speaks | "What did he want?" |  |
+| 100-2.2.b00.500.009 | Ruth and Tess confrontation 4 | Relationship |  | Tess Whitford |
+| 100-2.2.b00.600.008 | Ruth and Tess confrontation 5 | Acts | works hard at her face |  |
 | 100-2.2.b00.610.003 | move 15 5b | Used | the house guest, the reader can tell |  |
 | 100-2.2.b00.400.007 | move 17 3b | Speaks | brings up his crush on Ahdia |  |
 | 100-2.2.b00.500.010 | move 17 3b | Relationship | shop talk, cagey | Dr. Ryu Matsuda |
@@ -82,7 +82,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.025 | B-0219 | Ruled | Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided. | Leta Owolowo, Eidolon, The second march and riot |
 | 100-2.2.r00.900.026 | B-0220 | Ruled | What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening. | Eidolon's fear amplification, Firas Bacchus, The Go Squad, Firas's line on fear |
 | 100-2.2.r00.900.027 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Harding Kain, Dr. Jericho, Leta Owolowo, Eidolon |
-| 100-2.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Webb and his men detain Leah |
+| 100-2.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Webb arrests Leah on nothing |
 | 100-2.2.r03.900.029 | B-0301 | Ruled | The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum. | Tess Whitford, Isaiah Bennett, The squad's debate after the march |
 | 100-2.2.r03.900.030 | B-0318 | Ruled | Ruth should check on Ahdia; she cares about her. Ahdia puts on a brave face, says she's fine, and lies to Ruth. Hence the joking. (Replaces Claude's proposed beat in which nobody checks Ahdia.) | Ahdia Bacchus, Ahdia hides how bad she is |
 | 100-2.2.r00.900.031 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ben Bukowski, Leah Turner, The suit stripes, one colour per member |

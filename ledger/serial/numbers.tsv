@@ -1112,6 +1112,7 @@
 710	P69	fakenews		Ben's evidence is turned into "Fake news!"
 710	P70	leahdetained		Webb and his men detain Leah
 710	P71	ryucover		Ryu covers for Ahdia to Ruth
+710	P72	leaharrest		Webb arrests Leah on nothing
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1842,7 +1843,7 @@
 920	P91	b_jacketwalk		Event: Ben walks home in the jacket and is spat at
 920	P92	b_cheque		Event: Ben shows the squad the jacket and the cheque; they are sure
 920	P93	b_confront		Event: Ruth confronts Tess; the reader learns the caller was her father
-920	P94	b_fathercalls		Event: Chief Whitford keeps contacting Tess, and she hides it from the squad
+920	P94	b_fathercalls		Event: Chief Whitford keeps contacting Tess about the ball, and she hides it
 920	P95	b_tesshome		Event: Tess goes home; Leta comes in
 920	P96	b_dinner		Event: Tess, Leta and Korede talk about the ball at dinner; Korede offers to go; Tess says yes to her father
 920	P97	b_promnight		Event: Tess and Korede are dressed at the penthouse and sent off
@@ -1854,9 +1855,9 @@
 920	P103	b_decides		Event: Tess tells the squad what she got; Ben decides to face Kain
 920	P104	b_townhall		Event: Ben confronts Kain at the town hall; "Fake news!"; he is walked out
 920	P105	b_kerb		Event: On the kerb Leah shows Ben that he is already a clip
-920	P106	b_webbshop		Event: Webb and his men take Leah from her shop
-920	P107	b_stationroom		Event: Webb's men keep Leah for hours and read her messages aloud
+920	P106	b_webbshop		Event: Webb arrests Leah in her shop and names no charge
+920	P107	b_stationroom		Event: Leah is booked, slow, on purpose
 920	P108	b_ryucovers		Event: Ryu tells Ruth that Ahdia is asleep
 920	P109	b_ringsout		Event: Leah calls Ahdia and the phone rings out on an empty bed
-920	P110	b_release		Event: They let Leah go; Victor is on the steps
+920	P110	b_release		Event: Victor comes for Leah at the station
 920	P111	b_ahdiagone		Event: Ahdia is not in her room

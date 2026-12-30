@@ -22,10 +22,10 @@ Beats and rulings, not finished pages.
 | 810-4.2.b00.800.014 | move 14 2 | Theme | walks a post with the men who chased him | Ben Bukowski |
 | 810-4.2.b00.800.015 | move 14 5a | Theme | turns it face down | Tess Whitford |
 | 810-4.2.b00.800.016 | move 14 6 | Theme | says nothing about it | Tess Whitford |
-| 810-4.2.b00.800.017 | Ruth confronts Tess 3 | Theme | she says it | Tess Whitford |
-| 810-4.2.b00.800.018 | Tess goes home and the dinner 4 | Theme | they think it is the chief's daughter doing the movement a favour | Tess Whitford |
-| 810-4.2.b00.800.019 | Tess goes home and the dinner 5 | Theme | her father doesn't know | Tess Whitford |
-| 810-4.2.b00.800.020 | Tess goes home and the dinner 8 | Theme | a yes that must not look like anything | Tess Whitford |
+| 810-4.2.b00.800.017 | Ruth and Tess confrontation 3 | Theme | she says it | Tess Whitford |
+| 810-4.2.b00.800.018 | dinner at Tess's 4 | Theme | they think it is the chief's daughter doing the movement a favour | Tess Whitford |
+| 810-4.2.b00.800.019 | dinner at Tess's 5 | Theme | her father doesn't know | Tess Whitford |
+| 810-4.2.b00.800.020 | dinner at Tess's 8 | Theme | a yes that must not look like anything | Tess Whitford |
 | 810-4.2.b00.800.021 | move 15 2 | Theme | fencing while she reads the table | Tess Whitford |
 | 810-4.2.b00.800.022 | move 15 5 | Theme | alone | Tess Whitford |
 | 810-4.2.b00.800.023 | move 15 6a | Theme | back before the song ends | Tess Whitford |

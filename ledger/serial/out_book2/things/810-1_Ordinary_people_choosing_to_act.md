@@ -16,7 +16,7 @@ Beats and rulings, not finished pages.
 | 810-1.2.b00.800.008 | speech and shot 4 | Theme | somebody answers it, then more | The convention crowd |
 | 810-1.2.b00.800.009 | speech and shot 7 | Theme | what she will do anyway | Geneva Windrow |
 | 810-1.2.b00.800.010 | move 13 6 | Theme | still marching with half the crowd | Leta Owolowo |
-| 810-1.2.b00.800.011 | Tess goes home and the dinner 4 | Theme | organizing | Leta Owolowo |
+| 810-1.2.b00.800.011 | dinner at Tess's 4 | Theme | organizing | Leta Owolowo |
 | 810-1.2.b00.800.012 | move 16 2 | Theme | goes as himself | Ben Bukowski |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (2)

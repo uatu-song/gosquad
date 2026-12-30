@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P100.2.b00.650.001 | move 15 5 | Occurs | 5 to 5a | Harding Kain, Chief John Whitford, The Secretary of Defense, Tess Whitford |
+| 920-P100.2.b00.650.001 | move 15 5 | Occurs | 5 to 5a | Harding Kain, Chief John Whitford, The Secretary of Defense, Tess Whitford, Korede Owolowo |

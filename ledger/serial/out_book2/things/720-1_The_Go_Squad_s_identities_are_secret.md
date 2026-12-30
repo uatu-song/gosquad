@@ -10,8 +10,8 @@ Beats and rulings, not finished pages.
 | 720-1.2.b03.610.002 | debate 11 | Used |  |  |
 | 720-1.2.b00.610.003 | station 4 | Used |  |  |
 | 720-1.2.b00.610.004 | station 6 | Used | no masks on |  |
-| 720-1.2.b00.610.005 | Tess goes home and the dinner 4 | Used | Leta and Korede do not know Tess is Go Squad |  |
-| 720-1.2.b00.610.006 | the dress-up 3 | Used | Korede does not know who they are |  |
+| 720-1.2.b00.610.005 | dinner at Tess's 4 | Used | Leta and Korede do not know Tess is Go Squad |  |
+| 720-1.2.b00.610.006 | dress-up 3 | Used | Korede does not know who they are |  |
 | 720-1.2.b00.610.007 | move 15 5 | Used | Korede does not see what follows |  |
 | 720-1.2.b00.610.008 | move 15 7 | Used | Korede does not know she is Go Squad |  |
 | 720-1.2.b00.610.009 | move 17 3 | Used | a barista could not |  |

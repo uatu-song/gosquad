@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (35)
+## In the ratified shots (36)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -29,18 +29,19 @@ Beats and rulings, not finished pages.
 | 820-1.2.b00.650.021 | move 13 3 | Occurs | That's a man complaining about overtime (Deadpan and dry wit) | Ben Bukowski |
 | 820-1.2.b00.650.022 | move 13 3 | Occurs | He tipped. Liars don't tip (Deadpan and dry wit) | Leah Turner |
 | 820-1.2.b00.650.023 | move 14 2 | Occurs | Catch any (Deadpan and dry wit) | Ben Bukowski |
-| 820-1.2.b00.650.024 | Ruth confronts Tess 5 | Occurs | Don't (Awkwardness) | Tess Whitford |
-| 820-1.2.b00.650.025 | Ruth confronts Tess 6 | Occurs | I'm picking the dress (Deadpan and dry wit) | Leah Turner |
-| 820-1.2.b00.650.026 | Tess goes home and the dinner 5 | Occurs | my dad doesn't know about (Awkwardness) | Tess Whitford |
-| 820-1.2.b00.650.027 | Tess goes home and the dinner 6 | Occurs | The man has more of a problem with me than his daughter moonlighting as a stripper. Men (Deadpan and dry wit) | Leta Owolowo |
-| 820-1.2.b00.650.028 | Tess goes home and the dinner 7 | Occurs | I'll go (Awkwardness) | Korede Owolowo |
-| 820-1.2.b00.650.029 | Tess goes home and the dinner 8 | Occurs | What she sends in the end is three words about whether there is food (Absurd image or comparison) | The narration, as a joke teller |
-| 820-1.2.b00.650.030 | the dress-up 3 | Occurs | If you post that (Deadpan and dry wit) | Tess Whitford |
-| 820-1.2.b00.650.031 | late night, Leah and Ahdia 2 | Occurs | more money than she can spend on all the slurpees and twizzlers she wants (Self-deprecating) | Ahdia Bacchus |
+| 820-1.2.b00.650.024 | Ruth and Tess confrontation 5 | Occurs | Don't (Awkwardness) | Tess Whitford |
+| 820-1.2.b00.650.025 | Ruth and Tess confrontation 6 | Occurs | I'm picking the dress (Deadpan and dry wit) | Leah Turner |
+| 820-1.2.b00.650.026 | dinner at Tess's 5 | Occurs | my dad doesn't know about (Awkwardness) | Tess Whitford |
+| 820-1.2.b00.650.027 | dinner at Tess's 6 | Occurs | The man has more of a problem with me than his daughter moonlighting as a stripper. Men (Deadpan and dry wit) | Leta Owolowo |
+| 820-1.2.b00.650.028 | dinner at Tess's 7 | Occurs | I'll go (Awkwardness) | Korede Owolowo |
+| 820-1.2.b00.650.029 | dinner at Tess's 8 | Occurs | What she sends in the end is three words about whether there is food (Absurd image or comparison) | The narration, as a joke teller |
+| 820-1.2.b00.650.030 | dress-up 3 | Occurs | If you post that (Deadpan and dry wit) | Tess Whitford |
+| 820-1.2.b00.650.031 | late night with Leah and Ahdia 2 | Occurs | more money than she can spend on all the slurpees and twizzlers she wants (Self-deprecating) | Ahdia Bacchus |
 | 820-1.2.b00.650.032 | move 15 3 | Occurs | I get that a lot (Deadpan and dry wit) | Korede Owolowo |
 | 820-1.2.b00.650.033 | move 16 1 | Occurs | I'm a veteran holding his cheque (Deadpan and dry wit) | Ben Bukowski |
 | 820-1.2.b00.650.034 | move 16 4 | Occurs | Mr. Bukowski. You work for me (Deadpan and dry wit) | Harding Kain |
-| 820-1.2.b00.650.035 | move 17 3b | Occurs | she's real sleepy (Awkwardness) | Dr. Ryu Matsuda |
+| 820-1.2.b00.650.035 | move 17 3 | Occurs | We'll figure that out (Gallows humor) | Officer Webb |
+| 820-1.2.b00.650.036 | move 17 3b | Occurs | she's real sleepy (Awkwardness) | Dr. Ryu Matsuda |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

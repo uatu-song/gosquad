@@ -1589,10 +1589,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M13 6 "the same hour"
 - Shown: Book 2 move 13 6 (Leta Owolowo, The people of Caledonia, The city's dogs)
 
-**T5.2060.030~2070.050** Chief Whitford keeps contacting Tess, and she hides it from the squad (920-P94; somewhere between)
+**T5.2060.030~2070.050** Chief Whitford keeps contacting Tess about the ball, and she hides it (920-P94; somewhere between)
 - Placed by: M13 5a the call, M14 5a the text; the reader is not told until RT 3
 - Part of it, off the page: Chief John Whitford, Tess Whitford
-- Told: Book 2 Ruth confronts Tess 3-5 (Ruth Carter); Book 2 Ruth confronts Tess 6 (Leah Turner); Book 2 Tess goes home and the dinner 3-4 (Leta Owolowo, Korede Owolowo)
+- Told: Book 2 Ruth and Tess confrontation 3-5 (Ruth Carter); Book 2 Ruth and Tess confrontation 6 (Leah Turner); Book 2 dinner at Tess's 3-4 (Leta Owolowo, Korede Owolowo)
 
 ## T5.2070 Ben follows the money
 
@@ -1618,25 +1618,25 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2070.060** Ruth confronts Tess; the reader learns the caller was her father (920-P93; before/after only)
 - Placed by: RT 1 to 6, after the others have gone in; placement is a holding place
-- Shown: Book 2 Ruth confronts Tess 1-6 (Tess Whitford, Ruth Carter, Leah Turner)
+- Shown: Book 2 Ruth and Tess confrontation 1-6 (Tess Whitford, Ruth Carter, Leah Turner)
 
 **T5.2070.070** Tess goes home; Leta comes in (920-P95; before/after only)
 - Placed by: DN 1 to 3 "CUT TO"
-- Shown: Book 2 Tess goes home and the dinner 1-3 (Tess Whitford, Leta Owolowo)
+- Shown: Book 2 dinner at Tess's 1-3 (Tess Whitford, Leta Owolowo)
 
 **T5.2070.080** Tess, Leta and Korede talk about the ball at dinner; Korede offers to go; Tess says yes to her father (920-P96; before/after only)
 - Placed by: DN 4 to 8
-- Shown: Book 2 Tess goes home and the dinner 4-8 (Korede Owolowo, Tess Whitford, Leta Owolowo)
+- Shown: Book 2 dinner at Tess's 4-8 (Korede Owolowo, Tess Whitford, Leta Owolowo)
 
 ## T5.2080 The night of the ball
 
 **T5.2080.010** Tess and Korede are dressed at the penthouse and sent off (920-P97; before/after only)
 - Placed by: DR 1 to 4
-- Shown: Book 2 the dress-up 1-4 (Leah Turner, Tess Whitford, Victor Hernandez, Korede Owolowo, Ruth Carter, Ben Bukowski)
+- Shown: Book 2 dress-up 1-4 (Leah Turner, Tess Whitford, Victor Hernandez, Korede Owolowo, Ruth Carter, Ben Bukowski)
 
 **T5.2080.020~2080.900** Ahdia promises Leah she can always be counted on (920-P98; somewhere between)
 - Placed by: LA 1 and 2; the night of the send-off is a holding place
-- Shown: Book 2 late night, Leah and Ahdia 1-2 (Leah Turner, Ahdia Bacchus)
+- Shown: Book 2 late night with Leah and Ahdia 1-2 (Leah Turner, Ahdia Bacchus)
 - Remembered or narrated: Book 2 move 17 4
 
 **T5.2080.030** The policeman's ball: the dance, Korede among the cops, Kain takes the empty chair (920-P99; before/after only)
@@ -1646,7 +1646,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 **T5.2080.040** Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (920-P100; before/after only)
 - Placed by: M15 5 and 5a
-- Shown: Book 2 move 15 5-5a (Harding Kain, Chief John Whitford, The Secretary of Defense, Tess Whitford)
+- Shown: Book 2 move 15 5-5a (Harding Kain, Chief John Whitford, The Secretary of Defense, Tess Whitford, Korede Owolowo)
 
 **T5.2080.050** Tess listens at the window and does not understand what she hears (920-P101; before/after only)
 - Placed by: M15 5b and 6
@@ -1675,7 +1675,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.2100 The turn
 
-**T5.2100.010** Webb and his men take Leah from her shop (920-P106; before/after only)
+**T5.2100.010** Webb arrests Leah in her shop and names no charge (920-P106; before/after only)
 - Placed by: M17 1 to 3
 - Shown: Book 2 move 17 1-3 (The cop waiting on his order who looks at Leah, Officer Webb, Webb's men, Leah Turner)
 
@@ -1688,17 +1688,17 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M17 3b "MEANWHILE"; before the call is a holding place
 - Shown: Book 2 move 17 3b (Dr. Ryu Matsuda, Ruth Carter)
 
-**T5.2100.020** Webb's men keep Leah for hours and read her messages aloud (920-P107; before/after only)
-- Placed by: M17 3a "hours"
-- Shown: Book 2 move 17 3a (Webb's men, Officer Webb, Leah Turner)
+**T5.2100.020** Leah is booked, slow, on purpose (920-P107; before/after only)
+- Placed by: M17 3a
+- Shown: Book 2 move 17 3a (Webb's men, Leah Turner)
 
 **T5.2100.030** Leah calls Ahdia and the phone rings out on an empty bed (920-P109; before/after only)
 - Placed by: M17 4
-- Shown: Book 2 move 17 4 (Webb's men, Leah Turner)
+- Shown: Book 2 move 17 4 (Leah Turner)
 
-**T5.2100.040** They let Leah go; Victor is on the steps (920-P110; before/after only)
+**T5.2100.040** Victor comes for Leah at the station (920-P110; before/after only)
 - Placed by: M17 6
-- Shown: Book 2 move 17 6 (Webb's men, Victor Hernandez, Leah Turner)
+- Shown: Book 2 move 17 6 (Victor Hernandez, Leah Turner)
 
 ## T5.2900
 

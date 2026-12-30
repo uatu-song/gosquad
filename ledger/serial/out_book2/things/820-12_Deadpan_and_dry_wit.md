@@ -16,9 +16,9 @@ Beats and rulings, not finished pages.
 | 820-12.2.b00.650.008 | move 13 3 | Occurs | That's a man complaining about overtime | Ben Bukowski |
 | 820-12.2.b00.650.009 | move 13 3 | Occurs | He tipped. Liars don't tip | Leah Turner |
 | 820-12.2.b00.650.010 | move 14 2 | Occurs | Catch any | Ben Bukowski |
-| 820-12.2.b00.650.011 | Ruth confronts Tess 6 | Occurs | I'm picking the dress | Leah Turner |
-| 820-12.2.b00.650.012 | Tess goes home and the dinner 6 | Occurs | The man has more of a problem with me than his daughter moonlighting as a stripper. Men | Leta Owolowo |
-| 820-12.2.b00.650.013 | the dress-up 3 | Occurs | If you post that | Tess Whitford |
+| 820-12.2.b00.650.011 | Ruth and Tess confrontation 6 | Occurs | I'm picking the dress | Leah Turner |
+| 820-12.2.b00.650.012 | dinner at Tess's 6 | Occurs | The man has more of a problem with me than his daughter moonlighting as a stripper. Men | Leta Owolowo |
+| 820-12.2.b00.650.013 | dress-up 3 | Occurs | If you post that | Tess Whitford |
 | 820-12.2.b00.650.014 | move 15 3 | Occurs | I get that a lot | Korede Owolowo |
 | 820-12.2.b00.650.015 | move 16 1 | Occurs | I'm a veteran holding his cheque | Ben Bukowski |
 | 820-12.2.b00.650.016 | move 16 4 | Occurs | Mr. Bukowski. You work for me | Harding Kain |

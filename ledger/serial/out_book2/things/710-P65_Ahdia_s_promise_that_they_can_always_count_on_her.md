@@ -6,7 +6,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P65.2.b00.630.001 | late night, Leah and Ahdia 2 | Setup planted |  |  |
+| 710-P65.2.b00.630.001 | late night with Leah and Ahdia 2 | Setup planted |  |  |
 | 710-P65.2.b00.640.001 | move 17 4 | Pays off | broken, nobody answers |  |
 
 ## Rulings (1)

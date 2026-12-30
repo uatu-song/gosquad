@@ -6,8 +6,8 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 340-P6.2.b00.610.001 | the dress-up 1 | Used |  |  |
-| 340-P6.2.b00.220.001 | the dress-up 3 | Wears |  |  |
+| 340-P6.2.b00.610.001 | dress-up 1 | Used |  |  |
+| 340-P6.2.b00.220.001 | dress-up 3 | Wears |  |  |
 | 340-P6.2.b00.220.002 | move 15 1 | Wears |  |  |
 | 340-P6.2.b00.220.003 | move 15 5a | Wears |  |  |
 

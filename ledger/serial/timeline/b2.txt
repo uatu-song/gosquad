@@ -234,9 +234,9 @@ e b_kerb 2090.030 order | On the kerb Leah shows Ben that he is already a clip |
  s M16:7-7
  r M17:1-1 =waitingcop,leah
 day 2100 order | The turn | M17 1 "morning"; after the clip is on the news
-e b_webbshop 2100.010 order | Webb and his men take Leah from her shop | M17 1 to 3
+e b_webbshop 2100.010 order | Webb arrests Leah in her shop and names no charge | M17 1 to 3
  s M17:1-3
-e b_stationroom 2100.020 order | Webb's men keep Leah for hours and read her messages aloud | M17 3a "hours"
+e b_stationroom 2100.020 order | Leah is booked, slow, on purpose | M17 3a
  s M17:3a-3a
 e b_ryucovers 2100.015~2100.030 span | Ryu tells Ruth that Ahdia is asleep | M17 3b "MEANWHILE"; before the call is a holding place
  s M17:3b-3b
@@ -245,7 +245,7 @@ e b_ahdiagone 2100.010~2100.040 span | Ahdia is not in her room | M17 4: an empt
  m M17:4-4
 e b_ringsout 2100.030 order | Leah calls Ahdia and the phone rings out on an empty bed | M17 4
  s M17:4-4
-e b_release 2100.040 order | They let Leah go; Victor is on the steps | M17 6
+e b_release 2100.040 order | Victor comes for Leah at the station | M17 6
  s M17:6-6
 
 + v_firasdies

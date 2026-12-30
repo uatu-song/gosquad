@@ -20,18 +20,18 @@ Beats and rulings, not finished pages.
 | 420-2.2.b00.610.012 | move 14 5 | Used | the roof |  |
 | 420-2.2.b00.610.013 | move 14 5a | Used | the roof deck |  |
 | 420-2.2.b00.610.014 | move 14 6 | Used | the roof |  |
-| 420-2.2.b00.610.015 | Ruth confronts Tess 1 | Used | the roof after the others have gone in |  |
-| 420-2.2.b00.610.016 | Ruth confronts Tess 2 | Used | the roof |  |
-| 420-2.2.b00.610.017 | Ruth confronts Tess 3 | Used | the roof |  |
-| 420-2.2.b00.610.018 | Ruth confronts Tess 4 | Used | the roof |  |
-| 420-2.2.b00.610.019 | Ruth confronts Tess 5 | Used | the roof |  |
-| 420-2.2.b00.610.020 | Ruth confronts Tess 6 | Used | the roof doorway |  |
-| 420-2.2.b00.610.021 | the dress-up 1 | Used |  |  |
-| 420-2.2.b00.610.022 | the dress-up 2 | Used |  |  |
-| 420-2.2.b00.610.023 | the dress-up 3 | Used |  |  |
-| 420-2.2.b00.610.024 | the dress-up 4 | Used | the door |  |
-| 420-2.2.b00.610.025 | late night, Leah and Ahdia 1 | Used |  |  |
-| 420-2.2.b00.610.026 | late night, Leah and Ahdia 2 | Used |  |  |
+| 420-2.2.b00.610.015 | Ruth and Tess confrontation 1 | Used | the roof after the others have gone in |  |
+| 420-2.2.b00.610.016 | Ruth and Tess confrontation 2 | Used | the roof |  |
+| 420-2.2.b00.610.017 | Ruth and Tess confrontation 3 | Used | the roof |  |
+| 420-2.2.b00.610.018 | Ruth and Tess confrontation 4 | Used | the roof |  |
+| 420-2.2.b00.610.019 | Ruth and Tess confrontation 5 | Used | the roof |  |
+| 420-2.2.b00.610.020 | Ruth and Tess confrontation 6 | Used | the roof doorway |  |
+| 420-2.2.b00.610.021 | dress-up 1 | Used |  |  |
+| 420-2.2.b00.610.022 | dress-up 2 | Used |  |  |
+| 420-2.2.b00.610.023 | dress-up 3 | Used |  |  |
+| 420-2.2.b00.610.024 | dress-up 4 | Used | the door |  |
+| 420-2.2.b00.610.025 | late night with Leah and Ahdia 1 | Used |  |  |
+| 420-2.2.b00.610.026 | late night with Leah and Ahdia 2 | Used |  |  |
 | 420-2.2.b00.610.027 | move 16 1 | Used | the roof |  |
 | 420-2.2.b00.610.028 | move 17 3b | Used | the hall |  |
 

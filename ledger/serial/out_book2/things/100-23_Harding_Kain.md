@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (33)
+## In the ratified shots (36)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Beats and rulings, not finished pages.
 | 100-23.2.b00.610.003 | move 14 3 | Used | his foundation |  |
 | 100-23.2.b00.610.004 | move 14 5 | Used |  |  |
 | 100-23.2.b00.610.005 | move 14 6 | Used | paid for what replaced them |  |
-| 100-23.2.b00.610.006 | Tess goes home and the dinner 4 | Used | his people will be there |  |
+| 100-23.2.b00.610.006 | dinner at Tess's 4 | Used | his people will be there |  |
 | 100-23.2.b00.240.002 | move 15 4 | Mind | like a man getting indoors out of weather |  |
 | 100-23.2.b00.500.004 | move 15 4 | Relationship | beside him | Chief John Whitford |
 | 100-23.2.b00.600.002 | move 15 4 | Acts | arrives late, crosses the floor to applause, takes the empty chair |  |
@@ -31,6 +31,9 @@ Beats and rulings, not finished pages.
 | 100-23.2.b00.400.004 | move 15 5b | Speaks | pieces of talk | Chief John Whitford, The Secretary of Defense |
 | 100-23.2.b00.500.005 | move 15 6 | Relationship |  | Chief John Whitford |
 | 100-23.2.b00.600.004 | move 15 6 | Acts | raises a glass |  |
+| 100-23.2.b00.610.007 | move 16 1 | Used | the cheque goes to his face |  |
+| 100-23.2.b00.600.005 | move 16 3 | Acts | listens |  |
+| 100-23.2.b00.610.008 | move 16 3 | Used | his foundation paid |  |
 | 100-23.2.b00.240.003 | move 16 4 | Mind | comfortable |  |
 | 100-23.2.b00.400.005 | move 16 4 | Speaks | "Mr. Bukowski. You work for me.", then that he paid to protect a rival and lives with it |  |
 | 100-23.2.b00.500.006 | move 16 4 | Relationship | his employer | Ben Bukowski |

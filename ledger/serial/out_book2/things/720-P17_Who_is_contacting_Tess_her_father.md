@@ -8,10 +8,10 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 720-P17.2.b00.630.001 | move 13 5a | Setup planted | the reader is not let in on who was calling |  |
 | 720-P17.2.b00.610.001 | move 14 5a | Used | the reader still does not know who it is |  |
-| 720-P17.2.b00.610.002 | Ruth confronts Tess 1 | Used |  |  |
-| 720-P17.2.b00.610.003 | Ruth confronts Tess 2 | Used |  |  |
-| 720-P17.2.b00.640.001 | Ruth confronts Tess 3 | Pays off | it was her father |  |
-| 720-P17.2.b00.610.004 | Ruth confronts Tess 4 | Used |  |  |
+| 720-P17.2.b00.610.002 | Ruth and Tess confrontation 1 | Used |  |  |
+| 720-P17.2.b00.610.003 | Ruth and Tess confrontation 2 | Used |  |  |
+| 720-P17.2.b00.640.001 | Ruth and Tess confrontation 3 | Pays off | it was her father |  |
+| 720-P17.2.b00.610.004 | Ruth and Tess confrontation 4 | Used |  |  |
 
 ## Rulings (3)
 

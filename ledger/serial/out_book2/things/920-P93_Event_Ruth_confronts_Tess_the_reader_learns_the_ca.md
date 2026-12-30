@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P93.2.b00.650.001 | Ruth confronts Tess 1 | Occurs | 1 to 6 | Tess Whitford, Ruth Carter, Leah Turner |
+| 920-P93.2.b00.650.001 | Ruth and Tess confrontation 1 | Occurs | 1 to 6 | Tess Whitford, Ruth Carter, Leah Turner |

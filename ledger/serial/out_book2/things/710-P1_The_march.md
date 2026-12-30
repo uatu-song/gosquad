@@ -12,7 +12,7 @@ Beats and rulings, not finished pages.
 | 710-P1.2.b03.610.003 | debate 4 | Used | kettled almost at once |  |
 | 710-P1.2.b03.610.004 | debate 6 | Used | the chant |  |
 | 710-P1.2.b00.610.005 | speech and shot 4 | Used | its chant |  |
-| 710-P1.2.b00.610.006 | Tess goes home and the dinner 4 | Used | what the intel is for |  |
+| 710-P1.2.b00.610.006 | dinner at Tess's 4 | Used | what the intel is for |  |
 
 ## Rulings (13)
 

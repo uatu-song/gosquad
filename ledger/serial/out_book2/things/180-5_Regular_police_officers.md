@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (13)
+## In the ratified shots (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,9 +18,8 @@ Beats and rulings, not finished pages.
 | 180-5.2.b03.120.010 | debate 8 | In this class |  | The riot police at the march |
 | 180-5.2.b00.120.011 | move 17 2 | In this class |  | Officer Webb |
 | 180-5.2.b00.120.012 | move 17 3 | In this class |  | Officer Webb |
-| 180-5.2.b00.120.013 | move 17 3a | In this class |  | Officer Webb |
 
-## Rulings (9)
+## Rulings (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -32,4 +31,5 @@ Beats and rulings, not finished pages.
 | 180-5.2.r00.900.006 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Officer Webb |
 | 180-5.2.r00.900.007 | B-0231 | Ruled | The riot police at the march are not issued guns. No firearms in the kettle scenes (chapters 1 and 2); riot gear only: shields, batons, and the like. | The riot police at the march |
 | 180-5.2.r03.900.008 | B-0298, changed in part by B-0300 | Ruled | Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk. | Officer Webb |
-| 180-5.2.r00.900.009 | B-0402 | Ruled | Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered. | Officer Webb |
+| 180-5.2.r00.900.009 | B-0402, changed in part by B-0406 | Ruled | Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered. | Officer Webb |
+| 180-5.2.r00.900.010 | B-0407 | Ruled | The arrest: "You're under arrest." "For what?" "We'll figure that out." (Webb and Leah; no charge is named.) | Officer Webb |

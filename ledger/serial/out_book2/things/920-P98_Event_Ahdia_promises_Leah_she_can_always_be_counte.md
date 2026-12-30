@@ -6,5 +6,5 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P98.2.b00.650.001 | late night, Leah and Ahdia 1 | Occurs | 1 to 2 | Leah Turner, Ahdia Bacchus |
+| 920-P98.2.b00.650.001 | late night with Leah and Ahdia 1 | Occurs | 1 to 2 | Leah Turner, Ahdia Bacchus |
 | 920-P98.2.b00.670.001 | move 17 4 | Remembered |  |  |

@@ -6,10 +6,10 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P10.2.b00.610.001 | Ruth confronts Tess 5 | Used |  |  |
-| 710-P10.2.b00.610.002 | Tess goes home and the dinner 4 | Used | the chief, every commander, Kain's people, one room |  |
-| 710-P10.2.b00.610.003 | Tess goes home and the dinner 7 | Used |  |  |
-| 710-P10.2.b00.610.004 | the dress-up 4 | Used | where they are going |  |
+| 710-P10.2.b00.610.001 | Ruth and Tess confrontation 5 | Used |  |  |
+| 710-P10.2.b00.610.002 | dinner at Tess's 4 | Used | the chief, every commander, Kain's people, one room |  |
+| 710-P10.2.b00.610.003 | dinner at Tess's 7 | Used |  |  |
+| 710-P10.2.b00.610.004 | dress-up 4 | Used | where they are going |  |
 | 710-P10.2.b00.610.005 | move 15 1 | Used |  |  |
 | 710-P10.2.b00.610.006 | move 16 1 | Used |  |  |
 

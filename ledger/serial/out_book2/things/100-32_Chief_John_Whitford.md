@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (41)
+## In the ratified shots (42)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,17 +16,17 @@ Beats and rulings, not finished pages.
 | 100-32.2.b00.800.001 | move 13 4 | Theme | it was his room | Institutions fail the people they serve |
 | 100-32.2.b00.500.004 | move 13 5 | Relationship | it is her father they are happy about | Tess Whitford |
 | 100-32.2.b00.500.005 | move 14 6 | Relationship | her father pulled the police off | Tess Whitford |
-| 100-32.2.b00.500.006 | Ruth confronts Tess 3 | Relationship | he reached out | Tess Whitford |
-| 100-32.2.b00.610.005 | Ruth confronts Tess 3 | Used | the caller |  |
-| 100-32.2.b00.610.006 | Ruth confronts Tess 4 | Used |  |  |
-| 100-32.2.b00.240.001 | Ruth confronts Tess 5 | Mind | warm and easy |  |
-| 100-32.2.b00.400.001 | Ruth confronts Tess 5 | Speaks | on the voicemail, invites his daughter to the ball, a seat at his table, a dance |  |
-| 100-32.2.b00.500.007 | Ruth confronts Tess 5 | Relationship | he would love a dance | Tess Whitford |
-| 100-32.2.b00.610.007 | Tess goes home and the dinner 4 | Used | the chief |  |
-| 100-32.2.b00.500.008 | Tess goes home and the dinner 5 | Relationship | hidden from him | Tess Whitford |
-| 100-32.2.b00.610.008 | Tess goes home and the dinner 5 | Used | does not know |  |
-| 100-32.2.b00.610.009 | Tess goes home and the dinner 6 | Used | the man |  |
-| 100-32.2.b00.500.009 | Tess goes home and the dinner 8 | Relationship | ignored for days, now a yes | Tess Whitford |
+| 100-32.2.b00.500.006 | Ruth and Tess confrontation 3 | Relationship | he reached out | Tess Whitford |
+| 100-32.2.b00.610.005 | Ruth and Tess confrontation 3 | Used | the caller |  |
+| 100-32.2.b00.610.006 | Ruth and Tess confrontation 4 | Used |  |  |
+| 100-32.2.b00.240.001 | Ruth and Tess confrontation 5 | Mind | warm and easy |  |
+| 100-32.2.b00.400.001 | Ruth and Tess confrontation 5 | Speaks | on the voicemail, invites his daughter to the ball, a seat at his table, a dance |  |
+| 100-32.2.b00.500.007 | Ruth and Tess confrontation 5 | Relationship | he would love a dance | Tess Whitford |
+| 100-32.2.b00.610.007 | dinner at Tess's 4 | Used | the chief |  |
+| 100-32.2.b00.500.008 | dinner at Tess's 5 | Relationship | hidden from him | Tess Whitford |
+| 100-32.2.b00.610.008 | dinner at Tess's 5 | Used | does not know |  |
+| 100-32.2.b00.610.009 | dinner at Tess's 6 | Used | the man |  |
+| 100-32.2.b00.500.009 | dinner at Tess's 8 | Relationship | ignored for days, now a yes | Tess Whitford |
 | 100-32.2.b00.240.002 | move 15 1 | Mind | delighted |  |
 | 100-32.2.b00.500.010 | move 15 1 | Relationship | delighted to see her | Tess Whitford |
 | 100-32.2.b00.600.001 | move 15 1 | Acts | comes straight over, arms out |  |
@@ -34,8 +34,9 @@ Beats and rulings, not finished pages.
 | 100-32.2.b00.400.003 | move 15 2 | Speaks | names the Secretary of Defense, an old friend |  |
 | 100-32.2.b00.500.011 | move 15 2 | Relationship | father and daughter | Tess Whitford |
 | 100-32.2.b00.600.002 | move 15 2 | Acts | dance | Tess Whitford |
+| 100-32.2.b00.610.010 | move 15 3 | Used | the chief's daughter brought him |  |
 | 100-32.2.b00.500.012 | move 15 4 | Relationship | beside him | Harding Kain |
-| 100-32.2.b00.610.010 | move 15 4 | Used | beside him | The Secretary of Defense |
+| 100-32.2.b00.610.011 | move 15 4 | Used | beside him | The Secretary of Defense |
 | 100-32.2.b00.600.003 | move 15 5 | Acts | leave the head table and go upstairs, a door closes | Harding Kain, The Secretary of Defense |
 | 100-32.2.b00.400.004 | move 15 5b | Speaks | pieces of talk | Harding Kain, The Secretary of Defense |
 | 100-32.2.b00.500.013 | move 15 6 | Relationship | known each other a long time | The Secretary of Defense |
@@ -46,7 +47,7 @@ Beats and rulings, not finished pages.
 | 100-32.2.b00.400.005 | move 15 7 | Speaks | come to dinner |  |
 | 100-32.2.b00.500.016 | move 15 7 | Relationship | a kiss on the forehead | Tess Whitford |
 | 100-32.2.b00.600.005 | move 15 7 | Acts | walks her to the door, kisses her forehead |  |
-| 100-32.2.b00.610.011 | move 16 3 | Used | the chief's office |  |
+| 100-32.2.b00.610.012 | move 16 3 | Used | the chief's office |  |
 
 ## Rulings (10)
 

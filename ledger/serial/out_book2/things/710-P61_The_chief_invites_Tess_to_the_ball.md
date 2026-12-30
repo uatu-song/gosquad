@@ -6,11 +6,11 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P61.2.b00.630.001 | Ruth confronts Tess 5 | Setup planted |  |  |
-| 710-P61.2.b00.610.001 | Ruth confronts Tess 6 | Used |  |  |
-| 710-P61.2.b00.610.002 | Tess goes home and the dinner 3 | Used |  |  |
-| 710-P61.2.b00.610.003 | Tess goes home and the dinner 4 | Used | a way in |  |
-| 710-P61.2.b00.640.001 | Tess goes home and the dinner 8 | Pays off | she says yes |  |
+| 710-P61.2.b00.630.001 | Ruth and Tess confrontation 5 | Setup planted |  |  |
+| 710-P61.2.b00.610.001 | Ruth and Tess confrontation 6 | Used |  |  |
+| 710-P61.2.b00.610.002 | dinner at Tess's 3 | Used |  |  |
+| 710-P61.2.b00.610.003 | dinner at Tess's 4 | Used | a way in |  |
+| 710-P61.2.b00.640.001 | dinner at Tess's 8 | Pays off | she says yes |  |
 
 ## Rulings (2)
 

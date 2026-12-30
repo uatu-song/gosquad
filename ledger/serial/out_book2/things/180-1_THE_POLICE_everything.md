@@ -24,29 +24,29 @@ Beats and rulings, not finished pages.
 | 180-1.2.b00.120.016 | move 13 4 | In this class |  | Chief John Whitford |
 | 180-1.2.b00.120.017 | move 13 5 | In this class |  | Chief John Whitford |
 | 180-1.2.b00.120.018 | move 14 6 | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.019 | Ruth confronts Tess 3 | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.020 | Ruth confronts Tess 4 | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.021 | Ruth confronts Tess 5 | In this class |  | Chief John Whitford, The policeman's ball |
-| 180-1.2.b00.120.022 | Tess goes home and the dinner 4 | In this class |  | The policeman's ball, Chief John Whitford |
-| 180-1.2.b00.120.023 | Tess goes home and the dinner 5 | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.024 | Tess goes home and the dinner 6 | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.025 | Tess goes home and the dinner 7 | In this class |  | The policeman's ball |
-| 180-1.2.b00.120.026 | Tess goes home and the dinner 8 | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.027 | the dress-up 4 | In this class |  | The policeman's ball |
+| 180-1.2.b00.120.019 | Ruth and Tess confrontation 3 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.020 | Ruth and Tess confrontation 4 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.021 | Ruth and Tess confrontation 5 | In this class |  | Chief John Whitford, The policeman's ball |
+| 180-1.2.b00.120.022 | dinner at Tess's 4 | In this class |  | The policeman's ball, Chief John Whitford |
+| 180-1.2.b00.120.023 | dinner at Tess's 5 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.024 | dinner at Tess's 6 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.025 | dinner at Tess's 7 | In this class |  | The policeman's ball |
+| 180-1.2.b00.120.026 | dinner at Tess's 8 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.027 | dress-up 4 | In this class |  | The policeman's ball |
 | 180-1.2.b00.120.028 | move 15 1 | In this class |  | The policeman's ball, Chief John Whitford |
 | 180-1.2.b00.120.029 | move 15 2 | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.030 | move 15 4 | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.031 | move 15 5 | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.032 | move 15 5b | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.033 | move 15 6 | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.034 | move 15 7 | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.035 | move 16 1 | In this class |  | The policeman's ball |
-| 180-1.2.b00.120.036 | move 16 3 | In this class |  | Chief John Whitford |
-| 180-1.2.b00.120.037 | move 17 2 | In this class |  | Officer Webb, Regular police officers |
-| 180-1.2.b00.120.038 | move 17 3 | In this class |  | Officer Webb, Regular police officers |
-| 180-1.2.b00.120.039 | move 17 3a | In this class |  | Officer Webb, Regular police officers |
+| 180-1.2.b00.120.030 | move 15 3 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.031 | move 15 4 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.032 | move 15 5 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.033 | move 15 5b | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.034 | move 15 6 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.035 | move 15 7 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.036 | move 16 1 | In this class |  | The policeman's ball |
+| 180-1.2.b00.120.037 | move 16 3 | In this class |  | Chief John Whitford |
+| 180-1.2.b00.120.038 | move 17 2 | In this class |  | Officer Webb, Regular police officers |
+| 180-1.2.b00.120.039 | move 17 3 | In this class |  | Officer Webb, Police handcuffs, Regular police officers |
 
-## Rulings (54)
+## Rulings (56)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -77,10 +77,10 @@ Beats and rulings, not finished pages.
 | 180-1.2.r00.900.025 | B-0222 | Ruled | The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163. | Chief John Whitford, The policeman's ball |
 | 180-1.2.r00.900.026 | B-0231 | Ruled | The riot police at the march are not issued guns. No firearms in the kettle scenes (chapters 1 and 2); riot gear only: shields, batons, and the like. | Caledonia Police (CCPD), The riot police at the march, The march, The kettle and the pile, Riot shields |
 | 180-1.2.r02.900.027 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, "No better place, no better time", The kettle and the pile, The million views |
-| 180-1.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Webb and his men detain Leah |
+| 180-1.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Webb arrests Leah on nothing |
 | 180-1.2.r03.900.029 | B-0297, changed in part by B-0303 | Ruled | In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?' | Ben Bukowski, Tess Whitford, Harding Kain, Ahdia Bacchus, The black hole and what escapes it, The squad's debate after the march, The Book 1 recap joke |
 | 180-1.2.r03.900.030 | B-0298, changed in part by B-0300 | Ruled | Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk. | Ben Bukowski, Officer Webb, Isaiah Bennett, The squad's debate after the march, Webb's killing of Isaiah Bennett |
-| 180-1.2.r03.900.031 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, Ben Bukowski, The marchers, The police station (desk, lobby, interview room, steps), Webb and his men detain Leah |
+| 180-1.2.r03.900.031 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, Ben Bukowski, The marchers, The police station (desk, lobby, interview room, steps), Webb arrests Leah on nothing |
 | 180-1.2.r00.900.032 | B-0363, series | Ruled | Ryu would not be wearing a CADENS badge. CADENS is like the CIA, not beat cops: its people do not go around with visible badges. | Dr. Ryu Matsuda, CADENS, Ryu's badge, CIA |
 | 180-1.2.r00.900.033 | B-0377 | Ruled | At some point inside CADENS, Bourn surprises Ruth as she leaves her behind in a room: "And tell Ms. Whitford I say hello." Ruth and Tess think they are being sneaky. Ruth is surprised at first, then says "I . . . will." Where in the move it sits is not set. | Chief John Whitford |
 | 180-1.2.r00.900.034 | B-0382 | Ruled | The scene where Tess is convinced to go to the ball: Tess goes home, Leta joins her eventually, and it can be conflated with Korede coming over for dinner; the three of them discuss it there. (Context: the ball is at move 15, while this discussion was recorded at move 20 and the invitation at 19; where the invitation now goes is not set.) | The policeman's ball |
@@ -96,14 +96,16 @@ Beats and rulings, not finished pages.
 | 180-1.2.r00.900.044 | B-0397 | Ruled | Tess should still go up a drainpipe in the dress, but at the mansion where the ball is being held, so that she can get into position to eavesdrop. (So the ball is at a mansion, not a hotel; whose is not said. Said in the reader thread, quoting that reader on the cut drainpipe; relayed by the coordinator.) | The policeman's ball |
 | 180-1.2.r00.900.045 | B-0398 | Ruled | At the ball Korede is challenged for being Black by the racist cops, in the form of benevolent racism: "So well-spoken." | Korede Owolowo, The policeman's ball, The cops at the ball, Benevolent racism at the ball |
 | 180-1.2.r00.900.046 | B-0399, series | Ruled | The benevolent racism at the ball is low-key character defining for Korede. He slowly gets radicalized, rendered complete when his sister (Leta) is killed. The ball is the slow simmer of rage he builds below the surface. | The policeman's ball |
-| 180-1.2.r00.900.047 | B-0402 | Ruled | Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered. | Officer Webb, Regular police officers |
+| 180-1.2.r00.900.047 | B-0402, changed in part by B-0406 | Ruled | Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered. | Officer Webb, Regular police officers |
 | 180-1.2.r00.900.048 | B-0404 | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | The policeman's ball |
-| 180-1.2.r00.900.049 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.050 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.051 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
-| 180-1.2.r00.900.052 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
-| 180-1.2.r00.900.053 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
-| 180-1.2.r00.900.054 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.049 | B-0406, changed in part by B-0407 | Ruled | Leah should be arrested after all, to show an overreach of the cops. (Reverses the 'arrested makes no sense' part of the earlier ruling; the harassment, the sexism and her being unable to fight back in public stand. Context: Joe noted that if she is not arrested she does not need a phone call.) | Leah Turner, Webb arrests Leah on nothing |
+| 180-1.2.r00.900.050 | B-0407 | Ruled | The arrest: "You're under arrest." "For what?" "We'll figure that out." (Webb and Leah; no charge is named.) | Officer Webb, Regular police officers |
+| 180-1.2.r00.900.051 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.052 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.053 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
+| 180-1.2.r00.900.054 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
+| 180-1.2.r00.900.055 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.056 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 

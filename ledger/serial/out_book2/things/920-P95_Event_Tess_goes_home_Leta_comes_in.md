@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P95.2.b00.650.001 | Tess goes home and the dinner 1 | Occurs | 1 to 3 | Tess Whitford, Leta Owolowo |
+| 920-P95.2.b00.650.001 | dinner at Tess's 1 | Occurs | 1 to 3 | Tess Whitford, Leta Owolowo |

@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 350-P16.2.b00.610.001 | the dress-up 1 | Used |  |  |
+| 350-P16.2.b00.610.001 | dress-up 1 | Used |  |  |

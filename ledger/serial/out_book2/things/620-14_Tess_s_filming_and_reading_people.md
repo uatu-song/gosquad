@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 620-14.2.b00.610.001 | Tess goes home and the dinner 1 | Used | a take started and abandoned (Joe: maybe) |  |
+| 620-14.2.b00.610.001 | dinner at Tess's 1 | Used | a take started and abandoned (Joe: maybe) |  |

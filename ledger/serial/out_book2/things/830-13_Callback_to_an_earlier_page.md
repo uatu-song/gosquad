@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (17)
+## In the ratified shots (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,12 +17,14 @@ Beats and rulings, not finished pages.
 | 830-13.2.b00.650.009 | hall afterward 8 | Occurs | his fingers never start drumming |  |
 | 830-13.2.b00.650.010 | hall afterward 9 | Occurs | The counter on it is climbing |  |
 | 830-13.2.b00.650.011 | move 14 5 | Occurs | Leah does not say I told you so |  |
-| 830-13.2.b00.650.012 | Ruth confronts Tess 6 | Occurs | the reversal of Book 1 |  |
-| 830-13.2.b00.650.013 | the dress-up 1 | Occurs | the way Tess once narrated her |  |
+| 830-13.2.b00.650.012 | Ruth and Tess confrontation 6 | Occurs | the reversal of Book 1 |  |
+| 830-13.2.b00.650.013 | dress-up 1 | Occurs | the way Tess once narrated her |  |
 | 830-13.2.b00.650.014 | move 17 1 | Occurs | a woman holds a phone out to him |  |
 | 830-13.2.b00.650.015 | move 17 2 | Occurs | all those names she took |  |
-| 830-13.2.b00.650.016 | move 17 4 | Occurs | who promised |  |
-| 830-13.2.b00.650.017 | tearing 10 | Occurs | Back to the same window |  |
+| 830-13.2.b00.650.016 | move 17 3a | Occurs | the same desk where she bailed Victor out |  |
+| 830-13.2.b00.650.017 | move 17 4 | Occurs | who promised |  |
+| 830-13.2.b00.650.018 | move 17 6 | Occurs | The same bench, the other way round |  |
+| 830-13.2.b00.650.019 | tearing 10 | Occurs | Back to the same window |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 

@@ -18,7 +18,7 @@ Beats and rulings, not finished pages.
 | 630-1.2.b00.650.010 | move 13 2 | Occurs | A gap she would normally take running, taken standing | Leap or jump, Leah Turner |
 | 630-1.2.b00.650.011 | move 13 5 | Occurs | runs the line again, harder than anyone | Sprint or running line, Tess Whitford |
 | 630-1.2.b00.650.012 | move 13 5a | Occurs | takes the next gap | Leap or jump, Tess Whitford |
-| 630-1.2.b00.650.013 | Ruth confronts Tess 1 | Occurs | drops down off the parapet | Drop, Ruth Carter |
+| 630-1.2.b00.650.013 | Ruth and Tess confrontation 1 | Occurs | drops down off the parapet | Drop, Ruth Carter |
 | 630-1.2.b00.650.014 | move 15 5a | Occurs | Up the drainpipe in the gown | Climb, Tess Whitford |
 | 630-1.2.b00.650.015 | move 15 5a | Occurs | along a ledge | Balance, Tess Whitford |
 | 630-1.2.b00.650.016 | move 15 5a | Occurs | She hangs there | Hang, Tess Whitford |

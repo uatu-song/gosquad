@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (47)
+## In the ratified shots (46)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -39,20 +39,19 @@ Beats and rulings, not finished pages.
 | 910-1.2.b00.700.031 | move 14 1 | Time | two days' notice |  |
 | 910-1.2.b00.700.032 | move 14 3 | Time | payday |  |
 | 910-1.2.b00.700.033 | move 14 3 | Time | two days before the speech |  |
-| 910-1.2.b00.700.034 | Ruth confronts Tess 5 | Time | Saturday |  |
-| 910-1.2.b00.700.035 | Tess goes home and the dinner 4 | Time | dinner |  |
-| 910-1.2.b00.700.036 | Tess goes home and the dinner 8 | Time | days |  |
-| 910-1.2.b00.700.037 | the dress-up 4 | Time | midnight |  |
-| 910-1.2.b00.700.038 | late night, Leah and Ahdia 1 | Time | late |  |
+| 910-1.2.b00.700.034 | Ruth and Tess confrontation 5 | Time | Saturday |  |
+| 910-1.2.b00.700.035 | dinner at Tess's 4 | Time | dinner |  |
+| 910-1.2.b00.700.036 | dinner at Tess's 8 | Time | days |  |
+| 910-1.2.b00.700.037 | dress-up 4 | Time | midnight |  |
+| 910-1.2.b00.700.038 | late night with Leah and Ahdia 1 | Time | late |  |
 | 910-1.2.b00.700.039 | move 15 3 | Time | seventeen |  |
 | 910-1.2.b00.700.040 | move 16 1 | Time | the morning after the ball |  |
 | 910-1.2.b00.700.041 | move 16 3 | Time | two days before |  |
 | 910-1.2.b00.700.042 | move 16 7 | Time | yesterday |  |
 | 910-1.2.b00.700.043 | move 17 1 | Time | morning |  |
-| 910-1.2.b00.700.044 | move 17 3a | Time | hours |  |
-| 910-1.2.b00.700.045 | move 17 3b | Time | 8 hours |  |
-| 910-1.2.b00.700.046 | tearing 1 | Time | night |  |
-| 910-1.2.b00.700.047 | tearing 3 | Time | 3 a.m. |  |
+| 910-1.2.b00.700.044 | move 17 3b | Time | 8 hours |  |
+| 910-1.2.b00.700.045 | tearing 1 | Time | night |  |
+| 910-1.2.b00.700.046 | tearing 3 | Time | 3 a.m. |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 

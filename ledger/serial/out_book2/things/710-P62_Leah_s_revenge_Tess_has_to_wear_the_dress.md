@@ -6,8 +6,8 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P62.2.b00.630.001 | Ruth confronts Tess 6 | Setup planted |  |  |
-| 710-P62.2.b00.640.001 | the dress-up 1 | Pays off | Leah's revenge |  |
+| 710-P62.2.b00.630.001 | Ruth and Tess confrontation 6 | Setup planted |  |  |
+| 710-P62.2.b00.640.001 | dress-up 1 | Pays off | Leah's revenge |  |
 
 ## Rulings (3)
 

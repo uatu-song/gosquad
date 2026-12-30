@@ -11345,7 +11345,7 @@
 "code": "920-P94",
 "at": "T5.2060.030~2070.050",
 "how": "span",
-"title": "Chief Whitford keeps contacting Tess, and she hides it from the squad",
+"title": "Chief Whitford keeps contacting Tess about the ball, and she hides it",
 "why": "M13 5a the call, M14 5a the text; the reader is not told until RT 3",
 "by": [],
 "part": [
@@ -11699,7 +11699,8 @@
 "100-23",
 "100-32",
 "100-76",
-"100-19"
+"100-19",
+"100-P1"
 ],
 "prop": ""
 }
@@ -11896,7 +11897,7 @@
 "code": "920-P106",
 "at": "T5.2100.010",
 "how": "order",
-"title": "Webb and his men take Leah from her shop",
+"title": "Webb arrests Leah in her shop and names no charge",
 "why": "M17 1 to 3",
 "by": [],
 "part": [],
@@ -11966,8 +11967,8 @@
 "code": "920-P107",
 "at": "T5.2100.020",
 "how": "order",
-"title": "Webb's men keep Leah for hours and read her messages aloud",
-"why": "M17 3a \"hours\"",
+"title": "Leah is booked, slow, on purpose",
+"why": "M17 3a",
 "by": [],
 "part": [],
 "seen": [
@@ -11979,7 +11980,6 @@
 "z": 3.01,
 "who": [
 "190-P18",
-"100-P8",
 "100-21"
 ],
 "prop": ""
@@ -12002,7 +12002,6 @@
 "a": 4,
 "z": 4,
 "who": [
-"190-P18",
 "100-21"
 ],
 "prop": ""
@@ -12013,7 +12012,7 @@
 "code": "920-P110",
 "at": "T5.2100.040",
 "how": "order",
-"title": "They let Leah go; Victor is on the steps",
+"title": "Victor comes for Leah at the station",
 "why": "M17 6",
 "by": [],
 "part": [],
@@ -12025,7 +12024,6 @@
 "a": 6,
 "z": 6,
 "who": [
-"190-P18",
 "100-20",
 "100-21"
 ],

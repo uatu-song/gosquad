@@ -6,7 +6,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 810-P2.2.b00.800.001 | Ruth confronts Tess 1 | Theme | she asks for it straight | Ruth Carter |
+| 810-P2.2.b00.800.001 | Ruth and Tess confrontation 1 | Theme | she asks for it straight | Ruth Carter |
 
 ## Rulings (6)
 

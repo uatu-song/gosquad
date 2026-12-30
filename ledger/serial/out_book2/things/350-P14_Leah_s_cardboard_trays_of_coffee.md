@@ -11,4 +11,4 @@ Beats and rulings, not finished pages.
 | 350-P14.2.b00.610.003 | move 13 2 | Used | the last tray, nothing spilled |  |
 | 350-P14.2.b00.610.004 | move 13 3 | Used |  |  |
 | 350-P14.2.b00.610.005 | move 13 5 | Used | her cup |  |
-| 350-P14.2.b00.610.006 | Ruth confronts Tess 6 | Used | her coffee |  |
+| 350-P14.2.b00.610.006 | Ruth and Tess confrontation 6 | Used | her coffee |  |

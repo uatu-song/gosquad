@@ -6,5 +6,5 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 330-P11.2.b00.610.001 | Ruth confronts Tess 5 | Used |  |  |
-| 330-P11.2.b00.610.002 | Ruth confronts Tess 6 | Used |  |  |
+| 330-P11.2.b00.610.001 | Ruth and Tess confrontation 5 | Used |  |  |
+| 330-P11.2.b00.610.002 | Ruth and Tess confrontation 6 | Used |  |  |

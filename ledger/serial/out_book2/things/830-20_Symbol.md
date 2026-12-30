@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (26)
+## In the ratified shots (25)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,15 +23,14 @@ Beats and rulings, not finished pages.
 | 830-20.2.b00.650.015 | hall afterward 9 | Occurs | still recording the ceiling |  |
 | 830-20.2.b00.650.016 | move 13 1b | Occurs | She writes his name on the cup and spells it right |  |
 | 830-20.2.b00.650.017 | move 14 6 | Occurs | folds it |  |
-| 830-20.2.b00.650.018 | Tess goes home and the dinner 1 | Occurs | a take started and abandoned |  |
+| 830-20.2.b00.650.018 | dinner at Tess's 1 | Occurs | a take started and abandoned |  |
 | 830-20.2.b00.650.019 | move 15 2 | Occurs | an empty chair |  |
 | 830-20.2.b00.650.020 | move 15 6 | Occurs | raising a glass |  |
 | 830-20.2.b00.650.021 | move 16 7 | Occurs | He walks |  |
-| 830-20.2.b00.650.022 | move 17 3a | Occurs | face up |  |
-| 830-20.2.b00.650.023 | move 17 4 | Occurs | on an empty bed |  |
-| 830-20.2.b00.650.024 | tearing 8 | Occurs | the dark one |  |
-| 830-20.2.b00.650.025 | tearing 9 | Occurs | a shape with too many sides |  |
-| 830-20.2.b00.650.026 | tearing 10 | Occurs | checking the lock |  |
+| 830-20.2.b00.650.022 | move 17 4 | Occurs | on an empty bed |  |
+| 830-20.2.b00.650.023 | tearing 8 | Occurs | the dark one |  |
+| 830-20.2.b00.650.024 | tearing 9 | Occurs | a shape with too many sides |  |
+| 830-20.2.b00.650.025 | tearing 10 | Occurs | checking the lock |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (9)
 

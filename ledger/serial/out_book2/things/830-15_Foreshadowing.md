@@ -21,7 +21,7 @@ Beats and rulings, not finished pages.
 | 830-15.2.b00.650.013 | move 12 1 | Occurs | One slipper is wet |  |
 | 830-15.2.b00.650.014 | move 12 6 | Occurs | The wet slipper is drying on the radiator |  |
 | 830-15.2.b00.650.015 | move 13 6 | Occurs | Every dog on the block is barking |  |
-| 830-15.2.b00.650.016 | late night, Leah and Ahdia 2 | Occurs | they can always count on her |  |
+| 830-15.2.b00.650.016 | late night with Leah and Ahdia 2 | Occurs | they can always count on her |  |
 | 830-15.2.b00.650.017 | move 15 5b | Occurs | One piece sounds like nonsense |  |
 | 830-15.2.b00.650.018 | move 16 1 | Occurs | He'll eat you |  |
 | 830-15.2.b00.650.019 | move 17 3b | Occurs | being a bit cagey |  |

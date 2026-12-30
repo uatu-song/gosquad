@@ -18,17 +18,17 @@ Beats and rulings, not finished pages.
 | 100-P2.2.b02.600.004 | shot 2.10 | Acts | shows her the counter | Korede Owolowo |
 | 100-P2.2.b00.600.005 | move 13 6 | Acts | leads a march |  |
 | 100-P2.2.b00.800.003 | move 13 6 | Theme | still marching with half the crowd | Ordinary people choosing to act |
-| 100-P2.2.b00.500.003 | Tess goes home and the dinner 2 | Relationship | intimate | Tess Whitford |
-| 100-P2.2.b00.600.006 | Tess goes home and the dinner 2 | Acts | comes home |  |
-| 100-P2.2.b00.500.004 | Tess goes home and the dinner 3 | Relationship | she tells her | Tess Whitford |
-| 100-P2.2.b00.400.003 | Tess goes home and the dinner 4 | Speaks | wants it for the march, intel for the protest organizing |  |
-| 100-P2.2.b00.800.004 | Tess goes home and the dinner 4 | Theme | organizing | Ordinary people choosing to act |
-| 100-P2.2.b00.500.005 | Tess goes home and the dinner 5 | Relationship | a couple | Tess Whitford |
-| 100-P2.2.b00.400.004 | Tess goes home and the dinner 6 | Speaks | "The man has more of a problem with me than his daughter moonlighting as a stripper. Men." |  |
-| 100-P2.2.b00.500.006 | Tess goes home and the dinner 6 | Relationship |  | Tess Whitford |
-| 100-P2.2.b00.600.007 | Tess goes home and the dinner 6 | Acts | laughs |  |
-| 100-P2.2.b00.860.001 | Tess goes home and the dinner 6 | Makes a joke | The man has more of a problem with me than his daughter moonlighting as a stripper. Men | Deadpan and dry wit |
-| 100-P2.2.b00.600.008 | Tess goes home and the dinner 8 | Acts | veto each one from the table | Korede Owolowo |
+| 100-P2.2.b00.500.003 | dinner at Tess's 2 | Relationship | intimate | Tess Whitford |
+| 100-P2.2.b00.600.006 | dinner at Tess's 2 | Acts | comes home |  |
+| 100-P2.2.b00.500.004 | dinner at Tess's 3 | Relationship | she tells her | Tess Whitford |
+| 100-P2.2.b00.400.003 | dinner at Tess's 4 | Speaks | wants it for the march, intel for the protest organizing |  |
+| 100-P2.2.b00.800.004 | dinner at Tess's 4 | Theme | organizing | Ordinary people choosing to act |
+| 100-P2.2.b00.500.005 | dinner at Tess's 5 | Relationship | a couple | Tess Whitford |
+| 100-P2.2.b00.400.004 | dinner at Tess's 6 | Speaks | "The man has more of a problem with me than his daughter moonlighting as a stripper. Men." |  |
+| 100-P2.2.b00.500.006 | dinner at Tess's 6 | Relationship |  | Tess Whitford |
+| 100-P2.2.b00.600.007 | dinner at Tess's 6 | Acts | laughs |  |
+| 100-P2.2.b00.860.001 | dinner at Tess's 6 | Makes a joke | The man has more of a problem with me than his daughter moonlighting as a stripper. Men | Deadpan and dry wit |
+| 100-P2.2.b00.600.008 | dinner at Tess's 8 | Acts | veto each one from the table | Korede Owolowo |
 
 ## Rulings (26)
 

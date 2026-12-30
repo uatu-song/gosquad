@@ -6,9 +6,9 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-P18.2.b00.610.001 | Tess goes home and the dinner 2 | Used |  |  |
-| 720-P18.2.b00.610.002 | Tess goes home and the dinner 5 | Used | the chief does not know |  |
-| 720-P18.2.b00.610.003 | Tess goes home and the dinner 6 | Used |  |  |
+| 720-P18.2.b00.610.001 | dinner at Tess's 2 | Used |  |  |
+| 720-P18.2.b00.610.002 | dinner at Tess's 5 | Used | the chief does not know |  |
+| 720-P18.2.b00.610.003 | dinner at Tess's 6 | Used |  |  |
 
 ## Rulings (3)
 

@@ -2,19 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (9)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 190-P18.2.b00.600.001 | move 17 2 | Acts | come in with him |  |
-| 190-P18.2.b00.600.002 | move 17 3 | Acts | four of them round one barista | Officer Webb |
-| 190-P18.2.b00.800.001 | move 17 3 | Theme | four round one | Institutions fail the people they serve |
+| 190-P18.2.b00.600.002 | move 17 3 | Acts | four of them round one barista |  |
 | 190-P18.2.b00.400.001 | move 17 3a | Speaks | things she could not name on a form |  |
-| 190-P18.2.b00.600.003 | move 17 3a | Acts | take turns, read her messages aloud |  |
-| 190-P18.2.b00.800.002 | move 17 3a | Theme | nothing she could name on a form | Institutions fail the people they serve |
-| 190-P18.2.b00.600.004 | move 17 4 | Acts | let her have a call, as a joke |  |
-| 190-P18.2.b00.600.005 | move 17 6 | Acts | let her go when they are bored |  |
-| 190-P18.2.b00.800.003 | move 17 6 | Theme | nothing to show | Impunity of the powerful |
+| 190-P18.2.b00.600.003 | move 17 3a | Acts | book her, slow, on purpose, and take turns |  |
+| 190-P18.2.b00.800.001 | move 17 3a | Theme | nothing she could name on a form | Institutions fail the people they serve |
 
 ## Rulings (1)
 

@@ -36,7 +36,7 @@ Beats and rulings, not finished pages.
 | 830-4.2.b00.650.028 | move 14 4 | Occurs | A woman sees the name on his back and spits at his feet |  |
 | 830-4.2.b00.650.029 | move 14 5 | Occurs | they are sure |  |
 | 830-4.2.b00.650.030 | move 14 6 | Occurs | which is worse than throwing it |  |
-| 830-4.2.b00.650.031 | Tess goes home and the dinner 8 | Occurs | three words about whether there is food |  |
+| 830-4.2.b00.650.031 | dinner at Tess's 8 | Occurs | three words about whether there is food |  |
 | 830-4.2.b00.650.032 | move 15 3 | Occurs | So well-spoken |  |
 | 830-4.2.b00.650.033 | move 15 5a | Occurs | She hangs there in a ball dress and listens |  |
 | 830-4.2.b00.650.034 | move 15 7 | Occurs | says come to dinner |  |

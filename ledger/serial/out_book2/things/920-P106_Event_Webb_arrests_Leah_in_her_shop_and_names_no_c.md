@@ -1,4 +1,4 @@
-# 920-P106 Event: Webb and his men take Leah from her shop: Book 2 so far
+# 920-P106 Event: Webb arrests Leah in her shop and names no charge: Book 2 so far
 
 Beats and rulings, not finished pages.
 

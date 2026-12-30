@@ -15,7 +15,7 @@ Beats and rulings, not finished pages.
 | 830-5.2.b00.650.007 | rewind 1 | Occurs | as if to hold something that is falling |  |
 | 830-5.2.b00.650.008 | move 12 6 | Occurs | the way you look at a word you have misspelled |  |
 | 830-5.2.b00.650.009 | move 13 3 | Occurs | like she hung the moon |  |
-| 830-5.2.b00.650.010 | the dress-up 4 | Occurs | like a couple going to prom |  |
+| 830-5.2.b00.650.010 | dress-up 4 | Occurs | like a couple going to prom |  |
 | 830-5.2.b00.650.011 | move 15 4 | Occurs | like a man getting indoors out of weather |  |
 | 830-5.2.b00.650.012 | move 16 3 | Occurs | the way he would give a report |  |
 | 830-5.2.b00.650.013 | tearing 1 | Occurs | like heat off a road |  |

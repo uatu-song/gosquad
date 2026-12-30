@@ -6,11 +6,11 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 420-10.2.b00.610.001 | Tess goes home and the dinner 1 | Used |  |  |
-| 420-10.2.b00.610.002 | Tess goes home and the dinner 2 | Used |  |  |
-| 420-10.2.b00.610.003 | Tess goes home and the dinner 3 | Used |  |  |
-| 420-10.2.b00.610.004 | Tess goes home and the dinner 4 | Used |  |  |
-| 420-10.2.b00.610.005 | Tess goes home and the dinner 5 | Used |  |  |
-| 420-10.2.b00.610.006 | Tess goes home and the dinner 6 | Used |  |  |
-| 420-10.2.b00.610.007 | Tess goes home and the dinner 7 | Used |  |  |
-| 420-10.2.b00.610.008 | Tess goes home and the dinner 8 | Used |  |  |
+| 420-10.2.b00.610.001 | dinner at Tess's 1 | Used |  |  |
+| 420-10.2.b00.610.002 | dinner at Tess's 2 | Used |  |  |
+| 420-10.2.b00.610.003 | dinner at Tess's 3 | Used |  |  |
+| 420-10.2.b00.610.004 | dinner at Tess's 4 | Used |  |  |
+| 420-10.2.b00.610.005 | dinner at Tess's 5 | Used |  |  |
+| 420-10.2.b00.610.006 | dinner at Tess's 6 | Used |  |  |
+| 420-10.2.b00.610.007 | dinner at Tess's 7 | Used |  |  |
+| 420-10.2.b00.610.008 | dinner at Tess's 8 | Used |  |  |

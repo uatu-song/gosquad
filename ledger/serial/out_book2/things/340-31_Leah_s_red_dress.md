@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 340-31.2.b00.610.001 | Ruth confronts Tess 6 | Used | Book 1, the dress she hated |  |
+| 340-31.2.b00.610.001 | Ruth and Tess confrontation 6 | Used | Book 1, the dress she hated |  |

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (56)
+## In the ratified shots (57)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -40,17 +40,17 @@ Beats and rulings, not finished pages.
 | 100-P1.2.b03.610.003 | debate 5 | Used | at the bottom of the pile |  |
 | 100-P1.2.b03.800.011 | debate 5 | Theme | how many people were watching the pile | Surveillance and being watched |
 | 100-P1.2.b03.610.004 | debate 7 | Used | the kid mattered |  |
-| 100-P1.2.b00.600.008 | Tess goes home and the dinner 4 | Acts | talk about the ball at dinner | Tess Whitford |
-| 100-P1.2.b00.400.003 | Tess goes home and the dinner 7 | Speaks | "I'll go." |  |
-| 100-P1.2.b00.500.005 | Tess goes home and the dinner 7 | Relationship | he will be her date | Tess Whitford |
-| 100-P1.2.b00.600.009 | Tess goes home and the dinner 7 | Acts | blurts it |  |
-| 100-P1.2.b00.860.001 | Tess goes home and the dinner 7 | Makes a joke | I'll go | Awkwardness |
-| 100-P1.2.b00.600.010 | Tess goes home and the dinner 8 | Acts | veto each one from the table | Leta Owolowo |
-| 100-P1.2.b00.220.001 | the dress-up 2 | Wears | Victor's tux |  |
-| 100-P1.2.b00.500.006 | the dress-up 2 | Relationship | like a father | Victor Hernandez |
-| 100-P1.2.b00.220.002 | the dress-up 3 | Wears | the tux |  |
-| 100-P1.2.b00.600.011 | the dress-up 3 | Acts | stands for pictures |  |
-| 100-P1.2.b00.600.012 | the dress-up 4 | Acts | go | Tess Whitford |
+| 100-P1.2.b00.600.008 | dinner at Tess's 4 | Acts | talk about the ball at dinner | Tess Whitford |
+| 100-P1.2.b00.400.003 | dinner at Tess's 7 | Speaks | "I'll go." |  |
+| 100-P1.2.b00.500.005 | dinner at Tess's 7 | Relationship | he will be her date | Tess Whitford |
+| 100-P1.2.b00.600.009 | dinner at Tess's 7 | Acts | blurts it |  |
+| 100-P1.2.b00.860.001 | dinner at Tess's 7 | Makes a joke | I'll go | Awkwardness |
+| 100-P1.2.b00.600.010 | dinner at Tess's 8 | Acts | veto each one from the table | Leta Owolowo |
+| 100-P1.2.b00.220.001 | dress-up 2 | Wears | Victor's tux |  |
+| 100-P1.2.b00.500.006 | dress-up 2 | Relationship | like a father | Victor Hernandez |
+| 100-P1.2.b00.220.002 | dress-up 3 | Wears | the tux |  |
+| 100-P1.2.b00.600.011 | dress-up 3 | Acts | stands for pictures |  |
+| 100-P1.2.b00.600.012 | dress-up 4 | Acts | go | Tess Whitford |
 | 100-P1.2.b00.220.003 | move 15 1 | Wears | Victor's tux |  |
 | 100-P1.2.b00.600.013 | move 15 1 | Acts | arrive together | Tess Whitford |
 | 100-P1.2.b00.200.001 | move 15 3 | Fact | seventeen |  |
@@ -58,10 +58,11 @@ Beats and rulings, not finished pages.
 | 100-P1.2.b00.400.004 | move 15 3 | Speaks | "I get that a lot." |  |
 | 100-P1.2.b00.600.014 | move 15 3 | Acts | works the room with a plate, takes each one politely |  |
 | 100-P1.2.b00.860.002 | move 15 3 | Makes a joke | I get that a lot | Deadpan and dry wit |
-| 100-P1.2.b00.600.015 | move 15 6a | Acts | on the floor |  |
+| 100-P1.2.b00.600.015 | move 15 5 | Acts | is sent for drinks |  |
+| 100-P1.2.b00.600.016 | move 15 6a | Acts | on the floor |  |
 | 100-P1.2.b00.400.005 | move 15 7 | Speaks | "Did we get anything?" |  |
 | 100-P1.2.b00.500.007 | move 15 7 | Relationship |  | Tess Whitford |
-| 100-P1.2.b00.600.016 | move 15 7 | Acts | ride home together | Tess Whitford |
+| 100-P1.2.b00.600.017 | move 15 7 | Acts | ride home together | Tess Whitford |
 
 ## Rulings (43)
 

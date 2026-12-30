@@ -15,7 +15,7 @@ Beats and rulings, not finished pages.
 | 810-2.2.b00.800.007 | move 13 4 | Theme | it was his room | Chief John Whitford |
 | 810-2.2.b00.800.008 | move 15 3 | Theme | benevolent racism | The cops at the ball |
 | 810-2.2.b00.800.009 | move 17 2 | Theme | sweetheart, and smile | Officer Webb |
-| 810-2.2.b00.800.010 | move 17 3 | Theme | four round one | Webb's men |
+| 810-2.2.b00.800.010 | move 17 3 | Theme | arrested for nothing | Officer Webb |
 | 810-2.2.b00.800.011 | move 17 3a | Theme | nothing she could name on a form | Webb's men |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (1)

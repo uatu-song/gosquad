@@ -13,7 +13,7 @@ Beats and rulings, not finished pages.
 | 620-1.2.b00.300.005 | move 13 2 | Uses ability | over a fence, up a fire escape, a roof run one-handed with the tray level | Leah Turner |
 | 620-1.2.b00.300.006 | move 13 5 | Uses ability | runs the line harder than anyone | Tess Whitford |
 | 620-1.2.b00.300.007 | move 13 5a | Uses ability | takes the next gap | Tess Whitford |
-| 620-1.2.b00.300.008 | Ruth confronts Tess 1 | Uses ability | drops down off the parapet | Ruth Carter |
+| 620-1.2.b00.300.008 | Ruth and Tess confrontation 1 | Uses ability | drops down off the parapet | Ruth Carter |
 | 620-1.2.b00.300.009 | move 15 5a | Uses ability | up the drainpipe in the gown, along a ledge, to a balcony rail | Tess Whitford |
 | 620-1.2.b00.300.010 | move 15 6a | Uses ability | down again | Tess Whitford |
 

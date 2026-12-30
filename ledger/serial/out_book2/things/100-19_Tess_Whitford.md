@@ -68,50 +68,50 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.500.009 | move 14 6 | Relationship | her father pulled the police off | Chief John Whitford |
 | 100-19.2.b00.600.008 | move 14 6 | Acts | picks the jacket up, reads the back, folds it and puts it down neatly |  |
 | 100-19.2.b00.800.011 | move 14 6 | Theme | says nothing about it | Secrets and their cost |
-| 100-19.2.b00.500.010 | Ruth confronts Tess 1 | Relationship | the confrontation | Ruth Carter |
-| 100-19.2.b00.600.009 | Ruth confronts Tess 1 | Acts | last off the deck, phone back in her hand |  |
-| 100-19.2.b00.500.011 | Ruth confronts Tess 2 | Relationship |  | Ruth Carter |
-| 100-19.2.b00.600.010 | Ruth confronts Tess 2 | Acts | does not hand the phone over |  |
-| 100-19.2.b00.240.003 | Ruth confronts Tess 3 | Mind | cornered |  |
-| 100-19.2.b00.400.006 | Ruth confronts Tess 3 | Speaks | her father reached out |  |
-| 100-19.2.b00.500.012 | Ruth confronts Tess 3 | Relationship | he reached out | Chief John Whitford |
-| 100-19.2.b00.800.012 | Ruth confronts Tess 3 | Theme | she says it | Secrets and their cost |
-| 100-19.2.b00.500.013 | Ruth confronts Tess 4 | Relationship |  | Ruth Carter |
-| 100-19.2.b00.240.004 | Ruth confronts Tess 5 | Mind | embarrassed |  |
-| 100-19.2.b00.400.007 | Ruth confronts Tess 5 | Speaks | "Don't." |  |
-| 100-19.2.b00.500.014 | Ruth confronts Tess 5 | Relationship | he would love a dance | Chief John Whitford |
-| 100-19.2.b00.600.011 | Ruth confronts Tess 5 | Acts | plays the voicemail |  |
-| 100-19.2.b00.860.004 | Ruth confronts Tess 5 | Makes a joke | Don't | Awkwardness |
-| 100-19.2.b00.200.002 | Ruth confronts Tess 6 | Fact | has agreed to nothing |  |
-| 100-19.2.b00.500.015 | Ruth confronts Tess 6 | Relationship | turned back on her | Leah Turner |
-| 100-19.2.b00.240.005 | Tess goes home and the dinner 1 | Mind | lost in her thoughts |  |
-| 100-19.2.b00.600.012 | Tess goes home and the dinner 1 | Acts | comes in and collapses on the couch, maybe starts and abandons a post |  |
-| 100-19.2.b00.500.016 | Tess goes home and the dinner 2 | Relationship | intimate | Leta Owolowo |
-| 100-19.2.b00.600.013 | Tess goes home and the dinner 2 | Acts | shares an intimate moment with her, what it is is not set |  |
-| 100-19.2.b00.400.008 | Tess goes home and the dinner 3 | Speaks | "I have something to tell you." |  |
-| 100-19.2.b00.500.017 | Tess goes home and the dinner 3 | Relationship | she tells her | Leta Owolowo |
-| 100-19.2.b00.600.014 | Tess goes home and the dinner 4 | Acts | talk about the ball at dinner | Korede Owolowo |
-| 100-19.2.b00.800.013 | Tess goes home and the dinner 4 | Theme | they think it is the chief's daughter doing the movement a favour | Secrets and their cost |
-| 100-19.2.b00.240.006 | Tess goes home and the dinner 5 | Mind | reluctant |  |
-| 100-19.2.b00.400.009 | Tess goes home and the dinner 5 | Speaks | "No... I don't want... my dad doesn't know about..." |  |
-| 100-19.2.b00.500.018 | Tess goes home and the dinner 5 | Relationship | a couple | Leta Owolowo |
-| 100-19.2.b00.500.019 | Tess goes home and the dinner 5 | Relationship | hidden from him | Chief John Whitford |
-| 100-19.2.b00.600.015 | Tess goes home and the dinner 5 | Acts | points to herself and Leta |  |
-| 100-19.2.b00.800.014 | Tess goes home and the dinner 5 | Theme | her father doesn't know | Secrets and their cost |
-| 100-19.2.b00.860.005 | Tess goes home and the dinner 5 | Makes a joke | my dad doesn't know about | Awkwardness |
-| 100-19.2.b00.200.003 | Tess goes home and the dinner 6 | Fact | moonlights as a stripper |  |
-| 100-19.2.b00.500.020 | Tess goes home and the dinner 6 | Relationship |  | Leta Owolowo |
-| 100-19.2.b00.500.021 | Tess goes home and the dinner 7 | Relationship | he will be her date | Korede Owolowo |
-| 100-19.2.b00.400.010 | Tess goes home and the dinner 8 | Speaks | drafts out loud |  |
-| 100-19.2.b00.500.022 | Tess goes home and the dinner 8 | Relationship | ignored for days, now a yes | Chief John Whitford |
-| 100-19.2.b00.600.016 | Tess goes home and the dinner 8 | Acts | drafts the text out loud, pacing, and sends three words about whether there is food |  |
-| 100-19.2.b00.800.015 | Tess goes home and the dinner 8 | Theme | a yes that must not look like anything | Secrets and their cost |
-| 100-19.2.b00.500.023 | the dress-up 1 | Relationship | revenge | Leah Turner |
-| 100-19.2.b00.600.017 | the dress-up 1 | Acts | comes out in dress after dress |  |
-| 100-19.2.b00.220.004 | the dress-up 3 | Wears | the dress Leah picked |  |
-| 100-19.2.b00.400.011 | the dress-up 3 | Speaks | "If you post that." |  |
-| 100-19.2.b00.860.006 | the dress-up 3 | Makes a joke | If you post that | Deadpan and dry wit |
-| 100-19.2.b00.600.018 | the dress-up 4 | Acts | go | Korede Owolowo |
+| 100-19.2.b00.500.010 | Ruth and Tess confrontation 1 | Relationship | the confrontation | Ruth Carter |
+| 100-19.2.b00.600.009 | Ruth and Tess confrontation 1 | Acts | last off the deck, phone back in her hand |  |
+| 100-19.2.b00.500.011 | Ruth and Tess confrontation 2 | Relationship |  | Ruth Carter |
+| 100-19.2.b00.600.010 | Ruth and Tess confrontation 2 | Acts | does not hand the phone over |  |
+| 100-19.2.b00.240.003 | Ruth and Tess confrontation 3 | Mind | cornered |  |
+| 100-19.2.b00.400.006 | Ruth and Tess confrontation 3 | Speaks | her father reached out |  |
+| 100-19.2.b00.500.012 | Ruth and Tess confrontation 3 | Relationship | he reached out | Chief John Whitford |
+| 100-19.2.b00.800.012 | Ruth and Tess confrontation 3 | Theme | she says it | Secrets and their cost |
+| 100-19.2.b00.500.013 | Ruth and Tess confrontation 4 | Relationship |  | Ruth Carter |
+| 100-19.2.b00.240.004 | Ruth and Tess confrontation 5 | Mind | embarrassed |  |
+| 100-19.2.b00.400.007 | Ruth and Tess confrontation 5 | Speaks | "Don't." |  |
+| 100-19.2.b00.500.014 | Ruth and Tess confrontation 5 | Relationship | he would love a dance | Chief John Whitford |
+| 100-19.2.b00.600.011 | Ruth and Tess confrontation 5 | Acts | plays the voicemail |  |
+| 100-19.2.b00.860.004 | Ruth and Tess confrontation 5 | Makes a joke | Don't | Awkwardness |
+| 100-19.2.b00.200.002 | Ruth and Tess confrontation 6 | Fact | has agreed to nothing |  |
+| 100-19.2.b00.500.015 | Ruth and Tess confrontation 6 | Relationship | turned back on her | Leah Turner |
+| 100-19.2.b00.240.005 | dinner at Tess's 1 | Mind | lost in her thoughts |  |
+| 100-19.2.b00.600.012 | dinner at Tess's 1 | Acts | comes in and collapses on the couch, maybe starts and abandons a post |  |
+| 100-19.2.b00.500.016 | dinner at Tess's 2 | Relationship | intimate | Leta Owolowo |
+| 100-19.2.b00.600.013 | dinner at Tess's 2 | Acts | shares an intimate moment with her, what it is is not set |  |
+| 100-19.2.b00.400.008 | dinner at Tess's 3 | Speaks | "I have something to tell you." |  |
+| 100-19.2.b00.500.017 | dinner at Tess's 3 | Relationship | she tells her | Leta Owolowo |
+| 100-19.2.b00.600.014 | dinner at Tess's 4 | Acts | talk about the ball at dinner | Korede Owolowo |
+| 100-19.2.b00.800.013 | dinner at Tess's 4 | Theme | they think it is the chief's daughter doing the movement a favour | Secrets and their cost |
+| 100-19.2.b00.240.006 | dinner at Tess's 5 | Mind | reluctant |  |
+| 100-19.2.b00.400.009 | dinner at Tess's 5 | Speaks | "No... I don't want... my dad doesn't know about..." |  |
+| 100-19.2.b00.500.018 | dinner at Tess's 5 | Relationship | a couple | Leta Owolowo |
+| 100-19.2.b00.500.019 | dinner at Tess's 5 | Relationship | hidden from him | Chief John Whitford |
+| 100-19.2.b00.600.015 | dinner at Tess's 5 | Acts | points to herself and Leta |  |
+| 100-19.2.b00.800.014 | dinner at Tess's 5 | Theme | her father doesn't know | Secrets and their cost |
+| 100-19.2.b00.860.005 | dinner at Tess's 5 | Makes a joke | my dad doesn't know about | Awkwardness |
+| 100-19.2.b00.200.003 | dinner at Tess's 6 | Fact | moonlights as a stripper |  |
+| 100-19.2.b00.500.020 | dinner at Tess's 6 | Relationship |  | Leta Owolowo |
+| 100-19.2.b00.500.021 | dinner at Tess's 7 | Relationship | he will be her date | Korede Owolowo |
+| 100-19.2.b00.400.010 | dinner at Tess's 8 | Speaks | drafts out loud |  |
+| 100-19.2.b00.500.022 | dinner at Tess's 8 | Relationship | ignored for days, now a yes | Chief John Whitford |
+| 100-19.2.b00.600.016 | dinner at Tess's 8 | Acts | drafts the text out loud, pacing, and sends three words about whether there is food |  |
+| 100-19.2.b00.800.015 | dinner at Tess's 8 | Theme | a yes that must not look like anything | Secrets and their cost |
+| 100-19.2.b00.500.023 | dress-up 1 | Relationship | revenge | Leah Turner |
+| 100-19.2.b00.600.017 | dress-up 1 | Acts | comes out in dress after dress |  |
+| 100-19.2.b00.220.004 | dress-up 3 | Wears | the dress Leah picked |  |
+| 100-19.2.b00.400.011 | dress-up 3 | Speaks | "If you post that." |  |
+| 100-19.2.b00.860.006 | dress-up 3 | Makes a joke | If you post that | Deadpan and dry wit |
+| 100-19.2.b00.600.018 | dress-up 4 | Acts | go | Korede Owolowo |
 | 100-19.2.b00.220.005 | move 15 1 | Wears | a dress |  |
 | 100-19.2.b00.500.024 | move 15 1 | Relationship | delighted to see her | Chief John Whitford |
 | 100-19.2.b00.600.019 | move 15 1 | Acts | arrive together | Korede Owolowo |
@@ -164,7 +164,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.015 | B-0215 | Ruled | Impulsiveness is not Tess's defining characteristic. Some of the impulsive, costly moves in Book 2 belong to Ruth. | Ruth Carter |
 | 100-19.2.r00.900.016 | B-0222 | Ruled | The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163. | Harding Kain, Chief John Whitford, The Secretary of Defense, The policeman's ball |
 | 100-19.2.r03.900.017 | B-0235 | Ruled | Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | Firas Bacchus, Korede Owolowo, Firas's line on fear |
-| 100-19.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Webb and his men detain Leah |
+| 100-19.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Webb arrests Leah on nothing |
 | 100-19.2.r03.900.019 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, The Go Squad, Ahdia's penthouse, The MCC, The squad's battle suits, Ahdia's room, The squad's debate after the march |
 | 100-19.2.r03.900.020 | B-0297, changed in part by B-0303 | Ruled | In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?' | Ben Bukowski, Harding Kain, Ahdia Bacchus, The black hole and what escapes it, THE POLICE, everything, The squad's debate after the march, The Book 1 recap joke |
 | 100-19.2.r03.900.021 | B-0301 | Ruled | The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum. | Ruth Carter, Isaiah Bennett, The squad's debate after the march |

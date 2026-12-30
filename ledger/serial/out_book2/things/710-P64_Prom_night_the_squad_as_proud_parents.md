@@ -6,8 +6,8 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P64.2.b00.610.001 | the dress-up 3 | Used |  |  |
-| 710-P64.2.b00.610.002 | the dress-up 4 | Used |  |  |
+| 710-P64.2.b00.610.001 | dress-up 3 | Used |  |  |
+| 710-P64.2.b00.610.002 | dress-up 4 | Used |  |  |
 
 ## Rulings (1)
 

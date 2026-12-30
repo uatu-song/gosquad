@@ -6,8 +6,8 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P63.2.b00.610.001 | Tess goes home and the dinner 7 | Used |  |  |
-| 710-P63.2.b00.610.002 | the dress-up 2 | Used |  |  |
+| 710-P63.2.b00.610.001 | dinner at Tess's 7 | Used |  |  |
+| 710-P63.2.b00.610.002 | dress-up 2 | Used |  |  |
 | 710-P63.2.b00.610.003 | move 15 1 | Used |  |  |
 | 710-P63.2.b00.610.004 | move 15 3 | Used |  |  |
 
