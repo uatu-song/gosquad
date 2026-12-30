@@ -1518,3 +1518,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Correction of who 'she' is: right before the squad unmask, it is Ruth who motivates the team to come together, maybe while they are surrounded by a vicious mob. Ruth brings everyone together. (Tess's final act, coalescing the squad back together, stands separately as B-0488.)
 
 **Filed:** ARCS:CHR-RUTH; replaces B-0489
+
+## 2026-12-30: The unmasking sequence: Ruth's flashback, her realization, her order, their trust (B-0491)
+
+**Joe, verbatim:** "Ruth has her flashback, she has her realization, tells her team that right before they are about to get swarmed by fear induced civilians. Then she tells them what to do: unmask. They trust her."
+
+**Ruled:** Sequence near the climax: Ruth has her Firas flashback and her realization (together they are unbeatable), and tells her team that right before they are about to be swarmed by fear-induced civilians. Then she tells them what to do: unmask. They trust her.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON; amends B-0490
