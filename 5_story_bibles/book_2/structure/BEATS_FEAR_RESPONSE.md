@@ -260,7 +260,7 @@ Rests on: Bourn knows finding the shooter is a long shot given the clean entry a
 Checked first: what is ruled about Jericho (hired by Bourn after Book 1 as the cataclysm expert; the brief exposition source; may appear through an overt and seemingly helpful act; the reader has no clue; suspicion is drawn at first to Tess because she teleports with the drones). Claude's, ratified with this section 2026-12-30: that his help is the thing that turns the suspicion on Tess; that the chance nobody sees is the chief's grab.
 
 1. A CADENS LAB, glass on three sides. Ryu introduces Ruth to the man Bourn hired after last year: Dr. Raz Jericho. Rumpled, kind, delighted to have a visitor. He offers her the good chair.
-2. Ruth asks her question sideways, as Ahdia's doctor: how does a person get into a sealed room and out again. He treats it as a lovely problem. He draws it on the glass.
+2. Ruth asks her question sideways (no cover story; the physician cover is gone with B-0371): how does a person get into a sealed room and out again. He treats it as a lovely problem. He draws it on the glass.
 3. His answer, courteous and complete: nobody can, except by the drones. He names how many exist. He is sorry to say that not all of them are in the building.
 4. Ruth does the arithmetic on her own face. In her ear, Tess has heard all of it. Neither speaks.
 5. He walks her to the door himself and hopes Ms. Bacchus is resting. He means it. He holds the door.
