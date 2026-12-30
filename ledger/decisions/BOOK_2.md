@@ -279,3 +279,11 @@ Ahdia answers, "I'm saying it out loud to see if it sounds less insane." A eyes 
 **Ruled:** Joe thinks the tearing could work as a brief prologue to Book 2: less than a page, poetic more than descriptive. Leaning, not final. Open: whether this replaces the after-shooting chapter (B-0287) or is a short version in addition to it.
 
 **Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX; amends B-0287
+
+## 2026-12-30: The tearing is the prologue (B-0309)
+
+**Joe, verbatim:** "I think replace. I think it could also streamline things."
+
+**Ruled:** The tearing becomes Book 2's prologue: brief, less than a page, poetic more than descriptive. It replaces the full tearing chapter after Geneva is shot; there is no separate tearing chapter later. Joe: it could also streamline things.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX; replaces B-0308; amends B-0287
