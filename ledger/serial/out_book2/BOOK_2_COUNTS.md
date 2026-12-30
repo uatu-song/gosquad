@@ -3,7 +3,7 @@
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 37: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 5, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 497 in force (314 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 499 in force (316 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -15,7 +15,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 5 | 21 | 5 |  |
-| 100-2 | Ruth Carter | 5 | 54 | 21 |  |
+| 100-2 | Ruth Carter | 5 | 56 | 21 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 30 | 114 | 4 |  |
@@ -26,12 +26,12 @@
 | 100-22 | Dr. Jericho |  | 30 | 4 |  |
 | 100-23 | Harding Kain | 1 | 34 | 2 |  |
 | 100-32 | Chief John Whitford | 1 | 8 | 3 |  |
-| 100-55 | Director Harriet Bourn | 19 | 24 | 7 |  |
+| 100-55 | Director Harriet Bourn | 19 | 25 | 7 |  |
 | 100-66 | Dr. Ryu Matsuda | 13 | 28 | 4 |  |
 | 100-76 | The Secretary of Defense | 1 | 8 |  |  |
-| 100-132 | Howitzer, CADENS operative | 1 | 3 | 1 |  |
-| 100-133 | Greyhound, CADENS operative | 1 | 3 | 1 |  |
-| 100-134 | Mercury, CADENS operative |  | 1 | 1 |  |
+| 100-132 | Howitzer, CADENS operative | 1 | 4 | 1 |  |
+| 100-133 | Greyhound, CADENS operative | 1 | 5 | 1 |  |
+| 100-134 | Mercury, CADENS operative |  | 3 | 1 |  |
 | 100-P1 | Korede Owolowo | 13 | 34 |  |  |
 | 100-P2 | Leta Owolowo | 4 | 18 |  |  |
 | 100-P3 | Isaiah Bennett | 6 | 8 |  |  |
@@ -426,7 +426,7 @@
 | 720-8 | Ahdia caused the squad's "powers" | 7 | 6 | 1 |  |
 | 720-9 | Tess is the Police Chief's daughter | 1 |  | 1 |  |
 | 720-17 | Whitford is on Kain's payroll | 1 |  | 1 |  |
-| 720-20 | The Overseer is Bourn | 4 | 5 | 1 |  |
+| 720-20 | The Overseer is Bourn | 4 | 6 | 1 |  |
 | 720-21 | The caller works with Kain |  | 1 |  |  |
 | 720-27 | Kain has copies of himself |  | 9 |  |  |
 | 720-29 | Kain blames an impersonator | 1 |  |  |  |

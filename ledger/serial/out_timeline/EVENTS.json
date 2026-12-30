@@ -10875,7 +10875,10 @@
 "who": [
 "100-2",
 "100-19",
-"190-16"
+"190-16",
+"100-132",
+"100-133",
+"100-134"
 ],
 "prop": "PROVISIONAL"
 }
@@ -11457,6 +11460,18 @@
 ],
 "190-16": [
 "CADENS staff",
+""
+],
+"100-132": [
+"Howitzer, CADENS operative",
+""
+],
+"100-133": [
+"Greyhound, CADENS operative",
+""
+],
+"100-134": [
+"Mercury, CADENS operative",
 ""
 ]
 }

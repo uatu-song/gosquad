@@ -46,7 +46,7 @@ Beats and rulings, not finished pages.
 | 100-55.2.b00.620.003 | hall afterward 7 | Knows | doesn't trust her own people |  |
 | 100-55.2.b00.800.002 | hall afterward 7 | Theme | one face at a time | Secrets and their cost |
 
-## Rulings (24)
+## Rulings (25)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -73,9 +73,10 @@ Beats and rulings, not finished pages.
 | 100-55.2.r00.900.021 | B-0369, changed in part by B-0370, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | Ruth Carter, The Go Squad, The parkour school (the Academy), Geneva Windrow, Geneva's assassination, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
 | 100-55.2.r00.900.022 | B-0370 | Ruled | The news broadcast about Windrow's death that Ruth hears from the Academy office is Bourn's doing, to get her attention. | Ruth Carter, The parkour school (the Academy), Geneva Windrow, Geneva's assassination |
 | 100-55.2.r00.900.023 | B-0372 | Ruled | Overseer (Bourn) is still the Director of CADENS. She does not have to explain herself to anyone. Ruth is there in the building, end of story; no cover or justification is given to the staff. | Ruth Carter, CADENS, The Overseer is Bourn |
-| 100-55.2.r00.900.024 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
+| 100-55.2.r00.900.024 | B-0375, changed in part by B-0376 | Ruled | The three are not met all at once. Howitzer is Overseer's second. Greyhound and Mercury are operatives Ruth runs into separately while moving through the base. | Ruth Carter, Howitzer, CADENS operative, Greyhound, CADENS operative, Mercury, CADENS operative, The Overseer is Bourn |
+| 100-55.2.r00.900.025 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (22)
+## Ratified PROVISIONALLY, expected to change, counted apart (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -99,5 +100,6 @@ Beats and rulings, not finished pages.
 | 100-55.2.v00.400.003 | PROVISIONAL move 9 12 | Speaks | what she wants, Ruth inside the building, looking |  |
 | 100-55.2.v00.500.005 | PROVISIONAL move 9 12 | Relationship | her answer is not set here | Ruth Carter |
 | 100-55.2.v00.620.002 | PROVISIONAL move 9 12 | Knows | doesn't know what Ruth would be looking for |  |
+| 100-55.2.v00.500.006 | PROVISIONAL move 10 2 | Relationship | second to the Director | Howitzer, CADENS operative |
 | 100-55.2.v00.610.002 | PROVISIONAL move 10 2 | Used | still the Director, explains Ruth to no one |  |
 | 100-55.2.v00.800.005 | PROVISIONAL move 10 2 | Theme | does not have to explain herself to anyone | Power without oversight |

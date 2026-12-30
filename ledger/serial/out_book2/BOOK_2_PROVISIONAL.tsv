@@ -514,29 +514,35 @@ code	thing	concept	source	what	with	story time	tells of
 830-1.2.v00.650.001	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	PROVISIONAL move 10 1	INTERCUT: Tess, across the city		T5.2030.010	
 630-2.2.v00.650.002	Sprint or running line	Occurs	PROVISIONAL move 10 1	on a line of her own along rooftops and rail tops	Tess Whitford	T5.2030.010	
 630-1.2.v00.650.025	All parkour and freerunning moves	Occurs	PROVISIONAL move 10 1	on a line of her own along rooftops and rail tops	Sprint or running line, Tess Whitford	T5.2030.010	
-920-P69.2.v00.650.001	Event: Ruth's first day inside CADENS, knowing why	Occurs	PROVISIONAL move 10 1	1 to 3	Ruth Carter, Tess Whitford, CADENS staff	T5.2030.010	
+920-P69.2.v00.650.001	Event: Ruth's first day inside CADENS, knowing why	Occurs	PROVISIONAL move 10 1	1 to 3	Ruth Carter, Tess Whitford, CADENS staff, Howitzer, CADENS operative, Greyhound, CADENS operative, Mercury, CADENS operative	T5.2030.010	
 840-2.2.v00.850.003	Narrator outside any one person, or moving between people	Holds point of view	PROVISIONAL move 10 1	lines 1 to 5; third person omniscient (B-0326)		T5.2030.010	
+100-132.2.v00.200.001	Howitzer, CADENS operative	Fact	PROVISIONAL move 10 2	Overseer's second		T5.2030.010	
+100-133.2.v00.200.001	Greyhound, CADENS operative	Fact	PROVISIONAL move 10 2	work a job on the base, quartermaster or surveillance for example, which is whose is not set	Mercury, CADENS operative	T5.2030.010	
+100-134.2.v00.200.001	Mercury, CADENS operative	Fact	PROVISIONAL move 10 2	work a job on the base, quartermaster or surveillance for example, which is whose is not set	Greyhound, CADENS operative	T5.2030.010	
+100-55.2.v00.500.006	Director Harriet Bourn	Relationship	PROVISIONAL move 10 2	second to the Director	Howitzer, CADENS operative	T5.2030.010	
+100-132.2.v00.500.001	Howitzer, CADENS operative	Relationship	PROVISIONAL move 10 2	second to the Director	Director Harriet Bourn	T5.2030.010	
 100-2.2.v00.500.009	Ruth Carter	Relationship	PROVISIONAL move 10 2	ally	Howitzer, CADENS operative	T5.2030.010	
-100-132.2.v00.500.001	Howitzer, CADENS operative	Relationship	PROVISIONAL move 10 2	ally	Ruth Carter	T5.2030.010	
+100-132.2.v00.500.002	Howitzer, CADENS operative	Relationship	PROVISIONAL move 10 2	ally	Ruth Carter	T5.2030.010	
 100-2.2.v00.500.010	Ruth Carter	Relationship	PROVISIONAL move 10 2	ally	Greyhound, CADENS operative	T5.2030.010	
 100-133.2.v00.500.001	Greyhound, CADENS operative	Relationship	PROVISIONAL move 10 2	ally	Ruth Carter	T5.2030.010	
 100-2.2.v00.500.011	Ruth Carter	Relationship	PROVISIONAL move 10 2	ally	Mercury, CADENS operative	T5.2030.010	
 100-134.2.v00.500.001	Mercury, CADENS operative	Relationship	PROVISIONAL move 10 2	ally	Ruth Carter	T5.2030.010	
 190-16.2.v00.600.001	CADENS staff	Acts	PROVISIONAL move 10 2	look, and nobody asks		T5.2030.010	
-100-2.2.v00.600.009	Ruth Carter	Acts	PROVISIONAL move 10 2	walks, and looks at who looks at her		T5.2030.010	
+100-132.2.v00.600.001	Howitzer, CADENS operative	Acts	PROVISIONAL move 10 2	recognizes Ruth as an ally, where she meets this one is not set		T5.2030.010	
+100-133.2.v00.600.001	Greyhound, CADENS operative	Acts	PROVISIONAL move 10 2	met at work, separately, recognizes Ruth as an ally		T5.2030.010	
+100-134.2.v00.600.001	Mercury, CADENS operative	Acts	PROVISIONAL move 10 2	met at work, separately, recognizes Ruth as an ally		T5.2030.010	
+100-2.2.v00.600.009	Ruth Carter	Acts	PROVISIONAL move 10 2	runs into them one at a time while moving through the base		T5.2030.010	
+100-2.2.v00.600.010	Ruth Carter	Acts	PROVISIONAL move 10 2	walks, and looks at who looks at her		T5.2030.010	
 440-2.2.v00.610.003	The CADENS facility as a whole	Used	PROVISIONAL move 10 2			T5.2030.010	
 440-5.2.v00.610.001	CADENS corridors	Used	PROVISIONAL move 10 2			T5.2030.010	
 100-55.2.v00.610.002	Director Harriet Bourn	Used	PROVISIONAL move 10 2	still the Director, explains Ruth to no one		T5.2030.010	
 720-20.2.v00.610.001	The Overseer is Bourn	Used	PROVISIONAL move 10 2			T5.2030.010	
 100-2.2.v00.610.004	Ruth Carter	Used	PROVISIONAL move 10 2	there, end of story		T5.2030.010	
-100-132.2.v00.610.001	Howitzer, CADENS operative	Used	PROVISIONAL move 10 2	mentioned, whether on the page or only named is not set	Greyhound, CADENS operative, Mercury, CADENS operative	T5.2030.010	
-100-133.2.v00.610.001	Greyhound, CADENS operative	Used	PROVISIONAL move 10 2	mentioned, whether on the page or only named is not set	Howitzer, CADENS operative, Mercury, CADENS operative	T5.2030.010	
-100-134.2.v00.610.001	Mercury, CADENS operative	Used	PROVISIONAL move 10 2	mentioned, whether on the page or only named is not set	Howitzer, CADENS operative, Greyhound, CADENS operative	T5.2030.010	
 190-18.2.v00.610.001	CADENS operatives by codename	Used	PROVISIONAL move 10 2	the three named in Book 1		T5.2030.010	
 190-16.2.v00.610.002	CADENS staff	Used	PROVISIONAL move 10 2	who looks at her		T5.2030.010	
 710-P18.2.v00.610.007	Ruth investigates inside CADENS	Used	PROVISIONAL move 10 2			T5.2030.010	
 100-2.2.v00.620.003	Ruth Carter	Knows	PROVISIONAL move 10 2	why she is there		T5.2030.010	
-830-13.2.v00.650.007	Callback to an earlier page	Occurs	PROVISIONAL move 10 2	all three named at Book 1 15:315		T5.2030.010	
+830-13.2.v00.650.007	Callback to an earlier page	Occurs	PROVISIONAL move 10 2	All three are named at Book 1 15:315		T5.2030.010	
 830-2.2.v00.650.003	Repetition, refrain and parallel structure	Occurs	PROVISIONAL move 10 2	she looks at who looks at her		T5.2030.010	
 910-1.2.v00.700.005	The story clock	Time	PROVISIONAL move 10 2	her first day inside		T5.2030.010	
 100-55.2.v00.800.005	Director Harriet Bourn	Theme	PROVISIONAL move 10 2	does not have to explain herself to anyone	Power without oversight	T5.2030.010	
@@ -581,7 +587,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-19.2.v00.500.001	Tess Whitford	Relationship	PROVISIONAL move 10 5	father and daughter	Chief John Whitford	T5.2030.020	
 100-32.2.v00.500.002	Chief John Whitford	Relationship	PROVISIONAL move 10 5	father and daughter	Tess Whitford	T5.2030.020	
 100-19.2.v00.600.001	Tess Whitford	Acts	PROVISIONAL move 10 5	stops dead on the edge		T5.2030.020	
-100-2.2.v00.600.010	Ruth Carter	Acts	PROVISIONAL move 10 5	keeps walking		T5.2030.020	
+100-2.2.v00.600.011	Ruth Carter	Acts	PROVISIONAL move 10 5	keeps walking		T5.2030.020	
 350-P9.2.v00.610.001	A stranger's TV seen through a window	Used	PROVISIONAL move 10 5	the same press conference, through somebody's window		T5.2030.020	
 410-P11.2.v00.610.003	The rooftops of the squad's training runs	Used	PROVISIONAL move 10 5	a parapet		T5.2030.020	
 710-P45.2.v00.610.002	Caledonia PD takes over the convention hall case	Used	PROVISIONAL move 10 5			T5.2030.020	
@@ -604,7 +610,7 @@ code	thing	concept	source	what	with	story time	tells of
 920-P59.2.v00.650.001	Event: Jericho explains that only the drones could do it	Occurs	PROVISIONAL move 11 1	1 to 5	Dr. Ryu Matsuda, Dr. Jericho, Ruth Carter, Tess Whitford	T5.2040.010	
 910-1.2.v00.700.006	The story clock	Time	PROVISIONAL move 11 1	last year		T5.2040.010	
 840-2.2.v00.850.004	Narrator outside any one person, or moving between people	Holds point of view	PROVISIONAL move 11 1	lines 1 to 7; third person omniscient (B-0326)		T5.2040.010	
-100-2.2.v00.400.008	Ruth Carter	Speaks	PROVISIONAL move 11 2	asks how a person gets into a sealed room and out		T5.2040.010	T5.2010.100 (920-P47)
+100-2.2.v00.400.008	Ruth Carter	Speaks	PROVISIONAL move 11 2	asks sideways, with no cover story, how a person gets into a sealed room and out		T5.2040.010	T5.2010.100 (920-P47)
 100-22.2.v00.400.001	Dr. Jericho	Speaks	PROVISIONAL move 11 2	treats it as a lovely problem		T5.2040.010	T5.2010.100 (920-P47)
 350-P8.2.v00.610.001	Jericho's drawing on the glass	Used	PROVISIONAL move 11 2			T5.2040.010	T5.2010.100 (920-P47)
 710-P18.2.v00.610.010	Ruth investigates inside CADENS	Used	PROVISIONAL move 11 2			T5.2040.010	T5.2010.100 (920-P47)
