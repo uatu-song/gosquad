@@ -1458,3 +1458,50 @@ S 30:425 According to the readings CADENS picked up
 = vessels|720|Kain's bodies are vessels
 S 30:409 Thought the Heart made him more than a vessel
 S 30:455 every one of them asleep and waiting to be worn
+# Added after the blind check of chapters 7 and 14b
+= fakestores|750|The dumb fake store names
+S 7:11 Wiseguy & Sonoma
+R 7:12 dumb names of fake stores
+R 7:13 Amazon Prime Suspect
+R 7:15 Blood, Bath, and Beyond
+R 7:17 Sur la Tombstone
+R 7:19 Crate and Shallow Burial
+P 7:21 Target
+= parentsgone
+R 7:33 from birth to when they disappeared
+= ahdiashot
+R 7:38 Her eyes fluttered open
+= kainseed
+R 7:43 Harding Kain, in the flesh
+= whereskain|750|"Where's Kain?"
+S 7:68 Where's Kain
+P 7:69 yelled from the catwalk above them, holding a rocket launcher
+= freezemug|750|Trying to freeze the mug
+S 14b:3 she whispered at it
+R 14b:13 threatened it for another hour
+P 14b:15 Her palm cracked down on the counter
+= freetime|710|"Free practice space"
+S 14b:39 frozen time was free practice space
+R 14b:75 she learned what the practice had been for
+P 14b:155 That the power wasn't free
+= practicepays|750|The kitchen practice pays off
+S 14b:41 By midmorning she could hold past a minute
+S 14b:71 hold a freeze for thirty minutes
+P 14b:75 she learned what the practice had been for
+= forceamp
+S 14b:45 cracked into the wall
+= showup|710|"They kept showing up"
+S 14b:71 They were special because they kept showing up
+P 14b:231 the chance to show up for her as they kept showing up for each other
+P 29:149 They had come for her, all of them
+= gloomjump
+P 14b:79 Ahdia froze the night with her still in the air above the river
+= alleycry|750|Ahdia in the alley
+S 14b:137 cried into her sleeve
+R 14b:231 She thought of the alley and the sleeve
+= powercost
+P 14b:191 you're running on a finite energy source
+= extraction|750|Why CADENS took Ahdia from the Academy
+S 12:151 space folded inward
+R 13:31 Time resumed normally after we extracted you
+P 14b:205 We extracted you from that academy because if we'd waited any longer
