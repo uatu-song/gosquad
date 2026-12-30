@@ -132,7 +132,8 @@ def ruling_text():
     global _RULINGS
     if _RULINGS is None:
         t = ""
-        for p in [os.path.join(LEDGER, "DECISIONS_LOG.md")] + glob.glob(os.path.join(ROOT, "canon", "*", "DECISIONS_LOG.md")):
+        for p in ([os.path.join(LEDGER, "DECISIONS_LOG.md")] + sorted(glob.glob(os.path.join(LEDGER, "decisions", "*.md")))
+                  + glob.glob(os.path.join(ROOT, "canon", "*", "DECISIONS_LOG.md"))):
             if os.path.exists(p):
                 t += " " + n(io.open(p, encoding="utf-8").read())
         _RULINGS = t
