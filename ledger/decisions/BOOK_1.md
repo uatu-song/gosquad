@@ -211,3 +211,27 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ryu's line at 15:131 names him, in Joe's words: 'we're still behind Dr. Raz Jericho, the guy your brother tried rescuing at the warehouse that night. He's leaps and bounds ahead of us and even we don't know how.' Applied. This is now the first place Book 1 gives Jericho's name, and Ahdia learns the man Firas followed is the leading expert.
 
 **Filed:** ARCS:CHR-JERICHO, ARCS:CHR-RYU; replaces B-0276
+
+## 2026-12-30: What 'even we don't know how' means (B-0278)
+
+**Joe, verbatim:** "Even we don't know suggests, "we can monitor the warehouse, Kain, and even you when you're using your powers to some extent, but we can't decipher the man's math""
+
+**Ruled:** Joe's gloss on Ryu's line at 15:131: CADENS can monitor the warehouse, Kain, and even Ahdia when she uses her powers to some extent, but it cannot decipher Jericho's math. The line implies this; it is not spelled out on the page.
+
+**Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-30: ch15: the math line and Ahdia's snark (B-0279)
+
+**Joe, verbatim:** "I think we should. Insert a snarky comment from Ahdia after that. "What? I thought you guys could count the hairs in my nose, you can't peek over his shoulder during the exam?" Something stupid like that"
+
+**Ruled:** Ryu's line at 15:131 now spells it out in Joe's words ('We can monitor the warehouse, Kain, and even you when you're using your powers, to some extent, but we can't decipher the man's math.'), followed by a new line from Ahdia at 15:133: 'What? I thought you guys could count the hairs in my nose. You can't peek over his shoulder during the exam?' Applied.
+
+**Filed:** ARCS:CHR-JERICHO, ARCS:CHR-AHDIA; amends B-0278
+
+## 2026-12-30: ch15: order of the Jericho exchange (B-0280)
+
+**Joe, verbatim:** "(Joe typed the three lines in this order: Ryu's Jericho line; Ahdia's "What? I thought you guys could count the hairs in my nose. You can't peek over his shoulder during the exam?"; Ryu's "We can monitor the warehouse, Kain, and even you when you're using your powers, to some extent, but we can't decipher the man's math.")"
+
+**Ruled:** Order set by Joe: Ryu's Jericho line ending 'even we don't know how.'; then Ahdia's 'count the hairs in my nose' line; then Ryu's 'We can monitor the warehouse, Kain, and even you... but we can't decipher the man's math.' Applied at 15:131 to 135.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0279
