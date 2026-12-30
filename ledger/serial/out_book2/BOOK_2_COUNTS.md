@@ -3,7 +3,7 @@
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 37: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 5, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 494 in force (311 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 497 in force (314 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -15,7 +15,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 5 | 21 | 5 |  |
-| 100-2 | Ruth Carter | 5 | 51 | 21 |  |
+| 100-2 | Ruth Carter | 5 | 54 | 21 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 30 | 114 | 4 |  |
@@ -26,9 +26,12 @@
 | 100-22 | Dr. Jericho |  | 30 | 4 |  |
 | 100-23 | Harding Kain | 1 | 34 | 2 |  |
 | 100-32 | Chief John Whitford | 1 | 8 | 3 |  |
-| 100-55 | Director Harriet Bourn | 19 | 23 | 7 |  |
+| 100-55 | Director Harriet Bourn | 19 | 24 | 7 |  |
 | 100-66 | Dr. Ryu Matsuda | 13 | 28 | 4 |  |
 | 100-76 | The Secretary of Defense | 1 | 8 |  |  |
+| 100-132 | Howitzer, CADENS operative | 1 | 3 | 1 |  |
+| 100-133 | Greyhound, CADENS operative | 1 | 3 | 1 |  |
+| 100-134 | Mercury, CADENS operative |  | 1 | 1 |  |
 | 100-P1 | Korede Owolowo | 13 | 34 |  |  |
 | 100-P2 | Leta Owolowo | 4 | 18 |  |  |
 | 100-P3 | Isaiah Bennett | 6 | 8 |  |  |
@@ -63,7 +66,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 190-16 | CADENS staff |  |  | 3 |  |
-| 190-18 | CADENS operatives by codename | 1 | 1 |  |  |
+| 190-18 | CADENS operatives by codename | 1 |  | 1 |  |
 | 190-P1 | The marchers | 4 | 9 |  |  |
 | 190-P2 | The riot police at the march | 8 | 3 |  |  |
 | 190-P3 | The marchers' families at the station | 1 |  |  |  |
@@ -290,7 +293,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | 2 | 1 | 1 |  |
-| 520-5 | CADENS | 4 | 29 | 4 |  |
+| 520-5 | CADENS | 4 | 32 | 4 |  |
 | 520-7 | CIA |  | 1 |  |  |
 
 ## 530 Organizations: business, politics, crime
@@ -423,7 +426,7 @@
 | 720-8 | Ahdia caused the squad's "powers" | 7 | 6 | 1 |  |
 | 720-9 | Tess is the Police Chief's daughter | 1 |  | 1 |  |
 | 720-17 | Whitford is on Kain's payroll | 1 |  | 1 |  |
-| 720-20 | The Overseer is Bourn | 4 | 4 |  |  |
+| 720-20 | The Overseer is Bourn | 4 | 5 | 1 |  |
 | 720-21 | The caller works with Kain |  | 1 |  |  |
 | 720-27 | Kain has copies of himself |  | 9 |  |  |
 | 720-29 | Kain blames an impersonator | 1 |  |  |  |
@@ -466,7 +469,7 @@
 | 810-1 | Ordinary people choosing to act | 9 |  | 2 |  |
 | 810-2 | Institutions fail the people they serve | 6 |  | 1 |  |
 | 810-3 | Hope and what sustains it | 7 |  |  |  |
-| 810-4 | Secrets and their cost | 9 |  | 5 |  |
+| 810-4 | Secrets and their cost | 9 |  | 4 |  |
 | 810-6 | Avoidance vs action | 10 |  |  |  |
 | 810-7 | You don't have to fix things for others | 3 |  |  |  |
 | 810-8 | Depression and isolation | 3 |  |  |  |
@@ -479,7 +482,7 @@
 | 810-16 | What if |  | 1 |  |  |
 | 810-17 | Both/and | 1 |  |  |  |
 | 810-18 | Choosing what to do with power |  |  | 1 |  |
-| 810-19 | Power without oversight | 2 |  | 1 |  |
+| 810-19 | Power without oversight | 2 |  | 2 |  |
 | 810-P1 | Fear response: fight, flight or freeze as fuel | 11 | 4 | 3 |  |
 | 810-P2 | What makes for good leadership |  | 6 | 2 |  |
 
@@ -504,14 +507,14 @@
 |---|---|---|---|---|---|
 | 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 5 |  | 2 |  |
 | 830-2 | Repetition, refrain and parallel structure | 14 |  | 3 |  |
-| 830-4 | Irony (words or situation) | 20 |  | 11 |  |
+| 830-4 | Irony (words or situation) | 20 |  | 10 |  |
 | 830-5 | Simile | 9 |  | 2 |  |
 | 830-6 | Metaphor | 2 |  |  |  |
 | 830-8 | Personification | 2 |  | 2 |  |
 | 830-9 | Sound words | 1 |  |  |  |
 | 830-11 | Contrast (not this, that) | 8 |  | 2 |  |
 | 830-12 | Paradox | 1 |  | 1 |  |
-| 830-13 | Callback to an earlier page | 11 |  | 6 |  |
+| 830-13 | Callback to an earlier page | 11 |  | 7 |  |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 12 |  | 6 |  |
 | 830-15 | Foreshadowing | 12 |  | 7 |  |
 | 830-16 | Understatement | 1 |  |  |  |

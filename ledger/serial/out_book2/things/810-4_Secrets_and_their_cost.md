@@ -16,12 +16,11 @@ Beats and rulings, not finished pages.
 | 810-4.2.b00.800.008 | station 5 | Theme | does not tell her all of it | Victor Hernandez |
 | 810-4.2.b00.800.009 | hall afterward 7 | Theme | one face at a time | Director Harriet Bourn |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (5)
+## Ratified PROVISIONALLY, expected to change, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-4.2.v00.800.001 | PROVISIONAL move 8 8 | Theme | says he saw nothing | Ben Bukowski |
 | 810-4.2.v00.800.002 | PROVISIONAL move 9 7 | Theme | does not reveal herself to them | Director Harriet Bourn |
 | 810-4.2.v00.800.003 | PROVISIONAL move 9 9 | Theme | cannot ask her own floor | Director Harriet Bourn |
-| 810-4.2.v00.800.004 | PROVISIONAL move 10 2 | Theme | does not know her | Director Harriet Bourn |
-| 810-4.2.v00.800.005 | PROVISIONAL move 11 4 | Theme | neither speaks | Tess Whitford |
+| 810-4.2.v00.800.004 | PROVISIONAL move 11 4 | Theme | neither speaks | Tess Whitford |

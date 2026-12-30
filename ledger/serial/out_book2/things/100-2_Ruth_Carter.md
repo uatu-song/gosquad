@@ -21,7 +21,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.b03.600.003 | debate 7 | Acts | won't sit until she has looked everyone over |  |
 | 100-2.2.b04.610.002 | treatment 6 | Used | asked and got "fine." |  |
 
-## Rulings (51)
+## Rulings (54)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -67,17 +67,20 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.040 | B-0369, changed in part by B-0370, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | The Go Squad, The parkour school (the Academy), Director Harriet Bourn, Geneva Windrow, Geneva's assassination, The people of Caledonia crying over Geneva's death, The news broadcast playing in Firas's office |
 | 100-2.2.r00.900.041 | B-0370 | Ruled | The news broadcast about Windrow's death that Ruth hears from the Academy office is Bourn's doing, to get her attention. | Director Harriet Bourn, The parkour school (the Academy), Geneva Windrow, Geneva's assassination |
 | 100-2.2.r00.900.042 | B-0371 | Ruled | Ruth's authorization inside CADENS needs little explaining: she is wearing the CADENS battle suit again. That signifies enough, and the circuitry embedded in the suit gives her authorization. This replaces Claude's cover of her coming in as Ahdia's physician. | Ahdia Bacchus, CADENS, The squad's battle suits, The authorization circuitry in the CADENS battle suit |
-| 100-2.2.r00.900.043 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.044 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.045 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.046 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.047 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.048 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.049 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.050 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.051 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r00.900.043 | B-0372 | Ruled | Overseer (Bourn) is still the Director of CADENS. She does not have to explain herself to anyone. Ruth is there in the building, end of story; no cover or justification is given to the staff. | Director Harriet Bourn, CADENS, The Overseer is Bourn |
+| 100-2.2.r00.900.044 | B-0373, changed in part by B-0374 | Ruled | Ruth's time inside CADENS carries some mentions of Howitzer and Greyhound, who should recognize Ruth as an ally. Whether they appear or are only named is not set. | CADENS, Howitzer, CADENS operative, Greyhound, CADENS operative |
+| 100-2.2.r00.900.045 | B-0374 | Ruled | Alongside Howitzer and Greyhound there is a third CADENS extra, called Mercury (named with them at Book 1 15:315). Mercury is included with the two in the mentions at move 10 (including him there is Claude's reading of Joe's reminder). | CADENS, Howitzer, CADENS operative, Greyhound, CADENS operative, Mercury, CADENS operative |
+| 100-2.2.r00.900.046 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.047 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.048 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.049 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.050 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.051 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.052 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.053 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.054 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (59)
+## Ratified PROVISIONALLY, expected to change, counted apart (62)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -129,14 +132,17 @@ Beats and rulings, not finished pages.
 | 100-2.2.v00.500.008 | PROVISIONAL move 9 12 | Relationship | her answer is not set here | Director Harriet Bourn |
 | 100-2.2.v00.220.005 | PROVISIONAL move 10 1 | Wears | the CADENS battle suit again, the one she shucked off on the roof |  |
 | 100-2.2.v00.600.008 | PROVISIONAL move 10 1 | Acts | walks in, doors open for the suit |  |
-| 100-2.2.v00.500.009 | PROVISIONAL move 10 2 | Relationship | hidden | Director Harriet Bourn |
+| 100-2.2.v00.500.009 | PROVISIONAL move 10 2 | Relationship | ally | Howitzer, CADENS operative |
+| 100-2.2.v00.500.010 | PROVISIONAL move 10 2 | Relationship | ally | Greyhound, CADENS operative |
+| 100-2.2.v00.500.011 | PROVISIONAL move 10 2 | Relationship | ally | Mercury, CADENS operative |
 | 100-2.2.v00.600.009 | PROVISIONAL move 10 2 | Acts | walks, and looks at who looks at her |  |
+| 100-2.2.v00.610.004 | PROVISIONAL move 10 2 | Used | there, end of story |  |
 | 100-2.2.v00.620.003 | PROVISIONAL move 10 2 | Knows | why she is there |  |
 | 100-2.2.v00.300.002 | PROVISIONAL move 10 3 | Uses ability | reads the building as a doctor | Medicine |
 | 100-2.2.v00.620.004 | PROVISIONAL move 10 3 | Knows | who isn't sleeping, whose hands shake, who has stopped eating |  |
 | 100-2.2.v00.600.010 | PROVISIONAL move 10 5 | Acts | keeps walking |  |
-| 100-2.2.v00.500.010 | PROVISIONAL move 11 1 | Relationship |  | Dr. Jericho |
+| 100-2.2.v00.500.012 | PROVISIONAL move 11 1 | Relationship |  | Dr. Jericho |
 | 100-2.2.v00.400.008 | PROVISIONAL move 11 2 | Speaks | asks how a person gets into a sealed room and out |  |
-| 100-2.2.v00.500.011 | PROVISIONAL move 11 4 | Relationship | neither speaks | Tess Whitford |
+| 100-2.2.v00.500.013 | PROVISIONAL move 11 4 | Relationship | neither speaks | Tess Whitford |
 | 100-2.2.v00.620.005 | PROVISIONAL move 11 4 | Knows | does the arithmetic |  |
 | 100-2.2.v00.400.009 | PROVISIONAL move 11 6 | Speaks | tells them what the expert said, between landings |  |

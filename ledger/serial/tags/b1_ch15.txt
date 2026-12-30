@@ -148,7 +148,7 @@
 309 ryu,crest use
 311 ahdia act asks
 313 crest look silver shield with a crack, CADENS above, AUERBACH below
-315 auerbach fact Bourn picked it; operatives use codenames; bourn act chose the name; choice theme
+315 auerbach fact Bourn picked it; operatives use codenames; howitzer,greyhound,mercury use codename given; bourn act chose the name; choice theme
 317 ahdia,auerbach know doesn't know what it means; ahdia feel likes a name with no history
 319 ryu act offers others
 321 ahdia,auerbach act accepts it; crest use

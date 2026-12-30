@@ -324,7 +324,10 @@ raidlead|100|Lead officer at the raid||
 commenter1|100|The stranger in Tess's comments||
 raidcops|190|The five officers at the community center raid||
 raidkids|190|Kids and organizers at the community center||
-operatives|190|CADENS operatives by codename||Howitzer/Greyhound/Mercury
+operatives|190|CADENS operatives by codename||
+howitzer|100|Howitzer, CADENS operative||Howitzer
+greyhound|100|Greyhound, CADENS operative||Greyhound
+mercury|100|Mercury, CADENS operative||Mercury
 titlepeople|190|People with titles who study the videos||
 followers|190|Go Squad's online followers||
 arryu|210|AR-Ryu|CHR-AR-RYU|AR-Ryu

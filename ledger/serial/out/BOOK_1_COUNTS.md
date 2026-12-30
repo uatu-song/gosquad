@@ -1,6 +1,6 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 24164. Things: 1485.
+Chapters coded: 31 of 31 (all). Rows: 24169. Things: 1488.
 
 ## By chapter
 
@@ -21,7 +21,7 @@ Chapters coded: 31 of 31 (all). Rows: 24164. Things: 1485.
 | 13 | 123 | 123 | 0 | 634 | 313 |
 | 14a | 62 | 62 | 0 | 321 | 259 |
 | 14b | 115 | 115 | 0 | 718 | 294 |
-| 15 | 168 | 168 | 0 | 807 | 332 |
+| 15 | 168 | 168 | 0 | 812 | 332 |
 | 16 | 74 | 74 | 0 | 502 | 254 |
 | 17 | 153 | 153 | 0 | 748 | 174 |
 | 18 | 84 | 84 | 0 | 462 | 156 |
@@ -212,6 +212,9 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-129 | The man in the gray uniform at the elevator | 30:379 | 1 |  |  | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |  |
 | 100-130 | The aide who says "Clear" | 30:381 |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |  |
 | 100-131 | Forty-seven, the Kain copy that took the Heart | 30:389 |  |  | 1 |  |  | 1 | 1 |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-132 | Howitzer, CADENS operative | 15:315 |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-133 | Greyhound, CADENS operative | 15:315 |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
+| 100-134 | Mercury, CADENS operative | 15:315 |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 
 ## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
 
@@ -252,7 +255,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 190-15 | Searchers and rangers in Montana | 14a:17 |  |  |  |  |  |  |  | 1 |  |
 | 190-16 | CADENS staff | 14a:41 |  |  |  |  |  |  | 1 |  |  |
 | 190-17 | Bystanders on Ahdia's run home | 14a:69 |  |  |  |  |  |  | 1 |  |  |
-| 190-18 | CADENS operatives by codename | 15:315 |  | 1 |  |  |  |  |  | 1 |  |
+| 190-18 | CADENS operatives by codename | 15:315 |  |  |  |  |  |  |  | 1 |  |
 | 190-19 | The five officers at the community center raid | 16:41 | 1 |  |  |  | 2 |  | 1 |  |  |
 | 190-20 | Kids and organizers at the community center | 16:53 | 2 |  |  |  |  |  | 1 | 2 |  |
 | 190-21 | Go Squad's online followers | 16:155 |  |  |  |  |  |  | 1 |  |  |
