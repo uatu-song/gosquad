@@ -1782,3 +1782,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Kept as it was (B-0219): at the climax, after the unmasking and Eidolon's pivot, Leta steps in front of the people turning on Ruth (33) and they back off (34). SETUP (now also): Leta petrified by the infection at move 21 (B-0525). PAYOFF: the woman who could not move steps in front of a mob. What brings her out of it, and how she stops them, are not decided.
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-RUTH; amends B-0219
+
+## 2026-12-30: Move 21 ratified (B-0527)
+
+**Joe, verbatim:** "Go"
+
+**Ruled:** Move 21 (the march sets off and the people beside them turn; eleven shots, with Leta petrified and Korede crying) is ratified as laid out, on Joe's 'Go', read by Claude as ratify and move on. Claude's holding picks inside stay marked.
+
+**Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-21
