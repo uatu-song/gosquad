@@ -139,3 +139,273 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** Ballot mechanics are not needed on the page: Kain announces, and that is all that matters. He runs opposed, but it does not matter who the other candidate is; they don't stand a chance.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0289
+
+## 2026-12-30: After the ch3 flashback: the squad's debate (B-0292)
+
+**Joe, verbatim:** "okay, so what this tells me is that chapter 3 with the flashback should lead back into present day right after the go squad beat up the cops and saved the protesters, a heated debate between everyone; some on the squad feel great about beating up caledonia cops, but think for once, they're just doing their jobs; stopping people from destroying the neighborhood (probably Ben). Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there because he's one of the few protesters who didn't avoid getting detained so he needs to get bailed out of holding."
+
+**Ruled:** Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-BEN, ARCS:CHR-TESS, ARCS:CHR-RUTH, ARCS:CHR-LEAH, ARCS:CHR-VICTOR, REL:CHR-TESS+CHR-RUTH
+
+## 2026-12-30: The debate scene: Ahdia's powers as exposition; Ahdia present (B-0293)
+
+**Joe, verbatim:** "The dialogue should talk about Ahdia's powers, it should be exposition but under the duress of political disagreement infighting. Ahdia is involved in the conversation, trying to keep things light while hiding deep pain under the surface (her brother having died in book 1)"
+
+**Ruled:** In the squad's debate after the ch3 flashback, the dialogue talks about Ahdia's powers: exposition, but under the duress of political disagreement and infighting. Ahdia is involved in the conversation, trying to keep things light while hiding deep pain under the surface (her brother having died in Book 1).
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA, POWERS:CHR-AHDIA; amends B-0292
+
+## 2026-12-30: The debate scene: staging (B-0294)
+
+**Joe, verbatim:** "Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. They get out of the MCC, onto the roof, keep walking, undoing their battle suits, all an excuse to describe them through actions, and enter the penthouse, still talking, some going to the kitchen right away for a snack, others finding a cozy spot to be on their phones, etc., all while engaging with each other in dialogue. Ahdia slips into her room."
+
+**Ruled:** Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA, ARCS:CHR-TESS; amends B-0292
+
+## 2026-12-30: The debate scene: how it is written and outlined (B-0295)
+
+**Joe, verbatim:** "okay, written with care to drop characteristics of each member through their behaviors, not just their words. Write the beats, the dialogue can be written during prose writing, just keep it outlined like a Larry David Curb script"
+
+**Ruled:** The debate scene is written with care to drop characteristics of each member through their behaviors, not just their words. Beats are outlined like a Larry David Curb script (what happens and who takes which side, no dialogue lines); the dialogue itself is written during prose writing. Beats proposed in BEATS_FEAR_RESPONSE.md, not yet ratified.
+
+**Filed:** CHAPTERS:CH-2-03; amends B-0292
+
+## 2026-12-30: Chapter 2 ending (B-0296)
+
+**Joe, verbatim:** "Korede can be showing Leta the views counter at the end of chapter 2. So part of the team dynamic should be Ben complaining that the line between vigilante team and street gang starts to blur when they're beating up cops that are actually finally doing their jobs. The enemy should be made to be the police against its citizens, Tess's father being the police chief should get a mention, and how he's in bed with Kain, who should be dead but is on TV (check his appearance on TV after the final battle in book 1 for presidency candidacy mentions). "Remember how he got almost as tall as this building before we dropped a mini black hole on him?" Something that reads as obvious recapping of book 1 but in a way that's funny and something that one of them, maybe Ahdia, would say"
+
+**Ruled:** At the end of chapter 2 Korede can be showing Leta the views counter (a million views).
+
+**Filed:** CHAPTERS:CH-2-02, ARCS:CHR-KOREDE, ARCS:CHR-LETA
+
+## 2026-12-30: The debate scene: Ben's complaint, the enemy, the chief, Kain, the recap joke (B-0297)
+
+**Joe, verbatim:** "Korede can be showing Leta the views counter at the end of chapter 2. So part of the team dynamic should be Ben complaining that the line between vigilante team and street gang starts to blur when they're beating up cops that are actually finally doing their jobs. The enemy should be made to be the police against its citizens, Tess's father being the police chief should get a mention, and how he's in bed with Kain, who should be dead but is on TV (check his appearance on TV after the final battle in book 1 for presidency candidacy mentions). "Remember how he got almost as tall as this building before we dropped a mini black hole on him?" Something that reads as obvious recapping of book 1 but in a way that's funny and something that one of them, maybe Ahdia, would say"
+
+**Ruled:** In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?'
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-BEN, ARCS:CHR-TESS, ARCS:CHR-KAIN, ARCS:CHR-AHDIA; amends B-0292
+
+## 2026-12-30: The debate scene: Isaiah and Webb answer Ben; the chapter's trick (B-0298)
+
+**Joe, verbatim:** "Ben's points should be met with mentioning Isaiah Bennet(?) and having been murdered by that cop, Webb. Avoid it being stated like exposition. That's the trick here in this chapter. Getting a lot of details across through conversation but I think it helps that they go from location to location while they talk."
+
+**Ruled:** Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-BEN; amends B-0297
+
+## 2026-12-30: Chapter 1: the march's chant (B-0299)
+
+**Joe, verbatim:** "Also, during chapter 1, they should be "say his name" call and response "Isaiah Bennett!""
+
+**Ruled:** During chapter 1 the marchers do a call and response: 'Say his name!' / 'Isaiah Bennett!'
+
+**Filed:** CHAPTERS:CH-2-01
+
+## 2026-12-30: The debate scene: a line about Isaiah (B-0300)
+
+**Joe, verbatim:** ""He wasn't some junkie or ex-con. The man was an engineer.""
+
+**Ruled:** A dialogue line for the debate, about Isaiah Bennett, Joe's wording: "He wasn't some junkie or ex-con. The man was an engineer." Speaker not set.
+
+**Filed:** CHAPTERS:CH-2-03; amends B-0298
+
+## 2026-12-30: The debate scene: who says the Isaiah line; how tight (B-0301)
+
+**Joe, verbatim:** "Probably Ruth, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum."
+
+**Ruled:** The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-RUTH, ARCS:CHR-TESS; amends B-0300
+
+## 2026-12-30: Ben's stance in the debate; his politics (B-0302)
+
+**Joe, verbatim:** "Ben's stance is about not destroying the neighborhood. "Protesting is okay, it's an American right" that old yarn. Ben's ex-military so he's got the most conservative views on the team."
+
+**Ruled:** Ben's stance is about not destroying the neighborhood: 'Protesting is okay, it's an American right', that old yarn. Ben is ex-military, so he has the most conservative views on the team.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-BEN; amends B-0297
+
+## 2026-12-30: The debate scene: the recap joke (B-0303)
+
+**Joe, verbatim:** ""They called it "plainly planted," softened by the joke." I think we just need to punch up the joke. Lean heavily into the meta."
+
+**Ruled:** The Book 1 recap joke in the debate (Kain, the black hole) needs punching up; lean heavily into the meta. Options offered by Claude, none chosen yet.
+
+**Filed:** CHAPTERS:CH-2-03; amends B-0297
+
+## 2026-12-30: Ben's point is not about this march; days of protest watch (B-0304)
+
+**Joe, verbatim:** "That particular protest didn't get a chance to riot--they were kettled in almost immediately. Ben's point isn't about that particular protest. It should just suggest they've been doing this protest watch for days and he's tired of it."
+
+**Ruled:** The chapter 1 protest did not get a chance to riot: it was kettled in almost immediately. Ben's point is not about that particular protest. It should suggest the squad has been doing this protest watch for days and he is tired of it.
+
+**Filed:** CHAPTERS:CH-2-03, CHAPTERS:CH-2-01, ARCS:CHR-BEN; amends B-0302
+
+## 2026-12-30: The debate scene: the recap joke, picked (B-0305)
+
+**Joe, verbatim:** "I like the sanity check"
+
+**Ruled:** The recap joke is the sanity check, Ahdia's: "I'm saying it out loud to see if it sounds less insane. He got as tall as this building, we folded him into a hole in the universe like a lawn chair, and he's on channel six. Nope. Still insane." Wording by Claude, picked by Joe; his to adjust in prose.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA; amends B-0303
+
+## 2026-12-30: The debate scene: the recap exchange, Joe's assembly (B-0306)
+
+**Joe, verbatim:** ""Previously, on Go Squad: rich guy puts a magic rock in his chest, gets forty feet tall, we feed him to a black hole. Roll credits. And now he's doing morning shows."
+Tess asks, "Who are you explaining this to? We were all there." Ahdia answers, "Somebody might've missed it."
+"I'm saying it out loud to see if it sounds less insane." A eyes roll up and then she shrugs. "Nope. Still insane.""
+
+**Ruled:** The Book 1 recap in the debate is a three-part exchange, in Joe's sequence: Ahdia's 'Previously, on Go Squad' line (magic rock, forty feet, black hole, morning shows); Tess: 'Who are you explaining this to? We were all there.' Ahdia: 'Somebody might've missed it.'; then Ahdia: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' Full text in the said field and the beats file.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA, ARCS:CHR-TESS; replaces B-0305
+
+## 2026-12-30: The debate scene: the recap exchange, Joe's edited assembly (B-0307)
+
+**Joe, verbatim:** ""Previously, on Go Squad: rich guy puts a magic rock in his chest, gets forty feet tall, we feed him to a black hole. Roll credits. And now he's doing morning shows."
+Tess asks, "Who are you explaining this to? We were all there."
+Ahdia answers, "I'm saying it out loud to see if it sounds less insane." A eyes roll up and then she shrugs. "Nope. Still insane.""
+
+**Ruled:** The Book 1 recap in the debate, Joe's sequence after his edit: Ahdia's 'Previously, on Go Squad' line; Tess: 'Who are you explaining this to? We were all there.'; Ahdia answers: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' The line 'Somebody might've missed it.' is dropped.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA, ARCS:CHR-TESS; replaces B-0306
+
+## 2026-12-30: The tearing as a prologue (leaning) (B-0308)
+
+**Joe, verbatim:** "I think if it's a brief prologue, less than a page, it could work. Poetic more than descriptive."
+
+**Ruled:** Joe thinks the tearing could work as a brief prologue to Book 2: less than a page, poetic more than descriptive. Leaning, not final. Open: whether this replaces the after-shooting chapter (B-0287) or is a short version in addition to it.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX; amends B-0287
+
+## 2026-12-30: The tearing is the prologue (B-0309)
+
+**Joe, verbatim:** "I think replace. I think it could also streamline things."
+
+**Ruled:** The tearing becomes Book 2's prologue: brief, less than a page, poetic more than descriptive. It replaces the full tearing chapter after Geneva is shot; there is no separate tearing chapter later. Joe: it could also streamline things.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX; replaces B-0308; amends B-0287
+
+## 2026-12-30: When Eidolon is torn and when it is deployed (B-0310)
+
+**Joe, verbatim:** "the tearing happens but we can assume that it takes Eidolon time to become a weapon, so they get deployed after Geneva's shot."
+
+**Ruled:** The tearing happens before the book's events (it is the prologue). It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. This replaces the working reading that the tearing itself happens after Geneva's death; the rest of that ruling (Geneva was Bellatrix's avatar; she then backs Kain) stands.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX; amends B-0244
+
+## 2026-12-30: The tearing: prologue and the ten shots after the shooting (B-0311)
+
+**Joe, verbatim:** "I think we can use the 10 shot eidolon thing right after she gets shot, right? / sure. I'm sure we can massage it into place properly when we get there. So, how many moves have we covered"
+
+**Ruled:** Both stand: the brief poetic prologue (under a page), and the ten-shot tearing chapter used right after Geneva is shot, as the full telling (shots 1-8 what already happened, 9-10 the deployment). To be massaged into place when the book gets there. This reverses 'replace' from B-0309.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX; replaces B-0309
+
+## 2026-12-30: Move 2 includes the debate (B-0312)
+
+**Joe, verbatim:** "what do you mean no shots for move 2? We went through 3 locations?"
+
+**Ruled:** Move 2 is the debate (MCC, roof, penthouse) together with the CR-7 treatment with Ryu that follows it. The debate's beats are move 2's shots; it is not a piece outside the move map.
+
+**Filed:** CHAPTERS:CH-2-03, CHAPTERS:CH-2-04, ARCS:CHR-AHDIA
+
+## 2026-12-30: Detained protesters; Ben does not go to the precinct (B-0313)
+
+**Joe, verbatim:** "he doesn't need to do that. Protesters aren't detained long before they're released with a summons."
+
+**Ruled:** Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-BEN, CHAPTERS:CH-2-03; amends B-0292
+
+## 2026-12-30: Leah bails Victor out (B-0314)
+
+**Joe, verbatim:** "no, it's fine. He gets bailed out but not by Ben. Leah goes down to the station and bails him out. It gives them a chance to illustrate their romance for the first time in the open."
+
+**Ruled:** Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open.
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-VICTOR, REL:CHR-VICTOR+CHR-LEAH; amends B-0313
+
+## 2026-12-30: Move 3: why the squad is at the convention (B-0315)
+
+**Joe, verbatim:** "Well, maybe this can be where we inject a reason for go squad to be at the convention. Let's say Ben moonlights as security. So he's not there as Go Squad, he's there as a bodyguard. Bourn got him the gig, which we can then transition to Geneva and Bourn's interaction"
+
+**Ruled:** Holding idea (Joe: 'maybe', 'Let's say'): move 3 is where the reason for the Go Squad to be at the convention goes in. Ben moonlights as security; he is not there as Go Squad, he is there as a bodyguard. Bourn got him the gig, which then transitions to Geneva and Bourn's interaction.
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-GENEVA, REL:CHR-BEN+CHR-BOURN
+
+## 2026-12-30: How Ahdia gets to the convention (B-0316)
+
+**Joe, verbatim:** "Yeah, but now, how do we get Ahdia there. Stupidly, maybe, after administering the treatment, "Um Ahdia, can you give me a lift back to HQ?" "No." "Why not? That Faeris drone is CADENS property technically." "So are you, Ryu." "Okay, so what, too far? What about the convention center. Overseer can take me home."
+
+So she teleports Ryu there and ends up staying to listen to Geneva's speech."
+
+**Ruled:** Holding idea ('Stupidly, maybe'): after administering the treatment, Ryu asks Ahdia for a lift back to HQ; she says no; he argues the FAERIS drone is technically CADENS property ('So are you, Ryu'); he asks for the convention center instead, since Overseer can take him home. She teleports Ryu there and ends up staying to listen to Geneva's speech. Dialogue in Joe's wording, in the said field.
+
+**Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA, ARCS:CHR-RYU, REL:CHR-AHDIA+CHR-RYU
+
+## 2026-12-30: CR-7 takes hours; timing of the lift (B-0317)
+
+**Joe, verbatim:** "It takes a few hours for the CR-7 to do its job. So afterward, Ryu wants a ride and it aligns with the convention time."
+
+**Ruled:** It takes a few hours for the CR-7 to do its job. So afterward Ryu wants a ride, and that aligns with the convention time.
+
+**Filed:** MECHANICS:MEC-CR7, CHAPTERS:CH-2-04; amends B-0316
+
+## 2026-12-30: Ruth checks on Ahdia; Ahdia lies (B-0318)
+
+**Joe, verbatim:** "Ruth should check on Ahdia, she cares about her. Ahdia puts on a brave face and says she's fine, lies to Ruth. / Hence the joking"
+
+**Ruled:** Ruth should check on Ahdia; she cares about her. Ahdia puts on a brave face, says she's fine, and lies to Ruth. Hence the joking. (Replaces Claude's proposed beat in which nobody checks Ahdia.)
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-RUTH, ARCS:CHR-AHDIA, REL:CHR-AHDIA+CHR-RUTH
+
+## 2026-12-30: Why Ahdia won't go to CADENS HQ (B-0319)
+
+**Joe, verbatim:** ""no reason for her to refuse HQ" She stole CADENS gear at the end of book 1 to use. She thinks they'll nab her or something, even though Bourn knows about it and let it happen."
+
+**Ruled:** Ahdia stole CADENS gear at the end of Book 1 to use. She thinks they'll nab her or something if she goes to HQ, even though Bourn knows about it and let it happen. This is why she refuses Ryu a lift to HQ.
+
+**Filed:** ARCS:CHR-AHDIA, CHAPTERS:CH-2-04, REL:CHR-AHDIA+CHR-BOURN; amends B-0316
+
+## 2026-12-30: Geneva before the speech (B-0320)
+
+**Joe, verbatim:** ""Geneva is only a sound through a wall, so the pull forward is moderate." She's a public figure, for one. Two, by then we should have had a Geneva-Bourn interaction that moves the needle before she takes the stage to give a speech."
+
+**Ruled:** Geneva is a public figure. By the time she takes the stage to give her speech, the book has already had a Geneva-Bourn interaction that moves the needle (makes the reader care). That interaction comes before the speech.
+
+**Filed:** ARCS:CHR-GENEVA, REL:CHR-GENEVA+CHR-BOURN
+
+## 2026-12-30: Ryu's lift: flirting, and made official (B-0321)
+
+**Joe, verbatim:** "To help the contrivance of Ryu asking for a ride, a) they're flirting. b) maybe we can have him call Howitzer or Greyhound (npc's) and they give a reason for why they can't extract him anytime soon but he can head to the convention for extraction with Overseer. Make it more official than just "can I get a ride?""
+
+**Ruled:** To ease the contrivance of Ryu asking for a ride: (a) the exchange is the two of them flirting; (b) maybe he first calls Howitzer or Greyhound (NPCs), who give a reason they can't extract him anytime soon but say he can head to the convention for extraction with Overseer. It is more official than just 'can I get a ride?'
+
+**Filed:** CHAPTERS:CH-2-04, ARCS:CHR-RYU, REL:CHR-AHDIA+CHR-RYU; amends B-0316
+
+## 2026-12-30: The convention is not the same night as the march (B-0322)
+
+**Joe, verbatim:** "I don't think the convention has to be in the same night."
+
+**Ruled:** The convention does not have to be on the same night as the chapter 1 march. (Claude's assumption, to confirm: the treatment with Ryu moves to the convention day too, since the lift ties them together.)
+
+**Filed:** ARCS:CHR-GENEVA, CHAPTERS:CH-2-04
+
+## 2026-12-30: CR-7 for Ahdia is not smuggled (B-0323)
+
+**Joe, verbatim:** "Okay, so Ryu smuggling meds out is maybe overdoing it. Overseer would want Ahdia taken care of, because she tried recruiting her and is trying to attract her with honey. It's like a badly kept secret and it could be something that sets up SecDef calling her out for it, saying a single injection costs taxpayers hundreds of thousands of dollars"
+
+**Ruled:** Ryu smuggling the treatment out of CADENS is dropped (maybe overdoing it). Overseer would want Ahdia taken care of, because she tried recruiting her and is trying to attract her with honey. It is like a badly kept secret, and it could set up the SecDef calling Bourn out for it, saying a single injection costs taxpayers hundreds of thousands of dollars.
+
+**Filed:** CHAPTERS:CH-2-04, ARCS:CHR-RYU, ARCS:CHR-AHDIA, REL:CHR-AHDIA+CHR-BOURN, MECHANICS:MEC-CR7; replaces B-0237
+
+## 2026-12-30: The 'u up?' text (B-0324)
+
+**Joe, verbatim:** "I think having Ahdia, after she slips into her room, texting someone "u up?" and then cut to Ryu showing up with the CR-7 would be a nice touch"
+
+**Ruled:** After Ahdia slips into her room she texts someone 'u up?', and then the book cuts to Ryu showing up with the CR-7. A nice touch (Joe).
+
+**Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA, REL:CHR-AHDIA+CHR-RYU

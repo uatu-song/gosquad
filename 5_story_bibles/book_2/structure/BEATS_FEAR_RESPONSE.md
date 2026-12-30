@@ -7,7 +7,7 @@ Ratified by Joe chapter by chapter. Shots, not prose. Source rows in `ledger/BOO
 1. Bathroom mirror, midday. Korede, close. He is talking himself up and it isn't working. He is trying not to be scared.
 2. Still the mirror. He bargains with himself about not going. It isn't his problem.
 3. Bathroom door opens. Leta is waiting. "Ready to go, little brother." She is organizing it, and that is why he goes.
-4. Hard cut to the march. Wide. A big crowd, Leta at the front.
+4. Hard cut to the march. Wide. A big crowd, Leta at the front. The crowd is in call and response: "Say his name!" "Isaiah Bennett!" (Added by Joe 2026-12-30.)
 5. Korede films himself, streaming. His on-camera voice. The Go Squad comes up, as a fan talking.
 6. Phone down. Victor walks beside him, to Korede only a community center director. A different voice. Korede brings up the Go Squad; Victor acts like he has no idea what the kid means.
 7. The city passes behind them, hours going by. The worst-off blocks, then the gentrified ones. Midday toward evening.
@@ -29,7 +29,7 @@ Seen from Korede. He never sees Ahdia or any palm press; the squad simply has po
 7. A voice above is calling it, and they move before the words finish.
 8. The kettle breaks. The marchers pour out.
 9. The squad is already leaving, with no speech and no pose.
-10. Korede checks his stream. A million views. Cut.
+10. Korede checks his stream. A million views. He is showing Leta the counter. Cut. (Leta added by Joe 2026-12-30.)
 
 ## Chapter 3 (the early Firas flashback) — codified on Joe's word 2026-12-29, B-0235
 
@@ -48,20 +48,108 @@ Joe: "Codify flashback". Tess's memory, years ago. Plants Firas's line as nonsen
 
 Theme tags (Claude's readings, not rulings): fear response NEW (3.2 freeze, 3.5 the line, 3.8 the jump); THM-AVOIDANCE-VS-ACTION (3.2, 3.7, 3.8); THM-YOU-DON-T-HAVE-TO-FIX-THINGS-FOR-OTH (3.3 nobody calls to her, 3.6 Firas leaves her to it); THM-HOPE-AND-WHAT-SUSTAINS-IT (3.9, 3.10 the first post); THM-GRIEF-AND-HOW-TO-CARRY-IT (the whole chapter: Firas alive, placed right after the present-day win).
 
+## After the flashback: the debate (present day) — scene set by Joe 2026-12-30; shots NOT laid out
+
+Joe: chapter 3's flashback leads back into the present day, right after the Go Squad beat up the cops and saved the protesters. What is fixed:
+
+- A heated debate between everyone on the squad.
+- Some feel great about beating up Caledonia cops. One (probably Ben) thinks that, for once, the cops were just doing their jobs: stopping people from destroying the neighborhood.
+- Tess and Ruth side with each other against Ben.
+- Leah is the resident white moderate voice.
+- Victor is not there. He is one of the few protesters who did not avoid getting detained, so he needs to be bailed out of holding.
+- The dialogue talks about Ahdia's powers: exposition, but under the duress of political disagreement and infighting.
+- Ahdia is in the conversation, trying to keep things light while hiding deep pain under the surface (her brother died in Book 1). Seen from outside; her point of view stays withheld.
+- Staging (Joe): Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. They get out of the MCC onto the roof and keep walking, undoing their battle suits (an excuse to describe the suits through actions), and enter the penthouse still talking. Some go straight to the kitchen for a snack, others find a cozy spot to be on their phones, and so on, all while the dialogue continues.
+- Ahdia slips into her room.
+
+### The debate (MOVE 2, with the treatment that follows) — beats PROPOSED by Claude 2026-12-30, revised with Joe's additions the same night; NOT ratified
+
+Joe, 2026-12-30: the debate's three locations are move 2's shots. Move 2 runs from the arrival at the MCC through the debate to the treatment with Ryu.
+
+Outlined like a Curb script (Joe, B-0295): what happens and who takes which side, no dialogue lines except the ones Joe gave. Characteristics come through behaviour. The chapter's trick (Joe, B-0298): a lot of detail carried through conversation while they move from place to place. "The writing in this chapter has to be tight as a drum." Sources: suit details Book 1 30:325; Kain's size and end 27:53, 28:5, 28:141-159; his press conference 30:243-247, 30:365-375. Joe's own points: Ben's gang line, the enemy, the chief and Kain, the recap joke, Isaiah and Webb, the engineer line (probably Ruth's), Victor in holding, Ahdia light over pain, the staging, Ahdia slipping away. The rest is Claude's proposal.
+
+1. THE MCC, ROOF. Cut from the counter to a hard arrival: four people who were in a street a second ago are standing inside a horseshoe of monitors. Ahdia is already back in the chair. Tess is already on her phone. The argument is mid-sentence; it started before they landed.
+2. Ben has not taken his mask off. He is counting heads and comes up one short, and assumes Victor peeled off on his own. He starts a debrief nobody asked for. It comes out as tactics first: riot shields and batons, no guns, and they went through that line like it wasn't there.
+3. OUT ONTO THE ROOF. They walk. The suits come off in pieces, each person their own way. Ben undoes his old vest first, then the black armor under it, every strap in order, and carries it folded. Leah is hopping, unlacing boots as she goes, pads under one arm. Tess unzips one-handed without looking up from the phone, hood still up. Ruth unbuckles the harness she rebuilt herself and hangs it over her shoulder like a stethoscope.
+4. Ben gets to what he means. It is not about today's march, which never got the chance to riot; it was kettled almost at once. The squad has been on protest watch for days and he is tired of it. His stance is about not destroying the neighborhood: protesting is okay, it's an American right, the old yarn. He is ex-military and holds the most conservative views on the team. The line between a vigilante team and a street gang starts to blur when they are beating up cops who are, for once, actually doing their jobs. And the squad didn't beat them. Ahdia did, and nobody on that line could even see her.
+5. Tess, without looking up, reads him numbers off the stream: how many people were watching the pile. She turns the phone around to show him the kid at the bottom of it. Her side, and Ruth's: the police have turned on the people they work for.
+6. Ruth takes Tess's side as a doctor. While she argues she is working: she turns Leah's wrist over, presses along Ben's ribs until he flinches and denies it, tells Tess to follow her finger. She says what a pile like that does to a chest and how long a person has. Then she throws the name at Ben, the one the march was chanting: Isaiah Bennett, and the cop who killed him, Webb. Nobody explains it; everyone in the room already knows. Her line: "He wasn't some junkie or ex-con. The man was an engineer." She checks Ahdia too, because she cares about her (Joe). Ahdia puts on a brave face and says she's fine. It is a lie, and Ruth takes it.
+7. INTO THE PENTHOUSE, still going. Leah goes straight to the kitchen; she stays here, on Ahdia's invitation, and never quite acts like it is hers. She starts feeding everybody. She wants both of them to be right: the kid mattered, and some of those cops order from her every morning. Nobody is persuaded. Tess takes the corner of the couch, knees up. Ben stays standing. Ruth will not sit until she has finished looking everyone over.
+8. The powers get said out loud, as ammunition. Somebody says what the button does: a light on Ahdia's board, and then she is there and gone before anyone can see it. Somebody says the cops never had a chance against a person who can stop the clock. Somebody says what each of those costs her. They talk about her the way people talk about equipment, with her standing in the room.
+9. Tess's father comes up: he is the police chief, and he is in bed with Kain. And Kain should be dead, but he is on TV. Ahdia gets the funny recap. The exchange, assembled by Joe 2026-12-30 (his sequence; keep as typed):
+   - Ahdia: "Previously, on Go Squad: rich guy puts a magic rock in his chest, gets forty feet tall, we feed him to a black hole. Roll credits. And now he's doing morning shows."
+   - Tess asks, "Who are you explaining this to? We were all there."
+   - Ahdia answers, "I'm saying it out loud to see if it sounds less insane." Her eyes roll up and then she shrugs. "Nope. Still insane."
+   It plays as a joke and it catches a new reader up.
+10. Ahdia keeps it light the whole way through; the joking is the brave face (Joe: "Hence the joking"). She has a gas-station drink and a joke for every turn, and she makes herself the punchline before anyone can make her the subject. It works. Nobody looks at her for longer than the joke lasts.
+11. Leah has checked her phone three times and put it face down each time. The fourth time it rings. It is Victor, from holding. He marched as a civilian and got swept up with the marchers. The argument about whether the cops were doing their jobs stops, because the cops have one of theirs. Everyone talks at once about bail. Leah is the one who goes (Joe): she goes down to the station and bails him out, not Ben.
+12. In the noise, Ahdia's door closes. Nobody sees her go.
+
 ## Chapter 4 (move 2, present day) — scene set by Joe 2026-12-29; shots NOT laid out yet
 
 Rulings B-0236 to B-0241. What is fixed:
 
-- Back to the present day after the flashback.
-- The scene is Ahdia's CR-7 treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her.
+- Present day; follows the debate (Ahdia has slipped into her room).
+- The scene is Ahdia's CR-7 treatment with Ryu at the penthouse. CHANGED by Joe 2026-12-30: Ryu is not smuggling it ("maybe overdoing it"). Overseer wants Ahdia taken care of: she tried recruiting her and is trying to attract her with honey. It is a badly kept secret. It could set up the SecDef calling Bourn out for it: a single injection costs taxpayers hundreds of thousands of dollars.
 - Ryu is on the spectrum. The narrative never states it.
 - Ryu has a crush on Ahdia. She ignores her own mutual interest because of her anxieties about her new life.
 - "ingenue of an illusionist troupe" is used as a line of dialogue. Speaker to be settled in prose.
+- How Ahdia gets to the convention (Joe 2026-12-30, "Stupidly, maybe"; holding idea, his dialogue as typed). After the treatment:
+  - Ryu: "Um Ahdia, can you give me a lift back to HQ?"
+  - Ahdia: "No."
+  - Ryu: "Why not? That Faeris drone is CADENS property technically."
+  - Ahdia: "So are you, Ryu."
+  - Ryu: "Okay, so what, too far? What about the convention center. Overseer can take me home."
+  - So she teleports Ryu there and ends up staying to listen to Geneva's speech.
 - What the move means (Joe): "She puts her life at risk and nobody takes care of it, except Ryu who has to do it in secret."
-- Eidolon does not "show up" here. Working reading (accepted as "the best we have to work with"): the whole being is already over Caledonia and harmless until Geneva is shot.
+- Eidolon does not "show up" here. Torn already (the prologue), but not yet a weapon; deployed only after Geneva is shot (Joe, 2026-12-30).
 - Kain is not a presidential candidate yet. His run begins only after Geneva is assassinated (B-0245).
 
-## The tearing (Eidolon's origin) — RATIFIED by Joe 2026-12-30; its own chapter, no part of chapter 4; sits after Geneva is shot (after move 6), chapter number not set
+
+### The treatment — beats PROPOSED by Claude 2026-12-30, revised with Joe's notes the same night; NOT ratified
+
+Same outline style as the debate. Joe's: the scene, Ryu's traits, the crush, the "ingenue" line, CR-7 taking a few hours, the official extraction call, the flirting, the lift exchange and its wording, why she refuses HQ, her staying. Book 1 pages: CR-7 comes in autoinjectors (24:107); Ryu drums his fingers while he reads and stops at bad news (15:111, 16:103); he does equipment inventory (30:241); the MCC was taken from a hangar without paperwork (30:359). The rest is Claude's proposal.
+
+1. AHDIA'S ROOM. The door shuts on the noise and the jokes go off her face like a light. She sits on the floor with her back against the bed. The gas-station drink goes down beside her, full. She holds one hand in the other to keep it still. Then she texts someone: "u up?" (Joe.)
+2. CUT TO (Joe): Ryu showing up with the CR-7. The text reads like a booty call and the answer is a man with a lunch bag. Same night, the penthouse gone quiet. A knock at the front door, three, evenly spaced. Ryu, with a lunch bag.
+3. He does not come in until she says so. In the bag, under an ice pack, a row of autoinjectors. He lays them on the counter and squares them to the edge. He is here a little early for someone who is only doing his job.
+4. He reads her numbers off a tablet, fingers drumming on the counter. The drumming stops. He tells her what today cost, as a number, flat. He does not soften it and does not know he should.
+5. She makes a joke of it. He answers the joke as if it were a question. This is where the "ingenue of an illusionist troupe" line goes. She is funny at him and he is accurate at her, and it is the easiest either of them has been all day.
+6. The injection. Ruth asked and got "fine." He does not ask; he has the number. He has brought the drink she likes, the right flavor, and does not mention it. She sees it. She reaches to straighten his badge, which is always crooked, and takes her hand back before it gets there.
+7. The CR-7 takes a few hours to do its job. He stays for it. Night goes to morning in the windows (Claude's reading of how Joe's three notes fit: he comes that night, the hours carry it into the next day, and the convention is that day, not the night of the march). He packs up and logs the dose. It is not stolen: Overseer wants her looked after, and everyone at CADENS half knows it. He lets slip what one of these costs.
+8. He makes it official. He calls in for extraction: Howitzer, or Greyhound. They cannot get to him anytime soon, and they give a reason. He can go out with Overseer instead; Director Bourn is at the convention center tonight. (This is where a new reader learns Overseer and Bourn are one person.)
+9. The lift. He has his answer and asks her anyway, and it is the two of them flirting (Joe's dialogue, as typed): "Um Ahdia, can you give me a lift back to HQ?" / "No." / "Why not? That Faeris drone is CADENS property technically." / "So are you, Ryu." / "Okay, so what, too far? What about the convention center. Overseer can take me home." Under her "No": she took CADENS gear at the end of Book 1 and thinks they will nab her if she sets foot in HQ. Bourn knows about it and let it happen. Ahdia does not know that.
+10. CONVENTION CENTER, a service corridor. They are simply there. Ryu thanks her and goes to find Overseer, checking door numbers. She should go home. She does not go yet.
+
+### Leah bails Victor out — beats PROPOSED by Claude 2026-12-30, NOT ratified; where it sits (before or after the treatment) not set
+
+Joe's: Leah goes to the station and bails him out, not Ben; their romance shown in the open for the first time; she treats it as casual, he wants more; her skepticism is about how fast they could lose each other. The rest is Claude's proposal.
+
+1. PRECINCT, FRONT DESK. A room full of marchers' families. Leah in line, still in her derby laces, counting out bail in small bills from a tip jar's worth of singles.
+2. Victor comes out already at work: he knows the desk sergeant's name, he is sorting out rides home for three people he met in the cell. He sees her and all of it stops.
+3. He takes her coming as meaning something. She makes it an errand: she was closest. She was not closest.
+4. The question a reader has gets asked and answered in passing: nobody could just come and get him, because his name is on a sheet and a man who vanishes from holding is a man worth looking for.
+5. She wants to talk about the fight. He spent the evening locked in with the people they saved, and he heard what they said about it. He does not tell her all of it.
+6. THE STEPS OUTSIDE. Two people with no masks on. He takes her hand in the open. She lets him, for one block. Then she needs it for her keys.
+
+### Move 3 and move 4: Ben at the convention, Bourn's step — beats PROPOSED by Claude 2026-12-30, revised with Joe's notes; NOT ratified
+
+Joe's (holding): Ben moonlights as security, there as a bodyguard and not as Go Squad; Bourn got him the gig; this hands off to Geneva and Bourn; that interaction comes before Geneva takes the stage and has to move the needle; Geneva is a public figure. Board: move 3 Ben's piece comes out; move 4 the Bourn and CADENS piece steps up, and the shooter takes position unseen; move 5 Geneva. The rest is Claude's proposal.
+
+1. CONVENTION CENTER, SERVICE ENTRANCE. The next day. Ben is on a shift, in a suit that does not fit across the shoulders, earpiece, lanyard. He is easier here than he was in the penthouse: there is a post, and somebody has told him where to stand.
+2. The security lead treats him as a temp. Ben says yes sir, and then walks the room anyway and counts the ways in. He finds more than the plan has. Everywhere he looks, the same face on the banners: Geneva. Everyone in the city knows it.
+3. Director Bourn is beside him before he notices her come up. She got him this job. She does not make small talk; she asks what he sees. He tells her where the room is weak. She has her own people in the building and she is asking him.
+4. He asks whether this is a Go Squad thing. She says it is a paycheck. He likes that answer more than he expected to.
+5. Ryu comes through the wrong door looking for her, badge crooked. Ben has never met him and reads him as lost staff. Bourn is not surprised to see him. She asks how he got here; he says he got a ride. She knows exactly whose.
+6. Bourn checks the time and leaves them both. We go with her, backstage, to a door with Geneva's name on it. Hand-off.
+
+Next (Joe 2026-12-30), not laid out: MOVE 5. The Geneva and Bourn interaction, before she takes the stage. It has to move the needle on caring about her. After it: Geneva walks out to give her speech, and at the very back of the hall, standing, hood up, is Ahdia. Ben's eyes pass over that part of the room and keep going.
+
+## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
+
+The prologue is brief and oblique and comes before chapter 1. The ten shots below are used right after Geneva is shot, as the full telling. Reading offered by Claude and accepted with "sure": shots 1 to 8 are what already happened; shots 9 and 10 (it feeds; the window, the lock) are the deployment, in the present. To be massaged into place when the book gets there.
+
+Timing (Joe, 2026-12-30): the tearing has already happened when the book opens. It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. (This replaces the earlier working reading that the tearing itself comes after the shooting.)
 
 Rulings B-0242 to B-0244: the scene exists; Bellatrix may appear on the page; the writing "can be very esoteric and poetic". Matches Book 1 ch29's way of showing her (far end and directly in front at once, never human, no words). Nobody is named and nothing is explained. The window, the dogs and the cage shape are Claude's picks.
 
