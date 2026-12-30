@@ -368,6 +368,17 @@ Rests on (ruled): at move 16 Ben's evidence lands and Kain turns it into "conspi
 6. Ben's own coworkers walk him out, kindly, one of them apologizing. At the door they ask for the jacket back.
 7. THE KERB. By the time he reaches it he is a clip. Leah holds her phone out without a word: his face, the cheque, a caption. Nobody says they were sure yesterday. Ben does not run home. He walks.
 
+### Move 17: the turn. Webb takes Leah off the board, and Ahdia is not where they think she is — PROPOSED, laid out by Claude 2026-12-30, not ratified
+
+Rests on (ruled): Ahdia appears quiet at 12, 15 and 17 (B-0151); Ryu is her support, the treatment and intel (B-0155); a taken piece is not a death; Webb and the police are one force on the map (B-0216); Leah bailed Victor out earlier, "Leah did it for me" (B-0314); Leah is the skeptic about closer ties and Victor wants more (B-0170, B-0173); Leah and Ahdia are basically roommates (B-0174). The reading that this is where the squad's good run ends, and everything below, is Claude's.
+
+1. LEAH'S NEW SHOP by the cordon, morning. Ben's clip is on the shop television with FAKE NEWS under it. At the end of the clip, on the kerb, a woman holds a phone out to him. A cop waiting on his order looks at the screen, then at her.
+2. OFFICER WEBB comes in. He is polite. He orders, reads her name tag, and asks her to put his name on the cup. She has to write it. He asks, pleasantly, about the free coffee on the cordon the other day, and all those names she took.
+3. He walks her out with a hand on her elbow, past her new manager, past the lids. She could put him through the pastry case and does not, because a barista could not. The cuffs go on outside.
+4. THE STATION, the same desk where she bailed Victor out. Her one call goes to the penthouse, to her roommate. INTERCUT: Ahdia's phone ringing on an empty bed. No bathrobe. No slippers. It rings out.
+5. At the penthouse door, Ryu lets himself in with the treatment case, hears the phone, sees the bed, and is not surprised. He sits down to wait. He does not answer it.
+6. Victor comes for her. The same bench, the other way round. He does not make the joke. Outside, walking, he says the thing he has been building to, about the two of them, and she cuts across it: this is what she meant. This, right here. She keeps walking. He keeps up.
+
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
 The prologue is brief and oblique and comes before chapter 1. The ten shots below are used right after Geneva is shot, as the full telling. Reading offered by Claude and accepted with "sure": shots 1 to 8 are what already happened; shots 9 and 10 (it feeds; the window, the lock) are the deployment, in the present. To be massaged into place when the book gets there.
