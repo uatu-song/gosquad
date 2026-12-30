@@ -923,3 +923,19 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** In the penthouse hall scene Ruth also tries to talk to Ryu about his crush on her (Ahdia). He gets uncomfortable, so the discomfort can be read ambiguously: the crush, or what he is hiding. ("her" read as Ahdia, per the ruled crush.)
 
 **Filed:** ARCS:CHR-RYU, REL:CHR-RUTH+CHR-RYU; amends B-0403
+
+## 2026-12-30: Move 17: Leah is arrested, to show the cops' overreach (B-0406)
+
+**Joe, verbatim:** "I think she should be arrested, to show an overreach of the cops"
+
+**Ruled:** Leah should be arrested after all, to show an overreach of the cops. (Reverses the 'arrested makes no sense' part of the earlier ruling; the harassment, the sexism and her being unable to fight back in public stand. Context: Joe noted that if she is not arrested she does not need a phone call.)
+
+**Filed:** ARCS:CHR-LEAH; amends B-0402
+
+## 2026-12-30: Move 17: the arrest exchange (B-0407)
+
+**Joe, verbatim:** ""You're under arrest." "For what?" "We'll figure that out.""
+
+**Ruled:** The arrest: "You're under arrest." "For what?" "We'll figure that out." (Webb and Leah; no charge is named.)
+
+**Filed:** ARCS:CHR-LEAH; amends B-0406
