@@ -40,7 +40,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 100-32.2.p00.500.001 | PROPOSED move 12 3 | Relationship | first name | Harding Kain |
 | 100-32.2.p00.610.001 | PROPOSED move 12 3 | Used | the chief he asks |  |
-| 100-32.2.p00.610.002 | PROPOSED move 13 1a | Used | the chief's office gave the order |  |
+| 100-32.2.p00.610.002 | PROPOSED move 13 1b | Used | the chief's office gave the order |  |
 | 100-32.2.p00.500.002 | PROPOSED move 13 4 | Relationship | first names | Harding Kain |
 | 100-32.2.p00.610.003 | PROPOSED move 13 4 | Used |  |  |
 | 100-32.2.p00.800.001 | PROPOSED move 13 4 | Theme | it was his room | Institutions fail the people they serve |

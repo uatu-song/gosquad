@@ -45,18 +45,13 @@ Beats and rulings, not finished pages.
 | 910-1.2.v00.700.006 | PROVISIONAL move 11 1 | Time | last year |  |
 | 910-1.2.v00.700.007 | PROVISIONAL move 11 6 | Time | night |  |
 
-## PROPOSED beats, not ratified, not in any total (11)
+## PROPOSED beats, not ratified, not in any total (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 910-1.2.p00.700.001 | PROPOSED move 12 1 | Time | early |  |
 | 910-1.2.p00.700.002 | PROPOSED move 12 2 | Time | yesterday, last night |  |
 | 910-1.2.p00.700.003 | PROPOSED move 12 6 | Time | the same speech |  |
-| 910-1.2.p00.700.004 | PROPOSED move 13 1 | Time | before opening |  |
-| 910-1.2.p00.700.005 | PROPOSED move 13 1 | Time | a week of receipts |  |
-| 910-1.2.p00.700.006 | PROPOSED move 13 1 | Time | four o'clock on the afternoon of the speech |  |
-| 910-1.2.p00.700.007 | PROPOSED move 13 1a | Time | morning rush |  |
-| 910-1.2.p00.700.008 | PROPOSED move 13 1a | Time | that afternoon |  |
-| 910-1.2.p00.700.009 | PROPOSED move 13 2 | Time | end of shift |  |
-| 910-1.2.p00.700.010 | PROPOSED move 13 6 | Time | the same hour |  |
-| 910-1.2.p00.700.011 | PROPOSED move 13 6 | Time | last week |  |
+| 910-1.2.p00.700.004 | PROPOSED move 13 1b | Time | that afternoon |  |
+| 910-1.2.p00.700.005 | PROPOSED move 13 6 | Time | the same hour |  |
+| 910-1.2.p00.700.006 | PROPOSED move 13 6 | Time | last week |  |

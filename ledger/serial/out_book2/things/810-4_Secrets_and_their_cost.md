@@ -32,4 +32,4 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 810-4.2.p00.800.001 | PROPOSED move 12 1 | Theme | nobody remarks on the wet slipper | Ahdia Bacchus |
 | 810-4.2.p00.800.002 | PROPOSED move 12 6 | Theme | alone with it | Ahdia Bacchus |
-| 810-4.2.p00.800.003 | PROPOSED move 13 1a | Theme | passes it off as small talk | Leah Turner |
+| 810-4.2.p00.800.003 | PROPOSED move 13 1a | Theme | says the same soft thing to each of them | Leah Turner |

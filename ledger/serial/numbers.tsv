@@ -219,6 +219,7 @@
 190	P11	rallyguards		Kain's private security at the rally
 190	P12	rallycrowd		The crowd at Kain's rally
 190	P13	detailcops		The two convention-detail cops at Leah's counter
+190	P14	cordoncops		The cops on the convention hall cordon
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -634,7 +635,7 @@
 350	P11	rallyglass		The glass in front of Kain's podium
 350	P12	kainpodium		Kain's podium at the rally
 350	P13	windrowshrine		The Windrow shrine
-350	P14	coffeetray		Leah's tray of six coffees
+350	P14	coffeetray		Leah's cardboard trays of coffee
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -659,6 +660,7 @@
 360	22	meter		The parking meter on Main Street
 360	23	lightpole		The light pole on Main Street
 360	P1	riotshields		Riot shields
+360	P2	policetape		The police tape around the convention hall
 410	1	caledonia	LOC-CALEDONIA	Caledonia
 410	2	rooftop1		State and Telegraph rooftop
 410	3	lpoland	LOC-LITTLE-POLAND	Little Poland
@@ -720,6 +722,7 @@
 410	P10	streetlight		The street light Ruth swings from
 410	P11	runroofs		The rooftops of the squad's training runs
 410	P12	rallysquare		The square where Kain holds his rally
+410	P13	cornershop		The coffee shop near the convention center
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -1767,10 +1770,11 @@
 920	P76	b_roofchase		Event: Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine
 920	P77	b_watchesmuted		Event: Ahdia alone watches the same speech with the sound off
 920	P78	b_hello		Event: Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening
-920	P79	b_overtime		Event: Leah draws a cop into saying his shift was swapped off the hall
+920	P79	b_overtime		Event: Leah walks the cordon with coffee until a cop says his shift was swapped off the hall
 920	P80	b_shiftswap		Event: The chief's office swaps a police shift off the convention hall
 920	P81	b_coffeerun		Event: Leah crosses the roofs with the coffees
 920	P82	b_earlywin		Event: The squad puts it together and thinks it has the chief
 920	P83	b_halfcrowd		Event: Leta marches with half the crowd; people cross the road
 920	P84	b_receipts		Event: Leah sorts a week of receipts and finds two cops who should have been on the hall
 920	P85	b_fourcoffee		Event: Two convention-detail cops buy coffee at Leah's instead of guarding the hall
+920	P86	b_leahplan		Event: Leah and Tess make a plan; Leah asks for a transfer near the convention center

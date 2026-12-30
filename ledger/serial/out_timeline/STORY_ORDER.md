@@ -9,7 +9,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 26 | 8 |  | 34 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  | 8 | 3 |  | 11 |
+| PROPOSED |  | 7 | 3 |  | 10 |
 | ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1381,14 +1381,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Remembered or narrated: Book 2 hall afterward 4
 
 **T5.2010.020~2010.050** The chief's office swaps a police shift off the convention hall (920-P80; somewhere between; PROPOSED)
-- Placed by: M13 1a "that afternoon", the day of the speech
-- Part of it, off the page: The two convention-detail cops at Leah's counter
-- Told: Book 2 move 13 1a PROPOSED (Leah Turner, The two convention-detail cops at Leah's counter)
-
-**T5.2010.020~2010.055** Two convention-detail cops buy coffee at Leah's instead of guarding the hall (920-P85; somewhere between; PROPOSED)
-- Placed by: M13 1: four o'clock on the afternoon of the speech
-- Part of it, off the page: The two convention-detail cops at Leah's counter, Leah Turner
-- Told: Book 2 move 13 1 PROPOSED (Leah Turner); Book 2 move 13 1a PROPOSED (Leah Turner, The two convention-detail cops at Leah's counter); Book 2 move 13 3-4 PROPOSED (Ruth Carter, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner)
+- Placed by: M13 1b "that afternoon", the day of the speech
+- Part of it, off the page: The cop who complains about his overtime
+- Told: Book 2 move 13 1b PROPOSED (Leah Turner)
 
 **T5.2010.021~2010.060** A guard is put on the lighting rig (920-P43; somewhere between)
 - Placed by: H 6: none there an hour ago
@@ -1455,6 +1450,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2010.130** Eidolon feeds; the hands at the window check the lock (920-P10; before/after only)
 - Placed by: T 9 and 10; B-0311: after the shooting
 - Shown: Book 2 tearing 9-10 (Bellatrix, Eidolon, The person awake at the window)
+
+**T5.2010.130~2060.005** Leah and Tess make a plan; Leah asks for a transfer near the convention center (920-P86; somewhere between; PROPOSED)
+- Placed by: M13 0; before she works the cordon, the day is not set (B-0378, a maybe)
+- Shown: Book 2 move 13 0 PROPOSED (Leah Turner, Tess Whitford)
 
 ## T5.2020 The morning after
 
@@ -1567,16 +1566,12 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.2060 They think they have it
 
-**T5.2060.005** Leah sorts a week of receipts and finds two cops who should have been on the hall (920-P84; before/after only; PROPOSED)
-- Placed by: M13 1 before opening
-- Shown: Book 2 move 13 1 PROPOSED (Leah Turner)
-
-**T5.2060.010** Leah draws a cop into saying his shift was swapped off the hall (920-P79; before/after only; PROPOSED)
-- Placed by: M13 1a the morning rush
-- Shown: Book 2 move 13 1a PROPOSED (Leah Turner, The two convention-detail cops at Leah's counter, The cop who complains about his overtime)
+**T5.2060.010** Leah walks the cordon with coffee until a cop says his shift was swapped off the hall (920-P79; before/after only; PROPOSED)
+- Placed by: M13 1 to 1b
+- Shown: Book 2 move 13 1-1b PROPOSED (Leah Turner, The cops on the convention hall cordon, The cop who complains about his overtime)
 
 **T5.2060.020** Leah crosses the roofs with the coffees (920-P81; before/after only; PROPOSED)
-- Placed by: M13 2 end of shift
+- Placed by: M13 2, straight after
 - Shown: Book 2 move 13 2 PROPOSED (Leah Turner)
 
 **T5.2060.030** The squad puts it together and thinks it has the chief (920-P82; before/after only; PROPOSED)

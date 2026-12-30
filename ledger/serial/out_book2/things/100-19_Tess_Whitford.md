@@ -49,7 +49,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.b03.400.003 | debate 9 | Speaks | "Who are you explaining this to? We were all there." |  |
 | 100-19.2.b03.860.003 | debate 9 | Makes a joke | Who are you explaining this to | Deadpan and dry wit |
 
-## Rulings (31)
+## Rulings (32)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -81,9 +81,10 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.026 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
 | 100-19.2.r00.900.027 | B-0359 | Ruled | On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, Ben Bukowski, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda |
 | 100-19.2.r00.900.028 | B-0377 | Ruled | At some point inside CADENS, Bourn surprises Ruth as she leaves her behind in a room: "And tell Ms. Whitford I say hello." Ruth and Tess think they are being sneaky. Ruth is surprised at first, then says "I . . . will." Where in the move it sits is not set. | Director Harriet Bourn, Ruth Carter, Chief John Whitford, CADENS |
-| 100-19.2.r00.900.029 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.030 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.031 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r00.900.029 | B-0378, holding idea | Ruled | Offered as a maybe: Leah and Tess come up with a plan, after which Leah asks her employer to transfer her to a coffee shop near the convention center (or something like it). This is the impetus for her investigating. Context: Joe asked what the impetus was for Leah doing this at all; the proposed beats had given her none. | Leah Turner, The convention center, The convention and Geneva's speech, Leah's investigation of the assassination |
+| 100-19.2.r00.900.030 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.031 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.032 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (30)
 
@@ -120,14 +121,16 @@ Beats and rulings, not finished pages.
 | 100-19.2.v00.500.005 | PROVISIONAL move 11 7 | Relationship | apart from them | The Go Squad |
 | 100-19.2.v00.600.002 | PROVISIONAL move 11 7 | Acts | stops on a parapet and lets them run on |  |
 
-## PROPOSED beats, not ratified, not in any total (7)
+## PROPOSED beats, not ratified, not in any total (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-19.2.p00.240.001 | PROPOSED move 12 3 | Mind | flat |  |
 | 100-19.2.p00.400.001 | PROPOSED move 12 3 | Speaks | "What did we do last night?" |  |
-| 100-19.2.p00.500.001 | PROPOSED move 13 4 | Relationship | somebody takes the gap beside her again | The Go Squad |
+| 100-19.2.p00.500.001 | PROPOSED move 13 0 | Relationship | they plan it together | Leah Turner |
+| 100-19.2.p00.600.001 | PROPOSED move 13 0 | Acts | come up with a plan, where and what is said is not set (Joe: maybe) | Leah Turner |
+| 100-19.2.p00.500.002 | PROPOSED move 13 4 | Relationship | somebody takes the gap beside her again | The Go Squad |
 | 100-19.2.p00.300.001 | PROPOSED move 13 5 | Uses ability | runs the line harder than anyone | Parkour and freerunning |
 | 100-19.2.p00.320.001 | PROPOSED move 13 5 | Parkour move | runs the line again, harder than anyone | Sprint or running line |
-| 100-19.2.p00.500.002 | PROPOSED move 13 5 | Relationship | it is her father they are happy about | Chief John Whitford |
-| 100-19.2.p00.600.001 | PROPOSED move 13 5 | Acts | does not celebrate, finishes the coffee, crushes the cup, runs the line again |  |
+| 100-19.2.p00.500.003 | PROPOSED move 13 5 | Relationship | it is her father they are happy about | Chief John Whitford |
+| 100-19.2.p00.600.002 | PROPOSED move 13 5 | Acts | does not celebrate, finishes the coffee, crushes the cup, runs the line again |  |

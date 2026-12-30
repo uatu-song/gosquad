@@ -44,5 +44,5 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 830-20.2.p00.650.001 | PROPOSED move 13 1a | Occurs | She writes his name on the cup and spells it right |  |
+| 830-20.2.p00.650.001 | PROPOSED move 13 1b | Occurs | She writes his name on the cup and spells it right |  |
 | 830-20.2.p00.650.002 | PROPOSED move 13 4 | Occurs | somebody takes the gap beside Tess |  |

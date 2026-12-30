@@ -13,4 +13,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 630-P2.2.p00.650.001 | PROPOSED move 13 2 | Occurs | over the back fence | Leah Turner |
+| 630-P2.2.p00.650.001 | PROPOSED move 13 2 | Occurs | over a fence | Leah Turner |

@@ -43,13 +43,14 @@ Beats and rulings, not finished pages.
 | 830-4.2.v00.650.010 | PROVISIONAL move 11 6 | Occurs | Everyone works hard at not looking at Tess |  |
 | 830-4.2.v00.650.011 | PROVISIONAL move 11 7 | Occurs | having a quiet night for once |  |
 
-## PROPOSED beats, not ratified, not in any total (6)
+## PROPOSED beats, not ratified, not in any total (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-4.2.p00.650.001 | PROPOSED move 12 3 | Occurs | not smooth today |  |
 | 830-4.2.p00.650.002 | PROPOSED move 12 5 | Occurs | going down, not across |  |
-| 830-4.2.p00.650.003 | PROPOSED move 13 1a | Occurs | He thinks he is complaining |  |
-| 830-4.2.p00.650.004 | PROPOSED move 13 4 | Occurs | nobody asks for one |  |
-| 830-4.2.p00.650.005 | PROPOSED move 13 5 | Occurs | It is her father they are happy about |  |
-| 830-4.2.p00.650.006 | PROPOSED move 13 6 | Occurs | half the crowd she had last week |  |
+| 830-4.2.p00.650.003 | PROPOSED move 13 1a | Occurs | None of them were |  |
+| 830-4.2.p00.650.004 | PROPOSED move 13 1b | Occurs | He thinks he is complaining to a barista |  |
+| 830-4.2.p00.650.005 | PROPOSED move 13 4 | Occurs | nobody asks for one |  |
+| 830-4.2.p00.650.006 | PROPOSED move 13 5 | Occurs | It is her father they are happy about |  |
+| 830-4.2.p00.650.007 | PROPOSED move 13 6 | Occurs | half the crowd she had last week |  |

@@ -49,7 +49,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 630-1.2.p00.650.001 | PROPOSED move 12 4 | Occurs | a roof run with people chasing them | Sprint or running line, The Go Squad |
 | 630-1.2.p00.650.002 | PROPOSED move 12 5 | Occurs | a descent, each a different way | Drop, The Go Squad |
-| 630-1.2.p00.650.003 | PROPOSED move 13 2 | Occurs | over the back fence | Vault, kind not named, Leah Turner |
+| 630-1.2.p00.650.003 | PROPOSED move 13 2 | Occurs | over a fence | Vault, kind not named, Leah Turner |
 | 630-1.2.p00.650.004 | PROPOSED move 13 2 | Occurs | up a fire escape | Climb, Leah Turner |
 | 630-1.2.p00.650.005 | PROPOSED move 13 2 | Occurs | A roof run to the penthouse done one-handed | Sprint or running line, Leah Turner |
 | 630-1.2.p00.650.006 | PROPOSED move 13 2 | Occurs | A gap she would normally take running, taken standing | Leap or jump, Leah Turner |

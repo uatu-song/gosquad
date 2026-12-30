@@ -6,4 +6,4 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 920-P80.2.p00.660.001 | PROPOSED move 13 1a | Told of |  | Leah Turner, The two convention-detail cops at Leah's counter |
+| 920-P80.2.p00.660.001 | PROPOSED move 13 1b | Told of |  | Leah Turner |

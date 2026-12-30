@@ -9963,72 +9963,19 @@
 "at": "T5.2010.020~2010.050",
 "how": "span",
 "title": "The chief's office swaps a police shift off the convention hall",
-"why": "M13 1a \"that afternoon\", the day of the speech",
+"why": "M13 1b \"that afternoon\", the day of the speech",
 "by": [],
 "part": [
-"190-P13"
+"100-P19"
 ],
 "seen": [
 {
 "k": "t",
 "b": 2,
 "c": "M13",
-"a": 1.01,
-"z": 1.01,
+"a": 1.02,
+"z": 1.02,
 "who": [
-"100-21",
-"190-P13"
-],
-"prop": "PROPOSED"
-}
-]
-},
-{
-"code": "920-P85",
-"at": "T5.2010.020~2010.055",
-"how": "span",
-"title": "Two convention-detail cops buy coffee at Leah's instead of guarding the hall",
-"why": "M13 1: four o'clock on the afternoon of the speech",
-"by": [],
-"part": [
-"190-P13",
-"100-21"
-],
-"seen": [
-{
-"k": "t",
-"b": 2,
-"c": "M13",
-"a": 1,
-"z": 1,
-"who": [
-"100-21"
-],
-"prop": "PROPOSED"
-},
-{
-"k": "t",
-"b": 2,
-"c": "M13",
-"a": 1.01,
-"z": 1.01,
-"who": [
-"100-21",
-"190-P13"
-],
-"prop": "PROPOSED"
-},
-{
-"k": "t",
-"b": 2,
-"c": "M13",
-"a": 3,
-"z": 4,
-"who": [
-"100-2",
-"100-16",
-"100-19",
-"100-20",
 "100-21"
 ],
 "prop": "PROPOSED"
@@ -10567,6 +10514,29 @@
 "100-P5"
 ],
 "prop": ""
+}
+]
+},
+{
+"code": "920-P86",
+"at": "T5.2010.130~2060.005",
+"how": "span",
+"title": "Leah and Tess make a plan; Leah asks for a transfer near the convention center",
+"why": "M13 0; before she works the cordon, the day is not set (B-0378, a maybe)",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M13",
+"a": 0,
+"z": 0,
+"who": [
+"100-21",
+"100-19"
+],
+"prop": "PROPOSED"
 }
 ]
 },
@@ -11201,11 +11171,11 @@
 ]
 },
 {
-"code": "920-P84",
-"at": "T5.2060.005",
+"code": "920-P79",
+"at": "T5.2060.010",
 "how": "order",
-"title": "Leah sorts a week of receipts and finds two cops who should have been on the hall",
-"why": "M13 1 before opening",
+"title": "Leah walks the cordon with coffee until a cop says his shift was swapped off the hall",
+"why": "M13 1 to 1b",
 "by": [],
 "part": [],
 "seen": [
@@ -11214,32 +11184,10 @@
 "b": 2,
 "c": "M13",
 "a": 1,
-"z": 1,
-"who": [
-"100-21"
-],
-"prop": "PROPOSED"
-}
-]
-},
-{
-"code": "920-P79",
-"at": "T5.2060.010",
-"how": "order",
-"title": "Leah draws a cop into saying his shift was swapped off the hall",
-"why": "M13 1a the morning rush",
-"by": [],
-"part": [],
-"seen": [
-{
-"k": "s",
-"b": 2,
-"c": "M13",
-"a": 1.01,
-"z": 1.01,
+"z": 1.02,
 "who": [
 "100-21",
-"190-P13",
+"190-P14",
 "100-P19"
 ],
 "prop": "PROPOSED"
@@ -11251,7 +11199,7 @@
 "at": "T5.2060.020",
 "how": "order",
 "title": "Leah crosses the roofs with the coffees",
-"why": "M13 2 end of shift",
+"why": "M13 2, straight after",
 "by": [],
 "part": [],
 "seen": [
@@ -11744,8 +11692,8 @@
 "The people Victor meets in holding",
 ""
 ],
-"190-P13": [
-"The two convention-detail cops at Leah's counter",
+"100-P19": [
+"The cop who complains about his overtime",
 ""
 ],
 "100-P11": [
@@ -11820,8 +11768,8 @@
 "The crowd at Kain's rally",
 ""
 ],
-"100-P19": [
-"The cop who complains about his overtime",
+"190-P14": [
+"The cops on the convention hall cordon",
 ""
 ],
 "190-9": [

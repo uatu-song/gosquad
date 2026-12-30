@@ -6,6 +6,6 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-P19.2.p00.240.001 | PROPOSED move 13 1a | Mind | sore about the overtime |  |
-| 100-P19.2.p00.400.001 | PROPOSED move 13 1a | Speaks | complains that the whole shift was swapped off the hall by the chief's office, no reason given |  |
+| 100-P19.2.p00.240.001 | PROPOSED move 13 1b | Mind | still sore, there went the overtime |  |
+| 100-P19.2.p00.400.001 | PROPOSED move 13 1b | Speaks | complains that his whole shift was swapped off the hall by the chief's office, no reason given |  |
 | 100-P19.2.p00.610.001 | PROPOSED move 13 3 | Used | talked about |  |
