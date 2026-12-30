@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (87)
+## In the ratified shots (91)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -91,10 +91,14 @@ Beats and rulings, not finished pages.
 | 100-16.2.b00.500.012 | move 16 7 | Relationship | without a word | Leah Turner |
 | 100-16.2.b00.600.018 | move 16 7 | Acts | walks, does not run home |  |
 | 100-16.2.b00.800.008 | move 16 7 | Theme | he walks | Hope and what sustains it |
-| 100-16.2.b00.610.004 | move 17 1 | Used | in the clip |  |
-| 100-16.2.b00.610.005 | move 17 2 | Used | the boyfriend with the cheque, he guesses |  |
+| 100-16.2.b00.610.004 | move 17 4 | Used | nobody calls him |  |
+| 100-16.2.b00.220.006 | move 18 2 | Wears | bare-faced |  |
+| 100-16.2.b00.400.016 | move 18 2 | Speaks | loud, about being taken off detail, wants his shift back |  |
+| 100-16.2.b00.600.019 | move 18 2 | Acts | causes a scene, bare-faced |  |
+| 100-16.2.b00.800.009 | move 18 2 | Theme | goes as himself | Ordinary people choosing to act |
+| 100-16.2.b00.860.006 | move 18 2 | Makes a joke | wanting his shift back | Comic irony |
 
-## Rulings (25)
+## Rulings (27)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -107,12 +111,12 @@ Beats and rulings, not finished pages.
 | 100-16.2.r00.900.007 | B-0166 | Ruled | At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone. | Tess Whitford, Leah Turner, Isaiah Bennett, The policeman's ball, The mini sun, The line Tess overhears that sounds like nonsense |
 | 100-16.2.r00.900.008 | B-0198 | Ruled | No one 'finds' Eidolon as a discovery scene, least of all Ben, who is just following the money. It is Jericho who shares the entity's name and what is known about it. | Dr. Jericho, Eidolon, Ben follows the money |
 | 100-16.2.r00.900.009 | B-0199, changed in part by B-0400 | Ruled | Ben's arc: follows the money; at move 16 his evidence lands and Kain turns it into 'conspiracy theory', discrediting him; at the merge (27 to 29) Tess's overheard line clicks for him. That is all that is needed from him, plus any fight scenes where it makes sense to include him. | Tess Whitford, Harding Kain, Ben follows the money, The line Tess overhears that sounds like nonsense, Ben's evidence is turned into "Fake news!" |
-| 100-16.2.r03.900.010 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is arrested on nothing |
+| 100-16.2.r03.900.010 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is rounded up and held, Leah goes from moderate to involved |
 | 100-16.2.r03.900.011 | B-0297, changed in part by B-0303 | Ruled | In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?' | Tess Whitford, Harding Kain, Ahdia Bacchus, The black hole and what escapes it, THE POLICE, everything, The squad's debate after the march, The Book 1 recap joke |
 | 100-16.2.r03.900.012 | B-0298, changed in part by B-0300 | Ruled | Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk. | THE POLICE, everything, Officer Webb, Isaiah Bennett, The squad's debate after the march, Webb's killing of Isaiah Bennett |
 | 100-16.2.r03.900.013 | B-0302, changed in part by B-0304 | Ruled | Ben's stance is about not destroying the neighborhood: 'Protesting is okay, it's an American right', that old yarn. Ben is ex-military, so he has the most conservative views on the team. | The squad's debate after the march |
 | 100-16.2.r03.900.014 | B-0304 | Ruled | The chapter 1 protest did not get a chance to riot: it was kettled in almost immediately. Ben's point is not about that particular protest. It should suggest the squad has been doing this protest watch for days and he is tired of it. | The Go Squad, The squad's days on protest watch |
-| 100-16.2.r03.900.015 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), Leah is arrested on nothing |
+| 100-16.2.r03.900.015 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), Leah is rounded up and held |
 | 100-16.2.r00.900.016 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Leah Turner, Victor Hernandez, Victor and Leah, The police station (desk, lobby, interview room, steps), Leah bails Victor out of holding |
 | 100-16.2.r00.900.017 | B-0315, holding idea | Ruled | Holding idea (Joe: 'maybe', 'Let's say'): move 3 is where the reason for the Go Squad to be at the convention goes in. Ben moonlights as security; he is not there as Go Squad, he is there as a bodyguard. Bourn got him the gig, which then transitions to Geneva and Bourn's interaction. | Geneva Windrow, Director Harriet Bourn, The Go Squad, The convention and Geneva's speech, Ben's security job at the convention, Geneva and Bourn's scene before the speech |
 | 100-16.2.r00.900.018 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ruth Carter, Leah Turner, The suit stripes, one colour per member |
@@ -121,8 +125,10 @@ Beats and rulings, not finished pages.
 | 100-16.2.r00.900.021 | B-0388, changed in part by B-0389 | Ruled | Ben is not on the security detail at the policeman's ball (this removes Claude's holding pick). Whether the No also covers Ben taking the security job in move 14 is not clear from the words; asked. Said in the reader thread; relayed by the coordinator. | The policeman's ball |
 | 100-16.2.r00.900.022 | B-0389 | Ruled | Ben is just not working the detail at the ball. His taking the security job in move 14 is not affected. | The policeman's ball |
 | 100-16.2.r00.900.023 | B-0400 | Ruled | Where Ben's evidence is turned on him, the words are "Fake news!", not "conspiracy theory". | Ben's evidence is turned into "Fake news!" |
-| 100-16.2.r00.900.024 | B-0413, changed in part by B-0414 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
-| 100-16.2.r00.900.025 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
+| 100-16.2.r00.900.024 | B-0413, changed in part by B-0439 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is rounded up and held, The cameras where Leah is held, The squad gets Leah out without Ahdia |
+| 100-16.2.r00.900.025 | B-0431, changed in part by B-0447 | Ruled | Nobody calls Ben. After the first ring to Ahdia the cops confiscate the phone, so there is no voicemail and no second call. The detention is to be made a dire situation. | Leah Turner, Ahdia Bacchus, THE POLICE, everything |
+| 100-16.2.r00.900.026 | B-0437 | Ruled | Ben's diversion: barefaced, he causes a scene for being taken off detail or something. |  |
+| 100-16.2.r00.900.027 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (20)
 
@@ -148,14 +154,3 @@ Beats and rulings, not finished pages.
 | 100-16.2.v00.600.002 | PROVISIONAL move 9 6b | Acts | go over the same rail together, neither remarks on it | Victor Hernandez |
 | 100-16.2.v00.800.002 | PROVISIONAL move 9 6b | Theme | the two who disagree loudest move as one thing | Victor Hernandez, Team and chosen family |
 | 100-16.2.v00.860.001 | PROVISIONAL move 9 6b | Makes a joke | a good way to break an ankle before anybody needs them | Deadpan and dry wit |
-
-## PROPOSED beats, not ratified, not in any total (6)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-16.2.p00.400.001 | PROPOSED move 18 2 | Speaks | the complaint |  |
-| 100-16.2.p00.600.001 | PROPOSED move 18 2 | Acts | walks in bare-faced and files a complaint, loudly and at length |  |
-| 100-16.2.p00.800.001 | PROPOSED move 18 2 | Theme | goes as himself | Ordinary people choosing to act |
-| 100-16.2.p00.400.002 | PROPOSED move 18 4 | Speaks | his voice carries from the front |  |
-| 100-16.2.p00.400.003 | PROPOSED move 18 6 | Speaks | runs out of complaint, thanks the officers |  |
-| 100-16.2.p00.600.002 | PROPOSED move 18 6 | Acts | leaves |  |

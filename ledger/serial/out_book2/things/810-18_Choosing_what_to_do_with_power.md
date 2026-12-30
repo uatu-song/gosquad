@@ -2,13 +2,17 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-18.2.b00.800.001 | move 16 1 | Theme | the proper way | Ben Bukowski |
 | 810-18.2.b00.800.002 | move 16 3 | Theme | says it plainly | Ben Bukowski |
-| 810-18.2.b00.800.003 | move 17 3 | Theme | she does not use what she has | Leah Turner |
+| 810-18.2.b00.800.003 | move 17 2 | Theme | cannot stand by and watch | Leah Turner |
+| 810-18.2.b00.800.004 | move 17 2a | Theme | steps in | Leah Turner |
+| 810-18.2.b00.800.005 | move 17 3 | Theme | she does not use what she has | Leah Turner |
+| 810-18.2.b00.800.006 | move 17 4b | Theme | she knew what it would bring | Leah Turner |
+| 810-18.2.b00.800.007 | move 18 4 | Theme | the knife goes from hand to hand | The people held with Leah |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (1)
 

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (9)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,7 +14,8 @@ Beats and rulings, not finished pages.
 | 720-1.2.b00.610.006 | dress-up 3 | Used | Korede does not know who they are |  |
 | 720-1.2.b00.610.007 | move 15 5 | Used | Korede does not see what follows |  |
 | 720-1.2.b00.610.008 | move 15 7 | Used | Korede does not know she is Go Squad |  |
-| 720-1.2.b00.610.009 | move 17 3 | Used | a barista could not |  |
+| 720-1.2.b00.610.009 | move 17 3 | Used | bare-faced in the open |  |
+| 720-1.2.b00.610.010 | move 18 5 | Used | nobody filmed a rescuer |  |
 
 ## Rulings (2)
 

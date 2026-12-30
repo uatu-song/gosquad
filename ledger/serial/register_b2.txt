@@ -200,12 +200,10 @@ paycheque|330|Ben's cheque from Kain's foundation||
 squintcop|100|The cop at the ball who squints at Korede||
 heckler|100|The person in the bleachers who shouts "Fake news!"||
 sorryguard|100|The guard who apologizes to Ben||
-waitingcop|100|The cop waiting on his order who looks at Leah||
 newmanager|100|Leah's new manager||
 ballcops|190|The cops at the ball||racist cops
 secdefguards|190|The Secretary of Defense's own security||
 townhallcrowd|190|The crowd at Kain's town hall||
-arrestcops|190|The cops who arrest and book Leah||
 shopqueue|190|The queue in Leah's new shop||
 tessfather|720|Who is contacting Tess: her father||Tess is hiding something/Tess's phone rings/thing Tess hides
 ballinvite|710|The chief invites Tess to the ball||accept the invitation/the invitation
@@ -221,7 +219,7 @@ houseguest|720|The talk of Bourn's house guest||
 cahoots|720|The Secretary of Defense and the chief are in it together||in cahoots
 fakenews|710|Ben's evidence is turned into "Fake news!"||Fake news/conspiracy theory
 townhall|710|Kain's town hall||
-leaharrest|710|Leah is arrested on nothing||detained/being arrested/should be arrested/under arrest/Leah arrest
+leaharrest|710|Leah is rounded up and held||rounded up/gets rounded up/caught up in it/detained/being arrested/should be arrested/under arrest/Leah arrest/The arrest
 ryucover|710|Ryu covers for Ahdia to Ruth||covers for Ahdia/Don't go in there
 ahdiaaway|720|Ahdia is not where the squad thinks she is||
 ballmansion|410|The mansion where the ball is held||the mansion where the ball
@@ -231,7 +229,6 @@ drainpipe|360|The drainpipe at the mansion||drainpipe
 garmentbags|350|Leah's garment bags||
 leahtag|350|Leah's name tag at the new shop||
 townmic|250|The town hall microphone||
-shopnewtv|250|The TV in Leah's new shop||
 clip|330|The clip of Ben and the cheque||
 voicemail|330|The chief's voicemail to Tess||
 prompics|330|The prom night pictures||
@@ -243,10 +240,33 @@ bushome|240|The bus home from the ball||
 twizzlers|740|Twizzlers||twizzlers
 koredeout|710|Korede's part in Book 2 ends after the ball||taken out of the fight/leaves the board/his story ends
 # added 2026-12-30 (B-0413: Leah held off protocol, move 18)
-stationcops|190|The cops at the station who come to look||
-offroom|410|The room at the station where Leah is held||
-stationfeed|250|The station's camera feed||camera feed
-leahrescue|710|The squad gets Leah out without Ahdia||gets her out/compensates for Ahdia missing
-deskphone|330|The desk phone in the room where Leah is held||
+arenacams|250|The cameras where Leah is held||camera feed
+leahrescue|710|The squad gets Leah out without Ahdia||gets her out/compensates for Ahdia missing/in the rescue/In the rescue/rescue job/Leah out
 ryutip|720|The anonymous call to the squad is Ryu||Anonymous call/anonymous call/anonymous tip
-leahvoicemail|330|Leah's voicemail to Ahdia||
+# added 2026-12-30 (moves 17 and 18 reworked and ratified, B-0446)
+roundup|710|The police roundup||roundup
+roundupst|410|The street of the demonstration that is rounded up||
+roundupcops|190|The police at the roundup||
+soundcannon|260|The sound cannon (LRAD)||sound cannon/sonic device/LRAD
+teargas|314|Tear gas||tear gas
+pepperballs|314|Pepper balls||pepper balls
+policevans|240|The police vans at the roundup||
+policebuses|240|The buses the detainees are moved in||busloads
+downcop|100|The cop Leah tells to stop||
+downman|100|The person on the ground Leah steps in for||
+detainees|190|The people held with Leah||detainees
+helpers|190|The two marchers who get Leah's phone out||fellow detainees
+arenapark|410|The arena parking structure||arena/arena parking structure/arena's parking structure
+arenacops|190|The cops guarding the arena parking structure||handful of cops
+punchcop|100|The cop who takes Leah's phone and punches her||punched Leah
+phonebin|350|The bin of confiscated phones||
+tieknife|312|The knife that cuts the ties||
+barrierarms|360|The arena's barrier arms||
+podium2|350|Kain's podium the morning after the arena||
+leahsteps|710|Leah goes from moderate to involved||white moderate/actively involved
+leahknee|710|Leah's knee puts her out||jacked up/knee is injured
+leahpunch|710|The punch Victor answers||punched in the face
+smokesight|620|Smoke and infrared, the trademark move||smoke bombs and infrared
+sablename|710|"That codename sucks"||codename sucks/codename line
+arenaescape|710|The held people run for it||make a run for it/protesters' run
+kaintakeover|710|Kain's security takes over from the police||

@@ -13,7 +13,7 @@ Beats and rulings, not finished pages.
 | 830-1.2.b00.650.005 | backstage scene 1 | Occurs | A DRESSING ROOM |  |
 | 830-1.2.b00.650.006 | move 12 5 | Occurs | Kain's voice is still going on a screen |  |
 | 830-1.2.b00.650.007 | move 13 0 | Occurs | cut against quick shots of it happening |  |
-| 830-1.2.b00.650.008 | move 17 4 | Occurs | INTERCUT: Ahdia's phone ringing on an empty bed |  |
+| 830-1.2.b00.650.008 | move 17 4 | Occurs | INTERCUT: Ahdia's phone on an empty bed |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (2)
 

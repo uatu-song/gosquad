@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (36)
+## In the ratified shots (42)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -42,6 +42,12 @@ Beats and rulings, not finished pages.
 | 100-23.2.b00.860.001 | move 16 4 | Makes a joke | Mr. Bukowski. You work for me | Deadpan and dry wit |
 | 100-23.2.b00.400.006 | move 16 5 | Speaks | turns it over gently, he paid to protect her in order to hurt her |  |
 | 100-23.2.b00.800.004 | move 16 5 | Theme | the room goes with it | Fear sold as safety |
+| 100-23.2.b00.210.001 | move 18 8 | Looks | grave |  |
+| 100-23.2.b00.400.007 | move 18 8 | Speaks | the police have failed this city, his security will assist until order is restored |  |
+| 100-23.2.b00.500.007 | move 18 8 | Relationship | the chief stands next to him | Chief John Whitford |
+| 100-23.2.b00.600.006 | move 18 8 | Acts | takes over the city's security |  |
+| 100-23.2.b00.800.005 | move 18 8 | Theme | until order is restored | Power without oversight |
+| 100-23.2.b00.800.006 | move 18 8 | Theme | until order is restored | Fear sold as safety |
 
 ## Rulings (34)
 

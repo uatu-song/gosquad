@@ -2,14 +2,9 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 850-7.2.b02.650.001 | shot 2.1 | Occurs | The squad breaks the kettle, lines 1 to 9 | Korede Owolowo, Tess Whitford, The Go Squad, The riot police at the march, The riot cop kicked half a block, The marchers |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 850-7.2.p00.650.001 | PROPOSED move 18 2 | Occurs | Ben talks, Tess cuts the feed, and Victor gets Leah out of the station, lines 2 to 6 | Ben Bukowski, The cops at the station who come to look, Tess Whitford, Victor Hernandez, Leah Turner |
+| 850-7.2.b00.650.002 | move 18 1 | Occurs | The squad gets Leah out of the arena parking structure, lines 1 to 6 | The Go Squad, Ben Bukowski, The cops guarding the arena parking structure, Tess Whitford, Victor Hernandez, Leah Turner, The cop who takes Leah's phone and punches her, The people held with Leah, The marchers |

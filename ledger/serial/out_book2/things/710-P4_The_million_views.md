@@ -2,12 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P4.2.b02.610.001 | shot 2.10 | Used |  |  |
 | 710-P4.2.b00.610.002 | move 15 3 | Used | the kid from the video |  |
+| 710-P4.2.b00.635.001 | move 18 5 | Setup returns | the counter runs again, on hundreds of screens |  |
 
 ## Rulings (4)
 

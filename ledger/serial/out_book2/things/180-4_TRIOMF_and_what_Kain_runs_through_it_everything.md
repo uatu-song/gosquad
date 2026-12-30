@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Beats and rulings, not finished pages.
 | 180-4.2.b00.120.002 | move 14 3 | In this class |  | Kain's foundation |
 | 180-4.2.b00.120.003 | move 16 3 | In this class |  | Kain's foundation |
 | 180-4.2.b00.120.004 | move 16 4 | In this class |  | Kain's foundation |
+| 180-4.2.b00.120.005 | move 18 8 | In this class |  | Kain's foundation |
 
 ## Rulings (13)
 

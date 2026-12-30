@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (46)
+## In the ratified shots (49)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -44,14 +44,17 @@ Beats and rulings, not finished pages.
 | 830-4.2.b00.650.036 | move 16 5 | Occurs | paid to protect her in order to hurt her |  |
 | 830-4.2.b00.650.037 | move 16 6 | Occurs | one of them apologizing |  |
 | 830-4.2.b00.650.038 | move 16 7 | Occurs | Nobody says they were sure yesterday |  |
-| 830-4.2.b00.650.039 | move 17 2 | Occurs | his gripe about the shift swap went out on camera through Ben |  |
-| 830-4.2.b00.650.040 | move 17 3 | Occurs | a barista could not |  |
-| 830-4.2.b00.650.041 | move 17 3a | Occurs | Nothing is done to her that she could name on a form |  |
-| 830-4.2.b00.650.042 | move 17 4 | Occurs | She thinks she is choosing wisely |  |
-| 830-4.2.b00.650.043 | move 17 4a | Occurs | sitting exactly as they left her |  |
-| 830-4.2.b00.650.044 | move 17 5 | Occurs | He is the only person who hears it |  |
-| 830-4.2.b00.650.045 | move 17 5a | Occurs | because that would say where Ahdia is not |  |
-| 830-4.2.b00.650.046 | tearing 5 | Occurs | there is nothing there |  |
+| 830-4.2.b00.650.039 | move 17 3 | Occurs | She could put him through a wall |  |
+| 830-4.2.b00.650.040 | move 17 3b | Occurs | the marchers she used to be reasonable about |  |
+| 830-4.2.b00.650.041 | move 17 4 | Occurs | nobody there to pick up |  |
+| 830-4.2.b00.650.042 | move 17 4a | Occurs | Nobody outside knows where any of them are now |  |
+| 830-4.2.b00.650.043 | move 17 4b | Occurs | protecting and serving |  |
+| 830-4.2.b00.650.044 | move 18 3a | Occurs | she is saying something her feelings do not match |  |
+| 830-4.2.b00.650.045 | move 18 3c | Occurs | chivalry |  |
+| 830-4.2.b00.650.046 | move 18 5 | Occurs | Nobody had to be asked to film it |  |
+| 830-4.2.b00.650.047 | move 18 7 | Occurs | she is really there, and really spent |  |
+| 830-4.2.b00.650.048 | move 18 8 | Occurs | nodding |  |
+| 830-4.2.b00.650.049 | tearing 5 | Occurs | there is nothing there |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (9)
 
@@ -66,11 +69,3 @@ Beats and rulings, not finished pages.
 | 830-4.2.v00.650.007 | PROVISIONAL move 10 3a | Occurs | Ruth and Tess think they are being sneaky |  |
 | 830-4.2.v00.650.008 | PROVISIONAL move 10 4 | Occurs | Kain, praising the chief by first name |  |
 | 830-4.2.v00.650.009 | PROVISIONAL move 11 2 | Occurs | He treats it as a lovely problem |  |
-
-## PROPOSED beats, not ratified, not in any total (3)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-4.2.p00.650.001 | PROPOSED move 18 2 | Occurs | to file a complaint, loudly and at length |  |
-| 830-4.2.p00.650.002 | PROPOSED move 18 3 | Occurs | nobody is watching it |  |
-| 830-4.2.p00.650.003 | PROPOSED move 18 6 | Occurs | thanks the officers for their time |  |

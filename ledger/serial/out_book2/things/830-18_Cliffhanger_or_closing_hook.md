@@ -19,7 +19,7 @@ Beats and rulings, not finished pages.
 | 830-18.2.b00.650.011 | move 13 4 | Occurs | It was his room |  |
 | 830-18.2.b00.650.012 | dinner at Tess's 3 | Occurs | I have something to tell you |  |
 | 830-18.2.b00.650.013 | move 15 7 | Occurs | Something that sounded like nonsense |  |
-| 830-18.2.b00.650.014 | move 17 6 | Occurs | Nobody is coming from the penthouse |  |
+| 830-18.2.b00.650.014 | move 17 4c | Occurs | Leah is put in the line for the first bus |  |
 | 830-18.2.b00.650.015 | tearing 10 | Occurs | the haze isn't clearing any more |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (2)
@@ -28,9 +28,3 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 830-18.2.v00.650.001 | PROVISIONAL move 8 8 | Occurs | They do not let him leave |  |
 | 830-18.2.v00.650.002 | PROVISIONAL move 10 5 | Occurs | Ruth keeps walking |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 830-18.2.p00.650.001 | PROPOSED move 18 7 | Occurs | He keeps up |  |

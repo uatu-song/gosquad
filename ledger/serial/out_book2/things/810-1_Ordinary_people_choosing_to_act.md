@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (12)
+## In the ratified shots (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,6 +18,8 @@ Beats and rulings, not finished pages.
 | 810-1.2.b00.800.010 | move 13 6 | Theme | still marching with half the crowd | Leta Owolowo |
 | 810-1.2.b00.800.011 | dinner at Tess's 4 | Theme | organizing | Leta Owolowo |
 | 810-1.2.b00.800.012 | move 16 2 | Theme | goes as himself | Ben Bukowski |
+| 810-1.2.b00.800.013 | move 18 2 | Theme | goes as himself | Ben Bukowski |
+| 810-1.2.b00.800.014 | move 18 5 | Theme | they film it themselves | The people held with Leah |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (2)
 
@@ -25,9 +27,3 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 810-1.2.v00.800.001 | PROVISIONAL move 9 5 | Theme | jumps with no button | Ruth Carter |
 | 810-1.2.v00.800.002 | PROVISIONAL move 9 6b | Theme | nobody has powers and nobody misses | The Go Squad |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 810-1.2.p00.800.001 | PROPOSED move 18 2 | Theme | goes as himself | Ben Bukowski |

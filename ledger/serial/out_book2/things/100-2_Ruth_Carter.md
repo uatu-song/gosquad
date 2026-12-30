@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (43)
+## In the ratified shots (47)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -44,13 +44,17 @@ Beats and rulings, not finished pages.
 | 100-2.2.b00.500.009 | Ruth and Tess confrontation 4 | Relationship |  | Tess Whitford |
 | 100-2.2.b00.600.008 | Ruth and Tess confrontation 5 | Acts | works hard at her face |  |
 | 100-2.2.b00.610.003 | move 15 5b | Used | the house guest, the reader can tell |  |
-| 100-2.2.b00.400.007 | move 17 5b | Speaks | brings up his crush on Ahdia |  |
-| 100-2.2.b00.500.010 | move 17 5b | Relationship | shop talk, cagey | Dr. Ryu Matsuda |
-| 100-2.2.b00.600.009 | move 17 5b | Acts | catches him, asks how their favourite patient is, talks shop |  |
+| 100-2.2.b00.500.010 | move 17 5b | Relationship | shop talk | Dr. Ryu Matsuda |
+| 100-2.2.b00.600.009 | move 17 5b | Acts | catches him in the hall, talks shop |  |
 | 100-2.2.b00.600.010 | move 17 5b | Acts | lets her sleep |  |
-| 100-2.2.b00.620.004 | move 17 5b | Knows | no emergency, believes Ahdia is asleep because that is what she is told |  |
+| 100-2.2.b00.620.004 | move 17 5b | Knows | no emergency |  |
+| 100-2.2.b00.620.005 | move 17 5b | Knows | believes Ahdia is asleep, because that is what she is told |  |
+| 100-2.2.b00.200.002 | move 18 7 | Fact | medical support only |  |
+| 100-2.2.b00.400.007 | move 18 7 | Speaks | months |  |
+| 100-2.2.b00.500.011 | move 18 7 | Relationship | gives it to her straight | Leah Turner |
+| 100-2.2.b00.600.011 | move 18 7 | Acts | waits with the kit, examines the knee, then the face |  |
 
-## Rulings (67)
+## Rulings (69)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -81,7 +85,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.025 | B-0219 | Ruled | Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided. | Leta Owolowo, Eidolon, The second march and riot |
 | 100-2.2.r00.900.026 | B-0220 | Ruled | What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening. | Eidolon's fear amplification, Firas Bacchus, The Go Squad, Firas's line on fear |
 | 100-2.2.r00.900.027 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Harding Kain, Dr. Jericho, Leta Owolowo, Eidolon |
-| 100-2.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is arrested on nothing |
+| 100-2.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is rounded up and held, Leah goes from moderate to involved |
 | 100-2.2.r03.900.029 | B-0301 | Ruled | The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum. | Tess Whitford, Isaiah Bennett, The squad's debate after the march |
 | 100-2.2.r03.900.030 | B-0318 | Ruled | Ruth should check on Ahdia; she cares about her. Ahdia puts on a brave face, says she's fine, and lies to Ruth. Hence the joking. (Replaces Claude's proposed beat in which nobody checks Ahdia.) | Ahdia Bacchus, Ahdia hides how bad she is |
 | 100-2.2.r00.900.031 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ben Bukowski, Leah Turner, The suit stripes, one colour per member |
@@ -110,17 +114,19 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.054 | B-0404 | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | Ahdia Bacchus, Tess Whitford, Leah Turner, The policeman's ball |
 | 100-2.2.r00.900.055 | B-0405 | Ruled | In the penthouse hall scene Ruth also tries to talk to Ryu about his crush on her (Ahdia). He gets uncomfortable, so the discomfort can be read ambiguously: the crush, or what he is hiding. ("her" read as Ahdia, per the ruled crush.) | Dr. Ryu Matsuda, Ahdia Bacchus, Ahdia's penthouse, Ahdia and Ryu's crush |
 | 100-2.2.r00.900.056 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ahdia Bacchus, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
-| 100-2.2.r00.900.057 | B-0415, changed in part by B-0416 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Leah Turner, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, The anonymous call to the squad is Ryu |
+| 100-2.2.r00.900.057 | B-0415, changed in part by B-0430 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Leah Turner, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, The anonymous call to the squad is Ryu |
 | 100-2.2.r00.900.058 | B-0417 | Ruled | At Ahdia's door Ruth does not know there is an emergency. She thinks Ahdia is sleeping, or at least that is what she is being told to believe, and she has no choice. (Said in the reader thread, answering why Ruth would not go in and find the empty bed; relayed by the coordinator.) | Ahdia Bacchus |
-| 100-2.2.r00.900.059 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.060 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.061 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.062 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.063 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.064 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.065 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.066 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.067 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r00.900.059 | B-0438 | Ruled | Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in. | Tess Whitford, Victor Hernandez, Leah Turner, The squad gets Leah out without Ahdia |
+| 100-2.2.r17.900.060 | B-0446 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ahdia Bacchus, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
+| 100-2.2.r00.900.061 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.062 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.063 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.064 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.065 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.066 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.067 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.068 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.069 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (69)
 

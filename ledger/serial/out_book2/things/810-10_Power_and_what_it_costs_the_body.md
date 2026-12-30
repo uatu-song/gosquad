@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (10)
+## In the ratified shots (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,6 +16,8 @@ Beats and rulings, not finished pages.
 | 810-10.2.b00.800.008 | rewind 3 | Theme | what the rewind took | Ahdia Bacchus |
 | 810-10.2.b00.800.009 | rewind 4 | Theme | nothing left | Ahdia Bacchus |
 | 810-10.2.b00.800.010 | hall afterward 8 | Theme | her number | Ahdia Bacchus |
+| 810-10.2.b00.800.011 | move 17 3a | Theme | what stepping in costs | Leah Turner |
+| 810-10.2.b00.800.012 | move 18 7 | Theme | months | Leah Turner |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 

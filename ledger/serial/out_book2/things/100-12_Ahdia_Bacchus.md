@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (101)
+## In the ratified shots (104)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -101,14 +101,17 @@ Beats and rulings, not finished pages.
 | 100-12.2.b00.860.007 | late night with Leah and Ahdia 2 | Makes a joke | more money than she can spend on all the slurpees and twizzlers she wants | Self-deprecating |
 | 100-12.2.b00.870.001 | late night with Leah and Ahdia 2 | Makes a pop culture reference | slurpees (Slurpee; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
 | 100-12.2.b00.870.002 | late night with Leah and Ahdia 2 | Makes a pop culture reference | twizzlers (Twizzlers; spoken, a joke) | Ahdia's pop culture references: spoken, a joke |
-| 100-12.2.b00.500.012 | move 17 4 | Relationship | the promise fails | Leah Turner |
+| 100-12.2.b00.500.012 | move 17 4 | Relationship | "A" in her contacts, the first name she can reach | Leah Turner |
 | 100-12.2.b00.610.007 | move 17 4 | Used | not there |  |
-| 100-12.2.b00.800.025 | move 17 4 | Theme | she is not where they think | Secrets and their cost |
 | 100-12.2.b00.610.008 | move 17 5 | Used | not there |  |
-| 100-12.2.b00.500.013 | move 17 5a | Relationship | he covers for her | Dr. Ryu Matsuda |
 | 100-12.2.b00.610.009 | move 17 5b | Used | said to be asleep |  |
+| 100-12.2.b00.610.010 | move 18 1 | Used | no answer |  |
+| 100-12.2.b00.210.002 | move 18 7 | Looks | exhausted |  |
+| 100-12.2.b00.230.008 | move 18 7 | Body | really spent |  |
+| 100-12.2.b00.600.013 | move 18 7 | Acts | comes out of her room |  |
+| 100-12.2.b00.800.025 | move 18 7 | Theme | it plays | Secrets and their cost |
 
-## Rulings (124)
+## Rulings (129)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -174,68 +177,73 @@ Beats and rulings, not finished pages.
 | 100-12.2.r00.900.060 | B-0405 | Ruled | In the penthouse hall scene Ruth also tries to talk to Ryu about his crush on her (Ahdia). He gets uncomfortable, so the discomfort can be read ambiguously: the crush, or what he is hiding. ("her" read as Ahdia, per the ruled crush.) | Dr. Ryu Matsuda, Ruth Carter, Ahdia's penthouse, Ahdia and Ryu's crush |
 | 100-12.2.r00.900.061 | B-0409 | Ruled | Leah's arrest is even cuttable, but it earns its place by showing Ahdia failing her team (the promise, then the call that rings out). | Leah Turner |
 | 100-12.2.r00.900.062 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
-| 100-12.2.r00.900.063 | B-0413, changed in part by B-0414 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Ben Bukowski, Tess Whitford, The Go Squad, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
-| 100-12.2.r00.900.064 | B-0415, changed in part by B-0416 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Leah Turner, Ruth Carter, The Go Squad, Ahdia's penthouse, The anonymous call to the squad is Ryu |
+| 100-12.2.r00.900.063 | B-0413, changed in part by B-0439 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Ben Bukowski, Tess Whitford, The Go Squad, THE POLICE, everything, Leah is rounded up and held, The cameras where Leah is held, The squad gets Leah out without Ahdia |
+| 100-12.2.r00.900.064 | B-0415, changed in part by B-0430 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Leah Turner, Ruth Carter, The Go Squad, Ahdia's penthouse, The anonymous call to the squad is Ryu |
 | 100-12.2.r00.900.065 | B-0416 | Ruled | "Curving" means avoiding: Ryu avoids Ahdia's ringing phone (does not answer it). This corrects Claude's reading in the previous entry; the anonymous tip and the changed timing stand. | Dr. Ryu Matsuda, The anonymous call to the squad is Ryu |
 | 100-12.2.r00.900.066 | B-0417 | Ruled | At Ahdia's door Ruth does not know there is an emergency. She thinks Ahdia is sleeping, or at least that is what she is being told to believe, and she has no choice. (Said in the reader thread, answering why Ruth would not go in and find the empty bed; relayed by the coordinator.) | Ruth Carter |
-| 100-12.2.r00.900.067 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | CR-7, Dr. Ryu Matsuda |
-| 100-12.2.r00.900.068 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ruth Carter, Exile Island |
-| 100-12.2.r00.900.069 | CF-0737, series | Ruled | A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27 | Geneva Windrow |
-| 100-12.2.r00.900.070 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Firas Bacchus, Bellatrix |
-| 100-12.2.r00.900.071 | CF-0763, series | Ruled | The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder. | Diana (Ahdia Prime), Geneva Windrow |
-| 100-12.2.r00.900.072 | CF-0765, series | Ruled | Extra-human by birth (daughter of two avatars); exists in one timeline only. |  |
-| 100-12.2.r00.900.073 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Dr. Ryu Matsuda |
-| 100-12.2.r00.900.074 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Korede Owolowo, Parkour and freerunning |
-| 100-12.2.r00.900.075 | MC-0001, series | Ruled | Translocation is FAERIS tech, never Ahdia's power. It costs no baseline. | Translocation (FAERIS), FAERIS |
-| 100-12.2.r00.900.076 | MC-0002, series | Ruled | In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power. | Translocation (FAERIS), FAERIS, The MCC |
-| 100-12.2.r00.900.077 | MC-0011, series | Ruled | Soft yes, set aside: each Seed carries its own power (Ahdia's is time; the Tamois Heart may be one). | The Hyper Seed, The Heart of Tamois |
-| 100-12.2.r00.900.078 | MC-0012, series | Ruled | Ahdia getting the Seed is a constant in every timeline. | Seed bonding, The Hyper Seed |
-| 100-12.2.r00.900.079 | MC-0013, series | Ruled | Ahdia's bonding is a constant. The word for it is constant. | Constants across timelines |
-| 100-12.2.r00.900.080 | MC-0016, series | Ruled | Each timeline Ahdia jumps from is erased; she exists in one timeline only, so there is no multiverse of her. | Time travel and timeline erasure |
-| 100-12.2.r00.900.081 | MC-0018, series | Ruled | The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything. | Time travel and timeline erasure |
-| 100-12.2.r00.900.082 | MC-0019, series | Ruled | How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light. | Time travel and timeline erasure |
-| 100-12.2.r00.900.083 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Dr. Ryu Matsuda |
-| 100-12.2.r00.900.084 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun |
-| 100-12.2.r00.900.085 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | The Go Squad, The MCC |
-| 100-12.2.r00.900.086 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ruth Carter |
-| 100-12.2.r00.900.087 | LC-0012, series | Ruled | Book 2: Ahdia works from here and teleports to the team. | The MCC |
-| 100-12.2.r00.900.088 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ruth Carter |
-| 100-12.2.r00.900.089 | LC-0017, series | Ruled | Ahdia is stranded here by the end of Book 4 (Joe, as a question). | The Between |
-| 100-12.2.r00.900.090 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia's penthouse, The MCC |
-| 100-12.2.r00.900.091 | PW-0001, series | Ruled | She does not teleport herself. FAERIS moves her. | Translocation (FAERIS), FAERIS |
-| 100-12.2.r00.900.092 | PW-0002, series | Ruled | Live through Book 2. The team knows; CADENS does not. | Time power, CADENS |
-| 100-12.2.r00.900.093 | PW-0003, series | Ruled | In Book 2 she keeps using it and hides it better. | Time power |
-| 100-12.2.r00.900.094 | PW-0004, series | Ruled | Far better control of the same powers than Ahdia-5. | Diana (Ahdia Prime), Time power |
-| 100-12.2.r00.900.095 | PW-0006, series | Ruled | Ahdia-5 is stopped from going back by Diana. | Time travel and timeline erasure, Diana (Ahdia Prime) |
-| 100-12.2.r00.900.096 | RL-0198 | Ruled | She extorts him for treatments and intel. | Dr. Ryu Matsuda, CR-7 |
-| 100-12.2.r00.900.097 | RL-0205, series | Ruled | Marked by being her parent, in a different way than Bellatrix is. | Faraz Bacchus, Bellatrix |
-| 100-12.2.r00.900.098 | HL-0001 | Ruled | End of Book 2: exhausted from overwork, not in medical peril. She does not collapse. |  |
-| 100-12.2.r00.900.099 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ruth Carter |
-| 100-12.2.r00.900.100 | HL-0005, series | Ruled | Her number falls by a fraction of what remains with each use; only treatment raises it. |  |
-| 100-12.2.r00.900.101 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | CR-7, Dr. Ryu Matsuda |
-| 100-12.2.r00.900.102 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Firas Bacchus, Grief and how to carry it, Exile Island |
-| 100-12.2.r00.900.103 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Geneva Windrow, Geneva's assassination |
-| 100-12.2.r00.900.104 | TM-0001, series | Ruled | The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel. | Geneva Windrow, Event: First timeline: Geneva is killed and the world goes into chaos, Event: First timeline: Ahdia stumbles on time travel |
-| 100-12.2.r00.900.105 | TM-0006, series | Ruled | Prime, older and wiser, prevents the murder again and advises Ahdia-3. The second utopia rises and falls. | Diana (Ahdia Prime), Event: Third timeline: Prime prevents the murder again and advises Ahdia-3, Event: Third timeline: the second utopia rises and falls |
-| 100-12.2.r00.900.106 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Geneva Windrow, Diana (Ahdia Prime), Event: Ours: Diana lets Geneva die and stops Ahdia from going back |
-| 100-12.2.r00.900.107 | TM-0011, series | Ruled | A timeline is erased the moment Ahdia jumps from it. |  |
-| 100-12.2.r00.900.108 | TM-0013, series | Ruled | Ahdia bonds with the Seed in every timeline. | The Hyper Seed, Event: Ahdia bonds with the Seed, in every timeline |
-| 100-12.2.r00.900.109 | K-0488 | Ruled | CHR-AHDIA: knows. It is hers. | Ahdia secret campaign |
-| 100-12.2.r00.900.110 | K-0509 | Ruled | CHR-AHDIA: does-not-know. Prime is acting on our Ahdia's timeline without her knowing | Ahdia prime exists, Diana (Ahdia Prime) |
-| 100-12.2.r00.900.111 | K-0510, series | Ruled | READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled. | Geneva is Bellatrix, Bellatrix, Diana (Ahdia Prime) |
-| 100-12.2.r00.900.112 | T-0589 | Ruled | Ahdia keeps using her power and acting through Book 2, hidden. | Ahdia secret campaign |
-| 100-12.2.r00.900.113 | T-0606 | Ruled | The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Geneva's assassination |
-| 100-12.2.r00.900.114 | T-0610 | Ruled | Series-wide. Everyone else has infinite parallel selves; Ahdia has only one per attempt to change the past. This Ahdia is the fifth. | Ahdia iterations |
-| 100-12.2.r00.900.115 | T-0648, series | Ruled | Prime = the first Ahdia; nobody stopped her. Diana = Ahdia Prime. | Ahdia iterations, Diana (Ahdia Prime) |
-| 100-12.2.r00.900.116 | T-0649, series | Ruled | Ahdia-2 timeline: first utopia. | Ahdia iterations |
-| 100-12.2.r00.900.117 | T-0650, series | Ruled | Ahdia-3 timeline: second utopia. Prime advises the younger Ahdia. | Ahdia iterations, Diana (Ahdia Prime) |
-| 100-12.2.r00.900.118 | T-0651, series | Ruled | Ahdia-4 timeline: third utopia. | Ahdia iterations |
-| 100-12.2.r00.900.119 | T-0652, series | Ruled | The series timeline. Diana lets the shooting happen and stops our Ahdia from going back. | Ahdia iterations, Diana (Ahdia Prime) |
-| 100-12.2.r00.900.120 | T-0655, series | Ruled | The timeline she leaves is erased. Only one timeline with Ahdia exists at a time. | Ahdia iterations |
-| 100-12.2.r00.900.121 | T-0694, series | Ruled | Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder). | Ahdia iterations, The Hyper Seed, Geneva Windrow |
-| 100-12.2.r00.900.122 | T-0695, series | Ruled | Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant. | Geneva's assassination, The Hyper Seed |
-| 100-12.2.r00.900.123 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Bellatrix, Geneva Windrow, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
-| 100-12.2.r00.900.124 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ruth Carter, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-12.2.r00.900.067 | B-0428, changed in part by B-0431 | Ruled | Leah calls Ahdia because Ahdia's name is "A" in her contacts and her hands are tied. The phone is in her own shoe and she has to rely on her fellow detainees to help her get it out. Replaces the money reason for not calling Victor. | Leah Turner, Victor Hernandez, The people held with Leah, The two marchers who get Leah's phone out |
+| 100-12.2.r00.900.068 | B-0431, changed in part by B-0447 | Ruled | Nobody calls Ben. After the first ring to Ahdia the cops confiscate the phone, so there is no voicemail and no second call. The detention is to be made a dire situation. | Leah Turner, Ben Bukowski, THE POLICE, everything |
+| 100-12.2.r00.900.069 | B-0436 | Ruled | When Leah is brought home, Ahdia can come out of her room looking exhausted. It plays because she teleports (she can be back in the room). | Leah Turner |
+| 100-12.2.r17.900.070 | B-0446 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
+| 100-12.2.r00.900.071 | B-0447 | Ruled | Ahdia's phone should ring more than once before the cops confiscate Leah's phone ("right" read as "ring"). Changes the single ring of the earlier ruling. | Leah Turner, THE POLICE, everything |
+| 100-12.2.r00.900.072 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | CR-7, Dr. Ryu Matsuda |
+| 100-12.2.r00.900.073 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ruth Carter, Exile Island |
+| 100-12.2.r00.900.074 | CF-0737, series | Ruled | A teen when she arrives on Earth, a few years older than Ahdia; so about 30 when Ahdia is 27 | Geneva Windrow |
+| 100-12.2.r00.900.075 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Firas Bacchus, Bellatrix |
+| 100-12.2.r00.900.076 | CF-0763, series | Ruled | The first Ahdia. Nobody stopped her from finding she could go back to prevent Geneva's murder. | Diana (Ahdia Prime), Geneva Windrow |
+| 100-12.2.r00.900.077 | CF-0765, series | Ruled | Extra-human by birth (daughter of two avatars); exists in one timeline only. |  |
+| 100-12.2.r00.900.078 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Dr. Ryu Matsuda |
+| 100-12.2.r00.900.079 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Korede Owolowo, Parkour and freerunning |
+| 100-12.2.r00.900.080 | MC-0001, series | Ruled | Translocation is FAERIS tech, never Ahdia's power. It costs no baseline. | Translocation (FAERIS), FAERIS |
+| 100-12.2.r00.900.081 | MC-0002, series | Ruled | In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power. | Translocation (FAERIS), FAERIS, The MCC |
+| 100-12.2.r00.900.082 | MC-0011, series | Ruled | Soft yes, set aside: each Seed carries its own power (Ahdia's is time; the Tamois Heart may be one). | The Hyper Seed, The Heart of Tamois |
+| 100-12.2.r00.900.083 | MC-0012, series | Ruled | Ahdia getting the Seed is a constant in every timeline. | Seed bonding, The Hyper Seed |
+| 100-12.2.r00.900.084 | MC-0013, series | Ruled | Ahdia's bonding is a constant. The word for it is constant. | Constants across timelines |
+| 100-12.2.r00.900.085 | MC-0016, series | Ruled | Each timeline Ahdia jumps from is erased; she exists in one timeline only, so there is no multiverse of her. | Time travel and timeline erasure |
+| 100-12.2.r00.900.086 | MC-0018, series | Ruled | The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything. | Time travel and timeline erasure |
+| 100-12.2.r00.900.087 | MC-0019, series | Ruled | How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light. | Time travel and timeline erasure |
+| 100-12.2.r00.900.088 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Dr. Ryu Matsuda |
+| 100-12.2.r00.900.089 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, TRIOMF, Bellatrix, TRIOMF and what Kain runs through it, everything, The mini sun |
+| 100-12.2.r00.900.090 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | The Go Squad, The MCC |
+| 100-12.2.r00.900.091 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ruth Carter |
+| 100-12.2.r00.900.092 | LC-0012, series | Ruled | Book 2: Ahdia works from here and teleports to the team. | The MCC |
+| 100-12.2.r00.900.093 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ruth Carter |
+| 100-12.2.r00.900.094 | LC-0017, series | Ruled | Ahdia is stranded here by the end of Book 4 (Joe, as a question). | The Between |
+| 100-12.2.r00.900.095 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia's penthouse, The MCC |
+| 100-12.2.r00.900.096 | PW-0001, series | Ruled | She does not teleport herself. FAERIS moves her. | Translocation (FAERIS), FAERIS |
+| 100-12.2.r00.900.097 | PW-0002, series | Ruled | Live through Book 2. The team knows; CADENS does not. | Time power, CADENS |
+| 100-12.2.r00.900.098 | PW-0003, series | Ruled | In Book 2 she keeps using it and hides it better. | Time power |
+| 100-12.2.r00.900.099 | PW-0004, series | Ruled | Far better control of the same powers than Ahdia-5. | Diana (Ahdia Prime), Time power |
+| 100-12.2.r00.900.100 | PW-0006, series | Ruled | Ahdia-5 is stopped from going back by Diana. | Time travel and timeline erasure, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.101 | RL-0198 | Ruled | She extorts him for treatments and intel. | Dr. Ryu Matsuda, CR-7 |
+| 100-12.2.r00.900.102 | RL-0205, series | Ruled | Marked by being her parent, in a different way than Bellatrix is. | Faraz Bacchus, Bellatrix |
+| 100-12.2.r00.900.103 | HL-0001 | Ruled | End of Book 2: exhausted from overwork, not in medical peril. She does not collapse. |  |
+| 100-12.2.r00.900.104 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ruth Carter |
+| 100-12.2.r00.900.105 | HL-0005, series | Ruled | Her number falls by a fraction of what remains with each use; only treatment raises it. |  |
+| 100-12.2.r00.900.106 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | CR-7, Dr. Ryu Matsuda |
+| 100-12.2.r00.900.107 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Firas Bacchus, Grief and how to carry it, Exile Island |
+| 100-12.2.r00.900.108 | HL-0008 | Ruled | Book 2: looks down and out after Geneva's assassination. It is a cover. | Geneva Windrow, Geneva's assassination |
+| 100-12.2.r00.900.109 | TM-0001, series | Ruled | The only timeline at first. Geneva is killed; the world goes into chaos; Ahdia stumbles on time travel. | Geneva Windrow, Event: First timeline: Geneva is killed and the world goes into chaos, Event: First timeline: Ahdia stumbles on time travel |
+| 100-12.2.r00.900.110 | TM-0006, series | Ruled | Prime, older and wiser, prevents the murder again and advises Ahdia-3. The second utopia rises and falls. | Diana (Ahdia Prime), Event: Third timeline: Prime prevents the murder again and advises Ahdia-3, Event: Third timeline: the second utopia rises and falls |
+| 100-12.2.r00.900.111 | TM-0009, series | Ruled | Ours. Diana lets Geneva die and stops Ahdia-5 from going back. | Geneva Windrow, Diana (Ahdia Prime), Event: Ours: Diana lets Geneva die and stops Ahdia from going back |
+| 100-12.2.r00.900.112 | TM-0011, series | Ruled | A timeline is erased the moment Ahdia jumps from it. |  |
+| 100-12.2.r00.900.113 | TM-0013, series | Ruled | Ahdia bonds with the Seed in every timeline. | The Hyper Seed, Event: Ahdia bonds with the Seed, in every timeline |
+| 100-12.2.r00.900.114 | K-0488 | Ruled | CHR-AHDIA: knows. It is hers. | Ahdia secret campaign |
+| 100-12.2.r00.900.115 | K-0509 | Ruled | CHR-AHDIA: does-not-know. Prime is acting on our Ahdia's timeline without her knowing | Ahdia prime exists, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.116 | K-0510, series | Ruled | READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled. | Geneva is Bellatrix, Bellatrix, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.117 | T-0589 | Ruled | Ahdia keeps using her power and acting through Book 2, hidden. | Ahdia secret campaign |
+| 100-12.2.r00.900.118 | T-0606 | Ruled | The team and Ahdia have a settled way of working by the start of Book 2. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, Geneva's assassination |
+| 100-12.2.r00.900.119 | T-0610 | Ruled | Series-wide. Everyone else has infinite parallel selves; Ahdia has only one per attempt to change the past. This Ahdia is the fifth. | Ahdia iterations |
+| 100-12.2.r00.900.120 | T-0648, series | Ruled | Prime = the first Ahdia; nobody stopped her. Diana = Ahdia Prime. | Ahdia iterations, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.121 | T-0649, series | Ruled | Ahdia-2 timeline: first utopia. | Ahdia iterations |
+| 100-12.2.r00.900.122 | T-0650, series | Ruled | Ahdia-3 timeline: second utopia. Prime advises the younger Ahdia. | Ahdia iterations, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.123 | T-0651, series | Ruled | Ahdia-4 timeline: third utopia. | Ahdia iterations |
+| 100-12.2.r00.900.124 | T-0652, series | Ruled | The series timeline. Diana lets the shooting happen and stops our Ahdia from going back. | Ahdia iterations, Diana (Ahdia Prime) |
+| 100-12.2.r00.900.125 | T-0655, series | Ruled | The timeline she leaves is erased. Only one timeline with Ahdia exists at a time. | Ahdia iterations |
+| 100-12.2.r00.900.126 | T-0694, series | Ruled | Ahdia bonding with the Seed is a constant in every timeline, like Geneva's murder. TERM RULE: do not use 'nexus' in the books or notes; say 'constant' (Joe's own word for Geneva's murder). | Ahdia iterations, The Hyper Seed, Geneva Windrow |
+| 100-12.2.r00.900.127 | T-0695, series | Ruled | Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant. | Geneva's assassination, The Hyper Seed |
+| 100-12.2.r00.900.128 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Bellatrix, Geneva Windrow, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 100-12.2.r00.900.129 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ruth Carter, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (6)
 
@@ -247,9 +255,3 @@ Beats and rulings, not finished pages.
 | 100-12.2.v00.800.002 | PROVISIONAL move 8 6 | Theme | spent what she had left | Power and what it costs the body |
 | 100-12.2.v00.610.001 | PROVISIONAL move 9 4 | Used | behind her door |  |
 | 100-12.2.v00.610.002 | PROVISIONAL move 11 5 | Used |  |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-12.2.p00.610.001 | PROPOSED move 18 1 | Used | no answer |  |

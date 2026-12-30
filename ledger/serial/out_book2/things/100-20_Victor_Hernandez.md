@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (34)
+## In the ratified shots (52)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -38,10 +38,28 @@ Beats and rulings, not finished pages.
 | 100-20.2.b00.500.008 | dress-up 2 | Relationship | like a father | Korede Owolowo |
 | 100-20.2.b00.600.006 | dress-up 2 | Acts | fits Korede into his own tux, a lesson in the tie |  |
 | 100-20.2.b00.610.002 | move 15 1 | Used | the tux is his |  |
-| 100-20.2.b00.610.003 | move 17 3a | Used | she bailed him out here |  |
-| 100-20.2.b00.610.004 | move 17 4 | Used | runs a non-profit |  |
+| 100-20.2.b00.220.001 | move 18 3 | Wears | the old suit, visor on infrared |  |
+| 100-20.2.b00.600.007 | move 18 3 | Acts | comes down through the smoke and finds Leah |  |
+| 100-20.2.b00.210.001 | move 18 3a | Looks | a grin, the first thing she sees through it |  |
+| 100-20.2.b00.400.006 | move 18 3a | Speaks | "Sable.", "Crimson Sable.", "Oh, okay Battle-Leah. Maybe I should change it to Victory Man or something." |  |
+| 100-20.2.b00.500.009 | move 18 3a | Relationship | a long kiss | Leah Turner |
+| 100-20.2.b00.600.008 | move 18 3a | Acts | kisses her, puts her visor on her head |  |
+| 100-20.2.b00.860.002 | move 18 3a | Makes a joke | Maybe I should change it to Victory Man or something. | Self-deprecating |
+| 100-20.2.b00.300.001 | move 18 3b | Uses ability | on infrared, in the smoke | Tess Whitford, Hand to hand fighting |
+| 100-20.2.b00.330.001 | move 18 3b | Hand-to-hand move | drop the handful one at a time | Knockout, method not shown |
+| 100-20.2.b00.500.010 | move 18 3b | Relationship | the two of them, nobody else | Tess Whitford |
+| 100-20.2.b00.600.009 | move 18 3b | Acts | drop the cops one at a time | Tess Whitford |
+| 100-20.2.b00.330.002 | move 18 3c | Hand-to-hand move | knocks him out | Knockout, method not shown |
+| 100-20.2.b00.400.007 | move 18 3c | Speaks | "And they say chivalry was dead." |  |
+| 100-20.2.b00.500.011 | move 18 3c | Relationship | he answers for the punch | Leah Turner |
+| 100-20.2.b00.600.010 | move 18 3c | Acts | isolates the cop who punched Leah and knocks him out |  |
+| 100-20.2.b00.620.003 | move 18 3c | Knows | which one, he has seen her face |  |
+| 100-20.2.b00.860.003 | move 18 3c | Makes a joke | And they say chivalry was dead. | Gallows humor |
+| 100-20.2.b00.600.011 | move 18 4 | Acts | cuts her ties, then the next person's, and hands over the knife |  |
+| 100-20.2.b00.800.004 | move 18 4 | Theme | cannot carry one out past the rest | Team and chosen family |
+| 100-20.2.b00.600.012 | move 18 6 | Acts | take her out | Tess Whitford |
 
-## Rulings (28)
+## Rulings (40)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -62,8 +80,8 @@ Beats and rulings, not finished pages.
 | 100-20.2.r00.900.015 | B-0205 | Ruled | Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover. | Ruth Carter, The Go Squad, Leah Turner, Leta Owolowo |
 | 100-20.2.r00.900.016 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Leah Turner, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
 | 100-20.2.r00.900.017 | B-0229 | Ruled | Super strength is not part of the squad's act in Book 2; in particular, no hand closing on and crushing a gun barrel. Victor's power is shown another way (Book 1 21:179 has him call it momentum based). | The Go Squad, Ahdia caused the squad's "powers" |
-| 100-20.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is arrested on nothing |
-| 100-20.2.r03.900.019 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Ben Bukowski, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), Leah is arrested on nothing |
+| 100-20.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is rounded up and held, Leah goes from moderate to involved |
+| 100-20.2.r03.900.019 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Ben Bukowski, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), Leah is rounded up and held |
 | 100-20.2.r00.900.020 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Leah Turner, Ben Bukowski, Victor and Leah, The police station (desk, lobby, interview room, steps), Leah bails Victor out of holding |
 | 100-20.2.r00.900.021 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
 | 100-20.2.r00.900.022 | B-0359 | Ruled | On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, Ben Bukowski, Tess Whitford, Leah Turner, Dr. Ryu Matsuda |
@@ -71,8 +89,20 @@ Beats and rulings, not finished pages.
 | 100-20.2.r00.900.024 | B-0401 | Ruled | The Leah and Ahdia late-night chat comes before move 17 and holds a promise: Ahdia says she will be there for everyone, Leah included; if they are ever in trouble they can always count on her; something about having more money than she can spend on all the slurpees and twizzlers she wants. So at the station Leah, instead of calling Victor (no money, a non-profit operator), thinks she chooses wisely and calls Ahdia. No dice. | Leah Turner, Ahdia Bacchus, The police station (desk, lobby, interview room, steps), Ahdia's promise that they can always count on her, Twizzlers |
 | 100-20.2.r00.900.025 | B-0408, changed in part by B-0410 | Ruled | Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise). | Leah Turner, THE POLICE, everything, Officer Webb, The kettle and the pile, The police station (desk, lobby, interview room, steps) |
 | 100-20.2.r00.900.026 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Leah Turner, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
-| 100-20.2.r00.900.027 | B-0413, changed in part by B-0414 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
-| 100-20.2.r00.900.028 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
+| 100-20.2.r00.900.027 | B-0413, changed in part by B-0439 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is rounded up and held, The cameras where Leah is held, The squad gets Leah out without Ahdia |
+| 100-20.2.r00.900.028 | B-0422, changed in part by B-0424 | Ruled | When Victor reaches Leah in the rescue: "Victor?" Leah manages. "Sable," he says before kissing her long and deep. "Crimson Sable." She is equal parts relieved and breathless as she says, "Really? That's your line?" (Joe's own wording; placed by Claude at the moment he finds her.) | Leah Turner, The squad gets Leah out without Ahdia |
+| 100-20.2.r00.900.029 | B-0423 | Ruled | In the rescue the squad use smoke bombs and infrared, their trademark move. No one sees them. | Leah Turner, The Go Squad, The squad's infrared goggles, Smoke grenades, The squad gets Leah out without Ahdia, Smoke and infrared, the trademark move |
+| 100-20.2.r00.900.030 | B-0424, changed in part by B-0425 | Ruled | Leah's reply changes from "Really? That's your line?" to "That codename sucks." She is saying something her feelings don't match; that is the joke in that moment. | Leah Turner, "That codename sucks" |
+| 100-20.2.r00.900.031 | B-0425, changed in part by B-0426 | Ruled | After her line Victor smiles, and Leah only sees it after he slides her visor onto her head. (So he brought her visor into the smoke.) | Leah Turner, HUD visor, Ryu's presentation |
+| 100-20.2.r00.900.032 | B-0426, changed in part by B-0427 | Ruled | After her codename line, visor on her head, Victor says with a grin: "Oh, okay Battle-Leah. Maybe I should change it to Victory Man or something." (Joe quotes her line here as "The codename sucks."; B-0424 has "That codename sucks."; not settled which.) | Leah Turner, HUD visor, "That codename sucks" |
+| 100-20.2.r00.900.033 | B-0427 | Ruled | Leah's line is "That codename sucks.", not "The". | Leah Turner, "That codename sucks" |
+| 100-20.2.r00.900.034 | B-0428, changed in part by B-0431 | Ruled | Leah calls Ahdia because Ahdia's name is "A" in her contacts and her hands are tied. The phone is in her own shoe and she has to rely on her fellow detainees to help her get it out. Replaces the money reason for not calling Victor. | Leah Turner, Ahdia Bacchus, The people held with Leah, The two marchers who get Leah's phone out |
+| 100-20.2.r00.900.035 | B-0438 | Ruled | Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in. | Ruth Carter, Tess Whitford, Leah Turner, The squad gets Leah out without Ahdia |
+| 100-20.2.r00.900.036 | B-0441, changed in part by B-0444 | Ruled | The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.) | Tess Whitford, Leah Turner, THE POLICE, everything, The people held with Leah, The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her |
+| 100-20.2.r00.900.037 | B-0444 | Ruled | Before knocking out the cop who punched Leah, Victor says: "And they say chivalry was dead." | Leah Turner, THE POLICE, everything, The cop who takes Leah's phone and punches her |
+| 100-20.2.r00.900.038 | B-0445 | Ruled | The "this is what I meant" exchange between Leah and Victor is cut. Too on the nose. | Leah Turner |
+| 100-20.2.r17.900.039 | B-0446 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Leah Turner, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
+| 100-20.2.r00.900.040 | PW-0040, series | Ruled | Rebar is not Victor's signature. It was what he used in Book 1; later books need not give it to him. | Ahdia caused the squad's "powers", Crimson Sable's rebar staff |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (19)
 
@@ -97,20 +127,3 @@ Beats and rulings, not finished pages.
 | 100-20.2.v00.800.001 | PROVISIONAL move 9 6b | Theme | the two who disagree loudest move as one thing | Ben Bukowski, Team and chosen family |
 | 100-20.2.v00.500.003 | PROVISIONAL move 9 6c | Relationship | at her side from here on | Ruth Carter |
 | 100-20.2.v00.600.004 | PROVISIONAL move 9 6c | Acts | lands next to Ruth and stays there |  |
-
-## PROPOSED beats, not ratified, not in any total (12)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-20.2.p00.220.001 | PROPOSED move 18 4 | Wears | the old suit |  |
-| 100-20.2.p00.300.001 | PROPOSED move 18 4 | Uses ability | up the outside of the building and in through a window | Parkour and freerunning |
-| 100-20.2.p00.320.001 | PROPOSED move 18 4 | Parkour move | up the outside of the building | Climb |
-| 100-20.2.p00.600.001 | PROPOSED move 18 4 | Acts | infiltrates |  |
-| 100-20.2.p00.500.001 | PROPOSED move 18 5 | Relationship | neither of them makes a joke | Leah Turner |
-| 100-20.2.p00.600.002 | PROPOSED move 18 5 | Acts | stands in the doorway |  |
-| 100-20.2.p00.300.002 | PROPOSED move 18 6 | Uses ability | window to ledge to the next roof | Leah Turner, Parkour and freerunning |
-| 100-20.2.p00.320.002 | PROPOSED move 18 6 | Parkour move | window to ledge to the next roof | Leap or jump |
-| 100-20.2.p00.600.003 | PROPOSED move 18 6 | Acts | go out the way he came in | Leah Turner |
-| 100-20.2.p00.400.001 | PROPOSED move 18 7 | Speaks | the thing about the two of them |  |
-| 100-20.2.p00.500.002 | PROPOSED move 18 7 | Relationship | she cuts across it | Leah Turner |
-| 100-20.2.p00.600.004 | PROPOSED move 18 7 | Acts | keeps up |  |

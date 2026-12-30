@@ -19,10 +19,3 @@ Beats and rulings, not finished pages.
 | 410-P11.2.v00.610.003 | PROVISIONAL move 10 5 | Used | a parapet |  |
 | 410-P11.2.v00.610.004 | PROVISIONAL move 11 6 | Used |  |  |
 | 410-P11.2.v00.610.005 | PROVISIONAL move 11 7 | Used |  |  |
-
-## PROPOSED beats, not ratified, not in any total (2)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 410-P11.2.p00.610.001 | PROPOSED move 18 6 | Used | the next roof |  |
-| 410-P11.2.p00.610.002 | PROPOSED move 18 7 | Used | far enough away |  |

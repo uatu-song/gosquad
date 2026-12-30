@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (36)
+## In the ratified shots (40)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -40,8 +40,12 @@ Beats and rulings, not finished pages.
 | 820-1.2.b00.650.032 | move 15 3 | Occurs | I get that a lot (Deadpan and dry wit) | Korede Owolowo |
 | 820-1.2.b00.650.033 | move 16 1 | Occurs | I'm a veteran holding his cheque (Deadpan and dry wit) | Ben Bukowski |
 | 820-1.2.b00.650.034 | move 16 4 | Occurs | Mr. Bukowski. You work for me (Deadpan and dry wit) | Harding Kain |
-| 820-1.2.b00.650.035 | move 17 3 | Occurs | We'll figure that out (Gallows humor) | The cops who arrest and book Leah |
+| 820-1.2.b00.650.035 | move 17 4b | Occurs | Your mom. I wanted to tell her what an outstanding job her Hitler youth son is doing, protecting and serving. (Sarcasm) | Leah Turner |
 | 820-1.2.b00.650.036 | move 17 5b | Occurs | she's real sleepy (Awkwardness) | Dr. Ryu Matsuda |
+| 820-1.2.b00.650.037 | move 18 2 | Occurs | wanting his shift back (Comic irony) | Ben Bukowski |
+| 820-1.2.b00.650.038 | move 18 3a | Occurs | That codename sucks. (Deadpan and dry wit) | Leah Turner |
+| 820-1.2.b00.650.039 | move 18 3a | Occurs | Maybe I should change it to Victory Man or something. (Self-deprecating) | Victor Hernandez |
+| 820-1.2.b00.650.040 | move 18 3c | Occurs | And they say chivalry was dead. (Gallows humor) | Victor Hernandez |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
@@ -52,9 +56,3 @@ Beats and rulings, not finished pages.
 | 820-1.2.v00.650.003 | PROVISIONAL move 9 6b | Occurs | a good way to break an ankle before anybody needs them (Deadpan and dry wit) | Ben Bukowski |
 | 820-1.2.v00.650.004 | PROVISIONAL move 10 3a | Occurs | And tell Ms. Whitford I say hello (Deadpan and dry wit) | Director Harriet Bourn |
 | 820-1.2.v00.650.005 | PROVISIONAL move 10 4 | Occurs | Federal partners thanked and shown the door (Satire (police, media, politics, bureaucracy)) | The narration, as a joke teller |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 820-1.2.p00.650.001 | PROPOSED move 18 2 | Occurs | every cop in the building comes to look (Comic irony) | The narration, as a joke teller |

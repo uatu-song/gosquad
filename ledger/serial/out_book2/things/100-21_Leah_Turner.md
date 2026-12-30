@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (87)
+## In the ratified shots (106)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -73,28 +73,47 @@ Beats and rulings, not finished pages.
 | 100-21.2.b00.500.014 | late night with Leah and Ahdia 2 | Relationship | a promise | Ahdia Bacchus |
 | 100-21.2.b00.500.015 | move 16 7 | Relationship | without a word | Ben Bukowski |
 | 100-21.2.b00.600.016 | move 16 7 | Acts | holds her phone out without a word |  |
-| 100-21.2.b00.610.006 | move 17 1 | Used | the woman holding a phone out in the clip |  |
-| 100-21.2.b00.400.011 | move 17 2 | Speaks | gives some of it back |  |
-| 100-21.2.b00.500.016 | move 17 2 | Relationship | she got him to talk | The cop who complains about his overtime |
-| 100-21.2.b00.240.001 | move 17 2a | Mind | anger |  |
-| 100-21.2.b00.600.017 | move 17 2a | Acts | turns at the name and reacts angrily at him, what she says or does is not set, not a blow |  |
-| 100-21.2.b00.620.003 | move 17 2a | Knows | he killed Isaiah Bennett |  |
-| 100-21.2.b00.400.012 | move 17 3 | Speaks | "For what?" |  |
-| 100-21.2.b00.600.018 | move 17 3 | Acts | does not fight, goes in cuffs |  |
-| 100-21.2.b00.620.004 | move 17 3 | Knows | she could put any of them through a wall and cannot |  |
-| 100-21.2.b00.800.005 | move 17 3 | Theme | she does not use what she has | Choosing what to do with power |
-| 100-21.2.b00.230.002 | move 17 3a | Body | held for hours |  |
-| 100-21.2.b00.230.003 | move 17 4 | Body | cuffed, folds herself through her own arms |  |
-| 100-21.2.b00.240.002 | move 17 4 | Mind | thinks she is choosing wisely |  |
-| 100-21.2.b00.500.017 | move 17 4 | Relationship | the promise fails | Ahdia Bacchus |
-| 100-21.2.b00.600.019 | move 17 4 | Acts | lifts her legs over her cuffed wrists, gets to a phone and sneaks a call to Ahdia, not Victor (Joe: maybe) |  |
-| 100-21.2.b00.620.005 | move 17 4 | Knows | Victor has no money |  |
-| 100-21.2.b00.600.020 | move 17 4a | Acts | steps back through her arms, hands behind her again, sitting exactly as they left her |  |
-| 100-21.2.b00.800.006 | move 17 4a | Theme | so they suspect nothing | Secrets and their cost |
-| 100-21.2.b00.400.013 | move 17 5 | Speaks | on the voicemail, where she is |  |
-| 100-21.2.b00.230.004 | move 17 6 | Body | still in that room when the move ends |  |
+| 100-21.2.b00.220.005 | move 17 2 | Wears | civilian clothes, no suit, no mask |  |
+| 100-21.2.b00.240.001 | move 17 2 | Mind | cannot stand by and watch |  |
+| 100-21.2.b00.600.017 | move 17 2 | Acts | sees the demonstration being broken up |  |
+| 100-21.2.b00.800.005 | move 17 2 | Theme | cannot stand by and watch | Choosing what to do with power |
+| 100-21.2.b00.400.011 | move 17 2a | Speaks | tells him to stop |  |
+| 100-21.2.b00.600.018 | move 17 2a | Acts | gets between a cop and somebody on the ground |  |
+| 100-21.2.b00.800.006 | move 17 2a | Theme | steps in | Choosing what to do with power |
+| 100-21.2.b00.220.006 | move 17 3 | Wears | bare-faced |  |
+| 100-21.2.b00.300.002 | move 17 3 | Uses ability | could put him through a wall |  |
+| 100-21.2.b00.310.001 | move 17 3 | Ability limit | in the open, bare-faced, outnumbered |  |
+| 100-21.2.b00.600.019 | move 17 3 | Acts | does not use her strength |  |
+| 100-21.2.b00.800.007 | move 17 3 | Theme | she does not use what she has | Choosing what to do with power |
+| 100-21.2.b00.230.002 | move 17 3a | Body | stomped, a baton across the knee |  |
+| 100-21.2.b00.800.008 | move 17 3a | Theme | what stepping in costs | Power and what it costs the body |
+| 100-21.2.b00.610.006 | move 17 3b | Used | among the marchers |  |
+| 100-21.2.b00.230.003 | move 17 4 | Body | hands tied, knee jacked up |  |
+| 100-21.2.b00.310.002 | move 17 4 | Ability limit | cannot step her legs over her tied wrists now |  |
+| 100-21.2.b00.500.016 | move 17 4 | Relationship | "A" in her contacts, the first name she can reach | Ahdia Bacchus |
+| 100-21.2.b00.600.020 | move 17 4 | Acts | sneaks a call to Ahdia |  |
+| 100-21.2.b00.230.004 | move 17 4b | Body | her knee pressed, punched in the face |  |
+| 100-21.2.b00.400.012 | move 17 4b | Speaks | "Your mom. I wanted to tell her what an outstanding job her Hitler youth son is doing, protecting and serving." |  |
+| 100-21.2.b00.620.003 | move 17 4b | Knows | it invites more pain |  |
+| 100-21.2.b00.800.009 | move 17 4b | Theme | she knew what it would bring | Choosing what to do with power |
+| 100-21.2.b00.860.004 | move 17 4b | Makes a joke | Your mom. I wanted to tell her what an outstanding job her Hitler youth son is doing, protecting and serving. | Sarcasm |
+| 100-21.2.b00.610.007 | move 17 4c | Used | in the line for the first bus |  |
+| 100-21.2.b00.230.005 | move 18 3 | Body | cannot stand |  |
+| 100-21.2.b00.620.004 | move 18 3 | Knows | not who has her |  |
+| 100-21.2.b00.240.002 | move 18 3a | Mind | relieved and breathless, says what her feelings do not match |  |
+| 100-21.2.b00.400.013 | move 18 3a | Speaks | "Victor?", "That codename sucks." |  |
+| 100-21.2.b00.500.017 | move 18 3a | Relationship | a long kiss | Victor Hernandez |
+| 100-21.2.b00.800.010 | move 18 3a | Theme | says something her feelings do not match | Avoidance vs action |
+| 100-21.2.b00.860.005 | move 18 3a | Makes a joke | That codename sucks. | Deadpan and dry wit |
+| 100-21.2.b00.500.018 | move 18 3c | Relationship | he answers for the punch | Victor Hernandez |
+| 100-21.2.b00.610.008 | move 18 3c | Used | he has seen her face |  |
+| 100-21.2.b00.610.009 | move 18 4 | Used | her ties are cut first |  |
+| 100-21.2.b00.610.010 | move 18 6 | Used | the third |  |
+| 100-21.2.b00.230.006 | move 18 7 | Body | the knee, months, then the face |  |
+| 100-21.2.b00.500.019 | move 18 7 | Relationship | gives it to her straight | Ruth Carter |
+| 100-21.2.b00.800.011 | move 18 7 | Theme | months | Power and what it costs the body |
 
-## Rulings (40)
+## Rulings (64)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -115,7 +134,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.015 | B-0193 | Ruled | In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175. | Ahdia Bacchus, Ruth Carter, The Go Squad |
 | 100-21.2.r00.900.016 | B-0205 | Ruled | Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover. | Ruth Carter, The Go Squad, Victor Hernandez, Leta Owolowo |
 | 100-21.2.r00.900.017 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb, The shooter, no face shown |
-| 100-21.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is arrested on nothing |
+| 100-21.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is rounded up and held, Leah goes from moderate to involved |
 | 100-21.2.r00.900.019 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Victor Hernandez, Ben Bukowski, Victor and Leah, The police station (desk, lobby, interview room, steps), Leah bails Victor out of holding |
 | 100-21.2.r00.900.020 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ruth Carter, Ben Bukowski, The suit stripes, one colour per member |
 | 100-21.2.r00.900.021 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
@@ -126,18 +145,42 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.026 | B-0393, changed in part by B-0394 | Ruled | Sequence: Tess's suspicious behaviour; the reveal, to Ruth and Leah; the dinner (with Leta and Korede); then the dress-up scene with Leah; then the ball. So Leah is present at the reveal, and her dress revenge is its own scene after the dinner. | Tess Whitford, Ruth Carter, Korede Owolowo, Leta Owolowo, The policeman's ball, Leah's revenge: Tess has to wear the dress |
 | 100-21.2.r00.900.027 | B-0394, changed in part by B-0395 | Ruled | Leah does say her line (I'm picking the dress) at the reveal; it does not commit Tess. Cut to Tess going home: collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home and they have a touching intimate moment. Tess: "I have something to tell you." Cut to dinner, Korede is there, and they talk about the ball: Tess's reluctance, Korede's offer. Cut to the dress-up scene at the penthouse, Tess and Korede both dressed, Korede in a tux that Victor lends him. | Tess Whitford, Korede Owolowo, Victor Hernandez, Leta Owolowo, Ahdia's penthouse, The policeman's ball, Leah's revenge: Tess has to wear the dress, Victor's tux, lent to Korede |
 | 100-21.2.r00.900.028 | B-0401 | Ruled | The Leah and Ahdia late-night chat comes before move 17 and holds a promise: Ahdia says she will be there for everyone, Leah included; if they are ever in trouble they can always count on her; something about having more money than she can spend on all the slurpees and twizzlers she wants. So at the station Leah, instead of calling Victor (no money, a non-profit operator), thinks she chooses wisely and calls Ahdia. No dice. | Ahdia Bacchus, Victor Hernandez, The police station (desk, lobby, interview room, steps), Ahdia's promise that they can always count on her, Twizzlers |
-| 100-21.2.r00.900.029 | B-0402, changed in part by B-0406 | Ruled | Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered. | Officer Webb, Leah is arrested on nothing |
+| 100-21.2.r00.900.029 | B-0402, changed in part by B-0406 | Ruled | Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered. | Officer Webb, Leah is rounded up and held |
 | 100-21.2.r00.900.030 | B-0404 | Ruled | Everything in the beats file that was still proposed is ratified: moves 12, 13, 14, Ruth confronts Tess, Tess goes home and the dinner, the dress-up (prom night), the late-night chat between Leah and Ahdia, move 15 (the ball), move 16 and move 17. Holding picks inside them stay marked as holding. Moves 8 to 11 were already ratified provisionally (B-0354) and are left at that; asked whether this lifts the provisional mark. | Ruth Carter, Ahdia Bacchus, Tess Whitford, The policeman's ball |
-| 100-21.2.r00.900.031 | B-0406, changed in part by B-0413 | Ruled | Leah should be arrested after all, to show an overreach of the cops. (Reverses the 'arrested makes no sense' part of the earlier ruling; the harassment, the sexism and her being unable to fight back in public stand. Context: Joe noted that if she is not arrested she does not need a phone call.) | THE POLICE, everything, Leah is arrested on nothing |
-| 100-21.2.r00.900.032 | B-0407, changed in part by B-0408 | Ruled | The arrest: "You're under arrest." "For what?" "We'll figure that out." (Webb and Leah; no charge is named.) | Officer Webb, Leah is arrested on nothing |
-| 100-21.2.r00.900.033 | B-0408, changed in part by B-0410 | Ruled | Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise). | Victor Hernandez, THE POLICE, everything, Officer Webb, The kettle and the pile, The police station (desk, lobby, interview room, steps) |
-| 100-21.2.r00.900.034 | B-0409 | Ruled | Leah's arrest is even cuttable, but it earns its place by showing Ahdia failing her team (the promise, then the call that rings out). | Ahdia Bacchus |
-| 100-21.2.r00.900.035 | B-0410, holding idea | Ruled | Offered as a maybe: the cop who got reamed out for leaking info goes into the shop to harass Leah and brings a few friends; Webb is one of them. The cop talking to her says "Hey, Webb, get a load of this broad mouthing off." That draws Leah's attention and she can't help but react angrily at the cop who killed Bennett. It triggers Leah; they retaliate (the arrest). So Webb is back in the scene, but as one of the group, with no personal history with Leah. | THE POLICE, everything, Officer Webb |
-| 100-21.2.r00.900.036 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
-| 100-21.2.r00.900.037 | B-0413, changed in part by B-0414 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
-| 100-21.2.r00.900.038 | B-0414, holding idea | Ruled | Offered as a maybe: Leah sneaks the phone call. She lifts her legs over her restrained wrists from behind her back to get them in front of her. When the call goes to voicemail she places them behind her again to avoid arousing suspicion. | Suspicion falls on Tess |
-| 100-21.2.r00.900.039 | B-0415, changed in part by B-0416 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Ruth Carter, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, The anonymous call to the squad is Ryu |
-| 100-21.2.r00.900.040 | B-0418 | Ruled | Joe finds the Leah arrest and rescue (moves 17 and 18) superfluous and therefore bloat. They probably need revisiting to be more impactful, to have any necessity to exist. Not cut; flagged to revisit. Context: asked what causal impact the scenes have on the rest of the story beyond character moments, most of the answer was hooks nothing yet depends on. | Leah is arrested on nothing |
+| 100-21.2.r00.900.031 | B-0406, changed in part by B-0413 | Ruled | Leah should be arrested after all, to show an overreach of the cops. (Reverses the 'arrested makes no sense' part of the earlier ruling; the harassment, the sexism and her being unable to fight back in public stand. Context: Joe noted that if she is not arrested she does not need a phone call.) | THE POLICE, everything, Leah is rounded up and held |
+| 100-21.2.r00.900.032 | B-0408, changed in part by B-0410 | Ruled | Webb having a personal bone to pick with Leah is weak; it almost works better if it is not Webb. Nothing ties Leah to Webb personally. The arresting cop is the sore one from the cordon (Claude's pick, accepted as a small enough beat to be forgivable in the long run). Rejected: Webb on the station desk when Leah bails Victor (too coincidental that Bennett's killer is the one antagonized) and Webb floored by masked Leah in the kettle (makes no sense, she is in disguise). | Victor Hernandez, THE POLICE, everything, Officer Webb, The kettle and the pile, The police station (desk, lobby, interview room, steps) |
+| 100-21.2.r00.900.033 | B-0409 | Ruled | Leah's arrest is even cuttable, but it earns its place by showing Ahdia failing her team (the promise, then the call that rings out). | Ahdia Bacchus |
+| 100-21.2.r00.900.034 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Dr. Ryu Matsuda, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
+| 100-21.2.r00.900.035 | B-0413, changed in part by B-0439 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, The Go Squad, THE POLICE, everything, Leah is rounded up and held, The cameras where Leah is held, The squad gets Leah out without Ahdia |
+| 100-21.2.r00.900.036 | B-0414, changed in part by B-0429, holding idea | Ruled | Offered as a maybe: Leah sneaks the phone call. She lifts her legs over her restrained wrists from behind her back to get them in front of her. When the call goes to voicemail she places them behind her again to avoid arousing suspicion. | Suspicion falls on Tess |
+| 100-21.2.r00.900.037 | B-0415, changed in part by B-0430 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Ruth Carter, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, The anonymous call to the squad is Ryu |
+| 100-21.2.r00.900.038 | B-0418, changed in part by B-0446 | Ruled | Joe finds the Leah arrest and rescue (moves 17 and 18) superfluous and therefore bloat. They probably need revisiting to be more impactful, to have any necessity to exist. Not cut; flagged to revisit. Context: asked what causal impact the scenes have on the rest of the story beyond character moments, most of the answer was hooks nothing yet depends on. | Leah is rounded up and held |
+| 100-21.2.r00.900.039 | B-0419, changed in part by B-0421 | Ruled | Move 17 needs a drastic escalation in police tactics. They do a roundup and Leah gets caught up in it. In civilian clothes, she notices a demonstration being dealt with by excessive force. She can't stand by and watch, and sticks her nose in where it doesn't belong. She gets rounded up. This replaces the arrest in her coffee shop. ("Maybe wild cheese" in the message is not understood; asked.) | THE POLICE, everything, Leah is rounded up and held, The police roundup |
+| 100-21.2.r00.900.040 | B-0420 | Ruled | The roundup uses some of the better known extreme police tactics: the sonic device that just blasts noise (a sound cannon; the real device is the long range acoustic device, LRAD) and tear gas. | THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas |
+| 100-21.2.r00.900.041 | B-0421 | Ruled | The roundup works because symbolically Leah moves from the white moderate to the person getting actively involved, and also gets stomped with the rest of them. | The police roundup, Leah goes from moderate to involved |
+| 100-21.2.r00.900.042 | B-0422, changed in part by B-0424 | Ruled | When Victor reaches Leah in the rescue: "Victor?" Leah manages. "Sable," he says before kissing her long and deep. "Crimson Sable." She is equal parts relieved and breathless as she says, "Really? That's your line?" (Joe's own wording; placed by Claude at the moment he finds her.) | Victor Hernandez, The squad gets Leah out without Ahdia |
+| 100-21.2.r00.900.043 | B-0423 | Ruled | In the rescue the squad use smoke bombs and infrared, their trademark move. No one sees them. | Victor Hernandez, The Go Squad, The squad's infrared goggles, Smoke grenades, The squad gets Leah out without Ahdia, Smoke and infrared, the trademark move |
+| 100-21.2.r00.900.044 | B-0424, changed in part by B-0425 | Ruled | Leah's reply changes from "Really? That's your line?" to "That codename sucks." She is saying something her feelings don't match; that is the joke in that moment. | Victor Hernandez, "That codename sucks" |
+| 100-21.2.r00.900.045 | B-0425, changed in part by B-0426 | Ruled | After her line Victor smiles, and Leah only sees it after he slides her visor onto her head. (So he brought her visor into the smoke.) | Victor Hernandez, HUD visor, Ryu's presentation |
+| 100-21.2.r00.900.046 | B-0426, changed in part by B-0427 | Ruled | After her codename line, visor on her head, Victor says with a grin: "Oh, okay Battle-Leah. Maybe I should change it to Victory Man or something." (Joe quotes her line here as "The codename sucks."; B-0424 has "That codename sucks."; not settled which.) | Victor Hernandez, HUD visor, "That codename sucks" |
+| 100-21.2.r00.900.047 | B-0427 | Ruled | Leah's line is "That codename sucks.", not "The". | Victor Hernandez, "That codename sucks" |
+| 100-21.2.r00.900.048 | B-0428, changed in part by B-0431 | Ruled | Leah calls Ahdia because Ahdia's name is "A" in her contacts and her hands are tied. The phone is in her own shoe and she has to rely on her fellow detainees to help her get it out. Replaces the money reason for not calling Victor. | Ahdia Bacchus, Victor Hernandez, The people held with Leah, The two marchers who get Leah's phone out |
+| 100-21.2.r00.900.049 | B-0429 | Ruled | Leah's knee is injured in the roundup, so she does not step her legs over her tied wrists. The legs-over-the-wrists move is cut; the detainees get the phone from her shoe instead. | The police roundup, The people held with Leah, Leah's knee puts her out |
+| 100-21.2.r00.900.050 | B-0431, changed in part by B-0447 | Ruled | Nobody calls Ben. After the first ring to Ahdia the cops confiscate the phone, so there is no voicemail and no second call. The detention is to be made a dire situation. | Ahdia Bacchus, Ben Bukowski, THE POLICE, everything |
+| 100-21.2.r00.900.051 | B-0432, changed in part by B-0433 | Ruled | Asked who she was calling, Leah answers: "Your mom. I wanted to tell her what an outstanding job her Hitler youth son is doing, protecting and serving." (Replaces Claude's "She gives him nothing.") |  |
+| 100-21.2.r00.900.052 | B-0433, changed in part by B-0434 | Ruled | Leah's Your mom line invites more pain, and she knew that was going to happen when she said it. |  |
+| 100-21.2.r00.900.053 | B-0434 | Ruled | The pain her line invites: she is punched in the face (not the knee, which was Claude's pick). | The punch Victor answers |
+| 100-21.2.r00.900.054 | B-0435 | Ruled | The phone the cops take is locked, and like most people she has tons of people on it. It is not a concern. | THE POLICE, everything |
+| 100-21.2.r00.900.055 | B-0436 | Ruled | When Leah is brought home, Ahdia can come out of her room looking exhausted. It plays because she teleports (she can be back in the room). | Ahdia Bacchus |
+| 100-21.2.r00.900.056 | B-0438 | Ruled | Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport Leah out. So the exit is a teleport by Tess and Victor, and Ruth does not go in. | Ruth Carter, Tess Whitford, Victor Hernandez, The squad gets Leah out without Ahdia |
+| 100-21.2.r00.900.057 | B-0439, changed in part by B-0440 | Ruled | The cops take all the detainees to a city sports arena parking structure, because there are busloads of people, too many to detain at the station. (Replaces Claude's bus depot.) | The parking structure, THE POLICE, everything, The police station (desk, lobby, interview room, steps), The buses the detainees are moved in, The people held with Leah, The arena parking structure |
+| 100-21.2.r00.900.058 | B-0441, changed in part by B-0444 | Ruled | The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.) | Victor Hernandez, Tess Whitford, THE POLICE, everything, The people held with Leah, The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her |
+| 100-21.2.r00.900.059 | B-0442 | Ruled | The exchange "You're under arrest." "For what?" "We'll figure that out." is out of move 17. It makes no sense now that Leah is swept up in a mass roundup. | Leah is rounded up and held, The police roundup |
+| 100-21.2.r00.900.060 | B-0443 | Ruled | The line "Hey, Webb, get a load of this broad mouthing off." is cut and Webb is not needed at the roundup. | Officer Webb, The police roundup |
+| 100-21.2.r00.900.061 | B-0444 | Ruled | Before knocking out the cop who punched Leah, Victor says: "And they say chivalry was dead." | Victor Hernandez, THE POLICE, everything, The cop who takes Leah's phone and punches her |
+| 100-21.2.r00.900.062 | B-0445 | Ruled | The "this is what I meant" exchange between Leah and Victor is cut. Too on the nose. | Victor Hernandez |
+| 100-21.2.r17.900.063 | B-0446 | Ruled | Joe ratifies the reworked moves 17 and 18: the police roundup with sound cannon and tear gas, Leah stomped and held at the arena parking structure, the one-ring call to Ahdia, Ryu's unseen tip, and the rescue by Victor and Tess in smoke with Ruth as medical support. Claude's holding picks inside them stay marked as holding. This lifts the bloat flag. | Ruth Carter, Ahdia Bacchus, Tess Whitford, Victor Hernandez, Dr. Ryu Matsuda, The parking structure, THE POLICE, everything, The police roundup, The sound cannon (LRAD), Tear gas, The arena parking structure |
+| 100-21.2.r00.900.064 | B-0447 | Ruled | Ahdia's phone should ring more than once before the cops confiscate Leah's phone ("right" read as "ring"). Changes the single ring of the earlier ruling. | Ahdia Bacchus, THE POLICE, everything |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
 
@@ -151,19 +194,3 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.002 | PROVISIONAL move 9 6b | Parkour move | straight into a roll | Roll (safety roll, dive roll) |
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
-
-## PROPOSED beats, not ratified, not in any total (11)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 100-21.2.p00.230.001 | PROPOSED move 18 5 | Body | on the chair after hours of them |  |
-| 100-21.2.p00.500.001 | PROPOSED move 18 5 | Relationship | neither of them makes a joke | Victor Hernandez |
-| 100-21.2.p00.620.001 | PROPOSED move 18 5 | Knows | the person she called did not come |  |
-| 100-21.2.p00.220.001 | PROPOSED move 18 6 | Wears | an apron and no suit |  |
-| 100-21.2.p00.300.001 | PROPOSED move 18 6 | Uses ability | window to ledge to the next roof | Victor Hernandez, Parkour and freerunning |
-| 100-21.2.p00.320.001 | PROPOSED move 18 6 | Parkour move | window to ledge to the next roof | Leap or jump |
-| 100-21.2.p00.600.001 | PROPOSED move 18 6 | Acts | go out the way he came in | Victor Hernandez |
-| 100-21.2.p00.400.001 | PROPOSED move 18 7 | Speaks | this is what she meant |  |
-| 100-21.2.p00.500.002 | PROPOSED move 18 7 | Relationship | she cuts across it | Victor Hernandez |
-| 100-21.2.p00.600.002 | PROPOSED move 18 7 | Acts | cuts across it and keeps moving |  |
-| 100-21.2.p00.800.001 | PROPOSED move 18 7 | Theme | keeps moving | Avoidance vs action |

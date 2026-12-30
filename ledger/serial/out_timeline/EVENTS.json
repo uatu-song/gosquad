@@ -11843,18 +11843,6 @@
 "100-16"
 ],
 "prop": ""
-},
-{
-"k": "r",
-"b": 2,
-"c": "M17",
-"a": 1,
-"z": 1,
-"who": [
-"100-P27",
-"100-21"
-],
-"prop": ""
 }
 ]
 },
@@ -11878,27 +11866,15 @@
 "100-16"
 ],
 "prop": ""
-},
-{
-"k": "r",
-"b": 2,
-"c": "M17",
-"a": 1,
-"z": 1,
-"who": [
-"100-P27",
-"100-21"
-],
-"prop": ""
 }
 ]
 },
 {
-"code": "920-P106",
+"code": "920-P125",
 "at": "T5.2100.010",
 "how": "order",
-"title": "The cops walk in on Leah, she turns on Webb, and they arrest her with no charge",
-"why": "M17 1 to 3",
+"title": "The police round up a demonstration with a sound cannon and tear gas",
+"why": "M17 1",
 "by": [],
 "part": [],
 "seen": [
@@ -11907,13 +11883,10 @@
 "b": 2,
 "c": "M17",
 "a": 1,
-"z": 3,
+"z": 1,
 "who": [
-"100-P27",
-"100-P19",
-"190-P18",
-"100-21",
-"100-P8"
+"190-P22",
+"190-P1"
 ],
 "prop": ""
 }
@@ -11921,7 +11894,7 @@
 },
 {
 "code": "920-P111",
-"at": "T5.2100.010~2100.050",
+"at": "T5.2100.010~2100.120",
 "how": "span",
 "title": "Ahdia is not in her room",
 "why": "M17 4: an empty bed; where she is and since when is not said",
@@ -11940,24 +11913,22 @@
 "prop": ""
 },
 {
-"k": "t",
+"k": "m",
 "b": 2,
 "c": "M17",
 "a": 5,
 "z": 5,
-"who": [
-"100-66"
-],
+"who": [],
 "prop": ""
 }
 ]
 },
 {
-"code": "920-P107",
+"code": "920-P126",
 "at": "T5.2100.020",
 "how": "order",
-"title": "Leah is held in an office at the station, not booked",
-"why": "M17 3a",
+"title": "Leah steps in between a cop and someone on the ground, and is stomped and taken with the rest",
+"why": "M17 2 to 3a",
 "by": [],
 "part": [],
 "seen": [
@@ -11965,46 +11936,47 @@
 "k": "s",
 "b": 2,
 "c": "M17",
-"a": 3.01,
+"a": 2,
 "z": 3.01,
 "who": [
-"190-P18",
-"100-21"
+"100-21",
+"100-P30",
+"100-P29",
+"190-P22",
+"190-P23"
 ],
 "prop": ""
+}
+]
 },
 {
-"k": "t",
+"code": "920-P127",
+"at": "T5.2100.030",
+"how": "order",
+"title": "Leah and hundreds of others are held at the arena parking structure, unbooked",
+"why": "M17 3b",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
 "b": 2,
 "c": "M17",
-"a": 5,
-"z": 5,
+"a": 3.02,
+"z": 3.02,
 "who": [
-"100-66"
+"190-P24",
+"190-P23"
 ],
 "prop": ""
-},
-{
-"k": "t",
-"b": 2,
-"c": "M18",
-"a": 1,
-"z": 1,
-"who": [
-"100-19",
-"100-2",
-"100-16",
-"100-20"
-],
-"prop": "PROPOSED"
 }
 ]
 },
 {
 "code": "920-P109",
-"at": "T5.2100.030",
+"at": "T5.2100.040",
 "how": "order",
-"title": "Leah sneaks a call to Ahdia and it goes to voicemail on an empty bed",
+"title": "Leah gets a call out to Ahdia's phone; it rings on an empty bed until the cops take hers",
 "why": "M17 4",
 "by": [],
 "part": [],
@@ -12014,9 +11986,12 @@
 "b": 2,
 "c": "M17",
 "a": 4,
-"z": 4.01,
+"z": 4,
 "who": [
-"100-21"
+"100-21",
+"190-P25",
+"100-P31",
+"190-P24"
 ],
 "prop": ""
 }
@@ -12024,10 +11999,10 @@
 },
 {
 "code": "920-P123",
-"at": "T5.2100.032",
+"at": "T5.2100.042",
 "how": "order",
-"title": "Ryu avoids Ahdia's phone and hears Leah's voicemail alone",
-"why": "M17 5",
+"title": "Ryu lets Ahdia's phone ring beside her empty bed",
+"why": "M17 5; the same call",
 "by": [],
 "part": [],
 "seen": [
@@ -12045,11 +12020,80 @@
 ]
 },
 {
-"code": "920-P124",
-"at": "T5.2100.034",
+"code": "920-P128",
+"at": "T5.2100.050",
 "how": "order",
-"title": "Ryu tips the squad off without saying who he is",
+"title": "The phones are taken, the two who helped are hauled off, and Leah is punched for her answer",
+"why": "M17 4a and 4b",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M17",
+"a": 4.01,
+"z": 4.02,
+"who": [
+"100-P31",
+"190-P25",
+"190-P24",
+"100-21"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P130",
+"at": "T5.2100.055",
+"how": "order",
+"title": "Ryu finds out where the call came from, through CADENS; not shown",
+"why": "M17 5",
+"by": [],
+"part": [
+"100-66"
+],
+"seen": [
+{
+"k": "m",
+"b": 2,
+"c": "M17",
+"a": 5,
+"z": 5,
+"who": [],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P124",
+"at": "T5.2100.058",
+"how": "order",
+"title": "Ryu makes the anonymous call; who made it is not shown",
 "why": "M17 5a",
+"by": [],
+"part": [
+"100-66"
+],
+"seen": [
+{
+"k": "m",
+"b": 2,
+"c": "M17",
+"a": 5.01,
+"z": 5.01,
+"who": [],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P131",
+"at": "T5.2100.059",
+"how": "order",
+"title": "The squad gets a tip from nobody",
+"why": "M17 5a; who takes the call, and whether Ruth hears of it before the hall, is not set",
 "by": [],
 "part": [],
 "seen": [
@@ -12059,24 +12103,11 @@
 "c": "M17",
 "a": 5.01,
 "z": 5.01,
-"who": [
-"100-66"
-],
+"who": [],
 "prop": ""
-}
-]
 },
 {
-"code": "920-P120",
-"at": "T5.2100.035~2100.055",
-"how": "span",
-"title": "The squad tries Ahdia, gets nothing, and plans without her",
-"why": "M18 1; after the anonymous call",
-"by": [],
-"part": [],
-"seen": [
-{
-"k": "s",
+"k": "t",
 "b": 2,
 "c": "M18",
 "a": 1,
@@ -12087,13 +12118,13 @@
 "100-16",
 "100-20"
 ],
-"prop": "PROPOSED"
+"prop": ""
 }
 ]
 },
 {
 "code": "920-P108",
-"at": "T5.2100.036",
+"at": "T5.2100.060",
 "how": "order",
 "title": "Ryu tells Ruth that Ahdia is asleep",
 "why": "M17 5b, on his way out",
@@ -12115,11 +12146,36 @@
 ]
 },
 {
-"code": "920-P119",
-"at": "T5.2100.040",
+"code": "920-P120",
+"at": "T5.2100.070",
 "how": "order",
-"title": "Leah is still in the room when nobody comes from the penthouse",
-"why": "M17 6",
+"title": "The squad tries Ahdia, gets nothing, and goes without her",
+"why": "M18 1",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 1,
+"z": 1,
+"who": [
+"100-19",
+"100-2",
+"100-16",
+"100-20"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P129",
+"at": "T5.2100.080",
+"how": "order",
+"title": "The buses start again; Leah is put in line for the first",
+"why": "M17 4c; placed after Ryu's part because the squad must still find her there, the pages do not say",
 "by": [],
 "part": [],
 "seen": [
@@ -12127,21 +12183,21 @@
 "k": "s",
 "b": 2,
 "c": "M17",
-"a": 6,
-"z": 6,
+"a": 4.03,
+"z": 4.03,
 "who": [
-"100-21"
+"190-P24"
 ],
 "prop": ""
 }
 ]
 },
 {
-"code": "920-P121",
-"at": "T5.2100.060",
+"code": "920-P132",
+"at": "T5.2100.090",
 "how": "order",
-"title": "Ben talks, Tess cuts the feed, and Victor gets Leah out",
-"why": "M18 2 to 6",
+"title": "Ben makes a scene at the arena ramp and the cameras go to snow",
+"why": "M18 2",
 "by": [],
 "part": [],
 "seen": [
@@ -12150,23 +12206,118 @@
 "b": 2,
 "c": "M18",
 "a": 2,
-"z": 6,
+"z": 2,
 "who": [
 "100-16",
-"190-P21",
-"100-19",
-"100-20",
-"100-21"
+"190-P24",
+"100-19"
 ],
-"prop": "PROPOSED"
+"prop": ""
 }
 ]
 },
 {
-"code": "920-P122",
-"at": "T5.2100.070",
+"code": "920-P133",
+"at": "T5.2100.100",
 "how": "order",
-"title": "On a rooftop Leah cuts across what Victor has been building to",
+"title": "Victor finds Leah in the smoke",
+"why": "M18 3 and 3a",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 3,
+"z": 3.01,
+"who": [
+"100-20",
+"190-P24",
+"100-21"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P134",
+"at": "T5.2100.105",
+"how": "order",
+"title": "Victor and Tess drop the guards; Victor knocks out the one who punched Leah",
+"why": "M18 3b and 3c",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 3.02,
+"z": 3.03,
+"who": [
+"100-20",
+"100-19",
+"190-P24",
+"100-P31"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P135",
+"at": "T5.2100.110",
+"how": "order",
+"title": "Victor cuts the ties and the held people run for it, filming",
+"why": "M18 4 and 5",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 4,
+"z": 5,
+"who": [
+"100-20",
+"190-P23",
+"190-P1",
+"190-P24"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P136",
+"at": "T5.2100.115",
+"how": "order",
+"title": "Tess and Victor teleport Leah out",
+"why": "M18 6",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 6,
+"z": 6,
+"who": [
+"100-19",
+"100-20"
+],
+"prop": ""
+}
+]
+},
+{
+"code": "920-P137",
+"at": "T5.2100.130",
+"how": "order",
+"title": "Ruth tells Leah months; Ahdia comes out of her room exhausted",
 "why": "M18 7",
 "by": [],
 "part": [],
@@ -12178,10 +12329,36 @@
 "a": 7,
 "z": 7,
 "who": [
-"100-20",
-"100-21"
+"100-2",
+"100-21",
+"100-12",
+"100-19",
+"100-20"
 ],
-"prop": "PROPOSED"
+"prop": ""
+}
+]
+},
+{
+"code": "920-P138",
+"at": "T5.2110.010",
+"how": "order",
+"title": "Kain says the police have failed the city; his security takes the corners",
+"why": "M18 8, morning to evening",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M18",
+"a": 8,
+"z": 8,
+"who": [
+"100-32",
+"100-23"
+],
+"prop": ""
 }
 ]
 },
@@ -12731,16 +12908,32 @@
 "The guard who apologizes to Ben",
 ""
 ],
-"100-P27": [
-"The cop waiting on his order who looks at Leah",
+"190-P22": [
+"The police at the roundup",
 ""
 ],
-"190-P18": [
-"The cops who arrest and book Leah",
+"100-P30": [
+"The cop Leah tells to stop",
 ""
 ],
-"190-P21": [
-"The cops at the station who come to look",
+"100-P29": [
+"The person on the ground Leah steps in for",
+""
+],
+"190-P23": [
+"The people held with Leah",
+""
+],
+"190-P24": [
+"The cops guarding the arena parking structure",
+""
+],
+"190-P25": [
+"The two marchers who get Leah's phone out",
+""
+],
+"100-P31": [
+"The cop who takes Leah's phone and punches her",
 ""
 ]
 }

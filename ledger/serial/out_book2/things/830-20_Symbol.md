@@ -27,7 +27,7 @@ Beats and rulings, not finished pages.
 | 830-20.2.b00.650.019 | move 15 2 | Occurs | an empty chair |  |
 | 830-20.2.b00.650.020 | move 15 6 | Occurs | raising a glass |  |
 | 830-20.2.b00.650.021 | move 16 7 | Occurs | He walks |  |
-| 830-20.2.b00.650.022 | move 17 4 | Occurs | on an empty bed |  |
+| 830-20.2.b00.650.022 | move 18 4 | Occurs | puts the knife in that person's hand |  |
 | 830-20.2.b00.650.023 | tearing 8 | Occurs | the dark one |  |
 | 830-20.2.b00.650.024 | tearing 9 | Occurs | a shape with too many sides |  |
 | 830-20.2.b00.650.025 | tearing 10 | Occurs | checking the lock |  |

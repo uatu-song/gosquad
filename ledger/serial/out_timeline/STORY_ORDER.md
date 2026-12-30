@@ -7,9 +7,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
-| ratified shots |  | 56 | 15 |  | 71 |
+| ratified shots |  | 68 | 15 |  | 83 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  | 2 | 1 |  | 3 |
+| PROPOSED |  |  |  |  | 0 |
 | ruling only |  |  | 4 | 16 | 20 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -1666,61 +1666,99 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2090.020** Ben confronts Kain at the town hall; "Fake news!"; he is walked out (920-P104; before/after only)
 - Placed by: M16 2 to 6; whether it is the same day is not stated
 - Shown: Book 2 move 16 2-6 (Ben Bukowski, Kain's private security at the rally, The crowd at Kain's town hall, Harding Kain, The person in the bleachers who shouts "Fake news!", The guard who apologizes to Ben)
-- Played back: Book 2 move 16 7 (Leah Turner, Ben Bukowski); Book 2 move 17 1 (The cop waiting on his order who looks at Leah, Leah Turner)
+- Played back: Book 2 move 16 7 (Leah Turner, Ben Bukowski)
 
 **T5.2090.030** On the kerb Leah shows Ben that he is already a clip (920-P105; before/after only)
 - Placed by: M16 7
 - Shown: Book 2 move 16 7 (Leah Turner, Ben Bukowski)
-- Played back: Book 2 move 17 1 (The cop waiting on his order who looks at Leah, Leah Turner)
 
 ## T5.2100 The turn
 
-**T5.2100.010** The cops walk in on Leah, she turns on Webb, and they arrest her with no charge (920-P106; before/after only)
-- Placed by: M17 1 to 3
-- Shown: Book 2 move 17 1-3 (The cop waiting on his order who looks at Leah, The cop who complains about his overtime, The cops who arrest and book Leah, Leah Turner, Officer Webb)
+**T5.2100.010** The police round up a demonstration with a sound cannon and tear gas (920-P125; before/after only)
+- Placed by: M17 1
+- Shown: Book 2 move 17 1 (The police at the roundup, The marchers)
 
-**T5.2100.010~2100.050** Ahdia is not in her room (920-P111; somewhere between)
+**T5.2100.010~2100.120** Ahdia is not in her room (920-P111; somewhere between)
 - Placed by: M17 4: an empty bed; where she is and since when is not said
 - Part of it, off the page: Ahdia Bacchus
-- Told: Book 2 move 17 5 (Dr. Ryu Matsuda)
-- Remembered or narrated: Book 2 move 17 4
+- Remembered or narrated: Book 2 move 17 4; Book 2 move 17 5
 
-**T5.2100.020** Leah is held in an office at the station, not booked (920-P107; before/after only)
-- Placed by: M17 3a
-- Shown: Book 2 move 17 3a (The cops who arrest and book Leah, Leah Turner)
-- Told: Book 2 move 17 5 (Dr. Ryu Matsuda); Book 2 move 18 1 PROPOSED (Tess Whitford, Ruth Carter, Ben Bukowski, Victor Hernandez)
+**T5.2100.020** Leah steps in between a cop and someone on the ground, and is stomped and taken with the rest (920-P126; before/after only)
+- Placed by: M17 2 to 3a
+- Shown: Book 2 move 17 2-3a (Leah Turner, The cop Leah tells to stop, The person on the ground Leah steps in for, The police at the roundup, The people held with Leah)
 
-**T5.2100.030** Leah sneaks a call to Ahdia and it goes to voicemail on an empty bed (920-P109; before/after only)
+**T5.2100.030** Leah and hundreds of others are held at the arena parking structure, unbooked (920-P127; before/after only)
+- Placed by: M17 3b
+- Shown: Book 2 move 17 3b (The cops guarding the arena parking structure, The people held with Leah)
+
+**T5.2100.040** Leah gets a call out to Ahdia's phone; it rings on an empty bed until the cops take hers (920-P109; before/after only)
 - Placed by: M17 4
-- Shown: Book 2 move 17 4-4a (Leah Turner)
+- Shown: Book 2 move 17 4 (Leah Turner, The two marchers who get Leah's phone out, The cop who takes Leah's phone and punches her, The cops guarding the arena parking structure)
 
-**T5.2100.032** Ryu avoids Ahdia's phone and hears Leah's voicemail alone (920-P123; before/after only)
-- Placed by: M17 5
+**T5.2100.042** Ryu lets Ahdia's phone ring beside her empty bed (920-P123; before/after only)
+- Placed by: M17 5; the same call
 - Shown: Book 2 move 17 5 (Dr. Ryu Matsuda)
 
-**T5.2100.034** Ryu tips the squad off without saying who he is (920-P124; before/after only)
+**T5.2100.050** The phones are taken, the two who helped are hauled off, and Leah is punched for her answer (920-P128; before/after only)
+- Placed by: M17 4a and 4b
+- Shown: Book 2 move 17 4a-4b (The cop who takes Leah's phone and punches her, The two marchers who get Leah's phone out, The cops guarding the arena parking structure, Leah Turner)
+
+**T5.2100.055** Ryu finds out where the call came from, through CADENS; not shown (920-P130; before/after only)
+- Placed by: M17 5
+- Part of it, off the page: Dr. Ryu Matsuda
+- Remembered or narrated: Book 2 move 17 5
+
+**T5.2100.058** Ryu makes the anonymous call; who made it is not shown (920-P124; before/after only)
 - Placed by: M17 5a
-- Shown: Book 2 move 17 5a (Dr. Ryu Matsuda)
+- Part of it, off the page: Dr. Ryu Matsuda
+- Remembered or narrated: Book 2 move 17 5a
 
-**T5.2100.035~2100.055** The squad tries Ahdia, gets nothing, and plans without her (920-P120; somewhere between; PROPOSED)
-- Placed by: M18 1; after the anonymous call
-- Shown: Book 2 move 18 1 PROPOSED (Tess Whitford, Ruth Carter, Ben Bukowski, Victor Hernandez)
+**T5.2100.059** The squad gets a tip from nobody (920-P131; before/after only)
+- Placed by: M17 5a; who takes the call, and whether Ruth hears of it before the hall, is not set
+- Shown: Book 2 move 17 5a (nobody on the page)
+- Told: Book 2 move 18 1 (Tess Whitford, Ruth Carter, Ben Bukowski, Victor Hernandez)
 
-**T5.2100.036** Ryu tells Ruth that Ahdia is asleep (920-P108; before/after only)
+**T5.2100.060** Ryu tells Ruth that Ahdia is asleep (920-P108; before/after only)
 - Placed by: M17 5b, on his way out
 - Shown: Book 2 move 17 5b (Dr. Ryu Matsuda, Ruth Carter)
 
-**T5.2100.040** Leah is still in the room when nobody comes from the penthouse (920-P119; before/after only)
-- Placed by: M17 6
-- Shown: Book 2 move 17 6 (Leah Turner)
+**T5.2100.070** The squad tries Ahdia, gets nothing, and goes without her (920-P120; before/after only)
+- Placed by: M18 1
+- Shown: Book 2 move 18 1 (Tess Whitford, Ruth Carter, Ben Bukowski, Victor Hernandez)
 
-**T5.2100.060** Ben talks, Tess cuts the feed, and Victor gets Leah out (920-P121; before/after only; PROPOSED)
-- Placed by: M18 2 to 6
-- Shown: Book 2 move 18 2-6 PROPOSED (Ben Bukowski, The cops at the station who come to look, Tess Whitford, Victor Hernandez, Leah Turner)
+**T5.2100.080** The buses start again; Leah is put in line for the first (920-P129; before/after only)
+- Placed by: M17 4c; placed after Ryu's part because the squad must still find her there, the pages do not say
+- Shown: Book 2 move 17 4c (The cops guarding the arena parking structure)
 
-**T5.2100.070** On a rooftop Leah cuts across what Victor has been building to (920-P122; before/after only; PROPOSED)
+**T5.2100.090** Ben makes a scene at the arena ramp and the cameras go to snow (920-P132; before/after only)
+- Placed by: M18 2
+- Shown: Book 2 move 18 2 (Ben Bukowski, The cops guarding the arena parking structure, Tess Whitford)
+
+**T5.2100.100** Victor finds Leah in the smoke (920-P133; before/after only)
+- Placed by: M18 3 and 3a
+- Shown: Book 2 move 18 3-3a (Victor Hernandez, The cops guarding the arena parking structure, Leah Turner)
+
+**T5.2100.105** Victor and Tess drop the guards; Victor knocks out the one who punched Leah (920-P134; before/after only)
+- Placed by: M18 3b and 3c
+- Shown: Book 2 move 18 3b-3c (Victor Hernandez, Tess Whitford, The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her)
+
+**T5.2100.110** Victor cuts the ties and the held people run for it, filming (920-P135; before/after only)
+- Placed by: M18 4 and 5
+- Shown: Book 2 move 18 4-5 (Victor Hernandez, The people held with Leah, The marchers, The cops guarding the arena parking structure)
+
+**T5.2100.115** Tess and Victor teleport Leah out (920-P136; before/after only)
+- Placed by: M18 6
+- Shown: Book 2 move 18 6 (Tess Whitford, Victor Hernandez)
+
+**T5.2100.130** Ruth tells Leah months; Ahdia comes out of her room exhausted (920-P137; before/after only)
 - Placed by: M18 7
-- Shown: Book 2 move 18 7 PROPOSED (Victor Hernandez, Leah Turner)
+- Shown: Book 2 move 18 7 (Ruth Carter, Leah Turner, Ahdia Bacchus, Tess Whitford, Victor Hernandez)
+
+## T5.2110 Kain steps into the middle
+
+**T5.2110.010** Kain says the police have failed the city; his security takes the corners (920-P138; before/after only)
+- Placed by: M18 8, morning to evening
+- Shown: Book 2 move 18 8 (Chief John Whitford, Harding Kain)
 
 ## T5.2900
 

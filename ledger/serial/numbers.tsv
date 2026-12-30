@@ -161,6 +161,9 @@
 100	P26	sorryguard		The guard who apologizes to Ben
 100	P27	waitingcop		The cop waiting on his order who looks at Leah
 100	P28	spokesman		The police spokesman reading a statement
+100	P29	downman		The person on the ground Leah steps in for
+100	P30	downcop		The cop Leah tells to stop
+100	P31	punchcop		The cop who takes Leah's phone and punches her
 180	1	c_police		THE POLICE, everything
 180	2	c_street		Street criminals and gangs
 180	3	c_hired		Kain's hired muscle at the docks
@@ -236,6 +239,10 @@
 190	P19	shopqueue		The queue in Leah's new shop
 190	P20	homecrowd		The people outside Korede's building who are not marchers
 190	P21	stationcops		The cops at the station who come to look
+190	P22	roundupcops		The police at the roundup
+190	P23	detainees		The people held with Leah
+190	P24	arenacops		The cops guarding the arena parking structure
+190	P25	helpers		The two marchers who get Leah's phone out
 195	1	cat		The old lady's cat
 195	2	policedogs		Police dogs
 195	3	dog1		The dog frozen mid-bark
@@ -318,6 +325,8 @@
 240	16	bourncraft	SEC-ENHANCEMENT-RESUMED-FROM-THE-CRAFT-AHDIA	The craft Ahdia took from the CADENS hangar
 240	P1	bushome		The bus home from the ball
 240	P2	citybus		The bus that takes Korede out of the city
+240	P3	policevans		The police vans at the roundup
+240	P4	policebuses		The buses the detainees are moved in
 250	1	phoneclips		Phone footage and posts about the Go Squad
 250	2	scanner	ITM-FIRAS-POLICE-SCANNER	Police scanner
 250	3	radio	ITM-HAM-RADIOS ITM-RUTH-RADIO	The squad's ham radios
@@ -364,12 +373,14 @@
 250	P9	townmic		The town hall microphone
 250	P10	shopnewtv		The TV in Leah's new shop
 250	P11	stationfeed		The station's camera feed
+250	P12	arenacams		The cameras where Leah is held
 260	1	testcircle		The testing circle
 260	2	pendulum		The pendulum rig
 260	3	testball		The suspended ball in the training room
 260	4	walltimer		The training room timer
 260	5	emp	ITM-EMP	The EMP
 260	P1	miniSun	LOC-FUSION-REACTOR	The mini sun
+260	P2	soundcannon		The sound cannon (LRAD)
 311	1	shotgun		The trapdoor man's shotgun
 311	2	dockguns		The guns of Kain's men at the docks
 311	3	gun1	ITM-GUARD-HANDGUN	The warehouse guard's handgun
@@ -389,6 +400,7 @@
 312	1	knife1	ITM-NIGHT-KNIGHT-COMBAT-KNIFE	Night Knight's combat knife
 312	2	moved: dagger		(moved off this shelf) The dagger on Firas's filing cabinet
 312	3	knife2		The mansion guard's knife
+312	P1	tieknife		The knife that cuts the ties
 313	1	brokenbottle		The bottle broken over Firas in the park
 313	2	winebottle		The wine bottle
 313	3	plank	ITM-SHIPPING-CRATE-PLANK	The broken crate plank
@@ -406,6 +418,8 @@
 314	3	smoke2		Smoke canisters at the docks
 314	4	smoke3		Champagne-bucket smoke grenades
 314	5	smokebelt		Tess's CADENS belt of smoke and flash
+314	P1	teargas		Tear gas
+314	P2	pepperballs		Pepper balls
 320	1	antiques		The antiques and artifacts the Bacchus parents collect
 320	2	axe	ITM-CAMBODIAN-BATTLE-AXE	The battle axe from Cambodia
 320	3	teasets		The royal weapons and tea sets
@@ -674,6 +688,8 @@
 350	P18	ryucase		Ryu's treatment case
 350	P19	leahtag		Leah's name tag at the new shop
 350	P20	koredebag		Korede's packed bag
+350	P21	phonebin		The bin of confiscated phones
+350	P22	podium2		Kain's podium the morning after the arena
 360	1	aircon1		The industrial air conditioner on Firas's route
 360	2	scaffold0		The scaffolding on Firas's route
 360	3	lumber1		The stack of lumber on Firas's route
@@ -700,6 +716,7 @@
 360	P1	riotshields		Riot shields
 360	P2	policetape		The police tape around the convention hall
 360	P3	drainpipe		The drainpipe at the mansion
+360	P4	barrierarms		The arena's barrier arms
 410	1	caledonia	LOC-CALEDONIA	Caledonia
 410	2	rooftop1		State and Telegraph rooftop
 410	3	lpoland	LOC-LITTLE-POLAND	Little Poland
@@ -769,6 +786,8 @@
 410	P18	hsgym		The high-school gym of Kain's town hall
 410	P19	busstation		The bus station
 410	P20	offroom		The room at the station where Leah is held
+410	P21	roundupst		The street of the demonstration that is rounded up
+410	P22	arenapark		The arena parking structure
 420	1	bacchushome		The Bacchus family home
 420	2	penthouse	LOC-PENTHOUSE ITM-AHDIA-PENTHOUSE	Ahdia's penthouse
 420	3	firasapt		Firas's apartment
@@ -923,6 +942,7 @@
 620	15	disguise		Undercover disguise
 620	16	gadgets		Building gadgets
 620	17	interrogate		Interrogation and negotiation
+620	P1	smokesight		Smoke and infrared, the trademark move
 630	1	p_all		All parkour and freerunning moves
 630	2	p_run		Sprint or running line
 630	3	p_wallrun		Wall run
@@ -1125,10 +1145,17 @@
 710	P69	fakenews		Ben's evidence is turned into "Fake news!"
 710	P70	leahdetained		Webb and his men detain Leah
 710	P71	ryucover		Ryu covers for Ahdia to Ruth
-710	P72	leaharrest		Leah is arrested on nothing
+710	P72	leaharrest		Leah is rounded up and held
 710	P73	koredeout		Korede's part in Book 2 ends after the ball
 710	P74	koredevideo		Korede's video of the arrest and the ball
 710	P75	leahrescue		The squad gets Leah out without Ahdia
+710	P76	roundup		The police roundup
+710	P77	leahsteps		Leah goes from moderate to involved
+710	P78	leahknee		Leah's knee puts her out
+710	P79	leahpunch		The punch Victor answers
+710	P80	sablename		"That codename sucks"
+710	P81	arenaescape		The held people run for it
+710	P82	kaintakeover		Kain's security takes over from the police
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1543,6 +1570,10 @@
 850	P9	scene: Scene: A night training run where nobody buys the case against Tess		Scene: A night training run where nobody buys the case against Tess
 850	P10	scene: Scene: Tess climbs the mansion in a ball dress to eavesdrop		Scene: Tess climbs the mansion in a ball dress to eavesdrop
 850	P11	scene: Scene: Ben talks, Tess cuts the feed, and Victor gets Leah out of the station		Scene: Ben talks, Tess cuts the feed, and Victor gets Leah out of the station
+850	P12	scene: Scene: The roundup: sound cannon, gas, and Leah taken with the rest		Scene: The roundup: sound cannon, gas, and Leah taken with the rest
+850	P13	scene: Scene: The squad gets Leah out of the arena parking structure		Scene: The squad gets Leah out of the arena parking structure
+850	P14	scene: Scene: Victor and Tess drop the guards in the smoke		Scene: Victor and Tess drop the guards in the smoke
+850	P15	scene: Scene: The held people run for it		Scene: The held people run for it
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
 920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
 920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts
@@ -1876,7 +1907,7 @@
 920	P106	b_webbshop		Event: The cops walk in on Leah, she turns on Webb, and they arrest her with no charge
 920	P107	b_stationroom		Event: Leah is held in an office at the station, not booked
 920	P108	b_ryucovers		Event: Ryu tells Ruth that Ahdia is asleep
-920	P109	b_ringsout		Event: Leah sneaks a call to Ahdia and it goes to voicemail on an empty bed
+920	P109	b_ringsout		Event: Leah gets a call out to Ahdia's phone; it rings on an empty bed until the cops take hers
 920	P110	b_release		Event: Victor comes for Leah at the station
 920	P111	b_ahdiagone		Event: Ahdia is not in her room
 920	P112	b_koredeposts		Event: Korede cuts the arrest and the ball together and posts it
@@ -1887,8 +1918,22 @@
 920	P117	b_packs		Event: Leta packs Korede's bag and sends him out of the city
 920	P118	b_koredeleaves		Event: Korede leaves on the bus
 920	P119	b_stillheld		Event: Leah is still in the room when nobody comes from the penthouse
-920	P120	b_noahdia		Event: The squad tries Ahdia, gets nothing, and plans without her
+920	P120	b_noahdia		Event: The squad tries Ahdia, gets nothing, and goes without her
 920	P121	b_breakout		Event: Ben talks, Tess cuts the feed, and Victor gets Leah out
 920	P122	b_cutsacross		Event: On a rooftop Leah cuts across what Victor has been building to
-920	P123	b_ryuhears		Event: Ryu avoids Ahdia's phone and hears Leah's voicemail alone
-920	P124	b_ryutips		Event: Ryu tips the squad off without saying who he is
+920	P123	b_ryuhears		Event: Ryu lets Ahdia's phone ring beside her empty bed
+920	P124	b_ryutips		Event: Ryu makes the anonymous call; who made it is not shown
+920	P125	b_roundup		Event: The police round up a demonstration with a sound cannon and tear gas
+920	P126	b_leahsteps		Event: Leah steps in between a cop and someone on the ground, and is stomped and taken with the rest
+920	P127	b_arenaheld		Event: Leah and hundreds of others are held at the arena parking structure, unbooked
+920	P128	b_punched		Event: The phones are taken, the two who helped are hauled off, and Leah is punched for her answer
+920	P129	b_loading		Event: The buses start again; Leah is put in line for the first
+920	P130	b_ryulooks		Event: Ryu finds out where the call came from, through CADENS; not shown
+920	P131	b_tip		Event: The squad gets a tip from nobody
+920	P132	b_diversion		Event: Ben makes a scene at the arena ramp and the cameras go to snow
+920	P133	b_smoke		Event: Victor finds Leah in the smoke
+920	P134	b_guardsdrop		Event: Victor and Tess drop the guards; Victor knocks out the one who punched Leah
+920	P135	b_arenarun		Event: Victor cuts the ties and the held people run for it, filming
+920	P136	b_teleportout		Event: Tess and Victor teleport Leah out
+920	P137	b_legmonths		Event: Ruth tells Leah months; Ahdia comes out of her room exhausted
+920	P138	b_takeover		Event: Kain says the police have failed the city; his security takes the corners

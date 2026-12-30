@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (10)
+## In the ratified shots (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,9 +16,4 @@ Beats and rulings, not finished pages.
 | 810-6.2.b00.800.008 | station 3 | Theme | makes it an errand | Leah Turner |
 | 810-6.2.b00.800.009 | station 6 | Theme | then she needs it for her keys | Leah Turner |
 | 810-6.2.b00.800.010 | rewind 5 | Theme | runs anyway | Ahdia Bacchus |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 810-6.2.p00.800.001 | PROPOSED move 18 7 | Theme | keeps moving | Leah Turner |
+| 810-6.2.b00.800.011 | move 18 3a | Theme | says something her feelings do not match | Leah Turner |

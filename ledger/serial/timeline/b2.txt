@@ -229,37 +229,55 @@ e b_decides 2090.010 order | Tess tells the squad what she got; Ben decides to f
 e b_townhall 2090.020 order | Ben confronts Kain at the town hall; "Fake news!"; he is walked out | M16 2 to 6; whether it is the same day is not stated
  s M16:2-6
  r M16:7-7 =leah,ben
- r M17:1-1 =waitingcop,leah
 e b_kerb 2090.030 order | On the kerb Leah shows Ben that he is already a clip | M16 7
  s M16:7-7
- r M17:1-1 =waitingcop,leah
-day 2100 order | The turn | M17 1 "morning"; after the clip is on the news
-e b_webbshop 2100.010 order | The cops walk in on Leah, she turns on Webb, and they arrest her with no charge | M17 1 to 3
- s M17:1-3
-e b_stationroom 2100.020 order | Leah is held in an office at the station, not booked | M17 3a
- s M17:3a-3a
- t M17:5-5 =ryu
- t M18:1-1 =tess,ruth,ben,victor
-e b_ahdiagone 2100.010~2100.050 span | Ahdia is not in her room | M17 4: an empty bed; where she is and since when is not said
+day 2100 order | The turn | M17 and M18 1 to 7; the hour of the demonstration is not stated; "tonight" by M17 4c
+e b_roundup 2100.010 order | The police round up a demonstration with a sound cannon and tear gas | M17 1
+ s M17:1-1
+e b_leahsteps 2100.020 order | Leah steps in between a cop and someone on the ground, and is stomped and taken with the rest | M17 2 to 3a
+ s M17:2-3a
+e b_arenaheld 2100.030 order | Leah and hundreds of others are held at the arena parking structure, unbooked | M17 3b
+ s M17:3b-3b
+e b_ahdiagone 2100.010~2100.120 span | Ahdia is not in her room | M17 4: an empty bed; where she is and since when is not said
  w ahdia
  m M17:4-4
- t M17:5-5 =ryu
-e b_ringsout 2100.030 order | Leah sneaks a call to Ahdia and it goes to voicemail on an empty bed | M17 4
- s M17:4-4a
-e b_ryuhears 2100.032 order | Ryu avoids Ahdia's phone and hears Leah's voicemail alone | M17 5
+ m M17:5-5 =ryu
+e b_ringsout 2100.040 order | Leah gets a call out to Ahdia's phone; it rings on an empty bed until the cops take hers | M17 4
+ s M17:4-4
+e b_punched 2100.050 order | The phones are taken, the two who helped are hauled off, and Leah is punched for her answer | M17 4a and 4b
+ s M17:4a-4b
+e b_loading 2100.080 order | The buses start again; Leah is put in line for the first | M17 4c; placed after Ryu's part because the squad must still find her there, the pages do not say
+ s M17:4c-4c
+e b_ryuhears 2100.042 order | Ryu lets Ahdia's phone ring beside her empty bed | M17 5; the same call
  s M17:5-5 -leah
-e b_ryutips 2100.034 order | Ryu tips the squad off without saying who he is | M17 5a
- s M17:5a-5a
-e b_ryucovers 2100.036 order | Ryu tells Ruth that Ahdia is asleep | M17 5b, on his way out
+e b_ryulooks 2100.055 order | Ryu finds out where the call came from, through CADENS; not shown | M17 5
+ w ryu
+ m M17:5-5 =ryu
+e b_ryucovers 2100.060 order | Ryu tells Ruth that Ahdia is asleep | M17 5b, on his way out
  s M17:5b-5b
-e b_stillheld 2100.040 order | Leah is still in the room when nobody comes from the penthouse | M17 6
- s M17:6-6
-e b_noahdia 2100.035~2100.055 span | The squad tries Ahdia, gets nothing, and plans without her | M18 1; after the anonymous call
+e b_ryutips 2100.058 order | Ryu makes the anonymous call; who made it is not shown | M17 5a
+ w ryu
+ m M17:5a-5a =ryu
+e b_tip 2100.059 order | The squad gets a tip from nobody | M17 5a; who takes the call, and whether Ruth hears of it before the hall, is not set
+ s M17:5a-5a -ryu,leah
+ t M18:1-1 =tess,ruth,ben,victor
+e b_noahdia 2100.070 order | The squad tries Ahdia, gets nothing, and goes without her | M18 1
  s M18:1-1 +tess,ruth,ben,victor
-e b_breakout 2100.060 order | Ben talks, Tess cuts the feed, and Victor gets Leah out | M18 2 to 6
- s M18:2-6
-e b_cutsacross 2100.070 order | On a rooftop Leah cuts across what Victor has been building to | M18 7
- s M18:7-7
+e b_diversion 2100.090 order | Ben makes a scene at the arena ramp and the cameras go to snow | M18 2
+ s M18:2-2
+e b_smoke 2100.100 order | Victor finds Leah in the smoke | M18 3 and 3a
+ s M18:3-3a
+e b_guardsdrop 2100.105 order | Victor and Tess drop the guards; Victor knocks out the one who punched Leah | M18 3b and 3c
+ s M18:3b-3c
+e b_arenarun 2100.110 order | Victor cuts the ties and the held people run for it, filming | M18 4 and 5
+ s M18:4-5
+e b_teleportout 2100.115 order | Tess and Victor teleport Leah out | M18 6
+ s M18:6-6
+e b_legmonths 2100.130 order | Ruth tells Leah months; Ahdia comes out of her room exhausted | M18 7
+ s M18:7-7 +tess,victor
+day 2110 order | Kain steps into the middle | M18 8 "MORNING"
+e b_takeover 2110.010 order | Kain says the police have failed the city; his security takes the corners | M18 8, morning to evening
+ s M18:8-8
 
 + v_firasdies
  m R:1-1

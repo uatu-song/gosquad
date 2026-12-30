@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (30)
+## In the ratified shots (31)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -33,9 +33,10 @@ Beats and rulings, not finished pages.
 | 420-2.2.b00.610.025 | late night with Leah and Ahdia 1 | Used |  |  |
 | 420-2.2.b00.610.026 | late night with Leah and Ahdia 2 | Used |  |  |
 | 420-2.2.b00.610.027 | move 16 1 | Used | the roof |  |
-| 420-2.2.b00.610.028 | move 17 5 | Used |  |  |
-| 420-2.2.b00.610.029 | move 17 5b | Used | the hall |  |
-| 420-2.2.b00.610.030 | move 17 6 | Used | nobody is coming from it |  |
+| 420-2.2.b00.610.028 | move 17 4 | Used | the intercut |  |
+| 420-2.2.b00.610.029 | move 17 5 | Used |  |  |
+| 420-2.2.b00.610.030 | move 17 5b | Used | the hall |  |
+| 420-2.2.b00.610.031 | move 18 7 | Used |  |  |
 
 ## Rulings (15)
 
@@ -51,7 +52,7 @@ Beats and rulings, not finished pages.
 | 420-2.2.r00.900.008 | B-0395 | Ruled | The dress-up scene at the penthouse is treated like a prom scene with proud parents (the squad seeing Tess and Korede off). | Tess Whitford, Korede Owolowo, The Go Squad, Prom night: the squad as proud parents |
 | 420-2.2.r00.900.009 | B-0403, changed in part by B-0417, holding idea | Ruled | Offered as a maybe: Ryu is on his way out of the penthouse when Ruth catches him and asks how their favorite patient is doing. Ruth knows about the CR-7 treatments; she is the lead researcher for it in Book 1. They talk a bit of shop, but she notices he is being a bit cagey. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!" | Dr. Ryu Matsuda, Ruth Carter, Ahdia Bacchus, CR-7, Ryu covers for Ahdia to Ruth |
 | 420-2.2.r00.900.010 | B-0405 | Ruled | In the penthouse hall scene Ruth also tries to talk to Ryu about his crush on her (Ahdia). He gets uncomfortable, so the discomfort can be read ambiguously: the crush, or what he is hiding. ("her" read as Ahdia, per the ruled crush.) | Dr. Ryu Matsuda, Ruth Carter, Ahdia Bacchus, Ahdia and Ryu's crush |
-| 420-2.2.r00.900.011 | B-0415, changed in part by B-0416 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Leah Turner, Ruth Carter, Ahdia Bacchus, The Go Squad, The anonymous call to the squad is Ryu |
+| 420-2.2.r00.900.011 | B-0415, changed in part by B-0430 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Leah Turner, Ruth Carter, Ahdia Bacchus, The Go Squad, The anonymous call to the squad is Ryu |
 | 420-2.2.r00.900.012 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ruth Carter, Ahdia Bacchus |
 | 420-2.2.r00.900.013 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | The Go Squad |
 | 420-2.2.r00.900.014 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia Bacchus, The MCC |

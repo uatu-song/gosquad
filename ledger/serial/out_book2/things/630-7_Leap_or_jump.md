@@ -19,9 +19,3 @@ Beats and rulings, not finished pages.
 | 630-7.2.v00.650.002 | PROVISIONAL move 9 6b | Occurs | A gap from one roof to a flat roof a storey lower | Ben Bukowski |
 | 630-7.2.v00.650.003 | PROVISIONAL move 9 6b | Occurs | onto the top of an iron railing with both feet | Victor Hernandez |
 | 630-7.2.v00.650.004 | PROVISIONAL move 9 6b | Occurs | a jump to a building's cornice caught at the chest | Victor Hernandez |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 630-7.2.p00.650.001 | PROPOSED move 18 6 | Occurs | window to ledge to the next roof | Victor Hernandez, Leah Turner |

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (46)
+## In the ratified shots (47)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -48,10 +48,11 @@ Beats and rulings, not finished pages.
 | 910-1.2.b00.700.040 | move 16 1 | Time | the morning after the ball |  |
 | 910-1.2.b00.700.041 | move 16 3 | Time | two days before |  |
 | 910-1.2.b00.700.042 | move 16 7 | Time | yesterday |  |
-| 910-1.2.b00.700.043 | move 17 1 | Time | morning |  |
+| 910-1.2.b00.700.043 | move 17 4c | Time | tonight |  |
 | 910-1.2.b00.700.044 | move 17 5b | Time | 8 hours |  |
-| 910-1.2.b00.700.045 | tearing 1 | Time | night |  |
-| 910-1.2.b00.700.046 | tearing 3 | Time | 3 a.m. |  |
+| 910-1.2.b00.700.045 | move 18 8 | Time | morning, then evening |  |
+| 910-1.2.b00.700.046 | tearing 1 | Time | night |  |
+| 910-1.2.b00.700.047 | tearing 3 | Time | 3 a.m. |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (7)
 
@@ -64,9 +65,3 @@ Beats and rulings, not finished pages.
 | 910-1.2.v00.700.005 | PROVISIONAL move 10 2 | Time | her first day inside |  |
 | 910-1.2.v00.700.006 | PROVISIONAL move 11 1 | Time | last year |  |
 | 910-1.2.v00.700.007 | PROVISIONAL move 11 6 | Time | night |  |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 910-1.2.p00.700.001 | PROPOSED move 18 5 | Time | hours |  |

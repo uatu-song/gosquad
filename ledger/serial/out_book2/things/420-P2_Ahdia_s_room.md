@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the ratified shots (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@ Beats and rulings, not finished pages.
 | 420-P2.2.b00.610.004 | move 17 4 | Used | an empty bed |  |
 | 420-P2.2.b00.610.005 | move 17 5 | Used | an empty bed |  |
 | 420-P2.2.b00.610.006 | move 17 5b | Used | the door |  |
+| 420-P2.2.b00.610.007 | move 18 7 | Used |  |  |
 
 ## Rulings (2)
 

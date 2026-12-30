@@ -26,7 +26,7 @@ for l in (l for f in sorted(glob.glob('register_b*.txt')) for l in open(f)):
         extra[a[0][1:]]=a[4].split('/');continue
     if a[0] in reg:bad.append('key already in Book 1: '+a[0]);continue
     reg[a[0]]=dict(shelf=int(a[1]),name=a[2],old=a[3],al=[x for x in a[4].split('/') if x]);new.append(a[0])
-EX={'c_police':['riotpolice','puller','riotshields','riotbatons','webb','ball'],'c_patrol':['riotpolice','puller','webb'],'c_clones':['kainclones']}
+EX={'c_police':['riotpolice','puller','riotshields','riotbatons','webb','ball','regcops','detective','sorecop','cordoncops','squintcop','ballcops','roundupcops','downcop','arenacops','punchcop','soundcannon','teargas','pepperballs','policevans','policebuses'],'c_patrol':['riotpolice','puller','webb','regcops','detective','sorecop','cordoncops','squintcop','ballcops','roundupcops','downcop','arenacops','punchcop'],'c_clones':['kainclones']}
 CLS=[(k,m+EX.get(k,[])) for k,m in CLS]
 D2,E2,M2=timeline.load(H+'/timeline/b2.txt',reg,bad,old=EV);D3,E3=timeline.load(H+'/timeline/ruled.txt',reg,bad)   # events, in story order
 BY=collections.defaultdict(list)

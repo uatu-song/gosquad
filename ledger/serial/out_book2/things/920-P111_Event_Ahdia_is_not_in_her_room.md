@@ -7,4 +7,4 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 920-P111.2.b00.670.001 | move 17 4 | Remembered |  |  |
-| 920-P111.2.b00.660.001 | move 17 5 | Told of |  | Dr. Ryu Matsuda |
+| 920-P111.2.b00.670.002 | move 17 5 | Remembered |  |  |

@@ -2,13 +2,18 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 810-19.2.b00.800.001 | move 17 3a | Theme | a room that is not protocol | The cops who arrest and book Leah |
-| 810-19.2.b00.800.002 | tearing 6 | Theme | sorts a living thing without anger | Bellatrix |
-| 810-19.2.b00.800.003 | tearing 9 | Theme | she waits until it feeds | Bellatrix |
+| 810-19.2.b00.800.001 | move 17 1 | Theme | a roundup | The police at the roundup |
+| 810-19.2.b00.800.002 | move 17 2 | Theme | excessive force | The police at the roundup |
+| 810-19.2.b00.800.003 | move 17 3a | Theme | stomped while down | The police at the roundup |
+| 810-19.2.b00.800.004 | move 17 4a | Theme | we hear it | The cops guarding the arena parking structure |
+| 810-19.2.b00.800.005 | move 17 4b | Theme | presses on the knee | The cop who takes Leah's phone and punches her |
+| 810-19.2.b00.800.006 | move 18 8 | Theme | until order is restored | Harding Kain |
+| 810-19.2.b00.800.007 | tearing 6 | Theme | sorts a living thing without anger | Bellatrix |
+| 810-19.2.b00.800.008 | tearing 9 | Theme | she waits until it feeds | Bellatrix |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (2)
 

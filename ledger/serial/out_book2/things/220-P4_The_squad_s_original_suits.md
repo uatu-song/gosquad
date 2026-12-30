@@ -2,12 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 220-P4.2.b00.220.001 | move 12 2 | Wears |  | The Go Squad |
 | 220-P4.2.b00.220.002 | move 13 3 | Wears |  | The Go Squad |
+| 220-P4.2.b00.220.003 | move 18 3 | Wears |  |  |
 
 ## Rulings (1)
 
@@ -22,9 +23,3 @@ Beats and rulings, not finished pages.
 | 220-P4.2.v00.220.001 | PROVISIONAL move 9 4 | Wears | under it | Ruth Carter |
 | 220-P4.2.v00.220.002 | PROVISIONAL move 10 1 | Wears |  | Tess Whitford |
 | 220-P4.2.v00.220.003 | PROVISIONAL move 11 6 | Wears |  | The Go Squad |
-
-## PROPOSED beats, not ratified, not in any total (1)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 220-P4.2.p00.220.001 | PROPOSED move 18 4 | Wears |  |  |

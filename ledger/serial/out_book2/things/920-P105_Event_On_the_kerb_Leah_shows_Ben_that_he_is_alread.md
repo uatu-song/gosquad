@@ -2,9 +2,8 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 920-P105.2.b00.650.001 | move 16 7 | Occurs |  | Leah Turner, Ben Bukowski |
-| 920-P105.2.b00.680.001 | move 17 1 | Played back |  | The cop waiting on his order who looks at Leah, Leah Turner |

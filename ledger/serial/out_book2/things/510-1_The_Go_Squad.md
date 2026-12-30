@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (56)
+## In the ratified shots (61)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -61,9 +61,14 @@ Beats and rulings, not finished pages.
 | 510-1.2.b00.600.015 | dress-up 4 | Acts | see them off at the door |  |
 | 510-1.2.b00.800.009 | dress-up 4 | Theme | sent off like a couple going to prom | Team and chosen family |
 | 510-1.2.b00.600.016 | move 16 1 | Acts | mid-drill |  |
-| 510-1.2.b00.610.005 | move 17 5a | Used | whoever picks up is not set |  |
+| 510-1.2.b00.610.005 | move 17 5a | Used | gets a tip from nobody |  |
+| 510-1.2.b00.600.017 | move 18 1 | Acts | try Ahdia, then go without her |  |
+| 510-1.2.b00.620.004 | move 18 1 | Knows | of the tip, not who it came from |  |
+| 510-1.2.b00.800.010 | move 18 1 | Theme | they go without her | Team and chosen family |
+| 510-1.2.b00.800.011 | move 18 6 | Theme | they do it without Ahdia | Team and chosen family |
+| 510-1.2.b00.620.005 | move 18 7 | Knows | that Ahdia is home and exhausted, no reason to doubt it |  |
 
-## Rulings (73)
+## Rulings (74)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -114,7 +119,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.r02.900.045 | B-0230 | Ruled | Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103). | Korede Owolowo, The marchers, Korede's phone and stream, The million views |
 | 510-1.2.r02.900.046 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | "No better place, no better time", THE POLICE, everything, The kettle and the pile, The million views |
 | 510-1.2.r04.900.047 | B-0240 | Ruled | The phrase 'ingenue of an illusionist troupe' (Ahdia's new life with the squad) is to be used as a line of dialogue in the chapter 4 scene. | Ahdia Bacchus, The "ingenue of an illusionist troupe" line |
-| 510-1.2.r03.900.048 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is arrested on nothing |
+| 510-1.2.r03.900.048 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is rounded up and held, Leah goes from moderate to involved |
 | 510-1.2.r03.900.049 | B-0293 | Ruled | In the squad's debate after the ch3 flashback, the dialogue talks about Ahdia's powers: exposition, but under the duress of political disagreement and infighting. Ahdia is involved in the conversation, trying to keep things light while hiding deep pain under the surface (her brother having died in Book 1). | Ahdia Bacchus, Time power, The squad's debate after the march, Ahdia hides how bad she is |
 | 510-1.2.r03.900.050 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, Tess Whitford, Ahdia's penthouse, The MCC, The squad's battle suits, Ahdia's room, The squad's debate after the march |
 | 510-1.2.r03.900.051 | B-0304 | Ruled | The chapter 1 protest did not get a chance to riot: it was kettled in almost immediately. Ben's point is not about that particular protest. It should suggest the squad has been doing this protest watch for days and he is tired of it. | Ben Bukowski, The squad's days on protest watch |
@@ -131,15 +136,16 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.062 | B-0381 | Ruled | The night roof run at the end of move 11 does not need an ending. Leaving it open feels like the squad is continuing on. (Said in the reader thread; relayed by the coordinator.) |  |
 | 510-1.2.r00.900.063 | B-0395 | Ruled | The dress-up scene at the penthouse is treated like a prom scene with proud parents (the squad seeing Tess and Korede off). | Tess Whitford, Korede Owolowo, Ahdia's penthouse, Prom night: the squad as proud parents |
 | 510-1.2.r00.900.064 | B-0396 | Ruled | Maintained: Leta and Korede do not know the Go Squad identities (Tess's included). Leta's motivation for the ball is to get intel that could be useful for the protest organizing. | Leta Owolowo, Korede Owolowo, Tess Whitford, The policeman's ball |
-| 510-1.2.r00.900.065 | B-0413, changed in part by B-0414 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, THE POLICE, everything, Leah is arrested on nothing, The station's camera feed, The squad gets Leah out without Ahdia |
-| 510-1.2.r00.900.066 | B-0415, changed in part by B-0416 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Leah Turner, Ruth Carter, Ahdia Bacchus, Ahdia's penthouse, The anonymous call to the squad is Ryu |
-| 510-1.2.r00.900.067 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.068 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.069 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.070 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.071 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.072 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.073 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r00.900.065 | B-0413, changed in part by B-0439 | Ruled | Since Leah is detained without charges, she is not held in the cells: one of the offices, or somewhere clearly not protocol. Victor infiltrates while Ben creates a diversion. Tess cuts the camera feed off screen. The team compensates for Ahdia missing. (Placed at move 18 by Claude, where the squad takes back the police piece.) | Leah Turner, Victor Hernandez, Ben Bukowski, Tess Whitford, Ahdia Bacchus, THE POLICE, everything, Leah is rounded up and held, The cameras where Leah is held, The squad gets Leah out without Ahdia |
+| 510-1.2.r00.900.066 | B-0415, changed in part by B-0430 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Dr. Ryu Matsuda, Leah Turner, Ruth Carter, Ahdia Bacchus, Ahdia's penthouse, The anonymous call to the squad is Ryu |
+| 510-1.2.r00.900.067 | B-0423 | Ruled | In the rescue the squad use smoke bombs and infrared, their trademark move. No one sees them. | Victor Hernandez, Leah Turner, The squad's infrared goggles, Smoke grenades, The squad gets Leah out without Ahdia, Smoke and infrared, the trademark move |
+| 510-1.2.r00.900.068 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.069 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.070 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.071 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.072 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.073 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.074 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (22)
 
@@ -167,12 +173,3 @@ Beats and rulings, not finished pages.
 | 510-1.2.v00.500.001 | PROVISIONAL move 11 6 | Relationship | the line does not change shape | Tess Whitford |
 | 510-1.2.v00.600.006 | PROVISIONAL move 11 6 | Acts | treat Tess no differently, the same gaps beside her, the same ribbing |  |
 | 510-1.2.v00.800.006 | PROVISIONAL move 11 6 | Theme | they do not treat Tess any differently | Team and chosen family |
-
-## PROPOSED beats, not ratified, not in any total (4)
-
-| Code | Source | Concept | What | With |
-|---|---|---|---|---|
-| 510-1.2.p00.600.001 | PROPOSED move 18 1 | Acts | try Ahdia, then stop trying and plan without her |  |
-| 510-1.2.p00.620.001 | PROPOSED move 18 1 | Knows | Leah has been taken and where, not who called |  |
-| 510-1.2.p00.800.001 | PROPOSED move 18 1 | Theme | they plan without her | Team and chosen family |
-| 510-1.2.p00.800.002 | PROPOSED move 18 6 | Theme | they do it without Ahdia | Team and chosen family |

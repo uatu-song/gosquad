@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (22)
+## In the ratified shots (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -26,8 +26,9 @@ Beats and rulings, not finished pages.
 | 840-1.2.b00.650.018 | late night with Leah and Ahdia 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 2; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
 | 840-1.2.b00.650.019 | move 15 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
 | 840-1.2.b00.650.020 | move 16 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
-| 840-1.2.b00.650.021 | move 17 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 6; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
-| 840-1.2.b00.650.022 | tearing 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 10; outside any one person | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.021 | move 17 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 5; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.022 | move 18 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 8; third person omniscient (B-0326) | Narrator outside any one person, or moving between people |
+| 840-1.2.b00.650.023 | tearing 1 | Occurs | Narrator outside any one person, or moving between people: lines 1 to 10; outside any one person | Narrator outside any one person, or moving between people |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (4)
 

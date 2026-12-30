@@ -8,6 +8,8 @@ code	thing	concept	source	what	with	story time	tells of
 920-P47.2.v00.680.001	Event: Geneva is shot, and this time it holds	Played back	PROVISIONAL move 8 1		Leah Turner, The regulars at Leah's counter	T5.2020.010	T5.2010.100 (920-P47)
 910-1.2.v00.700.001	The story clock	Time	PROVISIONAL move 8 1	early		T5.2020.010	T5.2010.100 (920-P47)
 840-2.2.v00.850.001	Narrator outside any one person, or moving between people	Holds point of view	PROVISIONAL move 8 1	lines 1 to 8; third person omniscient (B-0326)		T5.2020.010	T5.2010.100 (920-P47)
+180-5.2.v00.120.001	Regular police officers	In this class	PROVISIONAL move 8 2		The two cops who order from Leah every morning	T5.2020.010	
+180-1.2.v00.120.001	THE POLICE, everything	In this class	PROVISIONAL move 8 2		The two cops who order from Leah every morning, Regular police officers	T5.2020.010	
 190-P8.2.v00.600.001	The regulars at Leah's counter	Acts	PROVISIONAL move 8 2	come in wrong		T5.2020.010	
 190-P9.2.v00.600.001	The two cops who order from Leah every morning	Acts	PROVISIONAL move 8 2	take the table facing the door		T5.2020.010	
 410-26.2.v00.610.002	The Bean Post	Used	PROVISIONAL move 8 2			T5.2020.010	
@@ -18,6 +20,8 @@ code	thing	concept	source	what	with	story time	tells of
 830-13.2.v00.650.001	Callback to an earlier page	Occurs	PROVISIONAL move 8 2	The two cops who order from her every morning		T5.2020.010	
 190-P8.2.v00.800.001	The regulars at Leah's counter	Theme	PROVISIONAL move 8 2	asks if the back exit is unlocked	Fear response: fight, flight or freeze as fuel	T5.2020.010	
 810-P1.2.v00.800.001	Fear response: fight, flight or freeze as fuel	Theme	PROVISIONAL move 8 2	asks if the back exit is unlocked	The regulars at Leah's counter	T5.2020.010	
+180-5.2.v00.120.002	Regular police officers	In this class	PROVISIONAL move 8 3		The two cops who order from Leah every morning	T5.2020.010	
+180-1.2.v00.120.002	THE POLICE, everything	In this class	PROVISIONAL move 8 3		The two cops who order from Leah every morning, Regular police officers	T5.2020.010	
 100-P15.2.v00.600.001	The kid with the backpack	Acts	PROVISIONAL move 8 3	reaches into his backpack		T5.2020.010	
 190-P9.2.v00.600.002	The two cops who order from Leah every morning	Acts	PROVISIONAL move 8 3	a hand on the holster		T5.2020.010	
 311-P1.2.v00.610.001	The cop's holstered gun at the counter	Used	PROVISIONAL move 8 3			T5.2020.010	
@@ -79,6 +83,8 @@ code	thing	concept	source	what	with	story time	tells of
 710-P11.2.v00.630.001	The squad goes back to basics without powers	Setup planted	PROVISIONAL move 8 7			T5.2020.020	
 830-2.2.v00.650.002	Repetition, refrain and parallel structure	Occurs	PROVISIONAL move 8 7	so no buttons. Ryu: no buttons		T5.2020.020	
 830-20.2.v00.650.001	Symbol	Occurs	PROVISIONAL move 8 7	the palm of her own glove		T5.2020.020	
+180-5.2.v00.120.003	Regular police officers	In this class	PROVISIONAL move 8 8		The detective who questions Ben	T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
+180-1.2.v00.120.003	THE POLICE, everything	In this class	PROVISIONAL move 8 8		The detective who questions Ben, Regular police officers	T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
 100-16.2.v00.220.001	Ben Bukowski	Wears	PROVISIONAL move 8 8	still in it	Ben's security suit, earpiece and lanyard	T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
 340-P1.2.v00.220.001	Ben's security suit, earpiece and lanyard	Wears	PROVISIONAL move 8 8	still in it	Ben Bukowski	T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
 100-P17.2.v00.400.001	The detective who questions Ben	Speaks	PROVISIONAL move 8 8	asks what he saw on the catwalk		T5.2020.030	T5.2010.100 (920-P47), T5.2010.110 (920-P48)
@@ -581,7 +587,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-19.2.v00.800.001	Tess Whitford	Theme	PROVISIONAL move 10 3a	they think they are being sneaky	Ruth Carter, Secrets and their cost	T5.2030.005~2030.020	
 810-4.2.v00.800.004	Secrets and their cost	Theme	PROVISIONAL move 10 3a	they think they are being sneaky	Ruth Carter, Tess Whitford	T5.2030.005~2030.020	
 100-55.2.v00.860.001	Director Harriet Bourn	Makes a joke	PROVISIONAL move 10 3a	And tell Ms. Whitford I say hello	Deadpan and dry wit	T5.2030.005~2030.020	
-180-1.2.v00.120.001	THE POLICE, everything	In this class	PROVISIONAL move 10 4		Chief John Whitford, Caledonia Police (CCPD), Whitford is on Kain's payroll	T5.2030.020	
+180-1.2.v00.120.004	THE POLICE, everything	In this class	PROVISIONAL move 10 4		Chief John Whitford, Caledonia Police (CCPD), Whitford is on Kain's payroll	T5.2030.020	
 180-4.2.v00.120.001	TRIOMF and what Kain runs through it, everything	In this class	PROVISIONAL move 10 4		Whitford is on Kain's payroll	T5.2030.020	
 100-23.2.v00.400.002	Harding Kain	Speaks	PROVISIONAL move 10 4	praises the chief by first name		T5.2030.020	
 100-23.2.v00.500.001	Harding Kain	Relationship	PROVISIONAL move 10 4	first name	Chief John Whitford	T5.2030.020	
@@ -601,7 +607,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-32.2.v00.800.001	Chief John Whitford	Theme	PROVISIONAL move 10 4	takes the hall and everything in it	Impunity of the powerful	T5.2030.020	
 810-15.2.v00.800.002	Impunity of the powerful	Theme	PROVISIONAL move 10 4	takes the hall and everything in it	Chief John Whitford	T5.2030.020	
 840-3.2.v00.860.001	The narration, as a joke teller	Makes a joke	PROVISIONAL move 10 4	Federal partners thanked and shown the door	Satire (police, media, politics, bureaucracy)	T5.2030.020	
-180-1.2.v00.120.002	THE POLICE, everything	In this class	PROVISIONAL move 10 5		Chief John Whitford	T5.2030.020	
+180-1.2.v00.120.005	THE POLICE, everything	In this class	PROVISIONAL move 10 5		Chief John Whitford	T5.2030.020	
 100-19.2.v00.230.002	Tess Whitford	Body	PROVISIONAL move 10 5	the breathing cuts out for the first time		T5.2030.020	
 100-19.2.v00.300.003	Tess Whitford	Uses ability	PROVISIONAL move 10 5	mid-stride along a parapet	Parkour and freerunning	T5.2030.020	
 620-1.2.v00.300.008	Parkour and freerunning	Uses ability	PROVISIONAL move 10 5	mid-stride along a parapet	Tess Whitford	T5.2030.020	
@@ -693,7 +699,7 @@ code	thing	concept	source	what	with	story time	tells of
 910-1.2.v00.700.007	The story clock	Time	PROVISIONAL move 11 6	night		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 510-1.2.v00.800.006	The Go Squad	Theme	PROVISIONAL move 11 6	they do not treat Tess any differently	Team and chosen family	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 810-13.2.v00.800.003	Team and chosen family	Theme	PROVISIONAL move 11 6	they do not treat Tess any differently	The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-180-1.2.v00.120.003	THE POLICE, everything	In this class	PROVISIONAL move 11 7		Chief John Whitford	T5.2040.020	T5.2030.020 (920-P58)
+180-1.2.v00.120.006	THE POLICE, everything	In this class	PROVISIONAL move 11 7		Chief John Whitford	T5.2040.020	T5.2030.020 (920-P58)
 410-P11.2.v00.610.005	The rooftops of the squad's training runs	Used	PROVISIONAL move 11 7			T5.2040.020	T5.2030.020 (920-P58)
 710-P50.2.v00.610.007	The squad trains without the battle suits	Used	PROVISIONAL move 11 7	the run is left open on purpose, they are continuing on		T5.2040.020	T5.2030.020 (920-P58)
 350-P9.2.v00.610.002	A stranger's TV seen through a window	Used	PROVISIONAL move 11 7	the chief's press conference, to an empty couch		T5.2040.020	T5.2030.020 (920-P58)

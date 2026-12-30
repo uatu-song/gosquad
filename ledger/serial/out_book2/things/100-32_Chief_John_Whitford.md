@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (42)
+## In the ratified shots (45)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -48,6 +48,9 @@ Beats and rulings, not finished pages.
 | 100-32.2.b00.500.016 | move 15 7 | Relationship | a kiss on the forehead | Tess Whitford |
 | 100-32.2.b00.600.005 | move 15 7 | Acts | walks her to the door, kisses her forehead |  |
 | 100-32.2.b00.610.012 | move 16 3 | Used | the chief's office |  |
+| 100-32.2.b00.500.017 | move 18 8 | Relationship | the chief stands next to him | Harding Kain |
+| 100-32.2.b00.600.006 | move 18 8 | Acts | cannot explain the arena, by evening stands next to Kain nodding |  |
+| 100-32.2.b00.800.003 | move 18 8 | Theme | cannot explain it | Institutions fail the people they serve |
 
 ## Rulings (10)
 

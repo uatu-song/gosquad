@@ -14,9 +14,9 @@ Beats and rulings, not finished pages.
 | 810-2.2.b03.800.006 | debate 6 | Theme | killed by a cop | Isaiah Bennett |
 | 810-2.2.b00.800.007 | move 13 4 | Theme | it was his room | Chief John Whitford |
 | 810-2.2.b00.800.008 | move 15 3 | Theme | benevolent racism | The cops at the ball |
-| 810-2.2.b00.800.009 | move 17 2 | Theme | sweetheart, and smile | The cop who complains about his overtime |
-| 810-2.2.b00.800.010 | move 17 3 | Theme | arrested for nothing | The cops who arrest and book Leah |
-| 810-2.2.b00.800.011 | move 17 3a | Theme | nothing she could name on a form | The cops who arrest and book Leah |
+| 810-2.2.b00.800.009 | move 17 1 | Theme | excessive force | The police at the roundup |
+| 810-2.2.b00.800.010 | move 17 3b | Theme | nobody booked, nobody charged | The cops guarding the arena parking structure |
+| 810-2.2.b00.800.011 | move 18 8 | Theme | cannot explain it | Chief John Whitford |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (1)
 

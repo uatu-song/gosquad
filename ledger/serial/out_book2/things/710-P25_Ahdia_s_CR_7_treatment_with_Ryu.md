@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (7)
+## In the ratified shots (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,7 +12,6 @@ Beats and rulings, not finished pages.
 | 710-P25.2.b04.610.004 | treatment 5 | Used |  |  |
 | 710-P25.2.b04.610.005 | treatment 6 | Used |  |  |
 | 710-P25.2.b04.610.006 | treatment 7 | Used |  |  |
-| 710-P25.2.b00.610.007 | move 17 5b | Used |  |  |
 
 ## Rulings (7)
 
