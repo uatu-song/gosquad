@@ -35,3 +35,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The 2026-12-26 ruling that Jericho is Faraz was a placeholder, never a strong feeling, and no longer stands as fact. At best it could be a red herring. Joe wants to avoid an 'I am your father' moment. Faraz's present-day identity is unset. Rulings about Jericho himself (the shooter, the hidden hand, the schemer) are untouched.
 
 **Filed:** ARCS:CHR-JERICHO, ARCS:CHR-FARAZ
+
+## 2026-12-30: When the Hyper Seed came to Earth (B-0271)
+
+**Joe, verbatim:** "The universe Bible has the hyper seed having been embedded in the earth when it was just forming as a planet, before any life existed on Earth."
+
+**Ruled:** The Hyper Seed was embedded in the Earth when it was just forming as a planet, before any life existed on Earth. Joe cites the universe bible; the repo's artifact file (5_story_bibles/artifacts/Hyper_Seed.md) says 65 million years ago, which this replaces.
+
+**Filed:** MECHANICS:MEC-HYPER-SEED
