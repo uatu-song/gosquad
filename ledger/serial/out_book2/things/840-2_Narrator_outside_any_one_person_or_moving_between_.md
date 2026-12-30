@@ -7,3 +7,9 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 840-2.2.b00.850.001 | tearing 1 | Holds point of view | lines 1 to 10; outside any one person |  |
+
+## Rulings (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 840-2.2.r00.900.001 | B-0326 | Ruled | Book 2 is told in third person omniscient (Joe recalls ruling it early on; the log only shows a 2026-12-26 sample chapter edited to past tense, third person, omniscient at his direction, never filed as a ruling until now). So the narrator can show the brief Firas flashback when Ahdia slips away. | Firas Bacchus, Ahdia Bacchus |

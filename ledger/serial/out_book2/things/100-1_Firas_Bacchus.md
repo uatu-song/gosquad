@@ -18,7 +18,7 @@ Beats and rulings, not finished pages.
 | 100-1.2.b03.800.003 | shot 3.6 | Theme | leaves her to it | You don't have to fix things for others |
 | 100-1.2.b03.860.001 | shot 3.6 | Makes a joke | He laughs, agrees | Banter and teasing |
 
-## Rulings (14)
+## Rulings (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -33,6 +33,15 @@ Beats and rulings, not finished pages.
 | 100-1.2.r00.900.009 | B-0220 | Ruled | What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening. | Eidolon's fear amplification, Ruth Carter, The Go Squad, Firas's line on fear |
 | 100-1.2.r03.900.010 | B-0234 | Ruled | Chapter 3 is a flashback that segues from the end of chapter 2 (Korede's million views). It is the one Firas flashback kept early (B-0214). | Korede Owolowo, The million views |
 | 100-1.2.r03.900.011 | B-0235 | Ruled | Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | Tess Whitford, Korede Owolowo, Firas's line on fear |
-| 100-1.2.r00.900.012 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Ahdia Bacchus, Bellatrix |
-| 100-1.2.r00.900.013 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
-| 100-1.2.r00.900.014 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
+| 100-1.2.r04.900.012 | B-0325 | Ruled | Ahdia slinking away could also contain a brief Firas flashback before she reaches for her phone: just the scene of him dying, with his line 'Oh hey, I knew you were in there somewhere.' (Book 1 29:163: 'I knew you were in there somewhere.') Offered as 'could'. | Ahdia Bacchus, Firas goes into the singularity, Firas's line on fear |
+| 100-1.2.r00.900.013 | B-0326 | Ruled | Book 2 is told in third person omniscient (Joe recalls ruling it early on; the log only shows a 2026-12-26 sample chapter edited to past tense, third person, omniscient at his direction, never filed as a ruling until now). So the narrator can show the brief Firas flashback when Ahdia slips away. | Ahdia Bacchus, Narrator outside any one person, or moving between people |
+| 100-1.2.r00.900.014 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Ahdia Bacchus, Bellatrix |
+| 100-1.2.r00.900.015 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
+| 100-1.2.r00.900.016 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |
+
+## PROPOSED beats, not ratified, not in any total (2)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-1.2.p04.400.001 | PROPOSED treatment 1 | Speaks | "Oh hey, I knew you were in there somewhere." |  |
+| 100-1.2.p04.500.001 | PROPOSED treatment 1 | Relationship |  | Ahdia Bacchus |

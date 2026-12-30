@@ -2,7 +2,7 @@
 
 - Ratified shots coded: 41: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the tearing (chapter not set) = 10.
 - PROPOSED beats coded: 34: the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 451 in force (281 for Book 2, 170 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column.
+- Rulings coded: 453 in force (283 for Book 2, 170 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column.
 - Not here: 97 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - P numbers are provisional. Real numbers follow the order things appear on the finished pages.
@@ -13,11 +13,11 @@
 
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
-| 100-1 | Firas Bacchus | 4 | 14 |  |
+| 100-1 | Firas Bacchus | 4 | 16 | 1 |
 | 100-2 | Ruth Carter |  | 39 | 5 |
 | 100-10 | Faraz Bacchus |  | 21 |  |
 | 100-11 | Naima Bacchus |  | 16 |  |
-| 100-12 | Ahdia Bacchus | 4 | 103 | 15 |
+| 100-12 | Ahdia Bacchus | 4 | 105 | 15 |
 | 100-16 | Ben Bukowski |  | 18 | 11 |
 | 100-19 | Tess Whitford | 10 | 25 | 6 |
 | 100-20 | Victor Hernandez | 1 | 21 | 7 |
@@ -273,7 +273,7 @@
 | 710-7 | Freezing time costs Ahdia something |  |  | 2 |
 | 710-12 | Squad rule: no guns |  | 1 |  |
 | 710-13 | Kain collects artifacts |  | 1 |  |
-| 710-16 | Firas goes into the singularity |  | 1 |  |
+| 710-16 | Firas goes into the singularity |  | 2 | 1 |
 | 710-26 | Victor and Leah |  | 6 | 4 |
 | 710-30 | Tess can't repeat the teleport |  | 1 |  |
 | 710-48 | Eighteen months to live |  | 1 |  |
@@ -282,7 +282,7 @@
 | 710-P2 | Webb's killing of Isaiah Bennett | 1 | 3 | 1 |
 | 710-P3 | The kettle and the pile | 4 | 5 | 4 |
 | 710-P4 | The million views | 1 | 4 |  |
-| 710-P5 | Firas's line on fear | 1 | 3 |  |
+| 710-P5 | Firas's line on fear | 1 | 4 |  |
 | 710-P6 | The tearing: Eidolon's origin | 10 | 6 |  |
 | 710-P7 | The convention and Geneva's speech |  | 8 | 5 |
 | 710-P8 | The policeman's ball |  | 9 |  |
@@ -366,7 +366,7 @@
 | 810-8 | Depression and isolation |  |  | 3 |
 | 810-9 | Surveillance and being watched | 1 |  | 1 |
 | 810-10 | Power and what it costs the body | 4 |  | 3 |
-| 810-11 | Grief and how to carry it | 2 | 4 |  |
+| 810-11 | Grief and how to carry it | 2 | 4 | 1 |
 | 810-12 | Worthy vs useful |  |  | 1 |
 | 810-15 | Impunity of the powerful |  |  | 1 |
 | 810-16 | What if |  | 1 |  |
@@ -400,12 +400,12 @@
 | 830-6 | Metaphor | 1 |  |  |
 | 830-11 | Contrast (not this, that) | 4 |  | 1 |
 | 830-12 | Paradox | 1 |  |  |
-| 830-13 | Callback to an earlier page | 4 |  | 1 |
+| 830-13 | Callback to an earlier page | 4 |  | 2 |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 5 |  | 4 |
 | 830-15 | Foreshadowing | 3 |  | 3 |
 | 830-16 | Understatement |  |  | 1 |
 | 830-18 | Cliffhanger or closing hook | 4 |  | 4 |
-| 830-19 | Flashback or playback | 1 |  |  |
+| 830-19 | Flashback or playback | 1 |  | 1 |
 | 830-20 | Symbol | 7 |  | 2 |
 
 ## 840 Craft: point of view
@@ -413,7 +413,7 @@
 | Code | Name | In ratified shots | Rulings | Proposed, not counted |
 |---|---|---|---|---|
 | 840-1 | All point-of-view stretches | 4 |  |  |
-| 840-2 | Narrator outside any one person, or moving between people | 1 |  |  |
+| 840-2 | Narrator outside any one person, or moving between people | 1 | 1 |  |
 | 840-3 | The narration, as a joke teller |  |  | 1 |
 
 ## 850 Craft: action scenes

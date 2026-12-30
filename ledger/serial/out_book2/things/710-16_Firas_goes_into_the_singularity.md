@@ -2,8 +2,15 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (1)
+## Rulings (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-16.2.r00.900.001 | B-0130 | Ruled | Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too. | Firas Bacchus, The Go Squad, Ruth Carter, Ahdia Bacchus, Grief and how to carry it |
+| 710-16.2.r04.900.002 | B-0325 | Ruled | Ahdia slinking away could also contain a brief Firas flashback before she reaches for her phone: just the scene of him dying, with his line 'Oh hey, I knew you were in there somewhere.' (Book 1 29:163: 'I knew you were in there somewhere.') Offered as 'could'. | Ahdia Bacchus, Firas Bacchus, Firas's line on fear |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-16.2.p04.610.001 | PROPOSED treatment 1 | Used | the scene of him dying, brief |  |

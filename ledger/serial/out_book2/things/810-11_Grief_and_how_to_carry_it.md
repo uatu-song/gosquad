@@ -17,3 +17,9 @@ Beats and rulings, not finished pages.
 | 810-11.2.r00.900.002 | B-0130 | Ruled | Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too. | Firas Bacchus, The Go Squad, Ruth Carter, Ahdia Bacchus, Firas goes into the singularity |
 | 810-11.2.r00.900.003 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Firas Bacchus, Exile Island |
 | 810-11.2.r00.900.004 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Firas Bacchus |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-11.2.p04.800.001 | PROPOSED treatment 1 | Theme | his death comes back before she reaches for her phone | Ahdia Bacchus |

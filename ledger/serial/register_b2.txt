@@ -42,7 +42,7 @@ elect|710|The election||election
 +kainclones||||avatar clones/clone factory/decoy/decoys
 +faeris||||FAERIS
 +ryu||||Ryu
-+firasgone||||late Firas
++firasgone||||late Firas/him dying
 +leah||||Battlea
 +whatif||||what if
 +grief||||grief/grieve
@@ -86,3 +86,4 @@ honey|720|Bourn has Ahdia looked after with CR-7, a badly kept secret||badly kep
 imfine|720|Ahdia hides how bad she is||brave face/hiding deep pain
 haze|730|The haze of what the city feels||
 +victorleah||||romance/became a couple
++narr||||third person omniscient

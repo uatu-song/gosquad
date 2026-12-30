@@ -230,20 +230,28 @@ code	thing	concept	source	what	with
 100-12.2.p03.800.006	Ahdia Bacchus	Theme	PROPOSED debate 12	nobody sees her go	Depression and isolation
 810-8.2.p03.800.002	Depression and isolation	Theme	PROPOSED debate 12	nobody sees her go	Ahdia Bacchus
 100-12.2.p04.230.002	Ahdia Bacchus	Body	PROPOSED treatment 1	holds one hand to keep it still	
+100-1.2.p04.400.001	Firas Bacchus	Speaks	PROPOSED treatment 1	"Oh hey, I knew you were in there somewhere."	
 100-12.2.p04.400.004	Ahdia Bacchus	Speaks	PROPOSED treatment 1	texts "u up?"	
+100-1.2.p04.500.001	Firas Bacchus	Relationship	PROPOSED treatment 1		Ahdia Bacchus
+100-12.2.p04.500.004	Ahdia Bacchus	Relationship	PROPOSED treatment 1		Firas Bacchus
 100-12.2.p04.600.004	Ahdia Bacchus	Acts	PROPOSED treatment 1	drops the jokes, sits on the floor	
 420-P2.2.p04.610.002	Ahdia's room	Used	PROPOSED treatment 1		
+710-16.2.p04.610.001	Firas goes into the singularity	Used	PROPOSED treatment 1	the scene of him dying, brief	
 100-12.2.p04.610.003	Ahdia Bacchus	Used	PROPOSED treatment 1	set down full	Ahdia's snacks and drinks
 350-24.2.p04.610.002	Ahdia's snacks and drinks	Used	PROPOSED treatment 1	set down full	Ahdia Bacchus
 710-P22.2.p04.610.001	The "u up?" text	Used	PROPOSED treatment 1		
 330-3.2.p04.610.001	Ahdia's phone	Used	PROPOSED treatment 1		
 720-P1.2.p04.610.003	Ahdia hides how bad she is	Used	PROPOSED treatment 1		
 830-5.2.p04.650.003	Simile	Occurs	PROPOSED treatment 1	like a light	
+830-19.2.p04.650.001	Flashback or playback	Occurs	PROPOSED treatment 1	A brief Firas flashback	
+830-13.2.p04.650.002	Callback to an earlier page	Occurs	PROPOSED treatment 1	I knew you were in there somewhere	
 820-16.2.p04.650.001	Crude	Occurs	PROPOSED treatment 1	u up?	Ahdia Bacchus
 820-1.2.p04.650.007	All jokes	Occurs	PROPOSED treatment 1	u up? (Crude)	Ahdia Bacchus
-100-12.2.p04.800.007	Ahdia Bacchus	Theme	PROPOSED treatment 1	alone with the door shut	Depression and isolation
+100-12.2.p04.800.007	Ahdia Bacchus	Theme	PROPOSED treatment 1	his death comes back before she reaches for her phone	Grief and how to carry it
+810-11.2.p04.800.001	Grief and how to carry it	Theme	PROPOSED treatment 1	his death comes back before she reaches for her phone	Ahdia Bacchus
+100-12.2.p04.800.008	Ahdia Bacchus	Theme	PROPOSED treatment 1	alone with the door shut	Depression and isolation
 810-8.2.p04.800.003	Depression and isolation	Theme	PROPOSED treatment 1	alone with the door shut	Ahdia Bacchus
-100-12.2.p04.800.008	Ahdia Bacchus	Theme	PROPOSED treatment 1	her hand won't keep still	Power and what it costs the body
+100-12.2.p04.800.009	Ahdia Bacchus	Theme	PROPOSED treatment 1	her hand won't keep still	Power and what it costs the body
 810-10.2.p04.800.002	Power and what it costs the body	Theme	PROPOSED treatment 1	her hand won't keep still	Ahdia Bacchus
 100-12.2.p04.860.004	Ahdia Bacchus	Makes a joke	PROPOSED treatment 1	u up?	Crude
 100-66.2.p04.600.001	Dr. Ryu Matsuda	Acts	PROPOSED treatment 2	knocks three times, evenly	
@@ -279,11 +287,11 @@ code	thing	concept	source	what	with
 710-P17.2.p04.610.003	Ahdia's CR-7 treatment with Ryu	Used	PROPOSED treatment 4		
 830-16.2.p04.650.001	Understatement	Occurs	PROPOSED treatment 4	He does not soften it	
 910-1.2.p04.700.004	The story clock	Time	PROPOSED treatment 4	today	
-100-12.2.p04.800.009	Ahdia Bacchus	Theme	PROPOSED treatment 4	what today cost	Power and what it costs the body
+100-12.2.p04.800.010	Ahdia Bacchus	Theme	PROPOSED treatment 4	what today cost	Power and what it costs the body
 810-10.2.p04.800.003	Power and what it costs the body	Theme	PROPOSED treatment 4	what today cost	Ahdia Bacchus
 100-12.2.p04.400.005	Ahdia Bacchus	Speaks	PROPOSED treatment 5	makes a joke of it	
 100-66.2.p04.400.002	Dr. Ryu Matsuda	Speaks	PROPOSED treatment 5	answers it as a question	
-100-12.2.p04.500.004	Ahdia Bacchus	Relationship	PROPOSED treatment 5	the easiest either has been all day	Dr. Ryu Matsuda
+100-12.2.p04.500.005	Ahdia Bacchus	Relationship	PROPOSED treatment 5	the easiest either has been all day	Dr. Ryu Matsuda
 100-66.2.p04.500.001	Dr. Ryu Matsuda	Relationship	PROPOSED treatment 5	the easiest either has been all day	Ahdia Bacchus
 710-P11.2.p04.610.003	Ahdia and Ryu's crush	Used	PROPOSED treatment 5		
 710-P17.2.p04.610.004	Ahdia's CR-7 treatment with Ryu	Used	PROPOSED treatment 5		
@@ -295,7 +303,7 @@ code	thing	concept	source	what	with
 100-66.2.p04.860.001	Dr. Ryu Matsuda	Makes a joke	PROPOSED treatment 5	He answers the joke as if it were a question	Awkwardness, Comic irony
 100-66.2.p04.220.001	Dr. Ryu Matsuda	Wears	PROPOSED treatment 6	crooked	Ryu's badge
 340-27.2.p04.220.001	Ryu's badge	Wears	PROPOSED treatment 6	crooked	Dr. Ryu Matsuda
-100-12.2.p04.500.005	Ahdia Bacchus	Relationship	PROPOSED treatment 6		Dr. Ryu Matsuda
+100-12.2.p04.500.006	Ahdia Bacchus	Relationship	PROPOSED treatment 6		Dr. Ryu Matsuda
 100-66.2.p04.500.002	Dr. Ryu Matsuda	Relationship	PROPOSED treatment 6		Ahdia Bacchus
 100-12.2.p04.600.005	Ahdia Bacchus	Acts	PROPOSED treatment 6	reaches for his badge and takes her hand back	
 230-4.2.p04.610.003	CR-7	Used	PROPOSED treatment 6	the injection	
@@ -308,7 +316,7 @@ code	thing	concept	source	what	with
 100-66.2.p04.620.001	Dr. Ryu Matsuda	Knows	PROPOSED treatment 6	has the number and doesn't ask	
 830-20.2.p04.650.001	Symbol	Occurs	PROPOSED treatment 6	takes her hand back before it gets there	
 830-20.2.p04.650.002	Symbol	Occurs	PROPOSED treatment 6	his badge, which is always crooked	
-100-12.2.p04.800.010	Ahdia Bacchus	Theme	PROPOSED treatment 6	takes her hand back before it gets there	Avoidance vs action
+100-12.2.p04.800.011	Ahdia Bacchus	Theme	PROPOSED treatment 6	takes her hand back before it gets there	Avoidance vs action
 810-6.2.p04.800.001	Avoidance vs action	Theme	PROPOSED treatment 6	takes her hand back before it gets there	Ahdia Bacchus
 230-4.2.p04.310.001	CR-7	Ability limit	PROPOSED treatment 7	takes a few hours	
 100-66.2.p04.400.003	Dr. Ryu Matsuda	Speaks	PROPOSED treatment 7	lets slip what one costs	
@@ -333,7 +341,7 @@ code	thing	concept	source	what	with
 100-66.2.p04.400.005	Dr. Ryu Matsuda	Speaks	PROPOSED treatment 9	"Why not? That Faeris drone is CADENS property technically."	
 100-12.2.p04.400.007	Ahdia Bacchus	Speaks	PROPOSED treatment 9	"So are you, Ryu."	
 100-66.2.p04.400.006	Dr. Ryu Matsuda	Speaks	PROPOSED treatment 9	"What about the convention center. Overseer can take me home."	
-100-12.2.p04.500.006	Ahdia Bacchus	Relationship	PROPOSED treatment 9		Dr. Ryu Matsuda
+100-12.2.p04.500.007	Ahdia Bacchus	Relationship	PROPOSED treatment 9		Dr. Ryu Matsuda
 100-66.2.p04.500.003	Dr. Ryu Matsuda	Relationship	PROPOSED treatment 9		Ahdia Bacchus
 710-P20.2.p04.610.002	Ryu asks Ahdia for a lift	Used	PROPOSED treatment 9		
 210-1.2.p04.610.001	FAERIS drone (the unit that tracks Ahdia)	Used	PROPOSED treatment 9		
