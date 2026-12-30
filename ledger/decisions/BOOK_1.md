@@ -211,3 +211,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ryu's line at 15:131 names him, in Joe's words: 'we're still behind Dr. Raz Jericho, the guy your brother tried rescuing at the warehouse that night. He's leaps and bounds ahead of us and even we don't know how.' Applied. This is now the first place Book 1 gives Jericho's name, and Ahdia learns the man Firas followed is the leading expert.
 
 **Filed:** ARCS:CHR-JERICHO, ARCS:CHR-RYU; replaces B-0276
+
+## 2026-12-30: What 'even we don't know how' means (B-0278)
+
+**Joe, verbatim:** "Even we don't know suggests, "we can monitor the warehouse, Kain, and even you when you're using your powers to some extent, but we can't decipher the man's math""
+
+**Ruled:** Joe's gloss on Ryu's line at 15:131: CADENS can monitor the warehouse, Kain, and even Ahdia when she uses her powers to some extent, but it cannot decipher Jericho's math. The line implies this; it is not spelled out on the page.
+
+**Filed:** ARCS:CHR-JERICHO
