@@ -1318,3 +1318,51 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Leah's fear flashback sits before her Your mom joke.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0454
+
+## 2026-12-30: Move 19: something involving Tess's FAERIS drone (B-0457)
+
+**Joe, verbatim:** "I think what needs to happen is something involving her FAERIS drone. That's actually relationship, not just a tool she has constantly trailing her. This is to set up and hint at the AI sentience plotline in later books. Maybe she uses her FAERIS to infiltrate and spy on Kain who is a meeting with her father or she taps into a server that has CCTV footage of them talking. The scene needs her to abandon Ruth or leave Ruth unprotected, right? Well, first, how is she even doing that to begin with? That needs light setup."
+
+**Ruled:** Move 19 should involve Tess's FAERIS drone, which is a relationship and not just a tool constantly trailing her; this sets up and hints at the AI sentience plotline of later books. Offered as maybes: she uses her FAERIS to infiltrate and spy on Kain in a meeting with her father, or she taps a server holding CCTV footage of them talking. The scene needs her to abandon Ruth or leave Ruth unprotected, and how she is protecting Ruth in the first place needs light setup.
+
+**Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-19
+
+## 2026-12-30: Priorities around move 19: Ruth's arc, Eidolon made explicit, Tess and her FAERIS (B-0458)
+
+**Joe, verbatim:** "I think we need to address three things here, in order of priority: Ruth's story arc, actually doing some investigation, Eidolon's presence more explicitly detailed (for the first time?) and the extent of his abilities to stoke fear, and Tess's relationship with her FAERIS."
+
+**Ruled:** To address here, in order of priority: (1) Ruth's story arc, with her actually doing some investigation; (2) Eidolon's presence more explicitly detailed, perhaps for the first time, and the extent of his abilities to stoke fear; (3) Tess's relationship with her FAERIS.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON, ARCS:CHR-TESS
+
+## 2026-12-30: Move 19 area: Leah's injury may send Ruth to Jericho about Eidolon (B-0459)
+
+**Joe, verbatim:** "So Ruth is coming from mending Leah's injury; does that motivate her somehow to stepping up her investigations of CADENS? Should that bring her to Jericho to talk about Eidolon? Has he done that yet? I don't think so and this could be the opportunity."
+
+**Ruled:** Offered as questions and an opportunity: Ruth comes from mending Leah's injury; that may motivate her to step up her investigation inside CADENS, and bring her to Jericho to talk about Eidolon. Jericho has not yet told anyone about Eidolon; this could be the opportunity.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-JERICHO, ARCS:CHR-EIDOLON
+
+## 2026-12-30: Move 19: what Tess gets from spying on Kain and her father (B-0460)
+
+**Joe, verbatim:** "Tess might get something Kain says that's out of context for her, but we can operate under the knowledge that Kain is furious about having one of his clones kidnapped. Tess learns about the Kain clones, that's pretty valuable. and about her father being a goon, not a boss."
+
+**Ruled:** Tess might catch something Kain says that is out of context for her. Working knowledge behind it: Kain is furious about having one of his clones kidnapped. Tess learns about the Kain clones, which is valuable, and learns that her father is a goon, not a boss.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-KAIN, CHAPTERS:CH-2-19
+
+## 2026-12-30: Move 19: go-ahead to lay it out on this footing (B-0461)
+
+**Joe, verbatim:** "Make it happen"
+
+**Ruled:** Joe's go-ahead to lay move 19 out on the footing agreed in the thread: Ruth leaves from mending Leah and goes to Jericho alone, who names Eidolon; Tess takes her FAERIS off Ruth to spy on Kain and her father, learns of the clones and that her father is a goon. The shots are Claude's proposal, not ratified.
+
+**Filed:** CHAPTERS:CH-2-19
+
+## 2026-12-30: Move 10: comms inside CADENS run through Tess's FAERIS (B-0462)
+
+**Joe, verbatim:** "The drone's field adaptive abilities are the only way they can maintain comms in their secure facility. That should be shared in move 10."
+
+**Ruled:** The drone's field adaptive abilities are the only way Ruth and Tess can maintain comms inside the secure CADENS facility. That is shared in move 10.
+
+**Filed:** CHAPTERS:CH-2-10, ARCS:CHR-TESS, ARCS:CHR-RUTH
