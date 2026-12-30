@@ -867,3 +867,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Tess should still go up a drainpipe in the dress, but at the mansion where the ball is being held, so that she can get into position to eavesdrop. (So the ball is at a mansion, not a hotel; whose is not said. Said in the reader thread, quoting that reader on the cut drainpipe; relayed by the coordinator.)
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: Move 15: Korede meets benevolent racism at the ball (B-0398)
+
+**Joe, verbatim:** "Does Korede get challenged for being Black by the racist cops at the ball? Benevolent racism. "So well-spoken.""
+
+**Ruled:** At the ball Korede is challenged for being Black by the racist cops, in the form of benevolent racism: "So well-spoken."
+
+**Filed:** ARCS:CHR-KOREDE
