@@ -1334,3 +1334,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** To address here, in order of priority: (1) Ruth's story arc, with her actually doing some investigation; (2) Eidolon's presence more explicitly detailed, perhaps for the first time, and the extent of his abilities to stoke fear; (3) Tess's relationship with her FAERIS.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON, ARCS:CHR-TESS
+
+## 2026-12-30: Move 19 area: Leah's injury may send Ruth to Jericho about Eidolon (B-0459)
+
+**Joe, verbatim:** "So Ruth is coming from mending Leah's injury; does that motivate her somehow to stepping up her investigations of CADENS? Should that bring her to Jericho to talk about Eidolon? Has he done that yet? I don't think so and this could be the opportunity."
+
+**Ruled:** Offered as questions and an opportunity: Ruth comes from mending Leah's injury; that may motivate her to step up her investigation inside CADENS, and bring her to Jericho to talk about Eidolon. Jericho has not yet told anyone about Eidolon; this could be the opportunity.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-JERICHO, ARCS:CHR-EIDOLON
