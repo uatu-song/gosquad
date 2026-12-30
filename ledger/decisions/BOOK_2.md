@@ -67,3 +67,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** The phrase 'ingenue of an illusionist troupe' (Ahdia's new life with the squad) is to be used as a line of dialogue in the chapter 4 scene.
 
 **Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA
+
+## 2026-12-29: move 2 meaning (what Ahdia risks) (B-0241)
+
+**Joe, verbatim:** "She puts her life at risk and nobody takes care of it, except Ryu who has to do it in secret. How's that?"
+
+**Ruled:** What Ahdia puts at risk at move 2 is her life, and nobody takes care of it except Ryu, who has to do it in secret. Proposed by Joe as the reading of the move ('How's that?'); holding.
+
+**Filed:** CHAPTERS:CH-2-04, ARCS:CHR-AHDIA, ARCS:CHR-RYU
