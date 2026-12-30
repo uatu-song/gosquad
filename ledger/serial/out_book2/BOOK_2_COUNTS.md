@@ -3,7 +3,7 @@
 - Ratified shots coded: 220: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 632 in force (434 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 633 in force (435 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -43,7 +43,7 @@ Every shot in a coded section has rows; the build stops if one has none. "Rows" 
 | move 16 | ratified | 7 | 111 | 16 | the narrator |
 | move 17 | ratified | 14 | 232 | 31 | the narrator |
 | move 18 | ratified | 11 | 191 | 38 | the narrator |
-| move 19 | ratified | 15 | 223 | 24 | the narrator |
+| move 19 | ratified | 15 | 225 | 23 | the narrator |
 | tearing | ratified | 10 | 70 | 16 | the narrator |
 | move 20 | ratified | 10 | 86 | 8 | the narrator |
 
@@ -54,12 +54,12 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Looks | Wears | Body | Mind | Uses ability | Ability limit | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme | Holds point of view | Makes a joke | Makes a pop culture reference |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 3.1 | 5 | 31 | 5 | 1 |  |  |  |  |  | 1 |  | 1 |  | 3 | 2 | 2 |  |  | 3 |  | 1 |  |
-| 100-2 | Ruth Carter | debate 3 | 34 | 106 | 22 |  | 2 |  | 3 | 3 | 3 | 5 | 1 | 1 |  | 14 | 17 | 22 | 7 | 8 | 4 |  |  |  |
+| 100-2 | Ruth Carter | debate 3 | 34 | 107 | 22 |  | 2 |  | 3 | 3 | 3 | 5 | 1 | 1 |  | 14 | 17 | 22 | 7 | 8 | 4 |  |  |  |
 | 100-10 | Faraz Bacchus |  |  | 21 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-12 | Ahdia Bacchus | 2.2 | 41 | 132 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 34 | 31 | 4 |  | 2 |  | 6 | 2 | 5 | 3 |  |  |  | 16 | 12 | 19 | 4 | 7 | 9 |  | 6 |  |
-| 100-19 | Tess Whitford | 1.11 | 62 | 73 | 7 |  | 3 |  | 7 | 2 | 7 | 11 |  | 8 | 1 | 17 | 33 | 36 | 11 | 7 | 21 | 1 | 6 |  |
+| 100-19 | Tess Whitford | 1.11 | 62 | 74 | 7 |  | 3 |  | 7 | 2 | 7 | 12 |  | 8 | 1 | 17 | 33 | 36 | 11 | 7 | 21 | 1 | 6 |  |
 | 100-20 | Victor Hernandez | 1.6 | 20 | 44 | 5 |  | 3 | 1 | 1 |  | 2 | 1 |  |  | 2 | 7 | 11 | 13 | 3 | 3 | 4 |  | 3 |  |
 | 100-21 | Leah Turner | debate 3 | 39 | 76 | 4 | 1 | 2 |  | 6 | 8 | 2 | 2 | 2 | 4 |  | 13 | 19 | 21 | 10 | 4 | 11 |  | 5 |  |
 | 100-22 | Dr. Jericho | move 19 6 | 6 | 41 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 2 | 5 | 1 | 1 |  |  |  |  |
@@ -381,7 +381,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 |---|---|---|---|---|---|---|---|---|
 | 420-2 | Ahdia's penthouse | debate 1 | 37 | 18 | 4 |  |  | 37 |
 | 420-8 | Ahdia's kitchen | debate 7 | 2 |  |  |  |  | 2 |
-| 420-10 | Tess's studio | dinner at Tess's 1 | 9 |  |  |  |  | 9 |
+| 420-10 | Tess's studio | dinner at Tess's 1 | 10 |  |  |  |  | 10 |
 | 420-P1 | The bathroom mirror | 1.1 | 2 | 4 |  |  | 1 | 2 |
 | 420-P2 | Ahdia's room | debate 12 | 9 | 2 | 2 |  |  | 9 |
 
@@ -438,7 +438,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Knows |
 |---|---|---|---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | debate 7 | 2 | 1 | 1 |  | 2 |  |
-| 520-5 | CADENS | treatment 7 | 12 | 48 | 6 |  | 11 | 1 |
+| 520-5 | CADENS | treatment 7 | 11 | 49 | 6 |  | 10 | 1 |
 | 520-7 | CIA |  |  | 1 |  |  |  |  |
 
 ## 530 Organizations: business, politics, crime
@@ -455,8 +455,8 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Uses ability | Ability limit | Used |
 |---|---|---|---|---|---|---|---|---|---|
 | 610-1 | Time power | debate 4 | 5 | 6 | 1 |  |  | 1 | 4 |
-| 610-3 | Tess's teleportation (by FAERIS) | 2.2 | 7 |  |  |  | 4 |  | 4 |
-| 610-5 | Translocation (FAERIS) | debate 1 | 3 | 14 |  |  | 2 | 1 |  |
+| 610-3 | Tess's teleportation (by FAERIS) | 2.2 | 8 |  |  |  | 5 |  | 5 |
+| 610-5 | Translocation (FAERIS) | debate 1 | 3 | 15 |  |  | 2 | 1 |  |
 | 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 2.4 | 1 |  |  |  | 1 |  |  |
 | 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 2.5 | 1 |  |  |  | 1 |  |  |
 | 610-13 | Ruth's callouts | 2.7 | 1 |  |  |  | 1 |  |  |
@@ -606,7 +606,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 710-P85 | The fear training, in flashback | 3.5 | 2 | 3 |  | 1 |  |  | 2 |  |  |
 | 710-P86 | The squad's identity is not to be threatened |  |  | 1 |  |  |  |  |  |  |  |
 | 710-P87 | Tess's FAERIS keeps watch over Ruth | move 18 3 | 5 | 3 | 1 |  |  | 1 |  | 3 | 2 |
-| 710-P88 | Tess and her FAERIS, a relationship | move 19 4 | 2 | 2 |  |  |  |  | 2 |  |  |
+| 710-P88 | Tess and her FAERIS, a relationship | move 19 4 | 1 | 2 |  |  |  |  | 1 |  |  |
 | 710-P89 | Eidolon targets Ruth |  |  | 5 |  |  |  |  |  |  |  |
 | 710-P90 | Eidolon's moving point of view | move 20 1 | 1 | 1 |  |  |  | 1 |  |  |  |
 | 710-P91 | Ryu's backstory with the FAERIS drones | move 20 8 | 1 | 1 |  |  |  | 1 |  | 1 |  |
@@ -795,7 +795,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 830-4 | Irony (words or situation) | 1.1 | 52 |  | 9 |  | 52 |
 | 830-5 | Simile | debate 3 | 14 |  | 2 |  | 15 |
 | 830-6 | Metaphor | 3.5 | 2 |  |  |  | 2 |
-| 830-8 | Personification | speech and 9 | 5 |  | 2 |  | 5 |
+| 830-8 | Personification | speech and 9 | 4 |  | 2 |  | 4 |
 | 830-9 | Sound words | speech and 8 | 1 |  |  |  | 1 |
 | 830-11 | Contrast (not this, that) | 1.7 | 8 |  | 2 |  | 8 |
 | 830-12 | Paradox | tearing 4 | 1 |  | 1 |  | 1 |
@@ -983,7 +983,6 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 920-P147 | Event: Tess sends her FAERIS off Ruth to follow Kain | move 19 3 | 1 |  |  |  | 1 |  |  |  |
 | 920-P148 | Event: Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones | move 19 5 | 2 |  |  |  | 2 |  |  |  |
 | 920-P149 | Event: Jericho names Eidolon to Ruth | move 19 6 | 2 |  |  |  | 2 |  |  |  |
-| 920-P150 | Event: The drone goes back to CADENS on its own | move 19 12 | 1 |  |  |  | 1 |  |  |  |
 | 920-P151 | Event: Leta and Tess at the apartment | move 19 13 | 1 |  |  |  | 1 |  |  |  |
 | 920-P152 | Event: Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods | move 19 14 | 1 |  |  |  | 1 |  |  |  |
 | 920-P153 | Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |  |  | 2 |  |  |  |  |  |  |
@@ -999,6 +998,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 920-P163 | Event: Eidolon moves through CADENS and closes on Ruth, and she panics | move 20 1 | 1 |  |  |  | 1 |  |  |  |
 | 920-P164 | Event: Ruth takes an auto injector from her old lab | move 20 7 | 1 |  |  |  | 1 |  |  |  |
 | 920-P165 | Event: Ryu finds Ruth and brings her back to the dark penthouse | move 20 8 | 1 |  |  |  | 1 |  |  |  |
+| 920-P166 | Event: The drone teleports Tess out of the garage on her order and stays with her | move 19 12 | 1 |  |  |  | 1 |  |  |  |
 
 ## In Book 1 and not in Book 2 so far
 

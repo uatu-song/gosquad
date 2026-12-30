@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,7 +10,6 @@ Beats and rulings, not finished pages.
 | 830-8.2.b00.650.002 | rewind 2 | Occurs | The spray gathers itself out of the light |  |
 | 830-8.2.b00.650.003 | move 16 5 | Occurs | Grief goes looking for a villain |  |
 | 830-8.2.b00.650.004 | move 19 4 | Occurs | It does not go |  |
-| 830-8.2.b00.650.005 | move 19 12 | Occurs | She says its name. It keeps going. |  |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (2)
 

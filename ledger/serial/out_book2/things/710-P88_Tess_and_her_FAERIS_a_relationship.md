@@ -2,12 +2,11 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the ratified shots (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P88.2.b00.630.001 | move 19 4 | Setup planted | "It does not go" (named by Joe) |  |
-| 710-P88.2.b00.630.002 | move 19 12 | Setup planted | "The drone is already heading back toward CADENS before Tess tells it to" (named by Joe) |  |
 
 ## Setups and payoffs that are ruled and have no beat yet (1)
 

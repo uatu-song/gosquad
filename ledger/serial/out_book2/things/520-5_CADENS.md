@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (12)
+## In the ratified shots (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,11 +15,10 @@ Beats and rulings, not finished pages.
 | 520-5.2.b00.610.006 | move 17 5 | Used | he is a member |  |
 | 520-5.2.b00.610.007 | move 19 2 | Used | whose suit it is |  |
 | 520-5.2.b00.610.008 | move 19 9a | Used | its instruments |  |
-| 520-5.2.b00.610.009 | move 19 12 | Used | where it heads |  |
-| 520-5.2.b00.610.010 | move 19 14 | Used | the outfit he means |  |
-| 520-5.2.b00.610.011 | move 20 1 | Used |  |  |
+| 520-5.2.b00.610.009 | move 19 14 | Used | the outfit he means |  |
+| 520-5.2.b00.610.010 | move 20 1 | Used |  |  |
 
-## Rulings (48)
+## Rulings (49)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -47,7 +46,7 @@ Beats and rulings, not finished pages.
 | 520-5.2.r10.900.022 | B-0462 | Ruled | The drone's field adaptive abilities are the only way Ruth and Tess can maintain comms inside the secure CADENS facility. That is shared in move 10. | Tess Whitford, Ruth Carter, FAERIS, Tess's own FAERIS drone, Ruth and Tess's comms inside CADENS, through the drone, FAERIS's field adaptive abilities (limited range) |
 | 520-5.2.r00.900.023 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Tess Whitford, Victor Hernandez, Ruth Carter, Ahdia's penthouse, FAERIS, Tess's own FAERIS drone, The squad gets Leah out without Ahdia, The arena parking structure |
 | 520-5.2.r00.900.024 | B-0467, series | Ruled | FAERIS can teleport anywhere, but its field adaptive abilities have limited range. (So the range limit sits on the field adaptive abilities, such as keeping comms alive inside secure CADENS, not on where it can go.) | Translocation (FAERIS), FAERIS, FAERIS's field adaptive abilities (limited range) |
-| 520-5.2.r19.900.025 | B-0469, changed in part by B-0512 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
+| 520-5.2.r19.900.025 | B-0469, changed in part by B-0514 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
 | 520-5.2.r20.900.026 | B-0472, changed in part by B-0495 | Ruled | Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben. | Ruth Carter, Victor Hernandez, Ben Bukowski, Tess Whitford, Dr. Ryu Matsuda, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, Leah Turner, FAERIS, Disbanding the squad, Leta Owolowo, Eidolon targets Ruth, Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |
 | 520-5.2.r00.900.027 | B-0474, changed in part by B-0477 | Ruled | Background knowledge, not written into the story beat: Eidolon is already in CADENS, somehow secretly being influenced by Jericho. The how depends on the way Eidolon works. Jericho planned on affecting Ruth the next time he saw her. His motive is an open question. | Dr. Jericho, Eidolon, Ruth Carter, Eidolon is already inside CADENS, influenced by Jericho, Eidolon targets Ruth, Jericho's motive: a fear-infected CADENS he can steer, Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |
 | 520-5.2.r00.900.028 | B-0475, series | Ruled | Jericho has no fears, which makes him immune to Eidolon (who can only amplify fear that is already there). Said as background to how Jericho can be near Eidolon inside CADENS and influence it. | Dr. Jericho, Eidolon, Jericho has no fears and is immune to Eidolon |
@@ -58,19 +57,20 @@ Beats and rulings, not finished pages.
 | 520-5.2.r00.900.033 | B-0499, changed in part by B-0500 | Ruled | The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open. | Ruth Carter, Director Harriet Bourn, Eidolon, Event: Eidolon targets Ruth inside CADENS, and Ruth panics |
 | 520-5.2.r00.900.034 | B-0501, changed in part by B-0506, locked with the rest of the journey by B-0504, some details still a maybe | Ruled | Maybe (Joe's idea, holding): in a panic Ruth concocts more CR-7, or already took some from CADENS before Ryu takes care of her; she basically steals it because she is scared and thinks it might help her, even if only in her mind. She has the auto injector in her grip and has her Firas flashback (maybe she is at the parkour academy and looking at the dagger again reminds her of Firas). Instead of injecting herself she injects Leah, off page. PAYOFF: Leah makes a surprise last-minute appearance and is able to take part in the unmasking event. | Ruth Carter, Leah Turner, Firas Bacchus, CR-7, Parkour and freerunning, The dagger on Firas's filing cabinet, Dr. Ryu Matsuda, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The CR-7 auto injector Ruth takes, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |
 | 520-5.2.r20.900.035 | B-0513 | Ruled | Move 20 (Eidolon takes Ruth inside CADENS; ten shots) is ratified as laid out. Ryu's and Ruth's lines there are Joe's to give when it is time. Claude's holding picks inside stay marked. | Ruth Carter, Dr. Ryu Matsuda, Eidolon |
-| 520-5.2.r00.900.036 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow |
-| 520-5.2.r00.900.037 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow |
-| 520-5.2.r00.900.038 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda |
-| 520-5.2.r00.900.039 | MC-0005, series | Ruled | The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader. | The Hyper Seed |
-| 520-5.2.r00.900.040 | OG-0016, series | Ruled | Jericho becomes chief science officer. | Dr. Jericho, THE POLICE, everything |
-| 520-5.2.r00.900.041 | OG-0017, series | Ruled | CADENS believes the Seed is dormant through Book 2. | The Hyper Seed |
-| 520-5.2.r00.900.042 | PW-0002, series | Ruled | Live through Book 2. The team knows; CADENS does not. | Ahdia Bacchus, Time power |
-| 520-5.2.r00.900.043 | K-0495 | Ruled | CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12. | Ahdia power is live, The Hyper Seed |
-| 520-5.2.r00.900.044 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, Harding Kain |
-| 520-5.2.r00.900.045 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Geneva's assassination, Dr. Jericho, FAERIS, The shooter, no face shown |
-| 520-5.2.r00.900.046 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, THE POLICE, everything |
-| 520-5.2.r00.900.047 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, THE POLICE, everything |
-| 520-5.2.r00.900.048 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, THE POLICE, everything |
+| 520-5.2.r19.900.036 | B-0514 | Ruled | Claude's shot at the end of move 19 (the drone heads back toward CADENS before Tess tells it to and leaves her behind) is taken back: it complicates things unnecessarily. Instead the drone teleports Tess somewhere on her order and stays with her. So it is with Tess, not Ruth, through move 20, and with her at move 21. | Tess Whitford, Translocation (FAERIS), Ruth Carter |
+| 520-5.2.r00.900.037 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow |
+| 520-5.2.r00.900.038 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, FAERIS, THE POLICE, everything, Geneva Windrow |
+| 520-5.2.r00.900.039 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda |
+| 520-5.2.r00.900.040 | MC-0005, series | Ruled | The Seed was never dormant. That is a secret from CADENS, not from the team. The first use in Book 2 should surprise the reader. | The Hyper Seed |
+| 520-5.2.r00.900.041 | OG-0016, series | Ruled | Jericho becomes chief science officer. | Dr. Jericho, THE POLICE, everything |
+| 520-5.2.r00.900.042 | OG-0017, series | Ruled | CADENS believes the Seed is dormant through Book 2. | The Hyper Seed |
+| 520-5.2.r00.900.043 | PW-0002, series | Ruled | Live through Book 2. The team knows; CADENS does not. | Ahdia Bacchus, Time power |
+| 520-5.2.r00.900.044 | K-0495 | Ruled | CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12. | Ahdia power is live, The Hyper Seed |
+| 520-5.2.r00.900.045 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, Harding Kain |
+| 520-5.2.r00.900.046 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Geneva's assassination, Dr. Jericho, FAERIS, The shooter, no face shown |
+| 520-5.2.r00.900.047 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, THE POLICE, everything |
+| 520-5.2.r00.900.048 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, THE POLICE, everything |
+| 520-5.2.r00.900.049 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, THE POLICE, everything |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (6)
 

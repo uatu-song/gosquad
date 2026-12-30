@@ -2049,3 +2049,4 @@
 920	P163	b_eidolontakes		Event: Eidolon moves through CADENS and closes on Ruth, and she panics
 920	P164	b_takesinjector		Event: Ruth takes an auto injector from her old lab
 920	P165	b_ryufindsruth		Event: Ryu finds Ruth and brings her back to the dark penthouse
+920	P166	b_teleportshome		Event: The drone teleports Tess out of the garage on her order and stays with her

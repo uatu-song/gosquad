@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (8)
+## In the ratified shots (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,3 +14,5 @@ Beats and rulings, not finished pages.
 | 610-3.2.b00.300.004 | move 18 6 | Uses ability | teleports the three of them out | Tess Whitford |
 | 610-3.2.b00.610.003 | move 18 6 | Used | out of the smoke |  |
 | 610-3.2.b00.610.004 | move 18 7 | Used | they arrive by it |  |
+| 610-3.2.b00.300.005 | move 19 12 | Uses ability | by her FAERIS | Tess Whitford |
+| 610-3.2.b00.610.005 | move 19 12 | Used | on her order, where to is read as home |  |

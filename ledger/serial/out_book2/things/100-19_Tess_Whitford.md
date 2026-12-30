@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (171)
+## In the ratified shots (172)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -168,8 +168,9 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.620.006 | move 19 8 | Knows | her father is a goon, not a boss |  |
 | 100-19.2.b00.500.030 | move 19 10 | Relationship | the way she has for weeks | Ruth Carter |
 | 100-19.2.b00.610.010 | move 19 10 | Used | does not answer |  |
-| 100-19.2.b00.400.016 | move 19 12 | Speaks | its name |  |
-| 100-19.2.b00.500.031 | move 19 12 | Relationship | it does not wait for her | Tess's own FAERIS drone |
+| 100-19.2.b00.300.012 | move 19 12 | Uses ability | by her FAERIS | Tess's teleportation (by FAERIS) |
+| 100-19.2.b00.400.016 | move 19 12 | Speaks | gives the order |  |
+| 100-19.2.b00.500.031 | move 19 12 | Relationship | it goes where she says and stays with her | Tess's own FAERIS drone |
 | 100-19.2.b00.400.017 | move 19 13 | Speaks | "He's not even" |  |
 | 100-19.2.b00.500.032 | move 19 13 | Relationship | what passes is Joe's to give | Leta Owolowo |
 | 100-19.2.b00.600.036 | move 19 13 | Acts | stops |  |
@@ -178,7 +179,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.500.033 | move 20 5 | Relationship | she calls for her and gets nothing | Ruth Carter |
 | 100-19.2.b00.610.011 | move 20 5 | Used | called, does not answer |  |
 
-## Rulings (73)
+## Rulings (74)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -241,7 +242,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.r10.900.057 | B-0462 | Ruled | The drone's field adaptive abilities are the only way Ruth and Tess can maintain comms inside the secure CADENS facility. That is shared in move 10. | Ruth Carter, CADENS, FAERIS, Tess's own FAERIS drone, Ruth and Tess's comms inside CADENS, through the drone, FAERIS's field adaptive abilities (limited range) |
 | 100-19.2.r18.900.058 | B-0463, changed in part by B-0464 | Ruled | Tess teleports into the arena parking structure (by her FAERIS). Given in answer to whether a reminder of the drone is needed between moves 10 and 19: this is it. | FAERIS, Tess's own FAERIS drone, The arena parking structure |
 | 100-19.2.r00.900.059 | B-0464 | Ruled | Tess and Victor teleport into the arena parking structure together. Her FAERIS is available for it because Ruth is involved in the rescue (as medical support at the penthouse), so she is not inside CADENS needing the drone. | Victor Hernandez, Ruth Carter, Ahdia's penthouse, CADENS, FAERIS, Tess's own FAERIS drone, The squad gets Leah out without Ahdia, The arena parking structure |
-| 100-19.2.r19.900.060 | B-0469, changed in part by B-0512 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Leah Turner, Harding Kain, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
+| 100-19.2.r19.900.060 | B-0469, changed in part by B-0514 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Leah Turner, Harding Kain, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
 | 100-19.2.r20.900.061 | B-0472, changed in part by B-0495 | Ruled | Things go off the rails for the squad before Ruth disbands them. Shape: Ruth has no FAERIS to extract her from CADENS HQ and is abandoned, which may trigger the beginning of her fear state. She runs into Ryu, who brings her back to the penthouse. The squad is missing apart from Leah, asleep; Ahdia's door is closed; Ryu cannot stay; she is alone. Victor and Ben are on patrol (maybe another march is happening); Tess is maybe with Leta again. Victor and Ben are attacked by civilians they are trying to help and almost die. Tess finally gets her head right, appears, saves them and brings them all back to the penthouse. Ruth disbands them. Offered as a shape; placements to be settled with more context. This puts the disbanding after the attack (so the immediate, inexplicable attempt of the earlier message gives way to it), and the attacked pair is Victor and Ben. | Ruth Carter, Victor Hernandez, Ben Bukowski, Dr. Ryu Matsuda, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, Leah Turner, CADENS, FAERIS, Disbanding the squad, Leta Owolowo, Eidolon targets Ruth, Event: Victor and Ben are attacked by the civilians they are helping, and Tess saves them |
 | 100-19.2.r00.900.062 | B-0480, series | Ruled | Clarifies the one-drone ruling: the FAERIS drones are a flock (Ryu has his own, Tess hers), and they have the capability of being many. They teleport through mechanized quantum entanglement and can be wherever they need to be at any time (everything everywhere all at once) within their field range. Being many is one of their field adaptive capabilities, and no one knows the upper limits of those. | Translocation (FAERIS), FAERIS, Dr. Ryu Matsuda, Tess's own FAERIS drone, FAERIS's field adaptive abilities (limited range), Ryu's own FAERIS drone, The FAERIS drones as a flock, A FAERIS drone being many places at once |
 | 100-19.2.r00.900.063 | B-0488, changed in part by B-0489 | Ruled | Tess's final act before the end of Book 2 is coalescing the squad back together. | The Go Squad, The squad comes apart and comes back together |
@@ -252,9 +253,10 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.068 | B-0510 | Ruled | There is lots of leeway in what the infected crowd does and sees, because the mob will not remember anything after the squad neutralize Eidolon, at least for the conclusion of this book. (Covers Leta and Korede turning on Tess, and what the crowd sees at the unmasking.) | Eidolon, The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Korede Owolowo, Leta Owolowo, Event: The squad neutralize Eidolon, and the mob remembers nothing |
 | 100-19.2.r00.900.069 | B-0511, series | Ruled | A step further than detection (B-0478): with its field adaptive abilities FAERIS can prevent, not neutralize, Eidolon from infecting someone it protects. Joe notes field adaptive abilities are the magic wand so far. Two uses: it keeps the heroes unimpaired in that moment, and it makes Tess realize how she failed Ruth (SETUP: Tess takes her drone off Ruth at move 19; PAYOFF: Tess's realization). | Eidolon, Translocation (FAERIS), Ruth Carter, FAERIS, FAERIS's field adaptive abilities (limited range) |
 | 100-19.2.r19.900.070 | B-0512 | Ruled | Tess's line to her drone at move 19 is Joe's, replacing Claude's ('She's fine. It's one night.'): "She'll be fine, we'll be right back, we have to [whatever reason she feels compelled to peel away]". The bracket is his placeholder; the reason is not written. SETUP for Tess realizing she failed Ruth (B-0511). | Ruth Carter, FAERIS, Tess's own FAERIS drone |
-| 100-19.2.r00.900.071 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.072 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
-| 100-19.2.r00.900.073 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r19.900.071 | B-0514 | Ruled | Claude's shot at the end of move 19 (the drone heads back toward CADENS before Tess tells it to and leaves her behind) is taken back: it complicates things unnecessarily. Instead the drone teleports Tess somewhere on her order and stays with her. So it is with Tess, not Ruth, through move 20, and with her at move 21. | Translocation (FAERIS), Ruth Carter, CADENS |
+| 100-19.2.r00.900.072 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.073 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS, Geneva's assassination |
+| 100-19.2.r00.900.074 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (28)
 

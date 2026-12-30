@@ -114,7 +114,6 @@ J B-0457 "This is to set up and hint at the AI sentience plotline in later books
 S 1:20:147 They're becoming sentient
 S 1:25:3 It crossed the intersection and did not leave
 S* M19:4 It does not go
-S* M19:12 The drone is already heading back toward CADENS before Tess tells it to
 P* B-0457@later this sets up and hints at the AI sentience plotline of later books
 N The payoff is in later books; which one is not set.
 = motherfaerissecret

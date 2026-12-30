@@ -12517,11 +12517,11 @@
 ]
 },
 {
-"code": "920-P150",
+"code": "920-P166",
 "at": "T5.2100.170",
 "how": "order",
-"title": "The drone goes back to CADENS on its own",
-"why": "M19 12",
+"title": "The drone teleports Tess out of the garage on her order and stays with her",
+"why": "M19 12; where it takes her is read as home",
 "by": [],
 "part": [],
 "seen": [
@@ -12543,7 +12543,7 @@
 "at": "T5.2100.171~2899.900",
 "how": "span",
 "title": "Eidolon targets Ruth inside CADENS, and Ruth panics",
-"why": "after the drone leaves in move 19; how long after is not set; move 20 puts it the same night",
+"why": "after the drone leaves with Tess in move 19; how long after is not set; move 20 puts it the same night",
 "by": [
 "B-0470",
 "B-0484",

@@ -1782,12 +1782,12 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M19 6 and 9 to 11; the first time anyone in the story is told its name; cut against the garage
 - Shown: Book 2 move 19 6 (Dr. Jericho, Ruth Carter); Book 2 move 19 9-11 (Dr. Jericho, Ruth Carter)
 
-**T5.2100.170** The drone goes back to CADENS on its own (920-P150; before/after only)
-- Placed by: M19 12
+**T5.2100.170** The drone teleports Tess out of the garage on her order and stays with her (920-P166; before/after only)
+- Placed by: M19 12; where it takes her is read as home
 - Shown: Book 2 move 19 12 (Tess Whitford)
 
 **T5.2100.171~2899.900** Eidolon targets Ruth inside CADENS, and Ruth panics (920-P155; somewhere between)
-- Placed by: after the drone leaves in move 19; how long after is not set; move 20 puts it the same night
+- Placed by: after the drone leaves with Tess in move 19; how long after is not set; move 20 puts it the same night
 - Rulings: B-0470, B-0484, B-0498, B-0499
 
 **T5.2100.172** Eidolon moves through CADENS and closes on Ruth, and she panics (920-P163; before/after only)

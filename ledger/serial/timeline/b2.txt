@@ -289,7 +289,7 @@ e b_garage 2100.160 order | Kain, furious that one of his was taken, orders the 
 e b_eidolonnamed 2100.165 order | Jericho names Eidolon to Ruth | M19 6 and 9 to 11; the first time anyone in the story is told its name; cut against the garage
  s M19:6-6
  s M19:9-11 -tess
-e b_droneback 2100.170 order | The drone goes back to CADENS on its own | M19 12
+e b_teleportshome 2100.170 order | The drone teleports Tess out of the garage on her order and stays with her | M19 12; where it takes her is read as home
  s M19:12-12
 e b_eidolontakes 2100.172 order | Eidolon moves through CADENS and closes on Ruth, and she panics | M20 1 to 6; read as the same night, straight after Jericho's door
  s M20:1-6
