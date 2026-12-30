@@ -34,7 +34,7 @@ Beats and rulings, not finished pages.
 | 100-21.2.b00.610.005 | station 6 | Used |  | Leah's keys |
 | 100-21.2.b00.800.003 | station 6 | Theme | then she needs it for her keys | Avoidance vs action |
 
-## Rulings (23)
+## Rulings (24)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -60,7 +60,8 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.020 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ruth Carter, Ben Bukowski, The suit stripes, one colour per member |
 | 100-21.2.r00.900.021 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ruth Carter, Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
 | 100-21.2.r00.900.022 | B-0359 | Ruled | On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional. | Ruth Carter, The parkour school (the Academy), Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Dr. Ryu Matsuda |
-| 100-21.2.r00.900.023 | B-0378, holding idea | Ruled | Offered as a maybe: Leah and Tess come up with a plan, after which Leah asks her employer to transfer her to a coffee shop near the convention center (or something like it). This is the impetus for her investigating. Context: Joe asked what the impetus was for Leah doing this at all; the proposed beats had given her none. | Tess Whitford, The convention center, The convention and Geneva's speech, Leah's investigation of the assassination |
+| 100-21.2.r00.900.023 | B-0378, changed in part by B-0379, holding idea | Ruled | Offered as a maybe: Leah and Tess come up with a plan, after which Leah asks her employer to transfer her to a coffee shop near the convention center (or something like it). This is the impetus for her investigating. Context: Joe asked what the impetus was for Leah doing this at all; the proposed beats had given her none. | Tess Whitford, The convention center, The convention and Geneva's speech, Leah's investigation of the assassination |
+| 100-21.2.r00.900.024 | B-0379 | Ruled | The reader does not see Leah asking her employer for the transfer. The plan with Tess and the transfer are handled as a bit of montage, like in Ocean's Eleven. | Tess Whitford |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (8)
 
@@ -75,17 +76,19 @@ Beats and rulings, not finished pages.
 | 100-21.2.v00.320.003 | PROVISIONAL move 9 6b | Parkour move | hands on the crown, body over it flat as a plank | Vault, kind not named |
 | 100-21.2.v00.320.004 | PROVISIONAL move 9 6b | Parkour move | a roll on the far side | Roll (safety roll, dive roll) |
 
-## PROPOSED beats, not ratified, not in any total (23)
+## PROPOSED beats, not ratified, not in any total (25)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-21.2.p00.400.001 | PROPOSED move 12 2 | Speaks | "Since when?" |  |
+| 100-21.2.p00.220.001 | PROPOSED move 13 0 | Wears | a different apron, a new name tag |  |
+| 100-21.2.p00.400.002 | PROPOSED move 13 0 | Speaks | the plan, heard while it is being carried out | Tess Whitford |
 | 100-21.2.p00.500.001 | PROPOSED move 13 0 | Relationship | they plan it together | Tess Whitford |
-| 100-21.2.p00.600.001 | PROPOSED move 13 0 | Acts | come up with a plan, where and what is said is not set (Joe: maybe) | Tess Whitford |
-| 100-21.2.p00.600.002 | PROPOSED move 13 0 | Acts | asks her employer for a transfer to a shop near the convention center (Joe: maybe) |  |
-| 100-21.2.p00.220.001 | PROPOSED move 13 1 | Wears | her apron, a marker behind her ear |  |
+| 100-21.2.p00.600.001 | PROPOSED move 13 0 | Acts | come up with a plan (Joe: maybe) | Tess Whitford |
+| 100-21.2.p00.600.002 | PROPOSED move 13 0 | Acts | starts at the new shop, her asking for the transfer is not shown |  |
+| 100-21.2.p00.220.002 | PROPOSED move 13 1 | Wears | her apron, a marker behind her ear |  |
 | 100-21.2.p00.600.003 | PROPOSED move 13 1 | Acts | walks the whole line with free coffee |  |
-| 100-21.2.p00.400.002 | PROPOSED move 13 1a | Speaks | it must have been awful, being here that night |  |
+| 100-21.2.p00.400.003 | PROPOSED move 13 1a | Speaks | it must have been awful, being here that night |  |
 | 100-21.2.p00.600.004 | PROPOSED move 13 1a | Acts | writes a name on every cup and down her forearm |  |
 | 100-21.2.p00.620.001 | PROPOSED move 13 1a | Knows | none of them were there that night |  |
 | 100-21.2.p00.800.001 | PROPOSED move 13 1a | Theme | says the same soft thing to each of them | Secrets and their cost |
@@ -97,8 +100,8 @@ Beats and rulings, not finished pages.
 | 100-21.2.p00.320.003 | PROPOSED move 13 2 | Parkour move | A roof run to the penthouse done one-handed | Sprint or running line |
 | 100-21.2.p00.320.004 | PROPOSED move 13 2 | Parkour move | A gap she would normally take running, taken standing | Leap or jump |
 | 100-21.2.p00.600.006 | PROPOSED move 13 2 | Acts | takes the last six coffees to the penthouse over the roofs, apron off |  |
-| 100-21.2.p00.400.003 | PROPOSED move 13 3 | Speaks | tells it in pieces to whoever is in front of her |  |
-| 100-21.2.p00.400.004 | PROPOSED move 13 3 | Speaks | "He tipped. Liars don't tip." |  |
+| 100-21.2.p00.400.004 | PROPOSED move 13 3 | Speaks | tells it in pieces to whoever is in front of her |  |
+| 100-21.2.p00.400.005 | PROPOSED move 13 3 | Speaks | "He tipped. Liars don't tip." |  |
 | 100-21.2.p00.500.002 | PROPOSED move 13 3 | Relationship |  | Victor Hernandez |
 | 100-21.2.p00.600.007 | PROPOSED move 13 3 | Acts | hands the coffees round |  |
 | 100-21.2.p00.860.001 | PROPOSED move 13 3 | Makes a joke | He tipped. Liars don't tip | Deadpan and dry wit |

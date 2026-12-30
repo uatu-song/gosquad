@@ -1451,8 +1451,8 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: T 9 and 10; B-0311: after the shooting
 - Shown: Book 2 tearing 9-10 (Bellatrix, Eidolon, The person awake at the window)
 
-**T5.2010.130~2060.005** Leah and Tess make a plan; Leah asks for a transfer near the convention center (920-P86; somewhere between; PROPOSED)
-- Placed by: M13 0; before she works the cordon, the day is not set (B-0378, a maybe)
+**T5.2010.130~2060.005** Leah and Tess make a plan; Leah transfers to a shop near the convention center (920-P86; somewhere between; PROPOSED)
+- Placed by: M13 0; before she works the cordon, the day is not set (B-0378, a maybe; B-0379)
 - Shown: Book 2 move 13 0 PROPOSED (Leah Turner, Tess Whitford)
 
 ## T5.2020 The morning after

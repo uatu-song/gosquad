@@ -118,16 +118,20 @@ code	thing	concept	source	what	with	story time	tells of
 910-1.2.p00.700.003	The story clock	Time	PROPOSED move 12 6	the same speech		T5.2050.020~2050.040	
 100-12.2.p00.800.002	Ahdia Bacchus	Theme	PROPOSED move 12 6	alone with it	Secrets and their cost	T5.2050.020~2050.040	
 810-4.2.p00.800.002	Secrets and their cost	Theme	PROPOSED move 12 6	alone with it	Ahdia Bacchus	T5.2050.020~2050.040	
+100-21.2.p00.220.001	Leah Turner	Wears	PROPOSED move 13 0	a different apron, a new name tag		T5.2010.130~2060.005	
+100-21.2.p00.400.002	Leah Turner	Speaks	PROPOSED move 13 0	the plan, heard while it is being carried out	Tess Whitford	T5.2010.130~2060.005	
+100-19.2.p00.400.002	Tess Whitford	Speaks	PROPOSED move 13 0	the plan, heard while it is being carried out	Leah Turner	T5.2010.130~2060.005	
 100-21.2.p00.500.001	Leah Turner	Relationship	PROPOSED move 13 0	they plan it together	Tess Whitford	T5.2010.130~2060.005	
 100-19.2.p00.500.001	Tess Whitford	Relationship	PROPOSED move 13 0	they plan it together	Leah Turner	T5.2010.130~2060.005	
-100-21.2.p00.600.001	Leah Turner	Acts	PROPOSED move 13 0	come up with a plan, where and what is said is not set (Joe: maybe)	Tess Whitford	T5.2010.130~2060.005	
-100-19.2.p00.600.001	Tess Whitford	Acts	PROPOSED move 13 0	come up with a plan, where and what is said is not set (Joe: maybe)	Leah Turner	T5.2010.130~2060.005	
-100-21.2.p00.600.002	Leah Turner	Acts	PROPOSED move 13 0	asks her employer for a transfer to a shop near the convention center (Joe: maybe)		T5.2010.130~2060.005	
-410-P13.2.p00.610.001	The coffee shop near the convention center	Used	PROPOSED move 13 0	the shop she asks for		T5.2010.130~2060.005	
-410-P5.2.p00.610.001	The convention center	Used	PROPOSED move 13 0	near it		T5.2010.130~2060.005	
+100-21.2.p00.600.001	Leah Turner	Acts	PROPOSED move 13 0	come up with a plan (Joe: maybe)	Tess Whitford	T5.2010.130~2060.005	
+100-19.2.p00.600.001	Tess Whitford	Acts	PROPOSED move 13 0	come up with a plan (Joe: maybe)	Leah Turner	T5.2010.130~2060.005	
+100-21.2.p00.600.002	Leah Turner	Acts	PROPOSED move 13 0	starts at the new shop, her asking for the transfer is not shown		T5.2010.130~2060.005	
+410-P13.2.p00.610.001	The coffee shop near the convention center	Used	PROPOSED move 13 0	quick shots of her starting there		T5.2010.130~2060.005	
+410-P5.2.p00.610.001	The convention center	Used	PROPOSED move 13 0	seen through the shop window		T5.2010.130~2060.005	
 710-P59.2.p00.630.001	Leah's investigation of the assassination	Setup planted	PROPOSED move 13 0	why she does it		T5.2010.130~2060.005	
-920-P86.2.p00.650.001	Event: Leah and Tess make a plan; Leah asks for a transfer near the convention center	Occurs	PROPOSED move 13 0		Leah Turner, Tess Whitford	T5.2010.130~2060.005	
-100-21.2.p00.220.001	Leah Turner	Wears	PROPOSED move 13 1	her apron, a marker behind her ear		T5.2060.010	
+830-1.2.p00.650.002	Intercutting (broadcasts, notes or voices cut into the scene)	Occurs	PROPOSED move 13 0	cut against quick shots of it happening		T5.2010.130~2060.005	
+920-P86.2.p00.650.001	Event: Leah and Tess make a plan; Leah transfers to a shop near the convention center	Occurs	PROPOSED move 13 0		Leah Turner, Tess Whitford	T5.2010.130~2060.005	
+100-21.2.p00.220.002	Leah Turner	Wears	PROPOSED move 13 1	her apron, a marker behind her ear		T5.2060.010	
 100-21.2.p00.600.003	Leah Turner	Acts	PROPOSED move 13 1	walks the whole line with free coffee		T5.2060.010	
 410-P5.2.p00.610.002	The convention center	Used	PROPOSED move 13 1	the hall, taped off		T5.2060.010	
 360-P2.2.p00.610.001	The police tape around the convention hall	Used	PROPOSED move 13 1	all the way round the hall		T5.2060.010	
@@ -137,7 +141,7 @@ code	thing	concept	source	what	with	story time	tells of
 710-P59.2.p00.610.001	Leah's investigation of the assassination	Used	PROPOSED move 13 1			T5.2060.010	
 710-P45.2.p00.610.001	Caledonia PD takes over the convention hall case	Used	PROPOSED move 13 1	the hall under guard		T5.2060.010	
 920-P79.2.p00.650.001	Event: Leah walks the cordon with coffee until a cop says his shift was swapped off the hall	Occurs	PROPOSED move 13 1	1 to 1b	Leah Turner, The cops on the convention hall cordon, The cop who complains about his overtime	T5.2060.010	
-100-21.2.p00.400.002	Leah Turner	Speaks	PROPOSED move 13 1a	it must have been awful, being here that night		T5.2060.010	
+100-21.2.p00.400.003	Leah Turner	Speaks	PROPOSED move 13 1a	it must have been awful, being here that night		T5.2060.010	
 190-P14.2.p00.400.001	The cops on the convention hall cordon	Speaks	PROPOSED move 13 1a	not me, I was on traffic, ask the day guys		T5.2060.010	
 100-21.2.p00.600.004	Leah Turner	Acts	PROPOSED move 13 1a	writes a name on every cup and down her forearm		T5.2060.010	
 190-P14.2.p00.610.002	The cops on the convention hall cordon	Used	PROPOSED move 13 1a	each asked for a name		T5.2060.010	
@@ -189,9 +193,9 @@ code	thing	concept	source	what	with	story time	tells of
 220-P4.2.p00.220.002	The squad's original suits	Wears	PROPOSED move 13 3		The Go Squad	T5.2060.030	
 100-16.2.p00.230.001	Ben Bukowski	Body	PROPOSED move 13 3	catching his breath		T5.2060.030	
 100-20.2.p00.240.001	Victor Hernandez	Mind	PROPOSED move 13 3	looks at her like she hung the moon		T5.2060.030	
-100-21.2.p00.400.003	Leah Turner	Speaks	PROPOSED move 13 3	tells it in pieces to whoever is in front of her		T5.2060.030	
+100-21.2.p00.400.004	Leah Turner	Speaks	PROPOSED move 13 3	tells it in pieces to whoever is in front of her		T5.2060.030	
 100-16.2.p00.400.002	Ben Bukowski	Speaks	PROPOSED move 13 3	"That's a man complaining about overtime."		T5.2060.030	
-100-21.2.p00.400.004	Leah Turner	Speaks	PROPOSED move 13 3	"He tipped. Liars don't tip."		T5.2060.030	
+100-21.2.p00.400.005	Leah Turner	Speaks	PROPOSED move 13 3	"He tipped. Liars don't tip."		T5.2060.030	
 100-21.2.p00.500.002	Leah Turner	Relationship	PROPOSED move 13 3		Victor Hernandez	T5.2060.030	
 100-20.2.p00.500.001	Victor Hernandez	Relationship	PROPOSED move 13 3		Leah Turner	T5.2060.030	
 510-1.2.p00.600.005	The Go Squad	Acts	PROPOSED move 13 3	mid-drill, land one by one		T5.2060.030	

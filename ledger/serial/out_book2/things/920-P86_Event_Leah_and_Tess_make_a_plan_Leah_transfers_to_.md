@@ -1,4 +1,4 @@
-# 920-P86 Event: Leah and Tess make a plan; Leah asks for a transfer near the convention center: Book 2 so far
+# 920-P86 Event: Leah and Tess make a plan; Leah transfers to a shop near the convention center: Book 2 so far
 
 Beats and rulings, not finished pages.
 

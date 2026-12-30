@@ -6,5 +6,5 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 410-P13.2.p00.610.001 | PROPOSED move 13 0 | Used | the shop she asks for |  |
+| 410-P13.2.p00.610.001 | PROPOSED move 13 0 | Used | quick shots of her starting there |  |
 | 410-P13.2.p00.610.002 | PROPOSED move 13 1 | Used | her new shop, the transfer |  |

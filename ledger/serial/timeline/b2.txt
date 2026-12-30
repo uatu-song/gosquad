@@ -167,7 +167,7 @@ e b_roofchase 2050.030 order | Kain's men chase the squad off the roofs; they va
 e b_watchesmuted 2050.020~2050.040 span | Ahdia alone watches the same speech with the sound off | M12 6; the speech is still on
  s M12:6-6
 day 2060 order | They think they have it | after M12; the day is not stated
-e b_leahplan 2010.130~2060.005 span | Leah and Tess make a plan; Leah asks for a transfer near the convention center | M13 0; before she works the cordon, the day is not set (B-0378, a maybe)
+e b_leahplan 2010.130~2060.005 span | Leah and Tess make a plan; Leah transfers to a shop near the convention center | M13 0; before she works the cordon, the day is not set (B-0378, a maybe; B-0379)
  s M13:0-0
 e b_overtime 2060.010 order | Leah walks the cordon with coffee until a cop says his shift was swapped off the hall | M13 1 to 1b
  s M13:1-1b +cordoncops

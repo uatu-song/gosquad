@@ -6,7 +6,7 @@ Beats and rulings, not finished pages.
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 710-P59.2.r00.900.001 | B-0378, holding idea | Ruled | Offered as a maybe: Leah and Tess come up with a plan, after which Leah asks her employer to transfer her to a coffee shop near the convention center (or something like it). This is the impetus for her investigating. Context: Joe asked what the impetus was for Leah doing this at all; the proposed beats had given her none. | Leah Turner, Tess Whitford, The convention center, The convention and Geneva's speech |
+| 710-P59.2.r00.900.001 | B-0378, changed in part by B-0379, holding idea | Ruled | Offered as a maybe: Leah and Tess come up with a plan, after which Leah asks her employer to transfer her to a coffee shop near the convention center (or something like it). This is the impetus for her investigating. Context: Joe asked what the impetus was for Leah doing this at all; the proposed beats had given her none. | Leah Turner, Tess Whitford, The convention center, The convention and Geneva's speech |
 
 ## PROPOSED beats, not ratified, not in any total (5)
 

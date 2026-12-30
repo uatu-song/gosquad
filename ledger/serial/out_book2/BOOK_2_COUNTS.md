@@ -3,7 +3,7 @@
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 15: move 12 (chapter not set) = 6, move 13 (chapter not set) = 9. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 501 in force (318 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 3 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 502 in force (319 for Book 2, 183 for the series). 15 replaced rulings are left out of the counts and listed at the end. 3 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -20,9 +20,9 @@
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 30 | 114 | 4 | 2 |
 | 100-16 | Ben Bukowski | 19 | 21 | 5 | 2 |
-| 100-19 | Tess Whitford | 16 | 32 | 7 | 4 |
+| 100-19 | Tess Whitford | 16 | 33 | 7 | 4 |
 | 100-20 | Victor Hernandez | 8 | 23 | 5 | 3 |
-| 100-21 | Leah Turner | 9 | 23 | 3 | 7 |
+| 100-21 | Leah Turner | 9 | 24 | 3 | 7 |
 | 100-22 | Dr. Jericho |  | 30 | 4 |  |
 | 100-23 | Harding Kain | 1 | 34 | 2 | 5 |
 | 100-32 | Chief John Whitford | 1 | 9 | 3 | 4 |
@@ -531,7 +531,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 5 |  | 2 | 1 |
+| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 5 |  | 2 | 2 |
 | 830-2 | Repetition, refrain and parallel structure | 14 |  | 3 | 1 |
 | 830-4 | Irony (words or situation) | 20 |  | 11 | 7 |
 | 830-5 | Simile | 9 |  | 2 | 2 |
@@ -668,7 +668,7 @@
 | 920-P81 | Event: Leah crosses the roofs with the coffees |  |  |  | 1 |
 | 920-P82 | Event: The squad puts it together and thinks it has the chief |  |  |  | 1 |
 | 920-P83 | Event: Leta marches with half the crowd; people cross the road |  |  |  | 1 |
-| 920-P86 | Event: Leah and Tess make a plan; Leah asks for a transfer near the convention center |  |  |  | 1 |
+| 920-P86 | Event: Leah and Tess make a plan; Leah transfers to a shop near the convention center |  |  |  | 1 |
 
 ## Rulings that name no one thing
 
