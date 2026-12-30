@@ -58,3 +58,5 @@ e r_infected T5.2110.130~2899.940 span | Leta and Korede are infected by Eidolon
  b B-0508
 e r_leahback T5.2110.195~2899.975 span | Leah arrives with Ruth, still limping | move 29; no beats yet
  b B-0506 B-0507
+e r_mobforgets T5.2110.210~2899.990 span | The squad neutralize Eidolon, and the mob remembers nothing | after the unmasking, at least through the end of this book; no beats yet
+ b B-0510 B-0186

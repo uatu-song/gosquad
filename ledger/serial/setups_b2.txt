@@ -57,8 +57,10 @@ P* B-0491 Then she tells them what to do: unmask. They trust her
 P* B-0187 seems to work until Eidolon pivots in an unexpected way
 N Kain's dare depends on it fitting (Joe) and is not placed. Jericho telling Ruth why it works has no beat. Ruth's order has no beat.
 = forgettwist|710|The city can't remember who the squad are
+J B-0510 "the mob won't remember anything after they neutralize Eidolon"
 J B-0186 "they're not able to remember who the Go Squad are after this event. Twist"
 P* B-0186 they cannot remember who the Go Squad are after the event
+R* B-0510 the mob will not remember anything after the squad neutralize Eidolon
 N A twist with nothing planted for it yet: no beat shows fear taking someone's memory.
 = disband
 J B-0472 "Ruth disbands them"
@@ -702,7 +704,7 @@ J? B-0496 "This march may need a SETUP, mentioned by Leta to Tess in one of thei
 J? B-0495 "Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta"
 S*? B-0496 mentioned by Leta to Tess in one of their interactions
 P* B-0496 the march itself, where Victor and Ben are overwatch and civilians turn on them
-N Which scene between Leta and Tess carries it is not placed, and the march has no beat. Joe has since said there is one too many march scenes; which one goes is not ruled.
+N Which scene between Leta and Tess carries it is not placed, and the march has no beat. Joe has since said there is one too many march scenes; which one goes is not ruled. It goes to TRIOMF headquarters, against Kain's presidency (B-0509); which of the marches that is has not been answered.
 = firasrhyme|710|Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself
 J B-0502 "It also rhymes with Firas injecting Ahdia instead of himself at the end of book 1"
 J B-0501 "instead of injecting herself, she injects Leah (off page)"
@@ -719,3 +721,10 @@ R* B-0503 CR-7 treats physical injury, which is what lets it work on Leah's knee
 P* B-0506 Leah arrives with Ruth in move 29
 P* B-0501 Leah makes a surprise last-minute appearance
 N Joe first offered this as a maybe, then locked Ruth's journey with it in (B-0504). No beat yet. How Ruth gets the CR-7, and where she is when she has the flashback, are both open.
+= failedruth|710|Tess takes her drone off Ruth, then realizes she failed her
+J B-0511 "making Tess realize how she failed Ruth"
+J B-0512 "She'll be fine, we'll be right back"
+S* M19:4 She'll be fine, we'll be right back, we have to
+R* B-0511 prevent, not neutralize, Eidolon from infecting someone it protects
+P* B-0511 it makes Tess realize how she failed Ruth
+N The realization has no beat and no move. The reason Tess gives the drone is still a blank Joe left to fill.

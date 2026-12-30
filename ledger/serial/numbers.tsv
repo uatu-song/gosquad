@@ -1203,6 +1203,7 @@
 710	P116	marchtold		Leta tells Tess about the coming march
 710	P117	leahback		Leah is out for months, and comes back at the last minute for the unmasking
 710	P118	firasrhyme		Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself
+710	P119	failedruth		Tess takes her drone off Ruth, then realizes she failed her
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2041,3 +2042,4 @@
 920	P159	r_lowest		Event: Ruth's lowest point
 920	P160	r_leahback		Event: Leah arrives with Ruth, still limping
 920	P161	r_infected		Event: Leta and Korede are infected by Eidolon and turn on Tess
+920	P162	r_mobforgets		Event: The squad neutralize Eidolon, and the mob remembers nothing

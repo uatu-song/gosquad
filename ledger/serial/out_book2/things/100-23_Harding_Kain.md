@@ -61,7 +61,7 @@ Beats and rulings, not finished pages.
 | 100-23.2.b00.620.002 | move 19 14 | Knows | the way in and out belongs to one outfit |  |
 | 100-23.2.b00.800.008 | move 19 14 | Theme | he does not pull back | Power without oversight |
 
-## Rulings (42)
+## Rulings (43)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -95,18 +95,19 @@ Beats and rulings, not finished pages.
 | 100-23.2.r19.900.028 | B-0460 | Ruled | Tess might catch something Kain says that is out of context for her. Working knowledge behind it: Kain is furious about having one of his clones kidnapped. Tess learns about the Kain clones, which is valuable, and learns that her father is a goon, not a boss. | Tess Whitford |
 | 100-23.2.r19.900.029 | B-0461 | Ruled | Joe's go-ahead to lay move 19 out on the footing agreed in the thread: Ruth leaves from mending Leah and goes to Jericho alone, who names Eidolon; Tess takes her FAERIS off Ruth to spy on Kain and her father, learns of the clones and that her father is a goon. The shots are Claude's proposal, not ratified. | Ruth Carter, Tess Whitford, Leah Turner, Dr. Jericho, FAERIS, Eidolon, Tess's own FAERIS drone, Tess's FAERIS keeps watch over Ruth |
 | 100-23.2.r00.900.030 | B-0466, series, changed in part by B-0467 | Ruled | The one FAERIS drone can be in many places simultaneously only within a range. (Given to square the one-drone idea with move 19, where sending it after Kain has to leave Ruth without it.) | Translocation (FAERIS), Ruth Carter, FAERIS |
-| 100-23.2.r19.900.031 | B-0469 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Tess Whitford, Leah Turner, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
+| 100-23.2.r19.900.031 | B-0469, changed in part by B-0512 | Ruled | Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked. | Ruth Carter, Tess Whitford, Leah Turner, Dr. Jericho, CADENS, FAERIS, Leta Owolowo, Eidolon, Tess's own FAERIS drone, The CADENS reading over Caledonia since the shooting, The ancient histories in the signals Jericho studies |
 | 100-23.2.r00.900.032 | B-0492, changed in part by B-0493 | Ruled | Both stand (Joe: 'Can it be both?' then 'word' to Claude's wording): earlier, the idea of unmasking is put on the table as a plan, with Jericho's help, reasoned from the rule that Eidolon can only turn up fear that is already there (the city fears masked strangers Kain called terrorists). The squad does not act on it then. At the climax, after her flashback, Ruth makes the call and they trust her. The idea has merit and works until Eidolon pivots; Jericho looks helpful and is not to blame as far as anyone can tell. The reasoning as worded is Claude's, approved by Joe. | Ruth Carter, Dr. Jericho, The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Eidolon, The Go Squad called terrorists |
 | 100-23.2.r00.900.033 | B-0493 | Ruled | Conditional: Kain, as a public taunt or dare, is the one who first puts 'unmask' on the table (ironic, since Ruth later takes it). Joe: it works as long as it fits. Where and how it is said is not placed. Jericho's part (telling Ruth why it would work) stands from B-0492. | Ruth Carter, Dr. Jericho, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order |
-| 100-23.2.r00.900.034 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
-| 100-23.2.r00.900.035 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
-| 100-23.2.r00.900.036 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
-| 100-23.2.r00.900.037 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
-| 100-23.2.r00.900.038 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
-| 100-23.2.r00.900.039 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
-| 100-23.2.r00.900.040 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
-| 100-23.2.r00.900.041 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
-| 100-23.2.r00.900.042 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
+| 100-23.2.r00.900.034 | B-0509 | Ruled | The march is organized to march on TRIOMF headquarters, to oppose Kain's presidency, which 'represents everything wrong with the country' or something. Which march this is (the one at moves 20-21, or the climax march at 31-34) was asked of Joe and is not yet answered. | Leta Owolowo, TRIOMF, TRIOMF and what Kain runs through it, everything, The march |
+| 100-23.2.r00.900.035 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
+| 100-23.2.r00.900.036 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
+| 100-23.2.r00.900.037 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
+| 100-23.2.r00.900.038 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
+| 100-23.2.r00.900.039 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
+| 100-23.2.r00.900.040 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
+| 100-23.2.r00.900.041 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
+| 100-23.2.r00.900.042 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
+| 100-23.2.r00.900.043 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

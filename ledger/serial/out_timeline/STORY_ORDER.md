@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 76 | 15 |  | 91 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 13 | 16 | 29 |
+| ruling only |  |  | 14 | 16 | 30 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1831,6 +1831,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2110.200~2899.980** Ruth has the Firas flashback, tells the team what it means, and orders them to unmask (920-P157; somewhere between)
 - Placed by: near the climax, after the disbanding; no beats yet
 - Rulings: B-0491
+
+**T5.2110.210~2899.990** The squad neutralize Eidolon, and the mob remembers nothing (920-P162; somewhere between)
+- Placed by: after the unmasking, at least through the end of this book; no beats yet
+- Rulings: B-0510, B-0186
 
 ## T5.2900
 

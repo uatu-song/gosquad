@@ -3,7 +3,7 @@
 - Ratified shots coded: 210: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 627 in force (430 for Book 2, 197 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 631 in force (433 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 8 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -16,16 +16,16 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 5 | 31 | 5 | 1 |
-| 100-2 | Ruth Carter | 25 | 103 | 22 |  |
+| 100-2 | Ruth Carter | 25 | 105 | 22 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 39 | 132 | 4 |  |
 | 100-16 | Ben Bukowski | 34 | 31 | 4 |  |
-| 100-19 | Tess Whitford | 61 | 70 | 6 |  |
+| 100-19 | Tess Whitford | 61 | 73 | 6 |  |
 | 100-20 | Victor Hernandez | 19 | 44 | 5 |  |
 | 100-21 | Leah Turner | 38 | 76 | 3 | 1 |
 | 100-22 | Dr. Jericho | 5 | 41 | 4 |  |
-| 100-23 | Harding Kain | 23 | 42 | 2 |  |
+| 100-23 | Harding Kain | 23 | 43 | 2 |  |
 | 100-32 | Chief John Whitford | 28 | 9 | 3 |  |
 | 100-55 | Director Harriet Bourn | 21 | 30 | 10 |  |
 | 100-66 | Dr. Ryu Matsuda | 16 | 39 | 4 |  |
@@ -33,8 +33,8 @@
 | 100-132 | Howitzer, CADENS operative | 1 | 4 | 1 |  |
 | 100-133 | Greyhound, CADENS operative | 1 | 5 | 1 |  |
 | 100-134 | Mercury, CADENS operative |  | 3 | 1 |  |
-| 100-P1 | Korede Owolowo | 24 | 46 |  |  |
-| 100-P2 | Leta Owolowo | 12 | 32 |  |  |
+| 100-P1 | Korede Owolowo | 24 | 47 |  |  |
+| 100-P2 | Leta Owolowo | 12 | 34 |  |  |
 | 100-P3 | Isaiah Bennett | 6 | 10 |  |  |
 | 100-P4 | The riot cop kicked half a block | 1 |  |  |  |
 | 100-P5 | The person awake at the window | 2 |  |  |  |
@@ -68,7 +68,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 61 | 72 | 6 |  |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 19 | 15 | 2 |  |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 19 | 16 | 2 |  |
 | 180-5 | Regular police officers | 32 | 15 | 3 |  |
 | 180-12 | Cosmic beings | 5 | 43 |  |  |
 | 180-13 | Kain's copies | 3 | 9 | 1 |  |
@@ -109,7 +109,7 @@
 | 195-P1 | The whole being Eidolon is torn from | 6 | 2 |  |  |
 | 195-P2 | The other colours, scattered when fear is torn out | 2 |  |  |  |
 | 195-P3 | The city's dogs | 2 |  |  |  |
-| 195-P4 | Eidolon | 11 | 45 | 3 |  |
+| 195-P4 | Eidolon | 11 | 47 | 3 |  |
 | 195-P5 | The Helminth |  | 6 |  |  |
 
 ## 210 Tech: FAERIS and its parts
@@ -117,9 +117,9 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 210-1 | FAERIS drone (the unit that tracks Ahdia) | 2 | 1 |  |  |
-| 210-2 | FAERIS | 1 | 37 | 1 |  |
+| 210-2 | FAERIS | 1 | 39 | 1 |  |
 | 210-5 | AR-Ryu |  | 2 |  |  |
-| 210-P1 | Tess's own FAERIS drone | 7 | 10 | 1 |  |
+| 210-P1 | Tess's own FAERIS drone | 7 | 11 | 1 |  |
 | 210-P2 | Mother FAERIS |  | 4 |  |  |
 | 210-P3 | Ryu's own FAERIS drone |  | 2 |  |  |
 | 210-P4 | The FAERIS drones as a flock |  | 2 |  |  |
@@ -389,7 +389,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 510-1 | The Go Squad | 27 | 81 | 9 |  |
+| 510-1 | The Go Squad | 27 | 82 | 9 |  |
 | 510-2 | Victor's non-profit | 1 |  |  |  |
 
 ## 520 Organizations: police, military, government
@@ -404,7 +404,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 530-2 | TRIOMF |  | 5 |  |  |
+| 530-2 | TRIOMF |  | 6 |  |  |
 | 530-3 | Kain's foundation | 4 | 1 |  |  |
 | 530-P1 | The Conclave |  | 20 |  |  |
 | 530-P2 | TRIOMF Security, the private security outfit Kain's foundation hires | 10 | 2 |  |  |
@@ -415,13 +415,13 @@
 |---|---|---|---|---|---|
 | 610-1 | Time power | 5 | 6 | 1 |  |
 | 610-3 | Tess's teleportation (by FAERIS) | 7 |  |  |  |
-| 610-5 | Translocation (FAERIS) | 3 | 13 |  |  |
+| 610-5 | Translocation (FAERIS) | 3 | 14 |  |  |
 | 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 1 |  |  |  |
 | 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 1 |  |  |  |
 | 610-13 | Ruth's callouts | 1 |  |  |  |
 | 610-17 | Kain's growth and strength | 1 |  |  |  |
 | 610-P1 | Rewinding time | 3 | 3 | 1 |  |
-| 610-P2 | FAERIS's field adaptive abilities (limited range) | 2 | 3 | 1 |  |
+| 610-P2 | FAERIS's field adaptive abilities (limited range) | 2 | 4 | 1 |  |
 | 610-P3 | FAERIS can detect Eidolon | 1 | 1 |  |  |
 | 610-P4 | A FAERIS drone being many places at once |  | 2 |  |  |
 
@@ -483,7 +483,7 @@
 | 710-48 | Eighteen months to live |  | 1 |  |  |
 | 710-59 | The squad fights without powers | 4 |  | 8 |  |
 | 710-79 | The Seed has gone dormant |  | 2 |  |  |
-| 710-P1 | The march | 7 | 15 |  |  |
+| 710-P1 | The march | 7 | 16 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 4 | 3 |  |  |
 | 710-P3 | The kettle and the pile | 9 | 8 |  |  |
 | 710-P4 | The million views | 7 | 4 |  |  |
@@ -578,7 +578,7 @@
 | 710-P98 | The reader is made to like Geneva before the shot | 5 |  |  |  |
 | 710-P99 | Ahdia looks like they messed up; it was a sacrifice play | 2 |  |  |  |
 | 710-P100 | Everyone's separate investigations come together | 4 |  | 1 |  |
-| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 | 9 |  |  |
+| 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 | 10 |  |  |
 | 710-P102 | After death Geneva is the "what if" everyone laments | 2 |  | 1 |  |
 | 710-P103 | Tess leaves Ruth unwatched, then gets her head right | 2 |  |  |  |
 | 710-P104 | Kain saves himself and breaks Eidolon's hold on the crowd | 1 |  |  |  |
@@ -595,6 +595,7 @@
 | 710-P116 | Leta tells Tess about the coming march |  |  |  |  |
 | 710-P117 | Leah is out for months, and comes back at the last minute for the unmasking | 1 |  |  |  |
 | 710-P118 | Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself |  |  |  |  |
+| 710-P119 | Tess takes her drone off Ruth, then realizes she failed her | 1 |  |  |  |
 
 ## 720 Story: secrets
 
@@ -947,6 +948,7 @@
 | 920-P159 | Event: Ruth's lowest point |  | 3 |  |  |
 | 920-P160 | Event: Leah arrives with Ruth, still limping |  | 2 |  |  |
 | 920-P161 | Event: Leta and Korede are infected by Eidolon and turn on Tess |  | 1 |  |  |
+| 920-P162 | Event: The squad neutralize Eidolon, and the mob remembers nothing |  | 2 |  |  |
 
 ## Rulings that name no one thing
 

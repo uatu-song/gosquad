@@ -14,9 +14,9 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 3 |
-| 100-2 | Ruth Carter | 3 | 4 | 5 |
+| 100-2 | Ruth Carter | 3 | 4 | 6 |
 | 100-12 | Ahdia Bacchus | 19 | 8 | 47 |
-| 100-19 | Tess Whitford | 1 | 2 | 3 |
+| 100-19 | Tess Whitford | 1 | 2 | 4 |
 | 100-20 | Victor Hernandez |  | 2 | 1 |
 | 100-21 | Leah Turner |  | 4 | 3 |
 | 100-23 | Harding Kain | 3 | 2 | 9 |
@@ -41,7 +41,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 195-P4 | Eidolon | 1 | 3 | 3 |
+| 195-P4 | Eidolon | 1 | 3 | 4 |
 
 ## 410 Places: city and public
 
