@@ -267,3 +267,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Every setup and payoff Joe states is tracked in the codex. He states them himself as such and is specific, so his words are the source. Unambiguous.
 
 **Filed:** book-level
+
+## 2026-12-30: CR-7: Firas was its first recipient, for a bullet wound (B-0503)
+
+**Joe, verbatim:** "Firas is the first CR-7 recipient in book 1, from a bullet wound"
+
+**Ruled:** Firas is the first CR-7 recipient in Book 1, treated for a bullet wound. So CR-7 treats physical injury, which is what lets it work on Leah's knee (B-0501). Book 1 page: Ruth, 'It's designed for trauma patients. Gunshot wounds. Burns. Severe tissue damage.'
+
+**Filed:** MECHANICS:MEC-CR7, ARCS:CHR-FIRAS
