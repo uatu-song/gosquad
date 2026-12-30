@@ -1398,3 +1398,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Joe ratifies move 19 as laid out: Ruth leaves from mending Leah and goes to Jericho alone; Tess sends her FAERIS to watch Kain and her father, out of range of Ruth; Tess learns of the Kain clones and that her father is a goon; Jericho names Eidolon and says what it can do, knowing it from a CADENS reading that matches the ancient histories in the signals he studies (Claude's explanation, ratified with the move); the Leta scene; Kain's answer. Claude's holding picks stay marked.
 
 **Filed:** CHAPTERS:CH-2-19
+
+## 2026-12-30: Move 20: Ruth is exposed and Eidolon targets her (B-0470)
+
+**Joe, verbatim:** "Ruth is exposed. Eidolon targets her."
+
+**Ruled:** At move 20 Ruth is exposed, and Eidolon targets her.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-EIDOLON, CHAPTERS:CH-2-20
