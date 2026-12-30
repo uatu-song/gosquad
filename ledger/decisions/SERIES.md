@@ -163,3 +163,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The dagger on Firas's filing cabinet (Book 1 12:121, 12:179) is an ornament, not a weapon.
 
 **Filed:** ARCS:CHR-FIRAS
+
+## 2026-12-30: Korede: slow radicalization, the simmer below the surface (B-0399)
+
+**Joe, verbatim:** "This is low-key character defining for him. He slowly gets radicalized, rendered complete when his sister is killed. but this is the slow simmer of rage he builds below the surface."
+
+**Ruled:** The benevolent racism at the ball is low-key character defining for Korede. He slowly gets radicalized, rendered complete when his sister (Leta) is killed. The ball is the slow simmer of rage he builds below the surface.
+
+**Filed:** ARCS:CHR-KOREDE
