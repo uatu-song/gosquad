@@ -601,3 +601,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Ruth leads the squad to the shuttered Parkour Academy to bring them back to their roots, and also to face their demons. It is her showing her leadership when all she is doing is what she feels is the right thing to do. They train there.
 
 **Filed:** ARCS:CHR-RUTH
+
+## 2026-12-30: Move 9: the Academy scene shows Firas through objects (B-0364)
+
+**Joe, verbatim:** "The scene needs to show, not tell as much about Firas as we can; pictures, the dagger mentioned in book 1 (assuming that still exists)"
+
+**Ruled:** The Parkour Academy scene needs to show, not tell, as much about Firas as it can: pictures, and the dagger mentioned in Book 1 (which is still on the Book 1 pages: on the filing cabinet inside his office door, 12:121 and 12:179).
+
+**Filed:** ARCS:CHR-FIRAS
