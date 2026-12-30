@@ -1,15 +1,17 @@
 # Book 1 — Go Squad
 
-## THE CURRENT BOOK IS `GoSquad_Book1_v1.3.epub`
+## THE CURRENT BOOK IS `GoSquad_Book1_v1.4.epub`
 
 | File | What it is |
 |---|---|
-| **`GoSquad_Book1_v1.3.epub`** | **The book.** Review copy v1.3, built 2026-12-30 for a beta reader. |
-| `GoSquad_Book1_v1.3.pdf` | The same text as a PDF. |
-| `GoSquad_Book1_v1.3.md` | The same text as one Markdown file. |
-| `v1_2/` | Plain chapter files of the OLD v1.2 text. Superseded; not re-extracted for v1.3. |
+| **`GoSquad_Book1_v1.4.epub`** | **The book.** Review copy v1.4, built 2026-12-30. Replaces v1.3 (now in `_archive/epubs/`). |
+| `GoSquad_Book1_v1.4.pdf` | The same text as a PDF. |
+| `GoSquad_Book1_v1.4.md` | The same text as one Markdown file. |
+| `v1_2/` | Plain chapter files of the OLD v1.2 text. Superseded; not re-extracted since. |
 
-v1.3 = v1.2 plus the December 2026 edits logged in `ledger/DECISIONS_LOG.md`.
+v1.4 = v1.3 plus the December 29 and 30 edits (Kain not a candidate, the Seed and Montana, the
+chapter 17 call, the epilogue lines). Lines still open against those rulings, awaiting Joe's marks:
+`ledger/rulings/2026-12-30_book1_leftover_lines.md`.
 
 There is exactly one epub at this level. If you find a second one, something is wrong.
 Everything superseded lives in `_archive/` (see its README). Nothing in `_archive/` ships.
