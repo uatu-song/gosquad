@@ -21,7 +21,7 @@ Beats and rulings, not finished pages.
 | 100-2.2.b03.600.003 | debate 7 | Acts | won't sit until she has looked everyone over |  |
 | 100-2.2.b04.610.002 | treatment 6 | Used | asked and got "fine." |  |
 
-## Rulings (41)
+## Rulings (42)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -57,17 +57,18 @@ Beats and rulings, not finished pages.
 | 100-2.2.r03.900.030 | B-0318 | Ruled | Ruth should check on Ahdia; she cares about her. Ahdia puts on a brave face, says she's fine, and lies to Ruth. Hence the joking. (Replaces Claude's proposed beat in which nobody checks Ahdia.) | Ahdia Bacchus, Ahdia hides how bad she is |
 | 100-2.2.r00.900.031 | B-0346 | Ruled | Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green. | Tess Whitford, Ben Bukowski, Leah Turner, The suit stripes, one colour per member |
 | 100-2.2.r00.900.032 | B-0353, changed in part by B-0354 | Ruled | Joe ratified every beat structure in BEATS_FEAR_RESPONSE.md up to move 11: the debate (move 2), the treatment, Leah bails Victor out, moves 3 and 4 (Ben at the convention, Bourn's step), move 5 (Geneva and Bourn backstage), move 6 (the speech and the shot), move 7 (Ahdia's rewind fails), the hall afterward and the shooter's side, and moves 8, 9, 10 and 11 (the morning after; Victor frees Ben, Kain announces, Ruth takes the chair; Ruth inside CADENS; Jericho's helpful answer turns suspicion on Tess). The points in them that were Claude's proposals are ratified with them. Still open from before: where the station scene sits; moves 8 to 11 were ratified as laid out, before any rework for action and the new parkour. | Ahdia Bacchus, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Harding Kain, Dr. Jericho, Director Harriet Bourn, CADENS, Geneva Windrow, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Ahdia's CR-7 treatment with Ryu, The convention and Geneva's speech, The shooter, no face shown, Who shot Geneva: the reader isn't told, Ruth takes the chair, Suspicion falls on Tess |
-| 100-2.2.r00.900.033 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.034 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.035 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.036 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.037 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.038 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.039 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.040 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.041 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
+| 100-2.2.r00.900.033 | B-0356 | Ruled | Ruth makes the back-to-basics announcement to the squad while shucking off her battle suit, immediately followed by jumping off the side of a building. She performs an advanced parkour move that brings her safely to the landing. Which move is not yet picked. | The Go Squad, Parkour and freerunning |
+| 100-2.2.r00.900.034 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.035 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.036 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.037 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.038 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.039 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.040 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.041 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.042 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (25)
+## Ratified PROVISIONALLY, expected to change, counted apart (36)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -75,22 +76,33 @@ Beats and rulings, not finished pages.
 | 100-2.2.v00.620.001 | PROVISIONAL move 8 6 | Knows | Ahdia tried to take it back |  |
 | 100-2.2.v00.400.001 | PROVISIONAL move 8 7 | Speaks | no buttons |  |
 | 100-2.2.v00.600.001 | PROVISIONAL move 8 7 | Acts | looks at the palm of her own glove |  |
-| 100-2.2.v00.400.002 | PROVISIONAL move 9 4 | Speaks | tells them what Ryu told her |  |
+| 100-2.2.v00.220.001 | PROVISIONAL move 9 4 | Wears | green | The suit stripes, one colour per member |
+| 100-2.2.v00.220.002 | PROVISIONAL move 9 4 | Wears | under it | The squad's original suits |
+| 100-2.2.v00.220.003 | PROVISIONAL move 9 4 | Wears | stays on | HUD visor |
+| 100-2.2.v00.220.004 | PROVISIONAL move 9 4 | Wears | stays on | The squad's communicators |
+| 100-2.2.v00.400.002 | PROVISIONAL move 9 4 | Speaks | announces that nobody has a button anymore, what Ryu told her |  |
+| 100-2.2.v00.600.002 | PROVISIONAL move 9 4 | Acts | takes the battle suit off piece by piece while she says it |  |
+| 100-2.2.v00.610.001 | PROVISIONAL move 9 4 | Used | coming off | The squad's battle suits |
+| 100-2.2.v00.320.001 | PROVISIONAL move 9 5 | Parkour move | she jumps off the side of the building | Leap or jump |
 | 100-2.2.v00.400.003 | PROVISIONAL move 9 5 | Speaks | they do it the way they did before |  |
 | 100-2.2.v00.400.004 | PROVISIONAL move 9 5 | Speaks | one of Firas's lines, and stops |  |
+| 100-2.2.v00.600.003 | PROVISIONAL move 9 5 | Acts | jumps off the side of the building, at once |  |
 | 100-2.2.v00.800.001 | PROVISIONAL move 9 5 | Theme | what comes out is one of his | Grief and how to carry it |
-| 100-2.2.v00.800.002 | PROVISIONAL move 9 5 | Theme | Ruth says it | What makes for good leadership |
-| 100-2.2.v00.500.002 | PROVISIONAL move 9 6 | Relationship | at her side from here on | Victor Hernandez |
-| 100-2.2.v00.500.003 | PROVISIONAL move 9 6 | Relationship | he objects | Ben Bukowski |
-| 100-2.2.v00.800.003 | PROVISIONAL move 9 6 | Theme | Victor stands with her | What makes for good leadership |
-| 100-2.2.v00.600.002 | PROVISIONAL move 10 1 | Acts | walks in as a visitor |  |
+| 100-2.2.v00.800.002 | PROVISIONAL move 9 5 | Theme | Ruth says it, then goes first | What makes for good leadership |
+| 100-2.2.v00.800.003 | PROVISIONAL move 9 5 | Theme | jumps with no button | Ordinary people choosing to act |
+| 100-2.2.v00.300.001 | PROVISIONAL move 9 6 | Uses ability | an advanced move brings her down safely, which move is not picked yet | Parkour and freerunning |
+| 100-2.2.v00.600.004 | PROVISIONAL move 9 6 | Acts | looks up at them from the landing |  |
+| 100-2.2.v00.500.002 | PROVISIONAL move 9 6a | Relationship | at her side from here on | Victor Hernandez |
+| 100-2.2.v00.500.003 | PROVISIONAL move 9 6a | Relationship | he objects | Ben Bukowski |
+| 100-2.2.v00.800.004 | PROVISIONAL move 9 6a | Theme | Victor stands with her | What makes for good leadership |
+| 100-2.2.v00.600.005 | PROVISIONAL move 10 1 | Acts | walks in as a visitor |  |
 | 100-2.2.v00.500.004 | PROVISIONAL move 10 3 | Relationship |  | Director Harriet Bourn |
 | 100-2.2.v00.400.005 | PROVISIONAL move 10 4 | Speaks | asks what to look for |  |
 | 100-2.2.v00.400.006 | PROVISIONAL move 10 5 | Speaks | yes, too fast |  |
 | 100-2.2.v00.500.005 | PROVISIONAL move 10 5 | Relationship |  | Director Harriet Bourn |
-| 100-2.2.v00.600.003 | PROVISIONAL move 10 5 | Acts | decides alone |  |
-| 100-2.2.v00.800.004 | PROVISIONAL move 10 5 | Theme | made it alone | What makes for good leadership |
-| 100-2.2.v00.600.004 | PROVISIONAL move 10 7 | Acts | keeps walking |  |
+| 100-2.2.v00.600.006 | PROVISIONAL move 10 5 | Acts | decides alone |  |
+| 100-2.2.v00.800.005 | PROVISIONAL move 10 5 | Theme | made it alone | What makes for good leadership |
+| 100-2.2.v00.600.007 | PROVISIONAL move 10 7 | Acts | keeps walking |  |
 | 100-2.2.v00.500.006 | PROVISIONAL move 11 1 | Relationship |  | Dr. Jericho |
 | 100-2.2.v00.400.007 | PROVISIONAL move 11 2 | Speaks | asks how a person gets into a sealed room and out |  |
 | 100-2.2.v00.500.007 | PROVISIONAL move 11 4 | Relationship | neither speaks | Tess Whitford |

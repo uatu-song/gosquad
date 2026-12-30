@@ -68,6 +68,6 @@ Beats and rulings, not finished pages.
 | 100-20.2.v00.500.001 | PROVISIONAL move 9 2 | Relationship | on the same side | Ben Bukowski |
 | 100-20.2.v00.860.001 | PROVISIONAL move 9 2 | Makes a joke | Leah did it for me | Deadpan and dry wit, Banter and teasing |
 | 100-20.2.v00.600.002 | PROVISIONAL move 9 3 | Acts | watch | Ben Bukowski |
-| 100-20.2.v00.400.002 | PROVISIONAL move 9 6 | Speaks | answers him |  |
-| 100-20.2.v00.500.002 | PROVISIONAL move 9 6 | Relationship | at her side from here on | Ruth Carter |
-| 100-20.2.v00.600.003 | PROVISIONAL move 9 6 | Acts | stands next to Ruth |  |
+| 100-20.2.v00.300.001 | PROVISIONAL move 9 6a | Uses ability | lands next to Ruth | Parkour and freerunning |
+| 100-20.2.v00.400.002 | PROVISIONAL move 9 6a | Speaks | answers him |  |
+| 100-20.2.v00.500.002 | PROVISIONAL move 9 6a | Relationship | at her side from here on | Ruth Carter |

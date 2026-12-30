@@ -15,3 +15,9 @@ Beats and rulings, not finished pages.
 | 810-1.2.b00.800.007 | backstage scene 6 | Theme | will say his name anyway | Geneva Windrow |
 | 810-1.2.b00.800.008 | speech and shot 4 | Theme | somebody answers it, then more | The convention crowd |
 | 810-1.2.b00.800.009 | speech and shot 7 | Theme | what she will do anyway | Geneva Windrow |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-1.2.v00.800.001 | PROVISIONAL move 9 5 | Theme | jumps with no button | Ruth Carter |

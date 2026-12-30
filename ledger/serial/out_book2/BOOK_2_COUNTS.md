@@ -1,9 +1,9 @@
 # Book 2 so far: beats and rulings, NOT finished pages
 
 - Ratified shots coded: 111: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, the tearing (chapter not set) = 10.
-- Beats ratified PROVISIONALLY: 29: move 8 (chapter not set) = 8, move 9 (chapter not set) = 7, move 10 (chapter not set) = 7, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
+- Beats ratified PROVISIONALLY: 30: move 8 (chapter not set) = 8, move 9 (chapter not set) = 8, move 10 (chapter not set) = 7, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 0. Every beat laid out so far is ratified or ratified provisionally.
-- Rulings coded: 477 in force (297 for Book 2, 180 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 479 in force (299 for Book 2, 180 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -15,7 +15,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 5 | 17 | 1 |  |
-| 100-2 | Ruth Carter | 5 | 41 | 14 |  |
+| 100-2 | Ruth Carter | 5 | 42 | 15 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 30 | 113 | 4 |  |
@@ -98,11 +98,13 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 220-7 | HUD visor |  | 1 |  |  |
+| 220-7 | HUD visor |  | 1 | 1 |  |
 | 220-11 | Tess's armor | 1 |  |  |  |
 | 220-P1 | The battlesuit palm button | 1 | 2 | 2 |  |
-| 220-P2 | The squad's battle suits | 6 | 2 |  |  |
-| 220-P3 | The suit stripes, one colour per member | 6 | 2 |  |  |
+| 220-P2 | The squad's battle suits | 6 | 2 | 1 |  |
+| 220-P3 | The suit stripes, one colour per member | 6 | 2 | 1 |  |
+| 220-P4 | The squad's original suits |  | 1 | 1 |  |
+| 220-P5 | The squad's communicators |  | 1 | 2 |  |
 
 ## 230 Tech: medical
 
@@ -226,7 +228,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 5 | 10 | 5 |  |
+| 420-2 | Ahdia's penthouse | 5 | 10 | 6 |  |
 | 420-8 | Ahdia's kitchen | 2 |  |  |  |
 | 420-P1 | The bathroom mirror | 2 | 4 |  |  |
 | 420-P2 | Ahdia's room | 2 | 2 | 2 |  |
@@ -258,7 +260,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 510-1 | The Go Squad | 13 | 61 | 3 |  |
+| 510-1 | The Go Squad | 13 | 63 | 5 |  |
 
 ## 520 Organizations: police, military, government
 
@@ -291,7 +293,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 620-1 | Parkour and freerunning | 2 | 6 |  |  |
+| 620-1 | Parkour and freerunning | 2 | 8 | 2 |  |
 | 620-4 | Hand to hand fighting | 2 |  |  |  |
 | 620-6 | Medicine | 1 |  |  |  |
 | 620-7 | Tactics and planning | 3 |  |  |  |
@@ -300,10 +302,10 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 630-1 | All parkour and freerunning moves | 4 |  |  |  |
+| 630-1 | All parkour and freerunning moves | 4 |  | 1 |  |
 | 630-2 | Sprint or running line | 1 |  |  |  |
 | 630-6 | Drop | 1 |  |  |  |
-| 630-7 | Leap or jump | 2 |  |  |  |
+| 630-7 | Leap or jump | 2 |  | 1 |  |
 
 ## 640 Abilities: hand-to-hand moves
 
@@ -326,7 +328,7 @@
 | 710-26 | Victor and Leah | 4 | 6 |  |  |
 | 710-30 | Tess can't repeat the teleport |  | 1 |  |  |
 | 710-48 | Eighteen months to live |  | 1 |  |  |
-| 710-59 | The squad fights without powers | 1 |  | 2 |  |
+| 710-59 | The squad fights without powers | 1 |  | 4 |  |
 | 710-79 | The Seed has gone dormant |  | 2 |  |  |
 | 710-P1 | The march | 6 | 13 |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 4 | 3 |  |  |
@@ -338,7 +340,7 @@
 | 710-P8 | The convention and Geneva's speech | 12 | 9 |  |  |
 | 710-P9 | Suspicion falls on Tess |  | 4 | 5 |  |
 | 710-P10 | The policeman's ball |  | 9 |  |  |
-| 710-P11 | The squad goes back to basics without powers |  | 2 | 2 |  |
+| 710-P11 | The squad goes back to basics without powers |  | 2 | 5 |  |
 | 710-P12 | Firas haunts Ruth |  | 1 | 1 |  |
 | 710-P13 | The second march and riot |  | 3 |  |  |
 | 710-P14 | Jericho's helpful act |  | 1 | 2 |  |
@@ -371,9 +373,10 @@
 | 710-P41 | The Helminth |  | 2 |  |  |
 | 710-P42 | Bourn's agency hangs on the election | 1 |  |  |  |
 | 710-P43 | Ben is held as a witness |  |  | 3 |  |
-| 710-P44 | Ruth takes the chair |  | 1 | 3 |  |
+| 710-P44 | Ruth takes the chair |  | 1 | 4 |  |
 | 710-P45 | Caledonia PD takes over the convention hall case |  |  | 2 |  |
 | 710-P48 | The "ingenue of an illusionist troupe" line | 1 | 1 |  |  |
+| 710-P49 | Ruth jumps off the roof |  |  | 3 |  |
 
 ## 720 Story: secrets
 
@@ -423,7 +426,7 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 810-1 | Ordinary people choosing to act | 9 |  |  |  |
+| 810-1 | Ordinary people choosing to act | 9 |  | 1 |  |
 | 810-2 | Institutions fail the people they serve | 6 |  | 1 |  |
 | 810-3 | Hope and what sustains it | 7 |  |  |  |
 | 810-4 | Secrets and their cost | 9 |  | 3 |  |
@@ -468,7 +471,7 @@
 | 830-6 | Metaphor | 2 |  |  |  |
 | 830-8 | Personification | 2 |  |  |  |
 | 830-9 | Sound words | 1 |  |  |  |
-| 830-11 | Contrast (not this, that) | 8 |  | 1 |  |
+| 830-11 | Contrast (not this, that) | 8 |  | 2 |  |
 | 830-12 | Paradox | 1 |  | 1 |  |
 | 830-13 | Callback to an earlier page | 10 |  | 3 |  |
 | 830-14 | Dramatic irony (the reader knows more than a character) | 12 |  | 5 |  |
@@ -490,13 +493,14 @@
 
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
-| 850-1 | All action scenes | 3 |  |  |  |
-| 850-3 | Runs and traversals | 1 |  |  |  |
+| 850-1 | All action scenes | 3 |  | 1 |  |
+| 850-3 | Runs and traversals | 1 |  | 1 |  |
 | 850-7 | Rescues | 1 |  |  |  |
 | 850-38 | Ambushes | 1 |  |  |  |
 | 850-P1 | Scene: The police kettle the march | 1 |  |  |  |
 | 850-P2 | Scene: The squad breaks the kettle | 1 |  |  |  |
 | 850-P3 | Scene: The rooftop gap: Tess's first jump | 1 |  |  |  |
+| 850-P4 | Scene: Ruth jumps off the penthouse roof and the squad follows |  |  | 1 |  |
 
 ## 910 Time: the story clock
 
@@ -567,11 +571,13 @@
 | 920-P53 | Event: Ryu explains to Ruth what the rewind cost |  |  | 2 |  |
 | 920-P54 | Event: A detective questions Ben and keeps him |  |  | 1 |  |
 | 920-P55 | Event: Victor gets Ben out; Kain announces his run on the lobby TV |  |  | 1 |  |
-| 920-P56 | Event: Ruth says they go back to doing it without a button; Ryu brings a badge |  |  | 1 |  |
+| 920-P56 | Event: On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves |  |  | 1 |  |
 | 920-P57 | Event: Bourn asks Ruth to look for whoever did it |  |  | 1 |  |
 | 920-P58 | Event: The chief takes the hall; Ruth and Tess see it on the screens |  |  | 2 |  |
 | 920-P59 | Event: Jericho explains that only the drones could do it |  |  | 2 |  |
 | 920-P60 | Event: That night nobody will say it to Tess |  |  | 1 |  |
+| 920-P63 | Event: Ruth jumps off the roof and the squad follows her down |  |  | 1 |  |
+| 920-P64 | Event: Ryu brings Ruth the visitor's badge from Overseer |  |  | 1 |  |
 
 ## Rulings that name no one thing
 

@@ -141,61 +141,104 @@ code	thing	concept	source	what	with	story time	tells of
 920-P47.2.v00.660.002	Event: Geneva is shot, and this time it holds	Told of	PROVISIONAL move 9 3		Ben Bukowski, Victor Hernandez, The desk sergeant	T5.2020.040	T5.2010.100 (920-P47)
 100-23.2.v00.800.001	Harding Kain	Theme	PROVISIONAL move 9 3	should be dead, asks for their vote	Impunity of the powerful	T5.2020.040	T5.2010.100 (920-P47)
 810-15.2.v00.800.001	Impunity of the powerful	Theme	PROVISIONAL move 9 3	should be dead, asks for their vote	Harding Kain	T5.2020.040	T5.2010.100 (920-P47)
+100-2.2.v00.220.001	Ruth Carter	Wears	PROVISIONAL move 9 4	green	The suit stripes, one colour per member	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+220-P3.2.v00.220.001	The suit stripes, one colour per member	Wears	PROVISIONAL move 9 4	green	Ruth Carter	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+100-2.2.v00.220.002	Ruth Carter	Wears	PROVISIONAL move 9 4	under it	The squad's original suits	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+220-P4.2.v00.220.001	The squad's original suits	Wears	PROVISIONAL move 9 4	under it	Ruth Carter	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+100-2.2.v00.220.003	Ruth Carter	Wears	PROVISIONAL move 9 4	stays on	HUD visor	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+220-7.2.v00.220.001	HUD visor	Wears	PROVISIONAL move 9 4	stays on	Ruth Carter	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+100-2.2.v00.220.004	Ruth Carter	Wears	PROVISIONAL move 9 4	stays on	The squad's communicators	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+220-P5.2.v00.220.001	The squad's communicators	Wears	PROVISIONAL move 9 4	stays on	Ruth Carter	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 510-1.2.v00.310.001	The Go Squad	Ability limit	PROVISIONAL move 9 4	nobody has a button		T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
-100-2.2.v00.400.002	Ruth Carter	Speaks	PROVISIONAL move 9 4	tells them what Ryu told her		T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+100-2.2.v00.400.002	Ruth Carter	Speaks	PROVISIONAL move 9 4	announces that nobody has a button anymore, what Ryu told her		T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 510-1.2.v00.600.001	The Go Squad	Acts	PROVISIONAL move 9 4	together but for Ahdia		T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
-420-2.2.v00.610.002	Ahdia's penthouse	Used	PROVISIONAL move 9 4			T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+100-2.2.v00.600.002	Ruth Carter	Acts	PROVISIONAL move 9 4	takes the battle suit off piece by piece while she says it		T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+420-2.2.v00.610.002	Ahdia's penthouse	Used	PROVISIONAL move 9 4	its roof		T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+100-2.2.v00.610.001	Ruth Carter	Used	PROVISIONAL move 9 4	coming off	The squad's battle suits	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+220-P2.2.v00.610.001	The squad's battle suits	Used	PROVISIONAL move 9 4	coming off	Ruth Carter	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 710-59.2.v00.610.002	The squad fights without powers	Used	PROVISIONAL move 9 4			T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+710-P11.2.v00.610.001	The squad goes back to basics without powers	Used	PROVISIONAL move 9 4			T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 100-12.2.v00.610.001	Ahdia Bacchus	Used	PROVISIONAL move 9 4	behind her door		T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 710-P17.2.v00.610.003	Ahdia's sidelining	Used	PROVISIONAL move 9 4			T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 220-P1.2.v00.610.002	The battlesuit palm button	Used	PROVISIONAL move 9 4	gone		T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 420-P2.2.v00.610.002	Ahdia's room	Used	PROVISIONAL move 9 4	her door		T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
-920-P56.2.v00.650.001	Event: Ruth says they go back to doing it without a button; Ryu brings a badge	Occurs	PROVISIONAL move 9 4	4 to 7	Ruth Carter, Ben Bukowski, Victor Hernandez, Dr. Ryu Matsuda, Tess Whitford, Leah Turner	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+920-P56.2.v00.650.001	Event: On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves	Occurs	PROVISIONAL move 9 4	4 to 5	Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 920-P45.2.v00.660.002	Event: Ahdia turns the hall back and has nothing left	Told of	PROVISIONAL move 9 4		Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
 920-P53.2.v00.660.001	Event: Ryu explains to Ruth what the rewind cost	Told of	PROVISIONAL move 9 4		Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez	T5.2020.050	T5.2010.080 (920-P45), T5.2020.020 (920-P53)
+100-2.2.v00.320.001	Ruth Carter	Parkour move	PROVISIONAL move 9 5	she jumps off the side of the building	Leap or jump	T5.2020.050	
 100-2.2.v00.400.003	Ruth Carter	Speaks	PROVISIONAL move 9 5	they do it the way they did before		T5.2020.050	
 100-2.2.v00.400.004	Ruth Carter	Speaks	PROVISIONAL move 9 5	one of Firas's lines, and stops		T5.2020.050	
-710-P11.2.v00.610.001	The squad goes back to basics without powers	Used	PROVISIONAL move 9 5			T5.2020.050	
+100-2.2.v00.600.003	Ruth Carter	Acts	PROVISIONAL move 9 5	jumps off the side of the building, at once		T5.2020.050	
+710-P11.2.v00.610.002	The squad goes back to basics without powers	Used	PROVISIONAL move 9 5			T5.2020.050	
 710-P44.2.v00.610.001	Ruth takes the chair	Used	PROVISIONAL move 9 5			T5.2020.050	
 710-P12.2.v00.610.001	Firas haunts Ruth	Used	PROVISIONAL move 9 5			T5.2020.050	
 100-1.2.v00.610.001	Firas Bacchus	Used	PROVISIONAL move 9 5			T5.2020.050	
+710-P49.2.v00.610.001	Ruth jumps off the roof	Used	PROVISIONAL move 9 5			T5.2020.050	
+420-2.2.v00.610.003	Ahdia's penthouse	Used	PROVISIONAL move 9 5	the edge of its roof		T5.2020.050	
 830-13.2.v00.650.003	Callback to an earlier page	Occurs	PROVISIONAL move 9 5	what comes out is one of his		T5.2020.050	
+850-P4.2.v00.650.001	Scene: Ruth jumps off the penthouse roof and the squad follows	Occurs	PROVISIONAL move 9 5	lines 5 to 6a	Ruth Carter, The Go Squad, Ben Bukowski, Victor Hernandez	T5.2020.050	
+850-3.2.v00.650.001	Runs and traversals	Occurs	PROVISIONAL move 9 5	Ruth jumps off the penthouse roof and the squad follows, lines 5 to 6a	Ruth Carter, The Go Squad, Ben Bukowski, Victor Hernandez	T5.2020.050	
+850-1.2.v00.650.001	All action scenes	Occurs	PROVISIONAL move 9 5	Ruth jumps off the penthouse roof and the squad follows, lines 5 to 6a	Ruth Carter, The Go Squad, Ben Bukowski, Victor Hernandez	T5.2020.050	
+630-7.2.v00.650.001	Leap or jump	Occurs	PROVISIONAL move 9 5	she jumps off the side of the building	Ruth Carter	T5.2020.050	
+630-1.2.v00.650.001	All parkour and freerunning moves	Occurs	PROVISIONAL move 9 5	she jumps off the side of the building	Leap or jump, Ruth Carter	T5.2020.050	
 100-2.2.v00.800.001	Ruth Carter	Theme	PROVISIONAL move 9 5	what comes out is one of his	Grief and how to carry it	T5.2020.050	
 810-11.2.v00.800.001	Grief and how to carry it	Theme	PROVISIONAL move 9 5	what comes out is one of his	Ruth Carter	T5.2020.050	
-100-2.2.v00.800.002	Ruth Carter	Theme	PROVISIONAL move 9 5	Ruth says it	What makes for good leadership	T5.2020.050	
-810-P2.2.v00.800.001	What makes for good leadership	Theme	PROVISIONAL move 9 5	Ruth says it	Ruth Carter	T5.2020.050	
-100-16.2.v00.400.003	Ben Bukowski	Speaks	PROVISIONAL move 9 6	objects, on tactics		T5.2020.050	
-100-20.2.v00.400.002	Victor Hernandez	Speaks	PROVISIONAL move 9 6	answers him		T5.2020.050	
-100-20.2.v00.500.002	Victor Hernandez	Relationship	PROVISIONAL move 9 6	at her side from here on	Ruth Carter	T5.2020.050	
-100-2.2.v00.500.002	Ruth Carter	Relationship	PROVISIONAL move 9 6	at her side from here on	Victor Hernandez	T5.2020.050	
-100-2.2.v00.500.003	Ruth Carter	Relationship	PROVISIONAL move 9 6	he objects	Ben Bukowski	T5.2020.050	
-100-16.2.v00.500.002	Ben Bukowski	Relationship	PROVISIONAL move 9 6	he objects	Ruth Carter	T5.2020.050	
-100-20.2.v00.600.003	Victor Hernandez	Acts	PROVISIONAL move 9 6	stands next to Ruth		T5.2020.050	
-710-P44.2.v00.610.002	Ruth takes the chair	Used	PROVISIONAL move 9 6			T5.2020.050	
-830-20.2.v00.650.002	Symbol	Occurs	PROVISIONAL move 9 6	stands where he is, next to her		T5.2020.050	
-100-2.2.v00.800.003	Ruth Carter	Theme	PROVISIONAL move 9 6	Victor stands with her	What makes for good leadership	T5.2020.050	
-810-P2.2.v00.800.002	What makes for good leadership	Theme	PROVISIONAL move 9 6	Victor stands with her	Ruth Carter	T5.2020.050	
-100-66.2.v00.400.004	Dr. Ryu Matsuda	Speaks	PROVISIONAL move 9 7	Overseer wants Ahdia's physician to come in		T5.2020.050	
-100-66.2.v00.600.002	Dr. Ryu Matsuda	Acts	PROVISIONAL move 9 7	holds out a badge		T5.2020.050	
-720-20.2.v00.610.001	The Overseer is Bourn	Used	PROVISIONAL move 9 7			T5.2020.050	
-100-55.2.v00.610.001	Director Harriet Bourn	Used	PROVISIONAL move 9 7	back channel		T5.2020.050	
-330-P7.2.v00.610.001	Ruth's CADENS visitor's badge	Used	PROVISIONAL move 9 7			T5.2020.050	
-420-2.2.v00.610.003	Ahdia's penthouse	Used	PROVISIONAL move 9 7			T5.2020.050	
-710-P18.2.v00.630.001	Ruth investigates inside CADENS	Setup planted	PROVISIONAL move 9 7			T5.2020.050	
-830-4.2.v00.650.005	Irony (words or situation)	Occurs	PROVISIONAL move 9 7	It is not about her care		T5.2020.050	
-830-18.2.v00.650.002	Cliffhanger or closing hook	Occurs	PROVISIONAL move 9 7	It is not about her care		T5.2020.050	
-830-2.2.v00.650.003	Repetition, refrain and parallel structure	Occurs	PROVISIONAL move 9 7	About her care		T5.2020.050	
-820-10.2.v00.650.002	Awkwardness	Occurs	PROVISIONAL move 9 7	Ms. Bacchus's physician	Dr. Ryu Matsuda	T5.2020.050	
-820-1.2.v00.650.003	All jokes	Occurs	PROVISIONAL move 9 7	Ms. Bacchus's physician (Awkwardness)	Dr. Ryu Matsuda	T5.2020.050	
-100-66.2.v00.860.002	Dr. Ryu Matsuda	Makes a joke	PROVISIONAL move 9 7	Ms. Bacchus's physician	Awkwardness	T5.2020.050	
+100-2.2.v00.800.002	Ruth Carter	Theme	PROVISIONAL move 9 5	Ruth says it, then goes first	What makes for good leadership	T5.2020.050	
+810-P2.2.v00.800.001	What makes for good leadership	Theme	PROVISIONAL move 9 5	Ruth says it, then goes first	Ruth Carter	T5.2020.050	
+100-2.2.v00.800.003	Ruth Carter	Theme	PROVISIONAL move 9 5	jumps with no button	Ordinary people choosing to act	T5.2020.050	
+810-1.2.v00.800.001	Ordinary people choosing to act	Theme	PROVISIONAL move 9 5	jumps with no button	Ruth Carter	T5.2020.050	
+100-2.2.v00.300.001	Ruth Carter	Uses ability	PROVISIONAL move 9 6	an advanced move brings her down safely, which move is not picked yet	Parkour and freerunning	T5.2020.055	
+620-1.2.v00.300.001	Parkour and freerunning	Uses ability	PROVISIONAL move 9 6	an advanced move brings her down safely, which move is not picked yet	Ruth Carter	T5.2020.055	
+100-2.2.v00.600.004	Ruth Carter	Acts	PROVISIONAL move 9 6	looks up at them from the landing		T5.2020.055	
+510-1.2.v00.600.002	The Go Squad	Acts	PROVISIONAL move 9 6	at the edge, looking down at her		T5.2020.055	
+710-P49.2.v00.610.002	Ruth jumps off the roof	Used	PROVISIONAL move 9 6	shown in full		T5.2020.055	
+710-59.2.v00.610.003	The squad fights without powers	Used	PROVISIONAL move 9 6			T5.2020.055	
+710-P11.2.v00.610.003	The squad goes back to basics without powers	Used	PROVISIONAL move 9 6			T5.2020.055	
+710-P44.2.v00.610.002	Ruth takes the chair	Used	PROVISIONAL move 9 6			T5.2020.055	
+830-11.2.v00.650.001	Contrast (not this, that)	Occurs	PROVISIONAL move 9 6	The others at the edge, looking down at her looking up		T5.2020.055	
+920-P63.2.v00.650.001	Event: Ruth jumps off the roof and the squad follows her down	Occurs	PROVISIONAL move 9 6	6 to 6a	Ruth Carter, Ben Bukowski, Victor Hernandez, Tess Whitford, Leah Turner	T5.2020.055	
+510-1.2.v00.300.001	The Go Squad	Uses ability	PROVISIONAL move 9 6a	follow her down, each their own way	Parkour and freerunning	T5.2020.055	
+620-1.2.v00.300.002	Parkour and freerunning	Uses ability	PROVISIONAL move 9 6a	follow her down, each their own way	The Go Squad	T5.2020.055	
+100-16.2.v00.300.001	Ben Bukowski	Uses ability	PROVISIONAL move 9 6a	on the way down	Parkour and freerunning	T5.2020.055	
+620-1.2.v00.300.003	Parkour and freerunning	Uses ability	PROVISIONAL move 9 6a	on the way down	Ben Bukowski	T5.2020.055	
+100-20.2.v00.300.001	Victor Hernandez	Uses ability	PROVISIONAL move 9 6a	lands next to Ruth	Parkour and freerunning	T5.2020.055	
+620-1.2.v00.300.004	Parkour and freerunning	Uses ability	PROVISIONAL move 9 6a	lands next to Ruth	Victor Hernandez	T5.2020.055	
+100-16.2.v00.400.003	Ben Bukowski	Speaks	PROVISIONAL move 9 6a	objects, on tactics, while he is doing it		T5.2020.055	
+100-20.2.v00.400.002	Victor Hernandez	Speaks	PROVISIONAL move 9 6a	answers him		T5.2020.055	
+100-20.2.v00.500.002	Victor Hernandez	Relationship	PROVISIONAL move 9 6a	at her side from here on	Ruth Carter	T5.2020.055	
+100-2.2.v00.500.002	Ruth Carter	Relationship	PROVISIONAL move 9 6a	at her side from here on	Victor Hernandez	T5.2020.055	
+100-2.2.v00.500.003	Ruth Carter	Relationship	PROVISIONAL move 9 6a	he objects	Ben Bukowski	T5.2020.055	
+100-16.2.v00.500.002	Ben Bukowski	Relationship	PROVISIONAL move 9 6a	he objects	Ruth Carter	T5.2020.055	
+220-P5.2.v00.610.001	The squad's communicators	Used	PROVISIONAL move 9 6a	still talking		T5.2020.055	
+710-P44.2.v00.610.003	Ruth takes the chair	Used	PROVISIONAL move 9 6a			T5.2020.055	
+710-P11.2.v00.610.004	The squad goes back to basics without powers	Used	PROVISIONAL move 9 6a			T5.2020.055	
+710-59.2.v00.610.004	The squad fights without powers	Used	PROVISIONAL move 9 6a			T5.2020.055	
+710-P49.2.v00.610.003	Ruth jumps off the roof	Used	PROVISIONAL move 9 6a			T5.2020.055	
+830-20.2.v00.650.002	Symbol	Occurs	PROVISIONAL move 9 6a	lands next to her		T5.2020.055	
+100-2.2.v00.800.004	Ruth Carter	Theme	PROVISIONAL move 9 6a	Victor stands with her	What makes for good leadership	T5.2020.055	
+810-P2.2.v00.800.002	What makes for good leadership	Theme	PROVISIONAL move 9 6a	Victor stands with her	Ruth Carter	T5.2020.055	
+100-66.2.v00.400.004	Dr. Ryu Matsuda	Speaks	PROVISIONAL move 9 7	Overseer wants Ahdia's physician to come in		T5.2020.060	
+100-66.2.v00.600.002	Dr. Ryu Matsuda	Acts	PROVISIONAL move 9 7	holds out a badge		T5.2020.060	
+720-20.2.v00.610.001	The Overseer is Bourn	Used	PROVISIONAL move 9 7			T5.2020.060	
+100-55.2.v00.610.001	Director Harriet Bourn	Used	PROVISIONAL move 9 7	back channel		T5.2020.060	
+330-P7.2.v00.610.001	Ruth's CADENS visitor's badge	Used	PROVISIONAL move 9 7			T5.2020.060	
+420-2.2.v00.610.004	Ahdia's penthouse	Used	PROVISIONAL move 9 7			T5.2020.060	
+710-P18.2.v00.630.001	Ruth investigates inside CADENS	Setup planted	PROVISIONAL move 9 7			T5.2020.060	
+830-4.2.v00.650.005	Irony (words or situation)	Occurs	PROVISIONAL move 9 7	It is not about her care		T5.2020.060	
+830-18.2.v00.650.002	Cliffhanger or closing hook	Occurs	PROVISIONAL move 9 7	It is not about her care		T5.2020.060	
+830-2.2.v00.650.003	Repetition, refrain and parallel structure	Occurs	PROVISIONAL move 9 7	About her care		T5.2020.060	
+820-10.2.v00.650.002	Awkwardness	Occurs	PROVISIONAL move 9 7	Ms. Bacchus's physician	Dr. Ryu Matsuda	T5.2020.060	
+820-1.2.v00.650.003	All jokes	Occurs	PROVISIONAL move 9 7	Ms. Bacchus's physician (Awkwardness)	Dr. Ryu Matsuda	T5.2020.060	
+920-P64.2.v00.650.001	Event: Ryu brings Ruth the visitor's badge from Overseer	Occurs	PROVISIONAL move 9 7		Dr. Ryu Matsuda, Ruth Carter	T5.2020.060	
+100-66.2.v00.860.002	Dr. Ryu Matsuda	Makes a joke	PROVISIONAL move 9 7	Ms. Bacchus's physician	Awkwardness	T5.2020.060	
 330-P7.2.v00.220.001	Ruth's CADENS visitor's badge	Wears	PROVISIONAL move 10 1			T5.2030.010	
 100-19.2.v00.400.001	Tess Whitford	Speaks	PROVISIONAL move 10 1	reads the floor plan		T5.2030.010	
-100-2.2.v00.600.002	Ruth Carter	Acts	PROVISIONAL move 10 1	walks in as a visitor		T5.2030.010	
+100-2.2.v00.600.005	Ruth Carter	Acts	PROVISIONAL move 10 1	walks in as a visitor		T5.2030.010	
 100-66.2.v00.600.003	Dr. Ryu Matsuda	Acts	PROVISIONAL move 10 1	walks her through three doors		T5.2030.010	
 440-2.2.v00.610.001	The CADENS facility as a whole	Used	PROVISIONAL move 10 1			T5.2030.010	
 330-P8.2.v00.610.001	The CADENS floor plan Tess reads from	Used	PROVISIONAL move 10 1			T5.2030.010	
 250-17.2.v00.610.001	The squad's earpieces	Used	PROVISIONAL move 10 1			T5.2030.010	
-420-2.2.v00.610.004	Ahdia's penthouse	Used	PROVISIONAL move 10 1	where Tess sits	Ahdia's couch	T5.2030.010	
+420-2.2.v00.610.005	Ahdia's penthouse	Used	PROVISIONAL move 10 1	where Tess sits	Ahdia's couch	T5.2030.010	
 350-15.2.v00.610.001	Ahdia's couch	Used	PROVISIONAL move 10 1	where Tess sits	Ahdia's penthouse	T5.2030.010	
 710-P18.2.v00.610.001	Ruth investigates inside CADENS	Used	PROVISIONAL move 10 1			T5.2030.010	
 840-1.2.v00.650.003	All point-of-view stretches	Occurs	PROVISIONAL move 10 1	Narrator outside any one person, or moving between people: lines 1 to 7; third person omniscient (B-0326)	Narrator outside any one person, or moving between people	T5.2030.010	
@@ -223,15 +266,15 @@ code	thing	concept	source	what	with	story time	tells of
 100-55.2.v00.400.002	Director Harriet Bourn	Speaks	PROVISIONAL move 10 4	doesn't know		T5.2030.010	T5.2010.100 (920-P47)
 710-P18.2.v00.610.003	Ruth investigates inside CADENS	Used	PROVISIONAL move 10 4			T5.2030.010	T5.2010.100 (920-P47)
 190-16.2.v00.610.001	CADENS staff	Used	PROVISIONAL move 10 4	anyone who looks at her too long, or not at all		T5.2030.010	T5.2010.100 (920-P47)
-830-11.2.v00.650.001	Contrast (not this, that)	Occurs	PROVISIONAL move 10 4	Anyone who looks at her too long, or not at all		T5.2030.010	T5.2010.100 (920-P47)
+830-11.2.v00.650.002	Contrast (not this, that)	Occurs	PROVISIONAL move 10 4	Anyone who looks at her too long, or not at all		T5.2030.010	T5.2010.100 (920-P47)
 100-2.2.v00.400.006	Ruth Carter	Speaks	PROVISIONAL move 10 5	yes, too fast		T5.2030.010	
 100-2.2.v00.500.005	Ruth Carter	Relationship	PROVISIONAL move 10 5		Director Harriet Bourn	T5.2030.010	
 100-55.2.v00.500.002	Director Harriet Bourn	Relationship	PROVISIONAL move 10 5		Ruth Carter	T5.2030.010	
-100-2.2.v00.600.003	Ruth Carter	Acts	PROVISIONAL move 10 5	decides alone		T5.2030.010	
-710-P44.2.v00.610.003	Ruth takes the chair	Used	PROVISIONAL move 10 5			T5.2030.010	
+100-2.2.v00.600.006	Ruth Carter	Acts	PROVISIONAL move 10 5	decides alone		T5.2030.010	
+710-P44.2.v00.610.004	Ruth takes the chair	Used	PROVISIONAL move 10 5			T5.2030.010	
 710-P18.2.v00.610.004	Ruth investigates inside CADENS	Used	PROVISIONAL move 10 5			T5.2030.010	
 830-15.2.v00.650.005	Foreshadowing	Occurs	PROVISIONAL move 10 5	says yes too fast		T5.2030.010	
-100-2.2.v00.800.004	Ruth Carter	Theme	PROVISIONAL move 10 5	made it alone	What makes for good leadership	T5.2030.010	
+100-2.2.v00.800.005	Ruth Carter	Theme	PROVISIONAL move 10 5	made it alone	What makes for good leadership	T5.2030.010	
 810-P2.2.v00.800.003	What makes for good leadership	Theme	PROVISIONAL move 10 5	made it alone	Ruth Carter	T5.2030.010	
 180-1.2.v00.120.001	THE POLICE, everything	In this class	PROVISIONAL move 10 6		Chief John Whitford, Caledonia Police (CCPD), Whitford is on Kain's payroll	T5.2030.020	
 180-4.2.v00.120.001	TRIOMF and what Kain runs through it, everything	In this class	PROVISIONAL move 10 6		Whitford is on Kain's payroll	T5.2030.020	
@@ -257,7 +300,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-19.2.v00.400.002	Tess Whitford	Speaks	PROVISIONAL move 10 7	"That's my dad."		T5.2030.020	
 100-19.2.v00.500.001	Tess Whitford	Relationship	PROVISIONAL move 10 7	father and daughter	Chief John Whitford	T5.2030.020	
 100-32.2.v00.500.002	Chief John Whitford	Relationship	PROVISIONAL move 10 7	father and daughter	Tess Whitford	T5.2030.020	
-100-2.2.v00.600.004	Ruth Carter	Acts	PROVISIONAL move 10 7	keeps walking		T5.2030.020	
+100-2.2.v00.600.007	Ruth Carter	Acts	PROVISIONAL move 10 7	keeps walking		T5.2030.020	
 720-9.2.v00.610.001	Tess is the Police Chief's daughter	Used	PROVISIONAL move 10 7			T5.2030.020	
 250-17.2.v00.610.002	The squad's earpieces	Used	PROVISIONAL move 10 7			T5.2030.020	
 830-18.2.v00.650.003	Cliffhanger or closing hook	Occurs	PROVISIONAL move 10 7	Ruth keeps walking		T5.2030.020	
@@ -308,9 +351,9 @@ code	thing	concept	source	what	with	story time	tells of
 100-2.2.v00.400.008	Ruth Carter	Speaks	PROVISIONAL move 11 6	tells the room what the expert said		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 100-19.2.v00.500.003	Tess Whitford	Relationship	PROVISIONAL move 11 6	he looks	Ben Bukowski	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 100-16.2.v00.500.003	Ben Bukowski	Relationship	PROVISIONAL move 11 6	he looks	Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-510-1.2.v00.600.002	The Go Squad	Acts	PROVISIONAL move 11 6	don't look at Tess		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+510-1.2.v00.600.003	The Go Squad	Acts	PROVISIONAL move 11 6	don't look at Tess		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 100-16.2.v00.600.002	Ben Bukowski	Acts	PROVISIONAL move 11 6	looks		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
-420-2.2.v00.610.005	Ahdia's penthouse	Used	PROVISIONAL move 11 6			T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
+420-2.2.v00.610.006	Ahdia's penthouse	Used	PROVISIONAL move 11 6			T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 710-P9.2.v00.610.003	Suspicion falls on Tess	Used	PROVISIONAL move 11 6			T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 410-P9.2.v00.610.002	The lighting rig and catwalk	Used	PROVISIONAL move 11 6	he was on that catwalk		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
 830-4.2.v00.650.008	Irony (words or situation)	Occurs	PROVISIONAL move 11 6	Everyone works hard at not looking at Tess		T5.2040.020	T5.2010.100 (920-P47), T5.2010.110 (920-P48), T5.2040.010 (920-P59)
@@ -325,7 +368,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-19.2.v00.400.003	Tess Whitford	Speaks	PROVISIONAL move 11 7	"Say it."		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 100-19.2.v00.500.004	Tess Whitford	Relationship	PROVISIONAL move 11 7		The Go Squad	T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 510-1.2.v00.500.001	The Go Squad	Relationship	PROVISIONAL move 11 7		Tess Whitford	T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
-510-1.2.v00.600.003	The Go Squad	Acts	PROVISIONAL move 11 7	nobody does		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
+510-1.2.v00.600.004	The Go Squad	Acts	PROVISIONAL move 11 7	nobody does		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 250-P4.2.v00.610.001	The penthouse TV	Used	PROVISIONAL move 11 7	the chief's press conference		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 100-32.2.v00.610.001	Chief John Whitford	Used	PROVISIONAL move 11 7			T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)
 350-15.2.v00.610.002	Ahdia's couch	Used	PROVISIONAL move 11 7	empty		T5.2040.020	T5.2010.100 (920-P47), T5.2030.020 (920-P58), T5.2040.010 (920-P59)

@@ -116,8 +116,12 @@ e b_benheld 2020.030 order | A detective questions Ben and keeps him | M8 8
  s M8:8-8
 e b_benout 2020.040 order | Victor gets Ben out; Kain announces his run on the lobby TV | M9 1 "yesterday"
  s M9:1-3 -kain
-e b_basics 2020.050 order | Ruth says they go back to doing it without a button; Ryu brings a badge | M9 4 to 7; the day is not stated
- s M9:4-7 +tess,leah
+e b_basics 2020.050 order | On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves | M9 4 and 5; the day is not stated
+ s M9:4-5 +tess,leah,ben,victor
+e b_roofjump 2020.055 order | Ruth jumps off the roof and the squad follows her down | M9 5 to 6a "immediately"
+ s M9:6-6a +ruth,tess,leah,ben,victor
+e b_badge 2020.060 order | Ryu brings Ruth the visitor's badge from Overseer | M9 7; after the others, the day is not stated
+ s M9:7-7 +ruth
 day 2030 order | Ruth's first visit to CADENS | after M9; the day is not stated
 e b_ruthhired 2030.010 order | Bourn asks Ruth to look for whoever did it | M10 1 to 5
  s M10:1-5

@@ -31,7 +31,7 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-20.2.v00.650.001 | PROVISIONAL move 8 7 | Occurs | the palm of her own glove |  |
-| 830-20.2.v00.650.002 | PROVISIONAL move 9 6 | Occurs | stands where he is, next to her |  |
+| 830-20.2.v00.650.002 | PROVISIONAL move 9 6a | Occurs | lands next to her |  |
 | 830-20.2.v00.650.003 | PROVISIONAL move 10 2 | Occurs | The crossed-out page |  |
 | 830-20.2.v00.650.004 | PROVISIONAL move 11 5 | Occurs | He holds the door |  |
 | 830-20.2.v00.650.005 | PROVISIONAL move 11 7 | Occurs | replays to an empty couch |  |

@@ -23,6 +23,12 @@ def load(H,reg):
     return C
 PIN2=['aref_all','aref_sj','aref_sp','aref_nj','aref_np','alljokes','allpov','allacts','p_all','h_all']
 SC={'last':None,'n':0}
+class BN(float):
+    """a beat with a letter, 6a: sorts after 6 and before 7, prints as 6a"""
+    def __str__(s):return f'{int(s)}'+chr(96+round((float(s)-int(s))*100))
+    __repr__=__str__
+    def __format__(s,f):return str(s)
+def bn(x):return int(x) if x.isdigit() else BN(int(x[:-1])+(ord(x[-1])-96)/100)
 def read(f,reg,line,body,bad,ref,people):
     """line(n) gives the text; body = line numbers that must have a point of view; people(a,b) = who acts in it"""
     out=[];pov={}
@@ -36,7 +42,7 @@ def read(f,reg,line,body,bad,ref,people):
         m=re.match(r'pov (\d+)-(\d+) (\S+) ?(.*)',l);a,b=int(m[1]),int(m[2]);t=span(a,b)+(f'; {m[4]}' if m[4] else '')
         add(a,m[3],850,t);add(a,'allpov',650,f"{reg[m[3]]['name']}: {t}",[m[3]])
         if 'first person' in m[4]:add(a,'firstperson',650,t,[m[3]])
-        for n in range(a,b+1):
+        for n in [*range(a,b+1),*(x for x in body if x!=int(x) and a<x<b+1)]:
             if n in pov and n in body:bad.append(f'{ref}:{n} two points of view')
             pov[n]=m[3]
     for n in body:
@@ -44,13 +50,13 @@ def read(f,reg,line,body,bad,ref,people):
     for l in L:
         if l[:4]=='pov ':continue
         if l[:4]=='act ':
-            m=re.match(r'act (\d+)-(\d+) (\w+) (.*)',l);a,b=int(m[1]),int(m[2]);w=people(a,b)
+            m=re.match(r'act (\d+[a-z]?)-(\d+[a-z]?) (\w+) (.*)',l);a,b=bn(m[1]),bn(m[2]);w=people(a,b)
             if m[4]=='^':add(a,SC['last'],650,span(a,b)+'; goes on from before',w);continue
             SC['n']+=1;k=f"s{SC['n']}";SC['last']=k;reg[k]=dict(shelf=850,name=f"Scene: {m[4]}",old='',al=[],re=None)
             add(a,k,650,span(a,b),w);add(a,'a_'+m[3],650,f'{m[4]}, {span(a,b)}',w)
             if m[3]!='replay':add(a,'allacts',650,f'{m[4]}, {span(a,b)}',w)
             continue
-        n,r=l.split(' ',1);n=int(n)
+        n,r=l.split(' ',1);n=bn(n)
         for p in r.split(' | '):
             w=p.split(' ')
             if w[0]=='J':

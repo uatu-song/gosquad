@@ -10585,8 +10585,8 @@
 "code": "920-P56",
 "at": "T5.2020.050",
 "how": "order",
-"title": "Ruth says they go back to doing it without a button; Ryu brings a badge",
-"why": "M9 4 to 7; the day is not stated",
+"title": "On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves",
+"why": "M9 4 and 5; the day is not stated",
 "by": [],
 "part": [],
 "seen": [
@@ -10595,14 +10595,62 @@
 "b": 2,
 "c": "M9",
 "a": 4,
-"z": 7,
+"z": 5,
+"who": [
+"100-2",
+"100-19",
+"100-21",
+"100-16",
+"100-20"
+],
+"prop": "PROVISIONAL"
+}
+]
+},
+{
+"code": "920-P63",
+"at": "T5.2020.055",
+"how": "order",
+"title": "Ruth jumps off the roof and the squad follows her down",
+"why": "M9 5 to 6a \"immediately\"",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M9",
+"a": 6,
+"z": 6.01,
 "who": [
 "100-2",
 "100-16",
 "100-20",
-"100-66",
 "100-19",
 "100-21"
+],
+"prop": "PROVISIONAL"
+}
+]
+},
+{
+"code": "920-P64",
+"at": "T5.2020.060",
+"how": "order",
+"title": "Ryu brings Ruth the visitor's badge from Overseer",
+"why": "M9 7; after the others, the day is not stated",
+"by": [],
+"part": [],
+"seen": [
+{
+"k": "s",
+"b": 2,
+"c": "M9",
+"a": 7,
+"z": 7,
+"who": [
+"100-66",
+"100-2"
 ],
 "prop": "PROVISIONAL"
 }

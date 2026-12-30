@@ -1,6 +1,7 @@
 """Story time. Reads timeline/b1.txt (events in story order; the format is at its top) for build.py, and gives every line its time.
 A time code is T5.1500.030: T5 = the fifth of Ahdia's timelines (ours), 1500 = day slot, 030 = place within the day. Slots are an order, not dates."""
 import re,collections
+from craft import bn
 CON3={660:'Told of',670:'Remembered',680:'Played back'}
 KIND={'s':650,'t':660,'m':670,'r':680}
 T=lambda x:'T5.'+x if x[0]!='T' else x
@@ -39,12 +40,12 @@ def load(f,reg,bad,line=None,CH=None,shelf=920,old=()):
             for k in cur['part']:
                 if k not in reg:bad.append(f'timeline: no key {k}: {l}')
         else:
-            m=re.match(r' ([stmr]) (\S+?):(\d+)(?:-(\d+))?(?: ([=+-])(\S+))?\s*$',l)
+            m=re.match(r' ([stmr]) (\S+?):(\d+[a-z]?)(?:-(\d+[a-z]?))?(?: ([=+-])(\S+))?\s*$',l)
             if not m:bad.append('timeline: cannot read '+l);continue
             ks=(m[6] or '').split(',') if m[6] else []
             for k in ks:
                 if k not in reg:bad.append(f'timeline: no key {k}: {l}')
-            cur['say'].append((m[1],m[2],int(m[3]),int(m[4] or m[3]),m[5] or '',ks))
+            cur['say'].append((m[1],m[2],bn(m[3]),bn(m[4] or m[3]),m[5] or '',ks))
     return (D,E,more) if old else (D,E)
 def attach(E,CH,bodies,rows,bad):
     """the time of every prose line, and the event rows"""

@@ -82,10 +82,10 @@ if N in BEATS:
             if m:sec=m[1];INFO[sec]=(prop,'shot',int(m[1]))
             for w,k,n,c in SECT:
                 if re.match('#+ '+re.escape(w),l):sec=k;INFO[k]=(prop,n,c)
-        m=re.match(r'(\d+)\. ',l)
+        m=re.match(r'(\d+[a-z]?)\. ',l)
         if m:
             if not sec:bad.append('numbered beats under a heading with no code: '+head[:80]);continue
-            want.append((sec,int(m[1])));ST[want[-1]]=norm(l)
+            want.append((sec,craft.bn(m[1])));ST[want[-1]]=norm(l)
         elif l.startswith('   ') and want and want[-1][0]==sec:ST[want[-1]]+=norm(l)
         elif sec and l[0]!='#' and l.strip():NOTE[sec]+=norm(l)
     def place(c,n):
@@ -98,13 +98,13 @@ if N in BEATS:
         i=f'{k[0]}.{k[1]}';h=hashlib.sha1(re.sub(r'\s+',' ',v).strip().encode()).hexdigest()[:12]
         if i in rr or 'all' in rr:was[i]=h
         elif was.get(i)!=h:bad.append(f'beat {i} is '+('reworded' if i in was else 'new')+f': reread its tags, craft tags and story time, then run with --reread {i}')
-    was={i:h for i,h in was.items() if i.endswith('.note') and i[:-5] in NOTE or i[-1].isdigit() and (i.rsplit('.',1)[0],int(i.rsplit('.',1)[1])) in ST}
+    was={i:h for i,h in was.items() if i.endswith('.note') and i[:-5] in NOTE or not i.endswith('.note') and (i.rsplit('.',1)[0],craft.bn(i.rsplit('.',1)[1])) in ST}
     open(F,'w').write(''.join(f'{i} {h}\n' for i,h in was.items()))
     seen=set()
     for l in open(f'tags/b{N}_beats.txt'):
         l=l.strip()
         if not l or l[0]=='#':continue
-        n,r=l.split(' ',1);c,sh=n.split('.');sh=int(sh)
+        n,r=l.split(' ',1);c,sh=n.split('.');sh=craft.bn(sh)
         if (c,sh) in seen:bad.append('shot twice '+n)
         seen.add((c,sh))
         if (c,sh) not in ST:bad.append(f'shot {n} is coded and not in the beats file');continue

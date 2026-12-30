@@ -8,7 +8,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
 | ratified shots |  | 26 | 8 |  | 34 |
-| PROVISIONAL |  | 9 |  |  | 9 |
+| PROVISIONAL |  | 11 |  |  | 11 |
 | PROPOSED |  |  |  |  | 0 |
 | ruling only |  |  | 3 | 16 | 19 |
 
@@ -1465,9 +1465,17 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: M9 1 "yesterday"
 - Shown: Book 2 move 9 1-3 PROVISIONAL (Victor Hernandez, Ben Bukowski, The desk sergeant)
 
-**T5.2020.050** Ruth says they go back to doing it without a button; Ryu brings a badge (920-P56; before/after only; PROVISIONAL)
-- Placed by: M9 4 to 7; the day is not stated
-- Shown: Book 2 move 9 4-7 PROVISIONAL (Ruth Carter, Ben Bukowski, Victor Hernandez, Dr. Ryu Matsuda, Tess Whitford, Leah Turner)
+**T5.2020.050** On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves (920-P56; before/after only; PROVISIONAL)
+- Placed by: M9 4 and 5; the day is not stated
+- Shown: Book 2 move 9 4-5 PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
+
+**T5.2020.055** Ruth jumps off the roof and the squad follows her down (920-P63; before/after only; PROVISIONAL)
+- Placed by: M9 5 to 6a "immediately"
+- Shown: Book 2 move 9 6-6a PROVISIONAL (Ruth Carter, Ben Bukowski, Victor Hernandez, Tess Whitford, Leah Turner)
+
+**T5.2020.060** Ryu brings Ruth the visitor's badge from Overseer (920-P64; before/after only; PROVISIONAL)
+- Placed by: M9 7; after the others, the day is not stated
+- Shown: Book 2 move 9 7 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter)
 
 ## T5.2030 Ruth's first visit to CADENS
 

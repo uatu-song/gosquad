@@ -11,6 +11,12 @@ Seen = on the page while it happens. Told = present when someone says it aloud o
 Rows from KNOWLEDGE.jsonl (who learns, suspects, believes wrongly) are added, sorted by the same story time."""
 import json,os,re,sys
 H=os.path.dirname(os.path.abspath(__file__));D=json.load(open(H+'/out_timeline/EVENTS.json'));EV=D['events'];NM=D['names']
+sys.path.insert(0,H)
+from craft import BN,bn
+for e in EV:
+    for s in e['seen']:
+        for k in 'az':
+            if isinstance(s[k],float):s[k]=BN(s[k])
 S=sorted(((s['b'],s['c'],s['a'],s['z'],e) for e in EV for s in e['seen'] if s['k']=='s'),key=lambda x:x[2])
 def ch(c):return c.lstrip('0') if re.match(r'\d',c) else c
 def at(b,c,n):
@@ -26,7 +32,7 @@ class Now:
         s.b=s.c=s.n=None
         if x[0]=='T':s.t=x;s.e=None;return
         p=x.split(':');s.b=int(p[0]);s.c=ch(p[1])
-        if len(p)>2:s.n=int(p[2])
+        if len(p)>2:s.n=bn(p[2])
         else:s.n=max([z for b,c,a,z,_ in S if b==s.b and c.upper()==s.c.upper()] or [0])
         s.e=at(s.b,s.c,s.n)
         if not s.e:sys.exit('No scene there: '+x)

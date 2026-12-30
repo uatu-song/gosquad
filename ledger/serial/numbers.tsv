@@ -249,6 +249,8 @@
 220	P1	palmbutton		The battlesuit palm button
 220	P2	battlesuits		The squad's battle suits
 220	P3	stripes		The suit stripes, one colour per member
+220	P4	origsuits		The squad's original suits
+220	P5	squadcomms		The squad's communicators
 230	1	medgloves		Ruth's medical gloves
 230	2	scissors		Ruth's scissors
 230	3	tweezers		Ruth's tweezers and bowl
@@ -1022,6 +1024,7 @@
 710	P46	THR-AHDIA-AND-TIME-TRAVEL	THR-AHDIA-AND-TIME-TRAVEL	Ahdia and time travel
 710	P47	THR-AHDIA-AND-FIRAS	THR-AHDIA-AND-FIRAS	Ahdia and Firas
 710	P48	ingenueline		The "ingenue of an illusionist troupe" line
+710	P49	roofjump		Ruth jumps off the roof
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1417,6 +1420,7 @@
 850	P1	scene: Scene: The police kettle the march		Scene: The police kettle the march
 850	P2	scene: Scene: The squad breaks the kettle		Scene: The squad breaks the kettle
 850	P3	scene: Scene: The rooftop gap: Tess's first jump		Scene: The rooftop gap: Tess's first jump
+850	P4	scene: Scene: Ruth jumps off the penthouse roof and the squad follows		Scene: Ruth jumps off the penthouse roof and the squad follows
 910	1	clock	THR-TIMELINE-SINCE-THE-DOCKS	The story clock
 920	1	v_patrol		Event: Firas on patrol: the roof at State and Telegraph, the run to Little Poland
 920	2	v_named		Event: Shaky footage names them the Go Squad; Tess started the posts
@@ -1697,10 +1701,12 @@
 920	P53	b_diagnosis		Event: Ryu explains to Ruth what the rewind cost
 920	P54	b_benheld		Event: A detective questions Ben and keeps him
 920	P55	b_benout		Event: Victor gets Ben out; Kain announces his run on the lobby TV
-920	P56	b_basics		Event: Ruth says they go back to doing it without a button; Ryu brings a badge
+920	P56	b_basics		Event: On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves
 920	P57	b_ruthhired		Event: Bourn asks Ruth to look for whoever did it
 920	P58	b_caseseized		Event: The chief takes the hall; Ruth and Tess see it on the screens
 920	P59	b_jericho		Event: Jericho explains that only the drones could do it
 920	P60	b_sayit		Event: That night nobody will say it to Tess
 920	P61	r_primeknocks		Event: End of Book 3: Ahdia tries to time travel and Prime knocks her down
 920	P62	r_primestands		Event: Book 4 opens on Prime standing over Ahdia
+920	P63	b_roofjump		Event: Ruth jumps off the roof and the squad follows her down
+920	P64	b_badge		Event: Ryu brings Ruth the visitor's badge from Overseer

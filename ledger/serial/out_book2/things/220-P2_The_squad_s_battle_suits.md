@@ -21,3 +21,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 220-P2.2.r03.900.001 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, Tess Whitford, The Go Squad, Ahdia's penthouse, The MCC, Ahdia's room, The squad's debate after the march |
 | 220-P2.2.r03.900.002 | B-0347 | Ruled | In the MCC, roof and penthouse scene after the rescue (the debate), Ahdia is wearing a bathrobe and slippers while the others come out of their battle suits. | Ahdia Bacchus, Ahdia's penthouse, The MCC, The squad's debate after the march, Ahdia's bathrobe and slippers |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 220-P2.2.v00.610.001 | PROVISIONAL move 9 4 | Used | coming off | Ruth Carter |

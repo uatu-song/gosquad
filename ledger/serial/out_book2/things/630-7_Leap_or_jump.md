@@ -8,3 +8,9 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 630-7.2.b03.650.001 | shot 3.6 | Occurs | jumps back across | Firas Bacchus |
 | 630-7.2.b03.650.002 | shot 3.8 | Occurs | She jumps | Tess Whitford |
+
+## Ratified PROVISIONALLY, expected to change, counted apart (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 630-7.2.v00.650.001 | PROVISIONAL move 9 5 | Occurs | she jumps off the side of the building | Ruth Carter |
