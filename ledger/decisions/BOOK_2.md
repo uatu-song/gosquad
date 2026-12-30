@@ -899,3 +899,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** Leah being arrested makes no sense. She is harassed, detained, victimized, though not exactly sexually, maybe in a sexist way. She could put him (Webb) through a wall, but she is maybe too exposed, too public, or just outnumbered.
 
 **Filed:** ARCS:CHR-LEAH
+
+## 2026-12-30: Move 17: Ryu covers for Ahdia to Ruth at the penthouse (B-0403)
+
+**Joe, verbatim:** "Maybe he's on his way out of the penthouse, Ruth catches him, asks how their favorite patient is doing (Ruth knows about the CR-7 treatments, she's the lead researcher for it in book 1), they talk a bit of shop, but she notices he's being a bit cagey. "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!""
+
+**Ruled:** Offered as a maybe: Ryu is on his way out of the penthouse when Ruth catches him and asks how their favorite patient is doing. Ruth knows about the CR-7 treatments; she is the lead researcher for it in Book 1. They talk a bit of shop, but she notices he is being a bit cagey. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!"
+
+**Filed:** ARCS:CHR-RYU, REL:CHR-RUTH+CHR-RYU, ARCS:CHR-RUTH
