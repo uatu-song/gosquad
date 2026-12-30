@@ -243,3 +243,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** The chapter 1 protest did not get a chance to riot: it was kettled in almost immediately. Ben's point is not about that particular protest. It should suggest the squad has been doing this protest watch for days and he is tired of it.
 
 **Filed:** CHAPTERS:CH-2-03, CHAPTERS:CH-2-01, ARCS:CHR-BEN; amends B-0302
+
+## 2026-12-30: The debate scene: the recap joke, picked (B-0305)
+
+**Joe, verbatim:** "I like the sanity check"
+
+**Ruled:** The recap joke is the sanity check, Ahdia's: "I'm saying it out loud to see if it sounds less insane. He got as tall as this building, we folded him into a hole in the universe like a lawn chair, and he's on channel six. Nope. Still insane." Wording by Claude, picked by Joe; his to adjust in prose.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA; amends B-0303
