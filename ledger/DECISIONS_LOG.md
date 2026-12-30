@@ -1696,3 +1696,11 @@ Claude offered three places for the policeman's ball: 20, 15 (the source Kain mo
 **Joe, verbatim:** "Stop updating the replay page in the future. Let's go with this and start with beat structures. We'll find the answers for the soft parts as we go. Ch1 still opens with korede, yes?"
 
 **Coded:** BOOKS B-0223. The regenerated scaffold on the working piece set (B-0216) is the map to build from; soft spots get answered during the beat work. Replay page is frozen as of this evening.
+
+## 2026-12-29 (evening): Chapter 1 beat structure ratified
+
+Claude laid out chapter 1 as eleven shots from Joe's rulings (B-0089 to B-0101, B-0148, B-0149), with two additions marked as Claude's: the Go Squad talk also on Korede's stream, and the camera staying on Korede while the crowd thins. Filed at 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md.
+
+**Joe, verbatim:** "Ratify. Move on to Ch 2."
+
+**Coded:** BOOKS B-0224.
