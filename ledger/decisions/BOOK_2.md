@@ -1011,3 +1011,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** "Curving" means avoiding: Ryu avoids Ahdia's ringing phone (does not answer it). This corrects Claude's reading in the previous entry; the anonymous tip and the changed timing stand.
 
 **Filed:** ARCS:CHR-RYU; amends B-0415
+
+## 2026-12-30: Move 17: why Ruth does not open Ahdia's door (B-0417)
+
+**Joe, verbatim:** "Ruth doesn't know it's an emergency, she thinks Ahdia is sleeping, or at least that's what she's being told to believe and she has no choice."
+
+**Ruled:** At Ahdia's door Ruth does not know there is an emergency. She thinks Ahdia is sleeping, or at least that is what she is being told to believe, and she has no choice. (Said in the reader thread, answering why Ruth would not go in and find the empty bed; relayed by the coordinator.)
+
+**Filed:** ARCS:CHR-RUTH; amends B-0403
