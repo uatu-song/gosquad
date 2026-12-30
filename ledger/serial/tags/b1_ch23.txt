@@ -177,3 +177,25 @@ say 213 tech2
 217 squadpowers use
 219 squadpowers use
 237 squadpowers use
+41 kainsize use
+103 kainsize use
+201 kainsize use
+47 kainsize use
+51 kainsize use
+83 kainsize use
+95 kainsize use
+153 kainsize use
+41 heartbond use
+57 heartbond use
+65 heartbond use
+73 heartbond use
+79 heartbond use
+83 heartbond use
+91 heartbond use
+95 heartbond use
+201 heartbond use
+201 tankstrength use
+201 tankuniforms use
+127 clock when lately
+141 clock when how long
+145 clock when how long they have

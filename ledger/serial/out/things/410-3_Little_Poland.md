@@ -6,6 +6,7 @@ Places: city and public. Named code in the ledgers: LOC-LITTLE-POLAND.
 |---|---|
 | 110 Named | 4 |
 | 200 Fact | 3 |
+| 610 Used | 1 |
 
 ## 110 Named
 
@@ -18,3 +19,9 @@ Places: city and public. Named code in the ledgers: LOC-LITTLE-POLAND.
 | 410-3.1.01.200.001 | 1:22 | burglary and muggings up |  |
 | 410-3.1.01.200.002 | 1:24 | 30 blocks from the rooftop |  |
 | 410-3.1.01.200.003 | 1:27 | four block radius, best pierogies |  |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 410-3.1.01.610.001 | 1:35 |  |  |

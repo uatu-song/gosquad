@@ -124,3 +124,14 @@ say 163 -
 117 hospital use the ER, Ruth's work
 15 timepower use
 81 kainsize use
+13 kainsize use
+39 kainsize use
+49 kainsize use
+63 kainsize use
+141 kainsize use
+5 heartbond use
+69 heartbond use
+129 heartbond use
+141 heartbond use
+163 heartbond use
+69 heartdraw use

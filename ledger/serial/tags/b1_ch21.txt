@@ -241,3 +241,6 @@ not 159 smoke1
 45 squadpowers use
 131 squadpowers use
 287 squadpowers use
+15 heartbond use
+245 heartbond use
+257 heartnear use

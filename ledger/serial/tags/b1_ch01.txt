@@ -133,3 +133,15 @@ not 18 c_police
 71 clock when calling it a night
 73 clock when tonight
 27 caledonia use
+12 phoneclips use
+13 phoneclips use
+15 phoneclips use
+25 aircon1,scaffold0,lumber1 use
+74 radio use
+18 starwars use
+35 lpoland use
+13 clock when the squad's first broadcast
+15 clock when at past team meetings
+31 clock when a benefit just ending
+52 clock when in seconds
+78 clock when a moment later

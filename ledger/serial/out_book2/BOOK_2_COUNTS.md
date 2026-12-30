@@ -196,9 +196,9 @@
 | Code | Name | In shots | Rulings |
 |---|---|---|---|
 | 630-1 | All parkour and freerunning moves | 4 |  |
-| 630-5 | Drop | 1 |  |
-| 630-6 | Leap or jump | 2 |  |
-| 630-8 | Sprint or running line | 1 |  |
+| 630-2 | Sprint or running line | 1 |  |
+| 630-6 | Drop | 1 |  |
+| 630-7 | Leap or jump | 2 |  |
 
 ## 640 Abilities: hand-to-hand moves
 
@@ -307,14 +307,14 @@
 |---|---|---|---|
 | 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 2 |  |
 | 830-2 | Repetition, refrain and parallel structure | 3 |  |
-| 830-3 | Irony (words or situation) | 4 |  |
-| 830-5 | Metaphor | 1 |  |
-| 830-10 | Contrast (not this, that) | 3 |  |
-| 830-11 | Callback to an earlier page | 3 |  |
-| 830-12 | Dramatic irony (the reader knows more than a character) | 5 |  |
-| 830-14 | Foreshadowing | 2 |  |
-| 830-16 | Cliffhanger or closing hook | 3 |  |
-| 830-18 | Flashback or playback | 1 |  |
+| 830-4 | Irony (words or situation) | 4 |  |
+| 830-6 | Metaphor | 1 |  |
+| 830-11 | Contrast (not this, that) | 3 |  |
+| 830-13 | Callback to an earlier page | 3 |  |
+| 830-14 | Dramatic irony (the reader knows more than a character) | 5 |  |
+| 830-15 | Foreshadowing | 2 |  |
+| 830-18 | Cliffhanger or closing hook | 3 |  |
+| 830-19 | Flashback or playback | 1 |  |
 | 830-20 | Symbol | 4 |  |
 
 ## 840 Craft: point of view

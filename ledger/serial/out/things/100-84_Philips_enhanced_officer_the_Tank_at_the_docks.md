@@ -11,7 +11,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 230 Body | 9 |
 | 240 Mind | 3 |
 | 300 Uses ability | 4 |
-| 330 Hand-to-hand move | 7 |
+| 330 Hand-to-hand move | 8 |
 | 400 Speaks | 9 |
 | 500 Relationship | 1 |
 | 600 Acts | 15 |
@@ -93,7 +93,8 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-84.1.18.330.004 | 18:103 | she was through a stacked pallet | Throw or takedown |
 | 100-84.1.18.330.005 | 18:105 | lifted him by the throat | Choke or crush |
 | 100-84.1.18.330.006 | 18:163 | His hand closed on her throat | Choke or crush |
-| 100-84.1.24.330.007 | 24:163 | mid-charge | Charge, tackle or shoulder |
+| 100-84.1.19.330.007 | 19:1 | The fist came | Punch |
+| 100-84.1.24.330.008 | 24:163 | mid-charge | Charge, tackle or shoulder |
 
 ## 400 Speaks
 

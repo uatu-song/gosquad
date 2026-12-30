@@ -151,3 +151,20 @@ not 179 isotopes
 69 squadpowers use
 71 squadpowers use
 75 squadpowers use
+167 timepower use
+25 violetpen use
+49 containers use
+65 containeryard use
+95 docks use
+177 mainlab use
+187 cadens use
+143 ahdia,bodycost theme
+155 ahdia,worthy theme
+165 cadens,worthy theme
+167 secrets theme
+193 secrets theme
+45 clock when a gap Ruth cannot account for
+63 clock when half a beat early
+81 clock when how long she has done this
+155 clock when the time she has left
+169 clock when how much time

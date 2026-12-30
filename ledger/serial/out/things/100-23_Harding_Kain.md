@@ -20,7 +20,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 620 Knows | 25 |
 | 630 Setup | 8 |
 | 640 Payoff | 1 |
-| 800 Theme | 23 |
+| 800 Theme | 25 |
 | 850 Holds point of view | 3 |
 | 860 Makes a joke | 15 |
 
@@ -546,14 +546,16 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-23.1.17.800.013 | 17:231 |  | Power without oversight |
 | 100-23.1.17.800.014 | 17:283 | the cost carried by others | Impunity of the powerful |
 | 100-23.1.21.800.015 | 21:245 |  | Power without oversight |
-| 100-23.1.27.800.016 | 27:45 |  | Impunity of the powerful |
-| 100-23.1.30.800.017 | 30:159 | rebuilding, campaign rolling | Impunity of the powerful |
-| 100-23.1.30.800.018 | 30:163 | "His hands will be clean." | Impunity of the powerful |
-| 100-23.1.30.800.019 | 30:253 | lawyers and a story | Impunity of the powerful |
-| 100-23.1.30.800.020 | 30:255 | "We can't touch him." | Impunity of the powerful |
-| 100-23.1.30.800.021 | 30:269 | walks free | Impunity of the powerful |
-| 100-23.1.30.800.022 | 30:369 | steadiness photographs well | Fear sold as safety |
-| 100-23.1.30.800.023 | 30:373 | terrorist attack | Fear sold as safety |
+| 100-23.1.27.800.016 | 27:29 |  | Impunity of the powerful |
+| 100-23.1.27.800.017 | 27:45 |  | Impunity of the powerful |
+| 100-23.1.27.800.018 | 27:53 |  | Power and what it costs the body |
+| 100-23.1.30.800.019 | 30:159 | rebuilding, campaign rolling | Impunity of the powerful |
+| 100-23.1.30.800.020 | 30:163 | "His hands will be clean." | Impunity of the powerful |
+| 100-23.1.30.800.021 | 30:253 | lawyers and a story | Impunity of the powerful |
+| 100-23.1.30.800.022 | 30:255 | "We can't touch him." | Impunity of the powerful |
+| 100-23.1.30.800.023 | 30:269 | walks free | Impunity of the powerful |
+| 100-23.1.30.800.024 | 30:369 | steadiness photographs well | Fear sold as safety |
+| 100-23.1.30.800.025 | 30:373 | terrorist attack | Fear sold as safety |
 
 ## 850 Holds point of view
 

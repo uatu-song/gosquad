@@ -126,3 +126,5 @@
 42 clock when 2 AM crime shows
 13 hospital use the ER, Ruth's work
 17 restaurant use
+75 clock when how long until the results
+19 clock when any minute now

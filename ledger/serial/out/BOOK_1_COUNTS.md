@@ -1,42 +1,42 @@
 # Book 1 counts
 
-Chapters coded: 31 of 31 (all). Rows: 22184. Things: 1091.
+Chapters coded: 31 of 31 (all). Rows: 22391. Things: 1100.
 
 ## By chapter
 
 | Chapter | Paragraphs | Coded by hand | Uncoded | Rows | Humor, device, point-of-view and action rows |
 |---|---|---|---|---|---|
-| 1 | 74 | 73 | 0 | 390 | 218 |
+| 1 | 74 | 73 | 0 | 404 | 255 |
 | 2 | 93 | 93 | 0 | 543 | 203 |
-| 3 | 80 | 80 | 0 | 462 | 227 |
-| 4 | 63 | 63 | 0 | 417 | 183 |
-| 5 | 76 | 75 | 0 | 445 | 192 |
-| 6 | 39 | 39 | 0 | 238 | 147 |
+| 3 | 80 | 80 | 0 | 464 | 227 |
+| 4 | 63 | 63 | 0 | 418 | 183 |
+| 5 | 76 | 75 | 0 | 446 | 192 |
+| 6 | 39 | 39 | 0 | 239 | 147 |
 | 7 | 67 | 67 | 0 | 346 | 226 |
 | 8 | 36 | 36 | 0 | 159 | 42 |
-| 9 | 77 | 76 | 0 | 458 | 155 |
+| 9 | 77 | 76 | 0 | 459 | 155 |
 | 10 | 57 | 57 | 0 | 360 | 161 |
-| 11 | 48 | 48 | 0 | 309 | 203 |
+| 11 | 48 | 48 | 0 | 310 | 203 |
 | 12 | 93 | 93 | 0 | 557 | 192 |
-| 13 | 123 | 123 | 0 | 635 | 289 |
+| 13 | 123 | 123 | 0 | 636 | 289 |
 | 14a | 62 | 62 | 0 | 319 | 244 |
 | 14b | 118 | 118 | 0 | 743 | 284 |
 | 15 | 166 | 166 | 0 | 793 | 292 |
-| 16 | 74 | 74 | 0 | 508 | 223 |
-| 17 | 153 | 153 | 0 | 755 | 175 |
-| 18 | 84 | 84 | 0 | 473 | 156 |
-| 19 | 100 | 100 | 0 | 499 | 129 |
-| 20 | 145 | 145 | 0 | 661 | 142 |
-| 21 | 139 | 139 | 0 | 892 | 381 |
-| 22 | 96 | 96 | 0 | 605 | 340 |
-| 23 | 115 | 115 | 0 | 669 | 124 |
-| 24 | 84 | 84 | 0 | 418 | 127 |
-| 25 | 49 | 49 | 0 | 285 | 114 |
-| 26 | 98 | 98 | 0 | 474 | 278 |
-| 27 | 28 | 28 | 0 | 199 | 112 |
-| 28 | 85 | 85 | 0 | 336 | 103 |
+| 16 | 74 | 74 | 0 | 510 | 223 |
+| 17 | 153 | 153 | 0 | 760 | 175 |
+| 18 | 84 | 84 | 0 | 475 | 156 |
+| 19 | 100 | 100 | 0 | 519 | 156 |
+| 20 | 145 | 145 | 0 | 664 | 142 |
+| 21 | 139 | 139 | 0 | 895 | 381 |
+| 22 | 96 | 96 | 0 | 606 | 340 |
+| 23 | 115 | 115 | 0 | 691 | 124 |
+| 24 | 84 | 84 | 0 | 422 | 127 |
+| 25 | 49 | 49 | 0 | 286 | 114 |
+| 26 | 98 | 98 | 0 | 481 | 278 |
+| 27 | 28 | 28 | 0 | 216 | 128 |
+| 28 | 85 | 85 | 0 | 347 | 103 |
 | 29 | 98 | 98 | 0 | 323 | 95 |
-| 30 | 222 | 222 | 0 | 1069 | 308 |
+| 30 | 222 | 222 | 0 | 1075 | 308 |
 
 ## Whose point of view, by chapter
 
@@ -81,18 +81,18 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 100 On the page | 110 Named | 200 Fact | 210 Looks | 220 Wears | 230 Body | 240 Mind | 300 Uses ability | 310 Ability limit | 320 Parkour move | 330 Hand-to-hand move | 400 Speaks | 500 Relationship | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff | 800 Theme | 850 Holds point of view | 860 Makes a joke |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 100-1 | Firas Bacchus | 1:14 | 17 | 204 | 33 | 10 | 7 | 70 | 53 | 20 | 2 | 23 | 6 | 116 | 131 | 90 | 37 | 4 | 6 | 1 | 26 | 7 | 33 |
+| 100-1 | Firas Bacchus | 1:14 | 17 | 204 | 33 | 10 | 7 | 70 | 53 | 20 | 2 | 24 | 7 | 116 | 131 | 90 | 37 | 4 | 6 | 1 | 26 | 7 | 34 |
 | 100-2 | Ruth Carter | 1:19 | 32 | 392 | 40 | 9 | 11 | 36 | 98 | 65 |  | 16 | 8 | 323 | 137 | 207 | 56 | 55 | 5 | 2 | 65 | 25 | 45 |
 | 100-3 | Carl Tucker | 1:6 |  | 3 |  |  |  |  |  |  |  |  |  | 9 | 1 | 3 | 1 |  |  |  | 3 |  | 7 |
 | 100-4 | The influencer who named the Go Squad | 1:13 |  |  | 1 |  |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
-| 100-5 | The mugged woman | 1:37 | 1 |  |  |  |  |  | 7 |  |  |  |  | 3 | 1 | 3 |  |  |  |  |  | 1 |  |
+| 100-5 | The mugged woman | 1:37 | 1 |  |  |  |  |  | 7 |  |  |  |  | 3 | 1 | 3 |  |  |  |  |  | 1 | 1 |
 | 100-6 | Lead mugger | 1:39 | 1 |  |  | 1 |  | 1 | 1 |  |  |  |  | 3 |  | 8 |  |  |  |  |  |  |  |
 | 100-7 | Left mugger | 1:39 | 1 |  |  |  |  |  |  |  |  |  |  |  |  | 6 |  |  |  |  |  |  |  |
 | 100-8 | Right mugger | 1:39 | 1 |  |  |  |  | 1 |  |  |  |  | 1 |  |  | 5 |  |  |  |  |  |  |  |
 | 100-9 | The old lady with the cat | 1:71 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |
 | 100-10 | Faraz Bacchus | 2:5 | 1 | 26 | 7 |  |  |  | 1 | 3 |  |  |  | 20 | 17 | 11 | 6 |  | 3 |  |  | 2 | 7 |
 | 100-11 | Naima Bacchus | 2:5 | 2 | 21 | 8 | 2 | 1 |  | 3 | 2 |  |  |  | 15 | 14 | 10 | 5 | 1 | 3 |  | 5 | 1 | 5 |
-| 100-12 | Ahdia Bacchus | 2:5 | 33 | 312 | 57 | 22 | 28 | 177 | 236 | 71 | 7 | 10 | 13 | 344 | 197 | 259 | 45 | 54 | 16 | 1 | 163 | 28 | 109 |
+| 100-12 | Ahdia Bacchus | 2:5 | 33 | 312 | 57 | 22 | 28 | 177 | 236 | 71 | 7 | 10 | 13 | 344 | 197 | 259 | 45 | 54 | 16 | 1 | 165 | 28 | 109 |
 | 100-13 | The Bacchus children's nanny | 2:8 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-14 | The chosen one of the legend | 2:11 |  | 6 | 2 |  |  | 1 |  | 2 |  |  |  |  |  |  | 1 |  | 1 |  | 2 |  |  |
 | 100-15 | The person who sent the Bacchuses to Montana | 2:70 |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  | 1 |  |  |  |  |
@@ -103,7 +103,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-20 | Victor Hernandez | 4:61 | 24 | 135 | 9 | 4 |  | 23 | 29 | 19 | 1 | 4 | 25 | 81 | 29 | 44 | 23 | 2 | 1 | 1 | 6 | 1 | 25 |
 | 100-21 | Leah Turner | 4:61 | 25 | 147 | 12 | 8 | 7 | 16 | 42 | 33 |  | 25 | 27 | 94 | 53 | 57 | 23 | 6 | 1 | 1 | 7 | 3 | 35 |
 | 100-22 | Dr. Jericho | 5:14 | 4 | 29 | 7 | 2 | 5 | 7 | 7 |  |  |  |  | 24 | 1 | 12 |  | 5 |  |  |  |  | 1 |
-| 100-23 | Harding Kain | 5:27 | 14 | 153 | 21 | 16 | 6 | 29 | 34 | 7 |  |  | 7 | 111 | 14 | 98 | 33 | 25 | 8 | 1 | 23 | 3 | 15 |
+| 100-23 | Harding Kain | 5:27 | 14 | 153 | 21 | 16 | 6 | 29 | 34 | 7 |  |  | 7 | 111 | 14 | 98 | 33 | 25 | 8 | 1 | 25 | 3 | 15 |
 | 100-24 | The man with the shotgun at the trapdoor | 5:36 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |  |  |
 | 100-25 | The warehouse guard with the handgun | 6:41 | 2 |  |  | 2 | 1 | 1 |  |  |  |  |  | 5 |  | 4 | 4 |  |  |  |  |  |  |
 | 100-26 | Kain's man who knocks Ruth out | 7:30 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 |  |  |  |  |  |  |
@@ -164,7 +164,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 100-81 | Ben's precinct contact | 18:3 |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
 | 100-82 | Megaphone voice at the docks trap | 18:65 |  |  |  | 1 |  |  |  |  |  |  |  | 1 |  | 1 |  |  |  |  |  |  |  |
 | 100-83 | The officer the Tank throws | 18:93 | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-84 | Philips, enhanced officer (the Tank at the docks) | 18:93 | 6 | 19 | 4 | 5 |  | 9 | 3 | 4 |  |  | 7 | 9 | 1 | 15 | 2 | 2 |  |  |  |  |  |
+| 100-84 | Philips, enhanced officer (the Tank at the docks) | 18:93 | 6 | 19 | 4 | 5 |  | 9 | 3 | 4 |  |  | 8 | 9 | 1 | 15 | 2 | 2 |  |  |  |  |  |
 | 100-85 | Tess's mother | 21:19 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |
 | 100-86 | Commenter: "real police" | 21:125 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
 | 100-87 | Commenter: "saved my cousin" | 21:125 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  |
@@ -220,7 +220,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 180-1 | THE POLICE, everything | 1:9 | 101 | 244 |
 | 180-2 | Street criminals and gangs | 1:16 | 14 | 25 |
 | 180-3 | Kain's hired muscle at the docks | 5:14 | 12 | 31 |
-| 180-4 | TRIOMF and what Kain runs through it, everything | 5:14 | 5 | 213 |
+| 180-4 | TRIOMF and what Kain runs through it, everything | 5:14 | 5 | 214 |
 | 180-5 | Regular police officers | 9:64 |  | 47 |
 | 180-6 | Police helicopter | 10:28 |  | 13 |
 | 180-7 | Police dogs | 10:39 |  | 3 |
@@ -337,15 +337,16 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 230-11 | Articulated medical arms | 15:89 | 2 |  |  |  |  | 1 |  |  |
 | 230-12 | CADENS medical scanner | 15:89 |  | 1 | 1 |  |  | 6 |  |  |
 | 230-13 | Medical bay screens | 15:89 |  | 1 |  |  |  | 10 |  |  |
-| 230-14 | Ruth's field kit | 19:95 | 1 |  |  |  |  | 1 |  |  |
-| 230-15 | Self-carrying stretcher | 19:111 | 1 |  |  |  |  | 1 |  |  |
-| 230-16 | The isotope libraries | 19:177 | 5 |  |  |  |  | 4 |  |  |
-| 230-17 | Synthesis benches | 20:19 | 1 |  |  |  |  | 3 |  |  |
-| 230-18 | CR-7 Temporal Variant | 20:51 | 1 | 5 | 1 |  | 8 | 13 |  | 1 |
-| 230-19 | Ahdia's hospital-room machines | 20:183 |  |  | 1 |  |  | 4 |  |  |
-| 230-20 | Firas's bandages | 21:15 |  |  |  |  |  | 4 |  |  |
-| 230-21 | The eight autoinjectors | 24:107 | 2 |  |  |  |  | 15 |  |  |
-| 230-22 | Victor's sling | 30:23 |  |  |  |  |  | 2 |  |  |
+| 230-14 | The violet surgical marking pen | 19:25 |  |  |  |  |  | 1 |  |  |
+| 230-15 | Ruth's field kit | 19:95 | 1 |  |  |  |  | 1 |  |  |
+| 230-16 | Self-carrying stretcher | 19:111 | 1 |  |  |  |  | 1 |  |  |
+| 230-17 | The isotope libraries | 19:177 | 5 |  |  |  |  | 4 |  |  |
+| 230-18 | Synthesis benches | 20:19 | 1 |  |  |  |  | 3 |  |  |
+| 230-19 | CR-7 Temporal Variant | 20:51 | 1 | 5 | 1 |  | 8 | 13 |  | 1 |
+| 230-20 | Ahdia's hospital-room machines | 20:183 |  |  | 1 |  |  | 4 |  |  |
+| 230-21 | Firas's bandages | 21:15 |  |  |  |  |  | 4 |  |  |
+| 230-22 | The eight autoinjectors | 24:107 | 2 |  |  |  |  | 15 |  |  |
+| 230-23 | Victor's sling | 30:23 |  |  |  |  |  | 2 |  |  |
 
 ## 240 Tech: vehicles
 
@@ -372,40 +373,41 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 200 Fact | 210 Looks | 300 Uses ability | 610 Used |
 |---|---|---|---|---|---|---|---|
-| 250-1 | Police scanner | 1:17 | 1 |  |  |  | 2 |
-| 250-2 | The squad's ham radios | 1:18 | 2 |  | 1 |  | 40 |
-| 250-3 | Firas's binoculars | 5:27 | 2 |  |  |  | 1 |
-| 250-4 | The warehouse guard's hand radio | 7:10 | 1 |  |  |  | 2 |
-| 250-5 | Gloom Girl's binoculars | 9:24 |  |  |  |  | 1 |
-| 250-6 | GoPro headband camera | 9:63 | 2 |  |  |  | 4 |
-| 250-7 | Sound amplifier | 9:68 |  |  |  |  | 2 |
-| 250-8 | Ruth's binoculars | 10:27 |  |  |  |  | 4 |
-| 250-9 | Police megaphones | 10:31 |  |  |  |  | 4 |
-| 250-10 | CADENS holographic displays | 14a:41 | 1 |  |  |  | 2 |
-| 250-11 | CADENS live feeds | 14a:41 |  |  |  |  | 21 |
-| 250-12 | Ryu's tablet | 15:275 |  |  |  |  | 10 |
-| 250-13 | Tablet in Temporary Quarters 7 | 15:325 |  |  |  |  | 1 |
-| 250-14 | FAERIS feeds of the Academy | 16:3 |  |  |  |  | 8 |
-| 250-15 | The bunker screens and consoles | 16:9 |  |  |  |  | 9 |
-| 250-16 | The squad's earpieces | 16:139 | 4 |  |  |  | 5 |
-| 250-17 | Kain's intercom | 17:13 |  |  |  |  | 2 |
-| 250-18 | Leah's thermal binoculars | 18:9 |  |  |  |  | 1 |
-| 250-19 | GPS unit | 18:73 | 2 |  |  |  | 2 |
-| 250-20 | The turning molecular model | 20:19 |  |  |  |  | 1 |
-| 250-21 | Tess's phone tripod | 21:3 | 2 |  |  |  | 1 |
-| 250-22 | Ben's comms case | 21:93 |  |  |  |  | 1 |
-| 250-23 | Apron cams | 21:123 | 3 |  |  |  | 7 |
-| 250-24 | The mansion house camera system | 21:123 | 3 | 1 |  |  | 6 |
-| 250-25 | The three laptops on the milk crate | 21:123 |  |  |  |  | 11 |
-| 250-26 | Pinhole camera in Leah's clutch | 21:123 |  |  |  |  | 6 |
-| 250-27 | RFID cloner | 21:165 | 2 | 1 |  | 1 | 1 |
-| 250-28 | The transport's screen and comms panel | 23:41 |  |  |  |  | 5 |
-| 250-29 | The tablet Jericho reads from | 23:83 |  |  |  |  | 1 |
-| 250-30 | The meta-human tracking board | 23:179 | 1 |  |  |  | 1 |
-| 250-31 | The operative's forearm display | 28:123 |  |  |  |  | 1 |
-| 250-32 | Bourn's intercom | 30:119 |  |  |  |  | 2 |
-| 250-33 | Bourn's monitor | 30:211 |  |  |  |  | 3 |
-| 250-34 | The press cameras | 30:375 |  |  |  |  | 1 |
+| 250-1 | Phone footage and posts about the Go Squad | 1:12 |  |  |  |  | 3 |
+| 250-2 | Police scanner | 1:17 | 1 |  |  |  | 2 |
+| 250-3 | The squad's ham radios | 1:18 | 2 |  | 1 |  | 41 |
+| 250-4 | Firas's binoculars | 5:27 | 2 |  |  |  | 1 |
+| 250-5 | The warehouse guard's hand radio | 7:10 | 1 |  |  |  | 2 |
+| 250-6 | Gloom Girl's binoculars | 9:24 |  |  |  |  | 1 |
+| 250-7 | GoPro headband camera | 9:63 | 2 |  |  |  | 4 |
+| 250-8 | Sound amplifier | 9:68 |  |  |  |  | 2 |
+| 250-9 | Ruth's binoculars | 10:27 |  |  |  |  | 4 |
+| 250-10 | Police megaphones | 10:31 |  |  |  |  | 4 |
+| 250-11 | CADENS holographic displays | 14a:41 | 1 |  |  |  | 2 |
+| 250-12 | CADENS live feeds | 14a:41 |  |  |  |  | 21 |
+| 250-13 | Ryu's tablet | 15:275 |  |  |  |  | 10 |
+| 250-14 | Tablet in Temporary Quarters 7 | 15:325 |  |  |  |  | 1 |
+| 250-15 | FAERIS feeds of the Academy | 16:3 |  |  |  |  | 8 |
+| 250-16 | The bunker screens and consoles | 16:9 |  |  |  |  | 9 |
+| 250-17 | The squad's earpieces | 16:139 | 4 |  |  |  | 5 |
+| 250-18 | Kain's intercom | 17:13 |  |  |  |  | 2 |
+| 250-19 | Leah's thermal binoculars | 18:9 |  |  |  |  | 1 |
+| 250-20 | GPS unit | 18:73 | 2 |  |  |  | 2 |
+| 250-21 | The turning molecular model | 20:19 |  |  |  |  | 1 |
+| 250-22 | Tess's phone tripod | 21:3 | 2 |  |  |  | 1 |
+| 250-23 | Ben's comms case | 21:93 |  |  |  |  | 1 |
+| 250-24 | Apron cams | 21:123 | 3 |  |  |  | 7 |
+| 250-25 | The mansion house camera system | 21:123 | 3 | 1 |  |  | 6 |
+| 250-26 | The three laptops on the milk crate | 21:123 |  |  |  |  | 11 |
+| 250-27 | Pinhole camera in Leah's clutch | 21:123 |  |  |  |  | 6 |
+| 250-28 | RFID cloner | 21:165 | 2 | 1 |  | 1 | 1 |
+| 250-29 | The transport's screen and comms panel | 23:41 |  |  |  |  | 5 |
+| 250-30 | The tablet Jericho reads from | 23:83 |  |  |  |  | 1 |
+| 250-31 | The meta-human tracking board | 23:179 | 1 |  |  |  | 1 |
+| 250-32 | The operative's forearm display | 28:123 |  |  |  |  | 1 |
+| 250-33 | Bourn's intercom | 30:119 |  |  |  |  | 2 |
+| 250-34 | Bourn's monitor | 30:211 |  |  |  |  | 3 |
+| 250-35 | The press cameras | 30:375 |  |  |  |  | 1 |
 
 ## 260 Tech: other devices
 
@@ -566,15 +568,16 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 340-37 | The jacket Firas puts on Jericho | 23:61 |  |  |  | 1 |  |  |  |
 | 340-38 | The grapple spool | 23:183 | 1 |  |  |  |  | 1 |  |
 | 340-39 | Leah's boots with derby laces | 23:183 |  |  |  |  |  | 1 |  |
-| 340-40 | Ahdia's hoodie | 24:9 |  |  |  | 1 |  |  |  |
-| 340-41 | The hospital gown | 24:109 | 5 |  |  | 5 |  | 11 |  |
-| 340-42 | Firas's jacket and shirts | 26:123 |  |  |  |  |  | 5 |  |
-| 340-43 | Ahdia's coat and socks | 30:193 |  |  |  | 2 |  |  |  |
-| 340-44 | Ryu's tie | 30:197 |  |  |  | 1 |  |  |  |
-| 340-45 | Ben's old vest | 30:325 |  |  |  | 1 |  |  |  |
-| 340-46 | Leah's skating pads | 30:325 |  |  |  | 1 |  |  |  |
-| 340-47 | Ruth's rebuilt harness | 30:325 |  |  |  | 1 |  |  |  |
-| 340-48 | The Intermediary's white coat | 30:393 |  |  |  | 1 |  |  |  |
+| 340-40 | The enhanced officers' torn uniforms | 23:201 |  |  |  |  |  | 3 |  |
+| 340-41 | Ahdia's hoodie | 24:9 |  |  |  | 1 |  |  |  |
+| 340-42 | The hospital gown | 24:109 | 5 |  |  | 5 |  | 11 |  |
+| 340-43 | Firas's jacket and shirts | 26:123 |  |  |  |  |  | 5 |  |
+| 340-44 | Ahdia's coat and socks | 30:193 |  |  |  | 2 |  |  |  |
+| 340-45 | Ryu's tie | 30:197 |  |  |  | 1 |  |  |  |
+| 340-46 | Ben's old vest | 30:325 |  |  |  | 1 |  |  |  |
+| 340-47 | Leah's skating pads | 30:325 |  |  |  | 1 |  |  |  |
+| 340-48 | Ruth's rebuilt harness | 30:325 |  |  |  | 1 |  |  |  |
+| 340-49 | The Intermediary's white coat | 30:393 |  |  |  | 1 |  |  |  |
 
 ## 350 Props: personal and household
 
@@ -604,7 +607,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 350-22 | Other crates at the dockside warehouse | 5:36 |  |  |  |  | 3 |  |  |
 | 350-23 | Ahdia's snacks and drinks | 5:78 |  |  |  |  | 3 |  |  |
 | 350-24 | The dye pack Ahdia imagines | 5:78 |  |  |  |  | 1 |  |  |
-| 350-25 | The stacked shipping containers at the docks | 6:17 |  |  | 2 |  | 3 |  |  |
+| 350-25 | The stacked shipping containers at the docks | 6:17 |  |  | 2 |  | 4 |  |  |
 | 350-26 | The garbage bin Ahdia climbs | 6:21 |  |  |  |  | 2 |  |  |
 | 350-27 | Naima's couscous and bagita | 7:35 |  |  |  |  | 1 |  |  |
 | 350-28 | Flashlights at the warehouse | 7:57 |  |  |  |  | 1 |  |  |
@@ -718,26 +721,29 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 230 Body | 610 Used |
 |---|---|---|---|---|---|
-| 360-1 | The telephone pole | 1:71 |  |  | 2 |
-| 360-2 | The light over the crate | 7:28 |  |  | 3 |
-| 360-3 | The ropes, zip ties and chains | 7:39 |  |  | 4 |
-| 360-4 | The warehouse breakers | 7:64 |  |  | 1 |
-| 360-5 | Zip ties | 8:17 | 5 | 1 | 8 |
-| 360-6 | Police handcuffs | 10:20 | 2 |  | 2 |
-| 360-7 | The window cleaners' platform | 10:23 |  |  | 1 |
-| 360-8 | The scaffolding Gloom Girl hides under | 10:52 |  |  | 1 |
-| 360-9 | Floodlights at the docks trap | 18:63 |  |  | 2 |
-| 360-10 | The container yard lights | 18:129 |  |  | 3 |
-| 360-11 | The bollard | 18:143 |  |  | 1 |
-| 360-12 | The research lab sink | 20:111 |  |  | 1 |
-| 360-13 | The floor plate alarm | 21:279 |  |  | 1 |
-| 360-14 | The mansion breaker box | 22:83 |  |  | 1 |
-| 360-15 | The mansion office crown molding | 22:85 |  |  | 3 |
-| 360-16 | The mailbox on Main Street | 26:67 |  |  | 2 |
-| 360-17 | The hydrant on Main Street | 26:75 |  |  | 1 |
-| 360-18 | The parking sign on Main Street | 29:5 |  |  | 1 |
-| 360-19 | The parking meter on Main Street | 29:43 |  |  | 1 |
-| 360-20 | The light pole on Main Street | 29:43 |  |  | 1 |
+| 360-1 | The industrial air conditioner on Firas's route | 1:25 |  |  | 1 |
+| 360-2 | The scaffolding on Firas's route | 1:25 |  |  | 1 |
+| 360-3 | The stack of lumber on Firas's route | 1:25 |  |  | 1 |
+| 360-4 | The telephone pole | 1:71 |  |  | 2 |
+| 360-5 | The light over the crate | 7:28 |  |  | 3 |
+| 360-6 | The ropes, zip ties and chains | 7:39 |  |  | 4 |
+| 360-7 | The warehouse breakers | 7:64 |  |  | 1 |
+| 360-8 | Zip ties | 8:17 | 5 | 1 | 8 |
+| 360-9 | Police handcuffs | 10:20 | 2 |  | 2 |
+| 360-10 | The window cleaners' platform | 10:23 |  |  | 1 |
+| 360-11 | The scaffolding Gloom Girl hides under | 10:52 |  |  | 1 |
+| 360-12 | Floodlights at the docks trap | 18:63 |  |  | 2 |
+| 360-13 | The container yard lights | 18:129 |  |  | 3 |
+| 360-14 | The bollard | 18:143 |  |  | 1 |
+| 360-15 | The research lab sink | 20:111 |  |  | 1 |
+| 360-16 | The floor plate alarm | 21:279 |  |  | 1 |
+| 360-17 | The mansion breaker box | 22:83 |  |  | 1 |
+| 360-18 | The mansion office crown molding | 22:85 |  |  | 3 |
+| 360-19 | The mailbox on Main Street | 26:67 |  |  | 2 |
+| 360-20 | The hydrant on Main Street | 26:75 |  |  | 1 |
+| 360-21 | The parking sign on Main Street | 29:5 |  |  | 1 |
+| 360-22 | The parking meter on Main Street | 29:43 |  |  | 1 |
+| 360-23 | The light pole on Main Street | 29:43 |  |  | 1 |
 
 ## 410 Places: city and public
 
@@ -745,7 +751,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 410-1 | Caledonia | 1:5 | 33 | 6 | 3 |  |  | 27 |  |  | 1 |
 | 410-2 | State and Telegraph rooftop | 1:21 | 1 |  |  |  |  | 1 |  |  |  |
-| 410-3 | Little Poland | 1:22 | 4 | 3 |  |  |  |  |  |  |  |
+| 410-3 | Little Poland | 1:22 | 4 | 3 |  |  |  | 1 |  |  |  |
 | 410-4 | The rooftop route to Little Poland | 1:24 |  | 1 | 1 |  |  | 3 |  |  |  |
 | 410-5 | Fire escapes | 1:39 |  |  |  |  |  | 12 |  |  |  |
 | 410-6 | Alley of Renata's Bakery | 1:40 | 1 |  |  |  |  | 3 |  |  |  |
@@ -758,7 +764,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 410-13 | The Overlook | 4:53 | 1 |  |  |  |  | 1 |  |  |  |
 | 410-14 | Natural History Museum | 5:14 | 6 |  |  |  |  | 3 |  |  |  |
 | 410-15 | The cafe across from the museum | 5:14 |  |  |  |  |  | 1 |  |  |  |
-| 410-16 | The docks, Caledonia Harbor | 5:24 | 23 |  |  |  |  | 18 |  |  |  |
+| 410-16 | The docks, Caledonia Harbor | 5:24 | 23 |  |  |  |  | 19 |  |  |  |
 | 410-17 | 7-Eleven | 5:63 | 1 |  |  |  |  | 1 |  |  |  |
 | 410-18 | The twin rivers | 9:7 | 2 | 1 |  |  |  | 6 |  |  |  |
 | 410-19 | The Junctions | 9:23 | 1 |  |  |  |  | 1 |  |  |  |
@@ -838,7 +844,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 440-13 | The surveillance bunker | 16:1 | 5 |  | 1 | 2 |
 | 440-14 | The elevator at CADENS | 16:1 |  |  |  | 3 |
 | 440-15 | The observation window over Ahdia | 19:161 |  |  |  | 4 |
-| 440-16 | The main research lab | 20:17 | 1 |  | 1 | 4 |
+| 440-16 | The main research lab | 19:177 | 1 |  | 1 | 5 |
 | 440-17 | The drone test chamber | 20:127 | 1 |  | 1 |  |
 | 440-18 | The test chamber window | 20:127 |  |  |  | 5 |
 | 440-19 | Ahdia's room in medical | 20:181 |  |  | 2 | 11 |
@@ -862,7 +868,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 450-9 | The tower elevator | 17:225 |  |  |  | 2 |  |
 | 450-10 | The District 7 warehouse | 18:1 | 1 |  |  | 8 |  |
 | 450-11 | The loading dock at District 7 | 18:15 |  |  |  | 2 |  |
-| 450-12 | The container yard | 18:119 | 1 |  |  | 13 |  |
+| 450-12 | The container yard | 18:119 | 1 |  |  | 14 |  |
 | 450-13 | Kain's mansion | 21:27 | 7 | 3 |  | 11 |  |
 | 450-14 | The mansion basement vault | 21:149 |  | 1 | 2 | 3 |  |
 | 450-15 | The mansion kitchen | 21:163 |  |  |  | 2 |  |
@@ -922,7 +928,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 520-2 | U.S. Army | 2:8 | 1 |  |  |  | 1 |  | 1 |  |
 | 520-3 | The Marines | 4:63 | 1 |  | 1 |  |  |  |  |  |
 | 520-4 | SWAT | 11:37 | 3 |  |  | 2 | 1 |  |  |  |
-| 520-5 | CADENS | 13:15 | 36 | 18 | 3 | 2 | 8 | 4 | 4 | 13 |
+| 520-5 | CADENS | 13:15 | 36 | 18 | 3 | 2 | 9 | 4 | 4 | 14 |
 | 520-6 | FBI | 17:23 | 1 |  |  |  | 1 |  |  |  |
 | 520-7 | CIA | 17:23 | 1 |  |  |  | 1 |  |  |  |
 | 520-8 | Special Access Programs | 17:35 | 1 |  |  |  | 1 |  |  |  |
@@ -956,7 +962,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 110 Named | 200 Fact | 300 Uses ability | 310 Ability limit | 600 Acts | 610 Used | 620 Knows | 630 Setup | 640 Payoff | 800 Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 610-1 | Time power | 2:65 |  | 13 | 37 | 41 | 4 | 66 | 2 | 2 |  | 1 |
+| 610-1 | Time power | 2:65 |  | 13 | 37 | 41 | 4 | 67 | 2 | 2 |  | 1 |
 | 610-2 | Enhanced strength | 11:46 |  |  | 3 |  | 1 |  |  |  |  |  |
 | 610-3 | Tess's teleportation (by FAERIS) | 12:17 |  | 1 | 11 | 3 | 1 | 4 |  |  |  |  |
 | 610-4 | The Go Squad's powers, spoken of as a set | 12:19 |  |  |  |  |  | 38 |  |  |  |  |
@@ -969,12 +975,15 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 16:49 |  | 1 | 4 |  |  |  |  |  |  |  |
 | 610-12 | Victor's strength (by Ahdia and FAERIS) | 16:63 |  | 1 | 4 | 1 |  |  |  |  |  |  |
 | 610-13 | Ruth's callouts | 16:127 |  | 1 | 6 |  |  | 1 | 1 | 2 |  | 1 |
-| 610-14 | Tank strength | 17:165 |  |  | 4 |  |  | 4 |  | 1 |  |  |
-| 610-15 | Kain's growth and strength | 23:87 |  | 2 | 8 |  |  | 2 |  |  |  |  |
-| 610-16 | Pushing time forward (speeding up) | 24:35 |  | 3 | 7 | 9 | 2 | 8 |  | 1 | 1 |  |
-| 610-17 | Pushing and pulling at once | 29:65 |  |  | 1 | 1 |  | 3 |  | 1 |  |  |
-| 610-18 | Ahdia outside her body, in the hallway of doors | 29:113 |  |  |  |  | 13 |  |  |  |  |  |
-| 610-19 | Ruth's lift off the gravel (nothing on the page explains it) | 30:351 |  |  |  |  | 1 |  |  |  |  |  |
+| 610-14 | Tank strength | 17:165 |  |  | 4 |  |  | 8 |  | 1 |  |  |
+| 610-15 | The Heart's effect on time and things near it | 17:195 |  |  |  |  |  | 3 |  |  |  |  |
+| 610-16 | The Heart's power: bonding with a body and remaking it | 17:229 |  |  |  |  |  | 28 |  |  |  |  |
+| 610-17 | Kain's growth and strength | 23:41 |  | 2 | 8 |  |  | 23 |  |  |  |  |
+| 610-18 | Pushing time forward (speeding up) | 24:35 |  | 3 | 7 | 9 | 2 | 9 |  | 1 | 1 |  |
+| 610-19 | The Heart's light leaving people and going back into Kain | 27:25 |  |  |  |  |  | 8 |  |  |  |  |
+| 610-20 | Pushing and pulling at once | 29:65 |  |  | 1 | 1 |  | 3 |  | 1 |  |  |
+| 610-21 | Ahdia outside her body, in the hallway of doors | 29:113 |  |  |  |  | 13 |  |  |  |  |  |
+| 610-22 | Ruth's lift off the gravel (nothing on the page explains it) | 30:351 |  |  |  |  | 1 |  |  |  |  |  |
 
 ## 620 Abilities: trained skills
 
@@ -1002,14 +1011,14 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 650 Occurs |
 |---|---|---|---|
-| 630-1 | All parkour and freerunning moves | 1:25 | 102 |
-| 630-2 | Wall run | 1:25 | 4 |
-| 630-3 | Kong vault | 1:25 | 1 |
-| 630-4 | Roll (safety roll, dive roll) | 1:25 | 8 |
-| 630-5 | Drop | 1:25 | 10 |
-| 630-6 | Leap or jump | 1:25 | 18 |
-| 630-7 | Lache | 1:25 | 1 |
-| 630-8 | Sprint or running line | 1:25 | 27 |
+| 630-1 | All parkour and freerunning moves | 1:24 | 103 |
+| 630-2 | Sprint or running line | 1:24 | 28 |
+| 630-3 | Wall run | 1:25 | 4 |
+| 630-4 | Kong vault | 1:25 | 1 |
+| 630-5 | Roll (safety roll, dive roll) | 1:25 | 8 |
+| 630-6 | Drop | 1:25 | 10 |
+| 630-7 | Leap or jump | 1:25 | 18 |
+| 630-8 | Lache | 1:25 | 1 |
 | 630-9 | Safety landing | 1:25 | 3 |
 | 630-10 | Climb | 1:39 | 9 |
 | 630-11 | Dive | 1:56 | 7 |
@@ -1028,13 +1037,13 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 650 Occurs |
 |---|---|---|---|
-| 640-1 | All hand-to-hand moves | 1:51 | 127 |
+| 640-1 | All hand-to-hand moves | 1:51 | 129 |
 | 640-2 | Elbow | 1:51 | 5 |
-| 640-3 | Punch | 1:51 | 11 |
+| 640-3 | Punch | 1:51 | 12 |
 | 640-4 | Duck or dodge | 1:51 | 2 |
-| 640-5 | Grab | 2:94 | 4 |
-| 640-6 | Shove | 2:95 | 4 |
-| 640-7 | Block or parry | 4:48 | 5 |
+| 640-5 | Block or parry | 1:52 | 6 |
+| 640-6 | Grab | 2:94 | 4 |
+| 640-7 | Shove | 2:95 | 4 |
 | 640-8 | Throw or takedown | 4:55 | 17 |
 | 640-9 | Strike with something in the hand | 4:56 | 13 |
 | 640-10 | Reads as Krav Maga: close defense against a gun (Claude's reading) | 7:18 | 4 |
@@ -1172,46 +1181,46 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 610 Used |
 |---|---|---|---|
-| 740-1 | Batman | 1:35 | 4 |
-| 740-2 | Daredevil | 1:35 | 2 |
-| 740-3 | Lycra | 1:35 | 2 |
-| 740-4 | Electronic tabletop football | 1:44 | 1 |
-| 740-5 | Burger King | 1:48 | 3 |
-| 740-6 | Hawking radiation | 2:62 | 1 |
-| 740-7 | Schrödinger's cat | 2:67 | 3 |
-| 740-8 | Red light, green light (the game) | 2:81 | 4 |
-| 740-9 | Hide-and-go-seek | 2:82 | 1 |
-| 740-10 | Grey's Anatomy | 3:30 | 2 |
-| 740-11 | USA Network | 3:42 | 1 |
-| 740-12 | Breaking Bad | 3:42 | 2 |
-| 740-13 | TV medical dramas in general | 3:50 | 3 |
-| 740-14 | Subway (sandwiches) | 4:53 | 1 |
-| 740-15 | Kevlar | 5:5 | 1 |
-| 740-16 | Big Gulp | 5:30 | 1 |
-| 740-17 | The Godfather | 5:32 | 1 |
-| 740-18 | Goodfellas | 5:32 | 1 |
-| 740-19 | Batgirl | 5:62 | 1 |
-| 740-20 | Slurpee | 5:63 | 1 |
-| 740-21 | Parliament cigarettes | 5:63 | 1 |
-| 740-22 | Power Rangers (the putty patrol) | 5:68 | 1 |
-| 740-23 | YouTube | 5:78 | 2 |
-| 740-24 | The North Face | 6:10 | 1 |
-| 740-25 | Animal Planet | 6:17 | 1 |
-| 740-26 | Phil Hellmuth and the World Series of Poker | 6:26 | 1 |
-| 740-27 | ESPN and ESPN2 | 6:26 | 2 |
-| 740-28 | Professional Bowlers Association | 6:28 | 1 |
-| 740-29 | Pabst Blue Ribbon | 6:28 | 1 |
-| 740-30 | Spider-Man | 6:37 | 2 |
-| 740-31 | Disney+ | 6:37 | 1 |
-| 740-32 | Fahrenheit by Christian Dior | 7:9 | 1 |
-| 740-33 | Williams Sonoma ("Wiseguy & Sonoma") | 7:11 | 1 |
-| 740-34 | Amazon Prime ("Amazon Prime Suspect") | 7:13 | 1 |
-| 740-35 | Bed Bath & Beyond ("Blood, Bath, and Beyond") | 7:15 | 1 |
-| 740-36 | Sur La Table ("Sur la Tombstone") | 7:17 | 1 |
-| 740-37 | Crate and Barrel ("Crate and Shallow Burial") | 7:19 | 1 |
-| 740-38 | Target (the store) | 7:21 | 1 |
-| 740-39 | Robin, the Boy Wonder | 7:41 | 1 |
-| 740-40 | Star Wars | 7:57 | 2 |
+| 740-1 | Star Wars | 1:18 | 3 |
+| 740-2 | Batman | 1:35 | 4 |
+| 740-3 | Daredevil | 1:35 | 2 |
+| 740-4 | Lycra | 1:35 | 2 |
+| 740-5 | Electronic tabletop football | 1:44 | 1 |
+| 740-6 | Burger King | 1:48 | 3 |
+| 740-7 | Hawking radiation | 2:62 | 1 |
+| 740-8 | Schrödinger's cat | 2:67 | 3 |
+| 740-9 | Red light, green light (the game) | 2:81 | 4 |
+| 740-10 | Hide-and-go-seek | 2:82 | 1 |
+| 740-11 | Grey's Anatomy | 3:30 | 2 |
+| 740-12 | USA Network | 3:42 | 1 |
+| 740-13 | Breaking Bad | 3:42 | 2 |
+| 740-14 | TV medical dramas in general | 3:50 | 3 |
+| 740-15 | Subway (sandwiches) | 4:53 | 1 |
+| 740-16 | Kevlar | 5:5 | 1 |
+| 740-17 | Big Gulp | 5:30 | 1 |
+| 740-18 | The Godfather | 5:32 | 1 |
+| 740-19 | Goodfellas | 5:32 | 1 |
+| 740-20 | Batgirl | 5:62 | 1 |
+| 740-21 | Slurpee | 5:63 | 1 |
+| 740-22 | Parliament cigarettes | 5:63 | 1 |
+| 740-23 | Power Rangers (the putty patrol) | 5:68 | 1 |
+| 740-24 | YouTube | 5:78 | 2 |
+| 740-25 | The North Face | 6:10 | 1 |
+| 740-26 | Animal Planet | 6:17 | 1 |
+| 740-27 | Phil Hellmuth and the World Series of Poker | 6:26 | 1 |
+| 740-28 | ESPN and ESPN2 | 6:26 | 2 |
+| 740-29 | Professional Bowlers Association | 6:28 | 1 |
+| 740-30 | Pabst Blue Ribbon | 6:28 | 1 |
+| 740-31 | Spider-Man | 6:37 | 2 |
+| 740-32 | Disney+ | 6:37 | 1 |
+| 740-33 | Fahrenheit by Christian Dior | 7:9 | 1 |
+| 740-34 | Williams Sonoma ("Wiseguy & Sonoma") | 7:11 | 1 |
+| 740-35 | Amazon Prime ("Amazon Prime Suspect") | 7:13 | 1 |
+| 740-36 | Bed Bath & Beyond ("Blood, Bath, and Beyond") | 7:15 | 1 |
+| 740-37 | Sur La Table ("Sur la Tombstone") | 7:17 | 1 |
+| 740-38 | Crate and Barrel ("Crate and Shallow Burial") | 7:19 | 1 |
+| 740-39 | Target (the store) | 7:21 | 1 |
+| 740-40 | Robin, the Boy Wonder | 7:41 | 1 |
 | 740-41 | Goldilocks | 9:7 | 1 |
 | 740-42 | George Washington | 9:14 | 1 |
 | 740-43 | Thomas Jefferson | 9:14 | 1 |
@@ -1252,36 +1261,38 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 810-1 | Ordinary people choosing to act | 1:9 | 2 | 41 |
 | 810-2 | Institutions fail the people they serve | 1:9 | 1 | 41 |
 | 810-3 | Hope and what sustains it | 1:13 |  | 20 |
-| 810-4 | Secrets and their cost | 1:14 |  | 51 |
+| 810-4 | Secrets and their cost | 1:14 |  | 53 |
 | 810-5 | Fear sold as safety | 1:16 | 1 | 8 |
 | 810-6 | Avoidance vs action | 1:44 | 3 | 62 |
 | 810-7 | You don't have to fix things for others | 2:32 | 8 | 19 |
 | 810-8 | Surveillance and being watched | 2:67 | 3 | 43 |
-| 810-9 | Power and what it costs the body | 2:71 |  | 29 |
+| 810-9 | Power and what it costs the body | 2:71 |  | 31 |
 | 810-10 | Grief and how to carry it | 3:8 |  | 27 |
-| 810-11 | Worthy vs useful | 3:9 | 4 | 66 |
+| 810-11 | Worthy vs useful | 3:9 | 4 | 68 |
 | 810-12 | Refusing to kill | 4:64 | 2 | 14 |
-| 810-13 | Impunity of the powerful | 5:32 | 1 | 20 |
+| 810-13 | Impunity of the powerful | 5:32 | 1 | 21 |
 | 810-14 | What if | 5:75 |  | 2 |
 | 810-15 | Both/and | 12:141 |  | 6 |
 | 810-16 | Power without oversight | 17:35 |  | 7 |
 
 ## 820 Craft: humor
 
+**These totals are one reader's picks, not exact counts.** Which lines are a joke is a judgment, and a second careful reader picks many different ones. Every row listed is a real quote on a real line; the list is not every one there is.
+
 | Code | Name | First | 650 Occurs |
 |---|---|---|---|
-| 820-1 | All jokes | 1:9 | 781 |
+| 820-1 | All jokes | 1:9 | 791 |
 | 820-2 | Satire (police, media, politics, bureaucracy) | 1:9 | 57 |
-| 820-3 | Comic irony | 1:15 | 82 |
-| 820-4 | Comic understatement | 1:20 | 62 |
+| 820-3 | Comic irony | 1:15 | 83 |
+| 820-4 | Comic understatement | 1:17 | 66 |
 | 820-5 | Banter and teasing | 1:33 | 78 |
 | 820-6 | Self-deprecating | 1:35 | 90 |
-| 820-7 | Absurd image or comparison | 1:44 | 34 |
+| 820-7 | Absurd image or comparison | 1:44 | 35 |
 | 820-8 | Pop-culture jokes | 1:48 | 80 |
-| 820-9 | Wordplay and puns | 1:48 | 22 |
-| 820-10 | Awkwardness | 1:51 | 26 |
-| 820-11 | Physical comedy | 1:56 | 25 |
-| 820-12 | Deadpan and dry wit | 1:57 | 150 |
+| 820-9 | Wordplay and puns | 1:48 | 23 |
+| 820-10 | Awkwardness | 1:51 | 27 |
+| 820-11 | Physical comedy | 1:56 | 26 |
+| 820-12 | Deadpan and dry wit | 1:57 | 151 |
 | 820-13 | Exaggeration | 2:92 | 7 |
 | 820-14 | Gallows humor | 3:23 | 73 |
 | 820-15 | Sarcasm | 3:30 | 66 |
@@ -1290,27 +1301,29 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 ## 830 Craft: literary devices
 
+**These totals are one reader's picks, not exact counts.** Which lines are a device is a judgment, and a second careful reader picks many different ones. Every row listed is a real quote on a real line; the list is not every one there is.
+
 | Code | Name | First | 110 Named | 650 Occurs |
 |---|---|---|---|---|
 | 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 1:8 |  | 25 |
-| 830-2 | Repetition, refrain and parallel structure | 1:9 |  | 419 |
-| 830-3 | Irony (words or situation) | 1:10 |  | 405 |
-| 830-4 | Simile | 1:13 |  | 255 |
-| 830-5 | Metaphor | 1:14 |  | 428 |
-| 830-6 | Hyperbole | 1:16 |  | 31 |
-| 830-7 | Personification | 1:16 |  | 322 |
-| 830-8 | Sound words | 1:18 |  | 10 |
-| 830-9 | Direct thought | 1:35 |  | 18 |
-| 830-10 | Contrast (not this, that) | 1:35 |  | 37 |
-| 830-11 | Callback to an earlier page | 1:36 |  | 112 |
-| 830-12 | Dramatic irony (the reader knows more than a character) | 1:43 |  | 118 |
-| 830-13 | Rhetorical question | 1:59 |  | 23 |
-| 830-14 | Foreshadowing | 1:75 |  | 208 |
-| 830-15 | Story within the story | 2:11 |  | 6 |
-| 830-16 | Cliffhanger or closing hook | 2:97 |  | 47 |
-| 830-17 | Understatement | 4:11 |  | 25 |
-| 830-18 | Flashback or playback | 4:48 |  | 18 |
-| 830-19 | Paradox | 5:36 |  | 42 |
+| 830-2 | Repetition, refrain and parallel structure | 1:9 |  | 425 |
+| 830-3 | Rhetorical question | 1:9 |  | 24 |
+| 830-4 | Irony (words or situation) | 1:10 |  | 407 |
+| 830-5 | Simile | 1:13 |  | 256 |
+| 830-6 | Metaphor | 1:14 |  | 439 |
+| 830-7 | Hyperbole | 1:16 |  | 31 |
+| 830-8 | Personification | 1:16 |  | 328 |
+| 830-9 | Sound words | 1:18 |  | 10 |
+| 830-10 | Direct thought | 1:35 |  | 18 |
+| 830-11 | Contrast (not this, that) | 1:35 |  | 40 |
+| 830-12 | Paradox | 1:35 |  | 44 |
+| 830-13 | Callback to an earlier page | 1:36 |  | 116 |
+| 830-14 | Dramatic irony (the reader knows more than a character) | 1:43 |  | 118 |
+| 830-15 | Foreshadowing | 1:46 |  | 209 |
+| 830-16 | Understatement | 1:57 |  | 29 |
+| 830-17 | Story within the story | 2:11 |  | 6 |
+| 830-18 | Cliffhanger or closing hook | 2:97 |  | 47 |
+| 830-19 | Flashback or playback | 4:48 |  | 18 |
 | 830-20 | Symbol | 7:28 |  | 34 |
 | 830-21 | Recurring number: forty-seven | 13:105 | 19 |  |
 
@@ -1320,7 +1333,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 |---|---|---|---|---|---|
 | 840-1 | All point-of-view stretches | 1:5 | 99 |  |  |
 | 840-2 | Narrator outside any one person, or moving between people | 1:5 |  | 22 |  |
-| 840-3 | The narration, as a joke teller | 1:9 |  |  | 380 |
+| 840-3 | The narration, as a joke teller | 1:9 |  |  | 388 |
 | 840-4 | First-person telling | 4:48 | 1 |  |  |
 
 ## 850 Craft: action scenes
@@ -1391,7 +1404,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 
 | Code | Name | First | 700 Time |
 |---|---|---|---|
-| 910-1 | The story clock | 1:5 | 454 |
+| 910-1 | The story clock | 1:5 | 484 |
 
 ## Checked for and not in Book 1
 

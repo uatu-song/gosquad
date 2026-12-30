@@ -150,3 +150,10 @@
 141 academy use the room
 69 timepower use
 71 kainsize use
+9 kainsize use
+95 kainsize use
+105 kainsize use
+109 kainsize use
+115 kainsize use
+5 heartbond use
+7 tankuniforms use

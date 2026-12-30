@@ -932,3 +932,12 @@ ruthlifted|610|Ruth's lift off the gravel (nothing on the page explains it)||
 transcend|610|Ahdia outside her body, in the hallway of doors||
 girlfile|330|Kain's file on Ahdia||
 antiques|320|The antiques and artifacts the Bacchus parents collect||
+heartbond|610|The Heart's power: bonding with a body and remaking it||
+heartdraw|610|The Heart's light leaving people and going back into Kain||
+heartnear|610|The Heart's effect on time and things near it||
+phoneclips|250|Phone footage and posts about the Go Squad||
+aircon1|360|The industrial air conditioner on Firas's route||
+scaffold0|360|The scaffolding on Firas's route||
+lumber1|360|The stack of lumber on Firas's route||
+violetpen|230|The violet surgical marking pen||
+tankuniforms|340|The enhanced officers' torn uniforms||

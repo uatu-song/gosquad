@@ -5,7 +5,7 @@ Places: city and public. Named code in the ledgers: LOC-DOCKS.
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 23 |
-| 610 Used | 18 |
+| 610 Used | 19 |
 
 ## 110 Named
 
@@ -32,4 +32,5 @@ Places: city and public. Named code in the ledgers: LOC-DOCKS.
 | 410-16.1.19.610.015 | 19:5 |  |  |
 | 410-16.1.19.610.016 | 19:17 |  |  |
 | 410-16.1.19.610.017 | 19:21 | the dock edge |  |
-| 410-16.1.19.610.018 | 19:113 |  |  |
+| 410-16.1.19.610.018 | 19:95 |  |  |
+| 410-16.1.19.610.019 | 19:113 |  |  |

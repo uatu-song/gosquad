@@ -4,7 +4,7 @@ Craft: humor.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 150 |
+| 650 Occurs | 151 |
 
 ## 650 Occurs
 
@@ -151,12 +151,13 @@ Craft: humor.
 | 820-12.1.26.650.139 | 26:107 | had . . . enough? | Ahdia Bacchus |
 | 820-12.1.26.650.140 | 26:143 | more polite company | Ahdia Bacchus |
 | 820-12.1.27.650.141 | 27:21 | faintly sentimental | The narration, as a joke teller |
-| 820-12.1.28.650.142 | 28:85 | he had been dry then | The narration, as a joke teller |
-| 820-12.1.28.650.143 | 28:107 | more important than careers | Colonel Bentley Mack |
-| 820-12.1.30.650.144 | 30:29 | written it up as a result | The narration, as a joke teller |
-| 820-12.1.30.650.145 | 30:33 | still not going to mention it | The narration, as a joke teller |
-| 820-12.1.30.650.146 | 30:61 | shouldn’t give you ideas | Ahdia Bacchus |
-| 820-12.1.30.650.147 | 30:117 | the one she used on cashiers | The narration, as a joke teller |
-| 820-12.1.30.650.148 | 30:205 | It’s why I asked | Director Harriet Bourn |
-| 820-12.1.30.650.149 | 30:375 | which was insured | The narration, as a joke teller |
-| 820-12.1.30.650.150 | 30:385 | It came in over. Worth it | The narration, as a joke teller |
+| 820-12.1.27.650.142 | 27:49 | courtesy is the cheapest instrument | The narration, as a joke teller |
+| 820-12.1.28.650.143 | 28:85 | he had been dry then | The narration, as a joke teller |
+| 820-12.1.28.650.144 | 28:107 | more important than careers | Colonel Bentley Mack |
+| 820-12.1.30.650.145 | 30:29 | written it up as a result | The narration, as a joke teller |
+| 820-12.1.30.650.146 | 30:33 | still not going to mention it | The narration, as a joke teller |
+| 820-12.1.30.650.147 | 30:61 | shouldn’t give you ideas | Ahdia Bacchus |
+| 820-12.1.30.650.148 | 30:117 | the one she used on cashiers | The narration, as a joke teller |
+| 820-12.1.30.650.149 | 30:205 | It’s why I asked | Director Harriet Bourn |
+| 820-12.1.30.650.150 | 30:375 | which was insured | The narration, as a joke teller |
+| 820-12.1.30.650.151 | 30:385 | It came in over. Worth it | The narration, as a joke teller |

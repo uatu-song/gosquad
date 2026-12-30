@@ -240,3 +240,8 @@
 295 squadpowers use
 301 squadpowers use
 165 tankstrength use planned
+229 heartbond use
+195 heartnear use
+199 heartnear use
+27 clock when first look since the chief came in
+213 clock when in how long

@@ -5,7 +5,7 @@ Themes. Named code in the ledgers: THM-WORTHY-VS-USEFUL.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 4 |
-| 800 Theme | 66 |
+| 800 Theme | 68 |
 
 ## 610 Used
 
@@ -46,43 +46,45 @@ Themes. Named code in the ledgers: THM-WORTHY-VS-USEFUL.
 | 810-11.1.19.800.024 | 19:85 | "might as well be useful" | Ahdia Bacchus |
 | 810-11.1.19.800.025 | 19:101 |  | Ahdia Bacchus |
 | 810-11.1.19.800.026 | 19:103 | "The 'asset' is a person" | Ruth Carter |
-| 810-11.1.19.800.027 | 19:183 | "You knew I'd be useful." | Ruth Carter |
-| 810-11.1.19.800.028 | 19:185 |  | Ruth Carter |
-| 810-11.1.20.800.029 | 20:71 | "You knew I'd be useful." | Ruth Carter |
-| 810-11.1.20.800.030 | 20:73 | "We knew you were brilliant." | Dr. Ryu Matsuda, Ruth Carter |
-| 810-11.1.20.800.031 | 20:119 |  | Ruth Carter |
-| 810-11.1.20.800.032 | 20:205 |  | Ahdia Bacchus |
-| 810-11.1.20.800.033 | 20:209 | "That's all I needed to do." | Ahdia Bacchus |
-| 810-11.1.20.800.034 | 20:215 | "useful instead of worthy" | Ruth Carter |
-| 810-11.1.20.800.035 | 20:217 | "It's the same thing." | Ahdia Bacchus |
-| 810-11.1.20.800.036 | 20:219 | "It's not." | Ruth Carter |
-| 810-11.1.20.800.037 | 20:223 | "If I'm not useful, what am I?" | Ahdia Bacchus |
-| 810-11.1.20.800.038 | 20:227 |  | Ahdia Bacchus |
-| 810-11.1.20.800.039 | 20:231 | "Nothing." | Ahdia Bacchus |
-| 810-11.1.20.800.040 | 20:233 |  | Ruth Carter |
-| 810-11.1.20.800.041 | 20:237 | "You're a person too." | Ruth Carter |
-| 810-11.1.20.800.042 | 20:239 | "a tool that wears skin" | Ahdia Bacchus |
-| 810-11.1.20.800.043 | 20:243 | used to think it too | Ruth Carter |
-| 810-11.1.20.800.044 | 20:247 | "That's not nothing. That's everything." | Ruth Carter |
-| 810-11.1.20.800.045 | 20:265 | "Because you're worth saving." | Ruth Carter |
-| 810-11.1.20.800.046 | 20:269 |  | Ahdia Bacchus |
-| 810-11.1.20.800.047 | 20:271 |  | Ruth Carter |
-| 810-11.1.21.800.048 | 21:9 | "maybe never had them" | Tess Whitford |
-| 810-11.1.21.800.049 | 21:17 |  | Tess Whitford |
-| 810-11.1.21.800.050 | 21:73 |  | Leah Turner |
-| 810-11.1.23.800.051 | 23:25 | thought it was worth her life | Ahdia Bacchus |
-| 810-11.1.25.800.052 | 25:65 |  | Ahdia Bacchus |
-| 810-11.1.25.800.053 | 25:69 | "Like I didn't deserve it." | Ahdia Bacchus |
-| 810-11.1.26.800.054 | 26:39 | "I'm really, really not." | Ahdia Bacchus |
-| 810-11.1.26.800.055 | 26:41 | the truest thing in weeks | Ahdia Bacchus |
-| 810-11.1.26.800.056 | 26:141 | he confirmed the case against herself | Ahdia Bacchus |
-| 810-11.1.26.800.057 | 26:159 | the only thing he owned anyone took seriously | Firas Bacchus |
-| 810-11.1.29.800.058 | 29:149 |  | Ahdia Bacchus |
-| 810-11.1.29.800.059 | 29:163 |  | Ahdia Bacchus |
-| 810-11.1.29.800.060 | 29:193 |  | Ahdia Bacchus |
-| 810-11.1.30.800.061 | 30:93 | values her regardless | Director Harriet Bourn, Ahdia Bacchus |
-| 810-11.1.30.800.062 | 30:107 | shelved with assets that stopped producing | Ahdia Bacchus |
-| 810-11.1.30.800.063 | 30:281 |  | Ahdia Bacchus |
-| 810-11.1.30.800.064 | 30:293 | wanted to prove she wasn't a screwup | Ahdia Bacchus |
-| 810-11.1.30.800.065 | 30:401 | a copy kept for its use |  |
-| 810-11.1.30.800.066 | 30:409 | a copy kept for its use |  |
+| 810-11.1.19.800.027 | 19:155 |  | Ahdia Bacchus |
+| 810-11.1.19.800.028 | 19:165 |  | CADENS |
+| 810-11.1.19.800.029 | 19:183 | "You knew I'd be useful." | Ruth Carter |
+| 810-11.1.19.800.030 | 19:185 |  | Ruth Carter |
+| 810-11.1.20.800.031 | 20:71 | "You knew I'd be useful." | Ruth Carter |
+| 810-11.1.20.800.032 | 20:73 | "We knew you were brilliant." | Dr. Ryu Matsuda, Ruth Carter |
+| 810-11.1.20.800.033 | 20:119 |  | Ruth Carter |
+| 810-11.1.20.800.034 | 20:205 |  | Ahdia Bacchus |
+| 810-11.1.20.800.035 | 20:209 | "That's all I needed to do." | Ahdia Bacchus |
+| 810-11.1.20.800.036 | 20:215 | "useful instead of worthy" | Ruth Carter |
+| 810-11.1.20.800.037 | 20:217 | "It's the same thing." | Ahdia Bacchus |
+| 810-11.1.20.800.038 | 20:219 | "It's not." | Ruth Carter |
+| 810-11.1.20.800.039 | 20:223 | "If I'm not useful, what am I?" | Ahdia Bacchus |
+| 810-11.1.20.800.040 | 20:227 |  | Ahdia Bacchus |
+| 810-11.1.20.800.041 | 20:231 | "Nothing." | Ahdia Bacchus |
+| 810-11.1.20.800.042 | 20:233 |  | Ruth Carter |
+| 810-11.1.20.800.043 | 20:237 | "You're a person too." | Ruth Carter |
+| 810-11.1.20.800.044 | 20:239 | "a tool that wears skin" | Ahdia Bacchus |
+| 810-11.1.20.800.045 | 20:243 | used to think it too | Ruth Carter |
+| 810-11.1.20.800.046 | 20:247 | "That's not nothing. That's everything." | Ruth Carter |
+| 810-11.1.20.800.047 | 20:265 | "Because you're worth saving." | Ruth Carter |
+| 810-11.1.20.800.048 | 20:269 |  | Ahdia Bacchus |
+| 810-11.1.20.800.049 | 20:271 |  | Ruth Carter |
+| 810-11.1.21.800.050 | 21:9 | "maybe never had them" | Tess Whitford |
+| 810-11.1.21.800.051 | 21:17 |  | Tess Whitford |
+| 810-11.1.21.800.052 | 21:73 |  | Leah Turner |
+| 810-11.1.23.800.053 | 23:25 | thought it was worth her life | Ahdia Bacchus |
+| 810-11.1.25.800.054 | 25:65 |  | Ahdia Bacchus |
+| 810-11.1.25.800.055 | 25:69 | "Like I didn't deserve it." | Ahdia Bacchus |
+| 810-11.1.26.800.056 | 26:39 | "I'm really, really not." | Ahdia Bacchus |
+| 810-11.1.26.800.057 | 26:41 | the truest thing in weeks | Ahdia Bacchus |
+| 810-11.1.26.800.058 | 26:141 | he confirmed the case against herself | Ahdia Bacchus |
+| 810-11.1.26.800.059 | 26:159 | the only thing he owned anyone took seriously | Firas Bacchus |
+| 810-11.1.29.800.060 | 29:149 |  | Ahdia Bacchus |
+| 810-11.1.29.800.061 | 29:163 |  | Ahdia Bacchus |
+| 810-11.1.29.800.062 | 29:193 |  | Ahdia Bacchus |
+| 810-11.1.30.800.063 | 30:93 | values her regardless | Director Harriet Bourn, Ahdia Bacchus |
+| 810-11.1.30.800.064 | 30:107 | shelved with assets that stopped producing | Ahdia Bacchus |
+| 810-11.1.30.800.065 | 30:281 |  | Ahdia Bacchus |
+| 810-11.1.30.800.066 | 30:293 | wanted to prove she wasn't a screwup | Ahdia Bacchus |
+| 810-11.1.30.800.067 | 30:401 | a copy kept for its use |  |
+| 810-11.1.30.800.068 | 30:409 | a copy kept for its use |  |

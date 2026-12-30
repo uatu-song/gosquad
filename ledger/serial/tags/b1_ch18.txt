@@ -139,3 +139,5 @@ say 65 trapvoice
 65 district7 use
 57 district7 use
 81 squadpowers use
+151 tankstrength use
+157 tankstrength use

@@ -131,3 +131,5 @@ not 43 armrests
 59 academy use the room
 161 squadpowers use
 141 squadpowers use
+101 clock when how much time she has
+127 clock when half a beat early

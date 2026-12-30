@@ -4,7 +4,7 @@ Craft: humor.
 
 | Concept | Book 1 count |
 |---|---|
-| 650 Occurs | 22 |
+| 650 Occurs | 23 |
 
 ## 650 Occurs
 
@@ -12,23 +12,24 @@ Craft: humor.
 |---|---|---|---|
 | 820-9.1.01.650.001 | 1:48 | This ain’t Burger King | Firas Bacchus |
 | 820-9.1.01.650.002 | 1:63 | Justice has been meted | Firas Bacchus |
-| 820-9.1.01.650.003 | 1:66 | You mean ‘met’ | Ruth Carter |
-| 820-9.1.01.650.004 | 1:67 | No, ‘meted.’ Look it up | Firas Bacchus |
-| 820-9.1.02.650.005 | 2:13 | must have Maghrebi, too | Faraz Bacchus |
-| 820-9.1.02.650.006 | 2:71 | Not in this timeline | Naima Bacchus |
-| 820-9.1.02.650.007 | 2:79 | trapped in one event horizon | Faraz Bacchus |
-| 820-9.1.03.650.008 | 3:9 | no pun intended | The narration, as a joke teller |
-| 820-9.1.03.650.009 | 3:20 | disappeared along with her drink | The narration, as a joke teller |
-| 820-9.1.06.650.010 | 6:21 | Knowing how didn’t make it easier | The narration, as a joke teller |
-| 820-9.1.07.650.011 | 7:11 | Wiseguy & Sonoma | Ahdia Bacchus |
-| 820-9.1.07.650.012 | 7:13 | Amazon Prime Suspect | Ahdia Bacchus |
-| 820-9.1.07.650.013 | 7:15 | Blood, Bath, and Beyond | Ahdia Bacchus |
-| 820-9.1.07.650.014 | 7:17 | Sur la Tombstone | Ahdia Bacchus |
-| 820-9.1.07.650.015 | 7:19 | Crate and Shallow Burial | Ahdia Bacchus |
-| 820-9.1.07.650.016 | 7:21 | Target | Ahdia Bacchus |
-| 820-9.1.15.650.017 | 15:199 | I contain multitudes | Ahdia Bacchus |
-| 820-9.1.15.650.018 | 15:315 | Freeze Frame | Dr. Ryu Matsuda |
-| 820-9.1.21.650.019 | 21:65 | hot bait | Tess Whitford |
-| 820-9.1.21.650.020 | 21:99 | You’re being weaponized | Firas Bacchus |
-| 820-9.1.25.650.021 | 25:77 | well . . . super | Ahdia Bacchus |
-| 820-9.1.26.650.022 | 26:19 | hospital chic | Ahdia Bacchus |
+| 820-9.1.01.650.003 | 1:65 | Meted | Firas Bacchus |
+| 820-9.1.01.650.004 | 1:66 | You mean ‘met’ | Ruth Carter |
+| 820-9.1.01.650.005 | 1:67 | No, ‘meted.’ Look it up | Firas Bacchus |
+| 820-9.1.02.650.006 | 2:13 | must have Maghrebi, too | Faraz Bacchus |
+| 820-9.1.02.650.007 | 2:71 | Not in this timeline | Naima Bacchus |
+| 820-9.1.02.650.008 | 2:79 | trapped in one event horizon | Faraz Bacchus |
+| 820-9.1.03.650.009 | 3:9 | no pun intended | The narration, as a joke teller |
+| 820-9.1.03.650.010 | 3:20 | disappeared along with her drink | The narration, as a joke teller |
+| 820-9.1.06.650.011 | 6:21 | Knowing how didn’t make it easier | The narration, as a joke teller |
+| 820-9.1.07.650.012 | 7:11 | Wiseguy & Sonoma | Ahdia Bacchus |
+| 820-9.1.07.650.013 | 7:13 | Amazon Prime Suspect | Ahdia Bacchus |
+| 820-9.1.07.650.014 | 7:15 | Blood, Bath, and Beyond | Ahdia Bacchus |
+| 820-9.1.07.650.015 | 7:17 | Sur la Tombstone | Ahdia Bacchus |
+| 820-9.1.07.650.016 | 7:19 | Crate and Shallow Burial | Ahdia Bacchus |
+| 820-9.1.07.650.017 | 7:21 | Target | Ahdia Bacchus |
+| 820-9.1.15.650.018 | 15:199 | I contain multitudes | Ahdia Bacchus |
+| 820-9.1.15.650.019 | 15:315 | Freeze Frame | Dr. Ryu Matsuda |
+| 820-9.1.21.650.020 | 21:65 | hot bait | Tess Whitford |
+| 820-9.1.21.650.021 | 21:99 | You’re being weaponized | Firas Bacchus |
+| 820-9.1.25.650.022 | 25:77 | well . . . super | Ahdia Bacchus |
+| 820-9.1.26.650.023 | 26:19 | hospital chic | Ahdia Bacchus |

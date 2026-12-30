@@ -5,7 +5,7 @@ Themes. Named code in the ledgers: THM-IMPUNITY-OF-THE-POWERFUL.
 | Concept | Book 1 count |
 |---|---|
 | 610 Used | 1 |
-| 800 Theme | 20 |
+| 800 Theme | 21 |
 
 ## 610 Used
 
@@ -31,9 +31,10 @@ Themes. Named code in the ledgers: THM-IMPUNITY-OF-THE-POWERFUL.
 | 810-13.1.17.800.012 | 17:283 | the cost carried by others | Harding Kain |
 | 810-13.1.21.800.013 | 21:267 |  | Leah Turner |
 | 810-13.1.21.800.014 | 21:271 |  | Chief John Whitford |
-| 810-13.1.27.800.015 | 27:45 |  | Harding Kain |
-| 810-13.1.30.800.016 | 30:159 | rebuilding, campaign rolling | Harding Kain |
-| 810-13.1.30.800.017 | 30:163 | "His hands will be clean." | Harding Kain |
-| 810-13.1.30.800.018 | 30:253 | lawyers and a story | Harding Kain |
-| 810-13.1.30.800.019 | 30:255 | "We can't touch him." | Harding Kain |
-| 810-13.1.30.800.020 | 30:269 | walks free | Harding Kain |
+| 810-13.1.27.800.015 | 27:29 |  | Harding Kain |
+| 810-13.1.27.800.016 | 27:45 |  | Harding Kain |
+| 810-13.1.30.800.017 | 30:159 | rebuilding, campaign rolling | Harding Kain |
+| 810-13.1.30.800.018 | 30:163 | "His hands will be clean." | Harding Kain |
+| 810-13.1.30.800.019 | 30:253 | lawyers and a story | Harding Kain |
+| 810-13.1.30.800.020 | 30:255 | "We can't touch him." | Harding Kain |
+| 810-13.1.30.800.021 | 30:269 | walks free | Harding Kain |

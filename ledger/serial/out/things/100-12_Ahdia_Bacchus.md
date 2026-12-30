@@ -22,7 +22,7 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 620 Knows | 54 |
 | 630 Setup | 16 |
 | 640 Payoff | 1 |
-| 800 Theme | 163 |
+| 800 Theme | 165 |
 | 850 Holds point of view | 28 |
 | 860 Makes a joke | 109 |
 
@@ -1791,67 +1791,69 @@ People, one number each, named or not (thugs, bystanders, voices). Named code in
 | 100-12.1.19.800.100 | 19:77 | "Worth it." | Worthy vs useful |
 | 100-12.1.19.800.101 | 19:85 | "might as well be useful" | Worthy vs useful |
 | 100-12.1.19.800.102 | 19:101 |  | Worthy vs useful |
-| 100-12.1.19.800.103 | 19:157 | burning out for people who don't know | You don't have to fix things for others |
-| 100-12.1.19.800.104 | 19:161 |  | Surveillance and being watched |
-| 100-12.1.20.800.105 | 20:65 |  | Surveillance and being watched |
-| 100-12.1.20.800.106 | 20:161 | can't step back | You don't have to fix things for others, Power and what it costs the body |
-| 100-12.1.20.800.107 | 20:205 |  | Worthy vs useful |
-| 100-12.1.20.800.108 | 20:209 | "That's all I needed to do." | Worthy vs useful |
-| 100-12.1.20.800.109 | 20:215 | can't stand watching people get hurt | You don't have to fix things for others |
-| 100-12.1.20.800.110 | 20:217 | "It's the same thing." | Worthy vs useful |
-| 100-12.1.20.800.111 | 20:223 | "If I'm not useful, what am I?" | Worthy vs useful |
-| 100-12.1.20.800.112 | 20:227 | hides from being a person | Avoidance vs action, Worthy vs useful |
-| 100-12.1.20.800.113 | 20:231 | "Nothing." | Worthy vs useful |
-| 100-12.1.20.800.114 | 20:235 | they don't know it's her; "Fixing everything" | Secrets and their cost, You don't have to fix things for others |
-| 100-12.1.20.800.115 | 20:239 | "a tool that wears skin" | Worthy vs useful |
-| 100-12.1.20.800.116 | 20:249 | looks at the vial instead | Avoidance vs action |
-| 100-12.1.20.800.117 | 20:269 |  | Worthy vs useful |
-| 100-12.1.20.800.118 | 20:293 | "Don't tell him" | Secrets and their cost |
-| 100-12.1.23.800.119 | 23:25 | thought it was worth her life | Power and what it costs the body, Worthy vs useful |
-| 100-12.1.23.800.120 | 23:117 |  | Power and what it costs the body |
-| 100-12.1.23.800.121 | 23:165 | already asking to deploy | You don't have to fix things for others |
-| 100-12.1.23.800.122 | 23:169 |  | Power and what it costs the body |
-| 100-12.1.24.800.123 | 24:13 |  | Avoidance vs action |
-| 100-12.1.24.800.124 | 24:15 | moments that never stopped waiting | Avoidance vs action |
-| 100-12.1.24.800.125 | 24:19 |  | Grief and how to carry it |
-| 100-12.1.24.800.126 | 24:31 | everything she had avoided | Avoidance vs action |
-| 100-12.1.24.800.127 | 24:87 |  | You don't have to fix things for others |
-| 100-12.1.24.800.128 | 24:141 |  | Secrets and their cost |
-| 100-12.1.24.800.129 | 24:151 | hides the cost | Secrets and their cost |
-| 100-12.1.24.800.130 | 24:171 | pays standing | Power and what it costs the body |
-| 100-12.1.25.800.131 | 25:57 | table it | Avoidance vs action |
-| 100-12.1.25.800.132 | 25:65 | "I asked her not to."; "actual heroes" | Secrets and their cost, Worthy vs useful, Ordinary people choosing to act |
-| 100-12.1.25.800.133 | 25:69 | "Like I didn't deserve it." | Worthy vs useful, Secrets and their cost |
-| 100-12.1.25.800.134 | 25:73 | "guts and gear and giving a damn" | Ordinary people choosing to act |
-| 100-12.1.25.800.135 | 25:77 |  | Ordinary people choosing to act |
-| 100-12.1.26.800.136 | 26:3 | she does the voiceover from beside herself | Avoidance vs action |
-| 100-12.1.26.800.137 | 26:39 | "I'm really, really not." | Worthy vs useful |
-| 100-12.1.26.800.138 | 26:41 | the truest thing in weeks | Worthy vs useful |
-| 100-12.1.26.800.139 | 26:69 | doesn't look at her hand | Secrets and their cost |
-| 100-12.1.26.800.140 | 26:125 | the voiceover cuts out | Avoidance vs action |
-| 100-12.1.26.800.141 | 26:141 | he confirmed the case against herself | Worthy vs useful |
-| 100-12.1.27.800.142 | 27:9 | paying openly | Power and what it costs the body |
-| 100-12.1.27.800.143 | 27:55 |  | Power and what it costs the body |
-| 100-12.1.28.800.144 | 28:33 | lies that she can run | Secrets and their cost |
-| 100-12.1.29.800.145 | 29:67 |  | Both/and |
-| 100-12.1.29.800.146 | 29:69 |  | Power and what it costs the body |
-| 100-12.1.29.800.147 | 29:75 | refuses it | Avoidance vs action |
-| 100-12.1.29.800.148 | 29:103 |  | Secrets and their cost |
-| 100-12.1.29.800.149 | 29:119 |  | What if, Avoidance vs action |
-| 100-12.1.29.800.150 | 29:149 |  | Worthy vs useful |
-| 100-12.1.29.800.151 | 29:163 |  | Worthy vs useful |
-| 100-12.1.29.800.152 | 29:193 |  | Worthy vs useful |
-| 100-12.1.29.800.153 | 29:195 |  | Grief and how to carry it |
-| 100-12.1.30.800.154 | 30:83 | "Don't analyze that." | Grief and how to carry it |
-| 100-12.1.30.800.155 | 30:93 |  | Worthy vs useful |
-| 100-12.1.30.800.156 | 30:99 |  | Avoidance vs action |
-| 100-12.1.30.800.157 | 30:103 |  | Surveillance and being watched |
-| 100-12.1.30.800.158 | 30:107 | shelved with assets that stopped producing | Worthy vs useful |
-| 100-12.1.30.800.159 | 30:115 |  | Secrets and their cost |
-| 100-12.1.30.800.160 | 30:217 | "She lied to us." | Secrets and their cost |
-| 100-12.1.30.800.161 | 30:281 |  | Worthy vs useful |
-| 100-12.1.30.800.162 | 30:293 | got off the couch; wanted to prove she wasn't a screwup | Avoidance vs action, Worthy vs useful, Hope and what sustains it |
-| 100-12.1.30.800.163 | 30:363 |  | Ordinary people choosing to act |
+| 100-12.1.19.800.103 | 19:143 |  | Power and what it costs the body |
+| 100-12.1.19.800.104 | 19:155 |  | Worthy vs useful |
+| 100-12.1.19.800.105 | 19:157 | burning out for people who don't know | You don't have to fix things for others |
+| 100-12.1.19.800.106 | 19:161 |  | Surveillance and being watched |
+| 100-12.1.20.800.107 | 20:65 |  | Surveillance and being watched |
+| 100-12.1.20.800.108 | 20:161 | can't step back | You don't have to fix things for others, Power and what it costs the body |
+| 100-12.1.20.800.109 | 20:205 |  | Worthy vs useful |
+| 100-12.1.20.800.110 | 20:209 | "That's all I needed to do." | Worthy vs useful |
+| 100-12.1.20.800.111 | 20:215 | can't stand watching people get hurt | You don't have to fix things for others |
+| 100-12.1.20.800.112 | 20:217 | "It's the same thing." | Worthy vs useful |
+| 100-12.1.20.800.113 | 20:223 | "If I'm not useful, what am I?" | Worthy vs useful |
+| 100-12.1.20.800.114 | 20:227 | hides from being a person | Avoidance vs action, Worthy vs useful |
+| 100-12.1.20.800.115 | 20:231 | "Nothing." | Worthy vs useful |
+| 100-12.1.20.800.116 | 20:235 | they don't know it's her; "Fixing everything" | Secrets and their cost, You don't have to fix things for others |
+| 100-12.1.20.800.117 | 20:239 | "a tool that wears skin" | Worthy vs useful |
+| 100-12.1.20.800.118 | 20:249 | looks at the vial instead | Avoidance vs action |
+| 100-12.1.20.800.119 | 20:269 |  | Worthy vs useful |
+| 100-12.1.20.800.120 | 20:293 | "Don't tell him" | Secrets and their cost |
+| 100-12.1.23.800.121 | 23:25 | thought it was worth her life | Power and what it costs the body, Worthy vs useful |
+| 100-12.1.23.800.122 | 23:117 |  | Power and what it costs the body |
+| 100-12.1.23.800.123 | 23:165 | already asking to deploy | You don't have to fix things for others |
+| 100-12.1.23.800.124 | 23:169 |  | Power and what it costs the body |
+| 100-12.1.24.800.125 | 24:13 |  | Avoidance vs action |
+| 100-12.1.24.800.126 | 24:15 | moments that never stopped waiting | Avoidance vs action |
+| 100-12.1.24.800.127 | 24:19 |  | Grief and how to carry it |
+| 100-12.1.24.800.128 | 24:31 | everything she had avoided | Avoidance vs action |
+| 100-12.1.24.800.129 | 24:87 |  | You don't have to fix things for others |
+| 100-12.1.24.800.130 | 24:141 |  | Secrets and their cost |
+| 100-12.1.24.800.131 | 24:151 | hides the cost | Secrets and their cost |
+| 100-12.1.24.800.132 | 24:171 | pays standing | Power and what it costs the body |
+| 100-12.1.25.800.133 | 25:57 | table it | Avoidance vs action |
+| 100-12.1.25.800.134 | 25:65 | "I asked her not to."; "actual heroes" | Secrets and their cost, Worthy vs useful, Ordinary people choosing to act |
+| 100-12.1.25.800.135 | 25:69 | "Like I didn't deserve it." | Worthy vs useful, Secrets and their cost |
+| 100-12.1.25.800.136 | 25:73 | "guts and gear and giving a damn" | Ordinary people choosing to act |
+| 100-12.1.25.800.137 | 25:77 |  | Ordinary people choosing to act |
+| 100-12.1.26.800.138 | 26:3 | she does the voiceover from beside herself | Avoidance vs action |
+| 100-12.1.26.800.139 | 26:39 | "I'm really, really not." | Worthy vs useful |
+| 100-12.1.26.800.140 | 26:41 | the truest thing in weeks | Worthy vs useful |
+| 100-12.1.26.800.141 | 26:69 | doesn't look at her hand | Secrets and their cost |
+| 100-12.1.26.800.142 | 26:125 | the voiceover cuts out | Avoidance vs action |
+| 100-12.1.26.800.143 | 26:141 | he confirmed the case against herself | Worthy vs useful |
+| 100-12.1.27.800.144 | 27:9 | paying openly | Power and what it costs the body |
+| 100-12.1.27.800.145 | 27:55 |  | Power and what it costs the body |
+| 100-12.1.28.800.146 | 28:33 | lies that she can run | Secrets and their cost |
+| 100-12.1.29.800.147 | 29:67 |  | Both/and |
+| 100-12.1.29.800.148 | 29:69 |  | Power and what it costs the body |
+| 100-12.1.29.800.149 | 29:75 | refuses it | Avoidance vs action |
+| 100-12.1.29.800.150 | 29:103 |  | Secrets and their cost |
+| 100-12.1.29.800.151 | 29:119 |  | What if, Avoidance vs action |
+| 100-12.1.29.800.152 | 29:149 |  | Worthy vs useful |
+| 100-12.1.29.800.153 | 29:163 |  | Worthy vs useful |
+| 100-12.1.29.800.154 | 29:193 |  | Worthy vs useful |
+| 100-12.1.29.800.155 | 29:195 |  | Grief and how to carry it |
+| 100-12.1.30.800.156 | 30:83 | "Don't analyze that." | Grief and how to carry it |
+| 100-12.1.30.800.157 | 30:93 |  | Worthy vs useful |
+| 100-12.1.30.800.158 | 30:99 |  | Avoidance vs action |
+| 100-12.1.30.800.159 | 30:103 |  | Surveillance and being watched |
+| 100-12.1.30.800.160 | 30:107 | shelved with assets that stopped producing | Worthy vs useful |
+| 100-12.1.30.800.161 | 30:115 |  | Secrets and their cost |
+| 100-12.1.30.800.162 | 30:217 | "She lied to us." | Secrets and their cost |
+| 100-12.1.30.800.163 | 30:281 |  | Worthy vs useful |
+| 100-12.1.30.800.164 | 30:293 | got off the couch; wanted to prove she wasn't a screwup | Avoidance vs action, Worthy vs useful, Hope and what sustains it |
+| 100-12.1.30.800.165 | 30:363 |  | Ordinary people choosing to act |
 
 ## 850 Holds point of view
 

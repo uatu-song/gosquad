@@ -10,6 +10,7 @@ People, one number each, named or not (thugs, bystanders, voices).
 | 500 Relationship | 1 |
 | 600 Acts | 3 |
 | 850 Holds point of view | 1 |
+| 860 Makes a joke | 1 |
 
 ## 100 On the page
 
@@ -56,3 +57,9 @@ People, one number each, named or not (thugs, bystanders, voices).
 | Code | Line | What | With |
 |---|---|---|---|
 | 100-5.1.01.850.001 | 1:56 | lines 56 to 57 |  |
+
+## 860 Makes a joke
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 100-5.1.01.860.001 | 1:55 | Uh . . . okay? | Awkwardness |

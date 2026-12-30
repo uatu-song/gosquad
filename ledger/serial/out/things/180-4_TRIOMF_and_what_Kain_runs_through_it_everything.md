@@ -5,7 +5,7 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | Concept | Book 1 count |
 |---|---|
 | 110 Named | 5 |
-| 120 In this class | 213 |
+| 120 In this class | 214 |
 
 ## 110 Named
 
@@ -155,76 +155,77 @@ Enemy classes, the police and TRIOMF: everything that belongs to each, counted t
 | 180-4.1.19.120.138 | 19:29 |  | The container yard |
 | 180-4.1.19.120.139 | 19:45 |  | The container yard |
 | 180-4.1.19.120.140 | 19:49 |  | The container yard |
-| 180-4.1.19.120.141 | 19:83 |  | Kain's dockside warehouse |
-| 180-4.1.19.120.142 | 19:111 |  | The container yard |
-| 180-4.1.19.120.143 | 19:113 |  | The container yard |
-| 180-4.1.19.120.144 | 19:161 |  | Kain's dockside warehouse |
-| 180-4.1.20.120.145 | 20:65 |  | Kain's dockside warehouse |
-| 180-4.1.21.120.146 | 21:27 |  | Kain's campaign, Kain's mansion |
-| 180-4.1.21.120.147 | 21:39 |  | Kain's mansion |
-| 180-4.1.21.120.148 | 21:123 |  | Kain's mansion |
-| 180-4.1.21.120.149 | 21:147 |  | Kain's PAC |
-| 180-4.1.21.120.150 | 21:155 |  | Kain's mansion |
-| 180-4.1.21.120.151 | 21:161 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.21.120.152 | 21:163 |  | Kain's mansion |
-| 180-4.1.21.120.153 | 21:165 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.21.120.154 | 21:175 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.21.120.155 | 21:183 |  | Kain's mansion |
-| 180-4.1.21.120.156 | 21:267 |  | TRIOMF, Kain's campaign |
-| 180-4.1.21.120.157 | 21:271 |  | Whitford is on Kain's payroll |
-| 180-4.1.21.120.158 | 21:273 |  | Kain's mansion, Kain's armed guards (tower and mansion) |
-| 180-4.1.21.120.159 | 21:277 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.21.120.160 | 21:287 |  | Kain's mansion, Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.161 | 22:3 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.162 | 22:5 |  | Kain's mansion, Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.163 | 22:17 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.164 | 22:19 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.165 | 22:23 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.166 | 22:25 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.167 | 22:29 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.168 | 22:39 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.169 | 22:41 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.170 | 22:47 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.171 | 22:49 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.172 | 22:53 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.173 | 22:63 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.174 | 22:65 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.175 | 22:73 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.176 | 22:75 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.177 | 22:77 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.178 | 22:81 |  | Kain's mansion |
-| 180-4.1.22.120.179 | 22:93 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.180 | 22:105 |  | Kain's armed guards (tower and mansion) |
-| 180-4.1.22.120.181 | 22:167 |  | Kain's mansion |
-| 180-4.1.22.120.182 | 22:171 |  | Kain's mansion |
-| 180-4.1.22.120.183 | 22:177 |  | Whitford is on Kain's payroll |
-| 180-4.1.23.120.184 | 23:41 |  | Kain's mansion |
-| 180-4.1.23.120.185 | 23:161 |  | Kain's mansion |
-| 180-4.1.24.120.186 | 24:15 |  | Kain's dockside warehouse |
-| 180-4.1.24.120.187 | 24:109 |  | Kain's dockside warehouse |
-| 180-4.1.26.120.188 | 26:23 |  | Kain's dockside warehouse |
-| 180-4.1.29.120.189 | 29:119 |  | Kain's dockside warehouse |
-| 180-4.1.29.120.190 | 29:127 |  | Kain's dockside warehouse |
-| 180-4.1.30.120.191 | 30:151 |  | The proof against the police |
-| 180-4.1.30.120.192 | 30:153 |  | Kain's PAC |
-| 180-4.1.30.120.193 | 30:155 |  | Kain's PAC |
-| 180-4.1.30.120.194 | 30:159 |  | Kain's campaign, Kain's mansion |
-| 180-4.1.30.120.195 | 30:161 |  | Whitford is on Kain's payroll, The proof against the police |
-| 180-4.1.30.120.196 | 30:163 |  | Kain's PAC |
-| 180-4.1.30.120.197 | 30:245 |  | Kain's campaign |
-| 180-4.1.30.120.198 | 30:371 |  | Kain's campaign |
-| 180-4.1.30.120.199 | 30:375 |  | Kain's campaign, Kain's mansion |
-| 180-4.1.30.120.200 | 30:379 |  | Kain's aides, The elevators down to the tank room, Kain's armed guards (tower and mansion) |
-| 180-4.1.30.120.201 | 30:381 |  | The aide who says "Clear" |
-| 180-4.1.30.120.202 | 30:383 |  | The tank room under the building, The elevators down to the tank room |
-| 180-4.1.30.120.203 | 30:385 |  | The tank room under the building |
-| 180-4.1.30.120.204 | 30:387 |  | The tank room under the building, Kain's copies |
-| 180-4.1.30.120.205 | 30:389 |  | Kain's copies |
-| 180-4.1.30.120.206 | 30:395 |  | Kain's copies |
-| 180-4.1.30.120.207 | 30:409 |  | Kain's copies |
-| 180-4.1.30.120.208 | 30:439 |  | The plan to eliminate Ahdia |
-| 180-4.1.30.120.209 | 30:445 |  | The plan to eliminate Ahdia |
-| 180-4.1.30.120.210 | 30:447 |  | The plan to eliminate Ahdia |
-| 180-4.1.30.120.211 | 30:449 |  | Kain's campaign |
-| 180-4.1.30.120.212 | 30:451 |  | The tank room under the building |
-| 180-4.1.30.120.213 | 30:453 |  | The tank room under the building, Kain's copies |
+| 180-4.1.19.120.141 | 19:65 |  | The container yard |
+| 180-4.1.19.120.142 | 19:83 |  | Kain's dockside warehouse |
+| 180-4.1.19.120.143 | 19:111 |  | The container yard |
+| 180-4.1.19.120.144 | 19:113 |  | The container yard |
+| 180-4.1.19.120.145 | 19:161 |  | Kain's dockside warehouse |
+| 180-4.1.20.120.146 | 20:65 |  | Kain's dockside warehouse |
+| 180-4.1.21.120.147 | 21:27 |  | Kain's campaign, Kain's mansion |
+| 180-4.1.21.120.148 | 21:39 |  | Kain's mansion |
+| 180-4.1.21.120.149 | 21:123 |  | Kain's mansion |
+| 180-4.1.21.120.150 | 21:147 |  | Kain's PAC |
+| 180-4.1.21.120.151 | 21:155 |  | Kain's mansion |
+| 180-4.1.21.120.152 | 21:161 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.21.120.153 | 21:163 |  | Kain's mansion |
+| 180-4.1.21.120.154 | 21:165 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.21.120.155 | 21:175 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.21.120.156 | 21:183 |  | Kain's mansion |
+| 180-4.1.21.120.157 | 21:267 |  | TRIOMF, Kain's campaign |
+| 180-4.1.21.120.158 | 21:271 |  | Whitford is on Kain's payroll |
+| 180-4.1.21.120.159 | 21:273 |  | Kain's mansion, Kain's armed guards (tower and mansion) |
+| 180-4.1.21.120.160 | 21:277 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.21.120.161 | 21:287 |  | Kain's mansion, Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.162 | 22:3 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.163 | 22:5 |  | Kain's mansion, Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.164 | 22:17 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.165 | 22:19 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.166 | 22:23 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.167 | 22:25 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.168 | 22:29 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.169 | 22:39 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.170 | 22:41 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.171 | 22:47 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.172 | 22:49 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.173 | 22:53 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.174 | 22:63 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.175 | 22:65 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.176 | 22:73 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.177 | 22:75 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.178 | 22:77 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.179 | 22:81 |  | Kain's mansion |
+| 180-4.1.22.120.180 | 22:93 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.181 | 22:105 |  | Kain's armed guards (tower and mansion) |
+| 180-4.1.22.120.182 | 22:167 |  | Kain's mansion |
+| 180-4.1.22.120.183 | 22:171 |  | Kain's mansion |
+| 180-4.1.22.120.184 | 22:177 |  | Whitford is on Kain's payroll |
+| 180-4.1.23.120.185 | 23:41 |  | Kain's mansion |
+| 180-4.1.23.120.186 | 23:161 |  | Kain's mansion |
+| 180-4.1.24.120.187 | 24:15 |  | Kain's dockside warehouse |
+| 180-4.1.24.120.188 | 24:109 |  | Kain's dockside warehouse |
+| 180-4.1.26.120.189 | 26:23 |  | Kain's dockside warehouse |
+| 180-4.1.29.120.190 | 29:119 |  | Kain's dockside warehouse |
+| 180-4.1.29.120.191 | 29:127 |  | Kain's dockside warehouse |
+| 180-4.1.30.120.192 | 30:151 |  | The proof against the police |
+| 180-4.1.30.120.193 | 30:153 |  | Kain's PAC |
+| 180-4.1.30.120.194 | 30:155 |  | Kain's PAC |
+| 180-4.1.30.120.195 | 30:159 |  | Kain's campaign, Kain's mansion |
+| 180-4.1.30.120.196 | 30:161 |  | Whitford is on Kain's payroll, The proof against the police |
+| 180-4.1.30.120.197 | 30:163 |  | Kain's PAC |
+| 180-4.1.30.120.198 | 30:245 |  | Kain's campaign |
+| 180-4.1.30.120.199 | 30:371 |  | Kain's campaign |
+| 180-4.1.30.120.200 | 30:375 |  | Kain's campaign, Kain's mansion |
+| 180-4.1.30.120.201 | 30:379 |  | Kain's aides, The elevators down to the tank room, Kain's armed guards (tower and mansion) |
+| 180-4.1.30.120.202 | 30:381 |  | The aide who says "Clear" |
+| 180-4.1.30.120.203 | 30:383 |  | The tank room under the building, The elevators down to the tank room |
+| 180-4.1.30.120.204 | 30:385 |  | The tank room under the building |
+| 180-4.1.30.120.205 | 30:387 |  | The tank room under the building, Kain's copies |
+| 180-4.1.30.120.206 | 30:389 |  | Kain's copies |
+| 180-4.1.30.120.207 | 30:395 |  | Kain's copies |
+| 180-4.1.30.120.208 | 30:409 |  | Kain's copies |
+| 180-4.1.30.120.209 | 30:439 |  | The plan to eliminate Ahdia |
+| 180-4.1.30.120.210 | 30:445 |  | The plan to eliminate Ahdia |
+| 180-4.1.30.120.211 | 30:447 |  | The plan to eliminate Ahdia |
+| 180-4.1.30.120.212 | 30:449 |  | Kain's campaign |
+| 180-4.1.30.120.213 | 30:451 |  | The tank room under the building |
+| 180-4.1.30.120.214 | 30:453 |  | The tank room under the building, Kain's copies |

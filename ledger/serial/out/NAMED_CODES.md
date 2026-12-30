@@ -33,7 +33,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-AHDIA-CLOTHES | 710-24 | Ahdia's clothes wear out from freezing |
 | ITM-AHDIA-DOMINO-MASK | 340-25 | The domino mask |
 | ITM-AHDIA-DUFFEL-BAG | 350-131 | Ahdia's packed duffel |
-| ITM-AHDIA-HOSPITAL-GOWN | 340-41 | The hospital gown |
+| ITM-AHDIA-HOSPITAL-GOWN | 340-42 | The hospital gown |
 | ITM-AHDIA-HUD-VISOR | 220-6 | HUD visor |
 | ITM-AHDIA-PANIC-BUTTON-WATCH | 220-7 | Panic-button watch |
 | ITM-AHDIA-PENTHOUSE | 420-2 | Ahdia's penthouse |
@@ -42,7 +42,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-AUERBACH-CREST | 340-26 | The Auerbach crest |
 | ITM-CADENS-ARMOR-CASES | 220-12 | CADENS armor cases for the squad |
 | ITM-CADENS-BADGE | 330-30 | The badge Bourn offers Ahdia |
-| ITM-CADENS-FEEDS-ON-THE-ACADEMY | 250-14 | FAERIS feeds of the Academy |
+| ITM-CADENS-FEEDS-ON-THE-ACADEMY | 250-15 | FAERIS feeds of the Academy |
 | ITM-CADENS-MEDICAL-BAY | 440-7 | CADENS medical bay |
 | ITM-CADENS-MEDICAL-SCANNER | 230-12 | CADENS medical scanner |
 | ITM-CADENS-PERSONNEL-FILES-ON-THE-TEAM | 330-28 | The CADENS personnel files |
@@ -65,15 +65,15 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-FAERIS-DRONE | 210-1 | FAERIS drone (the unit that tracks Ahdia) |
 | ITM-FAMILY-TENT | 350-3 | The tent and sleeping bags |
 | ITM-FIRAS-ARMOR | 220-1 | Firas's black tactical body armor |
-| ITM-FIRAS-POLICE-SCANNER | 250-1 | Police scanner |
+| ITM-FIRAS-POLICE-SCANNER | 250-2 | Police scanner |
 | ITM-FIRAS-SEDAN | 240-15 | Firas's gray sedan with the dent |
 | ITM-FRAMED-PHOTO | 350-55 | The framed photo Ahdia breaks |
-| ITM-GLOOM-GIRL-AUDIO-AMPLIFIER | 250-7 | Sound amplifier |
-| ITM-GLOOM-GIRL-GOPRO | 250-6 | GoPro headband camera |
+| ITM-GLOOM-GIRL-AUDIO-AMPLIFIER | 250-8 | Sound amplifier |
+| ITM-GLOOM-GIRL-GOPRO | 250-7 | GoPro headband camera |
 | ITM-GO-SQUAD-MASKS-AND-GEAR | 340-1 | Firas's ski mask |
-| ITM-GUARD-HAND-RADIO | 250-4 | The warehouse guard's hand radio |
+| ITM-GUARD-HAND-RADIO | 250-5 | The warehouse guard's hand radio |
 | ITM-GUARD-HANDGUN | 311-3 | The warehouse guard's handgun |
-| ITM-HAM-RADIOS | 250-2 | The squad's ham radios |
+| ITM-HAM-RADIOS | 250-3 | The squad's ham radios |
 | ITM-HYDRATION-PACKS | 340-12 | The hydration pack |
 | ITM-HYPER-SEED | 320-5 | The Hyper Seed |
 | ITM-INFRARED-GOGGLES | 220-3 | The squad's infrared goggles |
@@ -82,20 +82,20 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-KAIN-CLONE-TANKS | 450-27 | The tank room under the building |
 | ITM-KAIN-CREDENZA-PHONE | 330-18 | Kain's credenza phone |
 | ITM-KAIN-FILE-ON-RUTH | 330-17 | The Ruth Carter file |
-| ITM-KAIN-PANIC-PLATE | 360-13 | The floor plate alarm |
+| ITM-KAIN-PANIC-PLATE | 360-16 | The floor plate alarm |
 | ITM-KAIN-RINGS-AND-SUIT | 340-10 | Kain's rings |
 | ITM-KAIN-VAULT | 450-8 | The vault under the tower |
 | ITM-KAIN-WAREHOUSE | 450-1 | Kain's dockside warehouse |
 | ITM-KIDNAPPERS-TRUCK | 240-2 | The truck at the museum |
 | ITM-LEAD-PIPE | 313-4 | The lead pipe |
 | ITM-LEAH-BEAN-POST-NAME-TAG | 340-21 | Leah's name tag |
-| ITM-LEAH-CLUTCH-CAMERA | 250-26 | Pinhole camera in Leah's clutch |
+| ITM-LEAH-CLUTCH-CAMERA | 250-27 | Pinhole camera in Leah's clutch |
 | ITM-LEAH-DERBY-HELMET | 340-22 | Leah's jammer helmet |
 | ITM-LEAH-PUNCHING-BAG | 350-44 | Leah's punching bag |
 | ITM-LEAH-RED-DRESS-AND-HEELS | 340-31 | Leah's red dress |
 | ITM-MINIVAN | 240-4 | The minivan |
 | ITM-NIGHT-KNIGHT-COMBAT-KNIFE | 312-1 | Night Knight's combat knife |
-| ITM-OFFICERS-HANDCUFFS | 360-6 | Police handcuffs |
+| ITM-OFFICERS-HANDCUFFS | 360-9 | Police handcuffs |
 | ITM-OFFICERS-HANDGUNS | 311-7 | The two officers' pistols |
 | ITM-PAINTING-IN-KAIN-OFFICE | 350-106 | The painting of the torn sky |
 | ITM-PARENTS-EXCAVATION-EQUIPMENT | 350-6 | The parents' excavation equipment |
@@ -107,15 +107,15 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-POLICE-HELICOPTER | 240-5 | Police helicopter |
 | ITM-POLICE-RIFLE | 311-12 | The folded rifle |
 | ITM-QUICK-CHANGE-STASH-BAGS | 340-13 | The squad's stash duffels |
-| ITM-RESTRAINTS-ON-KAIN-AND-HIS-MEN | 360-3 | The ropes, zip ties and chains |
-| ITM-RFID-CLONER | 250-27 | RFID cloner |
+| ITM-RESTRAINTS-ON-KAIN-AND-HIS-MEN | 360-6 | The ropes, zip ties and chains |
+| ITM-RFID-CLONER | 250-28 | RFID cloner |
 | ITM-RPG-LAUNCHER | 311-5 | Kain's rocket launcher |
 | ITM-RUTH-CADENS-TACTICAL-GEAR | 220-11 | Ruth's CADENS tactical gear |
 | ITM-RUTH-FRIDGE-PHOTOS | 350-58 | Photos of Ruth and Firas |
 | ITM-RUTH-MEDICAL-KIT | 350-14 | Ruth's medical bag |
 | ITM-RUTH-NORTH-FACE-WINDBREAKER | 340-6 | Ruth's windbreaker |
 | ITM-RUTH-PHONE | 330-5 | Ruth's phone |
-| ITM-RUTH-RADIO | 250-2 | The squad's ham radios |
+| ITM-RUTH-RADIO | 250-3 | The squad's ham radios |
 | ITM-RUTH-TABLET | 330-6 | Ruth's tablet |
 | ITM-RYU-ASSESSMENT-FILE-ON-AHDIA | 330-12 | Ryu's assessment file on Ahdia |
 | ITM-SHIPPING-CONTAINER-STACKS | 350-25 | The stacked shipping containers at the docks |
@@ -126,7 +126,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ITM-TAMOIS-HEART | 320-7 | The Heart of Tamois |
 | ITM-TAMOIS-HEARTS-IN-STORAGE | 320-9 | The three Hearts in storage |
 | ITM-TANK-HELMET | 220-8 | Tank armor |
-| ITM-TESS-LAPTOPS-AND-FEEDS | 250-25 | The three laptops on the milk crate |
+| ITM-TESS-LAPTOPS-AND-FEEDS | 250-26 | The three laptops on the milk crate |
 | ITM-TESS-PHONE | 330-20 | Tess's phone |
 | ITM-TESS-SERTRALINE-BOTTLE | 350-59 | Tess's Sertraline bottle |
 | ITM-TRIOMF-CRATE | 350-21 | The box that holds the Hyper Seed |
@@ -168,7 +168,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | ORG-ROLLER-DERBY | 510-3 | Caledonia Roller Derby team |
 | ORG-TRIOMF | 530-3 | TRIOMF |
 | SEC-AHDIA-ALIVE | 720-8 | Ahdia is alive |
-| SEC-AHDIA-CAN-ALSO-ACCELERATE-TIME | 610-16 | Pushing time forward (speeding up) |
+| SEC-AHDIA-CAN-ALSO-ACCELERATE-TIME | 610-18 | Pushing time forward (speeding up) |
 | SEC-AHDIA-DYING | 710-27 | Eighteen months to live |
 | SEC-AHDIA-FREEZE | 610-1 | Time power |
 | SEC-AHDIA-IS-AUERBACH | 710-33 | Codename Auerbach |
@@ -217,7 +217,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same row he
 | SEC-POWERS-SOURCE | 720-5 | Ahdia caused the squad's "powers" |
 | SEC-RUTH-IS-WORKING-WITH-CADENS-KNEW-ABOUT-A | 710-55 | The team finds out Ruth lied |
 | SEC-RUTH-WHEREABOUTS | 710-45 | Ruth returns with CADENS |
-| SEC-SEED-CAN-RUN-BOTH-DIRECTIONS-AT-ONCE | 610-17 | Pushing and pulling at once |
+| SEC-SEED-CAN-RUN-BOTH-DIRECTIONS-AT-ONCE | 610-20 | Pushing and pulling at once |
 | SEC-SOURCE-OF-THE-TANK-S-ENHANCEMENT | 610-14 | Tank strength |
 | SEC-TAMOIS-HEART | 320-7 | The Heart of Tamois |
 | SEC-TEAM-S-BREAK-WITH-RUTH | 710-55 | The team finds out Ruth lied |

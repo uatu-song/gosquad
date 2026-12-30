@@ -141,7 +141,7 @@ for k in S:
     v=reg[k]
     if v['shelf']!=cur:
         cur=v['shelf'];us=sorted({o[2] for x in S if reg[x]['shelf']==cur for o in per[x]})
-        t+=['',f'## {cur} {SH[cur]}','','| Code | Name | First | '+' | '.join(f'{u} {CN[u]}' for u in us)+' |','|---'*(3+len(us))+'|']
+        t+=['',f'## {cur} {SH[cur]}','']+(['**These totals are one reader\'s picks, not exact counts.** Which lines are a '+{820:'joke',830:'device'}[cur]+' is a judgment, and a second careful reader picks many different ones. Every row listed is a real quote on a real line; the list is not every one there is.',''] if cur in(820,830) else [])+['| Code | Name | First | '+' | '.join(f'{u} {CN[u]}' for u in us)+' |','|---'*(3+len(us))+'|']
     c=collections.Counter(o[2] for o in per[k]);o=per[k][0]
     t.append(f"| {code(k)} | {v['name']} | {o[3]}:{o[4]} | "+' | '.join(str(c[u] or '') for u in us)+' |')
 if ZERO:t+=['','## Checked for and not in Book 1','']+[f"- {reg[k]['name']}: 0" for k in ZERO]

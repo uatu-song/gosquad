@@ -8,10 +8,10 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 | 200 Fact | 18 |
 | 500 Relationship | 3 |
 | 600 Acts | 2 |
-| 610 Used | 8 |
+| 610 Used | 9 |
 | 620 Knows | 4 |
 | 630 Setup | 4 |
-| 800 Theme | 13 |
+| 800 Theme | 14 |
 
 ## 110 Named
 
@@ -63,10 +63,11 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 | 520-5.1.13.610.002 | 13:153 |  |  |
 | 520-5.1.17.610.003 | 17:135 |  |  |
 | 520-5.1.19.610.004 | 19:127 |  |  |
-| 520-5.1.30.610.005 | 30:87 |  |  |
-| 520-5.1.30.610.006 | 30:93 |  |  |
-| 520-5.1.30.610.007 | 30:361 |  |  |
-| 520-5.1.30.610.008 | 30:425 |  |  |
+| 520-5.1.19.610.005 | 19:187 |  |  |
+| 520-5.1.30.610.006 | 30:87 |  |  |
+| 520-5.1.30.610.007 | 30:93 |  |  |
+| 520-5.1.30.610.008 | 30:361 |  |  |
+| 520-5.1.30.610.009 | 30:425 |  |  |
 
 ## 620 Knows
 
@@ -93,13 +94,14 @@ Organizations: police, military, government. Named code in the ledgers: ORG-CADE
 | 520-5.1.17.800.001 | 17:35 |  | Power without oversight |
 | 520-5.1.17.800.002 | 17:59 |  | Power without oversight |
 | 520-5.1.17.800.003 | 17:63 |  | The Go Squad, Surveillance and being watched |
-| 520-5.1.23.800.004 | 23:179 |  | Surveillance and being watched |
-| 520-5.1.23.800.005 | 23:207 |  | Institutions fail the people they serve |
-| 520-5.1.23.800.006 | 23:211 |  | Institutions fail the people they serve |
-| 520-5.1.23.800.007 | 23:237 |  | Institutions fail the people they serve |
-| 520-5.1.28.800.008 | 28:103 | "We stopped waiting." | Institutions fail the people they serve |
-| 520-5.1.30.800.009 | 30:47 | sympathy like a form | Institutions fail the people they serve |
-| 520-5.1.30.800.010 | 30:263 |  | Institutions fail the people they serve |
-| 520-5.1.30.800.011 | 30:265 | "They wanted us hamstrung." | Institutions fail the people they serve |
-| 520-5.1.30.800.012 | 30:361 | wait for the right signature | Institutions fail the people they serve |
-| 520-5.1.30.800.013 | 30:363 | "Nobody down there was going to get to him tonight." | Institutions fail the people they serve |
+| 520-5.1.19.800.004 | 19:165 |  | Worthy vs useful |
+| 520-5.1.23.800.005 | 23:179 |  | Surveillance and being watched |
+| 520-5.1.23.800.006 | 23:207 |  | Institutions fail the people they serve |
+| 520-5.1.23.800.007 | 23:211 |  | Institutions fail the people they serve |
+| 520-5.1.23.800.008 | 23:237 |  | Institutions fail the people they serve |
+| 520-5.1.28.800.009 | 28:103 | "We stopped waiting." | Institutions fail the people they serve |
+| 520-5.1.30.800.010 | 30:47 | sympathy like a form | Institutions fail the people they serve |
+| 520-5.1.30.800.011 | 30:263 |  | Institutions fail the people they serve |
+| 520-5.1.30.800.012 | 30:265 | "They wanted us hamstrung." | Institutions fail the people they serve |
+| 520-5.1.30.800.013 | 30:361 | wait for the right signature | Institutions fail the people they serve |
+| 520-5.1.30.800.014 | 30:363 | "Nobody down there was going to get to him tonight." | Institutions fail the people they serve |

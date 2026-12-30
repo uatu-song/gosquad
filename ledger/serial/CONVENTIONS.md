@@ -119,6 +119,14 @@ A blind check of chapters 2, 5, 22 and 30 found devices, jokes, places and time 
 - **Working out of a hold** is its own hand-to-hand move.
 - Two devices of the same kind on the same words count once.
 
+### After the second blind check (2026-12-30)
+
+New readers checked chapters 1, 19 and 27. Their unmatched lines were each checked against the page; the real ones were added.
+
+- **Device totals (830) and joke totals (820) are one reader's picks, not exact counts.** Careful readers pick different lines, and another reread would not settle it. Use those shelves to find examples, not to state how many there are.
+- **The Heart on the powers shelf (610).** The Heart itself is an artifact (320). What it does is a power, in three kinds: bonding with a body and remaking it; its light leaving people and going back into Kain; its effect on time and things near it. Kain's growth and strength is a separate power, coded wherever his changed body acts or its size is described.
+- **More time cues that count:** questions about how long, short intervals between actions ("a moment later", "in seconds"), and "soon", "lately", "recently". Not counted: countdowns ("on three"), greetings ("good evening"), "right now", a pause or look that lasts "for a while" or "a long moment", and sayings ("clock's ticking").
+
 ## Book 2 while it is being rebuilt
 
 There are no finished pages, so nothing in Book 2 is a page count. `build_b2.py` numbers two other kinds of source, kept apart from pages in the code itself:

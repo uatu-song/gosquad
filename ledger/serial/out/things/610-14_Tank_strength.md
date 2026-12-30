@@ -5,7 +5,7 @@ Abilities: powers. Named code in the ledgers: THR-TANK, SEC-SOURCE-OF-THE-TANK-S
 | Concept | Book 1 count |
 |---|---|
 | 300 Uses ability | 4 |
-| 610 Used | 4 |
+| 610 Used | 8 |
 | 630 Setup | 1 |
 
 ## 300 Uses ability
@@ -24,7 +24,11 @@ Abilities: powers. Named code in the ledgers: THR-TANK, SEC-SOURCE-OF-THE-TANK-S
 | 610-14.1.17.610.001 | 17:165 | planned |  |
 | 610-14.1.18.610.002 | 18:95 | "Real enhanced" |  |
 | 610-14.1.18.610.003 | 18:149 |  |  |
-| 610-14.1.23.610.004 | 23:87 |  |  |
+| 610-14.1.18.610.004 | 18:151 |  |  |
+| 610-14.1.18.610.005 | 18:157 |  |  |
+| 610-14.1.23.610.006 | 23:87 |  |  |
+| 610-14.1.23.610.007 | 23:201 |  |  |
+| 610-14.1.27.610.008 | 27:29 |  |  |
 
 ## 630 Setup
 

@@ -234,3 +234,6 @@ not 141 eighteen
 153 squadpowers use
 215 squadpowers use
 235 squadpowers use
+139 clock when how long they have
+177 clock when awake by now
+273 clock when how long

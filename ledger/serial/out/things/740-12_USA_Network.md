@@ -1,0 +1,13 @@
+# 740-12 USA Network
+
+Story: real-world references (films, games, brands, songs, people).
+
+| Concept | Book 1 count |
+|---|---|
+| 610 Used | 1 |
+
+## 610 Used
+
+| Code | Line | What | With |
+|---|---|---|---|
+| 740-12.1.03.610.001 | 3:42 | crime shows at 2 AM |  |

@@ -334,3 +334,9 @@ not 125 c_guards
 431 powerover theme
 291 hall use hauled back out of it
 425 hall use the higher-dimensional space
+395 heartbond use
+397 heartbond use
+409 heartbond use
+411 heartbond use
+413 heartbond use
+411 clock when how long until the next Heart
