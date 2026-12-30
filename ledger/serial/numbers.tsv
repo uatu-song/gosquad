@@ -1209,6 +1209,7 @@
 710	P118	firasrhyme		Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself
 710	P119	failedruth		Tess takes her drone off Ruth, then realizes she failed her
 710	P120	recordingpays		The FAERIS recording of Eidolon teaches the team about it
+710	P121	webbtrial		The ongoing Webb trial, and the ruling that breaks during the march
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -1523,6 +1524,7 @@
 750	P12	kindlychair		Jericho's good chair and the drawing on the glass
 750	P13	windowhands		The shaking hands at the window
 750	P14	bournknows		"And tell Ms. Whitford I say hello"
+750	P15	tuckerback		The Carl Tucker show opens Book 1 and can come back in Book 2
 810	1	ordinary	THM-ORDINARY-PEOPLE-CHOOSING-TO-ACT	Ordinary people choosing to act
 810	2	instfail	THM-INSTITUTIONS-FAIL-THE-PEOPLE-THEY-SE	Institutions fail the people they serve
 810	3	hope	THM-HOPE-AND-WHAT-SUSTAINS-IT	Hope and what sustains it
@@ -2056,3 +2058,4 @@
 920	P167	b_dronedetects		Event: Tess and her FAERIS reach CADENS after Ruth is gone; it detects Eidolon, records it and takes Tess home
 920	P168	b_ruthalone		Event: Ryu leaves Ruth alone in the dark penthouse
 920	P169	r_onemarch		Event: The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency
+920	P170	r_webbruling		Event: The news breaks that Webb will not be indicted

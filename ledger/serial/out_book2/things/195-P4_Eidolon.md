@@ -39,7 +39,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
 
-## Rulings (50)
+## Rulings (51)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -93,6 +93,7 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r20.900.048 | B-0513 | Ruled | Move 20 (Eidolon takes Ruth inside CADENS; ten shots) is ratified as laid out. Ryu's and Ruth's lines there are Joe's to give when it is time. Claude's holding picks inside stay marked. | Ruth Carter, CADENS, Dr. Ryu Matsuda |
 | 195-P4.2.r19.900.049 | B-0517, changed in part by B-0518 | Ruled | The FAERIS teleports Tess away from the garage before she wants to leave, because it is concerned about Ruth. Back to CADENS HQ, but Ruth is already gone. There FAERIS detects Eidolon and, before Tess can be infected, teleports her home. SETUP: they now have a FAERIS recording and analysis of Eidolon. PAYOFF: this is how the team learns more about Eidolon (where is not placed). Replaces Claude's reading in B-0514 and B-0515 that the drone only moves on her order at the end of move 19. | Tess Whitford, Translocation (FAERIS), Ruth Carter, The Go Squad, CADENS, FAERIS, The FAERIS recording and analysis of Eidolon |
 | 195-P4.2.r20.900.050 | B-0518, changed in part by B-0519 | Ruled | When the drone brings Tess back to CADENS she returns to an almost horror movie scene: distant screams and moans from people deep in the throes of the infection. | Tess Whitford, CADENS |
+| 195-P4.2.r00.900.051 | B-0522, changed in part by B-0523 | Ruled | The news that Webb is not indicted breaks during the march. It invites even more mob fear: citizens feeling unsafe and unprotected because of the ruling. Given in answer to laying the rest of the book (moves 21 to 36) across one day with one march, which stands as the holding shape. When in the day the news breaks is not placed. | Officer Webb, The march, Event: The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency, Event: The news breaks that Webb will not be indicted |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

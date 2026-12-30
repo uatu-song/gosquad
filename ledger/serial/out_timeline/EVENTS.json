@@ -12697,11 +12697,25 @@
 "at": "T5.2100.181~2899.905",
 "how": "span",
 "title": "The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency",
-"why": "after Tess is home with Leta; whether it is the same day, and whether move 21 is part of it, are not ruled",
+"why": "after Tess is home with Leta; moves 21 to 36 are held as one day",
 "by": [
 "B-0509",
 "B-0520",
-"B-0521"
+"B-0521",
+"B-0522"
+],
+"part": [],
+"seen": []
+},
+{
+"code": "920-P170",
+"at": "T5.2100.182~2899.906",
+"how": "span",
+"title": "The news breaks that Webb will not be indicted",
+"why": "during the march; when in the day is not placed",
+"by": [
+"B-0522",
+"B-0137"
 ],
 "part": [],
 "seen": []

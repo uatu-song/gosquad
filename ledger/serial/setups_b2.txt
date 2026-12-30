@@ -247,14 +247,16 @@ R B-0472 Ahdia's door is closed
 P* T-0594 Ruth's unplanned visit is the discovery
 N The last scene of the book has no beat.
 = dictators
+J B-0523 "we have to seed the dictators going missing alongside the ongoing Webb trial"
 J B-0146 "The more casual the drops of these information the better"
 J LOG "exile island reveal is how book 2 ends"
 J LOG "they're the missing despots and monarchs of corrupt regimes"
 S* M8:4 a head of state who has missed three public events
 S* B-0146 The more casual the better
+S* B-0523 dictators going missing
 P* B-0014 Exile Island reveal
 P* B-0168@3 dictator show airing on all screens
-N Only one drop is in the beats so far (move 8, provisional). Joe wants several, then a line later in the book that lists them. The reveal has no beat.
+N Only one drop is in the beats so far (move 8, provisional). Joe wants several, then a line later in the book that lists them. The more of them wait until Joe says it is time (B-0523). The reveal has no beat.
 = ahdiareturn|710|Ahdia looks like they messed up; it was a sacrifice play
 J B-0207 "which brings her appearance back in the book some weight that's needed given her long absence"
 S* W:9 she goes down among the legs
@@ -503,7 +505,7 @@ S D:6 the cop who killed him, Webb
 R H:3 She says his name
 P* B-0137 the day it is ruled that Webb will not be indicted
 P* B-0135@3 he is the one who kills Leta
-N The second march has no beat, and nothing in the beats says the case against Webb is still being decided.
+N The march has no ratified beat. The trial itself is tracked as its own setup.
 = isaiahengineer|720|Isaiah was the engineer behind the mini sun
 J B-0164 "Isaiah is the engineer that did designed and built the mini sun tech pivotal in future books"
 S* D:6 The man was an engineer.
@@ -748,3 +750,15 @@ N Where the team learns it is not placed.
 J B-0519 "She glimpses Jericho doing something that he didn't expect her to see but to her means nothing"
 S* M20:8a She glimpses Jericho doing something
 N What Jericho is doing and what it pays off into are not named yet.
+= webbtrial|710|The ongoing Webb trial, and the ruling that breaks during the march
+J B-0523 "we have to seed the dictators going missing alongside the ongoing Webb trial"
+J B-0522 "Breaks during the march. It invites even more mob fear"
+S* B-0523 the ongoing Webb trial
+P* B-0522 The news that Webb is not indicted breaks during the march
+N No beat mentions the trial yet; Joe said to seed it when it is time. When in the day the news breaks is not placed.
+= tuckerback|750|The Carl Tucker show opens Book 1 and can come back in Book 2
+J? B-0524 "Book 1 starts with the Carl Tucker Show. That show can make a reappearance."
+S* 1:1:6 welcome to Carl Tucker Tonight
+R 1:30:125 Welcome to Carl Tucker Tonight
+P* B-0524 its return in Book 2
+N Joe said it can come back. Where it appears is not placed. Using it to carry the missing dictators and the Webb trial is Claude's reading.

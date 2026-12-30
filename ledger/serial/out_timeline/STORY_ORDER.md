@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 81 | 15 |  | 96 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 15 | 16 | 31 |
+| ruling only |  |  | 16 | 16 | 32 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1815,8 +1815,12 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Shown: Book 2 move 19 13 (Leta Owolowo, The marchers, Tess Whitford)
 
 **T5.2100.181~2899.905** The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency (920-P169; somewhere between)
-- Placed by: after Tess is home with Leta; whether it is the same day, and whether move 21 is part of it, are not ruled
-- Rulings: B-0509, B-0520, B-0521
+- Placed by: after Tess is home with Leta; moves 21 to 36 are held as one day
+- Rulings: B-0509, B-0520, B-0521, B-0522
+
+**T5.2100.182~2899.906** The news breaks that Webb will not be indicted (920-P170; somewhere between)
+- Placed by: during the march; when in the day is not placed
+- Rulings: B-0522, B-0137
 
 **T5.2100.190** Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods (920-P152; before/after only)
 - Placed by: M19 14; before the podium by order of the garage scene, the beat does not say

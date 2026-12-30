@@ -39,7 +39,7 @@ Beats and rulings, not finished pages.
 | 180-5.2.b00.120.031 | move 18 3c | In this class |  | The cop who takes Leah's phone and punches her |
 | 180-5.2.b00.120.032 | move 18 4 | In this class |  | The cops guarding the arena parking structure |
 
-## Rulings (15)
+## Rulings (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -58,6 +58,9 @@ Beats and rulings, not finished pages.
 | 180-5.2.r00.900.013 | B-0441, changed in part by B-0444 | Ruled | The fight with the cops is Victor and Tess. There are only a handful of cops watching the detainees, who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening, then knocks him out. (The line itself is not given yet.) | The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her |
 | 180-5.2.r00.900.014 | B-0443 | Ruled | The line "Hey, Webb, get a load of this broad mouthing off." is cut and Webb is not needed at the roundup. | Officer Webb |
 | 180-5.2.r00.900.015 | B-0444 | Ruled | Before knocking out the cop who punched Leah, Victor says: "And they say chivalry was dead." | The cop who takes Leah's phone and punches her |
+| 180-5.2.r00.900.016 | B-0522, changed in part by B-0523 | Ruled | The news that Webb is not indicted breaks during the march. It invites even more mob fear: citizens feeling unsafe and unprotected because of the ruling. Given in answer to laying the rest of the book (moves 21 to 36) across one day with one march, which stands as the holding shape. When in the day the news breaks is not placed. | Officer Webb |
+| 180-5.2.r00.900.017 | B-0523, changed in part by B-0524 | Ruled | SETUP work to do when it is time (not now): seed two running background threads through Book 2's beats. (1) SETUP: dictators going missing. PAYOFF: Ruth finds Ahdia asleep with the island show on (ending). (2) SETUP: the ongoing Webb trial. PAYOFF: the ruling that he is not indicted breaks during the march (B-0522). | Officer Webb |
+| 180-5.2.r00.900.018 | B-0524 | Ruled | Book 1 starts with the Carl Tucker Show. That show can make a reappearance in Book 2, as the vehicle for seeding the missing dictators and the ongoing Webb trial (B-0523). SETUP: Book 1's opening. PAYOFF: its return in Book 2. Where it appears is not placed. | Officer Webb |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 

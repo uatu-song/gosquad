@@ -3,7 +3,7 @@
 - Ratified shots coded: 221: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 640 in force (442 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 9 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 643 in force (445 for Book 2, 198 for the series). 19 replaced rulings are left out of the counts and listed at the end. 9 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -54,10 +54,11 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Looks | Wears | Body | Mind | Uses ability | Ability limit | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme | Holds point of view | Makes a joke | Makes a pop culture reference |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 3.1 | 5 | 31 | 5 | 1 |  |  |  |  |  | 1 |  | 1 |  | 3 | 2 | 2 |  |  | 3 |  | 1 |  |
-| 100-2 | Ruth Carter | debate 3 | 36 | 109 | 22 |  | 2 |  | 3 | 3 | 3 | 5 | 1 | 1 |  | 14 | 17 | 22 | 9 | 8 | 4 |  |  |  |
+| 100-2 | Ruth Carter | debate 3 | 36 | 110 | 22 |  | 2 |  | 3 | 3 | 3 | 5 | 1 | 1 |  | 14 | 17 | 22 | 9 | 8 | 4 |  |  |  |
+| 100-3 | Carl Tucker |  |  | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-10 | Faraz Bacchus |  |  | 21 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-12 | Ahdia Bacchus | 2.2 | 41 | 132 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
+| 100-12 | Ahdia Bacchus | 2.2 | 41 | 133 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 13 | 13 | 12 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 34 | 31 | 4 |  | 2 |  | 6 | 2 | 5 | 3 |  |  |  | 16 | 12 | 19 | 4 | 7 | 9 |  | 6 |  |
 | 100-19 | Tess Whitford | 1.11 | 63 | 81 | 7 |  | 3 |  | 7 | 2 | 7 | 12 | 1 | 8 | 1 | 16 | 35 | 39 | 12 | 10 | 21 | 1 | 6 |  |
 | 100-20 | Victor Hernandez | 1.6 | 20 | 44 | 5 |  | 3 | 1 | 1 |  | 2 | 1 |  |  | 2 | 7 | 11 | 13 | 3 | 3 | 4 |  | 3 |  |
@@ -78,7 +79,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 100-P5 | The person awake at the window | tearing 3 | 2 |  |  |  |  |  |  | 2 |  |  |  |  |  |  |  | 2 |  |  | 2 |  |  |  |
 | 100-P6 | Geneva Windrow | convention 2 | 28 | 61 | 7 |  | 1 | 1 | 2 | 5 |  |  |  |  |  | 6 | 7 | 8 | 9 | 2 | 3 |  | 2 |  |
 | 100-P7 | The shooter, no face shown | hall afterward 5 | 1 | 9 |  |  |  |  |  |  |  | 1 |  |  |  |  |  | 1 |  |  |  |  |  |  |
-| 100-P8 | Officer Webb | debate 6 | 1 | 9 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
+| 100-P8 | Officer Webb | debate 6 | 1 | 12 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-P9 | Diana (Ahdia Prime) |  |  | 20 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-P10 | The desk sergeant | station 2 | 1 |  | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-P11 | The convention security lead | convention 2 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |  |
@@ -105,9 +106,9 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | In this class |
 |---|---|---|---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 1.9 | 61 | 72 | 6 |  | 61 |
+| 180-1 | THE POLICE, everything | 1.9 | 61 | 75 | 6 |  | 61 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | debate 9 | 19 | 18 | 2 |  | 19 |
-| 180-5 | Regular police officers | 1.9 | 32 | 15 | 3 |  | 32 |
+| 180-5 | Regular police officers | 1.9 | 32 | 18 | 3 |  | 32 |
 | 180-12 | Cosmic beings | tearing 4 | 5 | 43 |  |  | 5 |
 | 180-13 | Kain's copies | debate 9 | 3 | 9 | 1 |  | 3 |
 
@@ -147,7 +148,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 195-P1 | The whole being Eidolon is torn from | move 19 9 | 6 | 2 |  |  | 1 | 1 | 1 |  | 1 |  | 1 | 2 | 1 |  |  |  | 1 |
 | 195-P2 | The other colours, scattered when fear is torn out | tearing 6 | 2 |  |  |  |  |  |  |  |  |  |  | 1 | 1 |  |  |  |  |
 | 195-P3 | The city's dogs | move 13 6 | 2 |  |  |  |  |  |  |  |  |  |  | 2 |  |  |  |  |  |
-| 195-P4 | Eidolon | hall afterward 1 | 16 | 50 | 3 |  | 2 |  |  |  |  | 1 | 2 | 6 | 4 | 5 | 2 | 1 | 3 |
+| 195-P4 | Eidolon | hall afterward 1 | 16 | 51 | 3 |  | 2 |  |  |  |  | 1 | 2 | 6 | 4 | 5 | 2 | 1 | 3 |
 | 195-P5 | The Helminth |  |  | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ## 210 Tech: FAERIS and its parts
@@ -418,7 +419,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |  |
 |---|---|---|---|---|---|---|
 | 460-2 | Glacier National Park, Montana |  |  | 1 |  |  |  |
-| 460-P1 | Exile Island |  |  | 14 |  |  |  |
+| 460-P1 | Exile Island |  |  | 15 |  |  |  |
 
 ## 470 Places: not physical
 
@@ -525,7 +526,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 710-48 | Eighteen months to live |  |  | 1 |  |  |  |  |  |  |  |
 | 710-59 | The squad fights without powers | rewind 5 | 4 |  | 8 |  |  | 4 |  |  |  |
 | 710-79 | The Seed has gone dormant |  |  | 2 |  |  |  |  |  |  |  |
-| 710-P1 | The march | 1.3 | 9 | 18 |  |  | 1 | 8 |  |  |  |
+| 710-P1 | The march | 1.3 | 9 | 20 |  |  | 1 | 8 |  |  |  |
 | 710-P2 | Webb's killing of Isaiah Bennett | 1.4 | 4 | 3 |  |  |  | 4 | 2 | 1 |  |
 | 710-P3 | The kettle and the pile | 1.9 | 9 | 8 |  |  |  | 9 |  |  |  |
 | 710-P4 | The million views | 1.5 | 7 | 4 |  |  |  | 2 | 1 | 4 | 1 |
@@ -639,6 +640,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 710-P118 | Firas injects Ahdia instead of himself, and Ruth injects Leah instead of herself |  |  |  |  |  |  |  |  |  |  |
 | 710-P119 | Tess takes her drone off Ruth, then realizes she failed her | move 19 4 | 2 |  |  |  |  |  | 1 | 1 |  |
 | 710-P120 | The FAERIS recording of Eidolon teaches the team about it | move 20 8a | 1 |  |  |  |  |  | 1 |  |  |
+| 710-P121 | The ongoing Webb trial, and the ruling that breaks during the march |  |  |  |  |  |  |  |  |  |  |
 
 ## 720 Story: secrets
 
@@ -699,7 +701,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 730-4 | The Temporalist lineage |  |  | 1 |  |  |  |  |
 | 730-P1 | The haze of what the city feels | tearing 1 | 3 |  |  |  | 3 |  |
 | 730-P2 | Eidolon's fear amplification | move 13 6 | 6 | 9 | 3 |  | 6 |  |
-| 730-P3 | The disappearing dictators |  |  | 6 | 1 |  |  |  |
+| 730-P3 | The disappearing dictators |  |  | 8 | 1 |  |  |  |
 | 730-P4 | Human avatars of the superior beings |  |  | 5 |  |  |  |  |
 | 730-P5 | Ahdia drains whether or not she turns time back |  |  | 1 | 1 |  |  |  |
 | 730-P6 | The Helminth and the Seeds as chum |  |  | 2 |  |  |  |  |
@@ -739,6 +741,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 750-P12 | Jericho's good chair and the drawing on the glass | move 19 6 | 2 |  | 2 |  |  |  | 2 |
 | 750-P13 | The shaking hands at the window | tearing 3 | 2 |  | 1 |  | 1 |  | 1 |
 | 750-P14 | "And tell Ms. Whitford I say hello" |  |  |  | 2 |  |  |  |  |
+| 750-P15 | The Carl Tucker show opens Book 1 and can come back in Book 2 |  |  |  |  |  |  |  |  |
 
 ## 810 Themes
 
@@ -1004,15 +1007,16 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 | 920-P166 | Event: Tess's FAERIS teleports her out of the garage before she wants to leave, worried about Ruth | move 19 12 | 1 |  |  |  | 1 |  |  |  |
 | 920-P167 | Event: Tess and her FAERIS reach CADENS after Ruth is gone; it detects Eidolon, records it and takes Tess home | move 20 8a | 1 |  |  |  | 1 |  |  |  |
 | 920-P168 | Event: Ryu leaves Ruth alone in the dark penthouse | move 20 9 | 1 |  |  |  | 1 |  |  |  |
-| 920-P169 | Event: The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency |  |  | 3 |  |  |  |  |  |  |
+| 920-P169 | Event: The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency |  |  | 4 |  |  |  |  |  |  |
+| 920-P170 | Event: The news breaks that Webb will not be indicted |  |  | 2 |  |  |  |  |  |  |
 
 ## In Book 1 and not in Book 2 so far
 
-1006 of the 1216 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
+1005 of the 1216 things coded in Book 1 are in no Book 2 shot or ruling yet, events and Book 1 action scenes left out. That says only that nobody has put them there.
 
 | Shelf | Things in Book 1 not here yet |
 |---|---|
-| 100 People, one number each, named or not (thugs, bystanders, voices) | 116 |
+| 100 People, one number each, named or not (thugs, bystanders, voices) | 115 |
 | 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together | 8 |
 | 190 Groups with no countable members (crowds, squads of police) | 38 |
 | 195 Beings that are not people | 7 |

@@ -10,6 +10,7 @@ The other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same number
 | CHR-BELLATRIX | 195-8 | Bellatrix |
 | CHR-BEN | 100-16 | Ben Bukowski |
 | CHR-BOURN | 100-55 | Director Harriet Bourn |
+| CHR-CARL-TUCKER | 100-3 | Carl Tucker |
 | CHR-DIANA | 100-P9 | Diana (Ahdia Prime) |
 | CHR-EIDOLON | 195-P4 | Eidolon |
 | CHR-FARAZ | 100-10 | Faraz Bacchus |
