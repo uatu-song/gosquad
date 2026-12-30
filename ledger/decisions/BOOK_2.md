@@ -1077,3 +1077,11 @@ She is equal parts relieved and breathless as she says, "Really? That's your lin
 **Ruled:** Leah's reply changes from "Really? That's your line?" to "That codename sucks." She is saying something her feelings don't match; that is the joke in that moment.
 
 **Filed:** REL:CHR-LEAH+CHR-VICTOR; amends B-0422
+
+## 2026-12-30: Move 18: he smiles; she sees it once her visor is on (B-0425)
+
+**Joe, verbatim:** "He smiles and she only sees it after he slides her visor onto her head"
+
+**Ruled:** After her line Victor smiles, and Leah only sees it after he slides her visor onto her head. (So he brought her visor into the smoke.)
+
+**Filed:** REL:CHR-LEAH+CHR-VICTOR; amends B-0424

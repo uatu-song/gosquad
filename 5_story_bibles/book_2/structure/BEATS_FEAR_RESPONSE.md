@@ -409,6 +409,7 @@ Joe's pieces kept (B-0413, B-0415): Victor infiltrates, Ben creates a diversion,
    "Sable," he says before kissing her long and deep. "Crimson Sable."
    She is equal parts relieved and breathless as she says, "That codename sucks."
    (Line changed by Joe, B-0424: she is saying something her feelings do not match; that is the joke in that moment.)
+   He smiles, and she only sees it after he slides her visor onto her head (Joe, B-0425). He has brought her visor; through it the smoke turns into him.
 4. He cannot carry one out past ninety-nine. In the smoke he cuts her ties, then the next person's, and puts the knife in that person's hand. Nobody sees who did it. The doors go up from the inside.
 5. They come out of the smoke into the street with their phones already up. Nobody filmed a rescuer, because nobody saw one. The counter from chapter 2 runs again, on a hundred screens at once: the depot, the ties, the concrete. Nobody had to be asked to film it.
 6. ROOFTOPS. Victor carrying her; she is not running anything for a long time. He starts in on the two of them and she cuts across it: this is what she meant. This, right here. He keeps carrying her.
