@@ -633,3 +633,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** In Firas's office Bourn is asking for help. Ruth wonders why she should. Bourn makes a case: it doesn't stop with Geneva; nobody has any idea who can do what with possible access to CADENS tech and resources; everyone is in danger. This replaces Claude's line that Ruth says yes too fast.
 
 **Filed:** ARCS:CHR-BOURN, ARCS:CHR-RUTH
+
+## 2026-12-30: Move 9: the grieving city on the run; the broadcast draws Ruth in (B-0369)
+
+**Joe, verbatim:** "As they run through the city, they should see glimpses of the people sobbing over Windrow's death. Actually, maybe Ruth wanders into the office because she hears a news broadcast about Windrow's death."
+
+**Ruled:** As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there).
+
+**Filed:** book-level
