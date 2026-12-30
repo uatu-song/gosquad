@@ -819,3 +819,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** At the dinner Leta laughs and says: "The man has more of a problem with me than his daughter moonlighting as a stripper. Men." (Follows Tess's line that her father doesn't know about her and Leta.)
 
 **Filed:** ARCS:CHR-LETA, REL:CHR-TESS+CHR-LETA
+
+## 2026-12-30: Dinner: order of the three lines (B-0392)
+
+**Joe, verbatim:** "Say so"
+
+**Ruled:** Order: Tess's line (her dad doesn't know about her and Leta), then Leta's laugh and line about the chief, then Korede blurts I'll go. (Joe's answer to being told to say so if he wanted Leta's line between the other two.)
+
+**Filed:** ARCS:CHR-LETA; amends B-0391
