@@ -1198,3 +1198,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The cops take all the detainees to a city sports arena parking structure, because there are busloads of people, too many to detain at the station. (Replaces Claude's bus depot.)
 
 **Filed:** ARCS:CHR-LEAH; amends B-0413
+
+## 2026-12-30: Move 18: the parking structure holds a rescue, a fight, and the protesters' run (B-0440)
+
+**Joe, verbatim:** "This gives space for both a rescue, a fight with the cops, and an opening for the protesters to make a run for it."
+
+**Ruled:** The arena parking structure gives space for three things in move 18: a rescue, a fight with the cops, and an opening for the protesters to make a run for it.
+
+**Filed:** book-level; amends B-0439
