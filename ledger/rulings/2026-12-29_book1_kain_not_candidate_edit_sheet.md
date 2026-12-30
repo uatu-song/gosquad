@@ -347,3 +347,86 @@ Content from Joe (B-0269); wording Claude's, approved by number. Item 23 (cuttin
 >
 > “We can monitor the warehouse, Kain, and even you when you’re using your powers, to some extent, but we can’t decipher the man’s math.”
 
+
+## Added 2026-12-30 (Joe's five fixes; 2 and 3 await his pick)
+
+### 32. Chapter 17, line 275
+
+**Before**
+
+> “The subjects eliminated. Permanently. No capture. No interrogation. Complete removal from the board.”
+
+**After**
+
+> “The subjects pushed as far as they can go. No capture. No interrogation.”
+
+### 33. Chapter 17, line 281
+
+**Before**
+
+> “That is not your concern. You wish to hold the Seed again. I wish to see these individuals removed. The Heart provides both outcomes.”
+
+**After**
+
+> “That is not your concern. You wish to hold the Seed again. I wish to see these individuals pushed. The Heart provides both outcomes.”
+
+### 34. Chapter 17, line 295
+
+**Before**
+
+> “The subjects display capabilities beyond conventional enhancement. This complicates elimination.”
+
+**After**
+
+> “The subjects display capabilities beyond conventional enhancement. This complicates the work.”
+
+### 35. Chapter 17, line 301
+
+**Before**
+
+> “The source of their abilities is irrelevant to your objectives. Focus on elimination, Mr. Kain. Not comprehension.” He had not asked the question she was answering.
+
+**After**
+
+> “The source of their abilities is irrelevant to your objectives. Focus on pressure, Mr. Kain. Not comprehension.” He had not asked the question she was answering.
+
+### 36. Chapter 17, line 305
+
+**Before**
+
+> “I know they must be removed. That is sufficient.” The rings lay still against the blotter.
+
+**After**
+
+> “I know they must be pushed. That is sufficient.” The rings lay still against the blotter.
+
+### 37. Chapter 17, line 309
+
+**Before**
+
+> “Excellent. I will contact you in forty-eight hours. The Heart will be functional. Your trap will be ready. The subjects will be eliminated.”
+
+**After**
+
+> “Excellent. I will contact you in forty-eight hours. The Heart will be functional. Your trap will be ready. The subjects will be tested.”
+
+### 38. Chapter 13, line 127
+
+**Before**
+
+> “Records suggest seven over the past three millennia. None in the last four hundred years. We thought the lineage was extinct.”
+
+**After**
+
+> “Records suggest seven over the past three millennia, we think. None in the last four hundred years. We thought the lineage was extinct.”
+
+### 39. Chapter 14b, line 179
+
+**Before**
+
+> “Your parents,” Bourn said, and for the first time she seemed to weigh each word before spending it, “were working with CADENS when they disappeared in Montana. Or rather, working adjacent to us. They were contractors. We sent them when our instruments picked up something we couldn’t explain. Montana was one of those. We were monitoring from a distance.”
+
+**After**
+
+> “It’s hard to answer definitively,” Bourn said, and for the first time she seemed to weigh each word before spending it. “No, they weren’t sent for the Seed. But yes, all cataclysm-derived objects are tied to the Seed. Your parents were working with CADENS when they disappeared in Montana. Or rather, working adjacent to us. They were contractors. We sent them when our instruments picked up something we couldn’t explain. Montana was one of those. We were monitoring from a distance.”
+
