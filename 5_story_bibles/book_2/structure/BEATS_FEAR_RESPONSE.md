@@ -291,6 +291,7 @@ Rests on (ruled): Leah investigates the assassination and helps uncover Kain's i
 3. PENTHOUSE ROOF, the squad mid-drill in the old suits. She hands the coffees round as they land and tells it in pieces, to whoever is in front of her. Ben, catching his breath: "That's a man complaining about overtime." Leah: "He tipped. Liars don't tip." Victor takes his cup last and looks at her like she hung the moon.
 4. They put it together fast, out loud, still moving: the chief cleared his own people off the hall, the chief took the hall back the morning after, the chief is on first names with Kain. Victor: "He didn't need a way into the room. It was his room." Nobody has an answer to the sealed room and nobody asks for one.
 5. Tess does not celebrate. It is her father they are happy about. She finishes the coffee, crushes the cup, and runs the line again, harder than anyone.
+5a. (The chief's invitation, ruled 2026-12-29 at move 19, moved here by Claude 2026-12-30 so it comes before the ball at 15; Joe: "ok so make it happen".) Mid-line, her phone goes. DAD. She declines it without breaking stride and takes the next gap. He leaves a voicemail anyway. CUT TO the chief setting his phone down on a desk, untroubled, and going back to signing things. She thinks ignoring him costs him something. It does not.
 6. STREET LEVEL, the same hour. Leta with a bullhorn and half the crowd she had last week. People cross the road to avoid the march. A woman pulls her child off the kerb as it passes. Every dog on the block is barking.
 
 ### Move 14: Ben follows the money — PROPOSED, laid out by Claude 2026-12-30, not ratified
@@ -304,9 +305,28 @@ Rests on (ruled): Ben's part of the investigation is following the money, throug
 5. PENTHOUSE ROOF, the squad mid-drill. He lands, peels the jacket off and drops it on the deck with the cheque on top. "Booked two days before. Paid by Kain." Leah does not say I told you so. She hands him a coffee. Now they have a cop's mouth and a cheque, and they are sure.
 6. Tess picks the jacket up, reads the back, and folds it. Her father pulled the police off; Kain paid for what replaced them. She puts it down neatly, which is worse than throwing it.
 
-### Before the ball: dinner at Tess's — NOT LAID OUT; Joe's scene, 2026-12-30 (B-0382)
+### Before the ball: dinner at Tess's — PROPOSED, laid out by Claude 2026-12-30, not ratified
 
-Joe: "Tess goes home--Leta joins her eventually. That scene can be conflated with Korede coming over for dinner--they discuss". This is the scene ruled on 2026-12-29 at move 20 ("after she, Leta, Korede discuss it, they view it as a chance to do some reconnaissance so she scrambles to accept the invite without seeming suspicious"), now needed before the ball at move 15. Holding place (Claude's): it sits here, after move 14 and before the ball. Not set: where the chief's invitation and her brush-off (ruled at move 19) now go. No beats yet.
+Joe (B-0382): "Tess goes home--Leta joins her eventually. That scene can be conflated with Korede coming over for dinner--they discuss". Ruled 2026-12-29: "after she, Leta, Korede discuss it, they view it as a chance to do some reconnaissance so she scrambles to accept the invite without seeming suspicious." Korede is her date (B-0194). Everything else below is Claude's.
+
+1. TESS'S KITCHEN, evening. She is cooking angrily, knife going. Her phone is on the counter playing the voicemail on speaker: her father, warm, easy. The policeman's ball, Saturday, a seat at his table, bring someone. She deletes it with a wet thumb and keeps chopping.
+2. Leta comes in hoarse from the bullhorn and drops onto a stool. Half the crowd of last week. Tess puts a spoon in her hand to taste. Then, at the stove, back turned: "My father wants me at the policeman's ball." Leta laughs until she sees Tess is not laughing.
+3. Korede arrives for dinner and is put to work laying the table. He hears it second-hand and stops with a fork in each hand: the chief, every commander, Kain's people, an open bar, and she has a ticket to the room they all talk in.
+4. Leta comes round to it slower, eating standing up. She does not like Tess on that man's arm. She likes not knowing less. "Go. Don't talk. Listen."
+5. THE SCRAMBLE. Tess has ignored him for days and just deleted the voicemail; now she has to say yes without it looking like anything. She drafts the text out loud, pacing with the phone, and the other two veto each one from the table: too nice, too sudden, since when do you say "lovely". What she sends in the end is three words about whether there is food.
+6. He answers in seconds: wonderful, and who is she bringing. Tess looks at Leta. Leta: not into a room full of the men who kettle her. They both look at Korede, mid-mouthful. Korede: "I don't own a suit."
+
+### Move 15: the policeman's ball — PROPOSED, laid out by Claude 2026-12-30, not ratified
+
+Rests on (ruled): the ball sits at move 15, where Kain moves to safety beside the Secretary of Defense and Chief Whitford; Tess is a guest and overhears a line that almost sounds like nonsense, which clicks later (B-0222, B-0166); she uncovers that the SecDef and her father are in cahoots (B-0161); something they say alludes to Bourn removing Ruth (B-0206); Korede is her date (B-0194); the narrative does not reveal the machinations, only the blindness of the people going through them (B-0211). Everything else below is Claude's.
+
+1. A HOTEL BALLROOM, dress uniforms, a band. Tess in a dress, Korede beside her in a borrowed suit a size too big. The chief sees her from across the room and comes straight over, delighted, arms out. He is a good host and a happy man.
+2. THE FATHER-DAUGHTER DANCE. He leads well. He asks about her life like a man who has missed her, and she fences, turning. Over his shoulder, each time they come round, she reads the head table: an empty chair, and a man with his own security who is not police. Her father, pleased: the Secretary of Defense, an old friend.
+3. Korede works the room with a plate, seventeen and invisible, phone in his breast pocket with the lens out. Cops ruffle his hair. One squints at him: he looks like that kid from the video. Korede, chewing: "I get that a lot."
+4. KAIN ARRIVES LATE inside a ring of the security outfit's jackets. Ben is one of them, on the door (holding pick, from move 14); he and Tess look through each other. Kain crosses the floor to applause and takes the empty chair, between the chief and the Secretary. He sits down like a man getting indoors out of weather.
+5. Tess takes Korede onto the floor and steers him, badly, toward the head table. In passes, between turns, she gets pieces of three men talking shop. One piece sounds like nonsense (the line itself is not set; Joe's to give). One is about Bourn's house guest not being a problem much longer. Neither means anything to her.
+6. What she can read is the two older men: her father and the Secretary finishing each other's sentences, a nickname, a hand on a shoulder. They have known each other a long time and they are in something together. Kain between them, raising a glass.
+7. THE STEPS OUTSIDE. Her father walks her to the door, kisses her forehead, says come to dinner. Heels off on the pavement. Korede: "Did we get anything?" Tess: "I don't know. Something that sounded like nonsense." She hands him the shoes and goes up a drainpipe in the dress. He takes the bus with the heels in his lap.
 
 ## The tearing (Eidolon's origin) — TWO PLACES (Joe 2026-12-30): a brief poetic prologue, under a page; AND these ten shots right after Geneva is shot ("sure. I'm sure we can massage it into place properly when we get there.")
 
