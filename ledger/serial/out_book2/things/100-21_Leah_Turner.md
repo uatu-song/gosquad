@@ -1,0 +1,25 @@
+# 100-21 Leah Turner: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## Rulings (17)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-21.2.r00.900.001 | B-0083, changed in part by B-0209 | Ruled | Move 3 (Nc3, the b1 knight) is someone taking up a position behind the marchers and watching over them: Ben up high with binoculars (Leah possibly the same idea at street level). | Ben Bukowski, The marchers |
+| 100-21.2.r00.900.002 | B-0123 | Ruled | Victor and Leah: an established romance is their line in Book 2. | Victor Hernandez |
+| 100-21.2.r00.900.003 | B-0124, series | Ruled | Leah is incapacitated in the riot in which Leta is killed, saving Korede. [That riot is in Book 3 by Joe's earlier words; reading.] | Korede Owolowo, Leta Owolowo |
+| 100-21.2.r00.900.004 | B-0126 | Ruled | What is causing people to change and become fear-driven is part of the investigation. The answer is not given at once as an alien entity; it has to be discovered. How and by whom is open (idea: Victor and Leah). | Eidolon's fear amplification, Victor Hernandez |
+| 100-21.2.r00.900.005 | B-0152 | Ruled | Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death. | Victor Hernandez, Harding Kain, Korede Owolowo, Leta Owolowo |
+| 100-21.2.r00.900.006 | B-0153 | Ruled | Victor: the romance with Leah, not tacked on; aim for crowd-pleasing. | Victor Hernandez |
+| 100-21.2.r00.900.007 | B-0166 | Ruled | At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone. | Tess Whitford, Ben Bukowski, Isaiah Bennett, The policeman's ball, The mini sun |
+| 100-21.2.r00.900.008 | B-0169 | Ruled | Victor and Leah became a couple only between Books 1 and 2. Book 1 shows their flirtation; the reader has not seen them together as a couple before Book 2. | Victor Hernandez |
+| 100-21.2.r00.900.009 | B-0170 | Ruled | The romance turns on a fear of commitment that comes from their line of work: they could lose each other in an instant. Leah is the skeptic about closer ties; she wants it but is too practical to indulge fully. Victor pushes for deeper commitment, romantic, caring and vulnerable. Her later incapacitation proves her right and devastates him. | Victor Hernandez |
+| 100-21.2.r00.900.010 | B-0172 | Ruled | Leah derives her self-value from being Battlea. She has a day job as a barista, is on a roller derby team, and squats in Ahdia's penthouse at Ahdia's invitation, which gives her self-esteem issues. | Ahdia Bacchus, Ahdia's penthouse |
+| 100-21.2.r00.900.011 | B-0173 | Ruled | In a nutshell: Leah treats it as casual sex; Victor wants more. | Victor Hernandez |
+| 100-21.2.r00.900.012 | B-0174 | Ruled | Leah and Ahdia are basically roommates; a late-night, slice-of-life scene between them goes in, carrying weight in subtle ways (how is not decided). | Ahdia Bacchus |
+| 100-21.2.r00.900.013 | B-0176, series | Ruled | Part of Ahdia's growth is becoming personally involved and invested in her teammates. She loves them for who they are to her but does not allow that love to come back to her; a defense mechanism that she and Leah mirror. | Ahdia Bacchus, The bathroom mirror |
+| 100-21.2.r00.900.014 | B-0189 | Ruled | Move 21, Eidolon's bait: Victor saves Leah by going through citizens. It is a cost the community director pays to prove to Leah that they won't lose each other. It eats him up afterwards and can follow him into Book 3. | Victor Hernandez, Eidolon |
+| 100-21.2.r00.900.015 | B-0193 | Ruled | In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175. | Ahdia Bacchus, Ruth Carter, The Go Squad |
+| 100-21.2.r00.900.016 | B-0205 | Ruled | Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover. | Ruth Carter, The Go Squad, Victor Hernandez, Leta Owolowo |
+| 100-21.2.r00.900.017 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, Leta Owolowo, Officer Webb |

@@ -79,6 +79,15 @@ occurrence is coded, so a count is a lookup.
 | 700 | Time placement |
 | 800 | Theme |
 
+## Book 2 while it is being rebuilt
+
+There are no finished pages, so nothing in Book 2 is a page count. `build_b2.py` numbers two other kinds of source, kept apart from pages in the code itself:
+
+- `100-P1.2.b01.600.002`: a ratified shot (b01 = beats for chapter 1). Tagged by hand in `tags/b2_beats.txt`.
+- `100-2.2.r00.900.014`: a ruling (concept 900; r00 = not tied to one chapter). Read live from the ledgers, so running it again takes in every new ruling. Replaced rulings are listed but not counted.
+- A person or thing new in Book 2 has a provisional number (P1, P2...). It gets its real number from the order of appearance on the finished pages.
+- `out_book2/BOOK_2_COUNTS.md` is the lookup; `out_book2/things/` has one document per thing.
+
 ## Calls made while coding Book 1 (change any of them and rebuild)
 
 - The Kain of chapters 23 to 28 is counted under Harding Kain, because the page calls him that. Forty-seven has his own number for the places chapter 30 speaks of him.

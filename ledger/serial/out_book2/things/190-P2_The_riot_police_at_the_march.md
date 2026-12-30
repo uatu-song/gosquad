@@ -1,0 +1,23 @@
+# 190-P2 The riot police at the march: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (7)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 190-P2.2.b01.210.001 | shot 1.9 | Looks | riot gear |  |
+| 190-P2.2.b01.600.001 | shot 1.9 | Acts | close the kettle |  |
+| 190-P2.2.b01.800.001 | shot 1.9 | Theme | the police line; the kettle closes | Institutions fail the people they serve |
+| 190-P2.2.b01.600.002 | shot 1.10 | Acts | on top of him | The marchers |
+| 190-P2.2.b01.800.002 | shot 1.10 | Theme | a marcher crushed under police | Institutions fail the people they serve |
+| 190-P2.2.b02.600.003 | shot 2.3 | Acts | hold a line |  |
+| 190-P2.2.b02.600.004 | shot 2.4 | Acts | scattered |  |
+
+## Rulings (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 190-P2.2.r01.900.001 | B-0091 | Ruled | Chapter 1 ends with the Go Squad appearing at Korede's most dire moment: alone, attacked and nearly killed by police in riot gear. | The Go Squad, Korede Owolowo |
+| 190-P2.2.r02.900.002 | B-0103 | Ruled | Chapter 2 ends with the squad's work done and the squad leaving; the protesters are able to escape detainment by the police in riot gear. | The Go Squad, The marchers |
+| 190-P2.2.r00.900.003 | B-0231 | Ruled | The riot police at the march are not issued guns. No firearms in the kettle scenes (chapters 1 and 2); riot gear only: shields, batons, and the like. | Caledonia Police (CCPD), The march, The kettle and the pile, Riot shields |

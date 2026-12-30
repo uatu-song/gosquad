@@ -1,0 +1,15 @@
+# 100-76 The Secretary of Defense: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## Rulings (7)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-76.2.r00.900.001 | B-0157 | Ruled | A Secretary of Defense character, also present in Book 1, needs an interaction with Bourn that makes the threat of the agency being shut down known. | Director Harriet Bourn |
+| 100-76.2.r00.900.002 | B-0161 | Ruled | At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots. | Tess Whitford, Chief John Whitford, The policeman's ball |
+| 100-76.2.r00.900.003 | B-0162 | Ruled | The Secretary of Defense and Chief Whitford being in cahoots is part of the conspiracy the squad's separate investigations coalesce into. | Chief John Whitford, The Go Squad |
+| 100-76.2.r00.900.004 | B-0206 | Ruled | Move 24 (placeholder): Bourn removes Ruth from CADENS (revokes her access, for her protection). Something SecDef and Chief Whitford say at the ball (23) alludes to that decision. | Director Harriet Bourn, Ruth Carter, Chief John Whitford, CADENS, The policeman's ball |
+| 100-76.2.r00.900.005 | B-0211 | Ruled | The conspiracy (Jericho, the Kains, SecDef, Whitford and the rest) is named for planning only. The narrative does not reveal the machinations; it shows the blindness of the characters being put through them. | Harding Kain, Dr. Jericho, Chief John Whitford |
+| 100-76.2.r00.900.006 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, Leta Owolowo, Officer Webb |
+| 100-76.2.r00.900.007 | B-0222 | Ruled | The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163. | Tess Whitford, Harding Kain, Chief John Whitford, The policeman's ball |

@@ -1,0 +1,24 @@
+# 810-P1 Fear response: fight, flight or freeze as fuel: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (7)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-P1.2.b01.800.001 | shot 1.1 | Theme | trying not to be scared | Korede Owolowo |
+| 810-P1.2.b01.800.002 | shot 1.8 | Theme | flight offered, most take it | The marchers |
+| 810-P1.2.b01.800.003 | shot 1.10 | Theme | under the pile | Korede Owolowo |
+| 810-P1.2.b02.800.004 | shot 2.3 | Theme | fight | The Go Squad |
+| 810-P1.2.b03.800.005 | shot 3.2 | Theme | freeze | Tess Whitford |
+| 810-P1.2.b03.800.006 | shot 3.5 | Theme | the line | Firas Bacchus |
+| 810-P1.2.b03.800.007 | shot 3.8 | Theme | the jump | Tess Whitford |
+
+## Rulings (4)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 810-P1.2.r00.900.001 | B-0188 | Ruled | The Go Squad are not immune or resistant to Eidolon; they should be terrified. Spitball, needing earlier setup: Firas's training in fear management (the fear a parkour master has to overcome, nearly a superpower), learned by each of them, is what lets them function. | Firas Bacchus, Eidolon's fear amplification, The Go Squad, Parkour and freerunning, Eidolon |
+| 810-P1.2.r00.900.002 | B-0190 | Ruled | Job: bring up Firas's training organically, with each squad member facing their fears; the flashbacks cannot be obviously about fear management. | Firas Bacchus |
+| 810-P1.2.r00.900.003 | B-0191 | Ruled | Firas's teaching on fear (Joe's wording, 'something like that'): fight, flight or freeze are all three usable as fuel. Planted early where it sounds like fortune-cookie nonsense; pays off when it becomes useful in the moment. | Firas Bacchus, Firas's line on fear |
+| 810-P1.2.r00.900.004 | B-0192 | Ruled | Working title for Book 2: Go Squad: Fear Response. | The Go Squad |

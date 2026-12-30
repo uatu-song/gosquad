@@ -1,0 +1,9 @@
+# 410-22 The community center, Old Caledonia: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## Rulings (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 410-22.2.r00.900.001 | B-0082, changed in part by B-0209 | Ruled | Move 2 (c4, the c-pawn) is the march, with Victor in it as a civilian. He is not centered and not identified as Go Squad; he is described only as the community center director (or whatever his day role is) taking part in the protest. | Victor Hernandez, The Go Squad, The march |

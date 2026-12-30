@@ -1,0 +1,37 @@
+# 100-22 Dr. Jericho: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## Rulings (29)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-22.2.r00.900.001 | B-0016 | Ruled | Geneva Windrow is shot early and killed; the shooter is Jericho | Geneva Windrow |
+| 100-22.2.r00.900.002 | B-0139 | Ruled | The true hidden hand of Book 2 is Raz Jericho, not Eidolon. The reader has no clue; for story structure he is the invisible hand. | Eidolon |
+| 100-22.2.r00.900.003 | B-0140 | Ruled | Jericho plays both sides. He has no loyalty to Kain or Bellatrix; he is an opportunist looking to become a god. | Harding Kain, Bellatrix |
+| 100-22.2.r00.900.004 | B-0141 | Ruled | Jericho's pieces in Book 2's game come from both colours: White's a-pawn (11.a3) and Black pieces that never act and survive. Reading to confirm: White a-pawn, Black b-pawn, Black f-pawn. Purpose: seed his later heel turn. |  |
+| 100-22.2.r00.900.005 | B-0142 | Ruled | Jericho may still have to appear in Book 2: mentioned in passing, or through an overt and seemingly helpful act. |  |
+| 100-22.2.r00.900.006 | B-0143 | Ruled | Eidolon is an agent of Bellatrix and Kain. Idea (maybe): Jericho is part of uncovering Eidolon. | Eidolon, Harding Kain, Bellatrix |
+| 100-22.2.r00.900.007 | B-0144 | Ruled | Jericho knows about the hyper seed and the temporalists from his field expertise, so he is the brief exposition source who describes Eidolon. | Eidolon's fear amplification, Eidolon |
+| 100-22.2.r00.900.008 | B-0151, changed in part by B-0163 | Ruled | Placeholders accepted: move 6 Geneva shot; 9-10 Bourn comes to Ruth; 11 suspicion on Tess (and Jericho's seeming help); 3, 14, 16 Ben follows the money; 13-16 the investigations merge; 12, 15, 17 Ahdia appears to go quiet; 23 and 30 Tess gets what she came for, then pays. | Ruth Carter, Ahdia Bacchus, Ben Bukowski, Tess Whitford, Director Harriet Bourn, Geneva Windrow |
+| 100-22.2.r00.900.009 | B-0185, changed in part by B-0221 | Ruled | Placeholder for 31 to 35: the squad sets a trap to eliminate Eidolon on a plan Jericho helps with (31); the mob, turned on the Go Squad, wrecks it (33); a line opens to the real Kain (34); Ruth takes it (35). To the reader the failure is not Jericho's intention or fault. | Ruth Carter, The Go Squad, Harding Kain, Eidolon |
+| 100-22.2.r00.900.010 | B-0198 | Ruled | No one 'finds' Eidolon as a discovery scene, least of all Ben, who is just following the money. It is Jericho who shares the entity's name and what is known about it. | Ben Bukowski, Eidolon |
+| 100-22.2.r00.900.011 | B-0200 | Ruled | Bourn hired Jericho after the end of Book 1 because he is an expert on the things CADENS deals with: cataclysms. | Director Harriet Bourn, CADENS |
+| 100-22.2.r00.900.012 | B-0211 | Ruled | The conspiracy (Jericho, the Kains, SecDef, Whitford and the rest) is named for planning only. The narrative does not reveal the machinations; it shows the blindness of the characters being put through them. | Harding Kain, Chief John Whitford, The Secretary of Defense |
+| 100-22.2.r00.900.013 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Ruth Carter, Harding Kain, Leta Owolowo, Eidolon |
+| 100-22.2.r00.900.014 | AR-0818, series | Ruled | Grand, self-serving ambition: to rule Earth, perhaps to usurp the Conclave. | The Conclave |
+| 100-22.2.r00.900.015 | AR-0819, series | Ruled | He is Faraz; revealed late in the arc. | Faraz Bacchus |
+| 100-22.2.r00.900.016 | CF-0751, series | Ruled | Dr. Raz Jericho is Faraz, the father. Revealed late in the series. | Faraz Bacchus |
+| 100-22.2.r00.900.017 | CF-0752, series | Ruled | Faraz returns as Dr. Raz Jericho. | Faraz Bacchus |
+| 100-22.2.r00.900.018 | CF-0753, series | Ruled | The Dr. Doom of this universe: grand ambition, wants to rule Earth, may usurp the Conclave. | The Conclave |
+| 100-22.2.r00.900.019 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | CADENS, FAERIS, Geneva Windrow |
+| 100-22.2.r00.900.020 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), CADENS, FAERIS, Geneva Windrow |
+| 100-22.2.r00.900.021 | OG-0014, series | Ruled | Jericho may aim to usurp it. | The Conclave |
+| 100-22.2.r00.900.022 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS |
+| 100-22.2.r00.900.023 | TM-0012, series | Ruled | In every timeline it is Faraz, as Jericho, who has Geneva shot. | Faraz Bacchus, Geneva Windrow |
+| 100-22.2.r00.900.024 | T-0644, series | Ruled | Faraz's present-day identity is withheld. 'Dr. Jericho could be a returning Faraz' is a maybe, NOT ratified ('That could be a reveal, I don't know'). | The parents' disappearance in Montana, Faraz Bacchus |
+| 100-22.2.r00.900.025 | T-0680, series | Ruled | Jericho is the series' Dr. Doom and wants to rule Earth. The reason (something about Earth that lets him usurp the Conclave) is a 'maybe'. Joe writes the name 'Dr. Raz Jericho'. Must tie to the Faraz question (a lean, uncoded). | Jericho ambition, Faraz Bacchus, The Conclave |
+| 100-22.2.r00.900.026 | T-0684 | Ruled | The shooter is Jericho. The tech signature at the nest is FAERIS teleportation, reached through his CADENS post. Answers the question left open in Sept 2026 (#16, who fielded the tech). | Geneva assassination, CADENS, FAERIS |
+| 100-22.2.r00.900.027 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, CADENS |
+| 100-22.2.r00.900.028 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, CADENS |
+| 100-22.2.r00.900.029 | Y-0074 | Ruled | It recurs only because Faraz/Raz chooses it each time | Faraz Bacchus |

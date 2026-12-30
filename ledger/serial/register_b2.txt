@@ -1,0 +1,48 @@
+# Things Book 2's rulings and beats bring in. Same columns as register.txt. A line starting + adds names to a Book 1 thing, for rulings only.
+korede|100|Korede Owolowo|CHR-KOREDE|Korede
+leta|100|Leta Owolowo|CHR-LETA|Leta
+geneva|100|Geneva Windrow|CHR-GENEVA|Geneva
+diana|100|Diana (Ahdia Prime)|CHR-DIANA CHR-AHDIA-PRIME|Diana/Ahdia Prime/Ahdia-Prime/Prime
+webb|100|Officer Webb|CHR-WEBB|Webb
+isaiah|100|Isaiah Bennett|CHR-ISAIAH|Isaiah
+puller|100|The riot cop kicked half a block||
+eidolon|195|Eidolon|CHR-EIDOLON|Eidolon
+helminth|195|The Helminth|CHR-HELMINTH|Helminth
+marchers|190|The marchers||marchers/protesters
+riotpolice|190|The riot police at the march||riot police/riot gear
+march|710|The march||the march
+secondmarch|710|The second march and riot||second march/Another march
+ball|710|The policeman's ball||policeman's ball/the ball
+kettle|710|The kettle and the pile||kettle/pile
+koredephone|330|Korede's phone and stream||stream
+tessoldphone|330|Tess's phone, years ago||
+bathroom|420|The bathroom mirror||mirror
+marchroute|410|The march route, worst-off blocks to gentrified||
+marchstreet|410|The street where the police line closes||
+oldroof|410|The rooftop gap in the flashback||
+riotshields|360|Riot shields||shields
+riotbatons|313|Riot batons||
+palmbutton|220|The battlesuit palm button||palm button/The button
+fearresponse|810|Fear response: fight, flight or freeze as fuel||fight, flight/Fear Response/fear management
+leadership|810|What makes for good leadership||leadership
+firasline|710|Firas's line on fear||fortune cookie/fortune-cookie/his line
+miniSun|260|The mini sun|LOC-FUSION-REACTOR|mini sun/mini-sun
+conclave|530|The Conclave|ORG-CONCLAVE|Conclave/conclave
+exile|460|Exile Island|LOC-EXILE-ISLAND MEC-EXILE-ISLAND|Exile Island/the island/island show
+mcc|440|The MCC|LOC-MCC ITM-MCC|MCC
+between|470|The Between|LOC-THE-BETWEEN MEC-THE-BETWEEN|The Between
+dictators|730|The disappearing dictators||dictators/despots
+million|710|The million views||million views
+elect|710|The election||election
++squad||||the squad/The squad
++kain||||Kains
++secdef||||SecDef
++jericho||||Raz
++cr7||||treatments
++kainclones||||avatar clones/clone factory/decoy/decoys
++faeris||||FAERIS
++ryu||||Ryu
++firasgone||||late Firas
++leah||||Battlea
++whatif||||what if
++grief||||grief/grieve

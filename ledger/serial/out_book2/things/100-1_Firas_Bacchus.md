@@ -1,0 +1,36 @@
+# 100-1 Firas Bacchus: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (9)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-1.2.b03.800.001 | shot 3.1 | Theme | the whole chapter, Firas alive | Grief and how to carry it |
+| 100-1.2.b03.400.001 | shot 3.4 | Speaks | asks what she's filming |  |
+| 100-1.2.b03.500.001 | shot 3.4 | Relationship |  | Tess Whitford |
+| 100-1.2.b03.600.001 | shot 3.4 | Acts | walks back and stands beside her |  |
+| 100-1.2.b03.400.002 | shot 3.5 | Speaks | fight, flight or freeze as fuel |  |
+| 100-1.2.b03.800.002 | shot 3.5 | Theme | the line | Fear response: fight, flight or freeze as fuel |
+| 100-1.2.b03.300.001 | shot 3.6 | Uses ability |  | Parkour and freerunning |
+| 100-1.2.b03.600.002 | shot 3.6 | Acts | laughs and jumps back |  |
+| 100-1.2.b03.800.003 | shot 3.6 | Theme | leaves her to it | You don't have to fix things for others |
+
+## Rulings (14)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-1.2.r00.900.001 | B-0130 | Ruled | Running thread: with Ahdia out of commission the Go Squad has to go back to basics, relearning what made them who they were before the powers, and reflecting on the late Firas, who haunts Ruth specifically while the rest of the team grieve too. | The Go Squad, Ruth Carter, Ahdia Bacchus, Grief and how to carry it, Firas goes into the singularity |
+| 100-1.2.r00.900.002 | B-0188 | Ruled | The Go Squad are not immune or resistant to Eidolon; they should be terrified. Spitball, needing earlier setup: Firas's training in fear management (the fear a parkour master has to overcome, nearly a superpower), learned by each of them, is what lets them function. | Eidolon's fear amplification, The Go Squad, Parkour and freerunning, Eidolon, Fear response: fight, flight or freeze as fuel |
+| 100-1.2.r00.900.003 | B-0190 | Ruled | Job: bring up Firas's training organically, with each squad member facing their fears; the flashbacks cannot be obviously about fear management. | Fear response: fight, flight or freeze as fuel |
+| 100-1.2.r00.900.004 | B-0191 | Ruled | Firas's teaching on fear (Joe's wording, 'something like that'): fight, flight or freeze are all three usable as fuel. Planted early where it sounds like fortune-cookie nonsense; pays off when it becomes useful in the moment. | Fear response: fight, flight or freeze as fuel, Firas's line on fear |
+| 100-1.2.r00.900.005 | B-0209, changed in part by B-0213 | Ruled | Moves 2, 3, 4 (placeholder): flashbacks to the Go Squad's origins under Firas, near chapter 2. Replaces the march moments placed there (B-0082, B-0083, B-0085), which live in move 1. | The Go Squad, The march |
+| 100-1.2.r00.900.006 | B-0213 | Ruled | The Firas flashbacks on moves 2, 3 and 4 are not told in a block near the start. They can be mixed in later in the book, each placed at an organic spot where a flashback makes sense. |  |
+| 100-1.2.r00.900.007 | B-0214 | Ruled | One of the three Firas flashbacks (moves 2, 3, 4) stays early, near chapter 2. The other two are placed later at organic spots (B-0213). |  |
+| 100-1.2.r00.900.008 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, Leta Owolowo, Officer Webb |
+| 100-1.2.r00.900.009 | B-0220 | Ruled | What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening. | Eidolon's fear amplification, Ruth Carter, The Go Squad, Firas's line on fear |
+| 100-1.2.r03.900.010 | B-0234 | Ruled | Chapter 3 is a flashback that segues from the end of chapter 2 (Korede's million views). It is the one Firas flashback kept early (B-0214). | Korede Owolowo, The million views |
+| 100-1.2.r03.900.011 | B-0235 | Ruled | Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | Tess Whitford, Korede Owolowo, Firas's line on fear |
+| 100-1.2.r00.900.012 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Ahdia Bacchus, Bellatrix |
+| 100-1.2.r00.900.013 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Grief and how to carry it, Exile Island |
+| 100-1.2.r00.900.014 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Grief and how to carry it |

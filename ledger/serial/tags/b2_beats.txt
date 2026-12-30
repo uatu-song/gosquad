@@ -1,0 +1,33 @@
+# Book 2, shots Joe ratified or had codified (BEATS_FEAR_RESPONSE.md). Beats, not pages. Theme tags are the Book 2 thread's readings.
+# Shots 2.4 to 2.7 don't say which squad member it is, so they are coded to the squad and to the Book 1 power that matches.
+1.1 korede,bathroom act talks himself up; korede feel trying not to be scared; bathroom use; clock when midday; korede,fearresponse theme trying not to be scared; korede,avoid theme talking himself up and it isn't working
+1.2 korede act bargains about not going; bathroom use; korede,avoid theme "It isn't his problem"
+1.3 leta act waits at the door; leta say "Ready to go, little brother."; leta,korede bond sister and brother; march setup she is organizing it; korede act goes because of her; leta,ordinary theme organizing it is why he goes
+1.4 march use a big crowd; marchers act march; leta act at the front; leta,ordinary theme the crowd, Leta at the front
+1.5 korede,koredephone use streams himself; korede say talks about the Go Squad, on-camera voice; squad use talked about; korede,squad bond a fan; korede,hope theme a fan on his stream
+1.6 victor act walks beside him; victor fact known to Korede only as a community center director; korede say brings up the Go Squad, off-camera voice; victor say acts like he has no idea; korede,victor bond; secretid use; victor,secrets theme acts like he has no idea what the kid means; koredephone use put down
+1.7 marchroute,caledonia look the worst-off blocks, then the gentrified ones; march use; clock when hours, midday toward evening; caledonia,instfail theme the worst-off blocks, then the gentrified ones
+1.8 leta act stops the march a mile out; leta say "Now's your chance to leave."; marchers act most leave; korede act stays; marchers,fearresponse theme flight offered, most take it; korede,avoid theme stays while the crowd thins; marchers,ordinary theme the ones who stay
+1.9 riotpolice act close the kettle; riotpolice look riot gear; kettle use; marchstreet use; clock when evening; riotpolice,instfail theme the police line; the kettle closes
+1.10 korede body crushed, can't breathe; korede feel thinks this is it; kettle use; riotpolice,marchers act on top of him; korede,fearresponse theme under the pile; riotpolice,instfail theme a marcher crushed under police
+1.11 tess act pulls him out; korede body disoriented; motto use "No better place!"; korede,hope theme a hand pulls him out
+2.1 motto use "No better time!"; korede act looks up from the ground; korede,hope theme he looks up
+2.2 tess,teleport able suddenly elsewhere, twice; korede act watches; kettle use; tess,secrets theme the source of the powers is hidden; ahdia,bodycost theme paying for it unseen; ahdiahelped use
+2.3 squad act attack the police line; riotpolice act hold a line; squad,fighting able; squad,instfail theme the shot holds on it; squad,fearresponse theme fight
+2.4 squad,leap able drops from far too high; riotpolice act scattered; squad,secrets theme the drop from far too high; ahdia,bodycost theme paying for it unseen; ahdiahelped use
+2.5 squad,charge able arrives at a speed nobody runs; squad act battle cry; squad,secrets theme the speed nobody runs; ahdia,bodycost theme paying for it unseen; ahdiahelped use
+2.6 squad,fighting able one kick, perfect form; puller body lands half a block away; riotshields use; squad,secrets theme the kick; ahdia,bodycost theme paying for it unseen; ahdiahelped use
+2.7 callouts able calls it from above; squad act move before the words finish
+2.8 kettle use breaks; marchers act pour out; marchers,ordinary theme the kettle breaks
+2.9 squad act leave, no speech and no pose; squad,ordinary theme no credit taken
+2.10 korede,koredephone use checks his stream; million use; korede,hope theme a million views; korede,watched theme the whole thing went out on his stream
+3.1 koredephone,tessoldphone use match cut, one counter to another; tessoldphone look reading 12; clock when years ago; firas,grief theme the whole chapter, Firas alive
+3.2 tess feel stuck at the gap; tess fact new to the squad; tess,tessoldphone use; oldroof use; clock when night; tess,fearresponse theme freeze; tess,avoid theme standing there a while
+3.3 squad act wait across the gap; oldroof use; squad,nofix theme nobody calls to her
+3.4 firas act walks back and stands beside her; firas say asks what she's filming; firas,tess bond
+3.5 tess say says she can't, calls it a fortune cookie; firas say fight, flight or freeze as fuel; firasline setup; firas,fearresponse theme the line
+3.6 firas act laughs and jumps back; firas,parkour able; firas,nofix theme leaves her to it
+3.7 tess act pockets the phone, still recording; tess,tessoldphone use; tess body breathing; tess,avoid theme alone with it
+3.8 tess,parkour able jumps, heard not seen; oldroof use; tess,fearresponse theme the jump; tess,avoid theme the jump
+3.9 tess,tessoldphone use the dark and her own yell; tess,tesspost act posts it anyway; tess,hope theme the first post
+3.10 tessoldphone use the counter goes from 12 to 13; tess,hope theme the first post
