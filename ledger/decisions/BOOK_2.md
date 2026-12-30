@@ -271,3 +271,11 @@ Ahdia answers, "I'm saying it out loud to see if it sounds less insane." A eyes 
 **Ruled:** The Book 1 recap in the debate, Joe's sequence after his edit: Ahdia's 'Previously, on Go Squad' line; Tess: 'Who are you explaining this to? We were all there.'; Ahdia answers: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' The line 'Somebody might've missed it.' is dropped.
 
 **Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA, ARCS:CHR-TESS; replaces B-0306
+
+## 2026-12-30: The tearing as a prologue (leaning) (B-0308)
+
+**Joe, verbatim:** "I think if it's a brief prologue, less than a page, it could work. Poetic more than descriptive."
+
+**Ruled:** Joe thinks the tearing could work as a brief prologue to Book 2: less than a page, poetic more than descriptive. Leaning, not final. Open: whether this replaces the after-shooting chapter (B-0287) or is a short version in addition to it.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-BELLATRIX; amends B-0287
