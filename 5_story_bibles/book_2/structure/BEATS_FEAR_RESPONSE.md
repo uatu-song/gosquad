@@ -239,9 +239,10 @@ Rests on: the squad goes back to basics with Ahdia out; Firas haunts Ruth; Kain 
 6e. They train (Joe). On the old floor, with all of that looking at them. SETUP (Joe): the Academy is planted here to pay off later in this book or a following one; the payoff is its reopening (Joe: "reopening"); where and when is not set.
 7. Afterward. The squad leaves. Bourn does not reveal herself to them; she waits until they are gone (Joe 2026-12-30). Ruth lingers behind, alone on the old floor, and goes into the office.
 8. FIRAS'S OFFICE. Bourn is waiting for her there (Joe: "Bourn herself"). The filing cabinet, the dagger on it, and the Director of CADENS standing beside them in the coat she wore backstage. The crossed-out page from Geneva's speech comes out of the coat, in a sleeve.
-9. Bourn says it plain: whoever did it left nothing, and people who leave nothing work somewhere like where she works. She cannot ask her own floor. It is why she is saying it here and not in her office. She is asking a doctor with a reason to be in the building once a week: Ms. Bacchus's physician, in about her care.
-10. Ruth asks what she is looking for. Bourn does not know. Anyone who looks at her too long, or not at all.
-11. Ruth says yes too fast, and both of them notice. It is the first decision she has made as the one leading, and she made it alone, in his office, with his dagger in the corner of her eye.
+9. Bourn is asking for help (Joe 2026-12-30). She says it plain: whoever did it left nothing, and people who leave nothing work somewhere like where she works. She cannot ask her own floor. It is why she is saying it here and not in her office.
+10. Ruth wonders why she should (Joe). She does not owe CADENS anything, and she says so.
+11. Bourn makes her case (Joe): it doesn't stop with Geneva. Nobody has any idea who can do what with possible access to CADENS tech and resources. Everyone is in danger.
+12. What she wants: a doctor with a reason to be in the building once a week, as Ms. Bacchus's physician, in about her care. Ruth asks what she would be looking for. Bourn does not know. Anyone who looks at her too long, or not at all. (Ruth's answer is not set here; she is inside the building at move 10.)
 
 ### Move 10: Ruth goes inside CADENS — laid out by Claude 2026-12-30; RATIFIED PROVISIONALLY by Joe 2026-12-30 ("okay ratify 8 to 11 provisionally"), B-0354: holds the place, expected to change (no action or new parkour in it yet)
 

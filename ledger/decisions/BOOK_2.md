@@ -625,3 +625,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** At the Academy Bourn does not reveal herself to the rest of the squad. She waits until they leave. Ruth lingers behind and goes into the office, and Bourn is waiting for her there.
 
 **Filed:** ARCS:CHR-BOURN, ARCS:CHR-RUTH; amends B-0365
+
+## 2026-12-30: Move 9: Bourn asks for help and has to make her case (B-0368)
+
+**Joe, verbatim:** "Bourn is asking for help, Ruth wonders why she should, Bourn makes a case, it doesn't stop with Geneva. We have no idea who can do what with possible access to CADENS tech and resources. Everyone is in danger."
+
+**Ruled:** In Firas's office Bourn is asking for help. Ruth wonders why she should. Bourn makes a case: it doesn't stop with Geneva; nobody has any idea who can do what with possible access to CADENS tech and resources; everyone is in danger. This replaces Claude's line that Ruth says yes too fast.
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-RUTH
