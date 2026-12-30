@@ -1750,3 +1750,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The news that Webb is not indicted breaks during the march. It invites even more mob fear: citizens feeling unsafe and unprotected because of the ruling. Given in answer to laying the rest of the book (moves 21 to 36) across one day with one march, which stands as the holding shape. When in the day the news breaks is not placed.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0521
+
+## 2026-12-30: To do when it is time: seed the missing dictators and the ongoing Webb trial through the book (B-0523)
+
+**Joe, verbatim:** "So when it's time we have to seed the dictators going missing alongside the ongoing Webb trial"
+
+**Ruled:** SETUP work to do when it is time (not now): seed two running background threads through Book 2's beats. (1) SETUP: dictators going missing. PAYOFF: Ruth finds Ahdia asleep with the island show on (ending). (2) SETUP: the ongoing Webb trial. PAYOFF: the ruling that he is not indicted breaks during the march (B-0522).
+
+**Filed:** book-level; amends B-0522

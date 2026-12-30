@@ -503,6 +503,8 @@ Open: Ryu's and Ruth's lines are Joe's to give. Whether the theft sits here or a
 
 Joe: "It should just be one march. can the rest of the way be part of one day?" Laid across one day by Claude at his ask; he answered inside it, so it holds. Morning: 21. Midday, the squad off the street: 22 to 26. Evening: 27 to 30. Night at TRIOMF headquarters: 31 to 34, then 35 to 36. The news that Webb is not indicted "Breaks during the march. It invites even more mob fear, citizens feeling unsafe and unprotected due to the ruling." (B-0522; when in the day is not placed.)
 
+TO SEED WHEN IT IS TIME (Joe, B-0523): "we have to seed the dictators going missing alongside the ongoing Webb trial". Two background threads to plant through the earlier beats: the missing dictators (pays off at the ending, the island show) and the Webb trial (pays off when the ruling breaks during the march). Not placed yet.
+
 ### Move 21: the march sets off, and the people beside them turn — shots laid out by Claude 2026-12-30 from Joe's pieces; PROPOSED, not ratified
 
 What it means: the squad's whole job is helping people, and this morning the people they help, and the two people Tess loves outside the squad, turn on them. Shots, no prose. Joe's pieces are marked; the rest are Claude's holding picks. (Claude's earlier street version of this move is withdrawn: Joe made it the march.)
