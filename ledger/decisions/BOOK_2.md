@@ -1670,3 +1670,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Tess's line to her drone at move 19 is Joe's, replacing Claude's ('She's fine. It's one night.'): "She'll be fine, we'll be right back, we have to [whatever reason she feels compelled to peel away]". The bracket is his placeholder; the reason is not written. SETUP for Tess realizing she failed Ruth (B-0511).
 
 **Filed:** ARCS:CHR-TESS, CHAPTERS:CH-2-19; amends B-0469
+
+## 2026-12-30: Move 20 ratified (B-0513)
+
+**Joe, verbatim:** "I'll give them when it's time. ratify, move on"
+
+**Ruled:** Move 20 (Eidolon takes Ruth inside CADENS; ten shots) is ratified as laid out. Ryu's and Ruth's lines there are Joe's to give when it is time. Claude's holding picks inside stay marked.
+
+**Filed:** ARCS:CHR-RUTH, CHAPTERS:CH-2-20

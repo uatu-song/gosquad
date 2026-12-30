@@ -481,7 +481,7 @@ Rulings B-0242 to B-0244: the scene exists; Bellatrix may appear on the page; th
 9. She closes a shape with too many sides around it and holds out a scrap of fear. It refuses. She waits. It feeds.
 10. Back to the same window. The hands are shaking again, and this time they're checking the lock. Above the city the haze isn't clearing any more.
 
-### Move 20: Eidolon takes Ruth inside CADENS — shots laid out by Claude 2026-12-30 from Joe's shape; PROPOSED, not ratified
+### Move 20: Eidolon takes Ruth inside CADENS — shots laid out by Claude 2026-12-30 from Joe's shape; RATIFIED by Joe 2026-12-30 ("I'll give them when it's time. ratify, move on"), B-0513
 
 What it means: the one person the drone was shielding is alone in the building, and the thing that has been working on everyone else there reaches her. Shots, no prose. Joe's pieces are marked; the rest are Claude's holding picks.
 
@@ -497,6 +497,25 @@ What it means: the one person the drone was shielding is alone in the building, 
 10. Ruth alone. Leah asleep with her knee braced. Ahdia's door closed. She says their names into the room and nobody is there (Joe). Her hand stays on the pocket.
 
 Open: Ryu's and Ruth's lines are Joe's to give. Whether the theft sits here or at move 22.
+
+### Move 21: the people Victor and Ben came to help turn on them — shots laid out by Claude 2026-12-30 from Joe's shape; PROPOSED, not ratified
+
+What it means: the squad's whole job is helping people, and tonight the people they help try to kill them. Tess, who walked away from Ruth, is the one who has to come back. Shots, no prose. Joe's pieces are marked; the rest are Claude's holding picks.
+
+Reading (Claude's, say if wrong): this is NOT a march. Joe: "There are one too many march scenes" (B-0497). The march on TRIOMF headquarters (B-0509), Leta and Korede turning on Tess (B-0508) and Leta's mention of it to Tess (B-0496) are read as belonging to the climax march.
+
+1. A STREET in one of the marchers' neighbourhoods, night. TRIOMF Security on the corner (ratified at 19: they were sent into these neighbourhoods). Guards are turning people out of a building onto the pavement. Old people, kids, bags.
+2. Victor and Ben on the roofline above, suited, on patrol (Joe). Ben does not want to go down: it is not their fight and it is what Kain wants filmed. Victor is already going.
+3. They land between the guards and the residents. The guards back off too easily. They step away and leave the two of them standing in the crowd.
+4. The residents look at the masks. A woman pulls her child behind her. Somebody says the word Kain used at the podium. Victor has his hands up, open, talking.
+5. The first bottle. Then hands. The people they stepped in for close on them (Joe: "Victor and Ben get attacked by civilians they're trying to help").
+6. They will not hit back. Ben covers a kid who has been knocked down in the crush and takes it on his back. Victor goes under. This is how two people who can throw a car nearly die (Joe: "They almost die.").
+7. LETA AND TESS'S APARTMENT. Leta asleep inside. Tess alone on the fire escape with her phone: somebody on that street is streaming it. She watches Victor go under. She looks through the window at Leta, then up, at the drone waiting above her (Joe: "Tess finally gets her head right"). Leta sees and hears none of it.
+8. THE STREET. Smoke, then the dark the squad works in. Tess and her drone, in the middle of it. The drone goes straight over Victor and Ben and holds there, and the crowd nearest them slows, blinks, steps back (Joe, B-0511: it can prevent Eidolon infecting someone it protects).
+9. Tess watches it do that. She understands what it would have been doing over Ruth (Joe, B-0511: "making Tess realize how she failed Ruth". PAYOFF of the drone leaving Ruth at 19; placed here by Claude).
+10. She gets them out (Joe: "save them, bring them all back to the penthouse"). The street is left with the guards walking back in and a crowd that does not know what it just did.
+
+Open: what Ben and Victor say on the roof is Joe's to give.
 
 ## Ruth's journey from move 20 to the end — LOCKED by Joe 2026-12-30 (B-0504: "okay so that should lock in Ruth's journey for the rest of the way.")
 
