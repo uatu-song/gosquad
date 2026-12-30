@@ -1712,3 +1712,9 @@ Claude's chapter 2 shots left each power unnamed.
 **Joe, verbatim:** "You need to read up on their powers established in book 1. They would have added moves to their repertoire since then now that they openly collaborate with ahdia"
 
 **Coded:** BOOKS B-0225. Read for it: Book 1 ch16 page (triggers, mechanism); other chapters from THREADS rows.
+
+## 2026-12-29 (evening): Book 2 powers are signaled by a palm button on the battlesuits
+
+**Joe, verbatim:** "For this book the powers are now signaled using a palm button they all have on their battle suits. All it is is a light that triggers on the monitor that indicates for ahdia to respond to by teleporting using a Faeris drone to their location and then back."
+
+**Coded:** BOOKS B-0226. Stands beside T-0604/T-0605 (Ahdia works from the MCC; Tess works alone with her own FAERIS).
