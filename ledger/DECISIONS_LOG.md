@@ -1654,3 +1654,9 @@ Claude had listed "what Firas left them" (the rook that never moves, decisive at
 **Joe, verbatim:** "1. Wisdom. The fortune cookie message. Does that fit?"
 
 A question, no row yet. Refers to Firas's line, B-0191.
+
+## 2026-12-29 (evening): Leta is Black, of Nigerian descent
+
+**Joe, verbatim:** "Leta is also black. Nigerian descent."
+
+**Coded:** BOOKS B-0218.
