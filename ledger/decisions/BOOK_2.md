@@ -1043,3 +1043,11 @@ This can be a reversal of book 1 where Leah is wearing a dress to infiltrate and
 **Ruled:** The roundup uses some of the better known extreme police tactics: the sonic device that just blasts noise (a sound cannon; the real device is the long range acoustic device, LRAD) and tear gas.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0419
+
+## 2026-12-30: Move 17: what the roundup means for Leah (B-0421)
+
+**Joe, verbatim:** "This works because symbolically she moves from the moderate white to the person getting actively involved, but also getting stomped up with the rest of them."
+
+**Ruled:** The roundup works because symbolically Leah moves from the white moderate to the person getting actively involved, and also gets stomped with the rest of them.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0419
