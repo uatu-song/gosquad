@@ -25,3 +25,19 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The TV line at 9:16 calling Kain a potential sitting President is better removed. If it stayed it would not be a disaster, since pundits float celebrities as nominees and it need not be taken seriously. Page not yet changed.
 
 **Filed:** ARCS:CHR-KAIN
+
+## 2026-12-29: ch17 bargain (B-0249)
+
+**Joe, verbatim:** "Go with the seed itself for ch 17. As for the epilogue, propose something foreboding, something like "I'm not done with you yet, Kain," over the image of a clone factory."
+
+**Ruled:** In chapter 17 the voice on the phone bargains with the Hyper Seed itself as what Kain wants, replacing 'You wish to win your campaign.' Page not yet changed.
+
+**Filed:** ARCS:CHR-KAIN, REL:CHR-BELLATRIX+CHR-KAIN
+
+## 2026-12-29: epilogue closing instruction (B-0250)
+
+**Joe, verbatim:** "Go with the seed itself for ch 17. As for the epilogue, propose something foreboding, something like "I'm not done with you yet, Kain," over the image of a clone factory."
+
+**Ruled:** The epilogue's 'Focus on the election. Win the presidency.' is to be replaced by something foreboding, along the lines of "I'm not done with you yet, Kain," over the image of a clone factory. Wording to be proposed; page not yet changed.
+
+**Filed:** ARCS:CHR-KAIN, REL:CHR-BELLATRIX+CHR-KAIN
