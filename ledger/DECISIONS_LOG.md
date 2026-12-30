@@ -1718,3 +1718,11 @@ Claude's chapter 2 shots left each power unnamed.
 **Joe, verbatim:** "For this book the powers are now signaled using a palm button they all have on their battle suits. All it is is a light that triggers on the monitor that indicates for ahdia to respond to by teleporting using a Faeris drone to their location and then back."
 
 **Coded:** BOOKS B-0226. Stands beside T-0604/T-0605 (Ahdia works from the MCC; Tess works alone with her own FAERIS).
+
+## 2026-12-29 (evening): Korede does not see Ahdia in chapter 2
+
+Claude had proposed that Korede sees a sixth person appearing at squad members' shoulders.
+
+**Joe, verbatim:** "No to korede seeing ahdia"
+
+**Coded:** BOOKS B-0227.
