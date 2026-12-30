@@ -1566,3 +1566,19 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Joe's judgment on the map as it stands (opening march, move 17 roundup at a demonstration, the proposed march at moves 20-21, the climax march and riot at 31-34): one too many march scenes. Which one goes or changes is not ruled.
 
 **Filed:** book-level
+
+## 2026-12-30: Rethink what follows Ruth's infection; she comes out of it after a few moves (B-0498)
+
+**Joe, verbatim:** "Maybe but I feel like we need to rethink what happens after Ruth is infected. She should come out of it after a few moves, closer to the climax"
+
+**Ruled:** What happens after Ruth is infected at move 20 needs rethinking. She should come out of Eidolon's hold after a few moves, closer to the climax. (Whether the march at 20-21 stays a march: 'Maybe'.) When exactly she comes out is not placed.
+
+**Filed:** ARCS:CHR-RUTH; amends B-0491
+
+## 2026-12-30: Move 24: Bourn removing Ruth from CADENS is dropped; the infection is the consequence (B-0499)
+
+**Joe, verbatim:** "24 is weird and slightly redundant. What's the point of this? / She's been infected. That's now the consequence"
+
+**Ruled:** The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-BOURN; replaces B-0206
