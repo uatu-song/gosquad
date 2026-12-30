@@ -147,3 +147,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** The baseline language for describing parkour is set and written into 1_writing_guides/Parkour_Guide.md section 6a: verbs sorted by phase of a move, verbs to retire (performed, executed, did, proceeded to), four ways to chain clauses (trailing verbs, preposition chain, hand-off, the stop), and a worked passage from the first clip. Joe may spice it up with something clever later. Flips are allowed, as in the clip.
 
 **Filed:** book-level
+
+## 2026-12-30: CADENS people do not wear badges (B-0363)
+
+**Joe, verbatim:** "The badge... I just don't think he'd be wearing a CADENS badge. They're like the CIA, not beat cops."
+
+**Ruled:** Ryu would not be wearing a CADENS badge. CADENS is like the CIA, not beat cops: its people do not go around with visible badges.
+
+**Filed:** ARCS:CHR-RYU
