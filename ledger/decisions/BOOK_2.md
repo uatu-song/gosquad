@@ -1542,3 +1542,27 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Conditional: Kain, as a public taunt or dare, is the one who first puts 'unmask' on the table (ironic, since Ruth later takes it). Joe: it works as long as it fits. Where and how it is said is not placed. Jericho's part (telling Ruth why it would work) stands from B-0492.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0492
+
+## 2026-12-30: Moves 20-21: Victor and Ben are overwatch for another Isaiah Bennett march (B-0495)
+
+**Joe, verbatim:** "Let's say that Victor and Ben are serving as overwatch for another Isaiah Bennett march organized by Leta and Tess and Korede are by her side,. Does that track?"
+
+**Ruled:** Holding ('Let's say'): Victor and Ben serve as overwatch for another Isaiah Bennett march organized by Leta. Tess and Korede are by Leta's side. Joe asked whether it tracks; Korede's presence is shown to him against the earlier ruling that his last Book 2 scene comes after the ball, and awaits his word.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-BEN, ARCS:CHR-LETA, ARCS:CHR-TESS, ARCS:CHR-KOREDE; amends B-0472
+
+## 2026-12-30: SETUP: Leta mentions the coming march to Tess beforehand (B-0496)
+
+**Joe, verbatim:** "This march may need a SETUP, mentioned by Leta to Tess in one of their interactions."
+
+**Ruled:** SETUP (stated by Joe as such): the Isaiah Bennett march of moves 20-21 may need a setup, mentioned by Leta to Tess in one of their interactions. PAYOFF: the march itself, where Victor and Ben are overwatch and civilians turn on them (B-0495, B-0472). Which Leta and Tess interaction carries it is not placed.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS, REL:CHR-TESS+CHR-LETA; amends B-0495
+
+## 2026-12-30: There is one too many march scenes (B-0497)
+
+**Joe, verbatim:** "There are one too many march scenes"
+
+**Ruled:** Joe's judgment on the map as it stands (opening march, move 17 roundup at a demonstration, the proposed march at moves 20-21, the climax march and riot at 31-34): one too many march scenes. Which one goes or changes is not ruled.
+
+**Filed:** book-level
