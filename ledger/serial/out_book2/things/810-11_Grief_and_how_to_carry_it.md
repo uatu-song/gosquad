@@ -2,11 +2,12 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the ratified shots (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 810-11.2.b03.800.001 | shot 3.1 | Theme | the whole chapter, Firas alive | Firas Bacchus |
+| 810-11.2.b00.800.002 | tearing 8 | Theme | strains after what it lost | Eidolon |
 
 ## Rulings (4)
 

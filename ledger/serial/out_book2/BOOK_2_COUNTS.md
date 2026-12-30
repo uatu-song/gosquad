@@ -1,7 +1,8 @@
 # Book 2 so far: beats and rulings, NOT finished pages
 
-- Shots coded: 31, in chapters 1, 2, 3.
-- Rulings coded: 423 in force (253 for Book 2, 170 for the series). 10 replaced rulings are left out of the counts and listed at the end.
+- Ratified shots coded: 41: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the tearing (chapter not set) = 10.
+- PROPOSED beats coded: 34: the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
+- Rulings coded: 451 in force (281 for Book 2, 170 for the series). 15 replaced rulings are left out of the counts and listed at the end. 2 in force are holding ideas, marked so in the source column.
 - Not here: 97 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - P numbers are provisional. Real numbers follow the order things appear on the finished pages.
@@ -10,336 +11,428 @@
 
 ## 100 People, one number each, named or not (thugs, bystanders, voices)
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 100-1 | Firas Bacchus | 4 | 14 |
-| 100-2 | Ruth Carter |  | 36 |
-| 100-10 | Faraz Bacchus |  | 21 |
-| 100-11 | Naima Bacchus |  | 16 |
-| 100-12 | Ahdia Bacchus | 4 | 93 |
-| 100-16 | Ben Bukowski |  | 10 |
-| 100-19 | Tess Whitford | 10 | 20 |
-| 100-20 | Victor Hernandez | 1 | 18 |
-| 100-21 | Leah Turner |  | 17 |
-| 100-22 | Dr. Jericho |  | 29 |
-| 100-23 | Harding Kain |  | 30 |
-| 100-32 | Chief John Whitford |  | 8 |
-| 100-55 | Director Harriet Bourn |  | 11 |
-| 100-66 | Dr. Ryu Matsuda |  | 17 |
-| 100-76 | The Secretary of Defense |  | 7 |
-| 100-P1 | Korede Owolowo | 11 | 32 |
-| 100-P2 | Leta Owolowo | 3 | 17 |
-| 100-P3 | The riot cop kicked half a block | 1 |  |
-| 100-P4 | Geneva Windrow |  | 48 |
-| 100-P5 | Isaiah Bennett |  | 4 |
-| 100-P6 | Officer Webb |  | 4 |
-| 100-P7 | Diana (Ahdia Prime) |  | 20 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 100-1 | Firas Bacchus | 4 | 14 |  |
+| 100-2 | Ruth Carter |  | 39 | 5 |
+| 100-10 | Faraz Bacchus |  | 21 |  |
+| 100-11 | Naima Bacchus |  | 16 |  |
+| 100-12 | Ahdia Bacchus | 4 | 103 | 15 |
+| 100-16 | Ben Bukowski |  | 18 | 11 |
+| 100-19 | Tess Whitford | 10 | 25 | 6 |
+| 100-20 | Victor Hernandez | 1 | 21 | 7 |
+| 100-21 | Leah Turner |  | 19 | 9 |
+| 100-22 | Dr. Jericho |  | 29 |  |
+| 100-23 | Harding Kain |  | 33 | 1 |
+| 100-32 | Chief John Whitford |  | 8 | 1 |
+| 100-55 | Director Harriet Bourn |  | 17 | 7 |
+| 100-66 | Dr. Ryu Matsuda |  | 24 | 10 |
+| 100-76 | The Secretary of Defense |  | 8 |  |
+| 100-P1 | Korede Owolowo | 11 | 33 | 2 |
+| 100-P2 | Leta Owolowo | 4 | 18 |  |
+| 100-P3 | Isaiah Bennett | 1 | 8 | 1 |
+| 100-P4 | The riot cop kicked half a block | 1 |  |  |
+| 100-P5 | The person awake at the window | 2 |  |  |
+| 100-P6 | Geneva Windrow |  | 54 | 2 |
+| 100-P7 | Officer Webb |  | 5 | 1 |
+| 100-P8 | Diana (Ahdia Prime) |  | 20 |  |
+| 100-P9 | The desk sergeant |  |  | 1 |
+| 100-P10 | The convention security lead |  |  | 1 |
 
 ## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 180-1 | THE POLICE, everything | 5 | 33 |
-| 180-4 | TRIOMF and what Kain runs through it, everything |  | 12 |
-| 180-5 | Regular police officers | 5 | 7 |
-| 180-12 | Cosmic beings |  | 41 |
-| 180-13 | Kain's copies |  | 9 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 180-1 | THE POLICE, everything | 5 | 37 | 8 |
+| 180-4 | TRIOMF and what Kain runs through it, everything |  | 12 | 1 |
+| 180-5 | Regular police officers | 5 | 8 | 5 |
+| 180-12 | Cosmic beings | 5 | 43 |  |
+| 180-13 | Kain's copies |  | 9 |  |
 
 ## 190 Groups with no countable members (crowds, squads of police)
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 190-P1 | The marchers | 4 | 6 |
-| 190-P2 | The riot police at the march | 4 | 3 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 190-18 | CADENS operatives by codename |  | 1 | 1 |
+| 190-P1 | The marchers | 4 | 9 |  |
+| 190-P2 | The riot police at the march | 4 | 3 | 4 |
+| 190-P3 | The marchers' families at the station |  |  | 1 |
+| 190-P4 | The people Victor meets in holding |  |  | 2 |
 
 ## 195 Beings that are not people
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 195-8 | Bellatrix |  | 41 |
-| 195-P1 | Eidolon |  | 22 |
-| 195-P2 | The Helminth |  | 6 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 195-8 | Bellatrix | 5 | 43 |  |
+| 195-P1 | The whole being Eidolon is torn from | 5 | 2 |  |
+| 195-P2 | The other colours, scattered when fear is torn out | 2 |  |  |
+| 195-P3 | The city's dogs | 1 |  |  |
+| 195-P4 | Eidolon | 3 | 24 |  |
+| 195-P5 | The Helminth |  | 6 |  |
 
 ## 210 Tech: FAERIS and its parts
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 210-2 | FAERIS |  | 15 |
-| 210-5 | AR-Ryu |  | 2 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 210-1 | FAERIS drone (the unit that tracks Ahdia) |  |  | 1 |
+| 210-2 | FAERIS |  | 16 |  |
+| 210-5 | AR-Ryu |  | 2 |  |
 
 ## 220 Tech: suits and powered gear
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 220-P1 | The battlesuit palm button |  | 2 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 220-11 | Tess's armor |  |  | 1 |
+| 220-P1 | The battlesuit palm button |  | 2 | 1 |
+| 220-P2 | The squad's battle suits |  | 1 | 1 |
 
 ## 230 Tech: medical
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 230-4 | CR-7 |  | 7 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 230-4 | CR-7 |  | 10 | 4 |
+| 230-10 | Ahdia's biometrics on Ryu's screen |  |  | 1 |
+| 230-22 | The eight autoinjectors |  |  | 1 |
+
+## 250 Tech: surveillance and communications
+
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 250-13 | Ryu's tablet |  |  | 1 |
 
 ## 260 Tech: other devices
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 260-P1 | The mini sun |  | 5 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 260-P1 | The mini sun |  | 5 |  |
 
 ## 313 Props, weapons: blunt and improvised
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 313-7 | Crimson Sable's rebar staff |  | 2 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 313-7 | Crimson Sable's rebar staff |  | 2 |  |
+| 313-P1 | Riot batons |  |  | 1 |
 
 ## 320 Props: artifacts
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 320-5 | The Hyper Seed |  | 16 |
-| 320-7 | The Heart of Tamois |  | 1 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 320-5 | The Hyper Seed |  | 16 |  |
+| 320-7 | The Heart of Tamois |  | 1 | 1 |
 
 ## 330 Props: phones, drives, documents
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 330-P1 | Korede's phone and stream | 4 | 3 |
-| 330-P2 | Tess's phone, years ago | 5 |  |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 330-3 | Ahdia's phone |  |  | 1 |
+| 330-20 | Tess's phone |  |  | 3 |
+| 330-21 | Leah's phone |  |  | 1 |
+| 330-P1 | Korede's phone and stream | 4 | 3 | 1 |
+| 330-P2 | Tess's phone, years ago | 5 |  |  |
+| 330-P3 | Leah's keys |  |  | 1 |
 
 ## 340 Props: clothing and worn items
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 340-1 | Firas's ski mask |  | 3 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 340-1 | Firas's ski mask |  | 3 |  |
+| 340-5 | The squad's masks |  |  | 1 |
+| 340-16 | Tess's hood |  |  | 1 |
+| 340-27 | Ryu's badge |  |  | 2 |
+| 340-39 | Leah's boots with derby laces |  |  | 2 |
+| 340-46 | Ben's old vest |  |  | 1 |
+| 340-47 | Leah's skating pads |  |  | 1 |
+| 340-48 | Ruth's rebuilt harness |  |  | 1 |
+| 340-P1 | Ben's security suit, earpiece and lanyard |  |  | 1 |
+
+## 350 Props: personal and household
+
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 350-15 | Ahdia's couch |  |  | 1 |
+| 350-24 | Ahdia's snacks and drinks |  |  | 3 |
+| 350-P1 | The shape with too many sides | 1 |  |  |
+| 350-P2 | Ryu's lunch bag and ice pack |  |  | 2 |
+| 350-P3 | Leah's bail money in singles |  |  | 1 |
+| 350-P4 | The Geneva banners |  |  | 1 |
 
 ## 360 Props: restraints and fixtures
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 360-P1 | Riot shields | 1 | 1 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 360-P1 | Riot shields | 1 | 1 | 1 |
 
 ## 410 Places: city and public
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 410-1 | Caledonia | 1 | 4 |
-| 410-27 | The community center, Old Caledonia |  | 1 |
-| 410-P1 | The march route, worst-off blocks to gentrified | 1 |  |
-| 410-P2 | The street where the police line closes | 1 |  |
-| 410-P3 | The rooftop gap in the flashback | 3 |  |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 410-1 | Caledonia | 4 | 5 |  |
+| 410-26 | The Bean Post |  |  | 1 |
+| 410-27 | The community center, Old Caledonia |  | 1 |  |
+| 410-P1 | The march route, worst-off blocks to gentrified | 1 |  |  |
+| 410-P2 | The street where the police line closes | 1 |  |  |
+| 410-P3 | The rooftop gap in the flashback | 3 |  |  |
+| 410-P4 | The station where Victor is held |  | 3 | 4 |
+| 410-P5 | The convention center |  | 1 | 4 |
+| 410-P6 | The door with Geneva's name, backstage |  |  | 1 |
 
 ## 420 Places: homes
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 420-2 | Ahdia's penthouse |  | 8 |
-| 420-P1 | The bathroom mirror | 2 | 4 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 420-2 | Ahdia's penthouse |  | 9 | 5 |
+| 420-8 | Ahdia's kitchen |  |  | 2 |
+| 420-P1 | The bathroom mirror | 2 | 4 |  |
+| 420-P2 | Ahdia's room |  | 2 | 2 |
 
 ## 440 Places: CADENS sites
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 440-P1 | The MCC |  | 8 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 440-2 | The CADENS facility as a whole |  |  | 1 |
+| 440-P1 | The MCC |  | 10 | 2 |
 
 ## 460 Places: outside Caledonia
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 460-2 | Glacier National Park, Montana |  | 1 |
-| 460-P1 | Exile Island |  | 13 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 460-2 | Glacier National Park, Montana |  | 1 |  |
+| 460-P1 | Exile Island |  | 13 |  |
 
 ## 470 Places: not physical
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 470-P1 | The Between |  | 2 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 470-P1 | The place with no ground and no sky | 2 |  |  |
+| 470-P2 | The Between |  | 2 |  |
 
 ## 510 Organizations: squad and community
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 510-1 | The Go Squad | 8 | 54 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 510-1 | The Go Squad | 8 | 60 | 5 |
 
 ## 520 Organizations: police, military, government
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 520-1 | Caledonia Police (CCPD) |  | 1 |
-| 520-5 | CADENS |  | 22 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 520-1 | Caledonia Police (CCPD) |  | 1 | 2 |
+| 520-5 | CADENS |  | 24 | 2 |
 
 ## 530 Organizations: business, politics, crime
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 530-2 | TRIOMF |  | 3 |
-| 530-P1 | The Conclave |  | 20 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 530-2 | TRIOMF |  | 3 |  |
+| 530-P1 | The Conclave |  | 20 |  |
 
 ## 610 Abilities: powers
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 610-1 | Time power |  | 5 |
-| 610-3 | Tess's teleportation (by FAERIS) | 1 |  |
-| 610-5 | Translocation (FAERIS) |  | 7 |
-| 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 1 |  |
-| 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 1 |  |
-| 610-13 | Ruth's callouts | 1 |  |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 610-1 | Time power |  | 6 | 2 |
+| 610-3 | Tess's teleportation (by FAERIS) | 1 |  | 4 |
+| 610-5 | Translocation (FAERIS) |  | 7 |  |
+| 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 1 |  |  |
+| 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 1 |  |  |
+| 610-13 | Ruth's callouts | 1 |  |  |
+| 610-17 | Kain's growth and strength |  |  | 1 |
 
 ## 620 Abilities: trained skills
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 620-1 | Parkour and freerunning | 2 | 2 |
-| 620-4 | Hand to hand fighting | 2 |  |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 620-1 | Parkour and freerunning | 2 | 2 |  |
+| 620-4 | Hand to hand fighting | 2 |  |  |
+| 620-6 | Medicine |  |  | 1 |
+| 620-7 | Tactics and planning |  |  | 2 |
 
 ## 630 Abilities: parkour and freerunning moves
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 630-1 | All parkour and freerunning moves | 4 |  |
-| 630-2 | Sprint or running line | 1 |  |
-| 630-6 | Drop | 1 |  |
-| 630-7 | Leap or jump | 2 |  |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 630-1 | All parkour and freerunning moves | 4 |  |  |
+| 630-2 | Sprint or running line | 1 |  |  |
+| 630-6 | Drop | 1 |  |  |
+| 630-7 | Leap or jump | 2 |  |  |
 
 ## 640 Abilities: hand-to-hand moves
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 640-1 | All hand-to-hand moves | 2 |  |
-| 640-15 | Kick | 1 |  |
-| 640-20 | Charge, tackle or shoulder | 1 |  |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 640-1 | All hand-to-hand moves | 2 |  |  |
+| 640-15 | Kick | 1 |  |  |
+| 640-20 | Charge, tackle or shoulder | 1 |  |  |
 
 ## 710 Story: setups and payoffs
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 710-3 | "No better place, no better time" | 2 | 3 |
-| 710-4 | The parents' disappearance in Montana |  | 6 |
-| 710-12 | Squad rule: no guns |  | 1 |
-| 710-13 | Kain collects artifacts |  | 1 |
-| 710-16 | Firas goes into the singularity |  | 1 |
-| 710-30 | Tess can't repeat the teleport |  | 1 |
-| 710-48 | Eighteen months to live |  | 1 |
-| 710-79 | The Seed has gone dormant |  | 2 |
-| 710-P1 | The march | 3 | 11 |
-| 710-P2 | The kettle and the pile | 4 | 5 |
-| 710-P3 | The million views | 1 | 3 |
-| 710-P4 | The policeman's ball |  | 9 |
-| 710-P5 | The second march and riot |  | 3 |
-| 710-P6 | The election |  | 2 |
-| 710-P7 | Firas's line on fear |  | 3 |
-| 710-P8 | Ahdia secret campaign |  | 9 |
-| 710-P9 | World news seeds |  | 1 |
-| 710-P10 | Kain handler |  | 1 |
-| 710-P11 | Ahdia runs support from the MCC |  | 3 |
-| 710-P12 | Geneva assassination |  | 6 |
-| 710-P13 | Ahdia iterations |  | 10 |
-| 710-P14 | What Ahdia is |  | 1 |
-| 710-P15 | Conclave interest in Earth |  | 2 |
-| 710-P16 | Bellatrix returns as Geneva |  | 9 |
-| 710-P17 | Utopia iterations |  | 2 |
-| 710-P18 | Jericho ambition |  | 6 |
-| 710-P19 | The Helminth |  | 2 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 710-3 | "No better place, no better time" | 2 | 3 |  |
+| 710-4 | The parents' disappearance in Montana |  | 6 |  |
+| 710-7 | Freezing time costs Ahdia something |  |  | 2 |
+| 710-12 | Squad rule: no guns |  | 1 |  |
+| 710-13 | Kain collects artifacts |  | 1 |  |
+| 710-16 | Firas goes into the singularity |  | 1 |  |
+| 710-26 | Victor and Leah |  | 6 | 4 |
+| 710-30 | Tess can't repeat the teleport |  | 1 |  |
+| 710-48 | Eighteen months to live |  | 1 |  |
+| 710-79 | The Seed has gone dormant |  | 2 |  |
+| 710-P1 | The march | 3 | 13 | 2 |
+| 710-P2 | Webb's killing of Isaiah Bennett | 1 | 3 | 1 |
+| 710-P3 | The kettle and the pile | 4 | 5 | 4 |
+| 710-P4 | The million views | 1 | 4 |  |
+| 710-P5 | Firas's line on fear | 1 | 3 |  |
+| 710-P6 | The tearing: Eidolon's origin | 10 | 6 |  |
+| 710-P7 | The convention and Geneva's speech |  | 8 | 5 |
+| 710-P8 | The policeman's ball |  | 9 |  |
+| 710-P9 | The second march and riot |  | 3 |  |
+| 710-P10 | The election |  | 2 |  |
+| 710-P11 | Ahdia and Ryu's crush |  | 2 | 5 |
+| 710-P12 | Geneva's assassination |  | 12 | 2 |
+| 710-P13 | The squad's debate after the march |  | 12 | 12 |
+| 710-P14 | Leah bails Victor out of holding |  | 2 | 3 |
+| 710-P15 | The Book 1 recap joke |  | 3 | 1 |
+| 710-P16 | The squad's days on protest watch |  | 1 | 1 |
+| 710-P17 | Ahdia's CR-7 treatment with Ryu |  | 6 | 6 |
+| 710-P18 | Ben's security job at the convention |  | 1 | 4 |
+| 710-P19 | Geneva and Bourn's scene before the speech |  | 2 | 1 |
+| 710-P20 | Ryu asks Ahdia for a lift |  | 4 | 4 |
+| 710-P21 | Ahdia took CADENS gear at the end of Book 1 |  | 1 | 1 |
+| 710-P22 | The "u up?" text |  | 1 | 2 |
+| 710-P23 | Ahdia secret campaign |  | 9 |  |
+| 710-P24 | World news seeds |  | 1 |  |
+| 710-P25 | Kain handler |  | 1 |  |
+| 710-P26 | Ahdia runs support from the MCC |  | 3 |  |
+| 710-P27 | Ahdia iterations |  | 10 |  |
+| 710-P28 | What Ahdia is |  | 1 |  |
+| 710-P29 | Conclave interest in Earth |  | 2 |  |
+| 710-P30 | Bellatrix returns as Geneva |  | 9 |  |
+| 710-P31 | Utopia iterations |  | 2 |  |
+| 710-P32 | Jericho ambition |  | 6 |  |
+| 710-P33 | The Helminth |  | 2 |  |
 
 ## 720 Story: secrets
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 720-1 | The Go Squad's identities are secret | 1 | 2 |
-| 720-2 | Tess posts about the Go Squad | 1 |  |
-| 720-8 | Ahdia caused the squad's "powers" | 4 | 6 |
-| 720-20 | The Overseer is Bourn |  | 1 |
-| 720-21 | The caller works with Kain |  | 1 |
-| 720-27 | Kain has copies of himself |  | 9 |
-| 720-P1 | Ahdia secret campaign |  | 6 |
-| 720-P2 | Ahdia power is live |  | 2 |
-| 720-P3 | Ahdia teleports in from the MCC |  | 2 |
-| 720-P4 | Earlier ahdias prevented Geneva’s death |  | 1 |
-| 720-P5 | What Ahdia is |  | 1 |
-| 720-P6 | Geneva is Bellatrix |  | 2 |
-| 720-P7 | Ahdia prime exists |  | 1 |
-| 720-P8 | Bellatrix is Naima |  | 1 |
-| 720-P9 | Jericho is the shooter |  | 1 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 720-1 | The Go Squad's identities are secret | 1 | 2 | 3 |
+| 720-2 | Tess posts about the Go Squad | 1 |  |  |
+| 720-8 | Ahdia caused the squad's "powers" | 4 | 6 | 3 |
+| 720-9 | Tess is the Police Chief's daughter |  |  | 1 |
+| 720-17 | Whitford is on Kain's payroll |  |  | 1 |
+| 720-20 | The Overseer is Bourn |  | 4 | 4 |
+| 720-21 | The caller works with Kain |  | 1 |  |
+| 720-27 | Kain has copies of himself |  | 9 |  |
+| 720-29 | Kain blames an impersonator |  |  | 1 |
+| 720-P1 | Ahdia hides how bad she is |  | 2 | 4 |
+| 720-P2 | Bourn has Ahdia looked after with CR-7, a badly kept secret |  | 1 | 1 |
+| 720-P3 | Ahdia secret campaign |  | 6 |  |
+| 720-P4 | Ahdia power is live |  | 2 |  |
+| 720-P5 | Ahdia teleports in from the MCC |  | 2 |  |
+| 720-P6 | Earlier ahdias prevented Geneva’s death |  | 1 |  |
+| 720-P7 | What Ahdia is |  | 1 |  |
+| 720-P8 | Geneva is Bellatrix |  | 2 |  |
+| 720-P9 | Ahdia prime exists |  | 1 |  |
+| 720-P10 | Bellatrix is Naima |  | 1 |  |
+| 720-P11 | Jericho is the shooter |  | 1 |  |
 
 ## 730 Story: lore and world history
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 730-4 | The Temporalist lineage |  | 1 |
-| 730-P1 | Eidolon's fear amplification |  | 9 |
-| 730-P2 | The disappearing dictators |  | 6 |
-| 730-P3 | Human avatars of the superior beings |  | 5 |
-| 730-P4 | The Helminth and the Seeds as chum |  | 2 |
-| 730-P5 | Seed bonding |  | 1 |
-| 730-P6 | Constants across timelines |  | 3 |
-| 730-P7 | Time travel and timeline erasure |  | 7 |
-| 730-P8 | Cellular baseline and its decay |  | 1 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 730-2 | The black hole and what escapes it |  | 2 | 1 |
+| 730-4 | The Temporalist lineage |  | 1 |  |
+| 730-P1 | The haze of what the city feels | 3 |  |  |
+| 730-P2 | Eidolon's fear amplification |  | 9 |  |
+| 730-P3 | The disappearing dictators |  | 6 |  |
+| 730-P4 | Human avatars of the superior beings |  | 5 |  |
+| 730-P5 | The Helminth and the Seeds as chum |  | 2 |  |
+| 730-P6 | Seed bonding |  | 1 |  |
+| 730-P7 | Constants across timelines |  | 3 |  |
+| 730-P8 | Time travel and timeline erasure |  | 7 |  |
+| 730-P9 | Cellular baseline and its decay |  | 1 |  |
 
 ## 810 Themes
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 810-1 | Ordinary people choosing to act | 5 |  |
-| 810-2 | Institutions fail the people they serve | 4 |  |
-| 810-3 | Hope and what sustains it | 6 |  |
-| 810-4 | Secrets and their cost | 5 |  |
-| 810-6 | Avoidance vs action | 6 |  |
-| 810-7 | You don't have to fix things for others | 2 |  |
-| 810-9 | Surveillance and being watched | 1 |  |
-| 810-10 | Power and what it costs the body | 4 |  |
-| 810-11 | Grief and how to carry it | 1 | 4 |
-| 810-16 | What if |  | 1 |
-| 810-P1 | Fear response: fight, flight or freeze as fuel | 7 | 4 |
-| 810-P2 | What makes for good leadership |  | 5 |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 810-1 | Ordinary people choosing to act | 5 |  | 1 |
+| 810-2 | Institutions fail the people they serve | 4 |  | 2 |
+| 810-3 | Hope and what sustains it | 6 |  |  |
+| 810-4 | Secrets and their cost | 5 |  | 3 |
+| 810-6 | Avoidance vs action | 6 |  | 3 |
+| 810-7 | You don't have to fix things for others | 2 |  | 1 |
+| 810-8 | Depression and isolation |  |  | 3 |
+| 810-9 | Surveillance and being watched | 1 |  | 1 |
+| 810-10 | Power and what it costs the body | 4 |  | 3 |
+| 810-11 | Grief and how to carry it | 2 | 4 |  |
+| 810-12 | Worthy vs useful |  |  | 1 |
+| 810-15 | Impunity of the powerful |  |  | 1 |
+| 810-16 | What if |  | 1 |  |
+| 810-17 | Both/and |  |  | 1 |
+| 810-19 | Power without oversight | 2 |  |  |
+| 810-P1 | Fear response: fight, flight or freeze as fuel | 9 | 4 |  |
+| 810-P2 | What makes for good leadership |  | 5 |  |
 
 ## 820 Craft: humor
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 820-1 | All jokes | 4 |  |
-| 820-3 | Comic irony | 2 |  |
-| 820-5 | Banter and teasing | 2 |  |
-| 820-6 | Self-deprecating | 1 |  |
-| 820-12 | Deadpan and dry wit | 1 |  |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 820-1 | All jokes | 4 |  | 9 |
+| 820-3 | Comic irony | 2 |  | 4 |
+| 820-5 | Banter and teasing | 2 |  | 1 |
+| 820-6 | Self-deprecating | 1 |  | 2 |
+| 820-8 | Pop-culture jokes |  |  | 1 |
+| 820-10 | Awkwardness |  |  | 2 |
+| 820-11 | Physical comedy |  |  | 1 |
+| 820-12 | Deadpan and dry wit | 1 |  | 3 |
+| 820-16 | Crude |  |  | 1 |
 
 ## 830 Craft: literary devices
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 2 |  |
-| 830-2 | Repetition, refrain and parallel structure | 3 |  |
-| 830-4 | Irony (words or situation) | 4 |  |
-| 830-6 | Metaphor | 1 |  |
-| 830-11 | Contrast (not this, that) | 3 |  |
-| 830-13 | Callback to an earlier page | 3 |  |
-| 830-14 | Dramatic irony (the reader knows more than a character) | 5 |  |
-| 830-15 | Foreshadowing | 2 |  |
-| 830-18 | Cliffhanger or closing hook | 3 |  |
-| 830-19 | Flashback or playback | 1 |  |
-| 830-20 | Symbol | 4 |  |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 2 |  | 2 |
+| 830-2 | Repetition, refrain and parallel structure | 5 |  | 3 |
+| 830-4 | Irony (words or situation) | 5 |  | 7 |
+| 830-5 | Simile | 3 |  | 3 |
+| 830-6 | Metaphor | 1 |  |  |
+| 830-11 | Contrast (not this, that) | 4 |  | 1 |
+| 830-12 | Paradox | 1 |  |  |
+| 830-13 | Callback to an earlier page | 4 |  | 1 |
+| 830-14 | Dramatic irony (the reader knows more than a character) | 5 |  | 4 |
+| 830-15 | Foreshadowing | 3 |  | 3 |
+| 830-16 | Understatement |  |  | 1 |
+| 830-18 | Cliffhanger or closing hook | 4 |  | 4 |
+| 830-19 | Flashback or playback | 1 |  |  |
+| 830-20 | Symbol | 7 |  | 2 |
 
 ## 840 Craft: point of view
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 840-1 | All point-of-view stretches | 3 |  |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 840-1 | All point-of-view stretches | 4 |  |  |
+| 840-2 | Narrator outside any one person, or moving between people | 1 |  |  |
+| 840-3 | The narration, as a joke teller |  |  | 1 |
 
 ## 850 Craft: action scenes
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 850-1 | All action scenes | 3 |  |
-| 850-3 | Runs and traversals | 1 |  |
-| 850-7 | Rescues | 1 |  |
-| 850-38 | Ambushes | 1 |  |
-| 850-P1 | Scene: The police kettle the march | 1 |  |
-| 850-P2 | Scene: The squad breaks the kettle | 1 |  |
-| 850-P3 | Scene: The rooftop gap: Tess's first jump | 1 |  |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 850-1 | All action scenes | 3 |  |  |
+| 850-3 | Runs and traversals | 1 |  |  |
+| 850-7 | Rescues | 1 |  |  |
+| 850-38 | Ambushes | 1 |  |  |
+| 850-P1 | Scene: The police kettle the march | 1 |  |  |
+| 850-P2 | Scene: The squad breaks the kettle | 1 |  |  |
+| 850-P3 | Scene: The rooftop gap: Tess's first jump | 1 |  |  |
 
 ## 910 Time: the story clock
 
-| Code | Name | In shots | Rulings |
-|---|---|---|---|
-| 910-1 | The story clock | 5 |  |
+| Code | Name | In ratified shots | Rulings | Proposed, not counted |
+|---|---|---|---|---|
+| 910-1 | The story clock | 7 |  | 9 |
 
 ## Rulings that name no one thing
 
@@ -381,6 +474,11 @@ About method, tone or the book as a whole.
 - B-0125: TENTATIVE: moves 18 to 22 carry the riot in which Korede is saved and taken out of the fight (18), Leah is incapacitated saving him, Ruth faces the choice between him and Leta, and Leta is lost (22). Everything on the map is tentative and subject to change. (replaced by B-0136)
 - B-0201: Moves 19 and 20 are Tess scenes: impulsive moves that cost the team. (19: she goes at the visible Kain and misses; 20: she scrambles to cover it.) Tess's pieces: the f1 rook and the f-pawn. (replaced by B-0203)
 - B-0202: Move 19: Tess's impulsive move is against Kain by extension, meaning Chief Whitford. She could be defying her father or attacking him in some non-literal way that does not have the intended effect. (replaced by B-0203)
+- B-0237: Chapter 4 (move 2) is a scene around Ahdia's CR-7: a treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her. (replaced by B-0323)
+- B-0305: The recap joke is the sanity check, Ahdia's: "I'm saying it out loud to see if it sounds less insane. He got as tall as this building, we folded him into a hole in the universe like a lawn chair, and he's on channel six. Nope. Still insane." Wording by Claude, picked by Joe; his to adjust in prose. (replaced by B-0306)
+- B-0306: The Book 1 recap in the debate is a three-part exchange, in Joe's sequence: Ahdia's 'Previously, on Go Squad' line (magic rock, forty feet, black hole, morning shows); Tess: 'Who are you explaining this to? We were all there.' Ahdia: 'Somebody might've missed it.'; then Ahdia: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' Full text in the said field and the beats file. (replaced by B-0307)
+- B-0308: Joe thinks the tearing could work as a brief prologue to Book 2: less than a page, poetic more than descriptive. Leaning, not final. Open: whether this replaces the after-shooting chapter (B-0287) or is a short version in addition to it. (replaced by B-0309)
+- B-0309: The tearing becomes Book 2's prologue: brief, less than a page, poetic more than descriptive. It replaces the full tearing chapter after Geneva is shot; there is no separate tearing chapter later. Joe: it could also streamline things. (replaced by B-0311)
 - AR-0819: He is Faraz; revealed late in the arc. (replaced by B-0266)
 - CF-0751: Dr. Raz Jericho is Faraz, the father. Revealed late in the series. (replaced by B-0266)
 - CF-0752: Faraz returns as Dr. Raz Jericho. (replaced by B-0266)

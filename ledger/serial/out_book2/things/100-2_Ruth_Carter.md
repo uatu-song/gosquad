@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (36)
+## Rulings (39)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -33,12 +33,33 @@ Beats and rulings, not finished pages.
 | 100-2.2.r00.900.025 | B-0219 | Ruled | Moves 33-34 (accepted): at the second march, when Eidolon's pivot turns people on Ruth, Leta steps in front of them and they back off; the same racist fear is aimed at her. Raises the toll of her Book 3 death. How she stops them is undecided. | Leta Owolowo, Eidolon, The second march and riot |
 | 100-2.2.r00.900.026 | B-0220 | Ruled | What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening. | Eidolon's fear amplification, Firas Bacchus, The Go Squad, Firas's line on fear |
 | 100-2.2.r00.900.027 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Harding Kain, Dr. Jericho, Leta Owolowo, Eidolon |
-| 100-2.2.r00.900.028 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
-| 100-2.2.r00.900.029 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
-| 100-2.2.r00.900.030 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
-| 100-2.2.r00.900.031 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
-| 100-2.2.r00.900.032 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
-| 100-2.2.r00.900.033 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
-| 100-2.2.r00.900.034 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
-| 100-2.2.r00.900.035 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
-| 100-2.2.r00.900.036 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island |
+| 100-2.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The station where Victor is held, The squad's debate after the march, Leah bails Victor out of holding |
+| 100-2.2.r03.900.029 | B-0301 | Ruled | The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum. | Tess Whitford, Isaiah Bennett, The squad's debate after the march |
+| 100-2.2.r03.900.030 | B-0318 | Ruled | Ruth should check on Ahdia; she cares about her. Ahdia puts on a brave face, says she's fine, and lies to Ruth. Hence the joking. (Replaces Claude's proposed beat in which nobody checks Ahdia.) | Ahdia Bacchus, Ahdia hides how bad she is |
+| 100-2.2.r00.900.031 | AR-0803 | Ruled | Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes. | Ahdia Bacchus, Exile Island |
+| 100-2.2.r00.900.032 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | The Go Squad, Ahdia Bacchus |
+| 100-2.2.r00.900.033 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ahdia's penthouse, Ahdia Bacchus |
+| 100-2.2.r00.900.034 | HL-0002 | Ruled | End of Book 2: Ruth finds her exhausted on her bed. | Ahdia Bacchus |
+| 100-2.2.r00.900.035 | K-0492 | Ruled | CHR-RUTH: learns. At the end of Book 2. | Ahdia secret campaign |
+| 100-2.2.r00.900.036 | K-0493 | Ruled | READER: learns. At the end of Book 2, with Ruth. | Ahdia secret campaign |
+| 100-2.2.r00.900.037 | T-0594 | Ruled | Ruth's unplanned visit is the discovery. | Ahdia secret campaign |
+| 100-2.2.r00.900.038 | T-0595 | Ruled | What Ruth recognizes on the TV. | Ahdia secret campaign |
+| 100-2.2.r00.900.039 | Y-0075 | Ruled | End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on | Ahdia Bacchus, Exile Island |
+
+## PROPOSED beats, not ratified, not in any total (13)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-2.2.p03.200.001 | PROPOSED debate 3 | Fact | rebuilt it herself |  |
+| 100-2.2.p03.610.001 | PROPOSED debate 3 | Used | hung like a stethoscope | Ruth's rebuilt harness |
+| 100-2.2.p03.500.001 | PROPOSED debate 5 | Relationship | on the same side | Tess Whitford |
+| 100-2.2.p03.300.001 | PROPOSED debate 6 | Uses ability | examines them while she argues | Medicine |
+| 100-2.2.p03.400.001 | PROPOSED debate 6 | Speaks | what a pile does to a chest |  |
+| 100-2.2.p03.400.002 | PROPOSED debate 6 | Speaks | "He wasn't some junkie or ex-con. The man was an engineer." |  |
+| 100-2.2.p03.500.002 | PROPOSED debate 6 | Relationship | cares about her | Ahdia Bacchus |
+| 100-2.2.p03.500.003 | PROPOSED debate 6 | Relationship | against each other | Ben Bukowski |
+| 100-2.2.p03.600.001 | PROPOSED debate 6 | Acts | takes Tess's side as a doctor |  |
+| 100-2.2.p03.600.002 | PROPOSED debate 6 | Acts | checks Ahdia |  |
+| 100-2.2.p03.620.001 | PROPOSED debate 6 | Knows | takes the lie |  |
+| 100-2.2.p03.600.003 | PROPOSED debate 7 | Acts | won't sit until she has looked everyone over |  |
+| 100-2.2.p04.610.002 | PROPOSED treatment 6 | Used | asked and got "fine." |  |

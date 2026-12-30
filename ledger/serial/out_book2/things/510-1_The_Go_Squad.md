@@ -29,7 +29,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b03.600.005 | shot 3.3 | Acts | wait across the gap |  |
 | 510-1.2.b03.800.007 | shot 3.3 | Theme | nobody calls to her | You don't have to fix things for others |
 
-## Rulings (54)
+## Rulings (60)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -80,10 +80,27 @@ Beats and rulings, not finished pages.
 | 510-1.2.r02.900.045 | B-0230 | Ruled | Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103). | Korede Owolowo, The marchers, Korede's phone and stream, The million views |
 | 510-1.2.r02.900.046 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | "No better place, no better time", THE POLICE, everything, The kettle and the pile, The million views |
 | 510-1.2.r04.900.047 | B-0240 | Ruled | The phrase 'ingenue of an illusionist troupe' (Ahdia's new life with the squad) is to be used as a line of dialogue in the chapter 4 scene. | Ahdia Bacchus |
-| 510-1.2.r00.900.048 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.049 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.050 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.051 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.052 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.053 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.054 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r03.900.048 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, Caledonia, THE POLICE, everything, The marchers, The station where Victor is held, The squad's debate after the march, Leah bails Victor out of holding |
+| 510-1.2.r03.900.049 | B-0293 | Ruled | In the squad's debate after the ch3 flashback, the dialogue talks about Ahdia's powers: exposition, but under the duress of political disagreement and infighting. Ahdia is involved in the conversation, trying to keep things light while hiding deep pain under the surface (her brother having died in Book 1). | Ahdia Bacchus, Time power, The squad's debate after the march, Ahdia hides how bad she is |
+| 510-1.2.r03.900.050 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, Tess Whitford, Ahdia's penthouse, The MCC, The squad's battle suits, Ahdia's room, The squad's debate after the march |
+| 510-1.2.r03.900.051 | B-0304 | Ruled | The chapter 1 protest did not get a chance to riot: it was kettled in almost immediately. Ben's point is not about that particular protest. It should suggest the squad has been doing this protest watch for days and he is tired of it. | Ben Bukowski, The squad's days on protest watch |
+| 510-1.2.r03.900.052 | B-0307 | Ruled | The Book 1 recap in the debate, Joe's sequence after his edit: Ahdia's 'Previously, on Go Squad' line; Tess: 'Who are you explaining this to? We were all there.'; Ahdia answers: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' The line 'Somebody might've missed it.' is dropped. | Ahdia Bacchus, Tess Whitford, The squad's debate after the march, The Book 1 recap joke |
+| 510-1.2.r00.900.053 | B-0315, holding idea | Ruled | Holding idea (Joe: 'maybe', 'Let's say'): move 3 is where the reason for the Go Squad to be at the convention goes in. Ben moonlights as security; he is not there as Go Squad, he is there as a bodyguard. Bourn got him the gig, which then transitions to Geneva and Bourn's interaction. | Ben Bukowski, Geneva Windrow, Director Harriet Bourn, The convention and Geneva's speech, Ben's security job at the convention, Geneva and Bourn's scene before the speech |
+| 510-1.2.r00.900.054 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.055 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.056 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.057 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.058 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.059 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.060 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+
+## PROPOSED beats, not ratified, not in any total (6)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 510-1.2.p03.600.001 | PROPOSED debate 1 | Acts | argue mid-sentence |  |
+| 510-1.2.p03.610.001 | PROPOSED debate 1 | Used | four people land |  |
+| 510-1.2.p03.500.001 | PROPOSED debate 8 | Relationship | talked about like equipment | Ahdia Bacchus |
+| 510-1.2.p03.600.002 | PROPOSED debate 11 | Acts | talk at once about bail |  |
+| 510-1.2.p03.620.001 | PROPOSED debate 12 | Knows | nobody sees her go |  |
+| 510-1.2.p00.610.002 | PROPOSED convention 4 | Used |  |  |

@@ -1,0 +1,30 @@
+# 100-P3 Isaiah Bennett: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P3.2.b01.610.001 | shot 1.4 | Used | his name is the chant |  |
+
+## Rulings (8)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P3.2.r00.900.001 | B-0134 | Ruled | The murder of Isaiah (Isaiah Bennett on the draft's pages), the killing the city is protesting, cannot be sidelined in Book 2. | Webb's killing of Isaiah Bennett |
+| 100-P3.2.r00.900.002 | B-0135 | Ruled | Officer Webb is Isaiah's killer, and he is the one who kills Leta. | Officer Webb, THE POLICE, everything, Leta Owolowo, Webb's killing of Isaiah Bennett |
+| 100-P3.2.r00.900.003 | B-0164, series | Ruled | Isaiah (Bennett) is the engineer who designed and built the mini sun technology that is pivotal in future books. | The mini sun |
+| 100-P3.2.r00.900.004 | B-0166 | Ruled | At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone. | Tess Whitford, Ben Bukowski, Leah Turner, The policeman's ball, The mini sun |
+| 100-P3.2.r03.900.005 | B-0298, changed in part by B-0300 | Ruled | Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk. | Ben Bukowski, THE POLICE, everything, Officer Webb, The squad's debate after the march, Webb's killing of Isaiah Bennett |
+| 100-P3.2.r01.900.006 | B-0299 | Ruled | During chapter 1 the marchers do a call and response: 'Say his name!' / 'Isaiah Bennett!' | The marchers, The march |
+| 100-P3.2.r03.900.007 | B-0300, changed in part by B-0301 | Ruled | A dialogue line for the debate, about Isaiah Bennett, Joe's wording: "He wasn't some junkie or ex-con. The man was an engineer." Speaker not set. | The squad's debate after the march |
+| 100-P3.2.r03.900.008 | B-0301 | Ruled | The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum. | Ruth Carter, Tess Whitford, The squad's debate after the march |
+
+## PROPOSED beats, not ratified, not in any total (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P3.2.p03.200.001 | PROPOSED debate 6 | Fact | an engineer |  |
+| 100-P3.2.p03.610.001 | PROPOSED debate 6 | Used | thrown at Ben | Officer Webb |
+| 100-P3.2.p03.800.001 | PROPOSED debate 6 | Theme | killed by a cop | Institutions fail the people they serve |

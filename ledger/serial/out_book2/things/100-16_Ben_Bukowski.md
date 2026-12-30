@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (10)
+## Rulings (18)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,4 +15,48 @@ Beats and rulings, not finished pages.
 | 100-16.2.r00.900.007 | B-0166 | Ruled | At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone. | Tess Whitford, Leah Turner, Isaiah Bennett, The policeman's ball, The mini sun |
 | 100-16.2.r00.900.008 | B-0198 | Ruled | No one 'finds' Eidolon as a discovery scene, least of all Ben, who is just following the money. It is Jericho who shares the entity's name and what is known about it. | Dr. Jericho, Eidolon |
 | 100-16.2.r00.900.009 | B-0199 | Ruled | Ben's arc: follows the money; at move 16 his evidence lands and Kain turns it into 'conspiracy theory', discrediting him; at the merge (27 to 29) Tess's overheard line clicks for him. That is all that is needed from him, plus any fight scenes where it makes sense to include him. | Tess Whitford, Harding Kain |
-| 100-16.2.r00.900.010 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
+| 100-16.2.r03.900.010 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The station where Victor is held, The squad's debate after the march, Leah bails Victor out of holding |
+| 100-16.2.r03.900.011 | B-0297, changed in part by B-0303 | Ruled | In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?' | Tess Whitford, Harding Kain, Ahdia Bacchus, The black hole and what escapes it, THE POLICE, everything, The squad's debate after the march, The Book 1 recap joke |
+| 100-16.2.r03.900.012 | B-0298, changed in part by B-0300 | Ruled | Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk. | THE POLICE, everything, Officer Webb, Isaiah Bennett, The squad's debate after the march, Webb's killing of Isaiah Bennett |
+| 100-16.2.r03.900.013 | B-0302, changed in part by B-0304 | Ruled | Ben's stance is about not destroying the neighborhood: 'Protesting is okay, it's an American right', that old yarn. Ben is ex-military, so he has the most conservative views on the team. | The squad's debate after the march |
+| 100-16.2.r03.900.014 | B-0304 | Ruled | The chapter 1 protest did not get a chance to riot: it was kettled in almost immediately. Ben's point is not about that particular protest. It should suggest the squad has been doing this protest watch for days and he is tired of it. | The Go Squad, The squad's days on protest watch |
+| 100-16.2.r03.900.015 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, THE POLICE, everything, The marchers, The station where Victor is held |
+| 100-16.2.r00.900.016 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Leah Turner, Victor Hernandez, Victor and Leah, The station where Victor is held, Leah bails Victor out of holding |
+| 100-16.2.r00.900.017 | B-0315, holding idea | Ruled | Holding idea (Joe: 'maybe', 'Let's say'): move 3 is where the reason for the Go Squad to be at the convention goes in. Ben moonlights as security; he is not there as Go Squad, he is there as a bodyguard. Bourn got him the gig, which then transitions to Geneva and Bourn's interaction. | Geneva Windrow, Director Harriet Bourn, The Go Squad, The convention and Geneva's speech, Ben's security job at the convention, Geneva and Bourn's scene before the speech |
+| 100-16.2.r00.900.018 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, The Go Squad |
+
+## PROPOSED beats, not ratified, not in any total (31)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-16.2.p03.220.001 | PROPOSED debate 2 | Wears | still on | The squad's masks |
+| 100-16.2.p03.300.001 | PROPOSED debate 2 | Uses ability |  | Tactics and planning |
+| 100-16.2.p03.400.001 | PROPOSED debate 2 | Speaks | starts a debrief |  |
+| 100-16.2.p03.600.001 | PROPOSED debate 2 | Acts | counts heads and comes up one short |  |
+| 100-16.2.p03.620.001 | PROPOSED debate 2 | Knows | assumes Victor peeled off |  |
+| 100-16.2.p03.860.001 | PROPOSED debate 2 | Makes a joke | He starts a debrief nobody asked for | Comic irony |
+| 100-16.2.p03.600.002 | PROPOSED debate 3 | Acts | folds the armor, every strap in order |  |
+| 100-16.2.p03.610.001 | PROPOSED debate 3 | Used | undone first | Ben's old vest |
+| 100-16.2.p03.200.001 | PROPOSED debate 4 | Fact | ex-military, the most conservative on the team |  |
+| 100-16.2.p03.240.001 | PROPOSED debate 4 | Mind | tired of protest watch |  |
+| 100-16.2.p03.400.002 | PROPOSED debate 4 | Speaks | protesting is a right, wrecking the neighborhood is not |  |
+| 100-16.2.p03.400.003 | PROPOSED debate 4 | Speaks | the line between a vigilante team and a street gang blurs |  |
+| 100-16.2.p03.800.001 | PROPOSED debate 4 | Theme | whether they are helping | Ordinary people choosing to act |
+| 100-16.2.p03.500.001 | PROPOSED debate 5 | Relationship | against each other | Tess Whitford |
+| 100-16.2.p03.230.001 | PROPOSED debate 6 | Body | flinches at his ribs and denies it |  |
+| 100-16.2.p03.500.002 | PROPOSED debate 6 | Relationship | against each other | Ruth Carter |
+| 100-16.2.p03.500.003 | PROPOSED debate 7 | Relationship | in the middle | Leah Turner, Tess Whitford |
+| 100-16.2.p03.600.003 | PROPOSED debate 7 | Acts | stays standing |  |
+| 100-16.2.p00.220.002 | PROPOSED convention 1 | Wears | tight across the shoulders | Ben's security suit, earpiece and lanyard |
+| 100-16.2.p00.240.002 | PROPOSED convention 1 | Mind | easier than in the penthouse |  |
+| 100-16.2.p00.600.004 | PROPOSED convention 1 | Acts | works a shift |  |
+| 100-16.2.p00.300.002 | PROPOSED convention 2 | Uses ability | counts the ways in | Tactics and planning |
+| 100-16.2.p00.400.004 | PROPOSED convention 2 | Speaks | yes sir |  |
+| 100-16.2.p00.620.002 | PROPOSED convention 2 | Knows | more ways in than the plan has |  |
+| 100-16.2.p00.400.005 | PROPOSED convention 3 | Speaks | where the room is weak |  |
+| 100-16.2.p00.500.004 | PROPOSED convention 3 | Relationship |  | Director Harriet Bourn |
+| 100-16.2.p00.240.003 | PROPOSED convention 4 | Mind | likes that answer |  |
+| 100-16.2.p00.400.006 | PROPOSED convention 4 | Speaks | asks if it is a Go Squad thing |  |
+| 100-16.2.p00.500.005 | PROPOSED convention 4 | Relationship |  | Director Harriet Bourn |
+| 100-16.2.p00.500.006 | PROPOSED convention 5 | Relationship | never met | Dr. Ryu Matsuda |
+| 100-16.2.p00.620.003 | PROPOSED convention 5 | Knows | reads him as lost staff |  |

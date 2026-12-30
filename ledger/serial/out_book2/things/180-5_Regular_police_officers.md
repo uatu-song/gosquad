@@ -12,7 +12,7 @@ Beats and rulings, not finished pages.
 | 180-5.2.b02.120.004 | shot 2.4 | In this class |  | The riot police at the march |
 | 180-5.2.b02.120.005 | shot 2.6 | In this class |  | The riot cop kicked half a block |
 
-## Rulings (7)
+## Rulings (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,3 +23,14 @@ Beats and rulings, not finished pages.
 | 180-5.2.r00.900.005 | B-0165 | Ruled | The second march and riot (the day Webb is not indicted, B-0137) goes in the back third of the book. | Officer Webb |
 | 180-5.2.r00.900.006 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Officer Webb |
 | 180-5.2.r00.900.007 | B-0231 | Ruled | The riot police at the march are not issued guns. No firearms in the kettle scenes (chapters 1 and 2); riot gear only: shields, batons, and the like. | The riot police at the march |
+| 180-5.2.r03.900.008 | B-0298, changed in part by B-0300 | Ruled | Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk. | Officer Webb |
+
+## PROPOSED beats, not ratified, not in any total (5)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 180-5.2.p03.120.001 | PROPOSED debate 2 | In this class |  | The riot police at the march |
+| 180-5.2.p03.120.002 | PROPOSED debate 4 | In this class |  | The riot police at the march |
+| 180-5.2.p03.120.003 | PROPOSED debate 5 | In this class |  | The riot police at the march |
+| 180-5.2.p03.120.004 | PROPOSED debate 6 | In this class |  | Officer Webb |
+| 180-5.2.p03.120.005 | PROPOSED debate 8 | In this class |  | The riot police at the march |

@@ -2,15 +2,26 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (8)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 420-2.2.r00.900.001 | B-0064 | Ruled | The squad meets at Ahdia's penthouse. There is no safe house. | Ahdia Bacchus, The Go Squad |
 | 420-2.2.r00.900.002 | B-0067 | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | The Go Squad |
 | 420-2.2.r00.900.003 | B-0172 | Ruled | Leah derives her self-value from being Battlea. She has a day job as a barista, is on a roller derby team, and squats in Ahdia's penthouse at Ahdia's invitation, which gives her self-esteem issues. | Leah Turner, Ahdia Bacchus |
-| 420-2.2.r04.900.004 | B-0237 | Ruled | Chapter 4 (move 2) is a scene around Ahdia's CR-7: a treatment with Ryu at the penthouse. He arrives, and the implication is that he has been sneaking the treatment out of CADENS for her. | Dr. Ryu Matsuda, Ahdia Bacchus, CR-7, CADENS |
-| 420-2.2.r00.900.005 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ruth Carter, Ahdia Bacchus |
-| 420-2.2.r00.900.006 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | The Go Squad |
-| 420-2.2.r00.900.007 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia Bacchus, The MCC |
-| 420-2.2.r00.900.008 | I-0320 | Ruled | Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse. | The MCC |
+| 420-2.2.r03.900.004 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, Tess Whitford, The Go Squad, The MCC, The squad's battle suits, Ahdia's room, The squad's debate after the march |
+| 420-2.2.r03.900.005 | B-0312 | Ruled | Move 2 is the debate (MCC, roof, penthouse) together with the CR-7 treatment with Ryu that follows it. The debate's beats are move 2's shots; it is not a piece outside the move map. | Ahdia Bacchus, CR-7, Dr. Ryu Matsuda, The MCC, The squad's debate after the march, Ahdia's CR-7 treatment with Ryu |
+| 420-2.2.r00.900.006 | LC-0016, series | Ruled | End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on. | Ruth Carter, Ahdia Bacchus |
+| 420-2.2.r00.900.007 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | The Go Squad |
+| 420-2.2.r00.900.008 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia Bacchus, The MCC |
+| 420-2.2.r00.900.009 | I-0320 | Ruled | Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse. | The MCC |
+
+## PROPOSED beats, not ratified, not in any total (5)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 420-2.2.p03.610.001 | PROPOSED debate 1 | Used | its roof |  |
+| 420-2.2.p03.610.002 | PROPOSED debate 3 | Used | out on the roof |  |
+| 420-2.2.p03.610.003 | PROPOSED debate 7 | Used |  | Ahdia's kitchen |
+| 420-2.2.p04.610.004 | PROPOSED treatment 2 | Used | gone quiet |  |
+| 420-2.2.p00.610.005 | PROPOSED convention 1 | Used |  |  |

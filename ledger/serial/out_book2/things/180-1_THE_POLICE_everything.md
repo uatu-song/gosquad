@@ -12,7 +12,7 @@ Beats and rulings, not finished pages.
 | 180-1.2.b02.120.004 | shot 2.4 | In this class |  | The riot police at the march, Regular police officers |
 | 180-1.2.b02.120.005 | shot 2.6 | In this class |  | The riot cop kicked half a block, Riot shields, Regular police officers |
 
-## Rulings (33)
+## Rulings (37)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ Beats and rulings, not finished pages.
 | 180-1.2.r02.900.009 | B-0103 | Ruled | Chapter 2 ends with the squad's work done and the squad leaving; the protesters are able to escape detainment by the police in riot gear. | The Go Squad, The marchers, The riot police at the march |
 | 180-1.2.r00.900.010 | B-0121 | Ruled | Tess's Book 2 storyline sets up the emotional loss of Leta's murder (Book 3), so her arc and Leta's are tied. It also fleshes out Police Chief Whitford. | Tess Whitford, Leta Owolowo, Chief John Whitford |
 | 180-1.2.r00.900.011 | B-0122 | Ruled | Tess's storyline and Korede's are tied through the policeman's ball; information about government corruption is uncovered through that undercover operation. | The policeman's ball |
-| 180-1.2.r00.900.012 | B-0135 | Ruled | Officer Webb is Isaiah's killer, and he is the one who kills Leta. | Officer Webb, Leta Owolowo, Isaiah Bennett |
+| 180-1.2.r00.900.012 | B-0135 | Ruled | Officer Webb is Isaiah's killer, and he is the one who kills Leta. | Officer Webb, Leta Owolowo, Isaiah Bennett, Webb's killing of Isaiah Bennett |
 | 180-1.2.r00.900.013 | B-0137 | Ruled | A second march or demonstration happens the day it is ruled that Webb will not be indicted; another riot. Idea: this is where the mob turns on Victor, instead of a routine patrol. | Officer Webb, Regular police officers |
 | 180-1.2.r00.900.014 | B-0161 | Ruled | At the policeman's ball Tess uncovers that the Secretary of Defense and her father (Chief Whitford) are in cahoots. | Chief John Whitford, The policeman's ball |
 | 180-1.2.r00.900.015 | B-0162 | Ruled | The Secretary of Defense and Chief Whitford being in cahoots is part of the conspiracy the squad's separate investigations coalesce into. | Chief John Whitford |
@@ -43,9 +43,26 @@ Beats and rulings, not finished pages.
 | 180-1.2.r00.900.025 | B-0222 | Ruled | The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163. | Chief John Whitford, The policeman's ball |
 | 180-1.2.r00.900.026 | B-0231 | Ruled | The riot police at the march are not issued guns. No firearms in the kettle scenes (chapters 1 and 2); riot gear only: shields, batons, and the like. | Caledonia Police (CCPD), The riot police at the march, The march, The kettle and the pile, Riot shields |
 | 180-1.2.r02.900.027 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, "No better place, no better time", The kettle and the pile, The million views |
-| 180-1.2.r00.900.028 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.029 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
-| 180-1.2.r00.900.030 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
-| 180-1.2.r00.900.031 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
-| 180-1.2.r00.900.032 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
-| 180-1.2.r00.900.033 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r03.900.028 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, The marchers, The station where Victor is held, The squad's debate after the march, Leah bails Victor out of holding |
+| 180-1.2.r03.900.029 | B-0297, changed in part by B-0303 | Ruled | In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?' | Ben Bukowski, Tess Whitford, Harding Kain, Ahdia Bacchus, The black hole and what escapes it, The squad's debate after the march, The Book 1 recap joke |
+| 180-1.2.r03.900.030 | B-0298, changed in part by B-0300 | Ruled | Ben's points are met by mentioning Isaiah Bennett, murdered by that cop, Webb. It must not be stated like exposition. The trick of this chapter is getting a lot of details across through conversation; it helps that they go from location to location while they talk. | Ben Bukowski, Officer Webb, Isaiah Bennett, The squad's debate after the march, Webb's killing of Isaiah Bennett |
+| 180-1.2.r03.900.031 | B-0313, changed in part by B-0314 | Ruled | Protesters aren't detained long before they're released with a summons. Ben does not need to go to the precinct for Victor (Claude's move 3 reading rejected). Victor's time in holding is short. | Victor Hernandez, Ben Bukowski, The marchers, The station where Victor is held |
+| 180-1.2.r00.900.032 | CF-0754, series | Ruled | Becomes chief science officer of CADENS, with access to FAERIS teleport tech. He is the one who shoots Geneva. | Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.033 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Translocation (FAERIS), Dr. Jericho, CADENS, FAERIS, Geneva Windrow |
+| 180-1.2.r00.900.034 | OG-0016, series | Ruled | Jericho becomes chief science officer. | CADENS, Dr. Jericho |
+| 180-1.2.r00.900.035 | T-0685 | Ruled | After Book 1 he becomes CADENS chief science officer. | Jericho ambition, CADENS |
+| 180-1.2.r00.900.036 | T-0844 | Ruled | Book 2 must include a scene where Dr. Jericho is at least named as CADENS chief science officer. Scene not placed. | Jericho ambition, Dr. Jericho, CADENS |
+| 180-1.2.r00.900.037 | T-0845 | Ruled | The naming of Jericho as CADENS chief science officer must matter to the plot: something has to depend on it. Joe has no scene in mind; the DM proposes placement. | Jericho ambition, Dr. Jericho, CADENS |
+
+## PROPOSED beats, not ratified, not in any total (8)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 180-1.2.p03.120.001 | PROPOSED debate 2 | In this class |  | Riot shields, Riot batons, The riot police at the march, Regular police officers |
+| 180-1.2.p03.120.002 | PROPOSED debate 4 | In this class |  | The riot police at the march, Regular police officers |
+| 180-1.2.p03.120.003 | PROPOSED debate 5 | In this class |  | The riot police at the march, Regular police officers |
+| 180-1.2.p03.120.004 | PROPOSED debate 6 | In this class |  | Officer Webb, Regular police officers |
+| 180-1.2.p03.120.005 | PROPOSED debate 7 | In this class |  | Caledonia Police (CCPD) |
+| 180-1.2.p03.120.006 | PROPOSED debate 8 | In this class |  | The riot police at the march, Regular police officers |
+| 180-1.2.p03.120.007 | PROPOSED debate 9 | In this class |  | Chief John Whitford, Whitford is on Kain's payroll |
+| 180-1.2.p03.120.008 | PROPOSED debate 11 | In this class |  | Caledonia Police (CCPD) |

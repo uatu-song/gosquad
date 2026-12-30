@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (30)
+## Rulings (33)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 100-23.2.r00.900.003 | B-0129, series | Ruled | The danger of Kain winning the presidency is the dismantling of CADENS, which happens in later books. | CADENS |
 | 100-23.2.r00.900.004 | B-0140 | Ruled | Jericho plays both sides. He has no loyalty to Kain or Bellatrix; he is an opportunist looking to become a god. | Dr. Jericho, Bellatrix |
 | 100-23.2.r00.900.005 | B-0143 | Ruled | Eidolon is an agent of Bellatrix and Kain. Idea (maybe): Jericho is part of uncovering Eidolon. | Eidolon, Dr. Jericho, Bellatrix |
-| 100-23.2.r00.900.006 | B-0152 | Ruled | Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death. | Leah Turner, Victor Hernandez, Korede Owolowo, Leta Owolowo |
+| 100-23.2.r00.900.006 | B-0152 | Ruled | Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death. | Leah Turner, Victor Hernandez, Victor and Leah, Korede Owolowo, Leta Owolowo |
 | 100-23.2.r00.900.007 | B-0158 | Ruled | Kain: on the election campaign, winning only because of Eidolon's influence and other cheating measures. | Eidolon, The election |
 | 100-23.2.r00.900.008 | B-0182 | Ruled | The unforced error at Ruth's climax is made by the hand that controls the crowd: Eidolon, Kain, or both. | Eidolon, Ruth Carter |
 | 100-23.2.r00.900.009 | B-0183 | Ruled | The Kains seen in public are avatar clones. The Kain who is checked at Ruth's climax (move 35) has to be the actual Kain: Kain-prime, the source. | Kain has copies of himself, Ruth Carter |
@@ -22,17 +22,28 @@ Beats and rulings, not finished pages.
 | 100-23.2.r00.900.014 | B-0217 | Ruled | Move 12: Ahdia tries to kidnap Kain (the attempt of B-0147, which gets a decoy). This is withheld until Book 3. On the page in Book 2, Kain is just suddenly escalating. | Ahdia Bacchus, Kain has copies of himself |
 | 100-23.2.r00.900.015 | B-0221 | Ruled | The Eidolon offensive (unmasking, pivot, memory loss; B-0185-187) is the climax on the working piece set: 31 Jericho's plan goes forward; 32 it seems to work; 33 Eidolon pivots, the crowd turns, Leta steps in; 34 Leta turns them back, line to source Kain opens; 35 Ruth goes at Kain, he hides behind the crowd; 36 the small step. Confirmed by Joe's Yes. | Eidolon's fear amplification, Ruth Carter, Dr. Jericho, Leta Owolowo, Eidolon |
 | 100-23.2.r00.900.016 | B-0222 | Ruled | The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163. | Tess Whitford, Chief John Whitford, The Secretary of Defense, The policeman's ball |
-| 100-23.2.r00.900.017 | B-0244 | Ruled | Geneva was the avatar Bellatrix was going to use. When Geneva dies, Bellatrix has to back the remaining horse, Kain. The tearing of the fear fragment after Geneva's death is accepted as the best working reading ('the best we have to work with'). | Bellatrix, Eidolon, Geneva Windrow |
-| 100-23.2.r00.900.018 | B-0245 | Ruled | Kain's presidential run is a Book 2 development. The presidency only becomes a thing after Geneva is assassinated. | Geneva Windrow |
-| 100-23.2.r00.900.019 | B-0288, changed in part by B-0289 | Ruled | After Geneva is assassinated, Kain gets into the presidential race by simply announcing it. | Geneva Windrow |
+| 100-23.2.r00.900.017 | B-0244, changed in part by B-0310 | Ruled | Geneva was the avatar Bellatrix was going to use. When Geneva dies, Bellatrix has to back the remaining horse, Kain. The tearing of the fear fragment after Geneva's death is accepted as the best working reading ('the best we have to work with'). | Bellatrix, Eidolon, Geneva Windrow, The tearing: Eidolon's origin |
+| 100-23.2.r00.900.018 | B-0245 | Ruled | Kain's presidential run is a Book 2 development. The presidency only becomes a thing after Geneva is assassinated. | Geneva Windrow, Geneva's assassination |
+| 100-23.2.r00.900.019 | B-0288, changed in part by B-0289 | Ruled | After Geneva is assassinated, Kain gets into the presidential race by simply announcing it. | Geneva Windrow, Geneva's assassination |
 | 100-23.2.r00.900.020 | B-0289, changed in part by B-0290 | Ruled | Kain runs for president as an independent. He is not in the same party as Geneva. | Geneva Windrow |
 | 100-23.2.r00.900.021 | B-0290 | Ruled | Ballot mechanics are not needed on the page: Kain announces, and that is all that matters. He runs opposed, but it does not matter who the other candidate is; they don't stand a chance. |  |
-| 100-23.2.r00.900.022 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
-| 100-23.2.r00.900.023 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
-| 100-23.2.r00.900.024 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
-| 100-23.2.r00.900.025 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
-| 100-23.2.r00.900.026 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
-| 100-23.2.r00.900.027 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
-| 100-23.2.r00.900.028 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
-| 100-23.2.r00.900.029 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
-| 100-23.2.r00.900.030 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
+| 100-23.2.r03.900.022 | B-0297, changed in part by B-0303 | Ruled | In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?' | Ben Bukowski, Tess Whitford, Ahdia Bacchus, The black hole and what escapes it, THE POLICE, everything, The squad's debate after the march, The Book 1 recap joke |
+| 100-23.2.r03.900.023 | B-0303, changed in part by B-0305 | Ruled | The Book 1 recap joke in the debate (Kain, the black hole) needs punching up; lean heavily into the meta. Options offered by Claude, none chosen yet. | The black hole and what escapes it, The squad's debate after the march, The Book 1 recap joke |
+| 100-23.2.r00.900.024 | B-0310 | Ruled | The tearing happens before the book's events (it is the prologue). It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. This replaces the working reading that the tearing itself happens after Geneva's death; the rest of that ruling (Geneva was Bellatrix's avatar; she then backs Kain) stands. | Eidolon, Bellatrix, Geneva Windrow, Geneva's assassination, The tearing: Eidolon's origin |
+| 100-23.2.r00.900.025 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Bellatrix |
+| 100-23.2.r00.900.026 | CF-0761, series | Ruled | Bellatrix's puppet. | Bellatrix |
+| 100-23.2.r00.900.027 | MC-0023, series | Ruled | A Kain taken to the island melts. He is one of countless clone decoys. | Kain has copies of himself, Exile Island |
+| 100-23.2.r00.900.028 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Bellatrix |
+| 100-23.2.r00.900.029 | MC-0025, series | Ruled | Sept 2026: the team learns Kain can't be killed; the public never does. | Kain has copies of himself |
+| 100-23.2.r00.900.030 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain has copies of himself |
+| 100-23.2.r00.900.031 | TM-0014, series | Ruled | Joe's idea, logged, not ruled: Kain is deployed only here, as an agent of opposition. |  |
+| 100-23.2.r00.900.032 | K-0598 | Ruled | CHR-KAIN: does-not-know. He goes after them as ordinary people. | The Go Squad's identities are secret |
+| 100-23.2.r00.900.033 | T-0602 | Ruled | Kain's survival of death: the team and CADENS understand, the public doesn't. Punch #15. | Kain collects artifacts, CADENS |
+
+## PROPOSED beats, not ratified, not in any total (3)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-23.2.p03.200.001 | PROPOSED debate 9 | Fact | should be dead, on TV |  |
+| 100-23.2.p03.500.001 | PROPOSED debate 9 | Relationship | in bed with him | Chief John Whitford |
+| 100-23.2.p03.800.001 | PROPOSED debate 9 | Theme | now he's doing morning shows | Impunity of the powerful |

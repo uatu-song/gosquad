@@ -1,0 +1,18 @@
+# 710-P4 The million views: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P4.2.b02.610.001 | shot 2.10 | Used |  |  |
+
+## Rulings (4)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P4.2.r02.900.001 | B-0230 | Ruled | Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103). | Korede Owolowo, The Go Squad, The marchers, Korede's phone and stream |
+| 710-P4.2.r02.900.002 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, "No better place, no better time", THE POLICE, everything, The kettle and the pile |
+| 710-P4.2.r03.900.003 | B-0234 | Ruled | Chapter 3 is a flashback that segues from the end of chapter 2 (Korede's million views). It is the one Firas flashback kept early (B-0214). | Firas Bacchus, Korede Owolowo |
+| 710-P4.2.r02.900.004 | B-0296 | Ruled | At the end of chapter 2 Korede can be showing Leta the views counter (a million views). | Korede Owolowo, Leta Owolowo |

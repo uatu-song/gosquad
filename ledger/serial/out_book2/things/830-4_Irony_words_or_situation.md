@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the ratified shots (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,3 +10,16 @@ Beats and rulings, not finished pages.
 | 830-4.2.b01.650.002 | shot 1.6 | Occurs | to Korede only a community center director |  |
 | 830-4.2.b03.650.003 | shot 3.5 | Occurs | She tells him that's a fortune cookie |  |
 | 830-4.2.b03.650.004 | shot 3.9 | Occurs | It caught nothing but the dark and her own yell |  |
+| 830-4.2.b00.650.005 | tearing 5 | Occurs | there is nothing there |  |
+
+## PROPOSED beats, not ratified, not in any total (7)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-4.2.p03.650.001 | PROPOSED debate 4 | Occurs | for once, actually doing their jobs |  |
+| 830-4.2.p03.650.002 | PROPOSED debate 8 | Occurs | with her standing in the room |  |
+| 830-4.2.p03.650.003 | PROPOSED debate 10 | Occurs | Nobody looks at her for longer than the joke lasts |  |
+| 830-4.2.p03.650.004 | PROPOSED debate 11 | Occurs | the cops have one of theirs |  |
+| 830-4.2.p04.650.005 | PROPOSED treatment 2 | Occurs | The text reads like a booty call |  |
+| 830-4.2.p00.650.006 | PROPOSED station 3 | Occurs | She was not closest |  |
+| 830-4.2.p00.650.007 | PROPOSED convention 2 | Occurs | The security lead treats him as a temp |  |

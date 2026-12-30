@@ -1,0 +1,31 @@
+# 710-P3 The kettle and the pile: Book 2 so far
+
+Beats and rulings, not finished pages.
+
+## In the ratified shots (4)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P3.2.b01.610.001 | shot 1.9 | Used |  |  |
+| 710-P3.2.b01.610.002 | shot 1.10 | Used |  |  |
+| 710-P3.2.b02.610.003 | shot 2.2 | Used |  |  |
+| 710-P3.2.b02.610.004 | shot 2.8 | Used | breaks |  |
+
+## Rulings (5)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P3.2.r01.900.001 | B-0095 | Ruled | The police kettle the marchers. Korede ends up at the bottom of a pile of police and protesters; he can see the sky but cannot breathe (image: light at the end of a tunnel). He thinks he is about to die, and then someone saves him. | THE POLICE, everything, Korede Owolowo, The marchers |
+| 710-P3.2.r01.900.002 | B-0101 | Ruled | Chapter 1 ends with Korede pulled out of the pile, disoriented, hearing someone yell "No better place!" | "No better place, no better time", Korede Owolowo |
+| 710-P3.2.r01.900.003 | B-0148 | Ruled | Tess is the one who pulls Korede out of the pile (and it does not much matter who). | Tess Whitford, Korede Owolowo |
+| 710-P3.2.r00.900.004 | B-0231 | Ruled | The riot police at the march are not issued guns. No firearms in the kettle scenes (chapters 1 and 2); riot gear only: shields, batons, and the like. | Caledonia Police (CCPD), THE POLICE, everything, The riot police at the march, The march, Riot shields |
+| 710-P3.2.r02.900.005 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, "No better place, no better time", THE POLICE, everything, The million views |
+
+## PROPOSED beats, not ratified, not in any total (4)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 710-P3.2.p03.610.001 | PROPOSED debate 4 | Used |  |  |
+| 710-P3.2.p03.610.002 | PROPOSED debate 5 | Used |  |  |
+| 710-P3.2.p03.610.003 | PROPOSED debate 6 | Used |  |  |
+| 710-P3.2.p00.610.004 | PROPOSED station 5 | Used |  |  |

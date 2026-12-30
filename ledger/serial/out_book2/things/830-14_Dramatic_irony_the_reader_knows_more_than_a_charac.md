@@ -11,3 +11,12 @@ Beats and rulings, not finished pages.
 | 830-14.2.b02.650.003 | shot 2.4 | Occurs | from far too high |  |
 | 830-14.2.b02.650.004 | shot 2.5 | Occurs | at a speed nobody runs |  |
 | 830-14.2.b02.650.005 | shot 2.6 | Occurs | lands half a block away |  |
+
+## PROPOSED beats, not ratified, not in any total (4)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-14.2.p03.650.001 | PROPOSED debate 2 | Occurs | assumes Victor peeled off on his own |  |
+| 830-14.2.p03.650.002 | PROPOSED debate 6 | Occurs | It is a lie, and Ruth takes it |  |
+| 830-14.2.p04.650.003 | PROPOSED treatment 9 | Occurs | Ahdia does not know that |  |
+| 830-14.2.p00.650.004 | PROPOSED convention 5 | Occurs | She knows exactly whose |  |

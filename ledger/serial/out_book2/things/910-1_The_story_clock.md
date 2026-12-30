@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the ratified shots (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,3 +11,19 @@ Beats and rulings, not finished pages.
 | 910-1.2.b01.700.003 | shot 1.9 | Time | evening |  |
 | 910-1.2.b03.700.004 | shot 3.1 | Time | years ago |  |
 | 910-1.2.b03.700.005 | shot 3.2 | Time | night |  |
+| 910-1.2.b00.700.006 | tearing 1 | Time | night |  |
+| 910-1.2.b00.700.007 | tearing 3 | Time | 3 a.m. |  |
+
+## PROPOSED beats, not ratified, not in any total (9)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 910-1.2.p03.700.001 | PROPOSED debate 1 | Time | a second ago |  |
+| 910-1.2.p03.700.002 | PROPOSED debate 4 | Time | days |  |
+| 910-1.2.p04.700.003 | PROPOSED treatment 2 | Time | same night |  |
+| 910-1.2.p04.700.004 | PROPOSED treatment 4 | Time | today |  |
+| 910-1.2.p04.700.005 | PROPOSED treatment 5 | Time | all day |  |
+| 910-1.2.p04.700.006 | PROPOSED treatment 7 | Time | a few hours, night to morning |  |
+| 910-1.2.p04.700.007 | PROPOSED treatment 8 | Time | tonight |  |
+| 910-1.2.p00.700.008 | PROPOSED station 5 | Time | the evening |  |
+| 910-1.2.p00.700.009 | PROPOSED convention 1 | Time | the next day |  |

@@ -2,10 +2,20 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-18.2.b01.650.001 | shot 1.11 | Occurs | Cut. |  |
 | 830-18.2.b02.650.002 | shot 2.10 | Occurs | A million views |  |
 | 830-18.2.b03.650.003 | shot 3.10 | Occurs | Cut on the counter |  |
+| 830-18.2.b00.650.004 | tearing 10 | Occurs | the haze isn't clearing any more |  |
+
+## PROPOSED beats, not ratified, not in any total (4)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-18.2.p03.650.001 | PROPOSED debate 12 | Occurs | Nobody sees her go |  |
+| 830-18.2.p04.650.002 | PROPOSED treatment 10 | Occurs | She does not go yet |  |
+| 830-18.2.p00.650.003 | PROPOSED station 6 | Occurs | Then she needs it for her keys |  |
+| 830-18.2.p00.650.004 | PROPOSED convention 6 | Occurs | Hand-off |  |

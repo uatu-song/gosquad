@@ -18,3 +18,9 @@ Beats and rulings, not finished pages.
 | 180-4.2.r00.900.010 | PW-0009, series | Ruled | Countless clone decoys of himself. | Kain's copies |
 | 180-4.2.r00.900.011 | K-0496 | Ruled | TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15. | Kain's copies |
 | 180-4.2.r00.900.012 | K-0497 | Ruled | PUBLIC: does-not-know. Punch #15. | Kain's copies |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 180-4.2.p03.120.001 | PROPOSED debate 9 | In this class |  | Whitford is on Kain's payroll |

@@ -46,3 +46,43 @@ elect|710|The election||election
 +leah||||Battlea
 +whatif||||what if
 +grief||||grief/grieve
+# added 2026-12-30 (rulings B-0292 to B-0324, the tearing, and the proposed debate, treatment, station and convention beats)
+desksergeant|100|The desk sergeant||
+seclead|100|The convention security lead||
+windowperson|100|The person awake at the window||
+families|190|The marchers' families at the station||
+cellmates|190|The people Victor meets in holding||
+wholebeing|195|The whole being Eidolon is torn from||whole being
+otherthreads|195|The other colours, scattered when fear is torn out||
+citydogs|195|The city's dogs||
+battlesuits|220|The squad's battle suits||battle suits
+bensuit|340|Ben's security suit, earpiece and lanyard||
+lunchbag|350|Ryu's lunch bag and ice pack||
+bailmoney|350|Leah's bail money in singles||
+leahkeys|330|Leah's keys||
+banners|350|The Geneva banners||
+cageshape|350|The shape with too many sides||
+convcenter|410|The convention center||convention center
+precinct|410|The station where Victor is held||precinct/the station/in holding/of holding
+ahdiaroom|420|Ahdia's room||into her room
+genevadoor|410|The door with Geneva's name, backstage||
+skyplace|470|The place with no ground and no sky||
+debate|710|The squad's debate after the march||debate
+protestwatch|710|The squad's days on protest watch||protest watch
+isaiahkilling|710|Webb's killing of Isaiah Bennett||murdered by that cop/murder of Isaiah/Isaiah's killer
+recapjoke|710|The Book 1 recap joke||recap
+bailout|710|Leah bails Victor out of holding||bailed out of holding/bails him out
+treatment|710|Ahdia's CR-7 treatment with Ryu||the treatment/CR-7 treatment/CR-7 to do its job/showing up with the CR-7
+uuptext|710|The "u up?" text||u up
+ahdiaryu|710|Ahdia and Ryu's crush||crush/flirting
+ryulift|710|Ryu asks Ahdia for a lift||a lift/a ride
+convention|710|The convention and Geneva's speech||convention/speech before she is killed/her speech/Geneva's speech
+bengig|710|Ben's security job at the convention||moonlights
+genevabourn|710|Geneva and Bourn's scene before the speech||Geneva-Bourn/Geneva and Bourn's
+genevashot|710|Geneva's assassination|THR-GENEVA-ASSASSINATION|Geneva is shot/Geneva is assassinated
+stolengear|710|Ahdia took CADENS gear at the end of Book 1||CADENS gear
+tearing|710|The tearing: Eidolon's origin||tearing/torn/prologue
+honey|720|Bourn has Ahdia looked after with CR-7, a badly kept secret||badly kept secret
+imfine|720|Ahdia hides how bad she is||brave face/hiding deep pain
+haze|730|The haze of what the city feels||
++victorleah||||romance/became a couple

@@ -10,7 +10,7 @@ Beats and rulings, not finished pages.
 | 100-1.2.b03.400.001 | shot 3.4 | Speaks | asks what she's filming |  |
 | 100-1.2.b03.500.001 | shot 3.4 | Relationship |  | Tess Whitford |
 | 100-1.2.b03.600.001 | shot 3.4 | Acts | walks back and stands beside her |  |
-| 100-1.2.b03.400.002 | shot 3.5 | Speaks | fight, flight or freeze as fuel; firasline setup |  |
+| 100-1.2.b03.400.002 | shot 3.5 | Speaks | fight, flight or freeze as fuel |  |
 | 100-1.2.b03.800.002 | shot 3.5 | Theme | the line | Fear response: fight, flight or freeze as fuel |
 | 100-1.2.b03.300.001 | shot 3.6 | Uses ability |  | Parkour and freerunning |
 | 100-1.2.b03.320.001 | shot 3.6 | Parkour move | jumps back across | Leap or jump |

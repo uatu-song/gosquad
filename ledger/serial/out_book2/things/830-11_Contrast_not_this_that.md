@@ -2,10 +2,17 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-11.2.b01.650.001 | shot 1.7 | Occurs | The worst-off blocks, then the gentrified ones |  |
 | 830-11.2.b01.650.002 | shot 1.8 | Occurs | The crowd thins around Korede while he stays |  |
 | 830-11.2.b02.650.003 | shot 2.9 | Occurs | with no speech and no pose |  |
+| 830-11.2.b00.650.004 | tearing 6 | Occurs | She isn't angry and it isn't a fight |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-11.2.p04.650.001 | PROPOSED treatment 5 | Occurs | She is funny at him and he is accurate at her |  |

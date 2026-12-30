@@ -32,7 +32,7 @@ Beats and rulings, not finished pages.
 | 100-19.2.b03.860.002 | shot 3.9 | Makes a joke | She posts it anyway | Comic irony, Self-deprecating |
 | 100-19.2.b03.800.008 | shot 3.10 | Theme | the first post | Hope and what sustains it |
 
-## Rulings (20)
+## Rulings (25)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -53,6 +53,31 @@ Beats and rulings, not finished pages.
 | 100-19.2.r00.900.015 | B-0215 | Ruled | Impulsiveness is not Tess's defining characteristic. Some of the impulsive, costly moves in Book 2 belong to Ruth. | Ruth Carter |
 | 100-19.2.r00.900.016 | B-0222 | Ruled | The policeman's ball sits at move 15 (source Kain moves to safety beside the SecDef and Chief Whitford), not 23. Tess is a guest there; she overhears the line; move 23 is where it clicks and the secret is taken. Replaces the placement in B-0161/B-0163. | Harding Kain, Chief John Whitford, The Secretary of Defense, The policeman's ball |
 | 100-19.2.r03.900.017 | B-0235 | Ruled | Chapter 3's ten-shot flashback is codified: match cut from Korede's view counter to a counter reading 12, years ago; Tess, new, frozen at a rooftop gap with her phone; the others wait and nobody calls; Firas comes back and says his line; she calls it a fortune cookie; he laughs and jumps; she pockets the phone recording and jumps, heard not seen; she posts the dark clip; the counter ticks to 13. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | Firas Bacchus, Korede Owolowo, Firas's line on fear |
-| 100-19.2.r00.900.018 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
-| 100-19.2.r00.900.019 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS |
-| 100-19.2.r00.900.020 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+| 100-19.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Ruth Carter, Leah Turner, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The station where Victor is held, The squad's debate after the march, Leah bails Victor out of holding |
+| 100-19.2.r03.900.019 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, The Go Squad, Ahdia's penthouse, The MCC, The squad's battle suits, Ahdia's room, The squad's debate after the march |
+| 100-19.2.r03.900.020 | B-0297, changed in part by B-0303 | Ruled | In the debate: Ben complains that the line between vigilante team and street gang starts to blur when they are beating up cops who are actually, finally, doing their jobs. The enemy is made to be the police against its citizens. Tess's father being the police chief gets a mention, and that he is in bed with Kain, who should be dead but is on TV. One of them, maybe Ahdia, gets a funny line that plainly recaps Book 1, such as 'Remember how he got almost as tall as this building before we dropped a mini black hole on him?' | Ben Bukowski, Harding Kain, Ahdia Bacchus, The black hole and what escapes it, THE POLICE, everything, The squad's debate after the march, The Book 1 recap joke |
+| 100-19.2.r03.900.021 | B-0301 | Ruled | The line "He wasn't some junkie or ex-con. The man was an engineer." is probably Ruth's, presuming Tess already has some zingers thrown in. The writing in this chapter has to be tight as a drum. | Ruth Carter, Isaiah Bennett, The squad's debate after the march |
+| 100-19.2.r03.900.022 | B-0307 | Ruled | The Book 1 recap in the debate, Joe's sequence after his edit: Ahdia's 'Previously, on Go Squad' line; Tess: 'Who are you explaining this to? We were all there.'; Ahdia answers: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' The line 'Somebody might've missed it.' is dropped. | Ahdia Bacchus, The Go Squad, The squad's debate after the march, The Book 1 recap joke |
+| 100-19.2.r00.900.023 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Translocation (FAERIS), FAERIS |
+| 100-19.2.r00.900.024 | T-0605 | Ruled | Tess works on her own, with her own FAERIS. Ruled for the assassination scene that opens Book 2. | Ahdia runs support from the MCC, FAERIS |
+| 100-19.2.r00.900.025 | T-0607 | Ruled | In Book 2 Tess has her own personal FAERIS. | Tess can't repeat the teleport, FAERIS |
+
+## PROPOSED beats, not ratified, not in any total (15)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-19.2.p03.300.001 | PROPOSED debate 1 | Uses ability | lands everyone | Tess's teleportation (by FAERIS) |
+| 100-19.2.p03.610.001 | PROPOSED debate 1 | Used | already on it | Tess's phone |
+| 100-19.2.p03.220.001 | PROPOSED debate 3 | Wears | hood still up | Tess's hood |
+| 100-19.2.p03.610.002 | PROPOSED debate 3 | Used | unzips it one-handed | Tess's armor |
+| 100-19.2.p03.610.003 | PROPOSED debate 3 | Used |  | Tess's phone |
+| 100-19.2.p03.400.001 | PROPOSED debate 5 | Speaks | reads him the stream's numbers |  |
+| 100-19.2.p03.500.001 | PROPOSED debate 5 | Relationship | on the same side | Ruth Carter |
+| 100-19.2.p03.500.002 | PROPOSED debate 5 | Relationship | against each other | Ben Bukowski |
+| 100-19.2.p03.610.004 | PROPOSED debate 5 | Used | the stream, on her phone | Korede's phone and stream |
+| 100-19.2.p03.610.005 | PROPOSED debate 5 | Used | turned to show the kid | Tess's phone |
+| 100-19.2.p03.230.001 | PROPOSED debate 6 | Body | follows her finger |  |
+| 100-19.2.p03.500.003 | PROPOSED debate 7 | Relationship | in the middle | Leah Turner, Ben Bukowski |
+| 100-19.2.p03.610.006 | PROPOSED debate 7 | Used | the corner of it | Ahdia's couch |
+| 100-19.2.p03.400.002 | PROPOSED debate 9 | Speaks | "Who are you explaining this to? We were all there." |  |
+| 100-19.2.p03.860.001 | PROPOSED debate 9 | Makes a joke | Who are you explaining this to | Deadpan and dry wit |

@@ -2,19 +2,19 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (17)
+## Rulings (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-21.2.r00.900.001 | B-0083, changed in part by B-0209 | Ruled | Move 3 (Nc3, the b1 knight) is someone taking up a position behind the marchers and watching over them: Ben up high with binoculars (Leah possibly the same idea at street level). | Ben Bukowski, The marchers |
-| 100-21.2.r00.900.002 | B-0123 | Ruled | Victor and Leah: an established romance is their line in Book 2. | Victor Hernandez |
+| 100-21.2.r00.900.002 | B-0123 | Ruled | Victor and Leah: an established romance is their line in Book 2. | Victor Hernandez, Victor and Leah |
 | 100-21.2.r00.900.003 | B-0124, series | Ruled | Leah is incapacitated in the riot in which Leta is killed, saving Korede. [That riot is in Book 3 by Joe's earlier words; reading.] | Korede Owolowo, Leta Owolowo |
 | 100-21.2.r00.900.004 | B-0126 | Ruled | What is causing people to change and become fear-driven is part of the investigation. The answer is not given at once as an alien entity; it has to be discovered. How and by whom is open (idea: Victor and Leah). | Eidolon's fear amplification, Victor Hernandez |
-| 100-21.2.r00.900.005 | B-0152 | Ruled | Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death. | Victor Hernandez, Harding Kain, Korede Owolowo, Leta Owolowo |
-| 100-21.2.r00.900.006 | B-0153 | Ruled | Victor: the romance with Leah, not tacked on; aim for crowd-pleasing. | Victor Hernandez |
+| 100-21.2.r00.900.005 | B-0152 | Ruled | Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death. | Victor Hernandez, Harding Kain, Victor and Leah, Korede Owolowo, Leta Owolowo |
+| 100-21.2.r00.900.006 | B-0153 | Ruled | Victor: the romance with Leah, not tacked on; aim for crowd-pleasing. | Victor Hernandez, Victor and Leah |
 | 100-21.2.r00.900.007 | B-0166 | Ruled | At the ball Tess overhears something that almost sounds like nonsense (reading: about Isaiah's mini sun tech). When the team compares notes she mentions it and it clicks with Ben or Leah or someone. | Tess Whitford, Ben Bukowski, Isaiah Bennett, The policeman's ball, The mini sun |
-| 100-21.2.r00.900.008 | B-0169 | Ruled | Victor and Leah became a couple only between Books 1 and 2. Book 1 shows their flirtation; the reader has not seen them together as a couple before Book 2. | Victor Hernandez |
-| 100-21.2.r00.900.009 | B-0170 | Ruled | The romance turns on a fear of commitment that comes from their line of work: they could lose each other in an instant. Leah is the skeptic about closer ties; she wants it but is too practical to indulge fully. Victor pushes for deeper commitment, romantic, caring and vulnerable. Her later incapacitation proves her right and devastates him. | Victor Hernandez |
+| 100-21.2.r00.900.008 | B-0169 | Ruled | Victor and Leah became a couple only between Books 1 and 2. Book 1 shows their flirtation; the reader has not seen them together as a couple before Book 2. | Victor Hernandez, Victor and Leah |
+| 100-21.2.r00.900.009 | B-0170 | Ruled | The romance turns on a fear of commitment that comes from their line of work: they could lose each other in an instant. Leah is the skeptic about closer ties; she wants it but is too practical to indulge fully. Victor pushes for deeper commitment, romantic, caring and vulnerable. Her later incapacitation proves her right and devastates him. | Victor Hernandez, Victor and Leah |
 | 100-21.2.r00.900.010 | B-0172 | Ruled | Leah derives her self-value from being Battlea. She has a day job as a barista, is on a roller derby team, and squats in Ahdia's penthouse at Ahdia's invitation, which gives her self-esteem issues. | Ahdia Bacchus, Ahdia's penthouse |
 | 100-21.2.r00.900.011 | B-0173 | Ruled | In a nutshell: Leah treats it as casual sex; Victor wants more. | Victor Hernandez |
 | 100-21.2.r00.900.012 | B-0174 | Ruled | Leah and Ahdia are basically roommates; a late-night, slice-of-life scene between them goes in, carrying weight in subtle ways (how is not decided). | Ahdia Bacchus |
@@ -23,3 +23,36 @@ Beats and rulings, not finished pages.
 | 100-21.2.r00.900.015 | B-0193 | Ruled | In Book 2, Ahdia's one-on-one scenes are with Ruth and with Leah; that is enough for now. The Leah conversation could highlight Ahdia keeping the squad at arm's length. Scenes with the other teammates wait for the book where the spotlight returns to her (reading: Book 3). Narrows B-0175. | Ahdia Bacchus, Ruth Carter, The Go Squad |
 | 100-21.2.r00.900.016 | B-0205 | Ruled | Move 22 (placeholder): Ruth's safety was not having to make decisions. After Victor and Leah are attacked she is forced to try to disband the Go Squad for their safety. It does not hold; Leta's side loses cover. | Ruth Carter, The Go Squad, Victor Hernandez, Leta Owolowo |
 | 100-21.2.r00.900.017 | B-0216 | Ruled | Working piece set after the full game analysis (list in the log entry of this date): Victor = dark bishop; Leah = g1 knight; a1 rook = what Firas left them; b-pawn = Ryu for Ahdia; e-pawn = Bourn and CADENS; g-pawn = Leta; enemy light bishop = the shooter; f5 pawn = the shooter's trail; b8 knight = Webb and the police; king's rook = SecDef and Whitford; d5 pawn = their secret. Move 30 is made on Ruth's word. Others unchanged. | Firas Bacchus, Ruth Carter, Ahdia Bacchus, Victor Hernandez, Chief John Whitford, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, The Secretary of Defense, THE POLICE, everything, Leta Owolowo, Officer Webb |
+| 100-21.2.r03.900.018 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Victor Hernandez, The Go Squad, Caledonia, THE POLICE, everything, The marchers, The station where Victor is held, The squad's debate after the march, Leah bails Victor out of holding |
+| 100-21.2.r00.900.019 | B-0314 | Ruled | Victor does get bailed out, but not by Ben. Leah goes down to the station and bails him out. It gives the two of them a chance to illustrate their romance for the first time in the open. | Victor Hernandez, Ben Bukowski, Victor and Leah, The station where Victor is held, Leah bails Victor out of holding |
+
+## PROPOSED beats, not ratified, not in any total (26)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-21.2.p03.610.001 | PROPOSED debate 3 | Used | unlaces them hopping | Leah's boots with derby laces |
+| 100-21.2.p03.610.002 | PROPOSED debate 3 | Used | under one arm | Leah's skating pads |
+| 100-21.2.p03.860.001 | PROPOSED debate 3 | Makes a joke | Leah is hopping, unlacing boots as she goes | Physical comedy |
+| 100-21.2.p03.230.001 | PROPOSED debate 6 | Body | wrist checked |  |
+| 100-21.2.p03.200.001 | PROPOSED debate 7 | Fact | stays here on Ahdia's invitation |  |
+| 100-21.2.p03.400.001 | PROPOSED debate 7 | Speaks | wants both of them to be right |  |
+| 100-21.2.p03.500.001 | PROPOSED debate 7 | Relationship | in the middle | Ben Bukowski, Tess Whitford |
+| 100-21.2.p03.500.002 | PROPOSED debate 7 | Relationship | living there | Ahdia Bacchus |
+| 100-21.2.p03.600.001 | PROPOSED debate 7 | Acts | feeds everybody |  |
+| 100-21.2.p03.800.001 | PROPOSED debate 7 | Theme | wants both of them to be right | Both/and |
+| 100-21.2.p03.500.003 | PROPOSED debate 11 | Relationship |  | Victor Hernandez |
+| 100-21.2.p03.600.002 | PROPOSED debate 11 | Acts | is the one who goes |  |
+| 100-21.2.p03.610.003 | PROPOSED debate 11 | Used | face down three times, then it rings | Leah's phone |
+| 100-21.2.p00.220.001 | PROPOSED station 1 | Wears | laces still on | Leah's boots with derby laces |
+| 100-21.2.p00.610.004 | PROPOSED station 1 | Used | counts out small bills | Leah's bail money in singles |
+| 100-21.2.p00.500.004 | PROPOSED station 2 | Relationship |  | Victor Hernandez |
+| 100-21.2.p00.200.002 | PROPOSED station 3 | Fact | she was not closest |  |
+| 100-21.2.p00.400.002 | PROPOSED station 3 | Speaks | makes it an errand |  |
+| 100-21.2.p00.500.005 | PROPOSED station 3 | Relationship |  | Victor Hernandez |
+| 100-21.2.p00.800.002 | PROPOSED station 3 | Theme | makes it an errand | Avoidance vs action |
+| 100-21.2.p00.400.003 | PROPOSED station 5 | Speaks | wants to talk about the fight |  |
+| 100-21.2.p00.500.006 | PROPOSED station 5 | Relationship |  | Victor Hernandez |
+| 100-21.2.p00.500.007 | PROPOSED station 6 | Relationship |  | Victor Hernandez |
+| 100-21.2.p00.600.003 | PROPOSED station 6 | Acts | lets him, for one block |  |
+| 100-21.2.p00.610.005 | PROPOSED station 6 | Used |  | Leah's keys |
+| 100-21.2.p00.800.003 | PROPOSED station 6 | Theme | then she needs it for her keys | Avoidance vs action |

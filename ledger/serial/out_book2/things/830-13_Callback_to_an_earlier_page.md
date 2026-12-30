@@ -2,10 +2,17 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the ratified shots (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 830-13.2.b01.650.001 | shot 1.11 | Occurs | No better place |  |
 | 830-13.2.b02.650.002 | shot 2.1 | Occurs | No better time |  |
 | 830-13.2.b03.650.003 | shot 3.1 | Occurs | The view counter on Korede's phone becomes a view counter on another phone |  |
+| 830-13.2.b00.650.004 | tearing 10 | Occurs | Back to the same window |  |
+
+## PROPOSED beats, not ratified, not in any total (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 830-13.2.p03.650.001 | PROPOSED debate 9 | Occurs | we feed him to a black hole |  |

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (7)
+## In the ratified shots (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,6 +13,8 @@ Beats and rulings, not finished pages.
 | 810-P1.2.b03.800.005 | shot 3.2 | Theme | freeze | Tess Whitford |
 | 810-P1.2.b03.800.006 | shot 3.5 | Theme | the line | Firas Bacchus |
 | 810-P1.2.b03.800.007 | shot 3.8 | Theme | the jump | Tess Whitford |
+| 810-P1.2.b00.800.008 | tearing 3 | Theme | the fear is eased | The whole being Eidolon is torn from, The person awake at the window |
+| 810-P1.2.b00.800.009 | tearing 10 | Theme | the shaking is back | The person awake at the window |
 
 ## Rulings (4)
 
