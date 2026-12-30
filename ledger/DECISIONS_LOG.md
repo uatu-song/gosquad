@@ -1766,3 +1766,9 @@ Claude had reported the evening's rulings as a list of B-numbers.
 Earlier, same evening: "Codify as we ratify. I forgot ch1"
 
 **Done:** the evening's rulings (B-0218 to B-0231) were also filed under their categories: characters, character arcs, powers, items, organizations, chapters, mechanics. From here on each ratified point goes to its category ledger in the same turn, and reports to Joe are grouped by category with plain names.
+
+## 2026-12-29 (evening): Codifying must adhere to the existing codex
+
+**Joe, verbatim:** "I could swear I've asked for codifying before, and this shouldn't be new. It should actually adhere to the existing codex"
+
+Restates the standing rule of 2026-12-26 (codify as we go, one code system). No new row.
