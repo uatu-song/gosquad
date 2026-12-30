@@ -3,7 +3,7 @@
 - Ratified shots coded: 210: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10.
 - Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 597 in force (407 for Book 2, 190 for the series). 17 replaced rulings are left out of the counts and listed at the end. 7 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 599 in force (408 for Book 2, 191 for the series). 17 replaced rulings are left out of the counts and listed at the end. 7 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -15,18 +15,18 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 5 | 22 | 5 | 1 |
-| 100-2 | Ruth Carter | 25 | 83 | 22 |  |
+| 100-2 | Ruth Carter | 25 | 85 | 22 |  |
 | 100-10 | Faraz Bacchus |  | 21 |  |  |
 | 100-11 | Naima Bacchus |  | 16 |  |  |
 | 100-12 | Ahdia Bacchus | 39 | 130 | 4 |  |
 | 100-16 | Ben Bukowski | 34 | 29 | 4 |  |
-| 100-19 | Tess Whitford | 62 | 64 | 6 |  |
+| 100-19 | Tess Whitford | 61 | 64 | 6 |  |
 | 100-20 | Victor Hernandez | 19 | 42 | 5 |  |
 | 100-21 | Leah Turner | 38 | 70 | 3 | 1 |
-| 100-22 | Dr. Jericho | 5 | 37 | 4 |  |
+| 100-22 | Dr. Jericho | 5 | 38 | 4 |  |
 | 100-23 | Harding Kain | 23 | 40 | 2 |  |
 | 100-32 | Chief John Whitford | 28 | 10 | 3 |  |
-| 100-55 | Director Harriet Bourn | 21 | 27 | 10 |  |
+| 100-55 | Director Harriet Bourn | 21 | 28 | 10 |  |
 | 100-66 | Dr. Ryu Matsuda | 16 | 36 | 4 |  |
 | 100-76 | The Secretary of Defense | 7 | 8 |  |  |
 | 100-132 | Howitzer, CADENS operative | 1 | 4 | 1 |  |
@@ -108,7 +108,7 @@
 | 195-P1 | The whole being Eidolon is torn from | 6 | 2 |  |  |
 | 195-P2 | The other colours, scattered when fear is torn out | 2 |  |  |  |
 | 195-P3 | The city's dogs | 2 |  |  |  |
-| 195-P4 | Eidolon | 8 | 35 | 3 |  |
+| 195-P4 | Eidolon | 8 | 36 | 3 |  |
 | 195-P5 | The Helminth |  | 6 |  |  |
 
 ## 210 Tech: FAERIS and its parts
@@ -116,7 +116,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 210-1 | FAERIS drone (the unit that tracks Ahdia) | 2 | 1 |  |  |
-| 210-2 | FAERIS | 2 | 31 | 1 |  |
+| 210-2 | FAERIS | 1 | 32 | 1 |  |
 | 210-5 | AR-Ryu |  | 2 |  |  |
 | 210-P1 | Tess's own FAERIS drone | 7 | 9 | 1 |  |
 | 210-P2 | Mother FAERIS |  | 1 |  |  |
@@ -394,7 +394,7 @@
 | Code | Name | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |
 |---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | 2 | 1 | 1 |  |
-| 520-5 | CADENS | 7 | 43 | 4 |  |
+| 520-5 | CADENS | 7 | 44 | 4 |  |
 | 520-7 | CIA |  | 1 |  |  |
 
 ## 530 Organizations: business, politics, crime
@@ -412,13 +412,14 @@
 |---|---|---|---|---|---|
 | 610-1 | Time power | 5 | 6 | 1 |  |
 | 610-3 | Tess's teleportation (by FAERIS) | 7 |  |  |  |
-| 610-5 | Translocation (FAERIS) | 3 | 10 |  |  |
+| 610-5 | Translocation (FAERIS) | 3 | 11 |  |  |
 | 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 1 |  |  |  |
 | 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 1 |  |  |  |
 | 610-13 | Ruth's callouts | 1 |  |  |  |
 | 610-17 | Kain's growth and strength | 1 |  |  |  |
 | 610-P1 | Rewinding time | 3 | 3 | 1 |  |
 | 610-P2 | FAERIS's field adaptive abilities (limited range) | 2 | 2 | 1 |  |
+| 610-P3 | FAERIS can detect Eidolon | 1 | 1 |  |  |
 
 ## 620 Abilities: trained skills
 
@@ -559,9 +560,9 @@
 | 710-P84 | Tess is ashamed of her father, the chief | 4 | 1 |  |  |
 | 710-P85 | The fear training, in flashback | 1 | 3 |  | 1 |
 | 710-P86 | The squad's identity is not to be threatened |  | 1 |  |  |
-| 710-P87 | Tess's FAERIS keeps watch over Ruth | 6 | 2 | 1 |  |
+| 710-P87 | Tess's FAERIS keeps watch over Ruth | 5 | 3 | 1 |  |
 | 710-P88 | Tess and her FAERIS, a relationship | 2 | 2 |  |  |
-| 710-P89 | Eidolon targets Ruth |  | 4 |  |  |
+| 710-P89 | Eidolon targets Ruth | 1 | 5 |  |  |
 | 710-P90 | Eidolon's moving point of view |  | 1 |  |  |
 
 ## 720 Story: secrets
@@ -577,7 +578,7 @@
 | 720-21 | The caller works with Kain |  | 1 |  |  |
 | 720-27 | Kain has copies of himself | 2 | 9 |  |  |
 | 720-29 | Kain blames an impersonator | 1 |  |  |  |
-| 720-P1 | The hint that FAERIS drones were used | 3 | 1 | 2 |  |
+| 720-P1 | The hint that FAERIS drones were used | 2 | 1 | 2 |  |
 | 720-P2 | Who shot Geneva: the reader isn't told | 5 | 3 | 4 |  |
 | 720-P3 | Ahdia hides how bad she is | 4 | 2 |  |  |
 | 720-P4 | Bourn has Ahdia looked after with CR-7, a badly kept secret | 1 | 1 |  |  |
@@ -601,7 +602,8 @@
 | 720-P22 | Ahdia is not where the squad thinks she is | 5 |  |  |  |
 | 720-P23 | The anonymous call to the squad is Ryu | 3 | 3 |  |  |
 | 720-P24 | How Jericho knows about Eidolon | 1 | 1 |  |  |
-| 720-P25 | Eidolon is already inside CADENS, influenced by Jericho |  | 2 | 1 |  |
+| 720-P25 | Eidolon is already inside CADENS, influenced by Jericho |  | 3 | 1 |  |
+| 720-P26 | Jericho's motive: a fear-infected CADENS he can steer |  | 2 |  |  |
 
 ## 730 Story: lore and world history
 

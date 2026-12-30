@@ -277,7 +277,7 @@ tessshame|710|Tess is ashamed of her father, the chief||she is ashamed of/she's 
 feartraining|710|The fear training, in flashback||fear-training flashback/fear-resistant training/fear training/fear flashback
 # added 2026-12-30 (B-0457 to B-0462, move 10 and move 19)
 insidecomms|250|Ruth and Tess's comms inside CADENS, through the drone||comms inside
-faeriswatch|710|Tess's FAERIS keeps watch over Ruth||protecting Ruth/leave Ruth unprotected/FAERIS off Ruth
+faeriswatch|710|Tess's FAERIS keeps watch over Ruth||protecting Ruth/leave Ruth unprotected/FAERIS off Ruth/Ruth was protected/reason she was protected
 tessfaeris|710|Tess and her FAERIS, a relationship||relationship with her FAERIS/a relationship and not just a tool
 triomfgarage|450|The TRIOMF Security garage||
 noexpose|710|The squad's identity is not to be threatened||threaten the secret identity
@@ -291,8 +291,11 @@ eidolonreading|250|The CADENS reading over Caledonia since the shooting||CADENS 
 ancientsignals|730|The ancient histories in the signals Jericho studies||ancient histories
 jerichoknows|720|How Jericho knows about Eidolon||for how he knows
 # added 2026-12-30 (B-0470 to B-0476; moves 20 to 22 are a shape only)
-eidoloncadens|720|Eidolon is already inside CADENS, influenced by Jericho||already in CADENS/already affected by Eidolon
+eidoloncadens|720|Eidolon is already inside CADENS, influenced by Jericho||already in CADENS/already affected by Eidolon/fear-infected operatives
 eidolonruth|710|Eidolon targets Ruth||Eidolon targets her/affecting Ruth/affect Ruth/latest to succumb/beginning of her fear state
 +disband||||disband/disbands/disbanding
 jerichoimmune|730|Jericho has no fears and is immune to Eidolon||immune to Eidolon
 eidolonpov|710|Eidolon's moving point of view||POV camera
+# added 2026-12-30 (B-0477, B-0478)
+drone_sees|610|FAERIS can detect Eidolon||detect Eidolon
+jerichomotive|720|Jericho's motive: a fear-infected CADENS he can steer||play doh/motive is an open question

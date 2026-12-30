@@ -2,12 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## Rulings (2)
+## Rulings (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 720-P25.2.r00.900.001 | B-0474, changed in part by B-0476 | Ruled | Background knowledge, not written into the story beat: Eidolon is already in CADENS, somehow secretly being influenced by Jericho. The how depends on the way Eidolon works. Jericho planned on affecting Ruth the next time he saw her. His motive is an open question. | Dr. Jericho, Eidolon, Ruth Carter, CADENS, Eidolon targets Ruth, Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |
+| 720-P25.2.r00.900.001 | B-0474, changed in part by B-0477 | Ruled | Background knowledge, not written into the story beat: Eidolon is already in CADENS, somehow secretly being influenced by Jericho. The how depends on the way Eidolon works. Jericho planned on affecting Ruth the next time he saw her. His motive is an open question. | Dr. Jericho, Eidolon, Ruth Carter, CADENS, Eidolon targets Ruth, Jericho's motive: a fear-infected CADENS he can steer, Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |
 | 720-P25.2.r10.900.002 | B-0476 | Ruled | CADENS operatives were already affected by Eidolon, as seen in Ruth's observations inside the building (move 10). Ruth is just the latest to succumb. | Ruth Carter, Eidolon, CADENS, Eidolon targets Ruth, Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |
+| 720-P25.2.r20.900.003 | B-0477 | Ruled | Good enough for now as motive: Ruth is simply the latest to succumb. The CADENS base full of fear-infected operatives becomes like play doh in Jericho's hands, more easily manipulated and steered. Bourn is off-site during this (for spy reasons, unspecified). | Dr. Jericho, Director Harriet Bourn, Ruth Carter, CADENS, Eidolon targets Ruth, Jericho's motive: a fear-infected CADENS he can steer |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (1)
 

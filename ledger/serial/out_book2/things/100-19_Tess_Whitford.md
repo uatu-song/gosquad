@@ -156,24 +156,24 @@ Beats and rulings, not finished pages.
 | 100-19.2.b00.600.032 | move 19 3 | Acts | keeps watch |  |
 | 100-19.2.b00.400.015 | move 19 4 | Speaks | "She's fine. It's one night." |  |
 | 100-19.2.b00.600.033 | move 19 4 | Acts | sends the drone away and does not look at the building again |  |
+| 100-19.2.b00.620.003 | move 19 4 | Knows | not that the drone was keeping Eidolon off Ruth |  |
 | 100-19.2.b00.800.019 | move 19 4 | Theme | she leaves Ruth unwatched | Team and chosen family |
 | 100-19.2.b00.300.011 | move 19 5 | Uses ability | running along the roofline opposite | Parkour and freerunning |
 | 100-19.2.b00.320.008 | move 19 5 | Parkour move | running to keep the feed | Sprint or running line |
 | 100-19.2.b00.600.034 | move 19 5 | Acts | runs the roofline to keep the feed |  |
 | 100-19.2.b00.800.020 | move 19 5 | Theme | she is the one watching | Surveillance and being watched |
-| 100-19.2.b00.620.003 | move 19 7 | Knows | Kain's line, without its context |  |
-| 100-19.2.b00.620.004 | move 19 7 | Knows | that Kain has clones, from that line (B-0469) |  |
+| 100-19.2.b00.620.004 | move 19 7 | Knows | Kain's line, without its context |  |
+| 100-19.2.b00.620.005 | move 19 7 | Knows | that Kain has clones, from that line (B-0469) |  |
 | 100-19.2.b00.600.035 | move 19 8 | Acts | stops running |  |
-| 100-19.2.b00.620.005 | move 19 8 | Knows | her father is a goon, not a boss |  |
+| 100-19.2.b00.620.006 | move 19 8 | Knows | her father is a goon, not a boss |  |
 | 100-19.2.b00.500.030 | move 19 10 | Relationship | the way she has for weeks | Ruth Carter |
 | 100-19.2.b00.610.010 | move 19 10 | Used | does not answer |  |
-| 100-19.2.b00.610.011 | move 19 11 | Used | could have checked it |  |
 | 100-19.2.b00.400.016 | move 19 12 | Speaks | its name |  |
 | 100-19.2.b00.500.031 | move 19 12 | Relationship | it does not wait for her | Tess's own FAERIS drone |
 | 100-19.2.b00.400.017 | move 19 13 | Speaks | "He's not even" |  |
 | 100-19.2.b00.500.032 | move 19 13 | Relationship | what passes is Joe's to give | Leta Owolowo |
 | 100-19.2.b00.600.036 | move 19 13 | Acts | stops |  |
-| 100-19.2.b00.620.006 | move 19 13 | Knows | two things she cannot say how she knows |  |
+| 100-19.2.b00.620.007 | move 19 13 | Knows | two things she cannot say how she knows |  |
 | 100-19.2.b00.800.021 | move 19 13 | Theme | she cannot say how she knows | Secrets and their cost |
 
 ## Rulings (64)

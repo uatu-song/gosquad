@@ -932,6 +932,7 @@
 610	22	ruthlifted		Ruth's lift off the gravel (nothing on the page explains it)
 610	P1	rewind		Rewinding time
 610	P2	faerisfield		FAERIS's field adaptive abilities (limited range)
+610	P3	drone_sees		FAERIS can detect Eidolon
 620	1	parkour		Parkour and freerunning
 620	2	jargon		Radio jargon
 620	3	stealth		Stealth and disappearing
@@ -1229,6 +1230,7 @@
 720	P23	ryutip		The anonymous call to the squad is Ryu
 720	P24	jerichoknows		How Jericho knows about Eidolon
 720	P25	eidoloncadens		Eidolon is already inside CADENS, influenced by Jericho
+720	P26	jerichomotive		Jericho's motive: a fear-infected CADENS he can steer
 730	1	overpolicing		How Caledonia is policed
 730	2	blackhole		The black hole and what escapes it
 730	3	legend	THR-CHOSEN-ONE-LEGEND-AND-THE-BLACK-HOLE SEC-CHOSEN-ONE-LEGEND	The chosen one legend

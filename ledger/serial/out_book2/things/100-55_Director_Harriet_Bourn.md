@@ -48,7 +48,7 @@ Beats and rulings, not finished pages.
 | 100-55.2.b00.610.006 | move 15 5b | Used | her house guest |  |
 | 100-55.2.b00.610.007 | move 19 14 | Used | her agency |  |
 
-## Rulings (27)
+## Rulings (28)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -78,7 +78,8 @@ Beats and rulings, not finished pages.
 | 100-55.2.r00.900.024 | B-0375, changed in part by B-0376 | Ruled | The three are not met all at once. Howitzer is Overseer's second. Greyhound and Mercury are operatives Ruth runs into separately while moving through the base. | Ruth Carter, Howitzer, CADENS operative, Greyhound, CADENS operative, Mercury, CADENS operative, The Overseer is Bourn |
 | 100-55.2.r00.900.025 | B-0377 | Ruled | At some point inside CADENS, Bourn surprises Ruth as she leaves her behind in a room: "And tell Ms. Whitford I say hello." Ruth and Tess think they are being sneaky. Ruth is surprised at first, then says "I . . . will." Where in the move it sits is not set. | Ruth Carter, Tess Whitford, Chief John Whitford, CADENS |
 | 100-55.2.r00.900.026 | B-0380 | Ruled | Nobody on the team actually thinks Tess is the shooter. The suspicion is Bourn's, and maybe the readers share it. The team does not buy it and does not treat Tess differently. | Tess Whitford, The shooter, no face shown, Suspicion falls on Tess |
-| 100-55.2.r00.900.027 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
+| 100-55.2.r20.900.027 | B-0477 | Ruled | Good enough for now as motive: Ruth is simply the latest to succumb. The CADENS base full of fear-infected operatives becomes like play doh in Jericho's hands, more easily manipulated and steered. Bourn is off-site during this (for spy reasons, unspecified). | Dr. Jericho, Ruth Carter, CADENS, Eidolon is already inside CADENS, influenced by Jericho, Eidolon targets Ruth, Jericho's motive: a fear-infected CADENS he can steer |
+| 100-55.2.r00.900.028 | T-0600 | Ruled | Her line to Bourn in Book 1 ch30 was a lie. Logged in canon/book_2/DECISIONS_LOG.md, punch #12. | The Seed has gone dormant |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (30)
 

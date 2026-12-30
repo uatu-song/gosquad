@@ -19,7 +19,7 @@ Beats and rulings, not finished pages.
 | 195-P4.2.b00.600.002 | tearing 9 | Acts | refuses, then feeds |  |
 | 195-P4.2.b00.610.003 | tearing 10 | Used | at work |  |
 
-## Rulings (35)
+## Rulings (36)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -55,9 +55,10 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r20.900.030 | B-0470, changed in part by B-0471 | Ruled | At move 20 Ruth is exposed, and Eidolon targets her. | Ruth Carter, Eidolon targets Ruth |
 | 195-P4.2.r20.900.031 | B-0471, changed in part by B-0472 | Ruled | After her conversation with Jericho, Ruth arrives back at the penthouse and inexplicably tries to tell the team they need to disband. (Eidolon targeting her, B-0470.) | Ruth Carter, Ahdia's penthouse, Dr. Jericho, Disbanding the squad |
 | 195-P4.2.r20.900.032 | B-0473, changed in part by B-0474 | Ruled | Eidolon makes their presence felt at the start of move 20, with something like the POV camera from Evil Dead that tracks through the forest into the house: a bodiless point of view in motion. | Eidolon's moving point of view |
-| 195-P4.2.r00.900.033 | B-0474, changed in part by B-0476 | Ruled | Background knowledge, not written into the story beat: Eidolon is already in CADENS, somehow secretly being influenced by Jericho. The how depends on the way Eidolon works. Jericho planned on affecting Ruth the next time he saw her. His motive is an open question. | Dr. Jericho, Ruth Carter, CADENS, Eidolon is already inside CADENS, influenced by Jericho, Eidolon targets Ruth, Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |
+| 195-P4.2.r00.900.033 | B-0474, changed in part by B-0477 | Ruled | Background knowledge, not written into the story beat: Eidolon is already in CADENS, somehow secretly being influenced by Jericho. The how depends on the way Eidolon works. Jericho planned on affecting Ruth the next time he saw her. His motive is an open question. | Dr. Jericho, Ruth Carter, CADENS, Eidolon is already inside CADENS, influenced by Jericho, Eidolon targets Ruth, Jericho's motive: a fear-infected CADENS he can steer, Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |
 | 195-P4.2.r00.900.034 | B-0475, series | Ruled | Jericho has no fears, which makes him immune to Eidolon (who can only amplify fear that is already there). Said as background to how Jericho can be near Eidolon inside CADENS and influence it. | Dr. Jericho, CADENS, Jericho has no fears and is immune to Eidolon |
 | 195-P4.2.r10.900.035 | B-0476 | Ruled | CADENS operatives were already affected by Eidolon, as seen in Ruth's observations inside the building (move 10). Ruth is just the latest to succumb. | Ruth Carter, CADENS, Eidolon is already inside CADENS, influenced by Jericho, Eidolon targets Ruth, Event: Eidolon is inside CADENS, secretly influenced by Jericho, and has already reached operatives there |
+| 195-P4.2.r00.900.036 | B-0478, series | Ruled | FAERIS can detect Eidolon, and would have if it had still been with Ruth. That is the reason she was protected from infection before: Eidolon did not want to be detected, so they steered clear of FAERIS's field of view. With the drone gone at move 19, Ruth is exposed. | Ruth Carter, Translocation (FAERIS), FAERIS, Tess's FAERIS keeps watch over Ruth, FAERIS can detect Eidolon |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (3)
 
@@ -65,4 +66,4 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 195-P4.2.v00.610.001 | PROVISIONAL move 8 2 | Used | effect only, not shown |  |
 | 195-P4.2.v00.610.002 | PROVISIONAL move 8 3 | Used | effect only, not shown |  |
-| 195-P4.2.v00.610.003 | PROVISIONAL move 10 3 | Used | they are already affected by it, not said here (B-0476) |  |
+| 195-P4.2.v00.610.003 | PROVISIONAL move 10 3 | Used | they are already affected, not said here (B-0476) |  |
