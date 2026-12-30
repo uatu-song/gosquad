@@ -1210,6 +1210,7 @@
 710	P119	failedruth		Tess takes her drone off Ruth, then realizes she failed her
 710	P120	recordingpays		The FAERIS recording of Eidolon teaches the team about it
 710	P121	webbtrial		The ongoing Webb trial, and the ruling that breaks during the march
+710	P122	letapetrified		Leta is petrified at the march, then steps in front of a mob
 720	1	secretid	THR-TEAM-SECRET-IDENTITIES SEC-GO-SQUAD-IDENTITIES	The Go Squad's identities are secret
 720	2	tesspost	THR-GO-SQUAD-GOES-PUBLIC SEC-TESS-RUNS-THE-GO-SQUAD-SOCIAL-MEDIA-POST	Tess posts about the Go Squad
 720	3	montanabait	SEC-WHAT-AHDIA-S-PARENTS-WERE-DOING-IN-MONTA	The parents worked beside CADENS in Montana
@@ -2059,3 +2060,4 @@
 920	P168	b_ruthalone		Event: Ryu leaves Ruth alone in the dark penthouse
 920	P169	r_onemarch		Event: The one march of the rest of the book, to TRIOMF headquarters against Kain's presidency
 920	P170	r_webbruling		Event: The news breaks that Webb will not be indicted
+920	P171	r_letastepsin		Event: Leta steps in front of the people turning on Ruth, and they back off

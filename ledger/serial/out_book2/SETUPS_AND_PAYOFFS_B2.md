@@ -1,11 +1,11 @@
 # Setups and payoffs, Book 2 so far
 
-122 setups. Joe's own: 94. Worded by Claude and approved by Joe: 1. A reader's picks: 27. The three kinds are in separate parts of this page.
+123 setups. Joe's own: 94. Worded by Claude and approved by Joe: 1. A reader's picks: 28. The three kinds are in separate parts of this page.
 
 | | Joe's own | Approved by Joe | Reader's picks | All |
 |---|---|---|---|---|
 | No payoff yet | 9 |  | 7 | 16 |
-| Payoff ruled, no beat yet | 25 |  |  | 25 |
+| Payoff ruled, no beat yet | 25 |  | 1 | 26 |
 | Pays off in a later book | 24 |  |  | 24 |
 | Pays off in a provisional beat, expected to change | 5 |  | 4 | 9 |
 | Pays off in a ratified beat | 31 | 1 | 16 | 48 |
@@ -146,7 +146,7 @@
 |---|---|---|---|---|---|
 | 710-P58 The squad is confident too early | Joe's answer: "I think that works" (B-0163) | **move 13 4** "They put it together fast" [reader's pick]<br>**move 14 5** "they are sure" [reader's pick] |  | **move 16 7** "Nobody says they were sure yesterday" [reader's pick] |  |
 
-## A reader's picks, not stated by Joe (27)
+## A reader's picks, not stated by Joe (28)
 
 ### No payoff yet (7)
 
@@ -159,6 +159,12 @@
 | 710-P82 Kain's security takes over from the police | **provisional move 9 3** "announcing"<br>**move 12 2** "a second ring of private security"<br>**move 18 8** "TRIOMF Security is on every corner" | **move 19 14** "rolls out of the garage into the neighbourhoods" | open | Where Kain's hold on the streets breaks is not set. |
 | 710-P57 Kain asks for emergency powers against masks | **move 12 3** "for emergency powers against masks" |  | open | Whether Kain gets them is not set. |
 | 750-P10 "Come to dinner" | **move 15 7** "says come to dinner" |  | open | No answer in the beats. |
+
+### Payoff ruled, no beat yet (1)
+
+| Setup | Planted | Returns | Pays off | Not set yet |
+|---|---|---|---|---|
+| 710-P122 Leta is petrified at the march, then steps in front of a mob | **ruling B-0525** "Leta is petrified" |  | **ruling B-0526** "Leta steps in front of the people turning on Ruth" | Joe ruled both halves; putting them together is Claude's reading. What brings Leta out of it, and how she stops them, are not decided. |
 
 ### Pays off in a provisional beat, expected to change (4)
 

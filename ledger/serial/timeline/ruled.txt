@@ -64,3 +64,5 @@ e r_onemarch T5.2100.181~2899.905 span | The one march of the rest of the book, 
  b B-0509 B-0520 B-0521 B-0522
 e r_webbruling T5.2100.182~2899.906 span | The news breaks that Webb will not be indicted | during the march; when in the day is not placed
  b B-0522 B-0137
+e r_letastepsin T5.2110.205~2899.985 span | Leta steps in front of the people turning on Ruth, and they back off | moves 33 and 34, after the unmasking and Eidolon's pivot; no beats yet
+ b B-0219 B-0526

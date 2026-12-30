@@ -12857,6 +12857,19 @@
 "seen": []
 },
 {
+"code": "920-P171",
+"at": "T5.2110.205~2899.985",
+"how": "span",
+"title": "Leta steps in front of the people turning on Ruth, and they back off",
+"why": "moves 33 and 34, after the unmasking and Eidolon's pivot; no beats yet",
+"by": [
+"B-0219",
+"B-0526"
+],
+"part": [],
+"seen": []
+},
+{
 "code": "920-P162",
 "at": "T5.2110.210~2899.990",
 "how": "span",

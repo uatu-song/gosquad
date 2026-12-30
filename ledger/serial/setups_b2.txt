@@ -762,3 +762,7 @@ S* 1:1:6 welcome to Carl Tucker Tonight
 R 1:30:125 Welcome to Carl Tucker Tonight
 P* B-0524 its return in Book 2
 N Joe said it can come back. Where it appears is not placed. Using it to carry the missing dictators and the Webb trial is Claude's reading.
+= letapetrified|710|Leta is petrified at the march, then steps in front of a mob
+S B-0525 Leta is petrified
+P B-0526 Leta steps in front of the people turning on Ruth
+N Joe ruled both halves; putting them together is Claude's reading. What brings Leta out of it, and how she stops them, are not decided.
