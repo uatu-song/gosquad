@@ -57,6 +57,8 @@ Joe: chapter 3's flashback leads back into the present day, right after the Go S
 - Tess and Ruth side with each other against Ben.
 - Leah is the resident white moderate voice.
 - Victor is not there. He is one of the few protesters who did not avoid getting detained, so he needs to be bailed out of holding.
+- The dialogue talks about Ahdia's powers: exposition, but under the duress of political disagreement and infighting.
+- Ahdia is in the conversation, trying to keep things light while hiding deep pain under the surface (her brother died in Book 1). Seen from outside; her point of view stays withheld.
 
 ## Chapter 4 (move 2, present day) — scene set by Joe 2026-12-29; shots NOT laid out yet
 

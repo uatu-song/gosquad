@@ -147,3 +147,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out.
 
 **Filed:** CHAPTERS:CH-2-03, ARCS:CHR-BEN, ARCS:CHR-TESS, ARCS:CHR-RUTH, ARCS:CHR-LEAH, ARCS:CHR-VICTOR, REL:CHR-TESS+CHR-RUTH
+
+## 2026-12-30: The debate scene: Ahdia's powers as exposition; Ahdia present (B-0293)
+
+**Joe, verbatim:** "The dialogue should talk about Ahdia's powers, it should be exposition but under the duress of political disagreement infighting. Ahdia is involved in the conversation, trying to keep things light while hiding deep pain under the surface (her brother having died in book 1)"
+
+**Ruled:** In the squad's debate after the ch3 flashback, the dialogue talks about Ahdia's powers: exposition, but under the duress of political disagreement and infighting. Ahdia is involved in the conversation, trying to keep things light while hiding deep pain under the surface (her brother having died in Book 1).
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA, POWERS:CHR-AHDIA; amends B-0292
