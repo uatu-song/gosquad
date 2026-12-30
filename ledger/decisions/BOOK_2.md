@@ -673,3 +673,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Ruth's time inside CADENS carries some mentions of Howitzer and Greyhound, who should recognize Ruth as an ally. Whether they appear or are only named is not set.
 
 **Filed:** ARCS:CHR-RUTH
+
+## 2026-12-30: Move 10: Mercury is the third CADENS extra (B-0374)
+
+**Joe, verbatim:** "There was a third CADENS extra, called Mercury"
+
+**Ruled:** Alongside Howitzer and Greyhound there is a third CADENS extra, called Mercury (named with them at Book 1 15:315). Mercury is included with the two in the mentions at move 10 (including him there is Claude's reading of Joe's reminder).
+
+**Filed:** ARCS:CHR-RUTH; amends B-0373
