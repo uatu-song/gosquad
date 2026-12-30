@@ -219,7 +219,7 @@
 | 710-16 | Firas goes into the singularity |  | 1 |
 | 710-30 | Tess can't repeat the teleport |  | 1 |
 | 710-46 | Eighteen months to live |  | 1 |
-| 710-72 | The Seed has gone dormant |  | 2 |
+| 710-76 | The Seed has gone dormant |  | 2 |
 | 710-P1 | The march | 3 | 11 |
 | 710-P2 | The kettle and the pile | 4 | 5 |
 | 710-P3 | The million views | 1 | 3 |
@@ -249,7 +249,7 @@
 | 720-8 | Ahdia caused the squad's "powers" | 4 | 6 |
 | 720-20 | The Overseer is Bourn |  | 1 |
 | 720-21 | The caller works with Kain |  | 1 |
-| 720-25 | Kain has copies of himself |  | 9 |
+| 720-27 | Kain has copies of himself |  | 9 |
 | 720-P1 | Ahdia secret campaign |  | 6 |
 | 720-P2 | Ahdia power is live |  | 2 |
 | 720-P3 | Ahdia teleports in from the MCC |  | 2 |

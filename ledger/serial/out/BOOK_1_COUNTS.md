@@ -1131,7 +1131,7 @@ Paragraphs, not lines. The narrator column is narration outside any one person, 
 | 710-64 | The proof against the police | 21:271 |  |  |  |  |  |  | 1 | 2 |  |  |
 | 710-65 | Tess wants a new name | 22:185 |  |  |  |  |  |  | 1 |  |  |  |
 | 710-66 | Kain will complete or die | 23:41 |  | 1 |  |  | 1 |  | 5 | 1 | 2 |  |
-| 710-67 | Jericho goes into protective custody | 23:71 |  |  |  |  |  |  | 1 | 1 |  |  |
+| 710-67 | Jericho goes into protective custody | 23:69 |  |  |  |  |  |  | 1 | 1 |  |  |
 | 710-68 | Only a Temporalist can stop Kain | 23:107 |  |  |  |  |  |  | 1 | 1 | 2 |  |
 | 710-69 | CADENS offers the squad a place | 23:185 |  |  |  |  |  |  | 2 | 1 |  |  |
 | 710-70 | The red door: pushing instead of pulling | 24:7 |  |  |  | 1 | 2 |  | 7 | 1 | 3 |  |

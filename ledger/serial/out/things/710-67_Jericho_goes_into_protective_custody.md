@@ -11,7 +11,7 @@ Story: setups and payoffs.
 
 | Code | Line | What | With |
 |---|---|---|---|
-| 710-67.1.23.630.001 | 23:71 | "you're going into protective custody until we clean up this mess" |  |
+| 710-67.1.23.630.001 | 23:69 | "you're going into protective custody until we clean up this mess" |  |
 
 ## 635 Setup returns
 

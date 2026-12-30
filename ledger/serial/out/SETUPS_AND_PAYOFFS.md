@@ -30,7 +30,7 @@
 | 710-61 The photo folded in Whitford's frame | **21:17** "there's a photo folded inside that picture frame on his desk"<br>**21:19** "He had never mentioned it" |  | open |
 | 710-64 The proof against the police | **21:271** "the police chief is on your payroll" | **30:151** "We have the proof to expose the cops"<br>**30:161** "When we expose the Police Chief" | open |
 | 710-65 Tess wants a new name | **22:185** "she decided she wanted a different one" |  | open |
-| 710-67 Jericho goes into protective custody | **23:71** "you're going into protective custody until we clean up this mess" | **23:75** "Protective custody sounds great" | open |
+| 710-67 Jericho goes into protective custody | **23:69** "you're going into protective custody until we clean up this mess" | **23:75** "Protective custody sounds great" | open |
 | 710-69 CADENS offers the squad a place | **23:185** "And you want us to join"<br>**23:193** "Can we think about it" | **23:211** "We're not waiting" | open |
 | 710-73 "We killed them" | **27:21** "They were taking people down rather than killing them"<br>**27:41** "We killed them" | **28:3** "Somebody in the ring had said we killed them" | open |
 | 710-76 The Seed has gone dormant | **30:91** "The Seed's dormant. Maybe permanently" | **30:429** "The Seed was dormant, we made sure"<br>**30:445** "once the Seed went dormant" | open |
