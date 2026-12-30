@@ -593,3 +593,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** The payoff for the shuttered Parkour Academy set up at move 9 is the Academy reopening, later in Book 2 or in a following book. Where and when is not set.
 
 **Filed:** book-level; amends B-0360
+
+## 2026-12-30: Move 9: Ruth leads them to the Academy; they train (B-0362)
+
+**Joe, verbatim:** "Ruth leads them there to bring them back to their roots, but also to face their demons. It's her showing her leadership when all she's doing is what she feels is the right thing to do. They train."
+
+**Ruled:** Ruth leads the squad to the shuttered Parkour Academy to bring them back to their roots, and also to face their demons. It is her showing her leadership when all she is doing is what she feels is the right thing to do. They train there.
+
+**Filed:** ARCS:CHR-RUTH
