@@ -243,3 +243,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Jericho learns about Mother FAERIS and develops the scheme that he enacts across the many books.
 
 **Filed:** ARCS:CHR-JERICHO, ARCS:CHR-MOTHER-FAERIS
+
+## 2026-12-30: Mother FAERIS is CADENS's big dark secret; Bourn is culpable (B-0482)
+
+**Joe, verbatim:** "Mother FAERIS is the big dark secret CADENS holds. Bourn is culpable of basically enslaving her."
+
+**Ruled:** Mother FAERIS is the big dark secret CADENS holds. Bourn is culpable of basically enslaving her.
+
+**Filed:** ARCS:CHR-MOTHER-FAERIS, ARCS:CHR-BOURN
