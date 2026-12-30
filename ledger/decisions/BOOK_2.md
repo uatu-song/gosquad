@@ -697,3 +697,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Ruth runs into Greyhound and Mercury at whatever work they do on the base, for example quartermaster or surveillance. The jobs are loose examples; which is whose is not set.
 
 **Filed:** ARCS:CHR-RUTH; amends B-0375
+
+## 2026-12-30: Move 10: Bourn knows Tess is listening (B-0377)
+
+**Joe, verbatim:** "Bourn should surprise Ruth at some point saying, "And tell Ms. Whitford I say hello," as she leaves her behind in a room. They think they're being sneaky and Ruth is surprised at first then says, "I . . . will.""
+
+**Ruled:** At some point inside CADENS, Bourn surprises Ruth as she leaves her behind in a room: "And tell Ms. Whitford I say hello." Ruth and Tess think they are being sneaky. Ruth is surprised at first, then says "I . . . will." Where in the move it sits is not set.
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-RUTH, ARCS:CHR-TESS
