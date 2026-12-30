@@ -1742,3 +1742,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** It should just be one march from here: the march Leta asks Tess about (B-0520) and the climax march are the same march (to TRIOMF headquarters, B-0509). Resolves 'one too many march scenes' (B-0497). Joe also asks whether the rest of the way can be part of one day; asked, not ruled.
 
 **Filed:** book-level; amends B-0497
+
+## 2026-12-30: The Webb ruling breaks during the one march and feeds the mob's fear (B-0522)
+
+**Joe, verbatim:** "Breaks during the march. It invites even more mob fear, citizens feeling unsafe and unprotected due to the ruling."
+
+**Ruled:** The news that Webb is not indicted breaks during the march. It invites even more mob fear: citizens feeling unsafe and unprotected because of the ruling. Given in answer to laying the rest of the book (moves 21 to 36) across one day with one march, which stands as the holding shape. When in the day the news breaks is not placed.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0521
