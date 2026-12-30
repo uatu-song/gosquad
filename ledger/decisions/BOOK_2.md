@@ -1622,3 +1622,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Ruth's lowest point moves to move 22 and her disbanding of the squad moves to move 24. (Was: disbands at 22, B-0205 and B-0472; lowest point at 24, B-0500.)
 
 **Filed:** ARCS:CHR-RUTH; amends B-0504
+
+## 2026-12-30: Move 29: Leah arrives with Ruth (B-0506)
+
+**Joe, verbatim:** "Leah arrives with Ruth in move 29"
+
+**Ruled:** Leah arrives with Ruth in move 29, the move where Ruth steps up. This places Leah's surprise return (B-0501) at 29, arriving together with Ruth.
+
+**Filed:** ARCS:CHR-LEAH, ARCS:CHR-RUTH, REL:CHR-RUTH+CHR-LEAH; amends B-0501
