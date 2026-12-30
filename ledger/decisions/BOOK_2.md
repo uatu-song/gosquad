@@ -713,3 +713,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Offered as a maybe: Leah and Tess come up with a plan, after which Leah asks her employer to transfer her to a coffee shop near the convention center (or something like it). This is the impetus for her investigating. Context: Joe asked what the impetus was for Leah doing this at all; the proposed beats had given her none.
 
 **Filed:** ARCS:CHR-LEAH, REL:CHR-LEAH+CHR-TESS
+
+## 2026-12-30: Move 13: the plan and the transfer are an Ocean's Eleven style montage (B-0379)
+
+**Joe, verbatim:** "But we don't need to see her asking--just a bit of montagey thing like in Ocean's Eleven"
+
+**Ruled:** The reader does not see Leah asking her employer for the transfer. The plan with Tess and the transfer are handled as a bit of montage, like in Ocean's Eleven.
+
+**Filed:** ARCS:CHR-LEAH; amends B-0378
