@@ -521,3 +521,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-30: Ahdia wears a bathrobe and slippers in the debate (B-0347)
+
+**Joe, verbatim:** "Ahdia should be wearing a bathrobe and slippers"
+
+**Ruled:** In the MCC, roof and penthouse scene after the rescue (the debate), Ahdia is wearing a bathrobe and slippers while the others come out of their battle suits.
+
+**Filed:** ARCS:CHR-AHDIA, CHAPTERS:CH-2-03
