@@ -361,3 +361,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Ruth should check on Ahdia; she cares about her. Ahdia puts on a brave face, says she's fine, and lies to Ruth. Hence the joking. (Replaces Claude's proposed beat in which nobody checks Ahdia.)
 
 **Filed:** CHAPTERS:CH-2-03, ARCS:CHR-RUTH, ARCS:CHR-AHDIA, REL:CHR-AHDIA+CHR-RUTH
+
+## 2026-12-30: Why Ahdia won't go to CADENS HQ (B-0319)
+
+**Joe, verbatim:** ""no reason for her to refuse HQ" She stole CADENS gear at the end of book 1 to use. She thinks they'll nab her or something, even though Bourn knows about it and let it happen."
+
+**Ruled:** Ahdia stole CADENS gear at the end of Book 1 to use. She thinks they'll nab her or something if she goes to HQ, even though Bourn knows about it and let it happen. This is why she refuses Ryu a lift to HQ.
+
+**Filed:** ARCS:CHR-AHDIA, CHAPTERS:CH-2-04, REL:CHR-AHDIA+CHR-BOURN; amends B-0316
