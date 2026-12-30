@@ -51,3 +51,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Jericho studies radio waves (or something like them) that contain the clues of ancient histories. Joe recalls it as already written; found in a 2025 planning beat (5_story_bibles/book_4/early_planning_2025/book4_chapter20_beats.md:32: 'the ancient signals I study. Radio waves and light that have traveled for millions of years'). Not on a Book 1 page.
 
 **Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-30: The seven previous Temporalists (B-0273)
+
+**Joe, verbatim:** "Okay cool, so it's an explanation that is at least consistent with itself. So the seven previous temporalists were all from different worlds. I like that more, it's cleaner and at the same time more expansive."
+
+**Ruled:** The seven previous Temporalists were all from different worlds. None was on Earth; Ahdia is Earth's first. Joe: cleaner and more expansive. (Detail in 5_story_bibles/artifacts/Hyper_Seed.md is plan, not ruled beyond this.)
+
+**Filed:** MECHANICS:MEC-HYPER-SEED, POWERS:CHR-AHDIA
