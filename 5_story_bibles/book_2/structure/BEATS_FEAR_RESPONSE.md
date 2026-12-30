@@ -234,7 +234,7 @@ Rests on: the squad goes back to basics with Ahdia out; Firas haunts Ruth; Kain 
    - BEN AND VICTOR, still arguing, reach the same rail at the same instant and go over it together, hands down onto a row of bin lids, across them, down, and run out in step. Neither remarks on it. The two who disagree loudest still move as one thing.
    - TESS has no drone to lean on. Hood up, phone zipped away for once. A step onto a low coping, a kick off one brick wall, a reach to the top of the taller one beside it, hang, feet walk up, over. She is out of breath and pleased and hides both.
    - They pay for it a little, all of them: forearms, palms, breath. Nobody misses.
-6c. Victor lands next to Ruth. From here on that is where he stands. They end up back at the Parkour Academy (Joe). It is shuttered and dusty.
+6c. Victor lands next to Ruth. From here on that is where he stands. They end up back at the Parkour Academy (Joe). It is shuttered and dusty. SETUP (Joe): the Academy is planted here to pay off later in this book or a following one; the payoff is not set.
 7. Ryu is waiting at the Academy door when they get there, awkward, out of place in the dust (Claude's; he was at the penthouse door before the scene moved): Overseer would like Ms. Bacchus's physician to come in. About her care. He holds out a visitor's badge. It is not about her care.
 
 ### Move 10: Ruth goes inside CADENS — laid out by Claude 2026-12-30; RATIFIED PROVISIONALLY by Joe 2026-12-30 ("okay ratify 8 to 11 provisionally"), B-0354: holds the place, expected to change (no action or new parkour in it yet)

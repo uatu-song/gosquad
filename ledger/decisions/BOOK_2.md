@@ -577,3 +577,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** On Joe's word the parkour and its baseline language were worked into the provisional beats where needed. Move 9: Ruth's descent has a holding move (balcony to balcony down the face, then a street light arm, roll); each member's run is drawn from the first clip Joe shared (Leah the flips and the arch, Ben the roof gap with a roll, Victor the rail to cornice to handrail line, Ben and Victor over a rail together, Tess up a corner without a drone); Ryu now waits at the Academy door. Move 10: Tess reads Ruth the floor plan while on a rooftop line of her own and stops on a parapet at 'That's my dad.' Move 11: the 'Say it' ending plays on a night roof run. Move 8 unchanged. Who gets which move, and Ruth's exact descent, are Claude's holding places, still provisional.
 
 **Filed:** book-level
+
+## 2026-12-30: The shuttered Academy is a setup (B-0360)
+
+**Joe, verbatim:** "let's set up the parkour academy here to payoff later at some point in this book or a following book."
+
+**Ruled:** The Parkour Academy scene at the end of the training run (move 9) is a setup, to pay off later at some point in Book 2 or a following book. The payoff is not set. Filed in PROMISES as open.
+
+**Filed:** book-level
