@@ -1582,3 +1582,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-BOURN; replaces B-0206
+
+## 2026-12-30: Move 24: Ruth's lowest point (B-0500)
+
+**Joe, verbatim:** "24, her lowest point."
+
+**Ruled:** Move 24 is Ruth's lowest point. What happens in it is not laid out.
+
+**Filed:** ARCS:CHR-RUTH; amends B-0499
