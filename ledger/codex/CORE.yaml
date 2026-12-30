@@ -1,9 +1,172 @@
 # CORE.yaml — the book's constraints (CON- codes in codex.py). Constraints are
 # story-level rules the author has ruled ("no character explains the theme").
-# Grouped by severity; each needs an id, a name and the rule in the author's words.
+# Each needs an id, a name and the rule in the author's words.
+#
+# Written by ledger/tools/importers/build_constraints.py. Every rule below is Joe's wording, checked
+# against the decisions logs before it was written. One group, 'ruled': severity is Joe's to assign.
+# book 0 = the series. 'rows' are the ledger rows that code the same ruling.
 
-constraints: {}
-#  blocking:
-#  - id: CON_001
-#    name: short name
-#    rule: The author's words, verbatim, with the date ruled.
+constraints:
+  ruled:
+  - id: CON_001
+    name: 'Book 2 ends on the Exile Island reveal'
+    book: 2
+    ruled: '2026-12-20'
+    rule: '"exile island reveal is how book 2 ends" (Joe, 2026-12-20)'
+    rows: 'T-0597, K-0493'
+  - id: CON_002
+    name: 'The reader is fooled along with the team'
+    book: 2
+    ruled: '2026-12-25'
+    rule: '"tricking the Go Squad (and the reader) into thinking she was just down and out after the assassination of Geneva Windrow early in book 2" (Joe, 2026-12-25)'
+    rows: 'T-0591, K-0490, K-0491'
+  - id: CON_003
+    name: 'Ruth finds out before Ahdia wakes'
+    book: 2
+    ruled: '2026-12-25'
+    rule: '"End of book 2, even before Ahdia wakes up." (Joe, 2026-12-25)'
+    rows: 'T-0596'
+  - id: CON_004
+    name: 'Ahdia does not collapse'
+    book: 2
+    ruled: '2026-12-20'
+    rule: '"Ahdia doesn''t collapse. She''s just exhausted from overworking, not in medical peril." (Joe, 2026-12-20)'
+    rows: 'T-0598, HL-0001'
+  - id: CON_005
+    name: 'Grief is her cover'
+    book: 2
+    ruled: '2026-09-07'
+    rule: '"Grief as the cover." (Joe, 2026-09-07)'
+    rows: 'T-0593'
+  - id: CON_006
+    name: 'No vanished dictators early'
+    book: 2
+    ruled: '2026-12-20'
+    rule: '"Instead of this early on, start smaller, like a regime army succumbing to a protest despite superior numbers." (Joe, 2026-12-20)'
+    rows: 'T-0599, MC-0035'
+  - id: CON_007
+    name: 'The Seed is never dormant'
+    book: 2
+    ruled: '2026-09-07'
+    rule: '"Never dormant but I think this could be more clearly illustrated; the secret from CADENS but not the team." (Joe, 2026-09-07)'
+    rows: 'T-0600, MC-0005, K-0494'
+  - id: CON_008
+    name: 'Ahdia does not translocate herself'
+    book: 0
+    ruled: '2026-09-07'
+    rule: '"Ahdia doesn''t translocate herself--it''s a FAERIS function, standard since book 1." (Joe, 2026-09-07)'
+    rows: 'MC-0001'
+  - id: CON_009
+    name: 'Baseline falls in proportion'
+    book: 2
+    ruled: '2026-09-07'
+    rule: '"Proportional, as Book 1 has it." (Joe, 2026-09-07)'
+    rows: 'MC-0026'
+  - id: CON_010
+    name: 'The team learns about the clones; the world does not'
+    book: 2
+    ruled: '2026-09-07'
+    rule: '"The team learns; the world doesn''t." (Joe, 2026-09-07)'
+    rows: 'T-0602, K-0496, K-0497'
+  - id: CON_011
+    name: 'Kain''s handler stays unnamed'
+    book: 2
+    ruled: '2026-09-07'
+    rule: '"Kain''s handler recurs, unnamed." (Joe, 2026-09-07)'
+    rows: 'T-0603, K-0498'
+  - id: CON_012
+    name: 'Ahdia works from the MCC'
+    book: 2
+    ruled: '2026-12-26'
+    rule: '"book 2 should reveal in this scene, that Ahdia has been smartly using the FAERIS system to teleport from the MCC to the Go Squad whomever she observes needs her time abilities" (Joe, 2026-12-26)'
+    rows: 'T-0604'
+  - id: CON_013
+    name: 'Only Tess works alone'
+    book: 2
+    ruled: '2026-12-26'
+    rule: '"Only Tess is left to her own devices with her own personal FAERIS." (Joe, 2026-12-26)'
+    rows: 'T-0605, T-0607'
+  - id: CON_014
+    name: 'Tess and Webb come later'
+    book: 3
+    ruled: '2026-12-20'
+    rule: '"Tess brutalizing Webb happens later." (Joe, 2026-12-20)'
+    rows: 'ledger/DECISIONS_LOG.md'
+  - id: CON_015
+    name: 'The FAERIS broadcast is a late save'
+    book: 3
+    ruled: '2026-12-20'
+    rule: '"This is supposed to be a late arriving unexpected save." (Joe, 2026-12-20)'
+    rows: 'ledger/DECISIONS_LOG.md'
+  - id: CON_016
+    name: 'AR-Ryu and Ryu never meet'
+    book: 0
+    ruled: '2026-12-25'
+    rule: '"AR-Ryu and Ryu never meet. That exchange would have never happened." (Joe, 2026-12-25)'
+    rows: 'CF-0768'
+  - id: CON_017
+    name: 'After the rift we stay away from Ahdia'
+    book: 4
+    ruled: '2026-12-20'
+    rule: '"After ahdia is lost to the dimensional rift, she''s presumed dead again, and we don''t return to her until it''s time, when it''s least expected." (Joe, 2026-12-20)'
+    rows: 'ledger/DECISIONS_LOG.md'
+  - id: CON_018
+    name: 'One Ahdia, one timeline'
+    book: 0
+    ruled: '2026-12-26'
+    rule: '"every timeline she jumps from immediately gets "erased" because Ahdia can only exist in one timeline, so doesn''t exist in a multiverse" (Joe, 2026-12-26)'
+    rows: 'T-0655'
+  - id: CON_019
+    name: 'Bellatrix never goes back before the recall'
+    book: 0
+    ruled: '2026-12-26'
+    rule: '"I did say that Bellatrix won''t go further back in time than when Naima was recalled. So everything after that is fair game." (Joe, 2026-12-26)'
+    rows: 'T-0673'
+  - id: CON_020
+    name: 'Geneva is shot because Faraz makes it happen'
+    book: 0
+    ruled: '2026-12-26'
+    rule: '"Geneva always being shot is not a given--it only happens everytime because Faraz/Raz makes it happen" (Joe, 2026-12-26)'
+    rows: 'T-0695, K-0513'
+  - id: CON_021
+    name: 'Jericho is the shooter'
+    book: 0
+    ruled: '2026-12-26'
+    rule: '"It think Raz Jericho has to be the shooter--he becomes the chief science officer of CADENS so he''d have access to the FAERIS drone teleportation tech." (Joe, 2026-12-26)'
+    rows: 'T-0684, K-0512'
+  - id: CON_022
+    name: 'Jericho is Faraz, revealed late'
+    book: 0
+    ruled: '2026-12-26'
+    rule: '"so rule it, Jericho is Faraz, late arc reveal" (Joe, 2026-12-26)'
+    rows: 'K-0514'
+  - id: CON_023
+    name: 'The reader learns Geneva is Bellatrix in the last utopia'
+    book: 0
+    ruled: '2026-12-26'
+    rule: '"in the last world, that''s our (the reader''s) reveal that Geneva was Bellatrix all along." (Joe, 2026-12-26)'
+    rows: 'K-0510'
+  - id: CON_024
+    name: 'Diana does not know Bellatrix was Naima'
+    book: 0
+    ruled: '2026-12-26'
+    rule: '"What Diana doesn''t know, what Bellatrix does not reveal is that she was once Naima, too, Diana''s mother." (Joe, 2026-12-26)'
+    rows: 'K-0511'
+  - id: CON_025
+    name: 'The Helminth is one creature'
+    book: 0
+    ruled: '2026-12-26'
+    rule: '"The Helminth IS a giant tardigrade, not the thing that deploys tardigrade agents." (Joe, 2026-12-26)'
+    rows: 'T-0689, CF-0766'
+  - id: CON_026
+    name: 'Never say nexus'
+    book: 0
+    ruled: '2026-12-26'
+    rule: '"Ahdia being imbued with the hyper seed is also a nexus event (but don''t call it that because I think Marvel uses that in their movies)." (Joe, 2026-12-26)'
+    rows: 'T-0694, WRD-NEXUS'
+  - id: CON_027
+    name: 'Keep the plan simple'
+    book: 0
+    ruled: '2026-12-26'
+    rule: '"It just needs to track, and the less convoluted the better." (Joe, 2026-12-26)'
+    rows: 'ledger/DECISIONS_LOG.md'

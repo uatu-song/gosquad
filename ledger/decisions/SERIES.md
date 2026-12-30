@@ -1,0 +1,61 @@
+# Decisions: the series
+
+Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; earlier rulings are in `ledger/DECISIONS_LOG.md`.
+
+## 2026-12-29: Every occurrence coded serially, one document per code (B-0233)
+
+Joe tested the codex by asking how many times Ahdia uses her powers. It could not count: it holds rules, numbers and turning points, not each use. Claude offered a new kind of entry; Joe corrected the framing.
+
+**Joe, verbatim:** "No, that's not the point. You should just have enough information from the codex to just count in one document. If it appears 300 times, that's because the codex should have it coded serially each occurrence. There should be almost no computation required."
+
+**Ruled:** Codex design principle: each code has one document in which every occurrence is coded serially, in order. Any 'how many times' question is answered by counting entries in that one document, with almost no computation. If something happens 300 times, the code's document holds 300 entries.
+
+**Filed:** book-level
+
+## 2026-12-29: Bellatrix: reactor, force of nature (B-0254)
+
+**Joe, verbatim:** "Okay, I think I can live with that. It makes more sense that she'd be more of a reactor than a schemer, which is a human trait, like Jericho. We just have to mind Jericho with everything we develop going forward. Bellatrix is more like a force of nature than a criminal."
+
+**Ruled:** Bellatrix is a reactor more than a schemer. She is more like a force of nature than a criminal. Scheming is a human trait.
+
+**Filed:** ARCS:CHR-BELLATRIX
+
+## 2026-12-29: Jericho: the schemer; standing check (B-0255)
+
+**Joe, verbatim:** "Okay, I think I can live with that. It makes more sense that she'd be more of a reactor than a schemer, which is a human trait, like Jericho. We just have to mind Jericho with everything we develop going forward. Bellatrix is more like a force of nature than a criminal."
+
+**Ruled:** Jericho is the schemer, a human trait. Standing instruction: mind Jericho with everything developed going forward.
+
+**Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-29: Jericho is Faraz: withdrawn (B-0266)
+
+**Joe, verbatim:** "Okay, you got me, and I thank you for doing due diligence. I'd prefer that over you being sycophantic. Anyway, I think the fact that I forgot signals that it was never a very strong feeling for me, more like a placeholder. At best, it could be a red herring but I want to avoid a "I am your father" moment for... reasons."
+
+**Ruled:** The 2026-12-26 ruling that Jericho is Faraz was a placeholder, never a strong feeling, and no longer stands as fact. At best it could be a red herring. Joe wants to avoid an 'I am your father' moment. Faraz's present-day identity is unset. Rulings about Jericho himself (the shooter, the hidden hand, the schemer) are untouched.
+
+**Filed:** ARCS:CHR-JERICHO, ARCS:CHR-FARAZ
+
+## 2026-12-30: When the Hyper Seed came to Earth (B-0271)
+
+**Joe, verbatim:** "The universe Bible has the hyper seed having been embedded in the earth when it was just forming as a planet, before any life existed on Earth."
+
+**Ruled:** The Hyper Seed was embedded in the Earth when it was just forming as a planet, before any life existed on Earth. Joe cites the universe bible; the repo's artifact file (5_story_bibles/artifacts/Hyper_Seed.md) says 65 million years ago, which this replaces.
+
+**Filed:** MECHANICS:MEC-HYPER-SEED
+
+## 2026-12-30: Jericho's field of study (B-0272)
+
+**Joe, verbatim:** "Jericho studies radio waves (or something) that contain the clues of ancient histories. That's written somewhere, too"
+
+**Ruled:** Jericho studies radio waves (or something like them) that contain the clues of ancient histories. Joe recalls it as already written; found in a 2025 planning beat (5_story_bibles/book_4/early_planning_2025/book4_chapter20_beats.md:32: 'the ancient signals I study. Radio waves and light that have traveled for millions of years'). Not on a Book 1 page.
+
+**Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-30: The seven previous Temporalists (B-0273)
+
+**Joe, verbatim:** "Okay cool, so it's an explanation that is at least consistent with itself. So the seven previous temporalists were all from different worlds. I like that more, it's cleaner and at the same time more expansive."
+
+**Ruled:** The seven previous Temporalists were all from different worlds. None was on Earth; Ahdia is Earth's first. Joe: cleaner and more expansive. (Detail in 5_story_bibles/artifacts/Hyper_Seed.md is plan, not ruled beyond this.)
+
+**Filed:** MECHANICS:MEC-HYPER-SEED, POWERS:CHR-AHDIA

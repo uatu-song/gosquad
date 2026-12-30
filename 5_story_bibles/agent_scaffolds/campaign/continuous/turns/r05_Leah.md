@@ -1,0 +1,3 @@
+There are four phones pointed at me that I can count, and probably more that I can't. My feet already know the way to the side street. I keep them where they are, and I leave my face turned toward the lenses.
+
+I step in next to Ruth, close enough that I don't have to raise my voice. "Ruth, before you write anything to Bourn. I'm in every frame beside him tonight, under my own name, and he has seen this face before, in the red dress. If he puts those two together, I'm the first thing he connects to all of us." I hesitate, and my hands find each other. "I broke from you last night. I won't tonight. Tell me whether I'm on Kain or kept well away from him, and I'll do that."

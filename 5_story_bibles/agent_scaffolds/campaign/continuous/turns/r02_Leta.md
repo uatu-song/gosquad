@@ -1,0 +1,3 @@
+I breathe in at his door, let it out, and knock twice. I don't try the handle. I sit down on the hall floor with my back against the frame, so he can hear where I am.
+
+"Korede. I'm not mad. I'm home, I'm safe, and so are you." I set my phone face-down beside me. Tess still hasn't answered, and that is its own weight. "You saw something true and you kept it. But people in that room tonight asked who you were recording for, and I didn't have an answer. So I need to know where it is. Your phone, and anywhere else you put it. Then we decide what happens to it together. Open up when you're ready. I'm staying right here."

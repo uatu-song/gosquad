@@ -1,0 +1,3 @@
+I sit up before anybody can tell me not to and put both feet on the floor. The chest goes on hammering. Their machines found nothing all night, so nothing is what this building gets to say about me. I hold out my hand for my shirt and look at my man in the chair.
+
+"Car in twenty minutes. I said I'd be at work this morning, and I'll be seen walking in on my own legs. Now the woman. Nobody goes to that address. Nobody knocks, nobody parks on her street. The accounts already have her face, and they can keep it warm without my fingerprints anywhere near it. I want Leah Turner on paper: who pays her, who she answers to, and a name for the old man standing with her. In my hand before noon."

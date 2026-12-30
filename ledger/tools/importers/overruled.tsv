@@ -1,0 +1,20 @@
+# Planning-file lines that one of Joe's rulings overrules. Applied by import_bible.py on every rebuild.
+# A line is flagged when its text matches the pattern and does not itself deny the claim (see DENY in import_bible.py).
+# A pattern that starts with ! skips the denial test (for claims that are themselves worded as a denial).
+# The flag is by rule: superseded_how = "pattern". The line stays in the index; it is not deleted or edited.
+# columns: pattern (regex, case-insensitive) <TAB> superseded_by <TAB> what the ruling says <TAB> optional: regex the file path must match
+\b37\s+(?:dictators|despots|rulers|leaders|autocrats|strongmen)	b2-exile-island-count (Joe 2026-09-07, punch #21)	28 rulers on Exile Island
+!sends \**tardigrades|tardigrades are (?:fragments|extensions)|Helminth[’']?s? tardigrades?\b|(?:feed|fed|consumed by|attracts?) (?:Helminth )?tardigrades\b|tardigrade (?:agents?|swarms?|scouts?|army|armies)|Helminth doesn[’']t move	T-0689 (Joe 2026-12-26)	The Helminth is itself a giant tardigrade and deploys no tardigrade agents
+!Helminth is not a (?:creature|being|monster)|It is a fundamental force	T-0686 (Joe 2026-12-26)	The Helminth is a creature, like a blue whale to humans, driven by instinct	Helminth
+\b4[37]\s+(?:iterations|loops|timelines|Ahdias|attempts|versions)|Ahdia-4[37]\b|iteration\s+(?:#\s?)?4[37]\b|4[37](?:rd|th) (?:iteration|loop|Ahdia|timeline)	series-ahdia-iteration (Joe 2026-12-26)	Our Ahdia is the fifth; five in all
+\bMayor Kain\b|\bmayoral (?:race|election|campaign|run|bid)\b|Kain[^.]{0,30}\b(?:as|for|becomes?|elected|wins?) (?:the )?mayor\b	canon/book_1_ed1/DECISIONS_LOG.md 2026-08-29	Kain is a diamond magnate running for President; "Mayor" was drift
+Ryu[^.]{0,40}confess(?:es|ed)? (?:his )?(?:love|feelings)|(?:real )?Ryu[^.]{0,40}(?:He )?confesses love|AR-Ryu[^.]{0,60}(?:meets?|merges? with|uploads? to) (?:the )?real Ryu	CF-0768 (Joe 2026-12-25)	AR-Ryu and Ryu never meet; the rescue "I love you" never happened
+Ruth (?:discovers|finds out|learns)[^.]{0,60}(?:Exile Island|the island|the dictators|her secret)[^.]{0,60}(?:Ch(?:apter)?\.? ?(?:7|13)\b|midpoint|mid-book)|(?:Ch(?:apter)?\.? ?(?:7|13)\b|midpoint)[^.]{0,60}Ruth (?:discovers|finds out|learns)[^.]{0,40}(?:Exile Island|the island)	T-0597 (Joe 2026-12-20)	The Exile Island reveal is how Book 2 ends
+(?:Ahdia|her)[^.]{0,40}(?:Seed|powers?)[^.]{0,30}(?:is|are|goes|went|lies|remains?|stays?|gone) dormant|dormant Seed	MC-0005 (Joe 2026-09-07)	In Book 2 the Seed is never dormant; it is a secret from CADENS, not from the team	book_[23]/
+Ahdia[^.]{0,30}(?:translocates|teleports) herself|self-translocat|her own translocation (?:power|ability)	MC-0001 (Joe 2026-09-07, punch #16)	Translocation is a FAERIS function, not Ahdia's
+shooter[^.]{0,60}(?:eludes|unknown to|hidden from) (?:even )?Bellatrix|(?:unknown|unidentified|never[- ]identified) (?:shooter|assassin|sniper|gunman)|shooter (?:is |remains |stays )?(?:never (?:named|identified|revealed)|unknown|unidentified)	T-0684, K-0512 (Joe 2026-12-26)	Raz Jericho is the shooter
+(?:kill|murder|destroy) her (?:own )?(?:children|daughter|son)|wants? (?:her children|Ahdia and Firas) dead	T-0643 (Joe 2026-12-26)	Bellatrix returns to reshape the world into one her children could enjoy
+\bnexus (?:point|event|moment)s?\b	T-0694 (Joe 2026-12-26)	Never "nexus"; the word is "constant"
+North Korean general (?:vanish|disappear)|Belarusian dictator (?:missing|vanish|disappear)	T-0599 (Joe 2026-12-20)	Not this early; start smaller, like a regime army giving way to a protest
+Ahdia[^.]{0,40}(?:tool|weapon|instrument) (?:I|she|Bellatrix) (?:created|made|built|designed)|created Ahdia as (?:a|her) (?:tool|weapon)	T-0639..T-0642 (Joe 2026-12-26)	Ahdia is her daughter, born to the human avatars
+Ahdia[^.]{0,30}collapses?[^.]{0,60}(?:end of Book 2|Book 2 (?:ending|finale|climax)|final chapter)|(?:end of Book 2|Book 2 (?:ending|finale))[^.]{0,60}Ahdia[^.]{0,30}collapses?	T-0598 (Joe 2026-12-20)	Ahdia doesn't collapse; she is exhausted, not in medical peril

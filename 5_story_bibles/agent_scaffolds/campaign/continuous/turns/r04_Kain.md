@@ -1,0 +1,3 @@
+One sentence. Fine. I have won rooms with less, and a man who says little at a vigil looks like a man who means it. She thinks she has put me on a leash. What she has done is write my part for me, and I mean to play it where it pays.
+
+I fold the paper into my jacket and open the door myself, before the agent can. No wave, no entourage, one man two steps behind. I walk the forty yards to the sign-in table, straight at the boy and his sister, and I take the pen like anybody else in the line. I print my name on their sheet, slowly, so the cameras have time to find me. Then I look up at the two of them and spend the breath: "I grieve Geneva Windrow."

@@ -1,0 +1,3 @@
+I leave the private phone where it is, flat against my chest. She can wait. She wanted a statue up there, and a statue would be losing tonight. Every network has my hands on a loop, and I intend to put words under them before anybody else does.
+
+I pick up the other phone. "Stop asking and write. 'Geneva Windrow and I disagreed about nearly everything, and she had the guts to say so to my face. Tonight somebody answered her with a bullet. That is the country we're living in, folks, and I'm not afraid to say it. I'm suspending nothing. Whoever did this wanted us scared and quiet.' Get it out in ten minutes, my name only, no committee. And find me a camera before nine."

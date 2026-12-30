@@ -10,7 +10,8 @@ from pathlib import Path
 
 REQUIRED = {"id", "fact", "value", "sources", "status"}
 SETTLED = {"canonical"}
-VALID_STATUS = {"canonical", "wobbling", "contradicted", "needs-prose-check"}
+VALID_STATUS = {"canonical", "wobbling", "contradicted", "needs-prose-check", "draft"}
+DRAFT = {"draft"}  # true of an unapproved draft page; not awaiting a ruling, not yet of the book
 
 
 def main() -> int:
@@ -19,7 +20,7 @@ def main() -> int:
         print(f"ERROR: {path} not found")
         return 1
 
-    problems, unsettled, seen = [], [], {}
+    problems, unsettled, seen, drafts = [], [], {}, []
     for lineno, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         raw = raw.strip()
         if not raw:
@@ -42,6 +43,8 @@ def main() -> int:
         status = rec.get("status", "")
         if status not in VALID_STATUS:
             problems.append(f"line {lineno} ({rid}): unknown status '{status}'")
+        elif status in DRAFT:
+            drafts.append(rid)
         elif status not in SETTLED:
             unsettled.append((status, rid, rec.get("fact", ""), rec.get("notes", "")))
 
@@ -56,6 +59,8 @@ def main() -> int:
             print(f"  [{status}] {rid}: {fact}")
             if notes:
                 print(f"      {notes}")
+    if drafts:
+        print(f"\nDRAFT-ONLY ({len(drafts)}): stated on unapproved draft pages; not canon until the pages are approved.")
     if not problems and not unsettled:
         print("All facts valid and settled.")
     return 1 if problems else 0
