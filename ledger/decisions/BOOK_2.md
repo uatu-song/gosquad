@@ -497,3 +497,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** FAERIS drones are invisible only when they are in stealth. Otherwise they are visible.
 
 **Filed:** book-level; amends B-0334
+
+## 2026-12-30: Back to basics: still sharp, original suits, new parkour (B-0337)
+
+**Joe, verbatim:** "I don't think they should do it badly. I think they are still sharp, just out of some practice and the battlesuits are too clunky for them so they have to switch back to their original suits, keeping their visor HUD and communicators. Also, this could be a perfect place to start describing parkour moves. And I mean things we didn't describe before, like the crazy daredevil videos online of people scaling crazy heights, or jumping from ridiculous heights to grab city infrastructure in unexpected ways to get to the ground safely. Just a verbal description of these videos--I can maybe find some and share clips here that you can use the writing style guide to describe. There are a few style guides for different types of writing like fights, and montages"
+
+**Ruled:** Back to basics is not the squad doing it badly. They are still sharp, just out of some practice. The battlesuits are too clunky for it, so they switch back to their original suits, keeping the visor HUD and communicators. This is the place to start describing parkour moves not described before: the daredevil kind seen in online videos, scaling extreme heights, jumping from ridiculous heights and catching city infrastructure in unexpected ways to reach the ground safely. Joe may share clips; they are to be described using the writing style guides (fights, montages).
+
+**Filed:** book-level
