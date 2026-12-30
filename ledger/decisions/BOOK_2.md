@@ -131,3 +131,11 @@ Claude's ten-shot list for chapter 2, as revised by Joe's rulings on the powers,
 **Ruled:** Kain runs for president as an independent. He is not in the same party as Geneva.
 
 **Filed:** ARCS:CHR-KAIN, REL:CHR-KAIN+CHR-GENEVA; amends B-0288
+
+## 2026-12-30: Kain's race: detail level and opponent (B-0290)
+
+**Joe, verbatim:** "yeah, I honestly think that level of detail isn't load bearing. he announces, that's really all that matters. He has to run opposed though, but it doesn't matter who that candidate is, they don't stand a chance."
+
+**Ruled:** Ballot mechanics are not needed on the page: Kain announces, and that is all that matters. He runs opposed, but it does not matter who the other candidate is; they don't stand a chance.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0289
