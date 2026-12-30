@@ -4696,16 +4696,18 @@ code	thing	concept	source	what	with	story time	tells of
 710-P1.2.r00.900.015	The march	Ruled	B-0498	What happens after Ruth is infected at move 20 needs rethinking. She should come out of Eidolon's hold after a few moves, closer to the climax. (Whether the march at 20-21 stays a march: 'Maybe'.) When exactly she comes out is not placed.	Ruth Carter, Eidolon, Event: Eidolon targets Ruth inside CADENS, and Ruth panics	T5.2100.200~2899.900	
 920-P155.2.r00.900.003	Event: Eidolon targets Ruth inside CADENS, and Ruth panics	Ruled	B-0498	What happens after Ruth is infected at move 20 needs rethinking. She should come out of Eidolon's hold after a few moves, closer to the climax. (Whether the march at 20-21 stays a march: 'Maybe'.) When exactly she comes out is not placed.	Ruth Carter, Eidolon, The march	T5.2100.200~2899.900	
 710-P18.2.r00.640.001	Ruth investigates inside CADENS	Pays off	ruling B-0499	"she has been infected by Eidolon" (named by Joe)		T5.2100.200~2899.900	
-100-2.2.r00.900.086	Ruth Carter	Ruled	B-0499	The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.	Director Harriet Bourn, CADENS, Eidolon, Event: Eidolon targets Ruth inside CADENS, and Ruth panics	T5.2100.200~2899.900	
-100-55.2.r00.900.029	Director Harriet Bourn	Ruled	B-0499	The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.	Ruth Carter, CADENS, Eidolon, Event: Eidolon targets Ruth inside CADENS, and Ruth panics	T5.2100.200~2899.900	
-520-5.2.r00.900.033	CADENS	Ruled	B-0499	The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.	Ruth Carter, Director Harriet Bourn, Eidolon, Event: Eidolon targets Ruth inside CADENS, and Ruth panics	T5.2100.200~2899.900	
-195-P4.2.r00.900.043	Eidolon	Ruled	B-0499	The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.	Ruth Carter, Director Harriet Bourn, CADENS, Event: Eidolon targets Ruth inside CADENS, and Ruth panics	T5.2100.200~2899.900	
-920-P155.2.r00.900.004	Event: Eidolon targets Ruth inside CADENS, and Ruth panics	Ruled	B-0499	The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.	Ruth Carter, Director Harriet Bourn, CADENS, Eidolon	T5.2100.200~2899.900	
+100-2.2.r00.900.086	Ruth Carter	Ruled	B-0499, changed in part by B-0500	The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.	Director Harriet Bourn, CADENS, Eidolon, Event: Eidolon targets Ruth inside CADENS, and Ruth panics	T5.2100.200~2899.900	
+100-55.2.r00.900.029	Director Harriet Bourn	Ruled	B-0499, changed in part by B-0500	The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.	Ruth Carter, CADENS, Eidolon, Event: Eidolon targets Ruth inside CADENS, and Ruth panics	T5.2100.200~2899.900	
+520-5.2.r00.900.033	CADENS	Ruled	B-0499, changed in part by B-0500	The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.	Ruth Carter, Director Harriet Bourn, Eidolon, Event: Eidolon targets Ruth inside CADENS, and Ruth panics	T5.2100.200~2899.900	
+195-P4.2.r00.900.043	Eidolon	Ruled	B-0499, changed in part by B-0500	The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.	Ruth Carter, Director Harriet Bourn, CADENS, Event: Eidolon targets Ruth inside CADENS, and Ruth panics	T5.2100.200~2899.900	
+920-P155.2.r00.900.004	Event: Eidolon targets Ruth inside CADENS, and Ruth panics	Ruled	B-0499, changed in part by B-0500	The holding idea for move 24 (Bourn removes Ruth from CADENS for her own protection) is dropped as weird and slightly redundant. Ruth's consequence inside CADENS is now that she has been infected by Eidolon (move 20). Move 24 is open.	Ruth Carter, Director Harriet Bourn, CADENS, Eidolon	T5.2100.200~2899.900	
+710-P111.2.r00.635.003	Ruth's fear is losing the people she loves, and Firas's answer to it	Setup returns	ruling B-0500	"Move 24 is Ruth's lowest point" (reader's pick)			
+100-2.2.r00.900.087	Ruth Carter	Ruled	B-0500	Move 24 is Ruth's lowest point. What happens in it is not laid out.			
 100-12.2.r00.900.073	Ahdia Bacchus	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	CR-7, Dr. Ryu Matsuda		
 230-4.2.r00.900.007	CR-7	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, Dr. Ryu Matsuda		
 100-66.2.r00.900.030	Dr. Ryu Matsuda	Ruled	AR-0802	Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out.	Ahdia Bacchus, CR-7		
 100-12.2.r00.900.074	Ahdia Bacchus	Ruled	AR-0803	Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes.	Ruth Carter, Exile Island		
-100-2.2.r00.900.087	Ruth Carter	Ruled	AR-0803	Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes.	Ahdia Bacchus, Exile Island		
+100-2.2.r00.900.088	Ruth Carter	Ruled	AR-0803	Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes.	Ahdia Bacchus, Exile Island		
 460-P1.2.r00.900.006	Exile Island	Ruled	AR-0803	Off the page because she is running a global campaign; it comes to a head when Ruth finds her asleep in front of the island show. Book 2 ends before she wakes.	Ahdia Bacchus, Ruth Carter		
 195-8.2.r00.900.012	Bellatrix	Ruled	AR-0816, series	Her core across the series: confusion, trauma and loss with no guidance.			
 180-12.2.r00.900.012	Cosmic beings	Ruled	AR-0816, series	Her core across the series: confusion, trauma and loss with no guidance.	Bellatrix		
@@ -4886,7 +4888,7 @@ code	thing	concept	source	what	with	story time	tells of
 440-P1.2.r00.900.008	The MCC	Ruled	OG-0018, series	Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware.	The Go Squad, Ahdia Bacchus		
 710-P115.2.r00.640.001	Ruth doesn't keep Ahdia's secret this time	Pays off	ruling OG-0019	"Ruth tells the team Ahdia's secret" (named by Joe) (happens in Book 3)			
 510-1.2.r00.900.076	The Go Squad	Ruled	OG-0019, series	Book 3: Ruth tells the team Ahdia's secret.	Ruth Carter, Ahdia Bacchus		
-100-2.2.r00.900.088	Ruth Carter	Ruled	OG-0019, series	Book 3: Ruth tells the team Ahdia's secret.	The Go Squad, Ahdia Bacchus		
+100-2.2.r00.900.089	Ruth Carter	Ruled	OG-0019, series	Book 3: Ruth tells the team Ahdia's secret.	The Go Squad, Ahdia Bacchus		
 100-12.2.r00.900.092	Ahdia Bacchus	Ruled	OG-0019, series	Book 3: Ruth tells the team Ahdia's secret.	The Go Squad, Ruth Carter		
 440-P1.2.r00.900.009	The MCC	Ruled	LC-0012, series	Book 2: Ahdia works from here and teleports to the team.	Ahdia Bacchus		
 100-12.2.r00.900.093	Ahdia Bacchus	Ruled	LC-0012, series	Book 2: Ahdia works from here and teleports to the team.	The MCC		
@@ -4894,7 +4896,7 @@ code	thing	concept	source	what	with	story time	tells of
 460-P1.2.r00.900.012	Exile Island	Ruled	LC-0015, series	A tropical island; the despots live there on camera.	The disappearing dictators		
 730-P3.2.r00.900.005	The disappearing dictators	Ruled	LC-0015, series	A tropical island; the despots live there on camera.	Exile Island		
 420-2.2.r00.900.015	Ahdia's penthouse	Ruled	LC-0016, series	End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on.	Ruth Carter, Ahdia Bacchus		
-100-2.2.r00.900.089	Ruth Carter	Ruled	LC-0016, series	End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on.	Ahdia's penthouse, Ahdia Bacchus		
+100-2.2.r00.900.090	Ruth Carter	Ruled	LC-0016, series	End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on.	Ahdia's penthouse, Ahdia Bacchus		
 100-12.2.r00.900.094	Ahdia Bacchus	Ruled	LC-0016, series	End of Book 2: Ruth visits one night and finds Ahdia on her bed with the show on.	Ahdia's penthouse, Ruth Carter		
 470-P2.2.r00.900.002	The Between	Ruled	LC-0017, series	Ahdia is stranded here by the end of Book 4 (Joe, as a question).	Ahdia Bacchus		
 100-12.2.r00.900.095	Ahdia Bacchus	Ruled	LC-0017, series	Ahdia is stranded here by the end of Book 4 (Joe, as a question).	The Between		
@@ -4961,7 +4963,7 @@ code	thing	concept	source	what	with	story time	tells of
 180-12.2.r00.900.030	Cosmic beings	Ruled	RL-0205, series	Marked by being her parent, in a different way than Bellatrix is.	Bellatrix		
 100-12.2.r00.900.104	Ahdia Bacchus	Ruled	HL-0001	End of Book 2: exhausted from overwork, not in medical peril. She does not collapse.			
 100-12.2.r00.900.105	Ahdia Bacchus	Ruled	HL-0002	End of Book 2: Ruth finds her exhausted on her bed.	Ruth Carter		
-100-2.2.r00.900.090	Ruth Carter	Ruled	HL-0002	End of Book 2: Ruth finds her exhausted on her bed.	Ahdia Bacchus		
+100-2.2.r00.900.091	Ruth Carter	Ruled	HL-0002	End of Book 2: Ruth finds her exhausted on her bed.	Ahdia Bacchus		
 100-12.2.r00.900.106	Ahdia Bacchus	Ruled	HL-0005, series	Her number falls by a fraction of what remains with each use; only treatment raises it.			
 100-12.2.r00.900.107	Ahdia Bacchus	Ruled	HL-0006	Book 2: CR-7 through Ryu.	CR-7, Dr. Ryu Matsuda		
 230-4.2.r00.900.010	CR-7	Ruled	HL-0006	Book 2: CR-7 through Ryu.	Ahdia Bacchus, Dr. Ryu Matsuda		
@@ -5034,10 +5036,10 @@ code	thing	concept	source	what	with	story time	tells of
 720-P5.2.r00.900.002	Ahdia secret campaign	Ruled	K-0489	CHR-RYU: knows. He is helping her, under pressure.	Dr. Ryu Matsuda		
 720-P5.2.r00.900.003	Ahdia secret campaign	Ruled	K-0490	TEAM: believes-false. They think she is down and out.			
 720-P5.2.r00.900.004	Ahdia secret campaign	Ruled	K-0491	READER: believes-false. The reader is fooled with the team.			
-100-2.2.r00.900.091	Ruth Carter	Ruled	K-0492	CHR-RUTH: learns. At the end of Book 2.	Ahdia secret campaign		
+100-2.2.r00.900.092	Ruth Carter	Ruled	K-0492	CHR-RUTH: learns. At the end of Book 2.	Ahdia secret campaign		
 720-P5.2.r00.900.005	Ahdia secret campaign	Ruled	K-0492	CHR-RUTH: learns. At the end of Book 2.	Ruth Carter		
 720-P5.2.r00.900.006	Ahdia secret campaign	Ruled	K-0493	READER: learns. At the end of Book 2, with Ruth.	Ruth Carter		
-100-2.2.r00.900.092	Ruth Carter	Ruled	K-0493	READER: learns. At the end of Book 2, with Ruth.	Ahdia secret campaign		
+100-2.2.r00.900.093	Ruth Carter	Ruled	K-0493	READER: learns. At the end of Book 2, with Ruth.	Ahdia secret campaign		
 720-P6.2.r00.900.001	Ahdia power is live	Ruled	K-0494	TEAM: knows. The team knows her power is live. Punch #12.			
 720-P6.2.r00.900.002	Ahdia power is live	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	The Hyper Seed, CADENS		
 320-5.2.r00.900.014	The Hyper Seed	Ruled	K-0495	CADENS: does-not-know. CADENS believes the Seed is dormant. Punch #12.	Ahdia power is live, CADENS		
@@ -5086,9 +5088,9 @@ code	thing	concept	source	what	with	story time	tells of
 810-11.2.r00.900.004	Grief and how to carry it	Ruled	T-0593	The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13.	Ahdia secret campaign, Firas Bacchus		
 720-P22.2.r00.640.001	Ahdia is not where the squad thinks she is	Pays off	ruling T-0594	"Ruth's unplanned visit is the discovery" (named by Joe)			
 710-P31.2.r00.900.006	Ahdia secret campaign	Ruled	T-0594	Ruth's unplanned visit is the discovery.	Ruth Carter		
-100-2.2.r00.900.093	Ruth Carter	Ruled	T-0594	Ruth's unplanned visit is the discovery.	Ahdia secret campaign		
+100-2.2.r00.900.094	Ruth Carter	Ruled	T-0594	Ruth's unplanned visit is the discovery.	Ahdia secret campaign		
 710-P31.2.r00.900.007	Ahdia secret campaign	Ruled	T-0595	What Ruth recognizes on the TV.	Ruth Carter		
-100-2.2.r00.900.094	Ruth Carter	Ruled	T-0595	What Ruth recognizes on the TV.	Ahdia secret campaign		
+100-2.2.r00.900.095	Ruth Carter	Ruled	T-0595	What Ruth recognizes on the TV.	Ahdia secret campaign		
 710-P31.2.r00.900.008	Ahdia secret campaign	Ruled	T-0596	Where Book 2 stops.			
 710-P31.2.r00.900.009	Ahdia secret campaign	Ruled	T-0597	Hidden all book, revealed at the end.			
 710-48.2.r00.900.001	Eighteen months to live	Ruled	T-0598	Her state at the end of Book 2.			
@@ -5247,7 +5249,7 @@ code	thing	concept	source	what	with	story time	tells of
 100-10.2.r00.900.021	Faraz Bacchus	Ruled	Y-0074, changed in part by B-0266	It recurs only because Faraz/Raz chooses it each time	Dr. Jericho, Event: Faraz, as Jericho, has Geneva shot, in every timeline	T0.2010.100	
 100-22.2.r00.900.041	Dr. Jericho	Ruled	Y-0074, changed in part by B-0266	It recurs only because Faraz/Raz chooses it each time	Faraz Bacchus, Event: Faraz, as Jericho, has Geneva shot, in every timeline	T0.2010.100	
 920-P11.2.r00.900.004	Event: Faraz, as Jericho, has Geneva shot, in every timeline	Ruled	Y-0074, changed in part by B-0266	It recurs only because Faraz/Raz chooses it each time	Faraz Bacchus, Dr. Jericho	T0.2010.100	
-100-2.2.r00.900.095	Ruth Carter	Ruled	Y-0075	End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	T5.2900.010	
+100-2.2.r00.900.096	Ruth Carter	Ruled	Y-0075	End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	Ahdia Bacchus, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	T5.2900.010	
 100-12.2.r00.900.130	Ahdia Bacchus	Ruled	Y-0075	End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	Ruth Carter, Exile Island, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	T5.2900.010	
 460-P1.2.r00.900.014	Exile Island	Ruled	Y-0075	End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	Ruth Carter, Ahdia Bacchus, Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	T5.2900.010	
 920-P27.2.r00.900.001	Event: End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	Ruled	Y-0075	End of Book 2: Ruth finds Ahdia asleep with the Exile Island show on	Ruth Carter, Ahdia Bacchus, Exile Island	T5.2900.010	
