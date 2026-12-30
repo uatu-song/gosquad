@@ -513,3 +513,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** In the opening protest scene Korede sees a blur of black battle suit striped with a colour (blue, red, green, etc.), one per member. When the suits come off on the roof in the debate, each suit's stripe colour matches, so the reader connects each person to the puncher, the jumper or the rusher from the kettle. Which colour belongs to whom, and which member is which, is not set.
 
 **Filed:** CHAPTERS:CH-2-02, CHAPTERS:CH-2-03
+
+## 2026-12-30: Tess's suit stripe is purple (B-0346)
+
+**Joe, verbatim:** "tess is purple, the others, I don't really care"
+
+**Ruled:** Tess's battle suit stripe colour is purple. Joe does not care which colours the others get; Claude's holding places, free to change: Ben blue, Leah red, Ruth green.
+
+**Filed:** ARCS:CHR-TESS
