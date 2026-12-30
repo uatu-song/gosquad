@@ -657,3 +657,11 @@ So she teleports Ryu there and ends up staying to listen to Geneva's speech."
 **Ruled:** Ruth's authorization inside CADENS needs little explaining: she is wearing the CADENS battle suit again. That signifies enough, and the circuitry embedded in the suit gives her authorization. This replaces Claude's cover of her coming in as Ahdia's physician.
 
 **Filed:** ARCS:CHR-RUTH
+
+## 2026-12-30: Move 10: Overseer explains Ruth's presence to no one (B-0372)
+
+**Joe, verbatim:** "Overseer is still the director. She doesn't have to explain herself to anyone. Ruth's there, end of story."
+
+**Ruled:** Overseer (Bourn) is still the Director of CADENS. She does not have to explain herself to anyone. Ruth is there in the building, end of story; no cover or justification is given to the staff.
+
+**Filed:** ARCS:CHR-BOURN, ARCS:CHR-RUTH
