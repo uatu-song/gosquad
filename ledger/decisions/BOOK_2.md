@@ -1238,3 +1238,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Before knocking out the cop who punched Leah, Victor says: "And they say chivalry was dead."
 
 **Filed:** ARCS:CHR-VICTOR, REL:CHR-LEAH+CHR-VICTOR; amends B-0441
+
+## 2026-12-30: Move 18: no 'this is what I meant' (B-0445)
+
+**Joe, verbatim:** "no this is what I meant. too on the nose"
+
+**Ruled:** The "this is what I meant" exchange between Leah and Victor is cut. Too on the nose.
+
+**Filed:** REL:CHR-LEAH+CHR-VICTOR
