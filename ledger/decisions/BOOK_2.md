@@ -1558,3 +1558,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** SETUP (stated by Joe as such): the Isaiah Bennett march of moves 20-21 may need a setup, mentioned by Leta to Tess in one of their interactions. PAYOFF: the march itself, where Victor and Ben are overwatch and civilians turn on them (B-0495, B-0472). Which Leta and Tess interaction carries it is not placed.
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS, REL:CHR-TESS+CHR-LETA; amends B-0495
+
+## 2026-12-30: There is one too many march scenes (B-0497)
+
+**Joe, verbatim:** "There are one too many march scenes"
+
+**Ruled:** Joe's judgment on the map as it stands (opening march, move 17 roundup at a demonstration, the proposed march at moves 20-21, the climax march and riot at 31-34): one too many march scenes. Which one goes or changes is not ruled.
+
+**Filed:** book-level
