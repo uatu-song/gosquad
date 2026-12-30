@@ -261,3 +261,13 @@ Tess asks, "Who are you explaining this to? We were all there." Ahdia answers, "
 **Ruled:** The Book 1 recap in the debate is a three-part exchange, in Joe's sequence: Ahdia's 'Previously, on Go Squad' line (magic rock, forty feet, black hole, morning shows); Tess: 'Who are you explaining this to? We were all there.' Ahdia: 'Somebody might've missed it.'; then Ahdia: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' Full text in the said field and the beats file.
 
 **Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA, ARCS:CHR-TESS; replaces B-0305
+
+## 2026-12-30: The debate scene: the recap exchange, Joe's edited assembly (B-0307)
+
+**Joe, verbatim:** ""Previously, on Go Squad: rich guy puts a magic rock in his chest, gets forty feet tall, we feed him to a black hole. Roll credits. And now he's doing morning shows."
+Tess asks, "Who are you explaining this to? We were all there."
+Ahdia answers, "I'm saying it out loud to see if it sounds less insane." A eyes roll up and then she shrugs. "Nope. Still insane.""
+
+**Ruled:** The Book 1 recap in the debate, Joe's sequence after his edit: Ahdia's 'Previously, on Go Squad' line; Tess: 'Who are you explaining this to? We were all there.'; Ahdia answers: 'I'm saying it out loud to see if it sounds less insane.' Her eyes roll up, she shrugs. 'Nope. Still insane.' The line 'Somebody might've missed it.' is dropped.
+
+**Filed:** CHAPTERS:CH-2-03, ARCS:CHR-AHDIA, ARCS:CHR-TESS; replaces B-0306
