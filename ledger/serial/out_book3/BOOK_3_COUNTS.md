@@ -1,8 +1,8 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 177 in force, filed under Book 3. 0 replaced.
-- Filed elsewhere and naming Book 3: 22, listed below and not counted.
+- Rulings coded: 178 in force, filed under Book 3. 0 replaced.
+- Filed elsewhere and naming Book 3: 23, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
 - Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -48,7 +48,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 3 |  | 41 |
-| 195-P4 | Eidolon | 2 | 3 | 21 |
+| 195-P4 | Eidolon | 3 | 4 | 22 |
 
 ## 210 Tech: FAERIS and its parts
 
@@ -342,6 +342,7 @@
 - B-0852 (changed in part by B-0853): The Isaiah whose involvement in the fusion reactor is to be seeded is Isaiah Bennett. What the involvement is has still not been said.
 - B-0853 (changed in part by B-0854): Isaiah Bennett's tie to the mini sun may need seeding a bit harder in Book 2. Book 3 can bring Ben some much needed heft: his investigation could show Bennett's death was a targeted hit commissioned by 'the man himself' (who that is is being confirmed), on the surface to counter the introduction of the renewable fuel, but actually doing Bellatrix's bidding, if indirectly, to create a dimensional rift that brings her to Earth and the third dimension. Joe's 'could': an idea, not locked.
 - B-0854: In B-0853, 'the man himself' who commissioned the hit on Isaiah Bennett is Kain, Bellatrix's stooge.
+- B-0856: Asked whether the villains' halves at moves 5, 6 and 8 (Eidolon backing off, fasting, the fitted sheet) should be thrown out, Joe: yes. They are out of the run and to be rewritten with him as the scariest thing in the series. The dice and the board for those halves stand; only the reading changes (B-0746).
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -391,6 +392,7 @@
 - B-0341: Joe counts five planned books, with basic architecture for four of them in the chess games (PGNs). He did not name which games or which four. (The coordinator's reading, not Joe's words: Book 2 on the 36-move game, Book 3 on the 28-move game, Books 4 and 5 sharing the 67-move game broken at move 16; candidate PGNs in /mnt/project-files/story_engine/book3_book4_candidates/. Book 1 also has a game, so which four he means is not settled by his words.)
 - B-0676: Joe moves on to Book 3: Book 2 is in good enough shape. The scaffold (FEAR_RESPONSE_STORY.md) and the rulings through B-0675 stand as the working state. Left undecided by Joe at this point: Ben's late moment (Claude's lab suggestion, unanswered), Korede at the night march, the order of Ruth's freeing and giving, and the shots for 25 to 36.
 - B-0801: A move is both sides' turns, 28 in Book 3's game. Each half is named by move and side: move 1, squad; move 1, villains. Claude's choice of wording, at Joe's word to pick one and keep to it.
+- B-0855: Eidolon is the scariest thing in the series. The Book 3 run's villains' halves at moves 5, 6 and 8 (he backs off, stops feeding, is drawn to strangers laughing over a fitted sheet) turned him into what Joe calls a neutered android, and Joe rejects that as the wrong call. What replaces those three halves is not ruled yet.
 - MC-0018: The warning Ahdia gets in Book 3: trying it is more likely to displace her in time than change anything.
 - MC-0019: How Ahdia attempts it at the end of Book 3: slow time, then run to beat the speed of light.
 - OG-0019: Book 3: Ruth tells the team Ahdia's secret.

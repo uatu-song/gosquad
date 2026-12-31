@@ -14,7 +14,3 @@ On record between the two themselves: 0 lines from Book 1's pages, 1 from Joe's 
 
 - [Book 3] B-0835: How to tie her fear to him at move 6 is left to the agent to try; Joe doesn't see how she could threaten him. Joe: "That's tough. She's coming from having a moment with Leta and Korede? She's in her Beetle driving. How could she possibly threaten Eidolon here? If anything, it's her feeling some kind of PTSD, only her hardest moment wa..."
 
-## Book 3, the actual run so far. Not counted until Book 3 is laid out
-
-- (not ratified) RUN move 6, villains, sentence 2: Eidolon could turn the fear up and doesn't; goes still and stops feeding
-

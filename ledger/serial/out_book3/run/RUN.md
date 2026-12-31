@@ -394,20 +394,15 @@ Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the b
 
 Story time T5.2910.045 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; as Tess says what she's afraid of at the club door.
 
-1. Eidolon feels one fear, already there, get smaller. He doesn't turn it up. He draws back a little and keeps his attention on it.
-   Known by: Eidolon.
-2. He can't tell whose it is, what it's about, or what shrank it.
-   Known by: Eidolon.
-3. Tess feels the night ease a little, and puts it down to having said it out loud. She's right. Nobody knows he was near.
-   Known by: Tess.
+1. ~~Eidolon feels one fear, already there, get smaller. He doesn't turn it up. He draws back a little and keeps his attention on it.~~
+   WITHDRAWN: Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
+2. ~~He can't tell whose it is, what it's about, or what shrank it.~~
+   WITHDRAWN: Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
+3. ~~Tess feels the night ease a little, and puts it down to having said it out loud. She's right. Nobody knows he was near.~~
+   WITHDRAWN: Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 195-P4.3.p05.240.001 | Eidolon | Mind | feels one fear, already there, get smaller |  |
-| 195-P4.3.p05.600.001 | Eidolon | Acts | doesn't turn it up; draws back a little and keeps his attention on it |  |
-| 195-P4.3.p05.200.001 | Eidolon | Fact | can't tell whose fear it is, what it's about, or what shrank it | 100-19 Tess Whitford |
-| 100-19.3.p05.240.005 | Tess Whitford | Mind | the night eases a little; she puts it down to having said it out loud, and she's right |  |
-| 100-19.3.p05.200.005 | Tess Whitford | Fact | nobody knows he was near | 195-P4 Eidolon |
 
 ## Move 6, squad: cleared, not ratified
 
@@ -452,25 +447,17 @@ Story time T5.2910.035 (provisional, not on the timeline). Cleared: passed the b
 
 Story time T5.2920.040 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; a night or two after Tess and Ahdia talk at the club door.
 
-1. A night or two after Tess and Ahdia talk at the club door. Eidolon feels another fear within reach, one somebody put there on purpose. It's Leah's, from the arena. He doesn't know whose it is.
-   Known by: Eidolon.
-2. He could turn it up. He doesn't. He goes still, and stops feeding. In the cage he refused too, and she waited him out until he fed. Nobody is waiting him out now.
-   Known by: Eidolon.
-3. He's disgusted by whoever makes fear on purpose to use people. He doesn't know the Secretary exists.
-   Known by: Eidolon.
-4. It leaves him hungry, and smaller than he was. Nobody feels him go.
-   Known by: Eidolon.
+1. ~~A night or two after Tess and Ahdia talk at the club door. Eidolon feels another fear within reach, one somebody put there on purpose. It's Leah's, from the arena. He doesn't know whose it is.~~
+   WITHDRAWN: Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
+2. ~~He could turn it up. He doesn't. He goes still, and stops feeding. In the cage he refused too, and she waited him out until he fed. Nobody is waiting him out now.~~
+   WITHDRAWN: Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
+3. ~~He's disgusted by whoever makes fear on purpose to use people. He doesn't know the Secretary exists.~~
+   WITHDRAWN: Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
+4. ~~It leaves him hungry, and smaller than he was. Nobody feels him go.~~
+   WITHDRAWN: Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 195-P4.3.p06.620.003 | Eidolon | Knows | feels another fear within reach that somebody put there on purpose | 100-21 Leah Turner |
-| 195-P4.3.p06.200.002 | Eidolon | Fact | doesn't know the fear is Leah's, from the arena | 100-21 Leah Turner |
-| 195-P4.3.p06.600.002 | Eidolon | Acts | could turn the fear up and doesn't; goes still and stops feeding | 100-21 Leah Turner |
-| 195-P4.3.p06.620.004 | Eidolon | Knows | in the cage he refused too, and Bellatrix waited him out until he fed | 195-8 Bellatrix |
-| 195-P4.3.p06.240.002 | Eidolon | Mind | disgusted by whoever makes fear on purpose to use people |  |
-| 195-P4.3.p06.200.003 | Eidolon | Fact | doesn't know the Secretary exists | 100-76 The Secretary of Defense |
-| 195-P4.3.p06.230.001 | Eidolon | Body | left hungry, and smaller than he was |  |
-| 195-P4.3.p06.200.004 | Eidolon | Fact | nobody feels him go |  |
 
 ## Move 7, squad: cleared, not ratified
 
@@ -614,29 +601,19 @@ Story time T5.2910.050 (provisional, not on the timeline). Cleared: passed the b
 
 Story time T5.2920.050 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; two in the morning, which night isn't stated.
 
-1. Two in the morning, the back step of a hotel where the cabs wait. The night housekeeper and a cab driver, strangers, are trying to fold a fitted sheet and can't. They laugh. Eidolon comes near. What brings him isn't fear.
-   Known by: Eidolon.
-2. He reaches for the laugh the way he once took in every colour, and gets none of it. Fear is the only thing he knows how to take. He thinks it's the sheet that makes the laugh.
-   Known by: Eidolon.
-3. They ball it up and laugh again over the second one. Only the driver's old dog lifts its head, looks at nothing for a while, and settles.
-   Known by: Eidolon.
-4. He keeps clear of the hand holding out a crust to the dog. He remembers a man with no fear in him at all, and that it was restful to be near.
-   Known by: Eidolon.
-5. The cab gets a call, and she goes back in. He's still hungry, and now it's for something he can't eat.
-   Known by: Eidolon.
+1. ~~Two in the morning, the back step of a hotel where the cabs wait. The night housekeeper and a cab driver, strangers, are trying to fold a fitted sheet and can't. They laugh. Eidolon comes near. What brings him isn't fear.~~
+   WITHDRAWN: Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
+2. ~~He reaches for the laugh the way he once took in every colour, and gets none of it. Fear is the only thing he knows how to take. He thinks it's the sheet that makes the laugh.~~
+   WITHDRAWN: Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
+3. ~~They ball it up and laugh again over the second one. Only the driver's old dog lifts its head, looks at nothing for a while, and settles.~~
+   WITHDRAWN: Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
+4. ~~He keeps clear of the hand holding out a crust to the dog. He remembers a man with no fear in him at all, and that it was restful to be near.~~
+   WITHDRAWN: Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
+5. ~~The cab gets a call, and she goes back in. He's still hungry, and now it's for something he can't eat.~~
+   WITHDRAWN: Joe threw out this half: "what made the agent think turning eidolon, the scariest thing in the series, into a neutered android was the right call?" (B-0855, B-0856). New wording is coming
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-P39.3.p08.600.001 | The hotel housekeeper folding a sheet on the back step | Acts | tries to fold a fitted sheet with a stranger, can't, and laughs | 100-P36 The cab driver folding a sheet on the hotel's back step |
-| 100-P36.3.p08.600.001 | The cab driver folding a sheet on the hotel's back step | Acts | tries to fold a fitted sheet with a stranger, can't, and laughs | 100-P39 The hotel housekeeper folding a sheet on the back step |
-| 195-P4.3.p08.100.001 | Eidolon | On the page | comes near the back step of a hotel where the cabs wait; what brings him isn't fear | 410-P33 The back step of the hotel where the cabs wait |
-| 195-P4.3.p08.600.003 | Eidolon | Acts | reaches for the laugh the way he once took in every colour, and gets none of it | 195-P1 The whole being Eidolon is torn from |
-| 195-P4.3.p08.200.005 | Eidolon | Fact | fear is the only thing he knows how to take; he thinks the sheet makes the laugh |  |
-| 195-P7.3.p08.600.001 | The cab driver's old dog | Acts | lifts its head, looks at nothing for a while, and settles | 195-P4 Eidolon |
-| 195-P4.3.p08.600.004 | Eidolon | Acts | keeps clear of the hand holding out a crust to the dog | 100-P36 The cab driver folding a sheet on the hotel's back step |
-| 195-P4.3.p08.620.009 | Eidolon | Knows | remembers a man with no fear in him at all, and that it was restful to be near | 100-22 Dr. Jericho |
-| 195-P4.3.p08.500.001 | Eidolon | Relationship | found him restful to be near | 100-22 Dr. Jericho |
-| 195-P4.3.p08.240.003 | Eidolon | Mind | still hungry, now for something he can't eat |  |
 
 ## Move 9, squad: cleared, not ratified
 
@@ -688,7 +665,7 @@ Story time T5.2910.060 (provisional, not on the timeline). Cleared: passed the b
 | 100-P2.3.p09.600.013 | Leta Owolowo | Acts | "Has anybody seen Tess?" | 100-19 Tess Whitford |
 | 100-P2.3.p09.240.002 | Leta Owolowo | Mind | "The shower's wet when I get home. That's what I get." | 100-19 Tess Whitford |
 | 100-P2.3.p09.500.006 | Leta Owolowo | Relationship | thinks Tess is avoiding her | 100-19 Tess Whitford |
-| 100-19.3.p09.200.006 | Tess Whitford | Fact | is avoiding her (B-0848) | 100-P2 Leta Owolowo |
+| 100-19.3.p09.200.005 | Tess Whitford | Fact | is avoiding her (B-0848) | 100-P2 Leta Owolowo |
 | 100-2.3.p09.600.015 | Ruth Carter | Acts | racks again and holds out her hand for the white | 100-P2 Leta Owolowo |
 | 100-P2.3.p09.600.014 | Leta Owolowo | Acts | keeps hold of the white; nobody has promised her anything | 100-2 Ruth Carter |
 

@@ -45,7 +45,7 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.880.003 | ruling B-0138 | Holds piece | third piece | Book 2: Black's a-pawn |
 | 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
 
-## Rulings (108)
+## Rulings (109)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -157,6 +157,7 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.106 | B-0664, series | Ruled | Working theory to hold (Joe's words): Jericho discovers Mother FAERIS by incapacitating CADENS. In Book 2 this is what Eidolon inside CADENS at move 20 is for (Jericho redirects him, B-0562; the base afraid is play doh in his hands, B-0477); Claude's reading: so once Jericho has what he wanted, Eidolon is no longer held there, which answers the open join 20 to 21 (B-0630). SETUP: Eidolon in CADENS at 20; Tess glimpses Jericho doing something at 19. PAYOFF: Jericho's scheme built on Mother FAERIS in later books (B-0481 to B-0483). | Dr. Jericho, Tess Whitford, CADENS, FAERIS, Mother FAERIS, Jericho's motive: a fear-infected CADENS he can steer |
 | 195-P4.2.r00.900.107 | B-0673, series | Ruled | After Eidolon's fear, people do not forget how they felt; they forget specifics like facial features. It is stress induced memory distortion, not loss. So Ruth remembers CADENS and the vigil crowd remember the vigil; what nobody can hold is the squad's faces. Sharpens B-0186 and B-0510; corrects Claude's scaffold wording ('nothing from inside it stays'). | Ruth Carter, The Go Squad, CADENS, The vigil outside the courthouse, Event: Eidolon is neutralized, and people keep how they felt but not the squad's faces |
 | 195-P4.2.r00.900.108 | B-0674 | Ruled | Worded by Claude, approved by Joe ('yup'). The team can reach two drones: Tess's and Ryu's. Ahdia's is wherever she is, so the squad never have it. Tess's goes from Tess to Ruth (30) to Leah (34); from the command center Leah uses it to find Eidolon and send Ruth, Tess, Victor and Ben into the lab. Ryu's stays with him in his lab, where he builds the interface. The interface needs a drone at each end, his and the one in the lab with Ruth; reaching Eidolon burns out both. After the lab they have none: Leah is blind, Ryu is cut off, the squad run. Fixes the count asked for in B-0657 and B-0658 ('one drone'). | Translocation (FAERIS), Ruth Carter, Ahdia Bacchus, The Go Squad, Ben Bukowski, Tess Whitford, Victor Hernandez, Leah Turner, Dr. Ryu Matsuda, Event: The squad translocate into the clone lab; Ruth faces Eidolon through Ryu's interface, he lets go, and it burns out both drones |
+| 195-P4.2.r00.900.109 | B-0855, series, changed in part by B-0856 | Ruled | Eidolon is the scariest thing in the series. The Book 3 run's villains' halves at moves 5, 6 and 8 (he backs off, stops feeding, is drawn to strangers laughing over a fitted sheet) turned him into what Joe calls a neutered android, and Joe rejects that as the wrong call. What replaces those three halves is not ruled yet. |  |
 
 ## First draft, only holding a place, counted apart (5)
 
