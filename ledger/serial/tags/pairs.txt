@@ -393,3 +393,5 @@ B-0796 LETA TESS >3 | A maybe: at the courthouse Tess thinks about marrying her.
 B-0798 LETA TESS >3 | The night Book 2 ends, Leta is out working as an organizer after the protest they were both at; Tess is home alone.
 B-0800 LETA TESS >3 | Tess wonders what Leta saw when she unmasked near her.
 B-0800 TESS WHITFORD >3 | His dinner text doesn't touch what she watched him do hours earlier, directing the police.
+B-0804 TESS SQUAD >3 | The squad supporting Tess is the focus of the penthouse meeting.
+B-0805 AHDIA RUTH >3 | The morning after, Ruth calls the whole team to talk about what she learned about Ahdia: Exile Island.

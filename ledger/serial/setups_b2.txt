@@ -724,6 +724,7 @@ N Joe agreed it comes after the reveal that Geneva is Bellatrix. Nothing in the 
 = ruthredeem|710|Ruth doesn't keep Ahdia's secret this time
 J LOG "Ruth redeems herself from book 1 by not keeping Ahdia's secret from the rest of the team"
 S B-0013 ends when Ruth finds her asleep with the Exile Island show on TV
+P* B-0805@3 to talk about what she learned about Ahdia, Exile Island
 P* OG-0019@3 Ruth tells the team Ahdia's secret
 = armslength|710|Ahdia keeps the squad at arm's length
 J B-0193 "the Ahdia and Leah conversation could highlight Ahdia keeping the squad at arm's length"

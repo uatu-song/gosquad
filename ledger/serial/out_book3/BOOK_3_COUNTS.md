@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 130 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 132 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,15 +14,15 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 11 | 5 | 8 |
-| 100-12 | Ahdia Bacchus | 26 | 8 | 48 |
+| 100-2 | Ruth Carter | 12 | 5 | 8 |
+| 100-12 | Ahdia Bacchus | 27 | 8 | 48 |
 | 100-16 | Ben Bukowski | 2 | 1 |  |
-| 100-19 | Tess Whitford | 26 | 2 | 5 |
+| 100-19 | Tess Whitford | 28 | 2 | 5 |
 | 100-20 | Victor Hernandez | 2 | 2 | 1 |
 | 100-21 | Leah Turner | 3 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 7 | 2 | 12 |
-| 100-32 | Chief John Whitford | 5 | 1 | 1 |
+| 100-32 | Chief John Whitford | 6 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
@@ -36,7 +36,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 9 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 11 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 3 |  | 3 |
 | 180-5 | Regular police officers | 3 |  |  |
 | 180-12 | Cosmic beings | 1 |  |  |
@@ -66,19 +66,19 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 2 |  | 2 |
+| 420-2 | Ahdia's penthouse | 3 |  | 2 |
 
 ## 460 Places: outside Caledonia
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 4 |  | 7 |
+| 460-P1 | Exile Island | 5 |  | 7 |
 
 ## 510 Organizations: squad and community
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 10 | 3 | 10 |
+| 510-1 | The Go Squad | 11 | 3 | 10 |
 
 ## 710 Story: setups and payoffs
 
@@ -231,6 +231,8 @@
 - B-0800: In move 1 Tess wonders what Leta saw when she unmasked near her that night, and her father's dinner text doesn't touch what she watched him do a few hours earlier, directing the police. Both were raters' notes; Joe: they hint at the events of the previous book.
 - B-0802: The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
 - B-0803: The villains' half of each move is not worked in the detail the squad's half gets. It has to be continual, consistent with character and as compelling as it needs to be. Serviceable stands for now, and it is tweaked later as needed.
+- B-0804 (changed in part by B-0805): The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up.
+- B-0805: Move 2, squad is the morning after the night Book 2 ends: the whole team at the penthouse, called by Ruth's text, to talk about what she learned about Ahdia, Exile Island. Book 3 gets to it immediately. Claude's reading of 'the morning after the night after the end of book 2': the morning after that night. Claude's change to the villains' side so the police board can be mentioned: Whitford's offer of the seat reaches Tess before the meeting.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

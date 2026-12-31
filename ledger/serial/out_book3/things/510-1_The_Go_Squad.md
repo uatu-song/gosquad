@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (10)
+## Rulings (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 510-1.3.r00.900.008 | B-0786 | Ruled | Victor quits Go Squad by the end of Book 3. It is an end state: it can happen whether or not a mix of pieces shows it. | Victor Hernandez |
 | 510-1.3.r00.900.009 | B-0789 | Ruled | Ruth shares pieces with as many of the squad as possible. Claude's pick to do it: f2 pawn, b1 knight, a1 rook (9 moves, +55.9). She shares with Ahdia, Tess, Ben, Victor, Leah, Ryu, Leta and Diana; not Korede or Bourn. Still more moves and fewer points than Ben (8, +68.9), whose pieces are unchanged. Replaces her three in B-0788, one move fewer than there. | Ruth Carter |
 | 510-1.3.r00.900.010 | B-0803 | Ruled | The villains' half of each move is not worked in the detail the squad's half gets. It has to be continual, consistent with character and as compelling as it needs to be. Serviceable stands for now, and it is tweaked later as needed. |  |
+| 510-1.3.r00.900.011 | B-0804, changed in part by B-0805 | Ruled | The squad supporting Tess is the focus of move 2, squad. They can mention her father's police board there, because the reader won't see the villains' scene where it is set up. | Tess Whitford, THE POLICE, everything |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 

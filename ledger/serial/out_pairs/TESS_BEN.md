@@ -106,6 +106,10 @@ On record between the two themselves: 5 lines from Book 1's pages, 4 from Joe's 
 - T5.2110.050 Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta (Book 2, M21:10-11)
 - T5.2110.052 Tess brings Victor and Ben home bloody, and Ruth cannot help them (Book 2, M22:5-9)
 
+## Later books, NOT yet true at the end of Book 2
+
+- [Book 3] [the squad] B-0804 (changed in part by B-0805): The squad supporting Tess is the focus of the penthouse meeting. Joe: "Give the notes that the squad supporting Tess is the focus of this move. They're at the penthouse right? They can mention the police board because the reader side won't see that scene."
+
 ## The Book 3 test run only. NOT the book, not counted
 
 - B-0720 (for the Book 3 test run only, not the book): She carries the move that costs the squad the game. Joe: "Let's put that on Tess for this beta test run"

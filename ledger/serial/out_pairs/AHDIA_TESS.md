@@ -97,6 +97,7 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 3] [the squad] B-0349: Ahdia has explaining to do about the island and her secret campaign. Joe: "book 3, Ahdia has some 'splainin to do. and her 'splanation is both expected of her and unexpected of stories in general. But then, it's not just a gag--it plays a pivotal role in undercutting Eidolon in a climactic scen..."
+- [Book 3] [the squad] B-0804 (changed in part by B-0805): The squad supporting Tess is the focus of the penthouse meeting. Joe: "Give the notes that the squad supporting Tess is the focus of this move. They're at the penthouse right? They can mention the police board because the reader side won't see that scene."
 
 ## The Book 3 test run only. NOT the book, not counted
 

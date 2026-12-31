@@ -97,8 +97,8 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 
 | Pair | Book 1 pages | Joe's rulings | Whole squad | Book 2 draft shots | Scenes, Book 1 | Scenes, Book 2 draft | Later books | Old files |
 |---|---|---|---|---|---|---|---|---|
-| [Ruth and Ahdia](RUTH_AHDIA.md) | 85 | 11 | 54 | 3 | 37 | 4 | 5 | 32 |
-| [Ruth and Tess](RUTH_TESS.md) | 12 | 14 | 21 | 13 | 33 | 25 | 3 | 15 |
+| [Ruth and Ahdia](RUTH_AHDIA.md) | 85 | 11 | 54 | 3 | 37 | 4 | 6 | 32 |
+| [Ruth and Tess](RUTH_TESS.md) | 12 | 14 | 21 | 13 | 33 | 25 | 4 | 15 |
 | [Ruth and Leah](RUTH_LEAH.md) | 16 | 9 | 17 | 1 | 35 | 22 | 1 | 14 |
 | [Ruth and Victor](RUTH_VICTOR.md) | 6 | 4 | 17 | 1 | 32 | 17 | 1 | 14 |
 | [Ruth and Ben](RUTH_BEN.md) | 7 | 3 | 20 | 2 | 32 | 17 | 2 | 22 |
@@ -113,7 +113,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Ruth and Eidolon](RUTH_EIDOLON.md) | 0 | 10 | 1 | 1 | 0 | 1 | 0 | 0 |
 | [Ruth and Bellatrix](RUTH_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Ruth and Jericho](RUTH_JERICHO.md) | 1 | 6 | 1 | 3 | 2 | 2 | 0 | 7 |
-| [Ahdia and Tess](AHDIA_TESS.md) | 8 | 3 | 41 | 0 | 18 | 3 | 1 | 9 |
+| [Ahdia and Tess](AHDIA_TESS.md) | 8 | 3 | 41 | 0 | 18 | 3 | 2 | 9 |
 | [Ahdia and Leah](AHDIA_LEAH.md) | 4 | 9 | 37 | 4 | 19 | 4 | 1 | 6 |
 | [Ahdia and Victor](AHDIA_VICTOR.md) | 4 | 0 | 37 | 0 | 19 | 1 | 1 | 7 |
 | [Ahdia and Ben](AHDIA_BEN.md) | 3 | 0 | 40 | 0 | 19 | 5 | 1 | 14 |
@@ -128,9 +128,9 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Ahdia and Eidolon](AHDIA_EIDOLON.md) | 0 | 4 | 1 | 0 | 0 | 0 | 2 | 3 |
 | [Ahdia and Bellatrix](AHDIA_BELLATRIX.md) | 3 | 7 | 0 | 0 | 1 | 0 | 2 | 8 |
 | [Ahdia and Jericho](AHDIA_JERICHO.md) | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 7 |
-| [Tess and Leah](TESS_LEAH.md) | 12 | 6 | 4 | 4 | 45 | 21 | 2 | 15 |
-| [Tess and Victor](TESS_VICTOR.md) | 6 | 3 | 4 | 3 | 43 | 21 | 0 | 12 |
-| [Tess and Ben](TESS_BEN.md) | 5 | 4 | 7 | 4 | 43 | 20 | 0 | 25 |
+| [Tess and Leah](TESS_LEAH.md) | 12 | 6 | 4 | 4 | 45 | 21 | 3 | 15 |
+| [Tess and Victor](TESS_VICTOR.md) | 6 | 3 | 4 | 3 | 43 | 21 | 1 | 12 |
+| [Tess and Ben](TESS_BEN.md) | 5 | 4 | 7 | 4 | 43 | 20 | 1 | 25 |
 | [Tess and Ryu](TESS_RYU.md) | 0 | 2 | 1 | 0 | 4 | 1 | 0 | 0 |
 | [Tess and Diana](TESS_DIANA.md) | 0 | 0 | 3 | 0 | 0 | 0 | 1 | 0 |
 | [Tess and Leta](TESS_LETA.md) | 0 | 10 | 1 | 7 | 0 | 6 | 6 | 7 |

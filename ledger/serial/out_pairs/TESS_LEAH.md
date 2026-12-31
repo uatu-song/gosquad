@@ -121,6 +121,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 6 from Joe's
 
 - [Book 3] B-0780 (changed in part by B-0782): Leah sacrifices herself for Tess at move 18 of Book 3 and is left in a coma. Joe: "Okay assign the sacrificed piece to Leah. She's taken off the board after that, incapacitated, put in a coma."
 - [Book 3] B-0782: Leah is incapacitated saving Tess, not Korede. Joe answered "Saving Tess." to wording put to him.
+- [Book 3] [the squad] B-0804 (changed in part by B-0805): The squad supporting Tess is the focus of the penthouse meeting. Joe: "Give the notes that the squad supporting Tess is the focus of this move. They're at the penthouse right? They can mention the police board because the reader side won't see that scene."
 
 ## The Book 3 test run only. NOT the book, not counted
 
