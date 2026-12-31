@@ -1,6 +1,6 @@
 # The Chess and Dice Story Method: a manual
 
-Version 0.1. A working draft of a process, written so it can be used on any story and any cast.
+Version 0.2. A working draft of a process, written so it can be used on any story and any cast.
 
 ## What it is for
 
@@ -32,25 +32,29 @@ It produces a report of a story, not prose. Writing comes after.
 
 ## Part 2. Build the cast
 
-**2.1 Three pieces each.** Every person holds three pieces from their own side. Pieces may be shared by several people. A captured piece is a part of a person spent, not a death. Three pieces can be assigned by the author, or drawn at random to see what shapes come up. A person's plus/minus is the sum of their three pieces.
+**2.1 Three pieces each.** Every person holds three pieces from their own side. Pieces may be shared by several people. A captured piece is a part of a person spent, not a death. The three can be assigned by the author or drawn at random. A person's plus/minus is the sum of their three pieces.
 
-**2.2 A card for each person.** Ten stats rated 1 to 7, where 4 is an ordinary capable adult:
+**2.2 A card for each person.** Eleven stats rated 1 to 7, where 4 is an ordinary capable adult:
 
 - Body: Strength, Speed, Agility, Durability, Fighting
-- Mind: Intelligence, Wisdom, Charisma, Nerve
+- Mind: Intelligence, Wisdom, Charisma, Nerve, Confidence
 - Power: one line for whatever is special about them
 
-**2.3 A pair sheet.** For any two people, note which factors count for more when they share a scene, and by how much (double, triple). Mark each pair's romantic standing: an established couple, a possibility, or neither. Build this from what is already established about the characters, and mark each entry as established or guessed.
+**2.3 Weights.** For each person, one or two factors that matter most to them, rated 2 or 3. A weight does not push a result up or down. It lowers the bar that factor must clear to be read (4.4), so it is noticed more easily in either direction.
 
-**2.4 Three meters each.** Health, Morale and Power, each starting full. An optional fourth for a whole group: how hunted they are.
+**2.4 Standing between every two people.** Two signed numbers from minus 5 to plus 5: Regard (do they favor each other) and Trust (would they rely on each other). Most pairs start at 0. Start others from what is already established, and mark each as established or guessed. Also mark each pair's romantic status: a couple, a possibility, or neither.
+
+**2.5 Three meters each.** Health, Morale and Power, each from 0 to 10, starting at 10. At 5 or below a meter takes 1 off the rolls it touches; at 2 or below, 2. At 0 that person cannot own the next move. Optional: one meter for a whole group, for how hunted they are.
+
+**2.6 Nothing on a card or between two people is permanent.** See Part 5.
 
 ## Part 3. Before each move: fix what cannot change
 
-Write these down before any die is rolled. They are the guardrails.
+Write these down before any die is rolled. They are the guardrails that keep a result readable.
 
 From the board:
 - The outcome: good or bad for the mover, and by how much (the move's value)
-- Who can be in it: holders of the moving piece, and of any piece it takes
+- Who is in it: everyone holding the moving piece. Holders of a piece it takes are in it on the other side.
 - What it must leave possible later (the forward trace)
 - What is already spent (captured pieces)
 - The stage of the story
@@ -68,43 +72,65 @@ Tone is never rolled.
 
 ## Part 4. Roll the move
 
-**4.1 Who owns it.** Everyone holding the moving piece rolls a d20. Highest owns the move. The other holders, and the holders of any piece taken, are in the scene.
+Every die is logged the moment it is rolled, and the log is checked after every roll for tampering and for balance.
 
-**4.2 Roll ten factors for the owner**, one d20 each:
+**4.1 Who is in it, and who owns it.** Everyone holding the moving piece is in the scene. Each rolls a d20; highest owns the move, ties reroll. A move by a king, or by a piece nobody holds, belongs to the side: everyone on that side rolls and the highest owns it.
 
-| Factor | Asks | Takes from the card |
-|---|---|---|
-| Skill | How cleanly was it done | Fighting, Agility, Power or Intelligence, as the move calls for |
-| Nerve | Fear or courage | Nerve |
-| Insight | How much did they understand | Wisdom |
-| Charisma | How did others respond | Charisma |
-| Regard | How much do the people here favor each other | none |
-| Trust | Would they rely on each other | none |
-| Luck | Did chance help | none |
-| Timing | Early, on time, late | Speed |
-| Notice | How much did outsiders see | none |
-| Cost | How heavy was the price | Durability |
+**4.2 The factors.** Eight for the owner, and two more for each other person in the scene (up to three people).
 
-**4.3 Score each factor.** Take the roll, add the card (each stat point above 4 adds one, below 4 subtracts one), and measure from the middle of the die (10.5). Multiply by the owner's own weight for that factor and by the pair weight with whoever is in the scene, capped at three times. Then add one tenth of the move's value to every factor, so a good move lifts everything a little and a blunder drags everything down.
+| Factor | High means | Low means | Takes from the card |
+|---|---|---|---|
+| Skill | done cleanly | botched | Fighting, Agility, Power or Intelligence, fixed in Part 3 by what the move is |
+| Nerve | courage | fear | Nerve |
+| Insight | understood it | missed it | Wisdom |
+| Charisma | others came with them | others pulled away | Charisma |
+| Luck | chance helped | chance hurt | none |
+| Timing | early or on time | late | Speed |
+| Notice | widely seen | unseen | none |
+| Cost | heavy price | light price | none |
+| Regard (per person) | warmth | friction | the pair's Regard standing |
+| Trust (per person) | relied on | doubted | the pair's Trust standing |
 
-**4.4 Apply the meters.** Low Health takes points off Skill and Timing. Low Morale takes points off Nerve and Trust. Low Power weakens the Power stat.
+**4.3 One result.** Roll two d10 and add them (2 to 20, middle 11). Add the card: each stat point above 4 adds one, each below takes one off. Add the pair's standing for Regard and Trust. Subtract for low meters: Health touches Skill and Timing, Morale touches Nerve and Trust, and a Power meter at 3 or below halves the Power stat. So values bias results in proportion to their size, and the dice can still overturn them.
 
-**4.5 Read only the top three.** The three factors furthest from zero say what the move was about. The other seven are ignored for this move.
+**4.4 The bar.** A result is read only if it lands at least 7 away from 11. For a factor weighted 2 the bar is 6; weighted 3, the bar is 5. Of what clears the bar, at most the three furthest from 11 are read. A move may produce three notable things, one, or none. A move with none is a quiet move.
 
-**4.6 Regard and romance.** Regard is general warmth and applies between any two people. A high Regard reads as romantic by default only for an established couple. For a marked possibility, a second roll turns it romantic about one time in four. For anyone else it takes a natural 20 followed by another natural 20. Unlikely results are kept, not struck.
+**4.5 Chemistry.** Worked out, never rolled. For the people in this move: the average of Regard plus Trust standing across every pair among them, divided by 2 and rounded, added to Skill and Timing.
+- One person: no chemistry. They act on their own card.
+- Two people: that pair's standing.
+- Three or more: the average of all pairs; plus 1 more if every pair is positive, minus 1 more if any pair is broken (Trust at minus 3 or worse).
+A team's overall Chemistry is the average over all its pairs, and is reported, not used in rolls.
 
-**4.7 Move the meters.** A heavy Cost drains Health in a physical move, Power when the ability was used, Morale otherwise. Morale also follows the move's value for everyone in the scene, and for the whole side on a large swing.
+**4.6 The move's value is not added to any roll.** The outcome is already fixed by the board. The value only moves Morale (5.1). This keeps the rolls free to disagree with the outcome.
 
-## Part 5. Read the result
+**4.7 Romance.** A notable high Regard reads as romantic for a couple. For a marked possibility it raises standing as usual, and the pair becomes a couple when Regard standing reaches plus 3. For any other pair, a very high Regard (8 or more above 11) calls for one d20, and on a 20 the pair becomes a marked possibility. Unlikely results are kept, not struck.
 
-The outcome is fixed, so the rolls can only explain it. When the rolls agree with the outcome, the move is plain. When they disagree, there is a reason to find, and that reason is plot nobody planned:
+## Part 5. After the move: what changes
+
+Only results that cleared the bar change anything. "Very" means 8 or more from 11.
+
+**5.1 Meters.** A notable high Cost takes 1 (very high: 2) from Health if the move was physical, from Power if the Power stat was used, otherwise from Morale. Morale also moves with the move's value for everyone in the scene: up 1 for a value of plus 15 or more, down 1 for minus 15 or worse, and for the whole side on a swing of 25 or more.
+
+**5.2 Standing between two people.** Notable high Regard or Trust with someone: plus 1 to that standing (very high: plus 2). Notable low: minus 1 (very low: minus 2). Trust at minus 3 marks the pair as broken.
+
+**5.3 Weights.** A factor that clears the bar in three of a person's moves gains a weight point (to 3 at most). A weighted factor that stays quiet for that person's next five owned moves loses one.
+
+**5.4 The card.** A very high result on a move whose value is minus 10 or worse: that stat goes up one. A very low result on a move whose value is 10 or more either way: that stat goes down one. Confidence goes up one after owning a move worth plus 15 or more, down one after minus 15 or worse.
+
+**5.5 How credit and blame divide.** These changes apply in full to a person acting alone. With two in the scene, card and Confidence changes need a second qualifying move before they apply. With three or more, a third. Standing changes always apply in full.
+
+**5.6 Groups keep a record.** Each distinct set of people who share a move has its results logged under that grouping, so a pair or trio that keeps succeeding or failing together can be seen.
+
+**5.7 Everything is logged per move.** Where everyone stands at the end is the finding, and is where they start the next story.
+
+## Part 5b. Reading a result
+
+The outcome is fixed, so the rolls can only explain it. When they agree with the outcome, the move is plain. When they disagree, there is a reason to find, and that reason is plot nobody planned:
 
 - Bad outcome, high Skill, low Luck: done right, went wrong anyway
 - Bad outcome, low Insight, high Nerve: charged in blind
 - Good outcome, low Skill, high Luck: a fluke
 - Good outcome, low Trust: it worked and it cost them with their own side
-
-Running totals of Regard and Trust between each pair, and the meters, give the condition everyone is in when they reach the ending the game already fixed.
 
 ## Part 6. Two ways to play it
 
@@ -115,11 +141,26 @@ Running totals of Regard and Trust between each pair, and the meters, give the c
 
 The outcome of a move, who wins, the anchor moments, the tone, and the author's standing rules.
 
+## A worked move
+
+Move: a rook takes a pawn. The board scores it plus 30 for the mover's side. Two people hold the rook, A and B. Setting and the rest of Part 3 are fixed. The move is physical, so Skill takes Fighting.
+
+- Ownership: A rolls 14, B rolls 9. A owns it; B is in the scene.
+- A's card: Fighting 6, Nerve 3, Wisdom 4, Charisma 4, Speed 5. A's weight: Nerve 2. A and B stand at Regard plus 1, Trust minus 2. Meters full.
+- Chemistry for the pair: (1 + minus 2) divided by 2, rounded, is 0. Nothing added.
+- Rolls (two d10 each): Skill 13 plus 2 for Fighting is 15, which is 4 above 11: not read. Nerve 6 minus 1 is 5, which is 6 below: weighted, bar 6, read as low. Insight 12: not read. Charisma 9: not read. Luck 19, 8 above: read as very high. Timing 10 plus 1: not read. Notice 11: not read. Cost 16, 5 above: not read. Regard with B 12 plus 1: not read. Trust with B 4 minus 2 is 2, 9 below: read as very low.
+- The read: Luck very high, Trust with B very low, Nerve low.
+- Inside a fixed good outcome: A took it scared and got lucky, and B saw it.
+- Changes: Trust between A and B drops 2, to minus 4, which marks the pair as broken. Morale up 1 for both from the value. No card change: Nerve was low, not very low.
+
+## What changed from version 0.1
+
+Two dice added together replace a single d20. A bar must be cleared for a result to be read, so quiet moves exist. Weights lower the bar and no longer multiply. Values bias results by addition, in proportion. The move's value no longer tilts the rolls. Every move has an owner. Meters have a scale and bind at zero. Cards, weights and standing all change with results. Chemistry is computed for whoever is in the move. Romance is earned over several moves. Every roll is logged and checked.
+
 ## Known weak points in this version
 
-- Moves by a flag, or by a piece nobody holds, have no owner. In one trial that was 18 turns of 56.
-- Which stat feeds Skill is not yet decided by a rule.
-- The multipliers and divisors are untested guesses.
-- One move can outweigh all the others in the plus/minus when a game is lost from a winning position.
-- The cards and pair weights are only as good as whoever fills them in.
-- It has been run once, on one game.
+- The thresholds (the bar, the standing limits, the values of 10, 15 and 25) are first guesses.
+- Version 0.2 has not been run on a full game.
+- Screen time still follows how often a person's pieces move.
+- The cards, weights and starting standing are only as good as whoever fills them in.
+- One move can still outweigh all the others in the plus/minus when a game is lost from a winning position.
