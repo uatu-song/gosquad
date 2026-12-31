@@ -42,7 +42,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
 
-## Rulings (60)
+## Rulings (61)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -106,6 +106,7 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r23.900.058 | B-0544, changed in part by B-0550 | Ruled | They have to have some kind of plan to neutralize Eidolon. Joe's lines, after the recording: Victor: "Looks like a fart cloud. Are we actually worried about silent but deadly over there?" Ruth, hopelessly, but still letting the science brain speak: "Makes sense it's a vapor." Ben: "Light a match?" Tess: "It's not an actual fart, Ben." Ben: "Sorry! I'm just... spitballing." So they come up with a guess: since it is a vapor, they deal with it like a vapor. How they do that is not set; Joe asked for suggestions. SETUP: the vapor guess. PAYOFF: whatever they try against Eidolon (27 on). | Victor Hernandez, Ben Bukowski, Ruth Carter, Tess Whitford, The Go Squad, Eidolon as a mist, what FAERIS can detect, Event: The squad guess that Eidolon is a vapor and can be dealt with like one |
 | 195-P4.2.r00.900.059 | B-0545 | Ruled | Joe confirms (correcting Claude, who had offered the vapor plan for that role): what 'seems to work until Eidolon pivots' is the unmasking, done so that the people have nothing to fear from them. The vapor plan (B-0544) is a separate thing. | Ruth Carter, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Eidolon as a mist, what FAERIS can detect |
 | 195-P4.2.r23.900.060 | B-0550 | Ruled | They go with an untested idea of a plan (treat Eidolon as a vapor), because that is the best they have got. SETUP: an untested plan. PAYOFF: what happens when they try it at the march (27 on); not laid out. | The Go Squad, The march, Eidolon as a mist, what FAERIS can detect, Event: The squad guess that Eidolon is a vapor and can be dealt with like one |
+| 195-P4.2.r00.900.061 | B-0554 | Ruled | Ryu has been forgotten in the back half and must be accounted for: if CADENS is that compromised (Eidolon inside it, operatives infected, moves 19-20 on), Ryu would be impacted. How he is impacted is not decided. | Dr. Ryu Matsuda, CADENS |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 
