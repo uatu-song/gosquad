@@ -10,9 +10,9 @@ Luck very high (+8). Skill low (-7, from thinking). Timing low (-6). Nerve a lit
 
 ## The story reading
 1. The same night Book 2 ends, not quite morning. Tess is at the apartment she shares with Leta, alone with her thoughts. They were both at the protest. Leta is an organizer, so she is not sleeping tonight, she is out working.
-2. She knows that sitting here by herself is the going-it-alone she owned up to in Book 2. She does it anyway, because she needs to be alone to digest all that craziness. (Insight, a little high.) She goes round in circles and works nothing out (Skill, low), and it is already too late for any of it to help: the lab is gone (Timing, low).
+2. She knows that sitting here by herself is the going-it-alone she owned up to in Book 2. She does it anyway, because she needs to be alone to digest all that craziness. (Insight, a little high.) She unmasked near Leta tonight, and she wonders what Leta saw. She goes round in circles and works nothing out (Skill, low), and it is already too late for any of it to help: the lab is gone (Timing, low).
 3. There is ice cream in the freezer. That is the lucky break of the night (Luck, very high), and it is a mundane one.
-4. Her father texts her about the dinner he mentioned at the ball. She ignores it (Nerve, a little high). A potential setup.
+4. Her father texts her about the dinner he mentioned at the ball. A few hours earlier she watched him direct the police, and his text doesn't touch that. She ignores it (Nerve, a little high). A potential setup.
 5. Then Ruth texts the team: the penthouse, now. Tess answers that one at once, and goes (Charisma, a little high).
 6. Nobody is home to see her sitting up (Notice, a little low). It costs her some sleep (Cost, a little low).
 

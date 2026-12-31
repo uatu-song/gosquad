@@ -745,3 +745,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** The very high luck in move 1 lands on something mundane, like ice cream in the freezer, and not on her father's text.
 
 **Filed:** ARCS:CHR-TESS; amends B-0797
+
+## 2026-12-31: What Tess goes over in move 1 (B-0800)
+
+**Joe, verbatim:** "She unmasked near Leta that night. Does she wonder what Leta saw? / She watched her father direct the police a few hours earlier, and his dinner text doesn't touch that. / These are good. It hints at the events of the previous book."
+
+**Ruled:** In move 1 Tess wonders what Leta saw when she unmasked near her that night, and her father's dinner text doesn't touch what she watched him do a few hours earlier, directing the police. Both were raters' notes; Joe: they hint at the events of the previous book.
+
+**Filed:** ARCS:CHR-TESS; amends B-0797

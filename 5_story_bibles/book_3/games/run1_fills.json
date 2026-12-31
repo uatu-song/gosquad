@@ -19,6 +19,13 @@
     ]
    ],
    [
+    "She unmasked near Leta tonight, and she wonders what Leta saw.",
+    "Your ruling on the raters' note. From the end of Book 2.",
+    [
+     "Tess"
+    ]
+   ],
+   [
     "She goes round in circles and works nothing out, and the lab is already gone.",
     "Skill low, Timing low.",
     [
@@ -33,11 +40,18 @@
     ]
    ],
    [
-    "Her father texts her about the dinner he mentioned at the ball. She ignores it.",
-    "Your scene. Nerve a little high: she leaves it unanswered.",
+    "Her father texts her about the dinner he mentioned at the ball.",
+    "Your scene.",
     [
      "Tess",
      "Whitford"
+    ]
+   ],
+   [
+    "A few hours earlier she watched him direct the police, and his text doesn't touch that. She ignores it.",
+    "Your ruling on the raters' note. Nerve a little high.",
+    [
+     "Tess"
     ]
    ],
    [
@@ -63,13 +77,10 @@
    "She is alone because she needs to digest all that craziness, and she acknowledges that this repeats going it alone.",
    "She ignores her father's text. Flagged as a potential setup.",
    "It ends with Ruth's text. Tess answers that one at once.",
-   "The lucky break is \"something mundane, like ice cream in the freezer or something\"."
+   "The lucky break is \"something mundane, like ice cream in the freezer or something\".",
+   "She wonders what Leta saw, and her father's text doesn't touch what she watched him do. \"These are good. It hints at the events of the previous book.\""
   ],
-  "open": [
-   "What is she actually going over? (5 of 6 raters)",
-   "She unmasked near Leta tonight. Does she wonder what Leta saw?",
-   "She saw her father directing the police hours ago, and his dinner text doesn't touch that."
-  ],
+  "open": [],
   "present": [
    "Whitford",
    "Ruth"
