@@ -170,7 +170,7 @@ Tess owns what she did and gives Ruth her drone. The march rolls from the courth
 
 ## The march
 
-The fear comes back and the marchers swarm the squad. Ruth has it now: none of them is the strongest, and together they can't be beaten. She tells them to unmask. Tess kills every camera on the street, the way she does on every job. Even so, a whole march is about to know their faces, and as far as any of them knows that is for good. They trust her. Masks off, gear off, down to t-shirts. Just people. It seems to work.
+The fear comes back and the marchers swarm the squad. Ruth has it now: none of them is the strongest, and together they can't be beaten. She tells them to unmask. Tess kills every camera on the street first. Even so, a whole march is about to know their faces, and as far as any of them knows that is for good. They trust her. Masks off, gear off, down to t-shirts. Just people. It seems to work.
 
 Then the fear turns up something that was already in the crowd. It is racist, it is the crowd's own, and it lands on Ruth, the Black woman giving orders. Leta steps in front of her, with more of it aimed at her than at Ruth, and turns them back.
 

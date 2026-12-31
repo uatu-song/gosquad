@@ -2722,3 +2722,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** There are no videos of the unmasking. Tess kills every camera before the masks come off (Claude's suggestion, taken by Joe), as the arena's cameras went to snow at 18. People forget the faces (B-0186) and no footage exists. Answers the reader's point about phones. SETUP: Tess cuts the cameras at the arena (18). PAYOFF: the unmasking at 31 to 32 leaves no record.
 
 **Filed:** ARCS:CHR-TESS
+
+## 2026-12-31: Killing the cameras before the unmasking is hedging, and that is fine (B-0670)
+
+**Joe, verbatim:** "nothing wrong with hedging there"
+
+**Ruled:** Joe, answering Claude's caution that Tess killing the cameras first could look like the squad hedging: nothing wrong with hedging there. It needs no excuse as a habit. They protect what they can and still show their faces to the march.
+
+**Filed:** ARCS:CHR-TESS; amends B-0669
