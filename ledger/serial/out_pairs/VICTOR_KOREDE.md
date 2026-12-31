@@ -1,6 +1,6 @@
 # Victor Hernandez and Korede Owolowo
 
-On record between the two themselves: 0 from Book 1's pages, 3 from Joe's rulings, 2 from Book 2's first draft. Scenes together: 0 in Book 1, 4 in Book 2's first draft. Old files: 3.
+On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's rulings, 2 from Book 2's first draft. Scenes together: 0 in Book 1, 4 in Book 2's first draft. Old files: 3.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
@@ -17,7 +17,7 @@ On record between the two themselves: 0 from Book 1's pages, 3 from Joe's ruling
 
 ## Book 2, first draft shots
 
-- Book 2, first draft, shot 1.6: together there; no words coded
+- Book 2, first draft, shot 1.6: between them, no note
 - Book 2, first draft, dress-up 2: like a father
 
 ## Scenes they are both in, Book 2 first draft

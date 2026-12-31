@@ -1,11 +1,11 @@
 # Leah Turner and Harding Kain
 
-On record between the two themselves: 5 from Book 1's pages, 2 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 14 in Book 1, 2 in Book 2's first draft. Old files: 0.
+On record between the two themselves: 3 lines from Book 1's pages, 2 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 14 in Book 1, 2 in Book 2's first draft. Old files: 0.
 
 ## Between them on Book 1's pages
 
-- Book 1, 21:189: keeps her hand too long
-- Book 1, 21:253: holds him down and breaks nothing
+- Book 1, 21:189: keeps her hand too long | page: The clutch feed had been climbing the steps. Kain came down his own staircase in shirtsleeves, doing her the favor of being early. “Ms. Clement,” he said, and took her hand and kept it past any schedu...
+- Book 1, 21:253: holds him down and breaks nothing | page: The clutch went sideways and showed carpet, then wall, then Kain’s face at an angle no photographer had been allowed. She had his wrist behind his shoulder blade and her knee in his back. She got him ...
 - Book 1, 21:189: RL-0069, Harding Kain's side: hand held "past any schedule" (ch21). "past any schedule"
 
 ## What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)

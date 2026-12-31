@@ -1,6 +1,6 @@
 # Eidolon and Bellatrix
 
-On record between the two themselves: 0 from Book 1's pages, 8 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 0 in Book 1, 2 in Book 2's first draft. Old files: 10.
+On record between the two themselves: 0 lines from Book 1's pages, 8 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 0 in Book 1, 2 in Book 2's first draft. Old files: 10.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 

@@ -1,54 +1,53 @@
 # Ruth Carter and Ahdia Bacchus
 
-On record between the two themselves: 95 from Book 1's pages, 11 from Joe's rulings, 3 from Book 2's first draft. Scenes together: 37 in Book 1, 4 in Book 2's first draft. Old files: 32.
+On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe's rulings, 3 from Book 2's first draft. Scenes together: 37 in Book 1, 4 in Book 2's first draft. Old files: 32.
 
 ## Between them on Book 1's pages
 
-- Book 1, 3:11: hug
-- Book 1, 3:12: half meets her warmth
-- Book 1, 3:13: has known her as long as she has dated Firas
-- Book 1, 3:21: reassures her
-- Book 1, 3:82: gives him blood
-- Book 1, 3:82: together there; no words coded
-- Book 1, 4:37: hears "I did my best with what I had"
-- Book 1, 5:60: blames the doctor
-- Book 1, 5:62: rebukes them
-- Book 1, 6:10: teases her
-- Book 1, 6:29: proud of her
-- Book 1, 14b:59: together there; no words coded
-- Book 1, 19:39: trusts her
-- Book 1, 19:53: together there; no words coded
-- Book 1, 19:79: hand to her forehead
-- Book 1, 19:115: "I'm not leaving her side"
-- Book 1, 20:119: "she's my friend"
-- Book 1, 20:189: together there; no words coded
-- Book 1, 20:211: "Because you're my friend."
-- Book 1, 20:213: "You barely know me."
-- Book 1, 20:215: together there; no words coded
-- Book 1, 20:233: together there; no words coded
-- Book 1, 20:247: together there; no words coded
-- Book 1, 20:261: will fight for her
-- Book 1, 20:265: together there; no words coded
-- Book 1, 20:271: together there; no words coded
-- Book 1, 20:283: thanks her
-- Book 1, 23:233: together there; no words coded
-- Book 1, 24:169: names her
-- Book 1, 25:21: together there; no words coded
-- Book 1, 25:53: defends her
-- Book 1, 25:57: together there; no words coded
-- Book 1, 25:61: "It's not her fault"
-- Book 1, 28:9: together there; no words coded
-- Book 1, 28:119: together there; no words coded
-- Book 1, 28:145: together there; no words coded
-- Book 1, 29:15: holds her arm
-- Book 1, 29:37: together there; no words coded
-- Book 1, 29:45: together there; no words coded
-- Book 1, 29:47: together there; no words coded
-- Book 1, 29:145: together there; no words coded
-- Book 1, 29:187: never let go
-- Book 1, 30:307: "This doesn't work without you, boss"
-- Book 1, 30:341: together there; no words coded
-- Book 1, 30:355: thanks her
+- Book 1, 3:11: hug | page: “Hi, Ahdia!” Ruth greeted her warmly with a hug.
+- Book 1, 3:12: half meets her warmth | page: “Hi,” Ahdia said back, only meeting her energy by about half. Ahdia hated hugs but she was game to participate if people seemed like they were coming in hot with one. They were always so listless, wet...
+- Book 1, 3:13: has known her as long as she has dated Firas | page: Ahdia had known Ruth for years, the length of time she and Firas had been dating. Another accomplished go-getter, Ruth was an ER doctor, about as high-stakes and stressful as Ahdia could imagine. When...
+- Book 1, 3:21: reassures her | page: “Maybe the subway shut down and he’s stuck underground,” Ahdia reassured even though she was nervous herself.
+- Book 1, 3:82: gives him blood | page: Ruth set up the transfusion, more TV medical drama stuff, except Ahdia was actively involved this time, needle in her arm, watching her blood flow through a tube into her brother. Very weird. Zero out...
+- Book 1, 4:37: hears "I did my best with what I had" | page: Which, Ahdia thought, was a very science way of saying “I did my best with what I had and hoped it would be enough.”
+- Book 1, 5:60: blames the doctor | page: “Don’t ‘sis’ me!” Ahdia cut off. “What in the world is wrong with you two? You!” she yelled, pointing at Ruth. “You’re a doctor! You of all people should know better!”
+- Book 1, 5:62: rebukes them | page: “Allowing my brother, the man you claim to love and care for, to go out playing Batman and you go with him like you’re Batgirl or something! It’s a joke! It’s a sick joke that you guys either aren’t s...
+- Book 1, 6:10: teases her | page: “Careful,” a voice from behind her startled. Ahdia’s heart jumped into her throat before she turned to see Ruth standing there, wearing a North Face windbreaker with her hood up. “You might get a spli...
+- Book 1, 6:29: proud of her | page: Ruth rushed to her to help her onto her feet, excited and happy for Ahdia’s success in not dying. “Nicely done!” she congratulated. “I’m really impressed! I didn’t think you had it in you!”
+- Book 1, 14b:59: between them, no note | page: Ruth first, obviously, because Ruth was the only one of them she actually knew. The lobby guard was frozen mid-yawn when she walked in, a yawn wide enough to count fillings by, and she went past it at...
+- Book 1, 19:39: trusts her | page: “Okay,” Ruth said.
+- Book 1, 19:53: between them, no note | page: Ruth got to her before her knees landed, which was reflex. She went to the ground with her and turned her and the doctor took over, because the doctor always did. Pulse thready and far too fast. Skin ...
+- Book 1, 19:79: hand to her forehead | page: Ruth put the back of her hand against the girl’s forehead, a mother’s gesture, clinically crude, and did it anyway. “You’re burning up.”
+- Book 1, 19:115: "I'm not leaving her side" | page: “I’m not leaving her side,” Ruth said.
+- Book 1, 20:119: "she's my friend" | page: Ruth lifted the vial out of the rack. She closed her hand around it. “I’m not doing this for CADENS,” she said. “I’m doing this because she’s my friend.”
+- Book 1, 20:189: between them, no note | page: “Hey,” Ruth said.
+- Book 1, 20:211: "Because you're my friend." | page: Ruth stopped what her hands were doing. She left them stopped. “Because you’re my friend.”
+- Book 1, 20:213: "You barely know me." | page: “You barely know me.”
+- Book 1, 20:215: between them, no note | page: “I know enough.” She pulled the chair over and sat down. “I know you’ve been dying to give my team powers they never had. I know you’ve been burning through your life force every night because you can...
+- Book 1, 20:233: between them, no note | page: Ruth did not move in the chair. “You saved my life tonight. You’ve saved Victor. Ben. Tess. Leah. Firas. Every person we’ve helped for months. You’ve been dying by inches to give them hope. How is tha...
+- Book 1, 20:247: between them, no note | page: “I realized the ER was where I could actually help people. Not publish papers. Not collect accolades. Just keep someone alive who shouldn’t make it through the night.” She leaned forward with her fore...
+- Book 1, 20:261: will fight for her | page: “Then you die faster.” Ruth found the port on the line and cleaned it. “But I’m not letting you die without trying. Someone should fight for you as hard as you fight for everyone else.”
+- Book 1, 20:265: between them, no note | page: “Because you’re worth saving.” She looked up from the port. “Not because you’re useful. Because you’re a person who deserves to live. Even if you don’t believe it yet.”
+- Book 1, 20:271: between them, no note | page: “Then I’ll teach you.” Ruth seated the syringe. “But first, let’s keep you alive long enough to learn.”
+- Book 1, 20:283: thanks her | page: She breathed in. The breath went further down than it had gone in weeks. “Thank you,” she said.
+- Book 1, 23:233: between them, no note | page: Bourn’s chin came up. She looked at the corridor, then at Ruth, and said the name low, sure it would work. “Ahdia—”
+- Book 1, 24:169: names her | page: “Ahdia,” Ruth whispered.
+- Book 1, 25:21: between them, no note | page: “We’re not dead,” Ruth said. Three words out of a bruised throat, and they cost more than three should. “How are you feeling? You took the rest of the treatment, didn’t you?”
+- Book 1, 25:53: defends her | page: “Okay, whoa, hold on.” Ahdia put both palms up, and the shake was visible. “This is not on Ruth. She didn’t know about me until, like, two weeks ago? Maybe three? Time’s been weird.”
+- Book 1, 25:57: between them, no note | page: “And she’s been trying to help me not die, so maybe we could table the whole trust-issues intervention until after we deal with Godzilla over there?”
+- Book 1, 25:61: "It's not her fault" | page: “It’s not her fault,” Ahdia said. Blood had reached her lip. She wiped it with the back of her hand and looked at the hand. “CADENS approached her. She didn’t ask for this. I’m the one who’s been—”
+- Book 1, 28:9: between them, no note | page: Ruth had her by the arm and was already lifting.
+- Book 1, 28:119: between them, no note | page: Ruth did not look up from Ahdia’s arm.
+- Book 1, 28:145: between them, no note | page: Ruth had both hands on her again.
+- Book 1, 29:15: holds her arm | page: Ruth had her arm.
+- Book 1, 29:37: between them, no note | page: “No. Don’t you—”
+- Book 1, 29:45: between them, no note | page: “AHDIA!”
+- Book 1, 29:47: between them, no note | page: “Don’t you DARE do this!”
+- Book 1, 29:145: between them, no note | page: Ruth had both hands locked on the arm that had come back far enough to hold, her face pulled out of shape with it, screaming something the roar took before it got anywhere. Behind Ruth: Victor with bo...
+- Book 1, 29:187: never let go | page: Ruth had not let go of her arm. She had not let go of it once, and she used it now to drag Ahdia into the middle of the pile, into the elbows and the knees and the shaking, and somebody’s hand closed ...
+- Book 1, 30:307: "This doesn't work without you, boss" | page: “This doesn’t work without you, boss,” Ahdia said.
+- Book 1, 30:341: between them, no note | page: “You got it, Ahdia?”
+- Book 1, 30:355: thanks her | page: “Thank you,” Ruth said into the radio, and went over the parapet.
 - Book 1, 20:211: RL-1502, Ruth Carter's side: Why Ruth brought her back. "“Because you’re my friend.”"
 - Book 1, 20:265: RL-1503, Ruth Carter's side: Ruth's answer to 'why'. "“Because you’re worth saving.”"
 - Book 1, 20:293: RL-1504, Ahdia Bacchus's side: Asks Ruth to keep her alive-and-dying secret from Firas. "“Don’t tell him,”"
@@ -119,47 +118,46 @@ On record between the two themselves: 95 from Book 1's pages, 11 from Joe's ruli
 
 ## Said of the whole squad, so true of these two only as part of it
 
-- Book 1, 13:189: together there; no words coded
-- Book 1, 14b:71: together there; no words coded
-- Book 1, 14b:131: together there; no words coded
-- Book 1, 14b:231: together there; no words coded
-- Book 1, 15:9: together there; no words coded
-- Book 1, 15:21: "It matters to them. That's enough."
-- Book 1, 16:103: spent it on them
-- Book 1, 16:167: easier together than before her
-- Book 1, 18:89: together there; no words coded
-- Book 1, 18:113: together there; no words coded
-- Book 1, 19:57: together there; no words coded
-- Book 1, 19:113: together there; no words coded
-- Book 1, 23:121: thinks they're worth dying for
-- Book 1, 23:171: wants them brought in
-- Book 1, 23:231: goes with them
-- Book 1, 24:79: "They're going to die."
-- Book 1, 25:77: "even without me"
-- Book 1, 25:81: together there; no words coded
-- Book 1, 25:85: together there; no words coded
-- Book 1, 25:91: turn to her anyway
-- Book 1, 26:195: together there; no words coded
-- Book 1, 27:55: saved all of them
-- Book 1, 28:71: together there; no words coded
-- Book 1, 29:35: get them out
-- Book 1, 29:147: hauling
-- Book 1, 29:149: came without being asked
-- Book 1, 29:187: together there; no words coded
-- Book 1, 29:189: lets them hold on
-- Book 1, 30:17: together there; no words coded
-- Book 1, 30:53: together there; no words coded
-- Book 1, 30:61: heads Bourn off
-- Book 1, 30:63: "Next time, they die."
-- Book 1, 30:189: "I can't lose any of you, too."
-- Book 1, 30:191: together there; no words coded
-- Book 1, 30:285: all talk at once
-- Book 1, 30:285: all talk at once; wants to know how she got up there; wants to know if she has eaten; stands up and has nowhere to go with it
-- Book 1, 30:287: thanks them
-- Book 1, 30:293: "the only family I have"
-- Book 1, 30:305: wait on her
-- Book 1, 30:319: together there; no words coded
-- Book 1, 30:357: "I got your back."
+- Book 1, 13:189: between them, no note | page: “I was trying to understand them,” she protested. “I wanted to help but I didn’t know how—”
+- Book 1, 14b:71: between them, no note | page: By the end of the second day she could hold a freeze for thirty minutes, come and go without leaving a fingerprint of herself anywhere, and dose force from a nudge to a wrecking ball. She carried out ...
+- Book 1, 14b:131: between them, no note | page: “I wanted them to be okay. I wanted them to think they could do this without me.”
+- Book 1, 14b:231: between them, no note | page: There it was. Alone was not a threat you could aim at her; alone was the apartment she had lived in for years. She thought of the alley and the sleeve. She thought of the thirty-four flights she had c...
+- Book 1, 15:9: between them, no note | page: “The Go Squad is the only thing giving them hope,” Ahdia continued. “Real people standing up to corruption. Not some government agency. Not some shadowy organization with acronyms. Just . . . people. ...
+- Book 1, 15:21: "It matters to them. That's enough." | page: “It matters to them. That’s enough.”
+- Book 1, 16:103: spent it on them | page: Ryu’s fingers stopped. He pulled the ledger up beside the biometrics, and for once he didn’t soften it with a reference. “You bought yourself a year in the training room. This week you spent it on the...
+- Book 1, 16:167: easier together than before her | page: On the screens the team was laughing at something Ben had done, loose and in sync, easier together than they had ever been before her. She watched them in night-vision green. The dread kept its seat t...
+- Book 1, 18:89: between them, no note | page: They steadied, and she could actually hear it happen, which mattered more than whatever had been subtracted, because panic killed faster than anything else the night had shown her yet.
+- Book 1, 18:113: between them, no note | page: “Everyone fall back. Get clear. I’ll draw him off.”
+- Book 1, 19:57: between them, no note | page: “Saved you . . . like I saved all of them . . .”
+- Book 1, 19:113: between them, no note | page: She made the drone show her the feeds first. Four green shapes north of the cordon, upright, moving together, away. Victor’s shoulder would want setting. Ben would breathe wrong for a week. All four h...
+- Book 1, 23:121: thinks they're worth dying for | page: “Someone who’s been protecting you since the beginning. Someone who thinks you’re worth dying for. That’s all you need to know.”
+- Book 1, 23:171: wants them brought in | page: Ruth looked back at the ramp, where four wet people sat in the dark. “Bring them to the briefing room,” she said. “They deserve better than sitting in a transport.”
+- Book 1, 23:231: goes with them | page: “I’m going with them.”
+- Book 1, 24:79: "They're going to die." | page: “They’re going to die.”
+- Book 1, 25:77: "even without me" | page: “I started wanting you guys to look all enhanced and amazing because . . . because even without me, you guys are, well . . . super.”
+- Book 1, 25:81: between them, no note | page: Four years of tactics rested on that sentence, and Ruth felt the floor tilt. “You still can—”
+- Book 1, 25:85: between them, no note | page: Nobody was asking Ahdia anything. Ruth had been the voice these people went through doors on, and she felt them stop hearing it that way.
+- Book 1, 25:91: turn to her anyway | page: All four of them turned to Ruth. Nobody offered her anything. They looked at her because she built the plans, because nobody else was standing, and because a liar with a plan beat four honest people w...
+- Book 1, 26:195: between them, no note | page: And it came back off the roofs, the other half of it, screamed down at her from the cornice and the fire escape and the alley and the wreck of the bus, and the Go Squad came down off the buildings, al...
+- Book 1, 27:55: saved all of them | page: Below him, in the middle of her people, the girl swayed. She was drowning in armor built for a bigger body, the sleeves over her knuckles, the collar dark and shining wetly, her bare feet planted apar...
+- Book 1, 28:71: between them, no note | page: Ahdia lay where Ruth had put her and listened to the sentence land on the people it was about. Night Knight had his head down over Victor. Leah had both hands full of his collar and had stopped moving...
+- Book 1, 29:35: get them out | page: “Get them out! All of them!”
+- Book 1, 29:147: hauling | page: All of them hauling. All of them on the wrong side of the pull and refusing to be on any other side of it.
+- Book 1, 29:149: came without being asked | page: They had come for her, all of them, and nobody had asked her first.
+- Book 1, 29:187: between them, no note | page: Ruth had not let go of her arm. She had not let go of it once, and she used it now to drag Ahdia into the middle of the pile, into the elbows and the knees and the shaking, and somebody’s hand closed ...
+- Book 1, 29:189: lets them hold on | page: Ahdia sat in the center of all of them and let them hold on.
+- Book 1, 30:17: between them, no note | page: “How’s the team?”
+- Book 1, 30:53: between them, no note | page: The cold went through her fast and went out again. “I had the Go Squad,” she said.
+- Book 1, 30:61: heads Bourn off | page: She saw where the road went and got out in front of it. “It probably shouldn’t give you ideas,” she said.
+- Book 1, 30:63: "Next time, they die." | page: “It just happened to work out this time. They used timing and positioning. Next time, they die.”
+- Book 1, 30:189: "I can't lose any of you, too." | page: “That’s as much of a price I’m willing to pay to keep doing this. I can’t lose any of you, too.”
+- Book 1, 30:191: between them, no note | page: “You won’t,” Ahdia said.
+- Book 1, 30:285: all talk at once; wants to know how she got up there; wants to know if she has eaten; stands up and has nowhere to go with it | page: The duffel stayed by the door a long while as everyone talked at once. Victor wanted to know how she had got up here, and Tess wanted to know if she had eaten, and Ben stood up and then had nowhere to...
+- Book 1, 30:287: thanks them | page: “Guys,” Ahdia said. The room came off the boil. “I just wanted to say . . . thank you.”
+- Book 1, 30:293: "the only family I have" | page: “Even without me helping you in the background, you guys are real, genuine heroes. You inspired me to get off the couch and do something worth a damn. At first, I thought it was just to prove to Firas...
+- Book 1, 30:305: wait on her | page: Then all four of them turned and looked at the woman with her palms still flat on the table, and Leah dropped her hands.
+- Book 1, 30:319: between them, no note | page: Ruth put her teeth in her lower lip and kept them there, and the room let her have the whole length of it.
+- Book 1, 30:357: "I got your back." | page: “Go get ’em. I got your back.”
 - Book 2, first draft, debate 8: talked about like equipment
 - B-0533 (chosen by Joe in B-0535): The squad credit the unseen help at the climax to Ahdia. It is Prime's. Joe: "Well, that's the thing. They never see her. They just see the work that she does. And Go squad think they know what they're looking at."
 - B-0660: At the truck their powers come back: "Ahdia, it's her, she's back!" They are joyful. Our Ahdia never got up. Joe: "Not simply gone, though, they suddenly have all their powers and they say "Ahdia, it's her, she's back!" and they used their powers in a coordinated way where each of them contributes to stopping the truck just in the ni..."
@@ -178,7 +176,7 @@ On record between the two themselves: 95 from Book 1's pages, 11 from Joe's ruli
 ## Book 2, first draft shots
 
 - Book 2, first draft, debate 6: cares about her
-- Book 2, first draft, move 12 1: together there; no words coded
+- Book 2, first draft, move 12 1: between them, no note
 - Book 2, first draft, move 22 2: she does not knock
 
 ## Scenes they are both in, Book 1

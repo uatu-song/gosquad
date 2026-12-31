@@ -1,15 +1,14 @@
 # Leah Turner and Ben Bukowski
 
-On record between the two themselves: 6 from Book 1's pages, 3 from Joe's rulings, 3 from Book 2's first draft. Scenes together: 46 in Book 1, 17 in Book 2's first draft. Old files: 20.
+On record between the two themselves: 5 lines from Book 1's pages, 3 from Joe's rulings, 3 from Book 2's first draft. Scenes together: 46 in Book 1, 17 in Book 2's first draft. Old files: 20.
 
 ## Between them on Book 1's pages
 
-- Book 1, 22:21: the hand was already open
-- Book 1, 24:165: together there; no words coded
-- Book 1, 25:11: grips his sleeve
-- Book 1, 28:63: tackles him clear; tackles her clear
-- Book 1, 28:63: tackles her clear
-- Book 1, 29:145: together there; no words coded
+- Book 1, 22:21: the hand was already open | page: Battlea took the chair apart and kept two armrests. The second one went back over her shoulder without a glance, into a hand that was already open for it. That was the part Tess would think about afte...
+- Book 1, 24:165: between them, no note | page: Everything else kept moving. The smoke moved, the sirens moved, loose paper moved along the street, and the civilians ran the moment they understood that running worked again, pouring away down the si...
+- Book 1, 25:11: grips his sleeve | page: Leah’s fist tightened in Ben’s sleeve. Ruth read the panic. “What the hell is going on? Are we dead? We’re dead, right?”
+- Book 1, 28:63: tackles him clear; tackles her clear | page: Night Knight came in from the blind side and did not go at Kain. He went at them, full body, both arms, and took all three of them out of the radius in a tangle of limbs and gear while the fingers shu...
+- Book 1, 29:145: between them, no note | page: Ruth had both hands locked on the arm that had come back far enough to hold, her face pulled out of shape with it, screaming something the roar took before it got anywhere. Behind Ruth: Victor with bo...
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
@@ -19,7 +18,7 @@ On record between the two themselves: 6 from Book 1's pages, 3 from Joe's ruling
 
 ## Said of the whole squad, so true of these two only as part of it
 
-- Book 1, 12:91: all knew
+- Book 1, 12:91: all knew | page: “Personal trainer,” the whole room answered at once.
 - B-0302 (changed in part by B-0304): Ben has the most conservative views on the team. Joe: "Ben's stance is about not destroying the neighborhood. "Protesting is okay, it's an American right" that old yarn. Ben's ex-military so he's got the most conservative views on the team."
 - B-0304: He is tired of the squad's days of protest watch. Joe: "That particular protest didn't get a chance to riot--they were kettled in almost immediately. Ben's point isn't about that particular protest. It should just suggest they've been doing this protest watch for days and he'..."
 

@@ -1,11 +1,10 @@
 # Victor Hernandez and Dr. Jericho
 
-On record between the two themselves: 2 from Book 1's pages, 0 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 4 in Book 1, 0 in Book 2's first draft. Old files: 0.
+On record between the two themselves: 1 lines from Book 1's pages, 0 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 4 in Book 1, 0 in Book 2's first draft. Old files: 0.
 
 ## Between them on Book 1's pages
 
-- Book 1, 21:263: "Concerned citizens,"; taking him along
-- Book 1, 21:263: taking him along
+- Book 1, 21:263: "Concerned citizens,"; taking him along | page: “Concerned citizens,” Victor told him, kneeling to run the zip ties. “And we’re taking Jericho and all this research.”
 
 ## Said of the whole squad, so true of these two only as part of it
 

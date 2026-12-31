@@ -1,10 +1,10 @@
 # Dr. Ryu Matsuda and Dr. Jericho
 
-On record between the two themselves: 1 from Book 1's pages, 1 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 1 in Book 2's first draft. Old files: 8.
+On record between the two themselves: 1 lines from Book 1's pages, 1 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 1 in Book 2's first draft. Old files: 8.
 
 ## Between them on Book 1's pages
 
-- Book 1, 15:131: "He's leaps and bounds ahead of us"
+- Book 1, 15:131: "He's leaps and bounds ahead of us" | page: “I don’t know. Maybe? CADENS has been studying Temporalists for decades, and we’re still behind Dr. Raz Jericho, the guy your brother tried rescuing at the warehouse that night. He’s leaps and bounds ...
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 

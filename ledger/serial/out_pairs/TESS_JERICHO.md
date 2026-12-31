@@ -1,6 +1,6 @@
 # Tess Whitford and Dr. Jericho
 
-On record between the two themselves: 0 from Book 1's pages, 2 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 4 in Book 1, 2 in Book 2's first draft. Old files: 1.
+On record between the two themselves: 0 lines from Book 1's pages, 2 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 4 in Book 1, 2 in Book 2's first draft. Old files: 1.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 

@@ -1,10 +1,10 @@
 # Dr. Ryu Matsuda and Director Harriet Bourn
 
-On record between the two themselves: 6 from Book 1's pages, 2 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 6 in Book 1, 3 in Book 2's first draft. Old files: 14.
+On record between the two themselves: 6 lines from Book 1's pages, 2 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 6 in Book 1, 3 in Book 2's first draft. Old files: 14.
 
 ## Between them on Book 1's pages
 
-- Book 1, 15:57: together there; no words coded
+- Book 1, 15:57: between them, no note | page: He looked up, saw Bourn, and rode the chair into a filing cabinet. “Director! I didn’t—sorry, I was just—the readings from the warehouse event were—”
 - Book 1, 30:273: RL-1526, Director Harriet Bourn's side: Bourn's orders to Ryu about Kain. "“We document everything. We build the file. And we wait.”"
 
 ## What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)
@@ -21,7 +21,7 @@ On record between the two themselves: 6 from Book 1's pages, 2 from Joe's ruling
 
 ## Book 2, first draft shots
 
-- Book 2, first draft, convention 5: together there; no words coded
+- Book 2, first draft, convention 5: between them, no note
 
 ## Scenes they are both in, Book 1
 

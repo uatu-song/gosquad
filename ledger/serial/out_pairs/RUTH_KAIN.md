@@ -1,10 +1,10 @@
 # Ruth Carter and Harding Kain
 
-On record between the two themselves: 4 from Book 1's pages, 4 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 10 in Book 1, 3 in Book 2's first draft. Old files: 2.
+On record between the two themselves: 4 lines from Book 1's pages, 4 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 10 in Book 1, 3 in Book 2's first draft. Old files: 2.
 
 ## Between them on Book 1's pages
 
-- Book 1, 12:15: together there; no words coded
+- Book 1, 12:15: between them, no note | page: The anchor handed off to an ad break, and Harding Kain filled the screen in a three-piece suit, heavy rings catching the studio light, promising a city that felt safe again. Ruth crossed the mat and p...
 - Book 1, 17:105: RL-0055, Harding Kain's side: "Mispriced assets offended him on principle." Debt: her research — unpaid. "Mispriced assets offended him on principle."
 
 ## What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)

@@ -1,12 +1,12 @@
 # Tess Whitford and Ben Bukowski
 
-On record between the two themselves: 5 from Book 1's pages, 4 from Joe's rulings, 4 from Book 2's first draft. Scenes together: 43 in Book 1, 20 in Book 2's first draft. Old files: 25.
+On record between the two themselves: 5 lines from Book 1's pages, 4 from Joe's rulings, 4 from Book 2's first draft. Scenes together: 43 in Book 1, 20 in Book 2's first draft. Old files: 25.
 
 ## Between them on Book 1's pages
 
-- Book 1, 22:91: picks Ben over the plinth
-- Book 1, 22:125: credits her
-- Book 1, 29:145: together there; no words coded
+- Book 1, 22:91: picks Ben over the plinth | page: She picked Ben.
+- Book 1, 22:125: credits her | page: “Gloom Girl happened,” Ben said.
+- Book 1, 29:145: between them, no note | page: Ruth had both hands locked on the arm that had come back far enough to hold, her face pulled out of shape with it, screaming something the roar took before it got anywhere. Behind Ruth: Victor with bo...
 
 ## What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)
 
@@ -22,8 +22,8 @@ On record between the two themselves: 5 from Book 1's pages, 4 from Joe's ruling
 
 ## Said of the whole squad, so true of these two only as part of it
 
-- Book 1, 12:49: every eye finds her
-- Book 1, 12:91: all knew
+- Book 1, 12:49: every eye finds her | page: Every eye in the room found Gloom Girl. And settled there.
+- Book 1, 12:91: all knew | page: “Personal trainer,” the whole room answered at once.
 - Book 2, first draft, PROVISIONAL move 11 6: the line does not change shape
 - B-0302 (changed in part by B-0304): Ben has the most conservative views on the team. Joe: "Ben's stance is about not destroying the neighborhood. "Protesting is okay, it's an American right" that old yarn. Ben's ex-military so he's got the most conservative views on the team."
 - B-0304: He is tired of the squad's days of protest watch. Joe: "That particular protest didn't get a chance to riot--they were kettled in almost immediately. Ben's point isn't about that particular protest. It should just suggest they've been doing this protest watch for days and he'..."

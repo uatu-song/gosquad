@@ -1,10 +1,10 @@
 # Chief John Whitford and The Secretary of Defense
 
-On record between the two themselves: 1 from Book 1's pages, 4 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 0 in Book 1, 2 in Book 2's first draft. Old files: 0.
+On record between the two themselves: 1 lines from Book 1's pages, 4 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 0 in Book 1, 2 in Book 2's first draft. Old files: 0.
 
 ## Between them on Book 1's pages
 
-- Book 1, 17:49: golf every third Thursday
+- Book 1, 17:49: golf every third Thursday | page: Whitford shrugged like the answer embarrassed him. “The Secretary of Defense and I golf regularly. Montclair Country Club, every third Thursday when he’s in town.”
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 

@@ -1,6 +1,6 @@
 # Ben Bukowski and Harding Kain
 
-On record between the two themselves: 2 from Book 1's pages, 3 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 14 in Book 1, 3 in Book 2's first draft. Old files: 2.
+On record between the two themselves: 2 lines from Book 1's pages, 3 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 14 in Book 1, 3 in Book 2's first draft. Old files: 2.
 
 ## Between them on Book 1's pages
 

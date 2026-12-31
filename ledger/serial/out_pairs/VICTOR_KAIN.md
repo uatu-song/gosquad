@@ -1,14 +1,13 @@
 # Victor Hernandez and Harding Kain
 
-On record between the two themselves: 5 from Book 1's pages, 0 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 14 in Book 1, 2 in Book 2's first draft. Old files: 0.
+On record between the two themselves: 4 lines from Book 1's pages, 0 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 14 in Book 1, 2 in Book 2's first draft. Old files: 0.
 
 ## Between them on Book 1's pages
 
-- Book 1, 21:263: "Concerned citizens,"; taking him along
-- Book 1, 21:263: "Concerned citizens,"
-- Book 1, 21:269: pulls the last tie tight
-- Book 1, 28:41: swings the rebar at him
-- Book 1, 28:49: swats him aside without looking down
+- Book 1, 21:263: "Concerned citizens,"; taking him along | page: “Concerned citizens,” Victor told him, kneeling to run the zip ties. “And we’re taking Jericho and all this research.”
+- Book 1, 21:269: pulls the last tie tight | page: Victor pulled the last tie tight. “Yeah, we know.”
+- Book 1, 28:41: swings the rebar at him | page: Crimson Sable came in under the ankle with the rebar two-handed, a swing that should have taken bone out of a man. It bounced. The shock came back up the bar into his shoulders, and Ahdia watched his ...
+- Book 1, 28:49: swats him aside without looking down | page: The backhand was almost courteous: Kain did not look down and did not wind up. The arm came across and Crimson Sable left the street in a flat low arc, went into the second floor of the pharmacy thirt...
 
 ## Said of the whole squad, so true of these two only as part of it
 

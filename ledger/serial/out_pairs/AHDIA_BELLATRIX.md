@@ -1,11 +1,11 @@
 # Ahdia Bacchus and Bellatrix
 
-On record between the two themselves: 3 from Book 1's pages, 7 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 1 in Book 1, 0 in Book 2's first draft. Old files: 8.
+On record between the two themselves: 3 lines from Book 1's pages, 7 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 1 in Book 1, 0 in Book 2's first draft. Old files: 8.
 
 ## Between them on Book 1's pages
 
-- Book 1, 29:125: recognition both ways
-- Book 1, 30:435: acknowledged her
+- Book 1, 29:125: recognition both ways | page: It looked at her, and she looked back, and there was recognition in it going both directions, arriving with no words attached to it.
+- Book 1, 30:435: acknowledged her | page: “Bellatrix doesn’t act. She arranges. But she acknowledged Auerbach. That means something.”
 - Book 1, 13:25: RL-0002, Bellatrix's side: her questions "since the warehouse" unasked. "since the warehouse"
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)

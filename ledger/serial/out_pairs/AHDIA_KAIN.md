@@ -1,10 +1,10 @@
 # Ahdia Bacchus and Harding Kain
 
-On record between the two themselves: 6 from Book 1's pages, 4 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 10 in Book 1, 0 in Book 2's first draft. Old files: 15.
+On record between the two themselves: 6 lines from Book 1's pages, 4 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 10 in Book 1, 0 in Book 2's first draft. Old files: 15.
 
 ## Between them on Book 1's pages
 
-- Book 1, 5:30: contempt
+- Book 1, 5:30: contempt | page: Ahdia almost laughed at the absurdity. She had seen countless Harding Kain ad spots on all the channels she surfed to pass the days while sipping Big Gulps. The guy was as polished as a turd could shi...
 - Book 1, 26:49: RL-0057, Harding Kain's side: "What are you?" (ch26–27). "What are you?"
 
 ## What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)

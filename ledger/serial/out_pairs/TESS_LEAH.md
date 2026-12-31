@@ -1,20 +1,19 @@
 # Tess Whitford and Leah Turner
 
-On record between the two themselves: 15 from Book 1's pages, 6 from Joe's rulings, 4 from Book 2's first draft. Scenes together: 45 in Book 1, 21 in Book 2's first draft. Old files: 15.
+On record between the two themselves: 12 lines from Book 1's pages, 6 from Joe's rulings, 4 from Book 2's first draft. Scenes together: 45 in Book 1, 21 in Book 2's first draft. Old files: 15.
 
 ## Between them on Book 1's pages
 
-- Book 1, 9:45: comforts her
-- Book 1, 9:49: protective; scolds her
-- Book 1, 9:49: protective
-- Book 1, 12:67: no judgment
-- Book 1, 12:107: backs her
-- Book 1, 21:61: together there; no words coded
-- Book 1, 21:65: jokes
-- Book 1, 21:73: "That's not nothing."
-- Book 1, 21:135: saves it for her
-- Book 1, 21:141: together there; no words coded
-- Book 1, 22:19: owes her
+- Book 1, 9:45: comforts her | page: Battlea put her hand on Gloom Girl’s shoulder. “Yeah, kid. We’re here for you. We’re all messed up about it.”
+- Book 1, 9:49: protective; scolds her | page: “Gloomy . . .” Battlea called fruitlessly as Gloom Girl hopped over the roof edge onto the fire escape below and out of sight. “Great,” Battlea uttered, turning to face Ruth as she gathered her mask o...
+- Book 1, 12:67: no judgment | page: “Nobody here judges you, Glooms,” Battlea said.
+- Book 1, 12:107: backs her | page: Battlea reached over and squeezed her shoulder. “People did need to see. You weren’t wrong about that.”
+- Book 1, 21:61: between them, no note | page: “You look hot,” Tess said.
+- Book 1, 21:65: jokes | page: “You look like hot bait.”
+- Book 1, 21:73: "That's not nothing." | page: “Hey.” Tess lowered the phone, which she hardly ever did. “You’re not just bait. You’re getting us in. You’re the reason we have access. That’s not nothing.”
+- Book 1, 21:135: saves it for her | page: The reply count under it read 47 and climbed like a fare meter. She screenshotted it to show Leah after, because Leah would need it after. On the clutch feed the hired car swung through the gates and ...
+- Book 1, 21:141: between them, no note | page: “Hot bait.”
+- Book 1, 22:19: owes her | page: Leah’s heels came off first, and they came off as ordnance. She got a hand down and took one by the strap on the way, put it through the eyebrow of the man nearest the door, and sent the second after ...
 - Book 1, 09:45: RL-0132, Tess Whitford's side: "Yeah, kid. We're here for you." (ch09); "Yeah, kid. We're here for you."
 - Book 1, 22:19: RL-0134, Tess Whitford's side: the whip she "was going to owe her about… for a long time" (ch22). "was going to owe her about"
 
@@ -34,7 +33,7 @@ On record between the two themselves: 15 from Book 1's pages, 6 from Joe's rulin
 
 ## Said of the whole squad, so true of these two only as part of it
 
-- Book 1, 12:49: every eye finds her
+- Book 1, 12:49: every eye finds her | page: Every eye in the room found Gloom Girl. And settled there.
 - Book 2, first draft, PROVISIONAL move 11 6: the line does not change shape
 - B-0114: Suspicion for the shooting is drawn to Tess (red herring); no one on the squad believes it (B-0380). Joe: "The squad member most likely to be considered a suspect is Tess because of her usage of the drones for teleportation. So if we can manage to initially draw some suspicion to her, that would be just fun to do. Also useful..."
 - B-0488 (changed in part by B-0489): Her final act is bringing the squad back together. Joe: "Tess' final act before the end is coalescing the squad back together."

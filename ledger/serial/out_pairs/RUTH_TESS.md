@@ -1,19 +1,19 @@
 # Ruth Carter and Tess Whitford
 
-On record between the two themselves: 14 from Book 1's pages, 14 from Joe's rulings, 13 from Book 2's first draft. Scenes together: 33 in Book 1, 25 in Book 2's first draft. Old files: 15.
+On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe's rulings, 13 from Book 2's first draft. Scenes together: 33 in Book 1, 25 in Book 2's first draft. Old files: 15.
 
 ## Between them on Book 1's pages
 
-- Book 1, 8:34: together there; no words coded
-- Book 1, 9:24: asks her view
-- Book 1, 9:34: worried for her
-- Book 1, 9:44: together there; no words coded
-- Book 1, 10:61: together there; no words coded
-- Book 1, 12:95: "We trust you, Tess."
-- Book 1, 18:115: "Ruth, no"
-- Book 1, 21:13: afraid for her
-- Book 1, 25:41: together there; no words coded
-- Book 1, 25:47: "You've been lying."
+- Book 1, 8:34: between them, no note | page: “Nightingale . . .” Gloom Girl whispered.
+- Book 1, 9:24: asks her view | page: “Gloomy?” Ruth called. Gloom Girl lowered her binocs and turned to Ruth. “What do you think? Should we make the trip and displace out of here?”
+- Book 1, 9:34: worried for her | page: “We know you’re worried about Firas,” Gloom Girl said.
+- Book 1, 9:44: between them, no note | page: A pang of sadness over that admission struck Ruth. “I’m sorry, Gloomy.”
+- Book 1, 10:61: between them, no note | page: “No!” she screamed when she saw Gloom Girl jump.
+- Book 1, 12:95: "We trust you, Tess." | page: “I’m Ruth Carter. I’m a doctor,” Ruth said, crossing to the crash mat and crouching to Gloom Girl’s level. “We trust you, Tess. That’s not what Night Knight . . . Ben was saying.”
+- Book 1, 18:115: "Ruth, no" | page: “Ruth, no—” Tess again.
+- Book 1, 21:13: afraid for her | page: Then the one she had been circling. “And Gale . . . nothing since the docks. She won’t answer and we don’t know if she’s hurt or hiding or—” Her thumb found the stop button and did not press it. “Can’...
+- Book 1, 25:41: between them, no note | page: “You knew about her?”
+- Book 1, 25:47: "You've been lying." | page: “You knew. You’ve been lying.”
 - Book 1, 25:47: RL-0130, Tess Whitford's side: "You knew. You've been lying." (ch25); "You knew. You've been lying."
 
 ## What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)
@@ -41,18 +41,18 @@ On record between the two themselves: 14 from Book 1's pages, 14 from Joe's ruli
 
 ## Said of the whole squad, so true of these two only as part of it
 
-- Book 1, 12:49: every eye finds her
-- Book 1, 18:89: together there; no words coded
-- Book 1, 18:113: together there; no words coded
-- Book 1, 19:113: together there; no words coded
-- Book 1, 23:171: wants them brought in
-- Book 1, 23:231: goes with them
-- Book 1, 25:81: together there; no words coded
-- Book 1, 25:85: together there; no words coded
-- Book 1, 25:91: turn to her anyway
-- Book 1, 30:189: "I can't lose any of you, too."
-- Book 1, 30:305: wait on her
-- Book 1, 30:319: together there; no words coded
+- Book 1, 12:49: every eye finds her | page: Every eye in the room found Gloom Girl. And settled there.
+- Book 1, 18:89: between them, no note | page: They steadied, and she could actually hear it happen, which mattered more than whatever had been subtracted, because panic killed faster than anything else the night had shown her yet.
+- Book 1, 18:113: between them, no note | page: “Everyone fall back. Get clear. I’ll draw him off.”
+- Book 1, 19:113: between them, no note | page: She made the drone show her the feeds first. Four green shapes north of the cordon, upright, moving together, away. Victor’s shoulder would want setting. Ben would breathe wrong for a week. All four h...
+- Book 1, 23:171: wants them brought in | page: Ruth looked back at the ramp, where four wet people sat in the dark. “Bring them to the briefing room,” she said. “They deserve better than sitting in a transport.”
+- Book 1, 23:231: goes with them | page: “I’m going with them.”
+- Book 1, 25:81: between them, no note | page: Four years of tactics rested on that sentence, and Ruth felt the floor tilt. “You still can—”
+- Book 1, 25:85: between them, no note | page: Nobody was asking Ahdia anything. Ruth had been the voice these people went through doors on, and she felt them stop hearing it that way.
+- Book 1, 25:91: turn to her anyway | page: All four of them turned to Ruth. Nobody offered her anything. They looked at her because she built the plans, because nobody else was standing, and because a liar with a plan beat four honest people w...
+- Book 1, 30:189: "I can't lose any of you, too." | page: “That’s as much of a price I’m willing to pay to keep doing this. I can’t lose any of you, too.”
+- Book 1, 30:305: wait on her | page: Then all four of them turned and looked at the woman with her palms still flat on the table, and Leah dropped her hands.
+- Book 1, 30:319: between them, no note | page: Ruth put her teeth in her lower lip and kept them there, and the room let her have the whole length of it.
 - Book 2, first draft, PROVISIONAL move 11 6: the line does not change shape
 - B-0118: The team credits Ruth for their success; she doubts her leadership. Joe: "So she steps up as a leader, but eventually, though, ultimately fails. And the only thing that bails her out is the enemy made a mistake. She feels doubt about her leadership, even though everybody still gives her credit..."
 - B-0205: Ruth is forced to try to disband them for their safety. Joe answered "nice. Next?" to wording put to him.
@@ -72,8 +72,8 @@ On record between the two themselves: 14 from Book 1's pages, 14 from Joe's ruli
 - Book 2, first draft, move 13 5a: Ruth catches it
 - Book 2, first draft, move 14 5a: Ruth says nothing yet
 - Book 2, first draft, Ruth and Tess confrontation 1: the confrontation
-- Book 2, first draft, Ruth and Tess confrontation 2: together there; no words coded
-- Book 2, first draft, Ruth and Tess confrontation 4: together there; no words coded
+- Book 2, first draft, Ruth and Tess confrontation 2: between them, no note
+- Book 2, first draft, Ruth and Tess confrontation 4: between them, no note
 - Book 2, first draft, move 19 10: the way she has for weeks
 - Book 2, first draft, move 20 5: she calls for her and gets nothing
 - Book 2, first draft, move 22 6: she calls and gets nothing

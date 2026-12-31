@@ -1,15 +1,14 @@
 # Tess Whitford and Victor Hernandez
 
-On record between the two themselves: 7 from Book 1's pages, 3 from Joe's rulings, 3 from Book 2's first draft. Scenes together: 43 in Book 1, 21 in Book 2's first draft. Old files: 12.
+On record between the two themselves: 6 lines from Book 1's pages, 3 from Joe's rulings, 3 from Book 2's first draft. Scenes together: 43 in Book 1, 21 in Book 2's first draft. Old files: 12.
 
 ## Between them on Book 1's pages
 
-- Book 1, 12:61: a joke; elbows him
-- Book 1, 12:61: a joke
-- Book 1, 18:25: accuses her
-- Book 1, 18:101: screams for him
-- Book 1, 22:113: "Trust me"
-- Book 1, 22:117: gets her out
+- Book 1, 12:61: a joke; elbows him | page: “And the nice bod—” Sable got that far before Battlea’s elbow found his ribs. “Eye shadow,” he said. “The nice eye shadow.”
+- Book 1, 18:25: accuses her | page: “Did you—” Victor let the accusation finish itself.
+- Book 1, 18:101: screams for him | page: “Victor!” Tess screamed it from the roofline.
+- Book 1, 22:113: "Trust me" | page: “Trust me,” she said, and took his sleeve, and jumped them both off the sill.
+- Book 1, 22:117: gets her out | page: She surfaced last, ears ringing, mouth full of pennies, hands not willing. Victor got her over the rim.
 
 ## What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)
 
@@ -23,7 +22,7 @@ On record between the two themselves: 7 from Book 1's pages, 3 from Joe's ruling
 
 ## Said of the whole squad, so true of these two only as part of it
 
-- Book 1, 12:49: every eye finds her
+- Book 1, 12:49: every eye finds her | page: Every eye in the room found Gloom Girl. And settled there.
 - Book 2, first draft, PROVISIONAL move 11 6: the line does not change shape
 - B-0114: Suspicion for the shooting is drawn to Tess (red herring); no one on the squad believes it (B-0380). Joe: "The squad member most likely to be considered a suspect is Tess because of her usage of the drones for teleportation. So if we can manage to initially draw some suspicion to her, that would be just fun to do. Also useful..."
 - B-0488 (changed in part by B-0489): Her final act is bringing the squad back together. Joe: "Tess' final act before the end is coalescing the squad back together."

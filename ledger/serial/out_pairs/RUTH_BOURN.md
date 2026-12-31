@@ -1,10 +1,10 @@
 # Ruth Carter and Director Harriet Bourn
 
-On record between the two themselves: 13 from Book 1's pages, 9 from Joe's rulings, 6 from Book 2's first draft. Scenes together: 4 in Book 1, 2 in Book 2's first draft. Old files: 5.
+On record between the two themselves: 9 lines from Book 1's pages, 9 from Joe's rulings, 6 from Book 2's first draft. Scenes together: 4 in Book 1, 2 in Book 2's first draft. Old files: 5.
 
 ## Between them on Book 1's pages
 
-- Book 1, 19:185: calls her brilliant
+- Book 1, 19:185: calls her brilliant | page: “We knew you were brilliant. And that brilliance would be needed.”
 - Book 1, 19:197: RL-0076, Director Harriet Bourn's side: "Manage the transition"; "Manage the transition"
 - Book 1, 19:195: RL-1524, Ruth Carter's side: Ruth's terms with Bourn begin with a refusal to call it anything else. "“You want me to manage the lie.”"
 
@@ -35,7 +35,7 @@ On record between the two themselves: 13 from Book 1's pages, 9 from Joe's rulin
 
 ## Said of the whole squad, so true of these two only as part of it
 
-- Book 1, 14b:111: had eyes on all three ambush sites
+- Book 1, 14b:111: had eyes on all three ambush sites | page: “We had eyes on all three ambush sites,” Bourn said. She nodded at the feeds in turn. “Ruth on the Frederick Douglass Bridge. Battlea and Sable at the construction site in Little Poland. Gloom Girl an...
 
 ## Book 2, first draft shots
 

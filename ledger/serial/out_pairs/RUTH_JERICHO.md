@@ -1,6 +1,6 @@
 # Ruth Carter and Dr. Jericho
 
-On record between the two themselves: 1 from Book 1's pages, 6 from Joe's rulings, 3 from Book 2's first draft. Scenes together: 2 in Book 1, 2 in Book 2's first draft. Old files: 7.
+On record between the two themselves: 1 lines from Book 1's pages, 6 from Joe's rulings, 3 from Book 2's first draft. Scenes together: 2 in Book 1, 2 in Book 2's first draft. Old files: 7.
 
 ## What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)
 
@@ -21,7 +21,7 @@ On record between the two themselves: 1 from Book 1's pages, 6 from Joe's ruling
 
 ## Book 2, first draft shots
 
-- Book 2, first draft, PROVISIONAL move 11 1: together there; no words coded
+- Book 2, first draft, PROVISIONAL move 11 1: between them, no note
 - Book 2, first draft, move 19 6: she puts it as a doctor
 - Book 2, first draft, move 19 11: he sees her out
 

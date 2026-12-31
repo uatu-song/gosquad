@@ -1,14 +1,13 @@
 # Victor Hernandez and Ben Bukowski
 
-On record between the two themselves: 5 from Book 1's pages, 5 from Joe's rulings, 5 from Book 2's first draft. Scenes together: 47 in Book 1, 19 in Book 2's first draft. Old files: 19.
+On record between the two themselves: 4 lines from Book 1's pages, 5 from Joe's rulings, 5 from Book 2's first draft. Scenes together: 47 in Book 1, 19 in Book 2's first draft. Old files: 19.
 
 ## Between them on Book 1's pages
 
-- Book 1, 21:147: going in together as catering staff
-- Book 1, 21:259: "Don't touch it,"
-- Book 1, 28:63: tackles him clear; tackles her clear
-- Book 1, 28:63: tackles him clear
-- Book 1, 28:71: head down over him
+- Book 1, 21:147: going in together as catering staff | page: That morning Ben had laid it out on a table with a marker. “Battlea enters through the front as Sophie Clement, wealthy French donor. Sable and I go in through the service entrance as catering staff. ...
+- Book 1, 21:259: "Don't touch it," | page: “Don’t touch it,” Ben said, without turning around.
+- Book 1, 28:63: tackles him clear; tackles her clear | page: Night Knight came in from the blind side and did not go at Kain. He went at them, full body, both arms, and took all three of them out of the radius in a tangle of limbs and gear while the fingers shu...
+- Book 1, 28:71: head down over him | page: Ahdia lay where Ruth had put her and listened to the sentence land on the people it was about. Night Knight had his head down over Victor. Leah had both hands full of his collar and had stopped moving...
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
@@ -20,7 +19,7 @@ On record between the two themselves: 5 from Book 1's pages, 5 from Joe's ruling
 
 ## Said of the whole squad, so true of these two only as part of it
 
-- Book 1, 12:91: all knew
+- Book 1, 12:91: all knew | page: “Personal trainer,” the whole room answered at once.
 - B-0302 (changed in part by B-0304): Ben has the most conservative views on the team. Joe: "Ben's stance is about not destroying the neighborhood. "Protesting is okay, it's an American right" that old yarn. Ben's ex-military so he's got the most conservative views on the team."
 - B-0304: He is tired of the squad's days of protest watch. Joe: "That particular protest didn't get a chance to riot--they were kettled in almost immediately. Ben's point isn't about that particular protest. It should just suggest they've been doing this protest watch for days and he'..."
 

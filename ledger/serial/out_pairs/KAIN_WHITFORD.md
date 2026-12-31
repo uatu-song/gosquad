@@ -1,13 +1,13 @@
 # Harding Kain and Chief John Whitford
 
-On record between the two themselves: 11 from Book 1's pages, 5 from Joe's rulings, 10 from Book 2's first draft. Scenes together: 3 in Book 1, 6 in Book 2's first draft. Old files: 15.
+On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's rulings, 10 from Book 2's first draft. Scenes together: 3 in Book 1, 6 in Book 2's first draft. Old files: 15.
 
 ## Between them on Book 1's pages
 
-- Book 1, 15:5: in it together
-- Book 1, 17:13: appraises him like an asset
-- Book 1, 17:69: "Your ego is showing"
-- Book 1, 17:73: together there; no words coded
+- Book 1, 15:5: in it together | page: “You’ve been watching Caledonia. You know what it’s like down there. Police state. Whitford’s thugs beating people for existing while Black. Kain in bed with all of it. People are terrified.”
+- Book 1, 17:13: appraises him like an asset | page: The intercom announced Chief Whitford at half past eight, and Reed let himself out before being asked. Whitford came in with a folder held against his thigh. Kain appraised him across the desk: still ...
+- Book 1, 17:69: "Your ego is showing" | page: Kain watched the chief’s reflection in the dark glass and let him finish. “Your ego is showing, John.”
+- Book 1, 17:73: between them, no note | page: There it was, under the budget language. Obsolescence, not ego. A man afraid the market had found a way to route around him—and Kain recognized that fear from the inside and priced the recognition for...
 - Book 1, 17:13: RL-0063, Harding Kain's side: "a serviceable asset, but depreciating" (ch17); "a serviceable asset, but depreciating"
 - Book 1, 17:13: RL-0089, Chief John Whitford's side: appraises him "a serviceable asset, but depreciating"; "a serviceable asset, but depreciating"
 - Book 1, 17:69: RL-1517, Harding Kain's side: Kain handles the chief like staff. "“Your ego is showing, John.”"
@@ -34,7 +34,7 @@ On record between the two themselves: 11 from Book 1's pages, 5 from Joe's rulin
 - Book 2, first draft, move 12 3: first name
 - Book 2, first draft, move 13 4: first names
 - Book 2, first draft, move 15 4: beside him
-- Book 2, first draft, move 15 6: together there; no words coded
+- Book 2, first draft, move 15 6: between them, no note
 - Book 2, first draft, move 18 8: the chief stands next to him
 - Book 2, first draft, move 19 5: half a step behind, with his coat
 - Book 2, first draft, move 19 7: he says yes anyway

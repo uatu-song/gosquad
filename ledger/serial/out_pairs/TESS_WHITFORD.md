@@ -1,14 +1,14 @@
 # Tess Whitford and Chief John Whitford
 
-On record between the two themselves: 7 from Book 1's pages, 9 from Joe's rulings, 11 from Book 2's first draft. Scenes together: 0 in Book 1, 6 in Book 2's first draft. Old files: 24.
+On record between the two themselves: 5 lines from Book 1's pages, 9 from Joe's rulings, 11 from Book 2's first draft. Scenes together: 0 in Book 1, 6 in Book 2's first draft. Old files: 24.
 
 ## Between them on Book 1's pages
 
-- Book 1, 12:69: together there; no words coded
-- Book 1, 12:75: doesn't speak to her father
-- Book 1, 21:17: "tell my dad I tried"
-- Book 1, 21:19: never says his name
-- Book 1, 22:35: compares him to her father
+- Book 1, 12:69: between them, no note | page: “I just did it long enough to make the news,” Gloom Girl said. “Small price to pay for people to think that was the actual way I was getting back at Dad for everything he’s done. Once it stopped trend...
+- Book 1, 12:75: doesn't speak to her father | page: “I don’t even talk to my dad anymore. Do you guys know that?” She looked from face to face, demanding a flicker of surprise, and got none.
+- Book 1, 21:17: "tell my dad I tried" | page: “Great plan, right? Super tactical. I’m sure nothing will go wrong.” The laugh she hung on the end of it did not survive the trip out. “If I don’t make it back . . . tell my dad I tried. Tell him I wa...
+- Book 1, 21:19: never says his name | page: She stopped. She wiped her face with the heel of her hand, once, hard. She did not say his name. She never did. Folded behind her school photo in that frame was another one, both her parents in it and...
+- Book 1, 22:35: compares him to her father | page: She kept the center camera up the whole time, because he was the center of it. He was not frightened. He sat in his chair inside his own smoke with his chin up, following the noise around the room, an...
 - Book 1, 12:75: RL-1515, Tess Whitford's side: Estranged from her father, the police chief. "“I don’t even talk to my dad anymore."
 - Book 1, 21:17: RL-1516, Tess Whitford's side: Her message for him if she does not come back. "tell my dad I tried"
 

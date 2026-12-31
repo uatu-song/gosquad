@@ -1,6 +1,6 @@
 # Ben Bukowski and Director Harriet Bourn
 
-On record between the two themselves: 0 from Book 1's pages, 1 from Joe's rulings, 4 from Book 2's first draft. Scenes together: 1 in Book 1, 4 in Book 2's first draft. Old files: 0.
+On record between the two themselves: 0 lines from Book 1's pages, 1 from Joe's rulings, 4 from Book 2's first draft. Scenes together: 1 in Book 1, 4 in Book 2's first draft. Old files: 0.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
@@ -8,12 +8,12 @@ On record between the two themselves: 0 from Book 1's pages, 1 from Joe's ruling
 
 ## Said of the whole squad, so true of these two only as part of it
 
-- Book 1, 14b:111: had eyes on all three ambush sites
+- Book 1, 14b:111: had eyes on all three ambush sites | page: “We had eyes on all three ambush sites,” Bourn said. She nodded at the feeds in turn. “Ruth on the Frederick Douglass Bridge. Battlea and Sable at the construction site in Little Poland. Gloom Girl an...
 
 ## Book 2, first draft shots
 
-- Book 2, first draft, convention 3: together there; no words coded
-- Book 2, first draft, convention 4: together there; no words coded
+- Book 2, first draft, convention 3: between them, no note
+- Book 2, first draft, convention 4: between them, no note
 - Book 2, first draft, backstage scene 4: she trusts him
 - Book 2, first draft, hall afterward 7: she trusts him
 

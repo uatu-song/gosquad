@@ -1,15 +1,15 @@
 # Ruth Carter and Ben Bukowski
 
-On record between the two themselves: 11 from Book 1's pages, 3 from Joe's rulings, 2 from Book 2's first draft. Scenes together: 32 in Book 1, 17 in Book 2's first draft. Old files: 22.
+On record between the two themselves: 7 lines from Book 1's pages, 3 from Joe's rulings, 2 from Book 2's first draft. Scenes together: 32 in Book 1, 17 in Book 2's first draft. Old files: 22.
 
 ## Between them on Book 1's pages
 
-- Book 1, 7:58: holds her by the shoulders
-- Book 1, 7:59: together there; no words coded
-- Book 1, 8:31: holds her back
-- Book 1, 10:43: asks if he's okay
-- Book 1, 18:107: together there; no words coded
-- Book 1, 25:79: "We trusted you."
+- Book 1, 7:58: holds her by the shoulders | page: “Nightingale!” the wall greeted, holding her by both shoulders.
+- Book 1, 7:59: between them, no note | page: “Night Knight!” Ruth realized, nearly crying in relief. “Thank God you all made it in time. I was about to get brained!”
+- Book 1, 8:31: holds her back | page: Night Knight grabbed her arm. “Gale, no one could have survived that blast if they were still inside—”
+- Book 1, 10:43: asks if he's okay | page: “Are you okay?”
+- Book 1, 18:107: between them, no note | page: “Put him down!” Ruth shouted, and she was off her perch and dropping through the fire escape before the sentence ended.
+- Book 1, 25:79: "We trusted you." | page: “We trusted you.” Ben said it.
 - Book 1, 25:79: RL-0015, Ben Bukowski's side: "We trusted you" tilts the floor under her (ch25); "We trusted you"
 - Book 1, 25:79: RL-1522, Ben Bukowski's side: The team's trust in Ruth breaks over the secret. "“We trusted you.”"
 
@@ -27,18 +27,18 @@ On record between the two themselves: 11 from Book 1's pages, 3 from Joe's rulin
 
 ## Said of the whole squad, so true of these two only as part of it
 
-- Book 1, 12:91: all knew
-- Book 1, 18:89: together there; no words coded
-- Book 1, 18:113: together there; no words coded
-- Book 1, 19:113: together there; no words coded
-- Book 1, 23:171: wants them brought in
-- Book 1, 23:231: goes with them
-- Book 1, 25:81: together there; no words coded
-- Book 1, 25:85: together there; no words coded
-- Book 1, 25:91: turn to her anyway
-- Book 1, 30:189: "I can't lose any of you, too."
-- Book 1, 30:305: wait on her
-- Book 1, 30:319: together there; no words coded
+- Book 1, 12:91: all knew | page: “Personal trainer,” the whole room answered at once.
+- Book 1, 18:89: between them, no note | page: They steadied, and she could actually hear it happen, which mattered more than whatever had been subtracted, because panic killed faster than anything else the night had shown her yet.
+- Book 1, 18:113: between them, no note | page: “Everyone fall back. Get clear. I’ll draw him off.”
+- Book 1, 19:113: between them, no note | page: She made the drone show her the feeds first. Four green shapes north of the cordon, upright, moving together, away. Victor’s shoulder would want setting. Ben would breathe wrong for a week. All four h...
+- Book 1, 23:171: wants them brought in | page: Ruth looked back at the ramp, where four wet people sat in the dark. “Bring them to the briefing room,” she said. “They deserve better than sitting in a transport.”
+- Book 1, 23:231: goes with them | page: “I’m going with them.”
+- Book 1, 25:81: between them, no note | page: Four years of tactics rested on that sentence, and Ruth felt the floor tilt. “You still can—”
+- Book 1, 25:85: between them, no note | page: Nobody was asking Ahdia anything. Ruth had been the voice these people went through doors on, and she felt them stop hearing it that way.
+- Book 1, 25:91: turn to her anyway | page: All four of them turned to Ruth. Nobody offered her anything. They looked at her because she built the plans, because nobody else was standing, and because a liar with a plan beat four honest people w...
+- Book 1, 30:189: "I can't lose any of you, too." | page: “That’s as much of a price I’m willing to pay to keep doing this. I can’t lose any of you, too.”
+- Book 1, 30:305: wait on her | page: Then all four of them turned and looked at the woman with her palms still flat on the table, and Leah dropped her hands.
+- Book 1, 30:319: between them, no note | page: Ruth put her teeth in her lower lip and kept them there, and the room let her have the whole length of it.
 - B-0118: The team credits Ruth for their success; she doubts her leadership. Joe: "So she steps up as a leader, but eventually, though, ultimately fails. And the only thing that bails her out is the enemy made a mistake. She feels doubt about her leadership, even though everybody still gives her credit..."
 - B-0205: Ruth is forced to try to disband them for their safety. Joe answered "nice. Next?" to wording put to him.
 - B-0556: Disbanding them is the very last thing she says before they go out to face danger. Joe: "She can't disband the squad and then continue brainstorming at the academy. She has to disband as the very last thing she says to the squad before they head to face danger. And what is it that they're even doing? Overwat..."

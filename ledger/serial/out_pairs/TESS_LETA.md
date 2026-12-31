@@ -1,6 +1,6 @@
 # Tess Whitford and Leta Owolowo
 
-On record between the two themselves: 0 from Book 1's pages, 10 from Joe's rulings, 7 from Book 2's first draft. Scenes together: 0 in Book 1, 6 in Book 2's first draft. Old files: 7.
+On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's rulings, 7 from Book 2's first draft. Scenes together: 0 in Book 1, 6 in Book 2's first draft. Old files: 7.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
@@ -24,7 +24,7 @@ On record between the two themselves: 0 from Book 1's pages, 10 from Joe's rulin
 - Book 2, first draft, dinner at Tess's 2: intimate
 - Book 2, first draft, dinner at Tess's 3: she tells her
 - Book 2, first draft, dinner at Tess's 5: a couple
-- Book 2, first draft, dinner at Tess's 6: together there; no words coded
+- Book 2, first draft, dinner at Tess's 6: between them, no note
 - Book 2, first draft, move 19 13: what passes is Joe's to give
 - Book 2, first draft, move 21 1: hey hon, with none of the night told
 - Book 2, first draft, move 21 8: cannot reach her

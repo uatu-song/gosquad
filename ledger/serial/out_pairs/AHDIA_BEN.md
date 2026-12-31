@@ -1,10 +1,10 @@
 # Ahdia Bacchus and Ben Bukowski
 
-On record between the two themselves: 4 from Book 1's pages, 0 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 19 in Book 1, 5 in Book 2's first draft. Old files: 14.
+On record between the two themselves: 3 lines from Book 1's pages, 0 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 19 in Book 1, 5 in Book 2's first draft. Old files: 14.
 
 ## Between them on Book 1's pages
 
-- Book 1, 30:285: stands up and has nowhere to go with it
+- Book 1, 30:285: stands up and has nowhere to go with it | page: The duffel stayed by the door a long while as everyone talked at once. Victor wanted to know how she had got up here, and Tess wanted to know if she had eaten, and Ben stood up and then had nowhere to...
 - Book 1, 25:79: RL-0033, Ben Bukowski's side: "We trusted you." Tackles her clear (ch28); "We trusted you."
 - Book 1, 30:285: RL-0035, Ben Bukowski's side: Ch30: stands up "and then had nowhere to go with it." "and then had nowhere to go with it."
 
@@ -14,38 +14,36 @@ On record between the two themselves: 4 from Book 1's pages, 0 from Joe's ruling
 
 ## Said of the whole squad, so true of these two only as part of it
 
-- Book 1, 12:91: all knew
-- Book 1, 13:189: together there; no words coded
-- Book 1, 14b:71: together there; no words coded
-- Book 1, 14b:131: together there; no words coded
-- Book 1, 14b:231: together there; no words coded
-- Book 1, 15:9: together there; no words coded
-- Book 1, 15:21: "It matters to them. That's enough."
-- Book 1, 16:103: spent it on them
-- Book 1, 16:167: easier together than before her
-- Book 1, 19:57: together there; no words coded
-- Book 1, 23:121: thinks they're worth dying for
-- Book 1, 24:79: "They're going to die."
-- Book 1, 25:77: "even without me"
-- Book 1, 26:195: together there; no words coded
-- Book 1, 27:55: saved all of them
-- Book 1, 28:71: together there; no words coded
-- Book 1, 29:35: get them out
-- Book 1, 29:147: hauling
-- Book 1, 29:149: came without being asked
-- Book 1, 29:187: never let go
-- Book 1, 29:187: together there; no words coded
-- Book 1, 29:189: lets them hold on
-- Book 1, 30:17: together there; no words coded
-- Book 1, 30:53: together there; no words coded
-- Book 1, 30:61: heads Bourn off
-- Book 1, 30:63: "Next time, they die."
-- Book 1, 30:191: together there; no words coded
-- Book 1, 30:285: all talk at once
-- Book 1, 30:285: all talk at once; wants to know how she got up there; wants to know if she has eaten; stands up and has nowhere to go with it
-- Book 1, 30:287: thanks them
-- Book 1, 30:293: "the only family I have"
-- Book 1, 30:357: "I got your back."
+- Book 1, 12:91: all knew | page: “Personal trainer,” the whole room answered at once.
+- Book 1, 13:189: between them, no note | page: “I was trying to understand them,” she protested. “I wanted to help but I didn’t know how—”
+- Book 1, 14b:71: between them, no note | page: By the end of the second day she could hold a freeze for thirty minutes, come and go without leaving a fingerprint of herself anywhere, and dose force from a nudge to a wrecking ball. She carried out ...
+- Book 1, 14b:131: between them, no note | page: “I wanted them to be okay. I wanted them to think they could do this without me.”
+- Book 1, 14b:231: between them, no note | page: There it was. Alone was not a threat you could aim at her; alone was the apartment she had lived in for years. She thought of the alley and the sleeve. She thought of the thirty-four flights she had c...
+- Book 1, 15:9: between them, no note | page: “The Go Squad is the only thing giving them hope,” Ahdia continued. “Real people standing up to corruption. Not some government agency. Not some shadowy organization with acronyms. Just . . . people. ...
+- Book 1, 15:21: "It matters to them. That's enough." | page: “It matters to them. That’s enough.”
+- Book 1, 16:103: spent it on them | page: Ryu’s fingers stopped. He pulled the ledger up beside the biometrics, and for once he didn’t soften it with a reference. “You bought yourself a year in the training room. This week you spent it on the...
+- Book 1, 16:167: easier together than before her | page: On the screens the team was laughing at something Ben had done, loose and in sync, easier together than they had ever been before her. She watched them in night-vision green. The dread kept its seat t...
+- Book 1, 19:57: between them, no note | page: “Saved you . . . like I saved all of them . . .”
+- Book 1, 23:121: thinks they're worth dying for | page: “Someone who’s been protecting you since the beginning. Someone who thinks you’re worth dying for. That’s all you need to know.”
+- Book 1, 24:79: "They're going to die." | page: “They’re going to die.”
+- Book 1, 25:77: "even without me" | page: “I started wanting you guys to look all enhanced and amazing because . . . because even without me, you guys are, well . . . super.”
+- Book 1, 26:195: between them, no note | page: And it came back off the roofs, the other half of it, screamed down at her from the cornice and the fire escape and the alley and the wreck of the bus, and the Go Squad came down off the buildings, al...
+- Book 1, 27:55: saved all of them | page: Below him, in the middle of her people, the girl swayed. She was drowning in armor built for a bigger body, the sleeves over her knuckles, the collar dark and shining wetly, her bare feet planted apar...
+- Book 1, 28:71: between them, no note | page: Ahdia lay where Ruth had put her and listened to the sentence land on the people it was about. Night Knight had his head down over Victor. Leah had both hands full of his collar and had stopped moving...
+- Book 1, 29:35: get them out | page: “Get them out! All of them!”
+- Book 1, 29:147: hauling | page: All of them hauling. All of them on the wrong side of the pull and refusing to be on any other side of it.
+- Book 1, 29:149: came without being asked | page: They had come for her, all of them, and nobody had asked her first.
+- Book 1, 29:187: never let go | page: Ruth had not let go of her arm. She had not let go of it once, and she used it now to drag Ahdia into the middle of the pile, into the elbows and the knees and the shaking, and somebody’s hand closed ...
+- Book 1, 29:189: lets them hold on | page: Ahdia sat in the center of all of them and let them hold on.
+- Book 1, 30:17: between them, no note | page: “How’s the team?”
+- Book 1, 30:53: between them, no note | page: The cold went through her fast and went out again. “I had the Go Squad,” she said.
+- Book 1, 30:61: heads Bourn off | page: She saw where the road went and got out in front of it. “It probably shouldn’t give you ideas,” she said.
+- Book 1, 30:63: "Next time, they die." | page: “It just happened to work out this time. They used timing and positioning. Next time, they die.”
+- Book 1, 30:191: between them, no note | page: “You won’t,” Ahdia said.
+- Book 1, 30:285: all talk at once; wants to know how she got up there; wants to know if she has eaten; stands up and has nowhere to go with it | page: The duffel stayed by the door a long while as everyone talked at once. Victor wanted to know how she had got up here, and Tess wanted to know if she had eaten, and Ben stood up and then had nowhere to...
+- Book 1, 30:287: thanks them | page: “Guys,” Ahdia said. The room came off the boil. “I just wanted to say . . . thank you.”
+- Book 1, 30:293: "the only family I have" | page: “Even without me helping you in the background, you guys are real, genuine heroes. You inspired me to get off the couch and do something worth a damn. At first, I thought it was just to prove to Firas...
+- Book 1, 30:357: "I got your back." | page: “Go get ’em. I got your back.”
 - Book 2, first draft, debate 8: talked about like equipment
 - B-0533 (chosen by Joe in B-0535): The squad credit the unseen help at the climax to Ahdia. It is Prime's. Joe: "Well, that's the thing. They never see her. They just see the work that she does. And Go squad think they know what they're looking at."
 - B-0660: At the truck their powers come back: "Ahdia, it's her, she's back!" They are joyful. Our Ahdia never got up. Joe: "Not simply gone, though, they suddenly have all their powers and they say "Ahdia, it's her, she's back!" and they used their powers in a coordinated way where each of them contributes to stopping the truck just in the ni..."

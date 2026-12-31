@@ -1,16 +1,16 @@
 # Ahdia Bacchus and Director Harriet Bourn
 
-On record between the two themselves: 33 from Book 1's pages, 2 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 6 in Book 1, 2 in Book 2's first draft. Old files: 16.
+On record between the two themselves: 30 lines from Book 1's pages, 2 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 6 in Book 1, 2 in Book 2's first draft. Old files: 16.
 
 ## Between them on Book 1's pages
 
-- Book 1, 13:239: credits her
-- Book 1, 14a:15: together there; no words coded
-- Book 1, 14b:205: together there; no words coded
-- Book 1, 15:27: together there; no words coded
-- Book 1, 15:49: together there; no words coded
-- Book 1, 30:29: together there; no words coded
-- Book 1, 30:107: a correct handshake
+- Book 1, 13:239: credits her | page: “You climbed thirty-four flights of stairs because you didn’t want to waste life force helping yourself,” Bourn said. “Then you spent that life force helping people who didn’t know you existed. Broke ...
+- Book 1, 14a:15: between them, no note | page: “You always have a choice, Ms. Bacchus.” Bourn paused long enough for that to finish being technically true. “But if you want answers about what we know, what’s happening with Kain and the police, and...
+- Book 1, 14b:205: between them, no note | page: “Trust the organization that knew you were at critical energy expenditure and intervened before you killed yourself helping people who don’t even know you exist,” Bourn shot back. Then the edge went o...
+- Book 1, 15:27: between them, no note | page: Ahdia waited for the rest of it. There was no rest of it. She had asked this woman to protect her brother’s hope, and the woman had agreed because hope was a stabilizing asset, and the agreement was s...
+- Book 1, 15:49: between them, no note | page: She offered all three theories with identical investment, and Ahdia was beginning to understand that Bourn kept her beliefs like other people kept spare batteries, interchangeable and in a drawer.
+- Book 1, 30:29: between them, no note | page: Bourn had not moved a chair. Same desk, same wall of nothing behind it, same woman who had sent her downtown alone and then written it up as a result.
+- Book 1, 30:107: a correct handshake | page: Filed and closed and shelved with the assets that had stopped producing. She stood and put her hand out. Bourn took it. The grip was dry and short and correct.
 - Book 1, 15:27: RL-0072, Director Harriet Bourn's side: a scripted negotiation "colder than a refusal" (ch15); "colder than a refusal"
 - Book 1, 13:211: RL-1511, Director Harriet Bourn's side: Bourn watched and tested her before speaking to her. "“Everything is a test, Ms. Bacchus."
 - Book 1, 30:105: RL-1512, Director Harriet Bourn's side: Lets her go, on the record. "“We have no reason to monitor you anymore, Ms. Bacchus.”"
@@ -48,7 +48,7 @@ On record between the two themselves: 33 from Book 1's pages, 2 from Joe's rulin
 
 ## Said of the whole squad, so true of these two only as part of it
 
-- Book 1, 14b:111: had eyes on all three ambush sites
+- Book 1, 14b:111: had eyes on all three ambush sites | page: “We had eyes on all three ambush sites,” Bourn said. She nodded at the feeds in turn. “Ruth on the Frederick Douglass Bridge. Battlea and Sable at the construction site in Little Poland. Gloom Girl an...
 
 ## Scenes they are both in, Book 1
 

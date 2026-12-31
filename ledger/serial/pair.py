@@ -58,6 +58,13 @@ B2=[l.rstrip('\n').split('\t') for f in glob.glob('out_book2/BOOK_2_*.tsv') for 
 EV=json.load(open('out_timeline/EVENTS.json'))['events']
 SQN={NUM[c] for c in SQ}
 sq=lambda s:re.sub(r'\s+',' ',str(s or '')).strip()
+PG={}
+def pageline(p):
+    c,k=p.split(':')
+    if c not in PG:
+        d='../../6_manuscript/book_1/'
+        PG[c]=open(d+(f'first_edition_clean/chapter_{int(c):02d}.txt' if c.isdigit() and int(c)<=11 else f"rewrite_pilot/chapter_{c}_metric_v{3 if c=='18' else 1}.txt")).read().split('\n')
+    t=sq(PG[c][int(re.match(r'\d+',k)[0])-1]);return t[:200]+('...' if len(t)>200 else '')
 def look(a,b):
     o=collections.OrderedDict((k,[]) for k in('page','know','rule','squad','draft','later','old','plan'))
     P={a,b};one=lambda x,y:{x,y}==P;team=lambda x,g:x in P and g=='510-1' and (P-{x})<=SQN
@@ -69,8 +76,12 @@ def look(a,b):
                 w=w.split(' ')[0] if src is B1 else next((k2 for k2,v in NAME.items() if v==w),'510-1' if w=='The Go Squad' else '')
                 if one(i,w):seen.setdefault((c[3],c[4]),k)
                 elif team(i,w) or team(w,i):seen.setdefault((c[3],c[4]),'squad')
+        if src is B1:   # two entries on one line, one line shown
+            M={}
+            for (p,t),kk in seen.items():M.setdefault((p,kk),[]).append(t)
+            seen={(p,max(ts,key=len) if all(t in max(ts,key=len) for t in ts) else ' / '.join(ts)):kk for (p,kk),ts in M.items()}
         for (p,t),kk in seen.items():
-            o[kk].append(('Book 1, ' if src is B1 else 'Book 2, ')+p+(': '+t if t else ': together there; no words coded'))
+            o[kk].append(('Book 1, ' if src is B1 else 'Book 2, ')+p+(': '+t if t else ': between them, no note')+(f' | page: {pageline(p)}' if src is B1 else ''))
     for r in Q.values():
         if r.get('who') and r.get('source') in(None,'page') and str(r.get('book','1'))=='1' and r.get('quote') and r['who'].startswith('CHR-') and NUM.get(r['who'][4:]) in P:
             x=NUM[r['who'][4:]];y=(P-{x} or P).pop()
@@ -98,9 +109,10 @@ def look(a,b):
     o['s1'],o['s2']=s[1],s[2]
     return o
 HD=(('page',"Between them on Book 1's pages"),('know',"What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)"),('rule',"Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)"),('squad','Said of the whole squad, so true of these two only as part of it'),('draft','Book 2, first draft shots'),('s1','Scenes they are both in, Book 1'),('s2','Scenes they are both in, Book 2 first draft'),('later','Later books, NOT yet true at the end of Book 2'),('old','The old 19-chapter Book 2 draft, since set aside'),('plan','Old planning files. Many are out of date; no ruling of Joe\'s stands behind them'))
-solid=lambda o:len(o['page'])+len(o['know'])+len(o['rule'])
+lines=lambda o:len({re.sub(r'^Book 1, 0?(\w+):(\d+).*',r'\1:\2',x,flags=re.S) for x in o['page']+o['know']})   # one page line counts once, however many entries sit on it
+solid=lambda o:lines(o)+len({x.split(' ')[0].strip(':,') for x in o['rule']})
 def page(a,b,plan=True):
-    o=look(a,b);t=[f'# {NAME[a]} and {NAME[b]}','',f"On record between the two themselves: {len(o['page'])+len(o['know'])} from Book 1's pages, {len(o['rule'])} from Joe's rulings, {len(o['draft'])} from Book 2's first draft. Scenes together: {len(o['s1'])} in Book 1, {len(o['s2'])} in Book 2's first draft. Old files: {len(o['plan'])+len(o['old'])}.",'']
+    o=look(a,b);t=[f'# {NAME[a]} and {NAME[b]}','',f"On record between the two themselves: {lines(o)} lines from Book 1's pages, {len(o['rule'])} from Joe's rulings, {len(o['draft'])} from Book 2's first draft. Scenes together: {len(o['s1'])} in Book 1, {len(o['s2'])} in Book 2's first draft. Old files: {len(o['plan'])+len(o['old'])}.",'']
     for k,h in HD:
         if not o[k]:continue
         t+=['## '+h,'']
@@ -129,7 +141,7 @@ def go():
     t=['# Any two of the Book 3 cast','','What is on record between each two people as of the end of Book 2, with where each fact comes from. One page a pair, named FIRST_SECOND.md in the order below. For anyone else in the codex: `python3 ledger/serial/pair.py NAME NAME`.','',
      f"{len(CAST)} people, {len(X)} pairs: {len(X)-len(none)-len(thin)} with three or more facts, {len(thin)} thin (one or two), {len(none)} with none. A fact here is a Book 1 page line or a ruling of Joe's about those two. Scenes together, things said of the whole squad, Book 2's draft shots, later books and old files are shown on each page and are not counted.",'',
      'A pair with none may be right: some never meet. Counts are how much is filed, not how close they are. Setting weights is not done here. The Book 1 lines and the one-line summaries of rulings are one reader\'s picks. Two notes on names: the cast list is the one in BOOK3_PAIR_SHEET.md plus the Secretary of Defense; Geneva Windrow and Naima were avatars of Bellatrix and have their own entries, not folded into this one.','','## None','']+[f'- {nm(k)}: {why(k)}' for k in none]+['','## Thin','']+[f"- {nm(k)}: {solid(X[k])} on record; {why(k)}" for k in thin]+['','## All pairs','','| Pair | Book 1 pages | Joe\'s rulings | Whole squad | Book 2 draft shots | Scenes, Book 1 | Scenes, Book 2 draft | Later books | Old files |','|---|---|---|---|---|---|---|---|---|']
-    for k,o in X.items():t.append(f"| [{nm(k)}]({k[0]}_{k[1]}.md) | {len(o['page'])+len(o['know'])} | {len(o['rule'])} | {len(o['squad'])} | {len(o['draft'])} | {len(o['s1'])} | {len(o['s2'])} | {len(o['later'])} | {len(o['old'])+len(o['plan'])} |")
+    for k,o in X.items():t.append(f"| [{nm(k)}]({k[0]}_{k[1]}.md) | {lines(o)} | {len(o['rule'])} | {len(o['squad'])} | {len(o['draft'])} | {len(o['s1'])} | {len(o['s2'])} | {len(o['later'])} | {len(o['old'])+len(o['plan'])} |")
     open('out_pairs/PAIRS.md','w').write('\n'.join(t)+'\n');print('pairs',len(X),'full',len(X)-len(none)-len(thin),'thin',len(thin),'none',len(none))
 if __name__=='__main__':
     a=[x for x in sys.argv[1:] if x[:2]!='--']

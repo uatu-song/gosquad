@@ -1,6 +1,6 @@
 # Leah Turner and Leta Owolowo
 
-On record between the two themselves: 0 from Book 1's pages, 0 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 0 in Book 2's first draft. Old files: 9.
+On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 0 in Book 1, 0 in Book 2's first draft. Old files: 9.
 
 ## Said of the whole squad, so true of these two only as part of it
 

@@ -1,29 +1,28 @@
 # Leah Turner and Victor Hernandez
 
-On record between the two themselves: 22 from Book 1's pages, 20 from Joe's rulings, 9 from Book 2's first draft. Scenes together: 48 in Book 1, 18 in Book 2's first draft. Old files: 24.
+On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe's rulings, 9 from Book 2's first draft. Scenes together: 48 in Book 1, 18 in Book 2's first draft. Old files: 24.
 
 ## Between them on Book 1's pages
 
-- Book 1, 10:46: together there; no words coded
-- Book 1, 11:26: goes to him
-- Book 1, 11:27: covers his back
-- Book 1, 11:29: "Thanks, chica"
-- Book 1, 11:33: checks her for wounds
-- Book 1, 11:35: flirts
-- Book 1, 11:36: flirts
-- Book 1, 11:38: stands between her and the cops
-- Book 1, 11:41: agree to go down fighting
-- Book 1, 12:61: a joke; elbows him
-- Book 1, 12:61: elbows him
-- Book 1, 21:79: together there; no words coded
-- Book 1, 21:87: together there; no words coded
-- Book 1, 21:109: takes a shoe for it
-- Book 1, 25:17: flirts at the end of the world
-- Book 1, 28:53: runs to him
-- Book 1, 28:57: together there; no words coded
-- Book 1, 29:23: carries him
-- Book 1, 29:145: together there; no words coded
-- Book 1, 30:133: teases
+- Book 1, 10:46: between them, no note | page: “On my way to Battlea,” Crimson cut into the frequency, sounding relaxed.
+- Book 1, 11:26: goes to him | page: The smoke would clear soon and he’d be exposed, she knew. She pushed aside the choking pain in her chest and scrambled towards him.
+- Book 1, 11:27: covers his back | page: “Sable!” she called, so that he wouldn’t mistakenly strike her. “Behind you!”
+- Book 1, 11:29: "Thanks, chica" | page: “Thanks, chica,” he said, proceeding to plant what turned out to be a rebar staff on the ground to block an attempt by a cop to hit him with a swinging rifle butt to the midsection. Crimson executed a...
+- Book 1, 11:33: checks her for wounds | page: When they reached a rooftop of a nearby building, Battlea collapsed on a brick roof door vestibule. Crimson knelt in front of her, taking off his goggles and examined her to make sure she wasn’t badly...
+- Book 1, 11:35: flirts | page: “Maybe if you’re nice to me, I’ll show it to you later,” she managed to crack.
+- Book 1, 11:36: flirts | page: “That a promise? Because if so, you have a deal, señorita,” he smiled. “I thought you said there were dogs.”
+- Book 1, 11:38: stands between her and the cops | page: “These guys won’t quit!” Crimson shouted, standing up between her and the cops.
+- Book 1, 11:41: agree to go down fighting | page: Crimson didn’t move. He looked back and down at Battlea. They shared an understanding look; they’d go down fighting.
+- Book 1, 12:61: a joke; elbows him | page: “And the nice bod—” Sable got that far before Battlea’s elbow found his ribs. “Eye shadow,” he said. “The nice eye shadow.”
+- Book 1, 21:79: between them, no note | page: Victor had come in with the zip ties and had forgotten what they were for. “Wow.”
+- Book 1, 21:87: between them, no note | page: “You look good. That’s all I’m saying.”
+- Book 1, 21:109: takes a shoe for it | page: “I may be fine with that,” Victor said, and took a shoe for it.
+- Book 1, 25:17: flirts at the end of the world | page: “Because if we were dead, this would be a tropical beach and you’d be wearing . . .” He let his hand finish it slowly, a pass at the armor. “. . . not that.”
+- Book 1, 28:53: runs to him | page: Leah was already turning, and turning the wrong way: toward him, out into the open, straight across the front of the thing they had all been running from.
+- Book 1, 28:57: between them, no note | page: Ruth’s scream changed nothing. The hand came down and Leah went under it, took the landing on her shoulder, rolled out of it and came up running without losing a stride, and got to him. She had a fist...
+- Book 1, 29:23: carries him | page: She could see all of them from where she was. Leah had Victor half off the pavement with his arm across her shoulders. Night Knight was coming down the front of the pharmacy with one elbow locked agai...
+- Book 1, 29:145: between them, no note | page: Ruth had both hands locked on the arm that had come back far enough to hold, her face pulled out of shape with it, screaming something the roar took before it got anywhere. Behind Ruth: Victor with bo...
+- Book 1, 30:133: teases | page: “Lot of good it did you,” Leah said.
 - Book 1, 11:35: RL-1513, Leah Turner's side: Flirting on a rooftop mid-fight. "“Maybe if you’re nice to me, I’ll show it to you later,”"
 - Book 1, 21:87: RL-1514, Victor Hernandez's side: He says it; she tells him not to. "“You look good. That’s all I’m saying.”"
 
@@ -52,12 +51,12 @@ On record between the two themselves: 22 from Book 1's pages, 20 from Joe's ruli
 
 ## Book 2, first draft shots
 
-- Book 2, first draft, debate 11: together there; no words coded
-- Book 2, first draft, station 2: together there; no words coded
-- Book 2, first draft, station 3: together there; no words coded
-- Book 2, first draft, station 5: together there; no words coded
-- Book 2, first draft, station 6: together there; no words coded
-- Book 2, first draft, move 13 3: together there; no words coded
+- Book 2, first draft, debate 11: between them, no note
+- Book 2, first draft, station 2: between them, no note
+- Book 2, first draft, station 3: between them, no note
+- Book 2, first draft, station 5: between them, no note
+- Book 2, first draft, station 6: between them, no note
+- Book 2, first draft, move 13 3: between them, no note
 - Book 2, first draft, move 18 3a: a long kiss
 - Book 2, first draft, move 18 3c: he answers for the punch
 - Book 2, first draft, move 22 7: she crosses the floor to him

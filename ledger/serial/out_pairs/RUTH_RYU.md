@@ -1,14 +1,14 @@
 # Ruth Carter and Dr. Ryu Matsuda
 
-On record between the two themselves: 11 from Book 1's pages, 7 from Joe's rulings, 3 from Book 2's first draft. Scenes together: 9 in Book 1, 5 in Book 2's first draft. Old files: 8.
+On record between the two themselves: 10 lines from Book 1's pages, 7 from Joe's rulings, 3 from Book 2's first draft. Scenes together: 9 in Book 1, 5 in Book 2's first draft. Old files: 8.
 
 ## Between them on Book 1's pages
 
-- Book 1, 20:5: admires her
-- Book 1, 20:43: "It's revolutionary."
-- Book 1, 20:73: together there; no words coded
-- Book 1, 20:109: "That's why we needed you."
-- Book 1, 20:121: believes in her
+- Book 1, 20:5: admires her | page: “—so the cellular regeneration protocols you published three years ago were genuinely groundbreaking,” he said. “The way you approached accelerated healing through localized metabolic manipulation—tha...
+- Book 1, 20:43: "It's revolutionary." | page: “I’ve read your papers. It’s revolutionary.”
+- Book 1, 20:73: between them, no note | page: “We knew you were brilliant. The world just hadn’t figured that out yet.”
+- Book 1, 20:109: "That's why we needed you." | page: “That’s why we needed you.”
+- Book 1, 20:121: believes in her | page: “I know.” He got off the stool. “That’s why you’ll succeed where we failed.”
 - Book 1, 20:121: RL-0114, Dr. Ryu Matsuda's side: "That's why you'll succeed where we failed." (ch20). "That's why you'll succeed where we failed."
 - Book 1, 23:235: RL-0115, Dr. Ryu Matsuda's side: Ruth: "Ryu can handle it." "Ryu can handle it."
 

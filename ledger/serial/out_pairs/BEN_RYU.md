@@ -1,6 +1,6 @@
 # Ben Bukowski and Dr. Ryu Matsuda
 
-On record between the two themselves: 0 from Book 1's pages, 0 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 2 in Book 1, 3 in Book 2's first draft. Old files: 0.
+On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's rulings, 1 from Book 2's first draft. Scenes together: 2 in Book 1, 3 in Book 2's first draft. Old files: 0.
 
 ## Said of the whole squad, so true of these two only as part of it
 

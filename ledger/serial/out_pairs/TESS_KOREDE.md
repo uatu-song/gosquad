@@ -1,6 +1,6 @@
 # Tess Whitford and Korede Owolowo
 
-On record between the two themselves: 0 from Book 1's pages, 10 from Joe's rulings, 3 from Book 2's first draft. Scenes together: 0 in Book 1, 10 in Book 2's first draft. Old files: 4.
+On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's rulings, 3 from Book 2's first draft. Scenes together: 0 in Book 1, 10 in Book 2's first draft. Old files: 4.
 
 ## Joe's rulings between the two (summary by a reader, then Joe's words or the words Joe approved)
 
@@ -25,7 +25,7 @@ On record between the two themselves: 0 from Book 1's pages, 10 from Joe's rulin
 ## Book 2, first draft shots
 
 - Book 2, first draft, dinner at Tess's 7: he will be her date
-- Book 2, first draft, move 15 7: together there; no words coded
+- Book 2, first draft, move 15 7: between them, no note
 - Book 2, first draft, move 21 8: cannot reach him
 
 ## Scenes they are both in, Book 2 first draft

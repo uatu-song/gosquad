@@ -1,36 +1,36 @@
 # Ahdia Bacchus and Dr. Ryu Matsuda
 
-On record between the two themselves: 40 from Book 1's pages, 15 from Joe's rulings, 5 from Book 2's first draft. Scenes together: 22 in Book 1, 7 in Book 2's first draft. Old files: 28.
+On record between the two themselves: 35 lines from Book 1's pages, 15 from Joe's rulings, 5 from Book 2's first draft. Scenes together: 22 in Book 1, 7 in Book 2's first draft. Old files: 28.
 
 ## Between them on Book 1's pages
 
-- Book 1, 15:63: meets her
-- Book 1, 15:65: puts him at ease
-- Book 1, 15:69: handler
-- Book 1, 15:73: shared references
-- Book 1, 15:75: together there; no words coded
-- Book 1, 15:137: he watches her
-- Book 1, 15:139: promises to try
-- Book 1, 15:143: "Then we make the eighteen months count."
-- Book 1, 15:191: looks at him
-- Book 1, 15:199: jokes
-- Book 1, 15:205: together there; no words coded
-- Book 1, 15:209: joke
-- Book 1, 15:241: "I'll always be there. Sort of."
-- Book 1, 15:243: asks how it feels
-- Book 1, 15:267: "You look dangerous"
-- Book 1, 15:333: praises her
-- Book 1, 15:337: together there; no words coded
-- Book 1, 16:7: her brain differs too
-- Book 1, 16:89: had held it back for days
-- Book 1, 16:95: contradicts her
-- Book 1, 16:119: promises to tell her when to stop
-- Book 1, 16:143: hands her tissues
-- Book 1, 16:149: only documents
-- Book 1, 24:45: together there; no words coded
-- Book 1, 30:3: together there; no words coded
-- Book 1, 30:13: she drops the Dr.
-- Book 1, 30:229: together there; no words coded
+- Book 1, 15:63: meets her | page: “Yes! I know! I mean, I’ve been studying your—not YOU, obviously, that would be—I mean the data from your power usage, which is fascinating, not that you’re just data, you’re a person, obviously a per...
+- Book 1, 15:65: puts him at ease | page: “Relax. I understood maybe forty percent of that, which is my baseline for most conversations.”
+- Book 1, 15:69: handler | page: “Dr. Ryu will be your handler,” Bourn said. “He manages FAERIS operations and will serve as your tactical support during missions.”
+- Book 1, 15:73: shared references | page: “I know,” Ahdia said. “I’ve seen Homecoming like six times.”
+- Book 1, 15:75: between them, no note | page: “Seven for me. Well, eight if you count the time I fell asleep and had to rewatch—” He caught the Director’s stillness at the edge of his vision. “Right. Professional. I can be professional.”
+- Book 1, 15:137: he watches her | page: She watched the threads. He watched her.
+- Book 1, 15:139: promises to try | page: “But I’m going to try. That’s what all this is for—understanding the mechanism so we can intervene.”
+- Book 1, 15:143: "Then we make the eighteen months count." | page: “Then we make the eighteen months count.”
+- Book 1, 15:191: looks at him | page: She looked at him. The display obligingly tagged him:
+- Book 1, 15:199: jokes | page: “I’m also detecting,” Ahdia said, “elevated levels of awkwardness. It’s over 9,000.”
+- Book 1, 15:205: between them, no note | page: He looked like a man whose birthday had arrived early.
+- Book 1, 15:209: joke | page: “Okay, I’m raising your clearance level.”
+- Book 1, 15:241: "I'll always be there. Sort of." | page: “Fair. But it means you’ll never be alone during operations. I’ll always be there. Sort of.” He checked the console readouts, nodding at each in turn. “Everything else maintained integrity too—suit, H...
+- Book 1, 15:243: asks how it feels | page: He looked up from the console, straight on. “How does it feel?”
+- Book 1, 15:267: "You look dangerous" | page: “You look dangerous,” Ryu corrected. “In a good way. In a ‘don’t mess with me because I can stop time and you’ll never see it coming’ way.”
+- Book 1, 15:333: praises her | page: “Right. Sleep. Good. I’ll—I’ll let you do that.” He got three steps down the corridor and turned around. “Hey. For what it’s worth? You’re doing really well. I know this is all overwhelming—new powers...
+- Book 1, 15:337: between them, no note | page: “I’ve been watching the surveillance footage,” he said. “I know how you were handling it before. This is better.”
+- Book 1, 16:7: her brain differs too | page: Ryu held down the next chair, fingers drumming between commands. His badge hung crookedly from his shirt pocket: “Dr. Ryu Matsuda - FAERIS Operations.” He was the only person in the building who could...
+- Book 1, 16:89: had held it back for days | page: Ryu was holding out a box of tissues, and he had also been holding her biometrics on his center screen for days without mentioning it.
+- Book 1, 16:95: contradicts her | page: “You’re not.”
+- Book 1, 16:119: promises to tell her when to stop | page: “I know.” He watched the graph a moment longer. “I’ll keep monitoring. Tell you when to stop.”
+- Book 1, 16:143: hands her tissues | page: In the bunker her nose had opened again. This time it did not close. Her hands shook against the console, and Ryu handed her tissues without a word and kept handing them.
+- Book 1, 16:149: only documents | page: He didn’t tell her to stop. He only documented. She filed that under kindness and left the rest of it alone.
+- Book 1, 24:45: between them, no note | page: “Hey, hey—” Ryu was there, glasses crooked, wearing a week without sleep. “You’re okay. You’re—”
+- Book 1, 30:3: between them, no note | page: He came up on her left and stopped a polite distance short of her shoulder.
+- Book 1, 30:13: she drops the Dr. | page: His reflection stood in the glass beside hers with a tablet in it he was not reading. Twelve hours of debriefing had worn the Dr. off his name somewhere in the middle of the night, and neither of them...
+- Book 1, 30:229: between them, no note | page: He put it against what she had told him in the corridor and it came out where it had to. She had said the eighth was in. She had said it with her sleeve already down, and then walked past him into the...
 - Book 1, 15:337: RL-0107, Dr. Ryu Matsuda's side: "This is better." (ch15); "This is better."
 - Book 1, 15:251: RL-0108, Dr. Ryu Matsuda's side: "Just for dinner" — "a joke or possibly not"; "Just for dinner"
 - Book 1, 30:3: RL-0109, Dr. Ryu Matsuda's side: "a polite distance short of her shoulder" (ch30). "a polite distance short of her shoulder"
@@ -74,9 +74,9 @@ On record between the two themselves: 40 from Book 1's pages, 15 from Joe's ruli
 
 - Book 2, first draft, treatment 5: the easiest either has been all day
 - Book 2, first draft, treatment 5: she jokes and the answer is exact
-- Book 2, first draft, treatment 6: together there; no words coded
-- Book 2, first draft, treatment 9: together there; no words coded
-- Book 2, first draft, hall afterward 8: together there; no words coded
+- Book 2, first draft, treatment 6: between them, no note
+- Book 2, first draft, treatment 9: between them, no note
+- Book 2, first draft, hall afterward 8: between them, no note
 
 ## Scenes they are both in, Book 1
 

@@ -1,6 +1,6 @@
 # Tess Whitford and Harding Kain
 
-On record between the two themselves: 1 from Book 1's pages, 2 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 11 in Book 1, 7 in Book 2's first draft. Old files: 0.
+On record between the two themselves: 1 lines from Book 1's pages, 2 from Joe's rulings, 0 from Book 2's first draft. Scenes together: 11 in Book 1, 7 in Book 2's first draft. Old files: 0.
 
 ## What one learns of the other on Book 1's pages (a reader's summary, the quote is from the page)
 
