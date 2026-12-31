@@ -26,3 +26,43 @@ SNAGS, brought to Joe:
 - The shooter. Light bishop: out at 4; taken at 6 by Geneva's bishop. Geneva's bishop is then taken by a pawn with no owner, which sits on f5 until Tess's rook takes it at 30.
 - Webb and the police. Knight: out at 12 to block the queen's check on Kain; takes Leah's knight at 17; taken at 18 by Korede's pawn.
 - The crowd. Far rook: still for 32 moves; takes Jericho's pawn at 33 and Tess's pawn at 34; at 35 steps between Ruth's rook and Kain's king and cannot move.
+
+## The game in order from the enemy's side (Joe asked, 2026-12-30; board only, computed; no wants assigned)
+1. A pawn with no owner meets Korede's pawn head-on.
+2. Eidolon's second form (knight) comes out, then waits 18 moves.
+3. The secretary and Whitford's secret steps out behind that first pawn.
+4. The shooter comes out into the open.
+5. A pawn with no owner steps up behind the shooter.
+6. Geneva's piece takes the shooter; that ownerless pawn takes Geneva and sits there until 30.
+7. Ahdia's pawn takes the first pawn; the secret takes Ahdia's pawn and now sits in the centre.
+8. Eidolon's first form (bishop) arrives and pins Ben's knight.
+9. Kain's reach (queen) comes out, adding weight on Ben's pinned knight.
+10. Ruth takes the chair; the reach pulls back to a careless square. The squad miss it.
+11. Jericho's pawn pushes Eidolon back; it resettles beside Kain's reach, the two lined up at Ruth's corner.
+12. Ahdia's queen checks Kain; the police step in front.
+13. Eidolon's third piece (pawn) steps out on the far side.
+14. Ben's knight jumps at the reach and Eidolon together; the reach steps aside, still guarding Eidolon.
+15. Ryu's pawn steps; Kain sits down beside the secretary and Whitford.
+16. Ben takes Eidolon's first form; the reach takes Ben.
+17. Ryu's pawn steps; the police take Leah.
+18. Korede's pawn takes the police; the reach takes it and stands in the middle of the board.
+19. Tess's pawn pushes at the reach; it slips behind the squad's lines.
+20. Tess's rook leaves Ruth's side; Eidolon's second form moves into the centre.
+21. Victor takes Eidolon's bait; the reach lands beside Ruth. First check on her.
+22. Ruth steps into the corner; the reach takes CADENS.
+23. Tess takes the secret; Eidolon checks Ruth.
+24. Ruth steps back. A forced win in three is there; the secretary and Whitford's rook moves instead.
+25. Ahdia's queen steps forward; Eidolon checks Ruth again and hits the queen with the same move.
+26. Ruth steps aside; Eidolon takes the queen.
+27. Victor kills Eidolon's second form; Kain throws his reach at Ruth, in front of Whitford's rook. A blunder; a win was still there.
+28. Victor takes the reach; the secretary and Whitford take Victor, with check on Ruth.
+29. Ruth's waiting rook takes them; an ownerless pawn steps up to guard the pawn that took Geneva.
+30. Tess's rook takes the pawn that took Geneva; that ownerless pawn takes Tess's rook.
+31. Jericho's pawn steps; an ownerless pawn starts toward Ruth's corner.
+32. Ryu's pawn steps; the ownerless pawn keeps coming.
+33. Leta's pawn steps up to meet it; the crowd wakes and takes Jericho's pawn.
+34. Leta's pawn takes it; the crowd takes Tess's pawn.
+35. Ruth's rook checks Kain; the crowd steps in front and cannot move.
+36. Ruth's last pawn steps; the enemy has no answer.
+
+Count of the enemy's 35 moves: Kain's reach 9, Eidolon 8, ownerless pawns 7, the secretary and Whitford 4, the crowd 3, the police 2, the shooter 1, Kain himself 1.
