@@ -41,3 +41,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Book 3 is approached differently from Book 2. The anchor moments stand. Until the first piece crosses the center, it is still exposition/introduction for both sides. For now this is story reporting, not storytelling. For every move a die is rolled and the roll determines what the move means, for genuine plot discovery. How the die is read is not chosen yet: he asked for proposals. For Book 3 this changes the Dec 29 rule that dice only set the condition characters arrive in.
 
 **Filed:** book-level; amends B-0070
+
+## 2026-12-31: Book 3 process: every move has a set of factors, each given a value by a d20 (B-0680)
+
+**Joe, verbatim:** "Every move should have a series of factors that need values to determine what happens. What could those factors be that help narrow the outcome/occurrence? I'm thinking about things like luck, skill, romance, charisma, etc and based on how each roll on a d20, it gives us an idea of what happens given a certain set of conditions and context."
+
+**Ruled:** Every move has a series of factors that need values to determine what happens. Each factor is rolled on a d20, and the rolls together, read in that move's conditions and context, give an idea of what happens. His examples of factors: luck, skill, romance, charisma. The final list of factors is not chosen yet; he asked what they could be.
+
+**Filed:** book-level; amends B-0679
