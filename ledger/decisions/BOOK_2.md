@@ -2762,3 +2762,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Approved by Joe ('sure why not'), worded by Claude, after the reader said the capture repeats the arena rescue. Victor carries out the vapor strike (27) already beaten from the morning, and it finishes him; he goes down in the street and Whitford's side closes in (28). Then Ruth walks in with Leah (29), and the first thing she does is what she could not do that morning: she gets on her knees and treats him. No capture and no rescue. Ruth's return is the event of that stretch. SETUP: Ruth unable to treat Victor at her lowest point (22). PAYOFF: the doctor who backed into a corner puts him on his feet (29).
 
 **Filed:** ARCS:CHR-VICTOR; replaces B-0646
+
+## 2026-12-31: Book 2 is in good enough shape; on to Book 3 (B-0676)
+
+**Joe, verbatim:** "okay, let's do book three now, I think book 2 is in good enough shape"
+
+**Ruled:** Joe moves on to Book 3: Book 2 is in good enough shape. The scaffold (FEAR_RESPONSE_STORY.md) and the rulings through B-0675 stand as the working state. Left undecided by Joe at this point: Ben's late moment (Claude's lab suggestion, unanswered), Korede at the night march, the order of Ruth's freeing and giving, and the shots for 25 to 36.
+
+**Filed:** book-level
