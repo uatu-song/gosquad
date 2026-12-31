@@ -313,3 +313,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Ahdia is not the one who costs the squad the game on the strength of her ending. She tries rewinding time as a result of losing; the attempt follows the loss and does not cause it. Who costs the game is still not named.
 
 **Filed:** ARCS:CHR-AHDIA; amends B-0717
+
+## 2026-12-31: Book 3 beta run: Tess is the one who costs the game (B-0720)
+
+**Joe, verbatim:** "Let's put that on Tess for this beta test run"
+
+**Ruled:** For the beta test run only: Tess carries the move that costs the squad the game (the squad's first pawn, the catastrophic last squad move). Not a ruling for the book itself.
+
+**Filed:** ARCS:CHR-TESS; amends B-0717
