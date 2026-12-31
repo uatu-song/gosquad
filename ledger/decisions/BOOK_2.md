@@ -2442,3 +2442,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** OPEN, must be answered: between moves 20 and 21, why Eidolon goes from CADENS back to the street has to be on the page. Not yet decided. On file to draw from: he is aimed at Ahdia (B-0604), Kain uses him on the city (B-0559), Jericho only redirects him (B-0562).
 
 **Filed:** CHAPTERS:CH-2-20, CHAPTERS:CH-2-21, ARCS:CHR-EIDOLON
+
+## 2026-12-31: Whitford's agreement scene names no specifics (B-0631)
+
+**Joe, verbatim:** "No specifics during the discussion. The types of weapons and tactics they use will be shown soon enough. Build suspense this way."
+
+**Ruled:** In the scene where Whitford agrees (B-0627), no specifics are discussed: the weapons and tactics are not named. What they are is shown soon enough, at the roundup. Suspense is built this way: the reader hears the yes and then sees what it meant. SETUP: the unspecific agreement; PAYOFF: the sound cannon and tear gas at 17.
+
+**Filed:** ARCS:CHR-WHITFORD, CHAPTERS:CH-2-17; amends B-0627
