@@ -79,3 +79,10 @@ Soft joins (the next scene starts from somewhere else):
 - 20 to 21. Joined only by Tess being home. The march was already planned, and why Eidolon goes from CADENS to the street isn't on the page.
 
 Pattern: "the squad's own actions chain well. The soft joins are all places where the enemy moves next." Moves 25 to 36 have no shots, so their hand-offs were not judged.
+
+### Reader's reply on the soft joins (pasted by Joe, 2026-12-31 12:35 AM; a reader's notes, not rulings)
+- 16 to 17. "If I see Whitford agree before the roundup, the sound cannon arrives as his choice and not as weather. It also makes 24 sharper, because I already watched him say yes once and now watch him stop."
+- 15 to 16. "A villain scene at the ball only closes it if what they settle in that room is what Ben walks into at the town hall. If they talk about something else, the two scenes still sit side by side."
+- 20 to 21. "Agreed, still open."
+- 11 to 12. "I wouldn't count it as a problem. Kain escalating with no visible cause is the hook."
+- 12 to 13. "Smallest of the five. Kain calling them terrorists is enough of a push for Leah if she says so."
