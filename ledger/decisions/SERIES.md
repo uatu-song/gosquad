@@ -315,3 +315,19 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Eidolon is sentient simply by virtue of being able to live valenced experiences: things feel good or bad to it. So it can have a why of its own, not only a goal it was pointed at.
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-30: Eidolon's motive: to be whole again (B-0580)
+
+**Joe, verbatim:** "Eidolon wants to be whole again, whether they know it consciously or not. Also, let's not gender Eidolon"
+
+**Ruled:** MOTIVE: Eidolon wants to be whole again, whether they know it consciously or not. (Eidolon is the fear fragment torn from a whole being; sentient, B-0579.)
+
+**Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-30: Eidolon is not gendered (B-0581)
+
+**Joe, verbatim:** "Eidolon wants to be whole again, whether they know it consciously or not. Also, let's not gender Eidolon"
+
+**Ruled:** Do not gender Eidolon. No he or she in beats, notes or prose; Joe's own usage is they. Earlier notes and rulings that say 'he' for Eidolon are to be read as ungendered.
+
+**Filed:** ARCS:CHR-EIDOLON
