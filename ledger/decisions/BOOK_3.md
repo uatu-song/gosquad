@@ -961,3 +961,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Move 5, squad, between Tess and Ahdia about Leta, is at the strip club. Tess is there but she is not dancing; she is actually the bouncer.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-AHDIA; amends B-0828
+
+## 2026-12-31: Lines for move 5, squad (B-0830)
+
+**Joe, verbatim:** ""I thought you were a dancer." "That was just for Page Six, for dad.""
+
+**Ruled:** Two lines of Joe's for move 5, squad at the strip club: "I thought you were a dancer." "That was just for Page Six, for dad." Speakers read by Claude as Ahdia, then Tess.
+
+**Filed:** ARCS:CHR-TESS, ARCS:CHR-AHDIA; amends B-0829
