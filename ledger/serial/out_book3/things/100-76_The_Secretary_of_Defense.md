@@ -7,7 +7,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-76.3.r00.900.001 | B-0756, for the Book 3 test run only, not the book | Ruled | In move 2 the Secretary of Defense is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing. The move is a phone call, or the start of him setting things in motion in response. | Ruth Carter, The Go Squad, Tess Whitford |
-| 100-76.3.r00.900.002 | B-0757, for the Book 3 test run only, not the book | Ruled | The rater is correct on move 2 note 3: the Secretary of Defense putting the threat on the record in his own name goes against his Book 1 habit of implying and staying deniable. The move is to be revised to fit his habit. |  |
+| 100-76.3.r00.900.002 | B-0757, changed in part by B-0760, for the Book 3 test run only, not the book | Ruled | The rater is correct on move 2 note 3: the Secretary of Defense putting the threat on the record in his own name goes against his Book 1 habit of implying and staying deniable. The move is to be revised to fit his habit. |  |
 | 100-76.3.r00.900.003 | B-0758, changed in part by B-0759 | Ruled | For the Secretary of Defense and this part of the book, the less said the better. His move stays spare; the board should not ask for more to be spelled out about him here. |  |
 | 100-76.3.r00.900.004 | B-0759 | Ruled | The planning document may be detailed about the Secretary's move and its significance if necessary. On the reader's side of the story, keeping it mysterious is valid. |  |
 
