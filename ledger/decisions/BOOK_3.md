@@ -825,3 +825,27 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In move 2, squad Tess comes to Ahdia's defense a little: she did the same thing, and got Ruth hurt. Ruth probably counters with the difference (Tess's was one act; Ahdia's was months of secret work). Nobody else brings it up. Ryu is not in the room. Replaces B-0811's dropping of the note.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-AHDIA, ARCS:CHR-RUTH, ARCS:CHR-RYU; amends B-0811
+
+## 2026-12-31: How far ahead the background works (B-0813)
+
+**Joe, verbatim:** "If we're moving onto move 3, fire move 4 and 5 in the background"
+
+**Ruled:** While Joe is on a move, the next two are prepared in the background. Claude's reading, told to Joe: the next two unwritten half-moves (both halves of move 3 while Joe is on move 2).
+
+**Filed:** book-level; amends B-0802
+
+## 2026-12-31: Setting of move 3, squad (B-0814)
+
+**Joe, verbatim:** "Victor goes back to the community center. Korede is there waiting for him to talk."
+
+**Ruled:** Move 3, squad: Victor goes back to the community center, and Korede is there waiting for him to talk.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE
+
+## 2026-12-31: Victor mentors Korede (B-0815)
+
+**Joe, verbatim:** "this can be the start of a mentoring relationship between them"
+
+**Ruled:** Move 3, squad, at the community center, can be the start of a mentoring relationship between Victor and Korede.
+
+**Filed:** ARCS:CHR-VICTOR, ARCS:CHR-KOREDE; amends B-0814
