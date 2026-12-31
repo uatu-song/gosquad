@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 157 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 159 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -118,7 +118,6 @@
 | 710-26 | Victor and Leah | 2 | 1 |  |
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
-| 710-P28 | Ryu asks Ahdia for a lift | 1 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 1 |  | 8 |
 | 710-P46 | Ahdia and time travel | 4 |  |  |
@@ -292,12 +291,14 @@
 - B-0824 (changed in part by B-0825): The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given.
 - B-0825: In move 2, squad Victor is there and he is berating Ahdia. That is all that is needed from him.
 - B-0826 (changed in part by B-0832): Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed.
-- B-0827: Joe cleared move 3 after reading move 3, squad (Victor and Korede at the community center) with its five rater notes, and answered none of the notes. Move 3, villains stands under B-0803 without Joe reading it. Joe also asked to be asked the locations of the next several scenes ahead of time, with who is in each and what the board says.
+- B-0827 (changed in part by B-0834): Joe cleared move 3 after reading move 3, squad (Victor and Korede at the community center) with its five rater notes, and answered none of the notes. Move 3, villains stands under B-0803 without Joe reading it. Joe also asked to be asked the locations of the next several scenes ahead of time, with who is in each and what the board says.
 - B-0828 (changed in part by B-0829): A maybe of Joe's, after being at a loss for it: move 5, squad is between Tess and Ahdia, about Leta. No place given; the players pick one (Claude's call, told to Joe).
 - B-0829 (changed in part by B-0830): Move 5, squad, between Tess and Ahdia about Leta, is at the strip club. Tess is there but she is not dancing; she is actually the bouncer.
 - B-0830: Two lines of Joe's for move 5, squad at the strip club: "I thought you were a dancer." "That was just for Page Six, for dad." Speakers read by Claude as Ahdia, then Tess.
 - B-0831: Victor does not snap at Leah. The players' invention of him snapping at her at the penthouse, telling Korede he bit her head off, and the missed apology at the curb is out of moves 2, 3 and 4, squad.
 - B-0832: Leah was at the community center all along, having come with Victor from the penthouse meeting. She does community service work (Joe: 'idk') while she lets the boys talk in move 3, squad. Then she is all done, ready to go, and offers Korede a ride (move 4, squad). Replaces her appearing at the center in B-0826.
+- B-0833: The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
+- B-0834: Move 4 stands because it passed. A half-move that passes the board moves on without waiting for Joe to clear it; Joe reads it and changes what they want. The next one is put on deck as Joe moves to each.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -397,6 +398,8 @@ About method, tone or the book as a whole.
 - B-0794 (changed in part by B-0802): The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
 - B-0802 (changed in part by B-0813): The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
 - B-0813: While Joe is on a move, the next two are prepared in the background. Claude's reading, told to Joe: the next two unwritten half-moves (both halves of move 3 while Joe is on move 2).
+- B-0833: The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
+- B-0834: Move 4 stands because it passed. A half-move that passes the board moves on without waiting for Joe to clear it; Joe reads it and changes what they want. The next one is put on deck as Joe moves to each.
 
 ## Entries that only record beats being proposed, not counted
 

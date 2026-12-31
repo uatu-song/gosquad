@@ -93,6 +93,11 @@ code	thing	concept	source	what	with
 100-12.3.p02.500.002	Ahdia Bacchus	Relationship	RUN move 2, squad, sentence 6	still trusts them	510-1 The Go Squad
 100-20.3.p02.500.002	Victor Hernandez	Relationship	RUN move 2, squad, sentence 6	takes her answer for one more lie	100-12 Ahdia Bacchus
 100-P9.3.p02.630.001	Diana (Ahdia Prime)	Setup planted	RUN move 2, squad, sentence 6	Ahdia's true answer, that the truck wasn't her, is not believed	100-12 Ahdia Bacchus
+100-21.3.p02.600.002	Leah Turner	Acts	RUN move 2, squad, sentence 7	tells him to sit down, he can't stand up straight	100-20 Victor Hernandez
+100-21.3.p02.500.002	Leah Turner	Relationship	RUN move 2, squad, sentence 7	tells him to sit down	100-20 Victor Hernandez
+100-20.3.p02.600.003	Victor Hernandez	Acts	RUN move 2, squad, sentence 7	makes a joke nobody laughs at, and sits	100-21 Leah Turner
+100-20.3.p02.500.003	Victor Hernandez	Relationship	RUN move 2, squad, sentence 7	sits because she is the one asking	100-21 Leah Turner
+100-20.3.p02.230.001	Victor Hernandez	Body	RUN move 2, squad, sentence 7	can't stand up straight	
 100-19.3.p02.600.004	Tess Whitford	Acts	RUN move 2, squad, sentence 8	defends her a little: she did the same thing, and Ruth got hurt	100-12 Ahdia Bacchus
 100-19.3.p02.500.005	Tess Whitford	Relationship	RUN move 2, squad, sentence 8	defends her a little	100-12 Ahdia Bacchus
 100-2.3.p02.600.005	Ruth Carter	Acts	RUN move 2, squad, sentence 8	counters: one bad call owned the next day, against months of "Fine"	100-19 Tess Whitford
@@ -103,10 +108,10 @@ code	thing	concept	source	what	with
 510-1.3.p02.200.001	The Go Squad	Fact	RUN move 2, squad, sentence 9	a whole march saw their faces; nobody is sure they are in the clear, so masks stay on	
 100-19.3.p02.600.006	Tess Whitford	Acts	RUN move 2, squad, sentence 10	isn't going to dinner and isn't answering him	100-32 Chief John Whitford
 100-19.3.p02.500.006	Tess Whitford	Relationship	RUN move 2, squad, sentence 10	not answering him, on dinner or the board seat	100-32 Chief John Whitford
-100-21.3.p02.600.002	Leah Turner	Acts	RUN move 2, squad, sentence 10	turns off the news about the police board	100-19 Tess Whitford
+100-21.3.p02.600.003	Leah Turner	Acts	RUN move 2, squad, sentence 10	turns off the news about the police board	100-19 Tess Whitford
 510-1.3.p02.500.002	The Go Squad	Relationship	RUN move 2, squad, sentence 10	back her by being the family she wants; nobody makes anything of the seat	100-19 Tess Whitford
 100-20.3.p02.240.001	Victor Hernandez	Mind	RUN move 2, squad, sentence 11	likes Leta a little less for wanting Tess at the ball, and says nothing	100-P2 Leta Owolowo
-100-20.3.p02.500.003	Victor Hernandez	Relationship	RUN move 2, squad, sentence 11	likes her a little less for wanting Tess at the ball	100-P2 Leta Owolowo
+100-20.3.p02.500.004	Victor Hernandez	Relationship	RUN move 2, squad, sentence 11	likes her a little less for wanting Tess at the ball	100-P2 Leta Owolowo
 100-16.3.p02.240.001	Ben Bukowski	Mind	RUN move 2, squad, sentence 12	thinks the dictators are getting off easy	730-P3 The disappearing dictators
 100-2.3.p02.600.006	Ruth Carter	Acts	RUN move 2, squad, sentence 12	presses him afterward about what's on his mind	100-16 Ben Bukowski
 100-16.3.p02.600.001	Ben Bukowski	Acts	RUN move 2, squad, sentence 12	shrugs, then gives her the Barrett line	100-2 Ruth Carter
@@ -147,27 +152,33 @@ code	thing	concept	source	what	with
 100-20.3.p02.620.008	Victor Hernandez	Knows	RUN move 2, squad, sentence 6	So how did she do the truck, if she was asleep? She is confused and says it wasn't her. Victor takes it for one more lie, and none of them believe her. It was the true answer.	
 100-21.3.p02.620.008	Leah Turner	Knows	RUN move 2, squad, sentence 6	So how did she do the truck, if she was asleep? She is confused and says it wasn't her. Victor takes it for one more lie, and none of them believe her. It was the true answer.	
 100-16.3.p02.620.008	Ben Bukowski	Knows	RUN move 2, squad, sentence 6	So how did she do the truck, if she was asleep? She is confused and says it wasn't her. Victor takes it for one more lie, and none of them believe her. It was the true answer.	
-100-2.3.p02.620.009	Ruth Carter	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
-100-12.3.p02.620.007	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
-100-19.3.p02.620.019	Tess Whitford	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
-100-20.3.p02.620.009	Victor Hernandez	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
-100-21.3.p02.620.009	Leah Turner	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
-100-16.3.p02.620.009	Ben Bukowski	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
-100-2.3.p02.620.010	Ruth Carter	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
-100-12.3.p02.620.008	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
-100-19.3.p02.620.020	Tess Whitford	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
-100-20.3.p02.620.010	Victor Hernandez	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
-100-21.3.p02.620.010	Leah Turner	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
-100-16.3.p02.620.010	Ben Bukowski	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
-100-2.3.p02.620.011	Ruth Carter	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
-100-12.3.p02.620.009	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
-100-19.3.p02.620.021	Tess Whitford	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
-100-20.3.p02.620.011	Victor Hernandez	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
-100-21.3.p02.620.011	Leah Turner	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
-100-16.3.p02.620.011	Ben Bukowski	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
-100-20.3.p02.620.012	Victor Hernandez	Knows	RUN move 2, squad, sentence 11	Victor hears that Leta wanted Tess at the ball for what she'd learn. He likes Leta a little less for it, and says nothing.	
-100-2.3.p02.620.012	Ruth Carter	Knows	RUN move 2, squad, sentence 12	Ben has said nothing. Afterward Ruth asks him. "What's on your mind, Ben?" He shrugs, she presses, and he gives her the Barrett line. They're getting off easy, in his opinion.	
-100-16.3.p02.620.012	Ben Bukowski	Knows	RUN move 2, squad, sentence 12	Ben has said nothing. Afterward Ruth asks him. "What's on your mind, Ben?" He shrugs, she presses, and he gives her the Barrett line. They're getting off easy, in his opinion.	
+100-2.3.p02.620.009	Ruth Carter	Knows	RUN move 2, squad, sentence 7	Leah tells Victor to sit down, he can't even stand up straight. He makes a joke of it that nobody laughs at, and sits.	
+100-12.3.p02.620.007	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 7	Leah tells Victor to sit down, he can't even stand up straight. He makes a joke of it that nobody laughs at, and sits.	
+100-19.3.p02.620.019	Tess Whitford	Knows	RUN move 2, squad, sentence 7	Leah tells Victor to sit down, he can't even stand up straight. He makes a joke of it that nobody laughs at, and sits.	
+100-20.3.p02.620.009	Victor Hernandez	Knows	RUN move 2, squad, sentence 7	Leah tells Victor to sit down, he can't even stand up straight. He makes a joke of it that nobody laughs at, and sits.	
+100-21.3.p02.620.009	Leah Turner	Knows	RUN move 2, squad, sentence 7	Leah tells Victor to sit down, he can't even stand up straight. He makes a joke of it that nobody laughs at, and sits.	
+100-16.3.p02.620.009	Ben Bukowski	Knows	RUN move 2, squad, sentence 7	Leah tells Victor to sit down, he can't even stand up straight. He makes a joke of it that nobody laughs at, and sits.	
+100-2.3.p02.620.010	Ruth Carter	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
+100-12.3.p02.620.008	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
+100-19.3.p02.620.020	Tess Whitford	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
+100-20.3.p02.620.010	Victor Hernandez	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
+100-21.3.p02.620.010	Leah Turner	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
+100-16.3.p02.620.010	Ben Bukowski	Knows	RUN move 2, squad, sentence 8	Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.	
+100-2.3.p02.620.011	Ruth Carter	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
+100-12.3.p02.620.009	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
+100-19.3.p02.620.021	Tess Whitford	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
+100-20.3.p02.620.011	Victor Hernandez	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
+100-21.3.p02.620.011	Leah Turner	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
+100-16.3.p02.620.011	Ben Bukowski	Knows	RUN move 2, squad, sentence 9	A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.	
+100-2.3.p02.620.012	Ruth Carter	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
+100-12.3.p02.620.010	Ahdia Bacchus	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
+100-19.3.p02.620.022	Tess Whitford	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
+100-20.3.p02.620.012	Victor Hernandez	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
+100-21.3.p02.620.012	Leah Turner	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
+100-16.3.p02.620.012	Ben Bukowski	Knows	RUN move 2, squad, sentence 10	The chief's police board comes round on the news, and he has offered Tess the open seat. She isn't going to dinner and isn't answering him. Leah turns it off. Nobody makes anything of it.	
+100-20.3.p02.620.013	Victor Hernandez	Knows	RUN move 2, squad, sentence 11	Victor hears that Leta wanted Tess at the ball for what she'd learn. He likes Leta a little less for it, and says nothing.	
+100-2.3.p02.620.013	Ruth Carter	Knows	RUN move 2, squad, sentence 12	Ben has said nothing. Afterward Ruth asks him. "What's on your mind, Ben?" He shrugs, she presses, and he gives her the Barrett line. They're getting off easy, in his opinion.	
+100-16.3.p02.620.013	Ben Bukowski	Knows	RUN move 2, squad, sentence 12	Ben has said nothing. Afterward Ruth asks him. "What's on your mind, Ben?" He shrugs, she presses, and he gives her the Barrett line. They're getting off easy, in his opinion.	
 100-76.3.p02.600.003	The Secretary of Defense	Acts	RUN move 2, villains, sentence 1	releases the promised money as an ordinary grant from another department	100-32 Chief John Whitford
 100-76.3.p02.600.004	The Secretary of Defense	Acts	RUN move 2, villains, sentence 2	goes around him entirely	100-23 Harding Kain
 100-76.3.p02.500.001	The Secretary of Defense	Relationship	RUN move 2, villains, sentence 2	goes around him entirely	100-23 Harding Kain
@@ -192,28 +203,39 @@ code	thing	concept	source	what	with
 100-32.3.p02.620.008	Chief John Whitford	Knows	RUN move 2, villains, sentence 6	Whitford asks the aide what was said about Kain and who chose the staff, and gets no answer to either. He doesn't push. He clears the floor and tells his command staff it's only the grant's paperwork.	
 100-32.3.p02.620.009	Chief John Whitford	Knows	RUN move 2, villains, sentence 7	Whitford thinks the price is fair if Tess says yes.	
 100-P1.3.p03.600.001	Korede Owolowo	Acts	RUN move 3, squad, sentence 1	waits for him to talk	100-20 Victor Hernandez
+100-21.3.p03.600.004	Leah Turner	Acts	RUN move 3, squad, sentence 1	comes from the penthouse with him, then helps out in another part of the building	100-20 Victor Hernandez
+100-21.3.p03.100.002	Leah Turner	On the page	RUN move 3, squad, sentence 1	at the community center all along	410-27 The community center, Old Caledonia
 100-P1.3.p03.100.001	Korede Owolowo	On the page	RUN move 3, squad, sentence 1	at the community center	410-27 The community center, Old Caledonia
 100-20.3.p03.100.002	Victor Hernandez	On the page	RUN move 3, squad, sentence 1	at the community center	410-27 The community center, Old Caledonia
 100-20.3.p03.240.002	Victor Hernandez	Mind	RUN move 3, squad, sentence 1	guesses wrongly that it is about the borrowed tux	100-P1 Korede Owolowo
-100-20.3.p03.600.003	Victor Hernandez	Acts	RUN move 3, squad, sentence 2	gives him rice sacks to carry and walks beside him, without asking what's wrong	100-P1 Korede Owolowo
-100-20.3.p03.600.004	Victor Hernandez	Acts	RUN move 3, squad, sentence 2	tells him he wasn't at the vigil; he was there, masked, being beaten	100-P1 Korede Owolowo
-100-20.3.p03.500.004	Victor Hernandez	Relationship	RUN move 3, squad, sentence 2	lies to him about the vigil	100-P1 Korede Owolowo
+100-20.3.p03.600.004	Victor Hernandez	Acts	RUN move 3, squad, sentence 2	gives him rice sacks to carry and walks beside him, without asking what's wrong	100-P1 Korede Owolowo
+100-20.3.p03.600.005	Victor Hernandez	Acts	RUN move 3, squad, sentence 2	tells him he wasn't at the vigil; he was there, masked, being beaten	100-P1 Korede Owolowo
+100-20.3.p03.500.005	Victor Hernandez	Relationship	RUN move 3, squad, sentence 2	lies to him about the vigil	100-P1 Korede Owolowo
 100-20.3.p03.630.001	Victor Hernandez	Setup planted	RUN move 3, squad, sentence 2	the mentoring starts on this lie, and the kid trusts him because of it; no payoff named	100-P1 Korede Owolowo
-100-20.3.p03.600.005	Victor Hernandez	Acts	RUN move 3, squad, sentence 4	teaches him how to move someone who is stuck	100-P1 Korede Owolowo
-100-P1.3.p03.600.002	Korede Owolowo	Acts	RUN move 3, squad, sentence 4	teaches him that the wall is where the police want you	100-20 Victor Hernandez
-100-P1.3.p03.600.003	Korede Owolowo	Acts	RUN move 3, squad, sentence 4	asks what you do if the person isn't stuck but won't leave; Victor has no answer	100-20 Victor Hernandez
-100-20.3.p03.500.005	Victor Hernandez	Relationship	RUN move 3, squad, sentence 4	starts mentoring him	100-P1 Korede Owolowo
-100-P1.3.p03.600.004	Korede Owolowo	Acts	RUN move 3, squad, sentence 5	says he's glad Victor wasn't there, and forgives him for missing it	100-20 Victor Hernandez
-100-P1.3.p03.500.001	Korede Owolowo	Relationship	RUN move 3, squad, sentence 5	trusts him because of the lie	100-20 Victor Hernandez
-100-20.3.p03.600.006	Victor Hernandez	Acts	RUN move 3, squad, sentence 5	says "Okay" to the rice	100-P1 Korede Owolowo
-100-20.3.p03.620.013	Victor Hernandez	Knows	RUN move 3, squad, sentence 1	Late the same day. Korede is waiting at the community center. Victor guesses it's about the borrowed tux. It isn't.	
-100-P1.3.p03.620.002	Korede Owolowo	Knows	RUN move 3, squad, sentence 1	Late the same day. Korede is waiting at the community center. Victor guesses it's about the borrowed tux. It isn't.	
-100-20.3.p03.620.014	Victor Hernandez	Knows	RUN move 3, squad, sentence 2	Victor doesn't ask what's wrong. He gives him rice sacks to carry and walks beside him. On the second trip he says, to the sacks, that he wasn't at the vigil yesterday morning and should have been. He was there, in a mask, being beaten. The front desk hears it.	
+100-P1.3.p03.600.002	Korede Owolowo	Acts	RUN move 3, squad, sentence 3	tells him he cried until he couldn't stand and has wanted out since the first march	100-20 Victor Hernandez
+100-P1.3.p03.240.001	Korede Owolowo	Mind	RUN move 3, squad, sentence 3	goes to the marches because Leta organizes them; asks if that makes him a fake	100-P2 Leta Owolowo
+100-P1.3.p03.500.001	Korede Owolowo	Relationship	RUN move 3, squad, sentence 3	goes because she organizes them	100-P2 Leta Owolowo
+100-20.3.p03.600.006	Victor Hernandez	Acts	RUN move 3, squad, sentence 3	tells him no, he isn't a fake	100-P1 Korede Owolowo
+100-20.3.p03.600.007	Victor Hernandez	Acts	RUN move 3, squad, sentence 4	teaches him how to move someone who is stuck	100-P1 Korede Owolowo
+100-P1.3.p03.600.003	Korede Owolowo	Acts	RUN move 3, squad, sentence 4	teaches him that the wall is where the police want you	100-20 Victor Hernandez
+100-P1.3.p03.600.004	Korede Owolowo	Acts	RUN move 3, squad, sentence 4	asks what you do if the person isn't stuck but won't leave; Victor has no answer	100-20 Victor Hernandez
+100-20.3.p03.500.006	Victor Hernandez	Relationship	RUN move 3, squad, sentence 4	starts mentoring him	100-P1 Korede Owolowo
+100-P1.3.p03.600.005	Korede Owolowo	Acts	RUN move 3, squad, sentence 5	says he's glad Victor wasn't there, and forgives him for missing it	100-20 Victor Hernandez
+100-P1.3.p03.500.002	Korede Owolowo	Relationship	RUN move 3, squad, sentence 5	trusts him because of the lie	100-20 Victor Hernandez
+100-20.3.p03.600.008	Victor Hernandez	Acts	RUN move 3, squad, sentence 5	says "Okay" to the rice	100-P1 Korede Owolowo
+100-P1.3.p03.600.006	Korede Owolowo	Acts	RUN move 3, squad, sentence 6	leaves and says he'll be back for the rest	100-20 Victor Hernandez
+100-20.3.p03.230.002	Victor Hernandez	Body	RUN move 3, squad, sentence 6	alone, can't lift a sack; sits down on it holding his side	
+100-20.3.p03.620.014	Victor Hernandez	Knows	RUN move 3, squad, sentence 1	Late the same day. Victor and Leah come from the penthouse together, and she goes off to help out in another part of the building. Korede is waiting. Victor guesses it's about the borrowed tux. It isn't.	
+100-P1.3.p03.620.002	Korede Owolowo	Knows	RUN move 3, squad, sentence 1	Late the same day. Victor and Leah come from the penthouse together, and she goes off to help out in another part of the building. Korede is waiting. Victor guesses it's about the borrowed tux. It isn't.	
+100-20.3.p03.620.015	Victor Hernandez	Knows	RUN move 3, squad, sentence 2	Victor doesn't ask what's wrong. He gives him rice sacks to carry and walks beside him. On the second trip he says, to the sacks, that he wasn't at the vigil yesterday morning and should have been. He was there, in a mask, being beaten. The front desk hears it.	
 100-P1.3.p03.620.003	Korede Owolowo	Knows	RUN move 3, squad, sentence 2	Victor doesn't ask what's wrong. He gives him rice sacks to carry and walks beside him. On the second trip he says, to the sacks, that he wasn't at the vigil yesterday morning and should have been. He was there, in a mask, being beaten. The front desk hears it.	
-100-20.3.p03.620.015	Victor Hernandez	Knows	RUN move 3, squad, sentence 4	Victor shows him how to move someone who's stuck. Korede tells him the wall is where the police want you, and Victor says he's right. Korede asks what you do if the person isn't stuck but just won't leave. Victor has no move for that.	
-100-P1.3.p03.620.004	Korede Owolowo	Knows	RUN move 3, squad, sentence 4	Victor shows him how to move someone who's stuck. Korede tells him the wall is where the police want you, and Victor says he's right. Korede asks what you do if the person isn't stuck but just won't leave. Victor has no move for that.	
-100-20.3.p03.620.016	Victor Hernandez	Knows	RUN move 3, squad, sentence 5	Korede says he's glad Victor wasn't there, because that's why he could come to him, and forgives him for missing it. Victor says "Okay" to the rice.	
-100-P1.3.p03.620.005	Korede Owolowo	Knows	RUN move 3, squad, sentence 5	Korede says he's glad Victor wasn't there, because that's why he could come to him, and forgives him for missing it. Victor says "Okay" to the rice.	
+100-20.3.p03.620.016	Victor Hernandez	Knows	RUN move 3, squad, sentence 3	Korede opens up: he cried until he couldn't stand, he has wanted out since the first march, and he goes because Leta organizes them. Does that make him a fake? Victor says no.	
+100-P1.3.p03.620.004	Korede Owolowo	Knows	RUN move 3, squad, sentence 3	Korede opens up: he cried until he couldn't stand, he has wanted out since the first march, and he goes because Leta organizes them. Does that make him a fake? Victor says no.	
+100-20.3.p03.620.017	Victor Hernandez	Knows	RUN move 3, squad, sentence 4	Victor shows him how to move someone who's stuck. Korede tells him the wall is where the police want you, and Victor says he's right. Korede asks what you do if the person isn't stuck but just won't leave. Victor has no move for that.	
+100-P1.3.p03.620.005	Korede Owolowo	Knows	RUN move 3, squad, sentence 4	Victor shows him how to move someone who's stuck. Korede tells him the wall is where the police want you, and Victor says he's right. Korede asks what you do if the person isn't stuck but just won't leave. Victor has no move for that.	
+100-20.3.p03.620.018	Victor Hernandez	Knows	RUN move 3, squad, sentence 5	Korede says he's glad Victor wasn't there, because that's why he could come to him, and forgives him for missing it. Victor says "Okay" to the rice.	
+100-P1.3.p03.620.006	Korede Owolowo	Knows	RUN move 3, squad, sentence 5	Korede says he's glad Victor wasn't there, because that's why he could come to him, and forgives him for missing it. Victor says "Okay" to the rice.	
+100-20.3.p03.620.019	Victor Hernandez	Knows	RUN move 3, squad, sentence 6	Korede goes and says he'll be back for the rest. Alone, Victor can't lift a sack. He sits down on it, holding his side.	
 100-76.3.p03.600.008	The Secretary of Defense	Acts	RUN move 3, villains, sentence 1	sits with him and hints that men with something on file get looked after; never mentions the pulled shift	100-P34 The police lieutenant whose shift was pulled off the hall
 100-P34.3.p03.100.001	The police lieutenant whose shift was pulled off the hall	On the page	RUN move 3, villains, sentence 1	the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot	720-P16 The chief's office swapped the police shift off the hall
 100-76.3.p03.100.002	The Secretary of Defense	On the page	RUN move 3, villains, sentence 1	after hours in the new federal office at police headquarters	
@@ -233,3 +255,55 @@ code	thing	concept	source	what	with
 100-P34.3.p03.620.002	The police lieutenant whose shift was pulled off the hall	Knows	RUN move 3, villains, sentence 2	The lieutenant brings it up himself. The next morning a staffer takes his sworn statement that the order came from the chief's office, and seals it. He doesn't like the Secretary. He signs for his pension and his safety. The statement doesn't say who gave the order, and the Secretary's name is on none of it.	
 100-P35.3.p03.620.001	The staffer who takes the lieutenant's sealed statement	Knows	RUN move 3, villains, sentence 2	The lieutenant brings it up himself. The next morning a staffer takes his sworn statement that the order came from the chief's office, and seals it. He doesn't like the Secretary. He signs for his pension and his safety. The statement doesn't say who gave the order, and the Secretary's name is on none of it.	
 100-76.3.p03.620.009	The Secretary of Defense	Knows	RUN move 3, villains, sentence 3	He gets a desk behind the federal guards. The office protects him, and his sealed statement protects the office. All anyone sees is a lieutenant carrying a box down a corridor.	
+100-21.3.p04.600.005	Leah Turner	Acts	RUN move 4, squad, sentence 1	tells him she's going to save him from Victor, and offers him a ride	100-P1 Korede Owolowo
+100-P1.3.p04.600.007	Korede Owolowo	Acts	RUN move 4, squad, sentence 1	asks her to take him to Leta	100-21 Leah Turner
+100-21.3.p04.100.003	Leah Turner	On the page	RUN move 4, squad, sentence 1	at the community center, done and ready to go	410-27 The community center, Old Caledonia
+240-P7.3.p04.100.001	Leah's old Beetle	On the page	RUN move 4, squad, sentence 2	Leah's shitty old car	
+100-20.3.p04.600.009	Victor Hernandez	Acts	RUN move 4, squad, sentence 2	jokes: out of the frying pan, into the emissions violation	100-21 Leah Turner
+100-P1.3.p04.620.007	Korede Owolowo	Knows	RUN move 4, squad, sentence 2	works out there is something between Victor and Leah, and says nothing	710-26 Victor and Leah
+100-P1.3.p04.600.008	Korede Owolowo	Acts	RUN move 4, squad, sentence 3	goes in through the car window in one move because the door sticks	240-P7 Leah's old Beetle
+240-P7.3.p04.200.001	Leah's old Beetle	Fact	RUN move 4, squad, sentence 3	the passenger door sticks and there is a rust hole in the floor on that side	
+100-P1.3.p04.500.003	Korede Owolowo	Relationship	RUN move 4, squad, sentence 3	rides with his feet up, holding the strap	100-21 Leah Turner
+100-P2.3.p04.600.002	Leta Owolowo	Acts	RUN move 4, squad, sentence 4	goes round the marchers in a church hall, thanking them for last night	
+100-P1.3.p04.600.009	Korede Owolowo	Acts	RUN move 4, squad, sentence 4	goes straight to her and doesn't tell her what he told Victor	100-P2 Leta Owolowo
+100-P1.3.p04.500.004	Korede Owolowo	Relationship	RUN move 4, squad, sentence 4	goes straight to her, and keeps from her what he told Victor	100-P2 Leta Owolowo
+100-P2.3.p04.600.003	Leta Owolowo	Acts	RUN move 4, squad, sentence 5	thanks her for the ride "and for last night", the same thanks everyone there has had	100-21 Leah Turner
+100-21.3.p04.620.013	Leah Turner	Knows	RUN move 4, squad, sentence 5	takes it that Leta remembers; Leta only hints (Joe: "she doesn't come out and say it but she hints at it")	100-P2 Leta Owolowo
+100-P2.3.p04.630.001	Leta Owolowo	Setup planted	RUN move 4, squad, sentence 5	hints that she remembers; nobody but Leah catches it	100-21 Leah Turner
+100-P2.3.p04.500.002	Leta Owolowo	Relationship	RUN move 4, squad, sentence 5	thanks her with a hint	100-21 Leah Turner
+100-P1.3.p04.200.001	Korede Owolowo	Fact	RUN move 4, squad, sentence 6	slapping rust off his jeans, he misses the hint	100-P2 Leta Owolowo
+100-21.3.p04.600.006	Leah Turner	Acts	RUN move 4, squad, sentence 6	says goodnight a little too quickly	100-P2 Leta Owolowo
+100-21.3.p04.500.003	Leah Turner	Relationship	RUN move 4, squad, sentence 6	leaves quickly after the hint	100-P2 Leta Owolowo
+100-P1.3.p04.620.008	Korede Owolowo	Knows	RUN move 4, squad, sentence 1	Leah has been at the center all along. Now she's all done and ready to go. She tells Korede she's going to save him from Victor, and asks if he needs a ride anywhere. He asks her to take him to Leta.	
+100-21.3.p04.620.014	Leah Turner	Knows	RUN move 4, squad, sentence 1	Leah has been at the center all along. Now she's all done and ready to go. She tells Korede she's going to save him from Victor, and asks if he needs a ride anywhere. He asks her to take him to Leta.	
+100-20.3.p04.620.020	Victor Hernandez	Knows	RUN move 4, squad, sentence 1	Leah has been at the center all along. Now she's all done and ready to go. She tells Korede she's going to save him from Victor, and asks if he needs a ride anywhere. He asks her to take him to Leta.	
+100-P1.3.p04.620.009	Korede Owolowo	Knows	RUN move 4, squad, sentence 2	Her shitty old Beetle. Victor's joke: out of the frying pan, into the emissions violation. Korede works out there's something between the two of them, and says nothing.	
+100-21.3.p04.620.015	Leah Turner	Knows	RUN move 4, squad, sentence 2	Her shitty old Beetle. Victor's joke: out of the frying pan, into the emissions violation. Korede works out there's something between the two of them, and says nothing.	
+100-20.3.p04.620.021	Victor Hernandez	Knows	RUN move 4, squad, sentence 2	Her shitty old Beetle. Victor's joke: out of the frying pan, into the emissions violation. Korede works out there's something between the two of them, and says nothing.	
+100-P1.3.p04.620.010	Korede Owolowo	Knows	RUN move 4, squad, sentence 3	The passenger door sticks, so he goes in through the window in one move. There's a rust hole in the floor on his side. He rides with his feet up, holding the strap.	
+100-21.3.p04.620.016	Leah Turner	Knows	RUN move 4, squad, sentence 3	The passenger door sticks, so he goes in through the window in one move. There's a rust hole in the floor on his side. He rides with his feet up, holding the strap.	
+100-P1.3.p04.620.011	Korede Owolowo	Knows	RUN move 4, squad, sentence 4	A church hall. Leta is going round the marchers, thanking them for last night. Korede goes straight to her. He doesn't tell her what he told Victor.	
+100-21.3.p04.620.017	Leah Turner	Knows	RUN move 4, squad, sentence 4	A church hall. Leta is going round the marchers, thanking them for last night. Korede goes straight to her. He doesn't tell her what he told Victor.	
+100-P2.3.p04.620.003	Leta Owolowo	Knows	RUN move 4, squad, sentence 4	A church hall. Leta is going round the marchers, thanking them for last night. Korede goes straight to her. He doesn't tell her what he told Victor.	
+100-21.3.p04.620.018	Leah Turner	Knows	RUN move 4, squad, sentence 5	Leta thanks Leah for the ride, "and for last night." Everybody there has had the same thanks. Leah's smile stays on a beat too long, and she says nothing.	
+100-P2.3.p04.620.004	Leta Owolowo	Knows	RUN move 4, squad, sentence 5	Leta thanks Leah for the ride, "and for last night." Everybody there has had the same thanks. Leah's smile stays on a beat too long, and she says nothing.	
+100-21.3.p04.620.019	Leah Turner	Knows	RUN move 4, squad, sentence 6	Korede is slapping rust off his jeans and misses it. Leah says goodnight a little too quickly.	
+100-P2.3.p04.620.005	Leta Owolowo	Knows	RUN move 4, squad, sentence 6	Korede is slapping rust off his jeans and misses it. Leah says goodnight a little too quickly.	
+100-76.3.p04.600.010	The Secretary of Defense	Acts	RUN move 4, villains, sentence 1	calls her on the direct line and brings up the frightened crowd at the march	100-55 Director Harriet Bourn
+100-76.3.p04.600.011	The Secretary of Defense	Acts	RUN move 4, villains, sentence 2	implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it	100-55 Director Harriet Bourn
+520-5.3.p04.200.001	CADENS	Fact	RUN move 4, villains, sentence 2	the Secretary as good as announces he may shut it before he leaves office	100-76 The Secretary of Defense
+100-76.3.p04.500.004	The Secretary of Defense	Relationship	RUN move 4, villains, sentence 2	threatens her agency	100-55 Director Harriet Bourn
+100-55.3.p04.600.001	Director Harriet Bourn	Acts	RUN move 4, villains, sentence 3	confirms nothing, asks for it in writing, and asks how many were hurt	100-76 The Secretary of Defense
+100-55.3.p04.500.001	Director Harriet Bourn	Relationship	RUN move 4, villains, sentence 3	gives him nothing	100-76 The Secretary of Defense
+100-76.3.p04.600.012	The Secretary of Defense	Acts	RUN move 4, villains, sentence 3	won't put it in writing	100-55 Director Harriet Bourn
+100-76.3.p04.620.010	The Secretary of Defense	Knows	RUN move 4, villains, sentence 3	hears that the crowd troubles her too	100-55 Director Harriet Bourn
+100-56.3.p04.600.001	Colonel Bentley Mack	Acts	RUN move 4, villains, sentence 3	is in the room and hears it all	100-55 Director Harriet Bourn
+100-76.3.p04.240.002	The Secretary of Defense	Mind	RUN move 4, villains, sentence 4	struck by what fear did to thousands of people with nobody giving an order; thinks it was a crowd panicking	
+100-76.3.p04.200.001	The Secretary of Defense	Fact	RUN move 4, villains, sentence 4	doesn't know Eidolon exists	195-P4 Eidolon
+100-76.3.p04.620.011	The Secretary of Defense	Knows	RUN move 4, villains, sentence 1	The Secretary calls Bourn himself, on the direct line only he has. He asks after her agency and brings up the frightened crowd at the march.	
+100-55.3.p04.620.001	Director Harriet Bourn	Knows	RUN move 4, villains, sentence 1	The Secretary calls Bourn himself, on the direct line only he has. He asks after her agency and brings up the frightened crowd at the march.	
+100-76.3.p04.620.012	The Secretary of Defense	Knows	RUN move 4, villains, sentence 2	He implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office. He means to hint, and as good as announces it.	
+100-55.3.p04.620.002	Director Harriet Bourn	Knows	RUN move 4, villains, sentence 2	He implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office. He means to hint, and as good as announces it.	
+100-76.3.p04.620.013	The Secretary of Defense	Knows	RUN move 4, villains, sentence 3	Bourn confirms nothing and asks for it in writing. He won't. She asks how many were hurt, and he hears that the crowd troubles her too. Mack is in the room and hears it all.	
+100-55.3.p04.620.003	Director Harriet Bourn	Knows	RUN move 4, villains, sentence 3	Bourn confirms nothing and asks for it in writing. He won't. She asks how many were hurt, and he hears that the crowd troubles her too. Mack is in the room and hears it all.	
+100-76.3.p04.620.014	The Secretary of Defense	Knows	RUN move 4, villains, sentence 4	He's struck by what fear did to thousands of people with nobody giving an order. He thinks it was a crowd panicking.	

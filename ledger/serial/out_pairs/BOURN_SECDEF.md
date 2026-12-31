@@ -9,6 +9,15 @@ On record between the two themselves: 0 lines from Book 1's pages, 4 from Joe's 
 - B-0591 (changed in part by B-0592): The secretary wants to get rid of CADENS, her agency. Joe: "SecDef wants to get rid of CADENS because..."
 - B-0540 (about the first draft, no longer standing): First draft: the secretary suspends her agency. Joe answered "ratify" to wording put to him.
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 4, villains, sentence 1: The Secretary of Defense calls her on the direct line and brings up the frightened crowd at the march
+- (not ratified) RUN move 4, villains, sentence 2: The Secretary of Defense implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it
+- (not ratified) RUN move 4, villains, sentence 2: The Secretary of Defense threatens her agency
+- (not ratified) RUN move 4, villains, sentence 3: Director Harriet Bourn confirms nothing, asks for it in writing, and asks how many were hurt
+- (not ratified) RUN move 4, villains, sentence 3: Director Harriet Bourn gives him nothing
+- (not ratified) RUN move 4, villains, sentence 3: The Secretary of Defense won't put it in writing
+
 ## The Book 3 test run only. NOT the book, not counted
 
 - TEST move 1, villains, sentence 2: The Secretary of Defense calls her on the direct channel, later than meant to

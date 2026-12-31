@@ -97,8 +97,8 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
    Known by: Ruth, Ahdia, Tess, Victor, Leah, Ben.
 6. So how did she do the truck, if she was asleep? She is confused and says it wasn't her. Victor takes it for one more lie, and none of them believe her. It was the true answer.
    Known by: Ruth, Ahdia, Tess, Victor, Leah, Ben.
-7. ~~Leah tells Victor to sit down, he can't even stand up straight. He snaps at her in front of everyone.~~
-   WITHDRAWN: Joe, B-0831: "No. He doesn't snap at her." New wording is coming
+7. Leah tells Victor to sit down, he can't even stand up straight. He makes a joke of it that nobody laughs at, and sits.
+   Known by: Ruth, Ahdia, Tess, Victor, Leah, Ben.
 8. Tess defends her a little: she did the same thing, and Ruth got hurt. Ruth counters: one bad call on one night, owned the next day, against months of "Fine" while they covered for her.
    Known by: Ruth, Ahdia, Tess, Victor, Leah, Ben.
 9. A whole march saw their faces. Ruth thinks people that frightened keep the feeling and lose the details. Tess reminds them she blinded every camera. Nobody is sure, so masks stay on.
@@ -143,6 +143,11 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
 | 100-12.3.p02.500.002 | Ahdia Bacchus | Relationship | still trusts them | 510-1 The Go Squad |
 | 100-20.3.p02.500.002 | Victor Hernandez | Relationship | takes her answer for one more lie | 100-12 Ahdia Bacchus |
 | 100-P9.3.p02.630.001 | Diana (Ahdia Prime) | Setup planted | Ahdia's true answer, that the truck wasn't her, is not believed | 100-12 Ahdia Bacchus |
+| 100-21.3.p02.600.002 | Leah Turner | Acts | tells him to sit down, he can't stand up straight | 100-20 Victor Hernandez |
+| 100-21.3.p02.500.002 | Leah Turner | Relationship | tells him to sit down | 100-20 Victor Hernandez |
+| 100-20.3.p02.600.003 | Victor Hernandez | Acts | makes a joke nobody laughs at, and sits | 100-21 Leah Turner |
+| 100-20.3.p02.500.003 | Victor Hernandez | Relationship | sits because she is the one asking | 100-21 Leah Turner |
+| 100-20.3.p02.230.001 | Victor Hernandez | Body | can't stand up straight |  |
 | 100-19.3.p02.600.004 | Tess Whitford | Acts | defends her a little: she did the same thing, and Ruth got hurt | 100-12 Ahdia Bacchus |
 | 100-19.3.p02.500.005 | Tess Whitford | Relationship | defends her a little | 100-12 Ahdia Bacchus |
 | 100-2.3.p02.600.005 | Ruth Carter | Acts | counters: one bad call owned the next day, against months of "Fine" | 100-19 Tess Whitford |
@@ -153,10 +158,10 @@ Story time T5.2910.010 (provisional, not on the timeline). Cleared: quality boar
 | 510-1.3.p02.200.001 | The Go Squad | Fact | a whole march saw their faces; nobody is sure they are in the clear, so masks stay on |  |
 | 100-19.3.p02.600.006 | Tess Whitford | Acts | isn't going to dinner and isn't answering him | 100-32 Chief John Whitford |
 | 100-19.3.p02.500.006 | Tess Whitford | Relationship | not answering him, on dinner or the board seat | 100-32 Chief John Whitford |
-| 100-21.3.p02.600.002 | Leah Turner | Acts | turns off the news about the police board | 100-19 Tess Whitford |
+| 100-21.3.p02.600.003 | Leah Turner | Acts | turns off the news about the police board | 100-19 Tess Whitford |
 | 510-1.3.p02.500.002 | The Go Squad | Relationship | back her by being the family she wants; nobody makes anything of the seat | 100-19 Tess Whitford |
 | 100-20.3.p02.240.001 | Victor Hernandez | Mind | likes Leta a little less for wanting Tess at the ball, and says nothing | 100-P2 Leta Owolowo |
-| 100-20.3.p02.500.003 | Victor Hernandez | Relationship | likes her a little less for wanting Tess at the ball | 100-P2 Leta Owolowo |
+| 100-20.3.p02.500.004 | Victor Hernandez | Relationship | likes her a little less for wanting Tess at the ball | 100-P2 Leta Owolowo |
 | 100-16.3.p02.240.001 | Ben Bukowski | Mind | thinks the dictators are getting off easy | 730-P3 The disappearing dictators |
 | 100-2.3.p02.600.006 | Ruth Carter | Acts | presses him afterward about what's on his mind | 100-16 Ben Bukowski |
 | 100-16.3.p02.600.001 | Ben Bukowski | Acts | shrugs, then gives her the Barrett line | 100-2 Ruth Carter |
@@ -203,36 +208,44 @@ Story time T5.2920.010 (provisional, not on the timeline). Cleared: quality boar
 
 Story time T5.2910.020 (provisional, not on the timeline). Cleared: cleared by Joe after reading it (B-0827: "Move 3 is cleared"); Joe answered none of the raters' notes and did not say ratified; late the same day as the penthouse meeting.
 
-1. Late the same day. Korede is waiting at the community center. Victor guesses it's about the borrowed tux. It isn't.
+1. Late the same day. Victor and Leah come from the penthouse together, and she goes off to help out in another part of the building. Korede is waiting. Victor guesses it's about the borrowed tux. It isn't.
    Known by: Victor, Korede.
 2. Victor doesn't ask what's wrong. He gives him rice sacks to carry and walks beside him. On the second trip he says, to the sacks, that he wasn't at the vigil yesterday morning and should have been. He was there, in a mask, being beaten. The front desk hears it.
    Known by: Victor, Korede.
-3. ~~He tells him he bit someone's head off this morning. Korede opens up: he cried until he couldn't stand, he has wanted out since the first march, and he goes because Leta organizes them. Does that make him a fake? Victor says no.~~
-   WITHDRAWN: Joe, B-0831: Victor doesn't snap at Leah, so he has nothing to tell Korede about it. New wording is coming
+3. Korede opens up: he cried until he couldn't stand, he has wanted out since the first march, and he goes because Leta organizes them. Does that make him a fake? Victor says no.
+   Known by: Victor, Korede.
 4. Victor shows him how to move someone who's stuck. Korede tells him the wall is where the police want you, and Victor says he's right. Korede asks what you do if the person isn't stuck but just won't leave. Victor has no move for that.
    Known by: Victor, Korede.
 5. Korede says he's glad Victor wasn't there, because that's why he could come to him, and forgives him for missing it. Victor says "Okay" to the rice.
    Known by: Victor, Korede.
-6. ~~Korede goes and says he'll be back for the rest. Alone, Victor can't lift a sack. He starts a message to Leah and doesn't send it.~~
-   WITHDRAWN: Joe, B-0831: Victor doesn't snap at Leah, so there is no message to start. New wording is coming
+6. Korede goes and says he'll be back for the rest. Alone, Victor can't lift a sack. He sits down on it, holding his side.
+   Known by: Victor.
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
 | 100-P1.3.p03.600.001 | Korede Owolowo | Acts | waits for him to talk | 100-20 Victor Hernandez |
+| 100-21.3.p03.600.004 | Leah Turner | Acts | comes from the penthouse with him, then helps out in another part of the building | 100-20 Victor Hernandez |
+| 100-21.3.p03.100.002 | Leah Turner | On the page | at the community center all along | 410-27 The community center, Old Caledonia |
 | 100-P1.3.p03.100.001 | Korede Owolowo | On the page | at the community center | 410-27 The community center, Old Caledonia |
 | 100-20.3.p03.100.002 | Victor Hernandez | On the page | at the community center | 410-27 The community center, Old Caledonia |
 | 100-20.3.p03.240.002 | Victor Hernandez | Mind | guesses wrongly that it is about the borrowed tux | 100-P1 Korede Owolowo |
-| 100-20.3.p03.600.003 | Victor Hernandez | Acts | gives him rice sacks to carry and walks beside him, without asking what's wrong | 100-P1 Korede Owolowo |
-| 100-20.3.p03.600.004 | Victor Hernandez | Acts | tells him he wasn't at the vigil; he was there, masked, being beaten | 100-P1 Korede Owolowo |
-| 100-20.3.p03.500.004 | Victor Hernandez | Relationship | lies to him about the vigil | 100-P1 Korede Owolowo |
+| 100-20.3.p03.600.004 | Victor Hernandez | Acts | gives him rice sacks to carry and walks beside him, without asking what's wrong | 100-P1 Korede Owolowo |
+| 100-20.3.p03.600.005 | Victor Hernandez | Acts | tells him he wasn't at the vigil; he was there, masked, being beaten | 100-P1 Korede Owolowo |
+| 100-20.3.p03.500.005 | Victor Hernandez | Relationship | lies to him about the vigil | 100-P1 Korede Owolowo |
 | 100-20.3.p03.630.001 | Victor Hernandez | Setup planted | the mentoring starts on this lie, and the kid trusts him because of it; no payoff named | 100-P1 Korede Owolowo |
-| 100-20.3.p03.600.005 | Victor Hernandez | Acts | teaches him how to move someone who is stuck | 100-P1 Korede Owolowo |
-| 100-P1.3.p03.600.002 | Korede Owolowo | Acts | teaches him that the wall is where the police want you | 100-20 Victor Hernandez |
-| 100-P1.3.p03.600.003 | Korede Owolowo | Acts | asks what you do if the person isn't stuck but won't leave; Victor has no answer | 100-20 Victor Hernandez |
-| 100-20.3.p03.500.005 | Victor Hernandez | Relationship | starts mentoring him | 100-P1 Korede Owolowo |
-| 100-P1.3.p03.600.004 | Korede Owolowo | Acts | says he's glad Victor wasn't there, and forgives him for missing it | 100-20 Victor Hernandez |
-| 100-P1.3.p03.500.001 | Korede Owolowo | Relationship | trusts him because of the lie | 100-20 Victor Hernandez |
-| 100-20.3.p03.600.006 | Victor Hernandez | Acts | says "Okay" to the rice | 100-P1 Korede Owolowo |
+| 100-P1.3.p03.600.002 | Korede Owolowo | Acts | tells him he cried until he couldn't stand and has wanted out since the first march | 100-20 Victor Hernandez |
+| 100-P1.3.p03.240.001 | Korede Owolowo | Mind | goes to the marches because Leta organizes them; asks if that makes him a fake | 100-P2 Leta Owolowo |
+| 100-P1.3.p03.500.001 | Korede Owolowo | Relationship | goes because she organizes them | 100-P2 Leta Owolowo |
+| 100-20.3.p03.600.006 | Victor Hernandez | Acts | tells him no, he isn't a fake | 100-P1 Korede Owolowo |
+| 100-20.3.p03.600.007 | Victor Hernandez | Acts | teaches him how to move someone who is stuck | 100-P1 Korede Owolowo |
+| 100-P1.3.p03.600.003 | Korede Owolowo | Acts | teaches him that the wall is where the police want you | 100-20 Victor Hernandez |
+| 100-P1.3.p03.600.004 | Korede Owolowo | Acts | asks what you do if the person isn't stuck but won't leave; Victor has no answer | 100-20 Victor Hernandez |
+| 100-20.3.p03.500.006 | Victor Hernandez | Relationship | starts mentoring him | 100-P1 Korede Owolowo |
+| 100-P1.3.p03.600.005 | Korede Owolowo | Acts | says he's glad Victor wasn't there, and forgives him for missing it | 100-20 Victor Hernandez |
+| 100-P1.3.p03.500.002 | Korede Owolowo | Relationship | trusts him because of the lie | 100-20 Victor Hernandez |
+| 100-20.3.p03.600.008 | Victor Hernandez | Acts | says "Okay" to the rice | 100-P1 Korede Owolowo |
+| 100-P1.3.p03.600.006 | Korede Owolowo | Acts | leaves and says he'll be back for the rest | 100-20 Victor Hernandez |
+| 100-20.3.p03.230.002 | Victor Hernandez | Body | alone, can't lift a sack; sits down on it holding his side |  |
 
 ## Move 3, villains: cleared, not ratified
 
@@ -261,7 +274,73 @@ Story time T5.2920.020 (provisional, not on the timeline). Cleared: stands under
 | 720-P16.3.p03.200.001 | The chief's office swapped the police shift off the hall | Fact | the lieutenant whose shift was pulled swears to where the order came from | 100-76 The Secretary of Defense |
 | 100-76.3.p03.630.002 | The Secretary of Defense | Setup planted | the sealed statement stays in the office (the fills file: he holds something that would hurt Whitford first) | 100-32 Chief John Whitford |
 
+## Move 4, squad: cleared, not ratified
+
+Story time T5.2910.030 (provisional, not on the timeline). Cleared: passed the board; Joe: "it passed, no? Move onto 5" (B-0834), not ratified; the same evening, straight after the talk at the community center.
+
+1. Leah has been at the center all along. Now she's all done and ready to go. She tells Korede she's going to save him from Victor, and asks if he needs a ride anywhere. He asks her to take him to Leta.
+   Known by: Korede, Leah, Victor.
+2. Her shitty old Beetle. Victor's joke: out of the frying pan, into the emissions violation. Korede works out there's something between the two of them, and says nothing.
+   Known by: Korede, Leah, Victor.
+3. The passenger door sticks, so he goes in through the window in one move. There's a rust hole in the floor on his side. He rides with his feet up, holding the strap.
+   Known by: Korede, Leah.
+4. A church hall. Leta is going round the marchers, thanking them for last night. Korede goes straight to her. He doesn't tell her what he told Victor.
+   Known by: Korede, Leah, Leta.
+5. Leta thanks Leah for the ride, "and for last night." Everybody there has had the same thanks. Leah's smile stays on a beat too long, and she says nothing.
+   Known by: Leah, Leta.
+6. Korede is slapping rust off his jeans and misses it. Leah says goodnight a little too quickly.
+   Known by: Leah, Leta.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-21.3.p04.600.005 | Leah Turner | Acts | tells him she's going to save him from Victor, and offers him a ride | 100-P1 Korede Owolowo |
+| 100-P1.3.p04.600.007 | Korede Owolowo | Acts | asks her to take him to Leta | 100-21 Leah Turner |
+| 100-21.3.p04.100.003 | Leah Turner | On the page | at the community center, done and ready to go | 410-27 The community center, Old Caledonia |
+| 240-P7.3.p04.100.001 | Leah's old Beetle | On the page | Leah's shitty old car |  |
+| 100-20.3.p04.600.009 | Victor Hernandez | Acts | jokes: out of the frying pan, into the emissions violation | 100-21 Leah Turner |
+| 100-P1.3.p04.620.007 | Korede Owolowo | Knows | works out there is something between Victor and Leah, and says nothing | 710-26 Victor and Leah |
+| 100-P1.3.p04.600.008 | Korede Owolowo | Acts | goes in through the car window in one move because the door sticks | 240-P7 Leah's old Beetle |
+| 240-P7.3.p04.200.001 | Leah's old Beetle | Fact | the passenger door sticks and there is a rust hole in the floor on that side |  |
+| 100-P1.3.p04.500.003 | Korede Owolowo | Relationship | rides with his feet up, holding the strap | 100-21 Leah Turner |
+| 100-P2.3.p04.600.002 | Leta Owolowo | Acts | goes round the marchers in a church hall, thanking them for last night |  |
+| 100-P1.3.p04.600.009 | Korede Owolowo | Acts | goes straight to her and doesn't tell her what he told Victor | 100-P2 Leta Owolowo |
+| 100-P1.3.p04.500.004 | Korede Owolowo | Relationship | goes straight to her, and keeps from her what he told Victor | 100-P2 Leta Owolowo |
+| 100-P2.3.p04.600.003 | Leta Owolowo | Acts | thanks her for the ride "and for last night", the same thanks everyone there has had | 100-21 Leah Turner |
+| 100-21.3.p04.620.013 | Leah Turner | Knows | takes it that Leta remembers; Leta only hints (Joe: "she doesn't come out and say it but she hints at it") | 100-P2 Leta Owolowo |
+| 100-P2.3.p04.630.001 | Leta Owolowo | Setup planted | hints that she remembers; nobody but Leah catches it | 100-21 Leah Turner |
+| 100-P2.3.p04.500.002 | Leta Owolowo | Relationship | thanks her with a hint | 100-21 Leah Turner |
+| 100-P1.3.p04.200.001 | Korede Owolowo | Fact | slapping rust off his jeans, he misses the hint | 100-P2 Leta Owolowo |
+| 100-21.3.p04.600.006 | Leah Turner | Acts | says goodnight a little too quickly | 100-P2 Leta Owolowo |
+| 100-21.3.p04.500.003 | Leah Turner | Relationship | leaves quickly after the hint | 100-P2 Leta Owolowo |
+
+## Move 4, villains: cleared, not ratified
+
+Story time T5.2920.030 (provisional, not on the timeline). Cleared: passed the board; Joe: "it passed, no? Move onto 5" (B-0834), not ratified; the march is still fresh.
+
+1. The Secretary calls Bourn himself, on the direct line only he has. He asks after her agency and brings up the frightened crowd at the march.
+   Known by: Secretary of Defense, Bourn.
+2. He implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office. He means to hint, and as good as announces it.
+   Known by: Secretary of Defense, Bourn.
+3. Bourn confirms nothing and asks for it in writing. He won't. She asks how many were hurt, and he hears that the crowd troubles her too. Mack is in the room and hears it all.
+   Known by: Secretary of Defense, Bourn.
+4. He's struck by what fear did to thousands of people with nobody giving an order. He thinks it was a crowd panicking.
+   Known by: Secretary of Defense.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-76.3.p04.600.010 | The Secretary of Defense | Acts | calls her on the direct line and brings up the frightened crowd at the march | 100-55 Director Harriet Bourn |
+| 100-76.3.p04.600.011 | The Secretary of Defense | Acts | implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it | 100-55 Director Harriet Bourn |
+| 520-5.3.p04.200.001 | CADENS | Fact | the Secretary as good as announces he may shut it before he leaves office | 100-76 The Secretary of Defense |
+| 100-76.3.p04.500.004 | The Secretary of Defense | Relationship | threatens her agency | 100-55 Director Harriet Bourn |
+| 100-55.3.p04.600.001 | Director Harriet Bourn | Acts | confirms nothing, asks for it in writing, and asks how many were hurt | 100-76 The Secretary of Defense |
+| 100-55.3.p04.500.001 | Director Harriet Bourn | Relationship | gives him nothing | 100-76 The Secretary of Defense |
+| 100-76.3.p04.600.012 | The Secretary of Defense | Acts | won't put it in writing | 100-55 Director Harriet Bourn |
+| 100-76.3.p04.620.010 | The Secretary of Defense | Knows | hears that the crowd troubles her too | 100-55 Director Harriet Bourn |
+| 100-56.3.p04.600.001 | Colonel Bentley Mack | Acts | is in the room and hears it all | 100-55 Director Harriet Bourn |
+| 100-76.3.p04.240.002 | The Secretary of Defense | Mind | struck by what fear did to thousands of people with nobody giving an order; thinks it was a crowd panicking |  |
+| 100-76.3.p04.200.001 | The Secretary of Defense | Fact | doesn't know Eidolon exists | 195-P4 Eidolon |
+
 ## Not coded
 
-- Move 4, squad: written, not coded yet (coded when the Book 3 thread sends it).
-- Move 4, villains: written, not coded yet (coded when the Book 3 thread sends it).
+- Move 5, squad: written, not coded yet (coded when the Book 3 thread sends it).
+- Move 5, villains: written, not coded yet (coded when the Book 3 thread sends it).

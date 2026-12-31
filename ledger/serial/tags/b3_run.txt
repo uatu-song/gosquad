@@ -75,8 +75,8 @@ cleared 3 | T5.2910.010 | quality board 7.5, on Joe's rulings B-0804 to B-0825; 
 3.6 diana setup | Ahdia's true answer, that the truck wasn't her, is not believed | ahdia
 3.7 leah act | tells him to sit down, he can't stand up straight | victor
 3.7 leah bond | tells him to sit down | victor
-3.7 victor act | snaps at her in front of everyone | leah
-3.7 victor bond | snaps at her in front of everyone | leah
+3.7 victor act | makes a joke nobody laughs at, and sits | leah
+3.7 victor bond | sits because she is the one asking | leah
 3.7 victor body | can't stand up straight
 3.8 tess act | defends her a little: she did the same thing, and Ruth got hurt | ahdia
 3.8 tess bond | defends her a little | ahdia
@@ -114,6 +114,8 @@ cleared 4 | T5.2920.010 | quality board 7.2; stands under B-0803, not ratified; 
 4.7 whitford bond | would pay the price for her yes | tess
 cleared 5 | T5.2910.020 | cleared by Joe after reading it (B-0827: "Move 3 is cleared"); Joe answered none of the raters' notes and did not say ratified; late the same day as the penthouse meeting
 5.1 korede act | waits for him to talk | victor
+5.1 leah act | comes from the penthouse with him, then helps out in another part of the building | victor
+5.1 leah on | at the community center all along | commcenter
 5.1 korede on | at the community center | commcenter
 5.1 victor on | at the community center | commcenter
 5.1 victor feel | guesses wrongly that it is about the borrowed tux | korede
@@ -121,7 +123,6 @@ cleared 5 | T5.2910.020 | cleared by Joe after reading it (B-0827: "Move 3 is cl
 5.2 victor act | tells him he wasn't at the vigil; he was there, masked, being beaten | korede
 5.2 victor bond | lies to him about the vigil | korede
 5.2 victor setup | the mentoring starts on this lie, and the kid trusts him because of it; no payoff named | korede
-5.3 victor act | tells him he bit someone's head off this morning | korede
 5.3 korede act | tells him he cried until he couldn't stand and has wanted out since the first march | victor
 5.3 korede feel | goes to the marches because Leta organizes them; asks if that makes him a fake | leta
 5.3 korede bond | goes because she organizes them | leta
@@ -134,9 +135,7 @@ cleared 5 | T5.2910.020 | cleared by Joe after reading it (B-0827: "Move 3 is cl
 5.5 korede bond | trusts him because of the lie | victor
 5.5 victor act | says "Okay" to the rice | korede
 5.6 korede act | leaves and says he'll be back for the rest | victor
-5.6 victor body | alone, can't lift a sack
-5.6 victor act | starts a message to her and doesn't send it | leah
-5.6 victor bond | can't send her the message he starts | leah
+5.6 victor body | alone, can't lift a sack; sits down on it holding his side
 cleared 6 | T5.2920.020 | stands under B-0803, not read by Joe and not ratified; an evening and the next morning, once the federal office is in
 6.1 secdef act | sits with him and hints that men with something on file get looked after; never mentions the pulled shift | lieutenant
 6.1 lieutenant on | the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot | shiftswap
@@ -151,6 +150,35 @@ cleared 6 | T5.2920.020 | stands under B-0803, not read by Joe and not ratified;
 6.3 ccpd fact | the lieutenant now has a desk behind the federal guards; all anyone sees is a man carrying a box
 6.2 shiftswap fact | the lieutenant whose shift was pulled swears to where the order came from | secdef
 6.3 secdef setup | the sealed statement stays in the office (the fills file: he holds something that would hurt Whitford first) | whitford
-withdrawn 3.7 | Joe, B-0831: "No. He doesn't snap at her." New wording is coming
-withdrawn 5.3 | Joe, B-0831: Victor doesn't snap at Leah, so he has nothing to tell Korede about it. New wording is coming
-withdrawn 5.6 | Joe, B-0831: Victor doesn't snap at Leah, so there is no message to start. New wording is coming
+cleared 7 | T5.2910.030 | passed the board; Joe: "it passed, no? Move onto 5" (B-0834), not ratified; the same evening, straight after the talk at the community center
+7.1 leah act | tells him she's going to save him from Victor, and offers him a ride | korede
+7.1 korede act | asks her to take him to Leta | leah
+7.1 leah on | at the community center, done and ready to go | commcenter
+7.2 beetle on | Leah's shitty old car
+7.2 victor act | jokes: out of the frying pan, into the emissions violation | leah
+7.2 korede know | works out there is something between Victor and Leah, and says nothing | victorleah
+7.3 korede act | goes in through the car window in one move because the door sticks | beetle
+7.3 beetle fact | the passenger door sticks and there is a rust hole in the floor on that side
+7.3 korede bond | rides with his feet up, holding the strap | leah
+7.4 leta act | goes round the marchers in a church hall, thanking them for last night
+7.4 korede act | goes straight to her and doesn't tell her what he told Victor | leta
+7.4 korede bond | goes straight to her, and keeps from her what he told Victor | leta
+7.5 leta act | thanks her for the ride "and for last night", the same thanks everyone there has had | leah
+7.5 leah know | takes it that Leta remembers; Leta only hints (Joe: "she doesn't come out and say it but she hints at it") | leta
+7.5 leta setup | hints that she remembers; nobody but Leah catches it | leah
+7.5 leta bond | thanks her with a hint | leah
+7.6 korede fact | slapping rust off his jeans, he misses the hint | leta
+7.6 leah act | says goodnight a little too quickly | leta
+7.6 leah bond | leaves quickly after the hint | leta
+cleared 8 | T5.2920.030 | passed the board; Joe: "it passed, no? Move onto 5" (B-0834), not ratified; the march is still fresh
+8.1 secdef act | calls her on the direct line and brings up the frightened crowd at the march | bourn
+8.2 secdef act | implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office; means to hint and as good as announces it | bourn
+8.2 cadens fact | the Secretary as good as announces he may shut it before he leaves office | secdef
+8.2 secdef bond | threatens her agency | bourn
+8.3 bourn act | confirms nothing, asks for it in writing, and asks how many were hurt | secdef
+8.3 bourn bond | gives him nothing | secdef
+8.3 secdef act | won't put it in writing | bourn
+8.3 secdef know | hears that the crowd troubles her too | bourn
+8.3 mack act | is in the room and hears it all | bourn
+8.4 secdef feel | struck by what fear did to thousands of people with nobody giving an order; thinks it was a crowd panicking
+8.4 secdef fact | doesn't know Eidolon exists | eidolon

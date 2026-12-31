@@ -34,6 +34,12 @@ On record between the two themselves: 0 lines from Book 1's pages, 6 from Joe's 
 - [Book 3] B-0399 (series): Her death completes his radicalization. Joe: "This is low-key character defining for him. He slowly gets radicalized, rendered complete when his sister is killed. but this is the slow simmer of rage he builds below the surface."
 - [Book 3] B-0826 (changed in part by B-0832): He is taken to her, and is none the wiser about her hint. Joe: "Let's say because the move before had Victor talking to Korede, Leah appears and says she's going to "save him from Victor" and asks if he needs a ride anywhere. She drives a shitty old Beetle so Victor's joke is somethi..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 3, squad, sentence 3: Korede Owolowo goes because she organizes them
+- (not ratified) RUN move 4, squad, sentence 4: Korede Owolowo goes straight to her and doesn't tell her what he told Victor
+- (not ratified) RUN move 4, squad, sentence 4: Korede Owolowo goes straight to her, and keeps from her what he told Victor
+
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 01:542: RL-0163, Korede Owolowo's side: Korede is Leta's younger brother.

@@ -140,6 +140,15 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 - [Book 3] B-0831: Victor does not snap at her. Joe: ""He doesn't say sorry for that morning, and she doesn't ask." ?? / No. He doesn't snap at her. What the fuck."
 - [Book 3] B-0832: She comes with him from the penthouse to the community center and is there all along. Joe: "Also, let's make it so sthat Leah was at the community center all along, coming with Victor from the penthouse meeting. She does community service work (idk) while she let's the boys talk. Then she's all done, ready to g..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 2, squad, sentence 7: Leah Turner tells him to sit down, he can't stand up straight
+- (not ratified) RUN move 2, squad, sentence 7: Leah Turner tells him to sit down
+- (not ratified) RUN move 2, squad, sentence 7: Victor Hernandez makes a joke nobody laughs at, and sits
+- (not ratified) RUN move 2, squad, sentence 7: Victor Hernandez sits because she is the one asking
+- (not ratified) RUN move 3, squad, sentence 1: Leah Turner comes from the penthouse with him, then helps out in another part of the building
+- (not ratified) RUN move 4, squad, sentence 2: Victor Hernandez jokes: out of the frying pan, into the emissions violation
+
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 01:784: RL-0157, Leah Turner's side: She carries his weight; he lets her, which scares her. Hands held twice.

@@ -11,6 +11,13 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] B-0124 (series, changed in part by B-0782): Leah goes down in the riot in which Leta is killed. Joe: "Leah is incapacitated in the riot that leta is killed, saving korede."
 - [Book 3] B-0826 (changed in part by B-0832): When Leah brings Korede to her, Leta hints that she remembers; what she remembers is not confirmed by Joe. Joe: "Let's say because the move before had Victor talking to Korede, Leah appears and says she's going to "save him from Victor" and asks if he needs a ride anywhere. She drives a shitty old Beetle so Victor's joke is somethi..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 4, squad, sentence 5: Leta Owolowo thanks her for the ride "and for last night", the same thanks everyone there has had
+- (not ratified) RUN move 4, squad, sentence 5: Leta Owolowo thanks her with a hint
+- (not ratified) RUN move 4, squad, sentence 6: Leah Turner says goodnight a little too quickly
+- (not ratified) RUN move 4, squad, sentence 6: Leah Turner leaves quickly after the hint
+
 ## The old 19-chapter Book 2 draft, since set aside
 
 - 10:171: RL-0191, Leah Turner's side: Wants to support Leta and is uncomfortable doing it in public.

@@ -22,3 +22,9 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 - [Book 3] B-0826 (changed in part by B-0832): She offers him a ride in her Beetle and takes him to Leta. Joe: "Let's say because the move before had Victor talking to Korede, Leah appears and says she's going to "save him from Victor" and asks if he needs a ride anywhere. She drives a shitty old Beetle so Victor's joke is somethi..."
 - [Book 3] B-0832: She lets the boys talk, then offers him a ride. Joe: "Also, let's make it so sthat Leah was at the community center all along, coming with Victor from the penthouse meeting. She does community service work (idk) while she let's the boys talk. Then she's all done, ready to g..."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 4, squad, sentence 1: Leah Turner tells him she's going to save him from Victor, and offers him a ride
+- (not ratified) RUN move 4, squad, sentence 1: Korede Owolowo asks her to take him to Leta
+- (not ratified) RUN move 4, squad, sentence 3: Korede Owolowo rides with his feet up, holding the strap
+
