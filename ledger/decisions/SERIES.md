@@ -795,3 +795,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Korede is a mechanic, or at least that is how Joe imagined him. The rest of the message (Ahdia needing mechanical help on the MCC, the trailer line) is Joe thinking aloud about move 7, squad, and Joe called it thin; not ruled.
 
 **Filed:** ARCS:CHR-KOREDE
+
+## 2026-12-31: Ruth probably no longer works as a clinician (B-0850)
+
+**Joe, verbatim:** "She probably doesn't work anymore. She doesn't need to, now that she's basically being funded by Ahdia and CADENS"
+
+**Ruled:** Ruth probably doesn't work as an ER doctor anymore. She doesn't need to, now that she is basically being funded by Ahdia and CADENS. (Joe's 'probably'.)
+
+**Filed:** ARCS:CHR-RUTH

@@ -1057,3 +1057,67 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Setting for move 7, squad (7 d3). Korede needs a place to stay: no parents, it is just him and Leta. Leah, who lives at the penthouse, invites him when they are last together to come over whenever he wants. He takes her up on it sooner than she expects and no one is home. The TV won't play anything but is blinking or signaling. He fixes it, and it is Bourn and Ryu expecting Ahdia. An awkward moment built for cringe and laughs, which also continues seeding Korede's Go Squad membership, not in this book, longer down the line.
 
 **Filed:** ARCS:CHR-KOREDE
+
+## 2026-12-31: Move 8, squad: the truck night talk, Diana as its unnamed cause (B-0843)
+
+**Joe, verbatim:** "move 8--the question is to justify Diana in this scene and the trick being she's not mentioned in the narrative. Maybe they're finally talking about the truck night and how they all suddenly got their powers back. So in that way Diana is mentioned but she doesn't DO anything"
+
+**Ruled:** For move 8, squad (8 Nd2), Joe's maybe: the squad are finally talking about the truck night and how they all suddenly got their powers back. Diana is in the scene only that way: she is what they are talking about without knowing it, she is not named in the narrative, and she does not do anything in this scene. Where, when and who is talking are not given yet.
+
+**Filed:** ARCS:CHR-DIANA
+
+## 2026-12-31: Move 8, squad: starts with Ryu's awkward flirting, interrupted (B-0844)
+
+**Joe, verbatim:** "I think since Ryu is involved, it could start with an intimate moment between the two of them (obviously not overt and mostly awkward flirting) that gets interrupted by the others. The temptation is the penthouse but I think it should be somewhere more dynamic, somehow. I'm open to some creativity here."
+
+**Ruled:** Move 8, squad could start with an intimate moment between Ryu and Ahdia (Claude's reading of 'the two of them'), not overt and mostly awkward flirting, that gets interrupted by the others. Not the penthouse: somewhere more dynamic. Joe is open to some creativity on where.
+
+**Filed:** ARCS:CHR-RYU; amends B-0843
+
+## 2026-12-31: Move 8, squad: at the place of the truck night (B-0845)
+
+**Joe, verbatim:** "One makes the most sense, I guess."
+
+**Ruled:** Of Claude's three places for move 8, squad, Joe picked the first: the place where the truck night happened. Claude's wording of it, not Joe's: Ryu goes back to take readings and Ahdia turns up; the others arrive; standing on the spot, they finally talk about the truck night.
+
+**Filed:** ARCS:CHR-RYU; amends B-0844
+
+## 2026-12-31: Leta's concern: the issues won't trend forever (B-0846)
+
+**Joe, verbatim:** "Leta's concern: the issues won't trend forever. It's popular now to be socially just. Then it will become an easy punching bag again. She's determined not to let that happen; she pays for it. Webb kills her eventually as we know."
+
+**Ruled:** Leta's concern in Book 3: the issues won't trend forever. It is popular now to be socially just; then it will become an easy punching bag again. She is determined not to let that happen, and she pays for it. Webb kills her eventually (B-0783).
+
+**Filed:** ARCS:CHR-LETA
+
+## 2026-12-31: Move 9, squad: Leta, Webb reinstated, has anyone seen Tess (B-0847)
+
+**Joe, verbatim:** "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows why they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since the truck night and she thinks Tess is avoiding her. Tess is."
+
+**Ruled:** Move 9, squad (9 f4): Leta's concern (B-0846) is what she is pushing here. They are discussing the fact that Webb is being reinstated and that they can't stop fighting. Leta says she knows 'why they are' (Joe's words; whether this means who they are is being asked) and that she needs them more than ever. She asks if anyone has seen Tess: she hasn't seen her since the truck night and thinks Tess is avoiding her. Tess is.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-0846
+
+## 2026-12-31: Move 9, squad: Leta says she knows who they are (B-0848)
+
+**Joe, verbatim:** "Yeah. They're discussing the fact that Webb is being reinstated and that they can't stop fighting. She says she knows who they are and she needs them more than ever. And has anyone seen Tess? She hasn't seen her since the truck night and she thinks Tess is avoiding her. Tess is."
+
+**Ruled:** Joe edited the message: Leta says she knows WHO they are, and she needs them more than ever. Rest as B-0847: they are discussing that Webb is being reinstated and that they can't stop fighting; she asks if anyone has seen Tess, whom she hasn't seen since the truck night and thinks is avoiding her; Tess is. Changes B-0396 (Leta did not know who the squad are) and goes past move 4's hint: here she says it.
+
+**Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-0847
+
+## 2026-12-31: Seed Isaiah's involvement in the fusion reactor (B-0849)
+
+**Joe, verbatim:** "We should honestly discuss Isaiah Bradley more. We need to seed his involvement in the fusion reactor"
+
+**Ruled:** Book 3 should discuss Isaiah more, and needs to seed his involvement in the fusion reactor. Joe wrote 'Isaiah Bradley'; the pages and earlier rulings have Isaiah Bennett (B-0134); being confirmed. What his involvement in the reactor is has not been said.
+
+**Filed:** book-level
+
+## 2026-12-31: Move 9, squad: Leta invites them to a pool hall (B-0851)
+
+**Joe, verbatim:** "idk. she invites them to a pool hall"
+
+**Ruled:** Place for move 9, squad: Leta invites them to a pool hall. (Joe's 'idk'.)
+
+**Filed:** ARCS:CHR-LETA; amends B-0848
