@@ -2266,3 +2266,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** With the body, Eidolon can still possess the mist: a sentient, invisible vessel that emanates from him. So the earlier holding places stand again on this basis: the bodiless moving camera (move 20), the mist on the drone recording and the vapor plan (move 23). Whether the 'forms' destroyed at 16 and 27 are mist or body is not stated.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0597
+
+## 2026-12-30: Eidolon's body: largely stationary; what the vessel affords (B-0601)
+
+**Joe, verbatim:** "We can keep most of the "mist" scenes intact. Let's say he remains largely stationary, almost unmoving. Just because they were given a human vessel, doesnt mean they behave like a human. All it affords is speech and an eventual physical appearance to have a showdown against."
+
+**Ruled:** Most of the mist scenes stay intact. In his human vessel Eidolon remains largely stationary, almost unmoving; a human vessel does not mean he behaves like a human. All the vessel affords is speech, and an eventual physical appearance to have a showdown against. SETUP: the body exists and is still; PAYOFF: the physical showdown (move not placed). With speech available, the need for communication without words (B-0564) and Ryu's interface (B-0565, B-0584) is not withdrawn here; how they fit is open.
+
+**Filed:** ARCS:CHR-EIDOLON; amends B-0600
