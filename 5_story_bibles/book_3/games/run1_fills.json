@@ -752,7 +752,7 @@
     ]
    ],
    [
-    "Victor doesn't ask what's wrong. He gives him rice sacks to carry and walks beside him. On the second trip he says, to the sacks, that he wasn't there and should have been. He was there, in a mask, being beaten. The front desk hears it.",
+    "Victor doesn't ask what's wrong. He gives him rice sacks to carry and walks beside him. On the second trip he says, to the sacks, that he wasn't at the vigil yesterday morning and should have been. He was there, in a mask, being beaten. The front desk hears it.",
     "Nerve low, notice high.",
     [
      "Victor",
@@ -801,12 +801,54 @@
    "\"this can be the start of a mentoring relationship between them\""
   ],
   "open": [
-   "Wrong day: the crying and Victor's beating were at the courthouse vigil yesterday morning, not last night's march.",
-   "Tess was beside Korede at the vigil too, and isn't mentioned.",
+   "Tess went to the vigil with Korede and Leta and left them there. When Victor asks who was next to him, Korede only says Leta.",
    "Korede is a Go Squad fan and doesn't bring them up; no reason is given.",
    "None of Korede's slow rage shows.",
    "Korede asks if he's a fake of the one man in the room who is faking, and it doesn't land on Victor.",
    "The unsent \"sorry\" at the end is worn."
+  ]
+ },
+ "6": {
+  "fixed": "A second piece comes up beside the first, and together they hold the middle. The best move they had. A thinking move.",
+  "beat": [
+   [
+    "The Secretary, after hours in his new office at police headquarters, sees the police lieutenant whose whole shift was pulled off the convention hall the afternoon Geneva Windrow was shot.",
+    "Nerve high, timing high. Book 2: the shift was pulled by the chief's office.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "The man swears a statement that the order came from the chief's office, and it is sealed. He doesn't like the Secretary. He signs for his pension and his safety. The statement doesn't say who gave the order.",
+    "Charisma low, skill a little low.",
+    [
+     "Secretary of Defense"
+    ]
+   ],
+   [
+    "He gets a desk behind the federal guards. The office protects him, and his sealed statement protects the office. All anyone sees is a lieutenant carrying a box down a corridor.",
+    "The board: two pieces side by side hold the middle. Notice a little low, cost low.",
+    [
+     "Secretary of Defense"
+    ]
+   ]
+  ],
+  "rests_on": "The shift pulled by the chief's office in Book 2, and the oversight office at move 2.",
+  "rests_why": "Book 2, and move 2.",
+  "honors_to": "The Secretary holds something that would hurt Whitford first.",
+  "honors_to_why": "The board: at 9 this piece makes the first capture of the game, and at 10 it is taken back.",
+  "present": [],
+  "rulings": [
+   "\"Serviceable for now is good and we'll tweak retroactively as needed.\""
+  ],
+  "open": [
+   "The Secretary goes himself and asks out loud. In Book 1 he only implies, and keeps his name off things.",
+   "Why would he collect something that hurts Whitford, his one friend, and how does it protect him from Kain?"
+  ],
+  "later": [
+   "How did the Secretary learn the shift was pulled?",
+   "At 9 this piece takes one of the squad's. Nothing points the lieutenant or his statement at them yet.",
+   "A third quiet foothold in the same building would be a repeat."
   ]
  }
 }
