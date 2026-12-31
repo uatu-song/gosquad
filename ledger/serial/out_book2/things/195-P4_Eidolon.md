@@ -42,7 +42,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 195-P4.2.r00.640.002 | ruling B-0168 | Pays off | "neutralized by Ahdia's dictator show" (named by Joe) (happens in Book 3) |  |
 
-## Rulings (61)
+## Rulings (64)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -107,6 +107,9 @@ Beats and rulings, not finished pages.
 | 195-P4.2.r00.900.059 | B-0545 | Ruled | Joe confirms (correcting Claude, who had offered the vapor plan for that role): what 'seems to work until Eidolon pivots' is the unmasking, done so that the people have nothing to fear from them. The vapor plan (B-0544) is a separate thing. | Ruth Carter, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Eidolon as a mist, what FAERIS can detect |
 | 195-P4.2.r23.900.060 | B-0550 | Ruled | They go with an untested idea of a plan (treat Eidolon as a vapor), because that is the best they have got. SETUP: an untested plan. PAYOFF: what happens when they try it at the march (27 on); not laid out. | The Go Squad, The march, Eidolon as a mist, what FAERIS can detect, Event: The squad guess that Eidolon is a vapor and can be dealt with like one |
 | 195-P4.2.r00.900.061 | B-0554 | Ruled | Ryu has been forgotten in the back half and must be accounted for: if CADENS is that compromised (Eidolon inside it, operatives infected, moves 19-20 on), Ryu would be impacted. How he is impacted is not decided. | Dr. Ryu Matsuda, CADENS |
+| 195-P4.2.r00.900.062 | B-0559, changed in part by B-0560 | Ruled | Kain knows about Eidolon, and he does not care that the protesters and generally the whole city will be affected by it. The purpose is to drum up votes: he is running a fear campaign. (Joe wrote 'he either doesn't care'; the second half of the either was not given.) MOTIVE for Kain in Book 2: a frightened city votes for him. | Harding Kain, The marchers |
+| 195-P4.2.r00.900.063 | B-0560, open, not chosen | Ruled | OPEN, Joe's three possibilities for how Kain stands to Eidolon (completes the 'either' of B-0559): (1) Kain does not care what Eidolon does to the city; (2) Kain is working together with Eidolon; (3) the boss, Bellatrix, has too many chefs in the kitchen, and the two of them, Kain and Eidolon, are competing against each other a bit. None chosen yet. | Harding Kain, Bellatrix |
+| 195-P4.2.r00.900.064 | B-0561 | Ruled | Kain and Eidolon both want Ahdia because Bellatrix wants Ahdia. She is the big prize for Bellatrix, and for Eidolon and Kain by proxy. MOTIVE for both antagonists in Book 2, alongside Kain's fear campaign (B-0559) and whichever of the three Kain/Eidolon possibilities is chosen (B-0560). | Harding Kain, Ahdia Bacchus, Bellatrix |
 
 ## Ratified PROVISIONALLY, expected to change, counted apart (5)
 

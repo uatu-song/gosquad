@@ -18,7 +18,7 @@ Beats and rulings, not finished pages.
 | 195-8.2.b00.600.004 | tearing 9 | Acts | holds out a scrap of fear and waits |  |
 | 195-8.2.b00.800.002 | tearing 9 | Theme | she waits until it feeds | Power without oversight |
 
-## Rulings (43)
+## Rulings (45)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -33,35 +33,37 @@ Beats and rulings, not finished pages.
 | 195-8.2.r00.900.009 | B-0287, changed in part by B-0309 | Ruled | The ten tearing shots (Bellatrix tears the fear fragment out of the whole being; Eidolon's origin) are ratified. The tearing is its own chapter, no part of chapter 4. It sits after Geneva is shot; chapter number not set. Shots: BEATS_FEAR_RESPONSE.md. | Eidolon, Geneva Windrow, The whole being Eidolon is torn from, Geneva's assassination, The tearing: Eidolon's origin |
 | 195-8.2.r00.900.010 | B-0310 | Ruled | The tearing happens before the book's events (it is the prologue). It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. This replaces the working reading that the tearing itself happens after Geneva's death; the rest of that ruling (Geneva was Bellatrix's avatar; she then backs Kain) stands. | Eidolon, Harding Kain, Geneva Windrow, Geneva's assassination, The tearing: Eidolon's origin |
 | 195-8.2.r00.900.011 | B-0311 | Ruled | Both stand: the brief poetic prologue (under a page), and the ten-shot tearing chapter used right after Geneva is shot, as the full telling (shots 1-8 what already happened, 9-10 the deployment). To be massaged into place when the book gets there. This reverses 'replace' from B-0309. | Eidolon, Geneva Windrow, Geneva's assassination, The tearing: Eidolon's origin |
-| 195-8.2.r00.900.012 | AR-0816, series | Ruled | Her core across the series: confusion, trauma and loss with no guidance. |  |
-| 195-8.2.r00.900.013 | AR-0817, series | Ruled | Returns as Geneva to remake the world for her children, and fails with each utopia. | Geneva Windrow |
-| 195-8.2.r00.900.014 | CF-0755, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima). | Naima Bacchus, The Conclave |
-| 195-8.2.r00.900.015 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Firas Bacchus, Ahdia Bacchus |
-| 195-8.2.r00.900.016 | CF-0758, series | Ruled | Bellatrix was Naima. Diana does not know. | Naima Bacchus, Diana (Ahdia Prime) |
-| 195-8.2.r00.900.017 | CF-0759, series | Ruled | Geneva Windrow is Bellatrix's second human avatar. | Geneva Windrow |
-| 195-8.2.r00.900.018 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Harding Kain |
-| 195-8.2.r00.900.019 | CF-0761, series | Ruled | Bellatrix's puppet. | Harding Kain |
-| 195-8.2.r00.900.020 | CF-0762, series | Ruled | Deeply confused; making sense of trauma and loss with no guidance in human emotion. |  |
-| 195-8.2.r00.900.021 | CF-0773, series | Ruled | Parenthood marked him too, differently from Bellatrix. | Faraz Bacchus |
-| 195-8.2.r00.900.022 | MC-0017, series | Ruled | Bellatrix will not go back earlier than the recall, or the children would not be hers. | Time travel and timeline erasure |
-| 195-8.2.r00.900.023 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Harding Kain |
-| 195-8.2.r00.900.024 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, Ahdia Bacchus, TRIOMF, TRIOMF and what Kain runs through it, everything, The mini sun |
-| 195-8.2.r00.900.025 | OG-0015, series | Ruled | Bellatrix wants the conditions for a Conclave to emerge on Earth. | The Conclave |
-| 195-8.2.r00.900.026 | LC-0018, series | Ruled | The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun. | The mini sun, TRIOMF, TRIOMF and what Kain runs through it, everything |
-| 195-8.2.r00.900.027 | PW-0007, series | Ruled | Will not go back earlier than the recall. | Time travel and timeline erasure |
-| 195-8.2.r00.900.028 | PW-0008, series | Ruled | Can take a new human avatar (Geneva). | Human avatars of the superior beings, Geneva Windrow |
-| 195-8.2.r00.900.029 | RL-0203, series | Ruled | Her mother, which Diana does not know. | Diana (Ahdia Prime) |
-| 195-8.2.r00.900.030 | RL-0205, series | Ruled | Marked by being her parent, in a different way than Bellatrix is. | Faraz Bacchus, Ahdia Bacchus |
-| 195-8.2.r00.900.031 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Geneva Windrow, Geneva's assassination |
-| 195-8.2.r00.900.032 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Geneva Windrow, The Conclave, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
-| 195-8.2.r00.900.033 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Geneva Windrow, Diana (Ahdia Prime), Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again |
-| 195-8.2.r00.900.034 | TM-0015, series | Ruled | Bellatrix's aim in each: reshape the world into one her children could enjoy. It fails each time. |  |
-| 195-8.2.r00.900.035 | K-0510, series | Ruled | READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled. | Geneva is Bellatrix, Ahdia Bacchus, Diana (Ahdia Prime) |
-| 195-8.2.r00.900.036 | K-0511, series | Ruled | CHR-AHDIA-PRIME: does-not-know. When Bellatrix reveals herself as Geneva in the last utopia, she holds back that she was Naima | Diana (Ahdia Prime), Bellatrix is Naima, Naima Bacchus, Geneva Windrow |
-| 195-8.2.r00.900.037 | T-0639, series | Ruled | Faraz and Naima are two superior beings sent to Earth by the conclave in human avatars. Naima is Bellatrix. | The parents' disappearance in Montana, Faraz Bacchus, Naima Bacchus, The Conclave |
-| 195-8.2.r00.900.038 | T-0647, series | Ruled | The utopias are Bellatrix's attempts, as Geneva, at a world for her children. | Utopia iterations, Geneva Windrow |
-| 195-8.2.r00.900.039 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Geneva's assassination, Geneva Windrow |
-| 195-8.2.r00.900.040 | T-0673, series | Ruled | Bellatrix can change anything after the recall, timeline to timeline. Events before the shooting are 'negotiable'. | Bellatrix returns as Geneva |
-| 195-8.2.r00.900.041 | Y-0069, series | Ruled | The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to | Faraz Bacchus, Naima Bacchus, Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to |
-| 195-8.2.r00.900.042 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Ahdia Bacchus, Geneva Windrow, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
-| 195-8.2.r00.900.043 | Y-0071, series | Ruled | Between the recall and the shooting, Bellatrix can change events from one timeline to the next | Event: The years Bellatrix can change from one timeline to the next |
+| 195-8.2.r00.900.012 | B-0560, open, not chosen | Ruled | OPEN, Joe's three possibilities for how Kain stands to Eidolon (completes the 'either' of B-0559): (1) Kain does not care what Eidolon does to the city; (2) Kain is working together with Eidolon; (3) the boss, Bellatrix, has too many chefs in the kitchen, and the two of them, Kain and Eidolon, are competing against each other a bit. None chosen yet. | Harding Kain, Eidolon |
+| 195-8.2.r00.900.013 | B-0561 | Ruled | Kain and Eidolon both want Ahdia because Bellatrix wants Ahdia. She is the big prize for Bellatrix, and for Eidolon and Kain by proxy. MOTIVE for both antagonists in Book 2, alongside Kain's fear campaign (B-0559) and whichever of the three Kain/Eidolon possibilities is chosen (B-0560). | Harding Kain, Eidolon, Ahdia Bacchus |
+| 195-8.2.r00.900.014 | AR-0816, series | Ruled | Her core across the series: confusion, trauma and loss with no guidance. |  |
+| 195-8.2.r00.900.015 | AR-0817, series | Ruled | Returns as Geneva to remake the world for her children, and fails with each utopia. | Geneva Windrow |
+| 195-8.2.r00.900.016 | CF-0755, series | Ruled | A superior being sent to Earth by the Conclave as an infiltrator in a human avatar (Naima). | Naima Bacchus, The Conclave |
+| 195-8.2.r00.900.017 | CF-0757, series | Ruled | Bellatrix's first human avatar; mother of Ahdia and Firas; recalled with no explanation to the children. | Naima Bacchus, Firas Bacchus, Ahdia Bacchus |
+| 195-8.2.r00.900.018 | CF-0758, series | Ruled | Bellatrix was Naima. Diana does not know. | Naima Bacchus, Diana (Ahdia Prime) |
+| 195-8.2.r00.900.019 | CF-0759, series | Ruled | Geneva Windrow is Bellatrix's second human avatar. | Geneva Windrow |
+| 195-8.2.r00.900.020 | CF-0760, series | Ruled | Mastermind behind Book 1; Kain is her puppet. | Harding Kain |
+| 195-8.2.r00.900.021 | CF-0761, series | Ruled | Bellatrix's puppet. | Harding Kain |
+| 195-8.2.r00.900.022 | CF-0762, series | Ruled | Deeply confused; making sense of trauma and loss with no guidance in human emotion. |  |
+| 195-8.2.r00.900.023 | CF-0773, series | Ruled | Parenthood marked him too, differently from Bellatrix. | Faraz Bacchus |
+| 195-8.2.r00.900.024 | MC-0017, series | Ruled | Bellatrix will not go back earlier than the recall, or the children would not be hers. | Time travel and timeline erasure |
+| 195-8.2.r00.900.025 | MC-0024, series | Ruled | Why Bellatrix gives Kain the clones is open. | Kain has copies of himself, Harding Kain |
+| 195-8.2.r00.900.026 | MC-0040, series | Ruled | Joe (fuzzy, as a question): by the end of Book 4 Ahdia is stranded in The Between; Bellatrix emerges from a rift caused by a TRIOMF-funded mini-sun. | The Between, Ahdia Bacchus, TRIOMF, TRIOMF and what Kain runs through it, everything, The mini sun |
+| 195-8.2.r00.900.027 | OG-0015, series | Ruled | Bellatrix wants the conditions for a Conclave to emerge on Earth. | The Conclave |
+| 195-8.2.r00.900.028 | LC-0018, series | Ruled | The rift Bellatrix emerges from is caused by a TRIOMF-funded mini-sun. | The mini sun, TRIOMF, TRIOMF and what Kain runs through it, everything |
+| 195-8.2.r00.900.029 | PW-0007, series | Ruled | Will not go back earlier than the recall. | Time travel and timeline erasure |
+| 195-8.2.r00.900.030 | PW-0008, series | Ruled | Can take a new human avatar (Geneva). | Human avatars of the superior beings, Geneva Windrow |
+| 195-8.2.r00.900.031 | RL-0203, series | Ruled | Her mother, which Diana does not know. | Diana (Ahdia Prime) |
+| 195-8.2.r00.900.032 | RL-0205, series | Ruled | Marked by being her parent, in a different way than Bellatrix is. | Faraz Bacchus, Ahdia Bacchus |
+| 195-8.2.r00.900.033 | TM-0003, series | Ruled | Geneva's assassination was not Bellatrix's plan. | Geneva Windrow, Geneva's assassination |
+| 195-8.2.r00.900.034 | TM-0004, series | Ruled | Bellatrix first returns as Geneva here, against the Conclave's wishes. | Geneva Windrow, The Conclave, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 195-8.2.r00.900.035 | TM-0008, series | Ruled | In the last utopia, before Diana jumps again, Bellatrix reveals herself. This is where the reader learns Geneva was Bellatrix. | Geneva Windrow, Diana (Ahdia Prime), Event: Fourth timeline: Bellatrix reveals herself, and Diana jumps again |
+| 195-8.2.r00.900.036 | TM-0015, series | Ruled | Bellatrix's aim in each: reshape the world into one her children could enjoy. It fails each time. |  |
+| 195-8.2.r00.900.037 | K-0510, series | Ruled | READER: learns. Told through Diana's history: in the third utopia (the Ahdia-4 timeline), before Diana jumps to ours, Bellatrix reveals herself. Which book carries it is not placed. WHAT she says is not ruled. | Geneva is Bellatrix, Ahdia Bacchus, Diana (Ahdia Prime) |
+| 195-8.2.r00.900.038 | K-0511, series | Ruled | CHR-AHDIA-PRIME: does-not-know. When Bellatrix reveals herself as Geneva in the last utopia, she holds back that she was Naima | Diana (Ahdia Prime), Bellatrix is Naima, Naima Bacchus, Geneva Windrow |
+| 195-8.2.r00.900.039 | T-0639, series | Ruled | Faraz and Naima are two superior beings sent to Earth by the conclave in human avatars. Naima is Bellatrix. | The parents' disappearance in Montana, Faraz Bacchus, Naima Bacchus, The Conclave |
+| 195-8.2.r00.900.040 | T-0647, series | Ruled | The utopias are Bellatrix's attempts, as Geneva, at a world for her children. | Utopia iterations, Geneva Windrow |
+| 195-8.2.r00.900.041 | T-0672, series | Ruled | Bellatrix did not plan Geneva's death. Who did is open. | Geneva's assassination, Geneva Windrow |
+| 195-8.2.r00.900.042 | T-0673, series | Ruled | Bellatrix can change anything after the recall, timeline to timeline. Events before the shooting are 'negotiable'. | Bellatrix returns as Geneva |
+| 195-8.2.r00.900.043 | Y-0069, series | Ruled | The recall: Faraz and Naima are taken back, leaving the children; this is the earliest point Bellatrix will ever return to | Faraz Bacchus, Naima Bacchus, Event: The recall: Faraz and Naima are taken back; the earliest point Bellatrix ever returns to |
+| 195-8.2.r00.900.044 | Y-0070, series | Ruled | After the recall: Bellatrix returns in a new avatar, Geneva Windrow, a teenager a few years older than Ahdia | Ahdia Bacchus, Geneva Windrow, Event: Bellatrix returns as Geneva Windrow, a teenager a few years older than Ahdia |
+| 195-8.2.r00.900.045 | Y-0071, series | Ruled | Between the recall and the shooting, Bellatrix can change events from one timeline to the next | Event: The years Bellatrix can change from one timeline to the next |
