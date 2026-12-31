@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the first draft (not ratified) (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Beats and rulings, not finished pages.
 | 410-P11.2.b00.610.005 | move 19 4 | Used | the rooftop left empty, nothing watching the building |  |
 | 410-P11.2.b00.610.006 | move 21 3 | Used | the rooflines |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (5)
+## First draft, only holding a place, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

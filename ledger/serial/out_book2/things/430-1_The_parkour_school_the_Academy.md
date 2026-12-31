@@ -2,13 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the first draft (not ratified) (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 430-1.2.b00.610.001 | move 19 14 | Used | on one of the blocks |  |
 
-## Rulings (13)
+## Rulings (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,8 +25,9 @@ Beats and rulings, not finished pages.
 | 430-1.2.r23.900.011 | B-0551, changed in part by B-0552 | Ruled | The squad should all be at the parkour academy, not the penthouse, for these proceedings (the comparing of notes, the recording, the plan, read as moves 23 and 24). The whiteboard, like they would if Firas were still there. Consequences in the proposed shots (Claude's): the drone brings them over from the penthouse; after Ruth disbands them the others leave on the plan and Ruth is left in the Academy, where the dagger is (move 25); Leah stays there with her. Read by Claude as the PAYOFF of the shuttered Academy planted at move 9 (B-0360, B-0361). | Firas Bacchus, Ruth Carter, The Go Squad, Ahdia's penthouse, Parkour and freerunning, Leah Turner, The dagger on Firas's filing cabinet, Disbanding the squad, The Academy whiteboard, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does |
 | 430-1.2.r23.900.012 | B-0552, changed in part by B-0553 | Ruled | Leah is at the penthouse, not at the parkour academy, while the others compare notes and plan (moves 23 and 24). So the four at the Academy are Tess, Victor, Ben and Ruth, and Ruth is left there alone when the other three go. Ruth's injection of Leah (off page, B-0501) therefore happens at the penthouse. | Leah Turner, Ruth Carter, Ahdia's penthouse, Parkour and freerunning, Ben Bukowski, Tess Whitford, Victor Hernandez, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does |
 | 430-1.2.r23.900.013 | B-0553, part of it a maybe | Ruled | Leah's injuries are a knee injury and a face contusion; she is not on death's door, just unable to move. MAYBE (not settled): it makes sense that she is at the parkour academy with the rest of the team for moves 23 and 24 after all, instead of at the penthouse (B-0552). The proposed shots are written with her at the Academy, marked as a maybe. That Ruth would otherwise have to go back to the penthouse to inject her is not a big deal either way. | Leah Turner, Ruth Carter, Ahdia's penthouse, Parkour and freerunning, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead, Event: Ruth tells the squad what Jericho told her about Eidolon, and Tess plays the recording; from here Tess, Victor, Ben and Ruth know its name and what it does |
+| 430-1.2.r23.900.014 | B-0566 | Ruled | Ryu is to be assigned a triplet set of pieces (he has one so far, the White b-pawn, B-0216); which pieces is not yet chosen. In Joe's mind Ryu has locked himself down in his lab (his state once CADENS is compromised, B-0554). During the planning at the parkour academy (move 23) someone can say: "Does anyone know where Ahdia's [slang for love interest] is?" (speaker and the slang word not set). | Dr. Ryu Matsuda, Ahdia Bacchus, Parkour and freerunning, CADENS |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (8)
+## First draft, only holding a place, counted apart (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

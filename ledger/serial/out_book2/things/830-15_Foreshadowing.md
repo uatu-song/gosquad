@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (20)
+## In the first draft (not ratified) (20)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ Beats and rulings, not finished pages.
 | 830-15.2.b00.650.019 | move 20 8a | Occurs | something that he didn't expect her to see |  |
 | 830-15.2.b00.650.020 | tearing 7 | Occurs | every dog starts barking at once |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (7)
+## First draft, only holding a place, counted apart (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

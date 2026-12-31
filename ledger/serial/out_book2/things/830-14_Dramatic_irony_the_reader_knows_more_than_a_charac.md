@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (32)
+## In the first draft (not ratified) (32)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ Beats and rulings, not finished pages.
 | 830-14.2.b00.650.031 | move 22 9 | Occurs | does not understand what she is looking at |  |
 | 830-14.2.b00.650.032 | move 22 10 | Occurs | the same television nobody is watching |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (5)
+## First draft, only holding a place, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

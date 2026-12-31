@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (10)
+## In the first draft (not ratified) (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ Beats and rulings, not finished pages.
 | 810-18.2.b00.800.009 | move 21 7 | Theme | they do not use what they have | Victor Hernandez, Ben Bukowski |
 | 810-18.2.b00.800.010 | move 21 10 | Theme | she leaves the two she loves to save two of hers | Tess Whitford |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

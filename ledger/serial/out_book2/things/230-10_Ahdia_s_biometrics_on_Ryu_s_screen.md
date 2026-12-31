@@ -2,14 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the first draft (not ratified) (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 230-10.2.b04.610.001 | treatment 4 | Used |  |  |
 | 230-10.2.b00.610.002 | hall afterward 8 | Used |  |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (11)
+## In the first draft (not ratified) (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ Beats and rulings, not finished pages.
 | 810-19.2.b00.800.010 | tearing 6 | Theme | sorts a living thing without anger | Bellatrix |
 | 810-19.2.b00.800.011 | tearing 9 | Theme | she waits until it feeds | Bellatrix |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

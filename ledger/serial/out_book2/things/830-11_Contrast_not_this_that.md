@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (8)
+## In the first draft (not ratified) (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Beats and rulings, not finished pages.
 | 830-11.2.b00.650.007 | rewind 5 | Occurs | At the speed anyone runs |  |
 | 830-11.2.b00.650.008 | tearing 6 | Occurs | She isn't angry and it isn't a fight |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

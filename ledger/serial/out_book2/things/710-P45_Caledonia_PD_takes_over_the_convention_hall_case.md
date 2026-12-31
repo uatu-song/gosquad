@@ -2,14 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the first draft (not ratified) (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 710-P45.2.b00.610.001 | move 13 1 | Used | the hall under guard |  |
 | 710-P45.2.b00.610.002 | move 13 4 | Used |  |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (30)
+## In the first draft (not ratified) (30)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ Beats and rulings, not finished pages.
 | 810-4.2.b00.800.029 | move 21 1 | Theme | she says yes and tells her nothing | Tess Whitford |
 | 810-4.2.b00.800.030 | move 22 2 | Theme | the door she does not knock on | Ruth Carter |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## First draft, only holding a place, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

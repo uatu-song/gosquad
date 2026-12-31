@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the first draft (not ratified) (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ Beats and rulings, not finished pages.
 | 630-2.2.b00.650.004 | move 13 5 | Occurs | runs the line again, harder than anyone | Tess Whitford |
 | 630-2.2.b00.650.005 | move 19 5 | Occurs | running to keep the feed | Tess Whitford |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

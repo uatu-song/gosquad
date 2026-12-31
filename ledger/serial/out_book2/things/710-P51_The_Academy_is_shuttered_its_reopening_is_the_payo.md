@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the first draft (not ratified) (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Beats and rulings, not finished pages.
 | 710-P51.2.r00.900.003 | B-0362 | Ruled | Ruth leads the squad to the shuttered Parkour Academy to bring them back to their roots, and also to face their demons. It is her showing her leadership when all she is doing is what she feels is the right thing to do. They train there. | Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, What makes for good leadership |
 | 710-P51.2.r00.900.004 | B-0364 | Ruled | The Parkour Academy scene needs to show, not tell, as much about Firas as it can: pictures, and the dagger mentioned in Book 1 (which is still on the Book 1 pages: on the filing cabinet inside his office door, 12:121 and 12:179). | Firas Bacchus, The parkour school (the Academy), Parkour and freerunning, The dagger on Firas's filing cabinet, The Academy shows who Firas was |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

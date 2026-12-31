@@ -2,13 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the first draft (not ratified) (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 410-26.2.b03.610.001 | debate 7 | Used |  |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## First draft, only holding a place, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

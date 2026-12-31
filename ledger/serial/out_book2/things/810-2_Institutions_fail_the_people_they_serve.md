@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (12)
+## In the first draft (not ratified) (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ Beats and rulings, not finished pages.
 | 810-2.2.b00.800.011 | move 18 8 | Theme | cannot explain it | Chief John Whitford |
 | 810-2.2.b00.800.012 | move 21 4 | Theme | they stand and do nothing | TRIOMF Security, the private security outfit Kain's foundation hires |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

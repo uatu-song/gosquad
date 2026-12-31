@@ -10,7 +10,7 @@ Beats and rulings, not finished pages.
 | 100-134.2.r00.900.002 | B-0375, changed in part by B-0376 | Ruled | The three are not met all at once. Howitzer is Overseer's second. Greyhound and Mercury are operatives Ruth runs into separately while moving through the base. | Ruth Carter, Director Harriet Bourn, Howitzer, CADENS operative, Greyhound, CADENS operative, The Overseer is Bourn |
 | 100-134.2.r00.900.003 | B-0376 | Ruled | Ruth runs into Greyhound and Mercury at whatever work they do on the base, for example quartermaster or surveillance. The jobs are loose examples; which is whose is not set. | Ruth Carter, Greyhound, CADENS operative |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

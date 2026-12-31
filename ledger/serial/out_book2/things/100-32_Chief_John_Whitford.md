@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (56)
+## In the first draft (not ratified) (56)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -80,7 +80,7 @@ Beats and rulings, not finished pages.
 | 100-32.2.r00.900.011 | B-0529 | Ruled | Approved by Joe (worded by Claude): at move 24 the enemy does not take the win because they simply cannot see it. No new drone power: they do not know who the squad are or where they live, so Ruth is beaten somewhere they cannot find, as a woman they have never seen unmasked. It stacks with B-0528 (blind to how close they are, the SecDef and Whitford make their own move instead of backing Kain). SETUP: the secret identity is what saves them at 24. PAYOFF: it is exactly what Ruth asks them to give up at the unmasking (B-0491). | Harding Kain, Ruth Carter, The Go Squad, The Secretary of Defense, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Event: The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning |
 | 100-32.2.r24.900.012 | B-0558 | Ruled | What puts the protesters in harm's way at the end: Kain gets Chief Whitford to agree to extreme measures against them. Kain's line (Joe's, verbatim, 'death with' read as 'dealt with'): "Whitford, I'm going to be president. you'll have a friend in the oval office. But these protesters. They're bad for business. We need them death with. Permanently." This is the danger the squad go out to face (B-0557). Where the scene sits and how the squad learn of it are not decided. | Harding Kain, The Go Squad, The marchers, Event: Kain gets Whitford to agree to extreme measures against the protesters |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (6)
+## First draft, only holding a place, counted apart (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

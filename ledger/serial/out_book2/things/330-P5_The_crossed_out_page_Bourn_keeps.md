@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (9)
+## In the first draft (not ratified) (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Beats and rulings, not finished pages.
 | 330-P5.2.b00.610.005 | hall afterward 6 | Used | inside her jacket | Director Harriet Bourn |
 | 330-P5.2.b00.635.002 | hall afterward 6 | Setup returns | "The crossed-out page is on the floor" |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

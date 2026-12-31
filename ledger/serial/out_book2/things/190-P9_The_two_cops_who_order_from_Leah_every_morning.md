@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## First draft, only holding a place, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

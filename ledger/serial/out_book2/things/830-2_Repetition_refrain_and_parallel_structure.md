@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (23)
+## In the first draft (not ratified) (23)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ Beats and rulings, not finished pages.
 | 830-2.2.b00.650.022 | tearing 1 | Occurs | No ground and no sky |  |
 | 830-2.2.b00.650.023 | tearing 9 | Occurs | It refuses. She waits. It feeds |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## First draft, only holding a place, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

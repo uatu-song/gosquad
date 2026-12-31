@@ -10,7 +10,7 @@ Beats and rulings, not finished pages.
 | 710-P107.2.r00.640.001 | ruling B-0119 | Pays off | "credited by everyone, doubting herself" (named by Joe) |  |
 | 710-P107.2.r00.640.002 | ruling B-0212 | Pays off | "she fully embodies leadership in Book 3" (named by Joe) (happens in Book 3) |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

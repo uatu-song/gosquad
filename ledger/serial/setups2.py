@@ -76,11 +76,12 @@ def state(e):
     if any(p['kind']=='RULED' and not p['at'] for p in P):return 'ruled'
     if P:return 'later'
     return 'open'
-def page(f,N,E,reg,code,INFO,nrul):
+def page(f,N,E,reg,code,INFO,nrul,DRAFT=False):
     HEAD=[('open','No payoff yet'),('ruled','Payoff ruled, no beat yet'),('later','Pays off in a later book'),('prop','Pays off in a proposed beat'),('prov','Pays off in a provisional beat, expected to change'),('paid','Pays off in a ratified beat')]
+    if DRAFT:HEAD=[(a,{'prop':'Pays off in a first-draft beat that was only proposed','prov':'Pays off in a first-draft beat that was only holding a place','paid':'Pays off in a first-draft beat'}.get(a,h)) for a,h in HEAD]
     G=lambda e:'J' if e['J'] else 'A' if e['A'] else 'M'
     def ref(p):
-        w={'page':'Book 1 ','RULED':'ruling ','PROVISIONAL':'provisional ','PROPOSED':'proposed '}.get(p['kind'],'')
+        w={'page':'Book 1 ','RULED':'ruling ','PROVISIONAL':'provisional ','PROPOSED':'proposed ',**({'RATIFIED':'draft ','PROVISIONAL':'draft ','PROPOSED':'draft '} if DRAFT else {})}.get(p['kind'],'')
         if isinstance(p['p'],tuple):
             c,n=p['p'];nm=INFO[c][1];r=f"chapter {c} shot {n}" if c.isdigit() else f'{nm} {n}'
         else:r=p['ref'][2:] if p['kind']=='page' else p['ref']
@@ -95,7 +96,7 @@ def page(f,N,E,reg,code,INFO,nrul):
             o.append(t.replace('|','/'))
         return '<br>'.join(o)
     n=lambda g=None,s=None:sum((not g or G(e)==g) and (not s or state(e)==s) for e in E.values())
-    t=[f'# Setups and payoffs, Book {N} so far','',f'{len(E)} setups. Joe\'s own: {n("J")}. Worded by Claude and approved by Joe: {n("A")}. A reader\'s picks: {n("M")}. The three kinds are in separate parts of this page.','',
+    t=[f'# Setups and payoffs, Book {N} so far','',f'{len(E)} setups. Joe\'s own: {n("J")}. Worded by Claude and approved by Joe: {n("A")}. A reader\'s picks: {n("M")}. The three kinds are in separate parts of this page.','',*(['The laid-out moves are a FIRST DRAFT: Joe started Book 2 over on 2026-12-30 from the assigning of pieces. Joe\'s words here still stand. The draft shots only show where each one sat, and no payoff in them is settled.',''] if DRAFT else []),
        '| | Joe\'s own | Approved by Joe | Reader\'s picks | All |','|---|---|---|---|---|']
     for s,h in HEAD:
         if n(None,s):t.append(f'| {h} | {n("J",s) or ""} | {n("A",s) or ""} | {n("M",s) or ""} | {n(None,s)} |')
@@ -103,7 +104,7 @@ def page(f,N,E,reg,code,INFO,nrul):
         '- Covered: every beat in the beats file, every ruling in force for Book 2 and the series, all of Joe\'s messages in the decisions logs for them, and the Book 1 lines they reach back to.',
         '- Not covered: finished pages (none exist for Book 2) and the older 19-chapter draft. Moves with no beats are here only through their rulings.',
         '- A setup is listed once, under the furthest its payoff has got. Where Joe named the payoff, only that one counts. A setup can still have a second payoff to come; the last column says what is not placed.',
-        '- "Ruling" means Joe ruled it and no beat has it yet. "Provisional" means moves 8 to 11, which hold the place. [Joe: maybe] means Joe offered it as a maybe. [reader\'s pick] marks a place Joe did not name, inside a setup that is Joe\'s.',
+        '- "Ruling" means Joe ruled it and no beat has it yet. '+('"Draft" means a shot in the first draft of the moves, which no longer stands.' if DRAFT else '"Provisional" means moves 8 to 11, which hold the place.')+' [Joe: maybe] means Joe offered it as a maybe. [reader\'s pick] marks a place Joe did not name, inside a setup that is Joe\'s.',
         '- The quotes and places are checked by machine. Which of Joe\'s messages state a setup, and every reader\'s pick, is one reader\'s judgment; the list is not guaranteed to be every one there is.','']
     for g,title in(('J','Joe\'s own'),('A','Worded by Claude, approved by Joe'),('M','A reader\'s picks, not stated by Joe')):
         t+=[f'## {title} ({n(g)})','']

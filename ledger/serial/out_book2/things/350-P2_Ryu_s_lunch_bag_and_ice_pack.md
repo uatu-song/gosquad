@@ -2,14 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the first draft (not ratified) (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 350-P2.2.b04.610.001 | treatment 2 | Used |  | Dr. Ryu Matsuda |
 | 350-P2.2.b04.610.002 | treatment 3 | Used |  |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

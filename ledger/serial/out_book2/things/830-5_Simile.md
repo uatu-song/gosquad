@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (15)
+## In the first draft (not ratified) (15)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -22,7 +22,7 @@ Beats and rulings, not finished pages.
 | 830-5.2.b00.650.014 | tearing 2 | Occurs | the way an animal grazes |  |
 | 830-5.2.b00.650.015 | tearing 6 | Occurs | the way you'd pull threads out of cloth by colour |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the first draft (not ratified) (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,7 +10,7 @@ Beats and rulings, not finished pages.
 | 610-5.2.b04.300.002 | treatment 10 | Uses ability | they are simply there | Ahdia Bacchus |
 | 610-5.2.b00.310.001 | hall afterward 8 | Ability limit | she can't take them anywhere |  |
 
-## Rulings (16)
+## Rulings (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,9 +24,10 @@ Beats and rulings, not finished pages.
 | 610-5.2.r00.900.008 | B-0511, series | Ruled | A step further than detection (B-0478): with its field adaptive abilities FAERIS can prevent, not neutralize, Eidolon from infecting someone it protects. Joe notes field adaptive abilities are the magic wand so far. Two uses: it keeps the heroes unimpaired in that moment, and it makes Tess realize how she failed Ruth (SETUP: Tess takes her drone off Ruth at move 19; PAYOFF: Tess's realization). | Tess Whitford, Eidolon, Ruth Carter, FAERIS, FAERIS's field adaptive abilities (limited range), Event: Tess realizes she is responsible for Ruth's state of mind |
 | 610-5.2.r19.900.009 | B-0514, changed in part by B-0515 | Ruled | Claude's shot at the end of move 19 (the drone heads back toward CADENS before Tess tells it to and leaves her behind) is taken back: it complicates things unnecessarily. Instead the drone teleports Tess somewhere on her order and stays with her. So it is with Tess, not Ruth, through move 20, and with her at move 21. | Tess Whitford, Ruth Carter, CADENS |
 | 610-5.2.r19.900.010 | B-0517, changed in part by B-0518 | Ruled | The FAERIS teleports Tess away from the garage before she wants to leave, because it is concerned about Ruth. Back to CADENS HQ, but Ruth is already gone. There FAERIS detects Eidolon and, before Tess can be infected, teleports her home. SETUP: they now have a FAERIS recording and analysis of Eidolon. PAYOFF: this is how the team learns more about Eidolon (where is not placed). Replaces Claude's reading in B-0514 and B-0515 that the drone only moves on her order at the end of move 19. | Tess Whitford, Eidolon, Ruth Carter, The Go Squad, CADENS, FAERIS, The FAERIS recording and analysis of Eidolon |
-| 610-5.2.r00.900.011 | MC-0001, series | Ruled | Translocation is FAERIS tech, never Ahdia's power. It costs no baseline. | Ahdia Bacchus, FAERIS |
-| 610-5.2.r00.900.012 | MC-0002, series | Ruled | In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power. | Ahdia Bacchus, FAERIS, The MCC |
-| 610-5.2.r00.900.013 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Dr. Jericho, CADENS, FAERIS, THE POLICE, everything, Geneva Windrow |
-| 610-5.2.r00.900.014 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | CADENS, FAERIS, Dr. Ryu Matsuda |
-| 610-5.2.r00.900.015 | PW-0001, series | Ruled | She does not teleport herself. FAERIS moves her. | Ahdia Bacchus, FAERIS |
-| 610-5.2.r00.900.016 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Tess Whitford, FAERIS |
+| 610-5.2.r00.900.011 | B-0567 | Ruled | The squad use the FAERIS drones to communicate with Ryu (who has locked himself down in his lab, B-0566). | Dr. Ryu Matsuda, The Go Squad, FAERIS |
+| 610-5.2.r00.900.012 | MC-0001, series | Ruled | Translocation is FAERIS tech, never Ahdia's power. It costs no baseline. | Ahdia Bacchus, FAERIS |
+| 610-5.2.r00.900.013 | MC-0002, series | Ruled | In Book 2 Ahdia has FAERIS teleport her from the MCC to whoever needs her time power. | Ahdia Bacchus, FAERIS, The MCC |
+| 610-5.2.r00.900.014 | MC-0003, series | Ruled | Jericho, as CADENS chief science officer, has access to FAERIS teleport tech (how he reaches Geneva). | Dr. Jericho, CADENS, FAERIS, THE POLICE, everything, Geneva Windrow |
+| 610-5.2.r00.900.015 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | CADENS, FAERIS, Dr. Ryu Matsuda |
+| 610-5.2.r00.900.016 | PW-0001, series | Ruled | She does not teleport herself. FAERIS moves her. | Ahdia Bacchus, FAERIS |
+| 610-5.2.r00.900.017 | PW-0014, series | Ruled | In Book 2 she works alone with her own FAERIS. | Tess Whitford, FAERIS |

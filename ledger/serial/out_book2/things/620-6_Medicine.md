@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the first draft (not ratified) (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Beats and rulings, not finished pages.
 | 620-6.2.b00.310.001 | move 20 6 | Ability limit | a doctor who loses count | Ruth Carter |
 | 620-6.2.b00.310.002 | move 22 6 | Ability limit | the doctor cannot work | Ruth Carter |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

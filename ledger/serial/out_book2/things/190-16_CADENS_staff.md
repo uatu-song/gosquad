@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the first draft (not ratified) (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Beats and rulings, not finished pages.
 | 190-16.2.b00.800.001 | move 20 8a | Theme | the whole building is in it now | Fear response: fight, flight or freeze as fuel |
 | 190-16.2.b00.610.002 | move 22 6 | Used | whose hands shook the same way |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (6)
+## First draft, only holding a place, counted apart (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

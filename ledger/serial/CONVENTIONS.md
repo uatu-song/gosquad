@@ -180,6 +180,15 @@ There are no finished pages, so nothing in Book 2 is a page count. `build_book.p
 
 Joe ruled for the whole series (B-0480, 2026-12-30, which clarifies B-0465) that the FAERIS drones are a flock: Tess has her own, Ryu has his own. Each one can be many, wherever it needs to be at any time, within its field range. That is one of their field adaptive abilities, and no one knows the upper limits of those. They can teleport anywhere (B-0467). So the entries on shelf 210 for single units are different drones, and stay separate. An "in many places at once" is still the same drone.
 
+### When a book's moves go back to a draft
+
+On 2026-12-30 Joe set Book 2's laid-out moves back to a draft and started over from which character holds which pieces ("just consider this a draft ... let's start over. We start with ASSIGNING CHARACTERS PIECES"). While `tags/b2_draft.txt` exists:
+
+- every shot, event and payoff that came from those moves is labelled first draft, and nothing is called ratified. The `bNN` and `vNN` codes stay as they are, so nothing already looked up breaks.
+- Joe's own rulings, lines, setups and motives stay in force. The rulings that ratified a move are named in that file and marked as no longer standing.
+- nothing is deleted. The first draft's shots are in the beats file as of commit 0500dc4, and its codes are complete as of this section's commit.
+- new beats, when Joe ratifies them, get coded beside the draft and take over from it.
+
 ### When beats are ratified
 
 Joe's standing rule (2026-12-30): "Every beat structure that gets ratified requires a codex update automatically". Nobody has to ask for it. Each time:

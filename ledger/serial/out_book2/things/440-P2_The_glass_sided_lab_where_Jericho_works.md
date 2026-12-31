@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (7)
+## In the first draft (not ratified) (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 | 440-P2.2.b00.610.006 | move 20 3 | Used | his door |  |
 | 440-P2.2.b00.610.007 | move 20 8a | Used | seen through the glass |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

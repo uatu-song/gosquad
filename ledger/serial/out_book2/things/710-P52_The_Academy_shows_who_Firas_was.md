@@ -8,7 +8,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P52.2.r00.900.001 | B-0364 | Ruled | The Parkour Academy scene needs to show, not tell, as much about Firas as it can: pictures, and the dagger mentioned in Book 1 (which is still on the Book 1 pages: on the filing cabinet inside his office door, 12:121 and 12:179). | Firas Bacchus, The parkour school (the Academy), Parkour and freerunning, The dagger on Firas's filing cabinet, The Academy is shuttered; its reopening is the payoff |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

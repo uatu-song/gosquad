@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (69)
+## In the first draft (not ratified) (69)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -105,7 +105,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r00.900.023 | B-0194 | Ruled | Korede's last scene in Book 2 comes after he serves as Tess's date to the policeman's ball. | Tess Whitford, The policeman's ball |
 | 100-P1.2.r00.900.024 | B-0204, changed in part by B-0382 | Ruled | Move 20: after Tess, Leta and Korede discuss it, they see the ball as a chance for reconnaissance, so she scrambles to accept the invitation without seeming suspicious. | Tess Whitford, Leta Owolowo, The policeman's ball, The chief invites Tess to the ball |
 | 100-P1.2.r00.900.025 | B-0218 | Ruled | Leta Owolowo is Black, of Nigerian descent (as is her brother Korede). Relevant to the racist fear Eidolon stokes at the climax: she is a target of it too. | Leta Owolowo, Eidolon |
-| 100-P1.2.r01.900.026 | B-0224 | Ruled | Chapter 1's eleven-shot beat structure is ratified, including the Go Squad talk on Korede's stream and the camera staying on Korede as the crowd thins. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, Korede's phone and stream |
+| 100-P1.2.r01.900.026 | B-0224, about the first draft, no longer standing | Ruled | Chapter 1's eleven-shot beat structure is ratified, including the Go Squad talk on Korede's stream and the camera staying on Korede as the crowd thins. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, Korede's phone and stream |
 | 100-P1.2.r02.900.027 | B-0227 | Ruled | Korede does not see Ahdia during the squad's fight in chapter 2. Her arrivals and departures are not visible to him; he sees only the squad and what they do. | Ahdia Bacchus, Ahdia caused the squad's "powers", The Go Squad |
 | 100-P1.2.r02.900.028 | B-0230 | Ruled | Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103). | The Go Squad, The marchers, Korede's phone and stream, The million views |
 | 100-P1.2.r03.900.029 | B-0234 | Ruled | Chapter 3 is a flashback that segues from the end of chapter 2 (Korede's million views). It is the one Firas flashback kept early (B-0214). | Firas Bacchus, The million views |
@@ -125,6 +125,6 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r00.900.043 | B-0495, changed in part by B-0509, holding idea | Ruled | Holding ('Let's say'): Victor and Ben serve as overwatch for another Isaiah Bennett march organized by Leta. Tess and Korede are by Leta's side. Joe asked whether it tracks; Korede's presence is shown to him against the earlier ruling that his last Book 2 scene comes after the ball, and awaits his word. | Victor Hernandez, Ben Bukowski, Leta Owolowo, Tess Whitford, Isaiah Bennett, The policeman's ball, Event: Eidolon passes through the march, and the people Victor and Ben come to help turn on them |
 | 100-P1.2.r00.900.044 | B-0510 | Ruled | There is lots of leeway in what the infected crowd does and sees, because the mob will not remember anything after the squad neutralize Eidolon, at least for the conclusion of this book. (Covers Leta and Korede turning on Tess, and what the crowd sees at the unmasking.) | Eidolon, The Go Squad, Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Leta Owolowo, Event: The squad neutralize Eidolon, and the mob remembers nothing |
 | 100-P1.2.r00.900.045 | B-0525 | Ruled | Changes B-0508: when Eidolon's infection takes them at the march, Leta and Korede do not attack Tess. Leta is petrified and Korede cries hysterically. | Leta Owolowo, Tess Whitford, Eidolon, The march, Event: Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why |
-| 100-P1.2.r21.900.046 | B-0527 | Ruled | Move 21 (the march sets off and the people beside them turn; eleven shots, with Leta petrified and Korede crying) is ratified as laid out, on Joe's 'Go', read by Claude as ratify and move on. Claude's holding picks inside stay marked. | Tess Whitford, Leta Owolowo, The march |
+| 100-P1.2.r21.900.046 | B-0527, about the first draft, no longer standing | Ruled | Move 21 (the march sets off and the people beside them turn; eleven shots, with Leta petrified and Korede crying) is ratified as laid out, on Joe's 'Go', read by Claude as ratify and move on. Claude's holding picks inside stay marked. | Tess Whitford, Leta Owolowo, The march |
 | 100-P1.2.r00.900.047 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
 | 100-P1.2.r00.900.048 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |

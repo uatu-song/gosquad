@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (7)
+## In the first draft (not ratified) (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,5 +19,5 @@ Beats and rulings, not finished pages.
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 330-P1.2.r01.900.001 | B-0149 | Ruled | Korede's phone and stream are in. | Korede Owolowo |
-| 330-P1.2.r01.900.002 | B-0224 | Ruled | Chapter 1's eleven-shot beat structure is ratified, including the Go Squad talk on Korede's stream and the camera staying on Korede as the crowd thins. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, Korede Owolowo |
+| 330-P1.2.r01.900.002 | B-0224, about the first draft, no longer standing | Ruled | Chapter 1's eleven-shot beat structure is ratified, including the Go Squad talk on Korede's stream and the camera staying on Korede as the crowd thins. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | The Go Squad, Korede Owolowo |
 | 330-P1.2.r02.900.003 | B-0230 | Ruled | Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103). | Korede Owolowo, The Go Squad, The marchers, The million views |

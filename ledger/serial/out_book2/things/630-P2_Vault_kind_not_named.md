@@ -2,13 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the first draft (not ratified) (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 630-P2.2.b00.650.001 | move 13 2 | Occurs | over a fence | Leah Turner |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the first draft (not ratified) (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 190-P10.2.r00.900.001 | B-0369, changed in part by B-0370, part of it a maybe | Ruled | As the squad runs through the city they see glimpses of people sobbing over Windrow's death. Maybe: Ruth wanders into the Academy office because she hears a news broadcast about Windrow's death coming from it (Bourn is waiting there). | Ruth Carter, The Go Squad, The parkour school (the Academy), Director Harriet Bourn, Geneva Windrow, Geneva's assassination, The news broadcast playing in Firas's office |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

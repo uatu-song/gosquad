@@ -1,6 +1,6 @@
 """Story time. Reads timeline/b1.txt (events in story order; the format is at its top) for build.py, and gives every line its time.
 A time code is T5.1500.030: T5 = the fifth of Ahdia's timelines (ours), 1500 = day slot, 030 = place within the day. Slots are an order, not dates."""
-import re,collections
+import re,collections,os
 from craft import bn
 CON3={660:'Told of',670:'Remembered',680:'Played back'}
 KIND={'s':650,'t':660,'m':670,'r':680}
@@ -117,8 +117,10 @@ def series(path,evs,reg,code,CN,secname):
     t=['# Every event in story order','','Read by when.py. How the code works: CONVENTIONS.md, "Story time". Written by build_book.py 2; do not edit by hand.','',
        'The slots give an order, not dates. "Stated" means a page or beat fixes where it falls. "Before/after only" means the page gives only the order. "Somewhere between" means it could fall anywhere between the two codes.','',
        '| From | Stated | Before/after only | Somewhere between | Ruled | All |','|---|---|---|---|---|---|']
+    D2=os.path.exists(os.path.dirname(os.path.abspath(__file__))+'/tags/b2_draft.txt')
+    LB={'ratified shots':'Book 2 first draft, not ratified','PROVISIONAL':'Book 2 first draft, placeholder moves','PROPOSED':'Book 2 first draft, only proposed'} if D2 else {}
     for x in ('Book 1','ratified shots','PROVISIONAL','PROPOSED','ruling only'):
-        t.append(f'| {x} | '+' | '.join(str(n[x,h] or '') for h in H)+f' | {sum(n[x,h] for h in H)} |')
+        t.append(f'| {LB.get(x,x)} | '+' | '.join(str(n[x,h] or '') for h in H)+f' | {sum(n[x,h] for h in H)} |')
     T0='';D=None
     days={(b,s):d for _,b,dd in raw for s,d in dd.items()};dn={s:d for (b,s),d in days.items()}
     for j in J:
@@ -127,7 +129,7 @@ def series(path,evs,reg,code,CN,secname):
             T0=tl;D=None;t+=['',{'T0':'# T0: the same in all of Ahdia’s timelines','T5':'# T5: our timeline'}.get(tl,f'# {tl}: Ahdia’s timeline {tl[1]}, erased when she jumped')]
         if sl!=D:
             D=sl;t+=['',f"## {tl}.{sl}"+(f" {dn[sl][1]}" if sl in dn else '')]
-        t+=['',f"**{j['at']}** {j['title']} ({j['code']}; {H[j['how']]}{'; '+st(j) if st(j)[:3]=='PRO' else ''})"]
+        t+=['',f"**{j['at']}** {j['title']} ({j['code']}; {H[j['how']]}{'; '+LB.get(st(j),st(j)) if st(j)[:3]=='PRO' or st(j) in LB else ''})"]
         if j['why']:t.append(('- PAGES DISAGREE: '+re.sub(r'(^|, |; )x ',r'\1',j['why'])) if re.search(r'(^|[ ,;])x \d',j['why']) else '- Placed by: '+j['why'])
         if j['by']:t.append('- Rulings: '+', '.join(j['by']))
         if j['part']:t.append('- Part of it, off the page: '+', '.join(names[x][0] for x in j['part']))

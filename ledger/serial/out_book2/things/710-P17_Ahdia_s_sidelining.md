@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the first draft (not ratified) (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P17.2.r00.900.001 | B-0179, changed in part by B-0216 | Ruled | Move 7 = Ahdia rewinds time to try to save Geneva, spending more power than she can spare; her sidelining begins. White's c-pawn joins her pieces (queen, b-pawn, c-pawn). Placeholder. | Ahdia Bacchus, Geneva Windrow, Rewinding time |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## First draft, only holding a place, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

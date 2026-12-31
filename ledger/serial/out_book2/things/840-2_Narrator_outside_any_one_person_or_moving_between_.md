@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (24)
+## In the first draft (not ratified) (24)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ Beats and rulings, not finished pages.
 | 840-2.2.r00.900.001 | B-0326, changed in part by B-0327 | Ruled | Book 2 is told in third person omniscient (Joe recalls ruling it early on; the log only shows a 2026-12-26 sample chapter edited to past tense, third person, omniscient at his direction, never filed as a ruling until now). So the narrator can show the brief Firas flashback when Ahdia slips away. | Firas Bacchus, Ahdia Bacchus |
 | 840-2.2.r00.900.002 | B-0327 | Ruled | Ahdia's jokes come out of her mouth, not in the narration. The book stays out of her head for the most part, with slight bends such as the Firas flashback. | Ahdia Bacchus, Firas Bacchus |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## First draft, only holding a place, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

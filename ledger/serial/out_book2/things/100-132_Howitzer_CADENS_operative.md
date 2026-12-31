@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the first draft (not ratified) (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ Beats and rulings, not finished pages.
 | 100-132.2.r00.900.003 | B-0374, changed in part by B-0375 | Ruled | Alongside Howitzer and Greyhound there is a third CADENS extra, called Mercury (named with them at Book 1 15:315). Mercury is included with the two in the mentions at move 10 (including him there is Claude's reading of Joe's reminder). | Ruth Carter, CADENS, Greyhound, CADENS operative, Mercury, CADENS operative |
 | 100-132.2.r00.900.004 | B-0375, changed in part by B-0376 | Ruled | The three are not met all at once. Howitzer is Overseer's second. Greyhound and Mercury are operatives Ruth runs into separately while moving through the base. | Ruth Carter, Director Harriet Bourn, Greyhound, CADENS operative, Mercury, CADENS operative, The Overseer is Bourn |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## First draft, only holding a place, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

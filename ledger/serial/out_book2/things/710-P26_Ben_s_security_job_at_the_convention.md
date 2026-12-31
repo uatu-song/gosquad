@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (11)
+## In the first draft (not ratified) (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P26.2.r00.900.001 | B-0315, holding idea | Ruled | Holding idea (Joe: 'maybe', 'Let's say'): move 3 is where the reason for the Go Squad to be at the convention goes in. Ben moonlights as security; he is not there as Go Squad, he is there as a bodyguard. Bourn got him the gig, which then transitions to Geneva and Bourn's interaction. | Ben Bukowski, Geneva Windrow, Director Harriet Bourn, The Go Squad, The convention and Geneva's speech, Geneva and Bourn's scene before the speech |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

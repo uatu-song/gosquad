@@ -7,9 +7,9 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | From | Stated | Before/after only | Somewhere between | Ruled | All |
 |---|---|---|---|---|---|
 | Book 1 | 115 | 65 | 44 |  | 224 |
-| ratified shots |  | 89 | 15 |  | 104 |
-| PROVISIONAL |  | 16 | 3 |  | 19 |
-| PROPOSED |  | 1 |  |  | 1 |
+| Book 2 first draft, not ratified |  | 89 | 15 |  | 104 |
+| Book 2 first draft, placeholder moves |  | 16 | 3 |  | 19 |
+| Book 2 first draft, only proposed |  | 1 |  |  | 1 |
 | ruling only |  |  | 21 | 16 | 37 |
 
 # T0: the same in all of Ahdia’s timelines
@@ -107,7 +107,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.0000
 
-**T5.0000.000~2000.005** The tearing: Bellatrix pulls the fear thread out of the whole being (920-P9; somewhere between)
+**T5.0000.000~2000.005** The tearing: Bellatrix pulls the fear thread out of the whole being (920-P9; somewhere between; Book 2 first draft, not ratified)
 - Placed by: B-0310: before Book 2 opens. Before or after Book 1 is not set
 - Shown: Book 2 tearing 1-8 (The whole being Eidolon is torn from, The person awake at the window, Bellatrix, The city's dogs, Eidolon, The other colours, scattered when fear is torn out)
 
@@ -360,7 +360,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Told: 1:12:101-109 (Ben Bukowski, Firas Bacchus, Leah Turner, Ruth Carter, Tess Whitford, Victor Hernandez); 1:4:62 (Ahdia Bacchus, Firas Bacchus, Ruth Carter)
 - Remembered or narrated: 1:1:13-15
 
-**T5.0440.010~1090.000** Tess, new to the squad, freezes at a rooftop gap; Firas gives her the line; she jumps (920-P8; somewhere between)
+**T5.0440.010~1090.000** Tess, new to the squad, freezes at a rooftop gap; Firas gives her the line; she jumps (920-P8; somewhere between; Book 2 first draft, not ratified)
 - Placed by: chapter 3: years ago, after the squad was founded; the year is not set
 - Shown: Book 2 chapter 3 shot 1-10 (Tess Whitford, Firas Bacchus)
 
@@ -1291,126 +1291,126 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.1900 Before the march: the killing the city is protesting
 
-**T5.1900.010** Officer Webb kills Isaiah Bennett (920-P3; before/after only)
+**T5.1900.010** Officer Webb kills Isaiah Bennett (920-P3; before/after only; Book 2 first draft, not ratified)
 - Placed by: before the march that chants his name; the day is not set
 - Part of it, off the page: Officer Webb, Isaiah Bennett
 - Told: Book 2 chapter 1 shot 4 (The marchers, Leta Owolowo, Korede Owolowo, Victor Hernandez); Book 2 debate 6 (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Ahdia Bacchus); Book 2 speech and shot 3 (Geneva Windrow, Ahdia Bacchus, Ben Bukowski, Dr. Ryu Matsuda, Director Harriet Bourn, The convention crowd)
 
-**T5.1900.020~2000.000** The squad's days on protest watch (920-P29; somewhere between)
+**T5.1900.020~2000.000** The squad's days on protest watch (920-P29; somewhere between; Book 2 first draft, not ratified)
 - Placed by: D 4 "for days"
 - Part of it, off the page: Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez, Ahdia Bacchus
 - Remembered or narrated: Book 2 debate 4
 
-**T5.1900.030~2010.040** Bourn gets Ben the security job (920-P38; somewhere between)
+**T5.1900.030~2010.040** Bourn gets Ben the security job (920-P38; somewhere between; Book 2 first draft, not ratified)
 - Placed by: C 3; before his shift
 - Part of it, off the page: Ben Bukowski, Director Harriet Bourn
 - Told: Book 2 convention 3 (Ben Bukowski, Director Harriet Bourn)
 
 ## T5.1999
 
-**T5.1999.900~2000.010** Kain's foundation books private security for the convention hall (920-P88; somewhere between)
+**T5.1999.900~2000.010** Kain's foundation books private security for the convention hall (920-P88; somewhere between; Book 2 first draft, not ratified)
 - Placed by: M14 3: two days before the speech, so the day before the march
 - Part of it, off the page: TRIOMF Security, the private security outfit Kain's foundation hires
 - Told: Book 2 move 14 1 (Ben Bukowski, Ben's old army friend who dispatches guards); Book 2 move 14 3 (Ben Bukowski); Book 2 move 14 5 (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez); Book 2 move 16 3-4 (Ben Bukowski, Harding Kain, The crowd at Kain's town hall)
 
 ## T5.2000 The day of the march and the night after it
 
-**T5.2000.005~2000.065** Geneva visits Isaiah Bennett's mother (920-P41; somewhere between)
+**T5.2000.005~2000.065** Geneva visits Isaiah Bennett's mother (920-P41; somewhere between; Book 2 first draft, not ratified)
 - Placed by: H 3 "yesterday", the day before the convention
 - Part of it, off the page: Geneva Windrow, Isaiah Bennett's mother
 - Told: Book 2 backstage scene 6 (Geneva Windrow, Director Harriet Bourn); Book 2 speech and shot 3 (Geneva Windrow, Ahdia Bacchus, Ben Bukowski, Dr. Ryu Matsuda, Director Harriet Bourn, The convention crowd)
 
-**T5.2000.010** Korede at the mirror; Leta waits (920-P1; before/after only)
+**T5.2000.010** Korede at the mirror; Leta waits (920-P1; before/after only; Book 2 first draft, not ratified)
 - Placed by: 1.1 "midday"
 - Shown: Book 2 chapter 1 shot 1-3 (Korede Owolowo, Leta Owolowo)
 
-**T5.2000.020** The march crosses the city; Korede streams, Victor beside him (920-P2; before/after only)
+**T5.2000.020** The march crosses the city; Korede streams, Victor beside him (920-P2; before/after only; Book 2 first draft, not ratified)
 - Placed by: 1.7 midday toward evening
 - Shown: Book 2 chapter 1 shot 4-7 (The marchers, Leta Owolowo, Korede Owolowo, Victor Hernandez)
 
-**T5.2000.030** Leta stops the march a mile out; most go (920-P4; before/after only)
+**T5.2000.030** Leta stops the march a mile out; most go (920-P4; before/after only; Book 2 first draft, not ratified)
 - Placed by: 1.8
 - Shown: Book 2 chapter 1 shot 8 (Leta Owolowo, The marchers, Korede Owolowo)
 
-**T5.2000.040** The kettle closes; Korede at the bottom of the pile; Tess pulls him out (920-P5; before/after only)
+**T5.2000.040** The kettle closes; Korede at the bottom of the pile; Tess pulls him out (920-P5; before/after only; Book 2 first draft, not ratified)
 - Placed by: 1.9 evening
 - Shown: Book 2 chapter 1 shot 9-11 (The riot police at the march, Korede Owolowo, The marchers, Tess Whitford)
 - Played back: Book 2 debate 5 (Tess Whitford, Ben Bukowski)
 - Told: Book 2 debate 6 (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Ahdia Bacchus)
 
-**T5.2000.040~2000.070** Victor is swept up with the marchers and held (920-P30; somewhere between)
+**T5.2000.040~2000.070** Victor is swept up with the marchers and held (920-P30; somewhere between; Book 2 first draft, not ratified)
 - Placed by: D 11
 - Part of it, off the page: Victor Hernandez
 - Told: Book 2 debate 11 (Leah Turner, Ben Bukowski, Tess Whitford, Ruth Carter, Ahdia Bacchus); Book 2 station 5 (Leah Turner, Victor Hernandez)
 
-**T5.2000.050** The squad breaks the kettle (920-P6; before/after only)
+**T5.2000.050** The squad breaks the kettle (920-P6; before/after only; Book 2 first draft, not ratified)
 - Placed by: straight after
 - Shown: Book 2 chapter 2 shot 1-9 (Korede Owolowo, Tess Whitford, The riot police at the march, The riot cop kicked half a block, The marchers, Ahdia Bacchus, Ruth Carter, Ben Bukowski, Leah Turner)
 - Told: Book 2 debate 2-4 (Ahdia Bacchus, Tess Whitford, Ruth Carter, Ben Bukowski, Leah Turner); Book 2 treatment 4 (Ahdia Bacchus, Dr. Ryu Matsuda); Book 2 station 5 (Leah Turner, Victor Hernandez)
 
-**T5.2000.060** Korede shows Leta a million views (920-P7; before/after only)
+**T5.2000.060** Korede shows Leta a million views (920-P7; before/after only; Book 2 first draft, not ratified)
 - Placed by: 2.10
 - Shown: Book 2 chapter 2 shot 10 (Korede Owolowo, Leta Owolowo)
 
-**T5.2000.070** The squad argues from the landing to the penthouse (920-P28; before/after only)
+**T5.2000.070** The squad argues from the landing to the penthouse (920-P28; before/after only; Book 2 first draft, not ratified)
 - Placed by: D 1: seconds after the street
 - Shown: Book 2 debate 1-11 (Tess Whitford, Ahdia Bacchus, Ben Bukowski, Ruth Carter, Leah Turner)
 
-**T5.2000.075** Ahdia closes her door; nobody sees (920-P31; before/after only)
+**T5.2000.075** Ahdia closes her door; nobody sees (920-P31; before/after only; Book 2 first draft, not ratified)
 - Placed by: D 12
 - Shown: Book 2 debate 12 (Ahdia Bacchus)
 
-**T5.2000.080** Ahdia on her floor texts "u up?" (920-P32; before/after only)
+**T5.2000.080** Ahdia on her floor texts "u up?" (920-P32; before/after only; Book 2 first draft, not ratified)
 - Placed by: R 1
 - Shown: Book 2 treatment 1 (Ahdia Bacchus)
 - Told: Book 2 treatment 2 (Dr. Ryu Matsuda)
 
-**T5.2000.080~2010.040** Leah bails Victor out; they walk a block holding hands (920-P36; somewhere between)
+**T5.2000.080~2010.040** Leah bails Victor out; they walk a block holding hands (920-P36; somewhere between; Book 2 first draft, not ratified)
 - Placed by: before or after the treatment is not set; M9 1 "yesterday" fits the next morning
 - Shown: Book 2 station 1-6 (The marchers' families at the station, Victor Hernandez, Leah Turner, The people Victor meets in holding)
 - Told: Book 2 move 9 2 PROVISIONAL (Ben Bukowski, Victor Hernandez)
 
-**T5.2000.090** Ryu gives her the CR-7 (920-P33; before/after only)
+**T5.2000.090** Ryu gives her the CR-7 (920-P33; before/after only; Book 2 first draft, not ratified)
 - Placed by: R 2 "Same night"
 - Shown: Book 2 treatment 2-6 (Dr. Ryu Matsuda, Ahdia Bacchus)
 - Told: Book 2 move 8 5-6 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter)
 
 ## T5.2010 The convention day
 
-**T5.2010.010** Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift (920-P34; before/after only)
+**T5.2010.010** Morning at the penthouse; Ryu calls for a ride and asks Ahdia for a lift (920-P34; before/after only; Book 2 first draft, not ratified)
 - Placed by: R 7: night goes to morning
 - Shown: Book 2 treatment 7-9 (Ahdia Bacchus, Dr. Ryu Matsuda)
 
-**T5.2010.020** Ben walks the room and tells Bourn where it is weak (920-P37; before/after only)
+**T5.2010.020** Ben walks the room and tells Bourn where it is weak (920-P37; before/after only; Book 2 first draft, not ratified)
 - Placed by: C 1 to 4; before Ryu arrives
 - Shown: Book 2 convention 1-4 (Ben Bukowski, The convention security lead, Director Harriet Bourn)
 - Told: Book 2 backstage scene 4 (Geneva Windrow, Director Harriet Bourn)
 - Remembered or narrated: Book 2 hall afterward 4
 
-**T5.2010.020~2010.050** The chief's office swaps a police shift off the convention hall (920-P80; somewhere between)
+**T5.2010.020~2010.050** The chief's office swaps a police shift off the convention hall (920-P80; somewhere between; Book 2 first draft, not ratified)
 - Placed by: M13 1b "that afternoon", the day of the speech
 - Part of it, off the page: The cop who complains about his overtime
 - Told: Book 2 move 13 1b (Leah Turner); Book 2 move 16 3 (Ben Bukowski, Harding Kain, The crowd at Kain's town hall)
 
-**T5.2010.021~2010.060** A guard is put on the lighting rig (920-P43; somewhere between)
+**T5.2010.021~2010.060** A guard is put on the lighting rig (920-P43; somewhere between; Book 2 first draft, not ratified)
 - Placed by: H 6: none there an hour ago
 - Part of it, off the page: The guard put on the lighting rig
 - Remembered or narrated: Book 2 speech and shot 6
 
-**T5.2010.030** Ahdia drops Ryu in a service corridor and does not go home (920-P35; before/after only)
+**T5.2010.030** Ahdia drops Ryu in a service corridor and does not go home (920-P35; before/after only; Book 2 first draft, not ratified)
 - Placed by: R 10
 - Shown: Book 2 treatment 10 (Ahdia Bacchus, Dr. Ryu Matsuda)
 - Told: Book 2 convention 5 (Dr. Ryu Matsuda, Director Harriet Bourn)
 
-**T5.2010.040** Ryu comes through the wrong door; Bourn goes to Geneva (920-P39; before/after only)
+**T5.2010.040** Ryu comes through the wrong door; Bourn goes to Geneva (920-P39; before/after only; Book 2 first draft, not ratified)
 - Placed by: C 5 and 6
 - Shown: Book 2 convention 5-6 (Dr. Ryu Matsuda, Ben Bukowski, Director Harriet Bourn)
 
-**T5.2010.050** Geneva and Bourn in the dressing room (920-P40; before/after only)
+**T5.2010.050** Geneva and Bourn in the dressing room (920-P40; before/after only; Book 2 first draft, not ratified)
 - Placed by: N 4 "an hour ago"
 - Shown: Book 2 backstage scene 1-8 (Geneva Windrow, Director Harriet Bourn, Geneva's staffer, Geneva's staff)
 
-**T5.2010.060** Geneva's speech, up to the turn toward the wings (920-P42; before/after only)
+**T5.2010.060** Geneva's speech, up to the turn toward the wings (920-P42; before/after only; Book 2 first draft, not ratified)
 - Placed by: H 1 to 7
 - Shown: Book 2 speech and shot 1-7 (Geneva Windrow, The convention crowd, Ben Bukowski, Dr. Ryu Matsuda, Ahdia Bacchus, Director Harriet Bourn)
 
@@ -1418,34 +1418,34 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: no ratified beat shows her there
 - Rulings: B-0536
 
-**T5.2010.070** Geneva is shot, the first time; undone by the rewind (920-P44; before/after only)
+**T5.2010.070** Geneva is shot, the first time; undone by the rewind (920-P44; before/after only; Book 2 first draft, not ratified)
 - Placed by: H 8 to 10. Undone: only Ahdia keeps it
 - Shown: Book 2 speech and shot 8-10 (Ahdia Bacchus); Book 2 rewind 1 (Ahdia Bacchus)
 - Told: Book 2 move 8 6 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter)
 
-**T5.2010.080** Ahdia turns the hall back and has nothing left (920-P45; before/after only)
+**T5.2010.080** Ahdia turns the hall back and has nothing left (920-P45; before/after only; Book 2 first draft, not ratified)
 - Placed by: W 2 to 4
 - Shown: Book 2 rewind 2-4 (Ahdia Bacchus, Dr. Ryu Matsuda)
 - Told: Book 2 move 8 6 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter); Book 2 move 9 4 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
-**T5.2010.090** She runs for the stage; Ben turns to the noise (920-P46; before/after only)
+**T5.2010.090** She runs for the stage; Ben turns to the noise (920-P46; before/after only; Book 2 first draft, not ratified)
 - Placed by: W 5 to 7. The same seconds as the end of the speech, lived again
 - Shown: Book 2 rewind 5-7 (Ahdia Bacchus, Ben Bukowski, Geneva Windrow)
 
 **T5.2010.095** Ours: Diana lets Geneva die and stops Ahdia from going back (920-P22; ruled)
 - Rulings: TM-0009
 
-**T5.2010.100** Geneva is shot, and this time it holds (920-P47; before/after only)
+**T5.2010.100** Geneva is shot, and this time it holds (920-P47; before/after only; Book 2 first draft, not ratified)
 - Placed by: W 8 and 9
 - Shown: Book 2 rewind 8-9 (Geneva Windrow, Ahdia Bacchus, The convention crowd, Ben Bukowski, Director Harriet Bourn, Dr. Ryu Matsuda)
 - Played back: Book 2 move 8 1 PROVISIONAL (Leah Turner, The regulars at Leah's counter)
 - Told: Book 2 move 8 8 PROVISIONAL (Ben Bukowski, The detective who questions Ben); Book 2 move 9 3 PROVISIONAL (Ben Bukowski, Victor Hernandez, The desk sergeant); Book 2 move 9 7 PROVISIONAL (Ruth Carter); Book 2 move 9 8-9 PROVISIONAL (Director Harriet Bourn, Ruth Carter); Book 2 move 9 11 PROVISIONAL (Director Harriet Bourn, Ruth Carter); Book 2 move 11 2-3 PROVISIONAL (Ruth Carter, Dr. Jericho, Tess Whitford); Book 2 move 11 6 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
-**T5.2010.100** The shooter's view goes out; nobody climbs down (920-P49; before/after only)
+**T5.2010.100** The shooter's view goes out; nobody climbs down (920-P49; before/after only; Book 2 first draft, not ratified)
 - Placed by: A 5 "a moment earlier": the same moment as the shot
 - Shown: Book 2 hall afterward 5 (The shooter, no face shown)
 
-**T5.2010.110** The stampede; Ben calls a sniper; the rig is empty (920-P48; before/after only)
+**T5.2010.110** The stampede; Ben calls a sniper; the rig is empty (920-P48; before/after only; Book 2 first draft, not ratified)
 - Placed by: A 1 to 4
 - Shown: Book 2 hall afterward 1-4 (The convention crowd, Ben Bukowski, The convention security lead, The guard put on the lighting rig)
 - Told: Book 2 move 8 8 PROVISIONAL (Ben Bukowski, The detective who questions Ben); Book 2 move 11 6 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
@@ -1454,106 +1454,106 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: before Ruth's first visit, where she sees them; when it began is not ruled, the start here is only the night of the shooting
 - Rulings: B-0474, B-0476, B-0562
 
-**T5.2010.120** Bourn on her knees, then she gives Ben the order (920-P50; before/after only)
+**T5.2010.120** Bourn on her knees, then she gives Ben the order (920-P50; before/after only; Book 2 first draft, not ratified)
 - Placed by: A 6 and 7
 - Shown: Book 2 hall afterward 6-7 (Director Harriet Bourn, The medics in the hall)
 
-**T5.2010.120** Ryu gets Ahdia out through a service corridor (920-P51; before/after only)
+**T5.2010.120** Ryu gets Ahdia out through a service corridor (920-P51; before/after only; Book 2 first draft, not ratified)
 - Placed by: A 8 and 9; meanwhile
 - Shown: Book 2 hall afterward 8-9 (Dr. Ryu Matsuda, Ahdia Bacchus)
 
-**T5.2010.130** Eidolon feeds; the hands at the window check the lock (920-P10; before/after only)
+**T5.2010.130** Eidolon feeds; the hands at the window check the lock (920-P10; before/after only; Book 2 first draft, not ratified)
 - Placed by: T 9 and 10; B-0311: after the shooting
 - Shown: Book 2 tearing 9-10 (Bellatrix, Eidolon, The person awake at the window)
 
-**T5.2010.130~2060.005** Leah and Tess make a plan; Leah transfers to a shop near the convention center (920-P86; somewhere between)
+**T5.2010.130~2060.005** Leah and Tess make a plan; Leah transfers to a shop near the convention center (920-P86; somewhere between; Book 2 first draft, not ratified)
 - Placed by: M13 0; before she works the cordon, the day is not set (B-0378, a maybe; B-0379)
 - Shown: Book 2 move 13 0 (Leah Turner, Tess Whitford)
 
 ## T5.2020 The morning after
 
-**T5.2020.010** Fear at Leah's counter (920-P52; before/after only; PROVISIONAL)
+**T5.2020.010** Fear at Leah's counter (920-P52; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M8 1 "early"
 - Shown: Book 2 move 8 1-4 PROVISIONAL (Leah Turner, The regulars at Leah's counter, The two cops who order from Leah every morning, The kid with the backpack)
 
-**T5.2020.020** Ryu explains to Ruth what the rewind cost (920-P53; before/after only; PROVISIONAL)
+**T5.2020.020** Ryu explains to Ruth what the rewind cost (920-P53; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M8 5; Ryu in the same clothes
 - Shown: Book 2 move 8 5-7 PROVISIONAL (Dr. Ryu Matsuda, Ruth Carter)
 - Told: Book 2 move 9 4 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
-**T5.2020.030** A detective questions Ben and keeps him (920-P54; before/after only; PROVISIONAL)
+**T5.2020.030** A detective questions Ben and keeps him (920-P54; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M8 8
 - Shown: Book 2 move 8 8 PROVISIONAL (The detective who questions Ben, Ben Bukowski)
 
-**T5.2020.040** Victor gets Ben out; Kain announces his run on the lobby TV (920-P55; before/after only; PROVISIONAL)
+**T5.2020.040** Victor gets Ben out; Kain announces his run on the lobby TV (920-P55; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M9 1 "yesterday"
 - Shown: Book 2 move 9 1-3 PROVISIONAL (Victor Hernandez, Ben Bukowski, The desk sergeant)
 
-**T5.2020.050** On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves (920-P56; before/after only; PROVISIONAL)
+**T5.2020.050** On the penthouse roof Ruth tells the squad nobody has a button and they go back to doing it themselves (920-P56; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M9 4 and 5; the day is not stated
 - Shown: Book 2 move 9 4-5 PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.055** Ruth jumps off the roof; the others watch from the edge (920-P63; before/after only; PROVISIONAL)
+**T5.2020.055** Ruth jumps off the roof; the others watch from the edge (920-P63; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M9 5 "immediately"
 - Shown: Book 2 move 9 6 PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.056** The squad trains on the move without the battle suits, over a city crying for Geneva (920-P65; before/after only; PROVISIONAL)
+**T5.2020.056** The squad trains on the move without the battle suits, over a city crying for Geneva (920-P65; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M9 6a and 6b; straight after the jump
 - Shown: Book 2 move 9 6a-6b PROVISIONAL (Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, The people of Caledonia crying over Geneva's death, Ruth Carter)
 
-**T5.2020.056~2020.060** Bourn comes to the Academy herself and waits, unseen by the squad (920-P70; somewhere between; PROVISIONAL)
+**T5.2020.056~2020.060** Bourn comes to the Academy herself and waits, unseen by the squad (920-P70; somewhere between; Book 2 first draft, placeholder moves)
 - Placed by: M9 7: there before they leave; when she came is not set
 - Part of it, off the page: Director Harriet Bourn
 - Told: Book 2 move 9 8 PROVISIONAL (Ruth Carter)
 
-**T5.2020.057** Ruth has led the squad to the Academy, shuttered and dusty (920-P66; before/after only; PROVISIONAL)
+**T5.2020.057** Ruth has led the squad to the Academy, shuttered and dusty (920-P66; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M9 6c
 - Shown: Book 2 move 9 6c PROVISIONAL (Victor Hernandez, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski)
 
-**T5.2020.0575** The squad is inside the Academy among Firas's things (920-P68; before/after only; PROVISIONAL)
+**T5.2020.0575** The squad is inside the Academy among Firas's things (920-P68; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M9 6d; between arriving and training
 - Shown: Book 2 move 9 6d PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.058** The squad trains inside the shuttered Academy (920-P67; before/after only; PROVISIONAL)
+**T5.2020.058** The squad trains inside the shuttered Academy (920-P67; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M9 6e
 - Shown: Book 2 move 9 6e PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.0585~2020.059** Bourn puts the news of Geneva's death on in Firas's office to get Ruth's attention (920-P72; somewhere between; PROVISIONAL)
+**T5.2020.0585~2020.059** Bourn puts the news of Geneva's death on in Firas's office to get Ruth's attention (920-P72; somewhere between; Book 2 first draft, placeholder moves)
 - Placed by: M9 8; playing before Ruth goes in, B-0370
 - Part of it, off the page: Director Harriet Bourn
 - Told: Book 2 move 9 8 PROVISIONAL (Ruth Carter)
 
-**T5.2020.059** The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office (920-P71; before/after only; PROVISIONAL)
+**T5.2020.059** The squad leaves the Academy; Ruth stays behind and follows a news broadcast into the office (920-P71; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M9 7 "Afterward"; the broadcast is a maybe (B-0369)
 - Shown: Book 2 move 9 7 PROVISIONAL (Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
-**T5.2020.060** In Firas's office Bourn asks Ruth for help and makes her case (920-P57; before/after only; PROVISIONAL)
+**T5.2020.060** In Firas's office Bourn asks Ruth for help and makes her case (920-P57; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M9 8 to 12; Ruth's answer is not set
 - Shown: Book 2 move 9 8-12 PROVISIONAL (Ruth Carter, Director Harriet Bourn)
 
 ## T5.2030 Ruth's first visit to CADENS
 
-**T5.2030.005~2030.020** Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening (920-P78; somewhere between; PROVISIONAL)
+**T5.2030.005~2030.020** Bourn tells Ruth to say hello to Ms. Whitford: she knows Tess is listening (920-P78; somewhere between; Book 2 first draft, placeholder moves)
 - Placed by: M10 3a; where in the move is not set (B-0377)
 - Shown: Book 2 move 10 3a PROVISIONAL (Ruth Carter, Director Harriet Bourn, Tess Whitford)
 
-**T5.2030.010** Ruth's first day inside CADENS, knowing why (920-P69; before/after only; PROVISIONAL)
+**T5.2030.010** Ruth's first day inside CADENS, knowing why (920-P69; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M10 1 to 3
 - Shown: Book 2 move 10 1-3 PROVISIONAL (Ruth Carter, Tess Whitford, CADENS staff, Howitzer, CADENS operative, Greyhound, CADENS operative, Mercury, CADENS operative)
 
-**T5.2030.020** The chief takes the hall; Ruth sees it on the screens, Tess through a window (920-P58; before/after only; PROVISIONAL)
+**T5.2030.020** The chief takes the hall; Ruth sees it on the screens, Tess through a window (920-P58; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M10 4 and 5
 - Shown: Book 2 move 10 4-5 PROVISIONAL (Chief John Whitford, Harding Kain, Tess Whitford, Ruth Carter)
 - Remembered or narrated: Book 2 move 11 7 PROVISIONAL
 
 ## T5.2040 Jericho's help
 
-**T5.2040.010** Jericho explains that only the drones could do it (920-P59; before/after only; PROVISIONAL)
+**T5.2040.010** Jericho explains that only the drones could do it (920-P59; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M11 1 to 5
 - Shown: Book 2 move 11 1-5 PROVISIONAL (Dr. Ryu Matsuda, Dr. Jericho, Ruth Carter, Tess Whitford)
 - Told: Book 2 move 11 6 PROVISIONAL (Ruth Carter, Ben Bukowski, Tess Whitford, Leah Turner, Victor Hernandez)
 
-**T5.2040.020** On a night roof run Ruth tells the squad what Jericho said and nobody buys it against Tess (920-P60; before/after only; PROVISIONAL)
+**T5.2040.020** On a night roof run Ruth tells the squad what Jericho said and nobody buys it against Tess (920-P60; before/after only; Book 2 first draft, placeholder moves)
 - Placed by: M11 6 "night"
 - Shown: Book 2 move 11 6-7 PROVISIONAL (Ruth Carter, Leah Turner, Victor Hernandez)
 
@@ -1563,273 +1563,273 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 
 ## T5.2050 Kain's rally
 
-**T5.2050.010** Ruth checks on Ahdia and finds her worse (920-P74; before/after only)
+**T5.2050.010** Ruth checks on Ahdia and finds her worse (920-P74; before/after only; Book 2 first draft, not ratified)
 - Placed by: M12 1; Ruth's day at CADENS is behind her
 - Shown: Book 2 move 12 1 (Ruth Carter, Ahdia Bacchus)
 
-**T5.2050.020** Kain names the Go Squad terrorists at a rally; the squad watches from the roofs (920-P75; before/after only)
+**T5.2050.020** Kain names the Go Squad terrorists at a rally; the squad watches from the roofs (920-P75; before/after only; Book 2 first draft, not ratified)
 - Placed by: M12 2 and 3
 - Shown: Book 2 move 12 2-3 (Kain's private security at the rally, Victor Hernandez, Leah Turner, Ben Bukowski, Harding Kain, The crowd at Kain's rally, Tess Whitford, Ruth Carter)
 
-**T5.2050.020~2050.040** Ahdia alone watches the same speech with the sound off (920-P77; somewhere between)
+**T5.2050.020~2050.040** Ahdia alone watches the same speech with the sound off (920-P77; somewhere between; Book 2 first draft, not ratified)
 - Placed by: M12 6; the speech is still on
 - Shown: Book 2 move 12 6 (Ahdia Bacchus)
 
-**T5.2050.030** Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine (920-P76; before/after only)
+**T5.2050.030** Kain's men chase the squad off the roofs; they vanish into the crowd at the shrine (920-P76; before/after only; Book 2 first draft, not ratified)
 - Placed by: M12 4 and 5
 - Shown: Book 2 move 12 4-5 (Kain's private security at the rally, Harding Kain, Ruth Carter, Tess Whitford, Leah Turner, Ben Bukowski, Victor Hernandez)
 
 ## T5.2060 They think they have it
 
-**T5.2060.010** Leah walks the cordon with coffee until a cop says his shift was swapped off the hall (920-P79; before/after only)
+**T5.2060.010** Leah walks the cordon with coffee until a cop says his shift was swapped off the hall (920-P79; before/after only; Book 2 first draft, not ratified)
 - Placed by: M13 1 to 1b
 - Shown: Book 2 move 13 1-1b (Leah Turner, The cops on the convention hall cordon, The cop who complains about his overtime)
 
-**T5.2060.020** Leah crosses the roofs with the coffees (920-P81; before/after only)
+**T5.2060.020** Leah crosses the roofs with the coffees (920-P81; before/after only; Book 2 first draft, not ratified)
 - Placed by: M13 2, straight after
 - Shown: Book 2 move 13 2 (Leah Turner)
 
-**T5.2060.030** The squad puts it together and thinks it has the chief (920-P82; before/after only)
+**T5.2060.030** The squad puts it together and thinks it has the chief (920-P82; before/after only; Book 2 first draft, not ratified)
 - Placed by: M13 3 to 5
 - Shown: Book 2 move 13 3-5a (Leah Turner, Ben Bukowski, Victor Hernandez, Tess Whitford, Ruth Carter)
 
-**T5.2060.030** Leta marches with half the crowd; people cross the road (920-P83; before/after only)
+**T5.2060.030** Leta marches with half the crowd; people cross the road (920-P83; before/after only; Book 2 first draft, not ratified)
 - Placed by: M13 6 "the same hour"
 - Shown: Book 2 move 13 6 (Leta Owolowo, The people of Caledonia, The city's dogs)
 
-**T5.2060.030~2070.050** Chief Whitford keeps contacting Tess about the ball, and she hides it (920-P94; somewhere between)
+**T5.2060.030~2070.050** Chief Whitford keeps contacting Tess about the ball, and she hides it (920-P94; somewhere between; Book 2 first draft, not ratified)
 - Placed by: M13 5a the call, M14 5a the text; the reader is not told until RT 3
 - Part of it, off the page: Chief John Whitford, Tess Whitford
 - Told: Book 2 Ruth and Tess confrontation 3-5 (Ruth Carter); Book 2 Ruth and Tess confrontation 6 (Leah Turner); Book 2 dinner at Tess's 3-4 (Leta Owolowo, Korede Owolowo)
 
 ## T5.2070 Ben follows the money
 
-**T5.2070.010** Ben's army friend tells him his outfit covered the hall (920-P87; before/after only)
+**T5.2070.010** Ben's army friend tells him his outfit covered the hall (920-P87; before/after only; Book 2 first draft, not ratified)
 - Placed by: M14 1
 - Shown: Book 2 move 14 1 (Ben Bukowski, Ben's old army friend who dispatches guards)
 
-**T5.2070.020** Ben works the outer ring at a Kain event (920-P89; before/after only)
+**T5.2070.020** Ben works the outer ring at a Kain event (920-P89; before/after only; Book 2 first draft, not ratified)
 - Placed by: M14 2; he takes the job first
 - Shown: Book 2 move 14 2 (Ben Bukowski, Kain's private security at the rally)
 
-**T5.2070.030** Ben reads the job board and gets the cheque from Kain's foundation (920-P90; before/after only)
+**T5.2070.030** Ben reads the job board and gets the cheque from Kain's foundation (920-P90; before/after only; Book 2 first draft, not ratified)
 - Placed by: M14 3 "payday"
 - Shown: Book 2 move 14 3 (Ben Bukowski, The depot clerk behind the glass)
 
-**T5.2070.040** Ben walks home in the jacket and is spat at (920-P91; before/after only)
+**T5.2070.040** Ben walks home in the jacket and is spat at (920-P91; before/after only; Book 2 first draft, not ratified)
 - Placed by: M14 4
 - Shown: Book 2 move 14 4 (Ben Bukowski, The woman who spits at Ben's feet)
 
-**T5.2070.050** Ben shows the squad the jacket and the cheque; they are sure (920-P92; before/after only)
+**T5.2070.050** Ben shows the squad the jacket and the cheque; they are sure (920-P92; before/after only; Book 2 first draft, not ratified)
 - Placed by: M14 5 and 6
 - Shown: Book 2 move 14 5-6 (Ben Bukowski, Leah Turner, Tess Whitford, Ruth Carter, Victor Hernandez)
 
-**T5.2070.060** Ruth confronts Tess; the reader learns the caller was her father (920-P93; before/after only)
+**T5.2070.060** Ruth confronts Tess; the reader learns the caller was her father (920-P93; before/after only; Book 2 first draft, not ratified)
 - Placed by: RT 1 to 6, after the others have gone in; placement is a holding place
 - Shown: Book 2 Ruth and Tess confrontation 1-6 (Tess Whitford, Ruth Carter, Leah Turner)
 
-**T5.2070.070** Tess goes home; Leta comes in (920-P95; before/after only)
+**T5.2070.070** Tess goes home; Leta comes in (920-P95; before/after only; Book 2 first draft, not ratified)
 - Placed by: DN 1 to 3 "CUT TO"
 - Shown: Book 2 dinner at Tess's 1-3 (Tess Whitford, Leta Owolowo)
 
-**T5.2070.080** Tess, Leta and Korede talk about the ball at dinner; Korede offers to go; Tess says yes to her father (920-P96; before/after only)
+**T5.2070.080** Tess, Leta and Korede talk about the ball at dinner; Korede offers to go; Tess says yes to her father (920-P96; before/after only; Book 2 first draft, not ratified)
 - Placed by: DN 4 to 8
 - Shown: Book 2 dinner at Tess's 4-8 (Korede Owolowo, Tess Whitford, Leta Owolowo)
 
 ## T5.2080 The night of the ball
 
-**T5.2080.010** Tess and Korede are dressed at the penthouse and sent off (920-P97; before/after only)
+**T5.2080.010** Tess and Korede are dressed at the penthouse and sent off (920-P97; before/after only; Book 2 first draft, not ratified)
 - Placed by: DR 1 to 4
 - Shown: Book 2 dress-up 1-4 (Leah Turner, Tess Whitford, Victor Hernandez, Korede Owolowo, Ruth Carter, Ben Bukowski)
 
-**T5.2080.020~2080.900** Ahdia promises Leah she can always be counted on (920-P98; somewhere between)
+**T5.2080.020~2080.900** Ahdia promises Leah she can always be counted on (920-P98; somewhere between; Book 2 first draft, not ratified)
 - Placed by: LA 1 and 2; the night of the send-off is a holding place
 - Shown: Book 2 late night with Leah and Ahdia 1-2 (Leah Turner, Ahdia Bacchus)
 - Remembered or narrated: Book 2 move 17 4
 
-**T5.2080.030** The policeman's ball: the dance, Korede among the cops, Kain takes the empty chair (920-P99; before/after only)
+**T5.2080.030** The policeman's ball: the dance, Korede among the cops, Kain takes the empty chair (920-P99; before/after only; Book 2 first draft, not ratified)
 - Placed by: M15 1 to 4
 - Shown: Book 2 move 15 1-4 (Korede Owolowo, Tess Whitford, Chief John Whitford, The cops at the ball, The cop at the ball who squints at Korede, Harding Kain, Kain's private security at the rally)
 - Told: Book 2 move 16 1 (Ruth Carter, Ben Bukowski, Leah Turner, Victor Hernandez, Tess Whitford)
 
-**T5.2080.040** Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (920-P100; before/after only)
+**T5.2080.040** Kain, the chief and the Secretary go upstairs; Tess slips out and climbs to the balcony (920-P100; before/after only; Book 2 first draft, not ratified)
 - Placed by: M15 5 and 5a
 - Shown: Book 2 move 15 5-5a (Harding Kain, Chief John Whitford, The Secretary of Defense, Tess Whitford, Korede Owolowo)
 
-**T5.2080.050** Tess listens at the window and does not understand what she hears (920-P101; before/after only)
+**T5.2080.050** Tess listens at the window and does not understand what she hears (920-P101; before/after only; Book 2 first draft, not ratified)
 - Placed by: M15 5b and 6
 - Shown: Book 2 move 15 5b-6 (Harding Kain, Chief John Whitford, The Secretary of Defense, Tess Whitford)
 - Told: Book 2 move 15 7 (Korede Owolowo); Book 2 move 16 1 (Ruth Carter, Ben Bukowski, Leah Turner, Victor Hernandez, Tess Whitford)
 
-**T5.2080.060** Tess is back before the song ends; she and Korede ride the bus home (920-P102; before/after only)
+**T5.2080.060** Tess is back before the song ends; she and Korede ride the bus home (920-P102; before/after only; Book 2 first draft, not ratified)
 - Placed by: M15 6a and 7
 - Shown: Book 2 move 15 6a-7 (Tess Whitford, Korede Owolowo, Chief John Whitford)
 
 ## T5.2090 Ben and the cheque
 
-**T5.2090.010** Tess tells the squad what she got; Ben decides to face Kain (920-P103; before/after only)
+**T5.2090.010** Tess tells the squad what she got; Ben decides to face Kain (920-P103; before/after only; Book 2 first draft, not ratified)
 - Placed by: M16 1
 - Shown: Book 2 move 16 1 (Tess Whitford, Ben Bukowski, Ruth Carter, Leah Turner, Victor Hernandez)
 
-**T5.2090.020** Ben confronts Kain at the town hall; "Fake news!"; he is walked out (920-P104; before/after only)
+**T5.2090.020** Ben confronts Kain at the town hall; "Fake news!"; he is walked out (920-P104; before/after only; Book 2 first draft, not ratified)
 - Placed by: M16 2 to 6; whether it is the same day is not stated
 - Shown: Book 2 move 16 2-6 (Ben Bukowski, Kain's private security at the rally, The crowd at Kain's town hall, Harding Kain, The person in the bleachers who shouts "Fake news!", The guard who apologizes to Ben)
 - Played back: Book 2 move 16 7 (Leah Turner, Ben Bukowski)
 
-**T5.2090.030** On the kerb Leah shows Ben that he is already a clip (920-P105; before/after only)
+**T5.2090.030** On the kerb Leah shows Ben that he is already a clip (920-P105; before/after only; Book 2 first draft, not ratified)
 - Placed by: M16 7
 - Shown: Book 2 move 16 7 (Leah Turner, Ben Bukowski)
 
 ## T5.2100 The turn
 
-**T5.2100.010** The police round up a demonstration with a sound cannon and tear gas (920-P125; before/after only)
+**T5.2100.010** The police round up a demonstration with a sound cannon and tear gas (920-P125; before/after only; Book 2 first draft, not ratified)
 - Placed by: M17 1
 - Shown: Book 2 move 17 1 (The police at the roundup, The marchers)
 
-**T5.2100.010~2100.120** Ahdia is not in her room (920-P111; somewhere between)
+**T5.2100.010~2100.120** Ahdia is not in her room (920-P111; somewhere between; Book 2 first draft, not ratified)
 - Placed by: M17 4: an empty bed; where she is and since when is not said
 - Part of it, off the page: Ahdia Bacchus
 - Remembered or narrated: Book 2 move 17 4; Book 2 move 17 5
 
-**T5.2100.020** Leah steps in between a cop and someone on the ground, and is stomped and taken with the rest (920-P126; before/after only)
+**T5.2100.020** Leah steps in between a cop and someone on the ground, and is stomped and taken with the rest (920-P126; before/after only; Book 2 first draft, not ratified)
 - Placed by: M17 2 to 3a
 - Shown: Book 2 move 17 2-3a (Leah Turner, The cop Leah tells to stop, The person on the ground Leah steps in for, The police at the roundup, The people held with Leah)
 
-**T5.2100.030** Leah and hundreds of others are held at the arena parking structure, unbooked (920-P127; before/after only)
+**T5.2100.030** Leah and hundreds of others are held at the arena parking structure, unbooked (920-P127; before/after only; Book 2 first draft, not ratified)
 - Placed by: M17 3b
 - Shown: Book 2 move 17 3b (The cops guarding the arena parking structure, The people held with Leah)
 
-**T5.2100.040** Leah gets a call out to Ahdia's phone; it rings on an empty bed until the cops take hers (920-P109; before/after only)
+**T5.2100.040** Leah gets a call out to Ahdia's phone; it rings on an empty bed until the cops take hers (920-P109; before/after only; Book 2 first draft, not ratified)
 - Placed by: M17 4
 - Shown: Book 2 move 17 4 (Leah Turner, The two marchers who get Leah's phone out, The cop who takes Leah's phone and punches her, The cops guarding the arena parking structure)
 
-**T5.2100.042** Ryu lets Ahdia's phone ring beside her empty bed (920-P123; before/after only)
+**T5.2100.042** Ryu lets Ahdia's phone ring beside her empty bed (920-P123; before/after only; Book 2 first draft, not ratified)
 - Placed by: M17 5; the same call
 - Shown: Book 2 move 17 5 (Dr. Ryu Matsuda)
 
-**T5.2100.045** The phones and shoes are taken and the two who helped are hauled off (920-P144; before/after only)
+**T5.2100.045** The phones and shoes are taken and the two who helped are hauled off (920-P144; before/after only; Book 2 first draft, not ratified)
 - Placed by: M17 4a
 - Shown: Book 2 move 17 4a (The cop who takes Leah's phone and punches her, The two marchers who get Leah's phone out, The cops guarding the arena parking structure)
 
-**T5.2100.048** Leah, held and scared, thinks about Firas and fear (920-P145; before/after only; PROPOSED)
+**T5.2100.048** Leah, held and scared, thinks about Firas and fear (920-P145; before/after only; Book 2 first draft, only proposed)
 - Placed by: M17 4a-ii; placed as a maybe, so counted with the proposed; what the flashback shows is not set
 - Shown: Book 2 move 17 4a-ii PROPOSED (Leah Turner)
 
-**T5.2100.050** Leah is punched for her answer (920-P128; before/after only)
+**T5.2100.050** Leah is punched for her answer (920-P128; before/after only; Book 2 first draft, not ratified)
 - Placed by: M17 4b
 - Shown: Book 2 move 17 4b (The cop who takes Leah's phone and punches her, Leah Turner)
 
-**T5.2100.055** Ryu finds out where the call came from, through CADENS; not shown (920-P130; before/after only)
+**T5.2100.055** Ryu finds out where the call came from, through CADENS; not shown (920-P130; before/after only; Book 2 first draft, not ratified)
 - Placed by: M17 5
 - Part of it, off the page: Dr. Ryu Matsuda
 - Remembered or narrated: Book 2 move 17 5
 
-**T5.2100.058** Ryu makes the anonymous call; who made it is not shown (920-P124; before/after only)
+**T5.2100.058** Ryu makes the anonymous call; who made it is not shown (920-P124; before/after only; Book 2 first draft, not ratified)
 - Placed by: M17 5a
 - Part of it, off the page: Dr. Ryu Matsuda
 - Remembered or narrated: Book 2 move 17 5a
 
-**T5.2100.059** The squad gets a tip from nobody (920-P131; before/after only)
+**T5.2100.059** The squad gets a tip from nobody (920-P131; before/after only; Book 2 first draft, not ratified)
 - Placed by: M17 5a; who takes the call, and whether Ruth hears of it before the hall, is not set
 - Shown: Book 2 move 17 5a (nobody on the page)
 - Told: Book 2 move 18 1 (Tess Whitford, Ruth Carter, Ben Bukowski, Victor Hernandez)
 
-**T5.2100.060** Ryu tells Ruth that Ahdia is asleep (920-P108; before/after only)
+**T5.2100.060** Ryu tells Ruth that Ahdia is asleep (920-P108; before/after only; Book 2 first draft, not ratified)
 - Placed by: M17 5b, on his way out
 - Shown: Book 2 move 17 5b (Dr. Ryu Matsuda, Ruth Carter)
 
-**T5.2100.070** The squad tries Ahdia, gets nothing, and goes without her (920-P120; before/after only)
+**T5.2100.070** The squad tries Ahdia, gets nothing, and goes without her (920-P120; before/after only; Book 2 first draft, not ratified)
 - Placed by: M18 1
 - Shown: Book 2 move 18 1 (Tess Whitford, Ruth Carter, Ben Bukowski, Victor Hernandez)
 
-**T5.2100.080** The buses start again; Leah is put in line for the first (920-P129; before/after only)
+**T5.2100.080** The buses start again; Leah is put in line for the first (920-P129; before/after only; Book 2 first draft, not ratified)
 - Placed by: M17 4c; placed after Ryu's part because the squad must still find her there, the pages do not say
 - Shown: Book 2 move 17 4c (The cops guarding the arena parking structure)
 
-**T5.2100.090** Ben makes a scene at the arena ramp and the cameras go to snow (920-P132; before/after only)
+**T5.2100.090** Ben makes a scene at the arena ramp and the cameras go to snow (920-P132; before/after only; Book 2 first draft, not ratified)
 - Placed by: M18 2
 - Shown: Book 2 move 18 2 (Ben Bukowski, The cops guarding the arena parking structure, Tess Whitford)
 
-**T5.2100.100** Tess and Victor teleport into the arena, and Victor finds Leah in the smoke (920-P133; before/after only)
+**T5.2100.100** Tess and Victor teleport into the arena, and Victor finds Leah in the smoke (920-P133; before/after only; Book 2 first draft, not ratified)
 - Placed by: M18 3 and 3a
 - Shown: Book 2 move 18 3-3a (Tess Whitford, Victor Hernandez, The cops guarding the arena parking structure, Leah Turner)
 
-**T5.2100.105** Victor and Tess drop the guards; Victor knocks out the one who punched Leah (920-P134; before/after only)
+**T5.2100.105** Victor and Tess drop the guards; Victor knocks out the one who punched Leah (920-P134; before/after only; Book 2 first draft, not ratified)
 - Placed by: M18 3b and 3c
 - Shown: Book 2 move 18 3b-3c (Victor Hernandez, Tess Whitford, The cops guarding the arena parking structure, The cop who takes Leah's phone and punches her)
 
-**T5.2100.110** Victor cuts the ties and the held people run for it, filming (920-P135; before/after only)
+**T5.2100.110** Victor cuts the ties and the held people run for it, filming (920-P135; before/after only; Book 2 first draft, not ratified)
 - Placed by: M18 4 and 5
 - Shown: Book 2 move 18 4-5 (Victor Hernandez, The people held with Leah, The marchers, The cops guarding the arena parking structure)
 
-**T5.2100.115** Tess and Victor teleport Leah out (920-P136; before/after only)
+**T5.2100.115** Tess and Victor teleport Leah out (920-P136; before/after only; Book 2 first draft, not ratified)
 - Placed by: M18 6
 - Shown: Book 2 move 18 6 (Tess Whitford, Victor Hernandez)
 
-**T5.2100.130** Ruth tells Leah months; Ahdia comes out of her room exhausted (920-P137; before/after only)
+**T5.2100.130** Ruth tells Leah months; Ahdia comes out of her room exhausted (920-P137; before/after only; Book 2 first draft, not ratified)
 - Placed by: M18 7
 - Shown: Book 2 move 18 7 (Ruth Carter, Leah Turner, Ahdia Bacchus, Tess Whitford, Victor Hernandez)
 
-**T5.2100.140** Ruth finishes mending Leah and goes to CADENS alone (920-P146; before/after only)
+**T5.2100.140** Ruth finishes mending Leah and goes to CADENS alone (920-P146; before/after only; Book 2 first draft, not ratified)
 - Placed by: M19 1 and 2; read as the same night because M18 7 and M19 1 show the same mending
 - Shown: Book 2 move 19 1-2 (Ruth Carter, Leah Turner, Tess Whitford)
 
-**T5.2100.150** Tess and her FAERIS teleport away from CADENS to follow Kain, and leave Ruth unwatched (920-P147; before/after only)
+**T5.2100.150** Tess and her FAERIS teleport away from CADENS to follow Kain, and leave Ruth unwatched (920-P147; before/after only; Book 2 first draft, not ratified)
 - Placed by: M19 3 and 4
 - Shown: Book 2 move 19 3-4 (Ruth Carter, Tess Whitford)
 
-**T5.2100.160** Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones (920-P148; before/after only)
+**T5.2100.160** Kain, furious that one of his was taken, orders the chief about; Tess listens and learns of the clones (920-P148; before/after only; Book 2 first draft, not ratified)
 - Placed by: M19 5, 7 and 8; cut against the lab; "tomorrow" fits the podium of M18 8
 - Shown: Book 2 move 19 5 (Tess Whitford, Harding Kain, Chief John Whitford); Book 2 move 19 7-8 (Harding Kain, Tess Whitford, Chief John Whitford)
 
-**T5.2100.165** Jericho names Eidolon to Ruth (920-P149; before/after only)
+**T5.2100.165** Jericho names Eidolon to Ruth (920-P149; before/after only; Book 2 first draft, not ratified)
 - Placed by: M19 6 and 9 to 11; the first time anyone in the story is told its name; cut against the garage
 - Shown: Book 2 move 19 6 (Dr. Jericho, Ruth Carter); Book 2 move 19 9-11 (Dr. Jericho, Ruth Carter)
 
-**T5.2100.172** Eidolon moves through CADENS and closes on Ruth, and she panics (920-P163; before/after only)
+**T5.2100.172** Eidolon moves through CADENS and closes on Ruth, and she panics (920-P163; before/after only; Book 2 first draft, not ratified)
 - Placed by: M20 1 to 6; read as the same night, straight after Jericho's door
 - Rulings: B-0470, B-0484, B-0498, B-0499
 - Shown: Book 2 move 20 1-6 (Eidolon, CADENS staff, Ruth Carter)
 
-**T5.2100.173** Ruth takes an auto injector from her old lab (920-P164; before/after only)
+**T5.2100.173** Ruth takes an auto injector from her old lab (920-P164; before/after only; Book 2 first draft, not ratified)
 - Placed by: M20 7; whether it belongs here or at move 22 is open
 - Shown: Book 2 move 20 7 (Ruth Carter)
 
-**T5.2100.174** Ryu finds Ruth in the corridor and gets her out (920-P165; before/after only)
+**T5.2100.174** Ryu finds Ruth in the corridor and gets her out (920-P165; before/after only; Book 2 first draft, not ratified)
 - Placed by: M20 8
 - Shown: Book 2 move 20 8 (Dr. Ryu Matsuda, Ruth Carter)
 
-**T5.2100.175** Tess's FAERIS teleports her out of the garage before she wants to leave, worried about Ruth (920-P166; before/after only)
+**T5.2100.175** Tess's FAERIS teleports her out of the garage before she wants to leave, worried about Ruth (920-P166; before/after only; Book 2 first draft, not ratified)
 - Placed by: M19 12; told in move 19, and it leads straight to M20 8a
 - Shown: Book 2 move 19 12 (nobody on the page)
 
-**T5.2100.176** Tess and her FAERIS reach CADENS after Ruth is gone; it detects Eidolon, records it and takes Tess home (920-P167; before/after only)
+**T5.2100.176** Tess and her FAERIS reach CADENS after Ruth is gone; it detects Eidolon, records it and takes Tess home (920-P167; before/after only; Book 2 first draft, not ratified)
 - Placed by: M20 8a "moments later"
 - Shown: Book 2 move 20 8a (Tess Whitford, CADENS staff, Dr. Jericho)
 
-**T5.2100.177** Ryu leaves Ruth alone in the dark penthouse (920-P168; before/after only)
+**T5.2100.177** Ryu leaves Ruth alone in the dark penthouse (920-P168; before/after only; Book 2 first draft, not ratified)
 - Placed by: M20 9 and 10; told after 8a, the order against it is not stated
 - Shown: Book 2 move 20 9-10 (Dr. Ryu Matsuda, Ruth Carter, Leah Turner)
 
-**T5.2100.180** Leta and Tess at the apartment (920-P151; before/after only)
+**T5.2100.180** Leta and Tess at the apartment (920-P151; before/after only; Book 2 first draft, not ratified)
 - Placed by: M19 13 "later that night"; after M20 8a
 - Shown: Book 2 move 19 13 (Leta Owolowo, The marchers, Tess Whitford)
 
-**T5.2100.190** Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods (920-P152; before/after only)
+**T5.2100.190** Kain calls the Secretary of Defense about Bourn's agency and sends TRIOMF Security into the neighbourhoods (920-P152; before/after only; Book 2 first draft, not ratified)
 - Placed by: M19 14; before the podium by order of the garage scene, the beat does not say
 - Shown: Book 2 move 19 14 (Harding Kain)
 
 ## T5.2110 Kain steps into the middle
 
-**T5.2110.010** Kain says the police have failed the city; his security takes the corners (920-P138; before/after only)
+**T5.2110.010** Kain says the police have failed the city; his security takes the corners (920-P138; before/after only; Book 2 first draft, not ratified)
 - Placed by: M18 8, morning to evening
 - Shown: Book 2 move 18 8 (Chief John Whitford, Harding Kain)
 
-**T5.2110.025** Ruth sits up all night with the injector and does not knock on Ahdia's door (920-P182; before/after only)
+**T5.2110.025** Ruth sits up all night with the injector and does not knock on Ahdia's door (920-P182; before/after only; Book 2 first draft, not ratified)
 - Placed by: M22 1 and 2, "morning light"; read as the morning of the march, before the feed of it
 - Shown: Book 2 move 22 1-2 (Ruth Carter, Leah Turner)
 
-**T5.2110.030** The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front (920-P172; before/after only)
+**T5.2110.030** The march sets off for TRIOMF headquarters, with Leta, Tess and Korede at the front (920-P172; before/after only; Book 2 first draft, not ratified)
 - Placed by: M21 1 to 4, morning; read as the morning after the night at CADENS, because Tess comes straight from it; the order against M18 8 is not stated
 - Rulings: B-0509, B-0520, B-0521
 - Shown: Book 2 move 21 1-4 (Tess Whitford, Leta Owolowo, Korede Owolowo, The marchers, Victor Hernandez, Ben Bukowski)
@@ -1838,31 +1838,31 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 - Placed by: during the march; when in the day is not placed
 - Rulings: B-0522, B-0137
 
-**T5.2110.040** Eidolon passes through the march, and the people Victor and Ben come to help turn on them (920-P173; before/after only)
+**T5.2110.040** Eidolon passes through the march, and the people Victor and Ben come to help turn on them (920-P173; before/after only; Book 2 first draft, not ratified)
 - Placed by: M21 5 to 7
 - Rulings: B-0472, B-0495
 - Shown: Book 2 move 21 5-7 (Eidolon, The marchers, The marcher who goes down in the crush, Victor Hernandez, Ben Bukowski)
 
-**T5.2110.041** Ruth watches the march close on Victor and Ben on live television and does not move (920-P183; before/after only)
+**T5.2110.041** Ruth watches the march close on Victor and Ben on live television and does not move (920-P183; before/after only; Book 2 first draft, not ratified)
 - Placed by: M22 3 and 4; the same minutes as M21 6 and 7
 - Shown: Book 2 move 22 3-4 (The marchers, Ruth Carter)
 
-**T5.2110.042** Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why (920-P174; before/after only)
+**T5.2110.042** Leta is petrified and Korede cries hysterically beside Tess, who is not changed and does not know why (920-P174; before/after only; Book 2 first draft, not ratified)
 - Placed by: M21 8 and 9
 - Rulings: B-0525
 - Shown: Book 2 move 21 8-9 (Leta Owolowo, Korede Owolowo, Tess Whitford)
 
-**T5.2110.050** Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta (920-P175; before/after only)
+**T5.2110.050** Tess leaves Leta and Korede and gets Victor and Ben out to the penthouse; the march goes on around Leta (920-P175; before/after only; Book 2 first draft, not ratified)
 - Placed by: M21 10 and 11
 - Rulings: B-0472
 - Shown: Book 2 move 21 10-11 (Tess Whitford, Victor Hernandez, Ben Bukowski, The marchers, Leta Owolowo, Korede Owolowo)
 
-**T5.2110.052** Tess brings Victor and Ben home bloody, and Ruth cannot help them (920-P184; before/after only)
+**T5.2110.052** Tess brings Victor and Ben home bloody, and Ruth cannot help them (920-P184; before/after only; Book 2 first draft, not ratified)
 - Placed by: M22 5 to 9; Ruth's lowest point
 - Rulings: B-0500, B-0504, B-0505
 - Shown: Book 2 move 22 5-9 (Tess Whitford, Victor Hernandez, Ben Bukowski, Ruth Carter, Leah Turner)
 
-**T5.2110.054** The Secretary of Defense suspends Bourn's agency (920-P185; before/after only)
+**T5.2110.054** The Secretary of Defense suspends Bourn's agency (920-P185; before/after only; Book 2 first draft, not ratified)
 - Placed by: M22 10, on the television nobody is watching
 - Shown: Book 2 move 22 10 (The Secretary of Defense)
 

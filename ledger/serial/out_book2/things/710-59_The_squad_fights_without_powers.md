@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the first draft (not ratified) (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 710-59.2.b00.610.003 | move 13 3 | Used |  |  |
 | 710-59.2.b00.610.004 | move 15 5a | Used |  |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (8)
+## First draft, only holding a place, counted apart (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

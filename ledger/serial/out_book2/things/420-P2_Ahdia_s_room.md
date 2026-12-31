@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (10)
+## In the first draft (not ratified) (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ Beats and rulings, not finished pages.
 | 420-P2.2.r03.900.001 | B-0294 | Ruled | Tess and Ahdia teleported everyone to the MCC on the roof of the penthouse. The squad gets out of the MCC onto the roof, keeps walking, undoing their battle suits (an excuse to describe the suits through actions), and enters the penthouse still talking: some go to the kitchen right away for a snack, others find a cozy spot to be on their phones, all while engaging each other in dialogue. Ahdia slips into her room. | Ahdia Bacchus, Tess Whitford, The Go Squad, Ahdia's penthouse, The MCC, The squad's battle suits, The squad's debate after the march |
 | 420-P2.2.r04.900.002 | B-0324 | Ruled | After Ahdia slips into her room she texts someone 'u up?', and then the book cuts to Ryu showing up with the CR-7. A nice touch (Joe). | Ahdia Bacchus, Dr. Ryu Matsuda, CR-7, Ahdia's CR-7 treatment with Ryu, The "u up?" text |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

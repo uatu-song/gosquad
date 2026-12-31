@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the first draft (not ratified) (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Beats and rulings, not finished pages.
 | 820-5.2.b00.650.005 | backstage scene 2 | Occurs | hands her half the dinner | Geneva Windrow |
 | 820-5.2.b00.650.006 | backstage scene 5 | Occurs | a joke about how much Harriet worries | Geneva Windrow |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

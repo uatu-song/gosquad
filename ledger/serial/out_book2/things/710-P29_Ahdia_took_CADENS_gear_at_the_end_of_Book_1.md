@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the first draft (not ratified) (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P29.2.r04.900.001 | B-0319 | Ruled | Ahdia stole CADENS gear at the end of Book 1 to use. She thinks they'll nab her or something if she goes to HQ, even though Bourn knows about it and let it happen. This is why she refuses Ryu a lift to HQ. | Ahdia Bacchus, Director Harriet Bourn, CADENS, Dr. Ryu Matsuda, Ryu asks Ahdia for a lift |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

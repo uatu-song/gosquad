@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the first draft (not ratified) (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 410-27.2.r00.900.001 | B-0082, changed in part by B-0209 | Ruled | Move 2 (c4, the c-pawn) is the march, with Victor in it as a civilian. He is not centered and not identified as Go Squad; he is described only as the community center director (or whatever his day role is) taking part in the protest. | Victor Hernandez, The Go Squad, The march |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

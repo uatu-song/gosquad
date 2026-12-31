@@ -2,14 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the first draft (not ratified) (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 190-P8.2.b03.630.001 | debate 7 | Setup planted | "some of those cops order from her every morning" |  |
 | 190-P8.2.b00.635.001 | move 19 6 | Setup returns | "a hand on a holster" |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (5)
+## First draft, only holding a place, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

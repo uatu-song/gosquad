@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (46)
+## In the first draft (not ratified) (46)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -79,7 +79,7 @@ Beats and rulings, not finished pages.
 | 420-2.2.r00.900.020 | LC-0080 | Ruled | In Book 2 the MCC (mobile command center) sits on the roof of Ahdia's penthouse; she works from there. | Ahdia Bacchus, The MCC |
 | 420-2.2.r00.900.021 | I-0320 | Ruled | Her base in Book 2. Book 1 ch30:353-359 shows her in it on a roof; the first edition names it the MCC on the roof of her penthouse. | The MCC |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## First draft, only holding a place, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

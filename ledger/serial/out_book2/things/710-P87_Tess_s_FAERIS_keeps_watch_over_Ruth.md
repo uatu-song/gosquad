@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (10)
+## In the first draft (not ratified) (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ Beats and rulings, not finished pages.
 | 710-P87.2.r19.900.002 | B-0461 | Ruled | Joe's go-ahead to lay move 19 out on the footing agreed in the thread: Ruth leaves from mending Leah and goes to Jericho alone, who names Eidolon; Tess takes her FAERIS off Ruth to spy on Kain and her father, learns of the clones and that her father is a goon. The shots are Claude's proposal, not ratified. | Ruth Carter, Tess Whitford, Leah Turner, Harding Kain, Dr. Jericho, FAERIS, Eidolon, Tess's own FAERIS drone |
 | 710-P87.2.r00.900.003 | B-0478, series, changed in part by B-0511 | Ruled | FAERIS can detect Eidolon, and would have if it had still been with Ruth. That is the reason she was protected from infection before: Eidolon did not want to be detected, so they steered clear of FAERIS's field of view. With the drone gone at move 19, Ruth is exposed. | Eidolon, Ruth Carter, Translocation (FAERIS), FAERIS, FAERIS can detect Eidolon |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

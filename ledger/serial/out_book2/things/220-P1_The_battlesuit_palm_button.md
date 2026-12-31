@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the first draft (not ratified) (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Beats and rulings, not finished pages.
 | 220-P1.2.r00.900.001 | B-0226 | Ruled | In Book 2 each squad member's battlesuit has a palm button. Pressing it only lights a signal on Ahdia's monitor; she answers by having a FAERIS drone teleport her to that member's location and then back. This replaces the Book 1 gesture triggers as the way a power is called. | The Go Squad, Ahdia caused the squad's "powers", Firas's ski mask, Ahdia Bacchus, FAERIS |
 | 220-P1.2.r00.900.002 | B-0228 | Ruled | Nobody watching notices the palm button being pressed. From outside, the squad simply look like they have powers. The button is mechanism, not a visible beat. | The Go Squad, Ahdia caused the squad's "powers" |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the first draft (not ratified) (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Beats and rulings, not finished pages.
 | 710-P15.2.r00.900.001 | B-0156 | Ruled | Bourn: the personal, direct relationship with Geneva; protecting the agency, for which the election is pivotal. | Director Harriet Bourn, Geneva Windrow, Geneva and Bourn's friendship |
 | 710-P15.2.r00.900.002 | B-0158 | Ruled | Kain: on the election campaign, winning only because of Eidolon's influence and other cheating measures. | Harding Kain, Eidolon |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

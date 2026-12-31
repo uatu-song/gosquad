@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (16)
+## In the first draft (not ratified) (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Beats and rulings, not finished pages.
 | 810-1.2.b00.800.015 | move 21 2 | Theme | leads it from the front | Leta Owolowo |
 | 810-1.2.b00.800.016 | move 21 7 | Theme | cover the one who fell | Victor Hernandez, Ben Bukowski |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

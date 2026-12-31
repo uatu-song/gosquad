@@ -2,14 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the first draft (not ratified) (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 850-3.2.b03.650.001 | shot 3.2 | Occurs | The rooftop gap: Tess's first jump, lines 2 to 8 | The Go Squad, Firas Bacchus, Tess Whitford |
 | 850-3.2.b00.650.002 | move 13 2 | Occurs | Leah crosses the roofs with a tray of six coffees, line 2 | Leah Turner |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

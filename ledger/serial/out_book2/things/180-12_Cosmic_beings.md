@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the first draft (not ratified) (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ Beats and rulings, not finished pages.
 | 180-12.2.r00.900.006 | B-0243 | Ruled | A scene with Bellatrix is allowed in Book 2, since she appears in Book 1. The writing of the tearing scene can be very esoteric and poetic. | Bellatrix |
 | 180-12.2.r00.900.007 | B-0244, changed in part by B-0310 | Ruled | Geneva was the avatar Bellatrix was going to use. When Geneva dies, Bellatrix has to back the remaining horse, Kain. The tearing of the fear fragment after Geneva's death is accepted as the best working reading ('the best we have to work with'). | Bellatrix |
 | 180-12.2.r00.900.008 | B-0254, series | Ruled | Bellatrix is a reactor more than a schemer. She is more like a force of nature than a criminal. Scheming is a human trait. | Bellatrix |
-| 180-12.2.r00.900.009 | B-0287, changed in part by B-0309 | Ruled | The ten tearing shots (Bellatrix tears the fear fragment out of the whole being; Eidolon's origin) are ratified. The tearing is its own chapter, no part of chapter 4. It sits after Geneva is shot; chapter number not set. Shots: BEATS_FEAR_RESPONSE.md. | Bellatrix |
+| 180-12.2.r00.900.009 | B-0287, changed in part by B-0309, about the first draft, no longer standing | Ruled | The ten tearing shots (Bellatrix tears the fear fragment out of the whole being; Eidolon's origin) are ratified. The tearing is its own chapter, no part of chapter 4. It sits after Geneva is shot; chapter number not set. Shots: BEATS_FEAR_RESPONSE.md. | Bellatrix |
 | 180-12.2.r00.900.010 | B-0310 | Ruled | The tearing happens before the book's events (it is the prologue). It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. This replaces the working reading that the tearing itself happens after Geneva's death; the rest of that ruling (Geneva was Bellatrix's avatar; she then backs Kain) stands. | Bellatrix |
 | 180-12.2.r00.900.011 | B-0311 | Ruled | Both stand: the brief poetic prologue (under a page), and the ten-shot tearing chapter used right after Geneva is shot, as the full telling (shots 1-8 what already happened, 9-10 the deployment). To be massaged into place when the book gets there. This reverses 'replace' from B-0309. | Bellatrix |
 | 180-12.2.r00.900.012 | B-0560, open, not chosen | Ruled | OPEN, Joe's three possibilities for how Kain stands to Eidolon (completes the 'either' of B-0559): (1) Kain does not care what Eidolon does to the city; (2) Kain is working together with Eidolon; (3) the boss, Bellatrix, has too many chefs in the kitchen, and the two of them, Kain and Eidolon, are competing against each other a bit. None chosen yet. | Bellatrix |

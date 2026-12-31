@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (22)
+## In the first draft (not ratified) (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ Beats and rulings, not finished pages.
 | 180-4.2.r00.900.018 | K-0496 | Ruled | TEAM: learns. In Book 2 the team learns he comes back from death. Punch #15. | Kain's copies |
 | 180-4.2.r00.900.019 | K-0497 | Ruled | PUBLIC: does-not-know. Punch #15. | Kain's copies |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

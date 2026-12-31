@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the first draft (not ratified) (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P84.2.r00.900.001 | B-0452 | Ruled | Tess's arc carries the theme of her father being someone she is ashamed of. That is the pressure point to squeeze (said while reworking move 19). | Tess Whitford |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

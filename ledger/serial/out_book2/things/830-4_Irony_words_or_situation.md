@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (58)
+## In the first draft (not ratified) (58)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -65,7 +65,7 @@ Beats and rulings, not finished pages.
 | 830-4.2.b00.650.057 | move 22 6 | Occurs | The doctor does not come |  |
 | 830-4.2.b00.650.058 | tearing 5 | Occurs | there is nothing there |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (9)
+## First draft, only holding a place, counted apart (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

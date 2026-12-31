@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (30)
+## In the first draft (not ratified) (30)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ Beats and rulings, not finished pages.
 | 830-20.2.b00.650.029 | tearing 9 | Occurs | a shape with too many sides |  |
 | 830-20.2.b00.650.030 | tearing 10 | Occurs | checking the lock |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (9)
+## First draft, only holding a place, counted apart (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

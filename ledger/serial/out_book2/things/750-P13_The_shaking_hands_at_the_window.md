@@ -2,14 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the first draft (not ratified) (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 750-P13.2.b00.630.001 | tearing 3 | Setup planted | "their hands shaking" |  |
 | 750-P13.2.b00.640.001 | tearing 10 | Pays off | "this time they're checking the lock" |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (12)
+## In the first draft (not ratified) (12)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ Beats and rulings, not finished pages.
 | 810-10.2.b00.800.011 | move 17 3a | Theme | what stepping in costs | Leah Turner |
 | 810-10.2.b00.800.012 | move 18 7 | Theme | months | Leah Turner |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

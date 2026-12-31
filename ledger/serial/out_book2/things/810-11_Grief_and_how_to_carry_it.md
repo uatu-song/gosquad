@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (9)
+## In the first draft (not ratified) (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ Beats and rulings, not finished pages.
 | 810-11.2.r00.900.003 | HL-0007 | Ruled | Book 2: the team reads her withdrawal as grief for Firas. She is grieving, and also running the island. | Ahdia Bacchus, Firas Bacchus, Exile Island |
 | 810-11.2.r00.900.004 | T-0593 | Ruled | The team reads her withdrawal as grief for Firas. Logged in canon/book_2/DECISIONS_LOG.md, punch #13. | Ahdia secret campaign, Firas Bacchus |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (5)
+## First draft, only holding a place, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

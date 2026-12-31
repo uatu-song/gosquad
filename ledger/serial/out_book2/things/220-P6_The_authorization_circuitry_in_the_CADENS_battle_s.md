@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the first draft (not ratified) (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 220-P6.2.r00.900.001 | B-0371 | Ruled | Ruth's authorization inside CADENS needs little explaining: she is wearing the CADENS battle suit again. That signifies enough, and the circuitry embedded in the suit gives her authorization. This replaces Claude's cover of her coming in as Ahdia's physician. | Ruth Carter, Ahdia Bacchus, CADENS, The squad's battle suits |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

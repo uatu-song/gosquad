@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the first draft (not ratified) (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P100.2.r00.640.001 | ruling B-0163 | Pays off | "the merge of the investigations at moves 27 to 29" (reader's pick) |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

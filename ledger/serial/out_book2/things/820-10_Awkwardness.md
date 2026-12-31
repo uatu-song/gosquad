@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the first draft (not ratified) (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Beats and rulings, not finished pages.
 | 820-10.2.b00.650.005 | dinner at Tess's 7 | Occurs | I'll go | Korede Owolowo |
 | 820-10.2.b00.650.006 | move 17 5b | Occurs | she's real sleepy | Dr. Ryu Matsuda |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

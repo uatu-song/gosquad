@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (17)
+## In the first draft (not ratified) (17)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ Beats and rulings, not finished pages.
 | 820-12.2.b00.650.016 | move 16 4 | Occurs | Mr. Bukowski. You work for me | Harding Kain |
 | 820-12.2.b00.650.017 | move 18 3a | Occurs | That codename sucks. | Leah Turner |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

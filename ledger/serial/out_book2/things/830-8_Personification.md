@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the first draft (not ratified) (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 830-8.2.b00.650.003 | move 16 5 | Occurs | Grief goes looking for a villain |  |
 | 830-8.2.b00.650.004 | move 19 4 | Occurs | It does not go |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

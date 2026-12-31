@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (22)
+## In the first draft (not ratified) (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ Beats and rulings, not finished pages.
 | 810-P1.2.r00.900.003 | B-0191 | Ruled | Firas's teaching on fear (Joe's wording, 'something like that'): fight, flight or freeze are all three usable as fuel. Planted early where it sounds like fortune-cookie nonsense; pays off when it becomes useful in the moment. | Firas Bacchus, Firas's line on fear |
 | 810-P1.2.r00.900.004 | B-0192 | Ruled | Working title for Book 2: Go Squad: Fear Response. | The Go Squad |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

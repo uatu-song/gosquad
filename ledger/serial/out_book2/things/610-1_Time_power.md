@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (5)
+## In the first draft (not ratified) (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Beats and rulings, not finished pages.
 | 610-1.2.r00.900.005 | PW-0003, series | Ruled | In Book 2 she keeps using it and hides it better. | Ahdia Bacchus |
 | 610-1.2.r00.900.006 | PW-0004, series | Ruled | Far better control of the same powers than Ahdia-5. | Diana (Ahdia Prime), Ahdia Bacchus |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

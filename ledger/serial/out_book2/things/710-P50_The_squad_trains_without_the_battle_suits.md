@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the first draft (not ratified) (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P50.2.r00.900.001 | B-0357 | Ruled | After Ruth's announcement and jump, what the squad is doing is simply training: they need to sharpen their skills without the battle suits. The team smirk and are excited about the fun. Then a description of each of them doing cool parkour stuff. They end up back at the Parkour Academy, which is shuttered and dusty. | Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, The squad's battle suits |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (7)
+## First draft, only holding a place, counted apart (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

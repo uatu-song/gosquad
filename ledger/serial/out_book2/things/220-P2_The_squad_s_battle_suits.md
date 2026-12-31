@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (10)
+## In the first draft (not ratified) (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ Beats and rulings, not finished pages.
 | 220-P2.2.r00.900.003 | B-0357 | Ruled | After Ruth's announcement and jump, what the squad is doing is simply training: they need to sharpen their skills without the battle suits. The team smirk and are excited about the fun. Then a description of each of them doing cool parkour stuff. They end up back at the Parkour Academy, which is shuttered and dusty. | Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, The squad trains without the battle suits |
 | 220-P2.2.r00.900.004 | B-0371 | Ruled | Ruth's authorization inside CADENS needs little explaining: she is wearing the CADENS battle suit again. That signifies enough, and the circuitry embedded in the suit gives her authorization. This replaces Claude's cover of her coming in as Ahdia's physician. | Ruth Carter, Ahdia Bacchus, CADENS, The authorization circuitry in the CADENS battle suit |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

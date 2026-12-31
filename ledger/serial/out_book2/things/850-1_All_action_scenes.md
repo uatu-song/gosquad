@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (13)
+## In the first draft (not ratified) (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -20,7 +20,7 @@ Beats and rulings, not finished pages.
 | 850-1.2.b00.650.012 | move 21 5 | Occurs | The march turns on Victor and Ben, who will not hit back, lines 5 to 7 | Eidolon, The marchers, The marcher who goes down in the crush, Victor Hernandez, Ben Bukowski |
 | 850-1.2.b00.650.013 | move 21 10 | Occurs | Tess gets Victor and Ben out of the march, line 10 | Tess Whitford, Victor Hernandez, Ben Bukowski |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

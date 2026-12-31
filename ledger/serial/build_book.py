@@ -70,6 +70,14 @@ def bookof(id,b):
         if MOVED[id][0]==b:return MOVED[id][1],', '+MOVED[id][2]
         print(f'note: {id} was refiled in the ledger as {b}; its line in books.txt is not used')
     return b,''
+# Book-wide first draft (tags/bN_draft.txt): Joe set the laid-out moves back to a draft. Labels only; codes and rows stay as they are.
+DF=f'{H}/tags/b{N}_draft.txt';DRAFT=os.path.exists(DF);DRID=set(re.findall(r'B-\d+',re.sub(r'(?m)^#.*','',open(DF).read()))) if DRAFT else set()
+def dl(s):
+    "ratified wording to first-draft wording, on lines the build writes itself"
+    if not DRAFT:return s
+    for a,z in (('Ratified shots coded','First-draft shots coded'),('In the ratified shots','In the first draft (not ratified)'),('In ratified shots','In first-draft shots'),('Beats ratified PROVISIONALLY','First-draft beats that were only holding a place'),('Ratified PROVISIONALLY, expected to change, counted apart','First draft, only holding a place, counted apart'),('Joe ratified these to hold the place and they are expected to change (B-0354).','Moves 8 to 11.'),('Provisional, counted apart','Placeholder, counted apart'),('Every beat laid out so far is ratified or ratified provisionally.','Nothing in the first draft is ratified.')):s=s.replace(a,z)
+    return s
+dsrc=lambda o:'first draft, ' if DRAFT and o[0]!=1 else ''
 rows=[]   # order, slot, ref, key, concept, text, with. order[0]: 0 ratified shot, 1 ruling, 2 proposed beat, 3 provisionally ratified beat
 PO={'':0,'PROPOSED':2,'PROVISIONAL':3};PS2={0:'',1:'',2:'PROPOSED',3:'PROVISIONAL'}
 # sections of the beats file: words in the heading, tag letter, name, chapter it is filed under (0 = not set)
@@ -204,6 +212,7 @@ for i,(id,ch,scope,v,ks,am,lb) in enumerate(rul):
     if id in('B-0532','B-0533'):hold=', chosen by Joe in B-0535'
     if id in('B-0530',):hold=', set aside by B-0535'
     if id=='B-0501':hold=', locked with the rest of the journey by B-0504, some details still a maybe'
+    if id in DRID:hold+=', about the first draft, no longer standing'
     nh+=hold==', holding idea'
     for k in ks:rows.append(((1,i),f'r{ch:02d}',id+('' if scope==f'Book {N}' else ', series')+lb+(f', changed in part by {am}' if am else '')+hold,k,900,v,[x for x in ks if x!=k]))
 if SE:
@@ -242,22 +251,22 @@ with open(O+(f'/BOOK_{N}_BEATS_AND_RULINGS.tsv' if N in BEATS else f'/BOOK_{N}_R
     for o,slot,ref,k,co,t,w in rows:
         p=PS2[o[0]];sr[k,co,p]+=1;c=f'{code(k)}.{N}.{slot}.{co}.{sr[k,co,p]:03d}';nr[p]+=1
         t=re.sub(r'\s+',' ',t);ws=', '.join(reg[x]['name'] for x in w)
-        {'':f,'PROPOSED':g,'PROVISIONAL':h}[p].write('\t'.join([c,reg[k]['name'],CN[co],ref,t,ws,at2(o,ref),tl2(o)])+'\n');per[k].append((c,co,ref,t,ws,p,at2(o,ref)))
+        {'':f,'PROPOSED':g,'PROVISIONAL':h}[p].write('\t'.join([c,reg[k]['name'],CN[co],dsrc(o)+ref,t,ws,at2(o,ref),tl2(o)])+'\n');per[k].append((c,co,ref,t,ws,p,at2(o,ref)))
 S=sorted(set(per)|{k for x in near for k in x[2]},key=NK)
 for k in S:
     t=[f"# {code(k)} {reg[k]['name']}: Book {N} so far",'','Beats and rulings, not finished pages.' if N in BEATS else 'Rulings only. No pages and no beats of this book exist, so nothing here is a page count.','']
     for nm,sel in (('In the ratified shots',lambda o:o[1]!=900 and not o[5] and o[2][:7]!='ruling '),('Setups and payoffs that are ruled and have no beat yet',lambda o:o[2][:7]=='ruling '),('Rulings',lambda o:o[1]==900),('Ratified PROVISIONALLY, expected to change, counted apart',lambda o:o[5]=='PROVISIONAL'),('PROPOSED beats, not ratified, not in any total',lambda o:o[5]=='PROPOSED')):
         g=[o for o in per[k] if sel(o)]
-        if g:t+=[f'## {nm} ({len(g)})','','| Code | Source | Concept | What | With |','|---|---|---|---|---|']+[f"| {o[0]} | {o[2]} | {CN[o[1]]} | {o[3].replace('|','/')} | {o[4]} |" for o in g]+['']
+        if g:t+=[f'## {dl(nm)} ({len(g)})','','| Code | Source | Concept | What | With |','|---|---|---|---|---|']+[f"| {o[0]} | {o[2]} | {CN[o[1]]} | {o[3].replace('|','/')} | {o[4]} |" for o in g]+['']
     g=[x for x in near if k in x[2]]
     if g:t+=[f'## Filed elsewhere and naming Book {N} ({len(g)}, not counted here)','']+[f"- {x[0]}{' ('+x[3]+')' if x[3] else ''}: {x[1]}" for x in g]+['']
     if N>2 and sercount.get(k):t+=[f'{sercount[k]} rulings for the whole series also name this. They are numbered once, on its page in book2/things.','']
     open(f"{O}/things/{code(k)}_"+re.sub(r'[^A-Za-z0-9]+','_',reg[k]['name']).strip('_')[:50]+'.md','w').write('\n'.join(t))
-if SE:print('setups and payoffs',setups2.page(O+f'/SETUPS_AND_PAYOFFS_B{N}.md',N,SE,reg,code,INFO,len(rul)))
+if SE:print('setups and payoffs',setups2.page(O+f'/SETUPS_AND_PAYOFFS_B{N}.md',N,SE,reg,code,INFO,len(rul),DRAFT))
 if N==2:numreg.pointers(O+'/things',reg,code)
 firm=[k for k in S if any(not o[5] for o in per[k])]
 sect=lambda p:', '.join((f'chapter {c}' if c.isdigit() else ('' if INFO[c][1][:4]=='move' else 'the ')+INFO[c][1]+('' if INFO[c][2] else ' (chapter not set)'))+f' = {sum(x==c and stat(x,n)==p for x,n in seen)}' for c in INFO if any(x==c and stat(x,n)==p for x,n in seen))
-t=['# Book 2 so far: beats and rulings, NOT finished pages','',f'- Ratified shots coded: {nb}: {sect('')}.',f'- Beats ratified PROVISIONALLY: {npv}: '+(sect('PROVISIONAL') or 'none')+'. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.',f'- PROPOSED beats coded: {npr}'+(f': {sect("PROPOSED")}. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.' if npr else '. Every beat laid out so far is ratified or ratified provisionally.'),f'- Rulings coded: {len(rul)} in force ({sum(x[2]=="Book 2" for x in rul)} for Book 2, {sum(x[2]!="Book 2" for x in rul)} for the series). {len(gone)} replaced rulings are left out of the counts and listed at the end. {nh} in force are holding ideas, marked so in the source column. {len(pend)} entry only records that beats were proposed and is not counted.',f'- Not here: {other} rulings filed under another book.','- Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.','- Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.',*([f'- Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B{N}.md.'] if SE else []),'- Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.','']
+t=['# Book 2 so far: '+('FIRST DRAFT of the beats, and the rulings' if DRAFT else 'beats and rulings, NOT finished pages'),'',*(['- Joe set the laid-out moves back to a draft on 2026-12-30 and started over from which character holds which chess pieces. Every shot counted here belongs to that first draft and none is ratified. Joe\'s own rulings, lines, setups and motives are still in force. Nothing was deleted.'] if DRAFT else []),f'- Ratified shots coded: {nb}: {sect('')}.',f'- Beats ratified PROVISIONALLY: {npv}: '+(sect('PROVISIONAL') or 'none')+'. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.',f'- PROPOSED beats coded: {npr}'+(f': {sect("PROPOSED")}. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.' if npr else '. Every beat laid out so far is ratified or ratified provisionally.'),f'- Rulings coded: {len(rul)} in force ({sum(x[2]=="Book 2" for x in rul)} for Book 2, {sum(x[2]!="Book 2" for x in rul)} for the series). {len(gone)} replaced rulings are left out of the counts and listed at the end. {nh} in force are holding ideas, marked so in the source column. {len(pend)} entry only records that beats were proposed and is not counted.',f'- Not here: {other} rulings filed under another book.','- Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.','- Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.',*([f'- Setups and payoffs, side by side: SETUPS_AND_PAYOFFS_B{N}.md.'] if SE else []),'- Theme, humor, device, point-of-view and action tags on the shots are readings, not rulings.','']
 if N not in BEATS:
     t=[f'# Book {N} so far: rulings only','',f'- No pages and no beats of Book {N} exist, so nothing here is a page count or a shot count.',f'- Rulings coded: {len(rul)} in force, filed under Book {N}. {len(gone)} replaced.',f'- Filed elsewhere and naming Book {N}: {len(near)}, listed below and not counted.',f'- Rulings for the whole series apply here too. They are numbered once, in Book 2\'s files; the last column says how many name each thing.','- Planning files and chess games are not coded.','- Item numbers are the same in every book and permanent. A P number means the thing first came in through a beat or a ruling, not a page.',f'- About this book: {BOOK[N][2]}.'+(f' Game: {BOOK[N][1]}, a reading that Joe has not ruled in words.' if BOOK[N][1] else ''),'']
 RAT=lambda k:[o for o in per[k] if o[1]!=900 and not o[5] and o[2][:7]!='ruling ']   # its rows in ratified shots
@@ -277,8 +286,8 @@ if N in BEATS:
     t+=['','## By section, in story-file order','','Every shot in a coded section has rows; the build stops if one has none. "Rows" are coded facts, "craft rows" are humor, device, point-of-view and action rows.','','| Section | Status | Shots | Rows | Craft rows | Point of view |','|---|---|---|---|---|---|']
     for c in sc:
         z=[(k,o) for k,o in SR[c]];pvw=list(dict.fromkeys('the narrator' if k=='narr' else reg[k]['name'] for k,o in z if o[1]==850))
-        t.append(f"| {'chapter '+c if c.isdigit() else INFO[c][1]} | {INFO[c][0].lower() or 'ratified'} | {sum(x==c for x,_ in seen)} | {sum(not isc(k,o) for k,o in z)} | {sum(isc(k,o) for k,o in z)} | {', '.join(pvw)} |")
-    if WAIT:t+=['','Laid out and not coded yet, because the shots are still changing and none is ratified: '+', '.join(INFO[c][1] for c in WAIT)+'.']
+        t.append(f"| {'chapter '+c if c.isdigit() else INFO[c][1]} | {'first draft'+(', placeholder' if INFO[c][0]=='PROVISIONAL' else ', proposed' if INFO[c][0] else '') if DRAFT else INFO[c][0].lower() or 'ratified'} | {sum(x==c for x,_ in seen)} | {sum(not isc(k,o) for k,o in z)} | {sum(isc(k,o) for k,o in z)} | {', '.join(pvw)} |")
+    if WAIT:t+=['','Laid out and not coded yet, because the shots were still changing: '+', '.join(INFO[c][1] for c in WAIT)+'.']
 cur=None
 for k in S:
     if reg[k]['shelf']!=cur:
@@ -293,7 +302,7 @@ if N in BEATS:
     nm=sorted((c,k) for k in per for c in reg[k].get('old','').split() if re.match(r'[A-Z]+-',c))
     open(O+f'/NAMED_CODES_B{N}.md','w').write(f'# Named code to number, for everything in Book {N} so far\n\nThe other ledgers use named codes (CHR-, ITM-, SEC-...). Same thing, same number here.\n\n| Named code | Number | Thing |\n|---|---|---|\n'+''.join(f"| {c} | {code(k)} | {reg[k]['name']} |\n" for c,k in nm))
 t+=['','## Rulings that name no one thing','','About method, tone or the book as a whole.','']+[f'- {i}: {v}' for i,v in nothing]+['','## Entries that only record beats being proposed, not counted','']+[f"- {r['id']}: {r['value']}" for r in pend]+['','## Replaced rulings, not counted','']+[f"- {r['id']}: {r['value']} (replaced by {r['superseded_by']})" for r in gone]
-open(O+f'/BOOK_{N}_COUNTS.md','w').write('\n'.join(t)+'\n')
+open(O+f'/BOOK_{N}_COUNTS.md','w').write('\n'.join(dl(x) if x[:4]!='- B-' else x for x in t)+'\n')
 if N in BEATS:
     q=[l[2:].strip() for l in open(BEATS[N]) if l.startswith('> TO REVISIT')]
     if q:

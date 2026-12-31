@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (14)
+## In the first draft (not ratified) (14)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

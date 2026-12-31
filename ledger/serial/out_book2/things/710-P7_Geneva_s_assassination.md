@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (22)
+## In the first draft (not ratified) (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ Beats and rulings, not finished pages.
 | 710-P7.2.r00.900.008 | B-0152 | Ruled | Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death. | Leah Turner, Victor Hernandez, Harding Kain, Victor and Leah, Korede Owolowo, Leta Owolowo |
 | 710-P7.2.r00.900.009 | B-0244, changed in part by B-0310 | Ruled | Geneva was the avatar Bellatrix was going to use. When Geneva dies, Bellatrix has to back the remaining horse, Kain. The tearing of the fear fragment after Geneva's death is accepted as the best working reading ('the best we have to work with'). | Bellatrix, Eidolon, Harding Kain, Geneva Windrow, The tearing: Eidolon's origin |
 | 710-P7.2.r00.900.010 | B-0245 | Ruled | Kain's presidential run is a Book 2 development. The presidency only becomes a thing after Geneva is assassinated. | Harding Kain, Geneva Windrow, Kain's run for president |
-| 710-P7.2.r00.900.011 | B-0287, changed in part by B-0309 | Ruled | The ten tearing shots (Bellatrix tears the fear fragment out of the whole being; Eidolon's origin) are ratified. The tearing is its own chapter, no part of chapter 4. It sits after Geneva is shot; chapter number not set. Shots: BEATS_FEAR_RESPONSE.md. | Eidolon, Bellatrix, Geneva Windrow, The whole being Eidolon is torn from, The tearing: Eidolon's origin |
+| 710-P7.2.r00.900.011 | B-0287, changed in part by B-0309, about the first draft, no longer standing | Ruled | The ten tearing shots (Bellatrix tears the fear fragment out of the whole being; Eidolon's origin) are ratified. The tearing is its own chapter, no part of chapter 4. It sits after Geneva is shot; chapter number not set. Shots: BEATS_FEAR_RESPONSE.md. | Eidolon, Bellatrix, Geneva Windrow, The whole being Eidolon is torn from, The tearing: Eidolon's origin |
 | 710-P7.2.r00.900.012 | B-0288, changed in part by B-0289 | Ruled | After Geneva is assassinated, Kain gets into the presidential race by simply announcing it. | Harding Kain, Geneva Windrow, Kain's run for president |
 | 710-P7.2.r00.900.013 | B-0310 | Ruled | The tearing happens before the book's events (it is the prologue). It takes Eidolon time to become a weapon, so it is deployed after Geneva is shot. This replaces the working reading that the tearing itself happens after Geneva's death; the rest of that ruling (Geneva was Bellatrix's avatar; she then backs Kain) stands. | Eidolon, Bellatrix, Harding Kain, Geneva Windrow, The tearing: Eidolon's origin |
 | 710-P7.2.r00.900.014 | B-0311 | Ruled | Both stand: the brief poetic prologue (under a page), and the ten-shot tearing chapter used right after Geneva is shot, as the full telling (shots 1-8 what already happened, 9-10 the deployment). To be massaged into place when the book gets there. This reverses 'replace' from B-0309. | Eidolon, Bellatrix, Geneva Windrow, The tearing: Eidolon's origin |
@@ -66,7 +66,7 @@ Beats and rulings, not finished pages.
 | 710-P7.2.r00.900.031 | T-0695, series | Ruled | Corrects T-0674: the murder is not a law of the timelines. It recurs because one person chooses it each time. That leaves Ahdia's bonding with the Seed as the only true constant. | Ahdia Bacchus, The Hyper Seed |
 | 710-P7.2.r00.900.032 | Y-0073 | Ruled | Early in Book 2: Geneva is shot. The split point between timelines | Geneva Windrow, Event: Faraz, as Jericho, has Geneva shot, in every timeline |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (5)
+## First draft, only holding a place, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

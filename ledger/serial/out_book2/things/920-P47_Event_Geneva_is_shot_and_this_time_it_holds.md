@@ -2,13 +2,13 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (1)
+## In the first draft (not ratified) (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 920-P47.2.b00.650.001 | rewind 8 | Occurs | 8 to 9 | Geneva Windrow, Ahdia Bacchus, The convention crowd, Ben Bukowski, Director Harriet Bourn, Dr. Ryu Matsuda |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (8)
+## First draft, only holding a place, counted apart (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

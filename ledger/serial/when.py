@@ -51,7 +51,9 @@ def person(w):
     if len(g)!=1:sys.exit(f'{w}: '+(', '.join(c+' '+NM[c][0] for c in g) or 'nobody of that name saw or heard any event'))
     return g[0]
 pl=lambda b,c,a,z:f'{b}:{c}:{a}'+(f'-{z}' if z!=a else '')
-P=lambda s:' '+s['prop'] if s['prop'] else ''
+import os as _o
+DR=_o.path.exists(_o.path.dirname(_o.path.abspath(__file__))+'/tags/b2_draft.txt')   # Book 2 moves set back to a first draft
+P=lambda s:' FIRST DRAFT' if DR and s['b']==2 else ' '+s['prop'] if s['prop'] else ''
 def who(w,x,about):
     p=person(w);N=Now(x);print(f"{NM[p][0]} as of {x} = {N.t}"+(f" ({N.e['title']})" if N.e else ''))
     if N.e and N.b==1:

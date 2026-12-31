@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (40)
+## In the first draft (not ratified) (40)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ Beats and rulings, not finished pages.
 | 820-1.2.b00.650.039 | move 18 3a | Occurs | Maybe I should change it to Victory Man or something. (Self-deprecating) | Victor Hernandez |
 | 820-1.2.b00.650.040 | move 18 3c | Occurs | And they say chivalry was dead. (Gallows humor) | Victor Hernandez |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (5)
+## First draft, only holding a place, counted apart (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

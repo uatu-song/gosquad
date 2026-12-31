@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the first draft (not ratified) (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 710-P102.2.r00.640.001 | ruling B-0160 | Pays off | "Part of Bellatrix's motivation to create utopias always doomed to fail" (reader's pick) (happens in a later book) |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (68)
+## In the first draft (not ratified) (68)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ Beats and rulings, not finished pages.
 | 510-1.2.b00.610.011 | move 22 10 | Used | the last official cover is gone |  |
 | 510-1.2.b00.620.006 | move 22 10 | Knows | not that it has happened |  |
 
-## Rulings (96)
+## Rulings (97)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -117,14 +117,14 @@ Beats and rulings, not finished pages.
 | 510-1.2.r00.900.036 | B-0208 | Ruled | What losing means for Ruth (moves 21-26): Eidolon's threat makes her fear leadership, to the point of disbanding the Go Squad for good. | Ruth Carter, Eidolon's fear amplification, Disbanding the squad, Eidolon, What makes for good leadership |
 | 510-1.2.r00.900.037 | B-0209, changed in part by B-0213 | Ruled | Moves 2, 3, 4 (placeholder): flashbacks to the Go Squad's origins under Firas, near chapter 2. Replaces the march moments placed there (B-0082, B-0083, B-0085), which live in move 1. | Firas Bacchus, The march |
 | 510-1.2.r00.900.038 | B-0220 | Ruled | What Firas left the squad (the piece that never moves until 29) is his line, B-0191: planted early as fortune cookie nonsense, given back to Ruth at 25, holds at 27 (so the enemy's finishing stroke there is a fear play, made without the crowd), acted on from 29. Confirmed by Joe's Yes the same evening. | Eidolon's fear amplification, Firas Bacchus, Ruth Carter, Firas's line on fear |
-| 510-1.2.r01.900.039 | B-0224 | Ruled | Chapter 1's eleven-shot beat structure is ratified, including the Go Squad talk on Korede's stream and the camera staying on Korede as the crowd thins. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | Korede Owolowo, Korede's phone and stream |
+| 510-1.2.r01.900.039 | B-0224, about the first draft, no longer standing | Ruled | Chapter 1's eleven-shot beat structure is ratified, including the Go Squad talk on Korede's stream and the camera staying on Korede as the crowd thins. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | Korede Owolowo, Korede's phone and stream |
 | 510-1.2.r00.900.040 | B-0225 | Ruled | By Book 2 the squad has added moves to the powers and triggers established in Book 1 (ch16), because they now collaborate openly with Ahdia. Any Book 2 action beat starts from the Book 1 pages, then extends. | Ahdia caused the squad's "powers", Ahdia Bacchus |
 | 510-1.2.r00.900.041 | B-0226 | Ruled | In Book 2 each squad member's battlesuit has a palm button. Pressing it only lights a signal on Ahdia's monitor; she answers by having a FAERIS drone teleport her to that member's location and then back. This replaces the Book 1 gesture triggers as the way a power is called. | Ahdia caused the squad's "powers", Firas's ski mask, Ahdia Bacchus, FAERIS, The battlesuit palm button |
 | 510-1.2.r02.900.042 | B-0227 | Ruled | Korede does not see Ahdia during the squad's fight in chapter 2. Her arrivals and departures are not visible to him; he sees only the squad and what they do. | Ahdia Bacchus, Ahdia caused the squad's "powers", Korede Owolowo |
 | 510-1.2.r00.900.043 | B-0228 | Ruled | Nobody watching notices the palm button being pressed. From outside, the squad simply look like they have powers. The button is mechanism, not a visible beat. | Ahdia caused the squad's "powers", The battlesuit palm button |
 | 510-1.2.r00.900.044 | B-0229 | Ruled | Super strength is not part of the squad's act in Book 2; in particular, no hand closing on and crushing a gun barrel. Victor's power is shown another way (Book 1 21:179 has him call it momentum based). | Ahdia caused the squad's "powers", Victor Hernandez |
 | 510-1.2.r02.900.045 | B-0230 | Ruled | Chapter 2's last shot: Korede checks his stream and sees a million views. Comes after the squad has left and the marchers have got away (B-0103). | Korede Owolowo, The marchers, Korede's phone and stream, The million views |
-| 510-1.2.r02.900.046 | B-0232 | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | "No better place, no better time", THE POLICE, everything, The kettle and the pile, The million views |
+| 510-1.2.r02.900.046 | B-0232, about the first draft, no longer standing | Ruled | Chapter 2's ten-shot beat structure is ratified: the answer 'No better time!'; the blinker; the squad hits the police line; the drop from too high; the battle cry and charge; one kick sends a riot cop half a block; the voice above calling it; the kettle breaks; the squad leaves; a million views. Text: 5_story_bibles/book_2/structure/BEATS_FEAR_RESPONSE.md. | "No better place, no better time", THE POLICE, everything, The kettle and the pile, The million views |
 | 510-1.2.r04.900.047 | B-0240 | Ruled | The phrase 'ingenue of an illusionist troupe' (Ahdia's new life with the squad) is to be used as a line of dialogue in the chapter 4 scene. | Ahdia Bacchus, The "ingenue of an illusionist troupe" line |
 | 510-1.2.r03.900.048 | B-0292, changed in part by B-0313 | Ruled | Chapter 3's flashback leads back into present day right after the Go Squad beat up the cops and saved the protesters: a heated debate between everyone. Some feel great about beating up Caledonia cops; one (probably Ben) thinks for once the cops were just doing their jobs, stopping people from destroying the neighborhood. Tess and Ruth side with each other against Ben. Leah is the resident white moderate voice. Victor isn't there: he is one of the few protesters who didn't avoid getting detained and needs to be bailed out of holding. Shots not laid out. | Ben Bukowski, Tess Whitford, Ruth Carter, Leah Turner, Victor Hernandez, Caledonia, THE POLICE, everything, The marchers, The police station (desk, lobby, interview room, steps), The squad's debate after the march, Leah bails Victor out of holding, Leah is rounded up and held, Leah goes from moderate to involved |
 | 510-1.2.r03.900.049 | B-0293 | Ruled | In the squad's debate after the ch3 flashback, the dialogue talks about Ahdia's powers: exposition, but under the duress of political disagreement and infighting. Ahdia is involved in the conversation, trying to keep things light while hiding deep pain under the surface (her brother having died in Book 1). | Ahdia Bacchus, Time power, The squad's debate after the march, Ahdia hides how bad she is |
@@ -168,15 +168,16 @@ Beats and rulings, not finished pages.
 | 510-1.2.r24.900.087 | B-0556 | Ruled | Ruth cannot disband the squad and then go on brainstorming at the academy. The disbanding is the very last thing she says to the squad before they head out to face danger. So in the 23-24 chapter the order is: notes, the recording, the plan, gearing up, and then her disbanding as her final words to them. Joe also asked what the squad are heading out to do (overwatch for the march on TRIOMF?); not ruled; the proposed shots hold it as going back to the march. | Ruth Carter, TRIOMF, Disbanding the squad, TRIOMF and what Kain runs through it, everything, The march, Event: Ruth disbands the squad, the last thing she says to them before they go |
 | 510-1.2.r24.900.088 | B-0557 | Ruled | The people need to be in danger, whatever the reason is. The squad go to face certain doom because people are in danger: the protesters are in harm's way. That is fundamentally the stakes at the end of Book 2. As laid out so far (squad heading back to the march after 23-24) this is missing, which makes what they are doing contrived. What puts the protesters in danger is not decided. | The marchers, The march, Event: Kain gets Whitford to agree to extreme measures against the protesters |
 | 510-1.2.r24.900.089 | B-0558 | Ruled | What puts the protesters in harm's way at the end: Kain gets Chief Whitford to agree to extreme measures against them. Kain's line (Joe's, verbatim, 'death with' read as 'dealt with'): "Whitford, I'm going to be president. you'll have a friend in the oval office. But these protesters. They're bad for business. We need them death with. Permanently." This is the danger the squad go out to face (B-0557). Where the scene sits and how the squad learn of it are not decided. | Harding Kain, Chief John Whitford, The marchers, Event: Kain gets Whitford to agree to extreme measures against the protesters |
-| 510-1.2.r00.900.090 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
-| 510-1.2.r00.900.091 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
-| 510-1.2.r00.900.092 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
-| 510-1.2.r00.900.093 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
-| 510-1.2.r00.900.094 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
-| 510-1.2.r00.900.095 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
-| 510-1.2.r00.900.096 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
+| 510-1.2.r00.900.090 | B-0567 | Ruled | The squad use the FAERIS drones to communicate with Ryu (who has locked himself down in his lab, B-0566). | Dr. Ryu Matsuda, Translocation (FAERIS), FAERIS |
+| 510-1.2.r00.900.091 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | Korede Owolowo |
+| 510-1.2.r00.900.092 | CF-0764, series | Ruled | Diana is Ahdia Prime; she has a much better handle on the powers and helps the Go Squad. | Diana (Ahdia Prime) |
+| 510-1.2.r00.900.093 | OG-0018, series | Ruled | Book 2: Ahdia supports the team by teleport from the MCC; the team is fully aware. | Ahdia Bacchus, The MCC |
+| 510-1.2.r00.900.094 | OG-0019, series | Ruled | Book 3: Ruth tells the team Ahdia's secret. | Ruth Carter, Ahdia Bacchus |
+| 510-1.2.r00.900.095 | LC-0079, series | Ruled | The Go Squad's HQ from the end of Book 1 on. Characters never call it that; it is just treated as such. | Ahdia's penthouse |
+| 510-1.2.r00.900.096 | I-0369 | Ruled | The squad doesn't use guns. Ben has no scope. | Firas's ski mask, Ben Bukowski |
+| 510-1.2.r00.900.097 | K-0597 | Ruled | BYSTANDER: does-not-know. The city never learns who the squad are. | The Go Squad's identities are secret |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (22)
+## First draft, only holding a place, counted apart (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

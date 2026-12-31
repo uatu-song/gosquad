@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (11)
+## In the first draft (not ratified) (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ Beats and rulings, not finished pages.
 | 830-1.2.b00.650.010 | move 19 6 | Occurs | INTERCUT B |  |
 | 830-1.2.b00.650.011 | move 22 3 | Occurs | live on the march |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

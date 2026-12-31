@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the first draft (not ratified) (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ Beats and rulings, not finished pages.
 |---|---|---|---|---|
 | 720-P1.2.r00.900.001 | B-0112 | Ruled | CADENS cannot investigate Geneva's assassination itself, because of the hint that FAERIS drones were used to teleport the shooter in and out of the scene. | Translocation (FAERIS), CADENS, FAERIS, Geneva Windrow, Geneva's assassination, The shooter, no face shown |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## First draft, only holding a place, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

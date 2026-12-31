@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (10)
+## In the first draft (not ratified) (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ Beats and rulings, not finished pages.
 | 330-20.2.b00.610.009 | dinner at Tess's 1 | Used | held up over her face |  |
 | 330-20.2.b00.610.010 | dinner at Tess's 8 | Used |  |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

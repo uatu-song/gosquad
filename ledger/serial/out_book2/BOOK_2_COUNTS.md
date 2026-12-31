@@ -1,9 +1,10 @@
-# Book 2 so far: beats and rulings, NOT finished pages
+# Book 2 so far: FIRST DRAFT of the beats, and the rulings
 
-- Ratified shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
-- Beats ratified PROVISIONALLY: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Joe ratified these to hold the place and they are expected to change (B-0354). They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
+- Joe set the laid-out moves back to a draft on 2026-12-30 and started over from which character holds which chess pieces. Every shot counted here belongs to that first draft and none is ratified. Joe's own rulings, lines, setups and motives are still in force. Nothing was deleted.
+- First-draft shots coded: 242: chapter 1 = 11, chapter 2 = 10, chapter 3 = 10, the debate = 12, the treatment = 10, the station (chapter not set) = 6, the convention (chapter not set) = 6, the backstage scene (chapter not set) = 8, the speech and shot (chapter not set) = 10, the rewind (chapter not set) = 9, the hall afterward (chapter not set) = 9, move 12 (chapter not set) = 6, move 13 (chapter not set) = 10, move 14 (chapter not set) = 7, the Ruth and Tess confrontation (chapter not set) = 6, the dinner at Tess's (chapter not set) = 8, the dress-up (chapter not set) = 4, the late night with Leah and Ahdia (chapter not set) = 2, move 15 (chapter not set) = 10, move 16 (chapter not set) = 7, move 17 (chapter not set) = 13, move 18 (chapter not set) = 11, move 19 (chapter not set) = 15, the tearing (chapter not set) = 10, move 20 (chapter not set) = 11, move 21 (chapter not set) = 11, move 22 (chapter not set) = 10.
+- First-draft beats that were only holding a place: 38: move 8 (chapter not set) = 8, move 9 (chapter not set) = 17, move 10 (chapter not set) = 6, move 11 (chapter not set) = 7. Moves 8 to 11. They have their own column and their own file (BOOK_2_PROVISIONAL.tsv) and are in no other number here.
 - PROPOSED beats coded: 1: move 17 (chapter not set) = 1. Joe has not ratified these. They have their own column and their own file (BOOK_2_PROPOSED.tsv) and are in no other number here.
-- Rulings coded: 682 in force (482 for Book 2, 200 for the series). 21 replaced rulings are left out of the counts and listed at the end. 15 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
+- Rulings coded: 685 in force (484 for Book 2, 201 for the series). 21 replaced rulings are left out of the counts and listed at the end. 15 in force are holding ideas, marked so in the source column. 1 entry only records that beats were proposed and is not counted.
 - Not here: 100 rulings filed under another book.
 - Not here: page counts. No Book 2 page is coded. The older 19-chapter draft is not coded.
 - Item numbers are permanent. A P number means the thing first came in through a beat or a ruling, not a page.
@@ -17,59 +18,59 @@ Every shot in a coded section has rows; the build stops if one has none. "Rows" 
 
 | Section | Status | Shots | Rows | Craft rows | Point of view |
 |---|---|---|---|---|---|
-| chapter 1 | ratified | 11 | 106 | 20 | Korede Owolowo |
-| chapter 2 | ratified | 10 | 91 | 26 | Korede Owolowo |
-| chapter 3 | ratified | 10 | 60 | 32 | Tess Whitford |
-| debate | ratified | 12 | 249 | 35 | the narrator |
-| treatment | ratified | 10 | 142 | 31 | the narrator |
-| station | ratified | 6 | 60 | 7 | the narrator |
-| convention | ratified | 6 | 59 | 10 | the narrator |
-| backstage scene | ratified | 8 | 82 | 18 | the narrator |
-| speech and shot | ratified | 10 | 88 | 17 | the narrator |
-| rewind | ratified | 9 | 64 | 15 | the narrator |
-| hall afterward | ratified | 9 | 94 | 17 | the narrator |
-| move 8 | provisional | 8 | 96 | 18 | the narrator |
-| move 9 | provisional | 17 | 298 | 108 | the narrator |
-| move 10 | provisional | 6 | 135 | 27 | the narrator |
-| move 11 | provisional | 7 | 79 | 14 | the narrator |
-| move 12 | ratified | 6 | 112 | 25 | the narrator |
-| move 13 | ratified | 10 | 139 | 41 | the narrator |
-| move 14 | ratified | 7 | 115 | 13 | the narrator |
-| Ruth and Tess confrontation | ratified | 6 | 67 | 13 | the narrator |
-| dinner at Tess's | ratified | 8 | 83 | 18 | the narrator |
-| dress-up | ratified | 4 | 46 | 8 | the narrator |
-| late night with Leah and Ahdia | ratified | 2 | 23 | 8 | the narrator |
-| move 15 | ratified | 10 | 153 | 30 | the narrator |
-| move 16 | ratified | 7 | 111 | 16 | the narrator |
-| move 17 | ratified | 14 | 232 | 31 | the narrator |
-| move 18 | ratified | 11 | 191 | 38 | the narrator |
-| move 19 | ratified | 15 | 235 | 23 | the narrator |
-| tearing | ratified | 10 | 70 | 16 | the narrator |
-| move 20 | ratified | 11 | 121 | 12 | the narrator |
-| move 21 | ratified | 11 | 169 | 17 | the narrator |
-| move 22 | ratified | 10 | 115 | 12 | the narrator |
+| chapter 1 | first draft | 11 | 106 | 20 | Korede Owolowo |
+| chapter 2 | first draft | 10 | 91 | 26 | Korede Owolowo |
+| chapter 3 | first draft | 10 | 60 | 32 | Tess Whitford |
+| debate | first draft | 12 | 249 | 35 | the narrator |
+| treatment | first draft | 10 | 142 | 31 | the narrator |
+| station | first draft | 6 | 60 | 7 | the narrator |
+| convention | first draft | 6 | 59 | 10 | the narrator |
+| backstage scene | first draft | 8 | 82 | 18 | the narrator |
+| speech and shot | first draft | 10 | 88 | 17 | the narrator |
+| rewind | first draft | 9 | 64 | 15 | the narrator |
+| hall afterward | first draft | 9 | 94 | 17 | the narrator |
+| move 8 | first draft, placeholder | 8 | 96 | 18 | the narrator |
+| move 9 | first draft, placeholder | 17 | 298 | 108 | the narrator |
+| move 10 | first draft, placeholder | 6 | 135 | 27 | the narrator |
+| move 11 | first draft, placeholder | 7 | 79 | 14 | the narrator |
+| move 12 | first draft | 6 | 112 | 25 | the narrator |
+| move 13 | first draft | 10 | 139 | 41 | the narrator |
+| move 14 | first draft | 7 | 115 | 13 | the narrator |
+| Ruth and Tess confrontation | first draft | 6 | 67 | 13 | the narrator |
+| dinner at Tess's | first draft | 8 | 83 | 18 | the narrator |
+| dress-up | first draft | 4 | 46 | 8 | the narrator |
+| late night with Leah and Ahdia | first draft | 2 | 23 | 8 | the narrator |
+| move 15 | first draft | 10 | 153 | 30 | the narrator |
+| move 16 | first draft | 7 | 111 | 16 | the narrator |
+| move 17 | first draft | 14 | 232 | 31 | the narrator |
+| move 18 | first draft | 11 | 191 | 38 | the narrator |
+| move 19 | first draft | 15 | 235 | 23 | the narrator |
+| tearing | first draft | 10 | 70 | 16 | the narrator |
+| move 20 | first draft | 11 | 121 | 12 | the narrator |
+| move 21 | first draft | 11 | 169 | 17 | the narrator |
+| move 22 | first draft | 10 | 115 | 12 | the narrator |
 
-Laid out and not coded yet, because the shots are still changing and none is ratified: moves 23 and 24.
+Laid out and not coded yet, because the shots were still changing: moves 23 and 24.
 
 ## 100 People, one number each, named or not (thugs, bystanders, voices)
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Looks | Wears | Body | Mind | Uses ability | Ability limit | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme | Holds point of view | Makes a joke | Makes a pop culture reference |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Fact | Looks | Wears | Body | Mind | Uses ability | Ability limit | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme | Holds point of view | Makes a joke | Makes a pop culture reference |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 100-1 | Firas Bacchus | 3.1 | 5 | 32 | 5 | 1 |  |  |  |  |  | 1 |  | 1 |  | 3 | 2 | 2 |  |  | 3 |  | 1 |  |
 | 100-2 | Ruth Carter | debate 3 | 43 | 129 | 22 |  | 2 |  | 4 | 6 | 5 | 5 | 3 | 1 |  | 15 | 20 | 27 | 11 | 9 | 9 |  |  |  |
 | 100-3 | Carl Tucker | move 22 3 | 1 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-10 | Faraz Bacchus |  |  | 21 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 100-11 | Naima Bacchus |  |  | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 100-12 | Ahdia Bacchus | 2.2 | 42 | 143 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
+| 100-12 | Ahdia Bacchus | 2.2 | 42 | 144 | 4 |  | 1 | 2 | 6 | 8 | 2 | 4 | 2 |  |  | 13 | 14 | 13 | 13 | 1 | 25 |  | 7 | 2 |
 | 100-16 | Ben Bukowski | debate 2 | 40 | 36 | 4 |  | 2 |  | 7 | 5 | 5 | 3 | 1 |  |  | 16 | 15 | 23 | 7 | 7 | 11 |  | 6 |  |
 | 100-19 | Tess Whitford | 1.11 | 72 | 88 | 7 |  | 3 |  | 7 | 4 | 7 | 13 | 3 | 8 | 1 | 19 | 42 | 47 | 13 | 12 | 24 | 1 | 6 |  |
 | 100-20 | Victor Hernandez | 1.6 | 28 | 49 | 5 |  | 3 | 1 | 2 | 4 | 2 | 1 | 1 |  | 2 | 7 | 15 | 16 | 7 | 3 | 6 |  | 3 |  |
 | 100-21 | Leah Turner | debate 3 | 41 | 79 | 4 | 1 | 2 |  | 6 | 9 | 2 | 2 | 2 | 4 |  | 13 | 20 | 23 | 10 | 4 | 11 |  | 5 |  |
-| 100-22 | Dr. Jericho | move 19 6 | 7 | 44 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 3 | 6 | 1 | 1 |  |  |  |  |
+| 100-22 | Dr. Jericho | move 19 6 | 7 | 45 | 4 |  |  |  |  |  | 1 |  | 2 |  |  | 1 | 3 | 6 | 1 | 1 |  |  |  |  |
 | 100-23 | Harding Kain | debate 9 | 25 | 51 | 2 |  | 2 | 1 |  |  | 4 |  |  |  |  | 9 | 10 | 9 | 10 | 2 | 9 |  | 1 |  |
 | 100-32 | Chief John Whitford | debate 9 | 29 | 12 | 3 |  |  |  |  |  | 2 |  |  |  |  | 7 | 20 | 8 | 15 | 1 | 3 |  |  |  |
 | 100-55 | Director Harriet Bourn | treatment 7 | 22 | 31 | 11 |  | 1 |  |  |  | 1 |  |  |  |  | 5 | 12 | 9 | 8 | 3 | 2 |  | 1 |  |
-| 100-66 | Dr. Ryu Matsuda | treatment 2 | 18 | 42 | 5 |  |  | 1 | 2 | 2 | 1 | 1 |  |  |  | 9 | 9 | 14 | 4 | 4 | 3 |  | 3 |  |
+| 100-66 | Dr. Ryu Matsuda | treatment 2 | 18 | 45 | 5 |  |  | 1 | 2 | 2 | 1 | 1 |  |  |  | 9 | 9 | 14 | 4 | 4 | 3 |  | 3 |  |
 | 100-76 | The Secretary of Defense | backstage scene 5 | 8 | 10 |  |  |  |  |  |  |  |  |  |  |  | 1 | 1 | 3 | 4 |  |  |  |  |  |
 | 100-132 | Howitzer, CADENS operative | treatment 8 | 1 | 4 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
 | 100-133 | Greyhound, CADENS operative | treatment 8 | 1 | 5 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
@@ -107,7 +108,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 180 Enemy classes, the police and TRIOMF: everything that belongs to each, counted together
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | In this class |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | In this class |
 |---|---|---|---|---|---|---|---|
 | 180-1 | THE POLICE, everything | 1.9 | 63 | 77 | 6 |  | 63 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | debate 9 | 22 | 19 | 2 |  | 22 |
@@ -117,7 +118,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 190 Groups with no countable members (crowds, squads of police)
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Looks | Body | Mind | Hand-to-hand move | Speaks | Acts | Used | Knows | Setup planted | Setup returns | Theme |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Fact | Looks | Body | Mind | Hand-to-hand move | Speaks | Acts | Used | Knows | Setup planted | Setup returns | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 190-9 | The people of Caledonia | move 13 6 | 1 |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  | 1 |
 | 190-16 | CADENS staff | move 20 2 | 4 |  | 3 |  |  |  | 2 |  |  |  |  | 2 | 1 |  |  | 1 |
@@ -145,7 +146,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 195 Beings that are not people
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Looks | Body | Mind | Uses ability | Ability limit | Relationship | Acts | Used | Setup planted | Setup returns | Pays off | Theme |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Fact | Looks | Body | Mind | Uses ability | Ability limit | Relationship | Acts | Used | Setup planted | Setup returns | Pays off | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 195-8 | Bellatrix | tearing 4 | 5 | 46 |  |  | 1 |  |  | 1 | 1 |  | 2 | 4 |  |  |  |  | 2 |
 | 195-P1 | The whole being Eidolon is torn from | move 19 9 | 6 | 2 |  |  | 1 | 1 | 1 |  | 1 |  | 1 | 2 | 1 |  |  |  | 1 |
@@ -157,10 +158,10 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 210 Tech: FAERIS and its parts
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Mind | Uses ability | Ability limit | Relationship | Acts | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Fact | Mind | Uses ability | Ability limit | Relationship | Acts | Used |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 210-1 | FAERIS drone (the unit that tracks Ahdia) | debate 1 | 2 | 1 |  |  |  |  | 1 |  |  |  | 2 |
-| 210-2 | FAERIS | debate 1 | 1 | 41 | 1 |  | 1 |  |  |  |  |  |  |
+| 210-2 | FAERIS | debate 1 | 1 | 42 | 1 |  | 1 |  |  |  |  |  |  |
 | 210-5 | AR-Ryu |  |  | 2 |  |  |  |  |  |  |  |  |  |
 | 210-P1 | Tess's own FAERIS drone | debate 1 | 15 | 11 | 1 |  |  | 1 | 3 | 1 | 2 | 8 | 9 |
 | 210-P2 | Mother FAERIS |  |  | 4 |  |  |  |  |  |  |  |  |  |
@@ -169,7 +170,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 220 Tech: suits and powered gear
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Looks | Wears | Used | Setup planted | Pays off |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Looks | Wears | Used | Setup planted | Pays off |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 220-3 | The squad's infrared goggles | move 18 3 | 2 | 1 |  |  |  |  | 2 |  |  |
 | 220-7 | HUD visor | move 18 3 | 3 | 3 | 1 |  |  |  | 3 |  |  |
@@ -184,7 +185,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 230 Tech: medical
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Fact | Ability limit | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Fact | Ability limit | Used |
 |---|---|---|---|---|---|---|---|---|---|
 | 230-4 | CR-7 | treatment 2 | 8 | 15 |  |  | 1 | 1 | 7 |
 | 230-10 | Ahdia's biometrics on Ryu's screen | treatment 4 | 2 |  | 1 |  |  |  | 2 |
@@ -193,7 +194,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 240 Tech: vehicles
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used |
 |---|---|---|---|---|---|---|---|
 | 240-P1 | The bus home from the ball | move 15 7 | 1 |  |  |  | 1 |
 | 240-P3 | The police vans at the roundup | move 17 1 | 2 |  |  |  | 2 |
@@ -201,7 +202,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 250 Tech: surveillance and communications
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Pays off |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used | Pays off |
 |---|---|---|---|---|---|---|---|---|
 | 250-13 | Ryu's tablet | treatment 4 | 1 |  |  |  | 1 |  |
 | 250-17 | The squad's earpieces | move 19 10 | 2 |  | 4 |  | 2 |  |
@@ -221,33 +222,33 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 260 Tech: other devices
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used |
 |---|---|---|---|---|---|---|---|
 | 260-P1 | The mini sun |  |  | 5 |  |  |  |
 | 260-P2 | The sound cannon (LRAD) | move 17 1 | 1 | 2 |  |  | 1 |
 
 ## 311 Props, weapons: firearms and launchers
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |  |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted |  |
 |---|---|---|---|---|---|---|
 | 311-P1 | The cop's holstered gun at the counter |  |  |  | 1 |  |  |
 
 ## 312 Props, weapons: blades
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used |
 |---|---|---|---|---|---|---|---|
 | 312-P1 | The knife that cuts the ties | move 18 4 | 1 |  |  |  | 1 |
 
 ## 313 Props, weapons: blunt and improvised
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used |
 |---|---|---|---|---|---|---|---|
 | 313-7 | Crimson Sable's rebar staff |  |  | 2 |  |  |  |
 | 313-P1 | Riot batons | debate 2 | 2 |  |  |  | 2 |
 
 ## 314 Props, weapons: grenades and smoke
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used |
 |---|---|---|---|---|---|---|---|
 | 314-1 | Smoke grenades | move 18 3 | 6 | 1 |  |  | 6 |
 | 314-2 | Flashbang | move 17 1 | 1 |  |  |  | 1 |
@@ -256,14 +257,14 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 320 Props: artifacts
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used |
 |---|---|---|---|---|---|---|---|
 | 320-5 | The Hyper Seed |  |  | 16 |  |  |  |
 | 320-7 | The Heart of Tamois | debate 9 | 1 | 1 |  |  | 1 |
 
 ## 330 Props: phones, drives, documents
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Looks | Used | Setup planted | Setup returns | Theme |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Looks | Used | Setup planted | Setup returns | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 330-3 | Ahdia's phone | treatment 1 | 3 |  |  |  |  | 3 |  |  |  |
 | 330-9 | Ryu's presentation |  |  | 1 |  |  |  |  |  |  |  |
@@ -284,7 +285,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 340 Props: clothing and worn items
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Wears | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Wears | Used |
 |---|---|---|---|---|---|---|---|---|
 | 340-1 | Firas's ski mask |  |  | 3 |  |  |  |  |
 | 340-5 | The squad's masks | debate 2 | 5 |  |  |  | 1 | 4 |
@@ -311,7 +312,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 350 Props: personal and household
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Setup planted | Pays off |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used | Setup planted | Pays off |
 |---|---|---|---|---|---|---|---|---|---|
 | 350-14 | Ruth's medical bag | move 18 7 | 2 |  |  |  | 2 |  |  |
 | 350-15 | Ahdia's couch | debate 7 | 2 |  |  |  | 2 |  |  |
@@ -353,7 +354,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 360 Props: restraints and fixtures
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used |
 |---|---|---|---|---|---|---|---|
 | 360-8 | Zip ties | move 17 1 | 7 |  |  | 1 | 7 |
 | 360-P1 | Riot shields | 2.6 | 2 | 1 |  |  | 2 |
@@ -363,7 +364,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 410 Places: city and public
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Looks | Used | Theme |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Looks | Used | Theme |
 |---|---|---|---|---|---|---|---|---|---|
 | 410-1 | Caledonia | 1.7 | 7 | 5 | 3 |  | 2 | 5 | 1 |
 | 410-26 | The Bean Post | debate 7 | 1 |  | 4 |  |  | 1 |  |
@@ -392,7 +393,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 420 Places: homes
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Acts | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Acts | Used |
 |---|---|---|---|---|---|---|---|---|
 | 420-2 | Ahdia's penthouse | debate 1 | 46 | 21 | 4 |  |  | 46 |
 | 420-8 | Ahdia's kitchen | debate 7 | 2 |  |  |  |  | 2 |
@@ -402,16 +403,16 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 430 Places: the Academy
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used |
 |---|---|---|---|---|---|---|---|
-| 430-1 | The parkour school (the Academy) | move 19 14 | 1 | 13 | 5 |  | 1 |
+| 430-1 | The parkour school (the Academy) | move 19 14 | 1 | 14 | 5 |  | 1 |
 | 430-2 | Firas's office at the Academy |  |  |  | 7 |  |  |
 | 430-3 | The Academy climbing wall |  |  |  | 1 |  |  |
 | 430-5 | The room over the Academy office |  |  |  | 1 |  |  |
 
 ## 440 Places: CADENS sites
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used |
 |---|---|---|---|---|---|---|---|
 | 440-2 | The CADENS facility as a whole | treatment 9 | 4 |  | 6 |  | 4 |
 | 440-5 | CADENS corridors | move 20 1 | 5 |  | 1 |  | 5 |
@@ -422,7 +423,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 450 Places: Kain's sites
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used |
 |---|---|---|---|---|---|---|---|
 | 450-13 | Kain's mansion |  |  | 1 |  |  |  |
 | 450-P1 | The TRIOMF Security garage | move 19 5 | 5 |  |  |  | 5 |
@@ -430,36 +431,36 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 460 Places: outside Caledonia
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted |  |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted |  |
 |---|---|---|---|---|---|---|
 | 460-2 | Glacier National Park, Montana |  |  | 1 |  |  |  |
 | 460-P1 | Exile Island |  |  | 15 |  |  |  |
 
 ## 470 Places: not physical
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used |
 |---|---|---|---|---|---|---|---|
 | 470-P1 | The place with no ground and no sky | tearing 1 | 2 |  |  |  | 2 |
 | 470-P2 | The Between |  |  | 2 |  |  |  |
 
 ## 510 Organizations: squad and community
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Wears | Mind | Uses ability | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Wears | Mind | Uses ability | Parkour move | Hand-to-hand move | Speaks | Relationship | Acts | Used | Knows | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 510-1 | The Go Squad | 1.5 | 33 | 96 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 11 | 6 | 11 |
+| 510-1 | The Go Squad | 1.5 | 33 | 97 | 9 |  | 5 | 2 | 6 | 4 | 2 | 2 | 2 | 17 | 11 | 6 | 11 |
 | 510-2 | Victor's non-profit | move 19 14 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |
 
 ## 520 Organizations: police, military, government
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Knows |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used | Knows |
 |---|---|---|---|---|---|---|---|---|
 | 520-1 | Caledonia Police (CCPD) | debate 7 | 2 | 1 | 1 |  | 2 |  |
-| 520-5 | CADENS | treatment 7 | 14 | 58 | 6 |  | 13 | 1 |
+| 520-5 | CADENS | treatment 7 | 14 | 59 | 6 |  | 13 | 1 |
 | 520-7 | CIA |  |  | 1 |  |  |  |  |
 
 ## 530 Organizations: business, politics, crime
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Acts | Used | Knows | Theme |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Acts | Used | Knows | Theme |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 530-2 | TRIOMF | move 19 14 | 3 | 9 |  |  |  | 3 |  |  |
 | 530-3 | Kain's foundation | move 14 3 | 4 | 1 |  |  |  | 4 |  |  |
@@ -468,17 +469,17 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 540 Organizations: media
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used |
 |---|---|---|---|---|---|---|---|
 | 540-1 | Carl Tucker Tonight | move 22 3 | 1 |  |  |  | 1 |
 
 ## 610 Abilities: powers
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Uses ability | Ability limit | Used |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Uses ability | Ability limit | Used |
 |---|---|---|---|---|---|---|---|---|---|
 | 610-1 | Time power | debate 4 | 5 | 6 | 1 |  |  | 1 | 4 |
 | 610-3 | Tess's teleportation (by FAERIS) | 2.2 | 13 |  |  |  | 5 |  | 10 |
-| 610-5 | Translocation (FAERIS) | debate 1 | 3 | 16 |  |  | 2 | 1 |  |
+| 610-5 | Translocation (FAERIS) | debate 1 | 3 | 17 |  |  | 2 | 1 |  |
 | 610-10 | Ben's super-jump (by Ahdia and FAERIS) | 2.4 | 1 |  |  |  | 1 |  |  |
 | 610-11 | Leah's speed charge (by Ahdia and FAERIS) | 2.5 | 1 |  |  |  | 1 |  |  |
 | 610-13 | Ruth's callouts | 2.7 | 1 |  |  |  | 1 |  |  |
@@ -490,9 +491,9 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 620 Abilities: trained skills
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Uses ability | Ability limit | Used | Pays off |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Uses ability | Ability limit | Used | Pays off |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 620-1 | Parkour and freerunning | 3.6 | 11 | 21 | 6 |  | 11 |  |  |  |
+| 620-1 | Parkour and freerunning | 3.6 | 11 | 22 | 6 |  | 11 |  |  |  |
 | 620-3 | Stealth and disappearing | move 19 5 | 2 |  | 1 |  | 2 |  |  |  |
 | 620-4 | Hand to hand fighting | 2.3 | 4 |  |  |  | 4 |  |  |  |
 | 620-6 | Medicine | debate 6 | 6 |  | 1 |  | 4 | 2 |  |  |
@@ -502,7 +503,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 630 Abilities: parkour and freerunning moves
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Occurs |
 |---|---|---|---|---|---|---|---|
 | 630-1 | All parkour and freerunning moves | 2.4 | 13 |  | 6 |  | 18 |
 | 630-2 | Sprint or running line | 2.5 | 5 |  | 3 |  | 5 |
@@ -520,7 +521,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 640 Abilities: hand-to-hand moves
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Occurs |
 |---|---|---|---|---|---|---|---|
 | 640-1 | All hand-to-hand moves | 2.3 | 6 |  |  |  | 6 |
 | 640-3 | Punch | move 17 4b | 1 |  |  |  | 1 |
@@ -531,7 +532,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 710 Story: setups and payoffs
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Acts | Used | Setup planted | Setup returns | Pays off |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Acts | Used | Setup planted | Setup returns | Pays off |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 710-3 | "No better place, no better time" | 1.11 | 2 | 3 |  |  |  | 2 | 1 |  | 1 |
 | 710-4 | The parents' disappearance in Montana |  |  | 6 |  |  |  |  |  |  |  |
@@ -671,7 +672,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 720 Story: secrets
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Acts | Used | Setup planted | Setup returns | Pays off |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Acts | Used | Setup planted | Setup returns | Pays off |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 720-1 | The Go Squad's identities are secret | 1.6 | 11 | 2 |  |  |  | 11 |  |  |  |
 | 720-2 | Tess posts about the Go Squad | 3.9 | 1 |  |  |  | 1 |  |  |  |  |
@@ -724,7 +725,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 730 Story: lore and world history
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Setup planted |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used | Setup planted |
 |---|---|---|---|---|---|---|---|---|
 | 730-2 | The black hole and what escapes it | debate 9 | 1 | 2 |  |  | 1 |  |
 | 730-4 | The Temporalist lineage |  |  | 1 |  |  |  |  |
@@ -745,7 +746,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 740 Story: real-world references (films, games, brands, songs, people)
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Occurs |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used | Occurs |
 |---|---|---|---|---|---|---|---|---|
 | 740-1 | Ahdia's pop culture references, all | late night with Leah and Ahdia 2 | 1 |  |  |  |  | 2 |
 | 740-2 | Ahdia's pop culture references: spoken, a joke | late night with Leah and Ahdia 2 | 1 |  |  |  |  | 2 |
@@ -755,7 +756,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 750 Story: small callbacks and returning lines
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Setup planted | Setup returns | Pays off |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used | Setup planted | Setup returns | Pays off |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 750-P1 | "That kid from the video" | 1.10 | 3 |  |  |  |  | 2 |  | 1 |
 | 750-P2 | Ben counts heads and comes up one short | debate 2 | 2 |  |  |  |  | 1 |  | 1 |
@@ -777,7 +778,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 **These totals are one reader's picks, not exact counts.** Which shots carry a theme is a judgment.
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Used | Theme |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Used | Theme |
 |---|---|---|---|---|---|---|---|---|
 | 810-1 | Ordinary people choosing to act | 1.3 | 16 |  | 2 |  |  | 16 |
 | 810-2 | Institutions fail the people they serve | 1.7 | 12 |  | 1 |  |  | 12 |
@@ -804,7 +805,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 **These totals are one reader's picks, not exact counts.** Which shots carry a joke is a judgment.
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Occurs |
 |---|---|---|---|---|---|---|---|
 | 820-1 | All jokes | 1.6 | 35 |  | 5 |  | 40 |
 | 820-2 | Satire (police, media, politics, bureaucracy) |  |  |  | 1 |  |  |
@@ -824,7 +825,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 **These totals are one reader's picks, not exact counts.** Which shots carry a device is a judgment.
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Occurs |
 |---|---|---|---|---|---|---|---|
 | 830-1 | Intercutting (broadcasts, notes or voices cut into the scene) | 1.4 | 11 |  | 2 |  | 11 |
 | 830-2 | Repetition, refrain and parallel structure | 2.1 | 23 |  | 4 |  | 23 |
@@ -845,7 +846,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 840 Craft: point of view
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs | Holds point of view | Makes a joke |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Occurs | Holds point of view | Makes a joke |
 |---|---|---|---|---|---|---|---|---|---|
 | 840-1 | All point-of-view stretches | 1.1 | 27 |  | 4 |  | 27 |  |  |
 | 840-2 | Narrator outside any one person, or moving between people | debate 1 | 24 | 2 | 4 |  |  | 24 |  |
@@ -853,7 +854,7 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 850 Craft: action scenes
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Occurs |
 |---|---|---|---|---|---|---|---|
 | 850-1 | All action scenes | 1.9 | 13 |  | 3 |  | 13 |
 | 850-3 | Runs and traversals | 3.2 | 2 |  | 3 |  | 2 |
@@ -883,13 +884,13 @@ Laid out and not coded yet, because the shots are still changing and none is rat
 
 ## 910 Time: the story clock
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Time |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Time |
 |---|---|---|---|---|---|---|---|
 | 910-1 | The story clock | 1.1 | 50 |  | 7 |  | 52 |
 
 ## 920 Time: events, in story order
 
-| Code | Name | First | In ratified shots | Rulings | Provisional, counted apart | Proposed, not counted | Occurs | Told of | Remembered | Played back |
+| Code | Name | First | In first-draft shots | Rulings | Placeholder, counted apart | Proposed, not counted | Occurs | Told of | Remembered | Played back |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 920-198 | Event: Kain takes the pieces back; the four men die | debate 9 | 1 |  |  |  |  | 1 |  |  |
 | 920-202 | Event: The body folds into a singularity | debate 9 | 1 |  |  |  |  | 1 |  |  |

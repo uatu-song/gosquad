@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (22)
+## In the first draft (not ratified) (22)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@ Beats and rulings, not finished pages.
 | 830-13.2.b00.650.021 | move 22 6 | Occurs | the way the operatives' hands shook at CADENS |  |
 | 830-13.2.b00.650.022 | tearing 10 | Occurs | Back to the same window |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (7)
+## First draft, only holding a place, counted apart (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

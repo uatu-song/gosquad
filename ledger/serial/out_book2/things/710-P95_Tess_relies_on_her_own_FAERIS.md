@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the first draft (not ratified) (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,7 +10,7 @@ Beats and rulings, not finished pages.
 | 710-P95.2.b00.635.001 | move 18 3 | Setup returns | "the drone is hers and at work" (named by Joe) |  |
 | 710-P95.2.b00.640.001 | move 19 4 | Pays off | "she needs it somewhere else tonight" (reader's pick) |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

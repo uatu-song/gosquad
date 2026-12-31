@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (53)
+## In the first draft (not ratified) (53)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ Beats and rulings, not finished pages.
 | 100-66.2.b00.400.009 | move 20 9 | Speaks | can't stay |  |
 | 100-66.2.b00.600.014 | move 20 9 | Acts | lands with her, looks at the closed door, goes |  |
 
-## Rulings (42)
+## Rulings (45)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -85,7 +85,7 @@ Beats and rulings, not finished pages.
 | 100-66.2.r00.900.019 | B-0365, changed in part by B-0366 | Ruled | Bourn approaches Ruth before move 10, herself and in person, at the Parkour Academy after the squad is done training. She makes the ask there; by move 10 Ruth is inside CADENS already knowing why. This replaces Ryu carrying the message, and Bourn's office conversation in move 10 moves to the Academy. | Director Harriet Bourn, Ruth Carter, The Go Squad, The parkour school (the Academy), Parkour and freerunning, CADENS |
 | 100-66.2.r00.900.020 | B-0403, changed in part by B-0417, holding idea | Ruled | Offered as a maybe: Ryu is on his way out of the penthouse when Ruth catches him and asks how their favorite patient is doing. Ruth knows about the CR-7 treatments; she is the lead researcher for it in Book 1. They talk a bit of shop, but she notices he is being a bit cagey. Ryu: "Don't go in there! She's... she's real sleepy. Needs her 8 hours after CR-7, you know what I'm saying. Anyway, bye!" | Ruth Carter, Ahdia Bacchus, Ahdia's penthouse, CR-7, Ryu covers for Ahdia to Ruth |
 | 100-66.2.r00.900.021 | B-0405 | Ruled | In the penthouse hall scene Ruth also tries to talk to Ryu about his crush on her (Ahdia). He gets uncomfortable, so the discomfort can be read ambiguously: the crush, or what he is hiding. ("her" read as Ahdia, per the ruled crush.) | Ruth Carter, Ahdia Bacchus, Ahdia's penthouse, Ahdia and Ryu's crush |
-| 100-66.2.r00.900.022 | B-0411 | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
+| 100-66.2.r00.900.022 | B-0411, about the first draft, no longer standing | Ruled | Move 17 is ratified in its reworked form: the cops walk into Leah's shop, Webb among them, she reacts, the arrest on no charge, the station, the call to Ahdia that rings out, Ryu covering to Ruth, Victor coming for her. | Ruth Carter, Ahdia Bacchus, Victor Hernandez, Leah Turner, THE POLICE, everything, Officer Webb, The police station (desk, lobby, interview room, steps) |
 | 100-66.2.r00.900.023 | B-0415, changed in part by B-0430 | Ruled | How the squad learns where Leah is: an anonymous call tipping them off. It is Ryu, covering for Ahdia. So the timing changes: Ryu deals with the phone (Leah's call to Ahdia) before he is on his way out of the penthouse, and the hall scene with Ruth comes after it. ("curving the phone on her way out" read as Ryu handling Ahdia's phone before he leaves.) | Leah Turner, Ruth Carter, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, The anonymous call to the squad is Ryu |
 | 100-66.2.r00.900.024 | B-0416 | Ruled | "Curving" means avoiding: Ryu avoids Ahdia's ringing phone (does not answer it). This corrects Claude's reading in the previous entry; the anonymous tip and the changed timing stand. | Ahdia Bacchus, The anonymous call to the squad is Ryu |
 | 100-66.2.r00.900.025 | B-0430 | Ruled | Ryu does not need to hear the voicemail. He is a member of CADENS, which can get surveillance anywhere; assume he uses his resources. It is enough that he knows the phone call came. The anonymous call came from him, which can be revealed later. | CADENS, The anonymous call to the squad is Ryu |
@@ -94,20 +94,23 @@ Beats and rulings, not finished pages.
 | 100-66.2.r20.900.028 | B-0479 | Ruled | Ryu does not walk Ruth home. He teleports her with his own FAERIS. They are a flock, or group of drones. There is a whole backstory between Ryu and the FAERIS drones (not laid out here). | Ruth Carter, Translocation (FAERIS), FAERIS, Ryu's own FAERIS drone, The FAERIS drones as a flock, Ryu's backstory with the FAERIS drones |
 | 100-66.2.r00.900.029 | B-0480, series | Ruled | Clarifies the one-drone ruling: the FAERIS drones are a flock (Ryu has his own, Tess hers), and they have the capability of being many. They teleport through mechanized quantum entanglement and can be wherever they need to be at any time (everything everywhere all at once) within their field range. Being many is one of their field adaptive capabilities, and no one knows the upper limits of those. | Translocation (FAERIS), Tess Whitford, FAERIS, Tess's own FAERIS drone, FAERIS's field adaptive abilities (limited range), Ryu's own FAERIS drone, The FAERIS drones as a flock, A FAERIS drone being many places at once |
 | 100-66.2.r00.900.030 | B-0501, changed in part by B-0506, locked with the rest of the journey by B-0504, some details still a maybe | Ruled | Maybe (Joe's idea, holding): in a panic Ruth concocts more CR-7, or already took some from CADENS before Ryu takes care of her; she basically steals it because she is scared and thinks it might help her, even if only in her mind. She has the auto injector in her grip and has her Firas flashback (maybe she is at the parkour academy and looking at the dagger again reminds her of Firas). Instead of injecting herself she injects Leah, off page. PAYOFF: Leah makes a surprise last-minute appearance and is able to take part in the unmasking event. | Ruth Carter, Leah Turner, Firas Bacchus, CR-7, Parkour and freerunning, CADENS, The dagger on Firas's filing cabinet, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, The CR-7 auto injector Ruth takes, Event: Ruth takes CR-7 for herself in a panic and injects Leah instead |
-| 100-66.2.r20.900.031 | B-0513 | Ruled | Move 20 (Eidolon takes Ruth inside CADENS; ten shots) is ratified as laid out. Ryu's and Ruth's lines there are Joe's to give when it is time. Claude's holding picks inside stay marked. | Ruth Carter, CADENS, Eidolon |
+| 100-66.2.r20.900.031 | B-0513, about the first draft, no longer standing | Ruled | Move 20 (Eidolon takes Ruth inside CADENS; ten shots) is ratified as laid out. Ryu's and Ruth's lines there are Joe's to give when it is time. Claude's holding picks inside stay marked. | Ruth Carter, CADENS, Eidolon |
 | 100-66.2.r00.900.032 | B-0554 | Ruled | Ryu has been forgotten in the back half and must be accounted for: if CADENS is that compromised (Eidolon inside it, operatives infected, moves 19-20 on), Ryu would be impacted. How he is impacted is not decided. | Eidolon, CADENS |
 | 100-66.2.r00.900.033 | B-0565, holding idea | Ruled | Holding ('I think'): Ryu has to get involved, and uses his tech to create some kind of interface, as the way Eidolon communicates (B-0564, not necessarily words). This is also how Ryu is brought back into the ending (B-0554: he was being forgotten, and would be impacted by CADENS being compromised). What the interface is, where he builds it, and at which move: not decided. | Eidolon, CADENS, The interface Ryu builds to Eidolon (held) |
-| 100-66.2.r00.900.034 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.035 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
-| 100-66.2.r00.900.036 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
-| 100-66.2.r00.900.037 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, FAERIS |
-| 100-66.2.r00.900.038 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Ahdia Bacchus |
-| 100-66.2.r00.900.039 | RL-0198 | Ruled | She extorts him for treatments and intel. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.040 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | Ahdia Bacchus, CR-7 |
-| 100-66.2.r00.900.041 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
-| 100-66.2.r00.900.042 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
+| 100-66.2.r23.900.034 | B-0566 | Ruled | Ryu is to be assigned a triplet set of pieces (he has one so far, the White b-pawn, B-0216); which pieces is not yet chosen. In Joe's mind Ryu has locked himself down in his lab (his state once CADENS is compromised, B-0554). During the planning at the parkour academy (move 23) someone can say: "Does anyone know where Ahdia's [slang for love interest] is?" (speaker and the slang word not set). | Ahdia Bacchus, The parkour school (the Academy), Parkour and freerunning, CADENS |
+| 100-66.2.r00.900.035 | B-0567 | Ruled | The squad use the FAERIS drones to communicate with Ryu (who has locked himself down in his lab, B-0566). | Translocation (FAERIS), The Go Squad, FAERIS |
+| 100-66.2.r00.900.036 | B-0568, series | Ruled | In the chess scaffolds, holding pieces of both colours is Jericho's sole characteristic. It signifies that he is on his own side and takes advantage of others' exploits. No other character's triplet crosses colours. (Claude had proposed enemy pieces for Ryu and said 'a triplet can cross colours'; that was Claude generalizing from Jericho and is withdrawn.) | Dr. Jericho |
+| 100-66.2.r00.900.037 | AR-0802 | Ruled | Has not stopped; hides it better. Runs a secret operation, extorting Ryu for CR-7 and intel, while the team and the reader think she is down and out. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.038 | CF-0768, series | Ruled | AR-Ryu and the real Ryu never meet. | AR-Ryu |
+| 100-66.2.r00.900.039 | CF-0769, series | Ruled | His battery dies right before Ahdia is back in range of Ryu; nothing uploads. He effectively dies. | AR-Ryu, Ahdia Bacchus |
+| 100-66.2.r00.900.040 | MC-0004, series | Ruled | In Book 1 the team does not know about FAERIS drones until CADENS reveals itself and they meet Ryu. | Translocation (FAERIS), CADENS, FAERIS |
+| 100-66.2.r00.900.041 | MC-0030, series | Ruled | In Book 2 Ahdia gets CR-7 and intel by extorting Ryu. | CR-7, Ahdia Bacchus |
+| 100-66.2.r00.900.042 | RL-0198 | Ruled | She extorts him for treatments and intel. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.043 | HL-0006 | Ruled | Book 2: CR-7 through Ryu. | Ahdia Bacchus, CR-7 |
+| 100-66.2.r00.900.044 | K-0489 | Ruled | CHR-RYU: knows. He is helping her, under pressure. | Ahdia secret campaign |
+| 100-66.2.r00.900.045 | T-0590 | Ruled | Ryu supplies treatments and intel under pressure. | Ahdia secret campaign, CR-7 |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (8)
+## First draft, only holding a place, counted apart (8)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

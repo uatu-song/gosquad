@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (3)
+## In the first draft (not ratified) (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ Beats and rulings, not finished pages.
 | 220-7.2.r00.900.002 | B-0425, changed in part by B-0426 | Ruled | After her line Victor smiles, and Leah only sees it after he slides her visor onto her head. (So he brought her visor into the smoke.) | Leah Turner, Victor Hernandez, Ryu's presentation |
 | 220-7.2.r00.900.003 | B-0426, changed in part by B-0427 | Ruled | After her codename line, visor on her head, Victor says with a grin: "Oh, okay Battle-Leah. Maybe I should change it to Victory Man or something." (Joe quotes her line here as "The codename sucks."; B-0424 has "That codename sucks."; not settled which.) | Leah Turner, Victor Hernandez, "That codename sucks" |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (7)
+## In the first draft (not ratified) (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ Beats and rulings, not finished pages.
 | 720-P25.2.r10.900.002 | B-0476 | Ruled | CADENS operatives were already affected by Eidolon, as seen in Ruth's observations inside the building (move 10). Ruth is just the latest to succumb. | Ruth Carter, Eidolon, CADENS, Eidolon targets Ruth, Event: Eidolon is inside CADENS, secretly redirected by Jericho (not controlled), and has already reached operatives there |
 | 720-P25.2.r20.900.003 | B-0477 | Ruled | Good enough for now as motive: Ruth is simply the latest to succumb. The CADENS base full of fear-infected operatives becomes like play doh in Jericho's hands, more easily manipulated and steered. Bourn is off-site during this (for spy reasons, unspecified). | Dr. Jericho, Director Harriet Bourn, Ruth Carter, CADENS, Eidolon targets Ruth, Jericho's motive: a fear-infected CADENS he can steer |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

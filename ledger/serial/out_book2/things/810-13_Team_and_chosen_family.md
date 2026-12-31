@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (9)
+## In the first draft (not ratified) (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Beats and rulings, not finished pages.
 | 810-13.2.b00.800.008 | move 19 4 | Theme | she leaves Ruth unwatched | Tess Whitford |
 | 810-13.2.b00.800.009 | move 21 10 | Theme | goes to the squad | Tess Whitford |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (3)
+## First draft, only holding a place, counted apart (3)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

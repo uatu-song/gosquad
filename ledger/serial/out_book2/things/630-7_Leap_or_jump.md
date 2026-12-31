@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (4)
+## In the first draft (not ratified) (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -11,7 +11,7 @@ Beats and rulings, not finished pages.
 | 630-7.2.b00.650.003 | move 13 2 | Occurs | A gap she would normally take running, taken standing | Leah Turner |
 | 630-7.2.b00.650.004 | move 13 5a | Occurs | takes the next gap | Tess Whitford |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (4)
+## First draft, only holding a place, counted apart (4)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

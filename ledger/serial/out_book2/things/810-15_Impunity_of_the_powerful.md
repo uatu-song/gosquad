@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (6)
+## In the first draft (not ratified) (6)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,7 +13,7 @@ Beats and rulings, not finished pages.
 | 810-15.2.b00.800.005 | move 17 4a | Theme | nobody outside knows | The cops guarding the arena parking structure |
 | 810-15.2.b00.800.006 | move 17 4c | Theme | names nobody wrote down | The cops guarding the arena parking structure |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

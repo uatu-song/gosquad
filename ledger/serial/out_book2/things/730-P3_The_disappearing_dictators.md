@@ -24,7 +24,7 @@ Beats and rulings, not finished pages.
 | 730-P3.2.r00.900.007 | LC-0015, series | Ruled | A tropical island; the despots live there on camera. | Exile Island |
 | 730-P3.2.r00.900.008 | T-0599 | Ruled | Replaces dictators vanishing early in Book 2. | World news seeds |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (2)
+## First draft, only holding a place, counted apart (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

@@ -2,14 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the first draft (not ratified) (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 920-P44.2.b00.650.001 | speech and shot 8 | Occurs | 8 to 10 | Ahdia Bacchus |
 | 920-P44.2.b00.650.002 | rewind 1 | Occurs |  | Ahdia Bacchus |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

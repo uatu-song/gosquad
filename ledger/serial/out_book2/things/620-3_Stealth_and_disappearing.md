@@ -2,14 +2,14 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (2)
+## In the first draft (not ratified) (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 620-3.2.b00.300.001 | move 19 5 | Uses ability | unseen above the lights | Tess's own FAERIS drone |
 | 620-3.2.b00.300.002 | move 21 3 | Uses ability | unseen | Tess's own FAERIS drone |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (1)
+## First draft, only holding a place, counted apart (1)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|

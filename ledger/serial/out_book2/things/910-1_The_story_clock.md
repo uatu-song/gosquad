@@ -2,7 +2,7 @@
 
 Beats and rulings, not finished pages.
 
-## In the ratified shots (52)
+## In the first draft (not ratified) (52)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -59,7 +59,7 @@ Beats and rulings, not finished pages.
 | 910-1.2.b00.700.051 | tearing 1 | Time | night |  |
 | 910-1.2.b00.700.052 | tearing 3 | Time | 3 a.m. |  |
 
-## Ratified PROVISIONALLY, expected to change, counted apart (7)
+## First draft, only holding a place, counted apart (7)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
