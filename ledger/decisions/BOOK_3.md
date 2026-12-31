@@ -1113,3 +1113,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Book 3 should discuss Isaiah more, and needs to seed his involvement in the fusion reactor. Joe wrote 'Isaiah Bradley'; the pages and earlier rulings have Isaiah Bennett (B-0134); being confirmed. What his involvement in the reactor is has not been said.
 
 **Filed:** book-level
+
+## 2026-12-31: Move 9, squad: Leta invites them to a pool hall (B-0851)
+
+**Joe, verbatim:** "idk. she invites them to a pool hall"
+
+**Ruled:** Place for move 9, squad: Leta invites them to a pool hall. (Joe's 'idk'.)
+
+**Filed:** ARCS:CHR-LETA; amends B-0848
