@@ -35,7 +35,8 @@ def new_state(cast):
     """cast: {"sides": {"White":[names], "Black":[names]}, "pieces": {name:[3 pieces]}, "cards": {name:{stat:1..7}},
     "weights": {name:{factor:2|3}}, "standing": {"A|B": {"Regard":n, "Trust":n, "status": "couple"|"possible"|None}}}"""
     st = copy.deepcopy(cast)
-    st["meters"] = {p: dict(Health=10, Morale=10, Power=10) for p in st["cards"]}
+    st["meters"] = {p: dict(dict(Health=10, Morale=10, Power=10), **cast.get("meters", {}).get(p, {})) for p in st["cards"]}
+    st.setdefault("unseen", [])
     for p in st["cards"]: st["cards"][p].setdefault("Confidence", 4)
     st["clears"] = collections.defaultdict(list)      # (person, factor) -> owned-move numbers where it cleared the bar
     st["quiet"] = collections.Counter()               # (person, factor) -> owned moves in a row it stayed quiet
@@ -75,9 +76,11 @@ def play_move(st, mv, n):
     mates = sorted([p for p in holders if p != owner], key=lambda p: -orolls.get(p, 0))
     foes = [p for p in st["sides"][other_side] if mv["taken"] and mv["taken"] in st["pieces"][p]]
     others = (mates[:2] + foes[:1] + mates[2:] + foes[1:])[:3]
+    hidden = set(st["unseen"]); paired = [] if owner in hidden else [o for o in others if o not in hidden]
     scene_mates = [p for p in others if p in team]
+    chem_mates = [p for p in scene_mates if p not in hidden and owner not in hidden]
     snapst = dict(st, **snap)
-    chem = chemistry(snapst, [owner] + scene_mates)          # 4. chemistry from the snapshot
+    chem = chemistry(snapst, [owner] + chem_mates)          # 4. chemistry from the snapshot
     card = snap["cards"][owner]; m = snap["meters"][owner]; w_own = snap["weights"].get(owner, {})
     sstat = skill_stat(mv); res = []
     for f in F:                                              # 5. roll every factor from the snapshot
@@ -91,7 +94,7 @@ def play_move(st, mv, n):
         mod = clamp(mod, -CAP, CAP)
         r = two_d10(f"{tag} {owner} {f}"); w = min(3, w_own.get(f, 1))
         res.append(dict(factor=f, dice=r, mod=mod, off=r + mod - 11, raw=r - 11, bar=BAR[w], stat=stat))
-    for o in others:
+    for o in paired:
         s = snap["standing"].get(pk(owner, o), dict(Regard=0, Trust=0, status=None))
         for f in PAIRF:
             mod = toward_zero(s[f] / 2) + (step(m["Morale"]) if f == "Trust" else 0)
@@ -99,7 +102,7 @@ def play_move(st, mv, n):
             w = min(3, max(w_own.get(f, 1), snap["weights"].get(o, {}).get(f, 1), 3 if s.get("status") == "couple" and f == "Regard" else 1))
             r = two_d10(f"{tag} {owner}+{o} {f}")
             res.append(dict(factor=f, with_=o, dice=r, mod=mod, off=r + mod - 11, raw=r - 11, bar=BAR[w]))
-    for x in res: x["notable"] = abs(x["off"]) >= x["bar"]
+    for x in res: x["notable"] = abs(x["off"]) >= x["bar"] and not (x["factor"] == "Notice" and owner in hidden)
     read = sorted([x for x in res if x["notable"]], key=lambda x: -abs(x["off"]))[:3]    # 6. the read
     v = mv["value"]; ev = []; M = st["meters"]; scene_side = [owner] + scene_mates
     # 7a. meters
@@ -154,7 +157,7 @@ def play_move(st, mv, n):
             change(x["stat"], 1 if x["off"] > 0 else -1)
     if big: change("Confidence", 1 if v > 0 else -1)
     # 7e. status
-    for o in others:
+    for o in paired:
         s = stand(st, owner, o)
         if s.get("status") == "possible" and s["Regard"] >= 3: s["status"] = "couple"; ev.append(("status", pk(owner, o), "couple", 0))
         if s.get("status") == "couple" and s["Regard"] <= -1: s["status"] = "possible"; ev.append(("status", pk(owner, o), "apart", 0))
