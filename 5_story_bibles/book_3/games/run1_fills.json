@@ -1527,5 +1527,123 @@
    "He sees that she's frightened and never thinks it's of him. The half doesn't say so outright.",
    "How long he was off work isn't settled."
   ]
+ },
+ "15": {
+  "fixed": "One of the squad's stronger people steps out for the first time, to a modest, safe spot, where he covers a teammate. A nimble move, not a thinking one.",
+  "beat": [
+   [
+    "A street near city hall. The spot where the truck stopped is out in the roadway, so you can only stand on it while the light lets you. Ryu lays a compass on the asphalt and hurries back to the kerb. It says north, every time.",
+    "Joe picked the place. \"it should be somewhere more dynamic.\" The spot being in the road is the players'.",
+    [
+     "Ryu"
+    ]
+   ],
+   [
+    "Ahdia turns up. \"It's still north.\" \"Big if true.\" She gives him the note word for word. \"It was straight for the call. I checked.\" Tonight it's crooked. \"So this one's just for me.\" She gets hold of the knot. \"I could also call when it isn't—\"",
+    "Joe: \"an intimate moment between the two of them (obviously not overt and mostly awkward flirting).\"",
+    [
+     "Ahdia",
+     "Ryu"
+    ]
+   ],
+   [
+    "\"You lost, man?\" It's Ben. She lets go and leaves the tie worse than she found it. \"He's showing me north.\" Ben shakes Ryu's hand, a beat short.",
+    "Joe: \"that gets interrupted by the others.\" Timing a little low. Regard with Ryu a little low.",
+    [
+     "Ahdia",
+     "Ryu",
+     "Ben"
+    ]
+   ],
+   [
+    "Victor has flyers to put up and no tape. The light turns while he's out on the spot, and his ribs won't let him hurry. Ben goes over the rail one-handed, scoops up the compass, takes the side the cars are on and walks him in. \"You buying me dinner, too?\"",
+    "Skill very high, and his agility and power each rise 1. Cost very low: he isn't breathing hard. Trust with Victor a little high.",
+    [
+     "Ahdia",
+     "Ryu",
+     "Ben",
+     "Victor"
+    ]
+   ],
+   [
+    "Ruth is last. \"Four. I came out here to be by myself.\"",
+    "She counts heads before she says hello.",
+    [
+     "Ahdia",
+     "Ryu",
+     "Ben",
+     "Victor",
+     "Ruth"
+    ]
+   ],
+   [
+    "Ben crouches on the spot to tie a lace that's already tied. That's how he used to jump. He hops back to the kerb, the usual couple of feet. \"Shoe.\" Ryu glances at Ahdia and says nothing, and Ben sees it.",
+    "Nerve low. Trust with Ryu low, and it drops 1. Insight a little low: he decides Ryu is laughing at him.",
+    [
+     "Ahdia",
+     "Ryu",
+     "Ben",
+     "Victor",
+     "Ruth"
+    ]
+   ],
+   [
+    "\"Nobody's out for a walk. I'll go first.\" Ruth never had a power to get back. \"I just heard all of you sound like yourselves.\"",
+    "Trust with Ruth high: she goes first, so he goes second.",
+    [
+     "Ahdia",
+     "Ryu",
+     "Ben",
+     "Victor",
+     "Ruth"
+    ]
+   ],
+   [
+    "\"I was asleep. I missed it. What was it like?\" Ben: \"You know when you miss a stair? It was that, backwards. The stair was there.\" Victor: \"Nothing hurt. That whole day, and then nothing hurt.\" \"I keep—\" Ben says, and stops. \"No, keep going,\" says Ahdia. \"Nobody's ever told me this part.\"",
+    "Joe: \"Maybe they're finally talking about the truck night and how they all suddenly got their powers back.\"",
+    [
+     "Ahdia",
+     "Ryu",
+     "Ben",
+     "Victor",
+     "Ruth"
+    ]
+   ],
+   [
+    "\"I'd love the credit. It wasn't me.\" \"Okay,\" Ruth says, the way she says it to patients who've quit smoking. Then she takes Ahdia's drink, sips, makes a face, and sips again. Victor puts a hand on Ahdia's shoulder to sit down, and leaves it there a second longer than he needs.",
+    "They still don't believe her, and they told her anyway.",
+    [
+     "Ahdia",
+     "Ryu",
+     "Ben",
+     "Victor",
+     "Ruth"
+    ]
+   ],
+   [
+    "Nobody has an answer. \"Let's go,\" says Ruth. \"I'm on at six.\"",
+    "Joe: \"the trick being she's not mentioned in the narrative.\" The cause they're circling is Diana. She isn't named and does nothing.",
+    [
+     "Ahdia",
+     "Ryu",
+     "Ben",
+     "Victor",
+     "Ruth"
+    ]
+   ]
+  ],
+  "rests_on": "The truck, Ahdia saying she didn't do it, and the note Korede left.",
+  "rests_why": "The end of Book 2, and moves 2 and 7, squad.",
+  "honors_to": "They've said out loud that they miss it. Ryu's sentence isn't finished.",
+  "honors_to_why": "The board: Ben goes on to shield the flag at 11, and stands guard until he's taken at 27.",
+  "present": [],
+  "rulings": [
+   "\"Maybe they're finally talking about the truck night and how they all suddenly got their powers back. So in that way Diana is mentioned but she doesn't DO anything\""
+  ],
+  "open": [
+   "At the penthouse Ahdia told them Ryu smuggled her the spare drone. This is the first they've seen of him since, and nobody says a word to him about it.",
+   "Ryu came to measure the spot, and asks nothing while three people tell what it was like. Whether he believes Ahdia isn't said.",
+   "This is the third time she says it wasn't her and nobody believes her."
+  ]
  }
 }
