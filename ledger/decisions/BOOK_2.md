@@ -2546,3 +2546,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Claude told Joe it would file this unless he said otherwise; he went on without objecting, so it holds until he rules. To square B-0639 (no Eidolon, no hyperfear) with the forgetting at the unmasking (B-0186) and the Dec 29 order (B-0221): Victor's vapor strike at 27 hits Eidolon just after he has reached into the penthouse and found Ahdia's bed empty (B-0641), and only wounds him. Eidolon and the hyperfear run on through the swarm, the unmasking, the pivot and Leta (31 to 34). He is ended once, at the factory (35), before Kain's counter-protesters step in front by choice (B-0622). This corrects B-0637's 'ends the mist' and 'the fear lifts off the city', and B-0636's 'afraid because of Webb, after Eidolon is gone': the crowd at 31 carries both Webb and Eidolon.
 
 **Filed:** ARCS:CHR-EIDOLON; amends B-0637
+
+## 2026-12-31: Move 25 ends on a cliffhanger: the injector in her hand (B-0645)
+
+**Joe, verbatim:** "Ruth saving herself, then gone until 29. Freeing herself one move after disbanding is quick, but the squad don't know, so I'm holding that while they're out there alone. The gap makes me want her back. The way it could be better is if we leave her after the flashback, inconclusively, with the injector in her hand. Will she won't she. Then it's not a gap, it's a cliffhanger."
+
+**Ruled:** Posted by Joe (the wording reads like a reader's note; filed as his since he posted it without objection): leave Ruth after the flashback, inconclusively, with the injector in her hand. Will she, won't she. Then her absence until 29 is not a gap, it is a cliffhanger. The squad do not know she has freed herself, so the reader holds that while they are out there alone. Fits what is already ruled: the injection of Leah is off page (B-0501). SETUP: the injector in her hand at 25, unresolved. PAYOFF: Leah on her feet beside Ruth at 29 (B-0506), which answers it.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-LEAH; amends B-0640
