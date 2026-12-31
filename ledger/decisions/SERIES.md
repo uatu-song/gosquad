@@ -491,3 +491,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Working theory to hold (Joe's words): Jericho discovers Mother FAERIS by incapacitating CADENS. In Book 2 this is what Eidolon inside CADENS at move 20 is for (Jericho redirects him, B-0562; the base afraid is play doh in his hands, B-0477); Claude's reading: so once Jericho has what he wanted, Eidolon is no longer held there, which answers the open join 20 to 21 (B-0630). SETUP: Eidolon in CADENS at 20; Tess glimpses Jericho doing something at 19. PAYOFF: Jericho's scheme built on Mother FAERIS in later books (B-0481 to B-0483).
 
 **Filed:** ARCS:CHR-JERICHO
+
+## 2026-12-31: Leta is transgender (B-0665)
+
+**Joe, verbatim:** "leta is also transgender."
+
+**Ruled:** Leta Owolowo is also transgender (with B-0218: Black, of Nigerian descent). Said by Joe when the reader asked about backgrounds for the crowd scene at 33 to 34, where Leta steps in front of the crowd for Ruth: she is a target of what the fear turns up in the crowd on that count too.
+
+**Filed:** ARCS:CHR-LETA
