@@ -66,3 +66,16 @@ SNAGS, brought to Joe:
 36. Ruth's last pawn steps; the enemy has no answer.
 
 Count of the enemy's 35 moves: Kain's reach 9, Eidolon 8, ownerless pawns 7, the secretary and Whitford 4, the crowd 3, the police 2, the shooter 1, Kain himself 1.
+
+## Hand-off check, moves 1 to 24 (pasted into the thread by Joe, 2026-12-31 12:34 AM; a reader's check of the first-pass shots, not Claude's and not verified by Claude against the shots; goes with B-0626)
+
+Chains (one scene's result is the next scene's problem): 1 to 2; 3 through 10; 13 to 14; 17 through 20 ("Tightest run in the book"); 21 through 24.
+
+Soft joins (the next scene starts from somewhere else):
+- 11 to 12. Jericho's answer changes nothing. 12 is caused by Ahdia off the page. ("I know that's the design.")
+- 12 to 13. The chase doesn't change what anyone does next. Leah's plan comes from the chief's press conference back at 10.
+- 15 to 16. The ball pays at 23. The town hall comes from 14. They sit side by side.
+- 16 to 17. "Fake news" doesn't cause the roundup. Kain's ask at 12 does.
+- 20 to 21. Joined only by Tess being home. The march was already planned, and why Eidolon goes from CADENS to the street isn't on the page.
+
+Pattern: "the squad's own actions chain well. The soft joins are all places where the enemy moves next." Moves 25 to 36 have no shots, so their hand-offs were not judged.
