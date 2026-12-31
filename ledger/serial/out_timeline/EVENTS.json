@@ -12909,6 +12909,19 @@
 "seen": []
 },
 {
+"code": "920-P180",
+"at": "T5.2110.122~2899.932",
+"how": "span",
+"title": "Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell",
+"why": "moves 25 and 26, after 24; held; no beats yet",
+"by": [
+"B-0207",
+"B-0537"
+],
+"part": [],
+"seen": []
+},
+{
 "code": "920-P158",
 "at": "T5.2110.190~2899.970",
 "how": "span",

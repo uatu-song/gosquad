@@ -10,7 +10,7 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 | ratified shots |  | 85 | 15 |  | 100 |
 | PROVISIONAL |  | 16 | 3 |  | 19 |
 | PROPOSED |  | 1 |  |  | 1 |
-| ruling only |  |  | 16 | 16 | 32 |
+| ruling only |  |  | 17 | 16 | 33 |
 
 # T0: the same in all of Ahdia’s timelines
 
@@ -1860,6 +1860,10 @@ The slots give an order, not dates. "Stated" means a page or beat fixes where it
 **T5.2110.121~2899.931** The Secretary of Defense and Whitford step in when Ruth is already beaten, because they do not trust Kain to have it; none of them can see how close they are to winning (920-P176; somewhere between)
 - Placed by: move 24; the reason for stepping in is Joe's favorite of three, held; no beats yet
 - Rulings: B-0528, B-0529
+
+**T5.2110.122~2899.932** Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell (920-P180; somewhere between)
+- Placed by: moves 25 and 26, after 24; held; no beats yet
+- Rulings: B-0207, B-0537
 
 **T5.2110.190~2899.970** Ruth takes CR-7 for herself in a panic and injects Leah instead (920-P158; somewhere between)
 - Placed by: before the unmasking; which move is not placed

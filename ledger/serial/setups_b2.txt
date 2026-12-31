@@ -262,7 +262,8 @@ J B-0207 "which brings her appearance back in the book some weight that's needed
 S* W:9 she goes down among the legs
 R M17:4 nobody there to pick up
 P* B-0207 a hail-Mary diversion from defeat
-N Moves 25 and 26, no beat. Joe has since chosen that the help at the climax is Ahdia Prime's and our Ahdia never got out of bed (B-0535). Whether this return still stands is not ruled.
+P*? B-0537 looks like a mistake, is a sacrifice play
+N Moves 25 and 26, no beat. Held for now: the move is Ahdia Prime's, unseen, and the squad think they watched Ahdia overreach and fall (B-0537). What Eidolon looks like trying to destroy someone is open.
 = kaindecoy
 J B-0217 "we can actually withhold this detail until book 3. For book 2, kain is just suddenly escalating"
 J B-0147 "it turned out to be a decoy that melts into a puddle when taken to the island"
@@ -692,6 +693,7 @@ J LOG "book 3 ends with Ahdia Prime revealing herself as something/someone that 
 J B-0532 "everyone just assumes naturally that Audia finally got out of bed, which she never did"
 J B-0533 "They just see the work that she does. And Go squad think they know what they're looking at"
 S* B-0535 unseen help the squad take for Ahdia
+R*? B-0537 the squad think they have just watched Ahdia overreach and fall
 P* B-0022@3 knocked down by herself, Ahdia Prime
 N Joe chose this over our Ahdia turning up (B-0535). No beat has it yet.
 = bellanaima|720|Bellatrix was Naima, Ahdia and Firas's mother
@@ -785,5 +787,6 @@ N Joe asked whether the enemy simply can't see the win; the identity as the reas
 = primepresent|710|Ahdia Prime was there when Geneva was shot, so her help at the climax is earned
 J B-0536 "Ahdia Prime was present where Geneva was shot. So whether or not readers realize it, it's not Deus Ex Machina"
 S* B-0536 Ahdia-Prime was present where Geneva was shot
+R*? B-0537 Unseen, she draws Eidolon off Ruth at a cost to herself
 P* B-0536 her unseen help at the climax
 N No ratified beat shows Prime at the shooting, and the climax has no beats.

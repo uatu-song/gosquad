@@ -64,3 +64,5 @@ e r_primehelps T5.2110.196~2899.978 span | Someone the squad never see helps at 
  b B-0532 B-0533 B-0535 B-0536
 e r_primeatshooting T5.2010.061~2010.099 span | Ahdia Prime is present where Geneva is shot | no ratified beat shows her there
  b B-0536
+e r_primesacrifice T5.2110.122~2899.932 span | Ahdia Prime, unseen, draws Eidolon off Ruth at a cost to herself; the squad think Ahdia overreached and fell | moves 25 and 26, after 24; held; no beats yet
+ b B-0207 B-0537
