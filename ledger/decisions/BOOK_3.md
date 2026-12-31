@@ -697,3 +697,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Diana has four hidden moments, not eight: moves 6, 8, 11 and 26. She keeps her three pieces, but on the shared a1 rook she steps in only on its last move, 26, the move Ahdia ends on; the others carry 19 to 22. Claude's way of cutting it, answered 'perfect.' Counted on those four, +17.0.
 
 **Filed:** ARCS:CHR-DIANA; amends B-0792
+
+## 2026-12-31: Clean start, and one move ahead (B-0794)
+
+**Joe, verbatim:** "no, it doesn't stand. It can, but I'm doing it clean. If move 1 was written already initiate move two while we work on move 1."
+
+**Ruled:** The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
+
+**Filed:** book-level

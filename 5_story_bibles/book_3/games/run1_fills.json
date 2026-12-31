@@ -1,1 +1,40 @@
-{}
+{
+ "1": {
+  "beat": [
+   [
+    "A few days after Webb walks, late afternoon, the courthouse records counter. Tess goes in as herself and asks for the past complaints against Webb, for Leta.",
+    "Her agent's.",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "She fills in the wrong form and asks for the wrong years. The file was closed that morning.",
+    "Skill low, Timing low.",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "The clerk hands her the box by mistake: every earlier complaint, each closed over her father's signature. She copies it with police in the hall.",
+    "Luck very high; Nerve and Charisma a little high. The complaints and signatures are her agent's invention.",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "It changes nothing: the hearing already had it. She leaves believing her father has protected Webb for years, ashamed that luck found it and she didn't.",
+    "Insight a little high; Notice and Cost a little low.",
+    [
+     "Tess"
+    ]
+   ]
+  ],
+  "rests_on": "Webb's no indictment, the evening of the last march in Book 2.",
+  "present": [],
+  "rulings": [],
+  "open": [
+   "blocked at 6.25; nine notes with Joe"
+  ]
+ }
+}
