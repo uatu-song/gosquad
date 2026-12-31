@@ -2,11 +2,12 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (1)
+## Rulings (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
 | 100-21.3.r00.900.001 | B-0682, changed in part by B-0698 | Ruled | All ten factors are rolled on every move (Skill, Nerve, Insight, Charisma, Romance, Trust, Luck, Timing, Notice, Cost; names are Claude's list, accepted as 'all of them'). Other factors determine how each is weighted, probably the specific characters involved. Example: Victor and Leah's romance outcomes are weighted much higher than any other combination. So every character needs to be coded to react to every other. The weights and the form of that coding are not set yet. | Victor Hernandez, Victor and Leah |
+| 100-21.3.r00.900.002 | B-0780 | Ruled | The sacrificed piece (the b2 pawn, taken on move 18) is Leah's. Leah sacrifices herself for Tess. After that she is taken off the board: incapacitated, in a coma. Whether or when she wakes is not said. SETUP and PAYOFF: the pawn's loss clears the way for Tess's rook, which moves for the first time on 19 (Claude's reading of the board). | Tess Whitford |
 
 ## Filed elsewhere and naming Book 3 (4, not counted here)
 

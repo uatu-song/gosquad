@@ -2,11 +2,12 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (1)
+## Rulings (2)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
-| 100-P2.3.r00.900.001 | B-0777 | Ruled | Tess is going to lose Leta in this book, and it is her time to fail on the big stage. Her character arc in this book is essential. Ahdia is the main character, and does more with less. | Tess Whitford, Ahdia Bacchus |
+| 100-P2.3.r00.900.001 | B-0777, changed in part by B-0781 | Ruled | Tess is going to lose Leta in this book, and it is her time to fail on the big stage. Her character arc in this book is essential. Ahdia is the main character, and does more with less. | Tess Whitford, Ahdia Bacchus |
+| 100-P2.3.r00.900.002 | B-0781 | Ruled | Leta dies. (How Tess loses her, B-0777.) It is separate from Leah's sacrifice at move 18. Which move it falls on is not said. | Tess Whitford |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

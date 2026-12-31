@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (17)
+## Rulings (19)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -19,10 +19,12 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.011 | B-0756, for the Book 3 test run only, not the book | Ruled | In move 2 the Secretary of Defense is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing. The move is a phone call, or the start of him setting things in motion in response. | Ruth Carter, The Go Squad, The Secretary of Defense |
 | 100-19.3.r00.900.012 | B-0771 | Ruled | When the story does not match what the board does, find the metaphor that does work, or ask Joe. His example, for test move 2: meeting Tess's pawn can mean the Secretary is actually texting Chief Whitford, which by extension affects Tess. | Chief John Whitford, The Secretary of Defense |
 | 100-19.3.r00.900.013 | B-0776, changed in part by B-0778 | Ruled | In the actual run Tess is on the piece that costs the game (the squad's first pawn, e2), and her two other pieces are high positive contribution pieces. Which two is Claude's fill, chosen so Ahdia still has the most moves (B-0745): the a2 pawn and the b1 knight. |  |
-| 100-19.3.r00.900.014 | B-0777 | Ruled | Tess is going to lose Leta in this book, and it is her time to fail on the big stage. Her character arc in this book is essential. Ahdia is the main character, and does more with less. | Leta Owolowo, Ahdia Bacchus |
+| 100-19.3.r00.900.014 | B-0777, changed in part by B-0781 | Ruled | Tess is going to lose Leta in this book, and it is her time to fail on the big stage. Her character arc in this book is essential. Ahdia is the main character, and does more with less. | Leta Owolowo, Ahdia Bacchus |
 | 100-19.3.r00.900.015 | B-0778 | Ruled | In the actual run Tess holds the a1 rook, the a2 pawn and the e2 pawn: 13 moves to Ahdia's 11. Ahdia is still the main character. (Joe was confirming that this is what 'this' meant in B-0777.) | Ahdia Bacchus |
 | 100-19.3.r00.900.016 | B-0779 | Ruled | In the actual run Whitford holds the queen that delivers the win to Kain. Joe's reason: it maximizes Tess's pain. (Joe was answering: does Whitford stay on the queen that wins it?) | Chief John Whitford, Harding Kain |
-| 100-19.3.r00.900.017 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.017 | B-0780 | Ruled | The sacrificed piece (the b2 pawn, taken on move 18) is Leah's. Leah sacrifices herself for Tess. After that she is taken off the board: incapacitated, in a coma. Whether or when she wakes is not said. SETUP and PAYOFF: the pawn's loss clears the way for Tess's rook, which moves for the first time on 19 (Claude's reading of the board). | Leah Turner |
+| 100-19.3.r00.900.018 | B-0781 | Ruled | Leta dies. (How Tess loses her, B-0777.) It is separate from Leah's sacrifice at move 18. Which move it falls on is not said. | Leta Owolowo |
+| 100-19.3.r00.900.019 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

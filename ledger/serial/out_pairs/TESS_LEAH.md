@@ -1,6 +1,6 @@
 # Tess Whitford and Leah Turner
 
-On record between the two themselves: 12 lines from Book 1's pages, 6 from Joe's rulings, 4 from Book 2's first draft. Scenes together: 45 in Book 1, 21 in Book 2's first draft. Old files: 15.
+On record between the two themselves: 12 lines from Book 1's pages, 7 from Joe's rulings, 4 from Book 2's first draft. Scenes together: 45 in Book 1, 21 in Book 2's first draft. Old files: 15.
 
 ## Between them on Book 1's pages
 
@@ -30,6 +30,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 6 from Joe's
 - B-0394 (changed in part by B-0395): Leah: I'm picking the dress. Joe: "Leah does say her line then. That doesn't commit Tess. Cut to her going home. Collapsing on the couch or something, lost in her thoughts, maybe recording a post. Leta comes home, they have a touching intimate moment. "I ..."
 - B-0438 (changed in part by B-0463): Tess and Victor teleport Leah out. Joe: "So yeah, Ruth is in on the rescue job, but only as medical support after Tess and Victor teleport her out."
 - B-0441 (changed in part by B-0444): Tess and Victor fight the cops holding her. Joe: "Victor and Tess. There are only a handful of cops watching the detainees who are sitting on the floor in a large group. Victor isolates the one that punched Leah, says something cool and threatening before knocking him o..."
+- B-0780: Leah sacrifices herself for Tess at move 18 of Book 3 and is left in a coma. Joe: "Okay assign the sacrificed piece to Leah. She's taken off the board after that, incapacitated, put in a coma."
 
 ## Said of the whole squad, so true of these two only as part of it
 

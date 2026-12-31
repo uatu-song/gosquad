@@ -491,6 +491,7 @@ S M19:13 Leta at the kitchen table
 R* B-0219 Leta steps in front of them and they back off
 P* B-0136@3 her death is in Book 3
 R* B-0777@3 lose Leta in this book
+P* B-0781@3 Leta dies
 N What passes between Tess and Leta in their two scenes is Joe's to give. Leta turning the crowd back (moves 33 and 34) has no beat.
 = korederad
 J B-0399 "He slowly gets radicalized, rendered complete when his sister is killed"

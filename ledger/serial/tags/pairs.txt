@@ -383,3 +383,5 @@ B-0769 BOURN SECDEF | The Secretary's move brings up CR-7 and what it costs.
 B-0777 LETA TESS | Tess is going to lose Leta in Book 3.
 B-0779 TESS WHITFORD | Whitford's piece delivers the win to Kain in Book 3; Joe's reason is that it maximizes Tess's pain.
 B-0779 KAIN WHITFORD | Whitford's piece delivers the win to Kain in Book 3.
+B-0780 LEAH TESS | Leah sacrifices herself for Tess at move 18 of Book 3 and is left in a coma.
+B-0781 LETA TESS | Leta dies in Book 3; reading this as how Tess loses her is the Book 3 thread's.
