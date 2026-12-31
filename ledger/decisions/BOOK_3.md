@@ -721,3 +721,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** MAYBE (Joe's word): move 1 threads in Tess's inner thoughts about getting married to Leta. Joe's reason: that is what Joe first thought she was at the courthouse for. Given in answer to the note that the records-office scene feels familiar.
 
 **Filed:** ARCS:CHR-TESS, ARCS:CHR-LETA
+
+## 2026-12-31: Move 1 uses the test's scene (B-0797)
+
+**Joe, verbatim:** "I honestly don't like this as much as the test. Let's go with the test version"
+
+**Ruled:** Move 1 of the actual run goes back to the scene Joe ruled in the test (B-0736 to B-0750): same night Book 2 ends, not quite morning; Tess alone to digest it; her father texts and she ignores it; Ruth's text calls the team to the penthouse and Tess answers at once. The courthouse records scene is out. The dice stay this run's (Claude's reading). The marriage thought (B-0796, a maybe) was given for the courthouse scene and has no place now; Joe has not withdrawn it.
+
+**Filed:** ARCS:CHR-TESS; amends B-0794, B-0795, B-0796
