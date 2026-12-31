@@ -2386,3 +2386,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** At the last move the people shielding Kain are not hostages (corrects that word in B-0184). They are brainwashed followers who do it voluntarily because Kain told them to. That is the sad part of the scene: even with Eidolon neutralized, these people make their choices. So Eidolon is neutralized BEFORE the last move, and the shield cannot be blamed on him. The rest of B-0184 (Ruth, the source Kain, the clone factory, the detonator, Ruth cannot finish him) is not changed here.
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-RUTH; amends B-0184
+
+## 2026-12-31: How they reach the clone factory: a parkour chase after Kain (B-0623)
+
+**Joe, verbatim:** "I like 3 but not as a follow, a chase. A thrilling chase. Parkour!"
+
+**Ruled:** After Kain loses the street (27 to 29) he falls back to the clone factory, the one place he feels safe (Claude's option 3). Joe: not a follow, a chase. A thrilling chase. Parkour. The squad chase Kain there. SETUP: the squad's parkour through the book; PAYOFF: the chase into the last move (35 to 36). Which moves carry the chase is not set (the board's stretch between is 30 to 34; the unmasking is ruled at 31 to 33).
+
+**Filed:** ARCS:CHR-KAIN; amends B-0621
