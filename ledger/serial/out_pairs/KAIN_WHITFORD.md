@@ -1,6 +1,6 @@
 # Harding Kain and Chief John Whitford
 
-On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's rulings, 10 from Book 2's first draft. Scenes together: 3 in Book 1, 6 in Book 2's first draft. Old files: 15.
+On record between the two themselves: 8 lines from Book 1's pages, 6 from Joe's rulings, 10 from Book 2's first draft. Scenes together: 3 in Book 1, 6 in Book 2's first draft. Old files: 15.
 
 ## Between them on Book 1's pages
 
@@ -26,6 +26,7 @@ On record between the two themselves: 8 lines from Book 1's pages, 5 from Joe's 
 - B-0618 (changed in part by B-0620): Kain wants the protesters killed; Whitford won't go that far. Joe: "I think I got it. Kain wants to kill the protesters. That's a step too far for Whitford and SecDef who have alternate more human solutions for attaining their shared goals, and they're close to enacting it. Kain wants to..."
 - B-0617: Kain is petty about being moved around. Whitford may resent him and still needs him. Joe: "On second thought, I think Kain being petty makes more sense and is more character aligned. He may have screwed over whitford and SecDef, but they're both in deep enough in the criminality that they can't afford to burn ..."
 - B-0297 (changed in part by B-0303): The squad say the chief is in bed with Kain. Joe: "the line between vigilante team and street gang starts to blur"
+- B-0779: Whitford's piece delivers the win to Kain in Book 3. Joe: "I think so. I think that maximizes Tess's pain."
 
 ## Book 2, first draft shots
 

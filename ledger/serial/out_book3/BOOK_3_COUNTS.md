@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 106 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 107 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -17,12 +17,12 @@
 | 100-2 | Ruth Carter | 6 | 5 | 8 |
 | 100-12 | Ahdia Bacchus | 23 | 8 | 48 |
 | 100-16 | Ben Bukowski |  | 1 |  |
-| 100-19 | Tess Whitford | 16 | 2 | 5 |
+| 100-19 | Tess Whitford | 17 | 2 | 5 |
 | 100-20 | Victor Hernandez | 1 | 2 | 1 |
 | 100-21 | Leah Turner | 1 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
-| 100-23 | Harding Kain | 6 | 2 | 12 |
-| 100-32 | Chief John Whitford | 4 | 1 | 1 |
+| 100-23 | Harding Kain | 7 | 2 | 12 |
+| 100-32 | Chief John Whitford | 5 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda |  | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
@@ -36,7 +36,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 180-1 | THE POLICE, everything | 5 | 1 | 5 |
+| 180-1 | THE POLICE, everything | 6 | 1 | 5 |
 | 180-4 | TRIOMF and what Kain runs through it, everything | 3 |  | 3 |
 | 180-5 | Regular police officers | 1 |  |  |
 | 180-12 | Cosmic beings | 1 |  |  |
@@ -170,7 +170,7 @@
 - B-0715 (changed in part by B-0716): The system is good enough for a beta run.
 - B-0716: The beta run uses the actual available characters and the plot's non-negotiables. Roll it, seal the results, and stop there. (Joe, next two messages: 'Stop at the roll seal' / 'after you seal the results'.)
 - B-0717 (changed in part by B-0720): Who delivers the win and who costs the game must be decided ahead, not left to a random draw; these should not be surprises, at least in this version. Who they are is not yet named.
-- B-0718 (changed in part by B-0721): Kain is the one who wins. The one who delivers that win to him is someone else, not yet named.
+- B-0718 (changed in part by B-0779): Kain is the one who wins. The one who delivers that win to him is someone else, not yet named.
 - B-0719: Ahdia is not the one who costs the squad the game on the strength of her ending. She tries rewinding time as a result of losing; the attempt follows the loss and does not cause it. Who costs the game is still not named.
 - B-0720 (Book 3 test run only): For the beta test run only: Tess carries the move that costs the squad the game (the squad's first pawn, the catastrophic last squad move). Not a ruling for the book itself.
 - B-0721 (Book 3 test run only): For the beta test run: Whitford is the one who delivers the win to Kain (he holds the piece that lands the final blow). Chosen over Claude's pick of Bellatrix. Beta run only.
@@ -205,6 +205,7 @@
 - B-0776 (changed in part by B-0778): In the actual run Tess is on the piece that costs the game (the squad's first pawn, e2), and her two other pieces are high positive contribution pieces. Which two is Claude's fill, chosen so Ahdia still has the most moves (B-0745): the a2 pawn and the b1 knight.
 - B-0777: Tess is going to lose Leta in this book, and it is her time to fail on the big stage. Her character arc in this book is essential. Ahdia is the main character, and does more with less.
 - B-0778: In the actual run Tess holds the a1 rook, the a2 pawn and the e2 pawn: 13 moves to Ahdia's 11. Ahdia is still the main character. (Joe was confirming that this is what 'this' meant in B-0777.)
+- B-0779: In the actual run Whitford holds the queen that delivers the win to Kain. Joe's reason: it maximizes Tess's pain. (Joe was answering: does Whitford stay on the queen that wins it?)
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

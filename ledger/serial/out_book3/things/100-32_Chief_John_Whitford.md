@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (4)
+## Rulings (5)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-32.3.r00.900.002 | B-0735, for the Book 3 test run only, not the book | Ruled | Beta run move 1 is not Tess alone; it is Tess and Whitford. | Tess Whitford |
 | 100-32.3.r00.900.003 | B-0737, for the Book 3 test run only, not the book | Ruled | In beta run move 1, Whitford is in the scene by texting Tess. | Tess Whitford |
 | 100-32.3.r00.900.004 | B-0771 | Ruled | When the story does not match what the board does, find the metaphor that does work, or ask Joe. His example, for test move 2: meeting Tess's pawn can mean the Secretary is actually texting Chief Whitford, which by extension affects Tess. | Tess Whitford, The Secretary of Defense |
+| 100-32.3.r00.900.005 | B-0779 | Ruled | In the actual run Whitford holds the queen that delivers the win to Kain. Joe's reason: it maximizes Tess's pain. (Joe was answering: does Whitford stay on the queen that wins it?) | Tess Whitford, Harding Kain |
 
 ## Filed elsewhere and naming Book 3 (1, not counted here)
 

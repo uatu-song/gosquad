@@ -381,3 +381,5 @@ B-0756 SECDEF SQUAD | He knows what they did the night before and is strategizin
 B-0768 BOURN SECDEF | Bourn knows of the shutdown threat, by intel or by instinct; which one is not said.
 B-0769 BOURN SECDEF | The Secretary's move brings up CR-7 and what it costs.
 B-0777 LETA TESS | Tess is going to lose Leta in Book 3.
+B-0779 TESS WHITFORD | Whitford's piece delivers the win to Kain in Book 3; Joe's reason is that it maximizes Tess's pain.
+B-0779 KAIN WHITFORD | Whitford's piece delivers the win to Kain in Book 3.
