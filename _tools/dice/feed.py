@@ -5,6 +5,7 @@ Nothing past turn N is written into the page."""
 import json, sys, html, os, re, chess, chess.pgn
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import book3_cast
+from play_game import level
 run = json.load(open(sys.argv[1])); fills = json.load(open(sys.argv[2])); N = int(sys.argv[3]); out = sys.argv[4]
 PGN = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), "g28.pgn")
 E_ = html.escape
@@ -60,10 +61,8 @@ for i in range(N):
         if c[0] == "card": card_changes.append((i + 1, c[1], c[2], c[3]))
     side = "Squad" if e["side"] == "White" else "Other side"
     kind, otext = outcome(e["value"])
-    stood = [x for x in e["results"] if x["notable"]]; stood.sort(key=lambda x: -abs(x["off"])); stood = stood[:3]
-    mild = [x for x in e["results"] if x not in stood and abs(x["off"]) >= 3]
-    def kind_of(x): return "stood out" if x in stood else ("mild" if x in mild else "ordinary")
-    trs = "".join(f'<tr class="{kind_of(x).replace(" ","-")}"><th scope="row">{E_(phrase(x)[0])}</th><td class="n">{x["dice"]}</td><td class="n">{x["mod"]:+d}</td><td class="n">{x["off"]:+d}</td><td>{("very " if abs(x["off"])>=8 else "") + ("high" if x["off"]>0 else "low" if x["off"]<0 else "middle")}</td><td>{kind_of(x)}</td></tr>' for x in e["results"])
+    def kind_of(x): return "stood out" if abs(x["off"]) >= 8 else "mild" if abs(x["off"]) >= 4 else "ordinary"   # row shading only; every roll is read (B-0766)
+    trs = "".join(f'<tr class="{kind_of(x).replace(" ","-")}"><th scope="row">{E_(phrase(x)[0])}</th><td class="n">{x["dice"]}</td><td class="n">{x["mod"]:+d}</td><td class="n">{x["off"]:+d}</td><td>{level(x["off"])}</td></tr>' for x in e["results"])
     ch = []
     for c in e["changes"]:
         if c[0] == "meter": ch.append(f"{c[1]}: {c[2].lower()} {'+' if c[3]>0 else ''}{c[3]}")
@@ -79,7 +78,7 @@ for i in range(N):
     hdr = f'<header><span class="num">{i+1}</span><div><h3>{side}: {who}</h3><p class="sub">Game move {E_(e["tag"])} · piece: {E_(e["piece"])}</p></div><span class="pill {kind}">{E_(otext)}</span></header>'
     raw = f'''<article class="move raw {kind}" id="raw-{i+1}">{hdr}
   <div class="body"><div class="left">{board_html(i)}<p class="fixed"><b>Fixed by the board:</b> {E_(fl.get("fixed",""))} Value {e["value"]:+.1f}.</p></div>
-  <div class="right"><div class="tw"><table class="dice"><thead><tr><th>Question</th><th>Dice</th><th>Push</th><th>From middle</th><th>Level</th><th>Read as</th></tr></thead><tbody>{trs}</tbody></table></div>
+  <div class="right"><div class="tw"><table class="dice"><thead><tr><th>Question</th><th>Dice</th><th>Push</th><th>From middle</th><th>Read as</th></tr></thead><tbody>{trs}</tbody></table></div>
   <h4>The board's chain</h4><ul class="changes"><li><b>Comes from:</b> {E_(fl.get("from_board") or FROM[i])}</li><li><b>Leads to:</b> {E_(LEADS[i])}</li></ul>
   <p class="shade">Skill drew on {E_(e["skill_from"].lower())}. Working-together bonus: {e["chemistry"]:+d}.</p>
   <h4>What changed</h4><ul class="changes">{chtxt}</ul></div></div></article>'''

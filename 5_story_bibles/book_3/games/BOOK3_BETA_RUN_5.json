@@ -188,6 +188,34 @@
     [
      "Charisma",
      "high"
+    ],
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Luck",
+     "low"
+    ],
+    [
+     "Skill",
+     "a little high"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "even"
     ]
    ],
    "changes": []
@@ -296,6 +324,30 @@
     [
      "Insight",
      "high"
+    ],
+    [
+     "Notice",
+     "high"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Skill",
+     "even"
+    ],
+    [
+     "Charisma",
+     "even"
     ]
    ],
    "changes": [
@@ -438,6 +490,34 @@
     [
      "Trust with Victor",
      "high"
+    ],
+    [
+     "Notice",
+     "low"
+    ],
+    [
+     "Skill",
+     "high"
+    ],
+    [
+     "Insight",
+     "a little low"
+    ],
+    [
+     "Regard with Victor",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little high"
     ]
    ],
    "changes": [
@@ -557,7 +637,40 @@
      "notable": false
     }
    ],
-   "read": [],
+   "read": [
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Skill",
+     "high"
+    ],
+    [
+     "Nerve",
+     "high"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "even"
+    ]
+   ],
    "changes": []
   },
   {
@@ -691,6 +804,34 @@
     [
      "Charisma",
      "high"
+    ],
+    [
+     "Timing",
+     "low"
+    ],
+    [
+     "Regard with Korede",
+     "high"
+    ],
+    [
+     "Skill",
+     "a little high"
+    ],
+    [
+     "Insight",
+     "a little high"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "a little high"
     ]
    ],
    "changes": [
@@ -806,6 +947,30 @@
     [
      "Notice",
      "low"
+    ],
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Cost",
+     "low"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Insight",
+     "even"
     ]
    ],
    "changes": []
@@ -913,6 +1078,34 @@
     [
      "Notice",
      "high"
+    ],
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Charisma",
+     "low"
+    ],
+    [
+     "Skill",
+     "a little high"
+    ],
+    [
+     "Insight",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Luck",
+     "a little high"
     ]
    ],
    "changes": []
@@ -1021,6 +1214,30 @@
     [
      "Notice",
      "low"
+    ],
+    [
+     "Skill",
+     "high"
+    ],
+    [
+     "Timing",
+     "low"
+    ],
+    [
+     "Insight",
+     "a little high"
+    ],
+    [
+     "Luck",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "a little low"
     ]
    ],
    "changes": [
@@ -1159,6 +1376,38 @@
     [
      "Charisma",
      "low"
+    ],
+    [
+     "Trust with Victor",
+     "low"
+    ],
+    [
+     "Notice",
+     "low"
+    ],
+    [
+     "Timing",
+     "high"
+    ],
+    [
+     "Cost",
+     "low"
+    ],
+    [
+     "Nerve",
+     "a little high"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Skill",
+     "a little high"
+    ],
+    [
+     "Regard with Victor",
+     "a little low"
     ]
    ],
    "changes": []
@@ -1271,6 +1520,26 @@
     [
      "Cost",
      "low"
+    ],
+    [
+     "Luck",
+     "low"
+    ],
+    [
+     "Charisma",
+     "low"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Nerve",
+     "a little low"
     ]
    ],
    "changes": [
@@ -1427,6 +1696,50 @@
     [
      "Trust with Ruth",
      "low"
+    ],
+    [
+     "Skill",
+     "low"
+    ],
+    [
+     "Timing",
+     "high"
+    ],
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Cost",
+     "high"
+    ],
+    [
+     "Regard with Bourn",
+     "low"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Insight",
+     "a little low"
+    ],
+    [
+     "Regard with Ruth",
+     "a little high"
+    ],
+    [
+     "Trust with Bourn",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "a little high"
+    ],
+    [
+     "Luck",
+     "even"
     ]
    ],
    "changes": [
@@ -1540,7 +1853,40 @@
      "notable": false
     }
    ],
-   "read": [],
+   "read": [
+    [
+     "Skill",
+     "high"
+    ],
+    [
+     "Timing",
+     "high"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Insight",
+     "even"
+    ],
+    [
+     "Charisma",
+     "even"
+    ]
+   ],
    "changes": []
   },
   {
@@ -1642,7 +1988,40 @@
      "notable": false
     }
    ],
-   "read": [],
+   "read": [
+    [
+     "Cost",
+     "high"
+    ],
+    [
+     "Insight",
+     "low"
+    ],
+    [
+     "Charisma",
+     "high"
+    ],
+    [
+     "Timing",
+     "low"
+    ],
+    [
+     "Luck",
+     "a little low"
+    ],
+    [
+     "Skill",
+     "a little high"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Nerve",
+     "a little high"
+    ]
+   ],
    "changes": [
     [
      "meter",
@@ -1748,7 +2127,40 @@
      "notable": false
     }
    ],
-   "read": [],
+   "read": [
+    [
+     "Skill",
+     "low"
+    ],
+    [
+     "Timing",
+     "low"
+    ],
+    [
+     "Insight",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "a little high"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little low"
+    ]
+   ],
    "changes": []
   },
   {
@@ -1870,7 +2282,48 @@
      "notable": false
     }
    ],
-   "read": [],
+   "read": [
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Trust with Victor",
+     "high"
+    ],
+    [
+     "Insight",
+     "a little high"
+    ],
+    [
+     "Charisma",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Regard with Victor",
+     "a little low"
+    ],
+    [
+     "Skill",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "even"
+    ],
+    [
+     "Notice",
+     "even"
+    ]
+   ],
    "changes": []
   },
   {
@@ -1977,6 +2430,30 @@
     [
      "Insight",
      "low"
+    ],
+    [
+     "Luck",
+     "low"
+    ],
+    [
+     "Timing",
+     "low"
+    ],
+    [
+     "Nerve",
+     "a little high"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Cost",
+     "a little high"
     ]
    ],
    "changes": []
@@ -2112,6 +2589,34 @@
     [
      "Regard with Leta",
      "low"
+    ],
+    [
+     "Luck",
+     "high"
+    ],
+    [
+     "Skill",
+     "a little low"
+    ],
+    [
+     "Timing",
+     "a little high"
+    ],
+    [
+     "Insight",
+     "a little high"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Cost",
+     "a little low"
+    ],
+    [
+     "Nerve",
+     "even"
     ]
    ],
    "changes": [
@@ -2270,8 +2775,52 @@
    ],
    "read": [
     [
+     "Charisma",
+     "low"
+    ],
+    [
+     "Trust with Victor",
+     "high"
+    ],
+    [
      "Insight",
      "high"
+    ],
+    [
+     "Luck",
+     "low"
+    ],
+    [
+     "Cost",
+     "low"
+    ],
+    [
+     "Timing",
+     "low"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Skill",
+     "a little low"
+    ],
+    [
+     "Nerve",
+     "a little low"
+    ],
+    [
+     "Regard with Victor",
+     "a little low"
+    ],
+    [
+     "Trust with Leta",
+     "a little low"
+    ],
+    [
+     "Regard with Leta",
+     "a little low"
     ]
    ],
    "changes": [
@@ -2455,6 +3004,46 @@
     [
      "Timing",
      "very low"
+    ],
+    [
+     "Notice",
+     "low"
+    ],
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Luck",
+     "low"
+    ],
+    [
+     "Regard with Eidolon",
+     "high"
+    ],
+    [
+     "Insight",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Trust with Eidolon",
+     "a little high"
+    ],
+    [
+     "Skill",
+     "a little high"
+    ],
+    [
+     "Charisma",
+     "a little high"
+    ],
+    [
+     "Regard with Leah",
+     "even"
     ]
    ],
    "changes": [
@@ -2602,6 +3191,34 @@
     [
      "Nerve",
      "very high"
+    ],
+    [
+     "Skill",
+     "low"
+    ],
+    [
+     "Insight",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "even"
+    ],
+    [
+     "Notice",
+     "even"
+    ],
+    [
+     "Cost",
+     "even"
     ]
    ],
    "changes": [
@@ -2736,6 +3353,42 @@
     [
      "Cost",
      "low"
+    ],
+    [
+     "Charisma",
+     "low"
+    ],
+    [
+     "Timing",
+     "a little high"
+    ],
+    [
+     "Trust with Victor",
+     "a little high"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Regard with Victor",
+     "a little low"
+    ],
+    [
+     "Skill",
+     "even"
+    ],
+    [
+     "Nerve",
+     "even"
+    ],
+    [
+     "Insight",
+     "even"
+    ],
+    [
+     "Luck",
+     "even"
     ]
    ],
    "changes": [
@@ -2861,7 +3514,40 @@
      "notable": false
     }
    ],
-   "read": [],
+   "read": [
+    [
+     "Cost",
+     "high"
+    ],
+    [
+     "Skill",
+     "high"
+    ],
+    [
+     "Insight",
+     "low"
+    ],
+    [
+     "Luck",
+     "low"
+    ],
+    [
+     "Timing",
+     "a little high"
+    ],
+    [
+     "Charisma",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "even"
+    ],
+    [
+     "Notice",
+     "even"
+    ]
+   ],
    "changes": [
     [
      "meter",
@@ -2994,6 +3680,42 @@
     [
      "Trust with Ryu",
      "high"
+    ],
+    [
+     "Skill",
+     "high"
+    ],
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Regard with Ryu",
+     "a little high"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "a little high"
+    ],
+    [
+     "Charisma",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "a little low"
     ]
    ],
    "changes": [
@@ -3129,6 +3851,26 @@
     [
      "Luck",
      "high"
+    ],
+    [
+     "Cost",
+     "high"
+    ],
+    [
+     "Notice",
+     "low"
+    ],
+    [
+     "Nerve",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "a little high"
+    ],
+    [
+     "Insight",
+     "even"
     ]
    ],
    "changes": [
@@ -3265,8 +4007,40 @@
      "high"
     ],
     [
+     "Skill",
+     "low"
+    ],
+    [
      "Nerve",
      "low"
+    ],
+    [
+     "Notice",
+     "low"
+    ],
+    [
+     "Charisma",
+     "high"
+    ],
+    [
+     "Insight",
+     "a little low"
+    ],
+    [
+     "Trust with Victor",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Luck",
+     "a little low"
+    ],
+    [
+     "Timing",
+     "a little high"
     ]
    ],
    "changes": [
@@ -3405,6 +4179,38 @@
     [
      "Insight",
      "low"
+    ],
+    [
+     "Skill",
+     "low"
+    ],
+    [
+     "Regard with Ruth",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "a little high"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little low"
+    ],
+    [
+     "Trust with Ruth",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "even"
     ]
    ],
    "changes": [
@@ -3579,6 +4385,38 @@
     [
      "Insight",
      "very low"
+    ],
+    [
+     "Regard with Leta",
+     "low"
+    ],
+    [
+     "Luck",
+     "a little low"
+    ],
+    [
+     "Timing",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Cost",
+     "a little low"
+    ],
+    [
+     "Skill",
+     "even"
     ]
    ],
    "changes": [
@@ -3748,6 +4586,42 @@
     [
      "Skill",
      "low"
+    ],
+    [
+     "Charisma",
+     "high"
+    ],
+    [
+     "Luck",
+     "high"
+    ],
+    [
+     "Notice",
+     "low"
+    ],
+    [
+     "Insight",
+     "low"
+    ],
+    [
+     "Trust with Bourn",
+     "high"
+    ],
+    [
+     "Regard with Ben",
+     "high"
+    ],
+    [
+     "Trust with Ben",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little low"
+    ],
+    [
+     "Timing",
+     "even"
     ]
    ],
    "changes": [
@@ -3973,6 +4847,46 @@
     [
      "Regard with Leta",
      "high"
+    ],
+    [
+     "Cost",
+     "low"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Regard with Whitford",
+     "a little low"
+    ],
+    [
+     "Nerve",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "a little high"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Trust with Leta",
+     "a little low"
+    ],
+    [
+     "Skill",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Trust with Whitford",
+     "a little high"
     ]
    ],
    "changes": [
@@ -4171,6 +5085,42 @@
     [
      "Trust with Leta",
      "low"
+    ],
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Cost",
+     "high"
+    ],
+    [
+     "Regard with Victor",
+     "a little high"
+    ],
+    [
+     "Skill",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Nerve",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Regard with Leta",
+     "even"
     ]
    ],
    "changes": [
@@ -4332,6 +5282,42 @@
     [
      "Cost",
      "low"
+    ],
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Luck",
+     "high"
+    ],
+    [
+     "Timing",
+     "low"
+    ],
+    [
+     "Skill",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Regard with Bellatrix",
+     "a little low"
+    ],
+    [
+     "Trust with Bellatrix",
+     "a little high"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Insight",
+     "even"
     ]
    ],
    "changes": [
@@ -4455,6 +5441,34 @@
     [
      "Timing",
      "low"
+    ],
+    [
+     "Insight",
+     "low"
+    ],
+    [
+     "Luck",
+     "high"
+    ],
+    [
+     "Nerve",
+     "a little high"
+    ],
+    [
+     "Charisma",
+     "a little high"
+    ],
+    [
+     "Skill",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "even"
     ]
    ],
    "changes": [
@@ -4566,8 +5580,32 @@
      "very high"
     ],
     [
+     "Insight",
+     "high"
+    ],
+    [
      "Notice",
      "high"
+    ],
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Charisma",
+     "high"
+    ],
+    [
+     "Skill",
+     "even"
+    ],
+    [
+     "Luck",
+     "even"
+    ],
+    [
+     "Cost",
+     "even"
     ]
    ],
    "changes": [
@@ -4695,6 +5733,30 @@
     [
      "Insight",
      "low"
+    ],
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Charisma",
+     "low"
+    ],
+    [
+     "Timing",
+     "a little high"
+    ],
+    [
+     "Skill",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Notice",
+     "even"
     ]
    ],
    "changes": [
@@ -4830,6 +5892,22 @@
     [
      "Luck",
      "low"
+    ],
+    [
+     "Nerve",
+     "a little low"
+    ],
+    [
+     "Insight",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Cost",
+     "a little low"
     ]
    ],
    "changes": [
@@ -5013,6 +6091,50 @@
     [
      "Trust with Ruth",
      "low"
+    ],
+    [
+     "Insight",
+     "low"
+    ],
+    [
+     "Timing",
+     "low"
+    ],
+    [
+     "Cost",
+     "low"
+    ],
+    [
+     "Nerve",
+     "high"
+    ],
+    [
+     "Charisma",
+     "high"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Trust with Korede",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Regard with Korede",
+     "a little high"
+    ],
+    [
+     "Regard with Ruth",
+     "a little high"
+    ],
+    [
+     "Skill",
+     "even"
     ]
    ],
    "changes": [
@@ -5226,6 +6348,46 @@
     [
      "Regard with Secretary of Defense",
      "high"
+    ],
+    [
+     "Skill",
+     "high"
+    ],
+    [
+     "Nerve",
+     "high"
+    ],
+    [
+     "Timing",
+     "low"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Trust with Ryu",
+     "a little low"
+    ],
+    [
+     "Trust with Secretary of Defense",
+     "a little low"
+    ],
+    [
+     "Insight",
+     "even"
+    ],
+    [
+     "Charisma",
+     "even"
+    ],
+    [
+     "Luck",
+     "even"
+    ],
+    [
+     "Cost",
+     "even"
     ]
    ],
    "changes": [
@@ -5353,6 +6515,34 @@
     [
      "Charisma",
      "high"
+    ],
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Skill",
+     "low"
+    ],
+    [
+     "Luck",
+     "high"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Nerve",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Cost",
+     "a little high"
     ]
    ],
    "changes": [
@@ -5610,6 +6800,50 @@
     [
      "Cost",
      "very high"
+    ],
+    [
+     "Charisma",
+     "high"
+    ],
+    [
+     "Timing",
+     "high"
+    ],
+    [
+     "Regard with Ryu",
+     "low"
+    ],
+    [
+     "Luck",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "a little high"
+    ],
+    [
+     "Regard with Whitford",
+     "a little high"
+    ],
+    [
+     "Trust with Whitford",
+     "a little low"
+    ],
+    [
+     "Skill",
+     "even"
+    ],
+    [
+     "Insight",
+     "even"
+    ],
+    [
+     "Trust with Ryu",
+     "even"
     ]
    ],
    "changes": [
@@ -5829,7 +7063,40 @@
      "notable": false
     }
    ],
-   "read": [],
+   "read": [
+    [
+     "Nerve",
+     "high"
+    ],
+    [
+     "Luck",
+     "low"
+    ],
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Skill",
+     "a little low"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "even"
+    ]
+   ],
    "changes": [
     [
      "meter",
@@ -5989,6 +7256,50 @@
     [
      "Skill",
      "very low"
+    ],
+    [
+     "Luck",
+     "high"
+    ],
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Trust with Ben",
+     "high"
+    ],
+    [
+     "Regard with Kain",
+     "high"
+    ],
+    [
+     "Trust with Kain",
+     "high"
+    ],
+    [
+     "Nerve",
+     "a little low"
+    ],
+    [
+     "Timing",
+     "a little high"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Regard with Ben",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "even"
+    ],
+    [
+     "Cost",
+     "even"
     ]
    ],
    "changes": [
@@ -6134,6 +7445,30 @@
     [
      "Timing",
      "very low"
+    ],
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Insight",
+     "a little low"
+    ],
+    [
+     "Skill",
+     "a little high"
+    ],
+    [
+     "Luck",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little high"
     ]
    ],
    "changes": [
@@ -6287,8 +7622,52 @@
    ],
    "read": [
     [
+     "Nerve",
+     "low"
+    ],
+    [
      "Trust with Ben",
      "high"
+    ],
+    [
+     "Cost",
+     "low"
+    ],
+    [
+     "Trust with Kain",
+     "low"
+    ],
+    [
+     "Skill",
+     "a little low"
+    ],
+    [
+     "Insight",
+     "a little low"
+    ],
+    [
+     "Regard with Kain",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Timing",
+     "a little high"
+    ],
+    [
+     "Luck",
+     "even"
+    ],
+    [
+     "Notice",
+     "even"
+    ],
+    [
+     "Regard with Ben",
+     "even"
     ]
    ],
    "changes": [
@@ -6410,6 +7789,34 @@
     [
      "Luck",
      "low"
+    ],
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Insight",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Skill",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little low"
     ]
    ],
    "changes": []
@@ -6518,6 +7925,30 @@
     [
      "Skill",
      "high"
+    ],
+    [
+     "Luck",
+     "low"
+    ],
+    [
+     "Insight",
+     "a little low"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little low"
     ]
    ],
    "changes": [
@@ -6627,6 +8058,34 @@
     [
      "Luck",
      "high"
+    ],
+    [
+     "Skill",
+     "a little low"
+    ],
+    [
+     "Nerve",
+     "a little low"
+    ],
+    [
+     "Insight",
+     "a little low"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "even"
     ]
    ],
    "changes": []
@@ -6757,6 +8216,38 @@
     [
      "Trust with Eidolon",
      "high"
+    ],
+    [
+     "Skill",
+     "high"
+    ],
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Nerve",
+     "a little high"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little low"
+    ],
+    [
+     "Regard with Eidolon",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "a little low"
+    ],
+    [
+     "Timing",
+     "a little low"
     ]
    ],
    "changes": [
@@ -6888,6 +8379,26 @@
     [
      "Nerve",
      "low"
+    ],
+    [
+     "Luck",
+     "high"
+    ],
+    [
+     "Notice",
+     "low"
+    ],
+    [
+     "Charisma",
+     "a little low"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Skill",
+     "even"
     ]
    ],
    "changes": [
@@ -7011,6 +8522,26 @@
     [
      "Nerve",
      "high"
+    ],
+    [
+     "Notice",
+     "high"
+    ],
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Luck",
+     "low"
+    ],
+    [
+     "Timing",
+     "low"
+    ],
+    [
+     "Cost",
+     "a little high"
     ]
    ],
    "changes": [
@@ -7128,6 +8659,34 @@
     [
      "Luck",
      "high"
+    ],
+    [
+     "Skill",
+     "low"
+    ],
+    [
+     "Cost",
+     "high"
+    ],
+    [
+     "Nerve",
+     "a little low"
+    ],
+    [
+     "Timing",
+     "a little high"
+    ],
+    [
+     "Insight",
+     "a little high"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Charisma",
+     "a little low"
     ]
    ],
    "changes": [
@@ -7262,6 +8821,42 @@
     [
      "Luck",
      "very high"
+    ],
+    [
+     "Charisma",
+     "low"
+    ],
+    [
+     "Timing",
+     "high"
+    ],
+    [
+     "Regard with Ben",
+     "low"
+    ],
+    [
+     "Notice",
+     "high"
+    ],
+    [
+     "Cost",
+     "low"
+    ],
+    [
+     "Skill",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "a little low"
+    ],
+    [
+     "Trust with Ben",
+     "a little high"
+    ],
+    [
+     "Insight",
+     "even"
     ]
    ],
    "changes": []
@@ -7415,6 +9010,42 @@
     [
      "Notice",
      "low"
+    ],
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Charisma",
+     "high"
+    ],
+    [
+     "Regard with Leah",
+     "high"
+    ],
+    [
+     "Skill",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "a little low"
+    ],
+    [
+     "Insight",
+     "a little low"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Regard with Korede",
+     "a little low"
+    ],
+    [
+     "Trust with Korede",
+     "a little low"
     ]
    ],
    "changes": [
@@ -7583,6 +9214,38 @@
     [
      "Charisma",
      "high"
+    ],
+    [
+     "Nerve",
+     "high"
+    ],
+    [
+     "Insight",
+     "low"
+    ],
+    [
+     "Timing",
+     "high"
+    ],
+    [
+     "Luck",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little low"
+    ],
+    [
+     "Regard with Leah",
+     "a little low"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Trust with Leah",
+     "even"
     ]
    ],
    "changes": [
@@ -7743,6 +9406,50 @@
     [
      "Regard with Ahdia",
      "very high"
+    ],
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Timing",
+     "low"
+    ],
+    [
+     "Charisma",
+     "a little high"
+    ],
+    [
+     "Trust with Victor",
+     "a little high"
+    ],
+    [
+     "Skill",
+     "a little low"
+    ],
+    [
+     "Luck",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ],
+    [
+     "Regard with Victor",
+     "a little low"
+    ],
+    [
+     "Trust with Ahdia",
+     "a little low"
+    ],
+    [
+     "Nerve",
+     "even"
+    ],
+    [
+     "Cost",
+     "even"
     ]
    ],
    "changes": [
@@ -7874,7 +9581,40 @@
      "notable": false
     }
    ],
-   "read": [],
+   "read": [
+    [
+     "Charisma",
+     "low"
+    ],
+    [
+     "Skill",
+     "a little high"
+    ],
+    [
+     "Nerve",
+     "a little high"
+    ],
+    [
+     "Insight",
+     "a little high"
+    ],
+    [
+     "Luck",
+     "a little high"
+    ],
+    [
+     "Cost",
+     "a little high"
+    ],
+    [
+     "Timing",
+     "a little low"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ]
+   ],
    "changes": [
     [
      "meter",
@@ -8070,7 +9810,40 @@
      "notable": false
     }
    ],
-   "read": [],
+   "read": [
+    [
+     "Nerve",
+     "low"
+    ],
+    [
+     "Insight",
+     "high"
+    ],
+    [
+     "Charisma",
+     "low"
+    ],
+    [
+     "Luck",
+     "high"
+    ],
+    [
+     "Cost",
+     "low"
+    ],
+    [
+     "Skill",
+     "high"
+    ],
+    [
+     "Timing",
+     "high"
+    ],
+    [
+     "Notice",
+     "a little high"
+    ]
+   ],
    "changes": [
     [
      "meter",

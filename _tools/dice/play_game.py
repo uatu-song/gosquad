@@ -22,7 +22,13 @@ CAP = 2
 TOP = 10                       # card stats: 1 to 7 is the human scale, 8 to 10 is beyond it
 clamp = lambda v, lo, hi: max(lo, min(hi, v))
 def two_d10(what): return dice.roll(10, what) + dice.roll(10, what)
-def level(d): return "very high" if d >= 8 else "high" if d > 0 else "very low" if d <= -8 else "low"
+def level(d):
+    """Every roll is read (B-0766). 0 even, 1 to 3 from the middle a little, 4 to 7 plain, 8 or more very."""
+    if d == 0: return "even"
+    return ("very " if abs(d) >= 8 else "a little " if abs(d) <= 3 else "") + ("high" if d > 0 else "low")
+def read_of(res, hidden=False):
+    """Every result, furthest from the middle first. The only one left out is Notice for someone who cannot be seen."""
+    return sorted([x for x in res if not (x["factor"] == "Notice" and hidden)], key=lambda x: -abs(x["off"]))
 def toward_zero(x): return int(x)            # 0.5 -> 0, -0.5 -> 0, 1.5 -> 1
 def step(v): return -2 if v <= 2 else -1 if v <= 5 else 0
 def skill_stat(mv, card=None):
@@ -122,7 +128,7 @@ def play_move(st, mv, n, old=None):
             r = oldpair[i][f] if i < len(oldpair) and f in oldpair[i] else two_d10(f"{tag} {owner}+{o} {f}")
             res.append(dict(factor=f, with_=o, dice=r, mod=mod, off=r + mod - 11, raw=r - 11, bar=BAR[w]))
     for x in res: x["notable"] = abs(x["off"]) >= x["bar"] and not (x["factor"] == "Notice" and owner in hidden)
-    read = sorted([x for x in res if x["notable"]], key=lambda x: -abs(x["off"]))[:3]    # 6. the read
+    read = read_of(res, owner in hidden)    # 6. the read: every roll. "notable" (the bar) now only decides what changes afterward
     v = mv["value"]; ev = []; M = st["meters"]; scene_side = [owner] + scene_mates
     # 7a. meters
     cost = next(x for x in res if x["factor"] == "Cost")["off"]
