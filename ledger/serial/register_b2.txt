@@ -385,3 +385,6 @@ vigil|710|The vigil outside the courthouse||vigil
 +webbtrial||||no-indictment/no indictment/Webb announcement/not indicted
 kainhostages|710|Kain's human shield of willing followers (dropped)||voluntary shield/shield Kain by choice/hides behind the crowd
 truckcrew|190|The driver and the goons on Kain's truck||driver of the truck/one of his drivers/goons on the truck
+arafat|740|Yasser Arafat||Arafat
+saddam|740|Saddam Hussein||Saddam
+barrett|311|Barrett rifle, in Ben's line||Barrett

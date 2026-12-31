@@ -413,6 +413,7 @@
 311	14	missile	ITM-CADENS-STRIKE-MUNITION	The strike that drops Kain
 311	15	opsguns		The operatives' long guns
 311	P1	regcopgun		The cop's holstered gun at the counter
+311	P2	barrett		Barrett rifle, in Ben's line
 312	1	knife1	ITM-NIGHT-KNIGHT-COMBAT-KNIFE	Night Knight's combat knife
 312	2	moved: dagger		(moved off this shelf) The dagger on Firas's filing cabinet
 312	3	knife2		The mansion guard's knife
@@ -1460,6 +1461,8 @@
 740	100	chickenlittle		Chicken Little
 740	P1	twizzlers		Twizzlers
 740	P2	nickfury		Nick Fury (Bourn as the stand-in)
+740	P3	arafat		Yasser Arafat
+740	P4	saddam		Saddam Hussein
 750	1	tucker		Carl Tucker Tonight
 750	2	gowhen		"They GO when nobody else will"
 750	3	galename		Nightingale is Ruth
