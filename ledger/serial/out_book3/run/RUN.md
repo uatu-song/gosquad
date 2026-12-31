@@ -390,7 +390,7 @@ Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the b
 | 100-19.3.p05.600.009 | Tess Whitford | Acts | puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID | 100-12 Ahdia Bacchus |
 | 100-19.3.p05.500.010 | Tess Whitford | Relationship | covers the lens for her | 100-12 Ahdia Bacchus |
 
-## Move 5, villains: cleared, not ratified
+## Move 5, villains: thrown out by Joe, to be rewritten
 
 Story time T5.2910.045 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; as Tess says what she's afraid of at the club door.
 
@@ -443,7 +443,7 @@ Story time T5.2910.035 (provisional, not on the timeline). Cleared: passed the b
 | 100-P9.3.p06.500.001 | Diana (Ahdia Prime) | Relationship | helps her in secret | 100-21 Leah Turner |
 | 100-21.3.p06.600.011 | Leah Turner | Acts | finds the phone still in her shoe and leaves it there | 330-21 Leah's phone |
 
-## Move 6, villains: cleared, not ratified
+## Move 6, villains: thrown out by Joe, to be rewritten
 
 Story time T5.2920.040 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; a night or two after Tess and Ahdia talk at the club door.
 
@@ -597,7 +597,7 @@ Story time T5.2910.050 (provisional, not on the timeline). Cleared: passed the b
 | 100-2.3.p08.600.010 | Ruth Carter | Acts | is the last to turn up: "Four. I came out here to be by myself." | 510-1 The Go Squad |
 | 100-2.3.p08.600.011 | Ruth Carter | Acts | "Let's go." Nobody has an answer | 510-1 The Go Squad |
 
-## Move 8, villains: cleared, not ratified
+## Move 8, villains: thrown out by Joe, to be rewritten
 
 Story time T5.2920.050 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; two in the morning, which night isn't stated.
 
