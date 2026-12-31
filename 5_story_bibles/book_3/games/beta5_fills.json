@@ -118,5 +118,37 @@
   "honors_to_why": "The board: this pawn does not move again until 23, then comes within one step of the big prize and is still reaching when the game is lost. Both players were told only that it waits a long time.",
   "rests_on": "Book 2: the ball (the forehead kiss and \"come to dinner\"); the garage (\"Yes, sir\").",
   "rests_why": "Named by both players."
+ },
+ "2": {
+  "fixed": "The other side steps out to meet the squad's opening head on, in a way that could be struck at once. A thinking move. A slightly poor choice for his side.",
+  "from_board": "The squad's opening step, 1 e4.",
+  "beat": [
+   [
+    "Election night, after the result is called, in a room in Caledonia where the Secretary of Defense is staying. Whitford is on the phone and has been told what is being sent. The Secretary's security detail is outside the door.",
+    "The Secretary's player chose the time and place, and who else is present. No place of his is on record."
+   ],
+   [
+    "He wants the shutdown threat put to Bourn himself, on the record, before Kain takes office and makes CADENS his own business.",
+    "The player's choice of aim. Rests on rulings: he wants CADENS gone, and a scene with Bourn is owed."
+   ],
+   [
+    "Over his direct channel to CADENS leadership he sends Bourn a written demand that she account for CADENS equipment in the hands of the group Kain named terrorists. He meant an ultimatum in his own name. What he sends is a request for an accounting, and late.",
+    "Nerve very low: dice 2, nine below the middle. One of the two results that counted. The board: stepping out to meet it head on, where it could be struck at once."
+   ],
+   [
+    "He sees that the channel is the one thing he holds that Kain cannot buy, and that closing CADENS would spend it.",
+    "Insight high: dice 19, pushed -1, seven above the middle. The other result that counted."
+   ],
+   [
+    "Bourn now has his aim in writing, and he cannot order her.",
+    "The board scores the move as a small loss for his side."
+   ]
+  ],
+  "honors_from": "He answers the night's events with paper, not people.",
+  "honors_from_why": "The board: an answer to the squad's opening step. He does not know what that step was.",
+  "honors_to": "He comes away believing he cannot face Bourn directly and must work through paper and Whitford.",
+  "honors_to_why": "The board: this pawn walks past the confrontation next move, stays planted for the whole game, and on the last move is what holds up the winning blow, which Whitford delivers. The player was told that only in the abstract.",
+  "rests_on": "Book 1: he is the sole contact with CADENS and cannot give it orders. Rulings: he wants CADENS gone; the scene with Bourn is owed; the injection-cost call-out.",
+  "rests_why": "Named by the Secretary's player."
  }
 }
