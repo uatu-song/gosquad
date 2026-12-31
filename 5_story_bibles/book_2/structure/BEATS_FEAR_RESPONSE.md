@@ -557,10 +557,11 @@ What it means: for the first time the squad has all of it, who is behind this an
 9-ii. THE PLAN (Joe, B-0544): "They have to have some kind of plan to neutralize Eidolon." His lines:
    - "Looks like a fart cloud. Are we actually worried about silent but deadly over there?" Victor says.
    - "Makes sense it's a vapor," Ruth says, hopelessly, but still letting the science brain speak.
-   - "Light a match?" Ben offers.
-   - "It's not an actual fart, Ben," Tess.
-   - "Sorry! I'm just... spitballing."
+   - (CUT by Joe, B-0548: Ben's "Light a match?", with Tess's answer and his "spitballing" apology that hung on it. "I think he shouldn't make the fart joke after Victor does.")
    So they come up with a guess: since it is a vapor, they deal with it like a vapor (Joe). How is not set.
+   - What Ben offers instead (Joe, B-0547; the wording is Claude's, approved as what Ben could say, not yet a line): every soldier gets drilled on gas and vapor: mask up, get upwind, get clear. Ruth is the other likely one to know how hazmat deals with a vapor (Joe, B-0546).
+   - Ruth, doom and gloom (Joe's lines, B-0549): "We don't even know if it's actually a vapor, it's too dangerous".
+   - Victor: "Hey, jefe, we already have one gloom girl, it's the best we got."
 9a. In the recording, for a second, a man behind glass, doing something (Joe, B-0519). Nobody in the room remarks on it.
 9b. Ben tries to sit up: so they go back out. They have it now, all of it.
 
