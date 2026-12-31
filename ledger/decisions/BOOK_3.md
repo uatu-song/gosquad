@@ -497,3 +497,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Every roll is read. The bar and the three-per-move limit no longer decide what is read. (Joe was answering: should every roll be read, with the ones near the middle as mild, like 'a little late' instead of 'far too late'? The band edges are Claude's: 0 even, 1 to 3 from the middle a little, 4 to 7 plain, 8 or more very.)
 
 **Filed:** book-level; amends B-0706, B-0763
+
+## 2026-12-31: dice process: extremes are home runs (B-0767)
+
+**Joe, verbatim:** "The extremes should feel like home runs--they happen, just not every at-bat and at times they're incredibly dramatic but that only comes from juxtaposition with less exciting moments"
+
+**Ruled:** Extreme results happen, but not on every move. Their drama comes only from sitting beside less exciting moments.
+
+**Filed:** book-level; amends B-0766
