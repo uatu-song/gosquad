@@ -261,11 +261,16 @@ Story time T5.2920.020 (provisional, not on the timeline). Cleared: stands under
 
 | Code | Who | What kind | What | With |
 |---|---|---|---|---|
-| 100-76.3.p03.600.008 | The Secretary of Defense | Acts | sits with the police lieutenant whose shift was pulled hours before Geneva Windrow was shot, and hints that men with something on file get looked after | 720-P16 The chief's office swapped the police shift off the hall |
+| 100-76.3.p03.600.008 | The Secretary of Defense | Acts | sits with him and hints that men with something on file get looked after; never mentions the pulled shift | 100-P34 The police lieutenant whose shift was pulled off the hall |
+| 100-P34.3.p03.100.001 | The police lieutenant whose shift was pulled off the hall | On the page | the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot | 720-P16 The chief's office swapped the police shift off the hall |
 | 100-76.3.p03.100.002 | The Secretary of Defense | On the page | after hours in the new federal office at police headquarters |  |
+| 100-P34.3.p03.600.001 | The police lieutenant whose shift was pulled off the hall | Acts | brings it up himself and signs, for his pension and his safety | 100-P35 The staffer who takes the lieutenant's sealed statement |
+| 100-P34.3.p03.500.001 | The police lieutenant whose shift was pulled off the hall | Relationship | doesn't like him; signs anyway | 100-76 The Secretary of Defense |
+| 100-P35.3.p03.600.001 | The staffer who takes the lieutenant's sealed statement | Acts | takes his sworn statement and seals it | 100-P34 The police lieutenant whose shift was pulled off the hall |
 | 100-76.3.p03.600.009 | The Secretary of Defense | Acts | a staffer takes and seals the lieutenant's sworn statement that the order came from the chief's office; the Secretary's name is on none of it | 100-32 Chief John Whitford |
 | 100-32.3.p03.200.001 | Chief John Whitford | Fact | a sealed statement says the order that pulled the shift came from the chief's office; it doesn't say who gave it |  |
 | 100-76.3.p03.500.003 | The Secretary of Defense | Relationship | holds something that would hurt him first | 100-32 Chief John Whitford |
+| 100-P34.3.p03.200.001 | The police lieutenant whose shift was pulled off the hall | Fact | has a desk behind the federal guards; the office protects him and his statement protects the office |  |
 | 520-1.3.p03.200.002 | Caledonia Police (CCPD) | Fact | the lieutenant now has a desk behind the federal guards; all anyone sees is a man carrying a box |  |
 | 720-P16.3.p03.200.001 | The chief's office swapped the police shift off the hall | Fact | the lieutenant whose shift was pulled swears to where the order came from | 100-76 The Secretary of Defense |
 | 100-76.3.p03.630.002 | The Secretary of Defense | Setup planted | the sealed statement stays in the office (the fills file: he holds something that would hurt Whitford first) | 100-32 Chief John Whitford |

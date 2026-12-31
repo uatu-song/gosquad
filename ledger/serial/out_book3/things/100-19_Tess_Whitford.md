@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (33)
+## Rulings (34)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -38,7 +38,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-19.3.r00.900.030 | B-0812 | Ruled | In move 2, squad Tess comes to Ahdia's defense a little: she did the same thing, and got Ruth hurt. Ruth probably counters with the difference (Tess's was one act; Ahdia's was months of secret work). Nobody else brings it up. Ryu is not in the room. Replaces B-0811's dropping of the note. | Ahdia Bacchus, Ruth Carter, Dr. Ryu Matsuda |
 | 100-19.3.r00.900.031 | B-0823, changed in part by B-0824 | Ruled | The squad backs Tess by being the family she wants, not the family she has. Tess is not going to dinner and is not even answering her father. She wants nothing to do with him; the only thing she does with him is try to gather intel, and even that she doesn't want to do. Victor's roof plan, invented by a player, is out (Claude's reading, told to Joe), as is any scheme built on her going near her father. | Chief John Whitford, The Go Squad, Team and chosen family |
 | 100-19.3.r00.900.032 | B-0824, changed in part by B-0825 | Ruled | The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given. | Ahdia Bacchus, Ahdia's penthouse, Victor Hernandez |
-| 100-19.3.r00.900.033 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
+| 100-19.3.r00.900.033 | B-0828, holding idea | Ruled | A maybe of Joe's, after being at a loss for it: move 5, squad is between Tess and Ahdia, about Leta. No place given; the players pick one (Claude's call, told to Joe). | Ahdia Bacchus, Leta Owolowo |
+| 100-19.3.r00.900.034 | AR-0820 | Ruled | Brutalizing Webb comes later than first planned. | Officer Webb |
 
 ## Filed elsewhere and naming Book 3 (2, not counted here)
 

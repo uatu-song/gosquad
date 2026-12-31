@@ -416,3 +416,4 @@ B-0826 KOREDE LEAH >3 | She offers him a ride in her Beetle and takes him to Let
 B-0826 KOREDE VICTOR >3 | Leah finds the two of them talking.
 B-0826 LEAH LETA >3 | When Leah brings Korede to her, Leta hints that she remembers; what she remembers is not confirmed by Joe.
 B-0826 KOREDE LETA >3 | He is taken to her, and is none the wiser about her hint.
+B-0828 AHDIA TESS >3 | A maybe: move 5, squad is the two of them talking about Leta.

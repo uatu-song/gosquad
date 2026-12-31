@@ -11,6 +11,16 @@ RUN='run' in sys.argv
 TF,TAG,DIR,OUT,LAB=('tags/b3_run.txt','RUN','run','RUN','BOOK 3 RUN') if RUN else ('tags/b3_test.txt','TEST','test_run','TEST_RUN','TEST RUN')
 T=[l.rstrip('\n') for l in open(TF) if l.strip() and l[0]!='#']
 F=json.load(open(next(l[5:] for l in T if l.startswith('file '))))
+# a thing that first comes in through a played move gets its permanent number here, once it has a line in register_b2.txt
+have={l.split('\t')[2] for l in open('numbers.tsv') if l.count('\t')>3}
+used={k for l in T for m in [re.match(r'\d+\.\d+ (\S+) \S+ \| .+?(?: \| (\S+))?$',l)] if m for k in m.groups() if k}-have
+if used:
+    import numreg
+    rg={p[0]:dict(shelf=int(p[1]),name=p[2],old=p[3]) for p in(l.rstrip('\n').split('|') for l in open('register_b2.txt') if l.count('|')>3 and l[0] not in '#+')}
+    no=[k for k in used if k not in rg];er=[]
+    if no:sys.exit('! not in register_b2.txt: '+', '.join(no))
+    numreg.assign({k:rg[k] for k in sorted(used)},sorted(used),er,P=True)
+    if er:sys.exit('! '+'; '.join(er))
 NO={}
 for l in open('numbers.tsv'):
     s,i,k,*r=l.rstrip('\n').split('\t');NO[k]=(f'{s}-{i}',r[-1])
@@ -18,6 +28,8 @@ PEO={}   # names as the played-moves file writes them
 for f in('out/NAMED_CODES.md','out_book2/NAMED_CODES_B2.md'):
     for m in re.finditer(r'\| CHR-(\S+) \| (\S+) \| (.+?) \|',open(f).read()):PEO[m[1].title()]=(m[2],m[3])
 PEO['Secretary of Defense']=NO['secdef']
+for k,ns in(('lieutenant',('Lieutenant','The lieutenant')),('sealstaffer',('Staffer','The staffer'))):
+    if k in NO:PEO.update({x:NO[k] for x in ns})   # people with no named code, as the played-moves file writes them
 clr=collections.OrderedDict();SL={};held=[];rows=[];n=collections.Counter();bad=[]
 def half(k):   # B-0801: a move is both sides' turns. Keys in the played-moves file count halves: 1 = move 1, squad; 2 = move 1, villains
     return f"{(int(k)+1)//2}, {'squad' if int(k)%2 else 'villains'}"

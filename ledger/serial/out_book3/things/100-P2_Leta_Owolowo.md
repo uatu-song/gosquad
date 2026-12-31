@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (8)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P2.3.r00.900.006 | B-0798 | Ruled | Leta is not at the apartment in move 1. She and Tess were both at the protest; Leta is an organizer, not sleeping that night but working. Tess is alone with her thoughts. | Tess Whitford |
 | 100-P2.3.r00.900.007 | B-0800 | Ruled | In move 1 Tess wonders what Leta saw when she unmasked near her that night, and her father's dinner text doesn't touch what she watched him do a few hours earlier, directing the police. Both were raters' notes; Joe: they hint at the events of the previous book. | Tess Whitford, THE POLICE, everything, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order |
 | 100-P2.3.r00.900.008 | B-0826 | Ruled | Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed. | Leah Turner, Korede Owolowo, Victor Hernandez, The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Leah's old Beetle |
+| 100-P2.3.r00.900.009 | B-0828, holding idea | Ruled | A maybe of Joe's, after being at a loss for it: move 5, squad is between Tess and Ahdia, about Leta. No place given; the players pick one (Claude's call, told to Joe). | Tess Whitford, Ahdia Bacchus |
 
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 

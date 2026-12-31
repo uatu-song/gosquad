@@ -289,3 +289,4 @@ Left out on purpose: things that exist only as a figure of speech ("like a truck
 - Things that first appear in an unratified move get their permanent numbers when Joe ratifies it.
 - `testrun.py run who TESS --at 2` answers what Tess has been shown by the end of move 2, both sides; add `squad` to stop at the squad's half.
 - A move is both sides' turns, and each half is named "move 1, squad" or "move 1, villains" (B-0801). Both halves share the slot of their move.
+- Someone with no named code gets a permanent number as soon as a coded move needs one: a line in `register_b2.txt`, used in `tags/b3_run.txt`. `testrun.py` also needs the name the played-moves file uses for them, on the line beside `Lieutenant`.

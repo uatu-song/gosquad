@@ -138,11 +138,16 @@ cleared 5 | T5.2910.020 | cleared by Joe after reading it (B-0827: "Move 3 is cl
 5.6 victor act | starts a message to her and doesn't send it | leah
 5.6 victor bond | can't send her the message he starts | leah
 cleared 6 | T5.2920.020 | stands under B-0803, not read by Joe and not ratified; an evening and the next morning, once the federal office is in
-6.1 secdef act | sits with the police lieutenant whose shift was pulled hours before Geneva Windrow was shot, and hints that men with something on file get looked after | shiftswap
+6.1 secdef act | sits with him and hints that men with something on file get looked after; never mentions the pulled shift | lieutenant
+6.1 lieutenant on | the police lieutenant whose whole shift was pulled off the convention hall hours before Geneva Windrow was shot | shiftswap
 6.1 secdef on | after hours in the new federal office at police headquarters
+6.2 lieutenant act | brings it up himself and signs, for his pension and his safety | sealstaffer
+6.2 lieutenant bond | doesn't like him; signs anyway | secdef
+6.2 sealstaffer act | takes his sworn statement and seals it | lieutenant
 6.2 secdef act | a staffer takes and seals the lieutenant's sworn statement that the order came from the chief's office; the Secretary's name is on none of it | whitford
 6.2 whitford fact | a sealed statement says the order that pulled the shift came from the chief's office; it doesn't say who gave it
 6.2 secdef bond | holds something that would hurt him first | whitford
+6.3 lieutenant fact | has a desk behind the federal guards; the office protects him and his statement protects the office
 6.3 ccpd fact | the lieutenant now has a desk behind the federal guards; all anyone sees is a man carrying a box
 6.2 shiftswap fact | the lieutenant whose shift was pulled swears to where the order came from | secdef
 6.3 secdef setup | the sealed statement stays in the office (the fills file: he holds something that would hurt Whitford first) | whitford
