@@ -2410,3 +2410,35 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Correction to B-0624's gloss: Kain's car is not stuck. It is moving the whole time, just never on a straightaway going 100. The winding city streets keep his speed down enough for the squad to keep up.
 
 **Filed:** ARCS:CHR-KAIN; amends B-0624
+
+## 2026-12-31: Whitford's agreement is seen before the roundup at 17 (B-0627)
+
+**Joe, verbatim:** "file as rulings"
+
+**Ruled:** SETUP: Whitford agreeing to the crowd weapons (B-0558, B-0619) is shown on the page before the roundup at move 17, so the sound cannon arrives as his choice. PAYOFF 1: the roundup at 17. PAYOFF 2: the split at 24, where the reader has watched him say yes once and now watches him stop (B-0618). Where exactly before 17 is not set. (Worded by Claude from the reader's note; made a ruling by Joe.)
+
+**Filed:** CHAPTERS:CH-2-17, ARCS:CHR-WHITFORD
+
+## 2026-12-31: A villain scene at the ball must settle what Ben walks into at 16 (B-0628)
+
+**Joe, verbatim:** "file as rulings"
+
+**Ruled:** If there is a villain scene at the ball (move 15), what Kain, the secretary and Whitford settle in that room has to be what Ben walks into at the town hall (move 16). Otherwise the two scenes only sit side by side. SETUP: the ball scene; PAYOFF: the town hall. Whether the villain scene sits at the ball is still 'if'. (Worded by Claude from the reader's note; made a ruling by Joe.)
+
+**Filed:** ARCS:CHR-BEN, ARCS:CHR-KAIN
+
+## 2026-12-31: Move 13: Leah says why she acts (B-0629)
+
+**Joe, verbatim:** "file as rulings"
+
+**Ruled:** At move 13 Leah gets one line saying that Kain calling them terrorists (move 12) is why she acts. That makes 12 the cause of 13. The line's words are Joe's to give. (Worded by Claude from the reader's note; made a ruling by Joe.)
+
+**Filed:** ARCS:CHR-LEAH
+
+## 2026-12-31: OPEN: why Eidolon goes from CADENS back to the street (B-0630)
+
+**Joe, verbatim:** "file as rulings"
+
+**Ruled:** OPEN, must be answered: between moves 20 and 21, why Eidolon goes from CADENS back to the street has to be on the page. Not yet decided. On file to draw from: he is aimed at Ahdia (B-0604), Kain uses him on the city (B-0559), Jericho only redirects him (B-0562).
+
+**Filed:** CHAPTERS:CH-2-20, CHAPTERS:CH-2-21, ARCS:CHR-EIDOLON
