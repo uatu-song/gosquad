@@ -1057,3 +1057,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Setting for move 7, squad (7 d3). Korede needs a place to stay: no parents, it is just him and Leta. Leah, who lives at the penthouse, invites him when they are last together to come over whenever he wants. He takes her up on it sooner than she expects and no one is home. The TV won't play anything but is blinking or signaling. He fixes it, and it is Bourn and Ryu expecting Ahdia. An awkward moment built for cringe and laughs, which also continues seeding Korede's Go Squad membership, not in this book, longer down the line.
 
 **Filed:** ARCS:CHR-KOREDE
+
+## 2026-12-31: Move 8, squad: the truck night talk, Diana as its unnamed cause (B-0843)
+
+**Joe, verbatim:** "move 8--the question is to justify Diana in this scene and the trick being she's not mentioned in the narrative. Maybe they're finally talking about the truck night and how they all suddenly got their powers back. So in that way Diana is mentioned but she doesn't DO anything"
+
+**Ruled:** For move 8, squad (8 Nd2), Joe's maybe: the squad are finally talking about the truck night and how they all suddenly got their powers back. Diana is in the scene only that way: she is what they are talking about without knowing it, she is not named in the narrative, and she does not do anything in this scene. Where, when and who is talking are not given yet.
+
+**Filed:** ARCS:CHR-DIANA
