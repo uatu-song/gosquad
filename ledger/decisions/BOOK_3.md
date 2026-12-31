@@ -433,3 +433,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** In move 2 the Secretary of Defense is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing. The move is a phone call, or the start of him setting things in motion in response.
 
 **Filed:** book-level
+
+## 2026-12-31: beta run: move 2 (B-0757)
+
+**Joe, verbatim:** "The rater is correct. Idk what more to say about 3."
+
+**Ruled:** The rater is correct on move 2 note 3: the Secretary of Defense putting the threat on the record in his own name goes against his Book 1 habit of implying and staying deniable. The move is to be revised to fit his habit.
+
+**Filed:** book-level
