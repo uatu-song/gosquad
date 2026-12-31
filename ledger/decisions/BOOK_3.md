@@ -257,3 +257,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Team chemistry or synergy should be a thing in the process, and it should be affected logically by what happens (not set arbitrarily). How it is measured and what moves it is Claude's to propose.
 
 **Filed:** book-level
+
+## 2026-12-31: Book 3 process: chemistry applies to the specific pair or group in a move, and the group's size and make-up matter (B-0709)
+
+**Joe, verbatim:** "Yeah, but it should also benefit a pair or group of a given action. For instance, if several characters are assigned a chess piece and it lands on a square, then those several characters are involved in that scene. The permutation of characters be 1 or 3 should also have an impacting influence"
+
+**Ruled:** Chemistry should also benefit the pair or group in a given action. If several characters hold a chess piece and it lands on a square, those several characters are involved in that scene. The permutation of characters, whether one or three, should also have an impacting influence on the result.
+
+**Filed:** book-level; amends B-0708
