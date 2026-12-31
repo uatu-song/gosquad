@@ -2242,3 +2242,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** IRONY: the secretary, who is sure the country's guardians will miss the threat and that the secretary will not (Claude's short form of the Rumsfeld reading, which Joe answered with this line), aligns with the greatest threat in the country (Kain). Joe's line confirms the irony; the short form of the why is Claude's wording, built on by Joe, not restated by him.
 
 **Filed:** book-level; amends B-0594
+
+## 2026-12-30: Move 24: the secretary starts to see what Kain is (B-0596)
+
+**Joe, verbatim:** "I'll take it. keep going"
+
+**Ruled:** Working cause for move 24 (worded by Claude, accepted by Joe): this is where the secretary starts to see what Kain is, and moves without him. SETUP needed earlier (B-0578); PAYOFF at 24 and 27. Builds on B-0528, B-0595.
+
+**Filed:** CHAPTERS:CH-2-24
