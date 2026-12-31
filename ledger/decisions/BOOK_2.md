@@ -2118,3 +2118,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** On the second pass (the game laid out again on the triplets), move 1 keeps Joe's opening as it was: Korede, the march his sister Leta leads, the squad landing. The piece is Korede's pawn, also Leta's and Victor's.
 
 **Filed:** CHAPTERS:CH-2-01
+
+## 2026-12-30: Second pass: keep what tracks, bring only snags (B-0572)
+
+**Joe, verbatim:** "just do me a favor, if it tracks with what we have, then just keep it chugging along. Only bring me what snags"
+
+**Ruled:** On the second pass, where a move of the first-pass draft tracks with the triplet sets, keep it and move on without asking. Bring Joe only the snags.
+
+**Filed:** book-level
