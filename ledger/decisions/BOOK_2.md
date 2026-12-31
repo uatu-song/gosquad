@@ -2314,3 +2314,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** 'Defective gift' (B-0602) is not deep: it is a remark on how Kain views Eidolon. Not as an equal. As a thing. There is no unmet request behind it; do not build one.
 
 **Filed:** REL:CHR-KAIN+CHR-EIDOLON; amends B-0602
+
+## 2026-12-30: Eidolon's body and Kain's clones: the same clone lab (B-0612)
+
+**Joe, verbatim:** "Bellatrix provided him to Kain--they presumably come from the same clone lab"
+
+**Ruled:** Bellatrix provided Eidolon to Kain. Eidolon's human vessel and Kain's clones presumably come from the same clone lab ('presumably': holding, not fixed).
+
+**Filed:** REL:CHR-KAIN+CHR-EIDOLON
