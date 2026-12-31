@@ -1,27 +1,22 @@
 # Book 3, actual run. Move 1: 1 e4 (Tess)
 
-This is the first move of the run. There are no earlier moves. A test version of move 1 exists and does not stand; do not compare with it or look for it.
+This is the first move of the run. The scene is the author's. An earlier courthouse version is out; ignore it.
 
 ## The board
-White's e2 pawn goes to the middle, its first move. The most ordinary opening step. Value about even (+0.6). It threatens nothing and nobody is hurt. Leads to: the other side answers head on next turn; the same piece comes back at 23 and 24 to do real damage, and stands one step from the biggest prize when the game is lost at 28. It is a thinking move. Tess alone holds this piece.
+White's e2 pawn goes to the middle, its first move. The most ordinary opening step. Value about even (+0.6). It threatens nothing and nobody is hurt. Leads to: the other side answers head on next turn; the same piece comes back at 23 and 24 to do real damage, and stands one step from the biggest prize when the game is lost at 28. A thinking move. Tess alone holds this piece.
 
 ## The dice (every result is read)
 Luck very high (+8). Skill low (-7, from thinking). Timing low (-6). Nerve a little high (+3). Charisma a little high (+3). Insight a little high (+1). Notice a little low (-1). Cost a little low (-1). Nobody's numbers change.
 
 ## The story reading
-- **Want:** Tess wants to give Leta something solid on Webb, now that the proof against Kain has burned.
-- **Where and when:** The public records counter at the courthouse, late afternoon, a few days after the ruling that Webb will not be indicted.
-- **Does:** She goes in as herself, no mask, and asks for the past complaints against Webb. She signs her own name.
-- **Skill, low:** she fills in the wrong form and asks for the wrong years.
-- **Timing, low:** the file was closed to the public that morning.
-- **Luck, very high:** the box made up for the Webb hearing is still on the returns cart, and the clerk hands it over by mistake. It holds every earlier complaint, each one closed over her father's signature.
-- **Nerve, a little high:** she stays and copies it with police passing in the hall.
-- **Charisma, a little high:** the clerk likes her and keeps the counter open.
-- **Insight, a little high:** she sees that the signatures matter more than the complaints.
-- **Notice, a little low:** nobody remarks on the name Whitford.
-- **Cost, a little low:** copy fees and an afternoon.
-- Nothing is won, because the hearing already had all of it and let Webb go.
-- **Takes away:** She believes her father has protected Webb for years, and she is ashamed that luck found it and she didn't.
-- **Rests on:** Webb's no indictment, on the evening of the last march in Book 2.
-- **Present:** an unnamed records clerk.
-- **Invented for this move:** the complaints, and her father's signatures on them. The sources only say he is Webb's chief.
+1. The same night Book 2 ends, not quite morning. Tess is at the apartment she shares with Leta, awake while Leta sleeps.
+2. She knows that sitting here by herself is the going-it-alone she owned up to in Book 2. She does it anyway, because she needs to be alone to digest all that craziness. (Insight, a little high.) She goes round in circles and works nothing out (Skill, low), and it is already too late for any of it to help: the lab is gone (Timing, low).
+3. Her father texts her about the dinner he mentioned at the ball. This is the luck, very high: on the night the proof burned, a way in to Kain's circle arrives unasked. She sees only her dad, misses what it offers, and ignores it (Nerve, a little high). A potential setup.
+4. Then Ruth texts the team: the penthouse, now. Tess answers that one at once, and goes (Charisma, a little high).
+5. Leta doesn't stir (Notice, a little low). It costs her some sleep (Cost, a little low).
+
+**Takes away:** she has settled nothing, but she is glad to be called.
+**Keeps:** her father's invitation, open and unanswered.
+**Rests on:** Book 2: taking her drone off Ruth and owning it in front of the squad; her father's invitation to dinner at the ball.
+**Present:** Leta, asleep. Whitford and Ruth by text only.
+**Next in the book, by the author's ruling:** Ruth tells the team what she found, and Ahdia tells her secret.

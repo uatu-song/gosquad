@@ -1,52 +1,67 @@
 {
  "1": {
+  "fixed": "The opening step. A thinking move, not a physical one.",
+  "from_board": "Nothing. It is the first move of the game.",
   "beat": [
    [
-    "A few days after Webb walks, late afternoon, the courthouse records counter. Tess goes in as herself and asks for the past complaints against Webb, for Leta.",
-    "Her agent's.",
+    "The same night Book 2 ends, not quite morning. Tess is at the apartment she shares with Leta, awake while Leta sleeps.",
+    "Your scene from the test. Notice a little low: Leta doesn't stir.",
     [
      "Tess"
     ]
    ],
    [
-    "She fills in the wrong form and asks for the wrong years. The file was closed that morning.",
+    "She knows that sitting here by herself is the going-it-alone she owned up to in Book 2. She does it anyway, because she needs to be alone to digest all that craziness.",
+    "Your scene. Insight a little high.",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "She goes round in circles and works nothing out, and the lab is already gone.",
     "Skill low, Timing low.",
     [
      "Tess"
     ]
    ],
    [
-    "The clerk hands her the box by mistake: every earlier complaint, each closed over her father's signature. She copies it with police in the hall.",
-    "Luck very high; Nerve and Charisma a little high. The complaints and signatures are her agent's invention.",
+    "Her father texts her about the dinner he mentioned at the ball. She ignores it.",
+    "Your scene. Luck very high, by Tess's agent: a way in to Kain's circle arrives unasked, and she sees only her dad. Nerve a little high.",
     [
-     "Tess"
+     "Tess",
+     "Whitford"
     ]
    ],
    [
-    "It changes nothing: the hearing already had it. She leaves believing her father has protected Webb for years, ashamed that luck found it and she didn't.",
-    "Insight a little high; Notice and Cost a little low.",
+    "Then Ruth texts the team: the penthouse, now. Tess answers that one at once and goes.",
+    "Your scene. Charisma a little high. Cost a little low: some sleep.",
     [
-     "Tess"
+     "Tess",
+     "Ruth",
+     "Leah",
+     "Victor",
+     "Ben"
     ]
    ]
   ],
-  "rests_on": "Webb's no indictment, the evening of the last march in Book 2.",
-  "present": [],
+  "honors_to": "Her father's invitation sits open and unanswered.",
+  "honors_to_why": "The board: this pawn stays out there until 23, and is one step from the big prize when the game is lost.",
+  "rests_on": "Book 2: Tess owning her solo move in front of the squad; the ball, where her father said come to dinner.",
+  "rests_why": "From the Book 2 story.",
   "rulings": [
-   "Played as chapter 1.",
-   "Maybe: she is thinking about getting married to Leta while she is there."
+   "\"I honestly don't like this as much as the test. Let's go with the test version\"",
+   "Same night Book 2 ends, not quite morning.",
+   "She is alone because she needs to digest all that craziness, and she acknowledges that this repeats going it alone.",
+   "She ignores her father's text. Flagged as a potential setup.",
+   "It ends with Ruth's text. Tess answers that one at once."
   ],
   "open": [
-   "She already knows her father is dirty. What is new here?",
-   "What does she do with the copies? Does Leta find out?",
-   "Why does she sign as Whitford, when he could see it?",
-   "\"It changes nothing\" cancels out the one big lucky roll.",
-   "Seeing that the signatures are what matters is too big for a mild insight roll.",
-   "She is good at digging, so why the wrong form?"
+   "Is the big luck her father's text?"
   ],
-  "fixed": "The opening step. A thinking move, not a physical one.",
-  "from_board": "Nothing. It is the first move of the game.",
-  "rests_why": "From the Book 2 story."
+  "present": [
+   "Whitford",
+   "Ruth"
+  ]
  },
  "2": {
   "fixed": "The villains' side meets Tess's piece head on and can be taken at once. A thinking move.",
@@ -120,5 +135,54 @@
    "Does the Secretary warn him he is going too early?",
    "The Secretary dodging on Kain rests on no roll."
   ]
+ },
+ "1_courthouse_out": {
+  "beat": [
+   [
+    "A few days after Webb walks, late afternoon, the courthouse records counter. Tess goes in as herself and asks for the past complaints against Webb, for Leta.",
+    "Her agent's.",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "She fills in the wrong form and asks for the wrong years. The file was closed that morning.",
+    "Skill low, Timing low.",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "The clerk hands her the box by mistake: every earlier complaint, each closed over her father's signature. She copies it with police in the hall.",
+    "Luck very high; Nerve and Charisma a little high. The complaints and signatures are her agent's invention.",
+    [
+     "Tess"
+    ]
+   ],
+   [
+    "It changes nothing: the hearing already had it. She leaves believing her father has protected Webb for years, ashamed that luck found it and she didn't.",
+    "Insight a little high; Notice and Cost a little low.",
+    [
+     "Tess"
+    ]
+   ]
+  ],
+  "rests_on": "Webb's no indictment, the evening of the last march in Book 2.",
+  "present": [],
+  "rulings": [
+   "Played as chapter 1.",
+   "Maybe: she is thinking about getting married to Leta while she is there."
+  ],
+  "open": [
+   "She already knows her father is dirty. What is new here?",
+   "What does she do with the copies? Does Leta find out?",
+   "Why does she sign as Whitford, when he could see it?",
+   "\"It changes nothing\" cancels out the one big lucky roll.",
+   "Seeing that the signatures are what matters is too big for a mild insight roll.",
+   "She is good at digging, so why the wrong form?"
+  ],
+  "fixed": "The opening step. A thinking move, not a physical one.",
+  "from_board": "Nothing. It is the first move of the game.",
+  "rests_why": "From the Book 2 story."
  }
 }

@@ -42,3 +42,4 @@ After his answers the move was rated again and cleared at 7.2.
 
 - His reaction, before answering the notes: "This is a bold way to start the book. Almost--boring. But it's also interesting to see a side of the marches that isn't on the streets and less known about."
 - On the note that the records office and wrong box feel familiar: "maybe thread in an interiority about getting married to Leta, because that's what I initially thought when I read it."
+- He then dropped the courthouse scene: "I honestly don't like this as much as the test. Let's go with the test version". So his answers in the first table above (Move 1, Tess) apply to move 1 of the actual run again.
