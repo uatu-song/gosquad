@@ -113,3 +113,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** On the random triplet results, where two or three people usually share the piece that carries the catastrophe: this could track with real life, nobody is fully to blame for any one thing. An observation ('could'), not a fixed rule.
 
 **Filed:** book-level
+
+## 2026-12-31: Book 3 process: plus/minus scale must be neutral, no award for checkmate (B-0689)
+
+**Joe, verbatim:** "I think your values might be skewing the results. Try a more neutral scaling, no awarding checkmate. They should win by margins determined by the match, not awarded 20 automatically for checkmate like it's quidditch"
+
+**Ruled:** The plus/minus values Claude chose (checkmate counted as 20) may be skewing results. Use a more neutral scaling with no award for checkmate: a side wins by margins determined by the match, not by an automatic bonus.
+
+**Filed:** book-level; amends B-0685
