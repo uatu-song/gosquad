@@ -73,3 +73,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** IDEA, asked as a what-if, not ruled: the king (flag, B-0677) could mean a different thing for each character, to give stronger character motives, with each of their moves read as plus or minus to that flag. What each character's flag is has not been set.
 
 **Filed:** book-level; amends B-0677
+
+## 2026-12-31: Book 3 process: a plus/minus column for each character (B-0684)
+
+**Joe, verbatim:** "Basketball has a +/- stat column. I think it could help to create something similar for each character--how much each contributed or took away from the game result"
+
+**Ruled:** Like basketball's +/- stat: for each character, a figure for how much they contributed to or took away from the game's result. 'I think it could help': a tool to build, how it is calculated not set.
+
+**Filed:** book-level
