@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 156 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 157 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -18,15 +18,15 @@
 | 100-12 | Ahdia Bacchus | 39 | 8 | 48 |
 | 100-16 | Ben Bukowski | 6 | 1 |  |
 | 100-19 | Tess Whitford | 36 | 2 | 5 |
-| 100-20 | Victor Hernandez | 10 | 2 | 1 |
-| 100-21 | Leah Turner | 6 | 4 | 3 |
+| 100-20 | Victor Hernandez | 11 | 2 | 1 |
+| 100-21 | Leah Turner | 7 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 7 | 2 | 12 |
 | 100-32 | Chief John Whitford | 8 | 1 | 1 |
 | 100-55 | Director Harriet Bourn | 1 |  | 2 |
 | 100-66 | Dr. Ryu Matsuda | 3 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
-| 100-P1 | Korede Owolowo | 6 | 4 | 5 |
+| 100-P1 | Korede Owolowo | 7 | 4 | 5 |
 | 100-P2 | Leta Owolowo | 10 | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 3 |  |  |
@@ -80,7 +80,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 410-1 | Caledonia |  | 1 |  |
-| 410-27 | The community center, Old Caledonia | 3 |  |  |
+| 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 3 |  |  |
 | 410-P27 | The strip club where Tess works | 2 |  |  |
@@ -89,7 +89,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 12 |  | 2 |
+| 420-2 | Ahdia's penthouse | 13 |  | 2 |
 
 ## 460 Places: outside Caledonia
 
@@ -118,6 +118,7 @@
 | 710-26 | Victor and Leah | 2 | 1 |  |
 | 710-P7 | Geneva's assassination | 1 | 2 | 4 |
 | 710-P13 | The second march and riot |  | 1 |  |
+| 710-P28 | Ryu asks Ahdia for a lift | 1 |  |  |
 | 710-P31 | Ahdia secret campaign | 3 |  |  |
 | 710-P35 | Ahdia iterations | 1 |  | 8 |
 | 710-P46 | Ahdia and time travel | 4 |  |  |
@@ -290,12 +291,13 @@
 - B-0823 (changed in part by B-0824): The squad backs Tess by being the family she wants, not the family she has. Tess is not going to dinner and is not even answering her father. She wants nothing to do with him; the only thing she does with him is try to gather intel, and even that she doesn't want to do. Victor's roof plan, invented by a player, is out (Claude's reading, told to Joe), as is any scheme built on her going near her father.
 - B-0824 (changed in part by B-0825): The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given.
 - B-0825: In move 2, squad Victor is there and he is berating Ahdia. That is all that is needed from him.
-- B-0826: Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed.
+- B-0826 (changed in part by B-0832): Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed.
 - B-0827: Joe cleared move 3 after reading move 3, squad (Victor and Korede at the community center) with its five rater notes, and answered none of the notes. Move 3, villains stands under B-0803 without Joe reading it. Joe also asked to be asked the locations of the next several scenes ahead of time, with who is in each and what the board says.
 - B-0828 (changed in part by B-0829): A maybe of Joe's, after being at a loss for it: move 5, squad is between Tess and Ahdia, about Leta. No place given; the players pick one (Claude's call, told to Joe).
 - B-0829 (changed in part by B-0830): Move 5, squad, between Tess and Ahdia about Leta, is at the strip club. Tess is there but she is not dancing; she is actually the bouncer.
 - B-0830: Two lines of Joe's for move 5, squad at the strip club: "I thought you were a dancer." "That was just for Page Six, for dad." Speakers read by Claude as Ahdia, then Tess.
 - B-0831: Victor does not snap at Leah. The players' invention of him snapping at her at the penthouse, telling Korede he bit her head off, and the missed apology at the curb is out of moves 2, 3 and 4, squad.
+- B-0832: Leah was at the community center all along, having come with Victor from the penthouse meeting. She does community service work (Joe: 'idk') while she lets the boys talk in move 3, squad. Then she is all done, ready to go, and offers Korede a ride (move 4, squad). Replaces her appearing at the center in B-0826.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

@@ -18,7 +18,7 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 - Tess and Diana: 3 said of the whole squad, 1 for later books
 - Tess and Bellatrix: nothing anywhere
 - Leah and Leta: 1 said of the whole squad, 2 for later books, 9 old-file lines
-- Leah and Korede: 4 said of the whole squad, 2 Book 2 draft scenes together, 4 for later books
+- Leah and Korede: 4 said of the whole squad, 2 Book 2 draft scenes together, 5 for later books
 - Leah and Bourn: 1 said of the whole squad, 1 Book 1 scenes together
 - Leah and Whitford: 1 said of the whole squad
 - Leah and SecDef: nothing anywhere
@@ -142,12 +142,12 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 | [Tess and Eidolon](TESS_EIDOLON.md) | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 0 |
 | [Tess and Bellatrix](TESS_BELLATRIX.md) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Tess and Jericho](TESS_JERICHO.md) | 0 | 2 | 1 | 1 | 4 | 2 | 0 | 1 |
-| [Leah and Victor](LEAH_VICTOR.md) | 19 | 20 | 0 | 9 | 48 | 18 | 3 | 24 |
+| [Leah and Victor](LEAH_VICTOR.md) | 19 | 20 | 0 | 9 | 48 | 18 | 4 | 24 |
 | [Leah and Ben](LEAH_BEN.md) | 5 | 3 | 3 | 3 | 46 | 17 | 0 | 20 |
 | [Leah and Ryu](LEAH_RYU.md) | 0 | 3 | 1 | 0 | 2 | 1 | 1 | 0 |
 | [Leah and Diana](LEAH_DIANA.md) | 0 | 1 | 3 | 0 | 0 | 0 | 1 | 0 |
 | [Leah and Leta](LEAH_LETA.md) | 0 | 0 | 1 | 0 | 0 | 0 | 2 | 9 |
-| [Leah and Korede](LEAH_KOREDE.md) | 0 | 0 | 4 | 0 | 0 | 2 | 4 | 0 |
+| [Leah and Korede](LEAH_KOREDE.md) | 0 | 0 | 4 | 0 | 0 | 2 | 5 | 0 |
 | [Leah and Bourn](LEAH_BOURN.md) | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 |
 | [Leah and Kain](LEAH_KAIN.md) | 3 | 2 | 2 | 0 | 14 | 2 | 0 | 0 |
 | [Leah and Whitford](LEAH_WHITFORD.md) | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |

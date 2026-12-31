@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (12)
+## Rulings (13)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -18,5 +18,6 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 420-2.3.r00.900.010 | B-0824, changed in part by B-0825 | Ruled | The focus of move 2, squad is the confrontation with Ahdia about the absurdity of what she did. Backing Tess is the family being there (B-0823), not a plan. The player for Victor was doing too much; players invent as little as possible beyond what Joe has given. | Ahdia Bacchus, Tess Whitford, Victor Hernandez |
 | 420-2.3.r00.900.011 | B-0825 | Ruled | In move 2, squad Victor is there and he is berating Ahdia. That is all that is needed from him. | Victor Hernandez, Ahdia Bacchus |
 | 420-2.3.r00.900.012 | B-0831 | Ruled | Victor does not snap at Leah. The players' invention of him snapping at her at the penthouse, telling Korede he bit her head off, and the missed apology at the curb is out of moves 2, 3 and 4, squad. | Victor Hernandez, Leah Turner, Korede Owolowo |
+| 420-2.3.r00.900.013 | B-0832 | Ruled | Leah was at the community center all along, having come with Victor from the penthouse meeting. She does community service work (Joe: 'idk') while she lets the boys talk in move 3, squad. Then she is all done, ready to go, and offers Korede a ride (move 4, squad). Replaces her appearing at the center in B-0826. | Leah Turner, Victor Hernandez, Korede Owolowo, The community center, Old Caledonia, Ryu asks Ahdia for a lift |
 
 2 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
