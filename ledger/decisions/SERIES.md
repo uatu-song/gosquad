@@ -339,3 +339,11 @@ Joe tested the codex by asking how many times Ahdia uses her powers. It could no
 **Ruled:** Eventually Bellatrix gives Eidolon a human avatar to exist in, and that really messes with them. Which book is not stated here (per the planning files, an embodied Eidolon appears in the book after the 28-move game; not ruled).
 
 **Filed:** ARCS:CHR-EIDOLON
+
+## 2026-12-30: Bellatrix sees Eidolon as a weapon; the FAERIS parallel (B-0583)
+
+**Joe, verbatim:** "And Bellatrix sees Eidolon as a weapon. Kind of an analogous of FAERIS drones to CADENS and the squad."
+
+**Ruled:** Bellatrix sees Eidolon as a weapon. It is kind of an analogue of what the FAERIS drones are to CADENS and the squad: a sentient being used as a tool by those who do not treat it as sentient (FAERIS: 'sentient AI that no one considers sentient'; Mother FAERIS enslaved by CADENS, B-0481 to B-0483; Eidolon sentient, B-0579). PARALLEL to track across the series.
+
+**Filed:** ARCS:CHR-EIDOLON, ARCS:CHR-MOTHER-FAERIS
