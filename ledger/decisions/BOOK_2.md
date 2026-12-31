@@ -2346,3 +2346,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Move 27, Joe's second thought: Kain being petty makes more sense and is more in character than fear consuming him. So the cause of his blunder is pettiness (after the secretary and Whitford moved without him at 24, B-0596), not an infection by Eidolon; the infection (B-0615, and that half of B-0616) is withdrawn. He may have screwed over Whitford and the secretary, but both are in deep enough in the criminality that they cannot afford to burn bridges with Kain. They may resent him, but they need him to keep their positions. Victor's sneak attack on Eidolon at 27 (B-0616) was not withdrawn.
 
 **Filed:** ARCS:CHR-KAIN, ARCS:CHR-WHITFORD; replaces B-0615; amends B-0616
+
+## 2026-12-31: The split at 24: Kain wants the protesters killed, the other two do not (B-0618)
+
+**Joe, verbatim:** "I think I got it. Kain wants to kill the protesters. That's a step too far for Whitford and SecDef who have alternate more human solutions for attaining their shared goals, and they're close to enacting it. Kain wants to kill the protesters more than he does about attaining the goal that would achieve."
+
+**Ruled:** The enemy's split (moves 24 and 27): Kain wants to kill the protesters. That is a step too far for Whitford and the Secretary of Defense, who have alternate, more humane ('more human', read as humane) solutions for attaining their shared goals, and they are close to enacting theirs. Kain wants to kill the protesters more than he cares about the goal that killing them would achieve. This is the content of 'they move without him' (B-0596) and the object of his pettiness at 27 (B-0617). It supersedes the draft's enemy half of 24 (shot 15: Kain says leave the masked ones). Beside it on file, for Joe to square: B-0558, 'Kain gets Whitford to agree to extreme measures.' SETUP: the split, to be seeded (B-0578); PAYOFF: 24 and 27.
+
+**Filed:** CHAPTERS:CH-2-24, ARCS:CHR-KAIN, ARCS:CHR-WHITFORD; amends B-0596
