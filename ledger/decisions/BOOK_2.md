@@ -2618,3 +2618,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** The car chase to the factory is cut. With the run across town to save people (B-0653), a chase would mean parkour going one way and then another: not cinematic, repetitive. One parkour run in the ending, the run to save the people. How the squad get to the lab is open.
 
 **Filed:** book-level; replaces B-0624
+
+## 2026-12-31: The march after no indictment goes to police stations or city hall, maybe not TRIOMF (B-0655)
+
+**Joe, verbatim:** "maybe marching to TRIOMF doesn't make sense after the indictment announcement. They'd march on police stations or city hall or something. So, in that case, walk me through the climax"
+
+**Ruled:** Joe, as a maybe: marching on TRIOMF does not make sense after the no-indictment announcement; they would march on police stations or city hall or something. Holding; the destination is not fixed. Puts B-0509 and B-0521's destination (TRIOMF headquarters) in doubt.
+
+**Filed:** book-level; amends B-0521
