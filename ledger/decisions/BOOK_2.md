@@ -2102,3 +2102,11 @@ Visor on her head, and he says with a grin, "Oh, okay Battle-Leah. Maybe I shoul
 **Ruled:** Everything built for Book 2's game so far (the working piece set of B-0216 and the beats laid out on it, moves 1 to 24, including those marked ratified) is to be considered a draft. The work starts over, beginning with assigning characters pieces: the three-piece triplet system (as in the ratified Book 1 triplets), which Claude failed to apply when Joe said 'reassign characters' on Dec 29. Joe's own rulings in his own words stay on file as his.
 
 **Filed:** book-level
+
+## 2026-12-30: Triplets saved as the working set; lay the book out again; keep messages short (B-0570)
+
+**Joe, verbatim:** "save these justifications in a file. Then FUCKING let's do it again. I need you to be concise and direct. Short and sweet with every message."
+
+**Ruled:** The three-piece sets Claude proposed, with their justifications, are saved in 5_story_bibles/book_2/BOOK2_TRIPLETS_PROPOSED.md and are the working set for laying Book 2 out again from move 1 (replaces the one-piece working set of B-0216). Joe on the choice of pieces: it does not really matter to him, though not random. STANDING for this work: be concise and direct, short and sweet with every message.
+
+**Filed:** book-level; replaces B-0216
