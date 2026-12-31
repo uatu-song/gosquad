@@ -737,3 +737,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Leta is not at the apartment in move 1. She and Tess were both at the protest; Leta is an organizer, not sleeping that night but working. Tess is alone with her thoughts.
 
 **Filed:** ARCS:CHR-LETA, ARCS:CHR-TESS; amends B-0797
+
+## 2026-12-31: The lucky break in move 1 is mundane (B-0799)
+
+**Joe, verbatim:** "how about the lucky break being something mundane, like ice cream in the freezer or something"
+
+**Ruled:** The very high luck in move 1 lands on something mundane, like ice cream in the freezer, and not on her father's text.
+
+**Filed:** ARCS:CHR-TESS; amends B-0797
