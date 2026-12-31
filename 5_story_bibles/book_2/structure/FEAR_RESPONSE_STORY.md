@@ -20,7 +20,7 @@ A rooftop at night. Tess, new, frozen at a gap, filming for twelve viewers. Fira
 
 ## The argument
 
-FAERIS drones, the squad's stolen government tech, translocate them from the street to the command center on the penthouse roof in an instant. The drones carry them; the powers come from Ahdia. They arrive already arguing, and keep arguing as they strip their suits and walk inside. Ahdia is in a bathrobe and slippers.
+FAERIS drones, which Ahdia took from the agency CADENS at the end of the last book, translocate them from the street to the command center on the penthouse roof in an instant. The drones carry them; the powers come from Ahdia. They arrive already arguing, and keep arguing as they strip their suits and walk inside. Ahdia is in a bathrobe and slippers.
 
 Ben, ex-military, says the line between a vigilante team and a street gang blurs when they beat up cops who were doing their jobs. And they didn't beat them, Ahdia did. Tess shows him the kid under the pile. Ruth, a doctor, and Black, checking everyone over as she talks, sides with Tess: "He wasn't some junkie or ex-con. The man was an engineer." Leah feeds people and wants both sides to be right. Tess's father is the police chief and close to Harding Kain, who should be dead and is on television.
 
