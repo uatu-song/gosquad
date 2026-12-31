@@ -2554,3 +2554,11 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Posted by Joe (the wording reads like a reader's note; filed as his since he posted it without objection): leave Ruth after the flashback, inconclusively, with the injector in her hand. Will she, won't she. Then her absence until 29 is not a gap, it is a cliffhanger. The squad do not know she has freed herself, so the reader holds that while they are out there alone. Fits what is already ruled: the injection of Leah is off page (B-0501). SETUP: the injector in her hand at 25, unresolved. PAYOFF: Leah on her feet beside Ruth at 29 (B-0506), which answers it.
 
 **Filed:** ARCS:CHR-RUTH, ARCS:CHR-LEAH; amends B-0640
+
+## 2026-12-31: Move 29: Ruth and Leah get Victor back (B-0646)
+
+**Joe, verbatim:** "okay, whew. Then yeah, get victor"
+
+**Ruled:** Chosen by Joe (Claude's option 1): at 28 the secretary's and Whitford's people take Victor. At 29 Ruth and Leah come back and get him out. SETUP: move 18, Victor carrying Leah out of the parking structure. PAYOFF: Leah, still limping (B-0507), coming for him. It is also Ruth going toward the people she is afraid of losing (B-0486), and it answers the cliffhanger of 25 (B-0645). Board: the secretary and Whitford's rook takes Victor's bishop at 28; Ruth's rook takes it at 29.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-LEAH, ARCS:CHR-VICTOR
