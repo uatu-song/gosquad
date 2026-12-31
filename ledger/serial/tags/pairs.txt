@@ -380,3 +380,4 @@ B-0748 RUTH TESS | Tess responds to Ruth well and acts immediately.
 B-0756 SECDEF SQUAD | He knows what they did the night before and is strategizing in answer to it.
 B-0768 BOURN SECDEF | Bourn knows of the shutdown threat, by intel or by instinct; which one is not said.
 B-0769 BOURN SECDEF | The Secretary's move brings up CR-7 and what it costs.
+B-0777 LETA TESS | Tess is going to lose Leta in Book 3.

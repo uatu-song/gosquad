@@ -2,6 +2,12 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
+## Rulings (1)
+
+| Code | Source | Concept | What | With |
+|---|---|---|---|---|
+| 100-P2.3.r00.900.001 | B-0777 | Ruled | Tess is going to lose Leta in this book, and it is her time to fail on the big stage. Her character arc in this book is essential. Ahdia is the main character, and does more with less. | Tess Whitford, Ahdia Bacchus |
+
 ## Filed elsewhere and naming Book 3 (7, not counted here)
 
 - B-0108: Korede discovers who the Go Squad are, at least who Tess is, when his sister Leta dies in Book 3. That is as far as his move toward the team goes in that book. In Book 2 he does not know.

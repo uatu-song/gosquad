@@ -73,7 +73,7 @@ def bookof(id,b):
 # Book-wide first draft (tags/bN_draft.txt): Joe set the laid-out moves back to a draft. Labels only; codes and rows stay as they are.
 ATT={}   # rulings whose words name nobody, tied by hand to whom they are about
 for l in open(f'{H}/tags/attach.txt'):
-    if l.strip() and l[0]!='#':ATT[l.split()[0]]=l.split()[1:]
+    if l.strip() and l[0]!='#':ATT.setdefault(l.split()[0],[]).extend(l.split()[1:])
 TESTR=set(re.findall(r'B-\d+',next(l for l in open(f'{H}/tags/b3_test.txt') if l.startswith('rulings '))))   # Joe's rulings for the test run alone
 DF=f'{H}/tags/b{N}_draft.txt';DRAFT=os.path.exists(DF);DRID=set(re.findall(r'B-\d+',re.sub(r'(?m)^#.*','',open(DF).read()))) if DRAFT else set()
 def dl(s):
