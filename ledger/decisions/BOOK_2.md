@@ -2650,3 +2650,43 @@ Attribution note for the entry above: per the coordinator, the five bullets are 
 **Ruled:** Chosen by Joe (Claude's option 1): there is one drone and one cost. Leah's eyes through the FAERIS (B-0651) get the squad into the lab; when the interface burns the drone out (B-0657) she is blind for the run. The squad have only each other on the earpieces, doing what they did before they had any of this. SETUP: Leah as their eyes from the MCC. PAYOFF: the run to the truck with no help from above.
 
 **Filed:** ARCS:CHR-LEAH; amends B-0651
+
+## 2026-12-31: Ahdia-Prime's unseen help is the truck; it sends Ruth to Ahdia's room (B-0659)
+
+**Joe, verbatim:** "my thoughts exactly"
+
+**Ruled:** Joe agrees with Claude's placing ('my thoughts exactly'; read as agreeing to the placing, said right after it). Ahdia-Prime's unseen help at the climax (B-0535) is at the truck. The squad run it down and stop it, but it is still a truck full of ordnance a block from the march with seconds left. Then it is simply gone, and something goes off far out over the water. The squad say 'Ahdia.' Nobody sees Prime. That gives Ruth her reason to go to Ahdia's room that night, to thank her, where she finds her out cold in front of the island show (the book's ending). SETUP: Prime present where Geneva was shot (B-0536); the truck (B-0656); the run (B-0654). PAYOFF: the squad credit Ahdia; Ruth's visit and the island show; Prime revealed at the end of the next book (B-0533).
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0535
+
+## 2026-12-31: At the truck the squad suddenly have their powers: 'Ahdia, it's her, she's back!' (B-0660)
+
+**Joe, verbatim:** "Not simply gone, though, they suddenly have all their powers and they say "Ahdia, it's her, she's back!" and they used their powers in a coordinated way where each of them contributes to stopping the truck just in the nick of time. Leah is blind, doesn't see, and we readers never see her either. But the team feels joyful that she's finally back."
+
+**Ruled:** Corrects Claude's 'simply gone' in B-0659. At the truck the squad suddenly have all their powers. They say 'Ahdia, it's her, she's back!' and use their powers in a coordinated way, each of them contributing, to stop the truck just in the nick of time. Leah is blind (B-0658) and does not see her; the readers never see her either. The team feels joyful that she is finally back. (It is Ahdia-Prime, unseen, B-0535; our Ahdia never got up.) The save is the squad's own, together. SETUP: the squad's powers depending on Ahdia; Ruth's realization that together they are unbeatable (B-0487); Leah blind. PAYOFF: the coordinated stop; the joy that turns when Ruth finds Ahdia out cold in front of the island show; Prime revealed at the end of the next book.
+
+**Filed:** ARCS:CHR-AHDIA; amends B-0659
+
+## 2026-12-31: How the squad find the lab at 34 (B-0661)
+
+**Joe, verbatim:** "yeah that fill works"
+
+**Ruled:** Joe accepts Claude's fill: from the MCC Leah finds where the fear is coming from, because the drone can detect Eidolon (B-0478); the reading is under TRIOMF, across town from the march at city hall. Tess already saw clones in the TRIOMF garage at 19, so she knows what is down there. The drone translocates Ruth, Tess, Victor and Ben in. So the clone lab is under TRIOMF. SETUP: FAERIS can detect Eidolon (B-0478); Tess in the TRIOMF garage at 19; Ruth gives Leah the drone (B-0651). PAYOFF: the squad arrive in the lab unseen (B-0656).
+
+**Filed:** book-level
+
+## 2026-12-31: Where Kain is from 29 to 34: in the TRIOMF building (B-0662)
+
+**Joe, verbatim:** "Kain is in the building, that's stationary enough"
+
+**Ruled:** Kain is in the TRIOMF building through the march; that is stationary enough (his board piece does not move after 15). Joe's answer to Claude's fill (upstairs watching the march on screens, sending the truck when the fear fails at 34, starting the burn and going down when the lab is entered); the details of that fill are Claude's and are not ruled beyond 'in the building'.
+
+**Filed:** ARCS:CHR-KAIN
+
+## 2026-12-31: The voluntary shield is dropped; the driver, and goons on the truck (B-0663)
+
+**Joe, verbatim:** "there is no new home for it. I'm willing to drop it. Sure, the driver. We can add goons on the truck for the team to have to fight"
+
+**Ruled:** Joe: there is no new home for the followers who shield Kain by choice (B-0622), and he is willing to drop it. The driver of the truck (B-0656) is one of Kain's people, per Claude's suggestion ('Sure, the driver'). Goons can be added on the truck for the team to have to fight. The scene at the factory where Kain hides behind the crowd (B-0183, B-0221's 35, B-0622) no longer stands.
+
+**Filed:** ARCS:CHR-KAIN; amends B-0622
