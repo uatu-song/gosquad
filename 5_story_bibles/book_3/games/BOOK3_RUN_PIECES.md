@@ -1,6 +1,6 @@
 # Book 3, the actual run: pieces from the +/- numbers
 
-Dec 31 2026. Joe: "prime the actual run by assigning pieces to characters based on a list of +/- numbers." Tess's three pieces, Whitford's queen and Leah's b2 pawn are Joe's. Ruth's three were Claude's answer when Joe asked which pieces make her a "bad ass leader", and Joe said "Perfect." Joe's too is Webb having one piece only; which piece is Claude's pick. Every other match, and every one-line reading, is Claude's proposal. Nothing is rolled or played.
+Dec 31 2026. Joe: "prime the actual run by assigning pieces to characters based on a list of +/- numbers." Tess's three pieces, Whitford's queen and Leah's b2 pawn are Joe's. Joe asked for Ruth's totals to be split with Ben, so that she has more moves and he has more points; which pieces do that is Claude's pick. Joe's too is Webb having one piece only; which piece is Claude's pick. Every other match, and every one-line reading, is Claude's proposal. Nothing is rolled or played.
 
 **Fixed by Joe:** Ahdia is the main character and does not cost the game. Tess holds the a1 rook, the a2 pawn and the pawn that costs it (-92.5), and has more moves than Ahdia, 13 to 11. Kain wins, and Whitford delivers it on the queen (+89.2). Only Jericho holds pieces from both sides, and he "can both inhabit a set of three and any unused pieces." Kings are flags.
 
@@ -10,21 +10,21 @@ A piece's +/- is how much its moves raised or lowered its own side's chance of w
 
 | Squad piece | Moves | +/- | Held by |
 |---|---|---|---|
-| a1 rook | 5 | +53.1 | Ahdia, Ruth, Tess, Ben |
+| a1 rook | 5 | +53.1 | Ahdia, Tess, Ben |
 | a2 pawn | 4 | +30.7 | Ahdia, Ruth, Tess, Leta |
 | b1 knight | 2 | +16.3 | Ahdia, Ruth, Victor, Ryu, Diana |
 | b2 pawn | 1 | +1.0 | Leah |
 | d2 pawn | 1 | +0.6 | Ryu, Korede, Bourn, Diana, Jericho |
 | c1 bishop | 0 | +0.0 | Jericho (unassigned) |
 | c2 pawn | 0 | +0.0 | Jericho (unassigned) |
-| f1 bishop | 0 | +0.0 | Ryu, Bourn |
+| f1 bishop | 0 | +0.0 | Ben, Ryu, Bourn |
 | h2 pawn | 0 | +0.0 | Jericho (unassigned) |
 | d1 queen | 1 | -0.5 | Ben, Diana |
 | g1 knight | 1 | -3.9 | Leah, Leta, Korede |
 | e1 king | 4 | -10.1 | nobody |
 | g2 pawn | 2 | -11.8 | Victor, Korede |
 | f2 pawn | 2 | -13.5 | Victor, Leah, Leta |
-| h1 rook | 1 | -21.4 | Ben, Bourn |
+| h1 rook | 1 | -21.4 | Ruth, Bourn |
 | e2 pawn | 4 | -92.5 | Tess |
 
 | Other side's piece | Moves | +/- | Held by |
@@ -55,9 +55,9 @@ A person's +/- is their three pieces added up. Shared pieces count in full for e
 | Character | What others see | What they do | What they could become | +/- | Moves |
 |---|---|---|---|---|---|
 | Ahdia | b1 knight | a2 pawn | a1 rook | +100.1 | 11 |
-| Ruth | a1 rook | b1 knight | a2 pawn | +100.1 | 11 |
+| Ruth | h1 rook | b1 knight | a2 pawn | +25.6 | 7 |
 | Tess | a2 pawn | a1 rook | e2 pawn | -8.7 | 13 |
-| Ben | h1 rook | a1 rook | d1 queen | +31.2 | 7 |
+| Ben | f1 bishop | a1 rook | d1 queen | +52.6 | 6 |
 | Victor | g2 pawn | f2 pawn | b1 knight | -9.0 | 6 |
 | Leah | g1 knight | f2 pawn | b2 pawn | -16.4 | 4 |
 | Ryu | f1 bishop | b1 knight | d2 pawn | +16.9 | 3 |
@@ -84,19 +84,19 @@ The first line is what others see, the second what they do, the third what they 
 - a2 pawn: Offers itself again and again, wins something at 15 and is spent for it.
 - a1 rook: Asleep until 19, then takes four in a row. The late save nobody expected.
 
-**Ruth** (+100.1)
-- a1 rook: The best run on the board. Four in a row from 19 to 22, and it makes the other side answer to her.
+**Ruth** (+25.6)
+- h1 rook: One move at 12, then stands where the team can find it, to the end.
 - b1 knight: Holds the line until 27. When it falls, the game ends on the next turn.
-- a2 pawn: The sacrifice at 15 that opens the way for the rook.
+- a2 pawn: The sacrifice at 15 that opens the way for Ben's rook.
 
 **Tess** (-8.7)
 - a2 pawn: Puts herself in the way for the others, and it pays off at 15.
-- a1 rook: Asleep until 19, then takes four in a row. Her best stretch, shared with Ahdia, Ruth and Ben.
+- a1 rook: Asleep until 19, then takes four in a row. Her best stretch, shared with Ahdia and Ben.
 - e2 pawn: Reaches for everything at 28 and leaves the door open.
 
-**Ben** (+31.2)
-- h1 rook: Stands guard and is still standing at the end.
-- a1 rook: Holds for 18 moves, then hits hard beside Tess and Ahdia.
+**Ben** (+52.6)
+- f1 bishop: Never leaves home. Taken there at 14.
+- a1 rook: Holds for 18 moves, then takes four in a row beside Tess and Ahdia.
 - d1 queen: Held back all game. Steps in at 27.
 
 **Victor** (-9.0)

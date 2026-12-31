@@ -641,3 +641,11 @@ Joe's rulings, verbatim, newest last. Written by `ledger/tools/rule.py add`; ear
 **Ruled:** Victor quits Go Squad by the end of Book 3. It is an end state: it can happen whether or not a mix of pieces shows it.
 
 **Filed:** ARCS:CHR-VICTOR
+
+## 2026-12-31: Ruth's totals split with Ben (B-0787)
+
+**Joe, verbatim:** "Can we split Ruth's totals with Ben so that she has more moves than him but fewer points?"
+
+**Ruled:** Ruth's totals are split with Ben so that she has more moves than him but fewer points. Pieces picked by Claude to do it: Ruth h1 rook, b1 knight, a2 pawn (7 moves, +25.6); Ben f1 bishop, a1 rook, d1 queen (6 moves, +52.6). Ruth no longer holds the a1 rook. She is still the bad ass leader of B-0785.
+
+**Filed:** ARCS:CHR-RUTH, ARCS:CHR-BEN; amends B-0785
