@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 116 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 117 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 21, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -14,7 +14,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
-| 100-2 | Ruth Carter | 9 | 5 | 8 |
+| 100-2 | Ruth Carter | 10 | 5 | 8 |
 | 100-12 | Ahdia Bacchus | 23 | 8 | 48 |
 | 100-16 | Ben Bukowski | 2 | 1 |  |
 | 100-19 | Tess Whitford | 20 | 2 | 5 |
@@ -77,7 +77,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 8 | 3 | 10 |
+| 510-1 | The Go Squad | 9 | 3 | 10 |
 
 ## 710 Story: setups and payoffs
 
@@ -214,7 +214,8 @@
 - B-0785 (changed in part by B-0787): Ruth is a 'bad ass leader' in Book 3. Her three pieces are the a1 rook, the b1 knight and the a2 pawn: +100.1, 11 moves, the same three Ahdia has in the current proposal. Joe asked which pieces maximize her as leader and answered Claude's list with 'Perfect.' Reading that as an assignment, and which of the three is seen / done / could become, are Claude's.
 - B-0786: Victor quits Go Squad by the end of Book 3. It is an end state: it can happen whether or not a mix of pieces shows it.
 - B-0787 (changed in part by B-0788): Ruth's totals are split with Ben so that she has more moves than him but fewer points. Pieces picked by Claude to do it: Ruth h1 rook, b1 knight, a2 pawn (7 moves, +25.6); Ben f1 bishop, a1 rook, d1 queen (6 moves, +52.6). Ruth no longer holds the a1 rook. She is still the bad ass leader of B-0785.
-- B-0788: Ruth gets a few more moves. Pieces picked by Claude to do it, keeping B-0787's split (more moves than Ben, fewer points): Ruth h1 rook, a2 pawn, a1 rook (10 moves, +62.4); Ben b1 knight, a1 rook, d1 queen (8 moves, +68.9). They share the a1 rook.
+- B-0788 (changed in part by B-0789): Ruth gets a few more moves. Pieces picked by Claude to do it, keeping B-0787's split (more moves than Ben, fewer points): Ruth h1 rook, a2 pawn, a1 rook (10 moves, +62.4); Ben b1 knight, a1 rook, d1 queen (8 moves, +68.9). They share the a1 rook.
+- B-0789: Ruth shares pieces with as many of the squad as possible. Claude's pick to do it: f2 pawn, b1 knight, a1 rook (9 moves, +55.9). She shares with Ahdia, Tess, Ben, Victor, Leah, Ryu, Leta and Diana; not Korede or Bourn. Still more moves and fewer points than Ben (8, +68.9), whose pieces are unchanged. Replaces her three in B-0788, one move fewer than there.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.

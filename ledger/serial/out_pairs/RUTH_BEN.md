@@ -48,6 +48,7 @@ On record between the two themselves: 7 lines from Book 1's pages, 4 from Joe's 
 - B-0362: She leads them to the shuttered Academy to get back to their roots. Joe: "Ruth leads them there to bring them back to their roots, but also to face their demons. It's her showing her leadership when all she's doing is what she feels is the right thing to do. They train."
 - B-0302 (changed in part by B-0304): Ben has the most conservative views on the team. Joe: "Ben's stance is about not destroying the neighborhood. "Protesting is okay, it's an American right" that old yarn. Ben's ex-military so he's got the most conservative views on the team."
 - B-0304: He is tired of the squad's days of protest watch. Joe: "That particular protest didn't get a chance to riot--they were kettled in almost immediately. Ben's point isn't about that particular protest. It should just suggest they've been doing this protest watch for days and he'..."
+- B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 
 ## Book 2, first draft shots
 

@@ -97,11 +97,11 @@ A pair with none may be right: some never meet. Counts are how much is filed, no
 
 | Pair | Book 1 pages | Joe's rulings | Whole squad | Book 2 draft shots | Scenes, Book 1 | Scenes, Book 2 draft | Later books | Old files |
 |---|---|---|---|---|---|---|---|---|
-| [Ruth and Ahdia](RUTH_AHDIA.md) | 85 | 11 | 54 | 3 | 37 | 4 | 4 | 32 |
-| [Ruth and Tess](RUTH_TESS.md) | 12 | 14 | 21 | 13 | 33 | 25 | 0 | 15 |
-| [Ruth and Leah](RUTH_LEAH.md) | 16 | 9 | 17 | 1 | 35 | 22 | 0 | 14 |
-| [Ruth and Victor](RUTH_VICTOR.md) | 6 | 4 | 17 | 1 | 32 | 17 | 0 | 14 |
-| [Ruth and Ben](RUTH_BEN.md) | 7 | 4 | 20 | 2 | 32 | 17 | 0 | 22 |
+| [Ruth and Ahdia](RUTH_AHDIA.md) | 85 | 11 | 55 | 3 | 37 | 4 | 4 | 32 |
+| [Ruth and Tess](RUTH_TESS.md) | 12 | 14 | 22 | 13 | 33 | 25 | 0 | 15 |
+| [Ruth and Leah](RUTH_LEAH.md) | 16 | 9 | 18 | 1 | 35 | 22 | 0 | 14 |
+| [Ruth and Victor](RUTH_VICTOR.md) | 6 | 4 | 18 | 1 | 32 | 17 | 0 | 14 |
+| [Ruth and Ben](RUTH_BEN.md) | 7 | 4 | 21 | 2 | 32 | 17 | 0 | 22 |
 | [Ruth and Ryu](RUTH_RYU.md) | 10 | 7 | 1 | 3 | 9 | 5 | 0 | 8 |
 | [Ruth and Diana](RUTH_DIANA.md) | 0 | 1 | 3 | 0 | 0 | 0 | 1 | 3 |
 | [Ruth and Leta](RUTH_LETA.md) | 0 | 3 | 1 | 0 | 0 | 0 | 0 | 0 |

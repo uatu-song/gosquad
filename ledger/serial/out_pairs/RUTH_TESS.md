@@ -62,6 +62,7 @@ On record between the two themselves: 12 lines from Book 1's pages, 14 from Joe'
 - B-0362: She leads them to the shuttered Academy to get back to their roots. Joe: "Ruth leads them there to bring them back to their roots, but also to face their demons. It's her showing her leadership when all she's doing is what she feels is the right thing to do. They train."
 - B-0114: Suspicion for the shooting is drawn to Tess (red herring); no one on the squad believes it (B-0380). Joe: "The squad member most likely to be considered a suspect is Tess because of her usage of the drones for teleportation. So if we can manage to initially draw some suspicion to her, that would be just fun to do. Also useful..."
 - B-0488 (changed in part by B-0489): Her final act is bringing the squad back together. Joe: "Tess' final act before the end is coalescing the squad back together."
+- B-0789: In Book 3 her chess pieces are shared with as many of the squad as possible. Joe: "try to have her share with as many of the squad as possible"
 
 ## Book 2, first draft shots
 

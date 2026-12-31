@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (8)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 510-1.3.r00.900.006 | B-0756, for the Book 3 test run only, not the book | Ruled | In move 2 the Secretary of Defense is reacting to what Tess, Ruth and the rest of the Go Squad did the night before. He knows about it and is strategizing. The move is a phone call, or the start of him setting things in motion in response. | Ruth Carter, Tess Whitford, The Secretary of Defense |
 | 510-1.3.r00.900.007 | B-0775 | Ruled | Diana stays on the board in Book 3. She has been watching the squad from the shadows since Book 2 and even intervening without anyone's knowledge. Her moves can be impactful, mysterious, and add to the eventual final reveal. SETUP: her unseen moves. PAYOFF: the final reveal. | Diana (Ahdia Prime) |
 | 510-1.3.r00.900.008 | B-0786 | Ruled | Victor quits Go Squad by the end of Book 3. It is an end state: it can happen whether or not a mix of pieces shows it. | Victor Hernandez |
+| 510-1.3.r00.900.009 | B-0789 | Ruled | Ruth shares pieces with as many of the squad as possible. Claude's pick to do it: f2 pawn, b1 knight, a1 rook (9 moves, +55.9). She shares with Ahdia, Tess, Ben, Victor, Leah, Ryu, Leta and Diana; not Korede or Bourn. Still more moves and fewer points than Ben (8, +68.9), whose pieces are unchanged. Replaces her three in B-0788, one move fewer than there. | Ruth Carter |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 
