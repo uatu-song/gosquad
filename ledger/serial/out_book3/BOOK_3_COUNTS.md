@@ -1,7 +1,7 @@
 # Book 3 so far: rulings only
 
 - No pages and no beats of Book 3 exist, so nothing here is a page count or a shot count.
-- Rulings coded: 159 in force, filed under Book 3. 0 replaced.
+- Rulings coded: 166 in force, filed under Book 3. 0 replaced.
 - Filed elsewhere and naming Book 3: 22, listed below and not counted.
 - Rulings for the whole series apply here too. They are numbered once, in Book 2's files; the last column says how many name each thing.
 - Planning files and chess games are not coded.
@@ -15,19 +15,19 @@
 |---|---|---|---|---|
 | 100-1 | Firas Bacchus | 1 |  | 4 |
 | 100-2 | Ruth Carter | 17 | 5 | 8 |
-| 100-12 | Ahdia Bacchus | 39 | 8 | 48 |
+| 100-12 | Ahdia Bacchus | 40 | 8 | 48 |
 | 100-16 | Ben Bukowski | 6 | 1 |  |
 | 100-19 | Tess Whitford | 36 | 2 | 5 |
 | 100-20 | Victor Hernandez | 11 | 2 | 1 |
-| 100-21 | Leah Turner | 7 | 4 | 3 |
+| 100-21 | Leah Turner | 9 | 4 | 3 |
 | 100-22 | Dr. Jericho | 1 |  | 20 |
 | 100-23 | Harding Kain | 7 | 2 | 12 |
 | 100-32 | Chief John Whitford | 8 | 1 | 1 |
-| 100-55 | Director Harriet Bourn | 1 |  | 2 |
-| 100-66 | Dr. Ryu Matsuda | 3 | 1 | 8 |
+| 100-55 | Director Harriet Bourn | 3 |  | 2 |
+| 100-66 | Dr. Ryu Matsuda | 5 | 1 | 8 |
 | 100-76 | The Secretary of Defense | 8 |  | 1 |
-| 100-P1 | Korede Owolowo | 7 | 4 | 5 |
-| 100-P2 | Leta Owolowo | 10 | 7 | 4 |
+| 100-P1 | Korede Owolowo | 10 | 4 | 6 |
+| 100-P2 | Leta Owolowo | 12 | 7 | 4 |
 | 100-P6 | Geneva Windrow | 1 | 1 | 25 |
 | 100-P8 | Officer Webb | 3 |  |  |
 | 100-P9 | Diana (Ahdia Prime) | 11 |  | 19 |
@@ -47,7 +47,7 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 195-8 | Bellatrix | 1 |  | 41 |
-| 195-P4 | Eidolon | 1 | 3 | 21 |
+| 195-P4 | Eidolon | 2 | 3 | 21 |
 
 ## 210 Tech: FAERIS and its parts
 
@@ -67,7 +67,13 @@
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
 | 240-P6 | The truck full of ordnance | 2 |  |  |
-| 240-P7 | Leah's old Beetle | 1 |  |  |
+| 240-P7 | Leah's old Beetle | 2 |  |  |
+
+## 250 Tech: surveillance and communications
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 250-P4 | The penthouse TV | 1 |  |  |
 
 ## 311 Props, weapons: firearms and launchers
 
@@ -79,7 +85,7 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 410-1 | Caledonia |  | 1 |  |
+| 410-1 | Caledonia | 1 | 1 |  |
 | 410-27 | The community center, Old Caledonia | 4 |  |  |
 | 410-P22 | The arena parking structure | 1 |  |  |
 | 410-P25 | The courthouse | 3 |  |  |
@@ -89,19 +95,25 @@
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 420-2 | Ahdia's penthouse | 13 |  | 2 |
+| 420-2 | Ahdia's penthouse | 14 |  | 2 |
 
 ## 460 Places: outside Caledonia
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 460-P1 | Exile Island | 10 |  | 7 |
+| 460-P1 | Exile Island | 11 |  | 7 |
 
 ## 510 Organizations: squad and community
 
 | Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
 |---|---|---|---|---|
-| 510-1 | The Go Squad | 15 | 3 | 10 |
+| 510-1 | The Go Squad | 16 | 3 | 10 |
+
+## 520 Organizations: police, military, government
+
+| Code | Name | Rulings | Filed elsewhere, naming this book | Series rulings |
+|---|---|---|---|---|
+| 520-5 | CADENS | 2 |  | 19 |
 
 ## 610 Abilities: powers
 
@@ -124,6 +136,7 @@
 | 710-P47 | Ahdia and Firas | 1 |  |  |
 | 710-P53 | Ahdia tries to take Kain and gets a decoy | 3 | 1 |  |
 | 710-P54 | Kain suddenly escalates |  | 1 |  |
+| 710-P72 | Leah is rounded up and held | 1 |  |  |
 | 710-P101 | "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order | 3 |  | 1 |
 
 ## 720 Story: secrets
@@ -149,6 +162,7 @@
 | 740-P3 | Yasser Arafat | 1 |  |  |
 | 740-P4 | Saddam Hussein | 1 |  |  |
 | 740-P5 | Page Six | 1 |  |  |
+| 740-P6 | Chainsaw Man | 1 |  |  |
 
 ## 810 Themes
 
@@ -297,8 +311,15 @@
 - B-0830: Two lines of Joe's for move 5, squad at the strip club: "I thought you were a dancer." "That was just for Page Six, for dad." Speakers read by Claude as Ahdia, then Tess.
 - B-0831: Victor does not snap at Leah. The players' invention of him snapping at her at the penthouse, telling Korede he bit her head off, and the missed apology at the curb is out of moves 2, 3 and 4, squad.
 - B-0832: Leah was at the community center all along, having come with Victor from the penthouse meeting. She does community service work (Joe: 'idk') while she lets the boys talk in move 3, squad. Then she is all done, ready to go, and offers Korede a ride (move 4, squad). Replaces her appearing at the center in B-0826.
-- B-0833: The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
+- B-0833 (changed in part by B-0836): The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
 - B-0834: Move 4 stands because it passed. A half-move that passes the board moves on without waiting for Joe to clear it; Joe reads it and changes what they want. The next one is put on deck as Joe moves to each.
+- B-0835: Move 6, squad: Leah, coming from her moment with Leta and Korede, in her Beetle driving. A maybe of Joe's: she is feeling PTSD from being detained and abused, which Joe calls legitimate. How it ties to Eidolon is left to the agent to try.
+- B-0836 (changed in part by B-0837): Joe thinks the chess game potentially isn't the strongest in the beginning, but sees real opportunity to succeed in the slice-of-life aspect of the opening, kind of like Chainsaw Man scenes.
+- B-0837 (changed in part by B-0838): The slower opening scenes of Book 3 are a chance to get to know Caledonia, the city, more.
+- B-0838: The weirdness of the chapter 2 dictator reality show should carry for at least a few chapters, held up by the personal lives of the heroes, who have been nothing more than costumes for two prior books.
+- B-0839 (changed in part by B-0840): Claude's idea for move 7, squad of tying Korede to Ryu and Bourn through a CADENS youth program flyer is rejected.
+- B-0840: Joe's reason for rejecting the CADENS youth program flyer: CADENS is a spy agency. It has no public programs, flyers or tours for outsiders.
+- B-0842: Setting for move 7, squad (7 d3). Korede needs a place to stay: no parents, it is just him and Leta. Leah, who lives at the penthouse, invites him when they are last together to come over whenever he wants. He takes her up on it sooner than she expects and no one is home. The TV won't play anything but is blinking or signaling. He fixes it, and it is Bourn and Ryu expecting Ahdia. An awkward moment built for cringe and laughs, which also continues seeding Korede's Go Squad membership, not in this book, longer down the line.
 - AR-0804: Opens with her telling of the secret campaign and how she came to the island.
 - AR-0805: Reveals she tried to take Kain and he melted: a clone, one of countless decoys.
 - AR-0806: Ends in desperation, trying to outrun light to travel in time; knocked down at the last instant by herself, Ahdia-Prime.
@@ -398,7 +419,7 @@ About method, tone or the book as a whole.
 - B-0794 (changed in part by B-0802): The test run's scene for move 1 does not stand in the actual run ('It can, but I'm doing it clean'). Once a move is written, the next one starts while Joe works on it.
 - B-0802 (changed in part by B-0813): The thread Joe is in works one move at a time with him and runs nothing ahead while he is on a move. Replaces the part of B-0794 that had the next move started in the same thread.
 - B-0813: While Joe is on a move, the next two are prepared in the background. Claude's reading, told to Joe: the next two unwritten half-moves (both halves of move 3 while Joe is on move 2).
-- B-0833: The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
+- B-0833 (changed in part by B-0836): The first seven moves or so of Book 3, before conflict starts, are slice of life: slowing down for personal vignettes of the team. Joe: probably a good idea, and it means that when conflict does break the ice, it has to be good.
 - B-0834: Move 4 stands because it passed. A half-move that passes the board moves on without waiting for Joe to clear it; Joe reads it and changes what they want. The next one is put on deck as Joe moves to each.
 
 ## Entries that only record beats being proposed, not counted

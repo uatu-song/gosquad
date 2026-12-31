@@ -243,6 +243,7 @@ On record between the two themselves: 85 lines from Book 1's pages, 11 from Joe'
 
 - (not ratified) RUN move 2, squad, sentence 1: Ruth Carter makes her tell the rest
 - (not ratified) RUN move 2, squad, sentence 8: Ruth Carter holds the months of "Fine" against her
+- (not ratified) RUN move 5, squad, sentence 3: Ruth Carter told her what Leta did at the march
 
 ## The old 19-chapter Book 2 draft, since set aside
 

@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (15)
+## Rulings (16)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 510-1.3.r00.900.013 | B-0816, holding idea | Ruled | An idea of Joe's, not yet a decision and not to be written now: chapter 2 of Book 3 is a screenplay transcription of the Exile Island episode the squad is watching together. | Exile Island |
 | 510-1.3.r00.900.014 | B-0823, changed in part by B-0824 | Ruled | The squad backs Tess by being the family she wants, not the family she has. Tess is not going to dinner and is not even answering her father. She wants nothing to do with him; the only thing she does with him is try to gather intel, and even that she doesn't want to do. Victor's roof plan, invented by a player, is out (Claude's reading, told to Joe), as is any scheme built on her going near her father. | Tess Whitford, Chief John Whitford, Team and chosen family |
 | 510-1.3.r00.900.015 | B-0826, changed in part by B-0832 | Ruled | Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed. | Leah Turner, Leta Owolowo, Korede Owolowo, Victor Hernandez, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Leah's old Beetle |
+| 510-1.3.r00.900.016 | B-0842 | Ruled | Setting for move 7, squad (7 d3). Korede needs a place to stay: no parents, it is just him and Leta. Leah, who lives at the penthouse, invites him when they are last together to come over whenever he wants. He takes her up on it sooner than she expects and no one is home. The TV won't play anything but is blinking or signaling. He fixes it, and it is Bourn and Ryu expecting Ahdia. An awkward moment built for cringe and laughs, which also continues seeding Korede's Go Squad membership, not in this book, longer down the line. | Korede Owolowo, Ahdia Bacchus, Ahdia's penthouse, Leah Turner, Director Harriet Bourn, Dr. Ryu Matsuda, Leta Owolowo, The penthouse TV |
 
 ## Filed elsewhere and naming Book 3 (3, not counted here)
 

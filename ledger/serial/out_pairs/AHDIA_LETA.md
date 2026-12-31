@@ -6,3 +6,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 
 - B-0396: She does not know who they are. Joe: "maintain that Leta and Korede do not know about their Go Squad identities. Leta's motivation is to get Intel that could be useful for the protest organizing."
 
+## Book 3, the actual run so far. Not counted until Book 3 is laid out
+
+- (not ratified) RUN move 5, squad, sentence 3: Ahdia Bacchus would trust anyone who does that for a stranger
+

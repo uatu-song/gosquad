@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (7)
+## Rulings (9)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,6 +13,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-21.3.r00.900.005 | B-0826, changed in part by B-0832 | Ruled | Move 4, squad follows Victor's talk with Korede. Leah appears, says she is going to "save him from Victor", and asks if he needs a ride anywhere. She drives a shitty old Beetle; Victor's joke is something about out of the frying pan, into the emissions violation. Korede asks her to drive him to Leta (Claude's reading of 'he asks to drive her to Leta'), who is somewhere a protest organizer would be. When they get there Leta hints that she remembers; Korede is none the wiser. What she remembers is read by Claude as the squad's faces from the unmasking, told to Joe and not confirmed. | Leta Owolowo, Korede Owolowo, Victor Hernandez, The Go Squad, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Leah's old Beetle |
 | 100-21.3.r00.900.006 | B-0831 | Ruled | Victor does not snap at Leah. The players' invention of him snapping at her at the penthouse, telling Korede he bit her head off, and the missed apology at the curb is out of moves 2, 3 and 4, squad. | Victor Hernandez, Ahdia's penthouse, Korede Owolowo |
 | 100-21.3.r00.900.007 | B-0832 | Ruled | Leah was at the community center all along, having come with Victor from the penthouse meeting. She does community service work (Joe: 'idk') while she lets the boys talk in move 3, squad. Then she is all done, ready to go, and offers Korede a ride (move 4, squad). Replaces her appearing at the center in B-0826. | Victor Hernandez, Korede Owolowo, Ahdia's penthouse, The community center, Old Caledonia |
+| 100-21.3.r00.900.008 | B-0835 | Ruled | Move 6, squad: Leah, coming from her moment with Leta and Korede, in her Beetle driving. A maybe of Joe's: she is feeling PTSD from being detained and abused, which Joe calls legitimate. How it ties to Eidolon is left to the agent to try. | Eidolon, Korede Owolowo, Leta Owolowo, Leah is rounded up and held, Leah's old Beetle |
+| 100-21.3.r00.900.009 | B-0842 | Ruled | Setting for move 7, squad (7 d3). Korede needs a place to stay: no parents, it is just him and Leta. Leah, who lives at the penthouse, invites him when they are last together to come over whenever he wants. He takes her up on it sooner than she expects and no one is home. The TV won't play anything but is blinking or signaling. He fixes it, and it is Bourn and Ryu expecting Ahdia. An awkward moment built for cringe and laughs, which also continues seeding Korede's Go Squad membership, not in this book, longer down the line. | Korede Owolowo, Ahdia Bacchus, The Go Squad, Ahdia's penthouse, Director Harriet Bourn, Dr. Ryu Matsuda, Leta Owolowo, The penthouse TV |
 
 ## Filed elsewhere and naming Book 3 (4, not counted here)
 

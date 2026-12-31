@@ -52,6 +52,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 10 from Joe's
 - (not ratified) RUN move 1, squad, sentence 1: Tess Whitford shares the apartment; they were both at the protest
 - (not ratified) RUN move 1, squad, sentence 1: Leta Owolowo out working the night Tess sits alone
 - (not ratified) RUN move 1, squad, sentence 3: Tess Whitford wonders what she saw when Tess unmasked near her
+- (not ratified) RUN move 5, squad, sentence 4: Tess Whitford afraid she knows about the lie
 
 ## The Book 3 test run only. NOT the book, not counted
 

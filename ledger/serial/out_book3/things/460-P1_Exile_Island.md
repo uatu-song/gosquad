@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (10)
+## Rulings (11)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -14,7 +14,8 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 460-P1.3.r00.900.006 | B-0817, changed in part by B-0818, holding idea | Ruled | At the penthouse meeting Ben shows no reaction to what Ahdia did. It could be that he actually agrees with her and thinks he would maybe do the same or more in her shoes. Joe's 'could be', so a likely reading and not locked. | Ben Bukowski, Ahdia Bacchus, Ahdia's penthouse |
 | 460-P1.3.r00.900.007 | B-0820 | Ruled | After the penthouse meeting Ruth talks to Ben: "What's on your mind, Ben?" He shrugs. She presses him. He says something like: do you know how many times in the sticks we would talk about what we would do to get within two miles of Arafat or Saddam with a Barrett and a good spotter? In Ben's opinion the dictators on the island are getting off easy. Joe's message as last edited; replaces B-0819's wording. | Ben Bukowski, Ruth Carter, Ahdia's penthouse, The disappearing dictators, Yasser Arafat, Saddam Hussein, Barrett rifle, in Ben's line |
 | 460-P1.3.r00.900.008 | B-0821 | Ruled | At the penthouse meeting it makes sense that the team focuses on Ahdia's lying and not on the ethics of what she did. The island's camera crew: she is using FAERIS' field adaptive capabilities in unconventional ways. Whether she explains that in the scene is not ruled; Joe asked whether she does, and in the draft she does not. | Ahdia Bacchus, Ahdia's penthouse, FAERIS, FAERIS's field adaptive abilities (limited range) |
-| 460-P1.3.r00.900.009 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Ahdia Bacchus |
-| 460-P1.3.r00.900.010 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Ahdia Bacchus, Kain has copies of himself |
+| 460-P1.3.r00.900.009 | B-0838 | Ruled | The weirdness of the chapter 2 dictator reality show should carry for at least a few chapters, held up by the personal lives of the heroes, who have been nothing more than costumes for two prior books. |  |
+| 460-P1.3.r00.900.010 | AR-0804 | Ruled | Opens with her telling of the secret campaign and how she came to the island. | Ahdia Bacchus |
+| 460-P1.3.r00.900.011 | K-0506 | Ruled | CHR-AHDIA: knows. She saw one melt on the island; she tells it in Book 3. | Ahdia Bacchus, Kain has copies of himself |
 
 7 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

@@ -112,6 +112,16 @@ On record between the two themselves: 8 lines from Book 1's pages, 3 from Joe's 
 
 - (not ratified) RUN move 2, squad, sentence 8: Tess Whitford defends her a little: she did the same thing, and Ruth got hurt
 - (not ratified) RUN move 2, squad, sentence 8: Tess Whitford defends her a little
+- (not ratified) RUN move 5, squad, sentence 2: Ahdia Bacchus "I thought you were a dancer." (Joe's line; who says it is Claude's reading)
+- (not ratified) RUN move 5, squad, sentence 2: Tess Whitford "That was just for Page Six, for dad." (Joe's line; who says it is Claude's reading)
+- (not ratified) RUN move 5, squad, sentence 3: Ahdia Bacchus says thank you, and asks about Leta
+- (not ratified) RUN move 5, squad, sentence 5: Ahdia Bacchus says it stung that Tess stood up for her and still didn't believe her
+- (not ratified) RUN move 5, squad, sentence 5: Tess Whitford still doesn't believe her; is sorry it stung and doesn't take it back
+- (not ratified) RUN move 5, squad, sentence 6: Tess Whitford asks about her hands
+- (not ratified) RUN move 5, squad, sentence 6: Ahdia Bacchus "Fine"
+- (not ratified) RUN move 5, squad, sentence 6: Tess Whitford doesn't believe "Fine" either
+- (not ratified) RUN move 5, squad, sentence 7: Tess Whitford puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID
+- (not ratified) RUN move 5, squad, sentence 7: Tess Whitford covers the lens for her
 
 ## The Book 3 test run only. NOT the book, not counted
 

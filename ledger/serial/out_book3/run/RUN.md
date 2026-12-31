@@ -322,7 +322,7 @@ Story time T5.2920.030 (provisional, not on the timeline). Cleared: passed the b
 2. He implies that masked terrorists using CADENS equipment is a reason to shut it before he leaves office. He means to hint, and as good as announces it.
    Known by: Secretary of Defense, Bourn.
 3. Bourn confirms nothing and asks for it in writing. He won't. She asks how many were hurt, and he hears that the crowd troubles her too. Mack is in the room and hears it all.
-   Known by: Secretary of Defense, Bourn.
+   Known by: Secretary of Defense, Bourn, Mack.
 4. He's struck by what fear did to thousands of people with nobody giving an order. He thinks it was a crowd panicking.
    Known by: Secretary of Defense.
 
@@ -340,7 +340,131 @@ Story time T5.2920.030 (provisional, not on the timeline). Cleared: passed the b
 | 100-76.3.p04.240.002 | The Secretary of Defense | Mind | struck by what fear did to thousands of people with nobody giving an order; thinks it was a crowd panicking |  |
 | 100-76.3.p04.200.001 | The Secretary of Defense | Fact | doesn't know Eidolon exists | 195-P4 Eidolon |
 
+## Move 5, squad: cleared, not ratified
+
+Story time T5.2910.040 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; a night after the penthouse meeting, the exact night isn't stated.
+
+1. The strip club, at night, with Tess on the door. Ahdia turns up in a coat and slippers, and people stare. Her hands shake until she gets them into her pockets.
+   Known by: Ahdia, Tess.
+2. "I thought you were a dancer." "That was just for Page Six, for dad."
+   Known by: Ahdia, Tess.
+3. Ahdia has come to say thank you, and asks about Leta. Ruth told her what Leta did at the march. Anyone who does that for a stranger is someone she'd trust.
+   Known by: Ahdia, Tess.
+4. Tess doesn't know what Leta saw, and hasn't asked. Ahdia takes it for fear of being caught. It isn't. Tess is scared Leta already knows she's been lied to, and is waiting to see if she'll say so.
+   Known by: Ahdia, Tess.
+5. Ahdia says it stung that Tess stood up for her and still didn't believe her. Tess still doesn't. She's sorry it stung, and doesn't take it back.
+   Known by: Ahdia, Tess.
+6. Tess asks about her hands. "Fine," Ahdia says. Tess doesn't believe that either.
+   Known by: Ahdia, Tess.
+7. Customers come up, one filming Ahdia's slippers. Tess puts her palm over the lens and asks for ID.
+   Known by: Ahdia, Tess.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-19.3.p05.100.003 | Tess Whitford | On the page | on the door of the strip club, at night | 410-P27 The strip club where Tess works |
+| 100-12.3.p05.100.002 | Ahdia Bacchus | On the page | turns up at the strip club in a coat and slippers | 410-P27 The strip club where Tess works |
+| 100-12.3.p05.230.001 | Ahdia Bacchus | Body | her hands shake until she gets them into her pockets |  |
+| 100-12.3.p05.600.004 | Ahdia Bacchus | Acts | "I thought you were a dancer." (Joe's line; who says it is Claude's reading) | 100-19 Tess Whitford |
+| 100-19.3.p05.600.007 | Tess Whitford | Acts | "That was just for Page Six, for dad." (Joe's line; who says it is Claude's reading) | 100-12 Ahdia Bacchus |
+| 740-P5.3.p05.100.001 | Page Six | On the page | named in Tess's line | 100-19 Tess Whitford |
+| 100-19.3.p05.200.003 | Tess Whitford | Fact | the dancing was only for Page Six, for him | 100-32 Chief John Whitford |
+| 100-12.3.p05.600.005 | Ahdia Bacchus | Acts | says thank you, and asks about Leta | 100-19 Tess Whitford |
+| 100-12.3.p05.620.011 | Ahdia Bacchus | Knows | Ruth told her what Leta did at the march | 100-P2 Leta Owolowo |
+| 100-2.3.p05.600.007 | Ruth Carter | Acts | told her what Leta did at the march | 100-12 Ahdia Bacchus |
+| 100-12.3.p05.500.003 | Ahdia Bacchus | Relationship | would trust anyone who does that for a stranger | 100-P2 Leta Owolowo |
+| 100-19.3.p05.200.004 | Tess Whitford | Fact | doesn't know what Leta saw, and hasn't asked | 100-P2 Leta Owolowo |
+| 100-19.3.p05.240.004 | Tess Whitford | Mind | scared Leta already knows she's been lied to and is waiting to see if she'll say so | 100-P2 Leta Owolowo |
+| 100-19.3.p05.500.007 | Tess Whitford | Relationship | afraid she knows about the lie | 100-P2 Leta Owolowo |
+| 100-12.3.p05.200.001 | Ahdia Bacchus | Fact | takes it, wrongly, for fear of being caught | 100-19 Tess Whitford |
+| 100-12.3.p05.600.006 | Ahdia Bacchus | Acts | says it stung that Tess stood up for her and still didn't believe her | 100-19 Tess Whitford |
+| 100-19.3.p05.500.008 | Tess Whitford | Relationship | still doesn't believe her; is sorry it stung and doesn't take it back | 100-12 Ahdia Bacchus |
+| 100-19.3.p05.600.008 | Tess Whitford | Acts | asks about her hands | 100-12 Ahdia Bacchus |
+| 100-12.3.p05.600.007 | Ahdia Bacchus | Acts | "Fine" | 100-19 Tess Whitford |
+| 100-19.3.p05.500.009 | Tess Whitford | Relationship | doesn't believe "Fine" either | 100-12 Ahdia Bacchus |
+| 100-19.3.p05.600.009 | Tess Whitford | Acts | puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID | 100-12 Ahdia Bacchus |
+| 100-19.3.p05.500.010 | Tess Whitford | Relationship | covers the lens for her | 100-12 Ahdia Bacchus |
+
+## Move 5, villains: cleared, not ratified
+
+Story time T5.2910.045 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; as Tess says what she's afraid of at the club door.
+
+1. Eidolon feels one fear, already there, get smaller. He doesn't turn it up. He draws back a little and keeps his attention on it.
+   Known by: Eidolon.
+2. He can't tell whose it is, what it's about, or what shrank it.
+   Known by: Eidolon.
+3. Tess feels the night ease a little, and puts it down to having said it out loud. She's right. Nobody knows he was near.
+   Known by: Tess.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 195-P4.3.p05.240.001 | Eidolon | Mind | feels one fear, already there, get smaller |  |
+| 195-P4.3.p05.600.001 | Eidolon | Acts | doesn't turn it up; draws back a little and keeps his attention on it |  |
+| 195-P4.3.p05.200.001 | Eidolon | Fact | can't tell whose fear it is, what it's about, or what shrank it | 100-19 Tess Whitford |
+| 100-19.3.p05.240.005 | Tess Whitford | Mind | the night eases a little; she puts it down to having said it out loud, and she's right |  |
+| 100-19.3.p05.200.005 | Tess Whitford | Fact | nobody knows he was near | 195-P4 Eidolon |
+
+## Move 6, squad: cleared, not ratified
+
+Story time T5.2910.035 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; the same evening, after the church hall.
+
+1. The same evening, after the church hall. Leah drives off alone and stops at a red light behind an idling bus. The exhaust comes up through the rust hole, and she's back in the arena, waiting for the punch, with her wrists together on the wheel as if they were tied.
+   Known by: Leah.
+2. The light goes green, her bad knee gives, and the car stalls. Somebody honks. Her phone is down in her shoe, where she had it the day she was arrested, and she doesn't remember putting it there.
+   Known by: Leah.
+3. She pulls one hand off the wheel, then the other, and cranks the window down. Eidolon let go, so nobody is turning this up in her. This one's hers.
+   Known by: Leah.
+4. The horn goes again, and she says "Your mom" to an empty car. This time nobody hits her.
+   Known by: Leah.
+5. Victor would come if she called, and that's a comfort. She doesn't call. The last time she called for help, it rang and rang.
+   Known by: Leah.
+6. She's braced for the three tries the Beetle always needs. It catches on the first. She pats the dash, drives on and never thinks about it again.
+   Known by: Diana.
+7. At the next light the phone is still in her shoe. She leaves it there.
+   Known by: Leah.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 100-21.3.p06.100.004 | Leah Turner | On the page | driving off alone, stopped at a red light behind an idling bus | 240-P7 Leah's old Beetle |
+| 240-P7.3.p06.100.002 | Leah's old Beetle | On the page | exhaust comes up through the rust hole |  |
+| 100-21.3.p06.240.001 | Leah Turner | Mind | she's back in the arena, waiting for the punch, wrists together on the wheel as if tied | 100-P31 The cop who takes Leah's phone and punches her |
+| 410-P22.3.p06.100.001 | The arena parking structure | On the page | in her flashback | 100-21 Leah Turner |
+| 100-21.3.p06.230.001 | Leah Turner | Body | her bad knee gives and the car stalls | 240-P7 Leah's old Beetle |
+| 330-21.3.p06.100.001 | Leah's phone | On the page | down in her shoe, where she had it the day she was arrested; she doesn't remember putting it there | 100-21 Leah Turner |
+| 100-21.3.p06.600.007 | Leah Turner | Acts | pulls one hand off the wheel, then the other, and cranks the window down | 240-P7 Leah's old Beetle |
+| 100-21.3.p06.200.001 | Leah Turner | Fact | nobody is turning this fear up in her; this one is hers | 195-P4 Eidolon |
+| 100-21.3.p06.600.008 | Leah Turner | Acts | says "Your mom" to an empty car, what she said to the cop before he hit her in Book 2 | 100-P31 The cop who takes Leah's phone and punches her |
+| 100-21.3.p06.500.004 | Leah Turner | Relationship | he would come if she called, and that's a comfort; she doesn't call | 100-20 Victor Hernandez |
+| 100-21.3.p06.240.002 | Leah Turner | Mind | the last time she called for help, it rang and rang | 100-12 Ahdia Bacchus |
+| 100-21.3.p06.500.005 | Leah Turner | Relationship | her last call for help, to her, went unanswered | 100-12 Ahdia Bacchus |
+| 240-P7.3.p06.200.002 | Leah's old Beetle | Fact | always needs three tries to start; this time it catches on the first |  |
+| 100-21.3.p06.600.009 | Leah Turner | Acts | pats the dash, drives on and never thinks about it again | 240-P7 Leah's old Beetle |
+| 100-P9.3.p06.600.001 | Diana (Ahdia Prime) | Acts | makes the car start first try, within yards of Leah; the page doesn't show it and no other character knows | 100-21 Leah Turner |
+| 100-P9.3.p06.500.001 | Diana (Ahdia Prime) | Relationship | helps her in secret | 100-21 Leah Turner |
+| 100-21.3.p06.600.010 | Leah Turner | Acts | finds the phone still in her shoe and leaves it there | 330-21 Leah's phone |
+
+## Move 6, villains: cleared, not ratified
+
+Story time T5.2920.040 (provisional, not on the timeline). Cleared: passed the board (B-0834), not ratified; a night or two after Tess and Ahdia talk at the club door.
+
+1. A night or two after Tess and Ahdia talk at the club door. Eidolon feels another fear within reach, one somebody put there on purpose. It's Leah's, from the arena. He doesn't know whose it is.
+   Known by: Eidolon.
+2. He could turn it up. He doesn't. He goes still, and stops feeding. In the cage he refused too, and she waited him out until he fed. Nobody is waiting him out now.
+   Known by: Eidolon.
+3. He's disgusted by whoever makes fear on purpose to use people. He doesn't know the Secretary exists.
+   Known by: Eidolon.
+4. It leaves him hungry, and smaller than he was. Nobody feels him go.
+   Known by: Eidolon.
+
+| Code | Who | What kind | What | With |
+|---|---|---|---|---|
+| 195-P4.3.p06.620.003 | Eidolon | Knows | feels another fear within reach that somebody put there on purpose | 100-21 Leah Turner |
+| 195-P4.3.p06.200.002 | Eidolon | Fact | doesn't know the fear is Leah's, from the arena | 100-21 Leah Turner |
+| 195-P4.3.p06.600.002 | Eidolon | Acts | could turn the fear up and doesn't; goes still and stops feeding | 100-21 Leah Turner |
+| 195-P4.3.p06.620.004 | Eidolon | Knows | in the cage he refused too, and Bellatrix waited him out until he fed | 195-8 Bellatrix |
+| 195-P4.3.p06.240.002 | Eidolon | Mind | disgusted by whoever makes fear on purpose to use people |  |
+| 195-P4.3.p06.200.003 | Eidolon | Fact | doesn't know the Secretary exists | 100-76 The Secretary of Defense |
+| 195-P4.3.p06.230.001 | Eidolon | Body | left hungry, and smaller than he was |  |
+| 195-P4.3.p06.200.004 | Eidolon | Fact | nobody feels him go |  |
+
 ## Not coded
 
-- Move 5, squad: written, not coded yet (coded when the Book 3 thread sends it).
-- Move 5, villains: written, not coded yet (coded when the Book 3 thread sends it).

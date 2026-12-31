@@ -19,6 +19,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 0 from Joe's 
 ## Later books, NOT yet true at the end of Book 2
 
 - [Book 4] [the squad] B-0107 (series): He eventually joins, not in Book 2 and not in the book after it. Joe: "He's not the main character. He's a developing one. He will eventually join the squad, not even in the next book."
+- [Book 3] [the squad] B-0842: The TV call keeps seeding his joining the squad, not in this book, longer down the line. Joe: "How about: Korede needs a place to stay (no parents, it's just the two of them). Leah, who lives at the penthouse, invites him to come over whenever he wants when they're last together, he's welcome. He takes her up on i..."
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

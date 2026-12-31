@@ -22,3 +22,7 @@ B-0823 teamfirst -victor
 B-0826 -ryulift
 B-0832 -ryulift
 B-0830 whitford
+B-0838 exile
+B-0842 penttv
+B-0835 beetle
+B-0841 -ahdia -mcc

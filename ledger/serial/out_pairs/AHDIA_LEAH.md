@@ -109,6 +109,7 @@ On record between the two themselves: 4 lines from Book 1's pages, 9 from Joe's 
 
 - (not ratified) RUN move 2, squad, sentence 5: Leah Turner says, as settled, that Ahdia sent them to the arena for her
 - (not ratified) RUN move 2, squad, sentence 5: Leah Turner believed Ahdia sent help for her; learns Ahdia won't claim it
+- (not ratified) RUN move 6, squad, sentence 5: Leah Turner her last call for help, to her, went unanswered
 
 ## Old planning files. Many are out of date; no ruling of Joe's stands behind them
 

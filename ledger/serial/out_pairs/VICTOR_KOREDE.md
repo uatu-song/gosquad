@@ -33,6 +33,7 @@ On record between the two themselves: 0 lines from Book 1's pages, 3 from Joe's 
 - [Book 3] B-0814 (changed in part by B-0815): Victor goes back to the community center and Korede is there waiting to talk to him. Joe: "Victor goes back to the community center. Korede is there waiting for him to talk."
 - [Book 3] B-0815: That talk can be the start of a mentoring relationship between them. Joe: "this can be the start of a mentoring relationship between them"
 - [Book 3] B-0826 (changed in part by B-0832): Leah finds the two of them talking. Joe: "Let's say because the move before had Victor talking to Korede, Leah appears and says she's going to "save him from Victor" and asks if he needs a ride anywhere. She drives a shitty old Beetle so Victor's joke is somethi..."
+- [Book 3] [the squad] B-0842: The TV call keeps seeding his joining the squad, not in this book, longer down the line. Joe: "How about: Korede needs a place to stay (no parents, it's just the two of them). Leah, who lives at the penthouse, invites him to come over whenever he wants when they're last together, he's welcome. He takes her up on i..."
 
 ## Book 3, the actual run so far. Not counted until Book 3 is laid out
 

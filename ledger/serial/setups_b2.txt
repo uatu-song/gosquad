@@ -512,6 +512,7 @@ R M19:13 She knows two things she cannot say how she knows
 R B-0800@3 Tess wonders what Leta saw when she unmasked near her
 R B-0826@3 Leta hints that she remembers ## Joe: she doesn't come out and say it but she hints at it; Leah catches it and Korede does not
 P* B-0108@3 at least who Tess is, when his sister Leta dies in Book 3
+S* B-0842@3 continues seeding Korede's Go Squad membership
 P* B-0107@later He will eventually join the squad
 = isaiahkilling
 J B-0135 "Officer Webb is the killer and he's the one who kills Leta"

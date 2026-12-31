@@ -84,7 +84,7 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r00.880.002 | ruling B-0570 | Holds piece | second piece: his sister; hers stands at the end, where Joe brings him back beside her. | Book 2: White's g-pawn |
 | 100-P1.2.r00.880.003 | ruling B-0570 | Holds piece | third piece: Tess pulls him from the pile, and he is her date to the ball. (Corrected: the first pass has the ball at move 15, where this rook does not move; it takes the secret at 23, when the ball line clicks.) THIN. | Book 2: White's king's rook |
 
-## Rulings (52)
+## Rulings (53)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -138,5 +138,6 @@ Beats and rulings, not finished pages.
 | 100-P1.2.r24.900.048 | B-0643 | Ruled | At 24 Tess, Victor and Ben leave the Academy for the courthouse vigil (B-0636), not a march: that is where the crowd is, and where Tess left Leta and Korede that morning. Proposed by Claude, accepted by Joe. Replaces 'back to the march' in the draft's shot 10 of move 24. | The parkour school (the Academy), Ben Bukowski, Tess Whitford, Victor Hernandez, Leta Owolowo, The march, The courthouse, The vigil outside the courthouse, Event: Ruth disbands the squad, the last thing she says to them before they go out to the courthouse vigil, Event: The city waits on the Webb ruling, and the crowd outside the courthouse is a vigil; Eidolon works it |
 | 100-P1.2.r00.900.049 | B-0671 | Ruled | Joe agrees with the reader's point 1: the book opens on a job Korede streams to a million people, and that stream is the cause; it is why Tess starts killing cameras. Gives Korede's stream a consequence. SETUP: Korede's million views (ch 2). PAYOFF: Tess cutting cameras at the arena (18) and before the unmasking (B-0669). | Tess Whitford, "Unmask": Kain's taunt, Jericho's reasoning, Ruth's order, Korede's phone and stream, The million views, The arena parking structure |
 | 100-P1.2.r00.900.050 | B-0676 | Ruled | Joe moves on to Book 3: Book 2 is in good enough shape. The scaffold (FEAR_RESPONSE_STORY.md) and the rulings through B-0675 stand as the working state. Left undecided by Joe at this point: Ben's late moment (Claude's lab suggestion, unanswered), Korede at the night march, the order of Ruth's freeing and giving, and the shots for 25 to 36. | Ruth Carter, Ben Bukowski |
-| 100-P1.2.r00.900.051 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
-| 100-P1.2.r00.900.052 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |
+| 100-P1.2.r00.900.051 | B-0841, series | Ruled | Korede is a mechanic, or at least that is how Joe imagined him. The rest of the message (Ahdia needing mechanical help on the MCC, the trailer line) is Joe thinking aloud about move 7, squad, and Joe called it thin; not ruled. |  |
+| 100-P1.2.r00.900.052 | AR-0821 | Ruled | Not on the Go Squad yet; barely present unless the plot turns on him. | The Go Squad |
+| 100-P1.2.r00.900.053 | CF-0770, series | Ruled | Trains parkour with Ahdia at the opening of the later book, as peers. | Ahdia Bacchus, Parkour and freerunning |

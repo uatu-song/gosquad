@@ -148,6 +148,7 @@ On record between the two themselves: 19 lines from Book 1's pages, 20 from Joe'
 - (not ratified) RUN move 2, squad, sentence 7: Victor Hernandez sits because she is the one asking
 - (not ratified) RUN move 3, squad, sentence 1: Leah Turner comes from the penthouse with him, then helps out in another part of the building
 - (not ratified) RUN move 4, squad, sentence 2: Victor Hernandez jokes: out of the frying pan, into the emissions violation
+- (not ratified) RUN move 6, squad, sentence 5: Leah Turner he would come if she called, and that's a comfort; she doesn't call
 
 ## The old 19-chapter Book 2 draft, since set aside
 

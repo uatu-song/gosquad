@@ -423,3 +423,11 @@ B-0830 TESS WHITFORD >3 | Her dancing was just for Page Six, for him.
 B-0831 LEAH VICTOR >3 | Victor does not snap at her.
 B-0832 LEAH VICTOR >3 | She comes with him from the penthouse to the community center and is there all along.
 B-0832 KOREDE LEAH >3 | She lets the boys talk, then offers him a ride.
+B-0835 LEAH EIDOLON >3 | How to tie her fear to him at move 6 is left to the agent to try; Joe doesn't see how she could threaten him.
+B-0835 KOREDE LEAH >3 | She drives off after her moment with him and Leta.
+B-0835 LEAH LETA >3 | She drives off after her moment with Leta and Korede.
+B-0842 KOREDE LEAH >3 | She invites him to the penthouse, where she lives, to come over whenever he wants.
+B-0842 KOREDE LETA >3 | No parents; it is just the two of them.
+B-0842 BOURN KOREDE >3 | He fixes the penthouse TV and finds Bourn and Ryu on it, expecting Ahdia.
+B-0842 KOREDE RYU >3 | He fixes the penthouse TV and finds Ryu and Bourn on it, expecting Ahdia.
+B-0842 KOREDE SQUAD >3 | The TV call keeps seeding his joining the squad, not in this book, longer down the line.

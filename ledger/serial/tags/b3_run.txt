@@ -182,3 +182,59 @@ cleared 8 | T5.2920.030 | passed the board; Joe: "it passed, no? Move onto 5" (B
 8.3 mack act | is in the room and hears it all | bourn
 8.4 secdef feel | struck by what fear did to thousands of people with nobody giving an order; thinks it was a crowd panicking
 8.4 secdef fact | doesn't know Eidolon exists | eidolon
+cleared 9 | T5.2910.040 | passed the board (B-0834), not ratified; a night after the penthouse meeting, the exact night isn't stated
+9.1 tess on | on the door of the strip club, at night | stripclub
+9.1 ahdia on | turns up at the strip club in a coat and slippers | stripclub
+9.1 ahdia body | her hands shake until she gets them into her pockets
+9.2 ahdia act | "I thought you were a dancer." (Joe's line; who says it is Claude's reading) | tess
+9.2 tess act | "That was just for Page Six, for dad." (Joe's line; who says it is Claude's reading) | ahdia
+9.2 pagesix on | named in Tess's line | tess
+9.2 tess fact | the dancing was only for Page Six, for him | whitford
+9.3 ahdia act | says thank you, and asks about Leta | tess
+9.3 ahdia know | Ruth told her what Leta did at the march | leta
+9.3 ruth act | told her what Leta did at the march | ahdia
+9.3 ahdia bond | would trust anyone who does that for a stranger | leta
+9.4 tess fact | doesn't know what Leta saw, and hasn't asked | leta
+9.4 tess feel | scared Leta already knows she's been lied to and is waiting to see if she'll say so | leta
+9.4 tess bond | afraid she knows about the lie | leta
+9.4 ahdia fact | takes it, wrongly, for fear of being caught | tess
+9.5 ahdia act | says it stung that Tess stood up for her and still didn't believe her | tess
+9.5 tess bond | still doesn't believe her; is sorry it stung and doesn't take it back | ahdia
+9.6 tess act | asks about her hands | ahdia
+9.6 ahdia act | "Fine" | tess
+9.6 tess bond | doesn't believe "Fine" either | ahdia
+9.7 tess act | puts her palm over the lens of a customer filming Ahdia's slippers, and asks for ID | ahdia
+9.7 tess bond | covers the lens for her | ahdia
+cleared 10 | T5.2910.045 | passed the board (B-0834), not ratified; as Tess says what she's afraid of at the club door
+10.1 eidolon feel | feels one fear, already there, get smaller
+10.1 eidolon act | doesn't turn it up; draws back a little and keeps his attention on it
+10.2 eidolon fact | can't tell whose fear it is, what it's about, or what shrank it | tess
+10.3 tess feel | the night eases a little; she puts it down to having said it out loud, and she's right
+10.3 tess fact | nobody knows he was near | eidolon
+cleared 11 | T5.2910.035 | passed the board (B-0834), not ratified; the same evening, after the church hall
+11.1 leah on | driving off alone, stopped at a red light behind an idling bus | beetle
+11.1 beetle on | exhaust comes up through the rust hole
+11.1 leah feel | she's back in the arena, waiting for the punch, wrists together on the wheel as if tied | punchcop
+11.1 arenapark on | in her flashback | leah
+11.2 leah body | her bad knee gives and the car stalls | beetle
+11.2 leahphone on | down in her shoe, where she had it the day she was arrested; she doesn't remember putting it there | leah
+11.3 leah act | pulls one hand off the wheel, then the other, and cranks the window down | beetle
+11.3 leah fact | nobody is turning this fear up in her; this one is hers | eidolon
+11.4 leah act | says "Your mom" to an empty car, what she said to the cop before he hit her in Book 2 | punchcop
+11.5 leah bond | he would come if she called, and that's a comfort; she doesn't call | victor
+11.5 leah feel | the last time she called for help, it rang and rang | ahdia
+11.5 leah bond | her last call for help, to her, went unanswered | ahdia
+11.6 beetle fact | always needs three tries to start; this time it catches on the first
+11.6 leah act | pats the dash, drives on and never thinks about it again | beetle
+11.6 diana act | makes the car start first try, within yards of Leah; the page doesn't show it and no other character knows | leah
+11.6 diana bond | helps her in secret | leah
+11.7 leah act | finds the phone still in her shoe and leaves it there | leahphone
+cleared 12 | T5.2920.040 | passed the board (B-0834), not ratified; a night or two after Tess and Ahdia talk at the club door
+12.1 eidolon know | feels another fear within reach that somebody put there on purpose | leah
+12.1 eidolon fact | doesn't know the fear is Leah's, from the arena | leah
+12.2 eidolon act | could turn the fear up and doesn't; goes still and stops feeding | leah
+12.2 eidolon know | in the cage he refused too, and Bellatrix waited him out until he fed | bellatrix
+12.3 eidolon feel | disgusted by whoever makes fear on purpose to use people
+12.3 eidolon fact | doesn't know the Secretary exists | secdef
+12.4 eidolon body | left hungry, and smaller than he was
+12.4 eidolon fact | nobody feels him go

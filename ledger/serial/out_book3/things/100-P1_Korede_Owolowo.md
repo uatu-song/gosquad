@@ -2,7 +2,7 @@
 
 Rulings only. No pages and no beats of this book exist, so nothing here is a page count.
 
-## Rulings (7)
+## Rulings (10)
 
 | Code | Source | Concept | What | With |
 |---|---|---|---|---|
@@ -13,6 +13,9 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 | 100-P1.3.r00.900.005 | B-0827, changed in part by B-0834 | Ruled | Joe cleared move 3 after reading move 3, squad (Victor and Korede at the community center) with its five rater notes, and answered none of the notes. Move 3, villains stands under B-0803 without Joe reading it. Joe also asked to be asked the locations of the next several scenes ahead of time, with who is in each and what the board says. | Victor Hernandez, The community center, Old Caledonia |
 | 100-P1.3.r00.900.006 | B-0831 | Ruled | Victor does not snap at Leah. The players' invention of him snapping at her at the penthouse, telling Korede he bit her head off, and the missed apology at the curb is out of moves 2, 3 and 4, squad. | Victor Hernandez, Leah Turner, Ahdia's penthouse |
 | 100-P1.3.r00.900.007 | B-0832 | Ruled | Leah was at the community center all along, having come with Victor from the penthouse meeting. She does community service work (Joe: 'idk') while she lets the boys talk in move 3, squad. Then she is all done, ready to go, and offers Korede a ride (move 4, squad). Replaces her appearing at the center in B-0826. | Leah Turner, Victor Hernandez, Ahdia's penthouse, The community center, Old Caledonia |
+| 100-P1.3.r00.900.008 | B-0835 | Ruled | Move 6, squad: Leah, coming from her moment with Leta and Korede, in her Beetle driving. A maybe of Joe's: she is feeling PTSD from being detained and abused, which Joe calls legitimate. How it ties to Eidolon is left to the agent to try. | Leah Turner, Eidolon, Leta Owolowo, Leah is rounded up and held, Leah's old Beetle |
+| 100-P1.3.r00.900.009 | B-0839, changed in part by B-0840 | Ruled | Claude's idea for move 7, squad of tying Korede to Ryu and Bourn through a CADENS youth program flyer is rejected. | Director Harriet Bourn, CADENS, Dr. Ryu Matsuda |
+| 100-P1.3.r00.900.010 | B-0842 | Ruled | Setting for move 7, squad (7 d3). Korede needs a place to stay: no parents, it is just him and Leta. Leah, who lives at the penthouse, invites him when they are last together to come over whenever he wants. He takes her up on it sooner than she expects and no one is home. The TV won't play anything but is blinking or signaling. He fixes it, and it is Bourn and Ryu expecting Ahdia. An awkward moment built for cringe and laughs, which also continues seeding Korede's Go Squad membership, not in this book, longer down the line. | Ahdia Bacchus, The Go Squad, Ahdia's penthouse, Leah Turner, Director Harriet Bourn, Dr. Ryu Matsuda, Leta Owolowo, The penthouse TV |
 
 ## Filed elsewhere and naming Book 3 (4, not counted here)
 
@@ -21,4 +24,4 @@ Rulings only. No pages and no beats of this book exist, so nothing here is a pag
 - B-0152: Leah: the romance with Victor; investigates the assassination and is part of uncovering Kain's involvement. Her biggest moment, sacrificing her body to save Korede, moves to Book 3 with Leta's death.
 - B-0676: Joe moves on to Book 3: Book 2 is in good enough shape. The scaffold (FEAR_RESPONSE_STORY.md) and the rulings through B-0675 stand as the working state. Left undecided by Joe at this point: Ben's late moment (Claude's lab suggestion, unanswered), Korede at the night march, the order of Ruth's freeing and giving, and the shots for 25 to 36.
 
-5 rulings for the whole series also name this. They are numbered once, on its page in book2/things.
+6 rulings for the whole series also name this. They are numbered once, on its page in book2/things.

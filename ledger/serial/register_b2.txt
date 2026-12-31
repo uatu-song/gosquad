@@ -394,3 +394,4 @@ lieutenant|100|The police lieutenant whose shift was pulled off the hall||police
 sealstaffer|100|The staffer who takes the lieutenant's sealed statement||
 stripclub|410|The strip club where Tess works||strip club
 pagesix|740|Page Six||Page Six
+chainsaw|740|Chainsaw Man||Chainsaw Man
